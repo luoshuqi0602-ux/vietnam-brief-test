@@ -1,108 +1,98 @@
-# 越南金融实证政经简报 (2026-11-30)
-> 更新时间：2026-11-30 23:43 (UTC+8) | 模式：零密钥直出模式 | 本期精选 24 条（高冲击候选 9 条）
+# 越南金融实证政经简报 (2026-12-01)
+> 更新时间：2026-12-01 00:20 (UTC+8) | 模式：AI 实证提炼 (openai/gpt-4.1-mini) | 本期精选 22 条（高冲击候选 1 条）
 
 ## 1. 制度改革与金融监管（5 条）
 
-1. **越南死刑罪名从44项减至4项，专家：这是改革死刑，而非废除死刑** [高冲击候选]
-   - 【制度改革与金融监管】来自 DW 德国之声 的定向监测线索：涉及 越南国会/立法，具备潜在外生冲击/事件研究关注价值，点击可直达原文核查细节。
-   - 来源：DW 德国之声（11-28 21:16） | 情绪：中性 | 主体：越南国会/立法 | [原文](https://news.google.com/rss/articles/CBMiogJBVV95cUxPMjB6c1FOemM3d3hKUmZna21TU0t1YkNybDF3WFRmUlFYRW1FanBPU2pTUkpXMnlsVFAweFNBZXJqbzZFM3ZfNmktbVprNkJ1NzBITjhHTWRQcFhvTmNxUnJZT3RDOWxEQmcxZms2WjJzMURPTTFVVDR0d2lqQkxsV2VMc3ZBZFAxRUZsbXg3RWNqZ3RmQXFtNTBHSmFmeVpWNllMSGRlVk5ZdlloOFFhempSLVNMZnI3ZjBrRkdwVXZSQUgxTjVOR1BNd1RsTUdWV0NJX1hSYVQ5VnFDWkp0bmZvWFVvMHllV05rbmNiQm10Zm9tUU5pVnZDMzBoSGRWS1VDcDJfYmd1S0I3cDlPRmk4WnNxV0tuM0RSMktvdldoUdIBogJBVV95cUxNc0x6dzJJSmpxMFNpc1pSdVRCRWpDWGdFWDl0WEJxVmYwbktiQjJXRE1XMmZVWkZVN1FNX2VRUWg3bGw2TTVmQ25nZlFfYmxaMUZ3eDlHZ1B1bEYxUmZNNWVvbDhoVURtMDBqUWpfSXZhdTRGMzhqMFhjUTF3dHVMSGVVQXdNRXhRTGI1eHZYTkR2bW9zRGRhSHpnY3FLV1RmdW1obHFEV1V1d0QxU1JHcWE2WWNlcFB1MkstYzduM044RkVXWkUxRzY0ME5jLW1EWUUtbUc5VGZscjl1MUJDUzZOSW1RZmpHNDlHSlFVR2ttTWZHZWM5emF3ZGxydXR6Tlkwa2xQaHJ4QWdqeDR5M052T1pJUUxiX3hBTndMSllFZw?oc=5)
+1. **Viet Nam aims to become ASEAN’s data hub by 2030**
+   - Viet Nam aims to become ASEAN's data hub by 2030 and a regional leader in data governance by 2045, according to the Politburo's Conclusion No. 129.
+   - 来源：越南政府门户（英文）（11-30 23:43） | 情绪：中性 | 主体：苏林/越共高层 | [原文](https://en.baochinhphu.vn/viet-nam-aims-to-become-aseans-data-hub-by-2030-11126113010245084.htm)
 
-2. **Viet Nam's securities market: 30 years of development and new growth ambitions**
-   - Prime Minister Le Minh Hung emphasized that the establishment of Viet Nam’s securities market 30 years ago (1996-2026) marked an important step…
-   - 来源：越南政府门户（英文）（11-30 23:43） | 情绪：偏多 | [原文](https://en.baochinhphu.vn/viet-nams-securities-market-30-years-of-development-and-new-growth-ambitions-111261127154354767.htm)
+2. **Singaporean Prime Minister Lawrence Wong to visit Viet Nam next week**
+   - Singaporean Prime Minister Lawrence Wong will pay a working visit to Viet Nam on December 3, 2026…
+   - 来源：越南政府门户（英文）（11-30 23:43） | 情绪：中性 | [原文](https://en.baochinhphu.vn/singaporean-prime-minister-lawrence-wong-to-visit-viet-nam-next-week-111261130182645928.htm)
 
-3. **Full Joint Statement of 12th Cambodia-Laos-Myanmar-Viet Nam Summit**
-   - Below is the full Joint Statement of the 12th Cambodia-Laos-Myanmar-Viet Nam Cooperation Summit held in Ha Noi on November 28.
-   - 来源：越南政府门户（英文）（11-30 23:43） | 情绪：中性 | [原文](https://en.baochinhphu.vn/full-joint-statement-of-12th-cambodia-laos-myanmar-viet-nam-summit-111261128190609111.htm)
+3. **Viet Nam, Vanuatu exchange visa and human resource development documents**
+   - Officials from Viet Nam and Vanuatu on Monday exchanged two cooperation documents in the presence of Prime Minister Le Minh Hung and Prime Minister…
+   - 来源：越南政府门户（英文）（11-30 23:43） | 情绪：中性 | [原文](https://en.baochinhphu.vn/viet-nam-vanuatu-exchange-visa-and-human-resource-development-documents-111261130213456578.htm)
 
-4. **CLVM countries agree to further enhance cooperation in combating transnational crimes**
-   - The 12th Cambodia-Lao PDR-Myanmar-Viet Nam (CLMV) Summit, under the theme “Connecting CLMV–Unlocking Potential–Creating a Prosperous Future”…
-   - 来源：越南政府门户（英文）（11-30 23:43） | 情绪：中性 | [原文](https://en.baochinhphu.vn/prime-minister-calls-for-strengthening-strategic-connectivity-among-clmv-through-three-pillars-111261128192708561.htm)
+4. **Vietnam’s New SME Development Law: Can Foreign-Invested SMEs Benefit?**
+   - Vietnam’s SME Development Law sets new thresholds for 2027, and qualifying foreign-invested SMEs can claim a three-year corporate income tax…
+   - 来源：Vietnam Briefing（11-30 12:49） | 情绪：中性 | [原文](https://www.vietnam-briefing.com/news/vietnams-new-sme-development-law-can-foreign-invested-smes-benefit.html/)
 
-5. **Prime Minister proposes ACMECS expand development space…**
-   - The 11th Ayeyawady–Chao Phraya–Mekong Economic Cooperation Strategy (ACMECS) Summit took place in Ha Noi on Saturday.
-   - 来源：越南政府门户（英文）（11-30 23:43） | 情绪：偏多 | [原文](https://en.baochinhphu.vn/prime-minister-proposes-acmecs-expand-development-space-strengthen-economic-connectivity-111261128195537489.htm)
+5. **Developer of Vietnam's largest airport Long Thanh ordered to vouch for every flawed…**
+   - Standing Deputy Prime Minister Pham Gia Tuc has told the Airports Corporation of Vietnam (ACV) to assess the quality of every Long Thanh…
+   - 来源：VnExpress International（11-29 10:59） | 情绪：中性 | [原文](https://e.vnexpress.net/news/news/traffic/developer-of-vietnam-s-largest-airport-long-thanh-ordered-to-vouch-for-every-flawed-work-item-5150251.html)
 
-## 2. 国际贸易、关税与供应链（5 条）
+## 2. 国际贸易、关税与供应链（3 条）
 
-1. **KB Securities Vietnam: Additional U.S. Tariffs on Vietnam Likely to Be Set at 20%** [高冲击候选]
-   - KB Securities logo. Provided by KB Securities Vietnam. [Hanoi, Vietnam — Correspondent Kim Jun-seok] The Office of the United States Trade…
-   - 来源：en.fnnews.com（11-30 03:58） | 情绪：偏空 | 主体：美越关税/USTR / 河内/地方宏观 | [原文](https://en.fnnews.com/news/202611301713160668)
+1. **美公布新一轮关税清单，越南成重点征税对象，中企出海红利骤减**
+   - 【国际贸易、关税与供应链】来自 Sohu 的定向监测线索：涉及 美越关税/USTR，点击可直达原文核查细节。
+   - 来源：Sohu（11-30 18:19） | 情绪：偏空 | 主体：美越关税/USTR | [原文](https://news.google.com/rss/articles/CBMijAFBVV95cUxOc0l3NDlvVWFFT3lwWVJ5RzlRNXNfaF92MW1tZkltMWoyNVFLQ08wVHZuMEpTbFBrRWl1dWcxbmJ6d3g2VDhVZDU1aF9DZEV0LVQwd0p6czNGYUpXLTF4b0lBXzNObkkzSEptcWlPVklHdTh5T0RJVTB5MUZCUDhKWk9CZ0ZiRW0xMkV2Vw?oc=5)
 
-2. **Trump Proposes New Tariffs on 14 Nations: Vietnam and India Face the Steepest Rates** [高冲击候选]
-   - The Trump administration proposed new Section 301 tariffs on 14 trading partners, targeting alleged industrial overcapacity…
-   - 来源：Latin Times（11-28 04:23） | 情绪：偏空 | 主体：美越关税/USTR | [原文](https://www.latintimes.com/trump-proposes-new-tariffs-14-nations-vietnam-india-face-steepest-rates-601879)
+2. **Vietnam ranks among world's leading chip exporters**
+   - Despite unpredictable fluctuations in the global market, Vietnam has emerged as one of the world's leading chip exporters.
+   - 来源：VietNamNet（11-30 02:53） | 情绪：中性 | [原文](https://vietnamnet.vn/en/vietnam-ranks-among-world-s-leading-chip-exporters-2580381.html)
 
-3. **美国301调查拟对越南最高征35%关税，耐克全球制鞋供应链面临再调整** [高冲击候选]
-   - 【国际贸易、关税与供应链】来自 虎嗅网 的定向监测线索：涉及 美越关税/USTR，具备潜在外生冲击/事件研究关注价值，点击可直达原文核查细节。
-   - 来源：虎嗅网（11-28 00:30） | 情绪：偏空 | 主体：美越关税/USTR | [原文](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1JOFFtMkZoR1B6T2lKbVZGcUJVcnhLTUM5ZTU5Y0ozV2E4Nzk1QTRob05KTmFNNVhVMkpPWC1qZDBBODZLYTVUaEZBRWdITG1ZRUc5Zw?oc=5)
+3. **What Pandora, Lego reveal about Vietnam’s next act for greener, smarter manufacturing**
+   - The Vietnam-Singapore Industrial Park shows Vietnam can serve global manufacturers beyond low costs Read more at The Business Times.
+   - 来源：The Business Times（11-30 01:51） | 情绪：中性 | [原文](https://www.businesstimes.com.sg/international/asean/what-pandora-lego-reveal-about-vietnams-next-act-greener-smarter-manufacturing)
 
-4. **鼓励奇瑞集团扩大在越南的高科技投资**
-   - 11月29日上午，在兴安省兴富工业园区，越共中央政治局委员、政府常务副总理范嘉足会见了中国奇瑞集团（Chery）党委书记、董事长尹同跃。
-   - 来源：越南政府新闻网（11-30 23:43） | 情绪：偏多 | 主体：奇瑞/中资FDI / 苏林/越共高层 | [原文](https://cn.baochinhphu.vn/%E9%BC%93%E5%8A%B1%E5%A5%87%E7%91%9E%E9%9B%86%E5%9B%A2%E6%89%A9%E5%A4%A7%E5%9C%A8%E8%B6%8A%E5%8D%97%E7%9A%84%E9%AB%98%E7%A7%91%E6%8A%80%E6%8A%95%E8%B5%84-116261129221100178.htm)
+## 3. 宏观数据与市场分割信号（12 条）
 
-5. **Asian markets shrug off Trump’s tariff threats, even as Vietnam and others rush to…**
-   - “Tariff risks may be secondary for Asian equity markets at this juncture,” Tieying Ma, senior economist at DBS, says.
-   - 来源：Fortune（11-30 10:20） | 情绪：偏空 | 主体：美越关税/USTR | [原文](https://www.msn.com/en-us/money/economy/asian-markets-shrug-off-trump-s-tariff-threats-even-as-vietnam-and-others-rush-to-negotiate-us-deals/ar-AA2ixszO)
+1. **穆迪将越南评级上调至......** [高冲击候选]
+   - 【宏观数据与市场分割信号】来自 新浪网 的定向监测线索：涉及 穆迪/评级机构，具备潜在外生冲击/事件研究关注价值，点击可直达原文核查细节。
+   - 来源：新浪网（11-30 09:31） | 情绪：偏多 | 主体：穆迪/评级机构 | [原文](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBRSXg5akFLRVUwMTdfMXhaLWN5TEtpR2NOUnZyOW5wVVZFbWtaZ3ZVT2tBLTBDQ0RrOHduTEhpRk5FV1lRNzlLaVZQdw?oc=5)
 
-## 3. 宏观数据与市场分割信号（5 条）
+2. **Gold prices dip**
+   - Vietnam's gold prices declined on Monday afternoon as the metal headed for its third monthly loss on global markets.
+   - 来源：VnExpress 财经（11-30 18:13） | 情绪：偏空 | 主体：越南黄金/SJC | [原文](https://e.vnexpress.net/news/business/markets/gold-prices-dip-5150600.html)
 
-1. **Moody's upgrades Viet Nam's sovereign rating to Ba1** [高冲击候选]
-   - Moody's Ratings upgraded Viet Nam's sovereign credit rating by one notch to Ba1 from Ba2, bringing the country one notch closer to investment-grade…
-   - 来源：越南政府门户（英文）（11-30 23:43） | 情绪：偏多 | 主体：穆迪/评级机构 | [原文](https://en.baochinhphu.vn/moodys-upgrades-viet-nams-sovereign-rating-to-ba1-111261128092530683.htm)
+3. **Dollar slips against dong on black market**
+   - The U.S. dollar fell against the Vietnamese dong on the black market on Monday.
+   - 来源：VnExpress 财经（11-30 18:13） | 情绪：偏空 | 主体：VND汇率 | [原文](https://e.vnexpress.net/news/business/markets/dollar-slips-against-dong-on-black-market-5150626.html)
 
-2. **Hanoi’s economic growth expected to surpass 10% in 2026** [高冲击候选]
-   - Hanoi’s gross regional domestic product (GRDP) is estimated to grow 10.26% in 2026 thanks to a surge in speed in the fourth quarter.
-   - 来源：VnExpress 财经（11-30 18:13） | 情绪：偏多 | 主体：河内/地方宏观 | [原文](https://e.vnexpress.net/news/business/economy/hanoi-s-economic-growth-expected-to-surpass-10-in-2026-5150655.html)
+4. **Vietnam-China JV launches autos factory, starts building chip, robotics plants**
+   - 【宏观数据与市场分割信号】来自 Reuters 的定向监测线索：点击可直达原文核查细节。
+   - 来源：Reuters（11-30 10:07） | 情绪：中性 | [原文](https://news.google.com/rss/articles/CBMixgFBVV95cUxORHh2X1Q0cG9MMW91ZHVKRHhIWFV2VGFJYXlnUGVZZGNTSWJJSk8zSXlvdzI3N0JYcTRFOWFENUwtSGpFQk5hZEtsLUd4dWVJZkNxVVU2YjR0c25idXN0S1lwcnJFdmdES1Zzc3h3ajdJRU1KbzdRY1hmOTM2amJxSEVXeTNUbHZ3b2Y4TXZuSEljcnQyR0VMNWpmSDlWWEQ1SU1ReG43ZXZHcWgzd1RFTk11aTctODEyY0RVRS1BZXRwSHl4cEE?oc=5)
 
-3. **摩根大通上调越南股市评级至“超配” 下调马来西亚至“中性”** [高冲击候选]
-   - 【宏观数据与市场分割信号】来自 证券之星 的定向监测线索：涉及 VN-Index/股市 / 摩根大通，具备潜在外生冲击/事件研究关注价值，点击可直达原文核查细节。
-   - 来源：证券之星（11-30 14:19） | 情绪：偏多 | 主体：VN-Index/股市 / 摩根大通 | [原文](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HNktSUDRPN3ZveUxtRmMyekZkQl94N3NxLS1oaFpFanNzRW5WZDFQcjRSVnVhM0VCSmFGZl9GOW1GbUMwdGh2VFZDYmxHeHUweFJuZVhadzNIZnphNkJzUEh2NW8?oc=5)
+5. **India, Vietnam to lead Asia-Pacific economic growth in 2027: S&P Global**
+   - According to S&P Global's report, Vietnam and India will emerge as the fastest-growing economies in the Asia-Pacific region by 2027…
+   - 来源：ET Retail（11-30 02:54） | 情绪：偏多 | 主体：穆迪/评级机构 | [原文](https://retail.economictimes.indiatimes.com/news/industry/india-vietnam-to-lead-asia-pacific-economic-growth-in-2027-sp-global/136279872)
 
-4. **穆迪积极评估越南经济前景 上调信用评级** [高冲击候选]
-   - 【宏观数据与市场分割信号】来自 VOV World 的定向监测线索：涉及 穆迪/评级机构，具备潜在外生冲击/事件研究关注价值，点击可直达原文核查细节。
-   - 来源：VOV World（11-30 14:13） | 情绪：偏多 | 主体：穆迪/评级机构 | [原文](https://news.google.com/rss/articles/CBMipgFBVV95cUxQRTJfSU1UaDdieFJILS1JVjVIQkNmelp3cE82U3NXc2lCcl85SGpGYTZfdEM1ekE2TU1nZG1zaU5mbHA1QXIxbUpoeHlpTGM2aklYeHZjM2lERXEyS0w3eFJWaWVCUk5kRDR1V3hhVXZ4TFFLRWY5NExxeTBrQjBqQTVON3ZyNUxGYXBqQnloRm5kWGFHS1NEbUxQYWRxaktkaUM0dHV3?oc=5)
+6. **黎明兴总理主持第12届柬老缅越合作峰会：就加强四国在三大支柱基础上的战略对接…**
+   - 第12届柬埔寨、老挝、缅甸和越南合作峰会（CLMV）《联合声明》首次聚焦围绕基础设施和物流互联互通、经济互联互通、人文交流和环境合作等三大支柱加强四国战略对…
+   - 来源：越南政府新闻网（11-30 23:43） | 情绪：偏多 | [原文](https://cn.baochinhphu.vn/%E9%BB%8E%E6%98%8E%E5%85%B4%E6%80%BB%E7%90%86%E4%B8%BB%E6%8C%81%E7%AC%AC12%E5%B1%8A%E6%9F%AC%E8%80%81%E7%BC%85%E8%B6%8A%E5%90%88%E4%BD%9C%E5%B3%B0%E4%BC%9A%E5%B0%B1%E5%8A%A0%E5%BC%BA%E5%9B%9B%E5%9B%BD%E5%9C%A8%E4%B8%89%E5%A4%A7%E6%94%AF%E6%9F%B1%E5%9F%BA%E7%A1%80%E4%B8%8A%E7%9A%84%E6%88%98%E7%95%A5%E5%AF%B9%E6%8E%A5%E8%BE%BE%E6%88%90%E4%B8%80%E8%87%B4-116261128234404899.htm)
 
-5. **穆迪上调越南评级，外国投资激增74%** [高冲击候选]
-   - 【宏观数据与市场分割信号】来自 IDNFinancials 的定向监测线索：涉及 穆迪/评级机构，具备潜在外生冲击/事件研究关注价值，点击可直达原文核查细节。
-   - 来源：IDNFinancials（11-30 12:20） | 情绪：偏多 | 主体：穆迪/评级机构 | [原文](https://news.google.com/rss/articles/CBMiggJBVV95cUxQTzc0ZG12bURSeWdSY1Nab0tTalpxU1dxaU5fSklrc3pEOUtBX3A1R0NtV0tpQTJGODRoakI3bUpOekkyVWo5NkVDcEZaZDBKaE43TTdQRHdnOHVpWnNqY0lqLXhtZ082U3N3SmRHdDUxSmdOeHNfclR0TWVJNHhtWFBDQWNRVXdnMUJCa1RoX29iNWRNeG9PY1M2QThtc3J0d3FHdE54T3BnYU9yMjV3MC1lZ0RNZWJIZ3lrSU5LcVptQUJ6NEF1dHNRNWJNVTlhZm8wdXgwblprNU1iZU9icFl1TW1Vd1ctNkpWWkpHcUpGcExGek5LSWFJZng3SzFpM1E?oc=5)
+7. **越南政府总理黎明兴主持仪式 欢迎出席柬老缅越合作峰会的各国领导人**
+   - 11月28日下午，在首都河内国家会议中心，越南政府总理黎明兴主持仪式，欢迎出席第12届柬埔寨、老挝、缅甸和越南合作峰会（CLMV-12）的各国领导人。
+   - 来源：越南政府新闻网（11-30 23:43） | 情绪：偏多 | 主体：河内/地方宏观 | [原文](https://cn.baochinhphu.vn/%E8%B6%8A%E5%8D%97%E6%94%BF%E5%BA%9C%E6%80%BB%E7%90%86%E9%BB%8E%E6%98%8E%E5%85%B4%E4%B8%BB%E6%8C%81%E4%BB%AA%E5%BC%8F%E6%AC%A2%E8%BF%8E%E5%87%BA%E5%B8%AD%E6%9F%AC%E8%80%81%E7%BC%85%E8%B6%8A%E5%90%88%E4%BD%9C%E5%B3%B0%E4%BC%9A%E7%9A%84%E5%90%84%E5%9B%BD%E9%A2%86%E5%AF%BC%E4%BA%BA-116261129002352293.htm)
 
-## 4. 政治人事、反腐与治理（4 条）
+8. **第十一届伊洛瓦底江—湄南河—湄公河经济合作战略（ACMECS）峰会在河内召开**
+   - 11月28日下午，越南政府总理黎明兴出席第十一届伊洛瓦底江—湄南河—湄公河经济合作战略（ACMECS）峰会并发表讲话。
+   - 来源：越南政府新闻网（11-30 23:43） | 情绪：偏多 | 主体：河内/地方宏观 | [原文](https://cn.baochinhphu.vn/%E7%AC%AC%E5%8D%81%E4%B8%80%E5%B1%8A%E4%BC%8A%E6%B4%9B%E7%93%A6%E5%BA%95%E6%B1%9F%E6%B9%84%E5%8D%97%E6%B2%B3%E6%B9%84%E5%85%AC%E6%B2%B3%E7%BB%8F%E6%B5%8E%E5%90%88%E4%BD%9C%E6%88%98%E7%95%A5ACMECS%E5%B3%B0%E4%BC%9A%E5%9C%A8%E6%B2%B3%E5%86%85%E5%8F%AC%E5%BC%80-116261129002200782.htm)
 
-1. **Top leader inspects key infrastructure projects for APEC 2027**
-   - General Secretary and President To Lam on Sunday inspected the progress of key infrastructure projects serving the 2027 APEC Economic Leaders' Week…
-   - 来源：越南政府门户（英文）（11-30 23:43） | 情绪：中性 | 主体：CPTPP/APEC / 苏林/越共高层 | [原文](https://en.baochinhphu.vn/top-leader-inspects-key-infrastructure-projects-for-apec-2027-111261130093942179.htm)
+9. **“Never once failed to pay child support…” ‘Surprise’s Jang Dong-gun’ starts a new life…**
+   - Park Jae-hyun, who worked as a reenactment actor on MBC’s “Mysterious TV Surprise,” has begun a new challenge by launching a cafe business in…
+   - 来源：Money Today（11-29 08:57） | 情绪：偏多 | 主体：VND汇率 | [原文](https://www.mt.co.kr/en/entertainment/2026/11/29/2026112908235282855)
 
-2. **越共中央总书记、国家主席苏林视察2027年APEC会议筹备工作**
-   - 11月29日下午，越共中央总书记、国家主席苏林率中央工作代表团莅临安江省富国特区实地视察2027年亚太经合组织（APEC）领导人会议有关场馆及各项设施。
-   - 来源：越南政府新闻网（11-30 23:43） | 情绪：中性 | 主体：CPTPP/APEC / 苏林/越共高层 | [原文](https://cn.baochinhphu.vn/%E8%B6%8A%E5%85%B1%E4%B8%AD%E5%A4%AE%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E8%8B%8F%E6%9E%97%E8%A7%86%E5%AF%9F2027%E5%B9%B4APEC%E4%BC%9A%E8%AE%AE%E7%AD%B9%E5%A4%87%E5%B7%A5%E4%BD%9C-116261130104644433.htm)
+10. **Earning 1.5 million won a month, the 'Surprise Jang Dong-gun'… Launches cafe business…**
+   - Park Jae-hyun, who worked as a reenactment actor on MBC's "Mysterious TV Surprise," has begun a new challenge by entering the cafe business in…
+   - 来源：Money Today（11-29 08:34） | 情绪：偏多 | 主体：VND汇率 | [原文](https://www.mt.co.kr/index.php/en/entertainment/2026/11/29/2026112908235282855)
 
-3. **Vietnam's central region looks to position itself as a healthcare investment hub**
-   - As Vietnam seeks to retain more domestic healthcare spending and attract investment into high-quality medical services…
-   - 来源：VIR（11-30 11:51） | 情绪：中性 | [原文](https://www.msn.com/en-sg/money/general/vietnam-s-central-region-looks-to-position-itself-as-a-healthcare-investment-hub/ar-AA2iyeY8)
+11. **Ho Chi Minh City rolls out year-end activities to stimulate consumer spending**
+   - The Ho Chi Minh City Department of Industry and Trade expects about 7.8 million visits and engagements across a series of trade fairs, exhibitions…
+   - 来源：VnExpress 财经（11-28 19:00） | 情绪：中性 | 主体：河内/地方宏观 | [原文](https://e.vnexpress.net/news/business/ho-chi-minh-city-rolls-out-year-end-activities-to-stimulate-consumer-spending-5150052.html)
 
-4. **Vietnam's top leader predicts 'very large wave' of tourism to Phu Quoc after APEC 2027**
-   - Phu Quoc will see a "very large wave" of tourism after it hosts APEC 2027, General Secretary and President To Lam said on Sunday while inspecting…
-   - 来源：VnExpress International（11-29 14:36） | 情绪：中性 | 主体：CPTPP/APEC / 苏林/越共高层 | [原文](https://e.vnexpress.net/news/news/vietnam-s-top-leader-predicts-very-large-wave-of-tourism-to-phu-quoc-after-apec-2027-5150294.html)
+12. **Chen Jining: The Tragedy of the ‘Potential Successor’ in Chinese Politics - The…**
+   - 【宏观数据与市场分割信号】来自 国际外媒越南政经 的定向监测线索：点击可直达原文核查细节。
+   - 来源：国际外媒越南政经（11-28 01:20） | 情绪：偏空 | [原文](https://news.google.com/rss/articles/CBMipgFBVV95cUxPa0pTTFpwSGtVb2dza2lLUUlWQUtqSXJsS1BIU2NJZDVaUndRM1YtcHhEdFBmRkR0d0EtMDNZcG5pU3ZudWlqUE1kLUoxcGptcC10V0pPNG1iTjFZbk9NQ3lwbm9wXzd0emdEcGV2MHZWdG44RmxUdnVUVjVTQTljX0tsRW12YkhIckJrbVVxQ1hYazhDM3BreGFkTnNLNThUUEc2QmlB?oc=5)
 
-## 5. 公司信用、银行坏账与治理（5 条）
+## 5. 公司信用、银行坏账与治理（2 条）
 
-1. **Allens advises GuarantCo on green bond and bank loan for BECIS' C&I solar portfolio in…**
-   - Allens has advised GuarantCo, part of the Private Infrastructure Development Group (PIDG), on payment default guarantees supporting a VND660 billion…
-   - 来源：allens（11-30 00:00） | 情绪：偏空 | 主体：VND汇率 / 银行业 | [原文](https://www.allens.com.au/insights-news/news/2026/11/Allens-advises-GuarantCo-on-green-bond-and-bank-loan-for-BECIS-C-and-I-solar-portfolio-in-Vietnam/)
+1. **Shinhan Bank Vietnam suspends online banking after hacking attempt**
+   - 【公司信用、银行坏账与治理】来自 Chosunbiz 的定向监测线索：涉及 银行业，点击可直达原文核查细节。
+   - 来源：Chosunbiz（11-30 15:44） | 情绪：中性 | 主体：银行业 | [原文](https://news.google.com/rss/articles/CBMigAFBVV95cUxPRk9MQW1MZmpEdU9nRHkwY0lCRWZsODItWFdqa0VVS0VGcE5IUXZNZzFSRzFhU19scjlSbmwwczVJNEhhNkdPV0xqLTc2RjJPUGdfTFAxeHZMU050OWtCWnBfQUZrcDVvVE9FOWFYY0VqbWtDY3oxeDVWYkdLeEtxb9IBlAFBVV95cUxNR21USW4zdUI0amw4S0FaYmV0cXNubi1PR0hEdEs5ajBwanp5djItYUVaVlJHX2Zuby11N1B0MUt5LUdmWXgxb05KYUtPYWlPZEZvREN6UHBBU3NISXEzTWxfXzBYUmxaVDFTUEUxS3dvRTBKWnFRdC1semUwR2RLa2NBU0lpLVNKdTFmVDhpa0hBMlI2?oc=5)
 
-2. **Vietnam’s Vingroup plans industrial complex in Tarlac**
-   - BCDA and Vietnam's Vingroup signed a term sheet on Nov. 26 to lease land in New Clark City, Tarlac…
-   - 来源：Manila Standard（11-30 10:57） | 情绪：中性 | 主体：Vingroup/VinFast | [原文](https://manilastandard.net/business/314824815/vietnams-vingroup-plans-industrial-complex-in-tarlac.html)
-
-3. **HDBank Global Capital Summit 2026: Bridging global expertise…**
-   - HCMC, VIETNAM - Media OutReach Newswire - 26 November 2026 Ho Chi Minh City Development Joint Stock Commercial Bank (HDBank…
-   - 来源：Adnkronos（11-30 08:15） | 情绪：中性 | 主体：VN-Index/股市 / 银行业 / 河内/地方宏观 | [原文](https://www.adnkronos.com/immediapress/eng/hdbank-global-capital-summit-2026-bridging-global-expertise-capital-with-vietnams-development-ambitions_1JeuI5tHUS8pRQtupeYWnp)
-
-4. **Vietnam only Southeast Asian market to see increase in IPO deals in 2026**
-   - Vietnam is the only Southeast Asian market to record an increase in initial public offering (IPO) deals in 2026…
-   - 来源：news.tuoitre（11-30 05:42） | 情绪：偏多 | [原文](https://news.tuoitre.vn/vietnam-only-southeast-asian-market-to-see-increase-in-ipo-deals-in-2026-103261130191438631.htm)
-
-5. **Hanoi plans up to VND121.7 trillion in 2027 bonds for five metro lines**
-   - Hanoi metro bonds would be sold in three tranches in 2027, covering about two-thirds of the VND184.1 trillion five lines need.
-   - 来源：Railway Supply（11-28 09:37） | 情绪：中性 | 主体：VND汇率 / 河内/地方宏观 | [原文](https://www.railway.supply/hanoi-plans-up-to-vnd121-7-trillion-in-2027-bonds-for-five-metro-lines/)
+2. **Vietnam IPO listings rise as Southeast Asian fundraising falls**
+   - Vietnam had seven initial public offerings (IPOs) to November 20, up from two in 2025, Deloitte said…
+   - 来源：Yahoo Finance（11-29 23:05） | 情绪：中性 | [原文](https://finance.yahoo.com/markets/stocks/articles/vietnam-ipo-listings-rise-southeast-230623476.html)
