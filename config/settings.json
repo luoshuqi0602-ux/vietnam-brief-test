@@ -1,0 +1,261 @@
+{
+  "_readme": "本文件是系统唯一需要日常修改的配置。可直接在 GitHub 网页上点击铅笔图标编辑，保存后下一次运行自动生效。字段说明见 docs/配置说明.md。",
+  "site": {
+    "title": "越南金融实证政经简报",
+    "title_en": "VIETNAM EMPIRICAL FINANCE BRIEF",
+    "subtitle": "面向金融实证研究的政策冲击、政治治理、贸易关税与市场摩擦追踪",
+    "country_zh": "越南",
+    "country_en": "Vietnam",
+    "update_time_label": "每日 08:00 自动更新",
+    "footer_note": "仅供内部研究参考 · 新闻内容与配图版权归原媒体所有"
+  },
+  "display": {
+    "cards_per_issue": 24,
+    "push_top_n": 8
+  },
+  "ai": {
+    "github_models_model": "openai/gpt-4.1-mini",
+    "max_items_per_run": 96
+  },
+  "filters": {
+    "extra_noise_keywords": [],
+    "blocked_publishers": [],
+    "_说明": "extra_noise_keywords：标题或摘要含这些词的新闻直接剔除；blocked_publishers：屏蔽的媒体名称（小写模糊匹配）"
+  },
+  "sources": [
+    {
+      "id": "bing_official",
+      "name": "官方机构发布（SBV/GSO/SSC/HOSE）",
+      "enabled": true,
+      "type": "bing_news",
+      "query": "Vietnam (\"State Bank of Vietnam\" OR \"General Statistics Office\" OR \"State Securities Commission\" OR HOSE OR \"Ministry of Finance\" OR \"National Statistics Office\")",
+      "lang": "en",
+      "category_hint": "policy_reg",
+      "priority": 5,
+      "vietnam_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "bing_policy",
+      "name": "监管与立法（Bing）",
+      "enabled": true,
+      "type": "bing_news",
+      "query": "Vietnam (\"central bank\" OR \"credit growth\" OR \"interest rate\" OR FTSE OR MSCI OR decree OR \"National Assembly\" OR \"Securities Law\" OR \"Land Law\")",
+      "lang": "en",
+      "category_hint": "policy_reg",
+      "priority": 5,
+      "vietnam_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "bing_trade",
+      "name": "关税与FDI（Bing）",
+      "enabled": true,
+      "type": "bing_news",
+      "query": "Vietnam (tariff OR \"trade deal\" OR \"anti-dumping\" OR transshipment OR FDI OR semiconductor OR \"supply chain\")",
+      "lang": "en",
+      "category_hint": "trade_fdi",
+      "priority": 5,
+      "vietnam_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "bing_macro",
+      "name": "宏观与市场（Bing）",
+      "enabled": true,
+      "type": "bing_news",
+      "query": "Vietnam (GDP OR inflation OR CPI OR \"exchange rate\" OR dong OR \"gold price\" OR \"VN-Index\" OR Moody OR Fitch OR \"foreign investors\")",
+      "lang": "en",
+      "category_hint": "macro_market",
+      "priority": 4,
+      "vietnam_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "bing_politics",
+      "name": "政局与反腐（Bing）",
+      "enabled": true,
+      "type": "bing_news",
+      "query": "Vietnam (\"anti-corruption\" OR Politburo OR \"To Lam\" OR reshuffle OR \"state-owned\" OR prosecutors OR \"Party Congress\")",
+      "lang": "en",
+      "category_hint": "political_gov",
+      "priority": 4,
+      "vietnam_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "bing_credit",
+      "name": "银行与信用（Bing）",
+      "enabled": true,
+      "type": "bing_news",
+      "query": "Vietnam (\"corporate bond\" OR \"bad debt\" OR bank OR Novaland OR Vingroup OR \"real estate\" OR \"bond default\")",
+      "lang": "en",
+      "category_hint": "corp_credit",
+      "priority": 4,
+      "vietnam_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "gnews_en_intl",
+      "name": "国际外媒越南政经",
+      "enabled": true,
+      "type": "google_news",
+      "query": "Vietnam (economy OR politics OR tariff OR bank OR stock OR law) (site:reuters.com OR site:bloomberg.com OR site:asia.nikkei.com OR site:ft.com OR site:thediplomat.com) when:21d",
+      "region": "en-US",
+      "lang": "en",
+      "category_hint": "mixed",
+      "priority": 5,
+      "vietnam_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "gnews_en_policy",
+      "name": "越南监管与立法线索",
+      "enabled": true,
+      "type": "google_news",
+      "query": "Vietnam (SBV OR \"central bank\" OR \"credit growth\" OR FTSE OR MSCI OR prefunding OR \"National Assembly\" OR \"Land Law\" OR decree) when:14d",
+      "region": "en-US",
+      "lang": "en",
+      "category_hint": "policy_reg",
+      "priority": 5,
+      "vietnam_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "gnews_en_trade",
+      "name": "美越关税与FDI线索",
+      "enabled": true,
+      "type": "google_news",
+      "query": "Vietnam (tariff OR \"anti-dumping\" OR transshipment OR \"trade deal\" OR \"market economy\" OR FDI OR semiconductor OR CPTPP) when:14d",
+      "region": "en-US",
+      "lang": "en",
+      "category_hint": "trade_fdi",
+      "priority": 5,
+      "vietnam_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "gnews_en_politics",
+      "name": "越南政局与反腐观察",
+      "enabled": true,
+      "type": "google_news",
+      "query": "Vietnam (\"anti-corruption\" OR Politburo OR \"To Lam\" OR reshuffle OR restructuring OR equitization OR SOE OR reform) when:21d",
+      "region": "en-US",
+      "lang": "en",
+      "category_hint": "political_gov",
+      "priority": 4,
+      "vietnam_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "gnews_en_credit",
+      "name": "越南银行与信用风险",
+      "enabled": true,
+      "type": "google_news",
+      "query": "Vietnam (\"bond default\" OR \"corporate bond\" OR \"bad debt\" OR NPL OR Novaland OR SCB OR \"Van Thinh Phat\" OR banking OR Vingroup) when:14d",
+      "region": "en-US",
+      "lang": "en",
+      "category_hint": "corp_credit",
+      "priority": 4,
+      "vietnam_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "gnews_zh_finance",
+      "name": "中文越南政经快讯",
+      "enabled": true,
+      "type": "google_news",
+      "query": "越南 (央行 OR 利率 OR 汇率 OR 股市 OR 评级 OR 外资 OR 关税 OR 反腐 OR 改革 OR 债) when:14d",
+      "region": "zh-CN",
+      "lang": "zh",
+      "category_hint": "mixed",
+      "priority": 4,
+      "vietnam_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "vnexpress_en_biz",
+      "name": "VnExpress 财经",
+      "enabled": true,
+      "type": "rss",
+      "url": "https://e.vnexpress.net/rss/business.rss",
+      "lang": "en",
+      "category_hint": "macro_market",
+      "priority": 4,
+      "vietnam_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "baochinhphu_zh",
+      "name": "越南政府新闻网",
+      "enabled": true,
+      "type": "rss",
+      "url": "https://cn.baochinhphu.vn/rss.rss",
+      "lang": "zh",
+      "category_hint": "mixed",
+      "priority": 3,
+      "vietnam_keyword_filter": false,
+      "requires_ai": false
+    },
+    {
+      "id": "vietnamnet_vi_pol",
+      "name": "VietnamNet 政治",
+      "enabled": true,
+      "type": "rss",
+      "url": "https://vietnamnet.vn/rss/chinh-tri.rss",
+      "lang": "vi",
+      "category_hint": "political_gov",
+      "priority": 4,
+      "vietnam_keyword_filter": false,
+      "requires_ai": true
+    },
+    {
+      "id": "vietnamnet_vi_biz",
+      "name": "VietnamNet 财经",
+      "enabled": true,
+      "type": "rss",
+      "url": "https://vietnamnet.vn/rss/kinh-doanh.rss",
+      "lang": "vi",
+      "category_hint": "corp_credit",
+      "priority": 4,
+      "vietnam_keyword_filter": false,
+      "requires_ai": true
+    },
+    {
+      "id": "vnexpress_vi_biz",
+      "name": "VnExpress 越文财经",
+      "enabled": true,
+      "type": "rss",
+      "url": "https://vnexpress.net/rss/kinh-doanh.rss",
+      "lang": "vi",
+      "category_hint": "macro_market",
+      "priority": 4,
+      "vietnam_keyword_filter": false,
+      "requires_ai": true
+    },
+    {
+      "id": "dantri_vi_biz",
+      "name": "Dan Tri 财经",
+      "enabled": true,
+      "type": "rss",
+      "url": "https://dantri.com.vn/rss/kinh-doanh.rss",
+      "lang": "vi",
+      "category_hint": "macro_market",
+      "priority": 3,
+      "vietnam_keyword_filter": false,
+      "requires_ai": true
+    },
+    {
+      "id": "baochinhphu_en",
+      "name": "越南政府门户（英文）",
+      "enabled": true,
+      "type": "rss",
+      "url": "https://en.baochinhphu.vn/rss.rss",
+      "lang": "en",
+      "category_hint": "policy_reg",
+      "priority": 4,
+      "vietnam_keyword_filter": false,
+      "requires_ai": false
+    }
+  ]
+}

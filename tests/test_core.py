@@ -1,0 +1,209 @@
+"""离线自动化测试：不访问网络，验证配置加载、解析、过滤、去重、分类、入库、渲染与健康检查。
+
+运行：python3 -m unittest discover -s tests -v
+"""
+
+import json
+import sys
+from datetime import datetime, timedelta, timezone
+import tempfile
+import unittest
+from pathlib import Path
+from unittest import mock
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "app"))
+
+import config  # noqa: E402
+import fetcher  # noqa: E402
+import renderer  # noqa: E402
+import summarizer  # noqa: E402
+from storage import NewsStore  # noqa: E402
+
+RSS_SAMPLE = b"""<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>t</title>
+<item>
+  <title>Vietnam central bank raises interest rate to curb inflation</title>
+  <link>https://example.com/a1</link>
+  <description><![CDATA[<img src="https://bcp.cdnchinhphu.vn/thumb_w/100/x.jpg"/>The State Bank of Vietnam raised its refinancing rate.]]></description>
+  <pubDate>Mon, 30 Nov 2026 17:31:11 GMT+7</pubDate>
+</item>
+<item>
+  <title>Prime Minister hosts welcome ceremony for Vanuatu Prime Minister</title>
+  <link>https://example.com/a2</link>
+  <description>Ceremony in Hanoi.</description>
+  <pubDate>Mon, 30 Nov 2026 10:00:00 +0700</pubDate>
+</item>
+<item>
+  <title>Vietnam Public Holidays 2027: Tet Dates and Employer Guide</title>
+  <link>https://example.com/a3</link>
+  <description>Holiday guide.</description>
+  <pubDate>Mon, 30 Nov 2026 09:00:00 +0700</pubDate>
+</item>
+</channel></rss>"""
+
+BING_SAMPLE = b"""<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:News="https://www.bing.com/news/search?q=x&amp;format=rss"><channel><title>b</title>
+<item>
+  <title>US proposes 35% tariff on Vietnam as trade deal talks continue</title>
+  <link>http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=1&amp;url=https%3a%2f%2fwww.reuters.com%2fworld%2fvietnam-tariff&amp;c=1</link>
+  <description>Washington proposed tariffs on Vietnamese goods.</description>
+  <pubDate>Mon, 30 Nov 2026 08:00:00 GMT</pubDate>
+  <News:Source>Reuters on MSN</News:Source>
+  <News:Image>http://www.bing.com/th?id=ONUT.abc&amp;pid=News</News:Image>
+</item>
+</channel></rss>"""
+
+
+class ConfigTests(unittest.TestCase):
+    def test_settings_loaded_and_sources_valid(self):
+        self.assertTrue(config.SOURCES, "至少应有一个启用的信源")
+        ids = [s.id for s in config.SOURCES]
+        self.assertEqual(len(ids), len(set(ids)), "信源 id 不能重复")
+        for s in config.SOURCES:
+            self.assertTrue(s.url.startswith("http"), s.id)
+            self.assertIn(s.kind, config.VALID_SOURCE_TYPES)
+            self.assertIn(s.category_hint, list(config.CATEGORIES) + ["mixed"], s.id)
+
+    def test_invalid_source_type_rejected(self):
+        with self.assertRaises(SystemExit):
+            config.build_sources({"sources": [{"id": "x", "type": "unknown", "url": "https://a"}]})
+
+    def test_duplicate_source_id_rejected(self):
+        bad = {"sources": [{"id": "x", "type": "rss", "url": "https://a"}, {"id": "x", "type": "rss", "url": "https://b"}]}
+        with self.assertRaises(SystemExit):
+            config.build_sources(bad)
+
+
+class FetcherTests(unittest.TestCase):
+    def _source(self, kind="rss", strict=False):
+        return config.NewsSource(id="t", name="测试源", url="https://x", lang="en", category_hint="mixed",
+                                 priority=3, strict_vietnam_filter=strict, kind=kind)
+
+    def test_rss_parse_filters_protocol_and_noise(self):
+        with mock.patch.object(fetcher, "_http_get", return_value=(RSS_SAMPLE, "application/rss+xml")):
+            _, items, err = fetcher._fetch_single_source(self._source())
+        self.assertIsNone(err)
+        titles = [i["raw_title"] for i in items]
+        self.assertEqual(len(items), 1, titles)
+        self.assertIn("central bank", titles[0])
+        self.assertIn("/thumb_w/800/", items[0]["image_url"], "政府网缩略图应升级为高清图")
+        self.assertTrue(items[0]["published_at"].startswith("2026-11-30T10:31"), "GMT+7 时区应正确换算为 UTC")
+
+    def test_bing_parse_real_url_source_and_image(self):
+        with mock.patch.object(fetcher, "_http_get", return_value=(BING_SAMPLE, "application/rss+xml")):
+            _, items, err = fetcher._fetch_single_source(self._source(kind="bing_news", strict=True))
+        self.assertIsNone(err)
+        self.assertEqual(len(items), 1)
+        it = items[0]
+        self.assertEqual(it["url"], "https://www.reuters.com/world/vietnam-tariff")
+        self.assertEqual(it["source_name"], "Reuters")
+        self.assertTrue(it["image_url"].startswith("https://www.bing.com/th?id=ONUT.abc"))
+        self.assertIn("w=800", it["image_url"])
+
+    def test_dedupe_keeps_authority_and_borrows_image(self):
+        items = [
+            {"id": "1", "raw_title": "Vietnam expects to sign US trade deal to limit tariff hit", "priority": 7, "image_url": "", "published_at": "2026-11-30"},
+            {"id": "2", "raw_title": "Vietnam expects to sign US trade deal, limiting tariff hit", "priority": 4, "image_url": "https://img/x.jpg", "published_at": "2026-11-30"},
+        ]
+        kept = fetcher._deduplicate_items(items)
+        self.assertEqual(len(kept), 1)
+        self.assertEqual(kept[0]["id"], "1")
+        self.assertEqual(kept[0]["image_url"], "https://img/x.jpg")
+
+
+class SummarizerTests(unittest.TestCase):
+    def _a(self, title, hint="mixed", lang="en"):
+        return {"id": title[:8], "raw_title": title, "raw_summary": "", "category_hint": hint, "source_name": "Reuters", "lang": lang}
+
+    def test_heuristic_categories(self):
+        cases = {
+            "US proposes 35% tariff on Vietnam footwear exports": "trade_fdi",
+            "Vietnam amends Land Law to speed land clearance": "policy_reg",
+            "Novaland divests stake to repay corporate bond": "corp_credit",
+            "Moody's upgrades Vietnam sovereign rating to Ba1": "macro_market",
+            "To Lam reshuffle deepens anti-corruption drive": "political_gov",
+        }
+        for title, expected in cases.items():
+            res = summarizer.process_heuristic(self._a(title))
+            self.assertEqual(res["category"], expected, title)
+            self.assertTrue(res["summary"])
+
+    def test_no_llm_without_keys(self):
+        with mock.patch.dict("os.environ", {}, clear=True):
+            self.assertIsNone(summarizer.get_llm_config())
+
+    def test_github_models_autodetect_in_actions(self):
+        env = {"GITHUB_ACTIONS": "true", "GITHUB_TOKEN": "t"}
+        with mock.patch.dict("os.environ", env, clear=True):
+            cfg = summarizer.get_llm_config()
+        self.assertEqual(cfg["base_url"], summarizer.GITHUB_MODELS_BASE)
+        self.assertGreater(cfg["min_interval"], 0)
+
+
+class EndToEndOfflineTests(unittest.TestCase):
+    def test_store_curate_render_and_health(self):
+        import run as runmod
+
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp = Path(tmp)
+            store = NewsStore(tmp / "news.db")
+            raw = []
+            titles = [
+                ("Vietnam central bank caps deposit interest rates", "policy_reg"),
+                ("US proposes 35% tariff on Vietnam", "trade_fdi"),
+                ("Vietnam GDP grows 8% in third quarter", "macro_market"),
+                ("Vietnam prosecutors charge bank chairman in anti-corruption case", "political_gov"),
+                ("Novaland bond default risk rises", "corp_credit"),
+            ]
+            for i, (t, hint) in enumerate(titles):
+                raw.append({"id": f"id{i}", "url": f"https://ex.com/{i}", "source_id": "t", "source_name": "Reuters",
+                            "lang": "en", "raw_title": t, "raw_summary": "", "image_url": "",
+                            "published_at": (datetime.now(timezone.utc) - timedelta(hours=i + 1)).isoformat(), "category_hint": hint})
+            self.assertEqual(store.upsert_raw_articles(raw), 5)
+            pending = store.get_unprocessed("heuristic")
+            for aid, res in summarizer.summarize_articles(pending).items():
+                store.save_processed(aid, **{k: res[k] for k in ("is_relevant", "category", "title", "summary", "importance",
+                                                                    "tags", "shock_level", "sentiment", "sentiment_score",
+                                                                    "policy_flag", "entities")}, mode=res["mode"])
+            day1 = datetime.now(timezone(timedelta(hours=8))).strftime("%Y-%m-%d")
+            day2 = (datetime.now(timezone(timedelta(hours=8))) + timedelta(days=1)).strftime("%Y-%m-%d")
+            curated = store.get_curated_articles(limit=24, issue_date=day1)
+            self.assertEqual(len(curated), 5)
+            self.assertEqual({a["category"] for a in curated}, set(config.CATEGORIES))
+
+            # 每期只放新增：当天重复刷新保持不变，第二天不再重复出现
+            store.mark_shown([a["id"] for a in curated], day1)
+            self.assertEqual(len(store.get_curated_articles(limit=24, issue_date=day1)), 5)
+            self.assertEqual(store.get_curated_articles(limit=24, issue_date=day2), [])
+            # 第二天出现同一事件的另一家媒体报道 → 视为旧闻跟进，不再占位
+            store.upsert_raw_articles([{"id": "dup1", "url": "https://other.com/x", "source_id": "t", "source_name": "Bloomberg",
+                                        "lang": "en", "raw_title": "US proposes 35% tariff on Vietnam goods", "raw_summary": "",
+                                        "image_url": "", "published_at": datetime.now(timezone.utc).isoformat(), "category_hint": "trade_fdi"}])
+            for aid, res in summarizer.summarize_articles(store.get_unprocessed("heuristic")).items():
+                store.save_processed(aid, **{k: res[k] for k in ("is_relevant", "category", "title", "summary", "importance",
+                                                                    "tags", "shock_level", "sentiment", "sentiment_score",
+                                                                    "policy_flag", "entities")}, mode=res["mode"])
+            self.assertEqual(store.get_curated_articles(limit=24, issue_date=day2), [])
+
+            store.save_fx_snapshot("2026-11-30", {"source": "Vietcombank", "as_of": "2026-11-30 08:00",
+                                                  "rates": [{"code": "USD", "buy": 25900.0, "transfer": 25930.0, "sell": 26030.0}]})
+            fx = store.get_fx_display()
+            paths = renderer.write_outputs(tmp / "out", curated, store.get_all_relevant_events(), [{"name": "t", "count": 5, "error": None}],
+                                           llm_enabled=False, llm_model="", fx=fx, fx_series=store.get_fx_series())
+            html_text = paths["html"].read_text(encoding="utf-8")
+            self.assertIn(config.COUNTRY_CONFIG["title"], html_text)
+            self.assertIn("USD/VND", html_text)
+            self.assertTrue((tmp / "out" / "archive" / "index.html").exists())
+            self.assertIn("event_date", paths["csv"].read_text(encoding="utf-8-sig").splitlines()[0])
+
+            ok = runmod.evaluate_health(source_report=[{"name": "a", "count": 3, "error": None}], curated=curated,
+                                        llm_enabled=False, pending_count=0, ai_done=0, fx_ok=True)
+            self.assertEqual(ok["level"], "ok")
+            bad = runmod.evaluate_health(source_report=[{"name": "a", "count": 0, "error": "timeout"}], curated=[],
+                                         llm_enabled=False, pending_count=0, ai_done=0, fx_ok=False)
+            self.assertEqual(bad["level"], "failed")
+
+
+if __name__ == "__main__":
+    unittest.main()

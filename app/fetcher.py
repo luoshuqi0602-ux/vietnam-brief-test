@@ -1,0 +1,411 @@
+"""金融实证版采集层：多源并发抓取（RSS + Bing News）、礼宾外事过滤、真实配图提取与事件去重。"""
+
+from __future__ import annotations
+
+import hashlib
+import html
+import re
+import time
+import urllib.error
+import urllib.request
+import xml.etree.ElementTree as ET
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
+from typing import Any, Dict, List, Optional, Tuple
+from urllib.parse import parse_qs, urljoin, urlparse
+
+from config import (
+    CATEGORY_KEYWORDS,
+    HARD_NOISE_KEYWORDS,
+    LOW_QUALITY_PUBLISHERS,
+    PROTOCOL_DIPLOMACY_KEYWORDS,
+    SOURCES,
+    SUBSTANTIVE_KEEP_KEYWORDS,
+    VIETNAM_KEYWORDS,
+    NewsSource,
+)
+
+_ALL_TOPIC_KEYWORDS = sorted({kw for kws in CATEGORY_KEYWORDS.values() for kw in kws} | set(SUBSTANTIVE_KEEP_KEYWORDS))
+
+USER_AGENT = (
+    "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
+    "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
+)
+
+PUBLISHER_NORMALIZE = {
+    "bloomberg.com": "Bloomberg",
+    "bloomberg": "Bloomberg",
+    "reuters": "Reuters",
+    "asia.nikkei.com": "Nikkei Asia",
+    "nikkei asia": "Nikkei Asia",
+    "financial times": "FT",
+    "ft.com": "FT",
+    "yahoo finance": "Yahoo Finance",
+    "yahoo! finance canada": "Yahoo Finance",
+    "yahoo finance uk": "Yahoo Finance",
+    "the diplomat – asia-pacific current affairs magazine": "The Diplomat",
+    "the diplomat": "The Diplomat",
+    "south china morning post": "SCMP",
+    "dw.com": "DW 德国之声",
+    "thông tấn xã việt nam": "越通社 VNA",
+    "vietnam investment review": "VIR",
+    "vietnamplus": "VietnamPlus 越通社",
+}
+
+TIER1_PUBLISHERS = {"Bloomberg", "Reuters", "FT", "Nikkei Asia", "The Diplomat", "SCMP", "VnExpress 财经"}
+
+
+def _http_get(url: str, timeout: int = 10, max_bytes: Optional[int] = None) -> Tuple[bytes, str]:
+    req = urllib.request.Request(
+        url,
+        headers={
+            "User-Agent": USER_AGENT,
+            "Accept": "application/rss+xml, application/xml, text/xml, text/html;q=0.9, */*;q=0.8",
+            "Accept-Language": "en-US,en;q=0.9,zh-CN;q=0.8,vi;q=0.7",
+        },
+    )
+    last_err: Optional[Exception] = None
+    for attempt in range(2):  # 网络抖动时自动重试一次
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                ctype = resp.headers.get("Content-Type", "")
+                data = resp.read(max_bytes) if max_bytes else resp.read()
+                return data, ctype
+        except urllib.error.HTTPError:
+            raise
+        except Exception as e:
+            last_err = e
+            time.sleep(1.5)
+    raise last_err  # type: ignore[misc]
+
+
+def _clean_html(raw: str) -> str:
+    if not raw:
+        return ""
+    text = html.unescape(raw)
+    text = re.sub(r"<script[^>]*>.*?</script>", " ", text, flags=re.S | re.I)
+    text = re.sub(r"<style[^>]*>.*?</style>", " ", text, flags=re.S | re.I)
+    text = re.sub(r"<[^>]+>", " ", text)
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def _upgrade_image_url(url: str) -> str:
+    if not url:
+        return ""
+    url = html.unescape(url.strip())
+    if url.startswith("//"):
+        url = "https:" + url
+    if url.startswith("http://"):
+        url = "https://" + url[len("http://"):]
+    if "cdnchinhphu.vn/thumb_w/100/" in url:
+        url = url.replace("/thumb_w/100/", "/thumb_w/800/")
+    elif "cdnchinhphu.vn/thumb_w/200/" in url:
+        url = url.replace("/thumb_w/200/", "/thumb_w/800/")
+    if "static-images.vnncdn.net" in url:
+        url = re.sub(r"width=\d+", "width=800", url)
+    # Bing 新闻缩略图支持按尺寸输出高清图
+    if "bing.com/th" in url and "w=" not in url:
+        url += "&w=800&h=450&c=14"
+    lower = url.lower()
+    if any(bad in lower for bad in ["pixel", "tracker", "favicon", "blank.gif", "default-image", "placeholder"]):
+        return ""
+    if re.search(r"/logo[^/]*\.(png|svg|jpg)", lower):
+        return ""
+    return url
+
+
+def _extract_image_from_item(item: ET.Element, raw_desc: str) -> str:
+    enc = item.find("enclosure")
+    if enc is not None and enc.attrib.get("url"):
+        img = _upgrade_image_url(enc.attrib["url"])
+        if img:
+            return img
+
+    for child in item:
+        tag = child.tag.split("}")[-1].lower()
+        if tag in ("content", "thumbnail"):
+            url = child.attrib.get("url", "")
+            if url and ("image" in child.attrib.get("type", "image") or re.search(r"\.(jpg|jpeg|png|webp)", url, re.I)):
+                img = _upgrade_image_url(url)
+                if img:
+                    return img
+        if tag == "image" and (child.text or "").startswith("http"):
+            img = _upgrade_image_url(child.text)
+            if img:
+                return img
+
+    m = re.search(r'<img[^>]+src=["\']([^"\']+)["\']', raw_desc or "", flags=re.I)
+    if m:
+        return _upgrade_image_url(m.group(1))
+    return ""
+
+
+def _parse_pubdate(raw_date: str) -> str:
+    if not raw_date:
+        return datetime.now(timezone.utc).isoformat()
+    cleaned = raw_date.strip()
+    cleaned = re.sub(r"GMT([+-])(\d)$", r"\g<1>0\g<2>00", cleaned)
+    cleaned = re.sub(r"GMT([+-])(\d{2})$", r"\g<1>\g<2>00", cleaned)
+    try:
+        dt = parsedate_to_datetime(cleaned)
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        return dt.astimezone(timezone.utc).isoformat()
+    except Exception:
+        pass
+    for fmt in ("%Y-%m-%dT%H:%M:%SZ", "%Y-%m-%d %H:%M:%S", "%a, %d %b %Y %H:%M:%S"):
+        try:
+            return datetime.strptime(cleaned[:25], fmt).replace(tzinfo=timezone.utc).isoformat()
+        except Exception:
+            continue
+    return datetime.now(timezone.utc).isoformat()
+
+
+def _normalize_publisher(name: str) -> str:
+    cleaned = re.sub(r"[_｜|].*$", "", (name or "").strip()).strip()
+    cleaned = re.sub(r"\s+on\s+MSN$", "", cleaned, flags=re.I).strip()
+    return PUBLISHER_NORMALIZE.get(cleaned.lower(), cleaned)
+
+
+def _is_empirical_worthy(source: NewsSource, title: str, summary: str, publisher: str = "") -> bool:
+    """金融实证过滤：剔除硬噪音、百科词条、日韩文转载、非越南新闻与纯礼宾外交通稿。"""
+    title_low = title.lower()
+    blob = f"{title} {summary} {publisher}".lower()
+
+    if any(noise in blob for noise in HARD_NOISE_KEYWORDS):
+        return False
+    # Bing 检索偶尔混入日文/韩文转载，统一剔除（中文/英文/越文保留）
+    if re.search(r"[\u3040-\u30ff\uac00-\ud7af]", title):
+        return False
+    if source.strict_vietnam_filter and not any(kw in blob for kw in VIETNAM_KEYWORDS):
+        return False
+
+    # Bing 宽检索：剔除内容农场转载，并要求标题本身命中政经/金融主题词
+    if source.kind == "bing_news":
+        pub_low = (publisher or "").lower()
+        if any(bad in pub_low for bad in LOW_QUALITY_PUBLISHERS):
+            return False
+        if not any(kw in title_low for kw in _ALL_TOPIC_KEYWORDS):
+            return False
+
+    is_protocol = any(re.search(pat, title_low) for pat in PROTOCOL_DIPLOMACY_KEYWORDS)
+    if is_protocol and not any(kw in title_low for kw in SUBSTANTIVE_KEEP_KEYWORDS):
+        return False
+    return True
+
+
+def _normalize_title_tokens(title: str) -> set:
+    lowered = re.sub(r"viet\s+nam", "vietnam", title.lower())
+    cleaned = re.sub(r"[^\w\u4e00-\u9fff]+", " ", lowered).strip()
+    tokens = set()
+    for part in cleaned.split():
+        if re.search(r"[\u4e00-\u9fff]", part):
+            for i in range(max(1, len(part) - 1)):
+                tokens.add(part[i : i + 2])
+        elif len(part) >= 3:
+            tokens.add(part)
+    return tokens
+
+
+def _title_similarity(a: str, b: str) -> float:
+    ta, tb = _normalize_title_tokens(a), _normalize_title_tokens(b)
+    if not ta or not tb:
+        return 0.0
+    return len(ta & tb) / len(ta | tb)
+
+
+def _fetch_single_source(
+    source: NewsSource, max_per_source: int = 16, apply_filter: bool = True
+) -> Tuple[NewsSource, List[Dict[str, Any]], Optional[str]]:
+    """抓取并解析单个信源。apply_filter=False 时保留被过滤的条目并标记 filter_pass（用于构建评测集）。"""
+    try:
+        raw_bytes, _ = _http_get(source.url, timeout=12)
+        text = raw_bytes.decode("utf-8", errors="replace")
+        text = re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f]", "", text)
+        root = ET.fromstring(text.encode("utf-8"))
+    except Exception as e:
+        return source, [], f"{type(e).__name__}: {str(e)[:120]}"
+
+    results: List[Dict[str, Any]] = []
+    for item in root.findall(".//item")[:max_per_source]:
+        title = _clean_html(item.findtext("title") or "")
+        link = (item.findtext("link") or "").strip()
+        if not title or not link:
+            continue
+
+        raw_desc = item.findtext("description") or ""
+        image_url = _extract_image_from_item(item, raw_desc)
+        summary = _clean_html(raw_desc)
+        summary = re.sub(r"^(VGP\s*[-–—－:]\s*|\(VGP\)\s*[-–—－:]?\s*)", "", summary).strip()
+        source_display = source.name
+
+        if source.kind == "bing_news":
+            real_url = parse_qs(urlparse(link).query).get("url", [""])[0]
+            if real_url:
+                link = real_url
+            for child in item:
+                if child.tag.split("}")[-1] == "Source" and (child.text or "").strip():
+                    source_display = _normalize_publisher(child.text)
+
+        elif source.kind == "google_news":
+            m = re.match(r"^(.*)\s+-\s+([^-]{2,64})$", title)
+            if m:
+                title = m.group(1).strip()
+                source_display = _normalize_publisher(m.group(2))
+            title = re.sub(
+                r"[_｜|]\s*(公司新闻|财经频道|宏观经济|东方财富网|证券之星|新闻中心|7x24快讯.*|外汇动态报道|新浪财经.*)$",
+                "",
+                title,
+            ).strip()
+            if summary and (title[:16].lower() in summary.lower() or len(summary) < 24):
+                summary = ""
+
+        passed = _is_empirical_worthy(source, title, summary, source_display)
+        if apply_filter and not passed:
+            continue
+
+        pub_iso = _parse_pubdate(item.findtext("pubDate") or "")
+        article_id = hashlib.sha256(link.encode("utf-8")).hexdigest()[:16]
+        tier_bonus = 2 if source_display in TIER1_PUBLISHERS else 0
+
+        results.append(
+            {
+                "id": article_id,
+                "url": link,
+                "source_id": source.id,
+                "source_name": source_display,
+                "lang": source.lang,
+                "raw_title": title,
+                "raw_summary": summary,
+                "image_url": image_url,
+                "published_at": pub_iso,
+                "category_hint": source.category_hint,
+                "priority": source.priority + tier_bonus,
+                "filter_pass": passed,
+            }
+        )
+    return source, results, None
+
+
+def _deduplicate_items(items: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
+    """跨源事件去重：保留权威度最高的报道；若其缺图，则借用同一事件其他报道的真实配图。"""
+    ranked = sorted(
+        items,
+        key=lambda x: (x.get("priority", 1), 1 if x.get("image_url") else 0, x.get("published_at", "")),
+        reverse=True,
+    )
+    kept: List[Dict[str, Any]] = []
+    seen_ids = set()
+    for item in ranked:
+        if item["id"] in seen_ids:
+            continue
+        dup_of = None
+        for prev in kept:
+            if _title_similarity(item["raw_title"], prev["raw_title"]) >= 0.50:
+                dup_of = prev
+                break
+        if dup_of is not None:
+            if not dup_of.get("image_url") and item.get("image_url"):
+                dup_of["image_url"] = item["image_url"]
+            continue
+        seen_ids.add(item["id"])
+        kept.append(item)
+    return kept
+
+
+def fetch_og_image(url: str, timeout: int = 7) -> str:
+    """访问原文页面提取 og:image / twitter:image 作为真实新闻配图（Google News 跳转链接跳过）。"""
+    if not url or "news.google.com" in url:
+        return ""
+    try:
+        data, ctype = _http_get(url, timeout=timeout, max_bytes=500_000)
+    except Exception:
+        return ""
+    if "html" not in (ctype or "").lower():
+        return ""
+    page = data.decode("utf-8", errors="ignore")
+    patterns = [
+        r'<meta[^>]+property=["\']og:image(?::secure_url)?["\'][^>]+content=["\']([^"\']+)["\']',
+        r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image["\']',
+        r'<meta[^>]+name=["\']twitter:image(?::src)?["\'][^>]+content=["\']([^"\']+)["\']',
+        r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+name=["\']twitter:image["\']',
+    ]
+    for pat in patterns:
+        m = re.search(pat, page, flags=re.I)
+        if m:
+            img = _upgrade_image_url(urljoin(url, html.unescape(m.group(1))))
+            if img:
+                return img
+    return ""
+
+
+def bing_lookup_image(title: str) -> str:
+    """Google News 条目无法直接取原文配图：用标题在 Bing News 检索同一报道，借用其新闻配图。"""
+    from urllib.parse import urlencode
+
+    is_zh = bool(re.search(r"[\u4e00-\u9fff]", title))
+    params = {"q": title[:120], "format": "rss"}
+    params.update({"setlang": "zh-Hans", "cc": "CN"} if is_zh else {"setlang": "en-US", "cc": "US"})
+    try:
+        data, _ = _http_get("https://www.bing.com/news/search?" + urlencode(params), timeout=8)
+        root = ET.fromstring(data)
+    except Exception:
+        return ""
+    for item in root.findall(".//item")[:6]:
+        cand = _clean_html(item.findtext("title") or "")
+        if _title_similarity(cand, title) < 0.45:
+            continue
+        for child in item:
+            if child.tag.split("}")[-1] == "Image" and (child.text or "").startswith("http"):
+                img = _upgrade_image_url(child.text)
+                if img:
+                    return img
+    return ""
+
+
+def _find_image_for(article: Dict[str, Any]) -> str:
+    url = article.get("url") or ""
+    if "news.google.com" in url:
+        return bing_lookup_image(article.get("raw_title") or article.get("title") or "")
+    return fetch_og_image(url) or bing_lookup_image(article.get("raw_title") or article.get("title") or "")
+
+
+def enrich_missing_images(items: List[Dict[str, Any]], max_workers: int = 6) -> Dict[str, str]:
+    """为缺图卡片补抓真实配图：原文 og:image 优先，Google News 条目走 Bing 同题检索，返回 {article_id: image_url}。"""
+    targets = [a for a in items if not a.get("image_url")]
+    found: Dict[str, str] = {}
+    if not targets:
+        return found
+    with ThreadPoolExecutor(max_workers=max_workers) as pool:
+        futs = {pool.submit(_find_image_for, a): a["id"] for a in targets}
+        for fut in as_completed(futs):
+            try:
+                img = fut.result()
+            except Exception:
+                img = ""
+            if img:
+                found[futs[fut]] = img
+    return found
+
+
+def fetch_vietnam_news(
+    *,
+    llm_enabled: bool = False,
+    include_vi: bool = False,
+    max_per_source: int = 16,
+) -> Tuple[List[Dict[str, Any]], List[Dict[str, Any]]]:
+    active_sources = [s for s in SOURCES if (llm_enabled or include_vi or not s.requires_llm)]
+    all_items: List[Dict[str, Any]] = []
+    report: List[Dict[str, Any]] = []
+
+    with ThreadPoolExecutor(max_workers=min(10, max(1, len(active_sources)))) as pool:
+        futures = [pool.submit(_fetch_single_source, src, max_per_source) for src in active_sources]
+        for fut in as_completed(futures):
+            src, items, err = fut.result()
+            report.append({"id": src.id, "name": src.name, "lang": src.lang, "count": len(items), "error": err})
+            all_items.extend(items)
+
+    deduped = _deduplicate_items(all_items)
+    report.sort(key=lambda r: r["name"])
+    return deduped, report

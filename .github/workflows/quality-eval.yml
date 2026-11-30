@@ -1,0 +1,35 @@
+name: 质量评测（AI 模式）
+
+# 手动运行：用 GitHub Models 对评测集（eval/eval_set.csv）重新处理并打分，结果写入 eval/report_ai.md
+on:
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  models: read
+
+jobs:
+  eval:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: AI 模式评测
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
+          LLM_MODEL: ${{ secrets.LLM_MODEL }}
+        run: |
+          python scripts/eval_score.py --out eval/report_ai.md
+          cat eval/report_ai.md >> "$GITHUB_STEP_SUMMARY"
+      - name: 保存评测报告
+        run: |
+          git config user.name "vietnam-brief-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add eval/report_ai.md
+          git commit -m "quality eval $(TZ=Asia/Shanghai date +%F)" || echo "无变化"
+          git push || echo "推送失败"

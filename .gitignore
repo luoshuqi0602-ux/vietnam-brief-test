@@ -1,0 +1,15 @@
+# 本地私密配置（千万不要上传）
+.env
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 部署工具（自动下载的 GitHub CLI）
+tools/
+
+# macOS
+.DS_Store
+
+# 交付压缩包
+dist/

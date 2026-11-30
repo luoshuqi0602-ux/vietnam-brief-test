@@ -1,0 +1,25 @@
+name: 代码与配置检查
+
+# 每次修改代码或 config/settings.json 后自动运行离线测试，防止改错配置导致第二天发布失败
+on:
+  push:
+    paths-ignore:
+      - "data/**"
+      - "output/**"
+  pull_request:
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 校验配置并运行离线测试
+        run: python -m unittest discover -s tests -v
