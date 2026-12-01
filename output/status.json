@@ -1,21 +1,12 @@
 {
   "level": "degraded",
   "level_label": "⚠️ 部分异常",
-  "message": "2 个信源抓取失败（宏观与市场（Bing）、政局与反腐（Bing））；AI 中文提炼本次未成功（额度用尽或接口异常），已临时使用规则摘要",
-  "checked_at": "2026-12-01T00:20:27+08:00",
+  "message": "AI 中文提炼本次未成功（额度用尽或接口异常），已临时使用规则摘要",
+  "checked_at": "2026-12-01T20:13:03+08:00",
   "sources_total": 19,
-  "sources_failed": [
-    {
-      "name": "宏观与市场（Bing）",
-      "error": "ParseError: not well-formed (invalid token): line 1, column 41"
-    },
-    {
-      "name": "政局与反腐（Bing）",
-      "error": "ParseError: not well-formed (invalid token): line 1, column 41"
-    }
-  ],
+  "sources_failed": [],
   "sources_empty": [],
-  "curated_count": 22,
+  "curated_count": 24,
   "ai_enabled": true,
   "ai_processed_this_run": 0,
   "fx_ok": true
