@@ -259,12 +259,19 @@ class EndToEndOfflineTests(unittest.TestCase):
             store.save_fx_snapshot("2026-11-30", {"source": "Vietcombank", "as_of": "2026-11-30 08:00",
                                                   "rates": [{"code": "USD", "buy": 25900.0, "transfer": 25930.0, "sell": 26030.0}]})
             fx = store.get_fx_display()
-            paths = renderer.write_outputs(tmp / "out", curated, store.get_all_relevant_events(), [{"name": "t", "count": 5, "error": None}],
+            paths = renderer.write_outputs(tmp / "out", curated_merged, store.get_all_relevant_events(), [{"name": "t", "count": 5, "error": None}],
                                            llm_enabled=False, llm_model="", fx=fx, fx_series=store.get_fx_series())
             html_text = paths["html"].read_text(encoding="utf-8")
             self.assertIn(config.COUNTRY_CONFIG["title"], html_text)
             self.assertIn("USD/VND", html_text)
-            self.assertTrue((tmp / "out" / "archive" / "index.html").exists())
+            self.assertIn("WORLD IN BRIEF", html_text)
+            self.assertIn("今日速览", html_text)
+            self.assertIn("<article class=\"story-card\"", html_text)
+            self.assertIn("rel-src", html_text)
+            self.assertIn("Bloomberg", html_text)
+            self.assertIn("新浪财经", html_text)
+            archive_html = (tmp / "out" / "archive" / "index.html").read_text(encoding="utf-8")
+            self.assertIn("往期简报存档", archive_html)
             self.assertIn("event_date", paths["csv"].read_text(encoding="utf-8-sig").splitlines()[0])
 
             ok = runmod.evaluate_health(source_report=[{"name": "a", "count": 3, "error": None}], curated=curated,

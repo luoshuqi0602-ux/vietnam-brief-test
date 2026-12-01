@@ -59,7 +59,7 @@ jobs:
           SMTP_USER: ${{ secrets.SMTP_USER }}
           SMTP_PASS: ${{ secrets.SMTP_PASS }}
           MAIL_TO: ${{ secrets.MAIL_TO }}
-        run: python app/run.py --notify --strict
+        run: python -u app/run.py --notify --strict
 
       - name: 保存历史数据（数据库 / CSV / 往期存档）
         run: |

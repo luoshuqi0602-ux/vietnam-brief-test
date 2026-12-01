@@ -1,5 +1,5 @@
 """金融实证版渲染层：输出 4 份标准化成果
-1) output/index.html         —— 5 维实证图文卡片看板（标题 -> 图片 -> 1-2行总结 + 冲击/情绪标记）
+1) output/index.html         —— FT/经济学人智库晨报风图文看板（上图下文卡片 / 左图右文列表 / 极简早报）
 2) output/events_dataset.csv —— 可直接导入 Stata / Python / Excel 的纵向实证事件底表（UTF-8 BOM）
 3) output/briefing.md        —— 5 维分类 Markdown 周报/日报
 4) output/news.json          —— 结构化 JSON 数据
@@ -144,6 +144,9 @@ def render_markdown(
     return "\n".join(lines).strip() + "\n"
 
 
+_WEEKDAYS_CN = ("星期一", "星期二", "星期三", "星期四", "星期五", "星期六", "星期日")
+
+
 def render_html(
     articles: List[Dict[str, Any]],
     source_report: List[Dict[str, Any]],
@@ -159,16 +162,16 @@ def render_html(
     snapshot_label: str = "",
 ) -> str:
     dt_cn = generated_at.astimezone(TZ_CN)
-    gen_str = dt_cn.strftime("%Y年%m月%d日 %H:%M")
-    date_badge = dt_cn.strftime("%Y.%m.%d")
+    weekday_cn = _WEEKDAYS_CN[dt_cn.weekday()]
+    date_long_cn = f"{dt_cn.year}年{dt_cn.month}月{dt_cn.day}日 {weekday_cn}"
+    time_hm_cn = dt_cn.strftime("%H:%M")
     high_shock_cnt = sum(1 for a in articles if a.get("shock_level") == "high")
-    policy_cnt = sum(1 for a in articles if a.get("policy_flag"))
     ok_sources = sum(1 for s in source_report if not s.get("error"))
 
-    # Vietcombank 外汇牌价指标条
-    fx_html = ""
+    # 顶部单行汇率行情条（FT / Bloomberg 风格精简 Ticker）
+    fx_items_html = ""
     if fx and fx.get("items"):
-        chips = []
+        parts = []
         for r in fx["items"]:
             if not r.get("sell"):
                 continue
@@ -176,38 +179,37 @@ def render_html(
             chg_html = ""
             if chg is not None:
                 cls = "up" if chg > 0 else ("down" if chg < 0 else "flat")
-                chg_html = f'<span class="fx-chg {cls}">{chg:+.2f}%</span>'
-            chips.append(
-                f'<div class="fx-chip"><span class="fx-code">{html.escape(r["code"])}/VND</span>'
-                f'<span class="fx-val">{r["sell"]:,.2f}</span>{chg_html}</div>'
+                chg_html = f'<span class="tk-chg {cls}">{chg:+.2f}%</span>'
+            parts.append(
+                f'<span class="tk-item">'
+                f'<span class="tk-code">{html.escape(r["code"])}/VND</span>'
+                f'<span class="tk-val">{r["sell"]:,.2f}</span>{chg_html}'
+                f"</span>"
             )
-        fx_html = (
-            '<section class="fx-strip">'
-            f'<div class="fx-title">💱 Vietcombank 外汇牌价（卖出价）<span>{html.escape(fx.get("as_of", ""))} 越南时间</span></div>'
-            f'<div class="fx-chips">{"".join(chips)}</div>'
-            f'<a class="fx-link" href="{link_prefix}fx_rates.csv" download>下载日度汇率序列 CSV</a>'
-            "</section>"
-        )
+        if parts:
+            fx_items_html = (
+                '<span class="tk-label">Vietcombank</span>'
+                + '<span class="tk-sep">·</span>'.join(parts)
+                + f'<a class="tk-csv" href="{link_prefix}fx_rates.csv" download title="下载日度汇率序列 CSV">下载汇率</a>'
+            )
+    if not fx_items_html:
+        fx_items_html = '<span class="tk-label">Vietcombank 汇率暂不可用</span>'
+
     snapshot_html = (
-        f'<div class="snapshot-banner">📁 这是 {html.escape(snapshot_label)} 的历史存档版本 · <a href="{link_prefix}index.html">返回最新简报</a></div>'
+        f'<div class="snapshot-banner">历史存档期次：<strong>{html.escape(snapshot_label)}</strong>'
+        f' · <a href="{link_prefix}index.html">返回最新一期简报 →</a></div>'
         if snapshot_label
         else ""
     )
 
-    mode_badge = (
-        f"AI 实证提炼模式 · {html.escape(llm_model)}"
-        if llm_enabled
-        else "零密钥直出模式 · 配置 .env 自动开启全语种中文提炼"
-    )
-
     cat_counts = {c: sum(1 for a in articles if a.get("category") == c) for c in CATEGORY_ORDER}
-    tab_buttons = [f'<button class="tab active" data-cat="all" type="button">全部 ({len(articles)})</button>']
+    tab_buttons = [f'<button class="sec-tab active" data-cat="all" type="button">全部 <span class="tab-cnt">{len(articles)}</span></button>']
     for c in CATEGORY_ORDER:
         meta = CATEGORIES[c]
         tab_buttons.append(
-            f'<button class="tab" data-cat="{c}" type="button">{html.escape(meta["label"])} ({cat_counts[c]})</button>'
+            f'<button class="sec-tab" data-cat="{c}" type="button">{html.escape(meta["label"])} <span class="tab-cnt">{cat_counts[c]}</span></button>'
         )
-    tabs_html = "\n        ".join(tab_buttons)
+    tabs_html = "\n          ".join(tab_buttons)
 
     payload = []
     for a in articles:
@@ -247,6 +249,8 @@ def render_html(
     md_json = json.dumps(markdown_text, ensure_ascii=False).replace("</", "<\\/")
     csv_json = json.dumps(csv_text, ensure_ascii=False).replace("</", "<\\/")
     cat_meta_json = json.dumps(CATEGORIES, ensure_ascii=False).replace("</", "<\\/")
+    cat_order_json = json.dumps(CATEGORY_ORDER, ensure_ascii=False)
+    footer_mode = "AI 中文实证提炼" if llm_enabled else "规则模式"
 
     return f"""<!DOCTYPE html>
 <html lang="zh-CN">
@@ -256,563 +260,1036 @@ def render_html(
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-title" content="越南简报" />
-  <meta name="theme-color" content="#111827" />
+  <meta name="theme-color" content="#FBF8F3" />
   <title>{html.escape(COUNTRY_CONFIG['title'])} · {html.escape(COUNTRY_CONFIG['title_en'])}</title>
+  <script>
+    (function () {{
+      try {{
+        var saved = localStorage.getItem("vb_theme");
+        if (saved === "dark" || (!saved && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches)) {{
+          document.documentElement.setAttribute("data-theme", "dark");
+        }}
+      }} catch (e) {{}}
+    }})();
+  </script>
   <style>
-    .fx-strip {{
-      background: #ffffff;
-      border: 1px solid #e4dfd4;
-      border-radius: 12px;
-      padding: 10px 14px;
-      margin-bottom: 16px;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 10px 18px;
-    }}
-    .fx-title {{ font-size: 13px; font-weight: 700; color: #0f5132; }}
-    .fx-title span {{ font-weight: 500; color: #768091; margin-left: 6px; font-size: 12px; }}
-    .fx-chips {{ display: flex; flex-wrap: wrap; gap: 8px; flex: 1; }}
-    .fx-chip {{ display: inline-flex; align-items: baseline; gap: 6px; background: #faf9f6; border: 1px solid #ece7dc; border-radius: 8px; padding: 4px 10px; }}
-    .fx-code {{ font-size: 11.5px; color: #768091; font-weight: 700; }}
-    .fx-val {{ font-size: 14px; font-weight: 750; color: #141923; }}
-    .fx-chg {{ font-size: 11.5px; font-weight: 700; }}
-    .fx-chg.up {{ color: #b91c1c; }}
-    .fx-chg.down {{ color: #047857; }}
-    .fx-chg.flat {{ color: #768091; }}
-    .fx-link {{ font-size: 12px; color: #1d4ed8; text-decoration: none; font-weight: 600; }}
-    .btn-link {{ text-decoration: none; display: inline-flex; align-items: center; }}
-    .snapshot-banner {{ background: #fff7ed; border: 1px solid #fed7aa; color: #9a3412; padding: 9px 14px; border-radius: 10px; font-size: 13px; margin-bottom: 14px; }}
-    .snapshot-banner a {{ color: #9a3412; font-weight: 700; }}
     :root {{
-      --bg: #f5f3ee;
-      --surface: #ffffff;
-      --surface-soft: #faf9f6;
-      --ink: #141923;
-      --ink-secondary: #434c5c;
-      --ink-muted: #768091;
-      --border: #e4dfd4;
-      --border-strong: #cfc7b8;
-      --shadow: 0 2px 10px rgba(20, 25, 35, 0.05);
-      --shadow-hover: 0 10px 28px rgba(20, 25, 35, 0.11);
-      --radius: 14px;
+      --bg: #FBF8F3;
+      --bg-glass: rgba(251, 248, 243, 0.92);
+      --surface: #FFFFFF;
+      --surface-warm: #F3EDE2;
+      --surface-subtle: #F7F3EB;
+      --ink: #121417;
+      --ink-body: #373D47;
+      --ink-muted: #6E7683;
+      --rule: #E6DFD3;
+      --rule-strong: #121417;
+      --accent: #990F3D;
+      --accent-hover: #7A0B30;
+      --accent-soft: rgba(153, 15, 61, 0.08);
+      --up: #0D6B4B;
+      --down: #A61B29;
+      --radius: 10px;
+      --shadow-card: 0 1px 2px rgba(18, 20, 23, 0.04);
+      --shadow-hover: 0 8px 24px rgba(18, 20, 23, 0.08);
+      --font-serif: "Songti SC", "STSong", "Noto Serif SC", "Source Han Serif SC", Georgia, "Times New Roman", serif;
+      --font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Inter", system-ui, sans-serif;
+    }}
+
+    [data-theme="dark"] {{
+      --bg: #0F1216;
+      --bg-glass: rgba(15, 18, 22, 0.92);
+      --surface: #171B21;
+      --surface-warm: #1D232C;
+      --surface-subtle: #1B2028;
+      --ink: #F3F4F6;
+      --ink-body: #C5CBD6;
+      --ink-muted: #8A93A2;
+      --rule: #262E3B;
+      --rule-strong: #E5E7EB;
+      --accent: #E85D85;
+      --accent-hover: #F27A9B;
+      --accent-soft: rgba(232, 93, 133, 0.14);
+      --up: #34D399;
+      --down: #F87171;
+      --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.28);
+      --shadow-hover: 0 10px 28px rgba(0, 0, 0, 0.42);
     }}
 
     * {{ box-sizing: border-box; }}
+
+    html {{ scroll-behavior: smooth; }}
 
     body {{
       margin: 0;
       background: var(--bg);
       color: var(--ink);
-      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB",
-                   "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
-      line-height: 1.55;
+      font-family: var(--font-sans);
+      line-height: 1.6;
       -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
     }}
 
-    .topbar {{
-      background: linear-gradient(120deg, #111827 0%, #1b2436 100%);
-      color: #f3f4f6;
-      border-bottom: 3px solid #b91c1c;
+    a {{ color: inherit; }}
+
+    .tabular {{ font-variant-numeric: tabular-nums; }}
+
+    /* ---- 1. 顶部单行汇率与状态行情条 ---- */
+    .market-ribbon {{
+      background: var(--surface-warm);
+      border-bottom: 1px solid var(--rule);
+      font-size: 12px;
+      color: var(--ink-body);
     }}
 
-    .topbar-inner {{
-      max-width: 1280px;
+    .market-ribbon-inner {{
+      max-width: 1240px;
       margin: 0 auto;
-      padding: 22px 24px 20px;
+      padding: 7px 24px;
       display: flex;
-      flex-wrap: wrap;
-      align-items: flex-end;
+      align-items: center;
       justify-content: space-between;
       gap: 16px;
+      min-height: 36px;
     }}
 
-    .brand-eyebrow {{
+    .tk-track {{
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      white-space: nowrap;
+      flex: 1;
+    }}
+
+    .tk-track::-webkit-scrollbar {{ display: none; }}
+
+    .tk-label {{
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent);
+      flex-shrink: 0;
+    }}
+
+    .tk-sep {{ color: var(--rule); opacity: 0.9; }}
+
+    .tk-item {{
+      display: inline-flex;
+      align-items: baseline;
+      gap: 5px;
+      font-variant-numeric: tabular-nums;
+      flex-shrink: 0;
+    }}
+
+    .tk-code {{ font-weight: 600; color: var(--ink-muted); font-size: 11.5px; }}
+    .tk-val {{ font-weight: 700; color: var(--ink); }}
+    .tk-chg {{ font-weight: 600; font-size: 11px; }}
+    .tk-chg.up {{ color: var(--down); }}
+    .tk-chg.down {{ color: var(--up); }}
+    .tk-chg.flat {{ color: var(--ink-muted); }}
+
+    .tk-csv {{
+      margin-left: 4px;
+      font-size: 11.5px;
+      color: var(--ink-muted);
+      text-decoration: none;
+      border-bottom: 1px dotted var(--ink-muted);
+      flex-shrink: 0;
+    }}
+
+    .tk-csv:hover {{ color: var(--accent); border-color: var(--accent); }}
+
+    .ribbon-stats {{
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      white-space: nowrap;
+      color: var(--ink-muted);
+      font-size: 11.5px;
+      font-variant-numeric: tabular-nums;
+      flex-shrink: 0;
+    }}
+
+    .ribbon-stats strong {{ color: var(--ink); font-weight: 650; }}
+    .ribbon-stats .accent-num {{ color: var(--accent); }}
+
+    /* ---- 2. FT / 经济学人经典报头 ---- */
+    .masthead {{
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 14px 24px 0;
+    }}
+
+    .masthead-util {{
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding-bottom: 12px;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+    }}
+
+    .edition-date {{
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      font-size: 11.5px;
-      letter-spacing: 0.09em;
-      text-transform: uppercase;
-      color: #fbbf24;
+      font-variant-numeric: tabular-nums;
+    }}
+
+    .live-dot {{
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--up);
+      display: inline-block;
+    }}
+
+    .util-actions {{
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }}
+
+    .util-btn {{
+      appearance: none;
+      background: transparent;
+      border: 1px solid var(--rule);
+      color: var(--ink-body);
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+    }}
+
+    .util-btn:hover {{
+      border-color: var(--ink);
+      color: var(--ink);
+      background: var(--surface);
+    }}
+
+    .util-btn-accent {{
+      border-color: var(--accent);
+      color: var(--accent);
+    }}
+
+    .util-btn-accent:hover {{
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }}
+
+    .util-btn:disabled {{ opacity: 0.55; cursor: wait; }}
+
+    .masthead-title-block {{
+      border-top: 2px solid var(--rule-strong);
+      border-bottom: 1px solid var(--rule);
+      position: relative;
+      padding: 18px 0 16px;
+      text-align: center;
+    }}
+
+    .masthead-title-block::before {{
+      content: "";
+      position: absolute;
+      top: 3px;
+      left: 0;
+      right: 0;
+      height: 1px;
+      background: var(--rule);
+    }}
+
+    .brand-eyebrow {{
+      font-size: 11px;
       font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
       margin-bottom: 6px;
     }}
 
     .brand-title {{
       margin: 0;
-      font-size: 25px;
-      font-weight: 750;
-      letter-spacing: -0.02em;
-      color: #ffffff;
+      font-family: var(--font-serif);
+      font-size: clamp(26px, 3.2vw, 36px);
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      line-height: 1.2;
+      color: var(--ink);
     }}
 
     .brand-sub {{
-      margin: 5px 0 0;
-      font-size: 13px;
-      color: #9ca3af;
+      margin: 7px 0 0;
+      font-size: 13.5px;
+      color: var(--ink-muted);
+      letter-spacing: 0.01em;
     }}
 
-    .meta-panel {{
-      display: flex;
-      flex-direction: column;
-      align-items: flex-end;
-      gap: 9px;
+    /* ---- 3. 吸顶板块导航与筛选栏 ---- */
+    .section-nav-wrap {{
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--bg-glass);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--rule);
     }}
 
-    .mode-pill {{
-      font-size: 12px;
-      padding: 4px 10px;
-      border-radius: 999px;
-      background: rgba(255, 255, 255, 0.09);
-      color: #e5e7eb;
-      border: 1px solid rgba(255, 255, 255, 0.16);
-    }}
-
-    .actions {{
-      display: flex;
-      gap: 8px;
-      flex-wrap: wrap;
-    }}
-
-    .btn {{
-      appearance: none;
-      border: 1px solid rgba(255,255,255,0.22);
-      background: rgba(255,255,255,0.08);
-      color: #fff;
-      padding: 7px 12px;
-      border-radius: 8px;
-      font-size: 12.5px;
-      font-weight: 600;
-      cursor: pointer;
-      transition: all 0.16s ease;
-    }}
-
-    .btn:hover {{ background: rgba(255,255,255,0.18); }}
-    .btn-primary {{ background: #b91c1c; border-color: #b91c1c; }}
-    .btn-primary:hover {{ background: #991b1b; }}
-    .btn-csv {{ background: #0f5132; border-color: #198754; }}
-    .btn-csv:hover {{ background: #0b3d25; }}
-    .btn:disabled {{ opacity: 0.6; cursor: wait; }}
-
-    .container {{
-      max-width: 1280px;
+    .section-nav {{
+      max-width: 1240px;
       margin: 0 auto;
-      padding: 20px 24px 52px;
-    }}
-
-    .stats-bar {{
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 12px;
-      margin-bottom: 16px;
-    }}
-
-    .stat-card {{
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 12px 16px;
+      padding: 0 24px;
       display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-    }}
-
-    .stat-label {{ font-size: 12.5px; color: var(--ink-muted); }}
-    .stat-value {{ font-size: 21px; font-weight: 750; color: var(--ink); }}
-    .stat-value.shock {{ color: #b91c1c; }}
-    .stat-value.policy {{ color: #1d4ed8; }}
-    .stat-value.archive {{ color: #0f5132; }}
-
-    .toolbar {{
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 12px 14px;
-      margin-bottom: 18px;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }}
-
-    .toolbar-row {{
-      display: flex;
-      flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 10px;
+      gap: 14px;
+      min-height: 48px;
     }}
 
-    .tabs {{
+    .sec-tabs {{
       display: flex;
-      gap: 6px;
-      flex-wrap: wrap;
+      align-items: stretch;
+      gap: 4px;
+      overflow-x: auto;
+      scrollbar-width: none;
     }}
 
-    .tab {{
-      border: 1px solid var(--border);
-      background: var(--surface-soft);
-      color: var(--ink-secondary);
-      padding: 6px 12px;
-      border-radius: 999px;
-      font-size: 13px;
+    .sec-tabs::-webkit-scrollbar {{ display: none; }}
+
+    .sec-tab {{
+      appearance: none;
+      border: none;
+      border-bottom: 2px solid transparent;
+      background: transparent;
+      color: var(--ink-muted);
+      padding: 12px 10px 10px;
+      font-size: 13.5px;
       font-weight: 600;
       cursor: pointer;
-      transition: all 0.15s ease;
+      white-space: nowrap;
+      transition: color 0.15s ease, border-color 0.15s ease;
     }}
 
-    .tab:hover {{ border-color: var(--border-strong); color: var(--ink); }}
-    .tab.active {{
-      background: var(--ink);
-      color: #ffffff;
-      border-color: var(--ink);
+    .sec-tab:hover {{ color: var(--ink); }}
+
+    .sec-tab.active {{
+      color: var(--ink);
+      border-bottom-color: var(--accent);
     }}
 
-    .controls-right {{
+    .tab-cnt {{
+      font-size: 11.5px;
+      font-weight: 500;
+      color: var(--ink-muted);
+      margin-left: 2px;
+      font-variant-numeric: tabular-nums;
+    }}
+
+    .nav-controls {{
       display: flex;
       align-items: center;
       gap: 8px;
-      flex-wrap: wrap;
+      flex-shrink: 0;
     }}
 
-    .pill-toggle {{
-      border: 1px solid #fca5a5;
-      background: #fef2f2;
-      color: #991b1b;
-      padding: 6px 11px;
-      border-radius: 999px;
-      font-size: 12.5px;
-      font-weight: 700;
+    .shock-toggle {{
+      appearance: none;
+      border: 1px solid var(--rule);
+      background: transparent;
+      color: var(--ink-body);
+      padding: 5px 10px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 600;
       cursor: pointer;
+      white-space: nowrap;
       transition: all 0.15s ease;
     }}
 
-    .pill-toggle.active {{
-      background: #b91c1c;
+    .shock-toggle:hover {{ border-color: var(--accent); color: var(--accent); }}
+    .shock-toggle.active {{
+      background: var(--accent);
+      border-color: var(--accent);
       color: #fff;
-      border-color: #b91c1c;
     }}
 
-    .select-box, .search-input {{
-      border: 1px solid var(--border-strong);
-      background: var(--surface-soft);
-      border-radius: 8px;
-      padding: 6px 11px;
-      font-size: 13px;
+    .search-box {{
+      width: 175px;
+      border: 1px solid var(--rule);
+      background: var(--surface);
       color: var(--ink);
+      border-radius: 6px;
+      padding: 5px 10px;
+      font-size: 12.5px;
       outline: none;
+      transition: border-color 0.15s ease, width 0.2s ease;
     }}
 
-    .search-input {{ width: 220px; }}
-    .search-input:focus, .select-box:focus {{ border-color: var(--ink); background: #fff; }}
+    .search-box:focus {{ border-color: var(--ink); width: 215px; }}
+    .search-box::placeholder {{ color: var(--ink-muted); }}
 
-    .view-toggle {{
+    .view-switch {{
       display: inline-flex;
-      border: 1px solid var(--border-strong);
-      border-radius: 8px;
+      border: 1px solid var(--rule);
+      border-radius: 6px;
       overflow: hidden;
+      background: var(--surface);
     }}
 
     .view-btn {{
+      appearance: none;
       border: none;
-      background: var(--surface-soft);
-      color: var(--ink-secondary);
-      padding: 6px 10px;
-      font-size: 12.5px;
+      background: transparent;
+      color: var(--ink-muted);
+      padding: 5px 9px;
+      font-size: 12px;
       font-weight: 600;
       cursor: pointer;
+      white-space: nowrap;
+      transition: background 0.15s ease, color 0.15s ease;
     }}
 
-    .view-btn.active {{ background: var(--ink); color: #fff; }}
+    .view-btn + .view-btn {{ border-left: 1px solid var(--rule); }}
+    .view-btn:hover {{ color: var(--ink); }}
+    .view-btn.active {{ background: var(--ink); color: var(--bg); }}
 
-    /* 核心卡片结构：标题 -> 图片 -> 1-2行总结 */
-    .cards-grid {{
+    /* ---- 主体容器 ---- */
+    .container {{
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 24px 24px 64px;
+    }}
+
+    .snapshot-banner {{
+      background: var(--surface-warm);
+      border-left: 3px solid var(--accent);
+      padding: 10px 14px;
+      margin-bottom: 20px;
+      font-size: 13px;
+      color: var(--ink-body);
+    }}
+
+    .snapshot-banner a {{ color: var(--accent); font-weight: 600; text-decoration: none; }}
+
+    /* ---- 4. 头版焦点 + 今日速览 (World in Brief) ---- */
+    .hero-grid {{
       display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 18px;
+      grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+      gap: 28px;
+      padding-bottom: 32px;
+      margin-bottom: 32px;
+      border-bottom: 1px solid var(--rule);
+      align-items: stretch;
     }}
 
-    .card {{
+    .lead-card {{
       background: var(--surface);
-      border: 1px solid var(--border);
+      border: 1px solid var(--rule);
       border-radius: var(--radius);
-      box-shadow: var(--shadow);
       overflow: hidden;
       display: flex;
       flex-direction: column;
-      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
-      text-decoration: none;
-      color: inherit;
+      box-shadow: var(--shadow-card);
+      transition: box-shadow 0.2s ease, border-color 0.2s ease;
     }}
 
-    .card:hover {{
-      transform: translateY(-3px);
+    .lead-card:hover {{
       box-shadow: var(--shadow-hover);
-      border-color: var(--border-strong);
+      border-color: var(--ink-muted);
     }}
 
-    .card-header {{ padding: 14px 16px 11px; }}
-
-    .card-meta-top {{
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 6px;
-      margin-bottom: 8px;
-    }}
-
-    .badge-group {{
-      display: flex;
-      align-items: center;
-      gap: 5px;
-      flex-wrap: wrap;
-    }}
-
-    .cat-badge {{
-      font-size: 11px;
-      font-weight: 700;
-      padding: 2px 7px;
-      border-radius: 5px;
-      border: 1px solid transparent;
-    }}
-
-    .shock-badge {{
-      font-size: 10.5px;
-      font-weight: 700;
-      color: #b91c1c;
-      background: #fee2e2;
-      border: 1px solid #fca5a5;
-      padding: 1.5px 6px;
-      border-radius: 5px;
-    }}
-
-    .sent-badge {{
-      font-size: 10.5px;
-      font-weight: 700;
-      padding: 1.5px 6px;
-      border-radius: 4px;
-    }}
-
-    .sent-positive {{ color: #065f46; background: #d1fae5; }}
-    .sent-negative {{ color: #991b1b; background: #fee2e2; }}
-    .sent-neutral  {{ color: #4b5563; background: #f3f4f6; }}
-
-    .card-title {{
-      margin: 0;
-      font-size: 16px;
-      font-weight: 700;
-      line-height: 1.4;
-      color: var(--ink);
-      display: -webkit-box;
-      -webkit-line-clamp: 2;
-      -webkit-box-orient: vertical;
-      overflow: hidden;
-      min-height: 45px;
-    }}
-
-    .card-media {{
+    .lead-media-link {{
       position: relative;
+      display: block;
       width: 100%;
       aspect-ratio: 16 / 9;
-      background: #e9e5dc;
       overflow: hidden;
+      background: var(--surface-warm);
+      text-decoration: none;
     }}
 
-    .card-media img {{
+    .lead-media-link img,
+    .story-media-link img,
+    .split-media-link img {{
       width: 100%;
       height: 100%;
       object-fit: cover;
       display: block;
-      transition: transform 0.35s ease;
+      transition: transform 0.4s ease;
     }}
 
-    .card:hover .card-media img {{ transform: scale(1.03); }}
-
-    /* 国际金融外媒（无 RSS 缩略图时）的高质感实证封面 */
-    .editorial-cover {{
-      width: 100%;
-      height: 100%;
-      padding: 15px 16px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      color: #ffffff;
-      position: relative;
-      overflow: hidden;
+    .lead-card:hover .lead-media-link img,
+    .story-card:hover .story-media-link img,
+    .split-card:hover .split-media-link img {{
+      transform: scale(1.028);
     }}
 
-    .editorial-cover::after {{
-      content: "";
-      position: absolute;
-      inset: 0;
-      background-image: radial-gradient(rgba(255,255,255,0.12) 1px, transparent 1px);
-      background-size: 16px 16px;
-      pointer-events: none;
-    }}
-
-    .cover-policy_reg    {{ background: linear-gradient(135deg, #172554 0%, #1d4ed8 100%); }}
-    .cover-political_gov {{ background: linear-gradient(135deg, #450a0a 0%, #991b1b 100%); }}
-    .cover-trade_fdi     {{ background: linear-gradient(135deg, #431407 0%, #c2410c 100%); }}
-    .cover-macro_market  {{ background: linear-gradient(135deg, #064e3b 0%, #047857 100%); }}
-    .cover-corp_credit   {{ background: linear-gradient(135deg, #3b0764 0%, #7e22ce 100%); }}
-
-    .cover-top {{
-      position: relative;
-      z-index: 1;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-size: 10.5px;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      opacity: 0.85;
-      font-weight: 700;
-    }}
-
-    .cover-mid {{
-      position: relative;
-      z-index: 1;
-      font-size: 20px;
-      font-weight: 800;
-      letter-spacing: -0.01em;
-    }}
-
-    .cover-bottom {{
-      position: relative;
-      z-index: 1;
-      display: flex;
-      gap: 6px;
-      flex-wrap: wrap;
-    }}
-
-    .cover-chip {{
-      font-size: 11px;
-      padding: 2px 8px;
-      border-radius: 999px;
-      background: rgba(255, 255, 255, 0.18);
-      border: 1px solid rgba(255, 255, 255, 0.25);
-      font-weight: 600;
-    }}
-
-    .card-body {{
-      padding: 12px 16px 14px;
+    .lead-body {{
+      padding: 20px 22px 18px;
       display: flex;
       flex-direction: column;
       flex: 1;
       justify-content: space-between;
-      gap: 9px;
+      gap: 12px;
     }}
 
-    .card-summary {{
+    .lead-title {{
+      margin: 6px 0 10px;
+      font-family: var(--font-serif);
+      font-size: clamp(20px, 2.1vw, 25px);
+      font-weight: 700;
+      line-height: 1.35;
+      color: var(--ink);
+    }}
+
+    .lead-title a {{ text-decoration: none; }}
+    .lead-title a:hover {{ color: var(--accent); }}
+
+    .lead-summary {{
       margin: 0;
-      font-size: 13.5px;
-      line-height: 1.55;
-      color: var(--ink-secondary);
+      font-size: 14.5px;
+      line-height: 1.68;
+      color: var(--ink-body);
+    }}
+
+    /* 右侧：今日速览 · WORLD IN BRIEF */
+    .brief-panel {{
+      background: var(--surface-warm);
+      border-top: 3px solid var(--accent);
+      border-radius: 0 0 var(--radius) var(--radius);
+      padding: 20px 22px 18px;
+      display: flex;
+      flex-direction: column;
+    }}
+
+    .brief-panel-head {{
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      padding-bottom: 12px;
+      margin-bottom: 4px;
+      border-bottom: 1px solid var(--rule);
+    }}
+
+    .brief-panel-title {{
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--ink);
+      letter-spacing: 0.02em;
+    }}
+
+    .brief-panel-kicker {{
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }}
+
+    .brief-panel-list {{
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      justify-content: space-between;
+    }}
+
+    .wib-item {{
+      display: grid;
+      grid-template-columns: 28px 1fr;
+      gap: 10px;
+      padding: 13px 0;
+      border-bottom: 1px solid var(--rule);
+      align-items: start;
+    }}
+
+    .wib-item:last-child {{ border-bottom: none; padding-bottom: 2px; }}
+
+    .wib-num {{
+      font-family: var(--font-serif);
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--accent);
+      line-height: 1.35;
+      font-variant-numeric: tabular-nums;
+    }}
+
+    .wib-kicker {{
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11.5px;
+      color: var(--ink-muted);
+      margin-bottom: 3px;
+    }}
+
+    .wib-headline {{
+      margin: 0 0 4px;
+      font-size: 15px;
+      font-weight: 650;
+      line-height: 1.42;
+      color: var(--ink);
+    }}
+
+    .wib-headline a {{ text-decoration: none; }}
+    .wib-headline a:hover {{ color: var(--accent); }}
+
+    .wib-snippet {{
+      margin: 0;
+      font-size: 12.5px;
+      line-height: 1.5;
+      color: var(--ink-body);
       display: -webkit-box;
       -webkit-line-clamp: 2;
       -webkit-box-orient: vertical;
       overflow: hidden;
     }}
 
-    .entity-row {{
+    /* ---- 5. 分板块标题（杂志视图） ---- */
+    .cat-section {{ margin-bottom: 38px; }}
+    .cat-section:last-child {{ margin-bottom: 0; }}
+
+    .section-head {{
+      border-top: 2px solid var(--rule-strong);
+      padding-top: 12px;
+      margin-bottom: 18px;
       display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }}
+
+    .section-head-left {{
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      flex-wrap: wrap;
+    }}
+
+    .section-title {{
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--ink);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }}
+
+    .section-kicker {{
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }}
+
+    .section-desc {{
+      font-size: 12.5px;
+      color: var(--ink-muted);
+    }}
+
+    /* ---- 6. 现代「上图下文」卡片（Perplexity / Apple News / 财新） ---- */
+    .cards-grid {{
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }}
+
+    .story-card {{
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-card);
+      transition: transform 0.18s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }}
+
+    .story-card:hover {{
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-hover);
+      border-color: var(--ink-muted);
+    }}
+
+    .story-media-link {{
+      position: relative;
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      background: var(--surface-warm);
+      text-decoration: none;
+    }}
+
+    .media-shock-tag {{
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: rgba(153, 15, 61, 0.9);
+      color: #fff;
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      padding: 2px 8px;
+      border-radius: 4px;
+      backdrop-filter: blur(4px);
+    }}
+
+    /* 无图时的极简印刷风格封面 */
+    .mono-cover {{
+      width: 100%;
+      height: 100%;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      background: #1C2026;
+      color: #EFECE6;
+      position: relative;
+    }}
+
+    .mono-cover-top {{
+      font-size: 10px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #D2C7B5;
+      font-weight: 600;
+    }}
+
+    .mono-cover-mid {{
+      font-family: var(--font-serif);
+      font-size: 20px;
+      font-weight: 700;
+      color: #FFFFFF;
+    }}
+
+    .mono-cover-bot {{
+      font-size: 11px;
+      color: #A5AEBC;
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+      padding-top: 6px;
+    }}
+
+    .story-content {{
+      padding: 15px 17px 14px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      justify-content: space-between;
+      gap: 10px;
+    }}
+
+    .kicker-row {{
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12px;
+      color: var(--ink-muted);
+      margin-bottom: 6px;
+    }}
+
+    .kicker-left {{
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }}
+
+    .cat-dot {{
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      flex-shrink: 0;
+      display: inline-block;
+    }}
+
+    .cat-name {{
+      font-weight: 650;
+      color: var(--ink-body);
+    }}
+
+    .kicker-right {{
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+      font-size: 11.5px;
+      font-weight: 600;
+    }}
+
+    .shock-txt {{ color: var(--accent); }}
+    .sent-pos {{ color: var(--up); }}
+    .sent-neg {{ color: var(--down); }}
+
+    .story-title {{
+      margin: 0 0 8px;
+      font-size: 16.5px;
+      font-weight: 650;
+      line-height: 1.42;
+      color: var(--ink);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }}
+
+    .story-title a {{ text-decoration: none; }}
+    .story-title a:hover {{ color: var(--accent); }}
+
+    .story-summary {{
+      margin: 0;
+      font-size: 13.5px;
+      line-height: 1.62;
+      color: var(--ink-body);
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }}
+
+    .story-footer {{
+      padding-top: 10px;
+      border-top: 1px solid var(--rule);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      font-size: 11.5px;
+      color: var(--ink-muted);
+    }}
+
+    .meta-tags {{
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }}
+
+    .entity-txt {{ color: var(--ink-muted); }}
+    .basis-txt {{ color: var(--up); font-weight: 600; }}
+
+    .sources-links {{
+      display: inline-flex;
+      align-items: center;
       gap: 5px;
       flex-wrap: wrap;
     }}
 
-    .entity-chip {{
-      font-size: 11px;
-      color: #4b5563;
-      background: #f2efe9;
-      padding: 1.5px 7px;
-      border-radius: 4px;
+    .multi-label {{
+      color: var(--ink-body);
+      font-weight: 600;
     }}
 
-    .card-footer {{
+    .rel-src {{
+      color: var(--ink-body);
+      text-decoration: none;
+      padding: 1px 6px;
+      border-radius: 4px;
+      background: var(--surface-warm);
+      border: 1px solid var(--rule);
+      font-size: 11px;
+      transition: border-color 0.15s ease, color 0.15s ease;
+    }}
+
+    .rel-src:hover {{
+      border-color: var(--accent);
+      color: var(--accent);
+    }}
+
+    .read-more {{
+      color: var(--ink-body);
+      font-weight: 600;
+      text-decoration: none;
+    }}
+
+    .read-more:hover {{ color: var(--accent); }}
+
+    /* ---- 7. 左图右文列表视图 (Split View) ---- */
+    .split-list {{
+      max-width: 940px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+    }}
+
+    .split-card {{
+      display: grid;
+      grid-template-columns: 220px minmax(0, 1fr);
+      gap: 20px;
+      padding: 20px 0;
+      border-bottom: 1px solid var(--rule);
+      align-items: start;
+    }}
+
+    .split-card:first-child {{ padding-top: 4px; }}
+
+    .split-media-link {{
+      position: relative;
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      border-radius: 8px;
+      overflow: hidden;
+      background: var(--surface-warm);
+      border: 1px solid var(--rule);
+      text-decoration: none;
+    }}
+
+    .split-body {{
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      min-width: 0;
+    }}
+
+    .split-title {{
+      margin: 0;
+      font-size: 18px;
+      font-weight: 650;
+      line-height: 1.38;
+      color: var(--ink);
+    }}
+
+    .split-title a {{ text-decoration: none; }}
+    .split-title a:hover {{ color: var(--accent); }}
+
+    .split-summary {{
+      margin: 2px 0 4px;
+      font-size: 14px;
+      line-height: 1.62;
+      color: var(--ink-body);
+    }}
+
+    .split-footer {{
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding-top: 8px;
-      border-top: 1px dashed var(--border);
+      gap: 10px;
+      flex-wrap: wrap;
       font-size: 12px;
       color: var(--ink-muted);
+      margin-top: 2px;
     }}
 
-    .card-link-hint {{ color: var(--ink); font-weight: 600; }}
-
-    /* 实证事件表 / 早报列表模式 */
-    .brief-list {{ display: flex; flex-direction: column; gap: 9px; }}
-
-    .brief-row {{
+    /* ---- 8. 极简早报视图 (Economist World in Brief / Readhub 扫读模式) ---- */
+    .brief-stream {{
+      max-width: 820px;
+      margin: 0 auto;
       background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 13px 16px;
+      border: 1px solid var(--rule);
+      border-top: 3px solid var(--rule-strong);
+      border-radius: 0 0 var(--radius) var(--radius);
+      padding: 8px 28px 16px;
+    }}
+
+    .brief-entry {{
       display: grid;
-      grid-template-columns: 110px 1fr;
-      gap: 15px;
-      align-items: center;
-      text-decoration: none;
-      color: inherit;
+      grid-template-columns: 38px minmax(0, 1fr);
+      gap: 12px;
+      padding: 16px 0;
+      border-bottom: 1px solid var(--rule);
     }}
 
-    .brief-row:hover {{ border-color: var(--border-strong); box-shadow: var(--shadow); }}
+    .brief-entry:last-child {{ border-bottom: none; }}
 
-    .brief-thumb {{
-      width: 110px;
-      height: 66px;
-      border-radius: 8px;
-      overflow: hidden;
-      background: #e9e5dc;
+    .brief-idx {{
+      font-family: var(--font-serif);
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--accent);
+      line-height: 1.35;
+      font-variant-numeric: tabular-nums;
     }}
 
-    .brief-thumb img {{ width: 100%; height: 100%; object-fit: cover; display: block; }}
-    .brief-thumb .editorial-cover {{ padding: 8px; }}
-    .brief-thumb .cover-mid {{ font-size: 12px; }}
-    .brief-thumb .cover-top, .brief-thumb .cover-bottom {{ display: none; }}
-
-    .brief-title {{ margin: 4px 0; font-size: 15.5px; font-weight: 700; }}
-    .brief-summary {{
-      margin: 0;
-      font-size: 13px;
-      color: var(--ink-secondary);
-      display: -webkit-box;
-      -webkit-line-clamp: 2;
-      -webkit-box-orient: vertical;
-      overflow: hidden;
+    .brief-entry-title {{
+      margin: 2px 0 6px;
+      font-size: 16.5px;
+      font-weight: 650;
+      line-height: 1.42;
+      color: var(--ink);
     }}
 
+    .brief-entry-title a {{ text-decoration: none; }}
+    .brief-entry-title a:hover {{ color: var(--accent); }}
+
+    .brief-entry-sum {{
+      margin: 0 0 8px;
+      font-size: 14px;
+      line-height: 1.64;
+      color: var(--ink-body);
+    }}
+
+    /* ---- 空状态 & 页脚 ---- */
     .empty-state {{
       background: var(--surface);
-      border: 1px dashed var(--border-strong);
-      border-radius: 14px;
-      padding: 46px 20px;
+      border: 1px dashed var(--rule);
+      border-radius: var(--radius);
+      padding: 48px 20px;
       text-align: center;
       color: var(--ink-muted);
+      font-size: 14px;
     }}
 
-    .sources-footer {{
-      margin-top: 32px;
-      padding-top: 16px;
-      border-top: 1px solid var(--border);
+    .page-footer {{
+      margin-top: 48px;
+      padding-top: 18px;
+      border-top: 2px solid var(--rule-strong);
       font-size: 12px;
       color: var(--ink-muted);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }}
+
+    .footer-top {{
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
       gap: 10px;
+    }}
+
+    .footer-sources {{
+      font-size: 11.5px;
+      line-height: 1.65;
+      color: var(--ink-muted);
+      opacity: 0.9;
     }}
 
     .toast {{
       position: fixed;
       right: 22px;
       bottom: 22px;
-      background: #141923;
-      color: #fff;
+      background: var(--ink);
+      color: var(--bg);
       padding: 10px 16px;
-      border-radius: 10px;
+      border-radius: 8px;
       font-size: 13px;
-      box-shadow: 0 10px 30px rgba(0,0,0,0.22);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.22);
       opacity: 0;
       transform: translateY(8px);
       pointer-events: none;
@@ -822,100 +1299,94 @@ def render_html(
 
     .toast.show {{ opacity: 1; transform: translateY(0); }}
 
-    @media (max-width: 1024px) {{
+    /* ---- 响应式适配 ---- */
+    @media (max-width: 1040px) {{
       .cards-grid {{ grid-template-columns: repeat(2, minmax(0, 1fr)); }}
-      .stats-bar {{ grid-template-columns: repeat(2, minmax(0, 1fr)); }}
+      .hero-grid {{ grid-template-columns: 1fr; gap: 20px; }}
+      .ribbon-stats {{ display: none; }}
     }}
 
-    @media (max-width: 680px) {{
-      .cards-grid {{ grid-template-columns: 1fr; }}
-      .topbar-inner {{ padding: 18px 16px; }}
-      .container {{ padding: 16px; }}
-      .meta-panel {{ align-items: flex-start; }}
-      .brief-row {{ grid-template-columns: 1fr; }}
-      .brief-thumb {{ width: 100%; height: 140px; }}
-      .search-input {{ width: 100%; }}
+    @media (max-width: 720px) {{
+      .market-ribbon-inner, .masthead, .section-nav, .container {{ padding-left: 16px; padding-right: 16px; }}
+      .section-nav {{ flex-direction: column; align-items: stretch; padding-top: 4px; padding-bottom: 10px; gap: 8px; }}
+      .nav-controls {{ justify-content: space-between; flex-wrap: wrap; }}
+      .search-box {{ flex: 1; min-width: 130px; width: auto; }}
+      .search-box:focus {{ width: auto; }}
+      .cards-grid {{ grid-template-columns: 1fr; gap: 16px; }}
+      .split-card {{ grid-template-columns: 1fr; gap: 12px; }}
+      .brief-stream {{ padding: 6px 16px 12px; }}
+      .masthead-util {{ font-size: 12px; }}
     }}
   </style>
 </head>
 <body>
-  <header class="topbar">
-    <div class="topbar-inner">
-      <div>
-        <div class="brand-eyebrow">
-          <span>{html.escape(COUNTRY_CONFIG['title_en'])}</span>
-          <span>·</span>
-          <span>{date_badge}</span>
-        </div>
-        <h1 class="brand-title">{html.escape(COUNTRY_CONFIG['title'])}</h1>
-        <p class="brand-sub">{html.escape(COUNTRY_CONFIG['subtitle'])} · 更新于 {gen_str} (UTC+8)</p>
+  <div class="market-ribbon" role="region" aria-label="市场汇率与本期概览">
+    <div class="market-ribbon-inner">
+      <div class="tk-track">{fx_items_html}</div>
+      <div class="ribbon-stats">
+        <span>今日精选 <strong>{len(articles)}</strong></span>
+        <span>高冲击 <strong class="accent-num">{high_shock_cnt}</strong></span>
+        <span>沉淀底表 <strong>{total_archive_count}</strong></span>
+        <span>信源 <strong>{ok_sources}/{len(source_report)}</strong></span>
       </div>
-      <div class="meta-panel">
-        <span class="mode-pill">{mode_badge}</span>
-        <div class="actions">
-          <a class="btn btn-link" href="{link_prefix}archive/index.html">往期简报</a>
-          <button class="btn btn-csv" id="downloadCsvBtn" type="button">导出实证底表 (CSV)</button>
-          <button class="btn" id="copyMdBtn" type="button">复制简报 (Markdown)</button>
-          <button class="btn btn-primary" id="refreshBtn" type="button">立即刷新新闻</button>
-        </div>
+    </div>
+  </div>
+
+  <header class="masthead">
+    <div class="masthead-util">
+      <div class="edition-date">
+        <span class="live-dot" aria-hidden="true"></span>
+        <span>{date_long_cn}</span>
+        <span>·</span>
+        <span>更新于 {time_hm_cn} (UTC+8)</span>
       </div>
+      <div class="util-actions">
+        <a class="util-btn" href="{link_prefix}archive/index.html">往期存档</a>
+        <button class="util-btn" id="copyMdBtn" type="button">复制简报</button>
+        <button class="util-btn" id="downloadCsvBtn" type="button">导出底表 CSV</button>
+        <button class="util-btn util-btn-accent" id="refreshBtn" type="button">立即刷新</button>
+        <button class="util-btn" id="themeToggleBtn" type="button" aria-label="切换深浅色主题">☾ 深色</button>
+      </div>
+    </div>
+
+    <div class="masthead-title-block">
+      <div class="brand-eyebrow">{html.escape(COUNTRY_CONFIG['title_en'])}</div>
+      <h1 class="brand-title">{html.escape(COUNTRY_CONFIG['title'])}</h1>
+      <p class="brand-sub">{html.escape(COUNTRY_CONFIG['subtitle'])}</p>
     </div>
   </header>
 
+  <nav class="section-nav-wrap" aria-label="研究维度与视图切换">
+    <div class="section-nav">
+      <div class="sec-tabs" id="catTabs">
+        {tabs_html}
+      </div>
+      <div class="nav-controls">
+        <button class="shock-toggle" id="shockOnlyBtn" type="button">⚡ 高冲击 ({high_shock_cnt})</button>
+        <input class="search-box" id="searchInput" type="search" placeholder="搜关税、央行、汇率…" aria-label="搜索简报" />
+        <div class="view-switch" role="group" aria-label="视图切换">
+          <button class="view-btn active" data-view="grid" type="button">上图卡片</button>
+          <button class="view-btn" data-view="split" type="button">左图列表</button>
+          <button class="view-btn" data-view="brief" type="button">极简早报</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
   <main class="container">
     {snapshot_html}
-    <section class="stats-bar">
-      <div class="stat-card">
-        <span class="stat-label">今日新增事件</span>
-        <span class="stat-value">{len(articles)}</span>
-      </div>
-      <div class="stat-card">
-        <span class="stat-label">⚡ 高冲击候选 (Shock)</span>
-        <span class="stat-value shock">{high_shock_cnt}</span>
-      </div>
-      <div class="stat-card">
-        <span class="stat-label">政策 / 监管 / 关税类</span>
-        <span class="stat-value policy">{policy_cnt}</span>
-      </div>
-      <div class="stat-card">
-        <span class="stat-label">累计沉淀底表（条）</span>
-        <span class="stat-value archive">{total_archive_count}</span>
-      </div>
-    </section>
-
-    {fx_html}
-
-    <section class="toolbar">
-      <div class="toolbar-row">
-        <div class="tabs" id="catTabs">
-          {tabs_html}
-        </div>
-        <div class="controls-right">
-          <button class="pill-toggle" id="shockOnlyBtn" type="button">⚡ 仅看高冲击候选</button>
-          <select class="select-box" id="daysSelect" title="按发布时间筛选">
-            <option value="0">全部时间</option>
-            <option value="3">近 3 天</option>
-            <option value="7">近 7 天</option>
-            <option value="14">近 14 天</option>
-          </select>
-          <input class="search-input" id="searchInput" type="search" placeholder="搜关税、央行、FTSE、地产债…" />
-          <div class="view-toggle">
-            <button class="view-btn active" data-view="grid" type="button">图文卡片</button>
-            <button class="view-btn" data-view="list" type="button">事件列表</button>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <section id="feedContainer"></section>
 
-    <footer class="sources-footer">
-      <div id="sourceStatus"></div>
-      <div>{html.escape(COUNTRY_CONFIG['footer_note'])} · 信源连通 {ok_sources}/{len(source_report)} · 系统版本 v{APP_VERSION}</div>
+    <footer class="page-footer">
+      <div class="footer-top">
+        <div>{html.escape(COUNTRY_CONFIG['footer_note'])}</div>
+        <div class="tabular">{footer_mode} · 信源连通 {ok_sources}/{len(source_report)} · v{APP_VERSION}</div>
+      </div>
+      <div class="footer-sources" id="sourceStatus"></div>
     </footer>
   </main>
 
-  <div class="toast" id="toast"></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script>
     const ARTICLES = {articles_json};
@@ -923,12 +1394,12 @@ def render_html(
     const BRIEFING_MD = {md_json};
     const EVENTS_CSV = {csv_json};
     const CAT_META = {cat_meta_json};
+    const CAT_ORDER = {cat_order_json};
     const UPDATE_LABEL = {json.dumps(COUNTRY_CONFIG['update_time_label'], ensure_ascii=False)};
 
     let activeCat = "all";
     let activeView = "grid";
     let shockOnly = false;
-    let maxDays = 0;
     let keyword = "";
 
     function escapeHtml(str) {{
@@ -947,56 +1418,236 @@ def render_html(
       window.__toastTimer = setTimeout(() => el.classList.remove("show"), 2800);
     }}
 
-    function editorialCoverHtml(item) {{
-      const chips = (item.entities || []).slice(0, 2)
-        .map((e) => `<span class="cover-chip">${{escapeHtml(e)}}</span>`).join("");
-      const shockTag = item.shock_level === "high" ? "⚡ SHOCK CANDIDATE" : item.event_date;
-      return `<div class="editorial-cover cover-${{item.category}}">
-        <div class="cover-top">
-          <span>${{escapeHtml(item.category_kicker)}}</span>
-          <span>${{escapeHtml(shockTag)}}</span>
-        </div>
-        <div class="cover-mid">${{escapeHtml(item.source_name)}}</div>
-        <div class="cover-bottom">${{chips || `<span class="cover-chip">${{escapeHtml(item.category_label)}}</span>`}}</div>
+    function catColor(cat) {{
+      return (CAT_META[cat] && CAT_META[cat].color) || "#990F3D";
+    }}
+
+    function monoCoverHtml(item) {{
+      return `<div class="mono-cover" style="border-top:3px solid ${{catColor(item.category)}}">
+        <div class="mono-cover-top">${{escapeHtml(item.category_kicker)}}</div>
+        <div class="mono-cover-mid">${{escapeHtml(item.source_name)}}</div>
+        <div class="mono-cover-bot">${{escapeHtml(item.category_label)}} · ${{escapeHtml(item.event_date)}}</div>
       </div>`;
     }}
 
-    window.handleImgError = function(imgEl, idx) {{
+    window.handleImgError = function(imgEl, id) {{
       const wrap = imgEl.parentElement;
-      const item = ARTICLES.find((a) => a.id === idx);
+      const item = ARTICLES.find((a) => a.id === id);
       if (!wrap || !item) return;
-      wrap.innerHTML = editorialCoverHtml(item);
+      wrap.innerHTML = monoCoverHtml(item);
     }};
 
-    function renderMedia(item) {{
+    function mediaHtml(item, showShockCorner) {{
+      const corner = showShockCorner && item.shock_level === "high"
+        ? `<span class="media-shock-tag">⚡ 高冲击</span>` : "";
       if (item.image_url) {{
         return `<img src="${{escapeHtml(item.image_url)}}" alt="${{escapeHtml(item.title)}}" loading="lazy" referrerpolicy="no-referrer"
-          onerror="handleImgError(this, '${{item.id}}')" />`;
+          onerror="handleImgError(this, '${{item.id}}')" />${{corner}}`;
       }}
-      return editorialCoverHtml(item);
+      return monoCoverHtml(item) + corner;
     }}
 
-    function sentimentBadge(sent) {{
-      if (sent === "positive") return `<span class="sent-badge sent-positive">偏多</span>`;
-      if (sent === "negative") return `<span class="sent-badge sent-negative">偏空</span>`;
-      return `<span class="sent-badge sent-neutral">中性</span>`;
+    function sentimentHtml(sent) {{
+      if (sent === "positive") return `<span class="sent-pos">偏多</span>`;
+      if (sent === "negative") return `<span class="sent-neg">偏空</span>`;
+      return "";
     }}
 
-    function catBadgeStyle(cat) {{
-      const m = CAT_META[cat] || CAT_META.macro_market;
-      return `color:${{m.color}};background:${{m.bg}};border-color:${{m.border}}`;
+    function sourcesFooterRight(item) {{
+      const rel = (item.related_sources || []).filter((s) => s && s.source_name && s.url);
+      if (item.source_count > 1 && rel.length > 1) {{
+        const chips = rel.slice(0, 3)
+          .map((s) => `<a class="rel-src" href="${{escapeHtml(s.url)}}" target="_blank" rel="noopener noreferrer">${{escapeHtml(s.source_name)}} ↗</a>`)
+          .join("");
+        return `<div class="sources-links"><span class="multi-label">同题 ${{item.source_count}} 家</span>${{chips}}</div>`;
+      }}
+      return `<a class="read-more" href="${{escapeHtml(item.url)}}" target="_blank" rel="noopener noreferrer">原文 ↗</a>`;
+    }}
+
+    function footerMetaLeft(item) {{
+      const basis = item.summary_basis === "fulltext" ? `<span class="basis-txt">正文提炼</span>` : "";
+      const ents = (item.entities || []).slice(0, 2)
+        .map((e) => `<span class="entity-txt">#${{escapeHtml(e)}}</span>`).join("");
+      return `<div class="meta-tags">${{basis}}${{ents}}</div>`;
+    }}
+
+    function storyCardHtml(item) {{
+      const sent = sentimentHtml(item.sentiment);
+      return `<article class="story-card">
+        <a class="story-media-link" href="${{escapeHtml(item.url)}}" target="_blank" rel="noopener noreferrer">
+          ${{mediaHtml(item, true)}}
+        </a>
+        <div class="story-content">
+          <div>
+            <div class="kicker-row">
+              <div class="kicker-left">
+                <span class="cat-dot" style="background:${{catColor(item.category)}}"></span>
+                <span class="cat-name">${{escapeHtml(item.category_label)}}</span>
+                <span>·</span>
+                <span>${{escapeHtml(item.source_name)}}</span>
+                <span>·</span>
+                <span class="tabular">${{escapeHtml(item.published_display)}}</span>
+              </div>
+              <div class="kicker-right">${{sent}}</div>
+            </div>
+            <h3 class="story-title"><a href="${{escapeHtml(item.url)}}" target="_blank" rel="noopener noreferrer">${{escapeHtml(item.title)}}</a></h3>
+            <p class="story-summary">${{escapeHtml(item.summary)}}</p>
+          </div>
+          <div class="story-footer">
+            ${{footerMetaLeft(item)}}
+            ${{sourcesFooterRight(item)}}
+          </div>
+        </div>
+      </article>`;
+    }}
+
+    function pickHeroAndBrief(list) {{
+      if (!list.length) return {{ lead: null, brief: [] }};
+      const isGoodHeroPhoto = (a) => a.image_url && !a.image_url.includes("static-images.vnncdn.net");
+      const lead = list.find((a) => a.source_count > 1 && isGoodHeroPhoto(a))
+        || list.find((a) => a.shock_level === "high" && isGoodHeroPhoto(a) && a.source_name !== "note")
+        || list.find((a) => isGoodHeroPhoto(a) && a.source_name !== "note")
+        || list.find((a) => a.image_url)
+        || list[0];
+      const others = list.filter((a) => a.id !== lead.id);
+      const brief = [];
+      const seenCats = new Set([lead.category]);
+      for (const a of others) {{
+        if (brief.length >= 4) break;
+        if (!seenCats.has(a.category)) {{
+          brief.push(a);
+          seenCats.add(a.category);
+        }}
+      }}
+      for (const a of others) {{
+        if (brief.length >= 4) break;
+        if (!brief.includes(a)) brief.push(a);
+      }}
+      return {{ lead, brief }};
+    }}
+
+    function heroSectionHtml(lead, brief) {{
+      if (!lead) return "";
+      const shockTxt = lead.shock_level === "high" ? `<span class="shock-txt">⚡ 高冲击候选</span>` : "";
+      const sent = sentimentHtml(lead.sentiment);
+      const wibRows = brief.map((item, idx) => {{
+        const num = String(idx + 1).padStart(2, "0");
+        return `<li class="wib-item">
+          <div class="wib-num">${{num}}</div>
+          <div>
+            <div class="wib-kicker">
+              <span class="cat-dot" style="background:${{catColor(item.category)}}"></span>
+              <span class="cat-name">${{escapeHtml(item.category_label)}}</span>
+              <span>·</span>
+              <span>${{escapeHtml(item.source_name)}}</span>
+            </div>
+            <h3 class="wib-headline"><a href="${{escapeHtml(item.url)}}" target="_blank" rel="noopener noreferrer">${{escapeHtml(item.title)}}</a></h3>
+            <p class="wib-snippet">${{escapeHtml(item.summary)}}</p>
+          </div>
+        </li>`;
+      }}).join("");
+
+      return `<section class="hero-grid" aria-label="头版焦点与今日速览">
+        <article class="lead-card">
+          <a class="lead-media-link" href="${{escapeHtml(lead.url)}}" target="_blank" rel="noopener noreferrer">
+            ${{mediaHtml(lead, false)}}
+          </a>
+          <div class="lead-body">
+            <div>
+              <div class="kicker-row">
+                <div class="kicker-left">
+                  <span class="cat-dot" style="background:${{catColor(lead.category)}}"></span>
+                  <span class="cat-name">${{escapeHtml(lead.category_label)}}</span>
+                  <span>·</span>
+                  <span>头版焦点</span>
+                  <span>·</span>
+                  <span>${{escapeHtml(lead.source_name)}}</span>
+                  <span>·</span>
+                  <span class="tabular">${{escapeHtml(lead.published_display)}}</span>
+                </div>
+                <div class="kicker-right">${{shockTxt}}${{sent}}</div>
+              </div>
+              <h2 class="lead-title"><a href="${{escapeHtml(lead.url)}}" target="_blank" rel="noopener noreferrer">${{escapeHtml(lead.title)}}</a></h2>
+              <p class="lead-summary">${{escapeHtml(lead.summary)}}</p>
+            </div>
+            <div class="story-footer">
+              ${{footerMetaLeft(lead)}}
+              ${{sourcesFooterRight(lead)}}
+            </div>
+          </div>
+        </article>
+        <aside class="brief-panel" aria-label="今日速览">
+          <div class="brief-panel-head">
+            <h2 class="brief-panel-title">今日速览</h2>
+            <span class="brief-panel-kicker">WORLD IN BRIEF</span>
+          </div>
+          <ol class="brief-panel-list">${{wibRows}}</ol>
+        </aside>
+      </section>`;
+    }}
+
+    function splitRowHtml(item) {{
+      const shockTxt = item.shock_level === "high" ? `<span class="shock-txt">⚡ 高冲击</span>` : "";
+      const sent = sentimentHtml(item.sentiment);
+      return `<article class="split-card">
+        <a class="split-media-link" href="${{escapeHtml(item.url)}}" target="_blank" rel="noopener noreferrer">
+          ${{mediaHtml(item, false)}}
+        </a>
+        <div class="split-body">
+          <div class="kicker-row" style="margin-bottom:0">
+            <div class="kicker-left">
+              <span class="cat-dot" style="background:${{catColor(item.category)}}"></span>
+              <span class="cat-name">${{escapeHtml(item.category_label)}}</span>
+              <span>·</span>
+              <span>${{escapeHtml(item.source_name)}}</span>
+              <span>·</span>
+              <span class="tabular">${{escapeHtml(item.published_display)}}</span>
+            </div>
+            <div class="kicker-right">${{shockTxt}}${{sent}}</div>
+          </div>
+          <h3 class="split-title"><a href="${{escapeHtml(item.url)}}" target="_blank" rel="noopener noreferrer">${{escapeHtml(item.title)}}</a></h3>
+          <p class="split-summary">${{escapeHtml(item.summary)}}</p>
+          <div class="split-footer">
+            ${{footerMetaLeft(item)}}
+            ${{sourcesFooterRight(item)}}
+          </div>
+        </div>
+      </article>`;
+    }}
+
+    function briefEntryHtml(item, idx) {{
+      const num = String(idx + 1).padStart(2, "0");
+      const shockTxt = item.shock_level === "high" ? `<span class="shock-txt">⚡ 高冲击</span>` : "";
+      const sent = sentimentHtml(item.sentiment);
+      return `<article class="brief-entry">
+        <div class="brief-idx">${{num}}</div>
+        <div>
+          <div class="kicker-row" style="margin-bottom:2px">
+            <div class="kicker-left">
+              <span class="cat-dot" style="background:${{catColor(item.category)}}"></span>
+              <span class="cat-name">${{escapeHtml(item.category_label)}}</span>
+              <span>·</span>
+              <span>${{escapeHtml(item.source_name)}}</span>
+              <span>·</span>
+              <span class="tabular">${{escapeHtml(item.published_display)}}</span>
+            </div>
+            <div class="kicker-right">${{shockTxt}}${{sent}}</div>
+          </div>
+          <h3 class="brief-entry-title"><a href="${{escapeHtml(item.url)}}" target="_blank" rel="noopener noreferrer">${{escapeHtml(item.title)}}</a></h3>
+          <p class="brief-entry-sum">${{escapeHtml(item.summary)}}</p>
+          <div class="split-footer">
+            ${{footerMetaLeft(item)}}
+            ${{sourcesFooterRight(item)}}
+          </div>
+        </div>
+      </article>`;
     }}
 
     function render() {{
       const q = keyword.trim().toLowerCase();
-      const nowMs = Date.now();
       const filtered = ARTICLES.filter((a) => {{
         if (activeCat !== "all" && a.category !== activeCat) return false;
         if (shockOnly && a.shock_level !== "high") return false;
-        if (maxDays > 0 && a.published_at) {{
-          const ts = Date.parse(a.published_at);
-          if (!Number.isNaN(ts) && (nowMs - ts) > maxDays * 86400 * 1000) return false;
-        }}
         if (!q) return true;
         const hay = `${{a.title}} ${{a.summary}} ${{a.source_name}} ${{a.category_full}} ${{(a.entities || []).join(" ")}}`.toLowerCase();
         return hay.includes(q);
@@ -1004,75 +1655,66 @@ def render_html(
 
       const container = document.getElementById("feedContainer");
       if (!ARTICLES.length) {{
-        container.innerHTML = `<div class="empty-state">今日暂无符合条件的新增事件。往期内容可在右上角「往期简报」查看。</div>`;
+        container.innerHTML = `<div class="empty-state">今日暂无符合条件的新增事件，可点击顶部「往期存档」查阅历史期次。</div>`;
         return;
       }}
       if (!filtered.length) {{
-        container.innerHTML = `<div class="empty-state">当前筛选条件下暂无匹配事件，可放宽时间范围或取消「仅看高冲击候选」。</div>`;
+        container.innerHTML = `<div class="empty-state">当前筛选条件下暂无匹配事件，可清空搜索词或取消「⚡ 高冲击」。</div>`;
         return;
       }}
 
       if (activeView === "grid") {{
-        container.innerHTML = `<div class="cards-grid">${{filtered.map((item) => {{
-          const shockHtml = item.shock_level === "high" ? `<span class="shock-badge">⚡ 高冲击</span>` : "";
-          const basisHtml = item.summary_basis === "fulltext"
-            ? `<span class="entity-chip" style="color:#0f5132;background:#ecfdf5">正文提炼</span>`
-            : `<span class="entity-chip" style="color:#6b7280;background:#f3f4f6">基于摘要</span>`;
-          const entHtml = (item.entities || []).slice(0, 3)
-            .map((e) => `<span class="entity-chip">${{escapeHtml(e)}}</span>`).join("");
-          const srcNames = (item.related_sources || []).map((s) => s.source_name).filter(Boolean);
-          const sourceText = item.source_count > 1
-            ? `${{escapeHtml(srcNames.slice(0, 2).join("、"))}} 等 ${{item.source_count}} 家报道`
-            : escapeHtml(item.source_name);
-
-          return `<a class="card" href="${{escapeHtml(item.url)}}" target="_blank" rel="noopener noreferrer">
-            <div class="card-header">
-              <div class="card-meta-top">
-                <div class="badge-group">
-                  <span class="cat-badge" style="${{catBadgeStyle(item.category)}}">${{escapeHtml(item.category_label)}}</span>
-                  ${{shockHtml}}
+        const showEditorial = activeCat === "all" && !shockOnly && !q;
+        if (showEditorial) {{
+          const {{ lead, brief }} = pickHeroAndBrief(filtered);
+          const rest = lead ? filtered.filter((a) => a.id !== lead.id) : filtered;
+          const sections = CAT_ORDER.map((code) => {{
+            const group = rest.filter((a) => a.category === code);
+            if (!group.length) return "";
+            const meta = CAT_META[code];
+            return `<section class="cat-section">
+              <div class="section-head">
+                <div class="section-head-left">
+                  <h2 class="section-title"><span class="cat-dot" style="background:${{meta.color}};width:8px;height:8px"></span>${{escapeHtml(meta.full_label)}}</h2>
+                  <span class="section-kicker">${{escapeHtml(meta.en_kicker)}}</span>
                 </div>
-                ${{sentimentBadge(item.sentiment)}}
+                <span class="section-desc">${{escapeHtml(meta.desc)}}</span>
               </div>
-              <h2 class="card-title">${{escapeHtml(item.title)}}</h2>
-            </div>
-            <div class="card-media">${{renderMedia(item)}}</div>
-            <div class="card-body">
-              <div>
-                <p class="card-summary">${{escapeHtml(item.summary)}}</p>
-                <div class="entity-row" style="margin-top:8px">${{basisHtml}}${{entHtml}}</div>
-              </div>
-              <div class="card-footer">
-                <span>${{sourceText}} · ${{escapeHtml(item.published_display)}}</span>
-                <span class="card-link-hint">原文 ↗</span>
-              </div>
-            </div>
-          </a>`;
-        }}).join("")}}</div>`;
+              <div class="cards-grid">${{group.map(storyCardHtml).join("")}}</div>
+            </section>`;
+          }}).join("");
+          container.innerHTML = heroSectionHtml(lead, brief) + sections;
+        }} else {{
+          container.innerHTML = `<div class="cards-grid">${{filtered.map(storyCardHtml).join("")}}</div>`;
+        }}
+      }} else if (activeView === "split") {{
+        container.innerHTML = `<div class="split-list">${{filtered.map(splitRowHtml).join("")}}</div>`;
       }} else {{
-        container.innerHTML = `<div class="brief-list">${{filtered.map((item) => {{
-          const shockHtml = item.shock_level === "high" ? `<span class="shock-badge">⚡ 高冲击</span>` : "";
-          return `<a class="brief-row" href="${{escapeHtml(item.url)}}" target="_blank" rel="noopener noreferrer">
-            <div class="brief-thumb">${{renderMedia(item)}}</div>
-            <div>
-              <div class="badge-group">
-                <span class="cat-badge" style="${{catBadgeStyle(item.category)}}">${{escapeHtml(item.category_label)}}</span>
-                ${{shockHtml}}
-                ${{sentimentBadge(item.sentiment)}}
-                <span style="font-size:12px;color:var(--ink-muted)">${{escapeHtml(item.source_name)}} · ${{escapeHtml(item.published_display)}}</span>
-              </div>
-              <h2 class="brief-title">${{escapeHtml(item.title)}}</h2>
-              <p class="brief-summary">${{escapeHtml(item.summary)}}</p>
-            </div>
-          </a>`;
-        }}).join("")}}</div>`;
+        container.innerHTML = `<div class="brief-stream">${{filtered.map(briefEntryHtml).join("")}}</div>`;
       }}
     }}
 
+    function syncThemeBtn() {{
+      const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+      const btn = document.getElementById("themeToggleBtn");
+      if (btn) btn.textContent = isDark ? "☀ 纸感" : "☾ 深色";
+      const metaTheme = document.querySelector('meta[name="theme-color"]');
+      if (metaTheme) metaTheme.setAttribute("content", isDark ? "#0F1216" : "#FBF8F3");
+    }}
+
+    document.getElementById("themeToggleBtn").addEventListener("click", () => {{
+      const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      if (next === "dark") document.documentElement.setAttribute("data-theme", "dark");
+      else document.documentElement.removeAttribute("data-theme");
+      try {{ localStorage.setItem("vb_theme", next); }} catch (e) {{}}
+      syncThemeBtn();
+    }});
+    syncThemeBtn();
+
     document.getElementById("catTabs").addEventListener("click", (e) => {{
-      const btn = e.target.closest(".tab");
+      const btn = e.target.closest(".sec-tab");
       if (!btn) return;
-      document.querySelectorAll(".tab").forEach((b) => b.classList.remove("active"));
+      document.querySelectorAll(".sec-tab").forEach((b) => b.classList.remove("active"));
       btn.classList.add("active");
       activeCat = btn.dataset.cat;
       render();
@@ -1081,11 +1723,6 @@ def render_html(
     document.getElementById("shockOnlyBtn").addEventListener("click", (e) => {{
       shockOnly = !shockOnly;
       e.currentTarget.classList.toggle("active", shockOnly);
-      render();
-    }});
-
-    document.getElementById("daysSelect").addEventListener("change", (e) => {{
-      maxDays = Number(e.target.value) || 0;
       render();
     }});
 
@@ -1113,7 +1750,7 @@ def render_html(
       a.click();
       document.body.removeChild(a);
       URL.revokeObjectURL(url);
-      showToast("已导出实证事件底表 CSV（支持 Excel / Stata / Python 直接读取）");
+      showToast("已导出实证事件底表 CSV（支持 Excel / Stata / Python）");
     }});
 
     document.getElementById("copyMdBtn").addEventListener("click", async () => {{
@@ -1129,7 +1766,7 @@ def render_html(
     if (!IS_LOCAL_SERVER) {{
       const rb = document.getElementById("refreshBtn");
       rb.textContent = UPDATE_LABEL;
-      rb.classList.remove("btn-primary");
+      rb.classList.remove("util-btn-accent");
     }}
 
     document.getElementById("refreshBtn").addEventListener("click", async () => {{
@@ -1137,11 +1774,11 @@ def render_html(
       if (!IS_LOCAL_SERVER) {{
         showToast(location.protocol === "file:"
           ? "离线预览：运行 local/本机运行并打开简报.command 可立即抓取最新新闻"
-          : "云端版每天北京时间 08:00 左右自动抓取并发布，如需立即更新可在 GitHub Actions 手动运行");
+          : "云端版每日北京时间 08:00 自动发布，也可在 GitHub Actions 手动运行");
         return;
       }}
       btn.disabled = true;
-      btn.textContent = "正在抓取更新…";
+      btn.textContent = "抓取更新中…";
       try {{
         const res = await fetch("/api/refresh", {{ method: "POST" }});
         if (!res.ok) throw new Error("HTTP " + res.status);
@@ -1150,7 +1787,7 @@ def render_html(
       }} catch (err) {{
         showToast("刷新失败，请检查终端日志");
         btn.disabled = false;
-        btn.textContent = "立即刷新新闻";
+        btn.textContent = "立即刷新";
       }}
     }});
 
@@ -1175,38 +1812,89 @@ def render_fx_csv(series: List[Dict[str, Any]]) -> str:
 
 def render_archive_index(entries: List[Dict[str, Any]]) -> str:
     rows = "\n".join(
-        f'<a class="row" href="{html.escape(e["file"])}"><span class="d">{html.escape(e["date"])}</span>'
-        f'<span class="m">精选 {e["count"]} 条 · ⚡高冲击 {e["high"]} 条</span><span class="go">查看 ↗</span></a>'
+        f'<a class="row" href="{html.escape(e["file"])}">'
+        f'<span class="d">{html.escape(e["date"])}</span>'
+        f'<span class="m">精选 {e["count"]} 条 · ⚡ 高冲击 {e["high"]} 条</span>'
+        f'<span class="go">阅读本期 →</span></a>'
         for e in entries
-    ) or '<p class="empty">暂无存档，系统每天自动生成一期。</p>'
+    ) or '<p class="empty">暂无历史存档，系统每日定时自动生成一期。</p>'
     return f"""<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>往期简报 · {html.escape(COUNTRY_CONFIG['title'])}</title>
+  <script>
+    (function () {{
+      try {{
+        var saved = localStorage.getItem("vb_theme");
+        if (saved === "dark" || (!saved && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches)) {{
+          document.documentElement.setAttribute("data-theme", "dark");
+        }}
+      }} catch (e) {{}}
+    }})();
+  </script>
   <style>
-    body {{ margin: 0; background: #f5f3ee; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; color: #141923; }}
-    header {{ background: #111827; color: #fff; padding: 22px 20px; border-bottom: 3px solid #b91c1c; }}
-    header h1 {{ margin: 0; font-size: 22px; }}
-    header a {{ color: #fbbf24; font-size: 13px; text-decoration: none; }}
-    main {{ max-width: 760px; margin: 0 auto; padding: 18px 16px 40px; display: flex; flex-direction: column; gap: 8px; }}
-    .row {{ display: flex; align-items: center; justify-content: space-between; gap: 10px; background: #fff; border: 1px solid #e4dfd4; border-radius: 12px; padding: 13px 16px; text-decoration: none; color: inherit; }}
-    .row:hover {{ border-color: #cfc7b8; }}
-    .d {{ font-weight: 750; font-size: 15px; }}
-    .m {{ color: #768091; font-size: 13px; flex: 1; }}
-    .go {{ color: #1d4ed8; font-size: 13px; font-weight: 600; }}
-    .empty {{ color: #768091; }}
+    :root {{
+      --bg: #FBF8F3;
+      --surface: #FFFFFF;
+      --ink: #121417;
+      --ink-muted: #6E7683;
+      --rule: #E6DFD3;
+      --rule-strong: #121417;
+      --accent: #990F3D;
+      --font-serif: "Songti SC", "STSong", "Noto Serif SC", Georgia, serif;
+      --font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    }}
+    [data-theme="dark"] {{
+      --bg: #0F1216;
+      --surface: #171B21;
+      --ink: #F3F4F6;
+      --ink-muted: #8A93A2;
+      --rule: #262E3B;
+      --rule-strong: #E5E7EB;
+      --accent: #E85D85;
+    }}
+    * {{ box-sizing: border-box; }}
+    body {{ margin: 0; background: var(--bg); color: var(--ink); font-family: var(--font-sans); line-height: 1.6; }}
+    .wrap {{ max-width: 820px; margin: 0 auto; padding: 24px 20px 60px; }}
+    .top-link {{ display: inline-block; font-size: 13px; color: var(--ink-muted); text-decoration: none; margin-bottom: 14px; }}
+    .top-link:hover {{ color: var(--accent); }}
+    header {{
+      border-top: 2px solid var(--rule-strong);
+      border-bottom: 1px solid var(--rule);
+      padding: 18px 0 16px;
+      margin-bottom: 24px;
+      position: relative;
+    }}
+    header::before {{ content: ""; position: absolute; top: 3px; left: 0; right: 0; height: 1px; background: var(--rule); }}
+    .eyebrow {{ font-size: 11px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); margin-bottom: 5px; }}
+    h1 {{ margin: 0; font-family: var(--font-serif); font-size: 28px; font-weight: 700; }}
+    .list {{ display: flex; flex-direction: column; }}
+    .row {{
+      display: flex; align-items: center; justify-content: space-between; gap: 14px;
+      padding: 15px 16px; text-decoration: none; color: inherit;
+      background: var(--surface); border: 1px solid var(--rule); border-radius: 10px; margin-bottom: 10px;
+      transition: border-color 0.15s ease, transform 0.15s ease;
+    }}
+    .row:hover {{ border-color: var(--accent); transform: translateY(-1px); }}
+    .d {{ font-family: var(--font-serif); font-weight: 700; font-size: 17px; font-variant-numeric: tabular-nums; }}
+    .m {{ color: var(--ink-muted); font-size: 13px; flex: 1; font-variant-numeric: tabular-nums; }}
+    .go {{ color: var(--accent); font-size: 13px; font-weight: 600; }}
+    .empty {{ color: var(--ink-muted); text-align: center; padding: 40px 0; }}
   </style>
 </head>
 <body>
-  <header>
-    <h1>往期简报存档</h1>
-    <a href="../index.html">← 返回最新简报</a>
-  </header>
-  <main>
-    {rows}
-  </main>
+  <div class="wrap">
+    <a class="top-link" href="../index.html">← 返回最新一期简报</a>
+    <header>
+      <div class="eyebrow">ARCHIVE EDITIONS · {html.escape(COUNTRY_CONFIG['title_en'])}</div>
+      <h1>往期简报存档</h1>
+    </header>
+    <main class="list">
+      {rows}
+    </main>
+  </div>
 </body>
 </html>
 """
