@@ -1,29 +1,29 @@
 # 越南金融实证政经简报 (2026-12-01)
-> 更新时间：2026-12-01 20:13 (UTC+8) | 模式：AI 实证提炼 (openai/gpt-4.1-mini) | 本期精选 24 条（高冲击候选 2 条）
+> 更新时间：2026-12-01 22:13 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 0 条）
 
 ## 1. 制度改革与金融监管（5 条）
 
-1. **New Regulations for Casino Business and Management**
-   - The Government promulgated Decree No. 428/2026/ND-CP dated November 30, 2026 on casino business.
-   - 来源：越南政府门户（英文）（12-01 20:11） | 情绪：中性 | 主体：越南国会/立法 | [原文](https://en.baochinhphu.vn/new-regulations-for-casino-business-and-management-111261201093509125.htm)
+1. **越南发布新赌场业务和管理规定**
+   - 越南政府于2026年11月30日发布关于赌场业务的新规定，可能影响相关行业监管和市场预期。
+   - 来源：越南政府门户（英文）（12-01 20:11） | 情绪：中性 | 主体：State Bank of Vietnam (SBV) | [原文](https://en.baochinhphu.vn/new-regulations-for-casino-business-and-management-111261201093509125.htm)
 
-2. **Over 125,000 civil servants join national conference on public sector employment…**
-   - The Politburo on Tuesday organized a national video-conference on public sector employment positions.
-   - 来源：越南政府门户（英文）（12-01 20:11） | 情绪：中性 | 主体：苏林/越共高层 | [原文](https://en.baochinhphu.vn/over-125000-civil-servants-join-national-conference-on-public-sector-employment-positions-111261201093724337.htm)
+2. **越南税务部门转向预填申报表以简化合规**
+   - 越南税务部门正转向数据驱动模式，允许纳税人审查、确认或调整系统生成的税务申报表，简化合规流程。
+   - 来源：VIR（12-01 10:40） | 情绪：中性 | 主体：越南税务部门 | [原文](https://vir.com.vn/vietnam-tax-authorities-to-move-towards-pre-filled-returns-to-ease-compliance-166334.html)
 
-3. **New policies to take effect in December 2026**
-   - These are new policies regarding work permit for foreign workers, administrative penalties for violations in the digital technology sector…
-   - 来源：越南政府门户（英文）（12-01 20:11） | 情绪：中性 | [原文](https://en.baochinhphu.vn/new-policies-to-take-effect-in-december-2026-111261130151742614.htm)
+3. **Vietnam collects $9.2 billion in e-commerce tax revenue by October**
+   - Vietnam collected VND241 trillion ($9.2 billion) in tax revenue from e-commerce activities in the first 10 months of 2026…
+   - 来源：VIR（12-01 10:09） | 情绪：中性 | 主体：VND汇率 | [原文](https://vir.com.vn/vietnam-collects-92-billion-in-e-commerce-tax-revenue-by-october-166326.html)
 
-4. **Viet Nam, Japan step up cooperation in core technology transfer**
-   - Permanent Deputy Prime Minister Pham Gia Tuc has called on Japanese businesses to accelerate the transfer of core technologies to Viet Nam and…
-   - 来源：越南政府门户（英文）（12-01 20:11） | 情绪：偏多 | [原文](https://en.baochinhphu.vn/viet-nam-japan-step-up-cooperation-in-core-technology-transfer-111261201161711838.htm)
+4. **Viet Nam aims to become ASEAN’s data hub by 2030**
+   - Viet Nam aims to become ASEAN's data hub by 2030 and a regional leader in data governance by 2045, according to the Politburo's Conclusion No. 129.
+   - 来源：越南政府门户（英文）（11-30 23:43） | 情绪：中性 | 主体：苏林/越共高层 | [原文](https://en.baochinhphu.vn/viet-nam-aims-to-become-aseans-data-hub-by-2030-11126113010245084.htm)
 
-5. **Vietnam tax authorities to move towards pre-filled returns to ease compliance**
-   - Vietnam's tax authorities are moving towards a data-driven model that could allow taxpayers to review, confirm…
-   - 来源：VIR（12-01 10:40） | 情绪：中性 | [原文](https://vir.com.vn/vietnam-tax-authorities-to-move-towards-pre-filled-returns-to-ease-compliance-166334.html)
+5. **Singaporean Prime Minister Lawrence Wong to visit Viet Nam next week**
+   - Singaporean Prime Minister Lawrence Wong will pay a working visit to Viet Nam on December 3, 2026…
+   - 来源：越南政府门户（英文）（11-30 23:43） | 情绪：中性 | [原文](https://en.baochinhphu.vn/singaporean-prime-minister-lawrence-wong-to-visit-viet-nam-next-week-111261130182645928.htm)
 
-## 2. 国际贸易、关税与供应链（5 条）
+## 2. 国际贸易、关税与供应链（4 条）
 
 1. **Pakistan imposes 17.42% anti-dumping duty on BOPP adhesive tape imports from Vietnam…**
    - National Tariff Commission establishes material injury to domestic manufacturers from dumped imports; duty effective from July 19, 2026…
@@ -33,76 +33,76 @@
    - 【国际贸易、关税与供应链】来自 Sohu 的定向监测线索：涉及 美越关税/USTR，点击可直达原文核查细节。
    - 来源：Sohu（11-30 18:19） | 情绪：偏空 | 主体：美越关税/USTR | [原文](https://news.google.com/rss/articles/CBMijAFBVV95cUxOc0l3NDlvVWFFT3lwWVJ5RzlRNXNfaF92MW1tZkltMWoyNVFLQ08wVHZuMEpTbFBrRWl1dWcxbmJ6d3g2VDhVZDU1aF9DZEV0LVQwd0p6czNGYUpXLTF4b0lBXzNObkkzSEptcWlPVklHdTh5T0RJVTB5MUZCUDhKWk9CZ0ZiRW0xMkV2Vw?oc=5)
 
-3. **Viet Nam emerges as world’s eighth largest chip exporter**
-   - Viet Nam’s position among the world’s largest chip exporters improved from 11th in 2018 to eighth in 2024…
-   - 来源：越南政府门户（英文）（12-01 20:11） | 情绪：中性 | [原文](https://en.baochinhphu.vn/viet-nam-emerges-as-worlds-eighth-largest-chip-exporter-111261201154411955.htm)
+3. **越南推动与日本企业合作五大领域**
+   - 越南政府提议与日本企业加强在高科技、战略基础设施、能源、人力资源和金融等五个领域的合作。
+   - 来源：Dan Tri 财经（12-01 18:56） | 情绪：中性 | 主体：Keidanren | [原文](https://dantri.com.vn/kinh-doanh/thuc-day-5-nhom-noi-dung-hop-tac-voi-cac-doanh-nghiep-nhat-ban-20261201170749905.htm)
 
-4. **Vietnam ranks among world's leading chip exporters**
-   - Despite unpredictable fluctuations in the global market, Vietnam has emerged as one of the world's leading chip exporters.
-   - 来源：VietNamNet（11-30 02:53） | 情绪：中性 | [原文](https://vietnamnet.vn/en/vietnam-ranks-among-world-s-leading-chip-exporters-2580381.html)
+4. **越南将于12月举办第18届并购论坛**
+   - 越南将于12月在胡志明市举办第18届并购论坛，由财政部赞助，预计将吸引大量投资者关注并购机会。
+   - 来源：VIR（12-01 10:23） | 情绪：中性 | 主体：越南 / 胡志明市 | [原文](https://vir.com.vn/the-18th-vietnam-ma-forum-coming-to-ho-chi-minh-city-166333.html)
 
-5. **What Pandora, Lego reveal about Vietnam’s next act for greener, smarter manufacturing**
-   - The Vietnam-Singapore Industrial Park shows Vietnam can serve global manufacturers beyond low costs Read more at The Business Times.
-   - 来源：The Business Times（11-30 01:51） | 情绪：中性 | [原文](https://www.businesstimes.com.sg/international/asean/what-pandora-lego-reveal-about-vietnams-next-act-greener-smarter-manufacturing)
+## 3. 宏观数据与市场分割信号（9 条）
 
-## 3. 宏观数据与市场分割信号（7 条）
-
-1. **Gold prices decline** [高冲击候选]
-   - Vietnam gold prices fell Tuesday morning while global rates inched up, driven by central banks’ purchase.
-   - 来源：VnExpress 财经（12-01 15:30） | 情绪：中性 | 主体：SBV/越南央行 / 越南黄金/SJC / 银行业 | [原文](https://e.vnexpress.net/news/business/markets/gold-prices-decline-5150930.html)
-
-2. **穆迪将越南评级上调至......** [高冲击候选]
-   - 【宏观数据与市场分割信号】来自 新浪网 的定向监测线索：涉及 穆迪/评级机构，具备潜在外生冲击/事件研究关注价值，点击可直达原文核查细节。
-   - 来源：新浪网（11-30 09:31） | 情绪：偏多 | 主体：穆迪/评级机构 | [原文](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBRSXg5akFLRVUwMTdfMXhaLWN5TEtpR2NOUnZyOW5wVVZFbWtaZ3ZVT2tBLTBDQ0RrOHduTEhpRk5FV1lRNzlLaVZQdw?oc=5)
-
-3. **HCMC sees opportunity to regain double-digit growth momentum**
-   - Dony's revenue grew just 6% through the third quarter, but an unexpected major order in the final three months has filled its factory's capacity…
-   - 来源：VnExpress 财经（12-01 11:30） | 情绪：偏多 | 主体：河内/地方宏观 | [原文](https://e.vnexpress.net/news/business/hcmc-sees-opportunity-to-regain-double-digit-growth-momentum-5150590.html)
-
-4. **India And Vietnam to Lead Asia-Pacific Economic Growth in 2027**
+1. **India And Vietnam to Lead Asia-Pacific Economic Growth in 2027**
    - Vietnam and India will emerge as the fastest-growing economies in the Asia-Pacific region in 2027…
    - 来源：Realty Plus（12-01 00:00） | 情绪：偏多 | 主体：穆迪/评级机构 | [原文](https://www.rprealtyplus.com/news-views/india-and-vietnam-to-lead-asia-pacific-economic-growth-in-2027-127954.html)
 
-5. **Dollar slips against dong on black market**
-   - The U.S. dollar fell against the Vietnamese dong on the black market on Monday.
-   - 来源：VnExpress 财经（11-30 18:13） | 情绪：偏空 | 主体：VND汇率 | [原文](https://e.vnexpress.net/news/business/markets/dollar-slips-against-dong-on-black-market-5150626.html)
+2. **Gold prices dip**
+   - Vietnam's gold prices declined on Monday afternoon as the metal headed for its third monthly loss on global markets.
+   - 来源：VnExpress 财经（11-30 18:13） | 情绪：偏空 | 主体：越南黄金/SJC | [原文](https://e.vnexpress.net/news/business/markets/gold-prices-dip-5150600.html)
 
-6. **Vietnam-China JV launches autos factory, starts building chip, robotics plants**
+3. **Vietnam-China JV launches autos factory, starts building chip, robotics plants**
    - 【宏观数据与市场分割信号】来自 Reuters 的定向监测线索：点击可直达原文核查细节。
    - 来源：Reuters（11-30 10:07） | 情绪：中性 | [原文](https://news.google.com/rss/articles/CBMixgFBVV95cUxORHh2X1Q0cG9MMW91ZHVKRHhIWFV2VGFJYXlnUGVZZGNTSWJJSk8zSXlvdzI3N0JYcTRFOWFENUwtSGpFQk5hZEtsLUd4dWVJZkNxVVU2YjR0c25idXN0S1lwcnJFdmdES1Zzc3h3ajdJRU1KbzdRY1hmOTM2amJxSEVXeTNUbHZ3b2Y4TXZuSEljcnQyR0VMNWpmSDlWWEQ1SU1ReG43ZXZHcWgzd1RFTk11aTctODEyY0RVRS1BZXRwSHl4cEE?oc=5)
 
-7. **越南政府总理黎明兴与瓦努阿图总理纳帕特举行会谈**
-   - 11月30日，越南政府总理黎明兴在河内同瓦努阿图总理乔撒姆·纳帕特举行会谈。
-   - 来源：越南政府新闻网（12-01 20:11） | 情绪：中性 | 主体：河内/地方宏观 | [原文](https://cn.baochinhphu.vn/%E8%B6%8A%E5%8D%97%E6%94%BF%E5%BA%9C%E6%80%BB%E7%90%86%E9%BB%8E%E6%98%8E%E5%85%B4%E4%B8%8E%E7%93%A6%E5%8A%AA%E9%98%BF%E5%9B%BE%E6%80%BB%E7%90%86%E7%BA%B3%E5%B8%95%E7%89%B9%E4%B8%BE%E8%A1%8C%E4%BC%9A%E8%B0%88-11626120109211077.htm)
+4. **越南出台多项新政策将于2026年12月生效**
+   - 新政策涉及外国工人工作许可、数字技术领域违规处罚、外汇和反洗钱、公寓楼电动汽车充电等，可能影响市场预期和监管环境。
+   - 来源：越南政府门户（英文）（12-01 20:11） | 情绪：中性 | 主体：State Bank of Vietnam (SBV) | [原文](https://en.baochinhphu.vn/new-policies-to-take-effect-in-december-2026-111261130151742614.htm)
 
-## 4. 政治人事、反腐与治理（2 条）
+5. **越南股市开盘上涨，VN-Index上涨超过23点**
+   - 12月首个交易日，越南股市表现积极，主要由越南航空和银行股带动。尽管如此，三大交易所的成交量仍然较低，不到1.4万亿元。
+   - 来源：Dan Tri 财经（12-01 16:34） | 情绪：偏多 | 主体：VN-Index | [原文](https://dantri.com.vn/kinh-doanh/co-phieu-vua-day-song-vn-index-tang-hon-23-diem-20261201152514814.htm)
 
-1. **To Lam's remarks at national videoconference on completing public sector job position…**
-   - Below are full remarks by General Secretary and President To Lam at the national videoconference on completing the public sector job position system…
-   - 来源：越南政府门户（英文）（12-01 20:11） | 情绪：中性 | 主体：苏林/越共高层 | [原文](https://en.baochinhphu.vn/to-lams-remarks-on-completing-public-sector-job-position-system-111261201160935725.htm)
+6. **Casino entry fees set to more than double for Vietnamese**
+   - A one-day ticket for Vietnamese to enter casinos will cost VND2.5 million (US$96) starting in January 2027, up from the current VND1 million.
+   - 来源：VnExpress 财经（12-01 15:28） | 情绪：中性 | 主体：VND汇率 | [原文](https://e.vnexpress.net/news/business/economy/casino-entry-fees-set-to-more-than-double-for-vietnamese-5150865.html)
 
-2. **Construction Begins In Vietnam On Plant To Process Belarusian Milk**
+7. **Dollar rebounds to 7-week high against dong**
+   - The U.S. dollar continued its recovery on Tuesday, hitting the highest since Oct. 13 against the Vietnamese dong.
+   - 来源：VnExpress 财经（12-01 15:28） | 情绪：偏空 | 主体：VND汇率 | [原文](https://e.vnexpress.net/news/business/markets/dollar-rebounds-to-7-week-high-against-dong-5150937.html)
+
+8. **越南政府总理黎明兴主持仪式 欢迎出席柬老缅越合作峰会的各国领导人**
+   - 11月28日下午，在首都河内国家会议中心，越南政府总理黎明兴主持仪式，欢迎出席第12届柬埔寨、老挝、缅甸和越南合作峰会（CLMV-12）的各国领导人。
+   - 来源：越南政府新闻网（11-30 23:43） | 情绪：偏多 | 主体：河内/地方宏观 | [原文](https://cn.baochinhphu.vn/%E8%B6%8A%E5%8D%97%E6%94%BF%E5%BA%9C%E6%80%BB%E7%90%86%E9%BB%8E%E6%98%8E%E5%85%B4%E4%B8%BB%E6%8C%81%E4%BB%AA%E5%BC%8F%E6%AC%A2%E8%BF%8E%E5%87%BA%E5%B8%AD%E6%9F%AC%E8%80%81%E7%BC%85%E8%B6%8A%E5%90%88%E4%BD%9C%E5%B3%B0%E4%BC%9A%E7%9A%84%E5%90%84%E5%9B%BD%E9%A2%86%E5%AF%BC%E4%BA%BA-116261129002352293.htm)
+
+9. **美元对越南盾在黑市下跌**
+   - 周一，美元在黑市对越南盾下跌。
+   - 来源：VnExpress 财经（11-30 18:13） | 情绪：中性 | 主体：越南盾 | [原文](https://e.vnexpress.net/news/business/markets/dollar-slips-against-dong-on-black-market-5150626.html)
+
+## 4. 政治人事、反腐与治理（1 条）
+
+1. **Lukashenka Flies To Vietnam From Oman**
    - 【政治人事、反腐与治理】来自 REFORM.news 的定向监测线索：点击可直达原文核查细节。
-   - 来源：REFORM.news（12-01 15:32） | 情绪：中性 | [原文](https://news.google.com/rss/articles/CBMilAFBVV95cUxQSUJRVk81eTFpNkduenRWVlpEOEJNSzRzWGRUWUptemxobGVxQWxCbU9oM3lweXdtRlE3a1R1UGlGOHNKQzJlN1JIQ2hKTjgxMW0zUXh5dmlvX25ZdVpfc3FQOVNrMHVfNlVkWnozSmJHUUxOV1A1UjJkcDE1YkxNYlk3ZENHcmFXT2FRc1JiT05sS05Z0gGaAUFVX3lxTE5YckZGVzhSWWpMOVNxRGUyd0JMODQ4U1VadmhtdEp5UnlMa1BpMkMyWGF3WTR0eTRRVk5WRFdBLXE4c0FaTkFmVXpCLTJldEdhSTdYM2VRdmduazdKb0hKVTVuZ185NXdOREp5Qk8xRHlKVGJmNXNCOU4wUTRTa2NHY0gtS0h5OFhhX0RDbVlud0JiM1JOQkdkS0E?oc=5)
+   - 来源：REFORM.news（12-01 13:43） | 情绪：中性 | [原文](https://news.google.com/rss/articles/CBMic0FVX3lxTE44Y0xhZFRLZFJzQkFxT1I0YlFHM0xfdTRqdjlkVVFpUm9kdjBINGp4cWtUaFFXcXlBREdSemtOelVuUUlMSS1TdmFwZVltOHMwQTFtdnNHeXRZWjgyOTlPejRRQkMxYUZhVHVGSzlTWEdVdnPSAXNBVV95cUxOOGNMYWRUS2RSc0JBcU9SNGJRRzNMX3U0anY5ZFVRaVJvZHYwSDRqeHFrVGhRV3F5QURHUnprTnpVblFJTEktU3ZhcGVZbThzMEExbXZzR3l0WVo4Mjk5T3o0UUJDMWFGYVR1Rks5U1hHVXZz?oc=5)
 
 ## 5. 公司信用、银行坏账与治理（5 条）
 
-1. **Bond interest rates paid by Vietnam's leading developer Sun Group approach 15% per year**
-   - Ho Chi Minh City-headquartered Sun Group JSC, one of Vietnam’s leading real estate developers…
-   - 来源：The Investor（12-01 09:38） | 情绪：中性 | 主体：VND汇率 / 河内/地方宏观 | [原文](https://theinvestor.vn/bond-interest-rates-paid-by-vietnams-leading-developer-sun-group-approach-15-per-year-d20555.html)
-
-2. **Nissan to sell Mexico assembly plant to Vietnam EV maker VinFast**
+1. **Nissan to sell Mexico assembly plant to Vietnam EV maker VinFast**
    - 【公司信用、银行坏账与治理】来自 Nikkei Asia 的定向监测线索：涉及 Vingroup/VinFast，点击可直达原文核查细节。
    - 来源：Nikkei Asia（11-30 20:25） | 情绪：中性 | 主体：Vingroup/VinFast | [原文](https://news.google.com/rss/articles/CBMirgFBVV95cUxQalR1anpKYzhkTXpDd0JYdDJqekFJeHM2WmdNeGNseHBuM3dNOG1qX0tsYVdMQURSOHRpSFh0SzNHYkhTVURDMU9HX05wVHB6ajM4cC1URW1PS2dYTmN4ODNmWGQxUFZDc1RHY2M4Zjg3d0E1NlBBQk1GbnVOeTFFbi1vcXlCWmdZbnJ0bVItRHNROHZFZVVaMlBJMHB4WEFoYUxwYU5lWHFYNjlieWc?oc=5)
 
-3. **The 18th Vietnam M&A Forum coming to Ho Chi Minh City**
-   - The Vietnam M&A Forum 2026, organised by VIR under the patronage of the Ministry of Finance, will take place in Ho Chi Minh City on December 2.
-   - 来源：VIR（12-01 10:23） | 情绪：中性 | 主体：河内/地方宏观 | [原文](https://vir.com.vn/the-18th-vietnam-ma-forum-coming-to-ho-chi-minh-city-166333.html)
+2. **越南西贡商业银行获得稳定评级**
+   - 穆迪维持西贡商业银行的存款和发行评级为Ba3，展望评级为稳定，表明该银行在未来12-18个月内的信用状况稳定。
+   - 来源：Dan Tri 财经（12-01 19:34） | 情绪：中性 | 主体：MSB | [原文](https://dantri.com.vn/kinh-doanh/msb-tiep-tuc-duoc-moodys-danh-gia-trien-vong-on-dinh-20261201182337189.htm)
 
-4. **Vietnam conglomerate Thaco accelerates investment, steps up bond fundraising**
-   - With multiple projects underway across industrial manufacturing, transport infrastructure, real estate and agriculture…
-   - 来源：The Investor（12-01 08:49） | 情绪：中性 | [原文](https://theinvestor.vn/vietnam-conglomerate-thaco-accelerates-investment-steps-up-bond-fundraising-d20549.html)
+3. **United Overseas Australia Group expands investment in Vietnam**
+   - Real estate developer United Overseas Australia, through its subsidiary UOA TT Residence JSC (UOATTR)…
+   - 来源：VIR（12-01 10:51） | 情绪：偏多 | [原文](https://www.msn.com/en-sg/money/real-estate/united-overseas-australia-group-expands-investment-in-vietnam/ar-AA2iCn0O)
 
-5. **Vietnam IPO listings rise as Southeast Asian fundraising falls**
-   - Vietnam had seven initial public offerings (IPOs) to November 20, up from two in 2025, Deloitte said…
-   - 来源：Yahoo Finance（11-29 23:05） | 情绪：中性 | [原文](https://finance.yahoo.com/markets/stocks/articles/vietnam-ipo-listings-rise-southeast-230623476.html)
+4. **越南领先开发商Sun集团债券利息率接近15%年利率**
+   - 越南Sun集团五笔债券合计发行3.3万亿越盾，利息率接近15%，反映公司财务压力。
+   - 来源：The Investor（12-01 09:38） | 情绪：中性 | 主体：Sun Group JSC | [原文](https://theinvestor.vn/bond-interest-rates-paid-by-vietnams-leading-developer-sun-group-approach-15-per-year-d20555.html)
+
+5. **越南大型企业Thaco加速投资，加大债券融资力度**
+   - Thaco通过多种渠道筹集资本，涉及工业制造、交通基础设施、房地产和农业等领域。
+   - 来源：The Investor（12-01 08:49） | 情绪：中性 | 主体：Thaco | [原文](https://theinvestor.vn/vietnam-conglomerate-thaco-accelerates-investment-steps-up-bond-fundraising-d20549.html)
