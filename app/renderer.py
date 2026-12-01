@@ -214,6 +214,10 @@ def render_html(
     payload = []
     for a in articles:
         cat = a.get("category") if a.get("category") in CATEGORIES else "macro_market"
+        local_img = (a.get("local_image") or "").strip()
+        img_src = f"{link_prefix}{local_img}" if local_img else (a.get("image_url") or "")
+        direct_url = (a.get("direct_url") or a.get("resolved_url") or a.get("url") or "").strip()
+        body_for_reader = (a.get("body_text") or a.get("raw_summary") or "").strip()[:3200]
         payload.append(
             {
                 "id": a["id"],
@@ -222,11 +226,15 @@ def render_html(
                 "category_full": CATEGORIES[cat]["full_label"],
                 "category_kicker": CATEGORIES[cat]["en_kicker"],
                 "title": a["title"],
+                "raw_title": a.get("raw_title") or "",
                 "summary": a["summary"],
-                "image_url": a.get("image_url") or "",
+                "body_text": body_for_reader,
+                "detail_points": (a.get("detail_points") or [])[:4],
+                "image_url": img_src,
                 "source_name": a["source_name"],
                 "lang": a["lang"],
                 "url": a["url"],
+                "direct_url": direct_url,
                 "published_at": a.get("published_at", ""),
                 "published_display": _format_cn_time(a.get("published_at", "")),
                 "event_date": _format_cn_date(a.get("published_at", "")),
@@ -955,40 +963,71 @@ def render_html(
       backdrop-filter: blur(4px);
     }}
 
-    /* 无图时的极简印刷风格封面 */
-    .mono-cover {{
-      width: 100%;
-      height: 100%;
-      padding: 16px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      background: #1C2026;
-      color: #EFECE6;
-      position: relative;
+    /* 无图快讯：自然纯文字报刊排版（彻底去除突兀大黑块占位） */
+    .story-card.text-only {{
+      background: linear-gradient(180deg, var(--surface) 0%, var(--surface-subtle) 100%);
     }}
 
-    .mono-cover-top {{
-      font-size: 10px;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: #D2C7B5;
-      font-weight: 600;
+    .story-card.text-only .story-content {{
+      padding: 20px 20px 16px;
     }}
 
-    .mono-cover-mid {{
+    .story-card.text-only .story-title {{
       font-family: var(--font-serif);
-      font-size: 20px;
-      font-weight: 700;
-      color: #FFFFFF;
+      font-size: 18.5px;
+      line-height: 1.44;
+      -webkit-line-clamp: 3;
+      margin-bottom: 10px;
     }}
 
-    .mono-cover-bot {{
-      font-size: 11px;
-      color: #A5AEBC;
-      border-top: 1px solid rgba(255, 255, 255, 0.14);
-      padding-top: 6px;
+    .story-card.text-only .story-summary {{
+      font-size: 14px;
+      line-height: 1.7;
+      -webkit-line-clamp: 6;
     }}
+
+    .text-only-kicker {{
+      font-size: 10.5px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      font-weight: 700;
+      margin-bottom: 8px;
+    }}
+
+    .split-card.no-media {{
+      grid-template-columns: 1fr;
+    }}
+
+    .read-inline-btn {{
+      appearance: none;
+      border: 1px solid var(--rule);
+      background: var(--surface-warm);
+      color: var(--ink);
+      padding: 2px 8px;
+      border-radius: 5px;
+      font-size: 11.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+    }}
+
+    .read-inline-btn:hover {{
+      border-color: var(--accent);
+      color: var(--accent);
+      background: var(--accent-soft);
+    }}
+
+    .ext-link {{
+      color: var(--ink-muted);
+      text-decoration: none;
+      font-size: 11.5px;
+      font-weight: 500;
+    }}
+
+    .ext-link:hover {{ color: var(--accent); }}
+
+    .clickable-trigger {{ cursor: pointer; }}
 
     .story-content {{
       padding: 15px 17px 14px;
@@ -1280,6 +1319,183 @@ def render_html(
       opacity: 0.9;
     }}
 
+    /* ---- 9. 免梯子站内精读阅读抽屉 (Reader Modal) ---- */
+    .reader-backdrop {{
+      position: fixed;
+      inset: 0;
+      z-index: 900;
+      background: rgba(15, 18, 22, 0.56);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }}
+
+    .reader-backdrop.open {{ display: flex; }}
+
+    .reader-sheet {{
+      width: 100%;
+      max-width: 740px;
+      max-height: 88vh;
+      background: var(--bg);
+      color: var(--ink);
+      border: 1px solid var(--rule);
+      border-radius: 14px;
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.34);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }}
+
+    .reader-head {{
+      padding: 13px 20px;
+      background: var(--surface);
+      border-bottom: 1px solid var(--rule);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-shrink: 0;
+    }}
+
+    .reader-head-meta {{
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }}
+
+    .reader-head-actions {{
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }}
+
+    .reader-scroll {{
+      padding: 24px 28px 28px;
+      overflow-y: auto;
+      flex: 1;
+    }}
+
+    .reader-title {{
+      margin: 0 0 8px;
+      font-family: var(--font-serif);
+      font-size: clamp(21px, 2.5vw, 27px);
+      font-weight: 700;
+      line-height: 1.35;
+      color: var(--ink);
+    }}
+
+    .reader-raw-title {{
+      margin: 0 0 18px;
+      font-size: 13.5px;
+      line-height: 1.5;
+      color: var(--ink-muted);
+    }}
+
+    .reader-photo {{
+      width: 100%;
+      max-height: 360px;
+      object-fit: cover;
+      border-radius: 10px;
+      border: 1px solid var(--rule);
+      margin-bottom: 20px;
+      display: block;
+    }}
+
+    .reader-brief-box {{
+      background: var(--surface-warm);
+      border-left: 3px solid var(--accent);
+      border-radius: 0 8px 8px 0;
+      padding: 16px 18px;
+      margin-bottom: 22px;
+    }}
+
+    .reader-box-label {{
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }}
+
+    .reader-lead-sum {{
+      margin: 0 0 10px;
+      font-size: 15px;
+      font-weight: 600;
+      line-height: 1.65;
+      color: var(--ink);
+    }}
+
+    .reader-points {{
+      margin: 8px 0 0;
+      padding-left: 18px;
+      color: var(--ink-body);
+      font-size: 14px;
+      line-height: 1.72;
+    }}
+
+    .reader-points li {{ margin-bottom: 6px; }}
+    .reader-points li:last-child {{ margin-bottom: 0; }}
+
+    .reader-orig-section {{
+      border-top: 1px solid var(--rule);
+      padding-top: 18px;
+    }}
+
+    .reader-orig-title {{
+      margin: 0 0 12px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }}
+
+    .reader-orig-para {{
+      margin: 0 0 13px;
+      font-size: 14.5px;
+      line-height: 1.78;
+      color: var(--ink-body);
+    }}
+
+    .reader-orig-empty {{
+      font-size: 13.5px;
+      color: var(--ink-muted);
+      font-style: italic;
+    }}
+
+    .reader-foot {{
+      padding: 12px 20px;
+      background: var(--surface);
+      border-top: 1px solid var(--rule);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      flex-shrink: 0;
+    }}
+
+    .reader-ext-group {{
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      font-size: 12.5px;
+    }}
+
     .toast {{
       position: fixed;
       right: 22px;
@@ -1316,6 +1532,9 @@ def render_html(
       .split-card {{ grid-template-columns: 1fr; gap: 12px; }}
       .brief-stream {{ padding: 6px 16px 12px; }}
       .masthead-util {{ font-size: 12px; }}
+      .reader-backdrop {{ padding: 0; align-items: flex-end; }}
+      .reader-sheet {{ max-height: 92vh; border-radius: 14px 14px 0 0; }}
+      .reader-scroll {{ padding: 18px 18px 24px; }}
     }}
   </style>
 </head>
@@ -1386,6 +1605,21 @@ def render_html(
     </footer>
   </main>
 
+  <div class="reader-backdrop" id="readerModal" role="dialog" aria-modal="true" aria-labelledby="readerTitle">
+    <div class="reader-sheet">
+      <div class="reader-head">
+        <div class="reader-head-meta" id="readerMeta"></div>
+        <div class="reader-head-actions">
+          <button class="util-btn" id="readerPrevBtn" type="button">← 上一篇</button>
+          <button class="util-btn" id="readerNextBtn" type="button">下一篇 →</button>
+          <button class="util-btn util-btn-accent" id="readerCloseBtn" type="button" aria-label="关闭阅读窗">✕ 关闭</button>
+        </div>
+      </div>
+      <div class="reader-scroll" id="readerBody"></div>
+      <div class="reader-foot" id="readerFoot"></div>
+    </div>
+  </div>
+
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script>
@@ -1401,6 +1635,8 @@ def render_html(
     let activeView = "grid";
     let shockOnly = false;
     let keyword = "";
+    let currentFiltered = ARTICLES.slice();
+    let currentReaderId = null;
 
     function escapeHtml(str) {{
       return String(str || "")
@@ -1422,29 +1658,23 @@ def render_html(
       return (CAT_META[cat] && CAT_META[cat].color) || "#990F3D";
     }}
 
-    function monoCoverHtml(item) {{
-      return `<div class="mono-cover" style="border-top:3px solid ${{catColor(item.category)}}">
-        <div class="mono-cover-top">${{escapeHtml(item.category_kicker)}}</div>
-        <div class="mono-cover-mid">${{escapeHtml(item.source_name)}}</div>
-        <div class="mono-cover-bot">${{escapeHtml(item.category_label)}} · ${{escapeHtml(item.event_date)}}</div>
-      </div>`;
-    }}
-
-    window.handleImgError = function(imgEl, id) {{
+    window.handleImgError = function(imgEl) {{
       const wrap = imgEl.parentElement;
-      const item = ARTICLES.find((a) => a.id === id);
-      if (!wrap || !item) return;
-      wrap.innerHTML = monoCoverHtml(item);
+      if (!wrap) return;
+      const card = wrap.closest("article");
+      wrap.remove();
+      if (card) {{
+        if (card.classList.contains("story-card")) card.classList.add("text-only");
+        if (card.classList.contains("split-card")) card.classList.add("no-media");
+      }}
     }};
 
-    function mediaHtml(item, showShockCorner) {{
+    function mediaImgHtml(item, showShockCorner) {{
+      if (!item.image_url) return "";
       const corner = showShockCorner && item.shock_level === "high"
         ? `<span class="media-shock-tag">⚡ 高冲击</span>` : "";
-      if (item.image_url) {{
-        return `<img src="${{escapeHtml(item.image_url)}}" alt="${{escapeHtml(item.title)}}" loading="lazy" referrerpolicy="no-referrer"
-          onerror="handleImgError(this, '${{item.id}}')" />${{corner}}`;
-      }}
-      return monoCoverHtml(item) + corner;
+      return `<img src="${{escapeHtml(item.image_url)}}" alt="${{escapeHtml(item.title)}}" loading="lazy" referrerpolicy="no-referrer"
+        onerror="handleImgError(this)" />${{corner}}`;
     }}
 
     function sentimentHtml(sent) {{
@@ -1455,13 +1685,16 @@ def render_html(
 
     function sourcesFooterRight(item) {{
       const rel = (item.related_sources || []).filter((s) => s && s.source_name && s.url);
+      const readBtn = `<button class="read-inline-btn" data-open="${{escapeHtml(item.id)}}" type="button">站内精读</button>`;
       if (item.source_count > 1 && rel.length > 1) {{
-        const chips = rel.slice(0, 3)
+        const chips = rel.slice(0, 2)
           .map((s) => `<a class="rel-src" href="${{escapeHtml(s.url)}}" target="_blank" rel="noopener noreferrer">${{escapeHtml(s.source_name)}} ↗</a>`)
           .join("");
-        return `<div class="sources-links"><span class="multi-label">同题 ${{item.source_count}} 家</span>${{chips}}</div>`;
+        return `<div class="sources-links">${{readBtn}}<span class="multi-label">同题 ${{item.source_count}} 家</span>${{chips}}</div>`;
       }}
-      return `<a class="read-more" href="${{escapeHtml(item.url)}}" target="_blank" rel="noopener noreferrer">原文 ↗</a>`;
+      const extUrl = item.direct_url || item.url;
+      const tip = extUrl.includes("news.google.com") ? "Google 跳转链接（需海外网络，建议点击站内精读）" : "访问原媒体网页";
+      return `<div class="sources-links">${{readBtn}}<a class="ext-link" href="${{escapeHtml(extUrl)}}" target="_blank" rel="noopener noreferrer" title="${{tip}}">源站 ↗</a></div>`;
     }}
 
     function footerMetaLeft(item) {{
@@ -1473,12 +1706,23 @@ def render_html(
 
     function storyCardHtml(item) {{
       const sent = sentimentHtml(item.sentiment);
-      return `<article class="story-card">
-        <a class="story-media-link" href="${{escapeHtml(item.url)}}" target="_blank" rel="noopener noreferrer">
-          ${{mediaHtml(item, true)}}
-        </a>
+      const hasImg = Boolean(item.image_url);
+      const shockInline = !hasImg && item.shock_level === "high" ? `<span class="shock-txt">⚡ 高冲击</span>` : "";
+      const cardCls = hasImg ? "story-card" : "story-card text-only";
+      const topBorder = hasImg ? "" : ` style="border-top:3px solid ${{catColor(item.category)}}"`;
+      const mediaBlock = hasImg
+        ? `<div class="story-media-link clickable-trigger" data-open="${{escapeHtml(item.id)}}">${{mediaImgHtml(item, true)}}</div>`
+        : "";
+      const textLeadKicker = hasImg ? "" : `<div class="text-only-kicker">${{escapeHtml(item.category_kicker)}}</div>`;
+      const summaryText = (!hasImg && item.detail_points && item.detail_points.length)
+        ? `${{item.summary}} ${{item.detail_points[0]}}`
+        : item.summary;
+
+      return `<article class="${{cardCls}}"${{topBorder}}>
+        ${{mediaBlock}}
         <div class="story-content">
-          <div>
+          <div class="clickable-trigger" data-open="${{escapeHtml(item.id)}}">
+            ${{textLeadKicker}}
             <div class="kicker-row">
               <div class="kicker-left">
                 <span class="cat-dot" style="background:${{catColor(item.category)}}"></span>
@@ -1488,10 +1732,10 @@ def render_html(
                 <span>·</span>
                 <span class="tabular">${{escapeHtml(item.published_display)}}</span>
               </div>
-              <div class="kicker-right">${{sent}}</div>
+              <div class="kicker-right">${{shockInline}}${{sent}}</div>
             </div>
-            <h3 class="story-title"><a href="${{escapeHtml(item.url)}}" target="_blank" rel="noopener noreferrer">${{escapeHtml(item.title)}}</a></h3>
-            <p class="story-summary">${{escapeHtml(item.summary)}}</p>
+            <h3 class="story-title"><a href="#read-${{escapeHtml(item.id)}}" data-open="${{escapeHtml(item.id)}}">${{escapeHtml(item.title)}}</a></h3>
+            <p class="story-summary">${{escapeHtml(summaryText)}}</p>
           </div>
           <div class="story-footer">
             ${{footerMetaLeft(item)}}
@@ -1503,7 +1747,7 @@ def render_html(
 
     function pickHeroAndBrief(list) {{
       if (!list.length) return {{ lead: null, brief: [] }};
-      const isGoodHeroPhoto = (a) => a.image_url && !a.image_url.includes("static-images.vnncdn.net");
+      const isGoodHeroPhoto = (a) => Boolean(a.image_url) && !a.image_url.includes("static-images.vnncdn.net");
       const lead = list.find((a) => a.source_count > 1 && isGoodHeroPhoto(a))
         || list.find((a) => a.shock_level === "high" && isGoodHeroPhoto(a) && a.source_name !== "note")
         || list.find((a) => isGoodHeroPhoto(a) && a.source_name !== "note")
@@ -1530,9 +1774,12 @@ def render_html(
       if (!lead) return "";
       const shockTxt = lead.shock_level === "high" ? `<span class="shock-txt">⚡ 高冲击候选</span>` : "";
       const sent = sentimentHtml(lead.sentiment);
+      const leadMedia = lead.image_url
+        ? `<div class="lead-media-link clickable-trigger" data-open="${{escapeHtml(lead.id)}}">${{mediaImgHtml(lead, false)}}</div>`
+        : "";
       const wibRows = brief.map((item, idx) => {{
         const num = String(idx + 1).padStart(2, "0");
-        return `<li class="wib-item">
+        return `<li class="wib-item clickable-trigger" data-open="${{escapeHtml(item.id)}}">
           <div class="wib-num">${{num}}</div>
           <div>
             <div class="wib-kicker">
@@ -1541,7 +1788,7 @@ def render_html(
               <span>·</span>
               <span>${{escapeHtml(item.source_name)}}</span>
             </div>
-            <h3 class="wib-headline"><a href="${{escapeHtml(item.url)}}" target="_blank" rel="noopener noreferrer">${{escapeHtml(item.title)}}</a></h3>
+            <h3 class="wib-headline"><a href="#read-${{escapeHtml(item.id)}}" data-open="${{escapeHtml(item.id)}}">${{escapeHtml(item.title)}}</a></h3>
             <p class="wib-snippet">${{escapeHtml(item.summary)}}</p>
           </div>
         </li>`;
@@ -1549,11 +1796,9 @@ def render_html(
 
       return `<section class="hero-grid" aria-label="头版焦点与今日速览">
         <article class="lead-card">
-          <a class="lead-media-link" href="${{escapeHtml(lead.url)}}" target="_blank" rel="noopener noreferrer">
-            ${{mediaHtml(lead, false)}}
-          </a>
+          ${{leadMedia}}
           <div class="lead-body">
-            <div>
+            <div class="clickable-trigger" data-open="${{escapeHtml(lead.id)}}">
               <div class="kicker-row">
                 <div class="kicker-left">
                   <span class="cat-dot" style="background:${{catColor(lead.category)}}"></span>
@@ -1567,7 +1812,7 @@ def render_html(
                 </div>
                 <div class="kicker-right">${{shockTxt}}${{sent}}</div>
               </div>
-              <h2 class="lead-title"><a href="${{escapeHtml(lead.url)}}" target="_blank" rel="noopener noreferrer">${{escapeHtml(lead.title)}}</a></h2>
+              <h2 class="lead-title"><a href="#read-${{escapeHtml(lead.id)}}" data-open="${{escapeHtml(lead.id)}}">${{escapeHtml(lead.title)}}</a></h2>
               <p class="lead-summary">${{escapeHtml(lead.summary)}}</p>
             </div>
             <div class="story-footer">
@@ -1589,24 +1834,28 @@ def render_html(
     function splitRowHtml(item) {{
       const shockTxt = item.shock_level === "high" ? `<span class="shock-txt">⚡ 高冲击</span>` : "";
       const sent = sentimentHtml(item.sentiment);
-      return `<article class="split-card">
-        <a class="split-media-link" href="${{escapeHtml(item.url)}}" target="_blank" rel="noopener noreferrer">
-          ${{mediaHtml(item, false)}}
-        </a>
+      const hasImg = Boolean(item.image_url);
+      const mediaBlock = hasImg
+        ? `<div class="split-media-link clickable-trigger" data-open="${{escapeHtml(item.id)}}">${{mediaImgHtml(item, false)}}</div>`
+        : "";
+      return `<article class="split-card${{hasImg ? "" : " no-media"}}">
+        ${{mediaBlock}}
         <div class="split-body">
-          <div class="kicker-row" style="margin-bottom:0">
-            <div class="kicker-left">
-              <span class="cat-dot" style="background:${{catColor(item.category)}}"></span>
-              <span class="cat-name">${{escapeHtml(item.category_label)}}</span>
-              <span>·</span>
-              <span>${{escapeHtml(item.source_name)}}</span>
-              <span>·</span>
-              <span class="tabular">${{escapeHtml(item.published_display)}}</span>
+          <div class="clickable-trigger" data-open="${{escapeHtml(item.id)}}">
+            <div class="kicker-row" style="margin-bottom:4px">
+              <div class="kicker-left">
+                <span class="cat-dot" style="background:${{catColor(item.category)}}"></span>
+                <span class="cat-name">${{escapeHtml(item.category_label)}}</span>
+                <span>·</span>
+                <span>${{escapeHtml(item.source_name)}}</span>
+                <span>·</span>
+                <span class="tabular">${{escapeHtml(item.published_display)}}</span>
+              </div>
+              <div class="kicker-right">${{shockTxt}}${{sent}}</div>
             </div>
-            <div class="kicker-right">${{shockTxt}}${{sent}}</div>
+            <h3 class="split-title"><a href="#read-${{escapeHtml(item.id)}}" data-open="${{escapeHtml(item.id)}}">${{escapeHtml(item.title)}}</a></h3>
+            <p class="split-summary">${{escapeHtml(item.summary)}}</p>
           </div>
-          <h3 class="split-title"><a href="${{escapeHtml(item.url)}}" target="_blank" rel="noopener noreferrer">${{escapeHtml(item.title)}}</a></h3>
-          <p class="split-summary">${{escapeHtml(item.summary)}}</p>
           <div class="split-footer">
             ${{footerMetaLeft(item)}}
             ${{sourcesFooterRight(item)}}
@@ -1622,19 +1871,21 @@ def render_html(
       return `<article class="brief-entry">
         <div class="brief-idx">${{num}}</div>
         <div>
-          <div class="kicker-row" style="margin-bottom:2px">
-            <div class="kicker-left">
-              <span class="cat-dot" style="background:${{catColor(item.category)}}"></span>
-              <span class="cat-name">${{escapeHtml(item.category_label)}}</span>
-              <span>·</span>
-              <span>${{escapeHtml(item.source_name)}}</span>
-              <span>·</span>
-              <span class="tabular">${{escapeHtml(item.published_display)}}</span>
+          <div class="clickable-trigger" data-open="${{escapeHtml(item.id)}}">
+            <div class="kicker-row" style="margin-bottom:2px">
+              <div class="kicker-left">
+                <span class="cat-dot" style="background:${{catColor(item.category)}}"></span>
+                <span class="cat-name">${{escapeHtml(item.category_label)}}</span>
+                <span>·</span>
+                <span>${{escapeHtml(item.source_name)}}</span>
+                <span>·</span>
+                <span class="tabular">${{escapeHtml(item.published_display)}}</span>
+              </div>
+              <div class="kicker-right">${{shockTxt}}${{sent}}</div>
             </div>
-            <div class="kicker-right">${{shockTxt}}${{sent}}</div>
+            <h3 class="brief-entry-title"><a href="#read-${{escapeHtml(item.id)}}" data-open="${{escapeHtml(item.id)}}">${{escapeHtml(item.title)}}</a></h3>
+            <p class="brief-entry-sum">${{escapeHtml(item.summary)}}</p>
           </div>
-          <h3 class="brief-entry-title"><a href="${{escapeHtml(item.url)}}" target="_blank" rel="noopener noreferrer">${{escapeHtml(item.title)}}</a></h3>
-          <p class="brief-entry-sum">${{escapeHtml(item.summary)}}</p>
           <div class="split-footer">
             ${{footerMetaLeft(item)}}
             ${{sourcesFooterRight(item)}}
@@ -1642,6 +1893,113 @@ def render_html(
         </div>
       </article>`;
     }}
+
+    function openReader(id) {{
+      const item = ARTICLES.find((a) => a.id === id);
+      if (!item) return;
+      currentReaderId = id;
+      const modal = document.getElementById("readerModal");
+      const metaEl = document.getElementById("readerMeta");
+      const bodyEl = document.getElementById("readerBody");
+      const footEl = document.getElementById("readerFoot");
+
+      metaEl.innerHTML = `
+        <span class="cat-dot" style="background:${{catColor(item.category)}}"></span>
+        <span class="cat-name">${{escapeHtml(item.category_full)}}</span>
+        <span>·</span>
+        <span>${{escapeHtml(item.source_name)}}</span>
+        <span>·</span>
+        <span class="tabular">${{escapeHtml(item.published_display)}}</span>`;
+
+      const photoHtml = item.image_url
+        ? `<img class="reader-photo" src="${{escapeHtml(item.image_url)}}" alt="${{escapeHtml(item.title)}}" referrerpolicy="no-referrer" onerror="this.remove()" />`
+        : "";
+      const rawTitleHtml = (item.raw_title && item.raw_title.trim() !== item.title.trim())
+        ? `<p class="reader-raw-title">原标题：${{escapeHtml(item.raw_title)}}</p>`
+        : "";
+      const basisLabel = item.summary_basis === "fulltext" ? "基于原文正文提炼 · 免翻墙直读" : "基于公开摘要整理 · 免翻墙直读";
+      const pts = (item.detail_points || []).filter(Boolean);
+      const ptsHtml = pts.length
+        ? `<ul class="reader-points">${{pts.map((p) => `<li>${{escapeHtml(p)}}</li>`).join("")}}</ul>`
+        : "";
+
+      const paras = (item.body_text || "").split(/\\n\\n+/).map((p) => p.trim()).filter(Boolean);
+      const origHtml = paras.length
+        ? paras.map((p) => `<p class="reader-orig-para">${{escapeHtml(p)}}</p>`).join("")
+        : `<p class="reader-orig-empty">该来源 RSS 仅公开了上述标题与摘要，未开放正文抓取；如需查看完整原版报道，可点击下方链接前往原媒体网站。</p>`;
+
+      bodyEl.innerHTML = `
+        <h2 class="reader-title" id="readerTitle">${{escapeHtml(item.title)}}</h2>
+        ${{rawTitleHtml}}
+        ${{photoHtml}}
+        <div class="reader-brief-box">
+          <div class="reader-box-label">
+            <span>中文精读提要</span>
+            <span>${{basisLabel}}</span>
+          </div>
+          <p class="reader-lead-sum">${{escapeHtml(item.summary)}}</p>
+          ${{ptsHtml}}
+        </div>
+        <div class="reader-orig-section">
+          <h3 class="reader-orig-title">原文内容摘录（云端同步抓取）</h3>
+          ${{origHtml}}
+        </div>`;
+
+      const extUrl = item.direct_url || item.url;
+      const isGnews = extUrl.includes("news.google.com");
+      const rel = (item.related_sources || []).filter((s) => s && s.source_name && s.url);
+      const relLinks = rel.length > 1
+        ? rel.map((s) => `<a class="rel-src" href="${{escapeHtml(s.url)}}" target="_blank" rel="noopener noreferrer">${{escapeHtml(s.source_name)}} ↗</a>`).join("")
+        : `<a class="util-btn" href="${{escapeHtml(extUrl)}}" target="_blank" rel="noopener noreferrer">前往 ${{escapeHtml(item.source_name)}} 原网页 ↗</a>`;
+      const vpnHint = isGnews ? `<span style="color:var(--ink-muted);font-size:11.5px">（外链经 Google 跳转，国内直连建议以上方站内内容为准）</span>` : "";
+
+      footEl.innerHTML = `
+        <div class="reader-ext-group">${{relLinks}}${{vpnHint}}</div>
+        <div class="meta-tags">${{footerMetaLeft(item)}}</div>`;
+
+      const idx = currentFiltered.findIndex((a) => a.id === id);
+      document.getElementById("readerPrevBtn").disabled = idx <= 0;
+      document.getElementById("readerNextBtn").disabled = idx < 0 || idx >= currentFiltered.length - 1;
+
+      bodyEl.scrollTop = 0;
+      modal.classList.add("open");
+      document.body.style.overflow = "hidden";
+    }}
+
+    function closeReader() {{
+      document.getElementById("readerModal").classList.remove("open");
+      document.body.style.overflow = "";
+      currentReaderId = null;
+    }}
+
+    function stepReader(delta) {{
+      if (!currentReaderId) return;
+      const idx = currentFiltered.findIndex((a) => a.id === currentReaderId);
+      const next = currentFiltered[idx + delta];
+      if (next) openReader(next.id);
+    }}
+
+    document.getElementById("readerCloseBtn").addEventListener("click", closeReader);
+    document.getElementById("readerPrevBtn").addEventListener("click", () => stepReader(-1));
+    document.getElementById("readerNextBtn").addEventListener("click", () => stepReader(1));
+    document.getElementById("readerModal").addEventListener("click", (e) => {{
+      if (e.target === e.currentTarget) closeReader();
+    }});
+    document.addEventListener("keydown", (e) => {{
+      if (!currentReaderId) return;
+      if (e.key === "Escape") closeReader();
+      else if (e.key === "ArrowLeft") stepReader(-1);
+      else if (e.key === "ArrowRight") stepReader(1);
+    }});
+
+    document.getElementById("feedContainer").addEventListener("click", (e) => {{
+      const ext = e.target.closest("a.rel-src, a.ext-link");
+      if (ext) return;
+      const trigger = e.target.closest("[data-open]");
+      if (!trigger) return;
+      e.preventDefault();
+      openReader(trigger.getAttribute("data-open"));
+    }});
 
     function render() {{
       const q = keyword.trim().toLowerCase();
@@ -1652,6 +2010,7 @@ def render_html(
         const hay = `${{a.title}} ${{a.summary}} ${{a.source_name}} ${{a.category_full}} ${{(a.entities || []).join(" ")}}`.toLowerCase();
         return hay.includes(q);
       }});
+      currentFiltered = filtered;
 
       const container = document.getElementById("feedContainer");
       if (!ARTICLES.length) {{

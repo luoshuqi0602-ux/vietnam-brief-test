@@ -19,12 +19,17 @@ if str(APP_DIR) not in sys.path:
     sys.path.insert(0, str(APP_DIR))
 
 from config import CATEGORIES, CATEGORY_ORDER, COUNTRY_CONFIG, DISPLAY
-from fetcher import enrich_candidates_for_ai, enrich_missing_images, fetch_vietnam_news
+from fetcher import (
+    enrich_candidates_for_ai,
+    enrich_curated_for_reader,
+    fetch_vietnam_news,
+    localize_curated_images,
+)
 from indicators import fetch_vcb_fx
 from notifier import send_notifications
 from renderer import write_outputs
 from storage import NewsStore
-from summarizer import get_llm_config, load_dotenv, summarize_articles
+from summarizer import generate_reader_details, get_llm_config, load_dotenv, summarize_articles
 from datetime import datetime, timedelta, timezone
 
 BASE_DIR = APP_DIR.parent
@@ -149,15 +154,40 @@ def run_pipeline(*, limit: int = 24, include_vi: bool = False, notify: bool = Fa
             limit=limit, include_vi_without_llm=include_vi, llm_enabled=llm_enabled, issue_date=issue_date
         )
 
-        missing = [a for a in curated if not a.get("image_url")]
-        if missing:
-            found = enrich_missing_images(missing)
-            store.update_images(found)
+        reader_info = enrich_curated_for_reader(curated)
+        if reader_info:
+            store.update_article_enrichment(reader_info)
             for a in curated:
-                if a["id"] in found:
-                    a["image_url"] = found[a["id"]]
-        with_img = sum(1 for a in curated if a.get("image_url"))
-        print(f"[4/6] 真实配图补全: {with_img}/{len(curated)} 张卡片带原文配图")
+                info = reader_info.get(a["id"])
+                if not info:
+                    continue
+                if info.get("resolved_url"):
+                    a["resolved_url"] = info["resolved_url"]
+                    a["direct_url"] = info["resolved_url"]
+                if info.get("body_text") and len(info["body_text"]) >= len(a.get("body_text") or ""):
+                    a["body_text"] = info["body_text"]
+                    a["summary_basis"] = info.get("summary_basis", a.get("summary_basis", "snippet"))
+                if info.get("image_url") and (not a.get("image_url") or info.get("overwrite_image")):
+                    a["image_url"] = info["image_url"]
+
+        local_imgs = localize_curated_images(curated, OUTPUT_DIR / "images")
+        for a in curated:
+            loc = local_imgs.get(a["id"], "")
+            a["local_image"] = loc
+            if not loc:
+                # 无法下载有效图片时清空，前端自然展示纯文字报刊卡片而非裂图/黑框
+                a["image_url"] = ""
+        with_img = sum(1 for a in curated if a.get("local_image"))
+        print(f"[4/6] 配图本地缓存与直链补全: {with_img}/{len(curated)} 张卡片已缓存高清配图到 output/images/")
+
+        if llm_enabled:
+            detail_map = generate_reader_details(curated, llm_cfg=llm_cfg)
+            if detail_map:
+                store.save_detail_points(detail_map)
+                for a in curated:
+                    if a["id"] in detail_map:
+                        a["detail_points"] = detail_map[a["id"]]
+                print(f"      -> 已为 {len(detail_map)} 篇入选报道生成免翻墙站内中文精读要点")
 
         if not store.fx_recently_fetched(minutes=10):
             snap = fetch_vcb_fx()

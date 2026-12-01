@@ -12,6 +12,7 @@ import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
+from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
 from urllib.parse import parse_qs, urljoin, urlparse
 
@@ -102,8 +103,7 @@ def _upgrade_image_url(url: str) -> str:
         url = url.replace("/thumb_w/100/", "/thumb_w/800/")
     elif "cdnchinhphu.vn/thumb_w/200/" in url:
         url = url.replace("/thumb_w/200/", "/thumb_w/800/")
-    if "static-images.vnncdn.net" in url:
-        url = re.sub(r"width=\d+", "width=800", url)
+    # 注意：static-images.vnncdn.net 携带基于 width 的 &s= 签名，切勿改写 width 否则会 403
     # Bing 新闻缩略图支持按尺寸输出高清图
     if "bing.com/th" in url and "w=" not in url:
         url += "&w=800&h=450&c=14"
@@ -323,8 +323,8 @@ _BOILERPLATE_MARKERS = (
 )
 
 
-def _extract_body_from_html(page: str, max_chars: int = 1200) -> str:
-    """轻量零依赖正文抽取：优先 <article>/<main> 内实质段落，兜底 og:description。"""
+def _extract_body_from_html(page: str, max_chars: int = 3200) -> str:
+    """轻量零依赖正文抽取：优先 <article>/<main> 内实质段落并保留分段，兜底 og:description。"""
     cleaned = re.sub(r"<(script|style|noscript|nav|header|footer|aside)[^>]*>.*?</\1>", " ", page, flags=re.S | re.I)
 
     scope = cleaned
@@ -338,18 +338,18 @@ def _extract_body_from_html(page: str, max_chars: int = 1200) -> str:
     total = 0
     for m in re.finditer(r"<p\b[^>]*>(.*?)</p>", scope, flags=re.S | re.I):
         text = _clean_html(m.group(1))
-        if len(text) < 40:
+        if len(text) < 35:
             continue
         low = text.lower()
         if any(b in low for b in _BOILERPLATE_MARKERS):
             continue
         paras.append(text)
-        total += len(text)
+        total += len(text) + 2
         if total >= max_chars:
             break
 
     if paras:
-        return " ".join(paras)[:max_chars].strip()
+        return "\n\n".join(paras)[:max_chars].strip()
 
     # 兜底提取 og:description / meta description
     for pat in (
@@ -366,13 +366,13 @@ def _extract_body_from_html(page: str, max_chars: int = 1200) -> str:
     return ""
 
 
-def fetch_article_page_info(url: str, timeout: int = 7) -> Dict[str, str]:
-    """单次抓取原文页面，同时提取 og:image 与文章正文（Google News 跳转页跳过正文抓取）。"""
+def fetch_article_page_info(url: str, timeout: int = 8, max_chars: int = 3200) -> Dict[str, str]:
+    """单次抓取原文页面，同时提取 og:image 与多段文章正文（Google News 跳转页跳过正文抓取）。"""
     out = {"image_url": "", "body_text": "", "summary_basis": "snippet"}
     if not url or "news.google.com" in url:
         return out
     try:
-        data, ctype = _http_get(url, timeout=timeout, max_bytes=450_000)
+        data, ctype = _http_get(url, timeout=timeout, max_bytes=520_000)
     except Exception:
         return out
     if "html" not in (ctype or "").lower():
@@ -392,14 +392,14 @@ def fetch_article_page_info(url: str, timeout: int = 7) -> Dict[str, str]:
                 out["image_url"] = img
                 break
 
-    body = _extract_body_from_html(page, max_chars=1200)
+    body = _extract_body_from_html(page, max_chars=max_chars)
     if body:
         out["body_text"] = body
         out["summary_basis"] = "fulltext" if len(body) >= 220 else "snippet"
     return out
 
 
-def fetch_og_image(url: str, timeout: int = 7) -> str:
+def fetch_og_image(url: str, timeout: int = 8) -> str:
     """访问原文页面提取 og:image / twitter:image 作为真实新闻配图（Google News 跳转链接跳过）。"""
     return fetch_article_page_info(url, timeout=timeout)["image_url"]
 
@@ -425,28 +425,215 @@ def enrich_candidates_for_ai(items: List[Dict[str, Any]], max_workers: int = 8, 
     return found
 
 
-def bing_lookup_image(title: str) -> str:
-    """Google News 条目无法直接取原文配图：用标题在 Bing News 检索同一报道，借用其新闻配图。"""
+def bing_lookup_article(title: str) -> Dict[str, str]:
+    """用标题在 Bing News 检索同题报道，同时提取真实原网站直链、高清缩略图与简介。"""
     from urllib.parse import urlencode
 
+    out = {"url": "", "image_url": "", "snippet": ""}
+    if not title:
+        return out
     is_zh = bool(re.search(r"[\u4e00-\u9fff]", title))
     params = {"q": title[:120], "format": "rss"}
-    params.update({"setlang": "zh-Hans", "cc": "CN"} if is_zh else {"setlang": "en-US", "cc": "US"})
+    # cn.bing.com (cc=CN) 不支持新闻 RSS XML，中文检索使用 zh-HK 市场
+    params.update({"setlang": "zh-Hans", "cc": "HK", "mkt": "zh-HK"} if is_zh else {"setlang": "en-US", "cc": "US", "mkt": "en-US"})
     try:
         data, _ = _http_get("https://www.bing.com/news/search?" + urlencode(params), timeout=8)
         root = ET.fromstring(data)
     except Exception:
-        return ""
+        return out
     for item in root.findall(".//item")[:6]:
         cand = _clean_html(item.findtext("title") or "")
-        if _title_similarity(cand, title) < 0.45:
+        if _title_similarity(cand, title) < 0.42:
             continue
+        link = (item.findtext("link") or "").strip()
+        real_url = parse_qs(urlparse(link).query).get("url", [""])[0] or link
+        if real_url and "bing.com/news/apiclick" not in real_url:
+            out["url"] = real_url
+        desc = _clean_html(item.findtext("description") or "")
+        if desc and len(desc) >= 24:
+            out["snippet"] = desc
         for child in item:
             if child.tag.split("}")[-1] == "Image" and (child.text or "").startswith("http"):
                 img = _upgrade_image_url(child.text)
                 if img:
-                    return img
-    return ""
+                    out["image_url"] = img
+                    break
+        if out["url"] or out["image_url"]:
+            return out
+    return out
+
+
+def bing_lookup_image(title: str) -> str:
+    """用标题在 Bing News 检索同题报道配图。"""
+    return bing_lookup_article(title)["image_url"]
+
+
+def _is_broken_vnn_img(img_url: str) -> bool:
+    return bool(img_url and "static-images.vnncdn.net" in img_url and "width=800" in img_url)
+
+
+def _enrich_single_curated_for_reader(article: Dict[str, Any]) -> Dict[str, str]:
+    """为入选当期简报的单条新闻补齐：真实原站直链、多段原文正文与有效高清配图。"""
+    url = article.get("direct_url") or article.get("resolved_url") or article.get("url") or ""
+    img_url = article.get("image_url") or ""
+    body_text = article.get("body_text") or ""
+    basis = article.get("summary_basis") or "snippet"
+    resolved_url = article.get("resolved_url") or ""
+    overwrite_img = False
+    raw_title = article.get("raw_title") or article.get("title") or ""
+
+    if "news.google.com" in url:
+        looked = bing_lookup_article(raw_title)
+        if looked.get("url"):
+            resolved_url = looked["url"]
+            url = resolved_url
+        if not img_url and looked.get("image_url"):
+            img_url = looked["image_url"]
+        if not body_text and looked.get("snippet"):
+            body_text = looked["snippet"]
+
+    broken_vnn = _is_broken_vnn_img(img_url)
+    need_page = (
+        ("news.google.com" not in url)
+        and (
+            not body_text
+            or len(body_text) < 220
+            or "\n\n" not in body_text
+            or not img_url
+            or broken_vnn
+        )
+    )
+    if need_page and url:
+        info = fetch_article_page_info(url, timeout=8, max_chars=3200)
+        if info.get("body_text") and len(info["body_text"]) >= len(body_text):
+            body_text = info["body_text"]
+            basis = info.get("summary_basis", basis)
+        if info.get("image_url") and (not img_url or broken_vnn):
+            img_url = info["image_url"]
+            overwrite_img = broken_vnn
+
+    if (not img_url or broken_vnn) and not overwrite_img:
+        bing_img = bing_lookup_image(raw_title)
+        if bing_img:
+            img_url = bing_img
+            overwrite_img = broken_vnn
+
+    return {
+        "resolved_url": resolved_url,
+        "image_url": img_url,
+        "body_text": body_text,
+        "summary_basis": basis,
+        "overwrite_image": "1" if overwrite_img else "",
+    }
+
+
+def enrich_curated_for_reader(curated: List[Dict[str, Any]], max_workers: int = 6) -> Dict[str, Dict[str, str]]:
+    """并发补齐当期 24 条入选新闻的直链、多段正文与有效配图，支持站内免梯子阅读。"""
+    found: Dict[str, Dict[str, str]] = {}
+    if not curated:
+        return found
+    with ThreadPoolExecutor(max_workers=max_workers) as pool:
+        futs = {pool.submit(_enrich_single_curated_for_reader, a): a["id"] for a in curated}
+        for fut in as_completed(futs):
+            aid = futs[fut]
+            try:
+                found[aid] = fut.result()
+            except Exception:
+                continue
+    return found
+
+
+def _detect_image_ext(data: bytes, ctype: str) -> Optional[str]:
+    low = (ctype or "").lower()
+    if data[:3] == b"\xff\xd8\xff":
+        return "jpg"
+    if data[:8] == b"\x89PNG\r\n\x1a\n":
+        return "png"
+    if data[:4] == b"RIFF" and data[8:12] == b"WEBP":
+        return "webp"
+    if data[:6] in (b"GIF87a", b"GIF89a"):
+        return "gif"
+    if "jpeg" in low or "jpg" in low:
+        return "jpg"
+    if "png" in low:
+        return "png"
+    if "webp" in low:
+        return "webp"
+    return None
+
+
+def _download_single_image(article: Dict[str, Any], images_dir: Path) -> str:
+    aid = article["id"]
+    for ext in ("jpg", "png", "webp", "gif"):
+        existing = images_dir / f"{aid}.{ext}"
+        if existing.exists() and existing.stat().st_size >= 1500:
+            return f"images/{aid}.{ext}"
+
+    img_url = (article.get("image_url") or "").strip()
+    if not img_url or not img_url.startswith("http"):
+        return ""
+
+    page_url = article.get("direct_url") or article.get("resolved_url") or article.get("url") or ""
+    parsed_page = urlparse(page_url) if page_url else None
+    referer = f"{parsed_page.scheme}://{parsed_page.netloc}/" if (parsed_page and parsed_page.netloc and "google.com" not in parsed_page.netloc) else ""
+
+    headers = {
+        "User-Agent": USER_AGENT,
+        "Accept": "image/avif,image/webp,image/apng,image/*,*/*;q=0.8",
+    }
+    if referer:
+        headers["Referer"] = referer
+
+    try:
+        req = urllib.request.Request(img_url, headers=headers)
+        with urllib.request.urlopen(req, timeout=8) as resp:
+            ctype = resp.headers.get("Content-Type", "")
+            data = resp.read(1_800_000)
+    except Exception:
+        return ""
+
+    if len(data) < 1500:
+        return ""
+    ext = _detect_image_ext(data, ctype)
+    if not ext:
+        return ""
+
+    out_path = images_dir / f"{aid}.{ext}"
+    out_path.write_bytes(data)
+    return f"images/{aid}.{ext}"
+
+
+def localize_curated_images(
+    curated: List[Dict[str, Any]],
+    images_dir: Path,
+    *,
+    max_workers: int = 6,
+    keep_days: int = 14,
+) -> Dict[str, str]:
+    """将当期入选新闻配图下载缓存到 output/images/，免梯子秒开并彻底消除外链 403/裂图。"""
+    images_dir.mkdir(parents=True, exist_ok=True)
+    # 清理超过 keep_days 天的旧图缓存，避免仓库持续膨胀
+    cutoff_ts = time.time() - keep_days * 86400
+    for old in images_dir.iterdir():
+        if old.is_file():
+            try:
+                if old.stat().st_mtime < cutoff_ts:
+                    old.unlink()
+            except OSError:
+                pass
+
+    results: Dict[str, str] = {}
+    if not curated:
+        return results
+    with ThreadPoolExecutor(max_workers=max_workers) as pool:
+        futs = {pool.submit(_download_single_image, a, images_dir): a["id"] for a in curated}
+        for fut in as_completed(futs):
+            aid = futs[fut]
+            try:
+                results[aid] = fut.result()
+            except Exception:
+                results[aid] = ""
+    return results
 
 
 def _find_image_for(article: Dict[str, Any]) -> str:

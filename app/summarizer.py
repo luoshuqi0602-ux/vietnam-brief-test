@@ -708,3 +708,148 @@ def summarize_articles(
         results[a["id"]] = process_heuristic(a)
 
     return results
+
+
+def _call_llm_reader_batch(cfg: Dict[str, Any], batch: List[Dict[str, Any]]) -> Dict[str, List[str]]:
+    """针对当期入选卡片提取 3–4 条基于原文的中文精读要点（供站内免梯子阅读窗展示）。"""
+    payload_items = []
+    for idx, a in enumerate(batch):
+        text = (a.get("body_text") or a.get("raw_summary") or "").strip()
+        payload_items.append(
+            {
+                "idx": idx,
+                "title_zh": a.get("title") or a.get("raw_title") or "",
+                "source": a.get("source_name") or "",
+                "text": text[:2200],
+            }
+        )
+
+    system_prompt = f"""你是金融实证研究编辑。请根据每条新闻的原文内容 `text`，为读者整理 3–4 条中文精读要点（用于免翻墙站内阅读窗，帮助研究者不必点开外网即可掌握核心细节）。
+
+硬性要求：
+1. 输入有 N 条，输出 items 数组必须按 idx 0..N-1 原样返回全部 N 条。
+2. 每条输出 `points`（字符串数组，2–4 条，每条 35–85 字），分别覆盖：核心事件/政策细节、关键主体与数据、时间节点、以及对市场/行业/制度的潜在影响。
+3. **严禁编造原文中未出现的任何数字、百分比、金额、日期或人名**；如果原文内容较短，仅提炼 2 条确凿事实，切勿扩写猜测。
+4. 专有名词参考术语表：
+{VIETNAM_GLOSSARY}
+
+只输出合法 JSON：
+{{"items": [{{"idx": 0, "points": ["要点1...", "要点2...", "要点3..."]}}]}}
+"""
+    body = {
+        "model": cfg["model"],
+        "temperature": 0.1,
+        "max_tokens": 1600,
+        "response_format": {"type": "json_object"},
+        "messages": [
+            {"role": "system", "content": system_prompt},
+            {"role": "user", "content": json.dumps({"articles": payload_items}, ensure_ascii=False)},
+        ],
+    }
+    url = f"{cfg['base_url']}/chat/completions"
+
+    def _post(req_body: Dict[str, Any]) -> Dict[str, Any]:
+        req = urllib.request.Request(
+            url,
+            data=json.dumps(req_body).encode("utf-8"),
+            headers={
+                "Content-Type": "application/json",
+                "Authorization": f"Bearer {cfg['api_key']}",
+            },
+            method="POST",
+        )
+        with urllib.request.urlopen(req, timeout=50) as resp:
+            return json.loads(resp.read().decode("utf-8"))
+
+    try:
+        raw = _post(body)
+    except urllib.error.HTTPError as e:
+        err_body = e.read().decode("utf-8", errors="ignore")[:240]
+        if e.code == 400 and ("response_format" in err_body.lower() or "json" in err_body.lower()):
+            body.pop("response_format", None)
+            raw = _post(body)
+        else:
+            raise RuntimeError(f"LLM reader HTTP {e.code}: {err_body}") from e
+
+    content = raw["choices"][0]["message"]["content"].strip()
+    content = re.sub(r"^```(?:json)?\s*|\s*```$", "", content, flags=re.S).strip()
+    parsed = json.loads(content)
+    if isinstance(parsed, dict):
+        raw_items = parsed.get("items")
+        items = raw_items if isinstance(raw_items, list) else ([parsed] if "points" in parsed else [])
+    elif isinstance(parsed, list):
+        items = parsed
+    else:
+        items = []
+
+    out: Dict[str, List[str]] = {}
+    for pos, entry in enumerate(items):
+        if not isinstance(entry, dict):
+            continue
+        target = None
+        if "idx" in entry:
+            try:
+                i = int(entry["idx"])
+                if 0 <= i < len(batch):
+                    target = batch[i]
+            except (TypeError, ValueError):
+                pass
+        if target is None and pos < len(batch) and len(items) == len(batch):
+            target = batch[pos]
+        if target is None:
+            continue
+
+        pts = entry.get("points")
+        if not isinstance(pts, list):
+            continue
+        src_text = f"{target.get('raw_title', '')} {target.get('raw_summary', '')} {target.get('body_text', '')}"
+        cleaned_pts: List[str] = []
+        for p in pts[:4]:
+            s = str(p).strip()
+            if len(s) < 12 or not re.search(r"[\u4e00-\u9fff]", s):
+                continue
+            s_clean, _ = verify_and_clean_numbers(
+                s,
+                src_text,
+                published_at=target.get("published_at", ""),
+                fallback_title="",
+            )
+            if s_clean and len(s_clean) >= 12 and s_clean not in cleaned_pts:
+                cleaned_pts.append(s_clean)
+        if cleaned_pts:
+            out[target["id"]] = cleaned_pts
+    return out
+
+
+def generate_reader_details(
+    articles: List[Dict[str, Any]],
+    llm_cfg: Optional[Dict[str, Any]] = None,
+) -> Dict[str, List[str]]:
+    """为当期 24 条入选新闻生成基于原文的中文精读要点（已缓存的自动跳过）。"""
+    if not llm_cfg or not articles:
+        return {}
+    targets = [
+        a for a in articles
+        if not (a.get("detail_points")) and len((a.get("body_text") or a.get("raw_summary") or "").strip()) >= 60
+    ]
+    if not targets:
+        return {}
+
+    min_interval = float(llm_cfg.get("min_interval", 0.0))
+    last_call = 0.0
+    results: Dict[str, List[str]] = {}
+
+    for i in range(0, len(targets), 3):
+        batch = targets[i : i + 3]
+        wait = min_interval - (time.time() - last_call)
+        if wait > 0:
+            time.sleep(wait)
+        try:
+            last_call = time.time()
+            res = _call_llm_reader_batch(llm_cfg, batch)
+            results.update(res)
+        except Exception as e:
+            print(f"[WARN] 站内精读要点批次生成失败（跳过该批）: {str(e)[:160]}")
+            if any(k in str(e) for k in ("401", "403", "429", "quota")):
+                break
+    return results

@@ -38,7 +38,9 @@ CREATE TABLE IF NOT EXISTS articles (
     entities_json TEXT DEFAULT '[]',
     first_shown_date TEXT DEFAULT NULL,
     body_text TEXT DEFAULT '',
-    summary_basis TEXT DEFAULT 'snippet'
+    summary_basis TEXT DEFAULT 'snippet',
+    detail_zh TEXT DEFAULT '',
+    resolved_url TEXT DEFAULT ''
 );
 
 CREATE INDEX IF NOT EXISTS idx_articles_published ON articles(published_at DESC);
@@ -66,6 +68,8 @@ MIGRATION_COLUMNS = [
     ("first_shown_date", "TEXT DEFAULT NULL"),  # 首次出现在某一期简报的日期（北京时间），用于“每期只放新增”
     ("body_text", "TEXT DEFAULT ''"),
     ("summary_basis", "TEXT DEFAULT 'snippet'"),  # fulltext | snippet
+    ("detail_zh", "TEXT DEFAULT ''"),             # JSON list of grounded Chinese key-points for in-site reader
+    ("resolved_url", "TEXT DEFAULT ''"),          # 解包后的真实原网站直链（替代 news.google.com 跳转链接）
 ]
 
 
@@ -221,6 +225,12 @@ class NewsStore:
                 d[field_out] = json.loads(d.get(field_in) or "[]")
             except json.JSONDecodeError:
                 d[field_out] = []
+        try:
+            raw_pts = json.loads(d.get("detail_zh") or "[]")
+            d["detail_points"] = [str(x).strip() for x in raw_pts if str(x).strip()] if isinstance(raw_pts, list) else []
+        except json.JSONDecodeError:
+            d["detail_points"] = []
+        d["direct_url"] = (d.get("resolved_url") or "").strip() or d["url"]
         d["policy_flag"] = bool(d.get("policy_flag"))
         return d
 
@@ -476,15 +486,37 @@ class NewsStore:
                 body = info.get("body_text") or ""
                 basis = info.get("summary_basis") or "snippet"
                 img = info.get("image_url") or ""
+                resolved = info.get("resolved_url") or ""
+                overwrite_img = bool(info.get("overwrite_image"))
                 if body:
                     conn.execute(
                         "UPDATE articles SET body_text = ?, summary_basis = ? WHERE id = ?",
                         (body, basis, aid),
                     )
-                if img:
+                if resolved:
                     conn.execute(
-                        "UPDATE articles SET image_url = ? WHERE id = ? AND (image_url IS NULL OR image_url = '')",
-                        (img, aid),
+                        "UPDATE articles SET resolved_url = ? WHERE id = ?",
+                        (resolved, aid),
+                    )
+                if img:
+                    if overwrite_img:
+                        conn.execute("UPDATE articles SET image_url = ? WHERE id = ?", (img, aid))
+                    else:
+                        conn.execute(
+                            "UPDATE articles SET image_url = ? WHERE id = ? AND (image_url IS NULL OR image_url = '')",
+                            (img, aid),
+                        )
+
+    def save_detail_points(self, mapping: Dict[str, List[str]]) -> None:
+        if not mapping:
+            return
+        with self._connect() as conn:
+            for aid, pts in mapping.items():
+                clean = [str(p).strip() for p in (pts or []) if str(p).strip()]
+                if clean:
+                    conn.execute(
+                        "UPDATE articles SET detail_zh = ? WHERE id = ?",
+                        (json.dumps(clean, ensure_ascii=False), aid),
                     )
 
     # ---------------- 汇率日度快照 ----------------

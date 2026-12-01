@@ -121,6 +121,30 @@ class FetcherTests(unittest.TestCase):
             fetcher._is_empirical_worthy(src, "Stavian inaugurates industrial cluster in Hung Yen", "", "VnExpress")
         )
 
+    def test_vnn_signed_image_not_mutated_and_local_cache(self):
+        vnn_url = "https://static-images.vnncdn.net/vps/a.jpg?width=260&s=VALID_SIG"
+        self.assertEqual(fetcher._upgrade_image_url(vnn_url), vnn_url)
+        fake_jpg = b"\xff\xd8\xff\xe0" + b"0" * 2048
+
+        class _FakeResp:
+            headers = {"Content-Type": "image/jpeg"}
+            def read(self, n=-1):
+                return fake_jpg
+            def __enter__(self):
+                return self
+            def __exit__(self, *a):
+                return False
+
+        with tempfile.TemporaryDirectory() as tmp:
+            img_dir = Path(tmp) / "images"
+            with mock.patch("urllib.request.urlopen", return_value=_FakeResp()):
+                cached = fetcher.localize_curated_images(
+                    [{"id": "abc123", "url": "https://vietnamnet.vn/x", "image_url": vnn_url}],
+                    img_dir,
+                )
+            self.assertEqual(cached["abc123"], "images/abc123.jpg")
+            self.assertTrue((img_dir / "abc123.jpg").exists())
+
 
 class SummarizerTests(unittest.TestCase):
     def _a(self, title, hint="mixed", lang="en"):
@@ -266,7 +290,10 @@ class EndToEndOfflineTests(unittest.TestCase):
             self.assertIn("USD/VND", html_text)
             self.assertIn("WORLD IN BRIEF", html_text)
             self.assertIn("今日速览", html_text)
-            self.assertIn("<article class=\"story-card\"", html_text)
+            self.assertIn("story-card text-only", html_text)
+            self.assertIn("readerModal", html_text)
+            self.assertIn("站内精读", html_text)
+            self.assertNotIn("mono-cover", html_text)
             self.assertIn("rel-src", html_text)
             self.assertIn("Bloomberg", html_text)
             self.assertIn("新浪财经", html_text)
