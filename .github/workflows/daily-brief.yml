@@ -11,7 +11,6 @@ permissions:
   contents: write   # 把每日数据库、CSV 底表与往期存档提交回仓库，持续沉淀历史
   pages: write      # 发布到 GitHub Pages
   id-token: write   # GitHub Pages 部署所需
-  models: read      # 使用 GitHub Models 免费 AI 做中文翻译与摘要（无需额外 API Key）
 
 concurrency:
   group: daily-brief
@@ -38,12 +37,18 @@ jobs:
 
       - name: 抓取新闻、AI 中文提炼、生成网页并推送
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
-          # ---- 以下全部可选：在仓库 Settings → Secrets and variables → Actions 中添加即可启用 ----
+          # ---- 免费/低成本 AI 接口（任选其一填入 GitHub Secrets 即可自动开启全中文提炼）----
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          SILICONFLOW_API_KEY: ${{ secrets.SILICONFLOW_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          DASHSCOPE_API_KEY: ${{ secrets.DASHSCOPE_API_KEY }}
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
           LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
           LLM_MODEL: ${{ secrets.LLM_MODEL }}
+          # ---- 以下推送渠道全部可选 ----
           FEISHU_WEBHOOK: ${{ secrets.FEISHU_WEBHOOK }}
           FEISHU_SECRET: ${{ secrets.FEISHU_SECRET }}
           WECOM_WEBHOOK: ${{ secrets.WECOM_WEBHOOK }}

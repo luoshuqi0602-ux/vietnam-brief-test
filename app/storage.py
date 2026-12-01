@@ -132,7 +132,7 @@ class NewsStore:
                     """
                     SELECT * FROM articles
                     WHERE processed = 0 OR processed_mode != 'llm'
-                    ORDER BY published_at DESC
+                    ORDER BY CASE WHEN first_shown_date IS NOT NULL THEN 1 ELSE 0 END DESC, published_at DESC
                     LIMIT ?
                     """,
                     (limit,),

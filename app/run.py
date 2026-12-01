@@ -91,7 +91,7 @@ def run_pipeline(*, limit: int = 24, include_vi: bool = False, notify: bool = Fa
         llm_model = llm_cfg["model"] if llm_cfg else ""
 
         print(
-            f"[1/6] 模式检测: {'AI 中文提炼模式 (' + llm_cfg['provider'] + ' · ' + llm_model + ')' if llm_enabled else '零密钥直出模式（配置 .env 或部署到 GitHub 云端后自动开启全中文 AI 提炼）'}"
+            f"[1/6] 模式检测: {'AI 中文提炼模式 (' + llm_cfg['provider'] + ' · ' + llm_model + ')' if llm_enabled else '零密钥直出模式（配置 GEMINI_API_KEY / SILICONFLOW_API_KEY / LLM_API_KEY 后开启全中文 AI 提炼）'}"
         )
 
         raw_items, source_report = fetch_vietnam_news(llm_enabled=llm_enabled, include_vi=include_vi)

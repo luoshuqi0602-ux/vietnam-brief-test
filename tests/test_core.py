@@ -133,12 +133,28 @@ class SummarizerTests(unittest.TestCase):
         with mock.patch.dict("os.environ", {}, clear=True):
             self.assertIsNone(summarizer.get_llm_config())
 
-    def test_github_models_autodetect_in_actions(self):
-        env = {"GITHUB_ACTIONS": "true", "GITHUB_TOKEN": "t"}
-        with mock.patch.dict("os.environ", env, clear=True):
+    def test_free_providers_autodetect(self):
+        # GitHub Models 已停服：仅存在 GITHUB_ACTIONS + GITHUB_TOKEN 时不应启用 AI
+        with mock.patch.dict("os.environ", {"GITHUB_ACTIONS": "true", "GITHUB_TOKEN": "t"}, clear=True):
+            self.assertIsNone(summarizer.get_llm_config())
+
+        # Google Gemini 免费版（AIza 前缀单密钥自动识别）
+        with mock.patch.dict("os.environ", {"LLM_API_KEY": "AIzaSyTest123"}, clear=True):
             cfg = summarizer.get_llm_config()
-        self.assertEqual(cfg["base_url"], summarizer.GITHUB_MODELS_BASE)
-        self.assertGreater(cfg["min_interval"], 0)
+        self.assertEqual(cfg["base_url"], "https://generativelanguage.googleapis.com/v1beta/openai")
+        self.assertEqual(cfg["model"], "gemini-flash-latest")
+        self.assertGreaterEqual(cfg["min_interval"], 5.0)
+
+        # 硅基流动免费模型（SILICONFLOW_API_KEY 单密钥自动识别）
+        with mock.patch.dict("os.environ", {"SILICONFLOW_API_KEY": "sk-sf-test"}, clear=True):
+            cfg = summarizer.get_llm_config()
+        self.assertEqual(cfg["base_url"], "https://api.siliconflow.cn/v1")
+        self.assertEqual(cfg["model"], "Qwen/Qwen2.5-7B-Instruct")
+
+        # Groq 免费版（gsk_ 前缀单密钥自动识别）
+        with mock.patch.dict("os.environ", {"LLM_API_KEY": "gsk_test123"}, clear=True):
+            cfg = summarizer.get_llm_config()
+        self.assertEqual(cfg["base_url"], "https://api.groq.com/openai/v1")
 
 
 class EndToEndOfflineTests(unittest.TestCase):

@@ -39,62 +39,137 @@ def load_dotenv(env_path: Path) -> None:
             os.environ[key] = val
 
 
-GITHUB_MODELS_BASE = "https://models.github.ai/inference"
-
-
 def get_llm_config() -> Optional[Dict[str, Any]]:
-    """检测可用的大模型：优先自定义 Key；其次 GitHub Models（云端 Actions 自带免费额度，本地可用 PAT）。"""
-    api_key = (
-        os.environ.get("LLM_API_KEY")
-        or os.environ.get("DEEPSEEK_API_KEY")
-        or os.environ.get("OPENAI_API_KEY")
-        or os.environ.get("DASHSCOPE_API_KEY")
-        or ""
-    ).strip()
-
+    """检测可用的 OpenAI 兼容大模型（支持单密钥零配置自动识别免费与低成本接口）。"""
+    llm_key = os.environ.get("LLM_API_KEY", "").strip()
     base_url = os.environ.get("LLM_BASE_URL", "").strip()
     model = os.environ.get("LLM_MODEL", "").strip()
+    max_items = int(AI_SETTINGS.get("max_items_per_run", 96))
 
-    if not api_key and base_url and ("localhost" in base_url or "127.0.0.1" in base_url):
-        api_key = "ollama"
-
-    if not api_key:
-        # GitHub Models：GitHub Actions 中使用自带 GITHUB_TOKEN（需 models: read 权限）；本地可在 .env 填 GITHUB_MODELS_TOKEN
-        gh_token = os.environ.get("GITHUB_MODELS_TOKEN", "").strip()
-        if not gh_token and os.environ.get("GITHUB_ACTIONS") == "true":
-            gh_token = os.environ.get("GITHUB_TOKEN", "").strip()
-        if gh_token:
+    # 1. 显式指定了 LLM_API_KEY + LLM_BASE_URL（自定义接口）
+    if llm_key and base_url:
+        low_url = base_url.lower()
+        if "siliconflow" in low_url:
             return {
-                "api_key": gh_token,
-                "base_url": GITHUB_MODELS_BASE,
-                "model": os.environ.get("GITHUB_MODELS_MODEL", AI_SETTINGS.get("github_models_model", "openai/gpt-4.1-mini")).strip(),
-                "provider": "GitHub Models",
-                "min_interval": 4.5,  # 免费额度约 15 次/分钟，留足余量
-                "max_items": int(AI_SETTINGS.get("max_items_per_run", 96)),  # 每次最多 AI 加工条数，控制每日免费额度
-                "batch_size": 8,
+                "api_key": llm_key,
+                "base_url": base_url.rstrip("/"),
+                "model": model or "Qwen/Qwen2.5-7B-Instruct",
+                "provider": "SiliconFlow (免费模型)",
+                "min_interval": 2.5,
+                "max_items": max_items,
+                "batch_size": 6,
             }
-        return None
+        return {
+            "api_key": llm_key,
+            "base_url": base_url.rstrip("/"),
+            "model": model or "gpt-4o-mini",
+            "provider": "自定义接口",
+            "min_interval": 0.0,
+            "max_items": max_items,
+            "batch_size": 6,
+        }
 
-    if not base_url:
-        if os.environ.get("DEEPSEEK_API_KEY"):
-            base_url = "https://api.deepseek.com/v1"
-            model = model or "deepseek-chat"
-        elif os.environ.get("DASHSCOPE_API_KEY"):
-            base_url = "https://dashscope.aliyuncs.com/compatible-mode/v1"
-            model = model or "qwen-plus"
-        else:
-            base_url = "https://api.openai.com/v1"
-            model = model or "gpt-4o-mini"
+    # 2. Google Gemini 免费版（AI Studio，Key 以 AIza 开头或设置 GEMINI_API_KEY）
+    gemini_key = os.environ.get("GEMINI_API_KEY", "").strip() or (llm_key if llm_key.startswith("AIza") else "")
+    if gemini_key:
+        return {
+            "api_key": gemini_key,
+            "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
+            "model": model or AI_SETTINGS.get("default_gemini_model", "gemini-flash-latest"),
+            "provider": "Google Gemini (Free)",
+            "min_interval": 5.5,  # 控制在 10–15 RPM 免费限速以内
+            "max_items": max_items,
+            "batch_size": 8,
+        }
 
-    return {
-        "api_key": api_key,
-        "base_url": base_url.rstrip("/"),
-        "model": model or "gpt-4o-mini",
-        "provider": "自定义接口",
-        "min_interval": 0.0,
-        "max_items": 120,
-        "batch_size": 6,
-    }
+    # 3. 硅基流动 SiliconFlow 免费模型（国内手机号注册免绑卡）
+    sf_key = os.environ.get("SILICONFLOW_API_KEY", "").strip()
+    if sf_key:
+        return {
+            "api_key": sf_key,
+            "base_url": (base_url or "https://api.siliconflow.cn/v1").rstrip("/"),
+            "model": model or "Qwen/Qwen2.5-7B-Instruct",
+            "provider": "SiliconFlow (免费模型)",
+            "min_interval": 2.5,
+            "max_items": max_items,
+            "batch_size": 6,
+        }
+
+    # 4. Groq 免费版（Key 以 gsk_ 开头或设置 GROQ_API_KEY）
+    groq_key = os.environ.get("GROQ_API_KEY", "").strip() or (llm_key if llm_key.startswith("gsk_") else "")
+    if groq_key:
+        return {
+            "api_key": groq_key,
+            "base_url": "https://api.groq.com/openai/v1",
+            "model": model or "llama-3.3-70b-versatile",
+            "provider": "Groq (Free)",
+            "min_interval": 3.5,
+            "max_items": max_items,
+            "batch_size": 6,
+        }
+
+    # 5. OpenRouter 免费模型（Key 以 sk-or- 开头或设置 OPENROUTER_API_KEY）
+    or_key = os.environ.get("OPENROUTER_API_KEY", "").strip() or (llm_key if llm_key.startswith("sk-or-") else "")
+    if or_key:
+        return {
+            "api_key": or_key,
+            "base_url": "https://openrouter.ai/api/v1",
+            "model": model or "meta-llama/llama-3.3-70b-instruct:free",
+            "provider": "OpenRouter",
+            "min_interval": 3.5,
+            "max_items": min(max_items, 80),
+            "batch_size": 6,
+        }
+
+    # 6. 其他低成本/付费 OpenAI 兼容接口与本地 Ollama
+    deepseek_key = os.environ.get("DEEPSEEK_API_KEY", "").strip()
+    if deepseek_key:
+        return {
+            "api_key": deepseek_key,
+            "base_url": (base_url or "https://api.deepseek.com/v1").rstrip("/"),
+            "model": model or "deepseek-chat",
+            "provider": "DeepSeek",
+            "min_interval": 0.0,
+            "max_items": max_items,
+            "batch_size": 6,
+        }
+
+    dashscope_key = os.environ.get("DASHSCOPE_API_KEY", "").strip()
+    if dashscope_key:
+        return {
+            "api_key": dashscope_key,
+            "base_url": (base_url or "https://dashscope.aliyuncs.com/compatible-mode/v1").rstrip("/"),
+            "model": model or "qwen-plus",
+            "provider": "通义千问 DashScope",
+            "min_interval": 0.0,
+            "max_items": max_items,
+            "batch_size": 6,
+        }
+
+    openai_key = os.environ.get("OPENAI_API_KEY", "").strip() or llm_key
+    if openai_key:
+        return {
+            "api_key": openai_key,
+            "base_url": (base_url or "https://api.openai.com/v1").rstrip("/"),
+            "model": model or "gpt-4o-mini",
+            "provider": "OpenAI",
+            "min_interval": 0.0,
+            "max_items": max_items,
+            "batch_size": 6,
+        }
+
+    if base_url and ("localhost" in base_url or "127.0.0.1" in base_url):
+        return {
+            "api_key": "ollama",
+            "base_url": base_url.rstrip("/"),
+            "model": model or "qwen2.5:7b",
+            "provider": "本地 Ollama",
+            "min_interval": 0.0,
+            "max_items": max_items,
+            "batch_size": 6,
+        }
+
+    return None
 
 
 def _trim_text(text: str, max_chars: int) -> str:
@@ -282,11 +357,15 @@ def _call_llm_batch(cfg: Dict[str, str], batch: List[Dict[str, Any]]) -> Dict[st
         raw = _post(body)
     except urllib.error.HTTPError as e:
         err_body = e.read().decode("utf-8", errors="ignore")[:300]
-        if e.code == 400 and "response_format" in err_body:
+        err_low = err_body.lower()
+        if e.code == 400 and ("response_format" in err_low or "json" in err_low):
             body.pop("response_format", None)
             raw = _post(body)
         else:
             raise RuntimeError(f"LLM API HTTP {e.code}: {err_body}") from e
+
+    if not isinstance(raw, dict) or not raw.get("choices"):
+        raise RuntimeError(f"LLM API 返回非预期结构: {str(raw)[:200]}")
 
     content = raw["choices"][0]["message"]["content"].strip()
     content = re.sub(r"^```(?:json)?\s*|\s*```$", "", content, flags=re.S).strip()
@@ -357,9 +436,25 @@ def summarize_articles(
         wait = min_interval - (time.time() - last_call)
         if wait > 0:
             time.sleep(wait)
-        try:
-            last_call = time.time()
-            batch_res = _call_llm_batch(llm_cfg, batch)
+
+        batch_res = None
+        last_err = None
+        for attempt in range(2):
+            try:
+                last_call = time.time()
+                batch_res = _call_llm_batch(llm_cfg, batch)
+                break
+            except Exception as e:
+                last_err = e
+                msg = str(e)
+                is_rate_limit = "429" in msg or "RateLimit" in msg or "RESOURCE_EXHAUSTED" in msg
+                if is_rate_limit and attempt == 0:
+                    print("[WARN] 触发免费接口频率限制 (429)，等待 12 秒后重试一次...")
+                    time.sleep(12)
+                    continue
+                break
+
+        if batch_res is not None:
             llm_quota_left -= len(batch)
             for a in batch:
                 item = batch_res.get(a["id"])
@@ -367,10 +462,14 @@ def summarize_articles(
                     results[a["id"]] = item
                 else:
                     results[a["id"]] = process_heuristic(a)
-        except Exception as e:
-            msg = str(e)
+        else:
+            msg = str(last_err)
             print(f"[WARN] AI 批次调用失败（自动回退规则模式）: {msg[:200]}")
-            if "429" in msg or "RateLimit" in msg or "quota" in msg.lower() or "401" in msg or "403" in msg:
+            fatal_markers = (
+                "429", "RateLimit", "RESOURCE_EXHAUSTED", "quota",
+                "401", "403", "API key", "INVALID_ARGUMENT", "model_not_found", "Model Not Found",
+            )
+            if any(m.lower() in msg.lower() for m in fatal_markers):
                 llm_disabled = True
             for a in batch:
                 results[a["id"]] = process_heuristic(a)

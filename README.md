@@ -4,7 +4,7 @@
 
 - **运行方式**：GitHub Actions 定时任务 + GitHub Pages，不需要服务器，不依赖个人电脑
 - **更新频率**：每天北京时间约 08:00，也可随时手动运行
-- **AI 中文提炼**：默认使用 GitHub Models（GitHub 自带的模型服务，公开仓库在免费额度内），也可替换为任意 OpenAI 兼容接口
+- **AI 中文提炼**：零配置支持免费大模型接口（Google Gemini AI Studio 免费版、硅基流动免费 Qwen 模型、Groq 免费版），也可随时切换为 DeepSeek / 通义千问 / OpenAI 等任意 OpenAI 兼容接口
 
 ## 文档
 
