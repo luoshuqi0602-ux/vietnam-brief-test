@@ -55,9 +55,9 @@ def get_llm_config() -> Optional[Dict[str, Any]]:
                 "base_url": base_url.rstrip("/"),
                 "model": model or "Qwen/Qwen2.5-7B-Instruct",
                 "provider": "SiliconFlow (免费模型)",
-                "min_interval": 2.5,
+                "min_interval": 1.2,
                 "max_items": max_items,
-                "batch_size": 6,
+                "batch_size": 4,
             }
         return {
             "api_key": llm_key,
@@ -66,7 +66,7 @@ def get_llm_config() -> Optional[Dict[str, Any]]:
             "provider": "自定义接口",
             "min_interval": 0.0,
             "max_items": max_items,
-            "batch_size": 6,
+            "batch_size": 4,
         }
 
     # 2. Google Gemini 免费版（AI Studio，Key 以 AIza 开头或设置 GEMINI_API_KEY）
@@ -79,7 +79,7 @@ def get_llm_config() -> Optional[Dict[str, Any]]:
             "provider": "Google Gemini (Free)",
             "min_interval": 5.5,  # 控制在 10–15 RPM 免费限速以内
             "max_items": max_items,
-            "batch_size": 8,
+            "batch_size": 6,
         }
 
     # 3. 硅基流动 SiliconFlow 免费模型（国内手机号注册免绑卡）
@@ -90,9 +90,9 @@ def get_llm_config() -> Optional[Dict[str, Any]]:
             "base_url": (base_url or "https://api.siliconflow.cn/v1").rstrip("/"),
             "model": model or "Qwen/Qwen2.5-7B-Instruct",
             "provider": "SiliconFlow (免费模型)",
-            "min_interval": 2.5,
+            "min_interval": 1.2,
             "max_items": max_items,
-            "batch_size": 6,
+            "batch_size": 4,
         }
 
     # 4. Groq 免费版（Key 以 gsk_ 开头或设置 GROQ_API_KEY）
@@ -212,7 +212,7 @@ def _classify_empirical_heuristic(article: Dict[str, Any]) -> Tuple[bool, str, i
         scores["trade_fdi"] += 4
     if any(k in title_low for k in ["amends law", "land law", "decree", "rules take effect", "work permit", "死刑", "立法", "央行"]):
         scores["policy_reg"] += 4
-    if any(k in title_low for k in ["novaland", "vingroup", "divests", "bond", "npl", "bad debt", "scb", "van thinh phat"]):
+    if any(k in title_low for k in ["novaland", "vingroup", "divests", "bond", "npl", "bad debt", "scb", "van thinh phat", "lpbank", "land auction", "land bank", "sunshine group"]):
         scores["corp_credit"] += 4
     if any(k in title_low for k in ["gold", "dong", "black market", "gdp", "grdp", "jpmorgan", "moody", "vn指数", "超配", "评级"]):
         scores["macro_market"] += 4
@@ -291,46 +291,184 @@ def process_heuristic(article: Dict[str, Any]) -> Dict[str, Any]:
     }
 
 
+_EN_WORD_NUMS = {
+    "one": "1", "two": "2", "three": "3", "four": "4", "five": "5",
+    "six": "6", "seven": "7", "eight": "8", "nine": "9", "ten": "10",
+    "eleven": "11", "twelve": "12", "first": "1", "second": "2", "third": "3",
+}
+
+
+def _norm_num(tok: str) -> str:
+    tok = tok.strip()
+    if "." in tok:
+        tok = tok.rstrip("0").rstrip(".")
+    return tok.lstrip("0") or "0"
+
+
+def _extract_grounded_numbers(source_text: str, published_at: str = "") -> set:
+    """从原文标题、简介/正文与发布日期中提取可溯源的数字集合（含中英文万/亿单位换算）。"""
+    src = f"{source_text or ''} {(published_at or '')[:10]}"
+    # 去掉千分位逗号 (30,000 -> 30000) 及越语千分位小数点 (1.000 USD / 3.300 tỷ -> 1000 / 3300)
+    normalized = re.sub(r"(?<=\d),(?=\d{3}\b)", "", src)
+    normalized = re.sub(r"(?<=\d)\.(?=\d{3}(?:\b|[^\d]))", "", normalized)
+
+    allowed = set()
+    for m in re.finditer(r"\d+(?:\.\d+)?", normalized):
+        raw = m.group(0)
+        n = _norm_num(raw)
+        allowed.add(n)
+        try:
+            val = float(raw)
+        except ValueError:
+            continue
+        # 常见中英文单位换算：30,000 -> 3万；120,000 -> 12万；14.4m -> 1440万；25bn -> 250亿
+        if val >= 10000:
+            allowed.add(_norm_num(f"{val / 10000:.4f}"))
+        if val >= 1000:
+            allowed.add(_norm_num(f"{val / 1000:.4f}"))
+        # 小数取整近似（如 10.26% -> 10%）
+        allowed.add(str(int(val)))
+        allowed.add(str(round(val)))
+
+    # 显式 million/billion/trillion 与中文万/亿换算
+    for m in re.finditer(r"(\d+(?:\.\d+)?)\s*(million|mn|m\b|billion|bn|b\b|trillion|tn)", normalized, flags=re.I):
+        val = float(m.group(1))
+        unit = m.group(2).lower()
+        if unit in ("million", "mn", "m"):
+            allowed.add(_norm_num(f"{val * 100:.2f}"))  # 万
+            allowed.add(_norm_num(f"{val / 100:.4f}"))  # 亿
+        elif unit in ("billion", "bn", "b"):
+            allowed.add(_norm_num(f"{val * 10:.2f}"))  # 亿
+            allowed.add(_norm_num(f"{val * 100000:.0f}"))
+        elif unit in ("trillion", "tn"):
+            allowed.add(_norm_num(f"{val:.2f}"))  # 万亿
+
+    low = src.lower()
+    for w, d in _EN_WORD_NUMS.items():
+        if re.search(rf"\b{w}\b", low):
+            allowed.add(d)
+    # 英文月份缩写映射到数字月份（Nov -> 11）
+    months = {"jan": "1", "feb": "2", "mar": "3", "apr": "4", "may": "5", "jun": "6",
+              "jul": "7", "aug": "8", "sep": "9", "oct": "10", "nov": "11", "dec": "12"}
+    for mname, mnum in months.items():
+        if re.search(rf"\b{mname}[a-z]*\b", low):
+            allowed.add(mnum)
+    return allowed
+
+
+def _find_ungrounded_numbers(summary: str, allowed: set) -> List[str]:
+    """检测中文摘要里所有无法在原文数字集合中找到依据的数字/百分比。"""
+    cleaned = re.sub(r"(?<=\d),(?=\d{3}\b)", "", summary or "")
+    bad: List[str] = []
+    for m in re.finditer(r"(\d+(?:\.\d+)?)(%?)", cleaned):
+        raw, pct = m.group(1), m.group(2)
+        n = _norm_num(raw)
+        # 单位数非百分比（如“5大支柱”“2大方向”）放行；凡 >=2 位、带小数、或带百分号必须溯源
+        if not pct and "." not in raw and len(n) < 2:
+            continue
+        if n not in allowed:
+            bad.append(raw + pct)
+    return bad
+
+
+def verify_and_clean_numbers(
+    summary_zh: str,
+    source_text: str,
+    published_at: str = "",
+    fallback_title: str = "",
+) -> Tuple[str, bool]:
+    """数字核对与清洗：剔除原文中不存在的编造日期或统计数字，返回 (清洗后摘要, 是否100%可溯源)。"""
+    text = (summary_zh or "").strip()
+    if not text:
+        return text, True
+    allowed = _extract_grounded_numbers(source_text, published_at)
+    bad = _find_ungrounded_numbers(text, allowed)
+    if not bad:
+        return text, True
+
+    # 1. 优先剔除模型常顺手编造的“YYYY年M月D日 / M月D日”时间前缀
+    def _strip_bad_date(match: re.Match) -> str:
+        chunk = match.group(0)
+        return "" if _find_ungrounded_numbers(chunk, allowed) else chunk
+
+    cleaned = re.sub(r"(?:于|截至|在)?\d{4}年\d{1,2}月\d{1,2}日(?:起)?", _strip_bad_date, text)
+    cleaned = re.sub(r"(?:于|截至|在)?\d{1,2}月\d{1,2}日(?:起)?", _strip_bad_date, cleaned)
+    cleaned = re.sub(r"^[,，、；;\s]+", "", cleaned).strip()
+    if not _find_ungrounded_numbers(cleaned, allowed) and len(cleaned) >= 12:
+        return cleaned, True
+
+    # 2. 按分句剔除含未溯源数字的句子
+    clauses = [c.strip() for c in re.split(r"[。；;]", cleaned) if c.strip()]
+    safe_clauses = [c for c in clauses if not _find_ungrounded_numbers(c, allowed)]
+    if safe_clauses:
+        rebuilt = "。".join(safe_clauses) + "。"
+        if len(rebuilt) >= 14 and not _find_ungrounded_numbers(rebuilt, allowed):
+            return rebuilt, True
+
+    # 3. 实在无法安全剥离时，回退至可验证的安全句式（确保 0 编造数字）
+    if fallback_title and not _find_ungrounded_numbers(fallback_title, allowed):
+        return f"{fallback_title}，具体细节与最新进展请查阅原文报道。", True
+    stripped = re.sub(r"\d+(?:\.\d+)?%?", "相关", cleaned)
+    return stripped, not bool(_find_ungrounded_numbers(stripped, allowed))
+
+
 def _call_llm_batch(cfg: Dict[str, str], batch: List[Dict[str, Any]]) -> Dict[str, Dict[str, Any]]:
-    payload_items = [
-        {
-            "id": a["id"],
-            "source": a["source_name"],
-            "lang": a["lang"],
-            "title": a["raw_title"],
-            "snippet": (a["raw_summary"] or "")[:400],
-        }
-        for a in batch
-    ]
+    payload_items = []
+    for idx, a in enumerate(batch):
+        _, rule_cat, _, _, _, _, _, _ = _classify_empirical_heuristic(a)
+        detail = (a.get("body_text") or a.get("raw_summary") or "").strip()
+        combined = a["raw_title"].strip()
+        if detail and detail[:30].lower() not in combined.lower():
+            combined = f"{combined} — {detail[:650]}"
+        payload_items.append(
+            {
+                "idx": idx,
+                "source": a["source_name"],
+                "lang": a["lang"],
+                "rule_hint": rule_cat,
+                "text": combined[:850],
+            }
+        )
 
     system_prompt = f"""你是服务于金融实证（Empirical Finance）研究团队的越南情报分析师。
-你的任务是将输入的多语种（中文/英文/越文）越南新闻，按金融实证价值筛选、分类并提炼为统一中文卡片与结构化事件数据。
+请对输入的 articles 数组（共 N 条，idx 为 0..N-1）逐条处理并输出合法 JSON。
 
-请严格遵守以下规则：
-1. 严格过滤噪音：纯礼宾外交（欢迎仪式、礼节性会见、贺电、夫人访问）、软广获奖、体育娱乐、行情报价页、非越南无关报道，一律设 is_relevant = false。
-2. category 只能是以下 5 选 1：
-   - "policy_reg"（制度改革与金融监管：FTSE/MSCI升级、预资金/FOL/KRX、央行利率与信贷配额、土地法/信贷法/财税立法）
-   - "political_gov"（政局人事与反腐治理：高层及省市人事更迭、反腐与政商关联案件、部委合并改革、国企股份化）
-   - "trade_fdi"（贸易关税与供应链：美越关税/反倾销/转口审查、市场经济地位、大型 FDI/半导体/制造供应链、CPTPP）
-   - "macro_market"（宏观数据与市场摩擦：GDP/CPI/PMI、金价溢价、黑市与官方汇率价差、外资流向、主权/股市评级）
-   - "corp_credit"（公司信用与银行风险：企业债违约/展期、地产债、银行不良率 NPL/重组、核心上市公司资本运作与治理）
-3. title_zh：精炼中文短标题（14–28 字），直指核心事实或政策变动，不带媒体名。
-4. summary_zh：1–2 行极简中文总结（45–75 字），说清“关键变动/数据 + 潜在金融或经济影响”，严禁编造原文未出现的数字。
-5. shock_level：评估作为事件研究（Event Study）或准自然实验（DID）外生冲击的候选程度，只能是 "high" / "medium" / "low"。
-6. sentiment："positive" / "neutral" / "negative"，sentiment_score 在 -1.0 到 1.0 之间（从市场/经济预期角度）。
-7. policy_flag：是否涉及法规/政策/关税/监管规则变动（true / false）。
-8. entities：提取 1–3 个核心主体或代码（如 ["SBV", "VN-Index", "Novaland"]）。
-9. importance：1–5 整数。
-10. 专有名词参考术语表：
+硬性要求：
+1. 输入有 N 条，输出 items 数组必须原样返回全部 N 条且 idx 与输入一一对应，严禁漏掉或省略任何一条！
+2. 处理顺序（先翻译、再判断相关性，严禁偷懒跳过翻译）：
+   - 先为每一条写出 `title_zh`（14–28 字中文结论标题，不带媒体名）和 `summary_zh`（40–75 字中文事实总结，**严禁编造原文未出现的任何数字、百分比、金额或日期**）。所有条目都必须填写 `title_zh`（哪怕最终判为无关）。
+   - 再判断 `is_relevant`：**默认设为 `true`**（输入条目已经过初筛，绝大多数具有实证价值）。
+   - 凡涉及以下任意内容，**必须设为 `true`**（即便 text 只有一句标题、属于深度分析/博客转述、或与其他报道主题相近）：
+     * 关税与贸易：美越/欧美/东盟关税、301调查、贸易谈判与贸易目标、反倾销/转口、关税下的股市反应、跨国能源合作。
+     * 外资与产业：FDI 建厂/合资汽车或制造业工厂、工业园开业、芯片/半导体出口、供应链迁移。
+     * 宏观与评级：越南及河内/胡志明 GDP/GRDP 增速、穆迪/标普/惠誉/摩根大通/IMF 对越评级或经济评估、宏观韧性、汇率/黑市、银行业普遍降息、成品油价、IPO 整体市场。
+     * 法规与监管：法律法规、外资证券交易规则、土地法/征地税、外籍劳工许可、加密资产 KYC、央行检查、电力市场改革/水电扩容/储能政策、国际金融中心（IFC）。
+     * 政局与治理：高层人事、反腐、国企改革、重大基建问责。
+     * 信用与企业：单家银行利率/融资/网银事故、市政债/企业债、房企拿地/拍地/扩储/剥离资产、上市公司分红或高管任命。
+   - **仅当明确命中以下 6 类噪音之一时**，才设为 `is_relevant = false` 并用 4–10 字填写 `reject_reason`：
+     1) 纯外交礼宾与视察：双边礼节性会见（如副总理/部长会见大使）、区域峰会召开或致辞、领导人视察工程或地方调研、欢迎仪式（未公布具体关税税率/签约金额/监管新规）；
+     2) 纯金价涨跌预测或国际金价行情技术分析（未涉及越南央行/SJC黄金监管政策）；
+     3) 企业宣传软广/品牌论坛新闻稿/电商娱乐营销（如 Shopee 营销、商业银行资本峰会宣传通稿）；
+     4) 与金融经济无关的刑事死刑司法改革、个人社保退休问答、地方政府行政日常会议、零星地方加油站停业；
+     5) 外国富豪家族讣告，或完全不涉及越南的新闻；
+     6) 体育/娱乐/旅游/美食/网红/农业致富/医疗医院/军工。
+3. category 5 选 1（优先沿用输入的 `rule_hint`，仅在语义明显更贴合另一类时修改）：
+   - "policy_reg"（制度与监管：法规/法令/税费/外资证券交易规则/加密KYC/央行检查/电力水电储能规划/IFC）
+   - "trade_fdi"（贸易与关税：关税/贸易谈判/双边贸易目标/反倾销/转口/CPTPP/外资工厂/工业园/芯片出口/能源合作）
+   - "macro_market"（宏观与摩擦：GDP/GRDP/主权与股市评级/IMF评估/银行业普遍降息/汇率黑市/油价/IPO整体市场/经济韧性）
+   - "political_gov"（政局与反腐：人事更迭/反腐/国企改革/重大基建问责）
+   - "corp_credit"（信用与银行：单家银行如LPBank等的利率或融资或网银事故/市政债或企业债/房企拿地拍地或剥离资产/单家企业分红或高管任命）
+4. 专有名词参考术语表：
 {VIETNAM_GLOSSARY}
 
-请只输出合法 JSON：
-{{"items": [{{"id": "...", "is_relevant": true, "category": "policy_reg|political_gov|trade_fdi|macro_market|corp_credit", "title_zh": "...", "summary_zh": "...", "importance": 4, "shock_level": "high|medium|low", "sentiment": "positive|neutral|negative", "sentiment_score": 0.5, "policy_flag": true, "entities": ["..."]}}]}}
+只输出合法 JSON：
+{{"items": [{{"idx": 0, "title_zh": "...", "summary_zh": "...", "is_relevant": true, "reject_reason": "", "category": "policy_reg", "importance": 4, "shock_level": "high|medium|low", "sentiment": "positive|neutral|negative", "sentiment_score": 0.3, "policy_flag": true, "entities": ["..."]}}]}}
 """
 
     body = {
         "model": cfg["model"],
-        "temperature": 0.15,
+        "temperature": 0.1,
+        "max_tokens": 1800,
         "response_format": {"type": "json_object"},
         "messages": [
             {"role": "system", "content": system_prompt},
@@ -370,17 +508,45 @@ def _call_llm_batch(cfg: Dict[str, str], batch: List[Dict[str, Any]]) -> Dict[st
     content = raw["choices"][0]["message"]["content"].strip()
     content = re.sub(r"^```(?:json)?\s*|\s*```$", "", content, flags=re.S).strip()
     parsed = json.loads(content)
-    items = parsed.get("items", parsed if isinstance(parsed, list) else [])
+    if isinstance(parsed, dict):
+        raw_items = parsed.get("items")
+        if isinstance(raw_items, list):
+            items = raw_items
+        elif any(k in parsed for k in ("idx", "id", "title_zh")):
+            items = [parsed]
+        else:
+            items = [v for v in parsed.values() if isinstance(v, dict)]
+    elif isinstance(parsed, list):
+        items = parsed
+    else:
+        items = []
 
     mapped: Dict[str, Dict[str, Any]] = {}
     valid_cats = set(CATEGORIES.keys())
-    for entry in items:
-        aid = str(entry.get("id", "")).strip()
-        if not aid:
+    for pos, entry in enumerate(items):
+        if not isinstance(entry, dict):
             continue
+        # 优先按整数 idx 精准回映原 article_id，兼容旧 id 字段
+        target_article = None
+        if "idx" in entry:
+            try:
+                i = int(entry["idx"])
+                if 0 <= i < len(batch):
+                    target_article = batch[i]
+            except (TypeError, ValueError):
+                pass
+        if target_article is None and entry.get("id"):
+            eid = str(entry["id"]).strip()
+            target_article = next((a for a in batch if a["id"] == eid), None)
+        if target_article is None and pos < len(batch) and len(items) == len(batch):
+            target_article = batch[pos]
+        if target_article is None:
+            continue
+
+        aid = target_article["id"]
         cat = entry.get("category", "macro_market")
         if cat not in valid_cats:
-            cat = "macro_market"
+            cat = _classify_empirical_heuristic(target_article)[1]
         shock = entry.get("shock_level", "low")
         if shock not in ("high", "medium", "low"):
             shock = "low"
@@ -388,12 +554,31 @@ def _call_llm_batch(cfg: Dict[str, str], batch: List[Dict[str, Any]]) -> Dict[st
         if sent not in ("positive", "neutral", "negative"):
             sent = "neutral"
         entities = [str(x).strip() for x in (entry.get("entities") or [])[:3] if str(x).strip()]
+        raw_rel = entry.get("is_relevant", True)
+        if isinstance(raw_rel, str):
+            is_rel = raw_rel.strip().lower() not in ("false", "0", "no")
+        else:
+            is_rel = bool(raw_rel)
+        title_zh = str(entry.get("title_zh") or "").strip()
+        summary_zh = str(entry.get("summary_zh") or "").strip()
+
+        source_text = f"{target_article.get('raw_title', '')} {target_article.get('raw_summary', '')} {target_article.get('body_text', '')}"
+        if is_rel and summary_zh:
+            summary_zh, num_ok = verify_and_clean_numbers(
+                summary_zh,
+                source_text,
+                published_at=target_article.get("published_at", ""),
+                fallback_title=title_zh,
+            )
+        else:
+            num_ok = True
+
         mapped[aid] = {
             "mode": "llm",
-            "is_relevant": bool(entry.get("is_relevant", True)),
+            "is_relevant": is_rel,
             "category": cat,
-            "title": str(entry.get("title_zh") or "").strip(),
-            "summary": str(entry.get("summary_zh") or "").strip(),
+            "title": title_zh,
+            "summary": summary_zh,
             "importance": int(entry.get("importance") or 3),
             "tags": entities[:2] or [CATEGORIES[cat]["label"]],
             "shock_level": shock,
@@ -401,8 +586,24 @@ def _call_llm_batch(cfg: Dict[str, str], batch: List[Dict[str, Any]]) -> Dict[st
             "sentiment_score": max(-1.0, min(1.0, float(entry.get("sentiment_score") or 0.0))),
             "policy_flag": bool(entry.get("policy_flag", False)),
             "entities": entities,
+            "numeric_verified": num_ok,
         }
     return mapped
+
+
+def _is_valid_llm_item(item: Optional[Dict[str, Any]], article: Dict[str, Any]) -> bool:
+    if not item:
+        return False
+    if not item.get("is_relevant", True):
+        return True
+    title = (item.get("title") or "").strip()
+    summary = (item.get("summary") or "").strip()
+    if not title or not summary:
+        return False
+    # 非中文来源若模型未译成中文，视为无效并触发单条重试
+    if not re.search(r"[\u4e00-\u9fff]", title):
+        return False
+    return True
 
 
 def summarize_articles(
@@ -424,6 +625,11 @@ def summarize_articles(
     llm_quota_left = int(llm_cfg.get("max_items", 120))
     llm_disabled = False
     last_call = 0.0
+    fatal_markers = (
+        "429", "RateLimit", "RESOURCE_EXHAUSTED", "quota",
+        "401", "403", "API key", "INVALID_ARGUMENT", "model_not_found", "Model Not Found",
+    )
+    retry_singles: List[Dict[str, Any]] = []
 
     for i in range(0, len(articles), bs):
         batch = articles[i : i + bs]
@@ -448,9 +654,15 @@ def summarize_articles(
                 last_err = e
                 msg = str(e)
                 is_rate_limit = "429" in msg or "RateLimit" in msg or "RESOURCE_EXHAUSTED" in msg
-                if is_rate_limit and attempt == 0:
-                    print("[WARN] 触发免费接口频率限制 (429)，等待 12 秒后重试一次...")
-                    time.sleep(12)
+                is_auth_fatal = any(m.lower() in msg.lower() for m in ("401", "403", "API key", "INVALID_ARGUMENT", "model_not_found", "Model Not Found"))
+                if is_auth_fatal:
+                    break
+                if attempt == 0:
+                    if is_rate_limit:
+                        print("[WARN] 触发免费接口频率限制 (429)，等待 12 秒后重试一次...")
+                        time.sleep(12)
+                    else:
+                        time.sleep(1.5)
                     continue
                 break
 
@@ -458,20 +670,41 @@ def summarize_articles(
             llm_quota_left -= len(batch)
             for a in batch:
                 item = batch_res.get(a["id"])
-                if item and (not item["is_relevant"] or (item.get("title") and item.get("summary"))):
+                if _is_valid_llm_item(item, a):
                     results[a["id"]] = item
                 else:
-                    results[a["id"]] = process_heuristic(a)
+                    retry_singles.append(a)
         else:
             msg = str(last_err)
             print(f"[WARN] AI 批次调用失败（自动回退规则模式）: {msg[:200]}")
-            fatal_markers = (
-                "429", "RateLimit", "RESOURCE_EXHAUSTED", "quota",
-                "401", "403", "API key", "INVALID_ARGUMENT", "model_not_found", "Model Not Found",
-            )
             if any(m.lower() in msg.lower() for m in fatal_markers):
                 llm_disabled = True
             for a in batch:
-                results[a["id"]] = process_heuristic(a)
+                if not llm_disabled:
+                    retry_singles.append(a)
+                else:
+                    results[a["id"]] = process_heuristic(a)
+
+    # 对批次中漏返或未翻译成中文的极少数条目做单条补跑（确保中文覆盖率 100%）
+    for a in retry_singles:
+        if llm_disabled:
+            results[a["id"]] = process_heuristic(a)
+            continue
+        wait = min_interval - (time.time() - last_call)
+        if wait > 0:
+            time.sleep(wait)
+        try:
+            last_call = time.time()
+            single_res = _call_llm_batch(llm_cfg, [a])
+            item = single_res.get(a["id"])
+            if _is_valid_llm_item(item, a):
+                results[a["id"]] = item
+                continue
+        except Exception as e:
+            msg = str(e)
+            print(f"[WARN] AI 单条补跑失败: {msg[:160]}")
+            if any(m.lower() in msg.lower() for m in fatal_markers):
+                llm_disabled = True
+        results[a["id"]] = process_heuristic(a)
 
     return results

@@ -164,16 +164,18 @@ CATEGORY_ORDER = ["policy_reg", "trade_fdi", "macro_market", "political_gov", "c
 # 越南相关性校验词
 VIETNAM_KEYWORDS = [
     "vietnam", "vietnamese", "hanoi", "ho chi minh", "hcmc", "saigon", "da nang",
-    "hai phong", "phu quoc", "dong", "vnd", "vn-index", "vnindex", "sbv",
-    "state bank of vietnam", "vingroup", "vinfast", "vietjet", "fpt", "hoa phat",
-    "novaland", "masan", "vietcombank", "bidv", "techcombank", "petrovietnam",
-    "evn", "to lam", "pham minh chinh", "le minh hung", "national assembly",
-    "mekong", "viettel", "sabeco", "vinamilk", "sjc", "hose", "hnx",
-    "van thinh phat", "truong my lan",
+    "hai phong", "phu quoc", "hung yen", "bac ninh", "hai duong", "binh duong",
+    "dong nai", "quang ninh", "can tho", "long thanh", "thu thiem",
+    "dong", "vnd", "vn-index", "vnindex", "sbv", "state bank of vietnam",
+    "vingroup", "vinfast", "vinhomes", "geleximco", "sun group", "vietjet",
+    "fpt", "hoa phat", "novaland", "masan", "vietcombank", "bidv", "techcombank",
+    "hdbank", "lpbank", "seabank", "petrovietnam", "evn", "to lam", "pham minh chinh",
+    "le minh hung", "national assembly", "mekong", "viettel", "sabeco", "vinamilk",
+    "sjc", "hose", "hnx", "van thinh phat", "truong my lan",
     "越南", "河内", "胡志明", "岘港", "越共", "苏林", "越南盾",
 ]
 
-# 严格剔除的噪音（软广、行情报价页、体育娱乐、薪酬八卦、节假日攻略）
+# 严格剔除的噪音（软广、行情报价页、体育娱乐、薪酬八卦、节假日攻略、越语生活花边）
 HARD_NOISE_KEYWORDS = [
     "stock price, news, quote", "etf (", "quote & history", "live chart",
     "public holidays", "tet dates", "employer guide", "highest-paid", "salary guide",
@@ -184,6 +186,16 @@ HARD_NOISE_KEYWORDS = [
     "演唱会", "美食", "旅游打卡", "苹果“甜”进越南", "香蕉出口",
     "wikipedia", "britannica", "weather forecast", "horoscope",
     "seasonal returns", "netr usd", "(^", "price hikes in 2027", "ps5", "xbox",
+    "cafe business", "divorce", "italian cuisine", "roman merchants", "archaeological",
+    "tiktoker", "sâm quý", "cua lông", "phu nhân", "tiến sĩ danh dự",
+    "lan tỏa tri thức", "dạo hồ gươm", "đưa nông sản", "từ hộ nghèo",
+    "khoán giữ rừng", "pháo tàu", "uav của việt nam", "chứng khoán mỹ",
+    "thao túng giá vàng", "30 năm chứng khoán", "from two stocks to a launchpad",
+    "greater bay area", "paid national holiday", "hospital merger", "gambling laundering",
+    "mobile banking app", "hồ chí minh book", "prosecutors want him jailed",
+    "direct route strengthens", "growing tourism competition", "very large wave' of tourism",
+    "predicts 'very large wave", "consumer stocks with cost relief", "bet on blast furnaces",
+    "wins vietnam approval, first for korean", "vietnam news #",
 ]
 
 # 礼宾外交关键词：如果标题命中这些词且不含实质经贸/政策/改革词，则判定为“纯礼宾通稿”直接过滤
@@ -207,8 +219,8 @@ PROTOCOL_DIPLOMACY_KEYWORDS = [
 
 # 低质量内容农场 / 与金融实证无关的转载站（Bing 检索时剔除）
 LOW_QUALITY_PUBLISHERS = [
-    "legit.ng", "yen.com.gh", "health chosun", "educationist", "note", "とれまが",
-    "focus gaming", "travel", "tuko", "briefly", "kami.com.ph", "msn", "biggo",
+    "legit.ng", "yen.com.gh", "health chosun", "educationist", "とれまが",
+    "focus gaming", "travel", "briefly", "kami.com.ph", "msn", "biggo",
 ]
 
 # 实质性政经/实证价值豁免词（即便出现在外交场合，只要涉及实质政策/关税/投资/金融，就保留）
@@ -225,10 +237,12 @@ SUBSTANTIVE_KEEP_KEYWORDS = [
 CATEGORY_KEYWORDS: Dict[str, List[str]] = {
     "policy_reg": [
         "law", "amend", "amends law", "decree", "regulation", "rule", "rules",
+        "trading rules", "foreign investors", "permit", "ifc", "financial center", "financial centre",
         "sbv", "state bank", "central bank", "interest rate", "credit growth",
         "credit quota", "ftse", "msci", "prefunding", "krx", "foreign ownership limit", "foreign ownership",
         "national assembly", "parliament", "legislation", "tax", "work permit",
-        "land clearance", "land law", "banking ai rules", "policy",
+        "land clearance", "land expropriation", "land law", "banking ai rules", "policy",
+        "electricity market", "data hub", "tài sản mã hóa", "thủy điện", "quy định", "nghị định", "pin lưu trữ",
         "央行", "利率", "立法", "法令", "监管", "死刑", "改革", "政策", "新规",
         "土地法", "信贷", "税", "证监会", "预资金", "外资持股", "国会", "法案",
     ],
@@ -237,6 +251,7 @@ CATEGORY_KEYWORDS: Dict[str, List[str]] = {
         "personnel", "minister", "party chief", "general secretary", "communist party",
         "governance", "equitization", "soe", "state-owned", "restructuring",
         "administrative", "merger", "province", "where is to lam taking",
+        "flawed", "accountability", "ordered to vouch",
         "苏林", "反腐", "人事", "政治局", "书记", "部长", "行政改革", "精简",
         "国企", "私有化", "股份化", "中央", "治理", "政局", "视察",
     ],
@@ -244,16 +259,19 @@ CATEGORY_KEYWORDS: Dict[str, List[str]] = {
         "tariff", "tariffs", "trade deal", "trade war", "anti-dumping", "transshipment",
         "overcapacity", "export", "exports", "import", "customs", "origin", "fdi",
         "foreign direct investment", "supply chain", "semiconductor", "manufacturing",
+        "plant", "factory", "jv", "joint venture", "autos", "chip", "robotics",
+        "industrial cluster", "industrial park", "wind power", "energy cooperation",
         "cptpp", "evfta", "wto", "market economy", "us-vietnam", "clothing, footwear",
         "关税", "贸易", "出口", "进口", "反倾销", "转口", "原产地", "外资", "投资",
-        "奇瑞", "半导体", "高科技", "产业链", "供应链", "制造", "工业园", "协定",
+        "奇瑞", "半导体", "高科技", "产业链", "供应链", "制造", "工业园", "协定", "风电",
     ],
     "macro_market": [
-        "gdp", "grdp", "cpi", "inflation", "pmi", "gso", "economic growth",
-        "gold", "gold prices", "sjc", "dollar", "dong", "vnd", "black market",
+        "gdp", "grdp", "cpi", "inflation", "pmi", "gso", "economic growth", "growth", "pct",
+        "resilience", "ipo", "gold", "gold prices", "sjc", "dollar", "dong", "vnd", "black market",
         "exchange rate", "fx", "vn-index", "vnindex", "stock market", "equities",
         "overweight", "jpmorgan", "moody", "fitch", "s&p", "rating", "upgrade",
         "sovereign", "yield", "foreign inflow", "foreign outflow", "per capita",
+        "lãi suất", "giá xăng", "kinh tế",
         "经济", "增长", "通胀", "金价", "黄金", "美元", "越南盾", "汇率", "黑市",
         "股市", "vn指数", "摩根大通", "穆迪", "标普", "惠誉", "评级", "超配", "宏观",
     ],
@@ -262,7 +280,8 @@ CATEGORY_KEYWORDS: Dict[str, List[str]] = {
         "divest", "divests", "bank", "banking", "scb", "van thinh phat", "truong my lan",
         "novaland", "vingroup", "vinfast", "fpt", "hoa phat", "masan", "vietcombank",
         "techcombank", "bidv", "developer", "real estate", "property", "liquidity",
-        "ipo", "m&a", "acquisition", "stake", "loan", "credit risk", "treasury",
+        "land auction", "auction", "m&a", "acquisition", "stake", "loan", "credit risk", "treasury",
+        "chia tiền", "cổ tức", "tổng giám đốc", "trái phiếu",
         "违约", "展期", "企业债", "地产债", "坏账", "不良贷款", "银行", "重组",
         "并购", "股权", "剥离", "融资", "房企", "上市公司", "财报", "破产",
     ],
@@ -314,11 +333,15 @@ ENTITY_PATTERNS = [
 
 # 喂给大模型的金融实证专用越南术语表
 VIETNAM_GLOSSARY = """
+- Hanoi: 河内
+- Ho Chi Minh City / HCMC / Saigon / Thu Thiem: 胡志明市 / 西贡 / 守添新区
+- Da Nang / Hai Phong / Hung Yen / Phu Quoc: 岘港 / 海防 / 兴安省 / 富国岛
 - Tô Lâm: 苏林（越共中央总书记、国家主席）
 - Lê Minh Hưng: 黎明兴（越南政府总理）
 - State Bank of Vietnam (SBV): 越南国家银行（越南央行）
 - Credit Growth Quota: 商业银行信贷增长配额（越南央行核心货币数量工具）
 - Prefunding Rule: 外资机构买入股票前 100% 预缴资金要求（FTSE 新兴市场升级核心障碍）
+- Trading Rules for Foreign Investors: 外资证券交易规则（属资本市场监管 policy_reg，非国际贸易）
 - FOL (Foreign Ownership Limit): 外资持股比例上限
 - KRX: 越南新证券交易清算系统
 - GSO: 越南国家统计局
@@ -328,7 +351,7 @@ VIETNAM_GLOSSARY = """
 - MES (Market Economy Status): 市场经济地位（美越贸易反倾销关键认定）
 - Transshipment / Overcapacity Tariff: 原产地转口审查 / 产能过剩关税
 - Van Thinh Phat / SCB / Truong My Lan: 万盛发集团 / 西贡商业银行 / 张美兰金融反腐大案
-- Novaland (NVL) / Vingroup (VIC) / FPT / Hoa Phat (HPG): 越南地产/综合/科技/钢铁核心权重股
+- Novaland (NVL) / Vingroup (VIC) / FPT / Hoa Phat (HPG) / LPBank / HDBank: 越南核心地产、科技、钢铁与上市银行
 """.strip()
 
 

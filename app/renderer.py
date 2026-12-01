@@ -236,6 +236,9 @@ def render_html(
                 "entities": a.get("entities") or [],
                 "tags": a.get("tags") or [],
                 "processed_mode": a.get("processed_mode") or "heuristic",
+                "summary_basis": a.get("summary_basis") or "snippet",
+                "source_count": int(a.get("source_count") or 1),
+                "related_sources": (a.get("related_sources") or [])[:4],
             }
         )
 
@@ -1012,8 +1015,15 @@ def render_html(
       if (activeView === "grid") {{
         container.innerHTML = `<div class="cards-grid">${{filtered.map((item) => {{
           const shockHtml = item.shock_level === "high" ? `<span class="shock-badge">⚡ 高冲击</span>` : "";
+          const basisHtml = item.summary_basis === "fulltext"
+            ? `<span class="entity-chip" style="color:#0f5132;background:#ecfdf5">正文提炼</span>`
+            : `<span class="entity-chip" style="color:#6b7280;background:#f3f4f6">基于摘要</span>`;
           const entHtml = (item.entities || []).slice(0, 3)
             .map((e) => `<span class="entity-chip">${{escapeHtml(e)}}</span>`).join("");
+          const srcNames = (item.related_sources || []).map((s) => s.source_name).filter(Boolean);
+          const sourceText = item.source_count > 1
+            ? `${{escapeHtml(srcNames.slice(0, 2).join("、"))}} 等 ${{item.source_count}} 家报道`
+            : escapeHtml(item.source_name);
 
           return `<a class="card" href="${{escapeHtml(item.url)}}" target="_blank" rel="noopener noreferrer">
             <div class="card-header">
@@ -1030,10 +1040,10 @@ def render_html(
             <div class="card-body">
               <div>
                 <p class="card-summary">${{escapeHtml(item.summary)}}</p>
-                ${{entHtml ? `<div class="entity-row" style="margin-top:8px">${{entHtml}}</div>` : ""}}
+                <div class="entity-row" style="margin-top:8px">${{basisHtml}}${{entHtml}}</div>
               </div>
               <div class="card-footer">
-                <span>${{escapeHtml(item.source_name)}} · ${{escapeHtml(item.published_display)}}</span>
+                <span>${{sourceText}} · ${{escapeHtml(item.published_display)}}</span>
                 <span class="card-link-hint">原文 ↗</span>
               </div>
             </div>

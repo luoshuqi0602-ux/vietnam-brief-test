@@ -111,6 +111,16 @@ class FetcherTests(unittest.TestCase):
         self.assertEqual(kept[0]["id"], "1")
         self.assertEqual(kept[0]["image_url"], "https://img/x.jpg")
 
+    def test_vietnam_filter_ignores_source_name(self):
+        src = self._source(kind="google_news", strict=True)
+        # 信源名带“越南”，但新闻正文与标题与越南无关，必须被过滤
+        self.assertFalse(
+            fetcher._is_empirical_worthy(src, "Is the Baloch Insurgency Fracturing Again?", "", "国际外媒越南政经")
+        )
+        self.assertTrue(
+            fetcher._is_empirical_worthy(src, "Stavian inaugurates industrial cluster in Hung Yen", "", "VnExpress")
+        )
+
 
 class SummarizerTests(unittest.TestCase):
     def _a(self, title, hint="mixed", lang="en"):
@@ -156,6 +166,30 @@ class SummarizerTests(unittest.TestCase):
             cfg = summarizer.get_llm_config()
         self.assertEqual(cfg["base_url"], "https://api.groq.com/openai/v1")
 
+    def test_verify_and_clean_numbers(self):
+        # 合法换算（$30,000 -> 3万美元；1.000 USD -> 1000美元）应保留
+        s1, ok1 = summarizer.verify_and_clean_numbers(
+            "越南人均GDP到2045年有望达到3万美元。",
+            "Vietnam GDP per capita could reach $30,000 by 2045.",
+        )
+        self.assertTrue(ok1)
+        self.assertIn("3万", s1)
+        s2, ok2 = summarizer.verify_and_clean_numbers(
+            "加密资产交易满1000美元须履行客户识别义务。",
+            "Giao dịch tài sản mã hóa từ 1.000 USD phải nhận biết khách hàng.",
+        )
+        self.assertTrue(ok2)
+        self.assertIn("1000", s2)
+        # 编造原文不存在的日期与涨幅应被剥离
+        s3, ok3 = summarizer.verify_and_clean_numbers(
+            "2026年11月30日越南发布赌场新规。预计带动板块上涨18.5%。",
+            "New Regulations for Casino Business and Management in Vietnam.",
+            fallback_title="越南发布赌场业务管理新规",
+        )
+        self.assertTrue(ok3)
+        self.assertNotIn("18.5%", s3)
+        self.assertNotIn("11月30日", s3)
+
 
 class EndToEndOfflineTests(unittest.TestCase):
     def test_store_curate_render_and_health(self):
@@ -188,9 +222,29 @@ class EndToEndOfflineTests(unittest.TestCase):
             self.assertEqual(len(curated), 5)
             self.assertEqual({a["category"] for a in curated}, set(config.CATEGORIES))
 
-            # 每期只放新增：当天重复刷新保持不变，第二天不再重复出现
-            store.mark_shown([a["id"] for a in curated], day1)
-            self.assertEqual(len(store.get_curated_articles(limit=24, issue_date=day1)), 5)
+            # 跨语种同事件合并：中文 + 英文同时报道穆迪上调评级至 Ba1 应合并为 1 张多源卡片
+            store.upsert_raw_articles([
+                {"id": "m1", "url": "https://ex.com/m1", "source_id": "t", "source_name": "Bloomberg",
+                 "lang": "en", "raw_title": "Moody's upgrades Vietnam rating to Ba1", "raw_summary": "",
+                 "image_url": "", "published_at": datetime.now(timezone.utc).isoformat(), "category_hint": "macro_market"},
+                {"id": "m2", "url": "https://ex.com/m2", "source_id": "t", "source_name": "新浪财经",
+                 "lang": "zh", "raw_title": "穆迪将越南主权评级上调至Ba1", "raw_summary": "",
+                 "image_url": "https://img/moody.jpg", "published_at": datetime.now(timezone.utc).isoformat(), "category_hint": "macro_market"},
+            ])
+            for aid, res in summarizer.summarize_articles(store.get_unprocessed("heuristic")).items():
+                store.save_processed(aid, **{k: res[k] for k in ("is_relevant", "category", "title", "summary", "importance",
+                                                                    "tags", "shock_level", "sentiment", "sentiment_score",
+                                                                    "policy_flag", "entities")}, mode=res["mode"])
+            curated_merged = store.get_curated_articles(limit=24, issue_date=day1)
+            moody_cards = [c for c in curated_merged if "ba1" in c["title"].lower() or "moody" in c["title"].lower() or "穆迪" in c["title"]]
+            self.assertEqual(len(moody_cards), 1)
+            self.assertEqual(moody_cards[0]["source_count"], 2)
+            self.assertEqual(moody_cards[0]["image_url"], "https://img/moody.jpg")
+
+            # 每期只放新增：当天重复刷新保持不变，第二天不再重复出现（含合并进来的同事件从属报道）
+            shown_ids = [mid for a in curated_merged for mid in (a.get("merged_ids") or [a["id"]])]
+            store.mark_shown(shown_ids, day1)
+            self.assertEqual(len(store.get_curated_articles(limit=24, issue_date=day1)), 6)
             self.assertEqual(store.get_curated_articles(limit=24, issue_date=day2), [])
             # 第二天出现同一事件的另一家媒体报道 → 视为旧闻跟进，不再占位
             store.upsert_raw_articles([{"id": "dup1", "url": "https://other.com/x", "source_id": "t", "source_name": "Bloomberg",

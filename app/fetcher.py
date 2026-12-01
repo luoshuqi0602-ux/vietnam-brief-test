@@ -171,22 +171,24 @@ def _normalize_publisher(name: str) -> str:
 def _is_empirical_worthy(source: NewsSource, title: str, summary: str, publisher: str = "") -> bool:
     """金融实证过滤：剔除硬噪音、百科词条、日韩文转载、非越南新闻与纯礼宾外交通稿。"""
     title_low = title.lower()
-    blob = f"{title} {summary} {publisher}".lower()
+    noise_blob = f"{title} {summary} {publisher}".lower()
+    # 越南相关性只检查正文与标题，避免信源名（如“国际外媒越南政经”）本身带“越南”造成误放
+    vn_blob = f"{title} {summary}".lower()
 
-    if any(noise in blob for noise in HARD_NOISE_KEYWORDS):
+    if any(noise in noise_blob for noise in HARD_NOISE_KEYWORDS):
         return False
     # Bing 检索偶尔混入日文/韩文转载，统一剔除（中文/英文/越文保留）
     if re.search(r"[\u3040-\u30ff\uac00-\ud7af]", title):
         return False
-    if source.strict_vietnam_filter and not any(kw in blob for kw in VIETNAM_KEYWORDS):
+    if source.strict_vietnam_filter and not any(kw in vn_blob for kw in VIETNAM_KEYWORDS):
         return False
 
-    # Bing 宽检索：剔除内容农场转载，并要求标题本身命中政经/金融主题词
+    # Bing 宽检索：剔除内容农场转载，并要求标题或摘要命中政经/金融主题词
     if source.kind == "bing_news":
         pub_low = (publisher or "").lower()
         if any(bad in pub_low for bad in LOW_QUALITY_PUBLISHERS):
             return False
-        if not any(kw in title_low for kw in _ALL_TOPIC_KEYWORDS):
+        if not any(kw in vn_blob for kw in _ALL_TOPIC_KEYWORDS):
             return False
 
     is_protocol = any(re.search(pat, title_low) for pat in PROTOCOL_DIPLOMACY_KEYWORDS)
@@ -314,30 +316,113 @@ def _deduplicate_items(items: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
     return kept
 
 
-def fetch_og_image(url: str, timeout: int = 7) -> str:
-    """访问原文页面提取 og:image / twitter:image 作为真实新闻配图（Google News 跳转链接跳过）。"""
+_BOILERPLATE_MARKERS = (
+    "cookie", "subscribe", "sign in", "log in", "all rights reserved", "copyright",
+    "privacy policy", "terms of service", "enable javascript", "read more", "advertisement",
+    "follow us", "newsletter", "download app", "đăng nhập", "bản quyền",
+)
+
+
+def _extract_body_from_html(page: str, max_chars: int = 1200) -> str:
+    """轻量零依赖正文抽取：优先 <article>/<main> 内实质段落，兜底 og:description。"""
+    cleaned = re.sub(r"<(script|style|noscript|nav|header|footer|aside)[^>]*>.*?</\1>", " ", page, flags=re.S | re.I)
+
+    scope = cleaned
+    for tag in ("article", "main"):
+        m = re.search(rf"<{tag}\b[^>]*>(.*?)</{tag}>", cleaned, flags=re.S | re.I)
+        if m and len(m.group(1)) > 200:
+            scope = m.group(1)
+            break
+
+    paras: List[str] = []
+    total = 0
+    for m in re.finditer(r"<p\b[^>]*>(.*?)</p>", scope, flags=re.S | re.I):
+        text = _clean_html(m.group(1))
+        if len(text) < 40:
+            continue
+        low = text.lower()
+        if any(b in low for b in _BOILERPLATE_MARKERS):
+            continue
+        paras.append(text)
+        total += len(text)
+        if total >= max_chars:
+            break
+
+    if paras:
+        return " ".join(paras)[:max_chars].strip()
+
+    # 兜底提取 og:description / meta description
+    for pat in (
+        r'<meta[^>]+property=["\']og:description["\'][^>]+content=["\']([^"\']+)["\']',
+        r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:description["\']',
+        r'<meta[^>]+name=["\']description["\'][^>]+content=["\']([^"\']+)["\']',
+        r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+name=["\']description["\']',
+    ):
+        m = re.search(pat, page, flags=re.I)
+        if m:
+            desc = _clean_html(m.group(1))
+            if len(desc) >= 30:
+                return desc[:max_chars]
+    return ""
+
+
+def fetch_article_page_info(url: str, timeout: int = 7) -> Dict[str, str]:
+    """单次抓取原文页面，同时提取 og:image 与文章正文（Google News 跳转页跳过正文抓取）。"""
+    out = {"image_url": "", "body_text": "", "summary_basis": "snippet"}
     if not url or "news.google.com" in url:
-        return ""
+        return out
     try:
-        data, ctype = _http_get(url, timeout=timeout, max_bytes=500_000)
+        data, ctype = _http_get(url, timeout=timeout, max_bytes=450_000)
     except Exception:
-        return ""
+        return out
     if "html" not in (ctype or "").lower():
-        return ""
+        return out
     page = data.decode("utf-8", errors="ignore")
-    patterns = [
+
+    for pat in (
         r'<meta[^>]+property=["\']og:image(?::secure_url)?["\'][^>]+content=["\']([^"\']+)["\']',
         r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image["\']',
         r'<meta[^>]+name=["\']twitter:image(?::src)?["\'][^>]+content=["\']([^"\']+)["\']',
         r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+name=["\']twitter:image["\']',
-    ]
-    for pat in patterns:
+    ):
         m = re.search(pat, page, flags=re.I)
         if m:
             img = _upgrade_image_url(urljoin(url, html.unescape(m.group(1))))
             if img:
-                return img
-    return ""
+                out["image_url"] = img
+                break
+
+    body = _extract_body_from_html(page, max_chars=1200)
+    if body:
+        out["body_text"] = body
+        out["summary_basis"] = "fulltext" if len(body) >= 220 else "snippet"
+    return out
+
+
+def fetch_og_image(url: str, timeout: int = 7) -> str:
+    """访问原文页面提取 og:image / twitter:image 作为真实新闻配图（Google News 跳转链接跳过）。"""
+    return fetch_article_page_info(url, timeout=timeout)["image_url"]
+
+
+def enrich_candidates_for_ai(items: List[Dict[str, Any]], max_workers: int = 8, max_fetch: int = 48) -> Dict[str, Dict[str, str]]:
+    """在 AI 摘要前并发抓取可访问原文的正文与配图（每篇最多请求一次）。"""
+    targets = [
+        a for a in items
+        if not a.get("body_text") and "news.google.com" not in (a.get("url") or "")
+    ][:max_fetch]
+    found: Dict[str, Dict[str, str]] = {}
+    if not targets:
+        return found
+    with ThreadPoolExecutor(max_workers=max_workers) as pool:
+        futs = {pool.submit(fetch_article_page_info, a["url"]): a["id"] for a in targets}
+        for fut in as_completed(futs):
+            try:
+                info = fut.result()
+            except Exception:
+                info = {"image_url": "", "body_text": "", "summary_basis": "snippet"}
+            if info.get("body_text") or info.get("image_url"):
+                found[futs[fut]] = info
+    return found
 
 
 def bing_lookup_image(title: str) -> str:

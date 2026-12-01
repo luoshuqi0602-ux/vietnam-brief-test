@@ -35,7 +35,10 @@ CREATE TABLE IF NOT EXISTS articles (
     sentiment TEXT DEFAULT 'neutral',
     sentiment_score REAL DEFAULT 0.0,
     policy_flag INTEGER DEFAULT 0,
-    entities_json TEXT DEFAULT '[]'
+    entities_json TEXT DEFAULT '[]',
+    first_shown_date TEXT DEFAULT NULL,
+    body_text TEXT DEFAULT '',
+    summary_basis TEXT DEFAULT 'snippet'
 );
 
 CREATE INDEX IF NOT EXISTS idx_articles_published ON articles(published_at DESC);
@@ -61,6 +64,8 @@ MIGRATION_COLUMNS = [
     ("policy_flag", "INTEGER DEFAULT 0"),
     ("entities_json", "TEXT DEFAULT '[]'"),
     ("first_shown_date", "TEXT DEFAULT NULL"),  # 首次出现在某一期简报的日期（北京时间），用于“每期只放新增”
+    ("body_text", "TEXT DEFAULT ''"),
+    ("summary_basis", "TEXT DEFAULT 'snippet'"),  # fulltext | snippet
 ]
 
 
@@ -126,16 +131,23 @@ class NewsStore:
         return inserted
 
     def get_unprocessed(self, target_mode: str, limit: int = 80) -> List[Dict[str, Any]]:
+        fresh_cutoff = (datetime.now(timezone.utc) - timedelta(hours=72)).isoformat()
         with self._connect() as conn:
             if target_mode == "llm":
                 rows = conn.execute(
                     """
                     SELECT * FROM articles
                     WHERE processed = 0 OR processed_mode != 'llm'
-                    ORDER BY CASE WHEN first_shown_date IS NOT NULL THEN 1 ELSE 0 END DESC, published_at DESC
+                    ORDER BY
+                        CASE
+                            WHEN first_shown_date IS NOT NULL THEN 2
+                            WHEN published_at >= ? THEN 1
+                            ELSE 0
+                        END DESC,
+                        published_at DESC
                     LIMIT ?
                     """,
-                    (limit,),
+                    (fresh_cutoff, limit),
                 ).fetchall()
             else:
                 rows = conn.execute(
@@ -263,17 +275,22 @@ class NewsStore:
                 continue
             pool.append(d)
 
-        # AI 模式下保证页面统一中文：优先展示 AI 已提炼的条目，未翻译的外文条目仅在数量不足时补位
+        import re
+
+        # AI 模式下保证页面统一中文：优先展示已译为中文的条目，未翻译的外文条目仅在数量不足时补位
         if llm_enabled:
-            chinese_ready = [d for d in pool if d["processed_mode"] == "llm" or d["lang"] == "zh"]
+            chinese_ready = [
+                d for d in pool
+                if (d["processed_mode"] == "llm" or d["lang"] == "zh")
+                and re.search(r"[\u4e00-\u9fff]", d.get("title") or "")
+            ]
             if len(chinese_ready) >= limit:
                 pool = chinese_ready
             else:
                 pool = chinese_ready + [d for d in pool if d not in chinese_ready and d["lang"] != "vi"]
 
-        # 展示前二次事件聚类去重：避免同一热点（如“美越关税协议”“穆迪评级上调”“新韩银行遭入侵”）被不同媒体重复刷屏
-        import re
-        stop_words = {"vietnam", "vietnamese", "says", "said", "will", "with", "from", "that", "after", "amid", "into", "over", "for", "and", "the", "new", "year", "越南", "消息人士"}
+        # 展示前跨语种事件合并：结合标题语义 token + 关键实体/数字锚点，把中/英/越多篇报道合并为一张多源卡片
+        stop_words = {"vietnam", "vietnamese", "says", "said", "will", "with", "from", "that", "after", "amid", "into", "over", "for", "and", "the", "new", "year", "越南", "消息人士", "预计", "表示", "称"}
 
         def _sig_tokens(title: str) -> set:
             lowered = re.sub(r"viet\s+nam", "vietnam", (title or "").lower())
@@ -289,25 +306,70 @@ class NewsStore:
                     toks.add(part.rstrip("s"))
             return toks
 
+        def _event_anchors(item: Dict[str, Any]) -> set:
+            """跨语种事件锚点（统一映射到概念词与关键数字，解决英/中/越同一事件合并）。"""
+            blob = f"{item.get('title', '')} {item.get('raw_title', '')} {' '.join(item.get('entities') or [])}".lower()
+            anchors = set()
+            concept_map = {
+                "moody": ("moody", "穆迪"),
+                "ba1": ("ba1",),
+                "jpmorgan": ("jpmorgan", "jp morgan", "摩根大通"),
+                "tariff_us": ("tariff", "关税", "301"),
+                "chery": ("chery", "奇瑞", "geleximco"),
+                "novaland": ("novaland",),
+                "shinhan": ("shinhan", "新韩"),
+                "hdbank": ("hdbank",),
+                "lpbank": ("lpbank",),
+                "long_thanh": ("long thanh", "隆城"),
+                "apec": ("apec",),
+                "cptpp": ("cptpp",),
+                "land_law": ("land clearance", "land expropriation", "土地征", "征地"),
+                "death_penalty": ("death sentence", "死刑"),
+                "hanoi_grdp": ("10.26", "hanoi", "河内"),
+                "work_permit": ("work permit", "工作许可", "劳工许可"),
+                "casino": ("casino", "赌场"),
+            }
+            for cname, kws in concept_map.items():
+                if any(k in blob for k in kws):
+                    anchors.add(cname)
+            for num in re.findall(r"\b\d{2,4}(?:\.\d+)?%?", blob):
+                if num not in ("2025", "2026", "2027", "2030", "100"):
+                    anchors.add(f"n:{num.rstrip('%')}")
+            return anchors
+
         def _is_near_dup(t1: str, t2: str) -> bool:
             s1, s2 = _sig_tokens(t1), _sig_tokens(t2)
             if not s1 or not s2:
                 return False
             inter = len(s1 & s2)
-            # Jaccard >= 0.34 或小集合重合 >= 60% 即判为同一事件不同媒体转载
-            if inter / len(s1 | s2) >= 0.34:
+            if inter / len(s1 | s2) >= 0.30:
                 return True
-            if min(len(s1), len(s2)) >= 3 and inter / min(len(s1), len(s2)) >= 0.60:
+            if min(len(s1), len(s2)) >= 3 and inter / min(len(s1), len(s2)) >= 0.55:
                 return True
             return False
 
-        # 优先保留权威外媒与带高清实拍图的条目
+        def _is_same_event(a: Dict[str, Any], b: Dict[str, Any]) -> bool:
+            if _is_near_dup(a["title"], b["title"]) or _is_near_dup(a.get("raw_title", ""), b.get("raw_title", "")):
+                return True
+            anc_a, anc_b = _event_anchors(a), _event_anchors(b)
+            shared = anc_a & anc_b
+            # 同一分类下命中 >=2 个跨语种强锚点（如 moody+ba1、tariff_us+n:35、chery+n:120000）即合并
+            if a.get("category") == b.get("category") and len(shared) >= 2:
+                return True
+            # 特定高区分度单一主体+事件（如 shinhan 网银、death_penalty）
+            if shared & {"shinhan", "death_penalty", "long_thanh"} and a.get("category") == b.get("category"):
+                return True
+            return False
+
+        # 优先保留权威外媒、正文提炼与带高清实拍图的条目
         tier1 = {"Bloomberg", "Reuters", "FT", "Nikkei Asia", "The Diplomat", "SCMP", "VnExpress 财经", "越南政府新闻网", "虎嗅网", "DW 德国之声"}
         shock_rank = {"high": 3, "medium": 2, "low": 1}
         pool.sort(
             key=lambda x: (
                 shock_rank.get(x.get("shock_level", "low"), 1),
+                1 if x.get("processed_mode") == "llm" else 0,
                 1 if x.get("source_name") in tier1 else 0,
+                1 if x.get("summary_basis") == "fulltext" else 0,
                 1 if x.get("image_url") else 0,
                 x.get("importance", 3),
                 x.get("published_at", ""),
@@ -317,12 +379,19 @@ class NewsStore:
 
         deduped_pool: List[Dict[str, Any]] = []
         for item in pool:
-            dup = next((prev for prev in deduped_pool if _is_near_dup(item["title"], prev["title"])), None)
+            dup = next((prev for prev in deduped_pool if _is_same_event(item, prev)), None)
             if dup is not None:
-                # 同一事件：权威报道缺图时，借用其他媒体报道的真实配图
                 if not dup.get("image_url") and item.get("image_url"):
                     dup["image_url"] = item["image_url"]
+                related = dup.setdefault("related_sources", [{"source_name": dup["source_name"], "url": dup["url"]}])
+                if not any(rs["source_name"] == item["source_name"] for rs in related):
+                    related.append({"source_name": item["source_name"], "url": item["url"]})
+                dup["source_count"] = len(related)
+                dup.setdefault("merged_ids", [dup["id"]]).append(item["id"])
                 continue
+            item["related_sources"] = [{"source_name": item["source_name"], "url": item["url"]}]
+            item["source_count"] = 1
+            item["merged_ids"] = [item["id"]]
             deduped_pool.append(item)
 
         # 与最近几期已展示的事件高度相似 → 属于旧闻跟进，不重复占位
@@ -391,13 +460,32 @@ class NewsStore:
                 [(issue_date, aid) for aid in article_ids],
             )
 
-    # ---------------- 配图补全 ----------------
+    # ---------------- 配图与正文补全 ----------------
     def update_images(self, mapping: Dict[str, str]) -> None:
         if not mapping:
             return
         with self._connect() as conn:
             for aid, url in mapping.items():
                 conn.execute("UPDATE articles SET image_url = ? WHERE id = ?", (url, aid))
+
+    def update_article_enrichment(self, mapping: Dict[str, Dict[str, str]]) -> None:
+        if not mapping:
+            return
+        with self._connect() as conn:
+            for aid, info in mapping.items():
+                body = info.get("body_text") or ""
+                basis = info.get("summary_basis") or "snippet"
+                img = info.get("image_url") or ""
+                if body:
+                    conn.execute(
+                        "UPDATE articles SET body_text = ?, summary_basis = ? WHERE id = ?",
+                        (body, basis, aid),
+                    )
+                if img:
+                    conn.execute(
+                        "UPDATE articles SET image_url = ? WHERE id = ? AND (image_url IS NULL OR image_url = '')",
+                        (img, aid),
+                    )
 
     # ---------------- 汇率日度快照 ----------------
     def fx_recently_fetched(self, minutes: int = 10) -> bool:

@@ -19,7 +19,7 @@ if str(APP_DIR) not in sys.path:
     sys.path.insert(0, str(APP_DIR))
 
 from config import CATEGORIES, CATEGORY_ORDER, COUNTRY_CONFIG, DISPLAY
-from fetcher import enrich_missing_images, fetch_vietnam_news
+from fetcher import enrich_candidates_for_ai, enrich_missing_images, fetch_vietnam_news
 from indicators import fetch_vcb_fx
 from notifier import send_notifications
 from renderer import write_outputs
@@ -106,9 +106,23 @@ def run_pipeline(*, limit: int = 24, include_vi: bool = False, notify: bool = Fa
 
         target_mode = "llm" if llm_enabled else "heuristic"
         ai_done = 0
-        pending = store.get_unprocessed(target_mode=target_mode, limit=120 if llm_enabled else 80)
+        pending = store.get_unprocessed(target_mode=target_mode, limit=160 if llm_enabled else 80)
         if pending:
-            print(f"[3/6] 正在对 {len(pending)} 条事件做中文提炼与 5 维实证标注（新增入库 {inserted} 条）...")
+            if llm_enabled:
+                enriched = enrich_candidates_for_ai(pending, max_fetch=48)
+                store.update_article_enrichment(enriched)
+                fulltext_cnt = sum(1 for v in enriched.values() if v.get("summary_basis") == "fulltext")
+                for item in pending:
+                    info = enriched.get(item["id"])
+                    if info:
+                        if info.get("body_text"):
+                            item["body_text"] = info["body_text"]
+                            item["summary_basis"] = info.get("summary_basis", "snippet")
+                        if not item.get("image_url") and info.get("image_url"):
+                            item["image_url"] = info["image_url"]
+                print(f"[3/6] 已提取 {fulltext_cnt} 篇可访问原文正文，正在对 {len(pending)} 条事件做 AI 中文提炼与数字核对（新增入库 {inserted} 条）...")
+            else:
+                print(f"[3/6] 正在对 {len(pending)} 条事件做 5 维实证标注与摘要（新增入库 {inserted} 条）...")
             processed_map = summarize_articles(pending, llm_cfg=llm_cfg)
             ai_done = sum(1 for r in processed_map.values() if r.get("mode") == "llm")
             for aid, res in processed_map.items():
@@ -173,7 +187,8 @@ def run_pipeline(*, limit: int = 24, include_vi: bool = False, notify: bool = Fa
         print(f"      -> 汇率序列 : {paths['fx']}")
         print(f"      -> 往期存档 : {paths['archive']}")
 
-        store.mark_shown([a["id"] for a in curated], issue_date)
+        shown_ids = [mid for a in curated for mid in (a.get("merged_ids") or [a["id"]])]
+        store.mark_shown(shown_ids, issue_date)
         status = evaluate_health(
             raw_count=len(raw_items),
             source_report=source_report,
