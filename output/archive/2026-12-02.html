@@ -1,0 +1,1551 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="越南简报" />
+  <meta name="theme-color" content="#FBF8F3" />
+  <title>越南金融实证政经简报 · VIETNAM EMPIRICAL FINANCE BRIEF</title>
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("vb_theme");
+        if (saved === "dark" || (!saved && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <style>
+    :root {
+      --bg: #FBF8F3;
+      --bg-glass: rgba(251, 248, 243, 0.92);
+      --surface: #FFFFFF;
+      --surface-warm: #F3EDE2;
+      --surface-subtle: #F7F3EB;
+      --ink: #121417;
+      --ink-body: #373D47;
+      --ink-muted: #6E7683;
+      --rule: #E6DFD3;
+      --rule-strong: #121417;
+      --accent: #990F3D;
+      --accent-hover: #7A0B30;
+      --accent-soft: rgba(153, 15, 61, 0.08);
+      --up: #0D6B4B;
+      --down: #A61B29;
+      --radius: 10px;
+      --shadow-card: 0 1px 2px rgba(18, 20, 23, 0.04);
+      --shadow-hover: 0 8px 24px rgba(18, 20, 23, 0.08);
+      --font-serif: "Songti SC", "STSong", "Noto Serif SC", "Source Han Serif SC", Georgia, "Times New Roman", serif;
+      --font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Inter", system-ui, sans-serif;
+    }
+
+    [data-theme="dark"] {
+      --bg: #0F1216;
+      --bg-glass: rgba(15, 18, 22, 0.92);
+      --surface: #171B21;
+      --surface-warm: #1D232C;
+      --surface-subtle: #1B2028;
+      --ink: #F3F4F6;
+      --ink-body: #C5CBD6;
+      --ink-muted: #8A93A2;
+      --rule: #262E3B;
+      --rule-strong: #E5E7EB;
+      --accent: #E85D85;
+      --accent-hover: #F27A9B;
+      --accent-soft: rgba(232, 93, 133, 0.14);
+      --up: #34D399;
+      --down: #F87171;
+      --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.28);
+      --shadow-hover: 0 10px 28px rgba(0, 0, 0, 0.42);
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    a { color: inherit; }
+
+    .tabular { font-variant-numeric: tabular-nums; }
+
+    /* ---- 1. 顶部单行汇率与状态行情条 ---- */
+    .market-ribbon {
+      background: var(--surface-warm);
+      border-bottom: 1px solid var(--rule);
+      font-size: 12px;
+      color: var(--ink-body);
+    }
+
+    .market-ribbon-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 7px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 36px;
+    }
+
+    .tk-track {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      white-space: nowrap;
+      flex: 1;
+    }
+
+    .tk-track::-webkit-scrollbar { display: none; }
+
+    .tk-label {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .tk-sep { color: var(--rule); opacity: 0.9; }
+
+    .tk-item {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 5px;
+      font-variant-numeric: tabular-nums;
+      flex-shrink: 0;
+    }
+
+    .tk-code { font-weight: 600; color: var(--ink-muted); font-size: 11.5px; }
+    .tk-val { font-weight: 700; color: var(--ink); }
+    .tk-chg { font-weight: 600; font-size: 11px; }
+    .tk-chg.up { color: var(--down); }
+    .tk-chg.down { color: var(--up); }
+    .tk-chg.flat { color: var(--ink-muted); }
+
+    .tk-csv {
+      margin-left: 4px;
+      font-size: 11.5px;
+      color: var(--ink-muted);
+      text-decoration: none;
+      border-bottom: 1px dotted var(--ink-muted);
+      flex-shrink: 0;
+    }
+
+    .tk-csv:hover { color: var(--accent); border-color: var(--accent); }
+
+    .ribbon-stats {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      white-space: nowrap;
+      color: var(--ink-muted);
+      font-size: 11.5px;
+      font-variant-numeric: tabular-nums;
+      flex-shrink: 0;
+    }
+
+    .ribbon-stats strong { color: var(--ink); font-weight: 650; }
+    .ribbon-stats .accent-num { color: var(--accent); }
+
+    /* ---- 2. FT / 经济学人经典报头 ---- */
+    .masthead {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 14px 24px 0;
+    }
+
+    .masthead-util {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding-bottom: 12px;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+    }
+
+    .edition-date {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .live-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--up);
+      display: inline-block;
+    }
+
+    .util-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .util-btn {
+      appearance: none;
+      background: transparent;
+      border: 1px solid var(--rule);
+      color: var(--ink-body);
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+    }
+
+    .util-btn:hover {
+      border-color: var(--ink);
+      color: var(--ink);
+      background: var(--surface);
+    }
+
+    .util-btn-accent {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .util-btn-accent:hover {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+
+    .util-btn:disabled { opacity: 0.55; cursor: wait; }
+
+    .masthead-title-block {
+      border-top: 2px solid var(--rule-strong);
+      border-bottom: 1px solid var(--rule);
+      position: relative;
+      padding: 18px 0 16px;
+      text-align: center;
+    }
+
+    .masthead-title-block::before {
+      content: "";
+      position: absolute;
+      top: 3px;
+      left: 0;
+      right: 0;
+      height: 1px;
+      background: var(--rule);
+    }
+
+    .brand-eyebrow {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    .brand-title {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: clamp(26px, 3.2vw, 36px);
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      line-height: 1.2;
+      color: var(--ink);
+    }
+
+    .brand-sub {
+      margin: 7px 0 0;
+      font-size: 13.5px;
+      color: var(--ink-muted);
+      letter-spacing: 0.01em;
+    }
+
+    /* ---- 3. 吸顶板块导航与筛选栏 ---- */
+    .section-nav-wrap {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--bg-glass);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .section-nav {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      min-height: 48px;
+    }
+
+    .sec-tabs {
+      display: flex;
+      align-items: stretch;
+      gap: 4px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+
+    .sec-tabs::-webkit-scrollbar { display: none; }
+
+    .sec-tab {
+      appearance: none;
+      border: none;
+      border-bottom: 2px solid transparent;
+      background: transparent;
+      color: var(--ink-muted);
+      padding: 12px 10px 10px;
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .sec-tab:hover { color: var(--ink); }
+
+    .sec-tab.active {
+      color: var(--ink);
+      border-bottom-color: var(--accent);
+    }
+
+    .tab-cnt {
+      font-size: 11.5px;
+      font-weight: 500;
+      color: var(--ink-muted);
+      margin-left: 2px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .nav-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .shock-toggle {
+      appearance: none;
+      border: 1px solid var(--rule);
+      background: transparent;
+      color: var(--ink-body);
+      padding: 5px 10px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.15s ease;
+    }
+
+    .shock-toggle:hover { border-color: var(--accent); color: var(--accent); }
+    .shock-toggle.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+
+    .search-box {
+      width: 175px;
+      border: 1px solid var(--rule);
+      background: var(--surface);
+      color: var(--ink);
+      border-radius: 6px;
+      padding: 5px 10px;
+      font-size: 12.5px;
+      outline: none;
+      transition: border-color 0.15s ease, width 0.2s ease;
+    }
+
+    .search-box:focus { border-color: var(--ink); width: 215px; }
+    .search-box::placeholder { color: var(--ink-muted); }
+
+    .view-switch {
+      display: inline-flex;
+      border: 1px solid var(--rule);
+      border-radius: 6px;
+      overflow: hidden;
+      background: var(--surface);
+    }
+
+    .view-btn {
+      appearance: none;
+      border: none;
+      background: transparent;
+      color: var(--ink-muted);
+      padding: 5px 9px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .view-btn + .view-btn { border-left: 1px solid var(--rule); }
+    .view-btn:hover { color: var(--ink); }
+    .view-btn.active { background: var(--ink); color: var(--bg); }
+
+    /* ---- 主体容器 ---- */
+    .container {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 24px 24px 64px;
+    }
+
+    .snapshot-banner {
+      background: var(--surface-warm);
+      border-left: 3px solid var(--accent);
+      padding: 10px 14px;
+      margin-bottom: 20px;
+      font-size: 13px;
+      color: var(--ink-body);
+    }
+
+    .snapshot-banner a { color: var(--accent); font-weight: 600; text-decoration: none; }
+
+    /* ---- 4. 头版焦点 + 今日速览 (World in Brief) ---- */
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+      gap: 28px;
+      padding-bottom: 32px;
+      margin-bottom: 32px;
+      border-bottom: 1px solid var(--rule);
+      align-items: stretch;
+    }
+
+    .lead-card {
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-card);
+      transition: box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+
+    .lead-card:hover {
+      box-shadow: var(--shadow-hover);
+      border-color: var(--ink-muted);
+    }
+
+    .lead-media-link {
+      position: relative;
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      overflow: hidden;
+      background: var(--surface-warm);
+      text-decoration: none;
+    }
+
+    .lead-media-link img,
+    .story-media-link img,
+    .split-media-link img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+
+    .lead-card:hover .lead-media-link img,
+    .story-card:hover .story-media-link img,
+    .split-card:hover .split-media-link img {
+      transform: scale(1.028);
+    }
+
+    .lead-body {
+      padding: 20px 22px 18px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .lead-title {
+      margin: 6px 0 10px;
+      font-family: var(--font-serif);
+      font-size: clamp(20px, 2.1vw, 25px);
+      font-weight: 700;
+      line-height: 1.35;
+      color: var(--ink);
+    }
+
+    .lead-title a { text-decoration: none; }
+    .lead-title a:hover { color: var(--accent); }
+
+    .lead-summary {
+      margin: 0;
+      font-size: 14.5px;
+      line-height: 1.68;
+      color: var(--ink-body);
+    }
+
+    /* 右侧：今日速览 · WORLD IN BRIEF */
+    .brief-panel {
+      background: var(--surface-warm);
+      border-top: 3px solid var(--accent);
+      border-radius: 0 0 var(--radius) var(--radius);
+      padding: 20px 22px 18px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brief-panel-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      padding-bottom: 12px;
+      margin-bottom: 4px;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .brief-panel-title {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--ink);
+      letter-spacing: 0.02em;
+    }
+
+    .brief-panel-kicker {
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .brief-panel-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      justify-content: space-between;
+    }
+
+    .wib-item {
+      display: grid;
+      grid-template-columns: 28px 1fr;
+      gap: 10px;
+      padding: 13px 0;
+      border-bottom: 1px solid var(--rule);
+      align-items: start;
+    }
+
+    .wib-item:last-child { border-bottom: none; padding-bottom: 2px; }
+
+    .wib-num {
+      font-family: var(--font-serif);
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--accent);
+      line-height: 1.35;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .wib-kicker {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11.5px;
+      color: var(--ink-muted);
+      margin-bottom: 3px;
+    }
+
+    .wib-headline {
+      margin: 0 0 4px;
+      font-size: 15px;
+      font-weight: 650;
+      line-height: 1.42;
+      color: var(--ink);
+    }
+
+    .wib-headline a { text-decoration: none; }
+    .wib-headline a:hover { color: var(--accent); }
+
+    .wib-snippet {
+      margin: 0;
+      font-size: 12.5px;
+      line-height: 1.5;
+      color: var(--ink-body);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    /* ---- 5. 分板块标题（杂志视图） ---- */
+    .cat-section { margin-bottom: 38px; }
+    .cat-section:last-child { margin-bottom: 0; }
+
+    .section-head {
+      border-top: 2px solid var(--rule-strong);
+      padding-top: 12px;
+      margin-bottom: 18px;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .section-head-left {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .section-title {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--ink);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .section-kicker {
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+
+    .section-desc {
+      font-size: 12.5px;
+      color: var(--ink-muted);
+    }
+
+    /* ---- 6. 现代「上图下文」卡片（Perplexity / Apple News / 财新） ---- */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .story-card {
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-card);
+      transition: transform 0.18s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+
+    .story-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-hover);
+      border-color: var(--ink-muted);
+    }
+
+    .story-media-link {
+      position: relative;
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      background: var(--surface-warm);
+      text-decoration: none;
+    }
+
+    .media-shock-tag {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: rgba(153, 15, 61, 0.9);
+      color: #fff;
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      padding: 2px 8px;
+      border-radius: 4px;
+      backdrop-filter: blur(4px);
+    }
+
+    /* 无图时的极简印刷风格封面 */
+    .mono-cover {
+      width: 100%;
+      height: 100%;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      background: #1C2026;
+      color: #EFECE6;
+      position: relative;
+    }
+
+    .mono-cover-top {
+      font-size: 10px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #D2C7B5;
+      font-weight: 600;
+    }
+
+    .mono-cover-mid {
+      font-family: var(--font-serif);
+      font-size: 20px;
+      font-weight: 700;
+      color: #FFFFFF;
+    }
+
+    .mono-cover-bot {
+      font-size: 11px;
+      color: #A5AEBC;
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+      padding-top: 6px;
+    }
+
+    .story-content {
+      padding: 15px 17px 14px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .kicker-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12px;
+      color: var(--ink-muted);
+      margin-bottom: 6px;
+    }
+
+    .kicker-left {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .cat-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      flex-shrink: 0;
+      display: inline-block;
+    }
+
+    .cat-name {
+      font-weight: 650;
+      color: var(--ink-body);
+    }
+
+    .kicker-right {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+      font-size: 11.5px;
+      font-weight: 600;
+    }
+
+    .shock-txt { color: var(--accent); }
+    .sent-pos { color: var(--up); }
+    .sent-neg { color: var(--down); }
+
+    .story-title {
+      margin: 0 0 8px;
+      font-size: 16.5px;
+      font-weight: 650;
+      line-height: 1.42;
+      color: var(--ink);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .story-title a { text-decoration: none; }
+    .story-title a:hover { color: var(--accent); }
+
+    .story-summary {
+      margin: 0;
+      font-size: 13.5px;
+      line-height: 1.62;
+      color: var(--ink-body);
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .story-footer {
+      padding-top: 10px;
+      border-top: 1px solid var(--rule);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      font-size: 11.5px;
+      color: var(--ink-muted);
+    }
+
+    .meta-tags {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .entity-txt { color: var(--ink-muted); }
+    .basis-txt { color: var(--up); font-weight: 600; }
+
+    .sources-links {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      flex-wrap: wrap;
+    }
+
+    .multi-label {
+      color: var(--ink-body);
+      font-weight: 600;
+    }
+
+    .rel-src {
+      color: var(--ink-body);
+      text-decoration: none;
+      padding: 1px 6px;
+      border-radius: 4px;
+      background: var(--surface-warm);
+      border: 1px solid var(--rule);
+      font-size: 11px;
+      transition: border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .rel-src:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .read-more {
+      color: var(--ink-body);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .read-more:hover { color: var(--accent); }
+
+    /* ---- 7. 左图右文列表视图 (Split View) ---- */
+    .split-list {
+      max-width: 940px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .split-card {
+      display: grid;
+      grid-template-columns: 220px minmax(0, 1fr);
+      gap: 20px;
+      padding: 20px 0;
+      border-bottom: 1px solid var(--rule);
+      align-items: start;
+    }
+
+    .split-card:first-child { padding-top: 4px; }
+
+    .split-media-link {
+      position: relative;
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      border-radius: 8px;
+      overflow: hidden;
+      background: var(--surface-warm);
+      border: 1px solid var(--rule);
+      text-decoration: none;
+    }
+
+    .split-body {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      min-width: 0;
+    }
+
+    .split-title {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 650;
+      line-height: 1.38;
+      color: var(--ink);
+    }
+
+    .split-title a { text-decoration: none; }
+    .split-title a:hover { color: var(--accent); }
+
+    .split-summary {
+      margin: 2px 0 4px;
+      font-size: 14px;
+      line-height: 1.62;
+      color: var(--ink-body);
+    }
+
+    .split-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      font-size: 12px;
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }
+
+    /* ---- 8. 极简早报视图 (Economist World in Brief / Readhub 扫读模式) ---- */
+    .brief-stream {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-top: 3px solid var(--rule-strong);
+      border-radius: 0 0 var(--radius) var(--radius);
+      padding: 8px 28px 16px;
+    }
+
+    .brief-entry {
+      display: grid;
+      grid-template-columns: 38px minmax(0, 1fr);
+      gap: 12px;
+      padding: 16px 0;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .brief-entry:last-child { border-bottom: none; }
+
+    .brief-idx {
+      font-family: var(--font-serif);
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--accent);
+      line-height: 1.35;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .brief-entry-title {
+      margin: 2px 0 6px;
+      font-size: 16.5px;
+      font-weight: 650;
+      line-height: 1.42;
+      color: var(--ink);
+    }
+
+    .brief-entry-title a { text-decoration: none; }
+    .brief-entry-title a:hover { color: var(--accent); }
+
+    .brief-entry-sum {
+      margin: 0 0 8px;
+      font-size: 14px;
+      line-height: 1.64;
+      color: var(--ink-body);
+    }
+
+    /* ---- 空状态 & 页脚 ---- */
+    .empty-state {
+      background: var(--surface);
+      border: 1px dashed var(--rule);
+      border-radius: var(--radius);
+      padding: 48px 20px;
+      text-align: center;
+      color: var(--ink-muted);
+      font-size: 14px;
+    }
+
+    .page-footer {
+      margin-top: 48px;
+      padding-top: 18px;
+      border-top: 2px solid var(--rule-strong);
+      font-size: 12px;
+      color: var(--ink-muted);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .footer-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .footer-sources {
+      font-size: 11.5px;
+      line-height: 1.65;
+      color: var(--ink-muted);
+      opacity: 0.9;
+    }
+
+    .toast {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      background: var(--ink);
+      color: var(--bg);
+      padding: 10px 16px;
+      border-radius: 8px;
+      font-size: 13px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.22);
+      opacity: 0;
+      transform: translateY(8px);
+      pointer-events: none;
+      transition: all 0.2s ease;
+      z-index: 999;
+    }
+
+    .toast.show { opacity: 1; transform: translateY(0); }
+
+    /* ---- 响应式适配 ---- */
+    @media (max-width: 1040px) {
+      .cards-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .hero-grid { grid-template-columns: 1fr; gap: 20px; }
+      .ribbon-stats { display: none; }
+    }
+
+    @media (max-width: 720px) {
+      .market-ribbon-inner, .masthead, .section-nav, .container { padding-left: 16px; padding-right: 16px; }
+      .section-nav { flex-direction: column; align-items: stretch; padding-top: 4px; padding-bottom: 10px; gap: 8px; }
+      .nav-controls { justify-content: space-between; flex-wrap: wrap; }
+      .search-box { flex: 1; min-width: 130px; width: auto; }
+      .search-box:focus { width: auto; }
+      .cards-grid { grid-template-columns: 1fr; gap: 16px; }
+      .split-card { grid-template-columns: 1fr; gap: 12px; }
+      .brief-stream { padding: 6px 16px 12px; }
+      .masthead-util { font-size: 12px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="market-ribbon" role="region" aria-label="市场汇率与本期概览">
+    <div class="market-ribbon-inner">
+      <div class="tk-track"><span class="tk-label">Vietcombank</span><span class="tk-item"><span class="tk-code">USD/VND</span><span class="tk-val">26,170.00</span><span class="tk-chg flat">+0.00%</span></span><span class="tk-sep">·</span><span class="tk-item"><span class="tk-code">CNY/VND</span><span class="tk-val">3,966.39</span><span class="tk-chg flat">+0.00%</span></span><span class="tk-sep">·</span><span class="tk-item"><span class="tk-code">EUR/VND</span><span class="tk-val">29,083.15</span><span class="tk-chg flat">+0.00%</span></span><span class="tk-sep">·</span><span class="tk-item"><span class="tk-code">JPY/VND</span><span class="tk-val">167.33</span><span class="tk-chg flat">+0.00%</span></span><a class="tk-csv" href="../fx_rates.csv" download title="下载日度汇率序列 CSV">下载汇率</a></div>
+      <div class="ribbon-stats">
+        <span>今日精选 <strong>24</strong></span>
+        <span>高冲击 <strong class="accent-num">5</strong></span>
+        <span>沉淀底表 <strong>288</strong></span>
+        <span>信源 <strong>19/19</strong></span>
+      </div>
+    </div>
+  </div>
+
+  <header class="masthead">
+    <div class="masthead-util">
+      <div class="edition-date">
+        <span class="live-dot" aria-hidden="true"></span>
+        <span>2026年12月2日 星期三</span>
+        <span>·</span>
+        <span>更新于 00:02 (UTC+8)</span>
+      </div>
+      <div class="util-actions">
+        <a class="util-btn" href="../archive/index.html">往期存档</a>
+        <button class="util-btn" id="copyMdBtn" type="button">复制简报</button>
+        <button class="util-btn" id="downloadCsvBtn" type="button">导出底表 CSV</button>
+        <button class="util-btn util-btn-accent" id="refreshBtn" type="button">立即刷新</button>
+        <button class="util-btn" id="themeToggleBtn" type="button" aria-label="切换深浅色主题">☾ 深色</button>
+      </div>
+    </div>
+
+    <div class="masthead-title-block">
+      <div class="brand-eyebrow">VIETNAM EMPIRICAL FINANCE BRIEF</div>
+      <h1 class="brand-title">越南金融实证政经简报</h1>
+      <p class="brand-sub">面向金融实证研究的政策冲击、政治治理、贸易关税与市场摩擦追踪</p>
+    </div>
+  </header>
+
+  <nav class="section-nav-wrap" aria-label="研究维度与视图切换">
+    <div class="section-nav">
+      <div class="sec-tabs" id="catTabs">
+        <button class="sec-tab active" data-cat="all" type="button">全部 <span class="tab-cnt">24</span></button>
+          <button class="sec-tab" data-cat="policy_reg" type="button">制度与监管 <span class="tab-cnt">5</span></button>
+          <button class="sec-tab" data-cat="trade_fdi" type="button">贸易与关税 <span class="tab-cnt">5</span></button>
+          <button class="sec-tab" data-cat="macro_market" type="button">宏观与摩擦 <span class="tab-cnt">5</span></button>
+          <button class="sec-tab" data-cat="political_gov" type="button">政局与反腐 <span class="tab-cnt">5</span></button>
+          <button class="sec-tab" data-cat="corp_credit" type="button">信用与银行 <span class="tab-cnt">4</span></button>
+      </div>
+      <div class="nav-controls">
+        <button class="shock-toggle" id="shockOnlyBtn" type="button">⚡ 高冲击 (5)</button>
+        <input class="search-box" id="searchInput" type="search" placeholder="搜关税、央行、汇率…" aria-label="搜索简报" />
+        <div class="view-switch" role="group" aria-label="视图切换">
+          <button class="view-btn active" data-view="grid" type="button">上图卡片</button>
+          <button class="view-btn" data-view="split" type="button">左图列表</button>
+          <button class="view-btn" data-view="brief" type="button">极简早报</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="snapshot-banner">历史存档期次：<strong>2026-12-02</strong> · <a href="../index.html">返回最新一期简报 →</a></div>
+    <section id="feedContainer"></section>
+
+    <footer class="page-footer">
+      <div class="footer-top">
+        <div>仅供内部研究参考 · 新闻内容与配图版权归原媒体所有</div>
+        <div class="tabular">AI 中文实证提炼 · 信源连通 19/19 · v1.3.0</div>
+      </div>
+      <div class="footer-sources" id="sourceStatus"></div>
+    </footer>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    const ARTICLES = [{"id": "81c06a10cc1aef52", "category": "trade_fdi", "category_label": "贸易与关税", "category_full": "国际贸易、关税与供应链", "category_kicker": "TRADE, TARIFFS & SUPPLY CHAIN", "title": "美国商务部部长霍华德·鲁特尼克拒绝越南零关税协议", "summary": "美国商务部部长霍华德·鲁特尼克的讲话中拒绝了与越南的零关税协议，这将对美国与越南的贸易谈判产生重大影响。", "image_url": "https://s.yimg.com/lo/mysterio/api/17d92719298660886a577cf62e09540f03262ab2eca96a4887acf26acbcc08ba/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F0d6cc847416d967b214c066932f1119d", "source_name": "Yahoo Finance", "lang": "en", "url": "https://finance.yahoo.com/economy/policy/articles/absolutely-not-lutnick-says-zero-184849246.html", "published_at": "2026-11-30T10:48:00+00:00", "published_display": "11-30 18:48", "event_date": "2026-11-30", "importance": 4, "shock_level": "high", "sentiment": "negative", "sentiment_score": 0.6, "policy_flag": true, "entities": ["美国商务部", "越南", "零关税协议"], "tags": ["美国商务部", "越南"], "processed_mode": "llm", "summary_basis": "snippet", "source_count": 2, "related_sources": [{"source_name": "Yahoo Finance", "url": "https://finance.yahoo.com/economy/policy/articles/absolutely-not-lutnick-says-zero-184849246.html"}, {"source_name": "TIKR.com", "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNT045cmRGd2NVYUIyQmVkSjh0allCYkY0Znd0N0RIaUlVVUYxSXNIV2cyQnpuRjUtcFpkaFpyZzBNUFN1R1FKQU9nX09sQXJNWEhKb25nVHJRZkdISWlWLWxLRDhVeXF4aGdCdTRvRXE1ZERYUWZxc2xVazJFZENBODNuSHdyRG9OcHJXeXAyX0QwOW9aRnZQelQtVm5CejZLUGZveVY3dUhYS3ZiYzVwU3RyRjFYVUd4cGQ4?oc=5"}]}, {"id": "66cc2d10f6e848b8", "category": "trade_fdi", "category_label": "贸易与关税", "category_full": "国际贸易、关税与供应链", "category_kicker": "TRADE, TARIFFS & SUPPLY CHAIN", "title": "美国新一轮关税清单将越南列为征税重点", "summary": "美国公布新一轮关税清单，越南成为重点征税对象，可能影响中企在越南的业务发展。", "image_url": "", "source_name": "Sohu", "lang": "zh", "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOc0l3NDlvVWFFT3lwWVJ5RzlRNXNfaF92MW1tZkltMWoyNVFLQ08wVHZuMEpTbFBrRWl1dWcxbmJ6d3g2VDhVZDU1aF9DZEV0LVQwd0p6czNGYUpXLTF4b0lBXzNObkkzSEptcWlPVklHdTh5T0RJVTB5MUZCUDhKWk9CZ0ZiRW0xMkV2Vw?oc=5", "published_at": "2026-11-30T10:19:11+00:00", "published_display": "11-30 18:19", "event_date": "2026-11-30", "importance": 4, "shock_level": "high", "sentiment": "negative", "sentiment_score": -0.2, "policy_flag": true, "entities": ["美国", "越南", "中企"], "tags": ["美国", "越南"], "processed_mode": "llm", "summary_basis": "snippet", "source_count": 1, "related_sources": [{"source_name": "Sohu", "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOc0l3NDlvVWFFT3lwWVJ5RzlRNXNfaF92MW1tZkltMWoyNVFLQ08wVHZuMEpTbFBrRWl1dWcxbmJ6d3g2VDhVZDU1aF9DZEV0LVQwd0p6czNGYUpXLTF4b0lBXzNObkkzSEptcWlPVklHdTh5T0RJVTB5MUZCUDhKWk9CZ0ZiRW0xMkV2Vw?oc=5"}]}, {"id": "58df7a751b5627d2", "category": "trade_fdi", "category_label": "贸易与关税", "category_full": "国际贸易、关税与供应链", "category_kicker": "TRADE, TARIFFS & SUPPLY CHAIN", "title": "越南半导体出口强劲增长", "summary": "越南半导体出口在前半年增长54.5%，达到近300亿美元，主要产品包括计算机、电子设备和组件，出口额增长超过167%。", "image_url": "https://vcdn1-english.vnecdn.net/2026/11/30/wm1wm1lq0318421793694974347817-4694-6515-1796027908.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=hZjuRmIGp2rT97tF16_3wg", "source_name": "VnExpress International", "lang": "en", "url": "https://e.vnexpress.net/news/tech/vietnam-innovation/vietnam-ranks-among-world-s-leading-chip-exporters-5150616.html", "published_at": "2026-11-30T03:42:00+00:00", "published_display": "11-30 11:42", "event_date": "2026-11-30", "importance": 4, "shock_level": "high", "sentiment": "positive", "sentiment_score": 0.7, "policy_flag": false, "entities": ["越南", "半导体出口"], "tags": ["越南", "半导体出口"], "processed_mode": "llm", "summary_basis": "fulltext", "source_count": 2, "related_sources": [{"source_name": "VnExpress International", "url": "https://e.vnexpress.net/news/tech/vietnam-innovation/vietnam-ranks-among-world-s-leading-chip-exporters-5150616.html"}, {"source_name": "VietNamNet", "url": "https://vietnamnet.vn/en/vietnam-ranks-among-world-s-leading-chip-exporters-2580381.html"}]}, {"id": "68ef70b43ae11f41", "category": "trade_fdi", "category_label": "贸易与关税", "category_full": "国际贸易、关税与供应链", "category_kicker": "TRADE, TARIFFS & SUPPLY CHAIN", "title": "KB证券越南：美国可能对越南加征20%关税", "summary": "美国贸易代表办公室计划对越南加征额外关税，可能为20%。", "image_url": "https://www.bing.com/th?id=ONUT.m0X0e5fv76FATx33SS50IQ&pid=News&w=800&h=450&c=14", "source_name": "en.fnnews.com", "lang": "en", "url": "https://en.fnnews.com/news/202611301713160668", "published_at": "2026-11-29T19:58:00+00:00", "published_display": "11-30 03:58", "event_date": "2026-11-30", "importance": 4, "shock_level": "high", "sentiment": "negative", "sentiment_score": -0.3, "policy_flag": true, "entities": ["美国贸易代表办公室", "越南"], "tags": ["美国贸易代表办公室", "越南"], "processed_mode": "llm", "summary_basis": "snippet", "source_count": 1, "related_sources": [{"source_name": "en.fnnews.com", "url": "https://en.fnnews.com/news/202611301713160668"}]}, {"id": "27a48d681da49da2", "category": "trade_fdi", "category_label": "贸易与关税", "category_full": "国际贸易、关税与供应链", "category_kicker": "TRADE, TARIFFS & SUPPLY CHAIN", "title": "美国拟对越南商品加征关税", "summary": "美国计划对越南商品加征最高35%的关税，达成贸易协议后可能降至20%。", "image_url": "", "source_name": "BT财经", "lang": "zh", "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5HMUpjRkRzaWxmSTZiS3JMN3pyVjFTVkxfRVk5QkVIVURrQlE1Z2FwLS0wZGlxTHh1QTg4NVdmQmExREZxMzlEYlhfQXYyeU9DQVZ6d0lTT3NuRkV4?oc=5", "published_at": "2026-11-29T03:25:16+00:00", "published_display": "11-29 11:25", "event_date": "2026-11-29", "importance": 4, "shock_level": "high", "sentiment": "negative", "sentiment_score": -0.3, "policy_flag": true, "entities": ["美国", "越南", "关税"], "tags": ["美国", "越南"], "processed_mode": "llm", "summary_basis": "snippet", "source_count": 1, "related_sources": [{"source_name": "BT财经", "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5HMUpjRkRzaWxmSTZiS3JMN3pyVjFTVkxfRVk5QkVIVURrQlE1Z2FwLS0wZGlxTHh1QTg4NVdmQmExREZxMzlEYlhfQXYyeU9DQVZ6d0lTT3NuRkV4?oc=5"}]}, {"id": "ad1543fbf6bd325b", "category": "political_gov", "category_label": "政局与反腐", "category_full": "政治人事、反腐与治理", "category_kicker": "POLITICAL ECONOMY & GOVERNANCE", "title": "苏林强调加强军队建设", "summary": "苏林要求集中建设革命化、正规化、精干化、现代化的人民军队，提高综合质量和战斗准备能力。", "image_url": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/1/tong-bi-thu-chu-tich-nuoc-bao-dam-quan-doi-manh-hon-suc-chien-dau-cao-hon-3232.jpg?width=800&s=VXuWlb1LC0x2VaK1islSjw", "source_name": "VietnamNet 政治", "lang": "vi", "url": "https://vietnamnet.vn/tong-bi-thu-chu-tich-nuoc-bao-dam-quan-doi-manh-hon-2580860.html", "published_at": "2026-12-01T15:14:11+00:00", "published_display": "12-01 23:14", "event_date": "2026-12-01", "importance": 4, "shock_level": "medium", "sentiment": "positive", "sentiment_score": 0.7, "policy_flag": true, "entities": ["苏林", "人民军队"], "tags": ["苏林", "人民军队"], "processed_mode": "llm", "summary_basis": "snippet", "source_count": 1, "related_sources": [{"source_name": "VietnamNet 政治", "url": "https://vietnamnet.vn/tong-bi-thu-chu-tich-nuoc-bao-dam-quan-doi-manh-hon-2580860.html"}]}, {"id": "a5b1675bb39f6362", "category": "policy_reg", "category_label": "制度与监管", "category_full": "制度改革与金融监管", "category_kicker": "REGULATORY & POLICY SHOCK", "title": "越南电力法改革：塑造能源投资新阶段", "summary": "越南正在改革电力法，以塑造未来能源投资的新阶段。", "image_url": "", "source_name": "Legal 500", "lang": "en", "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRVIzN1N5QXBYMlJCbGRZTDRCQWdxN0FTNlltelo1cFdvNGlucmNScWhQdDVSRFRLaFpDNXl2M1JOSC1hZDVjU0VHMU8wQkRHQk5LOThObnBlUWlkemRpUHo3VmJaeEdXU2FPeE1nb1lESG53Tm5jTWkwLVQyNkQyZWV5N0xFMDJCSkx4MmdJa3FlN3pxWVZJZjYzZDhJUkZRa2p1RkliWDVoU1EwUEQxaURac0QzVnNTVnNtWDdRZ3lwSzlORnJYVXhJZDV4WnZzSEJfQlZFdUIxWEJjbU1wVjMtT1Y?oc=5", "published_at": "2026-12-01T12:22:53+00:00", "published_display": "12-01 20:22", "event_date": "2026-12-01", "importance": 4, "shock_level": "medium", "sentiment": "positive", "sentiment_score": 0.3, "policy_flag": true, "entities": ["电力法改革"], "tags": ["电力法改革"], "processed_mode": "llm", "summary_basis": "snippet", "source_count": 1, "related_sources": [{"source_name": "Legal 500", "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRVIzN1N5QXBYMlJCbGRZTDRCQWdxN0FTNlltelo1cFdvNGlucmNScWhQdDVSRFRLaFpDNXl2M1JOSC1hZDVjU0VHMU8wQkRHQk5LOThObnBlUWlkemRpUHo3VmJaeEdXU2FPeE1nb1lESG53Tm5jTWkwLVQyNkQyZWV5N0xFMDJCSkx4MmdJa3FlN3pxWVZJZjYzZDhJUkZRa2p1RkliWDVoU1EwUEQxaURac0QzVnNTVnNtWDdRZ3lwSzlORnJYVXhJZDV4WnZzSEJfQlZFdUIxWEJjbU1wVjMtT1Y?oc=5"}]}, {"id": "e981392464e757d3", "category": "macro_market", "category_label": "宏观与摩擦", "category_full": "宏观数据与市场分割信号", "category_kicker": "MACRO & MARKET FRICTIONS", "title": "穆迪：越南通过金融改革可能避免垃圾评级", "summary": "穆迪将越南主权评级从Ba2上调至Ba1，称治理改善和向高附加值行业转型是主要原因。", "image_url": "https://www.bing.com/th?id=ONUT.Nsxudf-nGp4uqSzNI-dIZA&pid=News&w=800&h=450&c=14", "source_name": "MarketScreener", "lang": "en", "url": "https://www.marketscreener.com/news/vietnam-may-escape-junk-rating-with-financial-reforms-says-moody-s-ce7851dfdb8cf02c", "published_at": "2026-11-30T23:56:00+00:00", "published_display": "12-01 07:56", "event_date": "2026-12-01", "importance": 4, "shock_level": "medium", "sentiment": "positive", "sentiment_score": 0.7, "policy_flag": true, "entities": ["越南", "穆迪"], "tags": ["越南", "穆迪"], "processed_mode": "llm", "summary_basis": "snippet", "source_count": 2, "related_sources": [{"source_name": "MarketScreener", "url": "https://www.marketscreener.com/news/vietnam-may-escape-junk-rating-with-financial-reforms-says-moody-s-ce7851dfdb8cf02c"}, {"source_name": "MarketWatch", "url": "https://www.marketwatch.com/story/vietnam-may-escape-junk-rating-with-financial-reforms-says-moody-s-3192f719"}]}, {"id": "23bb541231a5d8ee", "category": "macro_market", "category_label": "宏观与摩擦", "category_full": "宏观数据与市场分割信号", "category_kicker": "MACRO & MARKET FRICTIONS", "title": "央行计划向银行注入近4.9万亿", "summary": "央行计划在12月3日进行2亿美元的外汇兑换，预计为银行系统提供近4.89万亿越南盾的流动性。", "image_url": "https://cdnphoto.dantri.com.vn/8Hw3APOuUkceSM8dWMrdVbxKSrk=/2026/11/30/nhnn-du-kien-bom-them-gan-49-cropped-1796048986031.jpg", "source_name": "Dan Tri 财经", "lang": "vi", "url": "https://dantri.com.vn/kinh-doanh/nhnn-du-kien-bom-them-gan-49000-ty-dong-cho-cac-ngan-hang-20261130213242436.htm", "published_at": "2026-11-30T14:50:14+00:00", "published_display": "11-30 22:50", "event_date": "2026-11-30", "importance": 4, "shock_level": "medium", "sentiment": "neutral", "sentiment_score": 0.3, "policy_flag": true, "entities": ["越南国家银行"], "tags": ["越南国家银行"], "processed_mode": "llm", "summary_basis": "snippet", "source_count": 1, "related_sources": [{"source_name": "Dan Tri 财经", "url": "https://dantri.com.vn/kinh-doanh/nhnn-du-kien-bom-them-gan-49000-ty-dong-cho-cac-ngan-hang-20261130213242436.htm"}]}, {"id": "203227ae34e33479", "category": "macro_market", "category_label": "宏观与摩擦", "category_full": "宏观数据与市场分割信号", "category_kicker": "MACRO & MARKET FRICTIONS", "title": "越南股市三十年回顾", "summary": "越南股市在过去三十年中经历了许多重要时刻，逐步确立了其在经济中的地位。", "image_url": "https://cdnphoto.dantri.com.vn/HEwtcmCLukCHjBARHZQo81uqFkQ=/2026/11/30/30-nam-chung-khoan-viet-nam-1796025806212.jpg", "source_name": "Dan Tri 财经", "lang": "vi", "url": "https://dantri.com.vn/dt360/30-nam-chung-khoan-viet-nam-20261130150611156.htm", "published_at": "2026-11-30T11:32:00+00:00", "published_display": "11-30 19:32", "event_date": "2026-11-30", "importance": 4, "shock_level": "medium", "sentiment": "neutral", "sentiment_score": 0.3, "policy_flag": false, "entities": [], "tags": ["宏观与摩擦"], "processed_mode": "llm", "summary_basis": "snippet", "source_count": 2, "related_sources": [{"source_name": "Dan Tri 财经", "url": "https://dantri.com.vn/dt360/30-nam-chung-khoan-viet-nam-20261130150611156.htm"}, {"source_name": "VnExpress 越文财经", "url": "https://vnexpress.net/chung-khoan-viet-nam-da-giam-hon-7-tu-dau-nam-5150754.html"}]}, {"id": "f679998764051638", "category": "political_gov", "category_label": "政局与反腐", "category_full": "政治人事、反腐与治理", "category_kicker": "POLITICAL ECONOMY & GOVERNANCE", "title": "苏林与安江省讨论APEC 2027筹备工作", "summary": "苏林与安江省讨论APEC 2027筹备工作，要求加快准备工作，将富国岛打造为绿色海洋经济样本，推动国际旅游和服务业中心建设。", "image_url": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/11/30/tong-bi-thu-chu-tich-nuoc-lam-viec-voi-uy-ban-quoc-gia-apec-2027-tinh-an-giang-2352.jpg?width=800&s=q2lUP9avG_orVWB6-lpElw", "source_name": "VietnamNet 政治", "lang": "vi", "url": "https://vietnamnet.vn/tong-bi-thu-chu-tich-nuoc-lam-viec-voi-uy-ban-quoc-gia-apec-2580321.html", "published_at": "2026-11-30T08:52:36+00:00", "published_display": "11-30 16:52", "event_date": "2026-11-30", "importance": 4, "shock_level": "medium", "sentiment": "positive", "sentiment_score": 0.7, "policy_flag": true, "entities": ["苏林", "安江省", "APEC 2027"], "tags": ["苏林", "安江省"], "processed_mode": "llm", "summary_basis": "snippet", "source_count": 2, "related_sources": [{"source_name": "VietnamNet 政治", "url": "https://vietnamnet.vn/tong-bi-thu-chu-tich-nuoc-lam-viec-voi-uy-ban-quoc-gia-apec-2580321.html"}, {"source_name": "越南政府新闻网", "url": "https://cn.baochinhphu.vn/%E8%B6%8A%E5%85%B1%E4%B8%AD%E5%A4%AE%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E8%8B%8F%E6%9E%97%E8%A7%86%E5%AF%9F2027%E5%B9%B4APEC%E4%BC%9A%E8%AE%AE%E7%AD%B9%E5%A4%87%E5%B7%A5%E4%BD%9C-116261130104644433.htm"}]}, {"id": "dea7664c837436a9", "category": "corp_credit", "category_label": "信用与银行", "category_full": "公司信用、银行坏账与治理", "category_kicker": "CORPORATE CREDIT & BANKING", "title": "诺瓦兰德利用Taekwang项目资金借款220亿", "summary": "诺瓦兰德旗下两家子公司获得2177亿越南盾的信贷额度，以Taekwang项目资金作为担保。", "image_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/11/30/z6550252065046e15fb94408361-17-2247-2936-1796019855.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=Y3mLQRxrblZlj4-WRNotAg", "source_name": "VnExpress 越文财经", "lang": "vi", "url": "https://vnexpress.net/novaland-dung-von-tai-chu-du-an-taekwang-de-vay-gan-2-200-ty-dong-5150541.html", "published_at": "2026-11-30T07:16:39+00:00", "published_display": "11-30 15:16", "event_date": "2026-11-30", "importance": 4, "shock_level": "medium", "sentiment": "neutral", "sentiment_score": 0.3, "policy_flag": false, "entities": ["Novaland", "Taekwang", "TPBank"], "tags": ["Novaland", "Taekwang"], "processed_mode": "llm", "summary_basis": "fulltext", "source_count": 1, "related_sources": [{"source_name": "VnExpress 越文财经", "url": "https://vnexpress.net/novaland-dung-von-tai-chu-du-an-taekwang-de-vay-gan-2-200-ty-dong-5150541.html"}]}, {"id": "91f48894fb2cb181", "category": "policy_reg", "category_label": "制度与监管", "category_full": "制度改革与金融监管", "category_kicker": "REGULATORY & POLICY SHOCK", "title": "越南新中小企业发展法：外资中小企业受益", "summary": "越南新中小企业发展法将于2027年7月1日生效，符合条件的外资中小企业可享受三年的企业所得税豁免。", "image_url": "https://www.vietnam-briefing.com/news/wp-content/uploads/2026/11/Vietnams-New-SME-Development-Law.jpg", "source_name": "Vietnam Briefing", "lang": "en", "url": "https://www.vietnam-briefing.com/news/vietnams-new-sme-development-law-can-foreign-invested-smes-benefit.html/", "published_at": "2026-11-30T04:49:00+00:00", "published_display": "11-30 12:49", "event_date": "2026-11-30", "importance": 4, "shock_level": "medium", "sentiment": "positive", "sentiment_score": 0.5, "policy_flag": true, "entities": ["越南新中小企业发展法", "外资中小企业"], "tags": ["越南新中小企业发展法", "外资中小企业"], "processed_mode": "llm", "summary_basis": "fulltext", "source_count": 1, "related_sources": [{"source_name": "Vietnam Briefing", "url": "https://www.vietnam-briefing.com/news/vietnams-new-sme-development-law-can-foreign-invested-smes-benefit.html/"}]}, {"id": "3fc65bacb0cd1c54", "category": "political_gov", "category_label": "政局与反腐", "category_full": "政治人事、反腐与治理", "category_kicker": "POLITICAL ECONOMY & GOVERNANCE", "title": "苏林主席要求富国岛成为海岛城市发展的典范", "summary": "苏林主席要求富国岛成为海岛城市发展的典范，并展望将其打造为国际知名区域。", "image_url": "https://www.bing.com/th?id=ONUT.16n9Ine_uS5VBwN___xXBQ&pid=News&w=800&h=450&c=14", "source_name": "VnExpress International", "lang": "en", "url": "https://e.vnexpress.net/news/news/vietnam-s-top-leader-calls-on-phu-quoc-to-become-model-of-island-urban-development-as-apec-2027-approaches-5150811.html", "published_at": "2026-11-29T22:05:00+00:00", "published_display": "11-30 06:05", "event_date": "2026-11-30", "importance": 4, "shock_level": "medium", "sentiment": "positive", "sentiment_score": 0.6, "policy_flag": true, "entities": ["苏林", "富国岛"], "tags": ["苏林", "富国岛"], "processed_mode": "llm", "summary_basis": "snippet", "source_count": 1, "related_sources": [{"source_name": "VnExpress International", "url": "https://e.vnexpress.net/news/news/vietnam-s-top-leader-calls-on-phu-quoc-to-become-model-of-island-urban-development-as-apec-2027-approaches-5150811.html"}]}, {"id": "ca2534314ee5583c", "category": "political_gov", "category_label": "政局与反腐", "category_full": "政治人事、反腐与治理", "category_kicker": "POLITICAL ECONOMY & GOVERNANCE", "title": "越南副总理要求评估长滩国际机场质量问题", "summary": "越南副总理要求越南机场公司评估长滩国际机场所有程序错误的工作项目质量。", "image_url": "https://www.bing.com/th?id=ONUT.jYGp5pUjBkzP0ZaJj_K5zA&pid=News&w=800&h=450&c=14", "source_name": "VnExpress International", "lang": "en", "url": "https://www.msn.com/en-xl/news/other/developer-of-vietnam-s-largest-airport-long-thanh-ordered-to-vouch-for-every-flawed-work-item-after-asking-for-opening-delay/ar-AA2it1gG", "published_at": "2026-11-29T02:59:59+00:00", "published_display": "11-29 10:59", "event_date": "2026-11-29", "importance": 4, "shock_level": "medium", "sentiment": "neutral", "sentiment_score": 0.3, "policy_flag": true, "entities": ["越南副总理", "越南机场公司", "长滩国际机场"], "tags": ["越南副总理", "越南机场公司"], "processed_mode": "llm", "summary_basis": "snippet", "source_count": 1, "related_sources": [{"source_name": "VnExpress International", "url": "https://www.msn.com/en-xl/news/other/developer-of-vietnam-s-largest-airport-long-thanh-ordered-to-vouch-for-every-flawed-work-item-after-asking-for-opening-delay/ar-AA2it1gG"}]}, {"id": "bbb638c2dc49eb67", "category": "policy_reg", "category_label": "制度与监管", "category_full": "制度改革与金融监管", "category_kicker": "REGULATORY & POLICY SHOCK", "title": "越南扩大外国人才工作许可豁免", "summary": "越南从12月5日起将外国人才工作许可豁免类别从15个增加到18个，涵盖科技专家及其家属和参与国家人工智能发展计划的人员。", "image_url": "", "source_name": "Xinhua", "lang": "en", "url": "https://english.news.cn/20261201/98c7bf5208c94ffc862062087f846bc2/c.html", "published_at": "2026-11-30T19:54:00+00:00", "published_display": "12-01 03:54", "event_date": "2026-12-01", "importance": 3, "shock_level": "medium", "sentiment": "positive", "sentiment_score": 0.6, "policy_flag": true, "entities": ["越南政府", "外国人才工作许可"], "tags": ["越南政府", "外国人才工作许可"], "processed_mode": "llm", "summary_basis": "fulltext", "source_count": 1, "related_sources": [{"source_name": "Xinhua", "url": "https://english.news.cn/20261201/98c7bf5208c94ffc862062087f846bc2/c.html"}]}, {"id": "baf4f78546a5e5a2", "category": "macro_market", "category_label": "宏观与摩擦", "category_full": "宏观数据与市场分割信号", "category_kicker": "MACRO & MARKET FRICTIONS", "title": "财政部要求公开GRDP计算方法", "summary": "财政部要求统计局公开GRDP计算方法，提高数据透明度。", "image_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/11/30/wm1-wm1-grdp-1796008920-1224-1796009346.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=EJvfGqXbboWw2Lt5e0uzow", "source_name": "VnExpress 越文财经", "lang": "vi", "url": "https://vnexpress.net/bo-tai-chinh-yeu-cau-cong-khai-cach-tinh-grdp-5150456.html", "published_at": "2026-11-30T03:58:54+00:00", "published_display": "11-30 11:58", "event_date": "2026-11-30", "importance": 3, "shock_level": "medium", "sentiment": "neutral", "sentiment_score": 0.4, "policy_flag": true, "entities": ["财政部", "统计局"], "tags": ["财政部", "统计局"], "processed_mode": "llm", "summary_basis": "fulltext", "source_count": 1, "related_sources": [{"source_name": "VnExpress 越文财经", "url": "https://vnexpress.net/bo-tai-chinh-yeu-cau-cong-khai-cach-tinh-grdp-5150456.html"}]}, {"id": "3caa4164a4619506", "category": "macro_market", "category_label": "宏观与摩擦", "category_full": "宏观数据与市场分割信号", "category_kicker": "MACRO & MARKET FRICTIONS", "title": "多家银行降低存款利率", "summary": "今日多家银行降低存款利率，Agribank和VPBank等银行大幅下调了在线存款利率。", "image_url": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/11/30/2026-ngan-hang-lon-ha-sau-lai-suat-tiet-kiem-887.jpg?width=800&s=l2jj1idD5O88W8t8Clx5sw", "source_name": "VietnamNet 财经", "lang": "vi", "url": "https://vietnamnet.vn/lai-suat-ngan-hang-hom-nay-30-11-2026-ngan-hang-lon-ha-sau-lai-suat-tiet-kiem-2580114.html", "published_at": "2026-11-30T03:20:19+00:00", "published_display": "11-30 11:20", "event_date": "2026-11-30", "importance": 3, "shock_level": "medium", "sentiment": "neutral", "sentiment_score": 0.4, "policy_flag": false, "entities": ["存款利率", "Agribank", "VPBank"], "tags": ["存款利率", "Agribank"], "processed_mode": "llm", "summary_basis": "fulltext", "source_count": 1, "related_sources": [{"source_name": "VietnamNet 财经", "url": "https://vietnamnet.vn/lai-suat-ngan-hang-hom-nay-30-11-2026-ngan-hang-lon-ha-sau-lai-suat-tiet-kiem-2580114.html"}]}, {"id": "de58c586d614914e", "category": "political_gov", "category_label": "政局与反腐", "category_full": "政治人事、反腐与治理", "category_kicker": "POLITICAL ECONOMY & GOVERNANCE", "title": "全国公务员大会召开", "summary": "越南高层领导出席全国公务员大会，强调政治系统改革和新发展蓝图的重要性。", "image_url": "https://bcp.cdnchinhphu.vn/344443456812359680/2026/12/1/43810926749890023-1764306512792629468758-179608820411878530780-0-56-437-755-crop-179608821056598694176-1796092492898861709396-0-1-365-585-crop-17960925156581535073820.jpg", "source_name": "越南政府门户（英文）", "lang": "en", "url": "https://en.baochinhphu.vn/over-125000-civil-servants-join-national-conference-on-public-sector-employment-positions-111261201093724337.htm", "published_at": "2026-12-01T12:11:57.872810+00:00", "published_display": "12-01 20:11", "event_date": "2026-12-01", "importance": 4, "shock_level": "low", "sentiment": "neutral", "sentiment_score": 0.3, "policy_flag": true, "entities": ["General Secretary and President To Lam", "Prime Minister Le Minh Hung", "National Assembly Tran Thanh Man"], "tags": ["General Secretary and President To Lam", "Prime Minister Le Minh Hung"], "processed_mode": "llm", "summary_basis": "fulltext", "source_count": 1, "related_sources": [{"source_name": "越南政府门户（英文）", "url": "https://en.baochinhphu.vn/over-125000-civil-servants-join-national-conference-on-public-sector-employment-positions-111261201093724337.htm"}]}, {"id": "cef024680674920f", "category": "policy_reg", "category_label": "制度与监管", "category_full": "制度改革与金融监管", "category_kicker": "REGULATORY & POLICY SHOCK", "title": "越南税务部门推进预填申报简化流程", "summary": "越南税务部门正转向数据驱动模式，允许纳税人审查、确认或调整系统生成的税务申报表，以简化合规流程。", "image_url": "https://www.bing.com/th?id=ONUT.ZCv9IiSh98BjIhOcZC2ygA&pid=News&w=800&h=450&c=14", "source_name": "VIR", "lang": "en", "url": "https://vir.com.vn/vietnam-tax-authorities-to-move-towards-pre-filled-returns-to-ease-compliance-166334.html", "published_at": "2026-12-01T02:40:00+00:00", "published_display": "12-01 10:40", "event_date": "2026-12-01", "importance": 4, "shock_level": "low", "sentiment": "positive", "sentiment_score": 0.5, "policy_flag": true, "entities": ["Vietnam tax authorities"], "tags": ["Vietnam tax authorities"], "processed_mode": "llm", "summary_basis": "snippet", "source_count": 1, "related_sources": [{"source_name": "VIR", "url": "https://vir.com.vn/vietnam-tax-authorities-to-move-towards-pre-filled-returns-to-ease-compliance-166334.html"}]}, {"id": "7899bddea77f8298", "category": "policy_reg", "category_label": "制度与监管", "category_full": "制度改革与金融监管", "category_kicker": "REGULATORY & POLICY SHOCK", "title": "越南需制定促进数字经济增长的税收政策", "summary": "越南需要一个确保公平、征税和促进数字经济中企业繁荣的税收体系。", "image_url": "https://www.bing.com/th?id=ONUT.1HTDbqhX75SA9CJN-oJo-A&pid=News&w=800&h=450&c=14", "source_name": "VIR", "lang": "en", "url": "https://vir.com.vn/vietnam-needs-tax-policy-that-enables-digital-growth-166329.html", "published_at": "2026-12-01T02:04:00+00:00", "published_display": "12-01 10:04", "event_date": "2026-12-01", "importance": 4, "shock_level": "low", "sentiment": "neutral", "sentiment_score": 0.3, "policy_flag": true, "entities": ["tax policy", "digital economy"], "tags": ["tax policy", "digital economy"], "processed_mode": "llm", "summary_basis": "snippet", "source_count": 1, "related_sources": [{"source_name": "VIR", "url": "https://vir.com.vn/vietnam-needs-tax-policy-that-enables-digital-growth-166329.html"}]}, {"id": "964e7927f8d5c4a3", "category": "corp_credit", "category_label": "信用与银行", "category_full": "公司信用、银行坏账与治理", "category_kicker": "CORPORATE CREDIT & BANKING", "title": "河池燕窝公司加大科技投入，提升产品价值", "summary": "河池燕窝公司通过保护野生燕窝、深加工、建立研发中心和ERP系统等方式，提升产品质量并扩大出口市场。", "image_url": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/1/yen-sao-khanh-hoa-day-manh-cong-nghe-nang-cao-gia-tri-san-pham-2090.jpg?width=800&s=Z-AZJs422J5jkv9iiuXn9g", "source_name": "VietnamNet 财经", "lang": "vi", "url": "https://vietnamnet.vn/yen-sao-khanh-hoa-day-manh-cong-nghe-nang-cao-gia-tri-san-pham-2580760.html", "published_at": "2026-12-01T09:25:20+00:00", "published_display": "12-01 17:25", "event_date": "2026-12-01", "importance": 3, "shock_level": "low", "sentiment": "positive", "sentiment_score": 0.5, "policy_flag": false, "entities": ["河池燕窝公司"], "tags": ["河池燕窝公司"], "processed_mode": "llm", "summary_basis": "fulltext", "source_count": 1, "related_sources": [{"source_name": "VietnamNet 财经", "url": "https://vietnamnet.vn/yen-sao-khanh-hoa-day-manh-cong-nghe-nang-cao-gia-tri-san-pham-2580760.html"}]}, {"id": "71fc77b0cd11eb10", "category": "corp_credit", "category_label": "信用与银行", "category_full": "公司信用、银行坏账与治理", "category_kicker": "CORPORATE CREDIT & BANKING", "title": "越南物流行业评选活动即将举行", "summary": "越南报告与越南网联合举办物流行业评选活动，表彰2026年表现最佳的物流企业和个人，活动将于2027年1月在河内举行。", "image_url": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/11/30/cong-bo-top-10-va-top-5-cong-ty-uy-tin-nganh-logistics-nam-2026-2219.png?width=800&s=FIdYvkjSVYtAPCHZfpnZ3A", "source_name": "VietnamNet 财经", "lang": "vi", "url": "https://vietnamnet.vn/cong-bo-top-10-va-top-5-cong-ty-uy-tin-nganh-logistics-nam-2026-2580309.html", "published_at": "2026-11-30T08:40:00+00:00", "published_display": "11-30 16:40", "event_date": "2026-11-30", "importance": 3, "shock_level": "low", "sentiment": "positive", "sentiment_score": 0.5, "policy_flag": true, "entities": ["越南报告", "越南网", "物流行业评选活动"], "tags": ["越南报告", "越南网"], "processed_mode": "llm", "summary_basis": "fulltext", "source_count": 1, "related_sources": [{"source_name": "VietnamNet 财经", "url": "https://vietnamnet.vn/cong-bo-top-10-va-top-5-cong-ty-uy-tin-nganh-logistics-nam-2026-2580309.html"}]}, {"id": "07c032b525a60f13", "category": "corp_credit", "category_label": "信用与银行", "category_full": "公司信用、银行坏账与治理", "category_kicker": "CORPORATE CREDIT & BANKING", "title": "阳光集团新任CEO为科技博士", "summary": "阳光集团任命副CEO丁志辉为新任CEO，自11月30日起生效。丁志辉拥有日本早稻田大学博士学位，曾在多个领域工作。", "image_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/11/30/ode01599-1796011960-5018-1796012389.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=D57wJVxOv4YuDztD5WqQmQ", "source_name": "VnExpress 越文财经", "lang": "vi", "url": "https://vnexpress.net/tien-si-cong-nghe-lam-tong-giam-doc-sunshine-group-5150432.html", "published_at": "2026-11-30T05:15:17+00:00", "published_display": "11-30 13:15", "event_date": "2026-11-30", "importance": 3, "shock_level": "low", "sentiment": "neutral", "sentiment_score": 0.3, "policy_flag": false, "entities": ["阳光集团", "丁志辉"], "tags": ["阳光集团", "丁志辉"], "processed_mode": "llm", "summary_basis": "fulltext", "source_count": 1, "related_sources": [{"source_name": "VnExpress 越文财经", "url": "https://vnexpress.net/tien-si-cong-nghe-lam-tong-giam-doc-sunshine-group-5150432.html"}]}];
+    const SOURCES = [{"id": "dantri_vi_biz", "name": "Dan Tri 财经", "lang": "vi", "count": 16, "error": null}, {"id": "vietnamnet_vi_pol", "name": "VietnamNet 政治", "lang": "vi", "count": 14, "error": null}, {"id": "vietnamnet_vi_biz", "name": "VietnamNet 财经", "lang": "vi", "count": 15, "error": null}, {"id": "vnexpress_en_biz", "name": "VnExpress 财经", "lang": "en", "count": 10, "error": null}, {"id": "vnexpress_vi_biz", "name": "VnExpress 越文财经", "lang": "vi", "count": 16, "error": null}, {"id": "gnews_zh_finance", "name": "中文越南政经快讯", "lang": "zh", "count": 15, "error": null}, {"id": "bing_trade", "name": "关税与FDI（Bing）", "lang": "en", "count": 9, "error": null}, {"id": "gnews_en_intl", "name": "国际外媒越南政经", "lang": "en", "count": 10, "error": null}, {"id": "bing_macro", "name": "宏观与市场（Bing）", "lang": "en", "count": 6, "error": null}, {"id": "bing_official", "name": "官方机构发布（SBV/GSO/SSC/HOSE）", "lang": "en", "count": 7, "error": null}, {"id": "bing_politics", "name": "政局与反腐（Bing）", "lang": "en", "count": 5, "error": null}, {"id": "bing_policy", "name": "监管与立法（Bing）", "lang": "en", "count": 8, "error": null}, {"id": "gnews_en_trade", "name": "美越关税与FDI线索", "lang": "en", "count": 16, "error": null}, {"id": "gnews_en_politics", "name": "越南政局与反腐观察", "lang": "en", "count": 15, "error": null}, {"id": "baochinhphu_zh", "name": "越南政府新闻网", "lang": "zh", "count": 6, "error": null}, {"id": "baochinhphu_en", "name": "越南政府门户（英文）", "lang": "en", "count": 11, "error": null}, {"id": "gnews_en_policy", "name": "越南监管与立法线索", "lang": "en", "count": 12, "error": null}, {"id": "gnews_en_credit", "name": "越南银行与信用风险", "lang": "en", "count": 12, "error": null}, {"id": "bing_credit", "name": "银行与信用（Bing）", "lang": "en", "count": 6, "error": null}];
+    const BRIEFING_MD = "# 越南金融实证政经简报 (2026-12-02)\n> 更新时间：2026-12-02 00:02 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 5 条）\n\n## 1. 制度改革与金融监管（5 条）\n\n1. **越南电力法改革：塑造能源投资新阶段**\n   - 越南正在改革电力法，以塑造未来能源投资的新阶段。\n   - 来源：Legal 500（12-01 20:22） | 情绪：偏多 | 主体：电力法改革 | [原文](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRVIzN1N5QXBYMlJCbGRZTDRCQWdxN0FTNlltelo1cFdvNGlucmNScWhQdDVSRFRLaFpDNXl2M1JOSC1hZDVjU0VHMU8wQkRHQk5LOThObnBlUWlkemRpUHo3VmJaeEdXU2FPeE1nb1lESG53Tm5jTWkwLVQyNkQyZWV5N0xFMDJCSkx4MmdJa3FlN3pxWVZJZjYzZDhJUkZRa2p1RkliWDVoU1EwUEQxaURac0QzVnNTVnNtWDdRZ3lwSzlORnJYVXhJZDV4WnZzSEJfQlZFdUIxWEJjbU1wVjMtT1Y?oc=5)\n\n2. **越南新中小企业发展法：外资中小企业受益**\n   - 越南新中小企业发展法将于2027年7月1日生效，符合条件的外资中小企业可享受三年的企业所得税豁免。\n   - 来源：Vietnam Briefing（11-30 12:49） | 情绪：偏多 | 主体：越南新中小企业发展法 / 外资中小企业 | [原文](https://www.vietnam-briefing.com/news/vietnams-new-sme-development-law-can-foreign-invested-smes-benefit.html/)\n\n3. **越南扩大外国人才工作许可豁免**\n   - 越南从12月5日起将外国人才工作许可豁免类别从15个增加到18个，涵盖科技专家及其家属和参与国家人工智能发展计划的人员。\n   - 来源：Xinhua（12-01 03:54） | 情绪：偏多 | 主体：越南政府 / 外国人才工作许可 | [原文](https://english.news.cn/20261201/98c7bf5208c94ffc862062087f846bc2/c.html)\n\n4. **越南税务部门推进预填申报简化流程**\n   - 越南税务部门正转向数据驱动模式，允许纳税人审查、确认或调整系统生成的税务申报表，以简化合规流程。\n   - 来源：VIR（12-01 10:40） | 情绪：偏多 | 主体：Vietnam tax authorities | [原文](https://vir.com.vn/vietnam-tax-authorities-to-move-towards-pre-filled-returns-to-ease-compliance-166334.html)\n\n5. **越南需制定促进数字经济增长的税收政策**\n   - 越南需要一个确保公平、征税和促进数字经济中企业繁荣的税收体系。\n   - 来源：VIR（12-01 10:04） | 情绪：中性 | 主体：tax policy / digital economy | [原文](https://vir.com.vn/vietnam-needs-tax-policy-that-enables-digital-growth-166329.html)\n\n## 2. 国际贸易、关税与供应链（5 条）\n\n1. **美国商务部部长霍华德·鲁特尼克拒绝越南零关税协议** [高冲击候选]\n   - 美国商务部部长霍华德·鲁特尼克的讲话中拒绝了与越南的零关税协议，这将对美国与越南的贸易谈判产生重大影响。\n   - 来源：Yahoo Finance（11-30 18:48） | 情绪：偏空 | 主体：美国商务部 / 越南 / 零关税协议 | [原文](https://finance.yahoo.com/economy/policy/articles/absolutely-not-lutnick-says-zero-184849246.html)\n\n2. **美国新一轮关税清单将越南列为征税重点** [高冲击候选]\n   - 美国公布新一轮关税清单，越南成为重点征税对象，可能影响中企在越南的业务发展。\n   - 来源：Sohu（11-30 18:19） | 情绪：偏空 | 主体：美国 / 越南 / 中企 | [原文](https://news.google.com/rss/articles/CBMijAFBVV95cUxOc0l3NDlvVWFFT3lwWVJ5RzlRNXNfaF92MW1tZkltMWoyNVFLQ08wVHZuMEpTbFBrRWl1dWcxbmJ6d3g2VDhVZDU1aF9DZEV0LVQwd0p6czNGYUpXLTF4b0lBXzNObkkzSEptcWlPVklHdTh5T0RJVTB5MUZCUDhKWk9CZ0ZiRW0xMkV2Vw?oc=5)\n\n3. **越南半导体出口强劲增长** [高冲击候选]\n   - 越南半导体出口在前半年增长54.5%，达到近300亿美元，主要产品包括计算机、电子设备和组件，出口额增长超过167%。\n   - 来源：VnExpress International（11-30 11:42） | 情绪：偏多 | 主体：越南 / 半导体出口 | [原文](https://e.vnexpress.net/news/tech/vietnam-innovation/vietnam-ranks-among-world-s-leading-chip-exporters-5150616.html)\n\n4. **KB证券越南：美国可能对越南加征20%关税** [高冲击候选]\n   - 美国贸易代表办公室计划对越南加征额外关税，可能为20%。\n   - 来源：en.fnnews.com（11-30 03:58） | 情绪：偏空 | 主体：美国贸易代表办公室 / 越南 | [原文](https://en.fnnews.com/news/202611301713160668)\n\n5. **美国拟对越南商品加征关税** [高冲击候选]\n   - 美国计划对越南商品加征最高35%的关税，达成贸易协议后可能降至20%。\n   - 来源：BT财经（11-29 11:25） | 情绪：偏空 | 主体：美国 / 越南 / 关税 | [原文](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5HMUpjRkRzaWxmSTZiS3JMN3pyVjFTVkxfRVk5QkVIVURrQlE1Z2FwLS0wZGlxTHh1QTg4NVdmQmExREZxMzlEYlhfQXYyeU9DQVZ6d0lTT3NuRkV4?oc=5)\n\n## 3. 宏观数据与市场分割信号（5 条）\n\n1. **穆迪：越南通过金融改革可能避免垃圾评级**\n   - 穆迪将越南主权评级从Ba2上调至Ba1，称治理改善和向高附加值行业转型是主要原因。\n   - 来源：MarketScreener（12-01 07:56） | 情绪：偏多 | 主体：越南 / 穆迪 | [原文](https://www.marketscreener.com/news/vietnam-may-escape-junk-rating-with-financial-reforms-says-moody-s-ce7851dfdb8cf02c)\n\n2. **央行计划向银行注入近4.9万亿**\n   - 央行计划在12月3日进行2亿美元的外汇兑换，预计为银行系统提供近4.89万亿越南盾的流动性。\n   - 来源：Dan Tri 财经（11-30 22:50） | 情绪：中性 | 主体：越南国家银行 | [原文](https://dantri.com.vn/kinh-doanh/nhnn-du-kien-bom-them-gan-49000-ty-dong-cho-cac-ngan-hang-20261130213242436.htm)\n\n3. **越南股市三十年回顾**\n   - 越南股市在过去三十年中经历了许多重要时刻，逐步确立了其在经济中的地位。\n   - 来源：Dan Tri 财经（11-30 19:32） | 情绪：中性 | [原文](https://dantri.com.vn/dt360/30-nam-chung-khoan-viet-nam-20261130150611156.htm)\n\n4. **财政部要求公开GRDP计算方法**\n   - 财政部要求统计局公开GRDP计算方法，提高数据透明度。\n   - 来源：VnExpress 越文财经（11-30 11:58） | 情绪：中性 | 主体：财政部 / 统计局 | [原文](https://vnexpress.net/bo-tai-chinh-yeu-cau-cong-khai-cach-tinh-grdp-5150456.html)\n\n5. **多家银行降低存款利率**\n   - 今日多家银行降低存款利率，Agribank和VPBank等银行大幅下调了在线存款利率。\n   - 来源：VietnamNet 财经（11-30 11:20） | 情绪：中性 | 主体：存款利率 / Agribank / VPBank | [原文](https://vietnamnet.vn/lai-suat-ngan-hang-hom-nay-30-11-2026-ngan-hang-lon-ha-sau-lai-suat-tiet-kiem-2580114.html)\n\n## 4. 政治人事、反腐与治理（5 条）\n\n1. **苏林强调加强军队建设**\n   - 苏林要求集中建设革命化、正规化、精干化、现代化的人民军队，提高综合质量和战斗准备能力。\n   - 来源：VietnamNet 政治（12-01 23:14） | 情绪：偏多 | 主体：苏林 / 人民军队 | [原文](https://vietnamnet.vn/tong-bi-thu-chu-tich-nuoc-bao-dam-quan-doi-manh-hon-2580860.html)\n\n2. **苏林与安江省讨论APEC 2027筹备工作**\n   - 苏林与安江省讨论APEC 2027筹备工作，要求加快准备工作，将富国岛打造为绿色海洋经济样本，推动国际旅游和服务业中心建设。\n   - 来源：VietnamNet 政治（11-30 16:52） | 情绪：偏多 | 主体：苏林 / 安江省 / APEC 2027 | [原文](https://vietnamnet.vn/tong-bi-thu-chu-tich-nuoc-lam-viec-voi-uy-ban-quoc-gia-apec-2580321.html)\n\n3. **苏林主席要求富国岛成为海岛城市发展的典范**\n   - 苏林主席要求富国岛成为海岛城市发展的典范，并展望将其打造为国际知名区域。\n   - 来源：VnExpress International（11-30 06:05） | 情绪：偏多 | 主体：苏林 / 富国岛 | [原文](https://e.vnexpress.net/news/news/vietnam-s-top-leader-calls-on-phu-quoc-to-become-model-of-island-urban-development-as-apec-2027-approaches-5150811.html)\n\n4. **越南副总理要求评估长滩国际机场质量问题**\n   - 越南副总理要求越南机场公司评估长滩国际机场所有程序错误的工作项目质量。\n   - 来源：VnExpress International（11-29 10:59） | 情绪：中性 | 主体：越南副总理 / 越南机场公司 / 长滩国际机场 | [原文](https://www.msn.com/en-xl/news/other/developer-of-vietnam-s-largest-airport-long-thanh-ordered-to-vouch-for-every-flawed-work-item-after-asking-for-opening-delay/ar-AA2it1gG)\n\n5. **全国公务员大会召开**\n   - 越南高层领导出席全国公务员大会，强调政治系统改革和新发展蓝图的重要性。\n   - 来源：越南政府门户（英文）（12-01 20:11） | 情绪：中性 | 主体：General Secretary and President To Lam / Prime Minister Le Minh Hung / National Assembly Tran Thanh Man | [原文](https://en.baochinhphu.vn/over-125000-civil-servants-join-national-conference-on-public-sector-employment-positions-111261201093724337.htm)\n\n## 5. 公司信用、银行坏账与治理（4 条）\n\n1. **诺瓦兰德利用Taekwang项目资金借款220亿**\n   - 诺瓦兰德旗下两家子公司获得2177亿越南盾的信贷额度，以Taekwang项目资金作为担保。\n   - 来源：VnExpress 越文财经（11-30 15:16） | 情绪：中性 | 主体：Novaland / Taekwang / TPBank | [原文](https://vnexpress.net/novaland-dung-von-tai-chu-du-an-taekwang-de-vay-gan-2-200-ty-dong-5150541.html)\n\n2. **河池燕窝公司加大科技投入，提升产品价值**\n   - 河池燕窝公司通过保护野生燕窝、深加工、建立研发中心和ERP系统等方式，提升产品质量并扩大出口市场。\n   - 来源：VietnamNet 财经（12-01 17:25） | 情绪：偏多 | 主体：河池燕窝公司 | [原文](https://vietnamnet.vn/yen-sao-khanh-hoa-day-manh-cong-nghe-nang-cao-gia-tri-san-pham-2580760.html)\n\n3. **越南物流行业评选活动即将举行**\n   - 越南报告与越南网联合举办物流行业评选活动，表彰2026年表现最佳的物流企业和个人，活动将于2027年1月在河内举行。\n   - 来源：VietnamNet 财经（11-30 16:40） | 情绪：偏多 | 主体：越南报告 / 越南网 / 物流行业评选活动 | [原文](https://vietnamnet.vn/cong-bo-top-10-va-top-5-cong-ty-uy-tin-nganh-logistics-nam-2026-2580309.html)\n\n4. **阳光集团新任CEO为科技博士**\n   - 阳光集团任命副CEO丁志辉为新任CEO，自11月30日起生效。丁志辉拥有日本早稻田大学博士学位，曾在多个领域工作。\n   - 来源：VnExpress 越文财经（11-30 13:15） | 情绪：中性 | 主体：阳光集团 / 丁志辉 | [原文](https://vnexpress.net/tien-si-cong-nghe-lam-tong-giam-doc-sunshine-group-5150432.html)\n";
+    const EVENTS_CSV = "event_date,published_at_cn,category_code,category_label,shock_level,policy_flag,sentiment,sentiment_score,importance,entities,title,summary,source_name,lang,url,processed_mode\r\n2026-12-01,2026-12-01 23:14:11,political_gov,政治人事、反腐与治理,medium,1,positive,0.7,4,苏林; 人民军队,苏林强调加强军队建设,苏林要求集中建设革命化、正规化、精干化、现代化的人民军队，提高综合质量和战斗准备能力。,VietnamNet 政治,vi,https://vietnamnet.vn/tong-bi-thu-chu-tich-nuoc-bao-dam-quan-doi-manh-hon-2580860.html,llm\r\n2026-12-01,2026-12-01 23:11:09,macro_market,宏观数据与市场分割信号,medium,0,negative,-0.4,3,金价; UBS; 3150美元/盎司,金价下跌35%，专家警告尚未见底,金价从历史高点大幅调整，UBS下调短期预期，专家预测金价可能跌至3150美元/盎司。,Dan Tri 财经,vi,https://dantri.com.vn/kinh-doanh/vang-da-boc-hoi-35-tu-dinh-chuyen-gia-canh-bao-chua-phai-day-20261201202225620.htm,llm\r\n2026-12-01,2026-12-01 22:31:40,macro_market,宏观数据与市场分割信号,medium,0,positive,0.5,3,油价; 霍尔木兹海峡; 中东运输,霍尔木兹海峡事件推高油价,油价在11月大幅下跌后反弹，因中东运输风险加剧，尽管市场仍担心供应过剩。,Dan Tri 财经,vi,https://dantri.com.vn/kinh-doanh/gia-dau-the-gioi-dao-chieu-tang-sau-chuoi-su-co-tai-eo-bien-hormuz-20261201210921410.htm,llm\r\n2026-12-01,2026-12-01 22:29:02,political_gov,政治人事、反腐与治理,medium,1,neutral,0.3,3,白俄罗斯总统卢卡申科; 越南国家主席苏林,白俄罗斯总统访问越南,白俄罗斯总统卢卡申科应越南国家主席苏林邀请，于12月1日至3日访问越南。,VietnamNet 政治,vi,https://vietnamnet.vn/tong-thong-belarus-lukashenko-bat-dau-tham-viet-nam-2580781.html,llm\r\n2026-12-01,2026-12-01 22:14:33,macro_market,宏观数据与市场分割信号,low,1,neutral,0.0,2,龙马公司; 副总理; 土地拍卖,企业土地拍卖多年未得解决,龙马公司因竞拍土地多年未得解决，获得副总理协助解决。,Dan Tri 财经,vi,https://dantri.com.vn/kinh-doanh/trung-dau-gia-hon-7-nam-chua-nhan-dat-doanh-nghiep-duoc-pho-thu-tuong-go-vuong-20261201171743404.htm,llm\r\n2026-12-01,2026-12-01 22:10:21,political_gov,政治人事、反腐与治理,medium,1,neutral,0.3,3,越南总理黎明兴; 联合国教科文组织总干事艾哈迈德·埃尔-埃纳尼,越南总理会见联合国教科文组织总干事,越南总理黎明兴在河内政府办公大楼会见联合国教科文组织总干事艾哈迈德·埃尔-埃纳尼，讨论越南与联合国教科文组织的合作。,越南政府门户（英文）,en,https://en.baochinhphu.vn/prime-minister-le-minh-hung-hosts-unesco-director-general-khaled-el-enany-111261201201554615.htm,llm\r\n2026-12-01,2026-12-01 21:38:20,macro_market,宏观数据与市场分割信号,medium,1,neutral,0.3,4,Hồ Quốc Dũng; Hưng Yên; Dragonmats 1,企业等待7年未获土地补偿，副总理要求加快处理,副总理要求省府加快处理企业7年前竞拍土地未获补偿的问题，已要求省府进行核查和强制执行。,VnExpress 越文财经,vi,https://vnexpress.net/yeu-cau-giao-dat-truoc-tet-cho-doanh-nghiep-cho-7-nam-chua-nhan-tai-san-dau-gia-5151173.html,llm\r\n2026-12-01,2026-12-01 21:38:20,macro_market,宏观数据与市场分割信号,medium,1,neutral,0.3,4,Hồ Quốc Dũng; Hưng Yên; Dragonmats 1,企业等待7年未获土地补偿，副总理要求加快处理,副总理要求省府加快处理企业7年前竞拍土地未获补偿的问题，已要求省府进行核查和强制执行。,VnExpress 越文财经,vi,https://vnexpress.net/yeu-cau-giao-dat-truoc-tet-cho-doanh-nghiep-hon-7-nam-chua-nhan-tai-san-dau-gia-5151173.html,llm\r\n2026-12-01,2026-12-01 21:36:55,macro_market,宏观数据与市场分割信号,low,0,neutral,0.3,3,高拍大学,高拍大楼和9层楼地块拍卖，起拍价近416亿,位于河内安富东区的高拍大学地块和9层楼物业被拍卖，起拍价接近416亿。,Dan Tri 财经,vi,https://dantri.com.vn/kinh-doanh/dau-gia-khu-dat-va-toa-nha-9-tang-cua-truong-cao-dang-khoi-diem-gan-416-ty-dong-20261201184917993.htm,llm\r\n2026-12-01,2026-12-01 21:00:00,corp_credit,公司信用、银行坏账与治理,low,0,positive,0.5,3,NCB; Sun PhuQuoc Airways,NCB储蓄计划，享受Sun PhuQuoc Airways航空特权,NCB储蓄计划提供高利率和Sun PhuQuoc Airways航空特权，客户可享受航空和度假服务。,VietnamNet 财经,vi,https://vietnamnet.vn/gui-tiet-kiem-ncb-nhan-uu-dai-bay-cung-sun-phuquoc-airways-2580817.html,llm\r\n2026-12-01,2026-12-01 20:52:26,corp_credit,公司信用、银行坏账与治理,low,1,neutral,0.3,3,税务部门; 100多万网络商户,逾100万电商需缴税，税务管理趋严,税务部门利用大数据和多银行、物流公司的数据，加强对相关多万网络商户的税务监管。,VietnamNet 财经,vi,https://vietnamnet.vn/hon-1-trieu-ho-kinh-doanh-online-vao-dien-quan-ly-thue-2580792.html,llm\r\n2026-12-01,2026-12-01 20:46:31,political_gov,政治人事、反腐与治理,low,0,neutral,0.3,2,越南; 瓦努阿图,越南与瓦努阿图外交关系回顾,越南与瓦努阿图自40多年前建立外交关系，越南评价两国关系历史悠久。,VietnamNet 政治,vi,https://vietnamnet.vn/tong-bi-thu-chu-tich-nuoc-viet-nam-vanuatu-co-lien-he-lau-doi-2580816.html,llm\r\n2026-12-01,2026-12-01 20:29:49,corp_credit,公司信用、银行坏账与治理,low,1,negative,0.3,2,公司; 380万元; 直销许可,公司因违规直销被罚,因违规直销，一家公司被罚款380万元，并收回直销许可。,Dan Tri 财经,vi,https://dantri.com.vn/kinh-doanh/mot-cong-ty-bi-phat-380-trieu-dong-thu-hoi-giay-chung-nhan-ban-hang-da-cap-20261201181119125.htm,llm\r\n2026-12-01,2026-12-01 20:22:53,policy_reg,制度改革与金融监管,medium,1,positive,0.3,4,电力法改革,越南电力法改革：塑造能源投资新阶段,越南正在改革电力法，以塑造未来能源投资的新阶段。,Legal 500,en,https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRVIzN1N5QXBYMlJCbGRZTDRCQWdxN0FTNlltelo1cFdvNGlucmNScWhQdDVSRFRLaFpDNXl2M1JOSC1hZDVjU0VHMU8wQkRHQk5LOThObnBlUWlkemRpUHo3VmJaeEdXU2FPeE1nb1lESG53Tm5jTWkwLVQyNkQyZWV5N0xFMDJCSkx4MmdJa3FlN3pxWVZJZjYzZDhJUkZRa2p1RkliWDVoU1EwUEQxaURac0QzVnNTVnNtWDdRZ3lwSzlORnJYVXhJZDV4WnZzSEJfQlZFdUIxWEJjbU1wVjMtT1Y?oc=5,llm\r\n2026-12-01,2026-12-01 20:11:57,policy_reg,制度改革与金融监管,medium,1,neutral,0.3,4,Decree; casino business,越南出台赌博业管理新规定,越南政府发布新法令，规范赌场业务及其管理活动，强调严格控制，确保合规。,越南政府门户（英文）,en,https://en.baochinhphu.vn/new-regulations-for-casino-business-and-management-111261201093509125.htm,llm\r\n2026-12-01,2026-12-01 20:11:57,political_gov,政治人事、反腐与治理,low,1,neutral,0.3,4,General Secretary and President To Lam; Prime Minister Le Minh Hung; National Assembly Tran Thanh Man,全国公务员大会召开,越南高层领导出席全国公务员大会，强调政治系统改革和新发展蓝图的重要性。,越南政府门户（英文）,en,https://en.baochinhphu.vn/over-125000-civil-servants-join-national-conference-on-public-sector-employment-positions-111261201093724337.htm,llm\r\n2026-12-01,2026-12-01 20:11:57,policy_reg,制度改革与金融监管,medium,1,neutral,0.3,4,Decree No. 393/2026/ND-CP; foreign workers,新法令将于2026年生效,越南政府发布新法令，调整外国工人政策，简化工作许可续签流程，但加强了内部调动和短期工作豁免的要求。,越南政府门户（英文）,en,https://en.baochinhphu.vn/new-policies-to-take-effect-in-december-2026-111261130151742614.htm,llm\r\n2026-12-01,2026-12-01 20:11:57,trade_fdi,国际贸易、关税与供应链,medium,0,positive,0.7,4,Viet Nam; semiconductor market,越南成为全球第八大芯片出口国,越南在半导体市场中的份额从2018年的1.6%增长到2024年的2.4%，得益于其在全球半导体供应链中的深度整合和吸引国际半导体公司。,越南政府门户（英文）,en,https://en.baochinhphu.vn/viet-nam-emerges-as-worlds-eighth-largest-chip-exporter-111261201154411955.htm,llm\r\n2026-12-01,2026-12-01 20:11:57,trade_fdi,国际贸易、关税与供应链,medium,1,positive,0.5,4,越南; 日本; Keidanren Japan-Viet Nam Economic Committee,越南与日本加强核心科技合作,越南总理潘庭大呼吁日本企业投资研发，促进科技、创新和数字化转型合作。,越南政府门户（英文）,en,https://en.baochinhphu.vn/viet-nam-japan-step-up-cooperation-in-core-technology-transfer-111261201161711838.htm,llm\r\n2026-12-01,2026-12-01 20:11:57,political_gov,政治人事、反腐与治理,low,1,positive,0.5,4,苏林,苏林在国家视频会议上讲话,苏林在国家视频会议上表示，新组织架构已运行近一年半，期望新架构能更高效地处理工作。,越南政府门户（英文）,en,https://en.baochinhphu.vn/to-lams-remarks-on-completing-public-sector-job-position-system-111261201160935725.htm,llm\r\n2026-12-01,2026-12-01 19:34:44,macro_market,宏观数据与市场分割信号,low,0,neutral,0.3,4,MSB; Moody’s,越南MSB银行获得穆迪稳定评级,穆迪对越南MSB银行的存款和发行人评级为Ba3，银行的信用评级展望为稳定。,Dan Tri 财经,vi,https://dantri.com.vn/kinh-doanh/msb-tiep-tuc-duoc-moodys-danh-gia-trien-vong-on-dinh-20261201182337189.htm,llm\r\n2026-12-01,2026-12-01 19:18:30,trade_fdi,国际贸易、关税与供应链,low,0,neutral,0.3,3,乐高; 嘉士伯,越南可再生能源：乐高和嘉士伯的来源,文章讨论了越南可再生能源市场，特别是乐高和嘉士伯如何利用该市场。,Vietnam Briefing,en,https://news.google.com/rss/articles/CBMinAFBVV95cUxOU1JDekFGSDB0RnFtNXJwTnhZZU1FU3Y5V3BTX0RjYjV4WGlmX3JyUVpXLThLLV9uRWxvT1F2Q3ZUeWkxY3V3eXg0dkJHM2NWdUstQTk0NW44QzNTOE1fTWxMZlZJZElWMXZ5YUNHbTZBZk1nYlhpMXk2X2lnVDNuLTFWam5tOWFPTEc5a0MyaXBkMnNHRHlPLXk3Qjg?oc=5,llm\r\n2026-12-01,2026-12-01 19:00:00,macro_market,宏观数据与市场分割信号,low,0,neutral,0.3,4,长滩; 人工智能; 数据中心,长滩成为东南亚潜在的大型数据中心枢纽,随着人工智能的发展，东南亚的数据中心行业正在迅速增长。新加坡因其强大的电信联系和商业环境成为区域枢纽，但土地、成本和能源限制促使扩展到邻近市场，如马来西亚的 Johor。,VnExpress 财经,en,https://e.vnexpress.net/news/business/long-thanh-emerges-as-potential-hyperscale-data-center-hub-amid-ai-boom-5151117.html,llm\r\n2026-12-01,2026-12-01 19:00:00,corp_credit,公司信用、银行坏账与治理,low,0,positive,0.5,2,河内啤酒,河内啤酒推出2027年春节促销活动,河内啤酒推出春节促销活动，最高奖金150万元，旨在感谢长期支持的客户。,VietnamNet 财经,vi,https://vietnamnet.vn/bia-ha-noi-tung-khuyen-mai-tet-2027-giai-cao-nhat-150-trieu-dong-2580791.html,llm\r\n2026-12-01,2026-12-01 18:56:34,trade_fdi,国际贸易、关税与供应链,medium,1,positive,0.5,4,Keidanren; Phạm Gia Túc,推动与日本企业合作五大领域,越南副总理建议加强与日本企业合作，涵盖高科技、基础设施、能源、人力资源和金融等领域。,Dan Tri 财经,vi,https://dantri.com.vn/kinh-doanh/thuc-day-5-nhom-noi-dung-hop-tac-voi-cac-doanh-nghiep-nhat-ban-20261201170749905.htm,llm\r\n2026-12-01,2026-12-01 18:00:00,macro_market,宏观数据与市场分割信号,low,0,positive,0.4,3,SHB; 越南影响投资论坛,越南SHB银行国际融资助力可持续发展,越南SHB银行在越南影响投资论坛上分享国际融资经验，支持可持续发展项目。,VietnamNet 财经,vi,https://vietnamnet.vn/shb-ket-noi-dong-von-quoc-te-tiep-suc-doanh-nghiep-phat-trien-ben-vung-2580770.html,llm\r\n2026-12-01,2026-12-01 17:55:49,political_gov,政治人事、反腐与治理,low,0,neutral,0.2,2,越南民族与宗教部; 梵蒂冈外交次长,越南民族与宗教部与梵蒂冈外交次长会面,越南民族与宗教部部长与梵蒂冈外交次长会面，讨论越南与梵蒂冈的合作内容。,VietnamNet 政治,vi,https://vietnamnet.vn/bo-truong-nguyen-dinh-khang-tiep-xa-giao-duc-ong-mihaita-blaj-2580677.html,llm\r\n2026-12-01,2026-12-01 17:50:00,macro_market,宏观数据与市场分割信号,low,0,positive,0.3,3,220kV 岚洞变电站; 北宁市,220kV 岚洞变电站投入运行,220kV 岚洞变电站及连接线路投入运行，提升北宁市供电能力，特别是工业园区的供电。,VietnamNet 财经,vi,https://vietnamnet.vn/dong-dien-tram-bien-ap-220kv-yen-dung-tang-cuong-cap-dien-cho-bac-ninh-2580777.html,llm\r\n2026-12-01,2026-12-01 17:43:24,macro_market,宏观数据与市场分割信号,low,1,neutral,0.3,3,全国集中促销活动,全国启动大型促销活动，企业可提供最高100%折扣,从2026年12月1日至2027年1月5日，全国范围内将举办第二次全国集中促销活动，企业可提供最高100%折扣。,Dan Tri 财经,vi,https://dantri.com.vn/kinh-doanh/ca-nuoc-buoc-vao-thang-khuyen-mai-doanh-nghiep-duoc-giam-gia-toi-100-20261201154348081.htm,llm\r\n2026-12-01,2026-12-01 17:40:21,macro_market,宏观数据与市场分割信号,low,0,neutral,0.3,3,黄金; 股票,500万越南盾投资黄金还是股票？,对于有经验的投资者，建议根据不将所有鸡蛋放在一个篮子里的原则，选择合适的股票或黄金投资，注重风险管理。,Dan Tri 财经,vi,https://dantri.com.vn/kinh-doanh/co-500-trieu-dong-nen-mua-co-phieu-hay-mua-vang-20261201155929053.htm,llm\r\n2026-12-01,2026-12-01 17:26:30,macro_market,宏观数据与市场分割信号,medium,0,positive,0.7,4,山竹出口,山竹出口创历史新高，增长9倍,截至10月，山竹出口额达近4亿美元，比2022年增长9倍，主要得益于中国市场的强劲需求。,VnExpress 越文财经,vi,https://vnexpress.net/xuat-khau-sau-rieng-cao-ky-luc-tang-gap-9-lan-sau-4-nam-5151016.html,llm\r\n2026-12-01,2026-12-01 17:25:20,corp_credit,公司信用、银行坏账与治理,low,0,positive,0.5,3,河池燕窝公司,河池燕窝公司加大科技投入，提升产品价值,河池燕窝公司通过保护野生燕窝、深加工、建立研发中心和ERP系统等方式，提升产品质量并扩大出口市场。,VietnamNet 财经,vi,https://vietnamnet.vn/yen-sao-khanh-hoa-day-manh-cong-nghe-nang-cao-gia-tri-san-pham-2580760.html,llm\r\n2026-12-01,2026-12-01 17:15:00,trade_fdi,国际贸易、关税与供应链,medium,0,positive,0.7,4,越南-新加坡工业园区; Becamex Group; Sembcorp Group,越南-新加坡工业园区吸引320亿美元投资,越南-新加坡工业园区吸引320亿美元投资，具体细节与最新进展请查阅原文报道。,VnExpress 财经,en,https://e.vnexpress.net/news/business/vietnam-singapore-industrial-park-attracts-32b-in-investment-over-30-years-5151088.html,llm\r\n2026-12-01,2026-12-01 16:57:48,corp_credit,公司信用、银行坏账与治理,low,1,neutral,0.0,3,税务机关; 工商登记机关,被冒用企业注册信息，消费者应联系哪个机构？,税务机关建议消费者在发现企业注册信息被冒用时，应联系工商登记机关进行投诉和解决。,VietnamNet 财经,vi,https://vietnamnet.vn/bi-mao-danh-thong-tin-thanh-lap-dn-ho-kinh-doanh-lien-he-co-quan-nao-2580752.html,llm\r\n2026-12-01,2026-12-01 16:51:11,corp_credit,公司信用、银行坏账与治理,low,0,neutral,0.0,3,Kokuyo; 天龙; Cô Gia Thọ,日本5人将加入天龙董事会,日本Kokuyo公司将有5名代表加入天龙董事会，取代创始人和其他4名离职成员。,Dan Tri 财经,vi,https://dantri.com.vn/kinh-doanh/5-thanh-vien-nguoi-nhat-ung-cu-vao-hoi-dong-quan-tri-thien-long-20261201143359540.htm,llm\r\n2026-12-01,2026-12-01 16:49:26,macro_market,宏观数据与市场分割信号,low,0,neutral,0.5,3,河内市; Agribank; HIAST,河内市拍卖高教园区地块，起拍价416亿越盾,河内市拍卖高教园区一块6265平方米的土地及9层建筑，起拍价416亿越盾，用于偿还债务。,VnExpress 越文财经,vi,https://vnexpress.net/khu-dat-tai-truong-cao-dang-duoc-ngan-hang-dau-gia-hon-400-ty-5150975.html,llm\r\n2026-12-01,2026-12-01 16:47:59,macro_market,宏观数据与市场分割信号,low,0,neutral,0.5,3,ACV; 长滩国际机场,长滩国际机场开发商预计2026年税前利润1078亿越盾,2027年将转向解决现存问题，实现可持续的两位数增长。,Dan Tri 财经,vi,https://dantri.com.vn/kinh-doanh/chu-dau-tu-san-bay-long-thanh-uoc-lai-truoc-thue-10780-ty-dong-nam-2026-20261201144657845.htm,llm\r\n2026-12-01,2026-12-01 16:34:44,macro_market,宏观数据与市场分割信号,low,0,neutral,0.5,3,越南股市; Vingroup; 银行股,越南股市12月首周上涨23点，Vingroup和银行股领涨,越南股市12月首周上涨23点，主要由Vingroup和银行股带动，但成交量仍较低，未达14000亿越盾。,Dan Tri 财经,vi,https://dantri.com.vn/kinh-doanh/co-phieu-vua-day-song-vn-index-tang-hon-23-diem-20261201152514814.htm,llm\r\n2026-12-01,2026-12-01 16:20:00,corp_credit,公司信用、银行坏账与治理,low,0,positive,0.7,2,Vietcombank; Haha Collection信用卡,越南Vietcombank推出Haha Collection信用卡优惠活动,越南Vietcombank推出Haha Collection信用卡优惠活动，包括赠送1360张Haha和Soundcheck门票，吸引客户参与Haha和Quán Nhà Haha活动。,VietnamNet 财经,vi,https://vietnamnet.vn/vietcombank-tang-khach-hang-1360-ve-hoi-lang-haha-va-soundcheck-tp-hcm-2580734.html,llm\r\n2026-12-01,2026-12-01 16:07:06,macro_market,宏观数据与市场分割信号,medium,1,neutral,0.3,3,越南; 老挝,越南向老挝供油项目,越南计划投资超过3100亿越南盾建设从北至老挝的供油基础设施，旨在多样化能源供应，保障老挝能源安全。,Dan Tri 财经,vi,https://dantri.com.vn/kinh-doanh/de-xuat-du-an-hon-3100-ty-dong-cung-ung-xang-dau-tu-nghe-an-sang-lao-20261201142339085.htm,llm\r\n2026-12-01,2026-12-01 15:31:48,trade_fdi,国际贸易、关税与供应链,medium,1,positive,0.7,4,VinFast; Aguascalientes; Mercedes-Benz,VinFast收购墨西哥梅赛德斯-日产工厂,VinFast同意以3.7亿美元收购墨西哥Aguascalientes的梅赛德斯-日产工厂，涉及外资建厂。,VnExpress 财经,en,https://e.vnexpress.net/news/business/companies/vinfast-to-buy-mercedes-nissan-auto-plant-in-mexico-for-370m-5150822.html,llm\r\n2026-12-01,2026-12-01 15:28:39,macro_market,宏观数据与市场分割信号,low,0,neutral,0.3,3,,越南赌场入场费将翻倍,从2027年1月起，越南人进入赌场的单日门票将从100万越南盾上涨至250万越南盾，涨幅超过100%。,VnExpress 财经,en,https://e.vnexpress.net/news/business/economy/casino-entry-fees-set-to-more-than-double-for-vietnamese-5150865.html,llm\r\n2026-12-01,2026-12-01 15:28:16,macro_market,宏观数据与市场分割信号,low,0,neutral,0.3,3,,美元兑越南盾升至7周高位,美元兑越南盾升至7周高位，具体细节与最新进展请查阅原文报道。,VnExpress 财经,en,https://e.vnexpress.net/news/business/markets/dollar-rebounds-to-7-week-high-against-dong-5150937.html,llm\r\n2026-12-01,2026-12-01 15:17:00,macro_market,宏观数据与市场分割信号,low,1,neutral,0.3,3,,电商税收增加42%,越南政府将电商税收提高了42%，以增加国家收入。,VnExpress 越文财经,vi,https://vnexpress.net/thu-thue-tu-thuong-mai-dien-tu-tang-42-5150914.html,llm\r\n2026-12-01,2026-12-01 15:11:33,macro_market,宏观数据与市场分割信号,low,0,neutral,0.3,2,,2026年越南ESG论坛落幕,12月16日，Dân trí举办了2026年越南ESG论坛，主题为“抓住机遇，引领增长”。,Dan Tri 财经,vi,https://dantri.com.vn/kinh-doanh/ngay-1612-bao-dan-tri-to-chuc-dien-dan-esg-viet-nam-2026-20261127153702719.htm,llm\r\n2026-12-01,2026-12-01 15:11:12,political_gov,政治人事、反腐与治理,medium,1,positive,0.7,4,苏林,苏林强调不应因顾虑而损害国家利益,苏林指出，不应因顾虑某些人的意见而损害国家和人民的利益。,VietnamNet 政治,vi,https://vietnamnet.vn/khong-the-so-mat-long-ma-khong-lam-viec-co-loi-cho-dat-nuoc-2580667.html,llm\r\n2026-12-01,2026-12-01 15:08:01,macro_market,宏观数据与市场分割信号,low,0,neutral,0.5,3,SJC金条,SJC黄金价格下跌，差价收窄,SJC黄金价格下跌，差价收窄，具体细节与最新进展请查阅原文报道。,Dan Tri 财经,vi,https://dantri.com.vn/kinh-doanh/gia-ban-vang-sjc-giam-hon-1-trieu-dongluong-sau-hai-phien-chenh-lech-mua-ban-thu-hep-20261201124806594.htm,llm\r\n2026-12-01,2026-12-01 15:00:37,macro_market,宏观数据与市场分割信号,low,0,neutral,0.5,3,柴油; 汽油,柴油价格高于汽油,尽管汽油价格有所下降，但柴油价格仍比汽油高出约6600元/升。,Dan Tri 财经,vi,https://dantri.com.vn/kinh-doanh/gia-xang-ve-quanh-19000-donglit-vi-sao-dau-diesel-van-dat-hon-toi-gan-6600-dong-20261201125354385.htm,llm\r\n2026-12-01,2026-12-01 15:00:00,corp_credit,公司信用、银行坏账与治理,low,0,positive,0.6,3,TKV集团,TKV集团前11个月收入1797.58亿元,截至相关年相关月，TKV集团实现收入相关亿元，利润相关亿元，分别超出全年目标相关和相关。,VietnamNet 财经,vi,https://vietnamnet.vn/11-thang-doanh-thu-tkv-dat-179-758-ty-dong-loi-nhuan-7-022-ty-2580681.html,llm\r\n2026-12-01,2026-12-01 14:48:39,macro_market,宏观数据与市场分割信号,medium,0,positive,0.7,4,广宁省,2026年各地方GRDP增长亮点频现,2026年经济前景乐观，多个省份GRDP增长显著，其中广宁省在第四季度和全年均领跑全国。,VietnamNet 财经,vi,https://vietnamnet.vn/lo-dien-cac-dia-phuong-dan-dau-tang-truong-grdp-nam-2026-2580644.html,llm\r\n2026-12-01,2026-12-01 14:44:12,macro_market,宏观数据与市场分割信号,medium,0,neutral,0.5,3,税务机关,税务机关掌握14亿次电商交易数据,税务机关建立包含14亿次电商交易数据的数据库，加强对电商卖家、KOL、KOC和数字平台的管理。,Dan Tri 财经,vi,https://dantri.com.vn/kinh-doanh/co-quan-thue-nam-du-lieu-hon-14-ty-giao-dich-thuong-mai-dien-tu-20261201132431869.htm,llm\r\n2026-12-01,2026-12-01 14:39:17,political_gov,政治人事、反腐与治理,medium,1,neutral,0.3,4,中央; 地方; 公务员,中央和地方未来四年将减少近7.5万名公务员,\"中央和地方未来四年将分别减少相关,相关和相关,相关名公务员，减少幅度较大。\",VietnamNet 政治,vi,https://vietnamnet.vn/de-xuat-giam-hon-8-600-bien-che-trung-uong-gan-66-000-dia-phuong-2580643.html,llm\r\n2026-12-01,2026-12-01 14:28:00,corp_credit,公司信用、银行坏账与治理,low,0,neutral,0.3,2,Fortune Vietnam银行; 广uyen交易办公室,Fortune Vietnam银行批准将广uyen交易办公室搬迁,Fortune Vietnam银行批准将广uyen交易办公室搬迁，具体细节未披露。,MarketScreener,en,https://www.marketscreener.com/news/fortune-vietnam-joint-stock-commercial-bank-approves-relocation-of-quang-uyen-transaction-office-ce7851dfdf8fff25,llm\r\n2026-12-01,2026-12-01 14:26:00,policy_reg,制度改革与金融监管,medium,1,neutral,0.3,4,越南; 反洗钱法; 加密资产服务提供商,越南推出15项可疑加密交易红旗指标,越南新反洗钱法引入15项可疑加密交易红旗指标，并从12月起要求加密资产服务提供商遵守报告规则。,The Crypto Times,en,https://www.cryptotimes.io/2026/12/01/vietnam-introduces-15-red-flags-for-suspicious-crypto-transactions/,llm\r\n2026-12-01,2026-12-01 14:16:00,trade_fdi,国际贸易、关税与供应链,low,1,neutral,0.3,3,沙特阿拉伯; OPEC,沙特阿拉伯：OPEC不会解散,沙特能源部长否认OPEC可能解散的说法，称OPEC不会在伊拉克考虑退出后面临解散风险。,VnExpress 越文财经,vi,https://vnexpress.net/arab-saudi-opec-se-khong-tan-ra-5150845.html,llm\r\n2026-12-01,2026-12-01 14:14:13,macro_market,宏观数据与市场分割信号,medium,0,neutral,0.3,4,,河内和胡志明市投资资金支出24.3万亿越盾,河内和胡志明市投资资金支出24.3万亿越盾，具体细节与最新进展请查阅原文报道。,Dan Tri 财经,vi,https://dantri.com.vn/kinh-doanh/ha-noi-va-tphcm-giai-ngan-dau-tu-cong-hon-243000-ty-dong-20261201121203587.htm,llm\r\n2026-12-01,2026-12-01 14:10:30,macro_market,宏观数据与市场分割信号,medium,1,neutral,0.3,4,,越南至2030年交通基础设施投资展望,越南将加大对交通基础设施的投资，投资者应关注相关项目。,Vietnam Briefing,en,https://news.google.com/rss/articles/CBMihwFBVV95cUxPZW5kUTY1S2dHRnBYdHhCbFF3XzYxSGRtZS12UnpFeUVTVXYydDVtUmpHQXdaWHRYcUVnUHNfMElLcVg5aXpobFhiR3Y5dmNnSVlxRFRvX04tc1ZJeGdEUEZkODN6eUUzOVZ6TDU0cGtfcGtBSDN2aWxFNFByTW1nd09zc19HNkE?oc=5,llm\r\n2026-12-01,2026-12-01 13:30:36,corp_credit,公司信用、银行坏账与治理,low,0,neutral,0.0,3,Hong Leong Việt Nam; Soon Su Long,香港莱昂越南新任总裁,香港莱昂越南银行任命Soon Su Long为新总裁。,VnExpress 越文财经,vi,https://vnexpress.net/hong-leong-viet-nam-co-tong-giam-doc-moi-5150936.html,llm\r\n2026-12-01,2026-12-01 13:07:04,macro_market,宏观数据与市场分割信号,medium,0,negative,-0.2,4,越南指数; 外资; SJC黄金,越南指数波动，外资净卖出,越南指数波动，外资净卖出超过6300亿越南盾，SJC黄金价格居高不下。,Vietnam.vn,zh,https://news.google.com/rss/articles/CBMirgFBVV95cUxQa0xXN29UQ2Mta2NVVFF2S2xPQTVBajJKSkliVUxUM25EUEktMEE5T2g1bGdwaWdUOTh1bTFTVTRWOTVlc2JuWW5xaHJZbFl6cFE2V3diT2NwamQtM1c2MnZxcHFNS1JRZjJ2MFFUWE5BTkh4bXhYYzhQTW1WWkktVENCamFHTWgyMlNSSGFaSHRnRFVLVE83eUs4dW9FVDZtNHE2OExmT2N6SkY5elE?oc=5,llm\r\n2026-12-01,2026-12-01 13:00:00,trade_fdi,国际贸易、关税与供应链,medium,1,negative,-0.2,4,中国; 越南; 孟加拉国,美国贸易代表办公室301调查报告：中国、越南和孟加拉国服装纺织品,美国贸易代表办公室在301调查报告中讨论了中国、越南和孟加拉国的服装纺织品贸易问题，强调政府干预、中国依赖和劳工问题。,Women's Wear Daily,en,https://www.msn.com/en-us/news/other/what-the-ustr-section-301-reporting-says-about-china-vietnam-and-bangladesh-apparel-and-textiles/ar-AA2iD7zS,llm\r\n2026-12-01,2026-12-01 12:46:00,macro_market,宏观数据与市场分割信号,low,0,neutral,0.3,4,北宁; 河内; 河静,北宁、河内、河静超计划投资资金,截至11月19日，北宁、河内和河静超计划投资资金，而高平仅完成近28%。,VnExpress 越文财经,vi,https://vnexpress.net/bac-ninh-ha-noi-ha-tinh-dan-dau-giai-ngan-dau-tu-cong-5150586.html,llm\r\n2026-12-01,2026-12-01 12:33:14,political_gov,政治人事、反腐与治理,low,1,neutral,0.3,3,永隆,永隆减少3348名干部编制,永隆减少3348名干部编制。,VietnamNet 政治,vi,https://vietnamnet.vn/vinh-long-giam-hon-3-300-bien-che-can-bo-cong-chuc-nam-2026-2580570.html,llm\r\n2026-12-01,2026-12-01 12:20:43,corp_credit,公司信用、银行坏账与治理,low,1,negative,0.3,4,VietBank; 越南国家银行,越南VietBank因监管违规被处罚,越南国家银行的检查发现VietBank在银行运营中有若干违规行为，因此对其进行了处罚。,VietnamNet 财经,vi,https://vietnamnet.vn/vietbank-bi-xu-phat-sau-thanh-tra-cua-ngan-hang-nha-nuoc-2580583.html,llm\r\n2026-12-01,2026-12-01 12:18:00,trade_fdi,国际贸易、关税与供应链,high,1,positive,0.7,5,日产; 梅赛德斯-奔驰; VinFast,日产和梅赛德斯-奔驰墨西哥工厂争夺战：越南击败中国比亚迪,日产和德国梅赛德斯-奔驰决定将墨西哥合资工厂COMPAS出售给越南电动汽车制造商VinFast，后者有望成功。,note,en,https://note.com/super_ixia591/n/n3a346f326bcb?hl=en,llm\r\n2026-12-01,2026-12-01 12:10:18,macro_market,宏观数据与市场分割信号,low,0,neutral,0.3,3,黄金价格,金价下跌,金价下跌，具体细节与最新进展请查阅原文报道。,VnExpress 越文财经,vi,https://vnexpress.net/gia-vang-moi-nhat-hom-nay-ngay-1-12-5150886.html,llm\r\n2026-12-01,2026-12-01 12:05:00,corp_credit,公司信用、银行坏账与治理,low,0,positive,0.5,2,VietinBank,越南工商银行储蓄优惠,越南工商银行储蓄优惠，具体细节与最新进展请查阅原文报道。,VietnamNet 财经,vi,https://vietnamnet.vn/co-hoi-trung-so-868-trieu-dong-khi-gui-tien-tai-vietinbank-2580602.html,llm\r\n2026-12-01,2026-12-01 12:02:05,political_gov,政治人事、反腐与治理,low,0,neutral,0.3,2,天龙公司; Kokuyo,日本人才加入天龙公司董事会,5名来自Kokuyo的日本人才将被天龙公司股东选举为董事会成员，以取代创始人和其他离职成员。,VnExpress 越文财经,vi,https://vnexpress.net/5-nguoi-nhat-ung-cu-lam-lanh-dao-cong-ty-thien-long-5150853.html,llm\r\n2026-12-01,2026-12-01 12:00:00,trade_fdi,国际贸易、关税与供应链,medium,0,neutral,0.3,4,越南纺织品出口,越南纺织品出口分析,本文分析了越南纺织品出口情况，预计出口额将达到480亿美元。,note,en,https://note.com/gonviet/n/n612fe32b0052?hl=en,llm\r\n2026-12-01,2026-12-01 11:59:00,macro_market,宏观数据与市场分割信号,low,0,neutral,0.5,3,越南,越南加快屋顶太阳能发展以应对电力需求增长,越南计划加速屋顶太阳能项目以满足不断增长的电力需求。,Reuters,en,https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVDBvc0IxUXlELVRoeHRibGlFeXEzbHBsQ0tOUk9odmNwbXV5LTREZFZTcTF5eVpIVDh3U25Ga0JPeVc5UUxNblBFdTNCd1BqaHJuLVVlLXhxR2hsQ01JOWhhOUIzUGdrdmhOQzZoSDRRbVRSREtyRlY4MDdsTWowWjh4NVM4WW9TbTd6ak1GdU9lcVdYdXZxVElWZVlnMUgydThDX1cxVXAyeDdtMDVPb3l0NmNsS09hRWdV?oc=5,llm\r\n2026-12-01,2026-12-01 11:35:00,policy_reg,制度改革与金融监管,medium,1,neutral,0.4,4,越南; 反洗钱法; 加密货币,越南修订反洗钱法，加密货币纳入监管,越南修订反洗钱法，加密货币将受监管，引入15个可疑交易指标。,phemex,en,https://phemex.com/news/article/vietnams-amended-antimoney-laundering-law-takes-effect-bringing-crypto-under-supervision-with-15-suspicious-transaction-indicators-105279,llm\r\n2026-12-01,2026-12-01 11:31:59,macro_market,宏观数据与市场分割信号,low,0,neutral,0.3,3,越南; 银行利率,今日银行利率：降息趋势放缓,12月1日，银行存款利率下降趋势放缓，仅9家银行调整，低于10月的29家。,VietnamNet 财经,vi,https://vietnamnet.vn/lai-suat-ngan-hang-hom-nay-1-12-2026-da-giam-dang-chung-lai-2580521.html,llm\r\n2026-12-01,2026-12-01 11:30:00,macro_market,宏观数据与市场分割信号,low,0,positive,0.6,3,胡志明市; Dony公司,胡志明市有望恢复两位数增长势头,胡志明市公司Dony四季度收入增长6%，年末大单使全年增长预期达20%。,VnExpress 财经,en,https://e.vnexpress.net/news/business/hcmc-sees-opportunity-to-regain-double-digit-growth-momentum-5150590.html,llm\r\n2026-12-01,2026-12-01 10:51:14,macro_market,宏观数据与市场分割信号,low,0,positive,0.6,4,越南制造业,越南制造业11月保持增长,2026年11月，越南制造业继续增长，新订单增长支持了产出上升。,VIR,en,https://www.msn.com/en-sg/money/economy/vietnam-s-factories-maintain-stable-operation-in-november/ar-AA2iCOEG,llm\r\n2026-12-01,2026-12-01 10:51:14,macro_market,宏观数据与市场分割信号,low,0,positive,0.5,3,越南制造业,越南工厂在11月保持稳定运营,2026年11月，越南制造业继续保持增长态势，新订单增长支持了产出的上升。,VIR,en,https://www.msn.com/en-sg/news/other/vietnams-factories-maintain-stable-operation-in-november/ar-AA2iCOEG,llm\r\n2026-12-01,2026-12-01 10:51:07,trade_fdi,国际贸易、关税与供应链,low,0,neutral,0.4,3,联昌; UOA TT Residence JSC; 胡志明市守添新区,澳大利亚联昌扩大越南投资,澳大利亚房地产开发商联昌通过子公司UOA TT Residence JSC赢得了胡志明市守添新区地块3-9的土地使用权拍卖。,VIR,en,https://www.msn.com/en-sg/money/real-estate/united-overseas-australia-group-expands-investment-in-vietnam/ar-AA2iCn0O,llm\r\n2026-12-01,2026-12-01 10:47:07,macro_market,宏观数据与市场分割信号,low,0,neutral,0.5,3,CVC资本合伙公司; GIC; 越南医疗业务,CVC与GIC探讨5亿美元越南医疗合作,CVC资本合伙公司和新加坡主权财富基金GIC正在探讨合并其在越南的医疗业务，可能涉及5亿美元的投资。,Reuters,en,https://www.msn.com/en-us/money/mergers-and-acquisitions/cvc-gic-in-talks-on-500-million-vietnam-healthcare-combination-sources-say/ar-AA2iCmuH,llm\r\n2026-12-01,2026-12-01 10:43:28,corp_credit,公司信用、银行坏账与治理,low,0,negative,0.3,2,shinhan 银行,越南 shinhan 银行遭遇黑客攻击,越南 shinhan 银行在两个月前泄露2.5万名客户数据后，再次遭遇黑客攻击，暂停了45小时的银行服务。,뉴스필드,en,https://news.google.com/rss/articles/CBMiTEFVX3lxTE1vMU93bmNGSFFXeFZDYVRXN0U1bmRLaTAyM3dKdlRiQUs0dEtwRHVNU0hObVp0cTYtUGl1UFcxQl9tWmIydFlSRlNqdko?oc=5,llm\r\n2026-12-01,2026-12-01 10:40:00,policy_reg,制度改革与金融监管,low,1,positive,0.5,4,Vietnam tax authorities,越南税务部门推进预填申报简化流程,越南税务部门正转向数据驱动模式，允许纳税人审查、确认或调整系统生成的税务申报表，以简化合规流程。,VIR,en,https://vir.com.vn/vietnam-tax-authorities-to-move-towards-pre-filled-returns-to-ease-compliance-166334.html,llm\r\n2026-12-01,2026-12-01 10:23:00,corp_credit,公司信用、银行坏账与治理,low,0,positive,0.6,3,Vietnam M&A Forum; Ministry of Finance,越南第18届并购论坛将在胡志明市举行,越南第18届并购论坛将于2026年12月2日在胡志明市举行，由越南财经杂志主办，并得到财政部的赞助。,VIR,en,https://vir.com.vn/the-18th-vietnam-ma-forum-coming-to-ho-chi-minh-city-166333.html,llm\r\n2026-12-01,2026-12-01 10:22:00,macro_market,宏观数据与市场分割信号,medium,1,positive,0.7,4,越南; Techcombank,穆迪上调越南信用评级，Techcombank也获得升级,穆迪上调了越南的主权信用评级至Ba1，并升级Techcombank的长期存款和发行人评级至Ba2，展望稳定。,The Investor,en,https://theinvestor.vn/moodys-upgrades-vietnams-credit-rating-techcombank-also-gets-upgrade-d20567.html,llm\r\n2026-12-01,2026-12-01 10:10:00,corp_credit,公司信用、银行坏账与治理,low,0,positive,0.7,3,LPBank; Visa,LPBank连续三年获Visa表彰,LPBank在2026年前三季度信用卡交易额增长85%，连续三年获得Visa国际组织的表彰。,VietnamNet 财经,vi,https://vietnamnet.vn/lpbank-3-nam-lien-tiep-duoc-visa-vinh-danh-ve-tang-truong-the-2580531.html,llm\r\n2026-12-01,2026-12-01 10:09:00,policy_reg,制度改革与金融监管,medium,1,neutral,0.3,4,e-commerce tax revenue; Vietnam,越南电子商务税收收入达92亿美元,2026年前10个月，越南从电子商务活动中获得241万亿越南盾（约92亿美元）的税收收入，同比增长42%。,VIR,en,https://vir.com.vn/vietnam-collects-92-billion-in-e-commerce-tax-revenue-by-october-166326.html,llm\r\n2026-12-01,2026-12-01 10:04:00,policy_reg,制度改革与金融监管,low,1,neutral,0.3,4,tax policy; digital economy,越南需制定促进数字经济增长的税收政策,越南需要一个确保公平、征税和促进数字经济中企业繁荣的税收体系。,VIR,en,https://vir.com.vn/vietnam-needs-tax-policy-that-enables-digital-growth-166329.html,llm\r\n2026-12-01,2026-12-01 09:48:51,political_gov,政治人事、反腐与治理,low,1,neutral,0.3,4,Central Political Bureau; Party leadership; courts,中央政治局指示加强法院领导,中央政治局常任书记处书记签发指示，加强党对法院的新阶段领导。,VietnamNet 政治,vi,https://vietnamnet.vn/bo-chinh-tri-xu-nghiem-hanh-vi-tra-thu-nguoi-lam-tu-phap-2580508.html,llm\r\n2026-12-01,2026-12-01 09:38:00,corp_credit,公司信用、银行坏账与治理,low,1,neutral,0.3,4,Sun Group; bond interest rates,越南领先开发商Sun Group债券利率接近15%,越南领先开发商Sun Group债券利率接近15%，具体细节与最新进展请查阅原文报道。,The Investor,en,https://theinvestor.vn/bond-interest-rates-paid-by-vietnams-leading-developer-sun-group-approach-15-per-year-d20555.html,llm\r\n2026-12-01,2026-12-01 09:26:34,trade_fdi,国际贸易、关税与供应链,medium,0,neutral,0.3,4,越南; 美国关税,越南供应链多元化迫在眉睫,美国关税风险凸显了越南供应链多元化的重要性。,Asia News Network,en,https://news.google.com/rss/articles/CBMioAFBVV95cUxNQXpxQmt6TUh0dEJPNXM4M0tzdzNxU2MwMUpqNl83S1ZsekotVFM5NXV5dHZaams5NUZRUkg0YlVnSkhHcGQycDBLd1Z6TkdhSXRFbTF6ekdUSEtZaGlmSDhKcGZqUVdCaE5PWVlwMjRJX1pORThpTnI0aDdzbmh2bG9OWEhxX0EyY1BhcGdOTE9IT2lFbGpxTTNzc1gxWkEy?oc=5,llm\r\n2026-12-01,2026-12-01 08:49:00,corp_credit,公司信用、银行坏账与治理,medium,0,positive,0.5,4,Thaco; 债券融资,越南大型企业加速投资并增加债券融资,越南大型企业Thaco正在加速投资，并通过多种渠道筹集资本。,The Investor,en,https://theinvestor.vn/vietnam-conglomerate-thaco-accelerates-investment-steps-up-bond-fundraising-d20549.html,llm\r\n2026-12-01,2026-12-01 08:08:16,trade_fdi,国际贸易、关税与供应链,medium,0,negative,0.7,4,越南; 耐克; 零关税协议,Lutnick称与越南零关税协议已死，对耐克构成重大问题,Lutnick表示与越南的零关税协议已不可能实现，这对耐克来说是个大问题。,TIKR.com,zh,https://news.google.com/rss/articles/CBMiuwFBVV95cUxNT045cmRGd2NVYUIyQmVkSjh0allCYkY0Znd0N0RIaUlVVUYxSXNIV2cyQnpuRjUtcFpkaFpyZzBNUFN1R1FKQU9nX09sQXJNWEhKb25nVHJRZkdISWlWLWxLRDhVeXF4aGdCdTRvRXE1ZERYUWZxc2xVazJFZENBODNuSHdyRG9OcHJXeXAyX0QwOW9aRnZQelQtVm5CejZLUGZveVY3dUhYS3ZiYzVwU3RyRjFYVUd4cGQ4?oc=5,llm\r\n2026-12-01,2026-12-01 08:01:00,trade_fdi,国际贸易、关税与供应链,medium,1,neutral,0.3,4,越南; 美国贸易代表办公室,美国贸易代表办公室301条款报告提及越南服装和纺织品,美国贸易代表办公室在301条款报告中提到越南的政府干预、中国依赖和劳工问题，考虑对这些经济体征收新关税。,Women's Wear Daily,en,https://wwd.com/sourcing-journal/trade/ustr-section-301-china-vietnam-bangladesh-apparel-textiles-rmg-tariffs-1239471729/,llm\r\n2026-12-01,2026-12-01 07:56:00,macro_market,宏观数据与市场分割信号,medium,1,positive,0.7,4,越南; 穆迪,穆迪：越南通过金融改革可能避免垃圾评级,穆迪将越南主权评级从Ba2上调至Ba1，称治理改善和向高附加值行业转型是主要原因。,MarketScreener,en,https://www.marketscreener.com/news/vietnam-may-escape-junk-rating-with-financial-reforms-says-moody-s-ce7851dfdb8cf02c,llm\r\n2026-12-01,2026-12-01 07:40:00,macro_market,宏观数据与市场分割信号,medium,1,positive,0.7,4,穆迪; 越南,穆迪：越南可能避免垃圾评级，需进一步改革,穆迪表示，越南若能有效实施金融系统改革，可能避免垃圾评级，进一步升级将取决于改革的实施效果。,MarketWatch,en,https://www.marketwatch.com/story/vietnam-may-escape-junk-rating-with-financial-reforms-says-moody-s-3192f719,llm\r\n2026-12-01,2026-12-01 06:42:23,macro_market,宏观数据与市场分割信号,medium,0,negative,0.5,3,越南股市,越南股市近半数股票市值腰斩,截至11月底，有91只股票较去年底市值减少超过50%，其中多只股票市值减少超过80%。,VnExpress 越文财经,vi,https://vnexpress.net/gan-tram-co-phieu-mat-hon-mot-nua-gia-tri-tu-dau-nam-5150751.html,llm\r\n2026-12-01,2026-12-01 06:34:31,macro_market,宏观数据与市场分割信号,medium,0,negative,0.5,3,越南股市,越南股市今年已下跌超过7%,越南股市今年已下跌超过7%，具体细节与最新进展请查阅原文报道。,VnExpress 越文财经,vi,https://vnexpress.net/chung-khoan-viet-nam-da-giam-hon-7-tu-dau-nam-5150754.html,llm\r\n2026-12-01,2026-12-01 06:30:00,political_gov,政治人事、反腐与治理,low,1,neutral,0.3,3,Cán bộ Công an; Chính sách mới,公安新政策：警员特殊津贴可达45%,公安新政策：警员特殊津贴可达45%，具体细节与最新进展请查阅原文报道。,VietnamNet 政治,vi,https://vietnamnet.vn/chinh-sach-moi-can-bo-cong-an-huong-phu-cap-dac-thu-den-45-2579733.html,llm\r\n2026-12-01,2026-12-01 06:22:25,macro_market,宏观数据与市场分割信号,low,0,neutral,0.3,2,casino,越南人进入赌场需购买24小时或月票,越南人进入赌场需购买24小时或月票，具体细节与最新进展请查阅原文报道。,VnExpress 越文财经,vi,https://vnexpress.net/tang-gia-ve-gap-doi-cho-nguoi-viet-vao-choi-tai-casino-5150757.html,llm\r\n2026-12-01,2026-12-01 06:06:51,trade_fdi,国际贸易、关税与供应链,medium,0,positive,0.5,4,VinFast; 墨西哥汽车工厂,VinFast收购墨西哥汽车工厂,VinFast已收购墨西哥Aguascalientes的Cooperation Manufacturing Plant Aguascalientes公司，该公司拥有梅赛德斯-奔驰和日产汽车的汽车制造工厂。,VnExpress 越文财经,vi,https://vnexpress.net/vinfast-mua-nha-may-san-xuat-xe-oto-tai-mexico-5150752.html,llm\r\n2026-12-01,2026-12-01 05:04:00,political_gov,政治人事、反腐与治理,medium,1,neutral,0.3,4,共产党中央委员会; 法院,越南共产党关于法院直接领导的新指令,共产党中央委员会发布第18号指令，要求共产党委员会直接指导案件处理。最新消息显示，中央委员阮氏草于11月26日出席了相关会议。,thevietnamese,en,https://thevietnamese.org/2026/12/communist-party-of-vietnam-seeks-direct-comprehensive-leadership-of-courts-under-directive-no-18/,llm\r\n2026-12-01,2026-12-01 03:54:00,policy_reg,制度改革与金融监管,medium,1,positive,0.6,3,越南政府; 外国人才工作许可,越南扩大外国人才工作许可豁免,越南从12月5日起将外国人才工作许可豁免类别从15个增加到18个，涵盖科技专家及其家属和参与国家人工智能发展计划的人员。,Xinhua,en,https://english.news.cn/20261201/98c7bf5208c94ffc862062087f846bc2/c.html,llm\r\n2026-12-01,2026-12-01 02:05:00,trade_fdi,国际贸易、关税与供应链,medium,1,positive,0.6,4,越南; 美国; 关税,越南力拼与美国达成协议 关税可望低于35%,越南正努力与美国达成贸易协议，关税税率有望低于35%。,DIGITIMES,zh,https://news.google.com/rss/articles/CBMipwFBVV95cUxOYXgzN3dTTHd4S0QyMHhkdnJMclI0cnNkWDk0YTZQaFdkQVpXaXVxVlpDSVh2TVZNb19Ca1RYd0I3SDBiZFRXNzY2Ynh6eUtTNEQ3eUU5VHFEN0ZjRWtWM3A5RlluVm1SUVVuZFkzZUYyeS1qN2lDaERVbVhCUzBsRlZYTEJQWVcxZWpTbVRmcFV3TS05YkhQMTZTQjl2SUxpQ3pITV95cw?oc=5,llm\r\n2026-12-01,2026-12-01 00:00:00,trade_fdi,国际贸易、关税与供应链,low,1,negative,-0.4,4,巴基斯坦; 越南; 反倾销税,巴基斯坦对越南BOPP胶带征收17.42%反倾销税,巴基斯坦对从越南进口的BOPP胶带征收为期五年的17.42%反倾销税。,Profit by Pakistan Today,en,https://profit.pakistantoday.com.pk/2026/12/01/pakistan-imposes-1742percent-anti-dumping-duty-on-bopp-adhesive-tape-imports-from-vietnam-for-five-years,llm\r\n2026-12-01,2026-12-01 00:00:00,political_gov,政治人事、反腐与治理,low,1,neutral,0.3,3,越南法院,越南法院减刑数千死刑判决,越南法院减刑数千死刑判决，具体细节与最新进展请查阅原文报道。,Dawn,en,https://www.dawn.com/news/2048254/vietnam-court-commutes-thousands-of-death-sentences,llm\r\n2026-12-01,2026-12-01 00:00:00,policy_reg,制度改革与金融监管,low,1,neutral,0.3,3,贸易部,越南提议加强对‘越南制造’标签的管控,贸易部提议建立在线平台，提供国内生产和交易商品的原产地信息。,Vietnam News,en,https://vietnamnews.vn/economy/1805520/trade-ministry-proposes-tighter-controls-on-made-in-vietnam-labels.html,llm\r\n2026-11-30,2026-11-30 23:43:01,macro_market,宏观数据与市场分割信号,medium,0,positive,0.6,4,越南证券市场,越南证券市场三十年发展与新增长目标,目前市场有超过1500家上市公司和1400多万投资者。,越南政府门户（英文）,en,https://en.baochinhphu.vn/viet-nams-securities-market-30-years-of-development-and-new-growth-ambitions-111261127154354767.htm,llm\r\n2026-11-30,2026-11-30 23:43:01,macro_market,宏观数据与市场分割信号,medium,1,positive,0.7,4,穆迪; 越南主权信用评级,穆迪上调越南主权信用评级,穆迪将越南主权信用评级上调至Ba1，并将本币和外币的国家上限分别上调至Baa1和Baa3。这反映了越南机构改革的加速和经济多元化带来的抗风险能力增强。,越南政府门户（英文）,en,https://en.baochinhphu.vn/moodys-upgrades-viet-nams-sovereign-rating-to-ba1-111261128092530683.htm,llm\r\n2026-11-30,2026-11-30 23:43:01,political_gov,政治人事、反腐与治理,low,1,neutral,0.4,3,柬老缅越峰会,第十二届柬老缅越峰会联合声明,柬老缅越四国领导人于2026年11月28日在河内举行第十二届柬老缅越峰会，讨论了区域合作和反跨国犯罪等问题。,越南政府门户（英文）,en,https://en.baochinhphu.vn/full-joint-statement-of-12th-cambodia-laos-myanmar-viet-nam-summit-111261128190609111.htm,llm\r\n2026-11-30,2026-11-30 23:43:01,political_gov,政治人事、反腐与治理,low,1,positive,0.5,3,越南总理黎明兴; 柬老缅越峰会,柬老缅越峰会强调反跨国犯罪合作,越南总理黎明兴在第十二届柬老缅越峰会上强调越南对反跨国犯罪合作的重视。,越南政府门户（英文）,en,https://en.baochinhphu.vn/prime-minister-calls-for-strengthening-strategic-connectivity-among-clmv-through-three-pillars-111261128192708561.htm,llm\r\n2026-11-30,2026-11-30 23:43:01,trade_fdi,国际贸易、关税与供应链,medium,1,positive,0.5,4,ACMECS; 越南; 柬埔寨,越南总理提议ACMECS扩大发展空间，加强经济互联互通,越南总理黎明兴在第11届湄公河-伊洛瓦底江-湄南河经济合作战略（ACMECS）峰会上提议扩大发展空间，加强经济互联互通。峰会由越南和缅甸共同主办，多位东南亚国家领导人出席。,越南政府门户（英文）,en,https://en.baochinhphu.vn/prime-minister-proposes-acmecs-expand-development-space-strengthen-economic-connectivity-111261128195537489.htm,llm\r\n2026-11-30,2026-11-30 23:43:01,policy_reg,制度改革与金融监管,low,1,positive,0.5,3,越南政府,越南目标成为东盟数据枢纽,越南计划到2030年成为东盟数据枢纽，并在2045年成为区域数据治理领导者。,越南政府门户（英文）,en,https://en.baochinhphu.vn/viet-nam-aims-to-become-aseans-data-hub-by-2030-11126113010245084.htm,llm\r\n2026-11-30,2026-11-30 23:43:01,political_gov,政治人事、反腐与治理,low,1,positive,0.6,4,苏林; 富国岛国际机场; APEC 2027,苏林主席视察为APEC 2027服务的关键基础设施项目,苏林（越南国家主席）视察了为APEC 2027经济领导人周服务的关键基础设施项目，包括富国岛国际机场扩建、10车道公路建设及APEC会议展览中心建设。,越南政府门户（英文）,en,https://en.baochinhphu.vn/top-leader-inspects-key-infrastructure-projects-for-apec-2027-111261130093942179.htm,llm\r\n2026-11-30,2026-11-30 23:43:00,macro_market,宏观数据与市场分割信号,medium,1,neutral,0.3,4,CLMV峰会; 基础设施; 经济互联互通,柬老缅越合作峰会达成基础设施和经济互联互通共识,第12届柬老缅越合作峰会聚焦基础设施、经济互联互通、人文交流和环境合作四大支柱，达成战略对接共识。,越南政府新闻网,zh,https://cn.baochinhphu.vn/%E9%BB%8E%E6%98%8E%E5%85%B4%E6%80%BB%E7%90%86%E4%B8%BB%E6%8C%81%E7%AC%AC12%E5%B1%8A%E6%9F%AC%E8%80%81%E7%BC%85%E8%B6%8A%E5%90%88%E4%BD%9C%E5%B3%B0%E4%BC%9A%E5%B0%B1%E5%8A%A0%E5%BC%BA%E5%9B%9B%E5%9B%BD%E5%9C%A8%E4%B8%89%E5%A4%A7%E6%94%AF%E6%9F%B1%E5%9F%BA%E7%A1%80%E4%B8%8A%E7%9A%84%E6%88%98%E7%95%A5%E5%AF%B9%E6%8E%A5%E8%BE%BE%E6%88%90%E4%B8%80%E8%87%B4-116261128234404899.htm,llm\r\n2026-11-30,2026-11-30 23:43:00,macro_market,宏观数据与市场分割信号,low,1,neutral,0.3,4,黎明兴; 伊洛瓦底江—湄南河—湄公河经济合作战略峰会,第十一届伊洛瓦底江—湄南河—湄公河经济合作战略峰会召开,越南总理黎明兴出席第十一届伊洛瓦底江—湄南河—湄公河经济合作战略峰会并发表讲话。,越南政府新闻网,zh,https://cn.baochinhphu.vn/%E7%AC%AC%E5%8D%81%E4%B8%80%E5%B1%8A%E4%BC%8A%E6%B4%9B%E7%93%A6%E5%BA%95%E6%B1%9F%E6%B9%84%E5%8D%97%E6%B2%B3%E6%B9%84%E5%85%AC%E6%B2%B3%E7%BB%8F%E6%B5%8E%E5%90%88%E4%BD%9C%E6%88%98%E7%95%A5ACMECS%E5%B3%B0%E4%BC%9A%E5%9C%A8%E6%B2%B3%E5%86%85%E5%8F%AC%E5%BC%80-116261129002200782.htm,llm\r\n2026-11-30,2026-11-30 23:43:00,political_gov,政治人事、反腐与治理,low,1,neutral,0.3,3,苏林,苏林视察2027年APEC会议筹备工作,苏林视察了2027年亚太经合组织会议的筹备工作。,越南政府新闻网,zh,https://cn.baochinhphu.vn/%E8%B6%8A%E5%85%B1%E4%B8%AD%E5%A4%AE%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E8%8B%8F%E6%9E%97%E8%A7%86%E5%AF%9F2027%E5%B9%B4APEC%E4%BC%9A%E8%AE%AE%E7%AD%B9%E5%A4%87%E5%B7%A5%E4%BD%9C-116261130104644433.htm,llm\r\n2026-11-30,2026-11-30 23:43:00,trade_fdi,国际贸易、关税与供应链,low,1,positive,0.5,3,奇瑞集团,鼓励奇瑞集团扩大在越南的高科技投资,范嘉足会见了中国奇瑞集团党委书记、董事长尹同跃，鼓励其扩大在越南的高科技投资。,越南政府新闻网,zh,https://cn.baochinhphu.vn/%E9%BC%93%E5%8A%B1%E5%A5%87%E7%91%9E%E9%9B%86%E5%9B%A2%E6%89%A9%E5%A4%A7%E5%9C%A8%E8%B6%8A%E5%8D%97%E7%9A%84%E9%AB%98%E7%A7%91%E6%8A%80%E6%8A%95%E8%B5%84-116261129221100178.htm,llm\r\n2026-11-30,2026-11-30 23:43:00,macro_market,宏观数据与市场分割信号,low,1,neutral,0.3,3,黎明兴; 柬老缅越合作峰会,欢迎柬老缅越合作峰会各国领导人,越南总理黎明兴在河内国家会议中心主持仪式，欢迎出席第12届柬老缅越合作峰会的各国领导人。,越南政府新闻网,zh,https://cn.baochinhphu.vn/%E8%B6%8A%E5%8D%97%E6%94%BF%E5%BA%9C%E6%80%BB%E7%90%86%E9%BB%8E%E6%98%8E%E5%85%B4%E4%B8%BB%E6%8C%81%E4%BB%AA%E5%BC%8F%E6%AC%A2%E8%BF%8E%E5%87%BA%E5%B8%AD%E6%9F%AC%E8%80%81%E7%BC%85%E8%B6%8A%E5%90%88%E4%BD%9C%E5%B3%B0%E4%BC%9A%E7%9A%84%E5%90%84%E5%9B%BD%E9%A2%86%E5%AF%BC%E4%BA%BA-116261129002352293.htm,llm\r\n2026-11-30,2026-11-30 23:26:55,macro_market,宏观数据与市场分割信号,low,1,neutral,0.3,3,股市; 投资策略,专家建议投资者遵循三大原则应对股市,专家建议投资者控制贪婪和恐惧、管理风险，并保持中长期视角，以应对股市波动。,Dan Tri 财经,vi,https://dantri.com.vn/kinh-doanh/chuyen-gia-chi-ba-nguyen-tac-giup-nha-dau-tu-tru-vung-voi-chung-khoan-20261130222105937.htm,llm\r\n2026-11-30,2026-11-30 22:50:14,macro_market,宏观数据与市场分割信号,medium,1,neutral,0.3,4,越南国家银行,央行计划向银行注入近4.9万亿,央行计划在12月3日进行2亿美元的外汇兑换，预计为银行系统提供近4.89万亿越南盾的流动性。,Dan Tri 财经,vi,https://dantri.com.vn/kinh-doanh/nhnn-du-kien-bom-them-gan-49000-ty-dong-cho-cac-ngan-hang-20261130213242436.htm,llm\r\n2026-11-30,2026-11-30 22:44:31,policy_reg,制度改革与金融监管,low,1,neutral,0.3,3,越南国家银行,加密资产交易需识别客户,新规要求加密资产服务提供商在单日交易额达到1000美元时必须识别客户身份。,Dan Tri 财经,vi,https://dantri.com.vn/kinh-doanh/giao-dich-tai-san-ma-hoa-tu-1000-usd-phai-nhan-biet-khach-hang-20261130211830770.htm,llm\r\n2026-11-30,2026-11-30 22:04:25,policy_reg,制度改革与金融监管,low,1,neutral,0.0,3,越南政府,越南新赌场经营规定,越南新赌场经营规定，具体细节与最新进展请查阅原文报道。,Dan Tri 财经,vi,https://dantri.com.vn/kinh-doanh/quy-dinh-moi-ve-kinh-doanh-casino-20261130205710361.htm,llm\r\n2026-11-30,2026-11-30 21:49:42,corp_credit,公司信用、银行坏账与治理,low,0,neutral,0.0,2,PNJ,PNJ计划召开特别股东大会更换全部独立董事会成员,PNJ计划于2027年1月召开特别股东大会，更换所有独立董事会成员。,VnExpress 越文财经,vi,https://vnexpress.net/pnj-muon-hop-bat-thuong-de-thay-toan-bo-thanh-vien-hdqt-doc-lap-5150737.html,llm\r\n2026-11-30,2026-11-30 21:46:11,political_gov,政治人事、反腐与治理,low,0,neutral,0.0,2,越南新闻社; 越南科学院,越南新闻社与越南科学院合作传播知识,越南新闻社与越南科学院于11月30日签署合作协议，共同传播知识。,VietnamNet 政治,vi,https://vietnamnet.vn/bao-vietnamnet-va-vien-han-lam-khoa-hoc-xa-hoi-viet-nam-hop-tac-lan-toa-tri-thuc-2580445.html,llm\r\n2026-11-30,2026-11-30 21:34:45,political_gov,政治人事、反腐与治理,low,1,neutral,0.3,4,Lê Minh Hưng,解决编制和人员问题,总理要求解决编制和人员问题，特别是在县级层面。,VietnamNet 政治,vi,https://vietnamnet.vn/thu-tuong-giai-quyet-vuong-mac-bien-che-cong-chuc-vien-chuc-2580430.html,llm\r\n2026-11-30,2026-11-30 21:06:25,corp_credit,公司信用、银行坏账与治理,medium,1,negative,0.5,4,多家国际银行,多家国际银行因操纵金价被处罚,金价波动引发市场对大型交易机构行为的质疑，部分国际银行因操纵黄金价格而受到处罚。,VietnamNet 财经,vi,https://vietnamnet.vn/nhung-vu-thao-tung-gia-vang-bi-phanh-phui-ngan-hang-lon-tung-tra-gia-2579895.html,llm\r\n2026-11-30,2026-11-30 20:53:45,policy_reg,制度改革与金融监管,low,1,positive,0.5,3,越南政府; 外国投资中小企业,越南新中小企业法：外国投资中小企业税收优惠,越南新中小企业法为外国投资中小企业提供税收优惠。,Vietnam Briefing,en,https://news.google.com/rss/articles/CBMirwFBVV95cUxNeDJYMWRNaEZCY3NqNktuWkVCTlk2ME0tODMtNFRXOEhFQ3B3NVVUNG1XalBBOGxVNEs2anBWMHFiOWUtZmwzVHEwdk1IRVZNR0tPbnNSWkh2T1BEX09YLWpjMGlEaE5HWkVSbnUwZTdSWGtGMWRDMWtkdTVlZ1V6QTZsaFAxdEJlLTlNQ1ZQbTRRQlZvLVEzTlJTazFtUWNIT1hEUEhKTlhjd3N5c0xr?oc=5,llm\r\n2026-11-30,2026-11-30 20:25:26,corp_credit,公司信用、银行坏账与治理,low,0,neutral,0.3,3,EVNNPT; NPMB; 海盛乡政府,越南国家电网公司启动宁平500kV变电站及连接线路项目施工,越南国家电网公司与北部电力工程管理委员会联合宁平省海盛乡政府，于2026年11月28日启动宁平500kV变电站及连接线路项目施工。,VietnamNet 财经,vi,https://vietnamnet.vn/thi-cong-du-an-tram-bien-ap-500kv-nam-dinh-va-duong-day-dau-noi-2580251.html,llm\r\n2026-11-30,2026-11-30 20:25:00,trade_fdi,国际贸易、关税与供应链,medium,0,positive,0.5,4,日产汽车; VinFast; 墨西哥组装厂,日产汽车将墨西哥组装厂出售给越南电动汽车制造商VinFast,日产汽车计划将其墨西哥组装厂出售给越南电动汽车制造商VinFast，此举可能加速VinFast的全球扩张。,Nikkei Asia,en,https://news.google.com/rss/articles/CBMirgFBVV95cUxQalR1anpKYzhkTXpDd0JYdDJqekFJeHM2WmdNeGNseHBuM3dNOG1qX0tsYVdMQURSOHRpSFh0SzNHYkhTVURDMU9HX05wVHB6ajM4cC1URW1PS2dYTmN4ODNmWGQxUFZDc1RHY2M4Zjg3d0E1NlBBQk1GbnVOeTFFbi1vcXlCWmdZbnJ0bVItRHNROHZFZVVaMlBJMHB4WEFoYUxwYU5lWHFYNjlieWc?oc=5,llm\r\n2026-11-30,2026-11-30 20:04:36,political_gov,政治人事、反腐与治理,low,0,neutral,0.3,3,范明政; 布加勒斯特理工大学,原越南总理范明政获布加勒斯特理工大学名誉博士学位,原越南总理范明政于今日在政府总部获布加勒斯特理工大学授予名誉博士学位。,VietnamNet 政治,vi,https://vietnamnet.vn/nguyen-thu-tuong-pham-minh-chinh-nhan-danh-hieu-tien-si-danh-du-2580410.html,llm\r\n2026-11-30,2026-11-30 20:00:00,corp_credit,公司信用、银行坏账与治理,low,0,neutral,0.3,3,越南航空,越南航空寻找吸引人才的方法,越南航空注重制定职业发展路径和激励政策，以吸引和留住年轻人才，应对航空业的独特挑战。,VnExpress 越文财经,vi,https://vnexpress.net/vietnam-airlines-tim-cach-thu-hut-nhan-luc-5150706.html,llm\r\n2026-11-30,2026-11-30 19:59:40,corp_credit,公司信用、银行坏账与治理,medium,0,negative,-0.2,4,PNJ,PNJ召开紧急会议应对经营压力,PNJ面临经营压力，9个月利润下降71%，员工人数减少1000多人。,Dan Tri 财经,vi,https://dantri.com.vn/kinh-doanh/mot-loat-lanh-dao-cap-cao-tu-nhiem-pnj-trieu-tap-hop-bat-thuong-20261130183453085.htm,llm\r\n2026-11-30,2026-11-30 19:49:36,corp_credit,公司信用、银行坏账与治理,low,0,neutral,0.0,3,shinhan银行,shinhan银行就网银中断致歉,shinhan银行因网银服务中断向客户道歉，并表示将尽快解决服务中断问题。,VietnamNet 财经,vi,https://vietnamnet.vn/shinhan-bank-xin-loi-khach-hang-sau-su-co-gian-doan-lien-tiep-2580365.html,llm\r\n2026-11-30,2026-11-30 19:48:42,macro_market,宏观数据与市场分割信号,low,0,negative,-0.1,3,加油站,西贡多家加油站因租地到期关闭,西贡4家加油站因租地到期关闭，而永隆省的零售点则面临较低折扣和利润减少。,Dan Tri 财经,vi,https://dantri.com.vn/kinh-doanh/ly-do-bat-ngo-ve-nhieu-cua-hang-xang-dau-o-mien-tay-dong-cua-20261130183830839.htm,llm\r\n2026-11-30,2026-11-30 19:37:24,macro_market,宏观数据与市场分割信号,low,0,neutral,0.0,3,胡志明市,胡志明市未充分吸引游客消费,胡志明市被评为2026年全球第7大购物城市，但如何将吸引力转化为实际消费成为挑战。,Dan Tri 财经,vi,https://dantri.com.vn/kinh-doanh/vao-top-10-thien-duong-mua-sam-vi-sao-tphcm-chua-hut-khach-chi-manh-20261130115232355.htm,llm\r\n2026-11-30,2026-11-30 19:32:00,macro_market,宏观数据与市场分割信号,medium,0,neutral,0.3,4,,越南股市三十年回顾,越南股市在过去三十年中经历了许多重要时刻，逐步确立了其在经济中的地位。,Dan Tri 财经,vi,https://dantri.com.vn/dt360/30-nam-chung-khoan-viet-nam-20261130150611156.htm,llm\r\n2026-11-30,2026-11-30 19:21:00,macro_market,宏观数据与市场分割信号,medium,0,positive,0.5,4,,河内2026年GRDP增长预测,河内预计2026年GRDP增长10.26%，为多年来的最高水平。,Xinhua,en,https://english.news.cn/20261130/ca53503c4c3a40b7a4847d3aa35709ed/c.html,llm\r\n2026-11-30,2026-11-30 19:00:12,macro_market,宏观数据与市场分割信号,low,1,neutral,0.5,3,胡志明市; 加油站,胡志明市全面检查加油站，计划2030年前扩展网络,胡志明市将全面检查全市加油站，并计划在2030年前在缺乏区域扩展网络，同时提高储备和供应调节能力。,Dan Tri 财经,vi,https://dantri.com.vn/kinh-doanh/tphcm-ra-soat-toan-bo-cay-xang-he-lo-huong-phat-trien-moi-20261130174424091.htm,llm\r\n2026-11-30,2026-11-30 18:50:07,corp_credit,公司信用、银行坏账与治理,low,0,negative,0.4,2,西贡商业银行,越南西贡商业银行网银服务多次故障,越南西贡商业银行的网银服务在11月30日再次出现故障，用户无法进行在线转账。此前银行已暂停服务两天进行系统升级。,VnExpress 越文财经,vi,https://vnexpress.net/khach-hang-shinhan-bank-gap-loi-chuyen-khoan-nhieu-ngay-lien-tiep-5150637.html,llm\r\n2026-11-30,2026-11-30 18:48:00,trade_fdi,国际贸易、关税与供应链,high,1,negative,0.6,4,美国商务部; 越南; 零关税协议,美国商务部部长霍华德·鲁特尼克拒绝越南零关税协议,美国商务部部长霍华德·鲁特尼克的讲话中拒绝了与越南的零关税协议，这将对美国与越南的贸易谈判产生重大影响。,Yahoo Finance,en,https://finance.yahoo.com/economy/policy/articles/absolutely-not-lutnick-says-zero-184849246.html,llm\r\n2026-11-30,2026-11-30 18:20:00,trade_fdi,国际贸易、关税与供应链,medium,1,neutral,0.3,3,亚洲股市; 特朗普; 越南,亚洲股市无视特朗普关税威胁，越南等国积极与美国谈判,尽管特朗普威胁对越南等国征收高额关税，亚洲股市仍保持稳定，越南等国正在积极与美国进行贸易谈判。,Fortune,en,https://news.google.com/rss/articles/CBMifEFVX3lxTE9NZ0NadVhTQXNFbXdEU0pUdFRGRF9xUnJ0ZXA1ZENXSWs1X2hIaUFlSEpUcWlmVDh4NDFoOWhmMURXbkI1QTJPMUpWYk9pRXJNc3dWdHpSVTNlUk5YZDJxZkIyRmpsSjI5UUtxWVNLazNaX2I1T28zYk4wWkI?oc=5,llm\r\n2026-11-30,2026-11-30 18:19:11,trade_fdi,国际贸易、关税与供应链,high,1,negative,-0.2,4,美国; 越南; 中企,美国新一轮关税清单将越南列为征税重点,美国公布新一轮关税清单，越南成为重点征税对象，可能影响中企在越南的业务发展。,Sohu,zh,https://news.google.com/rss/articles/CBMijAFBVV95cUxOc0l3NDlvVWFFT3lwWVJ5RzlRNXNfaF92MW1tZkltMWoyNVFLQ08wVHZuMEpTbFBrRWl1dWcxbmJ6d3g2VDhVZDU1aF9DZEV0LVQwd0p6czNGYUpXLTF4b0lBXzNObkkzSEptcWlPVklHdTh5T0RJVTB5MUZCUDhKWk9CZ0ZiRW0xMkV2Vw?oc=5,llm\r\n2026-11-30,2026-11-30 18:13:47,macro_market,宏观数据与市场分割信号,low,0,negative,-0.1,3,越南; 金价,越南国内金价小幅下跌,越南国内金价本周初下跌0.22%，本月累计下跌2.37%，全球金价也出现下跌趋势。,VnExpress 财经,en,https://e.vnexpress.net/news/business/markets/gold-prices-dip-5150600.html,llm\r\n2026-11-30,2026-11-30 18:13:28,macro_market,宏观数据与市场分割信号,medium,0,positive,0.4,4,河内; 经济增长; 人均GDP,河内2026年经济增长预期超10%”，城市党首称”，“人均GDP预计达7700美元,河内2026年经济增长预期超10%”，城市党首称”，“人均GDP预计达7700美元，具体细节与最新进展请查阅原文报道。,VnExpress 财经,en,https://e.vnexpress.net/news/business/economy/hanoi-s-economic-growth-expected-to-surpass-10-in-2026-5150655.html,llm\r\n2026-11-30,2026-11-30 18:13:09,macro_market,宏观数据与市场分割信号,low,0,negative,-0.1,3,越南; 黑市美元; 官方参考汇率,越南黑市美元汇率下跌,越南黑市美元汇率下跌1.01%，官方参考汇率下调0.02%。,VnExpress 财经,en,https://e.vnexpress.net/news/business/markets/dollar-slips-against-dong-on-black-market-5150626.html,llm\r\n2026-11-30,2026-11-30 17:41:58,macro_market,宏观数据与市场分割信号,medium,0,neutral,0.3,4,SJC Gold Premium,越南国内金价高于国际金价21万元/公斤,越南国内金价高于国际金价21万元/公斤，具体细节与最新进展请查阅原文报道。,Dan Tri 财经,vi,https://dantri.com.vn/kinh-doanh/gia-vang-trong-nuoc-cao-hon-the-gioi-21-trieu-dongluong-20261130160946565.htm,llm\r\n2026-11-30,2026-11-30 17:36:17,macro_market,宏观数据与市场分割信号,medium,0,neutral,0.3,4,,越南汽油价格降至年初以来最低，邻国价格高出一倍多,越南汽油价格在连续6次下调后降至年初以来最低水平，低于邻国价格。,Dan Tri 财经,vi,https://dantri.com.vn/kinh-doanh/gia-xang-viet-nam-ve-sat-day-dau-nam-nhieu-nuoc-lang-gieng-dat-gap-doi-20261130161434069.htm,llm\r\n2026-11-30,2026-11-30 17:24:03,macro_market,宏观数据与市场分割信号,medium,0,negative,0.3,3,,PNJ、FPT、HPG等明星股从顶峰大幅下跌,曾经在市场占据主导地位的PNJ、FPT、HPG等明星股从顶峰大幅下跌，令投资者失望。,Dan Tri 财经,vi,https://dantri.com.vn/kinh-doanh/dang-sau-dien-bien-loat-co-phieu-ngoi-sao-pnj-fpt-hpg-giam-sau-tu-dinh-20261130153115230.htm,llm\r\n2026-11-30,2026-11-30 17:11:19,macro_market,宏观数据与市场分割信号,low,0,neutral,0.3,3,SJC Gold Premium,今日金价：SJC金价小幅波动,今日SJC金价小幅波动，买入价上涨20万元/公斤，卖出价下跌30万元/公斤。,VietnamNet 财经,vi,https://vietnamnet.vn/gia-vang-hom-nay-30-11-du-bao-tang-vang-mieng-sjc-di-len-2579966.html,llm\r\n2026-11-30,2026-11-30 17:00:15,corp_credit,公司信用、银行坏账与治理,low,0,positive,0.6,3,VIB; 越南投资评论,越南VIB连续六年被评为最佳表现公司之一,越南投资评论报道，越南VIB银行连续六年被评为越南最佳表现公司之一。,VIR,en,https://news.google.com/rss/articles/CBMioAFBVV95cUxOVGJLcnRrVU5iSHExUzFUUlZ3VDM0R0pwR0w0SHZVenpDZUY0TGVOLTc0MFBfbzdQWWRpZVpnSDk0NkxiTkZjQlZCMVhXVjhwSHphWnd2YkozbDdBdlpydURpRGZTZVQxbzFQUXlTVmVWcjZnRzJlTzM3NzhVcmdLUmFnY1lDdGlWWTgtMXJ6WXNUVnpsVWpjNjBHSFQ2enI0?oc=5,llm\r\n2026-11-30,2026-11-30 16:52:36,political_gov,政治人事、反腐与治理,medium,1,positive,0.7,4,苏林; 安江省; APEC 2027,苏林与安江省讨论APEC 2027筹备工作,苏林与安江省讨论APEC 2027筹备工作，要求加快准备工作，将富国岛打造为绿色海洋经济样本，推动国际旅游和服务业中心建设。,VietnamNet 政治,vi,https://vietnamnet.vn/tong-bi-thu-chu-tich-nuoc-lam-viec-voi-uy-ban-quoc-gia-apec-2580321.html,llm\r\n2026-11-30,2026-11-30 16:52:07,trade_fdi,国际贸易、关税与供应链,low,1,neutral,0.4,3,越南企业; 电子原产地证书系统,越南企业寻求进一步改革电子原产地证书系统,开放政府亚洲报道，越南企业寻求进一步改革电子原产地证书系统，以提高效率和便利性。,OpenGov Asia,en,https://news.google.com/rss/articles/CBMikwFBVV95cUxQejNsRzJfeXQwY2g5ZU1uZXM0TUVwc1cwTUcyN3E5dzBvYk9SOHhkc1VTdE56VTZsdlY0RGpma3ctNTFubVNVMU8xLWMxWXhrOVpQMDkyZmo0OHpEY19wR1RzTDdsaWFURWNhOTFOSEltdC1ZZHJXeHhqeU1ydDJlNlA1SDZXUlVFTnVwMEh5WWt4TTA?oc=5,llm\r\n2026-11-30,2026-11-30 16:40:00,corp_credit,公司信用、银行坏账与治理,low,1,positive,0.5,3,越南报告; 越南网; 物流行业评选活动,越南物流行业评选活动即将举行,越南报告与越南网联合举办物流行业评选活动，表彰2026年表现最佳的物流企业和个人，活动将于2027年1月在河内举行。,VietnamNet 财经,vi,https://vietnamnet.vn/cong-bo-top-10-va-top-5-cong-ty-uy-tin-nganh-logistics-nam-2026-2580309.html,llm\r\n2026-11-30,2026-11-30 16:21:09,macro_market,宏观数据与市场分割信号,medium,1,neutral,0.3,4,Nasdaq; NYSE,美国股市交易时间延长至23小时,从12月开始，纳斯达克和纽交所将延长交易时间至近23小时，以吸引更多国际资本，特别是来自亚洲地区的资金。,Dan Tri 财经,vi,https://dantri.com.vn/kinh-doanh/chung-khoan-my-giao-dich-23-gio-moi-ngay-tu-thang-12-20261130145642316.htm,llm\r\n2026-11-30,2026-11-30 16:03:31,macro_market,宏观数据与市场分割信号,medium,1,positive,0.5,4,河内,河内2026年GDP增长10.26%,河内相关年预计GDP增长相关，为多年以来最高，第四季度增长相关。,VietnamNet 政治,vi,https://vietnamnet.vn/bi-thu-tran-duc-thang-ha-noi-dat-tang-truong-hai-con-so-2580291.html,llm\r\n2026-11-30,2026-11-30 15:44:00,corp_credit,公司信用、银行坏账与治理,low,1,negative,0.4,3,shinhan 银行,越南 shinhan 银行网银服务暂停,越南 shinhan 银行因遭受黑客攻击而暂停网银服务。,Chosunbiz,en,https://news.google.com/rss/articles/CBMigAFBVV95cUxPRk9MQW1MZmpEdU9nRHkwY0lCRWZsODItWFdqa0VVS0VGcE5IUXZNZzFSRzFhU19scjlSbmwwczVJNEhhNkdPV0xqLTc2RjJPUGdfTFAxeHZMU050OWtCWnBfQUZrcDVvVE9FOWFYY0VqbWtDY3oxeDVWYkdLeEtxb9IBlAFBVV95cUxNR21USW4zdUI0amw4S0FaYmV0cXNubi1PR0hEdEs5ajBwanp5djItYUVaVlJHX2Zuby11N1B0MUt5LUdmWXgxb05KYUtPYWlPZEZvREN6UHBBU3NISXEzTWxfXzBYUmxaVDFTUEUxS3dvRTBKWnFRdC1semUwR2RLa2NBU0lpLVNKdTFmVDhpa0hBMlI2?oc=5,llm\r\n2026-11-30,2026-11-30 15:16:39,corp_credit,公司信用、银行坏账与治理,medium,0,neutral,0.3,4,Novaland; Taekwang; TPBank,诺瓦兰德利用Taekwang项目资金借款220亿,诺瓦兰德旗下两家子公司获得2177亿越南盾的信贷额度，以Taekwang项目资金作为担保。,VnExpress 越文财经,vi,https://vnexpress.net/novaland-dung-von-tai-chu-du-an-taekwang-de-vay-gan-2-200-ty-dong-5150541.html,llm\r\n2026-11-30,2026-11-30 15:11:50,macro_market,宏观数据与市场分割信号,low,0,neutral,0.3,3,,COP31后企业需调整以避免订单流失,COP31会议未达成共识，但环保压力仍大，各出口市场开始严格单个订单规则。,Dan Tri 财经,vi,https://dantri.com.vn/kinh-doanh/doanh-nghiep-can-doi-ngay-dieu-gi-de-khong-mat-don-hang-sau-cop31-20261130114105768.htm,llm\r\n2026-11-30,2026-11-30 15:02:50,macro_market,宏观数据与市场分割信号,low,0,neutral,0.3,4,,银行贷款利率持续高于10%,银行贷款利率持续高于10%，具体细节与最新进展请查阅原文报道。,VnExpress 越文财经,vi,https://vnexpress.net/ngan-hang-van-cho-vay-lai-suat-binh-quan-vuot-10-mot-nam-5150533.html,llm\r\n2026-11-30,2026-11-30 14:54:39,macro_market,宏观数据与市场分割信号,low,0,positive,0.7,3,Nvidia; Jensen Huang,投资者通过抄底英伟达获利,投资者在英伟达股价暴跌时抄底，随后因Jensen Huang回归而获利11%或更多。,VnExpress 越文财经,vi,https://vnexpress.net/nhung-nha-dau-tu-thang-lon-nho-bat-day-co-phieu-nvidia-5150520.html,llm\r\n2026-11-30,2026-11-30 14:19:00,macro_market,宏观数据与市场分割信号,medium,1,positive,0.7,5,摩根大通; 越南股市; 马来西亚,摩根大通上调越南股市评级,摩根大通将越南股市评级上调至“超配”，同时下调马来西亚评级至“中性”。,证券之星,zh,https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HNktSUDRPN3ZveUxtRmMyekZkQl94N3NxLS1oaFpFanNzRW5WZDFQcjRSVnVhM0VCSmFGZl9GOW1GbUMwdGh2VFZDYmxHeHUweFJuZVhadzNIZnphNkJzUEh2NW8?oc=5,llm\r\n2026-11-30,2026-11-30 14:13:28,macro_market,宏观数据与市场分割信号,medium,1,positive,0.7,5,穆迪; 越南经济; 信用评级,穆迪积极评估越南经济前景,穆迪积极评估越南经济前景，并上调越南信用评级。,VOV World,zh,https://news.google.com/rss/articles/CBMipgFBVV95cUxQRTJfSU1UaDdieFJILS1JVjVIQkNmelp3cE82U3NXc2lCcl85SGpGYTZfdEM1ekE2TU1nZG1zaU5mbHA1QXIxbUpoeHlpTGM2aklYeHZjM2lERXEyS0w3eFJWaWVCUk5kRDR1V3hhVXZ4TFFLRWY5NExxeTBrQjBqQTVON3ZyNUxGYXBqQnloRm5kWGFHS1NEbUxQYWRxaktkaUM0dHV3?oc=5,llm\r\n2026-11-30,2026-11-30 13:46:00,trade_fdi,国际贸易、关税与供应链,medium,1,positive,0.6,4,奇瑞; Geleximco; 越南合资工厂,奇瑞在越南合资工厂投产,奇瑞在越南与Geleximco合资工厂投产，初期产能12万辆，计划总投资8.75亿美元，未来产能可达20万辆。,Automotive World,en,https://www.automotiveworld.com/news/chery-starts-production-at-vietnam-joint-venture-plant/,llm\r\n2026-11-30,2026-11-30 13:15:17,corp_credit,公司信用、银行坏账与治理,low,0,neutral,0.3,3,阳光集团; 丁志辉,阳光集团新任CEO为科技博士,阳光集团任命副CEO丁志辉为新任CEO，自11月30日起生效。丁志辉拥有日本早稻田大学博士学位，曾在多个领域工作。,VnExpress 越文财经,vi,https://vnexpress.net/tien-si-cong-nghe-lam-tong-giam-doc-sunshine-group-5150432.html,llm\r\n2026-11-30,2026-11-30 13:06:54,political_gov,政治人事、反腐与治理,low,1,neutral,0.3,2,越南劳动法,退休时可计算前工作时间,越南劳动法规定，注册前的工作时间可计入退休时的补贴计算，具体取决于法规和集体劳动协议。,VietnamNet 政治,vi,https://vietnamnet.vn/thoi-gian-cong-tac-truoc-bo-nhiem-co-duoc-tinh-tro-cap-mot-lan-khi-nghi-huu-2579940.html,llm\r\n2026-11-30,2026-11-30 12:49:00,policy_reg,制度改革与金融监管,medium,1,positive,0.5,4,越南新中小企业发展法; 外资中小企业,越南新中小企业发展法：外资中小企业受益,越南新中小企业发展法将于2027年7月1日生效，符合条件的外资中小企业可享受三年的企业所得税豁免。,Vietnam Briefing,en,https://www.vietnam-briefing.com/news/vietnams-new-sme-development-law-can-foreign-invested-smes-benefit.html/,llm\r\n2026-11-30,2026-11-30 12:21:09,political_gov,政治人事、反腐与治理,low,1,neutral,0.3,3,PT-306 6管舰炮系统,越南即将推出PT-306 6管舰炮系统,越南即将在2026年国际防务展上推出PT-306 6管舰炮系统，该系统具有出色的作战技术参数。,VietnamNet 政治,vi,https://vietnamnet.vn/to-hop-phao-6-nong-chong-may-bay-uav-cua-viet-nam-sap-ra-mat-2579728.html,llm\r\n2026-11-30,2026-11-30 12:20:00,macro_market,宏观数据与市场分割信号,high,1,positive,0.8,4,穆迪; 越南,穆迪上调越南评级，外国投资激增,穆迪上调越南主权信用评级，外国直接投资增长显著。,IDNFinancials,zh,https://news.google.com/rss/articles/CBMiggJBVV95cUxQTzc0ZG12bURSeWdSY1Nab0tTalpxU1dxaU5fSklrc3pEOUtBX3A1R0NtV0tpQTJGODRoakI3bUpOekkyVWo5NkVDcEZaZDBKaE43TTdQRHdnOHVpWnNqY0lqLXhtZ082U3N3SmRHdDUxSmdOeHNfclR0TWVJNHhtWFBDQWNRVXdnMUJCa1RoX29iNWRNeG9PY1M2QThtc3J0d3FHdE54T3BnYU9yMjV3MC1lZ0RNZWJIZ3lrSU5LcVptQUJ6NEF1dHNRNWJNVTlhZm8wdXgwblprNU1iZU9icFl1TW1Vd1ctNkpWWkpHcUpGcExGek5LSWFJZng3SzFpM1E?oc=5,llm\r\n2026-11-30,2026-11-30 11:58:54,macro_market,宏观数据与市场分割信号,medium,1,neutral,0.4,3,财政部; 统计局,财政部要求公开GRDP计算方法,财政部要求统计局公开GRDP计算方法，提高数据透明度。,VnExpress 越文财经,vi,https://vnexpress.net/bo-tai-chinh-yeu-cau-cong-khai-cach-tinh-grdp-5150456.html,llm\r\n2026-11-30,2026-11-30 11:51:13,political_gov,政治人事、反腐与治理,low,1,positive,0.7,3,越南; 中部地区; 医疗投资,越南中部地区有望成为医疗投资中心,越南寻求保留更多国内医疗支出并吸引高质量医疗服务投资，中部地区有望成为医疗投资的潜在目的地。,VIR,en,https://www.msn.com/en-sg/money/general/vietnam-s-central-region-looks-to-position-itself-as-a-healthcare-investment-hub/ar-AA2iyeY8,llm\r\n2026-11-30,2026-11-30 11:42:00,trade_fdi,国际贸易、关税与供应链,high,0,positive,0.7,4,越南; 半导体出口,越南半导体出口强劲增长,越南半导体出口在前半年增长54.5%，达到近300亿美元，主要产品包括计算机、电子设备和组件，出口额增长超过167%。,VnExpress International,en,https://e.vnexpress.net/news/tech/vietnam-innovation/vietnam-ranks-among-world-s-leading-chip-exporters-5150616.html,llm\r\n2026-11-30,2026-11-30 11:30:13,corp_credit,公司信用、银行坏账与治理,low,1,positive,0.5,3,住房贷款; 少数民族; 山区,新政策为少数民族和山区提供住房贷款,新政策允许最高100万元的住房贷款，利率3%，期限最长15年，旨在支持少数民族和山区的经济发展。,VietnamNet 财经,vi,https://vietnamnet.vn/vay-von-uu-dai-them-co-hoi-an-cu-cho-dong-bao-dtts-va-mien-nui-2580143.html,llm\r\n2026-11-30,2026-11-30 11:20:19,macro_market,宏观数据与市场分割信号,medium,0,neutral,0.4,3,存款利率; Agribank; VPBank,多家银行降低存款利率,今日多家银行降低存款利率，Agribank和VPBank等银行大幅下调了在线存款利率。,VietnamNet 财经,vi,https://vietnamnet.vn/lai-suat-ngan-hang-hom-nay-30-11-2026-ngan-hang-lon-ha-sau-lai-suat-tiet-kiem-2580114.html,llm\r\n2026-11-30,2026-11-30 11:00:00,macro_market,宏观数据与市场分割信号,low,0,positive,0.6,4,Vinamilk,2025年，Vinamilk员工创造价值2.6亿元,相关年，Vinamilk员工创造价值相关亿元，相关年继续提升。相关个月增长相关，显示公司通过技术、生产现代化和人力资源发展提高效率。相关年总收入相关亿元。,VnExpress 越文财经,vi,https://vnexpress.net/mot-lao-dong-cua-vinamilk-tao-ra-2-6-ty-dong-trong-2025-5150042.html,llm\r\n2026-11-30,2026-11-30 10:57:00,trade_fdi,国际贸易、关税与供应链,medium,0,neutral,0.3,4,Vingroup; BCDA; 塔尔克市,越南Vingroup计划在塔尔克市开发工业综合体,越南Vingroup与BCDA签署协议，计划在塔尔克市新克拉克城租赁土地开发工业和商业项目，可能包括电动汽车制造。,Manila Standard,en,https://manilastandard.net/business/314824815/vietnams-vingroup-plans-industrial-complex-in-tarlac.html,llm\r\n2026-11-30,2026-11-30 10:53:04,political_gov,政治人事、反腐与治理,low,1,neutral,0.4,3,\"Cán bộ, công chức, viên chức\",需申报和解释新增财产来源,需申报和解释新增财产来源，作为评价干部、公务员和职员完成任务的指标之一。,VietnamNet 政治,vi,https://vietnamnet.vn/can-tho-dua-giai-trinh-tai-san-tang-them-vao-danh-gia-can-bo-2580116.html,llm\r\n2026-11-30,2026-11-30 10:20:43,trade_fdi,国际贸易、关税与供应链,low,0,neutral,0.3,4,特朗普; 关税威胁; 亚洲股市,亚洲股市对特朗普关税威胁反应冷淡，越南积极谈判美国贸易协议,尽管存在关税威胁，亚洲股市仍保持稳定，DBS高级经济学家Tieying Ma认为关税风险可能不是当前亚洲股市的主要担忧。,Fortune,en,https://www.msn.com/en-us/money/economy/asian-markets-shrug-off-trump-s-tariff-threats-even-as-vietnam-and-others-rush-to-negotiate-us-deals/ar-AA2ixszO,llm\r\n2026-11-30,2026-11-30 10:14:38,political_gov,政治人事、反腐与治理,low,1,neutral,0.4,3,Sĩ quan Công an,增加提前退休和退役津贴,提前退休和退役的公安军官将获得每月5个月工资的补贴。,VietnamNet 政治,vi,https://vietnamnet.vn/tang-tro-cap-nghi-huu-truoc-tuoi-xuat-ngu-voi-si-quan-cong-an-2580122.html,llm\r\n2026-11-30,2026-11-30 10:07:00,trade_fdi,国际贸易、关税与供应链,medium,1,positive,0.7,5,越南-中国合资企业,越南-中国合资汽车厂和芯片、机器人工厂开工,越南-中国合资企业启动汽车厂建设，并开始建设芯片和机器人工厂。,Reuters,en,https://news.google.com/rss/articles/CBMixgFBVV95cUxORHh2X1Q0cG9MMW91ZHVKRHhIWFV2VGFJYXlnUGVZZGNTSWJJSk8zSXlvdzI3N0JYcTRFOWFENUwtSGpFQk5hZEtsLUd4dWVJZkNxVVU2YjR0c25idXN0S1lwcnJFdmdES1Zzc3h3ajdJRU1KbzdRY1hmOTM2amJxSEVXeTNUbHZ3b2Y4TXZuSEljcnQyR0VMNWpmSDlWWEQ1SU1ReG43ZXZHcWgzd1RFTk11aTctODEyY0RVRS1BZXRwSHl4cEE?oc=5,llm\r\n2026-11-30,2026-11-30 10:03:29,corp_credit,公司信用、银行坏账与治理,low,0,neutral,0.3,3,BRGMart; 越南国家银行,企业贷款纠纷：法院判决仅需偿还6.1亿,企业因相关年前相关亿贷款纠纷被起诉，要求偿还相关亿，法院判决仅需偿还相关亿，因已过诉讼时效。,VietnamNet 财经,vi,https://vietnamnet.vn/cho-vay-5-ty-12-nam-sau-doi-hon-15-8-ty-toa-chi-buoc-tra-hon-6-1-ty-2579562.html,llm\r\n2026-11-30,2026-11-30 10:00:00,macro_market,宏观数据与市场分割信号,low,0,neutral,0.3,3,越南国家银行; 外汇市场; 黄金市场,越南外汇和黄金市场相关信息,图表新闻报道了越南外汇和黄金市场的相关信息。,越南人民报网,zh,https://news.google.com/rss/articles/CBMiWEFVX3lxTE5fbS1hVkFjajF5YWQ0ZkU5YVRsb2lSakZQcHJtdlZxV3RpTnc4ZnVxMWF0QzBjVmFoRVlCelhiN3NXOEpESjVteFF0WWE1MUJnaWRBRDVOZ1E?oc=5,llm\r\n2026-11-30,2026-11-30 09:31:19,macro_market,宏观数据与市场分割信号,medium,1,positive,0.5,4,穆迪; 越南国家银行,穆迪上调越南评级,穆迪将越南评级上调，具体上调幅度未提及。,新浪网,zh,https://news.google.com/rss/articles/CBMiS0FVX3lxTFBRSXg5akFLRVUwMTdfMXhaLWN5TEtpR2NOUnZyOW5wVVZFbWtaZ3ZVT2tBLTBDQ0RrOHduTEhpRk5FV1lRNzlLaVZQdw?oc=5,llm\r\n2026-11-30,2026-11-30 09:08:54,macro_market,宏观数据与市场分割信号,low,0,neutral,0.3,4,汽油价格; E10 RON95-III,今日油价：国内汽油价格降至19000越盾/升,今日国际油价走势分化，国内汽油价格从上周开始下调，目前E10 RON95-III汽油价格为19000越盾/升。,VietnamNet 财经,vi,https://vietnamnet.vn/gia-xang-dau-hom-nay-30-11-xang-trong-nuoc-o-muc-19-000-dong-lit-2580103.html,llm\r\n2026-11-30,2026-11-30 08:15:00,corp_credit,公司信用、银行坏账与治理,low,0,neutral,0.3,4,胡志明市发展联合股份商业银行; 全球资本峰会; 胡志明市,胡志明市发展联合股份商业银行2026年全球资本峰会,胡志明市发展联合股份商业银行于2026年11月25日在胡志明市和河内举办全球资本峰会，吸引近1000名代表参加。,Adnkronos,en,https://www.adnkronos.com/immediapress/eng/hdbank-global-capital-summit-2026-bridging-global-expertise-capital-with-vietnams-development-ambitions_1JeuI5tHUS8pRQtupeYWnp,llm\r\n2026-11-30,2026-11-30 06:05:00,political_gov,政治人事、反腐与治理,medium,1,positive,0.6,4,苏林; 富国岛,苏林主席要求富国岛成为海岛城市发展的典范,苏林主席要求富国岛成为海岛城市发展的典范，并展望将其打造为国际知名区域。,VnExpress International,en,https://e.vnexpress.net/news/news/vietnam-s-top-leader-calls-on-phu-quoc-to-become-model-of-island-urban-development-as-apec-2027-approaches-5150811.html,llm\r\n2026-11-30,2026-11-30 05:46:00,political_gov,政治人事、反腐与治理,medium,1,positive,0.5,4,苏林; APEC 2027,苏林主席要求加快APEC 2027基础设施建设,苏林主席要求在2027年APEC经济领导人周前完成所需基础设施建设。,Xinhua,en,https://english.news.cn/20261130/2641ab01018a4c9c90575eec0816cbd3/c.html,llm\r\n2026-11-30,2026-11-30 05:42:00,macro_market,宏观数据与市场分割信号,low,0,neutral,0.3,4,越南; IPO数量; 东南亚,越南成为2026年东南亚唯一IPO数量增加的市场,越南在2026年成为东南亚唯一IPO数量增加的市场，截至11月20日已完成7起IPO，而整个地区同期IPO数量下降26%。,news.tuoitre,en,https://news.tuoitre.vn/vietnam-only-southeast-asian-market-to-see-increase-in-ipo-deals-in-2026-103261130191438631.htm,llm\r\n2026-11-30,2026-11-30 03:58:00,trade_fdi,国际贸易、关税与供应链,high,1,negative,-0.3,4,美国贸易代表办公室; 越南,KB证券越南：美国可能对越南加征20%关税,美国贸易代表办公室计划对越南加征额外关税，可能为20%。,en.fnnews.com,en,https://en.fnnews.com/news/202611301713160668,llm\r\n2026-11-30,2026-11-30 03:41:00,macro_market,宏观数据与市场分割信号,medium,1,positive,0.7,4,Moody’s; 越南; 主权信用评级,穆迪上调越南主权信用评级至Ba1,穆迪将越南主权信用评级从Ba2上调至Ba1，并将展望定为“稳定”。,en.fnnews.com,en,https://en.fnnews.com/news/202611301558063122,llm\r\n2026-11-30,2026-11-30 02:54:00,macro_market,宏观数据与市场分割信号,medium,1,positive,0.6,4,标普全球; 越南; 印度,标普预测越南和印度将引领亚太经济增长,标普全球预测越南和印度将成为2027年亚太地区增长最快的经济体。,ET Retail,en,https://retail.economictimes.indiatimes.com/news/industry/india-vietnam-to-lead-asia-pacific-economic-growth-in-2027-sp-global/136279872,llm\r\n2026-11-30,2026-11-30 02:53:00,trade_fdi,国际贸易、关税与供应链,medium,1,positive,0.8,4,越南; 芯片出口,越南成为世界领先的芯片出口国,尽管全球市场波动，越南已成为世界领先的芯片出口国之一。,VietNamNet,en,https://vietnamnet.vn/en/vietnam-ranks-among-world-s-leading-chip-exporters-2580381.html,llm\r\n2026-11-30,2026-11-30 01:51:00,trade_fdi,国际贸易、关税与供应链,medium,1,positive,0.7,4,越南; 潘多拉; 乐高,潘多拉和乐高揭示越南未来制造业转型,越南-新加坡工业园区展示了越南如何超越低成本，为全球制造商提供更绿色、更智能的制造服务。,The Business Times,en,https://www.businesstimes.com.sg/international/asean/what-pandora-lego-reveal-about-vietnams-next-act-greener-smarter-manufacturing,llm\r\n2026-11-30,2026-11-30 01:03:00,macro_market,宏观数据与市场分割信号,medium,1,neutral,0.3,4,越南; 24座水电站; 4250兆瓦,越南计划扩大24座水电站产能,越南计划通过扩建24座现有水电站，增加4250兆瓦发电能力，以应对高峰时段的电力需求。,VnExpress 越文财经,vi,https://vnexpress.net/24-nha-may-thuy-dien-co-the-mo-rong-them-4-250-mw-5150243.html,llm\r\n2026-11-30,2026-11-30 00:49:00,macro_market,宏观数据与市场分割信号,medium,1,positive,0.7,5,穆迪; 越南; Ba1评级,穆迪上调越南评级至Ba1,穆迪将越南主权信用评级上调至Ba1，仅差一级即可达到投资级。,note,en,https://note.com/gonviet/n/n45dbd5181560?hl=en,llm\r\n2026-11-30,2026-11-30 00:00:00,trade_fdi,国际贸易、关税与供应链,medium,1,positive,0.6,4,越南; 湄公河农产品; 共享品牌,越南外交政策为实际利益铺平道路,越南提出解决边境手续繁琐和交通连接缺口问题的方案，旨在推动湄公河农产品共享品牌。,Vietnam News,en,https://vietnamnews.vn/politics-laws/1805427/foreign-policy-pave-the-way-for-tangible-benefits.html,llm\r\n2026-11-30,2026-11-30 00:00:00,corp_credit,公司信用、银行坏账与治理,low,0,neutral,0.3,3,Allens; BECIS; 绿色债券,Allens为BECIS的C&I太阳能项目提供绿色债券和银行贷款法律咨询,Allens为BECIS的C&I太阳能项目提供绿色债券和银行贷款法律咨询，支持融资包。,allens,en,https://www.allens.com.au/insights-news/news/2026/11/Allens-advises-GuarantCo-on-green-bond-and-bank-loan-for-BECIS-C-and-I-solar-portfolio-in-Vietnam/,llm\r\n2026-11-29,2026-11-29 23:05:00,macro_market,宏观数据与市场分割信号,medium,0,neutral,0.3,4,越南; Deloitte; IPO,越南IPO数量增加，东南亚整体下降,越南截至11月20日已有7家公司在主板上市，比2025年同期的2家增长显著；东南亚地区IPO数量下降26%，共89家，融资额约5亿美元。,Yahoo Finance,en,https://finance.yahoo.com/markets/stocks/articles/vietnam-ipo-listings-rise-southeast-230623476.html,llm\r\n2026-11-29,2026-11-29 22:33:50,political_gov,政治人事、反腐与治理,low,1,positive,0.7,4,苏林; APEC 2027; 施工单位,苏林检查APEC 2027相关工程,苏林对APEC 2027相关工程进行检查，高度评价施工单位和地方政府的努力，调动了数千名工程师、专家和工人以及数百台专业设备。,VietnamNet 政治,vi,https://vietnamnet.vn/tong-bi-thu-chu-tich-nuoc-kiem-tra-cong-trinh-hoi-nghi-apec-2580050.html,llm\r\n2026-11-29,2026-11-29 21:24:47,political_gov,政治人事、反腐与治理,low,1,neutral,0.5,3,范图瓦努图总理; 黎明兴; 访问,范图瓦努图总理访越,范图瓦努图总理Jotham Napat及其夫人Lettis Napat于11月29日至12月4日访问越南，应越南总理黎明兴的邀请。,VietnamNet 政治,vi,https://vietnamnet.vn/thu-tuong-vanuatu-va-phu-nhan-den-ha-noi-2580033.html,llm\r\n2026-11-29,2026-11-29 14:36:00,political_gov,政治人事、反腐与治理,low,1,positive,0.5,3,苏林; 富国岛; APEC 2027,越南领导预测APEC后旅游业大增,苏林主席预测富国岛在APEC 2027后将迎来大量游客，视察了岛上的峰会项目。,VnExpress International,en,https://e.vnexpress.net/news/news/vietnam-s-top-leader-predicts-very-large-wave-of-tourism-to-phu-quoc-after-apec-2027-5150294.html,llm\r\n2026-11-29,2026-11-29 11:25:16,trade_fdi,国际贸易、关税与供应链,high,1,negative,-0.3,4,美国; 越南; 关税,美国拟对越南商品加征关税,美国计划对越南商品加征最高35%的关税，达成贸易协议后可能降至20%。,BT财经,zh,https://news.google.com/rss/articles/CBMiXEFVX3lxTE5HMUpjRkRzaWxmSTZiS3JMN3pyVjFTVkxfRVk5QkVIVURrQlE1Z2FwLS0wZGlxTHh1QTg4NVdmQmExREZxMzlEYlhfQXYyeU9DQVZ6d0lTT3NuRkV4?oc=5,llm\r\n2026-11-29,2026-11-29 11:15:00,trade_fdi,国际贸易、关税与供应链,high,1,negative,-0.4,4,越南; 关税,越南连夜开会应对关税,关税在深夜宣布后，越南政府立即召开会议讨论应对策略。,Sohu,zh,https://news.google.com/rss/articles/CBMiU0FVX3lxTFByM2I5Wk1UM2dyWnNmRVJsSjFJZ0hEWEE2Q3hXWHdWcmNJZGFkUUxoOHQ0SWtLcmZ0cHRCR3dDSDRoWC1ZYUE0NE45bjJQc2x6SlY0?oc=5,llm\r\n2026-11-29,2026-11-29 10:59:59,political_gov,政治人事、反腐与治理,medium,1,neutral,0.3,4,越南副总理; 越南机场公司; 长滩国际机场,越南副总理要求评估长滩国际机场质量问题,越南副总理要求越南机场公司评估长滩国际机场所有程序错误的工作项目质量。,VnExpress International,en,https://www.msn.com/en-xl/news/other/developer-of-vietnam-s-largest-airport-long-thanh-ordered-to-vouch-for-every-flawed-work-item-after-asking-for-opening-delay/ar-AA2it1gG,llm\r\n2026-11-29,2026-11-29 10:59:00,political_gov,政治人事、反腐与治理,medium,1,neutral,0.3,4,越南副总理; 越南机场公司; 长滩国际机场,越南副总理要求评估长滩国际机场质量问题,越南副总理要求越南机场公司评估长滩国际机场所有程序错误的工作项目质量。,VnExpress International,en,https://e.vnexpress.net/news/news/traffic/developer-of-vietnam-s-largest-airport-long-thanh-ordered-to-vouch-for-every-flawed-work-item-5150251.html,llm\r\n2026-11-28,2026-11-28 19:00:00,macro_market,宏观数据与市场分割信号,low,0,neutral,0.5,3,胡志明市; 贸易展览; 直播购物,河内年末活动刺激消费,胡志明市计划在年末举办一系列贸易展览和直播购物活动，预计吸引约780万人次参与。,VnExpress 财经,en,https://e.vnexpress.net/news/business/ho-chi-minh-city-rolls-out-year-end-activities-to-stimulate-consumer-spending-5150052.html,llm\r\n2026-11-28,2026-11-28 16:00:00,macro_market,宏观数据与市场分割信号,low,0,positive,0.7,4,越南股市; 新兴市场,越南股市加入新兴市场,越南股市正式成为新兴市场的一员。,VOV World,zh,https://news.google.com/rss/articles/CBMioAFBVV95cUxONEtGRXNoSFpwdkE5b21sd01KellTeXRyZjVab0d0YVVZenZlWENOb1N0dU0yUVNsZUtzZ0R1S2lRdVBvRVZqcFZ2TDRaTGxjUDI2cjkzS3VUNTBjLThUSW8wblIxcjk2dGZBWUdZd1lJZHQzc0ZyX1YwS2c0YWRhOTJPRjVRMGdFUWJzVEVfTjFxUDRheWpubmRvZjk4SGkx?oc=5,llm\r\n2026-11-28,2026-11-28 13:51:00,macro_market,宏观数据与市场分割信号,medium,1,positive,0.8,5,穆迪; 越南主权信用评级; 机构改革,穆迪上调越南主权信用评级,穆迪将越南主权信用评级从Ba2上调至Ba1，展望稳定，主要因素包括机构改革、经济增长前景和经济多元化。,SGGP English Edition,en,https://en.sggp.org.vn/moodys-upgrades-vietnams-sovereign-credit-rating-post131302.html,llm\r\n2026-11-28,2026-11-28 12:23:04,trade_fdi,国际贸易、关税与供应链,medium,1,negative,0.6,4,越南; 印度; 特朗普政府,越南与印度面临最高关税,特朗普政府的新贸易计划中，越南和印度面临最高的提议关税。,Latin Times,en,https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeURNX1JielIwVjM2Qm9sa2dYUllQd1dmQjRQejFKN1hBZEJZaEdjdk9OUnNLWHUyaXNuSXdtMkFxVzZHWkJFS3p4eThvVVFBQ0pKVG1OdW5MXzNOUnVrS0lNVUxPcm9yQ01Jb3E4R013VlEtN0k4aGx4Y2NDeURib1JCd0I2TURscFBGVXJjWURkQW9kaGo0TXJuQW52MmFrazBTZm1nYjA?oc=5,llm\r\n2026-11-28,2026-11-28 09:37:00,corp_credit,公司信用、银行坏账与治理,medium,0,neutral,0.3,4,河内; 地铁债券,河内计划2027年发行121.7万亿越南盾地铁债券,河内计划在2027年分三期发行地铁债券，筹集约184.1万亿越南盾，用于五个地铁线路建设。,Railway Supply,en,https://www.railway.supply/hanoi-plans-up-to-vnd121-7-trillion-in-2027-bonds-for-five-metro-lines/,llm\r\n2026-11-28,2026-11-28 06:59:50,trade_fdi,国际贸易、关税与供应链,medium,1,positive,0.5,4,越南; 美国; 关税,越南接近达成削减关税的贸易协议,越南与美国接近达成贸易协议，旨在削减关税，但具体细节未披露。,Briefs Finance,en,https://news.google.com/rss/articles/CBMikgFBVV95cUxPNVNkd1BkZ1VGZXRmYlJURHRqbERGdzJndFBXc1pjd1R0UDY3SG9mbnBXTGY0MmtWeG1UMlF5U0ZsOUFOM19JZFBlVzRWcG5hN2YtY0Z5ZHVDekhfYmkwQTBHdFFLS3d3SFlreENaY2V2SHV1YURab2stUkhkS0QybG5lc21Mb0dNTWhoMmlDa2s0Zw?oc=5,llm\r\n2026-11-28,2026-11-28 04:23:00,trade_fdi,国际贸易、关税与供应链,medium,1,negative,0.4,4,特朗普; 越南; 关税,特朗普提议对14国加征关税，越南和印度面临最高税率,特朗普提议对14个贸易伙伴加征关税，其中越南和印度面临最高税率，但关税未立即生效。,Latin Times,en,https://www.latintimes.com/trump-proposes-new-tariffs-14-nations-vietnam-india-face-steepest-rates-601879,llm\r\n2026-11-28,2026-11-28 00:30:38,trade_fdi,国际贸易、关税与供应链,high,1,negative,-0.3,4,耐克; 越南; 美国,美国301调查拟对越南征35%关税,美国考虑对越南产品征收最高35%的关税，可能影响耐克等公司的供应链布局。,虎嗅网,zh,https://news.google.com/rss/articles/CBMiVEFVX3lxTE1JOFFtMkZoR1B6T2lKbVZGcUJVcnhLTUM5ZTU5Y0ozV2E4Nzk1QTRob05KTmFNNVhVMkpPWC1qZDBBODZLYTVUaEZBRWdITG1ZRUc5Zw?oc=5,llm\r\n2026-11-27,2026-11-27 22:55:18,trade_fdi,国际贸易、关税与供应链,medium,1,positive,0.5,4,韩国; 越南; 核能,韩国与越南扩大核能和半导体合作,韩国和越南加强了在核能和半导体领域的合作，有助于提升两国的产业竞争力。,upi,en,https://news.google.com/rss/articles/CBMiqgFBVV95cUxQczBYdk1LdlN3Sk1hSW5qUUpkWlBsLWtGclk0V3gzMUpoeWRjNkQzRWhmZ1FLVGVvbWYyVnJxUmZKYTR1NmxTTHBKTGczbG9Jd1daQmZTUlpKRDhhU3ktMUU4T3ljUnpXSmUyNnBDVzRSOFB5Vjcxd2Q3T3dDVm1NbEVGV0hyR0J3VUczR2hFVWphcjhtV2ZtdzZSV3N3Ujd1M28zZEd0YmZPQdIBrwFBVV95cUxNY2k0LVlNa3p4a21ZY1ZBU05vZGRVQWFycGc4S3ZnMFQ2ckxlN1dSU0NfTWpIUjFDcTgzZDVrdDIyblJiaVJFWTBRbnpGSUQySWlYUnlzakg3UTVqSXNtLVN6SmxhcUZGWUVuOVpuNVdicXRYZHdlYUlxWjRkUnowaWxGRkFQR3U0WjNDNm00b1EyZUZrZER0dnFtSDA0dElmQzNRaUlUckRweHRHd19j?oc=5,llm\r\n2026-11-27,2026-11-27 20:45:05,trade_fdi,国际贸易、关税与供应链,medium,1,positive,0.4,4,越南; 美国; 贸易协议,越南接近达成与美国的贸易协议,越南表示即将与美国达成贸易协议，该协议将降低越南的关税税率。,Quartz,en,https://news.google.com/rss/articles/CBMia0FVX3lxTE5GRjlXSDY3aVY2R2RGR2stblNkTEhnWU9mbWtwQnppR2FfTERTMjBieTN5Wk1qUmhQMjF6V0IxWjFOYjdLRmVocC1tYnRNMGZLcE1VUjVaVDI1U0J4QkJaOU9ITGY0Zm5sQ0JV?oc=5,llm\r\n2026-11-27,2026-11-27 18:21:00,trade_fdi,国际贸易、关税与供应链,medium,1,neutral,0.4,5,越南; 美国; 301调查,越南继续与美国进行贸易谈判,越南将通过301调查继续与美国进行贸易谈判，讨论互惠贸易协议，美国提议额外关税。,Fibre2Fashion,en,https://www.fibre2fashion.com/news/textile-news/vietnam-keeps-us-talks-amid-35-tariff-proposal-315406-newsdetails.htm,llm\r\n2026-11-27,2026-11-27 17:15:59,macro_market,宏观数据与市场分割信号,low,1,neutral,0.3,4,越南股市,提升越南股市质量，巩固其国际地位,暂无具体信息。,Vietnam.vn,zh,https://news.google.com/rss/articles/CBMirwFBVV95cUxPRlo3dGlLeXV0a2tGZE5vNmRGeU9lZEpYMkMxMGRjcXRILWpPd3NFeGpBYVB6ZnJJOXVkOWRhNUhYZmRzaTdOTHloVUJYX1VOQ2RaV1hINW5NQUV2ak5Yay1ZYzYzTXVSZVoxcVk5TS04VHZNZk9kakIzR0RRRkt6UnQ4YzdQUkZEWVd3RkxjX3A3ZHFTcHVHMk1sRzhqaHVRYmJOZUlaSExhNHZTZ3RF?oc=5,llm\r\n2026-11-27,2026-11-27 17:15:41,trade_fdi,国际贸易、关税与供应链,low,1,neutral,0.3,4,特朗普组织; 河内; 特朗普大厦,特朗普组织计划在河内建设特朗普大厦,特朗普组织的越南合作伙伴计划在河内建设特朗普大厦。,Reuters,en,https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVGVQZnkyVFhEUG1rQW1qbXlISzVIQ3hSRkxlaTFvVkR2RnBCUllrX09nTTN4Rk5hU2tldjZkUkpXZlllNkZLc2lRWGNjYzFCbEV4eGRMV0ZrZ2ljRS0wT1Naa3hrdzd3V0IwVFg0U1JGTGJ1V3luNlVLX3praTFqSVdIOFRBX0VkaUJObTZHdEdGQmMteTFPMnNPb01KUEx0WjFhUTBDSGV3Rm55UnFlVmlnR2dHQlREMF96azZLRFYxQldQOUp0RS01ZTRJX3ZsZnc?oc=5,llm\r\n2026-11-27,2026-11-27 17:07:54,macro_market,宏观数据与市场分割信号,medium,0,neutral,0.5,4,,越南股市30年后：新的地位，对经济更大的责任,文章讨论了越南股市未来30年的发展前景及其对经济的重要作用。,Vietnam.vn,zh,https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOEJ0aURpcWl5MUNKeFNWd3h0bzJnejgwS0w0MmQ1ai01SC01OVZzT29wbDRkbWZBWlAzTEozSG1iakR6WWFMbGt2ZWpjYWpON2t3YnBpVWxFakRkMTh6WU1jRktoYkt6b3J5WkI5cW9SN2hQdmRtZ09mUUdFMGZxdEpoNlFWLVUzeWE2N19PNGZWcXhQSVlNNnlyNGlmLU9fbzF3MzJfcThlVU0?oc=5,llm\r\n2026-11-27,2026-11-27 16:44:00,trade_fdi,国际贸易、关税与供应链,medium,1,neutral,0.4,5,特朗普品牌项目; 美越关税谈判,第三个项目在河内成型：特朗普品牌项目与美越关税谈判,特朗普品牌项目在河内继续推进，同时美越正在进行关税谈判。,SCMP,en,https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZ05CeGJrWUd1THp0R3U0MUJwTERDdzVPOHlkUF9vQkd4VXFabC1fbDg2bm9Jb2laU3pkczBGWktfeHNjeFBPdjdNbVZHRS0wOHF0QnhfNTNmYjU2UFo5UlhfRGxpZTJSNzJXTnBnSFlrOXloOGI4VUZCMk9DeUpfZnVDdUt4a0s2Z2tuVjl5WDZPb2FiV2Jzdmw3SzNCTWlQaXk1UUdiSy1fUVZkQklzVHFrNVFQTXM3SXNQUFl0b3FRQjNURi1oVXJoY2JfX0I4OUHSAdIBQVVfeXFMTmdOQnhia1lHdUx6dEd1NDFCcExEQ3c1Tzh5ZFBfb0JHeFVxWmwtX2w4Nm5vSW9pWlN6ZHMwRlpLX3hzY3hQT3Y3TW1WR0UtMDhxdEJ4XzUzZmI1NlBaOVJYX0RsaWUyUjcyV05wZ0hZazl5aDhiOFVGQjJPQ3lKX2Z1Q3VLeGtLNmdrblY5eVg2T29hYldic3ZsN0szQk1pUGl5NVFHYkstX1FWZEJJc1RxazVRUE1zN0lzUFBZdG9xUUIzVEYtaFVyaGNiX19CODlB?oc=5,llm\r\n2026-11-27,2026-11-27 16:44:00,trade_fdi,国际贸易、关税与供应链,medium,1,neutral,0.4,5,特朗普品牌项目; 美越关税谈判,第三个项目在河内成型：特朗普品牌项目与美越关税谈判,特朗普品牌项目在河内继续推进，同时美越正在进行关税谈判。,SCMP,en,https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTWFvYXZwSlNyR2ZKTldhMmZkV1V6TC1HcFB0UWtLdGtnVXJ1ejFGQ0ZpY2hZVk9DT1FKMW5KeGNmbThzQW01NUhlVzZYTkdfSE1lZTBGWDBiVERxcGE4RXlqOVNHdWQ3VTlkYl9Qa1hOOThxd29DMm9zcDlOelpRWi11U1o2X0h2UTIyQnU2S1dyUlJuc042MzIweWlJOEhHQzF5QTdzVXZWWEpZd0IxWk1fMU1aYXlncjJBUDJwVkl6dW1PLWpyUzY0aDNTVWJ0OWfSAdIBQVVfeXFMTmdOQnhia1lHdUx6dEd1NDFCcExEQ3c1Tzh5ZFBfb0JHeFVxWmwtX2w4Nm5vSW9pWlN6ZHMwRlpLX3hzY3hQT3Y3TW1WR0UtMDhxdEJ4XzUzZmI1NlBaOVJYX0RsaWUyUjcyV05wZ0hZazl5aDhiOFVGQjJPQ3lKX2Z1Q3VLeGtLNmdrblY5eVg2T29hYldic3ZsN0szQk1pUGl5NVFHYkstX1FWZEJJc1RxazVRUE1zN0lzUFBZdG9xUUIzVEYtaFVyaGNiX19CODlB?oc=5,llm\r\n2026-11-27,2026-11-27 16:41:54,macro_market,宏观数据与市场分割信号,medium,0,neutral,0.5,4,,越南股市未来三大方向,文章提出了越南股市未来发展的三大方向。,Theinvestor,en,https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTlZGb0lKaXk5ZjZsajlHSkNoeFNmSm4xNVo4S2ZhVENVWGM1aml5YkwzRmRWdkNHN0pHZTA3NWtvSUh0VXpmajNpM3MzOGR6RFVpMEdMUU1FUE9MLXVWRzhYRVRiaHJuQ0lVRE1GajlnUlJqN2VpYVkzNDFjcHpJNGQzX3pCU0g5dmtZ?oc=5,llm\r\n2026-11-27,2026-11-27 16:08:22,trade_fdi,国际贸易、关税与供应链,high,1,positive,0.7,4,越南; 美国; 关税,越南将与美国签署贸易协议，关税税率有望大幅降低,越南预计与美国签署贸易协议，关税税率将从35%降至20%，有助于双边贸易增长。,新浪财经,zh,https://news.google.com/rss/articles/CBMiigFBVV95cUxQbERiTGhNdkNza1NYQTFGUk1iY1NFbXdjczFTYXZLRndKYWhldktIRGxuWDF0SmVlTklKdWpEcmtHMjZaU3o2Mjk0YzFhR1lIZFdkaDhqQ1FFM1lQWU1vZC1zU0FJNDRra0l0QXdXZERxUzJXeEczOGRuVUdXdlRmM29NZUhlWDFvalE?oc=5,llm\r\n2026-11-27,2026-11-27 15:48:49,trade_fdi,国际贸易、关税与供应链,high,1,positive,0.6,4,越南; 美国; 关税,越南总理称对美国出口关税将显著降低,越南总理表示，对美国出口的关税税率将显著低于提议的35%，有助于提升越南产品竞争力。,VnExpress International,en,https://news.google.com/rss/articles/CBMisAFBVV95cUxPQTBKWV8zU3lPdGVuenctNGJSMDJtY1RwTHZPMkRfZk9MZGo3ajM0dDliQTBNeHpEd3puZkwzSHhwc1dXVWgzeDZPbXBFU0w3ZmtvMWFITy1ESm1qYV91NnVwQkxiNEVCdE02MENpTzJ4bnlzeFFmZXh1WlpEMk83Y2VsYWR4a0l4Mnk3UEwyWGdPNWRwMVBsal9PLTdveXJVYXdGaXcxcjlUbGZrQkM1Xw?oc=5,llm\r\n2026-11-27,2026-11-27 15:19:22,trade_fdi,国际贸易、关税与供应链,high,1,positive,0.6,4,越南; 美国; 关税,越南预计与美国签署贸易协议，关税将大幅降低,越南预计很快将与美国签署贸易协议，关税税率将显著低于提议的35%，有助于双边贸易增长。,TNGlobal,en,https://news.google.com/rss/articles/CBMirwFBVV95cUxPSFRlcjNNaDFDYlFIOWhnLWZqM2tqcWdNVE81V1JZX2t6WEhJRGNueXFwcUlLT29pakVZTTd5alJ2VDJJeEJTT3h2R05mM3pkczJCMWlBbExjSEM1TW5IaDNxNGhtaldlSGJ6N1RmZkJMdTJHWVg5U2NyWkdZWmU2SHBnQ040SlFwbXNKRWQtTG5WbHZmdEdZTU9td3lWSkNWd2R2SWcxMFhfMEhMU1hn?oc=5,llm\r\n2026-11-27,2026-11-27 14:51:36,trade_fdi,国际贸易、关税与供应链,high,1,positive,0.7,4,越南; 美国; 贸易协议,越南预计与美国签署贸易协议,越南预计与美国签署贸易协议，最终关税将大幅下调。,手机新浪网,zh,https://news.google.com/rss/articles/CBMiS0FVX3lxTFBuMXdxM1YxUVdLRG42N3dhd3FsUEpqdS1GMHE3b19fdzNzVHM3elMtVkJOXzllc0NZa2pUd0d5V3dVdXA2dGNTYU9Faw?oc=5,llm\r\n2026-11-27,2026-11-27 14:45:19,trade_fdi,国际贸易、关税与供应链,high,1,positive,0.6,4,越南; 美国; 贸易协议,越南与美国达成贸易协议,越南总理表示，越南已基本完成与美国的贸易协议谈判。,Theinvestor,en,https://news.google.com/rss/articles/CBMipgFBVV95cUxQck1XdXBUZlRkdmxXYzRIYTRMdnpPZlZoMkdyQ2E3akRJR1UzYVZYU20tTDUwMXdUZjhEYjk0NlQ2NVFYSlhxUTYxellKQTg1amdpWDAwY0JtWGROZ3hoNUZZVHFyTHJodnVKME00ZFl1dmtlZDVrRXJDYThlQUhDSTE3ZjRGZ3JjMW5oaDhKcGZCcG54UER0TEhiRHFIVHhfQWtRclNR?oc=5,llm\r\n2026-11-27,2026-11-27 14:44:00,trade_fdi,国际贸易、关税与供应链,high,1,positive,0.7,4,越南; 美国; 贸易协议,越南预计签署与美国的贸易协议,越南预计签署与美国的贸易协议，以减少关税影响。,Bloomberg,en,https://news.google.com/rss/articles/CBMirAFBVV95cUxOODBBeERJQ1o3RjY0MWtmamg0aVhxZXhjR2U1YURHYTR6OFFPZVRYU1pBMy1JM25kUFVfWlNtWnpJUHR1X1hReWR1QnU1SGh0RTlQYWxMUm9aVUpxa0sxajRQZEJ0RlRaTS1FUGNOaUN3M0xQQWJGRmpaY2NzWXdreWxFeHdSalJ2dTFPRTRVTzYzRmVKOTRwNXV6V3NKaXB4cjB3ZlM4dUNxUXk0?oc=5,llm\r\n2026-11-27,2026-11-27 11:35:00,macro_market,宏观数据与市场分割信号,low,1,neutral,0.4,3,越南国家银行,越南利率可能下降，但并非全面下降：专家,专家预测越南利率可能下降，但不会全面下降。,Báo VietNamNet,en,https://news.google.com/rss/articles/CBMiowFBVV95cUxQNmw1dXNyLVlQR21UbzVVcnFmdlFQTkNQeDdadm9lNzU1TFQyTExjaU9oc2Roak54U2ppU2ZQWUk4QVNrT1hQeDNvUmJUZlJoRHBZSFBabm5obk1BTzYyRTZDdWlvdUtxeFN2Y3EzTUdScVdWZzVWbTUtZGFJTnRQLWVucHJnMHZxdTJLR0FfZVdzOHBxNk9UakFRSGNBa04wcl9n?oc=5,llm\r\n2026-11-27,2026-11-27 11:23:54,corp_credit,公司信用、银行坏账与治理,low,0,neutral,0.3,2,SeABank; Le Van Tan,越南SeABank任命Le Van Tan为CEO,越南SeABank宣布任命Le Van Tan为新任CEO。,Asian Banking & Finance,en,https://news.google.com/rss/articles/CBMimwFBVV95cUxPYjZFeGhqRlAxVVV3N3hvZ3dDX3VheW5EQU44ZW1QRTJIWGlUVXcxS3RyNWZwaFZfZUlMOWxDdmtYYl9kQnA4QmxaN2QzNkVfT19tME1tUXB2cDNjdEYtZklETmh2NTRiSC1Ic05PSE1OM0tMX3F2eXJoZ25YcXJIYmw1aE5tS2NHeThQMG55V003Um4wdmRiSnBXSQ?oc=5,llm\r\n2026-11-27,2026-11-27 11:22:00,trade_fdi,国际贸易、关税与供应链,high,1,negative,0.7,4,美国政府; 越南,新一轮关税，越南被美政府当软柿子捏！提案展开：加税比中国还高,美国政府提议对越南加征关税，税率可能超过对中国加征的税率。,Sohu,zh,https://news.google.com/rss/articles/CBMiU0FVX3lxTFBCb0hBMHA0cmNGOGNjRjJuV2hVbWtWNDRjVEFMVlZzWFowaGZaQzZoWV9Kd1VOdTZnVl9GS3FrbXZMTHhadjkxZ2VIdEp6SGQwT2U4?oc=5,llm\r\n2026-11-27,2026-11-27 07:18:10,trade_fdi,国际贸易、关税与供应链,high,1,neutral,0.3,4,美国; 中国; 越南,美国提议对中国、越南、印度实施新的关税上限,美国提议对中国、越南、印度实施新的关税上限，以应对贸易不平衡问题。,Briefs Finance,en,https://news.google.com/rss/articles/CBMikAFBVV95cUxNZEFQdE0tU0FEZUtqemJFV1UzenlqZl9hcFRoUUZlUVlybzVaOVBwMW5JOEY5VnhNbDNHYkNxVlNVMVVUZGQta1hyZkQwX2pCQTdsWkprdkd1bVdVYlg3TjFMcENBazcwckFkM0ZkY2UyOUJ4V0pvVXdSclNKeUhuT2g0SFFzNDVsc2Z0UE9jaXI?oc=5,llm\r\n2026-11-26,2026-11-26 18:35:17,trade_fdi,国际贸易、关税与供应链,low,1,neutral,0.3,3,越南; 核能发电厂,越南考虑将核能发电厂建设推迟至2035年以后,越南正在考虑将核能发电厂的建设推迟至2035年以后，以确保能源安全和经济可行性。,Bloomberg,en,https://news.google.com/rss/articles/CBMitAFBVV95cUxOaGdmcUtqLWtoVmNGWVJUczdNUUFPTWFSNjY1Q1ZTTzNtaExWZUdUOU5EdzRDUHBGQW1oejRXNE11QWNNaXFMeFR5REFrc19jeDFDbXoxbGYxVFJ3MFZvdzRNX0t5aGxPZWNIbmJaVWVuM3VzaDUxTFlzSG4yLVpMYWxRb0dnQnF3SXFMeHFETFRnT244dElKYTBzclV4SFIxV1p6MTE2djJCOXdBMmFoWFNiTWY?oc=5,llm\r\n2026-11-26,2026-11-26 18:25:00,trade_fdi,国际贸易、关税与供应链,high,1,negative,0.3,4,越南; 美国; 特朗普,越南寻求迅速达成与美国的贸易协议，特朗普威胁将对越南征收35%的关税,越南正寻求迅速达成与美国的贸易协议，以应对特朗普威胁将对越南征收35%的关税。,BigGo Finance,en,https://news.google.com/rss/articles/CBMidkFVX3lxTFBkLVIxbnpRRnJROFhHQTAybjdvb09URGpCQlpxVS1BTFpENVJPcTF6Z3VFU29qaDZFT254QVlDdy0yZWVjNE1oMTBldzVXTlpvLWFZMWVJQ0c2YTNENDF2VFNORUtRMmpwOVBPSGVJbUFqd3dHSlE?oc=5,llm\r\n2026-11-26,2026-11-26 17:20:53,trade_fdi,国际贸易、关税与供应链,high,1,negative,0.3,4,越南; 美国,越南推动迅速达成与美国的贸易协议，新关税威胁迫在眉睫,越南正推动迅速达成与美国的贸易协议，以应对迫在眉睫的新关税威胁。,Arise News,en,https://news.google.com/rss/articles/CBMikAFBVV95cUxPNWRxTVNUdGlIQVNRcnVkaDJBdDZfWUp6V1JHUGlBb3ZvQ3dsS3FmYjRVZDlnS3dEbDVyazA5S2hsT0ZUQ2k4ZjFNZFdKbTExeVRqNkpnUGxMVWxSaDRvNHdfbDR4aHZ3QzRTc3prVUxCTVpMRnQza3RtaExmbjVEeGxLUlVFQ0F3V0Z5QmE2X0g?oc=5,llm\r\n2026-11-26,2026-11-26 15:36:00,trade_fdi,国际贸易、关税与供应链,high,1,negative,-0.2,4,美国; 越南; 河内,美国拟对越南加征35%关税，越南加紧谈判求达协议,美国提议对越南加征35%的产能过剩关税，若河内签署协议则税率降至20%。,Yahoo Finance,en,https://news.google.com/rss/articles/CBMioAFBVV95cUxPVnNuNVdvTnpvWkhRQmZZTDA5Z2tEdFR4bW9tT1kwRl9yc0hJSXpzWWM0amZ0c0sxMGVydEtqT01LX1lSU0N0VVBmTjlnckI4cUJ2eEdzcmJfc2VLTFRFTmp2U0xBVl9TWFBsbnRLVHRnXzZnZ1ZVbWJXR25vSTFOdjduS2M3U212NjZpTVdXZHJkbzBTVXJpS2VTX0V4SlR1?oc=5,llm\r\n2026-11-26,2026-11-26 13:40:16,trade_fdi,国际贸易、关税与供应链,high,1,negative,-0.2,4,美国; 越南; 河内,美国拟对越南加征35%关税 越南加紧谈判求达协议,美国拟对越南加征35%关税 越南加紧谈判求达协议，具体细节与最新进展请查阅原文报道。,联合早报,zh,https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xVnpUenVyNlJ3LXh0SnRPUjhXT1pXOUxUQzZ4eWlpQ3hZYUtpcHdGMjQ3emNONURtRkVzSDNlc2k5b0JVaHd0a3VWOVk3QkhKV0tvRGNQSEFDRHFOS3ZXaEtZMEplVDRi?oc=5,llm\r\n2026-11-26,2026-11-26 12:59:06,trade_fdi,国际贸易、关税与供应链,high,1,negative,-0.2,4,美国; 越南; 河内,美国关税威胁加码，越南寻求尽快敲定贸易协议,美国关税威胁加码，越南寻求尽快敲定贸易协议，具体细节与最新进展请查阅原文报道。,TradingView,zh,https://news.google.com/rss/articles/CBMid0FVX3lxTFBYdk9CNjgyaC00aHNsSlFIaGRuUW1EUC1TWE5uc3ZqSFU1MFZocS1vdnlkVUxOUE5zZ3RDaFZ6VExicnZiTGZpd0VEWHNsWlRjX3I3Qi0tVllIYTJaWWtEN1NjR0RwVklVbTIzN0RyeEF4bEktTFZR?oc=5,llm\r\n2026-11-26,2026-11-26 12:44:00,trade_fdi,国际贸易、关税与供应链,high,1,negative,-0.2,4,美国; 越南; 河内,越南加快与美国贸易协议谈判以应对新关税威胁,越南加快与美国贸易协议谈判以应对新关税威胁，具体细节与最新进展请查阅原文报道。,Yahoo News New Zealand,en,https://news.google.com/rss/articles/CBMid0FVX3lxTE9CNUpwQktmWFZQVHVfdkFfSXRSM2tIZGpFNnBMZzI0Y3o4eFBUeG1BMGl1RkpDWTZUSmR0LV9ZVlBDMGRJMXh1cktvdVFNbDlCbHhSVU1ubUpHYkV6UklNbUxvZHBtQ0NDMmlacENiOUZFbEpDQzYw?oc=5,llm\r\n2026-11-26,2026-11-26 11:28:00,macro_market,宏观数据与市场分割信号,low,0,neutral,0.5,3,Viettel; Singtel,越南电信与新加坡电信共建海底电缆,越南电信Viettel与新加坡电信Singtel合作建设海底电缆，以满足越南对数据的需求。,Bloomberg,en,https://news.google.com/rss/articles/CBMisgFBVV95cUxOSnlITTk3NTlRSnhMY2dscFhJQ0M0NjNyczZyaWZQVTBfYkdla2ZNY0xOR1pKSzA4OUVtWnA4QWphQUExMzlVS25iOUN6WlZ1dzV1eHFZLVg1UVhXSU5ZbFdjaUhEZG9pWWJ4NjYwcjkwTjd3d3hqU2JGLTdRbjdFa1pBNXFEc2IzTGJzSEdjUUVvbmdZb2VPd2hGTDJMVjFmb1JBcGlibDJWSWt3TV9VMmx3?oc=5,llm\r\n2026-11-26,2026-11-26 11:25:36,trade_fdi,国际贸易、关税与供应链,medium,1,negative,-0.3,4,Pacific trade bloc; ASEAN; Trump,太平洋贸易联盟与东盟在越南举行会议，特朗普再次发起关税攻势,太平洋贸易联盟与东盟在越南举行会议，讨论贸易问题。特朗普再次对包括越南在内的多个国家发起关税攻势，威胁越南的服装和鞋类出口。,Reuters,en,https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdTBpdWE3OHFzWWtzUUpIUHNYdzZVNUtiTjg5SVZndWxPQjE5VjUtUXA0Qk9KbmtFTVBIM2tqcUp5djQxczctUUVvcWFUaGFOYTZjNkZqVzNKcm9YbW1RaTdfc1ZjZDZCSnAzODhwUjRQeUV0eXlJRjAzV1pKb3ExS0dtMzRRRmdnUVVzS2lvcUdSeVZ5dmJoX2NYWnpfczZJN05LcW5ldlFZNEp0SjVqWU1UQkJ0dExPUjFN?oc=5,llm\r\n2026-11-26,2026-11-26 10:28:00,trade_fdi,国际贸易、关税与供应链,medium,1,negative,-0.4,4,Trump; Vietnam; tariffs,特朗普提议对14国加征关税，越南关税税率35%,特朗普提议对14个国家加征关税，越南关税税率高达35%，印度也在被征税之列。,手机新浪网,zh,https://news.google.com/rss/articles/CBMiY0FVX3lxTFBwLUd5ZWJZcTdCZ3Z3aTh5cHUyYjVyZlJSNjhlRkhhYnpTOFMtbTZiSE02UzZZMnhKOEZGX0Y4WS1RQ2xBWGo1bzdOYkxZU1lzRnFkaEJ3YnAyRktIVjdrNVFROA?oc=5,llm\r\n2026-11-26,2026-11-26 08:39:51,trade_fdi,国际贸易、关税与供应链,low,1,neutral,0.2,3,Vietnam; US; tariffs,越南寻求与美国达成贸易协议，关税威胁服装和鞋类出口,越南正在寻求与美国达成贸易协议，以应对关税对服装和鞋类出口的威胁。,Reuters,en,https://news.google.com/rss/articles/CBMivgFBVV95cUxPS0FSUjN0THdiZzJpSzctaWg1Vks2dVhSTlNVWTJuZElHcEQ5WGNUX3BVWUgxVmdESnJ5WHExUFloSUlWQTdtZ0g4UEtLTUwzczE4bHB1V3lEczBpcE9qeE5aZjZJZ1lXeGlGQTh0NDM1WnlFTjlONFRGd3ViTHJzMEQxOGhkMUZpUmxBd1A0WE1TdTFmTDhJdFVBQ05kY2dHNDZkWURzc2s2MXFnRTUyNTgwZllaTFhSdVpFQjl3?oc=5,llm\r\n2026-11-26,2026-11-26 01:19:18,trade_fdi,国际贸易、关税与供应链,medium,1,neutral,0.3,4,美国; 越南; 关税,美国可能对越南征收关税,越南贸易部表示美国关税可能降低，涉及贸易谈判。,VnExpress International,en,https://news.google.com/rss/articles/CBMiswFBVV95cUxQNkZOajVXa1lkVDlNLUFiV0tJNU5HeXJuRFJBWnBTREF2UENfb3dFdUVfc2I1bWc0ZG1RQ1Z2OEJ6NmFheHlIUXVEWU5WeVMyN19NamFYQmNGS2JPUDZ2VWJEeWVXRnByOHVZU1AxZjNaOEh0UFZRT2FKbzVRazM5TGdkblhTNWIyd2JEWEdvVVFVV1RsbE1XTFJvbWMxQjZLNlY1QmxheHdRUzkyQ0ZPdDMtaw?oc=5,llm\r\n2026-11-26,2026-11-26 00:14:57,political_gov,政治人事、反腐与治理,medium,1,neutral,0.4,4,OECD; 越南; 国有企业改革,OECD指出越南国有企业改革中的治理缺口,经合组织指出越南国有企业改革中的治理缺口，强调反腐和改革进程。,VIR,en,https://news.google.com/rss/articles/CBMilgFBVV95cUxPRkJOZ3M0Wlg1b2JtOTYzWk5KR3Bkc05YcVFqYy1VZmhRZ3hMOUJfZEsxdWZVbU1WV0VaUy1mTm5VLXI0S3BZS2owcmFxSV91WExMcjRpeWV0Y2xpZTZIcUdGSFVrNDBNMXppdy1tRGFNelFwRU05RnR2WUVEX0VFTVFnZV8tY3JXZUo4dTd0OHJZOFRIQmc?oc=5,llm\r\n2026-11-25,2026-11-25 22:06:59,trade_fdi,国际贸易、关税与供应链,medium,1,negative,0.2,4,越南; 关税; 援助,关税和援助削减加剧越南关系紧张,关税和援助削减导致越南与相关国家关系紧张，影响贸易信任。,Legis1,en,https://news.google.com/rss/articles/CBMie0FVX3lxTE5rRTQzSnhmZlZqRU1fZ2xhVlRYVmZXM0Z4WVU0cWhsNFNEWXpZSnNORHhnXzRGYXdFcldVYVdZYUZUWVBNeWFpYUMzR0F4amZ0bWItbnNWVHBLYmsyVHU0TjVjMk4tWmtEYWVYY1ladW41aVJFYTNGZ1hpNA?oc=5,llm\r\n2026-11-25,2026-11-25 21:10:00,trade_fdi,国际贸易、关税与供应链,high,1,negative,-0.3,4,美国; 越南; 关税,美国提议对越南商品征收20%关税,美国提议对欧盟商品征收最高20%关税，越南适用至少20%税率，影响越南出口,TradingView,zh,https://news.google.com/rss/articles/CBMiZkFVX3lxTE1UdlpSSktxMDhFWFlGX3Rub2ZjNGVma3hTcVN3SlJib0Z1WVlONWdSUVU5T2pTbHdNX2tBMnVuZVdhRFZMRUJybEw2V2w2TXJGcFE2bDYwUHM5Z0xfaVY4bnZGQ25uUQ?oc=5,llm\r\n2026-11-25,2026-11-25 18:04:28,policy_reg,制度改革与金融监管,medium,1,neutral,0.0,3,越南; 劳工外包; 招聘规则,越南从2027年3月开始实施新的劳工外包和招聘规则,越南将从2027年3月开始实施新的劳工外包和招聘规则，影响外资企业用工,Vietnam Briefing,en,https://news.google.com/rss/articles/CBMimAFBVV95cUxNSGwyTTNCTl9OcmNTcmVEcGxSUlFRMUZLZ0FyNDNMTGRkVTAza0xKbGx2SmpEY1lySlpBSEYzRk5yRmpudEFHZ2xDQ2h4eDhaTnQ4QU0teHZoZHhhX3FDcEJidGdoTERtcXhJenBtZU01YmRodUM2MFdhN2lncXRxRnhneGd2aWRjYVpsd0dPaGR3LVhKWjA5bg?oc=5,llm\r\n2026-11-25,2026-11-25 17:10:00,macro_market,宏观数据与市场分割信号,medium,0,neutral,0.0,3,越南银行; 海外借款,越南银行加大海外借款力度,越南银行加大海外借款力度，平衡海外借款带来的机遇与风险,Theinvestor,en,https://news.google.com/rss/articles/CBMisgFBVV95cUxOZDZQNVRMbEpUSFFnTktrcUJzNy0yZFZ6OFE3Q1piVDNnaTliT3BwdFFnbU5wcVFiMGcwNENxWHdDME0wYUxzMDluTlV4dFdMVWo5X1d6aDk4NHR2aDZxNTdzNDV1Q1dTYUV2YS1remw5dkFELXoyUDhjTzFuQjVxNmktckNKbC1MZ2ZnakJ5YmRqNkJZU3lOa25XOXFLTXJ1d0tBX1IxVGpPNGJadkxLUkZB?oc=5,llm\r\n2026-11-25,2026-11-25 17:09:00,trade_fdi,国际贸易、关税与供应链,medium,1,neutral,0.0,3,越南; 外资风电项目; 投资调整,越南批准外资风电项目投资调整,越南批准外资风电项目投资调整，项目规模80兆瓦,维度网,zh,https://news.google.com/rss/articles/CBMiWEFVX3lxTE8yRlJsQkF1NWlzWmpjWFh3OE1BR0tmdGFpaGZZRnU4VmwtRnZiSXVYV1pWdUJrUXhhOFpTR2xWRnVFV3Z2cGtIT2liZUNPaVI3VTV1VFNqVDg?oc=5,llm\r\n2026-11-25,2026-11-25 16:20:13,trade_fdi,国际贸易、关税与供应链,medium,0,neutral,0.5,4,外资; 越南,越南外资增长迅速但难以成为发达国家,越南吸引外资持续增长，但经济发展速度未能达到发达国家水平。,腾讯新闻,zh,https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKNmR1SE41MDZ1aTJkdEs1OE9SamJmeVlwSDluMGVqVXdhcW9mMGcxZU0yN3R4alhfUnZwc19uYl9sb1FJbExsUTVPNkNRTml6N1JsQzNB?oc=5,llm\r\n2026-11-25,2026-11-25 10:30:00,corp_credit,公司信用、银行坏账与治理,medium,0,neutral,0.4,4,企业债券; 越南,10个月内企业债券发行额达193亿美元,10个月内越南企业债券发行总额达到193亿美元。,Vietnam Economic Times,en,https://news.google.com/rss/articles/CBMie0FVX3lxTFBrUmFuOWRKdWZrOGxwaXViTlR1UnVvcW9iTklEM1VyekVjRDFDZzlKMFFEVG5uaXB6dUtjMU9IM3oxaXZ1U2d2ZnNZSjFqYVpyb0U1WGxEQXQ3UlFLQjFiM1lFdjFGNEtyMEVBQlFDbzBJeVV5U1BQRFF3bw?oc=5,llm\r\n2026-11-25,2026-11-25 08:00:00,macro_market,宏观数据与市场分割信号,medium,0,neutral,0.3,4,HDBank; 全球投资者; 越南,HDBank寻求全球投资者支持增长,HDBank正寻求全球投资者为其在越南的增长提供资金支持。,Bloomberg,en,https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUFRnbjNjWmFoZ2ZzdzVFc2dQOGh1bmwyRHJ2dGxvUDI1RFM3LVltWnNhQXRDbVBlaG5hLUZISzBROFJ5dGtRU1R3a2M2YUZPNFY0WmRBVkNFMWZXbkEzREJpY0xJclJfSHJGM0VsTmJPX2w0MTJHSlFOczlEcXd1VExBejlyY0ZxTkxzbFdHVDJYVkQyQmVncU1MXzNXRGkyeFVLaURyN0hvOVhvZG42MjdkUFd4MFIzMzVsVnUyTTlOcms?oc=5,llm\r\n2026-11-25,2026-11-25 05:17:40,political_gov,政治人事、反腐与治理,medium,1,neutral,0.3,4,苏林,苏林引领越南走向何方？,文章讨论苏林在越南的领导地位及其对国家的影响。,越南政局与反腐观察,en,https://news.google.com/rss/articles/CBMicEFVX3lxTFBBQWlWc3Y5UDRZS1RaempHdHc0SDdwekNtX2padnNfRGpwNFJPS3luZm5tMXo2bkhZckZwREltWTBQcjVwOFJPakJvZktVOGdyUk9tX3Y4dnlZWEdBNnV0am5pQWw4WnlLZjNiYjQxV00?oc=5,llm\r\n2026-11-24,2026-11-24 22:42:00,corp_credit,公司信用、银行坏账与治理,medium,0,positive,0.5,4,VinGroup,越南VinGroup的崛起与亚洲未来,文章探讨VinGroup在越南工业发展中的角色及其对亚洲经济的潜在影响。,Yahoo Finance,en,https://news.google.com/rss/articles/CBMiogFBVV95cUxOc0luTlBUd1VlNFZQNnZCcXBBZUY2bjRQZ0FfcGFKQnVXTzQxQVJuYjhrbmp6T2VJcmRaNFg5RFdkUUp4bXdnSFI1WHo0U0J3WWhUX3pQUkpSTlh1dkJvUndhdWJmNjJJdUhGYl9KajhDREFsUjFLR1hCblFXbEFkTF9zaVBGR3VTaDVZb1Z6eU1ZMVd5clFodFozY1ZBMmVoRFE?oc=5,llm\r\n2026-11-24,2026-11-24 20:02:45,trade_fdi,国际贸易、关税与供应链,low,1,neutral,0.3,3,Decree 374,欧盟和英国供应商能否竞标越南公共合同？,文章分析越南Decree 374对欧盟和英国供应商参与越南公共合同竞标的条件。,Vietnam Briefing,en,https://news.google.com/rss/articles/CBMijwFBVV95cUxQM283S3VjNHFLRFlSZ1FidXRJYUtxSm9haFI2cWpMV1hSdWpoNGk3UV9uaE9oWldST096MEREaWRNMU1EZm9BX3pIaU9aaXlGQnNaMC1JR0UxcWFCb3c4by0zT0I5bVF5V253dzhQZWtvNmdzaHBMYkROWkNMWWlIaWdPVndSSmFtOURRNENOMA?oc=5,llm\r\n2026-11-24,2026-11-24 18:55:00,corp_credit,公司信用、银行坏账与治理,low,1,neutral,0.3,3,Novaland; Chi Bao,越南Novaland出售Chi Bao公司全部股权,Novaland出售其在Chi Bao公司5100万越南盾的全部股权。,BigGo Finance,en,https://news.google.com/rss/articles/CBMidkFVX3lxTE5oS01vMlBoNklOYkkxdTJkTGdVQnRIQWVyVmdhY2lObW1KTENtanZ1QndBWUgzVE1hTTZBOVVTems5NnZiMlgwUlgxMnhBbFVzYkl6NF9lbTlVc0xiOTFLcmdPZDdHbHpoOE9RMXhqR1VnSUhuSXc?oc=5,llm\r\n2026-11-24,2026-11-24 17:30:00,trade_fdi,国际贸易、关税与供应链,medium,0,neutral,0.3,4,富时罗素; 越南股市,越南股市外资流出趋势未改,富时罗素提升越南股市地位后，外资仍持续流出,证券之星,zh,https://news.google.com/rss/articles/CBMiZEFVX3lxTE1CSUN0bVUwSnBLRk1SSENVZlBfbElDejU1ZHRQTkktN0szZ2tnQnBEbW4xeUdNcXhiY09aNTYzNU84bE15Rm5mMHhBdTdKOU15VGtVR05teDUtekJBdnRCQ09ubU8?oc=5,llm\r\n2026-11-24,2026-11-24 10:56:00,policy_reg,制度改革与金融监管,medium,1,negative,0.3,4,越南; 房地产; 预订费,越南房地产新规禁止预订费,从2027年7月1日起，越南禁止房地产预订费，专家担忧资金仍会通过经纪楼层流动,BigGo Finance,en,https://news.google.com/rss/articles/CBMidkFVX3lxTFBkRGQ4VnZadEJiMU40eDZnMUhZM0tpWWxXZURHN3JTNVpQWi11cWFieHdNYlJWOV94eXVvUDhoQmdra0FXR1BqNng2WTd6Yk5XTFVubXZPaUtJcVpoOE04ODUwczdCa1BVX1dpUUVDUE9nakxqM3c?oc=5,llm\r\n2026-11-24,2026-11-24 09:43:26,policy_reg,制度改革与金融监管,medium,1,neutral,0.3,4,越南; 外资证券交易规则,越南新出台的外资证券交易规则,越南新出台的外资证券交易规则,Global Advisory Experts,en,https://news.google.com/rss/articles/CBMinAFBVV95cUxPdUZHV0JuUWt0QURlRk1WbXRDNHJZYW96aGJWazVUSXZxcDN3VjRadkxBcmR6d2xwa0NqUlZjWnl2bHYtTFI0QWxHUHRIYjlTNTZlUHYyRklPMjJFN2hhaUg1amJDVkxXZDdEazk2R09wMS1KeklNVTlnd2VGVUpqV1Fia0JmcFdPYkprc1pvMjhnZmd1c0duT0tJUWU?oc=5,llm\r\n2026-11-23,2026-11-23 16:00:00,macro_market,宏观数据与市场分割信号,medium,0,neutral,0.3,4,,越南四十年经济转型：增长、改革与韧性,文章回顾了越南四十年来的经济增长、经济改革和经济韧性，并展望未来的发展方向。,The London School of Economics and Political Science,en,https://news.google.com/rss/articles/CBMilwFBVV95cUxNTWQ4MWotUWpkTGRxejB2bXhBWUtyWkdhZUpOUEhnRl9zaktzbktmX3BNSGxPNVA3SFhBd1NoVUg3dkJYQ1pOQlBtVWNycVdRU2tPRzNiaGpZRVlzWC1JWFdQUGJmLUZSU294UlJhQXlYcklyTWdzYUdnM29PLTZ5NllTaXhRTkpqVm1mNlBrZDEteHdqRE1Z?oc=5,llm\r\n2026-11-23,2026-11-23 16:00:00,policy_reg,制度改革与金融监管,low,1,neutral,0.3,3,越南政府,越南扩大吸烟禁令，禁止电子烟和小袋烟草,越南政府扩大吸烟禁令，禁止电子烟和小袋烟草制品的销售。,Tobacco Reporter,en,https://news.google.com/rss/articles/CBMinAFBVV95cUxNdkZkYlNQXzBoY1hFMHJXUkJNYXVGckpNRlFtcWo2a1lJeU9OdUFQNEtNZHIxZnZlOGNtOHRQS2NFaEJieVlEZ0l5bU5kb09TZDRXOUtGVDhnWnd6ZzE4LVJuWTV3QmE3ZmppcEZoaUNfMV9kakZvZmFHZFFEM2VhRnVTb0FVZDhhaDB5MUxoR0tpbkZGRl95WURTOWI?oc=5,llm\r\n2026-11-23,2026-11-23 11:46:00,macro_market,宏观数据与市场分割信号,medium,0,neutral,0.3,3,,越南选择法韩集团建设高速铁路项目,越南政府选择了法韩联合集团来建设高速铁路项目。,Bloomberg,en,https://news.google.com/rss/articles/CBMitAFBVV95cUxQaUUyb19xNjRiRHhNRW1TMHg1VXJmWTlCV205WmJIQ1hfR0hzSy0tYjBYaFNMSTJ5RDZWUUxacWZndWtrbnpUeHduanF5SW5fZWdPa0lVT2JGTXd6ajJJRFpvcnRjc0FaM3drSWliZGRQSFlxMlpOWjNPdTBrZkF0Y3d0MWgySERKX0Q1ak93SnAwbFBqY29nZ3hmVXE3cTJ2MXVnUUJjcTBERF9aLXVtZ0NZaTU?oc=5,llm\r\n2026-11-22,2026-11-22 16:00:00,political_gov,政治人事、反腐与治理,low,1,neutral,0.3,3,人权观察组织,澳大利亚：利用越南对话推动人权改革,人权观察组织呼吁澳大利亚利用与越南的对话推动人权改革。,Human Rights Watch,en,https://news.google.com/rss/articles/CBMimgFBVV95cUxQcUQtRUEwRjc3bmN6YVJEQlE3Qy1zdkVqTkpQcXBMZFBzVUZDWFVYREp2aEdMQTZvOHc4dC1BRjlHMWk3QkdWLUxtOFFMZG96UHlkY2phblZoVG5rTU42R0ZhcDFSS3JsNm0wTE9FajlKV2ZtUjdtSTQ3NFZ4aTQ5Mld2eWgtMTlCbXV4WmMxWkRxVnhxdVZBdjB3?oc=5,llm\r\n2026-11-21,2026-11-21 15:28:00,policy_reg,制度改革与金融监管,low,1,neutral,0.4,4,越南国会; 未使用土地税,越南国会批准未使用土地税,越南国会批准对未使用的土地征收0.2%的税。,Báo VietNamNet,en,https://news.google.com/rss/articles/CBMingFBVV95cUxQdldIVlpQTTMyZTg1WThvTHJYVmlmNTc0dHZvZlB4NTQyajJMd3puVml5WWNKa09kcWh0TW5GRFNrZ1hzbFkxVWxELWxyMnhjb0tTY0dGOVZhNjZSMk9uNGJqWVAzMVJIbXBINTVEcHpVME5oRTQwbHpsREJIa0lmbFZvUTZqeGZHZlZpNldmOUdkZGlPZElXbEZib1dqQQ?oc=5,llm\r\n2026-11-21,2026-11-21 05:13:42,policy_reg,制度改革与金融监管,low,1,neutral,0.4,4,越南; 土地征收,越南加速优先项目土地征收,越南通过新法加速为优先项目征收土地。,Digg,en,https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zUzkyazhsVTBPckExcTd3UkpDNG9TU0NzRkRBdEwyWlNTT3kyYS0wSXE5T2hZSVZGaXBzWU1LeEZ6Tk9oMDBNZkpfRzRrbmpnQWc?oc=5,llm\r\n2026-11-20,2026-11-20 20:25:19,policy_reg,制度改革与金融监管,medium,1,neutral,0.0,4,银行业,BNY tests AI Treasury negotiation as Vietnam’s banking AI rules take effect,【制度改革与金融监管】来自 The Asian Banker 的定向监测线索：涉及 银行业，点击可直达原文核查细节。,The Asian Banker,en,https://news.google.com/rss/articles/CBMixgFBVV95cUxNYTgyS1owQ2JqWE5mci1aSnNDeXFJdzUzTllfY1pWX1dNSVRPRVc2clFOaEprQUxEQ25jY0ZIMFVPbXdKX3BZWWR1VFJDQXZfaENvcUxOdmxmdDVWaVV4ekxhcGtJa0Rfczd4X0pqVll3cEVEemMzd0hHb3J3cmFwZ2tfdHpEMm0zc0E4TTJ2bzVJRjdQYjEydzNhcVVLcWNzcHpCVk9xM1pGSnl3cGJLTEpKMmxGM3NZa0hmQ3luMzJ2Y1VjY2c?oc=5,heuristic\r\n2026-11-20,2026-11-20 19:00:27,policy_reg,制度改革与金融监管,low,1,neutral,0.0,3,越南国会/立法; VND汇率,Vietnam's National Assembly sets 0.2% tax on idle land…,【制度改革与金融监管】来自 BigGo Finance 的定向监测线索：涉及 越南国会/立法 / VND汇率，点击可直达原文核查细节。,BigGo Finance,en,https://news.google.com/rss/articles/CBMidkFVX3lxTE13b0w1VjA5S3hYMGZ5QzB0VF9sbmhMOWVhWUVCcFhTRkp5enlSZlVQbXIzTS1jWWtEZjltLXkxRC1KY1FUNkV4cDNJRmROc2p3VlBjek1xYVh2U1lfaFB2blRkeGpMclBRVFhWZ0x1T3YwZHhVN1E?oc=5,heuristic\r\n2026-11-20,2026-11-20 17:55:00,policy_reg,制度改革与金融监管,low,1,neutral,0.0,3,越南国会/立法,Vietnam's Government Asks National Assembly to Write Off Business License Fee Debts for…,【制度改革与金融监管】来自 BigGo Finance 的定向监测线索：涉及 越南国会/立法，点击可直达原文核查细节。,BigGo Finance,en,https://news.google.com/rss/articles/CBMidkFVX3lxTE42VmI1aTJ1MzgyTjNzNmU3elJwS3F1Z0UtVUtlb1RtekNZUFgxSTRONmZXcERsc3BMNm1NZHpRT24yMnE4d2lvNUU4dTlVR1ZvYWNPcEx3ZGMyZU9UUWpCeVAxRVQwUXNRdlFobXBMeThGSlI3eEE?oc=5,heuristic\r\n2026-11-20,2026-11-20 16:00:00,policy_reg,制度改革与金融监管,high,1,positive,0.55,5,越南国会/立法,\"Vietnam Amends Law to Speed Land Clearance, Developer Projects\",【制度改革与金融监管】来自 Bloomberg 的定向监测线索：涉及 越南国会/立法，具备潜在外生冲击/事件研究关注价值，点击可直达原文核查细节。,Bloomberg,en,https://news.google.com/rss/articles/CBMivwFBVV95cUxNX19MdEF0WElCcmlwY0lVQ2ZOelg5TlZFeHZzcmVXWmJFRHh2VThsY1hudm9YQnJJTGxnMl9JMlpWdUdOX2xJTUtTRXh5N3p4eUZMbUU1dE9vbEtaWUZkQjBlYlBvWmZhcWlVbWRLLW9Yc1RBT1dZMmUxYlE2b1JKdlh3bDRCTmJld0tIVzcybUF3WG04WlNqUWZwamZoSm5HTHNJbkdnN1hDT2VGX0FZYVNyelM4QzFUdFlEZmZHOA?oc=5,heuristic\r\n2026-11-19,2026-11-19 20:48:00,corp_credit,公司信用、银行坏账与治理,low,0,neutral,0.0,3,银行业,Woori Bank Vietnam launches New WON mobile banking app…,【公司信用、银行坏账与治理】来自 더글로벌기빙뉴스 的定向监测线索：涉及 银行业，点击可直达原文核查细节。,더글로벌기빙뉴스,en,https://news.google.com/rss/articles/CBMiVEFVX3lxTE4wV0ZtSjh6UHNCY2RHaXdwM25vYkRCRWpnU2hNSTRwSzRyb2QtOFFqYWRWMDM5dW91aElQN1ByM3V3ZVZWcU96aWpSYjBwX0dCYUJ0Yw?oc=5,heuristic\r\n2026-11-19,2026-11-19 20:30:00,political_gov,政治人事、反腐与治理,low,0,neutral,0.0,3,苏林/越共高层,Top Vietnamese leader To Lam invited to attend G20 Summit in United States,【政治人事、反腐与治理】来自 VOV.VN 的定向监测线索：涉及 苏林/越共高层，点击可直达原文核查细节。,VOV.VN,en,https://news.google.com/rss/articles/CBMi0AFBVV95cUxNY28yMVU3eXE0NFBNM2dqS3dQN1ZKNlNtYXpQcC1KdlNNdGdkS1lEMW5vRjRaY3RNWGRIQVRra09tMUZHRE5qWUZDOTlHSTVNM3BGbXZ2b1pHRkVDTndxbWx4NmdjeEY2MWtDQ3pOMUJPQ1p2NkU0ODBIOFNBNWM4TjVSZXFmeURjQWFhTnBSX05OQnduNDU1aHp5RE5yc1dXUVRMbzYwbmJQZUREZU5JLUlCSm5nUW1sTzNGbThsSFNKWWlYSy1pQW1LRmpWNXVl?oc=5,heuristic\r\n2026-11-19,2026-11-19 16:00:00,policy_reg,制度改革与金融监管,low,1,neutral,0.0,3,CPTPP/APEC,Vietnam–China at APEC 2026: Opportunities in the Greater Bay Area and Beyond,【制度改革与金融监管】来自 Vietnam Briefing 的定向监测线索：涉及 CPTPP/APEC，点击可直达原文核查细节。,Vietnam Briefing,en,https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb3dBUjAzZEd5TUE0MUl5MkxOYnVlRng5VVZsNDRyWDN2bmFLTndCSFJkLVNRc3IxUTU3ODB5WExlVy1oVWdtbExsc1ZaWUdHUEVnUjkyR3BReHRRRVpFMlF0TFdtRmNXc3lZM1BoTUtyd0dYcDhDNEpkTGcxaVFCZWgwVE1yLXVjMk1naGthanpNZmNjcC16MjctZ3lBMHpuZDZYcHdkQ19HMHAzTFJDSHJSZ25RSzJ4VG9J?oc=5,heuristic\r\n2026-11-19,2026-11-19 16:00:00,corp_credit,公司信用、银行坏账与治理,low,0,neutral,0.0,3,,Global Energy Exhibition & Congress Vietnam Set for May 2027 Debut,【公司信用、银行坏账与治理】来自 Offshore Engineer Magazine 的定向监测线索：点击可直达原文核查细节。,Offshore Engineer Magazine,en,https://news.google.com/rss/articles/CBMipAFBVV95cUxOSkhVRlMtTHJwVXYzRG1xSXZCcV9LblR6cy1id005OWdlVHZuR1M0b2h2dnlRZl9ZV3FyNEM4LWhxMDd2Y3RQR2xGVjl3bDAzNnRRUWtBcWY2T3dpanNyVTdoek9aVXFYMW40SmZ3c2ozOGhCZ1JPNzZfQWM1VlBydXNQNWktTGw3aUs5M0tqbTdqYURPNk8waXlXRndSZ2xPcG9oeA?oc=5,heuristic\r\n2026-11-19,2026-11-19 16:00:00,corp_credit,公司信用、银行坏账与治理,low,0,neutral,0.0,3,CPTPP/APEC,\"Vietnam, Russia Deepen Energy Cooperation at APEC Summit\",【公司信用、银行坏账与治理】来自 Global Banking & Finance Review 的定向监测线索：涉及 CPTPP/APEC，点击可直达原文核查细节。,Global Banking & Finance Review,en,https://news.google.com/rss/articles/CBMiowFBVV95cUxQMFRiSlhlOEpvejZ1WVM5U1NSQzZOY2tOZGhnWnRBdndaWE5TUnAtWkhoeG1FOEU4cE9kZmwtUzhVdklwODY2YWhnMktxZEpobHdhTXBUNmEtQ1pDdDFROHNya2hJNGU1cHBmeHY3RGh1YkxRYklGX3RFSEtZMzRDb04zeHBRU1VIQ0RqSnVMUlBiX1BEdEliTHBJUnlYbzAtQU5B?oc=5,heuristic\r\n2026-11-19,2026-11-19 14:43:34,corp_credit,公司信用、银行坏账与治理,low,0,positive,0.55,3,银行业,Vietnam real estate major DIC Corp. looks to expand land bank,【公司信用、银行坏账与治理】来自 Theinvestor 的定向监测线索：涉及 银行业，点击可直达原文核查细节。,Theinvestor,en,https://news.google.com/rss/articles/CBMimwFBVV95cUxOb0xxWnMzODkzYWFRMVpsS2otSGYyLUUwaU1OUzlBeWFURnhGbTFoMW14ZFlxdHhmbkNlaWh0YTl1RE5uemU3ZWIyVU1NblRjVXZPM0ZlTmtSbHU0Ry11a2dUU0NUbEFoUzBLdkt2S2RsWThWV1pPYXZSQWMwWG1iejM5V0x1TThfc0RmR3djZFh6d3RyWVJPVm5DOA?oc=5,heuristic\r\n2026-11-18,2026-11-18 16:16:00,political_gov,政治人事、反腐与治理,low,1,neutral,0.0,3,,\"IMF chief praises Vietnam’s economic foundations, reform efforts\",【政治人事、反腐与治理】来自 Theinvestor 的定向监测线索：点击可直达原文核查细节。,Theinvestor,en,https://news.google.com/rss/articles/CBMingFBVV95cUxPSVlrQ2NiVUV2TWI0THZtb19JVFNUU2V1dDhIa0VMMFM0LWt2OEwwZ3BTQmVwWjZUV0JQVXR2ZWJ4Y0dsSFpJcmN5LVVRM1RyRG5yR05BRnNKbENROVl3SUE5WDRfdXVzRmkwWDJRQzdTZ2ppWjdKNDlkcGtFR2R1QU1uY1dNLUVfWjlrTk5oQWhpZ0xzT2cxNF9hZXRDQQ?oc=5,heuristic\r\n2026-11-18,2026-11-18 16:00:00,policy_reg,制度改革与金融监管,medium,1,positive,0.55,4,越南国会/立法,\"Vietnam: Expert Eligibility Expanded, Work Permit Exemptions Revised…\",【制度改革与金融监管】来自 Fragomen 的定向监测线索：涉及 越南国会/立法，点击可直达原文核查细节。,Fragomen,en,https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZ2lISWtZSFk5dF9JU1JNOFdReEVnd3c1N3BTal9EV0t2TUE5NTBjMnMycjkxUjNnSUVsOUtvbnJUMklTcGFiLWNYQXo1d283U0RBSjRtTDBwVHRRTU9BLWNlN0ZRMFBPbmJTWGE5U21PQkVFMXY1LTd5QmdMbnRtbXlCN2VJbGJmemROdGRTNnlPOGQzd1ZuYjNKZnVRcTBLclpsVVYzSWtyUFNyVDFYR2ZiVWs0QkNDX3FaRi16ZHVwb3FJbE5tdzZtbEkzYmtWcmlIbkNhTVZ6QQ?oc=5,heuristic\r\n2026-11-18,2026-11-18 16:00:00,political_gov,政治人事、反腐与治理,low,0,neutral,0.0,3,苏林/越共高层,John Lee highlights Northern Metropolis in meeting with Vietnamese President To Lam,【政治人事、反腐与治理】来自 The Standard (HK) 的定向监测线索：涉及 苏林/越共高层，点击可直达原文核查细节。,The Standard (HK),en,https://news.google.com/rss/articles/CBMizwFBVV95cUxOWGhCcVl0YVRITzMtU296N0o3R2FnMmFUcXBVdkljak9iVWVFWjgzQlpXM1RlbnJOa1BsQ2t1UDctSkY4Vml1ZU1JZk5nOTdDMGF0bFUxdmRxMWU3V1d6akVTWV9KVmpEMlUtZXo4T3BjNVFBdDVlQXpIQngyRXhUNF9Oai14ZWE0YmxUQmYybnk4aGNKcF9XSEdBSWdpVTB0MjlMSWxMalR6N2NLcHFCOTk4RE91YlJFd1NfMVlpS2swU3Q4SFdVWDdoUF9iYlU?oc=5,heuristic\r\n2026-11-18,2026-11-18 16:00:00,corp_credit,公司信用、银行坏账与治理,low,0,neutral,0.0,3,银行业,Cathay United Bank Issues Sustainability-Linked Loan to Vietnam Retail Leader MWG,【公司信用、银行坏账与治理】来自 FF News 的定向监测线索：涉及 银行业，点击可直达原文核查细节。,FF News,en,https://news.google.com/rss/articles/CBMiswFBVV95cUxOb3p2X2VFYjZVQ2Z3ZHRhMHVCNnRCLXFuZHFmNUpOeG56Mzc3UmZaZGpWS3kyVG1CeXdpcmU2N21OaThIaU9pc3pQUGFpVGdHbEhqY2VSUXRyX0t6TUVGMVIwZzhoSktzLWhVdkFpVlQwbkFuUlZPZlhxTjVfY2lteUVETVJ5NWlGanJmeHVBZjdYMFpqWjQ5LXBoUklvclNUeTVpMXRFOUczNVRtNVJ0QmtpUQ?oc=5,heuristic\r\n2026-11-18,2026-11-18 16:00:00,corp_credit,公司信用、银行坏账与治理,low,0,neutral,0.0,3,银行业,Vietnam's corporate bond market remains heavily reliant on banks,【公司信用、银行坏账与治理】来自 SGGP English Edition 的定向监测线索：涉及 银行业，点击可直达原文核查细节。,SGGP English Edition,en,https://news.google.com/rss/articles/CBMipAFBVV95cUxPQ3UydElfT0JTNldtYTFJRnVlcDIxSVhpS3RhclNEQWxkZzRrV0NuRjYtRFVmVmEzMVdNaHFZNHRxVjlXWGNTYWNZcVg5ckZFRzBQLTZJNGNTNlp2UW9LSExxWnNreXNGLVRhQ1RIaDFPVGVfUXJ2aF8zYTgzTTJIR3VwMVctWmotX3pHamNkV3AwbE9FVHVXVmM5Rk5qUnNIVUE2UQ?oc=5,heuristic\r\n2026-11-18,2026-11-18 13:48:31,corp_credit,公司信用、银行坏账与治理,low,0,neutral,0.0,3,,MoMo: How Vietnam’s 30M-User Wallet Won the Market,【公司信用、银行坏账与治理】来自 Digital in Asia 的定向监测线索：点击可直达原文核查细节。,Digital in Asia,en,https://news.google.com/rss/articles/CBMiV0FVX3lxTFAybFJvdjB3VE52Yk1rcjdFcGFHTUVMSTg1dDkwSzRrR2RpUVBYTjZrd18tMjRuZTFicnNaWFNqWld0LVhEaGJXaUJNd3JLb3E1VVlLSjllcw?oc=5,heuristic\r\n2026-11-17,2026-11-17 17:41:07,policy_reg,制度改革与金融监管,low,1,neutral,0.0,3,,Vietnam Inventory and Warehouse Management – New Publication Out Now,【制度改革与金融监管】来自 Vietnam Briefing 的定向监测线索：点击可直达原文核查细节。,Vietnam Briefing,en,https://news.google.com/rss/articles/CBMirwFBVV95cUxQV3FqT25xbGRRS2twNWVudV9oT1E2Zkdndk1OcUNsaV9iQnZCZ19LZXZJcEJOdDladVBIai1hUFQ3WUpRbjdpRjhidjZLVDFRNUU5STlwNkxLQjNrQ2JiUHYtR0FZaDFob2xPX0YydFdfVE93N2xZaDZQYk5hNXE1LTlUcW1ZN25vZkhtbEZIczYtQmx1NmJyTjhQYTcyNzNDYUNySDVZRWNZekVELUdF?oc=5,heuristic\r\n2026-11-17,2026-11-17 16:00:00,policy_reg,制度改革与金融监管,high,1,neutral,0.0,5,SBV/越南央行; 银行业,Vietnam central bank steps up inspections to enforce interest rate cuts,【制度改革与金融监管】来自 Theinvestor 的定向监测线索：涉及 SBV/越南央行 / 银行业，具备潜在外生冲击/事件研究关注价值，点击可直达原文核查细节。,Theinvestor,en,https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdUZ5ODVKVWMzUnZRWjkxU3BfNmVQa19GY0xfNjVhb0k1OUlHWVdsMXpMTmQ0YnJwQ3JUVW43OWdVTUwzRkt3TTQzX0tDakI2bFVzSXRfLUYxc0RhUWoxbzVheExmOFBMMkVUSU0xdzdndE1OTHRFRGszUkkzZHk5dFFQcVZlOGlMMldBWnZCR29EeFVFYXktcnpIbkhTZHB3Ukw1d210akpidw?oc=5,heuristic\r\n2026-11-17,2026-11-17 16:00:00,policy_reg,制度改革与金融监管,medium,1,neutral,0.0,4,SBV/越南央行; 银行业,\"LPBank cuts deposit rates, rolls out lending rate reductions in line with Vietnam…\",【制度改革与金融监管】来自 Theinvestor 的定向监测线索：涉及 SBV/越南央行 / 银行业，点击可直达原文核查细节。,Theinvestor,en,https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSm1mMHRVaFJvbWdFMjdVV1FMZXJfZm5lcjlXc1cxdDhJanNDRWM1NWpCOHdoQnBrYVZvZkZyMW1lUGVnNWRQMm1BMVNRaU1WdnAzdjVkNk1HaDl6S2hEN1MybWNPSGJOc1FUU1hXMkIzYW9EcVZ6TS1jekRVbXdKMHJWX0Q0Z1VNZWRvOWwzMHZFc1lvOUdoRk5sN3ItRGZHOHFnbDdDaTJ0d29TSm9fUjMtUDJZTEQ0WDM5REgtWmh5cFM2UXpkLW53ZHBRb1JrV1FrXw?oc=5,heuristic\r\n2026-11-17,2026-11-17 16:00:00,policy_reg,制度改革与金融监管,low,1,neutral,0.0,3,,Sourcing from Vietnam for the EU: A Checklist Before Your First Order,【制度改革与金融监管】来自 Vietnam Briefing 的定向监测线索：点击可直达原文核查细节。,Vietnam Briefing,en,https://news.google.com/rss/articles/CBMijgFBVV95cUxQSjJwVHRhekprVEplZU83T0xJNG1naFZ1NjJ4X09RRzc3UmhreU1EM0l4TUNZZkZQdmlzT2NVWlVSTXo4RUJPN3Y4R1BHaFRkSEJ2bG8tcFBuM1NlVVFfNVFOTV92Z1NObTZnNUlreG5tbWtWQkJUOUlEY29NbHVucVVnZEl4SHBPOUYwLUZn?oc=5,heuristic\r\n2026-11-17,2026-11-17 16:00:00,policy_reg,制度改革与金融监管,low,1,positive,0.55,3,越南国会/立法,Vietnam’s National Assembly approves amendments to Competition Law and Consumer Rights…,【制度改革与金融监管】来自 Digital Watch Observatory 的定向监测线索：涉及 越南国会/立法，点击可直达原文核查细节。,Digital Watch Observatory,en,https://news.google.com/rss/articles/CBMieEFVX3lxTE5reWFCTzdWNXF0RS01ZWhka3RGd1NkcWpWbER0V2xLanluc0YwbmV4NjZSLUtFUm9QeWZOc3hKdVRiaUVLQTVYeUg4NkZJeUh1aXpnSTRwWmNmN19MWmRMSjhudEpUMFZ2QjhIeVZSMmRmNzVWbFlvTw?oc=5,heuristic\r\n2026-11-17,2026-11-17 16:00:00,macro_market,宏观数据与市场分割信号,low,0,neutral,0.0,3,越南黄金/SJC,越南外汇和黄金市场的相关信息【图表新闻】,【宏观数据与市场分割信号】来自 越南人民报网 的定向监测线索：涉及 越南黄金/SJC，点击可直达原文核查细节。,越南人民报网,zh,https://news.google.com/rss/articles/CBMiWEFVX3lxTE1XcVR4amhzSlFDdFB6bk9sTHJqby02c0RSUW9mQ0hLOHZQZzktb29FU09HZGJVVU1QZGtqNGp1UDRXb0J6X2h0WkFWeWZtUFNnaGNTcmtCVk0?oc=5,heuristic\r\n2026-11-17,2026-11-17 16:00:00,political_gov,政治人事、反腐与治理,low,0,neutral,0.0,3,,Xi says China-Vietnam top-level exchanges inject positive energy into regional peace…,【政治人事、反腐与治理】来自 CGTN 的定向监测线索：点击可直达原文核查细节。,CGTN,en,https://news.google.com/rss/articles/CBMiswFBVV95cUxQbDBmTEdNRWdGTU9LYmhfWUZhZUIwa281RGNPaE1wSlp2YzMzZ1I1Vm5FSHUzcWNBVWtBM0JyemowUFFPbFRSelNzMDZabkRPbjhwaU54UXJadkRsTFFTNnVHUUdIeUdzU3lHYUJBWTlEVlMzT2NQSk1GZ3FkY3RiWHk5ZlQwS1c2dE1kaWtuUDVOQjZZYVBHRHV5YWVVNDdOMWJ4Z0EtUnZEcWNBNDlOTzg0cw?oc=5,heuristic\r\n2026-11-17,2026-11-17 00:55:00,political_gov,政治人事、反腐与治理,low,1,positive,0.55,3,,\"IMF: Vietnam Is Changing Almost Weekly, with Growth Driven by Sustained Reform\",【政治人事、反腐与治理】来自 BigGo Finance 的定向监测线索：点击可直达原文核查细节。,BigGo Finance,en,https://news.google.com/rss/articles/CBMidkFVX3lxTE1XZUlQcjBmZnZjbkhTRXNFV2VpRkNtU3dETVduYXJBV3paZXJRUndGRWxyMkZQVGlDRWREMm5feWs2RVVZdU14VzVlUndUb0VTbmtXdnp4VjJLYWpGWTB3NnU3dF9nRmlIWFBjbGE5OUtEaTJmTXc?oc=5,heuristic\r\n2026-11-13,2026-11-13 16:00:00,political_gov,政治人事、反腐与治理,low,0,neutral,0.0,3,,Restructuring Vietnam’s Electricity Market: The Politics of Pricing,【政治人事、反腐与治理】来自 fulcrum.sg 的定向监测线索：点击可直达原文核查细节。,fulcrum.sg,en,https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTG84al9QY0I1ckZURE03TEY4VXFoRWplMUt4NkU5Y0JrVW5qZHV3YWRURUI2cGIxUWpsWU9NYnAyQVBucHk4clZvM0tXZFV3WU1MTmw5TC1PeHd6UDBVdFZoSXlKQ2k5VnFlWEJvb1RkNm11LWJodVNDcFdzbDJyWUxPS2hwY2U4c3VVQjctdVhIS0VyRGhCLVBKZFQ4LU9lQy10dUFkNzJTQQ?oc=5,heuristic\r\n2026-11-12,2026-11-12 16:00:00,political_gov,政治人事、反腐与治理,low,0,neutral,0.0,3,苏林/越共高层,Valentina Matvienko and President of Vietnam To Lam discuss the development of…,【政治人事、反腐与治理】来自 Совет Федерации Федерального Собрания Российской Федерации 的定向监测线索：涉及 苏林/越共高层，点击可直达原文核查细节。,Совет Федерации Федерального Собрания Российской Федерации,en,https://news.google.com/rss/articles/CBMiXEFVX3lxTFBidU83TzFQYVg3Wlg4V1Q4akVvNl9acnhNWVc0XzZiVF9zVm9qUjU0Ukl4cVpoU3hYeGxHWmNKQ1ExbXNJTEFtT1pUSzd6MENBUmpSWWRSOHdpSUIw?oc=5,heuristic\r\n2026-11-10,2026-11-10 16:00:00,political_gov,政治人事、反腐与治理,low,0,neutral,0.0,3,苏林/越共高层,\"Why is Vietnam’s To Lam in Japan? AI, chips and nuclear power\",【政治人事、反腐与治理】来自 SCMP 的定向监测线索：涉及 苏林/越共高层，点击可直达原文核查细节。,SCMP,en,https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQ19Jb2V0R3BqWDZvSjFNeEx1UURzSG9zTDNHUF81NUV5ZUVyT2dEVkYteV9jbDlWWmowR1lpenk0NS1EeTJuZlNkSThhdkpmOE9EUGJiUm5hQlBCYWpwQzJIMlQ4N1JMSGpHQm9jWTVQSEpTZ3FRZWNLS2l6NXF3aHhRUnlHbVhYU1ZOQW8zWEhDcFRiWGx1SmZnbWt6RUlrNjNJQW9iMlLSAagBQVVfeXFMTjJTVF82dV9ZRXdxcHhhelE1eTAySnN2bUlIbW5LMWlNTlMtd2tvVW5sVHhBYUtSLUk0SmdpemdhbVdSV0xURWJPSDZ4N1hZRzd5NTA0TkxWclozc2RsTkxXZkxDR3JESnByZWtBbjNtLUhNZW9vWkc3U1hqRFJoX0lnN3prWU9NSERPT2Z3Q0g3c1FvSlF5T2xCR2ViQ0drdUhGcUVtYm5h?oc=5,heuristic\r\n";
+    const CAT_META = {"policy_reg": {"label": "制度与监管", "full_label": "制度改革与金融监管", "en_kicker": "REGULATORY & POLICY SHOCK", "desc": "资本市场制度(FTSE/FOL/KRX)、央行信贷配额/利率、土地法/信贷法/财税立法", "color": "#1d4ed8", "bg": "#eff6ff", "border": "#bfdbfe"}, "political_gov": {"label": "政局与反腐", "full_label": "政治人事、反腐与治理", "en_kicker": "POLITICAL ECONOMY & GOVERNANCE", "desc": "高层/省市人事更迭、反腐与政商关联冲击、部委精简与国企股份化", "color": "#991b1b", "bg": "#fef2f2", "border": "#fecaca"}, "trade_fdi": {"label": "贸易与关税", "full_label": "国际贸易、关税与供应链", "en_kicker": "TRADE, TARIFFS & SUPPLY CHAIN", "desc": "美越关税/反倾销/转口审查、汇率操纵名单、FDI 与跨国产业链迁移", "color": "#9a3412", "bg": "#fff7ed", "border": "#fed7aa"}, "macro_market": {"label": "宏观与摩擦", "full_label": "宏观数据与市场分割信号", "en_kicker": "MACRO & MARKET FRICTIONS", "desc": "GDP/CPI/PMI 公告、金价溢价、黑市/官方汇率价差、外资流向与主权评级", "color": "#0f5132", "bg": "#ecfdf5", "border": "#a7f3d0"}, "corp_credit": {"label": "信用与银行", "full_label": "公司信用、银行坏账与治理", "en_kicker": "CORPORATE CREDIT & BANKING", "desc": "企业债违约/展期、地产债务处置、银行不良率 NPL/重组与龙头公司资本运作", "color": "#6b21a8", "bg": "#faf5ff", "border": "#e9d5ff"}};
+    const CAT_ORDER = ["policy_reg", "trade_fdi", "macro_market", "political_gov", "corp_credit"];
+    const UPDATE_LABEL = "每日 08:00 自动更新";
+
+    let activeCat = "all";
+    let activeView = "grid";
+    let shockOnly = false;
+    let keyword = "";
+
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => el.classList.remove("show"), 2800);
+    }
+
+    function catColor(cat) {
+      return (CAT_META[cat] && CAT_META[cat].color) || "#990F3D";
+    }
+
+    function monoCoverHtml(item) {
+      return `<div class="mono-cover" style="border-top:3px solid ${catColor(item.category)}">
+        <div class="mono-cover-top">${escapeHtml(item.category_kicker)}</div>
+        <div class="mono-cover-mid">${escapeHtml(item.source_name)}</div>
+        <div class="mono-cover-bot">${escapeHtml(item.category_label)} · ${escapeHtml(item.event_date)}</div>
+      </div>`;
+    }
+
+    window.handleImgError = function(imgEl, id) {
+      const wrap = imgEl.parentElement;
+      const item = ARTICLES.find((a) => a.id === id);
+      if (!wrap || !item) return;
+      wrap.innerHTML = monoCoverHtml(item);
+    };
+
+    function mediaHtml(item, showShockCorner) {
+      const corner = showShockCorner && item.shock_level === "high"
+        ? `<span class="media-shock-tag">⚡ 高冲击</span>` : "";
+      if (item.image_url) {
+        return `<img src="${escapeHtml(item.image_url)}" alt="${escapeHtml(item.title)}" loading="lazy" referrerpolicy="no-referrer"
+          onerror="handleImgError(this, '${item.id}')" />${corner}`;
+      }
+      return monoCoverHtml(item) + corner;
+    }
+
+    function sentimentHtml(sent) {
+      if (sent === "positive") return `<span class="sent-pos">偏多</span>`;
+      if (sent === "negative") return `<span class="sent-neg">偏空</span>`;
+      return "";
+    }
+
+    function sourcesFooterRight(item) {
+      const rel = (item.related_sources || []).filter((s) => s && s.source_name && s.url);
+      if (item.source_count > 1 && rel.length > 1) {
+        const chips = rel.slice(0, 3)
+          .map((s) => `<a class="rel-src" href="${escapeHtml(s.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(s.source_name)} ↗</a>`)
+          .join("");
+        return `<div class="sources-links"><span class="multi-label">同题 ${item.source_count} 家</span>${chips}</div>`;
+      }
+      return `<a class="read-more" href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">原文 ↗</a>`;
+    }
+
+    function footerMetaLeft(item) {
+      const basis = item.summary_basis === "fulltext" ? `<span class="basis-txt">正文提炼</span>` : "";
+      const ents = (item.entities || []).slice(0, 2)
+        .map((e) => `<span class="entity-txt">#${escapeHtml(e)}</span>`).join("");
+      return `<div class="meta-tags">${basis}${ents}</div>`;
+    }
+
+    function storyCardHtml(item) {
+      const sent = sentimentHtml(item.sentiment);
+      return `<article class="story-card">
+        <a class="story-media-link" href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">
+          ${mediaHtml(item, true)}
+        </a>
+        <div class="story-content">
+          <div>
+            <div class="kicker-row">
+              <div class="kicker-left">
+                <span class="cat-dot" style="background:${catColor(item.category)}"></span>
+                <span class="cat-name">${escapeHtml(item.category_label)}</span>
+                <span>·</span>
+                <span>${escapeHtml(item.source_name)}</span>
+                <span>·</span>
+                <span class="tabular">${escapeHtml(item.published_display)}</span>
+              </div>
+              <div class="kicker-right">${sent}</div>
+            </div>
+            <h3 class="story-title"><a href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.title)}</a></h3>
+            <p class="story-summary">${escapeHtml(item.summary)}</p>
+          </div>
+          <div class="story-footer">
+            ${footerMetaLeft(item)}
+            ${sourcesFooterRight(item)}
+          </div>
+        </div>
+      </article>`;
+    }
+
+    function pickHeroAndBrief(list) {
+      if (!list.length) return { lead: null, brief: [] };
+      const isGoodHeroPhoto = (a) => a.image_url && !a.image_url.includes("static-images.vnncdn.net");
+      const lead = list.find((a) => a.source_count > 1 && isGoodHeroPhoto(a))
+        || list.find((a) => a.shock_level === "high" && isGoodHeroPhoto(a) && a.source_name !== "note")
+        || list.find((a) => isGoodHeroPhoto(a) && a.source_name !== "note")
+        || list.find((a) => a.image_url)
+        || list[0];
+      const others = list.filter((a) => a.id !== lead.id);
+      const brief = [];
+      const seenCats = new Set([lead.category]);
+      for (const a of others) {
+        if (brief.length >= 4) break;
+        if (!seenCats.has(a.category)) {
+          brief.push(a);
+          seenCats.add(a.category);
+        }
+      }
+      for (const a of others) {
+        if (brief.length >= 4) break;
+        if (!brief.includes(a)) brief.push(a);
+      }
+      return { lead, brief };
+    }
+
+    function heroSectionHtml(lead, brief) {
+      if (!lead) return "";
+      const shockTxt = lead.shock_level === "high" ? `<span class="shock-txt">⚡ 高冲击候选</span>` : "";
+      const sent = sentimentHtml(lead.sentiment);
+      const wibRows = brief.map((item, idx) => {
+        const num = String(idx + 1).padStart(2, "0");
+        return `<li class="wib-item">
+          <div class="wib-num">${num}</div>
+          <div>
+            <div class="wib-kicker">
+              <span class="cat-dot" style="background:${catColor(item.category)}"></span>
+              <span class="cat-name">${escapeHtml(item.category_label)}</span>
+              <span>·</span>
+              <span>${escapeHtml(item.source_name)}</span>
+            </div>
+            <h3 class="wib-headline"><a href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.title)}</a></h3>
+            <p class="wib-snippet">${escapeHtml(item.summary)}</p>
+          </div>
+        </li>`;
+      }).join("");
+
+      return `<section class="hero-grid" aria-label="头版焦点与今日速览">
+        <article class="lead-card">
+          <a class="lead-media-link" href="${escapeHtml(lead.url)}" target="_blank" rel="noopener noreferrer">
+            ${mediaHtml(lead, false)}
+          </a>
+          <div class="lead-body">
+            <div>
+              <div class="kicker-row">
+                <div class="kicker-left">
+                  <span class="cat-dot" style="background:${catColor(lead.category)}"></span>
+                  <span class="cat-name">${escapeHtml(lead.category_label)}</span>
+                  <span>·</span>
+                  <span>头版焦点</span>
+                  <span>·</span>
+                  <span>${escapeHtml(lead.source_name)}</span>
+                  <span>·</span>
+                  <span class="tabular">${escapeHtml(lead.published_display)}</span>
+                </div>
+                <div class="kicker-right">${shockTxt}${sent}</div>
+              </div>
+              <h2 class="lead-title"><a href="${escapeHtml(lead.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(lead.title)}</a></h2>
+              <p class="lead-summary">${escapeHtml(lead.summary)}</p>
+            </div>
+            <div class="story-footer">
+              ${footerMetaLeft(lead)}
+              ${sourcesFooterRight(lead)}
+            </div>
+          </div>
+        </article>
+        <aside class="brief-panel" aria-label="今日速览">
+          <div class="brief-panel-head">
+            <h2 class="brief-panel-title">今日速览</h2>
+            <span class="brief-panel-kicker">WORLD IN BRIEF</span>
+          </div>
+          <ol class="brief-panel-list">${wibRows}</ol>
+        </aside>
+      </section>`;
+    }
+
+    function splitRowHtml(item) {
+      const shockTxt = item.shock_level === "high" ? `<span class="shock-txt">⚡ 高冲击</span>` : "";
+      const sent = sentimentHtml(item.sentiment);
+      return `<article class="split-card">
+        <a class="split-media-link" href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">
+          ${mediaHtml(item, false)}
+        </a>
+        <div class="split-body">
+          <div class="kicker-row" style="margin-bottom:0">
+            <div class="kicker-left">
+              <span class="cat-dot" style="background:${catColor(item.category)}"></span>
+              <span class="cat-name">${escapeHtml(item.category_label)}</span>
+              <span>·</span>
+              <span>${escapeHtml(item.source_name)}</span>
+              <span>·</span>
+              <span class="tabular">${escapeHtml(item.published_display)}</span>
+            </div>
+            <div class="kicker-right">${shockTxt}${sent}</div>
+          </div>
+          <h3 class="split-title"><a href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.title)}</a></h3>
+          <p class="split-summary">${escapeHtml(item.summary)}</p>
+          <div class="split-footer">
+            ${footerMetaLeft(item)}
+            ${sourcesFooterRight(item)}
+          </div>
+        </div>
+      </article>`;
+    }
+
+    function briefEntryHtml(item, idx) {
+      const num = String(idx + 1).padStart(2, "0");
+      const shockTxt = item.shock_level === "high" ? `<span class="shock-txt">⚡ 高冲击</span>` : "";
+      const sent = sentimentHtml(item.sentiment);
+      return `<article class="brief-entry">
+        <div class="brief-idx">${num}</div>
+        <div>
+          <div class="kicker-row" style="margin-bottom:2px">
+            <div class="kicker-left">
+              <span class="cat-dot" style="background:${catColor(item.category)}"></span>
+              <span class="cat-name">${escapeHtml(item.category_label)}</span>
+              <span>·</span>
+              <span>${escapeHtml(item.source_name)}</span>
+              <span>·</span>
+              <span class="tabular">${escapeHtml(item.published_display)}</span>
+            </div>
+            <div class="kicker-right">${shockTxt}${sent}</div>
+          </div>
+          <h3 class="brief-entry-title"><a href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.title)}</a></h3>
+          <p class="brief-entry-sum">${escapeHtml(item.summary)}</p>
+          <div class="split-footer">
+            ${footerMetaLeft(item)}
+            ${sourcesFooterRight(item)}
+          </div>
+        </div>
+      </article>`;
+    }
+
+    function render() {
+      const q = keyword.trim().toLowerCase();
+      const filtered = ARTICLES.filter((a) => {
+        if (activeCat !== "all" && a.category !== activeCat) return false;
+        if (shockOnly && a.shock_level !== "high") return false;
+        if (!q) return true;
+        const hay = `${a.title} ${a.summary} ${a.source_name} ${a.category_full} ${(a.entities || []).join(" ")}`.toLowerCase();
+        return hay.includes(q);
+      });
+
+      const container = document.getElementById("feedContainer");
+      if (!ARTICLES.length) {
+        container.innerHTML = `<div class="empty-state">今日暂无符合条件的新增事件，可点击顶部「往期存档」查阅历史期次。</div>`;
+        return;
+      }
+      if (!filtered.length) {
+        container.innerHTML = `<div class="empty-state">当前筛选条件下暂无匹配事件，可清空搜索词或取消「⚡ 高冲击」。</div>`;
+        return;
+      }
+
+      if (activeView === "grid") {
+        const showEditorial = activeCat === "all" && !shockOnly && !q;
+        if (showEditorial) {
+          const { lead, brief } = pickHeroAndBrief(filtered);
+          const rest = lead ? filtered.filter((a) => a.id !== lead.id) : filtered;
+          const sections = CAT_ORDER.map((code) => {
+            const group = rest.filter((a) => a.category === code);
+            if (!group.length) return "";
+            const meta = CAT_META[code];
+            return `<section class="cat-section">
+              <div class="section-head">
+                <div class="section-head-left">
+                  <h2 class="section-title"><span class="cat-dot" style="background:${meta.color};width:8px;height:8px"></span>${escapeHtml(meta.full_label)}</h2>
+                  <span class="section-kicker">${escapeHtml(meta.en_kicker)}</span>
+                </div>
+                <span class="section-desc">${escapeHtml(meta.desc)}</span>
+              </div>
+              <div class="cards-grid">${group.map(storyCardHtml).join("")}</div>
+            </section>`;
+          }).join("");
+          container.innerHTML = heroSectionHtml(lead, brief) + sections;
+        } else {
+          container.innerHTML = `<div class="cards-grid">${filtered.map(storyCardHtml).join("")}</div>`;
+        }
+      } else if (activeView === "split") {
+        container.innerHTML = `<div class="split-list">${filtered.map(splitRowHtml).join("")}</div>`;
+      } else {
+        container.innerHTML = `<div class="brief-stream">${filtered.map(briefEntryHtml).join("")}</div>`;
+      }
+    }
+
+    function syncThemeBtn() {
+      const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+      const btn = document.getElementById("themeToggleBtn");
+      if (btn) btn.textContent = isDark ? "☀ 纸感" : "☾ 深色";
+      const metaTheme = document.querySelector('meta[name="theme-color"]');
+      if (metaTheme) metaTheme.setAttribute("content", isDark ? "#0F1216" : "#FBF8F3");
+    }
+
+    document.getElementById("themeToggleBtn").addEventListener("click", () => {
+      const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      if (next === "dark") document.documentElement.setAttribute("data-theme", "dark");
+      else document.documentElement.removeAttribute("data-theme");
+      try { localStorage.setItem("vb_theme", next); } catch (e) {}
+      syncThemeBtn();
+    });
+    syncThemeBtn();
+
+    document.getElementById("catTabs").addEventListener("click", (e) => {
+      const btn = e.target.closest(".sec-tab");
+      if (!btn) return;
+      document.querySelectorAll(".sec-tab").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      activeCat = btn.dataset.cat;
+      render();
+    });
+
+    document.getElementById("shockOnlyBtn").addEventListener("click", (e) => {
+      shockOnly = !shockOnly;
+      e.currentTarget.classList.toggle("active", shockOnly);
+      render();
+    });
+
+    document.querySelectorAll(".view-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".view-btn").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        activeView = btn.dataset.view;
+        render();
+      });
+    });
+
+    document.getElementById("searchInput").addEventListener("input", (e) => {
+      keyword = e.target.value;
+      render();
+    });
+
+    document.getElementById("downloadCsvBtn").addEventListener("click", () => {
+      const blob = new Blob(["﻿" + EVENTS_CSV], { type: "text/csv;charset=utf-8;" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "vietnam_empirical_events_20261202.csv";
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast("已导出实证事件底表 CSV（支持 Excel / Stata / Python）");
+    });
+
+    document.getElementById("copyMdBtn").addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(BRIEFING_MD);
+        showToast("已复制 Markdown 简报，可直接发飞书 / 企微 / 笔记");
+      } catch {
+        showToast("浏览器限制剪贴板访问，可直接打开 output/briefing.md");
+      }
+    });
+
+    const IS_LOCAL_SERVER = location.protocol.startsWith("http") && ["127.0.0.1", "localhost"].includes(location.hostname);
+    if (!IS_LOCAL_SERVER) {
+      const rb = document.getElementById("refreshBtn");
+      rb.textContent = UPDATE_LABEL;
+      rb.classList.remove("util-btn-accent");
+    }
+
+    document.getElementById("refreshBtn").addEventListener("click", async () => {
+      const btn = document.getElementById("refreshBtn");
+      if (!IS_LOCAL_SERVER) {
+        showToast(location.protocol === "file:"
+          ? "离线预览：运行 local/本机运行并打开简报.command 可立即抓取最新新闻"
+          : "云端版每日北京时间 08:00 自动发布，也可在 GitHub Actions 手动运行");
+        return;
+      }
+      btn.disabled = true;
+      btn.textContent = "抓取更新中…";
+      try {
+        const res = await fetch("/api/refresh", { method: "POST" });
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        showToast("已更新最新新闻与 CSV 底表，正在刷新页面…");
+        setTimeout(() => location.reload(), 500);
+      } catch (err) {
+        showToast("刷新失败，请检查终端日志");
+        btn.disabled = false;
+        btn.textContent = "立即刷新";
+      }
+    });
+
+    document.getElementById("sourceStatus").textContent =
+      "监测信源：" + SOURCES.map((s) => `${s.name}(${s.error ? "异常" : s.count + "条"})`).join(" · ");
+
+    render();
+  </script>
+</body>
+</html>
