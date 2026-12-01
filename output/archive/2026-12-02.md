@@ -1,27 +1,27 @@
 # 越南金融实证政经简报 (2026-12-02)
-> 更新时间：2026-12-02 00:30 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 5 条）
+> 更新时间：2026-12-02 00:34 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 6 条）
 
 ## 1. 制度改革与金融监管（5 条）
 
-1. **越南电力法改革：塑造能源投资新阶段**
+1. **越南目标成为东盟数据中心枢纽** [高冲击候选]
+   - 越南共产党中央委员会政治局发布第129号结论，提出到2030年成为东盟数据中心枢纽，强调核心数据必须存储在受国内实体控制的基础设施中。
+   - 来源：note（11-30 10:21） | 情绪：偏多 | 主体：越南 / 东盟数据中心枢纽 / 数据主权 | [原文](https://note.com/gonviet/n/na4c245a2f48d?hl=en)
+
+2. **越南电力法改革：塑造能源投资新阶段**
    - 越南正在改革电力法，以塑造未来能源投资的新阶段。
    - 来源：Legal 500（12-01 20:22） | 情绪：偏多 | 主体：电力法改革 | [原文](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRVIzN1N5QXBYMlJCbGRZTDRCQWdxN0FTNlltelo1cFdvNGlucmNScWhQdDVSRFRLaFpDNXl2M1JOSC1hZDVjU0VHMU8wQkRHQk5LOThObnBlUWlkemRpUHo3VmJaeEdXU2FPeE1nb1lESG53Tm5jTWkwLVQyNkQyZWV5N0xFMDJCSkx4MmdJa3FlN3pxWVZJZjYzZDhJUkZRa2p1RkliWDVoU1EwUEQxaURac0QzVnNTVnNtWDdRZ3lwSzlORnJYVXhJZDV4WnZzSEJfQlZFdUIxWEJjbU1wVjMtT1Y?oc=5)
 
-2. **越南新中小企业发展法：外资中小企业受益**
+3. **越南放宽对外科技人才工作许可**
+   - 从12月5日起，越南新规定外国科技人才无需工作许可即可在越南工作，同时加强短期工作控制。
+   - 来源：VnExpress International（12-01 02:21） | 情绪：偏多 | 主体：越南 / 外国科技人才 / 工作许可 | [原文](https://www.msn.com/en-xl/news/other/foreign-tech-experts-can-work-in-vietnam-without-a-permit-starting-dec-5/ar-AA2iAeBp)
+
+4. **越南新中小企业发展法：外资中小企业受益**
    - 越南新中小企业发展法将于2027年7月1日生效，符合条件的外资中小企业可享受三年的企业所得税豁免。
    - 来源：Vietnam Briefing（11-30 12:49） | 情绪：偏多 | 主体：越南新中小企业发展法 / 外资中小企业 | [原文](https://www.vietnam-briefing.com/news/vietnams-new-sme-development-law-can-foreign-invested-smes-benefit.html/)
 
-3. **越南扩大外国人才工作许可豁免**
+5. **越南扩大外国人才工作许可豁免**
    - 越南从12月5日起将外国人才工作许可豁免类别从15个增加到18个，涵盖科技专家及其家属和参与国家人工智能发展计划的人员。
    - 来源：Xinhua（12-01 03:54） | 情绪：偏多 | 主体：越南政府 / 外国人才工作许可 | [原文](https://english.news.cn/20261201/98c7bf5208c94ffc862062087f846bc2/c.html)
-
-4. **越南税务部门推进预填申报简化流程**
-   - 越南税务部门正转向数据驱动模式，允许纳税人审查、确认或调整系统生成的税务申报表，以简化合规流程。
-   - 来源：VIR（12-01 10:40） | 情绪：偏多 | 主体：Vietnam tax authorities | [原文](https://vir.com.vn/vietnam-tax-authorities-to-move-towards-pre-filled-returns-to-ease-compliance-166334.html)
-
-5. **越南需制定促进数字经济增长的税收政策**
-   - 越南需要一个确保公平、征税和促进数字经济中企业繁荣的税收体系。
-   - 来源：VIR（12-01 10:04） | 情绪：中性 | 主体：tax policy / digital economy | [原文](https://vir.com.vn/vietnam-needs-tax-policy-that-enables-digital-growth-166329.html)
 
 ## 2. 国际贸易、关税与供应链（5 条）
 
