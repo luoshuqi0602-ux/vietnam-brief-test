@@ -31,7 +31,7 @@ class NewsSource:
 def bing_news_url(query: str) -> str:
     """按时间倒序的 Bing News RSS 检索地址（返回真实原文链接 + 新闻配图）。"""
     return "https://www.bing.com/news/search?" + urlencode(
-        {"q": query, "format": "rss", "qft": 'interval="7"+sortbydate="1"', "setlang": "en-US", "cc": "US", "mkt": "en-US"}
+        {"q": query, "format": "rss", "qft": 'sortbydate="1"', "setlang": "en-US", "cc": "US", "mkt": "en-US"}
     )
 
 
