@@ -159,6 +159,17 @@ class FetcherTests(unittest.TestCase):
         self.assertIn("\n\n", body)
         self.assertGreater(len(body), 300)
 
+    def test_baochinhphu_pubdate_prefers_url_timestamp_and_us_format(self):
+        # cn.baochinhphu.vn RSS 会把 pubDate 错填成当前时间，应从 URL 内嵌时间戳还原真实日期 2026-12-01
+        iso_cn = fetcher._parse_pubdate(
+            "Wed, 02 Dec 2026 10:09:30 GMT+7",
+            "https://cn.baochinhphu.vn/test-116261201174612292.htm",
+        )
+        self.assertTrue(iso_cn.startswith("2026-12-01T10:46:12"), iso_cn)
+        # en.baochinhphu.vn 使用 US 日期格式，应按越南时区 UTC+7 换算为 UTC
+        iso_en = fetcher._parse_pubdate("12/2/2026 9:05:00 AM", "https://en.baochinhphu.vn/plain.htm")
+        self.assertTrue(iso_en.startswith("2026-12-02T02:05:00"), iso_en)
+
 
 class SummarizerTests(unittest.TestCase):
     def _a(self, title, hint="mixed", lang="en"):
@@ -244,30 +255,42 @@ class EndToEndOfflineTests(unittest.TestCase):
                 ("Vietnam prosecutors charge bank chairman in anti-corruption case", "political_gov"),
                 ("Novaland bond default risk rises", "corp_credit"),
             ]
+            tz_cn = timezone(timedelta(hours=8))
+            day1_dt = datetime.now(tz_cn).replace(hour=12, minute=0, second=0, microsecond=0)
+            day1 = day1_dt.strftime("%Y-%m-%d")
+            day2 = (day1_dt + timedelta(days=1)).strftime("%Y-%m-%d")
+            day2_noon_utc = (day1_dt + timedelta(days=1)).astimezone(timezone.utc).isoformat()
+            yesterday_late_utc = (day1_dt - timedelta(days=1)).replace(hour=23, minute=30).astimezone(timezone.utc).isoformat()
+
             for i, (t, hint) in enumerate(titles):
+                pub_utc = (day1_dt - timedelta(minutes=i * 15)).astimezone(timezone.utc).isoformat()
                 raw.append({"id": f"id{i}", "url": f"https://ex.com/{i}", "source_id": "t", "source_name": "Reuters",
                             "lang": "en", "raw_title": t, "raw_summary": "", "image_url": "",
-                            "published_at": (datetime.now(timezone.utc) - timedelta(hours=i + 1)).isoformat(), "category_hint": hint})
-            self.assertEqual(store.upsert_raw_articles(raw), 5)
+                            "published_at": pub_utc, "category_hint": hint})
+            # 额外插入一条昨晚 23:30 的新闻，严格当日模式下绝不能混入今天简报
+            raw.append({"id": "old1", "url": "https://ex.com/old1", "source_id": "t", "source_name": "Reuters",
+                        "lang": "en", "raw_title": "Yesterday Vietnam tariff update should be excluded", "raw_summary": "",
+                        "image_url": "", "published_at": yesterday_late_utc, "category_hint": "trade_fdi"})
+            self.assertEqual(store.upsert_raw_articles(raw), 6)
             pending = store.get_unprocessed("heuristic")
             for aid, res in summarizer.summarize_articles(pending).items():
                 store.save_processed(aid, **{k: res[k] for k in ("is_relevant", "category", "title", "summary", "importance",
                                                                     "tags", "shock_level", "sentiment", "sentiment_score",
                                                                     "policy_flag", "entities")}, mode=res["mode"])
-            day1 = datetime.now(timezone(timedelta(hours=8))).strftime("%Y-%m-%d")
-            day2 = (datetime.now(timezone(timedelta(hours=8))) + timedelta(days=1)).strftime("%Y-%m-%d")
             curated = store.get_curated_articles(limit=24, issue_date=day1)
             self.assertEqual(len(curated), 5)
+            self.assertNotIn("old1", [a["id"] for a in curated], "昨日新闻不得混入严格当日简报")
             self.assertEqual({a["category"] for a in curated}, set(config.CATEGORIES))
 
             # 跨语种同事件合并：中文 + 英文同时报道穆迪上调评级至 Ba1 应合并为 1 张多源卡片
+            day1_now_utc = day1_dt.astimezone(timezone.utc).isoformat()
             store.upsert_raw_articles([
                 {"id": "m1", "url": "https://ex.com/m1", "source_id": "t", "source_name": "Bloomberg",
                  "lang": "en", "raw_title": "Moody's upgrades Vietnam rating to Ba1", "raw_summary": "",
-                 "image_url": "", "published_at": datetime.now(timezone.utc).isoformat(), "category_hint": "macro_market"},
+                 "image_url": "", "published_at": day1_now_utc, "category_hint": "macro_market"},
                 {"id": "m2", "url": "https://ex.com/m2", "source_id": "t", "source_name": "新浪财经",
                  "lang": "zh", "raw_title": "穆迪将越南主权评级上调至Ba1", "raw_summary": "",
-                 "image_url": "https://img/moody.jpg", "published_at": datetime.now(timezone.utc).isoformat(), "category_hint": "macro_market"},
+                 "image_url": "https://img/moody.jpg", "published_at": day1_now_utc, "category_hint": "macro_market"},
             ])
             for aid, res in summarizer.summarize_articles(store.get_unprocessed("heuristic")).items():
                 store.save_processed(aid, **{k: res[k] for k in ("is_relevant", "category", "title", "summary", "importance",
@@ -287,7 +310,7 @@ class EndToEndOfflineTests(unittest.TestCase):
             # 第二天出现同一事件的另一家媒体报道 → 视为旧闻跟进，不再占位
             store.upsert_raw_articles([{"id": "dup1", "url": "https://other.com/x", "source_id": "t", "source_name": "Bloomberg",
                                         "lang": "en", "raw_title": "US proposes 35% tariff on Vietnam goods", "raw_summary": "",
-                                        "image_url": "", "published_at": datetime.now(timezone.utc).isoformat(), "category_hint": "trade_fdi"}])
+                                        "image_url": "", "published_at": day2_noon_utc, "category_hint": "trade_fdi"}])
             for aid, res in summarizer.summarize_articles(store.get_unprocessed("heuristic")).items():
                 store.save_processed(aid, **{k: res[k] for k in ("is_relevant", "category", "title", "summary", "importance",
                                                                     "tags", "shock_level", "sentiment", "sentiment_score",

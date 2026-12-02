@@ -11,7 +11,7 @@ import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
@@ -142,7 +142,17 @@ def _extract_image_from_item(item: ET.Element, raw_desc: str) -> str:
     return ""
 
 
-def _parse_pubdate(raw_date: str) -> str:
+def _parse_pubdate(raw_date: str, link: str = "") -> str:
+    tz_vn = timezone(timedelta(hours=7))
+    # 越南政府网 (cn/en.baochinhphu.vn) RSS 常把 pubDate 错写成服务器当前时间，而 URL 内嵌真实发布时间 YYMMDDHHMMSS（越南时间 UTC+7）
+    if link and "baochinhphu.vn" in link:
+        m_url = re.search(r"-11\d(\d{2})(\d{2})(\d{2})(\d{2})(\d{2})(\d{2})\d*\.htm", link)
+        if m_url:
+            try:
+                yy, mo, dd, hh, mi, ss = (int(x) for x in m_url.groups())
+                return datetime(2000 + yy, mo, dd, hh, mi, ss, tzinfo=tz_vn).astimezone(timezone.utc).isoformat()
+            except ValueError:
+                pass
     if not raw_date:
         return datetime.now(timezone.utc).isoformat()
     cleaned = raw_date.strip()
@@ -155,6 +165,11 @@ def _parse_pubdate(raw_date: str) -> str:
         return dt.astimezone(timezone.utc).isoformat()
     except Exception:
         pass
+    for fmt in ("%m/%d/%Y %I:%M:%S %p", "%m/%d/%Y %H:%M:%S", "%d/%m/%Y %H:%M:%S"):
+        try:
+            return datetime.strptime(cleaned, fmt).replace(tzinfo=tz_vn).astimezone(timezone.utc).isoformat()
+        except Exception:
+            continue
     for fmt in ("%Y-%m-%dT%H:%M:%SZ", "%Y-%m-%d %H:%M:%S", "%a, %d %b %Y %H:%M:%S"):
         try:
             return datetime.strptime(cleaned[:25], fmt).replace(tzinfo=timezone.utc).isoformat()
@@ -268,7 +283,7 @@ def _fetch_single_source(
         if apply_filter and not passed:
             continue
 
-        pub_iso = _parse_pubdate(item.findtext("pubDate") or "")
+        pub_iso = _parse_pubdate(item.findtext("pubDate") or "", link)
         article_id = hashlib.sha256(link.encode("utf-8")).hexdigest()[:16]
         tier_bonus = 2 if source_display in TIER1_PUBLISHERS else 0
 

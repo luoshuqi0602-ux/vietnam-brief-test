@@ -137,7 +137,7 @@ class NewsStore:
         return inserted
 
     def get_unprocessed(self, target_mode: str, limit: int = 80) -> List[Dict[str, Any]]:
-        fresh_cutoff = (datetime.now(timezone.utc) - timedelta(hours=72)).isoformat()
+        fresh_cutoff = (datetime.now(timezone.utc) - timedelta(hours=24)).isoformat()
         with self._connect() as conn:
             if target_mode == "llm":
                 rows = conn.execute(
@@ -243,17 +243,20 @@ class NewsStore:
         include_vi_without_llm: bool = False,
         llm_enabled: bool = False,
         issue_date: Optional[str] = None,
-        fresh_hours: int = 72,
         recent_days: int = 3,
     ) -> List[Dict[str, Any]]:
-        """生成某一期（issue_date，北京时间日期）的精选：
-        - 只收录从未在往期出现过的新闻（同一天多次刷新保持稳定）；
-        - 只收录 fresh_hours 小时内发布的新闻；
+        """生成某一期（issue_date，北京时间日期）的严格当日精选：
+        - 严格只收录北京时间当天（issue_date 00:00:00 至 23:59:59）发布的新闻，宁缺毋滥、绝不拿往日旧闻凑数；
+        - 同一天多次刷新（如 08:30 / 12:00 / 18:00）持续纳入当日新增，并排除往期已展示事件；
         - 与最近 recent_days 天已展示事件高度相似的报道视为“旧闻跟进”，不重复占位；
         - 在 5 个实证维度之间均衡，优先高冲击与权威来源。
         """
-        issue_date = issue_date or datetime.now(timezone(timedelta(hours=8))).strftime("%Y-%m-%d")
-        cutoff = (datetime.now(timezone.utc) - timedelta(hours=fresh_hours)).isoformat()
+        tz_cn = timezone(timedelta(hours=8))
+        issue_date = issue_date or datetime.now(tz_cn).strftime("%Y-%m-%d")
+        day_start_cn = datetime.strptime(issue_date, "%Y-%m-%d").replace(tzinfo=tz_cn)
+        day_end_cn = day_start_cn + timedelta(days=1)
+        start_utc = day_start_cn.astimezone(timezone.utc).isoformat()
+        end_utc = day_end_cn.astimezone(timezone.utc).isoformat()
         recent_start = (datetime.strptime(issue_date, "%Y-%m-%d") - timedelta(days=recent_days)).strftime("%Y-%m-%d")
         with self._connect() as conn:
             recent_titles = [
@@ -268,16 +271,15 @@ class NewsStore:
                 SELECT * FROM articles
                 WHERE processed = 1 AND is_relevant = 1
                   AND (first_shown_date IS NULL OR first_shown_date = ?)
-                  AND published_at >= ?
+                  AND published_at >= ? AND published_at < ?
                 ORDER BY
                     CASE shock_level WHEN 'high' THEN 3 WHEN 'medium' THEN 2 ELSE 1 END DESC,
                     importance DESC,
-                    substr(published_at, 1, 10) DESC,
                     CASE WHEN image_url != '' THEN 1 ELSE 0 END DESC,
                     published_at DESC
                 LIMIT 300
                 """,
-                (issue_date, cutoff),
+                (issue_date, start_utc, end_utc),
             ).fetchall()
 
         pool: List[Dict[str, Any]] = []
