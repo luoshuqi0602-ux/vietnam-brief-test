@@ -853,3 +853,149 @@ def generate_reader_details(
             if any(k in str(e) for k in ("401", "403", "429", "quota")):
                 break
     return results
+
+
+def _translate_para_chunk(paras: List[str], title_zh: str, cfg: Dict[str, Any]) -> List[str]:
+    """将一组外文（英/越）正文段落逐段翻译为简体中文，保持与输入段落 1:1 对齐。"""
+    system_prompt = f"""你是专业财经与越南政经翻译官。请将输入的 `paragraphs` 数组（共 K 段，顺序 0..K-1）逐段完整、准确、流畅地翻译为简体中文。
+
+硬性要求：
+1. 输入有 K 段，输出的 `paragraphs_zh` 数组必须严格包含 K 个字符串且与输入逐段一一对应，严禁合并、省略或增删段落。
+2. 忠实原文，严格保留原文中的所有数字、百分比、金额、日期与机构名称，严禁编造或发挥评论。
+3. 专有名词请统一参照以下术语表：
+{VIETNAM_GLOSSARY}
+
+只输出合法 JSON：
+{{"paragraphs_zh": ["第一段中文译文...", "第二段中文译文..."]}}
+"""
+    body = {
+        "model": cfg["model"],
+        "temperature": 0.1,
+        "max_tokens": 2000,
+        "response_format": {"type": "json_object"},
+        "messages": [
+            {"role": "system", "content": system_prompt},
+            {"role": "user", "content": json.dumps({"title_zh": title_zh, "paragraphs": paras}, ensure_ascii=False)},
+        ],
+    }
+    url = f"{cfg['base_url']}/chat/completions"
+
+    def _post(req_body: Dict[str, Any]) -> Dict[str, Any]:
+        req = urllib.request.Request(
+            url,
+            data=json.dumps(req_body).encode("utf-8"),
+            headers={
+                "Content-Type": "application/json",
+                "Authorization": f"Bearer {cfg['api_key']}",
+            },
+            method="POST",
+        )
+        with urllib.request.urlopen(req, timeout=55) as resp:
+            return json.loads(resp.read().decode("utf-8"))
+
+    try:
+        raw = _post(body)
+    except urllib.error.HTTPError as e:
+        err_body = e.read().decode("utf-8", errors="ignore")[:240]
+        if e.code == 400 and ("response_format" in err_body.lower() or "json" in err_body.lower()):
+            body.pop("response_format", None)
+            raw = _post(body)
+        else:
+            raise RuntimeError(f"LLM translate HTTP {e.code}: {err_body}") from e
+
+    content = raw["choices"][0]["message"]["content"].strip()
+    content = re.sub(r"^```(?:json)?\s*|\s*```$", "", content, flags=re.S).strip()
+    parsed = json.loads(content)
+    if isinstance(parsed, dict):
+        zh_list = parsed.get("paragraphs_zh") or parsed.get("paragraphs") or parsed.get("translations")
+        if not isinstance(zh_list, list):
+            zh_list = [v for v in parsed.values() if isinstance(v, str)]
+    elif isinstance(parsed, list):
+        zh_list = parsed
+    else:
+        zh_list = []
+
+    cleaned = [str(x).strip() for x in zh_list if str(x).strip()]
+    if not cleaned or not re.search(r"[\u4e00-\u9fff]", "".join(cleaned)):
+        return []
+    return cleaned
+
+
+def translate_single_body(article: Dict[str, Any], cfg: Dict[str, Any]) -> str:
+    """将单篇入选报道的正文段落逐段翻译为简体中文（中文原文直接返回）。"""
+    src_body = (article.get("body_text") or article.get("raw_summary") or "").strip()
+    if not src_body:
+        return ""
+    paras = [p.strip() for p in re.split(r"\n\n+", src_body) if p.strip()][:12]
+    if not paras:
+        return ""
+
+    # 已是中文原文（汉字占比 >= 35%）直接返回，无需调用大模型
+    zh_chars = len(re.findall(r"[\u4e00-\u9fff]", src_body))
+    if zh_chars / max(1, len(src_body)) >= 0.35:
+        return "\n\n".join(paras)
+
+    title_zh = article.get("title") or article.get("raw_title") or ""
+    translated_all: List[str] = []
+    # 每 6 段分块翻译，防止长文超出 7B 模型单次输出长度导致截断
+    for i in range(0, len(paras), 6):
+        chunk = paras[i : i + 6]
+        chunk_zh = None
+        for attempt in range(2):
+            try:
+                chunk_zh = _translate_para_chunk(chunk, title_zh, cfg)
+                break
+            except Exception as e:
+                if "429" in str(e) and attempt == 0:
+                    time.sleep(10)
+                    continue
+                if attempt == 0 and not any(k in str(e) for k in ("401", "403", "quota")):
+                    time.sleep(1.2)
+                    continue
+                raise
+        if chunk_zh:
+            translated_all.extend(chunk_zh)
+    return "\n\n".join(translated_all).strip()
+
+
+def translate_curated_bodies(
+    articles: List[Dict[str, Any]],
+    llm_cfg: Optional[Dict[str, Any]] = None,
+) -> Dict[str, str]:
+    """为当期入选的 24 篇报道生成逐段中文全文译文（已缓存的自动跳过）。"""
+    if not llm_cfg or not articles:
+        return {}
+    targets = []
+    for a in articles:
+        src = (a.get("body_text") or a.get("raw_summary") or "").strip()
+        if not src:
+            continue
+        existing = (a.get("body_zh") or "").strip()
+        if existing and (len(src) <= 400 or len(existing) >= 120):
+            continue
+        targets.append(a)
+    if not targets:
+        return {}
+
+    min_interval = max(0.8, float(llm_cfg.get("min_interval", 0.0)))
+    last_call = 0.0
+    results: Dict[str, str] = {}
+    for a in targets:
+        src = (a.get("body_text") or a.get("raw_summary") or "").strip()
+        zh_chars = len(re.findall(r"[\u4e00-\u9fff]", src))
+        if zh_chars / max(1, len(src)) >= 0.35:
+            results[a["id"]] = "\n\n".join(p.strip() for p in re.split(r"\n\n+", src) if p.strip())
+            continue
+        wait = min_interval - (time.time() - last_call)
+        if wait > 0:
+            time.sleep(wait)
+        try:
+            last_call = time.time()
+            zh_text = translate_single_body(a, llm_cfg)
+            if zh_text:
+                results[a["id"]] = zh_text
+        except Exception as e:
+            print(f"[WARN] 全文中文翻译失败（跳过该篇）: {str(e)[:160]}")
+            if any(k in str(e) for k in ("401", "403", "quota")):
+                break
+    return results

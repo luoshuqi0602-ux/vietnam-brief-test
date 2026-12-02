@@ -29,7 +29,13 @@ from indicators import fetch_vcb_fx
 from notifier import send_notifications
 from renderer import write_outputs
 from storage import NewsStore
-from summarizer import generate_reader_details, get_llm_config, load_dotenv, summarize_articles
+from summarizer import (
+    generate_reader_details,
+    get_llm_config,
+    load_dotenv,
+    summarize_articles,
+    translate_curated_bodies,
+)
 from datetime import datetime, timedelta, timezone
 
 BASE_DIR = APP_DIR.parent
@@ -188,6 +194,14 @@ def run_pipeline(*, limit: int = 24, include_vi: bool = False, notify: bool = Fa
                     if a["id"] in detail_map:
                         a["detail_points"] = detail_map[a["id"]]
                 print(f"      -> 已为 {len(detail_map)} 篇入选报道生成免翻墙站内中文精读要点")
+
+            body_zh_map = translate_curated_bodies(curated, llm_cfg=llm_cfg)
+            if body_zh_map:
+                store.save_body_translations(body_zh_map)
+                for a in curated:
+                    if a["id"] in body_zh_map:
+                        a["body_zh"] = body_zh_map[a["id"]]
+                print(f"      -> 已完成 {len(body_zh_map)} 篇入选报道的正文逐段中文全文翻译")
 
         if not store.fx_recently_fetched(minutes=10):
             snap = fetch_vcb_fx()

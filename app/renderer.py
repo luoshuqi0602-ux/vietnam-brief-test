@@ -229,6 +229,7 @@ def render_html(
                 "raw_title": a.get("raw_title") or "",
                 "summary": a["summary"],
                 "body_text": body_for_reader,
+                "body_zh": (a.get("body_zh") or "").strip()[:3600],
                 "detail_points": (a.get("detail_points") or [])[:4],
                 "image_url": img_src,
                 "source_name": a["source_name"],
@@ -1454,13 +1455,51 @@ def render_html(
       padding-top: 18px;
     }}
 
+    .reader-sec-head {{
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }}
+
     .reader-orig-title {{
-      margin: 0 0 12px;
-      font-size: 12px;
+      margin: 0;
+      font-size: 12.5px;
       font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
+      letter-spacing: 0.06em;
       color: var(--ink-muted);
+    }}
+
+    .reader-lang-tabs {{
+      display: inline-flex;
+      border: 1px solid var(--rule);
+      border-radius: 6px;
+      overflow: hidden;
+      background: var(--surface);
+    }}
+
+    .reader-lang-btn {{
+      appearance: none;
+      border: none;
+      background: transparent;
+      color: var(--ink-muted);
+      padding: 4px 10px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }}
+
+    .reader-lang-btn + .reader-lang-btn {{ border-left: 1px solid var(--rule); }}
+    .reader-lang-btn:hover {{ color: var(--ink); }}
+    .reader-lang-btn.active {{ background: var(--accent); color: #fff; }}
+
+    .reader-zh-para {{
+      margin: 0 0 15px;
+      font-size: 15.5px;
+      line-height: 1.85;
+      color: var(--ink);
     }}
 
     .reader-orig-para {{
@@ -1468,6 +1507,28 @@ def render_html(
       font-size: 14.5px;
       line-height: 1.78;
       color: var(--ink-body);
+    }}
+
+    .reader-bi-block {{
+      margin-bottom: 16px;
+      padding-bottom: 14px;
+      border-bottom: 1px dashed var(--rule);
+    }}
+
+    .reader-bi-block:last-child {{ border-bottom: none; margin-bottom: 0; padding-bottom: 0; }}
+
+    .reader-bi-zh {{
+      margin: 0 0 6px;
+      font-size: 15px;
+      line-height: 1.78;
+      color: var(--ink);
+    }}
+
+    .reader-bi-orig {{
+      margin: 0;
+      font-size: 13px;
+      line-height: 1.66;
+      color: var(--ink-muted);
     }}
 
     .reader-orig-empty {{
@@ -1637,6 +1698,7 @@ def render_html(
     let keyword = "";
     let currentFiltered = ARTICLES.slice();
     let currentReaderId = null;
+    let readerLangMode = "zh";
 
     function escapeHtml(str) {{
       return String(str || "")
@@ -1685,16 +1747,16 @@ def render_html(
 
     function sourcesFooterRight(item) {{
       const rel = (item.related_sources || []).filter((s) => s && s.source_name && s.url);
-      const readBtn = `<button class="read-inline-btn" data-open="${{escapeHtml(item.id)}}" type="button">站内精读</button>`;
+      const readBtn = `<button class="read-inline-btn" data-open="${{escapeHtml(item.id)}}" type="button">中文全文</button>`;
       if (item.source_count > 1 && rel.length > 1) {{
         const chips = rel.slice(0, 2)
-          .map((s) => `<a class="rel-src" href="${{escapeHtml(s.url)}}" target="_blank" rel="noopener noreferrer">${{escapeHtml(s.source_name)}} ↗</a>`)
+          .map((s) => `<a class="rel-src" href="${{escapeHtml(s.url)}}" target="_blank" rel="noopener noreferrer" title="打开外部原媒体网站（外文原版）">${{escapeHtml(s.source_name)}} ↗</a>`)
           .join("");
         return `<div class="sources-links">${{readBtn}}<span class="multi-label">同题 ${{item.source_count}} 家</span>${{chips}}</div>`;
       }}
       const extUrl = item.direct_url || item.url;
-      const tip = extUrl.includes("news.google.com") ? "Google 跳转链接（需海外网络，建议点击站内精读）" : "访问原媒体网页";
-      return `<div class="sources-links">${{readBtn}}<a class="ext-link" href="${{escapeHtml(extUrl)}}" target="_blank" rel="noopener noreferrer" title="${{tip}}">源站 ↗</a></div>`;
+      const tip = extUrl.includes("news.google.com") ? "Google 跳转链接（需海外网络，建议点击中文全文）" : "访问原媒体外部网站（原版语言）";
+      return `<div class="sources-links">${{readBtn}}<a class="ext-link" href="${{escapeHtml(extUrl)}}" target="_blank" rel="noopener noreferrer" title="${{tip}}">原外网 ↗</a></div>`;
     }}
 
     function footerMetaLeft(item) {{
@@ -1748,7 +1810,7 @@ def render_html(
     function pickHeroAndBrief(list) {{
       if (!list.length) return {{ lead: null, brief: [] }};
       const isGoodHeroPhoto = (a) => Boolean(a.image_url) && !a.image_url.includes("static-images.vnncdn.net");
-      const lead = list.find((a) => a.source_count > 1 && isGoodHeroPhoto(a))
+      const lead = list.find((a) => a.source_count > 1 && isGoodHeroPhoto(a) && a.source_name !== "note")
         || list.find((a) => a.shock_level === "high" && isGoodHeroPhoto(a) && a.source_name !== "note")
         || list.find((a) => isGoodHeroPhoto(a) && a.source_name !== "note")
         || list.find((a) => a.image_url)
@@ -1894,6 +1956,35 @@ def render_html(
       </article>`;
     }}
 
+    function renderReaderTextContent(item) {{
+      const zhParas = (item.body_zh || "").split(/\\n\\n+/).map((p) => p.trim()).filter(Boolean);
+      const origParas = (item.body_text || "").split(/\\n\\n+/).map((p) => p.trim()).filter(Boolean);
+      const hasZh = zhParas.length > 0;
+      const hasOrig = origParas.length > 0;
+      const isNativeZh = item.lang === "zh";
+
+      if (!hasZh && !hasOrig) {{
+        return `<p class="reader-orig-empty">该来源仅公开了上述标题与摘要，未开放正文页面；如需查看完整原版报道，可点击下方链接访问外文原网页。</p>`;
+      }}
+
+      const effMode = (!hasZh && readerLangMode !== "orig") ? "orig" : (isNativeZh ? "zh" : readerLangMode);
+      if (effMode === "zh") {{
+        const list = hasZh ? zhParas : origParas;
+        return list.map((p) => `<p class="reader-zh-para">${{escapeHtml(p)}}</p>`).join("");
+      }}
+      if (effMode === "bi") {{
+        const count = Math.max(zhParas.length, origParas.length);
+        const blocks = [];
+        for (let i = 0; i < count; i++) {{
+          const z = zhParas[i] ? `<p class="reader-bi-zh">${{escapeHtml(zhParas[i])}}</p>` : "";
+          const o = origParas[i] ? `<p class="reader-bi-orig">${{escapeHtml(origParas[i])}}</p>` : "";
+          blocks.push(`<div class="reader-bi-block">${{z}}${{o}}</div>`);
+        }}
+        return blocks.join("");
+      }}
+      return origParas.map((p) => `<p class="reader-orig-para">${{escapeHtml(p)}}</p>`).join("");
+    }}
+
     function openReader(id) {{
       const item = ARTICLES.find((a) => a.id === id);
       if (!item) return;
@@ -1923,10 +2014,15 @@ def render_html(
         ? `<ul class="reader-points">${{pts.map((p) => `<li>${{escapeHtml(p)}}</li>`).join("")}}</ul>`
         : "";
 
-      const paras = (item.body_text || "").split(/\\n\\n+/).map((p) => p.trim()).filter(Boolean);
-      const origHtml = paras.length
-        ? paras.map((p) => `<p class="reader-orig-para">${{escapeHtml(p)}}</p>`).join("")
-        : `<p class="reader-orig-empty">该来源 RSS 仅公开了上述标题与摘要，未开放正文抓取；如需查看完整原版报道，可点击下方链接前往原媒体网站。</p>`;
+      const hasZh = Boolean((item.body_zh || "").trim());
+      const hasOrig = Boolean((item.body_text || "").trim());
+      const showTabs = hasZh && hasOrig && item.lang !== "zh";
+      const tabsHtml = showTabs ? `<div class="reader-lang-tabs" role="tablist">
+          <button class="reader-lang-btn${{readerLangMode === "zh" ? " active" : ""}}" data-rmode="zh" type="button">中文译文</button>
+          <button class="reader-lang-btn${{readerLangMode === "bi" ? " active" : ""}}" data-rmode="bi" type="button">双语对照</button>
+          <button class="reader-lang-btn${{readerLangMode === "orig" ? " active" : ""}}" data-rmode="orig" type="button">外文原文</button>
+        </div>` : "";
+      const secHeading = (item.lang === "zh" || hasZh) ? "正文全文（云端同步翻译）" : "原文内容摘录";
 
       bodyEl.innerHTML = `
         <h2 class="reader-title" id="readerTitle">${{escapeHtml(item.title)}}</h2>
@@ -1941,17 +2037,20 @@ def render_html(
           ${{ptsHtml}}
         </div>
         <div class="reader-orig-section">
-          <h3 class="reader-orig-title">原文内容摘录（云端同步抓取）</h3>
-          ${{origHtml}}
+          <div class="reader-sec-head">
+            <h3 class="reader-orig-title">${{secHeading}}</h3>
+            ${{tabsHtml}}
+          </div>
+          <div id="readerTextMount">${{renderReaderTextContent(item)}}</div>
         </div>`;
 
       const extUrl = item.direct_url || item.url;
       const isGnews = extUrl.includes("news.google.com");
       const rel = (item.related_sources || []).filter((s) => s && s.source_name && s.url);
       const relLinks = rel.length > 1
-        ? rel.map((s) => `<a class="rel-src" href="${{escapeHtml(s.url)}}" target="_blank" rel="noopener noreferrer">${{escapeHtml(s.source_name)}} ↗</a>`).join("")
-        : `<a class="util-btn" href="${{escapeHtml(extUrl)}}" target="_blank" rel="noopener noreferrer">前往 ${{escapeHtml(item.source_name)}} 原网页 ↗</a>`;
-      const vpnHint = isGnews ? `<span style="color:var(--ink-muted);font-size:11.5px">（外链经 Google 跳转，国内直连建议以上方站内内容为准）</span>` : "";
+        ? rel.map((s) => `<a class="rel-src" href="${{escapeHtml(s.url)}}" target="_blank" rel="noopener noreferrer" title="跳转外部原媒体网站（原版语言）">${{escapeHtml(s.source_name)}} ↗</a>`).join("")
+        : `<a class="util-btn" href="${{escapeHtml(extUrl)}}" target="_blank" rel="noopener noreferrer">访问 ${{escapeHtml(item.source_name)}} 外文原网页 ↗</a>`;
+      const vpnHint = isGnews ? `<span style="color:var(--ink-muted);font-size:11.5px">（外链经 Google 跳转，国内直连建议以上方站内译文为准）</span>` : "";
 
       footEl.innerHTML = `
         <div class="reader-ext-group">${{relLinks}}${{vpnHint}}</div>
@@ -1965,6 +2064,16 @@ def render_html(
       modal.classList.add("open");
       document.body.style.overflow = "hidden";
     }}
+
+    document.getElementById("readerBody").addEventListener("click", (e) => {{
+      const btn = e.target.closest(".reader-lang-btn");
+      if (!btn || !currentReaderId) return;
+      readerLangMode = btn.dataset.rmode || "zh";
+      document.querySelectorAll(".reader-lang-btn").forEach((b) => b.classList.toggle("active", b === btn));
+      const item = ARTICLES.find((a) => a.id === currentReaderId);
+      const mount = document.getElementById("readerTextMount");
+      if (item && mount) mount.innerHTML = renderReaderTextContent(item);
+    }});
 
     function closeReader() {{
       document.getElementById("readerModal").classList.remove("open");

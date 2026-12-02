@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import hashlib
 import html
+import json
 import re
 import time
 import urllib.error
@@ -323,20 +324,10 @@ _BOILERPLATE_MARKERS = (
 )
 
 
-def _extract_body_from_html(page: str, max_chars: int = 3200) -> str:
-    """轻量零依赖正文抽取：优先 <article>/<main> 内实质段落并保留分段，兜底 og:description。"""
-    cleaned = re.sub(r"<(script|style|noscript|nav|header|footer|aside)[^>]*>.*?</\1>", " ", page, flags=re.S | re.I)
-
-    scope = cleaned
-    for tag in ("article", "main"):
-        m = re.search(rf"<{tag}\b[^>]*>(.*?)</{tag}>", cleaned, flags=re.S | re.I)
-        if m and len(m.group(1)) > 200:
-            scope = m.group(1)
-            break
-
+def _collect_paras(fragment: str, max_chars: int = 3200) -> List[str]:
     paras: List[str] = []
     total = 0
-    for m in re.finditer(r"<p\b[^>]*>(.*?)</p>", scope, flags=re.S | re.I):
+    for m in re.finditer(r"<p\b[^>]*>(.*?)</p>", fragment, flags=re.S | re.I):
         text = _clean_html(m.group(1))
         if len(text) < 35:
             continue
@@ -347,9 +338,30 @@ def _extract_body_from_html(page: str, max_chars: int = 3200) -> str:
         total += len(text) + 2
         if total >= max_chars:
             break
+    return paras
 
-    if paras:
-        return "\n\n".join(paras)[:max_chars].strip()
+
+def _extract_body_from_html(page: str, max_chars: int = 3200) -> str:
+    """轻量零依赖正文抽取：优先 <article>/<main> 内实质段落并保留分段；若首块过短则回退全页 <p> 扫描。"""
+    cleaned = re.sub(r"<(script|style|noscript|nav|header|footer|aside)[^>]*>.*?</\1>", " ", page, flags=re.S | re.I)
+
+    best_paras: List[str] = []
+    for tag in ("article", "main"):
+        for m in re.finditer(rf"<{tag}\b[^>]*>(.*?)</{tag}>", cleaned, flags=re.S | re.I):
+            if len(m.group(1)) <= 200:
+                continue
+            cand = _collect_paras(m.group(1), max_chars=max_chars)
+            if sum(len(x) for x in cand) > sum(len(x) for x in best_paras):
+                best_paras = cand
+
+    # VietnamNet 等站点正文在 <div class="maincontent"> 而非 <article>，若首块不足 300 字则扫描全页 <p>
+    if sum(len(x) for x in best_paras) < 300:
+        full_paras = _collect_paras(cleaned, max_chars=max_chars)
+        if sum(len(x) for x in full_paras) > sum(len(x) for x in best_paras):
+            best_paras = full_paras
+
+    if best_paras:
+        return "\n\n".join(best_paras)[:max_chars].strip()
 
     # 兜底提取 og:description / meta description
     for pat in (
@@ -366,11 +378,49 @@ def _extract_body_from_html(page: str, max_chars: int = 3200) -> str:
     return ""
 
 
+def _fetch_msn_article_info(url: str, timeout: int = 8, max_chars: int = 3200) -> Dict[str, str]:
+    """解包 MSN 聚合转载页（ar-XXXX），提取完整正文、配图与原媒体直链。"""
+    out = {"image_url": "", "body_text": "", "summary_basis": "snippet", "resolved_url": ""}
+    m = re.search(r"msn\.com/([a-z]{2}-[a-z]{2})/.*/ar-([A-Za-z0-9]+)", url, flags=re.I)
+    if not m:
+        return out
+    locale, ar_id = m.group(1), m.group(2)
+    api_url = f"https://assets.msn.com/content/view/v2/Detail/{locale}/{ar_id}"
+    try:
+        raw, _ = _http_get(api_url, timeout=timeout, max_bytes=520_000)
+        data = json.loads(raw.decode("utf-8", errors="ignore"))
+    except Exception:
+        return out
+    if not isinstance(data, dict):
+        return out
+    src_href = (data.get("sourceHref") or "").strip()
+    if src_href.startswith("http"):
+        out["resolved_url"] = src_href
+    body_html = data.get("body") or ""
+    body = _extract_body_from_html(body_html, max_chars=max_chars) if body_html else ""
+    if not body:
+        body = _clean_html(data.get("abstract") or "")[:max_chars]
+    if body:
+        out["body_text"] = body
+        out["summary_basis"] = "fulltext" if len(body) >= 220 else "snippet"
+    for res in (data.get("imageResources") or []):
+        if isinstance(res, dict) and (res.get("url") or "").startswith("http"):
+            img = _upgrade_image_url(res["url"])
+            if img:
+                out["image_url"] = img
+                break
+    return out
+
+
 def fetch_article_page_info(url: str, timeout: int = 8, max_chars: int = 3200) -> Dict[str, str]:
-    """单次抓取原文页面，同时提取 og:image 与多段文章正文（Google News 跳转页跳过正文抓取）。"""
-    out = {"image_url": "", "body_text": "", "summary_basis": "snippet"}
+    """单次抓取原文页面，同时提取 og:image 与多段文章正文（支持 MSN 聚合解包，Google News 跳过）。"""
+    out = {"image_url": "", "body_text": "", "summary_basis": "snippet", "resolved_url": ""}
     if not url or "news.google.com" in url:
         return out
+    if "msn.com/" in url.lower() and "/ar-" in url:
+        msn_info = _fetch_msn_article_info(url, timeout=timeout, max_chars=max_chars)
+        if msn_info.get("body_text") or msn_info.get("resolved_url"):
+            return msn_info
     try:
         data, ctype = _http_get(url, timeout=timeout, max_bytes=520_000)
     except Exception:
@@ -505,12 +555,45 @@ def _enrich_single_curated_for_reader(article: Dict[str, Any]) -> Dict[str, str]
     )
     if need_page and url:
         info = fetch_article_page_info(url, timeout=8, max_chars=3200)
+        if info.get("resolved_url"):
+            resolved_url = info["resolved_url"]
+            url = resolved_url
         if info.get("body_text") and len(info["body_text"]) >= len(body_text):
             body_text = info["body_text"]
             basis = info.get("summary_basis", basis)
         if info.get("image_url") and (not img_url or broken_vnn):
             img_url = info["image_url"]
             overwrite_img = broken_vnn
+
+    # 主链接受付费墙或防爬限制未取到正文时，尝试同题合并的其余可访问来源
+    if len(body_text) < 220:
+        for rel in (article.get("related_sources") or []):
+            rel_url = (rel.get("url") or "").strip() if isinstance(rel, dict) else ""
+            if not rel_url or rel_url == url or "news.google.com" in rel_url:
+                continue
+            rinfo = fetch_article_page_info(rel_url, timeout=8, max_chars=3200)
+            if rinfo.get("body_text") and len(rinfo["body_text"]) > len(body_text):
+                body_text = rinfo["body_text"]
+                basis = rinfo.get("summary_basis", basis)
+            if not img_url and rinfo.get("image_url"):
+                img_url = rinfo["image_url"]
+            if len(body_text) >= 220:
+                break
+
+    # 若仍缺正文，尝试通过 Bing News 同题检索补抓可访问页面或公开摘要
+    if len(body_text) < 220 and raw_title:
+        looked = bing_lookup_article(raw_title)
+        if looked.get("url") and looked["url"] != url:
+            binfo = fetch_article_page_info(looked["url"], timeout=8, max_chars=3200)
+            if binfo.get("body_text") and len(binfo["body_text"]) > len(body_text):
+                body_text = binfo["body_text"]
+                basis = binfo.get("summary_basis", basis)
+                if "news.google.com" in url or not resolved_url:
+                    resolved_url = binfo.get("resolved_url") or looked["url"]
+        if len(body_text) < 60:
+            fallback = (article.get("raw_summary") or looked.get("snippet") or "").strip()
+            if len(fallback) > len(body_text):
+                body_text = fallback
 
     if (not img_url or broken_vnn) and not overwrite_img:
         bing_img = bing_lookup_image(raw_title)

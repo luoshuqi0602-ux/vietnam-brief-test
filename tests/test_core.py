@@ -145,6 +145,20 @@ class FetcherTests(unittest.TestCase):
             self.assertEqual(cached["abc123"], "images/abc123.jpg")
             self.assertTrue((img_dir / "abc123.jpg").exists())
 
+    def test_extract_body_falls_back_when_article_tag_is_short_sidebar(self):
+        html_doc = """<html><body>
+        <article><p>Short sidebar promo text here that is barely fifty characters long.</p></article>
+        <div class="maincontent">
+          <p>Vietnam State Bank announced a comprehensive package of interest rate measures to support credit growth across commercial banks in 2026.</p>
+          <p>Commercial lenders including Vietcombank, BIDV, and LPBank lowered deposit rates by 20 to 40 basis points following the central bank directive.</p>
+          <p>Analysts expect the policy shift to ease refinancing costs for domestic manufacturers and real estate developers over the coming two quarters.</p>
+        </div>
+        </body></html>"""
+        body = fetcher._extract_body_from_html(html_doc)
+        self.assertIn("comprehensive package", body)
+        self.assertIn("\n\n", body)
+        self.assertGreater(len(body), 300)
+
 
 class SummarizerTests(unittest.TestCase):
     def _a(self, title, hint="mixed", lang="en"):
@@ -292,7 +306,9 @@ class EndToEndOfflineTests(unittest.TestCase):
             self.assertIn("今日速览", html_text)
             self.assertIn("story-card text-only", html_text)
             self.assertIn("readerModal", html_text)
-            self.assertIn("站内精读", html_text)
+            self.assertIn("中文全文", html_text)
+            self.assertIn("中文译文", html_text)
+            self.assertIn("双语对照", html_text)
             self.assertNotIn("mono-cover", html_text)
             self.assertIn("rel-src", html_text)
             self.assertIn("Bloomberg", html_text)

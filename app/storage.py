@@ -40,7 +40,8 @@ CREATE TABLE IF NOT EXISTS articles (
     body_text TEXT DEFAULT '',
     summary_basis TEXT DEFAULT 'snippet',
     detail_zh TEXT DEFAULT '',
-    resolved_url TEXT DEFAULT ''
+    resolved_url TEXT DEFAULT '',
+    body_zh TEXT DEFAULT ''
 );
 
 CREATE INDEX IF NOT EXISTS idx_articles_published ON articles(published_at DESC);
@@ -70,6 +71,7 @@ MIGRATION_COLUMNS = [
     ("summary_basis", "TEXT DEFAULT 'snippet'"),  # fulltext | snippet
     ("detail_zh", "TEXT DEFAULT ''"),             # JSON list of grounded Chinese key-points for in-site reader
     ("resolved_url", "TEXT DEFAULT ''"),          # 解包后的真实原网站直链（替代 news.google.com 跳转链接）
+    ("body_zh", "TEXT DEFAULT ''"),               # 全文逐段中文翻译（免梯子站内阅读窗）
 ]
 
 
@@ -517,6 +519,18 @@ class NewsStore:
                     conn.execute(
                         "UPDATE articles SET detail_zh = ? WHERE id = ?",
                         (json.dumps(clean, ensure_ascii=False), aid),
+                    )
+
+    def save_body_translations(self, mapping: Dict[str, str]) -> None:
+        if not mapping:
+            return
+        with self._connect() as conn:
+            for aid, txt in mapping.items():
+                clean = (txt or "").strip()
+                if clean:
+                    conn.execute(
+                        "UPDATE articles SET body_zh = ? WHERE id = ?",
+                        (clean, aid),
                     )
 
     # ---------------- 汇率日度快照 ----------------
