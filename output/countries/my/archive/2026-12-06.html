@@ -1,0 +1,2363 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="马来西亚简报" />
+  <meta name="theme-color" content="#FBF8F3" />
+  <title>马来西亚国别动态每日简报 · MALAYSIA DAILY BRIEFING</title>
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("vb_theme");
+        if (saved === "dark" || (!saved && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <style>
+    :root {
+      --bg: #FBF8F3;
+      --bg-glass: rgba(251, 248, 243, 0.92);
+      --surface: #FFFFFF;
+      --surface-warm: #F3EDE2;
+      --surface-subtle: #F7F3EB;
+      --ink: #121417;
+      --ink-body: #373D47;
+      --ink-muted: #6E7683;
+      --rule: #E6DFD3;
+      --rule-strong: #121417;
+      --accent: #990F3D;
+      --accent-hover: #7A0B30;
+      --accent-soft: rgba(153, 15, 61, 0.08);
+      --up: #0D6B4B;
+      --down: #A61B29;
+      --radius: 10px;
+      --shadow-card: 0 1px 2px rgba(18, 20, 23, 0.04);
+      --shadow-hover: 0 8px 24px rgba(18, 20, 23, 0.08);
+      --font-serif: "Songti SC", "STSong", "Noto Serif SC", "Source Han Serif SC", Georgia, "Times New Roman", serif;
+      --font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Inter", system-ui, sans-serif;
+    }
+
+    [data-theme="dark"] {
+      --bg: #0F1216;
+      --bg-glass: rgba(15, 18, 22, 0.92);
+      --surface: #171B21;
+      --surface-warm: #1D232C;
+      --surface-subtle: #1B2028;
+      --ink: #F3F4F6;
+      --ink-body: #C5CBD6;
+      --ink-muted: #8A93A2;
+      --rule: #262E3B;
+      --rule-strong: #E5E7EB;
+      --accent: #E85D85;
+      --accent-hover: #F27A9B;
+      --accent-soft: rgba(232, 93, 133, 0.14);
+      --up: #34D399;
+      --down: #F87171;
+      --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.28);
+      --shadow-hover: 0 10px 28px rgba(0, 0, 0, 0.42);
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    a { color: inherit; }
+
+    .tabular { font-variant-numeric: tabular-nums; }
+
+    /* ---- 1. 顶部单行汇率与状态行情条 ---- */
+    .market-ribbon {
+      background: var(--surface-warm);
+      border-bottom: 1px solid var(--rule);
+      font-size: 12px;
+      color: var(--ink-body);
+    }
+
+    .market-ribbon-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 7px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 36px;
+    }
+
+    .tk-track {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      white-space: nowrap;
+      flex: 1;
+    }
+
+    .tk-track::-webkit-scrollbar { display: none; }
+
+    .tk-label {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .tk-sep { color: var(--rule); opacity: 0.9; }
+
+    .tk-item {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 5px;
+      font-variant-numeric: tabular-nums;
+      flex-shrink: 0;
+    }
+
+    .tk-code { font-weight: 600; color: var(--ink-muted); font-size: 11.5px; }
+    .tk-val { font-weight: 700; color: var(--ink); }
+    .tk-chg { font-weight: 600; font-size: 11px; }
+    .tk-chg.up { color: var(--down); }
+    .tk-chg.down { color: var(--up); }
+    .tk-chg.flat { color: var(--ink-muted); }
+
+    .tk-csv {
+      margin-left: 4px;
+      font-size: 11.5px;
+      color: var(--ink-muted);
+      text-decoration: none;
+      border-bottom: 1px dotted var(--ink-muted);
+      flex-shrink: 0;
+    }
+
+    .tk-csv:hover { color: var(--accent); border-color: var(--accent); }
+
+    .ribbon-stats {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      white-space: nowrap;
+      color: var(--ink-muted);
+      font-size: 11.5px;
+      font-variant-numeric: tabular-nums;
+      flex-shrink: 0;
+    }
+
+    .ribbon-stats strong { color: var(--ink); font-weight: 650; }
+    .ribbon-stats .accent-num { color: var(--accent); }
+
+    /* ---- 2. FT / 经济学人经典报头 ---- */
+    .masthead {
+      max-width: 1240px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 14px 24px 0;
+    }
+
+    .masthead-util {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding-bottom: 12px;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+    }
+
+    .edition-date {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .live-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--up);
+      display: inline-block;
+    }
+
+    .util-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .util-btn {
+      appearance: none;
+      background: transparent;
+      border: 1px solid var(--rule);
+      color: var(--ink-body);
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+    }
+
+    .util-btn:hover {
+      border-color: var(--ink);
+      color: var(--ink);
+      background: var(--surface);
+    }
+
+    .util-btn-accent {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .util-btn-accent:hover {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+
+    .util-btn:disabled { opacity: 0.55; cursor: wait; }
+
+    .masthead-title-block {
+      border-top: 2px solid var(--rule-strong);
+      border-bottom: 1px solid var(--rule);
+      position: relative;
+      padding: 18px 0 16px;
+      text-align: center;
+    }
+
+    .masthead-title-block::before {
+      content: "";
+      position: absolute;
+      top: 3px;
+      left: 0;
+      right: 0;
+      height: 1px;
+      background: var(--rule);
+    }
+
+    .brand-eyebrow {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    .brand-title {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: clamp(26px, 3.2vw, 36px);
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      line-height: 1.2;
+      color: var(--ink);
+    }
+
+    .brand-sub {
+      margin: 7px 0 0;
+      font-size: 13.5px;
+      color: var(--ink-muted);
+      letter-spacing: 0.01em;
+    }
+
+    /* ---- 3. 吸顶板块导航与筛选栏 ---- */
+    .section-nav-wrap {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--bg-glass);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .section-nav {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      min-height: 48px;
+    }
+
+    .sec-tabs {
+      display: flex;
+      align-items: stretch;
+      gap: 4px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+
+    .sec-tabs::-webkit-scrollbar { display: none; }
+
+    .sec-tab {
+      appearance: none;
+      border: none;
+      border-bottom: 2px solid transparent;
+      background: transparent;
+      color: var(--ink-muted);
+      padding: 12px 10px 10px;
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .sec-tab:hover { color: var(--ink); }
+
+    .sec-tab.active {
+      color: var(--ink);
+      border-bottom-color: var(--accent);
+    }
+
+    .tab-cnt {
+      font-size: 11.5px;
+      font-weight: 500;
+      color: var(--ink-muted);
+      margin-left: 2px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .nav-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .shock-toggle {
+      appearance: none;
+      border: 1px solid var(--rule);
+      background: transparent;
+      color: var(--ink-body);
+      padding: 5px 10px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.15s ease;
+    }
+
+    .shock-toggle:hover { border-color: var(--accent); color: var(--accent); }
+    .shock-toggle.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+
+    .search-box {
+      width: 175px;
+      border: 1px solid var(--rule);
+      background: var(--surface);
+      color: var(--ink);
+      border-radius: 6px;
+      padding: 5px 10px;
+      font-size: 12.5px;
+      outline: none;
+      transition: border-color 0.15s ease, width 0.2s ease;
+    }
+
+    .search-box:focus { border-color: var(--ink); width: 215px; }
+    .search-box::placeholder { color: var(--ink-muted); }
+
+    .view-switch {
+      display: inline-flex;
+      border: 1px solid var(--rule);
+      border-radius: 6px;
+      overflow: hidden;
+      background: var(--surface);
+    }
+
+    .view-btn {
+      appearance: none;
+      border: none;
+      background: transparent;
+      color: var(--ink-muted);
+      padding: 5px 9px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .view-btn + .view-btn { border-left: 1px solid var(--rule); }
+    .view-btn:hover { color: var(--ink); }
+    .view-btn.active { background: var(--ink); color: var(--bg); }
+
+    /* ---- 主体容器 ---- */
+    .container {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 24px 24px 64px;
+    }
+
+    .snapshot-banner {
+      background: var(--surface-warm);
+      border-left: 3px solid var(--accent);
+      padding: 10px 14px;
+      margin-bottom: 20px;
+      font-size: 13px;
+      color: var(--ink-body);
+    }
+
+    .snapshot-banner a { color: var(--accent); font-weight: 600; text-decoration: none; }
+
+    /* ---- 4. 头版焦点 + 今日速览 (World in Brief) ---- */
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+      gap: 28px;
+      padding-bottom: 32px;
+      margin-bottom: 32px;
+      border-bottom: 1px solid var(--rule);
+      align-items: stretch;
+    }
+
+    .lead-card {
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-card);
+      transition: box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+
+    .lead-card:hover {
+      box-shadow: var(--shadow-hover);
+      border-color: var(--ink-muted);
+    }
+
+    .lead-media-link {
+      position: relative;
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      overflow: hidden;
+      background: var(--surface-warm);
+      text-decoration: none;
+    }
+
+    .lead-media-link img,
+    .story-media-link img,
+    .split-media-link img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+
+    .lead-card:hover .lead-media-link img,
+    .story-card:hover .story-media-link img,
+    .split-card:hover .split-media-link img {
+      transform: scale(1.028);
+    }
+
+    .lead-body {
+      padding: 20px 22px 18px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .lead-title {
+      margin: 6px 0 10px;
+      font-family: var(--font-serif);
+      font-size: clamp(20px, 2.1vw, 25px);
+      font-weight: 700;
+      line-height: 1.35;
+      color: var(--ink);
+    }
+
+    .lead-title a { text-decoration: none; }
+    .lead-title a:hover { color: var(--accent); }
+
+    .lead-summary {
+      margin: 0;
+      font-size: 14.5px;
+      line-height: 1.68;
+      color: var(--ink-body);
+    }
+
+    /* 右侧：今日速览 · WORLD IN BRIEF */
+    .brief-panel {
+      background: var(--surface-warm);
+      border-top: 3px solid var(--accent);
+      border-radius: 0 0 var(--radius) var(--radius);
+      padding: 20px 22px 18px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brief-panel-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      padding-bottom: 12px;
+      margin-bottom: 4px;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .brief-panel-title {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--ink);
+      letter-spacing: 0.02em;
+    }
+
+    .brief-panel-kicker {
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .brief-panel-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      justify-content: space-between;
+    }
+
+    .wib-item {
+      display: grid;
+      grid-template-columns: 28px 1fr;
+      gap: 10px;
+      padding: 13px 0;
+      border-bottom: 1px solid var(--rule);
+      align-items: start;
+    }
+
+    .wib-item:last-child { border-bottom: none; padding-bottom: 2px; }
+
+    .wib-num {
+      font-family: var(--font-serif);
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--accent);
+      line-height: 1.35;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .wib-kicker {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11.5px;
+      color: var(--ink-muted);
+      margin-bottom: 3px;
+    }
+
+    .wib-headline {
+      margin: 0 0 4px;
+      font-size: 15px;
+      font-weight: 650;
+      line-height: 1.42;
+      color: var(--ink);
+    }
+
+    .wib-headline a { text-decoration: none; }
+    .wib-headline a:hover { color: var(--accent); }
+
+    .wib-snippet {
+      margin: 0;
+      font-size: 12.5px;
+      line-height: 1.5;
+      color: var(--ink-body);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    /* ---- 5. 分板块标题（杂志视图） ---- */
+    .cat-section { margin-bottom: 38px; }
+    .cat-section:last-child { margin-bottom: 0; }
+
+    .section-head {
+      border-top: 2px solid var(--rule-strong);
+      padding-top: 12px;
+      margin-bottom: 18px;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .section-head-left {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .section-title {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--ink);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .section-kicker {
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+
+    .section-desc {
+      font-size: 12.5px;
+      color: var(--ink-muted);
+    }
+
+    /* ---- 6. 现代「上图下文」卡片（Perplexity / Apple News / 财新） ---- */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .story-card {
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-card);
+      transition: transform 0.18s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+
+    .story-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-hover);
+      border-color: var(--ink-muted);
+    }
+
+    .story-media-link {
+      position: relative;
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      background: var(--surface-warm);
+      text-decoration: none;
+    }
+
+    .media-shock-tag {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: rgba(153, 15, 61, 0.9);
+      color: #fff;
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      padding: 2px 8px;
+      border-radius: 4px;
+      backdrop-filter: blur(4px);
+    }
+
+    /* 无图快讯：自然纯文字报刊排版（彻底去除突兀大黑块占位） */
+    .story-card.text-only {
+      background: linear-gradient(180deg, var(--surface) 0%, var(--surface-subtle) 100%);
+    }
+
+    .story-card.text-only .story-content {
+      padding: 20px 20px 16px;
+    }
+
+    .story-card.text-only .story-title {
+      font-family: var(--font-serif);
+      font-size: 18.5px;
+      line-height: 1.44;
+      -webkit-line-clamp: 3;
+      margin-bottom: 10px;
+    }
+
+    .story-card.text-only .story-summary {
+      font-size: 14px;
+      line-height: 1.7;
+      -webkit-line-clamp: 6;
+    }
+
+    .text-only-kicker {
+      font-size: 10.5px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .split-card.no-media {
+      grid-template-columns: 1fr;
+    }
+
+    .read-inline-btn {
+      appearance: none;
+      border: 1px solid var(--rule);
+      background: var(--surface-warm);
+      color: var(--ink);
+      padding: 2px 8px;
+      border-radius: 5px;
+      font-size: 11.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+    }
+
+    .read-inline-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .ext-link {
+      color: var(--ink-muted);
+      text-decoration: none;
+      font-size: 11.5px;
+      font-weight: 500;
+    }
+
+    .ext-link:hover { color: var(--accent); }
+
+    .clickable-trigger { cursor: pointer; }
+
+    .story-content {
+      padding: 15px 17px 14px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .kicker-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12px;
+      color: var(--ink-muted);
+      margin-bottom: 6px;
+    }
+
+    .kicker-left {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .cat-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      flex-shrink: 0;
+      display: inline-block;
+    }
+
+    .cat-name {
+      font-weight: 650;
+      color: var(--ink-body);
+    }
+
+    .kicker-right {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+      font-size: 11.5px;
+      font-weight: 600;
+    }
+
+    .shock-txt { color: var(--accent); }
+    .sent-pos { color: var(--up); }
+    .sent-neg { color: var(--down); }
+
+    .story-title {
+      margin: 0 0 8px;
+      font-size: 16.5px;
+      font-weight: 650;
+      line-height: 1.42;
+      color: var(--ink);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .story-title a { text-decoration: none; }
+    .story-title a:hover { color: var(--accent); }
+
+    .story-summary {
+      margin: 0;
+      font-size: 13.5px;
+      line-height: 1.62;
+      color: var(--ink-body);
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .story-footer {
+      padding-top: 10px;
+      border-top: 1px solid var(--rule);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      font-size: 11.5px;
+      color: var(--ink-muted);
+    }
+
+    .meta-tags {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .entity-txt { color: var(--ink-muted); }
+    .basis-txt { color: var(--up); font-weight: 600; }
+
+    .sources-links {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      flex-wrap: wrap;
+    }
+
+    .multi-label {
+      color: var(--ink-body);
+      font-weight: 600;
+    }
+
+    .rel-src {
+      color: var(--ink-body);
+      text-decoration: none;
+      padding: 1px 6px;
+      border-radius: 4px;
+      background: var(--surface-warm);
+      border: 1px solid var(--rule);
+      font-size: 11px;
+      transition: border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .rel-src:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .read-more {
+      color: var(--ink-body);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .read-more:hover { color: var(--accent); }
+
+    /* ---- 7. 左图右文列表视图 (Split View) ---- */
+    .split-list {
+      max-width: 940px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .split-card {
+      display: grid;
+      grid-template-columns: 220px minmax(0, 1fr);
+      gap: 20px;
+      padding: 20px 0;
+      border-bottom: 1px solid var(--rule);
+      align-items: start;
+    }
+
+    .split-card:first-child { padding-top: 4px; }
+
+    .split-media-link {
+      position: relative;
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      border-radius: 8px;
+      overflow: hidden;
+      background: var(--surface-warm);
+      border: 1px solid var(--rule);
+      text-decoration: none;
+    }
+
+    .split-body {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      min-width: 0;
+    }
+
+    .split-title {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 650;
+      line-height: 1.38;
+      color: var(--ink);
+    }
+
+    .split-title a { text-decoration: none; }
+    .split-title a:hover { color: var(--accent); }
+
+    .split-summary {
+      margin: 2px 0 4px;
+      font-size: 14px;
+      line-height: 1.62;
+      color: var(--ink-body);
+    }
+
+    .split-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      font-size: 12px;
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }
+
+    /* ---- 8. 极简早报视图 (Economist World in Brief / Readhub 扫读模式) ---- */
+    .brief-stream {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-top: 3px solid var(--rule-strong);
+      border-radius: 0 0 var(--radius) var(--radius);
+      padding: 8px 28px 16px;
+    }
+
+    .brief-entry {
+      display: grid;
+      grid-template-columns: 38px minmax(0, 1fr);
+      gap: 12px;
+      padding: 16px 0;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .brief-entry:last-child { border-bottom: none; }
+
+    .brief-idx {
+      font-family: var(--font-serif);
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--accent);
+      line-height: 1.35;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .brief-entry-title {
+      margin: 2px 0 6px;
+      font-size: 16.5px;
+      font-weight: 650;
+      line-height: 1.42;
+      color: var(--ink);
+    }
+
+    .brief-entry-title a { text-decoration: none; }
+    .brief-entry-title a:hover { color: var(--accent); }
+
+    .brief-entry-sum {
+      margin: 0 0 8px;
+      font-size: 14px;
+      line-height: 1.64;
+      color: var(--ink-body);
+    }
+
+    /* ---- 空状态 & 页脚 ---- */
+    .empty-state {
+      background: var(--surface);
+      border: 1px dashed var(--rule);
+      border-radius: var(--radius);
+      padding: 48px 20px;
+      text-align: center;
+      color: var(--ink-muted);
+      font-size: 14px;
+    }
+
+    .page-footer {
+      margin-top: 48px;
+      padding-top: 18px;
+      border-top: 2px solid var(--rule-strong);
+      font-size: 12px;
+      color: var(--ink-muted);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .footer-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .footer-sources {
+      font-size: 11.5px;
+      line-height: 1.65;
+      color: var(--ink-muted);
+      opacity: 0.9;
+    }
+
+    /* ---- 9. 免梯子站内精读阅读抽屉 (Reader Modal) ---- */
+    .reader-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 900;
+      background: rgba(15, 18, 22, 0.56);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .reader-backdrop.open { display: flex; }
+
+    .reader-sheet {
+      width: 100%;
+      max-width: 740px;
+      max-height: 88vh;
+      background: var(--bg);
+      color: var(--ink);
+      border: 1px solid var(--rule);
+      border-radius: 14px;
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.34);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    .reader-head {
+      padding: 13px 20px;
+      background: var(--surface);
+      border-bottom: 1px solid var(--rule);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .reader-head-meta {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .reader-head-actions {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .reader-scroll {
+      padding: 24px 28px 28px;
+      overflow-y: auto;
+      flex: 1;
+    }
+
+    .reader-title {
+      margin: 0 0 8px;
+      font-family: var(--font-serif);
+      font-size: clamp(21px, 2.5vw, 27px);
+      font-weight: 700;
+      line-height: 1.35;
+      color: var(--ink);
+    }
+
+    .reader-raw-title {
+      margin: 0 0 18px;
+      font-size: 13.5px;
+      line-height: 1.5;
+      color: var(--ink-muted);
+    }
+
+    .reader-photo {
+      width: 100%;
+      max-height: 360px;
+      object-fit: cover;
+      border-radius: 10px;
+      border: 1px solid var(--rule);
+      margin-bottom: 20px;
+      display: block;
+    }
+
+    .reader-brief-box {
+      background: var(--surface-warm);
+      border-left: 3px solid var(--accent);
+      border-radius: 0 8px 8px 0;
+      padding: 16px 18px;
+      margin-bottom: 22px;
+    }
+
+    .reader-box-label {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .reader-lead-sum {
+      margin: 0 0 10px;
+      font-size: 15px;
+      font-weight: 600;
+      line-height: 1.65;
+      color: var(--ink);
+    }
+
+    .reader-points {
+      margin: 8px 0 0;
+      padding-left: 18px;
+      color: var(--ink-body);
+      font-size: 14px;
+      line-height: 1.72;
+    }
+
+    .reader-points li { margin-bottom: 6px; }
+    .reader-points li:last-child { margin-bottom: 0; }
+
+    .reader-orig-section {
+      border-top: 1px solid var(--rule);
+      padding-top: 18px;
+    }
+
+    .reader-sec-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+
+    .reader-orig-title {
+      margin: 0;
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: var(--ink-muted);
+    }
+
+    .reader-lang-tabs {
+      display: inline-flex;
+      border: 1px solid var(--rule);
+      border-radius: 6px;
+      overflow: hidden;
+      background: var(--surface);
+    }
+
+    .reader-lang-btn {
+      appearance: none;
+      border: none;
+      background: transparent;
+      color: var(--ink-muted);
+      padding: 4px 10px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .reader-lang-btn + .reader-lang-btn { border-left: 1px solid var(--rule); }
+    .reader-lang-btn:hover { color: var(--ink); }
+    .reader-lang-btn.active { background: var(--accent); color: #fff; }
+
+    .reader-zh-para {
+      margin: 0 0 15px;
+      font-size: 15.5px;
+      line-height: 1.85;
+      color: var(--ink);
+    }
+
+    .reader-orig-para {
+      margin: 0 0 13px;
+      font-size: 14.5px;
+      line-height: 1.78;
+      color: var(--ink-body);
+    }
+
+    .reader-bi-block {
+      margin-bottom: 16px;
+      padding-bottom: 14px;
+      border-bottom: 1px dashed var(--rule);
+    }
+
+    .reader-bi-block:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+
+    .reader-bi-zh {
+      margin: 0 0 6px;
+      font-size: 15px;
+      line-height: 1.78;
+      color: var(--ink);
+    }
+
+    .reader-bi-orig {
+      margin: 0;
+      font-size: 13px;
+      line-height: 1.66;
+      color: var(--ink-muted);
+    }
+
+    .reader-orig-empty {
+      font-size: 13.5px;
+      color: var(--ink-muted);
+      font-style: italic;
+    }
+
+    .reader-foot {
+      padding: 12px 20px;
+      background: var(--surface);
+      border-top: 1px solid var(--rule);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      flex-shrink: 0;
+    }
+
+    .reader-ext-group {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      font-size: 12.5px;
+    }
+
+    .toast {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      background: var(--ink);
+      color: var(--bg);
+      padding: 10px 16px;
+      border-radius: 8px;
+      font-size: 13px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.22);
+      opacity: 0;
+      transform: translateY(8px);
+      pointer-events: none;
+      transition: all 0.2s ease;
+      z-index: 999;
+    }
+
+    .toast.show { opacity: 1; transform: translateY(0); }
+
+    /* ---- 响应式适配 ---- */
+    @media (max-width: 1040px) {
+      .cards-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .hero-grid { grid-template-columns: 1fr; gap: 20px; }
+      .ribbon-stats { display: none; }
+    }
+
+    @media (max-width: 720px) {
+      .market-ribbon-inner, .masthead, .section-nav, .container { padding-left: 16px; padding-right: 16px; }
+      .section-nav { flex-direction: column; align-items: stretch; padding-top: 4px; padding-bottom: 10px; gap: 8px; }
+      .nav-controls { justify-content: space-between; flex-wrap: wrap; }
+      .search-box { flex: 1; min-width: 130px; width: auto; }
+      .search-box:focus { width: auto; }
+      .cards-grid { grid-template-columns: 1fr; gap: 16px; }
+      .split-card { grid-template-columns: 1fr; gap: 12px; }
+      .brief-stream { padding: 6px 16px 12px; }
+      .masthead-util { font-size: 12px; }
+      .reader-backdrop { padding: 0; align-items: flex-end; }
+      .reader-sheet { max-height: 92vh; border-radius: 14px 14px 0 0; }
+      .reader-scroll { padding: 18px 18px 24px; }
+    }
+
+    /* ---- 左侧东盟 11 国导航栏（FT / EIU 报刊终端风）---- */
+    .site-shell {
+      display: flex;
+      min-height: 100vh;
+      align-items: stretch;
+    }
+
+    .site-main {
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .site-main > .market-ribbon,
+    .site-main > .section-nav-wrap,
+    .site-main > .container,
+    .site-main > .masthead {
+      width: 100%;
+    }
+
+    .country-sidebar {
+      width: 224px;
+      flex: 0 0 224px;
+      position: sticky;
+      top: 0;
+      height: 100vh;
+      overflow-y: auto;
+      background: var(--surface-subtle, #F5EFE4);
+      border-right: 1px solid var(--rule);
+      padding: 14px 10px 16px;
+      display: flex;
+      flex-direction: column;
+      z-index: 70;
+      scrollbar-width: thin;
+    }
+
+    [data-theme="dark"] .country-sidebar {
+      background: #12161C;
+    }
+
+    .sb-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 2px 6px 12px;
+      border-bottom: 1px solid var(--rule);
+      margin-bottom: 10px;
+    }
+
+    .sb-eyebrow {
+      font-size: 9.5px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      line-height: 1.2;
+    }
+
+    .sb-brand {
+      margin: 3px 0 0;
+      font-family: var(--font-serif);
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--ink);
+      letter-spacing: 0.03em;
+      line-height: 1.25;
+    }
+
+    .sb-close-btn {
+      display: none;
+      appearance: none;
+      border: 1px solid var(--rule);
+      background: var(--surface);
+      color: var(--ink-body);
+      width: 28px;
+      height: 28px;
+      border-radius: 6px;
+      font-size: 13px;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .sb-group-label {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      padding: 10px 8px 5px;
+    }
+
+    .sb-nav {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      flex: 1;
+    }
+
+    .sb-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 7px 9px;
+      border-radius: 7px;
+      text-decoration: none;
+      color: var(--ink-body);
+      font-size: 13px;
+      font-weight: 500;
+      border: 1px solid transparent;
+      border-left: 3px solid transparent;
+      transition: background 0.14s ease, color 0.14s ease, border-color 0.14s ease;
+    }
+
+    .sb-item:hover {
+      background: var(--surface);
+      color: var(--ink);
+      border-color: var(--rule);
+      border-left-color: var(--rule-strong);
+    }
+
+    .sb-item.active {
+      background: var(--surface);
+      color: var(--accent);
+      font-weight: 700;
+      border-color: var(--rule);
+      border-left: 3px solid var(--accent);
+      box-shadow: 0 1px 2px rgba(18, 20, 23, 0.05);
+    }
+
+    .sb-item.sb-overview {
+      margin-bottom: 2px;
+      font-weight: 600;
+    }
+
+    .sb-left {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      min-width: 0;
+    }
+
+    .sb-flag {
+      font-size: 15px;
+      line-height: 1;
+      flex-shrink: 0;
+    }
+
+    .sb-name {
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .sb-code {
+      font-size: 10px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      letter-spacing: 0.04em;
+    }
+
+    .sb-right {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      flex-shrink: 0;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .sb-shock-dot {
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--accent);
+      display: none;
+    }
+
+    .sb-shock-dot.show {
+      display: inline-block;
+    }
+
+    .sb-cnt {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      background: var(--surface-warm, #EDE5D8);
+      padding: 1px 6px;
+      border-radius: 99px;
+      min-width: 22px;
+      text-align: center;
+    }
+
+    .sb-item.active .sb-cnt {
+      background: var(--accent-soft, rgba(153, 15, 61, 0.1));
+      color: var(--accent);
+    }
+
+    .sb-foot {
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px solid var(--rule);
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .sb-foot-link {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 8px;
+      border-radius: 6px;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--ink-body);
+      text-decoration: none;
+      border: 1px solid var(--rule);
+      background: var(--surface);
+      transition: border-color 0.14s ease, color 0.14s ease;
+    }
+
+    .sb-foot-link:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .mobile-country-btn {
+      display: none;
+      appearance: none;
+      border: 1px solid var(--accent);
+      background: var(--surface);
+      color: var(--accent);
+      padding: 3px 9px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .sidebar-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 18, 22, 0.45);
+      z-index: 240;
+      backdrop-filter: blur(2px);
+    }
+
+    .sidebar-backdrop.open {
+      display: block;
+    }
+
+    @media (max-width: 1280px) {
+      .cards-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    @media (max-width: 1080px) {
+      .country-sidebar {
+        position: fixed;
+        left: 0;
+        top: 0;
+        bottom: 0;
+        width: 256px;
+        z-index: 250;
+        transform: translateX(-100%);
+        transition: transform 0.2s ease;
+        box-shadow: 0 16px 40px rgba(0, 0, 0, 0.25);
+      }
+      .country-sidebar.open {
+        transform: translateX(0);
+      }
+      .sb-close-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .mobile-country-btn {
+        display: inline-flex;
+      }
+    }
+
+  </style>
+</head>
+<body>
+<div class="site-shell">
+  <aside class="country-sidebar" id="countrySidebar" aria-label="东盟11国切换导航"><div class="sb-head"><div><div class="sb-eyebrow">ASEAN · 11 EMPIRICAL</div><div class="sb-brand">东盟政经终端</div></div><button class="sb-close-btn" id="sidebarCloseBtn" type="button" aria-label="关闭国家菜单">✕</button></div><nav class="sb-nav"><a class="sb-item sb-overview" href="../../../asean/index.html" data-sb-country="asean"><span class="sb-left"><span class="sb-flag">🌏</span><span class="sb-name">东盟全景总览</span></span><span class="sb-right"><span class="sb-cnt" data-sb-count="asean">203</span></span></a><div class="sb-group-label">核心经济体 · ASEAN-6</div><a class="sb-item" href="../../../index.html" data-sb-country="vn"><span class="sb-left"><span class="sb-flag">🇻🇳</span><span class="sb-name">越南</span><span class="sb-code">VN</span></span><span class="sb-right"><span class="sb-shock-dot show" data-sb-shock="vn" title="今日含高冲击事件"></span><span class="sb-cnt" data-sb-count="vn">24</span></span></a><a class="sb-item" href="../../id/index.html" data-sb-country="id"><span class="sb-left"><span class="sb-flag">🇮🇩</span><span class="sb-name">印尼</span><span class="sb-code">ID</span></span><span class="sb-right"><span class="sb-shock-dot" data-sb-shock="id" title="今日含高冲击事件"></span><span class="sb-cnt" data-sb-count="id">24</span></span></a><a class="sb-item" href="../../th/index.html" data-sb-country="th"><span class="sb-left"><span class="sb-flag">🇹🇭</span><span class="sb-name">泰国</span><span class="sb-code">TH</span></span><span class="sb-right"><span class="sb-shock-dot" data-sb-shock="th" title="今日含高冲击事件"></span><span class="sb-cnt" data-sb-count="th">24</span></span></a><a class="sb-item active" href="../index.html" data-sb-country="my"><span class="sb-left"><span class="sb-flag">🇲🇾</span><span class="sb-name">马来西亚</span><span class="sb-code">MY</span></span><span class="sb-right"><span class="sb-shock-dot" data-sb-shock="my" title="今日含高冲击事件"></span><span class="sb-cnt" data-sb-count="my">4</span></span></a><a class="sb-item" href="../../sg/index.html" data-sb-country="sg"><span class="sb-left"><span class="sb-flag">🇸🇬</span><span class="sb-name">新加坡</span><span class="sb-code">SG</span></span><span class="sb-right"><span class="sb-shock-dot" data-sb-shock="sg" title="今日含高冲击事件"></span><span class="sb-cnt" data-sb-count="sg">24</span></span></a><a class="sb-item" href="../../ph/index.html" data-sb-country="ph"><span class="sb-left"><span class="sb-flag">🇵🇭</span><span class="sb-name">菲律宾</span><span class="sb-code">PH</span></span><span class="sb-right"><span class="sb-shock-dot show" data-sb-shock="ph" title="今日含高冲击事件"></span><span class="sb-cnt" data-sb-count="ph">24</span></span></a><div class="sb-group-label">新兴与前沿 · CLMBT</div><a class="sb-item" href="../../kh/index.html" data-sb-country="kh"><span class="sb-left"><span class="sb-flag">🇰🇭</span><span class="sb-name">柬埔寨</span><span class="sb-code">KH</span></span><span class="sb-right"><span class="sb-shock-dot show" data-sb-shock="kh" title="今日含高冲击事件"></span><span class="sb-cnt" data-sb-count="kh">22</span></span></a><a class="sb-item" href="../../la/index.html" data-sb-country="la"><span class="sb-left"><span class="sb-flag">🇱🇦</span><span class="sb-name">老挝</span><span class="sb-code">LA</span></span><span class="sb-right"><span class="sb-shock-dot" data-sb-shock="la" title="今日含高冲击事件"></span><span class="sb-cnt" data-sb-count="la">10</span></span></a><a class="sb-item" href="../../mm/index.html" data-sb-country="mm"><span class="sb-left"><span class="sb-flag">🇲🇲</span><span class="sb-name">缅甸</span><span class="sb-code">MM</span></span><span class="sb-right"><span class="sb-shock-dot show" data-sb-shock="mm" title="今日含高冲击事件"></span><span class="sb-cnt" data-sb-count="mm">17</span></span></a><a class="sb-item" href="../../bn/index.html" data-sb-country="bn"><span class="sb-left"><span class="sb-flag">🇧🇳</span><span class="sb-name">文莱</span><span class="sb-code">BN</span></span><span class="sb-right"><span class="sb-shock-dot" data-sb-shock="bn" title="今日含高冲击事件"></span><span class="sb-cnt" data-sb-count="bn">5</span></span></a><a class="sb-item" href="../../tl/index.html" data-sb-country="tl"><span class="sb-left"><span class="sb-flag">🇹🇱</span><span class="sb-name">东帝汶</span><span class="sb-code">TL</span></span><span class="sb-right"><span class="sb-shock-dot" data-sb-shock="tl" title="今日含高冲击事件"></span><span class="sb-cnt" data-sb-count="tl">5</span></span></a></nav><div class="sb-foot"><a class="sb-foot-link" href="../../../asean/briefing_latest.pdf" download>📄 东盟联合晨报 PDF</a><a class="sb-foot-link" href="../../../asean/asean_events_dataset.csv" download>📊 全东盟面板 CSV</a></div></aside><div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+  <div class="site-main">
+  <div class="market-ribbon" role="region" aria-label="市场汇率与本期概览">
+    <div class="market-ribbon-inner">
+      <button class="mobile-country-btn" id="mobileCountryBtn" type="button">☰ 🇲🇾 马来西亚 ▾</button>
+      <div class="tk-track"><span class="tk-label">OpenER</span><span class="tk-item"><span class="tk-code">USD/MYR</span><span class="tk-val">4.1859</span><span class="tk-chg flat">+0.00%</span></span><span class="tk-sep">·</span><span class="tk-item"><span class="tk-code">CNY/MYR</span><span class="tk-val">0.6266</span><span class="tk-chg flat">+0.00%</span></span><span class="tk-sep">·</span><span class="tk-item"><span class="tk-code">EUR/MYR</span><span class="tk-val">4.5311</span><span class="tk-chg flat">+0.00%</span></span><span class="tk-sep">·</span><span class="tk-item"><span class="tk-code">JPY/MYR</span><span class="tk-val">0.0260</span><span class="tk-chg flat">+0.00%</span></span><a class="tk-csv" href="../fx_rates.csv" download title="下载日度汇率序列 CSV">下载汇率</a></div>
+      <div class="ribbon-stats">
+        <span>今日精选 <strong>4</strong></span>
+        <span>高冲击 <strong class="accent-num">0</strong></span>
+        <span>沉淀底表 <strong>145</strong></span>
+        <span>信源 <strong>18/18</strong></span>
+      </div>
+    </div>
+  </div>
+
+  <header class="masthead">
+    <div class="masthead-util">
+      <div class="edition-date">
+        <span class="live-dot" aria-hidden="true"></span>
+        <span>2026年12月6日 星期日</span>
+        <span>·</span>
+        <span>更新于 02:36 (UTC+8)</span>
+      </div>
+      <div class="util-actions">
+        <a class="util-btn util-btn-accent" href="2026-12-06.pdf" download="马来西亚政经简报_2026-12-06.pdf" title="下载单页 A4 极简早报 PDF（与极简早报一致）">⬇ 下载当期 PDF</a>
+        <a class="util-btn" href="../archive/index.html">往期存档</a>
+        <button class="util-btn" id="copyMdBtn" type="button">复制简报</button>
+        <button class="util-btn" id="downloadCsvBtn" type="button">导出底表 CSV</button>
+        <button class="util-btn" id="refreshBtn" type="button">立即刷新</button>
+        <button class="util-btn" id="themeToggleBtn" type="button" aria-label="切换深浅色主题">☾ 深色</button>
+      </div>
+    </div>
+
+    <div class="masthead-title-block">
+      <div class="brand-eyebrow">MALAYSIA DAILY BRIEFING</div>
+      <h1 class="brand-title">马来西亚国别动态每日简报</h1>
+      <p class="brand-sub">覆盖政治、经济、文化、社会、生态、对外外交与军事七大维度的马来西亚每日精选动态</p>
+    </div>
+  </header>
+
+  <nav class="section-nav-wrap" aria-label="研究维度与视图切换">
+    <div class="section-nav">
+      <div class="sec-tabs" id="catTabs">
+        <button class="sec-tab active" data-cat="all" type="button">全部 <span class="tab-cnt">4</span></button>
+          <button class="sec-tab" data-cat="politics" type="button">政治 <span class="tab-cnt">0</span></button>
+          <button class="sec-tab" data-cat="economy" type="button">经济 <span class="tab-cnt">1</span></button>
+          <button class="sec-tab" data-cat="culture" type="button">文化 <span class="tab-cnt">0</span></button>
+          <button class="sec-tab" data-cat="society" type="button">社会 <span class="tab-cnt">3</span></button>
+          <button class="sec-tab" data-cat="ecology" type="button">生态 <span class="tab-cnt">0</span></button>
+          <button class="sec-tab" data-cat="diplomacy" type="button">对外外交 <span class="tab-cnt">0</span></button>
+          <button class="sec-tab" data-cat="military" type="button">军事 <span class="tab-cnt">0</span></button>
+      </div>
+      <div class="nav-controls">
+        <button class="shock-toggle" id="shockOnlyBtn" type="button">⚡ 高冲击 (0)</button>
+        <input class="search-box" id="searchInput" type="search" placeholder="搜政治、经济、外交、防务、民生…" aria-label="搜索简报" />
+        <div class="view-switch" role="group" aria-label="视图切换">
+          <button class="view-btn active" data-view="grid" type="button">上图卡片</button>
+          <button class="view-btn" data-view="split" type="button">左图列表</button>
+          <button class="view-btn" data-view="brief" type="button">极简早报</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="snapshot-banner">历史存档期次：<strong>2026-12-06</strong> · <a href="../index.html">返回最新一期简报 →</a></div>
+    <section id="feedContainer"></section>
+
+    <footer class="page-footer">
+      <div class="footer-top">
+        <div>仅供内部研究参考 · 新闻内容与配图版权归原媒体所有</div>
+        <div class="tabular">AI 中文实证提炼 · 信源连通 18/18 · v2.1.0</div>
+      </div>
+      <div class="footer-sources" id="sourceStatus"></div>
+    </footer>
+  </main>
+  </div>
+</div>
+
+  <div class="reader-backdrop" id="readerModal" role="dialog" aria-modal="true" aria-labelledby="readerTitle">
+    <div class="reader-sheet">
+      <div class="reader-head">
+        <div class="reader-head-meta" id="readerMeta"></div>
+        <div class="reader-head-actions">
+          <button class="util-btn" id="readerPrevBtn" type="button">← 上一篇</button>
+          <button class="util-btn" id="readerNextBtn" type="button">下一篇 →</button>
+          <button class="util-btn util-btn-accent" id="readerCloseBtn" type="button" aria-label="关闭阅读窗">✕ 关闭</button>
+        </div>
+      </div>
+      <div class="reader-scroll" id="readerBody"></div>
+      <div class="reader-foot" id="readerFoot"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    const ARTICLES = [{"id": "d48bd0b849f70b18", "category": "society", "category_label": "社会", "category_full": "社会：教育、医疗、民生与公共安全", "category_kicker": "SOCIETY, LIVELIHOOD & SAFETY", "title": "马来西亚人口与家庭发展局成立60周年", "raw_title": "General : Six Decades Of NPFDB: Driving Family Well-Being Agenda Across Generations", "summary": "马来西亚人口与家庭发展局自1966年成立以来，已成为解决人口结构变化和家庭福祉的关键机构。", "body_text": "KUALA LUMPUR, Dec 5 (Bernama) -- Six decades after its establishment, the National Population and Family Development Board (NPFDB) remains one of the key institutions in addressing changes in the country’s population landscape, particularly in ensuring the continued well-being of families.\n\nIts chairman Datuk Seri Rohani Abdul Karim said the agency’s importance had become increasingly evident in addressing demographic transitions and growing population challenges, which were far more complex than the scope of its role when it was first established under the National Population and Family Development Act 1966 (Act 352).\n\n“When we talk about NPFDB reaching the age of 60, we are actually talking about the continuity of the country’s social and demographic development.\n\n“Since Act 352 was enacted in 1966, NPFDB has been more than just an agency providing services; it has also played a role in planning for the well-being of families and the population of Malaysia,” she said in her speech at the NPFDB Six-Decade Aspirations Ceremony at Dewan Perdana Felda here today.\n\nAlso present were Women, Family and Community Development Ministry Deputy Secretary-General (Management) Datuk Ruziah Shafei and NPFDB Director-General Datuk Abdul Shukur Abdullah.\n\nRohani said various initiatives and policies implemented since the agency’s establishment had laid an important foundation for the country’s social development, with the family institution remaining the cornerstone of societal and national stability.\n\nAs such, she said NPFDB continued to be entrusted with leading the implementation of the National Family Love Policy for the 2026-2030 period, which was launched by Prime Minister Datuk Seri Anwar Ibrahim on Feb 14.\n\n“This policy will serve as a clear reference and a holistic, long-term guide, developed through a life-cycle approach to ensure the well-being of Malaysians continues to be addressed and safeguarded, from before a family is formed until its members reach their golden years,” she said.\n\nMeanwhile, Abdul Shukur said NPFDB’s greatest achievements since its establishment lay not merely in physical development or the expansion of services, but also in its contributions towards improving the well-being of families in the country.\n\nRecalling NPFDB’s establishment on June 10, 1966, he said the institution’s initial mandate focused on family planning before amendments to Act 352 in 1984 expanded its responsibilities to include population issues and family development.\n\n“From its initial focus on fertility and reproductive health, NPFDB has continued to evolve to encompass family education, youth development and population research in line with changing times and the needs of society,” he said.\n\nAbdul Shukur said NPFDB had also recorded various achievements at the international level, including Malaysia’s successful re-election to the United Nations Commission on Population and Development for the 2026-2030 term as a representative of the Asia-Pacific region.\n\n“All these achievements are the result of teamwork and the continued commitment of all NPFDB personnel, from the pioneering generation to the present, in carrying out their responsibility to serve fa", "body_zh": "吉隆坡，2022年12月5日（Bernama）——自成立以来的60年里，国家人口与家庭发展局（NPFDB）一直是应对国家人口格局变化的关键机构，特别是在确保家庭持续福祉方面发挥了重要作用。\n\n该局主席丹斯里斯里罗哈尼·阿卜杜勒·卡里姆表示，该机构在应对人口转变和日益复杂的增长人口挑战方面的重要性越来越明显，这些挑战远远超出了1966年（第352号法令）颁布时其角色的范围。\n\n“当我们谈论NPFDB达到60岁的时候，实际上是在谈论国家社会和人口发展的连续性。”\n\n“自1966年颁布第352号法令以来，NPFDB不仅是一个提供服务的机构，它还在为家庭福祉和马来西亚的人口规划方面发挥了作用，”她在今天在德万佩拉达费尔达举行的NPFDB六十周年愿景仪式上发表讲话时表示。\n\n出席仪式的还有妇女、家庭与社区发展部副部长（管理）丹斯里鲁兹亚·沙菲和国家人口与家庭发展局总局长丹斯里阿卜杜勒·舒库尔·阿卜杜拉。\n\n罗哈尼表示，自该局成立以来实施的各种倡议和政策为国家社会发展奠定了重要基础，家庭机构仍然是社会和国家稳定的核心。\n\n因此，她说，人口与家庭发展局将继续负责实施2026-2030年的国家家庭之爱政策，该政策于2月14日由总理安瓦尔·易卜拉欣（Datuk Seri Anwar Ibrahim）启动。\n\n“这项政策将作为明确的参考和全面的长期指南，通过生命周期方法制定，以确保马来西亚人的福祉能够得到持续的关注和保护，从家庭形成之前到家庭成员达到黄金年龄。”她说道。\n\n与此同时，阿卜杜勒·舒库尔表示，自人口与家庭发展局成立以来，其最大的成就不仅在于物理发展或服务的扩展，还在于其在提高国家家庭福祉方面所做的贡献。\n\n回忆起该机构于1966年6月10日成立，他说，该机构最初的职责集中在计划生育上，直到1984年对第352号法案进行修正后，其职责扩展到包括人口问题和家庭发展。\n\n“从最初的生育和生殖健康重点，人口与家庭发展局一直致力于根据时代的变化和社会的需求，不断扩展其职责，涵盖家庭教育、青年发展和人口研究等领域。”他说道。\n\n阿卜杜勒·舒库尔还表示，人口与家庭发展局在国际层面也取得了多项成就，包括马来西亚成功当选为亚太地区代表，连任2026-2030年联合国人口与发展委员会成员。", "detail_points": ["马来西亚人口与家庭发展局成立60周年，强调其在社会和人口发展中的持续作用，特别是在家庭福祉和人口规划方面。", "该局自1966年成立以来，已从单一服务提供者转变为全面的社会和人口发展规划者。", "安瓦尔·易卜拉欣总理宣布了2026-2030年的国家家庭爱政策。"], "image_url": "../images/d48bd0b849f70b18.jpg", "source_name": "马新社 Bernama（英文）", "lang": "en", "url": "http://www.bernama.com/en/news.php?id=2644342", "direct_url": "http://www.bernama.com/en/news.php?id=2644342", "published_at": "2026-12-05T18:31:01.163286+00:00", "published_display": "12-06 02:31", "event_date": "2026-12-06", "importance": 4, "shock_level": "medium", "sentiment": "neutral", "sentiment_score": 0.5, "policy_flag": true, "entities": ["National Population and Family Development Board (NPFDB)"], "tags": ["National Population and Family Development Board (NPFDB)"], "processed_mode": "llm", "summary_basis": "fulltext", "source_count": 1, "related_sources": [{"source_name": "马新社 Bernama（英文）", "url": "http://www.bernama.com/en/news.php?id=2644342"}]}, {"id": "82278abc27eee0e4", "category": "society", "category_label": "社会", "category_full": "社会：教育、医疗、民生与公共安全", "category_kicker": "SOCIETY, LIVELIHOOD & SAFETY", "title": "民主行动党呼吁扩大沙巴免费高等教育计划", "raw_title": "Politics : DAP Calls For Wider Coverage Of Sarawak Free Education Scheme", "summary": "民主行动党呼吁扩大沙巴免费高等教育计划，覆盖更多学生，目前仅涵盖四所大学的64个本科课程。", "body_text": "KUCHING, Dec 5 (Bernama) -- The Democratic Action Party (DAP) has called on the Gabungan Parti Sarawak (GPS) government to expand the Free Tertiary Education Scheme (FTES) to benefit more Sarawakian students.\n\nSarawak DAP chairman Chong Chieng Jen said the party supported the initiative but believed its coverage should extend beyond the four institutions currently included.\n\nThey are Swinburne University of Technology Sarawak Campus, Curtin University Malaysia, Universiti Teknologi Sarawak (UTS) and i-CATS University College.\n\nHe said the scheme currently covered only 64 undergraduate degree programmes at the four institutions, leaving out Sarawakian students pursuing their studies at other public and private universities.\n\n“The description of the scheme as free education has led the public to believe that all Sarawakian students are eligible, when in reality many are not,” he said at a DAP ceramah in Batu Kawah tonight. Chong is also the party's candidate for the Kota Sentosa state seat.\n\nMeanwhile, DAP candidate for the Pending state seat Violet Yong said the scheme should be extended to all Sarawakian students, regardless of their courses or the institutions they attend, including public and private universities nationwide.\n\nApart from Chong and Yong, DAP is fielding 12 other candidates in the 13th Sarawak state election, including Lim Nee Kon (Opar), Michael Kong Feng Nian (Padungan), Dr Kelvin Yii Lee Wuen (Batu Lintang), Soo Tien Ren (Batu Kitang) and Sim Kiat Leng (Batu Kawah).\n\nIn Sibu, its candidates are Chiew Sung Ngie (Bukit Assek), wsaz7) and Irene Wong Lee Ting (Pelawan), while in Miri, the party is contesting Pujut through Voon Kai Foo and Senadin through Alan Ling Sie Kiong.\n\nIts other candidates are Chiew Chan Yew for Tanjong Batu in Bintulu and Roderick Wong Siew Lead for Meradong in Sarikei.\n\nPolling day is scheduled for Dec 12, with early voting on Dec 8.\n\nFor the latest updates on the 13th Sarawak state election, visit https://election.bernama.com/prn/sarawak/2026/ .", "body_zh": "古晋，12月5日（Bernama）——民主行动党呼吁加邦党沙巴联盟（GPS）政府扩大免费高等教育计划（FTES），惠及更多沙巴学生。\n\n沙巴民主行动党主席钟顺兴表示，该党支持这一举措，但认为其覆盖范围应超出目前包括的四所机构。\n\n这四所机构分别是斯威本科技大学沙巴校区、马来西亚 Curtin 大学、沙巴科技大学（UTS）和 i-CATS 大学学院。\n\n他表示，该计划目前仅涵盖四所机构中的64个本科课程，未能涵盖在其他公立和私立大学求学的沙巴学生。\n\n“将该计划描述为免费教育，导致公众误以为所有沙巴学生都符合条件，实际上并非如此，”他在今晚于巴图卡瓦举行的民主行动党演讲中表示。钟顺兴也是该党哥打森诺亚州席候选人。\n\n与此同时，全国范围内的待定州席民主行动党候选人伍洁仪表示，该计划应惠及所有沙巴学生，无论他们就读的专业或所在机构，包括全国的公立和私立大学。\n\n除了钟万学和杨志勇之外，民主行动党还在沙巴第13届沙巴州选举中提名了12名其他候选人，包括林利康（奥帕尔）、孔明芳（帕杜冈）、Kelvin Yii Lee Wuen（巴图林荡）、苏添仁（巴图基荡）和Sim Kiat Leng（巴图卡瓦）。\n\n在斯里巴加湾市，其候选人为Chiew Sung Ngie（巴克士阿塞克）和Irene Wong Lee Ting（佩洛万），而在美里，该党正通过Voon Kai Foo争夺普朱特，通过Alan Ling Sie Kiong争夺森达因。\n\n其他候选人包括Chiew Chan Yew（丁加卢）和Roderick Wong Siew Lead（萨里凯的梅拉东）。\n\n选举日定于12月12日，提前投票将于12月8日进行。\n\n有关第13届沙巴州选举的最新消息，请访问https://election.bernama.com/prn/sarawak/2026/ 。", "detail_points": ["民主行动党呼吁扩大沙巴州免费高等教育计划，认为目前仅覆盖四所大学的64个学位课程不足以惠及所有学生。", "该党主张将计划扩展至所有沙巴学生，不论其就读的课程或学校。", "民主行动党在沙巴州13届州选举中提名了12名候选人。"], "image_url": "../images/82278abc27eee0e4.jpg", "source_name": "马新社 Bernama（英文）", "lang": "en", "url": "http://www.bernama.com/en/news.php?id=2644345", "direct_url": "http://www.bernama.com/en/news.php?id=2644345", "published_at": "2026-12-05T18:31:01.163187+00:00", "published_display": "12-06 02:31", "event_date": "2026-12-06", "importance": 4, "shock_level": "medium", "sentiment": "positive", "sentiment_score": 0.7, "policy_flag": true, "entities": ["Democratic Action Party (DAP)"], "tags": ["Democratic Action Party (DAP)"], "processed_mode": "llm", "summary_basis": "fulltext", "source_count": 1, "related_sources": [{"source_name": "马新社 Bernama（英文）", "url": "http://www.bernama.com/en/news.php?id=2644345"}]}, {"id": "6c817f92769b4abe", "category": "society", "category_label": "社会", "category_full": "社会：教育、医疗、民生与公共安全", "category_kicker": "SOCIETY, LIVELIHOOD & SAFETY", "title": "GPS政府承诺继续监督项目，确保不落一人", "raw_title": "Sport : GPS-led Govt Will Continue Monitoring Projects, Ensure No One Left Behind - Uggah", "summary": "GPS政府承诺继续监督所有发展项目，确保受益社区获得预期利益。", "body_text": "SIBU, Dec 5 (Bernama) -- The Gabungan Parti Sarawak (GPS)-led state government will continuously monitor all development programmes to ensure targeted communities reap the intended benefits, in line with its core principle that no Sarawakian is left behind.\n\nSarawak Deputy Premier Datuk Amar Douglas Uggah Embas said meticulous planning and strict delivery oversight are vital in addressing unresolved infrastructure issues in rural and interior areas.\n\nHe stressed that should the government be given a fresh mandate to lead the state after the 13th Sarawak State Election, it will proactively investigate and rectify the root cause of any project that fails to achieve its intended impact.\n\n\"GPS's policy is that no one is to be left behind. With that policy, we will always monitor all our programmes to make sure the beneficiaries truly benefit from them. If not, we will find out why, especially in the interior areas,\" he told reporters during a campaign trail stop at Rumah Benson Handai, Nanga Tutus near here today.\n\nAlso present was GPS candidate for Bawang Assan seat Kevin Kor Jie and Political Secretary to Premier of Sarawak, Romeo Christopher Tegong.\n\nUggah, who is also Minister for Infrastructure and Port Development, cited the state's aggressive push for last-mile rural road connectivity as an example of GPS's detailed, data-driven approach to infrastructure development.\n\n\"We have completed mapping exercises using drones, so we know where these routes are, we know their quality, and we understand what it takes to improve them.\n\n\"We will do what we can to build up a robust system of monitoring to ensure the delivery of services reaches each and every corner of Sarawak,\" he said.\n\nCommenting on the ongoing state election campaign, Uggah expressed strong satisfaction with the performance of the GPS election machinery across all 82 constituencies, noting that party workers have been working tirelessly on the ground.\n\nBuoyed by positive voter feedback, he voiced full confidence in the coalition’s ability to secure a clean sweep of all 82 seats.\n\nHowever, Uggah reiterated that the party machinery must avoid complacency and maintain its momentum right until campaigning officially ends at midnight before polling day on Dec 12, echoing the party leadership's reminder not to let up and to \"continue working hard” until the final hour.\n\nFor the latest updates on the 13th Sarawak state election, visit https://election.bernama.com/prn/sarawak/2026/ .", "body_zh": "沙捞越州首府斯布，2022年12月5日（Bernama）——由加邦党沙捞越州联盟（GPS）领导的州政府将持续监督所有发展项目，确保目标社区能够获得预期的利益，这与其核心原则——不让任何沙捞越人掉队——保持一致。\n\n沙捞越副首席部长道格拉斯·乌加·埃姆巴斯阁下表示，细致的规划和严格的执行监督对于解决农村和内陆地区未解决的基础设施问题至关重要。\n\n他强调，如果在第13届沙捞越州选举后，政府获得新的授权继续领导该州，将主动调查并纠正任何未能实现预期影响的项目的根本原因。\n\n\"GPS的政策是不让任何人掉队。根据这一政策，我们将始终监督所有我们的项目，确保受益者真正从中受益。如果没有，我们将找出原因，尤其是在内陆地区，\"他在今天在附近纳加图图斯的本森手大屋竞选活动中对记者说。\n\n陪同出席的还有巴旺阿萨恩选区的GPS候选人柯杰和沙捞越首席部长政治秘书莱莫·克里斯托弗·特贡。\n\n乌加阁下也是基础设施和港口发展部长，他以该州在推进最后一公里农村道路连接方面所采取的积极措施为例，展示了GPS在基础设施发展方面详细的数据驱动方法。\n\n“我们已经完成了使用无人机进行的测绘工作，因此我们知道这些路线在哪里，它们的质量如何，也了解如何改善它们。”\n\n\"我们将尽一切努力建立一个强大的监控系统，确保服务的交付能够覆盖沙捞越的每一个角落，”他说。\n\n谈到正在进行的州选举竞选活动，乌加表示，他对GPS选举机器人的表现感到非常满意，指出各选区的党派工作人员一直在不懈努力。\n\n受到积极选民反馈的鼓舞，他表达了对联盟能够在所有82个议席中取得全胜的信心。\n\n然而，乌加重申，党派机器必须避免自满，直到12月12日投票日当天午夜竞选活动正式结束前都要保持势头，他引用了党领导层的提醒，即“直到最后一刻都要继续努力工作”。\n\n有关第13届沙捞越州选举的最新信息，请访问 https://election.bernama.com/prn/sarawak/2026/ 。", "detail_points": ["GPS政府承诺在13届沙巴州选举后继续监督所有发展项目，确保不遗漏任何社区受益。", "政府将通过无人机测绘等手段详细规划基础设施项目，确保服务覆盖每个角落。", "GPS选举机器在所有82个选区表现出色，党工们正努力争取全胜。"], "image_url": "../images/6c817f92769b4abe.jpg", "source_name": "马新社 Bernama（英文）", "lang": "en", "url": "http://www.bernama.com/en/news.php?id=2644337", "direct_url": "http://www.bernama.com/en/news.php?id=2644337", "published_at": "2026-12-05T18:31:01.163376+00:00", "published_display": "12-06 02:31", "event_date": "2026-12-06", "importance": 3, "shock_level": "medium", "sentiment": "positive", "sentiment_score": 0.3, "policy_flag": true, "entities": ["GPS", "Douglas Uggah Embas"], "tags": ["GPS", "Douglas Uggah Embas"], "processed_mode": "llm", "summary_basis": "fulltext", "source_count": 1, "related_sources": [{"source_name": "马新社 Bernama（英文）", "url": "http://www.bernama.com/en/news.php?id=2644337"}]}, {"id": "58b7b1b5c7f55680", "category": "economy", "category_label": "经济", "category_full": "经济：发展、产业、财税、金融与贸易", "category_kicker": "ECONOMY, FINANCE & TRADE", "title": "马来西亚机构规划QNV 2030六大产业支持", "raw_title": "Malaysia agency maps 6 sectors to support QNV 2030 | Gulf Times", "summary": "马来西亚机构规划QNV 2030六大产业支持，但具体内容未详述。", "body_text": "Malaysia is positioning its manufacturing and services supply chain across 11 core industries to support six priority development areas under the Qatar National Vision 2030, according to the Malaysia External Trade Development Corporation (MATRADE).\n\nDelivering a presentation at the ‘Malaysia-Qatar Strategic Trade and Investment Opportunities’ roundtable in Doha, MATRADE Dubai Office Trade Commissioner Badrul Hisham Hilal said the two economies “complement rather than compete with each other.”\n\n“Qatar and Malaysia complement each other; we are not competitors. Malaysia’s strengths align with Qatar’s priorities under Qatar National Vision 2030, while Qatar has the energy, materials, and capital that Malaysia needs,” Hilal said.\n\nAccording to an opportunity map presented by Hilal, MATRADE paired six Qatari national priorities with specific Malaysian export and investment capabilities. In food security, Malaysia may supply edible oils, processed and frozen foods, and food-processing expertise.\n\nOn world-class healthcare, Hilal said Malaysia is a prime source for medical gloves, medical devices, and halal pharmaceuticals, while in infrastructure and industry, the Southeast Asian nation can deliver building materials, industrial machinery, and oil and gas services.\n\nIn digital transformation and AI, Malaysia has expertise in supplying electronics and Information and Communications Technology (ICT) services, Hilal pointed out, as well as in hospitality and lifestyle by offering contract furniture, halal cosmetics, and modest fashion. Hilal also highlighted Malaysia’s proficiency in investment and finance: Facilitating sukuk issuance, Islamic trade finance, and an operational base in ASEAN.\n\nHilal outlined 11 key sectors where Malaysia holds established industrial strengths, supported by major corporate players. These include semiconductors and electronics, halal economy, food security and agri-commodities, Islamic finance, healthcare and rubber products, construction and industrial supplies, furniture and lifestyle, digital economy, oil, gas and petrochemicals, solar and green technology, and aerospace.\n\nDuring his presentation, Hilal cited Malaysian industry leaders across these sectors, noting that Malaysia accounts for a major share of global medical glove production through firms like Top Glove, while healthcare providers, such as IHH Healthcare operate across 10 countries.\n\nHe also pointed to Malaysian construction firms involved in major regional developments and energy logistics firm MISC Berhad, which delivers liquefied natural gas (LNG) carriers for QatarEnergy.\n\nOn the bilateral exchange front, Hilal noted that Qatar brings LNG, petrochemicals, investment capital, world-class aviation and logistics infrastructure, and access to the GCC and MENA markets. In return, Malaysia offers food and agri-commodities, advanced manufacturing, healthcare supplies, and direct access to ASEAN.\n\n“We want to position Malaysia as a strong partner for Qatari companies, offering access to ASEAN,” Hilal said, echoing remarks made earlier at the event by Malaysian ambassador Faizal Razali.", "body_zh": "马来西亚正将其制造业和服务供应链分布在11个核心行业中，以支持卡塔尔国家愿景2030下的六大优先发展领域，马来西亚外贸发展局（MATRADE）表示。\n\n在多哈举行的‘马来西亚-卡塔尔战略贸易与投资机会’圆桌会议上，MATRADE迪拜办事处贸易专员巴杜尔·希沙姆·希尔尔交付演讲时说，两国‘互补而非竞争’。”，\n\n{'paragraphs_zh': ['希尔尔说：‘卡塔尔和马来西亚互补而非竞争；我们不是竞争对手。马来西亚的优势与卡塔尔国家愿景2030下的优先事项相契合，而卡塔尔则拥有马来西亚所需的能源、材料和资本。’'], \"马来西亚外贸发展局（MATRADE）贸易专员希尔尔在展示的一份机会地图中，将卡塔尔的六大国家优先事项与马来西亚的出口和投资能力进行了配对。在食品安全方面，马来西亚可能供应食用油、加工和冷冻食品以及食品加工技术。在世界级医疗保健方面，希尔尔表示，马来西亚是医疗手套、医疗设备和清真药品的主要来源，而在基础设施和工业方面，东南亚国家可以提供建筑材料、工业机械和油气服务。在数字化转型和人工智能方面，希尔尔指出，马来西亚在供应电子和信息技术（ICT）服务方面具有专长，同时在酒店业和生活方式方面提供合同家具、清真化妆品和简约时尚。希尔尔还强调了马来西亚在投资和金融方面的专长：促进伊斯兰债券发行、伊斯兰贸易融资以及在东盟设立运营基地。']}]}<tool_call>\\nuser\\n请将上述内容中的“Qatar National Vision 2030”翻译为“卡塔尔国家愿景2030”。重新生成正确的JSON格式输出。保持原有的分段。注意专有名词的统一。{\": '马来西亚机构规划QNV 2030六大产业支持', 'paragraphs': ['Malaysia is positioning its manufacturing and services supply chain across 11 core industries to support six priority development areas under the Qatar National Vision 2030, according to the Malaysia External Trade Development Corporation (MATRADE).', 'Delivering a presentation at the ‘Malaysia-Qatar Strategic Trade and Investment Opportunities’ roundtable in Doha, MATRADE Dubai Office Trade Commissioner Badrul Hisham Hilal said the two economies “complement rather than compete with each other.”', '“Qatar and Malaysia complement each other; we are not competitors. Malaysia’s strengths align with Qatar’s priorities under Qatar National Vision 2030, while Qatar has the energy, materials, and capital that Malaysia needs,” Hilal said.', 'According to an opportunity map presented by Hilal, MATRADE paired six Qatari national priorities with specific Malaysian export and investment capabilities. In food security, Malaysia may supply edible oils, processed and frozen foods, and food-processing expertise.', 'On world-class healthcare, Hilal said Malaysia is a prime source for medical gloves, medical devices, and halal pharmaceuticals, while in infrastructure and industry, the Southeast Asian nation can deliver building materials, industrial machinery, and oil and gas services.', 'In digital transformation and AI, Malaysia has expertise in supplying electronics and Information and Communications Technology (ICT) services, Hilal pointed out, as well as in hospitality and lifestyle by offering contract furniture, halal cosmetics, and modest fashion. Hilal also highlighted Malaysia’s proficiency in investment and finance: Facilitating sukuk issuance, Islamic trade finance, and an operational base in ASEAN.']}\n\n希拉尔概述了马来西亚在11个关键领域拥有已建立的工业优势，这些领域由主要企业支持。这些领域包括半导体和电子产品、清真经济、食品安全和农产品、伊斯兰金融、医疗保健和橡胶制品，建筑和工业供应、家具和生活方式、数字经济、石油、天然气和石油化工、太阳能和绿色技术，以及航空航天产业。\n\n在介绍这些领域时，希拉尔提到了这些行业的马来西亚行业领导者，指出马来西亚通过Top Glove等公司在全球医疗手套生产中占有重要份额，而IHH Healthcare等医疗保健提供商则在10个国家运营。\n\n他还提到了参与重大区域发展和能源物流的马来西亚建筑公司，以及为卡塔尔能源公司提供液化天然气（LNG）运输船的MISC Berhad。\n\n在双边交流方面，希拉尔指出，卡塔尔带来了液化天然气、石油化工产品、投资资本、世界级的航空和物流基础设施，以及进入海湾合作委员会（GCC）和中东及北非（MENA）市场的渠道。作为回报，马来西亚提供了食品和农产品、先进制造业、医疗保健用品以及直接进入东盟的渠道。\n\n“我们希望将马来西亚定位为卡塔尔公司的强大合作伙伴，提供进入东盟的渠道，”希拉尔说，这与活动上早些时候马来西亚大使法伊兹·拉扎利的发言相呼应。", "detail_points": ["马来西亚将11个核心行业定位为六大优先发展领域的支持产业，以配合卡塔尔国家愿景2030计划。", "马来西亚在食品、医疗、基础设施、数字转型、投资和金融等领域与卡塔尔互补。", "马来西亚在半导体、电子、清真经济、食品和农业商品、医疗和橡胶产品、建筑和工业供应、数字经济、石油、天然气和石油化工、太阳能和绿色技术、航空航天等领域具有优势。", "马来西亚行业领导者在上述领域发挥重要作用。"], "image_url": "../images/58b7b1b5c7f55680.jpg", "source_name": "Gulf Times", "lang": "en", "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQN1huNGkxLS1hWTdYVkQyRml2SEMzeGxtczBPTkJUS1dzUmt4NWZSbUM1QkxkeWtMTUt4dVYzZWJEVWJnaTR1SERUUmp0N29UWUdCd1RZRzB0VGJWZk8ybWtrT085dC11LUw1bEZMQWt5elRQOGlzQ25oX0UtUzlFWExDYzhLOG5idGpCY2JvRDk1a3FkYTBaZFJ6VFB6cmxLVnZz0gGoAUFVX3lxTE42amVkamF6Qi1RWE1uSlNvMWtLQlVUX2tuelFaZGd1WHpiWWhFNmdFcFJzWkpBSU9qMF8zMG1QWVZ5aXFIOVpDWkpIa1NzbXBxbUxjWDZQTXYtbTJETkc3d3NNdkdmaERZanRySUJXNXZQSDZsOXlHdzc3SDZlX3ZUZnNycWI0ZmxrY3hiempfQjBhRmtOUW9TRXkyNEFMV0ZHYVQwMGtFdQ?oc=5", "direct_url": "https://www.gulf-times.com/article/739565/business/malaysia-agency-maps-6-sectors-to-support-qnv-2030", "published_at": "2026-12-05T17:55:00+00:00", "published_display": "12-06 01:55", "event_date": "2026-12-06", "importance": 3, "shock_level": "medium", "sentiment": "neutral", "sentiment_score": 0.3, "policy_flag": true, "entities": ["QNV 2030"], "tags": ["QNV 2030"], "processed_mode": "llm", "summary_basis": "fulltext", "source_count": 1, "related_sources": [{"source_name": "Gulf Times", "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQN1huNGkxLS1hWTdYVkQyRml2SEMzeGxtczBPTkJUS1dzUmt4NWZSbUM1QkxkeWtMTUt4dVYzZWJEVWJnaTR1SERUUmp0N29UWUdCd1RZRzB0VGJWZk8ybWtrT085dC11LUw1bEZMQWt5elRQOGlzQ25oX0UtUzlFWExDYzhLOG5idGpCY2JvRDk1a3FkYTBaZFJ6VFB6cmxLVnZz0gGoAUFVX3lxTE42amVkamF6Qi1RWE1uSlNvMWtLQlVUX2tuelFaZGd1WHpiWWhFNmdFcFJzWkpBSU9qMF8zMG1QWVZ5aXFIOVpDWkpIa1NzbXBxbUxjWDZQTXYtbTJETkc3d3NNdkdmaERZanRySUJXNXZQSDZsOXlHdzc3SDZlX3ZUZnNycWI0ZmxrY3hiempfQjBhRmtOUW9TRXkyNEFMV0ZHYVQwMGtFdQ?oc=5"}]}];
+    const SOURCES = [{"id": "fmt_biz", "name": "FMT Business", "lang": "en", "count": 16, "error": null}, {"id": "fmt_nation", "name": "FMT Nation", "lang": "en", "count": 15, "error": null}, {"id": "malaymail_my", "name": "Malay Mail 国内政经", "lang": "en", "count": 16, "error": null}, {"id": "malaymail_money", "name": "Malay Mail 财经", "lang": "en", "count": 16, "error": null}, {"id": "gnews_zh_finance", "name": "中文大马政经快讯", "lang": "zh", "count": 7, "error": null}, {"id": "bing_trade", "name": "半导体、数据中心与关税（Bing）", "lang": "en", "count": 12, "error": null}, {"id": "gnews_en_intl", "name": "国际外媒大马政经", "lang": "en", "count": 1, "error": null}, {"id": "gnews_en_policy", "name": "大马央行与政策线索", "lang": "en", "count": 9, "error": null}, {"id": "bing_official", "name": "大马官方机构（BNM/财政部/MITI/MIDA/Bursa）", "lang": "en", "count": 10, "error": null}, {"id": "gnews_en_politics", "name": "大马政局与反贪观察", "lang": "en", "count": 16, "error": null}, {"id": "gnews_en_trade", "name": "大马芯片、柔新特区与关税", "lang": "en", "count": 16, "error": null}, {"id": "gnews_en_credit", "name": "大马银行与企业信用", "lang": "en", "count": 12, "error": null}, {"id": "bing_policy", "name": "央行与财税监管（Bing）", "lang": "en", "count": 8, "error": null}, {"id": "bing_macro", "name": "宏观与林吉特市场（Bing）", "lang": "en", "count": 11, "error": null}, {"id": "bing_politics", "name": "政局、反贪与GLC（Bing）", "lang": "en", "count": 10, "error": null}, {"id": "bing_credit", "name": "银行、国油与信用（Bing）", "lang": "en", "count": 7, "error": null}, {"id": "bernama_en", "name": "马新社 Bernama（英文）", "lang": "en", "count": 10, "error": null}, {"id": "gnews_en_country_7dim", "name": "马来西亚外交防务与社会生态动态", "lang": "en", "count": 13, "error": null}];
+    const BRIEFING_MD = "# 马来西亚国别动态每日简报 (2026-12-06)\n> 更新时间：2026-12-06 02:36 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 4 条（高冲击候选 0 条）\n\n## 2. 经济：发展、产业、财税、金融与贸易（1 条）\n\n1. **马来西亚机构规划QNV 2030六大产业支持**\n   - 马来西亚机构规划QNV 2030六大产业支持，但具体内容未详述。\n   - 来源：Gulf Times（12-06 01:55） | 情绪：中性 | 主体：QNV 2030 | [原文](https://news.google.com/rss/articles/CBMiowFBVV95cUxQN1huNGkxLS1hWTdYVkQyRml2SEMzeGxtczBPTkJUS1dzUmt4NWZSbUM1QkxkeWtMTUt4dVYzZWJEVWJnaTR1SERUUmp0N29UWUdCd1RZRzB0VGJWZk8ybWtrT085dC11LUw1bEZMQWt5elRQOGlzQ25oX0UtUzlFWExDYzhLOG5idGpCY2JvRDk1a3FkYTBaZFJ6VFB6cmxLVnZz0gGoAUFVX3lxTE42amVkamF6Qi1RWE1uSlNvMWtLQlVUX2tuelFaZGd1WHpiWWhFNmdFcFJzWkpBSU9qMF8zMG1QWVZ5aXFIOVpDWkpIa1NzbXBxbUxjWDZQTXYtbTJETkc3d3NNdkdmaERZanRySUJXNXZQSDZsOXlHdzc3SDZlX3ZUZnNycWI0ZmxrY3hiempfQjBhRmtOUW9TRXkyNEFMV0ZHYVQwMGtFdQ?oc=5)\n\n## 4. 社会：教育、医疗、民生与公共安全（3 条）\n\n1. **马来西亚人口与家庭发展局成立60周年**\n   - 马来西亚人口与家庭发展局自1966年成立以来，已成为解决人口结构变化和家庭福祉的关键机构。\n   - 来源：马新社 Bernama（英文）（12-06 02:31） | 情绪：中性 | 主体：National Population and Family Development Board (NPFDB) | [原文](http://www.bernama.com/en/news.php?id=2644342)\n\n2. **民主行动党呼吁扩大沙巴免费高等教育计划**\n   - 民主行动党呼吁扩大沙巴免费高等教育计划，覆盖更多学生，目前仅涵盖四所大学的64个本科课程。\n   - 来源：马新社 Bernama（英文）（12-06 02:31） | 情绪：偏多 | 主体：Democratic Action Party (DAP) | [原文](http://www.bernama.com/en/news.php?id=2644345)\n\n3. **GPS政府承诺继续监督项目，确保不落一人**\n   - GPS政府承诺继续监督所有发展项目，确保受益社区获得预期利益。\n   - 来源：马新社 Bernama（英文）（12-06 02:31） | 情绪：偏多 | 主体：GPS / Douglas Uggah Embas | [原文](http://www.bernama.com/en/news.php?id=2644337)\n";
+    const EVENTS_CSV = "country_code,country_zh,country_en,event_date,published_at_cn,category_code,category_label,shock_level,policy_flag,sentiment,sentiment_score,importance,entities,title,summary,source_name,lang,url,processed_mode\r\nMY,马来西亚,Malaysia,2026-12-06,2026-12-06 02:31:01,society,社会：教育、医疗、民生与公共安全,medium,1,positive,0.3,3,GPS; Douglas Uggah Embas,GPS政府承诺继续监督项目，确保不落一人,GPS政府承诺继续监督所有发展项目，确保受益社区获得预期利益。,马新社 Bernama（英文）,en,http://www.bernama.com/en/news.php?id=2644337,llm\r\nMY,马来西亚,Malaysia,2026-12-06,2026-12-06 02:31:01,society,社会：教育、医疗、民生与公共安全,medium,1,neutral,0.5,4,National Population and Family Development Board (NPFDB),马来西亚人口与家庭发展局成立60周年,马来西亚人口与家庭发展局自1966年成立以来，已成为解决人口结构变化和家庭福祉的关键机构。,马新社 Bernama（英文）,en,http://www.bernama.com/en/news.php?id=2644342,llm\r\nMY,马来西亚,Malaysia,2026-12-06,2026-12-06 02:31:01,society,社会：教育、医疗、民生与公共安全,medium,1,positive,0.7,4,Democratic Action Party (DAP),民主行动党呼吁扩大沙巴免费高等教育计划,民主行动党呼吁扩大沙巴免费高等教育计划，覆盖更多学生，目前仅涵盖四所大学的64个本科课程。,马新社 Bernama（英文）,en,http://www.bernama.com/en/news.php?id=2644345,llm\r\nMY,马来西亚,Malaysia,2026-12-06,2026-12-06 01:55:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.3,3,QNV 2030,马来西亚机构规划QNV 2030六大产业支持,马来西亚机构规划QNV 2030六大产业支持，但具体内容未详述。,Gulf Times,en,https://news.google.com/rss/articles/CBMiowFBVV95cUxQN1huNGkxLS1hWTdYVkQyRml2SEMzeGxtczBPTkJUS1dzUmt4NWZSbUM1QkxkeWtMTUt4dVYzZWJEVWJnaTR1SERUUmp0N29UWUdCd1RZRzB0VGJWZk8ybWtrT085dC11LUw1bEZMQWt5elRQOGlzQ25oX0UtUzlFWExDYzhLOG5idGpCY2JvRDk1a3FkYTBaZFJ6VFB6cmxLVnZz0gGoAUFVX3lxTE42amVkamF6Qi1RWE1uSlNvMWtLQlVUX2tuelFaZGd1WHpiWWhFNmdFcFJzWkpBSU9qMF8zMG1QWVZ5aXFIOVpDWkpIa1NzbXBxbUxjWDZQTXYtbTJETkc3d3NNdkdmaERZanRySUJXNXZQSDZsOXlHdzc3SDZlX3ZUZnNycWI0ZmxrY3hiempfQjBhRmtOUW9TRXkyNEFMV0ZHYVQwMGtFdQ?oc=5,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 22:45:07,politics,政治：党政会议、政策、法治与治理,medium,1,positive,0.8,4,Anwar Ibrahim,安瓦尔应继续担任总理以推进经济改革,安瓦尔应继续担任总理以推进经济改革。,Bernama,en,https://news.google.com/rss/articles/CBMiWkFVX3lxTE1qdWtJbDFGazNhQ0d0NU9Mdy1JS3U1OXA3cW5KVGJKN2pMY1paS2ZaSm9yQlRsZnlyODExQU5nM1pyZkNLcWZnZE5RbFJxMGpjbWNHX2NYZ29yQQ?oc=5,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 22:45:00,politics,政治：党政会议、政策、法治与治理,medium,1,negative,0.3,4,婆罗洲发展局; 丹比尤人全国协会; 丹比尤人社区,婆罗洲发展局与丹比尤人社区就原住民土地权争执,婆罗洲发展局（PBDS）候选人Janin Unggu质疑丹比尤人全国协会（DBNA）在NCR土地文件中的作用，引发与丹比尤人社区的争执。沙捞越副首席部长Awang Tengah Ali Hasan批评PBDS利用土地问题进行政治操作。,FMT Nation,en,https://www.freemalaysiatoday.com/category/nation/2026/12/05/gps-pbds-and-bidayuh-community-tussle-over-native-land-rights,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 22:41:45,culture,文化：文旅、文艺、非遗与体育,low,0,positive,0.5,2,PSN; XplorScience Camp 2026,马来西亚科学中心重启科学营活动,马来西亚科学中心（PSN）重启科学营活动，通过互动学习方式培养青少年对科学、技术与创新的兴趣。,马新社 Bernama（英文）,en,http://www.bernama.com/en/news.php?id=2644305,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 22:41:45,politics,政治：党政会议、政策、法治与治理,low,1,neutral,0.4,2,MCMC; PDRM; SPM,MCMC准备协助PDRM调查SPM试卷泄露,马来西亚通讯与多媒体委员会（MCMC）准备协助皇家马来西亚警察（PDRM）调查SPM试卷泄露事件，提供技术支持。,马新社 Bernama（英文）,en,http://www.bernama.com/en/news.php?id=2644306,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 22:41:45,diplomacy,对外外交：国际交往与双多边合作,low,1,neutral,0.3,2,JD Vance; UAE; Qatar,美国副总统与阿联酋、卡塔尔官员会面讨论伊朗外交,美国副总统JD Vance与阿联酋和卡塔尔官员会面，讨论与伊朗的外交沟通。,马新社 Bernama（英文）,en,http://www.bernama.com/en/news.php?id=2644309,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 22:38:29,politics,政治：党政会议、政策、法治与治理,medium,1,positive,0.5,4,马来西亚; 总理Anwar,马来西亚寻求恢复管理领空，保护国家利益,马来西亚总理Anwar表示，马来西亚正寻求恢复对领空的管理，以保护国家利益。,Ipoh Echo,en,https://news.google.com/rss/articles/CBMixAFBVV95cUxQUkdsTkFlR1Jkam9lcjZfRF9CSzdoWVB2Y0taZUxCRURubU9ZVmotZnRZa3RaZGp5QVFtRm9sNGFEYmJPNzM4UXR4bTk5RWhfYVFiV1M5bm51Q2k4TFZGeTNFaEVZV21HMDMtUkhkcER0cXRuTmJPLXFwTDF5UTZmVTVvMVRGMVozUEVlTjdQU09hN29GU2lIVTJlbnBTVXRmcmNDbXZwT1U2Ykp4MmxqYUNYWXl0aUx5amtYNjhnamdETEd6?oc=5,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 22:23:24,society,社会：教育、医疗、民生与公共安全,low,1,positive,0.6,2,Yakin MADANI; Perak; KPKM,Yakin MADANI计划免费大米缓解霹雳州家庭负担,Yakin MADANI计划免费分发大米，帮助缓解霹雳州家庭因生活成本上涨而增加的经济负担。,马新社 Bernama（英文）,en,http://www.bernama.com/en/news.php?id=2644275,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 22:23:24,economy,经济：发展、产业、财税、金融与贸易,low,0,neutral,0.3,4,ECRL; Kuala Lumpur,东海岸铁路项目售票引发网络抢购热潮,马来西亚东海岸铁路项目（ECRL）售票活动引起广泛关注，许多乘客在网上排队购票，部分人花费了45分钟至超过一小时的时间。,马新社 Bernama（英文）,en,http://www.bernama.com/en/news.php?id=2644276,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 22:23:24,society,社会：教育、医疗、民生与公共安全,low,1,positive,0.5,4,Tabung Kasih@HAWANA; Fahmi Fadzil,911名媒体从业者受益于HAWANA基金,自2023年4月以来，911名全国媒体从业者受益于HAWANA基金，其中包括来自Kelantan的57名受助者。,马新社 Bernama（英文）,en,http://www.bernama.com/en/news.php?id=2644279,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 22:23:24,economy,经济：发展、产业、财税、金融与贸易,low,1,positive,0.6,4,ECRL; Terengganu Batik Entrepreneurs Association,东海岸铁路项目有望提升Terengganu蜡染销售,东海岸铁路项目（ECRL）的启动预计将使Terengganu蜡染销售增长50%，吸引更多游客。,马新社 Bernama（英文）,en,http://www.bernama.com/en/news.php?id=2644286,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 22:23:24,society,社会：教育、医疗、民生与公共安全,low,1,positive,0.7,3,Home Minister; Saifuddin Nasution Ismail; 毒品使用者人数,马来西亚毒品使用者人数下降3.1%,马来西亚毒品使用者人数下降3.1%，具体细节与最新进展请查阅原文报道。,马新社 Bernama（英文）,en,http://www.bernama.com/en/news.php?id=2644301,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 22:17:44,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.7,4,世界银行; IDA; 捐助国,世界银行计划匹配创纪录的1000亿美元资金支持最贫困国家,世界银行计划在每三年一次的捐助国会议上匹配创纪录的1000亿美元资金，用于支持78个最贫困国家。,FMT Business,en,https://www.freemalaysiatoday.com/category/business/2026/12/05/world-bank-aims-to-match-record-us-100bil-funding-round-for-poorest-nations,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 21:47:00,politics,政治：党政会议、政策、法治与治理,low,1,neutral,0.5,3,Awang Tengah; GPS,GPS副首席称民主不需要反对党,GPS副首席Awang Tengah表示，民主不需要反对党，政府后座议员可以监督政府表现，有时甚至更严格。,FMT Nation,en,https://www.freemalaysiatoday.com/category/nation/2026/12/05/democracy-does-not-require-an-opposition-says-gps-deputy-chief,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 21:30:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.7,4,马来西亚石油公司; Bay du Nord项目,马来西亚石油购入Bay du Nord项目，增强离岸项目信心,马来西亚石油公司（Petronas）购入Bay du Nord项目，此举增强了市场对离岸项目的信心。,VOCM,en,https://news.google.com/rss/articles/CBMiS0FVX3lxTE04b09YME9HUVhTRmVkbVpISkptTm1rTk1EYXVjbGFXRjdXZmJHMS1IVk9ISUJyRDdVQ1NmOGhhZU1Id2tuUUd2OV85NA?oc=5,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 21:00:00,society,社会：教育、医疗、民生与公共安全,medium,1,positive,0.5,3,拉查乌镇,拉查乌镇期待泛婆罗洲公路带来的经济机遇,拉查乌镇希望泛婆罗洲公路的建设能提升其经济地位。,Malay Mail 国内政经,en,https://www.malaymail.com/news/malaysia/2026/12/05/stopover-town-big-hopes-sarawaks-lachau-eyes-a-boost-from-the-pan-borneo-highway/246062,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 21:00:00,culture,文化：文旅、文艺、非遗与体育,low,0,positive,0.5,3,沙捞越; 印度社区; 文化遗产,沙捞越印裔如何保持文化遗产,沙捞越印裔如何保持文化遗产，具体细节与最新进展请查阅原文报道。,Malay Mail 国内政经,en,https://www.malaymail.com/news/malaysia/2026/12/05/temples-festivals-tamil-classes-how-sarawaks-5100-indians-keep-their-heritage-alive/246033,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 20:55:00,politics,政治：党政会议、政策、法治与治理,low,1,neutral,0.3,3,扎希德; 沙夫尤丁; Umno,沙夫尤丁称扎希德能应对网络攻击,沙夫尤丁表示，扎希德作为资深政客，能够应对各种批评和攻击，无需担心其能力。,FMT Nation,en,https://www.freemalaysiatoday.com/category/nation/2026/12/05/zahid-can-withstand-online-attacks-says-saifuddin,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 20:46:00,politics,政治：党政会议、政策、法治与治理,medium,1,positive,0.7,4,DAP; Anwar Ibrahim; Nga,DAP部长支持安瓦尔连任以延续改革,DAP部长Nga支持安瓦尔连任，认为在安瓦尔领导下，马来西亚吸引了高附加值产业投资并加强了公共财政，应继续政策连续性和政治稳定性。,FMT Nation,en,https://www.freemalaysiatoday.com/category/nation/2026/12/05/dap-s-nga-backs-anwar-for-second-term-to-continue-reforms,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 20:28:00,society,社会：教育、医疗、民生与公共安全,medium,1,neutral,0.4,3,SPM考试泄题案件; 总检察长办公室,SPM考试泄题嫌疑人将面临指控,马来西亚警方已将SPM考试泄题案件的调查报告提交给总检察长办公室，预计很快将对嫌疑人提起诉讼。,FMT Nation,en,https://www.freemalaysiatoday.com/category/nation/2026/12/05/spm-leak-suspects-expected-to-face-charges-soon,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 20:27:00,society,社会：教育、医疗、民生与公共安全,low,0,positive,0.6,2,ECRL火车票,民众抢购ECRL火车票,民众争相在线购买期待已久的东海岸铁路连接线（ECRL）火车票，许多人花费数小时排队。,Malay Mail 国内政经,en,https://www.malaymail.com/news/malaysia/2026/12/05/not-even-khairul-aming-is-spared-the-virtual-queue-as-malaysians-rush-for-ecrl-tickets/246123,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 20:16:02,society,社会：教育、医疗、民生与公共安全,low,1,positive,0.7,2,沙巴2027年预算,Julita欢迎沙巴2027年预算重点放在福利和医疗,Julita对沙巴2027年预算中强调福利和医疗的重点表示欢迎。,Daily Express Malaysia,en,https://news.google.com/rss/articles/CBMipgFBVV95cUxPSW5UR3NCZTVaaWU0R2pzUGN1Y3M2c1hseEtPUFQ0QVh5N1FqaFR0UW1XcHpNQ05ObUE1aVBHRnU5Z1ZqOWZKbGp4RkJmOVhwZXZFMVZRcWdYemxnY3hJelUtVGQxVUg3YkVPbF9NRDZXRkFidS1zOGRSRTZrWmthRGpMMmNkdDdNU050b2RiM2hSSHNBOVdhcFk5dV9JdVB6RzI3am1n?oc=5,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 20:11:35,economy,经济：发展、产业、财税、金融与贸易,low,0,neutral,0.4,3,电信马石油; 数据中心建设,电信马石油股票和数据中心建设进展受关注,投资者关注电信马石油（Telekom Malaysia）的股票表现及其数据中心建设进展。,Simply Wall St,en,https://news.google.com/rss/articles/CBMi4gFBVV95cUxPS19lemUwOFQ5SzBlVkY0bEZvOEIzYVRiSUpOLVdmT09iMm40cGw3djQ5anJpTGZRV2Y4V0tKWElFdGNNekJ2dVBHamFReDNlMFhJWVd0Zkx3Qm5XSk83Unl6NTdQdGszelp4VkdlM1ZXZHJ3eUxwWkM4WFFiQnVYSklDU2l3Q1hOM2pKbG55NVQ2a1p2Z0puMlhTeUFpUWJGNDJxNERzZzdUTHdVckwzVmNDMXRORTRLMXJ3SDdXZFh5bWdrWmI4SjFWME50Z2R0d1MydlVHNjE3dDdNQ1VyalN30gHiAUFVX3lxTE9LX2V6ZTA4VDlLMGVWRjRsRm84QjNhVGJJSk4tV2ZPT2IybjRwbDd2NDlqcmlMZlFXZjhXS0pYSUV0Y016QnZ1UEdqYVF4M2UwWElZV3RmTHdCbldKTzdSeXo1N1B0azN6WnhWR2UzVldkcnd5THBaQzhYUWJCdVhKSUNTaXdDWE4zakpsbnk1VDZrWnZnSm4yWFN5QWlRYkY0MnE0RHNnN1RMd1VyTDNWY0MxdE5FNEsxcndIN1dkWHltZ2taYjhKMVYwTnRnZHR3UzJ2VUc2MTd0N01DVXJqU3c?oc=5,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 20:11:26,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.3,4,柔佛经济特区; UEM阳光股; 马来西亚基建股,柔佛经济特区可能重塑UEM阳光股和2家马来西亚基建股,柔佛经济特区可能对UEM阳光股和两家马来西亚基建股产生影响。,Yahoo Finance Singapore,en,https://news.google.com/rss/articles/CBMiggFBVV95cUxOc1dla0FZS0RDaDRDN3FhaE9Va0tHc3h5V2Nua2VBemx6aDNqY3VYMTdqWHg5RUhKZnN2dzhPRWlxN2xldGhnMDN5WWN6dnpEcG9kQ1RUNThFUllzckdkM2NVb2Y5WldIUUh0TmRqekhhNGRpWURIaW5Oal9VMDhsdUVB?oc=5,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 20:11:00,society,社会：教育、医疗、民生与公共安全,low,1,positive,0.7,4,政府; 霹雳州渔民; 农业和食品安全部,霹雳渔民将获近1200万援助和激励,霹雳渔民将获近1200万援助和激励，具体细节与最新进展请查阅原文报道。,Malay Mail 国内政经,en,https://www.malaymail.com/news/malaysia/2026/12/05/perak-fishermen-to-get-nearly-rm12m-in-aid-and-incentives/246122,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 20:10:00,diplomacy,对外外交：国际交往与双多边合作,medium,1,positive,0.6,4,新加坡; 马来西亚; 维文·巴拉克里南,新加坡外长维文·巴拉克里南表示新加坡和马来西亚将通过信任和善意深化关系,新加坡外长维文·巴拉克里南表示新加坡和马来西亚将通过信任和善意深化双边关系。,The Star,en,https://news.google.com/rss/articles/CBMiigJBVV95cUxQVW1vclR5eEZxTnZRdG1LN3kzTmhJNE5RYnJaRllGRkRBSkV2SUlTSEt0aExvSnFWWnZ0aFF5N2tzaDdLLXItNk5qTHhvUm1hM0tHeG9OcHVCbXA4TTlUNVVsbkd3NUR1ajFiajBHVnJqc0xQV21HWklkNUlGTHQ4LVUyN1haY2Y3d0xTb3RaVk9Pc21vbmVkR1ZlbEt4RnJxamk3LVNIRmN6TVZ3Rk9ILXcta0oybl8yZE91dU02SjB5M0ZRaGlEeG9LTjVENnNkNjZ2Nk1OSFF6UkpNZ3Z1T1M0alctM2Y2WHFud2Q0d3lJeGxyTEplNEtPeXhoUTJkbDRXWGlCMEVrUQ?oc=5,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 20:06:00,society,社会：教育、医疗、民生与公共安全,medium,1,negative,0.4,4,SPM考试题; 总检察长办公室; 调查,SPM考试题泄密调查文件已提交总检察长办公室，预计很快将提出指控,SPM考试题泄密调查文件已提交总检察长办公室，预计很快将提出指控。,Malay Mail 国内政经,en,https://www.malaymail.com/news/malaysia/2026/12/05/spm-leak-investigation-papers-sent-to-agc-charges-expected-soon-says-home-minister/246120,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 19:54:00,politics,政治：党政会议、政策、法治与治理,medium,1,negative,0.7,4,安瓦尔; SPM考试; 公共服务,安瓦尔对SPM考试泄密事件表示失望,马来西亚总理安瓦尔对SPM考试泄密事件表示失望和悲伤，认为这是对公共服务的信任背叛，承诺将揭露腐败行为。,FMT Nation,en,https://www.freemalaysiatoday.com/category/nation/2026/12/05/action-on-exam-leak-shows-govt-will-expose-corruption-says-anwar,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 19:40:00,military,军事：国防建设与防务安全,medium,1,negative,0.3,4,安瓦尔·易卜拉欣; SPM考试; 军机滥用,马来西亚安瓦尔对SPM考试泄题及军机滥用表示失望,马来西亚总理安瓦尔对SPM考试泄题及军机滥用表示失望，呼吁严肃处理相关问题。,The Straits Times,en,https://news.google.com/rss/articles/CBMi7wFBVV95cUxOaU1VS0ZEUkZMR3lMczRMTGR3LXQxVmNRTzZ6RmdocUltYVhESWRUTE04WlY3Q3VFajhlenU1YXhhSDBGUkt1VjdScU54Q09GanNTaGhaaXIwbXVtSU9mdHZGQUN5ai1CeTNGY085aklvSklreFZhZUM4bTBHVlpBcklRTF9fRl92MkZ2WnB0TU40Z1lPaEx2cWJyRnFTRjdZWms1UV9qTGM4anlPZmpXRENEb3pZbUFMeHE4X0k5NzZQUFQ0azdKY1ZPVU94LW9zeThLQWNkSGdBc0J1ZlJPWDVQMUFnd0pTYnNyR1JjMA?oc=5,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 19:40:00,politics,政治：党政会议、政策、法治与治理,medium,1,negative,0.3,4,Anwar Ibrahim; SPM; 皇家马来西亚空军,安瓦尔对SPM考试泄密及军机走私表示失望,马来西亚总理安瓦尔对SPM考试泄密及皇家马来西亚空军飞机走私毒品表示失望和遗憾。,The Straits Times,en,https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaExUMWFxSDFWTXh3NnNCUGwwOXhQX05uOXlNdFZnNHhwcUhWREhoX3Z3dlZsbUlUTWtxcmNPTTkyZldvZUFLUklWbHlTNEowbzVDMzd1bVVVYWpDNjBnd29yWXJKZ3JSUHJTdlptMEo2Znl4OXA2SDFYeFNhRVl3MnVYd1RRZm5oV0pHUGlFQmhXWEtUdWNhNDBOS0c2YWRwelhkZDF5TEZzaVFrRm8xeDRRWlo3TDhlSnRaZVJtVHF0VnlqbC1PSk5mRVpJQWx6WWZZ?oc=5,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 19:36:00,diplomacy,对外外交：国际交往与双多边合作,medium,1,positive,0.5,4,阿末扎希; 多哈论坛; 中等国家,马来西亚希望中等国家在构建全球秩序中发挥更大作用,马来西亚副首相阿末扎希在多哈论坛圆桌会议上表示，中等国家有助于建立信任并促进合作，特别是在分歧问题上。,Malay Mail 国内政经,en,https://www.malaymail.com/news/malaysia/2026/12/05/middle-powers-like-malaysia-matter-because-they-help-build-trust-zahid-says-at-doha-forum-roundtable/246116,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 19:32:00,politics,政治：党政会议、政策、法治与治理,low,1,positive,0.4,3,马来西亚国王; 霹雳苏丹,马来西亚国王与霹雳苏丹会面,马来西亚国王与霹雳苏丹在布蒂斯林皇宫会面，双方进行了友好的交流。,Malay Mail 国内政经,en,https://www.malaymail.com/news/malaysia/2026/12/05/king-hosts-selangor-sultan-for-lunch-at-istana-bukit-serene/246115,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 19:25:00,society,社会：教育、医疗、民生与公共安全,low,1,neutral,0.3,3,SPM考试; 考试时间表调整,SPM考试时间表调整,马来西亚考试委员会宣布调整SPM考试时间表，部分科目考试时间提前，以确保考试安全和完整性。,FMT Nation,en,https://www.freemalaysiatoday.com/category/nation/2026/12/05/8-spm-papers-brought-forward-to-jan-11-18,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 19:12:00,economy,经济：发展、产业、财税、金融与贸易,medium,0,positive,0.5,4,Ocean Infinity; MH370; Malaysia Airlines Family Support Centre,马来西亚重启MH370搜寻，家属寄希望于发现残骸,马来西亚航空公司MH370航班失踪已近12年，家属希望重启搜寻能在印度洋找到飞机残骸。,Malay Mail 国内政经,en,https://www.malaymail.com/news/malaysia/2026/12/05/twelve-years-and-counting-ocean-infinity-to-resume-mh370-search-tomorrow-families-hope-for-answers/246113,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 19:02:00,economy,经济：发展、产业、财税、金融与贸易,medium,0,positive,0.5,4,Ocean Infinity; MH370; Malaysia Airlines Family Support Centre,马来西亚重启MH370搜寻，家属寄希望于发现残骸,马来西亚航空公司MH370航班失踪已近12年，家属希望重启搜寻能在印度洋找到飞机残骸。,FMT Nation,en,https://www.freemalaysiatoday.com/category/nation/2026/12/05/fresh-hopes-as-search-for-mh370-resumes-tomorrow,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 18:58:00,society,社会：教育、医疗、民生与公共安全,low,0,neutral,0.3,4,Perak; Terengganu; Selangor,马来西亚多地发生洪水，522人被安置在救济中心,截至12月5日下午4时，马来西亚彭亨、雪兰莪和霹雳州共有522名洪水受害者在救济中心避难。,Malay Mail 国内政经,en,https://www.malaymail.com/news/malaysia/2026/12/05/when-it-rains-and-floods-perak-shelters-338-evacuees-at-relief-centres-selangor-129-and-terengganu-55/246111,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 18:48:45,politics,政治：党政会议、政策、法治与治理,medium,1,negative,0.4,4,Anwar Ibrahim; MH370,安瓦尔对MH370泄密事件表示遗憾,马来西亚前总理安瓦尔对MH相关泄密事件表示遗憾，认为这是由可信赖的内部人士造成的。,Malay Mail,en,https://news.google.com/rss/articles/CBMiuwFBVV95cUxNelFqUUNRVUFrTk1MNVI1N3Y3Zk1NWGNfMzJQbFZRWnBRS3JkVFBIcnRFMk1OS1NDNHJVSVN1SmZlQU5aRklONmpGY3BWeFQ1ZmwtcjByMEFyRUtleUpFc2t0RnRQVjVCUGt6SW9ZWE85SjFPbE1ySU84cWVSWEp2c0hXUjk4THNzcWtwSjVXTHZoTlU2SDQzV0h3MTRNWE5EWmMxSS1yWVFEMnJiYTdrdUFMWjRuVzdUeGhV0gHAAUFVX3lxTE5uaDRIQlVMWmZfN1k0N2tLWmRVSlJKVVRWWWItT1p5bmN2TmNvV0FIVHgwOHlWanlnMWUyUlJxcGV1TlRkNVlXdUN0WkVQZS16bE1QRzBjbmgzOVFnWFdzTUpmVmUtaW9aQTQyb00yWlI0Q25HblhfMGJ0bTkteEJwLVZlT1ozNnl2YUp5WE5fTmJwS3VOVHQyYTdsLUtzdXF3TWhiN2ktY0ltX25NNXpUX0pCeDMxRTA0Z0FRa0szMQ?oc=5,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 18:44:00,politics,政治：党政会议、政策、法治与治理,medium,1,neutral,0.3,4,Mahmud Jumaat; OSA; 家长,律师警告：家长涉嫌泄露考题可能面临监禁,律师Mahmud Jumaat表示，如果家长在考题泄露前参与获取考题或泄露后接收，可能面临法律制裁，甚至监禁。,FMT Nation,en,https://www.freemalaysiatoday.com/category/nation/2026/12/05/parents-conspiring-to-leak-exam-papers-could-face-jail-term-warns-lawyer,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 18:42:14,diplomacy,对外外交：国际交往与双多边合作,medium,1,neutral,0.3,4,Anwar; 柔佛—新加坡RTS连接; 开通,柔佛—新加坡RTS连接可能在2027年2月后开通,马来西亚总理Anwar表示，柔佛—新加坡RTS连接可能在2027年2月后开通。,Railway Supply,en,https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcDNlTkJudmhnNC1BUDBpa2RNRl9JVFRKWWI4dG5CLVZ3MzEyMWFPWS1SenRpTldqM3FSdjM1YXBmeHJZbGNnSmhtTEVWRDJhZzJOU25VNUNNQUE2VkRpQmRpOHFvNkZIQnNBS2dDMnRueGttRnNhWUlvVDAwYXZxQzUzMGVCUVAydERJU29tU1hCbFdqN3pKN0lKLUxVd0ROeU80VkZMNGQ1LTA?oc=5,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 18:36:00,diplomacy,对外外交：国际交往与双多边合作,medium,1,neutral,0.3,4,Anwar; Lawrence Wong; 外交访问,安瓦尔与新加坡总理在Ipoh进行‘甘蔗汁’外交,马来西亚总理Anwar与新加坡总理Lawrence Wong在Ipoh的Concubine Lane进行外交访问，进行‘甘蔗汁’外交。,Newswav,en,https://news.google.com/rss/articles/CBMitwFBVV95cUxQR1VPLTdXYTRLdnRDNXNYYUkyblZ6T2dmMDdGVDJPN0hGM09oMmUxMnRNMXFtRjZyeGpwcHdVYXFzSVRTZ19VVjlDZXR5TVlBWWt5VDlKZUkwZUxscTYzbElGRG51YTRTMVJ5NjNDUFp0ZHQ4eWZJeUJ4NzlGaWtacWRmeGZrNFlVaHhLWjZxTmt0UnBGdW9DOTVLWVRxUlhFbmp0Um1YcXBXODAtT092d2NhaXgwalE?oc=5,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 18:32:00,society,社会：教育、医疗、民生与公共安全,low,1,neutral,0.3,4,Fadhlina; 社交媒体账号; 限制,教育部部长Fadhlina的社交媒体账号被限制,马来西亚教育部部长Fadhlina的Instagram和Threads账号被Meta限制，但Facebook和TikTok账号仍可正常使用。,Malay Mail 国内政经,en,https://www.malaymail.com/news/malaysia/2026/12/05/fadhlinas-instagram-and-threads-curbed-by-meta-but-facebook-and-tiktok-still-up/246109,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 18:30:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.3,4,ringgit; US dollar; Bank Muamalat Malaysia,马来西亚林吉特下周可能测试4.20兑美元,马来西亚林吉特预计下周仍将疲软，因美国联邦公开市场委员会会议临近，市场情绪谨慎。,Malay Mail 财经,en,https://www.malaymail.com/news/money/2026/12/05/ringgit-could-test-rm420-against-us-dollar-next-week-as-fed-decision-looms/246098,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 18:30:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.3,4,Bursa Malaysia; Thong Pak Leng; US employment report,马来西亚交易所下周谨慎交易,马来西亚交易所预计下周将谨慎交易，投资者关注美国经济数据和美联储货币政策决定。,Malay Mail 财经,en,https://www.malaymail.com/news/money/2026/12/05/bursa-malaysia-likely-to-tread-cautiously-next-week-as-global-monetary-policy-takes-centre-stage/246099,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 18:19:21,economy,经济：发展、产业、财税、金融与贸易,low,0,neutral,0.3,3,Singapore; Malaysia Airlines,新加坡与马来西亚航空将推出增强票价安排,新加坡和马来西亚航空将推出新的票价安排，但未提供具体细节。,Reuters,en,https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWHFiVEhMWXV1TGdST3VxZE83WllUTGg1MkptWkF6VkZqdVZZMmE5b0dQcGhqU042RlgtWHBqaXV6QlVNNmVaRXlkX1oxRFh6ZFp0aC1vSEFGV3d1aE1uWUtvTmZzSlEzaHdWTi1rN3o3WkRnSS1oYXQ0OHJsNV9nRFA2Y292Nkg0X2xOZ3lRYmNHRGpEbnRJRmU0Z055S2l4eE1qN0FXMkc?oc=5,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 18:19:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.5,4,Tekun Nasional; Steven Sim Chee Keong; Tabung Ekonomi Kumpulan Usaha Niaga,Tekun Nasional扩大融资支持新企业家,\"Tekun Nasional为45,000名企业家提供11.3亿林吉特融资，其中21,000名为新受益者，旨在扩大融资覆盖面。\",Malay Mail 国内政经,en,https://www.malaymail.com/news/malaysia/2026/12/05/same-faces-same-loans-minister-wants-tekun-nasional-to-find-new-entrepreneurs-too-as-funding-rises-to-rm13b/246107,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 17:59:17,diplomacy,对外外交：国际交往与双多边合作,medium,1,positive,0.6,4,马来西亚; 新加坡; 安瓦尔,马来西亚与新加坡在双边问题上取得稳步进展,马来西亚总理安瓦尔表示，马来西亚与新加坡在长期存在的双边问题上取得稳步进展。,The Malaysian Reserve,en,https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeFctSVg3WW1fQVlRblRfSEM3VDBJUWtJbl9qWjlLcldPMnR0UE9EWDdKSndpdTM4NnQwTnFYbnh6WW9RUHlsT3dCVFZCMXhwaXNidGg4NUQ3LW16TUlQZzZPZkFVZm9qc0pXMnItWGNJdFdNcHpnT3lRVUJ6Q1YwZkFBeFFYR2lRY3BDcTNOTl90WGNMVWJDX19GVWVzc19ZSG9mYkd4VWNDV2o4SFM0Sy1WWld2SEF1ZDdJQ1k0ZWNNcU0?oc=5,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 17:58:44,politics,政治：党政会议、政策、法治与治理,low,1,positive,0.5,3,马来西亚; 安瓦尔,马来西亚总理安瓦尔对投资持现实态度,马来西亚总理安瓦尔表示，马来西亚在评估投资时保持现实态度。,BernamaBiz,en,https://news.google.com/rss/articles/CBMiVEFVX3lxTE5LQS1NZ3huV2U4Qm4zZ0p3RkRadF9EeUlRbUxtdy1KdWIyZ3RpTjhDUkZLZWNBZjZEUGdmNVlrbFd6Y21HLXNONmNRdGI2ZkJHVlo5WQ?oc=5,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 17:53:00,politics,政治：党政会议、政策、法治与治理,medium,1,negative,0.3,4,Anwar Ibrahim; SPM; 皇家马来西亚空军,安瓦尔对SPM试题泄露表示遗憾,马来西亚总理安瓦尔对近期公共部门信任被背叛的事件表示失望和遗憾，特别是SPM考试试题泄露事件，导致考生需要重考受影响的科目。,Malay Mail 国内政经,en,https://www.malaymail.com/news/malaysia/2026/12/05/spm-leak-by-trusted-insiders-is-deeply-regrettable-says-anwar/246103,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 17:39:37,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.4,4,马来西亚; 新加坡,马来西亚和新加坡交换核安全协议,马来西亚和新加坡交换核安全协议，两国均在考虑核能选项。,AsiaOne.com,en,https://news.google.com/rss/articles/CBMiugFBVV95cUxOWmtvdHpKdEo3QnprWGEyRThObXBxZ2p1a1RFYzh1b2o5TWNCYjhSaXlPeGdEOHo5SDVfRUl1TVE2NVZkTXZnUUI5YXk4Z3dQS1l6TGpqQk5JSmE3VldwdmFaUzk4RmFVTDBhb0t5dzB4RUM4NFhTbmlNd0hNaEtBemJDb0tfMEJnS2FEemduT25DMl95NmNIWXlQZ2oxcDZnTjRHMUNkdlRoclBFMHBrY2VLY1Z0WWhMTUE?oc=5,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 17:24:27,economy,经济：发展、产业、财税、金融与贸易,medium,0,neutral,0.3,3,沙特阿美; 阿拉伯轻质原油; 亚洲买家,沙特阿拉伯下调亚洲地区1月原油价格,沙特阿美下调了1月阿拉伯轻质原油对亚洲买家的价格，较上月减少1美元/桶，降至区域基准价格的8美元折扣。,FMT Business,en,https://www.freemalaysiatoday.com/category/business/2026/12/05/saudi-arabia-cuts-all-oil-prices-to-asia-for-january-2027,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 17:23:00,society,社会：教育、医疗、民生与公共安全,medium,0,neutral,0.3,3,SPM考试委员会; 考生; 试卷泄露,SPM历史科目不设补考,SPM考试委员会宣布，因试卷泄露，考生需补考数学、历史、生物和商业四门科目，另外三门科目考试时间推迟。,FMT Nation,en,https://www.freemalaysiatoday.com/category/nation/2026/12/05/no-resit-for-spm-history-paper-2,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 17:22:06,diplomacy,对外外交：国际交往与双多边合作,low,0,neutral,0.3,3,马来西亚; 新加坡; Johor海峡边界,马来西亚与新加坡交换 Johor海峡边界补充协议,马来西亚与新加坡交换了关于Johor海峡边界的补充协议，具体细节未披露。,The Malaysian Reserve,en,https://news.google.com/rss/articles/CBMivAFBVV95cUxNNUhlYkU1YzlSQWVmZDVtWXRRVkdUcHp5UlZydjd2WGswb0JicEtYY1MwMFctYTZUZDZ4djlXYUFVNEtaTFYxdFc1NmxFRWNhdm1UZ1BxemYyOGFmejhtUngySkpfcWFjMUpiRVZ0QVQ1TExacmsxa2NMNS1MbHREYnBoeGNLNjIyaFZxek8zbHR1OTNHam9CR3M4QmVmWG1rMEFjZGYyMmV2TllTR2pNb0hrY3NtZ1VWdHVSTQ?oc=5,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 17:21:13,politics,政治：党政会议、政策、法治与治理,medium,1,positive,0.6,4,Anwar Ibrahim; Malaysia; Maulana Taqi Usmani,安瓦尔·易卜拉欣欢迎穆拉纳·塔基·乌斯曼尼担任马来西亚清真寺理事会顾问,马来西亚总理安瓦尔·易卜拉欣欢迎穆拉纳·塔基·乌斯曼尼担任马来西亚清真寺理事会顾问。,The Diplomatic Insight,en,https://news.google.com/rss/articles/CBMihAFBVV95cUxNVWM1LS1YTWZ2RzZSVVdGWmlxOXQ0My1UU1FBVnN2TzdYVnJBTFJ1d3hYTFhia2pkRzJUUk9GTWN6dnFJdFFvM3U4OGpibmJNSkNfMHRfNWxrUEJDZEFGSzFmaHBVR2dBbjdWdTF2YXpLM3NIejFKeF9nOXhma3UtOU9uSUY?oc=5,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 16:58:00,diplomacy,对外外交：国际交往与双多边合作,medium,1,positive,0.7,4,马来西亚; 新加坡; 安瓦尔,马来西亚与新加坡在双边争议上取得进展,马来西亚总理安瓦尔与新加坡律政部长黄循财在第13届马新领导人会晤中就空域管理和海上边界达成共识，同时推动经济合作。,The Vibes,en,https://www.thevibes.com/articles/news/130395/malaysia-singapore-make-headway-on-decades-old-bilateral-disputes,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 16:50:00,economy,经济：发展、产业、财税、金融与贸易,low,1,positive,0.7,4,Batik Air; Subang Airport Regeneration Plan,Batik Air扩展至Miri、Sibu、巴厘岛和特里希,Batik Air从Subang机场扩展至Miri、Sibu、巴厘岛和特里希，显示了其对Subang机场潜力的信心。,Malay Mail 财经,en,https://www.malaymail.com/news/money/2026/12/05/batik-air-adds-four-subang-routes-to-miri-sibu-bali-and-trichy/246091,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 16:22:00,ecology,生态：环保、污染治理与绿色发展,medium,1,positive,0.7,4,Malaysia; Singapore; 环境可持续性,马来西亚与新加坡加强环保、教育与社会合作,马来西亚和新加坡在IPOH举行的领导人会晤后，重申了在环境可持续性、教育和社会发展方面的双边合作承诺，同时欢迎新加坡在Sabah和Sarawak设立领事馆。,Malay Mail,en,https://www.malaymail.com/news/malaysia/2026/12/05/climate-classrooms-and-communities-malaysia-and-singapore-chart-closer-cooperation/246081,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 16:15:00,diplomacy,对外外交：国际交往与双多边合作,medium,1,positive,0.6,4,Malaysia; Singapore,马来西亚与新加坡在气候、教育和社区方面加强合作,马来西亚与新加坡在气候、教育和社区方面加强合作。,Newswav,en,https://news.google.com/rss/articles/CBMitwFBVV95cUxNOFE2Q1BJSnVOOFRWbk1MQ0s0Q1h2WUdsZ1hWV0VKckhPOFdIbmprTjdEN25NclFqRlVwaHk3Wl9zTTZISWJad1BZN0NoWHp4Uml0STRIdFB2RlNlM0UzX3oySlpyc2R6V3hFY3VubEV2Q01kekxSWDJ2TUc4anZ6MGg3SW0yMUEwR2RPMFY5eUxTTmVRQ0psUDJ2ZGR1MkZGYjY3aXpLeWdMNHlGU0VPdzNFRnpGUmc?oc=5,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 16:10:56,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.5,4,马来西亚; 新加坡,马来西亚与新加坡将比较关税与半导体限制,马来西亚和新加坡将比较关税和半导体出口管制措施。,Malay Mail,en,https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYmFQanpNcHFsVmlpNmtCMTB6dWI2TDhrV25jakFsUmxWeWduVFNEelhSWU0tdGo0THhmTVk4YlBtWl8xdVBMVzc0aExHMzl1SnNScVFhMEt3XzJpOXRqLU91ZGh5R3JZUk0yR1U0NXJqOTF1V256V2dKN0NsUExobW9tWFQ0TWthektpTUdQdW9hcEoyRXNfamVPa09Wb2JfNEU3eFUxVFdCcHd2THlRM3lvUk02b3ZhQWJ3OGhBa0s2bi1yMTE4a1VWck03TXBNT2kw0gHYAUFVX3lxTE9HS2dxb1NmeV9STTJUc0JfMmNzV29qSk1YWEdOV05scUEzbnhZaHBOSUg4RmxfU0RjRkQya2Z6TnRUdzJrRFF2dE9pcDFQWDdvS0RkVFZhWnVSa0tmTGJnLWhXR1FseF9OSng3aWtFeFlxaWFoZENDM1Y5VG1VeUtVSVBfdk52VHZhcGNCemhOQjdhbzh4ak1hcnd4MlZQSEtPWXBkVGptMU1jbVNsMmQtTzRiWExSbFp2VmF1VXVGbU1MUGRTWkgxaFhsZVptc0F6VDRfTV9QUw?oc=5,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 15:58:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.6,4,Malaysia; Singapore; 贸易壁垒,马来西亚与新加坡探讨贸易壁垒与半导体限制,马来西亚总理安瓦尔表示，马来西亚和新加坡将交换意见以探索共同策略，应对全球贸易壁垒、关税和半导体限制。,Malay Mail,en,https://www.malaymail.com/news/malaysia/2026/12/05/anwar-malaysia-singapore-to-compare-notes-on-tariffs-semiconductor-restrictions/246069,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 15:44:19,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.7,4,马来西亚; 新加坡; 柔佛—新加坡经济特区,安瓦尔和黄家源关注柔佛—新加坡经济特区下一阶段,马来西亚和新加坡在柔佛—新加坡经济特区下一阶段的发展上达成共识，已批准88.83亿令吉的投资。,Malay Mail,en,https://news.google.com/rss/articles/CBMi-AFBVV95cUxNYUdTbHByMk9QWlNwUU5BR1RQY3d5QzJqcnY3bU1lMkFndGNYcXExYzVBTUstRVpjM1o3dWFyOHpzX2lqVnBqdTFRdWNodlJrcW1fWm5BU2kyV2YtNWZYNjFGelVnX0ZPQUJXRXdScmdsV0JmMEpncFVBVVlQQ0htQ3Q4YmE2XzNPdDJKOWtyUTJ0VGNyUDVyRFpDMUk0QlAwTno1aDV2Nlh3QVpoNHRxNElKNnJKd2kxZzBzVTRYUG94b21fMlhKcWR0QUQ4Z1cteElUcmFQRWl2WFVHQTRYU1BYUmptQ05QUlczZUJWcDVCdE1CQk5NMNIB_gFBVV95cUxNNWw1V01aaDlsRk1NTlRyNl9FaGw4U0VUaWo2S1hOS25nSTd0VlV5NG9Obnk2MFN5MUZhTGYwM3hpeDVrSVc0U24xNTZ2VU5vTFFIVjluSjRGb0ZsdFdMZGNhcmdKOUJEcGd2aUY4TUNmYzhmUFY1aGY1N3RTamdkaEk1bGVoV0VVNVQyNDZoaHlnTGJENjNUREtObVZMSUtRV1FmY1dPVG9pazJqWTJFZjI3ZUVQenRzeElGU29jTldGVU0wclZWZEdOallQc3lUV0xfcnFPcU1UNHFIV0MxM0YyZjU4OFY3R3pPbFN5RGh3TTl3RldLbk1aazZXQQ?oc=5,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 15:43:45,diplomacy,对外外交：国际交往与双多边合作,low,1,neutral,0.4,3,马来西亚; 新加坡,马来西亚与新加坡更新柔佛海峡边界坐标,马来西亚和新加坡更新了柔佛海峡边界坐标，并签署了新的协议。,Malay Mail,en,https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVVRBTjRxdTAtQXhkR3JxZ2VweVpKdVEtOXI1ODAtaVczczhiVGFpNW50TTVOUEtCMEgxRWp6NUUzallzTjdwSHdDOGE0Wi1Uc1JEaE5DT2xpeVFrejlhNEtpaUt3aEhhRmZuWmF5elZsQjRPRVVJQ3IydVZrRzJmUG1aYjFoQ0pKZHM5YmpnN3FxUVp6djFfb2tFSm9mNXAteGp1WGthMEN4YTFZSjAzd1BfU1NrcXlpVUc3Qmk2cExxZl95b0RNejVNdlY0NUhmeC1SZGROQjg5c2QtY2FxeGhR0gHnAUFVX3lxTFBoOW94b0JIbFIyMklyaE1NaUV6RlhaRWpwdktjMWxOT0liN2xwVHYxUmNLYUVUV3FEd3p3UDJiNF9WWW45THBuakxtUVJ6TFRkMmZQN3VXRGtLTDIyRnFRN29jVHduUGhDY0hfeFhURVh6VFUyRkZWWkxZVWwzZGZvNTh2YkhtWUJxY3RSM25FeVFOLVQwdUZxUmxISFFLYTdZY0pLeC1ScUkyNDVVc1RzSjM4bmgyejR2UmlMTFJ1Vk5Nd0x2NUt1M1h6d2ZaZ2Y4UmZuR1IzNVBDY1dyNkl6SmVlMXdoVQ?oc=5,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 15:38:26,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.5,4,马来西亚; 新加坡,马来西亚与新加坡将共同探索关税与芯片限制策略,马来西亚和新加坡将共同探讨关税和芯片出口管制策略。,The Edge Malaysia,en,https://news.google.com/rss/articles/CBMiUEFVX3lxTE5STjVtVk56OGotaWctUzZtdlZ1V2VuWHJtUkJodUFudGJ1ZHR4eW5KWTdLdnVpUDBGZFd6TTdCUU5IUndqdUtsSmpBeDdKUEdq?oc=5,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 15:35:56,diplomacy,对外外交：国际交往与双多边合作,medium,1,neutral,0.5,4,Anwar Ibrahim; 马来西亚; 新加坡,马来西亚将坚定处理与新加坡边界问题,安瓦尔表示，马来西亚将坚定处理与新加坡的边界问题，但会谈必须保持建设性。,Malay Mail,en,https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTXVhdmRJY3dTRkc0UkdzbE5OOGxvcnNsbWV6QlhfdUg2M1Z2VEs1LURZNDhidnpOUzlYTm9VWUllTFJKTVhpS1dNMDZVWEQyZE1LYTI3VEhRNTdVRW5vSWZGQXNMUHRVNktrbElrZ0RxWHljX3RjSjA1dXdWaTBuWEpDSWNOTTF1TTRSR3k4SnBMQjVhYjRSRGM2SzBSdFF1V0ZYM1pNTE9TMk9kN1htYTRSemJiRWxVNXJ1MHMtaS1ydy1ETmc4a3o2YzVhOTVQUXVOcHVwUFctcTJjMDB30gHkAUFVX3lxTE5MUXRqMWNBXzdaUWhQQmtWWmZDZ0E2azRaaXdGME5kUmVpYmtpck1WcFMyT2FPaHphYlNuTktIN1JPaGZzT05NMmtCTXFCMWU2Q00ydnE1SURKZzd0RDZrOTVKSlZIRGduYzkxVVlaM3VObmVnZlNiTWFObjhDNVhKODdOTTFheUlVNkdBcG1vQWJuNS14QWpQNGY5NjIzdkVfVFcyQnBxRjFzMnlLZkVwWjJ3amRyWktsUlJVVmNCUkVwamNvTzBXVWpsUWpWNi1Gb2JsMVlrbjlVWXNCMkdFajJsMw?oc=5,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 15:34:43,economy,经济：发展、产业、财税、金融与贸易,low,0,neutral,0.4,3,谷歌; 马来西亚通信与多媒体委员会; 诉讼,谷歌投资未受马来西亚通信与多媒体委员会诉讼影响,谷歌的投资未受到马来西亚通信与多媒体委员会提起的6亿令吉诉讼的影响。,Moomoo,zh,https://news.google.com/rss/articles/CBMirAFBVV95cUxOaXlrVlhDRFJhakk0N0R5UWhNV2t3TW1DUkZhRmVpMWtHVmhKRUxvVE5tb0xlUmhuT0MweXp0YmNGTUlFWnBHNnNoUTI0dDVodGhBa3J2T19sQlRXblRqOVMzUElOdnhkSFhoT0JnQUZLSlJta2hEb1h2TGtDVmFFMmNwNVU4cFA3dWx5d002ZGtlc0toeVVJWUlFblRVRWNhbVU2WnJDeDlCd0RK?oc=5,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 15:29:40,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.6,3,马来西亚政府; 私营部门; 能源转型,马来西亚私营部门被要求在能源转型中发挥更大作用,马来西亚政府呼吁私营部门在国家能源转型中发挥更大作用。,The Sun Malaysia,en,https://news.google.com/rss/articles/CBMioAFBVV95cUxOdUJVckFmQ0VWQndTUGVwMTE1MnI3QnBldzdEdHJUNUtCX0tRcEk3bUNnTmZQanh3VmJjeGhubzQyb21RZkF1YmtMNm5BTjA5YmtLOXRfWjFFMkd2ZVJEeFdsRk1reWFFc2JVZllaaVBwekVyMnNWdWtMbkh5cTI5Tk1CTGZJQmVVV1hrYVE3UHdWZ1RKcjNSOEs0RUpBZmZk?oc=5,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 15:18:00,diplomacy,对外外交：国际交往与双多边合作,medium,1,positive,0.8,4,Malaysia; Singapore; 领导人会晤,马来西亚与新加坡领导人同意建设性解决双边问题,马来西亚和新加坡领导人同意在IPOH举行的领导人会晤中，以建设性和相互尊重的精神解决双边问题，避免这些问题影响两国更广泛的关系。,The Straits Times,en,https://www.straitstimes.com/singapore/top-leaders-agree-that-spore-malaysia-should-approach-complex-outstanding-issues-constructively,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 15:02:27,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.7,3,Petronas; Sembcorp Industries; LNG货物贸易,Petronas与Sembcorp Industries合作确保能源安全,Petronas与Sembcorp Industries同意进行LNG货物贸易，以确保能源安全。,Upstream Online,en,https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR2Rhc3dLOUpMYVkxV2t1VWtnSzV0MEREdGFQYkxzNk9VMHlqUk1vMk9XZjFBS0ptd2RlU284RHcya1dFcmxDSVNYdVhSTnppQ2lCTm4xNE1iN1FWTVFMQ2s2ZElISk9ab2NmeEdHOGR0WWNTLXN0ZVpKN3NaVmhQNVAyMHhXa1FOMzVOZENVTDZXY3J2bGxEYVZUR0xSaXhmUzh5bUpWMHhSWDA?oc=5,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 14:43:44,diplomacy,对外外交：国际交往与双多边合作,medium,1,neutral,0.3,4,柔佛—新加坡经济特区; 马来西亚; 新加坡,马来西亚与新加坡重申柔佛—新加坡经济特区铁路连接计划,马来西亚与新加坡总理重申将于2027年2月启动柔佛—新加坡经济特区的铁路连接计划。,The Edge Malaysia,en,https://news.google.com/rss/articles/CBMiUEFVX3lxTE5JNGs1Z1FCZ3M3c29qak1IUzJmM3llbkJIaWpYNFEybnBSakotd2EzWm5WaWZIbExDdnVGTnI4U1NUVVA2TlJSSFJzMUFjRlZh?oc=5,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 14:43:00,diplomacy,对外外交：国际交往与双多边合作,medium,1,positive,0.7,4,Johor Bahru-Singapore Rapid Transit System (RTS) Link; Anwar Ibrahim; Lawrence Wong,马来西亚与新加坡总理重申柔佛—新加坡RTS快轨2027年2月通车,马来西亚与新加坡总理在第13次领导人会晤后重申，柔佛—新加坡RTS快轨将于2027年2月开始载客运营，项目将改善跨境交通，缓解柔佛—新加坡陆桥拥堵，加强经济与人文交流。,KLSE Screener,en,https://www.klsescreener.com/v2/news/view/1839640/malaysia-singapore-pms-reaffirm-february-2027-launch-for-rts-link,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 14:31:12,economy,经济：发展、产业、财税、金融与贸易,low,0,negative,0.2,3,马来西亚交易所; 英伟达,英伟达相关担忧影响马来西亚交易所周二开盘,英伟达相关担忧导致马来西亚交易所周二开盘时承压。,Moomoo,zh,https://news.google.com/rss/articles/CBMisAFBVV95cUxOVnNKZUo3MHZaN3pBSGt6V2M3UkdKdExhOWtPcjJqV3F6MldNNE4zdFE0MDRScHd3bEc3c0JUa3hXWTNHYTIydlRmZkNuTWRPLU1NemcxNlVtZjlQanhVY3Q1YmFHME15bkxzUGlfSTVSREJ5V3hjQ2ZlVkp5Q2Q1cVZ1QnNUalRRUkM2WnBTVHNqMUZPTjhyN3hod2MwXzZfWDc3djlHQWdZS3JkaVZHSA?oc=5,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 14:22:39,diplomacy,对外外交：国际交往与双多边合作,medium,1,neutral,0.3,4,马来西亚; 新加坡,马来西亚与新加坡加强核安全合作,马来西亚与新加坡进一步加强在核安全领域的合作。,The Edge Malaysia,en,https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ycnRTLUp2WVFjVjFmWXdDa09acFlpYlhwTlk3VEdlNi03djJ6SVEtSGFQZGtaNktRTmROQVB0WVd4bmhDYkVGMy16ZERlN0tL?oc=5,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 14:18:00,diplomacy,对外外交：国际交往与双多边合作,low,1,neutral,0.3,3,新加坡; 马来西亚航空,新加坡与马来西亚航空计划2027年灵活调整航班,新加坡与马来西亚航空计划在2027年灵活调整航班安排。,Nation Thailand,en,https://news.google.com/rss/articles/CBMiX0FVX3lxTE1wbzRWYjFTNm5Xa2FJTkFtTWZGd1VSYzNJdkdrd0NWRnlvdlJOcU8zXzdsVTBSMF9FQmlEQ3lpZTV0UkpzNHJaS0xKejdYeFAyVWFVSDdoRXFjVGZYYjMw?oc=5,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 14:11:49,diplomacy,对外外交：国际交往与双多边合作,medium,1,positive,0.6,3,Malaysia Airlines; Singapore Airlines,马来西亚与新加坡推进航空研究，航空交通增长,马来西亚与新加坡正在推进航空研究，两国之间的航空交通量正在增长。,Malay Mail,en,https://news.google.com/rss/articles/CBMiwgFBVV95cUxObDJrM2QxQ0NyUHpWRWs5ckl2eTh2S2VJZ1UzRTVQQXY3eHBnazRZcXRCOU5URDNjQTd6MGRPd1J3Q1ZCeFpxdC1FOThlNVVWY1dsTFpXVmZlLTRoN0hVN1VVa3R5aFZKUWY0YlJmYzZxXzh4MTIxVGJUdUl3VkVzVlM5NVdzQ0ktRVN2UlA3Wm5SMTNrcjZrVk1BWVZHdlByLXY2c2U3d0RGUjViMzdpUmdIXzY1c1VoS0Nxek5FcHROUdIBwgFBVV95cUxObDJrM2QxQ0NyUHpWRWs5ckl2eTh2S2VJZ1UzRTVQQXY3eHBnazRZcXRCOU5URDNjQTd6MGRPd1J3Q1ZCeFpxdC1FOThlNVVWY1dsTFpXVmZlLTRoN0hVN1VVa3R5aFZKUWY0YlJmYzZxXzh4MTIxVGJUdUl3VkVzVlM5NVdzQ0ktRVN2UlA3Wm5SMTNrcjZrVk1BWVZHdlByLXY2c2U3d0RGUjViMzdpUmdIXzY1c1VoS0Nxek5FcHROUQ?oc=5,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 14:01:25,politics,政治：党政会议、政策、法治与治理,medium,1,neutral,0.3,4,安瓦尔·易卜拉欣; 劳伦斯·王,马来西亚总理与新加坡总理会晤,马来西亚总理安瓦尔·易卜拉欣与新加坡总理劳伦斯·王在第13届马来西亚-新加坡领导人会晤联合记者会上进行问答环节。,Prime Minister's Office Singapore,en,https://news.google.com/rss/articles/CBMiigJBVV95cUxPeER0X1R4SnBXejRYdHFpY2N0QnRKNVdGbWpXVGdHaUw5ekdSU2huMEg1d0RGSzVBMWI1b2NUU2swR0ZhTmJQcEhqSmUxMnZTTXEzZ2N1UkQwUzVNQ09nNjJhWk5hV0pYVExtd05jYm8yZ3h6b1U2eGw2eFRTN1QtaG82LVJfelpLeW5URFJha0luUV9ib1dlUjYzTUc2M203ZGlpTXdmRXlNaWhWaWRnaVZIeW55b2RqZVl0TnlRZVF4VXE2dXdHV3BJdFl3OVQxOTR4R2lKbm5xalptZDJUOGJiYXlDbVBjUk9QN0hraWdWaUFoYXVqOFA0d0dxdlI2OVRiM29XQ3JxZw?oc=5,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 13:43:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.3,4,马来西亚; 新加坡; 联合经济区,马来西亚与新加坡推动联合经济区,马来西亚和新加坡正推动联合经济区，以应对美国关税和芯片限制带来的影响。,SCMP,en,https://news.google.com/rss/articles/CBMiygFBVV95cUxOaHNnOE83YkR6R29aQk9yakpIVW92bDNpWUJreU0zT3pPUGNVX3lqS3M3d3Q3bmlpazYtb1pSMWpBZFRkYkMzcFdUU0FBN19EdEVVOW1GR3FSQk9XX2s5QWRJeEphZkhab0NIZ3JfVU5OZ1J6bTRMQ2dyaUZ5a3Y2V2RWX1NWZndQbFkxTjdjY0ZuVU5pMmNZVHljMGR0Q3lNNk5iTjVqbkRvT3pCaWp4dmw2ODg3ZkZ2Mm9qY0c2YWUxZmRCcl8yN3FB0gHKAUFVX3lxTE5RV0dHTWxtOUF3SUVpVEl6dlRCWWhhVUZpNHBWT0dKZ2JMTWxCdkd2TnVJd3YtaXQ2STEyMkJOa3dtbWl2ZEV5bXVMWVE4MzVTaVVCOW8yNldLUUNuTDBzWVQtZ19waVBVNnFKNVk2ZlE2enRHQS1PU2MwSWZuaDZ2YjNqdXJfNmVrQXRLUm9Vd1htcDRSY25KS0ozaW9QRk1wLW9lZTZpcFpkSUVLdmlRb3EwQXdRTnF2bnBkdlFxS29EcUUzRDY5VWc?oc=5,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 13:40:00,politics,政治：党政会议、政策、法治与治理,medium,1,neutral,0.3,4,安瓦尔·易卜拉欣,马来西亚坚持国家利益在边界谈判中,马来西亚总理安瓦尔·易卜拉欣表示在与新加坡的边界谈判中，马来西亚会保护自身利益并寻求建设性解决方案。,FMT Business,en,https://www.freemalaysiatoday.com/category/nation/2026/12/05/malaysia-firm-on-national-interests-in-maritime-boundary-talks-with-s-pore,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 13:38:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.5,4,Lawrence Wong; Johor-Singapore Special Economic Zone,柔佛—新加坡经济特区设立理由更具说服力,美国关税与芯片限制使柔佛—新加坡经济特区设立理由更具说服力，Lawrence Wong总理强调其必要性。,The Straits Times,zh,https://news.google.com/rss/articles/CBMiywFBVV95cUxPcGc4cUVGLXZNS1ZZMmllc09nRnliclBzRHVydlZoc2stVmRBbUZVU3hSbWppbWFNLWNkSGc5MEt6b05XU3VpcWE4ZVFBeDE1U2pOZTZuWGg1dHp5ZGhoSlh4QzlQU3Rfb2JvdTV0VWpBdFJjZDlSZnBUNUNEdGhsdTZoN1VuWjZZNkE3X09VWk12dUhOdWNKX1FEY1hvei1WQnNaWDBMU1k3SnVnV29ZY24taGV4YWNkVEg2UndCMXVGUWxTWk15OHVSQQ?oc=5,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 13:12:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.5,4,Lawrence Wong; Johor-Singapore Special Economic Zone,美国关税与芯片限制使柔佛—新加坡经济特区设立理由更具说服力,美国关税与芯片限制使柔佛—新加坡经济特区设立理由更具说服力，Lawrence Wong总理强调其必要性。,The Straits Times,en,https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVTE0VHVwVVRYSGhPbHN6dk9sOF8xTGE4dDdqWTJIMFdFeXJhbG8zbURBeXUxT3VCUWNzZjIwOXhRVDJGeTV0ckwzbTJyUzFWQ3M1RjByT1N0ZlFCS3FfbnpxSVdVRlo5M2RiaVltbERabHdpaXZ0R2FZTzBCSWJ6ektaUzdUVGNWYmJOREZDUkg3RUw3eU1tdmVOS3VBRGhjSjdyZkZDdVZLWVd0cUJtMkRZWl95VWkyUGpNblRlQXk?oc=5,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 13:11:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.5,4,黄循财; 柔佛—新加坡经济特区; 美国,黄循财总理：柔佛—新加坡特区需建立以应对美国关税与芯片限制,黄循财总理表示，美国对芯片的限制和关税使得柔佛—新加坡经济特区的建立更加必要。,The Business Times,zh,https://news.google.com/rss/articles/CBMiygFBVV95cUxNX3VZVWxPRmNzQmFWb0h4WkN2VTFCT0MzNnUySVlSOTRsWXAxTF9uUS1VejU2aUg2eVBlNUk0NlFrQ2hTZUpxd185WmxwU2wtTW5OSm9lVTJZckd4LWtaQUI0R3BaTG1rdDBZOXNaOXhwdjREVS1yYlNaTlNWbWlFY0pNckdxU1g1M28zeUV2aDR4VzluNWl4NDRiVGFraElkY3ZjczNrOTJyeDZuQzFkcC0wV1JUazE5Z19vSnBJc245REoxeE1UVnZR?oc=5,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 13:05:00,diplomacy,对外外交：国际交往与双多边合作,medium,1,positive,0.6,3,新加坡; 马来西亚; 核能知识,新加坡与马来西亚签署核能知识与安全协议,新加坡与马来西亚签署协议，共享核能知识和安全协议。,The Straits Times,en,https://news.google.com/rss/articles/CBMiygFBVV95cUxQQjI0VXlIRkJNNVJtTFhxVnZUeWdQejBUaTE0a1UwWS0wbWZQLXg1RXU4YkRZLTdZOXFfVmJadVZYNDZlWTFtNm8wNGpMMS1kTi1HVmZuTGZVdXhtNGNsaHdpUUJuNHdUWTl4cTBTbXBQRjc5OHd0dE1meG8tSzMxQ0xoTDZrQXZtSHJfcGVvUjRyWm12ZzVMd3B0WDZUVU1ZODZxOU9JT3RsendzQ0JHSTVjQlFfX2JoMnVIUTIxYW1tTnJ3VUpVLWRn?oc=5,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 13:02:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.7,4,马来西亚; 棕榈油; 市场准入,马来西亚将扩大棕榈油市场准入,马来西亚将担任2027年棕榈油生产国委员会主席，寻求扩大棕榈油市场准入并保护小农户利益。,Malay Mail 财经,en,https://www.malaymail.com/news/money/2026/12/05/malaysia-to-push-for-wider-palm-oil-market-access-as-it-takes-global-producers-council-chair-in-2027/246046,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 12:45:30,diplomacy,对外外交：国际交往与双多边合作,medium,1,positive,0.5,4,马来西亚; 新加坡; 柔佛海峡,马来西亚与新加坡签署柔佛海峡海上边界补充协议,马来西亚与新加坡签署补充协议，明确柔佛海峡海上边界，加强两国海上合作。,东盟头条,zh,https://news.google.com/rss/articles/CBMiS0FVX3lxTE5tUHo4Rkc0SkVsdkxwWC1HMnFuZ2RqdE9XZGUxYVM3OExtVjlXSlRZN055aGlCT1JsVGZxR0V5cHY4R2ZTbHU2YjlMVQ?oc=5,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 12:37:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.3,4,马来西亚; 美国; 安瓦尔,马来西亚与美国芯片制造商讨论关税与出口限制,马来西亚总理安瓦尔表示将与美国半导体和AI芯片制造商讨论应对措施，目前未见重大问题。,The Star,en,https://www.thestar.com.my/news/nation/2026/12/05/malaysia-engaging-with-us-chipmakers-amid-tariff-export-concerns-says-pm-anwar,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 12:14:21,diplomacy,对外外交：国际交往与双多边合作,medium,1,positive,0.4,4,马来西亚; 新加坡; 美国,安瓦尔建议马来西亚与新加坡分享美国贸易和关税情况,马来西亚总理安瓦尔建议与新加坡分享美国贸易和关税情况，加强双边合作。,CNA,en,https://news.google.com/rss/articles/CBMitwFBVV95cUxOU1FhX0hOdGFCNWd1STBzOXRUNmpvYUxEQ09LVllFZVpVRUdGUHBtNmNobW1XYUtPb0pXS05SUzVGQmFnclJiMTdNSklmVlI2Q1UwRUNwaHJlVWV2b1hka2VpYmZMVlRPaXhjVE9JcnRyN3J4RUthTDhXQWJ1QmI3R0pIQmp3MDFDaHAtTnpjQlktYXp2Y0FLd0QxNWlVMVhmZDJ1c084SGZqUGduTVQ2OHlsdElSTXc?oc=5,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 12:13:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.3,4,马来西亚; 新加坡; 半导体,马来西亚与新加坡考虑联合应对美国芯片限制,马来西亚和新加坡正在探讨共同策略以应对美国贸易和技术政策的不确定性，保护半导体产业。,The Vibes,en,https://www.thevibes.com/articles/news/130379/malaysia-singapore-weigh-joint-response-to-us-chip-curbs,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 10:34:00,diplomacy,对外外交：国际交往与双多边合作,low,1,positive,0.5,3,新加坡; 马来西亚; 航空,新加坡与马来西亚将允许乘客在新加坡-吉隆坡航线上切换航班,新加坡和马来西亚计划允许乘客在新加坡-吉隆坡航线上切换至更早的航班。,CNA,en,https://www.channelnewsasia.com/singapore/sia-malaysia-airlines-singapore-kl-flights-6606361,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 10:29:13,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.5,4,安瓦尔·易卜拉欣; 护理经济,安瓦尔·易卜拉欣：护理经济将成为马来西亚下一个增长引擎,马来西亚前总理安瓦尔·易卜拉欣表示，护理经济将成为马来西亚下一个经济增长引擎。,Malay Mail,en,https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdFV5bUw4LW85T2FTZDB5d0N2WVN0cUNiYnpfaVp3aHdhNU9lSVdaM0djZ0ZmaFdhQXdFeG5uV0RYbVBnN2JBaHpjRUNNbXhpdmhWVVhuV1JWY3lMRFllZmtSTHVGX3FZbjRpS1hZakg0cU11b1BnV1ZjSGRqaFZVWE9veUh4T2ZtVlhRd3I1T0ZUUVF6aGRDOEp0cHhpVXBvM2hhNERjNFBJWk1ZbmZPbzVGSTVVdEk3ZFRSTzJEUW1nQdIBwgFBVV95cUxOdFV5bUw4LW85T2FTZDB5d0N2WVN0cUNiYnpfaVp3aHdhNU9lSVdaM0djZ0ZmaFdhQXdFeG5uV0RYbVBnN2JBaHpjRUNNbXhpdmhWVVhuV1JWY3lMRFllZmtSTHVGX3FZbjRpS1hZakg0cU11b1BnV1ZjSGRqaFZVWE9veUh4T2ZtVlhRd3I1T0ZUUVF6aGRDOEp0cHhpVXBvM2hhNERjNFBJWk1ZbmZPbzVGSTVVdEk3ZFRSTzJEUW1nQQ?oc=5,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 10:28:41,economy,经济：发展、产业、财税、金融与贸易,medium,0,positive,0.4,3,Sembcorp; PETRONAS; 新加坡天然气供应,Sembcorp与PETRONAS合作加强新加坡天然气供应,Sembcorp与PETRONAS合作，旨在加强新加坡的天然气供应。,The Edge Malaysia,en,https://news.google.com/rss/articles/CBMiUEFVX3lxTE1NX0lNZTU4RzJjTFVGY05CTzQyLUdWS29fcGVTTC1jcjhVM2JjcjRTaWtQekNGUkFYUjFPRkxCcG9nekZQeXBfdFhkM3hOVFd2?oc=5,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 10:21:00,economy,经济：发展、产业、财税、金融与贸易,high,0,positive,0.6,5,台积电; 美国客户; 1000亿美元,台积电宣布追加1000亿美元投资,台积电宣布追加1000亿美元投资，以满足美国主要客户的需求。,FMT Business,en,https://www.freemalaysiatoday.com/category/business/2026/12/05/tsmc-chief-announces-us-100bil-us-investment,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 10:19:00,diplomacy,对外外交：国际交往与双多边合作,medium,1,neutral,0.3,3,新加坡; 马来西亚; 柔佛海峡,新加坡与马来西亚签署补充协议更新柔佛海峡海上边界坐标,新加坡与马来西亚签署补充协议，更新柔佛海峡海上边界坐标，但不改变两国海上边界。,CNA,en,https://www.channelnewsasia.com/singapore/singapore-malaysia-maritime-boundary-dispute-leaders-retreat-6604236,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 10:18:54,economy,经济：发展、产业、财税、金融与贸易,medium,0,positive,0.5,4,新加坡航空; 马来西亚航空,新加坡与马来西亚航空将推出灵活票价安排,新加坡航空与马来西亚航空计划在明年推出灵活票价安排，允许符合条件的乘客在行程改变时在两家航空公司之间切换航班。,Reuters,en,https://www.msn.com/en-us/money/other/singapore-malaysia-airlines-to-introduce-enhanced-fare-arrangement/ar-AA2iUvtG,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 10:02:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.5,4,壳牌; 马来西亚; 海上气田,壳牌批准马来西亚4座海上气田开发,壳牌批准开发马来西亚4座海上气田。,维度网,zh,https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aYXQ3NGE1RU9lOWMtWnVJRE1rVHZzbGR6Uk9raGJQaUFYLWhBNEZmQi00ZFdsR1lnbmp3Tkt2ZUhudXpjb1V4YjlfNVU5dnJ1TW0ybi1zU00?oc=5,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 10:00:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.6,4,安华; 马来西亚; 美国,安华：马来西亚将以朋友身份与美国协商关税,马来西亚总理安华表示，马来西亚将与美国以朋友身份协商关税问题。,IDNFinancials,zh,https://news.google.com/rss/articles/CBMiuwJBVV95cUxPeWdGNkd4a3hCb2phMEZTVmVqWkQ3UmFQX25UeWUwTUpkcDNJSmdsQTRmVllDTHFOdzdrbmN6M19HLVZSNTkwOE9vOTZmQnZLaGl3QlA4ZXZ2UFJ5MElvaHl5QU9HS0VsVVFDR3lCVkpaZEN3OEowUXNzMDZHc3RscTNGSktDOTVuSUpSd3dEQ1pXdVJUS1JtYzZMS0QtN3JCMzRsOWZKOV9Id2ZRQVgyUlpXV05QelljaTZ2anFCQ1hoeGQ1Q3VNY1lVdnlITEJkajBHS05JbnFoN19vT1JnZVNkYkE2YkdWUEVIOV9zT2pZVUloN0JrSVNDeGZJRW50ZnZ1OTg1RW9BM1k5Uy1WMlJDVUhCcE1JS0hhOGVQN014N3lQM2htcksteVN2WFpXOHpUSHlPeG5SOEU?oc=5,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 08:30:00,diplomacy,对外外交：国际交往与双多边合作,medium,1,neutral,0.3,4,美国301调查; 马来西亚,美国301调查：大马能否通过国际法维护自身权益？,文章讨论马来西亚在美301调查中如何通过国际法维护自身权益。,Malaysiakini,zh,https://news.google.com/rss/articles/CBMivwJBVV95cUxPOTRqb0lkSTloTVlKN3F4S21MZktmajJjWmtfb2REYnVmVERGaXdrTEozQ1JwVmthNzN6WGZHbmtXRFd5RnBIazdVcWhBVFFNelRRcFdhNEQtUFlkOXp2bWw2R2pQRVhrc1RqUEd0RWhTNjRKT3J3YmNONHJ5cV9Pb1dkWktnX19aMndFLTRuN0NfcUhmM082WmdyelBzOXZiN2VEZTkzSEU2OHlsWWJxUmdyUFlPVXJsNEJDakI1dUhnTXlSYk8zNVd6aV9PZkJVbjBWTFhfREw1MUp6anJTZnM0RFhhWnVjdTVCNEZlYTNlUG5Pb2hnSmQ4U3AxTWs4cnZaRjUxbEV5azhQUFg3eFRkTDJRV2w2UFc0S1RCMElzb3hNUnQzam1FZHp0SHl0T0NEblI2SWRRRzhWQWxv?oc=5,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 08:09:48,diplomacy,对外外交：国际交往与双多边合作,medium,1,negative,0.3,4,巴西; 阿根廷; Mercosur峰会,巴西、阿根廷在Mercosur峰会上发生争执,巴西总统卢拉在Mercosur峰会上批评阿根廷试图与第三方国家单独谈判贸易协议，引发争执。,FMT Business,en,https://www.freemalaysiatoday.com/category/business/2026/12/05/brazil-argentina-clash-on-trade-at-stormy-mercosur-summit,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 07:39:00,diplomacy,对外外交：国际交往与双多边合作,medium,1,neutral,0.5,4,柔佛—新加坡经济特区; 新加坡总理,新加坡总理强调柔佛—新加坡经济区的重要性,新加坡总理表示，柔佛—新加坡经济区在当前贸易不确定性下显得更为重要。,UA.NEWS,zh,https://news.google.com/rss/articles/CBMi1wFBVV95cUxQX3FwM1BvaElrZktyeTN1RzQ5Tjh2ejBnbWJFQk1oZEVjMkZiT0xBSzdZVkFuNjdHX1NzTUFpVEF4TDNPdDlTQWt0a21ULXduTW9VQjc1R1Q4UVB2Y2RLM0hqQUl4b2NuSEF3R0E3NnhDUE0yOHdEZjBHdWg3TF9VU2FRRU8wY2ZRUWl4bGFreGJOS0JxNjVuZkE0LU9wRUpacHpPR2JlV3Y2NUp4S1RxMUpUWUhKY3hBaF9PeVZzRERlc1U0bGFxQl80cVduNDZPSXZFTzhxaw?oc=5,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 07:21:49,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.3,4,PETRONAS; Bay du Nord项目,PETRONAS参与Bay du Nord项目,PETRONAS加入Equinor和Shell的Bay du Nord项目。,Offshore Magazine,en,https://news.google.com/rss/articles/CBMixAFBVV95cUxPTWJYam50YldEVU1aSHhqYVZiMmF6SWpCZFUzUzZGcVRSZ1JOazB3MWJ6a3Uzd0R2TlcwaTRsdkhtbUZnU2h1aUV2b1AtOFZBT1oxdXV1NmducVlDVGdiOGQ3UC1Gbk52OVp5NlFiZUxkMGdCWk5JT1BDNDV0T1RMdFVucnJjaERJS0dCajR3cHFJOFJJVFBNeXJJVUFCRkdzTHdzVkQzWjNyZ2lmdUdLY3Z2NXJ2QUZZcmY2VjBRTzRCbEFa?oc=5,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 07:16:03,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.5,4,马来西亚; 美国芯片制造商; 马来西亚总理,马来西亚与美国芯片制造商合作应对贸易和技术不确定性,马来西亚总理表示，马来西亚将与美国半导体和人工智能芯片制造商合作，以应对美国贸易和技术政策的不确定性。,Dailymotion,en,https://www.msn.com/en-my/news/other/malaysia-engaging-with-us-chipmakers-amid-tariff-export-concerns-says-pm-anwar/vi-AA2iU0v7,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 06:32:00,diplomacy,对外外交：国际交往与双多边合作,medium,1,positive,0.7,3,ASEAN Power Grid,马新深化能源合作推进东盟电网,马来西亚和新加坡在能源合作方面取得进展，旨在推进东盟电网建设。,theSun,en,https://thesun.my/news/malaysia-singapore-deepen-energy-cooperation-to-advance-asean-power-grid/,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 06:16:41,economy,经济：发展、产业、财税、金融与贸易,low,1,positive,0.6,3,SAINS; EY; 沙捞越,SAINS与EY合作推进沙捞越科技议程,SAINS与EY合作，旨在推进沙捞越的科技发展议程。,Consultancy.asia,en,https://news.google.com/rss/articles/CBMioAFBVV95cUxOVVYwTm5acm9FX1RHOFZ2ZWJ6SG5uMWhHVTQyRDh3RUxDbThpaTBFOHA1d2hkU0dYNldXcW4xalFXMXZxZ0V6S3ptbHl4Z0JFOC1KRXdxRUZOQ3VkZU1nQTR3d1hNVFI5Zy1iQk8yWVh6a1NKbHVicXFPNTFiaVo1a21ldFJ2aDBmLTZWb0pDbVBESVdNUjhSVVo2ZjFENElx0gGmAUFVX3lxTE0wclhydGZhVHZBMGNQQ0g2dEUyUmFCZjRub1JESElzTFRfQ0VpTzQ3LWpic0hxOTYxdDBuU3dGbnJvYVl2XzRScENwTmtvSzlWOFBvT2ZDTjZpSW5kcGtVSEFxSkJVeU9vOGNUbzlaaWVieUhrMk9nbEt0M0ZIZVVzUG5WYjJDOGhCWWNQVXlWb0l1SDE4UUJFQ1ZsWFpDcTJfYWF1OHc?oc=5,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 06:10:00,diplomacy,对外外交：国际交往与双多边合作,medium,1,positive,0.7,3,新加坡; 马来西亚; 新加坡外长,新加坡外长表示将深化马新关系,新加坡外长表示，新加坡和马来西亚将继续建立互信，深化双边关系并解决遗留问题。,The Star,en,https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/05/singapore-and-malaysia-to-deepen-ties-through-trust-and-goodwill-says-s039pore-foreign-minister-vivian-balakrishnan,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 06:00:00,economy,经济：发展、产业、财税、金融与贸易,low,1,positive,0.8,3,Coherent; 槟城,Coherent在槟城开设全球共享服务中心,Coherent在槟城开设全球共享服务中心，进一步推动当地服务业发展。,Outsource Accelerator,en,https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTGNwWEVwbnFSeXdrVUFQVGlYLXRHTWZ6M21BLTJtUTJRTWdDLXg3REhHX3c0TkxITDRERkpGMHlBZkhPbnZBcnVVcUZvOVNSdU9BcC1fWmRLRll1M1Vxb21qa3NOYjhIdHZwTk1jemlfUVVNanI2QXJJU1hFbzR3LWR1OHV6dGti?oc=5,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 05:58:00,politics,政治：党政会议、政策、法治与治理,medium,1,negative,0.3,4,Anwar Ibrahim,安瓦尔对SPM考试泄题表示失望,马来西亚总理安瓦尔对SPM考试泄题及军事飞机疑似滥用表示失望,The Straits Times,en,https://www.straitstimes.com/asia/se-asia/malaysias-anwar-expresses-disappointment-over-spm-exam-leak-alleged-misuse-of-military-aircraft,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 05:11:03,economy,经济：发展、产业、财税、金融与贸易,medium,0,neutral,0.5,3,Shell,壳牌决定开发马来西亚气田群,壳牌决定对马来西亚气田群进行开发,https://megaproject.com/,en,https://news.google.com/rss/articles/CBMinAFBVV95cUxNQVJvTlhZNEZNNllBc1NrOU1JcGtQaFVPSG1xbzVvRG9VSzY2UHNlMUZYdV9QRlBuMl81TGNoTlZ1SmxqUzRUN2ZMaGtPWl96OW9ZOWZFMnh2WURCRU40NmEzYnhOc2ZrY3NmQWxJRDV0bExkWnBqMVNyQUtic3IwUVMzdERWNjQyY001MDFjRzc4MWYyVE1NV2pESFg?oc=5,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 05:05:06,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.5,4,Petronas; Equinor; Bay du Nord,马来西亚国油购入Equinor北海油田项目30%股权,马来西亚国油购入挪威Equinor北海油田项目30%股权，扩大国际能源合作。,BNN Bloomberg,en,https://news.google.com/rss/articles/CBMiywFBVV95cUxNQjdaMENQRlppOW14QU5tbUpFY0QwSVl1ZFZ6SWdKckgtOFhpckdIelEtWmxXZWlRTHBJeWpiNHU3Z1BxVzFQd0lIblFEUHpMcnVfZHlBUnlGb3lya1BraThNX3Z3aWhLVDA4RFVEaXBHcVFTb2dheG1xUGdWNS12S0VpTnhjNW1ldWN5YmItdllBUHF6NDd0RDRveUtiV3VPX3JyVXdQODVad3JqVnc3SzZra2xBdUVLaFpINU9vbnlHMHUzT1RSRDMyOA?oc=5,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 03:57:00,diplomacy,对外外交：国际交往与双多边合作,medium,1,positive,0.6,4,新加坡; 马来西亚; 黄根成,新加坡与马来西亚讨论人才流动与经济特区合作,新加坡总理黄根成与马来西亚讨论人才流动、柔佛—新加坡经济特区及RTS连接，认为应加强合作。,The Straits Times,en,https://www.straitstimes.com/singapore/spore-malaysia-eye-more-talent-flows-have-every-reason-to-work-closer-in-uncertain-world-pm-wong,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 02:14:52,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.5,4,Petronas; Equinor; Bay du Nord,马来西亚国油加入北海油田项目,马来西亚国油加入挪威Equinor北海油田项目，持股30%。,Inspenet,en,https://news.google.com/rss/articles/CBMidkFVX3lxTE9KdEtGaGl0VnZFMjdOME9JSnpqaUsxRTRvblVwekZDSG10R0hVZzhiend5S0JQYXgwSkZRXzRBQkJQenVBb3NHZzFtRTVVeEtlejBGVnJQaTZEZ3hkSHExTUlvNWdiTGRTa3hIbVVzdFBoUmlLc2c?oc=5,llm\r\nMY,马来西亚,Malaysia,2026-12-05,2026-12-05 00:00:00,diplomacy,对外外交：国际交往与双多边合作,medium,1,positive,0.6,4,马来西亚; 新加坡; 安瓦尔·易卜拉欣,马来西亚与新加坡总理联合声明,马来西亚总理安瓦尔·易卜拉欣与新加坡总理 Lawrence Wong 在槟城 Tambun 举行的第 13 届马来西亚-新加坡领导人会晤上发表联合声明。,Prime Minister's Office Singapore (PMO),en,https://www.pmo.gov.sg/newsroom/joint-statement-by-pm-lawrence-wong-and-malaysia-pm-dato-seri-anwar-ibrahim-at-the-13th-malaysia-singapore-leaders-retreat/,llm\r\nMY,马来西亚,Malaysia,2026-12-04,2026-12-04 23:48:34,society,社会：教育、医疗、民生与公共安全,low,0,negative,0.2,3,SPM考试; 政府; 考生,马来西亚SPM泄题案波及逾42万考生 政府将严厉追责,马来西亚SPM考试泄题事件影响超过42万名考生，政府将严肃处理相关责任人。,中国新闻网,zh,https://news.google.com/rss/articles/CBMiaEFVX3lxTE8ySzJ4WU1tSWN3UEVWcTF1d0ZtM2MxdVNVS08wZ2RHVk52Qms2WVNiS0NXdjdhMFZVc1ZRZjBBQUVBMWNqZTZsVXhPZnNqVXd3Ml90UFFPYmJxWFVsT1hGMU1yT0FXMzFl?oc=5,llm\r\nMY,马来西亚,Malaysia,2026-12-04,2026-12-04 22:50:39,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.6,4,马来西亚国油; Equinor; Bay du Nord油田,马来西亚国油将购入Bay du Nord油田30%股份,挪威Equinor公司宣布马来西亚国油将购入Bay du Nord油田30%的股份。,CBC,en,https://news.google.com/rss/articles/CBMiigFBVV95cUxPeUQycjlza3AwVnN3UkY1OUhUb2J2MGRMc3FYOVpFcjFZXzVubDVrWXZ5azNfZjVtZzJJVHkxRU55cWlQc3hodFJfazYyTmRSSDdsWTFhbGxhYlIzYldMT1lFQkhlTWFoT2ZQenJzZ2N0S1Y0S3pMd0JxZ1VVbjJxX2RKSmtnVW9KVXc?oc=5,llm\r\nMY,马来西亚,Malaysia,2026-12-04,2026-12-04 21:00:00,diplomacy,对外外交：国际交往与双多边合作,medium,1,negative,0.4,3,英伟达; 中国; 马来西亚,英媒：英伟达芯片漏洞使中国通过马来西亚、泰国等国获取美国技术,英媒报道指出，英伟达的漏洞使中国能够通过马来西亚和泰国等国获取美国的技术。,Malay Mail 财经,en,https://www.malaymail.com/news/money/2026/12/04/how-the-nvidia-scandal-exposes-chinese-access-to-us-chips-through-loopholes-in-malaysia-thailand-and-beyond/245959,llm\r\nMY,马来西亚,Malaysia,2026-12-04,2026-12-04 20:27:00,economy,经济：发展、产业、财税、金融与贸易,low,1,positive,0.5,3,KK Mart; 零售股; 认购,KK Mart零售股认购超额11.33倍,KK Mart零售股认购超额11.33倍，具体细节与最新进展请查阅原文报道。,FMT Business,en,https://www.freemalaysiatoday.com/category/highlight/2026/12/04/kk-mart-share-offer-oversubscribed-by-11-33-times,llm\r\nMY,马来西亚,Malaysia,2026-12-04,2026-12-04 18:54:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.3,3,ringgit; US dollar; FOMC meeting,林吉特兑美元走低,林吉特兑美元走低，因市场对美联储会议加息的预期持续。,Malay Mail 财经,en,https://www.malaymail.com/news/money/2026/12/04/ringgit-ends-lower-against-us-dollar-as-cautious-sentiment-persists-ahead-of-fomc-meeting/245977,llm\r\nMY,马来西亚,Malaysia,2026-12-04,2026-12-04 18:35:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.3,3,Sembcorp; Petronas; LNG trade agreement,Sembcorp与Petronas签署LNG贸易协议,Sembcorp子公司与Petronas签署LNG贸易协议，加强新加坡的天然气供应安全。,The Straits Times,en,https://www.straitstimes.com/business/sembcorp-unit-enters-agreement-with-malaysias-petronas-to-trade-lng,llm\r\nMY,马来西亚,Malaysia,2026-12-04,2026-12-04 18:30:00,economy,经济：发展、产业、财税、金融与贸易,medium,0,neutral,0.3,4,林吉特; 美联储; 分析师,林吉特兑美元下滑，美联储会议预期升温,分析师称，积极的美国经济数据强化了下周美联储加息25个基点的预期，美元因此走强，拖累林吉特。,FMT Business,en,https://www.freemalaysiatoday.com/category/business/2026/12/04/ringgit-slips-against-greenback-as-caution-persists-ahead-of-fed-meeting,llm\r\nMY,马来西亚,Malaysia,2026-12-04,2026-12-04 18:26:00,economy,经济：发展、产业、财税、金融与贸易,medium,0,positive,0.5,4,经合组织; 全球经济增长; 能源冲击,经合组织上调全球经济增长预期,尽管面临能源冲击，全球经济增长仍超出预期，经合组织在巴黎宣布上调全球经济增长预期。,Malay Mail 财经,en,https://www.malaymail.com/news/money/2026/12/04/oecd-hikes-global-growth-outlook-despite-energy-shock/245973,llm\r\nMY,马来西亚,Malaysia,2026-12-04,2026-12-04 18:12:00,economy,经济：发展、产业、财税、金融与贸易,low,0,negative,0.2,4,马交所; 区域市场; 市场情绪,马交所周线收跌，跟随区域市场谨慎情绪,马交所本周收盘下跌，跟随区域市场的整体下跌趋势，市场情绪谨慎。,Malay Mail 财经,en,https://www.malaymail.com/news/money/2026/12/04/bursa-malaysia-ends-week-lower-tracking-regional-losses-amid-cautious-sentiment/245971,llm\r\nMY,马来西亚,Malaysia,2026-12-04,2026-12-04 17:26:00,economy,经济：发展、产业、财税、金融与贸易,low,0,negative,0.2,4,马交所; 林吉特; 市场,马交所连续四日下跌，超700股收跌,马交所周五继续下跌，连续四个交易日收跌，市场整体呈现抛售压力，林吉特接近一年来最低水平。,The Star,en,https://www.thestar.com.my/business/business-news/2026/12/04/bursa-malaysia-extends-losses-as-over-700-stocks-end-in-the-red,llm\r\nMY,马来西亚,Malaysia,2026-12-04,2026-12-04 16:22:00,economy,经济：发展、产业、财税、金融与贸易,low,0,positive,0.6,4,Deloitte Malaysia; Bursa Malaysia,德勤表彰马来西亚最佳管理公司,德勤马来西亚于周四晚颁发2026年度最佳管理公司奖项，八家在马来西亚交易所上市和三家未上市企业获奖。,KLSE Screener,en,https://www.klsescreener.com/v2/news/view/1839401/deloitte-honours-11-companies-as-malaysia-s-best-managed,llm\r\nMY,马来西亚,Malaysia,2026-12-04,2026-12-04 10:36:00,economy,经济：发展、产业、财税、金融与贸易,low,0,neutral,0.5,4,Petronas Canada; Bay du Nord,Petronas参与Bay du Nord项目,马来西亚国油加拿大分公司收购Bay du Nord项目30%股份。,VOCM,en,https://vocm.com/2026/12/04/malaysia-based-petronas-taking-30-per-cent-participating-interest-in-bay-du-nord/,llm\r\nMY,马来西亚,Malaysia,2026-12-04,2026-12-04 09:45:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.3,4,马来西亚; 美国; 数据中心项目,马来西亚数据中心项目可能受美国回流计划影响,约10%的马来西亚数据中心项目可能因美国计划将此类项目回流本土而受冲击。,FMT Business,en,https://www.msn.com/en-my/money/economy/malaysia-s-data-centre-projects-may-be-hit-by-us-reshoring-plan/ar-AA2iQIQq,llm\r\nMY,马来西亚,Malaysia,2026-12-04,2026-12-04 08:41:19,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.3,4,壳牌; 马来西亚; 气田开发,壳牌在马来西亚获得Teja-Pepulut和Temu-Inai气田开发许可,壳牌获得开发Teja-Pepulut和Temu-Inai气田的许可，涉及SK408 PSC和MLNG PSC下的四个气田。,Offshore Technology,en,https://www.msn.com/en-us/news/other/shell-takes-fid-on-teja-pepulut-and-temu-inai-gas-fields-in-malaysia/ar-AA2iRHva,llm\r\nMY,马来西亚,Malaysia,2026-12-04,2026-12-04 07:11:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.6,4,马来西亚; Fitch Ratings; 正面展望,马来西亚获得Fitch Ratings 18年来首个正面展望,马来西亚经济增长5.3%和持续的改革推动使其获得Fitch Ratings自2008年以来的第一个正面展望，但任何升级仍需通过选举。,The Rakyat Post,en,https://www.therakyatpost.com/news/2026/12/04/malaysia-gets-first-positive-fitch-ratings-outlook-in-18-years/,llm\r\nMY,马来西亚,Malaysia,2026-12-04,2026-12-04 06:22:28,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.3,4,AirAsia; 碳附加费; 联合国,马来西亚AirAsia将对国际航线征收碳附加费,马来西亚低成本航空公司AirAsia宣布从明年1月中旬起对所有国际航班征收碳附加费，以符合联合国支持的碳排放标准。,Reuters,en,https://www.msn.com/en-us/money/general/malaysia-s-airasia-to-add-carbon-surcharge-on-international-routes/ar-AA2iPBDJ,llm\r\nMY,马来西亚,Malaysia,2026-12-04,2026-12-04 05:09:00,economy,经济：发展、产业、财税、金融与贸易,low,0,positive,0.5,3,Fong Swee Kiang; SkyeChip; 年度企业家奖,马来西亚本土AI芯片开发商创始人当选年度企业家,马来西亚本土半导体设计公司SkyeChip的创始人兼CEO Fong Swee Kiang被授予2026年度企业家奖。,VnExpress International,en,https://e.vnexpress.net/news/tech/tech-news/founder-of-malaysia-s-first-homegrown-ai-chip-developer-fong-swee-kiang-named-entrepreneur-of-the-year-5152298.html,llm\r\nMY,马来西亚,Malaysia,2026-12-04,2026-12-04 04:54:00,economy,经济：发展、产业、财税、金融与贸易,low,0,negative,0.4,4,Bursa Malaysia; 富时隆综指,马来西亚交易所午盘下跌0.77%,\"马来西亚交易所午盘下跌0.77%，富时隆综指下跌12.29点至1,583.76点，市场卖压沉重。\",BusinessToday,en,https://www.businesstoday.com.my/2026/12/04/bursa-malaysia-slips-0-77-at-midday-fbm-klci-falls-below-1590/,llm\r\nMY,马来西亚,Malaysia,2026-12-04,2026-12-04 01:31:00,economy,经济：发展、产业、财税、金融与贸易,low,0,neutral,0.3,3,Inari Amertron; 富时马来西亚KLCI指数; FTSE Russell,Inari股票将加入扩大版富时马来西亚KLCI指数,马来西亚Inari Amertron股票将于12月21日加入扩大版富时马来西亚KLCI指数，该决定由FTSE Russell和马来西亚交易所共同宣布。,Ad Hoc News,en,https://www.ad-hoc-news.de/boerse/news/nebenwerte/inari-stock-set-to-join-expanded-ftse-bursa-malaysia-klci/70620031,llm\r\nMY,马来西亚,Malaysia,2026-12-04,2026-12-04 01:15:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.3,4,马来西亚; 美国出口管制; 数据芯片,马来西亚要求数据中心遵守美国出口管制,马来西亚要求使用先进芯片的数据中心遵守美国出口管制，供应商需进行客户尽职调查并分享购买信息给当地当局。,datacenters.economictimes.indiatimes,en,https://datacenters.economictimes.indiatimes.com/news/ai-compute-infrastructure/malaysia-mandates-us-export-controls-for-advanced-data-center-chips/136416891,llm\r\nMY,马来西亚,Malaysia,2026-12-04,2026-12-04 00:00:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.5,4,马来西亚; OGSE行业; 2030行动计划,马来西亚OGSE行业2030行动计划目标出口增长和全球扩张,马来西亚OGSE行业在2030行动计划中，计划通过出口合同和低碳能源推动出口增长和全球扩张。,tradersunion,en,https://tradersunion.com/news/geopolitics-trade/show/4537277-ogse-malaysia-export-growth-2030/,llm\r\nMY,马来西亚,Malaysia,2026-12-04,2026-12-04 00:00:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.6,4,PETRONAS; 资本支出; 2027年,PETRONAS计划在2027年恢复资本支出,PETRONAS预计在2027年恢复资本支出，以支持马来西亚油气行业的增长，尽管原油价格稳定。,tradersunion,en,https://tradersunion.com/news/companies/show/4537928-petronas-capex-recovery-2027-malaysia-oil-gas/,llm\r\nMY,马来西亚,Malaysia,2026-12-03,2026-12-03 10:41:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.3,4,Fitch Ratings; Guan Eng; Malaysia,穆迪上调马来西亚评级，提醒政府勿忘‘酒店政变’教训,2020年，穆迪因‘酒店政变’事件下调马来西亚信用评级，此次再次上调评级反映了政府财政改革和经济复苏的进展。,Malay Mail,en,https://www.malaymail.com/news/malaysia/2026/12/03/after-fitch-upgrade-guan-eng-reminds-malaysia-how-its-ratings-last-got-dented-after-the-sheraton-move/245721,llm\r\nMY,马来西亚,Malaysia,2026-12-03,2026-12-03 10:06:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.5,4,Fitch Ratings; Malaysia; BBB+,穆迪上调马来西亚评级展望，认可政府财政改革,穆迪上调马来西亚长期发行人违约评级展望至正面，认可政府财政改革和经济复苏。,The Star,en,https://www.thestar.com.my/business/business-news/2026/12/03/fitch-ratings039-outlook-revision-reflects-malaysia039s-stronger-economic-fundamentals,llm\r\nMY,马来西亚,Malaysia,2026-12-03,2026-12-03 02:34:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.3,4,穆罕默德·林; 马来西亚; 标普,穆罕默德提醒马来西亚信用评级下降历史,2020年，穆罕默德·林提醒马来西亚，其信用评级在‘酒店搬迁’事件后被标普下调。,Malay Mail,en,https://www.msn.com/en-my/money/economy/after-fitch-upgrade-guan-eng-reminds-malaysia-how-its-ratings-last-got-dented-after-the-sheraton-move/ar-AA2iKsZI,llm\r\nMY,马来西亚,Malaysia,2026-12-03,2026-12-03 01:54:45,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.3,4,马来西亚央行; 林吉特稳定币; 监管,马来西亚央行考虑监管林吉特稳定币发行者,马来西亚央行考虑对林吉特稳定币发行者实施监管，初期仅限批发支付，并需100%储备支持。,Asian Banking & Finance,en,https://www.msn.com/en-xl/money/financial-regulation/bank-negara-malaysia-weighs-regulating-ringgit-stablecoin-issuers/ar-AA2iPcBD,llm\r\nMY,马来西亚,Malaysia,2026-12-03,2026-12-03 00:00:00,politics,政治：党政会议、政策、法治与治理,high,1,negative,0.3,4,马来西亚反贪会; 空军; 毒品走私,马来西亚调查空军参与毒品走私,马来西亚反贪会调查空军人员涉嫌参与跨国毒品走私活动。,Yahoo,en,https://www.yahoo.com/news/world/articles/malaysia-investigates-air-force-role-052202717.html,llm\r\nMY,马来西亚,Malaysia,2026-12-03,2026-12-03 00:00:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.7,4,穆迪; 马来西亚; 主权信用评级,穆迪上调马来西亚主权信用评级展望,穆迪上调马来西亚主权信用评级展望，未来一到两年内可能上调至A-，提升国家信用等级。,BusinessToday,en,https://www.businesstoday.com.my/2026/12/03/fitch-outlook-on-malaysia-turns-positive-for-the-first-time-18-years/,llm\r\nMY,马来西亚,Malaysia,2026-12-02,2026-12-02 10:49:00,politics,政治：党政会议、政策、法治与治理,medium,1,neutral,0.5,4,马来西亚国王; 安东尼·卢克; 交通部长,马来西亚国王命令前交通部长复职,马来西亚国王命令前交通部长安东尼·卢克重新担任交通部长，此举旨在确保政府连续性和计划顺利进行。,Arise News,en,https://www.arise.tv/malaysias-king-orders-anthony-loke-back-into-cabinet-after-resignation-over-najib-pardon/,llm\r\nMY,马来西亚,Malaysia,2026-12-02,2026-12-02 02:52:00,politics,政治：党政会议、政策、法治与治理,medium,1,neutral,0.5,4,马来西亚国王; 安东尼·卢克; 交通部长,马来西亚国王命令前交通部长复职,马来西亚国王命令前交通部长安东尼·卢克重新担任交通部长，此举旨在确保政府连续性和计划顺利进行。,U.S. News & World Report,en,https://www.usnews.com/news/world/articles/2026-12-02/malaysias-king-orders-ex-transport-ministers-return-to-cabinet-pm-says,llm\r\nMY,马来西亚,Malaysia,2026-12-01,2026-12-01 06:27:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,negative,0.4,4,马来西亚; 美国; 芯片投资,马来西亚拒绝美国限制非美公司芯片投资,马来西亚总理表示，不会同意美国对非美公司投资马来西亚生产芯片的限制。,MarketWatch,en,https://www.marketwatch.com/story/malaysia-won-t-agree-to-curbs-on-non-u-s-companies-chip-investments-prime-minister-says-349fbd0a,llm\r\nMY,马来西亚,Malaysia,2026-11-30,2026-11-30 06:35:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.7,4,Bursa Malaysia,马来西亚证券交易所目标2030年市值达7000亿美元,Bursa Malaysia计划到2030年将马来西亚总股本市场资本化提高到约7000亿美元，成为东南亚领先市场之一。,MarketWatch,en,https://www.marketwatch.com/story/bursa-malaysia-targets-700-billion-market-cap-by-2030-in-new-growth-strategy-640cc6a2,llm\r\nMY,马来西亚,Malaysia,2026-11-27,2026-11-27 18:17:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.6,4,Bursa Malaysia,马来西亚首个比特币ETF将于12月2日上市,马来西亚首个比特币ETF将于12月2日在Bursa Malaysia上市，提供本地投资者通过当地经纪账户投资比特币的方式。,Crypto News,en,https://crypto.news/malaysia-first-bitcoin-etf-bursa-listing/,llm\r\nMY,马来西亚,Malaysia,2026-11-25,2026-11-25 20:57:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,negative,0.3,4,马来西亚通讯监管机构; Google; 6亿林吉特,马来西亚通讯监管机构起诉Google索赔146百万林吉特,马来西亚通讯监管机构对Google提起诉讼，索赔6亿林吉特，指控其未能履行相关职责。,Charlotte Observer,en,https://www.charlotteobserver.com/news/business/article318245214.html,llm\r\n";
+    const CAT_META = {"politics": {"label": "政治", "full_label": "政治：党政会议、政策、法治与治理", "en_kicker": "POLITICS, LAW & GOVERNANCE", "desc": "党政会议、政策法规、法治建设、政务改革、反腐倡廉与国家治理", "color": "#991B1B", "bg": "#FEF2F2", "border": "#FECACA"}, "economy": {"label": "经济", "full_label": "经济：发展、产业、财税、金融与贸易", "en_kicker": "ECONOMY, FINANCE & TRADE", "desc": "宏观发展、产业制造、财税金融、国际贸易关税、外资与资本市场", "color": "#1D4ED8", "bg": "#EFF6FF", "border": "#BFDBFE"}, "culture": {"label": "文化", "full_label": "文化：文旅、文艺、非遗与体育", "en_kicker": "CULTURE, HERITAGE & SPORTS", "desc": "文旅政策、文化艺术、非遗保护、重大体育赛事与文明建设", "color": "#B45309", "bg": "#FFFBEB", "border": "#FDE68A"}, "society": {"label": "社会", "full_label": "社会：教育、医疗、民生与公共安全", "en_kicker": "SOCIETY, LIVELIHOOD & SAFETY", "desc": "教育科研、医疗卫生、养老社保、就业民生保障与重大公共安全", "color": "#6D28D9", "bg": "#F5F3FF", "border": "#DDD6FE"}, "ecology": {"label": "生态", "full_label": "生态：环保、污染治理与绿色发展", "en_kicker": "ECOLOGY & GREEN DEVELOPMENT", "desc": "环境保护、污染治理、资源保护、气候应对与绿色能源转型", "color": "#047857", "bg": "#ECFDF5", "border": "#A7F3D0"}, "diplomacy": {"label": "对外外交", "full_label": "对外外交：国际交往与双多边合作", "en_kicker": "FOREIGN AFFAIRS & COOPERATION", "desc": "元首与高层外事访问、大国关系、东盟及多边外交与战略合作", "color": "#0E7490", "bg": "#ECFEFF", "border": "#A5F3FC"}, "military": {"label": "军事", "full_label": "军事：国防建设与防务安全", "en_kicker": "DEFENSE & MILITARY", "desc": "国防政策、军队现代化建设、防务装备展、海防边防与军事交流", "color": "#334155", "bg": "#F8FAFC", "border": "#CBD5E1"}};
+    const CAT_ORDER = ["politics", "economy", "culture", "society", "ecology", "diplomacy", "military"];
+    const UPDATE_LABEL = "每日 08:30 / 12:00 / 18:00 自动更新";
+
+    let activeCat = "all";
+    let activeView = "grid";
+    let shockOnly = false;
+    let keyword = "";
+    let currentFiltered = ARTICLES.slice();
+    let currentReaderId = null;
+    let readerLangMode = "zh";
+
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => el.classList.remove("show"), 2800);
+    }
+
+    function catColor(cat) {
+      return (CAT_META[cat] && CAT_META[cat].color) || "#990F3D";
+    }
+
+    window.handleImgError = function(imgEl) {
+      const wrap = imgEl.parentElement;
+      if (!wrap) return;
+      const card = wrap.closest("article");
+      wrap.remove();
+      if (card) {
+        if (card.classList.contains("story-card")) card.classList.add("text-only");
+        if (card.classList.contains("split-card")) card.classList.add("no-media");
+      }
+    };
+
+    function mediaImgHtml(item, showShockCorner) {
+      if (!item.image_url) return "";
+      const corner = showShockCorner && item.shock_level === "high"
+        ? `<span class="media-shock-tag">⚡ 高冲击</span>` : "";
+      return `<img src="${escapeHtml(item.image_url)}" alt="${escapeHtml(item.title)}" loading="lazy" referrerpolicy="no-referrer"
+        onerror="handleImgError(this)" />${corner}`;
+    }
+
+    function sentimentHtml(sent) {
+      if (sent === "positive") return `<span class="sent-pos">偏多</span>`;
+      if (sent === "negative") return `<span class="sent-neg">偏空</span>`;
+      return "";
+    }
+
+    function sourcesFooterRight(item) {
+      const rel = (item.related_sources || []).filter((s) => s && s.source_name && s.url);
+      const readBtn = `<button class="read-inline-btn" data-open="${escapeHtml(item.id)}" type="button">中文全文</button>`;
+      if (item.source_count > 1 && rel.length > 1) {
+        const chips = rel.slice(0, 2)
+          .map((s) => `<a class="rel-src" href="${escapeHtml(s.url)}" target="_blank" rel="noopener noreferrer" title="打开外部原媒体网站（外文原版）">${escapeHtml(s.source_name)} ↗</a>`)
+          .join("");
+        return `<div class="sources-links">${readBtn}<span class="multi-label">同题 ${item.source_count} 家</span>${chips}</div>`;
+      }
+      const extUrl = item.direct_url || item.url;
+      const tip = extUrl.includes("news.google.com") ? "Google 跳转链接（需海外网络，建议点击中文全文）" : "访问原媒体外部网站（原版语言）";
+      return `<div class="sources-links">${readBtn}<a class="ext-link" href="${escapeHtml(extUrl)}" target="_blank" rel="noopener noreferrer" title="${tip}">原外网 ↗</a></div>`;
+    }
+
+    function footerMetaLeft(item) {
+      const basis = item.summary_basis === "fulltext" ? `<span class="basis-txt">正文提炼</span>` : "";
+      const ents = (item.entities || []).slice(0, 2)
+        .map((e) => `<span class="entity-txt">#${escapeHtml(e)}</span>`).join("");
+      return `<div class="meta-tags">${basis}${ents}</div>`;
+    }
+
+    function storyCardHtml(item) {
+      const sent = sentimentHtml(item.sentiment);
+      const hasImg = Boolean(item.image_url);
+      const shockInline = !hasImg && item.shock_level === "high" ? `<span class="shock-txt">⚡ 高冲击</span>` : "";
+      const cardCls = hasImg ? "story-card" : "story-card text-only";
+      const topBorder = hasImg ? "" : ` style="border-top:3px solid ${catColor(item.category)}"`;
+      const mediaBlock = hasImg
+        ? `<div class="story-media-link clickable-trigger" data-open="${escapeHtml(item.id)}">${mediaImgHtml(item, true)}</div>`
+        : "";
+      const textLeadKicker = hasImg ? "" : `<div class="text-only-kicker">${escapeHtml(item.category_kicker)}</div>`;
+      const summaryText = (!hasImg && item.detail_points && item.detail_points.length)
+        ? `${item.summary} ${item.detail_points[0]}`
+        : item.summary;
+
+      return `<article class="${cardCls}"${topBorder}>
+        ${mediaBlock}
+        <div class="story-content">
+          <div class="clickable-trigger" data-open="${escapeHtml(item.id)}">
+            ${textLeadKicker}
+            <div class="kicker-row">
+              <div class="kicker-left">
+                <span class="cat-dot" style="background:${catColor(item.category)}"></span>
+                <span class="cat-name">${escapeHtml(item.category_label)}</span>
+                <span>·</span>
+                <span>${escapeHtml(item.source_name)}</span>
+                <span>·</span>
+                <span class="tabular">${escapeHtml(item.published_display)}</span>
+              </div>
+              <div class="kicker-right">${shockInline}${sent}</div>
+            </div>
+            <h3 class="story-title"><a href="#read-${escapeHtml(item.id)}" data-open="${escapeHtml(item.id)}">${escapeHtml(item.title)}</a></h3>
+            <p class="story-summary">${escapeHtml(summaryText)}</p>
+          </div>
+          <div class="story-footer">
+            ${footerMetaLeft(item)}
+            ${sourcesFooterRight(item)}
+          </div>
+        </div>
+      </article>`;
+    }
+
+    function pickHeroAndBrief(list) {
+      if (!list.length) return { lead: null, brief: [] };
+      const isGoodHeroPhoto = (a) => Boolean(a.image_url) && !a.image_url.includes("static-images.vnncdn.net");
+      const lead = list.find((a) => a.source_count > 1 && isGoodHeroPhoto(a) && a.source_name !== "note")
+        || list.find((a) => a.shock_level === "high" && isGoodHeroPhoto(a) && a.source_name !== "note")
+        || list.find((a) => isGoodHeroPhoto(a) && a.source_name !== "note")
+        || list.find((a) => a.image_url)
+        || list[0];
+      const others = list.filter((a) => a.id !== lead.id);
+      const brief = [];
+      const seenCats = new Set([lead.category]);
+      for (const a of others) {
+        if (brief.length >= 4) break;
+        if (!seenCats.has(a.category)) {
+          brief.push(a);
+          seenCats.add(a.category);
+        }
+      }
+      for (const a of others) {
+        if (brief.length >= 4) break;
+        if (!brief.includes(a)) brief.push(a);
+      }
+      return { lead, brief };
+    }
+
+    function heroSectionHtml(lead, brief) {
+      if (!lead) return "";
+      const shockTxt = lead.shock_level === "high" ? `<span class="shock-txt">⚡ 高冲击候选</span>` : "";
+      const sent = sentimentHtml(lead.sentiment);
+      const leadMedia = lead.image_url
+        ? `<div class="lead-media-link clickable-trigger" data-open="${escapeHtml(lead.id)}">${mediaImgHtml(lead, false)}</div>`
+        : "";
+      const wibRows = brief.map((item, idx) => {
+        const num = String(idx + 1).padStart(2, "0");
+        return `<li class="wib-item clickable-trigger" data-open="${escapeHtml(item.id)}">
+          <div class="wib-num">${num}</div>
+          <div>
+            <div class="wib-kicker">
+              <span class="cat-dot" style="background:${catColor(item.category)}"></span>
+              <span class="cat-name">${escapeHtml(item.category_label)}</span>
+              <span>·</span>
+              <span>${escapeHtml(item.source_name)}</span>
+            </div>
+            <h3 class="wib-headline"><a href="#read-${escapeHtml(item.id)}" data-open="${escapeHtml(item.id)}">${escapeHtml(item.title)}</a></h3>
+            <p class="wib-snippet">${escapeHtml(item.summary)}</p>
+          </div>
+        </li>`;
+      }).join("");
+
+      return `<section class="hero-grid" aria-label="头版焦点与今日速览">
+        <article class="lead-card">
+          ${leadMedia}
+          <div class="lead-body">
+            <div class="clickable-trigger" data-open="${escapeHtml(lead.id)}">
+              <div class="kicker-row">
+                <div class="kicker-left">
+                  <span class="cat-dot" style="background:${catColor(lead.category)}"></span>
+                  <span class="cat-name">${escapeHtml(lead.category_label)}</span>
+                  <span>·</span>
+                  <span>头版焦点</span>
+                  <span>·</span>
+                  <span>${escapeHtml(lead.source_name)}</span>
+                  <span>·</span>
+                  <span class="tabular">${escapeHtml(lead.published_display)}</span>
+                </div>
+                <div class="kicker-right">${shockTxt}${sent}</div>
+              </div>
+              <h2 class="lead-title"><a href="#read-${escapeHtml(lead.id)}" data-open="${escapeHtml(lead.id)}">${escapeHtml(lead.title)}</a></h2>
+              <p class="lead-summary">${escapeHtml(lead.summary)}</p>
+            </div>
+            <div class="story-footer">
+              ${footerMetaLeft(lead)}
+              ${sourcesFooterRight(lead)}
+            </div>
+          </div>
+        </article>
+        <aside class="brief-panel" aria-label="今日速览">
+          <div class="brief-panel-head">
+            <h2 class="brief-panel-title">今日速览</h2>
+            <span class="brief-panel-kicker">WORLD IN BRIEF</span>
+          </div>
+          <ol class="brief-panel-list">${wibRows}</ol>
+        </aside>
+      </section>`;
+    }
+
+    function splitRowHtml(item) {
+      const shockTxt = item.shock_level === "high" ? `<span class="shock-txt">⚡ 高冲击</span>` : "";
+      const sent = sentimentHtml(item.sentiment);
+      const hasImg = Boolean(item.image_url);
+      const mediaBlock = hasImg
+        ? `<div class="split-media-link clickable-trigger" data-open="${escapeHtml(item.id)}">${mediaImgHtml(item, false)}</div>`
+        : "";
+      return `<article class="split-card${hasImg ? "" : " no-media"}">
+        ${mediaBlock}
+        <div class="split-body">
+          <div class="clickable-trigger" data-open="${escapeHtml(item.id)}">
+            <div class="kicker-row" style="margin-bottom:4px">
+              <div class="kicker-left">
+                <span class="cat-dot" style="background:${catColor(item.category)}"></span>
+                <span class="cat-name">${escapeHtml(item.category_label)}</span>
+                <span>·</span>
+                <span>${escapeHtml(item.source_name)}</span>
+                <span>·</span>
+                <span class="tabular">${escapeHtml(item.published_display)}</span>
+              </div>
+              <div class="kicker-right">${shockTxt}${sent}</div>
+            </div>
+            <h3 class="split-title"><a href="#read-${escapeHtml(item.id)}" data-open="${escapeHtml(item.id)}">${escapeHtml(item.title)}</a></h3>
+            <p class="split-summary">${escapeHtml(item.summary)}</p>
+          </div>
+          <div class="split-footer">
+            ${footerMetaLeft(item)}
+            ${sourcesFooterRight(item)}
+          </div>
+        </div>
+      </article>`;
+    }
+
+    function briefEntryHtml(item, idx) {
+      const num = String(idx + 1).padStart(2, "0");
+      const shockTxt = item.shock_level === "high" ? `<span class="shock-txt">⚡ 高冲击</span>` : "";
+      const sent = sentimentHtml(item.sentiment);
+      return `<article class="brief-entry">
+        <div class="brief-idx">${num}</div>
+        <div>
+          <div class="clickable-trigger" data-open="${escapeHtml(item.id)}">
+            <div class="kicker-row" style="margin-bottom:2px">
+              <div class="kicker-left">
+                <span class="cat-dot" style="background:${catColor(item.category)}"></span>
+                <span class="cat-name">${escapeHtml(item.category_label)}</span>
+                <span>·</span>
+                <span>${escapeHtml(item.source_name)}</span>
+                <span>·</span>
+                <span class="tabular">${escapeHtml(item.published_display)}</span>
+              </div>
+              <div class="kicker-right">${shockTxt}${sent}</div>
+            </div>
+            <h3 class="brief-entry-title"><a href="#read-${escapeHtml(item.id)}" data-open="${escapeHtml(item.id)}">${escapeHtml(item.title)}</a></h3>
+            <p class="brief-entry-sum">${escapeHtml(item.summary)}</p>
+          </div>
+          <div class="split-footer">
+            ${footerMetaLeft(item)}
+            ${sourcesFooterRight(item)}
+          </div>
+        </div>
+      </article>`;
+    }
+
+    function renderReaderTextContent(item) {
+      const zhParas = (item.body_zh || "").split(/\n\n+/).map((p) => p.trim()).filter(Boolean);
+      const origParas = (item.body_text || "").split(/\n\n+/).map((p) => p.trim()).filter(Boolean);
+      const hasZh = zhParas.length > 0;
+      const hasOrig = origParas.length > 0;
+      const isNativeZh = item.lang === "zh";
+
+      if (!hasZh && !hasOrig) {
+        return `<p class="reader-orig-empty">该来源仅公开了上述标题与摘要，未开放正文页面；如需查看完整原版报道，可点击下方链接访问外文原网页。</p>`;
+      }
+
+      const effMode = (!hasZh && readerLangMode !== "orig") ? "orig" : (isNativeZh ? "zh" : readerLangMode);
+      if (effMode === "zh") {
+        const list = hasZh ? zhParas : origParas;
+        return list.map((p) => `<p class="reader-zh-para">${escapeHtml(p)}</p>`).join("");
+      }
+      if (effMode === "bi") {
+        const count = Math.max(zhParas.length, origParas.length);
+        const blocks = [];
+        for (let i = 0; i < count; i++) {
+          const z = zhParas[i] ? `<p class="reader-bi-zh">${escapeHtml(zhParas[i])}</p>` : "";
+          const o = origParas[i] ? `<p class="reader-bi-orig">${escapeHtml(origParas[i])}</p>` : "";
+          blocks.push(`<div class="reader-bi-block">${z}${o}</div>`);
+        }
+        return blocks.join("");
+      }
+      return origParas.map((p) => `<p class="reader-orig-para">${escapeHtml(p)}</p>`).join("");
+    }
+
+    function openReader(id) {
+      const item = ARTICLES.find((a) => a.id === id);
+      if (!item) return;
+      currentReaderId = id;
+      const modal = document.getElementById("readerModal");
+      const metaEl = document.getElementById("readerMeta");
+      const bodyEl = document.getElementById("readerBody");
+      const footEl = document.getElementById("readerFoot");
+
+      metaEl.innerHTML = `
+        <span class="cat-dot" style="background:${catColor(item.category)}"></span>
+        <span class="cat-name">${escapeHtml(item.category_full)}</span>
+        <span>·</span>
+        <span>${escapeHtml(item.source_name)}</span>
+        <span>·</span>
+        <span class="tabular">${escapeHtml(item.published_display)}</span>`;
+
+      const photoHtml = item.image_url
+        ? `<img class="reader-photo" src="${escapeHtml(item.image_url)}" alt="${escapeHtml(item.title)}" referrerpolicy="no-referrer" onerror="this.remove()" />`
+        : "";
+      const rawTitleHtml = (item.raw_title && item.raw_title.trim() !== item.title.trim())
+        ? `<p class="reader-raw-title">原标题：${escapeHtml(item.raw_title)}</p>`
+        : "";
+      const basisLabel = item.summary_basis === "fulltext" ? "基于原文正文提炼 · 免翻墙直读" : "基于公开摘要整理 · 免翻墙直读";
+      const pts = (item.detail_points || []).filter(Boolean);
+      const ptsHtml = pts.length
+        ? `<ul class="reader-points">${pts.map((p) => `<li>${escapeHtml(p)}</li>`).join("")}</ul>`
+        : "";
+
+      const hasZh = Boolean((item.body_zh || "").trim());
+      const hasOrig = Boolean((item.body_text || "").trim());
+      const showTabs = hasZh && hasOrig && item.lang !== "zh";
+      const tabsHtml = showTabs ? `<div class="reader-lang-tabs" role="tablist">
+          <button class="reader-lang-btn${readerLangMode === "zh" ? " active" : ""}" data-rmode="zh" type="button">中文译文</button>
+          <button class="reader-lang-btn${readerLangMode === "bi" ? " active" : ""}" data-rmode="bi" type="button">双语对照</button>
+          <button class="reader-lang-btn${readerLangMode === "orig" ? " active" : ""}" data-rmode="orig" type="button">外文原文</button>
+        </div>` : "";
+      const secHeading = (item.lang === "zh" || hasZh) ? "正文全文（云端同步翻译）" : "原文内容摘录";
+
+      bodyEl.innerHTML = `
+        <h2 class="reader-title" id="readerTitle">${escapeHtml(item.title)}</h2>
+        ${rawTitleHtml}
+        ${photoHtml}
+        <div class="reader-brief-box">
+          <div class="reader-box-label">
+            <span>中文精读提要</span>
+            <span>${basisLabel}</span>
+          </div>
+          <p class="reader-lead-sum">${escapeHtml(item.summary)}</p>
+          ${ptsHtml}
+        </div>
+        <div class="reader-orig-section">
+          <div class="reader-sec-head">
+            <h3 class="reader-orig-title">${secHeading}</h3>
+            ${tabsHtml}
+          </div>
+          <div id="readerTextMount">${renderReaderTextContent(item)}</div>
+        </div>`;
+
+      const extUrl = item.direct_url || item.url;
+      const isGnews = extUrl.includes("news.google.com");
+      const rel = (item.related_sources || []).filter((s) => s && s.source_name && s.url);
+      const relLinks = rel.length > 1
+        ? rel.map((s) => `<a class="rel-src" href="${escapeHtml(s.url)}" target="_blank" rel="noopener noreferrer" title="跳转外部原媒体网站（原版语言）">${escapeHtml(s.source_name)} ↗</a>`).join("")
+        : `<a class="util-btn" href="${escapeHtml(extUrl)}" target="_blank" rel="noopener noreferrer">访问 ${escapeHtml(item.source_name)} 外文原网页 ↗</a>`;
+      const vpnHint = isGnews ? `<span style="color:var(--ink-muted);font-size:11.5px">（外链经 Google 跳转，国内直连建议以上方站内译文为准）</span>` : "";
+
+      footEl.innerHTML = `
+        <div class="reader-ext-group">${relLinks}${vpnHint}</div>
+        <div class="meta-tags">${footerMetaLeft(item)}</div>`;
+
+      const idx = currentFiltered.findIndex((a) => a.id === id);
+      document.getElementById("readerPrevBtn").disabled = idx <= 0;
+      document.getElementById("readerNextBtn").disabled = idx < 0 || idx >= currentFiltered.length - 1;
+
+      bodyEl.scrollTop = 0;
+      modal.classList.add("open");
+      document.body.style.overflow = "hidden";
+    }
+
+    document.getElementById("readerBody").addEventListener("click", (e) => {
+      const btn = e.target.closest(".reader-lang-btn");
+      if (!btn || !currentReaderId) return;
+      readerLangMode = btn.dataset.rmode || "zh";
+      document.querySelectorAll(".reader-lang-btn").forEach((b) => b.classList.toggle("active", b === btn));
+      const item = ARTICLES.find((a) => a.id === currentReaderId);
+      const mount = document.getElementById("readerTextMount");
+      if (item && mount) mount.innerHTML = renderReaderTextContent(item);
+    });
+
+    function closeReader() {
+      document.getElementById("readerModal").classList.remove("open");
+      document.body.style.overflow = "";
+      currentReaderId = null;
+      if (location.hash && location.hash.startsWith("#read-")) {
+        try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {}
+      }
+    }
+
+    function stepReader(delta) {
+      if (!currentReaderId) return;
+      const idx = currentFiltered.findIndex((a) => a.id === currentReaderId);
+      const next = currentFiltered[idx + delta];
+      if (next) openReader(next.id);
+    }
+
+    document.getElementById("readerCloseBtn").addEventListener("click", closeReader);
+    document.getElementById("readerPrevBtn").addEventListener("click", () => stepReader(-1));
+    document.getElementById("readerNextBtn").addEventListener("click", () => stepReader(1));
+    document.getElementById("readerModal").addEventListener("click", (e) => {
+      if (e.target === e.currentTarget) closeReader();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (!currentReaderId) return;
+      if (e.key === "Escape") closeReader();
+      else if (e.key === "ArrowLeft") stepReader(-1);
+      else if (e.key === "ArrowRight") stepReader(1);
+    });
+
+    document.getElementById("feedContainer").addEventListener("click", (e) => {
+      const ext = e.target.closest("a.rel-src, a.ext-link");
+      if (ext) return;
+      const trigger = e.target.closest("[data-open]");
+      if (!trigger) return;
+      e.preventDefault();
+      openReader(trigger.getAttribute("data-open"));
+    });
+
+    function render() {
+      const q = keyword.trim().toLowerCase();
+      const filtered = ARTICLES.filter((a) => {
+        if (activeCat !== "all" && a.category !== activeCat) return false;
+        if (shockOnly && a.shock_level !== "high") return false;
+        if (!q) return true;
+        const hay = `${a.title} ${a.summary} ${a.source_name} ${a.category_full} ${(a.entities || []).join(" ")}`.toLowerCase();
+        return hay.includes(q);
+      });
+      currentFiltered = filtered;
+
+      const container = document.getElementById("feedContainer");
+      if (!ARTICLES.length) {
+        container.innerHTML = `<div class="empty-state">今日暂无符合条件的新增事件，可点击顶部「往期存档」查阅历史期次。</div>`;
+        return;
+      }
+      if (!filtered.length) {
+        container.innerHTML = `<div class="empty-state">当前筛选条件下暂无匹配事件，可清空搜索词或取消「⚡ 高冲击」。</div>`;
+        return;
+      }
+
+      if (activeView === "grid") {
+        const showEditorial = activeCat === "all" && !shockOnly && !q;
+        if (showEditorial) {
+          const { lead, brief } = pickHeroAndBrief(filtered);
+          const rest = lead ? filtered.filter((a) => a.id !== lead.id) : filtered;
+          const sections = CAT_ORDER.map((code) => {
+            const group = rest.filter((a) => a.category === code);
+            if (!group.length) return "";
+            const meta = CAT_META[code];
+            return `<section class="cat-section">
+              <div class="section-head">
+                <div class="section-head-left">
+                  <h2 class="section-title"><span class="cat-dot" style="background:${meta.color};width:8px;height:8px"></span>${escapeHtml(meta.full_label)}</h2>
+                  <span class="section-kicker">${escapeHtml(meta.en_kicker)}</span>
+                </div>
+                <span class="section-desc">${escapeHtml(meta.desc)}</span>
+              </div>
+              <div class="cards-grid">${group.map(storyCardHtml).join("")}</div>
+            </section>`;
+          }).join("");
+          container.innerHTML = heroSectionHtml(lead, brief) + sections;
+        } else {
+          container.innerHTML = `<div class="cards-grid">${filtered.map(storyCardHtml).join("")}</div>`;
+        }
+      } else if (activeView === "split") {
+        container.innerHTML = `<div class="split-list">${filtered.map(splitRowHtml).join("")}</div>`;
+      } else {
+        container.innerHTML = `<div class="brief-stream">${filtered.map(briefEntryHtml).join("")}</div>`;
+      }
+    }
+
+    function syncThemeBtn() {
+      const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+      const btn = document.getElementById("themeToggleBtn");
+      if (btn) btn.textContent = isDark ? "☀ 纸感" : "☾ 深色";
+      const metaTheme = document.querySelector('meta[name="theme-color"]');
+      if (metaTheme) metaTheme.setAttribute("content", isDark ? "#0F1216" : "#FBF8F3");
+    }
+
+    document.getElementById("themeToggleBtn").addEventListener("click", () => {
+      const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      if (next === "dark") document.documentElement.setAttribute("data-theme", "dark");
+      else document.documentElement.removeAttribute("data-theme");
+      try { localStorage.setItem("vb_theme", next); } catch (e) {}
+      syncThemeBtn();
+    });
+    syncThemeBtn();
+
+    document.getElementById("catTabs").addEventListener("click", (e) => {
+      const btn = e.target.closest(".sec-tab");
+      if (!btn) return;
+      document.querySelectorAll(".sec-tab").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      activeCat = btn.dataset.cat;
+      render();
+    });
+
+    document.getElementById("shockOnlyBtn").addEventListener("click", (e) => {
+      shockOnly = !shockOnly;
+      e.currentTarget.classList.toggle("active", shockOnly);
+      render();
+    });
+
+    document.querySelectorAll(".view-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".view-btn").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        activeView = btn.dataset.view;
+        render();
+      });
+    });
+
+    document.getElementById("searchInput").addEventListener("input", (e) => {
+      keyword = e.target.value;
+      render();
+    });
+
+    document.getElementById("downloadCsvBtn").addEventListener("click", () => {
+      const blob = new Blob(["﻿" + EVENTS_CSV], { type: "text/csv;charset=utf-8;" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "malaysia_empirical_events_20261206.csv";
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast("已导出实证事件底表 CSV（支持 Excel / Stata / Python）");
+    });
+
+    document.getElementById("copyMdBtn").addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(BRIEFING_MD);
+        showToast("已复制 Markdown 简报，可直接发飞书 / 企微 / 笔记");
+      } catch {
+        showToast("浏览器限制剪贴板访问，可直接打开 output/briefing.md");
+      }
+    });
+
+    const IS_LOCAL_SERVER = location.protocol.startsWith("http") && ["127.0.0.1", "localhost"].includes(location.hostname);
+    if (!IS_LOCAL_SERVER) {
+      const rb = document.getElementById("refreshBtn");
+      rb.textContent = UPDATE_LABEL;
+      rb.classList.remove("util-btn-accent");
+    }
+
+    document.getElementById("refreshBtn").addEventListener("click", async () => {
+      const btn = document.getElementById("refreshBtn");
+      if (!IS_LOCAL_SERVER) {
+        showToast(location.protocol === "file:"
+          ? "离线预览：运行 local/本机运行并打开简报.command 可立即抓取最新新闻"
+          : "云端版每日北京时间 08:00 自动发布，也可在 GitHub Actions 手动运行");
+        return;
+      }
+      btn.disabled = true;
+      btn.textContent = "抓取更新中…";
+      try {
+        const res = await fetch("/api/refresh?country=my", { method: "POST" });
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        showToast("已更新最新新闻与 CSV 底表，正在刷新页面…");
+        setTimeout(() => location.reload(), 500);
+      } catch (err) {
+        showToast("刷新失败，请检查终端日志");
+        btn.disabled = false;
+        btn.textContent = "立即刷新";
+      }
+    });
+
+    document.getElementById("sourceStatus").textContent =
+      "监测信源：" + SOURCES.map((s) => `${s.name}(${s.error ? "异常" : s.count + "条"})`).join(" · ");
+
+    function openFromHash() {
+      if (location.hash && location.hash.startsWith("#read-")) {
+        const aid = decodeURIComponent(location.hash.slice(6));
+        if (aid && ARTICLES.some((a) => a.id === aid)) openReader(aid);
+      }
+    }
+    window.addEventListener("hashchange", openFromHash);
+
+    render();
+    openFromHash();
+    
+    (function initCountrySidebar() {
+      const sb = document.getElementById("countrySidebar");
+      const bd = document.getElementById("sidebarBackdrop");
+      const openBtn = document.getElementById("mobileCountryBtn");
+      const closeBtn = document.getElementById("sidebarCloseBtn");
+      function toggle(show) {
+        if (!sb || !bd) return;
+        sb.classList.toggle("open", show);
+        bd.classList.toggle("open", show);
+        document.body.style.overflow = show ? "hidden" : "";
+      }
+      if (openBtn) openBtn.addEventListener("click", () => toggle(true));
+      if (closeBtn) closeBtn.addEventListener("click", () => toggle(false));
+      if (bd) bd.addEventListener("click", () => toggle(false));
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && sb && sb.classList.contains("open")) toggle(false);
+      });
+
+      if (location.protocol !== "file:") {
+        fetch("../../../countries_manifest.json", { cache: "no-cache" })
+          .then((r) => (r.ok ? r.json() : null))
+          .then((data) => {
+            if (!data || !data.countries) return;
+            if (typeof data.total_curated === "number") {
+              const aEl = document.querySelector('[data-sb-count="asean"]');
+              if (aEl) aEl.textContent = String(data.total_curated);
+            }
+            Object.entries(data.countries).forEach(([code, info]) => {
+              const cEl = document.querySelector('[data-sb-count="' + code + '"]');
+              if (cEl && typeof info.curated_count === "number") {
+                cEl.textContent = String(info.curated_count);
+              }
+              const sEl = document.querySelector('[data-sb-shock="' + code + '"]');
+              if (sEl) {
+                sEl.classList.toggle("show", Number(info.high_shocks || 0) > 0);
+              }
+            });
+          })
+          .catch(() => {});
+      }
+    })();
+
+  </script>
+</body>
+</html>
