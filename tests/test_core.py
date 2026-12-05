@@ -404,37 +404,28 @@ class PdfExporterTests(unittest.TestCase):
             s6, generated_at=now, fx=fx, site_url="https://ex.github.io/vb/", issue_date="2026-12-05"
         )
         self.assertIn("tier-spacious", h6)
-        self.assertIn("TOP CALL", h6)
+        self.assertNotIn("TOP CALL", h6)
+        self.assertNotIn('<div class="lead-photo">', h6)
         self.assertIn("kpi-grid", h6)
         self.assertIn("sec-ribbon", h6)
         self.assertIn("cov-card", h6)
         self.assertIn("https://ex.github.io/vb/archive/2026-12-05.html#read-art00", h6)
         self.assertIn("USD / VND", h6)
-        self.assertNotIn('<div class="lead-photo">', h6, "无本地图片文件时不应渲染空图框")
+        self.assertIn(">01<", h6)
+        self.assertIn(">06<", h6)
 
         s24 = self._sample_articles(24)
-        with tempfile.TemporaryDirectory() as tmp:
-            out_dir = Path(tmp)
-            img_dir = out_dir / "images"
-            img_dir.mkdir()
-            # 写入合法 1x1 PNG 供头版焦点嵌入测试
-            tiny_png = (
-                b"\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR\x00\x00\x00\x01\x00\x00\x00\x01"
-                b"\x08\x02\x00\x00\x00\x90wS\xde\x00\x00\x00\x0cIDATx\x9cc\xf8\xcf\xc0\x00\x00"
-                b"\x03\x01\x01\x00\x18\xdd\x8d\xb0\x00\x00\x00\x00IEND\xaeB`\x82"
-            )
-            (img_dir / "art00.png").write_bytes(tiny_png)
-            s24[0]["local_image"] = "images/art00.png"
-            h24 = pdf_exporter.render_onepage_pdf_html(
-                s24, generated_at=now, fx=fx, site_url="https://ex.github.io/vb/", issue_date="2026-12-05", output_dir=out_dir
-            )
-            self.assertIn("tier-dense", h24)
-            self.assertIn("ib-sidebar", h24)
-            self.assertIn('src="images/art00.png"', h24)
-            self.assertIn(">24<", h24)
-            for art in s24:
-                self.assertIn(art["title"], h24)
-                self.assertIn(art["summary"], h24)
+        h24 = pdf_exporter.render_onepage_pdf_html(
+            s24, generated_at=now, fx=fx, site_url="https://ex.github.io/vb/", issue_date="2026-12-05"
+        )
+        self.assertIn("tier-dense", h24)
+        self.assertIn("ib-sidebar", h24)
+        self.assertNotIn("TOP CALL", h24)
+        self.assertIn(">01<", h24)
+        self.assertIn(">24<", h24)
+        for art in s24:
+            self.assertIn(art["title"], h24)
+            self.assertIn(art["summary"], h24)
 
     def test_count_pdf_pages_handles_page_vs_pages(self):
         fake = b"%PDF-1.4\n1 0 obj << /Type /Pages /Kids [2 0 R] /Count 1 >> endobj\n2 0 obj << /Type /Page /Parent 1 0 R >> endobj\n"

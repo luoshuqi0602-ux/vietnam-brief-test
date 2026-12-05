@@ -3,9 +3,8 @@
 融合高盛 / 中金投行宏观晨报（Institutional Morning Research Note）视觉规范：
 - 顶部深海军蓝研报眉栏 + 酒红鎏金分割线 + 期号与在线交互终端入口
 - 4 张独立 KPI 指标卡（Vietcombank 核心汇率 + 本期实证脉冲与五维占比色条）
-- 左宽右窄（56.5% : 43.5%）非对称研报栅格：左侧「头版焦点（含本地缓存实景配图）」+ 栏目色带分组；
-  右侧冷灰分维快讯栏，全部 1–24 条均保留完整摘要、衬线粗体标题与无衬线正文对比，
-  并由前端同步自适应缩放严格保证 1 页输出，零第三方 pip 依赖。
+- 左主研报栏（54.5%）+ 右冷灰分维栏（45.5%）非对称双栏：全部 1–24 条统一归入 5 维栏目色带、
+  保留完整中文摘要与衬线粗体标题/无衬线正文对比，前端同步自适应缩放严格保证 1 页输出，零第三方 pip 依赖。
 """
 
 from __future__ import annotations
@@ -59,36 +58,6 @@ def _article_link(article: Dict[str, Any], site_url: str, issue_date: str) -> st
     return (article.get("direct_url") or article.get("resolved_url") or article.get("url") or "").strip()
 
 
-def _resolve_local_image(article: Dict[str, Any], output_dir: Optional[Path]) -> str:
-    """仅返回磁盘上实际存在的本地缓存配图相对路径，避免无头打印时阻塞或裂图。"""
-    if output_dir is None:
-        return ""
-    loc = str(article.get("local_image") or "").strip()
-    if not loc or loc.startswith(("http://", "https://", "/")):
-        return ""
-    candidate = Path(output_dir) / loc
-    if candidate.is_file():
-        return loc
-    return ""
-
-
-def _pick_lead_article(items: List[Dict[str, Any]], output_dir: Optional[Path]) -> Dict[str, Any]:
-    """优选头版焦点：高冲击带图 > 多源印证带图 > 首篇带图 > 首篇高冲击 > 首篇。"""
-    for a in items:
-        if a.get("shock_level") == "high" and _resolve_local_image(a, output_dir):
-            return a
-    for a in items:
-        if int(a.get("source_count") or 1) > 1 and _resolve_local_image(a, output_dir):
-            return a
-    for a in items:
-        if _resolve_local_image(a, output_dir):
-            return a
-    for a in items:
-        if a.get("shock_level") == "high":
-            return a
-    return items[0]
-
-
 def _article_weight(article: Dict[str, Any]) -> float:
     summary_len = len(str(article.get("summary") or ""))
     title_len = len(str(article.get("title") or ""))
@@ -100,15 +69,13 @@ def _group_weight(arts: List[Dict[str, Any]]) -> float:
 
 
 def _partition_category_groups(
-    rest: List[Dict[str, Any]],
-    *,
-    lead_weight: float,
+    items: List[Dict[str, Any]],
 ) -> Tuple[List[Dict[str, Any]], List[Dict[str, Any]]]:
-    """将剩余报道按 5 维研究分类智能配平到左栏与右侧栏，尽量保持同一维度完整不拆分。"""
+    """将全部报道按 5 维研究分类智能配平到左栏与右侧栏，保持统一版式且尽量不拆分同一维度。"""
     groups: List[Dict[str, Any]] = []
     for cat in CATEGORY_ORDER:
         bucket = [
-            a for a in rest
+            a for a in items
             if (a.get("category") if a.get("category") in CATEGORIES else "macro_market") == cat
         ]
         if bucket:
@@ -120,20 +87,20 @@ def _partition_category_groups(
     if len(groups) == 1:
         only = groups[0]
         arts = only["items"]
-        if len(arts) <= 3:
-            return [], [only]
-        split_at = max(1, (len(arts) - 1) // 2)
+        if len(arts) == 1:
+            return [only], []
+        split_at = (len(arts) + 1) // 2
         left_g = {"cat": only["cat"], "items": arts[:split_at], "continued": False, "weight": _group_weight(arts[:split_at])}
         right_g = {"cat": only["cat"], "items": arts[split_at:], "continued": True, "weight": _group_weight(arts[split_at:])}
         return [left_g], [right_g]
 
     k = len(groups)
-    # 右侧栏宽度较窄（43.5% vs 左栏 56.5%），同字数折行高度约高 1.28 倍，按等效视觉高度配平左右两栏
-    side_factor = 1.28
-    best_mask = 0
+    # 右侧栏略窄（45.5% vs 左栏 54.5%），同字数折行高度约高 1.22 倍，按等效视觉高度配平左右两栏
+    side_factor = 1.22
+    best_mask = 1
     best_score = float("inf")
-    for mask in range(0, (1 << k) - 1):  # 保证右侧栏至少包含 1 个维度
-        lw = lead_weight
+    for mask in range(1, (1 << k) - 1):  # 保证左右两栏均至少包含 1 个维度
+        lw = 0.0
         rw = 0.0
         order_penalty = 0.0
         for i in range(k):
@@ -151,7 +118,7 @@ def _partition_category_groups(
     right_groups = [groups[i] for i in range(k) if not (best_mask & (1 << i))]
 
     # 极端情况：单一维度条目过多导致左右视觉高度失衡超过 5.0 权重，将该维度平滑拆分为本栏 + （续）
-    lw_final = lead_weight + sum(g["weight"] for g in left_groups)
+    lw_final = sum(g["weight"] for g in left_groups)
     rw_final = sum(g["weight"] for g in right_groups) * side_factor
     if abs(lw_final - rw_final) > 5.0:
         heavier = right_groups if rw_final > lw_final else left_groups
@@ -289,85 +256,6 @@ def _render_kpi_cards(
     )
     cards.append(pulse_card)
     return '<section class="kpi-grid">' + "".join(cards) + "</section>"
-
-
-def _render_lead_card(
-    article: Dict[str, Any],
-    *,
-    site_url: str,
-    issue_date: str,
-    output_dir: Optional[Path],
-    show_extra_point: bool,
-) -> Tuple[str, bool]:
-    cat = article.get("category") if article.get("category") in CATEGORIES else "macro_market"
-    cat_meta = CATEGORIES[cat]
-    src_name = html.escape(str(article.get("source_name") or ""))
-    src_cnt = int(article.get("source_count") or 1)
-    src_display = f"{src_name} 等{src_cnt}家" if src_cnt > 1 else src_name
-    pub_time = html.escape(_format_cn_time(str(article.get("published_at") or "")))
-    badges_html = _render_badges(article)
-
-    title = html.escape(str(article.get("title") or ""))
-    summary = html.escape(str(article.get("summary") or ""))
-    href = _article_link(article, site_url, issue_date)
-    title_inner = (
-        f'<a href="{html.escape(href)}" target="_blank" rel="noopener noreferrer">{title}</a>'
-        if href
-        else title
-    )
-
-    local_img = _resolve_local_image(article, output_dir)
-    has_photo = bool(local_img)
-    photo_html = (
-        '<div class="lead-photo">'
-        f'<img src="{html.escape(local_img)}" alt="{title}" '
-        'onerror="var p=this.closest(\'.lead-photo\');if(p){var b=p.parentElement;p.remove();if(b)b.classList.remove(\'has-photo\');}" />'
-        "</div>"
-        if has_photo
-        else ""
-    )
-
-    extra_html = ""
-    if show_extra_point:
-        pts = [str(p).strip() for p in (article.get("detail_points") or []) if str(p).strip()][:2]
-        if pts:
-            li_html = "".join(f"<li>{html.escape(p)}</li>" for p in pts)
-            extra_html = f'<ul class="lead-points">{li_html}</ul>'
-
-    ents = [str(e).strip() for e in (article.get("entities") or []) if str(e).strip()][:3]
-    ents_html = (
-        '<div class="lead-ents">' + "".join(f'<span class="ent-pill">#{html.escape(e)}</span>' for e in ents) + "</div>"
-        if ents and show_extra_point
-        else ""
-    )
-
-    body_cls = "lead-inner has-photo" if has_photo else "lead-inner"
-    card_html = (
-        '<article class="lead-card">'
-        '<div class="lead-head">'
-        '<span class="lead-head-l">'
-        '<span class="top-call-pill">01 · 头版焦点 TOP CALL</span>'
-        f'<span class="cat-dot" style="background:{cat_meta["color"]}"></span>'
-        f'<span class="lead-cat">{html.escape(cat_meta["label"])}</span>'
-        '<span class="sep">·</span>'
-        f'<span class="lead-src">{src_display}</span>'
-        '<span class="sep">·</span>'
-        f'<span class="tm-lbl">{pub_time}</span>'
-        "</span>"
-        f'<span class="meta-r">{badges_html}</span>'
-        "</div>"
-        f'<div class="{body_cls}">'
-        f"{photo_html}"
-        '<div class="lead-copy">'
-        f'<h2 class="lead-title">{title_inner}</h2>'
-        f'<p class="lead-sum">{summary}</p>'
-        "</div>"
-        "</div>"
-        f"{extra_html}"
-        f"{ents_html}"
-        "</article>"
-    )
-    return card_html, has_photo
 
 
 def _render_entry_html(
@@ -536,20 +424,10 @@ def render_onepage_pdf_html(
         else:
             density_cls = "tier-dense"
 
-        lead = _pick_lead_article(items, output_dir)
-        lead_html, has_photo = _render_lead_card(
-            lead,
-            site_url=norm_site,
-            issue_date=day_str,
-            output_dir=output_dir,
-            show_extra_point=(n <= 10),
-        )
-        rest = [a for a in items if a.get("id") != lead.get("id")]
-        lead_weight = 2.7 if has_photo else 2.0
-        left_groups, right_groups = _partition_category_groups(rest, lead_weight=lead_weight)
+        left_groups, right_groups = _partition_category_groups(items)
 
         show_entities = n <= 8
-        idx = 2
+        idx = 1
         left_sections: List[str] = []
         for g in left_groups:
             sec_html, idx = _render_category_group(
@@ -575,15 +453,21 @@ def render_onepage_pdf_html(
             right_sections.append(sec_html)
 
         cov_html = _render_coverage_card(items) if n <= 8 else ""
+        main_head = (
+            '<div class="col-title-bar main-title-bar">'
+            '<span class="col-kicker main-kicker">CORE EMPIRICAL BRIEFING</span>'
+            '<span class="col-zh">核心实证简报</span>'
+            "</div>"
+        )
         sidebar_head = (
-            '<div class="side-title-bar">'
-            '<span class="side-kicker">SECTOR &amp; POLICY BRIEFING</span>'
-            '<span class="side-zh">分维快讯全览</span>'
+            '<div class="col-title-bar">'
+            '<span class="col-kicker">SECTOR &amp; POLICY BRIEFING</span>'
+            '<span class="col-zh">分维快讯全览</span>'
             "</div>"
         )
         content_html = (
             '<div class="ib-grid" id="briefGrid">'
-            f'<div class="col-main" id="colLeft">{lead_html}{"".join(left_sections)}</div>'
+            f'<div class="col-main" id="colLeft">{main_head}{"".join(left_sections)}</div>'
             f'<aside class="ib-sidebar" id="colRight">{sidebar_head}{"".join(right_sections)}{cov_html}</aside>'
             "</div>"
         )
@@ -869,13 +753,18 @@ def render_onepage_pdf_html(
 
     .ib-grid {{
       display: grid;
-      grid-template-columns: 56.5fr 43.5fr;
+      grid-template-columns: 54.5fr 45.5fr;
       gap: 3.8mm;
       align-items: start;
       min-height: 0;
     }}
 
     .col-main {{
+      background: var(--surface);
+      border: 0.6pt solid var(--slate-border);
+      border-top: 2pt solid var(--crimson);
+      border-radius: 0 0 3.5pt 3.5pt;
+      padding: calc(5pt * var(--fit)) calc(6.8pt * var(--fit));
       display: flex;
       flex-direction: column;
       min-width: 0;
@@ -892,140 +781,32 @@ def render_onepage_pdf_html(
       min-width: 0;
     }}
 
-    .side-title-bar {{
+    .col-title-bar {{
       display: flex;
       align-items: baseline;
       justify-content: space-between;
       padding-bottom: calc(3pt * var(--fit));
-      margin-bottom: calc(4pt * var(--fit));
+      margin-bottom: calc(4.5pt * var(--fit));
       border-bottom: 0.8pt solid #CBD5E1;
     }}
 
-    .side-kicker {{
+    .main-title-bar {{
+      border-bottom-color: #E2D5C3;
+    }}
+
+    .col-kicker {{
       font-size: calc(5.8pt * var(--fit));
       font-weight: 700;
       letter-spacing: 0.12em;
       color: var(--navy);
     }}
 
-    .side-zh {{
+    .main-kicker {{ color: var(--crimson); }}
+
+    .col-zh {{
       font-size: calc(6.4pt * var(--fit));
       font-weight: 700;
       color: var(--ink-muted);
-    }}
-
-    /* ---- 头版焦点盒 (TOP CALL + 实景图) ---- */
-    .lead-card {{
-      background: linear-gradient(135deg, #FBF8F1 0%, #F4EDE0 100%);
-      border: 0.7pt solid #DECFA8;
-      border-left: 3pt solid var(--crimson);
-      border-radius: 3pt;
-      padding: calc(5.5pt * var(--fit)) calc(7pt * var(--fit));
-      margin-bottom: calc(5.5pt * var(--fit));
-    }}
-
-    .lead-head {{
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 4pt;
-      margin-bottom: calc(3.5pt * var(--fit));
-      font-size: calc(6.1pt * var(--fit));
-      color: var(--ink-muted);
-    }}
-
-    .lead-head-l {{
-      display: inline-flex;
-      align-items: center;
-      gap: 3.5pt;
-      min-width: 0;
-      overflow: hidden;
-      text-overflow: ellipsis;
-      white-space: nowrap;
-    }}
-
-    .top-call-pill {{
-      background: var(--crimson);
-      color: #FFFFFF;
-      font-size: calc(5.7pt * var(--fit));
-      font-weight: 700;
-      letter-spacing: 0.05em;
-      padding: 1pt 4.5pt;
-      border-radius: 2pt;
-      flex-shrink: 0;
-    }}
-
-    .lead-cat {{ font-weight: 700; color: var(--ink); }}
-
-    .lead-inner {{
-      display: block;
-    }}
-
-    .lead-inner.has-photo {{
-      display: grid;
-      grid-template-columns: calc(var(--lead-img-w) * var(--fit)) minmax(0, 1fr);
-      gap: calc(6.5pt * var(--fit));
-      align-items: start;
-    }}
-
-    .lead-photo {{
-      width: 100%;
-      height: calc(var(--lead-img-h) * var(--fit));
-      border-radius: 2.5pt;
-      overflow: hidden;
-      border: 0.6pt solid rgba(15, 34, 61, 0.16);
-      background: #E7E0D2;
-    }}
-
-    .lead-photo img {{
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }}
-
-    .lead-copy {{ min-width: 0; }}
-
-    .lead-title {{
-      margin: 0 0 calc(2.5pt * var(--fit));
-      font-family: var(--font-serif);
-      font-size: calc(var(--fs-lead-title) * var(--fit));
-      font-weight: 700;
-      line-height: 1.28;
-      color: var(--navy);
-    }}
-
-    .lead-sum {{
-      margin: 0;
-      font-size: calc(var(--fs-lead-sum) * var(--fit));
-      line-height: 1.42;
-      color: var(--ink-body);
-    }}
-
-    .lead-points {{
-      margin: calc(4.5pt * var(--fit)) 0 0;
-      padding: calc(4pt * var(--fit)) 0 0 11pt;
-      border-top: 0.5pt dashed #DECFA8;
-      font-size: calc(var(--fs-sum) * var(--fit));
-      line-height: 1.45;
-      color: var(--ink-body);
-    }}
-
-    .lead-points li {{ margin-bottom: 2pt; }}
-
-    .lead-ents {{
-      margin-top: calc(4pt * var(--fit));
-      display: flex;
-      flex-wrap: wrap;
-      gap: 4pt;
-    }}
-
-    .ent-pill {{
-      font-size: calc(6.3pt * var(--fit));
-      color: var(--navy-mid);
-      background: rgba(15, 34, 61, 0.07);
-      padding: 0.5pt 4pt;
-      border-radius: 2pt;
     }}
 
     /* ---- 栏目色带 (Section Ribbon) ---- */
@@ -1233,66 +1014,54 @@ def render_onepage_pdf_html(
 
     /* ---- 密度档位：确保 1–24 条均保留完整摘要并呈现最佳印刷比例 ---- */
     .tier-spacious {{
-      --lead-img-w: 44mm;
-      --lead-img-h: 29mm;
-      --fs-lead-title: 11.4pt;
-      --fs-lead-sum: 8.8pt;
       --fs-sec: 8.6pt;
       --fs-sec-en: 5.8pt;
-      --grp-mb: 8pt;
+      --grp-mb: 8.5pt;
       --num-w: 17pt;
       --col-gap: 5pt;
-      --pad-y: 6.5pt;
-      --fs-num: 10.5pt;
+      --pad-y: 7pt;
+      --fs-num: 10.8pt;
       --fs-meta: 7pt;
       --mb-meta: 2pt;
-      --fs-title: 10pt;
-      --lh-title: 1.34;
+      --fs-title: 10.2pt;
+      --lh-title: 1.35;
       --mb-title: 2.5pt;
-      --fs-sum: 8.4pt;
-      --lh-sum: 1.5;
+      --fs-sum: 8.5pt;
+      --lh-sum: 1.52;
     }}
 
     .tier-medium {{
-      --lead-img-w: 38mm;
-      --lead-img-h: 25mm;
-      --fs-lead-title: 10pt;
-      --fs-lead-sum: 7.7pt;
       --fs-sec: 7.9pt;
       --fs-sec-en: 5.4pt;
       --grp-mb: 5.5pt;
       --num-w: 14pt;
       --col-gap: 4pt;
-      --pad-y: 4pt;
-      --fs-num: 9pt;
+      --pad-y: 4.4pt;
+      --fs-num: 9.2pt;
       --fs-meta: 6.2pt;
       --mb-meta: 1.2pt;
-      --fs-title: 8.6pt;
+      --fs-title: 8.7pt;
       --lh-title: 1.3;
-      --mb-title: 1.6pt;
-      --fs-sum: 7.3pt;
-      --lh-sum: 1.4;
+      --mb-title: 1.8pt;
+      --fs-sum: 7.4pt;
+      --lh-sum: 1.42;
     }}
 
     .tier-dense {{
-      --lead-img-w: 33mm;
-      --lead-img-h: 22mm;
-      --fs-lead-title: 9.1pt;
-      --fs-lead-sum: 6.9pt;
-      --fs-sec: 7.3pt;
-      --fs-sec-en: 5pt;
-      --grp-mb: 4pt;
-      --num-w: 12.5pt;
-      --col-gap: 3.2pt;
-      --pad-y: 2.4pt;
-      --fs-num: 8pt;
-      --fs-meta: 5.8pt;
-      --mb-meta: 0.8pt;
-      --fs-title: 7.8pt;
-      --lh-title: 1.24;
-      --mb-title: 1pt;
-      --fs-sum: 6.6pt;
-      --lh-sum: 1.32;
+      --fs-sec: 7.5pt;
+      --fs-sec-en: 5.1pt;
+      --grp-mb: 4.5pt;
+      --num-w: 13pt;
+      --col-gap: 3.4pt;
+      --pad-y: 2.9pt;
+      --fs-num: 8.2pt;
+      --fs-meta: 5.9pt;
+      --mb-meta: 0.9pt;
+      --fs-title: 8.1pt;
+      --lh-title: 1.26;
+      --mb-title: 1.2pt;
+      --fs-sum: 6.8pt;
+      --lh-sum: 1.34;
     }}
 
     .tight-clamp .entry-title {{
