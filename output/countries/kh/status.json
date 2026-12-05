@@ -3,38 +3,18 @@
   "country_zh": "柬埔寨",
   "level": "degraded",
   "level_label": "⚠️ 部分异常",
-  "message": "6 个信源抓取失败（关税、运河与外资（Bing）、宏观与多边评估（Bing）、政局与治理（Bing）、柬埔寨官方机构（NBC/CDC/财政部/CSX）等）",
-  "checked_at": "2026-12-05T22:24:41+08:00",
-  "sources_total": 13,
+  "message": "1 个信源抓取失败（银行、MFI与地产信用（Bing））",
+  "checked_at": "2026-12-05T23:03:10+08:00",
+  "sources_total": 14,
   "sources_failed": [
     {
-      "name": "关税、运河与外资（Bing）",
-      "error": "ParseError: syntax error: line 1, column 0"
-    },
-    {
-      "name": "宏观与多边评估（Bing）",
-      "error": "ParseError: syntax error: line 1, column 0"
-    },
-    {
-      "name": "政局与治理（Bing）",
-      "error": "ParseError: syntax error: line 1, column 0"
-    },
-    {
-      "name": "柬埔寨官方机构（NBC/CDC/财政部/CSX）",
-      "error": "ParseError: syntax error: line 1, column 0"
-    },
-    {
-      "name": "监管、财税与金融政策（Bing）",
-      "error": "ParseError: syntax error: line 1, column 0"
-    },
-    {
       "name": "银行、MFI与地产信用（Bing）",
-      "error": "ParseError: syntax error: line 1, column 0"
+      "error": "ParseError: not well-formed (invalid token): line 1, column 41"
     }
   ],
   "sources_empty": [],
-  "curated_count": 20,
-  "ai_enabled": false,
-  "ai_processed_this_run": 0,
+  "curated_count": 22,
+  "ai_enabled": true,
+  "ai_processed_this_run": 61,
   "fx_ok": true
 }

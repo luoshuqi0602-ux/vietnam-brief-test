@@ -1,108 +1,108 @@
-# 菲律宾金融实证政经简报 (2026-12-05)
-> 更新时间：2026-12-05 22:27 (UTC+8) | 模式：零密钥直出模式 | 本期精选 24 条（高冲击候选 6 条）
+# 菲律宾国别动态每日简报 (2026-12-05)
+> 更新时间：2026-12-05 23:15 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 1 条）
 
-## 1. 制度改革与金融监管（5 条）
+## 1. 政治：党政会议、政策、法治与治理（5 条）
 
-1. **菲律宾央行今年仍不排除加息 行长:视通胀走势而定** [高冲击候选]
-   - 【制度改革与金融监管】来自 KLSE Screener 的定向监测线索：涉及 BSP/菲律宾央行 / 通胀/PSA宏观，具备潜在外生冲击/事件研究关注价值，点击可直达原文核查细节。
-   - 来源：KLSE Screener（12-05 19:48） | 情绪：中性 | 主体：BSP/菲律宾央行 / 通胀/PSA宏观 | [原文](https://news.google.com/rss/articles/CBMi6gJBVV95cUxOZnpkVXU4c0wxX0oyN2U4RDZReEJTWUZrWU5YcWVYQWRrWXpNQ003bzZ3bWJmWDMydUsxSktLcDJJdVN1VmpCRlBaUUhYNDBwMm9DQXF3LXkyYUVrU1A3Z05ibjhDMEZIT2JLWElHQTlFOGNSUTRaMWpBR01JRFBZUExvNU1VRlhSWVhmWFNxaUZGTVNIaWZQd1lkVm56RU1DbTc3WWhfRWRpTkVTWWFLanBnT21abmtQNTdHZl9QYkhhYjhreE9JVGxJdDNIN3Npa1JMN3FRTEI2RS0yLTRiRDI0a0RPajl5VmNrX0JFRFRMb1ZSTW9hczZ3bWN4bjVrd1BDNjRGTER3WFRYTmR4cXRVb2tONW8tRUV3SGlIS3hmRmR0d29kRTQtQWdtUXFuSHdmdTdITjNFenctRElFZTFqa1hHb3o5VDlGc3FWODBjX01DN0NRYUgtUFBPYm1YSnFlZWNXWWRqdw?oc=5)
+1. **杜特尔特涉嫌反人类罪受审** [高冲击候选]
+   - 杜特尔特因涉嫌反人类罪在菲律宾法庭受审。
+   - 来源：BBC（12-05 19:15） | 情绪：偏空 | 主体：杜特尔特 | [原文](https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxLWh2dTBZeldHZHFoTl9pWTFvQXd5ak5TWHRSUGs3a0FIaUs0ekNfazBoTDJtWXEya0V3NlRyRk9yNnNzV0w0NF81V0pCRGhK?oc=5)
 
-2. **Philippine central bank chief says another rate hike still possible this year** [高冲击候选]
-   - 【制度改革与金融监管】来自 联合早报 的定向监测线索：具备潜在外生冲击/事件研究关注价值，点击可直达原文核查细节。
-   - 来源：联合早报（12-05 19:27） | 情绪：中性 | [原文](https://news.google.com/rss/articles/CBMirwFBVV95cUxNb0M2aVhCUmJnNTg0eW9IbDFEbjNTNDNPLUtvci1mOG9GX0Q0Y29vUWVFT3czY1NSVjNidHlicURIY2NMeTF2MUlGZmx5alp1NjRjaUNKQmVlRW5OSDkwTmtaY0VNUEdxUFZhUWtkeTdaN3hJN3MySjE2VFpIMlRZSVRkVGZHTTlQbHhGV092Qm9rbmpDSzMxZ01UWEtIS2VobmZtaFJqOHBqM2VibUtz?oc=5)
+2. **杜特尔特副总统坚持16票定罪**
+   - 杜特尔特副总统在第49天的弹劾审判中坚称需要16票才能定罪。
+   - 来源：Facebook（12-05 20:32） | 情绪：中性 | 主体：杜特尔特 / 弹劾审判 | [原文](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaUR4aThUY29WSWNRWmpNb2NXUnVLcWdzbjdXaTlmNFZiYmh0Yl9NbDZ3WmlIRlkwNnNPeE9xR05QVTh2R0Z6LWJ3VW5JdmxIU1NsZG9GVzNpZ1lWNjB1cjVVa2lnTDhiSEQxR1FBVkg3cjVEdUx0NUg2aDhhaU8tV2JFSlNwSlE1SHE0LVBtQVVYdk9XRmFtcFFUMGg0VWRuOEJVb1U4eU9JTFJERlV1Q1NUNVRxS2lhUF9HOWVjTE9JcFRTeW1XbUt0NmFEUUg2TGthWA?oc=5)
 
-3. **菲央行行长称今年仍可能再加息** [高冲击候选]
-   - 【制度改革与金融监管】来自 联合早报 的定向监测线索：涉及 BSP/菲律宾央行，具备潜在外生冲击/事件研究关注价值，点击可直达原文核查细节。
-   - 来源：联合早报（12-05 19:07） | 情绪：中性 | 主体：BSP/菲律宾央行 | [原文](https://news.google.com/rss/articles/CBMihAFBVV95cUxNUEc0RFdjalM2Z0U2UzVUaGNFeGJjdVlmVU9PM0ZRWTItSnRuV0M2SUF5c2FkOUx3Wk9TYjlEMDQ2QThtTWV6ZnJGaGw0bF9RRmJ5bmtKcGZ2WVIwbjdQN0FRb2NhbkZfY1k0M3VBSEVyLXFrRXJia29oeGxad2JvTkhOUU4?oc=5)
+3. **杜特尔特副总统否认银行账户所有权**
+   - 杜特尔特副总统否认拥有与其父亲有关的银行账户，并承认了签名。
+   - 来源：Philippine Canadian Inquirer（12-05 19:50） | 情绪：中性 | 主体：杜特尔特 / 银行账户 | [原文](https://news.google.com/rss/articles/CBMiywFBVV95cUxQdFJJQnNWcXJfcTdlNWZVWW50OG8tbGFQVEM2YkRuQldram1Sdml4eXJhTWhSQXdIa01XaE10ZXZtVjF1WllISDBlVmNfY3UtX0hCaG1xY2NOZi1uVkhMNmotclJLMU4tQmFPWGdHY3VfQk1CUTBWVlRfTmhKWXVHWHA4c2p0UWVSNFJMM3dIN1ZreGQwcDhfR3MyeXdlMW55OWFBQ3pjX0tLT1lCUURGVUhpSmhPWWoxNGNoTWZ1S0c1MUdjT0VRZ2ExOA?oc=5)
 
-4. **Philippines Central Bank Says May Raise Benchmark Rate Further** [高冲击候选]
-   - 【制度改革与金融监管】来自 Bloomberg 的定向监测线索：具备潜在外生冲击/事件研究关注价值，点击可直达原文核查细节。
-   - 来源：Bloomberg（12-05 17:45） | 情绪：中性 | [原文](https://news.google.com/rss/articles/CBMiswFBVV95cUxOMHVXVEZIcTJXaVJ2UkhxUHNidFMwVktPM1ZmdGVkb2JzSmRGTzlGd0RZVVJZWUhpVVBwUG82QUswdnRkZWpac0VoLVJ1UGZDekVPakpnTGtqOGxNMmhCaTlqTUt0WWZqakFpMGowRDVYSVlxMDAtQi1vMG9SNXVwM21CcktZMWtSclg1WDdRQzZQSXA0b19fMHhXNkpmU0NNRUk3LXFFWENucTJnU2ZUY2g3UQ?oc=5)
+4. **菲律宾副总统对峙杜特尔特全家**
+   - 副总统与杜特尔特家族对峙11小时，涉及8.17亿比索资产，12月投票结果难料。
+   - 来源：Sohu（12-05 16:24） | 情绪：偏空 | 主体：菲律宾 / 副总统 / 杜特尔特 | [原文](https://news.google.com/rss/articles/CBMijAFBVV95cUxOSU1oU0JaTEJYeVBTZGFFUGlyVDVnTy1EQ19xWktLclRFQkhJQm1aTTQwelVkWEJXQzB1Nm9odzZRZktfSEFIRC14cVZQNzBpY1hwUkoxQXhrSEw0ZVpKZG5uR2Q5VVE2RERKc2hVSjhYbWU5NVh1Nng4bkg3S2JOaHBwZ2Z6UDF3aV9rWA?oc=5)
 
-5. **As inflation cooled in November, BSP seen to turn less hawkish** [高冲击候选]
-   - MANILA, Philippines — Consumer price hikes slowed in November, ending two consecutive months of acceleration as transport and food costs rose at a…
-   - 来源：Inquirer Business（12-05 10:18） | 情绪：中性 | 主体：BSP/菲律宾央行 / 通胀/PSA宏观 | [原文](https://business.inquirer.net/624156/as-inflation-cooled-in-november-bsp-seen-to-turn-less-hawkish)
+5. **莎拉·杜特尔特参审弹劾案**
+   - 菲律宾副总统莎拉·杜特尔特出席弹劾听证会，就其不明财富问题接受调查。
+   - 来源：WRAL（12-05 14:54） | 情绪：中性 | 主体：莎拉·杜特尔特 / 菲律宾 / 弹劾案 | [原文](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbkQtUko1ZGNFcXlKeUdlUmR4SmdTOUVndEVsMm1KR1FNY0thaXNMX3Z3cG1oR0ttNVQyQ0ZPVEFybmJIWjlBQWltWER0NVpzX1ZEMmlwVXZlSVpIMXExQlhuUU1EZGpsQ0FLOHBFTm13Q3hBZlJfdDlfeUpQZ2FENEJheEtTR0NuS200M015MUc4YURXM2g2R193NGp3anpWTi1Za2pkaTJWU3FkZE5DUWQ3U045dW02S01fY2o2V1Z0WHVLRmtlZEJraHVnLU9h?oc=5)
 
-## 2. 国际贸易、关税与供应链（5 条）
+## 2. 经济：发展、产业、财税、金融与贸易（13 条）
 
-1. **PH retail sauce imports seen rising 3% yearly**
-   - MANILA, Philippines — Retail sauce imports in the Philippines are projected to grow by 3 percent annually through 2030…
-   - 来源：Inquirer Business（12-05 10:02） | 情绪：偏多 | 主体：通胀/PSA宏观 | [原文](https://business.inquirer.net/624162/ph-retail-sauce-imports-seen-rising-3-yearly)
+1. **比索通胀放缓，央行可能转向鸽派**
+   - 11月消费者价格涨幅放缓，结束了连续两个月的加速上涨，这可能减轻央行进一步加息的压力。
+   - 来源：Inquirer Business（12-05 10:18） | 情绪：偏多 | 主体：菲律宾央行 / 比索 / 通胀 | [原文](https://business.inquirer.net/624156/as-inflation-cooled-in-november-bsp-seen-to-turn-less-hawkish)
 
-2. **Maya launches mobile check deposit service**
-   - Digital lender Maya has launched a mobile check deposit service, allowing customers to deposit checks directly into their savings accounts without…
-   - 来源：Philstar Business（12-05 00:00） | 情绪：中性 | [原文](https://www.philstar.com/business/2026/12/05/2574626/maya-launches-mobile-check-deposit-service)
+2. **经合组织下调菲律宾2026年经济增长预期至2.5%**
+   - 经合组织下调菲律宾2026年经济增长预期至2.5%，具体细节与最新进展请查阅原文报道。
+   - 来源：Inquirer Business（12-05 10:16） | 情绪：偏空 | 主体：经合组织 / 菲律宾 / 经济增长 | [原文](https://business.inquirer.net/624154/oecd-cuts-ph-26-growth-forecast-to-2-5)
 
-3. **US eyes bigger share of Philippines sauces, condiments market**
-   - The United States is seeing expanded market access for its sauces and condiments in the Philippines…
-   - 来源：Philstar Business（12-05 00:00） | 情绪：偏多 | [原文](https://www.philstar.com/business/2026/12/05/2574627/us-eyes-bigger-share-philippines-sauces-condiments-market)
+3. **艾雅拉公司追加50亿比索用于ALI股份购买**
+   - 艾雅拉公司为旗下房地产子公司艾雅拉土地公司追加50亿比索投资，以应对低迷市场估值。
+   - 来源：Inquirer Business（12-05 10:12） | 情绪：偏多 | 主体：Ayala Corp. / Ayala Land Inc. | [原文](https://business.inquirer.net/624157/ayala-earmarks-p5b-more-for-ali-share-purchases)
 
-4. **The butter cookie tin can**
-   - Blue Danish butter cookie tins were once a common feature in many Filipino homes.
-   - 来源：Philstar Business（12-05 00:00） | 情绪：中性 | [原文](https://www.philstar.com/business/2026/12/05/2574628/butter-cookie-tin-can)
+4. **GCash董事会新增前SEC主席和艾雅拉CFO**
+   - Mynt Inc.任命前SEC主席Teresita Herbosa和艾雅拉CFOJuan Carlos Syquia加入董事会，以加强公司治理。
+   - 来源：Inquirer Business（12-05 10:08） | 情绪：偏多 | 主体：Mynt Inc. / GCash | [原文](https://business.inquirer.net/624155/gcash-adds-former-sec-chief-ayala-cfo-to-board)
 
-5. **RLC reinforces safety standards across operations**
-   - Robinsons Land Corp. (RLC) has reinforced its commitment to integrate environmental responsibility…
-   - 来源：Philstar Business（12-05 00:00） | 情绪：中性 | [原文](https://www.philstar.com/business/2026/12/05/2574630/rlc-reinforces-safety-standards-across-operations)
+5. **菲律宾美元债券未反映下行风险**
+   - CreditSights警告菲律宾主权美元债券当前的紧缩利差未能反映宏观经济压力和政治不稳定。
+   - 来源：Inquirer Business（12-05 10:06） | 情绪：偏空 | 主体：CreditSights / 菲律宾主权美元债券 | [原文](https://business.inquirer.net/624163/philippine-dollar-bonds-fail-to-price-downside-risks)
 
-## 3. 宏观数据与市场分割信号（5 条）
+6. **德尔蒙特获得更多重组时间**
+   - 德尔蒙特获得更多重组时间，但其菲律宾业务仍受制于上级公司的义务。
+   - 来源：Rappler Business（12-05 08:00） | 情绪：中性 | 主体：德尔蒙特 | [原文](https://www.rappler.com/voices/thought-leaders/vantage-point-del-monte-buys-time-who-controls-cash/)
 
-1. **RHR’s Annalyn Yap receives Gold Award at the 29th Mabuhay Awards**
-   - Annalyn Yap, deputy general manager of Robinsons Hotels and Resorts (RHR), the hospitality arm of Robinsons Land Corp.…
-   - 来源：Philstar Business（12-05 00:00） | 情绪：中性 | [原文](https://www.philstar.com/business/2026/12/05/2574638/rhrs-annalyn-yap-receives-gold-award-29th-mabuhay-awards)
+7. **菲律宾担保贷款总额达3790亿比索**
+   - 截至9月底，菲律宾担保公司PhilGuarantee的贷款组合扩大了15.5%，总额达到3791.7亿比索，主要得益于住房及微小企业等关键领域的担保增加。
+   - 来源：Philstar Business（12-05 00:00） | 情绪：偏多 | 主体：PhilGuarantee / Philippine Guarantee Corp. / Philippines | [原文](https://www.philstar.com/business/2026/12/05/2574631/philguarantee-loans-hit-p379-billion-9-months)
 
-2. **Holiday Inn and Suites Batangas Limapark expands capacity**
-   - Holiday Inn and Suites Batangas Limapark is expanding its room capacity with the addition of a 90-room tower wing.
-   - 来源：GMA News Money（12-05 14:38） | 情绪：偏多 | [原文](https://www.gmanetwork.com/news/money/companies/1011757/holiday-inn-and-suites-batangas-limpark-expands-capacity/story/)
+8. **Tubig Pilipinas获SEC批准发行18亿比索跟投**
+   - Tubig Pilipinas Holdings Inc.获得证券交易委员会批准，计划发行最多18亿比索的跟投，用于扩展其水基础设施和公用事业业务。
+   - 来源：Philstar Business（12-05 00:00） | 情绪：偏多 | 主体：Tubig Pilipinas Holdings Inc. / Securities and Exchange Commission (SEC) / P1.82 billion follow-on offering (FOO) | [原文](https://www.philstar.com/business/2026/12/05/2574632/tubig-pilipinas-gets-sec-approval-p18-billion-foo)
 
-3. **OECD cuts PH ’26 growth forecast to 2.5%**
-   - MANILA, Philippines — The Organization for Economic Cooperation and Development (OECD) has placed the Philippines among the region’s weakest…
-   - 来源：Inquirer Business（12-05 10:16） | 情绪：中性 | 主体：通胀/PSA宏观 | [原文](https://business.inquirer.net/624154/oecd-cuts-ph-26-growth-forecast-to-2-5)
+9. **Security Bank为可再生能源项目融资4000亿比索**
+   - Security Bank通过其投资银行部门为菲律宾的可再生能源项目融资近4000亿比索，支持超过6.23吉瓦的太阳能、风能和水力发电能力。
+   - 来源：Philstar Business（12-05 00:00） | 情绪：偏多 | 主体：Security Bank Corp. / renewable energy projects / Department of Energy | [原文](https://www.philstar.com/business/2026/12/05/2574634/security-bank-arranges-p400-billion-renewable-energy-financing)
 
-4. **Economic woes drag PSEi below 5,600**
-   - MANILA, Philippines — Local stocks ended the week sharply lower as investors weighed a weaker economic outlook…
-   - 来源：Inquirer Business（12-05 00:50） | 情绪：中性 | 主体：PSE/菲律宾股市 / 比索/PHP | [原文](https://business.inquirer.net/624123/economic-woes-drag-psei-below-5600)
+10. **GCash加强董事会成员**
+   - GCash任命了前证券交易委员会主席Teresita Herbosa和Ayala集团高管Juan Carlos Syquia，以增强公司未来计划。
+   - 来源：Philstar Business（12-05 00:00） | 情绪：中性 | 主体：GCash / Mynt Inc. / Teresita Herbosa | [原文](https://www.philstar.com/business/2026/12/05/2574635/gcash-strengthens-board-herbosa-syquia-appointments)
 
-5. **Stocks retreat as investors snub slower inflation**
-   - The local stock market tumbled despite the country’s inflation easing in November, as macroeconomic concerns continued to weigh on sentiment.
-   - 来源：Philstar Business（12-05 00:00） | 情绪：中性 | 主体：通胀/PSA宏观 | [原文](https://www.philstar.com/business/2026/12/05/2574639/stocks-retreat-investors-snub-slower-inflation)
+11. **UnionBank谨慎对待消费贷款增长**
+   - UnionBank表示将在2027年采取更谨慎的消费贷款增长策略，优先考虑借款人的还款能力。
+   - 来源：Philstar Business（12-05 00:00） | 情绪：中性 | 主体：UnionBank / Albert Cuadrante | [原文](https://www.philstar.com/business/2026/12/05/2574637/unionbank-temper-consumer-loan-growth)
 
-## 4. 政治人事、反腐与治理（5 条）
+12. **股市下跌尽管通胀放缓**
+   - 尽管11月通胀放缓，菲律宾股市仍下跌，投资者对宏观经济担忧感到不安。
+   - 来源：Philstar Business（12-05 00:00） | 情绪：偏空 | 主体：PSEi / All Shares index / Luis Limlingan | [原文](https://www.philstar.com/business/2026/12/05/2574639/stocks-retreat-investors-snub-slower-inflation)
 
-1. **Philippine Vice President Duterte takes the stand in impeachment trial** [高冲击候选]
-   - 【政治人事、反腐与治理】来自 Reuters 的定向监测线索：涉及 马科斯/杜特尔特政局，具备潜在外生冲击/事件研究关注价值，点击可直达原文核查细节。
-   - 来源：Reuters（12-05 04:48） | 情绪：中性 | 主体：马科斯/杜特尔特政局 | [原文](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Sd01KWUZxLV80U3hYTkNTY2V3ODBEN0NnRVdWeGIwTGE4eUlIY1NYMUhTbFJWQUExbG5MMUpHaVFfTlhhNHZHZVZrWnhaWTU2aTJpWmlia2RGcEpsbFJRMFROYmhjZGc?oc=5)
+13. **菲律宾制造业产出增长加速**
+   - 菲律宾统计局数据显示，10月制造业产出增长加速，食品和石油产品推动增长。
+   - 来源：Philstar Business（12-05 00:00） | 情绪：偏多 | 主体：菲律宾统计局 / 制造业 | [原文](https://www.philstar.com/business/2026/12/05/2574640/factory-output-growth-accelerates-october)
 
-2. **Philippines VP Sara Duterte Faces Allegations Of Unexplained Wealth In Impeachment…**
-   - 【政治人事、反腐与治理】来自 BusinessToday Malaysia 的定向监测线索：涉及 马科斯/杜特尔特政局，点击可直达原文核查细节。
-   - 来源：BusinessToday Malaysia（12-05 11:12） | 情绪：中性 | 主体：马科斯/杜特尔特政局 | [原文](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQlVFOGJXTWEtaUJvOFNaQTloQzZhWVFCNjUzNllVbG5fNG10SXR2NFd5TFdaclJ2SG1pRlBxOXJxMHg2V0MzR3c1NXdhZ25TenFXdHU1QXRsUGpvbDZVVW1TYTNLc0dJcVlqZnFnM3BaMFVhYkVCWHVLWDh6WjZMVlVSNjZjSkxwS3M1ZjFjZjkwOWJSalJzYkFnSldxU19WdHpjeVRmNWZWQ3BkU2gtTk1yX1FMVERjMVowOEJMOEZjYWlvYlV4TmppY0xhdFBs?oc=5)
+## 4. 社会：教育、医疗、民生与公共安全（3 条）
 
-3. **VP Sara Duterte denies ownership of bank accounts linked to father…**
-   - 【政治人事、反腐与治理】来自 Philippine Canadian Inquirer 的定向监测线索：涉及 马科斯/杜特尔特政局，点击可直达原文核查细节。
-   - 来源：Philippine Canadian Inquirer（12-05 19:50） | 情绪：中性 | 主体：马科斯/杜特尔特政局 | [原文](https://news.google.com/rss/articles/CBMiywFBVV95cUxQdFJJQnNWcXJfcTdlNWZVWW50OG8tbGFQVEM2YkRuQldram1Sdml4eXJhTWhSQXdIa01XaE10ZXZtVjF1WllISDBlVmNfY3UtX0hCaG1xY2NOZi1uVkhMNmotclJLMU4tQmFPWGdHY3VfQk1CUTBWVlRfTmhKWXVHWHA4c2p0UWVSNFJMM3dIN1ZreGQwcDhfR3MyeXdlMW55OWFBQ3pjX0tLT1lCUURGVUhpSmhPWWoxNGNoTWZ1S0c1MUdjT0VRZ2ExOA?oc=5)
+1. **农业部加强食品安全监管**
+   - 菲律宾农业部警告称，将对任何危害食品安全的行为进行严厉打击，近期在宿务市的市场检查中查获了受污染的肉类产品。
+   - 来源：Inquirer Business（12-05 10:14） | 情绪：偏多 | 主体：农业部 / 食品安全 / 宿务市 | [原文](https://business.inquirer.net/624158/da-tightens-guard-vs-food-safety-violators)
 
-4. **From Our Own Correspondent | Duterte stands trial for crimes against humanity**
-   - 【政治人事、反腐与治理】来自 BBC 的定向监测线索：涉及 马科斯/杜特尔特政局，点击可直达原文核查细节。
-   - 来源：BBC（12-05 19:15） | 情绪：中性 | 主体：马科斯/杜特尔特政局 | [原文](https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxLWh2dTBZeldHZHFoTl9pWTFvQXd5ak5TWHRSUGs3a0FIaUs0ekNfazBoTDJtWXEya0V3NlRyRk9yNnNzV0w0NF81V0pCRGhK?oc=5)
+2. **马科斯总统庆祝圣诞节**
+   - 菲律宾总统马科斯主持第五次全国赠礼日活动，旨在让孩子们感受到节日气氛。
+   - 来源：LinkedIn（12-05 17:22） | 情绪：偏多 | 主体：菲律宾总统 / 马科斯 | [原文](https://news.google.com/rss/articles/CBMivAFBVV95cUxPWFlmWVRPZFRQQjF4Z3lSSE1Kcy05eUJ3Rmt5NVVMVWhSWkQwMWhnXy1hUTNkZ2ltVzdMVWZVRXNmODA0SkY4Rmd0U09XSk5QbEE3Q0V4VHN3Yy0yWWhnYTdIeks0WkhiRW1WNXdxd2wzQ24wVjkzS0hzR056LUptVUsxU3dJWFZSZHF4bHIyNlBueVlnemxmSjg0YnJLZ215X1NFT3JLYjdmSUJRUzFBMThIeDFnNDVXaks4dQ?oc=5)
 
-5. **MANILA, Philippines — President Ferdinand Marcos Jr. said he wants Filipino children to…**
-   - 【政治人事、反腐与治理】来自 LinkedIn 的定向监测线索：涉及 马科斯/杜特尔特政局，点击可直达原文核查细节。
-   - 来源：LinkedIn（12-05 17:22） | 情绪：中性 | 主体：马科斯/杜特尔特政局 | [原文](https://news.google.com/rss/articles/CBMivAFBVV95cUxPWFlmWVRPZFRQQjF4Z3lSSE1Kcy05eUJ3Rmt5NVVMVWhSWkQwMWhnXy1hUTNkZ2ltVzdMVWZVRXNmODA0SkY4Rmd0U09XSk5QbEE3Q0V4VHN3Yy0yWWhnYTdIeks0WkhiRW1WNXdxd2wzQ24wVjkzS0hzR056LUptVUsxU3dJWFZSZHF4bHIyNlBueVlnemxmSjg0YnJLZ215X1NFT3JLYjdmSUJRUzFBMThIeDFnNDVXaks4dQ?oc=5)
+3. **12月24日截止：菲律宾13个月工资谁可领取**
+   - 菲律宾政府规定12月24日为13个月工资发放截止日期，提醒民众注意。
+   - 来源：Gulf News（12-05 06:38） | 情绪：中性 | 主体：菲律宾政府 / 13个月工资 | [原文](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPU3A5a0toaTNib3hvblkyRjZMQmljelIza1BSOXhsc2U2N3B3anNKTW9YanJibzhKbzhtVXl3NzhKcG02VlM1TDVDLTVjY3J5OTdKd0ViQUpLY28tWk4wa0Z1Tmd6aTRlNjRCOWduSUNDaHJCREg2aHBRUHlESE9tLVdMeUVROThsNGRya3BHc0lGQWR0dGNHTGFDekpuUHg5VzFZZkc2OVFxTndINVU0NFR6Q204NHJwemNkeTVmRXE3S1NLd3dsSDBSUi1EdDJ4U29iaDV5cnFMb0dkMVk2c25zUUczWnhMeUwzVmRQcGE4VEYxek1TYmRn0gGPAkFVX3lxTFBlRU9yTG5GclhJUmwyTWVFNnV1V3NDZm1Ub0ppVzVoMDVRS291bThObndFLWI3QVROVElkUFFiNWlqeFZxcS1RdlpfOGVkWE90dHhSLWxIYy1IaGhNWEJPdGZsa2ZNV2V2WnFYRXVYZ29xd3FfcHNzRV84SDZ2Z0RNa0lFQWZ4cGRlTmtaV3B2bUpqOTJOVjdWNzhlMU1jV3NnUktxaUFXV2lxT2t5Zk1PSm9BU001LUs2SV9JUkM4RGhlNk1hUDJRRnJObHNDRXhZV3J6WEpGN0hSSzlvTm9aZUtacTZCMmowa1Izb2sxZWF4SFM4NDdkWXQtNHN4MklnWDhBNVU0Y3VHb284VlE?oc=5)
 
-## 5. 公司信用、银行坏账与治理（4 条）
+## 5. 生态：环保、污染治理与绿色发展（1 条）
 
-1. **TSMC to invest additional $100 billion in US**
-   - 【公司信用、银行坏账与治理】来自 Reuters 的定向监测线索：涉及 财团龙头(Ayala/SM/SMC)，点击可直达原文核查细节。
-   - 来源：Reuters（12-05 04:23） | 情绪：中性 | 主体：财团龙头(Ayala/SM/SMC) | [原文](https://news.google.com/rss/articles/CBMilwFBVV95cUxNd2tVOWJFaFo3dXNkSG01SlI2YzhFRHR2WGdiVl8xWUN1NHRZTXQ4MGpzcW1mOXFxbVVINGR5T0g1WW5yalFkS29rQjN0ejBPeWtWUERtVWhLOGlEOC0tVkxERlpiZzRneHpvS0doeWFGVFJVTi1IclBOOUxySVg4c0FJODF1ZTZLcXBucDJhd2JWZ0kyWS1j?oc=5)
+1. **罗宾森土地公司强化安全标准**
+   - 罗宾森土地公司推出环境、健康和安全管理系统，旨在提高其运营中的环境责任、健康和安全标准。
+   - 来源：Philstar Business（12-05 00:00） | 情绪：偏多 | 主体：罗宾森土地公司 / 环境、健康和安全管理系统 | [原文](https://www.philstar.com/business/2026/12/05/2574630/rlc-reinforces-safety-standards-across-operations)
 
-2. **DA tightens guard vs food safety violators**
-   - MANILA, Philippines — Government agencies would spare no one in their crackdown against people who compromise food safety…
-   - 来源：Inquirer Business（12-05 10:14） | 情绪：偏空 | [原文](https://business.inquirer.net/624158/da-tightens-guard-vs-food-safety-violators)
+## 7. 军事：国防建设与防务安全（2 条）
 
-3. **Ayala earmarks P5B more for ALI share purchases**
-   - MANILA, Philippines — Ayala Corp. has allocated an additional P5 billion to purchase shares of its property subsidiary Ayala Land Inc…
-   - 来源：Inquirer Business（12-05 10:12） | 情绪：偏多 | 主体：财团龙头(Ayala/SM/SMC) | [原文](https://business.inquirer.net/624157/ayala-earmarks-p5b-more-for-ali-share-purchases)
+1. **菲律宾与美国举行第9次SAMASAMA联合军演**
+   - 菲律宾与美国举行第9次SAMASAMA联合军演。
+   - 来源：Daily Tribune（12-05 15:31） | 情绪：中性 | 主体：菲律宾 / 美国 / 联合军演 | [原文](https://news.google.com/rss/articles/CBMigwFBVV95cUxPMF9ZazZ1QWNndTMzNExrUDdNZTA2WHAtcC1ESFkxeHRpRG1fdC1PSzZUUmF3TWRUX1NOU01fN0NFbldaNm45VVB4WVAwbHpQdVdHcVpSWGdmaGgxQVQ4bzdiOFd6QVlvZDRWSU1tdXdvX3JlaTNFU290UnNGMGZLUXBicw?oc=5)
 
-4. **Hotel101 starts work on 675-room Melbourne hotel**
-   - MANILA, Philippines — DoubleDragon Corp.’s hospitality unit has begun construction on a 675-room hotel in Melbourne, Australia…
-   - 来源：Inquirer Business（12-05 10:10） | 情绪：偏多 | [原文](https://business.inquirer.net/624160/hotel101-starts-work-on-675-room-melbourne-hotel)
+2. **印度向菲律宾提供战斗机与防空导弹**
+   - 印度向菲律宾提供 Tejas 和 Akash 系统，菲律宾考虑为 BrahMos 导弹系统提供防空保护。
+   - 来源：defencesecurityasia（12-05 13:29） | 情绪：偏多 | 主体：印度 / 菲律宾 / Tejas | [原文](https://defencesecurityasia.com/en/india-tejas-akash-philippines-brahmos/)

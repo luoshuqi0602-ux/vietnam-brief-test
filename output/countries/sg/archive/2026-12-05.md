@@ -1,108 +1,108 @@
-# 新加坡金融实证政经简报 (2026-12-05)
-> 更新时间：2026-12-05 22:27 (UTC+8) | 模式：零密钥直出模式 | 本期精选 24 条（高冲击候选 4 条）
+# 新加坡国别动态每日简报 (2026-12-05)
+> 更新时间：2026-12-05 23:12 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 0 条）
 
-## 1. 制度改革与金融监管（5 条）
+## 1. 政治：党政会议、政策、法治与治理（2 条）
 
-1. **Singapore central bank steps up cyber vigilance after breaches at two top firms**
-   - 【制度改革与金融监管】来自 The Star 的定向监测线索：点击可直达原文核查细节。
-   - 来源：The Star（12-05 18:18） | 情绪：中性 | [原文](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeDRkZlFsdGp3NktIN2FvMmE2YTR5ZElqMVBhNGNqY1RwbkhwZlBfN251WTgwRmV6V2tkMmNqaXVvdnhKZGlTZjlHRnZLc2dvMmZabkllVDVGM1FEV1dkQnJEbDlBVzJ1aWdWbTNmVTMzS2JrYUJOTmNETEt3SXR2WmZ0bWxqWkJ0ZkdWekJzQUFBX2JtbFBxLUJ6UUtCRWt6Q2g1NUFjR0FvQzU5MklkTmoxM2lrajFDNHg4LXpNWmdlOVBUSWxwRV9yRFVoWlFCbUZCRElRc1FiQQ?oc=5)
+1. **新加坡总理黄循财：马航与新航开发灵活票价系统**
+   - 新加坡总理黄循财表示，马航与新航正在开发一种灵活的票价系统，允许乘客在行程改变时自由切换航班。
+   - 来源：The Star（12-05 14:15） | 情绪：偏多 | 主体：新加坡总理黄循财 / 马航 / 新航 | [原文](https://www.thestar.com.my/news/nation/2026/12/05/malaysia-airlines-sia-developing-flexible-fare-system-for-kl-singapore-flyers)
 
-2. **Cross-border payments platform Instarem suspends services over 'irregular activity'…**
-   - The suspension has left Instarem users unable to access their accounts, make transfers or use their Amaze travel cards.
-   - 来源：CNA 新加坡本地（12-05 20:11） | 情绪：中性 | [原文](https://www.channelnewsasia.com/singapore/instarem-amaze-card-suspend-services-irregular-activity-cybersecurity-6606746)
+2. **新加坡总理否认美国政府干涉调查**
+   - 新加坡总理否认美国政府干涉调查中国间谍案，该间谍案涉及英伟达CEO黄仁勋的绯闻。
+   - 来源：MEAWW News（12-05 00:00） | 情绪：中性 | 主体：新加坡 / 美国 / 英伟达 | [原文](https://news.meaww.com/fact-check-did-singapore-pm-say-trump-admin-blocked-probe-into-alleged-nvidia-linked-spy)
 
-3. **New 2km Clementi Nature Trail completes recreational loop that includes part of Rail…**
-   - The Clementi Nature Trail is part of a planned 18km network of trails and park connectors that will progressively link the Rail Corridor with Jurong…
-   - 来源：CNA 新加坡本地（12-05 17:29） | 情绪：中性 | [原文](https://www.channelnewsasia.com/singapore/new-clementi-nature-trail-open-rail-corridor-6606621)
+## 2. 经济：发展、产业、财税、金融与贸易（8 条）
 
-4. **Two men charged after over 2,900 vaporisers, 700 etomidate pods seized at Woodlands…**
-   - In one case, 700 etomidate-laced vaporiser pods were seized from 14 black bundles hidden in the side walls of a car boot.
-   - 来源：CNA 新加坡本地（12-05 11:55） | 情绪：偏多 | [原文](https://www.channelnewsasia.com/singapore/vapes-etomidate-pods-woodlands-checkpoint-two-men-charged-6606436)
+1. **黄循财总理：柔佛—新加坡经济特区更具说服力**
+   - 黄循财总理表示，柔佛—新加坡经济特区在当前全球贸易不确定性中更具吸引力，不是对美国关税和芯片限制的回应。
+   - 来源：The Straits Times（12-05 13:12） | 情绪：偏多 | 主体：Johor-Singapore Special Economic Zone / Lawrence Wong | [原文](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVTE0VHVwVVRYSGhPbHN6dk9sOF8xTGE4dDdqWTJIMFdFeXJhbG8zbURBeXUxT3VCUWNzZjIwOXhRVDJGeTV0ckwzbTJyUzFWQ3M1RjByT1N0ZlFCS3FfbnpxSVdVRlo5M2RiaVltbERabHdpaXZ0R2FZTzBCSWJ6ektaUzdUVGNWYmJOREZDUkg3RUw3eU1tdmVOS3VBRGhjSjdyZkZDdVZLWVd0cUJtMkRZWl95VWkyUGpNblRlQXk?oc=5)
 
-5. **SIA, Malaysia Airlines to let eligible passengers switch to earlier flights across…**
-   - The planned arrangement will give travellers greater flexibility if their plans change, says Prime Minister Lawrence Wong at a joint press conference…
-   - 来源：CNA 新加坡本地（12-05 10:34） | 情绪：中性 | 主体：黄循财政府/财政 / 科技/实业龙头 | [原文](https://www.channelnewsasia.com/singapore/sia-malaysia-airlines-singapore-kl-flights-6606361)
+2. **美国关税与芯片限制促使新加坡—柔佛特区建立必要性增加**
+   - 黄循财总理表示，美国对华关税与芯片限制使得新加坡—柔佛特区的建立更为必要。
+   - 来源：The Business Times（12-05 13:11） | 情绪：偏多 | 主体：黄循财 / 美国关税 / 芯片限制 | [原文](https://news.google.com/rss/articles/CBMiygFBVV95cUxNX3VZVWxPRmNzQmFWb0h4WkN2VTFCT0MzNnUySVlSOTRsWXAxTF9uUS1VejU2aUg2eVBlNUk0NlFrQ2hTZUpxd185WmxwU2wtTW5OSm9lVTJZckd4LWtaQUI0R3BaTG1rdDBZOXNaOXhwdjREVS1yYlNaTlNWbWlFY0pNckdxU1g1M28zeUV2aDR4VzluNWl4NDRiVGFraElkY3ZjczNrOTJyeDZuQzFkcC0wV1JUazE5Z19vSnBJc245REoxeE1UVnZR?oc=5)
 
-## 2. 国际贸易、关税与供应链（5 条）
+3. **新加坡、香港警方及DBS银行联合行动，追回2230万美元**
+   - 新加坡警方与香港警方、FBI及DBS银行合作，追回2230万美元，涉及投资诈骗案。
+   - 来源：Malay Mail（12-05 12:17） | 情绪：偏多 | 主体：新加坡警方 / 香港警方 / FBI | [原文](https://www.malaymail.com/news/singapore/2026/12/05/singapore-hk-police-fbi-and-dbs-bank-seize-us223m-linked-to-investment-related-scam-in-joint-operation/246034)
 
-1. **Anwar: Malaysia, Singapore to compare notes on tariffs, semiconductor restrictions** [高冲击候选]
-   - 【国际贸易、关税与供应链】来自 Malay Mail 的定向监测线索：涉及 NODX/贸易与芯片管制 / 科技/实业龙头，具备潜在外生冲击/事件研究关注价值，点击可直达原文核查细节。
-   - 来源：Malay Mail（12-05 16:10） | 情绪：偏空 | 主体：NODX/贸易与芯片管制 / 科技/实业龙头 | [原文](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYmFQanpNcHFsVmlpNmtCMTB6dWI2TDhrV25jakFsUmxWeWduVFNEelhSWU0tdGo0THhmTVk4YlBtWl8xdVBMVzc0aExHMzl1SnNScVFhMEt3XzJpOXRqLU91ZGh5R3JZUk0yR1U0NXJqOTF1V256V2dKN0NsUExobW9tWFQ0TWthektpTUdQdW9hcEoyRXNfamVPa09Wb2JfNEU3eFUxVFdCcHd2THlRM3lvUk02b3ZhQWJ3OGhBa0s2bi1yMTE4a1VWck03TXBNT2kw0gHYAUFVX3lxTE9HS2dxb1NmeV9STTJUc0JfMmNzV29qSk1YWEdOV05scUEzbnhZaHBOSUg4RmxfU0RjRkQya2Z6TnRUdzJrRFF2dE9pcDFQWDdvS0RkVFZhWnVSa0tmTGJnLWhXR1FseF9OSng3aWtFeFlxaWFoZENDM1Y5VG1VeUtVSVBfdk52VHZhcGNCemhOQjdhbzh4ak1hcnd4MlZQSEtPWXBkVGptMU1jbVNsMmQtTzRiWExSbFp2VmF1VXVGbU1MUGRTWkgxaFhsZVptc0F6VDRfTV9QUw?oc=5)
+4. **新加坡REITs在潜在加息前保持选择性**
+   - 新加坡REITs面临潜在加息压力，部分REITs在历史价格低点，但分红增长潜力存疑。
+   - 来源：Growbeansprout（12-05 09:11） | 情绪：中性 | 主体：新加坡REITs | [原文](https://growbeansprout.com/singapore-reits-dividend-3q2026)
 
-2. **Malaysia and Singapore push joint economic zone as US tariffs, chip curbs bite** [高冲击候选]
-   - 【国际贸易、关税与供应链】来自 SCMP 的定向监测线索：涉及 NODX/贸易与芯片管制 / 科技/实业龙头，具备潜在外生冲击/事件研究关注价值，点击可直达原文核查细节。
-   - 来源：SCMP（12-05 13:43） | 情绪：偏空 | 主体：NODX/贸易与芯片管制 / 科技/实业龙头 | [原文](https://news.google.com/rss/articles/CBMiygFBVV95cUxOaHNnOE83YkR6R29aQk9yakpIVW92bDNpWUJreU0zT3pPUGNVX3lqS3M3d3Q3bmlpazYtb1pSMWpBZFRkYkMzcFdUU0FBN19EdEVVOW1GR3FSQk9XX2s5QWRJeEphZkhab0NIZ3JfVU5OZ1J6bTRMQ2dyaUZ5a3Y2V2RWX1NWZndQbFkxTjdjY0ZuVU5pMmNZVHljMGR0Q3lNNk5iTjVqbkRvT3pCaWp4dmw2ODg3ZkZ2Mm9qY0c2YWUxZmRCcl8yN3FB0gHKAUFVX3lxTE5RV0dHTWxtOUF3SUVpVEl6dlRCWWhhVUZpNHBWT0dKZ2JMTWxCdkd2TnVJd3YtaXQ2STEyMkJOa3dtbWl2ZEV5bXVMWVE4MzVTaVVCOW8yNldLUUNuTDBzWVQtZ19waVBVNnFKNVk2ZlE2enRHQS1PU2MwSWZuaDZ2YjNqdXJfNmVrQXRLUm9Vd1htcDRSY25KS0ozaW9QRk1wLW9lZTZpcFpkSUVLdmlRb3EwQXdRTnF2bnBkdlFxS29EcUUzRDY5VWc?oc=5)
+5. **新加坡与马来西亚加强经济区合作应对美关税**
+   - 新加坡和马来西亚承诺加强共享经济区发展，以抵御美国关税波动，但两国对最终框架仍持谨慎态度。
+   - 来源：SCMP（12-05 05:43） | 情绪：中性 | 主体：MAS / 新加坡 / 马来西亚 | [原文](https://www.msn.com/en-xl/news/other/malaysia-and-singapore-push-joint-economic-zone-as-us-tariffs-chip-curbs-bite/ar-AA2iTPSP)
 
-3. **US tariffs, chip curbs make rationale for Johor-Singapore SEZ more compelling: PM Wong** [高冲击候选]
-   - 【国际贸易、关税与供应链】来自 The Straits Times 的定向监测线索：涉及 NODX/贸易与芯片管制，具备潜在外生冲击/事件研究关注价值，点击可直达原文核查细节。
-   - 来源：The Straits Times（12-05 13:12） | 情绪：偏空 | 主体：NODX/贸易与芯片管制 | [原文](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVTE0VHVwVVRYSGhPbHN6dk9sOF8xTGE4dDdqWTJIMFdFeXJhbG8zbURBeXUxT3VCUWNzZjIwOXhRVDJGeTV0ckwzbTJyUzFWQ3M1RjByT1N0ZlFCS3FfbnpxSVdVRlo5M2RiaVltbERabHdpaXZ0R2FZTzBCSWJ6ektaUzdUVGNWYmJOREZDUkg3RUw3eU1tdmVOS3VBRGhjSjdyZkZDdVZLWVd0cUJtMkRZWl95VWkyUGpNblRlQXk?oc=5)
+6. **新加坡金融管理局加强金融领域网络安全**
+   - 新加坡金融管理局因两家顶级公司发生网络安全事件，加强了金融领域的网络安全措施。
+   - 来源：The Star（12-05 04:18） | 情绪：中性 | 主体：MAS / 新加坡 / Azalea Investment Management | [原文](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/05/singapore-central-bank-steps-up-cyber-vigilance-after-breaches-at-two-top-firms)
 
-4. **黄循财总理：美国关税与芯片限制使柔佛—新加坡特区“更有必要建立”**
-   - 【国际贸易、关税与供应链】来自 The Business Times 的定向监测线索：涉及 黄循财政府/财政 / NODX/贸易与芯片管制，点击可直达原文核查细节。
-   - 来源：The Business Times（12-05 13:11） | 情绪：偏空 | 主体：黄循财政府/财政 / NODX/贸易与芯片管制 | [原文](https://news.google.com/rss/articles/CBMiygFBVV95cUxNX3VZVWxPRmNzQmFWb0h4WkN2VTFCT0MzNnUySVlSOTRsWXAxTF9uUS1VejU2aUg2eVBlNUk0NlFrQ2hTZUpxd185WmxwU2wtTW5OSm9lVTJZckd4LWtaQUI0R3BaTG1rdDBZOXNaOXhwdjREVS1yYlNaTlNWbWlFY0pNckdxU1g1M28zeUV2aDR4VzluNWl4NDRiVGFraElkY3ZjczNrOTJyeDZuQzFkcC0wV1JUazE5Z19vSnBJc245REoxeE1UVnZR?oc=5)
+7. **美国芯片限制引发亚洲AI数据中心融资审查加强**
+   - 美国对芯片的限制导致亚洲地区，尤其是亚洲AI数据中心的融资审查更加严格。
+   - 来源：Reuters（12-05 03:03） | 情绪：中性 | 主体：US / Asia / AI | [原文](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMUI3WHFYX0pvTFJkaC1pcmkwSF9Kd25LX09DdVdlb2tCMG5abjhKYnFHbUJaS3pRSnJoejVxUi0xM3lMU3c0VzFmbW5tZnlhQVpyMFFDVllVdFlfUUxoM25ycnVUWU11djRoWVJXWjRLNTVQOHpfOEcyVnZvcC1MNjE4bGtUZXZ1cm9pdnZ3WkxzOW43TlpQSjFwNk1iY19PWjdZWTUxWlp4WVh0TV8tLVdJbGpSWXZJTDMwYm5lZ0dUdENqNFpEVg?oc=5)
 
-5. **Nvidia filing delay raises new questions for chip group**
-   - 【国际贸易、关税与供应链】来自 FT 的定向监测线索：涉及 SGX/新加坡股市，点击可直达原文核查细节。
-   - 来源：FT（12-05 10:50） | 情绪：偏空 | 主体：SGX/新加坡股市 | [原文](https://news.google.com/rss/articles/CBMihAFBVV95cUxQemtuTmNGZTFfXzdzMzhZeXA1cnVFeXM1X0JQZFNLc2c1dk9aYzNnLXhTdGxyaU92cDZiVF84bk1sNnpXV21tQXQxNVNaeHhpSTM3eG9qX2lPa3VLcGthZ0FGOWJ5d0tYUk1vWXVaRkRBR1JFcFBlX2hsbmtDRHlpd3lqOGY?oc=5)
+8. **Instarem暂停所有服务并冻结Amaze卡**
+   - 支付平台Instarem因系统中检测到异常活动而暂停所有服务和冻结Amaze卡，用户无法使用移动应用或网站进行转账或使用Amaze卡支付。
+   - 来源：海峡时报新加坡（12-05 18:26） | 情绪：偏空 | 主体：Instarem / Amaze卡 | [原文](https://www.straitstimes.com/singapore/instarem-suspends-all-services-freezes-amaze-cards-after-detecting-irregular-activity)
 
-## 3. 宏观数据与市场分割信号（5 条）
+## 4. 社会：教育、医疗、民生与公共安全（2 条）
 
-1. **Commentary: Gold has taken a turn for the weird** [高冲击候选]
-   - The usual logical correlations with equity prices and interest rates have broken down in a baffling way, says Gillian Tett for the Financial Times.
-   - 来源：CNA 亚洲新闻台商业（12-05 06:00） | 情绪：中性 | 主体：淡马锡/GIC | [原文](https://www.channelnewsasia.com/commentary/gold-price-buy-interest-rates-stock-market-6604566)
+1. **新航与马航明年推出优化机票安排**
+   - 新加坡交通部长黄循财表示，新航与马航明年将推出优化机票安排，旅客可灵活改搭较早航班。
+   - 来源：e南洋（12-05 15:24） | 情绪：偏多 | 主体：黄循财 / 新航 / 马航 | [原文](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9mYlNRb1RCU25OT1hNUnVfMHdnSm1jdlRwNFM4Y1JzY1FNUE5vMXU4UWVwdl9fUVlwZTBSeEFwUUZGcjRfSTMtMl92X1VpUjBTakFnbFJhSnlleFZQWkZrM1J6NA?oc=5)
 
-2. **Singapore, Malaysia Airlines to introduce enhanced fare arrangement**
-   - 【宏观数据与市场分割信号】来自 Reuters 的定向监测线索：涉及 科技/实业龙头，点击可直达原文核查细节。
-   - 来源：Reuters（12-05 18:19） | 情绪：中性 | 主体：科技/实业龙头 | [原文](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWHFiVEhMWXV1TGdST3VxZE83WllUTGg1MkptWkF6VkZqdVZZMmE5b0dQcGhqU042RlgtWHBqaXV6QlVNNmVaRXlkX1oxRFh6ZFp0aC1vSEFGV3d1aE1uWUtvTmZzSlEzaHdWTi1rN3o3WkRnSS1oYXQ0OHJsNV9nRFA2Y292Nkg0X2xOZ3lRYmNHRGpEbnRJRmU0Z055S2l4eE1qN0FXMkc?oc=5)
+2. **男子追警察时推搡并辱骂被捕**
+   - 一名34岁男子在追捕过程中推搡警察并辱骂，被逮捕。警方在其身上发现一个电子烟和一个烟弹。
+   - 来源：海峡时报新加坡（12-05 21:57） | 情绪：偏空 | 主体：新加坡警察 | [原文](https://www.straitstimes.com/singapore/courts-crime/man-arrested-for-shoving-police-officer-after-chase-on-foot-in-hougang)
 
-3. **Alleged assassination plot fuels febrile mood in Indonesian politics**
-   - 【宏观数据与市场分割信号】来自 FT 的定向监测线索：涉及 科技/实业龙头，点击可直达原文核查细节。
-   - 来源：FT（12-05 09:32） | 情绪：中性 | 主体：科技/实业龙头 | [原文](https://news.google.com/rss/articles/CBMihAFBVV95cUxOamhJTzl0OVRLUWlTcThDel95SFY2NFZvR2k1c3daMF8xc0RMQ2hZMndYTzRjWHRJb0d4N3FUZUJWaVRYSlRmd0l2M1J2c0J6anF5WHNhVHEyMnlLTm9qenNKU0JHbG83TXRINEt2WU02SUg1RlNFYjczenRocnBzUmJTeXM?oc=5)
+## 5. 生态：环保、污染治理与绿色发展（2 条）
 
-4. **Donald Trump says he ‘saw nothing criminal’ in Jensen Huang testimony**
-   - 【宏观数据与市场分割信号】来自 FT 的定向监测线索：涉及 SGX/新加坡股市，点击可直达原文核查细节。
-   - 来源：FT（12-05 01:37） | 情绪：中性 | 主体：SGX/新加坡股市 | [原文](https://news.google.com/rss/articles/CBMihAFBVV95cUxNMndKdEoyZC1UNnJqN09faHRSV1hvSlpzN01KXzJlSnBHTHpnblB6TEI5Z1c4dklLaWpSZXFqV2s0U3pvLVJnUmRPYnFELTRoUkVqQmtnbjV3VHR5d2pVUWM2ODhDWTkyd3JSODJxRnFUTkF3MS1Cb013S2d4R3U5VXAwb2c?oc=5)
+1. **新加坡病毒猎人追踪疾病**
+   - 新加坡研究人员与国际同行合作，追踪新兴病毒，开发治疗方法，为未来疫情做准备。
+   - 来源：CNA 新加坡本地（12-05 06:00） | 情绪：偏多 | 主体：Duke-NUS Medical School | [原文](https://www.channelnewsasia.com/cna-insider/insider/singapore-scientists-virus-hunters-outbreak-pandemic-threat-china-pakistan-6605216)
 
-5. **新加坡股市下跌4.9%，创4月以来最大单周跌幅**
-   - 【宏观数据与市场分割信号】来自 Moomoo 的定向监测线索：点击可直达原文核查细节。
-   - 来源：Moomoo（12-05 17:06） | 情绪：偏空 | [原文](https://news.google.com/rss/articles/CBMipwFBVV95cUxQdXFLb21GT1llYUNYSXczUnZ2andfRkVlYzNCYm41ME8wVXJQakZKZVJDcFVNZUtiZFZNTFZnZXExZGRuY0dXTFFYRFdtWm9TREt2bzgycS0zdF92TWV6bjJrZFNjaGRqVElZUGtEdmlVYWI1UkxibVZITlg3X2Z6MDBkUm1hdW5TWVBEQWJob1k3YW1uU1NjSWF3SjdRbXJSTDUwT3FNYw?oc=5)
+2. **新加坡与印尼公司有关的烟霾问题**
+   - 新加坡与印尼公司有关的烟霾问题涉及印尼公司对新加坡空气质量的影响。
+   - 来源：The Straits Times（12-05 19:16） | 情绪：中性 | 主体：印尼公司 | [原文](https://news.google.com/rss/articles/CBMiXkFVX3lxTE12LTZsQnVNSE9BeElxVzd1STh4U3VXMm1xbjRUaGtBUXkyTE56WDZZS0N4Mnd6SGZXZG5vamRrREYzOGpTYjRmelMyNnlBRkozMnVkb0xzS2x1bU82RXc?oc=5)
 
-## 4. 政治人事、反腐与治理（5 条）
+## 6. 对外外交：国际交往与双多边合作（10 条）
 
-1. **Man arrested for shoving police officer after chase on foot in Hougang**
-   - 【政治人事、反腐与治理】来自 海峡时报新加坡 的定向监测线索：点击可直达原文核查细节。
-   - 来源：海峡时报新加坡（12-05 21:57） | 情绪：偏空 | [原文](https://www.straitstimes.com/singapore/courts-crime/man-arrested-for-shoving-police-officer-after-chase-on-foot-in-hougang)
+1. **安瓦尔与新加坡总理黄循财在Ipoh探索甘榜巷**
+   - 马来西亚前总理安瓦尔与新加坡总理黄循财在马来西亚霹雳州首府Ipoh的甘榜巷进行访问，进行‘甘榜’外交。
+   - 来源：Malay Mail（12-05 18:48） | 情绪：偏多 | 主体：安瓦尔 / 新加坡 / 黄循财 | [原文](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOYWlhejFyaENfcXdTMkYwMzd2emNtQUczRWhmNThPbkUyM2ROX3Y1d2c1Z1BBTHpvZkg5OW40RDNIRWR6Ukh3N0w0Ny1YNkgyNklaWkc0UlFWWlBkbkZfV1ZHXzBsLXB3RnFZcDBTc1l0UVlzbmR1LTA3Sm56cHRNZHRReEQ5UmdULUFHQ0hnVnJhRW5naDJSd0VFdXRzMUh2WGFOTlJTTFpfLVA3R1M5STE3ZnlPZWVDZ3RqTG4zelBCQnZLTFNQZi1LNWhRQVo0czc5VDYwWDR3ZG1XX2plMFl1cVVvNUxBeDd2THJLUEtvM3JVMEHSAfsBQVVfeXFMTzVScGg5Mmx0YWNFc0lCMlllRXp3VWN4WjJxRDhpZXktbExxRUlsVU9QT2kzTmY1ZTlQQW9uVHhaRzg3SHllaUxHMnl4Y3RYU0tDQWZsQzRaT1FXYXViY1lHS2VEMy1FM3RSdE5jUmVUZTJ2SThPakpyd1UxbTVMbW9xa1N6VmFMSTBoODd2ZGE3OVdWUGEwaDl2VHh1d1R1QmczSTd0XzZVMGVlSUZLY094cjE0WlAtQW13Vmh5eU5zLXRHaXhxVE5EWUVmZ3hPV2lqSGtUWmpib1BaR3NEV1V0UWdNYTh2U3JKUURORHJ1LTJ6XzMtTFA5dU0?oc=5)
 
-2. **Trust and goodwill to drive next chapter of Malaysia ties…**
-   - 【政治人事、反腐与治理】来自 Malay Mail 的定向监测线索：涉及 科技/实业龙头，点击可直达原文核查细节。
-   - 来源：Malay Mail（12-05 20:14） | 情绪：中性 | 主体：科技/实业龙头 | [原文](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOaE1yUldodUhjVXlMSmtWeGpHclRYWlNleC1lMDJMOUNpeWRDQm9LM3UyRW1qTUdja1BlbzB3VURxeXpnTVpXUkZuRHBWZmhTUE1tVjU2c3dRbERJSGpaNmFfUVBPaGNVNld0bDl0UTg0Y01OQ0p5ZUhuaHhuTVpSZVplUXdPdzdIQ3I2aXN1Y1RFYWp0MmxQQTlvbWdsdkdsUmxWQlgwMWc5dXk1bk8tWV80X2FXRXpoV3FFTWZxSkxhUXdPdlJMTUtTS0tFazUxMEttZ1pRaDFwa1h5NER5WlJZTzAxdTDSAecBQVVfeXFMTmhNclJXaHVIY1V5TEprVnhqR3JUWFpTZXgtZTAyTDlDaXlkQ0JvSzN1MkVtak1HY2tQZW8wd1VEcXl6Z01aV1JGbkRwVmZoU1BNbVY1NnN3UWxESUhqWjZhX1FQT2hjVTZXdGw5dFE4NGNNTkNKeWVIbmh4bk1aUmVaZVF3T3c3SENyNmlzdWNURWFqdDJsUEE5b21nbHZHbFJsVkJYMDFnOXV5NW5PLVlfNF9hV0V6aFdxRU1mcUpMYVF3T3ZSTE1LU0tLRWs1MTBLbWdaUWgxcGtYeTREeVpSWU8wMXUw?oc=5)
+2. **马来西亚、新加坡签署海上边界补充协议**
+   - 马来西亚总理安华和新加坡财政部长黄循财在第13届马来西亚-新加坡年度领导人集会上签署了海上边界补充协议和两项谅解备忘录。
+   - 来源：Malay Mail（12-05 14:22） | 情绪：偏多 | 主体：Malaysia / Singapore / maritime boundary | [原文](https://www.malaymail.com/news/world/2026/12/05/malaysia-singapore-advance-aviation-study-as-malaysia-airlines-sia-traffic-grow/246061)
 
-3. **Parents should take a step back and listen to their children to pick up signs of…**
-   - Suicide remained the leading cause of death among those aged 10 to 29 in Singapore from 2018 to 2024.
-   - 来源：海峡时报新加坡（12-05 19:45） | 情绪：中性 | [原文](https://www.straitstimes.com/singapore/community/parents-should-take-a-step-back-and-listen-to-their-children-to-pick-up-signs-of-depression-experts)
+3. **新加坡总理黄循财称马新在海上边界谈判上取得实质性进展**
+   - 新加坡总理黄循财表示，马来西亚和新加坡在海上边界谈判上取得了实质性进展，双方已使用现代测绘系统更新了边界坐标。
+   - 来源：The Star（12-05 11:46） | 情绪：偏多 | 主体：新加坡总理黄循财 / 马来西亚 / 新加坡 | [原文](https://www.thestar.com.my/news/nation/2026/12/05/malaysia-singapore-make-substantial-progress-in-maritime-boundary-talks-says-lawrence-wong)
 
-4. **Singapore Expects to Open Sabah, Sarawak Consulates in 2027 as Air Links Expand…**
-   - 【政治人事、反腐与治理】来自 新加坡政局与治理观察 的定向监测线索：涉及 黄循财政府/财政 / 科技/实业龙头，点击可直达原文核查细节。
-   - 来源：新加坡政局与治理观察（12-05 18:50） | 情绪：偏多 | 主体：黄循财政府/财政 / 科技/实业龙头 | [原文](https://news.google.com/rss/articles/CBMizwFBVV95cUxQemRmaFJUazZqYndXeG9XVVdaVDBvTDdxUmlkaVhmRG5ZYkZoajBELTJkbjR2eVNUQkk0OW5uOTUzbDdmSzdISUk1VmFhLU5jUnZObmc5NGpyZ28xUHlldy1mOVh3czd3OVgwS3RzSzdTNnl4R194SVVsZmRzcThlejBVWmMwU3VwTFhDYVN2eE42RXRzMXBObThvUEIzODRjeExrT0NZcld0cWV1bnI4Rk5GNWxFQl92SWkxSzZwRFRnNGxkZGFpVXZkZ1ZwRTA?oc=5)
+4. **新加坡与马来西亚放宽跨境人才流动**
+   - 新加坡总理黄循财宣布，新加坡与马来西亚将放宽跨境人才流动，提升航空旅行灵活性。
+   - 来源：The Business Times（12-05 11:24） | 情绪：偏多 | 主体：新加坡 / 马来西亚 / 黄循财 | [原文](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZ3VOSGEzMFQ2SGFwSk4wYWNrazRqTHdWTGNWVTRVb1BDTURJdmtJS1d2N3RkbnNIWGlJWGlEUnB3R1N4ZThNUHBFSUoyV2Z3Wi1OYWFwRE1tRFJPczYyNmhTdW1ybm1aaGxCZTE2Y1pSYkp3dVVQUk5aaHBHcDZIR2RJc2FDODZfak1aWnI3ZExhRno3VXVxSzZPSnNuNXNGaThFdG5XUTFsOENTZTFIeGdJRzlKMm1fc09xZDlWbUE3d20tb3M4RUpYb2ttMjlkUU1iS1lWWHpaUQ?oc=5)
 
-5. **Singapore, Malaysia to ease cross-border talent mobility…**
-   - 【政治人事、反腐与治理】来自 The Business Times 的定向监测线索：涉及 科技/实业龙头，点击可直达原文核查细节。
-   - 来源：The Business Times（12-05 11:24） | 情绪：偏多 | 主体：科技/实业龙头 | [原文](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZ3VOSGEzMFQ2SGFwSk4wYWNrazRqTHdWTGNWVTRVb1BDTURJdmtJS1d2N3RkbnNIWGlJWGlEUnB3R1N4ZThNUHBFSUoyV2Z3Wi1OYWFwRE1tRFJPczYyNmhTdW1ybm1aaGxCZTE2Y1pSYkp3dVVQUk5aaHBHcDZIR2RJc2FDODZfak1aWnI3ZExhRno3VXVxSzZPSnNuNXNGaThFdG5XUTFsOENTZTFIeGdJRzlKMm1fc09xZDlWbUE3d20tb3M4RUpYb2ttMjlkUU1iS1lWWHpaUQ?oc=5)
+5. **新加坡与马来西亚在伊波领导会晤中签署领土水域与核安全协议**
+   - 新加坡总理黄循财与马来西亚总理安华在伊波举行第三次领导会晤，签署领土水域、核安全及青年体育合作协议。
+   - 来源：商业时报 BT Singapore（12-05 10:18） | 情绪：中性 | 主体：新加坡 / 马来西亚 / 黄循财 | [原文](https://www.businesstimes.com.sg/international/asean/singapore-malaysia-exchange-pacts-territorial-waters-nuclear-safety-leaders-retreat-ipoh)
 
-## 5. 公司信用、银行坏账与治理（4 条）
+6. **新加坡总理强调新加坡— Johor特殊经济区的重要性**
+   - 新加坡总理黄循财在马来西亚伊波表示，新加坡—Johor特殊经济区的重要性在贸易不确定性中更加凸显，强调该区不是对美关税或AI芯片出口限制的回应，而是为了加强两国联系。
+   - 来源：UA.NEWS（12-05 07:39） | 情绪：偏多 | 主体：新加坡总理 / Johor / 特殊经济区 | [原文](https://ua.news/en/dovkolo-svitu/premier-singapuru-nazvav-zonu-dzhokhor-singapur-vazhlivishoiu-za-torgovoyi-neviznachenosti-channel-newsasia)
 
-1. **Why we remain selective on Singapore REITs ahead of potential rate hikes**
-   - 【公司信用、银行坏账与治理】来自 Beansprout 的定向监测线索：涉及 S-REITs/房地产监管，点击可直达原文核查细节。
-   - 来源：Beansprout（12-05 17:13） | 情绪：中性 | 主体：S-REITs/房地产监管 | [原文](https://news.google.com/rss/articles/CBMiakFVX3lxTE9Eelh2bll1MDY4YlRZUmtTbm9OQXp0SVFLS1d1a2IzLWk4aVUzeTc1M1M0OEJmM0I0WDQ2ZE1JSkFWcHpET3IwRTc0NDRjN3dTQkxPT3NvalBGYTdyS0VPQ3k5LXhNUnJDdWc?oc=5)
+7. **马来西亚承诺在与新加坡的海上边界谈判中保护国家利益**
+   - 马来西亚总理安华表示，马来西亚在与新加坡就海上边界问题进行谈判时，将确保谈判顺利进行并达成建设性解决方案。
+   - 来源：theSun（12-05 04:08） | 情绪：中性 | 主体：Malaysia / Singapore / Anwar Ibrahim | [原文](https://thesun.my/news/malaysia-committed-to-protecting-interests-in-maritime-talks-with-singapore-anwar/)
 
-2. **Singapore Wants to Be an AI Hub. The Real Prize Is Closer to Home**
-   - 【公司信用、银行坏账与治理】来自 Bloomberg 的定向监测线索：点击可直达原文核查细节。
-   - 来源：Bloomberg（12-05 09:00） | 情绪：中性 | [原文](https://news.google.com/rss/articles/CBMivAFBVV95cUxQT2F5dFVtdHNFUFBmQkYwREJ3WUttanRUQUlSTm1iMWxxZ29BbFhWTGRSSXZpRXNlQmxnQXpkTy1GemZUZGY5bnBQZnJ4b09DMTYzOU4yS2xXc3RzdGo5V0hzTS1yZWhtNXJBeWFzMW85bDc3NzhrQW9PMGVoQS13MzVxSUtVTDZYQlRIMklGek1hLUF5QjJXVHNJSmUtN2ZfSmtGWHNmc1c4SXZPbFVNRXo1SFNXZkNmYzNPNw?oc=5)
+8. **新加坡计划2027年在沙巴和沙捞越开设领事馆**
+   - 新加坡总理黄循财确认，新加坡计划在2027年在沙巴和沙捞越开设领事馆，以加强与东马来西亚的外交、旅游和经济联系。
+   - 来源：Malay Mail（12-05 03:11） | 情绪：偏多 | 主体：Malaysia / Singapore / Anwar Ibrahim | [原文](https://www.malaymail.com/news/malaysia/2026/12/05/singapore-expects-to-open-sabah-sarawak-consulates-in-2027-as-air-links-expand-says-pm-lawrence-wong/246078)
 
-3. **Standard Chartered Singapore online, mobile banking services down for at least 6 hours…**
-   - 【公司信用、银行坏账与治理】来自 The Straits Times 的定向监测线索：点击可直达原文核查细节。
-   - 来源：The Straits Times（12-05 19:29） | 情绪：中性 | [原文](https://news.google.com/rss/articles/CBMixAFBVV95cUxQVDdrcDZRYjZwZllScF9zX0JCRzNGWVh6WUJvQXlvVVhDOTItUVdHLU1wMUZQV09ZSzlHQ3Z0dlhvOGRGczhiaWYwYUhZcjVMMUczS1p4dGVhWTBCS1l0bF9PaGV2dURDM21tYU5DTDR0eEo4b0l4TjluLWNKbFdSc2JfT3BFTzBsNU9fVC1rclYtNk9VS0psdzhtS1h0aXRQc0l0ZGpVdGdacE1tZ2o2YUp4OHRrdDhoRzF1LXBtU05xbGEt?oc=5)
+9. **马来西亚和新加坡将探讨应对贸易壁垒和半导体限制策略**
+   - 马来西亚和新加坡将交换意见，探讨共同策略以应对全球贸易壁垒、关税和半导体限制。
+   - 来源：Malay Mail（12-05 01:59） | 情绪：偏多 | 主体：Malaysia / Singapore / Anwar Ibrahim | [原文](https://www.malaymail.com/news/malaysia/2026/12/05/anwar-malaysia-singapore-to-compare-notes-on-tariffs-semiconductor-restrictions/246069)
 
-4. **Singapore, HK police, FBI and DBS Bank seize US$22.3m linked to investment-related scam…**
-   - 【公司信用、银行坏账与治理】来自 Malay Mail 的定向监测线索：涉及 三大行(DBS/OCBC/UOB)，点击可直达原文核查细节。
-   - 来源：Malay Mail（12-05 12:23） | 情绪：中性 | 主体：三大行(DBS/OCBC/UOB) | [原文](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPdGw0dkIxMnNwSWc5SVEzR3FkYVFLMXpXZ0hHd3lzanc4Ynp1dXh1WWEzZ05Tc3QzRkVib1NrVnhvZDh4U0JoWDJPLXRfV1ZoQnRLbFBUSDlac1Fsb2RWaXpOV1pLVmdnQUk2NXY4YW5XR2VPaWFMWDBLVzFZLWJweEYtM2ZBRVhxcjltNmN4MWFMYTl0alprakhaRWhQMkZzeVVTSWlUTThBalNfMXpRV2hhUFhrSzVRaVgzR295N2JrWTdnUkVfbnJDQnpMNXJ2NHItc2dFQWxtOHFTMWVTX204dmpGWnpKdk16Qm14YldMQXfSAfgBQVVfeXFMT2Z2bjhXV254QWdYTU1vUVBCQmxuNmJVdlo4T193RnYwczViMVlleW4xSlNUMmdTMF94UTdxUzg2U0dHcmI3NGRTYnNVdUdwODROQlJaRFZhTUJUb3FGWWNYY0V6M0NvcUN0VHZTbzhDOG1WMEFnMG9BdkdFMVRmMllmWnVaeTY0WUp5aTF6TlNkY1JuRjhmOGc5UXRKY3JxRVA2LUlybGx4MTNtOEp3YkloOVZsVFdNcFhKRHBPYlllbm8yU3k3TzhIN2xWOG9uVFJaSHl3LWxkd0ZTWTV2VlNIM1JCNHhGZm1DbjlWYmRtSGtSRW9Qa3A?oc=5)
+10. **黄循财与安瓦尔联合声明**
+   - 新加坡总理黄循财与马来西亚总理安瓦尔在第13届新加坡-马来西亚领导人会晤联合声明中重申了双边关系的承诺。
+   - 来源：Prime Minister's Office Singapore (PMO)（12-05 00:00） | 情绪：偏多 | 主体：黄循财 / 安瓦尔 | [原文](https://www.pmo.gov.sg/newsroom/joint-statement-by-pm-lawrence-wong-and-malaysia-pm-dato-seri-anwar-ibrahim-at-the-13th-malaysia-singapore-leaders-retreat/)

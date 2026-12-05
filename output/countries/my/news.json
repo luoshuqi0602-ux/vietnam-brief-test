@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-05T22:27:56.788553+08:00",
+  "generated_at": "2026-12-05T22:58:37.805604+08:00",
   "country": {
     "code": "my",
     "flag": "🇲🇾",
     "name_zh": "马来西亚",
     "name_en": "Malaysia",
-    "title": "马来西亚金融实证政经简报",
-    "title_en": "MALAYSIA EMPIRICAL FINANCE BRIEF",
-    "subtitle": "面向金融实证研究的国家银行利率、半导体与数据中心 FDI、柔新经济特区及主权基金追踪",
+    "title": "马来西亚国别动态每日简报",
+    "title_en": "MALAYSIA DAILY BRIEFING",
+    "subtitle": "覆盖政治、经济、文化、社会、生态、对外外交与军事七大维度的马来西亚每日精选动态",
     "currency": "MYR",
     "fx_quote_mode": "per_base",
     "fx_source_label": "OpenER 汇价",
@@ -17,7 +17,7 @@
     "update_time_label": "每日 08:30 / 12:00 / 18:00 自动更新",
     "footer_note": "仅供内部研究参考 · 新闻内容与配图版权归原媒体所有"
   },
-  "mode": "heuristic",
+  "mode": "llm",
   "sources": [
     {
       "id": "fmt_biz",
@@ -51,15 +51,15 @@
       "id": "gnews_zh_finance",
       "name": "中文大马政经快讯",
       "lang": "zh",
-      "count": 8,
+      "count": 6,
       "error": null
     },
     {
       "id": "bing_trade",
       "name": "半导体、数据中心与关税（Bing）",
       "lang": "en",
-      "count": 0,
-      "error": "ParseError: syntax error: line 1, column 0"
+      "count": 11,
+      "error": null
     },
     {
       "id": "gnews_en_intl",
@@ -72,15 +72,15 @@
       "id": "gnews_en_policy",
       "name": "大马央行与政策线索",
       "lang": "en",
-      "count": 7,
+      "count": 6,
       "error": null
     },
     {
       "id": "bing_official",
       "name": "大马官方机构（BNM/财政部/MITI/MIDA/Bursa）",
       "lang": "en",
-      "count": 0,
-      "error": "ParseError: syntax error: line 1, column 0"
+      "count": 10,
+      "error": null
     },
     {
       "id": "gnews_en_politics",
@@ -107,35 +107,42 @@
       "id": "bing_policy",
       "name": "央行与财税监管（Bing）",
       "lang": "en",
-      "count": 0,
-      "error": "ParseError: syntax error: line 1, column 0"
+      "count": 8,
+      "error": null
     },
     {
       "id": "bing_macro",
       "name": "宏观与林吉特市场（Bing）",
       "lang": "en",
-      "count": 0,
-      "error": "ParseError: syntax error: line 1, column 0"
+      "count": 11,
+      "error": null
     },
     {
       "id": "bing_politics",
       "name": "政局、反贪与GLC（Bing）",
       "lang": "en",
-      "count": 0,
-      "error": "ParseError: syntax error: line 1, column 0"
+      "count": 10,
+      "error": null
     },
     {
       "id": "bing_credit",
       "name": "银行、国油与信用（Bing）",
       "lang": "en",
-      "count": 0,
-      "error": "ParseError: syntax error: line 1, column 0"
+      "count": 7,
+      "error": null
     },
     {
       "id": "bernama_en",
       "name": "马新社 Bernama（英文）",
       "lang": "en",
       "count": 10,
+      "error": null
+    },
+    {
+      "id": "gnews_en_country_7dim",
+      "name": "马来西亚外交防务与社会生态动态",
+      "lang": "en",
+      "count": 14,
       "error": null
     }
   ],
@@ -188,574 +195,67 @@
     ]
   },
   "curated_count": 24,
-  "high_shocks": 3,
-  "archive_count": 80,
+  "high_shocks": 1,
+  "archive_count": 111,
   "pdf": "briefing_latest.pdf",
   "articles": [
     {
-      "id": "ad0b2e061bac9403",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5STjVtVk56OGotaWctUzZtdlZ1V2VuWHJtUkJodUFudGJ1ZHR4eW5KWTdLdnVpUDBGZFd6TTdCUU5IUndqdUtsSmpBeDdKUEdq?oc=5",
-      "source_id": "gnews_en_politics",
-      "source_name": "The Edge Malaysia",
+      "id": "78ec4b506821b21c",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/05/tsmc-chief-announces-us-100bil-us-investment",
+      "source_id": "fmt_biz",
+      "source_name": "FMT Business",
       "lang": "en",
-      "raw_title": "Malaysia, Singapore to jointly explore strategy on tariffs, chip restrictions — Anwar",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-05T07:38:26+00:00",
+      "raw_title": "TSMC chief announces US$100bil US investment",
+      "raw_summary": "The Taiwanese chip giant is increasing its US commitment to meet demand from its main American customers.",
+      "image_url": "https://media.freemalaysiatoday.com/wp-content/uploads/2025/08/3b6582e1-tsmc-epa-050825.webp",
+      "published_at": "2026-12-05T02:21:00+00:00",
       "fetched_at": "2026-12-05T14:23:28.160363+00:00",
-      "category_hint": "political_gov",
+      "category_hint": "corp_credit",
       "processed": 1,
-      "processed_mode": "heuristic",
+      "processed_mode": "llm",
       "is_relevant": 1,
-      "category": "trade_fdi",
-      "title": "Malaysia, Singapore to jointly explore strategy on tariffs, chip restrictions — Anwar",
-      "summary": "【国际贸易、关税与供应链】来自 The Edge Malaysia 的定向监测线索：涉及 安瓦尔政府/反贪会 / 美马关税/出口管制，具备潜在外生冲击/事件研究关注价值，点击可直达原文核查细节。",
+      "category": "economy",
+      "title": "台积电宣布追加1000亿美元投资",
+      "summary": "台积电宣布追加1000亿美元投资，以满足美国主要客户的需求。",
       "importance": 5,
-      "tags_json": "[\"安瓦尔政府/反贪会\", \"美马关税/出口管制\"]",
+      "tags_json": "[\"台积电\", \"美国客户\"]",
       "shock_level": "high",
-      "sentiment": "negative",
-      "sentiment_score": -0.55,
-      "policy_flag": true,
-      "entities_json": "[\"安瓦尔政府/反贪会\", \"美马关税/出口管制\"]",
-      "first_shown_date": null,
-      "body_text": "",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "安瓦尔政府/反贪会",
-        "美马关税/出口管制"
-      ],
-      "entities": [
-        "安瓦尔政府/反贪会",
-        "美马关税/出口管制"
-      ],
-      "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5STjVtVk56OGotaWctUzZtdlZ1V2VuWHJtUkJodUFudGJ1ZHR4eW5KWTdLdnVpUDBGZFd6TTdCUU5IUndqdUtsSmpBeDdKUEdq?oc=5",
-      "related_sources": [
-        {
-          "source_name": "The Edge Malaysia",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5STjVtVk56OGotaWctUzZtdlZ1V2VuWHJtUkJodUFudGJ1ZHR4eW5KWTdLdnVpUDBGZFd6TTdCUU5IUndqdUtsSmpBeDdKUEdq?oc=5"
-        },
-        {
-          "source_name": "Malay Mail",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYmFQanpNcHFsVmlpNmtCMTB6dWI2TDhrV25jakFsUmxWeWduVFNEelhSWU0tdGo0THhmTVk4YlBtWl8xdVBMVzc0aExHMzl1SnNScVFhMEt3XzJpOXRqLU91ZGh5R3JZUk0yR1U0NXJqOTF1V256V2dKN0NsUExobW9tWFQ0TWthektpTUdQdW9hcEoyRXNfamVPa09Wb2JfNEU3eFUxVFdCcHd2THlRM3lvUk02b3ZhQWJ3OGhBa0s2bi1yMTE4a1VWck03TXBNT2kw0gHYAUFVX3lxTE9HS2dxb1NmeV9STTJUc0JfMmNzV29qSk1YWEdOV05scUEzbnhZaHBOSUg4RmxfU0RjRkQya2Z6TnRUdzJrRFF2dE9pcDFQWDdvS0RkVFZhWnVSa0tmTGJnLWhXR1FseF9OSng3aWtFeFlxaWFoZENDM1Y5VG1VeUtVSVBfdk52VHZhcGNCemhOQjdhbzh4ak1hcnd4MlZQSEtPWXBkVGptMU1jbVNsMmQtTzRiWExSbFp2VmF1VXVGbU1MUGRTWkgxaFhsZVptc0F6VDRfTV9QUw?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "merged_ids": [
-        "ad0b2e061bac9403",
-        "63860ac334f2963d"
-      ],
-      "local_image": ""
-    },
-    {
-      "id": "2ba6526dce769081",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaHNnOE83YkR6R29aQk9yakpIVW92bDNpWUJreU0zT3pPUGNVX3lqS3M3d3Q3bmlpazYtb1pSMWpBZFRkYkMzcFdUU0FBN19EdEVVOW1GR3FSQk9XX2s5QWRJeEphZkhab0NIZ3JfVU5OZ1J6bTRMQ2dyaUZ5a3Y2V2RWX1NWZndQbFkxTjdjY0ZuVU5pMmNZVHljMGR0Q3lNNk5iTjVqbkRvT3pCaWp4dmw2ODg3ZkZ2Mm9qY0c2YWUxZmRCcl8yN3FB0gHKAUFVX3lxTE5RV0dHTWxtOUF3SUVpVEl6dlRCWWhhVUZpNHBWT0dKZ2JMTWxCdkd2TnVJd3YtaXQ2STEyMkJOa3dtbWl2ZEV5bXVMWVE4MzVTaVVCOW8yNldLUUNuTDBzWVQtZ19waVBVNnFKNVk2ZlE2enRHQS1PU2MwSWZuaDZ2YjNqdXJfNmVrQXRLUm9Vd1htcDRSY25KS0ozaW9QRk1wLW9lZTZpcFpkSUVLdmlRb3EwQXdRTnF2bnBkdlFxS29EcUUzRDY5VWc?oc=5",
-      "source_id": "gnews_en_trade",
-      "source_name": "SCMP",
-      "lang": "en",
-      "raw_title": "Malaysia and Singapore push joint economic zone as US tariffs, chip curbs bite",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-05T05:43:00+00:00",
-      "fetched_at": "2026-12-05T14:23:28.160363+00:00",
-      "category_hint": "trade_fdi",
-      "processed": 1,
-      "processed_mode": "heuristic",
-      "is_relevant": 1,
-      "category": "trade_fdi",
-      "title": "Malaysia and Singapore push joint economic zone as US tariffs, chip curbs bite",
-      "summary": "【国际贸易、关税与供应链】来自 SCMP 的定向监测线索：涉及 美马关税/出口管制，具备潜在外生冲击/事件研究关注价值，点击可直达原文核查细节。",
-      "importance": 5,
-      "tags_json": "[\"美马关税/出口管制\"]",
-      "shock_level": "high",
-      "sentiment": "negative",
-      "sentiment_score": -0.55,
-      "policy_flag": true,
-      "entities_json": "[\"美马关税/出口管制\"]",
-      "first_shown_date": null,
-      "body_text": "",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "美马关税/出口管制"
-      ],
-      "entities": [
-        "美马关税/出口管制"
-      ],
-      "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaHNnOE83YkR6R29aQk9yakpIVW92bDNpWUJreU0zT3pPUGNVX3lqS3M3d3Q3bmlpazYtb1pSMWpBZFRkYkMzcFdUU0FBN19EdEVVOW1GR3FSQk9XX2s5QWRJeEphZkhab0NIZ3JfVU5OZ1J6bTRMQ2dyaUZ5a3Y2V2RWX1NWZndQbFkxTjdjY0ZuVU5pMmNZVHljMGR0Q3lNNk5iTjVqbkRvT3pCaWp4dmw2ODg3ZkZ2Mm9qY0c2YWUxZmRCcl8yN3FB0gHKAUFVX3lxTE5RV0dHTWxtOUF3SUVpVEl6dlRCWWhhVUZpNHBWT0dKZ2JMTWxCdkd2TnVJd3YtaXQ2STEyMkJOa3dtbWl2ZEV5bXVMWVE4MzVTaVVCOW8yNldLUUNuTDBzWVQtZ19waVBVNnFKNVk2ZlE2enRHQS1PU2MwSWZuaDZ2YjNqdXJfNmVrQXRLUm9Vd1htcDRSY25KS0ozaW9QRk1wLW9lZTZpcFpkSUVLdmlRb3EwQXdRTnF2bnBkdlFxS29EcUUzRDY5VWc?oc=5",
-      "related_sources": [
-        {
-          "source_name": "SCMP",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaHNnOE83YkR6R29aQk9yakpIVW92bDNpWUJreU0zT3pPUGNVX3lqS3M3d3Q3bmlpazYtb1pSMWpBZFRkYkMzcFdUU0FBN19EdEVVOW1GR3FSQk9XX2s5QWRJeEphZkhab0NIZ3JfVU5OZ1J6bTRMQ2dyaUZ5a3Y2V2RWX1NWZndQbFkxTjdjY0ZuVU5pMmNZVHljMGR0Q3lNNk5iTjVqbkRvT3pCaWp4dmw2ODg3ZkZ2Mm9qY0c2YWUxZmRCcl8yN3FB0gHKAUFVX3lxTE5RV0dHTWxtOUF3SUVpVEl6dlRCWWhhVUZpNHBWT0dKZ2JMTWxCdkd2TnVJd3YtaXQ2STEyMkJOa3dtbWl2ZEV5bXVMWVE4MzVTaVVCOW8yNldLUUNuTDBzWVQtZ19waVBVNnFKNVk2ZlE2enRHQS1PU2MwSWZuaDZ2YjNqdXJfNmVrQXRLUm9Vd1htcDRSY25KS0ozaW9QRk1wLW9lZTZpcFpkSUVLdmlRb3EwQXdRTnF2bnBkdlFxS29EcUUzRDY5VWc?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "2ba6526dce769081"
-      ],
-      "local_image": ""
-    },
-    {
-      "id": "0c61951e6affa9b6",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVTE0VHVwVVRYSGhPbHN6dk9sOF8xTGE4dDdqWTJIMFdFeXJhbG8zbURBeXUxT3VCUWNzZjIwOXhRVDJGeTV0ckwzbTJyUzFWQ3M1RjByT1N0ZlFCS3FfbnpxSVdVRlo5M2RiaVltbERabHdpaXZ0R2FZTzBCSWJ6ektaUzdUVGNWYmJOREZDUkg3RUw3eU1tdmVOS3VBRGhjSjdyZkZDdVZLWVd0cUJtMkRZWl95VWkyUGpNblRlQXk?oc=5",
-      "source_id": "gnews_en_trade",
-      "source_name": "The Straits Times",
-      "lang": "en",
-      "raw_title": "US tariffs, chip curbs make rationale for Johor-Singapore SEZ more compelling: PM Wong",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-05T05:12:00+00:00",
-      "fetched_at": "2026-12-05T14:23:28.160363+00:00",
-      "category_hint": "trade_fdi",
-      "processed": 1,
-      "processed_mode": "heuristic",
-      "is_relevant": 1,
-      "category": "trade_fdi",
-      "title": "US tariffs, chip curbs make rationale for Johor-Singapore SEZ more compelling: PM Wong",
-      "summary": "【国际贸易、关税与供应链】来自 The Straits Times 的定向监测线索：涉及 柔新特区/槟城芯片 / 美马关税/出口管制，具备潜在外生冲击/事件研究关注价值，点击可直达原文核查细节。",
-      "importance": 5,
-      "tags_json": "[\"柔新特区/槟城芯片\", \"美马关税/出口管制\"]",
-      "shock_level": "high",
-      "sentiment": "negative",
-      "sentiment_score": -0.55,
-      "policy_flag": true,
-      "entities_json": "[\"柔新特区/槟城芯片\", \"美马关税/出口管制\"]",
-      "first_shown_date": null,
-      "body_text": "",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "柔新特区/槟城芯片",
-        "美马关税/出口管制"
-      ],
-      "entities": [
-        "柔新特区/槟城芯片",
-        "美马关税/出口管制"
-      ],
-      "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVTE0VHVwVVRYSGhPbHN6dk9sOF8xTGE4dDdqWTJIMFdFeXJhbG8zbURBeXUxT3VCUWNzZjIwOXhRVDJGeTV0ckwzbTJyUzFWQ3M1RjByT1N0ZlFCS3FfbnpxSVdVRlo5M2RiaVltbERabHdpaXZ0R2FZTzBCSWJ6ektaUzdUVGNWYmJOREZDUkg3RUw3eU1tdmVOS3VBRGhjSjdyZkZDdVZLWVd0cUJtMkRZWl95VWkyUGpNblRlQXk?oc=5",
-      "related_sources": [
-        {
-          "source_name": "The Straits Times",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVTE0VHVwVVRYSGhPbHN6dk9sOF8xTGE4dDdqWTJIMFdFeXJhbG8zbURBeXUxT3VCUWNzZjIwOXhRVDJGeTV0ckwzbTJyUzFWQ3M1RjByT1N0ZlFCS3FfbnpxSVdVRlo5M2RiaVltbERabHdpaXZ0R2FZTzBCSWJ6ektaUzdUVGNWYmJOREZDUkg3RUw3eU1tdmVOS3VBRGhjSjdyZkZDdVZLWVd0cUJtMkRZWl95VWkyUGpNblRlQXk?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "0c61951e6affa9b6"
-      ],
-      "local_image": ""
-    },
-    {
-      "id": "b8c530b04267273d",
-      "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/05/dap-s-nga-backs-anwar-for-second-term-to-continue-reforms",
-      "source_id": "fmt_nation",
-      "source_name": "FMT Nation",
-      "lang": "en",
-      "raw_title": "DAP’s Nga backs Anwar for second term to continue reforms",
-      "raw_summary": "The DAP deputy chairman said a positive outlook by the Fitch Ratings agency was a sign that Malaysia is back on the right track.",
-      "image_url": "https://media.freemalaysiatoday.com/v3/2026/12/fbc93fee-041a-4483-92a6-c47d932838b3-Nga-Kor-Ming-and-Anwar-Ibrahim-tile-51226-.jpg",
-      "published_at": "2026-12-05T12:46:00+00:00",
-      "fetched_at": "2026-12-05T14:23:28.160363+00:00",
-      "category_hint": "political_gov",
-      "processed": 1,
-      "processed_mode": "heuristic",
-      "is_relevant": 1,
-      "category": "political_gov",
-      "title": "DAP’s Nga backs Anwar for second term to continue reforms",
-      "summary": "The DAP deputy chairman said a positive outlook by the Fitch Ratings agency was a sign that Malaysia is back on the right track.",
-      "importance": 4,
-      "tags_json": "[\"安瓦尔政府/反贪会\"]",
-      "shock_level": "medium",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "policy_flag": true,
-      "entities_json": "[\"安瓦尔政府/反贪会\"]",
-      "first_shown_date": null,
-      "body_text": "“Under Anwar’s leadership, Malaysia has attracted investment in higher-value industries and taken steps to strengthen its public finances. He deserves a second term to build on that progress,” he said in a social media post today.\n\nNga, who is minister for housing and local government in Anwar’s Cabinet, said Malaysia’s positive economic prospects, reflected in its sovereign credit being rated at BBB+ by Fitch Ratings, highlighted the importance of maintaining policy continuity and political stability.\n\nNga said Fitch had revised its outlook on Malaysia to positive for the first time in 18 years. The latest assessment also raised the prospect of Malaysia regaining its A- rating.\n\n“In December 2020, under the Perikatan Nasional government, Fitch downgraded Malaysia from A− to BBB+, citing pandemic-related pressure on public finances and political uncertainty. Six years on, the positive outlook is a sign that Malaysia is back on the right track. We must keep up the reforms that are strengthening our economy and public finances,” Nga added.\n\nFitch projects Malaysia’s economy to grow by 5.3% in 2026, well above the 2.1% median for economies in the BBB rating category. Manufacturing investment and Malaysia’s role in global semiconductor supply were stated as factors supporting the country’s medium-term growth prospects.\n\nStay current - Follow FMT on WhatsApp, Google news and Telegram",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "安瓦尔政府/反贪会"
-      ],
-      "entities": [
-        "安瓦尔政府/反贪会"
-      ],
-      "detail_points": [],
-      "direct_url": "https://www.freemalaysiatoday.com/category/nation/2026/12/05/dap-s-nga-backs-anwar-for-second-term-to-continue-reforms",
-      "related_sources": [
-        {
-          "source_name": "FMT Nation",
-          "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/05/dap-s-nga-backs-anwar-for-second-term-to-continue-reforms"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "b8c530b04267273d"
-      ],
-      "local_image": "images/b8c530b04267273d.jpg"
-    },
-    {
-      "id": "684fa74567baf3ab",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWHFiVEhMWXV1TGdST3VxZE83WllUTGg1MkptWkF6VkZqdVZZMmE5b0dQcGhqU042RlgtWHBqaXV6QlVNNmVaRXlkX1oxRFh6ZFp0aC1vSEFGV3d1aE1uWUtvTmZzSlEzaHdWTi1rN3o3WkRnSS1oYXQ0OHJsNV9nRFA2Y292Nkg0X2xOZ3lRYmNHRGpEbnRJRmU0Z055S2l4eE1qN0FXMkc?oc=5",
-      "source_id": "gnews_en_intl",
-      "source_name": "Reuters",
-      "lang": "en",
-      "raw_title": "Singapore, Malaysia Airlines to introduce enhanced fare arrangement",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-05T10:19:21+00:00",
-      "fetched_at": "2026-12-05T14:23:28.160363+00:00",
-      "category_hint": "mixed",
-      "processed": 1,
-      "processed_mode": "heuristic",
-      "is_relevant": 1,
-      "category": "macro_market",
-      "title": "Singapore, Malaysia Airlines to introduce enhanced fare arrangement",
-      "summary": "【宏观数据与市场分割信号】来自 Reuters 的定向监测线索：点击可直达原文核查细节。",
-      "importance": 4,
-      "tags_json": "[\"宏观与摩擦\"]",
-      "shock_level": "medium",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
+      "sentiment": "positive",
+      "sentiment_score": 0.6,
       "policy_flag": false,
-      "entities_json": "[]",
+      "entities_json": "[\"台积电\", \"美国客户\", \"1000亿美元\"]",
       "first_shown_date": null,
-      "body_text": "",
-      "summary_basis": "snippet",
+      "body_text": "“Last year in March, I had the privilege of meeting with the president in his office. And at that time I committed 100 billion more in addition to the already created 65 billion, and so that made a total 165 billion,” TSMC chairman and chief executive CC Wei said.\n\n“Today I’m here to announce another 100 billion.”\n\nTSMC had already raised its US commitment to US$265 billion in July, when Wei said on an earnings call that the company would spend a further US$100 billion to meet demand from its main American customers.\n\nThere was confusion Friday about the total figure because Trump said the company’s investment was US$365 billion.\n\nBut TSMC later told AFP its total investment in Arizona is in fact US$265 billion.\n\nStay current - Follow FMT on WhatsApp, Google news and Telegram",
+      "summary_basis": "fulltext",
       "detail_zh": "",
       "resolved_url": "",
-      "body_zh": "",
+      "body_zh": "“去年三月，我有幸在总统办公室与他见面。当时我承诺追加投资100亿美元，加上此前已经宣布的650亿美元，总共达到1650亿美元，”台积电董事长兼首席执行官魏哲家表示。”,\n\n“今天，我宣布再追加投资100亿美元。”,\n\n台积电此前已于7月将对美国的投资承诺提高至2650亿美元。当时魏哲家在一次财报会议上表示，公司将额外投资100亿美元以满足其主要美国客户的需求。”,\n\n周五时，外界对总金额有些混淆，因为特朗普表示该公司投资金额为3650亿美元。”,\n\n但台积电后来告诉法新社，其在亚利桑那州的投资总额实际上是2650亿美元。”,\n\n请保持关注 - 请在WhatsApp、Google新闻和Telegram上关注FMT。”",
       "tags": [
-        "宏观与摩擦"
-      ],
-      "entities": [],
-      "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWHFiVEhMWXV1TGdST3VxZE83WllUTGg1MkptWkF6VkZqdVZZMmE5b0dQcGhqU042RlgtWHBqaXV6QlVNNmVaRXlkX1oxRFh6ZFp0aC1vSEFGV3d1aE1uWUtvTmZzSlEzaHdWTi1rN3o3WkRnSS1oYXQ0OHJsNV9nRFA2Y292Nkg0X2xOZ3lRYmNHRGpEbnRJRmU0Z055S2l4eE1qN0FXMkc?oc=5",
-      "related_sources": [
-        {
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWHFiVEhMWXV1TGdST3VxZE83WllUTGg1MkptWkF6VkZqdVZZMmE5b0dQcGhqU042RlgtWHBqaXV6QlVNNmVaRXlkX1oxRFh6ZFp0aC1vSEFGV3d1aE1uWUtvTmZzSlEzaHdWTi1rN3o3WkRnSS1oYXQ0OHJsNV9nRFA2Y292Nkg0X2xOZ3lRYmNHRGpEbnRJRmU0Z055S2l4eE1qN0FXMkc?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "684fa74567baf3ab"
-      ],
-      "local_image": ""
-    },
-    {
-      "id": "281c5c91ec562607",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaXlrVlhDRFJhakk0N0R5UWhNV2t3TW1DUkZhRmVpMWtHVmhKRUxvVE5tb0xlUmhuT0MweXp0YmNGTUlFWnBHNnNoUTI0dDVodGhBa3J2T19sQlRXblRqOVMzUElOdnhkSFhoT0JnQUZLSlJta2hEb1h2TGtDVmFFMmNwNVU4cFA3dWx5d002ZGtlc0toeVVJWUlFblRVRWNhbVU2WnJDeDlCd0RK?oc=5",
-      "source_id": "gnews_zh_finance",
-      "source_name": "Moomoo",
-      "lang": "zh",
-      "raw_title": "谷歌投资未受马来西亚通信与多媒体委员会（MCMC）提起的6亿令吉诉讼影响",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-05T07:34:43+00:00",
-      "fetched_at": "2026-12-05T14:23:28.160363+00:00",
-      "category_hint": "mixed",
-      "processed": 1,
-      "processed_mode": "heuristic",
-      "is_relevant": 1,
-      "category": "trade_fdi",
-      "title": "谷歌投资未受马来西亚通信与多媒体委员会（MCMC）提起的6亿令吉诉讼影响",
-      "summary": "【国际贸易、关税与供应链】来自 Moomoo 的定向监测线索：点击可直达原文核查细节。",
-      "importance": 4,
-      "tags_json": "[\"贸易与关税\"]",
-      "shock_level": "medium",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "policy_flag": true,
-      "entities_json": "[]",
-      "first_shown_date": null,
-      "body_text": "",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "贸易与关税"
-      ],
-      "entities": [],
-      "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaXlrVlhDRFJhakk0N0R5UWhNV2t3TW1DUkZhRmVpMWtHVmhKRUxvVE5tb0xlUmhuT0MweXp0YmNGTUlFWnBHNnNoUTI0dDVodGhBa3J2T19sQlRXblRqOVMzUElOdnhkSFhoT0JnQUZLSlJta2hEb1h2TGtDVmFFMmNwNVU4cFA3dWx5d002ZGtlc0toeVVJWUlFblRVRWNhbVU2WnJDeDlCd0RK?oc=5",
-      "related_sources": [
-        {
-          "source_name": "Moomoo",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaXlrVlhDRFJhakk0N0R5UWhNV2t3TW1DUkZhRmVpMWtHVmhKRUxvVE5tb0xlUmhuT0MweXp0YmNGTUlFWnBHNnNoUTI0dDVodGhBa3J2T19sQlRXblRqOVMzUElOdnhkSFhoT0JnQUZLSlJta2hEb1h2TGtDVmFFMmNwNVU4cFA3dWx5d002ZGtlc0toeVVJWUlFblRVRWNhbVU2WnJDeDlCd0RK?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "281c5c91ec562607"
-      ],
-      "local_image": ""
-    },
-    {
-      "id": "48e218931db32e62",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcGc4cUVGLXZNS1ZZMmllc09nRnliclBzRHVydlZoc2stVmRBbUZVU3hSbWppbWFNLWNkSGc5MEt6b05XU3VpcWE4ZVFBeDE1U2pOZTZuWGg1dHp5ZGhoSlh4QzlQU3Rfb2JvdTV0VWpBdFJjZDlSZnBUNUNEdGhsdTZoN1VuWjZZNkE3X09VWk12dUhOdWNKX1FEY1hvei1WQnNaWDBMU1k3SnVnV29ZY24taGV4YWNkVEg2UndCMXVGUWxTWk15OHVSQQ?oc=5",
-      "source_id": "gnews_zh_finance",
-      "source_name": "The Straits Times",
-      "lang": "zh",
-      "raw_title": "美国关税与芯片限制使柔佛—新加坡经济特区设立理由更具说服力：Lawrence Wong总理",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-05T05:38:00+00:00",
-      "fetched_at": "2026-12-05T14:23:28.160363+00:00",
-      "category_hint": "mixed",
-      "processed": 1,
-      "processed_mode": "heuristic",
-      "is_relevant": 1,
-      "category": "trade_fdi",
-      "title": "美国关税与芯片限制使柔佛—新加坡经济特区设立理由更具说服力：Lawrence…",
-      "summary": "【国际贸易、关税与供应链】来自 The Straits Times 的定向监测线索：涉及 美马关税/出口管制，点击可直达原文核查细节。",
-      "importance": 4,
-      "tags_json": "[\"美马关税/出口管制\"]",
-      "shock_level": "medium",
-      "sentiment": "negative",
-      "sentiment_score": -0.55,
-      "policy_flag": true,
-      "entities_json": "[\"美马关税/出口管制\"]",
-      "first_shown_date": null,
-      "body_text": "",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "美马关税/出口管制"
+        "台积电",
+        "美国客户"
       ],
       "entities": [
-        "美马关税/出口管制"
+        "台积电",
+        "美国客户",
+        "1000亿美元"
       ],
-      "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcGc4cUVGLXZNS1ZZMmllc09nRnliclBzRHVydlZoc2stVmRBbUZVU3hSbWppbWFNLWNkSGc5MEt6b05XU3VpcWE4ZVFBeDE1U2pOZTZuWGg1dHp5ZGhoSlh4QzlQU3Rfb2JvdTV0VWpBdFJjZDlSZnBUNUNEdGhsdTZoN1VuWjZZNkE3X09VWk12dUhOdWNKX1FEY1hvei1WQnNaWDBMU1k3SnVnV29ZY24taGV4YWNkVEg2UndCMXVGUWxTWk15OHVSQQ?oc=5",
+      "detail_points": [
+        "台积电宣布追加1000亿美元投资，总金额达2650亿美元，主要支持美国客户的需求。",
+        "台积电已将美国投资承诺提高至2650亿美元，此前已承诺650亿美元。",
+        "美国总统特朗普曾提到投资金额为3650亿美元，但台积电澄清实际金额为2650亿美元。"
+      ],
+      "direct_url": "https://www.freemalaysiatoday.com/category/business/2026/12/05/tsmc-chief-announces-us-100bil-us-investment",
       "related_sources": [
         {
-          "source_name": "The Straits Times",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcGc4cUVGLXZNS1ZZMmllc09nRnliclBzRHVydlZoc2stVmRBbUZVU3hSbWppbWFNLWNkSGc5MEt6b05XU3VpcWE4ZVFBeDE1U2pOZTZuWGg1dHp5ZGhoSlh4QzlQU3Rfb2JvdTV0VWpBdFJjZDlSZnBUNUNEdGhsdTZoN1VuWjZZNkE3X09VWk12dUhOdWNKX1FEY1hvei1WQnNaWDBMU1k3SnVnV29ZY24taGV4YWNkVEg2UndCMXVGUWxTWk15OHVSQQ?oc=5"
-        },
-        {
-          "source_name": "The Business Times",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNX3VZVWxPRmNzQmFWb0h4WkN2VTFCT0MzNnUySVlSOTRsWXAxTF9uUS1VejU2aUg2eVBlNUk0NlFrQ2hTZUpxd185WmxwU2wtTW5OSm9lVTJZckd4LWtaQUI0R3BaTG1rdDBZOXNaOXhwdjREVS1yYlNaTlNWbWlFY0pNckdxU1g1M28zeUV2aDR4VzluNWl4NDRiVGFraElkY3ZjczNrOTJyeDZuQzFkcC0wV1JUazE5Z19vSnBJc245REoxeE1UVnZR?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "merged_ids": [
-        "48e218931db32e62",
-        "8e18cd6ff377391f"
-      ],
-      "local_image": ""
-    },
-    {
-      "id": "eddc68d2469c2582",
-      "url": "http://www.bernama.com/en/news.php?id=2644275",
-      "source_id": "bernama_en",
-      "source_name": "马新社 Bernama（英文）",
-      "lang": "en",
-      "raw_title": "General : Yakin MADANI: Free Rice Distribution Eases Household Burden In Perak",
-      "raw_summary": "LUMUT, Dec 5 (Bernama) – The free rice distribution under the Perak-level Yakin MADANI programme has helped ease household expenses amid the rising cost of living.",
-      "image_url": "https://www.bernama.com/storage/photos/d73240da84baf13220e35a174e844ec56b14012d18731-medium",
-      "published_at": "2026-12-05T14:23:24.647291+00:00",
-      "fetched_at": "2026-12-05T14:23:28.160363+00:00",
-      "category_hint": "policy_reg",
-      "processed": 1,
-      "processed_mode": "heuristic",
-      "is_relevant": 1,
-      "category": "policy_reg",
-      "title": "General : Yakin MADANI: Free Rice Distribution Eases Household Burden In Perak",
-      "summary": "LUMUT, Dec 5 (Bernama) – The free rice distribution under the Perak-level Yakin MADANI programme has helped ease household expenses amid the rising…",
-      "importance": 3,
-      "tags_json": "[\"安瓦尔政府/反贪会\"]",
-      "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "policy_flag": true,
-      "entities_json": "[\"安瓦尔政府/反贪会\"]",
-      "first_shown_date": null,
-      "body_text": "LUMUT, Dec 5 (Bernama) – The free rice distribution under the Perak-level Yakin MADANI programme has helped ease household expenses amid the rising cost of living.\n\nA total of 8,000 five-kilogramme packs of rice, provided by the Agriculture and Food Security Ministry (KPKM), were distributed to visitors throughout the programme.\n\nOffice clerk Nur Shaqila Shaiful Joha, 23, said the contribution helped reduce her family's grocery expenses as prices of essential goods continued to rise.\n\nAlthough single and living with her family, she said daily expenses, including food, fuel and other necessities, sometimes left her struggling to make ends meet towards the end of the month.\n\n“The assistance helps us save on food expenses as we can cook at home instead of eating out, while the rice can also be shared with my family,” she told Bernama at the programme here today\n\nNur Shaqila, who lives in Manjung, hoped the initiative would continue next year and include other essentials such as cooking oil and eggs.\n\nMeanwhile, retired Lieutenant Commander Mohd Fadhil Abdul Hamid, 41, said the initiative also allowed recipients to share their blessings with others in greater need.\n\nHe said the programme should be expanded nationwide, as some people still struggled to afford basic necessities, including rice.\n\n“I did not expect to qualify as I had never received free rice assistance before. I believe many people genuinely need this help, particularly those from less fortunate backgrounds,” he said.\n\nMohd Fadhil added that helping the needy should be a shared responsibility involving not only the government but also non-governmental organisations (NGOs) and individuals who could contribute.\n\nThe Yakin MADANI programme, organised by the Performance Acceleration Coordination Unit (PACU) of the Prime Minister's Office, aims to ensure government policies and initiatives deliver tangible benefits to the people.\n\nBesides Perak, the national-level programme is also being held at Dataran Merdeka, Kuala Lumpur, over two days from today.",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "安瓦尔政府/反贪会"
-      ],
-      "entities": [
-        "安瓦尔政府/反贪会"
-      ],
-      "detail_points": [],
-      "direct_url": "http://www.bernama.com/en/news.php?id=2644275",
-      "related_sources": [
-        {
-          "source_name": "马新社 Bernama（英文）",
-          "url": "http://www.bernama.com/en/news.php?id=2644275"
+          "source_name": "FMT Business",
+          "url": "https://www.freemalaysiatoday.com/category/business/2026/12/05/tsmc-chief-announces-us-100bil-us-investment"
         }
       ],
       "source_count": 1,
       "merged_ids": [
-        "eddc68d2469c2582"
+        "78ec4b506821b21c"
       ],
-      "local_image": "images/eddc68d2469c2582.jpg"
-    },
-    {
-      "id": "23ac9947119baec2",
-      "url": "http://www.bernama.com/en/news.php?id=2644276",
-      "source_id": "bernama_en",
-      "source_name": "马新社 Bernama（英文）",
-      "lang": "en",
-      "raw_title": "General : Users Share Experiences As ECRL Tickets Go On Sale",
-      "raw_summary": "KUALA LUMPUR, Dec 5 (Bernama) -- Excitement over the much-anticipated East Coast Rail Link (ECRL) was evident today as prospective passengers flocked online to secure their tickets.",
-      "image_url": "https://www.bernama.com/storage/photos/0b89a0642cd1e46ae055ba34c235e87c6b13f584148e2-medium",
-      "published_at": "2026-12-05T14:23:24.647111+00:00",
-      "fetched_at": "2026-12-05T14:23:28.160363+00:00",
-      "category_hint": "policy_reg",
-      "processed": 1,
-      "processed_mode": "heuristic",
-      "is_relevant": 1,
-      "category": "policy_reg",
-      "title": "General : Users Share Experiences As ECRL Tickets Go On Sale",
-      "summary": "KUALA LUMPUR, Dec 5 (Bernama) -- Excitement over the much-anticipated East Coast Rail Link (ECRL) was evident today as prospective passengers flocked…",
-      "importance": 3,
-      "tags_json": "[\"制度与监管\"]",
-      "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "policy_flag": true,
-      "entities_json": "[]",
-      "first_shown_date": null,
-      "body_text": "KUALA LUMPUR, Dec 5 (Bernama) -- Excitement over the much-anticipated East Coast Rail Link (ECRL) was evident today as prospective passengers flocked online to secure their tickets.\n\nMany took to social media to share their experiences of trying to buy tickets, with some spending between 45 minutes and more than an hour in virtual queues.\n\nIn a post on Threads, Razlan Saifuddin, who goes by the handle @rvzlvn, said the website initially indicated a waiting time of more than an hour, but he managed to access the main page in less than 45 minutes.\n\nOn the positive side, he said the website was responsive, with no lag or interruptions while browsing or refreshing pages.\n\n“The website is easy to navigate, and the registration process is fairly straightforward. You just need to enter the verification code sent to your registered email address.\n\n“Payment options include card payments, online banking and QR codes. Booking details can be printed immediately, with a copy sent by email,” he said.\n\nHowever, Razlan felt the system could be improved by removing the requirement to enter a date of birth after providing an identity card number.\n\nHe also found the discount terms and conditions unclear, particularly on whether the discount was based on dynamic pricing, travel dates or the type of train.\n\nSocial media influencer and entrepreneur Khairul Amin Kamarulzaman, better known as Khairul Aming, also shared his experience of trying to purchase ECRL tickets.\n\n“I wanted to try booking ECRL tickets, but seeing a page like this brings back some traumatic memories,” he said, sharing a screenshot of the website www.ecrl.com.my showing a virtual queue waiting time of one hour and 17 minutes.\n\nIn TERENGGANU , a media practitioner waited more than an hour to secure ECRL tickets from Kuala Terengganu to Gombak, which went on sale at 12.05 pm today.\n\nLew Ai Ling, 44, from Kuala Ibai, said she accessed the ECRL website as early as 11.18 am in anticipation of heavy online traffic.\n\nShe said her enjoyable and comfortable experience travelling on the ECRL during its trial run on Nov 18 had prompted her to choose the rail service over travelling by bus or plane to Kuala Lumpur.\n\n“This time, I’m taking a friend along on the ECRL to celebrate Christmas in the capital on Dec 25. I’m relieved that I managed to get return tickets for the express service at RM222 per person.\n\n“You really need to be patient when buying tickets. The waiting time was one hour and 40 minutes...I logged on at 11.18 am and only managed to buy the tickets at 12.30 pm. Once you gain access, you have to register an account before you can buy tickets. I was quite nervous about entering the wrong details,” she said when contacted by Bernama.\n\nLew said she opted for the ECRL because of the shorter travel time and reasonable fares.\n\nEarlier, Bernama checks found that users accessing the ECRL website were placed in a virtual queue due to high traffic before they could proceed with their ticket purchases.\n\nTicket sales for ECRL passenger services in both directions between Gombak and Kota Bharu opened to the public today ahead of the commencement of commercial operations on Dec 12.",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "制度与监管"
-      ],
-      "entities": [],
-      "detail_points": [],
-      "direct_url": "http://www.bernama.com/en/news.php?id=2644276",
-      "related_sources": [
-        {
-          "source_name": "马新社 Bernama（英文）",
-          "url": "http://www.bernama.com/en/news.php?id=2644276"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "23ac9947119baec2"
-      ],
-      "local_image": "images/23ac9947119baec2.jpg"
-    },
-    {
-      "id": "fe3e6f9e71f3ad3a",
-      "url": "http://www.bernama.com/en/news.php?id=2644279",
-      "source_id": "bernama_en",
-      "source_name": "马新社 Bernama（英文）",
-      "lang": "en",
-      "raw_title": "Politics : 911 Media Practitioners BenefitÃÂ fromÃÂ Tabung Kasih@HAWANA Since April 2023 - Fahmi",
-      "raw_summary": "KOTA BHARU, Dec 5 (Bernama) -- A total of 911 media practitioners nationwide have benefited from Tabung Kasih@HAWANA contributions since its introduction in April 2023, including 57 recipients from Kelantan.",
-      "image_url": "https://www.bernama.com/storage/photos/870d2a3dd3811ab20ec8ccf4194ce5aa6b13fefc6f2b0-medium",
-      "published_at": "2026-12-05T14:23:24.646989+00:00",
-      "fetched_at": "2026-12-05T14:23:28.160363+00:00",
-      "category_hint": "policy_reg",
-      "processed": 1,
-      "processed_mode": "heuristic",
-      "is_relevant": 1,
-      "category": "policy_reg",
-      "title": "Politics : 911 Media Practitioners BenefitÃÂ fromÃÂ Tabung Kasih@HAWANA Since April…",
-      "summary": "KOTA BHARU, Dec 5 (Bernama) -- A total of 911 media practitioners nationwide have benefited from Tabung Kasih@HAWANA contributions since its…",
-      "importance": 3,
-      "tags_json": "[\"制度与监管\"]",
-      "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "policy_flag": true,
-      "entities_json": "[]",
-      "first_shown_date": null,
-      "body_text": "KOTA BHARU, Dec 5 (Bernama) -- A total of 911 media practitioners nationwide have benefited from Tabung Kasih@HAWANA contributions since its introduction in April 2023, including 57 recipients from Kelantan.\n\nCommunications Minister Datuk Seri Fahmi Fadzil said the figure included 141 media practitioners who received assistance through a collaboration with a new strategic partner, Telekom Malaysia (TM), which contributed RM500,000 in corporate social responsibility (CSR) funds beginning June this year.\n\nHe said Imedikel TV journalist Nik Nur Zakia Abdullah, who is suffering from a chronic illness, was among the recipients of contributions under the Tabung Kasih@HAWANA X TM initiative.\n\n“Today, we reached out to another journalist from Imedikel TV who has been battling leukaemia for the past two years and is currently receiving treatment at the Universiti Sains Malaysia Specialist Hospital (HPUSM).\n\n“We hope this visit will cheer her up. We understand that leukaemia has long-term effects on one’s health and requires moral support, including from fellow media practitioners. We pray that Allah gives her strength,” he told the media after presenting the contribution to Nik Nur Zakia at her home in Kampung Lundang near here.\n\nFahmi said the initiative reflected the MADANI Government’s continued commitment to looking after the welfare of the media community, especially those in need.\n\nMeanwhile, the 42-year-old Nik Nur Zakia expressed her gratitude for the visit, describing it as a morale booster that will strengthen her resolve to keep fighting her illness.\n\n“The presence of Datuk Seri (Fahmi) has given me encouragement and made me realise that I am not alone. Apart from my family, there are many people around me who care, including my fellow media practitioners,” said Nik Nur Zakia, who has a 14-year-old daughter.\n\nNik Nur Zakia, who has been working on a contract basis at Imedikel TV since 2022, was diagnosed with chronic myeloid leukaemia (CML) in 2024 and is undergoing follow-up treatment at HPUSM.\n\nShe previously worked at Berita Harian for two years and served as a part-time journalist with TV9 from 2014 to 2015.",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "制度与监管"
-      ],
-      "entities": [],
-      "detail_points": [],
-      "direct_url": "http://www.bernama.com/en/news.php?id=2644279",
-      "related_sources": [
-        {
-          "source_name": "马新社 Bernama（英文）",
-          "url": "http://www.bernama.com/en/news.php?id=2644279"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "fe3e6f9e71f3ad3a"
-      ],
-      "local_image": "images/fe3e6f9e71f3ad3a.jpg"
-    },
-    {
-      "id": "616ceff3da756ee6",
-      "url": "http://www.bernama.com/en/news.php?id=2644283",
-      "source_id": "bernama_en",
-      "source_name": "马新社 Bernama（英文）",
-      "lang": "en",
-      "raw_title": "World : US Gets Billions Of Dollars In Rare Earths From Ukraine - Trump",
-      "raw_summary": "WASHINGTON, Dec 5 (Bernama-Sputnik/RIA Novosti) -- US President Donald Trump said Ukraine is granting Americans access to rare earth minerals as compensation for the billions of dollars sent to Kyiv, reported Sputnik/RIA Novosti.",
-      "image_url": "https://www.bernama.com/storage/photos/f804c009b74e0d3717468ef1b8d2e0d36b14072581d21-medium",
-      "published_at": "2026-12-05T14:23:24.646832+00:00",
-      "fetched_at": "2026-12-05T14:23:28.160363+00:00",
-      "category_hint": "policy_reg",
-      "processed": 1,
-      "processed_mode": "heuristic",
-      "is_relevant": 1,
-      "category": "macro_market",
-      "title": "World : US Gets Billions Of Dollars In Rare Earths From Ukraine - Trump",
-      "summary": "WASHINGTON, Dec 5 (Bernama-Sputnik/RIA Novosti) -- US President Donald Trump said Ukraine is granting Americans access to rare earth minerals as…",
-      "importance": 3,
-      "tags_json": "[\"宏观与摩擦\"]",
-      "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "policy_flag": false,
-      "entities_json": "[]",
-      "first_shown_date": null,
-      "body_text": "WASHINGTON, Dec 5 (Bernama-Sputnik/RIA Novosti) -- US President Donald Trump said Ukraine is granting Americans access to rare earth minerals as compensation for the billions of dollars sent to Kyiv, reported Sputnik/RIA Novosti.\n\nAt the Reagan National Defence Forum, Trump once again spoke about how his predecessor, Joe Biden, handed Kiev weapons and cash totalling US$350 billion.\n\n\"Which is crazy... we want something for it,\" the US leader said.\n\nTrump said Ukraine did not want to make a deal with him, even though it possesses significant reserves of rare earth metals.\n\n\"And I said, 'Yes, we can have it.' And we agreed to a deal where we take billions of dollars, billions and billions of dollars of rare earth,\" he said.\n\nIn early February 2025, Trump said the United States expected guarantees from Ukraine on rare earth supplies in exchange for Washington's financial and military assistance.\n\nIn the spring of that year, the countries signed an agreement on joint extraction of rare earth metals, providing for the creation of a fund into which Kyiv will have to contribute 50 per cent of revenues from the future monetisation of state mineral resources.",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "宏观与摩擦"
-      ],
-      "entities": [],
-      "detail_points": [],
-      "direct_url": "http://www.bernama.com/en/news.php?id=2644283",
-      "related_sources": [
-        {
-          "source_name": "马新社 Bernama（英文）",
-          "url": "http://www.bernama.com/en/news.php?id=2644283"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "616ceff3da756ee6"
-      ],
-      "local_image": "images/616ceff3da756ee6.jpg"
+      "local_image": "images/78ec4b506821b21c.webp"
     },
     {
       "id": "188f2253d98eb2bd",
@@ -770,29 +270,38 @@
       "fetched_at": "2026-12-05T14:23:28.160363+00:00",
       "category_hint": "corp_credit",
       "processed": 1,
-      "processed_mode": "heuristic",
+      "processed_mode": "llm",
       "is_relevant": 1,
-      "category": "corp_credit",
-      "title": "World Bank aims to match record US$100bil funding round for poorest nations",
-      "summary": "The World Bank’s International Development Association (IDA) combines donor pledges made every three years with loan repayments and market borrowing…",
-      "importance": 3,
-      "tags_json": "[\"信用与银行\"]",
-      "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "policy_flag": false,
-      "entities_json": "[]",
+      "category": "economy",
+      "title": "世界银行计划匹配创纪录的1000亿美元资金支持最贫困国家",
+      "summary": "世界银行计划在每三年一次的捐助国会议上匹配创纪录的1000亿美元资金，用于支持78个最贫困国家。",
+      "importance": 4,
+      "tags_json": "[\"世界银行\", \"IDA\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.7,
+      "policy_flag": true,
+      "entities_json": "[\"世界银行\", \"IDA\", \"捐助国\"]",
       "first_shown_date": null,
       "body_text": "Every three years, donor countries pledge fresh contributions to the World Bank’s International Development Association (IDA), which combines the money with loan repayments and capital-market borrowing to provide grants and low-interest loans to 78 of the world’s poorest countries.\n\nThe previous funding round secured US$23.7 billion in donor contributions, which helped generate a record US$100 billion financing package.\n\nDonor countries and the World Bank are meeting in the Uzbek capital of Tashkent to review progress under the current funding round, IDA21, which runs until June 2028, and launch its successor, IDA22, covering July 2028 to June 2031.\n\n“It would be great to get to US$100 billion, obviously, it would be great to get more,” said Anna Bjerde, the World Bank’s managing director of operations, when asked about her target for IDA22.\n\n“We’re very cognizant that the world is in a difficult place. Many, many, many of our development partners, IDA donors, are having a tight environment.”\n\nAsked about progress under the current US$100 billion funding round, Bjerde said she hoped 40%-45% of the financing would be committed at the 18-month mark, up from around 34% in November.\n\nDevelopment finance has come under growing pressure as donor countries prioritise defence spending while grappling with rising debt burdens at home.\n\nMore than half of the countries receiving IDA support get at least some of their financing as grants rather than loans. Grants are targeted at countries that are already in or at high risk of debt distress.\n\nStay current - Follow FMT on WhatsApp, Google news and Telegram",
       "summary_basis": "fulltext",
       "detail_zh": "",
       "resolved_url": "",
-      "body_zh": "",
+      "body_zh": "每三年，捐助国向世界银行的国际开发协会（IDA）承诺新的资金贡献，IDA将这些资金与贷款偿还和资本市场借款相结合，为世界上最贫穷的78个国家提供赠款和低息贷款。\n\n上一轮资金筹集获得了237亿美元的捐助国贡献，这帮助产生了创纪录的1000亿美元融资包。\n\n捐助国和世界银行在乌兹别克斯坦首都塔什干举行会议，回顾当前资金筹集轮次IDA21的进展情况，IDA21将持续到2028年6月，并启动其继任者IDA22，涵盖2028年7月至2031年6月。\n\n“当然，如果能筹集到1000亿美元那就太好了，我们当然也希望筹集到更多资金，”世界银行运营总监安娜·比尔德在被问及IDA22的目标时说。\n\n“我们非常清楚，世界目前处境艰难。我们的许多发展伙伴，IDA捐助国，正面临一个紧张的环境。”\n\n当被问及当前1000亿美元资金筹集轮次的进展情况时，比尔德表示，她希望在18个月后，大约有40%-45%的资金被承诺，而11月时这一比例约为34%。\n\n随着捐赠国优先考虑国防支出并应对国内不断上升的债务负担，发展融资正面临越来越大的压力。\n\n超过一半获得IDA支持的国家获得的融资中至少有一部分是以赠款而非贷款的形式提供的。赠款针对的是已经陷入或高度面临债务危机风险的国家。\n\n请保持关注 - 请在WhatsApp、Google新闻和Telegram上关注FMT",
       "tags": [
-        "信用与银行"
+        "世界银行",
+        "IDA"
       ],
-      "entities": [],
-      "detail_points": [],
+      "entities": [
+        "世界银行",
+        "IDA",
+        "捐助国"
+      ],
+      "detail_points": [
+        "世界银行计划在IDA22期间匹配创纪录的1000亿美元资金支持最贫困国家。",
+        "IDA21期间已获得237亿美元的捐助，创造了1000亿美元的融资记录。",
+        "IDA22的目标是至少筹集100亿美元，但实际金额可能更多。"
+      ],
       "direct_url": "https://www.freemalaysiatoday.com/category/business/2026/12/05/world-bank-aims-to-match-record-us-100bil-funding-round-for-poorest-nations",
       "related_sources": [
         {
@@ -807,249 +316,315 @@
       "local_image": "images/188f2253d98eb2bd.jpg"
     },
     {
-      "id": "e6a74e80ff646221",
-      "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/05/teo-sees-ai-mistake-behind-block-on-fadhlina-s-accounts",
+      "id": "b8c530b04267273d",
+      "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/05/dap-s-nga-backs-anwar-for-second-term-to-continue-reforms",
       "source_id": "fmt_nation",
       "source_name": "FMT Nation",
       "lang": "en",
-      "raw_title": "Teo sees ‘AI mistake’ behind block on Fadhlina’s accounts",
-      "raw_summary": "Deputy communications minister Teo Nie Ching says she does not believe Fadhlina Sidek misused her Instagram and Threads accounts.",
-      "image_url": "https://media.freemalaysiatoday.com/wp-content/uploads/2026/02/71b02ba7-teo-nie-ching-bernama-pic-7226.webp",
-      "published_at": "2026-12-05T14:13:00+00:00",
+      "raw_title": "DAP’s Nga backs Anwar for second term to continue reforms",
+      "raw_summary": "The DAP deputy chairman said a positive outlook by the Fitch Ratings agency was a sign that Malaysia is back on the right track.",
+      "image_url": "https://media.freemalaysiatoday.com/v3/2026/12/fbc93fee-041a-4483-92a6-c47d932838b3-Nga-Kor-Ming-and-Anwar-Ibrahim-tile-51226-.jpg",
+      "published_at": "2026-12-05T12:46:00+00:00",
       "fetched_at": "2026-12-05T14:23:28.160363+00:00",
       "category_hint": "political_gov",
       "processed": 1,
-      "processed_mode": "heuristic",
+      "processed_mode": "llm",
       "is_relevant": 1,
-      "category": "political_gov",
-      "title": "Teo sees ‘AI mistake’ behind block on Fadhlina’s accounts",
-      "summary": "Deputy communications minister Teo Nie Ching says she does not believe Fadhlina Sidek misused her Instagram and Threads accounts.",
-      "importance": 3,
-      "tags_json": "[\"政局与反腐\"]",
-      "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "policy_flag": false,
-      "entities_json": "[]",
-      "first_shown_date": null,
-      "body_text": "“But I don’t have the full details. I believe YB Fadhlina would not abuse or misuse her accounts. So, I believe it’s a mistake. I believe it’s a mistake by AI (artificial intelligence),” she said at a constituency function in Kulai, Bernama reported.\n\nShe said the restrictions could have resulted from an error in the AI system used by the two social media platforms to detect content that violated their community guidelines. However, her ministry had yet to obtain the full details on why the accounts were restricted, including any explanation given by the platforms to Fadhlina.\n\n“I hope and believe that both accounts can be reactivated as soon as possible,” she said.\n\nEarlier today, a statement by the education minister’s office confirmed that both accounts had been restricted, saying efforts were under way to seek clarification and restore access to the accounts through Meta’s designated channels.\n\nTeo, who is Kulai MP, said decisions by social media platforms to restrict or suspend accounts did not necessarily involve the Malaysian Communications and Multimedia Commission (MCMC).\n\nShe said she had also received numerous complaints from media organisations about posts being removed because the accompanying images were deemed sensitive, including those in reports on accidents or issues involving children, as well as accounts being restricted or suspended for a week.\n\n“Sometimes, action is taken not against recently published articles but against those published as far back as six years ago,” she said.\n\nTeo said MCMC was prepared to assist in submitting appeals, where complaints were justified, so that the platforms could review their decisions.\n\nInstagram and Threads, together with Facebook, are owned by the US investment holding company Meta headed by Facebook founder Mark Zuckerberg.\n\nStay current - Follow FMT on WhatsApp, Google news and Telegram",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "政局与反腐"
-      ],
-      "entities": [],
-      "detail_points": [],
-      "direct_url": "https://www.freemalaysiatoday.com/category/nation/2026/12/05/teo-sees-ai-mistake-behind-block-on-fadhlina-s-accounts",
-      "related_sources": [
-        {
-          "source_name": "FMT Nation",
-          "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/05/teo-sees-ai-mistake-behind-block-on-fadhlina-s-accounts"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "e6a74e80ff646221"
-      ],
-      "local_image": "images/e6a74e80ff646221.webp"
-    },
-    {
-      "id": "58b6c36fc16f8896",
-      "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/05/democracy-does-not-require-an-opposition-says-gps-deputy-chief",
-      "source_id": "fmt_nation",
-      "source_name": "FMT Nation",
-      "lang": "en",
-      "raw_title": "Democracy does not require an opposition, says GPS deputy chief",
-      "raw_summary": "Awang Tengah Ali Hasan says a clean sweep would also reflect voters’ choice, while government backbenchers can also provide checks and balances.",
-      "image_url": "https://media.freemalaysiatoday.com/v3/2026/12/7c6a6f94-a643-4e64-b91b-8f8a964e4b74-awang-tengah-bernama-041226.jpg",
-      "published_at": "2026-12-05T13:47:00+00:00",
-      "fetched_at": "2026-12-05T14:23:28.160363+00:00",
-      "category_hint": "political_gov",
-      "processed": 1,
-      "processed_mode": "heuristic",
-      "is_relevant": 1,
-      "category": "political_gov",
-      "title": "Democracy does not require an opposition, says GPS deputy chief",
-      "summary": "Awang Tengah Ali Hasan says a clean sweep would also reflect voters’ choice, while government backbenchers can also provide checks and balances.",
-      "importance": 3,
-      "tags_json": "[\"政局与反腐\"]",
-      "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "policy_flag": false,
-      "entities_json": "[]",
-      "first_shown_date": null,
-      "body_text": "He cited the 29 state seats GPS had won uncontested as reflecting the people’s choice. “If the people choose to ensure GPS wins in all state assembly constituencies, that is also the people’s choice. That is democracy,” he said in Kuching.\n\nAwang Tengah, who is also Sarawak deputy premier, said checks and balances were a shared responsibility, and government backbenchers could scrutinise the government’s performance, the Borneo Post reported.\n\n“Even backbenchers can voice their views. Sometimes they are even more critical because they argue based on facts,” he was quoted as saying.\n\nA responsible opposition could play a constructive role but some opposition politicians had abused their legislative immunity to make baseless allegations in the state assembly which were later found in court to be untrue when they were repeated outside the assembly.\n\nAwang Tengah also cited the Sarawak Ombudsman as a mechanism to hold the state government accountable. Government projects and programmes were also subject to scrutiny by the auditor-general and national and international integrity bodies.\n\nHe said United Nations agencies had recognised Sarawak’s efforts to improve governance and invited premier Abang Johari Openg to share the state’s experience internationally.\n\nAwang Tengah also expressed hope that GPS would secure a strong mandate in all eight Bidayuh-majority constituencies.\n\nStay current - Follow FMT on WhatsApp, Google news and Telegram",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "政局与反腐"
-      ],
-      "entities": [],
-      "detail_points": [],
-      "direct_url": "https://www.freemalaysiatoday.com/category/nation/2026/12/05/democracy-does-not-require-an-opposition-says-gps-deputy-chief",
-      "related_sources": [
-        {
-          "source_name": "FMT Nation",
-          "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/05/democracy-does-not-require-an-opposition-says-gps-deputy-chief"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "58b6c36fc16f8896"
-      ],
-      "local_image": "images/58b6c36fc16f8896.jpg"
-    },
-    {
-      "id": "ea2f44873201dfbe",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/05/hat-yai-here-we-come-school-break-sends-malaysians-streaming-across-the-border-for-thai-getaways/246065",
-      "source_id": "malaymail_my",
-      "source_name": "Malay Mail 国内政经",
-      "lang": "en",
-      "raw_title": "Hat Yai, here we come! School break sends Malaysians streaming across the border for Thai getaways",
-      "raw_summary": "PASIR MAS, Dec 5 — The start of the year-end school holidays has brought increased activity at the Malaysia-Thailand bor...",
-      "image_url": "https://www.malaymail.com/malaymail/uploads/images/2026/12/05/378144.webp",
-      "published_at": "2026-12-05T13:00:00+00:00",
-      "fetched_at": "2026-12-05T14:23:28.160363+00:00",
-      "category_hint": "political_gov",
-      "processed": 1,
-      "processed_mode": "heuristic",
-      "is_relevant": 1,
-      "category": "political_gov",
-      "title": "Hat Yai, here we come! School break sends Malaysians streaming across the border for…",
-      "summary": "PASIR MAS, Dec 5 — The start of the year-end school holidays has brought increased activity at the Malaysia-Thailand bor...",
-      "importance": 3,
-      "tags_json": "[\"政局与反腐\"]",
-      "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "policy_flag": false,
-      "entities_json": "[]",
-      "first_shown_date": null,
-      "body_text": "PASIR MAS, Dec 5 — The start of the year-end school holidays has brought increased activity at the Malaysia-Thailand border, with Malaysians taking the opportunity to visit the neighbouring country for holidays, shopping and family visits.\n\nChecks by Bernama at the Rantau Panjang Immigration, Customs, Quarantine and Security Complex here found that vehicles from Malaysia had been queuing since early morning to enter Thailand.\n\nMotorcycle taxi services were also busy ferrying visitors across the border, reflecting an increase in cross-border movement during the school holiday season.\n\nStudent Nur Ain Syawani Abu Bakar, 23, from Alor Setar, Kedah, said she was taking advantage of her semester break to visit Hat Yai with four friends to unwind after a busy schedule of lectures and assignments.\n\nShe said it was her first holiday in Thailand and an opportunity to enjoy new surroundings and experiences with her friends.\n\nHer friend, Mohamad Khairul Haiqal Mohamad Razali, 23, said he had set aside more than RM500 for the trip, saving the money gradually from part-time jobs whenever he had the time.\n\nMeanwhile, Rosli Che Mat, 41, said he and his wife and two children were also taking advantage of the school holidays to visit relatives in Sungai Golok, Thailand, while enjoying a holiday there.\n\nHe said their busy work schedules on ordinary days left them with few opportunities to visit their relatives, except during weddings or family gatherings.\n\n“We have relatives in Golok, so this is an opportunity for us to take a holiday while visiting them. The school holidays allow us to strengthen family ties although we live in two different countries,” he told Bernama.\n\nRosli said his family was accustomed to congestion at the Malaysia-Thailand border, particularly during school holidays and festive seasons, when more Malaysians from various states entered Thailand for holidays and shopping.\n\nHe said the influx of visitors also benefited local traders in Rantau Panjang and motorcycle taxi operators ferrying passengers between the two countries.\n\nReports say that some 200,000 Malaysian tourists were expected to visit Hat Yai and southern Thailand throughout this month in conjunction with the school holiday season. — Bernama",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "政局与反腐"
-      ],
-      "entities": [],
-      "detail_points": [],
-      "direct_url": "https://www.malaymail.com/news/malaysia/2026/12/05/hat-yai-here-we-come-school-break-sends-malaysians-streaming-across-the-border-for-thai-getaways/246065",
-      "related_sources": [
-        {
-          "source_name": "Malay Mail 国内政经",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/05/hat-yai-here-we-come-school-break-sends-malaysians-streaming-across-the-border-for-thai-getaways/246065"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "ea2f44873201dfbe"
-      ],
-      "local_image": "images/ea2f44873201dfbe.webp"
-    },
-    {
-      "id": "ebfe601e4c7a83be",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/05/stopover-town-big-hopes-sarawaks-lachau-eyes-a-boost-from-the-pan-borneo-highway/246062",
-      "source_id": "malaymail_my",
-      "source_name": "Malay Mail 国内政经",
-      "lang": "en",
-      "raw_title": "Stopover town, big hopes: Sarawak’s Lachau eyes a boost from the Pan Borneo Highway",
-      "raw_summary": "SRI AMAN, Dec 5 — Better access via the Pan Borneo Highway not only improves connectivity in Sarawak but could transform...",
-      "image_url": "https://www.malaymail.com/malaymail/uploads/images/2026/12/05/378139.webp",
-      "published_at": "2026-12-05T13:00:00+00:00",
-      "fetched_at": "2026-12-05T14:23:28.160363+00:00",
-      "category_hint": "political_gov",
-      "processed": 1,
-      "processed_mode": "heuristic",
-      "is_relevant": 1,
-      "category": "political_gov",
-      "title": "Stopover town, big hopes: Sarawak’s Lachau eyes a boost from the Pan Borneo Highway",
-      "summary": "SRI AMAN, Dec 5 — Better access via the Pan Borneo Highway not only improves connectivity in Sarawak but could transform...",
-      "importance": 3,
-      "tags_json": "[\"政局与反腐\"]",
-      "shock_level": "low",
+      "category": "politics",
+      "title": "DAP部长支持安瓦尔连任以延续改革",
+      "summary": "DAP部长Nga支持安瓦尔连任，认为在安瓦尔领导下，马来西亚吸引了高附加值产业投资并加强了公共财政，应继续政策连续性和政治稳定性。",
+      "importance": 4,
+      "tags_json": "[\"DAP\", \"Anwar Ibrahim\"]",
+      "shock_level": "medium",
       "sentiment": "positive",
-      "sentiment_score": 0.55,
-      "policy_flag": false,
-      "entities_json": "[]",
+      "sentiment_score": 0.7,
+      "policy_flag": true,
+      "entities_json": "[\"DAP\", \"Anwar Ibrahim\", \"Nga\"]",
       "first_shown_date": null,
-      "body_text": "SRI AMAN, Dec 5 — Better access via the Pan Borneo Highway not only improves connectivity in Sarawak but could transform the economic landscape of small towns along its route, including Lachau Town in the Bukit Begunan state constituency.\n\nAhead of the 13th Sarawak State Election, residents hope the town’s strategic location will be fully leveraged to expand income-generating opportunities and stimulate the local economy.\n\nLocated about 140km from Kuching and 50km from Sri Aman, Lachau Town began developing in the early 1970s.\n\nThe town has long been a stopover drawing visitors with village produce, handicrafts, antiques and traditional products.\n\nA Bernama survey found that the provision of more trading space is among residents’ hopes for capitalising on visitor arrivals.\n\nSmall trader Caroline Beredai Abang, 46, hopes local authorities and the elected representative chosen in the 13th State Election will address the matter.\n\n“This area is usually livelier on weekends, as many visitors heading north stop to shop and take a break to eat,” she told Bernama during a recent interview.\n\nBeyond the economic growth potential, traders also hope for more conducive spaces to ensure existing businesses can continue to survive.\n\nAntique goods trader Liew Joo Toi, who has been doing business in Lachau Town for over 30 years, said customer numbers have dwindled compared with the past, affecting his income.\n\nHe hopes the local economy will continue to grow to ensure the survival of small businesses like his, and that the community’s traditional craftsmanship heritage is not forgotten.\n\nMeanwhile, Rubiah Langka, 54, from Kampung Lachau Jinggau, raised the issue of water supply, particularly during the dry season, which still requires serious attention.\n\n“Residents have long enjoyed electricity, but water supply still requires a solution to ensure the village community’s needs are no longer affected,” he said.\n\nBetween 2022 and 2026, various development initiatives have been and are being implemented in Bukit Begunan, including projects worth over RM370 million through the Sri Aman Development Agency, some of which involve the construction of road networks.\n\nThe incumbent for the seat, Datuk Mong Dagang, said in a recent interview with local media that 216 Rural Transformation Programme projects with an allocation of RM25 million have also been carried out, covering upgrades to gravity-fed water supply systems, village roads and longhouse infrastructure.\n\nEfforts to improve access to clean water are also being continued through the Rural Water Supply Project for the Pantu Area Phase Three, which is currently at the detailed engineering design stage and is expected to benefit residents of Lachau and several surrounding areas.\n\nThe Bukit Begunan state constituency will see a three-cornered contest between Gabungan Parti Sarawak candidate Mong, Jimmy Uding of Parti Bansa Dayak Sarawak and independent candidate Mohd Melintang Abdullah.\n\nA total of 14,743 registered voters are eligible to elect their representative for the seat, with early voting set for December 8 and polling day on December 12.\n\nGet the latest news on the 13th Sarawak State Election at https://",
+      "body_text": "“Under Anwar’s leadership, Malaysia has attracted investment in higher-value industries and taken steps to strengthen its public finances. He deserves a second term to build on that progress,” he said in a social media post today.\n\nNga, who is minister for housing and local government in Anwar’s Cabinet, said Malaysia’s positive economic prospects, reflected in its sovereign credit being rated at BBB+ by Fitch Ratings, highlighted the importance of maintaining policy continuity and political stability.\n\nNga said Fitch had revised its outlook on Malaysia to positive for the first time in 18 years. The latest assessment also raised the prospect of Malaysia regaining its A- rating.\n\n“In December 2020, under the Perikatan Nasional government, Fitch downgraded Malaysia from A− to BBB+, citing pandemic-related pressure on public finances and political uncertainty. Six years on, the positive outlook is a sign that Malaysia is back on the right track. We must keep up the reforms that are strengthening our economy and public finances,” Nga added.\n\nFitch projects Malaysia’s economy to grow by 5.3% in 2026, well above the 2.1% median for economies in the BBB rating category. Manufacturing investment and Malaysia’s role in global semiconductor supply were stated as factors supporting the country’s medium-term growth prospects.\n\nStay current - Follow FMT on WhatsApp, Google news and Telegram",
       "summary_basis": "fulltext",
       "detail_zh": "",
       "resolved_url": "",
-      "body_zh": "",
+      "body_zh": "“在安瓦尔的领导下，马来西亚吸引了高附加值行业的投资，并采取措施加强其公共财政。他值得连任，以便在此基础上继续推进改革，”他在今天的社交媒体帖子中表示。\n\n作为安瓦尔内阁的住房和地方政府部长，Nga 表示，马来西亚的经济前景积极，主权信用评级由标普全球评级上调至 BBB+，突显了保持政策连续性和政治稳定的重要性。”\n\nNga 表示，标普全球评级将马来西亚的展望前景首次上调至正面，这是 18 年来的首次。最新的评估还提高了马来西亚恢复 A- 评级的可能性。”\n\n“2020 年 12 月，在国民联盟政府领导下，标普全球评级将马来西亚的评级从 A- 下调至 BBB+，原因是疫情对公共财政造成的压力以及政治不确定性。六年后的正面展望表明，马来西亚重回正轨。我们必须继续推进增强经济和公共财政的改革，”Nga 补充道。”\n\n标普全球评级预计，马来西亚经济在 2026 年将增长 5.3%，远高于 BBB 等级经济体 2.1% 的中位数。制造业投资和马来西亚在全球半导体供应链中的作用被列为支持该国中长期增长前景的因素。”\n\n请保持关注 - 关注《金融市场时报》的 WhatsApp、Google 新闻和 Telegram",
       "tags": [
-        "政局与反腐"
+        "DAP",
+        "Anwar Ibrahim"
       ],
-      "entities": [],
-      "detail_points": [],
-      "direct_url": "https://www.malaymail.com/news/malaysia/2026/12/05/stopover-town-big-hopes-sarawaks-lachau-eyes-a-boost-from-the-pan-borneo-highway/246062",
+      "entities": [
+        "DAP",
+        "Anwar Ibrahim",
+        "Nga"
+      ],
+      "detail_points": [
+        "DAP部长支持安瓦尔连任，认为其领导下的马来西亚吸引了高附加值行业投资并加强了公共财政。",
+        "Fitch Ratings将马来西亚的主权信用评级展望从负面调整为正面，提升了获得A-评级的前景。",
+        "Fitch预计马来西亚2026年经济将增长5.3%，高于BBB评级类别2.1%的中位数，制造业投资和马来西亚在全球半导体供应链中的角色支持了其长期增长前景。"
+      ],
+      "direct_url": "https://www.freemalaysiatoday.com/category/nation/2026/12/05/dap-s-nga-backs-anwar-for-second-term-to-continue-reforms",
+      "related_sources": [
+        {
+          "source_name": "FMT Nation",
+          "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/05/dap-s-nga-backs-anwar-for-second-term-to-continue-reforms"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "b8c530b04267273d"
+      ],
+      "local_image": "images/b8c530b04267273d.jpg"
+    },
+    {
+      "id": "405f729ca81a8a2c",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/05/spm-leak-investigation-papers-sent-to-agc-charges-expected-soon-says-home-minister/246120",
+      "source_id": "malaymail_my",
+      "source_name": "Malay Mail 国内政经",
+      "lang": "en",
+      "raw_title": "SPM leak investigation papers sent to AGC, charges expected soon, says home minister",
+      "raw_summary": "SUNGAI PETANI, Dec 5 — Investigation papers on the leak of Sijil Pelajaran Malaysia examination questions involving thre...",
+      "image_url": "https://www.malaymail.com/malaymail/uploads/images/2026/12/05/378217.webp",
+      "published_at": "2026-12-05T12:06:00+00:00",
+      "fetched_at": "2026-12-05T14:23:28.160363+00:00",
+      "category_hint": "political_gov",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "society",
+      "title": "SPM考试题泄密调查文件已提交总检察长办公室，预计很快将提出指控",
+      "summary": "SPM考试题泄密调查文件已提交总检察长办公室，预计很快将提出指控。",
+      "importance": 4,
+      "tags_json": "[\"SPM考试题\", \"总检察长办公室\"]",
+      "shock_level": "medium",
+      "sentiment": "negative",
+      "sentiment_score": 0.4,
+      "policy_flag": true,
+      "entities_json": "[\"SPM考试题\", \"总检察长办公室\", \"调查\"]",
+      "first_shown_date": null,
+      "body_text": "SUNGAI PETANI, Dec 5 — Investigation papers on the leak of Sijil Pelajaran Malaysia examination questions involving three individuals have been submitted to the Attorney-General’s Chambers (AGC), with charges expected soon.\n\nHome Minister Datuk Seri Saifuddin Nasution Ismail said police had recorded statements from 20 individuals in addition to investigating the three suspects to complete the probe.\n\n“The investigation papers have been completed and submitted to the AGC. Apart from the three individuals detained, 20 others have been called to have their statements recorded.\n\n“Based on a comprehensive briefing by Perak police chief Datuk Mohd Alwi Zainal Abidin, we are confident that the AGC can bring charges soon,” he told a press conference after the closing ceremony of the 2026 National Drug-Free Aspirations Tour at the National Anti-Drugs Agency Training Centre here today.\n\nHe said police would continue examining the evidence, with further arrests possible depending on the findings.\n\nThis includes data extracted from electronic devices and closed-circuit television footage, which must undergo forensic analysis.\n\n“The evidence is important to support the prosecution when charges are brought,” he said.\n\nMeanwhile, the remand period for the three individuals, aged between 47 and 59, has been extended by another three days until Tuesday to facilitate investigations.\n\nThe case is being investigated under Section 409 of the Penal Code and Section 8 of the Official Secrets Act 1972. — Bernama",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "森美兰，12月5日 — 涉及三名个人的马来西亚教育文凭考试题泄密调查文件已提交给总检察长办公室（AGC），预计很快将提出指控。\n\n内政部长丹斯里赛夫杜丁·纳苏顿·依斯迈表示，警方已对20名个人进行了笔录，并继续调查三名嫌疑人以完成调查。\n\n“调查文件已完成并提交给总检察长办公室。除了三名被拘留的人外，还有20人被要求提供笔录。”他说道。\n\n“根据霹雳警察总长丹斯里莫哈末阿威·扎因阿比丁的全面汇报，我们相信总检察长办公室很快就能提出指控。”他在今天在国家反毒品机构训练中心举行的2026年全国无毒品梦想之旅闭幕式后的新闻发布会上说。\n\n他表示，警方将继续审查证据，根据调查结果可能还会进行更多逮捕。\n\n这包括从电子设备提取的数据和闭路电视录像，这些都需要进行法医分析。\n\n“这些证据对于支持提起指控时的起诉非常重要，”他说。”，\n\n与此同时，年龄在47至59岁之间的三名涉案人员的羁押期限已延长三天，直至周二，以便进行调查。”，\n\n案件正在根据《刑法》第409条和《1972年官方机密法》第8条进行调查。——Bernama",
+      "tags": [
+        "SPM考试题",
+        "总检察长办公室"
+      ],
+      "entities": [
+        "SPM考试题",
+        "总检察长办公室",
+        "调查"
+      ],
+      "detail_points": [
+        "SPM考试题泄密调查文件已提交总检察长办公室，预计很快将提出指控",
+        "涉及3名嫌疑人，另有20人被调查",
+        "案件将依据《刑事法典》第409条和《官方机密法》第8条进行调查"
+      ],
+      "direct_url": "https://www.malaymail.com/news/malaysia/2026/12/05/spm-leak-investigation-papers-sent-to-agc-charges-expected-soon-says-home-minister/246120",
       "related_sources": [
         {
           "source_name": "Malay Mail 国内政经",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/05/stopover-town-big-hopes-sarawaks-lachau-eyes-a-boost-from-the-pan-borneo-highway/246062"
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/05/spm-leak-investigation-papers-sent-to-agc-charges-expected-soon-says-home-minister/246120"
+        },
+        {
+          "source_name": "FMT Nation",
+          "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/05/spm-leak-suspects-expected-to-face-charges-soon"
         }
       ],
-      "source_count": 1,
+      "source_count": 2,
       "merged_ids": [
-        "ebfe601e4c7a83be"
+        "405f729ca81a8a2c",
+        "92eb03459949ec31"
       ],
-      "local_image": "images/ebfe601e4c7a83be.webp"
+      "local_image": "images/405f729ca81a8a2c.webp"
     },
     {
-      "id": "ac15a2599d8acc2a",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQVW1vclR5eEZxTnZRdG1LN3kzTmhJNE5RYnJaRllGRkRBSkV2SUlTSEt0aExvSnFWWnZ0aFF5N2tzaDdLLXItNk5qTHhvUm1hM0tHeG9OcHVCbXA4TTlUNVVsbkd3NUR1ajFiajBHVnJqc0xQV21HWklkNUlGTHQ4LVUyN1haY2Y3d0xTb3RaVk9Pc21vbmVkR1ZlbEt4RnJxamk3LVNIRmN6TVZ3Rk9ILXcta0oybl8yZE91dU02SjB5M0ZRaGlEeG9LTjVENnNkNjZ2Nk1OSFF6UkpNZ3Z1T1M0alctM2Y2WHFud2Q0d3lJeGxyTEplNEtPeXhoUTJkbDRXWGlCMEVrUQ?oc=5",
-      "source_id": "gnews_en_policy",
-      "source_name": "The Star",
+      "id": "8146a58f22f5886d",
+      "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/05/action-on-exam-leak-shows-govt-will-expose-corruption-says-anwar",
+      "source_id": "fmt_nation",
+      "source_name": "FMT Nation",
       "lang": "en",
-      "raw_title": "Singapore and Malaysia to deepen ties through trust and goodwill, says S'pore Foreign Minister Vivian Balakrishnan.",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-05T12:10:00+00:00",
+      "raw_title": "Action on exam leak shows govt will expose corruption, says Anwar",
+      "raw_summary": "The prime minister says such incidents had happened before, 'but the difference is that when someone commits an offence, we expose it; we do not sweep it under the carpet'.",
+      "image_url": "https://media.freemalaysiatoday.com/v3/2026/12/841e3e0c-1c3d-4203-bfe1-90a1d1168862-Prime-Minister-Anwar-Ibrahim-Lumut-bernama-pic-51226-.jpg",
+      "published_at": "2026-12-05T11:54:00+00:00",
       "fetched_at": "2026-12-05T14:23:28.160363+00:00",
-      "category_hint": "policy_reg",
+      "category_hint": "political_gov",
       "processed": 1,
-      "processed_mode": "heuristic",
+      "processed_mode": "llm",
       "is_relevant": 1,
-      "category": "policy_reg",
-      "title": "Singapore and Malaysia to deepen ties through trust and goodwill…",
-      "summary": "【制度改革与金融监管】来自 The Star 的定向监测线索：点击可直达原文核查细节。",
-      "importance": 3,
-      "tags_json": "[\"制度与监管\"]",
-      "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
+      "category": "politics",
+      "title": "安瓦尔对SPM考试泄密事件表示失望",
+      "summary": "马来西亚总理安瓦尔对SPM考试泄密事件表示失望和悲伤，认为这是对公共服务的信任背叛，承诺将揭露腐败行为。",
+      "importance": 4,
+      "tags_json": "[\"安瓦尔\", \"SPM考试\"]",
+      "shock_level": "medium",
+      "sentiment": "negative",
+      "sentiment_score": 0.7,
       "policy_flag": true,
-      "entities_json": "[]",
+      "entities_json": "[\"安瓦尔\", \"SPM考试\", \"公共服务\"]",
       "first_shown_date": null,
-      "body_text": "",
-      "summary_basis": "snippet",
+      "body_text": "He expressed disappointment and sadness over the betrayal of trust in the public service, from the leak of Sijil Pelajaran Malaysia examination papers, Bernama reported.\n\n“The leak, involving those entrusted with safeguarding the exam vault, was deeply regrettable, as it had forced candidates to sit for the affected papers again.\n\n“I feel sorry for the children. Those responsible for leaking the examination papers were not just anyone. They were qualified people who had been trusted and entrusted with safeguarding access to the vault,” he said.\n\n“Such incidents have happened before, but the difference now is that when someone commits an offence, we expose it. We do not sweep it under the carpet. That is the difference,” he said when launching a Yakin Madani event in Seri Manjung near Lumut today.\n\nThree men aged between 47 and 59, comprising a teacher and two SPM examination venue supervisors, have been arrested in the investigation into the leaked SPM papers.\n\nThe prime minister called for integrity and accountability to be upheld by everyone when carrying out their responsibilities. Past management failures involving Tabung Haji, Felda, and 1MDB highlighted the importance of integrity and accountability at every level of an organisation.\n\nAnwar said the government was now saddled with a financial burden of more than RM40 billion as a result of past leakages and misappropriation by those who had betrayed the trust placed in them.\n\nStay current - Follow FMT on WhatsApp, Google news and Telegram",
+      "summary_basis": "fulltext",
       "detail_zh": "",
       "resolved_url": "",
-      "body_zh": "",
+      "body_zh": "他对于公共服务中信任被背叛表示失望和悲伤，据Bernama报道，马来西亚会考试卷泄密事件令人痛心。\n\n“涉及保管考试试卷的人泄密，这是非常遗憾的，因为这迫使受影响的考生再次参加考试。”他说道。\n\n“我为孩子们感到难过。负责泄密考试试卷的人并非普通人，他们是受过资格认证的人，被信任并被赋予保管试卷的职责。”他补充道。\n\n“此类事件以前也发生过，但不同之处在于，现在当有人犯罪时，我们会揭露它，而不是将其掩盖。这就是不同之处。”他在今天在靠近 Lumut 的 Seri Manjung 举行的 Yakin Madani 活动上说道。\n\n调查中，三名年龄在47至59岁之间的男子被捕，其中包括一名教师和两名 SPM 考试场地监督员。\n\n总理呼吁在履行职责时，每个人都应坚持诚信和问责制。过去涉及哈吉储蓄银行、Felda 和 1MDB 的管理失败凸显了组织每个层级诚信和问责制的重要性。\n\n安瓦尔表示，由于过去有人背叛了对他们的信任并造成资金流失和挪用，政府现在背上了超过400亿林吉特的财务负担。\n\n请保持关注 - 请在WhatsApp、Google新闻和Telegram上关注FMT",
       "tags": [
-        "制度与监管"
+        "安瓦尔",
+        "SPM考试"
       ],
-      "entities": [],
-      "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQVW1vclR5eEZxTnZRdG1LN3kzTmhJNE5RYnJaRllGRkRBSkV2SUlTSEt0aExvSnFWWnZ0aFF5N2tzaDdLLXItNk5qTHhvUm1hM0tHeG9OcHVCbXA4TTlUNVVsbkd3NUR1ajFiajBHVnJqc0xQV21HWklkNUlGTHQ4LVUyN1haY2Y3d0xTb3RaVk9Pc21vbmVkR1ZlbEt4RnJxamk3LVNIRmN6TVZ3Rk9ILXcta0oybl8yZE91dU02SjB5M0ZRaGlEeG9LTjVENnNkNjZ2Nk1OSFF6UkpNZ3Z1T1M0alctM2Y2WHFud2Q0d3lJeGxyTEplNEtPeXhoUTJkbDRXWGlCMEVrUQ?oc=5",
+      "entities": [
+        "安瓦尔",
+        "SPM考试",
+        "公共服务"
+      ],
+      "detail_points": [
+        "安瓦尔对SPM考试题泄密事件表示失望",
+        "认为这是对公共服务的信任背叛"
+      ],
+      "direct_url": "https://www.freemalaysiatoday.com/category/nation/2026/12/05/action-on-exam-leak-shows-govt-will-expose-corruption-says-anwar",
       "related_sources": [
         {
-          "source_name": "The Star",
-          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQVW1vclR5eEZxTnZRdG1LN3kzTmhJNE5RYnJaRllGRkRBSkV2SUlTSEt0aExvSnFWWnZ0aFF5N2tzaDdLLXItNk5qTHhvUm1hM0tHeG9OcHVCbXA4TTlUNVVsbkd3NUR1ajFiajBHVnJqc0xQV21HWklkNUlGTHQ4LVUyN1haY2Y3d0xTb3RaVk9Pc21vbmVkR1ZlbEt4RnJxamk3LVNIRmN6TVZ3Rk9ILXcta0oybl8yZE91dU02SjB5M0ZRaGlEeG9LTjVENnNkNjZ2Nk1OSFF6UkpNZ3Z1T1M0alctM2Y2WHFud2Q0d3lJeGxyTEplNEtPeXhoUTJkbDRXWGlCMEVrUQ?oc=5"
+          "source_name": "FMT Nation",
+          "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/05/action-on-exam-leak-shows-govt-will-expose-corruption-says-anwar"
+        },
+        {
+          "source_name": "Malay Mail",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNelFqUUNRVUFrTk1MNVI1N3Y3Zk1NWGNfMzJQbFZRWnBRS3JkVFBIcnRFMk1OS1NDNHJVSVN1SmZlQU5aRklONmpGY3BWeFQ1ZmwtcjByMEFyRUtleUpFc2t0RnRQVjVCUGt6SW9ZWE85SjFPbE1ySU84cWVSWEp2c0hXUjk4THNzcWtwSjVXTHZoTlU2SDQzV0h3MTRNWE5EWmMxSS1yWVFEMnJiYTdrdUFMWjRuVzdUeGhV0gHAAUFVX3lxTE5uaDRIQlVMWmZfN1k0N2tLWmRVSlJKVVRWWWItT1p5bmN2TmNvV0FIVHgwOHlWanlnMWUyUlJxcGV1TlRkNVlXdUN0WkVQZS16bE1QRzBjbmgzOVFnWFdzTUpmVmUtaW9aQTQyb00yWlI0Q25HblhfMGJ0bTkteEJwLVZlT1ozNnl2YUp5WE5fTmJwS3VOVHQyYTdsLUtzdXF3TWhiN2ktY0ltX25NNXpUX0pCeDMxRTA0Z0FRa0szMQ?oc=5"
+        },
+        {
+          "source_name": "The Straits Times",
+          "url": "https://www.straitstimes.com/asia/se-asia/malaysias-anwar-expresses-disappointment-over-spm-exam-leak-alleged-misuse-of-military-aircraft"
+        }
+      ],
+      "source_count": 3,
+      "merged_ids": [
+        "8146a58f22f5886d",
+        "f3ca99762a676b77",
+        "fcd004a201c46a06",
+        "16b01f5f428ced45"
+      ],
+      "local_image": "images/8146a58f22f5886d.jpg"
+    },
+    {
+      "id": "bdebef8e4d33ac9e",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/05/middle-powers-like-malaysia-matter-because-they-help-build-trust-zahid-says-at-doha-forum-roundtable/246116",
+      "source_id": "malaymail_my",
+      "source_name": "Malay Mail 国内政经",
+      "lang": "en",
+      "raw_title": "Middle powers like Malaysia matter because they help build trust, Zahid says at Doha Forum roundtable",
+      "raw_summary": "DOHA, Dec 5 — Malaysia hopes that middle powers will play a greater role in shaping the global order by building trust a...",
+      "image_url": "https://www.malaymail.com/malaymail/uploads/images/2026/12/05/378213.webp",
+      "published_at": "2026-12-05T11:36:00+00:00",
+      "fetched_at": "2026-12-05T14:23:28.160363+00:00",
+      "category_hint": "political_gov",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "diplomacy",
+      "title": "马来西亚希望中等国家在构建全球秩序中发挥更大作用",
+      "summary": "马来西亚副首相阿末扎希在多哈论坛圆桌会议上表示，中等国家有助于建立信任并促进合作，特别是在分歧问题上。",
+      "importance": 4,
+      "tags_json": "[\"阿末扎希\", \"多哈论坛\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.5,
+      "policy_flag": true,
+      "entities_json": "[\"阿末扎希\", \"多哈论坛\", \"中等国家\"]",
+      "first_shown_date": null,
+      "body_text": "DOHA, Dec 5 — Malaysia hopes that middle powers will play a greater role in shaping the global order by building trust across differences and fostering cooperation, even on divisive issues, Deputy Prime Minister Datuk Seri Dr Ahmad Zahid Hamidi said.\n\nSpeaking at a roundtable session titled “The Role of Middle Powers in a Functioning Global Order”, held in conjunction with the Doha Forum 2026 here today, he said middle powers matter because they bring diverse interests, histories and perspectives to the table.\n\n“When countries know their views will be heard and their agreements honoured, they are more willing to work together, even on the issues that divide them.\n\n“That is why middle powers matter. We can help build a world in which more countries trust one another enough to shape a better future together,” he said during the session held at the Sheraton Grand Doha.\n\nDrawing on Asean’s experience, he said the regional bloc demonstrates that countries can cooperate even when their strategic views differ, allowing middle powers to coordinate efforts to keep sea lanes safe, diversify supply chains, strengthen energy and food security, and improve connectivity.\n\nAhmad Zahid, who is on a four-day working visit to Qatar, stressed that as a trading nation, Malaysia depends on safe sea routes and the smooth movement of goods across borders.\n\nHe said Malaysia supports freedom of navigation in accordance with international law, including the 1982 United Nations Convention on the Law of the Sea, and emphasised that cooperation in these areas must continue even when relations between major powers become more difficult.\n\n“Our starting point is the United Nations Charter. We must respect sovereignty and territorial integrity and settle disputes peacefully. In armed conflict, we must protect civilians and uphold international humanitarian law,” he said, adding that credibility depends on upholding these rules consistently, especially when national interests are at stake.\n\nHe also cited the Asean Single Window, which enables customs authorities to exchange trade documents electronically to facilitate cross-border trade, as well as the first joint summit between Asean, the Gulf Cooperation Council and China, convened by Malaysia during its Asean chairmanship last year, which opened up new trade and investment opportunities across regions.\n\nOn regional peace and stability, Ahmad Zahid highlighted Malaysia’s role in facilitating talks between the Philippine government and the Moro Islamic Liberation Front that led to the Comprehensive Agreement on the Bangsamoro in 2014.\n\nHe also noted that as Asean chair in 2025, Malaysia hosted talks between Cambodia and Thailand following a conflict that erupted in July last year, during which the two countries agreed to an initial ceasefire, demonstrating how facilitating dialogue and building trust can help manage rising tensions.\n\nMeanwhile, Ahmad Zahid commended Qatar and its partners for their proactive diplomatic and mediation efforts in advancing peace in Gaza.\n\n“We continue to call for a lasting ceasefire, the protection of civilians and the safe and unhindered delivery of humanitarian assistance,” he said, reaffirmi",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "多哈，12月5日 — 副总理拿督斯里阿末扎希在多哈论坛2026年会议期间举行的圆桌会议上表示，马来西亚希望中等国家在构建全球秩序中发挥更大作用，通过在分歧中建立信任并促进合作，即使是在有争议的问题上也是如此。\n\n在题为“在有效全球秩序中中等国家的作用”的圆桌会议上发言时，他表示，中等国家很重要，因为它们带来了多样化的利益、历史和视角。\n\n“当各国知道他们的观点会被听到，并且他们的协议会被遵守时，他们更愿意在分歧的问题上共同努力。”\n\n“这就是为什么中等国家很重要。我们能够帮助构建一个各国相互信任的世界，在这个世界里，各国能够共同塑造一个更美好的未来。”\n\n他援引东盟的经验表示，该区域集团证明了即使战略观点不同，国家之间也可以合作，允许中等国家协调努力以确保海上航线的安全、多元化供应链、加强能源和粮食安全，并改善互联互通。\n\n作为贸易国家，阿末扎希在为期四天的工作访问中强调，马来西亚依赖于安全的海上航线和货物在边境的顺利流通。\n\n他说，马来西亚支持根据国际法，包括1982年《联合国海洋法公约》所规定的航行自由，并强调在大国关系变得更为复杂时，这些领域的合作仍需继续进行。\n\n‘我们的出发点是《联合国宪章》。我们必须尊重主权和领土完整，并通过和平方式解决争端。在武装冲突中，我们必须保护平民并遵守国际人道法，’他说，并补充说，只有在国家利益受到威胁时始终如一地遵守这些规则，才能保持可信度。\n\n他还提到了东盟单一窗口，该系统使海关当局能够通过电子方式交换贸易文件，以促进跨境贸易。此外，他还提到，马来西亚在去年担任东盟轮值主席国期间，组织了东盟、海湾合作委员会和中国首次联合峰会，这为地区内开辟了新的贸易和投资机会。\n\n在地区和平与稳定方面，阿hamd Zahid 强调了马来西亚在促成菲律宾政府与摩洛哥伊斯兰解放阵线之间的对话中所发挥的作用，这导致了2014年《巴布亚诺罗综合协议》的达成。\n\n他还指出，作为2025年的东盟轮值主席国，马来西亚在去年7月爆发冲突后，组织了柬埔寨和泰国之间的会谈，两国同意初步停火，这表明促进对话和建立信任可以帮助管理日益加剧的紧张局势。\n\n与此同时，阿hamd Zahid 赞扬卡塔尔及其合作伙伴在推进加沙和平进程中的积极外交和调解努力。",
+      "tags": [
+        "阿末扎希",
+        "多哈论坛"
+      ],
+      "entities": [
+        "阿末扎希",
+        "多哈论坛",
+        "中等国家"
+      ],
+      "detail_points": [
+        "马来西亚希望中等国家在构建全球秩序中发挥更大作用",
+        "强调中等国家可以促进不同国家之间的信任与合作",
+        "引用东盟经验，强调中等国家在维护海上通道安全等方面的作用"
+      ],
+      "direct_url": "https://www.malaymail.com/news/malaysia/2026/12/05/middle-powers-like-malaysia-matter-because-they-help-build-trust-zahid-says-at-doha-forum-roundtable/246116",
+      "related_sources": [
+        {
+          "source_name": "Malay Mail 国内政经",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/05/middle-powers-like-malaysia-matter-because-they-help-build-trust-zahid-says-at-doha-forum-roundtable/246116"
         }
       ],
       "source_count": 1,
       "merged_ids": [
-        "ac15a2599d8acc2a"
+        "bdebef8e4d33ac9e"
       ],
-      "local_image": ""
+      "local_image": "images/bdebef8e4d33ac9e.webp"
+    },
+    {
+      "id": "5fe779ac103099a1",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/05/twelve-years-and-counting-ocean-infinity-to-resume-mh370-search-tomorrow-families-hope-for-answers/246113",
+      "source_id": "malaymail_my",
+      "source_name": "Malay Mail 国内政经",
+      "lang": "en",
+      "raw_title": "Twelve years and counting: Ocean Infinity to resume MH370 search tomorrow, families hope for answers",
+      "raw_summary": "KUALA LUMPUR, Dec 5 — After nearly 12 years without answers about the disappearance of Malaysia Airlines flight MH370, t...",
+      "image_url": "https://www.malaymail.com/malaymail/uploads/images/2026/12/05/378209.webp",
+      "published_at": "2026-12-05T11:12:00+00:00",
+      "fetched_at": "2026-12-05T14:23:28.160363+00:00",
+      "category_hint": "political_gov",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "马来西亚重启MH370搜寻，家属寄希望于发现残骸",
+      "summary": "马来西亚航空公司MH370航班失踪已近12年，家属希望重启搜寻能在印度洋找到飞机残骸。",
+      "importance": 4,
+      "tags_json": "[\"Ocean Infinity\", \"MH370\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.5,
+      "policy_flag": false,
+      "entities_json": "[\"Ocean Infinity\", \"MH370\", \"Malaysia Airlines Family Support Centre\"]",
+      "first_shown_date": null,
+      "body_text": "KUALA LUMPUR, Dec 5 — After nearly 12 years without answers about the disappearance of Malaysia Airlines flight MH370, the families of passengers and crew are hoping that the resumption of the search operation, scheduled for tomorrow, will finally lead to the discovery of the aircraft wreckage.\n\nNurlaila Ngah @ Awang, 52, wife of senior flight attendant LS Wan Swaid Wan Ismail, said she had received an email from the MAS Family Support Centre informing her that deep-sea exploration company Ocean Infinity was scheduled to resume its search operation in the Indian Ocean tomorrow (Dec 6).\n\nShe described the decision to resume the search as a positive move, despite nearly 12 years having passed since the aircraft went missing.\n\n“After 12 years, the company is still willing to continue the search, and that is a good effort. If the wreckage is found, it will finally answer the questions that have been on our minds,” she told Bernama today.\n\nShe also hoped that the search operation would proceed smoothly and yield results.\n\nMeanwhile, Grace Subathirai Nathan, 38, daughter of MH370 passenger Anne Daisy, also welcomed the decision to resume the search, although previous operations had failed to locate the aircraft.\n\n“I hope the search will yield results,” she said.\n\nIn a Facebook post, the MAS Family Support Centre said Ocean Infinity’s search operation was scheduled to resume on Dec 6, 2026.\n\nIt also said it would continue to share updates received from Malaysia’s Air Accident Investigation Bureau (AAIB) and inform the families as soon as possible of any significant findings or developments in the search operation.\n\nIn June, the Cabinet agreed to extend the agreement between the Malaysian government and Ocean Infinity (United Kingdom) for a further 12 months of seabed search operations for MH370 in the southern Indian Ocean, effective from July 1, 2026 to June 30, 2027.\n\nTransport Minister Anthony Loke was reported to have said that the decision reflected the government’s continued commitment to providing the long-awaited closure for the families of the passengers and crew.\n\nOn March 8, 2014, MH370, carrying 227 passengers and 12 crew members, disappeared while en route from Kuala Lumpur to Beijing, China.\n\nThe aircraft was scheduled to arrive at Beijing Capital International Airport at 6.30 am local time but failed to reach its destination.\n\nThe search for MH370 was among the largest and most expensive in aviation history, costing about US$200 million (RM837.47 million at the time) and involving 82 aircraft and 84 vessels from 26 countries.\n\nBernama is awaiting official confirmation from the Transport Ministry on the latest developments in the search operation. — Bernama\n\n* Editor’s note: MAS stands for Malaysian Airline System, the former name of Malaysia Airlines.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "吉隆坡，12月5日 — 在马航MH370航班失踪近12年后，乘客和机组人员的家属希望重启的搜寻行动明天（12月6日）能够最终发现飞机残骸。\n\n52岁的高级乘务员LS Wan Swaid Wan Ismail的妻子Nurlaila Ngah @ Awang表示，她收到了马航家庭支持中心的电子邮件，通知她深海勘探公司Ocean Infinity计划明天重启搜寻行动。\n\n尽管飞机失踪已有近12年，她认为重启搜寻是一个积极的举措。“经过12年，这家公司仍然愿意继续搜寻，这是很好的努力。如果找到残骸，这将最终回答我们心中的问题。”她在今天接受Bernama采访时说。\n\n她还希望搜寻行动能够顺利进行并取得成果。\n\n与此同时，38岁的MH370乘客Anne Daisy的女儿Grace Subathirai Nathan也欢迎重启搜寻的决定，尽管之前的搜寻行动未能找到飞机。\n\n“希望搜寻能够取得成果，”她说。\n\nMAS 家属支援中心在 Facebook 上发布了一则帖子，表示 Ocean Infinity 的搜寻行动将于 2026 年 12 月 6 日重启。\n\n该中心还表示，将继续分享从马来西亚航空事故调查局（AAIB）收到的更新，并尽快向家属通报搜寻行动中的任何重大发现或进展。\n\n今年 6 月，内阁同意将马来西亚政府与 Ocean Infinity（英国）之间的协议延长一年，从 2026 年 7 月 1 日至 2027 年 6 月 30 日，继续在南印度洋进行 MH370 的海底搜寻工作。\n\n据报道，交通部长 Anthony Loke 表示，这一决定反映了政府继续致力于为乘客和机组人员家属提供他们期待已久的慰藉。\n\n2014 年 3 月 8 日，从吉隆坡飞往中国北京的 MH370 航班载有 227 名乘客和 12 名机组人员，在途中失踪。",
+      "tags": [
+        "Ocean Infinity",
+        "MH370"
+      ],
+      "entities": [
+        "Ocean Infinity",
+        "MH370",
+        "Malaysia Airlines Family Support Centre"
+      ],
+      "detail_points": [
+        "马来西亚重启MH370搜寻，计划于12月6日由Ocean Infinity公司继续深海探索，家属寄希望于发现残骸。",
+        "家属对重启搜寻表示积极态度，希望此次行动能带来结果。",
+        "政府已同意延长与Ocean Infinity的合作至2027年6月。",
+        "MH相关航班于相关年相关月相关日失踪，机上有相关人。"
+      ],
+      "direct_url": "https://www.malaymail.com/news/malaysia/2026/12/05/twelve-years-and-counting-ocean-infinity-to-resume-mh370-search-tomorrow-families-hope-for-answers/246113",
+      "related_sources": [
+        {
+          "source_name": "Malay Mail 国内政经",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/05/twelve-years-and-counting-ocean-infinity-to-resume-mh370-search-tomorrow-families-hope-for-answers/246113"
+        },
+        {
+          "source_name": "FMT Nation",
+          "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/05/fresh-hopes-as-search-for-mh370-resumes-tomorrow"
+        }
+      ],
+      "source_count": 2,
+      "merged_ids": [
+        "5fe779ac103099a1",
+        "87c5e50678ab54a2"
+      ],
+      "local_image": "images/5fe779ac103099a1.webp"
     },
     {
       "id": "7f70a24d6b292703",
@@ -1064,29 +639,39 @@
       "fetched_at": "2026-12-05T14:23:28.160363+00:00",
       "category_hint": "political_gov",
       "processed": 1,
-      "processed_mode": "heuristic",
+      "processed_mode": "llm",
       "is_relevant": 1,
-      "category": "policy_reg",
-      "title": "Parents conspiring to leak exam papers could face jail term, warns lawyer",
-      "summary": "Mahmud Jumaat says parents may be prosecuted under the Official Secrets Act if it is proven that they solicited, or bought, leaked examination papers.",
-      "importance": 3,
-      "tags_json": "[\"制度与监管\"]",
-      "shock_level": "low",
+      "category": "politics",
+      "title": "律师警告：家长涉嫌泄露考题可能面临监禁",
+      "summary": "律师Mahmud Jumaat表示，如果家长在考题泄露前参与获取考题或泄露后接收，可能面临法律制裁，甚至监禁。",
+      "importance": 4,
+      "tags_json": "[\"Mahmud Jumaat\", \"OSA\"]",
+      "shock_level": "medium",
       "sentiment": "neutral",
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.3,
       "policy_flag": true,
-      "entities_json": "[]",
+      "entities_json": "[\"Mahmud Jumaat\", \"OSA\", \"家长\"]",
       "first_shown_date": null,
       "body_text": "Mahmud Jumaat said the extent of parents’ legal liability depends on the nature of their involvement: whether they took part in efforts to obtain examination questions before the exam, or acted as recipients after a leak had occurred.\n\nAccording to him, parents may be prosecuted under the OSA if it is proven that they solicited or deliberately assisted any party in leaking actual examination papers, Berita Harian reported.\n\n“For example, a father offers payment to a group administrator and asks for the SPM Mathematics paper to be obtained before the examination. That request and payment could serve as evidence of abetment,” he was quoted as saying.\n\nIn cases involving examination papers that had already been leaked, purchasing the papers alone does not necessarily prove involvement in the original leak. However, buyers can still be held liable as recipients under the OSA.\n\nHe said the key consideration in such cases is whether the individual, upon receiving the examination paper, knew or had reasonable grounds to believe that the document was an official secret wrongfully communicated in breach of the Act.\n\nThree men aged between 47 and 59 – a teacher and two SPM examination centre supervisors – have been remanded to assist in investigations into the SPM exam paper leak.\n\nPerak police chief Alwi Zainal Abidin previously said police were not ruling out the possibility that the leaked examination papers had been bought and sold.\n\nStay current - Follow FMT on WhatsApp, Google news and Telegram",
       "summary_basis": "fulltext",
       "detail_zh": "",
       "resolved_url": "",
-      "body_zh": "",
+      "body_zh": "马哈茂德·朱马特表示，家长的法律责任程度取决于他们参与的程度：是否在考试前参与获取考试题目，或者在泄露发生后充当接收者。\n\n据他所述，如果可以证明家长有唆使或故意协助任何一方泄露实际考试试卷，家长可能会根据《防止贪污法令》（OSA）被起诉，据《新海峡时报》报道。\n\n“例如，一位父亲向群管理员提出支付报酬并要求在考试前获取SPM数学试卷。这一要求和支付行为可以作为协助的证据。”他引用的话中提到。\n\n在涉及已经泄露的考试试卷的情况下，单独购买试卷并不一定证明参与了原始泄露。然而，购买者仍然可能根据《防止贪污法令》（OSA）作为接收者承担责任。\n\n他表示，在此类案件中，关键考虑因素是个体在接受考试试卷后是否知道或有合理理由相信该文件是非法泄露的官方机密，违反了该法令。\n\n已有三名年龄在47至59岁之间的男子——一名教师和两名SPM考试中心监督员——被拘留协助调查SPM考试试卷泄露案。\n\n霹雳警察总长阿鲁希·扎因纳比丹此前表示，警方不排除考题泄露可能涉及购买和出售的行为。\n\n请保持关注 - 请在WhatsApp、Google新闻和Telegram上关注FMT",
       "tags": [
-        "制度与监管"
+        "Mahmud Jumaat",
+        "OSA"
       ],
-      "entities": [],
-      "detail_points": [],
+      "entities": [
+        "Mahmud Jumaat",
+        "OSA",
+        "家长"
+      ],
+      "detail_points": [
+        "马来西亚律师警告，家长若参与或协助考题泄露，可能面临监禁。",
+        "家长若支付费用获取考题，可能被视为协助泄露。",
+        "购买已泄露考题的家长也可能因接收官方机密文件而被追究责任。",
+        "已有三人因涉嫌泄露SPM考试题被拘留协助调查。"
+      ],
       "direct_url": "https://www.freemalaysiatoday.com/category/nation/2026/12/05/parents-conspiring-to-leak-exam-papers-could-face-jail-term-warns-lawyer",
       "related_sources": [
         {
@@ -1113,31 +698,39 @@
       "fetched_at": "2026-12-05T14:23:28.160363+00:00",
       "category_hint": "macro_market",
       "processed": 1,
-      "processed_mode": "heuristic",
+      "processed_mode": "llm",
       "is_relevant": 1,
-      "category": "macro_market",
-      "title": "Ringgit could test RM4.20 against US dollar next week as Fed decision looms",
-      "summary": "KUALA LUMPUR, Dec 5 — The ringgit is expected to remain soft against the US dollar next week, weighed down by persistent...",
-      "importance": 3,
-      "tags_json": "[\"林吉特/MYR\"]",
-      "shock_level": "low",
+      "category": "economy",
+      "title": "马来西亚林吉特下周可能测试4.20兑美元",
+      "summary": "马来西亚林吉特预计下周仍将疲软，因美国联邦公开市场委员会会议临近，市场情绪谨慎。",
+      "importance": 4,
+      "tags_json": "[\"ringgit\", \"US dollar\"]",
+      "shock_level": "medium",
       "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "policy_flag": false,
-      "entities_json": "[\"林吉特/MYR\"]",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"ringgit\", \"US dollar\", \"Bank Muamalat Malaysia\"]",
       "first_shown_date": null,
       "body_text": "KUALA LUMPUR, Dec 5 — The ringgit is expected to remain soft against the US dollar next week, weighed down by persistent cautious sentiment ahead of the anticipated interest rate hike at the United States (US) Federal Open Market Committee meeting on December 8 to 9.\n\nBank Muamalat Malaysia Bhd chief economist Mohd Afzanizam Abdul Rashid told Bernama that resilient US economic data would support expectations of an interest rate hike.\n\nMedia reported that US job openings rose to 7.74 million in September, above expectations of 7.44 million, while the Institute for Supply Management’s manufacturing index rose to 55.4 points in November, exceeding the 55.0-point forecast, signalling economic resilience and reinforcing expectations of tighter monetary policy.\n\nHence, he expects the ringgit to trade at around RM4.16 to RM4.20 against the US dollar.\n\nMeanwhile, market players are also expected to monitor several US economic data releases next week, including import and export data, the consumer price index and initial jobless claims.\n\nOn a Friday-to-Friday basis, the ringgit depreciated against the US dollar to 4.1855/1900 from 4.1190/1230 a week earlier.\n\nThe local currency also traded lower against other major currencies during the week.\n\nIt weakened against the British pound to 5.4093/4152 from 5.4062/4114 on the previous Friday, weakened against the euro to 4.5220/5269 from 4.5148/5192 and slipped against the Japanese yen to 2.5987/6017 from 2.5821/5848 a week earlier.\n\nAgainst Asean currencies, the ringgit also traded mostly lower.\n\nIt depreciated against the Thai baht to 12.2843/3022 from 12.1497/1665 at the end of the previous week, and edged lower against the Philippine peso to 6.53/6.54 from 6.46/6.47.\n\nThe ringgit weakened against the Singapore dollar to 3.2268/2305 from 3.1940/1974 a week earlier, and eased against the Indonesian rupiah to 227.2/227.5 from 224.7/225.0. — Bernama",
       "summary_basis": "fulltext",
       "detail_zh": "",
       "resolved_url": "",
-      "body_zh": "",
+      "body_zh": "吉隆坡，12月5日 — 马来西亚林吉特预计下周仍将疲软兑美元，因美国联邦公开市场委员会会议于12月8日至9日召开，市场普遍预期将加息，导致谨慎情绪持续。”，\n\n当地货币在本周内兑其他主要货币也有所贬值。\n\n英镑方面，林吉特从上周五的5.4062/4114贬值至5.4093/4152；欧元方面，从4.5148/5192贬值至4.5220/5269；日元方面，从2.5821/5848贬值至2.5987/6017。\n\n兑东盟货币，林吉特也大多贬值。\n\n泰铢方面，从上周末的12.1497/1665贬值至12.2843/3022；菲律宾比索方面，从6.46/6.47贬值至6.53/6.54。\n\n林吉特兑新加坡元从上周的3.1940/1974贬值至3.2268/2305，兑印尼卢比从224.7/225.0贬值至227.2/227.5。——Bernama",
       "tags": [
-        "林吉特/MYR"
+        "ringgit",
+        "US dollar"
       ],
       "entities": [
-        "林吉特/MYR"
+        "ringgit",
+        "US dollar",
+        "Bank Muamalat Malaysia"
       ],
-      "detail_points": [],
+      "detail_points": [
+        "马来西亚林吉特预计下周可能测试4.20兑美元，受美国加息预期影响。",
+        "美国经济数据强劲，支持加息预期，穆斯林银行首席经济学家预计林吉特将贬值。",
+        "市场参与者将关注美国下周发布的多项经济数据，包括进口和出口数据、消费者价格指数等。",
+        "林吉特本周对美元贬值至4.1855/1900，对其他主要货币也有所贬值。"
+      ],
       "direct_url": "https://www.malaymail.com/news/money/2026/12/05/ringgit-could-test-rm420-against-us-dollar-next-week-as-fed-decision-looms/246098",
       "related_sources": [
         {
@@ -1164,31 +757,38 @@
       "fetched_at": "2026-12-05T14:23:28.160363+00:00",
       "category_hint": "macro_market",
       "processed": 1,
-      "processed_mode": "heuristic",
+      "processed_mode": "llm",
       "is_relevant": 1,
-      "category": "macro_market",
-      "title": "Bursa Malaysia likely to tread cautiously next week as global monetary policy takes…",
-      "summary": "KUALA LUMPUR, Dec 5 — Bursa Malaysia is expected to trade cautiously next week as investors await key US economic data a...",
-      "importance": 3,
-      "tags_json": "[\"Bursa/KLCI股市\"]",
-      "shock_level": "low",
+      "category": "economy",
+      "title": "马来西亚交易所下周谨慎交易",
+      "summary": "马来西亚交易所预计下周将谨慎交易，投资者关注美国经济数据和美联储货币政策决定。",
+      "importance": 4,
+      "tags_json": "[\"Bursa Malaysia\", \"Thong Pak Leng\"]",
+      "shock_level": "medium",
       "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "policy_flag": false,
-      "entities_json": "[\"Bursa/KLCI股市\"]",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"Bursa Malaysia\", \"Thong Pak Leng\", \"US employment report\"]",
       "first_shown_date": null,
       "body_text": "KUALA LUMPUR, Dec 5 — Bursa Malaysia is expected to trade cautiously next week as investors await key US economic data and the Federal Reserve’s (Fed) monetary policy decision, an analyst said.\n\nRakuten Trade Sdn Bhd vice-president of equity research Thong Pak Leng said the upcoming US employment report could set the tone for global equity markets, while investors will also be closely monitoring the Fed’s interest rate decision on Wednesday, followed by US inflation data on Thursday.\n\n“While we remain cautiously optimistic on the local market, the prevailing external conditions warrant a more selective approach, particularly towards companies with improving earnings prospects and attractive valuations.\n\n“Given the recent deterioration in buying momentum, we anticipate the FBM KLCI to trend within 1,570–1,600 next week, with the 1,600 level representing the immediate resistance,” he told Bernama.\n\nOn a Friday-to-Friday basis, the FBM KLCI decreased 6.83 points to 1,582.41 from 1,589.24 a week earlier.\n\nOn the index board, the FBM Emas Index rose 53.54 points to 11,674.20, the FBM Top 100 Index jumped 40.61 points to 11,513.21, the FBM Emas Shariah Index climbed 79.84 points to 11,480.12, the FBM ACE Index surged 180.71 points to 4,835.38 and the FBM Mid 70 Index advanced 439.50 points to 16,458.24.\n\nBy sector, the Energy Index went up 10.75 points to 753.12, and the Financial Services Index leapt 39.80 points to 18,880.83, but the Plantation Index fell 239.77 points to 8,565.37 and the Industrial Products and Services Index edged down 1.66 points to 161.85.\n\nWeekly turnover increased to 15.70 billion units worth RM14.04 billion from 15.45 billion units worth RM14.19 billion in the previous week.\n\nMain Market volume slipped to 7.75 billion units valued at RM12.54 billion versus 7.98 billion units valued at RM12.63 billion previously.\n\nWarrants turnover improved to 12.54 billion units worth RM5.77 billion against 4.59 billion units worth RM477.61 million a week ago.\n\nACE Market volume fell to 2.16 billion units worth RM762.47 million from 2.86 billion units valued at RM1.08 billion in the preceding week. — Bernama",
       "summary_basis": "fulltext",
       "detail_zh": "",
       "resolved_url": "",
-      "body_zh": "",
+      "body_zh": "吉隆坡，12月5日 — 马来西亚交易所预计下周将谨慎交易，投资者将等待美国关键经济数据和联邦储备（Fed）的货币政策决定，一位分析师表示。\n\nRakuten Trade Sdn Bhd 股票研究副总裁 Tong Pak Leng 表示，即将公布的美国就业报告可能为全球股市定下基调，而投资者还将密切关注周三的 Fed 利率决定，随后是周四的美国通胀数据。\n\n“尽管我们对本地市场仍保持谨慎乐观的态度，但当前的外部环境要求采取更为选择性的策略，特别是对于那些盈利前景改善且估值具有吸引力的公司。”\n\n“鉴于近期购买动力的减弱，我们预计富时隆综指（FBM KLCI）下周将在1,570至1,600之间波动，1,600点是即时阻力位。”他在接受 Bernama 采访时说。\n\n从上周五到本周五，富时隆综指下降了6.83点，从1,589.24点降至1,582.41点。\n\n在指数板块中，富时马来指数（FBM Emas Index）上涨53.54点至11,674.20点，富时100指数（FBM Top 100 Index）飙升40.61点至11,513.21点，富时马来伊斯兰教法指数（FBM Emas Shariah Index）上涨79.84点至11,480.12点，富时 ACE 指数（FBM ACE Index）猛涨180.71点至4,835.38点，富时中70指数（FBM Mid 70 Index）上升439.50点至16,458.24点。\n\n按板块来看，能源指数上涨10.75点至753.12点，金融服务指数飙升39.80点至18,880.83点，但种植业指数下跌239.77点至8,565.37点，工业产品和服务指数微跌1.66点至161.85点。\n\n周成交量从上一周的154.5亿单位、市值141.9亿令吉增加至157.0亿单位、市值140.4亿令吉。\n\n主板成交量从上一周的79.8亿单位、市值126.3亿令吉下滑至77.5亿单位、市值125.4亿令吉。\n\n认股权证成交量从上一周的4.59亿单位、市值4776.1万令吉增加至125.4亿单位、市值5.77亿令吉。\n\nACE市场成交量从上一周的28.6亿单位、市值1.08亿令吉下滑至21.6亿单位、市值7624.7万令吉。 — Bernama",
       "tags": [
-        "Bursa/KLCI股市"
+        "Bursa Malaysia",
+        "Thong Pak Leng"
       ],
       "entities": [
-        "Bursa/KLCI股市"
+        "Bursa Malaysia",
+        "Thong Pak Leng",
+        "US employment report"
       ],
-      "detail_points": [],
+      "detail_points": [
+        "马来西亚交易所预计下周谨慎交易，投资者关注美国经济数据和美联储利率决定。",
+        "FBM KLCI预计在相关,相关-相关,相关区间波动，短期内面临相关,相关阻力位。",
+        "市场建议选择具有改善盈利前景和吸引力估值的公司。"
+      ],
       "direct_url": "https://www.malaymail.com/news/money/2026/12/05/bursa-malaysia-likely-to-tread-cautiously-next-week-as-global-monetary-policy-takes-centre-stage/246099",
       "related_sources": [
         {
@@ -1203,53 +803,432 @@
       "local_image": "images/5a5cc3008d77caf1.webp"
     },
     {
-      "id": "fed72cea8c4ddae8",
-      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/05/binance-unveils-us-10mil-initiative-to-protect-crypto-from-ai-threats",
-      "source_id": "fmt_biz",
-      "source_name": "FMT Business",
+      "id": "09efa9afbb582dcf",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVWM1LS1YTWZ2RzZSVVdGWmlxOXQ0My1UU1FBVnN2TzdYVnJBTFJ1d3hYTFhia2pkRzJUUk9GTWN6dnFJdFFvM3U4OGpibmJNSkNfMHRfNWxrUEJDZEFGSzFmaHBVR2dBbjdWdTF2YXpLM3NIejFKeF9nOXhma3UtOU9uSUY?oc=5",
+      "source_id": "gnews_en_politics",
+      "source_name": "The Diplomatic Insight",
       "lang": "en",
-      "raw_title": "Binance unveils US$10mil program to protect crypto from AI threats",
-      "raw_summary": "The US National Security Agency warned earlier this week that recent AI breakthroughs posed a 'significant threat' to encryption systems protecting sensitive information across digital services.",
-      "image_url": "https://media.freemalaysiatoday.com/wp-content/uploads/2026/07/8d798ec2-binance-unsplash-pic-160726-1.webp",
-      "published_at": "2026-12-05T10:14:17+00:00",
+      "raw_title": "PM Anwar Ibrahim Welcomes Maulana Taqi Usmani as Adviser to Malaysia's Pondok Council",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-05T09:21:13+00:00",
       "fetched_at": "2026-12-05T14:23:28.160363+00:00",
-      "category_hint": "corp_credit",
+      "category_hint": "political_gov",
       "processed": 1,
-      "processed_mode": "heuristic",
+      "processed_mode": "llm",
       "is_relevant": 1,
-      "category": "corp_credit",
-      "title": "Binance unveils US$10mil program to protect crypto from AI threats",
-      "summary": "The US National Security Agency warned earlier this week that recent AI breakthroughs posed a 'significant threat' to encryption systems protecting…",
-      "importance": 3,
-      "tags_json": "[\"信用与银行\"]",
-      "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "policy_flag": false,
-      "entities_json": "[]",
+      "category": "politics",
+      "title": "安瓦尔·易卜拉欣欢迎穆拉纳·塔基·乌斯曼尼担任马来西亚清真寺理事会顾问",
+      "summary": "马来西亚总理安瓦尔·易卜拉欣欢迎穆拉纳·塔基·乌斯曼尼担任马来西亚清真寺理事会顾问。",
+      "importance": 4,
+      "tags_json": "[\"Anwar Ibrahim\", \"Malaysia\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.6,
+      "policy_flag": true,
+      "entities_json": "[\"Anwar Ibrahim\", \"Malaysia\", \"Maulana Taqi Usmani\"]",
       "first_shown_date": null,
-      "body_text": "“The program will fund research and tools that benefit the whole industry, and will collaborate with existing post-quantum efforts,” the world’s largest crypto exchange said in a blog post on Saturday.\n\nEarlier this week, the US National Security Agency warned that recent discoveries by leading AI companies posed a “significant threat” to cryptographic systems that protect sensitive information across a wide range of digital services.\n\nA coalition of major US technology companies, including OpenAI, Anthropic, Apple, Google, Oracle and Cloudflare, also called for speedier adoption of advanced encryption designed to withstand attacks from future quantum computers.\n\nThe tech firms’ warning rattled cryptocurrencies, a sector built on encryption, sending bitcoin near a two-year low on Thursday.\n\nStay current - Follow FMT on WhatsApp, Google news and Telegram",
-      "summary_basis": "fulltext",
+      "body_text": "",
+      "summary_basis": "snippet",
       "detail_zh": "",
       "resolved_url": "",
       "body_zh": "",
       "tags": [
-        "信用与银行"
+        "Anwar Ibrahim",
+        "Malaysia"
       ],
-      "entities": [],
+      "entities": [
+        "Anwar Ibrahim",
+        "Malaysia",
+        "Maulana Taqi Usmani"
+      ],
       "detail_points": [],
-      "direct_url": "https://www.freemalaysiatoday.com/category/business/2026/12/05/binance-unveils-us-10mil-initiative-to-protect-crypto-from-ai-threats",
+      "direct_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVWM1LS1YTWZ2RzZSVVdGWmlxOXQ0My1UU1FBVnN2TzdYVnJBTFJ1d3hYTFhia2pkRzJUUk9GTWN6dnFJdFFvM3U4OGpibmJNSkNfMHRfNWxrUEJDZEFGSzFmaHBVR2dBbjdWdTF2YXpLM3NIejFKeF9nOXhma3UtOU9uSUY?oc=5",
       "related_sources": [
         {
-          "source_name": "FMT Business",
-          "url": "https://www.freemalaysiatoday.com/category/business/2026/12/05/binance-unveils-us-10mil-initiative-to-protect-crypto-from-ai-threats"
+          "source_name": "The Diplomatic Insight",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVWM1LS1YTWZ2RzZSVVdGWmlxOXQ0My1UU1FBVnN2TzdYVnJBTFJ1d3hYTFhia2pkRzJUUk9GTWN6dnFJdFFvM3U4OGpibmJNSkNfMHRfNWxrUEJDZEFGSzFmaHBVR2dBbjdWdTF2YXpLM3NIejFKeF9nOXhma3UtOU9uSUY?oc=5"
         }
       ],
       "source_count": 1,
       "merged_ids": [
-        "fed72cea8c4ddae8"
+        "09efa9afbb582dcf"
       ],
-      "local_image": "images/fed72cea8c4ddae8.webp"
+      "local_image": ""
+    },
+    {
+      "id": "ad0b2e061bac9403",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5STjVtVk56OGotaWctUzZtdlZ1V2VuWHJtUkJodUFudGJ1ZHR4eW5KWTdLdnVpUDBGZFd6TTdCUU5IUndqdUtsSmpBeDdKUEdq?oc=5",
+      "source_id": "gnews_en_politics",
+      "source_name": "The Edge Malaysia",
+      "lang": "en",
+      "raw_title": "Malaysia, Singapore to jointly explore strategy on tariffs, chip restrictions — Anwar",
+      "raw_summary": "",
+      "image_url": "https://www.bing.com/th?id=ONUT.YifP_CJ5diKGquYfhsM00A&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-05T07:38:26+00:00",
+      "fetched_at": "2026-12-05T14:23:28.160363+00:00",
+      "category_hint": "political_gov",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "马来西亚与新加坡将共同探索关税与芯片限制策略",
+      "summary": "马来西亚和新加坡将共同探讨关税和芯片出口管制策略。",
+      "importance": 4,
+      "tags_json": "[\"马来西亚\", \"新加坡\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.5,
+      "policy_flag": true,
+      "entities_json": "[\"马来西亚\", \"新加坡\"]",
+      "first_shown_date": null,
+      "body_text": "IPOH, Dec 5 (Bernama) -- Malaysia and Singapore will continue to exchange notes to explore a joint strategy to navigate rising global trade barriers, tariffs and semiconductor restrictions, Prime Minister Datuk Seri Anwar Ibrahim said.\n\nBoth trading nations, strong proponents of free trade that oppose unilateral decisions, must nevertheless accept current global realities and work closely together to mitigate potential impacts on their respective economies.\n\n\"Malaysia is also a hub for semiconductors and chips now. We have to deal with it. I heard that (Singapore’s) Prime Minister Lawrence Wong has also tried to engage with the chip manufacturers in Singapore. We will do likewise to listen to them and see how we could mitigate (the impact).\n\n\"I agree that we need to share, compare notes, and where possible, have a joint strategy to deal with this issue,\" he said in a joint statement issued in conjunction with the 13th Malaysia-Singapore Leaders' Retreat (ALR) in Tambun here today.\n\nAnwar said coordination will involve close engagement between the relevant ministries, particularly the Investment, Trade and Industry and the Finance Ministries of both countries.\n\nAlthough general relations with the United States remain excellent, certain policy decisions have been unpredictable and require diplomatic navigation by the respective Foreign Ministers, he said.\n\nMalaysia does not see an immediate disruption at the moment. The country is focusing heavily on semiconductors, artificial intelligence (AI) and chips, and many of the major players operating locally are American-based firms.\n\nMeanwhile, Wong said Singapore and Malaysia will continue to engage with their American counterparts separately to make their respective cases clear regarding chips and tariffs.\n\nHowever, he stressed that neither country can insulate itself from an environment where trade barriers are rising, and technology restrictions are widening.\n\n\"What we can do is to strengthen our competitiveness and resilience, and the key is to continue deepening our economic cooperation.\n\n\"So, I would say the changes in the global environment make the rationale for the Johor-Singapore Special Economic Zone (JS-SEZ) even more compelling,\" Wong said.\n\nHe emphasised that the JS-SEZ is not a reactive measure to US tariffs or chip restrictions, but a strategic imperative to combine both nations' complementary strengths and offer a more integrated ecosystem to global investors.\n\n\"I think that logic is even more apparent now; it's even more necessary now in today's global environment, and we will work closely together to make this happen,\" he added.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "https://www.bernama.com/en/region/news.php?id=2644134",
+      "body_zh": "伊波，12月5日（Bernama）——马来西亚和新加坡将继续交换意见，探索共同策略以应对不断上升的全球贸易壁垒、关税和半导体限制，马来西亚总理安瓦尔·易卜拉欣表示。\n\n这两个贸易国家都是自由贸易的支持者，反对单边决定，但必须接受当前的全球现实，并紧密合作以减轻对各自经济的潜在影响。\n\n‘马来西亚现在也是半导体和芯片的重要枢纽。我们必须应对这一挑战。我听说（新加坡总理）李显龙也试图与新加坡的芯片制造商进行接触。我们也将这样做，倾听他们的意见，看看如何减轻（影响）。’\n\n‘我同意我们需要分享信息，交换意见，并尽可能制定共同策略来应对这一问题，’他在今天在塔邦举行的第13届马来西亚-新加坡领导人退修会（ALR）联合声明中表示。\n\n安瓦尔表示，协调将涉及两国相关部委之间的密切互动，特别是投资、贸易和工业部以及财政部。\n\n尽管与美国的一般关系仍然很好，但某些政策决定具有不可预测性，需要各自的外交部长进行外交斡旋，他补充道。\n\n目前马来西亚并未看到任何即时的中断。该国正着重于半导体、人工智能（AI）和芯片领域，许多在当地运营的主要玩家都是美国公司。\n\n与此同时，黄一宗表示，新加坡和马来西亚将继续分别与美国同行进行接触，以清晰地阐述各自的立场，特别是关于芯片和关税的问题。\n\n但他强调，两国都无法完全隔绝在贸易壁垒上升和技术限制扩大的环境中。\n\n\"我们可以做的是增强竞争力和韧性，关键是要继续深化经济合作。\" 黄一宗说，\"因此，我认为全球环境的变化使柔佛—新加坡经济特区（JS-SEZ）变得更加必要。\"\n\n他强调，JS-SEZ 并不是对美国关税或芯片限制的反应措施，而是为了结合两国互补的优势，为全球投资者提供一个更加整合的生态系统。",
+      "tags": [
+        "马来西亚",
+        "新加坡"
+      ],
+      "entities": [
+        "马来西亚",
+        "新加坡"
+      ],
+      "detail_points": [
+        "马来西亚与新加坡将共同探索关税与芯片限制策略，以应对全球贸易壁垒。",
+        "双方将加强经济合作，特别是在半导体和芯片领域。",
+        "两国将通过JS-SEZ深化经济合作，以增强竞争力和韧性。"
+      ],
+      "direct_url": "https://www.bernama.com/en/region/news.php?id=2644134",
+      "related_sources": [
+        {
+          "source_name": "The Edge Malaysia",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5STjVtVk56OGotaWctUzZtdlZ1V2VuWHJtUkJodUFudGJ1ZHR4eW5KWTdLdnVpUDBGZFd6TTdCUU5IUndqdUtsSmpBeDdKUEdq?oc=5"
+        },
+        {
+          "source_name": "Malay Mail",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYmFQanpNcHFsVmlpNmtCMTB6dWI2TDhrV25jakFsUmxWeWduVFNEelhSWU0tdGo0THhmTVk4YlBtWl8xdVBMVzc0aExHMzl1SnNScVFhMEt3XzJpOXRqLU91ZGh5R3JZUk0yR1U0NXJqOTF1V256V2dKN0NsUExobW9tWFQ0TWthektpTUdQdW9hcEoyRXNfamVPa09Wb2JfNEU3eFUxVFdCcHd2THlRM3lvUk02b3ZhQWJ3OGhBa0s2bi1yMTE4a1VWck03TXBNT2kw0gHYAUFVX3lxTE9HS2dxb1NmeV9STTJUc0JfMmNzV29qSk1YWEdOV05scUEzbnhZaHBOSUg4RmxfU0RjRkQya2Z6TnRUdzJrRFF2dE9pcDFQWDdvS0RkVFZhWnVSa0tmTGJnLWhXR1FseF9OSng3aWtFeFlxaWFoZENDM1Y5VG1VeUtVSVBfdk52VHZhcGNCemhOQjdhbzh4ak1hcnd4MlZQSEtPWXBkVGptMU1jbVNsMmQtTzRiWExSbFp2VmF1VXVGbU1MUGRTWkgxaFhsZVptc0F6VDRfTV9QUw?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "merged_ids": [
+        "ad0b2e061bac9403",
+        "63860ac334f2963d"
+      ],
+      "local_image": "images/ad0b2e061bac9403.jpg"
+    },
+    {
+      "id": "2ba6526dce769081",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaHNnOE83YkR6R29aQk9yakpIVW92bDNpWUJreU0zT3pPUGNVX3lqS3M3d3Q3bmlpazYtb1pSMWpBZFRkYkMzcFdUU0FBN19EdEVVOW1GR3FSQk9XX2s5QWRJeEphZkhab0NIZ3JfVU5OZ1J6bTRMQ2dyaUZ5a3Y2V2RWX1NWZndQbFkxTjdjY0ZuVU5pMmNZVHljMGR0Q3lNNk5iTjVqbkRvT3pCaWp4dmw2ODg3ZkZ2Mm9qY0c2YWUxZmRCcl8yN3FB0gHKAUFVX3lxTE5RV0dHTWxtOUF3SUVpVEl6dlRCWWhhVUZpNHBWT0dKZ2JMTWxCdkd2TnVJd3YtaXQ2STEyMkJOa3dtbWl2ZEV5bXVMWVE4MzVTaVVCOW8yNldLUUNuTDBzWVQtZ19waVBVNnFKNVk2ZlE2enRHQS1PU2MwSWZuaDZ2YjNqdXJfNmVrQXRLUm9Vd1htcDRSY25KS0ozaW9QRk1wLW9lZTZpcFpkSUVLdmlRb3EwQXdRTnF2bnBkdlFxS29EcUUzRDY5VWc?oc=5",
+      "source_id": "gnews_en_trade",
+      "source_name": "SCMP",
+      "lang": "en",
+      "raw_title": "Malaysia and Singapore push joint economic zone as US tariffs, chip curbs bite",
+      "raw_summary": "",
+      "image_url": "https://www.bing.com/th?id=ONUT.OY-FxevlUS6Wc804RuT8AQ&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-05T05:43:00+00:00",
+      "fetched_at": "2026-12-05T14:23:28.160363+00:00",
+      "category_hint": "trade_fdi",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "马来西亚与新加坡推动联合经济区",
+      "summary": "马来西亚和新加坡正推动联合经济区，以应对美国关税和芯片限制带来的影响。",
+      "importance": 4,
+      "tags_json": "[\"马来西亚\", \"新加坡\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"马来西亚\", \"新加坡\", \"联合经济区\"]",
+      "first_shown_date": null,
+      "body_text": "Malaysia and Singapore pledged on Saturday to bolster development of a shared economic zone as a shield against volatile US tariffs, even as both governments continue to hesitate on the final framework governing the ambitious plan.\n\nThe two neighbours were among 14 countries targeted by fresh US tariffs proposed last week under Section 301 - including up to 20 per cent for Singapore and up to 18 per cent for Malaysia - aimed at addressing what the US trade office described as structural excess capacity detrimental to the American economy.\n\nThe move marked the latest flip-flop in Washington's unpredictable tariff regime since US President Donald Trump briefly brought global trade to a near standstill when he announced his controversial \"Liberation Day\" tariffs in April 2025, expanding the United States' tariff war on China to the rest of the world.\n\nDo you have questions about the biggest topics and trends from around the world? Get the answers with SCMP Knowledge , our new platform of curated content with explainers, FAQs, analyses and infographics brought to you by our award-winning team.\n\nSingapore's Prime Minister Lawrence Wong said on Saturday that the latest tariff threat underscored the mutual interest of both Malaysia and Singapore in strengthening economic cooperation through platforms such as the Johor-Singapore Special Economic Zone (JS-SEZ).\n\n\"We recognise we can't insulate ourselves. The key is deepening our economic cooperation,\" Wong said at a news conference at the end of the annual Malaysia-Singapore leaders' retreat in Malaysia's Perak state.\n\n\"It makes the rationale to [develop the] SEZ even more compelling. The SEZ is not reactive to tariffs ... the logic is even more apparent and necessary now in today's global environment.\"\n\nFormally launched in January 2025, the JS-SEZ expands on Singapore's SG+ economic twinning model, channelling capital and expertise to develop hi-tech industries and supporting services across more than 3,500 sq km (350,000 hectares) in Malaysia's southern Johor state, just across the Causeway.\n\nThe zone has drawn nearly 88 billion ringgit (US$21 billion) in approved investments into Johor as of June 2026, according to Malaysian government data, with the potential to create more than 28,000 jobs.\n\nYet both nations have repeatedly delayed the launch of the JS-SEZ master plan - now slated for early 2027 - raising concerns that the delay could leave Johor hobbled by a lack of clear direction.\n\n\"In an increasingly competitive global economic landscape, we do not want this delay to cause Johor to lose momentum and investment opportunities,\" Johor Chief Minister Onn Hafiz Ghazi told the state assembly last week.\n\nThe master plan had been expected to launch on Saturday during the leaders' retreat after missing its initial March target. Malaysia's government announced last week that the roll-out would shift to early 2027 to give both sides more time to finalise preparations.\n\nMalaysia and Singapore would also need to work together to manage the potential fallout from Washington's move in November to curb access to high-end AI chips for both countries, Malaysian Prime Minister Anwar Ibrahim said.\n\nLast month,",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "https://www.scmp.com/week-asia/politics/article/3376963/malaysia-and-singapore-push-joint-economic-zone-us-tariffs-chip-curbs-bite",
+      "body_zh": "马来西亚和新加坡周六承诺加强联合经济区的发展，以抵御美国关税的波动，尽管两国政府仍在犹豫最终框架的制定，该框架旨在推动这一雄心勃勃的计划。\n\n这两个邻国是上周根据第301条款提议的新关税目标国之一，包括对新加坡征收高达20%的关税，对马来西亚征收高达18%的关税，旨在解决美国贸易办公室描述的对美国经济有害的结构性产能过剩问题。\n\n此举标志着自美国总统唐纳德·特朗普在2025年4月宣布其备受争议的“解放日”关税，将美国对华贸易战扩大到全世界以来，华盛顿不可预测的关税政策的最新变化。\n\n新加坡总理 Lawrence Wong 周六在新闻发布会上表示，最新的关税威胁凸显了马来西亚和新加坡双方加强经济合作的共同利益，特别是在如柔佛—新加坡经济特区（JS-SEZ）这样的平台上。\n\n\"我们认识到我们无法自我保护。关键在于深化经济合作，\" Wong 在马来西亚霹雳州举行的年度马来西亚-新加坡领导人会晤结束后的新闻发布会上说。\n\n“这使得发展经济特区的理由更加充分。经济特区不仅是为了应对关税……如今在全球环境中，这种逻辑更加明显和必要。”\n\nJS-SEZ于2025年1月正式推出，扩展了新加坡的SG+经济双轨模式，将资本和专业知识引入马来西亚南部柔佛州超过3,500平方公里（350,000公顷）的高科技产业和配套服务的发展。\n\n截至2026年6月，根据马来西亚政府的数据，该区域已吸引近880亿林吉特（约210亿美元）的批准投资进入柔佛州，有望创造超过28,000个就业机会。\n\n然而，两国多次推迟JS-SEZ主计划的启动时间——现在计划于2027年初启动——这引发了担忧，认为延迟可能会使柔佛州缺乏明确的方向而受损。\n\n柔佛州首席部长Onn Hafiz Ghazi上周在州议会中表示：“在全球竞争日益激烈的经济环境中，我们不希望这种延迟导致柔佛州失去发展势头和投资机会。”\n\n主计划原定于上周六在领导人闭门会议期间启动，错过了最初3月的目标。马来西亚政府上周宣布，推出计划将推迟到2027年初，以便双方有更多时间完成准备工作。",
+      "tags": [
+        "马来西亚",
+        "新加坡"
+      ],
+      "entities": [
+        "马来西亚",
+        "新加坡",
+        "联合经济区"
+      ],
+      "detail_points": [
+        "美国对新加坡和马来西亚提出新的20%和18%的关税，旨在解决结构性产能过剩问题。",
+        "JS-SEZ旨在促进高科技产业和服务业的发展，吸引大量投资。",
+        "两国希望通过JS-SEZ深化经济合作，以应对全球贸易环境的变化。"
+      ],
+      "direct_url": "https://www.scmp.com/week-asia/politics/article/3376963/malaysia-and-singapore-push-joint-economic-zone-us-tariffs-chip-curbs-bite",
+      "related_sources": [
+        {
+          "source_name": "SCMP",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaHNnOE83YkR6R29aQk9yakpIVW92bDNpWUJreU0zT3pPUGNVX3lqS3M3d3Q3bmlpazYtb1pSMWpBZFRkYkMzcFdUU0FBN19EdEVVOW1GR3FSQk9XX2s5QWRJeEphZkhab0NIZ3JfVU5OZ1J6bTRMQ2dyaUZ5a3Y2V2RWX1NWZndQbFkxTjdjY0ZuVU5pMmNZVHljMGR0Q3lNNk5iTjVqbkRvT3pCaWp4dmw2ODg3ZkZ2Mm9qY0c2YWUxZmRCcl8yN3FB0gHKAUFVX3lxTE5RV0dHTWxtOUF3SUVpVEl6dlRCWWhhVUZpNHBWT0dKZ2JMTWxCdkd2TnVJd3YtaXQ2STEyMkJOa3dtbWl2ZEV5bXVMWVE4MzVTaVVCOW8yNldLUUNuTDBzWVQtZ19waVBVNnFKNVk2ZlE2enRHQS1PU2MwSWZuaDZ2YjNqdXJfNmVrQXRLUm9Vd1htcDRSY25KS0ozaW9QRk1wLW9lZTZpcFpkSUVLdmlRb3EwQXdRTnF2bnBkdlFxS29EcUUzRDY5VWc?oc=5"
+        },
+        {
+          "source_name": "The Edge Malaysia",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5JNGs1Z1FCZ3M3c29qak1IUzJmM3llbkJIaWpYNFEybnBSakotd2EzWm5WaWZIbExDdnVGTnI4U1NUVVA2TlJSSFJzMUFjRlZh?oc=5"
+        },
+        {
+          "source_name": "The Vibes",
+          "url": "https://www.thevibes.com/articles/news/130379/malaysia-singapore-weigh-joint-response-to-us-chip-curbs"
+        },
+        {
+          "source_name": "Prime Minister's Office Singapore (PMO)",
+          "url": "https://www.pmo.gov.sg/newsroom/joint-statement-by-pm-lawrence-wong-and-malaysia-pm-dato-seri-anwar-ibrahim-at-the-13th-malaysia-singapore-leaders-retreat/"
+        },
+        {
+          "source_name": "Prime Minister's Office Singapore",
+          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPeER0X1R4SnBXejRYdHFpY2N0QnRKNVdGbWpXVGdHaUw5ekdSU2huMEg1d0RGSzVBMWI1b2NUU2swR0ZhTmJQcEhqSmUxMnZTTXEzZ2N1UkQwUzVNQ09nNjJhWk5hV0pYVExtd05jYm8yZ3h6b1U2eGw2eFRTN1QtaG82LVJfelpLeW5URFJha0luUV9ib1dlUjYzTUc2M203ZGlpTXdmRXlNaWhWaWRnaVZIeW55b2RqZVl0TnlRZVF4VXE2dXdHV3BJdFl3OVQxOTR4R2lKbm5xalptZDJUOGJiYXlDbVBjUk9QN0hraWdWaUFoYXVqOFA0d0dxdlI2OVRiM29XQ3JxZw?oc=5"
+        }
+      ],
+      "source_count": 5,
+      "merged_ids": [
+        "2ba6526dce769081",
+        "a08bb8b3fc9f5082",
+        "6b0522879d067b28",
+        "f67d41d72b5d2b20",
+        "49f1fc1ebb431d0a",
+        "b433a3ba373b0efc"
+      ],
+      "local_image": "images/2ba6526dce769081.jpg"
+    },
+    {
+      "id": "83e9bb86c6343064",
+      "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/05/malaysia-firm-on-national-interests-in-maritime-boundary-talks-with-s-pore",
+      "source_id": "bing_trade",
+      "source_name": "FMT Business",
+      "lang": "en",
+      "raw_title": "Malaysia firm on national interests in maritime boundary talks with S’pore",
+      "raw_summary": "Prime Minister Anwar Ibrahim says Malaysia has consistently safeguarded its interests while remaining open to constructive negotiations.",
+      "image_url": "https://www.bing.com/th?id=ONUT.lZ7FYQnjdeRaW7aXV5Ep0g&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-05T05:40:00+00:00",
+      "fetched_at": "2026-12-05T14:41:46.061305+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "politics",
+      "title": "马来西亚坚持国家利益在边界谈判中",
+      "summary": "马来西亚总理安瓦尔·易卜拉欣表示在与新加坡的边界谈判中，马来西亚会保护自身利益并寻求建设性解决方案。",
+      "importance": 4,
+      "tags_json": "[\"安瓦尔·易卜拉欣\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"安瓦尔·易卜拉欣\"]",
+      "first_shown_date": null,
+      "body_text": "Prime Minister Anwar Ibrahim said border issues are complex and can be contentious, but Malaysia has consistently stood firm in protecting its interests while remaining open to listening and negotiating constructive solutions, Bernama reported.\n\nHe was speaking at a joint press conference with his Singaporean counterpart, Lawrence Wong, in conjunction with the 13th Malaysia-Singapore Leaders’ Retreat in Tambun, Ipoh, today.\n\nAlso present were deputy prime minister Fadillah Yusof, foreign minister Mohamad Hasan, science, technology and innovation minister Chang Lih Kang and Johor menteri besar Onn Hafiz Ghazi.\n\nAnwar said such progress can be seen through the agreement reached, as well as the major advancements in the contentious issues surrounding Tuas. He said deliberations on Tuas during the meeting had shown “phenomenal progress”.\n\nTuas is a long-standing maritime boundary and port-limit dispute between Malaysia and Singapore in the western waters of the Johor Strait, off the coast of Singapore’s reclaimed industrial area of Tuas and Malaysia’s Tanjung Piai.\n\nMeanwhile, Wong said maritime delimitation efforts, whether on the western side of Tuas or around Pedra Branca (Pulau Batu Puteh), are a complex and technical exercise that requires adequate time and space for both sides to continue negotiations.\n\nHe noted that as a significant initial step, both countries had updated the coordinates of the agreed boundary to a modern mapping system following a technical exercise that took several years.\n\n“Now, of course, we are also continuing to discuss the outstanding boundaries. And we should give time and space for both sides to continue the negotiations.\n\n“Both sides are committed to doing so, and even in the course of last night’s and today’s meetings, we have seen progress in narrowing the differences between both sides.”\n\nWong also said a constructive approach and good faith remained key, with some areas of agreement moving forward while the remaining differences continued to be discussed without affecting broader bilateral ties.\n\nAt the retreat, both leaders witnessed the exchange of memoranda of understanding on radiation protection and nuclear safety, as well as youth and sports, and a supplementary agreement on the transformation of geographical coordinates along the Strait of Johor.\n\nStay current - Follow FMT on WhatsApp, Google news and Telegram",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "马来西亚总理安瓦尔·易卜拉欣表示，边界问题复杂且可能引发争议，但马来西亚始终坚定地保护自身利益，同时保持开放态度倾听并探讨建设性的解决方案，据Bernama报道。\n\n他在今天在霹雳州坦班举行的第13届马来西亚-新加坡领导人退修会联合记者会上，与新加坡同僚林文兴一同发言。\n\n出席者还包括副总理阿德利·拉兹阿夫、外交部长 Mohamad Hasan、科学、技术和创新部长章利康以及柔佛州务大臣翁哈菲兹·加希。\n\n安瓦尔表示，通过达成的协议以及在Tuas争议问题上取得的重大进展，可以看到这样的进展。他说，在会议期间关于Tuas的讨论显示了“非凡的进步”。\n\nTuas是马来西亚和新加坡之间长期存在的海上边界和港口限制争议，位于新加坡填海工业区Tuas和马来西亚Tanjung Piai附近的 Johor海峡西岸。\n\n与此同时，林文兴表示，无论是Tuas西侧还是Pedra Branca（婆罗洲岛）周围的海上划界努力，都是复杂且技术性的任务，需要双方有足够的时间和空间继续谈判。\n\n他指出，作为一项重要的初步步骤，两国在一项技术练习之后，更新了双方同意边界的坐标到现代测绘系统。这项技术练习持续了数年时间。\n\n“当然，现在我们也在继续讨论剩余的边界问题。我们应该给双方更多时间和空间继续谈判。”\n\n“双方都致力于这样做，昨晚和今天的会议上，我们看到了双方分歧正在逐步缩小。”\n\n黄也表示，建设性的方法和善意仍然是关键，一些领域已经达成一致，而剩余的分歧仍在讨论中，这不会影响两国更广泛的双边关系。\n\n在会晤期间，两国领导人见证了关于辐射防护和核安全、青年和体育以及柔佛海峡地理坐标转换补充协议谅解备忘录的交换。",
+      "tags": [
+        "安瓦尔·易卜拉欣"
+      ],
+      "entities": [
+        "安瓦尔·易卜拉欣"
+      ],
+      "detail_points": [
+        "马来西亚总理安瓦尔表示边界问题复杂且具争议性，但马来西亚坚持国家利益，同时保持开放态度进行建设性谈判。",
+        "双方在Tuas港口边界问题上取得显著进展，但海上边界划分仍需更多时间讨论。",
+        "新加坡与马来西亚航空将推出灵活票价安排，允许旅客在计划改变时自由切换航班。",
+        "新加坡将从马来西亚和越南进口低碳电力，但需进一步商定电力交易的具体条款。"
+      ],
+      "direct_url": "https://www.freemalaysiatoday.com/category/nation/2026/12/05/malaysia-firm-on-national-interests-in-maritime-boundary-talks-with-s-pore",
+      "related_sources": [
+        {
+          "source_name": "FMT Business",
+          "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/05/malaysia-firm-on-national-interests-in-maritime-boundary-talks-with-s-pore"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "83e9bb86c6343064"
+      ],
+      "local_image": "images/83e9bb86c6343064.jpg"
+    },
+    {
+      "id": "2fc83670ef657393",
+      "url": "https://www.msn.com/en-us/money/other/singapore-malaysia-airlines-to-introduce-enhanced-fare-arrangement/ar-AA2iUvtG",
+      "source_id": "bing_trade",
+      "source_name": "Reuters",
+      "lang": "en",
+      "raw_title": "Singapore, Malaysia Airlines to introduce enhanced fare arrangement",
+      "raw_summary": "KUALA LUMPUR, Dec 5 (Reuters) - Singapore Airlines and Malaysia Airlines will work to introduce an enhanced fare arrangement early next year, allowing eligible travellers to switch to an earlier ...",
+      "image_url": "https://www.bing.com/th?id=ONUT.1XIvKKQv1I98kr3ydGsbzg&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-05T02:18:54+00:00",
+      "fetched_at": "2026-12-05T14:41:46.061305+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "新加坡与马来西亚航空将推出灵活票价安排",
+      "summary": "新加坡航空与马来西亚航空计划在明年推出灵活票价安排，允许符合条件的乘客在行程改变时在两家航空公司之间切换航班。",
+      "importance": 4,
+      "tags_json": "[\"新加坡航空\", \"马来西亚航空\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.5,
+      "policy_flag": false,
+      "entities_json": "[\"新加坡航空\", \"马来西亚航空\"]",
+      "first_shown_date": null,
+      "body_text": "KUALA LUMPUR, Dec 5 (Reuters) - Singapore Airlines and Malaysia Airlines will work to introduce an enhanced fare arrangement early next year, allowing eligible travellers to switch to an earlier flight on either airline if their plans change, Singapore Prime Minister Lawrence Wong said on Saturday.\n\nDuring a press conference with Malaysia's Prime Minister Anwar Ibrahim after a meeting in the Malaysian state of Perak, Wong also said Singapore's Energy Market Authority had granted conditional approval for projects to supply the city-state with 900 megawatts of low-carbon electricity from the state of Johor, bordering Singapore, as well as 1.3 gigawatts of low-carbon electricity from Vietnam and Peninsular Malaysia.\n\n\"The next step is for the parties to work out the terms for electricity trading, which will have to be settled commercially,\" Wong said.\n\nAnwar said the investment blueprint for the Johor-Singapore Special Economic Zone would be launched in January or February.\n\n(Reporting by Ashley Tang; Editing by William Mallard)",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "吉隆坡，2022年12月5日（路透社）- 新加坡航空和马来西亚航空将合作在明年初推出一项增强的票价安排，允许符合条件的乘客在计划改变时在两家航空公司之间选择更早的航班，新加坡总理李显龙周六在马来西亚霹雳州的一场新闻发布会上表示。\n\n在与马来西亚总理安瓦尔·易卜拉欣会面后举行的新闻发布会上，李显龙还表示，新加坡能源市场管理局已有条件批准从柔佛州（与新加坡接壤）向新加坡供应900兆瓦低碳电力的项目，以及从越南和马来半岛供应1.3吉瓦低碳电力的项目。\n\n“下一步是各方商定电力交易的条款，这将需要通过商业方式解决，”李显龙说。\n\n安瓦尔表示，柔佛—新加坡经济特区的投资蓝图将于一月或二月推出。\n\n(报道记者：唐佳丽；编辑：威廉·马尔代)",
+      "tags": [
+        "新加坡航空",
+        "马来西亚航空"
+      ],
+      "entities": [
+        "新加坡航空",
+        "马来西亚航空"
+      ],
+      "detail_points": [
+        "新加坡与马来西亚航空将推出灵活票价安排，允许符合条件的旅客在计划改变时自由切换航班。",
+        "新加坡能源市场管理局批准了从马来西亚柔佛州和越南向新加坡供应低碳电力的项目。",
+        "马来西亚柔佛—新加坡经济特区的投资蓝图将于1月或2月公布。"
+      ],
+      "direct_url": "https://www.msn.com/en-us/money/other/singapore-malaysia-airlines-to-introduce-enhanced-fare-arrangement/ar-AA2iUvtG",
+      "related_sources": [
+        {
+          "source_name": "Reuters",
+          "url": "https://www.msn.com/en-us/money/other/singapore-malaysia-airlines-to-introduce-enhanced-fare-arrangement/ar-AA2iUvtG"
+        },
+        {
+          "source_name": "Nation Thailand",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1wbzRWYjFTNm5Xa2FJTkFtTWZGd1VSYzNJdkdrd0NWRnlvdlJOcU8zXzdsVTBSMF9FQmlEQ3lpZTV0UkpzNHJaS0xKejdYeFAyVWFVSDdoRXFjVGZYYjMw?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "merged_ids": [
+        "2fc83670ef657393",
+        "684fa74567baf3ab",
+        "2a154c8fcb942ba2"
+      ],
+      "local_image": "images/2fc83670ef657393.jpg"
+    },
+    {
+      "id": "e80921c7ba9f2c69",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/05/brazil-argentina-clash-on-trade-at-stormy-mercosur-summit",
+      "source_id": "fmt_biz",
+      "source_name": "FMT Business",
+      "lang": "en",
+      "raw_title": "Brazil, Argentina clash on trade at stormy Mercosur summit",
+      "raw_summary": "Brazil's president tore into Argentina and Uruguay for attempting to strike bilateral trade deals with third countries, rather than negotiate as a bloc.",
+      "image_url": "https://media.freemalaysiatoday.com/v3/2026/08/74942f50-2ff7-467b-8d72-938e394a9bce-Luiz-Inacio-Lula-da-Silva.jpg",
+      "published_at": "2026-12-05T00:09:48+00:00",
+      "fetched_at": "2026-12-05T14:23:28.160363+00:00",
+      "category_hint": "corp_credit",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "diplomacy",
+      "title": "巴西、阿根廷在Mercosur峰会上发生争执",
+      "summary": "巴西总统卢拉在Mercosur峰会上批评阿根廷试图与第三方国家单独谈判贸易协议，引发争执。",
+      "importance": 4,
+      "tags_json": "[\"巴西\", \"阿根廷\"]",
+      "shock_level": "medium",
+      "sentiment": "negative",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"巴西\", \"阿根廷\", \"Mercosur峰会\"]",
+      "first_shown_date": null,
+      "body_text": "The divisions between heavyweights Brazil and Argentina boiled over at the first meeting of Mercosur leaders since the bloc signed a mammoth trade deal with the European Union.\n\nLula tore into Argentina and Uruguay for attempting to strike bilateral trade deals with third countries, rather than negotiate as a bloc.\n\n“A red line is being crossed,” he told his fellow leaders in Uruguay’s capital Montevideo.\n\nFaced with the go-it-alone approach of its allies, he said Latin America’s largest economy had “no choice” but to also “continue negotiations with third countries on our own.”\n\nBanging his fist on the leaders’ table and shouting, he urged Mercosur members to unite.\n\n“Together we will be strong, and divided we will be weak, as we always have been,” he declared.\n\nMercosur was founded in 1991 by Argentina, Brazil, Paraguay and Uruguay as a mostly tariff-free trading zone.\n\nIn January, the four countries signed a trade deal with the EU that was a quarter century in the making.\n\nBolivia, which is part of the bloc, was not party to the deal.\n\nTensions had been building ahead of the summit between veteran leftist Lula and the libertarian Milei.\n\nMilei backed Lula’s far-right rival Flavio Bolsonaro in October’s presidential election and called Lula a “thief.”\n\nLula has responded by leaving Milei off the guest list at his inauguration in January for a fourth term.\n\nMilei, who is pushing for a free trade deal with the United States, insisted Friday that his country had the right to negotiate agreements outside of Mercosur.\n\n“Argentina does not accept the power to veto agreements that our country decides to negotiate,” the maverick economist said.\n\nBrazil is particularly concerned over Argentina and Uruguay’s moves to join a free trade agreement between Canada, Australia, the UK and nine other countries.\n\nBrazil fears that companies from third countries could use Argentina as a tariff-free back door into the vast Brazilian market, undercutting local producers.\n\nAnalysts say the standoff between Milei and Lula reflects their struggle for influence on the continent.\n\nIgnacio Bartesaghi, of the Institute of International Business at the Catholic University of Uruguay, told AFP that Milei’s challenge to Brazil’s natural leadership in the region was causing “enormous discomfort for Lula.”\n\nStay current - Follow FMT on WhatsApp, Google news and Telegram",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "巴西和阿根廷这两个重量级国家在Mercosur峰会上发生了争执，自Mercosur与欧盟签署了一项庞大的贸易协议后，这是该组织首次召开领导人会议。\n\n卢拉抨击阿根廷和乌拉圭试图与第三方国家单独进行双边贸易谈判，而不是作为集团进行谈判。”他在乌拉圭首都蒙得维的亚对其他领导人说，“红线正在被跨越。”\n\n面对盟友的单边主义做法，他说，拉丁美洲最大的经济体“别无选择”，只能“继续与第三方国家单独进行谈判。”\n\n他敲打着领导人的桌子，大声呼吁Mercosur成员国团结起来。“只有团结我们才会强大，分裂我们就会弱小，这是我们一直以来的教训。”他宣布。\n\nMercosur 于 1991 年由阿根廷、巴西、巴拉圭和乌拉圭建立，旨在创建一个主要无关税的贸易区。\n\n今年一月，这四个国家与欧盟签署了一项历时二十五年的贸易协议。\n\n作为该集团成员的玻利维亚并未参与该协议。\n\n在老左翼领导人卢拉与自由派人士米莱会面之前，两国之间的紧张局势已经酝酿。\n\n米莱在十月的总统选举中支持卢拉的极右翼对手博索纳罗，并称卢拉为‘贼’。\n\n对此，卢拉在本月第四次就职典礼上将米莱排除在嘉宾名单之外。",
+      "tags": [
+        "巴西",
+        "阿根廷"
+      ],
+      "entities": [
+        "巴西",
+        "阿根廷",
+        "Mercosur峰会"
+      ],
+      "detail_points": [
+        "巴西总统卢拉在Mercosur峰会上批评阿根廷和乌拉圭单独与第三方国家进行贸易谈判。",
+        "阿根廷总统米莱坚持其国家有权单独与其他国家签订贸易协议，不受Mercosur限制。",
+        "巴西担心阿根廷和乌拉圭加入加拿大等国的自由贸易协定可能损害其国内市场。",
+        "卢拉与米莱之间的分歧反映了他们在南美大陆影响力的争夺。"
+      ],
+      "direct_url": "https://www.freemalaysiatoday.com/category/business/2026/12/05/brazil-argentina-clash-on-trade-at-stormy-mercosur-summit",
+      "related_sources": [
+        {
+          "source_name": "FMT Business",
+          "url": "https://www.freemalaysiatoday.com/category/business/2026/12/05/brazil-argentina-clash-on-trade-at-stormy-mercosur-summit"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "e80921c7ba9f2c69"
+      ],
+      "local_image": "images/e80921c7ba9f2c69.jpg"
+    },
+    {
+      "id": "ebfe601e4c7a83be",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/05/stopover-town-big-hopes-sarawaks-lachau-eyes-a-boost-from-the-pan-borneo-highway/246062",
+      "source_id": "malaymail_my",
+      "source_name": "Malay Mail 国内政经",
+      "lang": "en",
+      "raw_title": "Stopover town, big hopes: Sarawak’s Lachau eyes a boost from the Pan Borneo Highway",
+      "raw_summary": "SRI AMAN, Dec 5 — Better access via the Pan Borneo Highway not only improves connectivity in Sarawak but could transform...",
+      "image_url": "https://www.malaymail.com/malaymail/uploads/images/2026/12/05/378139.webp",
+      "published_at": "2026-12-05T13:00:00+00:00",
+      "fetched_at": "2026-12-05T14:23:28.160363+00:00",
+      "category_hint": "political_gov",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "society",
+      "title": "拉查乌镇期待泛婆罗洲公路带来的经济机遇",
+      "summary": "拉查乌镇希望泛婆罗洲公路的建设能提升其经济地位。",
+      "importance": 3,
+      "tags_json": "[\"拉查乌镇\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.5,
+      "policy_flag": true,
+      "entities_json": "[\"拉查乌镇\"]",
+      "first_shown_date": null,
+      "body_text": "SRI AMAN, Dec 5 — Better access via the Pan Borneo Highway not only improves connectivity in Sarawak but could transform the economic landscape of small towns along its route, including Lachau Town in the Bukit Begunan state constituency.\n\nAhead of the 13th Sarawak State Election, residents hope the town’s strategic location will be fully leveraged to expand income-generating opportunities and stimulate the local economy.\n\nLocated about 140km from Kuching and 50km from Sri Aman, Lachau Town began developing in the early 1970s.\n\nThe town has long been a stopover drawing visitors with village produce, handicrafts, antiques and traditional products.\n\nA Bernama survey found that the provision of more trading space is among residents’ hopes for capitalising on visitor arrivals.\n\nSmall trader Caroline Beredai Abang, 46, hopes local authorities and the elected representative chosen in the 13th State Election will address the matter.\n\n“This area is usually livelier on weekends, as many visitors heading north stop to shop and take a break to eat,” she told Bernama during a recent interview.\n\nBeyond the economic growth potential, traders also hope for more conducive spaces to ensure existing businesses can continue to survive.\n\nAntique goods trader Liew Joo Toi, who has been doing business in Lachau Town for over 30 years, said customer numbers have dwindled compared with the past, affecting his income.\n\nHe hopes the local economy will continue to grow to ensure the survival of small businesses like his, and that the community’s traditional craftsmanship heritage is not forgotten.\n\nMeanwhile, Rubiah Langka, 54, from Kampung Lachau Jinggau, raised the issue of water supply, particularly during the dry season, which still requires serious attention.\n\n“Residents have long enjoyed electricity, but water supply still requires a solution to ensure the village community’s needs are no longer affected,” he said.\n\nBetween 2022 and 2026, various development initiatives have been and are being implemented in Bukit Begunan, including projects worth over RM370 million through the Sri Aman Development Agency, some of which involve the construction of road networks.\n\nThe incumbent for the seat, Datuk Mong Dagang, said in a recent interview with local media that 216 Rural Transformation Programme projects with an allocation of RM25 million have also been carried out, covering upgrades to gravity-fed water supply systems, village roads and longhouse infrastructure.\n\nEfforts to improve access to clean water are also being continued through the Rural Water Supply Project for the Pantu Area Phase Three, which is currently at the detailed engineering design stage and is expected to benefit residents of Lachau and several surrounding areas.\n\nThe Bukit Begunan state constituency will see a three-cornered contest between Gabungan Parti Sarawak candidate Mong, Jimmy Uding of Parti Bansa Dayak Sarawak and independent candidate Mohd Melintang Abdullah.\n\nA total of 14,743 registered voters are eligible to elect their representative for the seat, with early voting set for December 8 and polling day on December 12.\n\nGet the latest news on the 13th Sarawak State Election at https://",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "SRI AMAN，12月5日 — 通过泛婆罗洲公路获得更好的交通不仅能够改善沙捞越的连通性，还可能彻底改变沿途小城镇的经济格局，包括布吉特贝古纳州选区的拉查乌镇。\n\n在即将举行的第13届沙捞越州选举之前，居民们希望该镇的战略位置能够得到充分利用，以扩大收入来源的机会并刺激当地经济的发展。”\n\n拉查乌镇位于古晋约140公里处，距离Sri Aman约50公里，该镇自20世纪70年代初开始发展。”\n\n该镇长期以来一直是游客的中途停留点，吸引了游客前来购买村庄产品、手工艺品、古董和传统产品。”\n\nBernama的一项调查显示，居民们希望能够在游客到来时提供更多的交易空间。”\n\n46岁的当地小贩卡罗琳·伯德莱·阿邦希望在第13届州选举中当选的代表能够解决这个问题。”\n\n“这个地区在周末通常会更加热闹，因为很多前往北方的游客会停下来购物和休息用餐，”她在最近的一次采访中告诉 Bernama。\n\n除了经济增长的潜力，商人们还希望获得更有利的空间，以确保现有的企业能够继续生存下去。”\n\n经营拉查乌镇古董生意超过30年的李周陶表示，与过去相比，顾客数量有所减少，影响了他的收入。”\n\n他希望当地经济能够继续增长，以确保像他这样的小企业能够生存下去，并且不要忘记社区的传统工艺文化遗产。”\n\n与此同时，来自拉查乌 Jinggau 村的 54 岁居民 Rubiah Langka 提到了供水问题，特别是在旱季，这仍然需要得到重视。”\n\n“居民们已经享受了电力供应，但供水问题仍然需要解决，以确保村庄社区的需求不再受到影响。”",
+      "tags": [
+        "拉查乌镇"
+      ],
+      "entities": [
+        "拉查乌镇"
+      ],
+      "detail_points": [
+        "Lachau镇期待泛婆罗洲公路提升经济潜力，居民希望利用战略位置促进收入增长和刺激当地经济",
+        "Lachau镇已有约50年历史，是游客购物和休息的热门地点",
+        "2022-2026年间，Bukit Begunan地区实施了多项发展计划，包括超过3.7亿令吉的道路建设项目"
+      ],
+      "direct_url": "https://www.malaymail.com/news/malaysia/2026/12/05/stopover-town-big-hopes-sarawaks-lachau-eyes-a-boost-from-the-pan-borneo-highway/246062",
+      "related_sources": [
+        {
+          "source_name": "Malay Mail 国内政经",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/05/stopover-town-big-hopes-sarawaks-lachau-eyes-a-boost-from-the-pan-borneo-highway/246062"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "ebfe601e4c7a83be"
+      ],
+      "local_image": "images/ebfe601e4c7a83be.webp"
     },
     {
       "id": "84ebbc34895e9eea",
@@ -1264,28 +1243,33 @@
       "fetched_at": "2026-12-05T14:23:28.160363+00:00",
       "category_hint": "corp_credit",
       "processed": 1,
-      "processed_mode": "heuristic",
+      "processed_mode": "llm",
       "is_relevant": 1,
-      "category": "corp_credit",
-      "title": "Saudi Arabia cuts all oil prices to Asia for January 2027",
-      "summary": "Saudi state oil producer Aramco said on Saturday it had cut January prices for its flagship Arab Light crude for Asian buyers by US$1 a barrel…",
+      "category": "economy",
+      "title": "沙特阿拉伯下调亚洲地区1月原油价格",
+      "summary": "沙特阿美下调了1月阿拉伯轻质原油对亚洲买家的价格，较上月减少1美元/桶，降至区域基准价格的8美元折扣。",
       "importance": 3,
-      "tags_json": "[\"信用与银行\"]",
-      "shock_level": "low",
+      "tags_json": "[\"沙特阿美\", \"阿拉伯轻质原油\"]",
+      "shock_level": "medium",
       "sentiment": "neutral",
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.3,
       "policy_flag": false,
-      "entities_json": "[]",
+      "entities_json": "[\"沙特阿美\", \"阿拉伯轻质原油\", \"亚洲买家\"]",
       "first_shown_date": null,
       "body_text": "State producer Saudi Aramco lowered the January price for its flagship Arab Light crude for buyers in Asia by US$1 a barrel to a discount of US$8 to the regional benchmark, according to a price list released by the producer on Saturday.\n\nTraders and refiners had expected a US$5 decrease from December, according to a Bloomberg survey.\n\nProducers are still reacting to markets that have been upended by the Middle East war sparked after the US and Israel attacked Iran nine months ago. Crude and fuel prices surged after Iranian attacks nearly closed the Strait of Hormuz, interrupting the flow of as much as 20% of global oil and gas supplies.\n\nStill, Brent prices dropped nearly 20% in November to about US$95 a barrel as Gulf countries like Saudi Arabia and the United Arab Emirates began pushing increasing amounts of oil out of the region. With exports nearing prewar levels, crude markets flipped to a surplus in October for the first time since the start of the war, bringing down prices for crude and fuels.\n\nSaudi Arabia also cut all crude prices to Northwest Europe and the Mediterranean by US$1 a barrel for January, and left all prices to North America unchanged, according to the price list.\n\nThe kingdom has also restored much of the volume flowing through its East-West pipeline after it was damaged by an attack, allowing it to also export oil from the Red Sea.\n\nThe world’s largest oil exporter has been selling crude via tenders, spot offers and ship-to-ship transfers over the last several months — a slew of unprecedented steps as it tries to boost sales to Asia and claw back market share.\n\nThe recovery in flows from the region is keeping Asia, the main market for Gulf oil, relatively well supplied. That’s also reduced the profit refiners can earn from turning the region’s crude into products like gasoline and diesel, forcing producers to trim their official prices to remain competitive.\n\nThe extra supply may go into strategic reserves of crude and fuel in consuming nations, which played a vital role in maintaining supplies of products like jet fuel in the initial months of the Middle East war.\n\nAt a virtual meeting on Nov 29, OPEC+, the producers’ group led by Saudi Arabia and Russia, postponed to next year decisions on recognized levels of members’ capacity and any updates to production levels.\n\nStay current - Follow FMT on WhatsApp, Google news and Telegram",
       "summary_basis": "fulltext",
       "detail_zh": "",
       "resolved_url": "",
-      "body_zh": "",
+      "body_zh": "沙特阿拉伯国家石油公司（沙特阿美）下调了其旗舰产品阿拉伯轻质原油1月份在亚洲地区的售价，每桶下调1美元，较区域基准油价折让8美元，据该公司周六发布的价格列表显示。\n\n据彭博社调查，交易商和炼油商预计12月份的价格将下调5美元。\n\n生产商仍在应对中东战争引发的市场动荡，这场战争始于美国和以色列九个月前对伊朗的袭击。伊朗的袭击几乎关闭了霍尔木兹海峡，中断了全球约20%的石油和天然气供应，导致原油和燃料价格飙升。\n\n然而，布伦特原油价格在11月几乎下跌了20%，降至约每桶95美元，因为包括沙特阿拉伯和阿拉伯联合酋长国在内的海湾国家开始向该地区出口越来越多的石油。随着出口量接近战前水平，原油市场在10月首次出现供应过剩，导致原油和燃料价格下跌。\n\n沙特阿拉伯还将所有1月份向西北欧和地中海的原油价格下调1美元，而所有向北美地区的原油价格保持不变，据价格列表显示。\n\n该王国还修复了其东西输油管道的部分受损部分，使其能够从红海出口石油。\n\n全球最大石油出口国最近几个月通过招标、现货交易和船对船转运等方式出售原油——这是一系列前所未有的举措，旨在增加对亚洲的销售并夺回市场份额。\n\n该地区的供应量恢复使得亚洲，作为海湾石油的主要市场，相对供应充足。这也减少了炼油厂将该地区原油转化为汽油和柴油等产品所能获得的利润，促使生产商降低官方价格以保持竞争力。\n\n额外的供应可能进入消费国的战略原油和燃料储备，在中东战争初期几个月中，这些储备在维持航空燃料等产品的供应方面发挥了关键作用。\n\n11月29日，欧佩克+（由沙特阿拉伯和俄罗斯领导的生产国集团）在一次虚拟会议上推迟了关于成员国产能认定水平和任何产量更新的决定，直至明年。\n\n请保持关注 - 请在WhatsApp、Google新闻和Telegram上关注FMT。",
       "tags": [
-        "信用与银行"
+        "沙特阿美",
+        "阿拉伯轻质原油"
       ],
-      "entities": [],
+      "entities": [
+        "沙特阿美",
+        "阿拉伯轻质原油",
+        "亚洲买家"
+      ],
       "detail_points": [],
       "direct_url": "https://www.freemalaysiatoday.com/category/business/2026/12/05/saudi-arabia-cuts-all-oil-prices-to-asia-for-january-2027",
       "related_sources": [
@@ -1301,104 +1285,382 @@
       "local_image": "images/84ebbc34895e9eea.webp"
     },
     {
-      "id": "2054b6d05e98ecd4",
-      "url": "https://www.malaymail.com/news/money/2026/12/05/batik-air-adds-four-subang-routes-to-miri-sibu-bali-and-trichy/246091",
-      "source_id": "malaymail_money",
-      "source_name": "Malay Mail 财经",
+      "id": "27785793d184d336",
+      "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/05/no-resit-for-spm-history-paper-2",
+      "source_id": "fmt_nation",
+      "source_name": "FMT Nation",
       "lang": "en",
-      "raw_title": "Batik Air adds four Subang routes to Miri, Sibu, Bali and Trichy",
-      "raw_summary": "KUALA LUMPUR, Dec 5 — Batik Air is strengthening its network from Sultan Abdul Aziz Shah Airport (Subang) with new domes...",
-      "image_url": "https://www.malaymail.com/malaymail/uploads/images/2026/12/05/378177.webp",
-      "published_at": "2026-12-05T08:50:00+00:00",
+      "raw_title": "No resit for SPM History Paper 2",
+      "raw_summary": "The examinations board says an assessment found that the paper had not been leaked.",
+      "image_url": "https://media.freemalaysiatoday.com/wp-content/uploads/2025/01/ff319e0b-spm-bernama-020125-1.webp",
+      "published_at": "2026-12-05T09:23:00+00:00",
       "fetched_at": "2026-12-05T14:23:28.160363+00:00",
-      "category_hint": "macro_market",
+      "category_hint": "political_gov",
       "processed": 1,
-      "processed_mode": "heuristic",
+      "processed_mode": "llm",
       "is_relevant": 1,
-      "category": "macro_market",
-      "title": "Batik Air adds four Subang routes to Miri, Sibu, Bali and Trichy",
-      "summary": "KUALA LUMPUR, Dec 5 — Batik Air is strengthening its network from Sultan Abdul Aziz Shah Airport (Subang) with new domes...",
+      "category": "society",
+      "title": "SPM历史科目不设补考",
+      "summary": "SPM考试委员会宣布，因试卷泄露，考生需补考数学、历史、生物和商业四门科目，另外三门科目考试时间推迟。",
       "importance": 3,
-      "tags_json": "[\"宏观与摩擦\"]",
-      "shock_level": "low",
+      "tags_json": "[\"SPM考试委员会\", \"考生\"]",
+      "shock_level": "medium",
       "sentiment": "neutral",
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.3,
       "policy_flag": false,
-      "entities_json": "[]",
+      "entities_json": "[\"SPM考试委员会\", \"考生\", \"试卷泄露\"]",
       "first_shown_date": null,
-      "body_text": "KUALA LUMPUR, Dec 5 — Batik Air is strengthening its network from Sultan Abdul Aziz Shah Airport (Subang) with new domestic and international routes, with direct services to Miri and Sibu in Sarawak, Bali in Indonesia, and Trichy in India.\n\nChief executive officer Datuk Chandran Rama Muthy said the expansion reflects the airline’s confidence in Subang’s potential and its commitment to supporting the airport’s transformation under the Subang Airport Regeneration Plan.\n\n“Subang holds tremendous potential to become an important aviation gateway for the Klang Valley. As the regeneration plan progresses, we see an opportunity to build a stronger network that connects people to the destinations they travel to for business, family, leisure and new opportunities,” he said in a statement today.\n\nThe Subang-Bali service commenced on December 4, operating four times weekly, while flights to Miri and Sibu began on December 1, each thrice weekly.\n\nIts December 16 Subang-Trichy service will provide a direct connection to southern India.\n\nThe airline will continue expanding services to improve options and conveniences for Klang Valley residents, Chandran said.\n\nTourism Malaysia Director-General Mohd Amirul Rizal Abdul Rahim said this will enhance Malaysia’s regional and international air connectivity, support tourism and create business opportunities for local industry players.\n\nThe direct Bali-Subang route is an additional gateway for travellers to explore Malaysia’s cultural heritage, attractions and culinary offerings.\n\nThe new routes also complement Malaysia’s tourism ambitions under Visit Malaysia 2026-2027, with improved connectivity to facilitate arrivals and strengthen the country’s position as a preferred regional destination.\n\nMore than 8.4 million passengers flew Batik Air in 2025 versus 6.6 million in 2024, and 4.5 million in 2023.\n\nThe airline operates a network of over 60 destinations across 21 countries, with 1,400 weekly flights. — Bernama",
+      "body_text": "“Candidates are advised to remain calm, continue preparing and sit for their examinations as scheduled,” it said in a Threads post today.\n\nOn Wednesday, the board announced that SPM candidates would have to resit five papers involving four subjects – Mathematics, History, Biology, and Business – following the leak.\n\nMeanwhile, three more examination papers involving Science and Physics subjects have been postponed, with the resits and rescheduling scheduled to take place between Jan 11 and 21.\n\nThe board said that, like other examination bodies around the world, it had procedures in place to detect irregularities and instances of candidates failing to follow examination rules.\n\n“Any such issues will be addressed as early as the marking stage. Fairness will be upheld,” it said.\n\nThree men detained to assist with the investigation into the papers leak have had their remand extended by another three days until Dec 8.\n\nStay current - Follow FMT on WhatsApp, Google news and Telegram",
       "summary_basis": "fulltext",
       "detail_zh": "",
       "resolved_url": "",
-      "body_zh": "",
+      "body_zh": "“我们建议考生保持冷静，继续准备并按计划参加考试，”该委员会今天在Threads帖子中表示。\n\n周三，该委员会宣布，由于试卷泄露，SPM考生需要重考涉及四门科目的五张试卷——数学、历史、生物和商业。”\n\n与此同时，涉及科学和物理科目的三张试卷已被推迟，重考和重新安排将在1月11日至21日之间进行。”\n\n该委员会表示，像世界上其他考试机构一样，他们有程序来检测异常情况和考生未遵守考试规则的情况。”\n\n“任何此类问题将在评分阶段得到解决。我们将确保公平性，”该委员会表示。”\n\n因试卷泄露事件被捕的三名男子的拘留期限已延长三天，直至12月8日，以协助调查。",
       "tags": [
-        "宏观与摩擦"
+        "SPM考试委员会",
+        "考生"
       ],
-      "entities": [],
-      "detail_points": [],
-      "direct_url": "https://www.malaymail.com/news/money/2026/12/05/batik-air-adds-four-subang-routes-to-miri-sibu-bali-and-trichy/246091",
+      "entities": [
+        "SPM考试委员会",
+        "考生",
+        "试卷泄露"
+      ],
+      "detail_points": [
+        "SPM历史科目不设补考，考生需按计划参加考试",
+        "因试卷泄露，SPM考生需重考数学、历史等五门科目中的四门",
+        "科学和物理科目考试推迟至1月11日至21日进行"
+      ],
+      "direct_url": "https://www.freemalaysiatoday.com/category/nation/2026/12/05/no-resit-for-spm-history-paper-2",
       "related_sources": [
         {
-          "source_name": "Malay Mail 财经",
-          "url": "https://www.malaymail.com/news/money/2026/12/05/batik-air-adds-four-subang-routes-to-miri-sibu-bali-and-trichy/246091"
+          "source_name": "FMT Nation",
+          "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/05/no-resit-for-spm-history-paper-2"
         }
       ],
       "source_count": 1,
       "merged_ids": [
-        "2054b6d05e98ecd4"
+        "27785793d184d336"
       ],
-      "local_image": "images/2054b6d05e98ecd4.webp"
+      "local_image": "images/27785793d184d336.webp"
     },
     {
-      "id": "9f2bd7781627a26d",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR2Rhc3dLOUpMYVkxV2t1VWtnSzV0MEREdGFQYkxzNk9VMHlqUk1vMk9XZjFBS0ptd2RlU284RHcya1dFcmxDSVNYdVhSTnppQ2lCTm4xNE1iN1FWTVFMQ2s2ZElISk9ab2NmeEdHOGR0WWNTLXN0ZVpKN3NaVmhQNVAyMHhXa1FOMzVOZENVTDZXY3J2bGxEYVZUR0xSaXhmUzh5bUpWMHhSWDA?oc=5",
+      "id": "799e669c53ca3050",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1NX0lNZTU4RzJjTFVGY05CTzQyLUdWS29fcGVTTC1jcjhVM2JjcjRTaWtQekNGUkFYUjFPRkxCcG9nekZQeXBfdFhkM3hOVFd2?oc=5",
       "source_id": "gnews_en_credit",
-      "source_name": "Upstream Online",
+      "source_name": "The Edge Malaysia",
       "lang": "en",
-      "raw_title": "Petronas and Sembcorp Industries collaborate on energy security, agree to trade LNG cargoes",
+      "raw_title": "Sembcorp-PETRONAS collaboration to strengthen Singapore's gas supply",
       "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-05T07:02:27+00:00",
+      "image_url": "https://www.bing.com/th?id=ONUT.NK-NaWT2bN9CCSFN2vtQnA&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-05T02:28:41+00:00",
       "fetched_at": "2026-12-05T14:23:28.160363+00:00",
       "category_hint": "corp_credit",
       "processed": 1,
-      "processed_mode": "heuristic",
+      "processed_mode": "llm",
       "is_relevant": 1,
-      "category": "corp_credit",
-      "title": "Petronas and Sembcorp Industries collaborate on energy security…",
-      "summary": "【公司信用、银行坏账与治理】来自 Upstream Online 的定向监测线索：涉及 Petronas/能源，点击可直达原文核查细节。",
+      "category": "economy",
+      "title": "Sembcorp与PETRONAS合作加强新加坡天然气供应",
+      "summary": "Sembcorp与PETRONAS合作，旨在加强新加坡的天然气供应。",
       "importance": 3,
-      "tags_json": "[\"Petronas/能源\"]",
-      "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
+      "tags_json": "[\"Sembcorp\", \"PETRONAS\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.4,
       "policy_flag": false,
-      "entities_json": "[\"Petronas/能源\"]",
+      "entities_json": "[\"Sembcorp\", \"PETRONAS\", \"新加坡天然气供应\"]",
       "first_shown_date": null,
-      "body_text": "",
-      "summary_basis": "snippet",
+      "body_text": "SINGAPORE, Dec 5 (Bernama) -- Sembcorp Industries Ltd has partnered Petroliam Nasional Bhd (Petronas) to strengthen security and resilience of gas supply to Singapore, building on the long-standing energy ties between Malaysia and Singapore.\n\nIn a statement, energy and urban solutions provider Sembcorp said the collaboration is supported by a master sale and purchase agreement (MSPA) for liquefied natural gas (LNG) signed between Sembcorp Fuels (Singapore) Pte Ltd and Petronas LNG Ltd.\n\n\"The MSPA sets out the general terms under which the two companies may trade LNG cargoes with each other.\n\n\"This framework also enables regional energy cooperation during unforeseen supply disruptions, subject to Petronas' flexibility to manage its portfolio and ensuring Malaysia's national energy interests remain fully protected,\" it said on Friday.\n\nPetronas began supplying natural gas to Singapore by pipeline in 1992 with the first deliveries of Malaysian gas to Senoko Power Station, which Senoko Energy owns today, and in which Sembcorp holds a 50 per cent stake.",
+      "summary_basis": "fulltext",
       "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
+      "resolved_url": "https://www.bernama.com/en/news.php?id=2644013",
+      "body_zh": "新加坡，2022年12月5日（Bernama）——Sembcorp Industries Ltd 已与Petronam Nasional Bhd（Petronas）合作，加强新加坡的天然气供应安全和韧性，这建立在马来西亚与新加坡长期能源合作关系的基础上。\n\n在一份声明中，能源和城市解决方案提供商Sembcorp表示，该合作得到了Sembcorp Fuels（新加坡）私人有限公司与Petronas LNG Ltd签署的液化天然气（LNG）主销售和购买协议（MSPA）的支持。\n\n\"该MSPA列出了两家公司之间可能进行LNG货物交易的一般条款。\"\n\n\"该框架还允许在未预见的供应中断期间进行区域能源合作，前提是Petronas能够灵活管理其投资组合，并确保马来西亚的国家能源利益得到充分保护，\"它在周五表示。\n\nPetronas于1992年开始通过管道向新加坡供应天然气，当时向Senoko Power Station（Senoko Energy 今天拥有该电站，并持有50%的股份）输送了首批马来西亚天然气。",
       "tags": [
-        "Petronas/能源"
+        "Sembcorp",
+        "PETRONAS"
       ],
       "entities": [
-        "Petronas/能源"
+        "Sembcorp",
+        "PETRONAS",
+        "新加坡天然气供应"
       ],
-      "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR2Rhc3dLOUpMYVkxV2t1VWtnSzV0MEREdGFQYkxzNk9VMHlqUk1vMk9XZjFBS0ptd2RlU284RHcya1dFcmxDSVNYdVhSTnppQ2lCTm4xNE1iN1FWTVFMQ2s2ZElISk9ab2NmeEdHOGR0WWNTLXN0ZVpKN3NaVmhQNVAyMHhXa1FOMzVOZENVTDZXY3J2bGxEYVZUR0xSaXhmUzh5bUpWMHhSWDA?oc=5",
+      "detail_points": [
+        "Sembcorp与Petronas合作加强新加坡天然气供应，签署LNG销售协议以增强能源安全与韧性。",
+        "协议支持双方在未预见的供应中断期间进行区域能源合作。",
+        "Sembcorp持有Senoko Energy 50%股权。",
+        "合作基于长期的马新能源关系。"
+      ],
+      "direct_url": "https://www.bernama.com/en/news.php?id=2644013",
       "related_sources": [
+        {
+          "source_name": "The Edge Malaysia",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1NX0lNZTU4RzJjTFVGY05CTzQyLUdWS29fcGVTTC1jcjhVM2JjcjRTaWtQekNGUkFYUjFPRkxCcG9nekZQeXBfdFhkM3hOVFd2?oc=5"
+        },
         {
           "source_name": "Upstream Online",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR2Rhc3dLOUpMYVkxV2t1VWtnSzV0MEREdGFQYkxzNk9VMHlqUk1vMk9XZjFBS0ptd2RlU284RHcya1dFcmxDSVNYdVhSTnppQ2lCTm4xNE1iN1FWTVFMQ2s2ZElISk9ab2NmeEdHOGR0WWNTLXN0ZVpKN3NaVmhQNVAyMHhXa1FOMzVOZENVTDZXY3J2bGxEYVZUR0xSaXhmUzh5bUpWMHhSWDA?oc=5"
         }
       ],
-      "source_count": 1,
+      "source_count": 2,
       "merged_ids": [
+        "799e669c53ca3050",
         "9f2bd7781627a26d"
       ],
-      "local_image": ""
+      "local_image": "images/799e669c53ca3050.jpg"
+    },
+    {
+      "id": "4c82dc4b6a700915",
+      "url": "https://www.channelnewsasia.com/singapore/singapore-malaysia-maritime-boundary-dispute-leaders-retreat-6604236",
+      "source_id": "bing_trade",
+      "source_name": "CNA",
+      "lang": "en",
+      "raw_title": "Singapore, Malaysia ink supplementary agreement to update Johor Strait maritime boundary coordinates",
+      "raw_summary": "The new agreement does not alter the countries’ maritime boundary, says Singapore’s Ministry of Foreign Affairs.",
+      "image_url": "https://www.bing.com/th?id=ONUT.huKrnvAgTXTx3Fs7QIDCQw&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-05T02:19:00+00:00",
+      "fetched_at": "2026-12-05T14:41:46.061305+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "diplomacy",
+      "title": "新加坡与马来西亚签署补充协议更新柔佛海峡海上边界坐标",
+      "summary": "新加坡与马来西亚签署补充协议，更新柔佛海峡海上边界坐标，但不改变两国海上边界。",
+      "importance": 3,
+      "tags_json": "[\"新加坡\", \"马来西亚\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"新加坡\", \"马来西亚\", \"柔佛海峡\"]",
+      "first_shown_date": null,
+      "body_text": "The new agreement does not alter the countries’ maritime boundary, says Singapore’s Ministry of Foreign Affairs.\n\nThe foreign ministers of Singapore and Malaysia, Vivian Balakrishnan (second from left) and Mohamad Hasan (third from left), exchange a supplementary agreement to update the Johor Strait maritime boundary coordinates, in Ipoh, Malaysia, Dec 5, 2026. (Photo: CNA/Fadza Ishak)\n\nThis audio is generated by an AI tool.\n\nIPOH, Perak: Singapore and Malaysia exchanged a supplementary agreement on Saturday (Dec 5) to refresh their maritime boundary coordinates using an international geographical reference system.\n\n“This enables both countries to determine the location of the existing boundary based on a modern geographical reference system,” Singapore’s Ministry of Foreign Affairs (MFA) said in a statement on Saturday.\n\n“The Supplementary Agreement does not alter the boundary agreed upon in the 1995 Agreement.”\n\nThe 1995 agreement precisely defined the countries’ international boundary in the Johor Strait using 72 geographical coordinates specified in the Revised Kertau Datum, a mapping system established in the late 1960s.\n\nCNA Games Guess Word Crack the word, one row at a time Buzzword Create words using the given letters Mini Sudoku Tiny puzzle, mighty brain teaser Mini Crossword Small grid, big challenge Word Search Spot as many words as you can Show More Show Less This agreement was in turn signed in accordance with a 1927 agreement that established the boundary between the territorial waters of the Settlement of Singapore and the State of Johore.\n\nThe latest supplementary agreement updates the boundary’s geographical coordinates to the World Geodetic System 1984 (ITRF2020 @ 2025.1521) Datum, a global positioning system used in worldwide mapping.\n\nIt is part of efforts to address an outstanding bilateral matter involving maritime boundaries.\n\nThe maritime boundary update was among a number of bilateral initiatives announced on Saturday at the 13th Malaysia-Singapore Leaders’ Retreat held in Ipoh.\n\nMalaysian Prime Minister Anwar Ibrahim and Singapore Prime Minister Lawrence Wong also witnessed the exchange of bilateral agreements on nuclear safety as well as youth and sports cooperation.\n\nThe latest agreement comes after a joint technical working group, established by the two countries in November 2021, sought to update the geographical coordinates using the newer system.\n\nThe supplementary agreement will enter into force on the 90th day after the date of signature, MFA said.\n\n“The validity of existing agreements, arrangements or instruments in which the two countries have referred to or agreed to use the Revised Kertau Datum coordinates, or the rights and obligations arising from them, will not be affected,” it added.\n\n“The Supplementary Agreement reflects the close cooperation between Singapore and Malaysia in addressing boundary-related matters through dialogue and technical discussions.”\n\nSpeaking at a press conference following the exchange of the supplementary agreement, Mr Wong said maritime delimitation was a “complex exercise”, whether involving areas off the western side of Tuas or Pedra Branca , and that discussions on the ou",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "新加坡外交部表示，新的协议并未改变两国的海上边界。\n\n2026年12月5日，在马来西亚Ipoh，新加坡和马来西亚的外交部长维文·巴拉 Krishnan（左二）和莫哈末·哈桑（左三）交换了一份补充协议，以更新柔佛海峡的海上边界坐标。（图片来源：CNA/Fadza Ishak）\n\n这段音频是由AI工具生成的。\n\nIpoh, Perak：2026年12月5日，新加坡和马来西亚交换了一份补充协议，以使用国际地理参考系统更新两国的海上边界坐标。\n\n新加坡外交部在一份声明中表示：‘这使得两国能够基于现代地理参考系统确定现有边界的地理位置。’\n\n‘补充协议并未改变1995年协议中确定的边界。’\n\n1995年的协议使用了1960年代末建立的修订科尔陶大地坐标系中的72个地理坐标，精确定义了柔佛海峡两国的国际边界。\n\n该协议根据1927年的协议签署，该协议界定了新加坡殖民地领海边界与柔佛州领海边界的界限。\n\n最新的补充协议将边界地理坐标更新为1984年全球大地坐标系统（ITRF2020 @ 2025.1521）坐标系，这是一种全球定位系统，用于全球地图绘制。\n\n这是解决双边海上边界问题努力的一部分。\n\n此次海上边界的更新是周六在第八届马来西亚-新加坡领导人会晤上宣布的多项双边倡议之一，该会晤在伊波举行。\n\n马来西亚总理安瓦尔·易卜拉欣和新加坡总理 Lawrence Wong 还见证了核安全、青年和体育合作双边协议的交换。",
+      "tags": [
+        "新加坡",
+        "马来西亚"
+      ],
+      "entities": [
+        "新加坡",
+        "马来西亚",
+        "柔佛海峡"
+      ],
+      "detail_points": [
+        "新加坡与马来西亚签署补充协议更新柔佛海峡海上边界坐标。",
+        "协议使用现代地理参考系统，但不改变1995年协议确定的边界。",
+        "更新边界坐标至全球定位系统WGS 1984。",
+        "协议旨在解决双边海上边界问题。"
+      ],
+      "direct_url": "https://www.channelnewsasia.com/singapore/singapore-malaysia-maritime-boundary-dispute-leaders-retreat-6604236",
+      "related_sources": [
+        {
+          "source_name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/singapore-malaysia-maritime-boundary-dispute-leaders-retreat-6604236"
+        },
+        {
+          "source_name": "东盟头条",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5tUHo4Rkc0SkVsdkxwWC1HMnFuZ2RqdE9XZGUxYVM3OExtVjlXSlRZN055aGlCT1JsVGZxR0V5cHY4R2ZTbHU2YjlMVQ?oc=5"
+        },
+        {
+          "source_name": "The Straits Times",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQjI0VXlIRkJNNVJtTFhxVnZUeWdQejBUaTE0a1UwWS0wbWZQLXg1RXU4YkRZLTdZOXFfVmJadVZYNDZlWTFtNm8wNGpMMS1kTi1HVmZuTGZVdXhtNGNsaHdpUUJuNHdUWTl4cTBTbXBQRjc5OHd0dE1meG8tSzMxQ0xoTDZrQXZtSHJfcGVvUjRyWm12ZzVMd3B0WDZUVU1ZODZxOU9JT3RsendzQ0JHSTVjQlFfX2JoMnVIUTIxYW1tTnJ3VUpVLWRn?oc=5"
+        },
+        {
+          "source_name": "The Malaysian Reserve",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNUhlYkU1YzlSQWVmZDVtWXRRVkdUcHp5UlZydjd2WGswb0JicEtYY1MwMFctYTZUZDZ4djlXYUFVNEtaTFYxdFc1NmxFRWNhdm1UZ1BxemYyOGFmejhtUngySkpfcWFjMUpiRVZ0QVQ1TExacmsxa2NMNS1MbHREYnBoeGNLNjIyaFZxek8zbHR1OTNHam9CR3M4QmVmWG1rMEFjZGYyMmV2TllTR2pNb0hrY3NtZ1VWdHVSTQ?oc=5"
+        },
+        {
+          "source_name": "Malay Mail",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVVRBTjRxdTAtQXhkR3JxZ2VweVpKdVEtOXI1ODAtaVczczhiVGFpNW50TTVOUEtCMEgxRWp6NUUzallzTjdwSHdDOGE0Wi1Uc1JEaE5DT2xpeVFrejlhNEtpaUt3aEhhRmZuWmF5elZsQjRPRVVJQ3IydVZrRzJmUG1aYjFoQ0pKZHM5YmpnN3FxUVp6djFfb2tFSm9mNXAteGp1WGthMEN4YTFZSjAzd1BfU1NrcXlpVUc3Qmk2cExxZl95b0RNejVNdlY0NUhmeC1SZGROQjg5c2QtY2FxeGhR0gHnAUFVX3lxTFBoOW94b0JIbFIyMklyaE1NaUV6RlhaRWpwdktjMWxOT0liN2xwVHYxUmNLYUVUV3FEd3p3UDJiNF9WWW45THBuakxtUVJ6TFRkMmZQN3VXRGtLTDIyRnFRN29jVHduUGhDY0hfeFhURVh6VFUyRkZWWkxZVWwzZGZvNTh2YkhtWUJxY3RSM25FeVFOLVQwdUZxUmxISFFLYTdZY0pLeC1ScUkyNDVVc1RzSjM4bmgyejR2UmlMTFJ1Vk5Nd0x2NUt1M1h6d2ZaZ2Y4UmZuR1IzNVBDY1dyNkl6SmVlMXdoVQ?oc=5"
+        }
+      ],
+      "source_count": 5,
+      "merged_ids": [
+        "4c82dc4b6a700915",
+        "35aa01eb9b77a18d",
+        "3e2b2d1f8bc9bdf6",
+        "d70a7ab25fc3b59f",
+        "9b023374b9b6f482"
+      ],
+      "local_image": "images/4c82dc4b6a700915.jpg"
+    },
+    {
+      "id": "487799911e185132",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/05/singapore-and-malaysia-to-deepen-ties-through-trust-and-goodwill-says-s039pore-foreign-minister-vivian-balakrishnan",
+      "source_id": "bing_trade",
+      "source_name": "The Star",
+      "lang": "en",
+      "raw_title": "Singapore and Malaysia to deepen ties through trust and goodwill, says S'pore Foreign Minister Vivian Balakrishnan.",
+      "raw_summary": "Singapore and Malaysia will continue to build on mutual trust and goodwill to deepen bilateral ties and address outstanding issues constructively, said Singapore Foreign Minister Dr Vivian ...",
+      "image_url": "https://www.bing.com/th?id=ONUT.WqYsfIAQ1nluAJY_GtyvLw&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-04T22:10:00+00:00",
+      "fetched_at": "2026-12-05T14:41:46.061305+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "diplomacy",
+      "title": "新加坡外长表示将深化马新关系",
+      "summary": "新加坡外长表示，新加坡和马来西亚将继续建立互信，深化双边关系并解决遗留问题。",
+      "importance": 3,
+      "tags_json": "[\"新加坡\", \"马来西亚\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.7,
+      "policy_flag": true,
+      "entities_json": "[\"新加坡\", \"马来西亚\", \"新加坡外长\"]",
+      "first_shown_date": null,
+      "body_text": "SINGAPORE (Bernama): Singapore and Malaysia will continue to build on mutual trust and goodwill to deepen bilateral ties and address outstanding issues constructively, said Singapore Foreign Minister Dr Vivian Balakrishnan.\n\nHe said the two countries, as close neighbours with intertwined histories, could achieve greater progress through sustained cooperation.\n\n\"We will continue to build on the trust and goodwill between our two countries, address outstanding issues constructively and work closely with Malaysia as Singapore assumes the Asean Chairmanship in 2027,\" he said in his Facebook post on Saturday.\n\nBalakrishnan was among the ministers attending the 13th Malaysia-Singapore Annual Leaders' Retreat (ALR) held in Ipoh, Perak, and co-chaired by Malaysian Prime Minister Datuk Seri Anwar Ibrahim and his Singaporean counterpart Lawrence Wong.\n\nDuring the two-day retreat, the two premiers reviewed progress on the Johor-Singapore Special Economic Zone (JS-SEZ), enhanced cross-border connectivity, including the Johor Bahru-Singapore Rapid Transit System (RTS) Link, and initiatives to strengthen energy resilience.\n\nBoth leaders also witnessed the exchange of a Supplementary Agreement to the 1927 Straits Settlements and Johore Territorial Waters Agreement, aimed at precisely delimiting the territorial waters boundary between Malaysia and Singapore.\n\nThe agreement was exchanged by Balakrishnan and his Malaysian counterpart, Datuk Seri Mohamad Hasan. -- BERNAMA\n\nNote : API is calculated based on 24hr running average of the most dominant parameter.\n\nSource: Department of Environment, Malaysia",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "新加坡（Bernama）：新加坡和马来西亚将继续在互信和善意的基础上深化双边关系，并通过建设性的方式解决遗留问题。新加坡外交部长维文·巴拉克里希南博士表示。\n\n他表示，作为有着紧密历史联系的近邻，两国可以通过持续的合作取得更大的进展。\n\n\"我们将继续在两国之间建立信任和善意，建设性地解决遗留问题，并在新加坡担任2027年东盟轮值主席国期间与马来西亚密切合作，\"他在周六发布的Facebook帖子中说。\n\n巴拉克里希南与马来西亚总理安瓦尔·易卜拉欣和新加坡同行拉文·吴共同主持了在霹雳州怡保举行的第13届新加坡—马来西亚年度领导人退修会（ALR）。\n\n在为期两天的退修会上，两位总理回顾了柔佛—新加坡经济特区（JS-SEZ）的进展情况，加强了跨境互联互通，包括柔佛巴鲁—新加坡快速交通系统（RTS）连接，并推出了增强能源韧性的举措。\n\n两位领导人还见证了1927年海峡殖民地和柔佛领海协议补充协议的签署，旨在精确划定马来西亚和新加坡之间的领海边界。\n\n巴拉 Krishnan 和他的马来西亚同行慕哈末哈山交换了协议。-- BERNAMA\n\n注：API 是基于 24 小时运行平均值计算的最主导参数得出的。\n\n来源：马来西亚环境部",
+      "tags": [
+        "新加坡",
+        "马来西亚"
+      ],
+      "entities": [
+        "新加坡",
+        "马来西亚",
+        "新加坡外长"
+      ],
+      "detail_points": [
+        "新加坡外长表示将深化马新关系，继续加强信任与合作。",
+        "两国将在2027年东盟轮值主席国期间深化合作。",
+        "双方回顾了柔佛—新加坡经济特区进展及跨境连接项目。",
+        "签署了更新1927年海峡殖民地与柔佛领海边界协议。"
+      ],
+      "direct_url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/05/singapore-and-malaysia-to-deepen-ties-through-trust-and-goodwill-says-s039pore-foreign-minister-vivian-balakrishnan",
+      "related_sources": [
+        {
+          "source_name": "The Star",
+          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/05/singapore-and-malaysia-to-deepen-ties-through-trust-and-goodwill-says-s039pore-foreign-minister-vivian-balakrishnan"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "487799911e185132",
+        "ac15a2599d8acc2a"
+      ],
+      "local_image": "images/487799911e185132.jpg"
+    },
+    {
+      "id": "2a134b448c661929",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/05/temples-festivals-tamil-classes-how-sarawaks-5100-indians-keep-their-heritage-alive/246033",
+      "source_id": "malaymail_my",
+      "source_name": "Malay Mail 国内政经",
+      "lang": "en",
+      "raw_title": "Temples, festivals, Tamil classes: How Sarawak’s 5,100 Indians keep their heritage alive",
+      "raw_summary": "KUCHING, Dec 5 — Despite numbering just 5,100 in a state of 2.54 million people, Sarawak’s Indian community continues to...",
+      "image_url": "https://www.malaymail.com/malaymail/uploads/images/2026/12/05/378094.webp",
+      "published_at": "2026-12-05T13:00:00+00:00",
+      "fetched_at": "2026-12-05T14:23:28.160363+00:00",
+      "category_hint": "political_gov",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "culture",
+      "title": "沙捞越印裔如何保持文化遗产",
+      "summary": "沙捞越印裔如何保持文化遗产，具体细节与最新进展请查阅原文报道。",
+      "importance": 3,
+      "tags_json": "[\"沙捞越\", \"印度社区\"]",
+      "shock_level": "low",
+      "sentiment": "positive",
+      "sentiment_score": 0.5,
+      "policy_flag": false,
+      "entities_json": "[\"沙捞越\", \"印度社区\", \"文化遗产\"]",
+      "first_shown_date": null,
+      "body_text": "KUCHING, Dec 5 — Despite numbering just 5,100 in a state of 2.54 million people, Sarawak’s Indian community continues to preserve its cultural heritage while embracing growing socio-economic and educational opportunities.\n\nAccording to the Department of Statistics Malaysia, Indians make up about 0.2 per cent of Sarawak’s population as of 2026, with most residing in Kuching and smaller communities in Miri and Sibu.\n\nFor third-generation Sarawakian V. Sahundararaju, 69, the community’s strength lies in keeping traditions passed down through generations alive while thriving in Sarawak’s multicultural and harmonious environment.\n\nAs president of the Hindu Temple Association of Kuching, Sahundararaju oversees the Sri Srinivasagar Kaliamman Temple in the city as well as the historic Mount Matang Sri Maha Mariamman hill temple.\n\nHe said the cultural practices of Sarawakian Indians, whose ancestors arrived directly from South India and Sri Lanka around 1867 during the Brooke era to work in the tea and coffee plantations, remain largely intact.\n\n“Because our ancestors came directly from India, our elders and our culture here remain very close to our Indian roots. Despite living alongside diverse communities, we still stick strongly to our Indian culture,” he told Bernama in an exclusive interview here recently.\n\nSahundararaju, who retired after 38 years with Telekom Malaysia, said Sarawak’s social fabric was built on mutual respect, with people of different ethnic backgrounds interacting like family.\n\n“In Sarawak, the locals, whether Malays, Chinese, Ibans or Bidayuhs, mingle with us like brothers and sisters. You can go into a coffee shop where different stalls operate under one roof, and everyone sits together and eats without any discrimination.\n\n“Unity is about keeping your personal practices to yourself while respecting others’ choices. When you go about it that way, harmony becomes even stronger,” he said.\n\nBeyond social cohesion, Sahundararaju highlighted the Sarawak government’s support for non-Islamic religions through the Unit for Other Religions (Unifor), which provides funds by request through a working paper for temple development and religious celebrations.\n\n“I truly appreciate the Sarawak government’s support. Through Unifor, they channel funds to build and renovate temples, including the Rajagopuram (royal gateway tower) we are currently constructing.\n\n“They also provide annual grants for us to organise our festivals, which we use to host multi-racial gatherings,” he said.\n\nSahundararaju said Deepavali is primarily a family occasion, beginning with morning prayers at the temple and followed by open-house visits that stretch over two weeks.\n\nTemples in Sarawak also observe other major religious festivals, including Thaipusam, Navarathiri and Purattasi.\n\nHe said Sarawak’s growing autonomy under the Malaysia Agreement 1963 and its Borneonisation agenda have opened up crucial pathways in education and public service for all Sarawak-born citizens, identified by the “K” indicator on their MyKad.\n\nRecalling his younger days, he said limited post-secondary education options in the state meant many school leavers entered the workforce immediate",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "古晋，12月5日 — 尽管在254万人的沙捞越州中，印裔人口仅有5,100人，但沙捞越的印裔社区仍然在拥抱日益增长的社会经济和教育机会的同时，继续保留其文化遗产。\n\n根据马来西亚国家统计局的数据，截至2026年，印裔人口占沙捞越州人口的约0.2%，其中大多数居住在古晋，较小的社区则分布在美里和泗里实莪。\n\n对于第三代沙捞越人V. Sahundararaju（69岁），印裔社区的力量在于保持代代相传的传统，同时在多元和谐的沙捞越环境中茁壮成长。\n\n作为古晋印度庙宇协会的会长，Sahundararaju 监督着古晋市内的 Sri Srinivasagar Kaliamman 庙以及历史悠久的马塔山大神庙。\n\n他表示，沙捞越印裔的祖先在1867年布鲁克时期直接从南印度和斯里兰卡来到这里，在茶和咖啡种植园工作，他们的文化习俗至今仍然保持完整。\n\n“因为我们的祖先直接从印度来，我们的长辈和文化仍然非常接近我们的印度根源。尽管生活在多元的社区中，我们仍然坚定地保留我们的印度文化。”他在最近接受Bernama的独家采访时表示。\n\n沙洪达拉鲁表示，自己在马来西亚电信工作了38年后退休，沙捞越的社会结构建立在相互尊重的基础上，不同种族背景的人们像家人一样互动。\n\n“在沙捞越，无论是马来人、华人、伊班人还是比达优人，大家都会像兄弟姐妹一样相处。你可以走进一家咖啡店，尽管不同的摊位都在同一屋檐下经营，但大家都会坐在一起吃饭，没有任何歧视。”\n\n“团结就是保持自己的个人习惯，同时尊重他人的选择。这样做的时候，和谐就会更加牢固。”他说道。\n\n除了社会凝聚力，沙洪达拉鲁还强调了沙捞越政府对非伊斯兰教宗教的支持，通过宗教事务单位（Unifor），他们根据工作文件提供资金支持寺庙建设和宗教庆典。\n\n“我非常感激沙捞越政府的支持。通过Unifor，他们为我们提供资金来建设和翻修寺庙，包括我们现在正在建造的皇家大门塔（Rajagopuram）。”\n\n“他们还每年提供拨款让我们举办节日活动，我们用这些活动来举办多民族聚会。”他说道。",
+      "tags": [
+        "沙捞越",
+        "印度社区"
+      ],
+      "entities": [
+        "沙捞越",
+        "印度社区",
+        "文化遗产"
+      ],
+      "detail_points": [
+        "沙捞越印裔人口占0.2%，主要集中在古晋、美里和泗里实莪等地；",
+        "V. Sahundararaju表示，印裔保留了从南印度和斯里兰卡直接迁徙的祖先的文化传统；",
+        "Sarawak的社会结构基于相互尊重，不同族群像一家人一样互动；",
+        "政府通过Unifor支持非伊斯兰宗教，提供资金支持寺庙建设和宗教庆典。"
+      ],
+      "direct_url": "https://www.malaymail.com/news/malaysia/2026/12/05/temples-festivals-tamil-classes-how-sarawaks-5100-indians-keep-their-heritage-alive/246033",
+      "related_sources": [
+        {
+          "source_name": "Malay Mail 国内政经",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/05/temples-festivals-tamil-classes-how-sarawaks-5100-indians-keep-their-heritage-alive/246033"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "2a134b448c661929"
+      ],
+      "local_image": "images/2a134b448c661929.webp"
+    },
+    {
+      "id": "e455310a4930e7e4",
+      "url": "http://www.bernama.com/en/news.php?id=2644305",
+      "source_id": "bernama_en",
+      "source_name": "马新社 Bernama（英文）",
+      "lang": "en",
+      "raw_title": "General : PSN Revives Science Camp After Decade-Long Hiatus",
+      "raw_summary": "KUALA LUMPUR, Dec 5 (Bernama) -- The National Science Centre (PSN) has revived its science camp after a decade with the XplorScience Camp 2026, aimed at nurturing young people's interest in Science, Technology and Innovation (STI) through interactive learning.",
+      "image_url": "https://www.bernama.com/storage/photos/e3d384652c9ec4ac5c77ce6ce3d8b7d16b140e63eba27-medium",
+      "published_at": "2026-12-05T14:41:45.817707+00:00",
+      "fetched_at": "2026-12-05T14:41:46.061305+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "culture",
+      "title": "马来西亚科学中心重启科学营活动",
+      "summary": "马来西亚科学中心（PSN）重启科学营活动，通过互动学习方式培养青少年对科学、技术与创新的兴趣。",
+      "importance": 2,
+      "tags_json": "[\"PSN\", \"XplorScience Camp 2026\"]",
+      "shock_level": "low",
+      "sentiment": "positive",
+      "sentiment_score": 0.5,
+      "policy_flag": false,
+      "entities_json": "[\"PSN\", \"XplorScience Camp 2026\"]",
+      "first_shown_date": null,
+      "body_text": "KUALA LUMPUR, Dec 5 (Bernama) -- The National Science Centre (PSN) has revived its science camp after a decade with the XplorScience Camp 2026, aimed at nurturing young people's interest in Science, Technology and Innovation (STI) through interactive learning.\n\nIts director Dr Norzilawati Md Kamsor said the two-day, one-night programme offered a relaxed, informal learning experience to complement classroom education.\n\nShe said 50 children aged between 10 and 12 took part in the programme after it was promoted through PSN's official social media platforms.\n\nThey were divided into 10 groups to complete science and innovation-based missions inside the centre and its science park.\n\n“After a decade-long break, particularly due to the COVID-19 pandemic which shifted many activities online, we are pleased to bring the camp back as a face-to-face programme.\n\n“When learning science, the combination of three key elements - hands-on (practical activities), minds-on (thinking) and hearts-on (appreciation), is fundamental to ensuring that the learning experience stays with them, complemented by elements that touch their hearts and motivate them not to give up,” she told Bernama.\n\nNorzilawati said the camp also demonstrated that today's children could be independent, resilient and capable of leadership, challenging perceptions that they were a fragile 'strawberry generation'.\n\nMeanwhile, PSN principal assistant director Rosnani Rahman said the programme also aimed to develop 'science communicators' who could explain basic scientific concepts effectively to the public.\n\n“Science stream students are often perceived as quiet despite their ability to think critically. Through project presentations, we want to build their confidence and communication skills when speaking before an audience,” she said.\n\nNorzilawati also thanked the James Dyson Foundation for sponsoring camping equipment and programme materials, as well as MARA Technical and Vocational Education and Training (TVET) students who served as facilitators.\n\nApart from the science camp, PSN will also hold its Year End Science School's Out Kids In (YES SOKI) programme during the school holidays on Dec 9 and 10, as well as Dec 16 and 17.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "吉隆坡，12月5日（Bernama）——马来西亚国家科学中心（PSN）重启了其科学营活动，名为XplorScience Camp 2026，旨在通过互动学习培养年轻人对科学、技术和创新（STI）的兴趣。\n\n其主任诺齐拉瓦蒂·Md·卡斯尔博士表示，为期两天一夜的活动提供了一种轻松、非正式的学习体验，以补充课堂教育。\n\n她说，通过PSN的官方社交媒体平台推广后，50名年龄在10至12岁之间的儿童参加了该活动。\n\n他们被分成10个小组，在中心及其科学公园内完成科学和技术创新任务。\n\n“在长达十年的中断之后，特别是由于COVID-19大流行导致许多活动转移到线上，我们很高兴能够将科学营重新带回面对面的活动形式。”\n\n“在学习科学时，将三个关键元素——动手（实践活动）、动脑（思考）和动心（欣赏）——结合起来，是确保学习体验持久的关键，同时还要包含能够触动他们心灵并激励他们不放弃的元素，”她在接受Bernama采访时说。\n\n诺尔扎拉瓦蒂表示，该活动还展示了如今的孩子们可以是独立、有韧性和具备领导能力的，挑战了他们是一群易碎的‘草莓一代’的刻板印象。”，\n\n{'role': 'p', 'text': '与此同时，PSN 副总监罗斯娜尼·拉赫曼表示，该计划还旨在培养‘科学传播者’，他们能够有效地向公众解释基本的科学概念。'}\n\n“科学专业的学生往往被认为很安静，尽管他们具备批判性思维的能力。通过项目展示，我们希望在他们面前讲话时能够增强他们的自信和沟通技巧。”她说道。”，\n\n{'role': 'p', 'text': '诺尔扎拉瓦蒂还感谢詹姆斯·戴森基金会赞助了露营设备和活动材料，以及马尔拉技术与职业教育（TVET）的学生，他们担任了活动的协调员。”},', \"除了科学营，PSN 还将在学校假期期间于12月9日至10日，以及12月16日至17日举办年末科学学校外出儿童活动（YES SOKI）计划。']}\\nmäßig\\nassistant {\": '{'}\n\nparagraphs_zh\n\n['诺尔扎拉瓦蒂表示，该活动还展示了如今的孩子们可以是独立、有韧性和具备领导能力的，挑战了他们是一群易碎的‘草莓一代’的刻板印象。”，', '与此同时，PSN 副总监罗斯娜尼·拉赫曼表示，该计划还旨在培养‘科学传播者’，他们能够有效地向公众解释基本的科学概念。', '“科学专业的学生往往被认为很安静，尽管他们具备批判性思维的能力。通过项目展示，我们希望在他们面前讲话时能够增强他们的自信和沟通技巧。”她说道。”，', '诺尔扎拉瓦蒂还感谢詹姆斯·戴森基金会赞助了露营设备和活动材料，以及马尔拉技术与职业教育（TVET）的学生，他们担任了活动的协调员。”，', '除了科学营，PSN 还将在学校假期期间于12月9日至10日，以及12月16日至17日举办年末科学学校外出儿童活动（YES SOKI）计划。']",
+      "tags": [
+        "PSN",
+        "XplorScience Camp 2026"
+      ],
+      "entities": [
+        "PSN",
+        "XplorScience Camp 2026"
+      ],
+      "detail_points": [
+        "马来西亚科学中心重启科学营活动，XplorScience Camp 2026为期两天一夜；",
+        "50名10至12岁儿童参与，分成10组完成科学和创新任务；",
+        "活动旨在培养年轻人对科学、技术和创新的兴趣，强调实践、思考和欣赏；",
+        "项目旨在培养‘科学传播者’，提高学生的沟通和领导能力。"
+      ],
+      "direct_url": "http://www.bernama.com/en/news.php?id=2644305",
+      "related_sources": [
+        {
+          "source_name": "马新社 Bernama（英文）",
+          "url": "http://www.bernama.com/en/news.php?id=2644305"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "e455310a4930e7e4"
+      ],
+      "local_image": "images/e455310a4930e7e4.jpg"
     }
   ]
 }

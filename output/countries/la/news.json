@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-05T22:27:56.824162+08:00",
+  "generated_at": "2026-12-05T23:03:52.067723+08:00",
   "country": {
     "code": "la",
     "flag": "🇱🇦",
     "name_zh": "老挝",
     "name_en": "Laos",
-    "title": "老挝金融实证政经简报",
-    "title_en": "LAOS EMPIRICAL FINANCE BRIEF",
-    "subtitle": "面向金融实证研究的老挝主权债务、基普通胀、电力出口、中老铁路及央行外汇管制追踪",
+    "title": "老挝国别动态每日简报",
+    "title_en": "LAOS DAILY BRIEFING",
+    "subtitle": "覆盖政治、经济、文化、社会、生态、对外外交与军事七大维度的老挝每日精选动态",
     "currency": "LAK",
     "fx_quote_mode": "per_base",
     "fx_source_label": "OpenER 汇价",
@@ -17,7 +17,7 @@
     "update_time_label": "每日 08:30 / 12:00 / 18:00 自动更新",
     "footer_note": "仅供内部研究参考 · 新闻内容与配图版权归原媒体所有"
   },
-  "mode": "heuristic",
+  "mode": "llm",
   "sources": [
     {
       "id": "rfa_la",
@@ -30,7 +30,7 @@
       "id": "gnews_zh_finance",
       "name": "中文老挝政经快讯",
       "lang": "zh",
-      "count": 8,
+      "count": 10,
       "error": null
     },
     {
@@ -44,36 +44,43 @@
       "id": "bing_policy",
       "name": "外汇管制与财税政策（Bing）",
       "lang": "en",
-      "count": 0,
-      "error": "ParseError: syntax error: line 1, column 0"
+      "count": 9,
+      "error": null
     },
     {
       "id": "bing_macro",
       "name": "宏观、基普与主权债（Bing）",
       "lang": "en",
-      "count": 0,
-      "error": "ParseError: syntax error: line 1, column 0"
+      "count": 12,
+      "error": null
     },
     {
       "id": "bing_politics",
       "name": "政局与治理（Bing）",
       "lang": "en",
-      "count": 0,
-      "error": "ParseError: syntax error: line 1, column 0"
+      "count": 8,
+      "error": null
     },
     {
       "id": "bing_trade",
       "name": "电力出口、铁路与外资（Bing）",
       "lang": "en",
-      "count": 0,
-      "error": "ParseError: syntax error: line 1, column 0"
+      "count": 11,
+      "error": null
     },
     {
       "id": "bing_credit",
       "name": "电力国企与银行信用（Bing）",
       "lang": "en",
-      "count": 0,
-      "error": "ParseError: syntax error: line 1, column 0"
+      "count": 11,
+      "error": null
+    },
+    {
+      "id": "gnews_en_country_7dim",
+      "name": "老挝外交防务与社会生态动态",
+      "lang": "en",
+      "count": 8,
+      "error": null
     },
     {
       "id": "gnews_en_policy",
@@ -86,8 +93,8 @@
       "id": "bing_official",
       "name": "老挝官方机构（BOL/财政部/LSX/EDL）",
       "lang": "en",
-      "count": 0,
-      "error": "ParseError: syntax error: line 1, column 0"
+      "count": 7,
+      "error": null
     },
     {
       "id": "gnews_en_local",
@@ -100,7 +107,7 @@
       "id": "gnews_en_trade",
       "name": "老挝铁路、能源与矿产FDI",
       "lang": "en",
-      "count": 6,
+      "count": 7,
       "error": null
     }
   ],
@@ -152,368 +159,11 @@
       }
     ]
   },
-  "curated_count": 14,
+  "curated_count": 10,
   "high_shocks": 0,
-  "archive_count": 20,
+  "archive_count": 28,
   "pdf": "briefing_latest.pdf",
   "articles": [
-    {
-      "id": "0cfd1951fcbf7607",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBucmZGSzFvaXM5VDczcFpPaU9uQ1hoLTRKUUsyRWZ4WEp5Nk42MGR0c20xdnZyNjc4Y0VCdHlDaEM3T0VKSmNQbFEwRWxyRUtDU21BTTFn?oc=5",
-      "source_id": "gnews_en_local",
-      "source_name": "ຂ່າວສານປະເທດລາວ",
-      "lang": "en",
-      "raw_title": "Lao Larb and Chinese Cuisine Gain UNESCO Recognition, Celebrating Cultural Diversity",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-05T08:49:00+00:00",
-      "fetched_at": "2026-12-05T14:24:44.983010+00:00",
-      "category_hint": "mixed",
-      "processed": 1,
-      "processed_mode": "heuristic",
-      "is_relevant": 1,
-      "category": "macro_market",
-      "title": "Lao Larb and Chinese Cuisine Gain UNESCO Recognition, Celebrating Cultural Diversity",
-      "summary": "【宏观数据与市场分割信号】来自 ຂ່າວສານປະເທດລາວ 的定向监测线索：点击可直达原文核查细节。",
-      "importance": 4,
-      "tags_json": "[\"宏观与摩擦\"]",
-      "shock_level": "medium",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "policy_flag": false,
-      "entities_json": "[]",
-      "first_shown_date": null,
-      "body_text": "",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "宏观与摩擦"
-      ],
-      "entities": [],
-      "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBucmZGSzFvaXM5VDczcFpPaU9uQ1hoLTRKUUsyRWZ4WEp5Nk42MGR0c20xdnZyNjc4Y0VCdHlDaEM3T0VKSmNQbFEwRWxyRUtDU21BTTFn?oc=5",
-      "related_sources": [
-        {
-          "source_name": "ຂ່າວສານປະເທດລາວ",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBucmZGSzFvaXM5VDczcFpPaU9uQ1hoLTRKUUsyRWZ4WEp5Nk42MGR0c20xdnZyNjc4Y0VCdHlDaEM3T0VKSmNQbFEwRWxyRUtDU21BTTFn?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "0cfd1951fcbf7607"
-      ],
-      "local_image": ""
-    },
-    {
-      "id": "0e3ef724a2632cb8",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcFVjaEdiOWFLQm0tMmRPTUEwZmlrXy1uTmtnM0t5ZnJjV1c1M1hOdUo3ZFZTcjB5VDRyN3lSS2k3RTB2bnlxcW9XT2pDWjk3TUlRNGpVOUVuVVlUZWZ5aWtkaUJvMkdfNEpoVHpnWTZCWmp0aW5TNVhKdEc4b0s1TThnMk1NVGtXeTFiUw?oc=5",
-      "source_id": "gnews_zh_finance",
-      "source_name": "Sohu",
-      "lang": "zh",
-      "raw_title": "中老爱心班列从成都启程 助力老挝基础教育事业发展",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-05T12:14:00+00:00",
-      "fetched_at": "2026-12-05T14:24:44.983010+00:00",
-      "category_hint": "mixed",
-      "processed": 1,
-      "processed_mode": "heuristic",
-      "is_relevant": 1,
-      "category": "macro_market",
-      "title": "中老爱心班列从成都启程 助力老挝基础教育事业发展",
-      "summary": "【宏观数据与市场分割信号】来自 Sohu 的定向监测线索：点击可直达原文核查细节。",
-      "importance": 3,
-      "tags_json": "[\"宏观与摩擦\"]",
-      "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "policy_flag": false,
-      "entities_json": "[]",
-      "first_shown_date": null,
-      "body_text": "",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "宏观与摩擦"
-      ],
-      "entities": [],
-      "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcFVjaEdiOWFLQm0tMmRPTUEwZmlrXy1uTmtnM0t5ZnJjV1c1M1hOdUo3ZFZTcjB5VDRyN3lSS2k3RTB2bnlxcW9XT2pDWjk3TUlRNGpVOUVuVVlUZWZ5aWtkaUJvMkdfNEpoVHpnWTZCWmp0aW5TNVhKdEc4b0s1TThnMk1NVGtXeTFiUw?oc=5",
-      "related_sources": [
-        {
-          "source_name": "Sohu",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcFVjaEdiOWFLQm0tMmRPTUEwZmlrXy1uTmtnM0t5ZnJjV1c1M1hOdUo3ZFZTcjB5VDRyN3lSS2k3RTB2bnlxcW9XT2pDWjk3TUlRNGpVOUVuVVlUZWZ5aWtkaUJvMkdfNEpoVHpnWTZCWmp0aW5TNVhKdEc4b0s1TThnMk1NVGtXeTFiUw?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "0e3ef724a2632cb8"
-      ],
-      "local_image": ""
-    },
-    {
-      "id": "b8e8512ce24b7110",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9NS3NWWVhlRnBHM3VBaG51YlhDNmcxZUVzQlFMZmhuZDRJMUh2bU1aelFpSV9id25QQ21NSzhxR2wza19yS2ktVGhqUVZSaDlUcXc?oc=5",
-      "source_id": "gnews_zh_finance",
-      "source_name": "cn.qdnd.vn",
-      "lang": "zh",
-      "raw_title": "老挝国家和政府向多个集体和个人授予勋章、奖章",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-05T10:27:00+00:00",
-      "fetched_at": "2026-12-05T14:24:44.983010+00:00",
-      "category_hint": "mixed",
-      "processed": 1,
-      "processed_mode": "heuristic",
-      "is_relevant": 1,
-      "category": "macro_market",
-      "title": "老挝国家和政府向多个集体和个人授予勋章、奖章",
-      "summary": "【宏观数据与市场分割信号】来自 cn.qdnd.vn 的定向监测线索：点击可直达原文核查细节。",
-      "importance": 3,
-      "tags_json": "[\"宏观与摩擦\"]",
-      "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "policy_flag": false,
-      "entities_json": "[]",
-      "first_shown_date": null,
-      "body_text": "",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "宏观与摩擦"
-      ],
-      "entities": [],
-      "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9NS3NWWVhlRnBHM3VBaG51YlhDNmcxZUVzQlFMZmhuZDRJMUh2bU1aelFpSV9id25QQ21NSzhxR2wza19yS2ktVGhqUVZSaDlUcXc?oc=5",
-      "related_sources": [
-        {
-          "source_name": "cn.qdnd.vn",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9NS3NWWVhlRnBHM3VBaG51YlhDNmcxZUVzQlFMZmhuZDRJMUh2bU1aelFpSV9id25QQ21NSzhxR2wza19yS2ktVGhqUVZSaDlUcXc?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "b8e8512ce24b7110"
-      ],
-      "local_image": ""
-    },
-    {
-      "id": "7094d7addfbf1d68",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBoVUc1YUl6V0t2VVlpNFY3WGpfQWZnWjc1Wnk1TjV4UkZiUXoxc1BVM2taRFRCZFVFVl9kRUdIX0RsQy1HbzducXlMSW9SLU9HaWlSZWZHV3QzNlpTOTNENDdDbU9QMGRGS0d5clpVYTFmZkNMMTZKMA?oc=5",
-      "source_id": "gnews_en_policy",
-      "source_name": "Demokratis.co.id",
-      "lang": "en",
-      "raw_title": "Laos Poisoning Survivor Campaigns for Methanol Awareness",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-05T10:26:09+00:00",
-      "fetched_at": "2026-12-05T14:24:44.983010+00:00",
-      "category_hint": "policy_reg",
-      "processed": 1,
-      "processed_mode": "heuristic",
-      "is_relevant": 1,
-      "category": "policy_reg",
-      "title": "Laos Poisoning Survivor Campaigns for Methanol Awareness",
-      "summary": "【制度改革与金融监管】来自 Demokratis.co.id 的定向监测线索：点击可直达原文核查细节。",
-      "importance": 3,
-      "tags_json": "[\"制度与监管\"]",
-      "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "policy_flag": true,
-      "entities_json": "[]",
-      "first_shown_date": null,
-      "body_text": "",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "制度与监管"
-      ],
-      "entities": [],
-      "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBoVUc1YUl6V0t2VVlpNFY3WGpfQWZnWjc1Wnk1TjV4UkZiUXoxc1BVM2taRFRCZFVFVl9kRUdIX0RsQy1HbzducXlMSW9SLU9HaWlSZWZHV3QzNlpTOTNENDdDbU9QMGRGS0d5clpVYTFmZkNMMTZKMA?oc=5",
-      "related_sources": [
-        {
-          "source_name": "Demokratis.co.id",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBoVUc1YUl6V0t2VVlpNFY3WGpfQWZnWjc1Wnk1TjV4UkZiUXoxc1BVM2taRFRCZFVFVl9kRUdIX0RsQy1HbzducXlMSW9SLU9HaWlSZWZHV3QzNlpTOTNENDdDbU9QMGRGS0d5clpVYTFmZkNMMTZKMA?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "7094d7addfbf1d68"
-      ],
-      "local_image": ""
-    },
-    {
-      "id": "0fe0fa8c61b5c9c7",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbkExTHJoWFNUdkVPSERiS3NvNV9BTXZvek4yUUZENTV3c2NVbUJBTXVxWGFnMi1Jem91OVVYaUU4bFpRMGRTeEc5VzkzQ1hlOTA0SEU0aDNfb05SOUQzUG4wVzBfaE1yWGdFVGJ2MnpHbWNSNDJBSFVzdTdrcVN2d1d3OERjT0tGdGxNSjBLNmhVN0ZLM0pmR19wbkpRS3pla1V2WTJtRG80T2tu?oc=5",
-      "source_id": "gnews_en_trade",
-      "source_name": "CGTN",
-      "lang": "en",
-      "raw_title": "Hop aboard! Exploring the China-Laos Railway at five",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-05T09:48:02+00:00",
-      "fetched_at": "2026-12-05T14:24:44.983010+00:00",
-      "category_hint": "trade_fdi",
-      "processed": 1,
-      "processed_mode": "heuristic",
-      "is_relevant": 1,
-      "category": "trade_fdi",
-      "title": "Hop aboard! Exploring the China-Laos Railway at five",
-      "summary": "【国际贸易、关税与供应链】来自 CGTN 的定向监测线索：涉及 中老铁路/电力出口，点击可直达原文核查细节。",
-      "importance": 3,
-      "tags_json": "[\"中老铁路/电力出口\"]",
-      "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "policy_flag": true,
-      "entities_json": "[\"中老铁路/电力出口\"]",
-      "first_shown_date": null,
-      "body_text": "",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "中老铁路/电力出口"
-      ],
-      "entities": [
-        "中老铁路/电力出口"
-      ],
-      "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbkExTHJoWFNUdkVPSERiS3NvNV9BTXZvek4yUUZENTV3c2NVbUJBTXVxWGFnMi1Jem91OVVYaUU4bFpRMGRTeEc5VzkzQ1hlOTA0SEU0aDNfb05SOUQzUG4wVzBfaE1yWGdFVGJ2MnpHbWNSNDJBSFVzdTdrcVN2d1d3OERjT0tGdGxNSjBLNmhVN0ZLM0pmR19wbkpRS3pla1V2WTJtRG80T2tu?oc=5",
-      "related_sources": [
-        {
-          "source_name": "CGTN",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbkExTHJoWFNUdkVPSERiS3NvNV9BTXZvek4yUUZENTV3c2NVbUJBTXVxWGFnMi1Jem91OVVYaUU4bFpRMGRTeEc5VzkzQ1hlOTA0SEU0aDNfb05SOUQzUG4wVzBfaE1yWGdFVGJ2MnpHbWNSNDJBSFVzdTdrcVN2d1d3OERjT0tGdGxNSjBLNmhVN0ZLM0pmR19wbkpRS3pla1V2WTJtRG80T2tu?oc=5"
-        },
-        {
-          "source_name": "China Daily",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORHFxU09iX0toRzZydUJnUUY5cFd5RlZ6clFLWld1TzFhS1BIcWRvaWd0SWlkazRkaEdiRWs2ckVqb3VPdkdXNlVjZlkxWHp5VFlYSm51dEVQT2ZSYkxjOF9EV1lqYWpjLU9hNVdCX3BhUmJ2NEhwd2RZRUMyTVVjOHoyVTBFZDdIc3haX1BOSks0RHRTWTZkSw?oc=5"
-        },
-        {
-          "source_name": "India's News.Net",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQV0RTVVJvYmEteVkwNTB1dmxsUlZqUXd5bjA2X09JZU5qTjE1cEpBQkZMMnJFYzhjOS04Slh0eVJEM1JNeHRJVVBsQ19aczdoVWdpUXVFWHpyM0RDYzdiR3NNNkpNdUVRVk1PNDR2ZnhRbTZRQjIyQXZHNjBxX2tNM3o4WTBoZ3k0OWJnc0UtbUFLSFpHS25ia1dlWQ?oc=5"
-        }
-      ],
-      "source_count": 3,
-      "merged_ids": [
-        "0fe0fa8c61b5c9c7",
-        "230b020b6cf92bc0",
-        "40bdeee134998a10"
-      ],
-      "local_image": ""
-    },
-    {
-      "id": "059365ab6ce8c2a9",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE54bzljOEt2djh4SkR2aW03RjFzek9wYVFDMG5xSE1mOHh5OUdfRk90d2cweXJWSE05YVhINXA3VXJ2a094ZENaYzRiSW5lSy0wcTdLZ1ZYMjJlU1MzTG1v?oc=5",
-      "source_id": "gnews_zh_finance",
-      "source_name": "华人头条",
-      "lang": "zh",
-      "raw_title": "老挝工贸部计量司与PMS公司签署合作协议共建贵金属检测认证体系_苏里南_新闻",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-05T09:45:00+00:00",
-      "fetched_at": "2026-12-05T14:24:44.983010+00:00",
-      "category_hint": "mixed",
-      "processed": 1,
-      "processed_mode": "heuristic",
-      "is_relevant": 1,
-      "category": "macro_market",
-      "title": "老挝工贸部计量司与PMS公司签署合作协议共建贵金属检测认证体系_苏里南_新闻",
-      "summary": "【宏观数据与市场分割信号】来自 华人头条 的定向监测线索：点击可直达原文核查细节。",
-      "importance": 3,
-      "tags_json": "[\"宏观与摩擦\"]",
-      "shock_level": "low",
-      "sentiment": "positive",
-      "sentiment_score": 0.55,
-      "policy_flag": false,
-      "entities_json": "[]",
-      "first_shown_date": null,
-      "body_text": "",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "宏观与摩擦"
-      ],
-      "entities": [],
-      "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE54bzljOEt2djh4SkR2aW03RjFzek9wYVFDMG5xSE1mOHh5OUdfRk90d2cweXJWSE05YVhINXA3VXJ2a094ZENaYzRiSW5lSy0wcTdLZ1ZYMjJlU1MzTG1v?oc=5",
-      "related_sources": [
-        {
-          "source_name": "华人头条",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE54bzljOEt2djh4SkR2aW03RjFzek9wYVFDMG5xSE1mOHh5OUdfRk90d2cweXJWSE05YVhINXA3VXJ2a094ZENaYzRiSW5lSy0wcTdLZ1ZYMjJlU1MzTG1v?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "059365ab6ce8c2a9"
-      ],
-      "local_image": ""
-    },
-    {
-      "id": "3182b733056b66e8",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTjF6bGYwMmw3MXhrUUpwMHBQNjFQaExwQzAwTDY2ZEVMNUlwa3djMzZ0cGY4WlNlMjI0ZzZjUENzVGxsbFVBRFZuNlFfRHZHUG9jbHVqTk13cm16Tm95MUZDazFZaUNWTTlLcVNNMmdJTDlxT2FWTi0xNlRjX3Z2aXRnRGV6bkpfOVd2RTlkVjBvMG9Mb0NzeldWS3A4a05pM01IS2RCSDFhalZjV1NGaWlZQQ?oc=5",
-      "source_id": "gnews_en_trade",
-      "source_name": "CGTN",
-      "lang": "en",
-      "raw_title": "China-Laos Railway: When elephants meet trains, people keep the peace",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-05T08:29:33+00:00",
-      "fetched_at": "2026-12-05T14:24:44.983010+00:00",
-      "category_hint": "trade_fdi",
-      "processed": 1,
-      "processed_mode": "heuristic",
-      "is_relevant": 1,
-      "category": "trade_fdi",
-      "title": "China-Laos Railway: When elephants meet trains, people keep the peace",
-      "summary": "【国际贸易、关税与供应链】来自 CGTN 的定向监测线索：涉及 中老铁路/电力出口，点击可直达原文核查细节。",
-      "importance": 3,
-      "tags_json": "[\"中老铁路/电力出口\"]",
-      "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "policy_flag": true,
-      "entities_json": "[\"中老铁路/电力出口\"]",
-      "first_shown_date": null,
-      "body_text": "",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "中老铁路/电力出口"
-      ],
-      "entities": [
-        "中老铁路/电力出口"
-      ],
-      "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTjF6bGYwMmw3MXhrUUpwMHBQNjFQaExwQzAwTDY2ZEVMNUlwa3djMzZ0cGY4WlNlMjI0ZzZjUENzVGxsbFVBRFZuNlFfRHZHUG9jbHVqTk13cm16Tm95MUZDazFZaUNWTTlLcVNNMmdJTDlxT2FWTi0xNlRjX3Z2aXRnRGV6bkpfOVd2RTlkVjBvMG9Mb0NzeldWS3A4a05pM01IS2RCSDFhalZjV1NGaWlZQQ?oc=5",
-      "related_sources": [
-        {
-          "source_name": "CGTN",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTjF6bGYwMmw3MXhrUUpwMHBQNjFQaExwQzAwTDY2ZEVMNUlwa3djMzZ0cGY4WlNlMjI0ZzZjUENzVGxsbFVBRFZuNlFfRHZHUG9jbHVqTk13cm16Tm95MUZDazFZaUNWTTlLcVNNMmdJTDlxT2FWTi0xNlRjX3Z2aXRnRGV6bkpfOVd2RTlkVjBvMG9Mb0NzeldWS3A4a05pM01IS2RCSDFhalZjV1NGaWlZQQ?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "3182b733056b66e8"
-      ],
-      "local_image": ""
-    },
     {
       "id": "9dbb9f4df213436c",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE40U1J2SlBpRU9JSDdQTnFUbHZYeXZVa2RIYUdlbVNUQmtLTHVtaDh6Mmo0aE1UOURsQS1HVmpRcDZZcUptb1ZRLTluLUV2LUVZWXZQajZYTU8?oc=5",
@@ -527,18 +177,18 @@
       "fetched_at": "2026-12-05T14:24:44.983010+00:00",
       "category_hint": "mixed",
       "processed": 1,
-      "processed_mode": "heuristic",
+      "processed_mode": "llm",
       "is_relevant": 1,
-      "category": "trade_fdi",
-      "title": "老挝480兆瓦南俄三级水电站首台机组并网",
-      "summary": "【国际贸易、关税与供应链】来自 维度网 的定向监测线索：涉及 中老铁路/电力出口，点击可直达原文核查细节。",
-      "importance": 3,
-      "tags_json": "[\"中老铁路/电力出口\"]",
-      "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
+      "category": "economy",
+      "title": "老挝南俄三级水电站首台机组并网",
+      "summary": "老挝南俄三级水电站首台机组并网，助力水电产业发展。",
+      "importance": 4,
+      "tags_json": "[\"老挝\", \"南俄三级水电站\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.7,
       "policy_flag": true,
-      "entities_json": "[\"中老铁路/电力出口\"]",
+      "entities_json": "[\"老挝\", \"南俄三级水电站\"]",
       "first_shown_date": null,
       "body_text": "",
       "summary_basis": "snippet",
@@ -546,10 +196,12 @@
       "resolved_url": "",
       "body_zh": "",
       "tags": [
-        "中老铁路/电力出口"
+        "老挝",
+        "南俄三级水电站"
       ],
       "entities": [
-        "中老铁路/电力出口"
+        "老挝",
+        "南俄三级水电站"
       ],
       "detail_points": [],
       "direct_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE40U1J2SlBpRU9JSDdQTnFUbHZYeXZVa2RIYUdlbVNUQmtLTHVtaDh6Mmo0aE1UOURsQS1HVmpRcDZZcUptb1ZRLTluLUV2LUVZWXZQajZYTU8?oc=5",
@@ -566,30 +218,218 @@
       "local_image": ""
     },
     {
-      "id": "98fe272eaf8903af",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4wSGtwb3BaTjlydkJJaWM4SWlfdGRRbWE2MVJSa1Z5MUR1Q0tsbTRyX1Q1VzRka1dGUURlOXF5R1FxMFQ1RXo2RDczRXI2allBQnBCX21nX21qMTAyMTd0MHptSFlvNkxLT045dw?oc=5",
-      "source_id": "gnews_zh_finance",
-      "source_name": "中华网",
-      "lang": "zh",
-      "raw_title": "出生云南的老挝律师，为何专程飞回重庆找到叶剑教授？",
+      "id": "230b020b6cf92bc0",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORHFxU09iX0toRzZydUJnUUY5cFd5RlZ6clFLWld1TzFhS1BIcWRvaWd0SWlkazRkaEdiRWs2ckVqb3VPdkdXNlVjZlkxWHp5VFlYSm51dEVQT2ZSYkxjOF9EV1lqYWpjLU9hNVdCX3BhUmJ2NEhwd2RZRUMyTVVjOHoyVTBFZDdIc3haX1BOSks0RHRTWTZkSw?oc=5",
+      "source_id": "gnews_en_trade",
+      "source_name": "China Daily",
+      "lang": "en",
+      "raw_title": "China-Laos Railway reshapes travel and trade five years on",
       "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-05T06:56:15+00:00",
+      "image_url": "https://www.bing.com/th?id=ONUT.hn_jDbgLQlx414K9a_fp5g&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-05T01:11:54+00:00",
+      "fetched_at": "2026-12-05T14:24:44.983010+00:00",
+      "category_hint": "trade_fdi",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "中老铁路五年来重塑旅行与贸易",
+      "summary": "中老铁路运营五年来对老挝的旅行和贸易产生了重大影响。",
+      "importance": 4,
+      "tags_json": "[\"中老铁路\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.7,
+      "policy_flag": true,
+      "entities_json": "[\"中老铁路\"]",
+      "first_shown_date": null,
+      "body_text": "On a noticeboard inside Vientiane's railway station, dozens of handwritten sticky notes flutter in the air-conditioning — messages left behind by travelers from around the world who have just crossed the mountains from southern China.\n\n\"The people are very kind. And the experience on the train has been surreal,\" wrote Susan, a tourist from Australia. \"Me and my friends love how calm and peaceful the journey feels.\"\n\nFive years after freight trains first began rolling down the 1,035-kilometer line linking Kunming in Southwest China's Yunnan province to the Lao capital, the China-Laos Railway has evolved from an ambitious engineering feat into a busy arterial route for tourists, students and cross-border commerce.\n\nTravelers from more than 120 countries and regions have ridden the line, transforming a landlocked nation that previously possessed just 3.5 km of rail track into an emerging regional transit hub.\n\nAt Mohan, the Chinese border port where passengers clear passport control before entering Laos, 26-year-old British traveler Jack Chu waited to board the train with his camera ready.\n\n\"I started my trip in Asia in Kunming because I wanted to take the train from China to Laos,\" Chu said, noting he'd booked his ticket well in advance because of the high demand.\n\nChu said he wanted to capture the moment the train passes through the 9.59-km \"Friendship Tunnel\" straddling the border — 7.17 km on the Chinese side and 2.42 km in Laos — and share it on social media.\n\n\"I think the display of the national flags of the two countries during the border crossing will be very unique and the first highlight of the trip,\" he said.\n\nCarving its route through northern Laos' rugged karst landscape required massive civil engineering. Roughly 62 percent of the main tracks in Laos run across bridges and in tunnels, including 10 tunnels stretching over 5 km, 32 bridges with a span of more than 500 meters and two crossings over the Mekong River.\n\nWhen cross-border passenger service debuted in April 2023, the trains were noticeably quieter.\n\n\"There weren't many passengers and not much luggage,\" said Koua Moua, a 25-year-old Lao conductor on the train. \"But things changed quickly. More and more Lao students studying in China returned to Laos during their holidays and then went back to China before the start of the semester.\"\n\nThe influx of Chinese tourists was also noticeable. \"The number of Chinese tour groups has risen significantly compared with the early days of the service. I often run into familiar tour guides on the train as well,\" Koua said.\n\nDuring stops in Luang Prabang, the UNESCO-listed former royal capital, Koua is routinely surrounded by visitors asking for sightseeing tips while she works to keep boarding on schedule. To handle the crowds, railway authorities have expanded cross-border trains from three carriages to four, doubled daily passenger departures between Kunming and Vientiane from two to four, and raised per-train cross-border capacity from 250 to 420 seats.\n\nMeanwhile, customs clearance time at Mohan railway port has been shortened to about 50 minutes, according to railway authorities.\n\nThe improvements have made same-day travel between Kun",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "https://www.chinadaily.com.cn/a/202612/04/WS6b120b18e4b03ebf851a0360_1.html",
+      "body_zh": "万象火车站的公告板上，几十张手写的便签在空调中飘动——这些便签是来自世界各地的游客留下的，他们刚刚从中国南部翻山越岭而来。\n\n\"人们非常友善。而火车上的体验令人难以置信，\"来自澳大利亚的游客苏珊写道：\"我和我的朋友们喜欢旅程的平静与安宁。\"\n\n中老铁路开通货运列车五年后，这条连接中国云南省昆明市与老挝首都长达1035公里的铁路，从一项雄心勃勃的工程壮举，转变为繁忙的旅游、学生和跨境贸易动脉路线。\n\n来自120多个国家和地区超过120万名游客乘坐了这条线路，将这个曾经仅有3.5公里铁路的内陆国家，转变为一个新兴的区域转运枢纽。\n\n在莫憨，中国边境口岸，旅客在这里办理护照检查后进入老挝，26岁的英国游客杰克·朱正在准备上车。\n\n\"我的旅程从亚洲的昆明开始，因为我想要乘坐火车从中国到老挝，\"朱说，他提到自己提前预订了车票，因为需求很高。\n\n楚表示，他想捕捉列车穿过9.59公里的‘友谊隧道’的瞬间——其中7.17公里在中国一侧，2.42公里在老挝一侧，并在社交媒体上分享这一时刻。\n\n\"我认为，在边境穿越时展示两国国旗将非常独特，这是旅程的第一个亮点，\"他说。\n\n列车穿行于老挝北部崎岖的喀斯特地貌中，需要巨大的工程。老挝主要线路中有大约62%的路段建在桥梁或隧道中，包括10个超过5公里的隧道、32座跨度超过500米的桥梁以及两条湄公河上的桥梁。\n\n当跨境客运服务在2023年4月首次推出时，列车明显更加安静。\n\n\"当时乘客不多，行李也不多，\"25岁的老挝列车员科亚·莫亚说。\"但情况很快发生了变化。越来越多在华学习的老挝学生在假期结束后返回老挝，然后在学期开始前又回到中国。\"\n\n中国游客的数量也有所增加。\"与服务初期相比，中国旅游团的数量显著增加。我在列车上经常遇到熟悉的导游，\"科亚说。",
+      "tags": [
+        "中老铁路"
+      ],
+      "entities": [
+        "中老铁路"
+      ],
+      "detail_points": [
+        "中老铁路五年来成为游客、学生和跨境贸易的重要通道，超过120个国家和地区的旅客使用该线路。",
+        "铁路穿越老挝崎岖的喀斯特地貌，62%的主轨道位于桥梁或隧道中，包括10个超过5公里的隧道。",
+        "自2023年4月开通跨境客运服务以来，列车初期较为空旷，但随着需求增加，乘客数量迅速上升。",
+        "中老铁路促进了老挝的区域交通枢纽地位，提升了老挝的旅游吸引力和经济潜力。"
+      ],
+      "direct_url": "https://www.chinadaily.com.cn/a/202612/04/WS6b120b18e4b03ebf851a0360_1.html",
+      "related_sources": [
+        {
+          "source_name": "China Daily",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORHFxU09iX0toRzZydUJnUUY5cFd5RlZ6clFLWld1TzFhS1BIcWRvaWd0SWlkazRkaEdiRWs2ckVqb3VPdkdXNlVjZlkxWHp5VFlYSm51dEVQT2ZSYkxjOF9EV1lqYWpjLU9hNVdCX3BhUmJ2NEhwd2RZRUMyTVVjOHoyVTBFZDdIc3haX1BOSks0RHRTWTZkSw?oc=5"
+        },
+        {
+          "source_name": "CGTN",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbkExTHJoWFNUdkVPSERiS3NvNV9BTXZvek4yUUZENTV3c2NVbUJBTXVxWGFnMi1Jem91OVVYaUU4bFpRMGRTeEc5VzkzQ1hlOTA0SEU0aDNfb05SOUQzUG4wVzBfaE1yWGdFVGJ2MnpHbWNSNDJBSFVzdTdrcVN2d1d3OERjT0tGdGxNSjBLNmhVN0ZLM0pmR19wbkpRS3pla1V2WTJtRG80T2tu?oc=5"
+        },
+        {
+          "source_name": "The Star",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQQXZXakl5X3dpbnlhMmdRcHlqSEZpQXN2WklyVGV3ZXFQbW53aVFQTEdtWWxZYnozM3JVVTdvU19sd0NTaUNfaE1yLWtaLTlBU3dCdlBXWnhzTm1NMDM2cF9jY2Ftc3lNNTBIRzlHWWxLNjhybVNlMWYyZU1wQk5pYXFTU25fMG16azBpOWViOTRNV0I3XzlMeUR4clVoMnZ1YThsYmRINkliY01Jc3I0LVNZT21nMko0cWk5cldOQUNNWGhjWmFiaE4zZVFWWDlIeFJLV3FrYVNFTTlENDU2YTlwakNzODRjeVgyR0JvNGZlQjN2U3N4Njg5c2E?oc=5"
+        },
+        {
+          "source_name": "India's News.Net",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQV0RTVVJvYmEteVkwNTB1dmxsUlZqUXd5bjA2X09JZU5qTjE1cEpBQkZMMnJFYzhjOS04Slh0eVJEM1JNeHRJVVBsQ19aczdoVWdpUXVFWHpyM0RDYzdiR3NNNkpNdUVRVk1PNDR2ZnhRbTZRQjIyQXZHNjBxX2tNM3o4WTBoZ3k0OWJnc0UtbUFLSFpHS25ia1dlWQ?oc=5"
+        }
+      ],
+      "source_count": 4,
+      "merged_ids": [
+        "230b020b6cf92bc0",
+        "0fe0fa8c61b5c9c7",
+        "8703b4c480064ede",
+        "40bdeee134998a10"
+      ],
+      "local_image": "images/230b020b6cf92bc0.jpg"
+    },
+    {
+      "id": "0e3ef724a2632cb8",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcFVjaEdiOWFLQm0tMmRPTUEwZmlrXy1uTmtnM0t5ZnJjV1c1M1hOdUo3ZFZTcjB5VDRyN3lSS2k3RTB2bnlxcW9XT2pDWjk3TUlRNGpVOUVuVVlUZWZ5aWtkaUJvMkdfNEpoVHpnWTZCWmp0aW5TNVhKdEc4b0s1TThnMk1NVGtXeTFiUw?oc=5",
+      "source_id": "gnews_zh_finance",
+      "source_name": "Sohu",
+      "lang": "zh",
+      "raw_title": "中老爱心班列从成都启程 助力老挝基础教育事业发展",
+      "raw_summary": "",
+      "image_url": "https://www.bing.com/th?id=ONUT.qLxU5gUD3VKuT2p2rWy1vQ&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-05T12:14:00+00:00",
       "fetched_at": "2026-12-05T14:24:44.983010+00:00",
       "category_hint": "mixed",
       "processed": 1,
-      "processed_mode": "heuristic",
+      "processed_mode": "llm",
       "is_relevant": 1,
-      "category": "macro_market",
-      "title": "出生云南的老挝律师，为何专程飞回重庆找到叶剑教授？",
-      "summary": "【宏观数据与市场分割信号】来自 中华网 的定向监测线索：点击可直达原文核查细节。",
-      "importance": 3,
-      "tags_json": "[\"宏观与摩擦\"]",
+      "category": "society",
+      "title": "中老爱心班列启程 助力老挝基础教育",
+      "summary": "中老爱心班列从成都启程，旨在支持老挝基础教育事业发展。",
+      "importance": 4,
+      "tags_json": "[\"中老爱心班列\", \"老挝基础教育\"]",
+      "shock_level": "low",
+      "sentiment": "positive",
+      "sentiment_score": 0.6,
+      "policy_flag": true,
+      "entities_json": "[\"中老爱心班列\", \"老挝基础教育\"]",
+      "first_shown_date": null,
+      "body_text": "中新社成都12月5日电 (记者 岳依桐 张浪)2026年 中老爱心班列 12月5日从 成都国际铁路港 发车，载着暖心公益物资驶向老挝万象，旨在依托成熟的 中老铁路 通道，为中老民间友好交流架起温情桥梁。\n\n该趟班列搭载2000辆爱心单车、980套体育用品、文具等爱心物资。抵达万象后，所有物资将统筹分拨至当地多所学校，帮助改善 老挝 青少年上下学出行条件，补充校园体育器材，丰富校园体育课程与课余文体生活，助力当地基础教育事业发展。\n\n据了解，历经多年深耕运营， 中老班列 通道体系日趋完善、辐射范围持续拓宽。目前货物从成都出发3天即可直达老挝万象，并可通过“ 中老泰 ”线路延伸辐射泰国等东盟国家。班列贸易业态持续丰富，常态化搭载新能源汽车、光伏产品等货物出海，也通过“ 中老泰 ” 全铁冷链班列 进口东南亚榴莲等特色农产品，实现“川渝造”与东南亚特色农产品双向流通、互利共赢。\n\n据介绍，下一步， 成都国际班列 将持续优化跨境运输保障方案、提升综合服务能力，充分发挥 国际物流通道 优势，深耕民生与经贸合作领域，持续赋能共建“ 一带一路 ”高质量发展，持续夯实中老睦邻友好的深厚根基。(完)",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "https://news.qq.com/rain/a/20261205A0CF7000",
+      "body_zh": "中新社成都12月5日电 (记者 岳依桐 张浪)2026年 中老爱心班列 12月5日从 成都国际铁路港 发车，载着暖心公益物资驶向老挝万象，旨在依托成熟的 中老铁路 通道，为中老民间友好交流架起温情桥梁。\n\n该趟班列搭载2000辆爱心单车、980套体育用品、文具等爱心物资。抵达万象后，所有物资将统筹分拨至当地多所学校，帮助改善 老挝 青少年上下学出行条件，补充校园体育器材，丰富校园体育课程与课余文体生活，助力当地基础教育事业发展。\n\n据了解，历经多年深耕运营， 中老班列 通道体系日趋完善、辐射范围持续拓宽。目前货物从成都出发3天即可直达老挝万象，并可通过“ 中老泰 ”线路延伸辐射泰国等东盟国家。班列贸易业态持续丰富，常态化搭载新能源汽车、光伏产品等货物出海，也通过“ 中老泰 ” 全铁冷链班列 进口东南亚榴莲等特色农产品，实现“川渝造”与东南亚特色农产品双向流通、互利共赢。\n\n据介绍，下一步， 成都国际班列 将持续优化跨境运输保障方案、提升综合服务能力，充分发挥 国际物流通道 优势，深耕民生与经贸合作领域，持续赋能共建“ 一带一路 ”高质量发展，持续夯实中老睦邻友好的深厚根基。(完)",
+      "tags": [
+        "中老爱心班列",
+        "老挝基础教育"
+      ],
+      "entities": [
+        "中老爱心班列",
+        "老挝基础教育"
+      ],
+      "detail_points": [
+        "2026年12月5日，中老爱心班列从成都国际铁路港出发，前往万象，装载了2000辆爱心单车和980套体育用品等物资。",
+        "班列物资将分发至万象多所学校，改善当地青少年的出行条件和校园体育设施。",
+        "中老班列通道体系完善，货物从成都出发3天即可直达万象，辐射泰国等东盟国家。",
+        "班列贸易业态丰富，常态化搭载新能源汽车、光伏产品等货物出海，进口东南亚特色农产品。"
+      ],
+      "direct_url": "https://news.qq.com/rain/a/20261205A0CF7000",
+      "related_sources": [
+        {
+          "source_name": "Sohu",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcFVjaEdiOWFLQm0tMmRPTUEwZmlrXy1uTmtnM0t5ZnJjV1c1M1hOdUo3ZFZTcjB5VDRyN3lSS2k3RTB2bnlxcW9XT2pDWjk3TUlRNGpVOUVuVVlUZWZ5aWtkaUJvMkdfNEpoVHpnWTZCWmp0aW5TNVhKdEc4b0s1TThnMk1NVGtXeTFiUw?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "0e3ef724a2632cb8"
+      ],
+      "local_image": "images/0e3ef724a2632cb8.jpg"
+    },
+    {
+      "id": "b8e8512ce24b7110",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9NS3NWWVhlRnBHM3VBaG51YlhDNmcxZUVzQlFMZmhuZDRJMUh2bU1aelFpSV9id25QQ21NSzhxR2wza19yS2ktVGhqUVZSaDlUcXc?oc=5",
+      "source_id": "gnews_zh_finance",
+      "source_name": "cn.qdnd.vn",
+      "lang": "zh",
+      "raw_title": "老挝国家和政府向多个集体和个人授予勋章、奖章",
+      "raw_summary": "",
+      "image_url": "https://www.bing.com/th?id=ONUT.nXQAVwygpn_A6-1raAp6KQ&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-05T10:27:00+00:00",
+      "fetched_at": "2026-12-05T14:24:44.983010+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "politics",
+      "title": "老挝国家和政府授予勋章、奖章",
+      "summary": "老挝国家和政府向多个集体和个人授予勋章、奖章，表彰其贡献。",
+      "importance": 4,
+      "tags_json": "[\"老挝国家\", \"政府\"]",
+      "shock_level": "low",
+      "sentiment": "positive",
+      "sentiment_score": 0.5,
+      "policy_flag": true,
+      "entities_json": "[\"老挝国家\", \"政府\", \"勋章\"]",
+      "first_shown_date": null,
+      "body_text": "人民军队报：12月4日，老挝国家和政府向越南有关集体和个人颁授友谊勋章、友谊奖章和奖状的仪式在河内举行。 老挝人民革命党中央书记处书记、国防部副部长、老挝人民军总政治局主任、老挝政府特别工作委员会主任翁松·印潘匹米（Vongsone Inpanphim）上将与越共中央委员、国防部副部长、越南政府特别工作委员会主任阮文熊上将共同主持仪式。越方出席仪式的有：越南人民军总政治局副主任黎明光中将、越南人民 ...",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "https://cn.qdnd.vn/cid-6126/7185/-639852",
+      "body_zh": "人民军队报：12月4日，老挝国家和政府向越南有关集体和个人颁授友谊勋章、友谊奖章和奖状的仪式在河内举行。 老挝人民革命党中央书记处书记、国防部副部长、老挝人民军总政治局主任、老挝政府特别工作委员会主任翁松·印潘匹米（Vongsone Inpanphim）上将与越共中央委员、国防部副部长、越南政府特别工作委员会主任阮文熊上将共同主持仪式。越方出席仪式的有：越南人民军总政治局副主任黎明光中将、越南人民 ...",
+      "tags": [
+        "老挝国家",
+        "政府"
+      ],
+      "entities": [
+        "老挝国家",
+        "政府",
+        "勋章"
+      ],
+      "detail_points": [
+        "老挝国家和政府在河内举行仪式，向越南集体和个人颁发友谊勋章、友谊奖章和奖状。",
+        "仪式由老挝人民革命党中央书记处书记翁松·印潘匹米上将和越南人民军总政治局副主任阮文熊上将共同主持。",
+        "越南人民军总政治局副主任黎明光中将等越南高级官员出席了仪式。",
+        "此次授勋旨在表彰越南与老挝之间的友好关系和合作。"
+      ],
+      "direct_url": "https://cn.qdnd.vn/cid-6126/7185/-639852",
+      "related_sources": [
+        {
+          "source_name": "cn.qdnd.vn",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9NS3NWWVhlRnBHM3VBaG51YlhDNmcxZUVzQlFMZmhuZDRJMUh2bU1aelFpSV9id25QQ21NSzhxR2wza19yS2ktVGhqUVZSaDlUcXc?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "b8e8512ce24b7110"
+      ],
+      "local_image": "images/b8e8512ce24b7110.jpg"
+    },
+    {
+      "id": "059365ab6ce8c2a9",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE54bzljOEt2djh4SkR2aW03RjFzek9wYVFDMG5xSE1mOHh5OUdfRk90d2cweXJWSE05YVhINXA3VXJ2a094ZENaYzRiSW5lSy0wcTdLZ1ZYMjJlU1MzTG1v?oc=5",
+      "source_id": "gnews_zh_finance",
+      "source_name": "华人头条",
+      "lang": "zh",
+      "raw_title": "老挝工贸部计量司与PMS公司签署合作协议共建贵金属检测认证体系_苏里南_新闻",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-05T09:45:00+00:00",
+      "fetched_at": "2026-12-05T14:24:44.983010+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "老挝工贸部与PMS公司共建贵金属检测认证体系",
+      "summary": "老挝工贸部计量司与PMS公司签署合作协议，共建贵金属检测认证体系。",
+      "importance": 4,
+      "tags_json": "[\"老挝工贸部\", \"PMS公司\"]",
       "shock_level": "low",
       "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "policy_flag": false,
-      "entities_json": "[]",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"老挝工贸部\", \"PMS公司\"]",
       "first_shown_date": null,
       "body_text": "",
       "summary_basis": "snippet",
@@ -597,48 +437,52 @@
       "resolved_url": "",
       "body_zh": "",
       "tags": [
-        "宏观与摩擦"
+        "老挝工贸部",
+        "PMS公司"
       ],
-      "entities": [],
+      "entities": [
+        "老挝工贸部",
+        "PMS公司"
+      ],
       "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4wSGtwb3BaTjlydkJJaWM4SWlfdGRRbWE2MVJSa1Z5MUR1Q0tsbTRyX1Q1VzRka1dGUURlOXF5R1FxMFQ1RXo2RDczRXI2allBQnBCX21nX21qMTAyMTd0MHptSFlvNkxLT045dw?oc=5",
+      "direct_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE54bzljOEt2djh4SkR2aW03RjFzek9wYVFDMG5xSE1mOHh5OUdfRk90d2cweXJWSE05YVhINXA3VXJ2a094ZENaYzRiSW5lSy0wcTdLZ1ZYMjJlU1MzTG1v?oc=5",
       "related_sources": [
         {
-          "source_name": "中华网",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4wSGtwb3BaTjlydkJJaWM4SWlfdGRRbWE2MVJSa1Z5MUR1Q0tsbTRyX1Q1VzRka1dGUURlOXF5R1FxMFQ1RXo2RDczRXI2allBQnBCX21nX21qMTAyMTd0MHptSFlvNkxLT045dw?oc=5"
+          "source_name": "华人头条",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE54bzljOEt2djh4SkR2aW03RjFzek9wYVFDMG5xSE1mOHh5OUdfRk90d2cweXJWSE05YVhINXA3VXJ2a094ZENaYzRiSW5lSy0wcTdLZ1ZYMjJlU1MzTG1v?oc=5"
         }
       ],
       "source_count": 1,
       "merged_ids": [
-        "98fe272eaf8903af"
+        "059365ab6ce8c2a9"
       ],
       "local_image": ""
     },
     {
-      "id": "8703b4c480064ede",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQQXZXakl5X3dpbnlhMmdRcHlqSEZpQXN2WklyVGV3ZXFQbW53aVFQTEdtWWxZYnozM3JVVTdvU19sd0NTaUNfaE1yLWtaLTlBU3dCdlBXWnhzTm1NMDM2cF9jY2Ftc3lNNTBIRzlHWWxLNjhybVNlMWYyZU1wQk5pYXFTU25fMG16azBpOWViOTRNV0I3XzlMeUR4clVoMnZ1YThsYmRINkliY01Jc3I0LVNZT21nMko0cWk5cldOQUNNWGhjWmFiaE4zZVFWWDlIeFJLV3FrYVNFTTlENDU2YTlwakNzODRjeVgyR0JvNGZlQjN2U3N4Njg5c2E?oc=5",
-      "source_id": "gnews_en_trade",
-      "source_name": "The Star",
+      "id": "0cfd1951fcbf7607",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBucmZGSzFvaXM5VDczcFpPaU9uQ1hoLTRKUUsyRWZ4WEp5Nk42MGR0c20xdnZyNjc4Y0VCdHlDaEM3T0VKSmNQbFEwRWxyRUtDU21BTTFn?oc=5",
+      "source_id": "gnews_en_local",
+      "source_name": "ຂ່າວສານປະເທດລາວ",
       "lang": "en",
-      "raw_title": "Laos-China Railway carries more than 82 million passengers and 96 million tonnes of freight in five years",
+      "raw_title": "Lao Larb and Chinese Cuisine Gain UNESCO Recognition, Celebrating Cultural Diversity",
       "raw_summary": "",
       "image_url": "",
-      "published_at": "2026-12-05T05:01:00+00:00",
+      "published_at": "2026-12-05T08:49:00+00:00",
       "fetched_at": "2026-12-05T14:24:44.983010+00:00",
-      "category_hint": "trade_fdi",
+      "category_hint": "mixed",
       "processed": 1,
-      "processed_mode": "heuristic",
+      "processed_mode": "llm",
       "is_relevant": 1,
-      "category": "trade_fdi",
-      "title": "Laos-China Railway carries more than 82 million passengers and 96 million tonnes of…",
-      "summary": "【国际贸易、关税与供应链】来自 The Star 的定向监测线索：点击可直达原文核查细节。",
-      "importance": 3,
-      "tags_json": "[\"贸易与关税\"]",
+      "category": "culture",
+      "title": "老挝和中国菜获联合国教科文组织认可",
+      "summary": "老挝拉巴和中国菜获联合国教科文组织认可，庆祝文化多样性。",
+      "importance": 4,
+      "tags_json": "[\"老挝拉巴\", \"中国菜\"]",
       "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
+      "sentiment": "positive",
+      "sentiment_score": 0.7,
       "policy_flag": true,
-      "entities_json": "[]",
+      "entities_json": "[\"老挝拉巴\", \"中国菜\", \"联合国教科文组织\"]",
       "first_shown_date": null,
       "body_text": "",
       "summary_basis": "snippet",
@@ -646,20 +490,186 @@
       "resolved_url": "",
       "body_zh": "",
       "tags": [
-        "贸易与关税"
+        "老挝拉巴",
+        "中国菜"
       ],
-      "entities": [],
+      "entities": [
+        "老挝拉巴",
+        "中国菜",
+        "联合国教科文组织"
+      ],
       "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQQXZXakl5X3dpbnlhMmdRcHlqSEZpQXN2WklyVGV3ZXFQbW53aVFQTEdtWWxZYnozM3JVVTdvU19sd0NTaUNfaE1yLWtaLTlBU3dCdlBXWnhzTm1NMDM2cF9jY2Ftc3lNNTBIRzlHWWxLNjhybVNlMWYyZU1wQk5pYXFTU25fMG16azBpOWViOTRNV0I3XzlMeUR4clVoMnZ1YThsYmRINkliY01Jc3I0LVNZT21nMko0cWk5cldOQUNNWGhjWmFiaE4zZVFWWDlIeFJLV3FrYVNFTTlENDU2YTlwakNzODRjeVgyR0JvNGZlQjN2U3N4Njg5c2E?oc=5",
+      "direct_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBucmZGSzFvaXM5VDczcFpPaU9uQ1hoLTRKUUsyRWZ4WEp5Nk42MGR0c20xdnZyNjc4Y0VCdHlDaEM3T0VKSmNQbFEwRWxyRUtDU21BTTFn?oc=5",
       "related_sources": [
         {
-          "source_name": "The Star",
-          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQQXZXakl5X3dpbnlhMmdRcHlqSEZpQXN2WklyVGV3ZXFQbW53aVFQTEdtWWxZYnozM3JVVTdvU19sd0NTaUNfaE1yLWtaLTlBU3dCdlBXWnhzTm1NMDM2cF9jY2Ftc3lNNTBIRzlHWWxLNjhybVNlMWYyZU1wQk5pYXFTU25fMG16azBpOWViOTRNV0I3XzlMeUR4clVoMnZ1YThsYmRINkliY01Jc3I0LVNZT21nMko0cWk5cldOQUNNWGhjWmFiaE4zZVFWWDlIeFJLV3FrYVNFTTlENDU2YTlwakNzODRjeVgyR0JvNGZlQjN2U3N4Njg5c2E?oc=5"
+          "source_name": "ຂ່າວສານປະເທດລາວ",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBucmZGSzFvaXM5VDczcFpPaU9uQ1hoLTRKUUsyRWZ4WEp5Nk42MGR0c20xdnZyNjc4Y0VCdHlDaEM3T0VKSmNQbFEwRWxyRUtDU21BTTFn?oc=5"
         }
       ],
       "source_count": 1,
       "merged_ids": [
-        "8703b4c480064ede"
+        "0cfd1951fcbf7607"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "3182b733056b66e8",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTjF6bGYwMmw3MXhrUUpwMHBQNjFQaExwQzAwTDY2ZEVMNUlwa3djMzZ0cGY4WlNlMjI0ZzZjUENzVGxsbFVBRFZuNlFfRHZHUG9jbHVqTk13cm16Tm95MUZDazFZaUNWTTlLcVNNMmdJTDlxT2FWTi0xNlRjX3Z2aXRnRGV6bkpfOVd2RTlkVjBvMG9Mb0NzeldWS3A4a05pM01IS2RCSDFhalZjV1NGaWlZQQ?oc=5",
+      "source_id": "gnews_en_trade",
+      "source_name": "CGTN",
+      "lang": "en",
+      "raw_title": "China-Laos Railway: When elephants meet trains, people keep the peace",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-05T08:29:33+00:00",
+      "fetched_at": "2026-12-05T14:24:44.983010+00:00",
+      "category_hint": "trade_fdi",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "diplomacy",
+      "title": "中老铁路：大象与火车相遇，人们保持和平",
+      "summary": "中老铁路项目展示了中老两国在基础设施建设方面的合作，强调了和谐共处的理念。",
+      "importance": 4,
+      "tags_json": "[\"中老铁路\"]",
+      "shock_level": "low",
+      "sentiment": "positive",
+      "sentiment_score": 0.8,
+      "policy_flag": true,
+      "entities_json": "[\"中老铁路\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "中老铁路"
+      ],
+      "entities": [
+        "中老铁路"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTjF6bGYwMmw3MXhrUUpwMHBQNjFQaExwQzAwTDY2ZEVMNUlwa3djMzZ0cGY4WlNlMjI0ZzZjUENzVGxsbFVBRFZuNlFfRHZHUG9jbHVqTk13cm16Tm95MUZDazFZaUNWTTlLcVNNMmdJTDlxT2FWTi0xNlRjX3Z2aXRnRGV6bkpfOVd2RTlkVjBvMG9Mb0NzeldWS3A4a05pM01IS2RCSDFhalZjV1NGaWlZQQ?oc=5",
+      "related_sources": [
+        {
+          "source_name": "CGTN",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTjF6bGYwMmw3MXhrUUpwMHBQNjFQaExwQzAwTDY2ZEVMNUlwa3djMzZ0cGY4WlNlMjI0ZzZjUENzVGxsbFVBRFZuNlFfRHZHUG9jbHVqTk13cm16Tm95MUZDazFZaUNWTTlLcVNNMmdJTDlxT2FWTi0xNlRjX3Z2aXRnRGV6bkpfOVd2RTlkVjBvMG9Mb0NzeldWS3A4a05pM01IS2RCSDFhalZjV1NGaWlZQQ?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "3182b733056b66e8"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "c85a64890bad993a",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE54MnhzdTFOc1NDZzRlS2tZeHg5Mm1lSXlmNGhVdEtwR2pBYmJHRXR6UmUxX0l1M2RnSDJ1WlBkWEE0cENpRlA3NFA0cDNldm1EUFpR?oc=5",
+      "source_id": "gnews_zh_finance",
+      "source_name": "网易新闻客户端",
+      "lang": "zh",
+      "raw_title": "中老铁路助力老挝金花村蔬菜种植发展",
+      "raw_summary": "",
+      "image_url": "https://www.bing.com/th?id=ONUT.euj5yT0XwK2wMj3byDV_pw&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-04T18:12:33+00:00",
+      "fetched_at": "2026-12-05T14:24:44.983010+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "中老铁路助力老挝金花村蔬菜种植",
+      "summary": "中老铁路促进了老挝金花村的蔬菜种植业发展。",
+      "importance": 4,
+      "tags_json": "[\"中老铁路\", \"老挝金花村\"]",
+      "shock_level": "low",
+      "sentiment": "positive",
+      "sentiment_score": 0.5,
+      "policy_flag": true,
+      "entities_json": "[\"中老铁路\", \"老挝金花村\"]",
+      "first_shown_date": null,
+      "body_text": "中老铁路的终点，是老挝首都万象。在万象城郊的金花村，一座座蔬菜大棚整齐铺展。中老铁路开通以后，中国的人才和技术不断来到老挝，村民的菜种得越来越好，学的种植本领，真正变成了能换钱的收成。 该文观点仅代表作者本人，搜狐号系信息发布平台，搜狐仅提供信息存储空间服务。",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "https://www.sohu.com/a/1110465028_267106",
+      "body_zh": "中老铁路的终点，是老挝首都万象。在万象城郊的金花村，一座座蔬菜大棚整齐铺展。中老铁路开通以后，中国的人才和技术不断来到老挝，村民的菜种得越来越好，学的种植本领，真正变成了能换钱的收成。 该文观点仅代表作者本人，搜狐号系信息发布平台，搜狐仅提供信息存储空间服务。",
+      "tags": [
+        "中老铁路",
+        "老挝金花村"
+      ],
+      "entities": [
+        "中老铁路",
+        "老挝金花村"
+      ],
+      "detail_points": [
+        "中老铁路开通后，中国人才和技术助力老挝金花村蔬菜种植业发展",
+        "村民通过学习种植技术，提高了蔬菜品质和产量",
+        "铁路促进了当地经济，使村民收益增加"
+      ],
+      "direct_url": "https://www.sohu.com/a/1110465028_267106",
+      "related_sources": [
+        {
+          "source_name": "网易新闻客户端",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE54MnhzdTFOc1NDZzRlS2tZeHg5Mm1lSXlmNGhVdEtwR2pBYmJHRXR6UmUxX0l1M2RnSDJ1WlBkWEE0cENpRlA3NFA0cDNldm1EUFpR?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "c85a64890bad993a"
+      ],
+      "local_image": "images/c85a64890bad993a.jpg"
+    },
+    {
+      "id": "9adb343443d81d7d",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1QTDRlaUFNbFlDTWhSYVpwR2E3aVp3d2RtdVBMVVRqRUNGMWtYdnVPWXRUdGE2cGktQ0NXOHZMclhOM25PaC14b0NzeFF0cG5IWVRz?oc=5",
+      "source_id": "gnews_zh_finance",
+      "source_name": "网易新闻客户端",
+      "lang": "zh",
+      "raw_title": "中老铁路改变老挝年轻人生活，点亮眼界与梦想",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-05T02:45:19+00:00",
+      "fetched_at": "2026-12-05T15:00:28.938504+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "society",
+      "title": "中老铁路改变老挝年轻人生活",
+      "summary": "中老铁路的开通运营改变了老挝年轻人的生活，提升了他们的视野和梦想。",
+      "importance": 3,
+      "tags_json": "[\"中老铁路\", \"老挝年轻人\"]",
+      "shock_level": "low",
+      "sentiment": "positive",
+      "sentiment_score": 0.6,
+      "policy_flag": true,
+      "entities_json": "[\"中老铁路\", \"老挝年轻人\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "中老铁路",
+        "老挝年轻人"
+      ],
+      "entities": [
+        "中老铁路",
+        "老挝年轻人"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1QTDRlaUFNbFlDTWhSYVpwR2E3aVp3d2RtdVBMVVRqRUNGMWtYdnVPWXRUdGE2cGktQ0NXOHZMclhOM25PaC14b0NzeFF0cG5IWVRz?oc=5",
+      "related_sources": [
+        {
+          "source_name": "网易新闻客户端",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1QTDRlaUFNbFlDTWhSYVpwR2E3aVp3d2RtdVBMVVRqRUNGMWtYdnVPWXRUdGE2cGktQ0NXOHZMclhOM25PaC14b0NzeFF0cG5IWVRz?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "9adb343443d81d7d"
       ],
       "local_image": ""
     },
@@ -676,18 +686,18 @@
       "fetched_at": "2026-12-05T14:24:44.983010+00:00",
       "category_hint": "mixed",
       "processed": 1,
-      "processed_mode": "heuristic",
+      "processed_mode": "llm",
       "is_relevant": 1,
-      "category": "trade_fdi",
-      "title": "中老铁路开通运营5周年｜云南勐腊：跨越国界的健康守护",
-      "summary": "【国际贸易、关税与供应链】来自 新华网 的定向监测线索：涉及 中老铁路/电力出口，点击可直达原文核查细节。",
+      "category": "society",
+      "title": "中老铁路运营五周年：云南勐腊的健康守护",
+      "summary": "中老铁路开通五周年之际，云南勐腊通过铁路实现了跨越国界的健康守护。",
       "importance": 3,
-      "tags_json": "[\"中老铁路/电力出口\"]",
+      "tags_json": "[\"中老铁路\", \"云南勐腊\"]",
       "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
+      "sentiment": "positive",
+      "sentiment_score": 0.7,
       "policy_flag": true,
-      "entities_json": "[\"中老铁路/电力出口\"]",
+      "entities_json": "[\"中老铁路\", \"云南勐腊\"]",
       "first_shown_date": null,
       "body_text": "",
       "summary_basis": "snippet",
@@ -695,10 +705,12 @@
       "resolved_url": "",
       "body_zh": "",
       "tags": [
-        "中老铁路/电力出口"
+        "中老铁路",
+        "云南勐腊"
       ],
       "entities": [
-        "中老铁路/电力出口"
+        "中老铁路",
+        "云南勐腊"
       ],
       "detail_points": [],
       "direct_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBqMU93dFFfZ09NTkR1ejU4NTI5N1VPWkRGcGdaaDM3R2oxNmZfZkZHTGgyVTd0eHRDc25iWm5Sb0ZDNjlSNnR6N1hEbHBtZjBjcENEMVhnLTQ3VjFjRWp5OUpHQ1pidF93aWs3Z2wyTEIyZ3NnUi1EX1ln?oc=5",
@@ -711,155 +723,6 @@
       "source_count": 1,
       "merged_ids": [
         "929672579342866d"
-      ],
-      "local_image": ""
-    },
-    {
-      "id": "a2f9fa0ee0164e2f",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE16NEFrZ1ROZXJQQnJhUGFvUE5YV3pIeHVUeXBsbnliOHVXTEctdE05Sl9LazBCbDJBZFFKLWZSUUQtMUxxSzdlZXItekkxbkNZYkZMSXJ6NmFnYVRsVVlqb0N5Z3dtUndabU85dlMyMVpETGVQLS10YWZn?oc=5",
-      "source_id": "gnews_zh_finance",
-      "source_name": "新华网",
-      "lang": "zh",
-      "raw_title": "寻迹中国丨一轨相通 老挝女孩的云南边境小城求学记",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-05T01:13:56+00:00",
-      "fetched_at": "2026-12-05T14:24:44.983010+00:00",
-      "category_hint": "mixed",
-      "processed": 1,
-      "processed_mode": "heuristic",
-      "is_relevant": 1,
-      "category": "macro_market",
-      "title": "寻迹中国丨一轨相通 老挝女孩的云南边境小城求学记",
-      "summary": "【宏观数据与市场分割信号】来自 新华网 的定向监测线索：点击可直达原文核查细节。",
-      "importance": 3,
-      "tags_json": "[\"宏观与摩擦\"]",
-      "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "policy_flag": false,
-      "entities_json": "[]",
-      "first_shown_date": null,
-      "body_text": "",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "宏观与摩擦"
-      ],
-      "entities": [],
-      "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE16NEFrZ1ROZXJQQnJhUGFvUE5YV3pIeHVUeXBsbnliOHVXTEctdE05Sl9LazBCbDJBZFFKLWZSUUQtMUxxSzdlZXItekkxbkNZYkZMSXJ6NmFnYVRsVVlqb0N5Z3dtUndabU85dlMyMVpETGVQLS10YWZn?oc=5",
-      "related_sources": [
-        {
-          "source_name": "新华网",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE16NEFrZ1ROZXJQQnJhUGFvUE5YV3pIeHVUeXBsbnliOHVXTEctdE05Sl9LazBCbDJBZFFKLWZSUUQtMUxxSzdlZXItekkxbkNZYkZMSXJ6NmFnYVRsVVlqb0N5Z3dtUndabU85dlMyMVpETGVQLS10YWZn?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "a2f9fa0ee0164e2f"
-      ],
-      "local_image": ""
-    },
-    {
-      "id": "9f15e116fd2ac7c7",
-      "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOblV4bi16cjhUOE1NYzNxX2VCM09Wa3NRUGxHWDBDc2RjQVpRaWo3WW5uYzlLcFd2RVlrN09RdHBiajM5WkpsQW0wVkVFdnVuNXc4UVVLNVNoNnRGUGN3R051ZVQyRkp5UGZ1M1FGZnFvSEtpUlgybm1JZHNFbXpkWVVlVHFoX3pDYXJqMkZDOE9aZ3FFMU5mV3dMaHdTSzBkRllJdE5BNVZVLWlkM3pldW5pMFpNb3hnSHNiMjFreXZkVnJ2MWNHMEh1UDQ0c0lSSGR5N2NLdTEzSmtYZ0JpcVc2eXRzYWpZbDlBOVdxR0M2S0pOT1BZZXdFdUlNYnAxa3dNTk9tRm9YSkxKT09PRDVQVXN6THdDMmdzZkwzbmhjcHlMUzViUk9lU0s0X1FYSWVUZDBTZThRUWRScW1KdG5lVQ?oc=5",
-      "source_id": "gnews_en_local",
-      "source_name": "Laotian Times",
-      "lang": "en",
-      "raw_title": "Artera Receives Frost & Sullivan's 2026 North American AI-Powered Breast Cancer Stratification Technology Innovation Leadership Recognition for Excellence in AI-Enabled Precision Oncology",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-04T19:00:00+00:00",
-      "fetched_at": "2026-12-05T14:24:44.983010+00:00",
-      "category_hint": "mixed",
-      "processed": 1,
-      "processed_mode": "heuristic",
-      "is_relevant": 1,
-      "category": "policy_reg",
-      "title": "Artera Receives Frost & Sullivan's 2026 North American AI-Powered Breast Cancer…",
-      "summary": "【制度改革与金融监管】来自 Laotian Times 的定向监测线索：点击可直达原文核查细节。",
-      "importance": 3,
-      "tags_json": "[\"制度与监管\"]",
-      "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "policy_flag": true,
-      "entities_json": "[]",
-      "first_shown_date": null,
-      "body_text": "",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "制度与监管"
-      ],
-      "entities": [],
-      "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOblV4bi16cjhUOE1NYzNxX2VCM09Wa3NRUGxHWDBDc2RjQVpRaWo3WW5uYzlLcFd2RVlrN09RdHBiajM5WkpsQW0wVkVFdnVuNXc4UVVLNVNoNnRGUGN3R051ZVQyRkp5UGZ1M1FGZnFvSEtpUlgybm1JZHNFbXpkWVVlVHFoX3pDYXJqMkZDOE9aZ3FFMU5mV3dMaHdTSzBkRllJdE5BNVZVLWlkM3pldW5pMFpNb3hnSHNiMjFreXZkVnJ2MWNHMEh1UDQ0c0lSSGR5N2NLdTEzSmtYZ0JpcVc2eXRzYWpZbDlBOVdxR0M2S0pOT1BZZXdFdUlNYnAxa3dNTk9tRm9YSkxKT09PRDVQVXN6THdDMmdzZkwzbmhjcHlMUzViUk9lU0s0X1FYSWVUZDBTZThRUWRScW1KdG5lVQ?oc=5",
-      "related_sources": [
-        {
-          "source_name": "Laotian Times",
-          "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOblV4bi16cjhUOE1NYzNxX2VCM09Wa3NRUGxHWDBDc2RjQVpRaWo3WW5uYzlLcFd2RVlrN09RdHBiajM5WkpsQW0wVkVFdnVuNXc4UVVLNVNoNnRGUGN3R051ZVQyRkp5UGZ1M1FGZnFvSEtpUlgybm1JZHNFbXpkWVVlVHFoX3pDYXJqMkZDOE9aZ3FFMU5mV3dMaHdTSzBkRllJdE5BNVZVLWlkM3pldW5pMFpNb3hnSHNiMjFreXZkVnJ2MWNHMEh1UDQ0c0lSSGR5N2NLdTEzSmtYZ0JpcVc2eXRzYWpZbDlBOVdxR0M2S0pOT1BZZXdFdUlNYnAxa3dNTk9tRm9YSkxKT09PRDVQVXN6THdDMmdzZkwzbmhjcHlMUzViUk9lU0s0X1FYSWVUZDBTZThRUWRScW1KdG5lVQ?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "9f15e116fd2ac7c7"
-      ],
-      "local_image": ""
-    },
-    {
-      "id": "c85a64890bad993a",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE54MnhzdTFOc1NDZzRlS2tZeHg5Mm1lSXlmNGhVdEtwR2pBYmJHRXR6UmUxX0l1M2RnSDJ1WlBkWEE0cENpRlA3NFA0cDNldm1EUFpR?oc=5",
-      "source_id": "gnews_zh_finance",
-      "source_name": "网易新闻客户端",
-      "lang": "zh",
-      "raw_title": "中老铁路助力老挝金花村蔬菜种植发展",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-04T18:12:33+00:00",
-      "fetched_at": "2026-12-05T14:24:44.983010+00:00",
-      "category_hint": "mixed",
-      "processed": 1,
-      "processed_mode": "heuristic",
-      "is_relevant": 1,
-      "category": "trade_fdi",
-      "title": "中老铁路助力老挝金花村蔬菜种植发展",
-      "summary": "【国际贸易、关税与供应链】来自 网易新闻客户端 的定向监测线索：涉及 中老铁路/电力出口，点击可直达原文核查细节。",
-      "importance": 3,
-      "tags_json": "[\"中老铁路/电力出口\"]",
-      "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "policy_flag": true,
-      "entities_json": "[\"中老铁路/电力出口\"]",
-      "first_shown_date": null,
-      "body_text": "",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "中老铁路/电力出口"
-      ],
-      "entities": [
-        "中老铁路/电力出口"
-      ],
-      "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE54MnhzdTFOc1NDZzRlS2tZeHg5Mm1lSXlmNGhVdEtwR2pBYmJHRXR6UmUxX0l1M2RnSDJ1WlBkWEE0cENpRlA3NFA0cDNldm1EUFpR?oc=5",
-      "related_sources": [
-        {
-          "source_name": "网易新闻客户端",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE54MnhzdTFOc1NDZzRlS2tZeHg5Mm1lSXlmNGhVdEtwR2pBYmJHRXR6UmUxX0l1M2RnSDJ1WlBkWEE0cENpRlA3NFA0cDNldm1EUFpR?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "c85a64890bad993a"
       ],
       "local_image": ""
     }

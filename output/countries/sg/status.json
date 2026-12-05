@@ -1,40 +1,15 @@
 {
   "country": "sg",
   "country_zh": "新加坡",
-  "level": "degraded",
-  "level_label": "⚠️ 部分异常",
-  "message": "6 个信源抓取失败（宏观、通胀与新元市场（Bing）、政局、预算与治理（Bing）、新加坡官方机构（MAS/MTI/SGX/EDB/MOF）、贸易、关税与芯片管制（Bing）等）",
-  "checked_at": "2026-12-05T22:23:56+08:00",
-  "sources_total": 17,
-  "sources_failed": [
-    {
-      "name": "宏观、通胀与新元市场（Bing）",
-      "error": "ParseError: syntax error: line 1, column 0"
-    },
-    {
-      "name": "政局、预算与治理（Bing）",
-      "error": "ParseError: syntax error: line 1, column 0"
-    },
-    {
-      "name": "新加坡官方机构（MAS/MTI/SGX/EDB/MOF）",
-      "error": "ParseError: syntax error: line 1, column 0"
-    },
-    {
-      "name": "贸易、关税与芯片管制（Bing）",
-      "error": "ParseError: syntax error: line 1, column 0"
-    },
-    {
-      "name": "金管局与金融监管（Bing）",
-      "error": "ParseError: syntax error: line 1, column 0"
-    },
-    {
-      "name": "银行、主权基金与企业（Bing）",
-      "error": "ParseError: syntax error: line 1, column 0"
-    }
-  ],
+  "level": "ok",
+  "level_label": "✅ 运行正常",
+  "message": "全部信源与功能正常",
+  "checked_at": "2026-12-05T23:12:54+08:00",
+  "sources_total": 18,
+  "sources_failed": [],
   "sources_empty": [],
   "curated_count": 24,
-  "ai_enabled": false,
-  "ai_processed_this_run": 0,
+  "ai_enabled": true,
+  "ai_processed_this_run": 146,
   "fx_ok": true
 }

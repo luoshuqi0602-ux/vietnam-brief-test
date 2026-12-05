@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-05T22:27:56.842683+08:00",
+  "generated_at": "2026-12-05T23:12:52.878698+08:00",
   "country": {
     "code": "tl",
     "flag": "🇹🇱",
     "name_zh": "东帝汶",
     "name_en": "Timor-Leste",
-    "title": "东帝汶金融实证政经简报",
-    "title_en": "TIMOR-LESTE EMPIRICAL FINANCE BRIEF",
-    "subtitle": "面向金融实证研究的东帝汶入盟整合（2026–2030）、石油主权基金、大日出气田开发与财政改革追踪",
+    "title": "东帝汶国别动态每日简报",
+    "title_en": "TIMOR-LESTE DAILY BRIEFING",
+    "subtitle": "覆盖政治、经济、文化、社会、生态、对外外交与军事七大维度的东帝汶每日精选动态",
     "currency": "USD",
     "fx_quote_mode": "usd_official",
     "fx_source_label": "OpenER 汇价",
@@ -17,27 +17,41 @@
     "update_time_label": "每日 08:30 / 12:00 / 18:00 自动更新",
     "footer_note": "仅供内部研究参考 · 新闻内容与配图版权归原媒体所有"
   },
-  "mode": "heuristic",
+  "mode": "llm",
   "sources": [
+    {
+      "id": "tatoli_pt",
+      "name": "Tatoli 葡文新闻",
+      "lang": "pt",
+      "count": 10,
+      "error": null
+    },
     {
       "id": "tatoli_en",
       "name": "东帝汶国家通讯社 Tatoli（英文）",
       "lang": "en",
-      "count": 9,
+      "count": 10,
+      "error": null
+    },
+    {
+      "id": "gnews_en_country_7dim",
+      "name": "东帝汶外交防务与社会生态动态",
+      "lang": "en",
+      "count": 4,
       "error": null
     },
     {
       "id": "bing_official",
       "name": "东帝汶官方与能源（BCTL/财政部/石油基金）",
       "lang": "en",
-      "count": 0,
-      "error": "ParseError: syntax error: line 1, column 0"
+      "count": 4,
+      "error": null
     },
     {
       "id": "tl_gov_en",
       "name": "东帝汶政府官方门户",
       "lang": "en",
-      "count": 9,
+      "count": 10,
       "error": null
     },
     {
@@ -58,43 +72,43 @@
       "id": "bing_policy",
       "name": "入盟整合与财税立法（Bing）",
       "lang": "en",
-      "count": 0,
-      "error": "ParseError: syntax error: line 1, column 0"
+      "count": 2,
+      "error": null
     },
     {
       "id": "gnews_en_intl",
       "name": "国际外媒东帝汶政经",
       "lang": "en",
-      "count": 5,
+      "count": 6,
       "error": null
     },
     {
       "id": "bing_trade",
       "name": "大日出气田、贸易与外资（Bing）",
       "lang": "en",
-      "count": 0,
-      "error": "ParseError: syntax error: line 1, column 0"
+      "count": 1,
+      "error": null
     },
     {
       "id": "bing_macro",
       "name": "宏观、石油基金与多边评估（Bing）",
       "lang": "en",
-      "count": 0,
-      "error": "ParseError: syntax error: line 1, column 0"
+      "count": 4,
+      "error": null
     },
     {
       "id": "bing_politics",
       "name": "政局与议会治理（Bing）",
       "lang": "en",
-      "count": 0,
-      "error": "ParseError: syntax error: line 1, column 0"
+      "count": 1,
+      "error": null
     },
     {
       "id": "bing_credit",
       "name": "银行、能源公司与基建融资（Bing）",
       "lang": "en",
-      "count": 0,
-      "error": "ParseError: syntax error: line 1, column 0"
+      "count": 2,
+      "error": null
     }
   ],
   "fx": {
@@ -145,61 +159,118 @@
       }
     ]
   },
-  "curated_count": 7,
+  "curated_count": 5,
   "high_shocks": 0,
-  "archive_count": 24,
+  "archive_count": 28,
   "pdf": "briefing_latest.pdf",
   "articles": [
     {
-      "id": "27cbb84a7dfd63d2",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQM1VpT1RicXpmU1hTOUJOaGRBdWQxSE12WWdPQlk3LTdWb3lqbXBMU0tOMlRYTTFGLXRwWHdleDdBVDBHeXg3UmpHTVRaRzVyS2xCRGRqUG9TeS1QUlJ2cGVJMW9ueURHdkczM2d4RDV2X29FREtMLVZEekZidEtxeEZkOUxGR0xWZVhnMU1Ea3R1Wk82NUphQUl3aVkzbHg1cGI4ejJDc2VLb0xkbnBXeDd0MEN5NG1HWlA2U3VyMVdVV0Y2dkwwMUQxeTAwZw?oc=5",
-      "source_id": "gnews_en_policy",
-      "source_name": "Utkarsh Classes",
-      "lang": "en",
-      "raw_title": "Free 30-Day Multiple-Entry e-Visas for 11 ASEAN Nations: India",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-05T08:45:28+00:00",
-      "fetched_at": "2026-12-05T14:25:19.273469+00:00",
-      "category_hint": "policy_reg",
+      "id": "b16250a81348eb31",
+      "url": "https://tatoli.tl/2026/12/05/pm-xanana-servisu-medisina-mak-oferese-esperansa-no-garantia-saude-ba-sosiedade/",
+      "source_id": "tatoli_pt",
+      "source_name": "Tatoli 葡文新闻",
+      "lang": "pt",
+      "raw_title": "PM Xanana: Servisu medisina mak oferese esperansa no garantia saúde ba sosiedade",
+      "raw_summary": "DILI, 05 Dezembru 2026 (TATOLI)-Primeiru-Ministru konsidera servisu husi medisina nian oferese esperansa, dignidade no garantia saúde públiku ba sosiedade sira, tanba sira nu’udar profisionál saúde ne’ebé tau matan ba ema-nia moris. “Ha’u komprende katak loron ida-ne’e, hodi fó onra ba Carlos Finlay Barrés, médiku no sientista Kubanu eminente ne’ebé nia servisu kontribui ba avansu sira ... The post PM Xanana: Servisu medisina mak oferese esperansa no garantia saúde ba sosiedade appeared first on TATOLI Agência Noticiosa de Timor-Leste .",
+      "image_url": "https://tatoli.tl/wp-content/uploads/2026/12/IMG-20261205-WA0059.jpg",
+      "published_at": "2026-12-05T12:54:09+00:00",
+      "fetched_at": "2026-12-05T15:07:58.809924+00:00",
+      "category_hint": "politics",
       "processed": 1,
-      "processed_mode": "heuristic",
+      "processed_mode": "llm",
       "is_relevant": 1,
-      "category": "policy_reg",
-      "title": "Free 30-Day Multiple-Entry e-Visas for 11 ASEAN Nations: India",
-      "summary": "【制度改革与金融监管】来自 Utkarsh Classes 的定向监测线索：涉及 东盟整合/WTO，点击可直达原文核查细节。",
-      "importance": 3,
-      "tags_json": "[\"东盟整合/WTO\"]",
-      "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
+      "category": "society",
+      "title": "夏纳纳总理：医疗服务提供希望与社会健康保障",
+      "summary": "东帝汶总理夏纳纳认为医疗服务提供希望与尊严，保障社会公共健康，特别是对医疗专业人员的贡献。",
+      "importance": 4,
+      "tags_json": "[\"夏纳纳\", \"医疗服务\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.7,
       "policy_flag": true,
-      "entities_json": "[\"东盟整合/WTO\"]",
+      "entities_json": "[\"夏纳纳\", \"医疗服务\", \"公共健康\"]",
       "first_shown_date": null,
-      "body_text": "",
-      "summary_basis": "snippet",
+      "body_text": "DILI, 05 Dezembru 2026 (TATOLI)- Primeiru-Ministru konsidera servisu husi medisina nian oferese esperansa, dignidade no garantia saúde públiku ba sosiedade sira, tanba sira nu’udar profisionál saúde ne’ebé tau matan ba ema-nia moris.\n\n“Ha’u komprende katak loron ida-ne’e, hodi fó onra ba Carlos Finlay Barrés, médiku no sientista Kubanu eminente ne’ebé nia servisu kontribui ba avansu sira iha medisina no saúde públika hodi hasa’e ita-nia komprensaun kona-ba moras sira-ne’ebé afeta ema barak nia moris”, PM Xanana hato’o asuntu ne’e bainhira partisipa iha sselebrasaun loron Medisina Latina-Amérikanu, ne’ebé hala’o iha embaixada Kuba iha Timor-Leste.\n\nXefe Governu dehan selebrasaun fó hanoin importánsia husi kooperasaun entre nasaun sira no fahe avansu sientífiku sira ba ema hotu nia di’ak, buat ida-ne’ebé iha signifikadu partikulár ba Timoroan.\n\n“Medisina mak espresaun ida hosi ita-nia kompromisu atu tau matan ba ema nia moris”, katak PM Xanana.\n\nProfisionál saúde hotu-hotu ne’ebé trata pasiente ida, tau matan ba inan no oan ida, ka lori kuidadu médiku ba komunidade iha área remota mak oferese esperansa, dignidade no garantia.\n\n“Iha Timor-Leste, ita hatene katak asegura kuidadu saúde ba ema hotu mak knaar ida ne’ebé ezijente no kontinua”, nia subliña.\n\nTanba ne’e, Xefe Governu husu tenke kontinua hametin servisu saúde, fó formasaun ba profisionál kuidadu saúde sira, hadi’a asesu ba kuidadu báziku no esensiál sira, no asegura katak laiha ema ida mak hela iha kotuk, iha ne’ebé de’it sira hela.\n\n“Servisu ne’e la depende de’it ba Governu. Ida-ne’e mós depende ba dedikasaun husi profisionál kuidadu saúde sira no solidariedade entre povu sira. Iha espíritu ida-ne’e mak, lori Governu no povu Timor-Leste nia naran, ha’u hakarak hato’o ami-nia agradesimentu profundu ba Governu no povu Kuba”, nia informa.\n\nDezde inísiu tempu Timor-Leste nia-independénsia, Kuba hamriik iha Timor-Leste nia sorin. Prezensa no servisu hosi profisionál saúde Kubanu sira, hamutuk ho Kuba nia apoiu iha formasaun ba médiku timoroan sira, fó ona kontribuisaun valiozu ba Timor-Leste.\n\n“Aktu sira-ne’e hatudu katak amizade entre nasaun sira, harii la’ós de’it liuhosi liafuan, maibé liuhosi servisu maka’as, jenerosidade no kompromisu ida ba ema nia moris-di’ak”, tenik nia.\n\nNia hatutan katak sira mós rekoñese kontribuisaun husi timoroan sira-ne’ebé hetan formasaun no agora ajuda tau matan ba sira-nia komunidade rasik. Kooperasaun ne’e nu’udar investimentu ida la’ós de’it iha saúde maibé mós iha Timor-Leste nia kapasidade atu forma nia futuru rasik.\n\n“Fiar katak momentu ida-ne’e hafoun ita-nia kompromisu atu servisu ba kuidadu saúde ne’ebé asesivel ho kualidade aas liu ba ema hotu”, nia esperansa.\n\nIha fatin hanesan, Embaixadora Kuba iha Timor-Leste, Grisel Alina Aldama Inniss, hato’o rekoñesimentu espesiál bá membru Brigada Médika Kubana ne’ebé hala’o servisu asisténsia médika, fahe koñesimentu no kontribui bá hametin sistema saúde Timor-Leste nian.\n\n“Prezensa profisionál saúde Kubanu sira iha Timor-Leste reprezenta manifestasaun konkretu hosi amizade istórika entre nasaun rua, ne’ebé fundamenta bá solidariedade, respeitu mútu no kompromisu bá dezenvolvimentu,” Embaixadora ne’e hatete",
+      "summary_basis": "fulltext",
       "detail_zh": "",
       "resolved_url": "",
-      "body_zh": "",
+      "body_zh": "帝力，2026年12月5日（塔托利）- 总理认为医疗服务提供希望、尊严并保障公共健康和社会健康保障，尤其是对那些从事医疗工作的人和他们的家属而言。\n\n‘我理解卡尔洛斯·芬利·巴雷斯医生，这位著名的古巴医学和科学家，他的服务对医学和公共健康的发展做出了贡献，特别是对于那些受到疾病影响的家庭来说，理解这一点至关重要。’总理夏纳纳在拉丁美洲医学庆典上发表讲话时说道，该庆典在东帝汶古巴大使馆举行。\n\n政府首脑强调了庆典的重要性，特别是在促进政府与科学进步之间的合作，特别是在东帝汶具有特别意义。\n\n‘医学表达了我们对生命的尊重和承诺。’总理夏纳纳说道。\n\n医疗专业人员治疗病人，不仅是为了病人本身，也是为了他们的家人，特别是在偏远地区提供医疗服务时，能够提供希望、尊严和保障。\n\n‘在东帝汶，我们必须确保医疗照顾能够持续并有效。’总理补充道。\n\n“医疗服务取决于政府。它主要取决于专业医护人员的奉献以及他们之间的团结互助，确保基本和必要的医疗服务，以保障每个人的生命安全，尤其是在这个关键时刻。”夏纳纳总理表示，“东帝汶政府和人民对古巴政府和人民的支持表示衷心的感谢。古巴医生的专业服务和古巴政府对东帝汶医生培训的支持，为东帝汶医生的培养做出了重要贡献。”\n\n自东帝汶独立以来，古巴一直是东帝汶的重要伙伴。古巴医生的专业服务，以及古巴政府对东帝汶医生培训的支持，为东帝汶医生的培养做出了重要贡献。\n\n“这种友谊是无价的，不仅体现在医疗援助上，还体现在慷慨和妥协上，以确保我们的未来。”夏纳纳总理补充道。”\n\n“我们认识到东帝汶人民在培训方面所做的贡献，现在我们更加重视在医疗服务质量上的投资。”夏纳纳总理表示。”]}{",
       "tags": [
-        "东盟整合/WTO"
+        "夏纳纳",
+        "医疗服务"
       ],
       "entities": [
-        "东盟整合/WTO"
+        "夏纳纳",
+        "医疗服务",
+        "公共健康"
       ],
       "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQM1VpT1RicXpmU1hTOUJOaGRBdWQxSE12WWdPQlk3LTdWb3lqbXBMU0tOMlRYTTFGLXRwWHdleDdBVDBHeXg3UmpHTVRaRzVyS2xCRGRqUG9TeS1QUlJ2cGVJMW9ueURHdkczM2d4RDV2X29FREtMLVZEekZidEtxeEZkOUxGR0xWZVhnMU1Ea3R1Wk82NUphQUl3aVkzbHg1cGI4ejJDc2VLb0xkbnBXeDd0MEN5NG1HWlA2U3VyMVdVV0Y2dkwwMUQxeTAwZw?oc=5",
+      "direct_url": "https://tatoli.tl/2026/12/05/pm-xanana-servisu-medisina-mak-oferese-esperansa-no-garantia-saude-ba-sosiedade/",
       "related_sources": [
         {
-          "source_name": "Utkarsh Classes",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQM1VpT1RicXpmU1hTOUJOaGRBdWQxSE12WWdPQlk3LTdWb3lqbXBMU0tOMlRYTTFGLXRwWHdleDdBVDBHeXg3UmpHTVRaRzVyS2xCRGRqUG9TeS1QUlJ2cGVJMW9ueURHdkczM2d4RDV2X29FREtMLVZEekZidEtxeEZkOUxGR0xWZVhnMU1Ea3R1Wk82NUphQUl3aVkzbHg1cGI4ejJDc2VLb0xkbnBXeDd0MEN5NG1HWlA2U3VyMVdVV0Y2dkwwMUQxeTAwZw?oc=5"
+          "source_name": "Tatoli 葡文新闻",
+          "url": "https://tatoli.tl/2026/12/05/pm-xanana-servisu-medisina-mak-oferese-esperansa-no-garantia-saude-ba-sosiedade/"
         }
       ],
       "source_count": 1,
       "merged_ids": [
-        "27cbb84a7dfd63d2"
+        "b16250a81348eb31"
       ],
-      "local_image": ""
+      "local_image": "images/b16250a81348eb31.jpg"
+    },
+    {
+      "id": "eb2fe6e767e2ffc9",
+      "url": "https://tatoli.tl/2026/12/05/pm-xanana-lansa-biokombustivel-neebe-produs-husi-hare-kain/",
+      "source_id": "tatoli_pt",
+      "source_name": "Tatoli 葡文新闻",
+      "lang": "pt",
+      "raw_title": "PM Xanana lansa biokombustível ne’ebé prodús husi hare-kain",
+      "raw_summary": "DILI, 05 Dezembru 2026 (TATOLI)-Primeiru-Ministu, Kay Rala Xanana Gusmão, hamutuk ho empreza Timor Agro Bobibos Energy, S.A (TABE),, inklui membru governante sira seluk ofisialmente lansa produsaun biokombustível ne’ebé prodús husi hare-kain ne’ebé rekolla husi agrikultór timoroan sira. Biban ne’e, Primeiru-Ministru, Kay Rala Xanana Gusmão, hato’o parabéns ba ekipa Timor Agro Bobibos Energy no ba parseiru ... The post PM Xanana lansa biokombustível ne’ebé prodús husi hare-kain appeared first on TATOLI Agência Noticiosa de Timor-Leste .",
+      "image_url": "https://tatoli.tl/wp-content/uploads/2026/12/IMG-20261205-WA0025.jpg",
+      "published_at": "2026-12-05T10:39:26+00:00",
+      "fetched_at": "2026-12-05T15:07:58.809924+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "夏纳纳总理启动生物燃料项目",
+      "summary": "东帝汶总理夏纳纳启动由Timor Agro Bobibos Energy公司生产的生物燃料项目，该项目利用当地农民种植的作物原料。",
+      "importance": 4,
+      "tags_json": "[\"夏纳纳\", \"生物燃料\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.6,
+      "policy_flag": true,
+      "entities_json": "[\"夏纳纳\", \"生物燃料\", \"Timor Agro Bobibos Energy\"]",
+      "first_shown_date": null,
+      "body_text": "DILI, 05 Dezembru 2026 (TATOLI)- Primeiru-Ministu, Kay Rala Xanana Gusmão, hamutuk ho empreza Timor Agro Bobibos Energy, S.A (TABE),, inklui membru governante sira seluk ofisialmente lansa produsaun biokombustível ne’ebé prodús husi hare-kain ne’ebé rekolla husi agrikultór timoroan sira.\n\nBiban ne’e, Primeiru-Ministru, Kay Rala Xanana Gusmão, hato’o parabéns ba ekipa Timor Agro Bobibos Energy no ba parseiru Timoroan no Indonézia sira-ne’ebé dezenvolve projetu ida-ne’e iha Timor-Leste.\n\n“Ita hein katak kooperasaun entre TABE no Autoridade Nasionál Petróleu sei kontinua hodi apoiu dezenvolvimentu projetu ida-ne’e ho susesu”, PM Xanana hateten.\n\nTuir Xefe Governu lansamentu ohin nian hatudu dalan ida atu integra setór agrikultura no enerjia iha Timor-Leste. Tanba ne’e mak TABE uza ona hare-kain husi Manufahi, Baucau no Oe-Cusse atu produz kombustível renovavel.\n\n“Hare bele ajuda atu fó han ba ita-nia povu, enkuantu hare-kain bele uza atu prodús kombustível. Entaun utilizasaun hare-kain atu produz biokombustível bele halo atividade kuda hare sai viável liután husi pontu de vista ekonómiku”, nia konsidera.\n\nXefe Governu konsidera, produsaun isa-ne’e bele ajuda hasa’e produsaun hare, hametin seguransa alimentár no hadia kondisaun moris ita-nia komunidade sira iha área rurál.\n\n“Seguransa alimentár, seguransa enerjétika no dezenvolvimentu enérjia verde sai prioridade iha ajenda ASEAN nian. Timor-Leste bele fó nia kontribuisaun liuhusi produsaun biokombustível”, nia deklara.\n\nGovernu prontu atu servisu hamutuk ho setór privadu hodi ajuda dezenvolve projetu ida-ne’e no kria oportunidade ba ita-nia povu. Ita hakarak ita-nia agrikultór sira hetan rendimentu barak liután husi sira-nia servisu.\n\nBiokombustível prodús husi hare-kain\n\nDiretora Ezekutiva TABE, Hergui Luina Fernandes Alves, hateten ohin sira halo lansamentu ba biokombustivel ne’ebé mak halo husi hare-kain ho prosesu investimentu produsaun durante tinan ida nia laran.\n\n“Ohin, ita halo introdusaun produtu ne’e hodi hein prosesu lisensiamentu husi ANP tanba ita-nia lei ba investimentu prodús kombustivel iha rai laran mós seidauk iha”, Diretora ne’e relata ba jornalista sira iha restaurante legendáriu, Lesidere, ohin.\n\nDaudaun ne’e, empreza halo ona teste ba funsaun ne’ebé halo iha Hera, hodi koko ba iha transporte sira hanesan motór, karreta no tratór, hafoin ne’e mak sira sei kontinua lori ba teste iha laboratóriu Singapura, atu nune’e finalmente sira bele hetan lisesiamentu husi Autoridade Nasionál Petróleu (ANP).\n\n“Produsaun biokombustível mai husi matéria prima maka etanol ne’ebé kompostu husi hare kain inklui produtu seluk ne’ebé kontamina ho etanol, entaun haree kain ne’ebé daudaun ne’e sira uza mak husi Manufahi, Baukau no Oekusi”, nia afirma.\n\nMaibé, tuir planu sira mós sei espanda rekollamentu produtu hare-kain iha munisípiu sira seluk ne’ebé iha potensialidade ba natar. Nune’e inisiativa ne’e bele enkoraza tan agirkultór sira atu hasa’e produsaun haree, tanba sira sei presiza ektare 25.000 ba produsaun biokombustivel.\n\n“Kona-ba lansa komersiál no presu seidauk determina tanba hein sei prosesu tékniku ne’ebé seidauk konklui, normalmente nia presu sei menus liu tanba ita uza produtu lokál",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "帝力，2026 年 12 月 5 日（塔托利）- 东帝汶总理夏纳纳·古斯芒启动了东帝汶农业生物能源公司（TABE）的生物燃料项目，该项目包括使用当地农作物和回收农作物残渣生产生物燃料。\n\n在启动仪式上，东帝汶总理夏纳纳·古斯芒对东帝汶农业生物能源公司及其与印度尼西亚团队的合作表示祝贺。\n\n“我们很高兴看到TABE与石油管理局之间的合作继续支持该项目的发展。”夏纳纳总理表示。\n\n东帝汶政府首长在启动仪式上强调了农业和能源部门整合的重要性。他指出，TABE将在马纳夫希、鲍尔考和欧库西地区使用农作物生产可再生能源。\n\n“这些农作物将帮助我们减少对进口燃料的依赖，因为使用这些农作物生产生物燃料将有助于在经济上实现可持续性。”他考虑道。\n\n政府首长认为，生产生物燃料将有助于促进农作物生产，同时确保农村社区的粮食安全和改善生活条件。\n\n“粮食安全、能源安全和可再生能源发展是东盟议程上的优先事项。东帝汶将致力于生物燃料生产，为该领域做出贡献。”总理夏纳纳声明道。\n\n政府准备为私营部门提供服务，帮助开发该项目，为民众创造就业机会。这将为农民提供更好的服务和更高的收益。\n\n生物燃料将由当地作物生产。\n\nTABE（东帝汶生物能源公司）的执行董事赫尔古·路易莎·费尔南德斯·阿尔维斯表示，该项目的启动是由于投资生产过程的资金投入。她告诉记者，在这个领域进行投资生产的产品目前尚未获得ANP（国家石油公司）的许可。“目前，该产品尚未获得许可，但一旦获得投资生产许可，它将在该领域得到更广泛的应用。”她补充道。\n\n目前，该公司尚未在赫拉进行测试，但正在新加坡的实验室进行测试，最终将获得国家石油局（ANP）的许可。",
+      "tags": [
+        "夏纳纳",
+        "生物燃料"
+      ],
+      "entities": [
+        "夏纳纳",
+        "生物燃料",
+        "Timor Agro Bobibos Energy"
+      ],
+      "detail_points": [],
+      "direct_url": "https://tatoli.tl/2026/12/05/pm-xanana-lansa-biokombustivel-neebe-produs-husi-hare-kain/",
+      "related_sources": [
+        {
+          "source_name": "Tatoli 葡文新闻",
+          "url": "https://tatoli.tl/2026/12/05/pm-xanana-lansa-biokombustivel-neebe-produs-husi-hare-kain/"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "eb2fe6e767e2ffc9"
+      ],
+      "local_image": "images/eb2fe6e767e2ffc9.jpg"
     },
     {
       "id": "0e034e2076fbbbdd",
@@ -214,18 +285,18 @@
       "fetched_at": "2026-12-05T14:25:19.273469+00:00",
       "category_hint": "policy_reg",
       "processed": 1,
-      "processed_mode": "heuristic",
+      "processed_mode": "llm",
       "is_relevant": 1,
-      "category": "policy_reg",
-      "title": "Timor-Leste’s Court of Appeal President Joins ASEAN Council of Chief Justices",
-      "summary": "【制度改革与金融监管】来自 INDiplomacy 的定向监测线索：涉及 东盟整合/WTO，点击可直达原文核查细节。",
-      "importance": 3,
-      "tags_json": "[\"东盟整合/WTO\"]",
-      "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
+      "category": "diplomacy",
+      "title": "东帝汶上诉法院院长加入东盟首席大法官理事会",
+      "summary": "东帝汶上诉法院院长加入东盟首席大法官理事会。",
+      "importance": 4,
+      "tags_json": "[\"东帝汶上诉法院院长\", \"东盟首席大法官理事会\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.8,
       "policy_flag": true,
-      "entities_json": "[\"东盟整合/WTO\"]",
+      "entities_json": "[\"东帝汶上诉法院院长\", \"东盟首席大法官理事会\"]",
       "first_shown_date": null,
       "body_text": "",
       "summary_basis": "snippet",
@@ -233,10 +304,12 @@
       "resolved_url": "",
       "body_zh": "",
       "tags": [
-        "东盟整合/WTO"
+        "东帝汶上诉法院院长",
+        "东盟首席大法官理事会"
       ],
       "entities": [
-        "东盟整合/WTO"
+        "东帝汶上诉法院院长",
+        "东盟首席大法官理事会"
       ],
       "detail_points": [],
       "direct_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQUhFVnhrckwwUmw5Z0VJSm53NmcwN29ZcmluUmlNZl9JS05rQWVzLUxkcENvanpXcVFNSHFFcWdfM3JZX2FVejZteURwdEhRNm1abHBhSl9EX2txa1hpOHlOYUpjVmV3NzgwcnN0U1h3QnV3MmtOaGlqaEROdnpSb0Q4eVcxdWdob1dfRFVUS21XdmpkOWo4eWlZeUlEUTd1SlJYWU5DU0NHNUUxem9JRnZB?oc=5",
@@ -253,264 +326,122 @@
       "local_image": ""
     },
     {
-      "id": "c10c6d7d5575d1a7",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeGZqODZEQmluUGZWVTRFOUhlNVl2SHFSMHp0YVVVU3pBLTdTUUVla1cyM0txUVBMRGVLdHRGUEY1WTRKSUJCVFphbWYzNk1tYU9rT2QxMVBodDNEN0ZBa0JkemZZMjdyNjJqMXZDZkNNVzJFTUdlNHk0cE1renIzSTRLbUcxUXEtTnFXODdCbmhkaTN2OUlRaUk3akdxZ1owN3BnNXVhZ1RfR0pBUkhzQ3h0WjR3b3VMaDRHclpfYnVKa3FRbTJzNkl4cVN0QkxQX0E4ZGJ3?oc=5",
-      "source_id": "gnews_en_policy",
-      "source_name": "India's News.Net",
-      "lang": "en",
-      "raw_title": "From Ramayana to maritime routes, Andaman event celebrates centuries-old India-ASEAN cultural ties",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-04T23:32:00+00:00",
-      "fetched_at": "2026-12-05T14:25:19.273469+00:00",
-      "category_hint": "policy_reg",
+      "id": "85e5cda7baa0bba2",
+      "url": "https://tatoli.tl/2026/12/05/parlamentu-aprova-impostu-seletivu-konsumu-aplikavel-iha-2027/",
+      "source_id": "tatoli_pt",
+      "source_name": "Tatoli 葡文新闻",
+      "lang": "pt",
+      "raw_title": "PN aprova impostu seletivu konsumu aplikavel iha 2027",
+      "raw_summary": "DILI, 05 Novembru 2026 (TATOLI)- Parlamentu Nasionál liuhusi diskusaun espesialidade aprova impostu seletivu konsumu aplikavel iha proposta Lei Orsamentu Jerál Estadu (OJE) 2027. Iha Lei OJE 2027 prevista artigu 3 kona-ba Impostu, taxa no kontribuisaun, ne’ebé iha númeru 4, hatete iha tinan 2027, taxa impostu konsumu seletivu aplikavel ba bee, inklui bee minerál no bee ... The post PN aprova impostu seletivu konsumu aplikavel iha 2027 appeared first on TATOLI Agência Noticiosa de Timor-Leste .",
+      "image_url": "https://tatoli.tl/wp-content/uploads/2026/12/1T4A0038.jpg",
+      "published_at": "2026-12-05T06:35:45+00:00",
+      "fetched_at": "2026-12-05T15:07:58.809924+00:00",
+      "category_hint": "politics",
       "processed": 1,
-      "processed_mode": "heuristic",
+      "processed_mode": "llm",
       "is_relevant": 1,
-      "category": "policy_reg",
-      "title": "From Ramayana to maritime routes, Andaman event celebrates centuries-old India-ASEAN…",
-      "summary": "【制度改革与金融监管】来自 India's News.Net 的定向监测线索：涉及 东盟整合/WTO，点击可直达原文核查细节。",
-      "importance": 3,
-      "tags_json": "[\"东盟整合/WTO\"]",
-      "shock_level": "low",
+      "category": "economy",
+      "title": "东帝汶2027年消费税立法通过",
+      "summary": "东帝汶议会通过2027年预算法案，其中包含消费税条款，税率根据不同商品类别有所调整。",
+      "importance": 4,
+      "tags_json": "[\"东帝汶议会\", \"消费税\"]",
+      "shock_level": "medium",
       "sentiment": "neutral",
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.3,
       "policy_flag": true,
-      "entities_json": "[\"东盟整合/WTO\"]",
+      "entities_json": "[\"东帝汶议会\", \"消费税\", \"2027年预算法案\"]",
       "first_shown_date": null,
-      "body_text": "",
-      "summary_basis": "snippet",
+      "body_text": "DILI, 05 Novembru 2026 (TATOLI)- Parlamentu Nasionál liuhusi diskusaun espesialidade aprova impostu seletivu konsumu aplikavel iha proposta Lei Orsamentu Jerál Estadu (OJE) 2027.\n\nIha Lei OJE 2027 prevista artigu 3 kona-ba Impostu, taxa no kontribuisaun, ne’ebé iha númeru 4, hatete iha tinan 2027, taxa impostu konsumu seletivu aplikavel ba bee, inklui bee minerál no bee ho gazeifikada, adisiona ho açúcar ou edulcorantes ou aromatizada ho bebida sira seluk la’ós alkóliku, eseptu sumu ai-fuan ou produtu ortikultura pozisaun 20.9, pozisaun pautál 2202, kada litru $3.\n\nAplika ba serveja ho alkólika aas 4,5%, pozisaun pautál 2203.00.10, kada litru $2,70. Ba serveja ho alkóliku sira seluk pozisaun pautál 2203.00.20 kada litru $4,50.\n\nBa tua no bebida fermentada sira seluk, pozisaun pautál 2204.2205 no 2206, kada litru $4,50.\n\nNo aplika mós ba tabáku pozisaun pautál 2401. 2402 no 2403 kada kilógrama $50.\n\nBa automóvel lijeiru pasajeiru pozisaun pautál 8703, 10% valór neʼebé esede rihun $10,20% ba rihun $25, no 30% ba rihun $50.\n\nBa pistola êmbolo cativo para abate animais , pozisaun pautal 9303.90.00, 10% husi nia valór.\n\nJornalista: Nelson de Sousa Editór: Florencio Miranda Ximenes",
+      "summary_basis": "fulltext",
       "detail_zh": "",
       "resolved_url": "",
-      "body_zh": "",
+      "body_zh": "帝力，2026年11月5日（塔托利）- 东帝汶国民议会特别讨论通过了适用于2027年预算法（OJE）提案的消费选择税立法。\n\n根据2027年预算法OJE第3条，消费选择税在2027年将适用于编号4的商品，包括未加工的矿产品和加工的天然气，以及糖或含糖或含香精的非酒精饮料，但不包括新鲜农产品和第20.9类、第2202类的园艺产品，每升征收3美元。\n\n对于酒精饮料，适用税率为4.5%，编号2203.00.10，每升征收2.70美元。对于非酒精饮料，编号2203.00.20，每升征收4.50美元。\n\n对于发酵饮料，编号2204.2205和2206，每升征收4.50美元。\n\n对于烟草，编号2401、2402和2403，每公斤征收50美元。\n\n对于小型客车，编号8703，税率为10%，不超过10000美元；20%在10000至25000美元之间；30%在25000美元以上。\n\n对活体动物的狩猎用枪支征消费税，税号9303.90.00，税率10%。\n\n记者：Nelson de Sousa 编辑：Florencio Miranda Ximenes",
       "tags": [
-        "东盟整合/WTO"
+        "东帝汶议会",
+        "消费税"
       ],
       "entities": [
-        "东盟整合/WTO"
+        "东帝汶议会",
+        "消费税",
+        "2027年预算法案"
       ],
-      "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeGZqODZEQmluUGZWVTRFOUhlNVl2SHFSMHp0YVVVU3pBLTdTUUVla1cyM0txUVBMRGVLdHRGUEY1WTRKSUJCVFphbWYzNk1tYU9rT2QxMVBodDNEN0ZBa0JkemZZMjdyNjJqMXZDZkNNVzJFTUdlNHk0cE1renIzSTRLbUcxUXEtTnFXODdCbmhkaTN2OUlRaUk3akdxZ1owN3BnNXVhZ1RfR0pBUkhzQ3h0WjR3b3VMaDRHclpfYnVKa3FRbTJzNkl4cVN0QkxQX0E4ZGJ3?oc=5",
+      "detail_points": [
+        "东帝汶2027年消费税立法通过，涵盖多种商品和服务",
+        "消费税将适用于酒精饮料、烟草、汽车、火器等，税率从3%到50%不等",
+        "消费税将应用于酒精饮料、烟草、汽车、火器等，税率从3%到50%不等",
+        "消费税立法旨在增加政府收入，促进2027年预算法案的实施"
+      ],
+      "direct_url": "https://tatoli.tl/2026/12/05/parlamentu-aprova-impostu-seletivu-konsumu-aplikavel-iha-2027/",
       "related_sources": [
         {
-          "source_name": "India's News.Net",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeGZqODZEQmluUGZWVTRFOUhlNVl2SHFSMHp0YVVVU3pBLTdTUUVla1cyM0txUVBMRGVLdHRGUEY1WTRKSUJCVFphbWYzNk1tYU9rT2QxMVBodDNEN0ZBa0JkemZZMjdyNjJqMXZDZkNNVzJFTUdlNHk0cE1renIzSTRLbUcxUXEtTnFXODdCbmhkaTN2OUlRaUk3akdxZ1owN3BnNXVhZ1RfR0pBUkhzQ3h0WjR3b3VMaDRHclpfYnVKa3FRbTJzNkl4cVN0QkxQX0E4ZGJ3?oc=5"
-        },
-        {
-          "source_name": "The News Mill",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRDdHblQ3OHJrMVlnQjhWMDNSY25wTHE2elE3WHpsc1ZmRlB6eUF4RFpvWlU3ZVNuNXZBYWF1Sy1LQmJIdmg2S2sxZTNfWHBLSFU2YXFFek1nMDdYYzJxV0p0aDNCUkh3Z0VPaU1mUE1sbmRxdmE4cU1nU3k1eXNHY3dONGYwZFZUbFVCZ2JlWFE0LVEzRFJfanBvOVM?oc=5"
+          "source_name": "Tatoli 葡文新闻",
+          "url": "https://tatoli.tl/2026/12/05/parlamentu-aprova-impostu-seletivu-konsumu-aplikavel-iha-2027/"
         }
       ],
-      "source_count": 2,
+      "source_count": 1,
       "merged_ids": [
-        "c10c6d7d5575d1a7",
-        "97b1999608f9123b"
+        "85e5cda7baa0bba2"
       ],
-      "local_image": ""
+      "local_image": "images/85e5cda7baa0bba2.jpg"
     },
     {
-      "id": "76cc0ed4772b22d9",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQM1dfNkhROVFaV1YwU3BsOWF3M00xOHBtNGNyZW9qaFUxdnRKSFcyVGNSUGczRkw1eXl0SjVMUTdKN0N5c3A5OE9GaU5xdEd4UFRrMmV2RVp2VDZLdEVjd2tOODRadW5NYUhSRDVuZXUyODN3bmtSeWs3WWYzYXNRMThYMmtjRWtWeGlpWlZUWU9XbTE1NGNwVQ?oc=5",
-      "source_id": "gnews_en_policy",
-      "source_name": "Daily Tribune",
-      "lang": "en",
-      "raw_title": "South Korea wants expanded transport cooperation with ASEAN",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-04T23:05:12+00:00",
-      "fetched_at": "2026-12-05T14:25:19.273469+00:00",
-      "category_hint": "policy_reg",
+      "id": "fd7996528e5acf90",
+      "url": "https://tatoli.tl/2026/12/05/f-fdtl-selebra-aniversariu-komponente-terrestre-ba-da-xxiv/",
+      "source_id": "tatoli_pt",
+      "source_name": "Tatoli 葡文新闻",
+      "lang": "pt",
+      "raw_title": "F-FDTL selebra aniversáriu Komponente Terrestre ba da-XXIV",
+      "raw_summary": "BAUKAU, 05 Dezembru 2026 (TATOLI) – FALINTIL- Forsa Defeza Timor-Leste (F-FDTL), Sábadu ne’e, selebra aniversáriu ezisténsia komponente terrestre ba da-XXIV. Xefe Estadu Maiór Jenerál FALINTIL- FDTL, Tenente Jenerál Falur Rate Laek, espresa tinan-ne’e XXIV iha sintidu kle’an tanba konsideradu nu’udar aniversáriu Komponente Terrestre iha relasaun ho tinan luta ba ukun-aan ne-ebé Falintil hamutuk ho povu ... The post F-FDTL selebra aniversáriu Komponente Terrestre ba da-XXIV appeared first on TATOLI Agência Noticiosa de Timor-Leste .",
+      "image_url": "https://tatoli.tl/wp-content/uploads/2026/11/Falur.jpeg",
+      "published_at": "2026-12-05T04:26:41+00:00",
+      "fetched_at": "2026-12-05T15:07:58.809924+00:00",
+      "category_hint": "politics",
       "processed": 1,
-      "processed_mode": "heuristic",
+      "processed_mode": "llm",
       "is_relevant": 1,
-      "category": "policy_reg",
-      "title": "South Korea wants expanded transport cooperation with ASEAN",
-      "summary": "【制度改革与金融监管】来自 Daily Tribune 的定向监测线索：涉及 东盟整合/WTO，点击可直达原文核查细节。",
+      "category": "military",
+      "title": "东帝汶陆战队成立24周年庆典",
+      "summary": "东帝汶陆战队在周六举行成立24周年庆典，纪念独立战争中陆战队的贡献。",
       "importance": 3,
-      "tags_json": "[\"东盟整合/WTO\"]",
-      "shock_level": "low",
+      "tags_json": "[\"东帝汶陆战队\", \"成立24周年庆典\"]",
+      "shock_level": "medium",
       "sentiment": "positive",
-      "sentiment_score": 0.55,
+      "sentiment_score": 0.5,
       "policy_flag": true,
-      "entities_json": "[\"东盟整合/WTO\"]",
+      "entities_json": "[\"东帝汶陆战队\", \"成立24周年庆典\", \"独立战争\"]",
       "first_shown_date": null,
-      "body_text": "",
-      "summary_basis": "snippet",
+      "body_text": "BAUKAU, 05 Dezembru 2026 (TATOLI) – FALINTIL- Forsa Defeza Timor-Leste (F-FDTL), Sábadu ne’e, selebra aniversáriu ezisténsia komponente terrestre ba da-XXIV.\n\nXefe Estadu Maiór Jenerál FALINTIL- FDTL, Tenente Jenerál Falur Rate Laek, espresa tinan-ne’e XXIV iha sintidu kle’an tanba konsideradu nu’udar aniversáriu Komponente Terrestre iha relasaun ho tinan luta ba ukun-aan ne-ebé Falintil hamutuk ho povu hodi konkista ba independénsia.\n\n“Selebrasaun tinan-ne’e Komponente Terrestre hanesan ho tinan ita-nia povu nia rezisténsia atu hetan liberdade. Ida-ne’e koesidénsia husi tinan 24 ne’ebé konvida ita atu reflete sé de’it mak hatais farda ida-ne’e, lori legadu ida ne’ebé konfia ona ba sira no ne’ebé sira iha devér atu fó onra,” Xefe Estadu Maior Jenerál Falintil-FDTL hateten iha Lanud Baucau, Sabadu ne’e.\n\nFalur Rate Laek husu Governu atu fó atensaun ba nesesidade ekipamentu, meiu no infraestrutura militár, liuliu iha postu militár sira iha área fronteira tanba konsideradu membru Komponente Terrestre sira hala’o servisu ho laran-luak iha kuartel, iha fronteira no iha komunidade nia leet.\n\nAlende ne’e, eis gerilleiru ne’e, louva hahalok ezemplár, disiplina ne’ebé militár sira hatudu iha misaun, dedikasaun iha servisu no sentidu devér ne’ebé lori kontinua maski hasoru kondisaun ne’ebé la favorável.\n\n“Lori estrutura F-FDTL nia naran no hodi ha’u-nia naran rasik, ha’u fó louvor no apresiasaun ba imi hotu,” Falur akresenta.\n\nNia hatutan: “Komponente Terrestre, tuir nia natureza, besik liu ba territóriu no populasaun. Ida-ne’e maka sustenta Estadu nia prezensa iha terrenu, no ida-ne’e maka komponente estratéjiku. Tanba ne’e, limitasaun sira ne’ebé sente iha ne’eba merese atensaun espesiál,” Falur argumenta.\n\nKomandante militár ne’e, hateten atuá F-FDTL iha faze tranzisaun jerasionál nune’e tenke hala’o ho gradual no seguru, la ho ruptura, maibé ho gratidaun liuliu sira-ne’ebé loke dalan no fó konfiansa ba jerasaun ne’ebé sei kontinua.\n\nSeluk, Falur husu membru sira atu mantein disiplina no espíritu misaun ne’ebé forte, hodi kumpre ho rigorozu knaar sira ne’ebé atribui ba sira iha-ne’ebé ho selebrasaun aniversáriu ba da-XXIV ne’e la’ós de’it revizaun ba jornada ne’ebé liu ona, maibé kompromisu foun atu kontinua servi povu no nasaun ho onra.\n\nEntretantu, iha serimónia selebrasaun aniversáriu Komponente Terrestre ba da-XXIV partisipa husi autoridade kompostu sivil no militár.",
+      "summary_basis": "fulltext",
       "detail_zh": "",
       "resolved_url": "",
-      "body_zh": "",
+      "body_zh": "帝力，2026年12月5日（塔托利）——东帝汶陆战队（FALINTIL- F-FDTL），本周六，庆祝陆战部队成立24周年庆典。\n\n东帝汶陆战队总司令、中将法卢尔·拉克上将表示，此次庆祝活动是为了纪念陆战部队成立24周年，回顾过去24年陆战队在争取独立斗争中的贡献。\n\n‘此次陆战部队的庆典是为了纪念我们人民的抵抗精神，以及为自由而奋斗的精神。我们希望通过这次庆祝活动，回顾过去24年陆战队的贡献，以及未来继续为国家提供有利条件的承诺，’东帝汶陆战队总司令在巴图阿空军基地周六的讲话中说道。\n\n法卢尔·拉克还强调，政府将关注装备、军事基础设施以及边境地区的军事驻地建设，以确保陆战部队能够更好地履行职责，包括在军营、边境和社区内的服务。\n\n此外，他还赞扬了士兵们表现出的模范行为、军事纪律以及在任务中的奉献精神。\n\n‘我们对陆战队的结构和现状感到满意，并对他们的贡献表示赞赏，’法卢尔补充道。\n\n尼阿致辞：“陆战部队，其本质是立足于领土和人口的。它支撑着国家的存在，同时也是战略组成部分。然而，我们必须认识到，限制正在逐渐影响我们的注意力，特别是在维持我们所依赖的稳定方面，”法尔尔辩解道。\n\n军事指挥官法尔尔在交接仪式上表示，过渡阶段必须逐步确保安全，而不是突然中断，必须保持对未来的信心。\n\n此外，法尔尔强调，必须保持纪律和强烈的使命感，确保陆战部队第24周年庆典的顺利进行，不妥协地继续为民众服务。\n\n在庆典仪式上，陆战部队第24周年庆典的部分参与者包括了政府和军队的代表。",
       "tags": [
-        "东盟整合/WTO"
+        "东帝汶陆战队",
+        "成立24周年庆典"
       ],
       "entities": [
-        "东盟整合/WTO"
+        "东帝汶陆战队",
+        "成立24周年庆典",
+        "独立战争"
       ],
-      "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQM1dfNkhROVFaV1YwU3BsOWF3M00xOHBtNGNyZW9qaFUxdnRKSFcyVGNSUGczRkw1eXl0SjVMUTdKN0N5c3A5OE9GaU5xdEd4UFRrMmV2RVp2VDZLdEVjd2tOODRadW5NYUhSRDVuZXUyODN3bmtSeWs3WWYzYXNRMThYMmtjRWtWeGlpWlZUWU9XbTE1NGNwVQ?oc=5",
+      "detail_points": [
+        "东帝汶陆战队成立24周年庆典举行",
+        "东帝汶总理军衔将军拉克率队参加庆典",
+        "强调陆战队在国家独立和领土安全中的重要性",
+        "呼吁政府关注陆战队的装备和基础设施建设"
+      ],
+      "direct_url": "https://tatoli.tl/2026/12/05/f-fdtl-selebra-aniversariu-komponente-terrestre-ba-da-xxiv/",
       "related_sources": [
         {
-          "source_name": "Daily Tribune",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQM1dfNkhROVFaV1YwU3BsOWF3M00xOHBtNGNyZW9qaFUxdnRKSFcyVGNSUGczRkw1eXl0SjVMUTdKN0N5c3A5OE9GaU5xdEd4UFRrMmV2RVp2VDZLdEVjd2tOODRadW5NYUhSRDVuZXUyODN3bmtSeWs3WWYzYXNRMThYMmtjRWtWeGlpWlZUWU9XbTE1NGNwVQ?oc=5"
+          "source_name": "Tatoli 葡文新闻",
+          "url": "https://tatoli.tl/2026/12/05/f-fdtl-selebra-aniversariu-komponente-terrestre-ba-da-xxiv/"
         }
       ],
       "source_count": 1,
       "merged_ids": [
-        "76cc0ed4772b22d9"
+        "fd7996528e5acf90"
       ],
-      "local_image": ""
-    },
-    {
-      "id": "3abeeb48fac6067e",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaXVMSm5neVg2a3R4X3d6Q2Q0Qkd2NXc3aTNGQVlVa0tXdFVqZEVFWE1OS3FqWlZ2R19rN1A1bVAzZlNtXzljODBpMy1GUmZOYnVWeDk3TVNEYUQtY2lhSVJONHQwTWlTaF9BRFdTcW1mVjh4RFBuMnhnV3JycVBLYXlNUVNaQTMwQVJmT3ZmaW1zWGNNRGREaWlyRFZULXdxVUExaWlfLUUwMGt0SHdfQV9FcWN1VUtraXVDVXJlbjFhUFE?oc=5",
-      "source_id": "gnews_en_policy",
-      "source_name": "India's News.Net",
-      "lang": "en",
-      "raw_title": "Andaman and Nicobar Islands to explore maritime tourism circuits with ASEAN nations",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-04T20:48:00+00:00",
-      "fetched_at": "2026-12-05T14:25:19.273469+00:00",
-      "category_hint": "policy_reg",
-      "processed": 1,
-      "processed_mode": "heuristic",
-      "is_relevant": 1,
-      "category": "policy_reg",
-      "title": "Andaman and Nicobar Islands to explore maritime tourism circuits with ASEAN nations",
-      "summary": "【制度改革与金融监管】来自 India's News.Net 的定向监测线索：涉及 东盟整合/WTO，点击可直达原文核查细节。",
-      "importance": 3,
-      "tags_json": "[\"东盟整合/WTO\"]",
-      "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "policy_flag": true,
-      "entities_json": "[\"东盟整合/WTO\"]",
-      "first_shown_date": null,
-      "body_text": "",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "东盟整合/WTO"
-      ],
-      "entities": [
-        "东盟整合/WTO"
-      ],
-      "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaXVMSm5neVg2a3R4X3d6Q2Q0Qkd2NXc3aTNGQVlVa0tXdFVqZEVFWE1OS3FqWlZ2R19rN1A1bVAzZlNtXzljODBpMy1GUmZOYnVWeDk3TVNEYUQtY2lhSVJONHQwTWlTaF9BRFdTcW1mVjh4RFBuMnhnV3JycVBLYXlNUVNaQTMwQVJmT3ZmaW1zWGNNRGREaWlyRFZULXdxVUExaWlfLUUwMGt0SHdfQV9FcWN1VUtraXVDVXJlbjFhUFE?oc=5",
-      "related_sources": [
-        {
-          "source_name": "India's News.Net",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaXVMSm5neVg2a3R4X3d6Q2Q0Qkd2NXc3aTNGQVlVa0tXdFVqZEVFWE1OS3FqWlZ2R19rN1A1bVAzZlNtXzljODBpMy1GUmZOYnVWeDk3TVNEYUQtY2lhSVJONHQwTWlTaF9BRFdTcW1mVjh4RFBuMnhnV3JycVBLYXlNUVNaQTMwQVJmT3ZmaW1zWGNNRGREaWlyRFZULXdxVUExaWlfLUUwMGt0SHdfQV9FcWN1VUtraXVDVXJlbjFhUFE?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "3abeeb48fac6067e"
-      ],
-      "local_image": ""
-    },
-    {
-      "id": "c2306b605b09ac30",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcldfTTBhUXBnWjh5bjVKbm5TdkxtbzhvRUlIZWctSk1PMHp1Wkxic0VQa0FkMmRPSlZNVlRlUTlxck0wWkd5MThRMHJ3LVgwRGZoMlVSUTk1MGQ5aklVU0U0alY3VjNLRGNvWmVYTGttR0UyOU9xM3ZWQklHOUR4cjBPLUlCWDFWNkdKdjJQNUs5RC1jMlJndU9hWTBFVGZlZFdBR1hYS3J5UTRjU2Z2bENsZ3BwOFV5bmtlZmdtLVVQa1VOR2h1Zzdnc1NDSVUwUEJ6QnNXbGNoMG44?oc=5",
-      "source_id": "gnews_en_policy",
-      "source_name": "Andaman Chronicle",
-      "lang": "en",
-      "raw_title": "ASEAN-India Conference on Maritime Adventure Tourism Concludes with Grand Presentation of ‘Ramayana Across the Seas’",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-04T19:22:07+00:00",
-      "fetched_at": "2026-12-05T14:25:19.273469+00:00",
-      "category_hint": "policy_reg",
-      "processed": 1,
-      "processed_mode": "heuristic",
-      "is_relevant": 1,
-      "category": "policy_reg",
-      "title": "ASEAN-India Conference on Maritime Adventure Tourism Concludes with Grand Presentation…",
-      "summary": "【制度改革与金融监管】来自 Andaman Chronicle 的定向监测线索：涉及 东盟整合/WTO，点击可直达原文核查细节。",
-      "importance": 3,
-      "tags_json": "[\"东盟整合/WTO\"]",
-      "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "policy_flag": true,
-      "entities_json": "[\"东盟整合/WTO\"]",
-      "first_shown_date": null,
-      "body_text": "",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "东盟整合/WTO"
-      ],
-      "entities": [
-        "东盟整合/WTO"
-      ],
-      "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcldfTTBhUXBnWjh5bjVKbm5TdkxtbzhvRUlIZWctSk1PMHp1Wkxic0VQa0FkMmRPSlZNVlRlUTlxck0wWkd5MThRMHJ3LVgwRGZoMlVSUTk1MGQ5aklVU0U0alY3VjNLRGNvWmVYTGttR0UyOU9xM3ZWQklHOUR4cjBPLUlCWDFWNkdKdjJQNUs5RC1jMlJndU9hWTBFVGZlZFdBR1hYS3J5UTRjU2Z2bENsZ3BwOFV5bmtlZmdtLVVQa1VOR2h1Zzdnc1NDSVUwUEJ6QnNXbGNoMG44?oc=5",
-      "related_sources": [
-        {
-          "source_name": "Andaman Chronicle",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcldfTTBhUXBnWjh5bjVKbm5TdkxtbzhvRUlIZWctSk1PMHp1Wkxic0VQa0FkMmRPSlZNVlRlUTlxck0wWkd5MThRMHJ3LVgwRGZoMlVSUTk1MGQ5aklVU0U0alY3VjNLRGNvWmVYTGttR0UyOU9xM3ZWQklHOUR4cjBPLUlCWDFWNkdKdjJQNUs5RC1jMlJndU9hWTBFVGZlZFdBR1hYS3J5UTRjU2Z2bENsZ3BwOFV5bmtlZmdtLVVQa1VOR2h1Zzdnc1NDSVUwUEJ6QnNXbGNoMG44?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "c2306b605b09ac30"
-      ],
-      "local_image": ""
-    },
-    {
-      "id": "0517b396d7d541ee",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOb2FJLVlBZ1pYZmo0U2JGbExjUU1ack9tRnlUdGhNUG5WQlNDem5KQzhNcW1JSHR2cW9hdUNrNEY0OWtkdEJpTjJNbEUyMGVOQVkxa2JzeDlJa3BadTBxd0hHc1NKUGRJYjV2Qm5HOVlsTVo3QXdock5odVMwVlR5a3N4N1RMSmdTU0d1VE0yTW16bHdhYzk1ZVZn0gGaAUFVX3lxTE5vYUktWUFnWlhmajRTYkZsTGNRTVpyT21GeVR0aE1QblZCU0N6bkpDOE1xbUlIdHZxb2F1Q2s0RjQ5a2R0QmlOMk1sRTIwZU5BWTFrYnN4OUlrcFp1MHF3SEdzU0pQZEliNXZCbkc5WWxNWjdBd2hyTmh1UzBWVHlrc3g3VExKZ1NTR3VUTTJNbXpsd2FjOTVlVmc?oc=5",
-      "source_id": "gnews_en_policy",
-      "source_name": "PaymentsJournal",
-      "lang": "en",
-      "raw_title": "ASEAN Maps Regional Regulations for Cross-Border Payments",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-04T18:38:36+00:00",
-      "fetched_at": "2026-12-05T14:25:19.273469+00:00",
-      "category_hint": "policy_reg",
-      "processed": 1,
-      "processed_mode": "heuristic",
-      "is_relevant": 1,
-      "category": "policy_reg",
-      "title": "ASEAN Maps Regional Regulations for Cross-Border Payments",
-      "summary": "【制度改革与金融监管】来自 PaymentsJournal 的定向监测线索：涉及 东盟整合/WTO，点击可直达原文核查细节。",
-      "importance": 3,
-      "tags_json": "[\"东盟整合/WTO\"]",
-      "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "policy_flag": true,
-      "entities_json": "[\"东盟整合/WTO\"]",
-      "first_shown_date": null,
-      "body_text": "",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "东盟整合/WTO"
-      ],
-      "entities": [
-        "东盟整合/WTO"
-      ],
-      "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOb2FJLVlBZ1pYZmo0U2JGbExjUU1ack9tRnlUdGhNUG5WQlNDem5KQzhNcW1JSHR2cW9hdUNrNEY0OWtkdEJpTjJNbEUyMGVOQVkxa2JzeDlJa3BadTBxd0hHc1NKUGRJYjV2Qm5HOVlsTVo3QXdock5odVMwVlR5a3N4N1RMSmdTU0d1VE0yTW16bHdhYzk1ZVZn0gGaAUFVX3lxTE5vYUktWUFnWlhmajRTYkZsTGNRTVpyT21GeVR0aE1QblZCU0N6bkpDOE1xbUlIdHZxb2F1Q2s0RjQ5a2R0QmlOMk1sRTIwZU5BWTFrYnN4OUlrcFp1MHF3SEdzU0pQZEliNXZCbkc5WWxNWjdBd2hyTmh1UzBWVHlrc3g3VExKZ1NTR3VUTTJNbXpsd2FjOTVlVmc?oc=5",
-      "related_sources": [
-        {
-          "source_name": "PaymentsJournal",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOb2FJLVlBZ1pYZmo0U2JGbExjUU1ack9tRnlUdGhNUG5WQlNDem5KQzhNcW1JSHR2cW9hdUNrNEY0OWtkdEJpTjJNbEUyMGVOQVkxa2JzeDlJa3BadTBxd0hHc1NKUGRJYjV2Qm5HOVlsTVo3QXdock5odVMwVlR5a3N4N1RMSmdTU0d1VE0yTW16bHdhYzk1ZVZn0gGaAUFVX3lxTE5vYUktWUFnWlhmajRTYkZsTGNRTVpyT21GeVR0aE1QblZCU0N6bkpDOE1xbUlIdHZxb2F1Q2s0RjQ5a2R0QmlOMk1sRTIwZU5BWTFrYnN4OUlrcFp1MHF3SEdzU0pQZEliNXZCbkc5WWxNWjdBd2hyTmh1UzBWVHlrc3g3VExKZ1NTR3VUTTJNbXpsd2FjOTVlVmc?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "0517b396d7d541ee"
-      ],
-      "local_image": ""
+      "local_image": "images/fd7996528e5acf90.jpg"
     }
   ]
 }

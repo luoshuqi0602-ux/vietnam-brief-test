@@ -1,42 +1,18 @@
 {
   "country": "th",
   "country_zh": "泰国",
-  "level": "degraded",
-  "level_label": "⚠️ 部分异常",
-  "message": "6 个信源抓取失败（关税、汽车与FDI（Bing）、宏观与泰铢股市（Bing）、政局与宪政治理（Bing）、泰国官方机构（BOT/财政部/BOI/SET/NESDC）等）",
-  "checked_at": "2026-12-05T22:23:21+08:00",
-  "sources_total": 16,
-  "sources_failed": [
-    {
-      "name": "关税、汽车与FDI（Bing）",
-      "error": "ParseError: syntax error: line 1, column 0"
-    },
-    {
-      "name": "宏观与泰铢股市（Bing）",
-      "error": "ParseError: syntax error: line 1, column 0"
-    },
-    {
-      "name": "政局与宪政治理（Bing）",
-      "error": "ParseError: syntax error: line 1, column 0"
-    },
-    {
-      "name": "泰国官方机构（BOT/财政部/BOI/SET/NESDC）",
-      "error": "ParseError: syntax error: line 1, column 0"
-    },
-    {
-      "name": "货币与金融监管（Bing）",
-      "error": "ParseError: syntax error: line 1, column 0"
-    },
-    {
-      "name": "银行与企业债信用（Bing）",
-      "error": "ParseError: syntax error: line 1, column 0"
-    }
-  ],
+  "level": "ok",
+  "level_label": "✅ 运行正常",
+  "message": "全部信源与功能正常",
+  "checked_at": "2026-12-05T22:59:42+08:00",
+  "sources_total": 18,
+  "sources_failed": [],
   "sources_empty": [
+    "国际外媒泰国政经",
     "泰国银行与企业信用"
   ],
   "curated_count": 24,
-  "ai_enabled": false,
-  "ai_processed_this_run": 0,
+  "ai_enabled": true,
+  "ai_processed_this_run": 132,
   "fx_ok": true
 }

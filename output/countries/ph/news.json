@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-05T22:27:56.810574+08:00",
+  "generated_at": "2026-12-05T23:15:33.760018+08:00",
   "country": {
     "code": "ph",
     "flag": "🇵🇭",
     "name_zh": "菲律宾",
     "name_en": "Philippines",
-    "title": "菲律宾金融实证政经简报",
-    "title_en": "PHILIPPINES EMPIRICAL FINANCE BRIEF",
-    "subtitle": "面向金融实证研究的菲央行 BSP 货币政策、财税立法、BPO/侨汇周期、马哈利卡基金与政局追踪",
+    "title": "菲律宾国别动态每日简报",
+    "title_en": "PHILIPPINES DAILY BRIEFING",
+    "subtitle": "覆盖政治、经济、文化、社会、生态、对外外交与军事七大维度的菲律宾每日精选动态",
     "currency": "PHP",
     "fx_quote_mode": "per_base",
     "fx_source_label": "OpenER 汇价",
@@ -17,7 +17,7 @@
     "update_time_label": "每日 08:30 / 12:00 / 18:00 自动更新",
     "footer_note": "仅供内部研究参考 · 新闻内容与配图版权归原媒体所有"
   },
-  "mode": "heuristic",
+  "mode": "llm",
   "sources": [
     {
       "id": "bworld_en",
@@ -65,8 +65,8 @@
       "id": "bing_trade",
       "name": "关税、侨汇与FDI（Bing）",
       "lang": "en",
-      "count": 0,
-      "error": "ParseError: syntax error: line 1, column 0"
+      "count": 8,
+      "error": null
     },
     {
       "id": "gnews_en_intl",
@@ -79,22 +79,22 @@
       "id": "bing_policy",
       "name": "央行与财税立法（Bing）",
       "lang": "en",
-      "count": 0,
-      "error": "ParseError: syntax error: line 1, column 0"
+      "count": 9,
+      "error": null
     },
     {
       "id": "bing_macro",
       "name": "宏观、通胀与比索（Bing）",
       "lang": "en",
-      "count": 0,
-      "error": "ParseError: syntax error: line 1, column 0"
+      "count": 10,
+      "error": null
     },
     {
       "id": "bing_politics",
       "name": "政局与治理博弈（Bing）",
       "lang": "en",
-      "count": 0,
-      "error": "ParseError: syntax error: line 1, column 0"
+      "count": 9,
+      "error": null
     },
     {
       "id": "gnews_en_trade",
@@ -107,6 +107,13 @@
       "id": "gnews_en_policy",
       "name": "菲央行与政策线索",
       "lang": "en",
+      "count": 11,
+      "error": null
+    },
+    {
+      "id": "gnews_en_country_7dim",
+      "name": "菲律宾外交防务与社会生态动态",
+      "lang": "en",
       "count": 12,
       "error": null
     },
@@ -114,29 +121,29 @@
       "id": "bing_official",
       "name": "菲律宾官方机构（BSP/财政部/PSE/SEC/PSA）",
       "lang": "en",
-      "count": 0,
-      "error": "ParseError: syntax error: line 1, column 0"
+      "count": 11,
+      "error": null
     },
     {
       "id": "gnews_en_politics",
       "name": "菲律宾政局与治理观察",
       "lang": "en",
-      "count": 15,
+      "count": 16,
       "error": null
     },
     {
       "id": "gnews_en_credit",
       "name": "菲银行与财团信用",
       "lang": "en",
-      "count": 13,
+      "count": 11,
       "error": null
     },
     {
       "id": "bing_credit",
       "name": "银行与财团信用（Bing）",
       "lang": "en",
-      "count": 0,
-      "error": "ParseError: syntax error: line 1, column 0"
+      "count": 8,
+      "error": null
     }
   ],
   "fx": {
@@ -188,35 +195,209 @@
     ]
   },
   "curated_count": 24,
-  "high_shocks": 6,
-  "archive_count": 80,
+  "high_shocks": 1,
+  "archive_count": 111,
   "pdf": "briefing_latest.pdf",
   "articles": [
     {
-      "id": "7dbd226503a0a5a7",
-      "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxOZnpkVXU4c0wxX0oyN2U4RDZReEJTWUZrWU5YcWVYQWRrWXpNQ003bzZ3bWJmWDMydUsxSktLcDJJdVN1VmpCRlBaUUhYNDBwMm9DQXF3LXkyYUVrU1A3Z05ibjhDMEZIT2JLWElHQTlFOGNSUTRaMWpBR01JRFBZUExvNU1VRlhSWVhmWFNxaUZGTVNIaWZQd1lkVm56RU1DbTc3WWhfRWRpTkVTWWFLanBnT21abmtQNTdHZl9QYkhhYjhreE9JVGxJdDNIN3Npa1JMN3FRTEI2RS0yLTRiRDI0a0RPajl5VmNrX0JFRFRMb1ZSTW9hczZ3bWN4bjVrd1BDNjRGTER3WFRYTmR4cXRVb2tONW8tRUV3SGlIS3hmRmR0d29kRTQtQWdtUXFuSHdmdTdITjNFenctRElFZTFqa1hHb3o5VDlGc3FWODBjX01DN0NRYUgtUFBPYm1YSnFlZWNXWWRqdw?oc=5",
-      "source_id": "gnews_zh_finance",
-      "source_name": "KLSE Screener",
-      "lang": "zh",
-      "raw_title": "菲律宾央行今年仍不排除加息 行长:视通胀走势而定",
+      "id": "0c1f9800e045cd8c",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxLWh2dTBZeldHZHFoTl9pWTFvQXd5ak5TWHRSUGs3a0FIaUs0ekNfazBoTDJtWXEya0V3NlRyRk9yNnNzV0w0NF81V0pCRGhK?oc=5",
+      "source_id": "gnews_en_politics",
+      "source_name": "BBC",
+      "lang": "en",
+      "raw_title": "From Our Own Correspondent | Duterte stands trial for crimes against humanity",
+      "raw_summary": "",
+      "image_url": "https://www.bing.com/th?id=ONUT.jnBZLxOONT5iKBHavX_SDQ&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-05T11:15:38+00:00",
+      "fetched_at": "2026-12-05T14:24:02.680518+00:00",
+      "category_hint": "political_gov",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "politics",
+      "title": "杜特尔特涉嫌反人类罪受审",
+      "summary": "杜特尔特因涉嫌反人类罪在菲律宾法庭受审。",
+      "importance": 4,
+      "tags_json": "[\"杜特尔特\"]",
+      "shock_level": "high",
+      "sentiment": "negative",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"杜特尔特\"]",
+      "first_shown_date": null,
+      "body_text": "Kate Adie introduces stories from the Philippines, Ukraine, Spain, Germany and Bhutan.\n\nThe former president of the Philippines, Rodrigo Duterte, is on trial at the International Criminal Court in The Hague for his brutal crackdown on the illegal drugs trade. Thousands of people were killed by police during his time in office - Mr Duterte has pleaded not guilty to all charges. Jonathan Head returned to the Philippines to examine the legacy of the so-called death squads.\n\nRussian strikes continued to hit Ukraine’s major cities this week, and US Secretary of State Marco Rubio has expressed concern that the war risks spreading beyond Ukraine’s borders. Sarah Rainsford reflects on the escalation - and her recent conversation with President Zelensky.\n\nSpain's conservative People’s Party came out on top in last weekend’s general election and the far-right Vox party also made gains. Coalition talks are underway between the two and their coming together would mark the first time a far-right party has been in government since the dictatorship of General Franco. Nick Beake has been in Madrid.\n\n'Free Body Culture’ was popular in communist East Germany, where nudist beaches and lakes offered rare spaces of personal freedom. This relaxed – and sometimes provocative – relationship with the naked body continues in Germany today. Lucy Ash spent a Saturday night at one of Berlin’s most famous experimental theatres.\n\nThe Kingdom of Bhutan recently set a new world record – the building and consecration of 108 Buddhist stupas in a single day. This achievement is connected to a much bigger project – the creation of a brand-new city. Julia Paul was there to witness it.\n\nProduction coordinators: Sabine Schereck",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "https://www.bbc.com/audio/play/m003584h",
+      "body_zh": "凯特·艾德介绍来自菲律宾、乌克兰、西班牙、德国和不丹的故事。\n\n菲律宾前总统罗德里戈·杜特尔特因残酷镇压非法毒品交易而在海牙国际刑事法院受审。在他任职期间，数千人被警察杀害——杜特尔特对所有指控均表示不认罪。乔纳森·海德返回菲律宾，考察所谓的死亡小分队留下的遗产。\n\n俄罗斯继续对乌克兰的主要城市发动袭击，美国国务卿马科·鲁比奥表示担忧，担心战争可能会蔓延到乌克兰以外的地区。莎拉·莱恩斯福德反思了局势升级，并回顾了她与泽连斯基总统的最近一次交谈。\n\n西班牙保守的人民党在上周末的大选中获胜，极右翼政党“ Vox ”也取得了进展。两党正在进行组阁谈判，这将是自弗朗哥独裁统治以来首次极右翼政党执政。尼克·贝克在马德里。\n\n共产主义东德时期，“自由身体文化”很流行，裸体海滩和湖泊提供了难得的个人自由空间。今天，德国人对裸体身体的这种轻松——有时甚至是挑衅性的——关系仍然存在。露西·阿什在柏林最著名的实验剧院度过了一个周六夜晚。\n\n不丹最近创下了新的世界纪录——在同一天内建造和 consecration 108 座佛教佛塔。这一成就与一个更大的项目有关——创建一个全新的城市。朱莉娅·保罗在那里见证了这一过程。\n\n生产协调人：Sabine Schereck",
+      "tags": [
+        "杜特尔特"
+      ],
+      "entities": [
+        "杜特尔特"
+      ],
+      "detail_points": [
+        "杜特尔特因涉嫌反人类罪在海牙国际刑事法院受审",
+        "调查聚焦其任内大规模非法毒品打击行动导致数千人死亡"
+      ],
+      "direct_url": "https://www.bbc.com/audio/play/m003584h",
+      "related_sources": [
+        {
+          "source_name": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxLWh2dTBZeldHZHFoTl9pWTFvQXd5ak5TWHRSUGs3a0FIaUs0ekNfazBoTDJtWXEya0V3NlRyRk9yNnNzV0w0NF81V0pCRGhK?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "0c1f9800e045cd8c"
+      ],
+      "local_image": "images/0c1f9800e045cd8c.jpg"
+    },
+    {
+      "id": "0c681c6c678ac3a5",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaUR4aThUY29WSWNRWmpNb2NXUnVLcWdzbjdXaTlmNFZiYmh0Yl9NbDZ3WmlIRlkwNnNPeE9xR05QVTh2R0Z6LWJ3VW5JdmxIU1NsZG9GVzNpZ1lWNjB1cjVVa2lnTDhiSEQxR1FBVkg3cjVEdUx0NUg2aDhhaU8tV2JFSlNwSlE1SHE0LVBtQVVYdk9XRmFtcFFUMGg0VWRuOEJVb1U4eU9JTFJERlV1Q1NUNVRxS2lhUF9HOWVjTE9JcFRTeW1XbUt0NmFEUUg2TGthWA?oc=5",
+      "source_id": "gnews_en_politics",
+      "source_name": "Facebook",
+      "lang": "en",
+      "raw_title": "GMA News. . Vice President Sara Duterte on Friday stood firm that there should be 16 votes to convict her in her impeachment trial. Duterte said this on day 49 of the impeachment trial when asked by Senator-Judge Alan Peter Cayetano about the conviction th",
       "raw_summary": "",
       "image_url": "",
-      "published_at": "2026-12-05T11:48:18+00:00",
+      "published_at": "2026-12-05T12:32:44+00:00",
+      "fetched_at": "2026-12-05T14:24:02.680518+00:00",
+      "category_hint": "political_gov",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "politics",
+      "title": "杜特尔特副总统坚持16票定罪",
+      "summary": "杜特尔特副总统在第49天的弹劾审判中坚称需要16票才能定罪。",
+      "importance": 4,
+      "tags_json": "[\"杜特尔特\", \"弹劾审判\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"杜特尔特\", \"弹劾审判\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "杜特尔特",
+        "弹劾审判"
+      ],
+      "entities": [
+        "杜特尔特",
+        "弹劾审判"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaUR4aThUY29WSWNRWmpNb2NXUnVLcWdzbjdXaTlmNFZiYmh0Yl9NbDZ3WmlIRlkwNnNPeE9xR05QVTh2R0Z6LWJ3VW5JdmxIU1NsZG9GVzNpZ1lWNjB1cjVVa2lnTDhiSEQxR1FBVkg3cjVEdUx0NUg2aDhhaU8tV2JFSlNwSlE1SHE0LVBtQVVYdk9XRmFtcFFUMGg0VWRuOEJVb1U4eU9JTFJERlV1Q1NUNVRxS2lhUF9HOWVjTE9JcFRTeW1XbUt0NmFEUUg2TGthWA?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaUR4aThUY29WSWNRWmpNb2NXUnVLcWdzbjdXaTlmNFZiYmh0Yl9NbDZ3WmlIRlkwNnNPeE9xR05QVTh2R0Z6LWJ3VW5JdmxIU1NsZG9GVzNpZ1lWNjB1cjVVa2lnTDhiSEQxR1FBVkg3cjVEdUx0NUg2aDhhaU8tV2JFSlNwSlE1SHE0LVBtQVVYdk9XRmFtcFFUMGg0VWRuOEJVb1U4eU9JTFJERlV1Q1NUNVRxS2lhUF9HOWVjTE9JcFRTeW1XbUt0NmFEUUg2TGthWA?oc=5"
+        },
+        {
+          "source_name": "Philstar.com",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWlFHcmJ1X2huT2o1LUt3NEFrMzJlMmQ3RjE0VF9kNUZ5LUZMX3hiQ3h5V0RhaElYclhEOERQMkk2Mk5Gdy00Y1BLNGtxZHVvdDJ5cGNmbDJONG1jZTJiY1otWS1QMm9jNkVDbXA4MTdrc0pDdjhJUEx2UWtFbXBsVlR1NUVTbERkbFRqQ0w5UTV4RDBpdWVUbFlqQXB4UEc5aWlBRE1rcFdYQ1J6dThPYTJnWWRoQ3c?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "merged_ids": [
+        "0c681c6c678ac3a5",
+        "e78e53b76302b06d"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "1121061c553f2e35",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdFJJQnNWcXJfcTdlNWZVWW50OG8tbGFQVEM2YkRuQldram1Sdml4eXJhTWhSQXdIa01XaE10ZXZtVjF1WllISDBlVmNfY3UtX0hCaG1xY2NOZi1uVkhMNmotclJLMU4tQmFPWGdHY3VfQk1CUTBWVlRfTmhKWXVHWHA4c2p0UWVSNFJMM3dIN1ZreGQwcDhfR3MyeXdlMW55OWFBQ3pjX0tLT1lCUURGVUhpSmhPWWoxNGNoTWZ1S0c1MUdjT0VRZ2ExOA?oc=5",
+      "source_id": "gnews_en_credit",
+      "source_name": "Philippine Canadian Inquirer",
+      "lang": "en",
+      "raw_title": "VP Sara Duterte denies ownership of bank accounts linked to father, acknowledges signatures",
+      "raw_summary": "",
+      "image_url": "https://www.bing.com/th?id=ONUT.mDusOZxxC_XKfpDnshQDbQ&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-05T11:50:35+00:00",
+      "fetched_at": "2026-12-05T14:24:02.680518+00:00",
+      "category_hint": "corp_credit",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "politics",
+      "title": "杜特尔特副总统否认银行账户所有权",
+      "summary": "杜特尔特副总统否认拥有与其父亲有关的银行账户，并承认了签名。",
+      "importance": 4,
+      "tags_json": "[\"杜特尔特\", \"银行账户\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"杜特尔特\", \"银行账户\"]",
+      "first_shown_date": null,
+      "body_text": "MANILA (UPDATED) - Vice President Sara Duterte on Friday again denied before the Senate Impeachment Court opening several bank accounts being attributed to her, including the one at BPI Julia Vargas branch.\n\nWhile being questioned by House prosecutor Cong. Chel Diokno, the Vice President admitted owning the specimen signatures linked to the BPI Julia Vargas account ending with 9539.\n\nLIVE UPDATES: Vice President Sara Duterte's Impeachment Trial (Day 49)\n\n\"That is my signature, yes sir,\" said Duterte. (But) No (I did not go to Julia Vargas branch).\"\n\nDiono also presented three specimen signatures from Duterte's supposed account in BPI Davao City with account number ending in 9891.\n\n\"So alam n'yo po pag magbubukas ng bank accounts requires the presence of the depositor. Am I correct?\" asked Diokno.\n\n\"Hindi ko alam kung anong rules ng mga banks with regards to opening of accounts, but no I did not go to the bank to open this account,\" she said.\n\nSara Duterte: I did not knowingly disobey the Constitution\n\n\"Maraming beses na akong naka-encounter sa bahay o sa office nagpapaprima ng mga signature cards kung saan yung bank personnel nagpupunta.\"\n\nThe Vice President claimed that she only learned of the existence of the accounts through the presentation of former Senator Antonio Trillanes III.\n\nDuterte is being tried at the Senate Impeachment Court for her alleged unexplained wealth amounting to P800 million.\n\nVP Sara denies having P817.87M in undeclared wealth",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "https://www.abs-cbn.com/news/nation/2026/12/4/sara-duterte-admits-specimen-signatures-but-denies-owning-bank-accounts-1946",
+      "body_zh": "马尼拉（更新） - 副总统莎拉·杜特尔特在周五再次否认参议院弹劾法庭对她名下开设多个银行账户的指控，包括在BPI朱莉娅·瓦格斯分行开设的账户。\n\n在众议院检察官切·迪奥诺的质询下，副总统承认了与BPI朱莉娅·瓦格斯账户（账户尾号为9539）相关联的样本签名的所有权。\n\n迪奥诺还展示了副总统在达沃市BPI账户的三个样本签名，账户尾号为9891。\n\n“所以，开设银行账户需要存款人的在场，对吗？”迪奥诺问道。\n\n“我不知道银行在开户方面有什么规定，但我确实没有去银行开这个账户。”她说。\n\n莎拉·杜特尔特：我没有明知故犯地违宪\n\n“我多次遇到过银行人员上门要求签署文件的情况。”\n\n副总统声称，她仅是在前参议员安东尼奥·特里兰斯三世的呈堂证供中得知这些账户的存在。\n\n杜特尔特因涉嫌未解释的财富达8亿比索，正在参议院弹劾法庭受审。\n\n副总统莎拉否认拥有未申报的8.1787亿比索财富。",
+      "tags": [
+        "杜特尔特",
+        "银行账户"
+      ],
+      "entities": [
+        "杜特尔特",
+        "银行账户"
+      ],
+      "detail_points": [
+        "莎拉·杜特尔特副总统否认拥有多个银行账户",
+        "正面临8亿比索的未申报财富指控"
+      ],
+      "direct_url": "https://www.abs-cbn.com/news/nation/2026/12/4/sara-duterte-admits-specimen-signatures-but-denies-owning-bank-accounts-1946",
+      "related_sources": [
+        {
+          "source_name": "Philippine Canadian Inquirer",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdFJJQnNWcXJfcTdlNWZVWW50OG8tbGFQVEM2YkRuQldram1Sdml4eXJhTWhSQXdIa01XaE10ZXZtVjF1WllISDBlVmNfY3UtX0hCaG1xY2NOZi1uVkhMNmotclJLMU4tQmFPWGdHY3VfQk1CUTBWVlRfTmhKWXVHWHA4c2p0UWVSNFJMM3dIN1ZreGQwcDhfR3MyeXdlMW55OWFBQ3pjX0tLT1lCUURGVUhpSmhPWWoxNGNoTWZ1S0c1MUdjT0VRZ2ExOA?oc=5"
+        },
+        {
+          "source_name": "Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQX20ya1VKb0g1aEVqY0lTOHNPeGdJX3UybllBYnN1LUtjM1o5cUhOdDNXMHlDN3lYX2Z2ZEZqOTh3WXVpdTNuelR2R0NwSGpoSk41eWlEcHZzMnk0UWJoNkl6UmxGZkdPMy1fOUtscEVQRVNXTFlMbXhQOFROU29QcEh6ZUJQbmlseXJyc08weXN1S1Z1eHdSVjJDYlh5bjJVWk1pLWROclppaWFyR1VsTTNwRWpFNFFVazFPMGE0MWUzY2F5NlJrakJVQkpDRFhKT0FZTjlXalFKMkU?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "merged_ids": [
+        "1121061c553f2e35",
+        "cf377a5befdf697f",
+        "7a2c33857672a812"
+      ],
+      "local_image": "images/1121061c553f2e35.jpg"
+    },
+    {
+      "id": "1df6b08cce81d48b",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSU1oU0JaTEJYeVBTZGFFUGlyVDVnTy1EQ19xWktLclRFQkhJQm1aTTQwelVkWEJXQzB1Nm9odzZRZktfSEFIRC14cVZQNzBpY1hwUkoxQXhrSEw0ZVpKZG5uR2Q5VVE2RERKc2hVSjhYbWU5NVh1Nng4bkg3S2JOaHBwZ2Z6UDF3aV9rWA?oc=5",
+      "source_id": "gnews_zh_finance",
+      "source_name": "Sohu",
+      "lang": "zh",
+      "raw_title": "菲律宾副总统硬扛11小时对峙！杜特尔特全家输不起，8.17亿比索资产说不清，12月投票结果难料",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-05T08:24:20+00:00",
       "fetched_at": "2026-12-05T14:24:02.680518+00:00",
       "category_hint": "mixed",
       "processed": 1,
-      "processed_mode": "heuristic",
+      "processed_mode": "llm",
       "is_relevant": 1,
-      "category": "policy_reg",
-      "title": "菲律宾央行今年仍不排除加息 行长:视通胀走势而定",
-      "summary": "【制度改革与金融监管】来自 KLSE Screener 的定向监测线索：涉及 BSP/菲律宾央行 / 通胀/PSA宏观，具备潜在外生冲击/事件研究关注价值，点击可直达原文核查细节。",
-      "importance": 5,
-      "tags_json": "[\"BSP/菲律宾央行\", \"通胀/PSA宏观\"]",
-      "shock_level": "high",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
+      "category": "politics",
+      "title": "菲律宾副总统对峙杜特尔特全家",
+      "summary": "副总统与杜特尔特家族对峙11小时，涉及8.17亿比索资产，12月投票结果难料。",
+      "importance": 4,
+      "tags_json": "[\"菲律宾\", \"副总统\"]",
+      "shock_level": "medium",
+      "sentiment": "negative",
+      "sentiment_score": 0.4,
       "policy_flag": true,
-      "entities_json": "[\"BSP/菲律宾央行\", \"通胀/PSA宏观\"]",
+      "entities_json": "[\"菲律宾\", \"副总统\", \"杜特尔特\"]",
       "first_shown_date": null,
       "body_text": "",
       "summary_basis": "snippet",
@@ -224,152 +405,117 @@
       "resolved_url": "",
       "body_zh": "",
       "tags": [
-        "BSP/菲律宾央行",
-        "通胀/PSA宏观"
+        "菲律宾",
+        "副总统"
       ],
       "entities": [
-        "BSP/菲律宾央行",
-        "通胀/PSA宏观"
+        "菲律宾",
+        "副总统",
+        "杜特尔特"
       ],
       "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxOZnpkVXU4c0wxX0oyN2U4RDZReEJTWUZrWU5YcWVYQWRrWXpNQ003bzZ3bWJmWDMydUsxSktLcDJJdVN1VmpCRlBaUUhYNDBwMm9DQXF3LXkyYUVrU1A3Z05ibjhDMEZIT2JLWElHQTlFOGNSUTRaMWpBR01JRFBZUExvNU1VRlhSWVhmWFNxaUZGTVNIaWZQd1lkVm56RU1DbTc3WWhfRWRpTkVTWWFLanBnT21abmtQNTdHZl9QYkhhYjhreE9JVGxJdDNIN3Npa1JMN3FRTEI2RS0yLTRiRDI0a0RPajl5VmNrX0JFRFRMb1ZSTW9hczZ3bWN4bjVrd1BDNjRGTER3WFRYTmR4cXRVb2tONW8tRUV3SGlIS3hmRmR0d29kRTQtQWdtUXFuSHdmdTdITjNFenctRElFZTFqa1hHb3o5VDlGc3FWODBjX01DN0NRYUgtUFBPYm1YSnFlZWNXWWRqdw?oc=5",
+      "direct_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSU1oU0JaTEJYeVBTZGFFUGlyVDVnTy1EQ19xWktLclRFQkhJQm1aTTQwelVkWEJXQzB1Nm9odzZRZktfSEFIRC14cVZQNzBpY1hwUkoxQXhrSEw0ZVpKZG5uR2Q5VVE2RERKc2hVSjhYbWU5NVh1Nng4bkg3S2JOaHBwZ2Z6UDF3aV9rWA?oc=5",
       "related_sources": [
         {
-          "source_name": "KLSE Screener",
-          "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxOZnpkVXU4c0wxX0oyN2U4RDZReEJTWUZrWU5YcWVYQWRrWXpNQ003bzZ3bWJmWDMydUsxSktLcDJJdVN1VmpCRlBaUUhYNDBwMm9DQXF3LXkyYUVrU1A3Z05ibjhDMEZIT2JLWElHQTlFOGNSUTRaMWpBR01JRFBZUExvNU1VRlhSWVhmWFNxaUZGTVNIaWZQd1lkVm56RU1DbTc3WWhfRWRpTkVTWWFLanBnT21abmtQNTdHZl9QYkhhYjhreE9JVGxJdDNIN3Npa1JMN3FRTEI2RS0yLTRiRDI0a0RPajl5VmNrX0JFRFRMb1ZSTW9hczZ3bWN4bjVrd1BDNjRGTER3WFRYTmR4cXRVb2tONW8tRUV3SGlIS3hmRmR0d29kRTQtQWdtUXFuSHdmdTdITjNFenctRElFZTFqa1hHb3o5VDlGc3FWODBjX01DN0NRYUgtUFBPYm1YSnFlZWNXWWRqdw?oc=5"
+          "source_name": "Sohu",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSU1oU0JaTEJYeVBTZGFFUGlyVDVnTy1EQ19xWktLclRFQkhJQm1aTTQwelVkWEJXQzB1Nm9odzZRZktfSEFIRC14cVZQNzBpY1hwUkoxQXhrSEw0ZVpKZG5uR2Q5VVE2RERKc2hVSjhYbWU5NVh1Nng4bkg3S2JOaHBwZ2Z6UDF3aV9rWA?oc=5"
+        },
+        {
+          "source_name": "新浪网",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNalJwcFltb1NxMnBua1ZlS3lCV1RYdEFHcVVwdW4wYVBEdUQwTmxrbk0ydllmOW9ROGJBOGIwMHFCaVpmQ1RLYTF1VlRMUkxmblhWU0llN2VHZFRVMmJxUzVwT1RhamJJTGxUWmRLZzY0VXJYbGZiVGZ6VGR1UWI1SURB?oc=5"
         }
       ],
-      "source_count": 1,
+      "source_count": 2,
       "merged_ids": [
-        "7dbd226503a0a5a7"
+        "1df6b08cce81d48b",
+        "c18e0ad859d9d28b"
       ],
       "local_image": ""
     },
     {
-      "id": "cf18904170327251",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNb0M2aVhCUmJnNTg0eW9IbDFEbjNTNDNPLUtvci1mOG9GX0Q0Y29vUWVFT3czY1NSVjNidHlicURIY2NMeTF2MUlGZmx5alp1NjRjaUNKQmVlRW5OSDkwTmtaY0VNUEdxUFZhUWtkeTdaN3hJN3MySjE2VFpIMlRZSVRkVGZHTTlQbHhGV092Qm9rbmpDSzMxZ01UWEtIS2VobmZtaFJqOHBqM2VibUtz?oc=5",
-      "source_id": "gnews_en_policy",
-      "source_name": "联合早报",
+      "id": "0b216f514a3322a9",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMF9ZazZ1QWNndTMzNExrUDdNZTA2WHAtcC1ESFkxeHRpRG1fdC1PSzZUUmF3TWRUX1NOU01fN0NFbldaNm45VVB4WVAwbHpQdVdHcVpSWGdmaGgxQVQ4bzdiOFd6QVlvZDRWSU1tdXdvX3JlaTNFU290UnNGMGZLUXBicw?oc=5",
+      "source_id": "gnews_en_country_7dim",
+      "source_name": "Daily Tribune",
       "lang": "en",
-      "raw_title": "Philippine central bank chief says another rate hike still possible this year",
+      "raw_title": "Philippines, US launch 9th Exercise SAMASAMA",
       "raw_summary": "",
       "image_url": "",
-      "published_at": "2026-12-05T11:27:48+00:00",
-      "fetched_at": "2026-12-05T14:24:02.680518+00:00",
-      "category_hint": "policy_reg",
-      "processed": 1,
-      "processed_mode": "heuristic",
-      "is_relevant": 1,
-      "category": "policy_reg",
-      "title": "Philippine central bank chief says another rate hike still possible this year",
-      "summary": "【制度改革与金融监管】来自 联合早报 的定向监测线索：具备潜在外生冲击/事件研究关注价值，点击可直达原文核查细节。",
-      "importance": 5,
-      "tags_json": "[\"制度与监管\"]",
-      "shock_level": "high",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "policy_flag": true,
-      "entities_json": "[]",
-      "first_shown_date": null,
-      "body_text": "",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "制度与监管"
-      ],
-      "entities": [],
-      "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNb0M2aVhCUmJnNTg0eW9IbDFEbjNTNDNPLUtvci1mOG9GX0Q0Y29vUWVFT3czY1NSVjNidHlicURIY2NMeTF2MUlGZmx5alp1NjRjaUNKQmVlRW5OSDkwTmtaY0VNUEdxUFZhUWtkeTdaN3hJN3MySjE2VFpIMlRZSVRkVGZHTTlQbHhGV092Qm9rbmpDSzMxZ01UWEtIS2VobmZtaFJqOHBqM2VibUtz?oc=5",
-      "related_sources": [
-        {
-          "source_name": "联合早报",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNb0M2aVhCUmJnNTg0eW9IbDFEbjNTNDNPLUtvci1mOG9GX0Q0Y29vUWVFT3czY1NSVjNidHlicURIY2NMeTF2MUlGZmx5alp1NjRjaUNKQmVlRW5OSDkwTmtaY0VNUEdxUFZhUWtkeTdaN3hJN3MySjE2VFpIMlRZSVRkVGZHTTlQbHhGV092Qm9rbmpDSzMxZ01UWEtIS2VobmZtaFJqOHBqM2VibUtz?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "cf18904170327251"
-      ],
-      "local_image": ""
-    },
-    {
-      "id": "14d40704fbe27f48",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUEc0RFdjalM2Z0U2UzVUaGNFeGJjdVlmVU9PM0ZRWTItSnRuV0M2SUF5c2FkOUx3Wk9TYjlEMDQ2QThtTWV6ZnJGaGw0bF9RRmJ5bmtKcGZ2WVIwbjdQN0FRb2NhbkZfY1k0M3VBSEVyLXFrRXJia29oeGxad2JvTkhOUU4?oc=5",
-      "source_id": "gnews_zh_finance",
-      "source_name": "联合早报",
-      "lang": "zh",
-      "raw_title": "菲央行行长称今年仍可能再加息",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-05T11:07:17+00:00",
-      "fetched_at": "2026-12-05T14:24:02.680518+00:00",
+      "published_at": "2026-12-05T07:31:09+00:00",
+      "fetched_at": "2026-12-05T14:59:05.664133+00:00",
       "category_hint": "mixed",
       "processed": 1,
-      "processed_mode": "heuristic",
+      "processed_mode": "llm",
       "is_relevant": 1,
-      "category": "policy_reg",
-      "title": "菲央行行长称今年仍可能再加息",
-      "summary": "【制度改革与金融监管】来自 联合早报 的定向监测线索：涉及 BSP/菲律宾央行，具备潜在外生冲击/事件研究关注价值，点击可直达原文核查细节。",
-      "importance": 5,
-      "tags_json": "[\"BSP/菲律宾央行\"]",
-      "shock_level": "high",
+      "category": "military",
+      "title": "菲律宾与美国举行第9次SAMASAMA联合军演",
+      "summary": "菲律宾与美国举行第9次SAMASAMA联合军演。",
+      "importance": 4,
+      "tags_json": "[\"菲律宾\", \"美国\"]",
+      "shock_level": "medium",
       "sentiment": "neutral",
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.3,
       "policy_flag": true,
-      "entities_json": "[\"BSP/菲律宾央行\"]",
+      "entities_json": "[\"菲律宾\", \"美国\", \"联合军演\"]",
       "first_shown_date": null,
-      "body_text": "",
-      "summary_basis": "snippet",
+      "body_text": "The Philippines and the United States are conducting Exercise SAMASAMA 2026 at the Naval Operating Base Subic in Subic Bay Freeport to enhance maritime interoperability, operational readiness, and defense cooperation between their navies.\n\nThe Philippine Navy, through Naval Command Northern Luzon (NCNL), formally opened the exercise on 30 November 2026, with Vice Admiral Alan M. Javier PN, Flag Officer in Command of the Philippine Navy, as the guest of honor and speaker.\n\nMarking its ninth iteration, Exercise SAMASAMA represents the reconstitution of the Cooperation Afloat Readiness and Training (CARAT) initiative and underscores the longstanding maritime partnership between the Philippines and the United States.\n\nThe annual bilateral naval exercise aims to strengthen coordination between the two navies and partner nations in support of a free and open Indo-Pacific region.\n\nThe opening ceremony marked the start of the Shore Phase, which features a series of Subject Matter Expert Exchanges (SMEEs), ceremonies and receptions, tours and static displays, as well as coordination and team-building activities.\n\nThe exercise is divided into two major phases: the Shore Phase and the Sea Phase. The latter involves a series of at-sea exercises designed to further enhance interoperability and operational coordination among participating forces.\n\nThis year's exercise also welcomes personnel from partner nations, including Japan, Canada, France, Indonesia, Italy, and the United Kingdom, reflecting their shared commitment to addressing evolving maritime security challenges through enhanced cooperation and collective engagement.\n\nThrough Exercise SAMASAMA 2026, the Philippine Navy aims to strengthen its maritime capabilities, deepen international defense partnerships, and enhance its readiness to respond to evolving security challenges. These collaborative efforts contribute to promoting peace, security, and stability in the region.\n\nPick your Chinese zodiac sign for a daily forecast by Master Hanz Cua.",
+      "summary_basis": "fulltext",
       "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
+      "resolved_url": "https://tribune.net.ph/2026/12/05/philippines-us-launch-9th-exercise-samasama",
+      "body_zh": "菲律宾和美国于2026年11月30日在苏比克湾自由港的海军操作基地苏比克进行第9次SAMASAMA联合军演，以增强海上协同作战能力、作战准备性和防务合作。\n\n菲律宾海军通过北部吕宋海军司令部（NCNL）正式开启了此次军演，菲律宾海军副司令兼菲律宾海军指挥官阿兰·M·贾维斯海军中将作为嘉宾和演讲者出席了开幕式。\n\n作为第九次迭代，SAMASAMA军演标志着合作海上准备和训练（CARAT）倡议的恢复，并突显了菲律宾与美国长期的海上伙伴关系。\n\n这项年度双边海军演习旨在加强两国海军及其盟友之间的协调，以支持一个自由开放的印度-太平洋地区。\n\n开幕式标志着岸上阶段的开始，该阶段包括一系列主题专家交流（SMEEs）、仪式和招待会、参观和静态展示，以及协调和团队建设活动。\n\n此次军演分为两个主要阶段：岸上阶段和海上阶段。后者涉及一系列海上演习，旨在进一步增强参与部队之间的协同作战能力和操作协调。\n\n今年的演习还欢迎来自日本、加拿大、法国、印度尼西亚、意大利和英国等伙伴国家的人员参加，反映了各国共同应对不断演变的海上安全挑战、通过加强合作和集体参与来达成这一目标的承诺。\n\n通过此次2026年SAMASAMA联合军演，菲律宾海军旨在增强其海上能力，加深国际防务伙伴关系，并提高其应对不断演变的安全挑战的准备程度。这些合作努力有助于促进该地区的和平、安全与稳定。\n\nPick your Chinese zodiac sign for a daily forecast by Master Hanz Cua。",
       "tags": [
-        "BSP/菲律宾央行"
+        "菲律宾",
+        "美国"
       ],
       "entities": [
-        "BSP/菲律宾央行"
+        "菲律宾",
+        "美国",
+        "联合军演"
       ],
-      "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUEc0RFdjalM2Z0U2UzVUaGNFeGJjdVlmVU9PM0ZRWTItSnRuV0M2SUF5c2FkOUx3Wk9TYjlEMDQ2QThtTWV6ZnJGaGw0bF9RRmJ5bmtKcGZ2WVIwbjdQN0FRb2NhbkZfY1k0M3VBSEVyLXFrRXJia29oeGxad2JvTkhOUU4?oc=5",
+      "detail_points": [
+        "菲律宾与美国举行第9次SAMASAMA联合军演",
+        "演习地点在苏比克湾自由港海军基地",
+        "旨在增强两军的海上协同作战能力",
+        "参与国还包括日本、加拿大、法国、印尼等"
+      ],
+      "direct_url": "https://tribune.net.ph/2026/12/05/philippines-us-launch-9th-exercise-samasama",
       "related_sources": [
         {
-          "source_name": "联合早报",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUEc0RFdjalM2Z0U2UzVUaGNFeGJjdVlmVU9PM0ZRWTItSnRuV0M2SUF5c2FkOUx3Wk9TYjlEMDQ2QThtTWV6ZnJGaGw0bF9RRmJ5bmtKcGZ2WVIwbjdQN0FRb2NhbkZfY1k0M3VBSEVyLXFrRXJia29oeGxad2JvTkhOUU4?oc=5"
+          "source_name": "Daily Tribune",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMF9ZazZ1QWNndTMzNExrUDdNZTA2WHAtcC1ESFkxeHRpRG1fdC1PSzZUUmF3TWRUX1NOU01fN0NFbldaNm45VVB4WVAwbHpQdVdHcVpSWGdmaGgxQVQ4bzdiOFd6QVlvZDRWSU1tdXdvX3JlaTNFU290UnNGMGZLUXBicw?oc=5"
         }
       ],
       "source_count": 1,
       "merged_ids": [
-        "14d40704fbe27f48"
+        "0b216f514a3322a9"
       ],
       "local_image": ""
     },
     {
-      "id": "814e97f9186700dd",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMHVXVEZIcTJXaVJ2UkhxUHNidFMwVktPM1ZmdGVkb2JzSmRGTzlGd0RZVVJZWUhpVVBwUG82QUswdnRkZWpac0VoLVJ1UGZDekVPakpnTGtqOGxNMmhCaTlqTUt0WWZqakFpMGowRDVYSVlxMDAtQi1vMG9SNXVwM21CcktZMWtSclg1WDdRQzZQSXA0b19fMHhXNkpmU0NNRUk3LXFFWENucTJnU2ZUY2g3UQ?oc=5",
+      "id": "e5cff8d4be4603ab",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbkQtUko1ZGNFcXlKeUdlUmR4SmdTOUVndEVsMm1KR1FNY0thaXNMX3Z3cG1oR0ttNVQyQ0ZPVEFybmJIWjlBQWltWER0NVpzX1ZEMmlwVXZlSVpIMXExQlhuUU1EZGpsQ0FLOHBFTm13Q3hBZlJfdDlfeUpQZ2FENEJheEtTR0NuS200M015MUc4YURXM2g2R193NGp3anpWTi1Za2pkaTJWU3FkZE5DUWQ3U045dW02S01fY2o2V1Z0WHVLRmtlZEJraHVnLU9h?oc=5",
       "source_id": "gnews_en_policy",
-      "source_name": "Bloomberg",
+      "source_name": "WRAL",
       "lang": "en",
-      "raw_title": "Philippines Central Bank Says May Raise Benchmark Rate Further",
+      "raw_title": "Philippine vice president testifies in her impeachment trial on charge of having unexplained wealth",
       "raw_summary": "",
       "image_url": "",
-      "published_at": "2026-12-05T09:45:02+00:00",
+      "published_at": "2026-12-05T06:54:49+00:00",
       "fetched_at": "2026-12-05T14:24:02.680518+00:00",
       "category_hint": "policy_reg",
       "processed": 1,
-      "processed_mode": "heuristic",
+      "processed_mode": "llm",
       "is_relevant": 1,
-      "category": "policy_reg",
-      "title": "Philippines Central Bank Says May Raise Benchmark Rate Further",
-      "summary": "【制度改革与金融监管】来自 Bloomberg 的定向监测线索：具备潜在外生冲击/事件研究关注价值，点击可直达原文核查细节。",
-      "importance": 5,
-      "tags_json": "[\"制度与监管\"]",
-      "shock_level": "high",
+      "category": "politics",
+      "title": "莎拉·杜特尔特参审弹劾案",
+      "summary": "菲律宾副总统莎拉·杜特尔特出席弹劾听证会，就其不明财富问题接受调查。",
+      "importance": 4,
+      "tags_json": "[\"莎拉·杜特尔特\", \"菲律宾\"]",
+      "shock_level": "medium",
       "sentiment": "neutral",
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.3,
       "policy_flag": true,
-      "entities_json": "[]",
+      "entities_json": "[\"莎拉·杜特尔特\", \"菲律宾\", \"弹劾案\"]",
       "first_shown_date": null,
       "body_text": "",
       "summary_basis": "snippet",
@@ -377,22 +523,106 @@
       "resolved_url": "",
       "body_zh": "",
       "tags": [
-        "制度与监管"
+        "莎拉·杜特尔特",
+        "菲律宾"
       ],
-      "entities": [],
+      "entities": [
+        "莎拉·杜特尔特",
+        "菲律宾",
+        "弹劾案"
+      ],
       "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMHVXVEZIcTJXaVJ2UkhxUHNidFMwVktPM1ZmdGVkb2JzSmRGTzlGd0RZVVJZWUhpVVBwUG82QUswdnRkZWpac0VoLVJ1UGZDekVPakpnTGtqOGxNMmhCaTlqTUt0WWZqakFpMGowRDVYSVlxMDAtQi1vMG9SNXVwM21CcktZMWtSclg1WDdRQzZQSXA0b19fMHhXNkpmU0NNRUk3LXFFWENucTJnU2ZUY2g3UQ?oc=5",
+      "direct_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbkQtUko1ZGNFcXlKeUdlUmR4SmdTOUVndEVsMm1KR1FNY0thaXNMX3Z3cG1oR0ttNVQyQ0ZPVEFybmJIWjlBQWltWER0NVpzX1ZEMmlwVXZlSVpIMXExQlhuUU1EZGpsQ0FLOHBFTm13Q3hBZlJfdDlfeUpQZ2FENEJheEtTR0NuS200M015MUc4YURXM2g2R193NGp3anpWTi1Za2pkaTJWU3FkZE5DUWQ3U045dW02S01fY2o2V1Z0WHVLRmtlZEJraHVnLU9h?oc=5",
       "related_sources": [
         {
-          "source_name": "Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMHVXVEZIcTJXaVJ2UkhxUHNidFMwVktPM1ZmdGVkb2JzSmRGTzlGd0RZVVJZWUhpVVBwUG82QUswdnRkZWpac0VoLVJ1UGZDekVPakpnTGtqOGxNMmhCaTlqTUt0WWZqakFpMGowRDVYSVlxMDAtQi1vMG9SNXVwM21CcktZMWtSclg1WDdRQzZQSXA0b19fMHhXNkpmU0NNRUk3LXFFWENucTJnU2ZUY2g3UQ?oc=5"
+          "source_name": "WRAL",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbkQtUko1ZGNFcXlKeUdlUmR4SmdTOUVndEVsMm1KR1FNY0thaXNMX3Z3cG1oR0ttNVQyQ0ZPVEFybmJIWjlBQWltWER0NVpzX1ZEMmlwVXZlSVpIMXExQlhuUU1EZGpsQ0FLOHBFTm13Q3hBZlJfdDlfeUpQZ2FENEJheEtTR0NuS200M015MUc4YURXM2g2R193NGp3anpWTi1Za2pkaTJWU3FkZE5DUWQ3U045dW02S01fY2o2V1Z0WHVLRmtlZEJraHVnLU9h?oc=5"
+        },
+        {
+          "source_name": "Goshen News",
+          "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPNFhrcWhBdzQtLTU5UFAxZEpXbHRlWlA5Q0J5Q0RhSUc3QmN5V0VXZ1pvNVNxdUNuRjBRZkt5bFhqQmJmTmsxWmtjUVdKdUVhWXYzd2xqNXhFbjJ4dS1YUzI2c0wyeFRIQXVKd0RNdDdfeUhNR1hQT0JQOS1LcUsyZHJMay1nNmpucjV2Qlpqc3Mtb1E4Y2drRUpmaFpoM0ZaWGxOR08yV3FpZ3RRbEQ2SVFtVm9CSExHYTRVVDJ6TDRnOFU0NTBOXzdSU2dNU1pZMmRuZ1RPQVZ0VkdiSFNhdVl0Ul9DZWVCTTg1S1hlWjdFUFlhWEhIdjd4U0l1UnJxekI4VGxaUEw5XzUzdXNzWUgyeGxiMGJsRmt6OFFweWQ?oc=5"
+        },
+        {
+          "source_name": "BusinessToday Malaysia",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQlVFOGJXTWEtaUJvOFNaQTloQzZhWVFCNjUzNllVbG5fNG10SXR2NFd5TFdaclJ2SG1pRlBxOXJxMHg2V0MzR3c1NXdhZ25TenFXdHU1QXRsUGpvbDZVVW1TYTNLc0dJcVlqZnFnM3BaMFVhYkVCWHVLWDh6WjZMVlVSNjZjSkxwS3M1ZjFjZjkwOWJSalJzYkFnSldxU19WdHpjeVRmNWZWQ3BkU2gtTk1yX1FMVERjMVowOEJMOEZjYWlvYlV4TmppY0xhdFBs?oc=5"
+        },
+        {
+          "source_name": "Asian Journal News",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRVBLcVZfdEdDa3hUOWJmSlZFc1R2QmlSN2pjS296Ukw0aEJKM05CY3h1dWc1NklSZHR6ZDlXME4tQVhqQU5RNGZSd3Y2UHpicFJWUWpJY3Q4MUFSLXJqTVpBdDdIdzNxR3BmbHJwUUhMdmk3dlpoYzdfY1k4b2VoWGpaaE5pd2ZsNEJRa2ZPSGRUalluQXNz?oc=5"
+        },
+        {
+          "source_name": "Sohu",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNem9zTXhTUm5fck55OG4zZHp4OGxhTUgyS3FWQ1RTeGwxZUFNc0JMc0tlVlhqRk5oamhGR3JxYnZEYmVxU0xaLWlfbHRCSzNWTUdOU1AxOEJMZF9rZTZtYXgxVTFMSWpYR1I4UFo3aDRMR0FMWlc1RVctYzI4Y0E2NHVXdE1OTDlhWnRDdw?oc=5"
+        }
+      ],
+      "source_count": 5,
+      "merged_ids": [
+        "e5cff8d4be4603ab",
+        "afeb4a78bc295c26",
+        "1488ef20cf393586",
+        "9c7349c3fadb7696",
+        "9897f1c2fc29cc19"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "0e016460cbeec951",
+      "url": "https://defencesecurityasia.com/en/india-tejas-akash-philippines-brahmos/",
+      "source_id": "bing_trade",
+      "source_name": "defencesecurityasia",
+      "lang": "en",
+      "raw_title": "India Offers Tejas and Akash to Philippines as Manila Weighs Air Defence for BrahMos",
+      "raw_summary": "Manila’s US$375 million BrahMos purchase gave its Marines a way to threaten ships from shore; India’s Akash offer addresses who protects those batteries, while Tejas enters a still-open fighter ...",
+      "image_url": "https://www.bing.com/th?id=ONUT.balJXh_Wq3gJd-a3PXZYQA&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-05T05:29:00+00:00",
+      "fetched_at": "2026-12-05T14:59:05.664133+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "military",
+      "title": "印度向菲律宾提供战斗机与防空导弹",
+      "summary": "印度向菲律宾提供 Tejas 和 Akash 系统，菲律宾考虑为 BrahMos 导弹系统提供防空保护。",
+      "importance": 4,
+      "tags_json": "[\"印度\", \"菲律宾\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.6,
+      "policy_flag": true,
+      "entities_json": "[\"印度\", \"菲律宾\", \"Tejas\"]",
+      "first_shown_date": null,
+      "body_text": "(DEFENCE SECURITY ASIA) — India has offered the Philippines its Tejas light fighter and Akash surface-to-air missile system, opening a debate in Manila over how best to defend the coastal force it is building around BrahMos.\n\nPhilippine Ambassador to India Josel Francisco Ignacio acknowledged the aircraft offer, saying “they have made the pitch,” while leaving the fighter variant, quantity and status of any negotiations open.\n\nIgnacio gave the missile proposal a more precise military purpose when he said, “To support the BrahMos ecosystem, you need systems like Akash to defend those batteries and positions.”\n\nThe distinction matters in the South China Sea because the Philippine Marine Corps already has a shore-based anti-ship mission, while the Philippine Air Force is still deciding what it requires from its next fighter.\n\nManila has signed no contract for either Indian system, and the ambassador’s remarks establish no common procurement timetable that would oblige the Philippines to buy aircraft and ground-based air defence together.\n\nThe starting point for both offers is Manila’s US$375 million BrahMos order, which gave India a record of delivering strategic weapons to a Southeast Asian customer now weighing a wider defence relationship.\n\nFor the Philippines, the immediate question is how much of its modernisation budget should go towards additional weapons and how much towards keeping the systems it has already purchased available for service.\n\nDefence Security Asia assesses that Akash has the clearer Philippine procurement case because Ignacio identified a specific asset requiring protection, whereas Tejas must still earn a place in Manila’s multirole fighter competition.\n\nThat difference also shapes the stakes for New Delhi, since an Akash order would extend an established coastal defence relationship, while a Tejas sale would take India into supporting Philippine combat aviation.\n\nManila approaches those decisions with another twelve South Korean FA-50 aircraft already on order, an existing Israeli SPYDER air defence system and competing demands for financing across its armed forces.\n\nThe offers therefore carry different consequences for Philippine force posture, from the local air protection available to a Marine missile unit to the endurance a fighter can sustain over contested waters.\n\nTheir immediate geopolitical significance lies in Manila’s willingness to discuss both requirements with India, even as the Philippines retains its United States alliance and considers combat aircraft from several longstanding defence partners.\n\nIgnacio’s explanation gives Akash a defined place in Philippine planning because a BrahMos battery represents a substantial investment in vehicles, sensors, communications and trained personnel beyond the anti-ship missiles themselves.\n\nDeveloped by India’s Defence Research and Development Organisation, Akash is a mobile ground-based air defence system whose earlier versions have a stated engagement range of approximately 25 to 30 kilometres.\n\nThat range puts the proposal in perspective for an archipelagic country, since a battery could provide local protection for designated assets while leaving the much wider",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "(DEFENCE SECURITY ASIA) — 印度向菲律宾提供了其Tejas轻型战斗机和Akash地对空导弹系统，引发了马尼拉关于如何最好地防御其正在建立的以BrahMos为核心的沿海部队的讨论。\n\n菲律宾驻印度大使Josel Francisco Ignacio承认了这一飞机提议，表示‘他们已经提出了这一建议’，但对战斗机型号、数量以及任何谈判的状态保持开放。\n\nIgnacio在谈及导弹提议时给出了更明确的军事用途，他说：‘为了支持BrahMos生态系统，你需要像Akash这样的系统来防御那些岸基导弹阵地。’\n\n在南中国海，这一区别至关重要，因为菲律宾海军陆战队已经拥有岸基反舰任务，而菲律宾空军仍在决定其下一款战斗机所需的具体要求。\n\n马尼拉尚未签署任何关于这两种印度系统的合同，大使的发言并未确定共同采购时间表，因此菲律宾不必同时购买飞机和地面防空系统。\n\n这两项提议的起点是马尼拉价值3.75亿美元的BrahMos订单，这使印度在向东南亚客户交付战略武器方面创造了纪录，并正在考虑更广泛的战略合作关系。\n\n对于菲律宾来说，立即需要考虑的是其现代化预算应分配多少用于额外武器，以及多少用于保持已购买系统的可用性。\n\n亚洲防务安全评估认为，Akash 的菲律宾采购案更为明确，因为 Ignacio 确定了需要保护的具体资产，而 Tejas 还需在马尼拉的多用途战斗机竞赛中赢得一席之地。”\n\n这种差异也影响了新德里的利益所在，因为 Akash 订单将扩展已有的沿海防御关系，而 Tejas 的销售将使印度进入支持菲律宾战斗航空领域。”\n\n马尼拉在做出这些决定时，已有十二架韩国 FA-50 战斗机正在订购，一个现有的以色列 SPYDER 空中防御系统，以及其武装部队在融资方面存在的竞争需求。”\n\n因此，这些提议对菲律宾部队部署的影响各不相同，从为海军导弹单位提供的本地空域保护到战斗机在争议水域中能持续的时间。”\n\n它们的即时地缘政治意义在于，尽管菲律宾仍保持与美国的联盟关系，并考虑从几个长期防务伙伴处采购战斗飞机，但菲律宾愿意与印度讨论这两种需求。”",
+      "tags": [
+        "印度",
+        "菲律宾"
+      ],
+      "entities": [
+        "印度",
+        "菲律宾",
+        "Tejas"
+      ],
+      "detail_points": [
+        "印度向菲律宾提供Tejas战斗机和Akash防空导弹，菲律宾大使确认收到提议但未确定采购细节。",
+        "Akash导弹将支持菲律宾的BrahMos反舰导弹系统，而Tejas战斗机需在多用途战斗机竞争中证明其价值。",
+        "印度和菲律宾的防务关系可能因Akash导弹采购而深化，而Tejas战斗机的销售则将印度带入支持菲律宾战斗航空的领域。",
+        "菲律宾正考虑其现代化预算分配，需平衡新武器采购与现有系统维护。"
+      ],
+      "direct_url": "https://defencesecurityasia.com/en/india-tejas-akash-philippines-brahmos/",
+      "related_sources": [
+        {
+          "source_name": "defencesecurityasia",
+          "url": "https://defencesecurityasia.com/en/india-tejas-akash-philippines-brahmos/"
         }
       ],
       "source_count": 1,
       "merged_ids": [
-        "814e97f9186700dd"
+        "0e016460cbeec951"
       ],
-      "local_image": ""
+      "local_image": "images/0e016460cbeec951.jpg"
     },
     {
       "id": "a21dd683ad807116",
@@ -407,33 +637,39 @@
       "fetched_at": "2026-12-05T14:24:02.680518+00:00",
       "category_hint": "corp_credit",
       "processed": 1,
-      "processed_mode": "heuristic",
+      "processed_mode": "llm",
       "is_relevant": 1,
-      "category": "policy_reg",
-      "title": "As inflation cooled in November, BSP seen to turn less hawkish",
-      "summary": "MANILA, Philippines — Consumer price hikes slowed in November, ending two consecutive months of acceleration as transport and food costs rose at a…",
-      "importance": 5,
-      "tags_json": "[\"BSP/菲律宾央行\", \"通胀/PSA宏观\"]",
-      "shock_level": "high",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
+      "category": "economy",
+      "title": "比索通胀放缓，央行可能转向鸽派",
+      "summary": "11月消费者价格涨幅放缓，结束了连续两个月的加速上涨，这可能减轻央行进一步加息的压力。",
+      "importance": 4,
+      "tags_json": "[\"菲律宾央行\", \"比索\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.5,
       "policy_flag": true,
-      "entities_json": "[\"BSP/菲律宾央行\", \"通胀/PSA宏观\"]",
+      "entities_json": "[\"菲律宾央行\", \"比索\", \"通胀\"]",
       "first_shown_date": null,
       "body_text": "MANILA, Philippines — Consumer price hikes slowed in November, ending two consecutive months of acceleration as transport and food costs rose at a slower pace. The better-than-expected reading could ease pressure on the central bank to raise interest rates further, offering some relief to an economy already struggling to regain momentum, analysts said. READ: Poll: November",
       "summary_basis": "snippet",
       "detail_zh": "",
       "resolved_url": "",
-      "body_zh": "",
+      "body_zh": "菲律宾马尼拉 — 11月份的消费者价格涨幅放缓，结束了连续两个月的价格加速上涨。由于运输和食品成本上涨速度放缓，这一好于预期的读数可能减轻央行进一步加息的压力，为已经努力重振经济增长的经济体带来一些缓解，分析师表示。",
       "tags": [
-        "BSP/菲律宾央行",
-        "通胀/PSA宏观"
+        "菲律宾央行",
+        "比索"
       ],
       "entities": [
-        "BSP/菲律宾央行",
-        "通胀/PSA宏观"
+        "菲律宾央行",
+        "比索",
+        "通胀"
       ],
-      "detail_points": [],
+      "detail_points": [
+        "菲律宾11月消费者价格指数上涨放缓，运输和食品成本增长速度减慢。",
+        "通胀放缓可能减轻央行进一步加息的压力，有助于缓解经济复苏的阻力。",
+        "分析师认为，通胀放缓为经济提供了一定的缓解，但仍需关注经济复苏的持续性。",
+        "比索通胀放缓可能促使菲律宾央行转向鸽派政策，降低未来加息的可能性。"
+      ],
       "direct_url": "https://business.inquirer.net/624156/as-inflation-cooled-in-november-bsp-seen-to-turn-less-hawkish",
       "related_sources": [
         {
@@ -448,219 +684,339 @@
       "local_image": "images/a21dd683ad807116.webp"
     },
     {
-      "id": "4bc2004d188a64f6",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Sd01KWUZxLV80U3hYTkNTY2V3ODBEN0NnRVdWeGIwTGE4eUlIY1NYMUhTbFJWQUExbG5MMUpHaVFfTlhhNHZHZVZrWnhaWTU2aTJpWmlia2RGcEpsbFJRMFROYmhjZGc?oc=5",
-      "source_id": "gnews_en_politics",
-      "source_name": "Reuters",
+      "id": "04dfed53e75ebe79",
+      "url": "https://business.inquirer.net/624154/oecd-cuts-ph-26-growth-forecast-to-2-5",
+      "source_id": "inquirer_biz",
+      "source_name": "Inquirer Business",
       "lang": "en",
-      "raw_title": "Philippine Vice President Duterte takes the stand in impeachment trial",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-04T20:48:45+00:00",
+      "raw_title": "OECD cuts PH ’26 growth forecast to 2.5%",
+      "raw_summary": "MANILA, Philippines — The Organization for Economic Cooperation and Development (OECD) has placed the Philippines among the region’s weakest performers this year, further dimming hopes for near-term economic recovery amid price shocks and delays in public investment. In its latest economic outlook, the OECD slashed its growth forecast for the country to 2.5 percent this year,",
+      "image_url": "https://business.inquirer.net/files/2025/06/oecd-logo-06032025.png",
+      "published_at": "2026-12-05T02:16:00+00:00",
       "fetched_at": "2026-12-05T14:24:02.680518+00:00",
-      "category_hint": "political_gov",
+      "category_hint": "corp_credit",
       "processed": 1,
-      "processed_mode": "heuristic",
+      "processed_mode": "llm",
       "is_relevant": 1,
-      "category": "political_gov",
-      "title": "Philippine Vice President Duterte takes the stand in impeachment trial",
-      "summary": "【政治人事、反腐与治理】来自 Reuters 的定向监测线索：涉及 马科斯/杜特尔特政局，具备潜在外生冲击/事件研究关注价值，点击可直达原文核查细节。",
-      "importance": 5,
-      "tags_json": "[\"马科斯/杜特尔特政局\"]",
-      "shock_level": "high",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "policy_flag": false,
-      "entities_json": "[\"马科斯/杜特尔特政局\"]",
-      "first_shown_date": null,
-      "body_text": "",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "马科斯/杜特尔特政局"
-      ],
-      "entities": [
-        "马科斯/杜特尔特政局"
-      ],
-      "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Sd01KWUZxLV80U3hYTkNTY2V3ODBEN0NnRVdWeGIwTGE4eUlIY1NYMUhTbFJWQUExbG5MMUpHaVFfTlhhNHZHZVZrWnhaWTU2aTJpWmlia2RGcEpsbFJRMFROYmhjZGc?oc=5",
-      "related_sources": [
-        {
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Sd01KWUZxLV80U3hYTkNTY2V3ODBEN0NnRVdWeGIwTGE4eUlIY1NYMUhTbFJWQUExbG5MMUpHaVFfTlhhNHZHZVZrWnhaWTU2aTJpWmlia2RGcEpsbFJRMFROYmhjZGc?oc=5"
-        },
-        {
-          "source_name": "Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaUR4aThUY29WSWNRWmpNb2NXUnVLcWdzbjdXaTlmNFZiYmh0Yl9NbDZ3WmlIRlkwNnNPeE9xR05QVTh2R0Z6LWJ3VW5JdmxIU1NsZG9GVzNpZ1lWNjB1cjVVa2lnTDhiSEQxR1FBVkg3cjVEdUx0NUg2aDhhaU8tV2JFSlNwSlE1SHE0LVBtQVVYdk9XRmFtcFFUMGg0VWRuOEJVb1U4eU9JTFJERlV1Q1NUNVRxS2lhUF9HOWVjTE9JcFRTeW1XbUt0NmFEUUg2TGthWA?oc=5"
-        },
-        {
-          "source_name": "WRAL",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbkQtUko1ZGNFcXlKeUdlUmR4SmdTOUVndEVsMm1KR1FNY0thaXNMX3Z3cG1oR0ttNVQyQ0ZPVEFybmJIWjlBQWltWER0NVpzX1ZEMmlwVXZlSVpIMXExQlhuUU1EZGpsQ0FLOHBFTm13Q3hBZlJfdDlfeUpQZ2FENEJheEtTR0NuS200M015MUc4YURXM2g2R193NGp3anpWTi1Za2pkaTJWU3FkZE5DUWQ3U045dW02S01fY2o2V1Z0WHVLRmtlZEJraHVnLU9h?oc=5"
-        }
-      ],
-      "source_count": 3,
-      "merged_ids": [
-        "4bc2004d188a64f6",
-        "0c681c6c678ac3a5",
-        "e5cff8d4be4603ab"
-      ],
-      "local_image": ""
-    },
-    {
-      "id": "1488ef20cf393586",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQlVFOGJXTWEtaUJvOFNaQTloQzZhWVFCNjUzNllVbG5fNG10SXR2NFd5TFdaclJ2SG1pRlBxOXJxMHg2V0MzR3c1NXdhZ25TenFXdHU1QXRsUGpvbDZVVW1TYTNLc0dJcVlqZnFnM3BaMFVhYkVCWHVLWDh6WjZMVlVSNjZjSkxwS3M1ZjFjZjkwOWJSalJzYkFnSldxU19WdHpjeVRmNWZWQ3BkU2gtTk1yX1FMVERjMVowOEJMOEZjYWlvYlV4TmppY0xhdFBs?oc=5",
-      "source_id": "gnews_en_politics",
-      "source_name": "BusinessToday Malaysia",
-      "lang": "en",
-      "raw_title": "Philippines VP Sara Duterte Faces Allegations Of Unexplained Wealth In Impeachment Hearing",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-05T03:12:57+00:00",
-      "fetched_at": "2026-12-05T14:24:02.680518+00:00",
-      "category_hint": "political_gov",
-      "processed": 1,
-      "processed_mode": "heuristic",
-      "is_relevant": 1,
-      "category": "political_gov",
-      "title": "Philippines VP Sara Duterte Faces Allegations Of Unexplained Wealth In Impeachment…",
-      "summary": "【政治人事、反腐与治理】来自 BusinessToday Malaysia 的定向监测线索：涉及 马科斯/杜特尔特政局，点击可直达原文核查细节。",
+      "category": "economy",
+      "title": "经合组织下调菲律宾2026年经济增长预期至2.5%",
+      "summary": "经合组织下调菲律宾2026年经济增长预期至2.5%，具体细节与最新进展请查阅原文报道。",
       "importance": 4,
-      "tags_json": "[\"马科斯/杜特尔特政局\"]",
+      "tags_json": "[\"经合组织\", \"菲律宾\"]",
       "shock_level": "medium",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "policy_flag": false,
-      "entities_json": "[\"马科斯/杜特尔特政局\"]",
+      "sentiment": "negative",
+      "sentiment_score": 0.4,
+      "policy_flag": true,
+      "entities_json": "[\"经合组织\", \"菲律宾\", \"经济增长\"]",
       "first_shown_date": null,
-      "body_text": "",
+      "body_text": "MANILA, Philippines — The Organization for Economic Cooperation and Development (OECD) has placed the Philippines among the region’s weakest performers this year, further dimming hopes for near-term economic recovery amid price shocks and delays in public investment. In its latest economic outlook, the OECD slashed its growth forecast for the country to 2.5 percent this year,",
       "summary_basis": "snippet",
       "detail_zh": "",
       "resolved_url": "",
-      "body_zh": "",
+      "body_zh": "马尼拉，菲律宾 — 经济合作与发展组织（OECD）将菲律宾列为今年地区表现最弱的经济体之一，进一步削弱了短期内经济复苏的希望，这主要是由于价格冲击和公共投资延迟。在最新的经济展望中，OECD 将该国今年的增长预期下调至 2.5%。",
       "tags": [
-        "马科斯/杜特尔特政局"
+        "经合组织",
+        "菲律宾"
       ],
       "entities": [
-        "马科斯/杜特尔特政局"
+        "经合组织",
+        "菲律宾",
+        "经济增长"
       ],
-      "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQlVFOGJXTWEtaUJvOFNaQTloQzZhWVFCNjUzNllVbG5fNG10SXR2NFd5TFdaclJ2SG1pRlBxOXJxMHg2V0MzR3c1NXdhZ25TenFXdHU1QXRsUGpvbDZVVW1TYTNLc0dJcVlqZnFnM3BaMFVhYkVCWHVLWDh6WjZMVlVSNjZjSkxwS3M1ZjFjZjkwOWJSalJzYkFnSldxU19WdHpjeVRmNWZWQ3BkU2gtTk1yX1FMVERjMVowOEJMOEZjYWlvYlV4TmppY0xhdFBs?oc=5",
+      "detail_points": [
+        "经合组织下调菲律宾2026年经济增长预期至2.5%，低于此前预测。",
+        "菲律宾经济增长前景因价格冲击和公共投资延迟而受到进一步打击。",
+        "经合组织警告，菲律宾经济短期内难以实现强劲复苏。",
+        "经合组织的预测可能影响国际投资者对菲律宾经济的信心。"
+      ],
+      "direct_url": "https://business.inquirer.net/624154/oecd-cuts-ph-26-growth-forecast-to-2-5",
       "related_sources": [
         {
-          "source_name": "BusinessToday Malaysia",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQlVFOGJXTWEtaUJvOFNaQTloQzZhWVFCNjUzNllVbG5fNG10SXR2NFd5TFdaclJ2SG1pRlBxOXJxMHg2V0MzR3c1NXdhZ25TenFXdHU1QXRsUGpvbDZVVW1TYTNLc0dJcVlqZnFnM3BaMFVhYkVCWHVLWDh6WjZMVlVSNjZjSkxwS3M1ZjFjZjkwOWJSalJzYkFnSldxU19WdHpjeVRmNWZWQ3BkU2gtTk1yX1FMVERjMVowOEJMOEZjYWlvYlV4TmppY0xhdFBs?oc=5"
-        },
-        {
-          "source_name": "China.org.cn",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1UaHkzdVFlQkNzUzdpVUpKdktfT1pKS05PZEtuZkZMS1Zaek9iRE5hZExfdGdwRGlnUTlwMWp0NVhpQlM2ZEVJbnVhRHdlYzJFa1J3SnNORWN3aExCQ1VzWGUyeUxNVTh0RHc?oc=5"
-        },
-        {
-          "source_name": "Inquirer.net",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOT1RraXNCWmJiMXk3Qk1MMS1mdWdIeEZxY2NOMFlCQlNvRTZhUVlSWGRSNzl5NklkYWhRYkxVU2kyX1lEQ0lFSjJZSThPUzNqMkNmOXhKMEhLV3AxNWlocFdObWkxMjVXSlllUy13Rmo5eUVodUxKb25yT1pKdENiUVQ3czhnY09aZTlZV2R6RmQ5dGd3djloQ1BPOC1iZ3RuaFF3MUhjMNIBrAFBVV95cUxNbGxCeWdCcVZlcGRKNzV6MlpYUkhzMTVpUWs3ZVJha1BIZXA2YkRvSTltQzZITGxBbkk4eS1XZzBSRjJQdWhiZEhUSWFDSVh4dEJPLXZkZUhFdVN5eWZJRVhobWxDMF9nWGwtSHdDV2Z2RHFOVjN4S09DN0ZRZjA5Rncyd0c0NWlvR2FoNkNnaU9KWUFfVFZZUnVHakVUVkZYTHZEYW1Md0ZyanZk?oc=5"
-        }
-      ],
-      "source_count": 3,
-      "merged_ids": [
-        "1488ef20cf393586",
-        "9992abe6e3b16abf",
-        "4372a417ee11eda5"
-      ],
-      "local_image": ""
-    },
-    {
-      "id": "ee0b9d3ed0bd820b",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNd2tVOWJFaFo3dXNkSG01SlI2YzhFRHR2WGdiVl8xWUN1NHRZTXQ4MGpzcW1mOXFxbVVINGR5T0g1WW5yalFkS29rQjN0ejBPeWtWUERtVWhLOGlEOC0tVkxERlpiZzRneHpvS0doeWFGVFJVTi1IclBOOUxySVg4c0FJODF1ZTZLcXBucDJhd2JWZ0kyWS1j?oc=5",
-      "source_id": "gnews_en_intl",
-      "source_name": "Reuters",
-      "lang": "en",
-      "raw_title": "TSMC to invest additional $100 billion in US",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-04T20:23:44+00:00",
-      "fetched_at": "2026-12-05T14:24:02.680518+00:00",
-      "category_hint": "mixed",
-      "processed": 1,
-      "processed_mode": "heuristic",
-      "is_relevant": 1,
-      "category": "corp_credit",
-      "title": "TSMC to invest additional $100 billion in US",
-      "summary": "【公司信用、银行坏账与治理】来自 Reuters 的定向监测线索：涉及 财团龙头(Ayala/SM/SMC)，点击可直达原文核查细节。",
-      "importance": 4,
-      "tags_json": "[\"财团龙头(Ayala/SM/SMC)\"]",
-      "shock_level": "medium",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "policy_flag": false,
-      "entities_json": "[\"财团龙头(Ayala/SM/SMC)\"]",
-      "first_shown_date": null,
-      "body_text": "",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "财团龙头(Ayala/SM/SMC)"
-      ],
-      "entities": [
-        "财团龙头(Ayala/SM/SMC)"
-      ],
-      "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNd2tVOWJFaFo3dXNkSG01SlI2YzhFRHR2WGdiVl8xWUN1NHRZTXQ4MGpzcW1mOXFxbVVINGR5T0g1WW5yalFkS29rQjN0ejBPeWtWUERtVWhLOGlEOC0tVkxERlpiZzRneHpvS0doeWFGVFJVTi1IclBOOUxySVg4c0FJODF1ZTZLcXBucDJhd2JWZ0kyWS1j?oc=5",
-      "related_sources": [
-        {
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNd2tVOWJFaFo3dXNkSG01SlI2YzhFRHR2WGdiVl8xWUN1NHRZTXQ4MGpzcW1mOXFxbVVINGR5T0g1WW5yalFkS29rQjN0ejBPeWtWUERtVWhLOGlEOC0tVkxERlpiZzRneHpvS0doeWFGVFJVTi1IclBOOUxySVg4c0FJODF1ZTZLcXBucDJhd2JWZ0kyWS1j?oc=5"
+          "source_name": "Inquirer Business",
+          "url": "https://business.inquirer.net/624154/oecd-cuts-ph-26-growth-forecast-to-2-5"
         }
       ],
       "source_count": 1,
       "merged_ids": [
-        "ee0b9d3ed0bd820b"
+        "04dfed53e75ebe79"
       ],
-      "local_image": ""
+      "local_image": "images/04dfed53e75ebe79.webp"
     },
     {
-      "id": "db6b937d10eefe14",
-      "url": "https://www.philstar.com/business/2026/12/05/2574638/rhrs-annalyn-yap-receives-gold-award-29th-mabuhay-awards",
+      "id": "c4cec79ad57eab40",
+      "url": "https://business.inquirer.net/624157/ayala-earmarks-p5b-more-for-ali-share-purchases",
+      "source_id": "inquirer_biz",
+      "source_name": "Inquirer Business",
+      "lang": "en",
+      "raw_title": "Ayala earmarks P5B more for ALI share purchases",
+      "raw_summary": "MANILA, Philippines — Ayala Corp. has allocated an additional P5 billion to purchase shares of its property subsidiary Ayala Land Inc. (ALI), reinforcing its bet on the listed developer amid depressed market valuations. Of the fresh allocation, P1 billion will come from the conglomerate’s approved capital expenditure budget for investments, Ayala said in a stock exchange",
+      "image_url": "https://business.inquirer.net/files/2026/10/Ayala-Corporation-Fetured-Image-ASM.png",
+      "published_at": "2026-12-05T02:12:00+00:00",
+      "fetched_at": "2026-12-05T14:24:02.680518+00:00",
+      "category_hint": "corp_credit",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "艾雅拉公司追加50亿比索用于ALI股份购买",
+      "summary": "艾雅拉公司为旗下房地产子公司艾雅拉土地公司追加50亿比索投资，以应对低迷市场估值。",
+      "importance": 4,
+      "tags_json": "[\"Ayala Corp.\", \"Ayala Land Inc.\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.5,
+      "policy_flag": false,
+      "entities_json": "[\"Ayala Corp.\", \"Ayala Land Inc.\"]",
+      "first_shown_date": null,
+      "body_text": "MANILA, Philippines — Ayala Corp. has allocated an additional P5 billion to purchase shares of its property subsidiary Ayala Land Inc. (ALI), reinforcing its bet on the listed developer amid depressed market valuations. Of the fresh allocation, P1 billion will come from the conglomerate’s approved capital expenditure budget for investments, Ayala said in a stock exchange",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "马尼拉，菲律宾 — 艾雅拉公司已额外拨款50亿比索用于购买其房地产子公司艾雅拉土地公司（ALI）的股份，这表明该公司在市场估值低迷的情况下仍对这家上市开发商充满信心。艾雅拉公司在证券交易所以及一份声明中表示，这笔新拨款中的10亿比索将来自该 conglomerate 批准的投资资本支出预算。",
+      "tags": [
+        "Ayala Corp.",
+        "Ayala Land Inc."
+      ],
+      "entities": [
+        "Ayala Corp.",
+        "Ayala Land Inc."
+      ],
+      "detail_points": [
+        "艾雅拉公司追加50亿比索用于购买ALI股份，强化对上市开发商的投资押注。",
+        "资金来源包括10亿比索来自资本支出预算。",
+        "此举在市场估值低迷时显示了对ALI的信心。"
+      ],
+      "direct_url": "https://business.inquirer.net/624157/ayala-earmarks-p5b-more-for-ali-share-purchases",
+      "related_sources": [
+        {
+          "source_name": "Inquirer Business",
+          "url": "https://business.inquirer.net/624157/ayala-earmarks-p5b-more-for-ali-share-purchases"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "c4cec79ad57eab40"
+      ],
+      "local_image": "images/c4cec79ad57eab40.webp"
+    },
+    {
+      "id": "79f424f1c77a2d2d",
+      "url": "https://business.inquirer.net/624155/gcash-adds-former-sec-chief-ayala-cfo-to-board",
+      "source_id": "inquirer_biz",
+      "source_name": "Inquirer Business",
+      "lang": "en",
+      "raw_title": "GCash adds former SEC chief, Ayala CFO to board",
+      "raw_summary": "MANILA, Philippines — Mynt Inc., the listed operator of GCash, has appointed former Securities and Exchange Commission Chair Teresita Herbosa and Ayala Corp. chief financial officer Juan Carlos Syquia to its board. This, as the fintech company strengthens its governance following its historic stock market debut. The appointments took effect on Dec. 4, Mynt said in",
+      "image_url": "https://business.inquirer.net/files/2018/02/Teresita-Herbosa2-0223.jpeg",
+      "published_at": "2026-12-05T02:08:00+00:00",
+      "fetched_at": "2026-12-05T14:24:02.680518+00:00",
+      "category_hint": "corp_credit",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "GCash董事会新增前SEC主席和艾雅拉CFO",
+      "summary": "Mynt Inc.任命前SEC主席Teresita Herbosa和艾雅拉CFOJuan Carlos Syquia加入董事会，以加强公司治理。",
+      "importance": 4,
+      "tags_json": "[\"Mynt Inc.\", \"GCash\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.6,
+      "policy_flag": false,
+      "entities_json": "[\"Mynt Inc.\", \"GCash\"]",
+      "first_shown_date": null,
+      "body_text": "MANILA, Philippines — Mynt Inc., the listed operator of GCash, has appointed former Securities and Exchange Commission Chair Teresita Herbosa and Ayala Corp. chief financial officer Juan Carlos Syquia to its board. This, as the fintech company strengthens its governance following its historic stock market debut. The appointments took effect on Dec. 4, Mynt said in",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "马尼拉，菲律宾 — GCash的上市公司Mynt Inc.任命了前证券交易委员会主席特蕾西塔·赫尔博萨和艾雅拉公司首席财务官胡安·卡洛斯·西奎亚加入其董事会。此举正值这家金融科技公司在其历史性的股市 debut 后加强其治理结构。Mynt 表示，这些任命于12月4日生效。",
+      "tags": [
+        "Mynt Inc.",
+        "GCash"
+      ],
+      "entities": [
+        "Mynt Inc.",
+        "GCash"
+      ],
+      "detail_points": [
+        "Mynt Inc.任命前SEC主席Teresita Herbosa和艾雅拉CFOJuan Carlos Syquia加入董事会。",
+        "此举旨在加强金融科技公司的治理结构。"
+      ],
+      "direct_url": "https://business.inquirer.net/624155/gcash-adds-former-sec-chief-ayala-cfo-to-board",
+      "related_sources": [
+        {
+          "source_name": "Inquirer Business",
+          "url": "https://business.inquirer.net/624155/gcash-adds-former-sec-chief-ayala-cfo-to-board"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "79f424f1c77a2d2d"
+      ],
+      "local_image": "images/79f424f1c77a2d2d.jpg"
+    },
+    {
+      "id": "7d60fae798e4d2cc",
+      "url": "https://business.inquirer.net/624163/philippine-dollar-bonds-fail-to-price-downside-risks",
+      "source_id": "inquirer_biz",
+      "source_name": "Inquirer Business",
+      "lang": "en",
+      "raw_title": "Philippine dollar bonds fail to price downside risks",
+      "raw_summary": "MANILA, Philippines — CreditSights has issued an “Underperform” recommendation on Philippine sovereign dollar-denominated bonds, warning that current tight spreads fail to reflect mounting macroeconomic headwinds and political instability. The research provider, a unit of Fitch Group, placed the Philippines among five emerging market countries with the low-tier recommendation, alongside Mexico, Romania, Egypt and China. READ: PH",
+      "image_url": "https://business.inquirer.net/files/2024/03/2024-03-06T120732Z_1_LYNXNPEK250EP_RTROPTP_4_BRITAIN-EU-scaled.jpg",
+      "published_at": "2026-12-05T02:06:00+00:00",
+      "fetched_at": "2026-12-05T14:24:02.680518+00:00",
+      "category_hint": "corp_credit",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "菲律宾美元债券未反映下行风险",
+      "summary": "CreditSights警告菲律宾主权美元债券当前的紧缩利差未能反映宏观经济压力和政治不稳定。",
+      "importance": 4,
+      "tags_json": "[\"CreditSights\", \"菲律宾主权美元债券\"]",
+      "shock_level": "medium",
+      "sentiment": "negative",
+      "sentiment_score": 0.4,
+      "policy_flag": false,
+      "entities_json": "[\"CreditSights\", \"菲律宾主权美元债券\"]",
+      "first_shown_date": null,
+      "body_text": "MANILA, Philippines — CreditSights has issued an “Underperform” recommendation on Philippine sovereign dollar-denominated bonds, warning that current tight spreads fail to reflect mounting macroeconomic headwinds and political instability. The research provider, a unit of Fitch Group, placed the Philippines among five emerging market countries with the low-tier recommendation, alongside Mexico, Romania, Egypt and China. READ: PH",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "马尼拉，菲律宾 — 信用洞察（CreditSights）发布了一份关于菲律宾主权美元债券的‘表现不佳’推荐意见，警告当前紧缩的利差未能反映日益严峻的宏观经济逆风和政治不稳定。这家隶属于费奇集团的研究提供商将菲律宾与墨西哥、罗马尼亚、埃及和中国一同列为五个获得低层级推荐的新兴市场国家之一。",
+      "tags": [
+        "CreditSights",
+        "菲律宾主权美元债券"
+      ],
+      "entities": [
+        "CreditSights",
+        "菲律宾主权美元债券"
+      ],
+      "detail_points": [
+        "CreditSights对菲律宾美元债券评级为‘Underperform’，认为当前的收益率未能反映宏观经济风险和政治不确定性。",
+        "菲律宾与墨西哥、罗马尼亚、埃及和中国一同被列入低评级国家。",
+        "该评级机构隶属于Fitch Group。"
+      ],
+      "direct_url": "https://business.inquirer.net/624163/philippine-dollar-bonds-fail-to-price-downside-risks",
+      "related_sources": [
+        {
+          "source_name": "Inquirer Business",
+          "url": "https://business.inquirer.net/624163/philippine-dollar-bonds-fail-to-price-downside-risks"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "7d60fae798e4d2cc"
+      ],
+      "local_image": "images/7d60fae798e4d2cc.jpg"
+    },
+    {
+      "id": "a7db060b2fe0ed5c",
+      "url": "https://www.rappler.com/voices/thought-leaders/vantage-point-del-monte-buys-time-who-controls-cash/",
+      "source_id": "rappler_biz",
+      "source_name": "Rappler Business",
+      "lang": "en",
+      "raw_title": "[Vantage Point] Del Monte buys time: Who controls the cash?",
+      "raw_summary": "With debt reprieve, Del Monte has bought more time, yet how much freedom it retains over the money keeping the entire group alive would be difficult to navigate",
+      "image_url": "https://www.rappler.com/tachyon/2025/07/Vantage-point-del-monte-pacific-US-collapse-July-8-2025.jpg?resize=75%2C75&crop_strategy=attention",
+      "published_at": "2026-12-05T00:00:00+00:00",
+      "fetched_at": "2026-12-05T14:24:02.680518+00:00",
+      "category_hint": "policy_reg",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "德尔蒙特获得更多重组时间",
+      "summary": "德尔蒙特获得更多重组时间，但其菲律宾业务仍受制于上级公司的义务。",
+      "importance": 4,
+      "tags_json": "[\"德尔蒙特\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": false,
+      "entities_json": "[\"德尔蒙特\"]",
+      "first_shown_date": null,
+      "body_text": "Fresh creditor concessions have given Del Monte breathing room, but its profitable Philippine business remains tied to obligations higher up the corporate ladder. For ordinary shareholders, the test is whether restructuring frees that cash—or merely buys another reprieve.\n\nDel Monte has secured another reprieve from default enforcement, buying precious breathing room to repair the finances behind one of the Philippines’ most familiar food brands.\n\nBanks have extended relief, investor SEA Diner has agreed to hold off on issuing a Default Exercise Notice under a conditional standstill, and auditors have finally signed off on the company’s accounts. While the immediate pressure has eased, the underlying debt obligations remain firmly in place.\n\nThis reprieve brings an internal struggle over cash into sharper focus. Del Monte Philippines Inc. (DMPI)—the profitable operating arm producing the pineapple juice, fruit cocktail, and spaghetti sauce—now faces explicit restrictions on increasing financial advances to related parties.\n\nWithout prior consent, it cannot freely funnel extra cash to support its heavily indebted parent company. Del Monte has bought more time, yet how much freedom it retains over the money keeping the entire group alive, would be difficult to navigate.\n\nUnderstanding this tension requires looking at the divide between the listed parent, Del Monte Pacific Limited (DMPL), and its Philippine subsidiary.\n\nIn July, management identified DMPI as the group’s sole material cash-generating engine, reporting an FY2026 operating profit of US$153.6 million and a net profit of $103.1 million.\n\nAt the same time, management acknowledged a heavy reliance on revolving credit facilities and the ongoing cooperation of its lenders. Selling groceries and financing a complex corporate structure have always been two entirely different challenges.\n\nNow, investors have concrete terms to examine rather than mere hopes of lender cooperation. Under a November 24 agreement, SEA Diner agreed not to issue a Default Exercise Notice before January 31, 2027.\n\nBy that deadline, DMPI must either enter into a binding agreement for a $156.9 million preference-share resolution or formally mandate a specified investment bank to raise the funds. Any extensions beyond that are strictly conditional, and extending the standstill past April 30, 2027, requires an amendment raising the annual yield to 10.5% from May 1, 2027.\n\nHiring an investment bank is not the same as actually raising money, just as signing a binding resolution differs from completing a cash payment. Investors should watch the step-by-step execution rather than treat the new deadline as the end of the crisis.\n\nThe crucial questions are straightforward: who will supply the fresh capital, what terms will they demand in return, and which existing debts will actually vanish when the deal closes? Del Monte needs an executable transaction, not another aspirational timeline.\n\nA less conspicuous clause in the standstill agreement deserves close attention. Unless DMPI and SEA Diner agree otherwise, neither DMPI nor any of its subsidiaries may increase its total outstanding balances due from related parties, inclu",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "债权人给予了德尔蒙特更多重组时间，但其盈利的菲律宾业务仍受制于更高层级公司的义务。对于普通股东而言，关键在于重组能否释放现金——或者只是再次获得喘息之机。\n\n德尔蒙特获得了更多避免违约的缓冲时间，得以修复其旗下一个最知名食品品牌的财务状况。\n\n银行延长了宽限期，投资者SEA Diner同意暂缓发出违约行使通知，而审计师终于批准了公司的财务报表。尽管短期内压力有所缓解，但根本的债务义务依然存在。\n\n这次宽限期将内部现金分配的紧张关系凸显出来。德尔蒙特菲律宾公司（DMPI）——这家盈利的操作部门生产菠萝汁、水果罐头和番茄酱——现在面临明确的限制，不得随意向关联方提供额外资金支持。\n\n未经事先同意，它无法自由地将多余资金输送到负债累累的母公司。德尔蒙特虽然获得了更多时间，但其在维持整个集团生存的资金控制权上能有多大自由度，仍然难以把握。\n\n理解这种紧张关系需要审视上市公司德尔蒙特太平洋有限公司（DMPL）与其菲律宾子公司之间的分歧。\n\n7月时，管理层将DMPI认定为集团唯一的实质性现金生成引擎，报告FY2026的营业利润为1.536亿美元，净利润为1.031亿美元。\n\n同时，管理层承认对循环信贷设施的依赖很大，并且需要与贷款人持续合作。食品杂货销售和融资复杂的公司结构一直是两个完全不同的挑战。\n\n现在，投资者有了具体的条款来评估，而不是仅仅依赖贷款人的合作希望。在11月24日达成的协议中，SEA Diner同意在2027年1月31日前不会发出违约行使通知。\n\n到该截止日期，DMPI必须要么达成一项关于1.569亿美元优先股解决方案的有约束力协议，要么正式指定一家投资银行筹集资金。任何在此之后的延期都严格取决于条件，延长禁售期至2027年4月30日之后需要将年收益率从2027年5月1日起提高至10.5%。\n\n聘请投资银行并不等同于实际筹集资金，正如签署有约束力的解决方案并不等同于完成现金支付。投资者应关注执行的每一个步骤，而不是将新的截止日期视为危机的结束。\n\n关键问题很简单：谁将提供新的资本，他们将要求什么样的回报条件，交易完成后哪些现有债务将真正消失？德尔蒙特需要一个可执行的交易，而不是另一个充满希望的时间表。",
+      "tags": [
+        "德尔蒙特"
+      ],
+      "entities": [
+        "德尔蒙特"
+      ],
+      "detail_points": [
+        "德尔蒙特获得更多重组时间，但其菲律宾业务仍受母公司债务限制",
+        "DMPI被限制向母公司提供额外资金，需获得批准",
+        "DMPI需在2027年1月31日前达成1.569亿美元的优先股解决方案"
+      ],
+      "direct_url": "https://www.rappler.com/voices/thought-leaders/vantage-point-del-monte-buys-time-who-controls-cash/",
+      "related_sources": [
+        {
+          "source_name": "Rappler Business",
+          "url": "https://www.rappler.com/voices/thought-leaders/vantage-point-del-monte-buys-time-who-controls-cash/"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "a7db060b2fe0ed5c"
+      ],
+      "local_image": "images/a7db060b2fe0ed5c.jpg"
+    },
+    {
+      "id": "49c3359097a99fd6",
+      "url": "https://www.philstar.com/business/2026/12/05/2574631/philguarantee-loans-hit-p379-billion-9-months",
       "source_id": "philstar_biz",
       "source_name": "Philstar Business",
       "lang": "en",
-      "raw_title": "RHR’s Annalyn Yap receives Gold Award at the 29th Mabuhay Awards",
-      "raw_summary": "Annalyn Yap, deputy general manager of Robinsons Hotels and Resorts (RHR), the hospitality arm of Robinsons Land Corp., received the Mabuhay Gold Award at the recently concluded 29th Mabuhay Awards.",
-      "image_url": "https://media.philstar.com/photos/2026/12/04/3_2026-12-04_19-56-14.jpg",
+      "raw_title": "PhilGuarantee loans hit P379 billion in 9 months",
+      "raw_summary": "Philippine Guarantee Corp. (PhilGuarantee) has expanded its loan portfolio by 15.5 percent as of end-September, driven by increased guarantees in key sectors, particularly the housing and micro, small and medium enterprises (MSMEs).",
+      "image_url": "https://media.philstar.com/photos/2026/12/04/10_2026-12-04_19-45-40.jpg",
       "published_at": "2026-12-04T16:00:00+00:00",
       "fetched_at": "2026-12-05T14:24:02.680518+00:00",
       "category_hint": "trade_fdi",
       "processed": 1,
-      "processed_mode": "heuristic",
+      "processed_mode": "llm",
       "is_relevant": 1,
-      "category": "macro_market",
-      "title": "RHR’s Annalyn Yap receives Gold Award at the 29th Mabuhay Awards",
-      "summary": "Annalyn Yap, deputy general manager of Robinsons Hotels and Resorts (RHR), the hospitality arm of Robinsons Land Corp.…",
+      "category": "economy",
+      "title": "菲律宾担保贷款总额达3790亿比索",
+      "summary": "截至9月底，菲律宾担保公司PhilGuarantee的贷款组合扩大了15.5%，总额达到3791.7亿比索，主要得益于住房及微小企业等关键领域的担保增加。",
       "importance": 4,
-      "tags_json": "[\"宏观与摩擦\"]",
+      "tags_json": "[\"PhilGuarantee\", \"Philippine Guarantee Corp.\"]",
       "shock_level": "medium",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "policy_flag": false,
-      "entities_json": "[]",
+      "sentiment": "positive",
+      "sentiment_score": 0.5,
+      "policy_flag": true,
+      "entities_json": "[\"PhilGuarantee\", \"Philippine Guarantee Corp.\", \"Philippines\"]",
       "first_shown_date": null,
-      "body_text": "MANILA, Philippines — Annalyn Yap, deputy general manager of Robinsons Hotels and Resorts (RHR), the hospitality arm of Robinsons Land Corp., received the Mabuhay Gold Award at the recently concluded 29th Mabuhay Awards.\n\nOrganized annually by the Association of Human Resources Managers in the Hospitality Industry (AHRM), the Mabuhay Awards recognize outstanding hospitality professionals from across the Philippines. Anchored on this year’s theme, “Dakilang Paglilingkod: Alagang Pilipino, Pamantayan ng Mundo,” the 29th edition celebrated individuals who exemplify excellence, dedication and exceptional service in the hospitality industry.\n\nAmong the awardees was Yap, who received the prestigious Mabuhay Gold Award in recognition of her contributions to the industry.\n\nYap brings extensive local and international experience in hotel operations. In her current role, she oversees the operations of Go Hotels and Summit Hotels.\n\nShe holds a degree in Psychology and a master’s degree in industrial psychology from the University of Santo Tomas. She has also completed certifications in Human Resources Practices and Hotel Revenue Management from Cornell University.\n\nHer recognition at the 29th Mabuhay Awards underscores her professional achievements and contributions to the Philippine hospitality industry.\n\nPhilstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. With your meaningful insights, help shape the stories that can shape the country. Sign up now!",
+      "body_text": "MANILA, Philippines — Philippine Guarantee Corp. (PhilGuarantee) has expanded its loan portfolio by 15.5 percent as of end-September, driven by increased guarantees in key sectors, particularly the housing and micro, small and medium enterprises (MSMEs).\n\nIn a statement, the state-run agency said its total gross guaranteed loans went up to P379.17 billion at the end of the third quarter from P328.26 billion recorded in the same period last year.\n\nIt attributed the double-digit increase to guarantees extended across sectors, including housing, MSMEs, agriculture and administered credit guarantee funds.\n\nPhilGuarantee provides credit guarantees to banks and financial institutions to help manage credit risk and encourage lending to key sectors.\n\nThrough its guarantee programs, the agency helps mitigate the credit risks of partner lending institutions, encouraging greater lending participation and enabling the flow of credit to underserved and priority sectors.\n\nHousing remained the largest contributor to the portfolio, accounting for P365.52 billion in guarantees, up 15.5 percent as of end-September compared to the same period last year, supported by sustained demand for housing finance.\n\nGuarantees for the agricultural sector, which covers farmers and fisherfolk, recorded the fastest growth at 25.4 percent to P7.32 billion.\n\nMeanwhile, guarantees extended to MSMEs increased by 6.4 percent to P6.33 billion from a year earlier.\n\nPhilGuarantee said its portfolio had supported a total of 525,890 beneficiaries across the housing, MSME and agricultural sectors as of end-September.\n\nSince 2019, the firm has facilitated P708.47 billion in guaranteed loans.\n\nPhilstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. With your meaningful insights, help shape the stories that can shape the country. Sign up now!",
       "summary_basis": "fulltext",
       "detail_zh": "",
       "resolved_url": "",
-      "body_zh": "",
+      "body_zh": "马尼拉，菲律宾 — 菲律宾担保公司（PhilGuarantee）截至9月底的贷款组合扩大了15.5%，主要是由于关键行业担保增加，尤其是住房及微小企业（MSMEs）。\n\n该国营机构在一份声明中表示，第三季度末其总担保贷款总额增至379.17亿比索，而去年同期为328.26亿比索。\n\n该机构将这一两位数的增长归因于在各个行业提供的担保，包括住房、微小企业、农业和管理信贷担保基金。\n\nPhilGuarantee 为银行和金融机构提供信贷担保，以帮助管理信贷风险并鼓励向关键行业放贷。\n\n通过其担保计划，该机构帮助减轻合作伙伴放贷机构的信贷风险，鼓励更大的放贷参与，并使信贷流向未服务和优先行业。\n\n住房仍然是最大的贡献者，截至9月底的担保金额为365.52亿比索，比去年同期增长15.5%，受到持续的住房融资需求支持。\n\n农业领域的担保贷款增长最快，达到25.4%，总额为73.2亿比索，涵盖了农民和渔民。\n\n同时，中小企业（MSMEs）获得的担保贷款增加了6.4%，从上年的水平增至63.3亿比索。\n\n菲担保公司表示，截至9月底，其贷款组合已支持了来自住房、中小企业和农业领域的共计525,890名受益人。\n\n自2019年以来，该公司已促成发放了7084.7亿比索的担保贷款。\n\nPhilstar.com 是网络上最具活力、见解独到的读者社区之一。凭借您的深刻见解，帮助塑造能够影响国家的故事。立即注册！",
       "tags": [
-        "宏观与摩擦"
+        "PhilGuarantee",
+        "Philippine Guarantee Corp."
       ],
-      "entities": [],
-      "detail_points": [],
-      "direct_url": "https://www.philstar.com/business/2026/12/05/2574638/rhrs-annalyn-yap-receives-gold-award-29th-mabuhay-awards",
+      "entities": [
+        "PhilGuarantee",
+        "Philippine Guarantee Corp.",
+        "Philippines"
+      ],
+      "detail_points": [
+        "菲律宾担保贷款总额达3790亿比索",
+        "第三季度贷款增长15.5%，主要来自住房、MSME和农业领域",
+        "住房贷款占最大份额，增长15.5%"
+      ],
+      "direct_url": "https://www.philstar.com/business/2026/12/05/2574631/philguarantee-loans-hit-p379-billion-9-months",
       "related_sources": [
         {
           "source_name": "Philstar Business",
-          "url": "https://www.philstar.com/business/2026/12/05/2574638/rhrs-annalyn-yap-receives-gold-award-29th-mabuhay-awards"
+          "url": "https://www.philstar.com/business/2026/12/05/2574631/philguarantee-loans-hit-p379-billion-9-months"
         },
         {
           "source_name": "Facebook",
@@ -669,123 +1025,484 @@
       ],
       "source_count": 2,
       "merged_ids": [
-        "db6b937d10eefe14",
+        "49c3359097a99fd6",
         "46ad87b9243e47d9"
       ],
-      "local_image": "images/db6b937d10eefe14.jpg"
+      "local_image": "images/49c3359097a99fd6.jpg"
     },
     {
-      "id": "1121061c553f2e35",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdFJJQnNWcXJfcTdlNWZVWW50OG8tbGFQVEM2YkRuQldram1Sdml4eXJhTWhSQXdIa01XaE10ZXZtVjF1WllISDBlVmNfY3UtX0hCaG1xY2NOZi1uVkhMNmotclJLMU4tQmFPWGdHY3VfQk1CUTBWVlRfTmhKWXVHWHA4c2p0UWVSNFJMM3dIN1ZreGQwcDhfR3MyeXdlMW55OWFBQ3pjX0tLT1lCUURGVUhpSmhPWWoxNGNoTWZ1S0c1MUdjT0VRZ2ExOA?oc=5",
-      "source_id": "gnews_en_credit",
-      "source_name": "Philippine Canadian Inquirer",
+      "id": "061b204570bade22",
+      "url": "https://www.philstar.com/business/2026/12/05/2574632/tubig-pilipinas-gets-sec-approval-p18-billion-foo",
+      "source_id": "philstar_biz",
+      "source_name": "Philstar Business",
       "lang": "en",
-      "raw_title": "VP Sara Duterte denies ownership of bank accounts linked to father, acknowledges signatures",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-05T11:50:35+00:00",
+      "raw_title": "Tubig Pilipinas gets SEC approval for P1.8 billion FOO",
+      "raw_summary": "Tubig Pilipinas Holdings Inc. is nearing regulatory approvals for its up to P1.82- billion follow-on offering (FOO) as the company expands its water infrastructure and utility business.",
+      "image_url": "https://media.philstar.com/photos/2026/12/04/9_2026-12-04_19-47-13.jpg",
+      "published_at": "2026-12-04T16:00:00+00:00",
       "fetched_at": "2026-12-05T14:24:02.680518+00:00",
-      "category_hint": "corp_credit",
+      "category_hint": "trade_fdi",
       "processed": 1,
-      "processed_mode": "heuristic",
+      "processed_mode": "llm",
       "is_relevant": 1,
-      "category": "political_gov",
-      "title": "VP Sara Duterte denies ownership of bank accounts linked to father…",
-      "summary": "【政治人事、反腐与治理】来自 Philippine Canadian Inquirer 的定向监测线索：涉及 马科斯/杜特尔特政局，点击可直达原文核查细节。",
-      "importance": 3,
-      "tags_json": "[\"马科斯/杜特尔特政局\"]",
-      "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "policy_flag": false,
-      "entities_json": "[\"马科斯/杜特尔特政局\"]",
+      "category": "economy",
+      "title": "Tubig Pilipinas获SEC批准发行18亿比索跟投",
+      "summary": "Tubig Pilipinas Holdings Inc.获得证券交易委员会批准，计划发行最多18亿比索的跟投，用于扩展其水基础设施和公用事业业务。",
+      "importance": 4,
+      "tags_json": "[\"Tubig Pilipinas Holdings Inc.\", \"Securities and Exchange Commission (SEC)\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.4,
+      "policy_flag": true,
+      "entities_json": "[\"Tubig Pilipinas Holdings Inc.\", \"Securities and Exchange Commission (SEC)\", \"P1.82 billion follow-on offering (FOO)\"]",
       "first_shown_date": null,
-      "body_text": "",
-      "summary_basis": "snippet",
+      "body_text": "MANILA, Philippines — Tubig Pilipinas Holdings Inc. is nearing regulatory approvals for its up to P1.82- billion follow-on offering (FOO) as the company expands its water infrastructure and utility business.\n\nIn a disclosure yesterday, the company said that it has received the pre-effective letter from the Securities and Exchange Commission (SEC), favorably considering its proposed FOO.\n\nThe company is offering up to 15.7 billion primary common shares, with an overallotment option of up to 2.36 billion primary common shares at an offer price of P0.10 to P0.101 per share.\n\nThe share sale is expected to generate gross proceeds of as much as P1.82 billion if the overallotment option is fully exercised. The company expects net proceeds of about P1.74 billion after deducting underwriting fees and other expenses related to the offer.\n\nThe fundraising remains subject to the fulfillment of the SEC’s pre-effective letter, the issuance of a permit to sell and an approval from the Philippine Stock Exchange on Tubig Pilipinas’ listing application.\n\nIt added that the FOO also remains subject to prevailing market conditions, final offer terms and internal approvals and consents, among others.\n\nTubig Pilipinas expects to conduct the offer period from Jan. 4 to Jan. 8, 2027, with the initial listing date on Jan. 18.\n\nThe company said that proceeds would partially fund its water and wastewater infrastructure and support for its ongoing projects.\n\nAmong those in the pipeline are a bulk water infrastructure project in Cebu, a wastewater project for the Bataan Freeport, as well as the construction of wastewater treatment plants in Mandaue City, Cebu; Coron, Palawan and San Jose City in Nueva Ecija.\n\nThe listed firm said that a portion of the raised funds will be used toward working capital and operating requirements.\n\nThe water infrastructure company has secured 18 projects across Luzon and the Visayas, with 11 projects currently operational and another seven under construction or in its development pipeline.\n\nPhilstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. With your meaningful insights, help shape the stories that can shape the country. Sign up now!",
+      "summary_basis": "fulltext",
       "detail_zh": "",
       "resolved_url": "",
-      "body_zh": "",
+      "body_zh": "马尼拉，菲律宾 — Tubig Pilipinas Holdings Inc. 正在接近监管机构对其最高18亿比索跟投（FOO）的批准，随着该公司扩大其水基础设施和公用事业业务。\n\n在昨日的披露中，该公司表示已收到证券交易委员会（SEC）的预生效信，对该公司提出的跟投计划表示了积极考虑。\n\n该公司将发行最多157亿股普通股，附带最多23.6亿股超额配股权，发行价格为每股0.10至0.101比索。\n\n此次股份销售预计在超额配股权全部行使的情况下将产生最高18.2亿比索的净收益。扣除承销费用和其他与发行相关的费用后，预计净收益约为17.4亿比索。\n\n此次集资仍取决于证券交易委员会（SEC）的预生效信、销售许可的发放以及菲律宾证券交易所对Tubig Pilipinas上市申请的批准。\n\n该公司还表示，此次跟投还取决于市场条件、最终发行条款以及内部批准和同意等其他因素。\n\nTubig Pilipinas 预计将于2027年1月4日至8日进行发行期，初步上市日期为1月18日。\n\n该公司表示，所得款项将部分用于资助其水和污水处理基础设施，并支持其正在进行的项目。\n\n其中计划中的项目包括在宿务的大型水基础设施项目、巴坦自由港的污水处理项目，以及在宿务市曼达韦市、巴拉望的科罗恩市和新埃西阿省的圣胡安市建设污水处理厂。\n\n该上市公司表示，部分筹集的资金将用于营运资金和运营需求。\n\n这家水基础设施公司已在吕宋岛和维萨亚斯地区获得了18个项目，其中11个项目已投入运营，另有7个项目正在建设或处于开发阶段。\n\nPhilstar.com 是网络上最具活力、见解独到的读者社区之一。凭借您的深刻见解，帮助塑造能够影响国家的故事。立即注册！",
       "tags": [
-        "马科斯/杜特尔特政局"
+        "Tubig Pilipinas Holdings Inc.",
+        "Securities and Exchange Commission (SEC)"
       ],
       "entities": [
-        "马科斯/杜特尔特政局"
+        "Tubig Pilipinas Holdings Inc.",
+        "Securities and Exchange Commission (SEC)",
+        "P1.82 billion follow-on offering (FOO)"
       ],
-      "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdFJJQnNWcXJfcTdlNWZVWW50OG8tbGFQVEM2YkRuQldram1Sdml4eXJhTWhSQXdIa01XaE10ZXZtVjF1WllISDBlVmNfY3UtX0hCaG1xY2NOZi1uVkhMNmotclJLMU4tQmFPWGdHY3VfQk1CUTBWVlRfTmhKWXVHWHA4c2p0UWVSNFJMM3dIN1ZreGQwcDhfR3MyeXdlMW55OWFBQ3pjX0tLT1lCUURGVUhpSmhPWWoxNGNoTWZ1S0c1MUdjT0VRZ2ExOA?oc=5",
+      "detail_points": [
+        "Tubig Pilipinas获SEC批准发行18亿比索跟投",
+        "计划发行15.7亿普通股，可额外发行2.36亿股",
+        "预计净收益约17.4亿比索",
+        "资金将用于水和废水基础设施项目"
+      ],
+      "direct_url": "https://www.philstar.com/business/2026/12/05/2574632/tubig-pilipinas-gets-sec-approval-p18-billion-foo",
       "related_sources": [
         {
-          "source_name": "Philippine Canadian Inquirer",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdFJJQnNWcXJfcTdlNWZVWW50OG8tbGFQVEM2YkRuQldram1Sdml4eXJhTWhSQXdIa01XaE10ZXZtVjF1WllISDBlVmNfY3UtX0hCaG1xY2NOZi1uVkhMNmotclJLMU4tQmFPWGdHY3VfQk1CUTBWVlRfTmhKWXVHWHA4c2p0UWVSNFJMM3dIN1ZreGQwcDhfR3MyeXdlMW55OWFBQ3pjX0tLT1lCUURGVUhpSmhPWWoxNGNoTWZ1S0c1MUdjT0VRZ2ExOA?oc=5"
-        },
-        {
-          "source_name": "Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQX20ya1VKb0g1aEVqY0lTOHNPeGdJX3UybllBYnN1LUtjM1o5cUhOdDNXMHlDN3lYX2Z2ZEZqOTh3WXVpdTNuelR2R0NwSGpoSk41eWlEcHZzMnk0UWJoNkl6UmxGZkdPMy1fOUtscEVQRVNXTFlMbXhQOFROU29QcEh6ZUJQbmlseXJyc08weXN1S1Z1eHdSVjJDYlh5bjJVWk1pLWROclppaWFyR1VsTTNwRWpFNFFVazFPMGE0MWUzY2F5NlJrakJVQkpDRFhKT0FZTjlXalFKMkU?oc=5"
-        },
-        {
-          "source_name": "Cebu Daily News",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQX0RzSDFHa2xPSGw5TElaTnpTVnRQRUd1M0QtTlN5bDl5OXlzcFFpdEZHQ3JxYi1KQ2ZNbDY5MmtPOVZYVXR2bVVRNEVoNmNobmtvQ1Z3bjY5TkN3MmlnZ3pDUFRZMUtOYkdZOHZvZVJkV1l6VFNsbG5fMkFESndpVkt0RkdHaS1HVHIxcHpvYTRWSzFfc3lOeHg3aGlVTDlFMnBUM3hRQk4?oc=5"
-        }
-      ],
-      "source_count": 3,
-      "merged_ids": [
-        "1121061c553f2e35",
-        "cf377a5befdf697f",
-        "fd14c80d0f3814e4",
-        "7a2c33857672a812"
-      ],
-      "local_image": ""
-    },
-    {
-      "id": "0c1f9800e045cd8c",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxLWh2dTBZeldHZHFoTl9pWTFvQXd5ak5TWHRSUGs3a0FIaUs0ekNfazBoTDJtWXEya0V3NlRyRk9yNnNzV0w0NF81V0pCRGhK?oc=5",
-      "source_id": "gnews_en_politics",
-      "source_name": "BBC",
-      "lang": "en",
-      "raw_title": "From Our Own Correspondent | Duterte stands trial for crimes against humanity",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-05T11:15:38+00:00",
-      "fetched_at": "2026-12-05T14:24:02.680518+00:00",
-      "category_hint": "political_gov",
-      "processed": 1,
-      "processed_mode": "heuristic",
-      "is_relevant": 1,
-      "category": "political_gov",
-      "title": "From Our Own Correspondent | Duterte stands trial for crimes against humanity",
-      "summary": "【政治人事、反腐与治理】来自 BBC 的定向监测线索：涉及 马科斯/杜特尔特政局，点击可直达原文核查细节。",
-      "importance": 3,
-      "tags_json": "[\"马科斯/杜特尔特政局\"]",
-      "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "policy_flag": false,
-      "entities_json": "[\"马科斯/杜特尔特政局\"]",
-      "first_shown_date": null,
-      "body_text": "",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "马科斯/杜特尔特政局"
-      ],
-      "entities": [
-        "马科斯/杜特尔特政局"
-      ],
-      "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxLWh2dTBZeldHZHFoTl9pWTFvQXd5ak5TWHRSUGs3a0FIaUs0ekNfazBoTDJtWXEya0V3NlRyRk9yNnNzV0w0NF81V0pCRGhK?oc=5",
-      "related_sources": [
-        {
-          "source_name": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxLWh2dTBZeldHZHFoTl9pWTFvQXd5ak5TWHRSUGs3a0FIaUs0ekNfazBoTDJtWXEya0V3NlRyRk9yNnNzV0w0NF81V0pCRGhK?oc=5"
+          "source_name": "Philstar Business",
+          "url": "https://www.philstar.com/business/2026/12/05/2574632/tubig-pilipinas-gets-sec-approval-p18-billion-foo"
         }
       ],
       "source_count": 1,
       "merged_ids": [
-        "0c1f9800e045cd8c"
+        "061b204570bade22"
       ],
-      "local_image": ""
+      "local_image": "images/061b204570bade22.jpg"
+    },
+    {
+      "id": "abf81ad4dedb3119",
+      "url": "https://www.philstar.com/business/2026/12/05/2574634/security-bank-arranges-p400-billion-renewable-energy-financing",
+      "source_id": "philstar_biz",
+      "source_name": "Philstar Business",
+      "lang": "en",
+      "raw_title": "Security Bank arranges P400 billion renewable energy financing",
+      "raw_summary": "Security Bank Corp., through its investment banking arm, has mobilized nearly P400 billion in financing for renewable energy projects as the Philippines seeks to expand its power supply and reduce its reliance on fossil fuels.",
+      "image_url": "https://media.philstar.com/photos/2026/12/04/7_2026-12-04_19-49-27.jpg",
+      "published_at": "2026-12-04T16:00:00+00:00",
+      "fetched_at": "2026-12-05T14:24:02.680518+00:00",
+      "category_hint": "trade_fdi",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "Security Bank为可再生能源项目融资4000亿比索",
+      "summary": "Security Bank通过其投资银行部门为菲律宾的可再生能源项目融资近4000亿比索，支持超过6.23吉瓦的太阳能、风能和水力发电能力。",
+      "importance": 4,
+      "tags_json": "[\"Security Bank Corp.\", \"renewable energy projects\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.6,
+      "policy_flag": true,
+      "entities_json": "[\"Security Bank Corp.\", \"renewable energy projects\", \"Department of Energy\"]",
+      "first_shown_date": null,
+      "body_text": "MANILA, Philippines — Security Bank Corp., through its investment banking arm, has mobilized nearly P400 billion in financing for renewable energy projects as the Philippines seeks to expand its power supply and reduce its reliance on fossil fuels.\n\nSecurity Bank Capital arranged nine project financing loans from 2025 to June 2026, supporting more than 6.23 gigawatts of solar, wind and hydropower capacity.\n\nProject financing involves raising funds for large infrastructure developments, with loan repayments primarily backed by revenues generated by the projects.\n\nThe Department of Energy estimates that the Philippines needs $153 billion in energy investments, including $94.3 billion for renewable energy alone.\n\n“Sustainable impact is part of Security Bank’s long-term strategy. We’re mobilizing capital for projects that strengthen energy security, support growth and deliver measurable benefits for businesses and communities,” Security Bank president and CEO Victor Lee said.\n\nAmong its biggest transactions was the P151.6-billion syndicated green loan for Ahunan Power, the country’s largest renewable energy project financing deal to date. The loan will partly finance a 1,400-megawatt pumped-storage hydropower project in Pakil, Laguna.\n\nSecurity Bank Capital also co-arranged a P150-billion term loan for Meralco Terra Solar, which will combine 3,500 megawatts of peak solar capacity with 4,500 megawatt-hours of battery storage.\n\nThe two projects are expected to expand the country’s clean energy supply and provide reliable electricity to millions of households.\n\nPhilstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. With your meaningful insights, help shape the stories that can shape the country. Sign up now!",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "菲律宾马尼拉——通过其投资银行部门，Security Bank Corp. 已为可再生能源项目筹集了近4000亿比索的融资，菲律宾正寻求扩大其电力供应并减少对化石燃料的依赖。\n\nSecurity Bank Capital 在2025年6月至2026年6月期间安排了九笔项目融资贷款，支持了超过6.23吉瓦的太阳能、风能和水力发电能力。\n\n项目融资涉及为大型基础设施开发筹集资金，贷款偿还主要由项目产生的收入提供保障。\n\n菲律宾能源部估计，菲律宾需要1530亿美元的能源投资，其中包括943亿美元的可再生能源投资。\n\nSecurity Bank总裁兼首席执行官Victor Lee表示：“可持续影响是Security Bank长期战略的一部分。我们正在为增强能源安全、支持经济增长并为企业和社区带来可衡量利益的项目筹集资本。”\n\n其最大的交易之一是为Ahunan Power提供的1516亿比索的绿色贷款，这是迄今为止菲律宾最大的可再生能源项目融资交易。该贷款将部分用于资助拉古纳省帕基尔的一个1400兆瓦抽水蓄能水力发电项目。\n\nSecurity Bank Capital 还为 Meralco Terra Solar 的一个项目联合安排了一笔 1500 亿比索的长期贷款，该项目将 3500 兆瓦的峰值太阳能容量与 4500 兆瓦时的电池储能相结合。\n\n这两个项目预计会扩大该国的清洁能源供应，并为数百万家庭提供可靠的电力。\n\nPhilstar.com 是网络空间中最具活力、见解独到的读者社区之一。凭借您的深刻见解，帮助塑造可能影响国家的新闻故事。现在就注册！",
+      "tags": [
+        "Security Bank Corp.",
+        "renewable energy projects"
+      ],
+      "entities": [
+        "Security Bank Corp.",
+        "renewable energy projects",
+        "Department of Energy"
+      ],
+      "detail_points": [
+        "Security Bank为可再生能源项目融资400亿比索，支持6.23吉瓦的太阳能、风能和水力发电项目。",
+        "项目融资涉及为大型基础设施开发筹集资金，贷款还款主要由项目产生的收入支持。",
+        "菲律宾预计需要1530亿美元的能源投资，其中943亿美元用于可再生能源。",
+        "项目预计扩大菲律宾的清洁能源供应，为数百万家庭提供可靠的电力。"
+      ],
+      "direct_url": "https://www.philstar.com/business/2026/12/05/2574634/security-bank-arranges-p400-billion-renewable-energy-financing",
+      "related_sources": [
+        {
+          "source_name": "Philstar Business",
+          "url": "https://www.philstar.com/business/2026/12/05/2574634/security-bank-arranges-p400-billion-renewable-energy-financing"
+        },
+        {
+          "source_name": "Inquirer Business",
+          "url": "https://business.inquirer.net/624161/security-bank-backs-green-energy-with-p400-b-loans"
+        }
+      ],
+      "source_count": 2,
+      "merged_ids": [
+        "abf81ad4dedb3119",
+        "dcae55ff2b61f12d"
+      ],
+      "local_image": "images/abf81ad4dedb3119.jpg"
+    },
+    {
+      "id": "221dffea180bedaf",
+      "url": "https://www.philstar.com/business/2026/12/05/2574635/gcash-strengthens-board-herbosa-syquia-appointments",
+      "source_id": "philstar_biz",
+      "source_name": "Philstar Business",
+      "lang": "en",
+      "raw_title": "GCash strengthens board with Herbosa, Syquia appointments",
+      "raw_summary": "E-wallet giant GCash has added a former securities chief and a long-time Ayala Group executive to its boardroom, expecting them to contribute to the company’s future plans.",
+      "image_url": "https://media.philstar.com/photos/2026/12/04/6_2026-12-04_19-51-08.jpg",
+      "published_at": "2026-12-04T16:00:00+00:00",
+      "fetched_at": "2026-12-05T14:24:02.680518+00:00",
+      "category_hint": "trade_fdi",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "GCash加强董事会成员",
+      "summary": "GCash任命了前证券交易委员会主席Teresita Herbosa和Ayala集团高管Juan Carlos Syquia，以增强公司未来计划。",
+      "importance": 4,
+      "tags_json": "[\"GCash\", \"Mynt Inc.\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": false,
+      "entities_json": "[\"GCash\", \"Mynt Inc.\", \"Teresita Herbosa\"]",
+      "first_shown_date": null,
+      "body_text": "MANILA, Philippines — E-wallet giant GCash has added a former securities chief and a long-time Ayala Group executive to its boardroom, expecting them to contribute to the company’s future plans.\n\nGCash’s parent Mynt Inc. yesterday announced the addition of Teresita Herbosa and Juan Carlos Syquia to its board of directors to succeed Itai Lemberger and Saurabh Agarwal.\n\nHerbosa brings with her decades of expertise in corporate law, as she formerly led ACCRALAW, one of the country’s prominent law firms, as co-managing partner.\n\nHerbosa served as the chairman of the Securities and Exchange Commission from 2011 to 2018. Her proposed revisions to the country’s corporate law were included in the legislation of the Revised Corporation Code of the Philippines, passed in 2019.\n\nGCash will also benefit from Herbosa’s stint as chairman of the Credit Information Corp. and the Microfinance NGO Regulatory Council. GCash’s future growth partly relies on the expansion of its credit portfolio, largely catering to small-time borrowers.\n\nSyquia, for his part, serves as the managing director, chief finance officer and chief risk officer of Ayala Corp., a role he landed after helping the Ayala Group in various capacities.\n\nSyquia had worked for the Bank of the Philippine Islands as executive vice president and head of institutional banking. He also served as president of BPI Capital Corp.\n\nMynt chairman Ernest Cu said the e-wallet would depend on Herbosa and Syquia for expertise in capital markets and corporate finance, as it navigates its future expansion after listing.\n\nThe transition involves incumbent directors Cezar Consing and Douglas Feagin being named as co-vice chairpersons.\n\nConsing chairs Mynt’s executive committee, while Feagin is a member of the compensation and benefits committee and the nominations panel.\n\nCu said that Bow Wave Capital and Warburg Pincus, which Lemberger and Agarwal represented, respectively, remain Mynt shareholders.\n\nHe added that the boardroom shakeup has no impact on the e-wallet’s direction.\n\nMynt booked the country’s largest initial public offering in October, generating P60.9 billion and attaining a market capitalization of P442 billion.\n\nProceeds went to improving GCash’s loan business and payment products, as the e-wallet looks for room to grow to expand its reign on digital finance.\n\nPhilstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. With your meaningful insights, help shape the stories that can shape the country. Sign up now!",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "马尼拉，菲律宾 — 电子钱包巨头GCash已将其董事会成员扩充，加入了前证券交易主管和长期担任艾雅拉集团高管的成员，期望他们能为公司的未来计划贡献力量。\n\nGCash的母公司Mynt Inc.昨日宣布，Teresita Herbosa和Juan Carlos Syquia将加入其董事会，接替Itai Lemberger和Saurabh Agarwal的职位。\n\nHerbosa拥有数十年的企业法专业经验，曾担任菲律宾知名律师事务所ACCRALAW的联合管理合伙人。\n\nHerbosa曾在2011年至2018年间担任证券交易委员会主席，她提出的公司法修订建议被纳入2019年修订的《菲律宾公司法典》中。\n\nHerbosa还曾担任信贷信息公司和微型金融非政府组织监管委员会的主席，GCash的未来增长部分依赖于其信贷组合的扩展，主要面向小型借款人。\n\nSyquia则担任艾雅拉公司（Ayala Corp.）的董事总经理、首席财务官和首席风险官，这一职位是他帮助艾雅拉集团在多个领域工作后获得的。\n\nSyquia 曾在菲律宾银行担任执行副总裁兼机构银行业务负责人，也曾担任 BPI 资本公司总裁。\n\nMynt 董事长 Ernest Cu 表示，电子钱包将依靠 Herbosa 和 Syquia 在资本市场和公司金融方面的专业知识，以应对上市后的未来扩张。\n\n过渡包括现任董事 Cezar Consing 和 Douglas Feagin 被任命为共同副主席。\n\nConsing 主持 Mynt 的执行委员会，而 Feagin 是薪酬和福利委员会以及提名委员会的成员。\n\nCu 表示，Lemberger 和 Agarwal 分别代表的 Bow Wave Capital 和 Warburg Pincus 仍然是 Mynt 的股东。\n\n他还补充说，董事会的重组不会影响电子钱包的发展方向。",
+      "tags": [
+        "GCash",
+        "Mynt Inc."
+      ],
+      "entities": [
+        "GCash",
+        "Mynt Inc.",
+        "Teresita Herbosa"
+      ],
+      "detail_points": [
+        "GCash增加董事会成员，Teresita Herbosa和Juan Carlos Syquia加入。",
+        "Herbosa曾任菲律宾证券交易委员会主席，Syquia为Ayala集团高管。",
+        "Herbosa和Syquia将为GCash提供资本市场和公司金融方面的专业知识。",
+        "GCash计划通过扩大信贷组合来促进未来增长。"
+      ],
+      "direct_url": "https://www.philstar.com/business/2026/12/05/2574635/gcash-strengthens-board-herbosa-syquia-appointments",
+      "related_sources": [
+        {
+          "source_name": "Philstar Business",
+          "url": "https://www.philstar.com/business/2026/12/05/2574635/gcash-strengthens-board-herbosa-syquia-appointments"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "221dffea180bedaf"
+      ],
+      "local_image": "images/221dffea180bedaf.jpg"
+    },
+    {
+      "id": "aa7e980e206e6007",
+      "url": "https://www.philstar.com/business/2026/12/05/2574637/unionbank-temper-consumer-loan-growth",
+      "source_id": "philstar_biz",
+      "source_name": "Philstar Business",
+      "lang": "en",
+      "raw_title": "UnionBank to temper consumer loan growth",
+      "raw_summary": "Union Bank of the Philippines is taking a more cautious approach to consumer lending in 2027 amid a challenging economic environment, even as it expands its retail banking business and digital payment capabilities.",
+      "image_url": "https://media.philstar.com/photos/2026/12/04/4_2026-12-04_19-54-53.jpg",
+      "published_at": "2026-12-04T16:00:00+00:00",
+      "fetched_at": "2026-12-05T14:24:02.680518+00:00",
+      "category_hint": "trade_fdi",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "UnionBank谨慎对待消费贷款增长",
+      "summary": "UnionBank表示将在2027年采取更谨慎的消费贷款增长策略，优先考虑借款人的还款能力。",
+      "importance": 4,
+      "tags_json": "[\"UnionBank\", \"Albert Cuadrante\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": false,
+      "entities_json": "[\"UnionBank\", \"Albert Cuadrante\"]",
+      "first_shown_date": null,
+      "body_text": "MANILA, Philippines — Union Bank of the Philippines is taking a more cautious approach to consumer lending in 2027 amid a challenging economic environment, even as it expands its retail banking business and digital payment capabilities.\n\nUnionBank said in a media briefing that the bank would prioritize borrowers’ capacity to repay their obligations rather than aggressively pursue loan growth next year.\n\n“The growth is probably going to be tempered for us. It’s not going to be as aggressive as when the economy is better. Industry-wise, it’s also a little bit more cautious,” UnionBank chief marketing and experience officer Albert Cuadrante said.\n\nThe Aboitiz-led bank will continue offering personal, housing and auto loans while expanding partnerships with property developers and car dealerships to make financing more accessible to Filipinos.\n\nDespite the cautious lending outlook, UnionBank expects sustained growth in its credit card business. The bank has around two million credit card customers, ranking third among card issuers in the country.\n\nIt also plans to introduce new credit card products in 2027 and expand its rewards and installment payment offerings. Its network of partner stores grew fivefold to 40,000 this year from 8,000.\n\nUnionBank’s retail customer base has likewise expanded to 19.8 million, with annual growth of roughly eight to 10 percent. Depositors’ account for the bulk of its customers.\n\nMeanwhile, the bank recorded a tenfold increase in both the monthly volume and value of transactions through digital wallets, reflecting the growing adoption of contactless payments among Filipinos.\n\nDespite Apple device users accounting for only 30 to 40 percent of its user base, Apple Pay accounts for more than 60 percent of the bank’s digital wallet transactions.\n\n“We’ve seen a steep increase with Apple Pay. I think that’s primarily because of the profile of Apple Pay customers, they seem to be spending more based on the numbers,” Kenneth Mariano, retail segments and channels marketing head at UnionBank, said.\n\nUnionBank expects Google Pay usage to catch up following the recent completion of the enrollment of its debit cards in the payment service.\n\nThe bank is also developing its mobile application to allow customers to independently access a wider range of investment products without visiting branches.\n\nFor corporate clients, UnionBank transaction banking head Erika Dizon-Go said the lender is looking to facilitate higher-value real-time fund transfers through InstaPay, an electronic payment system that allows money to be transferred instantly between participating financial institutions.\n\nThe bank also plans to expand its payroll banking offerings by bundling insurance coverage, preferential lending rates and faster loan approvals for eligible employees.\n\nPhilstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. With your meaningful insights, help shape the stories that can shape the country. Sign up now!",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "马尼拉，菲律宾 — 菲律宾联合银行在2027年面临严峻的经济环境时，对消费贷款的增长采取了更为谨慎的态度，尽管其零售银行业务和数字支付能力正在扩大。\n\n菲律宾联合银行在媒体简报中表示，该银行将优先考虑借款人的还款能力，而不是积极追求贷款增长。\n\n菲律宾联合银行首席营销和体验官阿尔贝特·库阿德兰特表示：“增长对我们来说可能会受到限制。在经济更好的时候，增长会更加激进。从行业角度来看，我们也更加谨慎。”\n\n由阿博伊兹领导的银行将继续提供个人、住房及汽车贷款，并扩大与房地产开发商和汽车经销商的合作，以使融资更加便捷地惠及菲律宾人。\n\n尽管贷款放款前景谨慎，菲律宾联合银行仍预计其信用卡业务将持续增长。该银行拥有约200万信用卡客户，是该国第三大信用卡发行商。\n\n此外，该银行计划在2027年推出新的信用卡产品，并扩大其奖励和分期付款服务。其合作伙伴商店网络今年从8000家增至4万家，增长了五倍。\n\nUnionBank 的零售客户基础已扩大至 1980 万，年增长率约为 8% 至 10%。存款人占其大部分客户群体。\n\n与此同时，该银行记录了数字钱包中月度交易量和价值的十倍增长，反映了菲律宾人对无接触支付方式日益增长的采用。\n\n尽管 Apple 设备用户仅占其用户基础的 30% 至 40%，但 Apple Pay 占该银行数字钱包交易的超过 60%。\n\n‘我们看到 Apple Pay 的使用量大幅增加。我认为这主要是因为 Apple Pay 用户的特征，根据数据，他们似乎在消费更多。’UnionBank 零售细分市场和渠道营销负责人 Kenneth Mariano 表示。\n\n随着近期其借记卡在支付服务中的注册完成，该银行预计 Google Pay 的使用量将迎头赶上。\n\n该银行还正在开发其移动应用程序，以便客户无需访问分行即可独立访问更广泛的投资产品。",
+      "tags": [
+        "UnionBank",
+        "Albert Cuadrante"
+      ],
+      "entities": [
+        "UnionBank",
+        "Albert Cuadrante"
+      ],
+      "detail_points": [
+        "UnionBank谨慎对待消费贷款增长，优先考虑借款人的还款能力。",
+        "尽管谨慎，UnionBank预计其信用卡业务将持续增长，拥有约相关万信用卡客户。",
+        "UnionBank计划推出新的信用卡产品，并扩大合作伙伴关系，以提高金融服务的可获得性。",
+        "数字钱包交易量和价值显著增长，Apple Pay占数字钱包交易的60%以上。"
+      ],
+      "direct_url": "https://www.philstar.com/business/2026/12/05/2574637/unionbank-temper-consumer-loan-growth",
+      "related_sources": [
+        {
+          "source_name": "Philstar Business",
+          "url": "https://www.philstar.com/business/2026/12/05/2574637/unionbank-temper-consumer-loan-growth"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "aa7e980e206e6007"
+      ],
+      "local_image": "images/aa7e980e206e6007.jpg"
+    },
+    {
+      "id": "ba353262f0843f96",
+      "url": "https://www.philstar.com/business/2026/12/05/2574639/stocks-retreat-investors-snub-slower-inflation",
+      "source_id": "philstar_biz",
+      "source_name": "Philstar Business",
+      "lang": "en",
+      "raw_title": "Stocks retreat as investors snub slower inflation",
+      "raw_summary": "The local stock market tumbled despite the country’s inflation easing in November, as macroeconomic concerns continued to weigh on sentiment.",
+      "image_url": "https://media.philstar.com/photos/2026/12/04/2_2026-12-04_19-57-55.jpg",
+      "published_at": "2026-12-04T16:00:00+00:00",
+      "fetched_at": "2026-12-05T14:24:02.680518+00:00",
+      "category_hint": "trade_fdi",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "股市下跌尽管通胀放缓",
+      "summary": "尽管11月通胀放缓，菲律宾股市仍下跌，投资者对宏观经济担忧感到不安。",
+      "importance": 4,
+      "tags_json": "[\"PSEi\", \"All Shares index\"]",
+      "shock_level": "medium",
+      "sentiment": "negative",
+      "sentiment_score": 0.3,
+      "policy_flag": false,
+      "entities_json": "[\"PSEi\", \"All Shares index\", \"Luis Limlingan\"]",
+      "first_shown_date": null,
+      "body_text": "MANILA, Philippines — The local stock market tumbled despite the country’s inflation easing in November, as macroeconomic concerns continued to weigh on sentiment.\n\nThe bellwether Philippine Stock Exchange index (PSEi) fell by 1.74 percent or 98.20 points, ending the week at 5,544.68.\n\nThe broader All Shares index also finished in the negative territory, shedding 1.46 percent or 45.39 points to 3,073.38.\n\n“The PSEi ended lower following the latest inflation print, which came slightly below market expectations but remained above the BSP’s target range, providing some relief to investors,” Luis Limlingan of Regina Capital said.\n\nThe Philippine Statistics Authority yesterday reported that inflation eased for the first time in three months, slowing to 7.4 percent in November from 7.8 percent in October due to lower food and fuel prices.\n\n“However, market sentiment remained cautious amid concerns over the country’s weakening growth outlook, after the IMF (International Monetary Fund) warned that Philippine GDP (gross domestic product) growth could slow to its weakest non-pandemic pace in 17 years, reflecting persistent economic headwinds,” he said.\n\nPhilstocks Financial Inc. said the peso’s decline to 64 against the dollar also contributed to the decline.\n\n“Finally, investors took a cautious stance while waiting for the US’ November jobs report which could provide clues on the Federal Reserve’s policy outlook,” it said.\n\nPhilistocks Financial said foreigners were net buyers with net inflows at P762.03 million.\n\nAll sectors were in the red, with holding firms taking the biggest hit with a 2.85-percent drop. The industrial and property indexes also lost more than two percent each.\n\nTotal turnover value improved to P8.16 billion from the previous day’s P6.41 billion.\n\nDecliners battered advancers, 116 to 62, while 69 issues were unchanged.\n\nPhilstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. With your meaningful insights, help shape the stories that can shape the country. Sign up now!",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "菲律宾马尼拉——尽管菲律宾11月的通胀有所放缓，当地股市仍出现下跌，宏观经济担忧继续影响市场情绪。\n\n作为风向标的菲律宾证券交易所指数（PSEi）下跌了1.74%，即98.20点，本周收盘于5,544.68点。\n\n更广泛的综合指数也收于负值，下跌1.46%，即45.39点，收盘于3,073.38点。\n\n“PSEi 在最新公布的通胀数据后收低，尽管通胀略低于市场预期但仍高于菲律宾央行的目标区间，为投资者提供了一定的缓解，”Regina Capital的路易斯·林岭安表示。\n\n菲律宾国家统计局昨日报告称，通胀在三个月内首次放缓，从10月的7.8%降至11月的7.4%，原因是食品和燃料价格下降。\n\n“然而，在国际货币基金组织警告称菲律宾GDP增长可能放缓至17年来非大流行时期的最弱水平，反映出持续的经济逆风后，市场情绪仍保持谨慎，”他补充道。”\n\n菲斯托克斯金融公司表示，比索兑美元汇率下跌至64比1也对股市造成了影响。\n\n“最终，投资者采取谨慎态度，等待美国11月就业报告，这可能提供美联储政策前景的线索，”该公司表示。\n\n菲斯托克斯金融公司称，外国投资者净买入，净流入7620.3万比索。\n\n所有板块均下跌，其中持股市值跌幅最大，达2.85%。工业和房地产指数也分别下跌超过2%。\n\n总成交额从前一天的64.1亿比索增至81.6亿比索。\n\n下跌股票远多于上涨股票，分别为116只和62只，另有69只股票持平。",
+      "tags": [
+        "PSEi",
+        "All Shares index"
+      ],
+      "entities": [
+        "PSEi",
+        "All Shares index",
+        "Luis Limlingan"
+      ],
+      "detail_points": [
+        "PSEi 下跌 1.74%，菲律宾股市整体表现不佳，尽管通胀有所放缓。",
+        "通胀率从 7.8% 下降至 7.4%，但仍高于央行目标区间。",
+        "市场对经济增长放缓的担忧影响投资者情绪，IMF 预警菲律宾 GDP 增速可能降至 17 年来最低。",
+        "外国投资者净买入 76203 万比索，但整体市场仍谨慎观望。"
+      ],
+      "direct_url": "https://www.philstar.com/business/2026/12/05/2574639/stocks-retreat-investors-snub-slower-inflation",
+      "related_sources": [
+        {
+          "source_name": "Philstar Business",
+          "url": "https://www.philstar.com/business/2026/12/05/2574639/stocks-retreat-investors-snub-slower-inflation"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "ba353262f0843f96"
+      ],
+      "local_image": "images/ba353262f0843f96.jpg"
+    },
+    {
+      "id": "9c405e3eb8cca753",
+      "url": "https://www.philstar.com/business/2026/12/05/2574640/factory-output-growth-accelerates-october",
+      "source_id": "philstar_biz",
+      "source_name": "Philstar Business",
+      "lang": "en",
+      "raw_title": "Factory output growth accelerates in October",
+      "raw_summary": "The Philippine manufacturing sector posted faster growth in October, driven by food and petroleum products, according to the Philippine Statistics Authority (PSA).",
+      "image_url": "https://media.philstar.com/photos/2026/12/04/1_2026-12-04_19-59-48.jpg",
+      "published_at": "2026-12-04T16:00:00+00:00",
+      "fetched_at": "2026-12-05T14:24:02.680518+00:00",
+      "category_hint": "trade_fdi",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "菲律宾制造业产出增长加速",
+      "summary": "菲律宾统计局数据显示，10月制造业产出增长加速，食品和石油产品推动增长。",
+      "importance": 4,
+      "tags_json": "[\"菲律宾统计局\", \"制造业\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.6,
+      "policy_flag": false,
+      "entities_json": "[\"菲律宾统计局\", \"制造业\"]",
+      "first_shown_date": null,
+      "body_text": "MANILA, Philippines — The Philippine manufacturing sector posted faster growth in October, driven by food and petroleum products, according to the Philippine Statistics Authority (PSA).\n\nPreliminary results of the Monthly Integrated Survey of Selected Industries released by the PSA yesterday showed that the volume of production index (VoPI) posted a faster year-on-year increase of 10.3 percent in October from the previous month’s nine percent.\n\nThe October VoPI growth also accelerated from the 0.7-percent increment in the same month last year.\n\nFrom January to October, average VoPI growth stood at 6.7 percent.\n\nThe PSA attributed the faster growth in October to the performance of food, petroleum and electronic products.\n\nIn particular, food production posted a 0.5-percent increase in October, reversing the 4.8-percent contraction in September.\n\nMeanwhile, coke and refined petroleum products posted a faster year-on-year increase of 39.3 percent in October from the previous month’s 31.6 percent.\n\nComputer, electronic and optical products also registered a higher increase of 22.1 percent in October from 17.4 percent in the previous month.\n\nOf the remaining 19 industry divisions, 14 posted annual increases in October. These are transport equipment; basic metals; beverages; fabricated metal products; rubber and plastic products; electrical equipment; leather and related products including footwear; other non-metallic mineral products; wood, bamboo, cane, rattan articles and related products; paper and paper products; wearing apparel; printing and reproduction of recorded media; textiles and tobacco products.\n\nMeanwhile, five industry divisions registered annual declines in October: basic pharmaceutical products and pharmaceutical preparations; other manufacturing and repair and installation of machinery and equipment; furniture; chemicals and chemical products, and machinery and equipment.\n\nBased on responding establishments, the average capacity utilization rate for manufacturing stood at 79 percent in October.\n\n“All industry divisions reported capacity utilization rates of more than 65 percent during the month,” the PSA said.\n\nIndustry divisions with the highest capacity utilization rates include tobacco products (97 percent); coke and refined petroleum products (86.3 percent), as well as computer, electronic and optical products (82.6 percent).\n\nOf the total responding manufacturers, 35.7 percent operated at full capacity (90 percent to 100 percent).\n\nMeanwhile, 40.1 percent operated at 70 to 89 percent capacity and 24.3 percent were running below 70 percent capacity.\n\nPhilstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. With your meaningful insights, help shape the stories that can shape the country. Sign up now!",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "菲律宾马尼拉——菲律宾统计局（PSA）发布的初步数据显示，菲律宾制造业在10月份的增长速度加快，主要受到食品和石油产品生产的推动。\n\nPSA昨日发布的月度选定行业综合调查初步结果显示，10月份的生产量指数（VoPI）同比增长10.3%，而上个月为9%。\n\n与去年同期相比，10月份的VoPI增长也加速了，从去年同期的0.7%增长。\n\n从1月至10月，平均VoPI增长率为6.7%。\n\n菲律宾统计局将10月份的增长归因于食品、石油和电子产品表现良好。\n\n特别是，食品生产在10月份增长了0.5%，而9月份则收缩了4.8%。\n\n与此同时，10月份焦炭和精炼石油产品的同比增长加速至39.3%，而9月份的同比增长为31.6%。\n\n10月份，计算机、电子和光学产品同比增长22.1%，而9月份为17.4%。\n\n在剩余的19个行业部门中，有14个在10月份实现了同比增长。这些行业包括运输设备、基础金属、饮料、金属制品、橡胶和塑料制品、电气设备、皮革及相关产品（包括鞋类）、其他非金属矿物制品、木材、竹、藤制品及相关产品、纸张和纸制品、服装、印刷和复制记录媒体、纺织品和烟草制品。\n\n与此同时，有五个行业部门在10月份出现了同比下降，这些行业包括基础制药产品和制药制剂、其他制造业及机器和设备的维修与安装、家具、化学品和化学制品、以及机器和设备。\n\n根据回应的工厂，制造业的平均产能利用率为79%。\n\n“当月所有行业部门的产能利用率均超过65%。”国家统计局表示。",
+      "tags": [
+        "菲律宾统计局",
+        "制造业"
+      ],
+      "entities": [
+        "菲律宾统计局",
+        "制造业"
+      ],
+      "detail_points": [
+        "菲律宾制造业在 10 月表现出更快的增长，年增长率达 10.3%。",
+        "食品和石油产品是推动增长的主要因素，特别是石油产品增长 39.3%。",
+        "10 月食品生产增长 0.5%，扭转了 9 月的收缩趋势。",
+        "14 个行业部门在 10 月实现了年度增长，而 5 个行业部门则出现年度下降。"
+      ],
+      "direct_url": "https://www.philstar.com/business/2026/12/05/2574640/factory-output-growth-accelerates-october",
+      "related_sources": [
+        {
+          "source_name": "Philstar Business",
+          "url": "https://www.philstar.com/business/2026/12/05/2574640/factory-output-growth-accelerates-october"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "9c405e3eb8cca753"
+      ],
+      "local_image": "images/9c405e3eb8cca753.jpg"
+    },
+    {
+      "id": "b38fcc40f150c619",
+      "url": "https://business.inquirer.net/624158/da-tightens-guard-vs-food-safety-violators",
+      "source_id": "inquirer_biz",
+      "source_name": "Inquirer Business",
+      "lang": "en",
+      "raw_title": "DA tightens guard vs food safety violators",
+      "raw_summary": "MANILA, Philippines — Government agencies would spare no one in their crackdown against people who compromise food safety, the Department of Agriculture (DA) warned. The agency made the pronouncement after local authorities had seized contaminated meat products during recent inspections of two public markets in Cebu. READ: Asean maps out agri trade push for food security",
+      "image_url": "https://business.inquirer.net/files/2024/10/department-of-agriculture-crops-file.png",
+      "published_at": "2026-12-05T02:14:00+00:00",
+      "fetched_at": "2026-12-05T14:24:02.680518+00:00",
+      "category_hint": "corp_credit",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "society",
+      "title": "农业部加强食品安全监管",
+      "summary": "菲律宾农业部警告称，将对任何危害食品安全的行为进行严厉打击，近期在宿务市的市场检查中查获了受污染的肉类产品。",
+      "importance": 4,
+      "tags_json": "[\"农业部\", \"食品安全\"]",
+      "shock_level": "low",
+      "sentiment": "positive",
+      "sentiment_score": 0.6,
+      "policy_flag": true,
+      "entities_json": "[\"农业部\", \"食品安全\", \"宿务市\"]",
+      "first_shown_date": null,
+      "body_text": "MANILA, Philippines — Government agencies would spare no one in their crackdown against people who compromise food safety, the Department of Agriculture (DA) warned. The agency made the pronouncement after local authorities had seized contaminated meat products during recent inspections of two public markets in Cebu. READ: Asean maps out agri trade push for food security",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "马尼拉，菲律宾 — 农业部（DA）警告称，在打击危害食品安全的人方面，政府机构将不遗余力。该机构在最近对宿务两家公共市场的检查中发现被污染的肉类产品后作出了这一声明。",
+      "tags": [
+        "农业部",
+        "食品安全"
+      ],
+      "entities": [
+        "农业部",
+        "食品安全",
+        "宿务市"
+      ],
+      "detail_points": [
+        "菲律宾农业部加强食品安全监管，近期在 Cebu 的两个市场发现并扣押了受污染的肉类制品。",
+        "政府强调将对任何危害食品安全的行为进行严厉打击。",
+        "此次行动显示了政府对食品安全问题的重视。",
+        "具体措施包括加强市场检查和对违规行为的处罚。"
+      ],
+      "direct_url": "https://business.inquirer.net/624158/da-tightens-guard-vs-food-safety-violators",
+      "related_sources": [
+        {
+          "source_name": "Inquirer Business",
+          "url": "https://business.inquirer.net/624158/da-tightens-guard-vs-food-safety-violators"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "b38fcc40f150c619"
+      ],
+      "local_image": "images/b38fcc40f150c619.webp"
+    },
+    {
+      "id": "0a0df4e320afc20f",
+      "url": "https://www.philstar.com/business/2026/12/05/2574630/rlc-reinforces-safety-standards-across-operations",
+      "source_id": "philstar_biz",
+      "source_name": "Philstar Business",
+      "lang": "en",
+      "raw_title": "RLC reinforces safety standards across operations",
+      "raw_summary": "Robinsons Land Corp. (RLC) has reinforced its commitment to integrate environmental responsibility, health and safety into every aspect of its operations.",
+      "image_url": "https://media.philstar.com/images/filler/business-logo-filler-thumbnail.jpg",
+      "published_at": "2026-12-04T16:00:00+00:00",
+      "fetched_at": "2026-12-05T14:24:02.680518+00:00",
+      "category_hint": "trade_fdi",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "ecology",
+      "title": "罗宾森土地公司强化安全标准",
+      "summary": "罗宾森土地公司推出环境、健康和安全管理系统，旨在提高其运营中的环境责任、健康和安全标准。",
+      "importance": 4,
+      "tags_json": "[\"罗宾森土地公司\", \"环境、健康和安全管理系统\"]",
+      "shock_level": "low",
+      "sentiment": "positive",
+      "sentiment_score": 0.7,
+      "policy_flag": false,
+      "entities_json": "[\"罗宾森土地公司\", \"环境、健康和安全管理系统\"]",
+      "first_shown_date": null,
+      "body_text": "MANILA, Philippines — Robinsons Land Corp. (RLC) has reinforced its commitment to integrate environmental responsibility, health and safety into every aspect of its operations.\n\nRLC has launched an environment, health and safety management system (EHSMS), which standardizes hazard identification, risk assessment, regulatory compliance and continuous improvement across business units.\n\nAmong RLC’s targets are zero serious injuries and fatalities, 100 percent regulatory compliance with zero notices of violation, approved risk assessments for all high-risk operations and timely closure of at least 80 percent of high-risk audit findings.\n\nEach RLC site has deputized safety officers and pollution control officers in accordance with the requirements of the Department of Labor and Employment, Department of Environment and Natural Resources and Laguna Lake Development Authority.\n\n“In a world where risks and disruptions can arise without warning, we must always be prepared,” RLC president and CEO Mybelle Aragon-GoBio said.\n\n“Safety is fundamental to the way we do business. It requires the same professionalism, discipline and accountability that we bring to developing and managing our properties,” she said.\n\nRLC leaders have also signed a company-wide EHS commitment, demonstrating their resolve to embed safety, compliance and sustainability across the organization.\n\nRLC said it would continue EHSMS learning sessions year-round, covering workplace safety, fire prevention, environmental compliance and emergency preparedness.\n\nThe company holds a quarterly program that brings third-party contractors together to discuss occupational safety and health practices.\n\nRLC said it aims to embed these practices in daily operations, protect people, strengthen resilience and uphold high professional standards.\n\nPhilstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. With your meaningful insights, help shape the stories that can shape the country. Sign up now!",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "罗宾森土地公司",
+        "环境、健康和安全管理系统"
+      ],
+      "entities": [
+        "罗宾森土地公司",
+        "环境、健康和安全管理系统"
+      ],
+      "detail_points": [
+        "罗宾森土地公司推出环境、健康与安全管理系统（EHSMS），标准化风险评估和合规性。",
+        "目标包括零严重伤害和死亡、100%合规无违规通知、所有高风险操作的风险评估获批及至少80%高风险审计发现及时关闭。",
+        "公司将在全年进行EHSMS培训，涵盖工作场所安全、防火、环境合规和应急准备。",
+        "通过这些措施，公司旨在将这些实践融入日常运营，保护人员、增强韧性并维持高标准。"
+      ],
+      "direct_url": "https://www.philstar.com/business/2026/12/05/2574630/rlc-reinforces-safety-standards-across-operations",
+      "related_sources": [
+        {
+          "source_name": "Philstar Business",
+          "url": "https://www.philstar.com/business/2026/12/05/2574630/rlc-reinforces-safety-standards-across-operations"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "0a0df4e320afc20f"
+      ],
+      "local_image": "images/0a0df4e320afc20f.jpg"
     },
     {
       "id": "4c78e0f791298950",
@@ -800,18 +1517,18 @@
       "fetched_at": "2026-12-05T14:24:02.680518+00:00",
       "category_hint": "political_gov",
       "processed": 1,
-      "processed_mode": "heuristic",
+      "processed_mode": "llm",
       "is_relevant": 1,
-      "category": "political_gov",
-      "title": "MANILA, Philippines — President Ferdinand Marcos Jr. said he wants Filipino children to…",
-      "summary": "【政治人事、反腐与治理】来自 LinkedIn 的定向监测线索：涉及 马科斯/杜特尔特政局，点击可直达原文核查细节。",
+      "category": "society",
+      "title": "马科斯总统庆祝圣诞节",
+      "summary": "菲律宾总统马科斯主持第五次全国赠礼日活动，旨在让孩子们感受到节日气氛。",
       "importance": 3,
-      "tags_json": "[\"马科斯/杜特尔特政局\"]",
+      "tags_json": "[\"菲律宾总统\", \"马科斯\"]",
       "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "policy_flag": false,
-      "entities_json": "[\"马科斯/杜特尔特政局\"]",
+      "sentiment": "positive",
+      "sentiment_score": 0.7,
+      "policy_flag": true,
+      "entities_json": "[\"菲律宾总统\", \"马科斯\"]",
       "first_shown_date": null,
       "body_text": "",
       "summary_basis": "snippet",
@@ -819,10 +1536,12 @@
       "resolved_url": "",
       "body_zh": "",
       "tags": [
-        "马科斯/杜特尔特政局"
+        "菲律宾总统",
+        "马科斯"
       ],
       "entities": [
-        "马科斯/杜特尔特政局"
+        "菲律宾总统",
+        "马科斯"
       ],
       "detail_points": [],
       "direct_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWFlmWVRPZFRQQjF4Z3lSSE1Kcy05eUJ3Rmt5NVVMVWhSWkQwMWhnXy1hUTNkZ2ltVzdMVWZVRXNmODA0SkY4Rmd0U09XSk5QbEE3Q0V4VHN3Yy0yWWhnYTdIeks0WkhiRW1WNXdxd2wzQ24wVjkzS0hzR056LUptVUsxU3dJWFZSZHF4bHIyNlBueVlnemxmSjg0YnJLZ215X1NFT3JLYjdmSUJRUzFBMThIeDFnNDVXaks4dQ?oc=5",
@@ -839,604 +1558,57 @@
       "local_image": ""
     },
     {
-      "id": "3c131141afe0dd15",
-      "url": "https://www.gmanetwork.com/news/money/companies/1011757/holiday-inn-and-suites-batangas-limpark-expands-capacity/story/",
-      "source_id": "gma_money",
-      "source_name": "GMA News Money",
+      "id": "1afea77a09500d63",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPU3A5a0toaTNib3hvblkyRjZMQmljelIza1BSOXhsc2U2N3B3anNKTW9YanJibzhKbzhtVXl3NzhKcG02VlM1TDVDLTVjY3J5OTdKd0ViQUpLY28tWk4wa0Z1Tmd6aTRlNjRCOWduSUNDaHJCREg2aHBRUHlESE9tLVdMeUVROThsNGRya3BHc0lGQWR0dGNHTGFDekpuUHg5VzFZZkc2OVFxTndINVU0NFR6Q204NHJwemNkeTVmRXE3S1NLd3dsSDBSUi1EdDJ4U29iaDV5cnFMb0dkMVk2c25zUUczWnhMeUwzVmRQcGE4VEYxek1TYmRn0gGPAkFVX3lxTFBlRU9yTG5GclhJUmwyTWVFNnV1V3NDZm1Ub0ppVzVoMDVRS291bThObndFLWI3QVROVElkUFFiNWlqeFZxcS1RdlpfOGVkWE90dHhSLWxIYy1IaGhNWEJPdGZsa2ZNV2V2WnFYRXVYZ29xd3FfcHNzRV84SDZ2Z0RNa0lFQWZ4cGRlTmtaV3B2bUpqOTJOVjdWNzhlMU1jV3NnUktxaUFXV2lxT2t5Zk1PSm9BU001LUs2SV9JUkM4RGhlNk1hUDJRRnJObHNDRXhZV3J6WEpGN0hSSzlvTm9aZUtacTZCMmowa1Izb2sxZWF4SFM4NDdkWXQtNHN4MklnWDhBNVU0Y3VHb284VlE?oc=5",
+      "source_id": "gnews_en_trade",
+      "source_name": "Gulf News",
       "lang": "en",
-      "raw_title": "Holiday Inn and Suites Batangas Limapark expands capacity",
-      "raw_summary": "Holiday Inn and Suites Batangas Limapark is expanding its room capacity with the addition of a 90-room tower wing.",
-      "image_url": "https://images.gmanews.tv/webpics/2026/12/Holiday_Inn_and_Suites_Batangas_Limapark_expands_capacity_Courtesy_Holiday_Inn_and_Suites_20261205_2026_12_05_14_32_44.jpg",
-      "published_at": "2026-12-05T06:38:43+00:00",
-      "fetched_at": "2026-12-05T14:24:02.680518+00:00",
-      "category_hint": "macro_market",
-      "processed": 1,
-      "processed_mode": "heuristic",
-      "is_relevant": 1,
-      "category": "macro_market",
-      "title": "Holiday Inn and Suites Batangas Limapark expands capacity",
-      "summary": "Holiday Inn and Suites Batangas Limapark is expanding its room capacity with the addition of a 90-room tower wing.",
-      "importance": 3,
-      "tags_json": "[\"宏观与摩擦\"]",
-      "shock_level": "low",
-      "sentiment": "positive",
-      "sentiment_score": 0.55,
-      "policy_flag": false,
-      "entities_json": "[]",
-      "first_shown_date": null,
-      "body_text": "Holiday Inn and Suites Batangas Limapark is expanding its room capacity with the addition of a 90-room tower wing.\n\nIn a news release, the Limapark group said Holiday Inn and Suites Batangas Limapark, located inside its LIMA Estate in Lipa-Malvar, Batangas, has increased its room inventory to 224 keys with the new tower wing, expanding the hotel's capacity for business, leisure, and family travelers in Southern Luzon.\n\nThe group said the tower wing is the latest phase of Holiday Inn and Suites' growth in the LIMA Estate.\n\nThe expansion lets the hotel take in more corporate groups, as well as leisure and family travelers, heading to Southern Luzon, it said.\n\n\"Adding 90 rooms means we can now say yes to more guests, whether that's a company bringing its whole team for a conference, a family coming home for the holidays, or travelers exploring Batangas for the first time,\" said Mariesol Saballa, general manager of Holiday Inn and Suites Batangas Limapark.\n\n\"The Tower Wing gives us room to grow, and we will fill it with the same warmth of Filipino hospitality our guests already know us for,” said Saballa. — VDV, GMA News",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "宏观与摩擦"
-      ],
-      "entities": [],
-      "detail_points": [],
-      "direct_url": "https://www.gmanetwork.com/news/money/companies/1011757/holiday-inn-and-suites-batangas-limpark-expands-capacity/story/",
-      "related_sources": [
-        {
-          "source_name": "GMA News Money",
-          "url": "https://www.gmanetwork.com/news/money/companies/1011757/holiday-inn-and-suites-batangas-limpark-expands-capacity/story/"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "3c131141afe0dd15"
-      ],
-      "local_image": "images/3c131141afe0dd15.jpg"
-    },
-    {
-      "id": "04dfed53e75ebe79",
-      "url": "https://business.inquirer.net/624154/oecd-cuts-ph-26-growth-forecast-to-2-5",
-      "source_id": "inquirer_biz",
-      "source_name": "Inquirer Business",
-      "lang": "en",
-      "raw_title": "OECD cuts PH ’26 growth forecast to 2.5%",
-      "raw_summary": "MANILA, Philippines — The Organization for Economic Cooperation and Development (OECD) has placed the Philippines among the region’s weakest performers this year, further dimming hopes for near-term economic recovery amid price shocks and delays in public investment. In its latest economic outlook, the OECD slashed its growth forecast for the country to 2.5 percent this year,",
-      "image_url": "https://business.inquirer.net/files/2025/06/oecd-logo-06032025.png",
-      "published_at": "2026-12-05T02:16:00+00:00",
-      "fetched_at": "2026-12-05T14:24:02.680518+00:00",
-      "category_hint": "corp_credit",
-      "processed": 1,
-      "processed_mode": "heuristic",
-      "is_relevant": 1,
-      "category": "macro_market",
-      "title": "OECD cuts PH ’26 growth forecast to 2.5%",
-      "summary": "MANILA, Philippines — The Organization for Economic Cooperation and Development (OECD) has placed the Philippines among the region’s weakest…",
-      "importance": 3,
-      "tags_json": "[\"通胀/PSA宏观\"]",
-      "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "policy_flag": false,
-      "entities_json": "[\"通胀/PSA宏观\"]",
-      "first_shown_date": null,
-      "body_text": "MANILA, Philippines — The Organization for Economic Cooperation and Development (OECD) has placed the Philippines among the region’s weakest performers this year, further dimming hopes for near-term economic recovery amid price shocks and delays in public investment. In its latest economic outlook, the OECD slashed its growth forecast for the country to 2.5 percent this year,",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "通胀/PSA宏观"
-      ],
-      "entities": [
-        "通胀/PSA宏观"
-      ],
-      "detail_points": [],
-      "direct_url": "https://business.inquirer.net/624154/oecd-cuts-ph-26-growth-forecast-to-2-5",
-      "related_sources": [
-        {
-          "source_name": "Inquirer Business",
-          "url": "https://business.inquirer.net/624154/oecd-cuts-ph-26-growth-forecast-to-2-5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "04dfed53e75ebe79"
-      ],
-      "local_image": "images/04dfed53e75ebe79.webp"
-    },
-    {
-      "id": "b38fcc40f150c619",
-      "url": "https://business.inquirer.net/624158/da-tightens-guard-vs-food-safety-violators",
-      "source_id": "inquirer_biz",
-      "source_name": "Inquirer Business",
-      "lang": "en",
-      "raw_title": "DA tightens guard vs food safety violators",
-      "raw_summary": "MANILA, Philippines — Government agencies would spare no one in their crackdown against people who compromise food safety, the Department of Agriculture (DA) warned. The agency made the pronouncement after local authorities had seized contaminated meat products during recent inspections of two public markets in Cebu. READ: Asean maps out agri trade push for food security",
-      "image_url": "https://business.inquirer.net/files/2024/10/department-of-agriculture-crops-file.png",
-      "published_at": "2026-12-05T02:14:00+00:00",
-      "fetched_at": "2026-12-05T14:24:02.680518+00:00",
-      "category_hint": "corp_credit",
-      "processed": 1,
-      "processed_mode": "heuristic",
-      "is_relevant": 1,
-      "category": "corp_credit",
-      "title": "DA tightens guard vs food safety violators",
-      "summary": "MANILA, Philippines — Government agencies would spare no one in their crackdown against people who compromise food safety…",
-      "importance": 3,
-      "tags_json": "[\"信用与银行\"]",
-      "shock_level": "low",
-      "sentiment": "negative",
-      "sentiment_score": -0.55,
-      "policy_flag": false,
-      "entities_json": "[]",
-      "first_shown_date": null,
-      "body_text": "MANILA, Philippines — Government agencies would spare no one in their crackdown against people who compromise food safety, the Department of Agriculture (DA) warned. The agency made the pronouncement after local authorities had seized contaminated meat products during recent inspections of two public markets in Cebu. READ: Asean maps out agri trade push for food security",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "信用与银行"
-      ],
-      "entities": [],
-      "detail_points": [],
-      "direct_url": "https://business.inquirer.net/624158/da-tightens-guard-vs-food-safety-violators",
-      "related_sources": [
-        {
-          "source_name": "Inquirer Business",
-          "url": "https://business.inquirer.net/624158/da-tightens-guard-vs-food-safety-violators"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "b38fcc40f150c619"
-      ],
-      "local_image": "images/b38fcc40f150c619.webp"
-    },
-    {
-      "id": "c4cec79ad57eab40",
-      "url": "https://business.inquirer.net/624157/ayala-earmarks-p5b-more-for-ali-share-purchases",
-      "source_id": "inquirer_biz",
-      "source_name": "Inquirer Business",
-      "lang": "en",
-      "raw_title": "Ayala earmarks P5B more for ALI share purchases",
-      "raw_summary": "MANILA, Philippines — Ayala Corp. has allocated an additional P5 billion to purchase shares of its property subsidiary Ayala Land Inc. (ALI), reinforcing its bet on the listed developer amid depressed market valuations. Of the fresh allocation, P1 billion will come from the conglomerate’s approved capital expenditure budget for investments, Ayala said in a stock exchange",
-      "image_url": "https://business.inquirer.net/files/2026/10/Ayala-Corporation-Fetured-Image-ASM.png",
-      "published_at": "2026-12-05T02:12:00+00:00",
-      "fetched_at": "2026-12-05T14:24:02.680518+00:00",
-      "category_hint": "corp_credit",
-      "processed": 1,
-      "processed_mode": "heuristic",
-      "is_relevant": 1,
-      "category": "corp_credit",
-      "title": "Ayala earmarks P5B more for ALI share purchases",
-      "summary": "MANILA, Philippines — Ayala Corp. has allocated an additional P5 billion to purchase shares of its property subsidiary Ayala Land Inc…",
-      "importance": 3,
-      "tags_json": "[\"财团龙头(Ayala/SM/SMC)\"]",
-      "shock_level": "low",
-      "sentiment": "positive",
-      "sentiment_score": 0.55,
-      "policy_flag": false,
-      "entities_json": "[\"财团龙头(Ayala/SM/SMC)\"]",
-      "first_shown_date": null,
-      "body_text": "MANILA, Philippines — Ayala Corp. has allocated an additional P5 billion to purchase shares of its property subsidiary Ayala Land Inc. (ALI), reinforcing its bet on the listed developer amid depressed market valuations. Of the fresh allocation, P1 billion will come from the conglomerate’s approved capital expenditure budget for investments, Ayala said in a stock exchange",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "财团龙头(Ayala/SM/SMC)"
-      ],
-      "entities": [
-        "财团龙头(Ayala/SM/SMC)"
-      ],
-      "detail_points": [],
-      "direct_url": "https://business.inquirer.net/624157/ayala-earmarks-p5b-more-for-ali-share-purchases",
-      "related_sources": [
-        {
-          "source_name": "Inquirer Business",
-          "url": "https://business.inquirer.net/624157/ayala-earmarks-p5b-more-for-ali-share-purchases"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "c4cec79ad57eab40"
-      ],
-      "local_image": "images/c4cec79ad57eab40.webp"
-    },
-    {
-      "id": "1ecccb0d6cbc3f8b",
-      "url": "https://business.inquirer.net/624160/hotel101-starts-work-on-675-room-melbourne-hotel",
-      "source_id": "inquirer_biz",
-      "source_name": "Inquirer Business",
-      "lang": "en",
-      "raw_title": "Hotel101 starts work on 675-room Melbourne hotel",
-      "raw_summary": "MANILA, Philippines — DoubleDragon Corp.’s hospitality unit has begun construction on a 675-room hotel in Melbourne, Australia, with projected unit sales revenue of AU$323.6 million upon full sellout. Nasdaq-listed Hotel101 Global Holdings Corp. held a groundbreaking ceremony on Friday for Hotel101-Melbourne at 540 Flinders Lane in the city’s central business district. READ: Hotel101 strikes deal to",
-      "image_url": "https://business.inquirer.net/files/2024/01/hotel101-logo-filephoto-12524.png",
-      "published_at": "2026-12-05T02:10:00+00:00",
-      "fetched_at": "2026-12-05T14:24:02.680518+00:00",
-      "category_hint": "corp_credit",
-      "processed": 1,
-      "processed_mode": "heuristic",
-      "is_relevant": 1,
-      "category": "corp_credit",
-      "title": "Hotel101 starts work on 675-room Melbourne hotel",
-      "summary": "MANILA, Philippines — DoubleDragon Corp.’s hospitality unit has begun construction on a 675-room hotel in Melbourne, Australia…",
-      "importance": 3,
-      "tags_json": "[\"信用与银行\"]",
-      "shock_level": "low",
-      "sentiment": "positive",
-      "sentiment_score": 0.55,
-      "policy_flag": false,
-      "entities_json": "[]",
-      "first_shown_date": null,
-      "body_text": "MANILA, Philippines — DoubleDragon Corp.’s hospitality unit has begun construction on a 675-room hotel in Melbourne, Australia, with projected unit sales revenue of AU$323.6 million upon full sellout. Nasdaq-listed Hotel101 Global Holdings Corp. held a groundbreaking ceremony on Friday for Hotel101-Melbourne at 540 Flinders Lane in the city’s central business district. READ: Hotel101 strikes deal to",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "信用与银行"
-      ],
-      "entities": [],
-      "detail_points": [],
-      "direct_url": "https://business.inquirer.net/624160/hotel101-starts-work-on-675-room-melbourne-hotel",
-      "related_sources": [
-        {
-          "source_name": "Inquirer Business",
-          "url": "https://business.inquirer.net/624160/hotel101-starts-work-on-675-room-melbourne-hotel"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "1ecccb0d6cbc3f8b"
-      ],
-      "local_image": "images/1ecccb0d6cbc3f8b.webp"
-    },
-    {
-      "id": "b97a4dd00f864d4f",
-      "url": "https://business.inquirer.net/624162/ph-retail-sauce-imports-seen-rising-3-yearly",
-      "source_id": "inquirer_biz",
-      "source_name": "Inquirer Business",
-      "lang": "en",
-      "raw_title": "PH retail sauce imports seen rising 3% yearly",
-      "raw_summary": "MANILA, Philippines — Retail sauce imports in the Philippines are projected to grow by 3 percent annually through 2030, driven by population growth and rising household incomes, according to the United States Department of Agriculture (USDA). In a sauces and condiments market report citing Euromonitor data, the USDA Foreign Agricultural Service noted the inflation-adjusted forecast reflects",
-      "image_url": "https://business.inquirer.net/files/2026/12/condiments-stock-photo.png",
-      "published_at": "2026-12-05T02:02:00+00:00",
-      "fetched_at": "2026-12-05T14:24:02.680518+00:00",
-      "category_hint": "corp_credit",
-      "processed": 1,
-      "processed_mode": "heuristic",
-      "is_relevant": 1,
-      "category": "trade_fdi",
-      "title": "PH retail sauce imports seen rising 3% yearly",
-      "summary": "MANILA, Philippines — Retail sauce imports in the Philippines are projected to grow by 3 percent annually through 2030…",
-      "importance": 3,
-      "tags_json": "[\"通胀/PSA宏观\"]",
-      "shock_level": "low",
-      "sentiment": "positive",
-      "sentiment_score": 0.55,
-      "policy_flag": true,
-      "entities_json": "[\"通胀/PSA宏观\"]",
-      "first_shown_date": null,
-      "body_text": "MANILA, Philippines — Retail sauce imports in the Philippines are projected to grow by 3 percent annually through 2030, driven by population growth and rising household incomes, according to the United States Department of Agriculture (USDA). In a sauces and condiments market report citing Euromonitor data, the USDA Foreign Agricultural Service noted the inflation-adjusted forecast reflects",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "通胀/PSA宏观"
-      ],
-      "entities": [
-        "通胀/PSA宏观"
-      ],
-      "detail_points": [],
-      "direct_url": "https://business.inquirer.net/624162/ph-retail-sauce-imports-seen-rising-3-yearly",
-      "related_sources": [
-        {
-          "source_name": "Inquirer Business",
-          "url": "https://business.inquirer.net/624162/ph-retail-sauce-imports-seen-rising-3-yearly"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "b97a4dd00f864d4f"
-      ],
-      "local_image": "images/b97a4dd00f864d4f.webp"
-    },
-    {
-      "id": "abf455ce5d853ec4",
-      "url": "https://business.inquirer.net/624123/economic-woes-drag-psei-below-5600",
-      "source_id": "inquirer_biz",
-      "source_name": "Inquirer Business",
-      "lang": "en",
-      "raw_title": "Economic woes drag PSEi below 5,600",
-      "raw_summary": "MANILA, Philippines — Local stocks ended the week sharply lower as investors weighed a weaker economic outlook, record government debt and the peso’s decline against the US dollar. The benchmark Philippine Stock Exchange Index (PSEi) dropped 1.74 percent, or 98.20 points, to close at 5,544.68 on Friday. READ: WB slashes 2026 PH growth forecast to 2.5%",
-      "image_url": "https://business.inquirer.net/files/2026/12/PSEI-LND-DEC42026.png",
-      "published_at": "2026-12-04T16:50:49+00:00",
-      "fetched_at": "2026-12-05T14:24:02.680518+00:00",
-      "category_hint": "corp_credit",
-      "processed": 1,
-      "processed_mode": "heuristic",
-      "is_relevant": 1,
-      "category": "macro_market",
-      "title": "Economic woes drag PSEi below 5,600",
-      "summary": "MANILA, Philippines — Local stocks ended the week sharply lower as investors weighed a weaker economic outlook…",
-      "importance": 3,
-      "tags_json": "[\"PSE/菲律宾股市\", \"比索/PHP\"]",
-      "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "policy_flag": false,
-      "entities_json": "[\"PSE/菲律宾股市\", \"比索/PHP\"]",
-      "first_shown_date": null,
-      "body_text": "MANILA, Philippines — Local stocks ended the week sharply lower as investors weighed a weaker economic outlook, record government debt and the peso’s decline against the US dollar. The benchmark Philippine Stock Exchange Index (PSEi) dropped 1.74 percent, or 98.20 points, to close at 5,544.68 on Friday. READ: WB slashes 2026 PH growth forecast to 2.5%",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "PSE/菲律宾股市",
-        "比索/PHP"
-      ],
-      "entities": [
-        "PSE/菲律宾股市",
-        "比索/PHP"
-      ],
-      "detail_points": [],
-      "direct_url": "https://business.inquirer.net/624123/economic-woes-drag-psei-below-5600",
-      "related_sources": [
-        {
-          "source_name": "Inquirer Business",
-          "url": "https://business.inquirer.net/624123/economic-woes-drag-psei-below-5600"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "abf455ce5d853ec4"
-      ],
-      "local_image": "images/abf455ce5d853ec4.webp"
-    },
-    {
-      "id": "61bbf1d9bbbb4e16",
-      "url": "https://www.philstar.com/business/2026/12/05/2574626/maya-launches-mobile-check-deposit-service",
-      "source_id": "philstar_biz",
-      "source_name": "Philstar Business",
-      "lang": "en",
-      "raw_title": "Maya launches mobile check deposit service",
-      "raw_summary": "Digital lender Maya has launched a mobile check deposit service, allowing customers to deposit checks directly into their savings accounts without having to visit a physical bank branch.",
-      "image_url": "https://media.philstar.com/photos/2026/12/04/17_2026-12-04_19-39-15.jpg",
-      "published_at": "2026-12-04T16:00:00+00:00",
+      "raw_title": "Dec. 24 deadline: Who gets 13th month pay in the Philippines — how much, and what to do if your employer doesn't pay",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-04T22:38:00+00:00",
       "fetched_at": "2026-12-05T14:24:02.680518+00:00",
       "category_hint": "trade_fdi",
       "processed": 1,
-      "processed_mode": "heuristic",
+      "processed_mode": "llm",
       "is_relevant": 1,
-      "category": "trade_fdi",
-      "title": "Maya launches mobile check deposit service",
-      "summary": "Digital lender Maya has launched a mobile check deposit service, allowing customers to deposit checks directly into their savings accounts without…",
-      "importance": 3,
-      "tags_json": "[\"贸易与关税\"]",
+      "category": "society",
+      "title": "12月24日截止：菲律宾13个月工资谁可领取",
+      "summary": "菲律宾政府规定12月24日为13个月工资发放截止日期，提醒民众注意。",
+      "importance": 2,
+      "tags_json": "[\"菲律宾政府\", \"13个月工资\"]",
       "shock_level": "low",
       "sentiment": "neutral",
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "policy_flag": true,
-      "entities_json": "[]",
+      "entities_json": "[\"菲律宾政府\", \"13个月工资\"]",
       "first_shown_date": null,
-      "body_text": "MANILA, Philippines — Digital lender Maya has launched a mobile check deposit service, allowing customers to deposit checks directly into their savings accounts without having to visit a physical bank branch.\n\nThe new feature, called Maya Check Deposit, expands the range of traditional banking services available through the platform as the company seeks to make financial transactions more accessible and convenient for Filipinos.\n\nCustomers can deposit checks by endorsing them, taking photos of the front and back of the checks through the Maya app and submitting them for processing.\n\nOnce verified and cleared, the proceeds are credited directly to their Maya Savings accounts.\n\n“Banking should fit into people’s lives, not the other way around. With Maya Check Deposit, customers can deposit eligible checks using their phones and have the proceeds go directly into Maya Savings, where they can start earning higher interest rates,” Maya Group president and Maya Bank co-founder Shailesh Baidwan said.\n\n“It’s another practical step in making digital banking simpler and more useful for our customers,” Baidwan said.\n\nThe service currently supports eligible peso-denominated checks issued by banks in the Philippines. Checks must be current-dated and payable to the Maya account holder.\n\nHowever, deposits remain subject to standard verification procedures, processing cut-off times and clearing requirements, which means customers cannot immediately access the proceeds upon submission.\n\nOnce the checks are cleared, customers can earn interest on the deposited funds, with interest credited daily. They may also transfer the proceeds to their Maya Wallet to pay bills, make purchases or carry out other digital transactions.\n\nThe introduction of mobile check deposits could help reduce the need for branch visits, particularly for individuals who continue to receive payments through checks but primarily manage their finances through digital banking platforms.\n\nThe latest offering complements Maya’s existing financial services, including digital account opening, savings, lending and payments, as the company continues to expand its banking ecosystem.\n\nPhilstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. With your meaningful insights, help shape the stories that can shape the country. Sign up now!",
-      "summary_basis": "fulltext",
+      "body_text": "",
+      "summary_basis": "snippet",
       "detail_zh": "",
       "resolved_url": "",
       "body_zh": "",
       "tags": [
-        "贸易与关税"
-      ],
-      "entities": [],
-      "detail_points": [],
-      "direct_url": "https://www.philstar.com/business/2026/12/05/2574626/maya-launches-mobile-check-deposit-service",
-      "related_sources": [
-        {
-          "source_name": "Philstar Business",
-          "url": "https://www.philstar.com/business/2026/12/05/2574626/maya-launches-mobile-check-deposit-service"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "61bbf1d9bbbb4e16"
-      ],
-      "local_image": "images/61bbf1d9bbbb4e16.jpg"
-    },
-    {
-      "id": "eacb6147ff77a7ea",
-      "url": "https://www.philstar.com/business/2026/12/05/2574627/us-eyes-bigger-share-philippines-sauces-condiments-market",
-      "source_id": "philstar_biz",
-      "source_name": "Philstar Business",
-      "lang": "en",
-      "raw_title": "US eyes bigger share of Philippines sauces, condiments market",
-      "raw_summary": "The United States is seeing expanded market access for its sauces and condiments in the Philippines, creating opportunities for US brands to meet growing demand.",
-      "image_url": "https://media.philstar.com/images/filler/business-logo-filler-thumbnail.jpg",
-      "published_at": "2026-12-04T16:00:00+00:00",
-      "fetched_at": "2026-12-05T14:24:02.680518+00:00",
-      "category_hint": "trade_fdi",
-      "processed": 1,
-      "processed_mode": "heuristic",
-      "is_relevant": 1,
-      "category": "trade_fdi",
-      "title": "US eyes bigger share of Philippines sauces, condiments market",
-      "summary": "The United States is seeing expanded market access for its sauces and condiments in the Philippines…",
-      "importance": 3,
-      "tags_json": "[\"贸易与关税\"]",
-      "shock_level": "low",
-      "sentiment": "positive",
-      "sentiment_score": 0.55,
-      "policy_flag": true,
-      "entities_json": "[]",
-      "first_shown_date": null,
-      "body_text": "MANILA, Philippines — The United States is seeing expanded market access for its sauces and condiments in the Philippines, creating opportunities for US brands to meet growing demand.\n\nIn a report, the US Department of Agriculture (USDA) said that US-based exporters could take advantage of rising demand to expand their access in the Philippine market by introducing products with distinctive flavors through established importers and by investing in brand-building activities.\n\n“A growing population, rising household incomes and strong interest in imported products continue to drive demand,” the international agency added.\n\nIt said that products from countries with free trade agreements with the Philippines accounted for 83 percent of imported sauces and condiments, with the US making up just five percent.\n\nAmong the top sources are countries in the Association of Southeast Asian Nations, as well as China, Japan, Australia and New Zealand.\n\nAccording to the USDA, US exporters can enter the Philippine market either indirectly through US-based trading companies that handle sales and logistics, or directly by partnering with Philippine importers or distributors.\n\nThe USDA added that exporters looking to pursue direct export can sell their products to retailers such as supermarkets, hypermarkets, warehouse clubs and specialty stores or through local importers that distribute goods across these and other market channels.\n\nThe report noted that the best products range from American-Asian fusion flavors and regional US barbecue styles to hot sauces, dry rubs, flavored mayonnaise, dressings and better-for-you sauces.\n\nCiting Trade Data Monitor, the report noted that Philippine imports of sauces and condiments reached $217 million in 2025.\n\nAccording to USDA estimates, imported products made up 40 percent of sales in 2025, with the $217 million import value adjusted upward by roughly 45 percent to account for freight, tariffs, distribution costs and retail markups.\n\nRetail sales of sauces are forecast to grow by about three percent until 2030, the USDA also said, citing a Euromonitor report.\n\nPhilstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. With your meaningful insights, help shape the stories that can shape the country. Sign up now!",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "贸易与关税"
-      ],
-      "entities": [],
-      "detail_points": [],
-      "direct_url": "https://www.philstar.com/business/2026/12/05/2574627/us-eyes-bigger-share-philippines-sauces-condiments-market",
-      "related_sources": [
-        {
-          "source_name": "Philstar Business",
-          "url": "https://www.philstar.com/business/2026/12/05/2574627/us-eyes-bigger-share-philippines-sauces-condiments-market"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "eacb6147ff77a7ea"
-      ],
-      "local_image": "images/eacb6147ff77a7ea.jpg"
-    },
-    {
-      "id": "73e4e9095d07ec18",
-      "url": "https://www.philstar.com/business/2026/12/05/2574628/butter-cookie-tin-can",
-      "source_id": "philstar_biz",
-      "source_name": "Philstar Business",
-      "lang": "en",
-      "raw_title": "The butter cookie tin can",
-      "raw_summary": "Blue Danish butter cookie tins were once a common feature in many Filipino homes.",
-      "image_url": "https://media.philstar.com/images/filler/business-logo-filler-thumbnail.jpg",
-      "published_at": "2026-12-04T16:00:00+00:00",
-      "fetched_at": "2026-12-05T14:24:02.680518+00:00",
-      "category_hint": "trade_fdi",
-      "processed": 1,
-      "processed_mode": "heuristic",
-      "is_relevant": 1,
-      "category": "trade_fdi",
-      "title": "The butter cookie tin can",
-      "summary": "Blue Danish butter cookie tins were once a common feature in many Filipino homes.",
-      "importance": 3,
-      "tags_json": "[\"贸易与关税\"]",
-      "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "policy_flag": true,
-      "entities_json": "[]",
-      "first_shown_date": null,
-      "body_text": "Interestingly, businesses behave in a similar way. The difference is that they call it something more sophisticated: infrastructure. And sometimes, the thing that organizations proudly refer to as institutional memory is just institutional clutter.\n\nSome time ago, Gartner published its selection of the top strategic technology trends for 2027. One of the trends impressed me not because of its technological complexity but because of the significant impact it has on how leaders have to act. Gartner calls them disposable applications. These are software applications that are intentionally created for a particular purpose and are then withdrawn when that purpose has been achieved. Gartner forecasts that by 2029, 80 percent of new applications will be deliberately disposable, with many lasting less than a year.\n\nConsider your organization. How many reports, procedures, committees and programs have expiration dates? Think of the weekly report nobody reads, the committee still meeting long after its problem was solved, or the approval process introduced after one costly mistake that now delays hundreds of employees. And, of course, the project nobody dares to discontinue because its founder is now chairman. Most began with good intentions and served legitimate purposes. But circumstances changed while the activities continued, quietly consuming time, energy and resources.\n\nOrganizations rarely become inefficient overnight. They become inefficient one unnecessary activity at a time. Eventually, employees become so busy maintaining yesterday’s solutions that they have little energy left to create tomorrow’s opportunities.\n\nLeaders talk about innovation and transformation, but genuine progress requires more than introducing new ideas. It also demands the courage to retire outdated ones. What, then, can leaders learn from disposable software? Gartner proposes three practical disciplines.\n\nStart by setting an expiration date for each initiative. Whenever a new committee, program, reporting obligation or procedure is being launched, ask yourself this key question: “How are we going to know that it has achieved its aim?” Set up some measurable objectives and arrange a review. A program that has no review date can end up staying forever in the organizational budget. Unlike houseguests, some programs never pick up on the hint.\n\nNext, develop the discipline of abandonment. Peter Drucker, a management thinker, advised leaders to look at their current activities and consider whether they would undertake them now, given what they know today. If the answer is no, then what is the point of carrying on? Ask your group the following question: “Are we carrying out this activity merely because we have always done so?” The answers may surprise you. It’s possible that eliminating a single unnecessary approval will achieve more than adding three costly productivity tools.\n\nThird, distinguish the value of individuals from the longevity of their projects. People frequently develop a personal attachment to the programs they have created, and stopping an initiative may feel like rejecting the individual. Wise leaders treat these situations with respect. Recognize their contr",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "贸易与关税"
-      ],
-      "entities": [],
-      "detail_points": [],
-      "direct_url": "https://www.philstar.com/business/2026/12/05/2574628/butter-cookie-tin-can",
-      "related_sources": [
-        {
-          "source_name": "Philstar Business",
-          "url": "https://www.philstar.com/business/2026/12/05/2574628/butter-cookie-tin-can"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "73e4e9095d07ec18"
-      ],
-      "local_image": "images/73e4e9095d07ec18.jpg"
-    },
-    {
-      "id": "0a0df4e320afc20f",
-      "url": "https://www.philstar.com/business/2026/12/05/2574630/rlc-reinforces-safety-standards-across-operations",
-      "source_id": "philstar_biz",
-      "source_name": "Philstar Business",
-      "lang": "en",
-      "raw_title": "RLC reinforces safety standards across operations",
-      "raw_summary": "Robinsons Land Corp. (RLC) has reinforced its commitment to integrate environmental responsibility, health and safety into every aspect of its operations.",
-      "image_url": "https://media.philstar.com/images/filler/business-logo-filler-thumbnail.jpg",
-      "published_at": "2026-12-04T16:00:00+00:00",
-      "fetched_at": "2026-12-05T14:24:02.680518+00:00",
-      "category_hint": "trade_fdi",
-      "processed": 1,
-      "processed_mode": "heuristic",
-      "is_relevant": 1,
-      "category": "trade_fdi",
-      "title": "RLC reinforces safety standards across operations",
-      "summary": "Robinsons Land Corp. (RLC) has reinforced its commitment to integrate environmental responsibility…",
-      "importance": 3,
-      "tags_json": "[\"贸易与关税\"]",
-      "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "policy_flag": true,
-      "entities_json": "[]",
-      "first_shown_date": null,
-      "body_text": "MANILA, Philippines — Robinsons Land Corp. (RLC) has reinforced its commitment to integrate environmental responsibility, health and safety into every aspect of its operations.\n\nRLC has launched an environment, health and safety management system (EHSMS), which standardizes hazard identification, risk assessment, regulatory compliance and continuous improvement across business units.\n\nAmong RLC’s targets are zero serious injuries and fatalities, 100 percent regulatory compliance with zero notices of violation, approved risk assessments for all high-risk operations and timely closure of at least 80 percent of high-risk audit findings.\n\nEach RLC site has deputized safety officers and pollution control officers in accordance with the requirements of the Department of Labor and Employment, Department of Environment and Natural Resources and Laguna Lake Development Authority.\n\n“In a world where risks and disruptions can arise without warning, we must always be prepared,” RLC president and CEO Mybelle Aragon-GoBio said.\n\n“Safety is fundamental to the way we do business. It requires the same professionalism, discipline and accountability that we bring to developing and managing our properties,” she said.\n\nRLC leaders have also signed a company-wide EHS commitment, demonstrating their resolve to embed safety, compliance and sustainability across the organization.\n\nRLC said it would continue EHSMS learning sessions year-round, covering workplace safety, fire prevention, environmental compliance and emergency preparedness.\n\nThe company holds a quarterly program that brings third-party contractors together to discuss occupational safety and health practices.\n\nRLC said it aims to embed these practices in daily operations, protect people, strengthen resilience and uphold high professional standards.\n\nPhilstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. With your meaningful insights, help shape the stories that can shape the country. Sign up now!",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "贸易与关税"
-      ],
-      "entities": [],
-      "detail_points": [],
-      "direct_url": "https://www.philstar.com/business/2026/12/05/2574630/rlc-reinforces-safety-standards-across-operations",
-      "related_sources": [
-        {
-          "source_name": "Philstar Business",
-          "url": "https://www.philstar.com/business/2026/12/05/2574630/rlc-reinforces-safety-standards-across-operations"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "0a0df4e320afc20f"
-      ],
-      "local_image": "images/0a0df4e320afc20f.jpg"
-    },
-    {
-      "id": "ba353262f0843f96",
-      "url": "https://www.philstar.com/business/2026/12/05/2574639/stocks-retreat-investors-snub-slower-inflation",
-      "source_id": "philstar_biz",
-      "source_name": "Philstar Business",
-      "lang": "en",
-      "raw_title": "Stocks retreat as investors snub slower inflation",
-      "raw_summary": "The local stock market tumbled despite the country’s inflation easing in November, as macroeconomic concerns continued to weigh on sentiment.",
-      "image_url": "https://media.philstar.com/photos/2026/12/04/2_2026-12-04_19-57-55.jpg",
-      "published_at": "2026-12-04T16:00:00+00:00",
-      "fetched_at": "2026-12-05T14:24:02.680518+00:00",
-      "category_hint": "trade_fdi",
-      "processed": 1,
-      "processed_mode": "heuristic",
-      "is_relevant": 1,
-      "category": "macro_market",
-      "title": "Stocks retreat as investors snub slower inflation",
-      "summary": "The local stock market tumbled despite the country’s inflation easing in November, as macroeconomic concerns continued to weigh on sentiment.",
-      "importance": 3,
-      "tags_json": "[\"通胀/PSA宏观\"]",
-      "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "policy_flag": false,
-      "entities_json": "[\"通胀/PSA宏观\"]",
-      "first_shown_date": null,
-      "body_text": "MANILA, Philippines — The local stock market tumbled despite the country’s inflation easing in November, as macroeconomic concerns continued to weigh on sentiment.\n\nThe bellwether Philippine Stock Exchange index (PSEi) fell by 1.74 percent or 98.20 points, ending the week at 5,544.68.\n\nThe broader All Shares index also finished in the negative territory, shedding 1.46 percent or 45.39 points to 3,073.38.\n\n“The PSEi ended lower following the latest inflation print, which came slightly below market expectations but remained above the BSP’s target range, providing some relief to investors,” Luis Limlingan of Regina Capital said.\n\nThe Philippine Statistics Authority yesterday reported that inflation eased for the first time in three months, slowing to 7.4 percent in November from 7.8 percent in October due to lower food and fuel prices.\n\n“However, market sentiment remained cautious amid concerns over the country’s weakening growth outlook, after the IMF (International Monetary Fund) warned that Philippine GDP (gross domestic product) growth could slow to its weakest non-pandemic pace in 17 years, reflecting persistent economic headwinds,” he said.\n\nPhilstocks Financial Inc. said the peso’s decline to 64 against the dollar also contributed to the decline.\n\n“Finally, investors took a cautious stance while waiting for the US’ November jobs report which could provide clues on the Federal Reserve’s policy outlook,” it said.\n\nPhilistocks Financial said foreigners were net buyers with net inflows at P762.03 million.\n\nAll sectors were in the red, with holding firms taking the biggest hit with a 2.85-percent drop. The industrial and property indexes also lost more than two percent each.\n\nTotal turnover value improved to P8.16 billion from the previous day’s P6.41 billion.\n\nDecliners battered advancers, 116 to 62, while 69 issues were unchanged.\n\nPhilstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. With your meaningful insights, help shape the stories that can shape the country. Sign up now!",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "通胀/PSA宏观"
+        "菲律宾政府",
+        "13个月工资"
       ],
       "entities": [
-        "通胀/PSA宏观"
+        "菲律宾政府",
+        "13个月工资"
       ],
       "detail_points": [],
-      "direct_url": "https://www.philstar.com/business/2026/12/05/2574639/stocks-retreat-investors-snub-slower-inflation",
+      "direct_url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPU3A5a0toaTNib3hvblkyRjZMQmljelIza1BSOXhsc2U2N3B3anNKTW9YanJibzhKbzhtVXl3NzhKcG02VlM1TDVDLTVjY3J5OTdKd0ViQUpLY28tWk4wa0Z1Tmd6aTRlNjRCOWduSUNDaHJCREg2aHBRUHlESE9tLVdMeUVROThsNGRya3BHc0lGQWR0dGNHTGFDekpuUHg5VzFZZkc2OVFxTndINVU0NFR6Q204NHJwemNkeTVmRXE3S1NLd3dsSDBSUi1EdDJ4U29iaDV5cnFMb0dkMVk2c25zUUczWnhMeUwzVmRQcGE4VEYxek1TYmRn0gGPAkFVX3lxTFBlRU9yTG5GclhJUmwyTWVFNnV1V3NDZm1Ub0ppVzVoMDVRS291bThObndFLWI3QVROVElkUFFiNWlqeFZxcS1RdlpfOGVkWE90dHhSLWxIYy1IaGhNWEJPdGZsa2ZNV2V2WnFYRXVYZ29xd3FfcHNzRV84SDZ2Z0RNa0lFQWZ4cGRlTmtaV3B2bUpqOTJOVjdWNzhlMU1jV3NnUktxaUFXV2lxT2t5Zk1PSm9BU001LUs2SV9JUkM4RGhlNk1hUDJRRnJObHNDRXhZV3J6WEpGN0hSSzlvTm9aZUtacTZCMmowa1Izb2sxZWF4SFM4NDdkWXQtNHN4MklnWDhBNVU0Y3VHb284VlE?oc=5",
       "related_sources": [
         {
-          "source_name": "Philstar Business",
-          "url": "https://www.philstar.com/business/2026/12/05/2574639/stocks-retreat-investors-snub-slower-inflation"
+          "source_name": "Gulf News",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPU3A5a0toaTNib3hvblkyRjZMQmljelIza1BSOXhsc2U2N3B3anNKTW9YanJibzhKbzhtVXl3NzhKcG02VlM1TDVDLTVjY3J5OTdKd0ViQUpLY28tWk4wa0Z1Tmd6aTRlNjRCOWduSUNDaHJCREg2aHBRUHlESE9tLVdMeUVROThsNGRya3BHc0lGQWR0dGNHTGFDekpuUHg5VzFZZkc2OVFxTndINVU0NFR6Q204NHJwemNkeTVmRXE3S1NLd3dsSDBSUi1EdDJ4U29iaDV5cnFMb0dkMVk2c25zUUczWnhMeUwzVmRQcGE4VEYxek1TYmRn0gGPAkFVX3lxTFBlRU9yTG5GclhJUmwyTWVFNnV1V3NDZm1Ub0ppVzVoMDVRS291bThObndFLWI3QVROVElkUFFiNWlqeFZxcS1RdlpfOGVkWE90dHhSLWxIYy1IaGhNWEJPdGZsa2ZNV2V2WnFYRXVYZ29xd3FfcHNzRV84SDZ2Z0RNa0lFQWZ4cGRlTmtaV3B2bUpqOTJOVjdWNzhlMU1jV3NnUktxaUFXV2lxT2t5Zk1PSm9BU001LUs2SV9JUkM4RGhlNk1hUDJRRnJObHNDRXhZV3J6WEpGN0hSSzlvTm9aZUtacTZCMmowa1Izb2sxZWF4SFM4NDdkWXQtNHN4MklnWDhBNVU0Y3VHb284VlE?oc=5"
         }
       ],
       "source_count": 1,
       "merged_ids": [
-        "ba353262f0843f96"
+        "1afea77a09500d63"
       ],
-      "local_image": "images/ba353262f0843f96.jpg"
+      "local_image": ""
     }
   ]
 }

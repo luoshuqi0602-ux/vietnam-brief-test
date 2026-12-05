@@ -1,32 +1,30 @@
-# 东帝汶金融实证政经简报 (2026-12-05)
-> 更新时间：2026-12-05 22:27 (UTC+8) | 模式：零密钥直出模式 | 本期精选 7 条（高冲击候选 0 条）
+# 东帝汶国别动态每日简报 (2026-12-05)
+> 更新时间：2026-12-05 23:12 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 5 条（高冲击候选 0 条）
 
-## 1. 制度改革与金融监管（7 条）
+## 2. 经济：发展、产业、财税、金融与贸易（2 条）
 
-1. **Free 30-Day Multiple-Entry e-Visas for 11 ASEAN Nations: India**
-   - 【制度改革与金融监管】来自 Utkarsh Classes 的定向监测线索：涉及 东盟整合/WTO，点击可直达原文核查细节。
-   - 来源：Utkarsh Classes（12-05 16:45） | 情绪：中性 | 主体：东盟整合/WTO | [原文](https://news.google.com/rss/articles/CBMizgFBVV95cUxQM1VpT1RicXpmU1hTOUJOaGRBdWQxSE12WWdPQlk3LTdWb3lqbXBMU0tOMlRYTTFGLXRwWHdleDdBVDBHeXg3UmpHTVRaRzVyS2xCRGRqUG9TeS1QUlJ2cGVJMW9ueURHdkczM2d4RDV2X29FREtMLVZEekZidEtxeEZkOUxGR0xWZVhnMU1Ea3R1Wk82NUphQUl3aVkzbHg1cGI4ejJDc2VLb0xkbnBXeDd0MEN5NG1HWlA2U3VyMVdVV0Y2dkwwMUQxeTAwZw?oc=5)
+1. **夏纳纳总理启动生物燃料项目**
+   - 东帝汶总理夏纳纳启动由Timor Agro Bobibos Energy公司生产的生物燃料项目，该项目利用当地农民种植的作物原料。
+   - 来源：Tatoli 葡文新闻（12-05 18:39） | 情绪：偏多 | 主体：夏纳纳 / 生物燃料 / Timor Agro Bobibos Energy | [原文](https://tatoli.tl/2026/12/05/pm-xanana-lansa-biokombustivel-neebe-produs-husi-hare-kain/)
 
-2. **Timor-Leste’s Court of Appeal President Joins ASEAN Council of Chief Justices**
-   - 【制度改革与金融监管】来自 INDiplomacy 的定向监测线索：涉及 东盟整合/WTO，点击可直达原文核查细节。
-   - 来源：INDiplomacy（12-05 16:24） | 情绪：中性 | 主体：东盟整合/WTO | [原文](https://news.google.com/rss/articles/CBMisgFBVV95cUxQQUhFVnhrckwwUmw5Z0VJSm53NmcwN29ZcmluUmlNZl9JS05rQWVzLUxkcENvanpXcVFNSHFFcWdfM3JZX2FVejZteURwdEhRNm1abHBhSl9EX2txa1hpOHlOYUpjVmV3NzgwcnN0U1h3QnV3MmtOaGlqaEROdnpSb0Q4eVcxdWdob1dfRFVUS21XdmpkOWo4eWlZeUlEUTd1SlJYWU5DU0NHNUUxem9JRnZB?oc=5)
+2. **东帝汶2027年消费税立法通过**
+   - 东帝汶议会通过2027年预算法案，其中包含消费税条款，税率根据不同商品类别有所调整。
+   - 来源：Tatoli 葡文新闻（12-05 14:35） | 情绪：中性 | 主体：东帝汶议会 / 消费税 / 2027年预算法案 | [原文](https://tatoli.tl/2026/12/05/parlamentu-aprova-impostu-seletivu-konsumu-aplikavel-iha-2027/)
 
-3. **From Ramayana to maritime routes, Andaman event celebrates centuries-old India-ASEAN…**
-   - 【制度改革与金融监管】来自 India's News.Net 的定向监测线索：涉及 东盟整合/WTO，点击可直达原文核查细节。
-   - 来源：India's News.Net（12-05 07:32） | 情绪：中性 | 主体：东盟整合/WTO | [原文](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeGZqODZEQmluUGZWVTRFOUhlNVl2SHFSMHp0YVVVU3pBLTdTUUVla1cyM0txUVBMRGVLdHRGUEY1WTRKSUJCVFphbWYzNk1tYU9rT2QxMVBodDNEN0ZBa0JkemZZMjdyNjJqMXZDZkNNVzJFTUdlNHk0cE1renIzSTRLbUcxUXEtTnFXODdCbmhkaTN2OUlRaUk3akdxZ1owN3BnNXVhZ1RfR0pBUkhzQ3h0WjR3b3VMaDRHclpfYnVKa3FRbTJzNkl4cVN0QkxQX0E4ZGJ3?oc=5)
+## 4. 社会：教育、医疗、民生与公共安全（1 条）
 
-4. **South Korea wants expanded transport cooperation with ASEAN**
-   - 【制度改革与金融监管】来自 Daily Tribune 的定向监测线索：涉及 东盟整合/WTO，点击可直达原文核查细节。
-   - 来源：Daily Tribune（12-05 07:05） | 情绪：偏多 | 主体：东盟整合/WTO | [原文](https://news.google.com/rss/articles/CBMimAFBVV95cUxQM1dfNkhROVFaV1YwU3BsOWF3M00xOHBtNGNyZW9qaFUxdnRKSFcyVGNSUGczRkw1eXl0SjVMUTdKN0N5c3A5OE9GaU5xdEd4UFRrMmV2RVp2VDZLdEVjd2tOODRadW5NYUhSRDVuZXUyODN3bmtSeWs3WWYzYXNRMThYMmtjRWtWeGlpWlZUWU9XbTE1NGNwVQ?oc=5)
+1. **夏纳纳总理：医疗服务提供希望与社会健康保障**
+   - 东帝汶总理夏纳纳认为医疗服务提供希望与尊严，保障社会公共健康，特别是对医疗专业人员的贡献。
+   - 来源：Tatoli 葡文新闻（12-05 20:54） | 情绪：偏多 | 主体：夏纳纳 / 医疗服务 / 公共健康 | [原文](https://tatoli.tl/2026/12/05/pm-xanana-servisu-medisina-mak-oferese-esperansa-no-garantia-saude-ba-sosiedade/)
 
-5. **Andaman and Nicobar Islands to explore maritime tourism circuits with ASEAN nations**
-   - 【制度改革与金融监管】来自 India's News.Net 的定向监测线索：涉及 东盟整合/WTO，点击可直达原文核查细节。
-   - 来源：India's News.Net（12-05 04:48） | 情绪：中性 | 主体：东盟整合/WTO | [原文](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaXVMSm5neVg2a3R4X3d6Q2Q0Qkd2NXc3aTNGQVlVa0tXdFVqZEVFWE1OS3FqWlZ2R19rN1A1bVAzZlNtXzljODBpMy1GUmZOYnVWeDk3TVNEYUQtY2lhSVJONHQwTWlTaF9BRFdTcW1mVjh4RFBuMnhnV3JycVBLYXlNUVNaQTMwQVJmT3ZmaW1zWGNNRGREaWlyRFZULXdxVUExaWlfLUUwMGt0SHdfQV9FcWN1VUtraXVDVXJlbjFhUFE?oc=5)
+## 6. 对外外交：国际交往与双多边合作（1 条）
 
-6. **ASEAN-India Conference on Maritime Adventure Tourism Concludes with Grand Presentation…**
-   - 【制度改革与金融监管】来自 Andaman Chronicle 的定向监测线索：涉及 东盟整合/WTO，点击可直达原文核查细节。
-   - 来源：Andaman Chronicle（12-05 03:22） | 情绪：中性 | 主体：东盟整合/WTO | [原文](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcldfTTBhUXBnWjh5bjVKbm5TdkxtbzhvRUlIZWctSk1PMHp1Wkxic0VQa0FkMmRPSlZNVlRlUTlxck0wWkd5MThRMHJ3LVgwRGZoMlVSUTk1MGQ5aklVU0U0alY3VjNLRGNvWmVYTGttR0UyOU9xM3ZWQklHOUR4cjBPLUlCWDFWNkdKdjJQNUs5RC1jMlJndU9hWTBFVGZlZFdBR1hYS3J5UTRjU2Z2bENsZ3BwOFV5bmtlZmdtLVVQa1VOR2h1Zzdnc1NDSVUwUEJ6QnNXbGNoMG44?oc=5)
+1. **东帝汶上诉法院院长加入东盟首席大法官理事会**
+   - 东帝汶上诉法院院长加入东盟首席大法官理事会。
+   - 来源：INDiplomacy（12-05 16:24） | 情绪：偏多 | 主体：东帝汶上诉法院院长 / 东盟首席大法官理事会 | [原文](https://news.google.com/rss/articles/CBMisgFBVV95cUxQQUhFVnhrckwwUmw5Z0VJSm53NmcwN29ZcmluUmlNZl9JS05rQWVzLUxkcENvanpXcVFNSHFFcWdfM3JZX2FVejZteURwdEhRNm1abHBhSl9EX2txa1hpOHlOYUpjVmV3NzgwcnN0U1h3QnV3MmtOaGlqaEROdnpSb0Q4eVcxdWdob1dfRFVUS21XdmpkOWo4eWlZeUlEUTd1SlJYWU5DU0NHNUUxem9JRnZB?oc=5)
 
-7. **ASEAN Maps Regional Regulations for Cross-Border Payments**
-   - 【制度改革与金融监管】来自 PaymentsJournal 的定向监测线索：涉及 东盟整合/WTO，点击可直达原文核查细节。
-   - 来源：PaymentsJournal（12-05 02:38） | 情绪：中性 | 主体：东盟整合/WTO | [原文](https://news.google.com/rss/articles/CBMimgFBVV95cUxOb2FJLVlBZ1pYZmo0U2JGbExjUU1ack9tRnlUdGhNUG5WQlNDem5KQzhNcW1JSHR2cW9hdUNrNEY0OWtkdEJpTjJNbEUyMGVOQVkxa2JzeDlJa3BadTBxd0hHc1NKUGRJYjV2Qm5HOVlsTVo3QXdock5odVMwVlR5a3N4N1RMSmdTU0d1VE0yTW16bHdhYzk1ZVZn0gGaAUFVX3lxTE5vYUktWUFnWlhmajRTYkZsTGNRTVpyT21GeVR0aE1QblZCU0N6bkpDOE1xbUlIdHZxb2F1Q2s0RjQ5a2R0QmlOMk1sRTIwZU5BWTFrYnN4OUlrcFp1MHF3SEdzU0pQZEliNXZCbkc5WWxNWjdBd2hyTmh1UzBWVHlrc3g3VExKZ1NTR3VUTTJNbXpsd2FjOTVlVmc?oc=5)
+## 7. 军事：国防建设与防务安全（1 条）
+
+1. **东帝汶陆战队成立24周年庆典**
+   - 东帝汶陆战队在周六举行成立24周年庆典，纪念独立战争中陆战队的贡献。
+   - 来源：Tatoli 葡文新闻（12-05 12:26） | 情绪：偏多 | 主体：东帝汶陆战队 / 成立24周年庆典 / 独立战争 | [原文](https://tatoli.tl/2026/12/05/f-fdtl-selebra-aniversariu-komponente-terrestre-ba-da-xxiv/)
