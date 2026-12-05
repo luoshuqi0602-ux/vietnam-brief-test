@@ -1,8 +1,9 @@
-"""金融实证版渲染层：输出 4 份标准化成果
-1) output/index.html         —— FT/经济学人智库晨报风图文看板（上图下文卡片 / 左图右文列表 / 极简早报）
-2) output/events_dataset.csv —— 可直接导入 Stata / Python / Excel 的纵向实证事件底表（UTF-8 BOM）
-3) output/briefing.md        —— 5 维分类 Markdown 周报/日报
-4) output/news.json          —— 结构化 JSON 数据
+"""金融实证版渲染层：输出 5 份标准化成果
+1) output/index.html          —— FT/经济学人智库晨报风图文看板（上图下文卡片 / 左图右文列表 / 极简早报）
+2) output/briefing_latest.pdf —— 严格单页 A4 极简早报 PDF（同步存档至 output/archive/YYYY-MM-DD.pdf）
+3) output/events_dataset.csv  —— 可直接导入 Stata / Python / Excel 的纵向实证事件底表（UTF-8 BOM）
+4) output/briefing.md         —— 5 维分类 Markdown 周报/日报
+5) output/news.json           —— 结构化 JSON 数据
 """
 
 from __future__ import annotations
@@ -11,11 +12,14 @@ import csv
 import html
 import io
 import json
+import os
+import shutil
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any, Dict, List, Optional
 
 from config import CATEGORIES, CATEGORY_ORDER, COUNTRY_CONFIG, PROJECT_ROOT
+from pdf_exporter import export_html_to_pdf, render_onepage_pdf_html
 
 try:
     APP_VERSION = (PROJECT_ROOT / "VERSION").read_text(encoding="utf-8").strip()
@@ -160,6 +164,8 @@ def render_html(
     fx: Optional[Dict[str, Any]] = None,
     link_prefix: str = "",
     snapshot_label: str = "",
+    pdf_href: str = "",
+    pdf_download_name: str = "",
 ) -> str:
     dt_cn = generated_at.astimezone(TZ_CN)
     weekday_cn = _WEEKDAYS_CN[dt_cn.weekday()]
@@ -201,6 +207,19 @@ def render_html(
         if snapshot_label
         else ""
     )
+
+    pdf_label = "下载当期 PDF" if snapshot_label else "下载今日 PDF"
+    if pdf_href:
+        dl_attr = f' download="{html.escape(pdf_download_name)}"' if pdf_download_name else " download"
+        pdf_btn_html = (
+            f'<a class="util-btn util-btn-accent" href="{html.escape(pdf_href)}"{dl_attr} '
+            f'title="下载单页 A4 极简早报 PDF（与极简早报一致）">⬇ {pdf_label}</a>'
+        )
+    else:
+        pdf_btn_html = (
+            f'<a class="util-btn util-btn-accent" href="{link_prefix}briefing_print.html" '
+            f'target="_blank" rel="noopener noreferrer" title="打开单页 A4 打印版（可在浏览器另存为 PDF）">⬇ {pdf_label}</a>'
+        )
 
     cat_counts = {c: sum(1 for a in articles if a.get("category") == c) for c in CATEGORY_ORDER}
     tab_buttons = [f'<button class="sec-tab active" data-cat="all" type="button">全部 <span class="tab-cnt">{len(articles)}</span></button>']
@@ -1621,10 +1640,11 @@ def render_html(
         <span>更新于 {time_hm_cn} (UTC+8)</span>
       </div>
       <div class="util-actions">
+        {pdf_btn_html}
         <a class="util-btn" href="{link_prefix}archive/index.html">往期存档</a>
         <button class="util-btn" id="copyMdBtn" type="button">复制简报</button>
         <button class="util-btn" id="downloadCsvBtn" type="button">导出底表 CSV</button>
-        <button class="util-btn util-btn-accent" id="refreshBtn" type="button">立即刷新</button>
+        <button class="util-btn" id="refreshBtn" type="button">立即刷新</button>
         <button class="util-btn" id="themeToggleBtn" type="button" aria-label="切换深浅色主题">☾ 深色</button>
       </div>
     </div>
@@ -2079,6 +2099,9 @@ def render_html(
       document.getElementById("readerModal").classList.remove("open");
       document.body.style.overflow = "";
       currentReaderId = null;
+      if (location.hash && location.hash.startsWith("#read-")) {{
+        try {{ history.replaceState(null, "", location.pathname + location.search); }} catch (e) {{}}
+      }}
     }}
 
     function stepReader(delta) {{
@@ -2262,7 +2285,16 @@ def render_html(
     document.getElementById("sourceStatus").textContent =
       "监测信源：" + SOURCES.map((s) => `${{s.name}}(${{s.error ? "异常" : s.count + "条"}})`).join(" · ");
 
+    function openFromHash() {{
+      if (location.hash && location.hash.startsWith("#read-")) {{
+        const aid = decodeURIComponent(location.hash.slice(6));
+        if (aid && ARTICLES.some((a) => a.id === aid)) openReader(aid);
+      }}
+    }}
+    window.addEventListener("hashchange", openFromHash);
+
     render();
+    openFromHash();
   </script>
 </body>
 </html>
@@ -2279,13 +2311,30 @@ def render_fx_csv(series: List[Dict[str, Any]]) -> str:
 
 
 def render_archive_index(entries: List[Dict[str, Any]]) -> str:
-    rows = "\n".join(
-        f'<a class="row" href="{html.escape(e["file"])}">'
-        f'<span class="d">{html.escape(e["date"])}</span>'
-        f'<span class="m">精选 {e["count"]} 条 · ⚡ 高冲击 {e["high"]} 条</span>'
-        f'<span class="go">阅读本期 →</span></a>'
-        for e in entries
-    ) or '<p class="empty">暂无历史存档，系统每日定时自动生成一期。</p>'
+    row_items = []
+    for e in entries:
+        date_esc = html.escape(e["date"])
+        file_esc = html.escape(e["file"])
+        pdf_file = e.get("pdf") or ""
+        pdf_link = (
+            f'<a class="pdf-btn" href="{html.escape(pdf_file)}" download="越南政经简报_{date_esc}.pdf" '
+            f'title="下载 {date_esc} 单页 A4 极简早报 PDF">⬇ 下载 PDF</a>'
+            if pdf_file
+            else ""
+        )
+        row_items.append(
+            f'<div class="row">'
+            f'<a class="row-main" href="{file_esc}">'
+            f'<span class="d">{date_esc}</span>'
+            f'<span class="m">精选 {e["count"]} 条 · ⚡ 高冲击 {e["high"]} 条</span>'
+            f"</a>"
+            f'<div class="row-actions">'
+            f"{pdf_link}"
+            f'<a class="go" href="{file_esc}">阅读本期 →</a>'
+            f"</div>"
+            f"</div>"
+        )
+    rows = "\n".join(row_items) or '<p class="empty">暂无历史存档，系统每日定时自动生成一期。</p>'
     return f"""<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
@@ -2341,15 +2390,32 @@ def render_archive_index(entries: List[Dict[str, Any]]) -> str:
     .list {{ display: flex; flex-direction: column; }}
     .row {{
       display: flex; align-items: center; justify-content: space-between; gap: 14px;
-      padding: 15px 16px; text-decoration: none; color: inherit;
+      padding: 13px 16px; color: inherit;
       background: var(--surface); border: 1px solid var(--rule); border-radius: 10px; margin-bottom: 10px;
       transition: border-color 0.15s ease, transform 0.15s ease;
     }}
     .row:hover {{ border-color: var(--accent); transform: translateY(-1px); }}
-    .d {{ font-family: var(--font-serif); font-weight: 700; font-size: 17px; font-variant-numeric: tabular-nums; }}
+    .row-main {{
+      display: flex; align-items: center; gap: 14px; flex: 1; min-width: 0;
+      text-decoration: none; color: inherit;
+    }}
+    .d {{ font-family: var(--font-serif); font-weight: 700; font-size: 17px; font-variant-numeric: tabular-nums; flex-shrink: 0; }}
     .m {{ color: var(--ink-muted); font-size: 13px; flex: 1; font-variant-numeric: tabular-nums; }}
-    .go {{ color: var(--accent); font-size: 13px; font-weight: 600; }}
+    .row-actions {{ display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; }}
+    .pdf-btn {{
+      border: 1px solid var(--accent); color: var(--accent); border-radius: 6px;
+      padding: 3px 9px; font-size: 12px; font-weight: 600; text-decoration: none;
+      transition: background 0.15s ease, color 0.15s ease;
+    }}
+    .pdf-btn:hover {{ background: var(--accent); color: #fff; }}
+    .go {{ color: var(--accent); font-size: 13px; font-weight: 600; text-decoration: none; }}
+    .go:hover {{ text-decoration: underline; }}
     .empty {{ color: var(--ink-muted); text-align: center; padding: 40px 0; }}
+    @media (max-width: 600px) {{
+      .row {{ flex-wrap: wrap; gap: 8px; }}
+      .row-main {{ flex-basis: 100%; }}
+      .row-actions {{ width: 100%; justify-content: flex-end; }}
+    }}
   </style>
 </head>
 <body>
@@ -2378,15 +2444,35 @@ def write_outputs(
     llm_model: str,
     fx: Optional[Dict[str, Any]] = None,
     fx_series: Optional[List[Dict[str, Any]]] = None,
-) -> Dict[str, Path]:
+    site_url: Optional[str] = None,
+) -> Dict[str, Optional[Path]]:
     output_dir.mkdir(parents=True, exist_ok=True)
     archive_dir = output_dir / "archive"
     archive_dir.mkdir(parents=True, exist_ok=True)
 
     now = datetime.now(timezone.utc)
     dt_cn = now.astimezone(TZ_CN)
+    day = dt_cn.strftime("%Y-%m-%d")
     mode_label = f"AI 实证提炼 ({llm_model})" if llm_enabled else "零密钥直出模式"
+    eff_site_url = (site_url if site_url is not None else os.environ.get("SITE_URL", "")).strip()
 
+    # 1. 先生成单页 A4 极简早报 HTML 并导出 PDF（含每日存档副本）
+    print_html_path = output_dir / "briefing_print.html"
+    latest_pdf_path = output_dir / "briefing_latest.pdf"
+    archive_pdf_path = archive_dir / f"{day}.pdf"
+    print_html_text = render_onepage_pdf_html(
+        articles,
+        generated_at=now,
+        fx=fx,
+        site_url=eff_site_url,
+        issue_date=day,
+    )
+    print_html_path.write_text(print_html_text, encoding="utf-8")
+    pdf_ok = export_html_to_pdf(print_html_path, latest_pdf_path)
+    if pdf_ok:
+        shutil.copy2(latest_pdf_path, archive_pdf_path)
+
+    pdf_dl_name = f"越南政经简报_{day}.pdf"
     md_text = render_markdown(articles, generated_at=now, mode_label=mode_label)
     csv_text = render_csv(all_archive_events)
     common = dict(
@@ -2398,7 +2484,14 @@ def write_outputs(
         csv_text=csv_text,
         fx=fx,
     )
-    html_text = render_html(articles, source_report, link_prefix="", **common)
+    html_text = render_html(
+        articles,
+        source_report,
+        link_prefix="",
+        pdf_href="briefing_latest.pdf" if pdf_ok else "",
+        pdf_download_name=pdf_dl_name,
+        **common,
+    )
 
     html_path = output_dir / "index.html"
     md_path = output_dir / "briefing.md"
@@ -2420,6 +2513,7 @@ def write_outputs(
                 "fx": fx or {},
                 "curated_count": len(articles),
                 "archive_count": len(all_archive_events),
+                "pdf": "briefing_latest.pdf" if pdf_ok else "",
                 "articles": articles,
             },
             ensure_ascii=False,
@@ -2428,9 +2522,16 @@ def write_outputs(
         encoding="utf-8",
     )
 
-    # 每日存档：archive/YYYY-MM-DD.html + .md，同日多次运行以最后一次为准
-    day = dt_cn.strftime("%Y-%m-%d")
-    snapshot_html = render_html(articles, source_report, link_prefix="../", snapshot_label=day, **common)
+    # 每日存档：archive/YYYY-MM-DD.html + .md + .pdf，同日多次运行以最后一次为准
+    snapshot_html = render_html(
+        articles,
+        source_report,
+        link_prefix="../",
+        snapshot_label=day,
+        pdf_href=f"{day}.pdf" if pdf_ok else "",
+        pdf_download_name=pdf_dl_name,
+        **common,
+    )
     (archive_dir / f"{day}.html").write_text(snapshot_html, encoding="utf-8")
     (archive_dir / f"{day}.md").write_text(md_text, encoding="utf-8")
 
@@ -2439,14 +2540,35 @@ def write_outputs(
         meta = json.loads(meta_path.read_text(encoding="utf-8")) if meta_path.exists() else {}
     except json.JSONDecodeError:
         meta = {}
-    meta[day] = {"count": len(articles), "high": sum(1 for a in articles if a.get("shock_level") == "high")}
+    day_meta: Dict[str, Any] = {
+        "count": len(articles),
+        "high": sum(1 for a in articles if a.get("shock_level") == "high"),
+    }
+    if pdf_ok or archive_pdf_path.exists():
+        day_meta["pdf"] = f"{day}.pdf"
+    meta[day] = day_meta
     meta_path.write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
 
     entries = [
-        {"date": d, "file": f"{d}.html", "count": v.get("count", 0), "high": v.get("high", 0)}
+        {
+            "date": d,
+            "file": f"{d}.html",
+            "pdf": f"{d}.pdf" if (archive_dir / f"{d}.pdf").exists() else "",
+            "count": v.get("count", 0),
+            "high": v.get("high", 0),
+        }
         for d, v in sorted(meta.items(), reverse=True)
         if (archive_dir / f"{d}.html").exists()
     ]
     (archive_dir / "index.html").write_text(render_archive_index(entries), encoding="utf-8")
 
-    return {"html": html_path, "md": md_path, "csv": csv_path, "fx": fx_path, "json": json_path, "archive": archive_dir}
+    return {
+        "html": html_path,
+        "md": md_path,
+        "csv": csv_path,
+        "fx": fx_path,
+        "json": json_path,
+        "archive": archive_dir,
+        "print_html": print_html_path,
+        "pdf": latest_pdf_path if pdf_ok else None,
+    }

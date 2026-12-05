@@ -240,6 +240,11 @@ def _fetch_single_source(
     try:
         raw_bytes, _ = _http_get(source.url, timeout=12)
         text = raw_bytes.decode("utf-8", errors="replace")
+        # Bing News 并发偶发返回 HTML 限流页而非 RSS XML，短暂退避后重试一次
+        if "<rss" not in text[:400].lower() and "<feed" not in text[:400].lower():
+            time.sleep(1.5)
+            raw_bytes, _ = _http_get(source.url, timeout=12)
+            text = raw_bytes.decode("utf-8", errors="replace")
         text = re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f]", "", text)
         root = ET.fromstring(text.encode("utf-8"))
     except Exception as e:

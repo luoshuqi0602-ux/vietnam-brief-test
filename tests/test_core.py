@@ -16,6 +16,7 @@ sys.path.insert(0, str(ROOT / "app"))
 
 import config  # noqa: E402
 import fetcher  # noqa: E402
+import pdf_exporter  # noqa: E402
 import renderer  # noqa: E402
 import summarizer  # noqa: E402
 from storage import NewsStore  # noqa: E402
@@ -169,6 +170,19 @@ class FetcherTests(unittest.TestCase):
         # en.baochinhphu.vn 使用 US 日期格式，应按越南时区 UTC+7 换算为 UTC
         iso_en = fetcher._parse_pubdate("12/2/2026 9:05:00 AM", "https://en.baochinhphu.vn/plain.htm")
         self.assertTrue(iso_en.startswith("2026-12-02T02:05:00"), iso_en)
+
+    def test_bing_html_throttle_retries_once(self):
+        side_effects = [
+            (b"<!DOCTYPE html><html><body>Rate limited</body></html>", "text/html"),
+            (BING_SAMPLE, "application/rss+xml"),
+        ]
+        with mock.patch.object(fetcher, "_http_get", side_effect=side_effects) as m_get, \
+             mock.patch.object(fetcher.time, "sleep") as m_sleep:
+            _, items, err = fetcher._fetch_single_source(self._source(kind="bing_news", strict=True))
+        self.assertIsNone(err)
+        self.assertEqual(len(items), 1)
+        self.assertEqual(m_get.call_count, 2)
+        self.assertEqual(m_sleep.call_count, 1)
 
 
 class SummarizerTests(unittest.TestCase):
@@ -336,8 +350,14 @@ class EndToEndOfflineTests(unittest.TestCase):
             self.assertIn("rel-src", html_text)
             self.assertIn("Bloomberg", html_text)
             self.assertIn("新浪财经", html_text)
+            self.assertIn("下载今日 PDF", html_text)
+            self.assertIn("openFromHash", html_text)
             archive_html = (tmp / "out" / "archive" / "index.html").read_text(encoding="utf-8")
             self.assertIn("往期简报存档", archive_html)
+            if paths.get("pdf"):
+                self.assertTrue(paths["pdf"].exists())
+                self.assertIn("briefing_latest.pdf", html_text)
+                self.assertIn("下载 PDF", archive_html)
             self.assertIn("event_date", paths["csv"].read_text(encoding="utf-8-sig").splitlines()[0])
 
             ok = runmod.evaluate_health(source_report=[{"name": "a", "count": 3, "error": None}], curated=curated,
@@ -346,6 +366,79 @@ class EndToEndOfflineTests(unittest.TestCase):
             bad = runmod.evaluate_health(source_report=[{"name": "a", "count": 0, "error": "timeout"}], curated=[],
                                          llm_enabled=False, pending_count=0, ai_done=0, fx_ok=False)
             self.assertEqual(bad["level"], "failed")
+
+
+class PdfExporterTests(unittest.TestCase):
+    def _sample_articles(self, count: int):
+        cats = list(config.CATEGORY_ORDER)
+        out = []
+        for i in range(count):
+            cat = cats[i % len(cats)]
+            out.append(
+                {
+                    "id": f"art{i:02d}",
+                    "category": cat,
+                    "title": f"越南央行与财政部联合推出第{i + 1}号资本市场与信贷增长新规（2026年实施）",
+                    "summary": f"越南监管机构发布第{i + 1}项政策配套措施，明确银行信贷配额、企业债信息披露与外资持股上限改革时间表，影响胡志明市交易所估值定价。",
+                    "source_name": "VnExpress 财经" if i % 2 == 0 else "Reuters",
+                    "source_count": 2 if i % 5 == 0 else 1,
+                    "published_at": "2026-12-05T02:15:00+00:00",
+                    "shock_level": "high" if i < 3 else "medium",
+                    "sentiment": "positive" if i % 3 == 0 else ("negative" if i % 3 == 1 else "neutral"),
+                    "entities": ["SBV", "HOSE", "Vietcombank"],
+                    "url": f"https://example.com/news/{i}",
+                    "direct_url": f"https://example.com/news/{i}",
+                }
+            )
+        return out
+
+    def test_render_onepage_pdf_html_tiers(self):
+        now = datetime(2026, 12, 5, 4, 0, 0, tzinfo=timezone.utc)
+        fx = {"items": [{"code": "USD", "sell": 26280.0, "chg_pct": -0.27}, {"code": "CNY", "sell": 3974.1, "chg_pct": -0.42}]}
+        h0 = pdf_exporter.render_onepage_pdf_html([], generated_at=now, fx=fx, site_url="https://ex.github.io/vb", issue_date="2026-12-05")
+        self.assertIn("tier-empty", h0)
+
+        h6 = pdf_exporter.render_onepage_pdf_html(
+            self._sample_articles(6), generated_at=now, fx=fx, site_url="https://ex.github.io/vb/", issue_date="2026-12-05"
+        )
+        self.assertIn("tier-spacious", h6)
+        self.assertIn("col-single", h6)
+        self.assertIn("https://ex.github.io/vb/archive/2026-12-05.html#read-art00", h6)
+        self.assertIn("USD/VND", h6)
+
+        h24 = pdf_exporter.render_onepage_pdf_html(
+            self._sample_articles(24), generated_at=now, fx=fx, site_url="https://ex.github.io/vb/", issue_date="2026-12-05"
+        )
+        self.assertIn("tier-dense", h24)
+        self.assertIn("col-two", h24)
+        self.assertIn(">24<", h24)
+
+    def test_count_pdf_pages_handles_page_vs_pages(self):
+        fake = b"%PDF-1.4\n1 0 obj << /Type /Pages /Kids [2 0 R] /Count 1 >> endobj\n2 0 obj << /Type /Page /Parent 1 0 R >> endobj\n"
+        self.assertEqual(pdf_exporter.count_pdf_pages(fake), 1)
+        self.assertEqual(pdf_exporter.count_pdf_pages(b"not a pdf"), 0)
+
+    def test_export_real_24_item_pdf_is_strictly_one_page(self):
+        if not pdf_exporter.find_browser_binary():
+            self.skipTest("当前环境未安装 Chrome/Chromium，跳过真实 PDF 导出验证")
+        now = datetime(2026, 12, 5, 4, 0, 0, tzinfo=timezone.utc)
+        fx = {"items": [{"code": "USD", "sell": 26280.0, "chg_pct": -0.27}, {"code": "CNY", "sell": 3974.1, "chg_pct": -0.42}]}
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_path = Path(tmp)
+            html_file = tmp_path / "briefing_print.html"
+            pdf_file = tmp_path / "briefing_24.pdf"
+            html_file.write_text(
+                pdf_exporter.render_onepage_pdf_html(
+                    self._sample_articles(24), generated_at=now, fx=fx, site_url="https://ex.github.io/vb/", issue_date="2026-12-05"
+                ),
+                encoding="utf-8",
+            )
+            ok = pdf_exporter.export_html_to_pdf(html_file, pdf_file)
+            self.assertTrue(ok, "Chrome Headless 应成功导出单页 PDF")
+            pdf_bytes = pdf_file.read_bytes()
+            self.assertTrue(pdf_bytes.startswith(b"%PDF"))
+            self.assertGreater(len(pdf_bytes), 5000)
+            self.assertEqual(pdf_exporter.count_pdf_pages(pdf_bytes), 1, "24 条极简早报 PDF 必须严格控制在 1 页内")
 
 
 if __name__ == "__main__":

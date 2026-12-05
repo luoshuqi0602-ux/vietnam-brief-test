@@ -230,6 +230,10 @@ def run_pipeline(*, limit: int = 24, include_vi: bool = False, notify: bool = Fa
         print(f"      -> 实证底表 : {paths['csv']}（累计 {len(all_events)} 条）")
         print(f"      -> 汇率序列 : {paths['fx']}")
         print(f"      -> 往期存档 : {paths['archive']}")
+        if paths.get("pdf"):
+            print(f"      -> 单页PDF  : {paths['pdf']}")
+        else:
+            print(f"      -> 打印版   : {paths['print_html']}（未检测到 Chrome/Chromium，暂未导出 PDF）")
 
         shown_ids = [mid for a in curated for mid in (a.get("merged_ids") or [a["id"]])]
         store.mark_shown(shown_ids, issue_date)

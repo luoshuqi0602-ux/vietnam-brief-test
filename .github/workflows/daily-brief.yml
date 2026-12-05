@@ -34,10 +34,15 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: 安装中文字体（用于导出单页 A4 PDF 简报）
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --no-install-recommends fonts-noto-cjk
+
       - name: 自检（离线测试 + 配置校验）
         run: python -m unittest discover -s tests
 
-      - name: 抓取新闻、AI 中文提炼、生成网页并推送
+      - name: 抓取新闻、AI 中文提炼、生成网页与单页 PDF
         env:
           SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
           # ---- 免费/低成本 AI 接口（任选其一填入 GitHub Secrets 即可自动开启全中文提炼）----
