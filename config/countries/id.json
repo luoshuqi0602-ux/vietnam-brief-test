@@ -1,0 +1,290 @@
+{
+  "_readme": "印度尼西亚金融实证政经简报配置文件。信源均经连通性实测，可直接在 GitHub 网页编辑。",
+  "site": {
+    "code": "id",
+    "flag": "🇮🇩",
+    "title": "印尼金融实证政经简报",
+    "title_en": "INDONESIA EMPIRICAL FINANCE BRIEF",
+    "subtitle": "面向金融实证研究的印尼央行货币政策、镍矿下游化、主权基金 Danantara 与资本市场追踪",
+    "country_zh": "印尼",
+    "country_en": "Indonesia",
+    "currency": "IDR",
+    "fx_quote_mode": "per_base",
+    "fx_source_label": "OpenER 汇价",
+    "tz_offset": 7,
+    "update_time_label": "每日 08:30 / 12:00 / 18:00 自动更新",
+    "footer_note": "仅供内部研究参考 · 新闻内容与配图版权归原媒体所有"
+  },
+  "display": {
+    "cards_per_issue": 24,
+    "push_top_n": 8
+  },
+  "ai": {
+    "default_gemini_model": "gemini-flash-latest",
+    "max_items_per_run": 160
+  },
+  "filters": {
+    "extra_noise_keywords": ["bali tourism", "volcano eruption photo", "football league", "badminton", "selebritis", "resep"],
+    "blocked_publishers": []
+  },
+  "empirical": {
+    "country_keywords": [
+      "indonesia", "indonesian", "jakarta", "surabaya", "bandung", "nusantara", "ikn", "sulawesi", "kalimantan", "java",
+      "rupiah", "idr", "idx", "ihsg", "jkse", "bank indonesia", "ojk", "lps", "danantara", "kemenkeu",
+      "prabowo", "subianto", "sri mulyani", "perry warjiyo", "gibran", "dpr",
+      "bri", "bca", "bank mandiri", "bni", "telkom", "pertamina", "pln", "antam", "vale indonesia",
+      "goto", "astra", "barito", "prajogo", "salim", "lippo", "waskita", "wijaya karya", "garuda",
+      "nickel", "palm oil", "b40", "b50", "cpo", "downstream", "hilirisasi",
+      "印尼", "印度尼西亚", "雅加达", "印尼盾", "卢比", "普拉博沃", "努山塔拉", "印尼央行", "镍矿"
+    ],
+    "extra_category_keywords": {
+      "policy_reg": ["bank indonesia", "bi-rate", "bi rate", "ojk", "danantara", "omnibus", "vat", "ppn", "dhe", "export proceeds", "b40", "b50", "mining quota", "rkab", "印尼央行", "金融监管局", "出口外汇留存"],
+      "political_gov": ["prabowo", "subianto", "gibran", "dpr", "kpk", "kejagung", "attorney general", "cabinet", "ikn", "nusantara", "bumn", "普拉博沃", "内阁", "反贪委", "迁都"],
+      "trade_fdi": ["nickel", "palm oil", "cpo", "bauxite", "copper", "smelter", "ev battery", "catl", "byd", "downstream", "hilirisasi", "freeport", "镍", "棕榈油", "下游化", "冶炼厂", "宁德时代"],
+      "macro_market": ["rupiah", "idr", "ihsg", "idx", "jkse", "bps", "sbn", "srbi", "fx reserves", "foreign reserves", "fiscal deficit", "印尼盾", "雅加达综指", "国债收益率"],
+      "corp_credit": ["bri", "bca", "mandiri", "bni", "pertamina", "pln", "waskita", "wika", "sritex", "goto", "barito", "lippo", "meikarta", "bumn debt", "国有建筑商", "纺织破产"]
+    },
+    "entity_patterns": [
+      ["BI/印尼央行", ["bank indonesia", "bi-rate", "bi rate", "perry warjiyo", "srbi", "印尼央行"]],
+      ["OJK/印尼金管局", ["ojk", "financial services authority", "印尼金管局"]],
+      ["Danantara主权基金", ["danantara", "主权基金"]],
+      ["普拉博沃政府", ["prabowo", "subianto", "nusantara", "ikn", "普拉博沃"]],
+      ["财政部/预算", ["ministry of finance", "kemenkeu", "fiscal deficit", "sbn", "印尼财政部"]],
+      ["印尼盾/IDR", ["rupiah", "idr", "印尼盾", "卢比"]],
+      ["IDX/印尼股市", ["idx", "ihsg", "jkse", "jakarta composite", "印尼股市", "雅加达综指"]],
+      ["镍矿/资源下游化", ["nickel", "smelter", "hilirisasi", "downstream", "bauxite", "palm oil", "镍矿", "棕榈油"]],
+      ["国有大行(BRI/Mandiri/BCA)", ["bank rakyat", "bri", "bank mandiri", "bca", "bni", "曼迪里"]],
+      ["Pertamina/PLN能源国企", ["pertamina", "pln", "freeport", "antam"]],
+      ["美印关税/贸易", ["tariff", "ustr", "trade deal", "export ban", "关税"]],
+      ["评级机构/外资", ["moody", "fitch", "s&p", "msci", "jpmorgan", "goldman", "穆迪", "惠誉", "标普"]]
+    ],
+    "glossary": "- Jakarta / Nusantara (IKN): 雅加达 / 努山塔拉（印尼新首都）\n- Prabowo Subianto: 普拉博沃·苏比安托（印尼总统）\n- Bank Indonesia (BI) / BI-Rate / SRBI: 印尼央行 / 基准利率 / 印尼央行盾币证券（外汇干预与流动性工具）\n- OJK (Otoritas Jasa Keuangan): 印尼金融服务管理局\n- Danantara (Daya Anagata Nusantara): 印尼新设主权财富与国企投资管理基金\n- IDX / IHSG (JKSE): 印尼证券交易所 / 雅加达综合指数\n- BPS (Badan Pusat Statistik): 印尼中央统计局\n- Hilirisasi (Downstreaming) / RKAB: 矿产下游化政策 / 采矿工作计划与配额\n- DHE (Devisa Hasil Ekspor): 自然资源出口外汇强制留存规定\n- BUMN / BRI / Bank Mandiri / BCA / BNI / Pertamina / PLN: 印尼国企及核心上市银行与能源巨头\n- SBN (Surat Berharga Negara): 印尼政府主权债券",
+    "stop_words": ["indonesia", "indonesian", "jakarta", "印尼", "印度尼西亚"],
+    "tier1_publishers": ["Antara News EN", "CNBC Indonesia", "Tempo Bisnis", "The Jakarta Post", "Jakarta Globe"],
+    "prompt_scope_hints": "重点覆盖：印尼央行 BI-Rate 利率与盾币干预（SRBI）、OJK 资本市场与银行业监管、Danantara 主权基金与国企重组、财政赤字与税改、镍矿/棕榈油出口限制与下游化（Hilirisasi）、美印关税与中资新能源 FDI、雅加达股市（IHSG）外资流向及基建国企债务风险。"
+  },
+  "sources": [
+    {
+      "id": "bing_official",
+      "name": "印尼官方机构（BI/OJK/财政部/BPS）",
+      "enabled": true,
+      "type": "bing_news",
+      "query": "Indonesia (\"Bank Indonesia\" OR OJK OR \"Ministry of Finance\" OR Danantara OR \"Indonesia Stock Exchange\" OR BPS)",
+      "lang": "en",
+      "category_hint": "policy_reg",
+      "priority": 5,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "bing_policy",
+      "name": "监管与货币政策（Bing）",
+      "enabled": true,
+      "type": "bing_news",
+      "query": "Indonesia (\"interest rate\" OR \"central bank\" OR regulation OR tax OR VAT OR \"export proceeds\" OR mining OR \"palm oil\" OR decree)",
+      "lang": "en",
+      "category_hint": "policy_reg",
+      "priority": 5,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "bing_trade",
+      "name": "资源下游化与关税FDI（Bing）",
+      "enabled": true,
+      "type": "bing_news",
+      "query": "Indonesia (tariff OR nickel OR \"palm oil\" OR FDI OR smelter OR \"EV battery\" OR \"trade deal\" OR export OR \"supply chain\")",
+      "lang": "en",
+      "category_hint": "trade_fdi",
+      "priority": 5,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "bing_macro",
+      "name": "宏观与印尼盾市场（Bing）",
+      "enabled": true,
+      "type": "bing_news",
+      "query": "Indonesia (GDP OR inflation OR CPI OR rupiah OR \"fiscal deficit\" OR bond OR IHSG OR MSCI OR Moody OR Fitch OR \"foreign outflow\")",
+      "lang": "en",
+      "category_hint": "macro_market",
+      "priority": 4,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "bing_politics",
+      "name": "政局、反腐与国企（Bing）",
+      "enabled": true,
+      "type": "bing_news",
+      "query": "Indonesia (Prabowo OR cabinet OR corruption OR KPK OR \"state-owned\" OR Danantara OR Nusantara OR parliament OR reshuffle)",
+      "lang": "en",
+      "category_hint": "political_gov",
+      "priority": 4,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "bing_credit",
+      "name": "银行与公司信用（Bing）",
+      "enabled": true,
+      "type": "bing_news",
+      "query": "Indonesia (\"Bank Rakyat\" OR \"Bank Mandiri\" OR BCA OR Pertamina OR default OR debt OR \"corporate bond\" OR bankruptcy OR NPL)",
+      "lang": "en",
+      "category_hint": "corp_credit",
+      "priority": 4,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "gnews_en_intl",
+      "name": "国际外媒印尼政经",
+      "enabled": true,
+      "type": "google_news",
+      "query": "Indonesia (economy OR rupiah OR Prabowo OR Danantara OR nickel OR bank OR tariff) (site:reuters.com OR site:bloomberg.com OR site:asia.nikkei.com OR site:ft.com OR site:scmp.com) when:1d",
+      "region": "en-US",
+      "lang": "en",
+      "category_hint": "mixed",
+      "priority": 5,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "gnews_en_policy",
+      "name": "印尼央行与监管线索",
+      "enabled": true,
+      "type": "google_news",
+      "query": "Indonesia (\"Bank Indonesia\" OR OJK OR Danantara OR \"interest rate\" OR \"fiscal deficit\" OR tax OR regulation) when:1d",
+      "region": "en-US",
+      "lang": "en",
+      "category_hint": "policy_reg",
+      "priority": 5,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "gnews_en_trade",
+      "name": "印尼矿产关税与FDI",
+      "enabled": true,
+      "type": "google_news",
+      "query": "Indonesia (tariff OR nickel OR \"palm oil\" OR FDI OR smelter OR \"trade deal\" OR semiconductor OR EV) when:1d",
+      "region": "en-US",
+      "lang": "en",
+      "category_hint": "trade_fdi",
+      "priority": 5,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "gnews_en_politics",
+      "name": "印尼政局与治理观察",
+      "enabled": true,
+      "type": "google_news",
+      "query": "Indonesia (Prabowo OR corruption OR KPK OR reshuffle OR SOE OR Nusantara OR parliament OR reform) when:1d",
+      "region": "en-US",
+      "lang": "en",
+      "category_hint": "political_gov",
+      "priority": 4,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "gnews_en_credit",
+      "name": "印尼银行与信用风险",
+      "enabled": true,
+      "type": "google_news",
+      "query": "Indonesia (\"corporate bond\" OR default OR debt OR BRI OR Mandiri OR BCA OR Pertamina OR Sritex OR banking) when:1d",
+      "region": "en-US",
+      "lang": "en",
+      "category_hint": "corp_credit",
+      "priority": 4,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "gnews_zh_finance",
+      "name": "中文印尼政经快讯",
+      "enabled": true,
+      "type": "google_news",
+      "query": "(印尼 OR 印度尼西亚) (央行 OR 利率 OR 印尼盾 OR 股市 OR 评级 OR 外资 OR 关税 OR 镍矿 OR 普拉博沃 OR 债) when:1d",
+      "region": "zh-CN",
+      "lang": "zh",
+      "category_hint": "mixed",
+      "priority": 4,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "antara_en",
+      "name": "安塔拉通讯社（英文）",
+      "enabled": true,
+      "type": "rss",
+      "url": "https://en.antaranews.com/rss/news.xml",
+      "lang": "en",
+      "category_hint": "mixed",
+      "priority": 4,
+      "country_keyword_filter": false,
+      "requires_ai": false
+    },
+    {
+      "id": "cnbc_id_market",
+      "name": "CNBC Indonesia 市场",
+      "enabled": true,
+      "type": "rss",
+      "url": "https://www.cnbcindonesia.com/market/rss",
+      "lang": "id",
+      "category_hint": "macro_market",
+      "priority": 4,
+      "country_keyword_filter": false,
+      "requires_ai": true
+    },
+    {
+      "id": "cnbc_id_news",
+      "name": "CNBC Indonesia 政经",
+      "enabled": true,
+      "type": "rss",
+      "url": "https://www.cnbcindonesia.com/news/rss",
+      "lang": "id",
+      "category_hint": "policy_reg",
+      "priority": 4,
+      "country_keyword_filter": false,
+      "requires_ai": true
+    },
+    {
+      "id": "antara_id_eko",
+      "name": "Antara 印尼语经济",
+      "enabled": true,
+      "type": "rss",
+      "url": "https://www.antaranews.com/rss/ekonomi.xml",
+      "lang": "id",
+      "category_hint": "trade_fdi",
+      "priority": 3,
+      "country_keyword_filter": false,
+      "requires_ai": true
+    },
+    {
+      "id": "antara_id_pol",
+      "name": "Antara 印尼语政治",
+      "enabled": true,
+      "type": "rss",
+      "url": "https://www.antaranews.com/rss/politik.xml",
+      "lang": "id",
+      "category_hint": "political_gov",
+      "priority": 3,
+      "country_keyword_filter": false,
+      "requires_ai": true
+    },
+    {
+      "id": "tempo_id_bisnis",
+      "name": "Tempo 印尼语商业",
+      "enabled": true,
+      "type": "rss",
+      "url": "https://rss.tempo.co/bisnis",
+      "lang": "id",
+      "category_hint": "corp_credit",
+      "priority": 3,
+      "country_keyword_filter": false,
+      "requires_ai": true
+    }
+  ]
+}

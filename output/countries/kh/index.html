@@ -1,0 +1,2361 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="柬埔寨简报" />
+  <meta name="theme-color" content="#FBF8F3" />
+  <title>柬埔寨金融实证政经简报 · CAMBODIA EMPIRICAL FINANCE BRIEF</title>
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("vb_theme");
+        if (saved === "dark" || (!saved && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <style>
+    :root {
+      --bg: #FBF8F3;
+      --bg-glass: rgba(251, 248, 243, 0.92);
+      --surface: #FFFFFF;
+      --surface-warm: #F3EDE2;
+      --surface-subtle: #F7F3EB;
+      --ink: #121417;
+      --ink-body: #373D47;
+      --ink-muted: #6E7683;
+      --rule: #E6DFD3;
+      --rule-strong: #121417;
+      --accent: #990F3D;
+      --accent-hover: #7A0B30;
+      --accent-soft: rgba(153, 15, 61, 0.08);
+      --up: #0D6B4B;
+      --down: #A61B29;
+      --radius: 10px;
+      --shadow-card: 0 1px 2px rgba(18, 20, 23, 0.04);
+      --shadow-hover: 0 8px 24px rgba(18, 20, 23, 0.08);
+      --font-serif: "Songti SC", "STSong", "Noto Serif SC", "Source Han Serif SC", Georgia, "Times New Roman", serif;
+      --font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Inter", system-ui, sans-serif;
+    }
+
+    [data-theme="dark"] {
+      --bg: #0F1216;
+      --bg-glass: rgba(15, 18, 22, 0.92);
+      --surface: #171B21;
+      --surface-warm: #1D232C;
+      --surface-subtle: #1B2028;
+      --ink: #F3F4F6;
+      --ink-body: #C5CBD6;
+      --ink-muted: #8A93A2;
+      --rule: #262E3B;
+      --rule-strong: #E5E7EB;
+      --accent: #E85D85;
+      --accent-hover: #F27A9B;
+      --accent-soft: rgba(232, 93, 133, 0.14);
+      --up: #34D399;
+      --down: #F87171;
+      --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.28);
+      --shadow-hover: 0 10px 28px rgba(0, 0, 0, 0.42);
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    a { color: inherit; }
+
+    .tabular { font-variant-numeric: tabular-nums; }
+
+    /* ---- 1. 顶部单行汇率与状态行情条 ---- */
+    .market-ribbon {
+      background: var(--surface-warm);
+      border-bottom: 1px solid var(--rule);
+      font-size: 12px;
+      color: var(--ink-body);
+    }
+
+    .market-ribbon-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 7px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 36px;
+    }
+
+    .tk-track {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      white-space: nowrap;
+      flex: 1;
+    }
+
+    .tk-track::-webkit-scrollbar { display: none; }
+
+    .tk-label {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .tk-sep { color: var(--rule); opacity: 0.9; }
+
+    .tk-item {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 5px;
+      font-variant-numeric: tabular-nums;
+      flex-shrink: 0;
+    }
+
+    .tk-code { font-weight: 600; color: var(--ink-muted); font-size: 11.5px; }
+    .tk-val { font-weight: 700; color: var(--ink); }
+    .tk-chg { font-weight: 600; font-size: 11px; }
+    .tk-chg.up { color: var(--down); }
+    .tk-chg.down { color: var(--up); }
+    .tk-chg.flat { color: var(--ink-muted); }
+
+    .tk-csv {
+      margin-left: 4px;
+      font-size: 11.5px;
+      color: var(--ink-muted);
+      text-decoration: none;
+      border-bottom: 1px dotted var(--ink-muted);
+      flex-shrink: 0;
+    }
+
+    .tk-csv:hover { color: var(--accent); border-color: var(--accent); }
+
+    .ribbon-stats {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      white-space: nowrap;
+      color: var(--ink-muted);
+      font-size: 11.5px;
+      font-variant-numeric: tabular-nums;
+      flex-shrink: 0;
+    }
+
+    .ribbon-stats strong { color: var(--ink); font-weight: 650; }
+    .ribbon-stats .accent-num { color: var(--accent); }
+
+    /* ---- 2. FT / 经济学人经典报头 ---- */
+    .masthead {
+      max-width: 1240px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 14px 24px 0;
+    }
+
+    .masthead-util {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding-bottom: 12px;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+    }
+
+    .edition-date {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .live-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--up);
+      display: inline-block;
+    }
+
+    .util-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .util-btn {
+      appearance: none;
+      background: transparent;
+      border: 1px solid var(--rule);
+      color: var(--ink-body);
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+    }
+
+    .util-btn:hover {
+      border-color: var(--ink);
+      color: var(--ink);
+      background: var(--surface);
+    }
+
+    .util-btn-accent {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .util-btn-accent:hover {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+
+    .util-btn:disabled { opacity: 0.55; cursor: wait; }
+
+    .masthead-title-block {
+      border-top: 2px solid var(--rule-strong);
+      border-bottom: 1px solid var(--rule);
+      position: relative;
+      padding: 18px 0 16px;
+      text-align: center;
+    }
+
+    .masthead-title-block::before {
+      content: "";
+      position: absolute;
+      top: 3px;
+      left: 0;
+      right: 0;
+      height: 1px;
+      background: var(--rule);
+    }
+
+    .brand-eyebrow {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    .brand-title {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: clamp(26px, 3.2vw, 36px);
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      line-height: 1.2;
+      color: var(--ink);
+    }
+
+    .brand-sub {
+      margin: 7px 0 0;
+      font-size: 13.5px;
+      color: var(--ink-muted);
+      letter-spacing: 0.01em;
+    }
+
+    /* ---- 3. 吸顶板块导航与筛选栏 ---- */
+    .section-nav-wrap {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--bg-glass);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .section-nav {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      min-height: 48px;
+    }
+
+    .sec-tabs {
+      display: flex;
+      align-items: stretch;
+      gap: 4px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+
+    .sec-tabs::-webkit-scrollbar { display: none; }
+
+    .sec-tab {
+      appearance: none;
+      border: none;
+      border-bottom: 2px solid transparent;
+      background: transparent;
+      color: var(--ink-muted);
+      padding: 12px 10px 10px;
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .sec-tab:hover { color: var(--ink); }
+
+    .sec-tab.active {
+      color: var(--ink);
+      border-bottom-color: var(--accent);
+    }
+
+    .tab-cnt {
+      font-size: 11.5px;
+      font-weight: 500;
+      color: var(--ink-muted);
+      margin-left: 2px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .nav-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .shock-toggle {
+      appearance: none;
+      border: 1px solid var(--rule);
+      background: transparent;
+      color: var(--ink-body);
+      padding: 5px 10px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.15s ease;
+    }
+
+    .shock-toggle:hover { border-color: var(--accent); color: var(--accent); }
+    .shock-toggle.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+
+    .search-box {
+      width: 175px;
+      border: 1px solid var(--rule);
+      background: var(--surface);
+      color: var(--ink);
+      border-radius: 6px;
+      padding: 5px 10px;
+      font-size: 12.5px;
+      outline: none;
+      transition: border-color 0.15s ease, width 0.2s ease;
+    }
+
+    .search-box:focus { border-color: var(--ink); width: 215px; }
+    .search-box::placeholder { color: var(--ink-muted); }
+
+    .view-switch {
+      display: inline-flex;
+      border: 1px solid var(--rule);
+      border-radius: 6px;
+      overflow: hidden;
+      background: var(--surface);
+    }
+
+    .view-btn {
+      appearance: none;
+      border: none;
+      background: transparent;
+      color: var(--ink-muted);
+      padding: 5px 9px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .view-btn + .view-btn { border-left: 1px solid var(--rule); }
+    .view-btn:hover { color: var(--ink); }
+    .view-btn.active { background: var(--ink); color: var(--bg); }
+
+    /* ---- 主体容器 ---- */
+    .container {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 24px 24px 64px;
+    }
+
+    .snapshot-banner {
+      background: var(--surface-warm);
+      border-left: 3px solid var(--accent);
+      padding: 10px 14px;
+      margin-bottom: 20px;
+      font-size: 13px;
+      color: var(--ink-body);
+    }
+
+    .snapshot-banner a { color: var(--accent); font-weight: 600; text-decoration: none; }
+
+    /* ---- 4. 头版焦点 + 今日速览 (World in Brief) ---- */
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+      gap: 28px;
+      padding-bottom: 32px;
+      margin-bottom: 32px;
+      border-bottom: 1px solid var(--rule);
+      align-items: stretch;
+    }
+
+    .lead-card {
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-card);
+      transition: box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+
+    .lead-card:hover {
+      box-shadow: var(--shadow-hover);
+      border-color: var(--ink-muted);
+    }
+
+    .lead-media-link {
+      position: relative;
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      overflow: hidden;
+      background: var(--surface-warm);
+      text-decoration: none;
+    }
+
+    .lead-media-link img,
+    .story-media-link img,
+    .split-media-link img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+
+    .lead-card:hover .lead-media-link img,
+    .story-card:hover .story-media-link img,
+    .split-card:hover .split-media-link img {
+      transform: scale(1.028);
+    }
+
+    .lead-body {
+      padding: 20px 22px 18px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .lead-title {
+      margin: 6px 0 10px;
+      font-family: var(--font-serif);
+      font-size: clamp(20px, 2.1vw, 25px);
+      font-weight: 700;
+      line-height: 1.35;
+      color: var(--ink);
+    }
+
+    .lead-title a { text-decoration: none; }
+    .lead-title a:hover { color: var(--accent); }
+
+    .lead-summary {
+      margin: 0;
+      font-size: 14.5px;
+      line-height: 1.68;
+      color: var(--ink-body);
+    }
+
+    /* 右侧：今日速览 · WORLD IN BRIEF */
+    .brief-panel {
+      background: var(--surface-warm);
+      border-top: 3px solid var(--accent);
+      border-radius: 0 0 var(--radius) var(--radius);
+      padding: 20px 22px 18px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brief-panel-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      padding-bottom: 12px;
+      margin-bottom: 4px;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .brief-panel-title {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--ink);
+      letter-spacing: 0.02em;
+    }
+
+    .brief-panel-kicker {
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .brief-panel-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      justify-content: space-between;
+    }
+
+    .wib-item {
+      display: grid;
+      grid-template-columns: 28px 1fr;
+      gap: 10px;
+      padding: 13px 0;
+      border-bottom: 1px solid var(--rule);
+      align-items: start;
+    }
+
+    .wib-item:last-child { border-bottom: none; padding-bottom: 2px; }
+
+    .wib-num {
+      font-family: var(--font-serif);
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--accent);
+      line-height: 1.35;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .wib-kicker {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11.5px;
+      color: var(--ink-muted);
+      margin-bottom: 3px;
+    }
+
+    .wib-headline {
+      margin: 0 0 4px;
+      font-size: 15px;
+      font-weight: 650;
+      line-height: 1.42;
+      color: var(--ink);
+    }
+
+    .wib-headline a { text-decoration: none; }
+    .wib-headline a:hover { color: var(--accent); }
+
+    .wib-snippet {
+      margin: 0;
+      font-size: 12.5px;
+      line-height: 1.5;
+      color: var(--ink-body);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    /* ---- 5. 分板块标题（杂志视图） ---- */
+    .cat-section { margin-bottom: 38px; }
+    .cat-section:last-child { margin-bottom: 0; }
+
+    .section-head {
+      border-top: 2px solid var(--rule-strong);
+      padding-top: 12px;
+      margin-bottom: 18px;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .section-head-left {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .section-title {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--ink);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .section-kicker {
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+
+    .section-desc {
+      font-size: 12.5px;
+      color: var(--ink-muted);
+    }
+
+    /* ---- 6. 现代「上图下文」卡片（Perplexity / Apple News / 财新） ---- */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .story-card {
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-card);
+      transition: transform 0.18s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+
+    .story-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-hover);
+      border-color: var(--ink-muted);
+    }
+
+    .story-media-link {
+      position: relative;
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      background: var(--surface-warm);
+      text-decoration: none;
+    }
+
+    .media-shock-tag {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: rgba(153, 15, 61, 0.9);
+      color: #fff;
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      padding: 2px 8px;
+      border-radius: 4px;
+      backdrop-filter: blur(4px);
+    }
+
+    /* 无图快讯：自然纯文字报刊排版（彻底去除突兀大黑块占位） */
+    .story-card.text-only {
+      background: linear-gradient(180deg, var(--surface) 0%, var(--surface-subtle) 100%);
+    }
+
+    .story-card.text-only .story-content {
+      padding: 20px 20px 16px;
+    }
+
+    .story-card.text-only .story-title {
+      font-family: var(--font-serif);
+      font-size: 18.5px;
+      line-height: 1.44;
+      -webkit-line-clamp: 3;
+      margin-bottom: 10px;
+    }
+
+    .story-card.text-only .story-summary {
+      font-size: 14px;
+      line-height: 1.7;
+      -webkit-line-clamp: 6;
+    }
+
+    .text-only-kicker {
+      font-size: 10.5px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .split-card.no-media {
+      grid-template-columns: 1fr;
+    }
+
+    .read-inline-btn {
+      appearance: none;
+      border: 1px solid var(--rule);
+      background: var(--surface-warm);
+      color: var(--ink);
+      padding: 2px 8px;
+      border-radius: 5px;
+      font-size: 11.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+    }
+
+    .read-inline-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .ext-link {
+      color: var(--ink-muted);
+      text-decoration: none;
+      font-size: 11.5px;
+      font-weight: 500;
+    }
+
+    .ext-link:hover { color: var(--accent); }
+
+    .clickable-trigger { cursor: pointer; }
+
+    .story-content {
+      padding: 15px 17px 14px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .kicker-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12px;
+      color: var(--ink-muted);
+      margin-bottom: 6px;
+    }
+
+    .kicker-left {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .cat-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      flex-shrink: 0;
+      display: inline-block;
+    }
+
+    .cat-name {
+      font-weight: 650;
+      color: var(--ink-body);
+    }
+
+    .kicker-right {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+      font-size: 11.5px;
+      font-weight: 600;
+    }
+
+    .shock-txt { color: var(--accent); }
+    .sent-pos { color: var(--up); }
+    .sent-neg { color: var(--down); }
+
+    .story-title {
+      margin: 0 0 8px;
+      font-size: 16.5px;
+      font-weight: 650;
+      line-height: 1.42;
+      color: var(--ink);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .story-title a { text-decoration: none; }
+    .story-title a:hover { color: var(--accent); }
+
+    .story-summary {
+      margin: 0;
+      font-size: 13.5px;
+      line-height: 1.62;
+      color: var(--ink-body);
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .story-footer {
+      padding-top: 10px;
+      border-top: 1px solid var(--rule);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      font-size: 11.5px;
+      color: var(--ink-muted);
+    }
+
+    .meta-tags {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .entity-txt { color: var(--ink-muted); }
+    .basis-txt { color: var(--up); font-weight: 600; }
+
+    .sources-links {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      flex-wrap: wrap;
+    }
+
+    .multi-label {
+      color: var(--ink-body);
+      font-weight: 600;
+    }
+
+    .rel-src {
+      color: var(--ink-body);
+      text-decoration: none;
+      padding: 1px 6px;
+      border-radius: 4px;
+      background: var(--surface-warm);
+      border: 1px solid var(--rule);
+      font-size: 11px;
+      transition: border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .rel-src:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .read-more {
+      color: var(--ink-body);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .read-more:hover { color: var(--accent); }
+
+    /* ---- 7. 左图右文列表视图 (Split View) ---- */
+    .split-list {
+      max-width: 940px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .split-card {
+      display: grid;
+      grid-template-columns: 220px minmax(0, 1fr);
+      gap: 20px;
+      padding: 20px 0;
+      border-bottom: 1px solid var(--rule);
+      align-items: start;
+    }
+
+    .split-card:first-child { padding-top: 4px; }
+
+    .split-media-link {
+      position: relative;
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      border-radius: 8px;
+      overflow: hidden;
+      background: var(--surface-warm);
+      border: 1px solid var(--rule);
+      text-decoration: none;
+    }
+
+    .split-body {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      min-width: 0;
+    }
+
+    .split-title {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 650;
+      line-height: 1.38;
+      color: var(--ink);
+    }
+
+    .split-title a { text-decoration: none; }
+    .split-title a:hover { color: var(--accent); }
+
+    .split-summary {
+      margin: 2px 0 4px;
+      font-size: 14px;
+      line-height: 1.62;
+      color: var(--ink-body);
+    }
+
+    .split-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      font-size: 12px;
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }
+
+    /* ---- 8. 极简早报视图 (Economist World in Brief / Readhub 扫读模式) ---- */
+    .brief-stream {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-top: 3px solid var(--rule-strong);
+      border-radius: 0 0 var(--radius) var(--radius);
+      padding: 8px 28px 16px;
+    }
+
+    .brief-entry {
+      display: grid;
+      grid-template-columns: 38px minmax(0, 1fr);
+      gap: 12px;
+      padding: 16px 0;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .brief-entry:last-child { border-bottom: none; }
+
+    .brief-idx {
+      font-family: var(--font-serif);
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--accent);
+      line-height: 1.35;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .brief-entry-title {
+      margin: 2px 0 6px;
+      font-size: 16.5px;
+      font-weight: 650;
+      line-height: 1.42;
+      color: var(--ink);
+    }
+
+    .brief-entry-title a { text-decoration: none; }
+    .brief-entry-title a:hover { color: var(--accent); }
+
+    .brief-entry-sum {
+      margin: 0 0 8px;
+      font-size: 14px;
+      line-height: 1.64;
+      color: var(--ink-body);
+    }
+
+    /* ---- 空状态 & 页脚 ---- */
+    .empty-state {
+      background: var(--surface);
+      border: 1px dashed var(--rule);
+      border-radius: var(--radius);
+      padding: 48px 20px;
+      text-align: center;
+      color: var(--ink-muted);
+      font-size: 14px;
+    }
+
+    .page-footer {
+      margin-top: 48px;
+      padding-top: 18px;
+      border-top: 2px solid var(--rule-strong);
+      font-size: 12px;
+      color: var(--ink-muted);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .footer-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .footer-sources {
+      font-size: 11.5px;
+      line-height: 1.65;
+      color: var(--ink-muted);
+      opacity: 0.9;
+    }
+
+    /* ---- 9. 免梯子站内精读阅读抽屉 (Reader Modal) ---- */
+    .reader-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 900;
+      background: rgba(15, 18, 22, 0.56);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .reader-backdrop.open { display: flex; }
+
+    .reader-sheet {
+      width: 100%;
+      max-width: 740px;
+      max-height: 88vh;
+      background: var(--bg);
+      color: var(--ink);
+      border: 1px solid var(--rule);
+      border-radius: 14px;
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.34);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    .reader-head {
+      padding: 13px 20px;
+      background: var(--surface);
+      border-bottom: 1px solid var(--rule);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .reader-head-meta {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .reader-head-actions {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .reader-scroll {
+      padding: 24px 28px 28px;
+      overflow-y: auto;
+      flex: 1;
+    }
+
+    .reader-title {
+      margin: 0 0 8px;
+      font-family: var(--font-serif);
+      font-size: clamp(21px, 2.5vw, 27px);
+      font-weight: 700;
+      line-height: 1.35;
+      color: var(--ink);
+    }
+
+    .reader-raw-title {
+      margin: 0 0 18px;
+      font-size: 13.5px;
+      line-height: 1.5;
+      color: var(--ink-muted);
+    }
+
+    .reader-photo {
+      width: 100%;
+      max-height: 360px;
+      object-fit: cover;
+      border-radius: 10px;
+      border: 1px solid var(--rule);
+      margin-bottom: 20px;
+      display: block;
+    }
+
+    .reader-brief-box {
+      background: var(--surface-warm);
+      border-left: 3px solid var(--accent);
+      border-radius: 0 8px 8px 0;
+      padding: 16px 18px;
+      margin-bottom: 22px;
+    }
+
+    .reader-box-label {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .reader-lead-sum {
+      margin: 0 0 10px;
+      font-size: 15px;
+      font-weight: 600;
+      line-height: 1.65;
+      color: var(--ink);
+    }
+
+    .reader-points {
+      margin: 8px 0 0;
+      padding-left: 18px;
+      color: var(--ink-body);
+      font-size: 14px;
+      line-height: 1.72;
+    }
+
+    .reader-points li { margin-bottom: 6px; }
+    .reader-points li:last-child { margin-bottom: 0; }
+
+    .reader-orig-section {
+      border-top: 1px solid var(--rule);
+      padding-top: 18px;
+    }
+
+    .reader-sec-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+
+    .reader-orig-title {
+      margin: 0;
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: var(--ink-muted);
+    }
+
+    .reader-lang-tabs {
+      display: inline-flex;
+      border: 1px solid var(--rule);
+      border-radius: 6px;
+      overflow: hidden;
+      background: var(--surface);
+    }
+
+    .reader-lang-btn {
+      appearance: none;
+      border: none;
+      background: transparent;
+      color: var(--ink-muted);
+      padding: 4px 10px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .reader-lang-btn + .reader-lang-btn { border-left: 1px solid var(--rule); }
+    .reader-lang-btn:hover { color: var(--ink); }
+    .reader-lang-btn.active { background: var(--accent); color: #fff; }
+
+    .reader-zh-para {
+      margin: 0 0 15px;
+      font-size: 15.5px;
+      line-height: 1.85;
+      color: var(--ink);
+    }
+
+    .reader-orig-para {
+      margin: 0 0 13px;
+      font-size: 14.5px;
+      line-height: 1.78;
+      color: var(--ink-body);
+    }
+
+    .reader-bi-block {
+      margin-bottom: 16px;
+      padding-bottom: 14px;
+      border-bottom: 1px dashed var(--rule);
+    }
+
+    .reader-bi-block:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+
+    .reader-bi-zh {
+      margin: 0 0 6px;
+      font-size: 15px;
+      line-height: 1.78;
+      color: var(--ink);
+    }
+
+    .reader-bi-orig {
+      margin: 0;
+      font-size: 13px;
+      line-height: 1.66;
+      color: var(--ink-muted);
+    }
+
+    .reader-orig-empty {
+      font-size: 13.5px;
+      color: var(--ink-muted);
+      font-style: italic;
+    }
+
+    .reader-foot {
+      padding: 12px 20px;
+      background: var(--surface);
+      border-top: 1px solid var(--rule);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      flex-shrink: 0;
+    }
+
+    .reader-ext-group {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      font-size: 12.5px;
+    }
+
+    .toast {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      background: var(--ink);
+      color: var(--bg);
+      padding: 10px 16px;
+      border-radius: 8px;
+      font-size: 13px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.22);
+      opacity: 0;
+      transform: translateY(8px);
+      pointer-events: none;
+      transition: all 0.2s ease;
+      z-index: 999;
+    }
+
+    .toast.show { opacity: 1; transform: translateY(0); }
+
+    /* ---- 响应式适配 ---- */
+    @media (max-width: 1040px) {
+      .cards-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .hero-grid { grid-template-columns: 1fr; gap: 20px; }
+      .ribbon-stats { display: none; }
+    }
+
+    @media (max-width: 720px) {
+      .market-ribbon-inner, .masthead, .section-nav, .container { padding-left: 16px; padding-right: 16px; }
+      .section-nav { flex-direction: column; align-items: stretch; padding-top: 4px; padding-bottom: 10px; gap: 8px; }
+      .nav-controls { justify-content: space-between; flex-wrap: wrap; }
+      .search-box { flex: 1; min-width: 130px; width: auto; }
+      .search-box:focus { width: auto; }
+      .cards-grid { grid-template-columns: 1fr; gap: 16px; }
+      .split-card { grid-template-columns: 1fr; gap: 12px; }
+      .brief-stream { padding: 6px 16px 12px; }
+      .masthead-util { font-size: 12px; }
+      .reader-backdrop { padding: 0; align-items: flex-end; }
+      .reader-sheet { max-height: 92vh; border-radius: 14px 14px 0 0; }
+      .reader-scroll { padding: 18px 18px 24px; }
+    }
+
+    /* ---- 左侧东盟 11 国导航栏（FT / EIU 报刊终端风）---- */
+    .site-shell {
+      display: flex;
+      min-height: 100vh;
+      align-items: stretch;
+    }
+
+    .site-main {
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .site-main > .market-ribbon,
+    .site-main > .section-nav-wrap,
+    .site-main > .container,
+    .site-main > .masthead {
+      width: 100%;
+    }
+
+    .country-sidebar {
+      width: 224px;
+      flex: 0 0 224px;
+      position: sticky;
+      top: 0;
+      height: 100vh;
+      overflow-y: auto;
+      background: var(--surface-subtle, #F5EFE4);
+      border-right: 1px solid var(--rule);
+      padding: 14px 10px 16px;
+      display: flex;
+      flex-direction: column;
+      z-index: 70;
+      scrollbar-width: thin;
+    }
+
+    [data-theme="dark"] .country-sidebar {
+      background: #12161C;
+    }
+
+    .sb-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 2px 6px 12px;
+      border-bottom: 1px solid var(--rule);
+      margin-bottom: 10px;
+    }
+
+    .sb-eyebrow {
+      font-size: 9.5px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      line-height: 1.2;
+    }
+
+    .sb-brand {
+      margin: 3px 0 0;
+      font-family: var(--font-serif);
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--ink);
+      letter-spacing: 0.03em;
+      line-height: 1.25;
+    }
+
+    .sb-close-btn {
+      display: none;
+      appearance: none;
+      border: 1px solid var(--rule);
+      background: var(--surface);
+      color: var(--ink-body);
+      width: 28px;
+      height: 28px;
+      border-radius: 6px;
+      font-size: 13px;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .sb-group-label {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      padding: 10px 8px 5px;
+    }
+
+    .sb-nav {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      flex: 1;
+    }
+
+    .sb-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 7px 9px;
+      border-radius: 7px;
+      text-decoration: none;
+      color: var(--ink-body);
+      font-size: 13px;
+      font-weight: 500;
+      border: 1px solid transparent;
+      border-left: 3px solid transparent;
+      transition: background 0.14s ease, color 0.14s ease, border-color 0.14s ease;
+    }
+
+    .sb-item:hover {
+      background: var(--surface);
+      color: var(--ink);
+      border-color: var(--rule);
+      border-left-color: var(--rule-strong);
+    }
+
+    .sb-item.active {
+      background: var(--surface);
+      color: var(--accent);
+      font-weight: 700;
+      border-color: var(--rule);
+      border-left: 3px solid var(--accent);
+      box-shadow: 0 1px 2px rgba(18, 20, 23, 0.05);
+    }
+
+    .sb-item.sb-overview {
+      margin-bottom: 2px;
+      font-weight: 600;
+    }
+
+    .sb-left {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      min-width: 0;
+    }
+
+    .sb-flag {
+      font-size: 15px;
+      line-height: 1;
+      flex-shrink: 0;
+    }
+
+    .sb-name {
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .sb-code {
+      font-size: 10px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      letter-spacing: 0.04em;
+    }
+
+    .sb-right {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      flex-shrink: 0;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .sb-shock-dot {
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--accent);
+      display: none;
+    }
+
+    .sb-shock-dot.show {
+      display: inline-block;
+    }
+
+    .sb-cnt {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      background: var(--surface-warm, #EDE5D8);
+      padding: 1px 6px;
+      border-radius: 99px;
+      min-width: 22px;
+      text-align: center;
+    }
+
+    .sb-item.active .sb-cnt {
+      background: var(--accent-soft, rgba(153, 15, 61, 0.1));
+      color: var(--accent);
+    }
+
+    .sb-foot {
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px solid var(--rule);
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .sb-foot-link {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 8px;
+      border-radius: 6px;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--ink-body);
+      text-decoration: none;
+      border: 1px solid var(--rule);
+      background: var(--surface);
+      transition: border-color 0.14s ease, color 0.14s ease;
+    }
+
+    .sb-foot-link:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .mobile-country-btn {
+      display: none;
+      appearance: none;
+      border: 1px solid var(--accent);
+      background: var(--surface);
+      color: var(--accent);
+      padding: 3px 9px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .sidebar-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 18, 22, 0.45);
+      z-index: 240;
+      backdrop-filter: blur(2px);
+    }
+
+    .sidebar-backdrop.open {
+      display: block;
+    }
+
+    @media (max-width: 1280px) {
+      .cards-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    @media (max-width: 1080px) {
+      .country-sidebar {
+        position: fixed;
+        left: 0;
+        top: 0;
+        bottom: 0;
+        width: 256px;
+        z-index: 250;
+        transform: translateX(-100%);
+        transition: transform 0.2s ease;
+        box-shadow: 0 16px 40px rgba(0, 0, 0, 0.25);
+      }
+      .country-sidebar.open {
+        transform: translateX(0);
+      }
+      .sb-close-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .mobile-country-btn {
+        display: inline-flex;
+      }
+    }
+
+  </style>
+</head>
+<body>
+<div class="site-shell">
+  <aside class="country-sidebar" id="countrySidebar" aria-label="东盟11国切换导航"><div class="sb-head"><div><div class="sb-eyebrow">ASEAN · 11 EMPIRICAL</div><div class="sb-brand">东盟政经终端</div></div><button class="sb-close-btn" id="sidebarCloseBtn" type="button" aria-label="关闭国家菜单">✕</button></div><nav class="sb-nav"><a class="sb-item sb-overview" href="../../asean/index.html" data-sb-country="asean"><span class="sb-left"><span class="sb-flag">🌏</span><span class="sb-name">东盟全景总览</span></span><span class="sb-right"><span class="sb-cnt" data-sb-count="asean">209</span></span></a><div class="sb-group-label">核心经济体 · ASEAN-6</div><a class="sb-item" href="../../index.html" data-sb-country="vn"><span class="sb-left"><span class="sb-flag">🇻🇳</span><span class="sb-name">越南</span><span class="sb-code">VN</span></span><span class="sb-right"><span class="sb-shock-dot show" data-sb-shock="vn" title="今日含高冲击事件"></span><span class="sb-cnt" data-sb-count="vn">24</span></span></a><a class="sb-item" href="../id/index.html" data-sb-country="id"><span class="sb-left"><span class="sb-flag">🇮🇩</span><span class="sb-name">印尼</span><span class="sb-code">ID</span></span><span class="sb-right"><span class="sb-shock-dot" data-sb-shock="id" title="今日含高冲击事件"></span><span class="sb-cnt" data-sb-count="id">24</span></span></a><a class="sb-item" href="../th/index.html" data-sb-country="th"><span class="sb-left"><span class="sb-flag">🇹🇭</span><span class="sb-name">泰国</span><span class="sb-code">TH</span></span><span class="sb-right"><span class="sb-shock-dot" data-sb-shock="th" title="今日含高冲击事件"></span><span class="sb-cnt" data-sb-count="th">24</span></span></a><a class="sb-item" href="../my/index.html" data-sb-country="my"><span class="sb-left"><span class="sb-flag">🇲🇾</span><span class="sb-name">马来西亚</span><span class="sb-code">MY</span></span><span class="sb-right"><span class="sb-shock-dot show" data-sb-shock="my" title="今日含高冲击事件"></span><span class="sb-cnt" data-sb-count="my">24</span></span></a><a class="sb-item" href="../sg/index.html" data-sb-country="sg"><span class="sb-left"><span class="sb-flag">🇸🇬</span><span class="sb-name">新加坡</span><span class="sb-code">SG</span></span><span class="sb-right"><span class="sb-shock-dot show" data-sb-shock="sg" title="今日含高冲击事件"></span><span class="sb-cnt" data-sb-count="sg">24</span></span></a><a class="sb-item" href="../ph/index.html" data-sb-country="ph"><span class="sb-left"><span class="sb-flag">🇵🇭</span><span class="sb-name">菲律宾</span><span class="sb-code">PH</span></span><span class="sb-right"><span class="sb-shock-dot show" data-sb-shock="ph" title="今日含高冲击事件"></span><span class="sb-cnt" data-sb-count="ph">24</span></span></a><div class="sb-group-label">新兴与前沿 · CLMBT</div><a class="sb-item active" href="index.html" data-sb-country="kh"><span class="sb-left"><span class="sb-flag">🇰🇭</span><span class="sb-name">柬埔寨</span><span class="sb-code">KH</span></span><span class="sb-right"><span class="sb-shock-dot" data-sb-shock="kh" title="今日含高冲击事件"></span><span class="sb-cnt" data-sb-count="kh">20</span></span></a><a class="sb-item" href="../la/index.html" data-sb-country="la"><span class="sb-left"><span class="sb-flag">🇱🇦</span><span class="sb-name">老挝</span><span class="sb-code">LA</span></span><span class="sb-right"><span class="sb-shock-dot" data-sb-shock="la" title="今日含高冲击事件"></span><span class="sb-cnt" data-sb-count="la">14</span></span></a><a class="sb-item" href="../mm/index.html" data-sb-country="mm"><span class="sb-left"><span class="sb-flag">🇲🇲</span><span class="sb-name">缅甸</span><span class="sb-code">MM</span></span><span class="sb-right"><span class="sb-shock-dot" data-sb-shock="mm" title="今日含高冲击事件"></span><span class="sb-cnt" data-sb-count="mm">19</span></span></a><a class="sb-item" href="../bn/index.html" data-sb-country="bn"><span class="sb-left"><span class="sb-flag">🇧🇳</span><span class="sb-name">文莱</span><span class="sb-code">BN</span></span><span class="sb-right"><span class="sb-shock-dot" data-sb-shock="bn" title="今日含高冲击事件"></span><span class="sb-cnt" data-sb-count="bn">5</span></span></a><a class="sb-item" href="../tl/index.html" data-sb-country="tl"><span class="sb-left"><span class="sb-flag">🇹🇱</span><span class="sb-name">东帝汶</span><span class="sb-code">TL</span></span><span class="sb-right"><span class="sb-shock-dot" data-sb-shock="tl" title="今日含高冲击事件"></span><span class="sb-cnt" data-sb-count="tl">7</span></span></a></nav><div class="sb-foot"><a class="sb-foot-link" href="../../asean/briefing_latest.pdf" download>📄 东盟联合晨报 PDF</a><a class="sb-foot-link" href="../../asean/asean_events_dataset.csv" download>📊 全东盟面板 CSV</a></div></aside><div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+  <div class="site-main">
+  <div class="market-ribbon" role="region" aria-label="市场汇率与本期概览">
+    <div class="market-ribbon-inner">
+      <button class="mobile-country-btn" id="mobileCountryBtn" type="button">☰ 🇰🇭 柬埔寨 ▾</button>
+      <div class="tk-track"><span class="tk-label">OpenER</span><span class="tk-item"><span class="tk-code">USD/KHR</span><span class="tk-val">4,081.35</span></span><span class="tk-sep">·</span><span class="tk-item"><span class="tk-code">CNY/KHR</span><span class="tk-val">610.92</span></span><span class="tk-sep">·</span><span class="tk-item"><span class="tk-code">EUR/KHR</span><span class="tk-val">4,417.99</span></span><span class="tk-sep">·</span><span class="tk-item"><span class="tk-code">JPY/KHR</span><span class="tk-val">25.39</span></span><a class="tk-csv" href="fx_rates.csv" download title="下载日度汇率序列 CSV">下载汇率</a></div>
+      <div class="ribbon-stats">
+        <span>今日精选 <strong>20</strong></span>
+        <span>高冲击 <strong class="accent-num">0</strong></span>
+        <span>沉淀底表 <strong>32</strong></span>
+        <span>信源 <strong>7/13</strong></span>
+      </div>
+    </div>
+  </div>
+
+  <header class="masthead">
+    <div class="masthead-util">
+      <div class="edition-date">
+        <span class="live-dot" aria-hidden="true"></span>
+        <span>2026年12月5日 星期六</span>
+        <span>·</span>
+        <span>更新于 22:27 (UTC+8)</span>
+      </div>
+      <div class="util-actions">
+        <a class="util-btn util-btn-accent" href="briefing_latest.pdf" download="柬埔寨政经简报_2026-12-05.pdf" title="下载单页 A4 极简早报 PDF（与极简早报一致）">⬇ 下载今日 PDF</a>
+        <a class="util-btn" href="archive/index.html">往期存档</a>
+        <button class="util-btn" id="copyMdBtn" type="button">复制简报</button>
+        <button class="util-btn" id="downloadCsvBtn" type="button">导出底表 CSV</button>
+        <button class="util-btn" id="refreshBtn" type="button">立即刷新</button>
+        <button class="util-btn" id="themeToggleBtn" type="button" aria-label="切换深浅色主题">☾ 深色</button>
+      </div>
+    </div>
+
+    <div class="masthead-title-block">
+      <div class="brand-eyebrow">CAMBODIA EMPIRICAL FINANCE BRIEF</div>
+      <h1 class="brand-title">柬埔寨金融实证政经简报</h1>
+      <p class="brand-sub">面向金融实证研究的柬央行美元化治理、运河与基建外资、纺织/光伏关税及银行业不良率追踪</p>
+    </div>
+  </header>
+
+  <nav class="section-nav-wrap" aria-label="研究维度与视图切换">
+    <div class="section-nav">
+      <div class="sec-tabs" id="catTabs">
+        <button class="sec-tab active" data-cat="all" type="button">全部 <span class="tab-cnt">20</span></button>
+          <button class="sec-tab" data-cat="policy_reg" type="button">制度与监管 <span class="tab-cnt">1</span></button>
+          <button class="sec-tab" data-cat="trade_fdi" type="button">贸易与关税 <span class="tab-cnt">4</span></button>
+          <button class="sec-tab" data-cat="macro_market" type="button">宏观与摩擦 <span class="tab-cnt">12</span></button>
+          <button class="sec-tab" data-cat="political_gov" type="button">政局与反腐 <span class="tab-cnt">2</span></button>
+          <button class="sec-tab" data-cat="corp_credit" type="button">信用与银行 <span class="tab-cnt">1</span></button>
+      </div>
+      <div class="nav-controls">
+        <button class="shock-toggle" id="shockOnlyBtn" type="button">⚡ 高冲击 (0)</button>
+        <input class="search-box" id="searchInput" type="search" placeholder="搜关税、央行、汇率…" aria-label="搜索简报" />
+        <div class="view-switch" role="group" aria-label="视图切换">
+          <button class="view-btn active" data-view="grid" type="button">上图卡片</button>
+          <button class="view-btn" data-view="split" type="button">左图列表</button>
+          <button class="view-btn" data-view="brief" type="button">极简早报</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    
+    <section id="feedContainer"></section>
+
+    <footer class="page-footer">
+      <div class="footer-top">
+        <div>仅供内部研究参考 · 新闻内容与配图版权归原媒体所有</div>
+        <div class="tabular">规则模式 · 信源连通 7/13 · v2.0.0</div>
+      </div>
+      <div class="footer-sources" id="sourceStatus"></div>
+    </footer>
+  </main>
+  </div>
+</div>
+
+  <div class="reader-backdrop" id="readerModal" role="dialog" aria-modal="true" aria-labelledby="readerTitle">
+    <div class="reader-sheet">
+      <div class="reader-head">
+        <div class="reader-head-meta" id="readerMeta"></div>
+        <div class="reader-head-actions">
+          <button class="util-btn" id="readerPrevBtn" type="button">← 上一篇</button>
+          <button class="util-btn" id="readerNextBtn" type="button">下一篇 →</button>
+          <button class="util-btn util-btn-accent" id="readerCloseBtn" type="button" aria-label="关闭阅读窗">✕ 关闭</button>
+        </div>
+      </div>
+      <div class="reader-scroll" id="readerBody"></div>
+      <div class="reader-foot" id="readerFoot"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    const ARTICLES = [{"id": "3aef334bbeed1b35", "category": "trade_fdi", "category_label": "贸易与关税", "category_full": "国际贸易、关税与供应链", "category_kicker": "TRADE, TARIFFS & SUPPLY CHAIN", "title": "柬埔寨推介榴莲、腰果等农产品投资机遇 力促对华出口", "raw_title": "柬埔寨推介榴莲、腰果等农产品投资机遇 力促对华出口", "summary": "【国际贸易、关税与供应链】来自 东盟头条 的定向监测线索：点击可直达原文核查细节。", "body_text": "", "body_zh": "", "detail_points": [], "image_url": "", "source_name": "东盟头条", "lang": "zh", "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBxaUVwRjRZNmFSc1E0cnF5NkVDU3RGS0dHcjhQZjNINXo5ZTVaSlpvU2tJX1BGNGpSZ1FaaG1fN0IxVDZJb3VhR1o1UQ?oc=5", "direct_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBxaUVwRjRZNmFSc1E0cnF5NkVDU3RGS0dHcjhQZjNINXo5ZTVaSlpvU2tJX1BGNGpSZ1FaaG1fN0IxVDZJb3VhR1o1UQ?oc=5", "published_at": "2026-12-05T07:15:49+00:00", "published_display": "12-05 15:15", "event_date": "2026-12-05", "importance": 4, "shock_level": "medium", "sentiment": "neutral", "sentiment_score": 0.0, "policy_flag": true, "entities": [], "tags": ["贸易与关税"], "processed_mode": "heuristic", "summary_basis": "snippet", "source_count": 1, "related_sources": [{"source_name": "东盟头条", "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBxaUVwRjRZNmFSc1E0cnF5NkVDU3RGS0dHcjhQZjNINXo5ZTVaSlpvU2tJX1BGNGpSZ1FaaG1fN0IxVDZJb3VhR1o1UQ?oc=5"}]}, {"id": "5d133f6392643de6", "category": "macro_market", "category_label": "宏观与摩擦", "category_full": "宏观数据与市场分割信号", "category_kicker": "MACRO & MARKET FRICTIONS", "title": "美国驻柬埔寨大使赴班迭棉吉省考察人道主义援助项目", "raw_title": "美国驻柬埔寨大使赴班迭棉吉省考察人道主义援助项目", "summary": "【宏观数据与市场分割信号】来自 东盟头条 的定向监测线索：点击可直达原文核查细节。", "body_text": "", "body_zh": "", "detail_points": [], "image_url": "", "source_name": "东盟头条", "lang": "zh", "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBGNEhzb2hNdldFbmtoYjhxb2dtZ0JiakNlRXVZRG50bWEzR3VlNUNhSEppRm1xNG1xNTVfMUFDN3RrRTZTZzdzMUFBbw?oc=5", "direct_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBGNEhzb2hNdldFbmtoYjhxb2dtZ0JiakNlRXVZRG50bWEzR3VlNUNhSEppRm1xNG1xNTVfMUFDN3RrRTZTZzdzMUFBbw?oc=5", "published_at": "2026-12-05T09:38:43+00:00", "published_display": "12-05 17:38", "event_date": "2026-12-05", "importance": 3, "shock_level": "low", "sentiment": "neutral", "sentiment_score": 0.0, "policy_flag": false, "entities": [], "tags": ["宏观与摩擦"], "processed_mode": "heuristic", "summary_basis": "snippet", "source_count": 1, "related_sources": [{"source_name": "东盟头条", "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBGNEhzb2hNdldFbmtoYjhxb2dtZ0JiakNlRXVZRG50bWEzR3VlNUNhSEppRm1xNG1xNTVfMUFDN3RrRTZTZzdzMUFBbw?oc=5"}]}, {"id": "4e276a2874934b95", "category": "macro_market", "category_label": "宏观与摩擦", "category_full": "宏观数据与市场分割信号", "category_kicker": "MACRO & MARKET FRICTIONS", "title": "柬埔寨归国移民劳工中心揭牌启用", "raw_title": "柬埔寨归国移民劳工中心揭牌启用", "summary": "【宏观数据与市场分割信号】来自 柬华日报 的定向监测线索：点击可直达原文核查细节。", "body_text": "", "body_zh": "", "detail_points": [], "image_url": "", "source_name": "柬华日报", "lang": "zh", "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1TUE4tUE4wSDgyTUxZcTEtcVFIMENtU2xMMTJCSV9udVpjN3RSVjlrNHZXTkRyWkMzeEE2WUdXbDlfenBPaEJzLVo0QWF5N3UyTmtxQ01fWQ?oc=5", "direct_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1TUE4tUE4wSDgyTUxZcTEtcVFIMENtU2xMMTJCSV9udVpjN3RSVjlrNHZXTkRyWkMzeEE2WUdXbDlfenBPaEJzLVo0QWF5N3UyTmtxQ01fWQ?oc=5", "published_at": "2026-12-05T09:30:13+00:00", "published_display": "12-05 17:30", "event_date": "2026-12-05", "importance": 3, "shock_level": "low", "sentiment": "neutral", "sentiment_score": 0.0, "policy_flag": false, "entities": [], "tags": ["宏观与摩擦"], "processed_mode": "heuristic", "summary_basis": "snippet", "source_count": 1, "related_sources": [{"source_name": "柬华日报", "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1TUE4tUE4wSDgyTUxZcTEtcVFIMENtU2xMMTJCSV9udVpjN3RSVjlrNHZXTkRyWkMzeEE2WUdXbDlfenBPaEJzLVo0QWF5N3UyTmtxQ01fWQ?oc=5"}]}, {"id": "7d1791b307777511", "category": "macro_market", "category_label": "宏观与摩擦", "category_full": "宏观数据与市场分割信号", "category_kicker": "MACRO & MARKET FRICTIONS", "title": "柬埔寨签署“东盟公路网”备忘录 强化区域陆路互联互通", "raw_title": "柬埔寨签署“东盟公路网”备忘录 强化区域陆路互联互通", "summary": "【宏观数据与市场分割信号】来自 柬华日报 的定向监测线索：点击可直达原文核查细节。", "body_text": "", "body_zh": "", "detail_points": [], "image_url": "", "source_name": "柬华日报", "lang": "zh", "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE51ME1ONDJzYVd5QVVvcGVPMThqSXFhVnpsRmFTUHBIdWhwLVNyLWxHY29xS1NxdURfQ05QY3V4ODZYamVYd2tRdWJSVklKMUk5cmdQcnBlYw?oc=5", "direct_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE51ME1ONDJzYVd5QVVvcGVPMThqSXFhVnpsRmFTUHBIdWhwLVNyLWxHY29xS1NxdURfQ05QY3V4ODZYamVYd2tRdWJSVklKMUk5cmdQcnBlYw?oc=5", "published_at": "2026-12-05T09:12:27+00:00", "published_display": "12-05 17:12", "event_date": "2026-12-05", "importance": 3, "shock_level": "low", "sentiment": "neutral", "sentiment_score": 0.0, "policy_flag": false, "entities": [], "tags": ["宏观与摩擦"], "processed_mode": "heuristic", "summary_basis": "snippet", "source_count": 1, "related_sources": [{"source_name": "柬华日报", "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE51ME1ONDJzYVd5QVVvcGVPMThqSXFhVnpsRmFTUHBIdWhwLVNyLWxHY29xS1NxdURfQ05QY3V4ODZYamVYd2tRdWJSVklKMUk5cmdQcnBlYw?oc=5"}]}, {"id": "7ef2f4d79feca9e6", "category": "macro_market", "category_label": "宏观与摩擦", "category_full": "宏观数据与市场分割信号", "category_kicker": "MACRO & MARKET FRICTIONS", "title": "柬埔寨商业部大臣倡议从教育文化、社区经济和商业合作三方面推进东盟共同体建设", "raw_title": "柬埔寨商业部大臣倡议从教育文化、社区经济和商业合作三方面推进东盟共同体建设", "summary": "【宏观数据与市场分割信号】来自 东盟头条 的定向监测线索：点击可直达原文核查细节。", "body_text": "", "body_zh": "", "detail_points": [], "image_url": "", "source_name": "东盟头条", "lang": "zh", "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE45VnJLbGQxU193SzdXSFlBc0psSzlwYzV3QzZnMkhBb01KX2RqT2Z3QWNSUnRmdU9PenZJbzhSdFB0OVRNekFDVXpJTQ?oc=5", "direct_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE45VnJLbGQxU193SzdXSFlBc0psSzlwYzV3QzZnMkhBb01KX2RqT2Z3QWNSUnRmdU9PenZJbzhSdFB0OVRNekFDVXpJTQ?oc=5", "published_at": "2026-12-05T08:52:25+00:00", "published_display": "12-05 16:52", "event_date": "2026-12-05", "importance": 3, "shock_level": "low", "sentiment": "positive", "sentiment_score": 0.55, "policy_flag": false, "entities": [], "tags": ["宏观与摩擦"], "processed_mode": "heuristic", "summary_basis": "snippet", "source_count": 1, "related_sources": [{"source_name": "东盟头条", "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE45VnJLbGQxU193SzdXSFlBc0psSzlwYzV3QzZnMkhBb01KX2RqT2Z3QWNSUnRmdU9PenZJbzhSdFB0OVRNekFDVXpJTQ?oc=5"}]}, {"id": "5c89bd9c019063e7", "category": "macro_market", "category_label": "宏观与摩擦", "category_full": "宏观数据与市场分割信号", "category_kicker": "MACRO & MARKET FRICTIONS", "title": "韩国驻柬大使向韩国总统李在明汇报：称柬埔寨安全状况改善…", "raw_title": "韩国驻柬大使向韩国总统李在明汇报：称柬埔寨安全状况改善 多数地区已成为可安心旅游目的地", "summary": "【宏观数据与市场分割信号】来自 东盟头条 的定向监测线索：点击可直达原文核查细节。", "body_text": "", "body_zh": "", "detail_points": [], "image_url": "", "source_name": "东盟头条", "lang": "zh", "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB1RUk4WHZYTFRCTVdNR2RpSnpOMF91ZmdvZ0I2V3ZrZ3kwUUZ5cTJldWszN3ROY3dnaWc3a0M1dXRlUlZEYnlXSkRSWQ?oc=5", "direct_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB1RUk4WHZYTFRCTVdNR2RpSnpOMF91ZmdvZ0I2V3ZrZ3kwUUZ5cTJldWszN3ROY3dnaWc3a0M1dXRlUlZEYnlXSkRSWQ?oc=5", "published_at": "2026-12-05T08:52:25+00:00", "published_display": "12-05 16:52", "event_date": "2026-12-05", "importance": 3, "shock_level": "low", "sentiment": "neutral", "sentiment_score": 0.0, "policy_flag": false, "entities": [], "tags": ["宏观与摩擦"], "processed_mode": "heuristic", "summary_basis": "snippet", "source_count": 1, "related_sources": [{"source_name": "东盟头条", "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB1RUk4WHZYTFRCTVdNR2RpSnpOMF91ZmdvZ0I2V3ZrZ3kwUUZ5cTJldWszN3ROY3dnaWc3a0M1dXRlUlZEYnlXSkRSWQ?oc=5"}]}, {"id": "898bf19c8384793f", "category": "macro_market", "category_label": "宏观与摩擦", "category_full": "宏观数据与市场分割信号", "category_kicker": "MACRO & MARKET FRICTIONS", "title": "Cambodia Hosts the World Teochew Entrepreneurs Convention for the First Time", "raw_title": "Cambodia Hosts the World Teochew Entrepreneurs Convention for the First Time", "summary": "【宏观数据与市场分割信号】来自 Kiripost 的定向监测线索：点击可直达原文核查细节。", "body_text": "", "body_zh": "", "detail_points": [], "image_url": "", "source_name": "Kiripost", "lang": "en", "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeWo0c21GTjlBT0ZxYjFuTXhYVklGa19Kd0ZIS2pyMGdJdTRJSmVGNjU0eHRPZ3NnMWZ5VXExOWhPNXBDWWlpSVhOTHdSbG1iZTUySl95SWZJS3FvVnM1NG42VUZTNzhaUktQX0YwbVdMalpWbUdBQldVbjJlTlhDaHA1WTNnSkQ2V3ZieVFVWW5VVTd2aWZKUkdkRHkwSXVoc0FFNG1kVTk?oc=5", "direct_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeWo0c21GTjlBT0ZxYjFuTXhYVklGa19Kd0ZIS2pyMGdJdTRJSmVGNjU0eHRPZ3NnMWZ5VXExOWhPNXBDWWlpSVhOTHdSbG1iZTUySl95SWZJS3FvVnM1NG42VUZTNzhaUktQX0YwbVdMalpWbUdBQldVbjJlTlhDaHA1WTNnSkQ2V3ZieVFVWW5VVTd2aWZKUkdkRHkwSXVoc0FFNG1kVTk?oc=5", "published_at": "2026-12-05T07:18:42+00:00", "published_display": "12-05 15:18", "event_date": "2026-12-05", "importance": 3, "shock_level": "low", "sentiment": "neutral", "sentiment_score": 0.0, "policy_flag": false, "entities": [], "tags": ["宏观与摩擦"], "processed_mode": "heuristic", "summary_basis": "snippet", "source_count": 1, "related_sources": [{"source_name": "Kiripost", "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeWo0c21GTjlBT0ZxYjFuTXhYVklGa19Kd0ZIS2pyMGdJdTRJSmVGNjU0eHRPZ3NnMWZ5VXExOWhPNXBDWWlpSVhOTHdSbG1iZTUySl95SWZJS3FvVnM1NG42VUZTNzhaUktQX0YwbVdMalpWbUdBQldVbjJlTlhDaHA1WTNnSkQ2V3ZieVFVWW5VVTd2aWZKUkdkRHkwSXVoc0FFNG1kVTk?oc=5"}]}, {"id": "b776845f6b4749c6", "category": "macro_market", "category_label": "宏观与摩擦", "category_full": "宏观数据与市场分割信号", "category_kicker": "MACRO & MARKET FRICTIONS", "title": "Prudential Cambodia Unveils PRUWealth Elite: Grow Wealth, Safeguard Family Legacy", "raw_title": "Prudential Cambodia Unveils PRUWealth Elite: Grow Wealth, Safeguard Family Legacy", "summary": "【宏观数据与市场分割信号】来自 Phnom Penh Post 的定向监测线索：点击可直达原文核查细节。", "body_text": "", "body_zh": "", "detail_points": [], "image_url": "", "source_name": "Phnom Penh Post", "lang": "en", "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNnMwOVA3blJVT0FhTEx2cEpDQ0EwMVdFXzloQTBRX2pHUTRMV1NpU2Q0NW1EV2V2S0taNGF4bU0tbWRPMFJWNU40V1dMQVZidDZjVjRLc2hfSU03dWFXWFpyTmpncW5EQ0F3amRBQ00tdk5OM2EyRmN5bVlKSG5UeU5TV2Y0d0JCSWxJWjYzNzBkOVN4WXM3UTgyTk9ybFg4cFFUcTc4bzJ4RnlZekJpSURxTmFPUQ?oc=5", "direct_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNnMwOVA3blJVT0FhTEx2cEpDQ0EwMVdFXzloQTBRX2pHUTRMV1NpU2Q0NW1EV2V2S0taNGF4bU0tbWRPMFJWNU40V1dMQVZidDZjVjRLc2hfSU03dWFXWFpyTmpncW5EQ0F3amRBQ00tdk5OM2EyRmN5bVlKSG5UeU5TV2Y0d0JCSWxJWjYzNzBkOVN4WXM3UTgyTk9ybFg4cFFUcTc4bzJ4RnlZekJpSURxTmFPUQ?oc=5", "published_at": "2026-12-05T06:46:19+00:00", "published_display": "12-05 14:46", "event_date": "2026-12-05", "importance": 3, "shock_level": "low", "sentiment": "neutral", "sentiment_score": 0.0, "policy_flag": false, "entities": [], "tags": ["宏观与摩擦"], "processed_mode": "heuristic", "summary_basis": "snippet", "source_count": 1, "related_sources": [{"source_name": "Phnom Penh Post", "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNnMwOVA3blJVT0FhTEx2cEpDQ0EwMVdFXzloQTBRX2pHUTRMV1NpU2Q0NW1EV2V2S0taNGF4bU0tbWRPMFJWNU40V1dMQVZidDZjVjRLc2hfSU03dWFXWFpyTmpncW5EQ0F3amRBQ00tdk5OM2EyRmN5bVlKSG5UeU5TV2Y0d0JCSWxJWjYzNzBkOVN4WXM3UTgyTk9ybFg4cFFUcTc4bzJ4RnlZekJpSURxTmFPUQ?oc=5"}]}, {"id": "ccc4b8ebff476d61", "category": "policy_reg", "category_label": "制度与监管", "category_full": "制度改革与金融监管", "category_kicker": "REGULATORY & POLICY SHOCK", "title": "Metfone Launches 5G FWA Internet Service, Offering a New Connection Option for…", "raw_title": "Metfone Launches 5G FWA Internet Service, Offering a New Connection Option for Cambodian Households", "summary": "【制度改革与金融监管】来自 Phnom Penh Post 的定向监测线索：点击可直达原文核查细节。", "body_text": "", "body_zh": "", "detail_points": [], "image_url": "", "source_name": "Phnom Penh Post", "lang": "en", "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPN3p3T0ZDREtTU1ZoWXR4eGpHQXZIVzkwSGs0aTZDSmxIbkthbnk1N0xvS05GU0k0UWs2MWNrYjdBZ3phSlkxcGZoRnVFMF9DZ09CTld4T2RKRzJGMEpHZEU5SF82VHlSRGVROTZVYVJhMkYxS3FvbW1uWjlsSHBiZVRVenNuWE52QnVnUGoyeW5lOWh0NVdOQ1BiVF93TWViZGJSTEZUTWE1MFhPV05FZ25XeGZEVXFNRG1aeGJVWDgyTHVjZ2FOdFZuVmQtNW8?oc=5", "direct_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPN3p3T0ZDREtTU1ZoWXR4eGpHQXZIVzkwSGs0aTZDSmxIbkthbnk1N0xvS05GU0k0UWs2MWNrYjdBZ3phSlkxcGZoRnVFMF9DZ09CTld4T2RKRzJGMEpHZEU5SF82VHlSRGVROTZVYVJhMkYxS3FvbW1uWjlsSHBiZVRVenNuWE52QnVnUGoyeW5lOWh0NVdOQ1BiVF93TWViZGJSTEZUTWE1MFhPV05FZ25XeGZEVXFNRG1aeGJVWDgyTHVjZ2FOdFZuVmQtNW8?oc=5", "published_at": "2026-12-05T04:44:19+00:00", "published_display": "12-05 12:44", "event_date": "2026-12-05", "importance": 3, "shock_level": "low", "sentiment": "neutral", "sentiment_score": 0.0, "policy_flag": true, "entities": [], "tags": ["制度与监管"], "processed_mode": "heuristic", "summary_basis": "snippet", "source_count": 1, "related_sources": [{"source_name": "Phnom Penh Post", "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPN3p3T0ZDREtTU1ZoWXR4eGpHQXZIVzkwSGs0aTZDSmxIbkthbnk1N0xvS05GU0k0UWs2MWNrYjdBZ3phSlkxcGZoRnVFMF9DZ09CTld4T2RKRzJGMEpHZEU5SF82VHlSRGVROTZVYVJhMkYxS3FvbW1uWjlsSHBiZVRVenNuWE52QnVnUGoyeW5lOWh0NVdOQ1BiVF93TWViZGJSTEZUTWE1MFhPV05FZ25XeGZEVXFNRG1aeGJVWDgyTHVjZ2FOdFZuVmQtNW8?oc=5"}]}, {"id": "d007c3bedea8c8d0", "category": "macro_market", "category_label": "宏观与摩擦", "category_full": "宏观数据与市场分割信号", "category_kicker": "MACRO & MARKET FRICTIONS", "title": "UNCLOS commission to inspect gulf sites next week, Cambodia pledges confidentiality", "raw_title": "UNCLOS commission to inspect gulf sites next week, Cambodia pledges confidentiality", "summary": "【宏观数据与市场分割信号】来自 Phnom Penh Post 的定向监测线索：点击可直达原文核查细节。", "body_text": "", "body_zh": "", "detail_points": [], "image_url": "", "source_name": "Phnom Penh Post", "lang": "en", "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOemVydUJCNHFVTmV6N201ZWdDNkZ0a3lwTEdrMFFaLW5UUzhwWmMyeGhISVhzTG82ZkZuVm5DTlczck9YLTNuWFM5N00xNno5SXVQajUxTkhKYm5LQ2E5Zkw0aXBNbWZnb1lMTFNucGltOGVhNHRMVWN6X1UzUXRMbFBLMUJyQnpzMXNWYnEzZFZONl9SaFBXcU0yYzhWYUNCMGQ5MHY1QXBmdGt5SVB0T1c3WFU2ZUo4Y0E?oc=5", "direct_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOemVydUJCNHFVTmV6N201ZWdDNkZ0a3lwTEdrMFFaLW5UUzhwWmMyeGhISVhzTG82ZkZuVm5DTlczck9YLTNuWFM5N00xNno5SXVQajUxTkhKYm5LQ2E5Zkw0aXBNbWZnb1lMTFNucGltOGVhNHRMVWN6X1UzUXRMbFBLMUJyQnpzMXNWYnEzZFZONl9SaFBXcU0yYzhWYUNCMGQ5MHY1QXBmdGt5SVB0T1c3WFU2ZUo4Y0E?oc=5", "published_at": "2026-12-05T03:43:53+00:00", "published_display": "12-05 11:43", "event_date": "2026-12-05", "importance": 3, "shock_level": "low", "sentiment": "neutral", "sentiment_score": 0.0, "policy_flag": false, "entities": [], "tags": ["宏观与摩擦"], "processed_mode": "heuristic", "summary_basis": "snippet", "source_count": 1, "related_sources": [{"source_name": "Phnom Penh Post", "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOemVydUJCNHFVTmV6N201ZWdDNkZ0a3lwTEdrMFFaLW5UUzhwWmMyeGhISVhzTG82ZkZuVm5DTlczck9YLTNuWFM5N00xNno5SXVQajUxTkhKYm5LQ2E5Zkw0aXBNbWZnb1lMTFNucGltOGVhNHRMVWN6X1UzUXRMbFBLMUJyQnpzMXNWYnEzZFZONl9SaFBXcU0yYzhWYUNCMGQ5MHY1QXBmdGt5SVB0T1c3WFU2ZUo4Y0E?oc=5"}]}, {"id": "642936db894d5382", "category": "political_gov", "category_label": "政局与反腐", "category_full": "政治人事、反腐与治理", "category_kicker": "POLITICAL ECONOMY & GOVERNANCE", "title": "国企民企搭台，潮商抱团出海 柬埔寨华青总会专场对接会共拓东盟新蓝海", "raw_title": "国企民企搭台，潮商抱团出海 柬埔寨华青总会专场对接会共拓东盟新蓝海", "summary": "【政治人事、反腐与治理】来自 柬华日报 的定向监测线索：点击可直达原文核查细节。", "body_text": "", "body_zh": "", "detail_points": [], "image_url": "", "source_name": "柬华日报", "lang": "zh", "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1pZW9qbkQyUmRKM29sd0l2M1o1UGFPS0JQVnNVZ2F2UjJqX0hfY2NuMkJGei1nbUkxTzJyTGQwNnJ4cDNJRTl2c29OcnRycmQ1M3JXbld2OA?oc=5", "direct_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1pZW9qbkQyUmRKM29sd0l2M1o1UGFPS0JQVnNVZ2F2UjJqX0hfY2NuMkJGei1nbUkxTzJyTGQwNnJ4cDNJRTl2c29OcnRycmQ1M3JXbld2OA?oc=5", "published_at": "2026-12-05T03:19:01+00:00", "published_display": "12-05 11:19", "event_date": "2026-12-05", "importance": 3, "shock_level": "low", "sentiment": "neutral", "sentiment_score": 0.0, "policy_flag": false, "entities": [], "tags": ["政局与反腐"], "processed_mode": "heuristic", "summary_basis": "snippet", "source_count": 1, "related_sources": [{"source_name": "柬华日报", "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1pZW9qbkQyUmRKM29sd0l2M1o1UGFPS0JQVnNVZ2F2UjJqX0hfY2NuMkJGei1nbUkxTzJyTGQwNnJ4cDNJRTl2c29OcnRycmQ1M3JXbld2OA?oc=5"}]}, {"id": "f1ba5316f1c28768", "category": "macro_market", "category_label": "宏观与摩擦", "category_full": "宏观数据与市场分割信号", "category_kicker": "MACRO & MARKET FRICTIONS", "title": "Ukraine’s Drone Warfare Lessons Prompt Calls for Cambodia to Rethink Defence Strategy", "raw_title": "Ukraine’s Drone Warfare Lessons Prompt Calls for Cambodia to Rethink Defence Strategy", "summary": "【宏观数据与市场分割信号】来自 Kiripost 的定向监测线索：点击可直达原文核查细节。", "body_text": "", "body_zh": "", "detail_points": [], "image_url": "", "source_name": "Kiripost", "lang": "en", "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZ3lfOVZZSV9TMlRucU5BT3Q4Uzg5SVNTdjlaX0xyNTV1VTR1ckVaWk00a2hoX2E1ckZ1NDVOTGRZdFdaSng4ZzhlVHhZTXJPMEtDVkRndUJ2WDU4TjEwZVMwVnQ3WHlYUmFPeU9hdEpMWmlwMW5IUDFOT3ZiNjFPbU02QmhGWExhZVVWSkpwZ3liX2hjaWg5OW4xYWRtNmtEMjJMcUhvQXZCWndqc24tM2doOA?oc=5", "direct_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZ3lfOVZZSV9TMlRucU5BT3Q4Uzg5SVNTdjlaX0xyNTV1VTR1ckVaWk00a2hoX2E1ckZ1NDVOTGRZdFdaSng4ZzhlVHhZTXJPMEtDVkRndUJ2WDU4TjEwZVMwVnQ3WHlYUmFPeU9hdEpMWmlwMW5IUDFOT3ZiNjFPbU02QmhGWExhZVVWSkpwZ3liX2hjaWg5OW4xYWRtNmtEMjJMcUhvQXZCWndqc24tM2doOA?oc=5", "published_at": "2026-12-05T01:17:00+00:00", "published_display": "12-05 09:17", "event_date": "2026-12-05", "importance": 3, "shock_level": "low", "sentiment": "neutral", "sentiment_score": 0.0, "policy_flag": false, "entities": [], "tags": ["宏观与摩擦"], "processed_mode": "heuristic", "summary_basis": "snippet", "source_count": 1, "related_sources": [{"source_name": "Kiripost", "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZ3lfOVZZSV9TMlRucU5BT3Q4Uzg5SVNTdjlaX0xyNTV1VTR1ckVaWk00a2hoX2E1ckZ1NDVOTGRZdFdaSng4ZzhlVHhZTXJPMEtDVkRndUJ2WDU4TjEwZVMwVnQ3WHlYUmFPeU9hdEpMWmlwMW5IUDFOT3ZiNjFPbU02QmhGWExhZVVWSkpwZ3liX2hjaWg5OW4xYWRtNmtEMjJMcUhvQXZCWndqc24tM2doOA?oc=5"}]}, {"id": "dbf6bc69710a75fe", "category": "corp_credit", "category_label": "信用与银行", "category_full": "公司信用、银行坏账与治理", "category_kicker": "CORPORATE CREDIT & BANKING", "title": "26 years of searching for the remains of Vietnamese martyrs in Cambodia: The bond…", "raw_title": "26 years of searching for the remains of Vietnamese martyrs in Cambodia: The bond between the military and the people.", "summary": "【公司信用、银行坏账与治理】来自 Vietnam.vn 的定向监测线索：点击可直达原文核查细节。", "body_text": "", "body_zh": "", "detail_points": [], "image_url": "", "source_name": "Vietnam.vn", "lang": "en", "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORzZIOW5WWmNMM2V1bHRzVGt5d2RxMi1WVDg4djd0MUJDbXZsMjdmVzh2NWpoUEtwWUd1bFc5akdOQ09KRnNpVEJERXN5ZV9pSUtkNHAzcWZPWHh4MlcxMWwzdUxTMUNWcVFsUHV3QzB6SllLYS1zODY4THp6YnlRLXZ0OV9OQURyZG5YY2czdHhrZDBRRVhWblF0ZFNwakE?oc=5", "direct_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORzZIOW5WWmNMM2V1bHRzVGt5d2RxMi1WVDg4djd0MUJDbXZsMjdmVzh2NWpoUEtwWUd1bFc5akdOQ09KRnNpVEJERXN5ZV9pSUtkNHAzcWZPWHh4MlcxMWwzdUxTMUNWcVFsUHV3QzB6SllLYS1zODY4THp6YnlRLXZ0OV9OQURyZG5YY2czdHhrZDBRRVhWblF0ZFNwakE?oc=5", "published_at": "2026-12-05T00:28:45+00:00", "published_display": "12-05 08:28", "event_date": "2026-12-05", "importance": 3, "shock_level": "low", "sentiment": "neutral", "sentiment_score": 0.0, "policy_flag": false, "entities": [], "tags": ["信用与银行"], "processed_mode": "heuristic", "summary_basis": "snippet", "source_count": 1, "related_sources": [{"source_name": "Vietnam.vn", "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORzZIOW5WWmNMM2V1bHRzVGt5d2RxMi1WVDg4djd0MUJDbXZsMjdmVzh2NWpoUEtwWUd1bFc5akdOQ09KRnNpVEJERXN5ZV9pSUtkNHAzcWZPWHh4MlcxMWwzdUxTMUNWcVFsUHV3QzB6SllLYS1zODY4THp6YnlRLXZ0OV9OQURyZG5YY2czdHhrZDBRRVhWblF0ZFNwakE?oc=5"}]}, {"id": "ab39231ded50b5bf", "category": "trade_fdi", "category_label": "贸易与关税", "category_full": "国际贸易、关税与供应链", "category_kicker": "TRADE, TARIFFS & SUPPLY CHAIN", "title": "Cambodia and Vietnam Pledge to Strengthen and Expand Bilateral Cooperation Across Nine…", "raw_title": "Cambodia and Vietnam Pledge to Strengthen and Expand Bilateral Cooperation Across Nine Key Sectors", "summary": "【国际贸易、关税与供应链】来自 Construction & Property News 的定向监测线索：点击可直达原文核查细节。", "body_text": "", "body_zh": "", "detail_points": [], "image_url": "", "source_name": "Construction & Property News", "lang": "en", "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcDFMTm5NdzltVzdnY2x0Wjl1czhjTGRILW1kWGoxeWpTeGhNMmt4cnlmUmZ3QVVCd3ZudnM5Ni1yNERxQ1RJY1pOM09FczVVWlowY0plYkdPMktXLVhaT21NdlF4ZjNpckZzenQwTTJaMXlBMnVRVzlHNTMtQ2dZSFpYMHJpRzdIbmdCZ0U0ajM4Y1Fqb1NkcFlhbng2N1g3S1ZBcmY1a2E0VEw5dUphanF5R1dQazFQcVhQanVkQlp0NTFGeW11aERVaTkzUQ?oc=5", "direct_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcDFMTm5NdzltVzdnY2x0Wjl1czhjTGRILW1kWGoxeWpTeGhNMmt4cnlmUmZ3QVVCd3ZudnM5Ni1yNERxQ1RJY1pOM09FczVVWlowY0plYkdPMktXLVhaT21NdlF4ZjNpckZzenQwTTJaMXlBMnVRVzlHNTMtQ2dZSFpYMHJpRzdIbmdCZ0U0ajM4Y1Fqb1NkcFlhbng2N1g3S1ZBcmY1a2E0VEw5dUphanF5R1dQazFQcVhQanVkQlp0NTFGeW11aERVaTkzUQ?oc=5", "published_at": "2026-12-05T00:01:04+00:00", "published_display": "12-05 08:01", "event_date": "2026-12-05", "importance": 3, "shock_level": "low", "sentiment": "positive", "sentiment_score": 0.55, "policy_flag": true, "entities": [], "tags": ["贸易与关税"], "processed_mode": "heuristic", "summary_basis": "snippet", "source_count": 1, "related_sources": [{"source_name": "Construction & Property News", "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcDFMTm5NdzltVzdnY2x0Wjl1czhjTGRILW1kWGoxeWpTeGhNMmt4cnlmUmZ3QVVCd3ZudnM5Ni1yNERxQ1RJY1pOM09FczVVWlowY0plYkdPMktXLVhaT21NdlF4ZjNpckZzenQwTTJaMXlBMnVRVzlHNTMtQ2dZSFpYMHJpRzdIbmdCZ0U0ajM4Y1Fqb1NkcFlhbng2N1g3S1ZBcmY1a2E0VEw5dUphanF5R1dQazFQcVhQanVkQlp0NTFGeW11aERVaTkzUQ?oc=5"}]}, {"id": "7ab6c64012ebf541", "category": "macro_market", "category_label": "宏观与摩擦", "category_full": "宏观数据与市场分割信号", "category_kicker": "MACRO & MARKET FRICTIONS", "title": "Cambodian cashew nuts gain international exposure at Business Chance EXPO 2026 in Tokyo", "raw_title": "Cambodian cashew nuts gain international exposure at Business Chance EXPO 2026 in Tokyo", "summary": "【宏观数据与市场分割信号】来自 Khmer Times 的定向监测线索：点击可直达原文核查细节。", "body_text": "", "body_zh": "", "detail_points": [], "image_url": "", "source_name": "Khmer Times", "lang": "en", "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQN1VXRW9tTlFOZkVxN0dEZ0FrUTgyOHRtYklidFMwb3pZUmdaUkxzak9QczBtRmxyQ3dBRTkweGxBNnVQWlYwdXZaMXdvYjBmaUV2Zi1tNkRhYUk?oc=5", "direct_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQN1VXRW9tTlFOZkVxN0dEZ0FrUTgyOHRtYklidFMwb3pZUmdaUkxzak9QczBtRmxyQ3dBRTkweGxBNnVQWlYwdXZaMXdvYjBmaUV2Zi1tNkRhYUk?oc=5", "published_at": "2026-12-04T23:51:11+00:00", "published_display": "12-05 07:51", "event_date": "2026-12-05", "importance": 3, "shock_level": "low", "sentiment": "neutral", "sentiment_score": 0.0, "policy_flag": false, "entities": [], "tags": ["宏观与摩擦"], "processed_mode": "heuristic", "summary_basis": "snippet", "source_count": 1, "related_sources": [{"source_name": "Khmer Times", "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQN1VXRW9tTlFOZkVxN0dEZ0FrUTgyOHRtYklidFMwb3pZUmdaUkxzak9QczBtRmxyQ3dBRTkweGxBNnVQWlYwdXZaMXdvYjBmaUV2Zi1tNkRhYUk?oc=5"}]}, {"id": "00b88e1cdf7e3b02", "category": "trade_fdi", "category_label": "贸易与关税", "category_full": "国际贸易、关税与供应链", "category_kicker": "TRADE, TARIFFS & SUPPLY CHAIN", "title": "Cambodia joins GMS talks in Hanoi on regional investment and digitalisation", "raw_title": "Cambodia joins GMS talks in Hanoi on regional investment and digitalisation", "summary": "【国际贸易、关税与供应链】来自 Khmer Times 的定向监测线索：点击可直达原文核查细节。", "body_text": "", "body_zh": "", "detail_points": [], "image_url": "", "source_name": "Khmer Times", "lang": "en", "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONzUycUxsSW1kTnp3UEczZWNyTlBfY19nQjFOd3ZfazhRYjlYZlhfRmR3RW04RENGSDNIQ2NEWGJHWmRLZjNkVG5mQWE5cGhIMWMwekc4QnY1eDBJd0NGTU5OLUpabGVqSzFTZWRuM1Jzb2duQlNWQ1l3WE5IWnAxbkRPTnJ2MDZoelZxd2RBRXFtQzR0Vm02WVdsWjJOVTBlTWI5M1NNcnk0bTNaT2JjS3ZXVC1OUQ?oc=5", "direct_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONzUycUxsSW1kTnp3UEczZWNyTlBfY19nQjFOd3ZfazhRYjlYZlhfRmR3RW04RENGSDNIQ2NEWGJHWmRLZjNkVG5mQWE5cGhIMWMwekc4QnY1eDBJd0NGTU5OLUpabGVqSzFTZWRuM1Jzb2duQlNWQ1l3WE5IWnAxbkRPTnJ2MDZoelZxd2RBRXFtQzR0Vm02WVdsWjJOVTBlTWI5M1NNcnk0bTNaT2JjS3ZXVC1OUQ?oc=5", "published_at": "2026-12-04T23:42:07+00:00", "published_display": "12-05 07:42", "event_date": "2026-12-05", "importance": 3, "shock_level": "low", "sentiment": "neutral", "sentiment_score": 0.0, "policy_flag": true, "entities": [], "tags": ["贸易与关税"], "processed_mode": "heuristic", "summary_basis": "snippet", "source_count": 1, "related_sources": [{"source_name": "Khmer Times", "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONzUycUxsSW1kTnp3UEczZWNyTlBfY19nQjFOd3ZfazhRYjlYZlhfRmR3RW04RENGSDNIQ2NEWGJHWmRLZjNkVG5mQWE5cGhIMWMwekc4QnY1eDBJd0NGTU5OLUpabGVqSzFTZWRuM1Jzb2duQlNWQ1l3WE5IWnAxbkRPTnJ2MDZoelZxd2RBRXFtQzR0Vm02WVdsWjJOVTBlTWI5M1NNcnk0bTNaT2JjS3ZXVC1OUQ?oc=5"}]}, {"id": "375218274354550f", "category": "macro_market", "category_label": "宏观与摩擦", "category_full": "宏观数据与市场分割信号", "category_kicker": "MACRO & MARKET FRICTIONS", "title": "Cambodia, Laos discuss cross-border bridge and rail links to boost connectivity", "raw_title": "Cambodia, Laos discuss cross-border bridge and rail links to boost connectivity", "summary": "【宏观数据与市场分割信号】来自 Khmer Times 的定向监测线索：点击可直达原文核查细节。", "body_text": "", "body_zh": "", "detail_points": [], "image_url": "", "source_name": "Khmer Times", "lang": "en", "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVmV5TFhMcElxNUxfRXIydUdlenJ2cGp6LUk2UDdJaEgwYy1veElDRmRYQWlaVUM0NUN1Y3drWVpnT04wN0NGalpaN3FEV0FBa3EwSWp4eHkxay1mWDNUamg0SnRsYjFNVHFmXzhLX0IzWUFSeFlHZGYtcnFFY3V2bGJQV0pINExyZFJSV1c5TzZ5SmtZQWhrTHcxSVpiOWh0Yl9KaS05NmExd3V1SlYwbl9aNDM5aGxER0E?oc=5", "direct_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVmV5TFhMcElxNUxfRXIydUdlenJ2cGp6LUk2UDdJaEgwYy1veElDRmRYQWlaVUM0NUN1Y3drWVpnT04wN0NGalpaN3FEV0FBa3EwSWp4eHkxay1mWDNUamg0SnRsYjFNVHFmXzhLX0IzWUFSeFlHZGYtcnFFY3V2bGJQV0pINExyZFJSV1c5TzZ5SmtZQWhrTHcxSVpiOWh0Yl9KaS05NmExd3V1SlYwbl9aNDM5aGxER0E?oc=5", "published_at": "2026-12-04T23:37:15+00:00", "published_display": "12-05 07:37", "event_date": "2026-12-05", "importance": 3, "shock_level": "low", "sentiment": "positive", "sentiment_score": 0.55, "policy_flag": false, "entities": [], "tags": ["宏观与摩擦"], "processed_mode": "heuristic", "summary_basis": "snippet", "source_count": 1, "related_sources": [{"source_name": "Khmer Times", "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVmV5TFhMcElxNUxfRXIydUdlenJ2cGp6LUk2UDdJaEgwYy1veElDRmRYQWlaVUM0NUN1Y3drWVpnT04wN0NGalpaN3FEV0FBa3EwSWp4eHkxay1mWDNUamg0SnRsYjFNVHFmXzhLX0IzWUFSeFlHZGYtcnFFY3V2bGJQV0pINExyZFJSV1c5TzZ5SmtZQWhrTHcxSVpiOWh0Yl9KaS05NmExd3V1SlYwbl9aNDM5aGxER0E?oc=5"}]}, {"id": "4472560f5c6131d1", "category": "macro_market", "category_label": "宏观与摩擦", "category_full": "宏观数据与市场分割信号", "category_kicker": "MACRO & MARKET FRICTIONS", "title": "Govt pledges support to take Cambodian smart-grid tech global", "raw_title": "Govt pledges support to take Cambodian smart-grid tech global", "summary": "【宏观数据与市场分割信号】来自 Khmer Times 的定向监测线索：点击可直达原文核查细节。", "body_text": "", "body_zh": "", "detail_points": [], "image_url": "", "source_name": "Khmer Times", "lang": "en", "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQWRPNnVEQTJock5oek9aRFB6azRGeGxhVmxqTF9jOU9DdjVLZktNWGZHbEtTUlR6aHp4aVdYTlFSM0Y5MXRsM3RKbW1zY1VjNXJ1N0Vsb19KRGh6T3YyMVhua0oyYjJMSF9kWTNOYVl4UWprVmdFMDJaaTFpdkRZcUdOV2E4T3FKckdmTlVoM1JCcm01cE1aT21DaU1IOUJoWHpZ?oc=5", "direct_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQWRPNnVEQTJock5oek9aRFB6azRGeGxhVmxqTF9jOU9DdjVLZktNWGZHbEtTUlR6aHp4aVdYTlFSM0Y5MXRsM3RKbW1zY1VjNXJ1N0Vsb19KRGh6T3YyMVhua0oyYjJMSF9kWTNOYVl4UWprVmdFMDJaaTFpdkRZcUdOV2E4T3FKckdmTlVoM1JCcm01cE1aT21DaU1IOUJoWHpZ?oc=5", "published_at": "2026-12-04T23:18:47+00:00", "published_display": "12-05 07:18", "event_date": "2026-12-05", "importance": 3, "shock_level": "low", "sentiment": "neutral", "sentiment_score": 0.0, "policy_flag": false, "entities": [], "tags": ["宏观与摩擦"], "processed_mode": "heuristic", "summary_basis": "snippet", "source_count": 1, "related_sources": [{"source_name": "Khmer Times", "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQWRPNnVEQTJock5oek9aRFB6azRGeGxhVmxqTF9jOU9DdjVLZktNWGZHbEtTUlR6aHp4aVdYTlFSM0Y5MXRsM3RKbW1zY1VjNXJ1N0Vsb19KRGh6T3YyMVhua0oyYjJMSF9kWTNOYVl4UWprVmdFMDJaaTFpdkRZcUdOV2E4T3FKckdmTlVoM1JCcm01cE1aT21DaU1IOUJoWHpZ?oc=5"}]}, {"id": "566803de178f8f6d", "category": "political_gov", "category_label": "政局与反腐", "category_full": "政治人事、反腐与治理", "category_kicker": "POLITICAL ECONOMY & GOVERNANCE", "title": "MSMEs Must Build Quality and Public Trust to Thrive, Hun Manet Says", "raw_title": "MSMEs Must Build Quality and Public Trust to Thrive, Hun Manet Says", "summary": "【政治人事、反腐与治理】来自 Cambodianess 的定向监测线索：涉及 洪玛奈政府/治理，点击可直达原文核查细节。", "body_text": "", "body_zh": "", "detail_points": [], "image_url": "", "source_name": "Cambodianess", "lang": "en", "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbVpzczFWd1Z3Vy1QclJFVmJteXhnRy1TYklhNHplYml2X1FUTUMwZHlQcmFySVFORUFoMmpRN0ZxZjBzNVNiXzE5UDZnZmlZbFhNeE1PN3VRbVJYc0lycDgwekwwaEFnVDRkNUozRUNXR3lQQ3ViSFB5Z1FfT2dGMTI2QmhuclEwaUliVzBGcW52NlF3Q29vZTdwUDlzQ0RVdkxXODAtZHREZjUySlE?oc=5", "direct_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbVpzczFWd1Z3Vy1QclJFVmJteXhnRy1TYklhNHplYml2X1FUTUMwZHlQcmFySVFORUFoMmpRN0ZxZjBzNVNiXzE5UDZnZmlZbFhNeE1PN3VRbVJYc0lycDgwekwwaEFnVDRkNUozRUNXR3lQQ3ViSFB5Z1FfT2dGMTI2QmhuclEwaUliVzBGcW52NlF3Q29vZTdwUDlzQ0RVdkxXODAtZHREZjUySlE?oc=5", "published_at": "2026-12-04T22:51:33+00:00", "published_display": "12-05 06:51", "event_date": "2026-12-05", "importance": 3, "shock_level": "low", "sentiment": "neutral", "sentiment_score": 0.0, "policy_flag": false, "entities": ["洪玛奈政府/治理"], "tags": ["洪玛奈政府/治理"], "processed_mode": "heuristic", "summary_basis": "snippet", "source_count": 1, "related_sources": [{"source_name": "Cambodianess", "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbVpzczFWd1Z3Vy1QclJFVmJteXhnRy1TYklhNHplYml2X1FUTUMwZHlQcmFySVFORUFoMmpRN0ZxZjBzNVNiXzE5UDZnZmlZbFhNeE1PN3VRbVJYc0lycDgwekwwaEFnVDRkNUozRUNXR3lQQ3ViSFB5Z1FfT2dGMTI2QmhuclEwaUliVzBGcW52NlF3Q29vZTdwUDlzQ0RVdkxXODAtZHREZjUySlE?oc=5"}]}, {"id": "f29de3e80586ee40", "category": "trade_fdi", "category_label": "贸易与关税", "category_full": "国际贸易、关税与供应链", "category_kicker": "TRADE, TARIFFS & SUPPLY CHAIN", "title": "Garment workers in Cambodia are feeling the heat from climate change—fashion brands…", "raw_title": "Garment workers in Cambodia are feeling the heat from climate change—fashion brands soon will too", "summary": "【国际贸易、关税与供应链】来自 Phys.org 的定向监测线索：涉及 美柬关税/光伏纺织，点击可直达原文核查细节。", "body_text": "", "body_zh": "", "detail_points": [], "image_url": "", "source_name": "Phys.org", "lang": "en", "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZUI5d2VXUU9iSmd1MUs5a3l3dndmMFZRRnVkTlpmOTJIS01JV2hyd3ljclBRdGlNOE1lblRqYUhoUmV2dTFBbXJZUEY2MVdMRUZuM001OUhFZXZkQlBIb2RuRkhaajJpOERodFNwbE5kYkFwdHZUMGYzbFdmYWh3eQ?oc=5", "direct_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZUI5d2VXUU9iSmd1MUs5a3l3dndmMFZRRnVkTlpmOTJIS01JV2hyd3ljclBRdGlNOE1lblRqYUhoUmV2dTFBbXJZUEY2MVdMRUZuM001OUhFZXZkQlBIb2RuRkhaajJpOERodFNwbE5kYkFwdHZUMGYzbFdmYWh3eQ?oc=5", "published_at": "2026-12-04T21:40:02+00:00", "published_display": "12-05 05:40", "event_date": "2026-12-05", "importance": 3, "shock_level": "low", "sentiment": "neutral", "sentiment_score": 0.0, "policy_flag": true, "entities": ["美柬关税/光伏纺织"], "tags": ["美柬关税/光伏纺织"], "processed_mode": "heuristic", "summary_basis": "snippet", "source_count": 1, "related_sources": [{"source_name": "Phys.org", "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZUI5d2VXUU9iSmd1MUs5a3l3dndmMFZRRnVkTlpmOTJIS01JV2hyd3ljclBRdGlNOE1lblRqYUhoUmV2dTFBbXJZUEY2MVdMRUZuM001OUhFZXZkQlBIb2RuRkhaajJpOERodFNwbE5kYkFwdHZUMGYzbFdmYWh3eQ?oc=5"}]}];
+    const SOURCES = [{"id": "cir_en", "name": "Cambodia Investment Review", "lang": "en", "count": 10, "error": null}, {"id": "gnews_zh_finance", "name": "中文柬埔寨政经快讯", "lang": "zh", "count": 7, "error": null}, {"id": "bing_trade", "name": "关税、运河与外资（Bing）", "lang": "en", "count": 0, "error": "ParseError: syntax error: line 1, column 0"}, {"id": "gnews_en_intl", "name": "国际外媒柬埔寨政经", "lang": "en", "count": 1, "error": null}, {"id": "bing_macro", "name": "宏观与多边评估（Bing）", "lang": "en", "count": 0, "error": "ParseError: syntax error: line 1, column 0"}, {"id": "bing_politics", "name": "政局与治理（Bing）", "lang": "en", "count": 0, "error": "ParseError: syntax error: line 1, column 0"}, {"id": "bing_official", "name": "柬埔寨官方机构（NBC/CDC/财政部/CSX）", "lang": "en", "count": 0, "error": "ParseError: syntax error: line 1, column 0"}, {"id": "gnews_en_local", "name": "柬埔寨本土英文主流报刊", "lang": "en", "count": 10, "error": null}, {"id": "gnews_en_policy", "name": "柬央行与财税政策线索", "lang": "en", "count": 2, "error": null}, {"id": "gnews_en_trade", "name": "柬贸易、关税与FDI", "lang": "en", "count": 3, "error": null}, {"id": "gnews_en_credit", "name": "柬银行与小额信贷风险", "lang": "en", "count": 3, "error": null}, {"id": "bing_policy", "name": "监管、财税与金融政策（Bing）", "lang": "en", "count": 0, "error": "ParseError: syntax error: line 1, column 0"}, {"id": "bing_credit", "name": "银行、MFI与地产信用（Bing）", "lang": "en", "count": 0, "error": "ParseError: syntax error: line 1, column 0"}];
+    const BRIEFING_MD = "# 柬埔寨金融实证政经简报 (2026-12-05)\n> 更新时间：2026-12-05 22:27 (UTC+8) | 模式：零密钥直出模式 | 本期精选 20 条（高冲击候选 0 条）\n\n## 1. 制度改革与金融监管（1 条）\n\n1. **Metfone Launches 5G FWA Internet Service, Offering a New Connection Option for…**\n   - 【制度改革与金融监管】来自 Phnom Penh Post 的定向监测线索：点击可直达原文核查细节。\n   - 来源：Phnom Penh Post（12-05 12:44） | 情绪：中性 | [原文](https://news.google.com/rss/articles/CBMizwFBVV95cUxPN3p3T0ZDREtTU1ZoWXR4eGpHQXZIVzkwSGs0aTZDSmxIbkthbnk1N0xvS05GU0k0UWs2MWNrYjdBZ3phSlkxcGZoRnVFMF9DZ09CTld4T2RKRzJGMEpHZEU5SF82VHlSRGVROTZVYVJhMkYxS3FvbW1uWjlsSHBiZVRVenNuWE52QnVnUGoyeW5lOWh0NVdOQ1BiVF93TWViZGJSTEZUTWE1MFhPV05FZ25XeGZEVXFNRG1aeGJVWDgyTHVjZ2FOdFZuVmQtNW8?oc=5)\n\n## 2. 国际贸易、关税与供应链（4 条）\n\n1. **柬埔寨推介榴莲、腰果等农产品投资机遇 力促对华出口**\n   - 【国际贸易、关税与供应链】来自 东盟头条 的定向监测线索：点击可直达原文核查细节。\n   - 来源：东盟头条（12-05 15:15） | 情绪：中性 | [原文](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBxaUVwRjRZNmFSc1E0cnF5NkVDU3RGS0dHcjhQZjNINXo5ZTVaSlpvU2tJX1BGNGpSZ1FaaG1fN0IxVDZJb3VhR1o1UQ?oc=5)\n\n2. **Cambodia and Vietnam Pledge to Strengthen and Expand Bilateral Cooperation Across Nine…**\n   - 【国际贸易、关税与供应链】来自 Construction & Property News 的定向监测线索：点击可直达原文核查细节。\n   - 来源：Construction & Property News（12-05 08:01） | 情绪：偏多 | [原文](https://news.google.com/rss/articles/CBMizgFBVV95cUxQcDFMTm5NdzltVzdnY2x0Wjl1czhjTGRILW1kWGoxeWpTeGhNMmt4cnlmUmZ3QVVCd3ZudnM5Ni1yNERxQ1RJY1pOM09FczVVWlowY0plYkdPMktXLVhaT21NdlF4ZjNpckZzenQwTTJaMXlBMnVRVzlHNTMtQ2dZSFpYMHJpRzdIbmdCZ0U0ajM4Y1Fqb1NkcFlhbng2N1g3S1ZBcmY1a2E0VEw5dUphanF5R1dQazFQcVhQanVkQlp0NTFGeW11aERVaTkzUQ?oc=5)\n\n3. **Cambodia joins GMS talks in Hanoi on regional investment and digitalisation**\n   - 【国际贸易、关税与供应链】来自 Khmer Times 的定向监测线索：点击可直达原文核查细节。\n   - 来源：Khmer Times（12-05 07:42） | 情绪：中性 | [原文](https://news.google.com/rss/articles/CBMitgFBVV95cUxONzUycUxsSW1kTnp3UEczZWNyTlBfY19nQjFOd3ZfazhRYjlYZlhfRmR3RW04RENGSDNIQ2NEWGJHWmRLZjNkVG5mQWE5cGhIMWMwekc4QnY1eDBJd0NGTU5OLUpabGVqSzFTZWRuM1Jzb2duQlNWQ1l3WE5IWnAxbkRPTnJ2MDZoelZxd2RBRXFtQzR0Vm02WVdsWjJOVTBlTWI5M1NNcnk0bTNaT2JjS3ZXVC1OUQ?oc=5)\n\n4. **Garment workers in Cambodia are feeling the heat from climate change—fashion brands…**\n   - 【国际贸易、关税与供应链】来自 Phys.org 的定向监测线索：涉及 美柬关税/光伏纺织，点击可直达原文核查细节。\n   - 来源：Phys.org（12-05 05:40） | 情绪：中性 | 主体：美柬关税/光伏纺织 | [原文](https://news.google.com/rss/articles/CBMigAFBVV95cUxPZUI5d2VXUU9iSmd1MUs5a3l3dndmMFZRRnVkTlpmOTJIS01JV2hyd3ljclBRdGlNOE1lblRqYUhoUmV2dTFBbXJZUEY2MVdMRUZuM001OUhFZXZkQlBIb2RuRkhaajJpOERodFNwbE5kYkFwdHZUMGYzbFdmYWh3eQ?oc=5)\n\n## 3. 宏观数据与市场分割信号（12 条）\n\n1. **美国驻柬埔寨大使赴班迭棉吉省考察人道主义援助项目**\n   - 【宏观数据与市场分割信号】来自 东盟头条 的定向监测线索：点击可直达原文核查细节。\n   - 来源：东盟头条（12-05 17:38） | 情绪：中性 | [原文](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBGNEhzb2hNdldFbmtoYjhxb2dtZ0JiakNlRXVZRG50bWEzR3VlNUNhSEppRm1xNG1xNTVfMUFDN3RrRTZTZzdzMUFBbw?oc=5)\n\n2. **柬埔寨归国移民劳工中心揭牌启用**\n   - 【宏观数据与市场分割信号】来自 柬华日报 的定向监测线索：点击可直达原文核查细节。\n   - 来源：柬华日报（12-05 17:30） | 情绪：中性 | [原文](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1TUE4tUE4wSDgyTUxZcTEtcVFIMENtU2xMMTJCSV9udVpjN3RSVjlrNHZXTkRyWkMzeEE2WUdXbDlfenBPaEJzLVo0QWF5N3UyTmtxQ01fWQ?oc=5)\n\n3. **柬埔寨签署“东盟公路网”备忘录 强化区域陆路互联互通**\n   - 【宏观数据与市场分割信号】来自 柬华日报 的定向监测线索：点击可直达原文核查细节。\n   - 来源：柬华日报（12-05 17:12） | 情绪：中性 | [原文](https://news.google.com/rss/articles/CBMiV0FVX3lxTE51ME1ONDJzYVd5QVVvcGVPMThqSXFhVnpsRmFTUHBIdWhwLVNyLWxHY29xS1NxdURfQ05QY3V4ODZYamVYd2tRdWJSVklKMUk5cmdQcnBlYw?oc=5)\n\n4. **柬埔寨商业部大臣倡议从教育文化、社区经济和商业合作三方面推进东盟共同体建设**\n   - 【宏观数据与市场分割信号】来自 东盟头条 的定向监测线索：点击可直达原文核查细节。\n   - 来源：东盟头条（12-05 16:52） | 情绪：偏多 | [原文](https://news.google.com/rss/articles/CBMiS0FVX3lxTE45VnJLbGQxU193SzdXSFlBc0psSzlwYzV3QzZnMkhBb01KX2RqT2Z3QWNSUnRmdU9PenZJbzhSdFB0OVRNekFDVXpJTQ?oc=5)\n\n5. **韩国驻柬大使向韩国总统李在明汇报：称柬埔寨安全状况改善…**\n   - 【宏观数据与市场分割信号】来自 东盟头条 的定向监测线索：点击可直达原文核查细节。\n   - 来源：东盟头条（12-05 16:52） | 情绪：中性 | [原文](https://news.google.com/rss/articles/CBMiS0FVX3lxTFB1RUk4WHZYTFRCTVdNR2RpSnpOMF91ZmdvZ0I2V3ZrZ3kwUUZ5cTJldWszN3ROY3dnaWc3a0M1dXRlUlZEYnlXSkRSWQ?oc=5)\n\n6. **Cambodia Hosts the World Teochew Entrepreneurs Convention for the First Time**\n   - 【宏观数据与市场分割信号】来自 Kiripost 的定向监测线索：点击可直达原文核查细节。\n   - 来源：Kiripost（12-05 15:18） | 情绪：中性 | [原文](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeWo0c21GTjlBT0ZxYjFuTXhYVklGa19Kd0ZIS2pyMGdJdTRJSmVGNjU0eHRPZ3NnMWZ5VXExOWhPNXBDWWlpSVhOTHdSbG1iZTUySl95SWZJS3FvVnM1NG42VUZTNzhaUktQX0YwbVdMalpWbUdBQldVbjJlTlhDaHA1WTNnSkQ2V3ZieVFVWW5VVTd2aWZKUkdkRHkwSXVoc0FFNG1kVTk?oc=5)\n\n7. **Prudential Cambodia Unveils PRUWealth Elite: Grow Wealth, Safeguard Family Legacy**\n   - 【宏观数据与市场分割信号】来自 Phnom Penh Post 的定向监测线索：点击可直达原文核查细节。\n   - 来源：Phnom Penh Post（12-05 14:46） | 情绪：中性 | [原文](https://news.google.com/rss/articles/CBMitgFBVV95cUxQNnMwOVA3blJVT0FhTEx2cEpDQ0EwMVdFXzloQTBRX2pHUTRMV1NpU2Q0NW1EV2V2S0taNGF4bU0tbWRPMFJWNU40V1dMQVZidDZjVjRLc2hfSU03dWFXWFpyTmpncW5EQ0F3amRBQ00tdk5OM2EyRmN5bVlKSG5UeU5TV2Y0d0JCSWxJWjYzNzBkOVN4WXM3UTgyTk9ybFg4cFFUcTc4bzJ4RnlZekJpSURxTmFPUQ?oc=5)\n\n8. **UNCLOS commission to inspect gulf sites next week, Cambodia pledges confidentiality**\n   - 【宏观数据与市场分割信号】来自 Phnom Penh Post 的定向监测线索：点击可直达原文核查细节。\n   - 来源：Phnom Penh Post（12-05 11:43） | 情绪：中性 | [原文](https://news.google.com/rss/articles/CBMiugFBVV95cUxOemVydUJCNHFVTmV6N201ZWdDNkZ0a3lwTEdrMFFaLW5UUzhwWmMyeGhISVhzTG82ZkZuVm5DTlczck9YLTNuWFM5N00xNno5SXVQajUxTkhKYm5LQ2E5Zkw0aXBNbWZnb1lMTFNucGltOGVhNHRMVWN6X1UzUXRMbFBLMUJyQnpzMXNWYnEzZFZONl9SaFBXcU0yYzhWYUNCMGQ5MHY1QXBmdGt5SVB0T1c3WFU2ZUo4Y0E?oc=5)\n\n9. **Ukraine’s Drone Warfare Lessons Prompt Calls for Cambodia to Rethink Defence Strategy**\n   - 【宏观数据与市场分割信号】来自 Kiripost 的定向监测线索：点击可直达原文核查细节。\n   - 来源：Kiripost（12-05 09:17） | 情绪：中性 | [原文](https://news.google.com/rss/articles/CBMiswFBVV95cUxOZ3lfOVZZSV9TMlRucU5BT3Q4Uzg5SVNTdjlaX0xyNTV1VTR1ckVaWk00a2hoX2E1ckZ1NDVOTGRZdFdaSng4ZzhlVHhZTXJPMEtDVkRndUJ2WDU4TjEwZVMwVnQ3WHlYUmFPeU9hdEpMWmlwMW5IUDFOT3ZiNjFPbU02QmhGWExhZVVWSkpwZ3liX2hjaWg5OW4xYWRtNmtEMjJMcUhvQXZCWndqc24tM2doOA?oc=5)\n\n10. **Cambodian cashew nuts gain international exposure at Business Chance EXPO 2026 in Tokyo**\n   - 【宏观数据与市场分割信号】来自 Khmer Times 的定向监测线索：点击可直达原文核查细节。\n   - 来源：Khmer Times（12-05 07:51） | 情绪：中性 | [原文](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQN1VXRW9tTlFOZkVxN0dEZ0FrUTgyOHRtYklidFMwb3pZUmdaUkxzak9QczBtRmxyQ3dBRTkweGxBNnVQWlYwdXZaMXdvYjBmaUV2Zi1tNkRhYUk?oc=5)\n\n11. **Cambodia, Laos discuss cross-border bridge and rail links to boost connectivity**\n   - 【宏观数据与市场分割信号】来自 Khmer Times 的定向监测线索：点击可直达原文核查细节。\n   - 来源：Khmer Times（12-05 07:37） | 情绪：偏多 | [原文](https://news.google.com/rss/articles/CBMiugFBVV95cUxNVmV5TFhMcElxNUxfRXIydUdlenJ2cGp6LUk2UDdJaEgwYy1veElDRmRYQWlaVUM0NUN1Y3drWVpnT04wN0NGalpaN3FEV0FBa3EwSWp4eHkxay1mWDNUamg0SnRsYjFNVHFmXzhLX0IzWUFSeFlHZGYtcnFFY3V2bGJQV0pINExyZFJSV1c5TzZ5SmtZQWhrTHcxSVpiOWh0Yl9KaS05NmExd3V1SlYwbl9aNDM5aGxER0E?oc=5)\n\n12. **Govt pledges support to take Cambodian smart-grid tech global**\n   - 【宏观数据与市场分割信号】来自 Khmer Times 的定向监测线索：点击可直达原文核查细节。\n   - 来源：Khmer Times（12-05 07:18） | 情绪：中性 | [原文](https://news.google.com/rss/articles/CBMiowFBVV95cUxQQWRPNnVEQTJock5oek9aRFB6azRGeGxhVmxqTF9jOU9DdjVLZktNWGZHbEtTUlR6aHp4aVdYTlFSM0Y5MXRsM3RKbW1zY1VjNXJ1N0Vsb19KRGh6T3YyMVhua0oyYjJMSF9kWTNOYVl4UWprVmdFMDJaaTFpdkRZcUdOV2E4T3FKckdmTlVoM1JCcm01cE1aT21DaU1IOUJoWHpZ?oc=5)\n\n## 4. 政治人事、反腐与治理（2 条）\n\n1. **国企民企搭台，潮商抱团出海 柬埔寨华青总会专场对接会共拓东盟新蓝海**\n   - 【政治人事、反腐与治理】来自 柬华日报 的定向监测线索：点击可直达原文核查细节。\n   - 来源：柬华日报（12-05 11:19） | 情绪：中性 | [原文](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1pZW9qbkQyUmRKM29sd0l2M1o1UGFPS0JQVnNVZ2F2UjJqX0hfY2NuMkJGei1nbUkxTzJyTGQwNnJ4cDNJRTl2c29OcnRycmQ1M3JXbld2OA?oc=5)\n\n2. **MSMEs Must Build Quality and Public Trust to Thrive, Hun Manet Says**\n   - 【政治人事、反腐与治理】来自 Cambodianess 的定向监测线索：涉及 洪玛奈政府/治理，点击可直达原文核查细节。\n   - 来源：Cambodianess（12-05 06:51） | 情绪：中性 | 主体：洪玛奈政府/治理 | [原文](https://news.google.com/rss/articles/CBMirgFBVV95cUxNbVpzczFWd1Z3Vy1QclJFVmJteXhnRy1TYklhNHplYml2X1FUTUMwZHlQcmFySVFORUFoMmpRN0ZxZjBzNVNiXzE5UDZnZmlZbFhNeE1PN3VRbVJYc0lycDgwekwwaEFnVDRkNUozRUNXR3lQQ3ViSFB5Z1FfT2dGMTI2QmhuclEwaUliVzBGcW52NlF3Q29vZTdwUDlzQ0RVdkxXODAtZHREZjUySlE?oc=5)\n\n## 5. 公司信用、银行坏账与治理（1 条）\n\n1. **26 years of searching for the remains of Vietnamese martyrs in Cambodia: The bond…**\n   - 【公司信用、银行坏账与治理】来自 Vietnam.vn 的定向监测线索：点击可直达原文核查细节。\n   - 来源：Vietnam.vn（12-05 08:28） | 情绪：中性 | [原文](https://news.google.com/rss/articles/CBMinwFBVV95cUxORzZIOW5WWmNMM2V1bHRzVGt5d2RxMi1WVDg4djd0MUJDbXZsMjdmVzh2NWpoUEtwWUd1bFc5akdOQ09KRnNpVEJERXN5ZV9pSUtkNHAzcWZPWHh4MlcxMWwzdUxTMUNWcVFsUHV3QzB6SllLYS1zODY4THp6YnlRLXZ0OV9OQURyZG5YY2czdHhrZDBRRVhWblF0ZFNwakE?oc=5)\n";
+    const EVENTS_CSV = "country_code,country_zh,country_en,event_date,published_at_cn,category_code,category_label,shock_level,policy_flag,sentiment,sentiment_score,importance,entities,title,summary,source_name,lang,url,processed_mode\r\nKH,柬埔寨,Cambodia,2026-12-05,2026-12-05 17:38:43,macro_market,宏观数据与市场分割信号,low,0,neutral,0.0,3,,美国驻柬埔寨大使赴班迭棉吉省考察人道主义援助项目,【宏观数据与市场分割信号】来自 东盟头条 的定向监测线索：点击可直达原文核查细节。,东盟头条,zh,https://news.google.com/rss/articles/CBMiS0FVX3lxTFBGNEhzb2hNdldFbmtoYjhxb2dtZ0JiakNlRXVZRG50bWEzR3VlNUNhSEppRm1xNG1xNTVfMUFDN3RrRTZTZzdzMUFBbw?oc=5,heuristic\r\nKH,柬埔寨,Cambodia,2026-12-05,2026-12-05 17:30:13,macro_market,宏观数据与市场分割信号,low,0,neutral,0.0,3,,柬埔寨归国移民劳工中心揭牌启用,【宏观数据与市场分割信号】来自 柬华日报 的定向监测线索：点击可直达原文核查细节。,柬华日报,zh,https://news.google.com/rss/articles/CBMiV0FVX3lxTE1TUE4tUE4wSDgyTUxZcTEtcVFIMENtU2xMMTJCSV9udVpjN3RSVjlrNHZXTkRyWkMzeEE2WUdXbDlfenBPaEJzLVo0QWF5N3UyTmtxQ01fWQ?oc=5,heuristic\r\nKH,柬埔寨,Cambodia,2026-12-05,2026-12-05 17:12:27,macro_market,宏观数据与市场分割信号,low,0,neutral,0.0,3,,柬埔寨签署“东盟公路网”备忘录 强化区域陆路互联互通,【宏观数据与市场分割信号】来自 柬华日报 的定向监测线索：点击可直达原文核查细节。,柬华日报,zh,https://news.google.com/rss/articles/CBMiV0FVX3lxTE51ME1ONDJzYVd5QVVvcGVPMThqSXFhVnpsRmFTUHBIdWhwLVNyLWxHY29xS1NxdURfQ05QY3V4ODZYamVYd2tRdWJSVklKMUk5cmdQcnBlYw?oc=5,heuristic\r\nKH,柬埔寨,Cambodia,2026-12-05,2026-12-05 16:52:25,macro_market,宏观数据与市场分割信号,low,0,positive,0.55,3,,柬埔寨商业部大臣倡议从教育文化、社区经济和商业合作三方面推进东盟共同体建设,【宏观数据与市场分割信号】来自 东盟头条 的定向监测线索：点击可直达原文核查细节。,东盟头条,zh,https://news.google.com/rss/articles/CBMiS0FVX3lxTE45VnJLbGQxU193SzdXSFlBc0psSzlwYzV3QzZnMkhBb01KX2RqT2Z3QWNSUnRmdU9PenZJbzhSdFB0OVRNekFDVXpJTQ?oc=5,heuristic\r\nKH,柬埔寨,Cambodia,2026-12-05,2026-12-05 16:52:25,macro_market,宏观数据与市场分割信号,low,0,neutral,0.0,3,,韩国驻柬大使向韩国总统李在明汇报：称柬埔寨安全状况改善…,【宏观数据与市场分割信号】来自 东盟头条 的定向监测线索：点击可直达原文核查细节。,东盟头条,zh,https://news.google.com/rss/articles/CBMiS0FVX3lxTFB1RUk4WHZYTFRCTVdNR2RpSnpOMF91ZmdvZ0I2V3ZrZ3kwUUZ5cTJldWszN3ROY3dnaWc3a0M1dXRlUlZEYnlXSkRSWQ?oc=5,heuristic\r\nKH,柬埔寨,Cambodia,2026-12-05,2026-12-05 15:18:42,macro_market,宏观数据与市场分割信号,low,0,neutral,0.0,3,,Cambodia Hosts the World Teochew Entrepreneurs Convention for the First Time,【宏观数据与市场分割信号】来自 Kiripost 的定向监测线索：点击可直达原文核查细节。,Kiripost,en,https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeWo0c21GTjlBT0ZxYjFuTXhYVklGa19Kd0ZIS2pyMGdJdTRJSmVGNjU0eHRPZ3NnMWZ5VXExOWhPNXBDWWlpSVhOTHdSbG1iZTUySl95SWZJS3FvVnM1NG42VUZTNzhaUktQX0YwbVdMalpWbUdBQldVbjJlTlhDaHA1WTNnSkQ2V3ZieVFVWW5VVTd2aWZKUkdkRHkwSXVoc0FFNG1kVTk?oc=5,heuristic\r\nKH,柬埔寨,Cambodia,2026-12-05,2026-12-05 15:15:49,trade_fdi,国际贸易、关税与供应链,medium,1,neutral,0.0,4,,柬埔寨推介榴莲、腰果等农产品投资机遇 力促对华出口,【国际贸易、关税与供应链】来自 东盟头条 的定向监测线索：点击可直达原文核查细节。,东盟头条,zh,https://news.google.com/rss/articles/CBMiS0FVX3lxTFBxaUVwRjRZNmFSc1E0cnF5NkVDU3RGS0dHcjhQZjNINXo5ZTVaSlpvU2tJX1BGNGpSZ1FaaG1fN0IxVDZJb3VhR1o1UQ?oc=5,heuristic\r\nKH,柬埔寨,Cambodia,2026-12-05,2026-12-05 14:46:19,macro_market,宏观数据与市场分割信号,low,0,neutral,0.0,3,,\"Prudential Cambodia Unveils PRUWealth Elite: Grow Wealth, Safeguard Family Legacy\",【宏观数据与市场分割信号】来自 Phnom Penh Post 的定向监测线索：点击可直达原文核查细节。,Phnom Penh Post,en,https://news.google.com/rss/articles/CBMitgFBVV95cUxQNnMwOVA3blJVT0FhTEx2cEpDQ0EwMVdFXzloQTBRX2pHUTRMV1NpU2Q0NW1EV2V2S0taNGF4bU0tbWRPMFJWNU40V1dMQVZidDZjVjRLc2hfSU03dWFXWFpyTmpncW5EQ0F3amRBQ00tdk5OM2EyRmN5bVlKSG5UeU5TV2Y0d0JCSWxJWjYzNzBkOVN4WXM3UTgyTk9ybFg4cFFUcTc4bzJ4RnlZekJpSURxTmFPUQ?oc=5,heuristic\r\nKH,柬埔寨,Cambodia,2026-12-05,2026-12-05 12:44:19,policy_reg,制度改革与金融监管,low,1,neutral,0.0,3,,\"Metfone Launches 5G FWA Internet Service, Offering a New Connection Option for…\",【制度改革与金融监管】来自 Phnom Penh Post 的定向监测线索：点击可直达原文核查细节。,Phnom Penh Post,en,https://news.google.com/rss/articles/CBMizwFBVV95cUxPN3p3T0ZDREtTU1ZoWXR4eGpHQXZIVzkwSGs0aTZDSmxIbkthbnk1N0xvS05GU0k0UWs2MWNrYjdBZ3phSlkxcGZoRnVFMF9DZ09CTld4T2RKRzJGMEpHZEU5SF82VHlSRGVROTZVYVJhMkYxS3FvbW1uWjlsSHBiZVRVenNuWE52QnVnUGoyeW5lOWh0NVdOQ1BiVF93TWViZGJSTEZUTWE1MFhPV05FZ25XeGZEVXFNRG1aeGJVWDgyTHVjZ2FOdFZuVmQtNW8?oc=5,heuristic\r\nKH,柬埔寨,Cambodia,2026-12-05,2026-12-05 11:43:53,macro_market,宏观数据与市场分割信号,low,0,neutral,0.0,3,,\"UNCLOS commission to inspect gulf sites next week, Cambodia pledges confidentiality\",【宏观数据与市场分割信号】来自 Phnom Penh Post 的定向监测线索：点击可直达原文核查细节。,Phnom Penh Post,en,https://news.google.com/rss/articles/CBMiugFBVV95cUxOemVydUJCNHFVTmV6N201ZWdDNkZ0a3lwTEdrMFFaLW5UUzhwWmMyeGhISVhzTG82ZkZuVm5DTlczck9YLTNuWFM5N00xNno5SXVQajUxTkhKYm5LQ2E5Zkw0aXBNbWZnb1lMTFNucGltOGVhNHRMVWN6X1UzUXRMbFBLMUJyQnpzMXNWYnEzZFZONl9SaFBXcU0yYzhWYUNCMGQ5MHY1QXBmdGt5SVB0T1c3WFU2ZUo4Y0E?oc=5,heuristic\r\nKH,柬埔寨,Cambodia,2026-12-05,2026-12-05 11:19:01,political_gov,政治人事、反腐与治理,low,0,neutral,0.0,3,,国企民企搭台，潮商抱团出海 柬埔寨华青总会专场对接会共拓东盟新蓝海,【政治人事、反腐与治理】来自 柬华日报 的定向监测线索：点击可直达原文核查细节。,柬华日报,zh,https://news.google.com/rss/articles/CBMiV0FVX3lxTE1pZW9qbkQyUmRKM29sd0l2M1o1UGFPS0JQVnNVZ2F2UjJqX0hfY2NuMkJGei1nbUkxTzJyTGQwNnJ4cDNJRTl2c29OcnRycmQ1M3JXbld2OA?oc=5,heuristic\r\nKH,柬埔寨,Cambodia,2026-12-05,2026-12-05 09:17:00,macro_market,宏观数据与市场分割信号,low,0,neutral,0.0,3,,Ukraine’s Drone Warfare Lessons Prompt Calls for Cambodia to Rethink Defence Strategy,【宏观数据与市场分割信号】来自 Kiripost 的定向监测线索：点击可直达原文核查细节。,Kiripost,en,https://news.google.com/rss/articles/CBMiswFBVV95cUxOZ3lfOVZZSV9TMlRucU5BT3Q4Uzg5SVNTdjlaX0xyNTV1VTR1ckVaWk00a2hoX2E1ckZ1NDVOTGRZdFdaSng4ZzhlVHhZTXJPMEtDVkRndUJ2WDU4TjEwZVMwVnQ3WHlYUmFPeU9hdEpMWmlwMW5IUDFOT3ZiNjFPbU02QmhGWExhZVVWSkpwZ3liX2hjaWg5OW4xYWRtNmtEMjJMcUhvQXZCWndqc24tM2doOA?oc=5,heuristic\r\nKH,柬埔寨,Cambodia,2026-12-05,2026-12-05 08:28:45,corp_credit,公司信用、银行坏账与治理,low,0,neutral,0.0,3,,26 years of searching for the remains of Vietnamese martyrs in Cambodia: The bond…,【公司信用、银行坏账与治理】来自 Vietnam.vn 的定向监测线索：点击可直达原文核查细节。,Vietnam.vn,en,https://news.google.com/rss/articles/CBMinwFBVV95cUxORzZIOW5WWmNMM2V1bHRzVGt5d2RxMi1WVDg4djd0MUJDbXZsMjdmVzh2NWpoUEtwWUd1bFc5akdOQ09KRnNpVEJERXN5ZV9pSUtkNHAzcWZPWHh4MlcxMWwzdUxTMUNWcVFsUHV3QzB6SllLYS1zODY4THp6YnlRLXZ0OV9OQURyZG5YY2czdHhrZDBRRVhWblF0ZFNwakE?oc=5,heuristic\r\nKH,柬埔寨,Cambodia,2026-12-05,2026-12-05 08:01:04,trade_fdi,国际贸易、关税与供应链,low,1,positive,0.55,3,,Cambodia and Vietnam Pledge to Strengthen and Expand Bilateral Cooperation Across Nine…,【国际贸易、关税与供应链】来自 Construction & Property News 的定向监测线索：点击可直达原文核查细节。,Construction & Property News,en,https://news.google.com/rss/articles/CBMizgFBVV95cUxQcDFMTm5NdzltVzdnY2x0Wjl1czhjTGRILW1kWGoxeWpTeGhNMmt4cnlmUmZ3QVVCd3ZudnM5Ni1yNERxQ1RJY1pOM09FczVVWlowY0plYkdPMktXLVhaT21NdlF4ZjNpckZzenQwTTJaMXlBMnVRVzlHNTMtQ2dZSFpYMHJpRzdIbmdCZ0U0ajM4Y1Fqb1NkcFlhbng2N1g3S1ZBcmY1a2E0VEw5dUphanF5R1dQazFQcVhQanVkQlp0NTFGeW11aERVaTkzUQ?oc=5,heuristic\r\nKH,柬埔寨,Cambodia,2026-12-05,2026-12-05 07:51:11,macro_market,宏观数据与市场分割信号,low,0,neutral,0.0,3,,Cambodian cashew nuts gain international exposure at Business Chance EXPO 2026 in Tokyo,【宏观数据与市场分割信号】来自 Khmer Times 的定向监测线索：点击可直达原文核查细节。,Khmer Times,en,https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQN1VXRW9tTlFOZkVxN0dEZ0FrUTgyOHRtYklidFMwb3pZUmdaUkxzak9QczBtRmxyQ3dBRTkweGxBNnVQWlYwdXZaMXdvYjBmaUV2Zi1tNkRhYUk?oc=5,heuristic\r\nKH,柬埔寨,Cambodia,2026-12-05,2026-12-05 07:42:07,trade_fdi,国际贸易、关税与供应链,low,1,neutral,0.0,3,,Cambodia joins GMS talks in Hanoi on regional investment and digitalisation,【国际贸易、关税与供应链】来自 Khmer Times 的定向监测线索：点击可直达原文核查细节。,Khmer Times,en,https://news.google.com/rss/articles/CBMitgFBVV95cUxONzUycUxsSW1kTnp3UEczZWNyTlBfY19nQjFOd3ZfazhRYjlYZlhfRmR3RW04RENGSDNIQ2NEWGJHWmRLZjNkVG5mQWE5cGhIMWMwekc4QnY1eDBJd0NGTU5OLUpabGVqSzFTZWRuM1Jzb2duQlNWQ1l3WE5IWnAxbkRPTnJ2MDZoelZxd2RBRXFtQzR0Vm02WVdsWjJOVTBlTWI5M1NNcnk0bTNaT2JjS3ZXVC1OUQ?oc=5,heuristic\r\nKH,柬埔寨,Cambodia,2026-12-05,2026-12-05 07:37:15,macro_market,宏观数据与市场分割信号,low,0,positive,0.55,3,,\"Cambodia, Laos discuss cross-border bridge and rail links to boost connectivity\",【宏观数据与市场分割信号】来自 Khmer Times 的定向监测线索：点击可直达原文核查细节。,Khmer Times,en,https://news.google.com/rss/articles/CBMiugFBVV95cUxNVmV5TFhMcElxNUxfRXIydUdlenJ2cGp6LUk2UDdJaEgwYy1veElDRmRYQWlaVUM0NUN1Y3drWVpnT04wN0NGalpaN3FEV0FBa3EwSWp4eHkxay1mWDNUamg0SnRsYjFNVHFmXzhLX0IzWUFSeFlHZGYtcnFFY3V2bGJQV0pINExyZFJSV1c5TzZ5SmtZQWhrTHcxSVpiOWh0Yl9KaS05NmExd3V1SlYwbl9aNDM5aGxER0E?oc=5,heuristic\r\nKH,柬埔寨,Cambodia,2026-12-05,2026-12-05 07:18:47,macro_market,宏观数据与市场分割信号,low,0,neutral,0.0,3,,Govt pledges support to take Cambodian smart-grid tech global,【宏观数据与市场分割信号】来自 Khmer Times 的定向监测线索：点击可直达原文核查细节。,Khmer Times,en,https://news.google.com/rss/articles/CBMiowFBVV95cUxQQWRPNnVEQTJock5oek9aRFB6azRGeGxhVmxqTF9jOU9DdjVLZktNWGZHbEtTUlR6aHp4aVdYTlFSM0Y5MXRsM3RKbW1zY1VjNXJ1N0Vsb19KRGh6T3YyMVhua0oyYjJMSF9kWTNOYVl4UWprVmdFMDJaaTFpdkRZcUdOV2E4T3FKckdmTlVoM1JCcm01cE1aT21DaU1IOUJoWHpZ?oc=5,heuristic\r\nKH,柬埔寨,Cambodia,2026-12-05,2026-12-05 06:51:33,political_gov,政治人事、反腐与治理,low,0,neutral,0.0,3,洪玛奈政府/治理,\"MSMEs Must Build Quality and Public Trust to Thrive, Hun Manet Says\",【政治人事、反腐与治理】来自 Cambodianess 的定向监测线索：涉及 洪玛奈政府/治理，点击可直达原文核查细节。,Cambodianess,en,https://news.google.com/rss/articles/CBMirgFBVV95cUxNbVpzczFWd1Z3Vy1QclJFVmJteXhnRy1TYklhNHplYml2X1FUTUMwZHlQcmFySVFORUFoMmpRN0ZxZjBzNVNiXzE5UDZnZmlZbFhNeE1PN3VRbVJYc0lycDgwekwwaEFnVDRkNUozRUNXR3lQQ3ViSFB5Z1FfT2dGMTI2QmhuclEwaUliVzBGcW52NlF3Q29vZTdwUDlzQ0RVdkxXODAtZHREZjUySlE?oc=5,heuristic\r\nKH,柬埔寨,Cambodia,2026-12-05,2026-12-05 05:40:02,trade_fdi,国际贸易、关税与供应链,low,1,neutral,0.0,3,美柬关税/光伏纺织,Garment workers in Cambodia are feeling the heat from climate change—fashion brands…,【国际贸易、关税与供应链】来自 Phys.org 的定向监测线索：涉及 美柬关税/光伏纺织，点击可直达原文核查细节。,Phys.org,en,https://news.google.com/rss/articles/CBMigAFBVV95cUxPZUI5d2VXUU9iSmd1MUs5a3l3dndmMFZRRnVkTlpmOTJIS01JV2hyd3ljclBRdGlNOE1lblRqYUhoUmV2dTFBbXJZUEY2MVdMRUZuM001OUhFZXZkQlBIb2RuRkhaajJpOERodFNwbE5kYkFwdHZUMGYzbFdmYWh3eQ?oc=5,heuristic\r\nKH,柬埔寨,Cambodia,2026-12-04,2026-12-04 23:17:19,macro_market,宏观数据与市场分割信号,low,0,neutral,0.0,3,,\"Cambodia demands Thailand implement joint statement on border security, mine clearance\",【宏观数据与市场分割信号】来自 Phnom Penh Post 的定向监测线索：点击可直达原文核查细节。,Phnom Penh Post,en,https://news.google.com/rss/articles/CBMivgFBVV95cUxPcGZmb0hGRlJWcE5NN0pyZXZtMS1tWGgwZDZHQmpQdUt3RVcyR1lwYkhKWFJKQ0xFLTB3NlRaLWtkNEtwY1Npclp4eDBIdFQzSWkxTUNXWm9LMmRDTklHMzBWOXd0WmpnbHNGYnVqa3V0TGJHNzI5bndaZDkwb2hHOWF1b0F0TjlfdTREQl9FNnhqT1oyd3RoZFJMV2lRN1NpMDBBY1Q4ZW5iVUFGLUE3d2hBaFZRQ1VHUkdabm9R?oc=5,heuristic\r\nKH,柬埔寨,Cambodia,2026-12-04,2026-12-04 13:38:39,corp_credit,公司信用、银行坏账与治理,low,0,positive,0.55,3,,PPCBank Expands into Phnom Penh’s Industrial West with 27th Branch,\"Cambodia Investment Review PPCBank has opened its 27th branch in Cambodia, expanding its Phnom Penh network into the Veng Sreng area…\",Cambodia Investment Review,en,https://cambodiainvestmentreview.com/2026/12/04/ppcbank-expands-into-phnom-penhs-industrial-west-with-27th-branch/,heuristic\r\nKH,柬埔寨,Cambodia,2026-12-04,2026-12-04 11:54:00,macro_market,宏观数据与市场分割信号,low,0,neutral,0.0,3,,Investing in Cambodia Expo to Connect Exhibitors and Investors on December 5,The Investing in Cambodia Expo and Seminar 2026 will bring Cambodian exhibitors and prospective investors together at Himawari Hotel & Apartment in…,Cambodia Investment Review,en,https://cambodiainvestmentreview.com/2026/12/04/investing-in-cambodia-expo-to-connect-exhibitors-and-investors-on-december-5/,heuristic\r\nKH,柬埔寨,Cambodia,2026-12-04,2026-12-04 10:21:34,corp_credit,公司信用、银行坏账与治理,low,0,neutral,0.0,3,银行与小额信贷(MFI),LOLC Cambodia Q3 Profit Halves YoY to $6.6M as NPL Ratio Rises to 17%+,Cambodia Investment Review LOLC (Cambodia) Plc. reported net profit of approximately US$6.6 million for the third quarter of 2026…,Cambodia Investment Review,en,https://cambodiainvestmentreview.com/2026/12/04/lolc-cambodia-q3-profit-halves-yoy-to-6-6m-as-npl-ratio-rises-to-17/,heuristic\r\nKH,柬埔寨,Cambodia,2026-12-04,2026-12-04 10:17:19,macro_market,宏观数据与市场分割信号,low,0,neutral,0.0,3,,Oakwood Premier Phnom Penh Hosts Filipino–Cambodian Cultural Exchange,CIR Lifestyle,Cambodia Investment Review,en,https://cambodiainvestmentreview.com/2026/12/04/oakwood-premier-phnom-penh-hosts-filipino-cambodian-cultural-exchange/,heuristic\r\nKH,柬埔寨,Cambodia,2026-12-04,2026-12-04 07:53:44,corp_credit,公司信用、银行坏账与治理,low,0,neutral,0.0,3,,Cambodia Tax Department Outlines Plans of Single Property Form…,Cambodia Investment Review Cambodia’s tax department is planning to combine property registration and tax payments into one application…,Cambodia Investment Review,en,https://cambodiainvestmentreview.com/2026/12/04/cambodia-tax-department-outlines-plans-of-single-property-form-online-vat-refunds-and-automated-payments-at-amcham-2026-tax-forum/,heuristic\r\nKH,柬埔寨,Cambodia,2026-12-03,2026-12-03 12:52:36,policy_reg,制度改革与金融监管,low,1,neutral,0.0,3,瑞尔/CSX资本市场,Bun & Associates Legal Update: New Khmer Riel Price Display Rules for Businesses,Inter-Ministerial Instruction No. 3644 on Local Development Functions in the Commercial Sector The Ministry of Commerce and Ministry of Interior have…,Cambodia Investment Review,en,https://cambodiainvestmentreview.com/2026/12/03/bun-associates-legal-update-new-khmer-riel-price-display-rules-for-businesses/,heuristic\r\nKH,柬埔寨,Cambodia,2026-12-03,2026-12-03 11:13:03,macro_market,宏观数据与市场分割信号,low,0,neutral,0.0,3,,Bamnang Opens European Pathways for Cambodian Youth With Three New MoUs,CIR Education,Cambodia Investment Review,en,https://cambodiainvestmentreview.com/2026/12/03/bamnang-opens-european-pathways-for-cambodian-youth-with-three-new-mous/,heuristic\r\nKH,柬埔寨,Cambodia,2026-12-03,2026-12-03 10:11:28,macro_market,宏观数据与市场分割信号,low,0,neutral,0.0,3,,Opinion: COP31 Failed. Cambodia Cannot Afford to Wait for Another Climate Summit,By Sonny Inbaraj Krishnan,Cambodia Investment Review,en,https://cambodiainvestmentreview.com/2026/12/03/opinion-cop31-failed-cambodia-cannot-afford-to-wait-for-another-climate-summit/,heuristic\r\nKH,柬埔寨,Cambodia,2026-12-03,2026-12-03 09:19:04,policy_reg,制度改革与金融监管,high,1,negative,-0.55,5,,U.S. Document Says Cambodia Seized North Korean Cargo Ships…,\"The memorandum cites the seizures as part of U.S. security cooperation with Cambodia, but does not identify the vessels or describe their cargo…\",Cambodia Investment Review,en,https://cambodiainvestmentreview.com/2026/12/03/u-s-document-says-cambodia-seized-north-korean-cargo-ships-putting-sanctions-compliance-in-focus-for-businesses/,heuristic\r\nKH,柬埔寨,Cambodia,2026-12-03,2026-12-03 08:28:29,macro_market,宏观数据与市场分割信号,low,0,neutral,0.0,3,,CamTech University Signs Partnership Agreements with Three Universities from…,Cambodia Investment Review CamTech University is pleased to announce the signing of new partnership agreements with three universities from…,Cambodia Investment Review,en,https://cambodiainvestmentreview.com/2026/12/03/camtech-university-signs-partnership-agreements-with-three-universities-from-francophonie-countries-and-a-french-startup/,heuristic\r\nKH,柬埔寨,Cambodia,2026-11-27,2026-11-27 16:00:16,trade_fdi,国际贸易、关税与供应链,low,1,neutral,0.0,3,,China-Cambodia drills: Type 071 warship offloads tanks overseas for first time,【国际贸易、关税与供应链】来自 SCMP 的定向监测线索：点击可直达原文核查细节。,SCMP,en,https://news.google.com/rss/articles/CBMiygFBVV95cUxOdnFaZHNoSjI1WFlnQzF5ZWZOVV9XeGZFRUJUNnpnTmtxZmdqazJOUFE4QUNoN3BEN2NsYmdBUHpoSjJXazlyRkFoeDFsdV9mSGY3VVotNUpUNWNPNnJuOExnem0zNUNjb0Y5RHF3ZlB4UVZNMkZVSWFXMGVGOE9CeDR1endILXhhazVtcDBVekQ5VUpCUERuRTNEdnMtNDJ6eGZTakVrY3lhZkdCampoMGlITUxXOWd6SnFWSWN4SFl0Z3l3WWxtN3hR0gHKAUFVX3lxTFBLTkV4UXVleUtlalhzdVotdUlWVEt0M2M3MTl2QW9WTlRDamIxYktGbGFzbjBPc05GMnFpYzVDRC11QXFocjd2a3VuakZtemp3ZjRDYWRWdjdNcFE2akNwU3VhS0F6OXZBZFNiTTlaNER2Z2doRjc1VE1CNmR3enpMbVZPZEtBZ3oweHNRNVp4VzFHN19mRlpIR2wtczN6dVhfQWduc1BpYXd1eEtzOFNKVFZtdmJwQU9Eem9WRGJRRGZFV1JSeXJIM1E?oc=5,heuristic\r\n";
+    const CAT_META = {"policy_reg": {"label": "制度与监管", "full_label": "制度改革与金融监管", "en_kicker": "REGULATORY & POLICY SHOCK", "desc": "央行利率与货币框架、资本市场与外汇监管、财税/产业立法及主权投资制度改革", "color": "#1d4ed8", "bg": "#eff6ff", "border": "#bfdbfe"}, "political_gov": {"label": "政局与反腐", "full_label": "政治人事、反腐与治理", "en_kicker": "POLITICAL ECONOMY & GOVERNANCE", "desc": "高层内阁更迭、反腐与政商关联冲击、议会/宪政博弈与国企治理改革", "color": "#991b1b", "bg": "#fef2f2", "border": "#fecaca"}, "trade_fdi": {"label": "贸易与关税", "full_label": "国际贸易、关税与供应链", "en_kicker": "TRADE, TARIFFS & SUPPLY CHAIN", "desc": "双边关税/反倾销/转口与出口管制、大宗资源政策、FDI 落地与跨国产业链迁移", "color": "#9a3412", "bg": "#fff7ed", "border": "#fed7aa"}, "macro_market": {"label": "宏观与摩擦", "full_label": "宏观数据与市场分割信号", "en_kicker": "MACRO & MARKET FRICTIONS", "desc": "GDP/CPI/PMI 公告、汇率波动与双轨汇差、股市外资流向、财政赤字与主权评级", "color": "#0f5132", "bg": "#ecfdf5", "border": "#a7f3d0"}, "corp_credit": {"label": "信用与银行", "full_label": "公司信用、银行坏账与治理", "en_kicker": "CORPORATE CREDIT & BANKING", "desc": "企业债/伊斯兰债违约与展期、地产债务处置、银行不良率 NPL/流动性及龙头并购", "color": "#6b21a8", "bg": "#faf5ff", "border": "#e9d5ff"}};
+    const CAT_ORDER = ["policy_reg", "trade_fdi", "macro_market", "political_gov", "corp_credit"];
+    const UPDATE_LABEL = "每日 08:30 / 12:00 / 18:00 自动更新";
+
+    let activeCat = "all";
+    let activeView = "grid";
+    let shockOnly = false;
+    let keyword = "";
+    let currentFiltered = ARTICLES.slice();
+    let currentReaderId = null;
+    let readerLangMode = "zh";
+
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => el.classList.remove("show"), 2800);
+    }
+
+    function catColor(cat) {
+      return (CAT_META[cat] && CAT_META[cat].color) || "#990F3D";
+    }
+
+    window.handleImgError = function(imgEl) {
+      const wrap = imgEl.parentElement;
+      if (!wrap) return;
+      const card = wrap.closest("article");
+      wrap.remove();
+      if (card) {
+        if (card.classList.contains("story-card")) card.classList.add("text-only");
+        if (card.classList.contains("split-card")) card.classList.add("no-media");
+      }
+    };
+
+    function mediaImgHtml(item, showShockCorner) {
+      if (!item.image_url) return "";
+      const corner = showShockCorner && item.shock_level === "high"
+        ? `<span class="media-shock-tag">⚡ 高冲击</span>` : "";
+      return `<img src="${escapeHtml(item.image_url)}" alt="${escapeHtml(item.title)}" loading="lazy" referrerpolicy="no-referrer"
+        onerror="handleImgError(this)" />${corner}`;
+    }
+
+    function sentimentHtml(sent) {
+      if (sent === "positive") return `<span class="sent-pos">偏多</span>`;
+      if (sent === "negative") return `<span class="sent-neg">偏空</span>`;
+      return "";
+    }
+
+    function sourcesFooterRight(item) {
+      const rel = (item.related_sources || []).filter((s) => s && s.source_name && s.url);
+      const readBtn = `<button class="read-inline-btn" data-open="${escapeHtml(item.id)}" type="button">中文全文</button>`;
+      if (item.source_count > 1 && rel.length > 1) {
+        const chips = rel.slice(0, 2)
+          .map((s) => `<a class="rel-src" href="${escapeHtml(s.url)}" target="_blank" rel="noopener noreferrer" title="打开外部原媒体网站（外文原版）">${escapeHtml(s.source_name)} ↗</a>`)
+          .join("");
+        return `<div class="sources-links">${readBtn}<span class="multi-label">同题 ${item.source_count} 家</span>${chips}</div>`;
+      }
+      const extUrl = item.direct_url || item.url;
+      const tip = extUrl.includes("news.google.com") ? "Google 跳转链接（需海外网络，建议点击中文全文）" : "访问原媒体外部网站（原版语言）";
+      return `<div class="sources-links">${readBtn}<a class="ext-link" href="${escapeHtml(extUrl)}" target="_blank" rel="noopener noreferrer" title="${tip}">原外网 ↗</a></div>`;
+    }
+
+    function footerMetaLeft(item) {
+      const basis = item.summary_basis === "fulltext" ? `<span class="basis-txt">正文提炼</span>` : "";
+      const ents = (item.entities || []).slice(0, 2)
+        .map((e) => `<span class="entity-txt">#${escapeHtml(e)}</span>`).join("");
+      return `<div class="meta-tags">${basis}${ents}</div>`;
+    }
+
+    function storyCardHtml(item) {
+      const sent = sentimentHtml(item.sentiment);
+      const hasImg = Boolean(item.image_url);
+      const shockInline = !hasImg && item.shock_level === "high" ? `<span class="shock-txt">⚡ 高冲击</span>` : "";
+      const cardCls = hasImg ? "story-card" : "story-card text-only";
+      const topBorder = hasImg ? "" : ` style="border-top:3px solid ${catColor(item.category)}"`;
+      const mediaBlock = hasImg
+        ? `<div class="story-media-link clickable-trigger" data-open="${escapeHtml(item.id)}">${mediaImgHtml(item, true)}</div>`
+        : "";
+      const textLeadKicker = hasImg ? "" : `<div class="text-only-kicker">${escapeHtml(item.category_kicker)}</div>`;
+      const summaryText = (!hasImg && item.detail_points && item.detail_points.length)
+        ? `${item.summary} ${item.detail_points[0]}`
+        : item.summary;
+
+      return `<article class="${cardCls}"${topBorder}>
+        ${mediaBlock}
+        <div class="story-content">
+          <div class="clickable-trigger" data-open="${escapeHtml(item.id)}">
+            ${textLeadKicker}
+            <div class="kicker-row">
+              <div class="kicker-left">
+                <span class="cat-dot" style="background:${catColor(item.category)}"></span>
+                <span class="cat-name">${escapeHtml(item.category_label)}</span>
+                <span>·</span>
+                <span>${escapeHtml(item.source_name)}</span>
+                <span>·</span>
+                <span class="tabular">${escapeHtml(item.published_display)}</span>
+              </div>
+              <div class="kicker-right">${shockInline}${sent}</div>
+            </div>
+            <h3 class="story-title"><a href="#read-${escapeHtml(item.id)}" data-open="${escapeHtml(item.id)}">${escapeHtml(item.title)}</a></h3>
+            <p class="story-summary">${escapeHtml(summaryText)}</p>
+          </div>
+          <div class="story-footer">
+            ${footerMetaLeft(item)}
+            ${sourcesFooterRight(item)}
+          </div>
+        </div>
+      </article>`;
+    }
+
+    function pickHeroAndBrief(list) {
+      if (!list.length) return { lead: null, brief: [] };
+      const isGoodHeroPhoto = (a) => Boolean(a.image_url) && !a.image_url.includes("static-images.vnncdn.net");
+      const lead = list.find((a) => a.source_count > 1 && isGoodHeroPhoto(a) && a.source_name !== "note")
+        || list.find((a) => a.shock_level === "high" && isGoodHeroPhoto(a) && a.source_name !== "note")
+        || list.find((a) => isGoodHeroPhoto(a) && a.source_name !== "note")
+        || list.find((a) => a.image_url)
+        || list[0];
+      const others = list.filter((a) => a.id !== lead.id);
+      const brief = [];
+      const seenCats = new Set([lead.category]);
+      for (const a of others) {
+        if (brief.length >= 4) break;
+        if (!seenCats.has(a.category)) {
+          brief.push(a);
+          seenCats.add(a.category);
+        }
+      }
+      for (const a of others) {
+        if (brief.length >= 4) break;
+        if (!brief.includes(a)) brief.push(a);
+      }
+      return { lead, brief };
+    }
+
+    function heroSectionHtml(lead, brief) {
+      if (!lead) return "";
+      const shockTxt = lead.shock_level === "high" ? `<span class="shock-txt">⚡ 高冲击候选</span>` : "";
+      const sent = sentimentHtml(lead.sentiment);
+      const leadMedia = lead.image_url
+        ? `<div class="lead-media-link clickable-trigger" data-open="${escapeHtml(lead.id)}">${mediaImgHtml(lead, false)}</div>`
+        : "";
+      const wibRows = brief.map((item, idx) => {
+        const num = String(idx + 1).padStart(2, "0");
+        return `<li class="wib-item clickable-trigger" data-open="${escapeHtml(item.id)}">
+          <div class="wib-num">${num}</div>
+          <div>
+            <div class="wib-kicker">
+              <span class="cat-dot" style="background:${catColor(item.category)}"></span>
+              <span class="cat-name">${escapeHtml(item.category_label)}</span>
+              <span>·</span>
+              <span>${escapeHtml(item.source_name)}</span>
+            </div>
+            <h3 class="wib-headline"><a href="#read-${escapeHtml(item.id)}" data-open="${escapeHtml(item.id)}">${escapeHtml(item.title)}</a></h3>
+            <p class="wib-snippet">${escapeHtml(item.summary)}</p>
+          </div>
+        </li>`;
+      }).join("");
+
+      return `<section class="hero-grid" aria-label="头版焦点与今日速览">
+        <article class="lead-card">
+          ${leadMedia}
+          <div class="lead-body">
+            <div class="clickable-trigger" data-open="${escapeHtml(lead.id)}">
+              <div class="kicker-row">
+                <div class="kicker-left">
+                  <span class="cat-dot" style="background:${catColor(lead.category)}"></span>
+                  <span class="cat-name">${escapeHtml(lead.category_label)}</span>
+                  <span>·</span>
+                  <span>头版焦点</span>
+                  <span>·</span>
+                  <span>${escapeHtml(lead.source_name)}</span>
+                  <span>·</span>
+                  <span class="tabular">${escapeHtml(lead.published_display)}</span>
+                </div>
+                <div class="kicker-right">${shockTxt}${sent}</div>
+              </div>
+              <h2 class="lead-title"><a href="#read-${escapeHtml(lead.id)}" data-open="${escapeHtml(lead.id)}">${escapeHtml(lead.title)}</a></h2>
+              <p class="lead-summary">${escapeHtml(lead.summary)}</p>
+            </div>
+            <div class="story-footer">
+              ${footerMetaLeft(lead)}
+              ${sourcesFooterRight(lead)}
+            </div>
+          </div>
+        </article>
+        <aside class="brief-panel" aria-label="今日速览">
+          <div class="brief-panel-head">
+            <h2 class="brief-panel-title">今日速览</h2>
+            <span class="brief-panel-kicker">WORLD IN BRIEF</span>
+          </div>
+          <ol class="brief-panel-list">${wibRows}</ol>
+        </aside>
+      </section>`;
+    }
+
+    function splitRowHtml(item) {
+      const shockTxt = item.shock_level === "high" ? `<span class="shock-txt">⚡ 高冲击</span>` : "";
+      const sent = sentimentHtml(item.sentiment);
+      const hasImg = Boolean(item.image_url);
+      const mediaBlock = hasImg
+        ? `<div class="split-media-link clickable-trigger" data-open="${escapeHtml(item.id)}">${mediaImgHtml(item, false)}</div>`
+        : "";
+      return `<article class="split-card${hasImg ? "" : " no-media"}">
+        ${mediaBlock}
+        <div class="split-body">
+          <div class="clickable-trigger" data-open="${escapeHtml(item.id)}">
+            <div class="kicker-row" style="margin-bottom:4px">
+              <div class="kicker-left">
+                <span class="cat-dot" style="background:${catColor(item.category)}"></span>
+                <span class="cat-name">${escapeHtml(item.category_label)}</span>
+                <span>·</span>
+                <span>${escapeHtml(item.source_name)}</span>
+                <span>·</span>
+                <span class="tabular">${escapeHtml(item.published_display)}</span>
+              </div>
+              <div class="kicker-right">${shockTxt}${sent}</div>
+            </div>
+            <h3 class="split-title"><a href="#read-${escapeHtml(item.id)}" data-open="${escapeHtml(item.id)}">${escapeHtml(item.title)}</a></h3>
+            <p class="split-summary">${escapeHtml(item.summary)}</p>
+          </div>
+          <div class="split-footer">
+            ${footerMetaLeft(item)}
+            ${sourcesFooterRight(item)}
+          </div>
+        </div>
+      </article>`;
+    }
+
+    function briefEntryHtml(item, idx) {
+      const num = String(idx + 1).padStart(2, "0");
+      const shockTxt = item.shock_level === "high" ? `<span class="shock-txt">⚡ 高冲击</span>` : "";
+      const sent = sentimentHtml(item.sentiment);
+      return `<article class="brief-entry">
+        <div class="brief-idx">${num}</div>
+        <div>
+          <div class="clickable-trigger" data-open="${escapeHtml(item.id)}">
+            <div class="kicker-row" style="margin-bottom:2px">
+              <div class="kicker-left">
+                <span class="cat-dot" style="background:${catColor(item.category)}"></span>
+                <span class="cat-name">${escapeHtml(item.category_label)}</span>
+                <span>·</span>
+                <span>${escapeHtml(item.source_name)}</span>
+                <span>·</span>
+                <span class="tabular">${escapeHtml(item.published_display)}</span>
+              </div>
+              <div class="kicker-right">${shockTxt}${sent}</div>
+            </div>
+            <h3 class="brief-entry-title"><a href="#read-${escapeHtml(item.id)}" data-open="${escapeHtml(item.id)}">${escapeHtml(item.title)}</a></h3>
+            <p class="brief-entry-sum">${escapeHtml(item.summary)}</p>
+          </div>
+          <div class="split-footer">
+            ${footerMetaLeft(item)}
+            ${sourcesFooterRight(item)}
+          </div>
+        </div>
+      </article>`;
+    }
+
+    function renderReaderTextContent(item) {
+      const zhParas = (item.body_zh || "").split(/\n\n+/).map((p) => p.trim()).filter(Boolean);
+      const origParas = (item.body_text || "").split(/\n\n+/).map((p) => p.trim()).filter(Boolean);
+      const hasZh = zhParas.length > 0;
+      const hasOrig = origParas.length > 0;
+      const isNativeZh = item.lang === "zh";
+
+      if (!hasZh && !hasOrig) {
+        return `<p class="reader-orig-empty">该来源仅公开了上述标题与摘要，未开放正文页面；如需查看完整原版报道，可点击下方链接访问外文原网页。</p>`;
+      }
+
+      const effMode = (!hasZh && readerLangMode !== "orig") ? "orig" : (isNativeZh ? "zh" : readerLangMode);
+      if (effMode === "zh") {
+        const list = hasZh ? zhParas : origParas;
+        return list.map((p) => `<p class="reader-zh-para">${escapeHtml(p)}</p>`).join("");
+      }
+      if (effMode === "bi") {
+        const count = Math.max(zhParas.length, origParas.length);
+        const blocks = [];
+        for (let i = 0; i < count; i++) {
+          const z = zhParas[i] ? `<p class="reader-bi-zh">${escapeHtml(zhParas[i])}</p>` : "";
+          const o = origParas[i] ? `<p class="reader-bi-orig">${escapeHtml(origParas[i])}</p>` : "";
+          blocks.push(`<div class="reader-bi-block">${z}${o}</div>`);
+        }
+        return blocks.join("");
+      }
+      return origParas.map((p) => `<p class="reader-orig-para">${escapeHtml(p)}</p>`).join("");
+    }
+
+    function openReader(id) {
+      const item = ARTICLES.find((a) => a.id === id);
+      if (!item) return;
+      currentReaderId = id;
+      const modal = document.getElementById("readerModal");
+      const metaEl = document.getElementById("readerMeta");
+      const bodyEl = document.getElementById("readerBody");
+      const footEl = document.getElementById("readerFoot");
+
+      metaEl.innerHTML = `
+        <span class="cat-dot" style="background:${catColor(item.category)}"></span>
+        <span class="cat-name">${escapeHtml(item.category_full)}</span>
+        <span>·</span>
+        <span>${escapeHtml(item.source_name)}</span>
+        <span>·</span>
+        <span class="tabular">${escapeHtml(item.published_display)}</span>`;
+
+      const photoHtml = item.image_url
+        ? `<img class="reader-photo" src="${escapeHtml(item.image_url)}" alt="${escapeHtml(item.title)}" referrerpolicy="no-referrer" onerror="this.remove()" />`
+        : "";
+      const rawTitleHtml = (item.raw_title && item.raw_title.trim() !== item.title.trim())
+        ? `<p class="reader-raw-title">原标题：${escapeHtml(item.raw_title)}</p>`
+        : "";
+      const basisLabel = item.summary_basis === "fulltext" ? "基于原文正文提炼 · 免翻墙直读" : "基于公开摘要整理 · 免翻墙直读";
+      const pts = (item.detail_points || []).filter(Boolean);
+      const ptsHtml = pts.length
+        ? `<ul class="reader-points">${pts.map((p) => `<li>${escapeHtml(p)}</li>`).join("")}</ul>`
+        : "";
+
+      const hasZh = Boolean((item.body_zh || "").trim());
+      const hasOrig = Boolean((item.body_text || "").trim());
+      const showTabs = hasZh && hasOrig && item.lang !== "zh";
+      const tabsHtml = showTabs ? `<div class="reader-lang-tabs" role="tablist">
+          <button class="reader-lang-btn${readerLangMode === "zh" ? " active" : ""}" data-rmode="zh" type="button">中文译文</button>
+          <button class="reader-lang-btn${readerLangMode === "bi" ? " active" : ""}" data-rmode="bi" type="button">双语对照</button>
+          <button class="reader-lang-btn${readerLangMode === "orig" ? " active" : ""}" data-rmode="orig" type="button">外文原文</button>
+        </div>` : "";
+      const secHeading = (item.lang === "zh" || hasZh) ? "正文全文（云端同步翻译）" : "原文内容摘录";
+
+      bodyEl.innerHTML = `
+        <h2 class="reader-title" id="readerTitle">${escapeHtml(item.title)}</h2>
+        ${rawTitleHtml}
+        ${photoHtml}
+        <div class="reader-brief-box">
+          <div class="reader-box-label">
+            <span>中文精读提要</span>
+            <span>${basisLabel}</span>
+          </div>
+          <p class="reader-lead-sum">${escapeHtml(item.summary)}</p>
+          ${ptsHtml}
+        </div>
+        <div class="reader-orig-section">
+          <div class="reader-sec-head">
+            <h3 class="reader-orig-title">${secHeading}</h3>
+            ${tabsHtml}
+          </div>
+          <div id="readerTextMount">${renderReaderTextContent(item)}</div>
+        </div>`;
+
+      const extUrl = item.direct_url || item.url;
+      const isGnews = extUrl.includes("news.google.com");
+      const rel = (item.related_sources || []).filter((s) => s && s.source_name && s.url);
+      const relLinks = rel.length > 1
+        ? rel.map((s) => `<a class="rel-src" href="${escapeHtml(s.url)}" target="_blank" rel="noopener noreferrer" title="跳转外部原媒体网站（原版语言）">${escapeHtml(s.source_name)} ↗</a>`).join("")
+        : `<a class="util-btn" href="${escapeHtml(extUrl)}" target="_blank" rel="noopener noreferrer">访问 ${escapeHtml(item.source_name)} 外文原网页 ↗</a>`;
+      const vpnHint = isGnews ? `<span style="color:var(--ink-muted);font-size:11.5px">（外链经 Google 跳转，国内直连建议以上方站内译文为准）</span>` : "";
+
+      footEl.innerHTML = `
+        <div class="reader-ext-group">${relLinks}${vpnHint}</div>
+        <div class="meta-tags">${footerMetaLeft(item)}</div>`;
+
+      const idx = currentFiltered.findIndex((a) => a.id === id);
+      document.getElementById("readerPrevBtn").disabled = idx <= 0;
+      document.getElementById("readerNextBtn").disabled = idx < 0 || idx >= currentFiltered.length - 1;
+
+      bodyEl.scrollTop = 0;
+      modal.classList.add("open");
+      document.body.style.overflow = "hidden";
+    }
+
+    document.getElementById("readerBody").addEventListener("click", (e) => {
+      const btn = e.target.closest(".reader-lang-btn");
+      if (!btn || !currentReaderId) return;
+      readerLangMode = btn.dataset.rmode || "zh";
+      document.querySelectorAll(".reader-lang-btn").forEach((b) => b.classList.toggle("active", b === btn));
+      const item = ARTICLES.find((a) => a.id === currentReaderId);
+      const mount = document.getElementById("readerTextMount");
+      if (item && mount) mount.innerHTML = renderReaderTextContent(item);
+    });
+
+    function closeReader() {
+      document.getElementById("readerModal").classList.remove("open");
+      document.body.style.overflow = "";
+      currentReaderId = null;
+      if (location.hash && location.hash.startsWith("#read-")) {
+        try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {}
+      }
+    }
+
+    function stepReader(delta) {
+      if (!currentReaderId) return;
+      const idx = currentFiltered.findIndex((a) => a.id === currentReaderId);
+      const next = currentFiltered[idx + delta];
+      if (next) openReader(next.id);
+    }
+
+    document.getElementById("readerCloseBtn").addEventListener("click", closeReader);
+    document.getElementById("readerPrevBtn").addEventListener("click", () => stepReader(-1));
+    document.getElementById("readerNextBtn").addEventListener("click", () => stepReader(1));
+    document.getElementById("readerModal").addEventListener("click", (e) => {
+      if (e.target === e.currentTarget) closeReader();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (!currentReaderId) return;
+      if (e.key === "Escape") closeReader();
+      else if (e.key === "ArrowLeft") stepReader(-1);
+      else if (e.key === "ArrowRight") stepReader(1);
+    });
+
+    document.getElementById("feedContainer").addEventListener("click", (e) => {
+      const ext = e.target.closest("a.rel-src, a.ext-link");
+      if (ext) return;
+      const trigger = e.target.closest("[data-open]");
+      if (!trigger) return;
+      e.preventDefault();
+      openReader(trigger.getAttribute("data-open"));
+    });
+
+    function render() {
+      const q = keyword.trim().toLowerCase();
+      const filtered = ARTICLES.filter((a) => {
+        if (activeCat !== "all" && a.category !== activeCat) return false;
+        if (shockOnly && a.shock_level !== "high") return false;
+        if (!q) return true;
+        const hay = `${a.title} ${a.summary} ${a.source_name} ${a.category_full} ${(a.entities || []).join(" ")}`.toLowerCase();
+        return hay.includes(q);
+      });
+      currentFiltered = filtered;
+
+      const container = document.getElementById("feedContainer");
+      if (!ARTICLES.length) {
+        container.innerHTML = `<div class="empty-state">今日暂无符合条件的新增事件，可点击顶部「往期存档」查阅历史期次。</div>`;
+        return;
+      }
+      if (!filtered.length) {
+        container.innerHTML = `<div class="empty-state">当前筛选条件下暂无匹配事件，可清空搜索词或取消「⚡ 高冲击」。</div>`;
+        return;
+      }
+
+      if (activeView === "grid") {
+        const showEditorial = activeCat === "all" && !shockOnly && !q;
+        if (showEditorial) {
+          const { lead, brief } = pickHeroAndBrief(filtered);
+          const rest = lead ? filtered.filter((a) => a.id !== lead.id) : filtered;
+          const sections = CAT_ORDER.map((code) => {
+            const group = rest.filter((a) => a.category === code);
+            if (!group.length) return "";
+            const meta = CAT_META[code];
+            return `<section class="cat-section">
+              <div class="section-head">
+                <div class="section-head-left">
+                  <h2 class="section-title"><span class="cat-dot" style="background:${meta.color};width:8px;height:8px"></span>${escapeHtml(meta.full_label)}</h2>
+                  <span class="section-kicker">${escapeHtml(meta.en_kicker)}</span>
+                </div>
+                <span class="section-desc">${escapeHtml(meta.desc)}</span>
+              </div>
+              <div class="cards-grid">${group.map(storyCardHtml).join("")}</div>
+            </section>`;
+          }).join("");
+          container.innerHTML = heroSectionHtml(lead, brief) + sections;
+        } else {
+          container.innerHTML = `<div class="cards-grid">${filtered.map(storyCardHtml).join("")}</div>`;
+        }
+      } else if (activeView === "split") {
+        container.innerHTML = `<div class="split-list">${filtered.map(splitRowHtml).join("")}</div>`;
+      } else {
+        container.innerHTML = `<div class="brief-stream">${filtered.map(briefEntryHtml).join("")}</div>`;
+      }
+    }
+
+    function syncThemeBtn() {
+      const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+      const btn = document.getElementById("themeToggleBtn");
+      if (btn) btn.textContent = isDark ? "☀ 纸感" : "☾ 深色";
+      const metaTheme = document.querySelector('meta[name="theme-color"]');
+      if (metaTheme) metaTheme.setAttribute("content", isDark ? "#0F1216" : "#FBF8F3");
+    }
+
+    document.getElementById("themeToggleBtn").addEventListener("click", () => {
+      const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      if (next === "dark") document.documentElement.setAttribute("data-theme", "dark");
+      else document.documentElement.removeAttribute("data-theme");
+      try { localStorage.setItem("vb_theme", next); } catch (e) {}
+      syncThemeBtn();
+    });
+    syncThemeBtn();
+
+    document.getElementById("catTabs").addEventListener("click", (e) => {
+      const btn = e.target.closest(".sec-tab");
+      if (!btn) return;
+      document.querySelectorAll(".sec-tab").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      activeCat = btn.dataset.cat;
+      render();
+    });
+
+    document.getElementById("shockOnlyBtn").addEventListener("click", (e) => {
+      shockOnly = !shockOnly;
+      e.currentTarget.classList.toggle("active", shockOnly);
+      render();
+    });
+
+    document.querySelectorAll(".view-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".view-btn").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        activeView = btn.dataset.view;
+        render();
+      });
+    });
+
+    document.getElementById("searchInput").addEventListener("input", (e) => {
+      keyword = e.target.value;
+      render();
+    });
+
+    document.getElementById("downloadCsvBtn").addEventListener("click", () => {
+      const blob = new Blob(["﻿" + EVENTS_CSV], { type: "text/csv;charset=utf-8;" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "cambodia_empirical_events_20261205.csv";
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast("已导出实证事件底表 CSV（支持 Excel / Stata / Python）");
+    });
+
+    document.getElementById("copyMdBtn").addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(BRIEFING_MD);
+        showToast("已复制 Markdown 简报，可直接发飞书 / 企微 / 笔记");
+      } catch {
+        showToast("浏览器限制剪贴板访问，可直接打开 output/briefing.md");
+      }
+    });
+
+    const IS_LOCAL_SERVER = location.protocol.startsWith("http") && ["127.0.0.1", "localhost"].includes(location.hostname);
+    if (!IS_LOCAL_SERVER) {
+      const rb = document.getElementById("refreshBtn");
+      rb.textContent = UPDATE_LABEL;
+      rb.classList.remove("util-btn-accent");
+    }
+
+    document.getElementById("refreshBtn").addEventListener("click", async () => {
+      const btn = document.getElementById("refreshBtn");
+      if (!IS_LOCAL_SERVER) {
+        showToast(location.protocol === "file:"
+          ? "离线预览：运行 local/本机运行并打开简报.command 可立即抓取最新新闻"
+          : "云端版每日北京时间 08:00 自动发布，也可在 GitHub Actions 手动运行");
+        return;
+      }
+      btn.disabled = true;
+      btn.textContent = "抓取更新中…";
+      try {
+        const res = await fetch("/api/refresh?country=kh", { method: "POST" });
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        showToast("已更新最新新闻与 CSV 底表，正在刷新页面…");
+        setTimeout(() => location.reload(), 500);
+      } catch (err) {
+        showToast("刷新失败，请检查终端日志");
+        btn.disabled = false;
+        btn.textContent = "立即刷新";
+      }
+    });
+
+    document.getElementById("sourceStatus").textContent =
+      "监测信源：" + SOURCES.map((s) => `${s.name}(${s.error ? "异常" : s.count + "条"})`).join(" · ");
+
+    function openFromHash() {
+      if (location.hash && location.hash.startsWith("#read-")) {
+        const aid = decodeURIComponent(location.hash.slice(6));
+        if (aid && ARTICLES.some((a) => a.id === aid)) openReader(aid);
+      }
+    }
+    window.addEventListener("hashchange", openFromHash);
+
+    render();
+    openFromHash();
+    
+    (function initCountrySidebar() {
+      const sb = document.getElementById("countrySidebar");
+      const bd = document.getElementById("sidebarBackdrop");
+      const openBtn = document.getElementById("mobileCountryBtn");
+      const closeBtn = document.getElementById("sidebarCloseBtn");
+      function toggle(show) {
+        if (!sb || !bd) return;
+        sb.classList.toggle("open", show);
+        bd.classList.toggle("open", show);
+        document.body.style.overflow = show ? "hidden" : "";
+      }
+      if (openBtn) openBtn.addEventListener("click", () => toggle(true));
+      if (closeBtn) closeBtn.addEventListener("click", () => toggle(false));
+      if (bd) bd.addEventListener("click", () => toggle(false));
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && sb && sb.classList.contains("open")) toggle(false);
+      });
+
+      if (location.protocol !== "file:") {
+        fetch("../../countries_manifest.json", { cache: "no-cache" })
+          .then((r) => (r.ok ? r.json() : null))
+          .then((data) => {
+            if (!data || !data.countries) return;
+            if (typeof data.total_curated === "number") {
+              const aEl = document.querySelector('[data-sb-count="asean"]');
+              if (aEl) aEl.textContent = String(data.total_curated);
+            }
+            Object.entries(data.countries).forEach(([code, info]) => {
+              const cEl = document.querySelector('[data-sb-count="' + code + '"]');
+              if (cEl && typeof info.curated_count === "number") {
+                cEl.textContent = String(info.curated_count);
+              }
+              const sEl = document.querySelector('[data-sb-shock="' + code + '"]');
+              if (sEl) {
+                sEl.classList.toggle("show", Number(info.high_shocks || 0) > 0);
+              }
+            });
+          })
+          .catch(() => {});
+      }
+    })();
+
+  </script>
+</body>
+</html>

@@ -1,0 +1,276 @@
+{
+  "_readme": "泰国金融实证政经简报配置文件。信源均经连通性实测，可直接在 GitHub 网页编辑。",
+  "site": {
+    "code": "th",
+    "flag": "🇹🇭",
+    "title": "泰国金融实证政经简报",
+    "title_en": "THAILAND EMPIRICAL FINANCE BRIEF",
+    "subtitle": "面向金融实证研究的泰国央行利率、家庭债务、汽车与数据中心 FDI 及政局治理追踪",
+    "country_zh": "泰国",
+    "country_en": "Thailand",
+    "currency": "THB",
+    "fx_quote_mode": "per_base",
+    "fx_source_label": "OpenER 汇价",
+    "tz_offset": 7,
+    "update_time_label": "每日 08:30 / 12:00 / 18:00 自动更新",
+    "footer_note": "仅供内部研究参考 · 新闻内容与配图版权归原媒体所有"
+  },
+  "display": {
+    "cards_per_issue": 24,
+    "push_top_n": 8
+  },
+  "ai": {
+    "default_gemini_model": "gemini-flash-latest",
+    "max_items_per_run": 160
+  },
+  "filters": {
+    "extra_noise_keywords": ["muay thai", "pattaya beach", "phuket hotel", "street food", "miss grand", "lottery numbers"],
+    "blocked_publishers": []
+  },
+  "empirical": {
+    "country_keywords": [
+      "thailand", "thai", "bangkok", "chiang mai", "eec", "eastern economic corridor", "rayong", "chonburi",
+      "baht", "thb", "set index", "bank of thailand", "bot", "nesdc", "boi", "sec thailand",
+      "anutin", "charnvirakul", "bhumjaithai", "pheu thai", "people's party", "constitutional court",
+      "ptt", "cp group", "charoen pokphand", "kasikorn", "kbank", "scb", "bangkok bank", "krungthai",
+      "gulf energy", "delta electronics", "thai airways", "ital-thai", "italian-thai", "central group", "thaibev",
+      "household debt", "virtual bank", "casino bill", "entertainment complex",
+      "泰国", "曼谷", "泰铢", "泰国央行", "阿努廷", "正大集团", "东部经济走廊", "泰交所"
+    ],
+    "extra_category_keywords": {
+      "policy_reg": ["bank of thailand", "mpc", "sec thailand", "virtual bank", "entertainment complex", "boi", "digital wallet", "stimulus", "debt relief", "泰国央行", "虚拟银行", "财政刺激"],
+      "political_gov": ["anutin", "charnvirakul", "constitutional court", "bhumjaithai", "pheu thai", "senate", "parliament", "nacc", "coalition", "阿努廷", "宪法法院", "执政联盟", "内阁"],
+      "trade_fdi": ["boi", "eec", "ev", "byd", "data center", "data centre", "semiconductor", "auto", "rubber", "rice export", "eastern economic corridor", "东部经济走廊", "电动车", "数据中心"],
+      "macro_market": ["baht", "thb", "set index", "nesdc", "household debt", "tourism revenue", "export growth", "foreign outflow", "泰铢", "泰股", "家庭债务"],
+      "corp_credit": ["kbank", "kasikorn", "scb", "bangkok bank", "krungthai", "ptt", "italian-thai", "itd", "stark", "thai airways", "debenture", "bond rollover", "企业债展期", "泰航"]
+    },
+    "entity_patterns": [
+      ["BOT/泰国央行", ["bank of thailand", "mpc", "泰国央行"]],
+      ["SET/泰国股市", ["set index", "stock exchange of thailand", "mai", "泰股", "泰交所"]],
+      ["泰铢/THB", ["baht", "thb", "泰铢"]],
+      ["BOI/EEC外资", ["boi", "board of investment", "eec", "eastern economic corridor", "东部经济走廊"]],
+      ["泰国政府/国会", ["anutin", "cabinet", "parliament", "constitutional court", "finance ministry", "阿努廷", "宪法法院"]],
+      ["家庭债务/信贷", ["household debt", "debt relief", "npl", "家庭债务"]],
+      ["泰国银行业", ["kasikorn", "kbank", "scb", "bangkok bank", "krungthai", "virtual bank", "开泰银行", "盘谷银行"]],
+      ["PTT/正大/龙头企业", ["ptt", "cp group", "gulf", "delta", "italian-thai", "thai airways", "正大"]],
+      ["美泰关税/汽车产业链", ["tariff", "ustr", "ev", "auto", "data center", "关税", "电动车"]],
+      ["评级机构/NESDC", ["nesdc", "moody", "fitch", "s&p", "imf", "穆迪", "惠誉"]]
+    ],
+    "glossary": "- Bangkok / EEC (Eastern Economic Corridor): 曼谷 / 泰国东部经济走廊\n- Anutin Charnvirakul: 阿努廷·参威拉军（泰国总理）\n- Bank of Thailand (BOT) / MPC: 泰国央行 / 货币政策委员会\n- SET / SET Index: 泰国证券交易所 / 泰国综指\n- NESDC: 泰国国家经济与社会发展委员会（发布 GDP 数据）\n- BOI (Board of Investment): 泰国投资促进委员会\n- SEC Thailand: 泰国证券交易委员会\n- Virtual Bank License: 泰国央行发放的虚拟银行牌照\n- Household Debt-to-GDP: 泰国家庭债务占 GDP 比重（核心金融脆弱性指标）\n- PTT / KBANK / SCB / Bangkok Bank / CP Group / Gulf / Italian-Thai (ITD): 泰国能源、银行与基建龙头",
+    "stop_words": ["thailand", "thai", "bangkok", "泰国", "曼谷"],
+    "tier1_publishers": ["Bangkok Post", "Bangkok Post 商业", "Bangkok Post 头条", "Kaohoon International", "The Nation Thailand", "Prachachat 泰文财经"],
+    "prompt_scope_hints": "重点覆盖：泰国央行（BOT）利率决议与泰铢汇率、家庭债务治理与企业债展期风险、虚拟银行/资本市场监管、BOI 外资审批（电动车/数据中心/半导体）、美泰关税冲击、阿努廷政府财政刺激与宪法法院/政局治理事件。"
+  },
+  "sources": [
+    {
+      "id": "bing_official",
+      "name": "泰国官方机构（BOT/财政部/BOI/SET/NESDC）",
+      "enabled": true,
+      "type": "bing_news",
+      "query": "Thailand (\"Bank of Thailand\" OR \"Ministry of Finance\" OR \"Board of Investment\" OR \"Stock Exchange of Thailand\" OR NESDC OR \"SEC Thailand\")",
+      "lang": "en",
+      "category_hint": "policy_reg",
+      "priority": 5,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "bing_policy",
+      "name": "货币与金融监管（Bing）",
+      "enabled": true,
+      "type": "bing_news",
+      "query": "Thailand (\"interest rate\" OR \"central bank\" OR \"virtual bank\" OR \"household debt\" OR regulation OR tax OR stimulus OR \"short selling\")",
+      "lang": "en",
+      "category_hint": "policy_reg",
+      "priority": 5,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "bing_trade",
+      "name": "关税、汽车与FDI（Bing）",
+      "enabled": true,
+      "type": "bing_news",
+      "query": "Thailand (tariff OR \"trade deal\" OR FDI OR BOI OR \"data center\" OR EV OR semiconductor OR \"supply chain\" OR export)",
+      "lang": "en",
+      "category_hint": "trade_fdi",
+      "priority": 5,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "bing_macro",
+      "name": "宏观与泰铢股市（Bing）",
+      "enabled": true,
+      "type": "bing_news",
+      "query": "Thailand (GDP OR inflation OR CPI OR baht OR \"SET Index\" OR Moody OR Fitch OR bond OR \"foreign investors\" OR gold)",
+      "lang": "en",
+      "category_hint": "macro_market",
+      "priority": 4,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "bing_politics",
+      "name": "政局与宪政治理（Bing）",
+      "enabled": true,
+      "type": "bing_news",
+      "query": "Thailand (Anutin OR parliament OR \"Constitutional Court\" OR cabinet OR reshuffle OR coalition OR corruption OR election)",
+      "lang": "en",
+      "category_hint": "political_gov",
+      "priority": 4,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "bing_credit",
+      "name": "银行与企业债信用（Bing）",
+      "enabled": true,
+      "type": "bing_news",
+      "query": "Thailand (\"corporate bond\" OR debenture OR default OR NPL OR Kasikorn OR \"Bangkok Bank\" OR PTT OR \"Thai Airways\" OR \"real estate\")",
+      "lang": "en",
+      "category_hint": "corp_credit",
+      "priority": 4,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "gnews_en_intl",
+      "name": "国际外媒泰国政经",
+      "enabled": true,
+      "type": "google_news",
+      "query": "Thailand (economy OR baht OR \"Bank of Thailand\" OR tariff OR stock OR politics OR debt) (site:reuters.com OR site:bloomberg.com OR site:asia.nikkei.com OR site:ft.com OR site:scmp.com) when:1d",
+      "region": "en-US",
+      "lang": "en",
+      "category_hint": "mixed",
+      "priority": 5,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "gnews_en_policy",
+      "name": "泰国央行与监管线索",
+      "enabled": true,
+      "type": "google_news",
+      "query": "Thailand (\"Bank of Thailand\" OR \"interest rate\" OR \"virtual bank\" OR stimulus OR \"household debt\" OR regulation) when:1d",
+      "region": "en-US",
+      "lang": "en",
+      "category_hint": "policy_reg",
+      "priority": 5,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "gnews_en_trade",
+      "name": "泰国关税与BOI外资",
+      "enabled": true,
+      "type": "google_news",
+      "query": "Thailand (tariff OR BOI OR EEC OR \"data center\" OR EV OR FDI OR \"trade deal\" OR semiconductor) when:1d",
+      "region": "en-US",
+      "lang": "en",
+      "category_hint": "trade_fdi",
+      "priority": 5,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "gnews_en_politics",
+      "name": "泰国政局与治理观察",
+      "enabled": true,
+      "type": "google_news",
+      "query": "Thailand (Anutin OR \"Constitutional Court\" OR cabinet OR coalition OR corruption OR parliament OR reform) when:1d",
+      "region": "en-US",
+      "lang": "en",
+      "category_hint": "political_gov",
+      "priority": 4,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "gnews_en_credit",
+      "name": "泰国银行与企业信用",
+      "enabled": true,
+      "type": "google_news",
+      "query": "Thailand (debenture OR \"corporate bond\" OR default OR NPL OR Kasikorn OR SCB OR PTT OR \"Bangkok Bank\" OR banking) when:1d",
+      "region": "en-US",
+      "lang": "en",
+      "category_hint": "corp_credit",
+      "priority": 4,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "gnews_zh_finance",
+      "name": "中文泰国政经快讯",
+      "enabled": true,
+      "type": "google_news",
+      "query": "泰国 (央行 OR 利率 OR 泰铢 OR 股市 OR 评级 OR 外资 OR 关税 OR 政局 OR 债 OR 刺激) when:1d",
+      "region": "zh-CN",
+      "lang": "zh",
+      "category_hint": "mixed",
+      "priority": 4,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "bangkokpost_biz",
+      "name": "Bangkok Post 商业",
+      "enabled": true,
+      "type": "rss",
+      "url": "https://www.bangkokpost.com/rss/data/business.xml",
+      "lang": "en",
+      "category_hint": "macro_market",
+      "priority": 5,
+      "country_keyword_filter": false,
+      "requires_ai": false
+    },
+    {
+      "id": "bangkokpost_top",
+      "name": "Bangkok Post 头条",
+      "enabled": true,
+      "type": "rss",
+      "url": "https://www.bangkokpost.com/rss/data/topstories.xml",
+      "lang": "en",
+      "category_hint": "mixed",
+      "priority": 4,
+      "country_keyword_filter": false,
+      "requires_ai": false
+    },
+    {
+      "id": "bangkokpost_th",
+      "name": "Bangkok Post 泰国政治",
+      "enabled": true,
+      "type": "rss",
+      "url": "https://www.bangkokpost.com/rss/data/thailand.xml",
+      "lang": "en",
+      "category_hint": "political_gov",
+      "priority": 4,
+      "country_keyword_filter": false,
+      "requires_ai": false
+    },
+    {
+      "id": "kaohoon_en",
+      "name": "Kaohoon 泰国证券财经",
+      "enabled": true,
+      "type": "rss",
+      "url": "https://www.kaohooninternational.com/feed",
+      "lang": "en",
+      "category_hint": "corp_credit",
+      "priority": 4,
+      "country_keyword_filter": false,
+      "requires_ai": false
+    },
+    {
+      "id": "prachachat_th",
+      "name": "Prachachat 泰文财经",
+      "enabled": true,
+      "type": "rss",
+      "url": "https://www.prachachat.net/feed",
+      "lang": "th",
+      "category_hint": "macro_market",
+      "priority": 3,
+      "country_keyword_filter": false,
+      "requires_ai": true
+    }
+  ]
+}

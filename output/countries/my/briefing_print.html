@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <title>马来西亚金融实证政经简报 · 2026-12-05 投行宏观晨报</title>
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    :root {
+      --fit: 1;
+      --paper: #FAF9F6;
+      --surface: #FFFFFF;
+      --navy: #0F223D;
+      --navy-mid: #1E3A5F;
+      --crimson: #9E1B32;
+      --gold: #C59B57;
+      --gold-light: #DFB878;
+      --slate-bg: #F3F5F9;
+      --slate-border: #DCE2EC;
+      --ink: #0F172A;
+      --ink-body: #3A4352;
+      --ink-muted: #64748B;
+      --rule: #E2E8F0;
+      --up: #0D6B4B;
+      --down: #B42318;
+      --font-serif: "Noto Serif CJK SC", "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", Georgia, serif;
+      --font-sans: "Noto Sans CJK SC", "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 210mm;
+      height: 296.5mm;
+      max-height: 296.5mm;
+      overflow: hidden;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .sheet {
+      width: 210mm;
+      height: 296.5mm;
+      max-height: 296.5mm;
+      padding: 6.2mm 8.2mm 5.8mm;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      background: var(--paper);
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+
+    /* ---- 1. 投行深海蓝研报顶栏 ---- */
+    .ib-banner {
+      flex: 0 0 auto;
+      background: linear-gradient(135deg, #0D1E36 0%, #152D4F 100%);
+      color: #FFFFFF;
+      border-radius: 3.5pt 3.5pt 0 0;
+      padding: 7.5pt 10.5pt 7pt;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10pt;
+      position: relative;
+    }
+
+    .ib-banner-accent {
+      flex: 0 0 auto;
+      height: 2.2pt;
+      background: linear-gradient(90deg, #9E1B32 0%, #C59B57 52%, #1E3A5F 100%);
+      border-radius: 0 0 2pt 2pt;
+      margin-bottom: 5pt;
+    }
+
+    .bn-kicker {
+      font-size: 6pt;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold-light);
+      margin-bottom: 2pt;
+    }
+
+    .bn-title {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 16.5pt;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      line-height: 1.15;
+      color: #FFFFFF;
+    }
+
+    .bn-sub {
+      margin: 2pt 0 0;
+      font-size: 6.5pt;
+      color: #B8C7DC;
+      letter-spacing: 0.02em;
+    }
+
+    .bn-right {
+      text-align: right;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 3pt;
+      flex-shrink: 0;
+    }
+
+    .bn-date {
+      font-size: 8pt;
+      font-weight: 600;
+      color: #F8FAFC;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .bn-meta {
+      font-size: 6.4pt;
+      color: #CBD5E1;
+      display: inline-flex;
+      align-items: center;
+      gap: 6pt;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .banner-pill {
+      border: 0.7pt solid var(--gold-light);
+      color: var(--gold-light);
+      padding: 1pt 5.5pt;
+      border-radius: 2.5pt;
+      font-size: 6.2pt;
+      font-weight: 600;
+      background: rgba(223, 184, 120, 0.08);
+    }
+
+    /* ---- 2. 4 张 KPI 指标卡 ---- */
+    .kpi-grid {
+      flex: 0 0 auto;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 3mm;
+      margin-bottom: 5.5pt;
+    }
+
+    .kpi-card {
+      background: var(--surface);
+      border: 0.6pt solid var(--slate-border);
+      border-top: 1.6pt solid var(--navy);
+      border-radius: 2.5pt;
+      padding: 4pt 6pt 4.5pt;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 2pt;
+    }
+
+    .kpi-pulse {
+      border-top-color: var(--crimson);
+      background: linear-gradient(180deg, #FFFFFF 0%, #FDFBF7 100%);
+    }
+
+    .kpi-top {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 4pt;
+      font-size: 6pt;
+      white-space: nowrap;
+    }
+
+    .kpi-lbl {
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: var(--navy);
+    }
+
+    .pulse-lbl { color: var(--crimson); }
+
+    .kpi-sub {
+      color: var(--ink-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .kpi-sub strong { color: var(--ink); }
+    .kpi-sub .hl { color: var(--crimson); font-weight: 700; }
+
+    .kpi-val-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 4pt;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .kpi-val {
+      font-size: 9.8pt;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.15;
+    }
+
+    .accent-val { color: var(--crimson); }
+    .muted-val { color: var(--ink-muted); font-size: 8.5pt; }
+
+    .kpi-chg {
+      font-size: 6.3pt;
+      font-weight: 700;
+      padding: 0.5pt 3.5pt;
+      border-radius: 2pt;
+    }
+
+    .kpi-chg.up { color: var(--down); background: #FEF2F2; }
+    .kpi-chg.down { color: var(--up); background: #ECFDF5; }
+    .kpi-chg.flat { color: var(--ink-muted); background: #F1F5F9; }
+
+    .kpi-note { font-size: 6pt; color: var(--ink-muted); }
+
+    .pulse-sent {
+      display: flex;
+      align-items: center;
+      gap: 4pt;
+      font-size: 6.2pt;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .ps-pos { color: var(--up); }
+    .ps-neg { color: var(--down); }
+    .ps-neu { color: var(--ink-muted); }
+    .ps-sep { color: #CBD5E1; }
+
+    .dim-bar {
+      display: flex;
+      width: 100%;
+      height: 3.2pt;
+      border-radius: 2pt;
+      overflow: hidden;
+      background: #E2E8F0;
+      margin-top: 1pt;
+    }
+
+    .bar-seg { display: block; height: 100%; }
+
+    /* ---- 3. 左宽右窄非对称研报主体 ---- */
+    .content-wrap {
+      flex: 1 1 auto;
+      min-height: 0;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .ib-grid {
+      display: grid;
+      grid-template-columns: 54.5fr 45.5fr;
+      gap: 3.8mm;
+      align-items: start;
+      min-height: 0;
+    }
+
+    .col-main {
+      background: var(--surface);
+      border: 0.6pt solid var(--slate-border);
+      border-top: 2pt solid var(--crimson);
+      border-radius: 0 0 3.5pt 3.5pt;
+      padding: calc(5pt * var(--fit)) calc(6.8pt * var(--fit));
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .ib-sidebar {
+      background: var(--slate-bg);
+      border: 0.6pt solid var(--slate-border);
+      border-top: 2pt solid var(--navy);
+      border-radius: 0 0 3.5pt 3.5pt;
+      padding: calc(5pt * var(--fit)) calc(6.5pt * var(--fit));
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .col-title-bar {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      padding-bottom: calc(3pt * var(--fit));
+      margin-bottom: calc(4.5pt * var(--fit));
+      border-bottom: 0.8pt solid #CBD5E1;
+    }
+
+    .main-title-bar {
+      border-bottom-color: #E2D5C3;
+    }
+
+    .col-kicker {
+      font-size: calc(5.8pt * var(--fit));
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      color: var(--navy);
+    }
+
+    .main-kicker { color: var(--crimson); }
+
+    .col-zh {
+      font-size: calc(6.4pt * var(--fit));
+      font-weight: 700;
+      color: var(--ink-muted);
+    }
+
+    /* ---- 栏目色带 (Section Ribbon) ---- */
+    .cat-group {
+      margin-bottom: calc(var(--grp-mb) * var(--fit));
+    }
+
+    .cat-group:last-child { margin-bottom: 0; }
+
+    .sec-ribbon {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6pt;
+      background: #EEF2F7;
+      border-left: 3pt solid var(--navy);
+      border-bottom: 0.6pt solid #CBD5E1;
+      padding: calc(1.9pt * var(--fit)) 5.5pt;
+      margin-bottom: calc(2.5pt * var(--fit));
+    }
+
+    .side-ribbon {
+      background: #FFFFFF;
+      border: 0.5pt solid var(--slate-border);
+      border-left-width: 3pt;
+      border-radius: 0 2pt 2pt 0;
+    }
+
+    .sec-l {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 5pt;
+      min-width: 0;
+      overflow: hidden;
+      white-space: nowrap;
+    }
+
+    .sec-zh {
+      font-family: var(--font-serif);
+      font-size: calc(var(--fs-sec) * var(--fit));
+      font-weight: 700;
+      color: var(--navy);
+    }
+
+    .sec-en {
+      font-size: calc(var(--fs-sec-en) * var(--fit));
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: var(--ink-muted);
+      text-transform: uppercase;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .sec-cnt {
+      font-size: calc(5.8pt * var(--fit));
+      font-weight: 700;
+      color: var(--navy);
+      background: rgba(15, 34, 61, 0.08);
+      padding: 0.4pt 4pt;
+      border-radius: 6pt;
+      font-variant-numeric: tabular-nums;
+      flex-shrink: 0;
+    }
+
+    /* ---- 单条研报新闻条目（衬线粗标题 × 无衬线正文） ---- */
+    .entry {
+      display: grid;
+      grid-template-columns: calc(var(--num-w) * var(--fit)) minmax(0, 1fr);
+      gap: calc(var(--col-gap) * var(--fit));
+      padding: calc(var(--pad-y) * var(--fit)) 0;
+      border-bottom: 0.5pt solid var(--rule);
+      align-items: start;
+    }
+
+    .ib-sidebar .entry {
+      border-bottom-color: #DCE2EC;
+    }
+
+    .entry:first-child { padding-top: 0.5pt; }
+    .entry:last-child { border-bottom: none; padding-bottom: 0.5pt; }
+
+    .entry-num {
+      font-family: var(--font-serif);
+      font-size: calc(var(--fs-num) * var(--fit));
+      font-weight: 700;
+      color: var(--crimson);
+      line-height: 1.25;
+      font-variant-numeric: tabular-nums;
+      padding-top: 0.5pt;
+    }
+
+    .side-num { color: var(--navy-mid); }
+
+    .entry-body { min-width: 0; }
+
+    .entry-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 4pt;
+      font-size: calc(var(--fs-meta) * var(--fit));
+      line-height: 1.2;
+      color: var(--ink-muted);
+      margin-bottom: calc(var(--mb-meta) * var(--fit));
+    }
+
+    .meta-l {
+      display: inline-flex;
+      align-items: center;
+      gap: 3pt;
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .meta-r {
+      display: inline-flex;
+      align-items: center;
+      gap: 3.5pt;
+      flex-shrink: 0;
+      font-weight: 700;
+    }
+
+    .cat-dot {
+      width: 4pt;
+      height: 4pt;
+      border-radius: 50%;
+      display: inline-block;
+      flex-shrink: 0;
+    }
+
+    .src-lbl { font-weight: 600; color: var(--ink-body); }
+    .sep { color: #CBD5E1; }
+    .tm-lbl { font-variant-numeric: tabular-nums; }
+    .b-shock { color: var(--crimson); font-weight: 700; }
+    .b-pos { color: var(--up); }
+    .b-neg { color: var(--down); }
+
+    .entry-title {
+      margin: 0 0 calc(var(--mb-title) * var(--fit));
+      font-family: var(--font-serif);
+      font-size: calc(var(--fs-title) * var(--fit));
+      font-weight: 700;
+      line-height: var(--lh-title);
+      color: var(--ink);
+    }
+
+    .entry-sum {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: calc(var(--fs-sum) * var(--fit));
+      line-height: var(--lh-sum);
+      color: var(--ink-body);
+    }
+
+    .entry-ents {
+      margin-top: calc(2.5pt * var(--fit));
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4.5pt;
+      font-size: calc(6.5pt * var(--fit));
+      color: var(--ink-muted);
+    }
+
+    /* ---- 少条目时的右侧栏五维覆盖度面板 ---- */
+    .cov-card {
+      margin-top: 8pt;
+      background: #FFFFFF;
+      border: 0.6pt solid var(--slate-border);
+      border-radius: 3pt;
+      padding: 6pt 7pt;
+    }
+
+    .cov-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-size: 7pt;
+      font-weight: 700;
+      color: var(--navy);
+      padding-bottom: 4pt;
+      margin-bottom: 5pt;
+      border-bottom: 0.6pt solid var(--rule);
+    }
+
+    .cov-en { font-size: 5.5pt; letter-spacing: 0.1em; color: var(--ink-muted); }
+
+    .cov-row {
+      display: grid;
+      grid-template-columns: 52pt 1fr 14pt;
+      align-items: center;
+      gap: 5pt;
+      font-size: 6.8pt;
+      margin-bottom: 4pt;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .cov-row:last-child { margin-bottom: 0; }
+    .cov-lbl { display: inline-flex; align-items: center; gap: 3.5pt; color: var(--ink-body); }
+    .cov-track { height: 4pt; background: #EEF2F7; border-radius: 2pt; overflow: hidden; display: block; }
+    .cov-fill { height: 100%; display: block; border-radius: 2pt; }
+    .cov-num { text-align: right; font-weight: 700; color: var(--ink); }
+
+    /* ---- 密度档位：确保 1–24 条均保留完整摘要并呈现最佳印刷比例 ---- */
+    .tier-spacious {
+      --fs-sec: 8.6pt;
+      --fs-sec-en: 5.8pt;
+      --grp-mb: 8.5pt;
+      --num-w: 17pt;
+      --col-gap: 5pt;
+      --pad-y: 7pt;
+      --fs-num: 10.8pt;
+      --fs-meta: 7pt;
+      --mb-meta: 2pt;
+      --fs-title: 10.2pt;
+      --lh-title: 1.35;
+      --mb-title: 2.5pt;
+      --fs-sum: 8.5pt;
+      --lh-sum: 1.52;
+    }
+
+    .tier-medium {
+      --fs-sec: 7.9pt;
+      --fs-sec-en: 5.4pt;
+      --grp-mb: 5.5pt;
+      --num-w: 14pt;
+      --col-gap: 4pt;
+      --pad-y: 4.4pt;
+      --fs-num: 9.2pt;
+      --fs-meta: 6.2pt;
+      --mb-meta: 1.2pt;
+      --fs-title: 8.7pt;
+      --lh-title: 1.3;
+      --mb-title: 1.8pt;
+      --fs-sum: 7.4pt;
+      --lh-sum: 1.42;
+    }
+
+    .tier-dense {
+      --fs-sec: 7.5pt;
+      --fs-sec-en: 5.1pt;
+      --grp-mb: 4.5pt;
+      --num-w: 13pt;
+      --col-gap: 3.4pt;
+      --pad-y: 2.9pt;
+      --fs-num: 8.2pt;
+      --fs-meta: 5.9pt;
+      --mb-meta: 0.9pt;
+      --fs-title: 8.1pt;
+      --lh-title: 1.26;
+      --mb-title: 1.2pt;
+      --fs-sum: 6.8pt;
+      --lh-sum: 1.34;
+    }
+
+    .tight-clamp .entry-title {
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .tight-clamp .entry-sum {
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .empty-box {
+      margin: auto 0;
+      padding: 28pt 20pt;
+      border: 0.8pt dashed var(--slate-border);
+      border-top: 2pt solid var(--navy);
+      border-radius: 4pt;
+      background: #FFFFFF;
+      text-align: center;
+      font-size: 10.5pt;
+      color: var(--ink);
+    }
+
+    .empty-kicker {
+      font-size: 6.5pt;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      color: var(--crimson);
+      margin-bottom: 6pt;
+    }
+
+    .empty-sub {
+      margin: 6pt 0 0;
+      font-size: 8pt;
+      color: var(--ink-muted);
+    }
+
+    /* ---- 4. 机构研报单行页脚 ---- */
+    .foot {
+      flex: 0 0 auto;
+      margin-top: 4pt;
+      padding-top: 3.5pt;
+      border-top: 1.2pt solid var(--navy);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10pt;
+      font-size: 6.2pt;
+      color: var(--ink-muted);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .foot-left {
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .foot-right { flex-shrink: 0; }
+    .foot-link { color: var(--crimson); font-weight: 700; }
+    .ctry-pill {
+      display: inline-block;
+      padding: 0.3pt 3.5pt;
+      margin-right: 3pt;
+      border-radius: 2pt;
+      background: #E8EEF6;
+      color: var(--navy);
+      font-size: 5.8pt;
+      font-weight: 700;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body>
+  <div class="sheet tier-dense" id="sheetRoot">
+    <header class="ib-banner">
+      <div>
+        <div class="bn-kicker">MALAYSIA EMPIRICAL FINANCE · MORNING RESEARCH NOTE</div>
+        <h1 class="bn-title">马来西亚金融实证政经简报</h1>
+        <p class="bn-sub">面向金融实证研究的国家银行利率、半导体与数据中心 FDI、柔新经济特区及主权基金追踪</p>
+      </div>
+      <div class="bn-right">
+        <div class="bn-date">2026年12月5日 星期六 · 22:27 (UTC+8)</div>
+        <div class="bn-meta">
+          <span>ISSUE 20261205</span>
+          <span>·</span>
+          <span>每日宏观晨报</span>
+          <a class="banner-pill" href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/" target="_blank" rel="noopener noreferrer">在线交互终端 ↗</a>
+        </div>
+      </div>
+    </header>
+    <div class="ib-banner-accent"></div>
+
+    <section class="kpi-grid"><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">USD / MYR</span><span class="kpi-sub">OpenER 参考</span></div><div class="kpi-val-row"><span class="kpi-val">4.1859</span><span class="kpi-chg flat">持平</span></div></div><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">CNY / MYR</span><span class="kpi-sub">OpenER 参考</span></div><div class="kpi-val-row"><span class="kpi-val">0.6266</span><span class="kpi-chg flat">持平</span></div></div><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">EUR / MYR</span><span class="kpi-sub">OpenER 参考</span></div><div class="kpi-val-row"><span class="kpi-val">4.5311</span><span class="kpi-chg flat">持平</span></div></div><div class="kpi-card kpi-pulse"><div class="kpi-top"><span class="kpi-lbl pulse-lbl">RESEARCH PULSE</span><span class="kpi-sub">精选 <strong>24</strong> · <span class="hl">◆3</span></span></div><div class="pulse-sent"><span class="ps-pos">偏多 1</span><span class="ps-sep">·</span><span class="ps-neg">偏空 4</span><span class="ps-sep">·</span><span class="ps-neu">中性 19</span></div><div class="dim-bar"><span class="bar-seg" style="width:20.83%;background:#1d4ed8"></span><span class="bar-seg" style="width:20.83%;background:#9a3412"></span><span class="bar-seg" style="width:20.83%;background:#0f5132"></span><span class="bar-seg" style="width:20.83%;background:#991b1b"></span><span class="bar-seg" style="width:16.67%;background:#6b21a8"></span></div></div></section>
+
+    <main class="content-wrap" id="contentWrap">
+      <div class="ib-grid" id="briefGrid"><div class="col-main" id="colLeft"><div class="col-title-bar main-title-bar"><span class="col-kicker main-kicker">CORE EMPIRICAL BRIEFING</span><span class="col-zh">核心实证简报</span></div><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#1d4ed8"><span class="sec-l"><span class="sec-zh">制度改革与金融监管</span><span class="sec-en">REGULATORY &amp; POLICY SHOCK</span></span><span class="sec-cnt">5</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">01</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">马新社 Bernama（英文）</span><span class="sep">·</span><span class="tm-lbl">12-05 22:23</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-05.html#read-eddc68d2469c2582" target="_blank" rel="noopener noreferrer">General : Yakin MADANI: Free Rice Distribution Eases Household Burden In Perak</a></h3><p class="entry-sum">LUMUT, Dec 5 (Bernama) – The free rice distribution under the Perak-level Yakin MADANI programme has helped ease household expenses amid the rising…</p></div></article><article class="entry"><div class="entry-num">02</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">马新社 Bernama（英文）</span><span class="sep">·</span><span class="tm-lbl">12-05 22:23</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-05.html#read-23ac9947119baec2" target="_blank" rel="noopener noreferrer">General : Users Share Experiences As ECRL Tickets Go On Sale</a></h3><p class="entry-sum">KUALA LUMPUR, Dec 5 (Bernama) -- Excitement over the much-anticipated East Coast Rail Link (ECRL) was evident today as prospective passengers flocked…</p></div></article><article class="entry"><div class="entry-num">03</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">马新社 Bernama（英文）</span><span class="sep">·</span><span class="tm-lbl">12-05 22:23</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-05.html#read-fe3e6f9e71f3ad3a" target="_blank" rel="noopener noreferrer">Politics : 911 Media Practitioners BenefitÃÂ fromÃÂ Tabung Kasih@HAWANA Since April…</a></h3><p class="entry-sum">KOTA BHARU, Dec 5 (Bernama) -- A total of 911 media practitioners nationwide have benefited from Tabung Kasih@HAWANA contributions since its…</p></div></article><article class="entry"><div class="entry-num">04</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">The Star</span><span class="sep">·</span><span class="tm-lbl">12-05 20:10</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-05.html#read-ac15a2599d8acc2a" target="_blank" rel="noopener noreferrer">Singapore and Malaysia to deepen ties through trust and goodwill…</a></h3><p class="entry-sum">【制度改革与金融监管】来自 The Star 的定向监测线索：点击可直达原文核查细节。</p></div></article><article class="entry"><div class="entry-num">05</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">FMT Nation</span><span class="sep">·</span><span class="tm-lbl">12-05 18:44</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-05.html#read-7f70a24d6b292703" target="_blank" rel="noopener noreferrer">Parents conspiring to leak exam papers could face jail term, warns lawyer</a></h3><p class="entry-sum">Mahmud Jumaat says parents may be prosecuted under the Official Secrets Act if it is proven that they solicited, or bought, leaked examination papers.</p></div></article></div></section><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#9a3412"><span class="sec-l"><span class="sec-zh">国际贸易、关税与供应链</span><span class="sec-en">TRADE, TARIFFS &amp; SUPPLY CHAIN</span></span><span class="sec-cnt">5</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">06</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">The Edge Malaysia 等2家</span><span class="sep">·</span><span class="tm-lbl">12-05 15:38</span></span><span class="meta-r"><span class="b-shock">◆高冲击</span><span class="b-neg">偏空</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-05.html#read-ad0b2e061bac9403" target="_blank" rel="noopener noreferrer">Malaysia, Singapore to jointly explore strategy on tariffs, chip restrictions — Anwar</a></h3><p class="entry-sum">【国际贸易、关税与供应链】来自 The Edge Malaysia 的定向监测线索：涉及 安瓦尔政府/反贪会 / 美马关税/出口管制，具备潜在外生冲击/事件研究关注价值，点击可直达原文核查细节。</p></div></article><article class="entry"><div class="entry-num">07</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">SCMP</span><span class="sep">·</span><span class="tm-lbl">12-05 13:43</span></span><span class="meta-r"><span class="b-shock">◆高冲击</span><span class="b-neg">偏空</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-05.html#read-2ba6526dce769081" target="_blank" rel="noopener noreferrer">Malaysia and Singapore push joint economic zone as US tariffs, chip curbs bite</a></h3><p class="entry-sum">【国际贸易、关税与供应链】来自 SCMP 的定向监测线索：涉及 美马关税/出口管制，具备潜在外生冲击/事件研究关注价值，点击可直达原文核查细节。</p></div></article><article class="entry"><div class="entry-num">08</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">The Straits Times</span><span class="sep">·</span><span class="tm-lbl">12-05 13:12</span></span><span class="meta-r"><span class="b-shock">◆高冲击</span><span class="b-neg">偏空</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-05.html#read-0c61951e6affa9b6" target="_blank" rel="noopener noreferrer">US tariffs, chip curbs make rationale for Johor-Singapore SEZ more compelling: PM Wong</a></h3><p class="entry-sum">【国际贸易、关税与供应链】来自 The Straits Times 的定向监测线索：涉及 柔新特区/槟城芯片 / 美马关税/出口管制，具备潜在外生冲击/事件研究关注价值，点击可直达原文核查细节。</p></div></article><article class="entry"><div class="entry-num">09</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Moomoo</span><span class="sep">·</span><span class="tm-lbl">12-05 15:34</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-05.html#read-281c5c91ec562607" target="_blank" rel="noopener noreferrer">谷歌投资未受马来西亚通信与多媒体委员会（MCMC）提起的6亿令吉诉讼影响</a></h3><p class="entry-sum">【国际贸易、关税与供应链】来自 Moomoo 的定向监测线索：点击可直达原文核查细节。</p></div></article><article class="entry"><div class="entry-num">10</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">The Straits Times 等2家</span><span class="sep">·</span><span class="tm-lbl">12-05 13:38</span></span><span class="meta-r"><span class="b-neg">偏空</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-05.html#read-48e218931db32e62" target="_blank" rel="noopener noreferrer">美国关税与芯片限制使柔佛—新加坡经济特区设立理由更具说服力：Lawrence…</a></h3><p class="entry-sum">【国际贸易、关税与供应链】来自 The Straits Times 的定向监测线索：涉及 美马关税/出口管制，点击可直达原文核查细节。</p></div></article></div></section><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#6b21a8"><span class="sec-l"><span class="sec-zh">公司信用、银行坏账与治理</span><span class="sec-en">CORPORATE CREDIT &amp; BANKING</span></span><span class="sec-cnt">4</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">11</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">FMT Business</span><span class="sep">·</span><span class="tm-lbl">12-05 22:17</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-05.html#read-188f2253d98eb2bd" target="_blank" rel="noopener noreferrer">World Bank aims to match record US$100bil funding round for poorest nations</a></h3><p class="entry-sum">The World Bank’s International Development Association (IDA) combines donor pledges made every three years with loan repayments and market borrowing…</p></div></article><article class="entry"><div class="entry-num">12</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">FMT Business</span><span class="sep">·</span><span class="tm-lbl">12-05 18:14</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-05.html#read-fed72cea8c4ddae8" target="_blank" rel="noopener noreferrer">Binance unveils US$10mil program to protect crypto from AI threats</a></h3><p class="entry-sum">The US National Security Agency warned earlier this week that recent AI breakthroughs posed a &#x27;significant threat&#x27; to encryption systems protecting…</p></div></article><article class="entry"><div class="entry-num">13</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">FMT Business</span><span class="sep">·</span><span class="tm-lbl">12-05 17:24</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-05.html#read-84ebbc34895e9eea" target="_blank" rel="noopener noreferrer">Saudi Arabia cuts all oil prices to Asia for January 2027</a></h3><p class="entry-sum">Saudi state oil producer Aramco said on Saturday it had cut January prices for its flagship Arab Light crude for Asian buyers by US$1 a barrel…</p></div></article><article class="entry"><div class="entry-num">14</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Upstream Online</span><span class="sep">·</span><span class="tm-lbl">12-05 15:02</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-05.html#read-9f2bd7781627a26d" target="_blank" rel="noopener noreferrer">Petronas and Sembcorp Industries collaborate on energy security…</a></h3><p class="entry-sum">【公司信用、银行坏账与治理】来自 Upstream Online 的定向监测线索：涉及 Petronas/能源，点击可直达原文核查细节。</p></div></article></div></section></div><aside class="ib-sidebar" id="colRight"><div class="col-title-bar"><span class="col-kicker">SECTOR &amp; POLICY BRIEFING</span><span class="col-zh">分维快讯全览</span></div><section class="cat-group"><div class="sec-ribbon side-ribbon" style="border-left-color:#0f5132"><span class="sec-l"><span class="sec-zh">宏观与摩擦</span><span class="sec-en">MACRO &amp; MARKET FRICTIONS</span></span><span class="sec-cnt">5</span></div><div class="cat-entries"><article class="entry"><div class="entry-num side-num">15</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Reuters</span><span class="sep">·</span><span class="tm-lbl">12-05 18:19</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-05.html#read-684fa74567baf3ab" target="_blank" rel="noopener noreferrer">Singapore, Malaysia Airlines to introduce enhanced fare arrangement</a></h3><p class="entry-sum">【宏观数据与市场分割信号】来自 Reuters 的定向监测线索：点击可直达原文核查细节。</p></div></article><article class="entry"><div class="entry-num side-num">16</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">马新社 Bernama（英文）</span><span class="sep">·</span><span class="tm-lbl">12-05 22:23</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-05.html#read-616ceff3da756ee6" target="_blank" rel="noopener noreferrer">World : US Gets Billions Of Dollars In Rare Earths From Ukraine - Trump</a></h3><p class="entry-sum">WASHINGTON, Dec 5 (Bernama-Sputnik/RIA Novosti) -- US President Donald Trump said Ukraine is granting Americans access to rare earth minerals as…</p></div></article><article class="entry"><div class="entry-num side-num">17</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Malay Mail 财经</span><span class="sep">·</span><span class="tm-lbl">12-05 18:30</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-05.html#read-70dd2ff572eea506" target="_blank" rel="noopener noreferrer">Ringgit could test RM4.20 against US dollar next week as Fed decision looms</a></h3><p class="entry-sum">KUALA LUMPUR, Dec 5 — The ringgit is expected to remain soft against the US dollar next week, weighed down by persistent...</p></div></article><article class="entry"><div class="entry-num side-num">18</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Malay Mail 财经</span><span class="sep">·</span><span class="tm-lbl">12-05 18:30</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-05.html#read-5a5cc3008d77caf1" target="_blank" rel="noopener noreferrer">Bursa Malaysia likely to tread cautiously next week as global monetary policy takes…</a></h3><p class="entry-sum">KUALA LUMPUR, Dec 5 — Bursa Malaysia is expected to trade cautiously next week as investors await key US economic data a...</p></div></article><article class="entry"><div class="entry-num side-num">19</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Malay Mail 财经</span><span class="sep">·</span><span class="tm-lbl">12-05 16:50</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-05.html#read-2054b6d05e98ecd4" target="_blank" rel="noopener noreferrer">Batik Air adds four Subang routes to Miri, Sibu, Bali and Trichy</a></h3><p class="entry-sum">KUALA LUMPUR, Dec 5 — Batik Air is strengthening its network from Sultan Abdul Aziz Shah Airport (Subang) with new domes...</p></div></article></div></section><section class="cat-group"><div class="sec-ribbon side-ribbon" style="border-left-color:#991b1b"><span class="sec-l"><span class="sec-zh">政局与反腐</span><span class="sec-en">POLITICAL ECONOMY &amp; GOVERNANCE</span></span><span class="sec-cnt">5</span></div><div class="cat-entries"><article class="entry"><div class="entry-num side-num">20</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">FMT Nation</span><span class="sep">·</span><span class="tm-lbl">12-05 20:46</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-05.html#read-b8c530b04267273d" target="_blank" rel="noopener noreferrer">DAP’s Nga backs Anwar for second term to continue reforms</a></h3><p class="entry-sum">The DAP deputy chairman said a positive outlook by the Fitch Ratings agency was a sign that Malaysia is back on the right track.</p></div></article><article class="entry"><div class="entry-num side-num">21</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">FMT Nation</span><span class="sep">·</span><span class="tm-lbl">12-05 22:13</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-05.html#read-e6a74e80ff646221" target="_blank" rel="noopener noreferrer">Teo sees ‘AI mistake’ behind block on Fadhlina’s accounts</a></h3><p class="entry-sum">Deputy communications minister Teo Nie Ching says she does not believe Fadhlina Sidek misused her Instagram and Threads accounts.</p></div></article><article class="entry"><div class="entry-num side-num">22</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">FMT Nation</span><span class="sep">·</span><span class="tm-lbl">12-05 21:47</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-05.html#read-58b6c36fc16f8896" target="_blank" rel="noopener noreferrer">Democracy does not require an opposition, says GPS deputy chief</a></h3><p class="entry-sum">Awang Tengah Ali Hasan says a clean sweep would also reflect voters’ choice, while government backbenchers can also provide checks and balances.</p></div></article><article class="entry"><div class="entry-num side-num">23</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Malay Mail 国内政经</span><span class="sep">·</span><span class="tm-lbl">12-05 21:00</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-05.html#read-ea2f44873201dfbe" target="_blank" rel="noopener noreferrer">Hat Yai, here we come! School break sends Malaysians streaming across the border for…</a></h3><p class="entry-sum">PASIR MAS, Dec 5 — The start of the year-end school holidays has brought increased activity at the Malaysia-Thailand bor...</p></div></article><article class="entry"><div class="entry-num side-num">24</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Malay Mail 国内政经</span><span class="sep">·</span><span class="tm-lbl">12-05 21:00</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-05.html#read-ebfe601e4c7a83be" target="_blank" rel="noopener noreferrer">Stopover town, big hopes: Sarawak’s Lachau eyes a boost from the Pan Borneo Highway</a></h3><p class="entry-sum">SRI AMAN, Dec 5 — Better access via the Pan Borneo Highway not only improves connectivity in Sarawak but could transform...</p></div></article></div></section></aside></div>
+    </main>
+
+    <footer class="foot">
+      <div class="foot-left">点击标题可跳转网站免翻墙读中文全文 · 仅供内部研究参考 · 新闻内容与配图版权归原媒体所有</div>
+      <div class="foot-right"><a class="foot-link" href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/" target="_blank" rel="noopener noreferrer">luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my</a> · v2.0.0 · 1/1</div>
+    </footer>
+  </div>
+
+  <script>
+    (function fitToOnePage() {
+      var root = document.documentElement;
+      var sheet = document.getElementById("sheetRoot");
+      var wrap = document.getElementById("contentWrap");
+      var grid = document.getElementById("briefGrid");
+      if (!wrap || !grid) return;
+
+      function isOverflowing() {
+        var avail = wrap.clientHeight;
+        if (avail <= 0) return false;
+        if (grid.scrollHeight > avail + 1) return true;
+        var colL = document.getElementById("colLeft");
+        var colR = document.getElementById("colRight");
+        if (colL && colL.scrollHeight > avail + 1) return true;
+        if (colR && colR.scrollHeight > avail + 1) return true;
+        return false;
+      }
+
+      var scale = 1.0;
+      while (scale > 0.62 && isOverflowing()) {
+        scale = Math.round((scale - 0.02) * 1000) / 1000;
+        root.style.setProperty("--fit", String(scale));
+      }
+      if (isOverflowing() && sheet) {
+        sheet.classList.add("tight-clamp");
+        while (scale > 0.56 && isOverflowing()) {
+          scale = Math.round((scale - 0.02) * 1000) / 1000;
+          root.style.setProperty("--fit", String(scale));
+        }
+      }
+      if (sheet) sheet.setAttribute("data-fit-scale", String(scale));
+    })();
+  </script>
+</body>
+</html>

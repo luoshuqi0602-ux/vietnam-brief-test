@@ -1,0 +1,275 @@
+{
+  "_readme": "菲律宾金融实证政经简报配置文件。信源均经连通性实测，可直接在 GitHub 网页编辑。",
+  "site": {
+    "code": "ph",
+    "flag": "🇵🇭",
+    "title": "菲律宾金融实证政经简报",
+    "title_en": "PHILIPPINES EMPIRICAL FINANCE BRIEF",
+    "subtitle": "面向金融实证研究的菲央行 BSP 货币政策、财税立法、BPO/侨汇周期、马哈利卡基金与政局追踪",
+    "country_zh": "菲律宾",
+    "country_en": "Philippines",
+    "currency": "PHP",
+    "fx_quote_mode": "per_base",
+    "fx_source_label": "OpenER 汇价",
+    "tz_offset": 8,
+    "update_time_label": "每日 08:30 / 12:00 / 18:00 自动更新",
+    "footer_note": "仅供内部研究参考 · 新闻内容与配图版权归原媒体所有"
+  },
+  "display": {
+    "cards_per_issue": 24,
+    "push_top_n": 8
+  },
+  "ai": {
+    "default_gemini_model": "gemini-flash-latest",
+    "max_items_per_run": 160
+  },
+  "filters": {
+    "extra_noise_keywords": ["pba basketball", "volleyball", "showbiz", "miss philippines", "box office", "typhoon signal"],
+    "blocked_publishers": []
+  },
+  "empirical": {
+    "country_keywords": [
+      "philippines", "philippine", "manila", "makati", "bgc", "cebu", "luzon", "mindanao",
+      "peso", "php", "bsp", "bangko sentral", "pse", "psei", "sec philippines", "dof", "neda", "psa",
+      "marcos", "duterte", "sara duterte", "recto", "remolona", "senate", "maharlika", "create more",
+      "bdo", "bpi", "metrobank", "ayala", "sm investments", "san miguel", "smc", "pldt", "globe telecom",
+      "aboitiz", "jollibee", "ictsi", "villar", "megaworld", "pogo", "ofw", "remittances", "bpo",
+      "菲律宾", "马尼拉", "比索", "菲央行", "马科斯", "杜特尔特", "马哈利卡", "菲股"
+    ],
+    "extra_category_keywords": {
+      "policy_reg": ["bangko sentral", "bsp", "rrr", "reserve requirement", "create more", "cme", "pogo", "maharlika", "sec philippines", "cmera", "菲央行", "存款准备金", "税法"],
+      "political_gov": ["marcos", "duterte", "impeachment", "senate", "ombudsman", "cabinet", "flood control", "corruption", "马科斯", "杜特尔特", "弹劾", "参议院"],
+      "trade_fdi": ["bpo", "ofw", "remittances", "luzon economic corridor", "semiconductor", "nickel", "tariff", "create more", "pezza", "peza", "侨汇", "吕宋经济走廊"],
+      "macro_market": ["peso", "php", "psei", "pse", "psa", "remittances", "rice inflation", "treasury", "rtb", "bop", "比索", "菲股", "大米通胀"],
+      "corp_credit": ["bdo", "bpi", "metrobank", "ayala", "san miguel", "smc", "sm prime", "pldt", "aboitiz", "villar", "ictsi", "condo glut", "马尼拉地产", "生力集团"]
+    },
+    "entity_patterns": [
+      ["BSP/菲律宾央行", ["bsp", "bangko sentral", "remolona", "rrr", "菲央行", "菲律宾央行"]],
+      ["PSE/菲律宾股市", ["psei", "pse", "philippine stock exchange", "菲股"]],
+      ["比索/PHP", ["peso", "php", "比索"]],
+      ["马科斯/杜特尔特政局", ["marcos", "duterte", "impeachment", "senate", "马科斯", "杜特尔特"]],
+      ["DOF/财政与税改", ["dof", "finance department", "recto", "create more", "treasury", "maharlika", "马哈利卡"]],
+      ["侨汇/BPO外贸", ["ofw", "remittances", "bpo", "peza", "tariff", "侨汇", "关税"]],
+      ["三大行(BDO/BPI/Metrobank)", ["bdo", "bpi", "metrobank", "rcbc", "unionbank"]],
+      ["财团龙头(Ayala/SM/SMC)", ["ayala", "sm investments", "sm prime", "san miguel", "smc", "aboitiz", "ictsi", "villar"]],
+      ["通胀/PSA宏观", ["psa", "inflation", "rice", "gdp", "neda", "通胀"]],
+      ["评级机构/外资", ["moody", "fitch", "s&p", "imf", "adb", "穆迪", "标普", "惠誉"]]
+    ],
+    "glossary": "- Manila / Makati / Luzon Economic Corridor: 马尼拉 / 马卡蒂（金融区）/ 吕宋经济走廊\n- Ferdinand Marcos Jr. / Sara Duterte: 费迪南德·马科斯（菲律宾总统）/ 莎拉·杜特尔特（副总统）\n- Bangko Sentral ng Pilipinas (BSP) / Eli Remolona / RRR: 菲律宾央行 / 行长雷莫洛纳 / 存款准备金率\n- PSE / PSEi: 菲律宾证券交易所 / 菲股综合指数\n- DOF / NEDA / PSA: 菲律宾财政部 / 国家经济发展署 / 国家统计局\n- Maharlika Investment Fund (MIF): 菲律宾马哈利卡主权投资基金\n- CREATE MORE Act / PEZA: 菲律宾企业税负与外资激励修订法案 / 经济区管理局\n- OFW Remittances / BPO: 海外菲劳侨汇 / 业务流程外包（菲律宾两大核心经常账户支柱）\n- BDO / BPI / Metrobank / Ayala / SM / San Miguel (SMC) / ICTSI: 菲律宾头部商业银行与家族财团",
+    "stop_words": ["philippines", "philippine", "manila", "菲律宾", "马尼拉"],
+    "tier1_publishers": ["BusinessWorld PH", "Inquirer Business", "Philstar Business", "GMA News Money", "Rappler Business"],
+    "prompt_scope_hints": "重点覆盖：菲律宾央行（BSP）基准利率与存款准备金率（RRR）调整、比索汇率、财政赤字与 CREATE MORE 税收/资本市场立法、马哈利卡主权基金、美菲关税与吕宋走廊/半导体/BPO 外资、马科斯与杜特尔特阵营政治博弈、大马尼拉地产库存与财团信用动态。"
+  },
+  "sources": [
+    {
+      "id": "bing_official",
+      "name": "菲律宾官方机构（BSP/财政部/PSE/SEC/PSA）",
+      "enabled": true,
+      "type": "bing_news",
+      "query": "Philippines (\"Bangko Sentral\" OR BSP OR \"Department of Finance\" OR PSE OR \"Securities and Exchange Commission\" OR NEDA OR Maharlika)",
+      "lang": "en",
+      "category_hint": "policy_reg",
+      "priority": 5,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "bing_policy",
+      "name": "央行与财税立法（Bing）",
+      "enabled": true,
+      "type": "bing_news",
+      "query": "Philippines (\"interest rate\" OR \"reserve requirement\" OR \"central bank\" OR tax OR \"CREATE MORE\" OR regulation OR POGO OR law)",
+      "lang": "en",
+      "category_hint": "policy_reg",
+      "priority": 5,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "bing_trade",
+      "name": "关税、侨汇与FDI（Bing）",
+      "enabled": true,
+      "type": "bing_news",
+      "query": "Philippines (tariff OR FDI OR PEZA OR BPO OR remittances OR semiconductor OR \"trade deal\" OR nickel OR export)",
+      "lang": "en",
+      "category_hint": "trade_fdi",
+      "priority": 5,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "bing_macro",
+      "name": "宏观、通胀与比索（Bing）",
+      "enabled": true,
+      "type": "bing_news",
+      "query": "Philippines (GDP OR inflation OR CPI OR peso OR PSEi OR treasury OR Moody OR Fitch OR \"S&P\" OR \"foreign investors\")",
+      "lang": "en",
+      "category_hint": "macro_market",
+      "priority": 4,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "bing_politics",
+      "name": "政局与治理博弈（Bing）",
+      "enabled": true,
+      "type": "bing_news",
+      "query": "Philippines (Marcos OR Duterte OR impeachment OR Senate OR corruption OR reshuffle OR budget OR Congress)",
+      "lang": "en",
+      "category_hint": "political_gov",
+      "priority": 4,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "bing_credit",
+      "name": "银行与财团信用（Bing）",
+      "enabled": true,
+      "type": "bing_news",
+      "query": "Philippines (BDO OR BPI OR Metrobank OR Ayala OR \"San Miguel\" OR \"SM Prime\" OR \"corporate bond\" OR \"real estate\" OR NPL)",
+      "lang": "en",
+      "category_hint": "corp_credit",
+      "priority": 4,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "gnews_en_intl",
+      "name": "国际外媒菲律宾政经",
+      "enabled": true,
+      "type": "google_news",
+      "query": "Philippines (economy OR peso OR BSP OR Marcos OR Duterte OR tariff OR stock) (site:reuters.com OR site:bloomberg.com OR site:asia.nikkei.com OR site:ft.com OR site:scmp.com) when:1d",
+      "region": "en-US",
+      "lang": "en",
+      "category_hint": "mixed",
+      "priority": 5,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "gnews_en_policy",
+      "name": "菲央行与政策线索",
+      "enabled": true,
+      "type": "google_news",
+      "query": "Philippines (BSP OR \"Bangko Sentral\" OR \"interest rate\" OR \"reserve requirement\" OR Maharlika OR tax OR regulation) when:1d",
+      "region": "en-US",
+      "lang": "en",
+      "category_hint": "policy_reg",
+      "priority": 5,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "gnews_en_trade",
+      "name": "菲外贸、侨汇与FDI",
+      "enabled": true,
+      "type": "google_news",
+      "query": "Philippines (tariff OR FDI OR remittances OR BPO OR PEZA OR semiconductor OR \"trade deal\") when:1d",
+      "region": "en-US",
+      "lang": "en",
+      "category_hint": "trade_fdi",
+      "priority": 5,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "gnews_en_politics",
+      "name": "菲律宾政局与治理观察",
+      "enabled": true,
+      "type": "google_news",
+      "query": "Philippines (Marcos OR Duterte OR impeachment OR Senate OR corruption OR cabinet OR budget) when:1d",
+      "region": "en-US",
+      "lang": "en",
+      "category_hint": "political_gov",
+      "priority": 4,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "gnews_en_credit",
+      "name": "菲银行与财团信用",
+      "enabled": true,
+      "type": "google_news",
+      "query": "Philippines (BDO OR BPI OR Metrobank OR Ayala OR \"San Miguel\" OR \"corporate bond\" OR default OR banking) when:1d",
+      "region": "en-US",
+      "lang": "en",
+      "category_hint": "corp_credit",
+      "priority": 4,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "gnews_zh_finance",
+      "name": "中文菲律宾政经快讯",
+      "enabled": true,
+      "type": "google_news",
+      "query": "菲律宾 (央行 OR 利率 OR 比索 OR 股市 OR 评级 OR 外资 OR 关税 OR 马科斯 OR 杜特尔特 OR 通胀) when:1d",
+      "region": "zh-CN",
+      "lang": "zh",
+      "category_hint": "mixed",
+      "priority": 4,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "bworld_en",
+      "name": "BusinessWorld PH",
+      "enabled": true,
+      "type": "rss",
+      "url": "https://www.bworldonline.com/feed/",
+      "lang": "en",
+      "category_hint": "macro_market",
+      "priority": 5,
+      "country_keyword_filter": false,
+      "requires_ai": false
+    },
+    {
+      "id": "inquirer_biz",
+      "name": "Inquirer Business",
+      "enabled": true,
+      "type": "rss",
+      "url": "https://business.inquirer.net/feed",
+      "lang": "en",
+      "category_hint": "corp_credit",
+      "priority": 5,
+      "country_keyword_filter": false,
+      "requires_ai": false
+    },
+    {
+      "id": "philstar_biz",
+      "name": "Philstar Business",
+      "enabled": true,
+      "type": "rss",
+      "url": "https://www.philstar.com/rss/business",
+      "lang": "en",
+      "category_hint": "trade_fdi",
+      "priority": 4,
+      "country_keyword_filter": false,
+      "requires_ai": false
+    },
+    {
+      "id": "gma_money",
+      "name": "GMA News Money",
+      "enabled": true,
+      "type": "rss",
+      "url": "https://data.gmanetwork.com/gno/rss/money/feed.xml",
+      "lang": "en",
+      "category_hint": "macro_market",
+      "priority": 4,
+      "country_keyword_filter": false,
+      "requires_ai": false
+    },
+    {
+      "id": "rappler_biz",
+      "name": "Rappler Business",
+      "enabled": true,
+      "type": "rss",
+      "url": "https://www.rappler.com/business/feed/",
+      "lang": "en",
+      "category_hint": "policy_reg",
+      "priority": 4,
+      "country_keyword_filter": false,
+      "requires_ai": false
+    }
+  ]
+}

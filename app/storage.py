@@ -8,7 +8,12 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any, Dict, List, Optional
 
-from config import CATEGORY_ORDER
+from config import (
+    CATEGORY_ORDER,
+    COUNTRY_CONFIG,
+    COUNTRY_STOP_WORDS,
+    COUNTRY_TIER1_PUBLISHERS,
+)
 
 SCHEMA_SQL = """
 CREATE TABLE IF NOT EXISTS articles (
@@ -285,7 +290,8 @@ class NewsStore:
         pool: List[Dict[str, Any]] = []
         for r in rows:
             d = self._hydrate(r)
-            if not llm_enabled and not include_vi_without_llm and d["lang"] == "vi" and d["processed_mode"] != "llm":
+            is_local_lang = d["lang"] not in ("en", "zh")
+            if not llm_enabled and not include_vi_without_llm and is_local_lang and d["processed_mode"] != "llm":
                 continue
             pool.append(d)
 
@@ -301,10 +307,10 @@ class NewsStore:
             if len(chinese_ready) >= limit:
                 pool = chinese_ready
             else:
-                pool = chinese_ready + [d for d in pool if d not in chinese_ready and d["lang"] != "vi"]
+                pool = chinese_ready + [d for d in pool if d not in chinese_ready and d["lang"] in ("en", "zh")]
 
-        # 展示前跨语种事件合并：结合标题语义 token + 关键实体/数字锚点，把中/英/越多篇报道合并为一张多源卡片
-        stop_words = {"vietnam", "vietnamese", "says", "said", "will", "with", "from", "that", "after", "amid", "into", "over", "for", "and", "the", "new", "year", "越南", "消息人士", "预计", "表示", "称"}
+        # 展示前跨语种事件合并：结合标题语义 token + 关键实体/数字锚点，把中/英/本土语多篇报道合并为一张多源卡片
+        stop_words = set(COUNTRY_STOP_WORDS)
 
         def _sig_tokens(title: str) -> set:
             lowered = re.sub(r"viet\s+nam", "vietnam", (title or "").lower())
@@ -326,9 +332,20 @@ class NewsStore:
             anchors = set()
             concept_map = {
                 "moody": ("moody", "穆迪"),
+                "fitch": ("fitch", "惠誉"),
+                "sp": ("s&p", "标普"),
+                "imf": ("imf", "国际货币基金"),
+                "adb": ("adb", "亚行", "亚洲开发银行"),
                 "ba1": ("ba1",),
                 "jpmorgan": ("jpmorgan", "jp morgan", "摩根大通"),
                 "tariff_us": ("tariff", "关税", "301"),
+                "rate_decision": ("interest rate", "rate cut", "rate hike", "bi-rate", "opr", "降息", "加息", "基准利率"),
+                "danantara": ("danantara",),
+                "nickel": ("nickel", "镍矿", "镍"),
+                "js_sez": ("js-sez", "柔新"),
+                "funan_techo": ("funan techo", "扶南运河"),
+                "greater_sunrise": ("greater sunrise", "大日出"),
+                "petroleum_fund": ("petroleum fund", "石油基金"),
                 "chery": ("chery", "奇瑞", "geleximco"),
                 "novaland": ("novaland",),
                 "shinhan": ("shinhan", "新韩"),
@@ -376,7 +393,7 @@ class NewsStore:
             return False
 
         # 优先保留权威外媒、正文提炼与带高清实拍图的条目
-        tier1 = {"Bloomberg", "Reuters", "FT", "Nikkei Asia", "The Diplomat", "SCMP", "VnExpress 财经", "越南政府新闻网", "虎嗅网", "DW 德国之声"}
+        tier1 = set(COUNTRY_TIER1_PUBLISHERS)
         shock_rank = {"high": 3, "medium": 2, "low": 1}
         pool.sort(
             key=lambda x: (
@@ -559,7 +576,7 @@ class NewsStore:
                     (
                         snap_date,
                         now,
-                        snapshot.get("source", "Vietcombank"),
+                        snapshot.get("source", COUNTRY_CONFIG.get("fx_source_label", "OpenER")),
                         snapshot.get("as_of", ""),
                         r["code"],
                         r.get("buy"),
@@ -590,7 +607,8 @@ class NewsStore:
         dates = sorted({r["snap_date"] for r in series}, reverse=True)
         latest = [r for r in series if r["snap_date"] == dates[0]]
         prev = {r["code"]: r for r in series if len(dates) > 1 and r["snap_date"] == dates[1]}
-        order = ["USD", "CNY", "EUR", "JPY"]
+        quote_mode = COUNTRY_CONFIG.get("fx_quote_mode", "per_base")
+        order = ["EUR", "AUD", "SGD", "CNY"] if quote_mode == "usd_official" else ["USD", "CNY", "EUR", "JPY"]
         items = []
         for r in sorted(latest, key=lambda x: order.index(x["code"]) if x["code"] in order else 99):
             chg = None
@@ -598,7 +616,13 @@ class NewsStore:
             if p and p.get("sell") and r.get("sell"):
                 chg = (r["sell"] - p["sell"]) / p["sell"] * 100
             items.append({**r, "chg_pct": chg})
-        return {"snap_date": dates[0], "as_of": latest[0].get("as_of", ""), "source": latest[0].get("source", ""), "items": items}
+        return {
+            "snap_date": dates[0],
+            "as_of": latest[0].get("as_of", ""),
+            "source": latest[0].get("source", ""),
+            "currency": COUNTRY_CONFIG.get("currency", "VND"),
+            "items": items,
+        }
 
     def get_archive_stats(self) -> List[Dict[str, Any]]:
         with self._connect() as conn:

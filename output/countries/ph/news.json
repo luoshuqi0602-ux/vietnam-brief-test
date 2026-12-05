@@ -1,0 +1,1442 @@
+{
+  "generated_at": "2026-12-05T22:27:56.810574+08:00",
+  "country": {
+    "code": "ph",
+    "flag": "🇵🇭",
+    "name_zh": "菲律宾",
+    "name_en": "Philippines",
+    "title": "菲律宾金融实证政经简报",
+    "title_en": "PHILIPPINES EMPIRICAL FINANCE BRIEF",
+    "subtitle": "面向金融实证研究的菲央行 BSP 货币政策、财税立法、BPO/侨汇周期、马哈利卡基金与政局追踪",
+    "currency": "PHP",
+    "fx_quote_mode": "per_base",
+    "fx_source_label": "OpenER 汇价",
+    "tz_offset": 8.0,
+    "output_subdir": "countries/ph",
+    "db_rel": "data/countries/ph.db",
+    "update_time_label": "每日 08:30 / 12:00 / 18:00 自动更新",
+    "footer_note": "仅供内部研究参考 · 新闻内容与配图版权归原媒体所有"
+  },
+  "mode": "heuristic",
+  "sources": [
+    {
+      "id": "bworld_en",
+      "name": "BusinessWorld PH",
+      "lang": "en",
+      "count": 16,
+      "error": null
+    },
+    {
+      "id": "gma_money",
+      "name": "GMA News Money",
+      "lang": "en",
+      "count": 15,
+      "error": null
+    },
+    {
+      "id": "inquirer_biz",
+      "name": "Inquirer Business",
+      "lang": "en",
+      "count": 16,
+      "error": null
+    },
+    {
+      "id": "philstar_biz",
+      "name": "Philstar Business",
+      "lang": "en",
+      "count": 16,
+      "error": null
+    },
+    {
+      "id": "rappler_biz",
+      "name": "Rappler Business",
+      "lang": "en",
+      "count": 10,
+      "error": null
+    },
+    {
+      "id": "gnews_zh_finance",
+      "name": "中文菲律宾政经快讯",
+      "lang": "zh",
+      "count": 14,
+      "error": null
+    },
+    {
+      "id": "bing_trade",
+      "name": "关税、侨汇与FDI（Bing）",
+      "lang": "en",
+      "count": 0,
+      "error": "ParseError: syntax error: line 1, column 0"
+    },
+    {
+      "id": "gnews_en_intl",
+      "name": "国际外媒菲律宾政经",
+      "lang": "en",
+      "count": 1,
+      "error": null
+    },
+    {
+      "id": "bing_policy",
+      "name": "央行与财税立法（Bing）",
+      "lang": "en",
+      "count": 0,
+      "error": "ParseError: syntax error: line 1, column 0"
+    },
+    {
+      "id": "bing_macro",
+      "name": "宏观、通胀与比索（Bing）",
+      "lang": "en",
+      "count": 0,
+      "error": "ParseError: syntax error: line 1, column 0"
+    },
+    {
+      "id": "bing_politics",
+      "name": "政局与治理博弈（Bing）",
+      "lang": "en",
+      "count": 0,
+      "error": "ParseError: syntax error: line 1, column 0"
+    },
+    {
+      "id": "gnews_en_trade",
+      "name": "菲外贸、侨汇与FDI",
+      "lang": "en",
+      "count": 2,
+      "error": null
+    },
+    {
+      "id": "gnews_en_policy",
+      "name": "菲央行与政策线索",
+      "lang": "en",
+      "count": 12,
+      "error": null
+    },
+    {
+      "id": "bing_official",
+      "name": "菲律宾官方机构（BSP/财政部/PSE/SEC/PSA）",
+      "lang": "en",
+      "count": 0,
+      "error": "ParseError: syntax error: line 1, column 0"
+    },
+    {
+      "id": "gnews_en_politics",
+      "name": "菲律宾政局与治理观察",
+      "lang": "en",
+      "count": 15,
+      "error": null
+    },
+    {
+      "id": "gnews_en_credit",
+      "name": "菲银行与财团信用",
+      "lang": "en",
+      "count": 13,
+      "error": null
+    },
+    {
+      "id": "bing_credit",
+      "name": "银行与财团信用（Bing）",
+      "lang": "en",
+      "count": 0,
+      "error": "ParseError: syntax error: line 1, column 0"
+    }
+  ],
+  "fx": {
+    "snap_date": "2026-12-05",
+    "as_of": "2026-12-05 00:02 UTC",
+    "source": "OpenER",
+    "currency": "PHP",
+    "items": [
+      {
+        "snap_date": "2026-12-05",
+        "source": "OpenER",
+        "as_of": "2026-12-05 00:02 UTC",
+        "code": "USD",
+        "buy": 64.086106,
+        "transfer": 64.086106,
+        "sell": 64.086106,
+        "chg_pct": null
+      },
+      {
+        "snap_date": "2026-12-05",
+        "source": "OpenER",
+        "as_of": "2026-12-05 00:02 UTC",
+        "code": "CNY",
+        "buy": 9.592824,
+        "transfer": 9.592824,
+        "sell": 9.592824,
+        "chg_pct": null
+      },
+      {
+        "snap_date": "2026-12-05",
+        "source": "OpenER",
+        "as_of": "2026-12-05 00:02 UTC",
+        "code": "EUR",
+        "buy": 69.372048,
+        "transfer": 69.372048,
+        "sell": 69.372048,
+        "chg_pct": null
+      },
+      {
+        "snap_date": "2026-12-05",
+        "source": "OpenER",
+        "as_of": "2026-12-05 00:02 UTC",
+        "code": "JPY",
+        "buy": 0.398719,
+        "transfer": 0.398719,
+        "sell": 0.398719,
+        "chg_pct": null
+      }
+    ]
+  },
+  "curated_count": 24,
+  "high_shocks": 6,
+  "archive_count": 80,
+  "pdf": "briefing_latest.pdf",
+  "articles": [
+    {
+      "id": "7dbd226503a0a5a7",
+      "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxOZnpkVXU4c0wxX0oyN2U4RDZReEJTWUZrWU5YcWVYQWRrWXpNQ003bzZ3bWJmWDMydUsxSktLcDJJdVN1VmpCRlBaUUhYNDBwMm9DQXF3LXkyYUVrU1A3Z05ibjhDMEZIT2JLWElHQTlFOGNSUTRaMWpBR01JRFBZUExvNU1VRlhSWVhmWFNxaUZGTVNIaWZQd1lkVm56RU1DbTc3WWhfRWRpTkVTWWFLanBnT21abmtQNTdHZl9QYkhhYjhreE9JVGxJdDNIN3Npa1JMN3FRTEI2RS0yLTRiRDI0a0RPajl5VmNrX0JFRFRMb1ZSTW9hczZ3bWN4bjVrd1BDNjRGTER3WFRYTmR4cXRVb2tONW8tRUV3SGlIS3hmRmR0d29kRTQtQWdtUXFuSHdmdTdITjNFenctRElFZTFqa1hHb3o5VDlGc3FWODBjX01DN0NRYUgtUFBPYm1YSnFlZWNXWWRqdw?oc=5",
+      "source_id": "gnews_zh_finance",
+      "source_name": "KLSE Screener",
+      "lang": "zh",
+      "raw_title": "菲律宾央行今年仍不排除加息 行长:视通胀走势而定",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-05T11:48:18+00:00",
+      "fetched_at": "2026-12-05T14:24:02.680518+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "policy_reg",
+      "title": "菲律宾央行今年仍不排除加息 行长:视通胀走势而定",
+      "summary": "【制度改革与金融监管】来自 KLSE Screener 的定向监测线索：涉及 BSP/菲律宾央行 / 通胀/PSA宏观，具备潜在外生冲击/事件研究关注价值，点击可直达原文核查细节。",
+      "importance": 5,
+      "tags_json": "[\"BSP/菲律宾央行\", \"通胀/PSA宏观\"]",
+      "shock_level": "high",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": true,
+      "entities_json": "[\"BSP/菲律宾央行\", \"通胀/PSA宏观\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "BSP/菲律宾央行",
+        "通胀/PSA宏观"
+      ],
+      "entities": [
+        "BSP/菲律宾央行",
+        "通胀/PSA宏观"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxOZnpkVXU4c0wxX0oyN2U4RDZReEJTWUZrWU5YcWVYQWRrWXpNQ003bzZ3bWJmWDMydUsxSktLcDJJdVN1VmpCRlBaUUhYNDBwMm9DQXF3LXkyYUVrU1A3Z05ibjhDMEZIT2JLWElHQTlFOGNSUTRaMWpBR01JRFBZUExvNU1VRlhSWVhmWFNxaUZGTVNIaWZQd1lkVm56RU1DbTc3WWhfRWRpTkVTWWFLanBnT21abmtQNTdHZl9QYkhhYjhreE9JVGxJdDNIN3Npa1JMN3FRTEI2RS0yLTRiRDI0a0RPajl5VmNrX0JFRFRMb1ZSTW9hczZ3bWN4bjVrd1BDNjRGTER3WFRYTmR4cXRVb2tONW8tRUV3SGlIS3hmRmR0d29kRTQtQWdtUXFuSHdmdTdITjNFenctRElFZTFqa1hHb3o5VDlGc3FWODBjX01DN0NRYUgtUFBPYm1YSnFlZWNXWWRqdw?oc=5",
+      "related_sources": [
+        {
+          "source_name": "KLSE Screener",
+          "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxOZnpkVXU4c0wxX0oyN2U4RDZReEJTWUZrWU5YcWVYQWRrWXpNQ003bzZ3bWJmWDMydUsxSktLcDJJdVN1VmpCRlBaUUhYNDBwMm9DQXF3LXkyYUVrU1A3Z05ibjhDMEZIT2JLWElHQTlFOGNSUTRaMWpBR01JRFBZUExvNU1VRlhSWVhmWFNxaUZGTVNIaWZQd1lkVm56RU1DbTc3WWhfRWRpTkVTWWFLanBnT21abmtQNTdHZl9QYkhhYjhreE9JVGxJdDNIN3Npa1JMN3FRTEI2RS0yLTRiRDI0a0RPajl5VmNrX0JFRFRMb1ZSTW9hczZ3bWN4bjVrd1BDNjRGTER3WFRYTmR4cXRVb2tONW8tRUV3SGlIS3hmRmR0d29kRTQtQWdtUXFuSHdmdTdITjNFenctRElFZTFqa1hHb3o5VDlGc3FWODBjX01DN0NRYUgtUFBPYm1YSnFlZWNXWWRqdw?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "7dbd226503a0a5a7"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "cf18904170327251",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNb0M2aVhCUmJnNTg0eW9IbDFEbjNTNDNPLUtvci1mOG9GX0Q0Y29vUWVFT3czY1NSVjNidHlicURIY2NMeTF2MUlGZmx5alp1NjRjaUNKQmVlRW5OSDkwTmtaY0VNUEdxUFZhUWtkeTdaN3hJN3MySjE2VFpIMlRZSVRkVGZHTTlQbHhGV092Qm9rbmpDSzMxZ01UWEtIS2VobmZtaFJqOHBqM2VibUtz?oc=5",
+      "source_id": "gnews_en_policy",
+      "source_name": "联合早报",
+      "lang": "en",
+      "raw_title": "Philippine central bank chief says another rate hike still possible this year",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-05T11:27:48+00:00",
+      "fetched_at": "2026-12-05T14:24:02.680518+00:00",
+      "category_hint": "policy_reg",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "policy_reg",
+      "title": "Philippine central bank chief says another rate hike still possible this year",
+      "summary": "【制度改革与金融监管】来自 联合早报 的定向监测线索：具备潜在外生冲击/事件研究关注价值，点击可直达原文核查细节。",
+      "importance": 5,
+      "tags_json": "[\"制度与监管\"]",
+      "shock_level": "high",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": true,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "制度与监管"
+      ],
+      "entities": [],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNb0M2aVhCUmJnNTg0eW9IbDFEbjNTNDNPLUtvci1mOG9GX0Q0Y29vUWVFT3czY1NSVjNidHlicURIY2NMeTF2MUlGZmx5alp1NjRjaUNKQmVlRW5OSDkwTmtaY0VNUEdxUFZhUWtkeTdaN3hJN3MySjE2VFpIMlRZSVRkVGZHTTlQbHhGV092Qm9rbmpDSzMxZ01UWEtIS2VobmZtaFJqOHBqM2VibUtz?oc=5",
+      "related_sources": [
+        {
+          "source_name": "联合早报",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNb0M2aVhCUmJnNTg0eW9IbDFEbjNTNDNPLUtvci1mOG9GX0Q0Y29vUWVFT3czY1NSVjNidHlicURIY2NMeTF2MUlGZmx5alp1NjRjaUNKQmVlRW5OSDkwTmtaY0VNUEdxUFZhUWtkeTdaN3hJN3MySjE2VFpIMlRZSVRkVGZHTTlQbHhGV092Qm9rbmpDSzMxZ01UWEtIS2VobmZtaFJqOHBqM2VibUtz?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "cf18904170327251"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "14d40704fbe27f48",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUEc0RFdjalM2Z0U2UzVUaGNFeGJjdVlmVU9PM0ZRWTItSnRuV0M2SUF5c2FkOUx3Wk9TYjlEMDQ2QThtTWV6ZnJGaGw0bF9RRmJ5bmtKcGZ2WVIwbjdQN0FRb2NhbkZfY1k0M3VBSEVyLXFrRXJia29oeGxad2JvTkhOUU4?oc=5",
+      "source_id": "gnews_zh_finance",
+      "source_name": "联合早报",
+      "lang": "zh",
+      "raw_title": "菲央行行长称今年仍可能再加息",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-05T11:07:17+00:00",
+      "fetched_at": "2026-12-05T14:24:02.680518+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "policy_reg",
+      "title": "菲央行行长称今年仍可能再加息",
+      "summary": "【制度改革与金融监管】来自 联合早报 的定向监测线索：涉及 BSP/菲律宾央行，具备潜在外生冲击/事件研究关注价值，点击可直达原文核查细节。",
+      "importance": 5,
+      "tags_json": "[\"BSP/菲律宾央行\"]",
+      "shock_level": "high",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": true,
+      "entities_json": "[\"BSP/菲律宾央行\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "BSP/菲律宾央行"
+      ],
+      "entities": [
+        "BSP/菲律宾央行"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUEc0RFdjalM2Z0U2UzVUaGNFeGJjdVlmVU9PM0ZRWTItSnRuV0M2SUF5c2FkOUx3Wk9TYjlEMDQ2QThtTWV6ZnJGaGw0bF9RRmJ5bmtKcGZ2WVIwbjdQN0FRb2NhbkZfY1k0M3VBSEVyLXFrRXJia29oeGxad2JvTkhOUU4?oc=5",
+      "related_sources": [
+        {
+          "source_name": "联合早报",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUEc0RFdjalM2Z0U2UzVUaGNFeGJjdVlmVU9PM0ZRWTItSnRuV0M2SUF5c2FkOUx3Wk9TYjlEMDQ2QThtTWV6ZnJGaGw0bF9RRmJ5bmtKcGZ2WVIwbjdQN0FRb2NhbkZfY1k0M3VBSEVyLXFrRXJia29oeGxad2JvTkhOUU4?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "14d40704fbe27f48"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "814e97f9186700dd",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMHVXVEZIcTJXaVJ2UkhxUHNidFMwVktPM1ZmdGVkb2JzSmRGTzlGd0RZVVJZWUhpVVBwUG82QUswdnRkZWpac0VoLVJ1UGZDekVPakpnTGtqOGxNMmhCaTlqTUt0WWZqakFpMGowRDVYSVlxMDAtQi1vMG9SNXVwM21CcktZMWtSclg1WDdRQzZQSXA0b19fMHhXNkpmU0NNRUk3LXFFWENucTJnU2ZUY2g3UQ?oc=5",
+      "source_id": "gnews_en_policy",
+      "source_name": "Bloomberg",
+      "lang": "en",
+      "raw_title": "Philippines Central Bank Says May Raise Benchmark Rate Further",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-05T09:45:02+00:00",
+      "fetched_at": "2026-12-05T14:24:02.680518+00:00",
+      "category_hint": "policy_reg",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "policy_reg",
+      "title": "Philippines Central Bank Says May Raise Benchmark Rate Further",
+      "summary": "【制度改革与金融监管】来自 Bloomberg 的定向监测线索：具备潜在外生冲击/事件研究关注价值，点击可直达原文核查细节。",
+      "importance": 5,
+      "tags_json": "[\"制度与监管\"]",
+      "shock_level": "high",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": true,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "制度与监管"
+      ],
+      "entities": [],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMHVXVEZIcTJXaVJ2UkhxUHNidFMwVktPM1ZmdGVkb2JzSmRGTzlGd0RZVVJZWUhpVVBwUG82QUswdnRkZWpac0VoLVJ1UGZDekVPakpnTGtqOGxNMmhCaTlqTUt0WWZqakFpMGowRDVYSVlxMDAtQi1vMG9SNXVwM21CcktZMWtSclg1WDdRQzZQSXA0b19fMHhXNkpmU0NNRUk3LXFFWENucTJnU2ZUY2g3UQ?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMHVXVEZIcTJXaVJ2UkhxUHNidFMwVktPM1ZmdGVkb2JzSmRGTzlGd0RZVVJZWUhpVVBwUG82QUswdnRkZWpac0VoLVJ1UGZDekVPakpnTGtqOGxNMmhCaTlqTUt0WWZqakFpMGowRDVYSVlxMDAtQi1vMG9SNXVwM21CcktZMWtSclg1WDdRQzZQSXA0b19fMHhXNkpmU0NNRUk3LXFFWENucTJnU2ZUY2g3UQ?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "814e97f9186700dd"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "a21dd683ad807116",
+      "url": "https://business.inquirer.net/624156/as-inflation-cooled-in-november-bsp-seen-to-turn-less-hawkish",
+      "source_id": "inquirer_biz",
+      "source_name": "Inquirer Business",
+      "lang": "en",
+      "raw_title": "As inflation cooled in November, BSP seen to turn less hawkish",
+      "raw_summary": "MANILA, Philippines — Consumer price hikes slowed in November, ending two consecutive months of acceleration as transport and food costs rose at a slower pace. The better-than-expected reading could ease pressure on the central bank to raise interest rates further, offering some relief to an economy already struggling to regain momentum, analysts said. READ: Poll: November",
+      "image_url": "https://business.inquirer.net/files/2024/12/inflation-money-filephoto-101922.png",
+      "published_at": "2026-12-05T02:18:00+00:00",
+      "fetched_at": "2026-12-05T14:24:02.680518+00:00",
+      "category_hint": "corp_credit",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "policy_reg",
+      "title": "As inflation cooled in November, BSP seen to turn less hawkish",
+      "summary": "MANILA, Philippines — Consumer price hikes slowed in November, ending two consecutive months of acceleration as transport and food costs rose at a…",
+      "importance": 5,
+      "tags_json": "[\"BSP/菲律宾央行\", \"通胀/PSA宏观\"]",
+      "shock_level": "high",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": true,
+      "entities_json": "[\"BSP/菲律宾央行\", \"通胀/PSA宏观\"]",
+      "first_shown_date": null,
+      "body_text": "MANILA, Philippines — Consumer price hikes slowed in November, ending two consecutive months of acceleration as transport and food costs rose at a slower pace. The better-than-expected reading could ease pressure on the central bank to raise interest rates further, offering some relief to an economy already struggling to regain momentum, analysts said. READ: Poll: November",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "BSP/菲律宾央行",
+        "通胀/PSA宏观"
+      ],
+      "entities": [
+        "BSP/菲律宾央行",
+        "通胀/PSA宏观"
+      ],
+      "detail_points": [],
+      "direct_url": "https://business.inquirer.net/624156/as-inflation-cooled-in-november-bsp-seen-to-turn-less-hawkish",
+      "related_sources": [
+        {
+          "source_name": "Inquirer Business",
+          "url": "https://business.inquirer.net/624156/as-inflation-cooled-in-november-bsp-seen-to-turn-less-hawkish"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "a21dd683ad807116"
+      ],
+      "local_image": "images/a21dd683ad807116.webp"
+    },
+    {
+      "id": "4bc2004d188a64f6",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Sd01KWUZxLV80U3hYTkNTY2V3ODBEN0NnRVdWeGIwTGE4eUlIY1NYMUhTbFJWQUExbG5MMUpHaVFfTlhhNHZHZVZrWnhaWTU2aTJpWmlia2RGcEpsbFJRMFROYmhjZGc?oc=5",
+      "source_id": "gnews_en_politics",
+      "source_name": "Reuters",
+      "lang": "en",
+      "raw_title": "Philippine Vice President Duterte takes the stand in impeachment trial",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-04T20:48:45+00:00",
+      "fetched_at": "2026-12-05T14:24:02.680518+00:00",
+      "category_hint": "political_gov",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "political_gov",
+      "title": "Philippine Vice President Duterte takes the stand in impeachment trial",
+      "summary": "【政治人事、反腐与治理】来自 Reuters 的定向监测线索：涉及 马科斯/杜特尔特政局，具备潜在外生冲击/事件研究关注价值，点击可直达原文核查细节。",
+      "importance": 5,
+      "tags_json": "[\"马科斯/杜特尔特政局\"]",
+      "shock_level": "high",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": false,
+      "entities_json": "[\"马科斯/杜特尔特政局\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "马科斯/杜特尔特政局"
+      ],
+      "entities": [
+        "马科斯/杜特尔特政局"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Sd01KWUZxLV80U3hYTkNTY2V3ODBEN0NnRVdWeGIwTGE4eUlIY1NYMUhTbFJWQUExbG5MMUpHaVFfTlhhNHZHZVZrWnhaWTU2aTJpWmlia2RGcEpsbFJRMFROYmhjZGc?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Sd01KWUZxLV80U3hYTkNTY2V3ODBEN0NnRVdWeGIwTGE4eUlIY1NYMUhTbFJWQUExbG5MMUpHaVFfTlhhNHZHZVZrWnhaWTU2aTJpWmlia2RGcEpsbFJRMFROYmhjZGc?oc=5"
+        },
+        {
+          "source_name": "Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaUR4aThUY29WSWNRWmpNb2NXUnVLcWdzbjdXaTlmNFZiYmh0Yl9NbDZ3WmlIRlkwNnNPeE9xR05QVTh2R0Z6LWJ3VW5JdmxIU1NsZG9GVzNpZ1lWNjB1cjVVa2lnTDhiSEQxR1FBVkg3cjVEdUx0NUg2aDhhaU8tV2JFSlNwSlE1SHE0LVBtQVVYdk9XRmFtcFFUMGg0VWRuOEJVb1U4eU9JTFJERlV1Q1NUNVRxS2lhUF9HOWVjTE9JcFRTeW1XbUt0NmFEUUg2TGthWA?oc=5"
+        },
+        {
+          "source_name": "WRAL",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbkQtUko1ZGNFcXlKeUdlUmR4SmdTOUVndEVsMm1KR1FNY0thaXNMX3Z3cG1oR0ttNVQyQ0ZPVEFybmJIWjlBQWltWER0NVpzX1ZEMmlwVXZlSVpIMXExQlhuUU1EZGpsQ0FLOHBFTm13Q3hBZlJfdDlfeUpQZ2FENEJheEtTR0NuS200M015MUc4YURXM2g2R193NGp3anpWTi1Za2pkaTJWU3FkZE5DUWQ3U045dW02S01fY2o2V1Z0WHVLRmtlZEJraHVnLU9h?oc=5"
+        }
+      ],
+      "source_count": 3,
+      "merged_ids": [
+        "4bc2004d188a64f6",
+        "0c681c6c678ac3a5",
+        "e5cff8d4be4603ab"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "1488ef20cf393586",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQlVFOGJXTWEtaUJvOFNaQTloQzZhWVFCNjUzNllVbG5fNG10SXR2NFd5TFdaclJ2SG1pRlBxOXJxMHg2V0MzR3c1NXdhZ25TenFXdHU1QXRsUGpvbDZVVW1TYTNLc0dJcVlqZnFnM3BaMFVhYkVCWHVLWDh6WjZMVlVSNjZjSkxwS3M1ZjFjZjkwOWJSalJzYkFnSldxU19WdHpjeVRmNWZWQ3BkU2gtTk1yX1FMVERjMVowOEJMOEZjYWlvYlV4TmppY0xhdFBs?oc=5",
+      "source_id": "gnews_en_politics",
+      "source_name": "BusinessToday Malaysia",
+      "lang": "en",
+      "raw_title": "Philippines VP Sara Duterte Faces Allegations Of Unexplained Wealth In Impeachment Hearing",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-05T03:12:57+00:00",
+      "fetched_at": "2026-12-05T14:24:02.680518+00:00",
+      "category_hint": "political_gov",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "political_gov",
+      "title": "Philippines VP Sara Duterte Faces Allegations Of Unexplained Wealth In Impeachment…",
+      "summary": "【政治人事、反腐与治理】来自 BusinessToday Malaysia 的定向监测线索：涉及 马科斯/杜特尔特政局，点击可直达原文核查细节。",
+      "importance": 4,
+      "tags_json": "[\"马科斯/杜特尔特政局\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": false,
+      "entities_json": "[\"马科斯/杜特尔特政局\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "马科斯/杜特尔特政局"
+      ],
+      "entities": [
+        "马科斯/杜特尔特政局"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQlVFOGJXTWEtaUJvOFNaQTloQzZhWVFCNjUzNllVbG5fNG10SXR2NFd5TFdaclJ2SG1pRlBxOXJxMHg2V0MzR3c1NXdhZ25TenFXdHU1QXRsUGpvbDZVVW1TYTNLc0dJcVlqZnFnM3BaMFVhYkVCWHVLWDh6WjZMVlVSNjZjSkxwS3M1ZjFjZjkwOWJSalJzYkFnSldxU19WdHpjeVRmNWZWQ3BkU2gtTk1yX1FMVERjMVowOEJMOEZjYWlvYlV4TmppY0xhdFBs?oc=5",
+      "related_sources": [
+        {
+          "source_name": "BusinessToday Malaysia",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQlVFOGJXTWEtaUJvOFNaQTloQzZhWVFCNjUzNllVbG5fNG10SXR2NFd5TFdaclJ2SG1pRlBxOXJxMHg2V0MzR3c1NXdhZ25TenFXdHU1QXRsUGpvbDZVVW1TYTNLc0dJcVlqZnFnM3BaMFVhYkVCWHVLWDh6WjZMVlVSNjZjSkxwS3M1ZjFjZjkwOWJSalJzYkFnSldxU19WdHpjeVRmNWZWQ3BkU2gtTk1yX1FMVERjMVowOEJMOEZjYWlvYlV4TmppY0xhdFBs?oc=5"
+        },
+        {
+          "source_name": "China.org.cn",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1UaHkzdVFlQkNzUzdpVUpKdktfT1pKS05PZEtuZkZMS1Zaek9iRE5hZExfdGdwRGlnUTlwMWp0NVhpQlM2ZEVJbnVhRHdlYzJFa1J3SnNORWN3aExCQ1VzWGUyeUxNVTh0RHc?oc=5"
+        },
+        {
+          "source_name": "Inquirer.net",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOT1RraXNCWmJiMXk3Qk1MMS1mdWdIeEZxY2NOMFlCQlNvRTZhUVlSWGRSNzl5NklkYWhRYkxVU2kyX1lEQ0lFSjJZSThPUzNqMkNmOXhKMEhLV3AxNWlocFdObWkxMjVXSlllUy13Rmo5eUVodUxKb25yT1pKdENiUVQ3czhnY09aZTlZV2R6RmQ5dGd3djloQ1BPOC1iZ3RuaFF3MUhjMNIBrAFBVV95cUxNbGxCeWdCcVZlcGRKNzV6MlpYUkhzMTVpUWs3ZVJha1BIZXA2YkRvSTltQzZITGxBbkk4eS1XZzBSRjJQdWhiZEhUSWFDSVh4dEJPLXZkZUhFdVN5eWZJRVhobWxDMF9nWGwtSHdDV2Z2RHFOVjN4S09DN0ZRZjA5Rncyd0c0NWlvR2FoNkNnaU9KWUFfVFZZUnVHakVUVkZYTHZEYW1Md0ZyanZk?oc=5"
+        }
+      ],
+      "source_count": 3,
+      "merged_ids": [
+        "1488ef20cf393586",
+        "9992abe6e3b16abf",
+        "4372a417ee11eda5"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "ee0b9d3ed0bd820b",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNd2tVOWJFaFo3dXNkSG01SlI2YzhFRHR2WGdiVl8xWUN1NHRZTXQ4MGpzcW1mOXFxbVVINGR5T0g1WW5yalFkS29rQjN0ejBPeWtWUERtVWhLOGlEOC0tVkxERlpiZzRneHpvS0doeWFGVFJVTi1IclBOOUxySVg4c0FJODF1ZTZLcXBucDJhd2JWZ0kyWS1j?oc=5",
+      "source_id": "gnews_en_intl",
+      "source_name": "Reuters",
+      "lang": "en",
+      "raw_title": "TSMC to invest additional $100 billion in US",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-04T20:23:44+00:00",
+      "fetched_at": "2026-12-05T14:24:02.680518+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "corp_credit",
+      "title": "TSMC to invest additional $100 billion in US",
+      "summary": "【公司信用、银行坏账与治理】来自 Reuters 的定向监测线索：涉及 财团龙头(Ayala/SM/SMC)，点击可直达原文核查细节。",
+      "importance": 4,
+      "tags_json": "[\"财团龙头(Ayala/SM/SMC)\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": false,
+      "entities_json": "[\"财团龙头(Ayala/SM/SMC)\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "财团龙头(Ayala/SM/SMC)"
+      ],
+      "entities": [
+        "财团龙头(Ayala/SM/SMC)"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNd2tVOWJFaFo3dXNkSG01SlI2YzhFRHR2WGdiVl8xWUN1NHRZTXQ4MGpzcW1mOXFxbVVINGR5T0g1WW5yalFkS29rQjN0ejBPeWtWUERtVWhLOGlEOC0tVkxERlpiZzRneHpvS0doeWFGVFJVTi1IclBOOUxySVg4c0FJODF1ZTZLcXBucDJhd2JWZ0kyWS1j?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNd2tVOWJFaFo3dXNkSG01SlI2YzhFRHR2WGdiVl8xWUN1NHRZTXQ4MGpzcW1mOXFxbVVINGR5T0g1WW5yalFkS29rQjN0ejBPeWtWUERtVWhLOGlEOC0tVkxERlpiZzRneHpvS0doeWFGVFJVTi1IclBOOUxySVg4c0FJODF1ZTZLcXBucDJhd2JWZ0kyWS1j?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "ee0b9d3ed0bd820b"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "db6b937d10eefe14",
+      "url": "https://www.philstar.com/business/2026/12/05/2574638/rhrs-annalyn-yap-receives-gold-award-29th-mabuhay-awards",
+      "source_id": "philstar_biz",
+      "source_name": "Philstar Business",
+      "lang": "en",
+      "raw_title": "RHR’s Annalyn Yap receives Gold Award at the 29th Mabuhay Awards",
+      "raw_summary": "Annalyn Yap, deputy general manager of Robinsons Hotels and Resorts (RHR), the hospitality arm of Robinsons Land Corp., received the Mabuhay Gold Award at the recently concluded 29th Mabuhay Awards.",
+      "image_url": "https://media.philstar.com/photos/2026/12/04/3_2026-12-04_19-56-14.jpg",
+      "published_at": "2026-12-04T16:00:00+00:00",
+      "fetched_at": "2026-12-05T14:24:02.680518+00:00",
+      "category_hint": "trade_fdi",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "macro_market",
+      "title": "RHR’s Annalyn Yap receives Gold Award at the 29th Mabuhay Awards",
+      "summary": "Annalyn Yap, deputy general manager of Robinsons Hotels and Resorts (RHR), the hospitality arm of Robinsons Land Corp.…",
+      "importance": 4,
+      "tags_json": "[\"宏观与摩擦\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": false,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "MANILA, Philippines — Annalyn Yap, deputy general manager of Robinsons Hotels and Resorts (RHR), the hospitality arm of Robinsons Land Corp., received the Mabuhay Gold Award at the recently concluded 29th Mabuhay Awards.\n\nOrganized annually by the Association of Human Resources Managers in the Hospitality Industry (AHRM), the Mabuhay Awards recognize outstanding hospitality professionals from across the Philippines. Anchored on this year’s theme, “Dakilang Paglilingkod: Alagang Pilipino, Pamantayan ng Mundo,” the 29th edition celebrated individuals who exemplify excellence, dedication and exceptional service in the hospitality industry.\n\nAmong the awardees was Yap, who received the prestigious Mabuhay Gold Award in recognition of her contributions to the industry.\n\nYap brings extensive local and international experience in hotel operations. In her current role, she oversees the operations of Go Hotels and Summit Hotels.\n\nShe holds a degree in Psychology and a master’s degree in industrial psychology from the University of Santo Tomas. She has also completed certifications in Human Resources Practices and Hotel Revenue Management from Cornell University.\n\nHer recognition at the 29th Mabuhay Awards underscores her professional achievements and contributions to the Philippine hospitality industry.\n\nPhilstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. With your meaningful insights, help shape the stories that can shape the country. Sign up now!",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "宏观与摩擦"
+      ],
+      "entities": [],
+      "detail_points": [],
+      "direct_url": "https://www.philstar.com/business/2026/12/05/2574638/rhrs-annalyn-yap-receives-gold-award-29th-mabuhay-awards",
+      "related_sources": [
+        {
+          "source_name": "Philstar Business",
+          "url": "https://www.philstar.com/business/2026/12/05/2574638/rhrs-annalyn-yap-receives-gold-award-29th-mabuhay-awards"
+        },
+        {
+          "source_name": "Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPV3MxQ2hTeF81REMwVFl2SjNHWm90am45N0xsVXFtS1BqWDRGYjB2eDh4VXBKOXRNQjdPQnl4TVVEUHdPTWgxNWdyYjVHeEhZQVJWQjNySmFBNHdCR1VSNlNKOVp6eUM0WjNVcWtKT3hFTUg1ejZ2d2U2QmgxTnA5MW5XS2VQQzdqMEdJRWEwbFNlakVjZ2VmbW5iaXNrakVmbGtacW8wWTZxaVdFdkNtWF81V21Obmo1d1Ffc1pSTko2Zlktd0hSOUE5d0RVcHBSNHpUU29tMUN4bFZs?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "merged_ids": [
+        "db6b937d10eefe14",
+        "46ad87b9243e47d9"
+      ],
+      "local_image": "images/db6b937d10eefe14.jpg"
+    },
+    {
+      "id": "1121061c553f2e35",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdFJJQnNWcXJfcTdlNWZVWW50OG8tbGFQVEM2YkRuQldram1Sdml4eXJhTWhSQXdIa01XaE10ZXZtVjF1WllISDBlVmNfY3UtX0hCaG1xY2NOZi1uVkhMNmotclJLMU4tQmFPWGdHY3VfQk1CUTBWVlRfTmhKWXVHWHA4c2p0UWVSNFJMM3dIN1ZreGQwcDhfR3MyeXdlMW55OWFBQ3pjX0tLT1lCUURGVUhpSmhPWWoxNGNoTWZ1S0c1MUdjT0VRZ2ExOA?oc=5",
+      "source_id": "gnews_en_credit",
+      "source_name": "Philippine Canadian Inquirer",
+      "lang": "en",
+      "raw_title": "VP Sara Duterte denies ownership of bank accounts linked to father, acknowledges signatures",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-05T11:50:35+00:00",
+      "fetched_at": "2026-12-05T14:24:02.680518+00:00",
+      "category_hint": "corp_credit",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "political_gov",
+      "title": "VP Sara Duterte denies ownership of bank accounts linked to father…",
+      "summary": "【政治人事、反腐与治理】来自 Philippine Canadian Inquirer 的定向监测线索：涉及 马科斯/杜特尔特政局，点击可直达原文核查细节。",
+      "importance": 3,
+      "tags_json": "[\"马科斯/杜特尔特政局\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": false,
+      "entities_json": "[\"马科斯/杜特尔特政局\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "马科斯/杜特尔特政局"
+      ],
+      "entities": [
+        "马科斯/杜特尔特政局"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdFJJQnNWcXJfcTdlNWZVWW50OG8tbGFQVEM2YkRuQldram1Sdml4eXJhTWhSQXdIa01XaE10ZXZtVjF1WllISDBlVmNfY3UtX0hCaG1xY2NOZi1uVkhMNmotclJLMU4tQmFPWGdHY3VfQk1CUTBWVlRfTmhKWXVHWHA4c2p0UWVSNFJMM3dIN1ZreGQwcDhfR3MyeXdlMW55OWFBQ3pjX0tLT1lCUURGVUhpSmhPWWoxNGNoTWZ1S0c1MUdjT0VRZ2ExOA?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Philippine Canadian Inquirer",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdFJJQnNWcXJfcTdlNWZVWW50OG8tbGFQVEM2YkRuQldram1Sdml4eXJhTWhSQXdIa01XaE10ZXZtVjF1WllISDBlVmNfY3UtX0hCaG1xY2NOZi1uVkhMNmotclJLMU4tQmFPWGdHY3VfQk1CUTBWVlRfTmhKWXVHWHA4c2p0UWVSNFJMM3dIN1ZreGQwcDhfR3MyeXdlMW55OWFBQ3pjX0tLT1lCUURGVUhpSmhPWWoxNGNoTWZ1S0c1MUdjT0VRZ2ExOA?oc=5"
+        },
+        {
+          "source_name": "Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQX20ya1VKb0g1aEVqY0lTOHNPeGdJX3UybllBYnN1LUtjM1o5cUhOdDNXMHlDN3lYX2Z2ZEZqOTh3WXVpdTNuelR2R0NwSGpoSk41eWlEcHZzMnk0UWJoNkl6UmxGZkdPMy1fOUtscEVQRVNXTFlMbXhQOFROU29QcEh6ZUJQbmlseXJyc08weXN1S1Z1eHdSVjJDYlh5bjJVWk1pLWROclppaWFyR1VsTTNwRWpFNFFVazFPMGE0MWUzY2F5NlJrakJVQkpDRFhKT0FZTjlXalFKMkU?oc=5"
+        },
+        {
+          "source_name": "Cebu Daily News",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQX0RzSDFHa2xPSGw5TElaTnpTVnRQRUd1M0QtTlN5bDl5OXlzcFFpdEZHQ3JxYi1KQ2ZNbDY5MmtPOVZYVXR2bVVRNEVoNmNobmtvQ1Z3bjY5TkN3MmlnZ3pDUFRZMUtOYkdZOHZvZVJkV1l6VFNsbG5fMkFESndpVkt0RkdHaS1HVHIxcHpvYTRWSzFfc3lOeHg3aGlVTDlFMnBUM3hRQk4?oc=5"
+        }
+      ],
+      "source_count": 3,
+      "merged_ids": [
+        "1121061c553f2e35",
+        "cf377a5befdf697f",
+        "fd14c80d0f3814e4",
+        "7a2c33857672a812"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "0c1f9800e045cd8c",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxLWh2dTBZeldHZHFoTl9pWTFvQXd5ak5TWHRSUGs3a0FIaUs0ekNfazBoTDJtWXEya0V3NlRyRk9yNnNzV0w0NF81V0pCRGhK?oc=5",
+      "source_id": "gnews_en_politics",
+      "source_name": "BBC",
+      "lang": "en",
+      "raw_title": "From Our Own Correspondent | Duterte stands trial for crimes against humanity",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-05T11:15:38+00:00",
+      "fetched_at": "2026-12-05T14:24:02.680518+00:00",
+      "category_hint": "political_gov",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "political_gov",
+      "title": "From Our Own Correspondent | Duterte stands trial for crimes against humanity",
+      "summary": "【政治人事、反腐与治理】来自 BBC 的定向监测线索：涉及 马科斯/杜特尔特政局，点击可直达原文核查细节。",
+      "importance": 3,
+      "tags_json": "[\"马科斯/杜特尔特政局\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": false,
+      "entities_json": "[\"马科斯/杜特尔特政局\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "马科斯/杜特尔特政局"
+      ],
+      "entities": [
+        "马科斯/杜特尔特政局"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxLWh2dTBZeldHZHFoTl9pWTFvQXd5ak5TWHRSUGs3a0FIaUs0ekNfazBoTDJtWXEya0V3NlRyRk9yNnNzV0w0NF81V0pCRGhK?oc=5",
+      "related_sources": [
+        {
+          "source_name": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxLWh2dTBZeldHZHFoTl9pWTFvQXd5ak5TWHRSUGs3a0FIaUs0ekNfazBoTDJtWXEya0V3NlRyRk9yNnNzV0w0NF81V0pCRGhK?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "0c1f9800e045cd8c"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "4c78e0f791298950",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWFlmWVRPZFRQQjF4Z3lSSE1Kcy05eUJ3Rmt5NVVMVWhSWkQwMWhnXy1hUTNkZ2ltVzdMVWZVRXNmODA0SkY4Rmd0U09XSk5QbEE3Q0V4VHN3Yy0yWWhnYTdIeks0WkhiRW1WNXdxd2wzQ24wVjkzS0hzR056LUptVUsxU3dJWFZSZHF4bHIyNlBueVlnemxmSjg0YnJLZ215X1NFT3JLYjdmSUJRUzFBMThIeDFnNDVXaks4dQ?oc=5",
+      "source_id": "gnews_en_politics",
+      "source_name": "LinkedIn",
+      "lang": "en",
+      "raw_title": "MANILA, Philippines — President Ferdinand Marcos Jr. said he wants Filipino children to feel the spirit of Christmas as Malacañang held the fifth edition of the government's “Balik Sigla, Bigay Saya” Nationwide Gift-Giving Day. Read more: https://tmt.news/248",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-05T09:22:09+00:00",
+      "fetched_at": "2026-12-05T14:24:02.680518+00:00",
+      "category_hint": "political_gov",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "political_gov",
+      "title": "MANILA, Philippines — President Ferdinand Marcos Jr. said he wants Filipino children to…",
+      "summary": "【政治人事、反腐与治理】来自 LinkedIn 的定向监测线索：涉及 马科斯/杜特尔特政局，点击可直达原文核查细节。",
+      "importance": 3,
+      "tags_json": "[\"马科斯/杜特尔特政局\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": false,
+      "entities_json": "[\"马科斯/杜特尔特政局\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "马科斯/杜特尔特政局"
+      ],
+      "entities": [
+        "马科斯/杜特尔特政局"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWFlmWVRPZFRQQjF4Z3lSSE1Kcy05eUJ3Rmt5NVVMVWhSWkQwMWhnXy1hUTNkZ2ltVzdMVWZVRXNmODA0SkY4Rmd0U09XSk5QbEE3Q0V4VHN3Yy0yWWhnYTdIeks0WkhiRW1WNXdxd2wzQ24wVjkzS0hzR056LUptVUsxU3dJWFZSZHF4bHIyNlBueVlnemxmSjg0YnJLZ215X1NFT3JLYjdmSUJRUzFBMThIeDFnNDVXaks4dQ?oc=5",
+      "related_sources": [
+        {
+          "source_name": "LinkedIn",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWFlmWVRPZFRQQjF4Z3lSSE1Kcy05eUJ3Rmt5NVVMVWhSWkQwMWhnXy1hUTNkZ2ltVzdMVWZVRXNmODA0SkY4Rmd0U09XSk5QbEE3Q0V4VHN3Yy0yWWhnYTdIeks0WkhiRW1WNXdxd2wzQ24wVjkzS0hzR056LUptVUsxU3dJWFZSZHF4bHIyNlBueVlnemxmSjg0YnJLZ215X1NFT3JLYjdmSUJRUzFBMThIeDFnNDVXaks4dQ?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "4c78e0f791298950"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "3c131141afe0dd15",
+      "url": "https://www.gmanetwork.com/news/money/companies/1011757/holiday-inn-and-suites-batangas-limpark-expands-capacity/story/",
+      "source_id": "gma_money",
+      "source_name": "GMA News Money",
+      "lang": "en",
+      "raw_title": "Holiday Inn and Suites Batangas Limapark expands capacity",
+      "raw_summary": "Holiday Inn and Suites Batangas Limapark is expanding its room capacity with the addition of a 90-room tower wing.",
+      "image_url": "https://images.gmanews.tv/webpics/2026/12/Holiday_Inn_and_Suites_Batangas_Limapark_expands_capacity_Courtesy_Holiday_Inn_and_Suites_20261205_2026_12_05_14_32_44.jpg",
+      "published_at": "2026-12-05T06:38:43+00:00",
+      "fetched_at": "2026-12-05T14:24:02.680518+00:00",
+      "category_hint": "macro_market",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "macro_market",
+      "title": "Holiday Inn and Suites Batangas Limapark expands capacity",
+      "summary": "Holiday Inn and Suites Batangas Limapark is expanding its room capacity with the addition of a 90-room tower wing.",
+      "importance": 3,
+      "tags_json": "[\"宏观与摩擦\"]",
+      "shock_level": "low",
+      "sentiment": "positive",
+      "sentiment_score": 0.55,
+      "policy_flag": false,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "Holiday Inn and Suites Batangas Limapark is expanding its room capacity with the addition of a 90-room tower wing.\n\nIn a news release, the Limapark group said Holiday Inn and Suites Batangas Limapark, located inside its LIMA Estate in Lipa-Malvar, Batangas, has increased its room inventory to 224 keys with the new tower wing, expanding the hotel's capacity for business, leisure, and family travelers in Southern Luzon.\n\nThe group said the tower wing is the latest phase of Holiday Inn and Suites' growth in the LIMA Estate.\n\nThe expansion lets the hotel take in more corporate groups, as well as leisure and family travelers, heading to Southern Luzon, it said.\n\n\"Adding 90 rooms means we can now say yes to more guests, whether that's a company bringing its whole team for a conference, a family coming home for the holidays, or travelers exploring Batangas for the first time,\" said Mariesol Saballa, general manager of Holiday Inn and Suites Batangas Limapark.\n\n\"The Tower Wing gives us room to grow, and we will fill it with the same warmth of Filipino hospitality our guests already know us for,” said Saballa. — VDV, GMA News",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "宏观与摩擦"
+      ],
+      "entities": [],
+      "detail_points": [],
+      "direct_url": "https://www.gmanetwork.com/news/money/companies/1011757/holiday-inn-and-suites-batangas-limpark-expands-capacity/story/",
+      "related_sources": [
+        {
+          "source_name": "GMA News Money",
+          "url": "https://www.gmanetwork.com/news/money/companies/1011757/holiday-inn-and-suites-batangas-limpark-expands-capacity/story/"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "3c131141afe0dd15"
+      ],
+      "local_image": "images/3c131141afe0dd15.jpg"
+    },
+    {
+      "id": "04dfed53e75ebe79",
+      "url": "https://business.inquirer.net/624154/oecd-cuts-ph-26-growth-forecast-to-2-5",
+      "source_id": "inquirer_biz",
+      "source_name": "Inquirer Business",
+      "lang": "en",
+      "raw_title": "OECD cuts PH ’26 growth forecast to 2.5%",
+      "raw_summary": "MANILA, Philippines — The Organization for Economic Cooperation and Development (OECD) has placed the Philippines among the region’s weakest performers this year, further dimming hopes for near-term economic recovery amid price shocks and delays in public investment. In its latest economic outlook, the OECD slashed its growth forecast for the country to 2.5 percent this year,",
+      "image_url": "https://business.inquirer.net/files/2025/06/oecd-logo-06032025.png",
+      "published_at": "2026-12-05T02:16:00+00:00",
+      "fetched_at": "2026-12-05T14:24:02.680518+00:00",
+      "category_hint": "corp_credit",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "macro_market",
+      "title": "OECD cuts PH ’26 growth forecast to 2.5%",
+      "summary": "MANILA, Philippines — The Organization for Economic Cooperation and Development (OECD) has placed the Philippines among the region’s weakest…",
+      "importance": 3,
+      "tags_json": "[\"通胀/PSA宏观\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": false,
+      "entities_json": "[\"通胀/PSA宏观\"]",
+      "first_shown_date": null,
+      "body_text": "MANILA, Philippines — The Organization for Economic Cooperation and Development (OECD) has placed the Philippines among the region’s weakest performers this year, further dimming hopes for near-term economic recovery amid price shocks and delays in public investment. In its latest economic outlook, the OECD slashed its growth forecast for the country to 2.5 percent this year,",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "通胀/PSA宏观"
+      ],
+      "entities": [
+        "通胀/PSA宏观"
+      ],
+      "detail_points": [],
+      "direct_url": "https://business.inquirer.net/624154/oecd-cuts-ph-26-growth-forecast-to-2-5",
+      "related_sources": [
+        {
+          "source_name": "Inquirer Business",
+          "url": "https://business.inquirer.net/624154/oecd-cuts-ph-26-growth-forecast-to-2-5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "04dfed53e75ebe79"
+      ],
+      "local_image": "images/04dfed53e75ebe79.webp"
+    },
+    {
+      "id": "b38fcc40f150c619",
+      "url": "https://business.inquirer.net/624158/da-tightens-guard-vs-food-safety-violators",
+      "source_id": "inquirer_biz",
+      "source_name": "Inquirer Business",
+      "lang": "en",
+      "raw_title": "DA tightens guard vs food safety violators",
+      "raw_summary": "MANILA, Philippines — Government agencies would spare no one in their crackdown against people who compromise food safety, the Department of Agriculture (DA) warned. The agency made the pronouncement after local authorities had seized contaminated meat products during recent inspections of two public markets in Cebu. READ: Asean maps out agri trade push for food security",
+      "image_url": "https://business.inquirer.net/files/2024/10/department-of-agriculture-crops-file.png",
+      "published_at": "2026-12-05T02:14:00+00:00",
+      "fetched_at": "2026-12-05T14:24:02.680518+00:00",
+      "category_hint": "corp_credit",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "corp_credit",
+      "title": "DA tightens guard vs food safety violators",
+      "summary": "MANILA, Philippines — Government agencies would spare no one in their crackdown against people who compromise food safety…",
+      "importance": 3,
+      "tags_json": "[\"信用与银行\"]",
+      "shock_level": "low",
+      "sentiment": "negative",
+      "sentiment_score": -0.55,
+      "policy_flag": false,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "MANILA, Philippines — Government agencies would spare no one in their crackdown against people who compromise food safety, the Department of Agriculture (DA) warned. The agency made the pronouncement after local authorities had seized contaminated meat products during recent inspections of two public markets in Cebu. READ: Asean maps out agri trade push for food security",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "信用与银行"
+      ],
+      "entities": [],
+      "detail_points": [],
+      "direct_url": "https://business.inquirer.net/624158/da-tightens-guard-vs-food-safety-violators",
+      "related_sources": [
+        {
+          "source_name": "Inquirer Business",
+          "url": "https://business.inquirer.net/624158/da-tightens-guard-vs-food-safety-violators"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "b38fcc40f150c619"
+      ],
+      "local_image": "images/b38fcc40f150c619.webp"
+    },
+    {
+      "id": "c4cec79ad57eab40",
+      "url": "https://business.inquirer.net/624157/ayala-earmarks-p5b-more-for-ali-share-purchases",
+      "source_id": "inquirer_biz",
+      "source_name": "Inquirer Business",
+      "lang": "en",
+      "raw_title": "Ayala earmarks P5B more for ALI share purchases",
+      "raw_summary": "MANILA, Philippines — Ayala Corp. has allocated an additional P5 billion to purchase shares of its property subsidiary Ayala Land Inc. (ALI), reinforcing its bet on the listed developer amid depressed market valuations. Of the fresh allocation, P1 billion will come from the conglomerate’s approved capital expenditure budget for investments, Ayala said in a stock exchange",
+      "image_url": "https://business.inquirer.net/files/2026/10/Ayala-Corporation-Fetured-Image-ASM.png",
+      "published_at": "2026-12-05T02:12:00+00:00",
+      "fetched_at": "2026-12-05T14:24:02.680518+00:00",
+      "category_hint": "corp_credit",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "corp_credit",
+      "title": "Ayala earmarks P5B more for ALI share purchases",
+      "summary": "MANILA, Philippines — Ayala Corp. has allocated an additional P5 billion to purchase shares of its property subsidiary Ayala Land Inc…",
+      "importance": 3,
+      "tags_json": "[\"财团龙头(Ayala/SM/SMC)\"]",
+      "shock_level": "low",
+      "sentiment": "positive",
+      "sentiment_score": 0.55,
+      "policy_flag": false,
+      "entities_json": "[\"财团龙头(Ayala/SM/SMC)\"]",
+      "first_shown_date": null,
+      "body_text": "MANILA, Philippines — Ayala Corp. has allocated an additional P5 billion to purchase shares of its property subsidiary Ayala Land Inc. (ALI), reinforcing its bet on the listed developer amid depressed market valuations. Of the fresh allocation, P1 billion will come from the conglomerate’s approved capital expenditure budget for investments, Ayala said in a stock exchange",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "财团龙头(Ayala/SM/SMC)"
+      ],
+      "entities": [
+        "财团龙头(Ayala/SM/SMC)"
+      ],
+      "detail_points": [],
+      "direct_url": "https://business.inquirer.net/624157/ayala-earmarks-p5b-more-for-ali-share-purchases",
+      "related_sources": [
+        {
+          "source_name": "Inquirer Business",
+          "url": "https://business.inquirer.net/624157/ayala-earmarks-p5b-more-for-ali-share-purchases"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "c4cec79ad57eab40"
+      ],
+      "local_image": "images/c4cec79ad57eab40.webp"
+    },
+    {
+      "id": "1ecccb0d6cbc3f8b",
+      "url": "https://business.inquirer.net/624160/hotel101-starts-work-on-675-room-melbourne-hotel",
+      "source_id": "inquirer_biz",
+      "source_name": "Inquirer Business",
+      "lang": "en",
+      "raw_title": "Hotel101 starts work on 675-room Melbourne hotel",
+      "raw_summary": "MANILA, Philippines — DoubleDragon Corp.’s hospitality unit has begun construction on a 675-room hotel in Melbourne, Australia, with projected unit sales revenue of AU$323.6 million upon full sellout. Nasdaq-listed Hotel101 Global Holdings Corp. held a groundbreaking ceremony on Friday for Hotel101-Melbourne at 540 Flinders Lane in the city’s central business district. READ: Hotel101 strikes deal to",
+      "image_url": "https://business.inquirer.net/files/2024/01/hotel101-logo-filephoto-12524.png",
+      "published_at": "2026-12-05T02:10:00+00:00",
+      "fetched_at": "2026-12-05T14:24:02.680518+00:00",
+      "category_hint": "corp_credit",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "corp_credit",
+      "title": "Hotel101 starts work on 675-room Melbourne hotel",
+      "summary": "MANILA, Philippines — DoubleDragon Corp.’s hospitality unit has begun construction on a 675-room hotel in Melbourne, Australia…",
+      "importance": 3,
+      "tags_json": "[\"信用与银行\"]",
+      "shock_level": "low",
+      "sentiment": "positive",
+      "sentiment_score": 0.55,
+      "policy_flag": false,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "MANILA, Philippines — DoubleDragon Corp.’s hospitality unit has begun construction on a 675-room hotel in Melbourne, Australia, with projected unit sales revenue of AU$323.6 million upon full sellout. Nasdaq-listed Hotel101 Global Holdings Corp. held a groundbreaking ceremony on Friday for Hotel101-Melbourne at 540 Flinders Lane in the city’s central business district. READ: Hotel101 strikes deal to",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "信用与银行"
+      ],
+      "entities": [],
+      "detail_points": [],
+      "direct_url": "https://business.inquirer.net/624160/hotel101-starts-work-on-675-room-melbourne-hotel",
+      "related_sources": [
+        {
+          "source_name": "Inquirer Business",
+          "url": "https://business.inquirer.net/624160/hotel101-starts-work-on-675-room-melbourne-hotel"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "1ecccb0d6cbc3f8b"
+      ],
+      "local_image": "images/1ecccb0d6cbc3f8b.webp"
+    },
+    {
+      "id": "b97a4dd00f864d4f",
+      "url": "https://business.inquirer.net/624162/ph-retail-sauce-imports-seen-rising-3-yearly",
+      "source_id": "inquirer_biz",
+      "source_name": "Inquirer Business",
+      "lang": "en",
+      "raw_title": "PH retail sauce imports seen rising 3% yearly",
+      "raw_summary": "MANILA, Philippines — Retail sauce imports in the Philippines are projected to grow by 3 percent annually through 2030, driven by population growth and rising household incomes, according to the United States Department of Agriculture (USDA). In a sauces and condiments market report citing Euromonitor data, the USDA Foreign Agricultural Service noted the inflation-adjusted forecast reflects",
+      "image_url": "https://business.inquirer.net/files/2026/12/condiments-stock-photo.png",
+      "published_at": "2026-12-05T02:02:00+00:00",
+      "fetched_at": "2026-12-05T14:24:02.680518+00:00",
+      "category_hint": "corp_credit",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "trade_fdi",
+      "title": "PH retail sauce imports seen rising 3% yearly",
+      "summary": "MANILA, Philippines — Retail sauce imports in the Philippines are projected to grow by 3 percent annually through 2030…",
+      "importance": 3,
+      "tags_json": "[\"通胀/PSA宏观\"]",
+      "shock_level": "low",
+      "sentiment": "positive",
+      "sentiment_score": 0.55,
+      "policy_flag": true,
+      "entities_json": "[\"通胀/PSA宏观\"]",
+      "first_shown_date": null,
+      "body_text": "MANILA, Philippines — Retail sauce imports in the Philippines are projected to grow by 3 percent annually through 2030, driven by population growth and rising household incomes, according to the United States Department of Agriculture (USDA). In a sauces and condiments market report citing Euromonitor data, the USDA Foreign Agricultural Service noted the inflation-adjusted forecast reflects",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "通胀/PSA宏观"
+      ],
+      "entities": [
+        "通胀/PSA宏观"
+      ],
+      "detail_points": [],
+      "direct_url": "https://business.inquirer.net/624162/ph-retail-sauce-imports-seen-rising-3-yearly",
+      "related_sources": [
+        {
+          "source_name": "Inquirer Business",
+          "url": "https://business.inquirer.net/624162/ph-retail-sauce-imports-seen-rising-3-yearly"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "b97a4dd00f864d4f"
+      ],
+      "local_image": "images/b97a4dd00f864d4f.webp"
+    },
+    {
+      "id": "abf455ce5d853ec4",
+      "url": "https://business.inquirer.net/624123/economic-woes-drag-psei-below-5600",
+      "source_id": "inquirer_biz",
+      "source_name": "Inquirer Business",
+      "lang": "en",
+      "raw_title": "Economic woes drag PSEi below 5,600",
+      "raw_summary": "MANILA, Philippines — Local stocks ended the week sharply lower as investors weighed a weaker economic outlook, record government debt and the peso’s decline against the US dollar. The benchmark Philippine Stock Exchange Index (PSEi) dropped 1.74 percent, or 98.20 points, to close at 5,544.68 on Friday. READ: WB slashes 2026 PH growth forecast to 2.5%",
+      "image_url": "https://business.inquirer.net/files/2026/12/PSEI-LND-DEC42026.png",
+      "published_at": "2026-12-04T16:50:49+00:00",
+      "fetched_at": "2026-12-05T14:24:02.680518+00:00",
+      "category_hint": "corp_credit",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "macro_market",
+      "title": "Economic woes drag PSEi below 5,600",
+      "summary": "MANILA, Philippines — Local stocks ended the week sharply lower as investors weighed a weaker economic outlook…",
+      "importance": 3,
+      "tags_json": "[\"PSE/菲律宾股市\", \"比索/PHP\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": false,
+      "entities_json": "[\"PSE/菲律宾股市\", \"比索/PHP\"]",
+      "first_shown_date": null,
+      "body_text": "MANILA, Philippines — Local stocks ended the week sharply lower as investors weighed a weaker economic outlook, record government debt and the peso’s decline against the US dollar. The benchmark Philippine Stock Exchange Index (PSEi) dropped 1.74 percent, or 98.20 points, to close at 5,544.68 on Friday. READ: WB slashes 2026 PH growth forecast to 2.5%",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "PSE/菲律宾股市",
+        "比索/PHP"
+      ],
+      "entities": [
+        "PSE/菲律宾股市",
+        "比索/PHP"
+      ],
+      "detail_points": [],
+      "direct_url": "https://business.inquirer.net/624123/economic-woes-drag-psei-below-5600",
+      "related_sources": [
+        {
+          "source_name": "Inquirer Business",
+          "url": "https://business.inquirer.net/624123/economic-woes-drag-psei-below-5600"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "abf455ce5d853ec4"
+      ],
+      "local_image": "images/abf455ce5d853ec4.webp"
+    },
+    {
+      "id": "61bbf1d9bbbb4e16",
+      "url": "https://www.philstar.com/business/2026/12/05/2574626/maya-launches-mobile-check-deposit-service",
+      "source_id": "philstar_biz",
+      "source_name": "Philstar Business",
+      "lang": "en",
+      "raw_title": "Maya launches mobile check deposit service",
+      "raw_summary": "Digital lender Maya has launched a mobile check deposit service, allowing customers to deposit checks directly into their savings accounts without having to visit a physical bank branch.",
+      "image_url": "https://media.philstar.com/photos/2026/12/04/17_2026-12-04_19-39-15.jpg",
+      "published_at": "2026-12-04T16:00:00+00:00",
+      "fetched_at": "2026-12-05T14:24:02.680518+00:00",
+      "category_hint": "trade_fdi",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "trade_fdi",
+      "title": "Maya launches mobile check deposit service",
+      "summary": "Digital lender Maya has launched a mobile check deposit service, allowing customers to deposit checks directly into their savings accounts without…",
+      "importance": 3,
+      "tags_json": "[\"贸易与关税\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": true,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "MANILA, Philippines — Digital lender Maya has launched a mobile check deposit service, allowing customers to deposit checks directly into their savings accounts without having to visit a physical bank branch.\n\nThe new feature, called Maya Check Deposit, expands the range of traditional banking services available through the platform as the company seeks to make financial transactions more accessible and convenient for Filipinos.\n\nCustomers can deposit checks by endorsing them, taking photos of the front and back of the checks through the Maya app and submitting them for processing.\n\nOnce verified and cleared, the proceeds are credited directly to their Maya Savings accounts.\n\n“Banking should fit into people’s lives, not the other way around. With Maya Check Deposit, customers can deposit eligible checks using their phones and have the proceeds go directly into Maya Savings, where they can start earning higher interest rates,” Maya Group president and Maya Bank co-founder Shailesh Baidwan said.\n\n“It’s another practical step in making digital banking simpler and more useful for our customers,” Baidwan said.\n\nThe service currently supports eligible peso-denominated checks issued by banks in the Philippines. Checks must be current-dated and payable to the Maya account holder.\n\nHowever, deposits remain subject to standard verification procedures, processing cut-off times and clearing requirements, which means customers cannot immediately access the proceeds upon submission.\n\nOnce the checks are cleared, customers can earn interest on the deposited funds, with interest credited daily. They may also transfer the proceeds to their Maya Wallet to pay bills, make purchases or carry out other digital transactions.\n\nThe introduction of mobile check deposits could help reduce the need for branch visits, particularly for individuals who continue to receive payments through checks but primarily manage their finances through digital banking platforms.\n\nThe latest offering complements Maya’s existing financial services, including digital account opening, savings, lending and payments, as the company continues to expand its banking ecosystem.\n\nPhilstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. With your meaningful insights, help shape the stories that can shape the country. Sign up now!",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "贸易与关税"
+      ],
+      "entities": [],
+      "detail_points": [],
+      "direct_url": "https://www.philstar.com/business/2026/12/05/2574626/maya-launches-mobile-check-deposit-service",
+      "related_sources": [
+        {
+          "source_name": "Philstar Business",
+          "url": "https://www.philstar.com/business/2026/12/05/2574626/maya-launches-mobile-check-deposit-service"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "61bbf1d9bbbb4e16"
+      ],
+      "local_image": "images/61bbf1d9bbbb4e16.jpg"
+    },
+    {
+      "id": "eacb6147ff77a7ea",
+      "url": "https://www.philstar.com/business/2026/12/05/2574627/us-eyes-bigger-share-philippines-sauces-condiments-market",
+      "source_id": "philstar_biz",
+      "source_name": "Philstar Business",
+      "lang": "en",
+      "raw_title": "US eyes bigger share of Philippines sauces, condiments market",
+      "raw_summary": "The United States is seeing expanded market access for its sauces and condiments in the Philippines, creating opportunities for US brands to meet growing demand.",
+      "image_url": "https://media.philstar.com/images/filler/business-logo-filler-thumbnail.jpg",
+      "published_at": "2026-12-04T16:00:00+00:00",
+      "fetched_at": "2026-12-05T14:24:02.680518+00:00",
+      "category_hint": "trade_fdi",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "trade_fdi",
+      "title": "US eyes bigger share of Philippines sauces, condiments market",
+      "summary": "The United States is seeing expanded market access for its sauces and condiments in the Philippines…",
+      "importance": 3,
+      "tags_json": "[\"贸易与关税\"]",
+      "shock_level": "low",
+      "sentiment": "positive",
+      "sentiment_score": 0.55,
+      "policy_flag": true,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "MANILA, Philippines — The United States is seeing expanded market access for its sauces and condiments in the Philippines, creating opportunities for US brands to meet growing demand.\n\nIn a report, the US Department of Agriculture (USDA) said that US-based exporters could take advantage of rising demand to expand their access in the Philippine market by introducing products with distinctive flavors through established importers and by investing in brand-building activities.\n\n“A growing population, rising household incomes and strong interest in imported products continue to drive demand,” the international agency added.\n\nIt said that products from countries with free trade agreements with the Philippines accounted for 83 percent of imported sauces and condiments, with the US making up just five percent.\n\nAmong the top sources are countries in the Association of Southeast Asian Nations, as well as China, Japan, Australia and New Zealand.\n\nAccording to the USDA, US exporters can enter the Philippine market either indirectly through US-based trading companies that handle sales and logistics, or directly by partnering with Philippine importers or distributors.\n\nThe USDA added that exporters looking to pursue direct export can sell their products to retailers such as supermarkets, hypermarkets, warehouse clubs and specialty stores or through local importers that distribute goods across these and other market channels.\n\nThe report noted that the best products range from American-Asian fusion flavors and regional US barbecue styles to hot sauces, dry rubs, flavored mayonnaise, dressings and better-for-you sauces.\n\nCiting Trade Data Monitor, the report noted that Philippine imports of sauces and condiments reached $217 million in 2025.\n\nAccording to USDA estimates, imported products made up 40 percent of sales in 2025, with the $217 million import value adjusted upward by roughly 45 percent to account for freight, tariffs, distribution costs and retail markups.\n\nRetail sales of sauces are forecast to grow by about three percent until 2030, the USDA also said, citing a Euromonitor report.\n\nPhilstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. With your meaningful insights, help shape the stories that can shape the country. Sign up now!",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "贸易与关税"
+      ],
+      "entities": [],
+      "detail_points": [],
+      "direct_url": "https://www.philstar.com/business/2026/12/05/2574627/us-eyes-bigger-share-philippines-sauces-condiments-market",
+      "related_sources": [
+        {
+          "source_name": "Philstar Business",
+          "url": "https://www.philstar.com/business/2026/12/05/2574627/us-eyes-bigger-share-philippines-sauces-condiments-market"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "eacb6147ff77a7ea"
+      ],
+      "local_image": "images/eacb6147ff77a7ea.jpg"
+    },
+    {
+      "id": "73e4e9095d07ec18",
+      "url": "https://www.philstar.com/business/2026/12/05/2574628/butter-cookie-tin-can",
+      "source_id": "philstar_biz",
+      "source_name": "Philstar Business",
+      "lang": "en",
+      "raw_title": "The butter cookie tin can",
+      "raw_summary": "Blue Danish butter cookie tins were once a common feature in many Filipino homes.",
+      "image_url": "https://media.philstar.com/images/filler/business-logo-filler-thumbnail.jpg",
+      "published_at": "2026-12-04T16:00:00+00:00",
+      "fetched_at": "2026-12-05T14:24:02.680518+00:00",
+      "category_hint": "trade_fdi",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "trade_fdi",
+      "title": "The butter cookie tin can",
+      "summary": "Blue Danish butter cookie tins were once a common feature in many Filipino homes.",
+      "importance": 3,
+      "tags_json": "[\"贸易与关税\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": true,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "Interestingly, businesses behave in a similar way. The difference is that they call it something more sophisticated: infrastructure. And sometimes, the thing that organizations proudly refer to as institutional memory is just institutional clutter.\n\nSome time ago, Gartner published its selection of the top strategic technology trends for 2027. One of the trends impressed me not because of its technological complexity but because of the significant impact it has on how leaders have to act. Gartner calls them disposable applications. These are software applications that are intentionally created for a particular purpose and are then withdrawn when that purpose has been achieved. Gartner forecasts that by 2029, 80 percent of new applications will be deliberately disposable, with many lasting less than a year.\n\nConsider your organization. How many reports, procedures, committees and programs have expiration dates? Think of the weekly report nobody reads, the committee still meeting long after its problem was solved, or the approval process introduced after one costly mistake that now delays hundreds of employees. And, of course, the project nobody dares to discontinue because its founder is now chairman. Most began with good intentions and served legitimate purposes. But circumstances changed while the activities continued, quietly consuming time, energy and resources.\n\nOrganizations rarely become inefficient overnight. They become inefficient one unnecessary activity at a time. Eventually, employees become so busy maintaining yesterday’s solutions that they have little energy left to create tomorrow’s opportunities.\n\nLeaders talk about innovation and transformation, but genuine progress requires more than introducing new ideas. It also demands the courage to retire outdated ones. What, then, can leaders learn from disposable software? Gartner proposes three practical disciplines.\n\nStart by setting an expiration date for each initiative. Whenever a new committee, program, reporting obligation or procedure is being launched, ask yourself this key question: “How are we going to know that it has achieved its aim?” Set up some measurable objectives and arrange a review. A program that has no review date can end up staying forever in the organizational budget. Unlike houseguests, some programs never pick up on the hint.\n\nNext, develop the discipline of abandonment. Peter Drucker, a management thinker, advised leaders to look at their current activities and consider whether they would undertake them now, given what they know today. If the answer is no, then what is the point of carrying on? Ask your group the following question: “Are we carrying out this activity merely because we have always done so?” The answers may surprise you. It’s possible that eliminating a single unnecessary approval will achieve more than adding three costly productivity tools.\n\nThird, distinguish the value of individuals from the longevity of their projects. People frequently develop a personal attachment to the programs they have created, and stopping an initiative may feel like rejecting the individual. Wise leaders treat these situations with respect. Recognize their contr",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "贸易与关税"
+      ],
+      "entities": [],
+      "detail_points": [],
+      "direct_url": "https://www.philstar.com/business/2026/12/05/2574628/butter-cookie-tin-can",
+      "related_sources": [
+        {
+          "source_name": "Philstar Business",
+          "url": "https://www.philstar.com/business/2026/12/05/2574628/butter-cookie-tin-can"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "73e4e9095d07ec18"
+      ],
+      "local_image": "images/73e4e9095d07ec18.jpg"
+    },
+    {
+      "id": "0a0df4e320afc20f",
+      "url": "https://www.philstar.com/business/2026/12/05/2574630/rlc-reinforces-safety-standards-across-operations",
+      "source_id": "philstar_biz",
+      "source_name": "Philstar Business",
+      "lang": "en",
+      "raw_title": "RLC reinforces safety standards across operations",
+      "raw_summary": "Robinsons Land Corp. (RLC) has reinforced its commitment to integrate environmental responsibility, health and safety into every aspect of its operations.",
+      "image_url": "https://media.philstar.com/images/filler/business-logo-filler-thumbnail.jpg",
+      "published_at": "2026-12-04T16:00:00+00:00",
+      "fetched_at": "2026-12-05T14:24:02.680518+00:00",
+      "category_hint": "trade_fdi",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "trade_fdi",
+      "title": "RLC reinforces safety standards across operations",
+      "summary": "Robinsons Land Corp. (RLC) has reinforced its commitment to integrate environmental responsibility…",
+      "importance": 3,
+      "tags_json": "[\"贸易与关税\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": true,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "MANILA, Philippines — Robinsons Land Corp. (RLC) has reinforced its commitment to integrate environmental responsibility, health and safety into every aspect of its operations.\n\nRLC has launched an environment, health and safety management system (EHSMS), which standardizes hazard identification, risk assessment, regulatory compliance and continuous improvement across business units.\n\nAmong RLC’s targets are zero serious injuries and fatalities, 100 percent regulatory compliance with zero notices of violation, approved risk assessments for all high-risk operations and timely closure of at least 80 percent of high-risk audit findings.\n\nEach RLC site has deputized safety officers and pollution control officers in accordance with the requirements of the Department of Labor and Employment, Department of Environment and Natural Resources and Laguna Lake Development Authority.\n\n“In a world where risks and disruptions can arise without warning, we must always be prepared,” RLC president and CEO Mybelle Aragon-GoBio said.\n\n“Safety is fundamental to the way we do business. It requires the same professionalism, discipline and accountability that we bring to developing and managing our properties,” she said.\n\nRLC leaders have also signed a company-wide EHS commitment, demonstrating their resolve to embed safety, compliance and sustainability across the organization.\n\nRLC said it would continue EHSMS learning sessions year-round, covering workplace safety, fire prevention, environmental compliance and emergency preparedness.\n\nThe company holds a quarterly program that brings third-party contractors together to discuss occupational safety and health practices.\n\nRLC said it aims to embed these practices in daily operations, protect people, strengthen resilience and uphold high professional standards.\n\nPhilstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. With your meaningful insights, help shape the stories that can shape the country. Sign up now!",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "贸易与关税"
+      ],
+      "entities": [],
+      "detail_points": [],
+      "direct_url": "https://www.philstar.com/business/2026/12/05/2574630/rlc-reinforces-safety-standards-across-operations",
+      "related_sources": [
+        {
+          "source_name": "Philstar Business",
+          "url": "https://www.philstar.com/business/2026/12/05/2574630/rlc-reinforces-safety-standards-across-operations"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "0a0df4e320afc20f"
+      ],
+      "local_image": "images/0a0df4e320afc20f.jpg"
+    },
+    {
+      "id": "ba353262f0843f96",
+      "url": "https://www.philstar.com/business/2026/12/05/2574639/stocks-retreat-investors-snub-slower-inflation",
+      "source_id": "philstar_biz",
+      "source_name": "Philstar Business",
+      "lang": "en",
+      "raw_title": "Stocks retreat as investors snub slower inflation",
+      "raw_summary": "The local stock market tumbled despite the country’s inflation easing in November, as macroeconomic concerns continued to weigh on sentiment.",
+      "image_url": "https://media.philstar.com/photos/2026/12/04/2_2026-12-04_19-57-55.jpg",
+      "published_at": "2026-12-04T16:00:00+00:00",
+      "fetched_at": "2026-12-05T14:24:02.680518+00:00",
+      "category_hint": "trade_fdi",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "macro_market",
+      "title": "Stocks retreat as investors snub slower inflation",
+      "summary": "The local stock market tumbled despite the country’s inflation easing in November, as macroeconomic concerns continued to weigh on sentiment.",
+      "importance": 3,
+      "tags_json": "[\"通胀/PSA宏观\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": false,
+      "entities_json": "[\"通胀/PSA宏观\"]",
+      "first_shown_date": null,
+      "body_text": "MANILA, Philippines — The local stock market tumbled despite the country’s inflation easing in November, as macroeconomic concerns continued to weigh on sentiment.\n\nThe bellwether Philippine Stock Exchange index (PSEi) fell by 1.74 percent or 98.20 points, ending the week at 5,544.68.\n\nThe broader All Shares index also finished in the negative territory, shedding 1.46 percent or 45.39 points to 3,073.38.\n\n“The PSEi ended lower following the latest inflation print, which came slightly below market expectations but remained above the BSP’s target range, providing some relief to investors,” Luis Limlingan of Regina Capital said.\n\nThe Philippine Statistics Authority yesterday reported that inflation eased for the first time in three months, slowing to 7.4 percent in November from 7.8 percent in October due to lower food and fuel prices.\n\n“However, market sentiment remained cautious amid concerns over the country’s weakening growth outlook, after the IMF (International Monetary Fund) warned that Philippine GDP (gross domestic product) growth could slow to its weakest non-pandemic pace in 17 years, reflecting persistent economic headwinds,” he said.\n\nPhilstocks Financial Inc. said the peso’s decline to 64 against the dollar also contributed to the decline.\n\n“Finally, investors took a cautious stance while waiting for the US’ November jobs report which could provide clues on the Federal Reserve’s policy outlook,” it said.\n\nPhilistocks Financial said foreigners were net buyers with net inflows at P762.03 million.\n\nAll sectors were in the red, with holding firms taking the biggest hit with a 2.85-percent drop. The industrial and property indexes also lost more than two percent each.\n\nTotal turnover value improved to P8.16 billion from the previous day’s P6.41 billion.\n\nDecliners battered advancers, 116 to 62, while 69 issues were unchanged.\n\nPhilstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. With your meaningful insights, help shape the stories that can shape the country. Sign up now!",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "通胀/PSA宏观"
+      ],
+      "entities": [
+        "通胀/PSA宏观"
+      ],
+      "detail_points": [],
+      "direct_url": "https://www.philstar.com/business/2026/12/05/2574639/stocks-retreat-investors-snub-slower-inflation",
+      "related_sources": [
+        {
+          "source_name": "Philstar Business",
+          "url": "https://www.philstar.com/business/2026/12/05/2574639/stocks-retreat-investors-snub-slower-inflation"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "ba353262f0843f96"
+      ],
+      "local_image": "images/ba353262f0843f96.jpg"
+    }
+  ]
+}

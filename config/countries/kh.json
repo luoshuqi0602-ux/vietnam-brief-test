@@ -1,0 +1,223 @@
+{
+  "_readme": "柬埔寨金融实证政经简报配置文件。信源均经连通性实测，可直接在 GitHub 网页编辑。",
+  "site": {
+    "code": "kh",
+    "flag": "🇰🇭",
+    "title": "柬埔寨金融实证政经简报",
+    "title_en": "CAMBODIA EMPIRICAL FINANCE BRIEF",
+    "subtitle": "面向金融实证研究的柬央行美元化治理、运河与基建外资、纺织/光伏关税及银行业不良率追踪",
+    "country_zh": "柬埔寨",
+    "country_en": "Cambodia",
+    "currency": "KHR",
+    "fx_quote_mode": "per_base",
+    "fx_source_label": "OpenER 汇价",
+    "tz_offset": 7,
+    "update_time_label": "每日 08:30 / 12:00 / 18:00 自动更新",
+    "footer_note": "仅供内部研究参考 · 新闻内容与配图版权归原媒体所有"
+  },
+  "display": {
+    "cards_per_issue": 24,
+    "push_top_n": 8
+  },
+  "ai": {
+    "default_gemini_model": "gemini-flash-latest",
+    "max_items_per_run": 160
+  },
+  "filters": {
+    "extra_noise_keywords": ["angkor wat travel guide", "best hotels siem reap", "football match", "miss cambodia"],
+    "blocked_publishers": []
+  },
+  "empirical": {
+    "country_keywords": [
+      "cambodia", "cambodian", "phnom penh", "sihanoukville", "siem reap", "kampot", "kandal",
+      "riel", "khr", "nbc", "national bank of cambodia", "bakong", "csx", "cambodia securities",
+      "cdc", "funan techo", "hun manet", "hun sen", "cpp", "mef", "acleda", "aba bank", "canadia bank",
+      "microfinance", "mfi", "garment", "solar tariff", "sihanoukville sez", "techo airport",
+      "柬埔寨", "金边", "西港", "西哈努克", "瑞尔", "洪玛奈", "洪森", "德崇扶南运河", "柬央行"
+    ],
+    "extra_category_keywords": {
+      "policy_reg": ["national bank of cambodia", "nbc", "bakong", "capital gains tax", "cdc", "ser", "serc", "reserve requirement", "dollarization", "柬央行", "资本利得税", "去美元化"],
+      "political_gov": ["hun manet", "hun sen", "cpp", "cabinet", "senate", "anti-corruption", "scam", "cyber scam", "洪玛奈", "洪森", "电诈治理"],
+      "trade_fdi": ["funan techo", "garment", "footwear", "solar", "tariff", "anti-dumping", "cdc", "sez", "sihanoukville", "china-cambodia", "扶南运河", "光伏反倾销", "服装出口"],
+      "macro_market": ["riel", "khr", "csx", "gdp", "inflation", "imf", "adb", "world bank", "tourism", "remittances", "瑞尔", "柬交所"],
+      "corp_credit": ["acleda", "aba bank", "canadia", "microfinance", "mfi", "npl", "bad loan", "real estate", "condo", "prince bank", "小额信贷", "不良贷款"]
+    },
+    "entity_patterns": [
+      ["NBC/柬埔寨央行", ["national bank of cambodia", "nbc", "bakong", "柬央行"]],
+      ["洪玛奈政府/治理", ["hun manet", "hun sen", "mef", "cdc", "洪玛奈", "洪森"]],
+      ["德崇扶南运河/基建", ["funan techo", "techo airport", "sihanoukville", "扶南运河", "西港"]],
+      ["美柬关税/光伏纺织", ["tariff", "solar", "garment", "anti-dumping", "export", "关税", "光伏"]],
+      ["银行与小额信贷(MFI)", ["acleda", "aba bank", "canadia", "microfinance", "mfi", "npl", "小额信贷", "不良"]],
+      ["瑞尔/CSX资本市场", ["riel", "khr", "csx", "cambodia securities", "瑞尔", "柬交所"]],
+      ["IMF/ADB/世行评估", ["imf", "adb", "world bank", "moody", "fitch"]]
+    ],
+    "glossary": "- Phnom Penh / Sihanoukville: 金边 / 西哈努克港（西港特区）\n- Hun Manet / Hun Sen: 洪玛奈（柬埔寨首相）/ 洪森（参议院主席）\n- National Bank of Cambodia (NBC) / Bakong: 柬埔寨国家银行（央行）/ 巴孔央行数字支付系统\n- CSX / SERC: 柬埔寨证券交易所 / 证券监管局\n- CDC (Council for the Development of Cambodia): 柬埔寨发展理事会（外资审批核心机构）\n- Funan Techo Canal: 德崇扶南运河（柬埔寨重大跨境基建项目）\n- MFI (Microfinance Institution) / NPL: 柬埔寨小额信贷机构 / 银行业不良贷款率\n- ACLEDA / ABA Bank / Canadia Bank: 柬埔寨三大核心商业银行",
+    "stop_words": ["cambodia", "cambodian", "phnom", "penh", "柬埔寨", "金边"],
+    "tier1_publishers": ["Cambodia Investment Review", "Khmer Times", "Phnom Penh Post", "Kiripost"],
+    "prompt_scope_hints": "重点覆盖：柬埔寨央行（NBC）流动性与去美元化监管、银行业及小额信贷（MFI）不良率风险、美柬关税及光伏/纺织反倾销、CDC 批复重大外资与德崇扶南运河/机场基建融资、洪玛奈内阁财税与反电诈治理。"
+  },
+  "sources": [
+    {
+      "id": "bing_official",
+      "name": "柬埔寨官方机构（NBC/CDC/财政部/CSX）",
+      "enabled": true,
+      "type": "bing_news",
+      "query": "Cambodia (\"National Bank of Cambodia\" OR NBC OR CDC OR \"Ministry of Economy\" OR CSX OR Bakong OR \"Securities Exchange\")",
+      "lang": "en",
+      "category_hint": "policy_reg",
+      "priority": 5,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "bing_policy",
+      "name": "监管、财税与金融政策（Bing）",
+      "enabled": true,
+      "type": "bing_news",
+      "query": "Cambodia (\"central bank\" OR tax OR regulation OR dollarization OR \"reserve requirement\" OR law OR license OR crypto)",
+      "lang": "en",
+      "category_hint": "policy_reg",
+      "priority": 5,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "bing_trade",
+      "name": "关税、运河与外资（Bing）",
+      "enabled": true,
+      "type": "bing_news",
+      "query": "Cambodia (tariff OR solar OR garment OR FDI OR \"Funan Techo\" OR export OR \"trade deal\" OR SEZ OR China)",
+      "lang": "en",
+      "category_hint": "trade_fdi",
+      "priority": 5,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "bing_macro",
+      "name": "宏观与多边评估（Bing）",
+      "enabled": true,
+      "type": "bing_news",
+      "query": "Cambodia (GDP OR inflation OR riel OR IMF OR ADB OR \"World Bank\" OR debt OR rating OR bond)",
+      "lang": "en",
+      "category_hint": "macro_market",
+      "priority": 4,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "bing_politics",
+      "name": "政局与治理（Bing）",
+      "enabled": true,
+      "type": "bing_news",
+      "query": "Cambodia (\"Hun Manet\" OR \"Hun Sen\" OR cabinet OR corruption OR sanction OR \"scam\" OR reform OR parliament)",
+      "lang": "en",
+      "category_hint": "political_gov",
+      "priority": 4,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "bing_credit",
+      "name": "银行、MFI与地产信用（Bing）",
+      "enabled": true,
+      "type": "bing_news",
+      "query": "Cambodia (bank OR microfinance OR NPL OR \"bad loan\" OR ACLEDA OR \"ABA Bank\" OR \"real estate\" OR bond OR debt)",
+      "lang": "en",
+      "category_hint": "corp_credit",
+      "priority": 4,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "gnews_en_intl",
+      "name": "国际外媒柬埔寨政经",
+      "enabled": true,
+      "type": "google_news",
+      "query": "Cambodia (economy OR tariff OR \"Hun Manet\" OR bank OR debt OR canal OR solar) (site:reuters.com OR site:bloomberg.com OR site:asia.nikkei.com OR site:ft.com OR site:thediplomat.com OR site:scmp.com) when:1d",
+      "region": "en-US",
+      "lang": "en",
+      "category_hint": "mixed",
+      "priority": 5,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "gnews_en_local",
+      "name": "柬埔寨本土英文主流报刊",
+      "enabled": true,
+      "type": "google_news",
+      "query": "Cambodia (economy OR bank OR investment OR tax OR trade OR policy OR debt OR NBC OR CDC) (site:khmertimeskh.com OR site:phnompenhpost.com OR site:kiripost.com) when:1d",
+      "region": "en-US",
+      "lang": "en",
+      "category_hint": "mixed",
+      "priority": 5,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "gnews_en_policy",
+      "name": "柬央行与财税政策线索",
+      "enabled": true,
+      "type": "google_news",
+      "query": "Cambodia (\"National Bank\" OR NBC OR tax OR regulation OR CDC OR CSX OR Bakong) when:1d",
+      "region": "en-US",
+      "lang": "en",
+      "category_hint": "policy_reg",
+      "priority": 5,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "gnews_en_trade",
+      "name": "柬贸易、关税与FDI",
+      "enabled": true,
+      "type": "google_news",
+      "query": "Cambodia (tariff OR FDI OR garment OR solar OR export OR \"Funan Techo\" OR SEZ) when:1d",
+      "region": "en-US",
+      "lang": "en",
+      "category_hint": "trade_fdi",
+      "priority": 5,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "gnews_en_credit",
+      "name": "柬银行与小额信贷风险",
+      "enabled": true,
+      "type": "google_news",
+      "query": "Cambodia (NPL OR microfinance OR bank OR ACLEDA OR \"ABA Bank\" OR \"real estate\" OR bond OR debt) when:1d",
+      "region": "en-US",
+      "lang": "en",
+      "category_hint": "corp_credit",
+      "priority": 4,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "gnews_zh_finance",
+      "name": "中文柬埔寨政经快讯",
+      "enabled": true,
+      "type": "google_news",
+      "query": "柬埔寨 (经济 OR 央行 OR 外资 OR 关税 OR 运河 OR 银行 OR 洪玛奈 OR 股市 OR 债 OR 贸易) when:1d",
+      "region": "zh-CN",
+      "lang": "zh",
+      "category_hint": "mixed",
+      "priority": 4,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "cir_en",
+      "name": "Cambodia Investment Review",
+      "enabled": true,
+      "type": "rss",
+      "url": "https://cambodiainvestmentreview.com/feed/",
+      "lang": "en",
+      "category_hint": "macro_market",
+      "priority": 5,
+      "country_keyword_filter": false,
+      "requires_ai": false
+    }
+  ]
+}

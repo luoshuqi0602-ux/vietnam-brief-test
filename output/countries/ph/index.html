@@ -1,0 +1,2361 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="菲律宾简报" />
+  <meta name="theme-color" content="#FBF8F3" />
+  <title>菲律宾金融实证政经简报 · PHILIPPINES EMPIRICAL FINANCE BRIEF</title>
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("vb_theme");
+        if (saved === "dark" || (!saved && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <style>
+    :root {
+      --bg: #FBF8F3;
+      --bg-glass: rgba(251, 248, 243, 0.92);
+      --surface: #FFFFFF;
+      --surface-warm: #F3EDE2;
+      --surface-subtle: #F7F3EB;
+      --ink: #121417;
+      --ink-body: #373D47;
+      --ink-muted: #6E7683;
+      --rule: #E6DFD3;
+      --rule-strong: #121417;
+      --accent: #990F3D;
+      --accent-hover: #7A0B30;
+      --accent-soft: rgba(153, 15, 61, 0.08);
+      --up: #0D6B4B;
+      --down: #A61B29;
+      --radius: 10px;
+      --shadow-card: 0 1px 2px rgba(18, 20, 23, 0.04);
+      --shadow-hover: 0 8px 24px rgba(18, 20, 23, 0.08);
+      --font-serif: "Songti SC", "STSong", "Noto Serif SC", "Source Han Serif SC", Georgia, "Times New Roman", serif;
+      --font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Inter", system-ui, sans-serif;
+    }
+
+    [data-theme="dark"] {
+      --bg: #0F1216;
+      --bg-glass: rgba(15, 18, 22, 0.92);
+      --surface: #171B21;
+      --surface-warm: #1D232C;
+      --surface-subtle: #1B2028;
+      --ink: #F3F4F6;
+      --ink-body: #C5CBD6;
+      --ink-muted: #8A93A2;
+      --rule: #262E3B;
+      --rule-strong: #E5E7EB;
+      --accent: #E85D85;
+      --accent-hover: #F27A9B;
+      --accent-soft: rgba(232, 93, 133, 0.14);
+      --up: #34D399;
+      --down: #F87171;
+      --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.28);
+      --shadow-hover: 0 10px 28px rgba(0, 0, 0, 0.42);
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    a { color: inherit; }
+
+    .tabular { font-variant-numeric: tabular-nums; }
+
+    /* ---- 1. 顶部单行汇率与状态行情条 ---- */
+    .market-ribbon {
+      background: var(--surface-warm);
+      border-bottom: 1px solid var(--rule);
+      font-size: 12px;
+      color: var(--ink-body);
+    }
+
+    .market-ribbon-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 7px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 36px;
+    }
+
+    .tk-track {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      white-space: nowrap;
+      flex: 1;
+    }
+
+    .tk-track::-webkit-scrollbar { display: none; }
+
+    .tk-label {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .tk-sep { color: var(--rule); opacity: 0.9; }
+
+    .tk-item {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 5px;
+      font-variant-numeric: tabular-nums;
+      flex-shrink: 0;
+    }
+
+    .tk-code { font-weight: 600; color: var(--ink-muted); font-size: 11.5px; }
+    .tk-val { font-weight: 700; color: var(--ink); }
+    .tk-chg { font-weight: 600; font-size: 11px; }
+    .tk-chg.up { color: var(--down); }
+    .tk-chg.down { color: var(--up); }
+    .tk-chg.flat { color: var(--ink-muted); }
+
+    .tk-csv {
+      margin-left: 4px;
+      font-size: 11.5px;
+      color: var(--ink-muted);
+      text-decoration: none;
+      border-bottom: 1px dotted var(--ink-muted);
+      flex-shrink: 0;
+    }
+
+    .tk-csv:hover { color: var(--accent); border-color: var(--accent); }
+
+    .ribbon-stats {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      white-space: nowrap;
+      color: var(--ink-muted);
+      font-size: 11.5px;
+      font-variant-numeric: tabular-nums;
+      flex-shrink: 0;
+    }
+
+    .ribbon-stats strong { color: var(--ink); font-weight: 650; }
+    .ribbon-stats .accent-num { color: var(--accent); }
+
+    /* ---- 2. FT / 经济学人经典报头 ---- */
+    .masthead {
+      max-width: 1240px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 14px 24px 0;
+    }
+
+    .masthead-util {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding-bottom: 12px;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+    }
+
+    .edition-date {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .live-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--up);
+      display: inline-block;
+    }
+
+    .util-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .util-btn {
+      appearance: none;
+      background: transparent;
+      border: 1px solid var(--rule);
+      color: var(--ink-body);
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+    }
+
+    .util-btn:hover {
+      border-color: var(--ink);
+      color: var(--ink);
+      background: var(--surface);
+    }
+
+    .util-btn-accent {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .util-btn-accent:hover {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+
+    .util-btn:disabled { opacity: 0.55; cursor: wait; }
+
+    .masthead-title-block {
+      border-top: 2px solid var(--rule-strong);
+      border-bottom: 1px solid var(--rule);
+      position: relative;
+      padding: 18px 0 16px;
+      text-align: center;
+    }
+
+    .masthead-title-block::before {
+      content: "";
+      position: absolute;
+      top: 3px;
+      left: 0;
+      right: 0;
+      height: 1px;
+      background: var(--rule);
+    }
+
+    .brand-eyebrow {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    .brand-title {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: clamp(26px, 3.2vw, 36px);
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      line-height: 1.2;
+      color: var(--ink);
+    }
+
+    .brand-sub {
+      margin: 7px 0 0;
+      font-size: 13.5px;
+      color: var(--ink-muted);
+      letter-spacing: 0.01em;
+    }
+
+    /* ---- 3. 吸顶板块导航与筛选栏 ---- */
+    .section-nav-wrap {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--bg-glass);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .section-nav {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      min-height: 48px;
+    }
+
+    .sec-tabs {
+      display: flex;
+      align-items: stretch;
+      gap: 4px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+
+    .sec-tabs::-webkit-scrollbar { display: none; }
+
+    .sec-tab {
+      appearance: none;
+      border: none;
+      border-bottom: 2px solid transparent;
+      background: transparent;
+      color: var(--ink-muted);
+      padding: 12px 10px 10px;
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .sec-tab:hover { color: var(--ink); }
+
+    .sec-tab.active {
+      color: var(--ink);
+      border-bottom-color: var(--accent);
+    }
+
+    .tab-cnt {
+      font-size: 11.5px;
+      font-weight: 500;
+      color: var(--ink-muted);
+      margin-left: 2px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .nav-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .shock-toggle {
+      appearance: none;
+      border: 1px solid var(--rule);
+      background: transparent;
+      color: var(--ink-body);
+      padding: 5px 10px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.15s ease;
+    }
+
+    .shock-toggle:hover { border-color: var(--accent); color: var(--accent); }
+    .shock-toggle.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+
+    .search-box {
+      width: 175px;
+      border: 1px solid var(--rule);
+      background: var(--surface);
+      color: var(--ink);
+      border-radius: 6px;
+      padding: 5px 10px;
+      font-size: 12.5px;
+      outline: none;
+      transition: border-color 0.15s ease, width 0.2s ease;
+    }
+
+    .search-box:focus { border-color: var(--ink); width: 215px; }
+    .search-box::placeholder { color: var(--ink-muted); }
+
+    .view-switch {
+      display: inline-flex;
+      border: 1px solid var(--rule);
+      border-radius: 6px;
+      overflow: hidden;
+      background: var(--surface);
+    }
+
+    .view-btn {
+      appearance: none;
+      border: none;
+      background: transparent;
+      color: var(--ink-muted);
+      padding: 5px 9px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .view-btn + .view-btn { border-left: 1px solid var(--rule); }
+    .view-btn:hover { color: var(--ink); }
+    .view-btn.active { background: var(--ink); color: var(--bg); }
+
+    /* ---- 主体容器 ---- */
+    .container {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 24px 24px 64px;
+    }
+
+    .snapshot-banner {
+      background: var(--surface-warm);
+      border-left: 3px solid var(--accent);
+      padding: 10px 14px;
+      margin-bottom: 20px;
+      font-size: 13px;
+      color: var(--ink-body);
+    }
+
+    .snapshot-banner a { color: var(--accent); font-weight: 600; text-decoration: none; }
+
+    /* ---- 4. 头版焦点 + 今日速览 (World in Brief) ---- */
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+      gap: 28px;
+      padding-bottom: 32px;
+      margin-bottom: 32px;
+      border-bottom: 1px solid var(--rule);
+      align-items: stretch;
+    }
+
+    .lead-card {
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-card);
+      transition: box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+
+    .lead-card:hover {
+      box-shadow: var(--shadow-hover);
+      border-color: var(--ink-muted);
+    }
+
+    .lead-media-link {
+      position: relative;
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      overflow: hidden;
+      background: var(--surface-warm);
+      text-decoration: none;
+    }
+
+    .lead-media-link img,
+    .story-media-link img,
+    .split-media-link img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+
+    .lead-card:hover .lead-media-link img,
+    .story-card:hover .story-media-link img,
+    .split-card:hover .split-media-link img {
+      transform: scale(1.028);
+    }
+
+    .lead-body {
+      padding: 20px 22px 18px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .lead-title {
+      margin: 6px 0 10px;
+      font-family: var(--font-serif);
+      font-size: clamp(20px, 2.1vw, 25px);
+      font-weight: 700;
+      line-height: 1.35;
+      color: var(--ink);
+    }
+
+    .lead-title a { text-decoration: none; }
+    .lead-title a:hover { color: var(--accent); }
+
+    .lead-summary {
+      margin: 0;
+      font-size: 14.5px;
+      line-height: 1.68;
+      color: var(--ink-body);
+    }
+
+    /* 右侧：今日速览 · WORLD IN BRIEF */
+    .brief-panel {
+      background: var(--surface-warm);
+      border-top: 3px solid var(--accent);
+      border-radius: 0 0 var(--radius) var(--radius);
+      padding: 20px 22px 18px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brief-panel-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      padding-bottom: 12px;
+      margin-bottom: 4px;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .brief-panel-title {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--ink);
+      letter-spacing: 0.02em;
+    }
+
+    .brief-panel-kicker {
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .brief-panel-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      justify-content: space-between;
+    }
+
+    .wib-item {
+      display: grid;
+      grid-template-columns: 28px 1fr;
+      gap: 10px;
+      padding: 13px 0;
+      border-bottom: 1px solid var(--rule);
+      align-items: start;
+    }
+
+    .wib-item:last-child { border-bottom: none; padding-bottom: 2px; }
+
+    .wib-num {
+      font-family: var(--font-serif);
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--accent);
+      line-height: 1.35;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .wib-kicker {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11.5px;
+      color: var(--ink-muted);
+      margin-bottom: 3px;
+    }
+
+    .wib-headline {
+      margin: 0 0 4px;
+      font-size: 15px;
+      font-weight: 650;
+      line-height: 1.42;
+      color: var(--ink);
+    }
+
+    .wib-headline a { text-decoration: none; }
+    .wib-headline a:hover { color: var(--accent); }
+
+    .wib-snippet {
+      margin: 0;
+      font-size: 12.5px;
+      line-height: 1.5;
+      color: var(--ink-body);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    /* ---- 5. 分板块标题（杂志视图） ---- */
+    .cat-section { margin-bottom: 38px; }
+    .cat-section:last-child { margin-bottom: 0; }
+
+    .section-head {
+      border-top: 2px solid var(--rule-strong);
+      padding-top: 12px;
+      margin-bottom: 18px;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .section-head-left {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .section-title {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--ink);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .section-kicker {
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+
+    .section-desc {
+      font-size: 12.5px;
+      color: var(--ink-muted);
+    }
+
+    /* ---- 6. 现代「上图下文」卡片（Perplexity / Apple News / 财新） ---- */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .story-card {
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-card);
+      transition: transform 0.18s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+
+    .story-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-hover);
+      border-color: var(--ink-muted);
+    }
+
+    .story-media-link {
+      position: relative;
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      background: var(--surface-warm);
+      text-decoration: none;
+    }
+
+    .media-shock-tag {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: rgba(153, 15, 61, 0.9);
+      color: #fff;
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      padding: 2px 8px;
+      border-radius: 4px;
+      backdrop-filter: blur(4px);
+    }
+
+    /* 无图快讯：自然纯文字报刊排版（彻底去除突兀大黑块占位） */
+    .story-card.text-only {
+      background: linear-gradient(180deg, var(--surface) 0%, var(--surface-subtle) 100%);
+    }
+
+    .story-card.text-only .story-content {
+      padding: 20px 20px 16px;
+    }
+
+    .story-card.text-only .story-title {
+      font-family: var(--font-serif);
+      font-size: 18.5px;
+      line-height: 1.44;
+      -webkit-line-clamp: 3;
+      margin-bottom: 10px;
+    }
+
+    .story-card.text-only .story-summary {
+      font-size: 14px;
+      line-height: 1.7;
+      -webkit-line-clamp: 6;
+    }
+
+    .text-only-kicker {
+      font-size: 10.5px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .split-card.no-media {
+      grid-template-columns: 1fr;
+    }
+
+    .read-inline-btn {
+      appearance: none;
+      border: 1px solid var(--rule);
+      background: var(--surface-warm);
+      color: var(--ink);
+      padding: 2px 8px;
+      border-radius: 5px;
+      font-size: 11.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+    }
+
+    .read-inline-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .ext-link {
+      color: var(--ink-muted);
+      text-decoration: none;
+      font-size: 11.5px;
+      font-weight: 500;
+    }
+
+    .ext-link:hover { color: var(--accent); }
+
+    .clickable-trigger { cursor: pointer; }
+
+    .story-content {
+      padding: 15px 17px 14px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .kicker-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12px;
+      color: var(--ink-muted);
+      margin-bottom: 6px;
+    }
+
+    .kicker-left {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .cat-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      flex-shrink: 0;
+      display: inline-block;
+    }
+
+    .cat-name {
+      font-weight: 650;
+      color: var(--ink-body);
+    }
+
+    .kicker-right {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+      font-size: 11.5px;
+      font-weight: 600;
+    }
+
+    .shock-txt { color: var(--accent); }
+    .sent-pos { color: var(--up); }
+    .sent-neg { color: var(--down); }
+
+    .story-title {
+      margin: 0 0 8px;
+      font-size: 16.5px;
+      font-weight: 650;
+      line-height: 1.42;
+      color: var(--ink);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .story-title a { text-decoration: none; }
+    .story-title a:hover { color: var(--accent); }
+
+    .story-summary {
+      margin: 0;
+      font-size: 13.5px;
+      line-height: 1.62;
+      color: var(--ink-body);
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .story-footer {
+      padding-top: 10px;
+      border-top: 1px solid var(--rule);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      font-size: 11.5px;
+      color: var(--ink-muted);
+    }
+
+    .meta-tags {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .entity-txt { color: var(--ink-muted); }
+    .basis-txt { color: var(--up); font-weight: 600; }
+
+    .sources-links {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      flex-wrap: wrap;
+    }
+
+    .multi-label {
+      color: var(--ink-body);
+      font-weight: 600;
+    }
+
+    .rel-src {
+      color: var(--ink-body);
+      text-decoration: none;
+      padding: 1px 6px;
+      border-radius: 4px;
+      background: var(--surface-warm);
+      border: 1px solid var(--rule);
+      font-size: 11px;
+      transition: border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .rel-src:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .read-more {
+      color: var(--ink-body);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .read-more:hover { color: var(--accent); }
+
+    /* ---- 7. 左图右文列表视图 (Split View) ---- */
+    .split-list {
+      max-width: 940px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .split-card {
+      display: grid;
+      grid-template-columns: 220px minmax(0, 1fr);
+      gap: 20px;
+      padding: 20px 0;
+      border-bottom: 1px solid var(--rule);
+      align-items: start;
+    }
+
+    .split-card:first-child { padding-top: 4px; }
+
+    .split-media-link {
+      position: relative;
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      border-radius: 8px;
+      overflow: hidden;
+      background: var(--surface-warm);
+      border: 1px solid var(--rule);
+      text-decoration: none;
+    }
+
+    .split-body {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      min-width: 0;
+    }
+
+    .split-title {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 650;
+      line-height: 1.38;
+      color: var(--ink);
+    }
+
+    .split-title a { text-decoration: none; }
+    .split-title a:hover { color: var(--accent); }
+
+    .split-summary {
+      margin: 2px 0 4px;
+      font-size: 14px;
+      line-height: 1.62;
+      color: var(--ink-body);
+    }
+
+    .split-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      font-size: 12px;
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }
+
+    /* ---- 8. 极简早报视图 (Economist World in Brief / Readhub 扫读模式) ---- */
+    .brief-stream {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-top: 3px solid var(--rule-strong);
+      border-radius: 0 0 var(--radius) var(--radius);
+      padding: 8px 28px 16px;
+    }
+
+    .brief-entry {
+      display: grid;
+      grid-template-columns: 38px minmax(0, 1fr);
+      gap: 12px;
+      padding: 16px 0;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .brief-entry:last-child { border-bottom: none; }
+
+    .brief-idx {
+      font-family: var(--font-serif);
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--accent);
+      line-height: 1.35;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .brief-entry-title {
+      margin: 2px 0 6px;
+      font-size: 16.5px;
+      font-weight: 650;
+      line-height: 1.42;
+      color: var(--ink);
+    }
+
+    .brief-entry-title a { text-decoration: none; }
+    .brief-entry-title a:hover { color: var(--accent); }
+
+    .brief-entry-sum {
+      margin: 0 0 8px;
+      font-size: 14px;
+      line-height: 1.64;
+      color: var(--ink-body);
+    }
+
+    /* ---- 空状态 & 页脚 ---- */
+    .empty-state {
+      background: var(--surface);
+      border: 1px dashed var(--rule);
+      border-radius: var(--radius);
+      padding: 48px 20px;
+      text-align: center;
+      color: var(--ink-muted);
+      font-size: 14px;
+    }
+
+    .page-footer {
+      margin-top: 48px;
+      padding-top: 18px;
+      border-top: 2px solid var(--rule-strong);
+      font-size: 12px;
+      color: var(--ink-muted);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .footer-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .footer-sources {
+      font-size: 11.5px;
+      line-height: 1.65;
+      color: var(--ink-muted);
+      opacity: 0.9;
+    }
+
+    /* ---- 9. 免梯子站内精读阅读抽屉 (Reader Modal) ---- */
+    .reader-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 900;
+      background: rgba(15, 18, 22, 0.56);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .reader-backdrop.open { display: flex; }
+
+    .reader-sheet {
+      width: 100%;
+      max-width: 740px;
+      max-height: 88vh;
+      background: var(--bg);
+      color: var(--ink);
+      border: 1px solid var(--rule);
+      border-radius: 14px;
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.34);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    .reader-head {
+      padding: 13px 20px;
+      background: var(--surface);
+      border-bottom: 1px solid var(--rule);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .reader-head-meta {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .reader-head-actions {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .reader-scroll {
+      padding: 24px 28px 28px;
+      overflow-y: auto;
+      flex: 1;
+    }
+
+    .reader-title {
+      margin: 0 0 8px;
+      font-family: var(--font-serif);
+      font-size: clamp(21px, 2.5vw, 27px);
+      font-weight: 700;
+      line-height: 1.35;
+      color: var(--ink);
+    }
+
+    .reader-raw-title {
+      margin: 0 0 18px;
+      font-size: 13.5px;
+      line-height: 1.5;
+      color: var(--ink-muted);
+    }
+
+    .reader-photo {
+      width: 100%;
+      max-height: 360px;
+      object-fit: cover;
+      border-radius: 10px;
+      border: 1px solid var(--rule);
+      margin-bottom: 20px;
+      display: block;
+    }
+
+    .reader-brief-box {
+      background: var(--surface-warm);
+      border-left: 3px solid var(--accent);
+      border-radius: 0 8px 8px 0;
+      padding: 16px 18px;
+      margin-bottom: 22px;
+    }
+
+    .reader-box-label {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .reader-lead-sum {
+      margin: 0 0 10px;
+      font-size: 15px;
+      font-weight: 600;
+      line-height: 1.65;
+      color: var(--ink);
+    }
+
+    .reader-points {
+      margin: 8px 0 0;
+      padding-left: 18px;
+      color: var(--ink-body);
+      font-size: 14px;
+      line-height: 1.72;
+    }
+
+    .reader-points li { margin-bottom: 6px; }
+    .reader-points li:last-child { margin-bottom: 0; }
+
+    .reader-orig-section {
+      border-top: 1px solid var(--rule);
+      padding-top: 18px;
+    }
+
+    .reader-sec-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+
+    .reader-orig-title {
+      margin: 0;
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: var(--ink-muted);
+    }
+
+    .reader-lang-tabs {
+      display: inline-flex;
+      border: 1px solid var(--rule);
+      border-radius: 6px;
+      overflow: hidden;
+      background: var(--surface);
+    }
+
+    .reader-lang-btn {
+      appearance: none;
+      border: none;
+      background: transparent;
+      color: var(--ink-muted);
+      padding: 4px 10px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .reader-lang-btn + .reader-lang-btn { border-left: 1px solid var(--rule); }
+    .reader-lang-btn:hover { color: var(--ink); }
+    .reader-lang-btn.active { background: var(--accent); color: #fff; }
+
+    .reader-zh-para {
+      margin: 0 0 15px;
+      font-size: 15.5px;
+      line-height: 1.85;
+      color: var(--ink);
+    }
+
+    .reader-orig-para {
+      margin: 0 0 13px;
+      font-size: 14.5px;
+      line-height: 1.78;
+      color: var(--ink-body);
+    }
+
+    .reader-bi-block {
+      margin-bottom: 16px;
+      padding-bottom: 14px;
+      border-bottom: 1px dashed var(--rule);
+    }
+
+    .reader-bi-block:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+
+    .reader-bi-zh {
+      margin: 0 0 6px;
+      font-size: 15px;
+      line-height: 1.78;
+      color: var(--ink);
+    }
+
+    .reader-bi-orig {
+      margin: 0;
+      font-size: 13px;
+      line-height: 1.66;
+      color: var(--ink-muted);
+    }
+
+    .reader-orig-empty {
+      font-size: 13.5px;
+      color: var(--ink-muted);
+      font-style: italic;
+    }
+
+    .reader-foot {
+      padding: 12px 20px;
+      background: var(--surface);
+      border-top: 1px solid var(--rule);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      flex-shrink: 0;
+    }
+
+    .reader-ext-group {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      font-size: 12.5px;
+    }
+
+    .toast {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      background: var(--ink);
+      color: var(--bg);
+      padding: 10px 16px;
+      border-radius: 8px;
+      font-size: 13px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.22);
+      opacity: 0;
+      transform: translateY(8px);
+      pointer-events: none;
+      transition: all 0.2s ease;
+      z-index: 999;
+    }
+
+    .toast.show { opacity: 1; transform: translateY(0); }
+
+    /* ---- 响应式适配 ---- */
+    @media (max-width: 1040px) {
+      .cards-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .hero-grid { grid-template-columns: 1fr; gap: 20px; }
+      .ribbon-stats { display: none; }
+    }
+
+    @media (max-width: 720px) {
+      .market-ribbon-inner, .masthead, .section-nav, .container { padding-left: 16px; padding-right: 16px; }
+      .section-nav { flex-direction: column; align-items: stretch; padding-top: 4px; padding-bottom: 10px; gap: 8px; }
+      .nav-controls { justify-content: space-between; flex-wrap: wrap; }
+      .search-box { flex: 1; min-width: 130px; width: auto; }
+      .search-box:focus { width: auto; }
+      .cards-grid { grid-template-columns: 1fr; gap: 16px; }
+      .split-card { grid-template-columns: 1fr; gap: 12px; }
+      .brief-stream { padding: 6px 16px 12px; }
+      .masthead-util { font-size: 12px; }
+      .reader-backdrop { padding: 0; align-items: flex-end; }
+      .reader-sheet { max-height: 92vh; border-radius: 14px 14px 0 0; }
+      .reader-scroll { padding: 18px 18px 24px; }
+    }
+
+    /* ---- 左侧东盟 11 国导航栏（FT / EIU 报刊终端风）---- */
+    .site-shell {
+      display: flex;
+      min-height: 100vh;
+      align-items: stretch;
+    }
+
+    .site-main {
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .site-main > .market-ribbon,
+    .site-main > .section-nav-wrap,
+    .site-main > .container,
+    .site-main > .masthead {
+      width: 100%;
+    }
+
+    .country-sidebar {
+      width: 224px;
+      flex: 0 0 224px;
+      position: sticky;
+      top: 0;
+      height: 100vh;
+      overflow-y: auto;
+      background: var(--surface-subtle, #F5EFE4);
+      border-right: 1px solid var(--rule);
+      padding: 14px 10px 16px;
+      display: flex;
+      flex-direction: column;
+      z-index: 70;
+      scrollbar-width: thin;
+    }
+
+    [data-theme="dark"] .country-sidebar {
+      background: #12161C;
+    }
+
+    .sb-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 2px 6px 12px;
+      border-bottom: 1px solid var(--rule);
+      margin-bottom: 10px;
+    }
+
+    .sb-eyebrow {
+      font-size: 9.5px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      line-height: 1.2;
+    }
+
+    .sb-brand {
+      margin: 3px 0 0;
+      font-family: var(--font-serif);
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--ink);
+      letter-spacing: 0.03em;
+      line-height: 1.25;
+    }
+
+    .sb-close-btn {
+      display: none;
+      appearance: none;
+      border: 1px solid var(--rule);
+      background: var(--surface);
+      color: var(--ink-body);
+      width: 28px;
+      height: 28px;
+      border-radius: 6px;
+      font-size: 13px;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .sb-group-label {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      padding: 10px 8px 5px;
+    }
+
+    .sb-nav {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      flex: 1;
+    }
+
+    .sb-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 7px 9px;
+      border-radius: 7px;
+      text-decoration: none;
+      color: var(--ink-body);
+      font-size: 13px;
+      font-weight: 500;
+      border: 1px solid transparent;
+      border-left: 3px solid transparent;
+      transition: background 0.14s ease, color 0.14s ease, border-color 0.14s ease;
+    }
+
+    .sb-item:hover {
+      background: var(--surface);
+      color: var(--ink);
+      border-color: var(--rule);
+      border-left-color: var(--rule-strong);
+    }
+
+    .sb-item.active {
+      background: var(--surface);
+      color: var(--accent);
+      font-weight: 700;
+      border-color: var(--rule);
+      border-left: 3px solid var(--accent);
+      box-shadow: 0 1px 2px rgba(18, 20, 23, 0.05);
+    }
+
+    .sb-item.sb-overview {
+      margin-bottom: 2px;
+      font-weight: 600;
+    }
+
+    .sb-left {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      min-width: 0;
+    }
+
+    .sb-flag {
+      font-size: 15px;
+      line-height: 1;
+      flex-shrink: 0;
+    }
+
+    .sb-name {
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .sb-code {
+      font-size: 10px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      letter-spacing: 0.04em;
+    }
+
+    .sb-right {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      flex-shrink: 0;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .sb-shock-dot {
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--accent);
+      display: none;
+    }
+
+    .sb-shock-dot.show {
+      display: inline-block;
+    }
+
+    .sb-cnt {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      background: var(--surface-warm, #EDE5D8);
+      padding: 1px 6px;
+      border-radius: 99px;
+      min-width: 22px;
+      text-align: center;
+    }
+
+    .sb-item.active .sb-cnt {
+      background: var(--accent-soft, rgba(153, 15, 61, 0.1));
+      color: var(--accent);
+    }
+
+    .sb-foot {
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px solid var(--rule);
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .sb-foot-link {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 8px;
+      border-radius: 6px;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--ink-body);
+      text-decoration: none;
+      border: 1px solid var(--rule);
+      background: var(--surface);
+      transition: border-color 0.14s ease, color 0.14s ease;
+    }
+
+    .sb-foot-link:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .mobile-country-btn {
+      display: none;
+      appearance: none;
+      border: 1px solid var(--accent);
+      background: var(--surface);
+      color: var(--accent);
+      padding: 3px 9px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .sidebar-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 18, 22, 0.45);
+      z-index: 240;
+      backdrop-filter: blur(2px);
+    }
+
+    .sidebar-backdrop.open {
+      display: block;
+    }
+
+    @media (max-width: 1280px) {
+      .cards-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    @media (max-width: 1080px) {
+      .country-sidebar {
+        position: fixed;
+        left: 0;
+        top: 0;
+        bottom: 0;
+        width: 256px;
+        z-index: 250;
+        transform: translateX(-100%);
+        transition: transform 0.2s ease;
+        box-shadow: 0 16px 40px rgba(0, 0, 0, 0.25);
+      }
+      .country-sidebar.open {
+        transform: translateX(0);
+      }
+      .sb-close-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .mobile-country-btn {
+        display: inline-flex;
+      }
+    }
+
+  </style>
+</head>
+<body>
+<div class="site-shell">
+  <aside class="country-sidebar" id="countrySidebar" aria-label="东盟11国切换导航"><div class="sb-head"><div><div class="sb-eyebrow">ASEAN · 11 EMPIRICAL</div><div class="sb-brand">东盟政经终端</div></div><button class="sb-close-btn" id="sidebarCloseBtn" type="button" aria-label="关闭国家菜单">✕</button></div><nav class="sb-nav"><a class="sb-item sb-overview" href="../../asean/index.html" data-sb-country="asean"><span class="sb-left"><span class="sb-flag">🌏</span><span class="sb-name">东盟全景总览</span></span><span class="sb-right"><span class="sb-cnt" data-sb-count="asean">209</span></span></a><div class="sb-group-label">核心经济体 · ASEAN-6</div><a class="sb-item" href="../../index.html" data-sb-country="vn"><span class="sb-left"><span class="sb-flag">🇻🇳</span><span class="sb-name">越南</span><span class="sb-code">VN</span></span><span class="sb-right"><span class="sb-shock-dot show" data-sb-shock="vn" title="今日含高冲击事件"></span><span class="sb-cnt" data-sb-count="vn">24</span></span></a><a class="sb-item" href="../id/index.html" data-sb-country="id"><span class="sb-left"><span class="sb-flag">🇮🇩</span><span class="sb-name">印尼</span><span class="sb-code">ID</span></span><span class="sb-right"><span class="sb-shock-dot" data-sb-shock="id" title="今日含高冲击事件"></span><span class="sb-cnt" data-sb-count="id">24</span></span></a><a class="sb-item" href="../th/index.html" data-sb-country="th"><span class="sb-left"><span class="sb-flag">🇹🇭</span><span class="sb-name">泰国</span><span class="sb-code">TH</span></span><span class="sb-right"><span class="sb-shock-dot" data-sb-shock="th" title="今日含高冲击事件"></span><span class="sb-cnt" data-sb-count="th">24</span></span></a><a class="sb-item" href="../my/index.html" data-sb-country="my"><span class="sb-left"><span class="sb-flag">🇲🇾</span><span class="sb-name">马来西亚</span><span class="sb-code">MY</span></span><span class="sb-right"><span class="sb-shock-dot show" data-sb-shock="my" title="今日含高冲击事件"></span><span class="sb-cnt" data-sb-count="my">24</span></span></a><a class="sb-item" href="../sg/index.html" data-sb-country="sg"><span class="sb-left"><span class="sb-flag">🇸🇬</span><span class="sb-name">新加坡</span><span class="sb-code">SG</span></span><span class="sb-right"><span class="sb-shock-dot show" data-sb-shock="sg" title="今日含高冲击事件"></span><span class="sb-cnt" data-sb-count="sg">24</span></span></a><a class="sb-item active" href="index.html" data-sb-country="ph"><span class="sb-left"><span class="sb-flag">🇵🇭</span><span class="sb-name">菲律宾</span><span class="sb-code">PH</span></span><span class="sb-right"><span class="sb-shock-dot show" data-sb-shock="ph" title="今日含高冲击事件"></span><span class="sb-cnt" data-sb-count="ph">24</span></span></a><div class="sb-group-label">新兴与前沿 · CLMBT</div><a class="sb-item" href="../kh/index.html" data-sb-country="kh"><span class="sb-left"><span class="sb-flag">🇰🇭</span><span class="sb-name">柬埔寨</span><span class="sb-code">KH</span></span><span class="sb-right"><span class="sb-shock-dot" data-sb-shock="kh" title="今日含高冲击事件"></span><span class="sb-cnt" data-sb-count="kh">20</span></span></a><a class="sb-item" href="../la/index.html" data-sb-country="la"><span class="sb-left"><span class="sb-flag">🇱🇦</span><span class="sb-name">老挝</span><span class="sb-code">LA</span></span><span class="sb-right"><span class="sb-shock-dot" data-sb-shock="la" title="今日含高冲击事件"></span><span class="sb-cnt" data-sb-count="la">14</span></span></a><a class="sb-item" href="../mm/index.html" data-sb-country="mm"><span class="sb-left"><span class="sb-flag">🇲🇲</span><span class="sb-name">缅甸</span><span class="sb-code">MM</span></span><span class="sb-right"><span class="sb-shock-dot" data-sb-shock="mm" title="今日含高冲击事件"></span><span class="sb-cnt" data-sb-count="mm">19</span></span></a><a class="sb-item" href="../bn/index.html" data-sb-country="bn"><span class="sb-left"><span class="sb-flag">🇧🇳</span><span class="sb-name">文莱</span><span class="sb-code">BN</span></span><span class="sb-right"><span class="sb-shock-dot" data-sb-shock="bn" title="今日含高冲击事件"></span><span class="sb-cnt" data-sb-count="bn">5</span></span></a><a class="sb-item" href="../tl/index.html" data-sb-country="tl"><span class="sb-left"><span class="sb-flag">🇹🇱</span><span class="sb-name">东帝汶</span><span class="sb-code">TL</span></span><span class="sb-right"><span class="sb-shock-dot" data-sb-shock="tl" title="今日含高冲击事件"></span><span class="sb-cnt" data-sb-count="tl">7</span></span></a></nav><div class="sb-foot"><a class="sb-foot-link" href="../../asean/briefing_latest.pdf" download>📄 东盟联合晨报 PDF</a><a class="sb-foot-link" href="../../asean/asean_events_dataset.csv" download>📊 全东盟面板 CSV</a></div></aside><div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+  <div class="site-main">
+  <div class="market-ribbon" role="region" aria-label="市场汇率与本期概览">
+    <div class="market-ribbon-inner">
+      <button class="mobile-country-btn" id="mobileCountryBtn" type="button">☰ 🇵🇭 菲律宾 ▾</button>
+      <div class="tk-track"><span class="tk-label">OpenER</span><span class="tk-item"><span class="tk-code">USD/PHP</span><span class="tk-val">64.09</span></span><span class="tk-sep">·</span><span class="tk-item"><span class="tk-code">CNY/PHP</span><span class="tk-val">9.5928</span></span><span class="tk-sep">·</span><span class="tk-item"><span class="tk-code">EUR/PHP</span><span class="tk-val">69.37</span></span><span class="tk-sep">·</span><span class="tk-item"><span class="tk-code">JPY/PHP</span><span class="tk-val">0.3987</span></span><a class="tk-csv" href="fx_rates.csv" download title="下载日度汇率序列 CSV">下载汇率</a></div>
+      <div class="ribbon-stats">
+        <span>今日精选 <strong>24</strong></span>
+        <span>高冲击 <strong class="accent-num">6</strong></span>
+        <span>沉淀底表 <strong>80</strong></span>
+        <span>信源 <strong>11/17</strong></span>
+      </div>
+    </div>
+  </div>
+
+  <header class="masthead">
+    <div class="masthead-util">
+      <div class="edition-date">
+        <span class="live-dot" aria-hidden="true"></span>
+        <span>2026年12月5日 星期六</span>
+        <span>·</span>
+        <span>更新于 22:27 (UTC+8)</span>
+      </div>
+      <div class="util-actions">
+        <a class="util-btn util-btn-accent" href="briefing_latest.pdf" download="菲律宾政经简报_2026-12-05.pdf" title="下载单页 A4 极简早报 PDF（与极简早报一致）">⬇ 下载今日 PDF</a>
+        <a class="util-btn" href="archive/index.html">往期存档</a>
+        <button class="util-btn" id="copyMdBtn" type="button">复制简报</button>
+        <button class="util-btn" id="downloadCsvBtn" type="button">导出底表 CSV</button>
+        <button class="util-btn" id="refreshBtn" type="button">立即刷新</button>
+        <button class="util-btn" id="themeToggleBtn" type="button" aria-label="切换深浅色主题">☾ 深色</button>
+      </div>
+    </div>
+
+    <div class="masthead-title-block">
+      <div class="brand-eyebrow">PHILIPPINES EMPIRICAL FINANCE BRIEF</div>
+      <h1 class="brand-title">菲律宾金融实证政经简报</h1>
+      <p class="brand-sub">面向金融实证研究的菲央行 BSP 货币政策、财税立法、BPO/侨汇周期、马哈利卡基金与政局追踪</p>
+    </div>
+  </header>
+
+  <nav class="section-nav-wrap" aria-label="研究维度与视图切换">
+    <div class="section-nav">
+      <div class="sec-tabs" id="catTabs">
+        <button class="sec-tab active" data-cat="all" type="button">全部 <span class="tab-cnt">24</span></button>
+          <button class="sec-tab" data-cat="policy_reg" type="button">制度与监管 <span class="tab-cnt">5</span></button>
+          <button class="sec-tab" data-cat="trade_fdi" type="button">贸易与关税 <span class="tab-cnt">5</span></button>
+          <button class="sec-tab" data-cat="macro_market" type="button">宏观与摩擦 <span class="tab-cnt">5</span></button>
+          <button class="sec-tab" data-cat="political_gov" type="button">政局与反腐 <span class="tab-cnt">5</span></button>
+          <button class="sec-tab" data-cat="corp_credit" type="button">信用与银行 <span class="tab-cnt">4</span></button>
+      </div>
+      <div class="nav-controls">
+        <button class="shock-toggle" id="shockOnlyBtn" type="button">⚡ 高冲击 (6)</button>
+        <input class="search-box" id="searchInput" type="search" placeholder="搜关税、央行、汇率…" aria-label="搜索简报" />
+        <div class="view-switch" role="group" aria-label="视图切换">
+          <button class="view-btn active" data-view="grid" type="button">上图卡片</button>
+          <button class="view-btn" data-view="split" type="button">左图列表</button>
+          <button class="view-btn" data-view="brief" type="button">极简早报</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    
+    <section id="feedContainer"></section>
+
+    <footer class="page-footer">
+      <div class="footer-top">
+        <div>仅供内部研究参考 · 新闻内容与配图版权归原媒体所有</div>
+        <div class="tabular">规则模式 · 信源连通 11/17 · v2.0.0</div>
+      </div>
+      <div class="footer-sources" id="sourceStatus"></div>
+    </footer>
+  </main>
+  </div>
+</div>
+
+  <div class="reader-backdrop" id="readerModal" role="dialog" aria-modal="true" aria-labelledby="readerTitle">
+    <div class="reader-sheet">
+      <div class="reader-head">
+        <div class="reader-head-meta" id="readerMeta"></div>
+        <div class="reader-head-actions">
+          <button class="util-btn" id="readerPrevBtn" type="button">← 上一篇</button>
+          <button class="util-btn" id="readerNextBtn" type="button">下一篇 →</button>
+          <button class="util-btn util-btn-accent" id="readerCloseBtn" type="button" aria-label="关闭阅读窗">✕ 关闭</button>
+        </div>
+      </div>
+      <div class="reader-scroll" id="readerBody"></div>
+      <div class="reader-foot" id="readerFoot"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    const ARTICLES = [{"id": "7dbd226503a0a5a7", "category": "policy_reg", "category_label": "制度与监管", "category_full": "制度改革与金融监管", "category_kicker": "REGULATORY & POLICY SHOCK", "title": "菲律宾央行今年仍不排除加息 行长:视通胀走势而定", "raw_title": "菲律宾央行今年仍不排除加息 行长:视通胀走势而定", "summary": "【制度改革与金融监管】来自 KLSE Screener 的定向监测线索：涉及 BSP/菲律宾央行 / 通胀/PSA宏观，具备潜在外生冲击/事件研究关注价值，点击可直达原文核查细节。", "body_text": "", "body_zh": "", "detail_points": [], "image_url": "", "source_name": "KLSE Screener", "lang": "zh", "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxOZnpkVXU4c0wxX0oyN2U4RDZReEJTWUZrWU5YcWVYQWRrWXpNQ003bzZ3bWJmWDMydUsxSktLcDJJdVN1VmpCRlBaUUhYNDBwMm9DQXF3LXkyYUVrU1A3Z05ibjhDMEZIT2JLWElHQTlFOGNSUTRaMWpBR01JRFBZUExvNU1VRlhSWVhmWFNxaUZGTVNIaWZQd1lkVm56RU1DbTc3WWhfRWRpTkVTWWFLanBnT21abmtQNTdHZl9QYkhhYjhreE9JVGxJdDNIN3Npa1JMN3FRTEI2RS0yLTRiRDI0a0RPajl5VmNrX0JFRFRMb1ZSTW9hczZ3bWN4bjVrd1BDNjRGTER3WFRYTmR4cXRVb2tONW8tRUV3SGlIS3hmRmR0d29kRTQtQWdtUXFuSHdmdTdITjNFenctRElFZTFqa1hHb3o5VDlGc3FWODBjX01DN0NRYUgtUFBPYm1YSnFlZWNXWWRqdw?oc=5", "direct_url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxOZnpkVXU4c0wxX0oyN2U4RDZReEJTWUZrWU5YcWVYQWRrWXpNQ003bzZ3bWJmWDMydUsxSktLcDJJdVN1VmpCRlBaUUhYNDBwMm9DQXF3LXkyYUVrU1A3Z05ibjhDMEZIT2JLWElHQTlFOGNSUTRaMWpBR01JRFBZUExvNU1VRlhSWVhmWFNxaUZGTVNIaWZQd1lkVm56RU1DbTc3WWhfRWRpTkVTWWFLanBnT21abmtQNTdHZl9QYkhhYjhreE9JVGxJdDNIN3Npa1JMN3FRTEI2RS0yLTRiRDI0a0RPajl5VmNrX0JFRFRMb1ZSTW9hczZ3bWN4bjVrd1BDNjRGTER3WFRYTmR4cXRVb2tONW8tRUV3SGlIS3hmRmR0d29kRTQtQWdtUXFuSHdmdTdITjNFenctRElFZTFqa1hHb3o5VDlGc3FWODBjX01DN0NRYUgtUFBPYm1YSnFlZWNXWWRqdw?oc=5", "published_at": "2026-12-05T11:48:18+00:00", "published_display": "12-05 19:48", "event_date": "2026-12-05", "importance": 5, "shock_level": "high", "sentiment": "neutral", "sentiment_score": 0.0, "policy_flag": true, "entities": ["BSP/菲律宾央行", "通胀/PSA宏观"], "tags": ["BSP/菲律宾央行", "通胀/PSA宏观"], "processed_mode": "heuristic", "summary_basis": "snippet", "source_count": 1, "related_sources": [{"source_name": "KLSE Screener", "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxOZnpkVXU4c0wxX0oyN2U4RDZReEJTWUZrWU5YcWVYQWRrWXpNQ003bzZ3bWJmWDMydUsxSktLcDJJdVN1VmpCRlBaUUhYNDBwMm9DQXF3LXkyYUVrU1A3Z05ibjhDMEZIT2JLWElHQTlFOGNSUTRaMWpBR01JRFBZUExvNU1VRlhSWVhmWFNxaUZGTVNIaWZQd1lkVm56RU1DbTc3WWhfRWRpTkVTWWFLanBnT21abmtQNTdHZl9QYkhhYjhreE9JVGxJdDNIN3Npa1JMN3FRTEI2RS0yLTRiRDI0a0RPajl5VmNrX0JFRFRMb1ZSTW9hczZ3bWN4bjVrd1BDNjRGTER3WFRYTmR4cXRVb2tONW8tRUV3SGlIS3hmRmR0d29kRTQtQWdtUXFuSHdmdTdITjNFenctRElFZTFqa1hHb3o5VDlGc3FWODBjX01DN0NRYUgtUFBPYm1YSnFlZWNXWWRqdw?oc=5"}]}, {"id": "cf18904170327251", "category": "policy_reg", "category_label": "制度与监管", "category_full": "制度改革与金融监管", "category_kicker": "REGULATORY & POLICY SHOCK", "title": "Philippine central bank chief says another rate hike still possible this year", "raw_title": "Philippine central bank chief says another rate hike still possible this year", "summary": "【制度改革与金融监管】来自 联合早报 的定向监测线索：具备潜在外生冲击/事件研究关注价值，点击可直达原文核查细节。", "body_text": "", "body_zh": "", "detail_points": [], "image_url": "", "source_name": "联合早报", "lang": "en", "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNb0M2aVhCUmJnNTg0eW9IbDFEbjNTNDNPLUtvci1mOG9GX0Q0Y29vUWVFT3czY1NSVjNidHlicURIY2NMeTF2MUlGZmx5alp1NjRjaUNKQmVlRW5OSDkwTmtaY0VNUEdxUFZhUWtkeTdaN3hJN3MySjE2VFpIMlRZSVRkVGZHTTlQbHhGV092Qm9rbmpDSzMxZ01UWEtIS2VobmZtaFJqOHBqM2VibUtz?oc=5", "direct_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNb0M2aVhCUmJnNTg0eW9IbDFEbjNTNDNPLUtvci1mOG9GX0Q0Y29vUWVFT3czY1NSVjNidHlicURIY2NMeTF2MUlGZmx5alp1NjRjaUNKQmVlRW5OSDkwTmtaY0VNUEdxUFZhUWtkeTdaN3hJN3MySjE2VFpIMlRZSVRkVGZHTTlQbHhGV092Qm9rbmpDSzMxZ01UWEtIS2VobmZtaFJqOHBqM2VibUtz?oc=5", "published_at": "2026-12-05T11:27:48+00:00", "published_display": "12-05 19:27", "event_date": "2026-12-05", "importance": 5, "shock_level": "high", "sentiment": "neutral", "sentiment_score": 0.0, "policy_flag": true, "entities": [], "tags": ["制度与监管"], "processed_mode": "heuristic", "summary_basis": "snippet", "source_count": 1, "related_sources": [{"source_name": "联合早报", "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNb0M2aVhCUmJnNTg0eW9IbDFEbjNTNDNPLUtvci1mOG9GX0Q0Y29vUWVFT3czY1NSVjNidHlicURIY2NMeTF2MUlGZmx5alp1NjRjaUNKQmVlRW5OSDkwTmtaY0VNUEdxUFZhUWtkeTdaN3hJN3MySjE2VFpIMlRZSVRkVGZHTTlQbHhGV092Qm9rbmpDSzMxZ01UWEtIS2VobmZtaFJqOHBqM2VibUtz?oc=5"}]}, {"id": "14d40704fbe27f48", "category": "policy_reg", "category_label": "制度与监管", "category_full": "制度改革与金融监管", "category_kicker": "REGULATORY & POLICY SHOCK", "title": "菲央行行长称今年仍可能再加息", "raw_title": "菲央行行长称今年仍可能再加息", "summary": "【制度改革与金融监管】来自 联合早报 的定向监测线索：涉及 BSP/菲律宾央行，具备潜在外生冲击/事件研究关注价值，点击可直达原文核查细节。", "body_text": "", "body_zh": "", "detail_points": [], "image_url": "", "source_name": "联合早报", "lang": "zh", "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUEc0RFdjalM2Z0U2UzVUaGNFeGJjdVlmVU9PM0ZRWTItSnRuV0M2SUF5c2FkOUx3Wk9TYjlEMDQ2QThtTWV6ZnJGaGw0bF9RRmJ5bmtKcGZ2WVIwbjdQN0FRb2NhbkZfY1k0M3VBSEVyLXFrRXJia29oeGxad2JvTkhOUU4?oc=5", "direct_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUEc0RFdjalM2Z0U2UzVUaGNFeGJjdVlmVU9PM0ZRWTItSnRuV0M2SUF5c2FkOUx3Wk9TYjlEMDQ2QThtTWV6ZnJGaGw0bF9RRmJ5bmtKcGZ2WVIwbjdQN0FRb2NhbkZfY1k0M3VBSEVyLXFrRXJia29oeGxad2JvTkhOUU4?oc=5", "published_at": "2026-12-05T11:07:17+00:00", "published_display": "12-05 19:07", "event_date": "2026-12-05", "importance": 5, "shock_level": "high", "sentiment": "neutral", "sentiment_score": 0.0, "policy_flag": true, "entities": ["BSP/菲律宾央行"], "tags": ["BSP/菲律宾央行"], "processed_mode": "heuristic", "summary_basis": "snippet", "source_count": 1, "related_sources": [{"source_name": "联合早报", "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUEc0RFdjalM2Z0U2UzVUaGNFeGJjdVlmVU9PM0ZRWTItSnRuV0M2SUF5c2FkOUx3Wk9TYjlEMDQ2QThtTWV6ZnJGaGw0bF9RRmJ5bmtKcGZ2WVIwbjdQN0FRb2NhbkZfY1k0M3VBSEVyLXFrRXJia29oeGxad2JvTkhOUU4?oc=5"}]}, {"id": "814e97f9186700dd", "category": "policy_reg", "category_label": "制度与监管", "category_full": "制度改革与金融监管", "category_kicker": "REGULATORY & POLICY SHOCK", "title": "Philippines Central Bank Says May Raise Benchmark Rate Further", "raw_title": "Philippines Central Bank Says May Raise Benchmark Rate Further", "summary": "【制度改革与金融监管】来自 Bloomberg 的定向监测线索：具备潜在外生冲击/事件研究关注价值，点击可直达原文核查细节。", "body_text": "", "body_zh": "", "detail_points": [], "image_url": "", "source_name": "Bloomberg", "lang": "en", "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMHVXVEZIcTJXaVJ2UkhxUHNidFMwVktPM1ZmdGVkb2JzSmRGTzlGd0RZVVJZWUhpVVBwUG82QUswdnRkZWpac0VoLVJ1UGZDekVPakpnTGtqOGxNMmhCaTlqTUt0WWZqakFpMGowRDVYSVlxMDAtQi1vMG9SNXVwM21CcktZMWtSclg1WDdRQzZQSXA0b19fMHhXNkpmU0NNRUk3LXFFWENucTJnU2ZUY2g3UQ?oc=5", "direct_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMHVXVEZIcTJXaVJ2UkhxUHNidFMwVktPM1ZmdGVkb2JzSmRGTzlGd0RZVVJZWUhpVVBwUG82QUswdnRkZWpac0VoLVJ1UGZDekVPakpnTGtqOGxNMmhCaTlqTUt0WWZqakFpMGowRDVYSVlxMDAtQi1vMG9SNXVwM21CcktZMWtSclg1WDdRQzZQSXA0b19fMHhXNkpmU0NNRUk3LXFFWENucTJnU2ZUY2g3UQ?oc=5", "published_at": "2026-12-05T09:45:02+00:00", "published_display": "12-05 17:45", "event_date": "2026-12-05", "importance": 5, "shock_level": "high", "sentiment": "neutral", "sentiment_score": 0.0, "policy_flag": true, "entities": [], "tags": ["制度与监管"], "processed_mode": "heuristic", "summary_basis": "snippet", "source_count": 1, "related_sources": [{"source_name": "Bloomberg", "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMHVXVEZIcTJXaVJ2UkhxUHNidFMwVktPM1ZmdGVkb2JzSmRGTzlGd0RZVVJZWUhpVVBwUG82QUswdnRkZWpac0VoLVJ1UGZDekVPakpnTGtqOGxNMmhCaTlqTUt0WWZqakFpMGowRDVYSVlxMDAtQi1vMG9SNXVwM21CcktZMWtSclg1WDdRQzZQSXA0b19fMHhXNkpmU0NNRUk3LXFFWENucTJnU2ZUY2g3UQ?oc=5"}]}, {"id": "a21dd683ad807116", "category": "policy_reg", "category_label": "制度与监管", "category_full": "制度改革与金融监管", "category_kicker": "REGULATORY & POLICY SHOCK", "title": "As inflation cooled in November, BSP seen to turn less hawkish", "raw_title": "As inflation cooled in November, BSP seen to turn less hawkish", "summary": "MANILA, Philippines — Consumer price hikes slowed in November, ending two consecutive months of acceleration as transport and food costs rose at a…", "body_text": "MANILA, Philippines — Consumer price hikes slowed in November, ending two consecutive months of acceleration as transport and food costs rose at a slower pace. The better-than-expected reading could ease pressure on the central bank to raise interest rates further, offering some relief to an economy already struggling to regain momentum, analysts said. READ: Poll: November", "body_zh": "", "detail_points": [], "image_url": "images/a21dd683ad807116.webp", "source_name": "Inquirer Business", "lang": "en", "url": "https://business.inquirer.net/624156/as-inflation-cooled-in-november-bsp-seen-to-turn-less-hawkish", "direct_url": "https://business.inquirer.net/624156/as-inflation-cooled-in-november-bsp-seen-to-turn-less-hawkish", "published_at": "2026-12-05T02:18:00+00:00", "published_display": "12-05 10:18", "event_date": "2026-12-05", "importance": 5, "shock_level": "high", "sentiment": "neutral", "sentiment_score": 0.0, "policy_flag": true, "entities": ["BSP/菲律宾央行", "通胀/PSA宏观"], "tags": ["BSP/菲律宾央行", "通胀/PSA宏观"], "processed_mode": "heuristic", "summary_basis": "snippet", "source_count": 1, "related_sources": [{"source_name": "Inquirer Business", "url": "https://business.inquirer.net/624156/as-inflation-cooled-in-november-bsp-seen-to-turn-less-hawkish"}]}, {"id": "4bc2004d188a64f6", "category": "political_gov", "category_label": "政局与反腐", "category_full": "政治人事、反腐与治理", "category_kicker": "POLITICAL ECONOMY & GOVERNANCE", "title": "Philippine Vice President Duterte takes the stand in impeachment trial", "raw_title": "Philippine Vice President Duterte takes the stand in impeachment trial", "summary": "【政治人事、反腐与治理】来自 Reuters 的定向监测线索：涉及 马科斯/杜特尔特政局，具备潜在外生冲击/事件研究关注价值，点击可直达原文核查细节。", "body_text": "", "body_zh": "", "detail_points": [], "image_url": "", "source_name": "Reuters", "lang": "en", "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Sd01KWUZxLV80U3hYTkNTY2V3ODBEN0NnRVdWeGIwTGE4eUlIY1NYMUhTbFJWQUExbG5MMUpHaVFfTlhhNHZHZVZrWnhaWTU2aTJpWmlia2RGcEpsbFJRMFROYmhjZGc?oc=5", "direct_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Sd01KWUZxLV80U3hYTkNTY2V3ODBEN0NnRVdWeGIwTGE4eUlIY1NYMUhTbFJWQUExbG5MMUpHaVFfTlhhNHZHZVZrWnhaWTU2aTJpWmlia2RGcEpsbFJRMFROYmhjZGc?oc=5", "published_at": "2026-12-04T20:48:45+00:00", "published_display": "12-05 04:48", "event_date": "2026-12-05", "importance": 5, "shock_level": "high", "sentiment": "neutral", "sentiment_score": 0.0, "policy_flag": false, "entities": ["马科斯/杜特尔特政局"], "tags": ["马科斯/杜特尔特政局"], "processed_mode": "heuristic", "summary_basis": "snippet", "source_count": 3, "related_sources": [{"source_name": "Reuters", "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Sd01KWUZxLV80U3hYTkNTY2V3ODBEN0NnRVdWeGIwTGE4eUlIY1NYMUhTbFJWQUExbG5MMUpHaVFfTlhhNHZHZVZrWnhaWTU2aTJpWmlia2RGcEpsbFJRMFROYmhjZGc?oc=5"}, {"source_name": "Facebook", "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaUR4aThUY29WSWNRWmpNb2NXUnVLcWdzbjdXaTlmNFZiYmh0Yl9NbDZ3WmlIRlkwNnNPeE9xR05QVTh2R0Z6LWJ3VW5JdmxIU1NsZG9GVzNpZ1lWNjB1cjVVa2lnTDhiSEQxR1FBVkg3cjVEdUx0NUg2aDhhaU8tV2JFSlNwSlE1SHE0LVBtQVVYdk9XRmFtcFFUMGg0VWRuOEJVb1U4eU9JTFJERlV1Q1NUNVRxS2lhUF9HOWVjTE9JcFRTeW1XbUt0NmFEUUg2TGthWA?oc=5"}, {"source_name": "WRAL", "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbkQtUko1ZGNFcXlKeUdlUmR4SmdTOUVndEVsMm1KR1FNY0thaXNMX3Z3cG1oR0ttNVQyQ0ZPVEFybmJIWjlBQWltWER0NVpzX1ZEMmlwVXZlSVpIMXExQlhuUU1EZGpsQ0FLOHBFTm13Q3hBZlJfdDlfeUpQZ2FENEJheEtTR0NuS200M015MUc4YURXM2g2R193NGp3anpWTi1Za2pkaTJWU3FkZE5DUWQ3U045dW02S01fY2o2V1Z0WHVLRmtlZEJraHVnLU9h?oc=5"}]}, {"id": "1488ef20cf393586", "category": "political_gov", "category_label": "政局与反腐", "category_full": "政治人事、反腐与治理", "category_kicker": "POLITICAL ECONOMY & GOVERNANCE", "title": "Philippines VP Sara Duterte Faces Allegations Of Unexplained Wealth In Impeachment…", "raw_title": "Philippines VP Sara Duterte Faces Allegations Of Unexplained Wealth In Impeachment Hearing", "summary": "【政治人事、反腐与治理】来自 BusinessToday Malaysia 的定向监测线索：涉及 马科斯/杜特尔特政局，点击可直达原文核查细节。", "body_text": "", "body_zh": "", "detail_points": [], "image_url": "", "source_name": "BusinessToday Malaysia", "lang": "en", "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQlVFOGJXTWEtaUJvOFNaQTloQzZhWVFCNjUzNllVbG5fNG10SXR2NFd5TFdaclJ2SG1pRlBxOXJxMHg2V0MzR3c1NXdhZ25TenFXdHU1QXRsUGpvbDZVVW1TYTNLc0dJcVlqZnFnM3BaMFVhYkVCWHVLWDh6WjZMVlVSNjZjSkxwS3M1ZjFjZjkwOWJSalJzYkFnSldxU19WdHpjeVRmNWZWQ3BkU2gtTk1yX1FMVERjMVowOEJMOEZjYWlvYlV4TmppY0xhdFBs?oc=5", "direct_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQlVFOGJXTWEtaUJvOFNaQTloQzZhWVFCNjUzNllVbG5fNG10SXR2NFd5TFdaclJ2SG1pRlBxOXJxMHg2V0MzR3c1NXdhZ25TenFXdHU1QXRsUGpvbDZVVW1TYTNLc0dJcVlqZnFnM3BaMFVhYkVCWHVLWDh6WjZMVlVSNjZjSkxwS3M1ZjFjZjkwOWJSalJzYkFnSldxU19WdHpjeVRmNWZWQ3BkU2gtTk1yX1FMVERjMVowOEJMOEZjYWlvYlV4TmppY0xhdFBs?oc=5", "published_at": "2026-12-05T03:12:57+00:00", "published_display": "12-05 11:12", "event_date": "2026-12-05", "importance": 4, "shock_level": "medium", "sentiment": "neutral", "sentiment_score": 0.0, "policy_flag": false, "entities": ["马科斯/杜特尔特政局"], "tags": ["马科斯/杜特尔特政局"], "processed_mode": "heuristic", "summary_basis": "snippet", "source_count": 3, "related_sources": [{"source_name": "BusinessToday Malaysia", "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQlVFOGJXTWEtaUJvOFNaQTloQzZhWVFCNjUzNllVbG5fNG10SXR2NFd5TFdaclJ2SG1pRlBxOXJxMHg2V0MzR3c1NXdhZ25TenFXdHU1QXRsUGpvbDZVVW1TYTNLc0dJcVlqZnFnM3BaMFVhYkVCWHVLWDh6WjZMVlVSNjZjSkxwS3M1ZjFjZjkwOWJSalJzYkFnSldxU19WdHpjeVRmNWZWQ3BkU2gtTk1yX1FMVERjMVowOEJMOEZjYWlvYlV4TmppY0xhdFBs?oc=5"}, {"source_name": "China.org.cn", "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1UaHkzdVFlQkNzUzdpVUpKdktfT1pKS05PZEtuZkZMS1Zaek9iRE5hZExfdGdwRGlnUTlwMWp0NVhpQlM2ZEVJbnVhRHdlYzJFa1J3SnNORWN3aExCQ1VzWGUyeUxNVTh0RHc?oc=5"}, {"source_name": "Inquirer.net", "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOT1RraXNCWmJiMXk3Qk1MMS1mdWdIeEZxY2NOMFlCQlNvRTZhUVlSWGRSNzl5NklkYWhRYkxVU2kyX1lEQ0lFSjJZSThPUzNqMkNmOXhKMEhLV3AxNWlocFdObWkxMjVXSlllUy13Rmo5eUVodUxKb25yT1pKdENiUVQ3czhnY09aZTlZV2R6RmQ5dGd3djloQ1BPOC1iZ3RuaFF3MUhjMNIBrAFBVV95cUxNbGxCeWdCcVZlcGRKNzV6MlpYUkhzMTVpUWs3ZVJha1BIZXA2YkRvSTltQzZITGxBbkk4eS1XZzBSRjJQdWhiZEhUSWFDSVh4dEJPLXZkZUhFdVN5eWZJRVhobWxDMF9nWGwtSHdDV2Z2RHFOVjN4S09DN0ZRZjA5Rncyd0c0NWlvR2FoNkNnaU9KWUFfVFZZUnVHakVUVkZYTHZEYW1Md0ZyanZk?oc=5"}]}, {"id": "ee0b9d3ed0bd820b", "category": "corp_credit", "category_label": "信用与银行", "category_full": "公司信用、银行坏账与治理", "category_kicker": "CORPORATE CREDIT & BANKING", "title": "TSMC to invest additional $100 billion in US", "raw_title": "TSMC to invest additional $100 billion in US", "summary": "【公司信用、银行坏账与治理】来自 Reuters 的定向监测线索：涉及 财团龙头(Ayala/SM/SMC)，点击可直达原文核查细节。", "body_text": "", "body_zh": "", "detail_points": [], "image_url": "", "source_name": "Reuters", "lang": "en", "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNd2tVOWJFaFo3dXNkSG01SlI2YzhFRHR2WGdiVl8xWUN1NHRZTXQ4MGpzcW1mOXFxbVVINGR5T0g1WW5yalFkS29rQjN0ejBPeWtWUERtVWhLOGlEOC0tVkxERlpiZzRneHpvS0doeWFGVFJVTi1IclBOOUxySVg4c0FJODF1ZTZLcXBucDJhd2JWZ0kyWS1j?oc=5", "direct_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNd2tVOWJFaFo3dXNkSG01SlI2YzhFRHR2WGdiVl8xWUN1NHRZTXQ4MGpzcW1mOXFxbVVINGR5T0g1WW5yalFkS29rQjN0ejBPeWtWUERtVWhLOGlEOC0tVkxERlpiZzRneHpvS0doeWFGVFJVTi1IclBOOUxySVg4c0FJODF1ZTZLcXBucDJhd2JWZ0kyWS1j?oc=5", "published_at": "2026-12-04T20:23:44+00:00", "published_display": "12-05 04:23", "event_date": "2026-12-05", "importance": 4, "shock_level": "medium", "sentiment": "neutral", "sentiment_score": 0.0, "policy_flag": false, "entities": ["财团龙头(Ayala/SM/SMC)"], "tags": ["财团龙头(Ayala/SM/SMC)"], "processed_mode": "heuristic", "summary_basis": "snippet", "source_count": 1, "related_sources": [{"source_name": "Reuters", "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNd2tVOWJFaFo3dXNkSG01SlI2YzhFRHR2WGdiVl8xWUN1NHRZTXQ4MGpzcW1mOXFxbVVINGR5T0g1WW5yalFkS29rQjN0ejBPeWtWUERtVWhLOGlEOC0tVkxERlpiZzRneHpvS0doeWFGVFJVTi1IclBOOUxySVg4c0FJODF1ZTZLcXBucDJhd2JWZ0kyWS1j?oc=5"}]}, {"id": "db6b937d10eefe14", "category": "macro_market", "category_label": "宏观与摩擦", "category_full": "宏观数据与市场分割信号", "category_kicker": "MACRO & MARKET FRICTIONS", "title": "RHR’s Annalyn Yap receives Gold Award at the 29th Mabuhay Awards", "raw_title": "RHR’s Annalyn Yap receives Gold Award at the 29th Mabuhay Awards", "summary": "Annalyn Yap, deputy general manager of Robinsons Hotels and Resorts (RHR), the hospitality arm of Robinsons Land Corp.…", "body_text": "MANILA, Philippines — Annalyn Yap, deputy general manager of Robinsons Hotels and Resorts (RHR), the hospitality arm of Robinsons Land Corp., received the Mabuhay Gold Award at the recently concluded 29th Mabuhay Awards.\n\nOrganized annually by the Association of Human Resources Managers in the Hospitality Industry (AHRM), the Mabuhay Awards recognize outstanding hospitality professionals from across the Philippines. Anchored on this year’s theme, “Dakilang Paglilingkod: Alagang Pilipino, Pamantayan ng Mundo,” the 29th edition celebrated individuals who exemplify excellence, dedication and exceptional service in the hospitality industry.\n\nAmong the awardees was Yap, who received the prestigious Mabuhay Gold Award in recognition of her contributions to the industry.\n\nYap brings extensive local and international experience in hotel operations. In her current role, she oversees the operations of Go Hotels and Summit Hotels.\n\nShe holds a degree in Psychology and a master’s degree in industrial psychology from the University of Santo Tomas. She has also completed certifications in Human Resources Practices and Hotel Revenue Management from Cornell University.\n\nHer recognition at the 29th Mabuhay Awards underscores her professional achievements and contributions to the Philippine hospitality industry.\n\nPhilstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. With your meaningful insights, help shape the stories that can shape the country. Sign up now!", "body_zh": "", "detail_points": [], "image_url": "images/db6b937d10eefe14.jpg", "source_name": "Philstar Business", "lang": "en", "url": "https://www.philstar.com/business/2026/12/05/2574638/rhrs-annalyn-yap-receives-gold-award-29th-mabuhay-awards", "direct_url": "https://www.philstar.com/business/2026/12/05/2574638/rhrs-annalyn-yap-receives-gold-award-29th-mabuhay-awards", "published_at": "2026-12-04T16:00:00+00:00", "published_display": "12-05 00:00", "event_date": "2026-12-05", "importance": 4, "shock_level": "medium", "sentiment": "neutral", "sentiment_score": 0.0, "policy_flag": false, "entities": [], "tags": ["宏观与摩擦"], "processed_mode": "heuristic", "summary_basis": "fulltext", "source_count": 2, "related_sources": [{"source_name": "Philstar Business", "url": "https://www.philstar.com/business/2026/12/05/2574638/rhrs-annalyn-yap-receives-gold-award-29th-mabuhay-awards"}, {"source_name": "Facebook", "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPV3MxQ2hTeF81REMwVFl2SjNHWm90am45N0xsVXFtS1BqWDRGYjB2eDh4VXBKOXRNQjdPQnl4TVVEUHdPTWgxNWdyYjVHeEhZQVJWQjNySmFBNHdCR1VSNlNKOVp6eUM0WjNVcWtKT3hFTUg1ejZ2d2U2QmgxTnA5MW5XS2VQQzdqMEdJRWEwbFNlakVjZ2VmbW5iaXNrakVmbGtacW8wWTZxaVdFdkNtWF81V21Obmo1d1Ffc1pSTko2Zlktd0hSOUE5d0RVcHBSNHpUU29tMUN4bFZs?oc=5"}]}, {"id": "1121061c553f2e35", "category": "political_gov", "category_label": "政局与反腐", "category_full": "政治人事、反腐与治理", "category_kicker": "POLITICAL ECONOMY & GOVERNANCE", "title": "VP Sara Duterte denies ownership of bank accounts linked to father…", "raw_title": "VP Sara Duterte denies ownership of bank accounts linked to father, acknowledges signatures", "summary": "【政治人事、反腐与治理】来自 Philippine Canadian Inquirer 的定向监测线索：涉及 马科斯/杜特尔特政局，点击可直达原文核查细节。", "body_text": "", "body_zh": "", "detail_points": [], "image_url": "", "source_name": "Philippine Canadian Inquirer", "lang": "en", "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdFJJQnNWcXJfcTdlNWZVWW50OG8tbGFQVEM2YkRuQldram1Sdml4eXJhTWhSQXdIa01XaE10ZXZtVjF1WllISDBlVmNfY3UtX0hCaG1xY2NOZi1uVkhMNmotclJLMU4tQmFPWGdHY3VfQk1CUTBWVlRfTmhKWXVHWHA4c2p0UWVSNFJMM3dIN1ZreGQwcDhfR3MyeXdlMW55OWFBQ3pjX0tLT1lCUURGVUhpSmhPWWoxNGNoTWZ1S0c1MUdjT0VRZ2ExOA?oc=5", "direct_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdFJJQnNWcXJfcTdlNWZVWW50OG8tbGFQVEM2YkRuQldram1Sdml4eXJhTWhSQXdIa01XaE10ZXZtVjF1WllISDBlVmNfY3UtX0hCaG1xY2NOZi1uVkhMNmotclJLMU4tQmFPWGdHY3VfQk1CUTBWVlRfTmhKWXVHWHA4c2p0UWVSNFJMM3dIN1ZreGQwcDhfR3MyeXdlMW55OWFBQ3pjX0tLT1lCUURGVUhpSmhPWWoxNGNoTWZ1S0c1MUdjT0VRZ2ExOA?oc=5", "published_at": "2026-12-05T11:50:35+00:00", "published_display": "12-05 19:50", "event_date": "2026-12-05", "importance": 3, "shock_level": "low", "sentiment": "neutral", "sentiment_score": 0.0, "policy_flag": false, "entities": ["马科斯/杜特尔特政局"], "tags": ["马科斯/杜特尔特政局"], "processed_mode": "heuristic", "summary_basis": "snippet", "source_count": 3, "related_sources": [{"source_name": "Philippine Canadian Inquirer", "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdFJJQnNWcXJfcTdlNWZVWW50OG8tbGFQVEM2YkRuQldram1Sdml4eXJhTWhSQXdIa01XaE10ZXZtVjF1WllISDBlVmNfY3UtX0hCaG1xY2NOZi1uVkhMNmotclJLMU4tQmFPWGdHY3VfQk1CUTBWVlRfTmhKWXVHWHA4c2p0UWVSNFJMM3dIN1ZreGQwcDhfR3MyeXdlMW55OWFBQ3pjX0tLT1lCUURGVUhpSmhPWWoxNGNoTWZ1S0c1MUdjT0VRZ2ExOA?oc=5"}, {"source_name": "Facebook", "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQX20ya1VKb0g1aEVqY0lTOHNPeGdJX3UybllBYnN1LUtjM1o5cUhOdDNXMHlDN3lYX2Z2ZEZqOTh3WXVpdTNuelR2R0NwSGpoSk41eWlEcHZzMnk0UWJoNkl6UmxGZkdPMy1fOUtscEVQRVNXTFlMbXhQOFROU29QcEh6ZUJQbmlseXJyc08weXN1S1Z1eHdSVjJDYlh5bjJVWk1pLWROclppaWFyR1VsTTNwRWpFNFFVazFPMGE0MWUzY2F5NlJrakJVQkpDRFhKT0FZTjlXalFKMkU?oc=5"}, {"source_name": "Cebu Daily News", "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQX0RzSDFHa2xPSGw5TElaTnpTVnRQRUd1M0QtTlN5bDl5OXlzcFFpdEZHQ3JxYi1KQ2ZNbDY5MmtPOVZYVXR2bVVRNEVoNmNobmtvQ1Z3bjY5TkN3MmlnZ3pDUFRZMUtOYkdZOHZvZVJkV1l6VFNsbG5fMkFESndpVkt0RkdHaS1HVHIxcHpvYTRWSzFfc3lOeHg3aGlVTDlFMnBUM3hRQk4?oc=5"}]}, {"id": "0c1f9800e045cd8c", "category": "political_gov", "category_label": "政局与反腐", "category_full": "政治人事、反腐与治理", "category_kicker": "POLITICAL ECONOMY & GOVERNANCE", "title": "From Our Own Correspondent | Duterte stands trial for crimes against humanity", "raw_title": "From Our Own Correspondent | Duterte stands trial for crimes against humanity", "summary": "【政治人事、反腐与治理】来自 BBC 的定向监测线索：涉及 马科斯/杜特尔特政局，点击可直达原文核查细节。", "body_text": "", "body_zh": "", "detail_points": [], "image_url": "", "source_name": "BBC", "lang": "en", "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxLWh2dTBZeldHZHFoTl9pWTFvQXd5ak5TWHRSUGs3a0FIaUs0ekNfazBoTDJtWXEya0V3NlRyRk9yNnNzV0w0NF81V0pCRGhK?oc=5", "direct_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxLWh2dTBZeldHZHFoTl9pWTFvQXd5ak5TWHRSUGs3a0FIaUs0ekNfazBoTDJtWXEya0V3NlRyRk9yNnNzV0w0NF81V0pCRGhK?oc=5", "published_at": "2026-12-05T11:15:38+00:00", "published_display": "12-05 19:15", "event_date": "2026-12-05", "importance": 3, "shock_level": "low", "sentiment": "neutral", "sentiment_score": 0.0, "policy_flag": false, "entities": ["马科斯/杜特尔特政局"], "tags": ["马科斯/杜特尔特政局"], "processed_mode": "heuristic", "summary_basis": "snippet", "source_count": 1, "related_sources": [{"source_name": "BBC", "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxLWh2dTBZeldHZHFoTl9pWTFvQXd5ak5TWHRSUGs3a0FIaUs0ekNfazBoTDJtWXEya0V3NlRyRk9yNnNzV0w0NF81V0pCRGhK?oc=5"}]}, {"id": "4c78e0f791298950", "category": "political_gov", "category_label": "政局与反腐", "category_full": "政治人事、反腐与治理", "category_kicker": "POLITICAL ECONOMY & GOVERNANCE", "title": "MANILA, Philippines — President Ferdinand Marcos Jr. said he wants Filipino children to…", "raw_title": "MANILA, Philippines — President Ferdinand Marcos Jr. said he wants Filipino children to feel the spirit of Christmas as Malacañang held the fifth edition of the government's “Balik Sigla, Bigay Saya” Nationwide Gift-Giving Day. Read more: https://tmt.news/248", "summary": "【政治人事、反腐与治理】来自 LinkedIn 的定向监测线索：涉及 马科斯/杜特尔特政局，点击可直达原文核查细节。", "body_text": "", "body_zh": "", "detail_points": [], "image_url": "", "source_name": "LinkedIn", "lang": "en", "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWFlmWVRPZFRQQjF4Z3lSSE1Kcy05eUJ3Rmt5NVVMVWhSWkQwMWhnXy1hUTNkZ2ltVzdMVWZVRXNmODA0SkY4Rmd0U09XSk5QbEE3Q0V4VHN3Yy0yWWhnYTdIeks0WkhiRW1WNXdxd2wzQ24wVjkzS0hzR056LUptVUsxU3dJWFZSZHF4bHIyNlBueVlnemxmSjg0YnJLZ215X1NFT3JLYjdmSUJRUzFBMThIeDFnNDVXaks4dQ?oc=5", "direct_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWFlmWVRPZFRQQjF4Z3lSSE1Kcy05eUJ3Rmt5NVVMVWhSWkQwMWhnXy1hUTNkZ2ltVzdMVWZVRXNmODA0SkY4Rmd0U09XSk5QbEE3Q0V4VHN3Yy0yWWhnYTdIeks0WkhiRW1WNXdxd2wzQ24wVjkzS0hzR056LUptVUsxU3dJWFZSZHF4bHIyNlBueVlnemxmSjg0YnJLZ215X1NFT3JLYjdmSUJRUzFBMThIeDFnNDVXaks4dQ?oc=5", "published_at": "2026-12-05T09:22:09+00:00", "published_display": "12-05 17:22", "event_date": "2026-12-05", "importance": 3, "shock_level": "low", "sentiment": "neutral", "sentiment_score": 0.0, "policy_flag": false, "entities": ["马科斯/杜特尔特政局"], "tags": ["马科斯/杜特尔特政局"], "processed_mode": "heuristic", "summary_basis": "snippet", "source_count": 1, "related_sources": [{"source_name": "LinkedIn", "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWFlmWVRPZFRQQjF4Z3lSSE1Kcy05eUJ3Rmt5NVVMVWhSWkQwMWhnXy1hUTNkZ2ltVzdMVWZVRXNmODA0SkY4Rmd0U09XSk5QbEE3Q0V4VHN3Yy0yWWhnYTdIeks0WkhiRW1WNXdxd2wzQ24wVjkzS0hzR056LUptVUsxU3dJWFZSZHF4bHIyNlBueVlnemxmSjg0YnJLZ215X1NFT3JLYjdmSUJRUzFBMThIeDFnNDVXaks4dQ?oc=5"}]}, {"id": "3c131141afe0dd15", "category": "macro_market", "category_label": "宏观与摩擦", "category_full": "宏观数据与市场分割信号", "category_kicker": "MACRO & MARKET FRICTIONS", "title": "Holiday Inn and Suites Batangas Limapark expands capacity", "raw_title": "Holiday Inn and Suites Batangas Limapark expands capacity", "summary": "Holiday Inn and Suites Batangas Limapark is expanding its room capacity with the addition of a 90-room tower wing.", "body_text": "Holiday Inn and Suites Batangas Limapark is expanding its room capacity with the addition of a 90-room tower wing.\n\nIn a news release, the Limapark group said Holiday Inn and Suites Batangas Limapark, located inside its LIMA Estate in Lipa-Malvar, Batangas, has increased its room inventory to 224 keys with the new tower wing, expanding the hotel's capacity for business, leisure, and family travelers in Southern Luzon.\n\nThe group said the tower wing is the latest phase of Holiday Inn and Suites' growth in the LIMA Estate.\n\nThe expansion lets the hotel take in more corporate groups, as well as leisure and family travelers, heading to Southern Luzon, it said.\n\n\"Adding 90 rooms means we can now say yes to more guests, whether that's a company bringing its whole team for a conference, a family coming home for the holidays, or travelers exploring Batangas for the first time,\" said Mariesol Saballa, general manager of Holiday Inn and Suites Batangas Limapark.\n\n\"The Tower Wing gives us room to grow, and we will fill it with the same warmth of Filipino hospitality our guests already know us for,” said Saballa. — VDV, GMA News", "body_zh": "", "detail_points": [], "image_url": "images/3c131141afe0dd15.jpg", "source_name": "GMA News Money", "lang": "en", "url": "https://www.gmanetwork.com/news/money/companies/1011757/holiday-inn-and-suites-batangas-limpark-expands-capacity/story/", "direct_url": "https://www.gmanetwork.com/news/money/companies/1011757/holiday-inn-and-suites-batangas-limpark-expands-capacity/story/", "published_at": "2026-12-05T06:38:43+00:00", "published_display": "12-05 14:38", "event_date": "2026-12-05", "importance": 3, "shock_level": "low", "sentiment": "positive", "sentiment_score": 0.55, "policy_flag": false, "entities": [], "tags": ["宏观与摩擦"], "processed_mode": "heuristic", "summary_basis": "fulltext", "source_count": 1, "related_sources": [{"source_name": "GMA News Money", "url": "https://www.gmanetwork.com/news/money/companies/1011757/holiday-inn-and-suites-batangas-limpark-expands-capacity/story/"}]}, {"id": "04dfed53e75ebe79", "category": "macro_market", "category_label": "宏观与摩擦", "category_full": "宏观数据与市场分割信号", "category_kicker": "MACRO & MARKET FRICTIONS", "title": "OECD cuts PH ’26 growth forecast to 2.5%", "raw_title": "OECD cuts PH ’26 growth forecast to 2.5%", "summary": "MANILA, Philippines — The Organization for Economic Cooperation and Development (OECD) has placed the Philippines among the region’s weakest…", "body_text": "MANILA, Philippines — The Organization for Economic Cooperation and Development (OECD) has placed the Philippines among the region’s weakest performers this year, further dimming hopes for near-term economic recovery amid price shocks and delays in public investment. In its latest economic outlook, the OECD slashed its growth forecast for the country to 2.5 percent this year,", "body_zh": "", "detail_points": [], "image_url": "images/04dfed53e75ebe79.webp", "source_name": "Inquirer Business", "lang": "en", "url": "https://business.inquirer.net/624154/oecd-cuts-ph-26-growth-forecast-to-2-5", "direct_url": "https://business.inquirer.net/624154/oecd-cuts-ph-26-growth-forecast-to-2-5", "published_at": "2026-12-05T02:16:00+00:00", "published_display": "12-05 10:16", "event_date": "2026-12-05", "importance": 3, "shock_level": "low", "sentiment": "neutral", "sentiment_score": 0.0, "policy_flag": false, "entities": ["通胀/PSA宏观"], "tags": ["通胀/PSA宏观"], "processed_mode": "heuristic", "summary_basis": "snippet", "source_count": 1, "related_sources": [{"source_name": "Inquirer Business", "url": "https://business.inquirer.net/624154/oecd-cuts-ph-26-growth-forecast-to-2-5"}]}, {"id": "b38fcc40f150c619", "category": "corp_credit", "category_label": "信用与银行", "category_full": "公司信用、银行坏账与治理", "category_kicker": "CORPORATE CREDIT & BANKING", "title": "DA tightens guard vs food safety violators", "raw_title": "DA tightens guard vs food safety violators", "summary": "MANILA, Philippines — Government agencies would spare no one in their crackdown against people who compromise food safety…", "body_text": "MANILA, Philippines — Government agencies would spare no one in their crackdown against people who compromise food safety, the Department of Agriculture (DA) warned. The agency made the pronouncement after local authorities had seized contaminated meat products during recent inspections of two public markets in Cebu. READ: Asean maps out agri trade push for food security", "body_zh": "", "detail_points": [], "image_url": "images/b38fcc40f150c619.webp", "source_name": "Inquirer Business", "lang": "en", "url": "https://business.inquirer.net/624158/da-tightens-guard-vs-food-safety-violators", "direct_url": "https://business.inquirer.net/624158/da-tightens-guard-vs-food-safety-violators", "published_at": "2026-12-05T02:14:00+00:00", "published_display": "12-05 10:14", "event_date": "2026-12-05", "importance": 3, "shock_level": "low", "sentiment": "negative", "sentiment_score": -0.55, "policy_flag": false, "entities": [], "tags": ["信用与银行"], "processed_mode": "heuristic", "summary_basis": "snippet", "source_count": 1, "related_sources": [{"source_name": "Inquirer Business", "url": "https://business.inquirer.net/624158/da-tightens-guard-vs-food-safety-violators"}]}, {"id": "c4cec79ad57eab40", "category": "corp_credit", "category_label": "信用与银行", "category_full": "公司信用、银行坏账与治理", "category_kicker": "CORPORATE CREDIT & BANKING", "title": "Ayala earmarks P5B more for ALI share purchases", "raw_title": "Ayala earmarks P5B more for ALI share purchases", "summary": "MANILA, Philippines — Ayala Corp. has allocated an additional P5 billion to purchase shares of its property subsidiary Ayala Land Inc…", "body_text": "MANILA, Philippines — Ayala Corp. has allocated an additional P5 billion to purchase shares of its property subsidiary Ayala Land Inc. (ALI), reinforcing its bet on the listed developer amid depressed market valuations. Of the fresh allocation, P1 billion will come from the conglomerate’s approved capital expenditure budget for investments, Ayala said in a stock exchange", "body_zh": "", "detail_points": [], "image_url": "images/c4cec79ad57eab40.webp", "source_name": "Inquirer Business", "lang": "en", "url": "https://business.inquirer.net/624157/ayala-earmarks-p5b-more-for-ali-share-purchases", "direct_url": "https://business.inquirer.net/624157/ayala-earmarks-p5b-more-for-ali-share-purchases", "published_at": "2026-12-05T02:12:00+00:00", "published_display": "12-05 10:12", "event_date": "2026-12-05", "importance": 3, "shock_level": "low", "sentiment": "positive", "sentiment_score": 0.55, "policy_flag": false, "entities": ["财团龙头(Ayala/SM/SMC)"], "tags": ["财团龙头(Ayala/SM/SMC)"], "processed_mode": "heuristic", "summary_basis": "snippet", "source_count": 1, "related_sources": [{"source_name": "Inquirer Business", "url": "https://business.inquirer.net/624157/ayala-earmarks-p5b-more-for-ali-share-purchases"}]}, {"id": "1ecccb0d6cbc3f8b", "category": "corp_credit", "category_label": "信用与银行", "category_full": "公司信用、银行坏账与治理", "category_kicker": "CORPORATE CREDIT & BANKING", "title": "Hotel101 starts work on 675-room Melbourne hotel", "raw_title": "Hotel101 starts work on 675-room Melbourne hotel", "summary": "MANILA, Philippines — DoubleDragon Corp.’s hospitality unit has begun construction on a 675-room hotel in Melbourne, Australia…", "body_text": "MANILA, Philippines — DoubleDragon Corp.’s hospitality unit has begun construction on a 675-room hotel in Melbourne, Australia, with projected unit sales revenue of AU$323.6 million upon full sellout. Nasdaq-listed Hotel101 Global Holdings Corp. held a groundbreaking ceremony on Friday for Hotel101-Melbourne at 540 Flinders Lane in the city’s central business district. READ: Hotel101 strikes deal to", "body_zh": "", "detail_points": [], "image_url": "images/1ecccb0d6cbc3f8b.webp", "source_name": "Inquirer Business", "lang": "en", "url": "https://business.inquirer.net/624160/hotel101-starts-work-on-675-room-melbourne-hotel", "direct_url": "https://business.inquirer.net/624160/hotel101-starts-work-on-675-room-melbourne-hotel", "published_at": "2026-12-05T02:10:00+00:00", "published_display": "12-05 10:10", "event_date": "2026-12-05", "importance": 3, "shock_level": "low", "sentiment": "positive", "sentiment_score": 0.55, "policy_flag": false, "entities": [], "tags": ["信用与银行"], "processed_mode": "heuristic", "summary_basis": "snippet", "source_count": 1, "related_sources": [{"source_name": "Inquirer Business", "url": "https://business.inquirer.net/624160/hotel101-starts-work-on-675-room-melbourne-hotel"}]}, {"id": "b97a4dd00f864d4f", "category": "trade_fdi", "category_label": "贸易与关税", "category_full": "国际贸易、关税与供应链", "category_kicker": "TRADE, TARIFFS & SUPPLY CHAIN", "title": "PH retail sauce imports seen rising 3% yearly", "raw_title": "PH retail sauce imports seen rising 3% yearly", "summary": "MANILA, Philippines — Retail sauce imports in the Philippines are projected to grow by 3 percent annually through 2030…", "body_text": "MANILA, Philippines — Retail sauce imports in the Philippines are projected to grow by 3 percent annually through 2030, driven by population growth and rising household incomes, according to the United States Department of Agriculture (USDA). In a sauces and condiments market report citing Euromonitor data, the USDA Foreign Agricultural Service noted the inflation-adjusted forecast reflects", "body_zh": "", "detail_points": [], "image_url": "images/b97a4dd00f864d4f.webp", "source_name": "Inquirer Business", "lang": "en", "url": "https://business.inquirer.net/624162/ph-retail-sauce-imports-seen-rising-3-yearly", "direct_url": "https://business.inquirer.net/624162/ph-retail-sauce-imports-seen-rising-3-yearly", "published_at": "2026-12-05T02:02:00+00:00", "published_display": "12-05 10:02", "event_date": "2026-12-05", "importance": 3, "shock_level": "low", "sentiment": "positive", "sentiment_score": 0.55, "policy_flag": true, "entities": ["通胀/PSA宏观"], "tags": ["通胀/PSA宏观"], "processed_mode": "heuristic", "summary_basis": "snippet", "source_count": 1, "related_sources": [{"source_name": "Inquirer Business", "url": "https://business.inquirer.net/624162/ph-retail-sauce-imports-seen-rising-3-yearly"}]}, {"id": "abf455ce5d853ec4", "category": "macro_market", "category_label": "宏观与摩擦", "category_full": "宏观数据与市场分割信号", "category_kicker": "MACRO & MARKET FRICTIONS", "title": "Economic woes drag PSEi below 5,600", "raw_title": "Economic woes drag PSEi below 5,600", "summary": "MANILA, Philippines — Local stocks ended the week sharply lower as investors weighed a weaker economic outlook…", "body_text": "MANILA, Philippines — Local stocks ended the week sharply lower as investors weighed a weaker economic outlook, record government debt and the peso’s decline against the US dollar. The benchmark Philippine Stock Exchange Index (PSEi) dropped 1.74 percent, or 98.20 points, to close at 5,544.68 on Friday. READ: WB slashes 2026 PH growth forecast to 2.5%", "body_zh": "", "detail_points": [], "image_url": "images/abf455ce5d853ec4.webp", "source_name": "Inquirer Business", "lang": "en", "url": "https://business.inquirer.net/624123/economic-woes-drag-psei-below-5600", "direct_url": "https://business.inquirer.net/624123/economic-woes-drag-psei-below-5600", "published_at": "2026-12-04T16:50:49+00:00", "published_display": "12-05 00:50", "event_date": "2026-12-05", "importance": 3, "shock_level": "low", "sentiment": "neutral", "sentiment_score": 0.0, "policy_flag": false, "entities": ["PSE/菲律宾股市", "比索/PHP"], "tags": ["PSE/菲律宾股市", "比索/PHP"], "processed_mode": "heuristic", "summary_basis": "snippet", "source_count": 1, "related_sources": [{"source_name": "Inquirer Business", "url": "https://business.inquirer.net/624123/economic-woes-drag-psei-below-5600"}]}, {"id": "61bbf1d9bbbb4e16", "category": "trade_fdi", "category_label": "贸易与关税", "category_full": "国际贸易、关税与供应链", "category_kicker": "TRADE, TARIFFS & SUPPLY CHAIN", "title": "Maya launches mobile check deposit service", "raw_title": "Maya launches mobile check deposit service", "summary": "Digital lender Maya has launched a mobile check deposit service, allowing customers to deposit checks directly into their savings accounts without…", "body_text": "MANILA, Philippines — Digital lender Maya has launched a mobile check deposit service, allowing customers to deposit checks directly into their savings accounts without having to visit a physical bank branch.\n\nThe new feature, called Maya Check Deposit, expands the range of traditional banking services available through the platform as the company seeks to make financial transactions more accessible and convenient for Filipinos.\n\nCustomers can deposit checks by endorsing them, taking photos of the front and back of the checks through the Maya app and submitting them for processing.\n\nOnce verified and cleared, the proceeds are credited directly to their Maya Savings accounts.\n\n“Banking should fit into people’s lives, not the other way around. With Maya Check Deposit, customers can deposit eligible checks using their phones and have the proceeds go directly into Maya Savings, where they can start earning higher interest rates,” Maya Group president and Maya Bank co-founder Shailesh Baidwan said.\n\n“It’s another practical step in making digital banking simpler and more useful for our customers,” Baidwan said.\n\nThe service currently supports eligible peso-denominated checks issued by banks in the Philippines. Checks must be current-dated and payable to the Maya account holder.\n\nHowever, deposits remain subject to standard verification procedures, processing cut-off times and clearing requirements, which means customers cannot immediately access the proceeds upon submission.\n\nOnce the checks are cleared, customers can earn interest on the deposited funds, with interest credited daily. They may also transfer the proceeds to their Maya Wallet to pay bills, make purchases or carry out other digital transactions.\n\nThe introduction of mobile check deposits could help reduce the need for branch visits, particularly for individuals who continue to receive payments through checks but primarily manage their finances through digital banking platforms.\n\nThe latest offering complements Maya’s existing financial services, including digital account opening, savings, lending and payments, as the company continues to expand its banking ecosystem.\n\nPhilstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. With your meaningful insights, help shape the stories that can shape the country. Sign up now!", "body_zh": "", "detail_points": [], "image_url": "images/61bbf1d9bbbb4e16.jpg", "source_name": "Philstar Business", "lang": "en", "url": "https://www.philstar.com/business/2026/12/05/2574626/maya-launches-mobile-check-deposit-service", "direct_url": "https://www.philstar.com/business/2026/12/05/2574626/maya-launches-mobile-check-deposit-service", "published_at": "2026-12-04T16:00:00+00:00", "published_display": "12-05 00:00", "event_date": "2026-12-05", "importance": 3, "shock_level": "low", "sentiment": "neutral", "sentiment_score": 0.0, "policy_flag": true, "entities": [], "tags": ["贸易与关税"], "processed_mode": "heuristic", "summary_basis": "fulltext", "source_count": 1, "related_sources": [{"source_name": "Philstar Business", "url": "https://www.philstar.com/business/2026/12/05/2574626/maya-launches-mobile-check-deposit-service"}]}, {"id": "eacb6147ff77a7ea", "category": "trade_fdi", "category_label": "贸易与关税", "category_full": "国际贸易、关税与供应链", "category_kicker": "TRADE, TARIFFS & SUPPLY CHAIN", "title": "US eyes bigger share of Philippines sauces, condiments market", "raw_title": "US eyes bigger share of Philippines sauces, condiments market", "summary": "The United States is seeing expanded market access for its sauces and condiments in the Philippines…", "body_text": "MANILA, Philippines — The United States is seeing expanded market access for its sauces and condiments in the Philippines, creating opportunities for US brands to meet growing demand.\n\nIn a report, the US Department of Agriculture (USDA) said that US-based exporters could take advantage of rising demand to expand their access in the Philippine market by introducing products with distinctive flavors through established importers and by investing in brand-building activities.\n\n“A growing population, rising household incomes and strong interest in imported products continue to drive demand,” the international agency added.\n\nIt said that products from countries with free trade agreements with the Philippines accounted for 83 percent of imported sauces and condiments, with the US making up just five percent.\n\nAmong the top sources are countries in the Association of Southeast Asian Nations, as well as China, Japan, Australia and New Zealand.\n\nAccording to the USDA, US exporters can enter the Philippine market either indirectly through US-based trading companies that handle sales and logistics, or directly by partnering with Philippine importers or distributors.\n\nThe USDA added that exporters looking to pursue direct export can sell their products to retailers such as supermarkets, hypermarkets, warehouse clubs and specialty stores or through local importers that distribute goods across these and other market channels.\n\nThe report noted that the best products range from American-Asian fusion flavors and regional US barbecue styles to hot sauces, dry rubs, flavored mayonnaise, dressings and better-for-you sauces.\n\nCiting Trade Data Monitor, the report noted that Philippine imports of sauces and condiments reached $217 million in 2025.\n\nAccording to USDA estimates, imported products made up 40 percent of sales in 2025, with the $217 million import value adjusted upward by roughly 45 percent to account for freight, tariffs, distribution costs and retail markups.\n\nRetail sales of sauces are forecast to grow by about three percent until 2030, the USDA also said, citing a Euromonitor report.\n\nPhilstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. With your meaningful insights, help shape the stories that can shape the country. Sign up now!", "body_zh": "", "detail_points": [], "image_url": "images/eacb6147ff77a7ea.jpg", "source_name": "Philstar Business", "lang": "en", "url": "https://www.philstar.com/business/2026/12/05/2574627/us-eyes-bigger-share-philippines-sauces-condiments-market", "direct_url": "https://www.philstar.com/business/2026/12/05/2574627/us-eyes-bigger-share-philippines-sauces-condiments-market", "published_at": "2026-12-04T16:00:00+00:00", "published_display": "12-05 00:00", "event_date": "2026-12-05", "importance": 3, "shock_level": "low", "sentiment": "positive", "sentiment_score": 0.55, "policy_flag": true, "entities": [], "tags": ["贸易与关税"], "processed_mode": "heuristic", "summary_basis": "fulltext", "source_count": 1, "related_sources": [{"source_name": "Philstar Business", "url": "https://www.philstar.com/business/2026/12/05/2574627/us-eyes-bigger-share-philippines-sauces-condiments-market"}]}, {"id": "73e4e9095d07ec18", "category": "trade_fdi", "category_label": "贸易与关税", "category_full": "国际贸易、关税与供应链", "category_kicker": "TRADE, TARIFFS & SUPPLY CHAIN", "title": "The butter cookie tin can", "raw_title": "The butter cookie tin can", "summary": "Blue Danish butter cookie tins were once a common feature in many Filipino homes.", "body_text": "Interestingly, businesses behave in a similar way. The difference is that they call it something more sophisticated: infrastructure. And sometimes, the thing that organizations proudly refer to as institutional memory is just institutional clutter.\n\nSome time ago, Gartner published its selection of the top strategic technology trends for 2027. One of the trends impressed me not because of its technological complexity but because of the significant impact it has on how leaders have to act. Gartner calls them disposable applications. These are software applications that are intentionally created for a particular purpose and are then withdrawn when that purpose has been achieved. Gartner forecasts that by 2029, 80 percent of new applications will be deliberately disposable, with many lasting less than a year.\n\nConsider your organization. How many reports, procedures, committees and programs have expiration dates? Think of the weekly report nobody reads, the committee still meeting long after its problem was solved, or the approval process introduced after one costly mistake that now delays hundreds of employees. And, of course, the project nobody dares to discontinue because its founder is now chairman. Most began with good intentions and served legitimate purposes. But circumstances changed while the activities continued, quietly consuming time, energy and resources.\n\nOrganizations rarely become inefficient overnight. They become inefficient one unnecessary activity at a time. Eventually, employees become so busy maintaining yesterday’s solutions that they have little energy left to create tomorrow’s opportunities.\n\nLeaders talk about innovation and transformation, but genuine progress requires more than introducing new ideas. It also demands the courage to retire outdated ones. What, then, can leaders learn from disposable software? Gartner proposes three practical disciplines.\n\nStart by setting an expiration date for each initiative. Whenever a new committee, program, reporting obligation or procedure is being launched, ask yourself this key question: “How are we going to know that it has achieved its aim?” Set up some measurable objectives and arrange a review. A program that has no review date can end up staying forever in the organizational budget. Unlike houseguests, some programs never pick up on the hint.\n\nNext, develop the discipline of abandonment. Peter Drucker, a management thinker, advised leaders to look at their current activities and consider whether they would undertake them now, given what they know today. If the answer is no, then what is the point of carrying on? Ask your group the following question: “Are we carrying out this activity merely because we have always done so?” The answers may surprise you. It’s possible that eliminating a single unnecessary approval will achieve more than adding three costly productivity tools.\n\nThird, distinguish the value of individuals from the longevity of their projects. People frequently develop a personal attachment to the programs they have created, and stopping an initiative may feel like rejecting the individual. Wise leaders treat these situations with respect. Recognize their contr", "body_zh": "", "detail_points": [], "image_url": "images/73e4e9095d07ec18.jpg", "source_name": "Philstar Business", "lang": "en", "url": "https://www.philstar.com/business/2026/12/05/2574628/butter-cookie-tin-can", "direct_url": "https://www.philstar.com/business/2026/12/05/2574628/butter-cookie-tin-can", "published_at": "2026-12-04T16:00:00+00:00", "published_display": "12-05 00:00", "event_date": "2026-12-05", "importance": 3, "shock_level": "low", "sentiment": "neutral", "sentiment_score": 0.0, "policy_flag": true, "entities": [], "tags": ["贸易与关税"], "processed_mode": "heuristic", "summary_basis": "fulltext", "source_count": 1, "related_sources": [{"source_name": "Philstar Business", "url": "https://www.philstar.com/business/2026/12/05/2574628/butter-cookie-tin-can"}]}, {"id": "0a0df4e320afc20f", "category": "trade_fdi", "category_label": "贸易与关税", "category_full": "国际贸易、关税与供应链", "category_kicker": "TRADE, TARIFFS & SUPPLY CHAIN", "title": "RLC reinforces safety standards across operations", "raw_title": "RLC reinforces safety standards across operations", "summary": "Robinsons Land Corp. (RLC) has reinforced its commitment to integrate environmental responsibility…", "body_text": "MANILA, Philippines — Robinsons Land Corp. (RLC) has reinforced its commitment to integrate environmental responsibility, health and safety into every aspect of its operations.\n\nRLC has launched an environment, health and safety management system (EHSMS), which standardizes hazard identification, risk assessment, regulatory compliance and continuous improvement across business units.\n\nAmong RLC’s targets are zero serious injuries and fatalities, 100 percent regulatory compliance with zero notices of violation, approved risk assessments for all high-risk operations and timely closure of at least 80 percent of high-risk audit findings.\n\nEach RLC site has deputized safety officers and pollution control officers in accordance with the requirements of the Department of Labor and Employment, Department of Environment and Natural Resources and Laguna Lake Development Authority.\n\n“In a world where risks and disruptions can arise without warning, we must always be prepared,” RLC president and CEO Mybelle Aragon-GoBio said.\n\n“Safety is fundamental to the way we do business. It requires the same professionalism, discipline and accountability that we bring to developing and managing our properties,” she said.\n\nRLC leaders have also signed a company-wide EHS commitment, demonstrating their resolve to embed safety, compliance and sustainability across the organization.\n\nRLC said it would continue EHSMS learning sessions year-round, covering workplace safety, fire prevention, environmental compliance and emergency preparedness.\n\nThe company holds a quarterly program that brings third-party contractors together to discuss occupational safety and health practices.\n\nRLC said it aims to embed these practices in daily operations, protect people, strengthen resilience and uphold high professional standards.\n\nPhilstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. With your meaningful insights, help shape the stories that can shape the country. Sign up now!", "body_zh": "", "detail_points": [], "image_url": "images/0a0df4e320afc20f.jpg", "source_name": "Philstar Business", "lang": "en", "url": "https://www.philstar.com/business/2026/12/05/2574630/rlc-reinforces-safety-standards-across-operations", "direct_url": "https://www.philstar.com/business/2026/12/05/2574630/rlc-reinforces-safety-standards-across-operations", "published_at": "2026-12-04T16:00:00+00:00", "published_display": "12-05 00:00", "event_date": "2026-12-05", "importance": 3, "shock_level": "low", "sentiment": "neutral", "sentiment_score": 0.0, "policy_flag": true, "entities": [], "tags": ["贸易与关税"], "processed_mode": "heuristic", "summary_basis": "fulltext", "source_count": 1, "related_sources": [{"source_name": "Philstar Business", "url": "https://www.philstar.com/business/2026/12/05/2574630/rlc-reinforces-safety-standards-across-operations"}]}, {"id": "ba353262f0843f96", "category": "macro_market", "category_label": "宏观与摩擦", "category_full": "宏观数据与市场分割信号", "category_kicker": "MACRO & MARKET FRICTIONS", "title": "Stocks retreat as investors snub slower inflation", "raw_title": "Stocks retreat as investors snub slower inflation", "summary": "The local stock market tumbled despite the country’s inflation easing in November, as macroeconomic concerns continued to weigh on sentiment.", "body_text": "MANILA, Philippines — The local stock market tumbled despite the country’s inflation easing in November, as macroeconomic concerns continued to weigh on sentiment.\n\nThe bellwether Philippine Stock Exchange index (PSEi) fell by 1.74 percent or 98.20 points, ending the week at 5,544.68.\n\nThe broader All Shares index also finished in the negative territory, shedding 1.46 percent or 45.39 points to 3,073.38.\n\n“The PSEi ended lower following the latest inflation print, which came slightly below market expectations but remained above the BSP’s target range, providing some relief to investors,” Luis Limlingan of Regina Capital said.\n\nThe Philippine Statistics Authority yesterday reported that inflation eased for the first time in three months, slowing to 7.4 percent in November from 7.8 percent in October due to lower food and fuel prices.\n\n“However, market sentiment remained cautious amid concerns over the country’s weakening growth outlook, after the IMF (International Monetary Fund) warned that Philippine GDP (gross domestic product) growth could slow to its weakest non-pandemic pace in 17 years, reflecting persistent economic headwinds,” he said.\n\nPhilstocks Financial Inc. said the peso’s decline to 64 against the dollar also contributed to the decline.\n\n“Finally, investors took a cautious stance while waiting for the US’ November jobs report which could provide clues on the Federal Reserve’s policy outlook,” it said.\n\nPhilistocks Financial said foreigners were net buyers with net inflows at P762.03 million.\n\nAll sectors were in the red, with holding firms taking the biggest hit with a 2.85-percent drop. The industrial and property indexes also lost more than two percent each.\n\nTotal turnover value improved to P8.16 billion from the previous day’s P6.41 billion.\n\nDecliners battered advancers, 116 to 62, while 69 issues were unchanged.\n\nPhilstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. With your meaningful insights, help shape the stories that can shape the country. Sign up now!", "body_zh": "", "detail_points": [], "image_url": "images/ba353262f0843f96.jpg", "source_name": "Philstar Business", "lang": "en", "url": "https://www.philstar.com/business/2026/12/05/2574639/stocks-retreat-investors-snub-slower-inflation", "direct_url": "https://www.philstar.com/business/2026/12/05/2574639/stocks-retreat-investors-snub-slower-inflation", "published_at": "2026-12-04T16:00:00+00:00", "published_display": "12-05 00:00", "event_date": "2026-12-05", "importance": 3, "shock_level": "low", "sentiment": "neutral", "sentiment_score": 0.0, "policy_flag": false, "entities": ["通胀/PSA宏观"], "tags": ["通胀/PSA宏观"], "processed_mode": "heuristic", "summary_basis": "fulltext", "source_count": 1, "related_sources": [{"source_name": "Philstar Business", "url": "https://www.philstar.com/business/2026/12/05/2574639/stocks-retreat-investors-snub-slower-inflation"}]}];
+    const SOURCES = [{"id": "bworld_en", "name": "BusinessWorld PH", "lang": "en", "count": 16, "error": null}, {"id": "gma_money", "name": "GMA News Money", "lang": "en", "count": 15, "error": null}, {"id": "inquirer_biz", "name": "Inquirer Business", "lang": "en", "count": 16, "error": null}, {"id": "philstar_biz", "name": "Philstar Business", "lang": "en", "count": 16, "error": null}, {"id": "rappler_biz", "name": "Rappler Business", "lang": "en", "count": 10, "error": null}, {"id": "gnews_zh_finance", "name": "中文菲律宾政经快讯", "lang": "zh", "count": 14, "error": null}, {"id": "bing_trade", "name": "关税、侨汇与FDI（Bing）", "lang": "en", "count": 0, "error": "ParseError: syntax error: line 1, column 0"}, {"id": "gnews_en_intl", "name": "国际外媒菲律宾政经", "lang": "en", "count": 1, "error": null}, {"id": "bing_policy", "name": "央行与财税立法（Bing）", "lang": "en", "count": 0, "error": "ParseError: syntax error: line 1, column 0"}, {"id": "bing_macro", "name": "宏观、通胀与比索（Bing）", "lang": "en", "count": 0, "error": "ParseError: syntax error: line 1, column 0"}, {"id": "bing_politics", "name": "政局与治理博弈（Bing）", "lang": "en", "count": 0, "error": "ParseError: syntax error: line 1, column 0"}, {"id": "gnews_en_trade", "name": "菲外贸、侨汇与FDI", "lang": "en", "count": 2, "error": null}, {"id": "gnews_en_policy", "name": "菲央行与政策线索", "lang": "en", "count": 12, "error": null}, {"id": "bing_official", "name": "菲律宾官方机构（BSP/财政部/PSE/SEC/PSA）", "lang": "en", "count": 0, "error": "ParseError: syntax error: line 1, column 0"}, {"id": "gnews_en_politics", "name": "菲律宾政局与治理观察", "lang": "en", "count": 15, "error": null}, {"id": "gnews_en_credit", "name": "菲银行与财团信用", "lang": "en", "count": 13, "error": null}, {"id": "bing_credit", "name": "银行与财团信用（Bing）", "lang": "en", "count": 0, "error": "ParseError: syntax error: line 1, column 0"}];
+    const BRIEFING_MD = "# 菲律宾金融实证政经简报 (2026-12-05)\n> 更新时间：2026-12-05 22:27 (UTC+8) | 模式：零密钥直出模式 | 本期精选 24 条（高冲击候选 6 条）\n\n## 1. 制度改革与金融监管（5 条）\n\n1. **菲律宾央行今年仍不排除加息 行长:视通胀走势而定** [高冲击候选]\n   - 【制度改革与金融监管】来自 KLSE Screener 的定向监测线索：涉及 BSP/菲律宾央行 / 通胀/PSA宏观，具备潜在外生冲击/事件研究关注价值，点击可直达原文核查细节。\n   - 来源：KLSE Screener（12-05 19:48） | 情绪：中性 | 主体：BSP/菲律宾央行 / 通胀/PSA宏观 | [原文](https://news.google.com/rss/articles/CBMi6gJBVV95cUxOZnpkVXU4c0wxX0oyN2U4RDZReEJTWUZrWU5YcWVYQWRrWXpNQ003bzZ3bWJmWDMydUsxSktLcDJJdVN1VmpCRlBaUUhYNDBwMm9DQXF3LXkyYUVrU1A3Z05ibjhDMEZIT2JLWElHQTlFOGNSUTRaMWpBR01JRFBZUExvNU1VRlhSWVhmWFNxaUZGTVNIaWZQd1lkVm56RU1DbTc3WWhfRWRpTkVTWWFLanBnT21abmtQNTdHZl9QYkhhYjhreE9JVGxJdDNIN3Npa1JMN3FRTEI2RS0yLTRiRDI0a0RPajl5VmNrX0JFRFRMb1ZSTW9hczZ3bWN4bjVrd1BDNjRGTER3WFRYTmR4cXRVb2tONW8tRUV3SGlIS3hmRmR0d29kRTQtQWdtUXFuSHdmdTdITjNFenctRElFZTFqa1hHb3o5VDlGc3FWODBjX01DN0NRYUgtUFBPYm1YSnFlZWNXWWRqdw?oc=5)\n\n2. **Philippine central bank chief says another rate hike still possible this year** [高冲击候选]\n   - 【制度改革与金融监管】来自 联合早报 的定向监测线索：具备潜在外生冲击/事件研究关注价值，点击可直达原文核查细节。\n   - 来源：联合早报（12-05 19:27） | 情绪：中性 | [原文](https://news.google.com/rss/articles/CBMirwFBVV95cUxNb0M2aVhCUmJnNTg0eW9IbDFEbjNTNDNPLUtvci1mOG9GX0Q0Y29vUWVFT3czY1NSVjNidHlicURIY2NMeTF2MUlGZmx5alp1NjRjaUNKQmVlRW5OSDkwTmtaY0VNUEdxUFZhUWtkeTdaN3hJN3MySjE2VFpIMlRZSVRkVGZHTTlQbHhGV092Qm9rbmpDSzMxZ01UWEtIS2VobmZtaFJqOHBqM2VibUtz?oc=5)\n\n3. **菲央行行长称今年仍可能再加息** [高冲击候选]\n   - 【制度改革与金融监管】来自 联合早报 的定向监测线索：涉及 BSP/菲律宾央行，具备潜在外生冲击/事件研究关注价值，点击可直达原文核查细节。\n   - 来源：联合早报（12-05 19:07） | 情绪：中性 | 主体：BSP/菲律宾央行 | [原文](https://news.google.com/rss/articles/CBMihAFBVV95cUxNUEc0RFdjalM2Z0U2UzVUaGNFeGJjdVlmVU9PM0ZRWTItSnRuV0M2SUF5c2FkOUx3Wk9TYjlEMDQ2QThtTWV6ZnJGaGw0bF9RRmJ5bmtKcGZ2WVIwbjdQN0FRb2NhbkZfY1k0M3VBSEVyLXFrRXJia29oeGxad2JvTkhOUU4?oc=5)\n\n4. **Philippines Central Bank Says May Raise Benchmark Rate Further** [高冲击候选]\n   - 【制度改革与金融监管】来自 Bloomberg 的定向监测线索：具备潜在外生冲击/事件研究关注价值，点击可直达原文核查细节。\n   - 来源：Bloomberg（12-05 17:45） | 情绪：中性 | [原文](https://news.google.com/rss/articles/CBMiswFBVV95cUxOMHVXVEZIcTJXaVJ2UkhxUHNidFMwVktPM1ZmdGVkb2JzSmRGTzlGd0RZVVJZWUhpVVBwUG82QUswdnRkZWpac0VoLVJ1UGZDekVPakpnTGtqOGxNMmhCaTlqTUt0WWZqakFpMGowRDVYSVlxMDAtQi1vMG9SNXVwM21CcktZMWtSclg1WDdRQzZQSXA0b19fMHhXNkpmU0NNRUk3LXFFWENucTJnU2ZUY2g3UQ?oc=5)\n\n5. **As inflation cooled in November, BSP seen to turn less hawkish** [高冲击候选]\n   - MANILA, Philippines — Consumer price hikes slowed in November, ending two consecutive months of acceleration as transport and food costs rose at a…\n   - 来源：Inquirer Business（12-05 10:18） | 情绪：中性 | 主体：BSP/菲律宾央行 / 通胀/PSA宏观 | [原文](https://business.inquirer.net/624156/as-inflation-cooled-in-november-bsp-seen-to-turn-less-hawkish)\n\n## 2. 国际贸易、关税与供应链（5 条）\n\n1. **PH retail sauce imports seen rising 3% yearly**\n   - MANILA, Philippines — Retail sauce imports in the Philippines are projected to grow by 3 percent annually through 2030…\n   - 来源：Inquirer Business（12-05 10:02） | 情绪：偏多 | 主体：通胀/PSA宏观 | [原文](https://business.inquirer.net/624162/ph-retail-sauce-imports-seen-rising-3-yearly)\n\n2. **Maya launches mobile check deposit service**\n   - Digital lender Maya has launched a mobile check deposit service, allowing customers to deposit checks directly into their savings accounts without…\n   - 来源：Philstar Business（12-05 00:00） | 情绪：中性 | [原文](https://www.philstar.com/business/2026/12/05/2574626/maya-launches-mobile-check-deposit-service)\n\n3. **US eyes bigger share of Philippines sauces, condiments market**\n   - The United States is seeing expanded market access for its sauces and condiments in the Philippines…\n   - 来源：Philstar Business（12-05 00:00） | 情绪：偏多 | [原文](https://www.philstar.com/business/2026/12/05/2574627/us-eyes-bigger-share-philippines-sauces-condiments-market)\n\n4. **The butter cookie tin can**\n   - Blue Danish butter cookie tins were once a common feature in many Filipino homes.\n   - 来源：Philstar Business（12-05 00:00） | 情绪：中性 | [原文](https://www.philstar.com/business/2026/12/05/2574628/butter-cookie-tin-can)\n\n5. **RLC reinforces safety standards across operations**\n   - Robinsons Land Corp. (RLC) has reinforced its commitment to integrate environmental responsibility…\n   - 来源：Philstar Business（12-05 00:00） | 情绪：中性 | [原文](https://www.philstar.com/business/2026/12/05/2574630/rlc-reinforces-safety-standards-across-operations)\n\n## 3. 宏观数据与市场分割信号（5 条）\n\n1. **RHR’s Annalyn Yap receives Gold Award at the 29th Mabuhay Awards**\n   - Annalyn Yap, deputy general manager of Robinsons Hotels and Resorts (RHR), the hospitality arm of Robinsons Land Corp.…\n   - 来源：Philstar Business（12-05 00:00） | 情绪：中性 | [原文](https://www.philstar.com/business/2026/12/05/2574638/rhrs-annalyn-yap-receives-gold-award-29th-mabuhay-awards)\n\n2. **Holiday Inn and Suites Batangas Limapark expands capacity**\n   - Holiday Inn and Suites Batangas Limapark is expanding its room capacity with the addition of a 90-room tower wing.\n   - 来源：GMA News Money（12-05 14:38） | 情绪：偏多 | [原文](https://www.gmanetwork.com/news/money/companies/1011757/holiday-inn-and-suites-batangas-limpark-expands-capacity/story/)\n\n3. **OECD cuts PH ’26 growth forecast to 2.5%**\n   - MANILA, Philippines — The Organization for Economic Cooperation and Development (OECD) has placed the Philippines among the region’s weakest…\n   - 来源：Inquirer Business（12-05 10:16） | 情绪：中性 | 主体：通胀/PSA宏观 | [原文](https://business.inquirer.net/624154/oecd-cuts-ph-26-growth-forecast-to-2-5)\n\n4. **Economic woes drag PSEi below 5,600**\n   - MANILA, Philippines — Local stocks ended the week sharply lower as investors weighed a weaker economic outlook…\n   - 来源：Inquirer Business（12-05 00:50） | 情绪：中性 | 主体：PSE/菲律宾股市 / 比索/PHP | [原文](https://business.inquirer.net/624123/economic-woes-drag-psei-below-5600)\n\n5. **Stocks retreat as investors snub slower inflation**\n   - The local stock market tumbled despite the country’s inflation easing in November, as macroeconomic concerns continued to weigh on sentiment.\n   - 来源：Philstar Business（12-05 00:00） | 情绪：中性 | 主体：通胀/PSA宏观 | [原文](https://www.philstar.com/business/2026/12/05/2574639/stocks-retreat-investors-snub-slower-inflation)\n\n## 4. 政治人事、反腐与治理（5 条）\n\n1. **Philippine Vice President Duterte takes the stand in impeachment trial** [高冲击候选]\n   - 【政治人事、反腐与治理】来自 Reuters 的定向监测线索：涉及 马科斯/杜特尔特政局，具备潜在外生冲击/事件研究关注价值，点击可直达原文核查细节。\n   - 来源：Reuters（12-05 04:48） | 情绪：中性 | 主体：马科斯/杜特尔特政局 | [原文](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Sd01KWUZxLV80U3hYTkNTY2V3ODBEN0NnRVdWeGIwTGE4eUlIY1NYMUhTbFJWQUExbG5MMUpHaVFfTlhhNHZHZVZrWnhaWTU2aTJpWmlia2RGcEpsbFJRMFROYmhjZGc?oc=5)\n\n2. **Philippines VP Sara Duterte Faces Allegations Of Unexplained Wealth In Impeachment…**\n   - 【政治人事、反腐与治理】来自 BusinessToday Malaysia 的定向监测线索：涉及 马科斯/杜特尔特政局，点击可直达原文核查细节。\n   - 来源：BusinessToday Malaysia（12-05 11:12） | 情绪：中性 | 主体：马科斯/杜特尔特政局 | [原文](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQlVFOGJXTWEtaUJvOFNaQTloQzZhWVFCNjUzNllVbG5fNG10SXR2NFd5TFdaclJ2SG1pRlBxOXJxMHg2V0MzR3c1NXdhZ25TenFXdHU1QXRsUGpvbDZVVW1TYTNLc0dJcVlqZnFnM3BaMFVhYkVCWHVLWDh6WjZMVlVSNjZjSkxwS3M1ZjFjZjkwOWJSalJzYkFnSldxU19WdHpjeVRmNWZWQ3BkU2gtTk1yX1FMVERjMVowOEJMOEZjYWlvYlV4TmppY0xhdFBs?oc=5)\n\n3. **VP Sara Duterte denies ownership of bank accounts linked to father…**\n   - 【政治人事、反腐与治理】来自 Philippine Canadian Inquirer 的定向监测线索：涉及 马科斯/杜特尔特政局，点击可直达原文核查细节。\n   - 来源：Philippine Canadian Inquirer（12-05 19:50） | 情绪：中性 | 主体：马科斯/杜特尔特政局 | [原文](https://news.google.com/rss/articles/CBMiywFBVV95cUxQdFJJQnNWcXJfcTdlNWZVWW50OG8tbGFQVEM2YkRuQldram1Sdml4eXJhTWhSQXdIa01XaE10ZXZtVjF1WllISDBlVmNfY3UtX0hCaG1xY2NOZi1uVkhMNmotclJLMU4tQmFPWGdHY3VfQk1CUTBWVlRfTmhKWXVHWHA4c2p0UWVSNFJMM3dIN1ZreGQwcDhfR3MyeXdlMW55OWFBQ3pjX0tLT1lCUURGVUhpSmhPWWoxNGNoTWZ1S0c1MUdjT0VRZ2ExOA?oc=5)\n\n4. **From Our Own Correspondent | Duterte stands trial for crimes against humanity**\n   - 【政治人事、反腐与治理】来自 BBC 的定向监测线索：涉及 马科斯/杜特尔特政局，点击可直达原文核查细节。\n   - 来源：BBC（12-05 19:15） | 情绪：中性 | 主体：马科斯/杜特尔特政局 | [原文](https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxLWh2dTBZeldHZHFoTl9pWTFvQXd5ak5TWHRSUGs3a0FIaUs0ekNfazBoTDJtWXEya0V3NlRyRk9yNnNzV0w0NF81V0pCRGhK?oc=5)\n\n5. **MANILA, Philippines — President Ferdinand Marcos Jr. said he wants Filipino children to…**\n   - 【政治人事、反腐与治理】来自 LinkedIn 的定向监测线索：涉及 马科斯/杜特尔特政局，点击可直达原文核查细节。\n   - 来源：LinkedIn（12-05 17:22） | 情绪：中性 | 主体：马科斯/杜特尔特政局 | [原文](https://news.google.com/rss/articles/CBMivAFBVV95cUxPWFlmWVRPZFRQQjF4Z3lSSE1Kcy05eUJ3Rmt5NVVMVWhSWkQwMWhnXy1hUTNkZ2ltVzdMVWZVRXNmODA0SkY4Rmd0U09XSk5QbEE3Q0V4VHN3Yy0yWWhnYTdIeks0WkhiRW1WNXdxd2wzQ24wVjkzS0hzR056LUptVUsxU3dJWFZSZHF4bHIyNlBueVlnemxmSjg0YnJLZ215X1NFT3JLYjdmSUJRUzFBMThIeDFnNDVXaks4dQ?oc=5)\n\n## 5. 公司信用、银行坏账与治理（4 条）\n\n1. **TSMC to invest additional $100 billion in US**\n   - 【公司信用、银行坏账与治理】来自 Reuters 的定向监测线索：涉及 财团龙头(Ayala/SM/SMC)，点击可直达原文核查细节。\n   - 来源：Reuters（12-05 04:23） | 情绪：中性 | 主体：财团龙头(Ayala/SM/SMC) | [原文](https://news.google.com/rss/articles/CBMilwFBVV95cUxNd2tVOWJFaFo3dXNkSG01SlI2YzhFRHR2WGdiVl8xWUN1NHRZTXQ4MGpzcW1mOXFxbVVINGR5T0g1WW5yalFkS29rQjN0ejBPeWtWUERtVWhLOGlEOC0tVkxERlpiZzRneHpvS0doeWFGVFJVTi1IclBOOUxySVg4c0FJODF1ZTZLcXBucDJhd2JWZ0kyWS1j?oc=5)\n\n2. **DA tightens guard vs food safety violators**\n   - MANILA, Philippines — Government agencies would spare no one in their crackdown against people who compromise food safety…\n   - 来源：Inquirer Business（12-05 10:14） | 情绪：偏空 | [原文](https://business.inquirer.net/624158/da-tightens-guard-vs-food-safety-violators)\n\n3. **Ayala earmarks P5B more for ALI share purchases**\n   - MANILA, Philippines — Ayala Corp. has allocated an additional P5 billion to purchase shares of its property subsidiary Ayala Land Inc…\n   - 来源：Inquirer Business（12-05 10:12） | 情绪：偏多 | 主体：财团龙头(Ayala/SM/SMC) | [原文](https://business.inquirer.net/624157/ayala-earmarks-p5b-more-for-ali-share-purchases)\n\n4. **Hotel101 starts work on 675-room Melbourne hotel**\n   - MANILA, Philippines — DoubleDragon Corp.’s hospitality unit has begun construction on a 675-room hotel in Melbourne, Australia…\n   - 来源：Inquirer Business（12-05 10:10） | 情绪：偏多 | [原文](https://business.inquirer.net/624160/hotel101-starts-work-on-675-room-melbourne-hotel)\n";
+    const EVENTS_CSV = "country_code,country_zh,country_en,event_date,published_at_cn,category_code,category_label,shock_level,policy_flag,sentiment,sentiment_score,importance,entities,title,summary,source_name,lang,url,processed_mode\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 20:32:44,political_gov,政治人事、反腐与治理,medium,0,neutral,0.0,4,马科斯/杜特尔特政局,GMA News. . Vice President Sara Duterte on Friday stood firm that there should be 16…,【政治人事、反腐与治理】来自 Facebook 的定向监测线索：涉及 马科斯/杜特尔特政局，点击可直达原文核查细节。,Facebook,en,https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaUR4aThUY29WSWNRWmpNb2NXUnVLcWdzbjdXaTlmNFZiYmh0Yl9NbDZ3WmlIRlkwNnNPeE9xR05QVTh2R0Z6LWJ3VW5JdmxIU1NsZG9GVzNpZ1lWNjB1cjVVa2lnTDhiSEQxR1FBVkg3cjVEdUx0NUg2aDhhaU8tV2JFSlNwSlE1SHE0LVBtQVVYdk9XRmFtcFFUMGg0VWRuOEJVb1U4eU9JTFJERlV1Q1NUNVRxS2lhUF9HOWVjTE9JcFRTeW1XbUt0NmFEUUg2TGthWA?oc=5,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 19:50:35,political_gov,政治人事、反腐与治理,low,0,neutral,0.0,3,马科斯/杜特尔特政局,VP Sara Duterte denies ownership of bank accounts linked to father…,【政治人事、反腐与治理】来自 Philippine Canadian Inquirer 的定向监测线索：涉及 马科斯/杜特尔特政局，点击可直达原文核查细节。,Philippine Canadian Inquirer,en,https://news.google.com/rss/articles/CBMiywFBVV95cUxQdFJJQnNWcXJfcTdlNWZVWW50OG8tbGFQVEM2YkRuQldram1Sdml4eXJhTWhSQXdIa01XaE10ZXZtVjF1WllISDBlVmNfY3UtX0hCaG1xY2NOZi1uVkhMNmotclJLMU4tQmFPWGdHY3VfQk1CUTBWVlRfTmhKWXVHWHA4c2p0UWVSNFJMM3dIN1ZreGQwcDhfR3MyeXdlMW55OWFBQ3pjX0tLT1lCUURGVUhpSmhPWWoxNGNoTWZ1S0c1MUdjT0VRZ2ExOA?oc=5,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 19:48:18,policy_reg,制度改革与金融监管,high,1,neutral,0.0,5,BSP/菲律宾央行; 通胀/PSA宏观,菲律宾央行今年仍不排除加息 行长:视通胀走势而定,【制度改革与金融监管】来自 KLSE Screener 的定向监测线索：涉及 BSP/菲律宾央行 / 通胀/PSA宏观，具备潜在外生冲击/事件研究关注价值，点击可直达原文核查细节。,KLSE Screener,zh,https://news.google.com/rss/articles/CBMi6gJBVV95cUxOZnpkVXU4c0wxX0oyN2U4RDZReEJTWUZrWU5YcWVYQWRrWXpNQ003bzZ3bWJmWDMydUsxSktLcDJJdVN1VmpCRlBaUUhYNDBwMm9DQXF3LXkyYUVrU1A3Z05ibjhDMEZIT2JLWElHQTlFOGNSUTRaMWpBR01JRFBZUExvNU1VRlhSWVhmWFNxaUZGTVNIaWZQd1lkVm56RU1DbTc3WWhfRWRpTkVTWWFLanBnT21abmtQNTdHZl9QYkhhYjhreE9JVGxJdDNIN3Npa1JMN3FRTEI2RS0yLTRiRDI0a0RPajl5VmNrX0JFRFRMb1ZSTW9hczZ3bWN4bjVrd1BDNjRGTER3WFRYTmR4cXRVb2tONW8tRUV3SGlIS3hmRmR0d29kRTQtQWdtUXFuSHdmdTdITjNFenctRElFZTFqa1hHb3o5VDlGc3FWODBjX01DN0NRYUgtUFBPYm1YSnFlZWNXWWRqdw?oc=5,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 19:27:48,policy_reg,制度改革与金融监管,high,1,neutral,0.0,5,,Philippine central bank chief says another rate hike still possible this year,【制度改革与金融监管】来自 联合早报 的定向监测线索：具备潜在外生冲击/事件研究关注价值，点击可直达原文核查细节。,联合早报,en,https://news.google.com/rss/articles/CBMirwFBVV95cUxNb0M2aVhCUmJnNTg0eW9IbDFEbjNTNDNPLUtvci1mOG9GX0Q0Y29vUWVFT3czY1NSVjNidHlicURIY2NMeTF2MUlGZmx5alp1NjRjaUNKQmVlRW5OSDkwTmtaY0VNUEdxUFZhUWtkeTdaN3hJN3MySjE2VFpIMlRZSVRkVGZHTTlQbHhGV092Qm9rbmpDSzMxZ01UWEtIS2VobmZtaFJqOHBqM2VibUtz?oc=5,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 19:15:38,political_gov,政治人事、反腐与治理,low,0,neutral,0.0,3,马科斯/杜特尔特政局,From Our Own Correspondent | Duterte stands trial for crimes against humanity,【政治人事、反腐与治理】来自 BBC 的定向监测线索：涉及 马科斯/杜特尔特政局，点击可直达原文核查细节。,BBC,en,https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxLWh2dTBZeldHZHFoTl9pWTFvQXd5ak5TWHRSUGs3a0FIaUs0ekNfazBoTDJtWXEya0V3NlRyRk9yNnNzV0w0NF81V0pCRGhK?oc=5,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 19:07:17,policy_reg,制度改革与金融监管,high,1,neutral,0.0,5,BSP/菲律宾央行,菲央行行长称今年仍可能再加息,【制度改革与金融监管】来自 联合早报 的定向监测线索：涉及 BSP/菲律宾央行，具备潜在外生冲击/事件研究关注价值，点击可直达原文核查细节。,联合早报,zh,https://news.google.com/rss/articles/CBMihAFBVV95cUxNUEc0RFdjalM2Z0U2UzVUaGNFeGJjdVlmVU9PM0ZRWTItSnRuV0M2SUF5c2FkOUx3Wk9TYjlEMDQ2QThtTWV6ZnJGaGw0bF9RRmJ5bmtKcGZ2WVIwbjdQN0FRb2NhbkZfY1k0M3VBSEVyLXFrRXJia29oeGxad2JvTkhOUU4?oc=5,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 17:58:24,political_gov,政治人事、反腐与治理,low,0,neutral,0.0,3,马科斯/杜特尔特政局; 三大行(BDO/BPI/Metrobank),WATCH: Vice President Sara Duterte denies owning two Bank of the Philippine Islands or…,【政治人事、反腐与治理】来自 Facebook 的定向监测线索：涉及 马科斯/杜特尔特政局 / 三大行(BDO/BPI/Metrobank)，点击可直达原文核查细节。,Facebook,en,https://news.google.com/rss/articles/CBMi2wFBVV95cUxQX20ya1VKb0g1aEVqY0lTOHNPeGdJX3UybllBYnN1LUtjM1o5cUhOdDNXMHlDN3lYX2Z2ZEZqOTh3WXVpdTNuelR2R0NwSGpoSk41eWlEcHZzMnk0UWJoNkl6UmxGZkdPMy1fOUtscEVQRVNXTFlMbXhQOFROU29QcEh6ZUJQbmlseXJyc08weXN1S1Z1eHdSVjJDYlh5bjJVWk1pLWROclppaWFyR1VsTTNwRWpFNFFVazFPMGE0MWUzY2F5NlJrakJVQkpDRFhKT0FZTjlXalFKMkU?oc=5,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 17:45:02,policy_reg,制度改革与金融监管,high,1,neutral,0.0,5,,Philippines Central Bank Says May Raise Benchmark Rate Further,【制度改革与金融监管】来自 Bloomberg 的定向监测线索：具备潜在外生冲击/事件研究关注价值，点击可直达原文核查细节。,Bloomberg,en,https://news.google.com/rss/articles/CBMiswFBVV95cUxOMHVXVEZIcTJXaVJ2UkhxUHNidFMwVktPM1ZmdGVkb2JzSmRGTzlGd0RZVVJZWUhpVVBwUG82QUswdnRkZWpac0VoLVJ1UGZDekVPakpnTGtqOGxNMmhCaTlqTUt0WWZqakFpMGowRDVYSVlxMDAtQi1vMG9SNXVwM21CcktZMWtSclg1WDdRQzZQSXA0b19fMHhXNkpmU0NNRUk3LXFFWENucTJnU2ZUY2g3UQ?oc=5,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 17:22:09,political_gov,政治人事、反腐与治理,low,0,neutral,0.0,3,马科斯/杜特尔特政局,\"MANILA, Philippines — President Ferdinand Marcos Jr. said he wants Filipino children to…\",【政治人事、反腐与治理】来自 LinkedIn 的定向监测线索：涉及 马科斯/杜特尔特政局，点击可直达原文核查细节。,LinkedIn,en,https://news.google.com/rss/articles/CBMivAFBVV95cUxPWFlmWVRPZFRQQjF4Z3lSSE1Kcy05eUJ3Rmt5NVVMVWhSWkQwMWhnXy1hUTNkZ2ltVzdMVWZVRXNmODA0SkY4Rmd0U09XSk5QbEE3Q0V4VHN3Yy0yWWhnYTdIeks0WkhiRW1WNXdxd2wzQ24wVjkzS0hzR056LUptVUsxU3dJWFZSZHF4bHIyNlBueVlnemxmSjg0YnJLZ215X1NFT3JLYjdmSUJRUzFBMThIeDFnNDVXaks4dQ?oc=5,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 17:12:11,macro_market,宏观数据与市场分割信号,low,0,negative,-0.55,3,通胀/PSA宏观,菲律宾11月通胀率回落至7.4% 燃油及食品价格涨幅放缓,【宏观数据与市场分割信号】来自 中国新闻网 的定向监测线索：涉及 通胀/PSA宏观，点击可直达原文核查细节。,中国新闻网,zh,https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Id05FSUlyMmx1czZ5ZU1vRDhiSmVRQXdWN3RwOHhobWtxS2p5aVlZYjlGdDdHVEVaVVRwTTFQSlpPZEZzVm1SUl9fZ0t4MXFnY1JMYlVWcXQ5MHVSLVhrZWIzQkExMldm?oc=5,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 17:08:16,corp_credit,公司信用、银行坏账与治理,low,0,positive,0.55,3,,Aggreko Expands Laguna Facility to Power Philippines' Growing Energy Needs,【公司信用、银行坏账与治理】来自 The Asian Banker 的定向监测线索：点击可直达原文核查细节。,The Asian Banker,en,https://news.google.com/rss/articles/CBMiqgFBVV95cUxONzdWbFhFWDAtQUtkd3dibU1fM3dtQXQ5UTMwcmtHbVkyMUdJZ1JpWFRKeGVrazBLU2dKelJPNHgzcndON0F2c0RocnBpTWUwWU8tV1lKT2FVRnpwTWM5MUNBc3g1eVdxT1hzQnJGTkJsUE1JYnZKSndjbmliNzVlVjAyVFlPbnNEdVh3dkNhb2ZrbGwxOGl3Y3Y2a2ZlQVV5MU4wWEthdU16dw?oc=5,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 16:51:11,policy_reg,制度改革与金融监管,medium,1,neutral,0.0,4,BSP/菲律宾央行; 通胀/PSA宏观,菲律宾央行行长：我们日益关注影响货币政策的核心通胀。,【制度改革与金融监管】来自 新浪网 的定向监测线索：涉及 BSP/菲律宾央行 / 通胀/PSA宏观，点击可直达原文核查细节。,新浪网,zh,https://news.google.com/rss/articles/CBMiT0FVX3lxTFBUWUh3UjhhT1RBZG9VN0NjTVVzekZodWdRRWppQzFVMXlydU8yS0QwRTlqQ29tYUp2SHN4OTFxZGMtY2tab19CaHVQSWFJbGs?oc=5,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 16:45:20,political_gov,政治人事、反腐与治理,low,0,neutral,0.0,3,马科斯/杜特尔特政局,Here is what you can expect from the fifth day of former president Rodrigo Duterte's…,【政治人事、反腐与治理】来自 Facebook 的定向监测线索：涉及 马科斯/杜特尔特政局，点击可直达原文核查细节。,Facebook,en,https://news.google.com/rss/articles/CBMi1wFBVV95cUxQa096VTlhNnF6WEJGTXBpam5QcWFybG1HWDIyT1VXMFpHcUdjVUdEaFJfZWJlWTUxekl5NFJ4RV9aNkZzM3VvS2VTOHR6THVZd2p1Wmo3dUtPQktsM0tnbndaTjg4OHhONkRoSHc2VW9IeUNMSHFCSko5MzcySi1NdV9fM2tSUlh4ZW4ycTNodXp2aXRqa3RkMnZSRTFUeWNBaTJrbTRLdnNHbFM3cTcxd3dxN3k5R2JmdlhyaDF2VXl5eE16YjAzc19ubDRjdDN0S0pTandyYw?oc=5,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 16:44:55,policy_reg,制度改革与金融监管,medium,1,neutral,0.0,4,BSP/菲律宾央行; 通胀/PSA宏观,菲律宾央行行长雷莫洛纳：此轮通胀预期锚定情况更好。,【制度改革与金融监管】来自 新浪网 的定向监测线索：涉及 BSP/菲律宾央行 / 通胀/PSA宏观，点击可直达原文核查细节。,新浪网,zh,https://news.google.com/rss/articles/CBMiT0FVX3lxTE8zSmFQajBpdl8xQTVfWVlZbENaei1nX2t4OWJVUjRzemtuZlBNd2M5VUNsRWZLQllFaWhheTFNYl9uc1hfLXUwR29OYUZ2UjQ?oc=5,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 16:24:20,macro_market,宏观数据与市场分割信号,low,0,neutral,0.0,3,比索/PHP; 马科斯/杜特尔特政局,菲律宾副总统硬扛11小时对峙！杜特尔特全家输不起，8.17亿比索资产说不清…,【宏观数据与市场分割信号】来自 Sohu 的定向监测线索：涉及 比索/PHP / 马科斯/杜特尔特政局，点击可直达原文核查细节。,Sohu,zh,https://news.google.com/rss/articles/CBMijAFBVV95cUxOSU1oU0JaTEJYeVBTZGFFUGlyVDVnTy1EQ19xWktLclRFQkhJQm1aTTQwelVkWEJXQzB1Nm9odzZRZktfSEFIRC14cVZQNzBpY1hwUkoxQXhrSEw0ZVpKZG5uR2Q5VVE2RERKc2hVSjhYbWU5NVh1Nng4bkg3S2JOaHBwZ2Z6UDF3aV9rWA?oc=5,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 16:20:21,macro_market,宏观数据与市场分割信号,low,0,neutral,0.0,3,,菲律宾向SpaceX招手：来我们这儿发射火箭,【宏观数据与市场分割信号】来自 凤凰网 的定向监测线索：点击可直达原文核查细节。,凤凰网,zh,https://news.google.com/rss/articles/CBMiTEFVX3lxTFBLaFZaVUZpX2F6ZTRwM1hRUFNoRW1PT2pXdTNtY2NCTng2WWZlVjhWZ2tUSzNVczg0MGNVUFVhUWtqYlZNMUdkeGFuNXA?oc=5,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 15:39:48,corp_credit,公司信用、银行坏账与治理,low,0,neutral,0.0,3,三大行(BDO/BPI/Metrobank),BPI book Building A Better Philippines joins National Library collection,【公司信用、银行坏账与治理】来自 The Manila Times 的定向监测线索：涉及 三大行(BDO/BPI/Metrobank)，点击可直达原文核查细节。,The Manila Times,en,https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZDlwSzMyVkZyMDl4emxUM2dKeGVINU9yWmF0d29DM0gzWWgwU2wxTXNPUGprR2I5U2FVcmxHeHNMOWdHQ21mT0lhT1JORE80cW5vRmxmdFYtZW92SHFHVFMzcmh0eEd0a2FHVHVjcEdiYTlweG92TkNzeWpFWmN5QjVvZU0xU3QzWWx3VTNuVG1wMjRnd3l2WkdHQ0RKOWZEZ1h1UEdLQVFLbHZSVzhkbmp0ejNpMmt1X09iUFJFYmxsdmh5bjhINld4ZXpLV25Od3VRTDRSVdIB1wFBVV95cUxOZDlwSzMyVkZyMDl4emxUM2dKeGVINU9yWmF0d29DM0gzWWgwU2wxTXNPUGprR2I5U2FVcmxHeHNMOWdHQ21mT0lhT1JORE80cW5vRmxmdFYtZW92SHFHVFMzcmh0eEd0a2FHVHVjcEdiYTlweG92TkNzeWpFWmN5QjVvZU0xU3QzWWx3VTNuVG1wMjRnd3l2WkdHQ0RKOWZEZ1h1UEdLQVFLbHZSVzhkbmp0ejNpMmt1X09iUFJFYmxsdmh5bjhINld4ZXpLV25Od3VRTDRSVQ?oc=5,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 14:54:49,political_gov,政治人事、反腐与治理,medium,0,neutral,0.0,4,马科斯/杜特尔特政局,Philippine vice president testifies in her impeachment trial on charge of having…,【政治人事、反腐与治理】来自 WRAL 的定向监测线索：涉及 马科斯/杜特尔特政局，点击可直达原文核查细节。,WRAL,en,https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbkQtUko1ZGNFcXlKeUdlUmR4SmdTOUVndEVsMm1KR1FNY0thaXNMX3Z3cG1oR0ttNVQyQ0ZPVEFybmJIWjlBQWltWER0NVpzX1ZEMmlwVXZlSVpIMXExQlhuUU1EZGpsQ0FLOHBFTm13Q3hBZlJfdDlfeUpQZ2FENEJheEtTR0NuS200M015MUc4YURXM2g2R193NGp3anpWTi1Za2pkaTJWU3FkZE5DUWQ3U045dW02S01fY2o2V1Z0WHVLRmtlZEJraHVnLU9h?oc=5,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 14:38:43,macro_market,宏观数据与市场分割信号,low,0,positive,0.55,3,,Holiday Inn and Suites Batangas Limapark expands capacity,Holiday Inn and Suites Batangas Limapark is expanding its room capacity with the addition of a 90-room tower wing.,GMA News Money,en,https://www.gmanetwork.com/news/money/companies/1011757/holiday-inn-and-suites-batangas-limpark-expands-capacity/story/,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 13:28:00,political_gov,政治人事、反腐与治理,low,0,neutral,0.0,3,马科斯/杜特尔特政局,\"Palace to Sara Duterte: Refute wealth allegations, not seek sympathy\",【政治人事、反腐与治理】来自 Inquirer.net 的定向监测线索：涉及 马科斯/杜特尔特政局，点击可直达原文核查细节。,Inquirer.net,en,https://news.google.com/rss/articles/CBMipwFBVV95cUxOT1RraXNCWmJiMXk3Qk1MMS1mdWdIeEZxY2NOMFlCQlNvRTZhUVlSWGRSNzl5NklkYWhRYkxVU2kyX1lEQ0lFSjJZSThPUzNqMkNmOXhKMEhLV3AxNWlocFdObWkxMjVXSlllUy13Rmo5eUVodUxKb25yT1pKdENiUVQ3czhnY09aZTlZV2R6RmQ5dGd3djloQ1BPOC1iZ3RuaFF3MUhjMNIBrAFBVV95cUxNbGxCeWdCcVZlcGRKNzV6MlpYUkhzMTVpUWs3ZVJha1BIZXA2YkRvSTltQzZITGxBbkk4eS1XZzBSRjJQdWhiZEhUSWFDSVh4dEJPLXZkZUhFdVN5eWZJRVhobWxDMF9nWGwtSHdDV2Z2RHFOVjN4S09DN0ZRZjA5Rncyd0c0NWlvR2FoNkNnaU9KWUFfVFZZUnVHakVUVkZYTHZEYW1Md0ZyanZk?oc=5,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 11:48:49,political_gov,政治人事、反腐与治理,low,0,neutral,0.0,3,,菲律宾副总统莎拉出席弹劾审判 案件拟于12月17日表决,【政治人事、反腐与治理】来自 东盟头条 的定向监测线索：点击可直达原文核查细节。,东盟头条,zh,https://news.google.com/rss/articles/CBMiS0FVX3lxTE1YNEVqbG1BV29waVF6ODA0bkRBYlZhYXFpeGR4VXVhWVV0TkR6eWdnRnlvSDVHUVNGR2IwdEJDek02Uld2eXNGaWduOA?oc=5,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 11:22:20,political_gov,政治人事、反腐与治理,low,0,neutral,0.0,3,马科斯/杜特尔特政局,P19.95 trillion FIRST PERSON - Alex Magno Far from being meaningless numbers floating…,【政治人事、反腐与治理】来自 Facebook 的定向监测线索：涉及 马科斯/杜特尔特政局，点击可直达原文核查细节。,Facebook,en,https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUmoxSDllRUNab0xYLTBPZ2U1S3dSTWMyOGtkMW9qWGMtQmM4NWppYzlVLW9rbldmbl9mOVZkSE1YZjlzb21EbkJJaE03N2VrUmFHalYzUW9PcTdEV1BYTW5EMDZVQmUwSVhSWGVWNjU2WXozOVpSOTMzM3VJMjFXU2pTWlVuQW8tYjREWVhQYjZiQ1RDOGNYUXFZZHNzVmZSamFQVHNFb3p3VnlrM2VNVWdCaTJucW9FSWZnZWR1SjEwaTR0UV9ldGxrdmlpNTlwSEMtSFNTRk91azlaelE?oc=5,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 11:12:57,political_gov,政治人事、反腐与治理,medium,0,neutral,0.0,4,马科斯/杜特尔特政局,Philippines VP Sara Duterte Faces Allegations Of Unexplained Wealth In Impeachment…,【政治人事、反腐与治理】来自 BusinessToday Malaysia 的定向监测线索：涉及 马科斯/杜特尔特政局，点击可直达原文核查细节。,BusinessToday Malaysia,en,https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQlVFOGJXTWEtaUJvOFNaQTloQzZhWVFCNjUzNllVbG5fNG10SXR2NFd5TFdaclJ2SG1pRlBxOXJxMHg2V0MzR3c1NXdhZ25TenFXdHU1QXRsUGpvbDZVVW1TYTNLc0dJcVlqZnFnM3BaMFVhYkVCWHVLWDh6WjZMVlVSNjZjSkxwS3M1ZjFjZjkwOWJSalJzYkFnSldxU19WdHpjeVRmNWZWQ3BkU2gtTk1yX1FMVERjMVowOEJMOEZjYWlvYlV4TmppY0xhdFBs?oc=5,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 11:00:00,policy_reg,制度改革与金融监管,low,1,neutral,0.0,3,,\"Warren Buffett, titan of the investment world, taught the power of patience in markets\",\"Buffett was a folk philosopher of the market, a teacher, and a paradox — a man who became the world’s most successful investor by championing…\",Rappler Business,en,https://www.rappler.com/people/obituary/warren-buffett-profile/,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 10:59:13,political_gov,政治人事、反腐与治理,low,0,neutral,0.0,3,马科斯/杜特尔特政局,\"Sara Duterte rests defense, Senate prepares for verdict — Dateline Philippines\",【政治人事、反腐与治理】来自 Asian Journal News 的定向监测线索：涉及 马科斯/杜特尔特政局，点击可直达原文核查细节。,Asian Journal News,en,https://news.google.com/rss/articles/CBMilwFBVV95cUxQRVBLcVZfdEdDa3hUOWJmSlZFc1R2QmlSN2pjS296Ukw0aEJKM05CY3h1dWc1NklSZHR6ZDlXME4tQVhqQU5RNGZSd3Y2UHpicFJWUWpJY3Q4MUFSLXJqTVpBdDdIdzNxR3BmbHJwUUhMdmk3dlpoYzdfY1k4b2VoWGpaaE5pd2ZsNEJRa2ZPSGRUalluQXNz?oc=5,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 10:50:44,political_gov,政治人事、反腐与治理,low,0,neutral,0.0,3,马科斯/杜特尔特政局,菲律宾副总统莎拉·杜特尔特首次出席弹劾审理,【政治人事、反腐与治理】来自 新浪网 的定向监测线索：涉及 马科斯/杜特尔特政局，点击可直达原文核查细节。,新浪网,zh,https://news.google.com/rss/articles/CBMiggFBVV95cUxNalJwcFltb1NxMnBua1ZlS3lCV1RYdEFHcVVwdW4wYVBEdUQwTmxrbk0ydllmOW9ROGJBOGIwMHFCaVpmQ1RLYTF1VlRMUkxmblhWU0llN2VHZFRVMmJxUzVwT1RhamJJTGxUWmRLZzY0VXJYbGZiVGZ6VGR1UWI1SURB?oc=5,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 10:28:15,political_gov,政治人事、反腐与治理,low,0,neutral,0.0,3,,ICC hears testimony linking ex-Philippines president to death squads,【政治人事、反腐与治理】来自 Al Jazeera 的定向监测线索：点击可直达原文核查细节。,Al Jazeera,en,https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaFB5dmpEb3lfZUZIXzRWZ2FCcXh2T3F3eTNSeGY0a194cko3ck5SZ1hQUExyNjdfdlM5djNFR1ZleWhabzNUd1NjOFAyUzBqQVVqM09UbXJkUVlpYVVXYUNPNkd5Y2E1MGhzWUl5ajlNcld3MmllZC1SbzdlV3BUQVBQZTJfUTJVTlNRd1BuV1RPeFBpdVN0dWFkOHdxdmlvVHdLQzU0N1pxUWZSZ3JPaXM2ZWNrWnpDYjc00gHAAUFVX3lxTFBHOHZ5VE1uMkFPbEVhRUVvUE1JSnRuTDBJMzM4eDY0Z09Ia0J0ZnJ5LVZoZnpUY0V0UG92UE5odE1VMU81TG94TXVKS2I2dnVRMEh0cmV5a0dOOTVTMk9RSkFnQVo2eEdIdkQyZndDekJPYW1wNk0zR2I1N25QdktzVTNvdktWVHZSVEZKdC04NF96OVpseG42c0FpXy1zVDFmVGMydVlhbVFOWUVmT0VCTW92aUZFZkhVeUZ2OEFWTQ?oc=5,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 10:21:29,political_gov,政治人事、反腐与治理,medium,0,neutral,0.0,4,马科斯/杜特尔特政局,Philippine VP Sara Duterte denies unexplained wealth allegations in Senate impeachment…,【政治人事、反腐与治理】来自 China.org.cn 的定向监测线索：涉及 马科斯/杜特尔特政局，点击可直达原文核查细节。,China.org.cn,en,https://news.google.com/rss/articles/CBMiakFVX3lxTE1UaHkzdVFlQkNzUzdpVUpKdktfT1pKS05PZEtuZkZMS1Zaek9iRE5hZExfdGdwRGlnUTlwMWp0NVhpQlM2ZEVJbnVhRHdlYzJFa1J3SnNORWN3aExCQ1VzWGUyeUxNVTh0RHc?oc=5,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 10:18:00,policy_reg,制度改革与金融监管,high,1,neutral,0.0,5,BSP/菲律宾央行; 通胀/PSA宏观,\"As inflation cooled in November, BSP seen to turn less hawkish\",\"MANILA, Philippines — Consumer price hikes slowed in November, ending two consecutive months of acceleration as transport and food costs rose at a…\",Inquirer Business,en,https://business.inquirer.net/624156/as-inflation-cooled-in-november-bsp-seen-to-turn-less-hawkish,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 10:16:00,macro_market,宏观数据与市场分割信号,low,0,neutral,0.0,3,通胀/PSA宏观,OECD cuts PH ’26 growth forecast to 2.5%,\"MANILA, Philippines — The Organization for Economic Cooperation and Development (OECD) has placed the Philippines among the region’s weakest…\",Inquirer Business,en,https://business.inquirer.net/624154/oecd-cuts-ph-26-growth-forecast-to-2-5,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 10:14:00,corp_credit,公司信用、银行坏账与治理,low,0,negative,-0.55,3,,DA tightens guard vs food safety violators,\"MANILA, Philippines — Government agencies would spare no one in their crackdown against people who compromise food safety…\",Inquirer Business,en,https://business.inquirer.net/624158/da-tightens-guard-vs-food-safety-violators,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 10:12:00,corp_credit,公司信用、银行坏账与治理,low,0,positive,0.55,3,财团龙头(Ayala/SM/SMC),Ayala earmarks P5B more for ALI share purchases,\"MANILA, Philippines — Ayala Corp. has allocated an additional P5 billion to purchase shares of its property subsidiary Ayala Land Inc…\",Inquirer Business,en,https://business.inquirer.net/624157/ayala-earmarks-p5b-more-for-ali-share-purchases,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 10:10:00,corp_credit,公司信用、银行坏账与治理,low,0,positive,0.55,3,,Hotel101 starts work on 675-room Melbourne hotel,\"MANILA, Philippines — DoubleDragon Corp.’s hospitality unit has begun construction on a 675-room hotel in Melbourne, Australia…\",Inquirer Business,en,https://business.inquirer.net/624160/hotel101-starts-work-on-675-room-melbourne-hotel,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 10:08:00,corp_credit,公司信用、银行坏账与治理,low,0,neutral,0.0,3,财团龙头(Ayala/SM/SMC),\"GCash adds former SEC chief, Ayala CFO to board\",\"MANILA, Philippines — Mynt Inc., the listed operator of GCash, has appointed former Securities and Exchange Commission Chair Teresita Herbosa and…\",Inquirer Business,en,https://business.inquirer.net/624155/gcash-adds-former-sec-chief-ayala-cfo-to-board,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 10:06:00,corp_credit,公司信用、银行坏账与治理,low,0,negative,-0.75,3,通胀/PSA宏观; 评级机构/外资,Philippine dollar bonds fail to price downside risks,\"MANILA, Philippines — CreditSights has issued an “Underperform” recommendation on Philippine sovereign dollar-denominated bonds…\",Inquirer Business,en,https://business.inquirer.net/624163/philippine-dollar-bonds-fail-to-price-downside-risks,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 10:04:00,corp_credit,公司信用、银行坏账与治理,low,0,positive,0.55,3,,Security Bank backs green energy with P400-B loans,\"MANILA, Philippines — Philippine financial institutions are expanding funding for local renewable energy projects, with Security Bank Corp…\",Inquirer Business,en,https://business.inquirer.net/624161/security-bank-backs-green-energy-with-p400-b-loans,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 10:02:00,trade_fdi,国际贸易、关税与供应链,low,1,positive,0.55,3,通胀/PSA宏观,PH retail sauce imports seen rising 3% yearly,\"MANILA, Philippines — Retail sauce imports in the Philippines are projected to grow by 3 percent annually through 2030…\",Inquirer Business,en,https://business.inquirer.net/624162/ph-retail-sauce-imports-seen-rising-3-yearly,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 10:00:00,corp_credit,公司信用、银行坏账与治理,low,0,neutral,0.0,3,,DEPDev readies infra report to spur 2027 recovery,\"The Department of Economy, Planning and Development (DepDev) is set to launch its Infrastructure Sector Situation Report…\",Inquirer Business,en,https://business.inquirer.net/624159/depdev-readies-infra-report-to-spur-2027-recovery,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 08:40:00,political_gov,政治人事、反腐与治理,low,0,neutral,0.0,3,比索/PHP; 马科斯/杜特尔特政局,首次出席弹劾听证会，菲律宾副总统莎拉·杜特尔特慨叹遭政治迫害…,【政治人事、反腐与治理】来自 Sohu 的定向监测线索：涉及 比索/PHP / 马科斯/杜特尔特政局，点击可直达原文核查细节。,Sohu,zh,https://news.google.com/rss/articles/CBMijAFBVV95cUxNem9zTXhTUm5fck55OG4zZHp4OGxhTUgyS3FWQ1RTeGwxZUFNc0JMc0tlVlhqRk5oamhGR3JxYnZEYmVxU0xaLWlfbHRCSzNWTUdOU1AxOEJMZF9rZTZtYXgxVTFMSWpYR1I4UFo3aDRMR0FMWlc1RVctYzI4Y0E2NHVXdE1OTDlhWnRDdw?oc=5,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 08:25:56,macro_market,宏观数据与市场分割信号,medium,0,neutral,0.0,4,三大行(BDO/BPI/Metrobank); 财团龙头(Ayala/SM/SMC); 通胀/PSA宏观,\"BUSINESS HEADLINES (Saturday, December 5, 2026) Subscribe to the paper:…\",【宏观数据与市场分割信号】来自 Facebook 的定向监测线索：涉及 三大行(BDO/BPI/Metrobank) / 财团龙头(Ayala/SM/SMC)，点击可直达原文核查细节。,Facebook,en,https://news.google.com/rss/articles/CBMi3AFBVV95cUxPV3MxQ2hTeF81REMwVFl2SjNHWm90am45N0xsVXFtS1BqWDRGYjB2eDh4VXBKOXRNQjdPQnl4TVVEUHdPTWgxNWdyYjVHeEhZQVJWQjNySmFBNHdCR1VSNlNKOVp6eUM0WjNVcWtKT3hFTUg1ejZ2d2U2QmgxTnA5MW5XS2VQQzdqMEdJRWEwbFNlakVjZ2VmbW5iaXNrakVmbGtacW8wWTZxaVdFdkNtWF81V21Obmo1d1Ffc1pSTko2Zlktd0hSOUE5d0RVcHBSNHpUU29tMUN4bFZs?oc=5,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 08:00:00,policy_reg,制度改革与金融监管,low,1,neutral,0.0,3,,[Vantage Point] Del Monte buys time: Who controls the cash?,\"With debt reprieve, Del Monte has bought more time, yet how much freedom it retains over the money keeping the entire group alive would be difficult…\",Rappler Business,en,https://www.rappler.com/voices/thought-leaders/vantage-point-del-monte-buys-time-who-controls-cash/,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 07:39:06,macro_market,宏观数据与市场分割信号,low,0,neutral,0.0,3,,菲律宾副总统莎拉首度出庭作证，慨叹遭政治迫害，斥马家恋权，“坐上去就不下来”,【宏观数据与市场分割信号】来自 凤凰网 的定向监测线索：点击可直达原文核查细节。,凤凰网,zh,https://news.google.com/rss/articles/CBMiTEFVX3lxTFBvOUx4S1l0ZG15eWZadHNXZzlrQnlfNFhhTUJWS3ZoSzl4VVE0RTk3OWpCX18xaTN6MVI4UHhWeWl4RElGOUttbk1CTWQ?oc=5,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 07:23:00,political_gov,政治人事、反腐与治理,low,0,neutral,0.0,3,马科斯/杜特尔特政局,Diokno: No supporting docs for Sara Duterte’s bank account claims,【政治人事、反腐与治理】来自 Cebu Daily News 的定向监测线索：涉及 马科斯/杜特尔特政局，点击可直达原文核查细节。,Cebu Daily News,en,https://news.google.com/rss/articles/CBMiqAFBVV95cUxQX0RzSDFHa2xPSGw5TElaTnpTVnRQRUd1M0QtTlN5bDl5OXlzcFFpdEZHQ3JxYi1KQ2ZNbDY5MmtPOVZYVXR2bVVRNEVoNmNobmtvQ1Z3bjY5TkN3MmlnZ3pDUFRZMUtOYkdZOHZvZVJkV1l6VFNsbG5fMkFESndpVkt0RkdHaS1HVHIxcHpvYTRWSzFfc3lOeHg3aGlVTDlFMnBUM3hRQk4?oc=5,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 06:38:00,trade_fdi,国际贸易、关税与供应链,low,1,neutral,0.0,3,,Dec. 24 deadline: Who gets 13th month pay in the Philippines — how much…,【国际贸易、关税与供应链】来自 Gulf News 的定向监测线索：点击可直达原文核查细节。,Gulf News,en,https://news.google.com/rss/articles/CBMi-gFBVV95cUxPU3A5a0toaTNib3hvblkyRjZMQmljelIza1BSOXhsc2U2N3B3anNKTW9YanJibzhKbzhtVXl3NzhKcG02VlM1TDVDLTVjY3J5OTdKd0ViQUpLY28tWk4wa0Z1Tmd6aTRlNjRCOWduSUNDaHJCREg2aHBRUHlESE9tLVdMeUVROThsNGRya3BHc0lGQWR0dGNHTGFDekpuUHg5VzFZZkc2OVFxTndINVU0NFR6Q204NHJwemNkeTVmRXE3S1NLd3dsSDBSUi1EdDJ4U29iaDV5cnFMb0dkMVk2c25zUUczWnhMeUwzVmRQcGE4VEYxek1TYmRn0gGPAkFVX3lxTFBlRU9yTG5GclhJUmwyTWVFNnV1V3NDZm1Ub0ppVzVoMDVRS291bThObndFLWI3QVROVElkUFFiNWlqeFZxcS1RdlpfOGVkWE90dHhSLWxIYy1IaGhNWEJPdGZsa2ZNV2V2WnFYRXVYZ29xd3FfcHNzRV84SDZ2Z0RNa0lFQWZ4cGRlTmtaV3B2bUpqOTJOVjdWNzhlMU1jV3NnUktxaUFXV2lxT2t5Zk1PSm9BU001LUs2SV9JUkM4RGhlNk1hUDJRRnJObHNDRXhZV3J6WEpGN0hSSzlvTm9aZUtacTZCMmowa1Izb2sxZWF4SFM4NDdkWXQtNHN4MklnWDhBNVU0Y3VHb284VlE?oc=5,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 04:48:45,political_gov,政治人事、反腐与治理,high,0,neutral,0.0,5,马科斯/杜特尔特政局,Philippine Vice President Duterte takes the stand in impeachment trial,【政治人事、反腐与治理】来自 Reuters 的定向监测线索：涉及 马科斯/杜特尔特政局，具备潜在外生冲击/事件研究关注价值，点击可直达原文核查细节。,Reuters,en,https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Sd01KWUZxLV80U3hYTkNTY2V3ODBEN0NnRVdWeGIwTGE4eUlIY1NYMUhTbFJWQUExbG5MMUpHaVFfTlhhNHZHZVZrWnhaWTU2aTJpWmlia2RGcEpsbFJRMFROYmhjZGc?oc=5,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 04:23:44,corp_credit,公司信用、银行坏账与治理,medium,0,neutral,0.0,4,财团龙头(Ayala/SM/SMC),TSMC to invest additional $100 billion in US,【公司信用、银行坏账与治理】来自 Reuters 的定向监测线索：涉及 财团龙头(Ayala/SM/SMC)，点击可直达原文核查细节。,Reuters,en,https://news.google.com/rss/articles/CBMilwFBVV95cUxNd2tVOWJFaFo3dXNkSG01SlI2YzhFRHR2WGdiVl8xWUN1NHRZTXQ4MGpzcW1mOXFxbVVINGR5T0g1WW5yalFkS29rQjN0ejBPeWtWUERtVWhLOGlEOC0tVkxERlpiZzRneHpvS0doeWFGVFJVTi1IclBOOUxySVg4c0FJODF1ZTZLcXBucDJhd2JWZ0kyWS1j?oc=5,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 04:22:12,political_gov,政治人事、反腐与治理,low,0,neutral,0.0,3,马科斯/杜特尔特政局,菲律宾副总统莎拉·杜特尔特出庭，否认与丈夫有8亿不明财产…,【政治人事、反腐与治理】来自 东方财富 的定向监测线索：涉及 马科斯/杜特尔特政局，点击可直达原文核查细节。,东方财富,zh,https://news.google.com/rss/articles/CBMiY0FVX3lxTE41LUVRX25KM3JWV0Ricl9fS2VtNGJSbThTUGtmRzBXbU5rSm56ZE1HTmYyOGZ1MlBkbkloYXVpZW1rdzRzSGI5dURqeTJhX1Q0cGVESDlVVlJ0TlJOYUpPdTRWTQ?oc=5,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 03:47:48,policy_reg,制度改革与金融监管,low,1,neutral,0.0,3,BSP/菲律宾央行,Philippines: Focus remains on BSP’s tightening trajectory – UOB,【制度改革与金融监管】来自 www.tmgm.com 的定向监测线索：涉及 BSP/菲律宾央行，点击可直达原文核查细节。,www.tmgm.com,en,https://news.google.com/rss/articles/CBMiuwFBVV95cUxORkNMTjBwSjRkdGpJMy1qTDh4TkhKR0xqTzRMWmoxZWMzQkU5ODVOdUNocnlYLUtkOVFTUk5hWDFkRzh6ZmFtSDZnbXBmb29wQm5waG1uSzQ4QW1rSFMwWlR3SC1RMzhxY2Y1czhGY2puZVFka0k1RWtETVQ0RHZRbFFXSkU3ZmFlVF9nbFhNU3hxWlNtSlQ1akRpdGRJUDJBZ2dvbzRnS3NNRDR5YVVucmwtVHFnQjVnTHdB?oc=5,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 03:13:46,policy_reg,制度改革与金融监管,medium,1,neutral,0.0,4,BSP/菲律宾央行,菲律宾：菲律宾央行收紧货币政策的路径仍是关注焦点——大华银行,【制度改革与金融监管】来自 www.tmgm.com 的定向监测线索：涉及 BSP/菲律宾央行，点击可直达原文核查细节。,www.tmgm.com,zh,https://news.google.com/rss/articles/CBMivgFBVV95cUxPeTA2eWJrNlhMckdESTctQjRFblcyVDRhb1VVWm9FbEIzNXB6TUc2Vlc3VXFXdXhOYXhhajJLaERXX0J2ZTVxRnp0OTBsbGlxRDA4VlV0M2dIZGpPQWtWaWxsM3ZRVDhpRzV0UmtRUEV6UTJQTF9xZjFyNGN1bEZSX2N6VkJkdDhDQ3BDMFoxemFhb21ncmVzU1R0X2R4amtRSzgwY1lKX2pnQWNQbUxfNmdwOXYxbFhRSnkyMHJn?oc=5,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 02:08:22,policy_reg,制度改革与金融监管,low,1,negative,-0.55,3,通胀/PSA宏观,Philippine inflation is easing as pump prices fall,【制度改革与金融监管】来自 ISI Markets 的定向监测线索：涉及 通胀/PSA宏观，点击可直达原文核查细节。,ISI Markets,en,https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNXZGcFhoemphNVJjSWhMWUMtWktiUlNUeWhqWmh2ZnU2MVRCaFRuT1JRRDgtNmNJenFvOVpfTXhZb1gyWWNjd1EtRzJLcU1pX1pLYUp4QkRCYndrZFFsdzdWOWtEaEp6ejhVeHdHbHJVOEdzNmR1MkpOaDRxeUNSZXMxSEpqbElHSkZZ?oc=5,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 01:09:24,corp_credit,公司信用、银行坏账与治理,low,0,positive,0.55,3,,\"7-Eleven hits 5,000-store milestone in Cebu\",\"MANILA, Philippines — Philippine Seven Corp. (PSC), the local operator of 7-Eleven stores, has expanded its network to 5,000 stores…\",Inquirer Business,en,https://business.inquirer.net/624133/7-eleven-hits-5000-store-milestone-in-cebu,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 00:50:49,macro_market,宏观数据与市场分割信号,low,0,neutral,0.0,3,PSE/菲律宾股市; 比索/PHP,\"Economic woes drag PSEi below 5,600\",\"MANILA, Philippines — Local stocks ended the week sharply lower as investors weighed a weaker economic outlook…\",Inquirer Business,en,https://business.inquirer.net/624123/economic-woes-drag-psei-below-5600,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 00:32:12,political_gov,政治人事、反腐与治理,low,0,neutral,0.0,3,马科斯/杜特尔特政局; 三大行(BDO/BPI/Metrobank),Rappler. . Sara Duterte distances finances from husband’s | The wRap Here are today’s…,【政治人事、反腐与治理】来自 Facebook 的定向监测线索：涉及 马科斯/杜特尔特政局 / 三大行(BDO/BPI/Metrobank)，点击可直达原文核查细节。,Facebook,en,https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTjQ1cURFNDRnSHd5YWVGcFN4WGdzQlEtU1FWVWk3dmY0QzZ3Y1UwbW5acWZVcTZ4ME5lNDZhUXdaR3EyR21MWEpOR3N4bW5Jem04aEYydThlLWlhTWE4dlQwbG5sbmFTXzVIY2Myc3o2V01CY3FKMmQ2UkhXOTdUTnlSTlVQSG9fMGRlRl9yVWNhMlVvNTVqTi15X2ptZFJEeDB4dFpSOGR5Q191dzVSRmgwZml5cnBRbWNIN1pKS3k2aGdQbFZGRXhwMWVsZ2FrS0lrNElMSmVYcVBk?oc=5,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 00:00:00,macro_market,宏观数据与市场分割信号,medium,0,neutral,0.0,4,,RHR’s Annalyn Yap receives Gold Award at the 29th Mabuhay Awards,\"Annalyn Yap, deputy general manager of Robinsons Hotels and Resorts (RHR), the hospitality arm of Robinsons Land Corp.…\",Philstar Business,en,https://www.philstar.com/business/2026/12/05/2574638/rhrs-annalyn-yap-receives-gold-award-29th-mabuhay-awards,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 00:00:00,trade_fdi,国际贸易、关税与供应链,low,1,neutral,0.0,3,,Maya launches mobile check deposit service,\"Digital lender Maya has launched a mobile check deposit service, allowing customers to deposit checks directly into their savings accounts without…\",Philstar Business,en,https://www.philstar.com/business/2026/12/05/2574626/maya-launches-mobile-check-deposit-service,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 00:00:00,trade_fdi,国际贸易、关税与供应链,low,1,positive,0.55,3,,\"US eyes bigger share of Philippines sauces, condiments market\",The United States is seeing expanded market access for its sauces and condiments in the Philippines…,Philstar Business,en,https://www.philstar.com/business/2026/12/05/2574627/us-eyes-bigger-share-philippines-sauces-condiments-market,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 00:00:00,trade_fdi,国际贸易、关税与供应链,low,1,neutral,0.0,3,,The butter cookie tin can,Blue Danish butter cookie tins were once a common feature in many Filipino homes.,Philstar Business,en,https://www.philstar.com/business/2026/12/05/2574628/butter-cookie-tin-can,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 00:00:00,trade_fdi,国际贸易、关税与供应链,low,1,neutral,0.0,3,,RLC reinforces safety standards across operations,Robinsons Land Corp. (RLC) has reinforced its commitment to integrate environmental responsibility…,Philstar Business,en,https://www.philstar.com/business/2026/12/05/2574630/rlc-reinforces-safety-standards-across-operations,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 00:00:00,corp_credit,公司信用、银行坏账与治理,low,0,positive,0.55,3,,PhilGuarantee loans hit P379 billion in 9 months,Philippine Guarantee Corp. (PhilGuarantee) has expanded its loan portfolio by 15.5 percent as of end-September…,Philstar Business,en,https://www.philstar.com/business/2026/12/05/2574631/philguarantee-loans-hit-p379-billion-9-months,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 00:00:00,trade_fdi,国际贸易、关税与供应链,low,1,positive,0.55,3,,Tubig Pilipinas gets SEC approval for P1.8 billion FOO,Tubig Pilipinas Holdings Inc. is nearing regulatory approvals for its up to P1.82- billion follow-on offering (FOO) as the company expands its water…,Philstar Business,en,https://www.philstar.com/business/2026/12/05/2574632/tubig-pilipinas-gets-sec-approval-p18-billion-foo,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 00:00:00,trade_fdi,国际贸易、关税与供应链,low,1,neutral,0.0,3,财团龙头(Ayala/SM/SMC),Beefbar coming to Ayala Triangle,yala Land Offices is bringing internationally renowned dining concept Beefbar to the Philippines.,Philstar Business,en,https://www.philstar.com/business/2026/12/05/2574633/beefbar-coming-ayala-triangle,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 00:00:00,corp_credit,公司信用、银行坏账与治理,low,0,positive,0.55,3,,Security Bank arranges P400 billion renewable energy financing,\"Security Bank Corp., through its investment banking arm, has mobilized nearly P400 billion in financing for renewable energy projects as the…\",Philstar Business,en,https://www.philstar.com/business/2026/12/05/2574634/security-bank-arranges-p400-billion-renewable-energy-financing,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 00:00:00,trade_fdi,国际贸易、关税与供应链,low,1,neutral,0.0,3,财团龙头(Ayala/SM/SMC),\"GCash strengthens board with Herbosa, Syquia appointments\",E-wallet giant GCash has added a former securities chief and a long-time Ayala Group executive to its boardroom…,Philstar Business,en,https://www.philstar.com/business/2026/12/05/2574635/gcash-strengthens-board-herbosa-syquia-appointments,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 00:00:00,corp_credit,公司信用、银行坏账与治理,low,0,positive,0.75,3,三大行(BDO/BPI/Metrobank),UnionBank to temper consumer loan growth,Union Bank of the Philippines is taking a more cautious approach to consumer lending in 2027 amid a challenging economic environment…,Philstar Business,en,https://www.philstar.com/business/2026/12/05/2574637/unionbank-temper-consumer-loan-growth,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 00:00:00,macro_market,宏观数据与市场分割信号,low,0,neutral,0.0,3,通胀/PSA宏观,Stocks retreat as investors snub slower inflation,\"The local stock market tumbled despite the country’s inflation easing in November, as macroeconomic concerns continued to weigh on sentiment.\",Philstar Business,en,https://www.philstar.com/business/2026/12/05/2574639/stocks-retreat-investors-snub-slower-inflation,heuristic\r\nPH,菲律宾,Philippines,2026-12-05,2026-12-05 00:00:00,trade_fdi,国际贸易、关税与供应链,low,1,positive,0.55,3,通胀/PSA宏观,Factory output growth accelerates in October,\"The Philippine manufacturing sector posted faster growth in October, driven by food and petroleum products…\",Philstar Business,en,https://www.philstar.com/business/2026/12/05/2574640/factory-output-growth-accelerates-october,heuristic\r\nPH,菲律宾,Philippines,2026-12-04,2026-12-04 23:12:20,corp_credit,公司信用、银行坏账与治理,low,0,neutral,0.0,3,,Philippine Star,【公司信用、银行坏账与治理】来自 Facebook 的定向监测线索：点击可直达原文核查细节。,Facebook,en,https://news.google.com/rss/articles/CBMicEFVX3lxTE05b2lNRlk5UE5zM2c4VF82cEtPZTZBNENKaDBlV0lsRm9GMS01aS0yT3JtSl9vdWRzLWNHbXQtaWhxR011WmRYUHBOYUptN3dlSVg1MWVmRXE2NmlTVmVUbDNjOTJzbEFHMmw5MUNBX20?oc=5,heuristic\r\nPH,菲律宾,Philippines,2026-12-04,2026-12-04 23:01:31,policy_reg,制度改革与金融监管,low,1,neutral,0.0,3,马科斯/杜特尔特政局,PTV. . #PTVNewsTonight | Senate Committee on Foreign Relations backs new PH-Japan tax…,【制度改革与金融监管】来自 Facebook 的定向监测线索：涉及 马科斯/杜特尔特政局，点击可直达原文核查细节。,Facebook,en,https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSEFNX3g3WUl1aDhmWEJYNlR6Z3B2ZGRyV2x6OE5HYnI5Q0RCaW1Fd0dsVmRrMzhnVzhFenlqMXZMRnlsSWtEQW9fcVVFaXM0dmpoRy16M0hIdTg1Y1BORTIzaWJfa192MUpicFBhMUJreGxXalBKb1ppODZJMlV2azQ2bEZ5RTZWd0J1WEJKVVpMQWxwaXlkNjUwd1hRYzV3LWY3a2syYS1hdjhtWFNzbFVZc0RoNWRfbkdMdmdwa0djclZ3ZXVuVHRHZFVQRUs0QkE?oc=5,heuristic\r\nPH,菲律宾,Philippines,2026-12-04,2026-12-04 21:51:09,policy_reg,制度改革与金融监管,low,1,negative,-0.55,3,,BIR warns vs tax collection scammers,\"MANILA, Philippines — The Bureau of Internal Revenue (BIR) is warning the public to be wary of unauthorized tax collectors after a businesswoman was…\",Inquirer Business,en,https://business.inquirer.net/624094/bir-warns-vs-tax-collection-scammers,heuristic\r\nPH,菲律宾,Philippines,2026-12-04,2026-12-04 21:11:31,corp_credit,公司信用、银行坏账与治理,medium,0,positive,0.55,4,,BOC surpasses November target with P9.951-B collection,\"MANILA, Philippines — The Bureau of Customs (BOC) surpassed its November 2026 collection target…\",Inquirer Business,en,https://business.inquirer.net/624088/boc-surpasses-november-target-with-p9-951-b-collection,heuristic\r\nPH,菲律宾,Philippines,2026-12-04,2026-12-04 19:30:49,macro_market,宏观数据与市场分割信号,low,0,neutral,0.0,3,,\"Pioneer champions the power of bayanihan through ‘Together, We Can’ campaign\",\"In uncertain times, Pioneer reminds Filipinos that while life’s challenges may be inevitable, facing them alone doesn’t have…\",BusinessWorld PH,en,https://bworldonline.com/spotlight/2026/12/04/798876/pioneer-champions-the-power-of-bayanihan-through-together-we-can-campaign/,heuristic\r\nPH,菲律宾,Philippines,2026-12-04,2026-12-04 19:01:19,corp_credit,公司信用、银行坏账与治理,low,0,negative,-0.55,3,通胀/PSA宏观,Motorists face up to P3.50/L price hike next week,\"MANILA, Philippines — Motorists face another round of fuel price hikes of up to P3.50 per liter next week as Middle East supply risks drive up world…\",Inquirer Business,en,https://business.inquirer.net/624065/motorists-face-up-to-p3-50-l-price-hike-next-week,heuristic\r\nPH,菲律宾,Philippines,2026-12-04,2026-12-04 18:57:28,policy_reg,制度改革与金融监管,low,1,neutral,0.0,3,,BIR warns public vs. fake tax collectors,The Bureau of Internal Revenue (BIR) on Friday warned the public against unauthorized tax collectors.,GMA News Money,en,https://www.gmanetwork.com/news/money/economy/1011694/bir-warns-public-vs-fake-tax-collectors/story/,heuristic\r\nPH,菲律宾,Philippines,2026-12-04,2026-12-04 18:40:00,macro_market,宏观数据与市场分割信号,low,0,neutral,0.0,3,,\"IDOL SA NEGOSYO launches maiden issue, bringing together the Philippines’ business…\",\"Business leaders, entrepreneurs, company founders, and prominent personalities from various industries gathered at the Versailles Tent of Novotel…\",BusinessWorld PH,en,https://bworldonline.com/spotlight/2026/12/04/798866/idol-sa-negosyo-launches-maiden-issue-bringing-together-the-philippines-business-leaders-and-entrepreneurs/,heuristic\r\nPH,菲律宾,Philippines,2026-12-04,2026-12-04 18:31:25,corp_credit,公司信用、银行坏账与治理,low,0,neutral,0.0,3,,\"Razon-led power distributors record lowest rates in Panay, Negros\",\"MANILA, Philippines — Two of Primelectric Holdings Inc.’s power distributors implemented the lowest household rates in Panay and Negros islands in…\",Inquirer Business,en,https://business.inquirer.net/624052/razon-led-power-distributors-record-lowest-rates-in-panay-negros,heuristic\r\nPH,菲律宾,Philippines,2026-12-04,2026-12-04 18:30:48,macro_market,宏观数据与市场分割信号,low,0,positive,0.55,3,,\"OECD lowers Philippine growth forecasts for 2026, 2027\",\"By Justine Irish D. Tabile, Senior Reporter The Organisation for Economic Co-operation and Development (OECD) lowered its growth…\",BusinessWorld PH,en,https://bworldonline.com/top-stories/2026/12/04/798774/oecd-lowers-philippine-growth-forecasts-for-2026-2027/,heuristic\r\nPH,菲律宾,Philippines,2026-12-04,2026-12-04 18:30:32,macro_market,宏观数据与市场分割信号,low,0,neutral,0.0,3,,\"Dionela, Maki, Mariah Deborah, and more lead The Cozy Cove Fest 2027 lineup in Baguio\",\"From intimate live sessions to a bigger stage at Camp John Hay, Nine Degrees North brings its celebration…\",BusinessWorld PH,en,https://bworldonline.com/uncategorized/2026/12/04/798859/dionela-maki-mariah-deborah-and-more-lead-the-cozy-cove-fest-2027-lineup-in-baguio/,heuristic\r\nPH,菲律宾,Philippines,2026-12-04,2026-12-04 17:24:02,macro_market,宏观数据与市场分割信号,low,0,neutral,0.0,3,比索/PHP; 通胀/PSA宏观,Peso inches up to P64.055:$1,\"The Philippine peso strengthened against the US dollar on Friday, albeit still at the P64:$1 level…\",GMA News Money,en,https://www.gmanetwork.com/news/money/economy/1011683/peso-inches-up-to-p64-055-1/story/,heuristic\r\nPH,菲律宾,Philippines,2026-12-04,2026-12-04 17:17:11,macro_market,宏观数据与市场分割信号,low,0,neutral,0.0,3,马科斯/杜特尔特政局,VP Sara blames missing documents for errors in wealth disclosures,\"By Francessca S. Abalos Vice-President Sara Duterte-Carpio admitted errors in her statements of assets, liabilities and net worth…\",BusinessWorld PH,en,https://bworldonline.com/the-nation/2026/12/04/798777/vp-sara-blames-missing-documents-for-errors-in-wealth-disclosures/,heuristic\r\nPH,菲律宾,Philippines,2026-12-04,2026-12-04 17:00:36,macro_market,宏观数据与市场分割信号,low,0,positive,0.55,3,,Government to recalibrate long-term goals after growth setbacks,\"By Justine Irish D. Tabile The Department of Economy, Planning and Development (DEPDev) plans to complete its review…\",BusinessWorld PH,en,https://bworldonline.com/top-stories/2026/12/04/798880/government-to-recalibrate-long-term-goals-after-growth-setbacks/,heuristic\r\n";
+    const CAT_META = {"policy_reg": {"label": "制度与监管", "full_label": "制度改革与金融监管", "en_kicker": "REGULATORY & POLICY SHOCK", "desc": "央行利率与货币框架、资本市场与外汇监管、财税/产业立法及主权投资制度改革", "color": "#1d4ed8", "bg": "#eff6ff", "border": "#bfdbfe"}, "political_gov": {"label": "政局与反腐", "full_label": "政治人事、反腐与治理", "en_kicker": "POLITICAL ECONOMY & GOVERNANCE", "desc": "高层内阁更迭、反腐与政商关联冲击、议会/宪政博弈与国企治理改革", "color": "#991b1b", "bg": "#fef2f2", "border": "#fecaca"}, "trade_fdi": {"label": "贸易与关税", "full_label": "国际贸易、关税与供应链", "en_kicker": "TRADE, TARIFFS & SUPPLY CHAIN", "desc": "双边关税/反倾销/转口与出口管制、大宗资源政策、FDI 落地与跨国产业链迁移", "color": "#9a3412", "bg": "#fff7ed", "border": "#fed7aa"}, "macro_market": {"label": "宏观与摩擦", "full_label": "宏观数据与市场分割信号", "en_kicker": "MACRO & MARKET FRICTIONS", "desc": "GDP/CPI/PMI 公告、汇率波动与双轨汇差、股市外资流向、财政赤字与主权评级", "color": "#0f5132", "bg": "#ecfdf5", "border": "#a7f3d0"}, "corp_credit": {"label": "信用与银行", "full_label": "公司信用、银行坏账与治理", "en_kicker": "CORPORATE CREDIT & BANKING", "desc": "企业债/伊斯兰债违约与展期、地产债务处置、银行不良率 NPL/流动性及龙头并购", "color": "#6b21a8", "bg": "#faf5ff", "border": "#e9d5ff"}};
+    const CAT_ORDER = ["policy_reg", "trade_fdi", "macro_market", "political_gov", "corp_credit"];
+    const UPDATE_LABEL = "每日 08:30 / 12:00 / 18:00 自动更新";
+
+    let activeCat = "all";
+    let activeView = "grid";
+    let shockOnly = false;
+    let keyword = "";
+    let currentFiltered = ARTICLES.slice();
+    let currentReaderId = null;
+    let readerLangMode = "zh";
+
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => el.classList.remove("show"), 2800);
+    }
+
+    function catColor(cat) {
+      return (CAT_META[cat] && CAT_META[cat].color) || "#990F3D";
+    }
+
+    window.handleImgError = function(imgEl) {
+      const wrap = imgEl.parentElement;
+      if (!wrap) return;
+      const card = wrap.closest("article");
+      wrap.remove();
+      if (card) {
+        if (card.classList.contains("story-card")) card.classList.add("text-only");
+        if (card.classList.contains("split-card")) card.classList.add("no-media");
+      }
+    };
+
+    function mediaImgHtml(item, showShockCorner) {
+      if (!item.image_url) return "";
+      const corner = showShockCorner && item.shock_level === "high"
+        ? `<span class="media-shock-tag">⚡ 高冲击</span>` : "";
+      return `<img src="${escapeHtml(item.image_url)}" alt="${escapeHtml(item.title)}" loading="lazy" referrerpolicy="no-referrer"
+        onerror="handleImgError(this)" />${corner}`;
+    }
+
+    function sentimentHtml(sent) {
+      if (sent === "positive") return `<span class="sent-pos">偏多</span>`;
+      if (sent === "negative") return `<span class="sent-neg">偏空</span>`;
+      return "";
+    }
+
+    function sourcesFooterRight(item) {
+      const rel = (item.related_sources || []).filter((s) => s && s.source_name && s.url);
+      const readBtn = `<button class="read-inline-btn" data-open="${escapeHtml(item.id)}" type="button">中文全文</button>`;
+      if (item.source_count > 1 && rel.length > 1) {
+        const chips = rel.slice(0, 2)
+          .map((s) => `<a class="rel-src" href="${escapeHtml(s.url)}" target="_blank" rel="noopener noreferrer" title="打开外部原媒体网站（外文原版）">${escapeHtml(s.source_name)} ↗</a>`)
+          .join("");
+        return `<div class="sources-links">${readBtn}<span class="multi-label">同题 ${item.source_count} 家</span>${chips}</div>`;
+      }
+      const extUrl = item.direct_url || item.url;
+      const tip = extUrl.includes("news.google.com") ? "Google 跳转链接（需海外网络，建议点击中文全文）" : "访问原媒体外部网站（原版语言）";
+      return `<div class="sources-links">${readBtn}<a class="ext-link" href="${escapeHtml(extUrl)}" target="_blank" rel="noopener noreferrer" title="${tip}">原外网 ↗</a></div>`;
+    }
+
+    function footerMetaLeft(item) {
+      const basis = item.summary_basis === "fulltext" ? `<span class="basis-txt">正文提炼</span>` : "";
+      const ents = (item.entities || []).slice(0, 2)
+        .map((e) => `<span class="entity-txt">#${escapeHtml(e)}</span>`).join("");
+      return `<div class="meta-tags">${basis}${ents}</div>`;
+    }
+
+    function storyCardHtml(item) {
+      const sent = sentimentHtml(item.sentiment);
+      const hasImg = Boolean(item.image_url);
+      const shockInline = !hasImg && item.shock_level === "high" ? `<span class="shock-txt">⚡ 高冲击</span>` : "";
+      const cardCls = hasImg ? "story-card" : "story-card text-only";
+      const topBorder = hasImg ? "" : ` style="border-top:3px solid ${catColor(item.category)}"`;
+      const mediaBlock = hasImg
+        ? `<div class="story-media-link clickable-trigger" data-open="${escapeHtml(item.id)}">${mediaImgHtml(item, true)}</div>`
+        : "";
+      const textLeadKicker = hasImg ? "" : `<div class="text-only-kicker">${escapeHtml(item.category_kicker)}</div>`;
+      const summaryText = (!hasImg && item.detail_points && item.detail_points.length)
+        ? `${item.summary} ${item.detail_points[0]}`
+        : item.summary;
+
+      return `<article class="${cardCls}"${topBorder}>
+        ${mediaBlock}
+        <div class="story-content">
+          <div class="clickable-trigger" data-open="${escapeHtml(item.id)}">
+            ${textLeadKicker}
+            <div class="kicker-row">
+              <div class="kicker-left">
+                <span class="cat-dot" style="background:${catColor(item.category)}"></span>
+                <span class="cat-name">${escapeHtml(item.category_label)}</span>
+                <span>·</span>
+                <span>${escapeHtml(item.source_name)}</span>
+                <span>·</span>
+                <span class="tabular">${escapeHtml(item.published_display)}</span>
+              </div>
+              <div class="kicker-right">${shockInline}${sent}</div>
+            </div>
+            <h3 class="story-title"><a href="#read-${escapeHtml(item.id)}" data-open="${escapeHtml(item.id)}">${escapeHtml(item.title)}</a></h3>
+            <p class="story-summary">${escapeHtml(summaryText)}</p>
+          </div>
+          <div class="story-footer">
+            ${footerMetaLeft(item)}
+            ${sourcesFooterRight(item)}
+          </div>
+        </div>
+      </article>`;
+    }
+
+    function pickHeroAndBrief(list) {
+      if (!list.length) return { lead: null, brief: [] };
+      const isGoodHeroPhoto = (a) => Boolean(a.image_url) && !a.image_url.includes("static-images.vnncdn.net");
+      const lead = list.find((a) => a.source_count > 1 && isGoodHeroPhoto(a) && a.source_name !== "note")
+        || list.find((a) => a.shock_level === "high" && isGoodHeroPhoto(a) && a.source_name !== "note")
+        || list.find((a) => isGoodHeroPhoto(a) && a.source_name !== "note")
+        || list.find((a) => a.image_url)
+        || list[0];
+      const others = list.filter((a) => a.id !== lead.id);
+      const brief = [];
+      const seenCats = new Set([lead.category]);
+      for (const a of others) {
+        if (brief.length >= 4) break;
+        if (!seenCats.has(a.category)) {
+          brief.push(a);
+          seenCats.add(a.category);
+        }
+      }
+      for (const a of others) {
+        if (brief.length >= 4) break;
+        if (!brief.includes(a)) brief.push(a);
+      }
+      return { lead, brief };
+    }
+
+    function heroSectionHtml(lead, brief) {
+      if (!lead) return "";
+      const shockTxt = lead.shock_level === "high" ? `<span class="shock-txt">⚡ 高冲击候选</span>` : "";
+      const sent = sentimentHtml(lead.sentiment);
+      const leadMedia = lead.image_url
+        ? `<div class="lead-media-link clickable-trigger" data-open="${escapeHtml(lead.id)}">${mediaImgHtml(lead, false)}</div>`
+        : "";
+      const wibRows = brief.map((item, idx) => {
+        const num = String(idx + 1).padStart(2, "0");
+        return `<li class="wib-item clickable-trigger" data-open="${escapeHtml(item.id)}">
+          <div class="wib-num">${num}</div>
+          <div>
+            <div class="wib-kicker">
+              <span class="cat-dot" style="background:${catColor(item.category)}"></span>
+              <span class="cat-name">${escapeHtml(item.category_label)}</span>
+              <span>·</span>
+              <span>${escapeHtml(item.source_name)}</span>
+            </div>
+            <h3 class="wib-headline"><a href="#read-${escapeHtml(item.id)}" data-open="${escapeHtml(item.id)}">${escapeHtml(item.title)}</a></h3>
+            <p class="wib-snippet">${escapeHtml(item.summary)}</p>
+          </div>
+        </li>`;
+      }).join("");
+
+      return `<section class="hero-grid" aria-label="头版焦点与今日速览">
+        <article class="lead-card">
+          ${leadMedia}
+          <div class="lead-body">
+            <div class="clickable-trigger" data-open="${escapeHtml(lead.id)}">
+              <div class="kicker-row">
+                <div class="kicker-left">
+                  <span class="cat-dot" style="background:${catColor(lead.category)}"></span>
+                  <span class="cat-name">${escapeHtml(lead.category_label)}</span>
+                  <span>·</span>
+                  <span>头版焦点</span>
+                  <span>·</span>
+                  <span>${escapeHtml(lead.source_name)}</span>
+                  <span>·</span>
+                  <span class="tabular">${escapeHtml(lead.published_display)}</span>
+                </div>
+                <div class="kicker-right">${shockTxt}${sent}</div>
+              </div>
+              <h2 class="lead-title"><a href="#read-${escapeHtml(lead.id)}" data-open="${escapeHtml(lead.id)}">${escapeHtml(lead.title)}</a></h2>
+              <p class="lead-summary">${escapeHtml(lead.summary)}</p>
+            </div>
+            <div class="story-footer">
+              ${footerMetaLeft(lead)}
+              ${sourcesFooterRight(lead)}
+            </div>
+          </div>
+        </article>
+        <aside class="brief-panel" aria-label="今日速览">
+          <div class="brief-panel-head">
+            <h2 class="brief-panel-title">今日速览</h2>
+            <span class="brief-panel-kicker">WORLD IN BRIEF</span>
+          </div>
+          <ol class="brief-panel-list">${wibRows}</ol>
+        </aside>
+      </section>`;
+    }
+
+    function splitRowHtml(item) {
+      const shockTxt = item.shock_level === "high" ? `<span class="shock-txt">⚡ 高冲击</span>` : "";
+      const sent = sentimentHtml(item.sentiment);
+      const hasImg = Boolean(item.image_url);
+      const mediaBlock = hasImg
+        ? `<div class="split-media-link clickable-trigger" data-open="${escapeHtml(item.id)}">${mediaImgHtml(item, false)}</div>`
+        : "";
+      return `<article class="split-card${hasImg ? "" : " no-media"}">
+        ${mediaBlock}
+        <div class="split-body">
+          <div class="clickable-trigger" data-open="${escapeHtml(item.id)}">
+            <div class="kicker-row" style="margin-bottom:4px">
+              <div class="kicker-left">
+                <span class="cat-dot" style="background:${catColor(item.category)}"></span>
+                <span class="cat-name">${escapeHtml(item.category_label)}</span>
+                <span>·</span>
+                <span>${escapeHtml(item.source_name)}</span>
+                <span>·</span>
+                <span class="tabular">${escapeHtml(item.published_display)}</span>
+              </div>
+              <div class="kicker-right">${shockTxt}${sent}</div>
+            </div>
+            <h3 class="split-title"><a href="#read-${escapeHtml(item.id)}" data-open="${escapeHtml(item.id)}">${escapeHtml(item.title)}</a></h3>
+            <p class="split-summary">${escapeHtml(item.summary)}</p>
+          </div>
+          <div class="split-footer">
+            ${footerMetaLeft(item)}
+            ${sourcesFooterRight(item)}
+          </div>
+        </div>
+      </article>`;
+    }
+
+    function briefEntryHtml(item, idx) {
+      const num = String(idx + 1).padStart(2, "0");
+      const shockTxt = item.shock_level === "high" ? `<span class="shock-txt">⚡ 高冲击</span>` : "";
+      const sent = sentimentHtml(item.sentiment);
+      return `<article class="brief-entry">
+        <div class="brief-idx">${num}</div>
+        <div>
+          <div class="clickable-trigger" data-open="${escapeHtml(item.id)}">
+            <div class="kicker-row" style="margin-bottom:2px">
+              <div class="kicker-left">
+                <span class="cat-dot" style="background:${catColor(item.category)}"></span>
+                <span class="cat-name">${escapeHtml(item.category_label)}</span>
+                <span>·</span>
+                <span>${escapeHtml(item.source_name)}</span>
+                <span>·</span>
+                <span class="tabular">${escapeHtml(item.published_display)}</span>
+              </div>
+              <div class="kicker-right">${shockTxt}${sent}</div>
+            </div>
+            <h3 class="brief-entry-title"><a href="#read-${escapeHtml(item.id)}" data-open="${escapeHtml(item.id)}">${escapeHtml(item.title)}</a></h3>
+            <p class="brief-entry-sum">${escapeHtml(item.summary)}</p>
+          </div>
+          <div class="split-footer">
+            ${footerMetaLeft(item)}
+            ${sourcesFooterRight(item)}
+          </div>
+        </div>
+      </article>`;
+    }
+
+    function renderReaderTextContent(item) {
+      const zhParas = (item.body_zh || "").split(/\n\n+/).map((p) => p.trim()).filter(Boolean);
+      const origParas = (item.body_text || "").split(/\n\n+/).map((p) => p.trim()).filter(Boolean);
+      const hasZh = zhParas.length > 0;
+      const hasOrig = origParas.length > 0;
+      const isNativeZh = item.lang === "zh";
+
+      if (!hasZh && !hasOrig) {
+        return `<p class="reader-orig-empty">该来源仅公开了上述标题与摘要，未开放正文页面；如需查看完整原版报道，可点击下方链接访问外文原网页。</p>`;
+      }
+
+      const effMode = (!hasZh && readerLangMode !== "orig") ? "orig" : (isNativeZh ? "zh" : readerLangMode);
+      if (effMode === "zh") {
+        const list = hasZh ? zhParas : origParas;
+        return list.map((p) => `<p class="reader-zh-para">${escapeHtml(p)}</p>`).join("");
+      }
+      if (effMode === "bi") {
+        const count = Math.max(zhParas.length, origParas.length);
+        const blocks = [];
+        for (let i = 0; i < count; i++) {
+          const z = zhParas[i] ? `<p class="reader-bi-zh">${escapeHtml(zhParas[i])}</p>` : "";
+          const o = origParas[i] ? `<p class="reader-bi-orig">${escapeHtml(origParas[i])}</p>` : "";
+          blocks.push(`<div class="reader-bi-block">${z}${o}</div>`);
+        }
+        return blocks.join("");
+      }
+      return origParas.map((p) => `<p class="reader-orig-para">${escapeHtml(p)}</p>`).join("");
+    }
+
+    function openReader(id) {
+      const item = ARTICLES.find((a) => a.id === id);
+      if (!item) return;
+      currentReaderId = id;
+      const modal = document.getElementById("readerModal");
+      const metaEl = document.getElementById("readerMeta");
+      const bodyEl = document.getElementById("readerBody");
+      const footEl = document.getElementById("readerFoot");
+
+      metaEl.innerHTML = `
+        <span class="cat-dot" style="background:${catColor(item.category)}"></span>
+        <span class="cat-name">${escapeHtml(item.category_full)}</span>
+        <span>·</span>
+        <span>${escapeHtml(item.source_name)}</span>
+        <span>·</span>
+        <span class="tabular">${escapeHtml(item.published_display)}</span>`;
+
+      const photoHtml = item.image_url
+        ? `<img class="reader-photo" src="${escapeHtml(item.image_url)}" alt="${escapeHtml(item.title)}" referrerpolicy="no-referrer" onerror="this.remove()" />`
+        : "";
+      const rawTitleHtml = (item.raw_title && item.raw_title.trim() !== item.title.trim())
+        ? `<p class="reader-raw-title">原标题：${escapeHtml(item.raw_title)}</p>`
+        : "";
+      const basisLabel = item.summary_basis === "fulltext" ? "基于原文正文提炼 · 免翻墙直读" : "基于公开摘要整理 · 免翻墙直读";
+      const pts = (item.detail_points || []).filter(Boolean);
+      const ptsHtml = pts.length
+        ? `<ul class="reader-points">${pts.map((p) => `<li>${escapeHtml(p)}</li>`).join("")}</ul>`
+        : "";
+
+      const hasZh = Boolean((item.body_zh || "").trim());
+      const hasOrig = Boolean((item.body_text || "").trim());
+      const showTabs = hasZh && hasOrig && item.lang !== "zh";
+      const tabsHtml = showTabs ? `<div class="reader-lang-tabs" role="tablist">
+          <button class="reader-lang-btn${readerLangMode === "zh" ? " active" : ""}" data-rmode="zh" type="button">中文译文</button>
+          <button class="reader-lang-btn${readerLangMode === "bi" ? " active" : ""}" data-rmode="bi" type="button">双语对照</button>
+          <button class="reader-lang-btn${readerLangMode === "orig" ? " active" : ""}" data-rmode="orig" type="button">外文原文</button>
+        </div>` : "";
+      const secHeading = (item.lang === "zh" || hasZh) ? "正文全文（云端同步翻译）" : "原文内容摘录";
+
+      bodyEl.innerHTML = `
+        <h2 class="reader-title" id="readerTitle">${escapeHtml(item.title)}</h2>
+        ${rawTitleHtml}
+        ${photoHtml}
+        <div class="reader-brief-box">
+          <div class="reader-box-label">
+            <span>中文精读提要</span>
+            <span>${basisLabel}</span>
+          </div>
+          <p class="reader-lead-sum">${escapeHtml(item.summary)}</p>
+          ${ptsHtml}
+        </div>
+        <div class="reader-orig-section">
+          <div class="reader-sec-head">
+            <h3 class="reader-orig-title">${secHeading}</h3>
+            ${tabsHtml}
+          </div>
+          <div id="readerTextMount">${renderReaderTextContent(item)}</div>
+        </div>`;
+
+      const extUrl = item.direct_url || item.url;
+      const isGnews = extUrl.includes("news.google.com");
+      const rel = (item.related_sources || []).filter((s) => s && s.source_name && s.url);
+      const relLinks = rel.length > 1
+        ? rel.map((s) => `<a class="rel-src" href="${escapeHtml(s.url)}" target="_blank" rel="noopener noreferrer" title="跳转外部原媒体网站（原版语言）">${escapeHtml(s.source_name)} ↗</a>`).join("")
+        : `<a class="util-btn" href="${escapeHtml(extUrl)}" target="_blank" rel="noopener noreferrer">访问 ${escapeHtml(item.source_name)} 外文原网页 ↗</a>`;
+      const vpnHint = isGnews ? `<span style="color:var(--ink-muted);font-size:11.5px">（外链经 Google 跳转，国内直连建议以上方站内译文为准）</span>` : "";
+
+      footEl.innerHTML = `
+        <div class="reader-ext-group">${relLinks}${vpnHint}</div>
+        <div class="meta-tags">${footerMetaLeft(item)}</div>`;
+
+      const idx = currentFiltered.findIndex((a) => a.id === id);
+      document.getElementById("readerPrevBtn").disabled = idx <= 0;
+      document.getElementById("readerNextBtn").disabled = idx < 0 || idx >= currentFiltered.length - 1;
+
+      bodyEl.scrollTop = 0;
+      modal.classList.add("open");
+      document.body.style.overflow = "hidden";
+    }
+
+    document.getElementById("readerBody").addEventListener("click", (e) => {
+      const btn = e.target.closest(".reader-lang-btn");
+      if (!btn || !currentReaderId) return;
+      readerLangMode = btn.dataset.rmode || "zh";
+      document.querySelectorAll(".reader-lang-btn").forEach((b) => b.classList.toggle("active", b === btn));
+      const item = ARTICLES.find((a) => a.id === currentReaderId);
+      const mount = document.getElementById("readerTextMount");
+      if (item && mount) mount.innerHTML = renderReaderTextContent(item);
+    });
+
+    function closeReader() {
+      document.getElementById("readerModal").classList.remove("open");
+      document.body.style.overflow = "";
+      currentReaderId = null;
+      if (location.hash && location.hash.startsWith("#read-")) {
+        try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {}
+      }
+    }
+
+    function stepReader(delta) {
+      if (!currentReaderId) return;
+      const idx = currentFiltered.findIndex((a) => a.id === currentReaderId);
+      const next = currentFiltered[idx + delta];
+      if (next) openReader(next.id);
+    }
+
+    document.getElementById("readerCloseBtn").addEventListener("click", closeReader);
+    document.getElementById("readerPrevBtn").addEventListener("click", () => stepReader(-1));
+    document.getElementById("readerNextBtn").addEventListener("click", () => stepReader(1));
+    document.getElementById("readerModal").addEventListener("click", (e) => {
+      if (e.target === e.currentTarget) closeReader();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (!currentReaderId) return;
+      if (e.key === "Escape") closeReader();
+      else if (e.key === "ArrowLeft") stepReader(-1);
+      else if (e.key === "ArrowRight") stepReader(1);
+    });
+
+    document.getElementById("feedContainer").addEventListener("click", (e) => {
+      const ext = e.target.closest("a.rel-src, a.ext-link");
+      if (ext) return;
+      const trigger = e.target.closest("[data-open]");
+      if (!trigger) return;
+      e.preventDefault();
+      openReader(trigger.getAttribute("data-open"));
+    });
+
+    function render() {
+      const q = keyword.trim().toLowerCase();
+      const filtered = ARTICLES.filter((a) => {
+        if (activeCat !== "all" && a.category !== activeCat) return false;
+        if (shockOnly && a.shock_level !== "high") return false;
+        if (!q) return true;
+        const hay = `${a.title} ${a.summary} ${a.source_name} ${a.category_full} ${(a.entities || []).join(" ")}`.toLowerCase();
+        return hay.includes(q);
+      });
+      currentFiltered = filtered;
+
+      const container = document.getElementById("feedContainer");
+      if (!ARTICLES.length) {
+        container.innerHTML = `<div class="empty-state">今日暂无符合条件的新增事件，可点击顶部「往期存档」查阅历史期次。</div>`;
+        return;
+      }
+      if (!filtered.length) {
+        container.innerHTML = `<div class="empty-state">当前筛选条件下暂无匹配事件，可清空搜索词或取消「⚡ 高冲击」。</div>`;
+        return;
+      }
+
+      if (activeView === "grid") {
+        const showEditorial = activeCat === "all" && !shockOnly && !q;
+        if (showEditorial) {
+          const { lead, brief } = pickHeroAndBrief(filtered);
+          const rest = lead ? filtered.filter((a) => a.id !== lead.id) : filtered;
+          const sections = CAT_ORDER.map((code) => {
+            const group = rest.filter((a) => a.category === code);
+            if (!group.length) return "";
+            const meta = CAT_META[code];
+            return `<section class="cat-section">
+              <div class="section-head">
+                <div class="section-head-left">
+                  <h2 class="section-title"><span class="cat-dot" style="background:${meta.color};width:8px;height:8px"></span>${escapeHtml(meta.full_label)}</h2>
+                  <span class="section-kicker">${escapeHtml(meta.en_kicker)}</span>
+                </div>
+                <span class="section-desc">${escapeHtml(meta.desc)}</span>
+              </div>
+              <div class="cards-grid">${group.map(storyCardHtml).join("")}</div>
+            </section>`;
+          }).join("");
+          container.innerHTML = heroSectionHtml(lead, brief) + sections;
+        } else {
+          container.innerHTML = `<div class="cards-grid">${filtered.map(storyCardHtml).join("")}</div>`;
+        }
+      } else if (activeView === "split") {
+        container.innerHTML = `<div class="split-list">${filtered.map(splitRowHtml).join("")}</div>`;
+      } else {
+        container.innerHTML = `<div class="brief-stream">${filtered.map(briefEntryHtml).join("")}</div>`;
+      }
+    }
+
+    function syncThemeBtn() {
+      const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+      const btn = document.getElementById("themeToggleBtn");
+      if (btn) btn.textContent = isDark ? "☀ 纸感" : "☾ 深色";
+      const metaTheme = document.querySelector('meta[name="theme-color"]');
+      if (metaTheme) metaTheme.setAttribute("content", isDark ? "#0F1216" : "#FBF8F3");
+    }
+
+    document.getElementById("themeToggleBtn").addEventListener("click", () => {
+      const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      if (next === "dark") document.documentElement.setAttribute("data-theme", "dark");
+      else document.documentElement.removeAttribute("data-theme");
+      try { localStorage.setItem("vb_theme", next); } catch (e) {}
+      syncThemeBtn();
+    });
+    syncThemeBtn();
+
+    document.getElementById("catTabs").addEventListener("click", (e) => {
+      const btn = e.target.closest(".sec-tab");
+      if (!btn) return;
+      document.querySelectorAll(".sec-tab").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      activeCat = btn.dataset.cat;
+      render();
+    });
+
+    document.getElementById("shockOnlyBtn").addEventListener("click", (e) => {
+      shockOnly = !shockOnly;
+      e.currentTarget.classList.toggle("active", shockOnly);
+      render();
+    });
+
+    document.querySelectorAll(".view-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".view-btn").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        activeView = btn.dataset.view;
+        render();
+      });
+    });
+
+    document.getElementById("searchInput").addEventListener("input", (e) => {
+      keyword = e.target.value;
+      render();
+    });
+
+    document.getElementById("downloadCsvBtn").addEventListener("click", () => {
+      const blob = new Blob(["﻿" + EVENTS_CSV], { type: "text/csv;charset=utf-8;" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "philippines_empirical_events_20261205.csv";
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast("已导出实证事件底表 CSV（支持 Excel / Stata / Python）");
+    });
+
+    document.getElementById("copyMdBtn").addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(BRIEFING_MD);
+        showToast("已复制 Markdown 简报，可直接发飞书 / 企微 / 笔记");
+      } catch {
+        showToast("浏览器限制剪贴板访问，可直接打开 output/briefing.md");
+      }
+    });
+
+    const IS_LOCAL_SERVER = location.protocol.startsWith("http") && ["127.0.0.1", "localhost"].includes(location.hostname);
+    if (!IS_LOCAL_SERVER) {
+      const rb = document.getElementById("refreshBtn");
+      rb.textContent = UPDATE_LABEL;
+      rb.classList.remove("util-btn-accent");
+    }
+
+    document.getElementById("refreshBtn").addEventListener("click", async () => {
+      const btn = document.getElementById("refreshBtn");
+      if (!IS_LOCAL_SERVER) {
+        showToast(location.protocol === "file:"
+          ? "离线预览：运行 local/本机运行并打开简报.command 可立即抓取最新新闻"
+          : "云端版每日北京时间 08:00 自动发布，也可在 GitHub Actions 手动运行");
+        return;
+      }
+      btn.disabled = true;
+      btn.textContent = "抓取更新中…";
+      try {
+        const res = await fetch("/api/refresh?country=ph", { method: "POST" });
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        showToast("已更新最新新闻与 CSV 底表，正在刷新页面…");
+        setTimeout(() => location.reload(), 500);
+      } catch (err) {
+        showToast("刷新失败，请检查终端日志");
+        btn.disabled = false;
+        btn.textContent = "立即刷新";
+      }
+    });
+
+    document.getElementById("sourceStatus").textContent =
+      "监测信源：" + SOURCES.map((s) => `${s.name}(${s.error ? "异常" : s.count + "条"})`).join(" · ");
+
+    function openFromHash() {
+      if (location.hash && location.hash.startsWith("#read-")) {
+        const aid = decodeURIComponent(location.hash.slice(6));
+        if (aid && ARTICLES.some((a) => a.id === aid)) openReader(aid);
+      }
+    }
+    window.addEventListener("hashchange", openFromHash);
+
+    render();
+    openFromHash();
+    
+    (function initCountrySidebar() {
+      const sb = document.getElementById("countrySidebar");
+      const bd = document.getElementById("sidebarBackdrop");
+      const openBtn = document.getElementById("mobileCountryBtn");
+      const closeBtn = document.getElementById("sidebarCloseBtn");
+      function toggle(show) {
+        if (!sb || !bd) return;
+        sb.classList.toggle("open", show);
+        bd.classList.toggle("open", show);
+        document.body.style.overflow = show ? "hidden" : "";
+      }
+      if (openBtn) openBtn.addEventListener("click", () => toggle(true));
+      if (closeBtn) closeBtn.addEventListener("click", () => toggle(false));
+      if (bd) bd.addEventListener("click", () => toggle(false));
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && sb && sb.classList.contains("open")) toggle(false);
+      });
+
+      if (location.protocol !== "file:") {
+        fetch("../../countries_manifest.json", { cache: "no-cache" })
+          .then((r) => (r.ok ? r.json() : null))
+          .then((data) => {
+            if (!data || !data.countries) return;
+            if (typeof data.total_curated === "number") {
+              const aEl = document.querySelector('[data-sb-count="asean"]');
+              if (aEl) aEl.textContent = String(data.total_curated);
+            }
+            Object.entries(data.countries).forEach(([code, info]) => {
+              const cEl = document.querySelector('[data-sb-count="' + code + '"]');
+              if (cEl && typeof info.curated_count === "number") {
+                cEl.textContent = String(info.curated_count);
+              }
+              const sEl = document.querySelector('[data-sb-shock="' + code + '"]');
+              if (sEl) {
+                sEl.classList.toggle("show", Number(info.high_shocks || 0) > 0);
+              }
+            });
+          })
+          .catch(() => {});
+      }
+    })();
+
+  </script>
+</body>
+</html>

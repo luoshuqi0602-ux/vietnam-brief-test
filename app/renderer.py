@@ -18,7 +18,17 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any, Dict, List, Optional
 
-from config import CATEGORIES, CATEGORY_ORDER, COUNTRY_CONFIG, PROJECT_ROOT
+from config import (
+    ASEAN_COUNTRIES,
+    ASEAN_COUNTRY_MAP,
+    CATEGORIES,
+    CATEGORY_ORDER,
+    COUNTRY_CONFIG,
+    PROJECT_ROOT,
+    rel_site_href,
+    root_prefix_for,
+)
+from indicators import format_fx_value
 from pdf_exporter import export_html_to_pdf, render_onepage_pdf_html
 
 try:
@@ -66,8 +76,14 @@ def render_csv(events: List[Dict[str, Any]]) -> str:
     """生成可直接被 Excel / Stata / pandas 读取的实证事件底表 CSV。"""
     buf = io.StringIO()
     writer = csv.writer(buf)
+    c_code = str(COUNTRY_CONFIG.get("code", "vn")).upper()
+    c_zh = str(COUNTRY_CONFIG.get("name_zh", "越南"))
+    c_en = str(COUNTRY_CONFIG.get("name_en", "Vietnam"))
     writer.writerow(
         [
+            "country_code",
+            "country_zh",
+            "country_en",
             "event_date",
             "published_at_cn",
             "category_code",
@@ -90,6 +106,9 @@ def render_csv(events: List[Dict[str, Any]]) -> str:
         cat = ev.get("category") if ev.get("category") in CATEGORIES else "macro_market"
         writer.writerow(
             [
+                str(ev.get("country_code") or c_code).upper(),
+                str(ev.get("country_zh") or c_zh),
+                str(ev.get("country_en") or c_en),
                 _format_cn_date(ev.get("published_at", "")),
                 _format_cn_full(ev.get("published_at", "")),
                 cat,
@@ -150,6 +169,440 @@ def render_markdown(
 
 _WEEKDAYS_CN = ("星期一", "星期二", "星期三", "星期四", "星期五", "星期六", "星期日")
 
+SIDEBAR_CSS = """
+    /* ---- 左侧东盟 11 国导航栏（FT / EIU 报刊终端风）---- */
+    .site-shell {
+      display: flex;
+      min-height: 100vh;
+      align-items: stretch;
+    }
+
+    .site-main {
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .site-main > .market-ribbon,
+    .site-main > .section-nav-wrap,
+    .site-main > .container,
+    .site-main > .masthead {
+      width: 100%;
+    }
+
+    .country-sidebar {
+      width: 224px;
+      flex: 0 0 224px;
+      position: sticky;
+      top: 0;
+      height: 100vh;
+      overflow-y: auto;
+      background: var(--surface-subtle, #F5EFE4);
+      border-right: 1px solid var(--rule);
+      padding: 14px 10px 16px;
+      display: flex;
+      flex-direction: column;
+      z-index: 70;
+      scrollbar-width: thin;
+    }
+
+    [data-theme="dark"] .country-sidebar {
+      background: #12161C;
+    }
+
+    .sb-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 2px 6px 12px;
+      border-bottom: 1px solid var(--rule);
+      margin-bottom: 10px;
+    }
+
+    .sb-eyebrow {
+      font-size: 9.5px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      line-height: 1.2;
+    }
+
+    .sb-brand {
+      margin: 3px 0 0;
+      font-family: var(--font-serif);
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--ink);
+      letter-spacing: 0.03em;
+      line-height: 1.25;
+    }
+
+    .sb-close-btn {
+      display: none;
+      appearance: none;
+      border: 1px solid var(--rule);
+      background: var(--surface);
+      color: var(--ink-body);
+      width: 28px;
+      height: 28px;
+      border-radius: 6px;
+      font-size: 13px;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .sb-group-label {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      padding: 10px 8px 5px;
+    }
+
+    .sb-nav {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      flex: 1;
+    }
+
+    .sb-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 7px 9px;
+      border-radius: 7px;
+      text-decoration: none;
+      color: var(--ink-body);
+      font-size: 13px;
+      font-weight: 500;
+      border: 1px solid transparent;
+      border-left: 3px solid transparent;
+      transition: background 0.14s ease, color 0.14s ease, border-color 0.14s ease;
+    }
+
+    .sb-item:hover {
+      background: var(--surface);
+      color: var(--ink);
+      border-color: var(--rule);
+      border-left-color: var(--rule-strong);
+    }
+
+    .sb-item.active {
+      background: var(--surface);
+      color: var(--accent);
+      font-weight: 700;
+      border-color: var(--rule);
+      border-left: 3px solid var(--accent);
+      box-shadow: 0 1px 2px rgba(18, 20, 23, 0.05);
+    }
+
+    .sb-item.sb-overview {
+      margin-bottom: 2px;
+      font-weight: 600;
+    }
+
+    .sb-left {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      min-width: 0;
+    }
+
+    .sb-flag {
+      font-size: 15px;
+      line-height: 1;
+      flex-shrink: 0;
+    }
+
+    .sb-name {
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .sb-code {
+      font-size: 10px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      letter-spacing: 0.04em;
+    }
+
+    .sb-right {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      flex-shrink: 0;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .sb-shock-dot {
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--accent);
+      display: none;
+    }
+
+    .sb-shock-dot.show {
+      display: inline-block;
+    }
+
+    .sb-cnt {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      background: var(--surface-warm, #EDE5D8);
+      padding: 1px 6px;
+      border-radius: 99px;
+      min-width: 22px;
+      text-align: center;
+    }
+
+    .sb-item.active .sb-cnt {
+      background: var(--accent-soft, rgba(153, 15, 61, 0.1));
+      color: var(--accent);
+    }
+
+    .sb-foot {
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px solid var(--rule);
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .sb-foot-link {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 8px;
+      border-radius: 6px;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--ink-body);
+      text-decoration: none;
+      border: 1px solid var(--rule);
+      background: var(--surface);
+      transition: border-color 0.14s ease, color 0.14s ease;
+    }
+
+    .sb-foot-link:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .mobile-country-btn {
+      display: none;
+      appearance: none;
+      border: 1px solid var(--accent);
+      background: var(--surface);
+      color: var(--accent);
+      padding: 3px 9px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .sidebar-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 18, 22, 0.45);
+      z-index: 240;
+      backdrop-filter: blur(2px);
+    }
+
+    .sidebar-backdrop.open {
+      display: block;
+    }
+
+    @media (max-width: 1280px) {
+      .cards-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    @media (max-width: 1080px) {
+      .country-sidebar {
+        position: fixed;
+        left: 0;
+        top: 0;
+        bottom: 0;
+        width: 256px;
+        z-index: 250;
+        transform: translateX(-100%);
+        transition: transform 0.2s ease;
+        box-shadow: 0 16px 40px rgba(0, 0, 0, 0.25);
+      }
+      .country-sidebar.open {
+        transform: translateX(0);
+      }
+      .sb-close-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .mobile-country-btn {
+        display: inline-flex;
+      }
+    }
+"""
+
+
+def _load_manifest_safe(root_output_dir: Optional[Path] = None) -> Dict[str, Any]:
+    base = root_output_dir or (PROJECT_ROOT / "output")
+    mpath = base / "countries_manifest.json"
+    if not mpath.is_file():
+        return {}
+    try:
+        return json.loads(mpath.read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+
+
+def render_country_sidebar_html(
+    *,
+    active_code: str,
+    from_dir: str,
+    manifest: Optional[Dict[str, Any]] = None,
+    current_count: Optional[int] = None,
+    current_high: Optional[int] = None,
+) -> str:
+    """渲染全站统一的左侧东盟 11 国导航栏（含东盟总览入口、核心6国与新兴5国分组及快捷下载）。"""
+    m_countries = (manifest or {}).get("countries") or {}
+
+    def _badge_for(code: str) -> tuple[str, bool]:
+        if code == active_code and current_count is not None:
+            cnt = current_count
+            high = int(current_high or 0)
+        elif code in m_countries:
+            cnt = m_countries[code].get("curated_count")
+            high = int(m_countries[code].get("high_shocks") or 0)
+        else:
+            cnt = None
+            high = 0
+        cnt_txt = str(cnt) if cnt is not None else "·"
+        return cnt_txt, high > 0
+
+    asean_total = (manifest or {}).get("total_curated")
+    asean_cnt_txt = str(asean_total) if asean_total is not None else "11"
+    overview_href = rel_site_href(from_dir, "asean", "index.html")
+    overview_cls = "sb-item sb-overview active" if active_code == "asean" else "sb-item sb-overview"
+
+    core_items: List[str] = []
+    emerging_items: List[str] = []
+    for c in ASEAN_COUNTRIES:
+        code = c["code"]
+        href = rel_site_href(from_dir, c["output_subdir"], "index.html")
+        cls = "sb-item active" if active_code == code else "sb-item"
+        cnt_txt, has_shock = _badge_for(code)
+        dot_cls = "sb-shock-dot show" if has_shock else "sb-shock-dot"
+        row = (
+            f'<a class="{cls}" href="{html.escape(href)}" data-sb-country="{code}">'
+            f'<span class="sb-left">'
+            f'<span class="sb-flag">{c["flag"]}</span>'
+            f'<span class="sb-name">{html.escape(c["name_zh"])}</span>'
+            f'<span class="sb-code">{code.upper()}</span>'
+            f"</span>"
+            f'<span class="sb-right">'
+            f'<span class="{dot_cls}" data-sb-shock="{code}" title="今日含高冲击事件"></span>'
+            f'<span class="sb-cnt" data-sb-count="{code}">{html.escape(cnt_txt)}</span>'
+            f"</span>"
+            f"</a>"
+        )
+        if c["group"] == "core":
+            core_items.append(row)
+        else:
+            emerging_items.append(row)
+
+    asean_pdf_href = rel_site_href(from_dir, "asean", "briefing_latest.pdf")
+    asean_csv_href = rel_site_href(from_dir, "asean", "asean_events_dataset.csv")
+
+    return (
+        '<aside class="country-sidebar" id="countrySidebar" aria-label="东盟11国切换导航">'
+        '<div class="sb-head">'
+        '<div>'
+        '<div class="sb-eyebrow">ASEAN · 11 EMPIRICAL</div>'
+        '<div class="sb-brand">东盟政经终端</div>'
+        '</div>'
+        '<button class="sb-close-btn" id="sidebarCloseBtn" type="button" aria-label="关闭国家菜单">✕</button>'
+        '</div>'
+        '<nav class="sb-nav">'
+        f'<a class="{overview_cls}" href="{html.escape(overview_href)}" data-sb-country="asean">'
+        '<span class="sb-left"><span class="sb-flag">🌏</span><span class="sb-name">东盟全景总览</span></span>'
+        f'<span class="sb-right"><span class="sb-cnt" data-sb-count="asean">{html.escape(asean_cnt_txt)}</span></span>'
+        '</a>'
+        '<div class="sb-group-label">核心经济体 · ASEAN-6</div>'
+        + "".join(core_items)
+        + '<div class="sb-group-label">新兴与前沿 · CLMBT</div>'
+        + "".join(emerging_items)
+        + '</nav>'
+        '<div class="sb-foot">'
+        f'<a class="sb-foot-link" href="{html.escape(asean_pdf_href)}" download>📄 东盟联合晨报 PDF</a>'
+        f'<a class="sb-foot-link" href="{html.escape(asean_csv_href)}" download>📊 全东盟面板 CSV</a>'
+        '</div>'
+        '</aside>'
+        '<div class="sidebar-backdrop" id="sidebarBackdrop"></div>'
+    )
+
+
+def render_sidebar_script(from_dir: str) -> str:
+    """侧边栏移动端抽屉交互 + 自动拉取 countries_manifest.json 实时同步 11 国条目角标。"""
+    manifest_url = root_prefix_for(from_dir) + "countries_manifest.json"
+    return f"""
+    (function initCountrySidebar() {{
+      const sb = document.getElementById("countrySidebar");
+      const bd = document.getElementById("sidebarBackdrop");
+      const openBtn = document.getElementById("mobileCountryBtn");
+      const closeBtn = document.getElementById("sidebarCloseBtn");
+      function toggle(show) {{
+        if (!sb || !bd) return;
+        sb.classList.toggle("open", show);
+        bd.classList.toggle("open", show);
+        document.body.style.overflow = show ? "hidden" : "";
+      }}
+      if (openBtn) openBtn.addEventListener("click", () => toggle(true));
+      if (closeBtn) closeBtn.addEventListener("click", () => toggle(false));
+      if (bd) bd.addEventListener("click", () => toggle(false));
+      document.addEventListener("keydown", (e) => {{
+        if (e.key === "Escape" && sb && sb.classList.contains("open")) toggle(false);
+      }});
+
+      if (location.protocol !== "file:") {{
+        fetch({json.dumps(manifest_url)}, {{ cache: "no-cache" }})
+          .then((r) => (r.ok ? r.json() : null))
+          .then((data) => {{
+            if (!data || !data.countries) return;
+            if (typeof data.total_curated === "number") {{
+              const aEl = document.querySelector('[data-sb-count="asean"]');
+              if (aEl) aEl.textContent = String(data.total_curated);
+            }}
+            Object.entries(data.countries).forEach(([code, info]) => {{
+              const cEl = document.querySelector('[data-sb-count="' + code + '"]');
+              if (cEl && typeof info.curated_count === "number") {{
+                cEl.textContent = String(info.curated_count);
+              }}
+              const sEl = document.querySelector('[data-sb-shock="' + code + '"]');
+              if (sEl) {{
+                sEl.classList.toggle("show", Number(info.high_shocks || 0) > 0);
+              }}
+            }});
+          }})
+          .catch(() => {{}});
+      }}
+    }})();
+"""
+
 
 def render_html(
     articles: List[Dict[str, Any]],
@@ -166,6 +619,8 @@ def render_html(
     snapshot_label: str = "",
     pdf_href: str = "",
     pdf_download_name: str = "",
+    from_dir: Optional[str] = None,
+    manifest: Optional[Dict[str, Any]] = None,
 ) -> str:
     dt_cn = generated_at.astimezone(TZ_CN)
     weekday_cn = _WEEKDAYS_CN[dt_cn.weekday()]
@@ -174,7 +629,31 @@ def render_html(
     high_shock_cnt = sum(1 for a in articles if a.get("shock_level") == "high")
     ok_sources = sum(1 for s in source_report if not s.get("error"))
 
+    active_code = str(COUNTRY_CONFIG.get("code") or "vn")
+    active_flag = str(COUNTRY_CONFIG.get("flag") or "🇻🇳")
+    active_zh = str(COUNTRY_CONFIG.get("name_zh") or "越南")
+    active_en_slug = str(COUNTRY_CONFIG.get("name_en") or "Vietnam").lower().replace(" ", "_")
+    base_subdir = str(COUNTRY_CONFIG.get("output_subdir") or "")
+    if from_dir is None:
+        if snapshot_label:
+            eff_from_dir = f"{base_subdir}/archive" if base_subdir else "archive"
+        else:
+            eff_from_dir = base_subdir
+    else:
+        eff_from_dir = from_dir
+
+    sidebar_html = render_country_sidebar_html(
+        active_code=active_code,
+        from_dir=eff_from_dir,
+        manifest=manifest,
+        current_count=len(articles),
+        current_high=high_shock_cnt,
+    )
+    sidebar_js = render_sidebar_script(eff_from_dir)
+
     # 顶部单行汇率行情条（FT / Bloomberg 风格精简 Ticker）
+    fx_ccy = str((fx or {}).get("currency") or COUNTRY_CONFIG.get("currency") or "VND").upper()
+    fx_src_label = str((fx or {}).get("source") or COUNTRY_CONFIG.get("fx_source_label") or "参考汇价")
     fx_items_html = ""
     if fx and fx.get("items"):
         parts = []
@@ -188,18 +667,18 @@ def render_html(
                 chg_html = f'<span class="tk-chg {cls}">{chg:+.2f}%</span>'
             parts.append(
                 f'<span class="tk-item">'
-                f'<span class="tk-code">{html.escape(r["code"])}/VND</span>'
-                f'<span class="tk-val">{r["sell"]:,.2f}</span>{chg_html}'
+                f'<span class="tk-code">{html.escape(r["code"])}/{html.escape(fx_ccy)}</span>'
+                f'<span class="tk-val">{format_fx_value(r["sell"])}</span>{chg_html}'
                 f"</span>"
             )
         if parts:
             fx_items_html = (
-                '<span class="tk-label">Vietcombank</span>'
+                f'<span class="tk-label">{html.escape(fx_src_label)}</span>'
                 + '<span class="tk-sep">·</span>'.join(parts)
                 + f'<a class="tk-csv" href="{link_prefix}fx_rates.csv" download title="下载日度汇率序列 CSV">下载汇率</a>'
             )
     if not fx_items_html:
-        fx_items_html = '<span class="tk-label">Vietcombank 汇率暂不可用</span>'
+        fx_items_html = f'<span class="tk-label">{html.escape(fx_src_label)} 暂不可用</span>'
 
     snapshot_html = (
         f'<div class="snapshot-banner">历史存档期次：<strong>{html.escape(snapshot_label)}</strong>'
@@ -287,7 +766,7 @@ def render_html(
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-title" content="越南简报" />
+  <meta name="apple-mobile-web-app-title" content="{html.escape(active_zh)}简报" />
   <meta name="theme-color" content="#FBF8F3" />
   <title>{html.escape(COUNTRY_CONFIG['title'])} · {html.escape(COUNTRY_CONFIG['title_en'])}</title>
   <script>
@@ -447,6 +926,7 @@ def render_html(
     /* ---- 2. FT / 经济学人经典报头 ---- */
     .masthead {{
       max-width: 1240px;
+      width: 100%;
       margin: 0 auto;
       padding: 14px 24px 0;
     }}
@@ -1616,11 +2096,16 @@ def render_html(
       .reader-sheet {{ max-height: 92vh; border-radius: 14px 14px 0 0; }}
       .reader-scroll {{ padding: 18px 18px 24px; }}
     }}
+{SIDEBAR_CSS}
   </style>
 </head>
 <body>
+<div class="site-shell">
+  {sidebar_html}
+  <div class="site-main">
   <div class="market-ribbon" role="region" aria-label="市场汇率与本期概览">
     <div class="market-ribbon-inner">
+      <button class="mobile-country-btn" id="mobileCountryBtn" type="button">☰ {active_flag} {html.escape(active_zh)} ▾</button>
       <div class="tk-track">{fx_items_html}</div>
       <div class="ribbon-stats">
         <span>今日精选 <strong>{len(articles)}</strong></span>
@@ -1685,6 +2170,8 @@ def render_html(
       <div class="footer-sources" id="sourceStatus"></div>
     </footer>
   </main>
+  </div>
+</div>
 
   <div class="reader-backdrop" id="readerModal" role="dialog" aria-modal="true" aria-labelledby="readerTitle">
     <div class="reader-sheet">
@@ -2236,7 +2723,7 @@ def render_html(
       const url = URL.createObjectURL(blob);
       const a = document.createElement("a");
       a.href = url;
-      a.download = "vietnam_empirical_events_{dt_cn.strftime('%Y%m%d')}.csv";
+      a.download = "{active_en_slug}_empirical_events_{dt_cn.strftime('%Y%m%d')}.csv";
       document.body.appendChild(a);
       a.click();
       document.body.removeChild(a);
@@ -2271,7 +2758,7 @@ def render_html(
       btn.disabled = true;
       btn.textContent = "抓取更新中…";
       try {{
-        const res = await fetch("/api/refresh", {{ method: "POST" }});
+        const res = await fetch("/api/refresh?country={active_code}", {{ method: "POST" }});
         if (!res.ok) throw new Error("HTTP " + res.status);
         showToast("已更新最新新闻与 CSV 底表，正在刷新页面…");
         setTimeout(() => location.reload(), 500);
@@ -2295,6 +2782,7 @@ def render_html(
 
     render();
     openFromHash();
+    {sidebar_js}
   </script>
 </body>
 </html>
@@ -2304,21 +2792,40 @@ def render_html(
 def render_fx_csv(series: List[Dict[str, Any]]) -> str:
     buf = io.StringIO()
     writer = csv.writer(buf)
-    writer.writerow(["snap_date", "as_of_vn_time", "source", "currency", "buy", "transfer", "sell"])
+    c_code = str(COUNTRY_CONFIG.get("code", "vn")).upper()
+    c_zh = str(COUNTRY_CONFIG.get("name_zh", "越南"))
+    local_ccy = str(COUNTRY_CONFIG.get("currency", "VND")).upper()
+    writer.writerow(["country_code", "country_zh", "local_currency", "snap_date", "as_of", "source", "currency", "buy", "transfer", "sell"])
     for r in series:
-        writer.writerow([r["snap_date"], r.get("as_of", ""), r.get("source", ""), r["code"], r.get("buy"), r.get("transfer"), r.get("sell")])
+        writer.writerow([
+            c_code, c_zh, local_ccy, r["snap_date"], r.get("as_of", ""), r.get("source", ""),
+            r["code"], r.get("buy"), r.get("transfer"), r.get("sell"),
+        ])
     return buf.getvalue()
 
 
-def render_archive_index(entries: List[Dict[str, Any]]) -> str:
+def render_archive_index(
+    entries: List[Dict[str, Any]],
+    *,
+    from_dir: Optional[str] = None,
+    manifest: Optional[Dict[str, Any]] = None,
+) -> str:
+    active_code = str(COUNTRY_CONFIG.get("code") or "vn")
+    active_flag = str(COUNTRY_CONFIG.get("flag") or "🇻🇳")
+    active_zh = str(COUNTRY_CONFIG.get("name_zh") or "越南")
+    base_subdir = str(COUNTRY_CONFIG.get("output_subdir") or "")
+    eff_from_dir = from_dir if from_dir is not None else (f"{base_subdir}/archive" if base_subdir else "archive")
+    sidebar_html = render_country_sidebar_html(active_code=active_code, from_dir=eff_from_dir, manifest=manifest)
+    sidebar_js = render_sidebar_script(eff_from_dir)
+
     row_items = []
     for e in entries:
         date_esc = html.escape(e["date"])
         file_esc = html.escape(e["file"])
         pdf_file = e.get("pdf") or ""
         pdf_link = (
-            f'<a class="pdf-btn" href="{html.escape(pdf_file)}" download="越南政经简报_{date_esc}.pdf" '
-            f'title="下载 {date_esc} 单页 A4 极简早报 PDF">⬇ 下载 PDF</a>'
+            f'<a class="pdf-btn" href="{html.escape(pdf_file)}" download="{html.escape(active_zh)}政经简报_{date_esc}.pdf" '
+            f'title="下载 {date_esc} 单页 A4 投行晨报 PDF">⬇ 下载 PDF</a>'
             if pdf_file
             else ""
         )
@@ -2355,27 +2862,36 @@ def render_archive_index(entries: List[Dict[str, Any]]) -> str:
     :root {{
       --bg: #FBF8F3;
       --surface: #FFFFFF;
+      --surface-warm: #F3EDE2;
+      --surface-subtle: #F7F3EB;
       --ink: #121417;
+      --ink-body: #373D47;
       --ink-muted: #6E7683;
       --rule: #E6DFD3;
       --rule-strong: #121417;
       --accent: #990F3D;
+      --accent-soft: rgba(153, 15, 61, 0.08);
       --font-serif: "Songti SC", "STSong", "Noto Serif SC", Georgia, serif;
       --font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
     }}
     [data-theme="dark"] {{
       --bg: #0F1216;
       --surface: #171B21;
+      --surface-warm: #1D232C;
+      --surface-subtle: #1B2028;
       --ink: #F3F4F6;
+      --ink-body: #C5CBD6;
       --ink-muted: #8A93A2;
       --rule: #262E3B;
       --rule-strong: #E5E7EB;
       --accent: #E85D85;
+      --accent-soft: rgba(232, 93, 133, 0.14);
     }}
     * {{ box-sizing: border-box; }}
     body {{ margin: 0; background: var(--bg); color: var(--ink); font-family: var(--font-sans); line-height: 1.6; }}
-    .wrap {{ max-width: 820px; margin: 0 auto; padding: 24px 20px 60px; }}
-    .top-link {{ display: inline-block; font-size: 13px; color: var(--ink-muted); text-decoration: none; margin-bottom: 14px; }}
+    .wrap {{ max-width: 860px; width: 100%; margin: 0 auto; padding: 24px 20px 60px; }}
+    .top-bar {{ display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 14px; flex-wrap: wrap; }}
+    .top-link {{ display: inline-block; font-size: 13px; color: var(--ink-muted); text-decoration: none; }}
     .top-link:hover {{ color: var(--accent); }}
     header {{
       border-top: 2px solid var(--rule-strong);
@@ -2416,11 +2932,18 @@ def render_archive_index(entries: List[Dict[str, Any]]) -> str:
       .row-main {{ flex-basis: 100%; }}
       .row-actions {{ width: 100%; justify-content: flex-end; }}
     }}
+{SIDEBAR_CSS}
   </style>
 </head>
 <body>
+<div class="site-shell">
+  {sidebar_html}
+  <div class="site-main">
   <div class="wrap">
-    <a class="top-link" href="../index.html">← 返回最新一期简报</a>
+    <div class="top-bar">
+      <a class="top-link" href="../index.html">← 返回{html.escape(active_zh)}最新一期简报</a>
+      <button class="mobile-country-btn" id="mobileCountryBtn" type="button">☰ {active_flag} {html.escape(active_zh)} ▾</button>
+    </div>
     <header>
       <div class="eyebrow">ARCHIVE EDITIONS · {html.escape(COUNTRY_CONFIG['title_en'])}</div>
       <h1>往期简报存档</h1>
@@ -2429,6 +2952,11 @@ def render_archive_index(entries: List[Dict[str, Any]]) -> str:
       {rows}
     </main>
   </div>
+  </div>
+</div>
+<script>
+{sidebar_js}
+</script>
 </body>
 </html>
 """
@@ -2445,6 +2973,7 @@ def write_outputs(
     fx: Optional[Dict[str, Any]] = None,
     fx_series: Optional[List[Dict[str, Any]]] = None,
     site_url: Optional[str] = None,
+    skip_pdf: bool = False,
 ) -> Dict[str, Optional[Path]]:
     output_dir.mkdir(parents=True, exist_ok=True)
     archive_dir = output_dir / "archive"
@@ -2455,8 +2984,12 @@ def write_outputs(
     day = dt_cn.strftime("%Y-%m-%d")
     mode_label = f"AI 实证提炼 ({llm_model})" if llm_enabled else "零密钥直出模式"
     eff_site_url = (site_url if site_url is not None else os.environ.get("SITE_URL", "")).strip()
+    active_zh = str(COUNTRY_CONFIG.get("name_zh") or "越南")
+    base_subdir = str(COUNTRY_CONFIG.get("output_subdir") or "")
+    root_out = output_dir.parent.parent if base_subdir.count("/") == 1 else output_dir
+    manifest = _load_manifest_safe(root_out)
 
-    # 1. 先生成单页 A4 极简早报 HTML 并导出 PDF（含每日存档副本）
+    # 1. 先生成单页 A4 投行宏观晨报 HTML 并导出 PDF（含每日存档副本）
     print_html_path = output_dir / "briefing_print.html"
     latest_pdf_path = output_dir / "briefing_latest.pdf"
     archive_pdf_path = archive_dir / f"{day}.pdf"
@@ -2469,11 +3002,13 @@ def write_outputs(
         output_dir=output_dir,
     )
     print_html_path.write_text(print_html_text, encoding="utf-8")
-    pdf_ok = export_html_to_pdf(print_html_path, latest_pdf_path)
+    pdf_ok = False if skip_pdf else export_html_to_pdf(print_html_path, latest_pdf_path)
     if pdf_ok:
         shutil.copy2(latest_pdf_path, archive_pdf_path)
+    has_latest_pdf = pdf_ok or latest_pdf_path.is_file()
+    has_arch_pdf = pdf_ok or archive_pdf_path.is_file()
 
-    pdf_dl_name = f"越南政经简报_{day}.pdf"
+    pdf_dl_name = f"{active_zh}政经简报_{day}.pdf"
     md_text = render_markdown(articles, generated_at=now, mode_label=mode_label)
     csv_text = render_csv(all_archive_events)
     common = dict(
@@ -2484,13 +3019,15 @@ def write_outputs(
         markdown_text=md_text,
         csv_text=csv_text,
         fx=fx,
+        manifest=manifest,
     )
     html_text = render_html(
         articles,
         source_report,
         link_prefix="",
-        pdf_href="briefing_latest.pdf" if pdf_ok else "",
+        pdf_href="briefing_latest.pdf" if has_latest_pdf else "",
         pdf_download_name=pdf_dl_name,
+        from_dir=base_subdir,
         **common,
     )
 
@@ -2508,13 +3045,14 @@ def write_outputs(
         json.dumps(
             {
                 "generated_at": dt_cn.isoformat(),
-                "country": COUNTRY_CONFIG,
+                "country": dict(COUNTRY_CONFIG),
                 "mode": "llm" if llm_enabled else "heuristic",
                 "sources": source_report,
                 "fx": fx or {},
                 "curated_count": len(articles),
+                "high_shocks": sum(1 for a in articles if a.get("shock_level") == "high"),
                 "archive_count": len(all_archive_events),
-                "pdf": "briefing_latest.pdf" if pdf_ok else "",
+                "pdf": "briefing_latest.pdf" if has_latest_pdf else "",
                 "articles": articles,
             },
             ensure_ascii=False,
@@ -2524,13 +3062,15 @@ def write_outputs(
     )
 
     # 每日存档：archive/YYYY-MM-DD.html + .md + .pdf，同日多次运行以最后一次为准
+    arch_from_dir = f"{base_subdir}/archive" if base_subdir else "archive"
     snapshot_html = render_html(
         articles,
         source_report,
         link_prefix="../",
         snapshot_label=day,
-        pdf_href=f"{day}.pdf" if pdf_ok else "",
+        pdf_href=f"{day}.pdf" if has_arch_pdf else "",
         pdf_download_name=pdf_dl_name,
+        from_dir=arch_from_dir,
         **common,
     )
     (archive_dir / f"{day}.html").write_text(snapshot_html, encoding="utf-8")
@@ -2561,7 +3101,10 @@ def write_outputs(
         for d, v in sorted(meta.items(), reverse=True)
         if (archive_dir / f"{d}.html").exists()
     ]
-    (archive_dir / "index.html").write_text(render_archive_index(entries), encoding="utf-8")
+    (archive_dir / "index.html").write_text(
+        render_archive_index(entries, from_dir=arch_from_dir, manifest=manifest),
+        encoding="utf-8",
+    )
 
     return {
         "html": html_path,

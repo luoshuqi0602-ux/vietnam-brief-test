@@ -19,16 +19,21 @@ from urllib.parse import parse_qs, urljoin, urlparse
 
 from config import (
     CATEGORY_KEYWORDS,
+    COUNTRY_CONFIG,
+    COUNTRY_KEYWORDS,
+    COUNTRY_TIER1_PUBLISHERS,
     HARD_NOISE_KEYWORDS,
     LOW_QUALITY_PUBLISHERS,
     PROTOCOL_DIPLOMACY_KEYWORDS,
     SOURCES,
     SUBSTANTIVE_KEEP_KEYWORDS,
-    VIETNAM_KEYWORDS,
     NewsSource,
 )
 
-_ALL_TOPIC_KEYWORDS = sorted({kw for kws in CATEGORY_KEYWORDS.values() for kw in kws} | set(SUBSTANTIVE_KEEP_KEYWORDS))
+
+def _all_topic_keywords() -> List[str]:
+    return sorted({kw for kws in CATEGORY_KEYWORDS.values() for kw in kws} | set(SUBSTANTIVE_KEEP_KEYWORDS))
+
 
 USER_AGENT = (
     "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
@@ -53,9 +58,29 @@ PUBLISHER_NORMALIZE = {
     "thông tấn xã việt nam": "越通社 VNA",
     "vietnam investment review": "VIR",
     "vietnamplus": "VietnamPlus 越通社",
+    "the straits times": "The Straits Times",
+    "the business times": "The Business Times",
+    "channel newsasia": "CNA",
+    "bangkok post": "Bangkok Post",
+    "the jakarta post": "The Jakarta Post",
+    "jakarta globe": "Jakarta Globe",
+    "antara news": "Antara News EN",
+    "cnbc indonesia": "CNBC Indonesia",
+    "the edge malaysia": "The Edge Malaysia",
+    "free malaysia today": "FMT Business",
+    "malay mail": "Malay Mail",
+    "businessworld online": "BusinessWorld PH",
+    "philippine daily inquirer": "Inquirer Business",
+    "the philippine star": "Philstar Business",
+    "khmer times": "Khmer Times",
+    "the phnom penh post": "Phnom Penh Post",
+    "the laotian times": "Laotian Times",
+    "the irrawaddy": "The Irrawaddy",
+    "borneo bulletin online": "Borneo Bulletin",
+    "tatoli": "Tatoli EN",
 }
 
-TIER1_PUBLISHERS = {"Bloomberg", "Reuters", "FT", "Nikkei Asia", "The Diplomat", "SCMP", "VnExpress 财经"}
+TIER1_PUBLISHERS = COUNTRY_TIER1_PUBLISHERS
 
 
 def _http_get(url: str, timeout: int = 10, max_bytes: Optional[int] = None) -> Tuple[bytes, str]:
@@ -143,14 +168,14 @@ def _extract_image_from_item(item: ET.Element, raw_desc: str) -> str:
 
 
 def _parse_pubdate(raw_date: str, link: str = "") -> str:
-    tz_vn = timezone(timedelta(hours=7))
+    tz_local = timezone(timedelta(hours=float(COUNTRY_CONFIG.get("tz_offset", 7))))
     # 越南政府网 (cn/en.baochinhphu.vn) RSS 常把 pubDate 错写成服务器当前时间，而 URL 内嵌真实发布时间 YYMMDDHHMMSS（越南时间 UTC+7）
     if link and "baochinhphu.vn" in link:
         m_url = re.search(r"-11\d(\d{2})(\d{2})(\d{2})(\d{2})(\d{2})(\d{2})\d*\.htm", link)
         if m_url:
             try:
                 yy, mo, dd, hh, mi, ss = (int(x) for x in m_url.groups())
-                return datetime(2000 + yy, mo, dd, hh, mi, ss, tzinfo=tz_vn).astimezone(timezone.utc).isoformat()
+                return datetime(2000 + yy, mo, dd, hh, mi, ss, tzinfo=timezone(timedelta(hours=7))).astimezone(timezone.utc).isoformat()
             except ValueError:
                 pass
     if not raw_date:
@@ -165,9 +190,16 @@ def _parse_pubdate(raw_date: str, link: str = "") -> str:
         return dt.astimezone(timezone.utc).isoformat()
     except Exception:
         pass
+    try:
+        dt_iso = datetime.fromisoformat(cleaned.replace("Z", "+00:00"))
+        if dt_iso.tzinfo is None:
+            dt_iso = dt_iso.replace(tzinfo=tz_local)
+        return dt_iso.astimezone(timezone.utc).isoformat()
+    except ValueError:
+        pass
     for fmt in ("%m/%d/%Y %I:%M:%S %p", "%m/%d/%Y %H:%M:%S", "%d/%m/%Y %H:%M:%S"):
         try:
-            return datetime.strptime(cleaned, fmt).replace(tzinfo=tz_vn).astimezone(timezone.utc).isoformat()
+            return datetime.strptime(cleaned, fmt).replace(tzinfo=tz_local).astimezone(timezone.utc).isoformat()
         except Exception:
             continue
     for fmt in ("%Y-%m-%dT%H:%M:%SZ", "%Y-%m-%d %H:%M:%S", "%a, %d %b %Y %H:%M:%S"):
@@ -185,18 +217,18 @@ def _normalize_publisher(name: str) -> str:
 
 
 def _is_empirical_worthy(source: NewsSource, title: str, summary: str, publisher: str = "") -> bool:
-    """金融实证过滤：剔除硬噪音、百科词条、日韩文转载、非越南新闻与纯礼宾外交通稿。"""
+    """金融实证过滤：剔除硬噪音、百科词条、日韩文转载、非目标国新闻与纯礼宾外交通稿。"""
     title_low = title.lower()
     noise_blob = f"{title} {summary} {publisher}".lower()
-    # 越南相关性只检查正文与标题，避免信源名（如“国际外媒越南政经”）本身带“越南”造成误放
-    vn_blob = f"{title} {summary}".lower()
+    # 国家相关性只检查正文与标题，避免信源名本身带国家名造成误放
+    country_blob = f"{title} {summary}".lower()
 
     if any(noise in noise_blob for noise in HARD_NOISE_KEYWORDS):
         return False
-    # Bing 检索偶尔混入日文/韩文转载，统一剔除（中文/英文/越文保留）
+    # Bing 检索偶尔混入日文/韩文转载，统一剔除（保留中/英/东盟各国语种）
     if re.search(r"[\u3040-\u30ff\uac00-\ud7af]", title):
         return False
-    if source.strict_vietnam_filter and not any(kw in vn_blob for kw in VIETNAM_KEYWORDS):
+    if source.strict_country_filter and not any(kw in country_blob for kw in COUNTRY_KEYWORDS):
         return False
 
     # Bing 宽检索：剔除内容农场转载，并要求标题或摘要命中政经/金融主题词
@@ -204,7 +236,7 @@ def _is_empirical_worthy(source: NewsSource, title: str, summary: str, publisher
         pub_low = (publisher or "").lower()
         if any(bad in pub_low for bad in LOW_QUALITY_PUBLISHERS):
             return False
-        if not any(kw in vn_blob for kw in _ALL_TOPIC_KEYWORDS):
+        if not any(kw in country_blob for kw in _all_topic_keywords()):
             return False
 
     is_protocol = any(re.search(pat, title_low) for pat in PROTOCOL_DIPLOMACY_KEYWORDS)
@@ -251,13 +283,35 @@ def _fetch_single_source(
         return source, [], f"{type(e).__name__}: {str(e)[:120]}"
 
     results: List[Dict[str, Any]] = []
-    for item in root.findall(".//item")[:max_per_source]:
-        title = _clean_html(item.findtext("title") or "")
-        link = (item.findtext("link") or "").strip()
+    entries = root.findall(".//item")
+    is_atom = False
+    if not entries:
+        entries = root.findall(".//{http://www.w3.org/2005/Atom}entry")
+        is_atom = bool(entries)
+
+    for item in entries[:max_per_source]:
+        if is_atom:
+            title = _clean_html(item.findtext("{http://www.w3.org/2005/Atom}title") or "")
+            link_el = item.find("{http://www.w3.org/2005/Atom}link")
+            link = (link_el.attrib.get("href", "") if link_el is not None else "").strip()
+            raw_desc = (
+                item.findtext("{http://www.w3.org/2005/Atom}summary")
+                or item.findtext("{http://www.w3.org/2005/Atom}content")
+                or ""
+            )
+            raw_pub = (
+                item.findtext("{http://www.w3.org/2005/Atom}published")
+                or item.findtext("{http://www.w3.org/2005/Atom}updated")
+                or ""
+            )
+        else:
+            title = _clean_html(item.findtext("title") or "")
+            link = (item.findtext("link") or "").strip()
+            raw_desc = item.findtext("description") or ""
+            raw_pub = item.findtext("pubDate") or ""
         if not title or not link:
             continue
 
-        raw_desc = item.findtext("description") or ""
         image_url = _extract_image_from_item(item, raw_desc)
         summary = _clean_html(raw_desc)
         summary = re.sub(r"^(VGP\s*[-–—－:]\s*|\(VGP\)\s*[-–—－:]?\s*)", "", summary).strip()
@@ -288,9 +342,9 @@ def _fetch_single_source(
         if apply_filter and not passed:
             continue
 
-        pub_iso = _parse_pubdate(item.findtext("pubDate") or "", link)
+        pub_iso = _parse_pubdate(raw_pub, link)
         article_id = hashlib.sha256(link.encode("utf-8")).hexdigest()[:16]
-        tier_bonus = 2 if source_display in TIER1_PUBLISHERS else 0
+        tier_bonus = 2 if source_display in COUNTRY_TIER1_PUBLISHERS else 0
 
         results.append(
             {
@@ -764,13 +818,15 @@ def enrich_missing_images(items: List[Dict[str, Any]], max_workers: int = 6) -> 
     return found
 
 
-def fetch_vietnam_news(
+def fetch_country_news(
     *,
     llm_enabled: bool = False,
+    include_local: bool = False,
     include_vi: bool = False,
     max_per_source: int = 16,
 ) -> Tuple[List[Dict[str, Any]], List[Dict[str, Any]]]:
-    active_sources = [s for s in SOURCES if (llm_enabled or include_vi or not s.requires_llm)]
+    allow_local = include_local or include_vi
+    active_sources = [s for s in SOURCES if (llm_enabled or allow_local or not s.requires_llm)]
     all_items: List[Dict[str, Any]] = []
     report: List[Dict[str, Any]] = []
 
@@ -784,3 +840,7 @@ def fetch_vietnam_news(
     deduped = _deduplicate_items(all_items)
     report.sort(key=lambda r: r["name"])
     return deduped, report
+
+
+# 保持向后兼容的别名
+fetch_vietnam_news = fetch_country_news

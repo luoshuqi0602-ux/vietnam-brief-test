@@ -29,6 +29,7 @@ from email.utils import formataddr
 from typing import Any, Dict, List
 
 from config import CATEGORIES, COUNTRY_CONFIG, DISPLAY
+from indicators import format_fx_value
 
 TZ_CN = timezone(timedelta(hours=8))
 SHOCK_RANK = {"high": 3, "medium": 2, "low": 1}
@@ -60,12 +61,15 @@ def _cat_label(a: Dict[str, Any]) -> str:
 def _fx_line(fx: Dict[str, Any]) -> str:
     if not fx or not fx.get("items"):
         return ""
+    ccy = fx.get("currency") or COUNTRY_CONFIG.get("currency", "VND")
+    src = fx.get("source") or COUNTRY_CONFIG.get("fx_source_label", "参考汇价")
+    watch = ("EUR", "CNY") if ccy == "USD" else ("USD", "CNY")
     parts = []
     for r in fx["items"]:
-        if r["code"] in ("USD", "CNY") and r.get("sell"):
+        if r["code"] in watch and r.get("sell"):
             chg = f"（{r['chg_pct']:+.2f}%）" if r.get("chg_pct") is not None else ""
-            parts.append(f"{r['code']}/VND 卖出 {r['sell']:,.0f}{chg}")
-    return "Vietcombank 牌价：" + "；".join(parts) if parts else ""
+            parts.append(f"{r['code']}/{ccy} {format_fx_value(r['sell'])}{chg}")
+    return f"{src}：" + "；".join(parts) if parts else ""
 
 
 def _send_feishu(webhook: str, secret: str, title: str, items: List[Dict[str, Any]], site_url: str, fx_text: str) -> str:

@@ -1,0 +1,1452 @@
+{
+  "generated_at": "2026-12-05T22:27:56.801086+08:00",
+  "country": {
+    "code": "sg",
+    "flag": "🇸🇬",
+    "name_zh": "新加坡",
+    "name_en": "Singapore",
+    "title": "新加坡金融实证政经简报",
+    "title_en": "SINGAPORE EMPIRICAL FINANCE BRIEF",
+    "subtitle": "面向金融实证研究的金管局 MAS 汇率框架、SGX 股市振兴、主权财富与亚太金融中心监管追踪",
+    "currency": "SGD",
+    "fx_quote_mode": "per_base",
+    "fx_source_label": "OpenER 汇价",
+    "tz_offset": 8.0,
+    "output_subdir": "countries/sg",
+    "db_rel": "data/countries/sg.db",
+    "update_time_label": "每日 08:30 / 12:00 / 18:00 自动更新",
+    "footer_note": "仅供内部研究参考 · 新闻内容与配图版权归原媒体所有"
+  },
+  "mode": "heuristic",
+  "sources": [
+    {
+      "id": "cna_biz",
+      "name": "CNA 亚洲新闻台商业",
+      "lang": "en",
+      "count": 1,
+      "error": null
+    },
+    {
+      "id": "cna_sg",
+      "name": "CNA 新加坡本地",
+      "lang": "en",
+      "count": 15,
+      "error": null
+    },
+    {
+      "id": "gnews_zh_finance",
+      "name": "中文新加坡政经快讯",
+      "lang": "zh",
+      "count": 9,
+      "error": null
+    },
+    {
+      "id": "bt_sg",
+      "name": "商业时报 BT Singapore",
+      "lang": "en",
+      "count": 15,
+      "error": null
+    },
+    {
+      "id": "gnews_en_intl",
+      "name": "国际外媒新加坡政经",
+      "lang": "en",
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "bing_macro",
+      "name": "宏观、通胀与新元市场（Bing）",
+      "lang": "en",
+      "count": 0,
+      "error": "ParseError: syntax error: line 1, column 0"
+    },
+    {
+      "id": "bing_politics",
+      "name": "政局、预算与治理（Bing）",
+      "lang": "en",
+      "count": 0,
+      "error": "ParseError: syntax error: line 1, column 0"
+    },
+    {
+      "id": "bing_official",
+      "name": "新加坡官方机构（MAS/MTI/SGX/EDB/MOF）",
+      "lang": "en",
+      "count": 0,
+      "error": "ParseError: syntax error: line 1, column 0"
+    },
+    {
+      "id": "gnews_en_politics",
+      "name": "新加坡政局与治理观察",
+      "lang": "en",
+      "count": 15,
+      "error": null
+    },
+    {
+      "id": "gnews_en_trade",
+      "name": "新加坡贸易与关税线索",
+      "lang": "en",
+      "count": 10,
+      "error": null
+    },
+    {
+      "id": "gnews_en_policy",
+      "name": "新加坡金管局与监管线索",
+      "lang": "en",
+      "count": 7,
+      "error": null
+    },
+    {
+      "id": "gnews_en_credit",
+      "name": "新加坡银行与主权资本",
+      "lang": "en",
+      "count": 9,
+      "error": null
+    },
+    {
+      "id": "st_biz",
+      "name": "海峡时报商业",
+      "lang": "en",
+      "count": 6,
+      "error": null
+    },
+    {
+      "id": "st_sg",
+      "name": "海峡时报新加坡",
+      "lang": "en",
+      "count": 15,
+      "error": null
+    },
+    {
+      "id": "bing_trade",
+      "name": "贸易、关税与芯片管制（Bing）",
+      "lang": "en",
+      "count": 0,
+      "error": "ParseError: syntax error: line 1, column 0"
+    },
+    {
+      "id": "bing_policy",
+      "name": "金管局与金融监管（Bing）",
+      "lang": "en",
+      "count": 0,
+      "error": "ParseError: syntax error: line 1, column 0"
+    },
+    {
+      "id": "bing_credit",
+      "name": "银行、主权基金与企业（Bing）",
+      "lang": "en",
+      "count": 0,
+      "error": "ParseError: syntax error: line 1, column 0"
+    }
+  ],
+  "fx": {
+    "snap_date": "2026-12-05",
+    "as_of": "2026-12-05 00:02 UTC",
+    "source": "OpenER",
+    "currency": "SGD",
+    "items": [
+      {
+        "snap_date": "2026-12-05",
+        "source": "OpenER",
+        "as_of": "2026-12-05 00:02 UTC",
+        "code": "USD",
+        "buy": 1.295319,
+        "transfer": 1.295319,
+        "sell": 1.295319,
+        "chg_pct": null
+      },
+      {
+        "snap_date": "2026-12-05",
+        "source": "OpenER",
+        "as_of": "2026-12-05 00:02 UTC",
+        "code": "CNY",
+        "buy": 0.193892,
+        "transfer": 0.193892,
+        "sell": 0.193892,
+        "chg_pct": null
+      },
+      {
+        "snap_date": "2026-12-05",
+        "source": "OpenER",
+        "as_of": "2026-12-05 00:02 UTC",
+        "code": "EUR",
+        "buy": 1.402159,
+        "transfer": 1.402159,
+        "sell": 1.402159,
+        "chg_pct": null
+      },
+      {
+        "snap_date": "2026-12-05",
+        "source": "OpenER",
+        "as_of": "2026-12-05 00:02 UTC",
+        "code": "JPY",
+        "buy": 0.008059,
+        "transfer": 0.008059,
+        "sell": 0.008059,
+        "chg_pct": null
+      }
+    ]
+  },
+  "curated_count": 24,
+  "high_shocks": 4,
+  "archive_count": 80,
+  "pdf": "briefing_latest.pdf",
+  "articles": [
+    {
+      "id": "63860ac334f2963d",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYmFQanpNcHFsVmlpNmtCMTB6dWI2TDhrV25jakFsUmxWeWduVFNEelhSWU0tdGo0THhmTVk4YlBtWl8xdVBMVzc0aExHMzl1SnNScVFhMEt3XzJpOXRqLU91ZGh5R3JZUk0yR1U0NXJqOTF1V256V2dKN0NsUExobW9tWFQ0TWthektpTUdQdW9hcEoyRXNfamVPa09Wb2JfNEU3eFUxVFdCcHd2THlRM3lvUk02b3ZhQWJ3OGhBa0s2bi1yMTE4a1VWck03TXBNT2kw0gHYAUFVX3lxTE9HS2dxb1NmeV9STTJUc0JfMmNzV29qSk1YWEdOV05scUEzbnhZaHBOSUg4RmxfU0RjRkQya2Z6TnRUdzJrRFF2dE9pcDFQWDdvS0RkVFZhWnVSa0tmTGJnLWhXR1FseF9OSng3aWtFeFlxaWFoZENDM1Y5VG1VeUtVSVBfdk52VHZhcGNCemhOQjdhbzh4ak1hcnd4MlZQSEtPWXBkVGptMU1jbVNsMmQtTzRiWExSbFp2VmF1VXVGbU1MUGRTWkgxaFhsZVptc0F6VDRfTV9QUw?oc=5",
+      "source_id": "gnews_en_trade",
+      "source_name": "Malay Mail",
+      "lang": "en",
+      "raw_title": "Anwar: Malaysia, Singapore to compare notes on tariffs, semiconductor restrictions",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-05T08:10:56+00:00",
+      "fetched_at": "2026-12-05T14:23:44.684720+00:00",
+      "category_hint": "trade_fdi",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "trade_fdi",
+      "title": "Anwar: Malaysia, Singapore to compare notes on tariffs, semiconductor restrictions",
+      "summary": "【国际贸易、关税与供应链】来自 Malay Mail 的定向监测线索：涉及 NODX/贸易与芯片管制 / 科技/实业龙头，具备潜在外生冲击/事件研究关注价值，点击可直达原文核查细节。",
+      "importance": 5,
+      "tags_json": "[\"NODX/贸易与芯片管制\", \"科技/实业龙头\"]",
+      "shock_level": "high",
+      "sentiment": "negative",
+      "sentiment_score": -0.55,
+      "policy_flag": true,
+      "entities_json": "[\"NODX/贸易与芯片管制\", \"科技/实业龙头\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "NODX/贸易与芯片管制",
+        "科技/实业龙头"
+      ],
+      "entities": [
+        "NODX/贸易与芯片管制",
+        "科技/实业龙头"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYmFQanpNcHFsVmlpNmtCMTB6dWI2TDhrV25jakFsUmxWeWduVFNEelhSWU0tdGo0THhmTVk4YlBtWl8xdVBMVzc0aExHMzl1SnNScVFhMEt3XzJpOXRqLU91ZGh5R3JZUk0yR1U0NXJqOTF1V256V2dKN0NsUExobW9tWFQ0TWthektpTUdQdW9hcEoyRXNfamVPa09Wb2JfNEU3eFUxVFdCcHd2THlRM3lvUk02b3ZhQWJ3OGhBa0s2bi1yMTE4a1VWck03TXBNT2kw0gHYAUFVX3lxTE9HS2dxb1NmeV9STTJUc0JfMmNzV29qSk1YWEdOV05scUEzbnhZaHBOSUg4RmxfU0RjRkQya2Z6TnRUdzJrRFF2dE9pcDFQWDdvS0RkVFZhWnVSa0tmTGJnLWhXR1FseF9OSng3aWtFeFlxaWFoZENDM1Y5VG1VeUtVSVBfdk52VHZhcGNCemhOQjdhbzh4ak1hcnd4MlZQSEtPWXBkVGptMU1jbVNsMmQtTzRiWExSbFp2VmF1VXVGbU1MUGRTWkgxaFhsZVptc0F6VDRfTV9QUw?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Malay Mail",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYmFQanpNcHFsVmlpNmtCMTB6dWI2TDhrV25jakFsUmxWeWduVFNEelhSWU0tdGo0THhmTVk4YlBtWl8xdVBMVzc0aExHMzl1SnNScVFhMEt3XzJpOXRqLU91ZGh5R3JZUk0yR1U0NXJqOTF1V256V2dKN0NsUExobW9tWFQ0TWthektpTUdQdW9hcEoyRXNfamVPa09Wb2JfNEU3eFUxVFdCcHd2THlRM3lvUk02b3ZhQWJ3OGhBa0s2bi1yMTE4a1VWck03TXBNT2kw0gHYAUFVX3lxTE9HS2dxb1NmeV9STTJUc0JfMmNzV29qSk1YWEdOV05scUEzbnhZaHBOSUg4RmxfU0RjRkQya2Z6TnRUdzJrRFF2dE9pcDFQWDdvS0RkVFZhWnVSa0tmTGJnLWhXR1FseF9OSng3aWtFeFlxaWFoZENDM1Y5VG1VeUtVSVBfdk52VHZhcGNCemhOQjdhbzh4ak1hcnd4MlZQSEtPWXBkVGptMU1jbVNsMmQtTzRiWExSbFp2VmF1VXVGbU1MUGRTWkgxaFhsZVptc0F6VDRfTV9QUw?oc=5"
+        },
+        {
+          "source_name": "BernamaBiz",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1jWVFsQ2FFeWN5MExLTHFQdGdFc0swTWhIdGU1TFpHSzdvLUlZdEJpYS1jSFhIaTdVZ2ZHSFUzTy11XzlqOGZkM0FoclpJdmJMQnJVXw?oc=5"
+        },
+        {
+          "source_name": "CNA",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOX19rM2dsNUtzWGhmYllqUFJBb0xhSmJIamNBMDFwb19IWmMzdjVsei1zSjMwdnBpUFNYeXZ5U0dneE9iYk9Fd0ZtRm1EVmNCMW5od1lZR3BqZDlrRHNqY2NCOGxoV3NaVUhfSHhoX0h1Tk43Qm9wVTRzY09KdFRiMDRYRDNXY2JQVllaNGs1VWFmelMxN0hIdkZLRkhrQjhLb004dVpaQ0lnQU1VVXVSVVQ1LVl1Z0ZQQ181RlR5b0NLUmVTQ0x4T0tkZTJCTWpocTUwU01pSDZ0dXVsLWZoY2JTLVhqd1hp?oc=5"
+        }
+      ],
+      "source_count": 3,
+      "merged_ids": [
+        "63860ac334f2963d",
+        "9d638d6829f31d42",
+        "5c56edcc23a85a50"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "2ba6526dce769081",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaHNnOE83YkR6R29aQk9yakpIVW92bDNpWUJreU0zT3pPUGNVX3lqS3M3d3Q3bmlpazYtb1pSMWpBZFRkYkMzcFdUU0FBN19EdEVVOW1GR3FSQk9XX2s5QWRJeEphZkhab0NIZ3JfVU5OZ1J6bTRMQ2dyaUZ5a3Y2V2RWX1NWZndQbFkxTjdjY0ZuVU5pMmNZVHljMGR0Q3lNNk5iTjVqbkRvT3pCaWp4dmw2ODg3ZkZ2Mm9qY0c2YWUxZmRCcl8yN3FB0gHKAUFVX3lxTE5RV0dHTWxtOUF3SUVpVEl6dlRCWWhhVUZpNHBWT0dKZ2JMTWxCdkd2TnVJd3YtaXQ2STEyMkJOa3dtbWl2ZEV5bXVMWVE4MzVTaVVCOW8yNldLUUNuTDBzWVQtZ19waVBVNnFKNVk2ZlE2enRHQS1PU2MwSWZuaDZ2YjNqdXJfNmVrQXRLUm9Vd1htcDRSY25KS0ozaW9QRk1wLW9lZTZpcFpkSUVLdmlRb3EwQXdRTnF2bnBkdlFxS29EcUUzRDY5VWc?oc=5",
+      "source_id": "gnews_en_trade",
+      "source_name": "SCMP",
+      "lang": "en",
+      "raw_title": "Malaysia and Singapore push joint economic zone as US tariffs, chip curbs bite",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-05T05:43:00+00:00",
+      "fetched_at": "2026-12-05T14:23:44.684720+00:00",
+      "category_hint": "trade_fdi",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "trade_fdi",
+      "title": "Malaysia and Singapore push joint economic zone as US tariffs, chip curbs bite",
+      "summary": "【国际贸易、关税与供应链】来自 SCMP 的定向监测线索：涉及 NODX/贸易与芯片管制 / 科技/实业龙头，具备潜在外生冲击/事件研究关注价值，点击可直达原文核查细节。",
+      "importance": 5,
+      "tags_json": "[\"NODX/贸易与芯片管制\", \"科技/实业龙头\"]",
+      "shock_level": "high",
+      "sentiment": "negative",
+      "sentiment_score": -0.55,
+      "policy_flag": true,
+      "entities_json": "[\"NODX/贸易与芯片管制\", \"科技/实业龙头\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "NODX/贸易与芯片管制",
+        "科技/实业龙头"
+      ],
+      "entities": [
+        "NODX/贸易与芯片管制",
+        "科技/实业龙头"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaHNnOE83YkR6R29aQk9yakpIVW92bDNpWUJreU0zT3pPUGNVX3lqS3M3d3Q3bmlpazYtb1pSMWpBZFRkYkMzcFdUU0FBN19EdEVVOW1GR3FSQk9XX2s5QWRJeEphZkhab0NIZ3JfVU5OZ1J6bTRMQ2dyaUZ5a3Y2V2RWX1NWZndQbFkxTjdjY0ZuVU5pMmNZVHljMGR0Q3lNNk5iTjVqbkRvT3pCaWp4dmw2ODg3ZkZ2Mm9qY0c2YWUxZmRCcl8yN3FB0gHKAUFVX3lxTE5RV0dHTWxtOUF3SUVpVEl6dlRCWWhhVUZpNHBWT0dKZ2JMTWxCdkd2TnVJd3YtaXQ2STEyMkJOa3dtbWl2ZEV5bXVMWVE4MzVTaVVCOW8yNldLUUNuTDBzWVQtZ19waVBVNnFKNVk2ZlE2enRHQS1PU2MwSWZuaDZ2YjNqdXJfNmVrQXRLUm9Vd1htcDRSY25KS0ozaW9QRk1wLW9lZTZpcFpkSUVLdmlRb3EwQXdRTnF2bnBkdlFxS29EcUUzRDY5VWc?oc=5",
+      "related_sources": [
+        {
+          "source_name": "SCMP",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaHNnOE83YkR6R29aQk9yakpIVW92bDNpWUJreU0zT3pPUGNVX3lqS3M3d3Q3bmlpazYtb1pSMWpBZFRkYkMzcFdUU0FBN19EdEVVOW1GR3FSQk9XX2s5QWRJeEphZkhab0NIZ3JfVU5OZ1J6bTRMQ2dyaUZ5a3Y2V2RWX1NWZndQbFkxTjdjY0ZuVU5pMmNZVHljMGR0Q3lNNk5iTjVqbkRvT3pCaWp4dmw2ODg3ZkZ2Mm9qY0c2YWUxZmRCcl8yN3FB0gHKAUFVX3lxTE5RV0dHTWxtOUF3SUVpVEl6dlRCWWhhVUZpNHBWT0dKZ2JMTWxCdkd2TnVJd3YtaXQ2STEyMkJOa3dtbWl2ZEV5bXVMWVE4MzVTaVVCOW8yNldLUUNuTDBzWVQtZ19waVBVNnFKNVk2ZlE2enRHQS1PU2MwSWZuaDZ2YjNqdXJfNmVrQXRLUm9Vd1htcDRSY25KS0ozaW9QRk1wLW9lZTZpcFpkSUVLdmlRb3EwQXdRTnF2bnBkdlFxS29EcUUzRDY5VWc?oc=5"
+        },
+        {
+          "source_name": "The Vibes",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQ1owSklLeFdrRmVsVDNBWGppRVNkbjljb3JVdVNvMkxqR1BqZ1RkVEFMNXRES2dtNUJTSU9PWjhHRDBSSDhLZ0Y0QXZnLXFEU2pHc1VNMDlsY1AtOHV4ZF9PSnNjcElTNzlvZkhwZlpjRFNFejN0dDVPZDJfUC1LaGp3dkNqMDJvZVVHSDc5Q3djSHppdktTTi1OZHF6U2VadjB4OGRlekt5NjhkLUk2ZGdB?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "merged_ids": [
+        "2ba6526dce769081",
+        "f25413e5df68519e"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "0c61951e6affa9b6",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVTE0VHVwVVRYSGhPbHN6dk9sOF8xTGE4dDdqWTJIMFdFeXJhbG8zbURBeXUxT3VCUWNzZjIwOXhRVDJGeTV0ckwzbTJyUzFWQ3M1RjByT1N0ZlFCS3FfbnpxSVdVRlo5M2RiaVltbERabHdpaXZ0R2FZTzBCSWJ6ektaUzdUVGNWYmJOREZDUkg3RUw3eU1tdmVOS3VBRGhjSjdyZkZDdVZLWVd0cUJtMkRZWl95VWkyUGpNblRlQXk?oc=5",
+      "source_id": "gnews_en_trade",
+      "source_name": "The Straits Times",
+      "lang": "en",
+      "raw_title": "US tariffs, chip curbs make rationale for Johor-Singapore SEZ more compelling: PM Wong",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-05T05:12:00+00:00",
+      "fetched_at": "2026-12-05T14:23:44.684720+00:00",
+      "category_hint": "trade_fdi",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "trade_fdi",
+      "title": "US tariffs, chip curbs make rationale for Johor-Singapore SEZ more compelling: PM Wong",
+      "summary": "【国际贸易、关税与供应链】来自 The Straits Times 的定向监测线索：涉及 NODX/贸易与芯片管制，具备潜在外生冲击/事件研究关注价值，点击可直达原文核查细节。",
+      "importance": 5,
+      "tags_json": "[\"NODX/贸易与芯片管制\"]",
+      "shock_level": "high",
+      "sentiment": "negative",
+      "sentiment_score": -0.55,
+      "policy_flag": true,
+      "entities_json": "[\"NODX/贸易与芯片管制\"]",
+      "first_shown_date": null,
+      "body_text": "The Johor-Singapore Special Economic Zone is not a response to Washington's tariffs or chips restrictions, but a \"strategic imperative\" to bring Malaysia and Singapore closer together, says Singapore Prime Minister Lawrence Wong.\n\nThe prime ministers of Malaysia and Singapore, Anwar Ibrahim and Lawrence Wong, in Ipoh, Malaysia, for the 13th Leaders' Retreat. (Photo: CNA/Fadza Ishak)\n\nThis audio is generated by an AI tool.\n\nIPOH, Perak: The uncertain global trade environment makes the case for the Johor-Singapore Special Economic Zone (JS-SEZ) “more compelling”, Singapore Prime Minister Wong said on Saturday (Dec 5) at the 13th Malaysia-Singapore Leaders' Retreat .\n\nHe was responding to a question on how Singapore and Malaysia can respond to higher United States trade tariffs on some trading partners , coupled with tougher restrictions on the export of high-end artificial intelligence (AI) chips .\n\n“I would say the changes in the global environment make the rationale for the SEZ even more compelling,” Mr Wong said.\n\n“The Johor-Singapore SEZ is not a reactive response to what America is doing, or it's not a reaction to tariffs or chips restrictions. The underlying logic for it is a strategic imperative to bring both sides closer together.”\n\nCNA Games Guess Word Crack the word, one row at a time Buzzword Create words using the given letters Mini Sudoku Tiny puzzle, mighty brain teaser Mini Crossword Small grid, big challenge Word Search Spot as many words as you can Show More Show Less Mr Wong and Malaysian Prime Minister Anwar Ibrahim spoke at a joint press conference on Saturday , held outdoors against a backdrop of limestone cliffs and geothermal pools at the luxury resort Banjaran Hotsprings Retreat in Ipoh.\n\nEarlier on Saturday, they witnessed the exchange of bilateral agreements on delimiting maritime boundaries, science and technology, as well as youth and sports cooperation.\n\nMr Wong said the JS-SEZ investment blueprint and masterplan are expected to be launched early next year.\n\n“That will set clear direction for the SEZ’s development and will attract more interest from foreign investors,” he said.\n\nOn the uncertain trade environment, Mr Anwar said Malaysia and Singapore are trading nations that believe in non-unilateral decisions, although they also recognise the current reality.\n\nMalaysia and Singapore should “share notes” and possibly launch a “joint strategy” to deal with the AI chip restrictions, he said.\n\nIn his opening remarks, Mr Wong said both countries are working together to ensure that investments in the JS-SEZ translate into good jobs and opportunities for both peoples.\n\nThe JS-SEZ has recorded RM88.83 billion (S$28.1 billion) in approved investments between January 2025 and June 2026, with approved projects expected to create over 28,000 potential jobs.\n\n\"To support the SEZ’s manpower needs, we are discussing ways to facilitate the cross-border movement of eligible foreign professionals,\" Mr Wong said.\n\nIn a joint statement after the press conference, the leaders welcomed progress made in leveraging Malaysia’s existing pass framework, as they encouraged officials to continue refining the mechanism and operational arrangeme",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "NODX/贸易与芯片管制"
+      ],
+      "entities": [
+        "NODX/贸易与芯片管制"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVTE0VHVwVVRYSGhPbHN6dk9sOF8xTGE4dDdqWTJIMFdFeXJhbG8zbURBeXUxT3VCUWNzZjIwOXhRVDJGeTV0ckwzbTJyUzFWQ3M1RjByT1N0ZlFCS3FfbnpxSVdVRlo5M2RiaVltbERabHdpaXZ0R2FZTzBCSWJ6ektaUzdUVGNWYmJOREZDUkg3RUw3eU1tdmVOS3VBRGhjSjdyZkZDdVZLWVd0cUJtMkRZWl95VWkyUGpNblRlQXk?oc=5",
+      "related_sources": [
+        {
+          "source_name": "The Straits Times",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVTE0VHVwVVRYSGhPbHN6dk9sOF8xTGE4dDdqWTJIMFdFeXJhbG8zbURBeXUxT3VCUWNzZjIwOXhRVDJGeTV0ckwzbTJyUzFWQ3M1RjByT1N0ZlFCS3FfbnpxSVdVRlo5M2RiaVltbERabHdpaXZ0R2FZTzBCSWJ6ektaUzdUVGNWYmJOREZDUkg3RUw3eU1tdmVOS3VBRGhjSjdyZkZDdVZLWVd0cUJtMkRZWl95VWkyUGpNblRlQXk?oc=5"
+        },
+        {
+          "source_name": "CNA 新加坡本地",
+          "url": "https://www.channelnewsasia.com/singapore/malaysia-singapore-sez-tariffs-ai-chips-lawrence-wong-anwar-6604511"
+        }
+      ],
+      "source_count": 2,
+      "merged_ids": [
+        "0c61951e6affa9b6",
+        "c7d4371af67a519b"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "2f15772afe2927cc",
+      "url": "https://www.channelnewsasia.com/commentary/gold-price-buy-interest-rates-stock-market-6604566",
+      "source_id": "cna_biz",
+      "source_name": "CNA 亚洲新闻台商业",
+      "lang": "en",
+      "raw_title": "Commentary: Gold has taken a turn for the weird",
+      "raw_summary": "The usual logical correlations with equity prices and interest rates have broken down in a baffling way, says Gillian Tett for the Financial Times.",
+      "image_url": "",
+      "published_at": "2026-12-04T22:00:00+00:00",
+      "fetched_at": "2026-12-05T14:23:44.684720+00:00",
+      "category_hint": "macro_market",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "macro_market",
+      "title": "Commentary: Gold has taken a turn for the weird",
+      "summary": "The usual logical correlations with equity prices and interest rates have broken down in a baffling way, says Gillian Tett for the Financial Times.",
+      "importance": 5,
+      "tags_json": "[\"淡马锡/GIC\"]",
+      "shock_level": "high",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": false,
+      "entities_json": "[\"淡马锡/GIC\"]",
+      "first_shown_date": null,
+      "body_text": "The usual logical correlations with equity prices and interest rates have broken down in a baffling way, says Gillian Tett for the Financial Times.\n\nLONDON: In recent days, Leopold Aschenbrenner, the wanna-be-wunderkind of the hedge fund world, has caused waves - again. For after his fund nearly imploded this summer, when his massive bets on artificial intelligence unravelled amid a tech stock slump, he has now declared that the trade will soon boom again as an AI revolution makes 2027 “the last year that feels vaguely normal”.\n\nHe also says that “if AI-accelerated technological progress means that we are able to mine the asteroids in the early 2030s”, then “gold will become ample, and prices will collapse”. Cue fury from goldbugs, and smirks elsewhere; if nothing else, this shows how funky finance is becoming.\n\nHowever, if you want another sign of current weirdness, take another look at gold and, in particular, its recent price moves.\n\nClassic financial theory posits that it should soar in value at times of political or fiscal fear, because it is supposed to act as a timeless store of value when trust in fiat currencies collapses and/or war erupts and/or inflation runs amok.\n\nCNA Games Guess Word Crack the word, one row at a time Buzzword Create words using the given letters Mini Sudoku Tiny puzzle, mighty brain teaser Mini Crossword Small grid, big challenge Word Search Spot as many words as you can Show More Show Less Conversely, it is supposed to lose value when interest rates rise and risk assets, like stocks, perform well, since they produce attractive returns for investors, unlike gold (which is why the late Warren Buffett hated it).\n\nBut recently, as Michael Purves of the Tallbacken macro research group notes, the usual, logical correlations have broken down in a baffling way. In 2022, gold prices started to surge, hitting a peak of US$5,595 a troy ounce in January. However, share prices rose too, driven by AI and tech mania.\n\nThen this year gold prices tumbled to a recent low of US$3,512.30, even as wars erupted and tech stocks wilted. Meanwhile, it has notably not moved in line with the dollar and interest rates, as it used to do, and its former correlation with oil has reversed. “This is unusual,” Purves says. “Gold traditionally has a minimal correlation with equities, let alone semiconductor share prices.”\n\nIndeed, Atsuko Whitehouse at BullionVault reckons that while gold showed a “near zero” correlation with the tech-focused Nasdaq 100 index from mid-2013 to the end of 2019, the correlation was plus 0.19 between 2020 and 2024, and plus 0.24 this year. (1.0 is perfect correlation, 0 is none).\n\nThen in the 21 days before Nov 20 (when tech stocks tumbled amid the Nvidia drama), the correlation hit plus 0.70. This has only been briefly seen before, in moments like the March 2020 pandemic shock and the 2011 euro crisis.\n\nWhat explains this? The economist Robin Brooks partly blames investor fear about higher rates; the Federal Reserve is widely expected to tighten monetary policy when it meets next week, and it is thought this will be bad for stocks and gold alike.\n\nA second theory is that investors have recently shifted their perspec",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "淡马锡/GIC"
+      ],
+      "entities": [
+        "淡马锡/GIC"
+      ],
+      "detail_points": [],
+      "direct_url": "https://www.channelnewsasia.com/commentary/gold-price-buy-interest-rates-stock-market-6604566",
+      "related_sources": [
+        {
+          "source_name": "CNA 亚洲新闻台商业",
+          "url": "https://www.channelnewsasia.com/commentary/gold-price-buy-interest-rates-stock-market-6604566"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "2f15772afe2927cc"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "684fa74567baf3ab",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWHFiVEhMWXV1TGdST3VxZE83WllUTGg1MkptWkF6VkZqdVZZMmE5b0dQcGhqU042RlgtWHBqaXV6QlVNNmVaRXlkX1oxRFh6ZFp0aC1vSEFGV3d1aE1uWUtvTmZzSlEzaHdWTi1rN3o3WkRnSS1oYXQ0OHJsNV9nRFA2Y292Nkg0X2xOZ3lRYmNHRGpEbnRJRmU0Z055S2l4eE1qN0FXMkc?oc=5",
+      "source_id": "gnews_en_intl",
+      "source_name": "Reuters",
+      "lang": "en",
+      "raw_title": "Singapore, Malaysia Airlines to introduce enhanced fare arrangement",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-05T10:19:21+00:00",
+      "fetched_at": "2026-12-05T14:23:44.684720+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "macro_market",
+      "title": "Singapore, Malaysia Airlines to introduce enhanced fare arrangement",
+      "summary": "【宏观数据与市场分割信号】来自 Reuters 的定向监测线索：涉及 科技/实业龙头，点击可直达原文核查细节。",
+      "importance": 4,
+      "tags_json": "[\"科技/实业龙头\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": false,
+      "entities_json": "[\"科技/实业龙头\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "科技/实业龙头"
+      ],
+      "entities": [
+        "科技/实业龙头"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWHFiVEhMWXV1TGdST3VxZE83WllUTGg1MkptWkF6VkZqdVZZMmE5b0dQcGhqU042RlgtWHBqaXV6QlVNNmVaRXlkX1oxRFh6ZFp0aC1vSEFGV3d1aE1uWUtvTmZzSlEzaHdWTi1rN3o3WkRnSS1oYXQ0OHJsNV9nRFA2Y292Nkg0X2xOZ3lRYmNHRGpEbnRJRmU0Z055S2l4eE1qN0FXMkc?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWHFiVEhMWXV1TGdST3VxZE83WllUTGg1MkptWkF6VkZqdVZZMmE5b0dQcGhqU042RlgtWHBqaXV6QlVNNmVaRXlkX1oxRFh6ZFp0aC1vSEFGV3d1aE1uWUtvTmZzSlEzaHdWTi1rN3o3WkRnSS1oYXQ0OHJsNV9nRFA2Y292Nkg0X2xOZ3lRYmNHRGpEbnRJRmU0Z055S2l4eE1qN0FXMkc?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "684fa74567baf3ab"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "6d0ef0e0df50b476",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeDRkZlFsdGp3NktIN2FvMmE2YTR5ZElqMVBhNGNqY1RwbkhwZlBfN251WTgwRmV6V2tkMmNqaXVvdnhKZGlTZjlHRnZLc2dvMmZabkllVDVGM1FEV1dkQnJEbDlBVzJ1aWdWbTNmVTMzS2JrYUJOTmNETEt3SXR2WmZ0bWxqWkJ0ZkdWekJzQUFBX2JtbFBxLUJ6UUtCRWt6Q2g1NUFjR0FvQzU5MklkTmoxM2lrajFDNHg4LXpNWmdlOVBUSWxwRV9yRFVoWlFCbUZCRElRc1FiQQ?oc=5",
+      "source_id": "gnews_en_policy",
+      "source_name": "The Star",
+      "lang": "en",
+      "raw_title": "Singapore central bank steps up cyber vigilance after breaches at two top firms",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-05T10:18:00+00:00",
+      "fetched_at": "2026-12-05T14:23:44.684720+00:00",
+      "category_hint": "policy_reg",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "policy_reg",
+      "title": "Singapore central bank steps up cyber vigilance after breaches at two top firms",
+      "summary": "【制度改革与金融监管】来自 The Star 的定向监测线索：点击可直达原文核查细节。",
+      "importance": 4,
+      "tags_json": "[\"制度与监管\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": true,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "制度与监管"
+      ],
+      "entities": [],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeDRkZlFsdGp3NktIN2FvMmE2YTR5ZElqMVBhNGNqY1RwbkhwZlBfN251WTgwRmV6V2tkMmNqaXVvdnhKZGlTZjlHRnZLc2dvMmZabkllVDVGM1FEV1dkQnJEbDlBVzJ1aWdWbTNmVTMzS2JrYUJOTmNETEt3SXR2WmZ0bWxqWkJ0ZkdWekJzQUFBX2JtbFBxLUJ6UUtCRWt6Q2g1NUFjR0FvQzU5MklkTmoxM2lrajFDNHg4LXpNWmdlOVBUSWxwRV9yRFVoWlFCbUZCRElRc1FiQQ?oc=5",
+      "related_sources": [
+        {
+          "source_name": "The Star",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeDRkZlFsdGp3NktIN2FvMmE2YTR5ZElqMVBhNGNqY1RwbkhwZlBfN251WTgwRmV6V2tkMmNqaXVvdnhKZGlTZjlHRnZLc2dvMmZabkllVDVGM1FEV1dkQnJEbDlBVzJ1aWdWbTNmVTMzS2JrYUJOTmNETEt3SXR2WmZ0bWxqWkJ0ZkdWekJzQUFBX2JtbFBxLUJ6UUtCRWt6Q2g1NUFjR0FvQzU5MklkTmoxM2lrajFDNHg4LXpNWmdlOVBUSWxwRV9yRFVoWlFCbUZCRElRc1FiQQ?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "6d0ef0e0df50b476"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "bf7eeb9dc5c127e1",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Eelh2bll1MDY4YlRZUmtTbm9OQXp0SVFLS1d1a2IzLWk4aVUzeTc1M1M0OEJmM0I0WDQ2ZE1JSkFWcHpET3IwRTc0NDRjN3dTQkxPT3NvalBGYTdyS0VPQ3k5LXhNUnJDdWc?oc=5",
+      "source_id": "gnews_en_credit",
+      "source_name": "Beansprout",
+      "lang": "en",
+      "raw_title": "Why we remain selective on Singapore REITs ahead of potential rate hikes",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-05T09:13:08+00:00",
+      "fetched_at": "2026-12-05T14:23:44.684720+00:00",
+      "category_hint": "corp_credit",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "corp_credit",
+      "title": "Why we remain selective on Singapore REITs ahead of potential rate hikes",
+      "summary": "【公司信用、银行坏账与治理】来自 Beansprout 的定向监测线索：涉及 S-REITs/房地产监管，点击可直达原文核查细节。",
+      "importance": 4,
+      "tags_json": "[\"S-REITs/房地产监管\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": false,
+      "entities_json": "[\"S-REITs/房地产监管\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "S-REITs/房地产监管"
+      ],
+      "entities": [
+        "S-REITs/房地产监管"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Eelh2bll1MDY4YlRZUmtTbm9OQXp0SVFLS1d1a2IzLWk4aVUzeTc1M1M0OEJmM0I0WDQ2ZE1JSkFWcHpET3IwRTc0NDRjN3dTQkxPT3NvalBGYTdyS0VPQ3k5LXhNUnJDdWc?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Beansprout",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Eelh2bll1MDY4YlRZUmtTbm9OQXp0SVFLS1d1a2IzLWk4aVUzeTc1M1M0OEJmM0I0WDQ2ZE1JSkFWcHpET3IwRTc0NDRjN3dTQkxPT3NvalBGYTdyS0VPQ3k5LXhNUnJDdWc?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "bf7eeb9dc5c127e1"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "8e18cd6ff377391f",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNX3VZVWxPRmNzQmFWb0h4WkN2VTFCT0MzNnUySVlSOTRsWXAxTF9uUS1VejU2aUg2eVBlNUk0NlFrQ2hTZUpxd185WmxwU2wtTW5OSm9lVTJZckd4LWtaQUI0R3BaTG1rdDBZOXNaOXhwdjREVS1yYlNaTlNWbWlFY0pNckdxU1g1M28zeUV2aDR4VzluNWl4NDRiVGFraElkY3ZjczNrOTJyeDZuQzFkcC0wV1JUazE5Z19vSnBJc245REoxeE1UVnZR?oc=5",
+      "source_id": "gnews_zh_finance",
+      "source_name": "The Business Times",
+      "lang": "zh",
+      "raw_title": "黄循财总理：美国关税与芯片限制使柔佛—新加坡特区“更有必要建立”",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-05T05:11:00+00:00",
+      "fetched_at": "2026-12-05T14:23:44.684720+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "trade_fdi",
+      "title": "黄循财总理：美国关税与芯片限制使柔佛—新加坡特区“更有必要建立”",
+      "summary": "【国际贸易、关税与供应链】来自 The Business Times 的定向监测线索：涉及 黄循财政府/财政 / NODX/贸易与芯片管制，点击可直达原文核查细节。",
+      "importance": 4,
+      "tags_json": "[\"黄循财政府/财政\", \"NODX/贸易与芯片管制\"]",
+      "shock_level": "medium",
+      "sentiment": "negative",
+      "sentiment_score": -0.55,
+      "policy_flag": true,
+      "entities_json": "[\"黄循财政府/财政\", \"NODX/贸易与芯片管制\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "黄循财政府/财政",
+        "NODX/贸易与芯片管制"
+      ],
+      "entities": [
+        "黄循财政府/财政",
+        "NODX/贸易与芯片管制"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNX3VZVWxPRmNzQmFWb0h4WkN2VTFCT0MzNnUySVlSOTRsWXAxTF9uUS1VejU2aUg2eVBlNUk0NlFrQ2hTZUpxd185WmxwU2wtTW5OSm9lVTJZckd4LWtaQUI0R3BaTG1rdDBZOXNaOXhwdjREVS1yYlNaTlNWbWlFY0pNckdxU1g1M28zeUV2aDR4VzluNWl4NDRiVGFraElkY3ZjczNrOTJyeDZuQzFkcC0wV1JUazE5Z19vSnBJc245REoxeE1UVnZR?oc=5",
+      "related_sources": [
+        {
+          "source_name": "The Business Times",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNX3VZVWxPRmNzQmFWb0h4WkN2VTFCT0MzNnUySVlSOTRsWXAxTF9uUS1VejU2aUg2eVBlNUk0NlFrQ2hTZUpxd185WmxwU2wtTW5OSm9lVTJZckd4LWtaQUI0R3BaTG1rdDBZOXNaOXhwdjREVS1yYlNaTlNWbWlFY0pNckdxU1g1M28zeUV2aDR4VzluNWl4NDRiVGFraElkY3ZjczNrOTJyeDZuQzFkcC0wV1JUazE5Z19vSnBJc245REoxeE1UVnZR?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "8e18cd6ff377391f"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "2e64e21b81d126c8",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQemtuTmNGZTFfXzdzMzhZeXA1cnVFeXM1X0JQZFNLc2c1dk9aYzNnLXhTdGxyaU92cDZiVF84bk1sNnpXV21tQXQxNVNaeHhpSTM3eG9qX2lPa3VLcGthZ0FGOWJ5d0tYUk1vWXVaRkRBR1JFcFBlX2hsbmtDRHlpd3lqOGY?oc=5",
+      "source_id": "gnews_en_intl",
+      "source_name": "FT",
+      "lang": "en",
+      "raw_title": "Nvidia filing delay raises new questions for chip group",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-05T02:50:21+00:00",
+      "fetched_at": "2026-12-05T14:23:44.684720+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "trade_fdi",
+      "title": "Nvidia filing delay raises new questions for chip group",
+      "summary": "【国际贸易、关税与供应链】来自 FT 的定向监测线索：涉及 SGX/新加坡股市，点击可直达原文核查细节。",
+      "importance": 4,
+      "tags_json": "[\"SGX/新加坡股市\"]",
+      "shock_level": "medium",
+      "sentiment": "negative",
+      "sentiment_score": -0.55,
+      "policy_flag": true,
+      "entities_json": "[\"SGX/新加坡股市\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "SGX/新加坡股市"
+      ],
+      "entities": [
+        "SGX/新加坡股市"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQemtuTmNGZTFfXzdzMzhZeXA1cnVFeXM1X0JQZFNLc2c1dk9aYzNnLXhTdGxyaU92cDZiVF84bk1sNnpXV21tQXQxNVNaeHhpSTM3eG9qX2lPa3VLcGthZ0FGOWJ5d0tYUk1vWXVaRkRBR1JFcFBlX2hsbmtDRHlpd3lqOGY?oc=5",
+      "related_sources": [
+        {
+          "source_name": "FT",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQemtuTmNGZTFfXzdzMzhZeXA1cnVFeXM1X0JQZFNLc2c1dk9aYzNnLXhTdGxyaU92cDZiVF84bk1sNnpXV21tQXQxNVNaeHhpSTM3eG9qX2lPa3VLcGthZ0FGOWJ5d0tYUk1vWXVaRkRBR1JFcFBlX2hsbmtDRHlpd3lqOGY?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "2e64e21b81d126c8"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "0417134383cfb8ee",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOamhJTzl0OVRLUWlTcThDel95SFY2NFZvR2k1c3daMF8xc0RMQ2hZMndYTzRjWHRJb0d4N3FUZUJWaVRYSlRmd0l2M1J2c0J6anF5WHNhVHEyMnlLTm9qenNKU0JHbG83TXRINEt2WU02SUg1RlNFYjczenRocnBzUmJTeXM?oc=5",
+      "source_id": "gnews_en_intl",
+      "source_name": "FT",
+      "lang": "en",
+      "raw_title": "Alleged assassination plot fuels febrile mood in Indonesian politics",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-05T01:32:17+00:00",
+      "fetched_at": "2026-12-05T14:23:44.684720+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "macro_market",
+      "title": "Alleged assassination plot fuels febrile mood in Indonesian politics",
+      "summary": "【宏观数据与市场分割信号】来自 FT 的定向监测线索：涉及 科技/实业龙头，点击可直达原文核查细节。",
+      "importance": 4,
+      "tags_json": "[\"科技/实业龙头\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": false,
+      "entities_json": "[\"科技/实业龙头\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "科技/实业龙头"
+      ],
+      "entities": [
+        "科技/实业龙头"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOamhJTzl0OVRLUWlTcThDel95SFY2NFZvR2k1c3daMF8xc0RMQ2hZMndYTzRjWHRJb0d4N3FUZUJWaVRYSlRmd0l2M1J2c0J6anF5WHNhVHEyMnlLTm9qenNKU0JHbG83TXRINEt2WU02SUg1RlNFYjczenRocnBzUmJTeXM?oc=5",
+      "related_sources": [
+        {
+          "source_name": "FT",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOamhJTzl0OVRLUWlTcThDel95SFY2NFZvR2k1c3daMF8xc0RMQ2hZMndYTzRjWHRJb0d4N3FUZUJWaVRYSlRmd0l2M1J2c0J6anF5WHNhVHEyMnlLTm9qenNKU0JHbG83TXRINEt2WU02SUg1RlNFYjczenRocnBzUmJTeXM?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "0417134383cfb8ee"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "58b35ff9fe184642",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQT2F5dFVtdHNFUFBmQkYwREJ3WUttanRUQUlSTm1iMWxxZ29BbFhWTGRSSXZpRXNlQmxnQXpkTy1GemZUZGY5bnBQZnJ4b09DMTYzOU4yS2xXc3RzdGo5V0hzTS1yZWhtNXJBeWFzMW85bDc3NzhrQW9PMGVoQS13MzVxSUtVTDZYQlRIMklGek1hLUF5QjJXVHNJSmUtN2ZfSmtGWHNmc1c4SXZPbFVNRXo1SFNXZkNmYzNPNw?oc=5",
+      "source_id": "gnews_en_credit",
+      "source_name": "Bloomberg",
+      "lang": "en",
+      "raw_title": "Singapore Wants to Be an AI Hub. The Real Prize Is Closer to Home",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-05T01:00:32+00:00",
+      "fetched_at": "2026-12-05T14:23:44.684720+00:00",
+      "category_hint": "corp_credit",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "corp_credit",
+      "title": "Singapore Wants to Be an AI Hub. The Real Prize Is Closer to Home",
+      "summary": "【公司信用、银行坏账与治理】来自 Bloomberg 的定向监测线索：点击可直达原文核查细节。",
+      "importance": 4,
+      "tags_json": "[\"信用与银行\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": false,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "信用与银行"
+      ],
+      "entities": [],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQT2F5dFVtdHNFUFBmQkYwREJ3WUttanRUQUlSTm1iMWxxZ29BbFhWTGRSSXZpRXNlQmxnQXpkTy1GemZUZGY5bnBQZnJ4b09DMTYzOU4yS2xXc3RzdGo5V0hzTS1yZWhtNXJBeWFzMW85bDc3NzhrQW9PMGVoQS13MzVxSUtVTDZYQlRIMklGek1hLUF5QjJXVHNJSmUtN2ZfSmtGWHNmc1c4SXZPbFVNRXo1SFNXZkNmYzNPNw?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQT2F5dFVtdHNFUFBmQkYwREJ3WUttanRUQUlSTm1iMWxxZ29BbFhWTGRSSXZpRXNlQmxnQXpkTy1GemZUZGY5bnBQZnJ4b09DMTYzOU4yS2xXc3RzdGo5V0hzTS1yZWhtNXJBeWFzMW85bDc3NzhrQW9PMGVoQS13MzVxSUtVTDZYQlRIMklGek1hLUF5QjJXVHNJSmUtN2ZfSmtGWHNmc1c4SXZPbFVNRXo1SFNXZkNmYzNPNw?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "58b35ff9fe184642"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "a72f4627fa5e5e56",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMndKdEoyZC1UNnJqN09faHRSV1hvSlpzN01KXzJlSnBHTHpnblB6TEI5Z1c4dklLaWpSZXFqV2s0U3pvLVJnUmRPYnFELTRoUkVqQmtnbjV3VHR5d2pVUWM2ODhDWTkyd3JSODJxRnFUTkF3MS1Cb013S2d4R3U5VXAwb2c?oc=5",
+      "source_id": "gnews_en_intl",
+      "source_name": "FT",
+      "lang": "en",
+      "raw_title": "Donald Trump says he ‘saw nothing criminal’ in Jensen Huang testimony",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-04T17:37:31+00:00",
+      "fetched_at": "2026-12-05T14:23:44.684720+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "macro_market",
+      "title": "Donald Trump says he ‘saw nothing criminal’ in Jensen Huang testimony",
+      "summary": "【宏观数据与市场分割信号】来自 FT 的定向监测线索：涉及 SGX/新加坡股市，点击可直达原文核查细节。",
+      "importance": 4,
+      "tags_json": "[\"SGX/新加坡股市\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": false,
+      "entities_json": "[\"SGX/新加坡股市\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "SGX/新加坡股市"
+      ],
+      "entities": [
+        "SGX/新加坡股市"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMndKdEoyZC1UNnJqN09faHRSV1hvSlpzN01KXzJlSnBHTHpnblB6TEI5Z1c4dklLaWpSZXFqV2s0U3pvLVJnUmRPYnFELTRoUkVqQmtnbjV3VHR5d2pVUWM2ODhDWTkyd3JSODJxRnFUTkF3MS1Cb013S2d4R3U5VXAwb2c?oc=5",
+      "related_sources": [
+        {
+          "source_name": "FT",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMndKdEoyZC1UNnJqN09faHRSV1hvSlpzN01KXzJlSnBHTHpnblB6TEI5Z1c4dklLaWpSZXFqV2s0U3pvLVJnUmRPYnFELTRoUkVqQmtnbjV3VHR5d2pVUWM2ODhDWTkyd3JSODJxRnFUTkF3MS1Cb013S2d4R3U5VXAwb2c?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "a72f4627fa5e5e56"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "2414cd7365441cc0",
+      "url": "https://www.straitstimes.com/singapore/courts-crime/man-arrested-for-shoving-police-officer-after-chase-on-foot-in-hougang",
+      "source_id": "st_sg",
+      "source_name": "海峡时报新加坡",
+      "lang": "en",
+      "raw_title": "Man arrested for shoving police officer after chase on foot in Hougang",
+      "raw_summary": "",
+      "image_url": "https://cassette.sphdigital.com.sg/image/straitstimes/97fe3055a5c774ccd5080cfdf2e59a28d34d25ecec416335c5ce3c2315ba1d0a?t=og",
+      "published_at": "2026-12-05T13:57:19+00:00",
+      "fetched_at": "2026-12-05T14:23:44.684720+00:00",
+      "category_hint": "political_gov",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "political_gov",
+      "title": "Man arrested for shoving police officer after chase on foot in Hougang",
+      "summary": "【政治人事、反腐与治理】来自 海峡时报新加坡 的定向监测线索：点击可直达原文核查细节。",
+      "importance": 3,
+      "tags_json": "[\"政局与反腐\"]",
+      "shock_level": "low",
+      "sentiment": "negative",
+      "sentiment_score": -0.55,
+      "policy_flag": false,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "The man was arrested for using criminal force to deter a public servant from the discharge of his duty and for using abusive language against a public servant.\n\nSINGAPORE – A 34-year-old man who ran when he saw police officers approaching him at a HDB block in Hougang was arrested after he swore at an officer and shoved him.\n\nA vaporiser and a pod were found in his possession, a police spokesperson told The Straits Times.\n\nThe incident happened just after 1.40pm on Dec 5.\n\nPolice said they were responding to a call for assistance at Block 105, Hougang Avenue 1 when they saw a man being attended to by paramedics from the Singapore Civil Defence Force.\n\nAs the officers approached him, the man ran but officers managed to detain him.\n\nWhile they were holding him, the suspect shoved an officer and swore at him.\n\nThe man was then arrested for using criminal force to deter a public servant from the discharge of his duty and for using abusive language against a public servant.\n\nPolice said the vaporiser-related offence has been referred to the Health Sciences Authority.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "政局与反腐"
+      ],
+      "entities": [],
+      "detail_points": [],
+      "direct_url": "https://www.straitstimes.com/singapore/courts-crime/man-arrested-for-shoving-police-officer-after-chase-on-foot-in-hougang",
+      "related_sources": [
+        {
+          "source_name": "海峡时报新加坡",
+          "url": "https://www.straitstimes.com/singapore/courts-crime/man-arrested-for-shoving-police-officer-after-chase-on-foot-in-hougang"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "2414cd7365441cc0"
+      ],
+      "local_image": "images/2414cd7365441cc0.jpg"
+    },
+    {
+      "id": "90556afad0a94088",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOaE1yUldodUhjVXlMSmtWeGpHclRYWlNleC1lMDJMOUNpeWRDQm9LM3UyRW1qTUdja1BlbzB3VURxeXpnTVpXUkZuRHBWZmhTUE1tVjU2c3dRbERJSGpaNmFfUVBPaGNVNld0bDl0UTg0Y01OQ0p5ZUhuaHhuTVpSZVplUXdPdzdIQ3I2aXN1Y1RFYWp0MmxQQTlvbWdsdkdsUmxWQlgwMWc5dXk1bk8tWV80X2FXRXpoV3FFTWZxSkxhUXdPdlJMTUtTS0tFazUxMEttZ1pRaDFwa1h5NER5WlJZTzAxdTDSAecBQVVfeXFMTmhNclJXaHVIY1V5TEprVnhqR3JUWFpTZXgtZTAyTDlDaXlkQ0JvSzN1MkVtak1HY2tQZW8wd1VEcXl6Z01aV1JGbkRwVmZoU1BNbVY1NnN3UWxESUhqWjZhX1FQT2hjVTZXdGw5dFE4NGNNTkNKeWVIbmh4bk1aUmVaZVF3T3c3SENyNmlzdWNURWFqdDJsUEE5b21nbHZHbFJsVkJYMDFnOXV5NW5PLVlfNF9hV0V6aFdxRU1mcUpMYVF3T3ZSTE1LU0tLRWs1MTBLbWdaUWgxcGtYeTREeVpSWU8wMXUw?oc=5",
+      "source_id": "gnews_en_politics",
+      "source_name": "Malay Mail",
+      "lang": "en",
+      "raw_title": "Trust and goodwill to drive next chapter of Malaysia ties, says Singapore foreign minister",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-05T12:14:51+00:00",
+      "fetched_at": "2026-12-05T14:23:44.684720+00:00",
+      "category_hint": "political_gov",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "political_gov",
+      "title": "Trust and goodwill to drive next chapter of Malaysia ties…",
+      "summary": "【政治人事、反腐与治理】来自 Malay Mail 的定向监测线索：涉及 科技/实业龙头，点击可直达原文核查细节。",
+      "importance": 3,
+      "tags_json": "[\"科技/实业龙头\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": false,
+      "entities_json": "[\"科技/实业龙头\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "科技/实业龙头"
+      ],
+      "entities": [
+        "科技/实业龙头"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOaE1yUldodUhjVXlMSmtWeGpHclRYWlNleC1lMDJMOUNpeWRDQm9LM3UyRW1qTUdja1BlbzB3VURxeXpnTVpXUkZuRHBWZmhTUE1tVjU2c3dRbERJSGpaNmFfUVBPaGNVNld0bDl0UTg0Y01OQ0p5ZUhuaHhuTVpSZVplUXdPdzdIQ3I2aXN1Y1RFYWp0MmxQQTlvbWdsdkdsUmxWQlgwMWc5dXk1bk8tWV80X2FXRXpoV3FFTWZxSkxhUXdPdlJMTUtTS0tFazUxMEttZ1pRaDFwa1h5NER5WlJZTzAxdTDSAecBQVVfeXFMTmhNclJXaHVIY1V5TEprVnhqR3JUWFpTZXgtZTAyTDlDaXlkQ0JvSzN1MkVtak1HY2tQZW8wd1VEcXl6Z01aV1JGbkRwVmZoU1BNbVY1NnN3UWxESUhqWjZhX1FQT2hjVTZXdGw5dFE4NGNNTkNKeWVIbmh4bk1aUmVaZVF3T3c3SENyNmlzdWNURWFqdDJsUEE5b21nbHZHbFJsVkJYMDFnOXV5NW5PLVlfNF9hV0V6aFdxRU1mcUpMYVF3T3ZSTE1LU0tLRWs1MTBLbWdaUWgxcGtYeTREeVpSWU8wMXUw?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Malay Mail",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOaE1yUldodUhjVXlMSmtWeGpHclRYWlNleC1lMDJMOUNpeWRDQm9LM3UyRW1qTUdja1BlbzB3VURxeXpnTVpXUkZuRHBWZmhTUE1tVjU2c3dRbERJSGpaNmFfUVBPaGNVNld0bDl0UTg0Y01OQ0p5ZUhuaHhuTVpSZVplUXdPdzdIQ3I2aXN1Y1RFYWp0MmxQQTlvbWdsdkdsUmxWQlgwMWc5dXk1bk8tWV80X2FXRXpoV3FFTWZxSkxhUXdPdlJMTUtTS0tFazUxMEttZ1pRaDFwa1h5NER5WlJZTzAxdTDSAecBQVVfeXFMTmhNclJXaHVIY1V5TEprVnhqR3JUWFpTZXgtZTAyTDlDaXlkQ0JvSzN1MkVtak1HY2tQZW8wd1VEcXl6Z01aV1JGbkRwVmZoU1BNbVY1NnN3UWxESUhqWjZhX1FQT2hjVTZXdGw5dFE4NGNNTkNKeWVIbmh4bk1aUmVaZVF3T3c3SENyNmlzdWNURWFqdDJsUEE5b21nbHZHbFJsVkJYMDFnOXV5NW5PLVlfNF9hV0V6aFdxRU1mcUpMYVF3T3ZSTE1LU0tLRWs1MTBLbWdaUWgxcGtYeTREeVpSWU8wMXUw?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "90556afad0a94088"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "887aca96d68f7607",
+      "url": "https://www.channelnewsasia.com/singapore/instarem-amaze-card-suspend-services-irregular-activity-cybersecurity-6606746",
+      "source_id": "cna_sg",
+      "source_name": "CNA 新加坡本地",
+      "lang": "en",
+      "raw_title": "Cross-border payments platform Instarem suspends services over 'irregular activity', says customer funds safe",
+      "raw_summary": "The suspension has left Instarem users unable to access their accounts, make transfers or use their Amaze travel cards.",
+      "image_url": "",
+      "published_at": "2026-12-05T12:11:06+00:00",
+      "fetched_at": "2026-12-05T14:23:44.684720+00:00",
+      "category_hint": "policy_reg",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "policy_reg",
+      "title": "Cross-border payments platform Instarem suspends services over 'irregular activity'…",
+      "summary": "The suspension has left Instarem users unable to access their accounts, make transfers or use their Amaze travel cards.",
+      "importance": 3,
+      "tags_json": "[\"制度与监管\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": true,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "The suspension has left Instarem users unable to access their accounts, make transfers or use their Amaze travel cards.\n\nThis audio is generated by an AI tool.\n\nSINGAPORE: Cross-border payments company Instarem has temporarily suspended its services after detecting \"irregular activity\" within its systems.\n\nThe suspension of platform features left users unable to access their accounts, make transfers or use their Amaze travel cards.\n\n\" We identified irregular activity within our systems and immediately activated incident response protocols,\" said Instarem chief operating officer Spencer Hanlon on Saturday (Dec 5).\n\n\"Given the wider security challenges facing the financial services industry, we have taken the precautionary measure of temporarily suspending our services to safeguard customer funds,\" he said in response to queries from CNA, adding that customer funds had not been compromised.\n\nCNA Games Guess Word Crack the word, one row at a time Buzzword Create words using the given letters Mini Sudoku Tiny puzzle, mighty brain teaser Mini Crossword Small grid, big challenge Word Search Spot as many words as you can Show More Show Less Mr Hanlon said that the company's teams were \"working around the clock, closely monitoring the situation, investigating the incident and working to establish a timeline for the safe restoration of services\".\n\nIn an email sent to users on Saturday morning, Instarem said that it was working \"continuously to restore services as quickly as possible\".\n\nThe suspension of Instarem's services follows a string of cybersecurity incidents.\n\nMobile service provider Zero1 said on Friday that it had a data security incident .\n\nOn Thursday, UOB Kay Hian said it was a victim of a cybersecurity incident involving an unauthorised party accessing certain systems, while on Tuesday, Azalea said that it was aware of an incident involving unauthorised access to its systems.\n\nAll three incidents were identified in November.\n\nLast year, Instarem said that personal details of 30 Instarem users may have been revealed to other customers due to a technical incident.\n\nBased in Singapore, Instarem allows its users to make international transfers to over 60 countries and offers a multi-currency travel card called Amaze.\n\nAccording to its LinkedIn profile, it is licensed to operate in Singapore, Australia, Malaysia, Hong Kong, Indonesia, Japan, India, Europe, the United Kingdom, the United States and Canada.\n\nGet our pick of top stories and thought-provoking articles in your inbox\n\nStay updated with notifications for breaking news and our best stories\n\nJoin our channel for the top reads for the day on your preferred chat app",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "制度与监管"
+      ],
+      "entities": [],
+      "detail_points": [],
+      "direct_url": "https://www.channelnewsasia.com/singapore/instarem-amaze-card-suspend-services-irregular-activity-cybersecurity-6606746",
+      "related_sources": [
+        {
+          "source_name": "CNA 新加坡本地",
+          "url": "https://www.channelnewsasia.com/singapore/instarem-amaze-card-suspend-services-irregular-activity-cybersecurity-6606746"
+        },
+        {
+          "source_name": "海峡时报新加坡",
+          "url": "https://www.straitstimes.com/singapore/instarem-suspends-all-services-freezes-amaze-cards-after-detecting-irregular-activity"
+        }
+      ],
+      "source_count": 2,
+      "merged_ids": [
+        "887aca96d68f7607",
+        "601b72d02f094d9c"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "a27dd3e3b40cc99d",
+      "url": "https://www.straitstimes.com/singapore/community/parents-should-take-a-step-back-and-listen-to-their-children-to-pick-up-signs-of-depression-experts",
+      "source_id": "st_sg",
+      "source_name": "海峡时报新加坡",
+      "lang": "en",
+      "raw_title": "Parents should take a step back and listen to their children to pick up signs of depression: Experts",
+      "raw_summary": "Suicide remained the leading cause of death among those aged 10 to 29 in Singapore from 2018 to 2024.",
+      "image_url": "https://cassette.sphdigital.com.sg/image/straitstimes/a3a900ae15bc31871f1da26210c7822394cf00ad69c4217cd2790debd772c080?t=og",
+      "published_at": "2026-12-05T11:45:00+00:00",
+      "fetched_at": "2026-12-05T14:23:44.684720+00:00",
+      "category_hint": "political_gov",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "political_gov",
+      "title": "Parents should take a step back and listen to their children to pick up signs of…",
+      "summary": "Suicide remained the leading cause of death among those aged 10 to 29 in Singapore from 2018 to 2024.",
+      "importance": 3,
+      "tags_json": "[\"政局与反腐\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": false,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "Unlike adults, who may display prolonged sadness, young people experiencing depression may become easily angered, sleep excessively or become particularly sensitive to rejection.\n\nSINGAPORE - Parents should not assume that a teenager who becomes unusually irritable, defiant or withdrawn is simply being difficult, as these behavioural changes could be signs of depression.\n\nUnlike adults, who may display prolonged sadness, young people experiencing depression may become easily angered, sleep excessively or become particularly sensitive to rejection, said Dr Ong Say How, a senior consultant psychiatrist at the Institute of Mental Health (IMH).\n\nThey may also start skipping school, breaking rules or spending excessive time gaming or scrolling through social media to distract themselves from distressing thoughts, he said.\n\nSpeaking at a talk on depression and suicide prevention organised by mental health charity Brahm Centre on Dec 5, Ong urged parents to recognise changes in their children’s behaviour and understand what could be troubling them.\n\nSuicide remained the leading cause of death among those aged 10 to 29 in Singapore for seven consecutive years, from 2018 to 2024.\n\nThere were 108 suicide deaths in this age group in 2024 , based on finalised figures from the Immigration and Checkpoints Authority.\n\nOng, who has worked with children and adolescents for about two decades, said depression in young people could manifest differently from the condition in adults.\n\nWhile common symptoms include persistent low mood, loss of interest in previously enjoyable activities, changes in appetite and difficulties concentrating, teenagers may also exhibit irritability and behavioural problems.\n\nSome may sleep for 10 to 12 hours a day rather than experiencing insomnia, he said.\n\nYoung people may also become highly sensitive to perceived rejection, interpreting seemingly minor comments from friends as signs that they are disliked or unwanted.\n\nHowever, these symptoms do not necessarily mean a young person has depression, and professional assessment is needed to establish a diagnosis, he said.\n\nBrahm Centre staff who work with young people and their caregivers told The Straits Times that communication difficulties are among the challenges they frequently encounter.\n\nJosephine Tham, senior manager of care services at the charity, which supports mental wellbeing in Singapore, said worried parents sometimes become so anxious about their children’s mental health that they immediately try to solve their problems.\n\nBut young people who approach adults for support may not be looking for advice or solutions, she said. Instead, they may simply want someone to listen and understand what they are experiencing. When parents immediately tell their children what they should do, they could inadvertently discourage them from opening up, she said.\n\nTham said some parents seek professional support only when they are “at their wits’ end” , having exhausted their own attempts to communicate with their children .\n\nShe said some caregivers become extremely anxious and constantly search for ways to resolve their children’s difficulties, while others struggle to acknowledge that th",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "政局与反腐"
+      ],
+      "entities": [],
+      "detail_points": [],
+      "direct_url": "https://www.straitstimes.com/singapore/community/parents-should-take-a-step-back-and-listen-to-their-children-to-pick-up-signs-of-depression-experts",
+      "related_sources": [
+        {
+          "source_name": "海峡时报新加坡",
+          "url": "https://www.straitstimes.com/singapore/community/parents-should-take-a-step-back-and-listen-to-their-children-to-pick-up-signs-of-depression-experts"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "a27dd3e3b40cc99d"
+      ],
+      "local_image": "images/a27dd3e3b40cc99d.jpg"
+    },
+    {
+      "id": "6cface35f02311f4",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVDdrcDZRYjZwZllScF9zX0JCRzNGWVh6WUJvQXlvVVhDOTItUVdHLU1wMUZQV09ZSzlHQ3Z0dlhvOGRGczhiaWYwYUhZcjVMMUczS1p4dGVhWTBCS1l0bF9PaGV2dURDM21tYU5DTDR0eEo4b0l4TjluLWNKbFdSc2JfT3BFTzBsNU9fVC1rclYtNk9VS0psdzhtS1h0aXRQc0l0ZGpVdGdacE1tZ2o2YUp4OHRrdDhoRzF1LXBtU05xbGEt?oc=5",
+      "source_id": "gnews_en_credit",
+      "source_name": "The Straits Times",
+      "lang": "en",
+      "raw_title": "Standard Chartered Singapore online, mobile banking services down for at least 6 hours so far",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-05T11:29:00+00:00",
+      "fetched_at": "2026-12-05T14:23:44.684720+00:00",
+      "category_hint": "corp_credit",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "corp_credit",
+      "title": "Standard Chartered Singapore online, mobile banking services down for at least 6 hours…",
+      "summary": "【公司信用、银行坏账与治理】来自 The Straits Times 的定向监测线索：点击可直达原文核查细节。",
+      "importance": 3,
+      "tags_json": "[\"信用与银行\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": false,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "信用与银行"
+      ],
+      "entities": [],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVDdrcDZRYjZwZllScF9zX0JCRzNGWVh6WUJvQXlvVVhDOTItUVdHLU1wMUZQV09ZSzlHQ3Z0dlhvOGRGczhiaWYwYUhZcjVMMUczS1p4dGVhWTBCS1l0bF9PaGV2dURDM21tYU5DTDR0eEo4b0l4TjluLWNKbFdSc2JfT3BFTzBsNU9fVC1rclYtNk9VS0psdzhtS1h0aXRQc0l0ZGpVdGdacE1tZ2o2YUp4OHRrdDhoRzF1LXBtU05xbGEt?oc=5",
+      "related_sources": [
+        {
+          "source_name": "The Straits Times",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVDdrcDZRYjZwZllScF9zX0JCRzNGWVh6WUJvQXlvVVhDOTItUVdHLU1wMUZQV09ZSzlHQ3Z0dlhvOGRGczhiaWYwYUhZcjVMMUczS1p4dGVhWTBCS1l0bF9PaGV2dURDM21tYU5DTDR0eEo4b0l4TjluLWNKbFdSc2JfT3BFTzBsNU9fVC1rclYtNk9VS0psdzhtS1h0aXRQc0l0ZGpVdGdacE1tZ2o2YUp4OHRrdDhoRzF1LXBtU05xbGEt?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "6cface35f02311f4"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "f87ef14ae35c243e",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQemRmaFJUazZqYndXeG9XVVdaVDBvTDdxUmlkaVhmRG5ZYkZoajBELTJkbjR2eVNUQkk0OW5uOTUzbDdmSzdISUk1VmFhLU5jUnZObmc5NGpyZ28xUHlldy1mOVh3czd3OVgwS3RzSzdTNnl4R194SVVsZmRzcThlejBVWmMwU3VwTFhDYVN2eE42RXRzMXBObThvUEIzODRjeExrT0NZcld0cWV1bnI4Rk5GNWxFQl92SWkxSzZwRFRnNGxkZGFpVXZkZ1ZwRTA?oc=5",
+      "source_id": "gnews_en_politics",
+      "source_name": "新加坡政局与治理观察",
+      "lang": "en",
+      "raw_title": "Singapore Expects to Open Sabah, Sarawak Consulates in 2027 as Air Links Expand, Says PM Lawrence Wong - Malaysia-China Insight",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-05T10:50:09+00:00",
+      "fetched_at": "2026-12-05T14:23:44.684720+00:00",
+      "category_hint": "political_gov",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "political_gov",
+      "title": "Singapore Expects to Open Sabah, Sarawak Consulates in 2027 as Air Links Expand…",
+      "summary": "【政治人事、反腐与治理】来自 新加坡政局与治理观察 的定向监测线索：涉及 黄循财政府/财政 / 科技/实业龙头，点击可直达原文核查细节。",
+      "importance": 3,
+      "tags_json": "[\"黄循财政府/财政\", \"科技/实业龙头\"]",
+      "shock_level": "low",
+      "sentiment": "positive",
+      "sentiment_score": 0.55,
+      "policy_flag": true,
+      "entities_json": "[\"黄循财政府/财政\", \"科技/实业龙头\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "黄循财政府/财政",
+        "科技/实业龙头"
+      ],
+      "entities": [
+        "黄循财政府/财政",
+        "科技/实业龙头"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQemRmaFJUazZqYndXeG9XVVdaVDBvTDdxUmlkaVhmRG5ZYkZoajBELTJkbjR2eVNUQkk0OW5uOTUzbDdmSzdISUk1VmFhLU5jUnZObmc5NGpyZ28xUHlldy1mOVh3czd3OVgwS3RzSzdTNnl4R194SVVsZmRzcThlejBVWmMwU3VwTFhDYVN2eE42RXRzMXBObThvUEIzODRjeExrT0NZcld0cWV1bnI4Rk5GNWxFQl92SWkxSzZwRFRnNGxkZGFpVXZkZ1ZwRTA?oc=5",
+      "related_sources": [
+        {
+          "source_name": "新加坡政局与治理观察",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQemRmaFJUazZqYndXeG9XVVdaVDBvTDdxUmlkaVhmRG5ZYkZoajBELTJkbjR2eVNUQkk0OW5uOTUzbDdmSzdISUk1VmFhLU5jUnZObmc5NGpyZ28xUHlldy1mOVh3czd3OVgwS3RzSzdTNnl4R194SVVsZmRzcThlejBVWmMwU3VwTFhDYVN2eE42RXRzMXBObThvUEIzODRjeExrT0NZcld0cWV1bnI4Rk5GNWxFQl92SWkxSzZwRFRnNGxkZGFpVXZkZ1ZwRTA?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "f87ef14ae35c243e"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "5651afa19f42112a",
+      "url": "https://www.channelnewsasia.com/singapore/new-clementi-nature-trail-open-rail-corridor-6606621",
+      "source_id": "cna_sg",
+      "source_name": "CNA 新加坡本地",
+      "lang": "en",
+      "raw_title": "New 2km Clementi Nature Trail completes recreational loop that includes part of Rail Corridor",
+      "raw_summary": "The Clementi Nature Trail is part of a planned 18km network of trails and park connectors that will progressively link the Rail Corridor with Jurong Lake Gardens.",
+      "image_url": "",
+      "published_at": "2026-12-05T09:29:00+00:00",
+      "fetched_at": "2026-12-05T14:23:44.684720+00:00",
+      "category_hint": "policy_reg",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "policy_reg",
+      "title": "New 2km Clementi Nature Trail completes recreational loop that includes part of Rail…",
+      "summary": "The Clementi Nature Trail is part of a planned 18km network of trails and park connectors that will progressively link the Rail Corridor with Jurong…",
+      "importance": 3,
+      "tags_json": "[\"制度与监管\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": true,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "The Clementi Nature Trail is part of a planned 18km network of trails and park connectors that will progressively link the Rail Corridor with Jurong Lake Gardens.\n\nA section of the Clementi Nature Trail. (Photo: National Parks Board)\n\nThis audio is generated by an AI tool.\n\nSINGAPORE: Nature enthusiasts can now enjoy a new 2km nature trail connecting Clementi Road, the Ulu Pandan Park Connector and the Rail Corridor.\n\nThe Clementi Nature Trail was opened on Saturday (Dec 5), bringing the total length of the recreational green network within the Clementi Nature Corridor to about 14km.\n\nIt is part of a planned 18km network of trails and park connectors that will progressively link the Rail Corridor with Jurong Lake Gardens, t he National Parks Board (NParks) said.\n\nThe newly completed trail follows a continuous route that allows visitors to take in nature spots including Clementi Stream and the Bukit Timah First Diversion Canal.\n\nCNA Games Guess Word Crack the word, one row at a time Buzzword Create words using the given letters Mini Sudoku Tiny puzzle, mighty brain teaser Mini Crossword Small grid, big challenge Word Search Spot as many words as you can Show More Show Less With it, Ulu Pandan residents now have more convenient access to the Rail Corridor, while visitors can enjoy a recreational loop comprising sections of the Rail Corridor, the Clementi Nature Trail and the Ulu Pandan Park Connector.\n\n\"The trail brings visitors through forest, stream and rustic park landscapes along designated routes designed to minimise disturbance to surrounding habitats,\" NParks said.\n\nHabitat enhancement works have also been carried out along parts of the trail to support biodiversity. These include the planting of matakara and water gardenia trees, which are both presumed to be extinct nationally, as well as locally critically endangered merambung trees.\n\nAnnounced in 2021, the Clementi Nature Corridor was conceptualised with the area's ecological profile in mind as part of an islandwide ecological profiling exercise conducted by NParks.\n\n\"The completion of the Clementi Nature Trail expands opportunities for Singaporeans to connect with nature closer to home, thereby enhancing their physical and mental well-being, while fostering in them a deeper appreciation of Singapore's biodiversity and natural heritage,\" NParks said.\n\nThe network of trails within the Clementi Nature Corridor – which includes new and existing routes – has been progressively expanded since 2023, beginning with the opening of a 500m section of the Clementi Nature Trail. This was followed by the opening of the Jurong Town Hall Park Connector in 2024.\n\nThe upcoming Old Jurong Line Nature Trail is slated to open progressively from the end of 2027, starting with the section connecting the Jurong Town Hall Park Connector to the Jurong Railway Line Truss Bridge.\n\nNParks said various design and feasibility studies are being conducted, adding that it is taking a careful and sensitive approach to ensure future developments facilitate public access while supporting biodiversity conservation efforts.\n\nGet our pick of top stories and thought-provoking articles in your inbox\n\nStay updated with notif",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "制度与监管"
+      ],
+      "entities": [],
+      "detail_points": [],
+      "direct_url": "https://www.channelnewsasia.com/singapore/new-clementi-nature-trail-open-rail-corridor-6606621",
+      "related_sources": [
+        {
+          "source_name": "CNA 新加坡本地",
+          "url": "https://www.channelnewsasia.com/singapore/new-clementi-nature-trail-open-rail-corridor-6606621"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "5651afa19f42112a"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "2fffddfea62cc528",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdXFLb21GT1llYUNYSXczUnZ2andfRkVlYzNCYm41ME8wVXJQakZKZVJDcFVNZUtiZFZNTFZnZXExZGRuY0dXTFFYRFdtWm9TREt2bzgycS0zdF92TWV6bjJrZFNjaGRqVElZUGtEdmlVYWI1UkxibVZITlg3X2Z6MDBkUm1hdW5TWVBEQWJob1k3YW1uU1NjSWF3SjdRbXJSTDUwT3FNYw?oc=5",
+      "source_id": "gnews_zh_finance",
+      "source_name": "Moomoo",
+      "lang": "zh",
+      "raw_title": "新加坡股市下跌4.9%，创4月以来最大单周跌幅",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-05T09:06:30+00:00",
+      "fetched_at": "2026-12-05T14:23:44.684720+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "macro_market",
+      "title": "新加坡股市下跌4.9%，创4月以来最大单周跌幅",
+      "summary": "【宏观数据与市场分割信号】来自 Moomoo 的定向监测线索：点击可直达原文核查细节。",
+      "importance": 3,
+      "tags_json": "[\"宏观与摩擦\"]",
+      "shock_level": "low",
+      "sentiment": "negative",
+      "sentiment_score": -0.55,
+      "policy_flag": false,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "宏观与摩擦"
+      ],
+      "entities": [],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdXFLb21GT1llYUNYSXczUnZ2andfRkVlYzNCYm41ME8wVXJQakZKZVJDcFVNZUtiZFZNTFZnZXExZGRuY0dXTFFYRFdtWm9TREt2bzgycS0zdF92TWV6bjJrZFNjaGRqVElZUGtEdmlVYWI1UkxibVZITlg3X2Z6MDBkUm1hdW5TWVBEQWJob1k3YW1uU1NjSWF3SjdRbXJSTDUwT3FNYw?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Moomoo",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdXFLb21GT1llYUNYSXczUnZ2andfRkVlYzNCYm41ME8wVXJQakZKZVJDcFVNZUtiZFZNTFZnZXExZGRuY0dXTFFYRFdtWm9TREt2bzgycS0zdF92TWV6bjJrZFNjaGRqVElZUGtEdmlVYWI1UkxibVZITlg3X2Z6MDBkUm1hdW5TWVBEQWJob1k3YW1uU1NjSWF3SjdRbXJSTDUwT3FNYw?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "2fffddfea62cc528"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "0be3ae33489b9188",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPdGw0dkIxMnNwSWc5SVEzR3FkYVFLMXpXZ0hHd3lzanc4Ynp1dXh1WWEzZ05Tc3QzRkVib1NrVnhvZDh4U0JoWDJPLXRfV1ZoQnRLbFBUSDlac1Fsb2RWaXpOV1pLVmdnQUk2NXY4YW5XR2VPaWFMWDBLVzFZLWJweEYtM2ZBRVhxcjltNmN4MWFMYTl0alprakhaRWhQMkZzeVVTSWlUTThBalNfMXpRV2hhUFhrSzVRaVgzR295N2JrWTdnUkVfbnJDQnpMNXJ2NHItc2dFQWxtOHFTMWVTX204dmpGWnpKdk16Qm14YldMQXfSAfgBQVVfeXFMT2Z2bjhXV254QWdYTU1vUVBCQmxuNmJVdlo4T193RnYwczViMVlleW4xSlNUMmdTMF94UTdxUzg2U0dHcmI3NGRTYnNVdUdwODROQlJaRFZhTUJUb3FGWWNYY0V6M0NvcUN0VHZTbzhDOG1WMEFnMG9BdkdFMVRmMllmWnVaeTY0WUp5aTF6TlNkY1JuRjhmOGc5UXRKY3JxRVA2LUlybGx4MTNtOEp3YkloOVZsVFdNcFhKRHBPYlllbm8yU3k3TzhIN2xWOG9uVFJaSHl3LWxkd0ZTWTV2VlNIM1JCNHhGZm1DbjlWYmRtSGtSRW9Qa3A?oc=5",
+      "source_id": "gnews_en_credit",
+      "source_name": "Malay Mail",
+      "lang": "en",
+      "raw_title": "Singapore, HK police, FBI and DBS Bank seize US$22.3m linked to investment-related scam in joint operation",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-05T04:23:43+00:00",
+      "fetched_at": "2026-12-05T14:23:44.684720+00:00",
+      "category_hint": "corp_credit",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "corp_credit",
+      "title": "Singapore, HK police, FBI and DBS Bank seize US$22.3m linked to investment-related scam…",
+      "summary": "【公司信用、银行坏账与治理】来自 Malay Mail 的定向监测线索：涉及 三大行(DBS/OCBC/UOB)，点击可直达原文核查细节。",
+      "importance": 3,
+      "tags_json": "[\"三大行(DBS/OCBC/UOB)\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": false,
+      "entities_json": "[\"三大行(DBS/OCBC/UOB)\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "三大行(DBS/OCBC/UOB)"
+      ],
+      "entities": [
+        "三大行(DBS/OCBC/UOB)"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPdGw0dkIxMnNwSWc5SVEzR3FkYVFLMXpXZ0hHd3lzanc4Ynp1dXh1WWEzZ05Tc3QzRkVib1NrVnhvZDh4U0JoWDJPLXRfV1ZoQnRLbFBUSDlac1Fsb2RWaXpOV1pLVmdnQUk2NXY4YW5XR2VPaWFMWDBLVzFZLWJweEYtM2ZBRVhxcjltNmN4MWFMYTl0alprakhaRWhQMkZzeVVTSWlUTThBalNfMXpRV2hhUFhrSzVRaVgzR295N2JrWTdnUkVfbnJDQnpMNXJ2NHItc2dFQWxtOHFTMWVTX204dmpGWnpKdk16Qm14YldMQXfSAfgBQVVfeXFMT2Z2bjhXV254QWdYTU1vUVBCQmxuNmJVdlo4T193RnYwczViMVlleW4xSlNUMmdTMF94UTdxUzg2U0dHcmI3NGRTYnNVdUdwODROQlJaRFZhTUJUb3FGWWNYY0V6M0NvcUN0VHZTbzhDOG1WMEFnMG9BdkdFMVRmMllmWnVaeTY0WUp5aTF6TlNkY1JuRjhmOGc5UXRKY3JxRVA2LUlybGx4MTNtOEp3YkloOVZsVFdNcFhKRHBPYlllbm8yU3k3TzhIN2xWOG9uVFJaSHl3LWxkd0ZTWTV2VlNIM1JCNHhGZm1DbjlWYmRtSGtSRW9Qa3A?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Malay Mail",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPdGw0dkIxMnNwSWc5SVEzR3FkYVFLMXpXZ0hHd3lzanc4Ynp1dXh1WWEzZ05Tc3QzRkVib1NrVnhvZDh4U0JoWDJPLXRfV1ZoQnRLbFBUSDlac1Fsb2RWaXpOV1pLVmdnQUk2NXY4YW5XR2VPaWFMWDBLVzFZLWJweEYtM2ZBRVhxcjltNmN4MWFMYTl0alprakhaRWhQMkZzeVVTSWlUTThBalNfMXpRV2hhUFhrSzVRaVgzR295N2JrWTdnUkVfbnJDQnpMNXJ2NHItc2dFQWxtOHFTMWVTX204dmpGWnpKdk16Qm14YldMQXfSAfgBQVVfeXFMT2Z2bjhXV254QWdYTU1vUVBCQmxuNmJVdlo4T193RnYwczViMVlleW4xSlNUMmdTMF94UTdxUzg2U0dHcmI3NGRTYnNVdUdwODROQlJaRFZhTUJUb3FGWWNYY0V6M0NvcUN0VHZTbzhDOG1WMEFnMG9BdkdFMVRmMllmWnVaeTY0WUp5aTF6TlNkY1JuRjhmOGc5UXRKY3JxRVA2LUlybGx4MTNtOEp3YkloOVZsVFdNcFhKRHBPYlllbm8yU3k3TzhIN2xWOG9uVFJaSHl3LWxkd0ZTWTV2VlNIM1JCNHhGZm1DbjlWYmRtSGtSRW9Qa3A?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "0be3ae33489b9188"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "9400a4d1c6c463f1",
+      "url": "https://www.channelnewsasia.com/singapore/vapes-etomidate-pods-woodlands-checkpoint-two-men-charged-6606436",
+      "source_id": "cna_sg",
+      "source_name": "CNA 新加坡本地",
+      "lang": "en",
+      "raw_title": "Two men charged after over 2,900 vaporisers, 700 etomidate pods seized at Woodlands Checkpoint",
+      "raw_summary": "In one case, 700 etomidate-laced vaporiser pods were seized from 14 black bundles hidden in the side walls of a car boot.",
+      "image_url": "",
+      "published_at": "2026-12-05T03:55:05+00:00",
+      "fetched_at": "2026-12-05T14:23:44.684720+00:00",
+      "category_hint": "policy_reg",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "policy_reg",
+      "title": "Two men charged after over 2,900 vaporisers, 700 etomidate pods seized at Woodlands…",
+      "summary": "In one case, 700 etomidate-laced vaporiser pods were seized from 14 black bundles hidden in the side walls of a car boot.",
+      "importance": 3,
+      "tags_json": "[\"制度与监管\"]",
+      "shock_level": "low",
+      "sentiment": "positive",
+      "sentiment_score": 0.55,
+      "policy_flag": true,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "In one case, 700 etomidate-laced vaporiser pods were seized from 14 black bundles hidden in the side walls of a car boot.\n\nTwo Malaysian men have been charged after more than 2,900 vaporisers and related components, as well as 700 etomidate-laced vaporiser pods, were seized in separate cases at Woodlands Checkpoint. (Photo: Health Sciences Authority, Singapore)\n\nThis audio is generated by an AI tool.\n\nSINGAPORE: Two Malaysian men have been charged after more than 2,900 vaporisers and related components, as well as 700 etomidate-laced vaporiser pods, were seized in separate cases at Woodlands Checkpoint on the same day.\n\nThe men were caught attempting to enter Singapore on Nov 25, the Immigration & Checkpoints Authority (ICA) and Health Sciences Authority (HSA) said in a joint news release on Saturday (Dec 5).\n\nIn the first case, Muhammad Izzat Mat Zaid, 24, was charged with allegedly importing etomidate vaporiser pods.\n\nHe had driven into Singapore through Woodlands Checkpoint on the evening of Nov 25 when ICA officers directed his vehicle for enhanced checks.\n\nCNA Games Guess Word Crack the word, one row at a time Buzzword Create words using the given letters Mini Sudoku Tiny puzzle, mighty brain teaser Mini Crossword Small grid, big challenge Word Search Spot as many words as you can Show More Show Less Officers found 14 black bundles concealed in the side walls of the car boot.\n\nAuthorities seized 700 vaporiser pods, which were subsequently confirmed through laboratory testing to contain etomidate.\n\nIn a separate case that night, Saravanan Lakcheman, 25, was caught allegedly attempting to import vaporisers and related components.\n\nHe was also directed for enhanced checks while driving into Singapore through Woodlands Checkpoint.\n\nICA officers discovered vaporisers hidden under the floor rugs and in the boot of his car.\n\nA total of 2,979 regular vaporisers and related components were seized, along with two heated tobacco devices.\n\nBoth men were charged on Nov 27. Their cases were mentioned again in court on Dec 4 and have been adjourned to Jan 15, 2027.\n\nUnder the Tobacco and Vaporisers Control Act, those convicted of importing etomidate vaporisers face between three and 20 years' jail and five to 15 strokes of the cane.\n\nThose convicted of supplying such vaporisers face between two and 10 years' jail and two to five strokes of the cane.\n\nImporters of non-etomidate vaporisers face mandatory imprisonment of up to nine years and a fine of up to S$300,000, while suppliers face mandatory imprisonment of up to six years and a fine of up to S$200,000.\n\nVehicles used in such offences may also be forfeited, with offenders losing all claims to their vehicles if they are forfeited.\n\nGet our pick of top stories and thought-provoking articles in your inbox\n\nStay updated with notifications for breaking news and our best stories\n\nJoin our channel for the top reads for the day on your preferred chat app",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "制度与监管"
+      ],
+      "entities": [],
+      "detail_points": [],
+      "direct_url": "https://www.channelnewsasia.com/singapore/vapes-etomidate-pods-woodlands-checkpoint-two-men-charged-6606436",
+      "related_sources": [
+        {
+          "source_name": "CNA 新加坡本地",
+          "url": "https://www.channelnewsasia.com/singapore/vapes-etomidate-pods-woodlands-checkpoint-two-men-charged-6606436"
+        },
+        {
+          "source_name": "海峡时报新加坡",
+          "url": "https://www.straitstimes.com/singapore/courts-crime/two-men-allegedly-trying-to-import-into-spore-over-2900-vapes-and-700-kpods-charged"
+        }
+      ],
+      "source_count": 2,
+      "merged_ids": [
+        "9400a4d1c6c463f1",
+        "b78ec52e62d634f2"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "9b6567619da09949",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZ3VOSGEzMFQ2SGFwSk4wYWNrazRqTHdWTGNWVTRVb1BDTURJdmtJS1d2N3RkbnNIWGlJWGlEUnB3R1N4ZThNUHBFSUoyV2Z3Wi1OYWFwRE1tRFJPczYyNmhTdW1ybm1aaGxCZTE2Y1pSYkp3dVVQUk5aaHBHcDZIR2RJc2FDODZfak1aWnI3ZExhRno3VXVxSzZPSnNuNXNGaThFdG5XUTFsOENTZTFIeGdJRzlKMm1fc09xZDlWbUE3d20tb3M4RUpYb2ttMjlkUU1iS1lWWHpaUQ?oc=5",
+      "source_id": "gnews_en_politics",
+      "source_name": "The Business Times",
+      "lang": "en",
+      "raw_title": "Singapore, Malaysia to ease cross-border talent mobility, boost air travel flexibility: PM Wong",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-05T03:24:00+00:00",
+      "fetched_at": "2026-12-05T14:23:44.684720+00:00",
+      "category_hint": "political_gov",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "political_gov",
+      "title": "Singapore, Malaysia to ease cross-border talent mobility…",
+      "summary": "【政治人事、反腐与治理】来自 The Business Times 的定向监测线索：涉及 科技/实业龙头，点击可直达原文核查细节。",
+      "importance": 3,
+      "tags_json": "[\"科技/实业龙头\"]",
+      "shock_level": "low",
+      "sentiment": "positive",
+      "sentiment_score": 0.55,
+      "policy_flag": false,
+      "entities_json": "[\"科技/实业龙头\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "科技/实业龙头"
+      ],
+      "entities": [
+        "科技/实业龙头"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZ3VOSGEzMFQ2SGFwSk4wYWNrazRqTHdWTGNWVTRVb1BDTURJdmtJS1d2N3RkbnNIWGlJWGlEUnB3R1N4ZThNUHBFSUoyV2Z3Wi1OYWFwRE1tRFJPczYyNmhTdW1ybm1aaGxCZTE2Y1pSYkp3dVVQUk5aaHBHcDZIR2RJc2FDODZfak1aWnI3ZExhRno3VXVxSzZPSnNuNXNGaThFdG5XUTFsOENTZTFIeGdJRzlKMm1fc09xZDlWbUE3d20tb3M4RUpYb2ttMjlkUU1iS1lWWHpaUQ?oc=5",
+      "related_sources": [
+        {
+          "source_name": "The Business Times",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZ3VOSGEzMFQ2SGFwSk4wYWNrazRqTHdWTGNWVTRVb1BDTURJdmtJS1d2N3RkbnNIWGlJWGlEUnB3R1N4ZThNUHBFSUoyV2Z3Wi1OYWFwRE1tRFJPczYyNmhTdW1ybm1aaGxCZTE2Y1pSYkp3dVVQUk5aaHBHcDZIR2RJc2FDODZfak1aWnI3ZExhRno3VXVxSzZPSnNuNXNGaThFdG5XUTFsOENTZTFIeGdJRzlKMm1fc09xZDlWbUE3d20tb3M4RUpYb2ttMjlkUU1iS1lWWHpaUQ?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "9b6567619da09949"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "76f464bc5a25d982",
+      "url": "https://www.channelnewsasia.com/singapore/sia-malaysia-airlines-singapore-kl-flights-6606361",
+      "source_id": "cna_sg",
+      "source_name": "CNA 新加坡本地",
+      "lang": "en",
+      "raw_title": "SIA, Malaysia Airlines to let eligible passengers switch to earlier flights across carriers on Singapore-KL route from 2027",
+      "raw_summary": "The planned arrangement will give travellers greater flexibility if their plans change, says Prime Minister Lawrence Wong at a joint press conference with his Malaysian counterpart Anwar Ibrahim at their leaders’ retreat in Ipoh.",
+      "image_url": "",
+      "published_at": "2026-12-05T02:34:00+00:00",
+      "fetched_at": "2026-12-05T14:23:44.684720+00:00",
+      "category_hint": "policy_reg",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "policy_reg",
+      "title": "SIA, Malaysia Airlines to let eligible passengers switch to earlier flights across…",
+      "summary": "The planned arrangement will give travellers greater flexibility if their plans change, says Prime Minister Lawrence Wong at a joint press conference…",
+      "importance": 3,
+      "tags_json": "[\"黄循财政府/财政\", \"科技/实业龙头\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": true,
+      "entities_json": "[\"黄循财政府/财政\", \"科技/实业龙头\"]",
+      "first_shown_date": null,
+      "body_text": "The planned arrangement will give travellers greater flexibility if their plans change, says Prime Minister Lawrence Wong at a joint press conference with his Malaysian counterpart Anwar Ibrahim at their leaders’ retreat in Ipoh.\n\nSingapore Prime Minister Lawrence Wong at a joint press conference with his Malaysian counterpart Anwar Ibrahim at their leaders’ retreat in Ipoh on Dec 5, 2026. (Photo: CNA/Fadza Ishak)\n\nThis audio is generated by an AI tool.\n\nSINGAPORE: Eligible travellers flying between Singapore and Kuala Lumpur will be able to switch to an earlier flight on either Singapore Airlines (SIA) or Malaysia Airlines if their plans change, under a new arrangement the two national carriers are working to introduce in early 2027.\n\nPrime Minister Lawrence Wong announced the “enhanced fare arrangement” on Saturday (Dec 5), during a joint press conference with his Malaysian counterpart Anwar Ibrahim at the 13th Singapore-Malaysia Leaders’ Retreat in Ipoh.\n\nIt will allow eligible travellers to switch to an earlier flight on either airline if their plans change, he said.\n\n\"It is yet another practical improvement that will benefit the many people travelling between Singapore and KL,” Mr Wong said.\n\nCNA Games Guess Word Crack the word, one row at a time Buzzword Create words using the given letters Mini Sudoku Tiny puzzle, mighty brain teaser Mini Crossword Small grid, big challenge Word Search Spot as many words as you can Show More Show Less The arrangement is part of efforts by both countries to improve cross-border connectivity.\n\nFurther details will be announced in early 2027, said SIA.\n\n“This is part of the airlines’ joint business partnership, which was launched in June 2026 and helps to strengthen connectivity between Singapore and Malaysia, while supporting closer economic, business and people-to-people ties between the two countries,” an SIA spokesperson said.\n\nAviation observer Chen Chuanren, Asia editor at Aviation Week, described the planned arrangement as unique, noting that airlines typically allow such flexibility only within their own groups or among affiliated carriers.\n\n\"For two different airlines to do so is quite unique,\" he told CNA, noting other areas of cooperation such as allowing passengers to earn loyalty points across the airlines' respective programmes on selected flights.\n\n\"These efforts lay the road to integrate both airlines' booking and operating systems, thus ensuring efforts like this announcement to be easily implemented,\" he added.\n\nThe Singapore-Kuala Lumpur route is also one of the world's busiest international air routes, with around 52,686 one-way seats offered weekly, according to data cited by Mr Chen.\n\nSIA and Malaysia Airlines together account for 39.5 per cent of the market, he said.\n\nAviation sector observer Desmond Ross, managing director at Avior Aviation Solutions, welcomed the arrangement, saying it would benefit both passengers and airlines.\n\nMr Ross, who said he had long advocated such arrangements, noted that he had personally benefited from similar flexibility offered informally by airlines on several occasions.\n\nHowever, he cautioned that operational challenges could arise if passengers ha",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "黄循财政府/财政",
+        "科技/实业龙头"
+      ],
+      "entities": [
+        "黄循财政府/财政",
+        "科技/实业龙头"
+      ],
+      "detail_points": [],
+      "direct_url": "https://www.channelnewsasia.com/singapore/sia-malaysia-airlines-singapore-kl-flights-6606361",
+      "related_sources": [
+        {
+          "source_name": "CNA 新加坡本地",
+          "url": "https://www.channelnewsasia.com/singapore/sia-malaysia-airlines-singapore-kl-flights-6606361"
+        },
+        {
+          "source_name": "Digg",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9aYjdzRnF5Rkl6QXQ2N0hfZXVYRC13TFZ2QjBqRzVZYUhJQ0dYUVR1RURuVlpJQWlhX1hfUjhuTjhkRU5wcThMQ1hQY0pmNGRkcUE?oc=5"
+        },
+        {
+          "source_name": "BusinessToday Malaysia",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMjlvRmZRS0xtSGpTM0JFUlNfZFZ2SzdwMllIZG1KcHFXWVFSZU1hU25iRjVfa2pmYnNGQW9xQkFQaUJzMVhxenkzeGVQTV8xWW1SVkM1dnU0Z0J1WWZUaUZkYnNuNWlEUjhoWExlU19OUzlMbU12am1IVXZWMmNWUnBuMVJyUm9Ra3ZQWjRPZS1Wb09JVE45eVBfWEEtQmFZSERDci1XeTg2REJYZUE?oc=5"
+        }
+      ],
+      "source_count": 3,
+      "merged_ids": [
+        "76f464bc5a25d982",
+        "67d67edc6785ffa4",
+        "18d97cfd6a9df5fb"
+      ],
+      "local_image": ""
+    }
+  ]
+}

@@ -1,27 +1,168 @@
-name: 越南金融实证简报 · 每日定时发布
+name: 东盟 11 国金融实证简报 · 每日定时矩阵发布
 
 on:
   schedule:
-    # GitHub 使用 UTC 时间，以下对应北京时间 08:30 / 12:00 / 18:00 自动更新当日简报
-    # （GitHub 定时任务高峰期可能延迟 5–20 分钟；如需调整时间，直接改下面 cron 即可）
+    # GitHub 使用 UTC 时间，以下对应北京时间 08:30 / 12:00 / 18:00 每日三更
     - cron: "30 0 * * *"
     - cron: "0 4 * * *"
     - cron: "0 10 * * *"
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      countries:
+        description: "运行的国家代码（默认 all 跑全部 11 国；或逗号分隔如 vn,id,sg）"
+        required: false
+        default: "all"
+        type: string
 
 permissions:
-  contents: write   # 把每日数据库、CSV 底表与往期存档提交回仓库，持续沉淀历史
-  pages: write      # 发布到 GitHub Pages
+  contents: write   # 把 11 国每日数据库、CSV 面板底表与往期存档原子提交回仓库
+  pages: write      # 发布一体化东盟 11 国站点到 GitHub Pages
   id-token: write   # GitHub Pages 部署所需
 
 concurrency:
-  group: daily-brief
+  group: daily-brief-asean
   cancel-in-progress: false
 
 jobs:
-  build-and-deploy:
+  prepare:
+    name: 自检与构建 11 国矩阵
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 8
+    outputs:
+      countries: ${{ steps.matrix.outputs.countries }}
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+
+      - name: 安装 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 全量离线自检（11 国配置 + 核心流程）
+        run: python -m unittest discover -s tests -v
+
+      - name: 生成矩阵国家列表
+        id: matrix
+        env:
+          INPUT_COUNTRIES: ${{ github.event.inputs.countries }}
+        run: |
+          python - <<'PY'
+          import json, os, sys
+          sys.path.insert(0, "app")
+          from config import ASEAN_COUNTRY_CODES, ASEAN_COUNTRY_MAP
+          raw = (os.environ.get("INPUT_COUNTRIES") or "all").strip().lower()
+          if raw in ("", "all"):
+              codes = list(ASEAN_COUNTRY_CODES)
+          else:
+              codes = [c.strip() for c in raw.split(",") if c.strip() in ASEAN_COUNTRY_MAP]
+          if not codes:
+              codes = list(ASEAN_COUNTRY_CODES)
+          out = json.dumps(codes)
+          print("Selected ASEAN countries:", out)
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
+              f.write(f"countries={out}\n")
+          PY
+
+  build-country:
+    name: 简报生成 (${{ matrix.country }})
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        country: ${{ fromJson(needs.prepare.outputs.countries) }}
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+
+      - name: 安装 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 安装中文字体（用于导出单页 A4 投行晨报 PDF）
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --no-install-recommends fonts-noto-cjk
+
+      - name: 抓取新闻、AI 中文提炼、生成国别网页与单页 PDF
+        id: run_country
+        continue-on-error: true
+        env:
+          SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          SILICONFLOW_API_KEY: ${{ secrets.SILICONFLOW_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          DASHSCOPE_API_KEY: ${{ secrets.DASHSCOPE_API_KEY }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
+          LLM_MODEL: ${{ secrets.LLM_MODEL }}
+          FEISHU_WEBHOOK: ${{ secrets.FEISHU_WEBHOOK }}
+          FEISHU_SECRET: ${{ secrets.FEISHU_SECRET }}
+          WECOM_WEBHOOK: ${{ secrets.WECOM_WEBHOOK }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+        run: python -u app/run.py --country ${{ matrix.country }} --notify --strict
+
+      - name: 打包单国成果（零冲突分区）
+        if: steps.run_country.outcome == 'success'
+        env:
+          COUNTRY_CODE: ${{ matrix.country }}
+        run: |
+          python - <<'PY'
+          import os, shutil
+          from pathlib import Path
+
+          code = os.environ["COUNTRY_CODE"]
+          bundle = Path("_bundle")
+          if code == "vn":
+              (bundle / "data").mkdir(parents=True, exist_ok=True)
+              if Path("data/news.db").exists():
+                  shutil.copy2("data/news.db", bundle / "data/news.db")
+              out_dst = bundle / "output"
+              out_dst.mkdir(parents=True, exist_ok=True)
+              for item in Path("output").iterdir():
+                  if item.name in ("countries", "asean", "countries_manifest.json"):
+                      continue
+                  if item.is_dir():
+                      shutil.copytree(item, out_dst / item.name, dirs_exist_ok=True)
+                  else:
+                      shutil.copy2(item, out_dst / item.name)
+          else:
+              db_src = Path(f"data/countries/{code}.db")
+              if db_src.exists():
+                  (bundle / "data/countries").mkdir(parents=True, exist_ok=True)
+                  shutil.copy2(db_src, bundle / f"data/countries/{code}.db")
+              out_src = Path(f"output/countries/{code}")
+              if out_src.exists():
+                  shutil.copytree(out_src, bundle / f"output/countries/{code}", dirs_exist_ok=True)
+          print(f"Bundled {code} successfully.")
+          PY
+
+      - name: 上传单国成果产物
+        if: steps.run_country.outcome == 'success'
+        uses: actions/upload-artifact@v4
+        with:
+          name: country-bundle-${{ matrix.country }}
+          path: _bundle
+          retention-days: 1
+
+  assemble-and-deploy:
+    name: 东盟总览汇编、提交与发布 Pages
+    needs: build-country
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -34,52 +175,46 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: 安装中文字体（用于导出单页 A4 PDF 简报）
+      - name: 安装中文字体（用于导出东盟联合单页 PDF）
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq --no-install-recommends fonts-noto-cjk
 
-      - name: 自检（离线测试 + 配置校验）
-        run: python -m unittest discover -s tests
+      - name: 下载全部单国产物
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          pattern: country-bundle-*
+          path: _incoming
+          merge-multiple: true
 
-      - name: 抓取新闻、AI 中文提炼、生成网页与单页 PDF
+      - name: 合并单国数据并生成东盟 11 国总览页、联合 PDF 与跨国面板 CSV
         env:
           SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
-          # ---- 免费/低成本 AI 接口（任选其一填入 GitHub Secrets 即可自动开启全中文提炼）----
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          SILICONFLOW_API_KEY: ${{ secrets.SILICONFLOW_API_KEY }}
-          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
-          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
-          DASHSCOPE_API_KEY: ${{ secrets.DASHSCOPE_API_KEY }}
-          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
-          LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
-          LLM_MODEL: ${{ secrets.LLM_MODEL }}
-          # ---- 以下推送渠道全部可选 ----
-          FEISHU_WEBHOOK: ${{ secrets.FEISHU_WEBHOOK }}
-          FEISHU_SECRET: ${{ secrets.FEISHU_SECRET }}
-          WECOM_WEBHOOK: ${{ secrets.WECOM_WEBHOOK }}
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          SMTP_HOST: ${{ secrets.SMTP_HOST }}
-          SMTP_PORT: ${{ secrets.SMTP_PORT }}
-          SMTP_USER: ${{ secrets.SMTP_USER }}
-          SMTP_PASS: ${{ secrets.SMTP_PASS }}
-          MAIL_TO: ${{ secrets.MAIL_TO }}
-        run: python -u app/run.py --notify --strict
-
-      - name: 保存历史数据（数据库 / CSV / 往期存档）
         run: |
-          git config user.name "vietnam-brief-bot"
+          python - <<'PY'
+          import shutil
+          from pathlib import Path
+          inc = Path("_incoming")
+          if (inc / "data").exists():
+              shutil.copytree(inc / "data", Path("data"), dirs_exist_ok=True)
+          if (inc / "output").exists():
+              shutil.copytree(inc / "output", Path("output"), dirs_exist_ok=True)
+          PY
+          python -u app/assemble.py
+
+      - name: 原子保存 11 国历史数据（数据库 / 面板 CSV / 往期存档）
+        run: |
+          git config user.name "asean-brief-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data output
-          git commit -m "daily brief $(TZ=Asia/Shanghai date +%F)" || echo "无变化"
-          git push || echo "推送失败（不影响网页发布）"
+          git commit -m "daily asean-11 brief $(TZ=Asia/Shanghai date +%F)" || echo "无变化"
+          git push || (git pull --rebase && git push) || echo "推送失败（不影响网页发布）"
 
       - name: 配置 GitHub Pages
         uses: actions/configure-pages@v5
 
-      - name: 上传网页
+      - name: 上传一体化东盟 11 国网页
         uses: actions/upload-pages-artifact@v3
         with:
           path: output

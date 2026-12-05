@@ -1,0 +1,40 @@
+{
+  "country": "id",
+  "country_zh": "印尼",
+  "level": "degraded",
+  "level_label": "⚠️ 部分异常",
+  "message": "6 个信源抓取失败（印尼官方机构（BI/OJK/财政部/BPS）、宏观与印尼盾市场（Bing）、政局、反腐与国企（Bing）、监管与货币政策（Bing）等）",
+  "checked_at": "2026-12-05T22:22:59+08:00",
+  "sources_total": 13,
+  "sources_failed": [
+    {
+      "name": "印尼官方机构（BI/OJK/财政部/BPS）",
+      "error": "ParseError: syntax error: line 1, column 0"
+    },
+    {
+      "name": "宏观与印尼盾市场（Bing）",
+      "error": "ParseError: syntax error: line 1, column 0"
+    },
+    {
+      "name": "政局、反腐与国企（Bing）",
+      "error": "ParseError: syntax error: line 1, column 0"
+    },
+    {
+      "name": "监管与货币政策（Bing）",
+      "error": "ParseError: syntax error: line 1, column 0"
+    },
+    {
+      "name": "资源下游化与关税FDI（Bing）",
+      "error": "ParseError: syntax error: line 1, column 0"
+    },
+    {
+      "name": "银行与公司信用（Bing）",
+      "error": "ParseError: syntax error: line 1, column 0"
+    }
+  ],
+  "sources_empty": [],
+  "curated_count": 24,
+  "ai_enabled": false,
+  "ai_processed_this_run": 0,
+  "fx_ok": true
+}

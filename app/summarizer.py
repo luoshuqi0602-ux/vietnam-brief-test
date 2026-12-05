@@ -15,13 +15,15 @@ from config import (
     AI_SETTINGS,
     CATEGORIES,
     CATEGORY_KEYWORDS,
+    COUNTRY_CONFIG,
     ENTITY_PATTERNS,
     HIGH_SHOCK_SIGNALS,
     NEGATIVE_SIGNALS,
     POSITIVE_SIGNALS,
     PROTOCOL_DIPLOMACY_KEYWORDS,
     SUBSTANTIVE_KEEP_KEYWORDS,
-    VIETNAM_GLOSSARY,
+    get_country_glossary,
+    get_prompt_scope_hints,
 )
 
 
@@ -208,15 +210,15 @@ def _classify_empirical_heuristic(article: Dict[str, Any]) -> Tuple[bool, str, i
         scores[hint] += 2
 
     # 精确规则纠偏（典型高频金融实证主题）
-    if any(k in title_low for k in ["tariff", "trade deal", "anti-dumping", "transshipment", "关税", "奇瑞", "cptpp", "fdi"]):
+    if any(k in title_low for k in ["tariff", "trade deal", "anti-dumping", "transshipment", "关税", "奇瑞", "cptpp", "fdi", "greater sunrise", "funan techo", "js-sez"]):
         scores["trade_fdi"] += 4
-    if any(k in title_low for k in ["amends law", "land law", "decree", "rules take effect", "work permit", "死刑", "立法", "央行"]):
+    if any(k in title_low for k in ["amends law", "land law", "decree", "rules take effect", "work permit", "死刑", "立法", "央行", "bank indonesia", "bank of thailand", "bank negara", "monetary authority", "bangko sentral", "fatf", "sanction"]):
         scores["policy_reg"] += 4
-    if any(k in title_low for k in ["novaland", "vingroup", "divests", "bond", "npl", "bad debt", "scb", "van thinh phat", "lpbank", "land auction", "land bank", "sunshine group"]):
+    if any(k in title_low for k in ["novaland", "vingroup", "divests", "bond", "npl", "bad debt", "scb", "van thinh phat", "lpbank", "land auction", "land bank", "sunshine group", "sukuk", "debenture", "microfinance"]):
         scores["corp_credit"] += 4
-    if any(k in title_low for k in ["gold", "dong", "black market", "gdp", "grdp", "jpmorgan", "moody", "vn指数", "超配", "评级"]):
+    if any(k in title_low for k in ["gold", "dong", "rupiah", "baht", "ringgit", "peso", "kyat", "kip", "black market", "gdp", "grdp", "jpmorgan", "moody", "fitch", "vn指数", "超配", "评级", "petroleum fund"]):
         scores["macro_market"] += 4
-    if any(k in title_low for k in ["to lam", "anti-corruption", "politburo", "reshuffle", "苏林", "反腐"]):
+    if any(k in title_low for k in ["to lam", "prabowo", "anutin", "anwar", "lawrence wong", "marcos", "duterte", "hun manet", "min aung hlaing", "anti-corruption", "politburo", "reshuffle", "impeachment", "苏林", "反腐", "弹劾"]):
         scores["political_gov"] += 4
 
     best_cat = max(scores, key=lambda c: scores[c])
@@ -430,8 +432,15 @@ def _call_llm_batch(cfg: Dict[str, str], batch: List[Dict[str, Any]]) -> Dict[st
             }
         )
 
-    system_prompt = f"""你是服务于金融实证（Empirical Finance）研究团队的越南情报分析师。
+    country_zh = COUNTRY_CONFIG.get("name_zh", "越南")
+    country_en = COUNTRY_CONFIG.get("name_en", "Vietnam")
+    glossary = get_country_glossary()
+    scope_hints = get_prompt_scope_hints()
+
+    system_prompt = f"""你是服务于金融实证（Empirical Finance）研究团队的{country_zh}（{country_en}）情报分析师。
 请对输入的 articles 数组（共 N 条，idx 为 0..N-1）逐条处理并输出合法 JSON。
+
+本国研究聚焦：{scope_hints}
 
 硬性要求：
 1. 输入有 N 条，输出 items 数组必须原样返回全部 N 条且 idx 与输入一一对应，严禁漏掉或省略任何一条！
@@ -439,27 +448,27 @@ def _call_llm_batch(cfg: Dict[str, str], batch: List[Dict[str, Any]]) -> Dict[st
    - 先为每一条写出 `title_zh`（14–28 字中文结论标题，不带媒体名）和 `summary_zh`（40–75 字中文事实总结，**严禁编造原文未出现的任何数字、百分比、金额或日期**）。所有条目都必须填写 `title_zh`（哪怕最终判为无关）。
    - 再判断 `is_relevant`：**默认设为 `true`**（输入条目已经过初筛，绝大多数具有实证价值）。
    - 凡涉及以下任意内容，**必须设为 `true`**（即便 text 只有一句标题、属于深度分析/博客转述、或与其他报道主题相近）：
-     * 关税与贸易：美越/欧美/东盟关税、301调查、贸易谈判与贸易目标、反倾销/转口、关税下的股市反应、跨国能源合作。
-     * 外资与产业：FDI 建厂/合资汽车或制造业工厂、工业园开业、芯片/半导体出口、供应链迁移。
-     * 宏观与评级：越南及河内/胡志明 GDP/GRDP 增速、穆迪/标普/惠誉/摩根大通/IMF 对越评级或经济评估、宏观韧性、汇率/黑市、银行业普遍降息、成品油价、IPO 整体市场。
-     * 法规与监管：法律法规、外资证券交易规则、土地法/征地税、外籍劳工许可、加密资产 KYC、央行检查、电力市场改革/水电扩容/储能政策、国际金融中心（IFC）。
-     * 政局与治理：高层人事、反腐、国企改革、重大基建问责。
-     * 信用与企业：单家银行利率/融资/网银事故、市政债/企业债、房企拿地/拍地/扩储/剥离资产、上市公司分红或高管任命。
+     * 关税与贸易：双边/欧美/东盟关税、301调查、贸易谈判与出口管制、反倾销/转口、资源出口政策、跨国能源合作。
+     * 外资与产业：FDI 建厂/合资工厂、工业园与经济特区、芯片/半导体/数据中心/新能源投资、供应链迁移。
+     * 宏观与评级：{country_zh}及核心城市 GDP/GRDP/通胀、穆迪/标普/惠誉/摩根大通/IMF/ADB 对{country_zh}评级或评估、本币汇率与双轨汇差、财政赤字与主权基金、IPO 与股市外资流向。
+     * 法规与监管：法律法规、央行利率/准备金/外汇管制、资本市场与外资持股/税务/加密 KYC/金融制裁与反洗钱政策、能源或地产监管。
+     * 政局与治理：高层人事、内阁与议会/宪政博弈、反腐、国企与主权基金改革、重大基建问责。
+     * 信用与企业：商业银行利率/融资/不良率/流动性事件、主权债/企业债/伊斯兰债违约或展期、房企或龙头公司并购、分红及高管更迭。
    - **仅当明确命中以下 6 类噪音之一时**，才设为 `is_relevant = false` 并用 4–10 字填写 `reject_reason`：
-     1) 纯外交礼宾与视察：双边礼节性会见（如副总理/部长会见大使）、区域峰会召开或致辞、领导人视察工程或地方调研、欢迎仪式（未公布具体关税税率/签约金额/监管新规）；
-     2) 纯金价涨跌预测或国际金价行情技术分析（未涉及越南央行/SJC黄金监管政策）；
-     3) 企业宣传软广/品牌论坛新闻稿/电商娱乐营销（如 Shopee 营销、商业银行资本峰会宣传通稿）；
-     4) 与金融经济无关的刑事死刑司法改革、个人社保退休问答、地方政府行政日常会议、零星地方加油站停业；
-     5) 外国人物讣告或传记（如巴菲特、泰国/美国富豪等国际人物）、纯外围市场或他国国内事务（即便由越南媒体编译报道，只要未直接涉及越南本国政策/经济/企业，一律设为 false）；
-     6) 体育/娱乐/旅游/美食/网红/农业致富/医疗医院/军工。
+     1) 纯外交礼宾与视察：双边礼节性会见（如副总理/部长会见大使）、峰会纯礼仪致辞、领导人常规视察或欢迎仪式（未公布具体关税税率/签约金额/监管新规）；
+     2) 纯国际金价/加密币行情技术面预测（未涉及{country_zh}央行或本国市场监管政策）；
+     3) 企业宣传软广/品牌论坛新闻稿/电商促销营销；
+     4) 与金融经济无关的刑事社会案件、个人日常问答、地方例行行政会议、零星民生事故；
+     5) 外国人物讣告或传记、纯外围市场或他国国内事务（即便由本地媒体编译报道，只要未直接涉及{country_zh}本国政策/经济/企业，一律设为 false）；
+     6) 体育/娱乐/旅游/美食/网红/农业致富/医疗医院/纯军事武器装备新闻。
 3. category 5 选 1（优先沿用输入的 `rule_hint`，仅在语义明显更贴合另一类时修改）：
-   - "policy_reg"（制度与监管：法规/法令/税费/外资证券交易规则/加密KYC/央行检查/电力水电储能规划/IFC）
-   - "trade_fdi"（贸易与关税：关税/贸易谈判/双边贸易目标/反倾销/转口/CPTPP/外资工厂/工业园/芯片出口/能源合作）
-   - "macro_market"（宏观与摩擦：GDP/GRDP/主权与股市评级/IMF评估/银行业普遍降息/汇率黑市/油价/IPO整体市场/经济韧性）
-   - "political_gov"（政局与反腐：人事更迭/反腐/国企改革/重大基建问责）
-   - "corp_credit"（信用与银行：单家银行如LPBank等的利率或融资或网银事故/市政债或企业债/房企拿地拍地或剥离资产/单家企业分红或高管任命）
+   - "policy_reg"（制度与监管：央行利率与货币框架/法规法令/财税/外资证券监管/外汇与反洗钱管制/金融中心政策）
+   - "trade_fdi"（贸易与关税：关税/贸易谈判/出口管制/反倾销转口/大宗资源下游化/外资工厂/经济特区/数据中心与能源合作）
+   - "macro_market"（宏观与摩擦：GDP/通胀/主权与股市评级/IMF或ADB评估/汇率与双轨汇差/财政赤字/主权基金宏观数据/股市外资流向）
+   - "political_gov"（政局与反腐：高层人事更迭/内阁议会博弈/反腐与政商关联/国企治理改革/重大基建问责）
+   - "corp_credit"（信用与银行：单家银行信贷不良率或流动性/企业债与伊斯兰债违约展期/房企与财团信用/龙头公司并购重组或财报）
 4. 专有名词参考术语表：
-{VIETNAM_GLOSSARY}
+{glossary}
 
 只输出合法 JSON：
 {{"items": [{{"idx": 0, "title_zh": "...", "summary_zh": "...", "is_relevant": true, "reject_reason": "", "category": "policy_reg", "importance": 4, "shock_level": "high|medium|low", "sentiment": "positive|neutral|negative", "sentiment_score": 0.3, "policy_flag": true, "entities": ["..."]}}]}}
@@ -724,6 +733,7 @@ def _call_llm_reader_batch(cfg: Dict[str, Any], batch: List[Dict[str, Any]]) -> 
             }
         )
 
+    glossary = get_country_glossary()
     system_prompt = f"""你是金融实证研究编辑。请根据每条新闻的原文内容 `text`，为读者整理 3–4 条中文精读要点（用于免翻墙站内阅读窗，帮助研究者不必点开外网即可掌握核心细节）。
 
 硬性要求：
@@ -731,7 +741,7 @@ def _call_llm_reader_batch(cfg: Dict[str, Any], batch: List[Dict[str, Any]]) -> 
 2. 每条输出 `points`（字符串数组，2–4 条，每条 35–85 字），分别覆盖：核心事件/政策细节、关键主体与数据、时间节点、以及对市场/行业/制度的潜在影响。
 3. **严禁编造原文中未出现的任何数字、百分比、金额、日期或人名**；如果原文内容较短，仅提炼 2 条确凿事实，切勿扩写猜测。
 4. 专有名词参考术语表：
-{VIETNAM_GLOSSARY}
+{glossary}
 
 只输出合法 JSON：
 {{"items": [{{"idx": 0, "points": ["要点1...", "要点2...", "要点3..."]}}]}}
@@ -856,14 +866,16 @@ def generate_reader_details(
 
 
 def _translate_para_chunk(paras: List[str], title_zh: str, cfg: Dict[str, Any]) -> List[str]:
-    """将一组外文（英/越）正文段落逐段翻译为简体中文，保持与输入段落 1:1 对齐。"""
-    system_prompt = f"""你是专业财经与越南政经翻译官。请将输入的 `paragraphs` 数组（共 K 段，顺序 0..K-1）逐段完整、准确、流畅地翻译为简体中文。
+    """将一组外文正文段落逐段翻译为简体中文，保持与输入段落 1:1 对齐。"""
+    country_zh = COUNTRY_CONFIG.get("name_zh", "越南")
+    glossary = get_country_glossary()
+    system_prompt = f"""你是专业财经与{country_zh}政经翻译官。请将输入的 `paragraphs` 数组（共 K 段，顺序 0..K-1）逐段完整、准确、流畅地翻译为简体中文。
 
 硬性要求：
 1. 输入有 K 段，输出的 `paragraphs_zh` 数组必须严格包含 K 个字符串且与输入逐段一一对应，严禁合并、省略或增删段落。
 2. 忠实原文，严格保留原文中的所有数字、百分比、金额、日期与机构名称，严禁编造或发挥评论。
 3. 专有名词请统一参照以下术语表：
-{VIETNAM_GLOSSARY}
+{glossary}
 
 只输出合法 JSON：
 {{"paragraphs_zh": ["第一段中文译文...", "第二段中文译文..."]}}

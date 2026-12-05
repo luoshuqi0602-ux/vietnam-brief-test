@@ -1,0 +1,1392 @@
+{
+  "generated_at": "2026-12-05T22:27:56.771701+08:00",
+  "country": {
+    "code": "th",
+    "flag": "🇹🇭",
+    "name_zh": "泰国",
+    "name_en": "Thailand",
+    "title": "泰国金融实证政经简报",
+    "title_en": "THAILAND EMPIRICAL FINANCE BRIEF",
+    "subtitle": "面向金融实证研究的泰国央行利率、家庭债务、汽车与数据中心 FDI 及政局治理追踪",
+    "currency": "THB",
+    "fx_quote_mode": "per_base",
+    "fx_source_label": "OpenER 汇价",
+    "tz_offset": 7.0,
+    "output_subdir": "countries/th",
+    "db_rel": "data/countries/th.db",
+    "update_time_label": "每日 08:30 / 12:00 / 18:00 自动更新",
+    "footer_note": "仅供内部研究参考 · 新闻内容与配图版权归原媒体所有"
+  },
+  "mode": "heuristic",
+  "sources": [
+    {
+      "id": "bangkokpost_biz",
+      "name": "Bangkok Post 商业",
+      "lang": "en",
+      "count": 10,
+      "error": null
+    },
+    {
+      "id": "bangkokpost_top",
+      "name": "Bangkok Post 头条",
+      "lang": "en",
+      "count": 10,
+      "error": null
+    },
+    {
+      "id": "bangkokpost_th",
+      "name": "Bangkok Post 泰国政治",
+      "lang": "en",
+      "count": 10,
+      "error": null
+    },
+    {
+      "id": "kaohoon_en",
+      "name": "Kaohoon 泰国证券财经",
+      "lang": "en",
+      "count": 9,
+      "error": null
+    },
+    {
+      "id": "gnews_zh_finance",
+      "name": "中文泰国政经快讯",
+      "lang": "zh",
+      "count": 8,
+      "error": null
+    },
+    {
+      "id": "bing_trade",
+      "name": "关税、汽车与FDI（Bing）",
+      "lang": "en",
+      "count": 0,
+      "error": "ParseError: syntax error: line 1, column 0"
+    },
+    {
+      "id": "gnews_en_intl",
+      "name": "国际外媒泰国政经",
+      "lang": "en",
+      "count": 1,
+      "error": null
+    },
+    {
+      "id": "bing_macro",
+      "name": "宏观与泰铢股市（Bing）",
+      "lang": "en",
+      "count": 0,
+      "error": "ParseError: syntax error: line 1, column 0"
+    },
+    {
+      "id": "bing_politics",
+      "name": "政局与宪政治理（Bing）",
+      "lang": "en",
+      "count": 0,
+      "error": "ParseError: syntax error: line 1, column 0"
+    },
+    {
+      "id": "gnews_en_trade",
+      "name": "泰国关税与BOI外资",
+      "lang": "en",
+      "count": 8,
+      "error": null
+    },
+    {
+      "id": "gnews_en_policy",
+      "name": "泰国央行与监管线索",
+      "lang": "en",
+      "count": 10,
+      "error": null
+    },
+    {
+      "id": "bing_official",
+      "name": "泰国官方机构（BOT/财政部/BOI/SET/NESDC）",
+      "lang": "en",
+      "count": 0,
+      "error": "ParseError: syntax error: line 1, column 0"
+    },
+    {
+      "id": "gnews_en_politics",
+      "name": "泰国政局与治理观察",
+      "lang": "en",
+      "count": 13,
+      "error": null
+    },
+    {
+      "id": "gnews_en_credit",
+      "name": "泰国银行与企业信用",
+      "lang": "en",
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "bing_policy",
+      "name": "货币与金融监管（Bing）",
+      "lang": "en",
+      "count": 0,
+      "error": "ParseError: syntax error: line 1, column 0"
+    },
+    {
+      "id": "bing_credit",
+      "name": "银行与企业债信用（Bing）",
+      "lang": "en",
+      "count": 0,
+      "error": "ParseError: syntax error: line 1, column 0"
+    }
+  ],
+  "fx": {
+    "snap_date": "2026-12-05",
+    "as_of": "2026-12-05 00:02 UTC",
+    "source": "OpenER",
+    "currency": "THB",
+    "items": [
+      {
+        "snap_date": "2026-12-05",
+        "source": "OpenER",
+        "as_of": "2026-12-05 00:02 UTC",
+        "code": "USD",
+        "buy": 33.988899,
+        "transfer": 33.988899,
+        "sell": 33.988899,
+        "chg_pct": null
+      },
+      {
+        "snap_date": "2026-12-05",
+        "source": "OpenER",
+        "as_of": "2026-12-05 00:02 UTC",
+        "code": "CNY",
+        "buy": 5.087679,
+        "transfer": 5.087679,
+        "sell": 5.087679,
+        "chg_pct": null
+      },
+      {
+        "snap_date": "2026-12-05",
+        "source": "OpenER",
+        "as_of": "2026-12-05 00:02 UTC",
+        "code": "EUR",
+        "buy": 36.792367,
+        "transfer": 36.792367,
+        "sell": 36.792367,
+        "chg_pct": null
+      },
+      {
+        "snap_date": "2026-12-05",
+        "source": "OpenER",
+        "as_of": "2026-12-05 00:02 UTC",
+        "code": "JPY",
+        "buy": 0.211466,
+        "transfer": 0.211466,
+        "sell": 0.211466,
+        "chg_pct": null
+      }
+    ]
+  },
+  "curated_count": 24,
+  "high_shocks": 0,
+  "archive_count": 64,
+  "pdf": "briefing_latest.pdf",
+  "articles": [
+    {
+      "id": "d1657eef19a77adb",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX3JRRUdpdjNfQjhhUlluYU1WUzJMZm9xamZYRDVlR2FjOUJQd0xiQjdWam9yMXFSWVFhbk1XbGRtUGZMdFc1U2hFaVB2bVVMUU5MQlJpUU5VNFBRZk44SW00TnJSVTYtb3ZDQkZnTjFnT0ZfQ3hsZ1U4VXAyN1ZLWlFjRkdpUGZ0OEVVSA?oc=5",
+      "source_id": "gnews_zh_finance",
+      "source_name": "Sohu",
+      "lang": "zh",
+      "raw_title": "（投资中国）正大集团从“在中国，为中国”迈向“在中国，为世界”",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-05T13:45:51+00:00",
+      "fetched_at": "2026-12-05T14:23:05.881845+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "trade_fdi",
+      "title": "（投资中国）正大集团从“在中国，为中国”迈向“在中国，为世界”",
+      "summary": "【国际贸易、关税与供应链】来自 Sohu 的定向监测线索：涉及 PTT/正大/龙头企业，点击可直达原文核查细节。",
+      "importance": 4,
+      "tags_json": "[\"PTT/正大/龙头企业\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": true,
+      "entities_json": "[\"PTT/正大/龙头企业\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "PTT/正大/龙头企业"
+      ],
+      "entities": [
+        "PTT/正大/龙头企业"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX3JRRUdpdjNfQjhhUlluYU1WUzJMZm9xamZYRDVlR2FjOUJQd0xiQjdWam9yMXFSWVFhbk1XbGRtUGZMdFc1U2hFaVB2bVVMUU5MQlJpUU5VNFBRZk44SW00TnJSVTYtb3ZDQkZnTjFnT0ZfQ3hsZ1U4VXAyN1ZLWlFjRkdpUGZ0OEVVSA?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Sohu",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX3JRRUdpdjNfQjhhUlluYU1WUzJMZm9xamZYRDVlR2FjOUJQd0xiQjdWam9yMXFSWVFhbk1XbGRtUGZMdFc1U2hFaVB2bVVMUU5MQlJpUU5VNFBRZk44SW00TnJSVTYtb3ZDQkZnTjFnT0ZfQ3hsZ1U4VXAyN1ZLWlFjRkdpUGZ0OEVVSA?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "d1657eef19a77adb"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "76b41e7a577a7fb6",
+      "url": "https://www.bangkokpost.com/business/general/3366765/stocks-wobble-amid-doubts-about-ai-rally",
+      "source_id": "bangkokpost_biz",
+      "source_name": "Bangkok Post 商业",
+      "lang": "en",
+      "raw_title": "Stocks wobble amid doubts about AI rally",
+      "raw_summary": "RECAP: Share trading in Asia was volatile on Friday as doubts resurfaced about the durability of ‌the rebound in the AI trade, while caution prevailed ahead of a US jobs report that could set the stage for more aggressive interest rate increases.",
+      "image_url": "",
+      "published_at": "2026-12-05T03:20:00+00:00",
+      "fetched_at": "2026-12-05T14:23:05.881845+00:00",
+      "category_hint": "macro_market",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "macro_market",
+      "title": "Stocks wobble amid doubts about AI rally",
+      "summary": "RECAP: Share trading in Asia was volatile on Friday as doubts resurfaced about the durability of ‌the rebound in the AI trade…",
+      "importance": 4,
+      "tags_json": "[\"美泰关税/汽车产业链\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.55,
+      "policy_flag": false,
+      "entities_json": "[\"美泰关税/汽车产业链\"]",
+      "first_shown_date": null,
+      "body_text": "RECAP: Share trading in Asia was volatile on Friday as doubts resurfaced about the durability of ‌the rebound in the AI trade, while caution prevailed ahead of a US jobs report that could set the stage for more aggressive interest rate increases.",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "美泰关税/汽车产业链"
+      ],
+      "entities": [
+        "美泰关税/汽车产业链"
+      ],
+      "detail_points": [],
+      "direct_url": "https://www.bangkokpost.com/business/general/3366765/stocks-wobble-amid-doubts-about-ai-rally",
+      "related_sources": [
+        {
+          "source_name": "Bangkok Post 商业",
+          "url": "https://www.bangkokpost.com/business/general/3366765/stocks-wobble-amid-doubts-about-ai-rally"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "76b41e7a577a7fb6"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "558b7452a9e38a9e",
+      "url": "https://www.bangkokpost.com/business/general/3366685/thailand-may-speed-up-quantum-transition",
+      "source_id": "bangkokpost_biz",
+      "source_name": "Bangkok Post 商业",
+      "lang": "en",
+      "raw_title": "Thailand may speed up quantum transition",
+      "raw_summary": "Thailand's National Cyber Security Agency (NCSA) is considering accelerating the country's post-quantum cryptography (PQC) roadmap following a major wake-up call from the US government and global tech leaders, urging organisations to adopt stronger encryption systems before advanced quantum computers become powerful enough to break them.",
+      "image_url": "",
+      "published_at": "2026-12-04T22:28:00+00:00",
+      "fetched_at": "2026-12-05T14:23:05.881845+00:00",
+      "category_hint": "macro_market",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "macro_market",
+      "title": "Thailand may speed up quantum transition",
+      "summary": "Thailand's National Cyber Security Agency (NCSA) is considering accelerating the country's post-quantum cryptography (PQC) roadmap following a major…",
+      "importance": 4,
+      "tags_json": "[\"宏观与摩擦\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.55,
+      "policy_flag": false,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "Thailand's National Cyber Security Agency (NCSA) is considering accelerating the country's post-quantum cryptography (PQC) roadmap following a major wake-up call from the US government and global tech leaders, urging organisations to adopt stronger encryption systems before advanced quantum computers become powerful enough to break them.",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "宏观与摩擦"
+      ],
+      "entities": [],
+      "detail_points": [],
+      "direct_url": "https://www.bangkokpost.com/business/general/3366685/thailand-may-speed-up-quantum-transition",
+      "related_sources": [
+        {
+          "source_name": "Bangkok Post 商业",
+          "url": "https://www.bangkokpost.com/business/general/3366685/thailand-may-speed-up-quantum-transition"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "558b7452a9e38a9e"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "835d9bd754fcf7bb",
+      "url": "https://www.bangkokpost.com/business/general/3366770/ttb-unfazed-after-ing-divests-entire-shareholding",
+      "source_id": "bangkokpost_biz",
+      "source_name": "Bangkok Post 商业",
+      "lang": "en",
+      "raw_title": "Ttb unfazed after ING divests entire shareholding",
+      "raw_summary": "TMBThanachart Bank (ttb) has confirmed that ING Bank N.V.'s complete divestment of its 10.44% stake in the bank will have no impact on its strategic direction or business operations.",
+      "image_url": "",
+      "published_at": "2026-12-04T21:51:00+00:00",
+      "fetched_at": "2026-12-05T14:23:05.881845+00:00",
+      "category_hint": "macro_market",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "corp_credit",
+      "title": "Ttb unfazed after ING divests entire shareholding",
+      "summary": "TMBThanachart Bank (ttb) has confirmed that ING Bank N.V.'s complete divestment of its 10.44% stake in the bank will have no impact on its strategic…",
+      "importance": 4,
+      "tags_json": "[\"信用与银行\"]",
+      "shock_level": "medium",
+      "sentiment": "negative",
+      "sentiment_score": -0.55,
+      "policy_flag": false,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "TMBThanachart Bank (ttb) has confirmed that ING Bank N.V.'s complete divestment of its 10.44% stake in the bank will have no impact on its strategic direction or business operations.",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "信用与银行"
+      ],
+      "entities": [],
+      "detail_points": [],
+      "direct_url": "https://www.bangkokpost.com/business/general/3366770/ttb-unfazed-after-ing-divests-entire-shareholding",
+      "related_sources": [
+        {
+          "source_name": "Bangkok Post 商业",
+          "url": "https://www.bangkokpost.com/business/general/3366770/ttb-unfazed-after-ing-divests-entire-shareholding"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "835d9bd754fcf7bb"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "2fcfa22d9708a234",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOVpPVE44XzR6Q0dVQ2ZuMzdURXBWN09XU3dJbGF6OFVjMVZadUdlWlhxazloenV5RGVQUHR0MktEQzlDN2VGdDJnMFoySGgta1FLTk5Tc3pPb05fSnlqTW01b3EwX0RKUXU1bUI2VUZ1Zk9qaXVpSVNURGpMc2xmSjBfV0NmaHFqLTNyZVZhU2RGZFdqbmExYUdiWjhBZ3RzQzZz?oc=5",
+      "source_id": "gnews_en_intl",
+      "source_name": "Nikkei Asia",
+      "lang": "en",
+      "raw_title": "Ask the chatbot: How AI is taking over China's education",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-04T21:00:00+00:00",
+      "fetched_at": "2026-12-05T14:23:05.881845+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "macro_market",
+      "title": "Ask the chatbot: How AI is taking over China's education",
+      "summary": "【宏观数据与市场分割信号】来自 Nikkei Asia 的定向监测线索：点击可直达原文核查细节。",
+      "importance": 4,
+      "tags_json": "[\"宏观与摩擦\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": false,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "宏观与摩擦"
+      ],
+      "entities": [],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOVpPVE44XzR6Q0dVQ2ZuMzdURXBWN09XU3dJbGF6OFVjMVZadUdlWlhxazloenV5RGVQUHR0MktEQzlDN2VGdDJnMFoySGgta1FLTk5Tc3pPb05fSnlqTW01b3EwX0RKUXU1bUI2VUZ1Zk9qaXVpSVNURGpMc2xmSjBfV0NmaHFqLTNyZVZhU2RGZFdqbmExYUdiWjhBZ3RzQzZz?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Nikkei Asia",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOVpPVE44XzR6Q0dVQ2ZuMzdURXBWN09XU3dJbGF6OFVjMVZadUdlWlhxazloenV5RGVQUHR0MktEQzlDN2VGdDJnMFoySGgta1FLTk5Tc3pPb05fSnlqTW01b3EwX0RKUXU1bUI2VUZ1Zk9qaXVpSVNURGpMc2xmSjBfV0NmaHFqLTNyZVZhU2RGZFdqbmExYUdiWjhBZ3RzQzZz?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "2fcfa22d9708a234"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "ae4373ce29316985",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBuQnlpQ3pGSjg0M2tmcWRFVkh1SDlLOXl4MGtCeE9zdDZTUmlXU3J6T3UySzF6Nk16S3VWOTFoS0VSVXd5Z2ljaUNqRUVsb2hGUUw5ZU9sZzh6ZnlxcklldVQyTEEyRjItcXFLU0Jnbllob2lRYlRpcg?oc=5",
+      "source_id": "gnews_zh_finance",
+      "source_name": "新浪财经",
+      "lang": "zh",
+      "raw_title": "中泰投资合作对接会在曼谷举办",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-04T18:51:57+00:00",
+      "fetched_at": "2026-12-05T14:23:05.881845+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "trade_fdi",
+      "title": "中泰投资合作对接会在曼谷举办",
+      "summary": "【国际贸易、关税与供应链】来自 新浪财经 的定向监测线索：点击可直达原文核查细节。",
+      "importance": 4,
+      "tags_json": "[\"贸易与关税\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.55,
+      "policy_flag": true,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "贸易与关税"
+      ],
+      "entities": [],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBuQnlpQ3pGSjg0M2tmcWRFVkh1SDlLOXl4MGtCeE9zdDZTUmlXU3J6T3UySzF6Nk16S3VWOTFoS0VSVXd5Z2ljaUNqRUVsb2hGUUw5ZU9sZzh6ZnlxcklldVQyTEEyRjItcXFLU0Jnbllob2lRYlRpcg?oc=5",
+      "related_sources": [
+        {
+          "source_name": "新浪财经",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBuQnlpQ3pGSjg0M2tmcWRFVkh1SDlLOXl4MGtCeE9zdDZTUmlXU3J6T3UySzF6Nk16S3VWOTFoS0VSVXd5Z2ljaUNqRUVsb2hGUUw5ZU9sZzh6ZnlxcklldVQyTEEyRjItcXFLU0Jnbllob2lRYlRpcg?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "ae4373ce29316985"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "331a30dc4a7f415f",
+      "url": "https://www.bangkokpost.com/business/general/3366915/outgoing-ecb-chief-lagarde-to-head-world-economic-forum",
+      "source_id": "bangkokpost_biz",
+      "source_name": "Bangkok Post 商业",
+      "lang": "en",
+      "raw_title": "Outgoing ECB chief Lagarde to head World Economic Forum",
+      "raw_summary": "ZURICH - The World Economic Forum on Friday named outgoing European Central Bank president and former IMF managing director Christine Lagarde as its new chief.",
+      "image_url": "",
+      "published_at": "2026-12-04T18:45:00+00:00",
+      "fetched_at": "2026-12-05T14:23:05.881845+00:00",
+      "category_hint": "macro_market",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "macro_market",
+      "title": "Outgoing ECB chief Lagarde to head World Economic Forum",
+      "summary": "ZURICH - The World Economic Forum on Friday named outgoing European Central Bank president and former IMF managing director Christine Lagarde as its…",
+      "importance": 4,
+      "tags_json": "[\"评级机构/NESDC\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": true,
+      "entities_json": "[\"评级机构/NESDC\"]",
+      "first_shown_date": null,
+      "body_text": "ZURICH - The World Economic Forum on Friday named outgoing European Central Bank president and former IMF managing director Christine Lagarde as its new chief.",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "评级机构/NESDC"
+      ],
+      "entities": [
+        "评级机构/NESDC"
+      ],
+      "detail_points": [],
+      "direct_url": "https://www.bangkokpost.com/business/general/3366915/outgoing-ecb-chief-lagarde-to-head-world-economic-forum",
+      "related_sources": [
+        {
+          "source_name": "Bangkok Post 商业",
+          "url": "https://www.bangkokpost.com/business/general/3366915/outgoing-ecb-chief-lagarde-to-head-world-economic-forum"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "331a30dc4a7f415f"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "b877a7a19cc8959c",
+      "url": "https://www.bangkokpost.com/thailand/general/3367011/sexual-abuse-of-29-tak-schoolboys-alleged",
+      "source_id": "bangkokpost_top",
+      "source_name": "Bangkok Post 头条",
+      "lang": "en",
+      "raw_title": "Sexual abuse of 29 Tak schoolboys alleged",
+      "raw_summary": "The Ministry of Education has ordered an investigation into the reported sexual abuse of 29 boys at a school in Tak province over a prolonged period by a man who regularly visited their remote community to donate gifts.",
+      "image_url": "",
+      "published_at": "2026-12-05T10:26:00+00:00",
+      "fetched_at": "2026-12-05T14:23:05.881845+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "political_gov",
+      "title": "Sexual abuse of 29 Tak schoolboys alleged",
+      "summary": "The Ministry of Education has ordered an investigation into the reported sexual abuse of 29 boys at a school in Tak province over a prolonged period…",
+      "importance": 3,
+      "tags_json": "[\"政局与反腐\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": false,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "The Ministry of Education has ordered an investigation into the reported sexual abuse of 29 boys at a school in Tak province over a prolonged period by a man who regularly visited their remote community to donate gifts.",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "政局与反腐"
+      ],
+      "entities": [],
+      "detail_points": [],
+      "direct_url": "https://www.bangkokpost.com/thailand/general/3367011/sexual-abuse-of-29-tak-schoolboys-alleged",
+      "related_sources": [
+        {
+          "source_name": "Bangkok Post 头条",
+          "url": "https://www.bangkokpost.com/thailand/general/3367011/sexual-abuse-of-29-tak-schoolboys-alleged"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "b877a7a19cc8959c"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "ab97b115c89f0f4b",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPU3lJN3ZjUVFMZndBeG95bjBQYVFCNTNHcU1ubGp5SDJQY2dGanpWWHFSU094V1NZcHR6ZEh6bDlENE1Vc0ZpeDlZN0xOcjRIYS1jNDVuYUhZNFlNV29OSGF3d3c4TkRubXZqSGZSX01kNWU4RXU0V3hob2hQeFZieDI2bElYS0Z0dHFwMlAyREN3MW1XTmV6eEJtNEF6Y01iUDRtbk5BWmFjSE140gGyAUFVX3lxTE5OUnYxNEQ2S1F2bG91NFFYX0QzckR0d3RMNFNyWENsSl9JbmJIWFF0OG54YlNlcWhWa1AtZGFqRnlrXy1KT0lUbUl1bk55Q0hNZ2lHRXpnbTNEejJtd1pONkFuSTN4Y1pJdkI2U2IydmR5NXFxSzJTR212NjJKd05GZjFEdkpXQTdvMk9IcHFQNFRzWWFiV2FVSEhTQTVjRWZIX2Z4bmdhQ1J3SnZGeUtkMEE?oc=5",
+      "source_id": "gnews_en_politics",
+      "source_name": "Tasnim",
+      "lang": "en",
+      "raw_title": "Iranian President Calls for Stronger Ties with Thailand",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-05T10:20:45+00:00",
+      "fetched_at": "2026-12-05T14:23:05.881845+00:00",
+      "category_hint": "political_gov",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "political_gov",
+      "title": "Iranian President Calls for Stronger Ties with Thailand",
+      "summary": "【政治人事、反腐与治理】来自 Tasnim 的定向监测线索：点击可直达原文核查细节。",
+      "importance": 3,
+      "tags_json": "[\"政局与反腐\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": false,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "政局与反腐"
+      ],
+      "entities": [],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPU3lJN3ZjUVFMZndBeG95bjBQYVFCNTNHcU1ubGp5SDJQY2dGanpWWHFSU094V1NZcHR6ZEh6bDlENE1Vc0ZpeDlZN0xOcjRIYS1jNDVuYUhZNFlNV29OSGF3d3c4TkRubXZqSGZSX01kNWU4RXU0V3hob2hQeFZieDI2bElYS0Z0dHFwMlAyREN3MW1XTmV6eEJtNEF6Y01iUDRtbk5BWmFjSE140gGyAUFVX3lxTE5OUnYxNEQ2S1F2bG91NFFYX0QzckR0d3RMNFNyWENsSl9JbmJIWFF0OG54YlNlcWhWa1AtZGFqRnlrXy1KT0lUbUl1bk55Q0hNZ2lHRXpnbTNEejJtd1pONkFuSTN4Y1pJdkI2U2IydmR5NXFxSzJTR212NjJKd05GZjFEdkpXQTdvMk9IcHFQNFRzWWFiV2FVSEhTQTVjRWZIX2Z4bmdhQ1J3SnZGeUtkMEE?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Tasnim",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPU3lJN3ZjUVFMZndBeG95bjBQYVFCNTNHcU1ubGp5SDJQY2dGanpWWHFSU094V1NZcHR6ZEh6bDlENE1Vc0ZpeDlZN0xOcjRIYS1jNDVuYUhZNFlNV29OSGF3d3c4TkRubXZqSGZSX01kNWU4RXU0V3hob2hQeFZieDI2bElYS0Z0dHFwMlAyREN3MW1XTmV6eEJtNEF6Y01iUDRtbk5BWmFjSE140gGyAUFVX3lxTE5OUnYxNEQ2S1F2bG91NFFYX0QzckR0d3RMNFNyWENsSl9JbmJIWFF0OG54YlNlcWhWa1AtZGFqRnlrXy1KT0lUbUl1bk55Q0hNZ2lHRXpnbTNEejJtd1pONkFuSTN4Y1pJdkI2U2IydmR5NXFxSzJTR212NjJKd05GZjFEdkpXQTdvMk9IcHFQNFRzWWFiV2FVSEhTQTVjRWZIX2Z4bmdhQ1J3SnZGeUtkMEE?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "ab97b115c89f0f4b"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "4e0357ca7355f5ce",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ2RYTEktNEg1VFFjVElicjlBQ3oxNHpFcnF3dGt3bkpLY3lzWU1VUE9ISlNJc25wMUlMQWVWMVZhUzdNdXJCS2RHNldSX1VUdW1fdE4zMWVzMEVTMzZoMGphS19MYUVHdkxfb25xVzVGc0hsS1p6STdCd3NLYjFnMGNJTmRubVFpckJRZFlzS0ZBNFpRTzNR?oc=5",
+      "source_id": "gnews_en_politics",
+      "source_name": "Mehr News Agency",
+      "lang": "en",
+      "raw_title": "Pres. Pezeshkian felicitates Thai king, PM on National Day",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-05T10:12:00+00:00",
+      "fetched_at": "2026-12-05T14:23:05.881845+00:00",
+      "category_hint": "political_gov",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "political_gov",
+      "title": "Pres. Pezeshkian felicitates Thai king, PM on National Day",
+      "summary": "【政治人事、反腐与治理】来自 Mehr News Agency 的定向监测线索：点击可直达原文核查细节。",
+      "importance": 3,
+      "tags_json": "[\"政局与反腐\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": false,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "政局与反腐"
+      ],
+      "entities": [],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ2RYTEktNEg1VFFjVElicjlBQ3oxNHpFcnF3dGt3bkpLY3lzWU1VUE9ISlNJc25wMUlMQWVWMVZhUzdNdXJCS2RHNldSX1VUdW1fdE4zMWVzMEVTMzZoMGphS19MYUVHdkxfb25xVzVGc0hsS1p6STdCd3NLYjFnMGNJTmRubVFpckJRZFlzS0ZBNFpRTzNR?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Mehr News Agency",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ2RYTEktNEg1VFFjVElicjlBQ3oxNHpFcnF3dGt3bkpLY3lzWU1VUE9ISlNJc25wMUlMQWVWMVZhUzdNdXJCS2RHNldSX1VUdW1fdE4zMWVzMEVTMzZoMGphS19MYUVHdkxfb25xVzVGc0hsS1p6STdCd3NLYjFnMGNJTmRubVFpckJRZFlzS0ZBNFpRTzNR?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "4e0357ca7355f5ce"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "bdbccf6fe4bfc582",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE94TTRRMVF1eGtLWUJJeVdlVHBCTnRjRDVpZm1iLVFDUEIzYlRRQ3YtcWZjM1hxZVVvZnFsMVFpUHhtNE9pTXlzb3Vvd25lOVdpOW1YdkxzZDZ6TUFBYmtfYkRlUQ?oc=5",
+      "source_id": "gnews_en_politics",
+      "source_name": "Nation Thailand",
+      "lang": "en",
+      "raw_title": "Anutin to judge ministers’ replies as 18 face no-confidence debate from Monday",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-05T09:59:00+00:00",
+      "fetched_at": "2026-12-05T14:23:05.881845+00:00",
+      "category_hint": "political_gov",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "political_gov",
+      "title": "Anutin to judge ministers’ replies as 18 face no-confidence debate from Monday",
+      "summary": "【政治人事、反腐与治理】来自 Nation Thailand 的定向监测线索：涉及 泰国政府/国会，点击可直达原文核查细节。",
+      "importance": 3,
+      "tags_json": "[\"泰国政府/国会\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": false,
+      "entities_json": "[\"泰国政府/国会\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "泰国政府/国会"
+      ],
+      "entities": [
+        "泰国政府/国会"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE94TTRRMVF1eGtLWUJJeVdlVHBCTnRjRDVpZm1iLVFDUEIzYlRRQ3YtcWZjM1hxZVVvZnFsMVFpUHhtNE9pTXlzb3Vvd25lOVdpOW1YdkxzZDZ6TUFBYmtfYkRlUQ?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Nation Thailand",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE94TTRRMVF1eGtLWUJJeVdlVHBCTnRjRDVpZm1iLVFDUEIzYlRRQ3YtcWZjM1hxZVVvZnFsMVFpUHhtNE9pTXlzb3Vvd25lOVdpOW1YdkxzZDZ6TUFBYmtfYkRlUQ?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "bdbccf6fe4bfc582"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "21cb7854c5d3998b",
+      "url": "https://www.bangkokpost.com/business/general/3366999/binance-commits-10m-to-encryption-research",
+      "source_id": "bangkokpost_biz",
+      "source_name": "Bangkok Post 商业",
+      "lang": "en",
+      "raw_title": "Binance commits $10m to encryption research",
+      "raw_summary": "Binance ⁠‌has launched a $10-million programme to help the cryptocurrency ​industry ⁠prepare for potential threats to encryption ‌from advances in AI, after ⁠a call from major technology firms for stronger cryptography fuelled concerns and sent asset prices plunging.",
+      "image_url": "",
+      "published_at": "2026-12-05T09:04:00+00:00",
+      "fetched_at": "2026-12-05T14:23:05.881845+00:00",
+      "category_hint": "macro_market",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "macro_market",
+      "title": "Binance commits $10m to encryption research",
+      "summary": "Binance ⁠‌has launched a $10-million programme to help the cryptocurrency ​industry ⁠prepare for potential threats to encryption ‌from advances in…",
+      "importance": 3,
+      "tags_json": "[\"美泰关税/汽车产业链\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": false,
+      "entities_json": "[\"美泰关税/汽车产业链\"]",
+      "first_shown_date": null,
+      "body_text": "Binance ⁠‌has launched a $10-million programme to help the cryptocurrency ​industry ⁠prepare for potential threats to encryption ‌from advances in AI, after ⁠a call from major technology firms for stronger cryptography fuelled concerns and sent asset prices plunging.",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "美泰关税/汽车产业链"
+      ],
+      "entities": [
+        "美泰关税/汽车产业链"
+      ],
+      "detail_points": [],
+      "direct_url": "https://www.bangkokpost.com/business/general/3366999/binance-commits-10m-to-encryption-research",
+      "related_sources": [
+        {
+          "source_name": "Bangkok Post 商业",
+          "url": "https://www.bangkokpost.com/business/general/3366999/binance-commits-10m-to-encryption-research"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "21cb7854c5d3998b"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "758f498e8ba75227",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRVB2aTFidzRBQzFQeTN6bDFyNG52ZnBHdzlCWHUtZlE3WG1ISFdGUTVMbTdqbUdXUUtod29hX0F1TkFOclZ2cWFtTldvTDVtRW1RYjQ4RjVqX3RNbFRfS0R3SDAwUkkzMWhjYzYtRjgwcmVwMWtCUXVndXNOa3g5cnlEUkxNNmxKNXJqbDBxOElXUWJzb3FnWWJNdXNpUjlackxFNzZrWmNBOU9vd3Vkd3NqMTlvcTjSAbcBQVVfeXFMT0VQdmkxYnc0QUMxUHkzemwxcjRudmZwR3c5Qlh1LWZRN1htSEhXRlE1TG03am1HV1FLaHdvYV9BdU5BTnJWdnFhbU5Xb0w1bUVtUWI0OEY1al90TWxUX0tEd0gwMFJJMzFoY2M2LUY4MHJlcDFrQlF1Z3VzTmt4OXJ5RFJMTTZsSjVyamwwcThJV1Fic29xZ1liTXVzaVI5WnJMRTc2a1pjQTlPb3d1ZHdzajE5b3E4?oc=5",
+      "source_id": "gnews_en_politics",
+      "source_name": "Khaosod English",
+      "lang": "en",
+      "raw_title": "Thailand seeks to take Chud Thai global after UNESCO recognition",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-05T08:27:14+00:00",
+      "fetched_at": "2026-12-05T14:23:05.881845+00:00",
+      "category_hint": "political_gov",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "political_gov",
+      "title": "Thailand seeks to take Chud Thai global after UNESCO recognition",
+      "summary": "【政治人事、反腐与治理】来自 Khaosod English 的定向监测线索：点击可直达原文核查细节。",
+      "importance": 3,
+      "tags_json": "[\"政局与反腐\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": false,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "政局与反腐"
+      ],
+      "entities": [],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRVB2aTFidzRBQzFQeTN6bDFyNG52ZnBHdzlCWHUtZlE3WG1ISFdGUTVMbTdqbUdXUUtod29hX0F1TkFOclZ2cWFtTldvTDVtRW1RYjQ4RjVqX3RNbFRfS0R3SDAwUkkzMWhjYzYtRjgwcmVwMWtCUXVndXNOa3g5cnlEUkxNNmxKNXJqbDBxOElXUWJzb3FnWWJNdXNpUjlackxFNzZrWmNBOU9vd3Vkd3NqMTlvcTjSAbcBQVVfeXFMT0VQdmkxYnc0QUMxUHkzemwxcjRudmZwR3c5Qlh1LWZRN1htSEhXRlE1TG03am1HV1FLaHdvYV9BdU5BTnJWdnFhbU5Xb0w1bUVtUWI0OEY1al90TWxUX0tEd0gwMFJJMzFoY2M2LUY4MHJlcDFrQlF1Z3VzTmt4OXJ5RFJMTTZsSjVyamwwcThJV1Fic29xZ1liTXVzaVI5WnJMRTc2a1pjQTlPb3d1ZHdzajE5b3E4?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Khaosod English",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRVB2aTFidzRBQzFQeTN6bDFyNG52ZnBHdzlCWHUtZlE3WG1ISFdGUTVMbTdqbUdXUUtod29hX0F1TkFOclZ2cWFtTldvTDVtRW1RYjQ4RjVqX3RNbFRfS0R3SDAwUkkzMWhjYzYtRjgwcmVwMWtCUXVndXNOa3g5cnlEUkxNNmxKNXJqbDBxOElXUWJzb3FnWWJNdXNpUjlackxFNzZrWmNBOU9vd3Vkd3NqMTlvcTjSAbcBQVVfeXFMT0VQdmkxYnc0QUMxUHkzemwxcjRudmZwR3c5Qlh1LWZRN1htSEhXRlE1TG03am1HV1FLaHdvYV9BdU5BTnJWdnFhbU5Xb0w1bUVtUWI0OEY1al90TWxUX0tEd0gwMFJJMzFoY2M2LUY4MHJlcDFrQlF1Z3VzTmt4OXJ5RFJMTTZsSjVyamwwcThJV1Fic29xZ1liTXVzaVI5WnJMRTc2a1pjQTlPb3d1ZHdzajE5b3E4?oc=5"
+        },
+        {
+          "source_name": "Nation Thailand",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBfSTJudjhneno5elpKNFVjdEJHQ1dmWEFJTHhTbEozYVIxYWp5eXVKNzY0dHNhWk5aN0wweV9XMVk3dUdrN0k1STlSTXY5M2gxTzd6NHRRSHRTTlhtU1ZRWHA0MGwydnc?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "merged_ids": [
+        "758f498e8ba75227",
+        "dfcc196d110e7bab"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "156034aeca5b332e",
+      "url": "https://www.bangkokpost.com/thailand/general/3366995/bomb-levels-pattani-convenience-store",
+      "source_id": "bangkokpost_top",
+      "source_name": "Bangkok Post 头条",
+      "lang": "en",
+      "raw_title": "Bomb levels Pattani convenience store",
+      "raw_summary": "A powerful bomb destroyed a 7-Eleven store in Khok Pho district of Pattani in the early hours of Saturday, shortly after three men raided the store and ordered the staff to leave.",
+      "image_url": "",
+      "published_at": "2026-12-05T06:25:00+00:00",
+      "fetched_at": "2026-12-05T14:23:05.881845+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "trade_fdi",
+      "title": "Bomb levels Pattani convenience store",
+      "summary": "A powerful bomb destroyed a 7-Eleven store in Khok Pho district of Pattani in the early hours of Saturday…",
+      "importance": 3,
+      "tags_json": "[\"美泰关税/汽车产业链\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": true,
+      "entities_json": "[\"美泰关税/汽车产业链\"]",
+      "first_shown_date": null,
+      "body_text": "A powerful bomb destroyed a 7-Eleven store in Khok Pho district of Pattani in the early hours of Saturday, shortly after three men raided the store and ordered the staff to leave.",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "美泰关税/汽车产业链"
+      ],
+      "entities": [
+        "美泰关税/汽车产业链"
+      ],
+      "detail_points": [],
+      "direct_url": "https://www.bangkokpost.com/thailand/general/3366995/bomb-levels-pattani-convenience-store",
+      "related_sources": [
+        {
+          "source_name": "Bangkok Post 头条",
+          "url": "https://www.bangkokpost.com/thailand/general/3366995/bomb-levels-pattani-convenience-store"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "156034aeca5b332e"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "34a5d8120e3feb83",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQnhzSHJXbExIRlotWGl2bnF3SDB1ZTNTTlVlYkJGQzJvSUpCQ2c4U0pIQk9CM2RFYVE0bDZBUDVWc1dCUkxPdTJrQ3Fubzl6blZ6WkdvZmpyWEZia1llRUNVUjRXSVV4VzBkelFaMHNMdFJlM0pDMFFFZTh0QVJ5Tko4SXFBU3R5SmJ4X1Nnd1A1STR4VFIySVBycF9xSU5PbDdpeGtHN1hZR0hZdGJ4YTM4LTJxdUs3TXdKcnFyRlhydGNnZlc1Q3hreXp6OTQ?oc=5",
+      "source_id": "gnews_en_policy",
+      "source_name": "Legal 500",
+      "lang": "en",
+      "raw_title": "Thailand Overhauls Its Data Center Regulatory Framework",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-05T05:56:06+00:00",
+      "fetched_at": "2026-12-05T14:23:05.881845+00:00",
+      "category_hint": "policy_reg",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "policy_reg",
+      "title": "Thailand Overhauls Its Data Center Regulatory Framework",
+      "summary": "【制度改革与金融监管】来自 Legal 500 的定向监测线索：涉及 美泰关税/汽车产业链，点击可直达原文核查细节。",
+      "importance": 3,
+      "tags_json": "[\"美泰关税/汽车产业链\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": true,
+      "entities_json": "[\"美泰关税/汽车产业链\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "美泰关税/汽车产业链"
+      ],
+      "entities": [
+        "美泰关税/汽车产业链"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQnhzSHJXbExIRlotWGl2bnF3SDB1ZTNTTlVlYkJGQzJvSUpCQ2c4U0pIQk9CM2RFYVE0bDZBUDVWc1dCUkxPdTJrQ3Fubzl6blZ6WkdvZmpyWEZia1llRUNVUjRXSVV4VzBkelFaMHNMdFJlM0pDMFFFZTh0QVJ5Tko4SXFBU3R5SmJ4X1Nnd1A1STR4VFIySVBycF9xSU5PbDdpeGtHN1hZR0hZdGJ4YTM4LTJxdUs3TXdKcnFyRlhydGNnZlc1Q3hreXp6OTQ?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Legal 500",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQnhzSHJXbExIRlotWGl2bnF3SDB1ZTNTTlVlYkJGQzJvSUpCQ2c4U0pIQk9CM2RFYVE0bDZBUDVWc1dCUkxPdTJrQ3Fubzl6blZ6WkdvZmpyWEZia1llRUNVUjRXSVV4VzBkelFaMHNMdFJlM0pDMFFFZTh0QVJ5Tko4SXFBU3R5SmJ4X1Nnd1A1STR4VFIySVBycF9xSU5PbDdpeGtHN1hZR0hZdGJ4YTM4LTJxdUs3TXdKcnFyRlhydGNnZlc1Q3hreXp6OTQ?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "34a5d8120e3feb83"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "f7998e908beb59a7",
+      "url": "https://www.bangkokpost.com/opinion/opinion/3366955/plunging-university-enrolments-a-wakeup-call",
+      "source_id": "bangkokpost_top",
+      "source_name": "Bangkok Post 头条",
+      "lang": "en",
+      "raw_title": "Plunging university enrolments a wake-up call",
+      "raw_summary": "A rather interesting, if not yet quite attention-grabbing, analysis made the rounds among Thai-language newspapers this past week, though it did not quite make it to the English-speaking sphere. Nonetheless, the revelation that as many as 30,000 university students left the education system after the most recent term should be a matter worthy of consideration by anyone that has an interest in...",
+      "image_url": "",
+      "published_at": "2026-12-05T05:50:00+00:00",
+      "fetched_at": "2026-12-05T14:23:05.881845+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "trade_fdi",
+      "title": "Plunging university enrolments a wake-up call",
+      "summary": "A rather interesting, if not yet quite attention-grabbing, analysis made the rounds among Thai-language newspapers this past week…",
+      "importance": 3,
+      "tags_json": "[\"美泰关税/汽车产业链\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": true,
+      "entities_json": "[\"美泰关税/汽车产业链\"]",
+      "first_shown_date": null,
+      "body_text": "A rather interesting, if not yet quite attention-grabbing, analysis made the rounds among Thai-language newspapers this past week, though it did not quite make it to the English-speaking sphere. Nonetheless, the revelation that as many as 30,000 university students left the education system after the most recent term should be a matter worthy of consideration by anyone that has an interest in...",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "美泰关税/汽车产业链"
+      ],
+      "entities": [
+        "美泰关税/汽车产业链"
+      ],
+      "detail_points": [],
+      "direct_url": "https://www.bangkokpost.com/opinion/opinion/3366955/plunging-university-enrolments-a-wakeup-call",
+      "related_sources": [
+        {
+          "source_name": "Bangkok Post 头条",
+          "url": "https://www.bangkokpost.com/opinion/opinion/3366955/plunging-university-enrolments-a-wakeup-call"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "f7998e908beb59a7"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "43eb86145a399303",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOampNYTBRYVo0ZmlRTnktT3drcUdtMjJ3ZU9QZWJJOWxuU0MyQ3RtNTZpaFBBTFBMX016VnhjT2ZhUlNXRTVKYjNpWkhkTExRZHJ6MF9oNjFrZDMtdFRETWFXV2ZqYnNVRVVsRFc3NVBfczk0bEJKdTFFMzBIY2xCUE1EVzhBUjdURnFZTjl0eVlDSkV4ZWtSbjU3ZXVDeFlDWWxMdjNjdzFPWml5MzhOZzZXQkQyckVsRGlvQ3VFT2RHZFRqaWVXczdrSHAwYmNIdTBBODRRRU9fZHJSUVNLUHlyM2xBM0p4M0hUMmVIaWZZX1c0MVE?oc=5",
+      "source_id": "gnews_en_policy",
+      "source_name": "Thai Examiner",
+      "lang": "en",
+      "raw_title": "Man murders neighbour in row over noise on Friday morning. One of ten firearm deaths daily in Thailand",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-05T05:42:19+00:00",
+      "fetched_at": "2026-12-05T14:23:05.881845+00:00",
+      "category_hint": "policy_reg",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "policy_reg",
+      "title": "Man murders neighbour in row over noise on Friday morning…",
+      "summary": "【制度改革与金融监管】来自 Thai Examiner 的定向监测线索：点击可直达原文核查细节。",
+      "importance": 3,
+      "tags_json": "[\"制度与监管\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": true,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "制度与监管"
+      ],
+      "entities": [],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOampNYTBRYVo0ZmlRTnktT3drcUdtMjJ3ZU9QZWJJOWxuU0MyQ3RtNTZpaFBBTFBMX016VnhjT2ZhUlNXRTVKYjNpWkhkTExRZHJ6MF9oNjFrZDMtdFRETWFXV2ZqYnNVRVVsRFc3NVBfczk0bEJKdTFFMzBIY2xCUE1EVzhBUjdURnFZTjl0eVlDSkV4ZWtSbjU3ZXVDeFlDWWxMdjNjdzFPWml5MzhOZzZXQkQyckVsRGlvQ3VFT2RHZFRqaWVXczdrSHAwYmNIdTBBODRRRU9fZHJSUVNLUHlyM2xBM0p4M0hUMmVIaWZZX1c0MVE?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Thai Examiner",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOampNYTBRYVo0ZmlRTnktT3drcUdtMjJ3ZU9QZWJJOWxuU0MyQ3RtNTZpaFBBTFBMX016VnhjT2ZhUlNXRTVKYjNpWkhkTExRZHJ6MF9oNjFrZDMtdFRETWFXV2ZqYnNVRVVsRFc3NVBfczk0bEJKdTFFMzBIY2xCUE1EVzhBUjdURnFZTjl0eVlDSkV4ZWtSbjU3ZXVDeFlDWWxMdjNjdzFPWml5MzhOZzZXQkQyckVsRGlvQ3VFT2RHZFRqaWVXczdrSHAwYmNIdTBBODRRRU9fZHJSUVNLUHlyM2xBM0p4M0hUMmVIaWZZX1c0MVE?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "43eb86145a399303"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "91294eede0a20c08",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUOTI4akNkTHJmUlZOS1ZvUEtGejg1NXRHZVJNQVVRY3R5TEhPemM0MFZSNF9BeU84N25qdklYMGptSU5HS2daRVR6WDF2YnRhUXJOc1JuWVhRTm1mUXBXblkzREpOZEl4?oc=5",
+      "source_id": "gnews_en_policy",
+      "source_name": "Nation Thailand",
+      "lang": "en",
+      "raw_title": "Thailand reportedly delays new land appraisals until 2028",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-05T02:24:00+00:00",
+      "fetched_at": "2026-12-05T14:23:05.881845+00:00",
+      "category_hint": "policy_reg",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "policy_reg",
+      "title": "Thailand reportedly delays new land appraisals until 2028",
+      "summary": "【制度改革与金融监管】来自 Nation Thailand 的定向监测线索：点击可直达原文核查细节。",
+      "importance": 3,
+      "tags_json": "[\"制度与监管\"]",
+      "shock_level": "low",
+      "sentiment": "negative",
+      "sentiment_score": -0.55,
+      "policy_flag": true,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "制度与监管"
+      ],
+      "entities": [],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUOTI4akNkTHJmUlZOS1ZvUEtGejg1NXRHZVJNQVVRY3R5TEhPemM0MFZSNF9BeU84N25qdklYMGptSU5HS2daRVR6WDF2YnRhUXJOc1JuWVhRTm1mUXBXblkzREpOZEl4?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Nation Thailand",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUOTI4akNkTHJmUlZOS1ZvUEtGejg1NXRHZVJNQVVRY3R5TEhPemM0MFZSNF9BeU84N25qdklYMGptSU5HS2daRVR6WDF2YnRhUXJOc1JuWVhRTm1mUXBXblkzREpOZEl4?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "91294eede0a20c08"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "e1e6dde80db3b2ab",
+      "url": "https://www.bangkokpost.com/thailand/general/3366725/dsi-to-decide-on-foundation-case-status",
+      "source_id": "bangkokpost_top",
+      "source_name": "Bangkok Post 头条",
+      "lang": "en",
+      "raw_title": "DSI to decide on foundation case status",
+      "raw_summary": "The Department of Special Investigation (DSI) expects to submit a recommendation to its director-general by Dec 10 to accept the Gun Jompalang Chuay Su Foundation investigation as a special case involving possible public fraud, money laundering and Computer Crime Act violations.",
+      "image_url": "",
+      "published_at": "2026-12-05T01:10:00+00:00",
+      "fetched_at": "2026-12-05T14:23:05.881845+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "macro_market",
+      "title": "DSI to decide on foundation case status",
+      "summary": "The Department of Special Investigation (DSI) expects to submit a recommendation to its director-general by Dec 10 to accept the Gun Jompalang Chuay…",
+      "importance": 3,
+      "tags_json": "[\"宏观与摩擦\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": false,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "The Department of Special Investigation (DSI) expects to submit a recommendation to its director-general by Dec 10 to accept the Gun Jompalang Chuay Su Foundation investigation as a special case involving possible public fraud, money laundering and Computer Crime Act violations.",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "宏观与摩擦"
+      ],
+      "entities": [],
+      "detail_points": [],
+      "direct_url": "https://www.bangkokpost.com/thailand/general/3366725/dsi-to-decide-on-foundation-case-status",
+      "related_sources": [
+        {
+          "source_name": "Bangkok Post 头条",
+          "url": "https://www.bangkokpost.com/thailand/general/3366725/dsi-to-decide-on-foundation-case-status"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "e1e6dde80db3b2ab"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "9ad0e83a9a409b2b",
+      "url": "https://www.bangkokpost.com/thailand/general/3366660/china-to-join-blitz-on-crime",
+      "source_id": "bangkokpost_top",
+      "source_name": "Bangkok Post 头条",
+      "lang": "en",
+      "raw_title": "China to join blitz on crime",
+      "raw_summary": "Thailand and China have agreed to step up cooperation to combat transnational crime and improve tourist safety as authorities address concerns over a missing Chinese tourist and a decline in arrivals after a travel advisory from the Chinese embassy.",
+      "image_url": "",
+      "published_at": "2026-12-05T00:15:00+00:00",
+      "fetched_at": "2026-12-05T14:23:05.881845+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "macro_market",
+      "title": "China to join blitz on crime",
+      "summary": "Thailand and China have agreed to step up cooperation to combat transnational crime and improve tourist safety as authorities address concerns over a…",
+      "importance": 3,
+      "tags_json": "[\"宏观与摩擦\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": false,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "Thailand and China have agreed to step up cooperation to combat transnational crime and improve tourist safety as authorities address concerns over a missing Chinese tourist and a decline in arrivals after a travel advisory from the Chinese embassy.",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "宏观与摩擦"
+      ],
+      "entities": [],
+      "detail_points": [],
+      "direct_url": "https://www.bangkokpost.com/thailand/general/3366660/china-to-join-blitz-on-crime",
+      "related_sources": [
+        {
+          "source_name": "Bangkok Post 头条",
+          "url": "https://www.bangkokpost.com/thailand/general/3366660/china-to-join-blitz-on-crime"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "9ad0e83a9a409b2b"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "6da9204eb5358ce8",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONGJhZ2hBem40U2VEbElnbkJpNWY3U0RPU1I4NHNzNndFR0lmS3EweHQxb0p3bDhXR0JtNzMtdEhTTm5SZ0w0eWlMWW5SMUEzdzFBa0JpS0JmMXBOeVJ3NmVZRExmUTk5ejlRQmI1OTlkUW8yUHhzZ1pycDVRb1JHRnZGbTJtRFFPMlVPZDNGQXpRdUpsbEJFdjRKN1Nyc0V2TDFCUzJRY2owMmcydFRSR1p0bVh1RzNCTDBWbFdOVFrSAcABQVVfeXFMTkV6ZExpeVJqcDVaLTNLdEhRdm5CT1E5SFY1YXRfQjBsejNGNk95S3lnck5IbDNTcTZmS3NUSDE1YnQxZXcyeXlWTzNIbjloaVNsV1VwX3FOMHRIdzBxcTZJSnBrdEN1LVA5QjNEZk1IVGxtUVZ0TzVISUVNWURhdURMNFM0RjlQV3ZjTFVYT2RpNm5TbGhDUjJMbDVZdVNBWFlTUU1sZGRERzdVaFlxMFdaeEdMMl93SzVweXlzbFdG?oc=5",
+      "source_id": "gnews_en_trade",
+      "source_name": "SCMP",
+      "lang": "en",
+      "raw_title": "Dirty business: how Thailand became an e-waste dumping ground",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-05T00:00:10+00:00",
+      "fetched_at": "2026-12-05T14:23:05.881845+00:00",
+      "category_hint": "trade_fdi",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "trade_fdi",
+      "title": "Dirty business: how Thailand became an e-waste dumping ground",
+      "summary": "【国际贸易、关税与供应链】来自 SCMP 的定向监测线索：点击可直达原文核查细节。",
+      "importance": 3,
+      "tags_json": "[\"贸易与关税\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": true,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "贸易与关税"
+      ],
+      "entities": [],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONGJhZ2hBem40U2VEbElnbkJpNWY3U0RPU1I4NHNzNndFR0lmS3EweHQxb0p3bDhXR0JtNzMtdEhTTm5SZ0w0eWlMWW5SMUEzdzFBa0JpS0JmMXBOeVJ3NmVZRExmUTk5ejlRQmI1OTlkUW8yUHhzZ1pycDVRb1JHRnZGbTJtRFFPMlVPZDNGQXpRdUpsbEJFdjRKN1Nyc0V2TDFCUzJRY2owMmcydFRSR1p0bVh1RzNCTDBWbFdOVFrSAcABQVVfeXFMTkV6ZExpeVJqcDVaLTNLdEhRdm5CT1E5SFY1YXRfQjBsejNGNk95S3lnck5IbDNTcTZmS3NUSDE1YnQxZXcyeXlWTzNIbjloaVNsV1VwX3FOMHRIdzBxcTZJSnBrdEN1LVA5QjNEZk1IVGxtUVZ0TzVISUVNWURhdURMNFM0RjlQV3ZjTFVYT2RpNm5TbGhDUjJMbDVZdVNBWFlTUU1sZGRERzdVaFlxMFdaeEdMMl93SzVweXlzbFdG?oc=5",
+      "related_sources": [
+        {
+          "source_name": "SCMP",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONGJhZ2hBem40U2VEbElnbkJpNWY3U0RPU1I4NHNzNndFR0lmS3EweHQxb0p3bDhXR0JtNzMtdEhTTm5SZ0w0eWlMWW5SMUEzdzFBa0JpS0JmMXBOeVJ3NmVZRExmUTk5ejlRQmI1OTlkUW8yUHhzZ1pycDVRb1JHRnZGbTJtRFFPMlVPZDNGQXpRdUpsbEJFdjRKN1Nyc0V2TDFCUzJRY2owMmcydFRSR1p0bVh1RzNCTDBWbFdOVFrSAcABQVVfeXFMTkV6ZExpeVJqcDVaLTNLdEhRdm5CT1E5SFY1YXRfQjBsejNGNk95S3lnck5IbDNTcTZmS3NUSDE1YnQxZXcyeXlWTzNIbjloaVNsV1VwX3FOMHRIdzBxcTZJSnBrdEN1LVA5QjNEZk1IVGxtUVZ0TzVISUVNWURhdURMNFM0RjlQV3ZjTFVYT2RpNm5TbGhDUjJMbDVZdVNBWFlTUU1sZGRERzdVaFlxMFdaeEdMMl93SzVweXlzbFdG?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "6da9204eb5358ce8"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "a60c2216ab07c1ed",
+      "url": "https://www.bangkokpost.com/thailand/general/3366585/solar-panel-revision-gets-nod",
+      "source_id": "bangkokpost_top",
+      "source_name": "Bangkok Post 头条",
+      "lang": "en",
+      "raw_title": "Solar panel revision gets nod",
+      "raw_summary": "A loan spending screening committee has approved proposed revisions to the household solar rooftop scheme including higher subsidies per household and lower financial guarantee requirements.",
+      "image_url": "",
+      "published_at": "2026-12-04T23:05:00+00:00",
+      "fetched_at": "2026-12-05T14:23:05.881845+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "trade_fdi",
+      "title": "Solar panel revision gets nod",
+      "summary": "A loan spending screening committee has approved proposed revisions to the household solar rooftop scheme including higher subsidies per household…",
+      "importance": 3,
+      "tags_json": "[\"美泰关税/汽车产业链\"]",
+      "shock_level": "low",
+      "sentiment": "positive",
+      "sentiment_score": 0.55,
+      "policy_flag": true,
+      "entities_json": "[\"美泰关税/汽车产业链\"]",
+      "first_shown_date": null,
+      "body_text": "A loan spending screening committee has approved proposed revisions to the household solar rooftop scheme including higher subsidies per household and lower financial guarantee requirements.",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "美泰关税/汽车产业链"
+      ],
+      "entities": [
+        "美泰关税/汽车产业链"
+      ],
+      "detail_points": [],
+      "direct_url": "https://www.bangkokpost.com/thailand/general/3366585/solar-panel-revision-gets-nod",
+      "related_sources": [
+        {
+          "source_name": "Bangkok Post 头条",
+          "url": "https://www.bangkokpost.com/thailand/general/3366585/solar-panel-revision-gets-nod"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "a60c2216ab07c1ed"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "dc4180569fbc5fc6",
+      "url": "https://www.bangkokpost.com/thailand/general/3366655/government-to-assess-early-retirement-costs",
+      "source_id": "bangkokpost_top",
+      "source_name": "Bangkok Post 头条",
+      "lang": "en",
+      "raw_title": "Government to assess early retirement costs",
+      "raw_summary": "The government has instructed the Budget Bureau and the Finance Ministry to jointly determine the break-even point for the proposed civil service early retirement scheme, while considering an option to offer retirees higher lump-sum compensation.",
+      "image_url": "",
+      "published_at": "2026-12-04T22:57:00+00:00",
+      "fetched_at": "2026-12-05T14:23:05.881845+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "policy_reg",
+      "title": "Government to assess early retirement costs",
+      "summary": "The government has instructed the Budget Bureau and the Finance Ministry to jointly determine the break-even point for the proposed civil service…",
+      "importance": 3,
+      "tags_json": "[\"泰国政府/国会\", \"美泰关税/汽车产业链\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": true,
+      "entities_json": "[\"泰国政府/国会\", \"美泰关税/汽车产业链\"]",
+      "first_shown_date": null,
+      "body_text": "The government has instructed the Budget Bureau and the Finance Ministry to jointly determine the break-even point for the proposed civil service early retirement scheme, while considering an option to offer retirees higher lump-sum compensation.",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "泰国政府/国会",
+        "美泰关税/汽车产业链"
+      ],
+      "entities": [
+        "泰国政府/国会",
+        "美泰关税/汽车产业链"
+      ],
+      "detail_points": [],
+      "direct_url": "https://www.bangkokpost.com/thailand/general/3366655/government-to-assess-early-retirement-costs",
+      "related_sources": [
+        {
+          "source_name": "Bangkok Post 头条",
+          "url": "https://www.bangkokpost.com/thailand/general/3366655/government-to-assess-early-retirement-costs"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "dc4180569fbc5fc6"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "aeff00c334b23887",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVWxkb01sRWVXX3BjUGxHWHk5SW9WZ3dKcmw3cVpVVnB0aFl5NnFxLWswbWdmNWx4YlhBUmpocE42YjI4ZTB6aWdNb0prYmREalV4YXdHU3QzcFgzVmRQMHFMSWNaSzBVMWFpWnlOeWFlNUViMkVXNmFZY3VjclktWnVKYS1NbFEyNkhLS1U5MkpLdTdhblBOQlFsTW4weFQtMzM4dnEyUGZGLWU4ei1Pb2w4dTZ3R3hxU05RanNxclU?oc=5",
+      "source_id": "gnews_en_policy",
+      "source_name": "Bangkok Post",
+      "lang": "en",
+      "raw_title": "BoT seeks to enhance small firms' access to loans with alternative data",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-04T22:37:00+00:00",
+      "fetched_at": "2026-12-05T14:23:05.881845+00:00",
+      "category_hint": "policy_reg",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "policy_reg",
+      "title": "BoT seeks to enhance small firms' access to loans with alternative data",
+      "summary": "【制度改革与金融监管】来自 Bangkok Post 的定向监测线索：点击可直达原文核查细节。",
+      "importance": 3,
+      "tags_json": "[\"制度与监管\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": true,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "制度与监管"
+      ],
+      "entities": [],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVWxkb01sRWVXX3BjUGxHWHk5SW9WZ3dKcmw3cVpVVnB0aFl5NnFxLWswbWdmNWx4YlhBUmpocE42YjI4ZTB6aWdNb0prYmREalV4YXdHU3QzcFgzVmRQMHFMSWNaSzBVMWFpWnlOeWFlNUViMkVXNmFZY3VjclktWnVKYS1NbFEyNkhLS1U5MkpLdTdhblBOQlFsTW4weFQtMzM4dnEyUGZGLWU4ei1Pb2w4dTZ3R3hxU05RanNxclU?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Bangkok Post",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVWxkb01sRWVXX3BjUGxHWHk5SW9WZ3dKcmw3cVpVVnB0aFl5NnFxLWswbWdmNWx4YlhBUmpocE42YjI4ZTB6aWdNb0prYmREalV4YXdHU3QzcFgzVmRQMHFMSWNaSzBVMWFpWnlOeWFlNUViMkVXNmFZY3VjclktWnVKYS1NbFEyNkhLS1U5MkpLdTdhblBOQlFsTW4weFQtMzM4dnEyUGZGLWU4ei1Pb2w4dTZ3R3hxU05RanNxclU?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "aeff00c334b23887"
+      ],
+      "local_image": ""
+    }
+  ]
+}

@@ -473,5 +473,132 @@ class PdfExporterTests(unittest.TestCase):
                 self.assertEqual(pdf_exporter.count_pdf_pages(pdf_bytes), 1, f"{count} 条投行晨报 PDF 必须严格控制在 1 页内")
 
 
+class MultiCountryAseanTests(unittest.TestCase):
+    def tearDown(self):
+        # 始终恢复默认激活国家为越南，防止影响其他测试用例
+        config.activate_country("vn")
+
+    def test_all_11_asean_country_configs_are_valid(self):
+        self.assertEqual(len(config.ASEAN_COUNTRIES), 11)
+        expected_codes = {"vn", "id", "th", "my", "sg", "ph", "kh", "la", "mm", "bn", "tl"}
+        self.assertEqual(set(config.ASEAN_COUNTRY_CODES), expected_codes)
+
+        for code in config.ASEAN_COUNTRY_CODES:
+            cfg = config.activate_country(code)
+            self.assertEqual(cfg["code"], code)
+            self.assertTrue(cfg["name_zh"], code)
+            self.assertTrue(cfg["currency"], code)
+            self.assertTrue(config.SOURCES, f"{code} 至少应有一个信源")
+            ids = [s.id for s in config.SOURCES]
+            self.assertEqual(len(ids), len(set(ids)), f"{code} 信源 id 重复")
+            for s in config.SOURCES:
+                self.assertTrue(s.url.startswith("http"), f"{code}:{s.id}")
+                self.assertIn(s.kind, config.VALID_SOURCE_TYPES, f"{code}:{s.id}")
+                self.assertIn(s.category_hint, list(config.CATEGORIES) + ["mixed"], f"{code}:{s.id}")
+            self.assertTrue(config.COUNTRY_KEYWORDS, f"{code} 缺少国家关键词")
+            self.assertTrue(config.ENTITY_PATTERNS, f"{code} 缺少实体模式")
+            self.assertTrue(config.get_country_glossary(), f"{code} 缺少术语表")
+
+    def test_rel_site_href_paths(self):
+        self.assertEqual(config.rel_site_href("", "asean", "index.html"), "asean/index.html")
+        self.assertEqual(config.rel_site_href("", "countries/id", "index.html"), "countries/id/index.html")
+        self.assertEqual(config.rel_site_href("countries/id", "", "index.html"), "../../index.html")
+        self.assertEqual(config.rel_site_href("countries/id", "countries/th", "index.html"), "../th/index.html")
+        self.assertEqual(config.rel_site_href("countries/id/archive", "asean", "index.html"), "../../../asean/index.html")
+        self.assertEqual(config.rel_site_href("asean", "", "index.html"), "../index.html")
+
+    def test_multi_country_fx_per_base_and_usd_official(self):
+        import indicators
+
+        fake_table = (
+            "OpenER",
+            "2026-12-05 00:02 UTC",
+            {"USD": 1.0, "IDR": 18400.0, "CNY": 7.25, "EUR": 0.95, "JPY": 150.0, "AUD": 1.54, "SGD": 1.30},
+        )
+        with mock.patch.object(indicators, "_fetch_usd_rates_table", return_value=fake_table):
+            id_fx = indicators.fetch_country_fx({"code": "id", "currency": "IDR", "fx_quote_mode": "per_base"})
+            self.assertIsNotNone(id_fx)
+            self.assertEqual(id_fx["currency"], "IDR")
+            by_code = {r["code"]: r["sell"] for r in id_fx["rates"]}
+            self.assertAlmostEqual(by_code["USD"], 18400.0, places=2)
+            self.assertAlmostEqual(by_code["CNY"], 18400.0 / 7.25, places=2)
+
+            tl_fx = indicators.fetch_country_fx({"code": "tl", "currency": "USD", "fx_quote_mode": "usd_official"})
+            self.assertIsNotNone(tl_fx)
+            self.assertEqual(tl_fx["currency"], "USD")
+            tl_codes = [r["code"] for r in tl_fx["rates"]]
+            self.assertEqual(tl_codes, ["EUR", "AUD", "SGD", "CNY"])
+            self.assertAlmostEqual(tl_fx["rates"][0]["sell"], 1.0 / 0.95, places=4)
+
+        self.assertEqual(indicators.format_fx_value(18416.95), "18,416.95")
+        self.assertEqual(indicators.format_fx_value(1.2953), "1.2953")
+
+    def test_sidebar_and_asean_assemble_end_to_end(self):
+        import assemble
+
+        with tempfile.TemporaryDirectory() as tmp:
+            base = Path(tmp)
+            now = datetime(2026, 12, 5, 4, 0, 0, tzinfo=timezone.utc)
+            samples = {
+                "vn": ("越南央行维持信贷配额并发布新规", "VND", 26280.0),
+                "id": ("印尼央行维持基准利率以稳住印尼盾汇率", "IDR", 18416.95),
+                "tl": ("东帝汶议会审议东盟入盟后2026财年预算案", "USD", 1.0526),
+            }
+            for code, (title, ccy, fx_val) in samples.items():
+                config.activate_country(code)
+                out_dir = config.get_country_paths(code, base)["output"]
+                art = {
+                    "id": f"{code}001",
+                    "category": "policy_reg",
+                    "title": title,
+                    "raw_title": title,
+                    "summary": f"{title}，供跨国金融实证事件研究使用。",
+                    "source_name": "Reuters",
+                    "lang": "en",
+                    "url": f"https://example.com/{code}/1",
+                    "direct_url": f"https://example.com/{code}/1",
+                    "published_at": now.isoformat(),
+                    "importance": 5,
+                    "shock_level": "high",
+                    "sentiment": "neutral",
+                    "sentiment_score": 0.0,
+                    "policy_flag": True,
+                    "entities": [code.upper()],
+                    "tags": ["监管"],
+                    "processed_mode": "llm",
+                }
+                fx_code = "EUR" if ccy == "USD" else "USD"
+                fx_obj = {
+                    "source": "Vietcombank" if code == "vn" else "OpenER",
+                    "as_of": "2026-12-05 08:00",
+                    "currency": ccy,
+                    "items": [{"code": fx_code, "sell": fx_val, "chg_pct": -0.15}],
+                }
+                fx_series = [{"snap_date": "2026-12-05", "as_of": "2026-12-05 08:00", "source": fx_obj["source"], "code": fx_code, "buy": fx_val, "transfer": fx_val, "sell": fx_val}]
+                paths = renderer.write_outputs(
+                    out_dir, [art], [art], [{"name": "t", "count": 1, "error": None}],
+                    llm_enabled=True, llm_model="test", fx=fx_obj, fx_series=fx_series,
+                    site_url="https://ex.github.io/asean/", skip_pdf=True,
+                )
+                page_html = paths["html"].read_text(encoding="utf-8")
+                self.assertIn("countrySidebar", page_html)
+                self.assertIn("东盟全景总览", page_html)
+                self.assertIn("东帝汶", page_html)
+                self.assertIn(f"{fx_code}/{ccy}", page_html)
+
+            res = assemble.assemble_asean(base, site_url="https://ex.github.io/asean/", skip_pdf=True)
+            self.assertEqual(res["total_curated"], 3)
+            self.assertEqual(res["total_high_shocks"], 3)
+            self.assertEqual(res["total_panel_events"], 3)
+            overview_html = res["overview_html"].read_text(encoding="utf-8")
+            self.assertIn("东盟 11 国金融实证政经总览", overview_html)
+            self.assertIn("countrySidebar", overview_html)
+            self.assertIn("东帝汶议会审议", overview_html)
+            panel_csv = res["panel_csv"].read_text(encoding="utf-8-sig")
+            self.assertIn("country_code,country_zh,country_en,event_date", panel_csv.splitlines()[0])
+            self.assertIn("ID,印尼,Indonesia", panel_csv)
+            self.assertIn("TL,东帝汶,Timor-Leste", panel_csv)
+
+
 if __name__ == "__main__":
     unittest.main()

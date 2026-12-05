@@ -1,0 +1,276 @@
+{
+  "_readme": "新加坡金融实证政经简报配置文件。信源均经连通性实测，可直接在 GitHub 网页编辑。",
+  "site": {
+    "code": "sg",
+    "flag": "🇸🇬",
+    "title": "新加坡金融实证政经简报",
+    "title_en": "SINGAPORE EMPIRICAL FINANCE BRIEF",
+    "subtitle": "面向金融实证研究的金管局 MAS 汇率框架、SGX 股市振兴、主权财富与亚太金融中心监管追踪",
+    "country_zh": "新加坡",
+    "country_en": "Singapore",
+    "currency": "SGD",
+    "fx_quote_mode": "per_base",
+    "fx_source_label": "OpenER 汇价",
+    "tz_offset": 8,
+    "update_time_label": "每日 08:30 / 12:00 / 18:00 自动更新",
+    "footer_note": "仅供内部研究参考 · 新闻内容与配图版权归原媒体所有"
+  },
+  "display": {
+    "cards_per_issue": 24,
+    "push_top_n": 8
+  },
+  "ai": {
+    "default_gemini_model": "gemini-flash-latest",
+    "max_items_per_run": 160
+  },
+  "filters": {
+    "extra_noise_keywords": ["hawker food", "michelin star", "coe car review", "concert tickets", "changi lounge review", "bto interior"],
+    "blocked_publishers": []
+  },
+  "empirical": {
+    "country_keywords": [
+      "singapore", "singaporean", "sgd", "s$neer", "sneer", "mas", "monetary authority of singapore",
+      "sgx", "sti", "straits times index", "mti", "edb", "acra", "iras", "ura", "hdb",
+      "lawrence wong", "gan kim yong", "shanmugam", "pap", "workers' party", "cpib",
+      "temasek", "gic", "dbs", "ocbc", "uob", "singtel", "capitaland", "keppel", "sembcorp",
+      "sia", "singapore airlines", "sea limited", "grab", "wilmar", "seatrium", "reits", "s-reits",
+      "nodx", "family office", "aml", "absd", "eqdp",
+      "新加坡", "星洲", "新元", "坡币", "金管局", "黄循财", "淡马锡", "新交所", "星展", "华侨银行", "大华银行"
+    ],
+    "extra_category_keywords": {
+      "policy_reg": ["mas", "monetary authority", "s$neer", "sneer", "sgx", "eqdp", "equities market review", "family office", "aml", "absd", "cooling measures", "crypto license", "digital token", "金管局", "降温措施", "家办", "反洗钱"],
+      "political_gov": ["lawrence wong", "gan kim yong", "pap", "cpib", "cabinet", "parliament", "budget", "election", "黄循财", "人民行动党", "贪污调查局"],
+      "trade_fdi": ["nodx", "non-oil domestic exports", "edb", "js-sez", "semiconductor", "transshipment", "export control", "nvidia", "pharmaceutical", "shipping", "psa", "tuas port", "非石油国内出口", "转口管制"],
+      "macro_market": ["sgd", "sti", "straits times index", "mti", "core inflation", "s-reits", "reit", "t-bill", "sgs", "gdp", "新元", "核心通胀", "海峡时报指数"],
+      "corp_credit": ["dbs", "ocbc", "uob", "temasek", "gic", "capitaland", "keppel", "singtel", "seatrium", "sea limited", "grab", "wilmar", "s-reit", "bond", "星展", "淡马锡", "凯德"]
+    },
+    "entity_patterns": [
+      ["MAS/新加坡金管局", ["mas", "monetary authority", "s$neer", "sneer", "金管局"]],
+      ["SGX/新加坡股市", ["sgx", "sti", "straits times index", "eqdp", "新交所", "海峡时报指数"]],
+      ["新元/SGD", ["sgd", "singapore dollar", "新元"]],
+      ["淡马锡/GIC", ["temasek", "gic", "淡马锡", "新加坡政府投资公司"]],
+      ["三大行(DBS/OCBC/UOB)", ["dbs", "ocbc", "uob", "星展", "华侨银行", "大华银行"]],
+      ["黄循财政府/财政", ["lawrence wong", "gan kim yong", "mti", "budget", "cpib", "黄循财"]],
+      ["家办/AML反洗钱", ["family office", "aml", "money laundering", "wealth management", "家办", "反洗钱"]],
+      ["NODX/贸易与芯片管制", ["nodx", "tariff", "export control", "edb", "js-sez", "tuas", "关税"]],
+      ["S-REITs/房地产监管", ["reit", "s-reit", "absd", "ura", "capitaland", "keppel", "凯德"]],
+      ["科技/实业龙头", ["sea limited", "grab", "singtel", "sia", "seatrium", "wilmar", "新航"]]
+    ],
+    "glossary": "- MAS (Monetary Authority of Singapore): 新加坡金融管理局（央行兼金融监管机构）\n- S$NEER (Singapore Dollar Nominal Effective Exchange Rate): 新元名义有效汇率政策区间（MAS 独特货币政策工具）\n- Lawrence Wong / Gan Kim Yong: 黄循财（新加坡总理兼财政部长）/ 颜金勇（副总理兼贸工部长）\n- SGX / STI / EQDP: 新加坡交易所 / 海峡时报指数 / 股票市场发展计划\n- MTI / EDB / EnterpriseSG: 新加坡贸工部 / 经济发展局 / 企业发展局\n- NODX (Non-Oil Domestic Exports): 非石油国内出口（新加坡高频贸易先行指标）\n- Temasek / GIC: 淡马锡控股 / 新加坡政府投资公司（主权财富基金）\n- DBS / OCBC / UOB: 星展银行 / 华侨银行 / 大华银行\n- S-REITs / ABSD: 新加坡房地产投资信托 / 额外买方印花税\n- CPIB: 新加坡贪污调查局",
+    "stop_words": ["singapore", "singaporean", "新加坡", "星洲"],
+    "tier1_publishers": ["CNA Business", "CNA Singapore", "The Straits Times", "The Business Times", "Business Times SG", "Straits Times Biz"],
+    "prompt_scope_hints": "重点覆盖：金管局（MAS）S$NEER 汇率政策区间调整与反洗钱/家办/加密监管、SGX 股市振兴（EQDP）与 S-REITs 动向、淡马锡/GIC 重大投资与三大本地银行财报信贷、NODX 出口与美中芯片转口管制冲击、黄循财内阁财政预算及房地产 ABSD 调控。"
+  },
+  "sources": [
+    {
+      "id": "bing_official",
+      "name": "新加坡官方机构（MAS/MTI/SGX/EDB/MOF）",
+      "enabled": true,
+      "type": "bing_news",
+      "query": "Singapore (\"Monetary Authority of Singapore\" OR MAS OR SGX OR MTI OR EDB OR \"Ministry of Finance\" OR Temasek OR GIC)",
+      "lang": "en",
+      "category_hint": "policy_reg",
+      "priority": 5,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "bing_policy",
+      "name": "金管局与金融监管（Bing）",
+      "enabled": true,
+      "type": "bing_news",
+      "query": "Singapore (MAS OR \"S$NEER\" OR \"family office\" OR AML OR crypto OR ABSD OR \"equities market\" OR regulation OR tax)",
+      "lang": "en",
+      "category_hint": "policy_reg",
+      "priority": 5,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "bing_trade",
+      "name": "贸易、关税与芯片管制（Bing）",
+      "enabled": true,
+      "type": "bing_news",
+      "query": "Singapore (tariff OR NODX OR \"export control\" OR semiconductor OR \"JS-SEZ\" OR FDI OR shipping OR \"trade deal\")",
+      "lang": "en",
+      "category_hint": "trade_fdi",
+      "priority": 5,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "bing_macro",
+      "name": "宏观、通胀与新元市场（Bing）",
+      "enabled": true,
+      "type": "bing_news",
+      "query": "Singapore (GDP OR \"core inflation\" OR CPI OR \"Singapore dollar\" OR SGD OR STI OR REIT OR \"T-bill\" OR bond)",
+      "lang": "en",
+      "category_hint": "macro_market",
+      "priority": 4,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "bing_politics",
+      "name": "政局、预算与治理（Bing）",
+      "enabled": true,
+      "type": "bing_news",
+      "query": "Singapore (\"Lawrence Wong\" OR \"Gan Kim Yong\" OR CPIB OR parliament OR budget OR PAP OR cabinet OR corruption)",
+      "lang": "en",
+      "category_hint": "political_gov",
+      "priority": 4,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "bing_credit",
+      "name": "银行、主权基金与企业（Bing）",
+      "enabled": true,
+      "type": "bing_news",
+      "query": "Singapore (DBS OR OCBC OR UOB OR Temasek OR GIC OR CapitaLand OR Keppel OR Singtel OR \"corporate bond\" OR M&A)",
+      "lang": "en",
+      "category_hint": "corp_credit",
+      "priority": 4,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "gnews_en_intl",
+      "name": "国际外媒新加坡政经",
+      "enabled": true,
+      "type": "google_news",
+      "query": "Singapore (MAS OR SGX OR Temasek OR DBS OR economy OR tariff OR \"Lawrence Wong\") (site:reuters.com OR site:bloomberg.com OR site:asia.nikkei.com OR site:ft.com OR site:scmp.com) when:1d",
+      "region": "en-US",
+      "lang": "en",
+      "category_hint": "mixed",
+      "priority": 5,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "gnews_en_policy",
+      "name": "新加坡金管局与监管线索",
+      "enabled": true,
+      "type": "google_news",
+      "query": "Singapore (MAS OR \"Monetary Authority\" OR SGX OR \"family office\" OR AML OR ABSD OR regulation) when:1d",
+      "region": "en-US",
+      "lang": "en",
+      "category_hint": "policy_reg",
+      "priority": 5,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "gnews_en_trade",
+      "name": "新加坡贸易与关税线索",
+      "enabled": true,
+      "type": "google_news",
+      "query": "Singapore (tariff OR NODX OR \"export control\" OR semiconductor OR EDB OR FDI OR \"JS-SEZ\") when:1d",
+      "region": "en-US",
+      "lang": "en",
+      "category_hint": "trade_fdi",
+      "priority": 5,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "gnews_en_politics",
+      "name": "新加坡政局与治理观察",
+      "enabled": true,
+      "type": "google_news",
+      "query": "Singapore (\"Lawrence Wong\" OR CPIB OR parliament OR budget OR cabinet OR PAP OR governance) when:1d",
+      "region": "en-US",
+      "lang": "en",
+      "category_hint": "political_gov",
+      "priority": 4,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "gnews_en_credit",
+      "name": "新加坡银行与主权资本",
+      "enabled": true,
+      "type": "google_news",
+      "query": "Singapore (DBS OR OCBC OR UOB OR Temasek OR GIC OR CapitaLand OR Keppel OR REIT OR banking) when:1d",
+      "region": "en-US",
+      "lang": "en",
+      "category_hint": "corp_credit",
+      "priority": 4,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "gnews_zh_finance",
+      "name": "中文新加坡政经快讯",
+      "enabled": true,
+      "type": "google_news",
+      "query": "新加坡 (金管局 OR 新元 OR 股市 OR 淡马锡 OR 星展 OR 家办 OR 关税 OR 黄循财 OR 出口 OR 监管) when:1d",
+      "region": "zh-CN",
+      "lang": "zh",
+      "category_hint": "mixed",
+      "priority": 4,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "cna_biz",
+      "name": "CNA 亚洲新闻台商业",
+      "enabled": true,
+      "type": "rss",
+      "url": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6936",
+      "lang": "en",
+      "category_hint": "macro_market",
+      "priority": 5,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "cna_sg",
+      "name": "CNA 新加坡本地",
+      "enabled": true,
+      "type": "rss",
+      "url": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=10416",
+      "lang": "en",
+      "category_hint": "policy_reg",
+      "priority": 4,
+      "country_keyword_filter": false,
+      "requires_ai": false
+    },
+    {
+      "id": "st_biz",
+      "name": "海峡时报商业",
+      "enabled": true,
+      "type": "rss",
+      "url": "https://www.straitstimes.com/news/business/rss.xml",
+      "lang": "en",
+      "category_hint": "corp_credit",
+      "priority": 5,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "st_sg",
+      "name": "海峡时报新加坡",
+      "enabled": true,
+      "type": "rss",
+      "url": "https://www.straitstimes.com/news/singapore/rss.xml",
+      "lang": "en",
+      "category_hint": "political_gov",
+      "priority": 4,
+      "country_keyword_filter": false,
+      "requires_ai": false
+    },
+    {
+      "id": "bt_sg",
+      "name": "商业时报 BT Singapore",
+      "enabled": true,
+      "type": "rss",
+      "url": "https://www.businesstimes.com.sg/rss/singapore",
+      "lang": "en",
+      "category_hint": "macro_market",
+      "priority": 5,
+      "country_keyword_filter": false,
+      "requires_ai": false
+    }
+  ]
+}

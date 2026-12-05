@@ -1,0 +1,42 @@
+{
+  "country": "tl",
+  "country_zh": "东帝汶",
+  "level": "degraded",
+  "level_label": "⚠️ 部分异常",
+  "message": "6 个信源抓取失败（东帝汶官方与能源（BCTL/财政部/石油基金）、入盟整合与财税立法（Bing）、大日出气田、贸易与外资（Bing）、宏观、石油基金与多边评估（Bing）等）",
+  "checked_at": "2026-12-05T22:25:25+08:00",
+  "sources_total": 11,
+  "sources_failed": [
+    {
+      "name": "东帝汶官方与能源（BCTL/财政部/石油基金）",
+      "error": "ParseError: syntax error: line 1, column 0"
+    },
+    {
+      "name": "入盟整合与财税立法（Bing）",
+      "error": "ParseError: syntax error: line 1, column 0"
+    },
+    {
+      "name": "大日出气田、贸易与外资（Bing）",
+      "error": "ParseError: syntax error: line 1, column 0"
+    },
+    {
+      "name": "宏观、石油基金与多边评估（Bing）",
+      "error": "ParseError: syntax error: line 1, column 0"
+    },
+    {
+      "name": "政局与议会治理（Bing）",
+      "error": "ParseError: syntax error: line 1, column 0"
+    },
+    {
+      "name": "银行、能源公司与基建融资（Bing）",
+      "error": "ParseError: syntax error: line 1, column 0"
+    }
+  ],
+  "sources_empty": [
+    "中文东帝汶政经快讯"
+  ],
+  "curated_count": 7,
+  "ai_enabled": false,
+  "ai_processed_this_run": 0,
+  "fx_ok": true
+}

@@ -1,0 +1,40 @@
+{
+  "country": "my",
+  "country_zh": "马来西亚",
+  "level": "degraded",
+  "level_label": "⚠️ 部分异常",
+  "message": "6 个信源抓取失败（半导体、数据中心与关税（Bing）、大马官方机构（BNM/财政部/MITI/MIDA/Bursa）、央行与财税监管（Bing）、宏观与林吉特市场（Bing）等）",
+  "checked_at": "2026-12-05T22:23:40+08:00",
+  "sources_total": 17,
+  "sources_failed": [
+    {
+      "name": "半导体、数据中心与关税（Bing）",
+      "error": "ParseError: syntax error: line 1, column 0"
+    },
+    {
+      "name": "大马官方机构（BNM/财政部/MITI/MIDA/Bursa）",
+      "error": "ParseError: syntax error: line 1, column 0"
+    },
+    {
+      "name": "央行与财税监管（Bing）",
+      "error": "ParseError: syntax error: line 1, column 0"
+    },
+    {
+      "name": "宏观与林吉特市场（Bing）",
+      "error": "ParseError: syntax error: line 1, column 0"
+    },
+    {
+      "name": "政局、反贪与GLC（Bing）",
+      "error": "ParseError: syntax error: line 1, column 0"
+    },
+    {
+      "name": "银行、国油与信用（Bing）",
+      "error": "ParseError: syntax error: line 1, column 0"
+    }
+  ],
+  "sources_empty": [],
+  "curated_count": 24,
+  "ai_enabled": false,
+  "ai_processed_this_run": 0,
+  "fx_ok": true
+}

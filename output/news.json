@@ -1,37 +1,24 @@
 {
-  "generated_at": "2026-12-05T21:41:32.327603+08:00",
+  "generated_at": "2026-12-05T22:27:56.723381+08:00",
   "country": {
+    "code": "vn",
+    "flag": "🇻🇳",
     "name_zh": "越南",
     "name_en": "Vietnam",
     "title": "越南金融实证政经简报",
     "title_en": "VIETNAM EMPIRICAL FINANCE BRIEF",
     "subtitle": "面向金融实证研究的政策冲击、政治治理、贸易关税与市场摩擦追踪",
+    "currency": "VND",
+    "fx_quote_mode": "per_base",
+    "fx_source_label": "Vietcombank",
+    "tz_offset": 7.0,
+    "output_subdir": "",
+    "db_rel": "data/news.db",
     "update_time_label": "每日 08:30 / 12:00 / 18:00 自动更新",
     "footer_note": "仅供内部研究参考 · 新闻内容与配图版权归原媒体所有"
   },
-  "mode": "llm",
+  "mode": "heuristic",
   "sources": [
-    {
-      "id": "dantri_vi_biz",
-      "name": "Dan Tri 财经",
-      "lang": "vi",
-      "count": 16,
-      "error": null
-    },
-    {
-      "id": "vietnamnet_vi_pol",
-      "name": "VietnamNet 政治",
-      "lang": "vi",
-      "count": 15,
-      "error": null
-    },
-    {
-      "id": "vietnamnet_vi_biz",
-      "name": "VietnamNet 财经",
-      "lang": "vi",
-      "count": 16,
-      "error": null
-    },
     {
       "id": "vnexpress_en_biz",
       "name": "VnExpress 财经",
@@ -40,60 +27,53 @@
       "error": null
     },
     {
-      "id": "vnexpress_vi_biz",
-      "name": "VnExpress 越文财经",
-      "lang": "vi",
-      "count": 16,
-      "error": null
-    },
-    {
       "id": "gnews_zh_finance",
       "name": "中文越南政经快讯",
       "lang": "zh",
-      "count": 8,
+      "count": 9,
       "error": null
     },
     {
       "id": "bing_trade",
       "name": "关税与FDI（Bing）",
       "lang": "en",
-      "count": 11,
-      "error": null
+      "count": 0,
+      "error": "ParseError: syntax error: line 1, column 0"
     },
     {
       "id": "gnews_en_intl",
       "name": "国际外媒越南政经",
       "lang": "en",
-      "count": 0,
+      "count": 1,
       "error": null
     },
     {
       "id": "bing_macro",
       "name": "宏观与市场（Bing）",
       "lang": "en",
-      "count": 7,
-      "error": null
+      "count": 0,
+      "error": "ParseError: syntax error: line 1, column 0"
     },
     {
       "id": "bing_official",
       "name": "官方机构发布（SBV/GSO/SSC/HOSE）",
       "lang": "en",
-      "count": 8,
-      "error": null
+      "count": 0,
+      "error": "ParseError: syntax error: line 1, column 0"
     },
     {
       "id": "bing_politics",
       "name": "政局与反腐（Bing）",
       "lang": "en",
-      "count": 1,
-      "error": null
+      "count": 0,
+      "error": "ParseError: syntax error: line 1, column 0"
     },
     {
       "id": "bing_policy",
       "name": "监管与立法（Bing）",
       "lang": "en",
-      "count": 7,
-      "error": null
+      "count": 0,
+      "error": "ParseError: syntax error: line 1, column 0"
     },
     {
       "id": "gnews_en_trade",
@@ -106,7 +86,7 @@
       "id": "gnews_en_politics",
       "name": "越南政局与反腐观察",
       "lang": "en",
-      "count": 12,
+      "count": 10,
       "error": null
     },
     {
@@ -127,7 +107,7 @@
       "id": "gnews_en_policy",
       "name": "越南监管与立法线索",
       "lang": "en",
-      "count": 11,
+      "count": 12,
       "error": null
     },
     {
@@ -141,19 +121,20 @@
       "id": "bing_credit",
       "name": "银行与信用（Bing）",
       "lang": "en",
-      "count": 9,
-      "error": null
+      "count": 0,
+      "error": "ParseError: syntax error: line 1, column 0"
     }
   ],
   "fx": {
     "snap_date": "2026-12-05",
-    "as_of": "2026-12-05 20:32",
+    "as_of": "2026-12-05 21:14",
     "source": "Vietcombank",
+    "currency": "VND",
     "items": [
       {
         "snap_date": "2026-12-05",
         "source": "Vietcombank",
-        "as_of": "2026-12-05 20:32",
+        "as_of": "2026-12-05 21:14",
         "code": "USD",
         "buy": 25870.0,
         "transfer": 25900.0,
@@ -163,7 +144,7 @@
       {
         "snap_date": "2026-12-05",
         "source": "Vietcombank",
-        "as_of": "2026-12-05 20:32",
+        "as_of": "2026-12-05 21:14",
         "code": "CNY",
         "buy": 3812.22,
         "transfer": 3850.73,
@@ -173,7 +154,7 @@
       {
         "snap_date": "2026-12-05",
         "source": "Vietcombank",
-        "as_of": "2026-12-05 20:32",
+        "as_of": "2026-12-05 21:14",
         "code": "EUR",
         "buy": 27458.48,
         "transfer": 27735.83,
@@ -183,7 +164,7 @@
       {
         "snap_date": "2026-12-05",
         "source": "Vietcombank",
-        "as_of": "2026-12-05 20:32",
+        "as_of": "2026-12-05 21:14",
         "code": "JPY",
         "buy": 155.98,
         "transfer": 157.55,
@@ -193,7 +174,8 @@
     ]
   },
   "curated_count": 24,
-  "archive_count": 856,
+  "high_shocks": 1,
+  "archive_count": 860,
   "pdf": "briefing_latest.pdf",
   "articles": [
     {
@@ -981,7 +963,7 @@
       "sentiment_score": 0.6,
       "policy_flag": true,
       "entities_json": "[\"VinFuture奖\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-05",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -1505,11 +1487,16 @@
         {
           "source_name": "Vietnam News Agency",
           "url": "https://vietnam.vnanet.vn/english/tin-van/vietnam-uruguay-step-up-cooperation-across-multiple-fields-480603.html"
+        },
+        {
+          "source_name": "Thông tấn xã Việt Nam (TTXVN)",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaEstMUZ1cy1vR2ZRWURweXFLeHEzZnZ1aVJmd25wZ1FYZ19lekxLa3hQNlJDTTRMaUJmcTRuZWhwVjhmUGE4SlZqMHhZbE9xMG5VX195UE5BYU5ldzdCeXd1RXQ3NnNyRzk2N1VUUEx6enhvOHRhRTB6T3RYYy0wSmhubXNxd1lJVWpWNDR4eW4xUThZbnpqZ1pqQ3R2am01UEYyWHBfalN4R3M1UGlobTdn?oc=5"
         }
       ],
-      "source_count": 1,
+      "source_count": 2,
       "merged_ids": [
-        "5c9bb29e4f5b5fe2"
+        "5c9bb29e4f5b5fe2",
+        "dede3ca06aaa8af4"
       ],
       "local_image": "images/5c9bb29e4f5b5fe2.jpg"
     },

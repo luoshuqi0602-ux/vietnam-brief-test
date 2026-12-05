@@ -20,6 +20,7 @@ from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
 
 from config import CATEGORIES, CATEGORY_ORDER, COUNTRY_CONFIG, PROJECT_ROOT
+from indicators import format_fx_value
 
 try:
     APP_VERSION = (PROJECT_ROOT / "VERSION").read_text(encoding="utf-8").strip()
@@ -51,10 +52,12 @@ def _normalize_site_url(site_url: str) -> str:
 
 def _article_link(article: Dict[str, Any], site_url: str, issue_date: str) -> str:
     aid = str(article.get("id") or "").strip()
-    if site_url and aid:
+    custom_base = _normalize_site_url(str(article.get("country_site_url") or ""))
+    eff_site = custom_base or site_url
+    if eff_site and aid:
         if issue_date:
-            return f"{site_url}archive/{issue_date}.html#read-{aid}"
-        return f"{site_url}#read-{aid}"
+            return f"{eff_site}archive/{issue_date}.html#read-{aid}"
+        return f"{eff_site}#read-{aid}"
     return (article.get("direct_url") or article.get("resolved_url") or article.get("url") or "").strip()
 
 
@@ -180,11 +183,16 @@ def _render_kpi_cards(
 
     cards: List[str] = []
     if fx and fx.get("items"):
+        default_ccy = str(fx.get("currency") or COUNTRY_CONFIG.get("currency") or "VND").upper()
+        fx_src = str(fx.get("source") or COUNTRY_CONFIG.get("fx_source_label") or "")
+        default_sub = "VCB 卖出" if fx_src == "Vietcombank" else (f"{fx_src} 参考" if fx_src else "参考汇价")
         for r in fx["items"]:
             if not r.get("sell"):
                 continue
             code = html.escape(str(r["code"]))
-            val_str = f"{r['sell']:,.2f}"
+            pair_lbl = html.escape(str(r.get("pair") or f"{code} / {default_ccy}"))
+            sub_lbl = html.escape(str(r.get("sub") or default_sub))
+            val_str = format_fx_value(r["sell"])
             chg = r.get("chg_pct")
             chg_html = '<span class="kpi-chg flat">持平</span>'
             if chg is not None:
@@ -192,7 +200,7 @@ def _render_kpi_cards(
                 chg_html = f'<span class="kpi-chg {cls}">{chg:+.2f}%</span>'
             cards.append(
                 '<div class="kpi-card">'
-                f'<div class="kpi-top"><span class="kpi-lbl">{code} / VND</span><span class="kpi-sub">VCB 卖出</span></div>'
+                f'<div class="kpi-top"><span class="kpi-lbl">{pair_lbl}</span><span class="kpi-sub">{sub_lbl}</span></div>'
                 f'<div class="kpi-val-row"><span class="kpi-val">{val_str}</span>{chg_html}</div>'
                 "</div>"
             )
@@ -271,6 +279,11 @@ def _render_entry_html(
     src_name = html.escape(str(article.get("source_name") or ""))
     src_cnt = int(article.get("source_count") or 1)
     src_display = f"{src_name} 等{src_cnt}家" if src_cnt > 1 else src_name
+    country_tag = ""
+    if article.get("country_zh"):
+        c_flag = html.escape(str(article.get("country_flag") or ""))
+        c_zh = html.escape(str(article.get("country_zh")))
+        country_tag = f'<span class="ctry-pill">{c_flag}{c_zh}</span>'
     pub_time = html.escape(_format_cn_time(str(article.get("published_at") or "")))
     badges_html = _render_badges(article)
 
@@ -297,6 +310,7 @@ def _render_entry_html(
         '<div class="entry-body">'
         '<div class="entry-meta">'
         '<span class="meta-l">'
+        f'{country_tag}'
         f'<span class="src-lbl">{src_display}</span>'
         '<span class="sep">·</span>'
         f'<span class="tm-lbl">{pub_time}</span>'
@@ -392,6 +406,10 @@ def render_onepage_pdf_html(
     site_url: str = "",
     issue_date: str = "",
     output_dir: Optional[Path] = None,
+    title_override: str = "",
+    title_en_override: str = "",
+    subtitle_override: str = "",
+    empty_country_label: str = "",
 ) -> str:
     """生成高盛 / 中金投行宏观晨报风格严格单页 A4 HTML（供 Headless Chrome 打印为 1 页 PDF）。"""
     dt_cn = generated_at.astimezone(TZ_CN)
@@ -406,13 +424,14 @@ def render_onepage_pdf_html(
     n = len(items)
 
     kpi_html = _render_kpi_cards(items, fx)
+    country_zh = empty_country_label or COUNTRY_CONFIG.get("name_zh", "越南")
 
     if n == 0:
         density_cls = "tier-empty"
         content_html = (
             '<div class="empty-box">'
             '<div class="empty-kicker">STRICT SAME-DAY BRIEFING · 严格自然日模式</div>'
-            "<p>今日暂无符合筛选条件的新增越南政经事件。</p>"
+            f"<p>今日暂无符合筛选条件的新增{html.escape(country_zh)}政经事件。</p>"
             '<p class="empty-sub">系统仅收录当日有效事件，不混入往日旧闻，可访问在线互动终端查阅往期存档。</p>'
             "</div>"
         )
@@ -483,8 +502,14 @@ def render_onepage_pdf_html(
         if norm_site
         else ""
     )
-    title_zh = html.escape(COUNTRY_CONFIG["title"])
-    subtitle_zh = html.escape(COUNTRY_CONFIG.get("subtitle") or "越南政策冲击、政治治理、贸易关税与市场摩擦每日追踪")
+    title_zh = html.escape(title_override or COUNTRY_CONFIG["title"])
+    raw_en = (title_en_override or COUNTRY_CONFIG.get("title_en") or "VIETNAM EMPIRICAL FINANCE BRIEF").strip()
+    kicker_en = html.escape(re.sub(r"\s+BRIEF$", "", raw_en, flags=re.I))
+    subtitle_zh = html.escape(
+        subtitle_override
+        or COUNTRY_CONFIG.get("subtitle")
+        or f"{country_zh}政策冲击、政治治理、贸易关税与市场摩擦每日追踪"
+    )
     footer_note = html.escape(COUNTRY_CONFIG.get("footer_note") or "仅供内部研究参考")
 
     return f"""<!DOCTYPE html>
@@ -1127,13 +1152,24 @@ def render_onepage_pdf_html(
 
     .foot-right {{ flex-shrink: 0; }}
     .foot-link {{ color: var(--crimson); font-weight: 700; }}
+    .ctry-pill {{
+      display: inline-block;
+      padding: 0.3pt 3.5pt;
+      margin-right: 3pt;
+      border-radius: 2pt;
+      background: #E8EEF6;
+      color: var(--navy);
+      font-size: 5.8pt;
+      font-weight: 700;
+      vertical-align: middle;
+    }}
   </style>
 </head>
 <body>
   <div class="sheet {density_cls}" id="sheetRoot">
     <header class="ib-banner">
       <div>
-        <div class="bn-kicker">VIETNAM EMPIRICAL FINANCE · MORNING RESEARCH NOTE</div>
+        <div class="bn-kicker">{kicker_en} · MORNING RESEARCH NOTE</div>
         <h1 class="bn-title">{title_zh}</h1>
         <p class="bn-sub">{subtitle_zh}</p>
       </div>
