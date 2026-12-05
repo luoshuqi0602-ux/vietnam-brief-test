@@ -2466,6 +2466,7 @@ def write_outputs(
         fx=fx,
         site_url=eff_site_url,
         issue_date=day,
+        output_dir=output_dir,
     )
     print_html_path.write_text(print_html_text, encoding="utf-8")
     pdf_ok = export_html_to_pdf(print_html_path, latest_pdf_path)
