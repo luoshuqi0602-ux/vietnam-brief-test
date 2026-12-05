@@ -583,9 +583,9 @@ def render_asean_overview_html(
         </div>
       </div>
       <div class="masthead-title-block">
-        <div class="brand-eyebrow">ASEAN-11 EMPIRICAL FINANCE TERMINAL · 含 2025 年入盟东帝汶</div>
-        <h1 class="brand-title">东盟 11 国金融实证政经总览</h1>
-        <p class="brand-sub">统一 5 维实证分类口径 · 左侧一键切换各国独立简报、单页 A4 投行晨报 PDF 与跨国面板事件库</p>
+        <div class="brand-eyebrow">ASEAN-11 DAILY BRIEFING TERMINAL · 含 2025 年入盟东帝汶</div>
+        <h1 class="brand-title">东盟 11 国国别动态总览</h1>
+        <p class="brand-sub">统一 7 大国别维度（政治 · 经济 · 文化 · 社会 · 生态 · 对外外交 · 军事）· 左侧一键切换各国独立简报、单页 A4 晨报 PDF 与跨国事件底表</p>
       </div>
     </header>
 
@@ -612,7 +612,7 @@ def render_asean_overview_html(
           </div>
           <div class="ctrl-right">
             <button class="shock-toggle" id="shockOnlyBtn" type="button">⚡ 仅看高冲击 ({total_high})</button>
-            <input class="search-box" id="searchInput" type="search" placeholder="跨国搜关税、央行、汇率…" />
+            <input class="search-box" id="searchInput" type="search" placeholder="跨国搜政治、经济、外交、防务…" />
           </div>
         </div>
       </div>
@@ -845,7 +845,7 @@ def assemble_asean(
                 "country_flag": c["flag"],
                 "country_href": country_href,
                 "country_site_url": country_site_url,
-                "category": a.get("category") if a.get("category") in CATEGORIES else "macro_market",
+                "category": a.get("category") if a.get("category") in CATEGORIES else "economy",
                 "title": a.get("title", ""),
                 "raw_title": a.get("raw_title", ""),
                 "summary": a.get("summary", ""),
@@ -921,9 +921,9 @@ def assemble_asean(
         site_url=f"{eff_site_url}asean/" if eff_site_url else "",
         issue_date=day,
         output_dir=asean_dir,
-        title_override="东盟 11 国金融实证政经晨报",
-        title_en_override="ASEAN-11 EMPIRICAL FINANCE",
-        subtitle_override="东盟全成员国（含东帝汶）政策冲击、政治治理、贸易关税与市场摩擦每日联合追踪",
+        title_override="东盟 11 国国别动态联合晨报",
+        title_en_override="ASEAN-11 DAILY BRIEFING",
+        subtitle_override="东盟全成员国（含东帝汶）政治、经济、文化、社会、生态、对外外交与军事每日联合追踪",
         empty_country_label="东盟11国",
     )
     asean_print_html.write_text(asean_print_text, encoding="utf-8")

@@ -196,10 +196,10 @@ def _classify_empirical_heuristic(article: Dict[str, Any]) -> Tuple[bool, str, i
     desc_low = (article["raw_summary"] or "").lower()
     blob = f"{title_low} {desc_low}"
 
-    # 二次礼宾兜底过滤（防止旧库历史记录混入）
+    # 二次纯礼宾贺电兜底过滤（仅拦截无实质内容的贺电/献花，保留实质双多边外交会谈）
     if any(re.search(pat, title_low) for pat in PROTOCOL_DIPLOMACY_KEYWORDS):
         if not any(kw in title_low for kw in SUBSTANTIVE_KEEP_KEYWORDS):
-            return False, "political_gov", 1, "low", "neutral", 0.0, False, []
+            return False, "diplomacy", 1, "low", "neutral", 0.0, False, []
 
     scores: Dict[str, int] = {}
     for cat, kws in CATEGORY_KEYWORDS.items():
@@ -209,21 +209,25 @@ def _classify_empirical_heuristic(article: Dict[str, Any]) -> Tuple[bool, str, i
     if hint in scores:
         scores[hint] += 2
 
-    # 精确规则纠偏（典型高频金融实证主题）
-    if any(k in title_low for k in ["tariff", "trade deal", "anti-dumping", "transshipment", "关税", "奇瑞", "cptpp", "fdi", "greater sunrise", "funan techo", "js-sez"]):
-        scores["trade_fdi"] += 4
-    if any(k in title_low for k in ["amends law", "land law", "decree", "rules take effect", "work permit", "死刑", "立法", "央行", "bank indonesia", "bank of thailand", "bank negara", "monetary authority", "bangko sentral", "fatf", "sanction"]):
-        scores["policy_reg"] += 4
-    if any(k in title_low for k in ["novaland", "vingroup", "divests", "bond", "npl", "bad debt", "scb", "van thinh phat", "lpbank", "land auction", "land bank", "sunshine group", "sukuk", "debenture", "microfinance"]):
-        scores["corp_credit"] += 4
-    if any(k in title_low for k in ["gold", "dong", "rupiah", "baht", "ringgit", "peso", "kyat", "kip", "black market", "gdp", "grdp", "jpmorgan", "moody", "fitch", "vn指数", "超配", "评级", "petroleum fund"]):
-        scores["macro_market"] += 4
-    if any(k in title_low for k in ["to lam", "prabowo", "anutin", "anwar", "lawrence wong", "marcos", "duterte", "hun manet", "min aung hlaing", "anti-corruption", "politburo", "reshuffle", "impeachment", "苏林", "反腐", "弹劾"]):
-        scores["political_gov"] += 4
+    # 精确规则纠偏（7 大国别领域跨东盟高置信特征）
+    if any(k in title_low for k in ["defense", "defence", "military", "navy", "submarine", "howitzer", "coast guard", "defense expo", "quốc phòng", "quân sự", "国防", "军事", "防务", "海军", "军队"]):
+        scores["military"] += 5
+    if any(k in title_low for k in ["diplomacy", "foreign minister", "strategic partnership", "bilateral", "holds talks", "state visit", "official visit", "ambassador", "asean summit", "ngoại giao", "外交", "双边", "会谈", "出访", "访越", "战略伙伴"]):
+        scores["diplomacy"] += 5
+    if any(k in title_low for k in ["pollution", "emissions", "carbon market", "net zero", "climate change", "biodiversity", "forestry", "environmental", "môi trường", "ô nhiễm", "环保", "污染", "生态", "碳市场", "绿色发展", "气候"]):
+        scores["ecology"] += 5
+    if any(k in title_low for k in ["unesco", "intangible heritage", "heritage", "cultural", "museum", "film festival", "tourism", "sea games", "văn hóa", "di sản", "非遗", "文旅", "文化", "体育", "文明建设"]):
+        scores["culture"] += 5
+    if any(k in title_low for k in ["education", "university", "school", "healthcare", "hospital", "pension", "retirement", "social security", "food safety", "public safety", "giáo dục", "y tế", "教育", "医疗", "养老", "退休", "社保", "民生", "公共安全"]):
+        scores["society"] += 5
+    if any(k in title_low for k in ["to lam", "prabowo", "anutin", "anwar", "lawrence wong", "marcos", "duterte", "hun manet", "min aung hlaing", "anti-corruption", "politburo", "reshuffle", "impeachment", "national assembly", "amends law", "land law", "decree", "quốc hội", "苏林", "反腐", "弹劾", "政治局", "国会", "立法", "法治"]):
+        scores["politics"] += 4
+    if any(k in title_low for k in ["tariff", "trade deal", "anti-dumping", "fdi", "gdp", "grdp", "cpi", "sbv", "central bank", "bank indonesia", "bank of thailand", "bank negara", "monetary authority", "bangko sentral", "interest rate", "credit growth", "bond", "sukuk", "npl", "bad debt", "novaland", "vingroup", "gold", "dong", "rupiah", "baht", "ringgit", "peso", "vn-index", "moody", "fitch", "关税", "央行", "汇率", "外资", "银行", "财税", "股市", "经济"]):
+        scores["economy"] += 4
 
     best_cat = max(scores, key=lambda c: scores[c])
     if scores[best_cat] == 0:
-        best_cat = hint if hint in scores else "macro_market"
+        best_cat = hint if hint in scores else "economy"
 
     # 冲击等级识别（事件研究/准自然实验候选度）
     shock_hits = sum(1 for kw in HIGH_SHOCK_SIGNALS if kw in blob)
@@ -251,8 +255,8 @@ def _classify_empirical_heuristic(article: Dict[str, Any]) -> Tuple[bool, str, i
         sentiment = "neutral"
         sentiment_score = 0.0
 
-    policy_flag = best_cat in ("policy_reg", "trade_fdi") or any(
-        k in blob for k in ["law", "decree", "tariff", "central bank", "sbv", "rules", "reform", "法案", "改革", "关税", "政策", "央行"]
+    policy_flag = best_cat in ("politics", "diplomacy") or any(
+        k in blob for k in ["law", "decree", "tariff", "central bank", "sbv", "rules", "reform", "policy", "resolution", "法案", "改革", "关税", "政策", "央行", "决议"]
     )
     entities = _extract_entities(blob)
     return True, best_cat, importance, shock_level, sentiment, sentiment_score, policy_flag, entities
@@ -437,41 +441,43 @@ def _call_llm_batch(cfg: Dict[str, str], batch: List[Dict[str, Any]]) -> Dict[st
     glossary = get_country_glossary()
     scope_hints = get_prompt_scope_hints()
 
-    system_prompt = f"""你是服务于金融实证（Empirical Finance）研究团队的{country_zh}（{country_en}）情报分析师。
+    system_prompt = f"""你是面向政企与研究机构的{country_zh}（{country_en}）国别动态高级情报分析师，负责编发《{country_zh}国别动态每日简报》。
 请对输入的 articles 数组（共 N 条，idx 为 0..N-1）逐条处理并输出合法 JSON。
 
-本国研究聚焦：{scope_hints}
+本国追踪聚焦：{scope_hints}
 
 硬性要求：
 1. 输入有 N 条，输出 items 数组必须原样返回全部 N 条且 idx 与输入一一对应，严禁漏掉或省略任何一条！
-2. 处理顺序（先翻译、再判断相关性，严禁偷懒跳过翻译）：
+2. 处理顺序（先翻译、再判断相关性，严禁跳过翻译）：
    - 先为每一条写出 `title_zh`（14–28 字中文结论标题，不带媒体名）和 `summary_zh`（40–75 字中文事实总结，**严禁编造原文未出现的任何数字、百分比、金额或日期**）。所有条目都必须填写 `title_zh`（哪怕最终判为无关）。
-   - 再判断 `is_relevant`：**默认设为 `true`**（输入条目已经过初筛，绝大多数具有实证价值）。
-   - 凡涉及以下任意内容，**必须设为 `true`**（即便 text 只有一句标题、属于深度分析/博客转述、或与其他报道主题相近）：
-     * 关税与贸易：双边/欧美/东盟关税、301调查、贸易谈判与出口管制、反倾销/转口、资源出口政策、跨国能源合作。
-     * 外资与产业：FDI 建厂/合资工厂、工业园与经济特区、芯片/半导体/数据中心/新能源投资、供应链迁移。
-     * 宏观与评级：{country_zh}及核心城市 GDP/GRDP/通胀、穆迪/标普/惠誉/摩根大通/IMF/ADB 对{country_zh}评级或评估、本币汇率与双轨汇差、财政赤字与主权基金、IPO 与股市外资流向。
-     * 法规与监管：法律法规、央行利率/准备金/外汇管制、资本市场与外资持股/税务/加密 KYC/金融制裁与反洗钱政策、能源或地产监管。
-     * 政局与治理：高层人事、内阁与议会/宪政博弈、反腐、国企与主权基金改革、重大基建问责。
-     * 信用与企业：商业银行利率/融资/不良率/流动性事件、主权债/企业债/伊斯兰债违约或展期、房企或龙头公司并购、分红及高管更迭。
-   - **仅当明确命中以下 6 类噪音之一时**，才设为 `is_relevant = false` 并用 4–10 字填写 `reject_reason`：
-     1) 纯外交礼宾与视察：双边礼节性会见（如副总理/部长会见大使）、峰会纯礼仪致辞、领导人常规视察或欢迎仪式（未公布具体关税税率/签约金额/监管新规）；
-     2) 纯国际金价/加密币行情技术面预测（未涉及{country_zh}央行或本国市场监管政策）；
-     3) 企业宣传软广/品牌论坛新闻稿/电商促销营销；
-     4) 与金融经济无关的刑事社会案件、个人日常问答、地方例行行政会议、零星民生事故；
-     5) 外国人物讣告或传记、纯外围市场或他国国内事务（即便由本地媒体编译报道，只要未直接涉及{country_zh}本国政策/经济/企业，一律设为 false）；
-     6) 体育/娱乐/旅游/美食/网红/农业致富/医疗医院/纯军事武器装备新闻。
-3. category 5 选 1（优先沿用输入的 `rule_hint`，仅在语义明显更贴合另一类时修改）：
-   - "policy_reg"（制度与监管：央行利率与货币框架/法规法令/财税/外资证券监管/外汇与反洗钱管制/金融中心政策）
-   - "trade_fdi"（贸易与关税：关税/贸易谈判/出口管制/反倾销转口/大宗资源下游化/外资工厂/经济特区/数据中心与能源合作）
-   - "macro_market"（宏观与摩擦：GDP/通胀/主权与股市评级/IMF或ADB评估/汇率与双轨汇差/财政赤字/主权基金宏观数据/股市外资流向）
-   - "political_gov"（政局与反腐：高层人事更迭/内阁议会博弈/反腐与政商关联/国企治理改革/重大基建问责）
-   - "corp_credit"（信用与银行：单家银行信贷不良率或流动性/企业债与伊斯兰债违约展期/房企与财团信用/龙头公司并购重组或财报）
-4. 专有名词参考术语表：
+   - 再判断 `is_relevant`：**默认设为 `true`**。凡涉及{country_zh}本国实质性的以下 7 大领域动态均设为 `true`：
+     * 政治：党政会议、政策法规、立法法治、政务体制改革、人事任免与反腐治理；
+     * 经济：宏观发展、产业制造、财税金融、银行与企业信用、对外贸易关税、FDI 与资本市场；
+     * 文化：国家级文旅政策与规划、文化艺术、非遗申遗与保护、重大国际/国家级体育赛事与文明建设；
+     * 社会：教育科研改革、医疗卫生政策、养老社保、就业工资、民生保障与重大公共安全/防灾；
+     * 生态：环境保护、大气与水污染治理、森林与资源保护、气候变化、碳市场与绿色低碳转型；
+     * 对外外交：元首与高层出访会晤、双多边战略合作、东盟/国际组织交往与涉外条约；
+     * 军事：国防政策、军队现代化、国际防务展与军工装备、海防边防与国际防务合作。
+   - **仅当明确命中以下 5 类噪音之一时**，才设为 `is_relevant = false` 并用 4–10 字填写 `reject_reason`：
+     1) 纯外事礼宾贺电/敬献花篮（无任何实质会谈、合作议题或协议）；
+     2) 娱乐八卦、明星网红、美食菜谱、星座攻略、普通海外俱乐部足球比分或博彩赔率；
+     3) 孤立的零星地方交通事故、普通邻里纠纷或无全国性公共安全/政策意义的琐碎社会花边；
+     4) 商业软广、企业品牌营销通稿、纯行情报价页或未涉及{country_zh}监管的国际金价/币价纯技术面猜测；
+     5) 与{country_zh}无直接关系的纯外国新闻或外国人物传记/讣告（即便由本地媒体编译转载，只要未直接涉及{country_zh}本国政策、经济、外交、社会或企业，一律设为 false）。
+3. category 必须从以下 7 个代码中精确 7 选 1（优先根据语义归类，语义模糊时参考 `rule_hint`）：
+   - "politics"（政治：党政会议、政策、法治、政务、治理、反腐、人事）
+   - "economy"（经济：发展、产业、财税、金融、贸易、市场、外资、银行与企业）
+   - "culture"（文化：文旅、文艺、非遗、体育、文明建设）
+   - "society"（社会：教育、医疗、养老、就业、民生保障、公共安全）
+   - "ecology"（生态：环保、污染治理、资源保护、绿色发展、气候与新能源环保）
+   - "diplomacy"（对外外交：国际交往、元首/高官会晤、双多边合作、东盟与国际组织）
+   - "military"（军事：国防、军事、防务展、海空军与边海防安全）
+4. shock_level：国家级重大新政、高层重要人事/反腐、重大关税/经济指标、元首级外交突破或重大国防安全动态标 "high"；一般重要动态标 "medium"；常规动态标 "low"。
+5. 专有名词参考术语表：
 {glossary}
 
 只输出合法 JSON：
-{{"items": [{{"idx": 0, "title_zh": "...", "summary_zh": "...", "is_relevant": true, "reject_reason": "", "category": "policy_reg", "importance": 4, "shock_level": "high|medium|low", "sentiment": "positive|neutral|negative", "sentiment_score": 0.3, "policy_flag": true, "entities": ["..."]}}]}}
+{{"items": [{{"idx": 0, "title_zh": "...", "summary_zh": "...", "is_relevant": true, "reject_reason": "", "category": "economy", "importance": 4, "shock_level": "high|medium|low", "sentiment": "positive|neutral|negative", "sentiment_score": 0.3, "policy_flag": true, "entities": ["..."]}}]}}
 """
 
     body = {
@@ -553,7 +559,7 @@ def _call_llm_batch(cfg: Dict[str, str], batch: List[Dict[str, Any]]) -> Dict[st
             continue
 
         aid = target_article["id"]
-        cat = entry.get("category", "macro_market")
+        cat = entry.get("category", "economy")
         if cat not in valid_cats:
             cat = _classify_empirical_heuristic(target_article)[1]
         shock = entry.get("shock_level", "low")

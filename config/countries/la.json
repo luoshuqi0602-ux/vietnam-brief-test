@@ -3,9 +3,9 @@
   "site": {
     "code": "la",
     "flag": "🇱🇦",
-    "title": "老挝金融实证政经简报",
-    "title_en": "LAOS EMPIRICAL FINANCE BRIEF",
-    "subtitle": "面向金融实证研究的老挝主权债务、基普通胀、电力出口、中老铁路及央行外汇管制追踪",
+    "title": "老挝国别动态每日简报",
+    "title_en": "LAOS DAILY BRIEFING",
+    "subtitle": "覆盖政治、经济、文化、社会、生态、对外外交与军事七大维度的老挝每日精选动态",
     "country_zh": "老挝",
     "country_en": "Laos",
     "currency": "LAK",
@@ -24,35 +24,206 @@
     "max_items_per_run": 160
   },
   "filters": {
-    "extra_noise_keywords": ["luang prabang travel", "backpacker guide", "waterfall tour", "best guesthouse"],
+    "extra_noise_keywords": [
+      "luang prabang travel",
+      "backpacker guide",
+      "waterfall tour",
+      "best guesthouse"
+    ],
     "blocked_publishers": []
   },
   "empirical": {
     "country_keywords": [
-      "laos", "lao", "vientiane", "luang prabang", "savannakhet", "champasak", "bokeo", "botene", "boten",
-      "kip", "lak", "bank of the lao", "bol", "lsx", "lao securities", "sonexay", "siphandone", "thongloun",
-      "lprp", "edl", "edl-gen", "bcel", "china-laos railway", "mekong", "hydropower", "potash", "vat",
-      "老挝", "万象", "基普", "老挝央行", "中老铁路", "宋赛", "通伦", "水电", "钾盐", "主权债"
+      "laos",
+      "lao",
+      "vientiane",
+      "luang prabang",
+      "savannakhet",
+      "champasak",
+      "bokeo",
+      "botene",
+      "boten",
+      "kip",
+      "lak",
+      "bank of the lao",
+      "bol",
+      "lsx",
+      "lao securities",
+      "sonexay",
+      "siphandone",
+      "thongloun",
+      "lprp",
+      "edl",
+      "edl-gen",
+      "bcel",
+      "china-laos railway",
+      "mekong",
+      "hydropower",
+      "potash",
+      "vat",
+      "老挝",
+      "万象",
+      "基普",
+      "老挝央行",
+      "中老铁路",
+      "宋赛",
+      "通伦",
+      "水电",
+      "钾盐",
+      "主权债"
     ],
     "extra_category_keywords": {
-      "policy_reg": ["bank of the lao", "bol", "foreign exchange", "fx control", "vat", "mining tax", "lsx", "老挝央行", "外汇管制", "增值税"],
-      "political_gov": ["sonexay", "thongloun", "lprp", "national assembly", "reshuffle", "corruption", "party congress", "宋赛", "通伦", "人民革命党"],
-      "trade_fdi": ["china-laos railway", "hydropower", "electricity export", "potash", "rare earth", "mining", "wind power", "tariff", "中老铁路", "电力出口", "钾肥", "水电站"],
-      "macro_market": ["kip", "lak", "inflation", "sovereign debt", "debt distress", "imf", "adb", "world bank", "moody", "fitch", "基普", "通胀", "主权债务"],
-      "corp_credit": ["edl", "edl-gen", "bcel", "thai baht bond", "sovereign bond", "debt restructuring", "default", "老挝国家电力", "泰铢债", "债务重组"]
+      "politics": [
+        "bank of the lao",
+        "bol",
+        "foreign exchange",
+        "fx control",
+        "vat",
+        "mining tax",
+        "lsx",
+        "老挝央行",
+        "外汇管制",
+        "增值税",
+        "sonexay",
+        "thongloun",
+        "lprp",
+        "national assembly",
+        "reshuffle",
+        "corruption",
+        "party congress",
+        "宋赛",
+        "通伦",
+        "人民革命党"
+      ],
+      "economy": [
+        "china-laos railway",
+        "hydropower",
+        "electricity export",
+        "potash",
+        "rare earth",
+        "mining",
+        "wind power",
+        "tariff",
+        "中老铁路",
+        "电力出口",
+        "钾肥",
+        "水电站",
+        "kip",
+        "lak",
+        "inflation",
+        "sovereign debt",
+        "debt distress",
+        "imf",
+        "adb",
+        "world bank",
+        "moody",
+        "fitch",
+        "基普",
+        "通胀",
+        "主权债务",
+        "edl",
+        "edl-gen",
+        "bcel",
+        "thai baht bond",
+        "sovereign bond",
+        "debt restructuring",
+        "default",
+        "老挝国家电力",
+        "泰铢债",
+        "债务重组"
+      ]
     },
     "entity_patterns": [
-      ["BOL/老挝央行", ["bank of the lao", "bol", "central bank", "老挝央行"]],
-      ["主权债/EDL债务", ["sovereign debt", "debt", "edl", "edl-gen", "thai baht bond", "主权债", "债务"]],
-      ["基普/通胀", ["kip", "lak", "inflation", "fx", "基普", "通胀"]],
-      ["中老铁路/电力出口", ["china-laos railway", "hydropower", "electricity", "potash", "mining", "中老铁路", "水电", "钾盐"]],
-      ["老挝高层/国会", ["sonexay", "thongloun", "national assembly", "lprp", "宋赛", "通伦"]],
-      ["IMF/ADB/评级", ["imf", "adb", "world bank", "moody", "fitch"]],
-      ["BCEL/老挝银行业", ["bcel", "lsx", "bank", "银行"]]
+      [
+        "BOL/老挝央行",
+        [
+          "bank of the lao",
+          "bol",
+          "central bank",
+          "老挝央行"
+        ]
+      ],
+      [
+        "主权债/EDL债务",
+        [
+          "sovereign debt",
+          "debt",
+          "edl",
+          "edl-gen",
+          "thai baht bond",
+          "主权债",
+          "债务"
+        ]
+      ],
+      [
+        "基普/通胀",
+        [
+          "kip",
+          "lak",
+          "inflation",
+          "fx",
+          "基普",
+          "通胀"
+        ]
+      ],
+      [
+        "中老铁路/电力出口",
+        [
+          "china-laos railway",
+          "hydropower",
+          "electricity",
+          "potash",
+          "mining",
+          "中老铁路",
+          "水电",
+          "钾盐"
+        ]
+      ],
+      [
+        "老挝高层/国会",
+        [
+          "sonexay",
+          "thongloun",
+          "national assembly",
+          "lprp",
+          "宋赛",
+          "通伦"
+        ]
+      ],
+      [
+        "IMF/ADB/评级",
+        [
+          "imf",
+          "adb",
+          "world bank",
+          "moody",
+          "fitch"
+        ]
+      ],
+      [
+        "BCEL/老挝银行业",
+        [
+          "bcel",
+          "lsx",
+          "bank",
+          "银行"
+        ]
+      ]
     ],
     "glossary": "- Vientiane / Boten / Savannakhet: 万象 / 磨丁经济特区 / 沙湾拿吉\n- Sonexay Siphandone / Thongloun Sisoulith: 宋赛·西潘敦（老挝总理）/ 通伦·西苏里（老挝国家主席、老挝人民革命党总书记）\n- Bank of the Lao PDR (BOL): 老挝央行\n- LSX (Lao Securities Exchange): 老挝证券交易所\n- EDL / EDL-Gen (Électricité du Laos): 老挝国家电力公司及其上市发电子公司（主权外债核心载体）\n- BCEL (Banque pour le Commerce Extérieur Lao): 老挝外贸大众银行\n- China-Laos Railway: 中老铁路（跨境贸易与物流核心动脉）\n- Lao Kip (LAK): 老挝基普",
-    "stop_words": ["laos", "lao", "vientiane", "老挝", "万象"],
-    "tier1_publishers": ["Laotian Times", "Vientiane Times", "KPL News", "RFA Laos"],
+    "stop_words": [
+      "laos",
+      "lao",
+      "vientiane",
+      "老挝",
+      "万象"
+    ],
+    "tier1_publishers": [
+      "Laotian Times",
+      "Vientiane Times",
+      "KPL News",
+      "RFA Laos"
+    ],
     "prompt_scope_hints": "重点覆盖：老挝主权外债偿付/泰铢债展期与债务重组、老挝央行（BOL）利率与基普外汇管制、高通胀与宏观评估（IMF/ADB/世行）、水电/风电出口与钾盐矿产 FDI、中老铁路贸易运量以及老挝国会/高层治理改革。"
   },
   "sources": [
@@ -63,7 +234,7 @@
       "type": "bing_news",
       "query": "Laos (\"Bank of the Lao\" OR \"Ministry of Finance\" OR \"National Assembly\" OR EDL OR LSX OR \"central bank\")",
       "lang": "en",
-      "category_hint": "policy_reg",
+      "category_hint": "politics",
       "priority": 5,
       "country_keyword_filter": true,
       "requires_ai": false
@@ -75,7 +246,7 @@
       "type": "bing_news",
       "query": "Laos (\"interest rate\" OR \"foreign exchange\" OR tax OR VAT OR regulation OR \"central bank\" OR mining OR tariff)",
       "lang": "en",
-      "category_hint": "policy_reg",
+      "category_hint": "politics",
       "priority": 5,
       "country_keyword_filter": true,
       "requires_ai": false
@@ -87,7 +258,7 @@
       "type": "bing_news",
       "query": "Laos (\"China-Laos Railway\" OR hydropower OR electricity OR potash OR mining OR FDI OR export OR tariff OR SEZ)",
       "lang": "en",
-      "category_hint": "trade_fdi",
+      "category_hint": "economy",
       "priority": 5,
       "country_keyword_filter": true,
       "requires_ai": false
@@ -99,7 +270,7 @@
       "type": "bing_news",
       "query": "Laos (GDP OR inflation OR kip OR debt OR IMF OR ADB OR \"World Bank\" OR Moody OR Fitch OR bond)",
       "lang": "en",
-      "category_hint": "macro_market",
+      "category_hint": "economy",
       "priority": 4,
       "country_keyword_filter": true,
       "requires_ai": false
@@ -111,7 +282,7 @@
       "type": "bing_news",
       "query": "Laos (Sonexay OR Thongloun OR \"National Assembly\" OR corruption OR reshuffle OR \"Party Congress\" OR reform)",
       "lang": "en",
-      "category_hint": "political_gov",
+      "category_hint": "politics",
       "priority": 4,
       "country_keyword_filter": true,
       "requires_ai": false
@@ -123,7 +294,7 @@
       "type": "bing_news",
       "query": "Laos (EDL OR BCEL OR bond OR default OR \"debt restructuring\" OR bank OR loan OR China)",
       "lang": "en",
-      "category_hint": "corp_credit",
+      "category_hint": "economy",
       "priority": 4,
       "country_keyword_filter": true,
       "requires_ai": false
@@ -162,7 +333,7 @@
       "query": "Laos (\"Bank of the Lao\" OR kip OR inflation OR debt OR IMF OR ADB OR tax) when:1d",
       "region": "en-US",
       "lang": "en",
-      "category_hint": "policy_reg",
+      "category_hint": "politics",
       "priority": 5,
       "country_keyword_filter": true,
       "requires_ai": false
@@ -175,7 +346,7 @@
       "query": "Laos (railway OR hydropower OR electricity OR mining OR potash OR FDI OR export) when:1d",
       "region": "en-US",
       "lang": "en",
-      "category_hint": "trade_fdi",
+      "category_hint": "economy",
       "priority": 5,
       "country_keyword_filter": true,
       "requires_ai": false
@@ -200,9 +371,22 @@
       "type": "rss",
       "url": "https://www.rfa.org/english/news/laos/rss2.xml",
       "lang": "en",
-      "category_hint": "political_gov",
+      "category_hint": "politics",
       "priority": 3,
       "country_keyword_filter": false,
+      "requires_ai": false
+    },
+    {
+      "id": "gnews_en_country_7dim",
+      "name": "老挝外交防务与社会生态动态",
+      "enabled": true,
+      "type": "google_news",
+      "query": "\"Laos\" (diplomacy OR defense OR military OR navy OR environment OR pollution OR UNESCO OR heritage OR education OR healthcare) when:1d",
+      "region": "en-US",
+      "lang": "en",
+      "category_hint": "mixed",
+      "priority": 4,
+      "country_keyword_filter": true,
       "requires_ai": false
     }
   ]

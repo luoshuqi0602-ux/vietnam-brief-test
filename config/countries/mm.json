@@ -3,9 +3,9 @@
   "site": {
     "code": "mm",
     "flag": "🇲🇲",
-    "title": "缅甸金融实证政经简报",
-    "title_en": "MYANMAR EMPIRICAL FINANCE BRIEF",
-    "subtitle": "面向金融实证研究的缅元双轨汇差、金融制裁/FATF、稀土与能源通道、银行业流动性及冲突治理追踪",
+    "title": "缅甸国别动态每日简报",
+    "title_en": "MYANMAR DAILY BRIEFING",
+    "subtitle": "覆盖政治、经济、文化、社会、生态、对外外交与军事七大维度的缅甸每日精选动态",
     "country_zh": "缅甸",
     "country_en": "Myanmar",
     "currency": "MMK",
@@ -24,36 +24,226 @@
     "max_items_per_run": 160
   },
   "filters": {
-    "extra_noise_keywords": ["pagoda tourism", "recipe", "football", "beauty pageant"],
+    "extra_noise_keywords": [
+      "pagoda tourism",
+      "recipe",
+      "football",
+      "beauty pageant"
+    ],
     "blocked_publishers": []
   },
   "empirical": {
     "country_keywords": [
-      "myanmar", "burma", "burmese", "yangon", "naypyidaw", "mandalay", "shan", "kachin", "rakhine", "kyaukphyu",
-      "kyat", "mmk", "cbm", "central bank of myanmar", "ysx", "min aung hlaing", "junta", "sac", "nug",
-      "fatf", "sanction", "sanctions", "kbz", "cb bank", "aya bank", "yoma", "moge", "mftb", "micb",
-      "rare earth", "jade", "border trade", "gas pipeline", "remittance", "gold price",
-      "缅甸", "仰光", "内比都", "缅元", "缅币", "缅甸央行", "敏昂莱", "制裁", "稀土", "皎漂港"
+      "myanmar",
+      "burma",
+      "burmese",
+      "yangon",
+      "naypyidaw",
+      "mandalay",
+      "shan",
+      "kachin",
+      "rakhine",
+      "kyaukphyu",
+      "kyat",
+      "mmk",
+      "cbm",
+      "central bank of myanmar",
+      "ysx",
+      "min aung hlaing",
+      "junta",
+      "sac",
+      "nug",
+      "fatf",
+      "sanction",
+      "sanctions",
+      "kbz",
+      "cb bank",
+      "aya bank",
+      "yoma",
+      "moge",
+      "mftb",
+      "micb",
+      "rare earth",
+      "jade",
+      "border trade",
+      "gas pipeline",
+      "remittance",
+      "gold price",
+      "缅甸",
+      "仰光",
+      "内比都",
+      "缅元",
+      "缅币",
+      "缅甸央行",
+      "敏昂莱",
+      "制裁",
+      "稀土",
+      "皎漂港"
     ],
     "extra_category_keywords": {
-      "policy_reg": ["central bank of myanmar", "cbm", "fatf", "blacklist", "fx control", "export earnings", "import license", "sanction", "sanctions", "缅甸央行", "外汇管制", "反洗钱黑名单"],
-      "political_gov": ["min aung hlaing", "junta", "sac", "nug", "election", "ceasefire", "military", "border", "敏昂莱", "军政府", "停火", "大选"],
-      "trade_fdi": ["rare earth", "border trade", "kyaukphyu", "gas", "moge", "pipeline", "china-myanmar", "tariff", "garment", "export", "稀土", "边境贸易", "皎漂港", "天然气"],
-      "macro_market": ["kyat", "mmk", "black market", "gold", "inflation", "fuel shortage", "world bank", "gdp", "缅元", "黑市汇率", "金价", "燃油短缺"],
-      "corp_credit": ["kbz", "cb bank", "aya bank", "yoma", "mftb", "micb", "bank run", "withdrawal", "liquidity", "moge", "银行挤兑", "流动性"]
+      "politics": [
+        "central bank of myanmar",
+        "cbm",
+        "fatf",
+        "blacklist",
+        "fx control",
+        "export earnings",
+        "import license",
+        "sanction",
+        "sanctions",
+        "缅甸央行",
+        "外汇管制",
+        "反洗钱黑名单",
+        "min aung hlaing",
+        "junta",
+        "sac",
+        "nug",
+        "election",
+        "ceasefire",
+        "military",
+        "border",
+        "敏昂莱",
+        "军政府",
+        "停火",
+        "大选"
+      ],
+      "economy": [
+        "rare earth",
+        "border trade",
+        "kyaukphyu",
+        "gas",
+        "moge",
+        "pipeline",
+        "china-myanmar",
+        "tariff",
+        "garment",
+        "export",
+        "稀土",
+        "边境贸易",
+        "皎漂港",
+        "天然气",
+        "kyat",
+        "mmk",
+        "black market",
+        "gold",
+        "inflation",
+        "fuel shortage",
+        "world bank",
+        "gdp",
+        "缅元",
+        "黑市汇率",
+        "金价",
+        "燃油短缺",
+        "kbz",
+        "cb bank",
+        "aya bank",
+        "yoma",
+        "mftb",
+        "micb",
+        "bank run",
+        "withdrawal",
+        "liquidity",
+        "银行挤兑",
+        "流动性"
+      ]
     },
     "entity_patterns": [
-      ["CBM/缅甸央行", ["central bank of myanmar", "cbm", "缅甸央行"]],
-      ["缅元黑市/金价", ["kyat", "mmk", "black market", "gold", "缅元", "缅币"]],
-      ["FATF/欧美制裁", ["fatf", "sanction", "sanctions", "ofac", "mftb", "micb", "制裁"]],
-      ["稀土/能源与边贸", ["rare earth", "kyaukphyu", "moge", "border trade", "gas", "pipeline", "稀土", "皎漂", "边贸"]],
-      ["军政府/冲突治理", ["min aung hlaing", "junta", "sac", "nug", "election", "ceasefire", "敏昂莱", "军政府"]],
-      ["缅甸银行业", ["kbz", "cb bank", "aya bank", "yoma", "bank", "withdrawal", "银行"]],
-      ["世行/ADB评估", ["world bank", "adb", "imf", "undp"]]
+      [
+        "CBM/缅甸央行",
+        [
+          "central bank of myanmar",
+          "cbm",
+          "缅甸央行"
+        ]
+      ],
+      [
+        "缅元黑市/金价",
+        [
+          "kyat",
+          "mmk",
+          "black market",
+          "gold",
+          "缅元",
+          "缅币"
+        ]
+      ],
+      [
+        "FATF/欧美制裁",
+        [
+          "fatf",
+          "sanction",
+          "sanctions",
+          "ofac",
+          "mftb",
+          "micb",
+          "制裁"
+        ]
+      ],
+      [
+        "稀土/能源与边贸",
+        [
+          "rare earth",
+          "kyaukphyu",
+          "moge",
+          "border trade",
+          "gas",
+          "pipeline",
+          "稀土",
+          "皎漂",
+          "边贸"
+        ]
+      ],
+      [
+        "军政府/冲突治理",
+        [
+          "min aung hlaing",
+          "junta",
+          "sac",
+          "nug",
+          "election",
+          "ceasefire",
+          "敏昂莱",
+          "军政府"
+        ]
+      ],
+      [
+        "缅甸银行业",
+        [
+          "kbz",
+          "cb bank",
+          "aya bank",
+          "yoma",
+          "bank",
+          "withdrawal",
+          "银行"
+        ]
+      ],
+      [
+        "世行/ADB评估",
+        [
+          "world bank",
+          "adb",
+          "imf",
+          "undp"
+        ]
+      ]
     ],
     "glossary": "- Yangon / Naypyidaw / Kyaukphyu: 仰光 / 内比都 / 皎漂港（中缅油气与深水港通道）\n- Min Aung Hlaing / SAC: 敏昂莱 / 缅甸国家管理委员会\n- Central Bank of Myanmar (CBM): 缅甸中央银行\n- Kyat (MMK) Official vs Market Spread: 缅元官方汇率与黑市/市场汇率价差（核心市场分割摩擦指标）\n- FATF Blacklist / OFAC Sanctions: 金融行动特别工作组黑名单 / 美国财政部海外资产控制办公室金融制裁\n- MOGE / MFTB / MICB: 缅甸石油天然气公司 / 缅甸外贸银行 / 缅甸投资与商业银行\n- KBZ / CB Bank / AYA Bank / Yoma Bank: 缅甸主要私营商业银行\n- Rare Earth / Border Trade (Muse/Myawaddy): 克钦邦重稀土供应链 / 木姐、妙瓦底边境贸易",
-    "stop_words": ["myanmar", "burma", "burmese", "yangon", "缅甸", "仰光"],
-    "tier1_publishers": ["The Irrawaddy", "Myanmar Now", "Frontier Myanmar", "Eleven Myanmar", "RFA Myanmar"],
+    "stop_words": [
+      "myanmar",
+      "burma",
+      "burmese",
+      "yangon",
+      "缅甸",
+      "仰光"
+    ],
+    "tier1_publishers": [
+      "The Irrawaddy",
+      "Myanmar Now",
+      "Frontier Myanmar",
+      "Eleven Myanmar",
+      "RFA Myanmar"
+    ],
     "prompt_scope_hints": "重点覆盖：缅甸央行（CBM）外汇强制结汇与利率指令、缅元官方与黑市双轨汇差及金价异动、FATF 黑名单与欧美金融制裁、稀土/天然气/皎漂港及中缅泰边境贸易中断或重启、私营商业银行流动性及军政府经济/大选动向。"
   },
   "sources": [
@@ -64,7 +254,7 @@
       "type": "bing_news",
       "query": "Myanmar (\"Central Bank of Myanmar\" OR CBM OR FATF OR sanction OR sanctions OR MFTB OR MOGE OR \"Ministry of Finance\")",
       "lang": "en",
-      "category_hint": "policy_reg",
+      "category_hint": "politics",
       "priority": 5,
       "country_keyword_filter": true,
       "requires_ai": false
@@ -76,7 +266,7 @@
       "type": "bing_news",
       "query": "Myanmar (\"foreign exchange\" OR kyat OR \"import license\" OR tax OR regulation OR remittance OR gold OR \"central bank\")",
       "lang": "en",
-      "category_hint": "policy_reg",
+      "category_hint": "politics",
       "priority": 5,
       "country_keyword_filter": true,
       "requires_ai": false
@@ -88,7 +278,7 @@
       "type": "bing_news",
       "query": "Myanmar (\"rare earth\" OR \"border trade\" OR Kyaukphyu OR gas OR tariff OR export OR China OR Thailand OR mining)",
       "lang": "en",
-      "category_hint": "trade_fdi",
+      "category_hint": "economy",
       "priority": 5,
       "country_keyword_filter": true,
       "requires_ai": false
@@ -100,7 +290,7 @@
       "type": "bing_news",
       "query": "Myanmar (economy OR GDP OR inflation OR kyat OR \"World Bank\" OR gold OR fuel OR electricity OR currency)",
       "lang": "en",
-      "category_hint": "macro_market",
+      "category_hint": "economy",
       "priority": 4,
       "country_keyword_filter": true,
       "requires_ai": false
@@ -112,7 +302,7 @@
       "type": "bing_news",
       "query": "Myanmar (\"Min Aung Hlaing\" OR junta OR election OR ceasefire OR ASEAN OR sanctions OR government OR trade)",
       "lang": "en",
-      "category_hint": "political_gov",
+      "category_hint": "politics",
       "priority": 4,
       "country_keyword_filter": true,
       "requires_ai": false
@@ -124,7 +314,7 @@
       "type": "bing_news",
       "query": "Myanmar (bank OR KBZ OR Yoma OR \"AYA Bank\" OR withdrawal OR liquidity OR loan OR debt OR real estate)",
       "lang": "en",
-      "category_hint": "corp_credit",
+      "category_hint": "economy",
       "priority": 4,
       "country_keyword_filter": true,
       "requires_ai": false
@@ -150,7 +340,7 @@
       "query": "Myanmar (\"Central Bank\" OR kyat OR FATF OR sanction OR gold OR \"foreign exchange\") when:1d",
       "region": "en-US",
       "lang": "en",
-      "category_hint": "policy_reg",
+      "category_hint": "politics",
       "priority": 5,
       "country_keyword_filter": true,
       "requires_ai": false
@@ -163,7 +353,7 @@
       "query": "Myanmar (\"rare earth\" OR \"border trade\" OR Kyaukphyu OR gas OR tariff OR export OR China) when:1d",
       "region": "en-US",
       "lang": "en",
-      "category_hint": "trade_fdi",
+      "category_hint": "economy",
       "priority": 5,
       "country_keyword_filter": true,
       "requires_ai": false
@@ -188,7 +378,7 @@
       "type": "rss",
       "url": "https://www.irrawaddy.com/feed",
       "lang": "en",
-      "category_hint": "political_gov",
+      "category_hint": "politics",
       "priority": 5,
       "country_keyword_filter": false,
       "requires_ai": false
@@ -200,7 +390,7 @@
       "type": "rss",
       "url": "https://myanmar-now.org/en/feed/",
       "lang": "en",
-      "category_hint": "political_gov",
+      "category_hint": "politics",
       "priority": 4,
       "country_keyword_filter": false,
       "requires_ai": false
@@ -212,7 +402,7 @@
       "type": "rss",
       "url": "https://elevenmyanmar.com/rss.xml",
       "lang": "en",
-      "category_hint": "macro_market",
+      "category_hint": "economy",
       "priority": 4,
       "country_keyword_filter": false,
       "requires_ai": false
@@ -227,6 +417,19 @@
       "category_hint": "mixed",
       "priority": 3,
       "country_keyword_filter": false,
+      "requires_ai": false
+    },
+    {
+      "id": "gnews_en_country_7dim",
+      "name": "缅甸外交防务与社会生态动态",
+      "enabled": true,
+      "type": "google_news",
+      "query": "\"Myanmar\" (diplomacy OR defense OR military OR navy OR environment OR pollution OR UNESCO OR heritage OR education OR healthcare) when:1d",
+      "region": "en-US",
+      "lang": "en",
+      "category_hint": "mixed",
+      "priority": 4,
+      "country_keyword_filter": true,
       "requires_ai": false
     }
   ]

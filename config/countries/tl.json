@@ -3,9 +3,9 @@
   "site": {
     "code": "tl",
     "flag": "🇹🇱",
-    "title": "东帝汶金融实证政经简报",
-    "title_en": "TIMOR-LESTE EMPIRICAL FINANCE BRIEF",
-    "subtitle": "面向金融实证研究的东帝汶入盟整合（2026–2030）、石油主权基金、大日出气田开发与财政改革追踪",
+    "title": "东帝汶国别动态每日简报",
+    "title_en": "TIMOR-LESTE DAILY BRIEFING",
+    "subtitle": "覆盖政治、经济、文化、社会、生态、对外外交与军事七大维度的东帝汶每日精选动态",
     "country_zh": "东帝汶",
     "country_en": "Timor-Leste",
     "currency": "USD",
@@ -24,36 +24,207 @@
     "max_items_per_run": 160
   },
   "filters": {
-    "extra_noise_keywords": ["diving spot", "football", "music festival", "travel blog"],
+    "extra_noise_keywords": [
+      "diving spot",
+      "football",
+      "music festival",
+      "travel blog"
+    ],
     "blocked_publishers": []
   },
   "empirical": {
     "country_keywords": [
-      "timor-leste", "timor leste", "east timor", "timorese", "dili", "oecusse", "tibar", "suai", "betano",
-      "bctl", "banco central de timor", "petroleum fund", "greater sunrise", "bayu-undan", "timor gap",
-      "xanana", "gusmao", "gusmão", "ramos-horta", "fretilin", "cnrt", "bnctl", "anpm", "anp",
-      "asean", "wto", "tasi mane", "woodside", "state budget", "general state budget",
-      "东帝汶", "帝力", "石油基金", "大日出气田", "夏纳纳", "奥尔塔", "东盟第11国", "东帝汶央行"
+      "timor-leste",
+      "timor leste",
+      "east timor",
+      "timorese",
+      "dili",
+      "oecusse",
+      "tibar",
+      "suai",
+      "betano",
+      "bctl",
+      "banco central de timor",
+      "petroleum fund",
+      "greater sunrise",
+      "bayu-undan",
+      "timor gap",
+      "xanana",
+      "gusmao",
+      "gusmão",
+      "ramos-horta",
+      "fretilin",
+      "cnrt",
+      "bnctl",
+      "anpm",
+      "anp",
+      "asean",
+      "wto",
+      "tasi mane",
+      "woodside",
+      "state budget",
+      "general state budget",
+      "东帝汶",
+      "帝力",
+      "石油基金",
+      "大日出气田",
+      "夏纳纳",
+      "奥尔塔",
+      "东盟第11国",
+      "东帝汶央行"
     ],
     "extra_category_keywords": {
-      "policy_reg": ["bctl", "banco central", "petroleum fund", "state budget", "asean", "wto", "customs", "tax", "regulation", "decree-law", "石油基金", "国家预算", "入盟整合"],
-      "political_gov": ["xanana", "gusmao", "gusmão", "ramos-horta", "parliament", "cabinet", "council of ministers", "anti-corruption", "cac", "夏纳纳", "奥尔塔", "部长理事会"],
-      "trade_fdi": ["greater sunrise", "woodside", "timor gap", "bayu-undan", "tibar bay", "asean", "wto", "fdi", "trade", "coffee", "lng", "大日出气田", "帝巴湾港", "东盟"],
-      "macro_market": ["petroleum fund", "gdp", "inflation", "fiscal cliff", "imf", "adb", "world bank", "budget", "non-oil", "石油基金余额", "财政悬崖"],
-      "corp_credit": ["bnctl", "timor gap", "woodside", "bank", "loan", "credit", "microfinance", "telecom", "tibar", "商业银行"]
+      "politics": [
+        "bctl",
+        "banco central",
+        "petroleum fund",
+        "state budget",
+        "asean",
+        "wto",
+        "customs",
+        "tax",
+        "regulation",
+        "decree-law",
+        "石油基金",
+        "国家预算",
+        "入盟整合",
+        "xanana",
+        "gusmao",
+        "gusmão",
+        "ramos-horta",
+        "parliament",
+        "cabinet",
+        "council of ministers",
+        "anti-corruption",
+        "cac",
+        "夏纳纳",
+        "奥尔塔",
+        "部长理事会"
+      ],
+      "economy": [
+        "greater sunrise",
+        "woodside",
+        "timor gap",
+        "bayu-undan",
+        "tibar bay",
+        "asean",
+        "wto",
+        "fdi",
+        "trade",
+        "coffee",
+        "lng",
+        "大日出气田",
+        "帝巴湾港",
+        "东盟",
+        "petroleum fund",
+        "gdp",
+        "inflation",
+        "fiscal cliff",
+        "imf",
+        "adb",
+        "world bank",
+        "budget",
+        "non-oil",
+        "石油基金余额",
+        "财政悬崖",
+        "bnctl",
+        "bank",
+        "loan",
+        "credit",
+        "microfinance",
+        "telecom",
+        "tibar",
+        "商业银行"
+      ]
     },
     "entity_patterns": [
-      ["石油主权基金", ["petroleum fund", "fiscal cliff", "sovereign wealth", "石油基金"]],
-      ["大日出气田/Timor Gap", ["greater sunrise", "timor gap", "woodside", "bayu-undan", "lng", "大日出"]],
-      ["东盟整合/WTO", ["asean", "wto", "post-accession", "customs", "东盟"]],
-      ["BCTL/东帝汶央行", ["bctl", "banco central", "central bank", "东帝汶央行"]],
-      ["夏纳纳政府/财政预算", ["xanana", "gusmao", "gusmão", "ramos-horta", "state budget", "ministry of finance", "夏纳纳", "奥尔塔"]],
-      ["IMF/ADB/世行贷款", ["imf", "adb", "world bank", "ifc", "loan"]],
-      ["BNCTL/银行业", ["bnctl", "bank", "credit", "tibar"]]
+      [
+        "石油主权基金",
+        [
+          "petroleum fund",
+          "fiscal cliff",
+          "sovereign wealth",
+          "石油基金"
+        ]
+      ],
+      [
+        "大日出气田/Timor Gap",
+        [
+          "greater sunrise",
+          "timor gap",
+          "woodside",
+          "bayu-undan",
+          "lng",
+          "大日出"
+        ]
+      ],
+      [
+        "东盟整合/WTO",
+        [
+          "asean",
+          "wto",
+          "post-accession",
+          "customs",
+          "东盟"
+        ]
+      ],
+      [
+        "BCTL/东帝汶央行",
+        [
+          "bctl",
+          "banco central",
+          "central bank",
+          "东帝汶央行"
+        ]
+      ],
+      [
+        "夏纳纳政府/财政预算",
+        [
+          "xanana",
+          "gusmao",
+          "gusmão",
+          "ramos-horta",
+          "state budget",
+          "ministry of finance",
+          "夏纳纳",
+          "奥尔塔"
+        ]
+      ],
+      [
+        "IMF/ADB/世行贷款",
+        [
+          "imf",
+          "adb",
+          "world bank",
+          "ifc",
+          "loan"
+        ]
+      ],
+      [
+        "BNCTL/银行业",
+        [
+          "bnctl",
+          "bank",
+          "credit",
+          "tibar"
+        ]
+      ]
     ],
     "glossary": "- Dili / Tibar Bay Port / Oecusse: 帝力 / 帝巴湾深水港 / 欧库西经济特区\n- Xanana Gusmão / José Ramos-Horta: 夏纳纳·古斯芒（东帝汶总理）/ 若泽·拉莫斯-奥尔塔（东帝汶总统）\n- BCTL (Banco Central de Timor-Leste): 东帝汶中央银行（官方流通货币为美元 USD）\n- Petroleum Fund of Timor-Leste: 东帝汶石油主权财富基金（国家财政核心支柱，面临枯竭悬崖风险）\n- Greater Sunrise / Timor Gap / Woodside: 大日出海上天然气田 / 东帝汶国家石油公司 / 伍德赛德能源\n- ASEAN 11th Member (Post-Accession Plan 2026–2030): 东帝汶于 2025 年 10 月正式成为东盟第 11 个成员国后的法律与经贸整合计划\n- BNCTL (Banco Nacional de Comércio de Timor-Leste): 东帝汶国家商业银行",
-    "stop_words": ["timor", "leste", "east", "timorese", "dili", "东帝汶", "帝力"],
-    "tier1_publishers": ["Tatoli EN", "Tatoli PT", "Timor-Leste Government Portal"],
+    "stop_words": [
+      "timor",
+      "leste",
+      "east",
+      "timorese",
+      "dili",
+      "东帝汶",
+      "帝力"
+    ],
+    "tier1_publishers": [
+      "Tatoli EN",
+      "Tatoli PT",
+      "Timor-Leste Government Portal"
+    ],
     "prompt_scope_hints": "重点覆盖：东帝汶石油主权基金（Petroleum Fund）余额与财政可持续性、大日出（Greater Sunrise）气田与澳东能源谈判、加入东盟（第11国）及 WTO 后的关税/法律/金融制度整合（2026–2030）、BCTL 央行监管、国家预算立法与 ADB/世行基建融资。"
   },
   "sources": [
@@ -64,7 +235,7 @@
       "type": "bing_news",
       "query": "(\"Timor-Leste\" OR \"East Timor\") (\"Petroleum Fund\" OR BCTL OR \"Ministry of Finance\" OR \"Central Bank\" OR \"State Budget\" OR \"Timor Gap\")",
       "lang": "en",
-      "category_hint": "policy_reg",
+      "category_hint": "politics",
       "priority": 5,
       "country_keyword_filter": true,
       "requires_ai": false
@@ -76,7 +247,7 @@
       "type": "bing_news",
       "query": "(\"Timor-Leste\" OR \"East Timor\") (ASEAN OR WTO OR budget OR tax OR regulation OR law OR customs OR reform)",
       "lang": "en",
-      "category_hint": "policy_reg",
+      "category_hint": "politics",
       "priority": 5,
       "country_keyword_filter": true,
       "requires_ai": false
@@ -88,7 +259,7 @@
       "type": "bing_news",
       "query": "(\"Timor-Leste\" OR \"East Timor\") (\"Greater Sunrise\" OR Woodside OR gas OR LNG OR FDI OR trade OR port OR China OR Australia)",
       "lang": "en",
-      "category_hint": "trade_fdi",
+      "category_hint": "economy",
       "priority": 5,
       "country_keyword_filter": true,
       "requires_ai": false
@@ -100,7 +271,7 @@
       "type": "bing_news",
       "query": "(\"Timor-Leste\" OR \"East Timor\") (GDP OR inflation OR economy OR IMF OR ADB OR \"World Bank\" OR fiscal OR debt)",
       "lang": "en",
-      "category_hint": "macro_market",
+      "category_hint": "economy",
       "priority": 4,
       "country_keyword_filter": true,
       "requires_ai": false
@@ -112,7 +283,7 @@
       "type": "bing_news",
       "query": "(\"Timor-Leste\" OR \"East Timor\") (Xanana OR Gusmao OR \"Ramos-Horta\" OR parliament OR cabinet OR corruption OR government)",
       "lang": "en",
-      "category_hint": "political_gov",
+      "category_hint": "politics",
       "priority": 4,
       "country_keyword_filter": true,
       "requires_ai": false
@@ -124,7 +295,7 @@
       "type": "bing_news",
       "query": "(\"Timor-Leste\" OR \"East Timor\") (BNCTL OR bank OR loan OR credit OR \"Timor Gap\" OR Woodside OR infrastructure OR investment)",
       "lang": "en",
-      "category_hint": "corp_credit",
+      "category_hint": "economy",
       "priority": 4,
       "country_keyword_filter": true,
       "requires_ai": false
@@ -150,7 +321,7 @@
       "query": "(\"Timor-Leste\" OR \"East Timor\") (ASEAN OR \"Petroleum Fund\" OR BCTL OR budget OR IMF OR ADB OR tax) when:1d",
       "region": "en-US",
       "lang": "en",
-      "category_hint": "policy_reg",
+      "category_hint": "politics",
       "priority": 5,
       "country_keyword_filter": true,
       "requires_ai": false
@@ -187,7 +358,7 @@
       "type": "rss",
       "url": "https://timor-leste.gov.tl/?feed=rss2&lang=en",
       "lang": "en",
-      "category_hint": "policy_reg",
+      "category_hint": "politics",
       "priority": 5,
       "country_keyword_filter": false,
       "requires_ai": false
@@ -199,10 +370,23 @@
       "type": "rss",
       "url": "https://tatoli.tl/feed/",
       "lang": "pt",
-      "category_hint": "political_gov",
+      "category_hint": "politics",
       "priority": 3,
       "country_keyword_filter": false,
       "requires_ai": true
+    },
+    {
+      "id": "gnews_en_country_7dim",
+      "name": "东帝汶外交防务与社会生态动态",
+      "enabled": true,
+      "type": "google_news",
+      "query": "\"Timor-Leste\" (diplomacy OR defense OR military OR navy OR environment OR pollution OR UNESCO OR heritage OR education OR healthcare) when:1d",
+      "region": "en-US",
+      "lang": "en",
+      "category_hint": "mixed",
+      "priority": 4,
+      "country_keyword_filter": true,
+      "requires_ai": false
     }
   ]
 }

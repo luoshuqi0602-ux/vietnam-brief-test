@@ -1,4 +1,4 @@
-"""全局配置：支持东盟 11 国多国注册表与单国配置切换，定义 5 维实证分类与关键词规则。
+"""全局配置：支持东盟 11 国多国注册表与单国配置切换，定义 7 大国别动态标准分类与关键词规则。
 
 - 越南配置保持在 config/settings.json（100% 向后兼容）；
 - 其余 10 个东盟国家配置位于 config/countries/<code>.json；
@@ -274,261 +274,305 @@ def build_sources(settings: Dict[str, Any]) -> List[NewsSource]:
     return sources
 
 
-# 金融实证 5 大研究维度元数据（全东盟 11 国统一面板口径）
+# 东盟 11 国统一 7 大国别标准领域元数据（按 1.政治 -> 7.军事 规范排序）
 CATEGORIES: Dict[str, Dict[str, str]] = {
-    "policy_reg": {
-        "label": "制度与监管",
-        "full_label": "制度改革与金融监管",
-        "en_kicker": "REGULATORY & POLICY SHOCK",
-        "desc": "央行利率与货币框架、资本市场与外汇监管、财税/产业立法及主权投资制度改革",
-        "color": "#1d4ed8",
-        "bg": "#eff6ff",
-        "border": "#bfdbfe",
+    "politics": {
+        "label": "政治",
+        "full_label": "政治：党政会议、政策、法治与治理",
+        "en_kicker": "POLITICS, LAW & GOVERNANCE",
+        "desc": "党政会议、政策法规、法治建设、政务改革、反腐倡廉与国家治理",
+        "color": "#991B1B",
+        "bg": "#FEF2F2",
+        "border": "#FECACA",
     },
-    "political_gov": {
-        "label": "政局与反腐",
-        "full_label": "政治人事、反腐与治理",
-        "en_kicker": "POLITICAL ECONOMY & GOVERNANCE",
-        "desc": "高层内阁更迭、反腐与政商关联冲击、议会/宪政博弈与国企治理改革",
-        "color": "#991b1b",
-        "bg": "#fef2f2",
-        "border": "#fecaca",
+    "economy": {
+        "label": "经济",
+        "full_label": "经济：发展、产业、财税、金融与贸易",
+        "en_kicker": "ECONOMY, FINANCE & TRADE",
+        "desc": "宏观发展、产业制造、财税金融、国际贸易关税、外资与资本市场",
+        "color": "#1D4ED8",
+        "bg": "#EFF6FF",
+        "border": "#BFDBFE",
     },
-    "trade_fdi": {
-        "label": "贸易与关税",
-        "full_label": "国际贸易、关税与供应链",
-        "en_kicker": "TRADE, TARIFFS & SUPPLY CHAIN",
-        "desc": "双边关税/反倾销/转口与出口管制、大宗资源政策、FDI 落地与跨国产业链迁移",
-        "color": "#9a3412",
-        "bg": "#fff7ed",
-        "border": "#fed7aa",
+    "culture": {
+        "label": "文化",
+        "full_label": "文化：文旅、文艺、非遗与体育",
+        "en_kicker": "CULTURE, HERITAGE & SPORTS",
+        "desc": "文旅政策、文化艺术、非遗保护、重大体育赛事与文明建设",
+        "color": "#B45309",
+        "bg": "#FFFBEB",
+        "border": "#FDE68A",
     },
-    "macro_market": {
-        "label": "宏观与摩擦",
-        "full_label": "宏观数据与市场分割信号",
-        "en_kicker": "MACRO & MARKET FRICTIONS",
-        "desc": "GDP/CPI/PMI 公告、汇率波动与双轨汇差、股市外资流向、财政赤字与主权评级",
-        "color": "#0f5132",
-        "bg": "#ecfdf5",
-        "border": "#a7f3d0",
+    "society": {
+        "label": "社会",
+        "full_label": "社会：教育、医疗、民生与公共安全",
+        "en_kicker": "SOCIETY, LIVELIHOOD & SAFETY",
+        "desc": "教育科研、医疗卫生、养老社保、就业民生保障与重大公共安全",
+        "color": "#6D28D9",
+        "bg": "#F5F3FF",
+        "border": "#DDD6FE",
     },
-    "corp_credit": {
-        "label": "信用与银行",
-        "full_label": "公司信用、银行坏账与治理",
-        "en_kicker": "CORPORATE CREDIT & BANKING",
-        "desc": "企业债/伊斯兰债违约与展期、地产债务处置、银行不良率 NPL/流动性及龙头并购",
-        "color": "#6b21a8",
-        "bg": "#faf5ff",
-        "border": "#e9d5ff",
+    "ecology": {
+        "label": "生态",
+        "full_label": "生态：环保、污染治理与绿色发展",
+        "en_kicker": "ECOLOGY & GREEN DEVELOPMENT",
+        "desc": "环境保护、污染治理、资源保护、气候应对与绿色能源转型",
+        "color": "#047857",
+        "bg": "#ECFDF5",
+        "border": "#A7F3D0",
+    },
+    "diplomacy": {
+        "label": "对外外交",
+        "full_label": "对外外交：国际交往与双多边合作",
+        "en_kicker": "FOREIGN AFFAIRS & COOPERATION",
+        "desc": "元首与高层外事访问、大国关系、东盟及多边外交与战略合作",
+        "color": "#0E7490",
+        "bg": "#ECFEFF",
+        "border": "#A5F3FC",
+    },
+    "military": {
+        "label": "军事",
+        "full_label": "军事：国防建设与防务安全",
+        "en_kicker": "DEFENSE & MILITARY",
+        "desc": "国防政策、军队现代化建设、防务装备展、海防边防与军事交流",
+        "color": "#334155",
+        "bg": "#F8FAFC",
+        "border": "#CBD5E1",
     },
 }
 
-CATEGORY_ORDER = ["policy_reg", "trade_fdi", "macro_market", "political_gov", "corp_credit"]
+CATEGORY_ORDER = ["politics", "economy", "culture", "society", "ecology", "diplomacy", "military"]
+
+# 加权配额上限（每期 24 条默认：政经外交约占 60%，文化/社会/生态/军事精选高价值动态约占 40%）
+CATEGORY_QUOTAS: Dict[str, int] = {
+    "economy": 7,
+    "politics": 5,
+    "diplomacy": 4,
+    "society": 3,
+    "ecology": 2,
+    "culture": 2,
+    "military": 2,
+}
 
 # 默认越南相关性校验词（供 vn 配置默认使用）
 _VIETNAM_KEYWORDS_DEFAULT = [
     "vietnam", "vietnamese", "hanoi", "ho chi minh", "hcmc", "saigon", "da nang",
     "hai phong", "phu quoc", "hung yen", "bac ninh", "hai duong", "binh duong",
-    "dong nai", "quang ninh", "can tho", "long thanh", "thu thiem",
+    "dong nai", "quang ninh", "can tho", "long thanh", "thu thiem", "ha long", "hue", "hoi an",
     "dong", "vnd", "vn-index", "vnindex", "sbv", "state bank of vietnam",
     "vingroup", "vinfast", "vinhomes", "geleximco", "sun group", "vietjet",
     "fpt", "hoa phat", "novaland", "masan", "vietcombank", "bidv", "techcombank",
     "hdbank", "lpbank", "seabank", "petrovietnam", "evn", "to lam", "pham minh chinh",
-    "le minh hung", "national assembly", "mekong", "viettel", "sabeco", "vinamilk",
-    "sjc", "hose", "hnx", "van thinh phat", "truong my lan",
-    "越南", "河内", "胡志明", "岘港", "越共", "苏林", "越南盾",
+    "le minh hung", "tran thanh man", "luong cuong", "national assembly", "mekong",
+    "viettel", "sabeco", "vinamilk", "sjc", "hose", "hnx", "van thinh phat", "truong my lan",
+    "越南", "河内", "胡志明", "岘港", "越共", "苏林", "越南盾", "湄公河", "下龙湾",
 ]
 
-# 通用硬噪音词（跨国共享）
+# 通用硬噪音词（跨国共享：拦截商业软广、行情报价页、娱乐选美八卦、外围俱乐部球赛、菜谱星座）
 _BASE_HARD_NOISE_KEYWORDS = [
     "stock price, news, quote", "etf (", "quote & history", "live chart",
     "public holidays", "tet dates", "employer guide", "highest-paid", "salary guide",
-    "children enjoy games", "orphan", "beauty queen", "miss universe", "football",
-    "soccer", "concert", "movie", "celebrity", "recipe", "wedding", "lottery",
+    "children enjoy games", "orphan", "beauty queen", "miss universe",
+    "premier league", "champions league", "la liga", "serie a", "betting odds",
+    "concert", "movie", "celebrity", "recipe", "wedding", "lottery",
     "recognized for contributions", "best workplaces", "certificate of merit",
-    "top 20 nơi làm việc", "ong dú", "儿童村", "夫人到访", "选美", "足球",
+    "top 20 nơi làm việc", "ong dú", "儿童村", "夫人到访", "选美",
     "演唱会", "美食", "旅游打卡", "苹果“甜”进越南", "香蕉出口",
     "wikipedia", "britannica", "weather forecast", "horoscope",
     "seasonal returns", "netr usd", "(^", "price hikes in 2027", "ps5", "xbox",
-    "cafe business", "divorce", "italian cuisine", "roman merchants", "archaeological",
-    "unesco", "cuisine", "culinary", "food festival",
+    "cafe business", "divorce", "italian cuisine", "roman merchants",
     "tiktoker", "sâm quý", "cua lông", "phu nhân", "tiến sĩ danh dự",
     "lan tỏa tri thức", "dạo hồ gươm", "đưa nông sản", "từ hộ nghèo",
-    "khoán giữ rừng", "pháo tàu", "uav của việt nam", "chứng khoán mỹ",
-    "thao túng giá vàng", "30 năm chứng khoán", "from two stocks to a launchpad",
-    "greater bay area", "paid national holiday", "hospital merger", "gambling laundering",
-    "mobile banking app", "hồ chí minh book", "prosecutors want him jailed",
-    "direct route strengthens", "growing tourism competition", "very large wave' of tourism",
-    "predicts 'very large wave", "consumer stocks with cost relief", "bet on blast furnaces",
-    "wins vietnam approval, first for korean", "vietnam news #",
+    "chứng khoán mỹ", "thao túng giá vàng", "30 năm chứng khoán",
+    "from two stocks to a launchpad", "greater bay area", "paid national holiday",
+    "gambling laundering", "mobile banking app", "hồ chí minh book",
+    "consumer stocks with cost relief", "bet on blast furnaces", "vietnam news #",
 ]
 
-# 礼宾外交关键词：如果标题命中这些词且不含实质经贸/政策/改革词，则判定为“纯礼宾通稿”直接过滤
+# 纯礼宾贺电/献花通稿（仅拦截无实质内容的贺电与欢迎仪式；保留实质双多边外交会谈与合作协议）
 PROTOCOL_DIPLOMACY_KEYWORDS = [
-    "举行仪式", "欢迎仪式", "欢迎.*访越", "抵达河内", "正式访问", "致贺电", "祝贺",
-    "礼节性", "并肩同行", "传统友谊", "友好合作", "会见.*市长", "会见.*副秘书",
-    "会见.*首相", "会见.*总理", "会见.*总统", "会见.*大使", "东盟秘书长",
-    "hosts welcome ceremony", "arrives in hanoi", "pays courtesy call",
-    "sends congratulations", "meeting with president of vietnam",
-    "police chief meets vietnamese counterpart", "official visit", "to visit vietnam",
-    r"\bhosts\b.*\b(prime minister|president|minister|delegation|leader|chairman)\b",
-    r"\breceives\b.*\b(ambassador|delegation|minister|president)\b",
-    r"\bholds talks\b", r"\bvows? to\b", r"\bsolidarity\b", r"\bcourtesy\b",
-    r"\bmeets\b.*\b(counterpart|prime minister|president|ambassador)\b",
-    r"\bcongratulat", r"\bwelcomes?\b.*\b(prime minister|president|delegation)\b",
-    r"\bfriendship\b", r"\btakeaways from\b",
-    r"\bpledge to advance\b", r"\breception for\b", r"\bbilateral ties\b", r"parliamentary cooperation",
-    r"strategic autonomy", r"\bhonorary\b",
-    r"\barrives? in\b", r"\bto visit\b", r"welcome ceremony", r"\baccorded\b", r"\bstate visit\b",
+    "举行欢迎仪式", "欢迎仪式", "致贺电", "祝贺电", "敬献花圈", "敬献花篮", "礼节性拜会",
+    "hosts welcome ceremony", "welcome ceremony", "pays courtesy call",
+    "sends congratulations", "congratulatory message", "lays wreath",
+    r"\bcongratulates?\b.*\b(national day|anniversary|birthday)\b",
 ]
 
-# 低质量内容农场 / 与金融实证无关的转载站（Bing 检索时剔除）
+# 低质量内容农场 / 无关转载站（Bing 检索时剔除）
 _BASE_LOW_QUALITY_PUBLISHERS = [
     "legit.ng", "yen.com.gh", "health chosun", "educationist", "とれまが",
-    "focus gaming", "travel", "briefly", "kami.com.ph", "msn", "biggo",
+    "focus gaming", "briefly", "kami.com.ph", "msn", "biggo",
 ]
 
-# 实质性政经/实证价值豁免词（即便出现在外交场合，只要涉及实质政策/关税/投资/金融，就保留）
+# 实质性国别动态豁免词（即便出现在礼宾场合，只要涉及实质政策/合作/防务/协议，就保留）
 SUBSTANTIVE_KEEP_KEYWORDS = [
     "投资", "外资", "贸易", "关税", "半导体", "高科技", "金融", "银行", "央行",
     "货币", "利率", "汇率", "债务", "贷款", "股市", "立法", "法律", "改革", "反腐",
-    "税收", "能源", "电力", "港口", "高铁", "cptpp", "fdi", "gdp", "grdp", "apec",
+    "税收", "能源", "电力", "港口", "高铁", "合作", "协议", "备忘录", "战略伙伴",
+    "防务", "国防", "军事", "环保", "碳市场", "非遗", "教育", "医疗", "cptpp", "fdi", "gdp", "grdp", "apec",
     "tariff", "trade deal", "investment", "semiconductor", "sanction", "reform",
     "central bank", "sbv", "law", "decree", "bond", "debt", "anti-corruption",
     "reshuffle", "ftse", "msci", "credit", "export", "supply chain", "budget", "petroleum",
     "nickel", "lng", "sukuk", "reit", "asean", "wto", "imf", "adb",
+    "cooperation", "agreement", "mou", "strategic partnership", "defense", "defence",
+    "military", "navy", "unesco", "heritage", "climate", "emissions",
 ]
 
-# 5 维实证分类通用关键词基线（切换国家时会叠加各国特有词汇）
+# 7 大国别标准分类通用关键词基线（切换国家时会叠加各国特有词汇）
 _BASE_CATEGORY_KEYWORDS: Dict[str, List[str]] = {
-    "policy_reg": [
-        "law", "amend", "amends law", "decree", "regulation", "rule", "rules",
-        "trading rules", "foreign investors", "permit", "ifc", "financial center", "financial centre",
-        "sbv", "state bank", "central bank", "interest rate", "credit growth",
-        "credit quota", "ftse", "msci", "prefunding", "krx", "foreign ownership limit", "foreign ownership",
-        "national assembly", "parliament", "legislation", "tax", "work permit",
-        "land clearance", "land expropriation", "land law", "banking ai rules", "policy",
-        "electricity market", "data hub", "tài sản mã hóa", "thủy điện", "quy định", "nghị định", "pin lưu trữ",
-        "monetary policy", "reserve requirement", "sanction", "sanctions", "budget", "subsidy", "license",
-        "央行", "利率", "立法", "法令", "监管", "死刑", "改革", "政策", "新规",
-        "土地法", "信贷", "税", "证监会", "预资金", "外资持股", "国会", "法案", "金管局", "补贴", "制裁",
+    "politics": [
+        "to lam", "politburo", "anti-corruption", "corruption", "reshuffle", "personnel",
+        "party chief", "general secretary", "communist party", "party congress", "governance",
+        "national assembly", "parliament", "legislation", "amends law", "amend law", "law",
+        "decree", "regulation", "administrative", "merger", "ministry", "prosecutors",
+        "supreme court", "constitution", "public administration", "accountability", "resolution",
+        "cabinet", "coalition", "impeachment", "election", "senate", "house of representatives",
+        "chính trị", "quốc hội", "bộ chính trị", "nghị định", "luật", "cải cách", "tham nhũng",
+        "苏林", "越共", "政治局", "反腐", "人事", "国会", "议会", "立法", "法令", "法治",
+        "政务", "党政", "行政改革", "精简", "问责", "治理", "内阁", "弹劾", "选举", "决议",
     ],
-    "political_gov": [
-        "to lam", "politburo", "anti-corruption", "corruption", "reshuffle",
-        "personnel", "minister", "party chief", "general secretary", "communist party",
-        "governance", "equitization", "soe", "state-owned", "restructuring",
-        "administrative", "merger", "province", "where is to lam taking",
-        "flawed", "accountability", "ordered to vouch", "cabinet", "coalition", "impeachment", "election",
-        "苏林", "反腐", "人事", "政治局", "书记", "部长", "行政改革", "精简",
-        "国企", "私有化", "股份化", "中央", "治理", "政局", "视察", "内阁", "弹劾", "选举",
-    ],
-    "trade_fdi": [
+    "economy": [
+        "gdp", "grdp", "cpi", "inflation", "pmi", "gso", "economic growth", "economy",
         "tariff", "tariffs", "trade deal", "trade war", "anti-dumping", "transshipment",
-        "overcapacity", "export", "exports", "import", "customs", "origin", "fdi",
-        "foreign direct investment", "supply chain", "semiconductor", "manufacturing",
-        "plant", "factory", "jv", "joint venture", "autos", "chip", "robotics",
-        "industrial cluster", "industrial park", "wind power", "energy cooperation",
-        "cptpp", "evfta", "wto", "market economy", "us-vietnam", "clothing, footwear",
+        "export", "import", "customs", "fdi", "foreign direct investment", "supply chain",
+        "semiconductor", "manufacturing", "industrial park", "cptpp", "evfta", "wto",
         "data center", "data centre", "export control", "smelter", "lng", "sez", "remittances",
-        "关税", "贸易", "出口", "进口", "反倾销", "转口", "原产地", "外资", "投资",
-        "奇瑞", "半导体", "高科技", "产业链", "供应链", "制造", "工业园", "协定", "风电", "数据中心", "特区",
+        "sbv", "state bank", "central bank", "interest rate", "credit growth", "credit quota",
+        "monetary policy", "reserve requirement", "ftse", "msci", "krx", "vn-index", "stock market",
+        "ipo", "gold", "sjc", "dong", "vnd", "exchange rate", "fx", "currency", "fiscal deficit",
+        "imf", "adb", "world bank", "moody", "fitch", "s&p", "sovereign", "bond", "default",
+        "npl", "bad debt", "bank", "banking", "tax", "fiscal", "budget", "real estate", "property",
+        "sukuk", "debenture", "reit", "novaland", "vingroup", "vinfast", "fpt", "hoa phat",
+        "kinh tế", "tài chính", "ngân hàng", "chứng khoán", "xuất khẩu", "thuế", "lãi suất", "trái phiếu",
+        "经济", "发展", "产业", "财税", "金融", "贸易", "关税", "外资", "出口", "进口",
+        "央行", "利率", "汇率", "股市", "银行", "企业债", "地产", "半导体", "工业园", "评级", "数据中心",
     ],
-    "macro_market": [
-        "gdp", "grdp", "cpi", "inflation", "pmi", "gso", "economic growth", "growth", "pct",
-        "resilience", "ipo", "gold", "gold prices", "sjc", "dollar", "dong", "vnd", "black market",
-        "exchange rate", "fx", "vn-index", "vnindex", "stock market", "equities",
-        "overweight", "jpmorgan", "moody", "fitch", "s&p", "rating", "upgrade",
-        "sovereign", "yield", "foreign inflow", "foreign outflow", "per capita",
-        "lãi suất", "giá xăng", "kinh tế", "imf", "adb", "world bank", "fiscal deficit", "currency",
-        "经济", "增长", "通胀", "金价", "黄金", "美元", "越南盾", "汇率", "黑市",
-        "股市", "vn指数", "摩根大通", "穆迪", "标普", "惠誉", "评级", "超配", "宏观", "财政赤字",
+    "culture": [
+        "culture", "cultural", "heritage", "unesco", "intangible heritage", "museum", "arts",
+        "cinema", "film festival", "literature", "tourism", "tourist", "travel", "destination",
+        "festival", "sports", "sea games", "olympic", "national team", "civilization", "relic",
+        "văn hóa", "du lịch", "di sản", "nghệ thuật", "thể thao", "lễ hội", "bảo tàng",
+        "文化", "文旅", "旅游", "文艺", "非遗", "文化遗产", "博物", "体育", "文明建设", "影视", "艺术",
     ],
-    "corp_credit": [
-        "bond", "corporate bond", "default", "debt", "bad debt", "npl", "restructure",
-        "divest", "divests", "bank", "banking", "scb", "van thinh phat", "truong my lan",
-        "novaland", "vingroup", "vinfast", "fpt", "hoa phat", "masan", "vietcombank",
-        "techcombank", "bidv", "developer", "real estate", "property", "liquidity",
-        "land auction", "auction", "m&a", "acquisition", "stake", "loan", "credit risk", "treasury",
-        "chia tiền", "cổ tức", "tổng giám đốc", "trái phiếu", "sukuk", "debenture", "bankruptcy", "reit",
-        "违约", "展期", "企业债", "地产债", "坏账", "不良贷款", "银行", "重组",
-        "并购", "股权", "剥离", "融资", "房企", "上市公司", "财报", "破产", "伊斯兰债",
+    "society": [
+        "education", "school", "university", "student", "curriculum", "healthcare", "hospital",
+        "medical", "vaccine", "epidemic", "public health", "pension", "retirement", "social security",
+        "social insurance", "employment", "labor", "labour", "minimum wage", "workforce", "housing",
+        "social housing", "poverty", "welfare", "food safety", "public safety", "disaster", "typhoon",
+        "flood", "traffic safety", "police", "fire safety", "cybercrime", "demographic", "population",
+        "giáo dục", "y tế", "bệnh viện", "bảo hiểm xã hội", "lương hưu", "việc làm", "an sinh", "xã hội", "an toàn",
+        "社会", "教育", "高校", "医疗", "医院", "医保", "养老", "退休", "社保", "就业",
+        "工资", "民生", "保障房", "食品安全", "公共安全", "防灾", "人口", "劳动",
+    ],
+    "ecology": [
+        "environment", "environmental", "ecology", "ecological", "pollution", "air quality",
+        "water pollution", "waste", "recycling", "plastic", "climate change", "net zero", "carbon",
+        "carbon market", "emissions", "green growth", "green transition", "renewable energy",
+        "solar", "wind power", "offshore wind", "forestry", "forest", "biodiversity", "mangrove",
+        "conservation", "sustainability", "sustainable", "mekong delta", "salinity", "drought",
+        "môi trường", "ô nhiễm", "khí hậu", "rừng", "xanh", "năng lượng tái tạo", "sinh thái", "các-bon",
+        "生态", "环保", "环境保护", "污染", "污染治理", "空气质量", "碳排放", "碳市场",
+        "绿色发展", "绿色转型", "可再生能源", "森林", "资源保护", "气候", "生物多样性", "新能源",
+    ],
+    "diplomacy": [
+        "diplomacy", "diplomatic", "foreign affairs", "foreign minister", "foreign ministry",
+        "bilateral", "multilateral", "strategic partnership", "comprehensive strategic",
+        "state visit", "official visit", "summit", "asean", "apec", "united nations", "un ",
+        "ambassador", "embassy", "treaty", "mou", "memorandum", "holds talks", "international cooperation",
+        "foreign policy", "china-vietnam", "us-vietnam", "eu-vietnam", "brics", "g20",
+        "ngoại giao", "đối ngoại", "hợp tác quốc tế", "thăm chính thức", "hội đàm", "đại sứ", "đối tác chiến lược",
+        "外交", "对外外交", "国际交往", "双边", "多边", "战略伙伴", "会谈", "出访", "访越",
+        "东盟", "联合国", "峰会", "大使", "外交部", "外长", "国际合作", "条约",
+    ],
+    "military": [
+        "military", "defense", "defence", "defense expo", "army", "navy", "air force",
+        "coast guard", "submarine", "warship", "frigate", "missile", "howitzer", "uav", "drone",
+        "weapons", "arms", "defense industry", "ministry of national defense", "border guard",
+        "south china sea", "east sea", "spratly", "paracel", "maritime security", "drill",
+        "exercise", "peacekeeping", "naval", "defense cooperation", "general staff",
+        "quốc phòng", "quân sự", "quân đội", "hải quân", "không quân", "biên phòng", "vũ khí", "triển lãm quốc phòng",
+        "军事", "国防", "军队", "防务", "防务展", "海军", "空军", "陆军", "海警", "边防",
+        "潜艇", "军舰", "军演", "武器", "军工", "南海", "维和", "国防部", "国防部长",
     ],
 }
 
-# 高冲击候选信号词（准自然实验 / 事件研究高概率候选）
+# 重点关注 / 高冲击候选信号词
 HIGH_SHOCK_SIGNALS = [
     "tariff", "tariffs", "35%", "20%", "trade deal", "amends law", "decree",
     "rules take effect", "central bank", "sbv", "interest rate", "credit growth",
     "ftse", "msci", "upgrade", "downgrade", "rating", "overweight", "moody", "jpmorgan",
     "default", "divests", "anti-corruption", "reshuffle", "black market", "gold",
-    "10%", "gdp", "grdp", "74%", "死刑", "上调", "下调", "超配", "评级", "关税",
+    "10%", "gdp", "grdp", "74%", "上调", "下调", "超配", "评级", "关税",
     "改革", "投资", "半导体", "cptpp", "违约", "央行", "sanction", "sanctions",
     "impeachment", "rate cut", "rate hike", "reserve requirement", "danantara",
     "s$neer", "export ban", "export control", "fatf", "debt restructuring", "制裁", "降息", "加息",
+    "strategic partnership", "state visit", "defense expo", "submarine", "south china sea",
+    "carbon market", "net zero", "unesco", "national assembly",
+    "战略伙伴", "国事访问", "防务展", "国防", "碳市场", "非遗", "国会", "立法",
 ]
 
 # 简单情绪词典（无 LLM 时的兜底倾向打分）
 POSITIVE_SIGNALS = [
     "upgrade", "overweight", "surpass", "surge", "growth", "deal", "expand",
-    "speed", "rally", "rise", "boost", "approve", "上调", "超配", "激增",
-    "增长", "上涨", "鼓励", "扩大", "积极", "翻一番", "合作", "流入", "获批",
+    "speed", "rally", "rise", "boost", "approve", "cooperation", "partnership",
+    "上调", "超配", "激增", "增长", "上涨", "鼓励", "扩大", "积极", "翻一番", "合作", "流入", "获批", "推进",
 ]
 NEGATIVE_SIGNALS = [
     "tariff", "threaten", "hit", "default", "bad debt", "npl", "dip", "slips",
     "fall", "drop", "crackdown", "arrest", "probe", "warning", "risk", "downgrade",
     "under pressure", "divests", "delay", "sanction", "outflow", "slump", "crisis",
-    "下调", "违约", "风险", "下跌", "回落", "走弱", "承压", "反腐", "调查", "处罚", "萎缩", "关税", "制裁", "流出",
+    "pollution", "flood", "typhoon", "outbreak",
+    "下调", "违约", "风险", "下跌", "回落", "走弱", "承压", "反腐", "调查", "处罚",
+    "萎缩", "关税", "制裁", "流出", "污染", "洪灾", "预警",
 ]
 
-# 默认越南关键实证主体提取表
+# 默认越南关键主体提取表
 _VIETNAM_ENTITY_PATTERNS: List[Tuple[str, List[str]]] = [
+    ("越共高层/苏林", ["to lam", "politburo", "苏林", "政治局", "越共"]),
+    ("越南国会/政府", ["national assembly", "prime minister", "government", "国会", "总理", "政府"]),
     ("SBV/越南央行", ["sbv", "state bank of vietnam", "central bank", "越南央行", "国家银行"]),
-    ("美越关税/USTR", ["us proposes", "us trade deal", "us-vietnam", "trump", "tariff", "关税"]),
-    ("越南国会/立法", ["national assembly", "amends law", "land law", "decree", "国会", "死刑", "法案"]),
-    ("FTSE/MSCI", ["ftse", "msci"]),
-    ("VN-Index/股市", ["vn-index", "vnindex", "vn指数", "股市", "stock"]),
-    ("VND汇率", ["dong", "vnd", "black market", "exchange rate", "越南盾", "汇率"]),
-    ("越南黄金/SJC", ["gold", "sjc", "黄金", "金价"]),
+    ("美越关系/关税", ["us-vietnam", "us proposes", "us trade", "tariff", "美越", "关税"]),
+    ("中越关系", ["china-vietnam", "beijing", "中越", "中国"]),
+    ("东盟/APEC", ["asean", "apec", "cptpp", "东盟"]),
+    ("越南国防部/军方", ["defense", "defence", "military", "navy", "国防", "防务", "海军"]),
+    ("联合国/UNESCO", ["unesco", "united nations", "联合国", "非遗"]),
+    ("环保/绿色转型", ["carbon", "climate", "pollution", "renewable", "环保", "绿色", "碳市场"]),
+    ("教育/医疗民生", ["education", "healthcare", "hospital", "pension", "教育", "医疗", "社保", "养老"]),
+    ("FTSE/股市", ["ftse", "msci", "vn-index", "vnindex", "hose", "股市"]),
+    ("VND汇率/黄金", ["dong", "vnd", "exchange rate", "gold", "sjc", "越南盾", "汇率", "黄金"]),
     ("Vingroup/VinFast", ["vingroup", "vinfast"]),
-    ("Novaland", ["novaland"]),
-    ("SCB/万盛发", ["scb", "van thinh phat", "truong my lan", "万盛发", "张美兰"]),
-    ("奇瑞/中资FDI", ["chery", "奇瑞"]),
-    ("摩根大通", ["jpmorgan", "jp morgan", "摩根大通"]),
-    ("穆迪/评级机构", ["moody", "fitch", "s&p", "穆迪"]),
-    ("CPTPP/APEC", ["cptpp", "apec"]),
-    ("苏林/越共高层", ["to lam", "politburo", "苏林", "政治局"]),
-    ("银行业", ["banking", "bank", "bny", "银行"]),
-    ("河内/地方宏观", ["hanoi", "ho chi minh", "hcmc", "河内", "胡志明"]),
+    ("银行业/信用", ["banking", "bank", "novaland", "scb", "lpbank", "银行", "债券"]),
+    ("河内/胡志明", ["hanoi", "ho chi minh", "hcmc", "河内", "胡志明"]),
 ]
 
 # 默认越南术语表
 VIETNAM_GLOSSARY = """
 - Hanoi: 河内
 - Ho Chi Minh City / HCMC / Saigon / Thu Thiem: 胡志明市 / 西贡 / 守添新区
-- Da Nang / Hai Phong / Hung Yen / Phu Quoc: 岘港 / 海防 / 兴安省 / 富国岛
-- Tô Lâm: 苏林（越共中央总书记、国家主席）
-- Lê Minh Hưng: 黎明兴（越南政府总理）
+- Da Nang / Hai Phong / Hung Yen / Phu Quoc / Ha Long / Hue: 岘港 / 海防 / 兴安省 / 富国岛 / 下龙 / 顺化
+- Tô Lâm: 苏林（越共中央总书记）
+- Lương Cường: 梁强（越南国家主席）
+- Phạm Minh Chính / Lê Minh Hưng: 范明政 / 黎明兴（按原文职务如实翻译，勿自行改写头衔）
+- Trần Thanh Mẫn: 陈青敏（越南国会主席）
 - State Bank of Vietnam (SBV): 越南国家银行（越南央行）
-- Credit Growth Quota: 商业银行信贷增长配额（越南央行核心货币数量工具）
-- Prefunding Rule: 外资机构买入股票前 100% 预缴资金要求（FTSE 新兴市场升级核心障碍）
-- Trading Rules for Foreign Investors: 外资证券交易规则（属资本市场监管 policy_reg，非国际贸易）
-- FOL (Foreign Ownership Limit): 外资持股比例上限
-- KRX: 越南新证券交易清算系统
-- GSO: 越南国家统计局
-- HOSE / HNX / VN-Index: 胡志明证券交易所 / 河内交易所 / VN指数
-- SJC Gold Premium: 越南国内 SJC 金条相对国际金价的溢价（资本管制/市场分割指标）
-- Decree 24 / Decree 65 / Decree 08: 黄金市场管理令 / 企业债发行与展期关键监管法令
-- MES (Market Economy Status): 市场经济地位（美越贸易反倾销关键认定）
-- Transshipment / Overcapacity Tariff: 原产地转口审查 / 产能过剩关税
-- Van Thinh Phat / SCB / Truong My Lan: 万盛发集团 / 西贡商业银行 / 张美兰金融反腐大案
-- Novaland (NVL) / Vingroup (VIC) / FPT / Hoa Phat (HPG) / LPBank / HDBank: 越南核心地产、科技、钢铁与上市银行
+- National Assembly (NA): 越南国会
+- Ministry of National Defense (MND) / Vietnam People's Army (VPA): 越南国防部 / 越南人民军
+- East Sea / South China Sea: 南海（原文写 East Sea 时可译为南海）
+- ASEAN / CPTPP / EVFTA / APEC: 东盟 / 全面与进步跨太平洋伙伴关系协定 / 越欧自贸协定 / 亚太经合组织
+- Credit Growth Quota / FOL / KRX / FTSE / MSCI: 信贷增长配额 / 外资持股上限 / 越南新证券清算系统 / 富时罗素 / 明晟
+- HOSE / HNX / VN-Index / SJC: 胡志明证券交易所 / 河内交易所 / VN指数 / 西贡珠宝公司金条
+- Net Zero 2050 / JETP: 2050年净零排放目标 / 公正能源转型伙伴关系
+- UNESCO Intangible Cultural Heritage: 联合国教科文组织非物质文化遗产
+- Vingroup / VinFast / FPT / Hoa Phat / Viettel / PetroVietnam / EVN / Novaland / Vietcombank: 越南核心龙头企业与国企
 """.strip()
 
 _VIETNAM_PROMPT_HINTS = (
-    "重点覆盖：美越/欧美/东盟关税与反倾销转口、FDI 建厂/半导体/产业链迁移、"
-    "越南及河内/胡志明 GDP/GRDP 与主权评级、汇率/黑市与 SJC 黄金监管、"
-    "越南央行（SBV）利率与信贷配额、外资证券交易规则/土地法/加密 KYC/电力改革/国际金融中心（IFC）、"
-    "越共高层人事与反腐国企改革、以及商业银行/企业债/地产房企信用动态。"
+    "全面覆盖越南 7 大国别领域：1) 政治（党政会议、政策法规、立法法治、政务改革与反腐治理）；"
+    "2) 经济（宏观发展、产业制造、财税金融、银行信用、关税贸易与外资市场）；"
+    "3) 文化（国家级文旅政策、文化艺术、非遗保护、重大体育赛事与文明建设）；"
+    "4) 社会（教育医疗、养老社保、就业民生保障与重大公共安全）；"
+    "5) 生态（环保治理、污染防治、资源保护、碳市场与绿色转型）；"
+    "6) 对外外交（元首与高层交往、大国关系、东盟及多边合作）；"
+    "7) 军事（国防政策、防务装备展、海防边防与国际防务安全）。"
 )
 
 _GLOBAL_TIER1_PUBLISHERS = {
@@ -614,8 +658,8 @@ def activate_country(country_code: str = "vn", settings_override: Optional[Path]
             "flag": str(site.get("flag") or reg["flag"]),
             "name_zh": str(site.get("country_zh") or reg["name_zh"]),
             "name_en": str(site.get("country_en") or reg["name_en"]),
-            "title": str(site.get("title") or f"{reg['name_zh']}金融实证政经简报"),
-            "title_en": str(site.get("title_en") or f"{reg['name_en'].upper()} EMPIRICAL FINANCE BRIEF"),
+            "title": str(site.get("title") or f"{reg['name_zh']}国别动态每日简报"),
+            "title_en": str(site.get("title_en") or f"{reg['name_en'].upper()} DAILY BRIEFING"),
             "subtitle": str(site.get("subtitle") or ""),
             "currency": currency,
             "fx_quote_mode": fx_quote_mode,
@@ -644,13 +688,26 @@ def activate_country(country_code: str = "vn", settings_override: Optional[Path]
     ]
 
     extra_cat = emp.get("extra_category_keywords") or {}
+    legacy_fold = {
+        "political_gov": "politics",
+        "policy_reg": "politics",
+        "trade_fdi": "economy",
+        "macro_market": "economy",
+        "corp_credit": "economy",
+    }
+    folded_extra: Dict[str, List[str]] = {c: [] for c in CATEGORY_ORDER}
+    for raw_k, kw_list in extra_cat.items():
+        dst_k = raw_k if raw_k in folded_extra else legacy_fold.get(raw_k)
+        if not dst_k or not isinstance(kw_list, list):
+            continue
+        folded_extra[dst_k].extend(kw_list)
     for cat in CATEGORY_ORDER:
         merged = list(_BASE_CATEGORY_KEYWORDS[cat])
-        for kw in extra_cat.get(cat, []):
+        for kw in folded_extra.get(cat, []):
             k = str(kw).lower().strip()
             if k and k not in merged:
                 merged.append(k)
-        CATEGORY_KEYWORDS[cat][:] = merged
+        CATEGORY_KEYWORDS.setdefault(cat, [])[:] = merged
 
     if emp.get("entity_patterns"):
         ENTITY_PATTERNS[:] = [

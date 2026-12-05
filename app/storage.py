@@ -10,6 +10,7 @@ from typing import Any, Dict, List, Optional
 
 from config import (
     CATEGORY_ORDER,
+    CATEGORY_QUOTAS,
     COUNTRY_CONFIG,
     COUNTRY_STOP_WORDS,
     COUNTRY_TIER1_PUBLISHERS,
@@ -31,7 +32,7 @@ CREATE TABLE IF NOT EXISTS articles (
     processed INTEGER DEFAULT 0,
     processed_mode TEXT DEFAULT '',
     is_relevant INTEGER DEFAULT 1,
-    category TEXT DEFAULT 'macro_market',
+    category TEXT DEFAULT 'economy',
     title TEXT DEFAULT '',
     summary TEXT DEFAULT '',
     importance INTEGER DEFAULT 3,
@@ -98,9 +99,41 @@ class NewsStore:
             for col_name, col_def in MIGRATION_COLUMNS:
                 if col_name not in existing:
                     conn.execute(f"ALTER TABLE articles ADD COLUMN {col_name} {col_def}")
-            # 如果是从旧版双分类（politics/finance）升级过来，标记重新加工
+            # 从旧 5 维（policy_reg/trade_fdi/macro_market/political_gov/corp_credit）平滑升级至 7 大国别分类：
+            # 1) 近 30 小时内仍为旧分类的活跃稿件重置为待重新 AI 分类（以便当日立即覆盖 7 大领域）
+            cutoff_30h = (datetime.now(timezone.utc) - timedelta(hours=30)).isoformat()
+            legacy_cats = "('policy_reg', 'trade_fdi', 'macro_market', 'political_gov', 'corp_credit', 'finance')"
             conn.execute(
-                "UPDATE articles SET processed = 0 WHERE category IN ('politics', 'finance')"
+                f"""
+                UPDATE articles
+                SET processed = 0, processed_mode = '', is_relevant = 1, first_shown_date = NULL
+                WHERE category IN {legacy_cats} AND published_at >= ?
+                """,
+                (cutoff_30h,),
+            )
+            # 2) 更早的历史沉淀数据直接映射为对应新分类，保证历史 CSV 与归档数据零丢失且幂等
+            conn.execute(
+                """
+                UPDATE articles
+                SET category = CASE
+                    WHEN category = 'political_gov' THEN 'politics'
+                    WHEN category = 'policy_reg' AND (
+                        lower(raw_title) LIKE '%national assembly%'
+                        OR lower(raw_title) LIKE '%law%'
+                        OR lower(raw_title) LIKE '%decree%'
+                        OR lower(raw_title) LIKE '%court%'
+                        OR lower(raw_title) LIKE '%governance%'
+                        OR raw_title LIKE '%国会%'
+                        OR raw_title LIKE '%立法%'
+                        OR raw_title LIKE '%法案%'
+                        OR raw_title LIKE '%法治%'
+                    ) THEN 'politics'
+                    ELSE 'economy'
+                END
+                WHERE category IN ('policy_reg', 'trade_fdi', 'macro_market', 'political_gov', 'corp_credit', 'finance')
+                  AND (published_at < ? OR published_at = '' OR published_at IS NULL)
+                """,
+                (cutoff_30h,),
             )
 
     def upsert_raw_articles(self, items: List[Dict[str, Any]]) -> int:
@@ -428,27 +461,28 @@ class NewsStore:
         # 与最近几期已展示的事件高度相似 → 属于旧闻跟进，不重复占位
         deduped_pool = [it for it in deduped_pool if not any(_is_near_dup(it["title"], t) for t in recent_titles)]
 
-        # 按 5 大实证维度轮询配额，避免单一主题霸屏
+        # 按 7 大国别领域加权轮询配额（政经外交为主力骨架，同时保障文化/社会/生态/军事高价值动态上版）
         buckets: Dict[str, List[Dict[str, Any]]] = {c: [] for c in CATEGORY_ORDER}
         for item in deduped_pool:
-            cat = item.get("category") if item.get("category") in buckets else "macro_market"
+            cat = item.get("category") if item.get("category") in buckets else "economy"
             buckets[cat].append(item)
 
         selected: List[Dict[str, Any]] = []
         seen_ids = set()
-        per_bucket_cap = max(3, (limit + len(CATEGORY_ORDER) - 1) // len(CATEGORY_ORDER))
+        max_rounds = max(CATEGORY_QUOTAS.values()) if CATEGORY_QUOTAS else 4
 
-        for round_idx in range(per_bucket_cap):
+        for round_idx in range(max_rounds):
             for cat in CATEGORY_ORDER:
                 if len(selected) >= limit:
                     break
-                if round_idx < len(buckets[cat]):
+                cap = CATEGORY_QUOTAS.get(cat, 3)
+                if round_idx < cap and round_idx < len(buckets[cat]):
                     cand = buckets[cat][round_idx]
                     if cand["id"] not in seen_ids:
                         selected.append(cand)
                         seen_ids.add(cand["id"])
 
-        # 若某个维度条目不足导致未满 limit，从剩余高分条目补齐
+        # 若部分领域当日稿件不足导致未满 limit，从剩余高分条目按重要度补齐
         if len(selected) < limit:
             for item in deduped_pool:
                 if item["id"] not in seen_ids:

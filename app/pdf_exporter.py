@@ -79,7 +79,7 @@ def _partition_category_groups(
     for cat in CATEGORY_ORDER:
         bucket = [
             a for a in items
-            if (a.get("category") if a.get("category") in CATEGORIES else "macro_market") == cat
+            if (a.get("category") if a.get("category") in CATEGORIES else "economy") == cat
         ]
         if bucket:
             groups.append({"cat": cat, "items": bucket, "continued": False, "weight": _group_weight(bucket)})
@@ -241,7 +241,7 @@ def _render_kpi_cards(
         for c in CATEGORY_ORDER:
             cnt = sum(
                 1 for a in items
-                if (a.get("category") if a.get("category") in CATEGORIES else "macro_market") == c
+                if (a.get("category") if a.get("category") in CATEGORIES else "economy") == c
             )
             if cnt:
                 pct = cnt * 100.0 / n
@@ -373,14 +373,14 @@ def _render_category_group(
 
 
 def _render_coverage_card(items: List[Dict[str, Any]]) -> str:
-    """当期报道较少（1–8 条）时在右侧栏底部展示五维研究覆盖度面板，平衡版面视觉重心。"""
+    """当期报道较少（1–8 条）时在右侧栏底部展示七维动态分布面板，平衡版面视觉重心。"""
     n = max(1, len(items))
     rows = []
     for c in CATEGORY_ORDER:
         meta = CATEGORIES[c]
         cnt = sum(
             1 for a in items
-            if (a.get("category") if a.get("category") in CATEGORIES else "macro_market") == c
+            if (a.get("category") if a.get("category") in CATEGORIES else "economy") == c
         )
         pct = min(100.0, cnt * 100.0 / n)
         rows.append(
@@ -392,7 +392,7 @@ def _render_coverage_card(items: List[Dict[str, Any]]) -> str:
         )
     return (
         '<div class="cov-card">'
-        '<div class="cov-head"><span>五维研究分布</span><span class="cov-en">5-DIM COVERAGE</span></div>'
+        '<div class="cov-head"><span>七维动态分布</span><span class="cov-en">7-DIM COVERAGE</span></div>'
         + "".join(rows)
         + "</div>"
     )
@@ -474,14 +474,14 @@ def render_onepage_pdf_html(
         cov_html = _render_coverage_card(items) if n <= 8 else ""
         main_head = (
             '<div class="col-title-bar main-title-bar">'
-            '<span class="col-kicker main-kicker">CORE EMPIRICAL BRIEFING</span>'
-            '<span class="col-zh">核心实证简报</span>'
+            '<span class="col-kicker main-kicker">POLITICS, ECONOMY &amp; CORE DYNAMICS</span>'
+            '<span class="col-zh">核心政经动态</span>'
             "</div>"
         )
         sidebar_head = (
             '<div class="col-title-bar">'
-            '<span class="col-kicker">SECTOR &amp; POLICY BRIEFING</span>'
-            '<span class="col-zh">分维快讯全览</span>'
+            '<span class="col-kicker">SECTORAL &amp; EXTERNAL BRIEFING</span>'
+            '<span class="col-zh">分领域动态全览</span>'
             "</div>"
         )
         content_html = (
@@ -503,12 +503,12 @@ def render_onepage_pdf_html(
         else ""
     )
     title_zh = html.escape(title_override or COUNTRY_CONFIG["title"])
-    raw_en = (title_en_override or COUNTRY_CONFIG.get("title_en") or "VIETNAM EMPIRICAL FINANCE BRIEF").strip()
+    raw_en = (title_en_override or COUNTRY_CONFIG.get("title_en") or "VIETNAM DAILY BRIEFING").strip()
     kicker_en = html.escape(re.sub(r"\s+BRIEF$", "", raw_en, flags=re.I))
     subtitle_zh = html.escape(
         subtitle_override
         or COUNTRY_CONFIG.get("subtitle")
-        or f"{country_zh}政策冲击、政治治理、贸易关税与市场摩擦每日追踪"
+        or f"覆盖政治、经济、文化、社会、生态、对外外交与军事七大维度的{country_zh}每日动态"
     )
     footer_note = html.escape(COUNTRY_CONFIG.get("footer_note") or "仅供内部研究参考")
 
@@ -1026,8 +1026,8 @@ def render_onepage_pdf_html(
       grid-template-columns: 52pt 1fr 14pt;
       align-items: center;
       gap: 5pt;
-      font-size: 6.8pt;
-      margin-bottom: 4pt;
+      font-size: 6.6pt;
+      margin-bottom: 2.6pt;
       font-variant-numeric: tabular-nums;
     }}
 
@@ -1073,20 +1073,20 @@ def render_onepage_pdf_html(
     }}
 
     .tier-dense {{
-      --fs-sec: 7.5pt;
-      --fs-sec-en: 5.1pt;
-      --grp-mb: 4.5pt;
-      --num-w: 13pt;
-      --col-gap: 3.4pt;
-      --pad-y: 2.9pt;
-      --fs-num: 8.2pt;
-      --fs-meta: 5.9pt;
-      --mb-meta: 0.9pt;
-      --fs-title: 8.1pt;
-      --lh-title: 1.26;
-      --mb-title: 1.2pt;
-      --fs-sum: 6.8pt;
-      --lh-sum: 1.34;
+      --fs-sec: 7.2pt;
+      --fs-sec-en: 4.9pt;
+      --grp-mb: 3.4pt;
+      --num-w: 12.5pt;
+      --col-gap: 3.2pt;
+      --pad-y: 2.5pt;
+      --fs-num: 8pt;
+      --fs-meta: 5.8pt;
+      --mb-meta: 0.8pt;
+      --fs-title: 7.9pt;
+      --lh-title: 1.25;
+      --mb-title: 1.1pt;
+      --fs-sum: 6.65pt;
+      --lh-sum: 1.32;
     }}
 
     .tight-clamp .entry-title {{
@@ -1178,7 +1178,7 @@ def render_onepage_pdf_html(
         <div class="bn-meta">
           <span>ISSUE {html.escape(issue_code)}</span>
           <span>·</span>
-          <span>每日宏观晨报</span>
+          <span>每日国别简报</span>
           {header_site_link}
         </div>
       </div>

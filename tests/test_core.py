@@ -3,6 +3,7 @@
 运行：python3 -m unittest discover -s tests -v
 """
 
+import html
 import json
 import sys
 from datetime import datetime, timedelta, timezone
@@ -90,6 +91,15 @@ class FetcherTests(unittest.TestCase):
         self.assertIn("central bank", titles[0])
         self.assertIn("/thumb_w/800/", items[0]["image_url"], "政府网缩略图应升级为高清图")
         self.assertTrue(items[0]["published_at"].startswith("2026-11-30T10:31"), "GMT+7 时区应正确换算为 UTC")
+        # 实质性双边外事会谈应保留（归入对外外交），不再误杀
+        self.assertTrue(
+            fetcher._is_empirical_worthy(
+                self._source(),
+                "Vietnam Prime Minister holds talks with Singapore counterpart on strategic cooperation",
+                "Both leaders discussed bilateral strategic partnership.",
+                "VGP",
+            )
+        )
 
     def test_bing_parse_real_url_source_and_image(self):
         with mock.patch.object(fetcher, "_http_get", return_value=(BING_SAMPLE, "application/rss+xml")):
@@ -191,11 +201,13 @@ class SummarizerTests(unittest.TestCase):
 
     def test_heuristic_categories(self):
         cases = {
-            "US proposes 35% tariff on Vietnam footwear exports": "trade_fdi",
-            "Vietnam amends Land Law to speed land clearance": "policy_reg",
-            "Novaland divests stake to repay corporate bond": "corp_credit",
-            "Moody's upgrades Vietnam sovereign rating to Ba1": "macro_market",
-            "To Lam reshuffle deepens anti-corruption drive": "political_gov",
+            "To Lam reshuffle deepens anti-corruption drive and National Assembly amends law": "politics",
+            "US proposes 35% tariff on Vietnam footwear exports as GDP grows": "economy",
+            "UNESCO recognizes Vietnam intangible cultural heritage festival": "culture",
+            "Vietnam expands public healthcare insurance and university education reform": "society",
+            "Vietnam launches carbon market to cut emissions and curb air pollution": "ecology",
+            "Vietnam and Singapore foreign ministers hold talks to upgrade strategic partnership": "diplomacy",
+            "Vietnam unveils homegrown submarine and weapons at International Defense Expo": "military",
         }
         for title, expected in cases.items():
             res = summarizer.process_heuristic(self._a(title))
@@ -263,11 +275,13 @@ class EndToEndOfflineTests(unittest.TestCase):
             store = NewsStore(tmp / "news.db")
             raw = []
             titles = [
-                ("Vietnam central bank caps deposit interest rates", "policy_reg"),
-                ("US proposes 35% tariff on Vietnam", "trade_fdi"),
-                ("Vietnam GDP grows 8% in third quarter", "macro_market"),
-                ("Vietnam prosecutors charge bank chairman in anti-corruption case", "political_gov"),
-                ("Novaland bond default risk rises", "corp_credit"),
+                ("Vietnam National Assembly amends Land Law in governance reform", "politics"),
+                ("US proposes 35% tariff on Vietnam exports", "economy"),
+                ("UNESCO recognizes Vietnam intangible cultural heritage", "culture"),
+                ("Vietnam expands universal healthcare and university education funding", "society"),
+                ("Vietnam launches carbon market to curb industrial air pollution", "ecology"),
+                ("Vietnam and Singapore hold bilateral diplomacy talks on ASEAN cooperation", "diplomacy"),
+                ("Vietnam Navy unveils defense equipment at International Defense Expo", "military"),
             ]
             tz_cn = timezone(timedelta(hours=8))
             day1_dt = datetime.now(tz_cn).replace(hour=12, minute=0, second=0, microsecond=0)
@@ -284,15 +298,15 @@ class EndToEndOfflineTests(unittest.TestCase):
             # 额外插入一条昨晚 23:30 的新闻，严格当日模式下绝不能混入今天简报
             raw.append({"id": "old1", "url": "https://ex.com/old1", "source_id": "t", "source_name": "Reuters",
                         "lang": "en", "raw_title": "Yesterday Vietnam tariff update should be excluded", "raw_summary": "",
-                        "image_url": "", "published_at": yesterday_late_utc, "category_hint": "trade_fdi"})
-            self.assertEqual(store.upsert_raw_articles(raw), 6)
+                        "image_url": "", "published_at": yesterday_late_utc, "category_hint": "economy"})
+            self.assertEqual(store.upsert_raw_articles(raw), 8)
             pending = store.get_unprocessed("heuristic")
             for aid, res in summarizer.summarize_articles(pending).items():
                 store.save_processed(aid, **{k: res[k] for k in ("is_relevant", "category", "title", "summary", "importance",
                                                                     "tags", "shock_level", "sentiment", "sentiment_score",
                                                                     "policy_flag", "entities")}, mode=res["mode"])
             curated = store.get_curated_articles(limit=24, issue_date=day1)
-            self.assertEqual(len(curated), 5)
+            self.assertEqual(len(curated), 7)
             self.assertNotIn("old1", [a["id"] for a in curated], "昨日新闻不得混入严格当日简报")
             self.assertEqual({a["category"] for a in curated}, set(config.CATEGORIES))
 
@@ -301,10 +315,10 @@ class EndToEndOfflineTests(unittest.TestCase):
             store.upsert_raw_articles([
                 {"id": "m1", "url": "https://ex.com/m1", "source_id": "t", "source_name": "Bloomberg",
                  "lang": "en", "raw_title": "Moody's upgrades Vietnam rating to Ba1", "raw_summary": "",
-                 "image_url": "", "published_at": day1_now_utc, "category_hint": "macro_market"},
+                 "image_url": "", "published_at": day1_now_utc, "category_hint": "economy"},
                 {"id": "m2", "url": "https://ex.com/m2", "source_id": "t", "source_name": "新浪财经",
                  "lang": "zh", "raw_title": "穆迪将越南主权评级上调至Ba1", "raw_summary": "",
-                 "image_url": "https://img/moody.jpg", "published_at": day1_now_utc, "category_hint": "macro_market"},
+                 "image_url": "https://img/moody.jpg", "published_at": day1_now_utc, "category_hint": "economy"},
             ])
             for aid, res in summarizer.summarize_articles(store.get_unprocessed("heuristic")).items():
                 store.save_processed(aid, **{k: res[k] for k in ("is_relevant", "category", "title", "summary", "importance",
@@ -319,12 +333,12 @@ class EndToEndOfflineTests(unittest.TestCase):
             # 每期只放新增：当天重复刷新保持不变，第二天不再重复出现（含合并进来的同事件从属报道）
             shown_ids = [mid for a in curated_merged for mid in (a.get("merged_ids") or [a["id"]])]
             store.mark_shown(shown_ids, day1)
-            self.assertEqual(len(store.get_curated_articles(limit=24, issue_date=day1)), 6)
+            self.assertEqual(len(store.get_curated_articles(limit=24, issue_date=day1)), 8)
             self.assertEqual(store.get_curated_articles(limit=24, issue_date=day2), [])
             # 第二天出现同一事件的另一家媒体报道 → 视为旧闻跟进，不再占位
             store.upsert_raw_articles([{"id": "dup1", "url": "https://other.com/x", "source_id": "t", "source_name": "Bloomberg",
                                         "lang": "en", "raw_title": "US proposes 35% tariff on Vietnam goods", "raw_summary": "",
-                                        "image_url": "", "published_at": day2_noon_utc, "category_hint": "trade_fdi"}])
+                                        "image_url": "", "published_at": day2_noon_utc, "category_hint": "economy"}])
             for aid, res in summarizer.summarize_articles(store.get_unprocessed("heuristic")).items():
                 store.save_processed(aid, **{k: res[k] for k in ("is_relevant", "category", "title", "summary", "importance",
                                                                     "tags", "shock_level", "sentiment", "sentiment_score",
@@ -366,6 +380,33 @@ class EndToEndOfflineTests(unittest.TestCase):
             bad = runmod.evaluate_health(source_report=[{"name": "a", "count": 0, "error": "timeout"}], curated=[],
                                          llm_enabled=False, pending_count=0, ai_done=0, fx_ok=False)
             self.assertEqual(bad["level"], "failed")
+
+    def test_legacy_5cat_migration(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            db_path = Path(tmp) / "legacy.db"
+            store = NewsStore(db_path)
+            old_ts = (datetime.now(timezone.utc) - timedelta(days=5)).isoformat()
+            fresh_ts = (datetime.now(timezone.utc) - timedelta(hours=2)).isoformat()
+            with store._connect() as conn:
+                conn.execute(
+                    "INSERT INTO articles (id, url, source_id, source_name, lang, raw_title, published_at, fetched_at, processed, processed_mode, is_relevant, category, title, summary) VALUES (?,?,?,?,?,?,?,?,1,'llm',1,?,?,?)",
+                    ("hist1", "https://ex/1", "s", "R", "en", "Vietnam GDP grows", old_ts, old_ts, "macro_market", "GDP增长", "摘要"),
+                )
+                conn.execute(
+                    "INSERT INTO articles (id, url, source_id, source_name, lang, raw_title, published_at, fetched_at, processed, processed_mode, is_relevant, category, title, summary) VALUES (?,?,?,?,?,?,?,?,1,'llm',1,?,?,?)",
+                    ("hist2", "https://ex/2", "s", "R", "en", "To Lam reshuffle", old_ts, old_ts, "political_gov", "高层调整", "摘要"),
+                )
+                conn.execute(
+                    "INSERT INTO articles (id, url, source_id, source_name, lang, raw_title, published_at, fetched_at, processed, processed_mode, is_relevant, category, title, summary) VALUES (?,?,?,?,?,?,?,?,1,'llm',1,?,?,?)",
+                    ("fresh1", "https://ex/3", "s", "R", "en", "Fresh policy", fresh_ts, fresh_ts, "policy_reg", "新政", "摘要"),
+                )
+            # 重新初始化触发幂等迁移
+            store2 = NewsStore(db_path)
+            with store2._connect() as conn:
+                rows = {r["id"]: dict(r) for r in conn.execute("SELECT id, category, processed FROM articles").fetchall()}
+            self.assertEqual(rows["hist1"]["category"], "economy")
+            self.assertEqual(rows["hist2"]["category"], "politics")
+            self.assertEqual(rows["fresh1"]["processed"], 0)
 
 
 class PdfExporterTests(unittest.TestCase):
@@ -423,6 +464,8 @@ class PdfExporterTests(unittest.TestCase):
         self.assertNotIn("TOP CALL", h24)
         self.assertIn(">01<", h24)
         self.assertIn(">24<", h24)
+        for cat in config.CATEGORY_ORDER:
+            self.assertIn(html.escape(config.CATEGORIES[cat]["en_kicker"]), h24)
         for art in s24:
             self.assertIn(art["title"], h24)
             self.assertIn(art["summary"], h24)
@@ -549,7 +592,7 @@ class MultiCountryAseanTests(unittest.TestCase):
                 out_dir = config.get_country_paths(code, base)["output"]
                 art = {
                     "id": f"{code}001",
-                    "category": "policy_reg",
+                    "category": "politics",
                     "title": title,
                     "raw_title": title,
                     "summary": f"{title}，供跨国金融实证事件研究使用。",
@@ -591,7 +634,7 @@ class MultiCountryAseanTests(unittest.TestCase):
             self.assertEqual(res["total_high_shocks"], 3)
             self.assertEqual(res["total_panel_events"], 3)
             overview_html = res["overview_html"].read_text(encoding="utf-8")
-            self.assertIn("东盟 11 国金融实证政经总览", overview_html)
+            self.assertIn("东盟 11 国国别动态总览", overview_html)
             self.assertIn("countrySidebar", overview_html)
             self.assertIn("东帝汶议会审议", overview_html)
             panel_csv = res["panel_csv"].read_text(encoding="utf-8-sig")

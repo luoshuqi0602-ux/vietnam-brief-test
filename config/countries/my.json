@@ -3,9 +3,9 @@
   "site": {
     "code": "my",
     "flag": "🇲🇾",
-    "title": "马来西亚金融实证政经简报",
-    "title_en": "MALAYSIA EMPIRICAL FINANCE BRIEF",
-    "subtitle": "面向金融实证研究的国家银行利率、半导体与数据中心 FDI、柔新经济特区及主权基金追踪",
+    "title": "马来西亚国别动态每日简报",
+    "title_en": "MALAYSIA DAILY BRIEFING",
+    "subtitle": "覆盖政治、经济、文化、社会、生态、对外外交与军事七大维度的马来西亚每日精选动态",
     "country_zh": "马来西亚",
     "country_en": "Malaysia",
     "currency": "MYR",
@@ -24,40 +24,280 @@
     "max_items_per_run": 160
   },
   "filters": {
-    "extra_noise_keywords": ["badminton", "harimau malaya", "food review", "viral video", "highway jam"],
+    "extra_noise_keywords": [
+      "badminton",
+      "harimau malaya",
+      "food review",
+      "viral video",
+      "highway jam"
+    ],
     "blocked_publishers": []
   },
   "empirical": {
     "country_keywords": [
-      "malaysia", "malaysian", "kuala lumpur", "putrajaya", "penang", "johor", "sarawak", "sabah", "labuan",
-      "ringgit", "myr", "bursa malaysia", "fbm klci", "klci", "bank negara", "bnm", "opr", "sc malaysia",
-      "anwar", "ibrahim", "madani", "macc", "sprm", "epf", "kwsp", "khazanah", "pnb", "kwap",
-      "petronas", "maybank", "cimb", "public bank", "rhb", "hong leong", "tenaga", "tnb", "ytl", "genting",
-      "axiata", "sime darby", "sunway", "gamuda", "js-sez", "mida", "miti", "dosm", "1mdb", "ron95",
-      "马来西亚", "大马", "吉隆坡", "林吉特", "马币", "安瓦尔", "国家银行", "柔佛", "槟城", "国油"
+      "malaysia",
+      "malaysian",
+      "kuala lumpur",
+      "putrajaya",
+      "penang",
+      "johor",
+      "sarawak",
+      "sabah",
+      "labuan",
+      "ringgit",
+      "myr",
+      "bursa malaysia",
+      "fbm klci",
+      "klci",
+      "bank negara",
+      "bnm",
+      "opr",
+      "sc malaysia",
+      "anwar",
+      "ibrahim",
+      "madani",
+      "macc",
+      "sprm",
+      "epf",
+      "kwsp",
+      "khazanah",
+      "pnb",
+      "kwap",
+      "petronas",
+      "maybank",
+      "cimb",
+      "public bank",
+      "rhb",
+      "hong leong",
+      "tenaga",
+      "tnb",
+      "ytl",
+      "genting",
+      "axiata",
+      "sime darby",
+      "sunway",
+      "gamuda",
+      "js-sez",
+      "mida",
+      "miti",
+      "dosm",
+      "1mdb",
+      "ron95",
+      "马来西亚",
+      "大马",
+      "吉隆坡",
+      "林吉特",
+      "马币",
+      "安瓦尔",
+      "国家银行",
+      "柔佛",
+      "槟城",
+      "国油"
     ],
     "extra_category_keywords": {
-      "policy_reg": ["bank negara", "bnm", "opr", "subsidy", "ron95", "sst", "e-invoice", "securities commission", "digital bank", "mida", "国家银行", "补贴改革", "隔夜政策利率"],
-      "political_gov": ["anwar", "ibrahim", "macc", "sprm", "1mdb", "parliament", "dewan rakyat", "sabah", "sarawak", "glc", "khazanah", "安瓦尔", "反贪会", "国会"],
-      "trade_fdi": ["semiconductor", "chip", "penang", "johor", "js-sez", "data center", "data centre", "nvidia", "mida", "miti", "palm oil", "ai chip", "柔新经济特区", "槟城半导体", "数据中心"],
-      "macro_market": ["ringgit", "myr", "klci", "bursa malaysia", "dosm", "mgs", "sukuk", "epf", "foreign inflow", "林吉特", "马股", "伊斯兰债券"],
-      "corp_credit": ["petronas", "maybank", "cimb", "public bank", "tenaga", "ytl", "genting", "sapura", "capital a", "airasia", "sunway", "gamuda", "sukuk", "国油", "马来亚银行"]
+      "politics": [
+        "bank negara",
+        "bnm",
+        "opr",
+        "subsidy",
+        "ron95",
+        "sst",
+        "e-invoice",
+        "securities commission",
+        "digital bank",
+        "mida",
+        "国家银行",
+        "补贴改革",
+        "隔夜政策利率",
+        "anwar",
+        "ibrahim",
+        "macc",
+        "sprm",
+        "1mdb",
+        "parliament",
+        "dewan rakyat",
+        "sabah",
+        "sarawak",
+        "glc",
+        "khazanah",
+        "安瓦尔",
+        "反贪会",
+        "国会"
+      ],
+      "economy": [
+        "semiconductor",
+        "chip",
+        "penang",
+        "johor",
+        "js-sez",
+        "data center",
+        "data centre",
+        "nvidia",
+        "mida",
+        "miti",
+        "palm oil",
+        "ai chip",
+        "柔新经济特区",
+        "槟城半导体",
+        "数据中心",
+        "ringgit",
+        "myr",
+        "klci",
+        "bursa malaysia",
+        "dosm",
+        "mgs",
+        "sukuk",
+        "epf",
+        "foreign inflow",
+        "林吉特",
+        "马股",
+        "伊斯兰债券",
+        "petronas",
+        "maybank",
+        "cimb",
+        "public bank",
+        "tenaga",
+        "ytl",
+        "genting",
+        "sapura",
+        "capital a",
+        "airasia",
+        "sunway",
+        "gamuda",
+        "国油",
+        "马来亚银行"
+      ]
     },
     "entity_patterns": [
-      ["BNM/马来西亚央行", ["bank negara", "bnm", "opr", "马来西亚央行", "国家银行"]],
-      ["Bursa/KLCI股市", ["bursa malaysia", "klci", "fbm klci", "马股", "大马交易所"]],
-      ["林吉特/MYR", ["ringgit", "myr", "林吉特", "马币"]],
-      ["安瓦尔政府/反贪会", ["anwar", "macc", "sprm", "1mdb", "madani", "安瓦尔", "反贪会"]],
-      ["柔新特区/槟城芯片", ["js-sez", "johor", "penang", "semiconductor", "data center", "柔新", "槟城", "半导体"]],
-      ["EPF/Khazanah主权机构", ["epf", "kwsp", "khazanah", "pnb", "kwap", "国库控股", "雇员公积金"]],
-      ["Petronas/能源", ["petronas", "petros", "tenaga", "tnb", "国油"]],
-      ["大马银行业", ["maybank", "cimb", "public bank", "rhb", "hong leong", "马来亚银行", "联昌"]],
-      ["美马关税/出口管制", ["tariff", "ai chip", "export control", "miti", "mida", "关税"]],
-      ["财政/补贴改革", ["ron95", "subsidy", "budget", "sst", "mgs", "sukuk", "补贴"]]
+      [
+        "BNM/马来西亚央行",
+        [
+          "bank negara",
+          "bnm",
+          "opr",
+          "马来西亚央行",
+          "国家银行"
+        ]
+      ],
+      [
+        "Bursa/KLCI股市",
+        [
+          "bursa malaysia",
+          "klci",
+          "fbm klci",
+          "马股",
+          "大马交易所"
+        ]
+      ],
+      [
+        "林吉特/MYR",
+        [
+          "ringgit",
+          "myr",
+          "林吉特",
+          "马币"
+        ]
+      ],
+      [
+        "安瓦尔政府/反贪会",
+        [
+          "anwar",
+          "macc",
+          "sprm",
+          "1mdb",
+          "madani",
+          "安瓦尔",
+          "反贪会"
+        ]
+      ],
+      [
+        "柔新特区/槟城芯片",
+        [
+          "js-sez",
+          "johor",
+          "penang",
+          "semiconductor",
+          "data center",
+          "柔新",
+          "槟城",
+          "半导体"
+        ]
+      ],
+      [
+        "EPF/Khazanah主权机构",
+        [
+          "epf",
+          "kwsp",
+          "khazanah",
+          "pnb",
+          "kwap",
+          "国库控股",
+          "雇员公积金"
+        ]
+      ],
+      [
+        "Petronas/能源",
+        [
+          "petronas",
+          "petros",
+          "tenaga",
+          "tnb",
+          "国油"
+        ]
+      ],
+      [
+        "大马银行业",
+        [
+          "maybank",
+          "cimb",
+          "public bank",
+          "rhb",
+          "hong leong",
+          "马来亚银行",
+          "联昌"
+        ]
+      ],
+      [
+        "美马关税/出口管制",
+        [
+          "tariff",
+          "ai chip",
+          "export control",
+          "miti",
+          "mida",
+          "关税"
+        ]
+      ],
+      [
+        "财政/补贴改革",
+        [
+          "ron95",
+          "subsidy",
+          "budget",
+          "sst",
+          "mgs",
+          "sukuk",
+          "补贴"
+        ]
+      ]
     ],
     "glossary": "- Kuala Lumpur / Putrajaya / Penang / Johor: 吉隆坡 / 布城 / 槟城（半导体封测重镇）/ 柔佛\n- Anwar Ibrahim: 安瓦尔·易卜拉欣（马来西亚总理兼财政部长）\n- Bank Negara Malaysia (BNM) / OPR: 马来西亚国家银行（央行）/ 隔夜政策利率\n- Bursa Malaysia / FBM KLCI: 马来西亚交易所 / 富时隆综指\n- JS-SEZ (Johor-Singapore Special Economic Zone): 柔佛—新加坡经济特区\n- MIDA / MITI / DOSM: 马来西亚投资发展局 / 投资、贸易及工业部 / 国家统计局\n- EPF (KWSP) / Khazanah / PNB: 雇员公积金局 / 国库控股 / 国民投资机构（三大政府关联投资机构 GLIC）\n- MACC (SPRM): 马来西亚反贪污委员会\n- RON95 Targeted Subsidy: 马来西亚汽油定向补贴财政改革\n- Sukuk / MGS: 伊斯兰债券 / 马来西亚政府债券\n- Petronas / Maybank / CIMB / Public Bank / YTL / Tenaga (TNB): 马来西亚国油及核心银行与基建龙头",
-    "stop_words": ["malaysia", "malaysian", "kuala", "lumpur", "马来西亚", "大马"],
-    "tier1_publishers": ["Bernama EN", "Malay Mail Money", "Malay Mail Malaysia", "FMT Business", "The Edge Malaysia", "The Star"],
+    "stop_words": [
+      "malaysia",
+      "malaysian",
+      "kuala",
+      "lumpur",
+      "马来西亚",
+      "大马"
+    ],
+    "tier1_publishers": [
+      "Bernama EN",
+      "Malay Mail Money",
+      "Malay Mail Malaysia",
+      "FMT Business",
+      "The Edge Malaysia",
+      "The Star"
+    ],
     "prompt_scope_hints": "重点覆盖：马来西亚国家银行（BNM）OPR 利率与林吉特走势、RON95 补贴与财税改革、槟城半导体/AI 芯片出口管制与柔新经济特区（JS-SEZ）数据中心 FDI、Petronas 与砂拉越 Petros 能源博弈、EPF/Khazanah 资本运作及反贪会（MACC）治理事件。"
   },
   "sources": [
@@ -68,7 +308,7 @@
       "type": "bing_news",
       "query": "Malaysia (\"Bank Negara\" OR BNM OR \"Bursa Malaysia\" OR MIDA OR MITI OR \"Securities Commission\" OR DOSM OR EPF)",
       "lang": "en",
-      "category_hint": "policy_reg",
+      "category_hint": "politics",
       "priority": 5,
       "country_keyword_filter": true,
       "requires_ai": false
@@ -80,7 +320,7 @@
       "type": "bing_news",
       "query": "Malaysia (\"interest rate\" OR OPR OR subsidy OR RON95 OR tax OR SST OR regulation OR \"digital bank\" OR \"export control\")",
       "lang": "en",
-      "category_hint": "policy_reg",
+      "category_hint": "politics",
       "priority": 5,
       "country_keyword_filter": true,
       "requires_ai": false
@@ -92,7 +332,7 @@
       "type": "bing_news",
       "query": "Malaysia (tariff OR semiconductor OR \"AI chip\" OR \"data center\" OR \"JS-SEZ\" OR Johor OR FDI OR \"palm oil\" OR \"trade deal\")",
       "lang": "en",
-      "category_hint": "trade_fdi",
+      "category_hint": "economy",
       "priority": 5,
       "country_keyword_filter": true,
       "requires_ai": false
@@ -104,7 +344,7 @@
       "type": "bing_news",
       "query": "Malaysia (GDP OR inflation OR CPI OR ringgit OR KLCI OR sukuk OR Moody OR Fitch OR \"foreign investors\" OR bond)",
       "lang": "en",
-      "category_hint": "macro_market",
+      "category_hint": "economy",
       "priority": 4,
       "country_keyword_filter": true,
       "requires_ai": false
@@ -116,7 +356,7 @@
       "type": "bing_news",
       "query": "Malaysia (Anwar OR MACC OR corruption OR 1MDB OR Khazanah OR Sarawak OR Petronas OR parliament OR reshuffle)",
       "lang": "en",
-      "category_hint": "political_gov",
+      "category_hint": "politics",
       "priority": 4,
       "country_keyword_filter": true,
       "requires_ai": false
@@ -128,7 +368,7 @@
       "type": "bing_news",
       "query": "Malaysia (Maybank OR CIMB OR \"Public Bank\" OR Petronas OR YTL OR Genting OR sukuk OR bond OR debt OR M&A)",
       "lang": "en",
-      "category_hint": "corp_credit",
+      "category_hint": "economy",
       "priority": 4,
       "country_keyword_filter": true,
       "requires_ai": false
@@ -154,7 +394,7 @@
       "query": "Malaysia (\"Bank Negara\" OR BNM OR OPR OR RON95 OR subsidy OR \"Securities Commission\" OR budget OR tax) when:1d",
       "region": "en-US",
       "lang": "en",
-      "category_hint": "policy_reg",
+      "category_hint": "politics",
       "priority": 5,
       "country_keyword_filter": true,
       "requires_ai": false
@@ -167,7 +407,7 @@
       "query": "Malaysia (tariff OR semiconductor OR \"AI chip\" OR \"data center\" OR Johor OR Penang OR FDI OR MIDA) when:1d",
       "region": "en-US",
       "lang": "en",
-      "category_hint": "trade_fdi",
+      "category_hint": "economy",
       "priority": 5,
       "country_keyword_filter": true,
       "requires_ai": false
@@ -180,7 +420,7 @@
       "query": "Malaysia (Anwar OR MACC OR corruption OR 1MDB OR Sarawak OR Khazanah OR cabinet OR reform) when:1d",
       "region": "en-US",
       "lang": "en",
-      "category_hint": "political_gov",
+      "category_hint": "politics",
       "priority": 4,
       "country_keyword_filter": true,
       "requires_ai": false
@@ -193,7 +433,7 @@
       "query": "Malaysia (Maybank OR CIMB OR Petronas OR YTL OR Tenaga OR sukuk OR \"corporate bond\" OR default OR banking) when:1d",
       "region": "en-US",
       "lang": "en",
-      "category_hint": "corp_credit",
+      "category_hint": "economy",
       "priority": 4,
       "country_keyword_filter": true,
       "requires_ai": false
@@ -218,7 +458,7 @@
       "type": "rss",
       "url": "https://www.bernama.com/en/rssfeed.php",
       "lang": "en",
-      "category_hint": "policy_reg",
+      "category_hint": "politics",
       "priority": 4,
       "country_keyword_filter": false,
       "requires_ai": false
@@ -230,7 +470,7 @@
       "type": "rss",
       "url": "https://www.malaymail.com/feed/rss/money",
       "lang": "en",
-      "category_hint": "macro_market",
+      "category_hint": "economy",
       "priority": 4,
       "country_keyword_filter": false,
       "requires_ai": false
@@ -242,7 +482,7 @@
       "type": "rss",
       "url": "https://www.malaymail.com/feed/rss/malaysia",
       "lang": "en",
-      "category_hint": "political_gov",
+      "category_hint": "politics",
       "priority": 3,
       "country_keyword_filter": false,
       "requires_ai": false
@@ -254,7 +494,7 @@
       "type": "rss",
       "url": "https://www.freemalaysiatoday.com/category/category/business/feed/",
       "lang": "en",
-      "category_hint": "corp_credit",
+      "category_hint": "economy",
       "priority": 4,
       "country_keyword_filter": false,
       "requires_ai": false
@@ -266,9 +506,22 @@
       "type": "rss",
       "url": "https://www.freemalaysiatoday.com/category/category/nation/feed/",
       "lang": "en",
-      "category_hint": "political_gov",
+      "category_hint": "politics",
       "priority": 3,
       "country_keyword_filter": false,
+      "requires_ai": false
+    },
+    {
+      "id": "gnews_en_country_7dim",
+      "name": "马来西亚外交防务与社会生态动态",
+      "enabled": true,
+      "type": "google_news",
+      "query": "\"Malaysia\" (diplomacy OR defense OR military OR navy OR environment OR pollution OR UNESCO OR heritage OR education OR healthcare) when:1d",
+      "region": "en-US",
+      "lang": "en",
+      "category_hint": "mixed",
+      "priority": 4,
+      "country_keyword_filter": true,
       "requires_ai": false
     }
   ]

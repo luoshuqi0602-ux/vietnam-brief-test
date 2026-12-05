@@ -103,7 +103,7 @@ def render_csv(events: List[Dict[str, Any]]) -> str:
         ]
     )
     for ev in events:
-        cat = ev.get("category") if ev.get("category") in CATEGORIES else "macro_market"
+        cat = ev.get("category") if ev.get("category") in CATEGORIES else "economy"
         writer.writerow(
             [
                 str(ev.get("country_code") or c_code).upper(),
@@ -711,7 +711,7 @@ def render_html(
 
     payload = []
     for a in articles:
-        cat = a.get("category") if a.get("category") in CATEGORIES else "macro_market"
+        cat = a.get("category") if a.get("category") in CATEGORIES else "economy"
         local_img = (a.get("local_image") or "").strip()
         img_src = f"{link_prefix}{local_img}" if local_img else (a.get("image_url") or "")
         direct_url = (a.get("direct_url") or a.get("resolved_url") or a.get("url") or "").strip()
@@ -2148,7 +2148,7 @@ def render_html(
       </div>
       <div class="nav-controls">
         <button class="shock-toggle" id="shockOnlyBtn" type="button">⚡ 高冲击 ({high_shock_cnt})</button>
-        <input class="search-box" id="searchInput" type="search" placeholder="搜关税、央行、汇率…" aria-label="搜索简报" />
+        <input class="search-box" id="searchInput" type="search" placeholder="搜政治、经济、外交、防务、民生…" aria-label="搜索简报" />
         <div class="view-switch" role="group" aria-label="视图切换">
           <button class="view-btn active" data-view="grid" type="button">上图卡片</button>
           <button class="view-btn" data-view="split" type="button">左图列表</button>

@@ -3,9 +3,9 @@
   "site": {
     "code": "bn",
     "flag": "🇧🇳",
-    "title": "文莱金融实证政经简报",
-    "title_en": "BRUNEI EMPIRICAL FINANCE BRIEF",
-    "subtitle": "面向金融实证研究的文莱央行与货币局锚定、油气/石化出口、主权投资局 BIA 及经济多元化追踪",
+    "title": "文莱国别动态每日简报",
+    "title_en": "BRUNEI DAILY BRIEFING",
+    "subtitle": "覆盖政治、经济、文化、社会、生态、对外外交与军事七大维度的文莱每日精选动态",
     "country_zh": "文莱",
     "country_en": "Brunei",
     "currency": "BND",
@@ -24,36 +24,199 @@
     "max_items_per_run": 160
   },
   "filters": {
-    "extra_noise_keywords": ["royal wedding", "football league", "halal recipe", "travel vlog"],
+    "extra_noise_keywords": [
+      "royal wedding",
+      "football league",
+      "halal recipe",
+      "travel vlog"
+    ],
     "blocked_publishers": []
   },
   "empirical": {
     "country_keywords": [
-      "brunei", "bruneian", "bandar seri begawan", "muara", "pulau muara besar", "pmb", "belait",
-      "bnd", "brunei dollar", "bdcb", "brunei darussalam central bank", "mofe", "bia", "brunei investment agency",
-      "sultan", "hassanal bolkiah", "legislative council", "legco", "wawasan 2035",
-      "hengyi", "brunei shell", "bsp", "blng", "bibd", "baiduri", "darussalam assets", "sukuk", "bimp-eaga",
-      "文莱", "斯里巴加湾", "文莱元", "文莱央行", "恒逸石化", "大摩拉岛", "哈桑纳尔", "伊斯兰债"
+      "brunei",
+      "bruneian",
+      "bandar seri begawan",
+      "muara",
+      "pulau muara besar",
+      "pmb",
+      "belait",
+      "bnd",
+      "brunei dollar",
+      "bdcb",
+      "brunei darussalam central bank",
+      "mofe",
+      "bia",
+      "brunei investment agency",
+      "sultan",
+      "hassanal bolkiah",
+      "legislative council",
+      "legco",
+      "wawasan 2035",
+      "hengyi",
+      "brunei shell",
+      "bsp",
+      "blng",
+      "bibd",
+      "baiduri",
+      "darussalam assets",
+      "sukuk",
+      "bimp-eaga",
+      "文莱",
+      "斯里巴加湾",
+      "文莱元",
+      "文莱央行",
+      "恒逸石化",
+      "大摩拉岛",
+      "哈桑纳尔",
+      "伊斯兰债"
     ],
     "extra_category_keywords": {
-      "policy_reg": ["bdcb", "brunei darussalam central bank", "mofe", "sukuk", "islamic finance", "currency interchangeability", "fintech", "legco", "budget", "文莱央行", "伊斯兰金融"],
-      "political_gov": ["sultan", "hassanal bolkiah", "legco", "legislative council", "cabinet", "darussalam assets", "wawasan 2035", "苏丹", "立法会"],
-      "trade_fdi": ["hengyi", "pmb", "pulau muara besar", "lng", "blng", "petrochemical", "oil and gas", "muara port", "tariff", "fdi", "恒逸", "石化", "液化天然气"],
-      "macro_market": ["bnd", "gdp", "inflation", "oil", "gas", "imf", "amro", "adb", "fiscal", "surplus", "deficit", "文莱元", "财政预算"],
-      "corp_credit": ["bibd", "baiduri", "brunei shell", "hengyi", "bia", "darussalam assets", "sukuk", "bond", "bank", "伊斯兰银行"]
+      "politics": [
+        "bdcb",
+        "brunei darussalam central bank",
+        "mofe",
+        "sukuk",
+        "islamic finance",
+        "currency interchangeability",
+        "fintech",
+        "legco",
+        "budget",
+        "文莱央行",
+        "伊斯兰金融",
+        "sultan",
+        "hassanal bolkiah",
+        "legislative council",
+        "cabinet",
+        "darussalam assets",
+        "wawasan 2035",
+        "苏丹",
+        "立法会"
+      ],
+      "economy": [
+        "hengyi",
+        "pmb",
+        "pulau muara besar",
+        "lng",
+        "blng",
+        "petrochemical",
+        "oil and gas",
+        "muara port",
+        "tariff",
+        "fdi",
+        "恒逸",
+        "石化",
+        "液化天然气",
+        "bnd",
+        "gdp",
+        "inflation",
+        "oil",
+        "gas",
+        "imf",
+        "amro",
+        "adb",
+        "fiscal",
+        "surplus",
+        "deficit",
+        "文莱元",
+        "财政预算",
+        "bibd",
+        "baiduri",
+        "brunei shell",
+        "bia",
+        "darussalam assets",
+        "sukuk",
+        "bond",
+        "bank",
+        "伊斯兰银行"
+      ]
     },
     "entity_patterns": [
-      ["BDCB/文莱央行", ["bdcb", "central bank", "currency interchangeability", "文莱央行"]],
-      ["MOFE/财政预算", ["mofe", "ministry of finance", "budget", "legco", "sukuk", "财政"]],
-      ["恒逸石化/油气LNG", ["hengyi", "pmb", "brunei shell", "bsp", "blng", "lng", "oil", "petrochemical", "恒逸"]],
-      ["BIA/达鲁萨兰资产", ["bia", "brunei investment agency", "darussalam assets", "主权基金"]],
-      ["文莱苏丹/治理", ["sultan", "hassanal bolkiah", "wawasan 2035", "cabinet", "苏丹"]],
-      ["银行业(BIBD/Baiduri)", ["bibd", "baiduri", "islamic bank", "banking"]],
-      ["IMF/AMRO宏观评估", ["imf", "amro", "adb", "gdp", "inflation"]]
+      [
+        "BDCB/文莱央行",
+        [
+          "bdcb",
+          "central bank",
+          "currency interchangeability",
+          "文莱央行"
+        ]
+      ],
+      [
+        "MOFE/财政预算",
+        [
+          "mofe",
+          "ministry of finance",
+          "budget",
+          "legco",
+          "sukuk",
+          "财政"
+        ]
+      ],
+      [
+        "恒逸石化/油气LNG",
+        [
+          "hengyi",
+          "pmb",
+          "brunei shell",
+          "bsp",
+          "blng",
+          "lng",
+          "oil",
+          "petrochemical",
+          "恒逸"
+        ]
+      ],
+      [
+        "BIA/达鲁萨兰资产",
+        [
+          "bia",
+          "brunei investment agency",
+          "darussalam assets",
+          "主权基金"
+        ]
+      ],
+      [
+        "文莱苏丹/治理",
+        [
+          "sultan",
+          "hassanal bolkiah",
+          "wawasan 2035",
+          "cabinet",
+          "苏丹"
+        ]
+      ],
+      [
+        "银行业(BIBD/Baiduri)",
+        [
+          "bibd",
+          "baiduri",
+          "islamic bank",
+          "banking"
+        ]
+      ],
+      [
+        "IMF/AMRO宏观评估",
+        [
+          "imf",
+          "amro",
+          "adb",
+          "gdp",
+          "inflation"
+        ]
+      ]
     ],
     "glossary": "- Bandar Seri Begawan / Pulau Muara Besar (PMB): 斯里巴加湾市 / 大摩拉岛（恒逸石化产业基地）\n- Sultan Hassanal Bolkiah: 文莱苏丹哈桑纳尔·博尔基亚\n- BDCB (Brunei Darussalam Central Bank): 文莱达鲁萨兰中央银行\n- Currency Interchangeability Agreement (BND = SGD): 文莱元与新元 1:1 等值互换货币局制度\n- MOFE / LegCo: 文莱财政与经济部 / 立法委员会\n- BIA (Brunei Investment Agency) / Darussalam Assets: 文莱投资局（主权财富基金）/ 达鲁萨兰资产（国企控股平台）\n- Hengyi Industries / Brunei Shell (BSP) / BLNG: 恒逸文莱石化 / 文莱壳牌石油 / 文莱液化天然气\n- BIBD / Baiduri Bank / Sukuk: 文莱伊斯兰银行 / 佰都利银行 / 伊斯兰债券",
-    "stop_words": ["brunei", "bruneian", "darussalam", "文莱"],
-    "tier1_publishers": ["The Scoop Brunei", "Biz Brunei", "Borneo Bulletin"],
+    "stop_words": [
+      "brunei",
+      "bruneian",
+      "darussalam",
+      "文莱"
+    ],
+    "tier1_publishers": [
+      "The Scoop Brunei",
+      "Biz Brunei",
+      "Borneo Bulletin"
+    ],
     "prompt_scope_hints": "重点覆盖：文莱央行（BDCB）金融监管与伊斯兰债券（Sukuk）发行、文莱元/新元锚定制度、MOFE 财政预算与 IMF/AMRO 宏观评估、油气/LNG 及大摩拉岛恒逸石化二期等重大外资、主权基金 BIA/达鲁萨兰资产运作与银行信贷。"
   },
   "sources": [
@@ -64,7 +227,7 @@
       "type": "bing_news",
       "query": "Brunei (\"Central Bank\" OR BDCB OR \"Ministry of Finance\" OR MOFE OR \"Brunei Investment Agency\" OR \"Legislative Council\" OR sukuk)",
       "lang": "en",
-      "category_hint": "policy_reg",
+      "category_hint": "politics",
       "priority": 5,
       "country_keyword_filter": true,
       "requires_ai": false
@@ -76,7 +239,7 @@
       "type": "bing_news",
       "query": "Brunei (budget OR tax OR regulation OR \"Islamic finance\" OR sukuk OR fintech OR \"Wawasan 2035\" OR policy)",
       "lang": "en",
-      "category_hint": "policy_reg",
+      "category_hint": "politics",
       "priority": 5,
       "country_keyword_filter": true,
       "requires_ai": false
@@ -88,7 +251,7 @@
       "type": "bing_news",
       "query": "Brunei (Hengyi OR LNG OR \"oil and gas\" OR petrochemical OR FDI OR export OR tariff OR \"Muara Port\" OR trade)",
       "lang": "en",
-      "category_hint": "trade_fdi",
+      "category_hint": "economy",
       "priority": 5,
       "country_keyword_filter": true,
       "requires_ai": false
@@ -100,7 +263,7 @@
       "type": "bing_news",
       "query": "Brunei (GDP OR inflation OR economy OR IMF OR AMRO OR ADB OR fiscal OR deficit OR currency)",
       "lang": "en",
-      "category_hint": "macro_market",
+      "category_hint": "economy",
       "priority": 4,
       "country_keyword_filter": true,
       "requires_ai": false
@@ -112,7 +275,7 @@
       "type": "bing_news",
       "query": "Brunei (Sultan OR \"Legislative Council\" OR cabinet OR \"Darussalam Assets\" OR reform OR governance OR ASEAN)",
       "lang": "en",
-      "category_hint": "political_gov",
+      "category_hint": "politics",
       "priority": 4,
       "country_keyword_filter": true,
       "requires_ai": false
@@ -124,7 +287,7 @@
       "type": "bing_news",
       "query": "Brunei (BIBD OR Baiduri OR \"Brunei Shell\" OR Hengyi OR bank OR sukuk OR bond OR investment)",
       "lang": "en",
-      "category_hint": "corp_credit",
+      "category_hint": "economy",
       "priority": 4,
       "country_keyword_filter": true,
       "requires_ai": false
@@ -163,7 +326,7 @@
       "query": "Brunei (GDP OR BDCB OR IMF OR AMRO OR Hengyi OR LNG OR sukuk OR budget) when:1d",
       "region": "en-US",
       "lang": "en",
-      "category_hint": "macro_market",
+      "category_hint": "economy",
       "priority": 4,
       "country_keyword_filter": true,
       "requires_ai": false
@@ -188,7 +351,7 @@
       "type": "rss",
       "url": "https://thescoop.co/feed/",
       "lang": "en",
-      "category_hint": "policy_reg",
+      "category_hint": "politics",
       "priority": 5,
       "country_keyword_filter": false,
       "requires_ai": false
@@ -200,9 +363,22 @@
       "type": "rss",
       "url": "https://www.bizbrunei.com/feed/",
       "lang": "en",
-      "category_hint": "trade_fdi",
+      "category_hint": "economy",
       "priority": 5,
       "country_keyword_filter": false,
+      "requires_ai": false
+    },
+    {
+      "id": "gnews_en_country_7dim",
+      "name": "文莱外交防务与社会生态动态",
+      "enabled": true,
+      "type": "google_news",
+      "query": "\"Brunei\" (diplomacy OR defense OR military OR navy OR environment OR pollution OR UNESCO OR heritage OR education OR healthcare) when:1d",
+      "region": "en-US",
+      "lang": "en",
+      "category_hint": "mixed",
+      "priority": 4,
+      "country_keyword_filter": true,
       "requires_ai": false
     }
   ]
