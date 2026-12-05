@@ -1,19 +1,19 @@
 # 越南金融实证政经简报 (2026-12-05)
-> 更新时间：2026-12-05 16:14 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 1 条）
+> 更新时间：2026-12-05 17:06 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 1 条）
 
 ## 1. 制度改革与金融监管（5 条）
 
-1. **越南国会主席主持2026年集体和个人质量评估会议**
+1. **越南国会通过处理逾期营业执照费用和罚款的特别政策**
+   - 越南国会通过决议，针对逾期营业执照费用和罚款制定特别政策，旨在减轻纳税人的困难。
+   - 来源：Vietnam.vn（12-05 13:11） | 情绪：偏多 | 主体：越南国会 | [原文](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNZ1Rha2VCN2c1cE1BMEhIaTB2RkVlX3drLXBIb2k3Nlpzcm1nd09CcUp5Q21SaThPa0N5dWNwcGV2QU9TcWFqM2prQUplbTlDemlFamgwRUhacVpxM0dDQ2tXcGhtdVI3NE0wcmRXN0pxVXNFdlJEb1FlelpENzNldGpWcjRnRlBSbG1sWTBXZDlGRVk1VDQwN3BMaTdGaGRZSzhXbjdrd0RMYS1uQlROb0xObWllT0Z0SFdFNTQ5QW14LXE2eDlLcTZFa0VlX3ZpTlBsalZqQS1GOVplbXlEenJ2d19tZw?oc=5)
+
+2. **越南国会主席主持2026年集体和个人质量评估会议**
    - 越南国会主席Tran Thanh Man主持会议，评估和分类2026年集体和个人的质量。
    - 来源：Vietnam.vn（12-05 14:23） | 情绪：中性 | 主体：Tran Thanh Man / 越南国会 | [原文](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPenBNQ2NEb09GenRyRDVCTVRXSFlkOURuZENqc29mMllUa2VFeXlQVHF3TDM0bU5nUkhLRXVja2J2Zzl3QVVsbGQ4eEhvRlNfSFJoSlI3N3RFNVAzWXhmVjY1UERfSVlTdHYzT1p2a1Z2d0llVklNS2VYVVhSNmZTSjV0d2UydFRNRGpENE9BNUswS2J5ZkQ3YUJpbUZoM2RQZ1ctQjJJRHdJTDdadTRHYmlyZWJwOVVmbVQ0NDFPem42Vzluc2tGTUM2Ui1qWFNvaEk3X1hn?oc=5)
 
-2. **本村水电站推进数字化转型**
+3. **本村水电站推进数字化转型**
    - 本村水电站将推进数据数字化、技术改进和人工智能应用，以提高管理和运营效率。
    - 来源：VietnamNet 财经（12-05 09:00） | 情绪：偏多 | 主体：本村水电站 / 越南 | [原文](https://vietnamnet.vn/thuy-dien-ban-ve-day-manh-chuyen-doi-so-ung-dung-ai-trong-van-hanh-2581949.html)
-
-3. **越南国会主席陈青敏将主持创新立法思维论坛**
-   - 越南国会主席陈青敏将主持关于创新立法思维的论坛。
-   - 来源：越南人民报网（12-05 03:06） | 情绪：中性 | 主体：越南国会主席 / 陈青敏 / 创新立法思维论坛 | [原文](https://news.google.com/rss/articles/CBMiWEFVX3lxTE93dE5IdUxvVmJWcUZtcHd6LUcwLTNtbER2dDZ5XzNlNU1DRUdrZmszWkpJNi1paExNdzRxYUp5RzZsOTd5Z1YzVUhkcUxMa3pmbWVMMk1ZN2U?oc=5)
 
 4. **越南与乌拉圭加强多领域合作**
    - 越南副总统 Vo Thi Anh Xuan 与乌拉圭副总统 Carolina Cosse 举行会谈，并访问了乌拉圭共产党及共和国大学。
@@ -51,21 +51,21 @@
    - 英伟达股价在听证会后下跌近8%，市值蒸发数十亿美元，CEO Jensen Huang的个人财富也减少了约10亿美元。
    - 来源：Dan Tri 财经（12-05 12:17） | 情绪：偏空 | 主体：英伟达 / Jensen Huang | [原文](https://dantri.com.vn/kinh-doanh/ceo-nvidia-mat-10-ty-usd-sau-138-lan-noi-khong-nho-tai-phien-dieu-tran-20261205082546862.htm)
 
-2. **比特币价格下跌近70%**
+2. **中国为何大幅增加进口越南农产品？——大米、咖啡和水果出口至中国大幅增长**
+   - 中国为何大幅增加进口越南农产品？——大米、咖啡和水果出口至中国大幅增长，具体细节与最新进展请查阅原文报道。
+   - 来源：VnExpress 越文财经（12-05 16:34） | 情绪：偏多 | 主体：越南 / 中国 / 农产品出口 | [原文](https://vnexpress.net/vi-sao-trung-quoc-tang-manh-nhap-nong-san-viet-5152408.html)
+
+3. **比特币价格下跌近70%**
    - 比特币价格下跌近70%，具体细节与最新进展请查阅原文报道。
    - 来源：VnExpress 越文财经（12-05 11:12） | 情绪：偏空 | 主体：比特币 | [原文](https://vnexpress.net/bitcoin-mat-gan-70-gia-tri-tu-dinh-lich-su-5152634.html)
 
-3. **越南可能从2027年下半年开始降低利率**
+4. **越南可能从2027年下半年开始降低利率**
    - VinaCapital经济学家Michael Kokalari认为，银行系统流动性紧张已达到顶峰，越南利率将从2027年下半年开始下降。高利率吸引个人存款，影响房地产市场。
    - 来源：VietnamNet 财经（12-05 10:12） | 情绪：中性 | 主体：VinaCapital / Michael Kokalari / 越南 | [原文](https://vietnamnet.vn/lai-suat-co-the-ha-nhiet-tu-giua-nam-2027-2581451.html)
 
-4. **黄金价格下跌35%，距离5000美元还有多远？**
+5. **黄金价格下跌35%，距离5000美元还有多远？**
    - 黄金价格下跌35%，距离5000美元还有多远？，具体细节与最新进展请查阅原文报道。
    - 来源：Dan Tri 财经（12-05 09:00） | 情绪：偏空 | 主体：黄金 / 国际市场 | [原文](https://dantri.com.vn/kinh-doanh/vang-mat-35-tu-dinh-duong-ve-moc-5000-usd-con-bao-xa-20261204183054073.htm)
-
-5. **河内地铁建设资金来源**
-   - 河内计划通过发行债券和土地开发等方式筹集地铁建设资金，总金额超过121.6万亿越南盾。
-   - 来源：VnExpress 越文财经（12-05 07:00） | 情绪：中性 | 主体：河内 / 地铁建设 / 债券发行 | [原文](https://vnexpress.net/ha-noi-tinh-lay-von-tu-dau-de-phat-trien-mang-luoi-metro-5150543.html)
 
 ## 4. 政治人事、反腐与治理（5 条）
 
