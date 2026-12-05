@@ -1,5 +1,5 @@
 # 越南金融实证政经简报 (2026-12-05)
-> 更新时间：2026-12-05 14:45 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 1 条）
+> 更新时间：2026-12-05 16:14 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 1 条）
 
 ## 1. 制度改革与金融监管（5 条）
 
@@ -73,17 +73,17 @@
    - 河内进行反腐败及资产收入控制新规定培训，加强反腐力度。
    - 来源：Vietnam.vn（12-05 00:38） | 情绪：偏多 | 主体：河内 / 反腐败 / 资产收入控制 | [原文](https://news.google.com/rss/articles/CBMirwFBVV95cUxPVGxLcXQzd2FPeDZJNWVmTjZRX3RId3VRcDBXLWtTeGFuUXRaZ3NyWDVNVXZyNDFFRmNPbWN2OTd6QlVrS0JfTUpqVW5SM3JlaUxUWUV3dUdENjFtM01uYTNHYkt5YzBybE1zQTdBbkNiYUxJY1NZUG1xZ0VrTV80T2x1NzVKeW8xUUFvcWczSC1udG85UWxQREpjM0Q3M0lkR3NwbWstc3BJOEdBbk5J?oc=5)
 
-2. **苏林主席邀请世界科学家合作**
-   - 苏林主席邀请世界科学家与越南合作，强调科研成果应惠及民生。
-   - 来源：Vietnam.vn（12-05 12:01） | 情绪：偏多 | 主体：苏林 / 越南 | [原文](https://news.google.com/rss/articles/CBMirwFBVV95cUxPam50QkNSVDFPWldaWVJXV2Zoa1djcU52X2w3YnZBM0RvRnJ2V0hiaTR1Qm9HU2pXOVpaRmxBSEw5SkxSdUFsUUlOZ1h4TkFBeU41eGcxZU5iRkJHMVZiQzhxTGFIazZfVTk5OWJqNVV4RTl3V1dKQVl1T1VkX1YzWDdWcndFVEJXdU9rc2p0dm5BSFBhZlVKWDFjamMwNGZ0MTJnNXllMDlYeWlkMVNB?oc=5)
+2. **越南国防部长主持国际防务展总预演**
+   - 越南国防部长和多位高级将领主持国际防务展的总预演，确保活动顺利进行。
+   - 来源：VietnamNet 政治（12-05 16:04） | 情绪：中性 | 主体：越南国防部长 / Phan Văn Giang / Tô Lâm | [原文](https://vietnamnet.vn/dai-tuong-phan-van-giang-chu-tri-tong-duyet-trien-lam-quoc-phong-2582197.html)
 
 3. **苏林主席强调科学惠及民生**
    - 苏林主席在颁奖典礼上强调科学成果应惠及民生，越南将科学技术和创新作为实现发展目标的动力。
    - 来源：越南政府新闻网（12-05 11:42） | 情绪：偏多 | 主体：苏林 / 越南 | [原文](https://cn.baochinhphu.vn/%E8%B6%8A%E5%85%B1%E4%B8%AD%E5%A4%AE%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E8%8B%8F%E6%9E%97%E7%A7%91%E5%AD%A6%E6%88%90%E5%B0%B1%E5%94%AF%E6%9C%89%E6%83%A0%E5%8F%8A%E6%B0%91%E7%94%9F%E6%94%B9%E5%96%84%E7%94%9F%E6%B4%BB%E6%89%8D%E7%AE%97%E7%9C%9F%E6%AD%A3%E5%9C%86%E6%BB%A1-116261205104222602.htm)
 
-4. **苏林总书记视察Sun Group的‘APEC心脏’项目**
-   - 苏林总书记近期视察了Sun Group的‘APEC心脏’项目，并对该项目的进展表示赞赏。
-   - 来源：Vietnam.vn（12-05 03:25） | 情绪：偏多 | 主体：苏林 / Sun Group / APEC心脏项目 | [原文](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdEgzVnlYaEMzR3h5Q3VTbVQwdVMtVnFCaGV3UlhCejAwM0d5SXUtNkZhY1EyTTE1SGVHd1Nvam5wbFlBT2hXTHJQeXRxLXNPZE1DYUVpX25raURhQ29GSU9qVjFzdV9BNjJXbjZKZ0RHVFMwMm5HLWVudEl1XzJ4SHc2M2dlQ1dPWTBjeTJ0NzhxaXh5OUpMTHdBTjhOVW5ab1R6RzhITUhDdGk3cTlrZXdZcnlaemxzOTVtTGg0V3ZRbVprUlhlbGRSM0JyNEd3V0JfS09BNW1jRWRXSGhKQzhMMWJfX1hudkxF?oc=5)
+4. **越南中央政治局发布关于纪念活动和表彰仪式的新指示**
+   - 越南中央政治局发布新指示，要求在新的发展阶段，进一步改进和提高纪念活动和表彰仪式的质量和效果。
+   - 来源：VietnamNet 政治（12-05 15:04） | 情绪：中性 | 主体：越南中央政治局 / Tô Lâm | [原文](https://vietnamnet.vn/xay-cong-trinh-tuong-niem-quy-mo-lon-phai-bao-cao-bo-chinh-tri-2582186.html)
 
 5. **干部管理需与调整能力较弱的干部挂钩，鼓励辞职**
    - 专家建议对不胜任岗位要求的干部进行岗位调整或辞退，不能因已任命就继续留任不合适的人。
@@ -91,18 +91,18 @@
 
 ## 5. 公司信用、银行坏账与治理（4 条）
 
-1. **越南可再生能源企业面临债务压力**
+1. **越南亿万富豪今年已额外筹集56亿美元国际资本**
+   - 越南亿万富豪自年初以来已额外筹集56亿美元国际资本，主要用于中长期经济增长和扩大信贷。
+   - 来源：Vietnam.vn（12-05 14:46） | 情绪：偏多 | 主体：Novaland / Vingroup / FPT | [原文](https://news.google.com/rss/articles/CBMimAFBVV95cUxOdS1lR1d4OXNlOUNVci1jNWxLd2Z4Z3B6LUpDYlVxQzdsUnl4WFdfOUFrbkQxQVZ6MVJTTU5XR3I2azlhN1lmSVhtUVFqemhVa1IxSi1TOV9ZZmx1dnVVVjQ1dzZaY3ZkWVJBS1JFYklGNjdiNFhlUlFaM0pjX2tYdGNWY2J0WFVpU0I5cks1OGs2NGZkT3FiOA?oc=5)
+
+2. **越南银行系统吸引大量国际资本**
+   - 越南银行系统吸引大量国际资本，具体细节与最新进展请查阅原文报道。
+   - 来源：Dan Tri 财经（12-05 14:20） | 情绪：偏多 | 主体：VPBank / Ngô Chí Dũng | [原文](https://dantri.com.vn/kinh-doanh/cac-ty-phu-viet-nam-huy-dong-them-56-ty-usd-von-quoc-te-tu-dau-nam-20261205124344051.htm)
+
+3. **越南可再生能源企业面临债务压力**
    - 越南可再生能源企业正面临日益增加的债务压力。
    - 来源：Báo VietNamNet（12-05 06:06） | 情绪：偏空 | 主体：可再生能源企业 / 债务压力 | [原文](https://news.google.com/rss/articles/CBMipwFBVV95cUxPN25vYzZPR2FTaEtPUFFJNU0zbU9HVEZIYi1FNXpTMGRVV0daeUFGYWZzeG84WjcwLXBTMXBleUt0Si1uSFJaMGo3RWN1V3BwQklwZjNyLXhmMjlKeFR2dkZDS01iTGd4NkNPaURtemEyUDdiN3R0alllV21OaHJsbVlHM2k4OTc4WEwwQkI5ME4xY192VGJSYVZxZURWTDl5bDBmUXlaMA?oc=5)
 
-2. **CIMB OCTO Preferred信用卡荣获2026年度最佳旅游信用卡**
-   - CIMB OCTO Preferred信用卡因其高达20%的返现政策、国际交易免手续费及多项消费管理便利功能，荣获Global Banking & Finance颁发的2026年度越南最佳旅游信用卡奖项。
-   - 来源：VietnamNet 财经（12-05 12:45） | 情绪：偏多 | 主体：CIMB / OCTO Preferred / Global Banking & Finance | [原文](https://vietnamnet.vn/the-cua-cimb-duoc-vinh-danh-the-tin-dung-du-lich-xuat-sac-2026-2582166.html)
-
-3. **越南钢铁大亨之子被任命为Hoa Phat子公司CEO**
+4. **越南钢铁大亨之子被任命为Hoa Phat子公司CEO**
    - Hoa Phat Materials任命Tran Minh为公司CEO，这是他首次在Hoa Phat集团生态系统中担任重要职务。Hoa Phat是越南最大的钢铁公司，其创始人Tran Dinh Long位列越南富豪榜第五位。
    - 来源：VnExpress 财经（12-05 07:44） | 情绪：中性 | 主体：Hoa Phat / Tran Dinh Long / Tran Minh | [原文](https://e.vnexpress.net/news/business/companies/steel-billionaire-tran-dinh-long-s-son-named-ceo-of-hoa-phat-subsidiary-5152463.html)
-
-4. **农业银行拍卖Winny越南公司贷款**
-   - 农业银行拍卖Winny越南公司贷款，具体细节与最新进展请查阅原文报道。
-   - 来源：VietnamNet 财经（12-05 07:33） | 情绪：中性 | 主体：Agribank / Winny越南公司 / 贷款 | [原文](https://vietnamnet.vn/ngan-hang-rao-ban-khoan-no-cua-winny-viet-nam-2581074.html)
