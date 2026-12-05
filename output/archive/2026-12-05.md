@@ -1,15 +1,15 @@
 # 越南金融实证政经简报 (2026-12-05)
-> 更新时间：2026-12-05 17:06 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 1 条）
+> 更新时间：2026-12-05 21:04 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 1 条）
 
 ## 1. 制度改革与金融监管（5 条）
 
-1. **越南国会通过处理逾期营业执照费用和罚款的特别政策**
+1. **越南计划限制国际学校课程**
+   - 越南教育部提议限制国际课程仅限高中阶段，引起家长和教育者的讨论。
+   - 来源：SGGP English Edition（12-05 01:12） | 情绪：中性 | 主体：教育部 / 国际课程 | [原文](https://en.sggp.org.vn/vietnam-plans-curbs-on-international-school-curricula-post131466.html)
+
+2. **越南国会通过处理逾期营业执照费用和罚款的特别政策**
    - 越南国会通过决议，针对逾期营业执照费用和罚款制定特别政策，旨在减轻纳税人的困难。
    - 来源：Vietnam.vn（12-05 13:11） | 情绪：偏多 | 主体：越南国会 | [原文](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNZ1Rha2VCN2c1cE1BMEhIaTB2RkVlX3drLXBIb2k3Nlpzcm1nd09CcUp5Q21SaThPa0N5dWNwcGV2QU9TcWFqM2prQUplbTlDemlFamgwRUhacVpxM0dDQ2tXcGhtdVI3NE0wcmRXN0pxVXNFdlJEb1FlelpENzNldGpWcjRnRlBSbG1sWTBXZDlGRVk1VDQwN3BMaTdGaGRZSzhXbjdrd0RMYS1uQlROb0xObWllT0Z0SFdFNTQ5QW14LXE2eDlLcTZFa0VlX3ZpTlBsalZqQS1GOVplbXlEenJ2d19tZw?oc=5)
-
-2. **越南国会主席主持2026年集体和个人质量评估会议**
-   - 越南国会主席Tran Thanh Man主持会议，评估和分类2026年集体和个人的质量。
-   - 来源：Vietnam.vn（12-05 14:23） | 情绪：中性 | 主体：Tran Thanh Man / 越南国会 | [原文](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPenBNQ2NEb09GenRyRDVCTVRXSFlkOURuZENqc29mMllUa2VFeXlQVHF3TDM0bU5nUkhLRXVja2J2Zzl3QVVsbGQ4eEhvRlNfSFJoSlI3N3RFNVAzWXhmVjY1UERfSVlTdHYzT1p2a1Z2d0llVklNS2VYVVhSNmZTSjV0d2UydFRNRGpENE9BNUswS2J5ZkQ3YUJpbUZoM2RQZ1ctQjJJRHdJTDdadTRHYmlyZWJwOVVmbVQ0NDFPem42Vzluc2tGTUM2Ui1qWFNvaEk3X1hn?oc=5)
 
 3. **本村水电站推进数字化转型**
    - 本村水电站将推进数据数字化、技术改进和人工智能应用，以提高管理和运营效率。
@@ -25,17 +25,17 @@
 
 ## 2. 国际贸易、关税与供应链（5 条）
 
-1. **2022年越南胡志明市吸引超过205亿美元外资**
+1. **2026越南-美国贸易论坛：促进平衡可持续贸易合作**
+   - 越南和美国将通过贸易论坛促进双方的平衡和可持续贸易合作。
+   - 来源：Vietnam.vn（12-05 20:42） | 情绪：偏多 | 主体：越南 / 美国 / 贸易论坛 | [原文](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOX3BDWkdyaUtQZlhtSUNqN21IYmptdjdxVlNwNzFRcU9neG9yVnI3cnR1UDFwZjFZTldndjlpcEtDMGlRSjBRaHlFUlVra2h1QmZMVUYtZTdlRmQxaThBbldtN0x5NmZDWXAwS200OUVwT3lWZ0JXMjl4VXBJdm5yYjFFX1Z0UVVXSkhELXVyekYyNnBramE2a0ZkUE5fTTlWMWE1cXEzYXpmMzRZRzhzSW03YzZFSzUyVGVwUmo0ZVd5Wkk?oc=5)
+
+2. **2022年越南胡志明市吸引超过205亿美元外资**
    - 相关年前相关个月，胡志明市吸引外资总额超过相关亿美元，同比增长相关。
    - 来源：Dan Tri 财经（12-05 13:42） | 情绪：偏多 | 主体：胡志明市 / 外资 | [原文](https://dantri.com.vn/kinh-doanh/hon-205-ty-usd-von-fdi-do-vao-tphcm-dan-dau-ca-nuoc-ve-von-dang-ky-moi-20261205095905924.htm)
 
-2. **越南与美国贸易保持增长势头**
-   - 越南与美国之间的贸易继续保持增长势头，双方正在努力维持并扩大双边贸易关系。
-   - 来源：Vietnam.vn（12-05 12:43） | 情绪：偏多 | 主体：越南 / 美国 | [原文](https://news.google.com/rss/articles/CBMicEFVX3lxTE5kWTJ3V2JfMmlKYjhpclVwQTZ1VGEtXzBBNDdnSzFzQ1ZiYm5LZ1RYTmVmX1VnRmhITnE4ejNDRm1zQ01KRVVLbFdHY2lnNGFOcmdpdEVLTUxXaWI1d0lMOVhPb2NsM1pRaElkS21zcW8?oc=5)
-
-3. **越南半导体收入预计2026年超230亿美元**
-   - 越南半导体行业预计在2026年实现超过230亿美元的收入。
-   - 来源：Báo VietNamNet（12-05 09:27） | 情绪：偏多 | 主体：越南 | [原文](https://news.google.com/rss/articles/CBMisgFBVV95cUxOci1ZUHRjYm9sdU05RV9NUVhUQVg3Wjk2NFU2UVNXVmpwTVlUVTk0MlRzT1gyLTdiRzhCbzRiSDVuTVVKVlVJZWtfQ29Dc3JRTjBzRl90VnVuUXVvZGxSUVNZZ0JGNUxOWVNWUnhzOG9TNmF2d2hRSDRIX3UwNFI5VUQ3RFdsTXVDYWNxYy1KVDRYZXV5ZDJ6RUxPUHpFZTdubjFKdUR5WmIxcFAtR3dDLUZn?oc=5)
+3. **越南中部 Khanh Hoa 省 LNG 储存项目提议**
+   - 越南 GS Holding 和俄罗斯 Inter RAO 提议在 Khanh Hoa 省建设 LNG 储存设施，省政府已初步批准。
+   - 来源：The Investor（12-05 09:56） | 情绪：偏多 | 主体：GS Holding / Inter RAO / Khanh Hoa 省 | [原文](https://theinvestor.vn/gs-holding-russias-inter-rao-eye-lng-storage-project-in-central-vietnam-d20594.html)
 
 4. **SpaceX计划在越南建立星链设备生产中心**
    - SpaceX计划将越南打造为星链设备生产中心，副董事长Ryan Goodnight表示，越南将作为区域和全球的生产中心。越南政府支持SpaceX扩大在越南的投资和生产活动。
@@ -51,13 +51,13 @@
    - 英伟达股价在听证会后下跌近8%，市值蒸发数十亿美元，CEO Jensen Huang的个人财富也减少了约10亿美元。
    - 来源：Dan Tri 财经（12-05 12:17） | 情绪：偏空 | 主体：英伟达 / Jensen Huang | [原文](https://dantri.com.vn/kinh-doanh/ceo-nvidia-mat-10-ty-usd-sau-138-lan-noi-khong-nho-tai-phien-dieu-tran-20261205082546862.htm)
 
-2. **中国为何大幅增加进口越南农产品？——大米、咖啡和水果出口至中国大幅增长**
+2. **比特币跌破4.2万美元，从历史高点蒸发近70%**
+   - 比特币价格在12月5日跌破5万美元的心理支撑位，24小时内跌幅近20%，从历史高点12.62万美元跌至当前水平，跌幅达67%。
+   - 来源：Dan Tri 财经（12-05 16:49） | 情绪：偏空 | 主体：比特币 / 市场 | [原文](https://dantri.com.vn/kinh-doanh/bitcoin-thung-moc-42000-usd-boc-hoi-gan-70-tu-dinh-lich-su-20261205140842656.htm)
+
+3. **中国为何大幅增加进口越南农产品？——大米、咖啡和水果出口至中国大幅增长**
    - 中国为何大幅增加进口越南农产品？——大米、咖啡和水果出口至中国大幅增长，具体细节与最新进展请查阅原文报道。
    - 来源：VnExpress 越文财经（12-05 16:34） | 情绪：偏多 | 主体：越南 / 中国 / 农产品出口 | [原文](https://vnexpress.net/vi-sao-trung-quoc-tang-manh-nhap-nong-san-viet-5152408.html)
-
-3. **比特币价格下跌近70%**
-   - 比特币价格下跌近70%，具体细节与最新进展请查阅原文报道。
-   - 来源：VnExpress 越文财经（12-05 11:12） | 情绪：偏空 | 主体：比特币 | [原文](https://vnexpress.net/bitcoin-mat-gan-70-gia-tri-tu-dinh-lich-su-5152634.html)
 
 4. **越南可能从2027年下半年开始降低利率**
    - VinaCapital经济学家Michael Kokalari认为，银行系统流动性紧张已达到顶峰，越南利率将从2027年下半年开始下降。高利率吸引个人存款，影响房地产市场。
