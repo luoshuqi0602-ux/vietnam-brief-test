@@ -264,13 +264,18 @@
 
     .ib-grid {
       display: grid;
-      grid-template-columns: 56.5fr 43.5fr;
+      grid-template-columns: 54.5fr 45.5fr;
       gap: 3.8mm;
       align-items: start;
       min-height: 0;
     }
 
     .col-main {
+      background: var(--surface);
+      border: 0.6pt solid var(--slate-border);
+      border-top: 2pt solid var(--crimson);
+      border-radius: 0 0 3.5pt 3.5pt;
+      padding: calc(5pt * var(--fit)) calc(6.8pt * var(--fit));
       display: flex;
       flex-direction: column;
       min-width: 0;
@@ -287,140 +292,32 @@
       min-width: 0;
     }
 
-    .side-title-bar {
+    .col-title-bar {
       display: flex;
       align-items: baseline;
       justify-content: space-between;
       padding-bottom: calc(3pt * var(--fit));
-      margin-bottom: calc(4pt * var(--fit));
+      margin-bottom: calc(4.5pt * var(--fit));
       border-bottom: 0.8pt solid #CBD5E1;
     }
 
-    .side-kicker {
+    .main-title-bar {
+      border-bottom-color: #E2D5C3;
+    }
+
+    .col-kicker {
       font-size: calc(5.8pt * var(--fit));
       font-weight: 700;
       letter-spacing: 0.12em;
       color: var(--navy);
     }
 
-    .side-zh {
+    .main-kicker { color: var(--crimson); }
+
+    .col-zh {
       font-size: calc(6.4pt * var(--fit));
       font-weight: 700;
       color: var(--ink-muted);
-    }
-
-    /* ---- 头版焦点盒 (TOP CALL + 实景图) ---- */
-    .lead-card {
-      background: linear-gradient(135deg, #FBF8F1 0%, #F4EDE0 100%);
-      border: 0.7pt solid #DECFA8;
-      border-left: 3pt solid var(--crimson);
-      border-radius: 3pt;
-      padding: calc(5.5pt * var(--fit)) calc(7pt * var(--fit));
-      margin-bottom: calc(5.5pt * var(--fit));
-    }
-
-    .lead-head {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 4pt;
-      margin-bottom: calc(3.5pt * var(--fit));
-      font-size: calc(6.1pt * var(--fit));
-      color: var(--ink-muted);
-    }
-
-    .lead-head-l {
-      display: inline-flex;
-      align-items: center;
-      gap: 3.5pt;
-      min-width: 0;
-      overflow: hidden;
-      text-overflow: ellipsis;
-      white-space: nowrap;
-    }
-
-    .top-call-pill {
-      background: var(--crimson);
-      color: #FFFFFF;
-      font-size: calc(5.7pt * var(--fit));
-      font-weight: 700;
-      letter-spacing: 0.05em;
-      padding: 1pt 4.5pt;
-      border-radius: 2pt;
-      flex-shrink: 0;
-    }
-
-    .lead-cat { font-weight: 700; color: var(--ink); }
-
-    .lead-inner {
-      display: block;
-    }
-
-    .lead-inner.has-photo {
-      display: grid;
-      grid-template-columns: calc(var(--lead-img-w) * var(--fit)) minmax(0, 1fr);
-      gap: calc(6.5pt * var(--fit));
-      align-items: start;
-    }
-
-    .lead-photo {
-      width: 100%;
-      height: calc(var(--lead-img-h) * var(--fit));
-      border-radius: 2.5pt;
-      overflow: hidden;
-      border: 0.6pt solid rgba(15, 34, 61, 0.16);
-      background: #E7E0D2;
-    }
-
-    .lead-photo img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
-
-    .lead-copy { min-width: 0; }
-
-    .lead-title {
-      margin: 0 0 calc(2.5pt * var(--fit));
-      font-family: var(--font-serif);
-      font-size: calc(var(--fs-lead-title) * var(--fit));
-      font-weight: 700;
-      line-height: 1.28;
-      color: var(--navy);
-    }
-
-    .lead-sum {
-      margin: 0;
-      font-size: calc(var(--fs-lead-sum) * var(--fit));
-      line-height: 1.42;
-      color: var(--ink-body);
-    }
-
-    .lead-points {
-      margin: calc(4.5pt * var(--fit)) 0 0;
-      padding: calc(4pt * var(--fit)) 0 0 11pt;
-      border-top: 0.5pt dashed #DECFA8;
-      font-size: calc(var(--fs-sum) * var(--fit));
-      line-height: 1.45;
-      color: var(--ink-body);
-    }
-
-    .lead-points li { margin-bottom: 2pt; }
-
-    .lead-ents {
-      margin-top: calc(4pt * var(--fit));
-      display: flex;
-      flex-wrap: wrap;
-      gap: 4pt;
-    }
-
-    .ent-pill {
-      font-size: calc(6.3pt * var(--fit));
-      color: var(--navy-mid);
-      background: rgba(15, 34, 61, 0.07);
-      padding: 0.5pt 4pt;
-      border-radius: 2pt;
     }
 
     /* ---- 栏目色带 (Section Ribbon) ---- */
@@ -628,66 +525,54 @@
 
     /* ---- 密度档位：确保 1–24 条均保留完整摘要并呈现最佳印刷比例 ---- */
     .tier-spacious {
-      --lead-img-w: 44mm;
-      --lead-img-h: 29mm;
-      --fs-lead-title: 11.4pt;
-      --fs-lead-sum: 8.8pt;
       --fs-sec: 8.6pt;
       --fs-sec-en: 5.8pt;
-      --grp-mb: 8pt;
+      --grp-mb: 8.5pt;
       --num-w: 17pt;
       --col-gap: 5pt;
-      --pad-y: 6.5pt;
-      --fs-num: 10.5pt;
+      --pad-y: 7pt;
+      --fs-num: 10.8pt;
       --fs-meta: 7pt;
       --mb-meta: 2pt;
-      --fs-title: 10pt;
-      --lh-title: 1.34;
+      --fs-title: 10.2pt;
+      --lh-title: 1.35;
       --mb-title: 2.5pt;
-      --fs-sum: 8.4pt;
-      --lh-sum: 1.5;
+      --fs-sum: 8.5pt;
+      --lh-sum: 1.52;
     }
 
     .tier-medium {
-      --lead-img-w: 38mm;
-      --lead-img-h: 25mm;
-      --fs-lead-title: 10pt;
-      --fs-lead-sum: 7.7pt;
       --fs-sec: 7.9pt;
       --fs-sec-en: 5.4pt;
       --grp-mb: 5.5pt;
       --num-w: 14pt;
       --col-gap: 4pt;
-      --pad-y: 4pt;
-      --fs-num: 9pt;
+      --pad-y: 4.4pt;
+      --fs-num: 9.2pt;
       --fs-meta: 6.2pt;
       --mb-meta: 1.2pt;
-      --fs-title: 8.6pt;
+      --fs-title: 8.7pt;
       --lh-title: 1.3;
-      --mb-title: 1.6pt;
-      --fs-sum: 7.3pt;
-      --lh-sum: 1.4;
+      --mb-title: 1.8pt;
+      --fs-sum: 7.4pt;
+      --lh-sum: 1.42;
     }
 
     .tier-dense {
-      --lead-img-w: 33mm;
-      --lead-img-h: 22mm;
-      --fs-lead-title: 9.1pt;
-      --fs-lead-sum: 6.9pt;
-      --fs-sec: 7.3pt;
-      --fs-sec-en: 5pt;
-      --grp-mb: 4pt;
-      --num-w: 12.5pt;
-      --col-gap: 3.2pt;
-      --pad-y: 2.4pt;
-      --fs-num: 8pt;
-      --fs-meta: 5.8pt;
-      --mb-meta: 0.8pt;
-      --fs-title: 7.8pt;
-      --lh-title: 1.24;
-      --mb-title: 1pt;
-      --fs-sum: 6.6pt;
-      --lh-sum: 1.32;
+      --fs-sec: 7.5pt;
+      --fs-sec-en: 5.1pt;
+      --grp-mb: 4.5pt;
+      --num-w: 13pt;
+      --col-gap: 3.4pt;
+      --pad-y: 2.9pt;
+      --fs-num: 8.2pt;
+      --fs-meta: 5.9pt;
+      --mb-meta: 0.9pt;
+      --fs-title: 8.1pt;
+      --lh-title: 1.26;
+      --mb-title: 1.2pt;
+      --fs-sum: 6.8pt;
+      --lh-sum: 1.34;
     }
 
     .tight-clamp .entry-title {
@@ -764,7 +649,7 @@
         <p class="bn-sub">面向金融实证研究的政策冲击、政治治理、贸易关税与市场摩擦追踪</p>
       </div>
       <div class="bn-right">
-        <div class="bn-date">2026年12月5日 星期六 · 21:04 (UTC+8)</div>
+        <div class="bn-date">2026年12月5日 星期六 · 21:41 (UTC+8)</div>
         <div class="bn-meta">
           <span>ISSUE 20261205</span>
           <span>·</span>
@@ -775,15 +660,15 @@
     </header>
     <div class="ib-banner-accent"></div>
 
-    <section class="kpi-grid"><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">USD / VND</span><span class="kpi-sub">VCB 卖出</span></div><div class="kpi-val-row"><span class="kpi-val">26,280.00</span><span class="kpi-chg down">-0.27%</span></div></div><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">CNY / VND</span><span class="kpi-sub">VCB 卖出</span></div><div class="kpi-val-row"><span class="kpi-val">3,974.10</span><span class="kpi-chg down">-0.42%</span></div></div><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">EUR / VND</span><span class="kpi-sub">VCB 卖出</span></div><div class="kpi-val-row"><span class="kpi-val">28,906.45</span><span class="kpi-chg down">-0.34%</span></div></div><div class="kpi-card kpi-pulse"><div class="kpi-top"><span class="kpi-lbl pulse-lbl">RESEARCH PULSE</span><span class="kpi-sub">精选 <strong>24</strong> · <span class="hl">◆1</span></span></div><div class="pulse-sent"><span class="ps-pos">偏多 11</span><span class="ps-sep">·</span><span class="ps-neg">偏空 4</span><span class="ps-sep">·</span><span class="ps-neu">中性 9</span></div><div class="dim-bar"><span class="bar-seg" style="width:20.83%;background:#1d4ed8"></span><span class="bar-seg" style="width:20.83%;background:#9a3412"></span><span class="bar-seg" style="width:20.83%;background:#0f5132"></span><span class="bar-seg" style="width:20.83%;background:#991b1b"></span><span class="bar-seg" style="width:16.67%;background:#6b21a8"></span></div></div></section>
+    <section class="kpi-grid"><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">USD / VND</span><span class="kpi-sub">VCB 卖出</span></div><div class="kpi-val-row"><span class="kpi-val">26,280.00</span><span class="kpi-chg down">-0.27%</span></div></div><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">CNY / VND</span><span class="kpi-sub">VCB 卖出</span></div><div class="kpi-val-row"><span class="kpi-val">3,974.10</span><span class="kpi-chg down">-0.42%</span></div></div><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">EUR / VND</span><span class="kpi-sub">VCB 卖出</span></div><div class="kpi-val-row"><span class="kpi-val">28,906.45</span><span class="kpi-chg down">-0.34%</span></div></div><div class="kpi-card kpi-pulse"><div class="kpi-top"><span class="kpi-lbl pulse-lbl">RESEARCH PULSE</span><span class="kpi-sub">精选 <strong>24</strong> · <span class="hl">◆1</span></span></div><div class="pulse-sent"><span class="ps-pos">偏多 12</span><span class="ps-sep">·</span><span class="ps-neg">偏空 4</span><span class="ps-sep">·</span><span class="ps-neu">中性 8</span></div><div class="dim-bar"><span class="bar-seg" style="width:20.83%;background:#1d4ed8"></span><span class="bar-seg" style="width:20.83%;background:#9a3412"></span><span class="bar-seg" style="width:20.83%;background:#0f5132"></span><span class="bar-seg" style="width:20.83%;background:#991b1b"></span><span class="bar-seg" style="width:16.67%;background:#6b21a8"></span></div></div></section>
 
     <main class="content-wrap" id="contentWrap">
-      <div class="ib-grid" id="briefGrid"><div class="col-main" id="colLeft"><article class="lead-card"><div class="lead-head"><span class="lead-head-l"><span class="top-call-pill">01 · 头版焦点 TOP CALL</span><span class="cat-dot" style="background:#0f5132"></span><span class="lead-cat">宏观与摩擦</span><span class="sep">·</span><span class="lead-src">Dan Tri 财经</span><span class="sep">·</span><span class="tm-lbl">12-05 12:17</span></span><span class="meta-r"><span class="b-shock">◆高冲击</span><span class="b-neg">偏空</span></span></div><div class="lead-inner has-photo"><div class="lead-photo"><img src="images/7ca0701be78a499c.webp" alt="英伟达CEO在听证会上多次表示“记不清”导致股价暴跌" onerror="var p=this.closest('.lead-photo');if(p){var b=p.parentElement;p.remove();if(b)b.classList.remove('has-photo');}" /></div><div class="lead-copy"><h2 class="lead-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-05.html#read-7ca0701be78a499c" target="_blank" rel="noopener noreferrer">英伟达CEO在听证会上多次表示“记不清”导致股价暴跌</a></h2><p class="lead-sum">英伟达股价在听证会后下跌近8%，市值蒸发数十亿美元，CEO Jensen Huang的个人财富也减少了约10亿美元。</p></div></div></article><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#0f5132"><span class="sec-l"><span class="sec-zh">宏观数据与市场分割信号</span><span class="sec-en">MACRO &amp; MARKET FRICTIONS</span></span><span class="sec-cnt">4</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">02</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Dan Tri 财经 等2家</span><span class="sep">·</span><span class="tm-lbl">12-05 16:49</span></span><span class="meta-r"><span class="b-neg">偏空</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-05.html#read-e19342bacd8f8428" target="_blank" rel="noopener noreferrer">比特币跌破4.2万美元，从历史高点蒸发近70%</a></h3><p class="entry-sum">比特币价格在12月5日跌破5万美元的心理支撑位，24小时内跌幅近20%，从历史高点12.62万美元跌至当前水平，跌幅达67%。</p></div></article><article class="entry"><div class="entry-num">03</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">VnExpress 越文财经</span><span class="sep">·</span><span class="tm-lbl">12-05 16:34</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-05.html#read-4ae7c051debe3924" target="_blank" rel="noopener noreferrer">中国为何大幅增加进口越南农产品？——大米、咖啡和水果出口至中国大幅增长</a></h3><p class="entry-sum">中国为何大幅增加进口越南农产品？——大米、咖啡和水果出口至中国大幅增长，具体细节与最新进展请查阅原文报道。</p></div></article><article class="entry"><div class="entry-num">04</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">VietnamNet 财经 等2家</span><span class="sep">·</span><span class="tm-lbl">12-05 10:12</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-05.html#read-ebeb1337f49716d5" target="_blank" rel="noopener noreferrer">越南可能从2027年下半年开始降低利率</a></h3><p class="entry-sum">VinaCapital经济学家Michael Kokalari认为，银行系统流动性紧张已达到顶峰，越南利率将从2027年下半年开始下降。高利率吸引个人存款，影响房地产市场。</p></div></article><article class="entry"><div class="entry-num">05</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Dan Tri 财经</span><span class="sep">·</span><span class="tm-lbl">12-05 09:00</span></span><span class="meta-r"><span class="b-neg">偏空</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-05.html#read-63c6e5c655c9278a" target="_blank" rel="noopener noreferrer">黄金价格下跌35%，距离5000美元还有多远？</a></h3><p class="entry-sum">黄金价格下跌35%，距离5000美元还有多远？，具体细节与最新进展请查阅原文报道。</p></div></article></div></section><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#991b1b"><span class="sec-l"><span class="sec-zh">政治人事、反腐与治理</span><span class="sec-en">POLITICAL ECONOMY &amp; GOVERNANCE</span></span><span class="sec-cnt">5</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">06</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Vietnam.vn</span><span class="sep">·</span><span class="tm-lbl">12-05 00:38</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-05.html#read-49e1b5108d6908f9" target="_blank" rel="noopener noreferrer">河内开展反腐败及资产收入控制新规定培训</a></h3><p class="entry-sum">河内进行反腐败及资产收入控制新规定培训，加强反腐力度。</p></div></article><article class="entry"><div class="entry-num">07</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">VietnamNet 政治</span><span class="sep">·</span><span class="tm-lbl">12-05 16:04</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-05.html#read-dc374a22fd337843" target="_blank" rel="noopener noreferrer">越南国防部长主持国际防务展总预演</a></h3><p class="entry-sum">越南国防部长和多位高级将领主持国际防务展的总预演，确保活动顺利进行。</p></div></article><article class="entry"><div class="entry-num">08</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">越南政府新闻网</span><span class="sep">·</span><span class="tm-lbl">12-05 11:42</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-05.html#read-85fbbdf8c66f23df" target="_blank" rel="noopener noreferrer">苏林主席强调科学惠及民生</a></h3><p class="entry-sum">苏林主席在颁奖典礼上强调科学成果应惠及民生，越南将科学技术和创新作为实现发展目标的动力。</p></div></article><article class="entry"><div class="entry-num">09</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">VietnamNet 政治</span><span class="sep">·</span><span class="tm-lbl">12-05 15:04</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-05.html#read-00af089599eb3a68" target="_blank" rel="noopener noreferrer">越南中央政治局发布关于纪念活动和表彰仪式的新指示</a></h3><p class="entry-sum">越南中央政治局发布新指示，要求在新的发展阶段，进一步改进和提高纪念活动和表彰仪式的质量和效果。</p></div></article><article class="entry"><div class="entry-num">10</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">VietnamNet 政治</span><span class="sep">·</span><span class="tm-lbl">12-05 06:34</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-05.html#read-37250299e56a6bed" target="_blank" rel="noopener noreferrer">干部管理需与调整能力较弱的干部挂钩，鼓励辞职</a></h3><p class="entry-sum">专家建议对不胜任岗位要求的干部进行岗位调整或辞退，不能因已任命就继续留任不合适的人。</p></div></article></div></section><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#6b21a8"><span class="sec-l"><span class="sec-zh">公司信用、银行坏账与治理</span><span class="sec-en">CORPORATE CREDIT &amp; BANKING</span></span><span class="sec-cnt">4</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">11</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Vietnam.vn</span><span class="sep">·</span><span class="tm-lbl">12-05 14:46</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-05.html#read-a6b883e372be0bdb" target="_blank" rel="noopener noreferrer">越南亿万富豪今年已额外筹集56亿美元国际资本</a></h3><p class="entry-sum">越南亿万富豪自年初以来已额外筹集56亿美元国际资本，主要用于中长期经济增长和扩大信贷。</p></div></article><article class="entry"><div class="entry-num">12</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Dan Tri 财经</span><span class="sep">·</span><span class="tm-lbl">12-05 14:20</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-05.html#read-318314668fdbc898" target="_blank" rel="noopener noreferrer">越南银行系统吸引大量国际资本</a></h3><p class="entry-sum">越南银行系统吸引大量国际资本，具体细节与最新进展请查阅原文报道。</p></div></article><article class="entry"><div class="entry-num">13</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Báo VietNamNet</span><span class="sep">·</span><span class="tm-lbl">12-05 06:06</span></span><span class="meta-r"><span class="b-neg">偏空</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-05.html#read-96e9e5a2964dfdf9" target="_blank" rel="noopener noreferrer">越南可再生能源企业面临债务压力</a></h3><p class="entry-sum">越南可再生能源企业正面临日益增加的债务压力。</p></div></article><article class="entry"><div class="entry-num">14</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">VnExpress 财经</span><span class="sep">·</span><span class="tm-lbl">12-05 07:44</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-05.html#read-4546d1a363aa339a" target="_blank" rel="noopener noreferrer">越南钢铁大亨之子被任命为Hoa Phat子公司CEO</a></h3><p class="entry-sum">Hoa Phat Materials任命Tran Minh为公司CEO，这是他首次在Hoa Phat集团生态系统中担任重要职务。Hoa Phat是越南最大的钢铁公司，其创始人Tran Dinh Long位列越南富豪榜第五位。</p></div></article></div></section></div><aside class="ib-sidebar" id="colRight"><div class="side-title-bar"><span class="side-kicker">SECTOR &amp; POLICY BRIEFING</span><span class="side-zh">分维快讯全览</span></div><section class="cat-group"><div class="sec-ribbon side-ribbon" style="border-left-color:#1d4ed8"><span class="sec-l"><span class="sec-zh">制度与监管</span><span class="sec-en">REGULATORY &amp; POLICY SHOCK</span></span><span class="sec-cnt">5</span></div><div class="cat-entries"><article class="entry"><div class="entry-num side-num">15</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">SGGP English Edition 等2家</span><span class="sep">·</span><span class="tm-lbl">12-05 01:12</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-05.html#read-4e2dc6ff99c25712" target="_blank" rel="noopener noreferrer">越南计划限制国际学校课程</a></h3><p class="entry-sum">越南教育部提议限制国际课程仅限高中阶段，引起家长和教育者的讨论。</p></div></article><article class="entry"><div class="entry-num side-num">16</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Vietnam.vn</span><span class="sep">·</span><span class="tm-lbl">12-05 13:11</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-05.html#read-93caead1ce252d51" target="_blank" rel="noopener noreferrer">越南国会通过处理逾期营业执照费用和罚款的特别政策</a></h3><p class="entry-sum">越南国会通过决议，针对逾期营业执照费用和罚款制定特别政策，旨在减轻纳税人的困难。</p></div></article><article class="entry"><div class="entry-num side-num">17</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">VietnamNet 财经</span><span class="sep">·</span><span class="tm-lbl">12-05 09:00</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-05.html#read-b1d5536ffd0244fa" target="_blank" rel="noopener noreferrer">本村水电站推进数字化转型</a></h3><p class="entry-sum">本村水电站将推进数据数字化、技术改进和人工智能应用，以提高管理和运营效率。</p></div></article><article class="entry"><div class="entry-num side-num">18</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Vietnam News Agency</span><span class="sep">·</span><span class="tm-lbl">12-05 00:00</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-05.html#read-5c9bb29e4f5b5fe2" target="_blank" rel="noopener noreferrer">越南与乌拉圭加强多领域合作</a></h3><p class="entry-sum">越南副总统 Vo Thi Anh Xuan 与乌拉圭副总统 Carolina Cosse 举行会谈，并访问了乌拉圭共产党及共和国大学。</p></div></article><article class="entry"><div class="entry-num side-num">19</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">SGGP English Edition</span><span class="sep">·</span><span class="tm-lbl">12-05 00:00</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-05.html#read-8d17fb34f88aaa32" target="_blank" rel="noopener noreferrer">OTT TV超越传统付费电视成为越南市场增长主要驱动力</a></h3><p class="entry-sum">越南文化、体育和旅游部于胡志明市召开2026年广播和电视服务运营管理研讨会，讨论电子信息和数字转型管理机构等议题。</p></div></article></div></section><section class="cat-group"><div class="sec-ribbon side-ribbon" style="border-left-color:#9a3412"><span class="sec-l"><span class="sec-zh">贸易与关税</span><span class="sec-en">TRADE, TARIFFS &amp; SUPPLY CHAIN</span></span><span class="sec-cnt">5</span></div><div class="cat-entries"><article class="entry"><div class="entry-num side-num">20</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Vietnam.vn</span><span class="sep">·</span><span class="tm-lbl">12-05 20:42</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-05.html#read-86b409128089305e" target="_blank" rel="noopener noreferrer">2026越南-美国贸易论坛：促进平衡可持续贸易合作</a></h3><p class="entry-sum">越南和美国将通过贸易论坛促进双方的平衡和可持续贸易合作。</p></div></article><article class="entry"><div class="entry-num side-num">21</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Dan Tri 财经</span><span class="sep">·</span><span class="tm-lbl">12-05 13:42</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-05.html#read-9cb323456da88815" target="_blank" rel="noopener noreferrer">2022年越南胡志明市吸引超过205亿美元外资</a></h3><p class="entry-sum">相关年前相关个月，胡志明市吸引外资总额超过相关亿美元，同比增长相关。</p></div></article><article class="entry"><div class="entry-num side-num">22</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">The Investor</span><span class="sep">·</span><span class="tm-lbl">12-05 09:56</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-05.html#read-afe855be519b1162" target="_blank" rel="noopener noreferrer">越南中部 Khanh Hoa 省 LNG 储存项目提议</a></h3><p class="entry-sum">越南 GS Holding 和俄罗斯 Inter RAO 提议在 Khanh Hoa 省建设 LNG 储存设施，省政府已初步批准。</p></div></article><article class="entry"><div class="entry-num side-num">23</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">VnExpress 越文财经</span><span class="sep">·</span><span class="tm-lbl">12-05 04:41</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-05.html#read-b50f9e737bd4a3e3" target="_blank" rel="noopener noreferrer">SpaceX计划在越南建立星链设备生产中心</a></h3><p class="entry-sum">SpaceX计划将越南打造为星链设备生产中心，副董事长Ryan Goodnight表示，越南将作为区域和全球的生产中心。越南政府支持SpaceX扩大在越南的投资和生产活动。</p></div></article><article class="entry"><div class="entry-num side-num">24</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Theinvestor</span><span class="sep">·</span><span class="tm-lbl">12-05 02:11</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-05.html#read-03b1f1939fc8dee9" target="_blank" rel="noopener noreferrer">日本电力公司收购越南TTC能源49%股权</a></h3><p class="entry-sum">日本电力公司J-Power收购越南TTC能源49%的股份，涉及跨国能源合作。</p></div></article></div></section></aside></div>
+      <div class="ib-grid" id="briefGrid"><div class="col-main" id="colLeft"><div class="col-title-bar main-title-bar"><span class="col-kicker main-kicker">CORE EMPIRICAL BRIEFING</span><span class="col-zh">核心实证简报</span></div><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#9a3412"><span class="sec-l"><span class="sec-zh">国际贸易、关税与供应链</span><span class="sec-en">TRADE, TARIFFS &amp; SUPPLY CHAIN</span></span><span class="sec-cnt">5</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">01</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Vietnam.vn</span><span class="sep">·</span><span class="tm-lbl">12-05 20:42</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-05.html#read-86b409128089305e" target="_blank" rel="noopener noreferrer">2026越南-美国贸易论坛：促进平衡可持续贸易合作</a></h3><p class="entry-sum">越南和美国将通过贸易论坛促进双方的平衡和可持续贸易合作。</p></div></article><article class="entry"><div class="entry-num">02</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Dan Tri 财经</span><span class="sep">·</span><span class="tm-lbl">12-05 13:42</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-05.html#read-9cb323456da88815" target="_blank" rel="noopener noreferrer">2022年越南胡志明市吸引超过205亿美元外资</a></h3><p class="entry-sum">相关年前相关个月，胡志明市吸引外资总额超过相关亿美元，同比增长相关。</p></div></article><article class="entry"><div class="entry-num">03</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">The Investor</span><span class="sep">·</span><span class="tm-lbl">12-05 09:56</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-05.html#read-afe855be519b1162" target="_blank" rel="noopener noreferrer">越南中部 Khanh Hoa 省 LNG 储存项目提议</a></h3><p class="entry-sum">越南 GS Holding 和俄罗斯 Inter RAO 提议在 Khanh Hoa 省建设 LNG 储存设施，省政府已初步批准。</p></div></article><article class="entry"><div class="entry-num">04</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">VnExpress 越文财经</span><span class="sep">·</span><span class="tm-lbl">12-05 04:41</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-05.html#read-b50f9e737bd4a3e3" target="_blank" rel="noopener noreferrer">SpaceX计划在越南建立星链设备生产中心</a></h3><p class="entry-sum">SpaceX计划将越南打造为星链设备生产中心，副董事长Ryan Goodnight表示，越南将作为区域和全球的生产中心。越南政府支持SpaceX扩大在越南的投资和生产活动。</p></div></article><article class="entry"><div class="entry-num">05</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Theinvestor</span><span class="sep">·</span><span class="tm-lbl">12-05 02:11</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-05.html#read-03b1f1939fc8dee9" target="_blank" rel="noopener noreferrer">日本电力公司收购越南TTC能源49%股权</a></h3><p class="entry-sum">日本电力公司J-Power收购越南TTC能源49%的股份，涉及跨国能源合作。</p></div></article></div></section><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#991b1b"><span class="sec-l"><span class="sec-zh">政治人事、反腐与治理</span><span class="sec-en">POLITICAL ECONOMY &amp; GOVERNANCE</span></span><span class="sec-cnt">5</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">06</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Vietnam.vn</span><span class="sep">·</span><span class="tm-lbl">12-05 12:03</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-05.html#read-570351932118c0b9" target="_blank" rel="noopener noreferrer">2026 VinFuture奖及越南成为全球智力卓越中心的愿景</a></h3><p class="entry-sum">2026 VinFuture奖旨在提升越南在全球智力领域的地位，但具体措施未详述。</p></div></article><article class="entry"><div class="entry-num">07</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Vietnam.vn</span><span class="sep">·</span><span class="tm-lbl">12-05 00:38</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-05.html#read-49e1b5108d6908f9" target="_blank" rel="noopener noreferrer">河内开展反腐败及资产收入控制新规定培训</a></h3><p class="entry-sum">河内进行反腐败及资产收入控制新规定培训，加强反腐力度。</p></div></article><article class="entry"><div class="entry-num">08</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">VietnamNet 政治</span><span class="sep">·</span><span class="tm-lbl">12-05 16:04</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-05.html#read-dc374a22fd337843" target="_blank" rel="noopener noreferrer">越南国防部长主持国际防务展总预演</a></h3><p class="entry-sum">越南国防部长和多位高级将领主持国际防务展的总预演，确保活动顺利进行。</p></div></article><article class="entry"><div class="entry-num">09</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">越南政府新闻网</span><span class="sep">·</span><span class="tm-lbl">12-05 11:42</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-05.html#read-85fbbdf8c66f23df" target="_blank" rel="noopener noreferrer">苏林主席强调科学惠及民生</a></h3><p class="entry-sum">苏林主席在颁奖典礼上强调科学成果应惠及民生，越南将科学技术和创新作为实现发展目标的动力。</p></div></article><article class="entry"><div class="entry-num">10</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">VietnamNet 政治</span><span class="sep">·</span><span class="tm-lbl">12-05 15:04</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-05.html#read-00af089599eb3a68" target="_blank" rel="noopener noreferrer">越南中央政治局发布关于纪念活动和表彰仪式的新指示</a></h3><p class="entry-sum">越南中央政治局发布新指示，要求在新的发展阶段，进一步改进和提高纪念活动和表彰仪式的质量和效果。</p></div></article></div></section><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#6b21a8"><span class="sec-l"><span class="sec-zh">公司信用、银行坏账与治理</span><span class="sec-en">CORPORATE CREDIT &amp; BANKING</span></span><span class="sec-cnt">4</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">11</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Vietnam.vn</span><span class="sep">·</span><span class="tm-lbl">12-05 14:46</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-05.html#read-a6b883e372be0bdb" target="_blank" rel="noopener noreferrer">越南亿万富豪今年已额外筹集56亿美元国际资本</a></h3><p class="entry-sum">越南亿万富豪自年初以来已额外筹集56亿美元国际资本，主要用于中长期经济增长和扩大信贷。</p></div></article><article class="entry"><div class="entry-num">12</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Dan Tri 财经</span><span class="sep">·</span><span class="tm-lbl">12-05 14:20</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-05.html#read-318314668fdbc898" target="_blank" rel="noopener noreferrer">越南银行系统吸引大量国际资本</a></h3><p class="entry-sum">越南银行系统吸引大量国际资本，具体细节与最新进展请查阅原文报道。</p></div></article><article class="entry"><div class="entry-num">13</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Báo VietNamNet</span><span class="sep">·</span><span class="tm-lbl">12-05 06:06</span></span><span class="meta-r"><span class="b-neg">偏空</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-05.html#read-96e9e5a2964dfdf9" target="_blank" rel="noopener noreferrer">越南可再生能源企业面临债务压力</a></h3><p class="entry-sum">越南可再生能源企业正面临日益增加的债务压力。</p></div></article><article class="entry"><div class="entry-num">14</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">VnExpress 财经</span><span class="sep">·</span><span class="tm-lbl">12-05 07:44</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-05.html#read-4546d1a363aa339a" target="_blank" rel="noopener noreferrer">越南钢铁大亨之子被任命为Hoa Phat子公司CEO</a></h3><p class="entry-sum">Hoa Phat Materials任命Tran Minh为公司CEO，这是他首次在Hoa Phat集团生态系统中担任重要职务。Hoa Phat是越南最大的钢铁公司，其创始人Tran Dinh Long位列越南富豪榜第五位。</p></div></article></div></section></div><aside class="ib-sidebar" id="colRight"><div class="col-title-bar"><span class="col-kicker">SECTOR &amp; POLICY BRIEFING</span><span class="col-zh">分维快讯全览</span></div><section class="cat-group"><div class="sec-ribbon side-ribbon" style="border-left-color:#1d4ed8"><span class="sec-l"><span class="sec-zh">制度与监管</span><span class="sec-en">REGULATORY &amp; POLICY SHOCK</span></span><span class="sec-cnt">5</span></div><div class="cat-entries"><article class="entry"><div class="entry-num side-num">15</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">SGGP English Edition 等2家</span><span class="sep">·</span><span class="tm-lbl">12-05 01:12</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-05.html#read-4e2dc6ff99c25712" target="_blank" rel="noopener noreferrer">越南计划限制国际学校课程</a></h3><p class="entry-sum">越南教育部提议限制国际课程仅限高中阶段，引起家长和教育者的讨论。</p></div></article><article class="entry"><div class="entry-num side-num">16</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Vietnam.vn</span><span class="sep">·</span><span class="tm-lbl">12-05 13:11</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-05.html#read-93caead1ce252d51" target="_blank" rel="noopener noreferrer">越南国会通过处理逾期营业执照费用和罚款的特别政策</a></h3><p class="entry-sum">越南国会通过决议，针对逾期营业执照费用和罚款制定特别政策，旨在减轻纳税人的困难。</p></div></article><article class="entry"><div class="entry-num side-num">17</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">VietnamNet 财经</span><span class="sep">·</span><span class="tm-lbl">12-05 09:00</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-05.html#read-b1d5536ffd0244fa" target="_blank" rel="noopener noreferrer">本村水电站推进数字化转型</a></h3><p class="entry-sum">本村水电站将推进数据数字化、技术改进和人工智能应用，以提高管理和运营效率。</p></div></article><article class="entry"><div class="entry-num side-num">18</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Vietnam News Agency</span><span class="sep">·</span><span class="tm-lbl">12-05 00:00</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-05.html#read-5c9bb29e4f5b5fe2" target="_blank" rel="noopener noreferrer">越南与乌拉圭加强多领域合作</a></h3><p class="entry-sum">越南副总统 Vo Thi Anh Xuan 与乌拉圭副总统 Carolina Cosse 举行会谈，并访问了乌拉圭共产党及共和国大学。</p></div></article><article class="entry"><div class="entry-num side-num">19</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">SGGP English Edition</span><span class="sep">·</span><span class="tm-lbl">12-05 00:00</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-05.html#read-8d17fb34f88aaa32" target="_blank" rel="noopener noreferrer">OTT TV超越传统付费电视成为越南市场增长主要驱动力</a></h3><p class="entry-sum">越南文化、体育和旅游部于胡志明市召开2026年广播和电视服务运营管理研讨会，讨论电子信息和数字转型管理机构等议题。</p></div></article></div></section><section class="cat-group"><div class="sec-ribbon side-ribbon" style="border-left-color:#0f5132"><span class="sec-l"><span class="sec-zh">宏观与摩擦</span><span class="sec-en">MACRO &amp; MARKET FRICTIONS</span></span><span class="sec-cnt">5</span></div><div class="cat-entries"><article class="entry"><div class="entry-num side-num">20</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Dan Tri 财经</span><span class="sep">·</span><span class="tm-lbl">12-05 12:17</span></span><span class="meta-r"><span class="b-shock">◆高冲击</span><span class="b-neg">偏空</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-05.html#read-7ca0701be78a499c" target="_blank" rel="noopener noreferrer">英伟达CEO在听证会上多次表示“记不清”导致股价暴跌</a></h3><p class="entry-sum">英伟达股价在听证会后下跌近8%，市值蒸发数十亿美元，CEO Jensen Huang的个人财富也减少了约10亿美元。</p></div></article><article class="entry"><div class="entry-num side-num">21</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Dan Tri 财经 等2家</span><span class="sep">·</span><span class="tm-lbl">12-05 16:49</span></span><span class="meta-r"><span class="b-neg">偏空</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-05.html#read-e19342bacd8f8428" target="_blank" rel="noopener noreferrer">比特币跌破4.2万美元，从历史高点蒸发近70%</a></h3><p class="entry-sum">比特币价格在12月5日跌破5万美元的心理支撑位，24小时内跌幅近20%，从历史高点12.62万美元跌至当前水平，跌幅达67%。</p></div></article><article class="entry"><div class="entry-num side-num">22</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">VnExpress 越文财经</span><span class="sep">·</span><span class="tm-lbl">12-05 16:34</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-05.html#read-4ae7c051debe3924" target="_blank" rel="noopener noreferrer">中国为何大幅增加进口越南农产品？——大米、咖啡和水果出口至中国大幅增长</a></h3><p class="entry-sum">中国为何大幅增加进口越南农产品？——大米、咖啡和水果出口至中国大幅增长，具体细节与最新进展请查阅原文报道。</p></div></article><article class="entry"><div class="entry-num side-num">23</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">VietnamNet 财经 等2家</span><span class="sep">·</span><span class="tm-lbl">12-05 10:12</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-05.html#read-ebeb1337f49716d5" target="_blank" rel="noopener noreferrer">越南可能从2027年下半年开始降低利率</a></h3><p class="entry-sum">VinaCapital经济学家Michael Kokalari认为，银行系统流动性紧张已达到顶峰，越南利率将从2027年下半年开始下降。高利率吸引个人存款，影响房地产市场。</p></div></article><article class="entry"><div class="entry-num side-num">24</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Dan Tri 财经</span><span class="sep">·</span><span class="tm-lbl">12-05 09:00</span></span><span class="meta-r"><span class="b-neg">偏空</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-05.html#read-63c6e5c655c9278a" target="_blank" rel="noopener noreferrer">黄金价格下跌35%，距离5000美元还有多远？</a></h3><p class="entry-sum">黄金价格下跌35%，距离5000美元还有多远？，具体细节与最新进展请查阅原文报道。</p></div></article></div></section></aside></div>
     </main>
 
     <footer class="foot">
       <div class="foot-left">点击标题可跳转网站免翻墙读中文全文 · 仅供内部研究参考 · 新闻内容与配图版权归原媒体所有</div>
-      <div class="foot-right"><a class="foot-link" href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/" target="_blank" rel="noopener noreferrer">luoshuqi0602-ux.github.io/vietnam-brief-test</a> · v1.8.0 · 1/1</div>
+      <div class="foot-right"><a class="foot-link" href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/" target="_blank" rel="noopener noreferrer">luoshuqi0602-ux.github.io/vietnam-brief-test</a> · v1.8.1 · 1/1</div>
     </footer>
   </div>
 

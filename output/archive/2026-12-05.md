@@ -1,5 +1,5 @@
 # 越南金融实证政经简报 (2026-12-05)
-> 更新时间：2026-12-05 21:04 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 1 条）
+> 更新时间：2026-12-05 21:41 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 1 条）
 
 ## 1. 制度改革与金融监管（5 条）
 
@@ -69,25 +69,25 @@
 
 ## 4. 政治人事、反腐与治理（5 条）
 
-1. **河内开展反腐败及资产收入控制新规定培训**
+1. **2026 VinFuture奖及越南成为全球智力卓越中心的愿景**
+   - 2026 VinFuture奖旨在提升越南在全球智力领域的地位，但具体措施未详述。
+   - 来源：Vietnam.vn（12-05 12:03） | 情绪：偏多 | 主体：VinFuture奖 | [原文](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLXpUcHZvSnBzYU1wX0U1N3RYekZuUjNXOEFCQ1BhbWRNN01PeTBVajdQVVg5R0pyLVY4ZVNQTFdvQTRKOGVwMVFya2NRTkVxX29HLXRzLUI2OFBDTUZGVEFLWWI2SVVTQkRCUnpGUXJjYXhOVklMRzFKSC10WlpqSmV6Z0xtbk1ZalR5RXRrdmFZbFlHMXhMcnZmUVpMREtqV28yYTJ6d1loQQ?oc=5)
+
+2. **河内开展反腐败及资产收入控制新规定培训**
    - 河内进行反腐败及资产收入控制新规定培训，加强反腐力度。
    - 来源：Vietnam.vn（12-05 00:38） | 情绪：偏多 | 主体：河内 / 反腐败 / 资产收入控制 | [原文](https://news.google.com/rss/articles/CBMirwFBVV95cUxPVGxLcXQzd2FPeDZJNWVmTjZRX3RId3VRcDBXLWtTeGFuUXRaZ3NyWDVNVXZyNDFFRmNPbWN2OTd6QlVrS0JfTUpqVW5SM3JlaUxUWUV3dUdENjFtM01uYTNHYkt5YzBybE1zQTdBbkNiYUxJY1NZUG1xZ0VrTV80T2x1NzVKeW8xUUFvcWczSC1udG85UWxQREpjM0Q3M0lkR3NwbWstc3BJOEdBbk5J?oc=5)
 
-2. **越南国防部长主持国际防务展总预演**
+3. **越南国防部长主持国际防务展总预演**
    - 越南国防部长和多位高级将领主持国际防务展的总预演，确保活动顺利进行。
    - 来源：VietnamNet 政治（12-05 16:04） | 情绪：中性 | 主体：越南国防部长 / Phan Văn Giang / Tô Lâm | [原文](https://vietnamnet.vn/dai-tuong-phan-van-giang-chu-tri-tong-duyet-trien-lam-quoc-phong-2582197.html)
 
-3. **苏林主席强调科学惠及民生**
+4. **苏林主席强调科学惠及民生**
    - 苏林主席在颁奖典礼上强调科学成果应惠及民生，越南将科学技术和创新作为实现发展目标的动力。
    - 来源：越南政府新闻网（12-05 11:42） | 情绪：偏多 | 主体：苏林 / 越南 | [原文](https://cn.baochinhphu.vn/%E8%B6%8A%E5%85%B1%E4%B8%AD%E5%A4%AE%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E8%8B%8F%E6%9E%97%E7%A7%91%E5%AD%A6%E6%88%90%E5%B0%B1%E5%94%AF%E6%9C%89%E6%83%A0%E5%8F%8A%E6%B0%91%E7%94%9F%E6%94%B9%E5%96%84%E7%94%9F%E6%B4%BB%E6%89%8D%E7%AE%97%E7%9C%9F%E6%AD%A3%E5%9C%86%E6%BB%A1-116261205104222602.htm)
 
-4. **越南中央政治局发布关于纪念活动和表彰仪式的新指示**
+5. **越南中央政治局发布关于纪念活动和表彰仪式的新指示**
    - 越南中央政治局发布新指示，要求在新的发展阶段，进一步改进和提高纪念活动和表彰仪式的质量和效果。
    - 来源：VietnamNet 政治（12-05 15:04） | 情绪：中性 | 主体：越南中央政治局 / Tô Lâm | [原文](https://vietnamnet.vn/xay-cong-trinh-tuong-niem-quy-mo-lon-phai-bao-cao-bo-chinh-tri-2582186.html)
-
-5. **干部管理需与调整能力较弱的干部挂钩，鼓励辞职**
-   - 专家建议对不胜任岗位要求的干部进行岗位调整或辞退，不能因已任命就继续留任不合适的人。
-   - 来源：VietnamNet 政治（12-05 06:34） | 情绪：中性 | 主体：干部 / 岗位调整 / 辞职 | [原文](https://vietnamnet.vn/vi-tri-viec-lam-phai-gan-voi-dieu-chuyen-can-bo-yeu-kem-2581643.html)
 
 ## 5. 公司信用、银行坏账与治理（4 条）
 
