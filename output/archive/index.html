@@ -53,15 +53,32 @@
     .list { display: flex; flex-direction: column; }
     .row {
       display: flex; align-items: center; justify-content: space-between; gap: 14px;
-      padding: 15px 16px; text-decoration: none; color: inherit;
+      padding: 13px 16px; color: inherit;
       background: var(--surface); border: 1px solid var(--rule); border-radius: 10px; margin-bottom: 10px;
       transition: border-color 0.15s ease, transform 0.15s ease;
     }
     .row:hover { border-color: var(--accent); transform: translateY(-1px); }
-    .d { font-family: var(--font-serif); font-weight: 700; font-size: 17px; font-variant-numeric: tabular-nums; }
+    .row-main {
+      display: flex; align-items: center; gap: 14px; flex: 1; min-width: 0;
+      text-decoration: none; color: inherit;
+    }
+    .d { font-family: var(--font-serif); font-weight: 700; font-size: 17px; font-variant-numeric: tabular-nums; flex-shrink: 0; }
     .m { color: var(--ink-muted); font-size: 13px; flex: 1; font-variant-numeric: tabular-nums; }
-    .go { color: var(--accent); font-size: 13px; font-weight: 600; }
+    .row-actions { display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; }
+    .pdf-btn {
+      border: 1px solid var(--accent); color: var(--accent); border-radius: 6px;
+      padding: 3px 9px; font-size: 12px; font-weight: 600; text-decoration: none;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+    .pdf-btn:hover { background: var(--accent); color: #fff; }
+    .go { color: var(--accent); font-size: 13px; font-weight: 600; text-decoration: none; }
+    .go:hover { text-decoration: underline; }
     .empty { color: var(--ink-muted); text-align: center; padding: 40px 0; }
+    @media (max-width: 600px) {
+      .row { flex-wrap: wrap; gap: 8px; }
+      .row-main { flex-basis: 100%; }
+      .row-actions { width: 100%; justify-content: flex-end; }
+    }
   </style>
 </head>
 <body>
@@ -72,12 +89,12 @@
       <h1>往期简报存档</h1>
     </header>
     <main class="list">
-      <a class="row" href="2026-12-05.html"><span class="d">2026-12-05</span><span class="m">精选 6 条 · ⚡ 高冲击 0 条</span><span class="go">阅读本期 →</span></a>
-<a class="row" href="2026-12-04.html"><span class="d">2026-12-04</span><span class="m">精选 24 条 · ⚡ 高冲击 1 条</span><span class="go">阅读本期 →</span></a>
-<a class="row" href="2026-12-03.html"><span class="d">2026-12-03</span><span class="m">精选 24 条 · ⚡ 高冲击 5 条</span><span class="go">阅读本期 →</span></a>
-<a class="row" href="2026-12-02.html"><span class="d">2026-12-02</span><span class="m">精选 24 条 · ⚡ 高冲击 1 条</span><span class="go">阅读本期 →</span></a>
-<a class="row" href="2026-12-01.html"><span class="d">2026-12-01</span><span class="m">精选 24 条 · ⚡ 高冲击 1 条</span><span class="go">阅读本期 →</span></a>
-<a class="row" href="2026-11-30.html"><span class="d">2026-11-30</span><span class="m">精选 24 条 · ⚡ 高冲击 9 条</span><span class="go">阅读本期 →</span></a>
+      <div class="row"><a class="row-main" href="2026-12-05.html"><span class="d">2026-12-05</span><span class="m">精选 24 条 · ⚡ 高冲击 1 条</span></a><div class="row-actions"><a class="pdf-btn" href="2026-12-05.pdf" download="越南政经简报_2026-12-05.pdf" title="下载 2026-12-05 单页 A4 极简早报 PDF">⬇ 下载 PDF</a><a class="go" href="2026-12-05.html">阅读本期 →</a></div></div>
+<div class="row"><a class="row-main" href="2026-12-04.html"><span class="d">2026-12-04</span><span class="m">精选 24 条 · ⚡ 高冲击 1 条</span></a><div class="row-actions"><a class="go" href="2026-12-04.html">阅读本期 →</a></div></div>
+<div class="row"><a class="row-main" href="2026-12-03.html"><span class="d">2026-12-03</span><span class="m">精选 24 条 · ⚡ 高冲击 5 条</span></a><div class="row-actions"><a class="go" href="2026-12-03.html">阅读本期 →</a></div></div>
+<div class="row"><a class="row-main" href="2026-12-02.html"><span class="d">2026-12-02</span><span class="m">精选 24 条 · ⚡ 高冲击 1 条</span></a><div class="row-actions"><a class="go" href="2026-12-02.html">阅读本期 →</a></div></div>
+<div class="row"><a class="row-main" href="2026-12-01.html"><span class="d">2026-12-01</span><span class="m">精选 24 条 · ⚡ 高冲击 1 条</span></a><div class="row-actions"><a class="go" href="2026-12-01.html">阅读本期 →</a></div></div>
+<div class="row"><a class="row-main" href="2026-11-30.html"><span class="d">2026-11-30</span><span class="m">精选 24 条 · ⚡ 高冲击 9 条</span></a><div class="row-actions"><a class="go" href="2026-11-30.html">阅读本期 →</a></div></div>
     </main>
   </div>
 </body>
