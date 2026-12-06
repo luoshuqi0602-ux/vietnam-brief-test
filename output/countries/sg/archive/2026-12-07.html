@@ -1,0 +1,2364 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="新加坡简报" />
+  <meta name="theme-color" content="#FBF8F3" />
+  <title>新加坡国别动态每日简报 · SINGAPORE DAILY BRIEFING</title>
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("vb_theme");
+        if (saved === "dark" || (!saved && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <style>
+    :root {
+      --bg: #FBF8F3;
+      --bg-glass: rgba(251, 248, 243, 0.92);
+      --surface: #FFFFFF;
+      --surface-warm: #F3EDE2;
+      --surface-subtle: #F7F3EB;
+      --ink: #121417;
+      --ink-body: #373D47;
+      --ink-muted: #6E7683;
+      --rule: #E6DFD3;
+      --rule-strong: #121417;
+      --accent: #990F3D;
+      --accent-hover: #7A0B30;
+      --accent-soft: rgba(153, 15, 61, 0.08);
+      --up: #0D6B4B;
+      --down: #A61B29;
+      --radius: 10px;
+      --shadow-card: 0 1px 2px rgba(18, 20, 23, 0.04);
+      --shadow-hover: 0 8px 24px rgba(18, 20, 23, 0.08);
+      --font-serif: "Songti SC", "STSong", "Noto Serif SC", "Source Han Serif SC", Georgia, "Times New Roman", serif;
+      --font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Inter", system-ui, sans-serif;
+    }
+
+    [data-theme="dark"] {
+      --bg: #0F1216;
+      --bg-glass: rgba(15, 18, 22, 0.92);
+      --surface: #171B21;
+      --surface-warm: #1D232C;
+      --surface-subtle: #1B2028;
+      --ink: #F3F4F6;
+      --ink-body: #C5CBD6;
+      --ink-muted: #8A93A2;
+      --rule: #262E3B;
+      --rule-strong: #E5E7EB;
+      --accent: #E85D85;
+      --accent-hover: #F27A9B;
+      --accent-soft: rgba(232, 93, 133, 0.14);
+      --up: #34D399;
+      --down: #F87171;
+      --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.28);
+      --shadow-hover: 0 10px 28px rgba(0, 0, 0, 0.42);
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    a { color: inherit; }
+
+    .tabular { font-variant-numeric: tabular-nums; }
+
+    /* ---- 1. 顶部单行汇率与状态行情条 ---- */
+    .market-ribbon {
+      background: var(--surface-warm);
+      border-bottom: 1px solid var(--rule);
+      font-size: 12px;
+      color: var(--ink-body);
+    }
+
+    .market-ribbon-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 7px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 36px;
+    }
+
+    .tk-track {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      white-space: nowrap;
+      flex: 1;
+    }
+
+    .tk-track::-webkit-scrollbar { display: none; }
+
+    .tk-label {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .tk-sep { color: var(--rule); opacity: 0.9; }
+
+    .tk-item {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 5px;
+      font-variant-numeric: tabular-nums;
+      flex-shrink: 0;
+    }
+
+    .tk-code { font-weight: 600; color: var(--ink-muted); font-size: 11.5px; }
+    .tk-val { font-weight: 700; color: var(--ink); }
+    .tk-chg { font-weight: 600; font-size: 11px; }
+    .tk-chg.up { color: var(--down); }
+    .tk-chg.down { color: var(--up); }
+    .tk-chg.flat { color: var(--ink-muted); }
+
+    .tk-csv {
+      margin-left: 4px;
+      font-size: 11.5px;
+      color: var(--ink-muted);
+      text-decoration: none;
+      border-bottom: 1px dotted var(--ink-muted);
+      flex-shrink: 0;
+    }
+
+    .tk-csv:hover { color: var(--accent); border-color: var(--accent); }
+
+    .ribbon-stats {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      white-space: nowrap;
+      color: var(--ink-muted);
+      font-size: 11.5px;
+      font-variant-numeric: tabular-nums;
+      flex-shrink: 0;
+    }
+
+    .ribbon-stats strong { color: var(--ink); font-weight: 650; }
+    .ribbon-stats .accent-num { color: var(--accent); }
+
+    /* ---- 2. FT / 经济学人经典报头 ---- */
+    .masthead {
+      max-width: 1240px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 14px 24px 0;
+    }
+
+    .masthead-util {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding-bottom: 12px;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+    }
+
+    .edition-date {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .live-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--up);
+      display: inline-block;
+    }
+
+    .util-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .util-btn {
+      appearance: none;
+      background: transparent;
+      border: 1px solid var(--rule);
+      color: var(--ink-body);
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+    }
+
+    .util-btn:hover {
+      border-color: var(--ink);
+      color: var(--ink);
+      background: var(--surface);
+    }
+
+    .util-btn-accent {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .util-btn-accent:hover {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+
+    .util-btn:disabled { opacity: 0.55; cursor: wait; }
+
+    .masthead-title-block {
+      border-top: 2px solid var(--rule-strong);
+      border-bottom: 1px solid var(--rule);
+      position: relative;
+      padding: 18px 0 16px;
+      text-align: center;
+    }
+
+    .masthead-title-block::before {
+      content: "";
+      position: absolute;
+      top: 3px;
+      left: 0;
+      right: 0;
+      height: 1px;
+      background: var(--rule);
+    }
+
+    .brand-eyebrow {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    .brand-title {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: clamp(26px, 3.2vw, 36px);
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      line-height: 1.2;
+      color: var(--ink);
+    }
+
+    .brand-sub {
+      margin: 7px 0 0;
+      font-size: 13.5px;
+      color: var(--ink-muted);
+      letter-spacing: 0.01em;
+    }
+
+    /* ---- 3. 吸顶板块导航与筛选栏 ---- */
+    .section-nav-wrap {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--bg-glass);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .section-nav {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      min-height: 48px;
+    }
+
+    .sec-tabs {
+      display: flex;
+      align-items: stretch;
+      gap: 4px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+
+    .sec-tabs::-webkit-scrollbar { display: none; }
+
+    .sec-tab {
+      appearance: none;
+      border: none;
+      border-bottom: 2px solid transparent;
+      background: transparent;
+      color: var(--ink-muted);
+      padding: 12px 10px 10px;
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .sec-tab:hover { color: var(--ink); }
+
+    .sec-tab.active {
+      color: var(--ink);
+      border-bottom-color: var(--accent);
+    }
+
+    .tab-cnt {
+      font-size: 11.5px;
+      font-weight: 500;
+      color: var(--ink-muted);
+      margin-left: 2px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .nav-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .shock-toggle {
+      appearance: none;
+      border: 1px solid var(--rule);
+      background: transparent;
+      color: var(--ink-body);
+      padding: 5px 10px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.15s ease;
+    }
+
+    .shock-toggle:hover { border-color: var(--accent); color: var(--accent); }
+    .shock-toggle.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+
+    .search-box {
+      width: 175px;
+      border: 1px solid var(--rule);
+      background: var(--surface);
+      color: var(--ink);
+      border-radius: 6px;
+      padding: 5px 10px;
+      font-size: 12.5px;
+      outline: none;
+      transition: border-color 0.15s ease, width 0.2s ease;
+    }
+
+    .search-box:focus { border-color: var(--ink); width: 215px; }
+    .search-box::placeholder { color: var(--ink-muted); }
+
+    .view-switch {
+      display: inline-flex;
+      border: 1px solid var(--rule);
+      border-radius: 6px;
+      overflow: hidden;
+      background: var(--surface);
+    }
+
+    .view-btn {
+      appearance: none;
+      border: none;
+      background: transparent;
+      color: var(--ink-muted);
+      padding: 5px 9px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .view-btn + .view-btn { border-left: 1px solid var(--rule); }
+    .view-btn:hover { color: var(--ink); }
+    .view-btn.active { background: var(--ink); color: var(--bg); }
+
+    /* ---- 主体容器 ---- */
+    .container {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 24px 24px 64px;
+    }
+
+    .snapshot-banner {
+      background: var(--surface-warm);
+      border-left: 3px solid var(--accent);
+      padding: 10px 14px;
+      margin-bottom: 20px;
+      font-size: 13px;
+      color: var(--ink-body);
+    }
+
+    .snapshot-banner a { color: var(--accent); font-weight: 600; text-decoration: none; }
+
+    /* ---- 4. 头版焦点 + 今日速览 (World in Brief) ---- */
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+      gap: 28px;
+      padding-bottom: 32px;
+      margin-bottom: 32px;
+      border-bottom: 1px solid var(--rule);
+      align-items: stretch;
+    }
+
+    .lead-card {
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-card);
+      transition: box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+
+    .lead-card:hover {
+      box-shadow: var(--shadow-hover);
+      border-color: var(--ink-muted);
+    }
+
+    .lead-media-link {
+      position: relative;
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      overflow: hidden;
+      background: var(--surface-warm);
+      text-decoration: none;
+    }
+
+    .lead-media-link img,
+    .story-media-link img,
+    .split-media-link img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+
+    .lead-card:hover .lead-media-link img,
+    .story-card:hover .story-media-link img,
+    .split-card:hover .split-media-link img {
+      transform: scale(1.028);
+    }
+
+    .lead-body {
+      padding: 20px 22px 18px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .lead-title {
+      margin: 6px 0 10px;
+      font-family: var(--font-serif);
+      font-size: clamp(20px, 2.1vw, 25px);
+      font-weight: 700;
+      line-height: 1.35;
+      color: var(--ink);
+    }
+
+    .lead-title a { text-decoration: none; }
+    .lead-title a:hover { color: var(--accent); }
+
+    .lead-summary {
+      margin: 0;
+      font-size: 14.5px;
+      line-height: 1.68;
+      color: var(--ink-body);
+    }
+
+    /* 右侧：今日速览 · WORLD IN BRIEF */
+    .brief-panel {
+      background: var(--surface-warm);
+      border-top: 3px solid var(--accent);
+      border-radius: 0 0 var(--radius) var(--radius);
+      padding: 20px 22px 18px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brief-panel-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      padding-bottom: 12px;
+      margin-bottom: 4px;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .brief-panel-title {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--ink);
+      letter-spacing: 0.02em;
+    }
+
+    .brief-panel-kicker {
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .brief-panel-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      justify-content: space-between;
+    }
+
+    .wib-item {
+      display: grid;
+      grid-template-columns: 28px 1fr;
+      gap: 10px;
+      padding: 13px 0;
+      border-bottom: 1px solid var(--rule);
+      align-items: start;
+    }
+
+    .wib-item:last-child { border-bottom: none; padding-bottom: 2px; }
+
+    .wib-num {
+      font-family: var(--font-serif);
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--accent);
+      line-height: 1.35;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .wib-kicker {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11.5px;
+      color: var(--ink-muted);
+      margin-bottom: 3px;
+    }
+
+    .wib-headline {
+      margin: 0 0 4px;
+      font-size: 15px;
+      font-weight: 650;
+      line-height: 1.42;
+      color: var(--ink);
+    }
+
+    .wib-headline a { text-decoration: none; }
+    .wib-headline a:hover { color: var(--accent); }
+
+    .wib-snippet {
+      margin: 0;
+      font-size: 12.5px;
+      line-height: 1.5;
+      color: var(--ink-body);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    /* ---- 5. 分板块标题（杂志视图） ---- */
+    .cat-section { margin-bottom: 38px; }
+    .cat-section:last-child { margin-bottom: 0; }
+
+    .section-head {
+      border-top: 2px solid var(--rule-strong);
+      padding-top: 12px;
+      margin-bottom: 18px;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .section-head-left {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .section-title {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--ink);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .section-kicker {
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+
+    .section-desc {
+      font-size: 12.5px;
+      color: var(--ink-muted);
+    }
+
+    /* ---- 6. 现代「上图下文」卡片（Perplexity / Apple News / 财新） ---- */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .story-card {
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-card);
+      transition: transform 0.18s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+
+    .story-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-hover);
+      border-color: var(--ink-muted);
+    }
+
+    .story-media-link {
+      position: relative;
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      background: var(--surface-warm);
+      text-decoration: none;
+    }
+
+    .media-shock-tag {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: rgba(153, 15, 61, 0.9);
+      color: #fff;
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      padding: 2px 8px;
+      border-radius: 4px;
+      backdrop-filter: blur(4px);
+    }
+
+    /* 无图快讯：自然纯文字报刊排版（彻底去除突兀大黑块占位） */
+    .story-card.text-only {
+      background: linear-gradient(180deg, var(--surface) 0%, var(--surface-subtle) 100%);
+    }
+
+    .story-card.text-only .story-content {
+      padding: 20px 20px 16px;
+    }
+
+    .story-card.text-only .story-title {
+      font-family: var(--font-serif);
+      font-size: 18.5px;
+      line-height: 1.44;
+      -webkit-line-clamp: 3;
+      margin-bottom: 10px;
+    }
+
+    .story-card.text-only .story-summary {
+      font-size: 14px;
+      line-height: 1.7;
+      -webkit-line-clamp: 6;
+    }
+
+    .text-only-kicker {
+      font-size: 10.5px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .split-card.no-media {
+      grid-template-columns: 1fr;
+    }
+
+    .read-inline-btn {
+      appearance: none;
+      border: 1px solid var(--rule);
+      background: var(--surface-warm);
+      color: var(--ink);
+      padding: 2px 8px;
+      border-radius: 5px;
+      font-size: 11.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+    }
+
+    .read-inline-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .ext-link {
+      color: var(--ink-muted);
+      text-decoration: none;
+      font-size: 11.5px;
+      font-weight: 500;
+    }
+
+    .ext-link:hover { color: var(--accent); }
+
+    .clickable-trigger { cursor: pointer; }
+
+    .story-content {
+      padding: 15px 17px 14px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .kicker-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12px;
+      color: var(--ink-muted);
+      margin-bottom: 6px;
+    }
+
+    .kicker-left {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .cat-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      flex-shrink: 0;
+      display: inline-block;
+    }
+
+    .cat-name {
+      font-weight: 650;
+      color: var(--ink-body);
+    }
+
+    .kicker-right {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+      font-size: 11.5px;
+      font-weight: 600;
+    }
+
+    .shock-txt { color: var(--accent); }
+    .sent-pos { color: var(--up); }
+    .sent-neg { color: var(--down); }
+
+    .story-title {
+      margin: 0 0 8px;
+      font-size: 16.5px;
+      font-weight: 650;
+      line-height: 1.42;
+      color: var(--ink);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .story-title a { text-decoration: none; }
+    .story-title a:hover { color: var(--accent); }
+
+    .story-summary {
+      margin: 0;
+      font-size: 13.5px;
+      line-height: 1.62;
+      color: var(--ink-body);
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .story-footer {
+      padding-top: 10px;
+      border-top: 1px solid var(--rule);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      font-size: 11.5px;
+      color: var(--ink-muted);
+    }
+
+    .meta-tags {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .entity-txt { color: var(--ink-muted); }
+    .basis-txt { color: var(--up); font-weight: 600; }
+
+    .sources-links {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      flex-wrap: wrap;
+    }
+
+    .multi-label {
+      color: var(--ink-body);
+      font-weight: 600;
+    }
+
+    .rel-src {
+      color: var(--ink-body);
+      text-decoration: none;
+      padding: 1px 6px;
+      border-radius: 4px;
+      background: var(--surface-warm);
+      border: 1px solid var(--rule);
+      font-size: 11px;
+      transition: border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .rel-src:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .read-more {
+      color: var(--ink-body);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .read-more:hover { color: var(--accent); }
+
+    /* ---- 7. 左图右文列表视图 (Split View) ---- */
+    .split-list {
+      max-width: 940px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .split-card {
+      display: grid;
+      grid-template-columns: 220px minmax(0, 1fr);
+      gap: 20px;
+      padding: 20px 0;
+      border-bottom: 1px solid var(--rule);
+      align-items: start;
+    }
+
+    .split-card:first-child { padding-top: 4px; }
+
+    .split-media-link {
+      position: relative;
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      border-radius: 8px;
+      overflow: hidden;
+      background: var(--surface-warm);
+      border: 1px solid var(--rule);
+      text-decoration: none;
+    }
+
+    .split-body {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      min-width: 0;
+    }
+
+    .split-title {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 650;
+      line-height: 1.38;
+      color: var(--ink);
+    }
+
+    .split-title a { text-decoration: none; }
+    .split-title a:hover { color: var(--accent); }
+
+    .split-summary {
+      margin: 2px 0 4px;
+      font-size: 14px;
+      line-height: 1.62;
+      color: var(--ink-body);
+    }
+
+    .split-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      font-size: 12px;
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }
+
+    /* ---- 8. 极简早报视图 (Economist World in Brief / Readhub 扫读模式) ---- */
+    .brief-stream {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-top: 3px solid var(--rule-strong);
+      border-radius: 0 0 var(--radius) var(--radius);
+      padding: 8px 28px 16px;
+    }
+
+    .brief-entry {
+      display: grid;
+      grid-template-columns: 38px minmax(0, 1fr);
+      gap: 12px;
+      padding: 16px 0;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .brief-entry:last-child { border-bottom: none; }
+
+    .brief-idx {
+      font-family: var(--font-serif);
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--accent);
+      line-height: 1.35;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .brief-entry-title {
+      margin: 2px 0 6px;
+      font-size: 16.5px;
+      font-weight: 650;
+      line-height: 1.42;
+      color: var(--ink);
+    }
+
+    .brief-entry-title a { text-decoration: none; }
+    .brief-entry-title a:hover { color: var(--accent); }
+
+    .brief-entry-sum {
+      margin: 0 0 8px;
+      font-size: 14px;
+      line-height: 1.64;
+      color: var(--ink-body);
+    }
+
+    /* ---- 空状态 & 页脚 ---- */
+    .empty-state {
+      background: var(--surface);
+      border: 1px dashed var(--rule);
+      border-radius: var(--radius);
+      padding: 48px 20px;
+      text-align: center;
+      color: var(--ink-muted);
+      font-size: 14px;
+    }
+
+    .page-footer {
+      margin-top: 48px;
+      padding-top: 18px;
+      border-top: 2px solid var(--rule-strong);
+      font-size: 12px;
+      color: var(--ink-muted);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .footer-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .footer-sources {
+      font-size: 11.5px;
+      line-height: 1.65;
+      color: var(--ink-muted);
+      opacity: 0.9;
+    }
+
+    /* ---- 9. 免梯子站内精读阅读抽屉 (Reader Modal) ---- */
+    .reader-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 900;
+      background: rgba(15, 18, 22, 0.56);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .reader-backdrop.open { display: flex; }
+
+    .reader-sheet {
+      width: 100%;
+      max-width: 740px;
+      max-height: 88vh;
+      background: var(--bg);
+      color: var(--ink);
+      border: 1px solid var(--rule);
+      border-radius: 14px;
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.34);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    .reader-head {
+      padding: 13px 20px;
+      background: var(--surface);
+      border-bottom: 1px solid var(--rule);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .reader-head-meta {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .reader-head-actions {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .reader-scroll {
+      padding: 24px 28px 28px;
+      overflow-y: auto;
+      flex: 1;
+    }
+
+    .reader-title {
+      margin: 0 0 8px;
+      font-family: var(--font-serif);
+      font-size: clamp(21px, 2.5vw, 27px);
+      font-weight: 700;
+      line-height: 1.35;
+      color: var(--ink);
+    }
+
+    .reader-raw-title {
+      margin: 0 0 18px;
+      font-size: 13.5px;
+      line-height: 1.5;
+      color: var(--ink-muted);
+    }
+
+    .reader-photo {
+      width: 100%;
+      max-height: 360px;
+      object-fit: cover;
+      border-radius: 10px;
+      border: 1px solid var(--rule);
+      margin-bottom: 20px;
+      display: block;
+    }
+
+    .reader-brief-box {
+      background: var(--surface-warm);
+      border-left: 3px solid var(--accent);
+      border-radius: 0 8px 8px 0;
+      padding: 16px 18px;
+      margin-bottom: 22px;
+    }
+
+    .reader-box-label {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .reader-lead-sum {
+      margin: 0 0 10px;
+      font-size: 15px;
+      font-weight: 600;
+      line-height: 1.65;
+      color: var(--ink);
+    }
+
+    .reader-points {
+      margin: 8px 0 0;
+      padding-left: 18px;
+      color: var(--ink-body);
+      font-size: 14px;
+      line-height: 1.72;
+    }
+
+    .reader-points li { margin-bottom: 6px; }
+    .reader-points li:last-child { margin-bottom: 0; }
+
+    .reader-orig-section {
+      border-top: 1px solid var(--rule);
+      padding-top: 18px;
+    }
+
+    .reader-sec-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+
+    .reader-orig-title {
+      margin: 0;
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: var(--ink-muted);
+    }
+
+    .reader-lang-tabs {
+      display: inline-flex;
+      border: 1px solid var(--rule);
+      border-radius: 6px;
+      overflow: hidden;
+      background: var(--surface);
+    }
+
+    .reader-lang-btn {
+      appearance: none;
+      border: none;
+      background: transparent;
+      color: var(--ink-muted);
+      padding: 4px 10px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .reader-lang-btn + .reader-lang-btn { border-left: 1px solid var(--rule); }
+    .reader-lang-btn:hover { color: var(--ink); }
+    .reader-lang-btn.active { background: var(--accent); color: #fff; }
+
+    .reader-zh-para {
+      margin: 0 0 15px;
+      font-size: 15.5px;
+      line-height: 1.85;
+      color: var(--ink);
+    }
+
+    .reader-orig-para {
+      margin: 0 0 13px;
+      font-size: 14.5px;
+      line-height: 1.78;
+      color: var(--ink-body);
+    }
+
+    .reader-bi-block {
+      margin-bottom: 16px;
+      padding-bottom: 14px;
+      border-bottom: 1px dashed var(--rule);
+    }
+
+    .reader-bi-block:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+
+    .reader-bi-zh {
+      margin: 0 0 6px;
+      font-size: 15px;
+      line-height: 1.78;
+      color: var(--ink);
+    }
+
+    .reader-bi-orig {
+      margin: 0;
+      font-size: 13px;
+      line-height: 1.66;
+      color: var(--ink-muted);
+    }
+
+    .reader-orig-empty {
+      font-size: 13.5px;
+      color: var(--ink-muted);
+      font-style: italic;
+    }
+
+    .reader-foot {
+      padding: 12px 20px;
+      background: var(--surface);
+      border-top: 1px solid var(--rule);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      flex-shrink: 0;
+    }
+
+    .reader-ext-group {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      font-size: 12.5px;
+    }
+
+    .toast {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      background: var(--ink);
+      color: var(--bg);
+      padding: 10px 16px;
+      border-radius: 8px;
+      font-size: 13px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.22);
+      opacity: 0;
+      transform: translateY(8px);
+      pointer-events: none;
+      transition: all 0.2s ease;
+      z-index: 999;
+    }
+
+    .toast.show { opacity: 1; transform: translateY(0); }
+
+    /* ---- 响应式适配 ---- */
+    @media (max-width: 1040px) {
+      .cards-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .hero-grid { grid-template-columns: 1fr; gap: 20px; }
+      .ribbon-stats { display: none; }
+    }
+
+    @media (max-width: 720px) {
+      .market-ribbon-inner, .masthead, .section-nav, .container { padding-left: 16px; padding-right: 16px; }
+      .section-nav { flex-direction: column; align-items: stretch; padding-top: 4px; padding-bottom: 10px; gap: 8px; }
+      .nav-controls { justify-content: space-between; flex-wrap: wrap; }
+      .search-box { flex: 1; min-width: 130px; width: auto; }
+      .search-box:focus { width: auto; }
+      .cards-grid { grid-template-columns: 1fr; gap: 16px; }
+      .split-card { grid-template-columns: 1fr; gap: 12px; }
+      .brief-stream { padding: 6px 16px 12px; }
+      .masthead-util { font-size: 12px; }
+      .reader-backdrop { padding: 0; align-items: flex-end; }
+      .reader-sheet { max-height: 92vh; border-radius: 14px 14px 0 0; }
+      .reader-scroll { padding: 18px 18px 24px; }
+    }
+
+    /* ---- 左侧东盟 11 国导航栏（FT / EIU 报刊终端风）---- */
+    .site-shell {
+      display: flex;
+      min-height: 100vh;
+      align-items: stretch;
+    }
+
+    .site-main {
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .site-main > .market-ribbon,
+    .site-main > .section-nav-wrap,
+    .site-main > .container,
+    .site-main > .masthead {
+      width: 100%;
+    }
+
+    .country-sidebar {
+      width: 224px;
+      flex: 0 0 224px;
+      position: sticky;
+      top: 0;
+      height: 100vh;
+      overflow-y: auto;
+      background: var(--surface-subtle, #F5EFE4);
+      border-right: 1px solid var(--rule);
+      padding: 14px 10px 16px;
+      display: flex;
+      flex-direction: column;
+      z-index: 70;
+      scrollbar-width: thin;
+    }
+
+    [data-theme="dark"] .country-sidebar {
+      background: #12161C;
+    }
+
+    .sb-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 2px 6px 12px;
+      border-bottom: 1px solid var(--rule);
+      margin-bottom: 10px;
+    }
+
+    .sb-eyebrow {
+      font-size: 9.5px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      line-height: 1.2;
+    }
+
+    .sb-brand {
+      margin: 3px 0 0;
+      font-family: var(--font-serif);
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--ink);
+      letter-spacing: 0.03em;
+      line-height: 1.25;
+    }
+
+    .sb-close-btn {
+      display: none;
+      appearance: none;
+      border: 1px solid var(--rule);
+      background: var(--surface);
+      color: var(--ink-body);
+      width: 28px;
+      height: 28px;
+      border-radius: 6px;
+      font-size: 13px;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .sb-group-label {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      padding: 10px 8px 5px;
+    }
+
+    .sb-nav {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      flex: 1;
+    }
+
+    .sb-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 7px 9px;
+      border-radius: 7px;
+      text-decoration: none;
+      color: var(--ink-body);
+      font-size: 13px;
+      font-weight: 500;
+      border: 1px solid transparent;
+      border-left: 3px solid transparent;
+      transition: background 0.14s ease, color 0.14s ease, border-color 0.14s ease;
+    }
+
+    .sb-item:hover {
+      background: var(--surface);
+      color: var(--ink);
+      border-color: var(--rule);
+      border-left-color: var(--rule-strong);
+    }
+
+    .sb-item.active {
+      background: var(--surface);
+      color: var(--accent);
+      font-weight: 700;
+      border-color: var(--rule);
+      border-left: 3px solid var(--accent);
+      box-shadow: 0 1px 2px rgba(18, 20, 23, 0.05);
+    }
+
+    .sb-item.sb-overview {
+      margin-bottom: 2px;
+      font-weight: 600;
+    }
+
+    .sb-left {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      min-width: 0;
+    }
+
+    .sb-flag {
+      font-size: 15px;
+      line-height: 1;
+      flex-shrink: 0;
+    }
+
+    .sb-name {
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .sb-code {
+      font-size: 10px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      letter-spacing: 0.04em;
+    }
+
+    .sb-right {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      flex-shrink: 0;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .sb-shock-dot {
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--accent);
+      display: none;
+    }
+
+    .sb-shock-dot.show {
+      display: inline-block;
+    }
+
+    .sb-cnt {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      background: var(--surface-warm, #EDE5D8);
+      padding: 1px 6px;
+      border-radius: 99px;
+      min-width: 22px;
+      text-align: center;
+    }
+
+    .sb-item.active .sb-cnt {
+      background: var(--accent-soft, rgba(153, 15, 61, 0.1));
+      color: var(--accent);
+    }
+
+    .sb-foot {
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px solid var(--rule);
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .sb-foot-link {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 8px;
+      border-radius: 6px;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--ink-body);
+      text-decoration: none;
+      border: 1px solid var(--rule);
+      background: var(--surface);
+      transition: border-color 0.14s ease, color 0.14s ease;
+    }
+
+    .sb-foot-link:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .mobile-country-btn {
+      display: none;
+      appearance: none;
+      border: 1px solid var(--accent);
+      background: var(--surface);
+      color: var(--accent);
+      padding: 3px 9px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .sidebar-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 18, 22, 0.45);
+      z-index: 240;
+      backdrop-filter: blur(2px);
+    }
+
+    .sidebar-backdrop.open {
+      display: block;
+    }
+
+    @media (max-width: 1280px) {
+      .cards-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    @media (max-width: 1080px) {
+      .country-sidebar {
+        position: fixed;
+        left: 0;
+        top: 0;
+        bottom: 0;
+        width: 256px;
+        z-index: 250;
+        transform: translateX(-100%);
+        transition: transform 0.2s ease;
+        box-shadow: 0 16px 40px rgba(0, 0, 0, 0.25);
+      }
+      .country-sidebar.open {
+        transform: translateX(0);
+      }
+      .sb-close-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .mobile-country-btn {
+        display: inline-flex;
+      }
+    }
+
+  </style>
+</head>
+<body>
+<div class="site-shell">
+  <aside class="country-sidebar" id="countrySidebar" aria-label="东盟11国切换导航"><div class="sb-head"><div><div class="sb-eyebrow">ASEAN · 11 EMPIRICAL</div><div class="sb-brand">东盟政经终端</div></div><button class="sb-close-btn" id="sidebarCloseBtn" type="button" aria-label="关闭国家菜单">✕</button></div><nav class="sb-nav"><a class="sb-item sb-overview" href="../../../asean/index.html" data-sb-country="asean"><span class="sb-left"><span class="sb-flag">🌏</span><span class="sb-name">东盟全景总览</span></span><span class="sb-right"><span class="sb-cnt" data-sb-count="asean">185</span></span></a><div class="sb-group-label">核心经济体 · ASEAN-6</div><a class="sb-item" href="../../../index.html" data-sb-country="vn"><span class="sb-left"><span class="sb-flag">🇻🇳</span><span class="sb-name">越南</span><span class="sb-code">VN</span></span><span class="sb-right"><span class="sb-shock-dot show" data-sb-shock="vn" title="今日含高冲击事件"></span><span class="sb-cnt" data-sb-count="vn">24</span></span></a><a class="sb-item" href="../../id/index.html" data-sb-country="id"><span class="sb-left"><span class="sb-flag">🇮🇩</span><span class="sb-name">印尼</span><span class="sb-code">ID</span></span><span class="sb-right"><span class="sb-shock-dot show" data-sb-shock="id" title="今日含高冲击事件"></span><span class="sb-cnt" data-sb-count="id">24</span></span></a><a class="sb-item" href="../../th/index.html" data-sb-country="th"><span class="sb-left"><span class="sb-flag">🇹🇭</span><span class="sb-name">泰国</span><span class="sb-code">TH</span></span><span class="sb-right"><span class="sb-shock-dot" data-sb-shock="th" title="今日含高冲击事件"></span><span class="sb-cnt" data-sb-count="th">24</span></span></a><a class="sb-item" href="../../my/index.html" data-sb-country="my"><span class="sb-left"><span class="sb-flag">🇲🇾</span><span class="sb-name">马来西亚</span><span class="sb-code">MY</span></span><span class="sb-right"><span class="sb-shock-dot show" data-sb-shock="my" title="今日含高冲击事件"></span><span class="sb-cnt" data-sb-count="my">24</span></span></a><a class="sb-item active" href="../index.html" data-sb-country="sg"><span class="sb-left"><span class="sb-flag">🇸🇬</span><span class="sb-name">新加坡</span><span class="sb-code">SG</span></span><span class="sb-right"><span class="sb-shock-dot" data-sb-shock="sg" title="今日含高冲击事件"></span><span class="sb-cnt" data-sb-count="sg">1</span></span></a><a class="sb-item" href="../../ph/index.html" data-sb-country="ph"><span class="sb-left"><span class="sb-flag">🇵🇭</span><span class="sb-name">菲律宾</span><span class="sb-code">PH</span></span><span class="sb-right"><span class="sb-shock-dot show" data-sb-shock="ph" title="今日含高冲击事件"></span><span class="sb-cnt" data-sb-count="ph">24</span></span></a><div class="sb-group-label">新兴与前沿 · CLMBT</div><a class="sb-item" href="../../kh/index.html" data-sb-country="kh"><span class="sb-left"><span class="sb-flag">🇰🇭</span><span class="sb-name">柬埔寨</span><span class="sb-code">KH</span></span><span class="sb-right"><span class="sb-shock-dot" data-sb-shock="kh" title="今日含高冲击事件"></span><span class="sb-cnt" data-sb-count="kh">17</span></span></a><a class="sb-item" href="../../la/index.html" data-sb-country="la"><span class="sb-left"><span class="sb-flag">🇱🇦</span><span class="sb-name">老挝</span><span class="sb-code">LA</span></span><span class="sb-right"><span class="sb-shock-dot" data-sb-shock="la" title="今日含高冲击事件"></span><span class="sb-cnt" data-sb-count="la">3</span></span></a><a class="sb-item" href="../../mm/index.html" data-sb-country="mm"><span class="sb-left"><span class="sb-flag">🇲🇲</span><span class="sb-name">缅甸</span><span class="sb-code">MM</span></span><span class="sb-right"><span class="sb-shock-dot show" data-sb-shock="mm" title="今日含高冲击事件"></span><span class="sb-cnt" data-sb-count="mm">13</span></span></a><a class="sb-item" href="../../bn/index.html" data-sb-country="bn"><span class="sb-left"><span class="sb-flag">🇧🇳</span><span class="sb-name">文莱</span><span class="sb-code">BN</span></span><span class="sb-right"><span class="sb-shock-dot" data-sb-shock="bn" title="今日含高冲击事件"></span><span class="sb-cnt" data-sb-count="bn">3</span></span></a><a class="sb-item" href="../../tl/index.html" data-sb-country="tl"><span class="sb-left"><span class="sb-flag">🇹🇱</span><span class="sb-name">东帝汶</span><span class="sb-code">TL</span></span><span class="sb-right"><span class="sb-shock-dot" data-sb-shock="tl" title="今日含高冲击事件"></span><span class="sb-cnt" data-sb-count="tl">5</span></span></a></nav><div class="sb-foot"><a class="sb-foot-link" href="../../../asean/asean_11_countries_latest.pdf" download="东盟11国国别动态合集.pdf">📑 11国合集 PDF (11页)</a><a class="sb-foot-link" href="../../../asean/briefing_latest.pdf" download>📄 东盟联合晨报 (1页)</a><a class="sb-foot-link" href="../../../asean/asean_events_dataset.csv" download>📊 全东盟面板 CSV</a></div></aside><div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+  <div class="site-main">
+  <div class="market-ribbon" role="region" aria-label="市场汇率与本期概览">
+    <div class="market-ribbon-inner">
+      <button class="mobile-country-btn" id="mobileCountryBtn" type="button">☰ 🇸🇬 新加坡 ▾</button>
+      <div class="tk-track"><span class="tk-label">OpenER</span><span class="tk-item"><span class="tk-code">USD/SGD</span><span class="tk-val">1.2953</span><span class="tk-chg flat">+0.00%</span></span><span class="tk-sep">·</span><span class="tk-item"><span class="tk-code">CNY/SGD</span><span class="tk-val">0.1937</span><span class="tk-chg flat">+0.00%</span></span><span class="tk-sep">·</span><span class="tk-item"><span class="tk-code">EUR/SGD</span><span class="tk-val">1.4020</span><span class="tk-chg flat">+0.00%</span></span><span class="tk-sep">·</span><span class="tk-item"><span class="tk-code">JPY/SGD</span><span class="tk-val">0.0081</span><span class="tk-chg flat">+0.00%</span></span><a class="tk-csv" href="../fx_rates.csv" download title="下载日度汇率序列 CSV">下载汇率</a></div>
+      <div class="ribbon-stats">
+        <span>今日精选 <strong>1</strong></span>
+        <span>高冲击 <strong class="accent-num">0</strong></span>
+        <span>沉淀底表 <strong>173</strong></span>
+        <span>信源 <strong>18/18</strong></span>
+      </div>
+    </div>
+  </div>
+
+  <header class="masthead">
+    <div class="masthead-util">
+      <div class="edition-date">
+        <span class="live-dot" aria-hidden="true"></span>
+        <span>2026年12月7日 星期一</span>
+        <span>·</span>
+        <span>更新于 02:26 (UTC+8)</span>
+      </div>
+      <div class="util-actions">
+        <a class="util-btn util-btn-accent" href="2026-12-07.pdf" download="新加坡政经简报_2026-12-07.pdf" title="下载单页 A4 极简早报 PDF（与极简早报一致）">⬇ 下载当期 PDF</a>
+        
+        <a class="util-btn" href="../archive/index.html">往期存档</a>
+        <button class="util-btn" id="copyMdBtn" type="button">复制简报</button>
+        <button class="util-btn" id="downloadCsvBtn" type="button">导出底表 CSV</button>
+        <button class="util-btn" id="refreshBtn" type="button">立即刷新</button>
+        <button class="util-btn" id="themeToggleBtn" type="button" aria-label="切换深浅色主题">☾ 深色</button>
+      </div>
+    </div>
+
+    <div class="masthead-title-block">
+      <div class="brand-eyebrow">SINGAPORE DAILY BRIEFING</div>
+      <h1 class="brand-title">新加坡国别动态每日简报</h1>
+      <p class="brand-sub">覆盖政治、经济、文化、社会、生态、对外外交与军事七大维度的新加坡每日精选动态</p>
+    </div>
+  </header>
+
+  <nav class="section-nav-wrap" aria-label="研究维度与视图切换">
+    <div class="section-nav">
+      <div class="sec-tabs" id="catTabs">
+        <button class="sec-tab active" data-cat="all" type="button">全部 <span class="tab-cnt">1</span></button>
+          <button class="sec-tab" data-cat="politics" type="button">政治 <span class="tab-cnt">0</span></button>
+          <button class="sec-tab" data-cat="economy" type="button">经济 <span class="tab-cnt">1</span></button>
+          <button class="sec-tab" data-cat="culture" type="button">文化 <span class="tab-cnt">0</span></button>
+          <button class="sec-tab" data-cat="society" type="button">社会 <span class="tab-cnt">0</span></button>
+          <button class="sec-tab" data-cat="ecology" type="button">生态 <span class="tab-cnt">0</span></button>
+          <button class="sec-tab" data-cat="diplomacy" type="button">对外外交 <span class="tab-cnt">0</span></button>
+          <button class="sec-tab" data-cat="military" type="button">军事 <span class="tab-cnt">0</span></button>
+      </div>
+      <div class="nav-controls">
+        <button class="shock-toggle" id="shockOnlyBtn" type="button">⚡ 高冲击 (0)</button>
+        <input class="search-box" id="searchInput" type="search" placeholder="搜政治、经济、外交、防务、民生…" aria-label="搜索简报" />
+        <div class="view-switch" role="group" aria-label="视图切换">
+          <button class="view-btn active" data-view="grid" type="button">上图卡片</button>
+          <button class="view-btn" data-view="split" type="button">左图列表</button>
+          <button class="view-btn" data-view="brief" type="button">极简早报</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="snapshot-banner">历史存档期次：<strong>2026-12-07</strong> · <a href="../index.html">返回最新一期简报 →</a></div>
+    <section id="feedContainer"></section>
+
+    <footer class="page-footer">
+      <div class="footer-top">
+        <div>仅供内部研究参考 · 新闻内容与配图版权归原媒体所有</div>
+        <div class="tabular">AI 中文实证提炼 · 信源连通 18/18 · v2.2.0</div>
+      </div>
+      <div class="footer-sources" id="sourceStatus"></div>
+    </footer>
+  </main>
+  </div>
+</div>
+
+  <div class="reader-backdrop" id="readerModal" role="dialog" aria-modal="true" aria-labelledby="readerTitle">
+    <div class="reader-sheet">
+      <div class="reader-head">
+        <div class="reader-head-meta" id="readerMeta"></div>
+        <div class="reader-head-actions">
+          <button class="util-btn" id="readerPrevBtn" type="button">← 上一篇</button>
+          <button class="util-btn" id="readerNextBtn" type="button">下一篇 →</button>
+          <button class="util-btn util-btn-accent" id="readerCloseBtn" type="button" aria-label="关闭阅读窗">✕ 关闭</button>
+        </div>
+      </div>
+      <div class="reader-scroll" id="readerBody"></div>
+      <div class="reader-foot" id="readerFoot"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    const ARTICLES = [{"id": "85c9b53528a7a79e", "category": "economy", "category_label": "经济", "category_full": "经济：发展、产业、财税、金融与贸易", "category_kicker": "ECONOMY, FINANCE & TRADE", "title": "新加坡关注其他国家规避出口限制", "raw_title": "Singapore views countries abusing its position to circumvent export restrictions as a ‘real concern’", "summary": "新加坡认为其他国家规避其出口限制是一种‘真实关切’。", "body_text": "", "body_zh": "", "detail_points": [], "image_url": "", "source_name": "The Straits Times", "lang": "en", "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1aNFJDbE1ocjFxb3o0VlVVMUs4eFNXM3hfR1h6dU5pbGN6NTFhZ3FWTk8xRTUxNFV2eXFaQXh2aVBSbGd3Ti1qUzRoZWV6WDFxbXhxY0dtSWZVc19Ed3c?oc=5", "direct_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1aNFJDbE1ocjFxb3o0VlVVMUs4eFNXM3hfR1h6dU5pbGN6NTFhZ3FWTk8xRTUxNFV2eXFaQXh2aVBSbGd3Ti1qUzRoZWV6WDFxbXhxY0dtSWZVc19Ed3c?oc=5", "published_at": "2026-12-06T16:18:38+00:00", "published_display": "12-07 00:18", "event_date": "2026-12-07", "importance": 4, "shock_level": "medium", "sentiment": "neutral", "sentiment_score": 0.3, "policy_flag": true, "entities": ["新加坡", "出口限制"], "tags": ["新加坡", "出口限制"], "processed_mode": "llm", "summary_basis": "snippet", "source_count": 1, "related_sources": [{"source_name": "The Straits Times", "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1aNFJDbE1ocjFxb3o0VlVVMUs4eFNXM3hfR1h6dU5pbGN6NTFhZ3FWTk8xRTUxNFV2eXFaQXh2aVBSbGd3Ti1qUzRoZWV6WDFxbXhxY0dtSWZVc19Ed3c?oc=5"}]}];
+    const SOURCES = [{"id": "cna_biz", "name": "CNA 亚洲新闻台商业", "lang": "en", "count": 2, "error": null}, {"id": "cna_sg", "name": "CNA 新加坡本地", "lang": "en", "count": 16, "error": null}, {"id": "gnews_zh_finance", "name": "中文新加坡政经快讯", "lang": "zh", "count": 7, "error": null}, {"id": "bt_sg", "name": "商业时报 BT Singapore", "lang": "en", "count": 16, "error": null}, {"id": "gnews_en_intl", "name": "国际外媒新加坡政经", "lang": "en", "count": 2, "error": null}, {"id": "bing_macro", "name": "宏观、通胀与新元市场（Bing）", "lang": "en", "count": 11, "error": null}, {"id": "bing_politics", "name": "政局、预算与治理（Bing）", "lang": "en", "count": 10, "error": null}, {"id": "gnews_en_country_7dim", "name": "新加坡外交防务与社会生态动态", "lang": "en", "count": 13, "error": null}, {"id": "bing_official", "name": "新加坡官方机构（MAS/MTI/SGX/EDB/MOF）", "lang": "en", "count": 11, "error": null}, {"id": "gnews_en_politics", "name": "新加坡政局与治理观察", "lang": "en", "count": 11, "error": null}, {"id": "gnews_en_trade", "name": "新加坡贸易与关税线索", "lang": "en", "count": 11, "error": null}, {"id": "gnews_en_policy", "name": "新加坡金管局与监管线索", "lang": "en", "count": 7, "error": null}, {"id": "gnews_en_credit", "name": "新加坡银行与主权资本", "lang": "en", "count": 11, "error": null}, {"id": "st_biz", "name": "海峡时报商业", "lang": "en", "count": 2, "error": null}, {"id": "st_sg", "name": "海峡时报新加坡", "lang": "en", "count": 16, "error": null}, {"id": "bing_trade", "name": "贸易、关税与芯片管制（Bing）", "lang": "en", "count": 12, "error": null}, {"id": "bing_policy", "name": "金管局与金融监管（Bing）", "lang": "en", "count": 11, "error": null}, {"id": "bing_credit", "name": "银行、主权基金与企业（Bing）", "lang": "en", "count": 10, "error": null}];
+    const BRIEFING_MD = "# 新加坡国别动态每日简报 (2026-12-07)\n> 更新时间：2026-12-07 02:26 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 1 条（高冲击候选 0 条）\n\n## 2. 经济：发展、产业、财税、金融与贸易（1 条）\n\n1. **新加坡关注其他国家规避出口限制**\n   - 新加坡认为其他国家规避其出口限制是一种‘真实关切’。\n   - 来源：The Straits Times（12-07 00:18） | 情绪：中性 | 主体：新加坡 / 出口限制 | [原文](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1aNFJDbE1ocjFxb3o0VlVVMUs4eFNXM3hfR1h6dU5pbGN6NTFhZ3FWTk8xRTUxNFV2eXFaQXh2aVBSbGd3Ti1qUzRoZWV6WDFxbXhxY0dtSWZVc19Ed3c?oc=5)\n";
+    const EVENTS_CSV = "country_code,country_zh,country_en,event_date,published_at_cn,category_code,category_label,shock_level,policy_flag,sentiment,sentiment_score,importance,entities,title,summary,source_name,lang,url,processed_mode\r\nSG,新加坡,Singapore,2026-12-07,2026-12-07 00:18:38,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.3,4,新加坡; 出口限制,新加坡关注其他国家规避出口限制,新加坡认为其他国家规避其出口限制是一种‘真实关切’。,The Straits Times,en,https://news.google.com/rss/articles/CBMiXkFVX3lxTE1aNFJDbE1ocjFxb3o0VlVVMUs4eFNXM3hfR1h6dU5pbGN6NTFhZ3FWTk8xRTUxNFV2eXFaQXh2aVBSbGd3Ti1qUzRoZWV6WDFxbXhxY0dtSWZVc19Ed3c?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-06,2026-12-06 22:56:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.5,4,新加坡; 阿曼; 经济合作,新加坡与阿曼深化经济合作,新加坡与阿曼加强经济联系，探索贸易和经济区合作机会。,联合早报,en,https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbC14Ym1raDJCNXpCZUJuQmJ6bjBHV1JfQzBnVktMYjJzVGtteWlNbXdFSklWSjlnOV9UZTB3UUN6Q2lOOWZRdjBoR1Q2aDN3UmwtWVBxZm9VSENaajBBRVFnd1d6Z0N1TzNyWThaSFdwbnFXZXJqcmRMTXFnOHVJdlRObDZrU2FHdjdWQnoyRVlNTTRGMUF0RWNaXzZwZThJZmxZa005dFludWUzcldIaFVzYTh2Qm5SbjMtZkRneVNLb05lVklUbg?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-06,2026-12-06 22:46:43,economy,经济：发展、产业、财税、金融与贸易,medium,0,positive,0.5,4,新加坡; 阿曼,新加坡与阿曼深化经贸合作,新加坡与阿曼加强经贸合作，挖掘进出口与经济区发展机会。,联合早报,zh,https://news.google.com/rss/articles/CBMicEFVX3lxTE9QVFVNWGQxVW1ZdU9UQlpUN3p0d0hhMXBTVEM4d3NfUlJhWHFicUgyTWh2T3h4dHRQTFR5UkZqTDlTTkxKYW9NNjR0bGhVc0lhUWV6amloX2hfc3Jlc0tLbVZ3NHhfcW1WYTgzQlQ1MHE?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-06,2026-12-06 21:54:12,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.3,4,JS-SEZ; 新加坡; 马来西亚,新加坡与马来西亚同意JS-SEZ蓝图，预计明年年初联合推出,新加坡和马来西亚就JS-SEZ蓝图达成一致，预计明年年初联合推出。,联合早报,en,https://news.google.com/rss/articles/CBMivgFBVV95cUxPOTd5bW9IT3ZoRG5GaGJSN3VLdXFQOXJKbk1LWlJTSS02TS1BNmN2dDFLZFdBeGIyVlRrTkR4YXdlOUhlWHVQVlZuSWY0eWlTXzQzMnRhY3J6bHlQYXFkM1YtbUdQNjNYUE5MdWdfT010SnA1ZjNhWmdSY2t2X3NtMjVqM3l2ai1LMUxPNGNoSU85bWFwVjJpN0lTODdWWTdzMVczaUhCRHg3YTRZRFFVSmpGc3BGc3BCVVM4SV9R?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-06,2026-12-06 20:20:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,negative,0.4,3,捷星航空; 新加坡; 低成本航空,捷星航空退出可能影响新加坡航空市场,捷星航空计划2027年退出新加坡市场，可能导致未来低成本航空选项减少。,CNA 新加坡本地,en,https://www.channelnewsasia.com/singapore/jetstar-airways-budget-airlines-singapore-travellers-6607741,llm\r\nSG,新加坡,Singapore,2026-12-06,2026-12-06 19:59:53,economy,经济：发展、产业、财税、金融与贸易,low,0,positive,0.5,4,Chugai Pharmabody Research; 新加坡,新加坡是亚洲最佳药物研发基地,Chugai Pharmabody Research首席执行官Futa Mimoto表示，新加坡是亚洲最佳的药物研发基地。,联合早报,en,https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYzd3cU9sU1h0SElfa1Q5eGpZUlhDdzdnUUhQb0FycUlxOU9jR0FTT21qWjQxZk5CbTRsTHlQckdiYkZQNkQ5LWsyOWVHSHhpNFJQN2lyVjZoRUVNSHNJUTAyblkzdVdTTXdjQ2hubzRmWTJHWThIM3kybzl6ZEVTRDdCamtPT2p1dDcyNGt5RThGQW9QM2NUeU56ZzdqcktYRTBaQ3g4Sk1Dd3ZJU0ZjNE9mT2NuMElKUFI3ZS1lWnJtbGM?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-06,2026-12-06 19:51:23,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.7,3,新加坡; 零售房地产; 交易额,新加坡零售房地产交易额同比增长,首三季新加坡零售房地产交易额同比增长至74亿元，显示新加坡作为避风港的地位。,联合早报,zh,https://news.google.com/rss/articles/CBMidEFVX3lxTE0tb0tncTRuLTVmSHEtWlNwTHlSUnZIeDEtaUlta3NTOVl6b3RTMmJGWV9SOGhCejllZnI0SUl5bmxjVzR4aFQxcnZRUnJsczFUX244TWJfNnl3U21fUURfOUdMdUg4Q0ZlbXUxTWZscExMSE5F?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-06,2026-12-06 19:05:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,negative,0.3,3,标准银行,标准银行数字银行业务在亚洲和非洲部分地区关闭,标准银行在亚洲和非洲部分地区关闭数字银行业务，加强网络安全控制。,BigGo Finance,en,https://news.google.com/rss/articles/CBMidkFVX3lxTE1udDVQVGVmcXo3TjJZbmFmc0VxWFFJbXZ6WHBsbmpXYVFza3N6SnNZWkpla3VZdTEwXzZsV1JuYzdOOGMzVDR1SzVqaldCaXU5OE1yU3lxSlgyc0E5MUdzdHFKaVFkMk9HZUFjNm9VVTE4bVRiTFE?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-06,2026-12-06 19:00:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.3,4,,2027年投资展望：韧性面临考验,2027年投资者不应过分依赖经济韧性，需做好应对更多挑战的准备。,海峡时报商业,en,https://www.straitstimes.com/business/investing-in-2027-when-resilience-is-put-to-the-test,llm\r\nSG,新加坡,Singapore,2026-12-06,2026-12-06 18:50:00,society,社会：教育、医疗、民生与公共安全,low,1,negative,0.3,3,新加坡警方; OCBC银行,28岁男子因冒充政府官员诈骗被捕,一名28岁的新加坡男子因涉嫌冒充政府官员进行诈骗，将于12月7日被起诉。,海峡时报新加坡,en,https://www.straitstimes.com/singapore/28-year-old-to-be-charged-over-scam-involving-impersonation-of-government-officials,llm\r\nSG,新加坡,Singapore,2026-12-06,2026-12-06 18:20:00,society,社会：教育、医疗、民生与公共安全,low,1,positive,0.6,4,CDAC; 低收入家庭; e-vouchers,低收入家庭将获400元电子券助子女上学,CDAC将向近8500个低收入家庭发放400元电子券，用于支付子女教育相关费用。,海峡时报新加坡,en,https://www.straitstimes.com/singapore/community/about-8500-low-income-families-to-receive-400-in-e-vouchers-from-cdac-to-defray-living-expenses,llm\r\nSG,新加坡,Singapore,2026-12-06,2026-12-06 17:50:29,economy,经济：发展、产业、财税、金融与贸易,medium,0,neutral,0.4,4,CapitaLand Ascott Trust; 悉尼酒店; SGX上市公司,CapitaLand Ascott Trust出售悉尼酒店,CapitaLand Ascott Trust将悉尼酒店出售给SGX上市公司，成交金额1.39亿新元。,Mingtiandi,en,https://news.google.com/rss/articles/CBMivgFBVV95cUxQUkI5SzVZdU85V0E3aHprR0JqTXhYcTNYeGJvZm91dHY1N0xXbzloQzJTVFZYN1ZBVG1HbVphZy1lU3dVdnVtVGNoZmFSWjJNMHR6aXB5aHl3MFlxT3prLXNTM0lrRmxDelBEVUcwbUpLWTVsMThfajg2clZhQkNFWFNIMXFVZEpMN2dZdjZOb1RiVnluSUJVb2NsZHVMSFNQam9wMWxpbzc2b09YbWRYdF9nRDlCM0tHNVlrMjZR?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-06,2026-12-06 16:41:49,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.6,4,安华; 美国芯片出口新规; 新加坡,安华指示评估美国芯片出口新规对新加坡的影响,安华指示相关部门评估美国芯片出口新规对新加坡的影响，涉及新加坡经济领域。,中文新加坡政经快讯,zh,https://news.google.com/rss/articles/CBMipgJBVV95cUxNZ1VQcUlYbXM2RmE1eXg4THlPTjUyUzNkNm5udzlrVVNnWXJIOTgxeU04b0xaT3Y3VTAwYmVEVWgxZkF2LVNKT3QxNGJSemVUZXQ3dHFjWHN2MnBYcTMtdEJUYmxYQmt5NXcxQ0pHLTgzZDUyQm9MQnRQanhJOHZSYllkVWtESmUxUWZNWGx0NWJxcmpOMGNWMmxpeFlUeUpNaXI4T1BqLVExMzN4SF9UZkVTN1NIWjRhNzlncVU4YjljaU5ieDV0cnE3aWxTNHJYVzNqd0pUel9mYnJjYzItVGtWZUhBbGh5Y3Y3a2dFU1cxbS1iZDlYOFUzaGk4Z0t1SThFRFc0alA5NnZwbUxyMno3NWE5RUdyUklYbGRnelJmQ0s5NXc?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-06,2026-12-06 16:09:08,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.5,4,新加坡金管局; Azalea; UOB Kay Hian,新加坡金管局对Azalea和UOB Kay Hian的网络安全事件发出警报,新加坡金管局对Azalea和UOB Kay Hian的网络安全事件发出警报，涉及新加坡金融安全。,Dealroom,en,https://news.google.com/rss/articles/CBMinwJBVV95cUxNSldpRXh5WDM1ZVREdHhtcUl6RVZXMlFEOFBBRFZ5c3pYelkyeXk1MExIMzNiRUpvb0lNb2MyaHMwRG9mSGg4bGZNRzl5UTBud1o2M1kxTGthQWlHSWEwQlg4QVRxcmR6LWczSjVyb3FJaUplRUNXSTZyVzZQUzYtZ2ZaS2l6WXFnWTlxb0E0RnVuNkNpZTVNbWQ3RDdYeHFCckhDTV9UZmxjRXNrMU1iS3p3Rkc1a3MxSjdIWjNSSWpScXdXajJGa29EWXdDUVd4cmpiU1lBWl9ZVm96MVhmSUxJSDVxZHp1QjJCbVNPQUtGX2lLZEstOEdjOUhLTUJLMGE2cTVndU4wRXFKV0Rnc193bTVWWl93eW1CQ0NERQ?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-06,2026-12-06 16:00:58,economy,经济：发展、产业、财税、金融与贸易,low,1,neutral,0.3,4,NODX; 新加坡政府,新加坡为何人抢购高价车牌,新加坡非石油国内出口（NODX）数据表现强劲，但购买高价车牌需十年作废，为何民众仍抢购？,汽车之家,zh,https://news.google.com/rss/articles/CBMiXkFVX3lxTFBaX050VTNacDMwczhpZTBnNl93OG5nQ0RyTktWZy1RZEJUUXFkeGdvMjlKcVVES3d6Ni1GTmJkNWZRcng5T3VUQnhpVFZqdkFXUDAzQ2Z2R0tOX09Lb3c?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-06,2026-12-06 15:52:22,economy,经济：发展、产业、财税、金融与贸易,low,1,negative,0.2,4,印度; 中国; 橡胶,印度建议对中国橡胶、纸张进口征收五年反倾销税,印度建议对中国橡胶、纸张进口征收五年反倾销税。,The Economic Times,en,https://news.google.com/rss/articles/CBMi7gFBVV95cUxPSWpha1pka0l2ZExOUTROZHlvOUhfQ091VjdhUWczdExSMExOa281a3ppVXFuS25TYkFJeW05dl8tOE5Zam1jNE45VG1DZDRvZFlGT1VHMGFtZXNXR1dGLWNWZTFKc1dXNTY2WXRweW5ra3RlZkJZWnFiU3pGa0NPT3ZwMFhyYS1hdUJMcWZKY1ZXbkJMbkd6R3JQQ01zMFRCWWFRY1hrdGFaU1lzUXZ0N3BERDgwWUlWTThsd0FZNWxZRlI2d1pXUVB2aVFzZzkyd3RHOWZKZTROcTVIbE9sRTN0NDV1Z01UZkZjYVp30gHzAUFVX3lxTFBYNXRRTWFuaEZNODd3T0Nfckc0d2E5VHpudGhKZ0lPb3Z1OVVNMFcxNzYwcFVtX20tOXlvS194OEtTOXZ2UExRZWVXWENobUxZYzZ2ZlUzQXdIaFl4MFZwODlZN1NPT1VMTExOdTJPb1prZE9WZkJGZFFMSHFXUDZfOWQ0UjZaQ0NOY1BkY0RIMExLV1AybVp5MlBsRDd5LW1EdkNBVXlEZEVPYzA4cXRFZS1WRkF1LV9lRnR5MjZ2TzdBeWNDLUY0MmhEc3I5cjRlVnhpTzZocFcwWTVUYkhZQzZRSGFobi16WEZsZFRwWDRYUQ?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-06,2026-12-06 15:00:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.3,4,Competition and Consumer Commission of Singapore (CCS); Competition Act; anti-competitive agreements,新加坡竞争法加强执法或引发更多反竞争案件,新加坡竞争与消费者委员会（CCS）在2024年和2025年进行了近20%的反竞争协议调查，预计未来因监管趋严、经济压力和新兴技术而引发的案件数量将增加。,商业时报 BT Singapore,en,https://www.businesstimes.com.sg/singapore/anti-competition-cases-may-rise-stricter-enforcement-economic-pressure-and-new-tech-lawyers,llm\r\nSG,新加坡,Singapore,2026-12-06,2026-12-06 14:48:00,economy,经济：发展、产业、财税、金融与贸易,low,1,negative,0.3,4,MAS; S$NEER; SGX,特朗普关税影响新加坡,新加坡受到特朗普关税政策影响，感到不满。,Sohu,zh,https://news.google.com/rss/articles/CBMijAFBVV95cUxOZ0tLTm9PNlhsOHpVYmdPZ3M2SmpPZlZWZUdiRnlRM2lhNkJUZmtLUUlhVlVxUi0xZ3JLV0x6RVpZZkQzYlI3Z3RROFltek1ScDVzb0tKZ0JyYUhpcXEyZVE4WTQySkhrVVFLbHlwaFd4X0dPTWNpNUlEMG13YXQ2OXVZQUQxellfWUVjaA?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-06,2026-12-06 14:40:05,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.3,4,MAS; S$NEER; SGX,新加坡审查美国对马来西亚芯片出口管制,新加坡总理指示审查美国对马来西亚芯片出口管制措施，可能影响新加坡半导体供应链。,scoop.my,en,https://news.google.com/rss/articles/CBMikwFBVV95cUxOVUpjWC1oMlNVbzBPQzk5WFVRdURLWWFNZENjSEgtSFB5bGdkMHZDM1dKNmZ1dFNfZ3ZrOXowdkVOanYtN1c3NTNXOW1TWmk4ZzRndzdYLURvTFdiU21wQXl5Z0k1cC1RNVNhVFNha1FsdnpBOEpsb0ZUZG8wd1N0cmQyMVRLV3ZtcksybXh6WDY3UU0?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-06,2026-12-06 13:46:20,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.3,4,柔佛-SEZ; 马来西亚; 新加坡,马来西亚和新加坡批准柔佛-SEZ特区草案,马来西亚和新加坡批准了柔佛-SEZ特区的草案，将促进两国经济合作。,BusinessToday Malaysia,en,https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeTlnaEV2X3NoZGlLTno4d0QwTUJZQ0hMVnhlMDZJZU45Zjk1cVRxSl9ONDVScEdYdnJkOFN3Y2JYeTRTcF9udGk0eG1PTEJVZ2FYODI3UVItQWFRVEg0bXNGWjN4LXhTYnZGc3dTOTF6Q0F0alhYLWdhejZxRDdwTzNnR200cTdMMmZ2YWZndEtjMHVmM0ZjQWQzZ25Id19EXy1ydVYtemZHOUNQNC0wR0h4dnl5eFZWZldDVkxpNFp2V0U?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-06,2026-12-06 13:08:25,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.5,4,MAS; 渣打银行,渣打银行恢复网上和手机银行服务 金管局跟进,渣打银行逐步恢复其网上和手机银行服务，新加坡金融管理局正在调查原因。,8world,zh,https://news.google.com/rss/articles/CBMigAFBVV95cUxObWJkNmt1MmlOOUtpbTBNdXppT2YycEdjcnp6b3NfN2RtX244VDlzajA2YkFrbE9FMWgxdkhPTHZ3b0FnbnpnVGRJckxmYk9USEtHcklBZHV3UTFENnJCd01NM181Zk45T3VKb3pfdkc3dXdwQXN3eUhoN0VwU1Z1dw?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-06,2026-12-06 13:02:10,economy,经济：发展、产业、财税、金融与贸易,low,0,negative,0.3,4,美国; 马来西亚; 芯片出口限制,美国芯片出口限制可能影响数万马来西亚工人,美国芯片出口限制可能影响数万马来西亚工人。,Newswav,en,https://news.google.com/rss/articles/CBMitwFBVV95cUxNZVVoS3VkMXlOMUtwbzhuYllCRGZQWnIzNkxuaGZfVmJ6aFB5aS1zYzdJVU1UVk5XNnVDMGQzT18tRW4yUEFfRDhNa0Y2V0pPaGxzSDMwVkJaQnhIeUNYSlFPNldtU0lrcE1UUlczWE5saGdKekZsZFYxbE9xeWsyNXNvdEdJaElmRTdPcXhuVFpRUEExa1lZNHlhckJ6dDByYm9weGlod3BWNU5WZkdwOXRkVVAxSkU?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-06,2026-12-06 13:00:00,economy,经济：发展、产业、财税、金融与贸易,low,1,negative,0.3,4,,新加坡可能拒绝进口印尼电力 因价格过高,新加坡可能拒绝从印尼进口电力，因为价格过高。,IDNFinancials,zh,https://news.google.com/rss/articles/CBMinAJBVV95cUxQSUwwc0Z6eDB4RG5udTRuOE13a0ZjOWtzd1djS2hSUTdjM1BmMkVuYTM3bnFKVS1OdGVMLS1LWHpOQXFiMWVHM1lDSVE4aXI0TTJEV2VPWThseDE4LVpfZG5Zclp1WnZnUThpbjlGRTEzQjVKdWI0SGpLY0xkbTU4TW1BTDZtUDBpb25CNHNySDU2TDFrSzJzSUFGZDFzTDdabFVUaW5iQnpwQTJiQlNaWDFKSU90NzRDUjA2dXhpOUVsWWYtTE0wZEVVdWZ6RGx4WTN6d3kxZ1N0ZVk0WUpCM2wwZV90UUp0UzhtTnVXeXVCaUpSYkw5NnllVWhKN2pxNFNaejNTamtlTF9aZTU2dFZ4QlFsb0FsZjh3Qw?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-06,2026-12-06 12:55:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.5,4,MAS; S$NEER; SGX,马来西亚新加坡同意JS-SEZ最终总体规划,马来西亚和新加坡同意JS-SEZ最终总体规划，并计划于2027年初启动。,The Vibes,en,https://news.google.com/rss/articles/CBMiwAFBVV95cUxNblFJTFNxMzU3Y1diOVIzcTFMbE1oTXRpZkdsNXhGUGUyMnNPeTFlbG9LQVJYRDQ5M3ZHWDh5ckJUd2VfTmZfb3ZudkJOZWVDZ1VnNmJIT2pFejUyT1YxZk4ybkVJX2diUjBSMV8xZWtscTFYNmlyOGtoTWxZRzBTSkl6VW5KY05HeWhubXQxU3haVTh0REE1Z3YwcGtIMEtPbExTVW1LWjNESUVyYkgyUFJkVHNmMTY0d0U1VkZ1c3M?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-06,2026-12-06 12:54:08,diplomacy,对外外交：国际交往与双多边合作,medium,1,neutral,0.3,4,JS-SEZ; 新加坡; 马来西亚,新加坡与马来西亚同意最终版JS-SEZ综合发展计划,新加坡与马来西亚就JS-SEZ综合发展计划达成最终协议，双方将共同推动该区域的发展。,Newswav,en,https://news.google.com/rss/articles/CBMioAFBVV95cUxQajRyRVNfMkNsZ19maXRaZDM5UjN4TWlfRVhjSVYwOF9hdVpjbEgyRVJjRmZtQkQtM3B6eHNTWWhUWlAxYU9DRlVaNmZyUDQzNnk5cjdtMElJbWc4Z0RXc1Vsa29ValVLc3plOVVWTDA5OHB0Z1VzUUMzX1ZGU19vVEtFTEU0b2N1WXc1eXYzNVpWdnRlSGJPZWNHUkRDU0xi?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-06,2026-12-06 12:02:39,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.5,4,JS-SEZ; 马来西亚; 新加坡,马来西亚与新加坡同意最终版JS-SEZ综合计划,马来西亚与新加坡同意最终版JS-SEZ综合计划，涉及经济合作与发展。,FMT Business,en,https://news.google.com/rss/articles/CBMivwFBVV95cUxQQTRUWjFCSEozMHd2Yk1RT1ZnRm1yNTFpWDBVUmMzdXNyNE9FbW04V21UWmdlTTlFRTVoS0hUMFcySzJPdW5NYzZyN21tZ0V2NHJwQUYyUEZuM2lpQnlQZExibmh5S0N0OVlWLUg2dU1GUUtzZ2ZienN4RE5FSDctMXZ0QXZOWW42cFZiQnJBSkVoUU96bWVYVGtaODVqSDdaMzdnNkh1MXhUNDZHZmN4VXUxNmF6cHZ6TjhydXV6bw?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-06,2026-12-06 12:00:09,economy,经济：发展、产业、财税、金融与贸易,low,1,neutral,0.3,3,印尼财富基金; 本地增长; 外国收益,印尼财富基金追求本地增长与外国收益,印尼财富基金同时追求本地经济增长与外国投资收益。,SCMP,en,https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQ1RPLWZHZWYyWVNUWFRBbV9va1luSmJHRElVOHNTQUItcmZLTzdoYThxN0hjSmJWMk1EdW1RTGF0SEVlVzVQTEV0YVlfMnE4cURwR2NGZ1czWDEwaDJKZ3V6YzF0YlRBMU85UHNSa0MxLTZ2cW9KT19WNTJzeHppWmlFMDVSWUVMdlF3RGhvWjRBcmNfYlJrTkY5bEw0MjExNlZvX2M5Vnd6Q3pZell1Y2RBTUpsYm83VVVJSEx5a0dWMnJHOWJDWFZscXJpM1V0Si1jVXJpMy16c2t6Z042VnZWQUM?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-06,2026-12-06 12:00:00,society,社会：教育、医疗、民生与公共安全,medium,1,negative,0.4,4,新加坡雇主; 隐性歧视; 父母身份,新加坡雇主对有子女的求职者存在隐性歧视,一项研究发现，新加坡雇主在招聘时对有子女的求职者存在隐性歧视。,海峡时报新加坡,en,https://www.straitstimes.com/singapore/parenting-education/spore-employers-more-biased-against-working-mums-and-dads-than-they-realise-study,llm\r\nSG,新加坡,Singapore,2026-12-06,2026-12-06 12:00:00,society,社会：教育、医疗、民生与公共安全,low,1,positive,0.7,4,MAS; S$NEER; SGX,新加坡4000儿童有父母在狱中,新加坡有4000名儿童和青少年的父母在狱中，政府推出新系统提供及时支持。,海峡时报新加坡,en,https://www.straitstimes.com/singapore/community/4000-children-in-spore-have-a-parent-in-jail-new-process-to-help-families-with-kin-behind-bars,llm\r\nSG,新加坡,Singapore,2026-12-06,2026-12-06 11:58:16,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.3,4,新加坡,新加坡寻找能源安全协议,新加坡正在寻找能源安全协议，以确保能源供应稳定。,FT,en,https://news.google.com/rss/articles/CBMihAFBVV95cUxPQzlpaTludjBBTWw5WXhKdDliLUZRSjF3LUxTd0RkSnNsWnlQNi0tRF8xbWhzM3d2dlpDM21WeDVVVDJXZTFXem9rVHlRaXk2a0QyYUJCRk5IUjVERUJpaV9uMG00YWxUS0hVMXJ4aGFwVmJ2dWVaQWNVQlp6QWhFVHZkNzY?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-06,2026-12-06 11:50:52,economy,经济：发展、产业、财税、金融与贸易,low,0,negative,0.3,4,标准银行,标准银行亚洲非洲地区服务中断,标准银行在亚洲和非洲地区的服务出现中断，影响了其银行业务。,Business Standard,en,https://news.google.com/rss/articles/CBMi0gFBVV95cUxONkR1bU12eUg1TU9qR09MZ1ZkRzB4czBpZUhnd2NhM05VUld1QVlDVHFQTG5MOEwwcEVGVW5xd2tWd1NrVkxqRHIzMk93a2dyRWV2X0tpNy01cGZoU0hVWVdUMEpFTGtiSWdEZzdZOUhLZ3ZWOThITVE0QU1aZGN5YnVYNV9mME85MjFmQlVDXzVrRUFjZk9Ma2dYa0JEeXVpdGFVUEhoSmdJOGZITjlXNy1sZFg0d0k0dHdSTmtETHNCZzE5clV1UG9UdXZ1WENKRXfSAdcBQVVfeXFMTUIwWnpuYXVzTzhBeXN5M2t1LXZ4S3VwRTU5NGVKX2tRQktPc1l1WTdvajZ2SDJ1WUI2elZnaEd4R3lpZy1aT0dPSDNTR1lUY0Q0a3c3QVJWa0YtQmFNQ3pCdENsSHdsamxQT0dKSUtHcXVMS3JUdFE3aldFZE5oT0l0NFNoSURfMWNxa2pFQTgtMFRvWlVRNmRVZWlac29QaHBHVEY5MTlRbHRSQWRYMkZfdXliNEhQUXZURnZnOW10aGlxa3RNRDhXMmw4SVROcGY2SU1wWE0?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-06,2026-12-06 11:40:34,diplomacy,对外外交：国际交往与双多边合作,medium,1,positive,0.5,4,新加坡; 马来西亚; 综合经济区,新加坡与马来西亚达成综合经济区最终草案,新加坡与马来西亚达成综合经济区最终草案，计划于明年推出。,Traders Union,en,https://news.google.com/rss/articles/CBMipwFBVV95cUxOOFowcmN3QTcxY3pCZFhKNmwzdzZJNlc5T0lndFF4N3JSSTU3MDc5U0M5SUZRS3Q0ZGNNS3JMX19ESFp6cmY5TnkwS3hPRi1YdHo1U3c4Q1JmM1U3SjZxck1sd0YyQlR3NC1sUHBiSjZSZHJhc1J1YTVFdDhDak4tR0gyS2MzczQzTWhHMFlCNEx5OEVrOEV3cnVaNkJJOGJfSksyaU50VQ?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-06,2026-12-06 11:35:00,society,社会：教育、医疗、民生与公共安全,low,1,positive,0.7,3,卫生部长Rahayu Mahzam; 生育治疗; 支持生态系统,卫生部长强调生育治疗支持生态系统,卫生部长Rahayu Mahzam强调，除了补贴外，还需要更广泛的支持生态系统来帮助寻求生育治疗的夫妇。,海峡时报新加坡,en,https://www.straitstimes.com/singapore/health/ecosystem-of-support-needed-for-those-seeking-fertility-treatments-rahayu,llm\r\nSG,新加坡,Singapore,2026-12-06,2026-12-06 10:30:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.7,4,新加坡; 马来西亚; 综合经济特区,新加坡与马来西亚完成综合经济特区计划,新加坡与马来西亚完成综合经济特区计划，计划于2027年加大投资。,The Star,en,https://news.google.com/rss/articles/CBMizAFBVV95cUxQckpXWVExcG9feDh0ZkVGcE8zVmY0ZjlJbjE2cXFudXBTaDRvNmlTbTN5aWtJUkVGRmNkOHNDYkZEVGU2M0N3VWpVS0JkbEtmMldsdlYtUTF5Q2thNm5WOC1lbzVYZGJTVWdHSzNwMHEtWnVmWG40bThRWF9fM2tENDQ3cXotQU5QSjBGYVdEc2lVcndIaEsyRmkyaE9URjVSdzZ3NjZCWGE5VHVGeEpyTHVkbGNkT2toZnkzR2tiUUxwem9QcmxOU0d2LUU?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-06,2026-12-06 10:15:03,politics,政治：党政会议、政策、法治与治理,medium,1,negative,0.3,4,新加坡; 内政部长候选人,新加坡内政部长候选人因种族言论受到批评,新加坡内政部长候选人因发表种族言论受到批评，引发公众关注。,The Korea Times,en,https://news.google.com/rss/articles/CBMizwFBVV95cUxONHlQMHJQa1BabmpqSjItV1BwQVYySUdEMi1Ud3haYW1lNy1EYWo4eTlEbDBLZzVUZkxyaHplbHlWV0JwdnU5TklMN0ZPVjBsNXVleWEzNlpEUU10V01RYUUxWHhRaE95cGFCODlzN1MtNjlvUV9WODN2TE00MlVnUWhwak1RUHh5amtrbEdwQ3g3VE5tU1dQS18ydlE3NnNfX1lyN3dld181NlFDd0t3QXZUYVNMT0F6M1FZd2JrTUtnbHl3TjNGRnZNXzAyU2PSAc8BQVVfeXFMTjR5UDByUGtQWm5qakoyLVdQcEFWMklHRDItVHd4WmFtZTctRGFqOHk5RGwwS2c1VGZMcmh6ZWx5VldCcHZ1OU5JTDdGT1YwbDV1ZXlhMzZaRFFNdFdNUWFFMVh4UWhPeXBhQjg5czdTLTY5b1FfVjgzdkxNNDJVZ1FocGpNUVB4eWpra2xHcEN4N1RObVNXUEtfMnZRNzZzX19Zcjd3ZXdfNTZRQ3dLd0F2VGFTTE9BejNRWXdia01LZ2x5d04zRkZ2TV8wMlNj?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-06,2026-12-06 09:51:15,society,社会：教育、医疗、民生与公共安全,low,1,positive,0.5,3,新加坡领导人; 倪可敏; 霹雳州,新加坡领导人出席霹雳州怡保活动,新加坡领导人倪可敏欢迎新加坡游客前往霹雳州旅游，促进当地旅游业发展。,China Press,zh,https://news.google.com/rss/articles/CBMi3gJBVV95cUxQaUMzd05aaG1qbEp6YnVlU2lKTHRTSXBDSDVjSDFJVVBjQnBKX3JVNXVQOFdZT1NJT05fMUxVRTg2b0NpaFZZVVcwczk4elpmNzJNUkY5ZnhvbU1yNmtYLTdpa0p5U3FfcmhNSGMzVjZNNHBYM0tPTU5KZk1GM0NoREtSb1VUTFFSNEpac2J2d3l2TmdycEhPSVlvc2ozTUlnY3p6OGdSYUxCZDNjQzROZ0ZUNjgwdlpYM1dJdzlKUHBWd0tsQURhbm5hT2Z2bzd3Z2tJVHdkVHVwcTA4aUZfanFFaGs4Yk9oLU9PVkxrcjIyYmYxV0JVUzhMY3lxeUtZYkZXcHVtR19Tc2RCU21qYmpHSlVLWGk4OWxEZ3NhbThiMGFBcXh4LU1yYTdFcUxWbGt1NlpzOUxqY3RDVm85R2xGVnRrX2g4SW9JaldhWUNmZVh1NmF3ZkVJa09jUQ?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-06,2026-12-06 09:48:00,economy,经济：发展、产业、财税、金融与贸易,low,1,neutral,0.3,3,新加坡; TSH子公司; 独立评估员,新加坡任命独立评估员评估TSH子公司 haze 问题,新加坡任命独立评估员评估TSH子公司在 haze 问题上的表现。,BusinessToday Malaysia,en,https://news.google.com/rss/articles/CBMiwAFBVV95cUxOT0U0RXNWMG5BRUQ0UmQzblgtVnB1WnVZMWZDdGRLUjRZSlRIeThYVGp2TkJzdXE4VFRJRFJBcndaVHZydVVjZWUwTTJZaWUwdmVORS1RVGdQcEl3b284Zm1rR3FnNVBGek9VOWxwZFlxUnVPWGRhX1VJMDh4T1Nya1RBM1UzOUM1TFRHSU1qY1ZBcnpsVFF3eGt2TGlONmh1dnJhU0h3Q2FhckFKaXNzLXRNVnJxU09KZEZ1SVA0Yk0?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-06,2026-12-06 09:40:00,economy,经济：发展、产业、财税、金融与贸易,low,1,neutral,0.3,2,标准银行新加坡; 移动服务; 网银服务,标准银行新加坡移动服务恢复 但网银仍无法使用,标准银行新加坡的移动服务已经恢复，但网银服务仍然无法使用。,The Business Times,zh,https://news.google.com/rss/articles/CBMi9AFBVV95cUxNcl9YdXNFUC1uemFvTmI2N1FOdlB5ejJXYml1enJudG96R0xsLWJjUHdiZnNtN1pzblJyUnRWVlZzMGJmVHBsdzk4OHQ1dUVDMjNuN0ZLdk05UGlnM3Y4UmJZSkM0ZVVpM3hLNlRvQUxEQ1B4bWJ2WHhFdzN0VjdpcEpyZXRxQ2podFpnUlJKdnFGU2pmY3JnbmxoQVlzMDFqb2MyRjY5UGRvWk1lWlZrWXVfUDdaakc2d3ZSMG9kZ2IyZllsZzN2UEx2a0xUdVhKUGs2QWtmWXdaNHV2LXUxX0dOS3d6MnlFMW1RSnlmRFhNc05Y?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-06,2026-12-06 09:17:26,economy,经济：发展、产业、财税、金融与贸易,low,0,neutral,0.3,3,Ching Chiat Kwong; 新加坡; 住宅用地,新加坡房地产大亨公司参与竞标住宅用地,新加坡房地产大亨Ching Chiat Kwong的公司参与了价值10900万美元的住宅用地竞标。,VnExpress International,en,https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSWlWeVRQOUw5ZDIxdGNUU2FtQTZNUUtWMUZleWlZSkR2TURocUNNeXVXMlQ3cHBaU1VLLWw0SDJrNDRYblhzODBJOUk3c2tXRnZIRnlWb2pkbWdUbTZOVVNMS1U1bW53UEczTmtoZHNiRUd4Q0MyR0VHU0FDWGxmc1ZTZDFBQ1ZOVzRXX2dCbWtTWUFWNHpQZ0thRTE5eU1QbUtRNlpTZExYU3ZlYWNhNWJPN2JUZl8wbW12UG9tQnd3bU1JTEZzV0piUFhfc1hzSmhzSl9LUjFjdDhtZTdr?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-06,2026-12-06 09:14:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,negative,0.3,4,标准银行; 印度; 新加坡,标准银行在印度、新加坡等市场遭遇数字银行中断,标准银行在印度、新加坡等亚洲和非洲市场遭遇数字银行服务中断，影响客户使用。,lapaasvoice.com,en,https://lapaasvoice.com/standard-chartered-faces-digital-banking-outage-across-india-singapore-and-other-markets/,llm\r\nSG,新加坡,Singapore,2026-12-06,2026-12-06 09:05:32,society,社会：教育、医疗、民生与公共安全,low,1,positive,0.7,3,新加坡教育体系,新加坡教育生态系统：坚实基础，全球表现与国际路径,新加坡教育体系注重基础教育，国际表现优异，提供多种国际教育路径。,Malay Mail,en,https://news.google.com/rss/articles/CBMi_AFBVV95cUxNMm1Qc3pBOEkyWm5wSDQyc1k4cUhabXNtY2hEekNHdDR0dUxxZFJyVXZQT2JsbWxHb2RaN2tVZVEwdDF3Tk02ZnE1TDQyc2RQekQxRXVsc2p4VEdqYUtERm5keGN6WkxWVm44VHVZMHg1ZV8wUnNwc19SbE1iRTBySXpfb3B2QmQtUktUZ3RjZnhzeDRWNEd4VmRza2c1SFNTeGdpbnd1MlpIQjVzWUU4eWoxVWVYTjQwZTFfdnpXRi1zQVp4MHQ4WEE5NW1ydllLdnhUU0VuSXNRR1lxWEx2MFZmenptN3FzZDBfaWVuNi1mTk1oajdwckdZSXnSAfwBQVVfeXFMTTJtUHN6QThJMlpucEg0MnNZOHFIWm1zbWNoRHpDR3Q0dHVMcWRSclV2UE9ibG1sR29kWjdrVWVRMHQxd05NNmZxNUw0MnNkUHpEMUV1bHNqeFRHamFLREZuZHhjelpMVlZuOFR1WTB4NWVfMFJzcHNfUmxNYkUwckl6X29wdkJkLVJLVGd0Y2Z4c3g0VjRHeFZkc2tnNUhTU3hnaW53dTJaSEI1c1lFOHlqMVVlWE40MGUxX3Z6V0Ytc0FaeDB0OFhBOTVtcnZZS3Z4VFNFbklzUUdZcVhMdjBWZnp6bTdxc2QwX2llbjYtZk5NaGo3cHJHWUl5?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-06,2026-12-06 09:00:00,society,社会：教育、医疗、民生与公共安全,low,1,positive,0.7,3,新加坡教育生态系统,新加坡教育生态系统,新加坡教育生态系统的强基础、全球表现和国际路径。,Pan African Visions,en,https://news.google.com/rss/articles/CBMizwFBVV95cUxNaUtOT3ZES3lOeENPRTVvNjJMZ3labVJoenRnZGNEZzVneVMtWFhfMzZTTjg2NVY3RUVZb1VCb3RiZ09MOWhRaER6ZXFGb01HXzdtdGY5WHRfb0xKN1VyZHZVWWk4S3dJMnlmdVg0Z3FqQzhzbVMtaFhfdVlQSlptZ1dVN3RiNzVkQjZObFRUVmZ5b1pUaGRoZEJuUGxJeDN6Rk8zRkdNb2Q0MF8zM1JubzQwZUpUdjc0NFJmTEhCWDV6emlNUm9TUjFzdUNqTnM?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-06,2026-12-06 08:23:00,economy,经济：发展、产业、财税、金融与贸易,low,0,neutral,0.3,3,星展银行,星展银行逐步恢复在线和移动银行业务,星展银行逐步恢复其在线和移动银行业务，其他替代渠道如客服中心、自动柜员机和银行分行仍可使用。,CNA 新加坡本地,en,https://www.channelnewsasia.com/singapore/standard-chartered-bank-singapore-digital-services-down-6607326,llm\r\nSG,新加坡,Singapore,2026-12-06,2026-12-06 07:58:13,politics,政治：党政会议、政策、法治与治理,medium,1,positive,0.8,4,黄循财,新加坡总理黄循财希望新加坡成为‘照亮世界的灯塔’,新加坡总理黄循财在演讲中表示希望新加坡能在全球动荡中成为一道亮光。,The Straits Times,en,https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yWjhKbDROU2lBV3RnNUprN24xbGxNOVk1bmhpYmp6dUZIdGZkYURUSXEwVjB4a1FGVHo1QXA1ZWZZQlRlSHFveFQ3M2xmNTNOZmdwVVdUQjR5clJ4YUE?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-06,2026-12-06 06:12:57,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.4,3,AI芯片走私; 华盛顿; 黄仁勋,华盛顿能否阻止AI芯片走私？,在黄仁勋作证后，美国能否有效阻止AI芯片走私成为关注焦点。,Council on Foreign Relations,en,https://news.google.com/rss/articles/CBMinAFBVV95cUxOM1p1d3FFRm5uUS1tOE45MU11TmU5VjliTUV3a1hEZlNlM3VsN3Jpb0NIWGgxd0c2YXVURjEwS0h0bFhrcmJBOG9Dc0syNWM2em53Y3F1a0tfTlZvVzQzbkpkSktRLWVrRVIxeVR0SGFKRjRLM0pqZ1Z4OEFrclVTdi1OV2NycEdBSXZuYVFHSlh4UEVDVGI3bUJBdEE?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-06,2026-12-06 05:08:27,politics,政治：党政会议、政策、法治与治理,low,1,neutral,0.3,3,黄循财; 新加坡,新加坡总理黄循财比喻新加坡为榴莲,新加坡总理黄循财在某个场合比喻新加坡为榴莲，具体比喻内容未详细说明。,The Straits Times,en,https://news.google.com/rss/articles/CBMiXkFVX3lxTE9oQnhHWjUxSnVCN1NlWE50a3pCdm1tczAyMEZlaHRENy0zbzJ2aWRuMkRRejRlQVEwS3Y5Z0tVa3I0VUtNSDJNWXhGaGNJNVRHX0FqQ19PSVRMYUh4Z2c?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-06,2026-12-06 05:00:00,politics,政治：党政会议、政策、法治与治理,low,1,neutral,0.3,4,Sopnendu Mohanty; 新加坡金融管理局,专家建议先提高消费者对AI支付的理解,专家认为在推广AI支付前，需要先提高消费者的理解力和风险意识，建议推出类似投资产品的消费者教育计划。,海峡时报新加坡,en,https://www.straitstimes.com/tech/pay-for-goods-or-bills-with-an-ai-agent-improve-consumer-literacy-first-say-experts,llm\r\nSG,新加坡,Singapore,2026-12-06,2026-12-06 05:00:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.3,4,电车; 新加坡,电动汽车市场增长，但需更好保护消费者,新加坡电动汽车市场快速增长，但随着更多品牌进入，消费者在经销商倒闭时需要更好的保护措施。,海峡时报新加坡,en,https://www.straitstimes.com/singapore/transport/its-boom-time-for-ev-brands-but-car-buyers-need-better-protections-when-dealerships-fold,llm\r\nSG,新加坡,Singapore,2026-12-06,2026-12-06 05:00:00,economy,经济：发展、产业、财税、金融与贸易,low,1,neutral,0.3,3,OCBC,华侨银行禁止使用AI代理进行交易,华侨银行阻止使用AI代理进行交易，其他银行也建议避免使用。,The Straits Times,en,https://news.google.com/rss/articles/CBMi3wFBVV95cUxPN3FtTmZ3UWJiSVY3YkFva2V3QmJfZVVfQW9hY2RqYjdoclpXZHcwTnRGZzNxeHBnRDk4OGpsQktGSzlKM2YxbXVneUNMYi1SX0dBTllkd3JlYW1lVjJILU94SnRDOVNDY2hsOWlIOHlFQzM0RmRULUgwODF6SnhFZVdSUUlQdVZ3T0dsOVNVRmZJNDRWM1lCbGRhOUFGWV9EaUw0N3UtVWJVa3VmeWlfOVJKSVdrOUthNVpYaDlEOG5PTmo0bEF0OU0xUE5pSXlwR3JWM3NlQmxnaXExcWdv?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-06,2026-12-06 05:00:00,society,社会：教育、医疗、民生与公共安全,medium,1,positive,0.5,3,A*STAR,A*STAR奖学金计划培养新加坡科学人才,A*STAR奖学金计划培养新加坡科学人才，支持生物技术初创企业发展。,海峡时报新加坡,en,https://www.straitstimes.com/singapore/25-years-2000-scholars-how-are-astar-scholarships-helping-to-develop-spores-scientific-talent,llm\r\nSG,新加坡,Singapore,2026-12-06,2026-12-06 05:00:00,economy,经济：发展、产业、财税、金融与贸易,low,0,neutral,0.3,3,大华银行; Muse,大华银行阻止Muse等AI代理交易,大华银行阻止Meta的Muse等第三方AI代理访问其银行平台，其他银行也采取类似措施以防止AI代理自主交易。,海峡时报新加坡,en,https://www.straitstimes.com/tech/ocbc-blocks-ai-agents-like-muse-from-transacting-on-users-behalf-other-banks-discourage-use,llm\r\nSG,新加坡,Singapore,2026-12-06,2026-12-06 00:37:04,society,社会：教育、医疗、民生与公共安全,low,0,positive,0.5,3,新加坡航空; 马来西亚航空; 旅客,新加坡航空与马来西亚航空将允许旅客更改航班,新加坡航空与马来西亚航空将允许符合条件的旅客在2027年初之前更改航班。,The Business Times,en,https://www.msn.com/en-sg/money/general/sia-malaysia-airlines-to-let-travellers-switch-to-earlier-flights-on-singapore-kl-route-from-2027/ar-AA2iWvyd,llm\r\nSG,新加坡,Singapore,2026-12-06,2026-12-06 00:02:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.3,3,SIA; MAS,SIA与MAS推出增强票价安排,新加坡航空与新加坡金融管理局将推出新的票价安排，具体细节未明。,The Manila Times,en,https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaHlQOXg0SE1rVzN1em40cUV3Ynd2MGxqSTdtQ0FhZlQ1UF9VOWRjcWtJYTgwbVU3d21RY3FhN3piWlY4UC01NDBBQVoyNDNUdzBkQU81RklnajVEakJXUHMxOTROYkQyRUdrVWM5a1ZNTm5MWnc4aTAxR3dMcXhBVVE1YUM4NGR5Nk51akhBazVyR2YyTlFWSUJONEh5Mm9BRzRLMUFRb1Z5R1pxVlAtTHFxRnY2alh1VC1N0gHAAUFVX3lxTE5oOEUtem1uUmo4anIweXlIX1dDMFZvZ3h4VVRYM2ZZNUNEbktYdHo5Y2VtdlpZSl9WZTlvQS1xUjV3R3B1eDF2aDNfd0dTcllMMW5CakswVmxBVGVSeWhKR2F4STMtRzc4MFp5U1J6cmpIZVN3Y1I2TWpZSl9iSGZIUUNsbHUwd25iV0NUQ3VkWlNtWnhKTXd5ODZYbGdJVEtEN29GTVhYNUhFM1FGbDlDN2NzZzhFUXBZeVZLeEFibQ?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-06,2026-12-06 00:01:00,diplomacy,对外外交：国际交往与双多边合作,medium,1,positive,0.5,4,新加坡; 能源供应; 区域安全,新加坡寻求能源供应链协议以增强安全,新加坡寻求与邻国签订双边能源供应协议，以增强区域中断和冲突中的安全与韧性。,tradersunion,en,https://tradersunion.com/news/geopolitics-trade/show/4572411-singapore-energy-supply-security/,llm\r\nSG,新加坡,Singapore,2026-12-06,2026-12-06 00:01:00,economy,经济：发展、产业、财税、金融与贸易,low,1,positive,0.6,3,新加坡股市; 海峡时报指数,新加坡股市本周小幅上涨,\"新加坡股市在本周交易中表现平稳，海峡时报指数上涨0.40%，收于5,008.41点。\",BusinessToday,en,https://www.businesstoday.com.my/2026/12/06/thursday-rally-helps-singapore-stocks-end-week-in-the-green/,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 23:59:00,society,社会：教育、医疗、民生与公共安全,low,1,positive,0.7,3,新加坡,新加坡：以人为本的人工智能将重塑现代医疗实践,新加坡将推动以人为本的人工智能技术，以改善医疗保健服务。,OpenGov Asia,en,https://news.google.com/rss/articles/CBMikgFBVV95cUxONHZ3VnFVLU9aaTRlM0x4Z3I0enA0ZXVGY2g4UXI5bGxuQjBQVWVJeldpc0cxckRuTnUybzBjbTVlMnA4Tjk4Qm5idzVFNWlwS3ZWckVDZ0hkRHBRTERYaXU0ZnVVb212dngza3lHcHY4eTdfSmdlTVVsR0lwVkhNTUVIYTlPU0QxZzduY19MN0RqZw?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 23:10:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.6,3,新加坡,新加坡计划测序45万个基因组,新加坡将测序45万个基因组，以推进精准医疗和公共卫生研究。,Forbes,en,https://news.google.com/rss/articles/CBMimgFBVV95cUxQWnRkelVNNDNlUzljZjZlZUxka2VHY01oMXB1Qnh2U1czT3YxVXJ5TE0tdXBVMFJkWTFWQkdoY1RTdVFNa0JzSU5zUS0ySHc1R2w2WVhIREI0QV9XYjZsX1NXVGJ6ZFJnSGg4ZHJReTFnNG9sY3RJX2RyRjh1X1ltdFhhSG5IYjN6YzZQN29zSkI5R3B0YjNTa3VB?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 23:07:09,politics,政治：党政会议、政策、法治与治理,medium,1,neutral,0.3,4,黄循财,黄循财总理谈贸易壁垒,黄循财总理表示，面对贸易壁垒和技术限制，新加坡和马来西亚需通过柔佛新区提升竞争力与韧性。,联合早报,zh,https://news.google.com/rss/articles/CBMicEFVX3lxTE5YektRWWUwT3l3ZzY3aXpYODdVaUtTTnd3ajdET2Jwdm1nQmhGVTNTeEIxNVN2SWF3QUgzY3lJV2RjblBmTTlEUURvRjBlcW9CbWN6TlNnZzZZclNTUUhjUE45YWJFYXBHMl9iWTRNT1Y?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 23:00:00,diplomacy,对外外交：国际交往与双多边合作,medium,1,neutral,0.3,4,马来西亚; 新加坡; 美国贸易政策,马来西亚与新加坡讨论美国贸易政策,马来西亚考虑应对美国贸易和技术政策带来的不确定性，特别是美国对先进人工智能芯片的出口限制。,The Star,en,https://www.msn.com/en-my/news/other/malaysia-singapore-share-notes-on-us-trade-policies/ar-AA2iWHE8,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 23:00:00,diplomacy,对外外交：国际交往与双多边合作,medium,1,neutral,0.4,3,马来西亚; 新加坡; 美国,马来西亚、新加坡对美国贸易政策的关切,马来西亚考虑采取措施应对美国贸易和技术政策的不确定性，特别是美国对先进人工智能芯片的出口限制。,The Star,en,https://www.msn.com/en-my/money/general/malaysia-singapore-share-notes-on-us-trade-policies/ar-AA2iWHE8,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 22:00:48,military,军事：国防建设与防务安全,medium,1,positive,0.8,4,印尼; 美国; 新加坡,印尼、美国海军在印太防务论坛中联合训练,印尼和美国海军在印太防务论坛中进行联合训练，以增强印太海域安全。,新加坡外交防务与社会生态动态,en,https://news.google.com/rss/articles/CBMipwFBVV95cUxQRmJiVnl3RHh4cmk4Wnd2WExFb2EtdW82ZlNvNEZYNW9MQ0Y0NHNCTy13dVppS1VrRGpSTkJ2N1NmVDluNXByTDNHdjN5MjJGVmhqTmREaENNTk41ZzNhTHItTnJFcDRPbVdLUEFNMTM1bERxbUhBTVJaOU0zc1dnVzRKRDRaWjRxcHhHM2FFcndOX280YXlNcTNjVmZEWnoxRHRvU1FwMA?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 21:57:19,society,社会：教育、医疗、民生与公共安全,low,0,negative,0.2,3,新加坡警察,男子追警察时推搡并辱骂被捕,一名34岁男子在追捕过程中推搡警察并辱骂，被逮捕。警方在其身上发现一个电子烟和一个烟弹。,海峡时报新加坡,en,https://www.straitstimes.com/singapore/courts-crime/man-arrested-for-shoving-police-officer-after-chase-on-foot-in-hougang,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 21:22:00,diplomacy,对外外交：国际交往与双多边合作,medium,1,positive,0.6,4,JS-SEZ; Malaysia; Singapore,新加坡与马来西亚同意JS-SEZ最终规划草案，计划2027年初启动,新加坡与马来西亚同意JS-SEZ最终规划草案，计划2027年初启动，具体细节与最新进展请查阅原文报道。,Malay Mail,en,https://www.malaymail.com/news/malaysia/2026/12/06/malaysia-and-singapore-agree-on-final-js-sez-master-plan-draft-eye-early-2027-launch-akmal-nasrullah-says/246171,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 20:14:40,diplomacy,对外外交：国际交往与双多边合作,medium,1,positive,0.7,4,新加坡外长; 马来西亚,新加坡外长表示将推动马来西亚关系新篇章,新加坡外长表示将推动马来西亚关系新篇章，强调信任和善意。,Malay Mail,en,https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbjRldE84RVQxcWwtVDBscTN3OHlreFBxNmlQUUIySXB3TThhUW41dmFzVk5jSWpYRGpUZVNaemViS0x4QnNDTFdHQmczMDJNaWtjaDRySzN2cDU3THJpN1JjMzBvTUlnLU5yVGlJTE1uWTFVRTdJaktHYnhUVkZQblljb0d1T1I4WDdLUVF2UGRtNFY1RENNU3J5d0x4Q3NUelExVE5Fd3JxSXhPR3NzeUNxTXNuT2FCaTVwRzlHLWhfSzBGeGEtd2Rfck1LM1BMSHJjUlN5SUhZd1pSOHpkSDR30gHnAUFVX3lxTE5oTXJSV2h1SGNVeUxKa1Z4akdyVFhaU2V4LWUwMkw5Q2l5ZENCb0szdTJFbWpNR2NrUGVvMHdVRHF5emdNWldSRm5EcFZmaFNQTW1WNTZzd1FsRElIalo2YV9RUE9oY1U2V3RsOXRRODRjTU5DSnllSG5oeG5NWlJlWmVRd093N0hDcjZpc3VjVEVhanQybFBBOW9tZ2x2R2xSbFZCWDAxZzl1eTVuTy1ZXzRfYVdFemhXcUVNZnFKTGFRd092UkxNS1NLS0VrNTEwS21nWlFoMXBrWHk0RHlaUllPMDF1MA?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 19:16:36,ecology,生态：环保、污染治理与绿色发展,medium,1,neutral,0.4,3,印尼公司,新加坡与印尼公司有关的烟霾问题,新加坡与印尼公司有关的烟霾问题涉及印尼公司对新加坡空气质量的影响。,The Straits Times,en,https://news.google.com/rss/articles/CBMiXkFVX3lxTE12LTZsQnVNSE9BeElxVzd1STh4U3VXMm1xbjRUaGtBUXkyTE56WDZZS0N4Mnd6SGZXZG5vamRrREYzOGpTYjRmelMyNnlBRkozMnVkb0xzS2x1bU82RXc?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 19:02:28,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.7,4,海事及港务管理局,《新加坡海事及港务管理局（修正）法案》通过,《新加坡海事及港务管理局（修正）法案》通过，旨在提升海事安全、网络安全及新技术监管水平。,Allen & Gledhill,zh,https://news.google.com/rss/articles/CBMi7gRBVV95cUxPbmJXb2gxeTRXb1pqdWlURnB6b1ZoNlh2dUp4Tmk1QTFBc3FlV2p5M2JfbEM4ZklqOXpxd0FuN1VDQWp2eDI0c3pZVk9adWNsc0ZzUDRrNy1FTnpyNVBNMXVwZ1Q3ZUNaZGxGODNuM2p2MjNERmNTQlQzLXR1eFRIcElqYi1sR3ZtNFpDOWtjdVdRUHVRcG9iVHBydVozaTh1TVVvSTJXSVBSQlQtMG9RbXJaQ3hneEZERzJ5MGxHM0Uzd3p3c2FQejBYYVd6VnhTb1FHNDhUSG5aa2xHSUtvRjNlekE3V0M2U28yTkVMbWwtSWVNN1dGUVdVZ1FOREF5UXVVcXV1cXkwU1lCR0ZrRW5VZUYwVUwzYVI3OFVWVnl0bEN1QnBOQmdKcHRLZ3ctYkg1ckkzX0dqaURaVml4WnpCUWJJQWNkSk9KY2d0am5wQjlrdzhNYmJ6R21PTFJxN282Q3BRY2NzWC04SENrVlNISjJ2Qk50OGtTQjcwSjAzQTZCX3FnM2xkelhrcjBTNGF0MlE4dks3bGVjcmFNUnBoc1RzN0Ytb201R1c4UEIwNFhPQ2hoSGxCbXBNMTlBQ25Ecy0tODZ1MmxhbXJxY2l0dWJvYTllS2JoVVZaaWdxemljZnVJZThTNEtTTXJUSHhuYnVNeHpDclRaYUx3SXhQcVBuRFlXYVNhN25zZkR0TVhxX1p6akVmUkVtbXRmZFkzTlZyYjJmVnBfeS1IN3dTTzhtWW5vbW1vaW5XSXU1RjJHRnNaQlhmMkZmbHRkRzRBWHJvdEhGbVBMZFhBMmJJX29CZWNhOEhuMXhn?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 18:50:09,diplomacy,对外外交：国际交往与双多边合作,medium,1,positive,0.6,4,新加坡; 沙巴; 沙捞越,新加坡总理黄循财宣布2027年在沙巴和沙捞越开设领事馆,新加坡总理黄循财表示，随着空运联系扩大，新加坡计划在2027年于沙巴和沙捞越开设领事馆。,新加坡政局与治理观察,en,https://news.google.com/rss/articles/CBMizwFBVV95cUxQemRmaFJUazZqYndXeG9XVVdaVDBvTDdxUmlkaVhmRG5ZYkZoajBELTJkbjR2eVNUQkk0OW5uOTUzbDdmSzdISUk1VmFhLU5jUnZObmc5NGpyZ28xUHlldy1mOVh3czd3OVgwS3RzSzdTNnl4R194SVVsZmRzcThlejBVWmMwU3VwTFhDYVN2eE42RXRzMXBObThvUEIzODRjeExrT0NZcld0cWV1bnI4Rk5GNWxFQl92SWkxSzZwRFRnNGxkZGFpVXZkZ1ZwRTA?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 18:48:45,diplomacy,对外外交：国际交往与双多边合作,medium,1,positive,0.5,4,安瓦尔; 新加坡; 黄循财,安瓦尔与新加坡总理黄循财在Ipoh探索甘榜巷,马来西亚前总理安瓦尔与新加坡总理黄循财在马来西亚霹雳州首府Ipoh的甘榜巷进行访问，进行‘甘榜’外交。,Malay Mail,en,https://news.google.com/rss/articles/CBMi9gFBVV95cUxOYWlhejFyaENfcXdTMkYwMzd2emNtQUczRWhmNThPbkUyM2ROX3Y1d2c1Z1BBTHpvZkg5OW40RDNIRWR6Ukh3N0w0Ny1YNkgyNklaWkc0UlFWWlBkbkZfV1ZHXzBsLXB3RnFZcDBTc1l0UVlzbmR1LTA3Sm56cHRNZHRReEQ5UmdULUFHQ0hnVnJhRW5naDJSd0VFdXRzMUh2WGFOTlJTTFpfLVA3R1M5STE3ZnlPZWVDZ3RqTG4zelBCQnZLTFNQZi1LNWhRQVo0czc5VDYwWDR3ZG1XX2plMFl1cVVvNUxBeDd2THJLUEtvM3JVMEHSAfsBQVVfeXFMTzVScGg5Mmx0YWNFc0lCMlllRXp3VWN4WjJxRDhpZXktbExxRUlsVU9QT2kzTmY1ZTlQQW9uVHhaRzg3SHllaUxHMnl4Y3RYU0tDQWZsQzRaT1FXYXViY1lHS2VEMy1FM3RSdE5jUmVUZTJ2SThPakpyd1UxbTVMbW9xa1N6VmFMSTBoODd2ZGE3OVdWUGEwaDl2VHh1d1R1QmczSTd0XzZVMGVlSUZLY094cjE0WlAtQW13Vmh5eU5zLXRHaXhxVE5EWUVmZ3hPV2lqSGtUWmpib1BaR3NEV1V0UWdNYTh2U3JKUURORHJ1LTJ6XzMtTFA5dU0?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 18:40:33,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.7,4,Petrolimex; SCIC; Keppel,新加坡与伙伴企业合作开发可持续航空燃料,Petrolimex、SCIC和Keppel合作开发可持续航空燃料，涉及新加坡经济领域。,Vietnam.vn,en,https://news.google.com/rss/articles/CBMiowFBVV95cUxPcHBkeVlIazNIUzVjVTN0ZnpuODNPaFVsVV9SUUhfVnVBMnFoRGlGcjduNF9UajlpV0J1UldOQXhqdHpteXJpb2ZVRDdnV3loeEZkTFY2aWRJSy1xSFhzQ0ZRSnRqY3FvSGt6RmVycW56NnFWWGFIalZtaTMtdjk3UHhzOTJNWE8wcHVzR1JRYzFSWS1KbVdiWTRfM1NOd3BGdUUw?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 18:37:36,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.7,4,新加坡航空; 印度航空; 注资,新加坡航空向印度航空注资9.4亿新元,新加坡航空宣布将向印度航空注资9.4亿新元，以支持印度航空的发展。,New India Abroad,en,https://news.google.com/rss/articles/CBMiowFBVV95cUxOOVBua3lXdjljZ0VfM20ybkpUTHpTcFQ5cWJ1dlB0WkhxcUxOc2c3TG1NU2ZjMDdRTm9ZSWE3NFNYOENPNnhVVTBkM2JDTk9nZHB0R2xHMDJZeWNndE5kSzVNcnc5QUZmSjB3UWxFXy1iLW0ybG1MbkNGVUNScDdKOHJURHhzelJvd2lqYlVBazhuMHZsWklLcG0zeFgwR3ZpcmIw?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 18:26:42,economy,经济：发展、产业、财税、金融与贸易,medium,0,negative,0.3,3,Instarem; Amaze卡,Instarem暂停所有服务并冻结Amaze卡,支付平台Instarem因系统中检测到异常活动而暂停所有服务和冻结Amaze卡，用户无法使用移动应用或网站进行转账或使用Amaze卡支付。,海峡时报新加坡,en,https://www.straitstimes.com/singapore/instarem-suspends-all-services-freezes-amaze-cards-after-detecting-irregular-activity,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 18:19:21,economy,经济：发展、产业、财税、金融与贸易,low,0,neutral,0.3,3,新加坡; 马来西亚航空,新加坡和马来西亚航空将推出增强的票价安排,新加坡和马来西亚航空将推出新的票价安排，但未提供具体细节。,Reuters,en,https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWHFiVEhMWXV1TGdST3VxZE83WllUTGg1MkptWkF6VkZqdVZZMmE5b0dQcGhqU042RlgtWHBqaXV6QlVNNmVaRXlkX1oxRFh6ZFp0aC1vSEFGV3d1aE1uWUtvTmZzSlEzaHdWTi1rN3o3WkRnSS1oYXQ0OHJsNV9nRFA2Y292Nkg0X2xOZ3lRYmNHRGpEbnRJRmU0Z055S2l4eE1qN0FXMkc?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 18:18:00,economy,经济：发展、产业、财税、金融与贸易,medium,0,neutral,0.3,3,新加坡央行,新加坡央行加强网络安全防范,新加坡央行在两家顶级公司发生数据泄露后加强了网络安全防范措施。,The Star,en,https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeDRkZlFsdGp3NktIN2FvMmE2YTR5ZElqMVBhNGNqY1RwbkhwZlBfN251WTgwRmV6V2tkMmNqaXVvdnhKZGlTZjlHRnZLc2dvMmZabkllVDVGM1FEV1dkQnJEbDlBVzJ1aWdWbTNmVTMzS2JrYUJOTmNETEt3SXR2WmZ0bWxqWkJ0ZkdWekJzQUFBX2JtbFBxLUJ6UUtCRWt6Q2g1NUFjR0FvQzU5MklkTmoxM2lrajFDNHg4LXpNWmdlOVBUSWxwRV9yRFVoWlFCbUZCRElRc1FiQQ?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 17:43:00,culture,文化：文旅、文艺、非遗与体育,low,0,positive,0.6,3,新加坡航空; 马来西亚航空; 新加坡总理黄循财,新加坡航空与马来西亚航空开发灵活票价方案,新加坡航空与马来西亚航空将推出灵活票价方案，允许乘客在行程变更时切换至另一航空公司的早班机。,Malay Mail,en,https://www.malaymail.com/news/malaysia/2026/12/05/sia-malaysia-airlines-developing-enhanced-fare-option-for-kl-singapore-travellers/246063,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 17:39:37,diplomacy,对外外交：国际交往与双多边合作,medium,1,positive,0.6,4,马来西亚; 新加坡; 核安全协议,马来西亚与新加坡签署核安全协议,马来西亚与新加坡签署核安全协议，双方均考虑发展核电，涉及新加坡政治与经济动态。,AsiaOne.com,en,https://news.google.com/rss/articles/CBMiugFBVV95cUxOWmtvdHpKdEo3QnprWGEyRThObXBxZ2p1a1RFYzh1b2o5TWNCYjhSaXlPeGdEOHo5SDVfRUl1TVE2NVZkTXZnUUI5YXk4Z3dQS1l6TGpqQk5JSmE3VldwdmFaUzk4RmFVTDBhb0t5dzB4RUM4NFhTbmlNd0hNaEtBemJDb0tfMEJnS2FEemduT25DMl95NmNIWXlQZ2oxcDZnTjRHMUNkdlRoclBFMHBrY2VLY1Z0WWhMTUE?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 17:13:08,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.5,3,新加坡REITs,新加坡REITs面临潜在加息压力,投资者对新加坡REITs保持选择性，因市场预期可能加息。,Beansprout,en,https://news.google.com/rss/articles/CBMiakFVX3lxTE9Eelh2bll1MDY4YlRZUmtTbm9OQXp0SVFLS1d1a2IzLWk4aVUzeTc1M1M0OEJmM0I0WDQ2ZE1JSkFWcHpET3IwRTc0NDRjN3dTQkxPT3NvalBGYTdyS0VPQ3k5LXhNUnJDdWc?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 17:06:30,economy,经济：发展、产业、财税、金融与贸易,medium,1,negative,0.3,3,新加坡股市,新加坡股市下跌4.9%,新加坡股市本周下跌4.9%，创下4月以来最大单周跌幅。,Moomoo,zh,https://news.google.com/rss/articles/CBMipwFBVV95cUxQdXFLb21GT1llYUNYSXczUnZ2andfRkVlYzNCYm41ME8wVXJQakZKZVJDcFVNZUtiZFZNTFZnZXExZGRuY0dXTFFYRFdtWm9TREt2bzgycS0zdF92TWV6bjJrZFNjaGRqVElZUGtEdmlVYWI1UkxibVZITlg3X2Z6MDBkUm1hdW5TWVBEQWJob1k3YW1uU1NjSWF3SjdRbXJSTDUwT3FNYw?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 16:58:00,diplomacy,对外外交：国际交往与双多边合作,low,0,positive,0.7,3,新加坡总理黄循财; 马来西亚总理安华,新加坡与马来西亚在双边争议上取得进展,新加坡与马来西亚在航空管理和海上边界争议上取得进展，并同意进一步加强经济合作。,The Vibes,en,https://www.thevibes.com/articles/news/130395/malaysia-singapore-make-headway-on-decades-old-bilateral-disputes,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 16:10:56,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.5,3,Anwar; 新加坡; 马来西亚,马来西亚与新加坡讨论关税和半导体限制,马来西亚总理安瓦尔与新加坡讨论关税和半导体限制措施，可能涉及经济合作。,Malay Mail,en,https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYmFQanpNcHFsVmlpNmtCMTB6dWI2TDhrV25jakFsUmxWeWduVFNEelhSWU0tdGo0THhmTVk4YlBtWl8xdVBMVzc0aExHMzl1SnNScVFhMEt3XzJpOXRqLU91ZGh5R3JZUk0yR1U0NXJqOTF1V256V2dKN0NsUExobW9tWFQ0TWthektpTUdQdW9hcEoyRXNfamVPa09Wb2JfNEU3eFUxVFdCcHd2THlRM3lvUk02b3ZhQWJ3OGhBa0s2bi1yMTE4a1VWck03TXBNT2kw0gHYAUFVX3lxTE9HS2dxb1NmeV9STTJUc0JfMmNzV29qSk1YWEdOV05scUEzbnhZaHBOSUg4RmxfU0RjRkQya2Z6TnRUdzJrRFF2dE9pcDFQWDdvS0RkVFZhWnVSa0tmTGJnLWhXR1FseF9OSng3aWtFeFlxaWFoZENDM1Y5VG1VeUtVSVBfdk52VHZhcGNCemhOQjdhbzh4ak1hcnd4MlZQSEtPWXBkVGptMU1jbVNsMmQtTzRiWExSbFp2VmF1VXVGbU1MUGRTWkgxaFhsZVptc0F6VDRfTV9QUw?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 15:57:58,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.5,3,马来西亚; 新加坡,马来西亚与新加坡签署柔佛海峡海上边界补充协议,马来西亚与新加坡签署补充协议，进一步明确柔佛海峡海上边界，可能涉及经济合作。,东盟头条,zh,https://news.google.com/rss/articles/CBMiS0FVX3lxTE5tUHo4Rkc0SkVsdkxwWC1HMnFuZ2RqdE9XZGUxYVM3OExtVjlXSlRZN055aGlCT1JsVGZxR0V5cHY4R2ZTbHU2YjlMVQ?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 15:54:19,diplomacy,对外外交：国际交往与双多边合作,medium,1,neutral,0.3,4,MAS; 新加坡金融管理局; 马来西亚,马来西亚新加坡交换核安全协议,马来西亚和新加坡交换核安全协议，双方考虑核能选项。,Malay Mail,en,https://news.google.com/rss/articles/CBMi8gFBVV95cUxQdVRLcnRPaUxTSmItdi1heWhPanFfRDBWTjVmUDFuN3VmU28wZDZrdlBsd1VsV1NwcDllWkhEcUF2M0xITEdVUENtYUdXZVo1NzFQTXViRWJTQUFKQ0VDVTVXdG81RUJrSDQ3UkJYMkZYQzNyNkk2T2VGQllORDRUX3hHTXJLcWduckR2TVl3eEk1cUZDSmwwMGRWd2lwLXhhckFscVY0eFRpdHNiczlGZXVDWTkzOU9ja285aE5MTEtRc2JPRE5jSkJMbFdpYjdsUzA1Qi03UEFVTUdsdWkxQXhJQXEtLXQxZWdpWDRiOXpDd9IB9wFBVV95cUxQYkxtZUpybklXNVZmVW4wdkdJVm9Rd1FLVjBVOG1NTGE1Qkh0ck5oTURiTW5oRlBBR3BQT3VnM0ZDUi1DYXRUUWZEWFljU29jT3Y4Wkd5VUNUVERBLXBVLW9WRE1PaUNwdDlvZ2c0ZFNVVk5PRXRVMmx6c2dLaXZkdC1WRlNRN0dUdDhON0xfeWdrZU9xNDBubFJPdGgtTmZMaTlvd1NpVmpQMkY4VTA5LVNvUVFQbnJaTlNEVml5MFNsQnBJOUtheHY1S0ppTmJ1eWV5ZTVWbFA3NG5FS0JWdjhzSHRmcnJsamtmejcyampGVDR4aHcw?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 15:46:03,diplomacy,对外外交：国际交往与双多边合作,medium,1,positive,0.5,4,MAS; 新加坡金融管理局; 马来西亚,新加坡和马来西亚投资合作,新加坡和马来西亚批准了88.83亿新元的投资，双方展望下阶段的经济特区合作。,Malay Mail,en,https://news.google.com/rss/articles/CBMi_gFBVV95cUxNNWw1V01aaDlsRk1NTlRyNl9FaGw4U0VUaWo2S1hOS25nSTd0VlV5NG9Obnk2MFN5MUZhTGYwM3hpeDVrSVc0U24xNTZ2VU5vTFFIVjluSjRGb0ZsdFdMZGNhcmdKOUJEcGd2aUY4TUNmYzhmUFY1aGY1N3RTamdkaEk1bGVoV0VVNVQyNDZoaHlnTGJENjNUREtObVZMSUtRV1FmY1dPVG9pazJqWTJFZjI3ZUVQenRzeElGU29jTldGVU0wclZWZEdOallQc3lUV0xfcnFPcU1UNHFIV0MxM0YyZjU4OFY3R3pPbFN5RGh3TTl3RldLbk1aazZXQdIB_gFBVV95cUxNNWw1V01aaDlsRk1NTlRyNl9FaGw4U0VUaWo2S1hOS25nSTd0VlV5NG9Obnk2MFN5MUZhTGYwM3hpeDVrSVc0U24xNTZ2VU5vTFFIVjluSjRGb0ZsdFdMZGNhcmdKOUJEcGd2aUY4TUNmYzhmUFY1aGY1N3RTamdkaEk1bGVoV0VVNVQyNDZoaHlnTGJENjNUREtObVZMSUtRV1FmY1dPVG9pazJqWTJFZjI3ZUVQenRzeElGU29jTldGVU0wclZWZEdOallQc3lUV0xfcnFPcU1UNHFIV0MxM0YyZjU4OFY3R3pPbFN5RGh3TTl3RldLbk1aazZXQQ?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 15:38:13,society,社会：教育、医疗、民生与公共安全,low,1,positive,0.6,3,新航; 马航; 黄循财,新航与马航优化机票安排,新加坡航空与马来西亚航空计划在明年初推出优化机票安排，黄循财表示旅客可灵活改搭较早航班。,中文新加坡政经快讯,zh,https://news.google.com/rss/articles/CBMi1wJBVV95cUxOUTB5SnA1Y1hJd3p5WDdiRUNmWkc3cG5qRUhRb21ncThIRXF3VGhaU0FZQzdfbjJ5T2NsZHVIVHljdzd1bVFCQ1FzMWs3QWFLdU1sQTdNU0hHVkIzZHAwX2RvNFdaNlJPZlgxbXhDemk4VEpSMHphMzcxM2JBbko5S19uWkM3UmZsbjVJSzR2Vzh6YzlmTHloZjM0VGxLOS1IN2x2dXFLNUQteDl4bDhuZjd2NWZMOVFCSGtGQm8tcHZ2bkNvbE5odTluMTBYSjJyOXRFb1drRENUNEljamNBck5iYmVDNF83clgzMzRsT1FSTHVGMU84LUIwRF9Yc1J5SktOVkY1aVdtNF9takJVS1FEal9sTUVCZ3IxU3NEVlZpbnQxQTR1eHpWVzllVEo3aTJKdkxrc2xBZVh5R2tjWUphcndzbzhOX0xtU1JZUEtvTVZGdGxZ?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 15:35:56,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.6,4,黄循财; 颜金勇; 新加坡陆交RTS项目,新加坡陆交RTS项目进展顺利，预计2027年2月开通,新加坡交通部长黄循财和财政部长颜金勇表示，新加坡陆交RTS项目已清除关键障碍，预计2027年2月开通。,Malay Mail,en,https://news.google.com/rss/articles/CBMi7gFBVV95cUxQdHVsUWVZZ0pSVTFiaGVsbmQ4NjVfeGpyOFJlWWZDVE5RRkpnbUpxZFYxWDViRHNCUVJ3c3N5LVgtRGRaLUxMT2x2TGNObkJaY3BWNWFKZG5sLURjRmVqOEpYbVBEejFPeHcxZ0Y2UzRucmNjclRUWDN6X0FGcldHbkMzNXJScm5mNkhNalI1RHRyMGxwRDZNbGhhY0IxT0I4ekZ4dnRhRy1wRkZLSC1Xa0RkY1JEMl9Gc0Z0TGRrLWVZM1Q3clNpdE1jUlR6UXFmcFNIdHM1MVNLckxkTGFQaG1NS1JxNEg0Nk5OZHhR0gHzAUFVX3lxTE9teURPZDBtaF9MZjdTVDRkZko0c3U1cG0yZ2NVUXpVYTNyMkFucHlyLUsyam16b2ZaRTBQUm01amNFODlKYWozMDlQZG1ITzN1ajZXTnRWM0k5QlNuY21EbUluWEJyWmJDQ1c1eER0WkxUbW5QQlJ6QXE4MFcxdWlFVFQ5REk4cXk1a1Zwd2hiVEh0VFFVZGVCV2lJeEdkOGVpMkxZTHZaOVR5YS16ZlRXeWpHYXVaUUhNN3VLbVhVcXdIa0EyWVJ6Y1ZaU0RBcThTZmdEc0dwSVVjQmZ2MkhjWjZ0V1hZRVBnZ19RbzRwTkpuaw?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 15:24:02,society,社会：教育、医疗、民生与公共安全,low,1,positive,0.5,4,黄循财; 新航; 马航,新航与马航明年推出优化机票安排,新加坡交通部长黄循财表示，新航与马航明年将推出优化机票安排，旅客可灵活改搭较早航班。,e南洋,zh,https://news.google.com/rss/articles/CBMiY0FVX3lxTE9mYlNRb1RCU25OT1hNUnVfMHdnSm1jdlRwNFM4Y1JzY1FNUE5vMXU4UWVwdl9fUVlwZTBSeEFwUUZGcjRfSTMtMl92X1VpUjBTakFnbFJhSnlleFZQWkZrM1J6NA?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 15:19:58,diplomacy,对外外交：国际交往与双多边合作,medium,1,positive,0.5,4,Malaysia; Singapore; energy,马来西亚、新加坡推进能源与水资源合作,马来西亚和新加坡正在推进双边能源和水资源合作，并将签署五项双边协议。,The Edge Malaysia,en,https://news.google.com/rss/articles/CBMiUEFVX3lxTE8zU1dXV0txTW1BY2VIQ0l1RUlOdWVMcDA3eG85NE9pMUFfelpjODZBd2Z4SDJKSnpnY3hJVjZTM1A4LWswdGxRb1FoZTNSUGFL?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 15:08:51,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.4,4,Malaysia; Singapore; tariffs,马来西亚、新加坡将共同探讨关税和芯片限制策略,马来西亚财政部长安华表示，马来西亚和新加坡将共同探讨关税和芯片限制策略。,BernamaBiz,en,https://news.google.com/rss/articles/CBMiVEFVX3lxTE1jWVFsQ2FFeWN5MExLTHFQdGdFc0swTWhIdGU1TFpHSzdvLUlZdEJpYS1jSFhIaTdVZ2ZHSFUzTy11XzlqOGZkM0FoclpJdmJMQnJVXw?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 15:03:00,economy,经济：发展、产业、财税、金融与贸易,low,0,neutral,0.5,4,标准银行,标准银行新加坡服务中断,标准银行新加坡的移动银行服务已恢复，但在线服务仍不可用。,The Straits Times,en,https://www.straitstimes.com/singapore/standard-chartered-singapores-mobile-service-resumes-but-online-banking-remains-unavailable,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 14:55:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,negative,0.2,4,欧盟; 中国; 新加坡,欧盟启动中国和新加坡SAF反倾销调查,欧盟对中国和新加坡的SAF产品启动反倾销调查，影响A股相关出口企业。,财富号,zh,https://news.google.com/rss/articles/CBMihAJBVV95cUxOWXVtUFhrMElnWXp0SnJlNUdFLThBRHZFQWxvRnhFQlZ2cG9GU3JSUW9qYlBUNFJqYWtnYm1yNEtTZmd2QklWamthN28tZ2w1MXZPNFJHckdMZXhuTUVqeWhJdWVLWHpTWjJCbXZOWE4zOVFhZExiazUzdm5GaWpDVTkyVUZZZnBrbGN4QTRRRmpWMnhGV29xYkVLc1ZSWEo1c1JwQjhfQ0hpSTBsaV95VVhWVUlmQ3QzSWo4RU9xcWNwNmw2Rk91QmpEMmNoNmJtTjdhbTVtaWdNYWpJNDdiNTQ1aTlsNzBZUXVlc3E4OFhqN3hTQkgyaVE0MXNlUF9aM1NJSw?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 14:34:00,society,社会：教育、医疗、民生与公共安全,low,0,positive,0.5,3,新航; 马航; 黄循财,新航与马航明年初推优化机票安排,新航与马航计划在明年初推出优化机票安排，黄循财表示旅客可灵活改搭较早航班。,Bernama,zh,https://news.google.com/rss/articles/CBMiVkFVX3lxTE43T2w4aDczbWpHVDRRYWJmUloyMm5aOEp1eC1yYXhUTVVZRUhQd04zMXJVNms0amRCaWNnNUdFSkFrXzlmLVJsTkVNTmRNQk03YnhnNEpn?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 14:22:39,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.3,3,Malaysia; Singapore; nuclear safety,马来西亚、新加坡加强核安全合作,马来西亚和新加坡加强了在核安全领域的合作。,The Edge Malaysia,en,https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ycnRTLUp2WVFjVjFmWXdDa09acFlpYlhwTlk3VEdlNi03djJ6SVEtSGFQZGtaNktRTmROQVB0WVd4bmhDYkVGMy16ZERlN0tL?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 14:22:00,diplomacy,对外外交：国际交往与双多边合作,medium,1,positive,0.6,4,Malaysia; Singapore; maritime boundary,马来西亚、新加坡签署海上边界补充协议,马来西亚总理安华和新加坡财政部长黄循财在第13届马来西亚-新加坡年度领导人集会上签署了海上边界补充协议和两项谅解备忘录。,Malay Mail,en,https://www.malaymail.com/news/world/2026/12/05/malaysia-singapore-advance-aviation-study-as-malaysia-airlines-sia-traffic-grow/246061,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 14:15:00,politics,政治：党政会议、政策、法治与治理,medium,1,positive,0.7,4,新加坡总理黄循财; 马航; 新航,新加坡总理黄循财：马航与新航开发灵活票价系统,新加坡总理黄循财表示，马航与新航正在开发一种灵活的票价系统，允许乘客在行程改变时自由切换航班。,The Star,en,https://www.thestar.com.my/news/nation/2026/12/05/malaysia-airlines-sia-developing-flexible-fare-system-for-kl-singapore-flyers,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 14:11:49,diplomacy,对外外交：国际交往与双多边合作,medium,1,positive,0.6,3,马来西亚; 新加坡,马新两国推进航空研究,马来西亚与新加坡推进航空研究，新加坡金融管理局和新加坡航空公司交通量增长。,Malay Mail,en,https://news.google.com/rss/articles/CBMiwgFBVV95cUxObDJrM2QxQ0NyUHpWRWs5ckl2eTh2S2VJZ1UzRTVQQXY3eHBnazRZcXRCOU5URDNjQTd6MGRPd1J3Q1ZCeFpxdC1FOThlNVVWY1dsTFpXVmZlLTRoN0hVN1VVa3R5aFZKUWY0YlJmYzZxXzh4MTIxVGJUdUl3VkVzVlM5NVdzQ0ktRVN2UlA3Wm5SMTNrcjZrVk1BWVZHdlByLXY2c2U3d0RGUjViMzdpUmdIXzY1c1VoS0Nxek5FcHROUdIBwgFBVV95cUxObDJrM2QxQ0NyUHpWRWs5ckl2eTh2S2VJZ1UzRTVQQXY3eHBnazRZcXRCOU5URDNjQTd6MGRPd1J3Q1ZCeFpxdC1FOThlNVVWY1dsTFpXVmZlLTRoN0hVN1VVa3R5aFZKUWY0YlJmYzZxXzh4MTIxVGJUdUl3VkVzVlM5NVdzQ0ktRVN2UlA3Wm5SMTNrcjZrVk1BWVZHdlByLXY2c2U3d0RGUjViMzdpUmdIXzY1c1VoS0Nxek5FcHROUQ?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 14:01:25,diplomacy,对外外交：国际交往与双多边合作,medium,1,positive,0.7,4,新加坡总理黄循财; 马来西亚总理安华,新加坡总理黄循财出席联合记者会,新加坡总理黄循财出席了与马来西亚总理安华的第13届新加坡-马来西亚领导人非正式会议联合记者会。,Prime Minister's Office Singapore,en,https://news.google.com/rss/articles/CBMiigJBVV95cUxPeER0X1R4SnBXejRYdHFpY2N0QnRKNVdGbWpXVGdHaUw5ekdSU2huMEg1d0RGSzVBMWI1b2NUU2swR0ZhTmJQcEhqSmUxMnZTTXEzZ2N1UkQwUzVNQ09nNjJhWk5hV0pYVExtd05jYm8yZ3h6b1U2eGw2eFRTN1QtaG82LVJfelpLeW5URFJha0luUV9ib1dlUjYzTUc2M203ZGlpTXdmRXlNaWhWaWRnaVZIeW55b2RqZVl0TnlRZVF4VXE2dXdHV3BJdFl3OVQxOTR4R2lKbm5xalptZDJUOGJiYXlDbVBjUk9QN0hraWdWaUFoYXVqOFA0d0dxdlI2OVRiM29XQ3JxZw?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 13:43:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.5,4,Johor-Singapore Special Economic Zone; Lawrence Wong; Anwar Ibrahim,马来西亚和新加坡推动联合经济区，面对美国关税和芯片限制,美国对华关税和芯片限制使马来西亚和新加坡联合经济区更具吸引力，两国正积极推动该计划。,SCMP,en,https://news.google.com/rss/articles/CBMiygFBVV95cUxOaHNnOE83YkR6R29aQk9yakpIVW92bDNpWUJreU0zT3pPUGNVX3lqS3M3d3Q3bmlpazYtb1pSMWpBZFRkYkMzcFdUU0FBN19EdEVVOW1GR3FSQk9XX2s5QWRJeEphZkhab0NIZ3JfVU5OZ1J6bTRMQ2dyaUZ5a3Y2V2RWX1NWZndQbFkxTjdjY0ZuVU5pMmNZVHljMGR0Q3lNNk5iTjVqbkRvT3pCaWp4dmw2ODg3ZkZ2Mm9qY0c2YWUxZmRCcl8yN3FB0gHKAUFVX3lxTE5RV0dHTWxtOUF3SUVpVEl6dlRCWWhhVUZpNHBWT0dKZ2JMTWxCdkd2TnVJd3YtaXQ2STEyMkJOa3dtbWl2ZEV5bXVMWVE4MzVTaVVCOW8yNldLUUNuTDBzWVQtZ19waVBVNnFKNVk2ZlE2enRHQS1PU2MwSWZuaDZ2YjNqdXJfNmVrQXRLUm9Vd1htcDRSY25KS0ozaW9QRk1wLW9lZTZpcFpkSUVLdmlRb3EwQXdRTnF2bnBkdlFxS29EcUUzRDY5VWc?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 13:38:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.5,4,Johor-Singapore Special Economic Zone; Lawrence Wong,黄循财总理：柔佛—新加坡经济特区更具说服力,黄循财总理表示，柔佛—新加坡经济特区在当前全球贸易不确定性中更具吸引力，不是对美国关税和芯片限制的回应。,The Straits Times,zh,https://news.google.com/rss/articles/CBMiywFBVV95cUxPcGc4cUVGLXZNS1ZZMmllc09nRnliclBzRHVydlZoc2stVmRBbUZVU3hSbWppbWFNLWNkSGc5MEt6b05XU3VpcWE4ZVFBeDE1U2pOZTZuWGg1dHp5ZGhoSlh4QzlQU3Rfb2JvdTV0VWpBdFJjZDlSZnBUNUNEdGhsdTZoN1VuWjZZNkE3X09VWk12dUhOdWNKX1FEY1hvei1WQnNaWDBMU1k3SnVnV29ZY24taGV4YWNkVEg2UndCMXVGUWxTWk15OHVSQQ?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 13:33:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.5,4,Johor-Singapore Special Economic Zone; Lawrence Wong,黄循财总理：柔佛—新加坡经济特区更具说服力,黄循财总理表示，柔佛—新加坡经济特区在当前全球贸易不确定性中更具吸引力，不是对美国关税和芯片限制的回应。,CNA 新加坡本地,en,https://www.channelnewsasia.com/singapore/malaysia-singapore-sez-tariffs-ai-chips-lawrence-wong-anwar-6604511,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 13:12:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.5,4,Johor-Singapore Special Economic Zone; Lawrence Wong,黄循财总理：柔佛—新加坡经济特区更具说服力,黄循财总理表示，柔佛—新加坡经济特区在当前全球贸易不确定性中更具吸引力，不是对美国关税和芯片限制的回应。,The Straits Times,en,https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVTE0VHVwVVRYSGhPbHN6dk9sOF8xTGE4dDdqWTJIMFdFeXJhbG8zbURBeXUxT3VCUWNzZjIwOXhRVDJGeTV0ckwzbTJyUzFWQ3M1RjByT1N0ZlFCS3FfbnpxSVdVRlo5M2RiaVltbERabHdpaXZ0R2FZTzBCSWJ6ektaUzdUVGNWYmJOREZDUkg3RUw3eU1tdmVOS3VBRGhjSjdyZkZDdVZLWVd0cUJtMkRZWl95VWkyUGpNblRlQXk?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 13:11:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.5,4,黄循财; 美国关税; 芯片限制,美国关税与芯片限制促使新加坡—柔佛特区建立必要性增加,黄循财总理表示，美国对华关税与芯片限制使得新加坡—柔佛特区的建立更为必要。,The Business Times,zh,https://news.google.com/rss/articles/CBMiygFBVV95cUxNX3VZVWxPRmNzQmFWb0h4WkN2VTFCT0MzNnUySVlSOTRsWXAxTF9uUS1VejU2aUg2eVBlNUk0NlFrQ2hTZUpxd185WmxwU2wtTW5OSm9lVTJZckd4LWtaQUI0R3BaTG1rdDBZOXNaOXhwdjREVS1yYlNaTlNWbWlFY0pNckdxU1g1M28zeUV2aDR4VzluNWl4NDRiVGFraElkY3ZjczNrOTJyeDZuQzFkcC0wV1JUazE5Z19vSnBJc245REoxeE1UVnZR?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 13:11:00,diplomacy,对外外交：国际交往与双多边合作,medium,1,positive,0.6,4,黄循财; Johor-Singapore SEZ; US关税,黄循财在伊波领导会晤中强调深化经济合作,黄循财在马来西亚-新加坡领导会晤中表示，全球环境变化使Johor-Singapore SEZ更具吸引力，强调加强经济合作。,The Business Times,en,https://www.businesstimes.com.sg/international/us-tariffs-chip-curbs-make-case-johor-singapore-sez-more-compelling-pm-wong,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 13:05:00,diplomacy,对外外交：国际交往与双多边合作,medium,1,positive,0.7,4,新加坡; 马来西亚; 核能协议,新加坡和马来西亚签署核能合作协议,新加坡和马来西亚签署协议，将共享核能知识和安全协议。,The Straits Times,en,https://news.google.com/rss/articles/CBMiygFBVV95cUxQQjI0VXlIRkJNNVJtTFhxVnZUeWdQejBUaTE0a1UwWS0wbWZQLXg1RXU4YkRZLTdZOXFfVmJadVZYNDZlWTFtNm8wNGpMMS1kTi1HVmZuTGZVdXhtNGNsaHdpUUJuNHdUWTl4cTBTbXBQRjc5OHd0dE1meG8tSzMxQ0xoTDZrQXZtSHJfcGVvUjRyWm12ZzVMd3B0WDZUVU1ZODZxOU9JT3RsendzQ0JHSTVjQlFfX2JoMnVIUTIxYW1tTnJ3VUpVLWRn?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 12:23:43,economy,经济：发展、产业、财税、金融与贸易,medium,1,negative,0.4,4,新加坡警方; 香港警方; FBI,新加坡、香港警方与FBI联合行动，查获2230万美元投资诈骗案,新加坡、香港警方与FBI联合行动，查获一起涉及2230万美元的投资诈骗案。,Malay Mail,en,https://news.google.com/rss/articles/CBMi8wFBVV95cUxPdGw0dkIxMnNwSWc5SVEzR3FkYVFLMXpXZ0hHd3lzanc4Ynp1dXh1WWEzZ05Tc3QzRkVib1NrVnhvZDh4U0JoWDJPLXRfV1ZoQnRLbFBUSDlac1Fsb2RWaXpOV1pLVmdnQUk2NXY4YW5XR2VPaWFMWDBLVzFZLWJweEYtM2ZBRVhxcjltNmN4MWFMYTl0alprakhaRWhQMkZzeVVTSWlUTThBalNfMXpRV2hhUFhrSzVRaVgzR295N2JrWTdnUkVfbnJDQnpMNXJ2NHItc2dFQWxtOHFTMWVTX204dmpGWnpKdk16Qm14YldMQXfSAfgBQVVfeXFMT2Z2bjhXV254QWdYTU1vUVBCQmxuNmJVdlo4T193RnYwczViMVlleW4xSlNUMmdTMF94UTdxUzg2U0dHcmI3NGRTYnNVdUdwODROQlJaRFZhTUJUb3FGWWNYY0V6M0NvcUN0VHZTbzhDOG1WMEFnMG9BdkdFMVRmMllmWnVaeTY0WUp5aTF6TlNkY1JuRjhmOGc5UXRKY3JxRVA2LUlybGx4MTNtOEp3YkloOVZsVFdNcFhKRHBPYlllbm8yU3k3TzhIN2xWOG9uVFJaSHl3LWxkd0ZTWTV2VlNIM1JCNHhGZm1DbjlWYmRtSGtSRW9Qa3A?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 12:17:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.5,4,新加坡警方; 香港警方; FBI,新加坡、香港警方及DBS银行联合行动，追回2230万美元,新加坡警方与香港警方、FBI及DBS银行合作，追回2230万美元，涉及投资诈骗案。,Malay Mail,en,https://www.malaymail.com/news/singapore/2026/12/05/singapore-hk-police-fbi-and-dbs-bank-seize-us223m-linked-to-investment-related-scam-in-joint-operation/246034,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 12:14:21,diplomacy,对外外交：国际交往与双多边合作,medium,1,neutral,0.3,4,新加坡; 马来西亚; 黄循财,新加坡与马来西亚应共享美国贸易、关税情况,新加坡总理黄循财在领导人会议上表示，新加坡和马来西亚应共享美国贸易和关税情况，以促进跨境人才流动和航空旅行灵活性。,CNA,en,https://news.google.com/rss/articles/CBMitwFBVV95cUxOU1FhX0hOdGFCNWd1STBzOXRUNmpvYUxEQ09LVllFZVpVRUdGUHBtNmNobW1XYUtPb0pXS05SUzVGQmFnclJiMTdNSklmVlI2Q1UwRUNwaHJlVWV2b1hka2VpYmZMVlRPaXhjVE9JcnRyN3J4RUthTDhXQWJ1QmI3R0pIQmp3MDFDaHAtTnpjQlktYXp2Y0FLd0QxNWlVMVhmZDJ1c084SGZqUGduTVQ2OHlsdElSTXc?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 12:14:21,diplomacy,对外外交：国际交往与双多边合作,medium,1,positive,0.4,3,安华; 马来西亚; 新加坡,安华建议马新分享美国贸易、关税情况,马来西亚和新加坡应分享有关美国贸易和关税情况的信息。,CNA,en,https://news.google.com/rss/articles/CBMi6AFBVV95cUxOX19rM2dsNUtzWGhmYllqUFJBb0xhSmJIamNBMDFwb19IWmMzdjVsei1zSjMwdnBpUFNYeXZ5U0dneE9iYk9Fd0ZtRm1EVmNCMW5od1lZR3BqZDlrRHNqY2NCOGxoV3NaVUhfSHhoX0h1Tk43Qm9wVTRzY09KdFRiMDRYRDNXY2JQVllaNGs1VWFmelMxN0hIdkZLRkhrQjhLb004dVpaQ0lnQU1VVXVSVVQ1LVl1Z0ZQQ181RlR5b0NLUmVTQ0x4T0tkZTJCTWpocTUwU01pSDZ0dXVsLWZoY2JTLVhqd1hp?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 12:14:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.5,4,新加坡; 马来西亚; 黄循财,新加坡总理黄循财与马来西亚总理会晤讨论人才流动,新加坡和马来西亚讨论加强双边经济联系，拟促进两国间专业人才流动，以支持柔佛-新加坡特别经济区的人力需求。,海峡时报新加坡,en,https://www.straitstimes.com/singapore/spore-malaysia-eye-more-talent-flows-have-every-reason-to-work-closer-in-uncertain-world-pm-wong,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 12:13:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.5,4,新加坡; 马来西亚; 美国,新加坡和马来西亚考虑共同应对美国芯片管制,新加坡和马来西亚正在探讨共同策略，以应对美国日益不可预测的贸易和技术限制，保护各自的半导体产业。,The Vibes,en,https://news.google.com/rss/articles/CBMisgFBVV95cUxQQ1owSklLeFdrRmVsVDNBWGppRVNkbjljb3JVdVNvMkxqR1BqZ1RkVEFMNXRES2dtNUJTSU9PWjhHRDBSSDhLZ0Y0QXZnLXFEU2pHc1VNMDlsY1AtOHV4ZF9PSnNjcElTNzlvZkhwZlpjRFNFejN0dDVPZDJfUC1LaGp3dkNqMDJvZVVHSDc5Q3djSHppdktTTi1OZHF6U2VadjB4OGRlekt5NjhkLUk2ZGdB?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 12:13:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.5,4,新加坡; 马来西亚; 美国,马来西亚-新加坡考虑共同应对美国芯片管制,马来西亚总理安华表示，新加坡和马来西亚将加强信息共享，共同应对美国政策带来的挑战，特别是半导体芯片限制。,The Vibes,en,https://www.thevibes.com/articles/news/130379/malaysia-singapore-weigh-joint-response-to-us-chip-curbs,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 12:00:19,economy,经济：发展、产业、财税、金融与贸易,low,0,neutral,0.3,3,新加坡股市,新加坡股市11月第五周暨12月第一周表现,新加坡股市在2026年11月第五周暨12月第一周的表现情况。,Moomoo,zh,https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTHZuTlQzdTVDS3lDdEw4N09jb2NvemhZNktKaTVqLWw5STFmU1hLX0dnWDBmV19KcDlBNVgxa09xWDNaM2c4eXpRcWVOakZlWEs0ZmxsM3djU3dFdnFfN21iTkpRSW1HRkpPYzdNUW4ydHVUV2QtQ3lFZ1ZHbHhaR3FHbEdYaDNiN0lERm1ET3lPbm9QVEl5ZHBwNHBoRldURU5nS1JGdFpTelBQbjhTUTkxLTdHM1dDX01j?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 11:46:00,diplomacy,对外外交：国际交往与双多边合作,medium,1,positive,0.7,4,新加坡总理黄循财; 马来西亚; 新加坡,新加坡总理黄循财称马新在海上边界谈判上取得实质性进展,新加坡总理黄循财表示，马来西亚和新加坡在海上边界谈判上取得了实质性进展，双方已使用现代测绘系统更新了边界坐标。,The Star,en,https://www.thestar.com.my/news/nation/2026/12/05/malaysia-singapore-make-substantial-progress-in-maritime-boundary-talks-says-lawrence-wong,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 11:24:00,diplomacy,对外外交：国际交往与双多边合作,medium,1,positive,0.7,4,新加坡; 马来西亚; 黄循财,新加坡与马来西亚放宽跨境人才流动,新加坡总理黄循财宣布，新加坡与马来西亚将放宽跨境人才流动，提升航空旅行灵活性。,The Business Times,en,https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZ3VOSGEzMFQ2SGFwSk4wYWNrazRqTHdWTGNWVTRVb1BDTURJdmtJS1d2N3RkbnNIWGlJWGlEUnB3R1N4ZThNUHBFSUoyV2Z3Wi1OYWFwRE1tRFJPczYyNmhTdW1ybm1aaGxCZTE2Y1pSYkp3dVVQUk5aaHBHcDZIR2RJc2FDODZfak1aWnI3ZExhRno3VXVxSzZPSnNuNXNGaThFdG5XUTFsOENTZTFIeGdJRzlKMm1fc09xZDlWbUE3d20tb3M4RUpYb2ttMjlkUU1iS1lWWHpaUQ?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 11:24:00,diplomacy,对外外交：国际交往与双多边合作,medium,1,positive,0.5,4,新加坡; 马来西亚; 黄循财,新加坡和马来西亚将简化跨境人才流动,新加坡总理黄循财在领导人会议上表示，新加坡和马来西亚正在讨论简化跨境人才流动的方式，以支持两国的人力需求。,The Business Times,en,https://www.businesstimes.com.sg/international/asean/singapore-malaysia-ease-cross-border-talent-mobility-boost-air-travel-flexibility-pm-wong,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 10:56:46,diplomacy,对外外交：国际交往与双多边合作,low,1,positive,0.6,3,MAS; SIA,MAS与SIA允许KL-Singapore航线乘客转机,MAS与SIA宣布允许KL-Singapore航线乘客在中途转机。,BusinessToday Malaysia,en,https://news.google.com/rss/articles/CBMirgFBVV95cUxPMjlvRmZRS0xtSGpTM0JFUlNfZFZ2SzdwMllIZG1KcHFXWVFSZU1hU25iRjVfa2pmYnNGQW9xQkFQaUJzMVhxenkzeGVQTV8xWW1SVkM1dnU0Z0J1WWZUaUZkYnNuNWlEUjhoWExlU19OUzlMbU12am1IVXZWMmNWUnBuMVJyUm9Ra3ZQWjRPZS1Wb09JVE45eVBfWEEtQmFZSERDci1XeTg2REJYZUE?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 10:27:00,diplomacy,对外外交：国际交往与双多边合作,low,1,positive,0.7,3,黄循财; 马来西亚,黄循财总理：新马关系良好,新加坡总理黄循财表示，新加坡与马来西亚关系非常好，并且双方领导人经常坦诚交流。,联合早报,zh,https://news.google.com/rss/articles/CBMicEFVX3lxTE9TQ1RLRU1SVHJmZDlwVWNKVEV5TkROZmg5dHNod2NDdlZjOXkySEJMdlpJcllZa3JKWE1md0IwNVlKYi15Y3R2bHFLcE5QZ0w5Ymw1TzFoTE9ESGM0SXhwbzRVV21Hb2dPU1FVMlBHY2g?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 10:19:00,diplomacy,对外外交：国际交往与双多边合作,low,1,neutral,0.5,3,新加坡; 马来西亚,新加坡与马来西亚签署补充协议更新马六甲海峡海上边界坐标,新加坡与马来西亚签署补充协议，更新马六甲海峡海上边界坐标，但不改变两国海上边界。,CNA 新加坡本地,en,https://www.channelnewsasia.com/singapore/singapore-malaysia-maritime-boundary-dispute-leaders-retreat-6604236,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 10:18:54,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.5,4,新加坡航空; 马来西亚航空; 黄循财,新加坡与马来西亚航空将推出灵活票价安排,新加坡总理黄循财宣布，新加坡航空与马来西亚航空将推出灵活票价安排，允许乘客在计划改变时在两家航空公司之间切换航班。,Reuters,en,https://www.msn.com/en-us/money/economy/singapore-malaysia-airlines-to-introduce-enhanced-fare-arrangement/ar-AA2iUvtG,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 10:18:54,diplomacy,对外外交：国际交往与双多边合作,low,1,neutral,0.5,3,新加坡航空; 马来西亚航空,新加坡与马来西亚航空推出增强票价安排,新加坡与马来西亚航空公司计划明年推出增强票价安排，允许符合条件的乘客在两家航空公司之间互换更早的航班。,Reuters,en,https://www.msn.com/en-us/money/other/singapore-malaysia-airlines-to-introduce-enhanced-fare-arrangement/ar-AA2iUvtG,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 10:18:41,diplomacy,对外外交：国际交往与双多边合作,medium,1,neutral,0.3,4,新加坡; 马来西亚; 黄循财,新加坡与马来西亚在伊波领导会晤中签署领土水域与核安全协议,新加坡总理黄循财与马来西亚总理安华在伊波举行第三次领导会晤，签署领土水域、核安全及青年体育合作协议。,商业时报 BT Singapore,en,https://www.businesstimes.com.sg/international/asean/singapore-malaysia-exchange-pacts-territorial-waters-nuclear-safety-leaders-retreat-ipoh,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 09:11:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.3,4,新加坡REITs,新加坡REITs在潜在加息前保持选择性,新加坡REITs面临潜在加息压力，部分REITs在历史价格低点，但分红增长潜力存疑。,Growbeansprout,en,https://growbeansprout.com/singapore-reits-dividend-3q2026,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 08:00:00,diplomacy,对外外交：国际交往与双多边合作,medium,1,positive,0.7,4,新加坡总理; 马来西亚总理; 伊波,新加坡总理与马来西亚总理会晤签署多项协议,新加坡总理黄循财与马来西亚总理安华在伊波会晤，签署多项协议，涉及科技、青年和体育合作。,海峡时报新加坡,en,https://www.straitstimes.com/singapore/live-pm-wong-malaysia-pm-anwar-meet-in-ipoh-for-leaders-retreat,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 07:39:00,diplomacy,对外外交：国际交往与双多边合作,medium,1,positive,0.6,4,新加坡总理; Johor; 特殊经济区,新加坡总理强调新加坡— Johor特殊经济区的重要性,新加坡总理黄循财在马来西亚伊波表示，新加坡—Johor特殊经济区的重要性在贸易不确定性中更加凸显，强调该区不是对美关税或AI芯片出口限制的回应，而是为了加强两国联系。,UA.NEWS,en,https://ua.news/en/dovkolo-svitu/premier-singapuru-nazvav-zonu-dzhokhor-singapur-vazhlivishoiu-za-torgovoyi-neviznachenosti-channel-newsasia,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 07:30:00,economy,经济：发展、产业、财税、金融与贸易,low,0,neutral,0.3,3,SIA; AEM; StarHub,本周股市亮点：SIA、AEM、StarHub和UOB-Kay Hian,本周股市亮点包括SIA、AEM、StarHub和UOB-Kay Hian的表现。,The Smart Investor,en,https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVHRTOWo1eFQ5dV9ES3hTUTFSWlRtdGdoV2Ixbk51eElkSEx6clQzSTNBamRRaUVXdlVOaktwU0l1cnZQTm9semYyUXdValhiYmJtRk5LVHQtblprZGZpTFA0VmJicGRObGNzczl6d1pZSDB0VVhGVEhISk1OVjNKTEE1dWt6MkNfT21ZdlhXWTBMakJyV1VsaHdTR1RfVU81Z3dsa3dTVkE?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 07:02:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.5,4,马来西亚; 新加坡; 关税,马来西亚与新加坡探讨关税和芯片限制联合策略,马来西亚与新加坡将探讨联合策略以应对全球贸易壁垒、关税和芯片限制。,theSun,en,https://thesun.my/news/malaysia-singapore-to-explore-joint-strategy-on-tariffs-chip-restrictions/,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 06:00:00,ecology,生态：环保、污染治理与绿色发展,medium,1,positive,0.5,4,Duke-NUS Medical School,新加坡病毒猎人追踪疾病,新加坡研究人员与国际同行合作，追踪新兴病毒，开发治疗方法，为未来疫情做准备。,CNA 新加坡本地,en,https://www.channelnewsasia.com/cna-insider/insider/singapore-scientists-virus-hunters-outbreak-pandemic-threat-china-pakistan-6605216,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 05:43:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.3,4,MAS; 新加坡; 马来西亚,新加坡与马来西亚加强经济区合作应对美关税,新加坡和马来西亚承诺加强共享经济区发展，以抵御美国关税波动，但两国对最终框架仍持谨慎态度。,SCMP,en,https://www.msn.com/en-xl/news/other/malaysia-and-singapore-push-joint-economic-zone-as-us-tariffs-chip-curbs-bite/ar-AA2iTPSP,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 05:43:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.3,4,新加坡; 马来西亚; 美国关税,新加坡和马来西亚加强经济合作以应对美国关税,新加坡和马来西亚承诺加强共享经济区的发展，以抵御美国关税的波动，尽管两国仍在犹豫最终框架。,SCMP,en,https://www.msn.com/en-xl/money/economy/malaysia-and-singapore-push-joint-economic-zone-as-us-tariffs-chip-curbs-bite/ar-AA2iTPSP,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 05:00:00,society,社会：教育、医疗、民生与公共安全,low,0,neutral,0.2,3,新加坡; 大国; 两大强国,新加坡如何在不依赖大国的情况下保持中立,新加坡通过提前准备，能够在不完全依赖大国的情况下与两大强国保持友好关系。,The Straits Times,en,https://www.straitstimes.com/opinion/how-singapore-can-make-its-own-decisions-despite-others-demands,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 04:40:00,diplomacy,对外外交：国际交往与双多边合作,low,0,positive,0.5,3,新加坡; 马来西亚; 黄循财,新加坡总理黄循财与马来西亚总理安华在槟城进行街头外交,新加坡总理黄循财与马来西亚总理安华在槟城的 Concubine Lane 进行了街头外交，与当地民众互动。,Malay Mail,en,https://www.malaymail.com/news/singapore/2026/12/05/cendol-diplomacy-takes-centre-stage-as-anwar-and-singapore-pm-lawrence-wong-explore-ipohs-concubine-lane/246110,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 04:18:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.3,4,MAS; 新加坡; Azalea Investment Management,新加坡金融管理局加强金融领域网络安全,新加坡金融管理局因两家顶级公司发生网络安全事件，加强了金融领域的网络安全措施。,The Star,en,https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/05/singapore-central-bank-steps-up-cyber-vigilance-after-breaches-at-two-top-firms,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 04:08:00,diplomacy,对外外交：国际交往与双多边合作,medium,1,neutral,0.3,4,Malaysia; Singapore; Anwar Ibrahim,马来西亚承诺在与新加坡的海上边界谈判中保护国家利益,马来西亚总理安华表示，马来西亚在与新加坡就海上边界问题进行谈判时，将确保谈判顺利进行并达成建设性解决方案。,theSun,en,https://thesun.my/news/malaysia-committed-to-protecting-interests-in-maritime-talks-with-singapore-anwar/,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 03:11:00,diplomacy,对外外交：国际交往与双多边合作,medium,1,positive,0.5,4,Malaysia; Singapore; Anwar Ibrahim,新加坡计划2027年在沙巴和沙捞越开设领事馆,新加坡总理黄循财确认，新加坡计划在2027年在沙巴和沙捞越开设领事馆，以加强与东马来西亚的外交、旅游和经济联系。,Malay Mail,en,https://www.malaymail.com/news/malaysia/2026/12/05/singapore-expects-to-open-sabah-sarawak-consulates-in-2027-as-air-links-expand-says-pm-lawrence-wong/246078,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 03:03:01,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.3,4,US; Asia; AI,美国芯片限制引发亚洲AI数据中心融资审查加强,美国对芯片的限制导致亚洲地区，尤其是亚洲AI数据中心的融资审查更加严格。,Reuters,en,https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMUI3WHFYX0pvTFJkaC1pcmkwSF9Kd25LX09DdVdlb2tCMG5abjhKYnFHbUJaS3pRSnJoejVxUi0xM3lMU3c0VzFmbW5tZnlhQVpyMFFDVllVdFlfUUxoM25ycnVUWU11djRoWVJXWjRLNTVQOHpfOEcyVnZvcC1MNjE4bGtUZXZ1cm9pdnZ3WkxzOW43TlpQSjFwNk1iY19PWjdZWTUxWlp4WVh0TV8tLVdJbGpSWXZJTDMwYm5lZ0dUdENqNFpEVg?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 01:59:00,diplomacy,对外外交：国际交往与双多边合作,medium,1,positive,0.5,4,Malaysia; Singapore; Anwar Ibrahim,马来西亚和新加坡将探讨应对贸易壁垒和半导体限制策略,马来西亚和新加坡将交换意见，探讨共同策略以应对全球贸易壁垒、关税和半导体限制。,Malay Mail,en,https://www.malaymail.com/news/malaysia/2026/12/05/anwar-malaysia-singapore-to-compare-notes-on-tariffs-semiconductor-restrictions/246069,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 00:00:00,diplomacy,对外外交：国际交往与双多边合作,medium,1,positive,0.8,4,黄循财; 安瓦尔,黄循财与安瓦尔联合声明,新加坡总理黄循财与马来西亚总理安瓦尔在第13届新加坡-马来西亚领导人会晤联合声明中重申了双边关系的承诺。,Prime Minister's Office Singapore (PMO),en,https://www.pmo.gov.sg/newsroom/joint-statement-by-pm-lawrence-wong-and-malaysia-pm-dato-seri-anwar-ibrahim-at-the-13th-malaysia-singapore-leaders-retreat/,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 00:00:00,politics,政治：党政会议、政策、法治与治理,medium,1,neutral,0.3,4,新加坡; 美国; 英伟达,新加坡总理否认美国政府干涉调查,新加坡总理否认美国政府干涉调查中国间谍案，该间谍案涉及英伟达CEO黄仁勋的绯闻。,MEAWW News,en,https://news.meaww.com/fact-check-did-singapore-pm-say-trump-admin-blocked-probe-into-alleged-nvidia-linked-spy,llm\r\nSG,新加坡,Singapore,2026-12-05,2026-12-05 00:00:00,economy,经济：发展、产业、财税、金融与贸易,low,0,negative,0.2,3,新加坡; 海峡时报指数; 交易量,新加坡股市微跌，交易量达138亿新元,新加坡股市周五收盘下跌，海峡时报指数（STI）下跌相关，交易量达到相关亿新元。,BusinessToday,en,https://www.businesstoday.com.my/2026/12/05/singapore-shares-edge-lower-trading-volume-hits-s1-38-billion/,llm\r\nSG,新加坡,Singapore,2026-12-04,2026-12-04 23:46:08,politics,政治：党政会议、政策、法治与治理,medium,1,positive,0.4,4,新加坡; 马来西亚; 总理,新加坡总理与马来西亚总理会面，强调深化双边关系,新加坡总理黄循财与马来西亚总理安瓦尔在马来西亚会面，讨论深化两国关系。,CNA 新加坡本地,en,https://www.channelnewsasia.com/singapore/pm-wong-anwar-ipoh-singapore-malaysia-retreat-6605516,llm\r\nSG,新加坡,Singapore,2026-12-04,2026-12-04 23:28:00,economy,经济：发展、产业、财税、金融与贸易,low,1,neutral,0.3,3,新加坡; 诈骗案; 银行账户,新加坡扣押2230万新元投资诈骗案赃款,新加坡当局扣押了相关万新元的诈骗案赃款，涉及两家银行账户。,The Star,en,https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/04/us223mil-in-investment-related-scam-proceeds-seized-in-singapore,llm\r\nSG,新加坡,Singapore,2026-12-04,2026-12-04 22:56:54,economy,经济：发展、产业、财税、金融与贸易,medium,1,negative,0.4,4,金管局; BGC,BGC前经纪员涉可疑燃料交易 金管局已介入,BGC前经纪员涉嫌参与可疑燃料交易，新加坡金管局已介入调查。,联合早报,zh,https://news.google.com/rss/articles/CBMidEFVX3lxTE1lbTVTUlB6clZfS0M0M3gxOGtJNmlaM0pmYkliWlgxQzNJV0oweDN2RGt1YWFCdGZ3UzNoaTY1alJQLXNBRWM4elhkRGtzeUJZbkptOG15eGFSd0xNZVpBMmd2b2czM005RWdDZU5JVm9LZnpJ?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-04,2026-12-04 22:54:12,economy,经济：发展、产业、财税、金融与贸易,low,0,neutral,0.3,3,印尼; 新加坡,印尼出口绿电新加坡不会全收,印尼计划出口绿色电力，但新加坡表示不会全数接受。,联合早报,zh,https://news.google.com/rss/articles/CBMicEFVX3lxTFA2N1UyaXdUZDVxY3MzUGJPRE1NSjhmeVJ0MDJpUkZUT2czRlg2THVvZnFyR3R6ekw2V0lBa0pBeWxpdnFGbWNUNk9pbkJVYVE1M0Y0SGlOZFBLV3FDTWx2Y0lKRDlDdVJUal9DMVU3czY?oc=5,llm\r\nSG,新加坡,Singapore,2026-12-04,2026-12-04 20:57:55,economy,经济：发展、产业、财税、金融与贸易,low,1,neutral,0.3,4,StarHub; M1; Infocomm Media Development Authority (IMDA),星展和M1承诺合并后一年内维持部分低价计划,星展和M1承诺在合并后的一年内维持部分低价移动和宽带计划，并保证现有合同客户的费用不变。,CNA 新加坡本地,en,https://www.channelnewsasia.com/singapore/m1-starhub-merger-low-cost-plans-merger-6605061,llm\r\nSG,新加坡,Singapore,2026-12-04,2026-12-04 20:54:22,economy,经济：发展、产业、财税、金融与贸易,low,1,negative,0.3,4,METI; Indonesian Energy Minister Bahlil Lahadalia; Indonesia,新加坡拒绝以0.27美元/千瓦时的价格从印尼进口电力,新加坡能源、贸易和工业部表示，印尼能源部长提议的价格远高于当前商业和家庭支付的价格，电力进口必须具有商业可行性且成本竞争力。,商业时报 BT Singapore,en,https://www.businesstimes.com.sg/singapore/singapore-unlikely-import-electricity-indonesia-proposed-price-us0-27kwh-meti,llm\r\nSG,新加坡,Singapore,2026-12-04,2026-12-04 19:56:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,negative,0.3,4,新加坡; 印尼; 绿色电力,新加坡绿色电力进口面临融资难题,新加坡绿色电力进口面临融资难题，具体细节与最新进展请查阅原文报道。,briefs,en,https://www.briefs.co/news/five-year-permits-collide-with-20-year-financing-clouding-si/,llm\r\nSG,新加坡,Singapore,2026-12-04,2026-12-04 19:43:00,economy,经济：发展、产业、财税、金融与贸易,medium,0,neutral,0.3,4,StarHub; M1; Infocomm Media Development Authority (IMDA),星邮M1合并将主导新加坡家庭宽带市场,星邮与M1合并后将占据新加坡家庭宽带市场约53%份额，移动市场约三分之一份额。合并后，两家电信公司承诺保留部分优惠计划一年，较之前提议的两年计划减半。,The Business Times,en,https://www.businesstimes.com.sg/companies-markets/starhub-m1-merger-command-53-singapores-home-broadband-market-third-mobile-market,llm\r\nSG,新加坡,Singapore,2026-12-04,2026-12-04 19:19:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.6,4,新加坡; 投资诈骗; 警方,新加坡扣押2900万新元投资诈骗款项,新加坡当局扣押了与投资诈骗案相关的2900万新元，并对涉嫌账户持有人进行调查。,The Straits Times,en,https://www.straitstimes.com/singapore/29-million-in-investment-related-scam-proceeds-seized-in-singapore,llm\r\nSG,新加坡,Singapore,2026-12-04,2026-12-04 18:45:00,economy,经济：发展、产业、财税、金融与贸易,medium,0,neutral,0.3,4,Nvidia; US lawmakers; Bloomberg,美国和新加坡芯片股反弹，Nvidia股价承压,尽管Nvidia股价承压，美国和新加坡的芯片股仍有所反弹。Nvidia CEO在参议院听证会上面临严厉质询。,商业时报 BT Singapore,en,https://www.businesstimes.com.sg/singapore/daily-debrief-what-happened-today-dec-43,llm\r\nSG,新加坡,Singapore,2026-12-04,2026-12-04 18:35:00,economy,经济：发展、产业、财税、金融与贸易,medium,0,neutral,0.3,4,Sembcorp; Petronas; Sembcorp Fuels,胜科工业与马来西亚Petronas达成LNG贸易协议,胜科工业与马来西亚国家石油公司Petronas达成协议，未来双方将进行LNG货物贸易。目前双方尚未进行LNG货物交易。,海峡时报商业,en,https://www.straitstimes.com/business/sembcorp-unit-enters-agreement-with-malaysias-petronas-to-trade-lng,llm\r\nSG,新加坡,Singapore,2026-12-04,2026-12-04 18:30:38,economy,经济：发展、产业、财税、金融与贸易,low,0,negative,0.3,4,新加坡股市; 海峡时报指数,新加坡股市下跌，海峡时报指数下跌0.1%,新加坡股市整体下跌，成交额为905.5百万股，总市值1.4亿新元。,商业时报 BT Singapore,en,https://www.businesstimes.com.sg/companies-markets/singapore-stocks-fall-amid-regional-downturn-sti-down-0-1,llm\r\nSG,新加坡,Singapore,2026-12-04,2026-12-04 17:31:04,economy,经济：发展、产业、财税、金融与贸易,low,0,negative,0.3,4,Business Insider; 新加坡,新加坡商业时报：Business Insider裁员近半,Business Insider将在全球裁员中削减新加坡近一半的员工，新加坡有九名员工受到影响。,商业时报 BT Singapore,en,https://www.businesstimes.com.sg/singapore/business-insider-cut-nearly-half-staff-singapore-global-layoffs,llm\r\nSG,新加坡,Singapore,2026-12-04,2026-12-04 17:06:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.5,4,新加坡金融管理局; Azalea Investment Management; UOB,新加坡加强金融领域网络安全监控,新加坡金融管理局因两家金融机构的数据泄露事件，加强了金融领域的网络安全监控。,Malay Mail,en,https://www.malaymail.com/news/singapore/2026/12/04/singapore-ramps-up-cyber-monitoring-after-customer-data-breaches-at-two-financial-firms/245962,llm\r\nSG,新加坡,Singapore,2026-12-04,2026-12-04 17:05:15,economy,经济：发展、产业、财税、金融与贸易,low,0,negative,0.3,4,Ninja Van; 新加坡,新加坡快递公司Ninja Van停止服务,Ninja Van将停止新加坡的取件、送货服务和C2C配送，最后一笔包裹将于12月28日由合作伙伴收集。,商业时报 BT Singapore,en,https://www.businesstimes.com.sg/singapore/ninja-van-end-pick-drop-services-and-consumer-consumer-deliveries-singapore,llm\r\nSG,新加坡,Singapore,2026-12-04,2026-12-04 14:55:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,negative,0.4,3,Cantor; BGC; 新加坡当局,Cantor支持的BGC向新加坡当局报告可疑交易,Bloomberg报道，Cantor支持的BGC在2022年至2025年间为沙特阿美单位安排的定期可疑交易引起了新加坡当局的关注。,海峡时报商业,en,https://www.straitstimes.com/business/cantor-backed-bgc-alerts-police-over-unusual-trades,llm\r\nSG,新加坡,Singapore,2026-12-04,2026-12-04 14:01:00,ecology,生态：环保、污染治理与绿色发展,low,1,neutral,0.5,3,AirAsia; 碳税,AirAsia将从2027年1月15日起对国际航班征收最高4.60元碳税,AirAsia计划从2027年1月15日起对国际航班征收最高4.60元的碳税。,海峡时报商业,en,https://www.straitstimes.com/business/airasia-to-enforce-up-to-4-60-carbon-surcharge-on-international-flights-from-jan-15-2027,llm\r\nSG,新加坡,Singapore,2026-12-04,2026-12-04 12:35:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.3,4,US Trade Representative; Central Provident Fund; Singapore,美国贸易代表警告勿让关税头条重写新加坡长期政策,美国贸易代表在2026年报告中指出，新加坡的中央公积金制度和高储蓄率等因素抑制了当地消费，推高了当前...,The Edge Singapore,en,https://www.theedgesingapore.com/views/singapore-economy/dont-let-tariff-headlines-rewrite-singapores-long-term-playbook,llm\r\nSG,新加坡,Singapore,2026-12-04,2026-12-04 11:35:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.5,4,Singapore dollar bonds; Singapore,新加坡元债券成为避险资产,新加坡元计价债券因新加坡强劲的货币、稳健的主权资产负债表和稳定的财政与货币政策而受到青睐。,The Edge Singapore,en,https://www.theedgesingapore.com/capital/investing-strategies/singapore-dollar-bonds-step-spotlight-safe-haven,llm\r\nSG,新加坡,Singapore,2026-12-04,2026-12-04 11:27:00,economy,经济：发展、产业、财税、金融与贸易,medium,0,neutral,0.3,4,Nvidia; Singapore,美国和新加坡芯片股反弹,尽管对英伟达与中国交易的审查加剧，投资者仍支持其他半导体公司。,The Business Times,en,https://www.businesstimes.com.sg/companies-markets/nvidia-slips-us-and-singapore-chip-stocks-make-comeback,llm\r\nSG,新加坡,Singapore,2026-12-04,2026-12-04 10:30:38,economy,经济：发展、产业、财税、金融与贸易,medium,0,neutral,0.3,4,Sembcorp Industries; STI; Seatrium,新加坡股市下跌，海峡时报指数收跌0.1%,新加坡股市周五下跌，海峡时报指数收于5008.41点，下跌0.1%。Sembcorp Industries领涨，上涨3.1%；Seatrium领跌，下跌3.1%。,The Business Times,en,https://www.msn.com/en-sg/news/other/singapore-stocks-fall-amid-regional-downturn-sti-down-01/ar-AA2iRv1d,llm\r\nSG,新加坡,Singapore,2026-12-04,2026-12-04 09:22:00,economy,经济：发展、产业、财税、金融与贸易,medium,0,negative,0.4,3,IFAST研究团队; 华侨银行,华侨银行股价目标价下调至38.2新元,IFAST研究团队将华侨银行的目标股价下调至38.2新元，并对新加坡银行持中立态度。,Ad Hoc News,en,https://www.ad-hoc-news.de/boerse/news/corporate-news/uob-stock-ifast-cuts-target-to-38-2-singapore-dollars-stays-neutral/70629620,llm\r\nSG,新加坡,Singapore,2026-12-04,2026-12-04 09:21:00,economy,经济：发展、产业、财税、金融与贸易,medium,0,neutral,0.5,3,越南国营投资公司; Petrolimex; Keppel,越南与新加坡Keppel合作开发生物燃料,越南国营投资公司、石油分销商Petrolimex与新加坡Keppel签署谅解备忘录，研究生物燃料开发。,Argus Media,en,https://www.argusmedia.com/en/news-and-insights/latest-market-news/2912881-vietnam-singapore-s-keppel-partner-on-feedstocks-saf,llm\r\nSG,新加坡,Singapore,2026-12-04,2026-12-04 09:11:00,diplomacy,对外外交：国际交往与双多边合作,high,1,negative,0.6,4,新加坡总理; 黄循财; 美国,新加坡黄循财总理挑战美国20%关税,新加坡总理黄循财反驳美国关于经济政策的指控，并挑战美国对新加坡20%的关税合理性。,Tempo.co English,en,https://en.tempo.co/read/2124970/singapores-lawrence-wong-challenges-us-tariff-plans-of-up-to-20,llm\r\nSG,新加坡,Singapore,2026-12-04,2026-12-04 00:58:33,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.7,4,StarHub; Ensign; 淡马锡,StarHub将其剩余Ensign股份出售给淡马锡子公司，获2.55亿新元,新加坡电信公司StarHub将其剩余Ensign股份出售给淡马锡子公司，获得2.55亿新元，此举标志着StarHub完全退出Ensign，并加强了其流动性。,Reuters,en,https://www.msn.com/en-us/news/other/singapores-starhub-to-sell-remaining-ensign-stake-to-temasek-unit-for-255-million/ar-AA2iPp2B,llm\r\nSG,新加坡,Singapore,2026-12-04,2026-12-04 00:00:00,economy,经济：发展、产业、财税、金融与贸易,low,0,positive,0.5,3,海峡时报指数,新加坡股市小幅上涨,新加坡股市周五开盘上涨，海峡时报指数（STI）上涨0.11%。,BusinessToday,en,https://www.businesstoday.com.my/2026/12/04/singapore-shares-edge-higher-despite-mixed-wall-street-session/,llm\r\nSG,新加坡,Singapore,2026-12-03,2026-12-03 22:13:35,diplomacy,对外外交：国际交往与双多边合作,low,0,positive,0.7,3,新加坡; 日本,新加坡与日本组织签署多项合作协议,新加坡和日本组织在商业会议上签署六项合作协议，涵盖游戏和健康等行业。,商业时报 BT Singapore,en,https://www.businesstimes.com.sg/singapore/singapore-japan-organisations-ink-6-deals-collaborate-across-industries-gaming-health,llm\r\nSG,新加坡,Singapore,2026-12-03,2026-12-03 21:45:40,economy,经济：发展、产业、财税、金融与贸易,low,0,positive,0.6,3,Sembcorp; 亚洲工业公园,Sembcorp在亚洲工业公园项目中的经验,Sembcorp在亚洲多个国家的工业公园项目中积累了宝贵经验，提供当地合作伙伴关系和适应亚洲工业雄心的教训。,商业时报 BT Singapore,en,https://www.businesstimes.com.sg/international/asean/batam-china-and-vietnam-how-sembcorp-took-singapores-industrial-park-playbook-abroad,llm\r\nSG,新加坡,Singapore,2026-12-03,2026-12-03 18:41:02,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.7,4,新加坡交易所; 海峡时报指数,新加坡股市上涨，海峡时报指数上涨0.8%,新加坡股市在区域市场表现参差不齐的情况下上涨，海峡时报指数上涨0.8%，成交额为1.1亿股。,商业时报 BT Singapore,en,https://www.businesstimes.com.sg/companies-markets/singapore-stocks-rise-amid-mixed-regional-showing-sti-0-8,llm\r\nSG,新加坡,Singapore,2026-12-03,2026-12-03 18:00:00,diplomacy,对外外交：国际交往与双多边合作,medium,1,positive,0.6,4,黄循财; 安瓦尔; 新加坡,黄循财总理将访问Ipoh参加与马来西亚安瓦尔的第三次领导人会晤,黄循财总理将前往马来西亚彭亨州Ipoh参加与马来西亚总理安瓦尔的第三次领导人会晤，此次会晤在联邦首都之外举行，但彭亨州对两位领导人来说都具有重要意义。,商业时报 BT Singapore,en,https://www.businesstimes.com.sg/singapore/pm-wong-visit-ipoh-third-leaders-retreat-malaysias-anwar,llm\r\nSG,新加坡,Singapore,2026-12-03,2026-12-03 13:51:00,economy,经济：发展、产业、财税、金融与贸易,low,1,neutral,0.3,4,MAS; 新加坡; 印尼,印尼提议对新加坡出口绿色电力每千瓦时27美分,印尼提议对新加坡出口绿色电力每千瓦时27美分，以应对能源贸易紧张局势。,The Straits Times,en,https://www.straitstimes.com/asia/se-asia/indonesias-bahlil-proposes-price-of-27-us-cents-per-kwh-for-electricity-exports-to-singapore,llm\r\nSG,新加坡,Singapore,2026-12-03,2026-12-03 12:29:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.3,4,新加坡; CLAR; Keppel DC REIT,新加坡数字基础设施法影响REITs,新加坡数字基础设施法可能影响CLAR和Keppel DC REIT，可能导致2个数据中心重新开发。,The Edge Singapore,en,https://www.theedgesingapore.com/capital/brokers-calls/reits-affected-singapores-digital-infrastructure-act,llm\r\nSG,新加坡,Singapore,2026-12-03,2026-12-03 11:16:00,economy,经济：发展、产业、财税、金融与贸易,low,0,negative,0.3,4,Nvidia; 新加坡,Nvidia在亚洲面临挑战，31亿美元AI芯片贷款停滞,Nvidia在亚洲面临AI芯片贷款停滞的挑战，新加坡公司与之断绝关系。,Crypto Briefing,en,https://cryptobriefing.com/nvidia-faces-challenges-in-asia-as-31b-ai-chip-loan-stalls-singapore-firm-cuts/,llm\r\nSG,新加坡,Singapore,2026-12-03,2026-12-03 11:00:00,economy,经济：发展、产业、财税、金融与贸易,low,0,neutral,0.4,3,新加坡,新加坡人工智能发展面临挑战,新加坡人工智能发展面临更长工作时间和项目延误，企业需连接新工具并衡量进展。,The Edge Singapore,en,https://www.theedgesingapore.com/digitaledge/digital-economy/singapores-ai-push-runs-longer-hours-and-project-setbacks,llm\r\nSG,新加坡,Singapore,2026-12-03,2026-12-03 05:04:00,economy,经济：发展、产业、财税、金融与贸易,low,0,neutral,0.3,4,Century Plyboards; 新加坡,Century Plyboards在新加坡设立子公司,Century Plyboards在新加坡设立子公司Century Impex Pte. Ltd.，用于海外市场的销售和分销。,scanx,en,https://scanx.trade/stock-market-news/companies/century-plyboards-incorporates-singapore-subsidiary-export-sales/57848716,llm\r\nSG,新加坡,Singapore,2026-12-03,2026-12-03 00:00:00,economy,经济：发展、产业、财税、金融与贸易,low,0,neutral,0.3,4,新加坡储蓄债券,新加坡储蓄债券2027年1月期收益率降至2.22%,新加坡发行了新的储蓄债券，10年期和1年期收益率有所变化。,Investment Moats,en,https://investmentmoats.com/saving-and-investing-my-money/singapore-savings-bonds-ssb-january-2027-yield/,llm\r\n";
+    const CAT_META = {"politics": {"label": "政治", "full_label": "政治：党政会议、政策、法治与治理", "en_kicker": "POLITICS, LAW & GOVERNANCE", "desc": "党政会议、政策法规、法治建设、政务改革、反腐倡廉与国家治理", "color": "#991B1B", "bg": "#FEF2F2", "border": "#FECACA"}, "economy": {"label": "经济", "full_label": "经济：发展、产业、财税、金融与贸易", "en_kicker": "ECONOMY, FINANCE & TRADE", "desc": "宏观发展、产业制造、财税金融、国际贸易关税、外资与资本市场", "color": "#1D4ED8", "bg": "#EFF6FF", "border": "#BFDBFE"}, "culture": {"label": "文化", "full_label": "文化：文旅、文艺、非遗与体育", "en_kicker": "CULTURE, HERITAGE & SPORTS", "desc": "文旅政策、文化艺术、非遗保护、重大体育赛事与文明建设", "color": "#B45309", "bg": "#FFFBEB", "border": "#FDE68A"}, "society": {"label": "社会", "full_label": "社会：教育、医疗、民生与公共安全", "en_kicker": "SOCIETY, LIVELIHOOD & SAFETY", "desc": "教育科研、医疗卫生、养老社保、就业民生保障与重大公共安全", "color": "#6D28D9", "bg": "#F5F3FF", "border": "#DDD6FE"}, "ecology": {"label": "生态", "full_label": "生态：环保、污染治理与绿色发展", "en_kicker": "ECOLOGY & GREEN DEVELOPMENT", "desc": "环境保护、污染治理、资源保护、气候应对与绿色能源转型", "color": "#047857", "bg": "#ECFDF5", "border": "#A7F3D0"}, "diplomacy": {"label": "对外外交", "full_label": "对外外交：国际交往与双多边合作", "en_kicker": "FOREIGN AFFAIRS & COOPERATION", "desc": "元首与高层外事访问、大国关系、东盟及多边外交与战略合作", "color": "#0E7490", "bg": "#ECFEFF", "border": "#A5F3FC"}, "military": {"label": "军事", "full_label": "军事：国防建设与防务安全", "en_kicker": "DEFENSE & MILITARY", "desc": "国防政策、军队现代化建设、防务装备展、海防边防与军事交流", "color": "#334155", "bg": "#F8FAFC", "border": "#CBD5E1"}};
+    const CAT_ORDER = ["politics", "economy", "culture", "society", "ecology", "diplomacy", "military"];
+    const UPDATE_LABEL = "每日 08:30 / 12:00 / 18:00 自动更新";
+
+    let activeCat = "all";
+    let activeView = "grid";
+    let shockOnly = false;
+    let keyword = "";
+    let currentFiltered = ARTICLES.slice();
+    let currentReaderId = null;
+    let readerLangMode = "zh";
+
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => el.classList.remove("show"), 2800);
+    }
+
+    function catColor(cat) {
+      return (CAT_META[cat] && CAT_META[cat].color) || "#990F3D";
+    }
+
+    window.handleImgError = function(imgEl) {
+      const wrap = imgEl.parentElement;
+      if (!wrap) return;
+      const card = wrap.closest("article");
+      wrap.remove();
+      if (card) {
+        if (card.classList.contains("story-card")) card.classList.add("text-only");
+        if (card.classList.contains("split-card")) card.classList.add("no-media");
+      }
+    };
+
+    function mediaImgHtml(item, showShockCorner) {
+      if (!item.image_url) return "";
+      const corner = showShockCorner && item.shock_level === "high"
+        ? `<span class="media-shock-tag">⚡ 高冲击</span>` : "";
+      return `<img src="${escapeHtml(item.image_url)}" alt="${escapeHtml(item.title)}" loading="lazy" referrerpolicy="no-referrer"
+        onerror="handleImgError(this)" />${corner}`;
+    }
+
+    function sentimentHtml(sent) {
+      if (sent === "positive") return `<span class="sent-pos">偏多</span>`;
+      if (sent === "negative") return `<span class="sent-neg">偏空</span>`;
+      return "";
+    }
+
+    function sourcesFooterRight(item) {
+      const rel = (item.related_sources || []).filter((s) => s && s.source_name && s.url);
+      const readBtn = `<button class="read-inline-btn" data-open="${escapeHtml(item.id)}" type="button">中文全文</button>`;
+      if (item.source_count > 1 && rel.length > 1) {
+        const chips = rel.slice(0, 2)
+          .map((s) => `<a class="rel-src" href="${escapeHtml(s.url)}" target="_blank" rel="noopener noreferrer" title="打开外部原媒体网站（外文原版）">${escapeHtml(s.source_name)} ↗</a>`)
+          .join("");
+        return `<div class="sources-links">${readBtn}<span class="multi-label">同题 ${item.source_count} 家</span>${chips}</div>`;
+      }
+      const extUrl = item.direct_url || item.url;
+      const tip = extUrl.includes("news.google.com") ? "Google 跳转链接（需海外网络，建议点击中文全文）" : "访问原媒体外部网站（原版语言）";
+      return `<div class="sources-links">${readBtn}<a class="ext-link" href="${escapeHtml(extUrl)}" target="_blank" rel="noopener noreferrer" title="${tip}">原外网 ↗</a></div>`;
+    }
+
+    function footerMetaLeft(item) {
+      const basis = item.summary_basis === "fulltext" ? `<span class="basis-txt">正文提炼</span>` : "";
+      const ents = (item.entities || []).slice(0, 2)
+        .map((e) => `<span class="entity-txt">#${escapeHtml(e)}</span>`).join("");
+      return `<div class="meta-tags">${basis}${ents}</div>`;
+    }
+
+    function storyCardHtml(item) {
+      const sent = sentimentHtml(item.sentiment);
+      const hasImg = Boolean(item.image_url);
+      const shockInline = !hasImg && item.shock_level === "high" ? `<span class="shock-txt">⚡ 高冲击</span>` : "";
+      const cardCls = hasImg ? "story-card" : "story-card text-only";
+      const topBorder = hasImg ? "" : ` style="border-top:3px solid ${catColor(item.category)}"`;
+      const mediaBlock = hasImg
+        ? `<div class="story-media-link clickable-trigger" data-open="${escapeHtml(item.id)}">${mediaImgHtml(item, true)}</div>`
+        : "";
+      const textLeadKicker = hasImg ? "" : `<div class="text-only-kicker">${escapeHtml(item.category_kicker)}</div>`;
+      const summaryText = (!hasImg && item.detail_points && item.detail_points.length)
+        ? `${item.summary} ${item.detail_points[0]}`
+        : item.summary;
+
+      return `<article class="${cardCls}"${topBorder}>
+        ${mediaBlock}
+        <div class="story-content">
+          <div class="clickable-trigger" data-open="${escapeHtml(item.id)}">
+            ${textLeadKicker}
+            <div class="kicker-row">
+              <div class="kicker-left">
+                <span class="cat-dot" style="background:${catColor(item.category)}"></span>
+                <span class="cat-name">${escapeHtml(item.category_label)}</span>
+                <span>·</span>
+                <span>${escapeHtml(item.source_name)}</span>
+                <span>·</span>
+                <span class="tabular">${escapeHtml(item.published_display)}</span>
+              </div>
+              <div class="kicker-right">${shockInline}${sent}</div>
+            </div>
+            <h3 class="story-title"><a href="#read-${escapeHtml(item.id)}" data-open="${escapeHtml(item.id)}">${escapeHtml(item.title)}</a></h3>
+            <p class="story-summary">${escapeHtml(summaryText)}</p>
+          </div>
+          <div class="story-footer">
+            ${footerMetaLeft(item)}
+            ${sourcesFooterRight(item)}
+          </div>
+        </div>
+      </article>`;
+    }
+
+    function pickHeroAndBrief(list) {
+      if (!list.length) return { lead: null, brief: [] };
+      const isGoodHeroPhoto = (a) => Boolean(a.image_url) && !a.image_url.includes("static-images.vnncdn.net");
+      const lead = list.find((a) => a.source_count > 1 && isGoodHeroPhoto(a) && a.source_name !== "note")
+        || list.find((a) => a.shock_level === "high" && isGoodHeroPhoto(a) && a.source_name !== "note")
+        || list.find((a) => isGoodHeroPhoto(a) && a.source_name !== "note")
+        || list.find((a) => a.image_url)
+        || list[0];
+      const others = list.filter((a) => a.id !== lead.id);
+      const brief = [];
+      const seenCats = new Set([lead.category]);
+      for (const a of others) {
+        if (brief.length >= 4) break;
+        if (!seenCats.has(a.category)) {
+          brief.push(a);
+          seenCats.add(a.category);
+        }
+      }
+      for (const a of others) {
+        if (brief.length >= 4) break;
+        if (!brief.includes(a)) brief.push(a);
+      }
+      return { lead, brief };
+    }
+
+    function heroSectionHtml(lead, brief) {
+      if (!lead) return "";
+      const shockTxt = lead.shock_level === "high" ? `<span class="shock-txt">⚡ 高冲击候选</span>` : "";
+      const sent = sentimentHtml(lead.sentiment);
+      const leadMedia = lead.image_url
+        ? `<div class="lead-media-link clickable-trigger" data-open="${escapeHtml(lead.id)}">${mediaImgHtml(lead, false)}</div>`
+        : "";
+      const wibRows = brief.map((item, idx) => {
+        const num = String(idx + 1).padStart(2, "0");
+        return `<li class="wib-item clickable-trigger" data-open="${escapeHtml(item.id)}">
+          <div class="wib-num">${num}</div>
+          <div>
+            <div class="wib-kicker">
+              <span class="cat-dot" style="background:${catColor(item.category)}"></span>
+              <span class="cat-name">${escapeHtml(item.category_label)}</span>
+              <span>·</span>
+              <span>${escapeHtml(item.source_name)}</span>
+            </div>
+            <h3 class="wib-headline"><a href="#read-${escapeHtml(item.id)}" data-open="${escapeHtml(item.id)}">${escapeHtml(item.title)}</a></h3>
+            <p class="wib-snippet">${escapeHtml(item.summary)}</p>
+          </div>
+        </li>`;
+      }).join("");
+
+      return `<section class="hero-grid" aria-label="头版焦点与今日速览">
+        <article class="lead-card">
+          ${leadMedia}
+          <div class="lead-body">
+            <div class="clickable-trigger" data-open="${escapeHtml(lead.id)}">
+              <div class="kicker-row">
+                <div class="kicker-left">
+                  <span class="cat-dot" style="background:${catColor(lead.category)}"></span>
+                  <span class="cat-name">${escapeHtml(lead.category_label)}</span>
+                  <span>·</span>
+                  <span>头版焦点</span>
+                  <span>·</span>
+                  <span>${escapeHtml(lead.source_name)}</span>
+                  <span>·</span>
+                  <span class="tabular">${escapeHtml(lead.published_display)}</span>
+                </div>
+                <div class="kicker-right">${shockTxt}${sent}</div>
+              </div>
+              <h2 class="lead-title"><a href="#read-${escapeHtml(lead.id)}" data-open="${escapeHtml(lead.id)}">${escapeHtml(lead.title)}</a></h2>
+              <p class="lead-summary">${escapeHtml(lead.summary)}</p>
+            </div>
+            <div class="story-footer">
+              ${footerMetaLeft(lead)}
+              ${sourcesFooterRight(lead)}
+            </div>
+          </div>
+        </article>
+        <aside class="brief-panel" aria-label="今日速览">
+          <div class="brief-panel-head">
+            <h2 class="brief-panel-title">今日速览</h2>
+            <span class="brief-panel-kicker">WORLD IN BRIEF</span>
+          </div>
+          <ol class="brief-panel-list">${wibRows}</ol>
+        </aside>
+      </section>`;
+    }
+
+    function splitRowHtml(item) {
+      const shockTxt = item.shock_level === "high" ? `<span class="shock-txt">⚡ 高冲击</span>` : "";
+      const sent = sentimentHtml(item.sentiment);
+      const hasImg = Boolean(item.image_url);
+      const mediaBlock = hasImg
+        ? `<div class="split-media-link clickable-trigger" data-open="${escapeHtml(item.id)}">${mediaImgHtml(item, false)}</div>`
+        : "";
+      return `<article class="split-card${hasImg ? "" : " no-media"}">
+        ${mediaBlock}
+        <div class="split-body">
+          <div class="clickable-trigger" data-open="${escapeHtml(item.id)}">
+            <div class="kicker-row" style="margin-bottom:4px">
+              <div class="kicker-left">
+                <span class="cat-dot" style="background:${catColor(item.category)}"></span>
+                <span class="cat-name">${escapeHtml(item.category_label)}</span>
+                <span>·</span>
+                <span>${escapeHtml(item.source_name)}</span>
+                <span>·</span>
+                <span class="tabular">${escapeHtml(item.published_display)}</span>
+              </div>
+              <div class="kicker-right">${shockTxt}${sent}</div>
+            </div>
+            <h3 class="split-title"><a href="#read-${escapeHtml(item.id)}" data-open="${escapeHtml(item.id)}">${escapeHtml(item.title)}</a></h3>
+            <p class="split-summary">${escapeHtml(item.summary)}</p>
+          </div>
+          <div class="split-footer">
+            ${footerMetaLeft(item)}
+            ${sourcesFooterRight(item)}
+          </div>
+        </div>
+      </article>`;
+    }
+
+    function briefEntryHtml(item, idx) {
+      const num = String(idx + 1).padStart(2, "0");
+      const shockTxt = item.shock_level === "high" ? `<span class="shock-txt">⚡ 高冲击</span>` : "";
+      const sent = sentimentHtml(item.sentiment);
+      return `<article class="brief-entry">
+        <div class="brief-idx">${num}</div>
+        <div>
+          <div class="clickable-trigger" data-open="${escapeHtml(item.id)}">
+            <div class="kicker-row" style="margin-bottom:2px">
+              <div class="kicker-left">
+                <span class="cat-dot" style="background:${catColor(item.category)}"></span>
+                <span class="cat-name">${escapeHtml(item.category_label)}</span>
+                <span>·</span>
+                <span>${escapeHtml(item.source_name)}</span>
+                <span>·</span>
+                <span class="tabular">${escapeHtml(item.published_display)}</span>
+              </div>
+              <div class="kicker-right">${shockTxt}${sent}</div>
+            </div>
+            <h3 class="brief-entry-title"><a href="#read-${escapeHtml(item.id)}" data-open="${escapeHtml(item.id)}">${escapeHtml(item.title)}</a></h3>
+            <p class="brief-entry-sum">${escapeHtml(item.summary)}</p>
+          </div>
+          <div class="split-footer">
+            ${footerMetaLeft(item)}
+            ${sourcesFooterRight(item)}
+          </div>
+        </div>
+      </article>`;
+    }
+
+    function renderReaderTextContent(item) {
+      const zhParas = (item.body_zh || "").split(/\n\n+/).map((p) => p.trim()).filter(Boolean);
+      const origParas = (item.body_text || "").split(/\n\n+/).map((p) => p.trim()).filter(Boolean);
+      const hasZh = zhParas.length > 0;
+      const hasOrig = origParas.length > 0;
+      const isNativeZh = item.lang === "zh";
+
+      if (!hasZh && !hasOrig) {
+        return `<p class="reader-orig-empty">该来源仅公开了上述标题与摘要，未开放正文页面；如需查看完整原版报道，可点击下方链接访问外文原网页。</p>`;
+      }
+
+      const effMode = (!hasZh && readerLangMode !== "orig") ? "orig" : (isNativeZh ? "zh" : readerLangMode);
+      if (effMode === "zh") {
+        const list = hasZh ? zhParas : origParas;
+        return list.map((p) => `<p class="reader-zh-para">${escapeHtml(p)}</p>`).join("");
+      }
+      if (effMode === "bi") {
+        const count = Math.max(zhParas.length, origParas.length);
+        const blocks = [];
+        for (let i = 0; i < count; i++) {
+          const z = zhParas[i] ? `<p class="reader-bi-zh">${escapeHtml(zhParas[i])}</p>` : "";
+          const o = origParas[i] ? `<p class="reader-bi-orig">${escapeHtml(origParas[i])}</p>` : "";
+          blocks.push(`<div class="reader-bi-block">${z}${o}</div>`);
+        }
+        return blocks.join("");
+      }
+      return origParas.map((p) => `<p class="reader-orig-para">${escapeHtml(p)}</p>`).join("");
+    }
+
+    function openReader(id) {
+      const item = ARTICLES.find((a) => a.id === id);
+      if (!item) return;
+      currentReaderId = id;
+      const modal = document.getElementById("readerModal");
+      const metaEl = document.getElementById("readerMeta");
+      const bodyEl = document.getElementById("readerBody");
+      const footEl = document.getElementById("readerFoot");
+
+      metaEl.innerHTML = `
+        <span class="cat-dot" style="background:${catColor(item.category)}"></span>
+        <span class="cat-name">${escapeHtml(item.category_full)}</span>
+        <span>·</span>
+        <span>${escapeHtml(item.source_name)}</span>
+        <span>·</span>
+        <span class="tabular">${escapeHtml(item.published_display)}</span>`;
+
+      const photoHtml = item.image_url
+        ? `<img class="reader-photo" src="${escapeHtml(item.image_url)}" alt="${escapeHtml(item.title)}" referrerpolicy="no-referrer" onerror="this.remove()" />`
+        : "";
+      const rawTitleHtml = (item.raw_title && item.raw_title.trim() !== item.title.trim())
+        ? `<p class="reader-raw-title">原标题：${escapeHtml(item.raw_title)}</p>`
+        : "";
+      const basisLabel = item.summary_basis === "fulltext" ? "基于原文正文提炼 · 免翻墙直读" : "基于公开摘要整理 · 免翻墙直读";
+      const pts = (item.detail_points || []).filter(Boolean);
+      const ptsHtml = pts.length
+        ? `<ul class="reader-points">${pts.map((p) => `<li>${escapeHtml(p)}</li>`).join("")}</ul>`
+        : "";
+
+      const hasZh = Boolean((item.body_zh || "").trim());
+      const hasOrig = Boolean((item.body_text || "").trim());
+      const showTabs = hasZh && hasOrig && item.lang !== "zh";
+      const tabsHtml = showTabs ? `<div class="reader-lang-tabs" role="tablist">
+          <button class="reader-lang-btn${readerLangMode === "zh" ? " active" : ""}" data-rmode="zh" type="button">中文译文</button>
+          <button class="reader-lang-btn${readerLangMode === "bi" ? " active" : ""}" data-rmode="bi" type="button">双语对照</button>
+          <button class="reader-lang-btn${readerLangMode === "orig" ? " active" : ""}" data-rmode="orig" type="button">外文原文</button>
+        </div>` : "";
+      const secHeading = (item.lang === "zh" || hasZh) ? "正文全文（云端同步翻译）" : "原文内容摘录";
+
+      bodyEl.innerHTML = `
+        <h2 class="reader-title" id="readerTitle">${escapeHtml(item.title)}</h2>
+        ${rawTitleHtml}
+        ${photoHtml}
+        <div class="reader-brief-box">
+          <div class="reader-box-label">
+            <span>中文精读提要</span>
+            <span>${basisLabel}</span>
+          </div>
+          <p class="reader-lead-sum">${escapeHtml(item.summary)}</p>
+          ${ptsHtml}
+        </div>
+        <div class="reader-orig-section">
+          <div class="reader-sec-head">
+            <h3 class="reader-orig-title">${secHeading}</h3>
+            ${tabsHtml}
+          </div>
+          <div id="readerTextMount">${renderReaderTextContent(item)}</div>
+        </div>`;
+
+      const extUrl = item.direct_url || item.url;
+      const isGnews = extUrl.includes("news.google.com");
+      const rel = (item.related_sources || []).filter((s) => s && s.source_name && s.url);
+      const relLinks = rel.length > 1
+        ? rel.map((s) => `<a class="rel-src" href="${escapeHtml(s.url)}" target="_blank" rel="noopener noreferrer" title="跳转外部原媒体网站（原版语言）">${escapeHtml(s.source_name)} ↗</a>`).join("")
+        : `<a class="util-btn" href="${escapeHtml(extUrl)}" target="_blank" rel="noopener noreferrer">访问 ${escapeHtml(item.source_name)} 外文原网页 ↗</a>`;
+      const vpnHint = isGnews ? `<span style="color:var(--ink-muted);font-size:11.5px">（外链经 Google 跳转，国内直连建议以上方站内译文为准）</span>` : "";
+
+      footEl.innerHTML = `
+        <div class="reader-ext-group">${relLinks}${vpnHint}</div>
+        <div class="meta-tags">${footerMetaLeft(item)}</div>`;
+
+      const idx = currentFiltered.findIndex((a) => a.id === id);
+      document.getElementById("readerPrevBtn").disabled = idx <= 0;
+      document.getElementById("readerNextBtn").disabled = idx < 0 || idx >= currentFiltered.length - 1;
+
+      bodyEl.scrollTop = 0;
+      modal.classList.add("open");
+      document.body.style.overflow = "hidden";
+    }
+
+    document.getElementById("readerBody").addEventListener("click", (e) => {
+      const btn = e.target.closest(".reader-lang-btn");
+      if (!btn || !currentReaderId) return;
+      readerLangMode = btn.dataset.rmode || "zh";
+      document.querySelectorAll(".reader-lang-btn").forEach((b) => b.classList.toggle("active", b === btn));
+      const item = ARTICLES.find((a) => a.id === currentReaderId);
+      const mount = document.getElementById("readerTextMount");
+      if (item && mount) mount.innerHTML = renderReaderTextContent(item);
+    });
+
+    function closeReader() {
+      document.getElementById("readerModal").classList.remove("open");
+      document.body.style.overflow = "";
+      currentReaderId = null;
+      if (location.hash && location.hash.startsWith("#read-")) {
+        try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {}
+      }
+    }
+
+    function stepReader(delta) {
+      if (!currentReaderId) return;
+      const idx = currentFiltered.findIndex((a) => a.id === currentReaderId);
+      const next = currentFiltered[idx + delta];
+      if (next) openReader(next.id);
+    }
+
+    document.getElementById("readerCloseBtn").addEventListener("click", closeReader);
+    document.getElementById("readerPrevBtn").addEventListener("click", () => stepReader(-1));
+    document.getElementById("readerNextBtn").addEventListener("click", () => stepReader(1));
+    document.getElementById("readerModal").addEventListener("click", (e) => {
+      if (e.target === e.currentTarget) closeReader();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (!currentReaderId) return;
+      if (e.key === "Escape") closeReader();
+      else if (e.key === "ArrowLeft") stepReader(-1);
+      else if (e.key === "ArrowRight") stepReader(1);
+    });
+
+    document.getElementById("feedContainer").addEventListener("click", (e) => {
+      const ext = e.target.closest("a.rel-src, a.ext-link");
+      if (ext) return;
+      const trigger = e.target.closest("[data-open]");
+      if (!trigger) return;
+      e.preventDefault();
+      openReader(trigger.getAttribute("data-open"));
+    });
+
+    function render() {
+      const q = keyword.trim().toLowerCase();
+      const filtered = ARTICLES.filter((a) => {
+        if (activeCat !== "all" && a.category !== activeCat) return false;
+        if (shockOnly && a.shock_level !== "high") return false;
+        if (!q) return true;
+        const hay = `${a.title} ${a.summary} ${a.source_name} ${a.category_full} ${(a.entities || []).join(" ")}`.toLowerCase();
+        return hay.includes(q);
+      });
+      currentFiltered = filtered;
+
+      const container = document.getElementById("feedContainer");
+      if (!ARTICLES.length) {
+        container.innerHTML = `<div class="empty-state">今日暂无符合条件的新增事件，可点击顶部「往期存档」查阅历史期次。</div>`;
+        return;
+      }
+      if (!filtered.length) {
+        container.innerHTML = `<div class="empty-state">当前筛选条件下暂无匹配事件，可清空搜索词或取消「⚡ 高冲击」。</div>`;
+        return;
+      }
+
+      if (activeView === "grid") {
+        const showEditorial = activeCat === "all" && !shockOnly && !q;
+        if (showEditorial) {
+          const { lead, brief } = pickHeroAndBrief(filtered);
+          const rest = lead ? filtered.filter((a) => a.id !== lead.id) : filtered;
+          const sections = CAT_ORDER.map((code) => {
+            const group = rest.filter((a) => a.category === code);
+            if (!group.length) return "";
+            const meta = CAT_META[code];
+            return `<section class="cat-section">
+              <div class="section-head">
+                <div class="section-head-left">
+                  <h2 class="section-title"><span class="cat-dot" style="background:${meta.color};width:8px;height:8px"></span>${escapeHtml(meta.full_label)}</h2>
+                  <span class="section-kicker">${escapeHtml(meta.en_kicker)}</span>
+                </div>
+                <span class="section-desc">${escapeHtml(meta.desc)}</span>
+              </div>
+              <div class="cards-grid">${group.map(storyCardHtml).join("")}</div>
+            </section>`;
+          }).join("");
+          container.innerHTML = heroSectionHtml(lead, brief) + sections;
+        } else {
+          container.innerHTML = `<div class="cards-grid">${filtered.map(storyCardHtml).join("")}</div>`;
+        }
+      } else if (activeView === "split") {
+        container.innerHTML = `<div class="split-list">${filtered.map(splitRowHtml).join("")}</div>`;
+      } else {
+        container.innerHTML = `<div class="brief-stream">${filtered.map(briefEntryHtml).join("")}</div>`;
+      }
+    }
+
+    function syncThemeBtn() {
+      const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+      const btn = document.getElementById("themeToggleBtn");
+      if (btn) btn.textContent = isDark ? "☀ 纸感" : "☾ 深色";
+      const metaTheme = document.querySelector('meta[name="theme-color"]');
+      if (metaTheme) metaTheme.setAttribute("content", isDark ? "#0F1216" : "#FBF8F3");
+    }
+
+    document.getElementById("themeToggleBtn").addEventListener("click", () => {
+      const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      if (next === "dark") document.documentElement.setAttribute("data-theme", "dark");
+      else document.documentElement.removeAttribute("data-theme");
+      try { localStorage.setItem("vb_theme", next); } catch (e) {}
+      syncThemeBtn();
+    });
+    syncThemeBtn();
+
+    document.getElementById("catTabs").addEventListener("click", (e) => {
+      const btn = e.target.closest(".sec-tab");
+      if (!btn) return;
+      document.querySelectorAll(".sec-tab").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      activeCat = btn.dataset.cat;
+      render();
+    });
+
+    document.getElementById("shockOnlyBtn").addEventListener("click", (e) => {
+      shockOnly = !shockOnly;
+      e.currentTarget.classList.toggle("active", shockOnly);
+      render();
+    });
+
+    document.querySelectorAll(".view-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".view-btn").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        activeView = btn.dataset.view;
+        render();
+      });
+    });
+
+    document.getElementById("searchInput").addEventListener("input", (e) => {
+      keyword = e.target.value;
+      render();
+    });
+
+    document.getElementById("downloadCsvBtn").addEventListener("click", () => {
+      const blob = new Blob(["﻿" + EVENTS_CSV], { type: "text/csv;charset=utf-8;" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "singapore_empirical_events_20261207.csv";
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast("已导出实证事件底表 CSV（支持 Excel / Stata / Python）");
+    });
+
+    document.getElementById("copyMdBtn").addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(BRIEFING_MD);
+        showToast("已复制 Markdown 简报，可直接发飞书 / 企微 / 笔记");
+      } catch {
+        showToast("浏览器限制剪贴板访问，可直接打开 output/briefing.md");
+      }
+    });
+
+    const IS_LOCAL_SERVER = location.protocol.startsWith("http") && ["127.0.0.1", "localhost"].includes(location.hostname);
+    if (!IS_LOCAL_SERVER) {
+      const rb = document.getElementById("refreshBtn");
+      rb.textContent = UPDATE_LABEL;
+      rb.classList.remove("util-btn-accent");
+    }
+
+    document.getElementById("refreshBtn").addEventListener("click", async () => {
+      const btn = document.getElementById("refreshBtn");
+      if (!IS_LOCAL_SERVER) {
+        showToast(location.protocol === "file:"
+          ? "离线预览：运行 local/本机运行并打开简报.command 可立即抓取最新新闻"
+          : "云端版每日北京时间 08:00 自动发布，也可在 GitHub Actions 手动运行");
+        return;
+      }
+      btn.disabled = true;
+      btn.textContent = "抓取更新中…";
+      try {
+        const res = await fetch("/api/refresh?country=sg", { method: "POST" });
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        showToast("已更新最新新闻与 CSV 底表，正在刷新页面…");
+        setTimeout(() => location.reload(), 500);
+      } catch (err) {
+        showToast("刷新失败，请检查终端日志");
+        btn.disabled = false;
+        btn.textContent = "立即刷新";
+      }
+    });
+
+    document.getElementById("sourceStatus").textContent =
+      "监测信源：" + SOURCES.map((s) => `${s.name}(${s.error ? "异常" : s.count + "条"})`).join(" · ");
+
+    function openFromHash() {
+      if (location.hash && location.hash.startsWith("#read-")) {
+        const aid = decodeURIComponent(location.hash.slice(6));
+        if (aid && ARTICLES.some((a) => a.id === aid)) openReader(aid);
+      }
+    }
+    window.addEventListener("hashchange", openFromHash);
+
+    render();
+    openFromHash();
+    
+    (function initCountrySidebar() {
+      const sb = document.getElementById("countrySidebar");
+      const bd = document.getElementById("sidebarBackdrop");
+      const openBtn = document.getElementById("mobileCountryBtn");
+      const closeBtn = document.getElementById("sidebarCloseBtn");
+      function toggle(show) {
+        if (!sb || !bd) return;
+        sb.classList.toggle("open", show);
+        bd.classList.toggle("open", show);
+        document.body.style.overflow = show ? "hidden" : "";
+      }
+      if (openBtn) openBtn.addEventListener("click", () => toggle(true));
+      if (closeBtn) closeBtn.addEventListener("click", () => toggle(false));
+      if (bd) bd.addEventListener("click", () => toggle(false));
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && sb && sb.classList.contains("open")) toggle(false);
+      });
+
+      if (location.protocol !== "file:") {
+        fetch("../../../countries_manifest.json", { cache: "no-cache" })
+          .then((r) => (r.ok ? r.json() : null))
+          .then((data) => {
+            if (!data || !data.countries) return;
+            if (typeof data.total_curated === "number") {
+              const aEl = document.querySelector('[data-sb-count="asean"]');
+              if (aEl) aEl.textContent = String(data.total_curated);
+            }
+            Object.entries(data.countries).forEach(([code, info]) => {
+              const cEl = document.querySelector('[data-sb-count="' + code + '"]');
+              if (cEl && typeof info.curated_count === "number") {
+                cEl.textContent = String(info.curated_count);
+              }
+              const sEl = document.querySelector('[data-sb-shock="' + code + '"]');
+              if (sEl) {
+                sEl.classList.toggle("show", Number(info.high_shocks || 0) > 0);
+              }
+            });
+          })
+          .catch(() => {});
+      }
+    })();
+
+  </script>
+</body>
+</html>

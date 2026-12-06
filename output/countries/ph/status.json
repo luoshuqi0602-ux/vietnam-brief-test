@@ -3,42 +3,18 @@
   "country_zh": "菲律宾",
   "level": "degraded",
   "level_label": "⚠️ 部分异常",
-  "message": "7 个信源抓取失败（中文菲律宾政经快讯、国际外媒菲律宾政经、菲外贸、侨汇与FDI、菲央行与政策线索等）",
-  "checked_at": "2026-12-06T21:02:30+08:00",
+  "message": "1 个信源抓取失败（菲律宾官方机构（BSP/财政部/PSE/SEC/PSA））",
+  "checked_at": "2026-12-07T02:37:13+08:00",
   "sources_total": 18,
   "sources_failed": [
     {
-      "name": "中文菲律宾政经快讯",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "name": "国际外媒菲律宾政经",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "name": "菲外贸、侨汇与FDI",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "name": "菲央行与政策线索",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "name": "菲律宾外交防务与社会生态动态",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "name": "菲律宾政局与治理观察",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "name": "菲银行与财团信用",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+      "name": "菲律宾官方机构（BSP/财政部/PSE/SEC/PSA）",
+      "error": "ParseError: not well-formed (invalid token): line 1, column 41"
     }
   ],
   "sources_empty": [],
   "curated_count": 24,
   "ai_enabled": true,
-  "ai_processed_this_run": 10,
+  "ai_processed_this_run": 72,
   "fx_ok": true
 }

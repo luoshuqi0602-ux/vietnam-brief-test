@@ -1,112 +1,104 @@
-# 菲律宾国别动态每日简报 (2026-12-06)
-> 更新时间：2026-12-06 21:02 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 2 条）
+# 菲律宾国别动态每日简报 (2026-12-07)
+> 更新时间：2026-12-07 02:37 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 0 条）
 
-## 1. 政治：党政会议、政策、法治与治理（5 条）
+## 1. 政治：党政会议、政策、法治与治理（1 条）
 
-1. **杜特尔特面临国际刑事法院审判** [高冲击候选]
-   - 菲律宾前总统杜特尔特因战争罪指控（谋杀和未遂谋杀）将在11月30日至12月4日在海牙接受国际刑事法院审判。
-   - 来源：Facebook（12-06 18:52） | 情绪：中性 | 主体：Rodrigo Duterte / International Criminal Court | [原文](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWUk3djQ5bW9ZLURSc3J0RTZ6UFR1NWoyanN2Mm1FMnNVcXZaS21fOXVmbXRra1p1enFFb0JGaG5FNHE0MzlZS2ZzZy1VRlpjaHN3RTltbkYxMFVmTW5EaXpFVmZnMnFldXhMSS1ocmpDRm9vQ1A5VS1Za0ZGVTRHTHRLTmtqS1VkbGVLanVUOVk0MFVUbUpFamN3ZU9nVXhmVXFyeTdLS25MMERxOEhzUDZlejRhbFVhUWtMN0xtbm1CT0JyQmU0MlYydmlUUVZLbFpDV0VkZWFiSG8?oc=5)
+1. **菲律宾海关官员出庭，莎拉丈夫企业出口手续符合规定**
+   - 菲律宾海关官员出庭，莎拉丈夫的企业出口手续符合规定，弹劾案出现转机。
+   - 来源：Sohu（12-07 01:57） | 情绪：中性 | 主体：莎拉丈夫企业 / 海关弹劾案 | [原文](https://news.google.com/rss/articles/CBMijAFBVV95cUxOS1U3TVFETjRuMjFWWDNFUUdHU2xmNW5ZTDNKckcxczA5eTl1ZHlETWJaZkZoNGgzbmRwUEFoLWdCZTRUaDRPRDljYXBYcFlRYTRJcXQwRkRrVnVObm1mX3M3Y2FoQXFYd3BTa3NCbGZ6RjBQaks1aFFqSElCdlJIQWhxRnpRSm1BSFdhcg?oc=5)
 
-2. **莎拉·杜特尔特承认持有Jollibee股份并收到款项**
-   - 莎拉·杜特尔特承认持有达沃市Jollibee分店15%股份，并收到Gencorp公司2022年至2025年支付的214万元。
-   - 来源：Rappler Business（12-06 16:58） | 情绪：中性 | 主体：莎拉·杜特尔特 / Jollibee / Gencorp | [原文](https://www.rappler.com/voices/thought-leaders/vantage-point-what-sara-duterte-own-testimony-trial-confirms/)
+## 2. 经济：发展、产业、财税、金融与贸易（22 条）
 
-3. **马科斯强调NTF-ELCAC在维持和平成果中的作用**
-   - 马科斯总统强调NTF-ELCAC在维持和平成果中的作用。
-   - 来源：Philippine News Agency（12-06 12:41） | 情绪：偏多 | 主体：NTF-ELCAC / 马科斯 / 菲律宾总统 | [原文](https://news.google.com/rss/articles/CBMijAFBVV95cUxPMUNRTTBNTmgtekNHMmlDZkJGTTgxR1RzTXlFWUZCOUx0T21iQ2ptOU1CUk5leDVtcloyd0dDbldOajYydmY3c2F2UlljUEVJUWwxOGtiRERtUldndl9tQXJHSDM4aU9GenV5T0ZzTGhwcmg1dnY1T1NSaDdQSlRXOG9Fb3ZORlBZcDFyaA?oc=5)
+1. **菲律宾银行不良贷款比率降至10个月低点**
+   - 菲律宾银行的不良贷款比率降至10个月低点，得益于更好的消费者和企业贷款质量，尽管面临经济挑战，银行仍保持韧性。
+   - 来源：Inquirer Business（12-07 10:17） | 情绪：偏多 | 主体：Bangko Sentral ng Pilipinas / 非performing loans | [原文](https://business.inquirer.net/625055/soured-loans-ratio-eased-to-10-mo-low-in-october)
 
-4. **杜特尔特副总统的证词仅是博取同情**
-   - 杜特尔特副总统的证词仅是博取同情。
-   - 来源：The Star（12-06 12:06） | 情绪：偏空 | 主体：杜特尔特 / 菲律宾副总统 | [原文](https://news.google.com/rss/articles/CBMizgFBVV95cUxOUEFrd1BQUHpsTW5ZUDZDTElHdURzUkc1TGQ4Z1JmdThXLUdsaEE2UlJXV09xdFRpdWhZd2taQzAyT2JGNTA1cjZuRXNhTVRETHBTNlBSaG9nUE50LURlZ2MtX0M3TzZqUktoWUdEQmRXTE1kcFBfM1NmV29URWlBVVlQRUZXQmJPaDR3NUFwWVBhOFhHRXJLeThINjVqdVlUNWRuOHNHbEpuOWpYYlNoU3NfcU9tbUZlcUFOME9RYWFQeGp6aUV4UGc3UkVIQQ?oc=5)
+2. **菲律宾11月前大米进口创历史新高**
+   - 菲律宾截至11月19日的大米进口量超过2024年创下的历史最高纪录，全国大米库存增加超过10%。
+   - 来源：Inquirer Business（12-07 10:16） | 情绪：中性 | 主体：菲律宾 / 大米进口 | [原文](https://business.inquirer.net/625052/philippine-rice-imports-hit-new-record-high)
 
-5. **菲律宾防长涉双重国籍丑闻**
-   - 菲律宾防长特奥多罗因双重国籍问题陷入丑闻，可能利用护照逃避法律责任
-   - 来源：Sohu（12-06 08:08） | 情绪：偏空 | 主体：菲律宾防长 / 特奥多罗 | [原文](https://news.google.com/rss/articles/CBMijAFBVV95cUxNY2NDUzJpRlB4M2ExZWZpeVZlUXVadTNfakxhY0w5SjdtREt1ZEdQUUVMMmhCeTFfUXh2dGt6SjNCSEFYVjZ1WklHX1dLaF81aUQzTy1MRzEzY2R2aGg0T2p0NTFDQ0NUM1pTQm1xcnlwR2pTelZ0eHFBTWphTkQzaXl6ZnRPRkdHSTQ1cQ?oc=5)
+3. **菲律宾证券交易委员会修订基金会披露规则**
+   - 菲律宾证券交易委员会提议简化基金会的披露规则，未按时提交将面临罚款。
+   - 来源：Inquirer Business（12-07 10:15） | 情绪：中性 | 主体：菲律宾证券交易委员会 / 基金会披露规则 | [原文](https://business.inquirer.net/625050/sec-pushes-revised-rules-for-foundations)
 
-## 2. 经济：发展、产业、财税、金融与贸易（8 条）
+4. **菲律宾市场2027年有望复苏**
+   - 菲律宾市场在经历了艰难的一年后，通货膨胀可能缓解，利率可能下降，政府支出可能推动经济活动复苏。
+   - 来源：Inquirer Business（12-07 10:14） | 情绪：偏多 | 主体：菲律宾市场 / 通货膨胀 / 利率 | [原文](https://business.inquirer.net/625063/ph-market-enters-2027-with-recovery-path-in-sight)
 
-1. **菲律宾房地产市场吸引大量企业投资**
-   - 过去十年，亚洲多家大型企业看好菲律宾房地产市场，因经济快速增长、有利的人口结构、战略位置和投资者友好政策。尽管利率压力和全球资本市场波动需谨慎，但这些企业仍计划扩大在菲业务。
-   - 来源：Inquirer Business（12-06 23:32） | 情绪：偏多 | 主体：菲律宾房地产市场 / 亚洲大型企业 | [原文](https://business.inquirer.net/624668/whos-betting-big-on-philippine-real-estate)
+5. **财政部首任长：财政成绩单参半**
+   - 菲律宾马尼拉——Frederick Go在去年11月接任财政部部长时，面临着财政空间缩小的问题，并且在腐败丑闻后，民众对政府的信任度大幅下降。
+   - 来源：Inquirer Business（12-07 10:09） | 情绪：中性 | 主体：Frederick Go / Department of Finance (DOF) | [原文](https://business.inquirer.net/625051/gos-first-year-at-dof-a-mixed-fiscal-scorecard)
 
-2. **菲律宾通胀可能已见顶，但油价波动和天气干扰可能阻碍持续放缓**
-   - 分析师表示，尽管11月通胀率放缓，但由于油价波动、天气干扰和节日需求压力，菲律宾通胀可能已见顶，但仍面临挑战。
-   - 来源：BusinessWorld PH（12-06 20:44） | 情绪：中性 | 主体：菲律宾央行 / BSP / 菲通胀 | [原文](https://bworldonline.com/top-stories/2026/12/06/798993/oil-price-swings-el-nino-may-stall-disinflation/)
+6. **菲律宾推动硅谷和平红利：战略谈判助力吕宋农村复兴**
+   - 菲律宾探讨通过战略谈判促进吕宋农村地区复兴，利用硅谷和平红利。
+   - 来源：Inquirer.net（12-07 02:04） | 情绪：偏多 | 主体：Luzon农村复兴 / 硅谷和平红利 | [原文](https://news.google.com/rss/articles/CBMizAFBVV95cUxNTjljZVBVUDZwV3BPck5qMk1vRlNhR0t3SEJ1ODJJaThvNXJxWk5wOXRNck1CYTZZSmMyMzZrUjNiSkp2RWJSMDdVRF9ZbmRrMVFDZjRVd3IxSlJZNU1HQjIyQ0xPNUJadDJWWU9ZZWpyUmRfcF9jWEIzQjV6MVBaQ1pDUDdDX2twX25DaXlWNnVXQ3lSbzRQbUYwZ09sVjlvMlBPNW1WVUFnSGVEMERhcnVUdUdHSkhIUVBRaFhTUUIxbFRaOGEtRXlXXzfSAdIBQVVfeXFMT1Y4Wmt0NVVrTXJxZHQtSHNpTGJxalJMbm5UMG9yTEt3LVlZaXBnZEE4VU5uUEU1M3FMcHBmVzRIUEdOVmk0Qi02MDhJVDltYkt4LVU5eExjUV96Ri1SRjJlaXhGaHpqUTJkOFp3ODBkVU43WFd3Z1Rzb01kdHRTbldudURJRTBfYVB6UGh3ZzVYRUVmcURrMndqb3g0OVRTTVAxZnhMcmU0M3NHTnAxdmtySWVjUGpJR2NWX3NZOHVoODRwVG9fOTZ0MDAxZUtsanBR?oc=5)
 
-3. **基础设施项目延迟可能拖累菲律宾经济复苏**
-   - 分析师认为，基础设施项目延迟可能影响2027年和2028年的经济增长，因为这些项目对投资和就业创造至关重要。
-   - 来源：BusinessWorld PH（12-06 20:43） | 情绪：偏空 | 主体：基础设施项目 / 菲律宾经济 | [原文](https://bworldonline.com/top-stories/2026/12/06/798992/infrastructure-project-delays-to-stymie-phl-economys-rebound/)
+7. **世界银行下调菲律宾GDP增长预测至2.5%**
+   - 世界银行下调菲律宾GDP增长预测至2.5%，具体细节与最新进展请查阅原文报道。
+   - 来源：CEO Magazyn（12-07 01:14） | 情绪：偏空 | 主体：世界银行 / 菲律宾 | [原文](https://news.google.com/rss/articles/CBMifkFVX3lxTE1pMjkxcnJicVR2aGhUZ0kzOUU5eGx6V1RJWGZNWGNKVG93MW1NMTJyNFBOcnU3bmhNaE1MZVpZZlhPaHBfbXNlZ2pBT3BMbGprNHI1SHJiazZiakhvYUtoVkI3Mk5scjBRbG5jQW9YN0w5NnVFbFNqUTlqakRvZw?oc=5)
 
-4. **菲律宾央行可能不会像2022年那样激进加息**
-   - 菲律宾央行行长表示，尽管俄乌冲突导致油价上涨，但鉴于通胀预期更加稳定，央行可能不需要像2022年那样大幅加息。
-   - 来源：BusinessWorld PH（12-06 20:43） | 情绪：中性 | 主体：菲律宾央行 / BSP / 利率 | [原文](https://bworldonline.com/top-stories/2026/12/06/798991/bsp-unlikely-to-repeat-aggressive-rate-hike-run-during-2022-crisis/)
+8. **菲律宾养鸡业要求暂停整鸡进口三年**
+   - 菲律宾养鸡业团体要求政府暂停整鸡进口三年，以应对进口激增导致的供应过剩问题。
+   - 来源：Philstar Business（12-07 00:00） | 情绪：偏空 | 主体：菲律宾养鸡业团体 / 政府 | [原文](https://www.philstar.com/business/2026/12/07/2574999/poultry-raisers-seek-3-year-ban-whole-chicken-imports)
 
-5. **菲律宾家禽业呼吁三年内禁止进口整鸡**
-   - 菲律宾家禽业认为当前市场供应过剩，呼吁政府实施三年整鸡进口禁令，以帮助行业恢复、处理过剩库存并鼓励新投资。
-   - 来源：BusinessWorld PH（12-06 20:26） | 情绪：偏多 | 主体：菲律宾家禽业 / 菲律宾商会 / 政府 | [原文](https://bworldonline.com/economy/2026/12/06/799049/poultry-industry-calls-for-three-year-import-freeze/)
+9. **菲律宾港口将进行73900万比索的修复**
+   - 菲律宾港口管理局将投资73900万比索修复吕宋南部的两个港口，以提高港口基础设施质量，保障海上安全。
+   - 来源：Philstar Business（12-07 00:00） | 情绪：偏多 | 主体：菲律宾港口管理局 / 吕宋南部 | [原文](https://www.philstar.com/business/2026/12/07/2575000/lucena-albay-ports-undergo-p739-million-rehab-ppa)
 
-6. **三星供应商SFA计划在克拉克建设新工厂**
-   - 三星供应商SFA SEMICON菲律宾分公司计划投资超过1000亿比索在克拉克建设新工厂，预计两年内开始商业运营。
-   - 来源：BusinessWorld PH（12-06 20:26） | 情绪：偏多 | 主体：SFA SEMICON菲律宾分公司 / 三星 / 克拉克 | [原文](https://bworldonline.com/economy/2026/12/06/799048/samsung-supplier-sfa-planning-new-clark-plant/)
+10. **SFA Semicon在克拉克投资1000亿比索扩建工厂**
+   - SFA Semicon菲律宾计划投资1000亿比索扩建克拉克工厂，预计两年内完成，将创造更多就业机会并增加出口。
+   - 来源：Philstar Business（12-07 00:00） | 情绪：偏多 | 主体：SFA Semicon菲律宾 / 克拉克 | [原文](https://www.philstar.com/business/2026/12/07/2575001/sfa-semicon-invests-over-p100-billion-expand-clark-site)
 
-7. **加拿大公司对吕宋经济走廊的兴趣集中在清洁能源和数字基础设施项目**
-   - 加拿大公司对吕宋经济走廊的兴趣集中在清洁能源和数字基础设施项目，加拿大-东盟商业理事会表示，该地区有潜力在运输、物流、清洁能源、数字基础设施和先进制造业等领域进行投资。
-   - 来源：BusinessWorld PH（12-06 20:25） | 情绪：偏多 | 主体：Luzon Economic Corridor / Canada-ASEAN Business Council | [原文](https://bworldonline.com/economy/2026/12/06/799045/canadian-interest-in-luzon-economic-corridor-focused-on-clean-energy-transport-digital-infrastructure-projects/)
+11. **通胀可能已见顶，但利率仍可能上调**
+   - 尽管通胀可能已见顶，但经济学家预计价格压力将持续至2027年，菲律宾央行可能在降低借贷成本前继续上调利率。
+   - 来源：Philstar Business（12-07 00:00） | 情绪：中性 | 主体：菲律宾央行 / 通胀 | [原文](https://www.philstar.com/business/2026/12/07/2575002/poll-inflation-likely-past-peak-rate-hikes-still-table)
 
-8. **新的税收愿景：建立信心，促进增长**
-   - 新的税收愿景强调了诚信、创新技术和合作在可持续税收生态系统中的核心地位，菲律宾2026年东盟主席国提供了塑造税收未来的机遇。
-   - 来源：BusinessWorld PH（12-06 20:23） | 情绪：偏多 | 主体：SGV Tax Vision / Philippines 2026 ASEAN Chairmanship | [原文](https://bworldonline.com/economy/2026/12/06/799042/a-new-vision-for-tax-building-confidence-enabling-growth/)
+12. **政府目标在马科斯任期内完成29个基础设施项目**
+   - 菲律宾政府预计在马科斯任期内完成29个基础设施项目，其中8个项目已完工。
+   - 来源：Philstar Business（12-07 00:00） | 情绪：偏多 | 主体：菲律宾政府 / 29个基础设施项目 | [原文](https://www.philstar.com/business/2026/12/07/2575003/government-targets-completion-29-infrastructure-flagship-projects-end-marcos-term)
 
-## 3. 文化：文旅、文艺、非遗与体育（1 条）
+13. **菲商界2027年前景艰难**
+   - 菲商会会长费迪南德·费雷尔表示，2027年商业前景将充满挑战，成本上升且不稳定。
+   - 来源：Philstar Business（12-07 00:00） | 情绪：偏空 | 主体：菲商会 / 费迪南德·费雷尔 / PCCI | [原文](https://www.philstar.com/business/2026/12/07/2575005/challenging-outlook-phl-business-2027)
 
-1. **菲律宾文化的重要性**
-   - Apriel Smith强调通过信仰和奉献保存菲律宾文化的重要性，特别是Cebu的Sinulog节。
-   - 来源：Facebook（12-06 01:15） | 情绪：偏多 | 主体：Sinulog节 | [原文](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZENyN1RPeFJxS0NmdUJLdl9SMld6ODlOcEtkVi1xQ1AzS0hxa1dEaWQ5N3FPbk1kUFFLaVBvR0xYaHZqZTFNOGVIYVZKaWg5U2x3aG9YM3d3UUUxZEUzcEd4TU1aSk9TTlVyWnZ2TkRRTjBFbHlsVEpTd2NIOXRYRV9QTG1OWFpBX0Jibm83MlZHQnlWUzJpSGIxWDhIdEQ1TVR0WDNULVJUY0I2a1Q3QlVoNHdtNmV6MlpWX3BCR2lZZ1dEcWRpX2VGT040eThkeW5SYTJuaw?oc=5)
+14. **菲律宾经济增长受限于信任与信心不足**
+   - PIDS高级研究员Rivera指出，菲律宾经济增长受限于信任与信心不足，强调良好治理可吸引投资而无需花费公共资金。
+   - 来源：Philstar Business（12-07 00:00） | 情绪：偏多 | 主体：PIDS / John Paolo Rivera | [原文](https://www.philstar.com/business/2026/12/07/2575006/trust-and-confidence)
 
-## 4. 社会：教育、医疗、民生与公共安全（3 条）
+15. **MPIC、PLDT为First Pacific提供稳定的分红基础**
+   - Metro Pacific Investments Corp.和PLDT Inc.是First Pacific Co. Ltd.日益多元化的分红基础的关键贡献者，支持其投资级发行人信用评级展望的上调。
+   - 来源：Philstar Business（12-07 00:00） | 情绪：偏多 | 主体：Metro Pacific Investments Corp. / PLDT Inc. / First Pacific Co. Ltd. | [原文](https://www.philstar.com/business/2026/12/07/2575010/mpic-pldt-provide-boost-first-pacific-dividend-base)
 
-1. **菲律宾能否成为亚洲退休胜地？**
-   - 菲律宾凭借自然美景、热情好客和生活成本低廉，被评选为2025年亚洲最佳退休目的地。
-   - 来源：Inquirer Business（12-06 23:36） | 情绪：偏多 | 主体：菲律宾 | [原文](https://business.inquirer.net/624690/can-the-philippines-become-asias-retirement-haven)
+16. **Semirara与DOE就煤炭拍卖规则存在分歧**
+   - Semirara Mining and Power Corp.对DOE的煤炭拍卖规则提出异议，包括资产周转率规则和42亿比索的预付款要求。
+   - 来源：Philstar Business（12-07 00:00） | 情绪：中性 | 主体：Semirara Mining and Power Corp. / Department of Energy (DOE) | [原文](https://www.philstar.com/business/2026/12/07/2575012/semirara-doe-remain-odds-over-coal-auction-rules)
 
-2. **菲律宾参议院领袖呼吁调查UP学生死亡事件**
-   - 菲律宾参议院领袖和参议院多数党领袖呼吁对UP学生死亡事件进行彻底调查。
-   - 来源：LinkedIn（12-06 16:02） | 情绪：中性 | 主体：Nico Sebastian “Basti” Elepaño Roq / University of the Philippines (UP) | [原文](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaVNWdW1rbUc1RkxvN1lUQjNocDRja0JPcFVKQXlsU0xhb0hSaGd2THF1VHBjTUdmaWI1RGVveG5LLUJnbVR5bmdDY3lfMVdfQkd6RUFZNl9yQUZRdjF3cjNud0Fad1ZSZG95U2F3Q3F1RlE3aktXbVlCdkdtWkdpSXJlSzVLeV9SSmdaUE94RG9PTjF1Y1lHYTdkcWg3MC1FMkRSVVgxajNyT09kY2lEdGEtNnRCZEtzelgxTUJtd1RRdk0?oc=5)
+17. **菲律宾央行将重新评估通胀目标**
+   - 菲律宾央行行长Eli Remolona表示，央行将重新评估其2%至4%的通胀目标，以应对持续的供应冲击。
+   - 来源：Philstar Business（12-07 00:00） | 情绪：中性 | 主体：Bangko Sentral ng Pilipinas (BSP) / Eli Remolona Jr. | [原文](https://www.philstar.com/business/2026/12/07/2575014/bsp-revisit-inflation-target-amid-persistent-price-pressures)
 
-3. **菲律宾军事挑衅导致民生问题**
-   - 菲律宾军事挑衅导致国内民生问题加剧，民众需警惕。
-   - 来源：Sohu（12-06 10:25） | 情绪：偏空 | 主体：菲律宾 | [原文](https://news.google.com/rss/articles/CBMijAFBVV95cUxOTEd0Z1hQTWxhQnBabGJudHVHNjEtTk9LcEZueDNHTUdGZk1FN3pFVzBLXy1WT0VCT3ctU3dkZ3pvVE03X1BvOWxzWXlzSGw4a0p6emVWZ1VVb0EzZ1pwXzRzVmI2ZmpFZFV0QTJ1SFE2eTNpYy1HeUt1RjN4VDJVTUlveURVY2QtZXM5dQ?oc=5)
+18. **菲律宾航空公司面临自新冠以来最严峻考验**
+   - 全球航空公司在2026年面临类似新冠时期的挑战，部分地区的旅行限制再次实施，但不如2020年严格，旅行者钱包紧缩可能影响出行。
+   - 来源：Inquirer Business（12-07 10:13） | 情绪：中性 | 主体：菲律宾航空公司 / 旅行限制 / 旅行者钱包 | [原文](https://business.inquirer.net/625079/philippine-carriers-rise-to-toughest-test-since-covid-19)
 
-## 5. 生态：环保、污染治理与绿色发展（1 条）
+19. **宿务国际机场扩大东亚航线**
+   - 宿务国际机场新增至日本名古屋和中国上海的直飞航线，国际航线增至17个城市。
+   - 来源：Philstar Business（12-07 00:00） | 情绪：中性 | 主体：宿务国际机场 / Mactan-Cebu International Airport / Cebu Pacific | [原文](https://www.philstar.com/business/2026/12/07/2575004/cebu-airport-widens-reach-east-asia)
 
-1. **菲律宾每年浪费大量大米**
-   - 菲律宾每年浪费约244亿比索的大米，占全国年大米需求量的5.17%，呼吁餐饮业提供半杯大米选项以减少浪费。
-   - 来源：Philstar Business（12-06 00:00） | 情绪：中性 | 主体：大米浪费 / PhilRice / Be RICEpons | [原文](https://www.philstar.com/business/2026/12/06/2574831/half-cup-rice-serving-can-cut-p24-billion-waste)
+20. **SM扩大商场面积至1000万平方米**
+   - SM Prime Holdings Inc.将其在菲律宾的商场总面积扩大至1000万平方米，巩固其作为菲律宾最大商场运营商的地位。
+   - 来源：Philstar Business（12-07 00:00） | 情绪：偏多 | 主体：SM Prime Holdings Inc. | [原文](https://www.philstar.com/business/2026/12/07/2575009/sm-expands-mall-space-10-million-square-meters)
 
-## 6. 对外外交：国际交往与双多边合作（4 条）
+21. **菲律宾股市预计在狭窄范围内交易**
+   - 菲律宾股市预计在本周内窄幅波动，受经济成长担忧和美元货币政策不确定性影响，上周菲律宾股市指数（PSEi）下跌1.2%。
+   - 来源：Philstar Business（12-07 00:00） | 情绪：中性 | 主体：Philippine Stock Exchange index (PSEi) | [原文](https://www.philstar.com/business/2026/12/07/2575011/stocks-seen-trading-tight-range)
 
-1. **中国在南海向菲律宾船只喷水** [高冲击候选]
-   - 中国在南海向菲律宾船只喷水，引发紧张局势。
-   - 来源：Reuters（12-06 11:22） | 情绪：偏空 | 主体：China / Philippines | [原文](https://news.google.com/rss/articles/CBMivgFBVV95cUxORHZkZGJpRW1hRGlzVUJHVGtYb3JLMmFrbUpEMVphOVVGQ00zTXNMZ1lKU1R4aDBITElveGVVa1BkMVFUN2xQcW9JanFveXhuQlhSZ0ZnTFZMaFVPX3FTU0hoVEJxMTluSW9PeHdHRWx0dUJTLU14dHB5eElPdXZhcDJPNERiLUxaVVdhcTliZDh5aE0zRmxGc1FJOGdDanZVanZCaG9zeExGZFJYLVJYaGpZcXJhMTctWWtGMG53?oc=5)
+22. **Metrobank荣获菲律宾年度银行**
+   - Metrobank在The Banker的2026年度银行评选中被评为年度银行，表彰其强劲的财务表现和可持续增长的努力。
+   - 来源：Philstar Business（12-07 00:00） | 情绪：偏多 | 主体：Metrobank | [原文](https://www.philstar.com/business/2026/12/07/2575013/metrobank-named-bank-year)
 
-2. **菲律宾外交部抗议中国行动**
-   - 菲律宾外交部向中国大使馆正式抗议，要求停止非法和胁迫行为。
-   - 来源：Facebook（12-06 20:31） | 情绪：偏空 | 主体：Department of Foreign Affairs (DFA) / Embassy of the People | [原文](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVFp6U3hSbnk3anVadGQ5OGhaT2lQSndtYkRpbEdIVmtkSmRWQkhGS0w0U19pY1lGWHlkRTdsNldxbjNvNk85dkRxQTdHX0owQVRZQlN4X0JDOXNheXc1eEstRWpMdTZMYjJQLWtZUy1QYW1MRVVJTjFtUFkxNHEwWVpaakd5MUtzNnJMZFpMVDRaNkMxVGcwSGlnMkNabXY3YnFOS2RGMGx0aWtoZy1YTzJHenUtSUduVkFuRWxsWkdPVzd5alN6VEFISDJ6aEFULUVYY2Z6alVTcm1tb1E?oc=5)
+## 4. 社会：教育、医疗、民生与公共安全（1 条）
 
-3. **菲律宾指责中国在吕宋岛附近水域使用水炮**
-   - 菲律宾海岸警卫队指控中国海警在吕宋岛北部水域对中国研究船使用水炮，并在两小时内多次危险接近菲律宾船只。
-   - 来源：The Star（12-06 00:33） | 情绪：偏空 | 主体：菲律宾海岸警卫队 / 中国海警 | [原文](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/06/philippines-says-china-fired-water-cannon-at-ship-in-latest-row)
-
-4. **中国争取BBNJ秘书处，菲律宾政治走向存疑**
-   - 中国争取在厦门设立BBNJ秘书处，菲律宾政治走向引发担忧。
-   - 来源：Global Times（12-06 05:59） | 情绪：中性 | 主体：China / BBNJ secretariat / Xiamen | [原文](https://www.globaltimes.cn/page/202612/1375715.shtml)
-
-## 7. 军事：国防建设与防务安全（2 条）
-
-1. **菲律宾国防部门完成网络安全演习**
-   - 菲律宾国防部门完成为期三天的网络安全演习，提升国家网络安全防御能力
-   - 来源：Facebook（12-06 12:50） | 情绪：中性 | 主体：菲律宾国防部门 / 网络安全演习 | [原文](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRkl6Q21uLW9sVG5RQUxZaVFaX3BWZGpNVVRXQTZTOFVoLUV5S3BocjJuRXNWSUtVS2dxWnJIQ1JIQXY3QzI2czFVeEVqeUczaDdyU1V4MC12bjVIWjFsVU94OWluMkhUX25MOVJoaXkyNERGdy1ZcElKbFpoaWFlVGVTeDNkYXhYRXJrSTF1X0ZNVDRYaC1lODBRQlZoYUxLdWVMdWJfSmFTWnFLQUt0VWp6cnNfYy0wZnplTENGSWFnNTdtaGMxR0U1cmpRNVhiMDVBWQ?oc=5)
-
-2. **菲律宾考虑购买印度战机和防空导弹**
-   - 印度和菲律宾探讨购买印度的Tejas轻型战斗机和Akash防空导弹系统，以加强东南亚的战略存在。
-   - 来源：Organiser（12-06 09:31） | 情绪：偏多 | 主体：印度 / 菲律宾 / Tejas轻型战斗机 | [原文](https://organiser.org/2026/12/06/430993/world/philippines-eyes-tejas-akash-after-brahmos-deal-indias-indigenous-defence-footprint-set-to-expand-in-indo-pacific/)
+1. **多重冲击考验社会安全网**
+   - 菲律宾马尼拉——2026年的多重冲击似乎考验了国家的社会安全网，国家运行基金面临更大的需求，以提供对数百万因生活成本上升、连续灾害和腐败丑闻而挣扎的菲律宾人的财务支持。
+   - 来源：Inquirer Business（12-07 10:08） | 情绪：中性 | 主体：Social Security System (SSS) | [原文](https://business.inquirer.net/625043/a-year-of-shocks-puts-social-safety-nets-to-the-test)
