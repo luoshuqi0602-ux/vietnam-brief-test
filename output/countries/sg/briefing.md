@@ -1,13 +1,17 @@
 # 新加坡国别动态每日简报 (2026-12-06)
-> 更新时间：2026-12-06 20:44 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 0 条）
+> 更新时间：2026-12-06 20:59 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 0 条）
 
-## 1. 政治：党政会议、政策、法治与治理（2 条）
+## 1. 政治：党政会议、政策、法治与治理（3 条）
 
-1. **新加坡总理黄循财希望新加坡成为‘照亮世界的灯塔’**
+1. **新加坡内政部长候选人因种族言论受到批评**
+   - 新加坡内政部长候选人因发表种族言论受到批评，引发公众关注。
+   - 来源：The Korea Times（12-06 10:15） | 情绪：偏空 | 主体：新加坡 / 内政部长候选人 | [原文](https://news.google.com/rss/articles/CBMizwFBVV95cUxONHlQMHJQa1BabmpqSjItV1BwQVYySUdEMi1Ud3haYW1lNy1EYWo4eTlEbDBLZzVUZkxyaHplbHlWV0JwdnU5TklMN0ZPVjBsNXVleWEzNlpEUU10V01RYUUxWHhRaE95cGFCODlzN1MtNjlvUV9WODN2TE00MlVnUWhwak1RUHh5amtrbEdwQ3g3VE5tU1dQS18ydlE3NnNfX1lyN3dld181NlFDd0t3QXZUYVNMT0F6M1FZd2JrTUtnbHl3TjNGRnZNXzAyU2PSAc8BQVVfeXFMTjR5UDByUGtQWm5qakoyLVdQcEFWMklHRDItVHd4WmFtZTctRGFqOHk5RGwwS2c1VGZMcmh6ZWx5VldCcHZ1OU5JTDdGT1YwbDV1ZXlhMzZaRFFNdFdNUWFFMVh4UWhPeXBhQjg5czdTLTY5b1FfVjgzdkxNNDJVZ1FocGpNUVB4eWpra2xHcEN4N1RObVNXUEtfMnZRNzZzX19Zcjd3ZXdfNTZRQ3dLd0F2VGFTTE9BejNRWXdia01LZ2x5d04zRkZ2TV8wMlNj?oc=5)
+
+2. **新加坡总理黄循财希望新加坡成为‘照亮世界的灯塔’**
    - 新加坡总理黄循财在演讲中表示希望新加坡能在全球动荡中成为一道亮光。
    - 来源：The Straits Times（12-06 07:58） | 情绪：偏多 | 主体：黄循财 | [原文](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yWjhKbDROU2lBV3RnNUprN24xbGxNOVk1bmhpYmp6dUZIdGZkYURUSXEwVjB4a1FGVHo1QXA1ZWZZQlRlSHFveFQ3M2xmNTNOZmdwVVdUQjR5clJ4YUE?oc=5)
 
-2. **专家建议先提高消费者对AI支付的理解**
+3. **专家建议先提高消费者对AI支付的理解**
    - 专家认为在推广AI支付前，需要先提高消费者的理解力和风险意识，建议推出类似投资产品的消费者教育计划。
    - 来源：海峡时报新加坡（12-06 05:00） | 情绪：中性 | 主体：Sopnendu Mohanty / 新加坡金融管理局 | [原文](https://www.straitstimes.com/tech/pay-for-goods-or-bills-with-an-ai-agent-improve-consumer-literacy-first-say-experts)
 
@@ -49,29 +53,29 @@
    - 新加坡正在寻找能源安全协议，以确保能源供应稳定。
    - 来源：FT（12-06 11:58） | 情绪：中性 | 主体：新加坡 | [原文](https://news.google.com/rss/articles/CBMihAFBVV95cUxPQzlpaTludjBBTWw5WXhKdDliLUZRSjF3LUxTd0RkSnNsWnlQNi0tRF8xbWhzM3d2dlpDM21WeDVVVDJXZTFXem9rVHlRaXk2a0QyYUJCRk5IUjVERUJpaV9uMG00YWxUS0hVMXJ4aGFwVmJ2dWVaQWNVQlp6QWhFVHZkNzY?oc=5)
 
-10. **电动汽车市场增长，但需更好保护消费者**
+10. **标准银行在印度、新加坡等市场遭遇数字银行中断**
+   - 标准银行在印度、新加坡等亚洲和非洲市场遭遇数字银行服务中断，影响客户使用。
+   - 来源：lapaasvoice.com（12-06 09:14） | 情绪：偏空 | 主体：标准银行 / 印度 / 新加坡 | [原文](https://lapaasvoice.com/standard-chartered-faces-digital-banking-outage-across-india-singapore-and-other-markets/)
+
+11. **电动汽车市场增长，但需更好保护消费者**
    - 新加坡电动汽车市场快速增长，但随着更多品牌进入，消费者在经销商倒闭时需要更好的保护措施。
    - 来源：海峡时报新加坡（12-06 05:00） | 情绪：中性 | 主体：电车 / 新加坡 | [原文](https://www.straitstimes.com/singapore/transport/its-boom-time-for-ev-brands-but-car-buyers-need-better-protections-when-dealerships-fold)
 
-11. **捷星航空退出可能影响新加坡航空市场**
+12. **捷星航空退出可能影响新加坡航空市场**
    - 捷星航空计划2027年退出新加坡市场，可能导致未来低成本航空选项减少。
    - 来源：CNA 新加坡本地（12-06 20:20） | 情绪：偏空 | 主体：捷星航空 / 新加坡 / 低成本航空 | [原文](https://www.channelnewsasia.com/singapore/jetstar-airways-budget-airlines-singapore-travellers-6607741)
 
-12. **新加坡零售房地产交易额同比增长**
+13. **新加坡零售房地产交易额同比增长**
    - 首三季新加坡零售房地产交易额同比增长至74亿元，显示新加坡作为避风港的地位。
    - 来源：联合早报（12-06 19:51） | 情绪：偏多 | 主体：新加坡 / 零售房地产 / 交易额 | [原文](https://news.google.com/rss/articles/CBMidEFVX3lxTE0tb0tncTRuLTVmSHEtWlNwTHlSUnZIeDEtaUlta3NTOVl6b3RTMmJGWV9SOGhCejllZnI0SUl5bmxjVzR4aFQxcnZRUnJsczFUX244TWJfNnl3U21fUURfOUdMdUg4Q0ZlbXUxTWZscExMSE5F?oc=5)
 
-13. **标准银行数字银行业务在亚洲和非洲部分地区关闭**
+14. **标准银行数字银行业务在亚洲和非洲部分地区关闭**
    - 标准银行在亚洲和非洲部分地区关闭数字银行业务，加强网络安全控制。
    - 来源：BigGo Finance（12-06 19:05） | 情绪：偏空 | 主体：标准银行 | [原文](https://news.google.com/rss/articles/CBMidkFVX3lxTE1udDVQVGVmcXo3TjJZbmFmc0VxWFFJbXZ6WHBsbmpXYVFza3N6SnNZWkpla3VZdTEwXzZsV1JuYzdOOGMzVDR1SzVqaldCaXU5OE1yU3lxSlgyc0E5MUdzdHFKaVFkMk9HZUFjNm9VVTE4bVRiTFE?oc=5)
 
-14. **SIA与MAS推出增强票价安排**
+15. **SIA与MAS推出增强票价安排**
    - 新加坡航空与新加坡金融管理局将推出新的票价安排，具体细节未明。
    - 来源：The Manila Times（12-06 00:02） | 情绪：中性 | 主体：SIA / MAS | [原文](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaHlQOXg0SE1rVzN1em40cUV3Ynd2MGxqSTdtQ0FhZlQ1UF9VOWRjcWtJYTgwbVU3d21RY3FhN3piWlY4UC01NDBBQVoyNDNUdzBkQU81RklnajVEakJXUHMxOTROYkQyRUdrVWM5a1ZNTm5MWnc4aTAxR3dMcXhBVVE1YUM4NGR5Nk51akhBazVyR2YyTlFWSUJONEh5Mm9BRzRLMUFRb1Z5R1pxVlAtTHFxRnY2alh1VC1N0gHAAUFVX3lxTE5oOEUtem1uUmo4anIweXlIX1dDMFZvZ3h4VVRYM2ZZNUNEbktYdHo5Y2VtdlpZSl9WZTlvQS1xUjV3R3B1eDF2aDNfd0dTcllMMW5CakswVmxBVGVSeWhKR2F4STMtRzc4MFp5U1J6cmpIZVN3Y1I2TWpZSl9iSGZIUUNsbHUwd25iV0NUQ3VkWlNtWnhKTXd5ODZYbGdJVEtEN29GTVhYNUhFM1FGbDlDN2NzZzhFUXBZeVZLeEFibQ?oc=5)
-
-15. **新加坡可能拒绝进口印尼电力 因价格过高**
-   - 新加坡可能拒绝从印尼进口电力，因为价格过高。
-   - 来源：IDNFinancials（12-06 13:00） | 情绪：偏空 | [原文](https://news.google.com/rss/articles/CBMinAJBVV95cUxQSUwwc0Z6eDB4RG5udTRuOE13a0ZjOWtzd1djS2hSUTdjM1BmMkVuYTM3bnFKVS1OdGVMLS1LWHpOQXFiMWVHM1lDSVE4aXI0TTJEV2VPWThseDE4LVpfZG5Zclp1WnZnUThpbjlGRTEzQjVKdWI0SGpLY0xkbTU4TW1BTDZtUDBpb25CNHNySDU2TDFrSzJzSUFGZDFzTDdabFVUaW5iQnpwQTJiQlNaWDFKSU90NzRDUjA2dXhpOUVsWWYtTE0wZEVVdWZ6RGx4WTN6d3kxZ1N0ZVk0WUpCM2wwZV90UUp0UzhtTnVXeXVCaUpSYkw5NnllVWhKN2pxNFNaejNTamtlTF9aZTU2dFZ4QlFsb0FsZjh3Qw?oc=5)
 
 16. **印尼财富基金追求本地增长与外国收益**
    - 印尼财富基金同时追求本地经济增长与外国投资收益。
@@ -85,7 +89,7 @@
    - 标准银行新加坡的移动服务已经恢复，但网银服务仍然无法使用。
    - 来源：The Business Times（12-06 09:40） | 情绪：中性 | 主体：标准银行新加坡 / 移动服务 / 网银服务 | [原文](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNcl9YdXNFUC1uemFvTmI2N1FOdlB5ejJXYml1enJudG96R0xsLWJjUHdiZnNtN1pzblJyUnRWVlZzMGJmVHBsdzk4OHQ1dUVDMjNuN0ZLdk05UGlnM3Y4UmJZSkM0ZVVpM3hLNlRvQUxEQ1B4bWJ2WHhFdzN0VjdpcEpyZXRxQ2podFpnUlJKdnFGU2pmY3JnbmxoQVlzMDFqb2MyRjY5UGRvWk1lWlZrWXVfUDdaakc2d3ZSMG9kZ2IyZllsZzN2UEx2a0xUdVhKUGs2QWtmWXdaNHV2LXUxX0dOS3d6MnlFMW1RSnlmRFhNc05Y?oc=5)
 
-## 4. 社会：教育、医疗、民生与公共安全（4 条）
+## 4. 社会：教育、医疗、民生与公共安全（3 条）
 
 1. **新加坡雇主对有子女的求职者存在隐性歧视**
    - 一项研究发现，新加坡雇主在招聘时对有子女的求职者存在隐性歧视。
@@ -95,10 +99,6 @@
    - A*STAR奖学金计划培养新加坡科学人才，支持生物技术初创企业发展。
    - 来源：海峡时报新加坡（12-06 05:00） | 情绪：偏多 | 主体：A*STAR | [原文](https://www.straitstimes.com/singapore/25-years-2000-scholars-how-are-astar-scholarships-helping-to-develop-spores-scientific-talent)
 
-3. **低收入家庭将获400元电子券助子女上学**
-   - CDAC将向近8500个低收入家庭发放400元电子券，用于支付子女教育相关费用。
-   - 来源：海峡时报新加坡（12-06 18:20） | 情绪：偏多 | 主体：CDAC / 低收入家庭 / e-vouchers | [原文](https://www.straitstimes.com/singapore/community/about-8500-low-income-families-to-receive-400-in-e-vouchers-from-cdac-to-defray-living-expenses)
-
-4. **新加坡航空与马来西亚航空将允许旅客更改航班**
+3. **新加坡航空与马来西亚航空将允许旅客更改航班**
    - 新加坡航空与马来西亚航空将允许符合条件的旅客在2027年初之前更改航班。
    - 来源：The Business Times（12-06 00:37） | 情绪：偏多 | 主体：新加坡航空 / 马来西亚航空 / 旅客 | [原文](https://www.msn.com/en-sg/money/general/sia-malaysia-airlines-to-let-travellers-switch-to-earlier-flights-on-singapore-kl-route-from-2027/ar-AA2iWvyd)

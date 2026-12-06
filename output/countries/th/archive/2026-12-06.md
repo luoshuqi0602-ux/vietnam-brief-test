@@ -1,5 +1,5 @@
 # 泰国国别动态每日简报 (2026-12-06)
-> 更新时间：2026-12-06 20:37 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 0 条）
+> 更新时间：2026-12-06 20:57 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 0 条）
 
 ## 1. 政治：党政会议、政策、法治与治理（5 条）
 
@@ -23,7 +23,7 @@
    - 泰国总理阿努廷·参威拉军要求内阁成员为不信任辩论做准备，解释其工作和政策。
    - 来源：Bangkok Post 头条（12-06 06:57） | 情绪：中性 | 主体：泰国总理 / 阿努廷·参威拉军 / 内阁成员 | [原文](https://www.bangkokpost.com/thailand/politics/3367079/premier-tells-team-to-prep-for-debate)
 
-## 2. 经济：发展、产业、财税、金融与贸易（9 条）
+## 2. 经济：发展、产业、财税、金融与贸易（8 条）
 
 1. **‘皮提帕特’二代接棒碧拉奇集团，推动可持续发展**
    - ‘皮提帕特’二代接棒碧拉奇集团，推动可持续发展，涵盖办公、零售、娱乐和餐饮四大领域。
@@ -53,11 +53,7 @@
    - 戈霍尔塞尔推出社区便利批发新模式，针对小型社区零售商，旨在提升其市场竞争力。
    - 来源：Prachachat 泰文财经（12-06 10:49） | 情绪：偏多 | 主体：戈霍尔塞尔 / 泰国 | [原文](https://www.prachachat.net/business/news-2106744)
 
-8. **泰国推出100铢旅游券吸引外国居民**
-   - 泰国旅游局宣布从12月15日起，外国居民可购买100铢旅游券，为期至2027年2月，旨在填补周一至周四的酒店空房。
-   - 来源：Chiang Rai Times（12-06 06:24） | 情绪：偏多 | 主体：Thailand / Tourism Authority of Thailand / 100-baht travel vouchers | [原文](https://www.chiangraitimes.com/expat-life/thailand-opens-100-baht-travel-vouchers-to-expats-dec-15/)
-
-9. **泰国与英国三所大学合作培养电动汽车人才**
+8. **泰国与英国三所大学合作培养电动汽车人才**
    - 泰国与英国三所大学合作，共同培养电动汽车领域的人才。
    - 来源：Prachachat 泰文财经（12-06 17:31） | 情绪：偏多 | 主体：泰国 / 英国三所大学 / 电动汽车 | [原文](https://www.prachachat.net/economic/news-2107689)
 
@@ -108,3 +104,9 @@
 4. **阿努廷总理向中国保证泰国安全**
    - 阿努廷总理表示泰国是安全的，向中国传递友好信号。
    - 来源：Bangkok Post（12-06 10:46） | 情绪：偏多 | 主体：阿努廷·参威拉军 / 中国 | [原文](https://news.google.com/rss/articles/CBMikgFBVV95cUxPb20wTWdmVGhqYzE4Szh6anI0THROa1NzQ2pJR1VnVFlxM29vZVlOWUJFOF9fa0o0TENvVWYtN0VPQlRPa0lpYS1JVVFmbWwxbUtEVWdwV3NFVGlRVmtLMzRnRG5kT0pUeWtRSWc3RjA4VndXN25jWm9wd3A1RmRhNW9vUmYxeU1UUFJYMXBEMWRIZw?oc=5)
+
+## 7. 军事：国防建设与防务安全（1 条）
+
+1. **泰国拘留阿克尔军区高级领导人**
+   - 泰国军方拘留了阿克尔军区的一名高级领导人。
+   - 来源：New Age BD（12-06 19:20） | 情绪：中性 | 主体：泰国军方 / 阿克尔军区 | [原文](https://news.google.com/rss/articles/CBMikgFBVV95cUxObHVUUTF1aFhyLUJvZ1lzVEREZGtYb1U0ZU5QOWNLa1ZXX1ZQZ1U3eFZ1RHN4U2syelU5cEluZDZ3enR2eUhyY3hmRDhiOEJlM1FJWlFLNTItMVY1NUdzZUI2cGlObGRNaEo0YXB4XzJseWM2WlcydWQ2QlVnLWpCM1JKNWc4Vi1HUWRHV0ZwYTFlQQ?oc=5)

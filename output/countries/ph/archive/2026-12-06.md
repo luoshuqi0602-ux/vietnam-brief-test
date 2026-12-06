@@ -1,5 +1,5 @@
 # 菲律宾国别动态每日简报 (2026-12-06)
-> 更新时间：2026-12-06 20:48 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 2 条）
+> 更新时间：2026-12-06 21:02 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 2 条）
 
 ## 1. 政治：党政会议、政策、法治与治理（5 条）
 
@@ -29,33 +29,33 @@
    - 过去十年，亚洲多家大型企业看好菲律宾房地产市场，因经济快速增长、有利的人口结构、战略位置和投资者友好政策。尽管利率压力和全球资本市场波动需谨慎，但这些企业仍计划扩大在菲业务。
    - 来源：Inquirer Business（12-06 23:32） | 情绪：偏多 | 主体：菲律宾房地产市场 / 亚洲大型企业 | [原文](https://business.inquirer.net/624668/whos-betting-big-on-philippine-real-estate)
 
-2. **菲律宾家禽业呼吁三年内禁止进口整鸡**
+2. **菲律宾通胀可能已见顶，但油价波动和天气干扰可能阻碍持续放缓**
+   - 分析师表示，尽管11月通胀率放缓，但由于油价波动、天气干扰和节日需求压力，菲律宾通胀可能已见顶，但仍面临挑战。
+   - 来源：BusinessWorld PH（12-06 20:44） | 情绪：中性 | 主体：菲律宾央行 / BSP / 菲通胀 | [原文](https://bworldonline.com/top-stories/2026/12/06/798993/oil-price-swings-el-nino-may-stall-disinflation/)
+
+3. **基础设施项目延迟可能拖累菲律宾经济复苏**
+   - 分析师认为，基础设施项目延迟可能影响2027年和2028年的经济增长，因为这些项目对投资和就业创造至关重要。
+   - 来源：BusinessWorld PH（12-06 20:43） | 情绪：偏空 | 主体：基础设施项目 / 菲律宾经济 | [原文](https://bworldonline.com/top-stories/2026/12/06/798992/infrastructure-project-delays-to-stymie-phl-economys-rebound/)
+
+4. **菲律宾央行可能不会像2022年那样激进加息**
+   - 菲律宾央行行长表示，尽管俄乌冲突导致油价上涨，但鉴于通胀预期更加稳定，央行可能不需要像2022年那样大幅加息。
+   - 来源：BusinessWorld PH（12-06 20:43） | 情绪：中性 | 主体：菲律宾央行 / BSP / 利率 | [原文](https://bworldonline.com/top-stories/2026/12/06/798991/bsp-unlikely-to-repeat-aggressive-rate-hike-run-during-2022-crisis/)
+
+5. **菲律宾家禽业呼吁三年内禁止进口整鸡**
    - 菲律宾家禽业认为当前市场供应过剩，呼吁政府实施三年整鸡进口禁令，以帮助行业恢复、处理过剩库存并鼓励新投资。
    - 来源：BusinessWorld PH（12-06 20:26） | 情绪：偏多 | 主体：菲律宾家禽业 / 菲律宾商会 / 政府 | [原文](https://bworldonline.com/economy/2026/12/06/799049/poultry-industry-calls-for-three-year-import-freeze/)
 
-3. **三星供应商SFA计划在克拉克建设新工厂**
+6. **三星供应商SFA计划在克拉克建设新工厂**
    - 三星供应商SFA SEMICON菲律宾分公司计划投资超过1000亿比索在克拉克建设新工厂，预计两年内开始商业运营。
    - 来源：BusinessWorld PH（12-06 20:26） | 情绪：偏多 | 主体：SFA SEMICON菲律宾分公司 / 三星 / 克拉克 | [原文](https://bworldonline.com/economy/2026/12/06/799048/samsung-supplier-sfa-planning-new-clark-plant/)
 
-4. **加拿大公司对吕宋经济走廊的兴趣集中在清洁能源和数字基础设施项目**
+7. **加拿大公司对吕宋经济走廊的兴趣集中在清洁能源和数字基础设施项目**
    - 加拿大公司对吕宋经济走廊的兴趣集中在清洁能源和数字基础设施项目，加拿大-东盟商业理事会表示，该地区有潜力在运输、物流、清洁能源、数字基础设施和先进制造业等领域进行投资。
    - 来源：BusinessWorld PH（12-06 20:25） | 情绪：偏多 | 主体：Luzon Economic Corridor / Canada-ASEAN Business Council | [原文](https://bworldonline.com/economy/2026/12/06/799045/canadian-interest-in-luzon-economic-corridor-focused-on-clean-energy-transport-digital-infrastructure-projects/)
 
-5. **新的税收愿景：建立信心，促进增长**
+8. **新的税收愿景：建立信心，促进增长**
    - 新的税收愿景强调了诚信、创新技术和合作在可持续税收生态系统中的核心地位，菲律宾2026年东盟主席国提供了塑造税收未来的机遇。
    - 来源：BusinessWorld PH（12-06 20:23） | 情绪：偏多 | 主体：SGV Tax Vision / Philippines 2026 ASEAN Chairmanship | [原文](https://bworldonline.com/economy/2026/12/06/799042/a-new-vision-for-tax-building-confidence-enabling-growth/)
-
-6. **Vena Energy与MGreen计划在 Pangasinan 投资150亿比索电池储能项目**
-   - Vena Energy与MGreen计划在 Pangasinan 投资150亿比索建设两个800兆瓦时电池储能设施，总储能容量1600兆瓦时。
-   - 来源：BusinessWorld PH（12-06 20:02） | 情绪：偏多 | 主体：Vena Energy / MGreen / Pangasinan | [原文](https://bworldonline.com/corporate/2026/12/06/798980/vena-energy-mgreen-plan-p15-billion-battery-storage-projects-in-pangasinan/)
-
-7. **Semirara对政府煤炭招标规则提出异议**
-   - Semirara对政府煤炭招标规则提出异议，包括420亿比索的预付款要求和10亿比索的最低签约奖金。
-   - 来源：BusinessWorld PH（12-06 20:02） | 情绪：偏空 | 主体：Semirara Mining and Power Corp. / 政府煤炭招标规则 / 420亿比索 | [原文](https://bworldonline.com/corporate/2026/12/06/798979/semirara-challenges-p42-b-advance-payment-requirement-in-coal-bidding/)
-
-8. **菲律宾比索贬值与经济状况**
-   - 菲律宾比索贬值至64.148比1美元，政府债务创新高，失业率上升。
-   - 来源：Philstar Business（12-06 00:00） | 情绪：偏空 | 主体：菲律宾比索 / 政府债务 / 失业率 | [原文](https://www.philstar.com/business/2026/12/06/2574822/filipino-people-unwitting-victims)
 
 ## 3. 文化：文旅、文艺、非遗与体育（1 条）
 
@@ -97,9 +97,9 @@
    - 菲律宾海岸警卫队指控中国海警在吕宋岛北部水域对中国研究船使用水炮，并在两小时内多次危险接近菲律宾船只。
    - 来源：The Star（12-06 00:33） | 情绪：偏空 | 主体：菲律宾海岸警卫队 / 中国海警 | [原文](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/06/philippines-says-china-fired-water-cannon-at-ship-in-latest-row)
 
-4. **为什么中国不能忽视菲律宾**
-   - 文章讨论了菲律宾在地缘政治中的重要性，以及中国不应忽视菲律宾的存在。
-   - 来源：The Manila Times（12-06 00:05） | 情绪：中性 | 主体：菲律宾 / 中国 | [原文](https://news.google.com/rss/articles/CBMiogFBVV95cUxQWjFfaTM4VzFyc0E3c2xWYnd3UlBUR3djaktJM1pKSkdGanpMcF8wMl9NczdMSkJSekx5YkZIaC11Wng1SFo3eFpTYk5lUW5aUl82QkU4UWVaLUx5NDVJeEhqOUcxMFNmUzFYNGZVWThIUnIwMVFVZmVjS1dlT2trOFo1UWd4dXZVUGx4Y3Z4RTNVZ3l5M0xqQV8zRWFreDI0VWfSAacBQVVfeXFMUEFrblh4WUtyUzRNVzBUN1ZBZ1lvUUQ3QllXMVBhYXBDU3hlcV9jWDJmaUdvQS1lTUFIUml3RzZQMVBDQXIzUEJIYW5fZzUzOGVQWllBaURwT0ljU3JkVHNaRWhxV1Jscm50THBZOVlIQWpzXzVPcWdBc3IyZXlfY3k4R3RsSnBUSXFyR2UzYmItWTd2UmVfcWd5azZJaUtmc2tyQm9QV1k?oc=5)
+4. **中国争取BBNJ秘书处，菲律宾政治走向存疑**
+   - 中国争取在厦门设立BBNJ秘书处，菲律宾政治走向引发担忧。
+   - 来源：Global Times（12-06 05:59） | 情绪：中性 | 主体：China / BBNJ secretariat / Xiamen | [原文](https://www.globaltimes.cn/page/202612/1375715.shtml)
 
 ## 7. 军事：国防建设与防务安全（2 条）
 

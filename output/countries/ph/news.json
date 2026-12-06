@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T20:48:42.800321+08:00",
+  "generated_at": "2026-12-06T21:02:15.437794+08:00",
   "country": {
     "code": "ph",
     "flag": "🇵🇭",
@@ -58,8 +58,8 @@
       "id": "gnews_zh_finance",
       "name": "中文菲律宾政经快讯",
       "lang": "zh",
-      "count": 8,
-      "error": null
+      "count": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "id": "bing_trade",
@@ -72,8 +72,8 @@
       "id": "gnews_en_intl",
       "name": "国际外媒菲律宾政经",
       "lang": "en",
-      "count": 3,
-      "error": null
+      "count": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "id": "bing_policy",
@@ -93,29 +93,29 @@
       "id": "bing_politics",
       "name": "政局与治理博弈（Bing）",
       "lang": "en",
-      "count": 9,
+      "count": 10,
       "error": null
     },
     {
       "id": "gnews_en_trade",
       "name": "菲外贸、侨汇与FDI",
       "lang": "en",
-      "count": 4,
-      "error": null
+      "count": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "id": "gnews_en_policy",
       "name": "菲央行与政策线索",
       "lang": "en",
-      "count": 11,
-      "error": null
+      "count": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "id": "gnews_en_country_7dim",
       "name": "菲律宾外交防务与社会生态动态",
       "lang": "en",
-      "count": 12,
-      "error": null
+      "count": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "id": "bing_official",
@@ -128,15 +128,15 @@
       "id": "gnews_en_politics",
       "name": "菲律宾政局与治理观察",
       "lang": "en",
-      "count": 14,
-      "error": null
+      "count": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "id": "gnews_en_credit",
       "name": "菲银行与财团信用",
       "lang": "en",
-      "count": 9,
-      "error": null
+      "count": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "id": "bing_credit",
@@ -196,7 +196,7 @@
   },
   "curated_count": 24,
   "high_shocks": 2,
-  "archive_count": 228,
+  "archive_count": 238,
   "pdf": "briefing_latest.pdf",
   "articles": [
     {
@@ -224,7 +224,7 @@
       "sentiment_score": 0.3,
       "policy_flag": true,
       "entities_json": "[\"Rodrigo Duterte\", \"International Criminal Court\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-06",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -443,6 +443,179 @@
       "local_image": "images/e432d8e60a6178e1.webp"
     },
     {
+      "id": "d344ced6e6257e8b",
+      "url": "https://bworldonline.com/top-stories/2026/12/06/798993/oil-price-swings-el-nino-may-stall-disinflation/",
+      "source_id": "bworld_en",
+      "source_name": "BusinessWorld PH",
+      "lang": "en",
+      "raw_title": "Oil price swings, El Niño may stall disinflation",
+      "raw_summary": "PHILIPPINE INFLATION may have already peaked for the year as the headline print slowed in November, oil price volatility, weather disruptions, and holiday-driven demand pressures stand in the way of a sustained deceleration, analysts said.",
+      "image_url": "https://bworldonline.com/wp-content/uploads/2024/01/farmer-rice-field-El-Nino-drought-300x169.jpg",
+      "published_at": "2026-12-06T12:44:05+00:00",
+      "fetched_at": "2026-12-06T12:58:32.553196+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "菲律宾通胀可能已见顶，但油价波动和天气干扰可能阻碍持续放缓",
+      "summary": "分析师表示，尽管11月通胀率放缓，但由于油价波动、天气干扰和节日需求压力，菲律宾通胀可能已见顶，但仍面临挑战。",
+      "importance": 4,
+      "tags_json": "[\"菲律宾央行\", \"BSP\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"菲律宾央行\", \"BSP\", \"菲通胀\"]",
+      "first_shown_date": null,
+      "body_text": "PHILIPPINE INFLATION may have already peaked for the year as the headline print slowed in November, oil price volatility, weather disruptions, and holiday-driven demand pressures stand in the way of a sustained deceleration, analysts said.\n\nAlyssa Nuñez, a former economist at the University of Asia and the Pacific who currently works for a private commercial bank, said inflation likely hit its fastest pace this year in October.\n\n“October’s 7.8% was likely the peak. The November slowdown came from three weeks of fuel rollbacks and cheaper food, and prices even dipped from October,” Ms. Nuñez told BusinessWorld via Viber.\n\n“But (I) wouldn’t call it a steady downtrend yet. Inflation is still far above target, and with oil volatile, the path down will likely be slow and bumpy.”\n\nIn November, headline inflation eased for the first time in three months to 7.4% on slower increases in oil and food prices following the near four-year peak of 7.8% in October.\n\nHowever, this stayed above the Bangko Sentral ng Pilipinas’ (BSP) 3% target for the ninth month in a row, bringing the year-to-date average to 5.8%.\n\nOn Saturday, BSP Governor Eli M. Remolona, Jr. said the slower headline inflation reading last month did not come as a surprise.\n\nAlain Jomarie G. Santos, chairman of the University of Santo Tomas Department of Economics, said that while the recent easing is a positive sign, it is insufficient to determine whether inflation is now on a downtrend.\n\n“A single dip from 7.8% to 7.4% is a welcome breather for Filipino households, but it takes more than one cool month to call a permanent turn,” he said via Messenger.\n\nMarites M. Tiongco, a professor at the De La Salle University Carlos L. Tiu School of Economics, also said the October print seems to be the peak, but the softer November reading still does not point to a broad-based easing of inflationary pressures.\n\n“My baseline expectation is for headline inflation to gradually moderate over the coming months, provided that global oil prices remain relatively stable, the peso does not depreciate substantially further, and domestic food supplies improve,” she told BusinessWorld via Viber.\n\n“At this stage, October may represent a tentative inflation peak, but we would need several consecutive months of moderation in both headline and core inflation before declaring that the economy has entered a sustained disinflationary period,” she added.\n\nUniversity of Asia and the Pacific economist Marco Antonio C. Agonia also said October’s clip could already be the peak if oil prices hold steady.\n\n“It is possible that headline inflation has peaked for the year, assuming oil prices will stay around current levels,” he told BusinessWorld in an e-mail.\n\nPump prices have fallen for about four straight weeks as of end-November, with adjustments during the month standing at a net decrease of P17.80 per liter for gasoline, P11.50 per liter for diesel, and P13 per liter for kerosene.\n\nINFLATION RISKS According to Ms. Nuñez, oil price movements remain the biggest risk to inflation, alongside the weak peso and El Niño.\n\n“Oil is still the biggest risk. Any flare up in the ME (Middle East) would quickly undo the recent rollbacks,",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "菲律宾通胀可能已经见顶，11月的通胀数据有所放缓，但由于油价波动、天气干扰以及假期驱动的需求压力，持续放缓之路可能受阻，分析师表示。\n\n来自亚洲和太平洋大学的前经济学家、目前在一家私营商业银行工作的Alyssa Nuñez表示，今年10月的通胀率可能是全年最快的速度。\n\n“10月7.8%的通胀率可能是全年最高点。11月的放缓主要是由于燃油价格下调三周以及食品价格下降，甚至价格还从10月有所回落，”Nuñez女士通过Viber告诉《商业世界》。\n\n“但目前还不能称之为稳定的下降趋势。通胀仍然远高于目标水平，而油价波动，下降之路可能会缓慢且充满波折。”\n\n11月，由于燃油和食品价格上涨放缓，通胀率首次在三个月后降至7.4%，但仍高于菲律宾央行（BSP）3%的目标，连续第九个月保持在该水平之上，使今年迄今的平均通胀率达到5.8%。\n\n周六，菲律宾央行行长雷莫洛纳·J·埃利·M表示，上个月较慢的通胀数据并不令人意外。\n\n圣托马斯大学经济系主席阿兰·乔马里·G·桑托斯表示，虽然近期通胀有所缓解是一个积极信号，但还不足以确定通胀是否已经进入下行趋势。\n\n“从7.8%下降到7.4%对菲律宾家庭来说是一个令人欣慰的喘息机会，但仅凭一个月的降温还不足以称之为长期的转折点，”他在信息中说道。\n\n德拉萨大学卡洛斯·L·提经济学院教授玛丽特斯·M·提翁哥也表示，10月份的数据似乎已经达到了顶峰，但11月份较软的数据还不足以表明通胀压力已经广泛缓解。\n\n“我预计在未来几个月，通胀将逐渐放缓，前提是全球油价保持相对稳定，比索不会进一步大幅贬值，国内食品供应有所改善，”她在通过信息向《商业世界》表示。\n\n“现阶段，10月份可能代表通胀的一个试探性顶峰，但在宣布经济进入持续的去通胀期之前，我们需要连续几个月的通胀和核心通胀都出现放缓。”她补充道。",
+      "tags": [
+        "菲律宾央行",
+        "BSP"
+      ],
+      "entities": [
+        "菲律宾央行",
+        "BSP",
+        "菲通胀"
+      ],
+      "detail_points": [
+        "菲律宾通胀可能已见顶，11月放缓至7.4%，但仍高于央行目标；分析师认为单月下降不足以确定通胀趋势反转。",
+        "全球油价波动和天气干扰可能阻碍通胀持续放缓。",
+        "菲律宾央行行长表示，当前通胀预期更加稳定，更可能采取小幅度加息或不加息。"
+      ],
+      "direct_url": "https://bworldonline.com/top-stories/2026/12/06/798993/oil-price-swings-el-nino-may-stall-disinflation/",
+      "related_sources": [
+        {
+          "source_name": "BusinessWorld PH",
+          "url": "https://bworldonline.com/top-stories/2026/12/06/798993/oil-price-swings-el-nino-may-stall-disinflation/"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "d344ced6e6257e8b"
+      ],
+      "local_image": "images/d344ced6e6257e8b.jpg"
+    },
+    {
+      "id": "770e0a6d5fe5ef5a",
+      "url": "https://bworldonline.com/top-stories/2026/12/06/798992/infrastructure-project-delays-to-stymie-phl-economys-rebound/",
+      "source_id": "bworld_en",
+      "source_name": "BusinessWorld PH",
+      "lang": "en",
+      "raw_title": "Infrastructure project delays to stymie Philippine economy’s rebound",
+      "raw_summary": "CONTINUED DELAYS in the implementation of the Philippines’ infrastructure flagship projects (IFPs) could weigh on economic growth in 2027 and 2028 as these threaten to dampen investments, weaken job creation, and delay productivity gains, analysts said.",
+      "image_url": "https://bworldonline.com/wp-content/uploads/2022/07/road-infra-workers-300x200.jpg",
+      "published_at": "2026-12-06T12:43:43+00:00",
+      "fetched_at": "2026-12-06T12:58:32.553196+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "基础设施项目延迟可能拖累菲律宾经济复苏",
+      "summary": "分析师认为，基础设施项目延迟可能影响2027年和2028年的经济增长，因为这些项目对投资和就业创造至关重要。",
+      "importance": 4,
+      "tags_json": "[\"基础设施项目\", \"菲律宾经济\"]",
+      "shock_level": "medium",
+      "sentiment": "negative",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"基础设施项目\", \"菲律宾经济\"]",
+      "first_shown_date": null,
+      "body_text": "By Justine Irish D. Tabile, Senior Reporter\n\nCONTINUED DELAYS in the implementation of the Philippines’ infrastructure flagship projects (IFPs) could weigh on economic growth in 2027 and 2028 as these threaten to dampen investments, weaken job creation, and delay productivity gains, analysts said.\n\nThis comes as the Department of Economy, Planning, and Development (DEPDev) said only 29 of the government’s more than 200 IFPs are targeted for completion by the end of the Marcos administration in June 2028.\n\n“The continued delays could weigh on our economic growth prospects in 2027 and 2028 by reducing the infrastructure spending and investment contributions expected from these projects,” Ateneo de Manila University economist Ser Percival K. Peña-Reyes said.\n\n“With only 29 projects now expected to be completed by 2028, the economy could miss out on potential growth drivers, including construction activity, improved connectivity, and lower logistics costs. This could also constrain the government’s ability to sustain growth and attract new investments,” he added.\n\nDEPDev Undersecretary Joseph J. Capuno said at a year-end press briefing on Friday that of the 29 projects targeted for completion under the current administration, eight have already been completed.\n\nSix projects are expected to be completed by the end of this year, 12 by the end of 2027, and three in the first half of 2028.\n\nData from the DEPDev showed that the number of unfinished IFPs targeted for completion by end-2028 fell to 37 as of September from 44 as of June and 60 as of the second quarter of 2025.\n\nThe DEPDev attributed the decline to the completion of projects, revisions in completion timelines, and changes in the projects included in the list.\n\nOf the 37 projects worth a combined P1.45 trillion targeted for completion between 2026 and 2028, 33 or about 89% were behind schedule as of September, while only four were on schedule.\n\nAll six projects targeted for completion this year were behind schedule, as were nine of the 12 projects slated for completion next year, and 18 of the 19 projects due for completion in 2028.\n\nAs of September, the government had 201 IFPs with an indicative cost of P10.25 trillion under its Build Better More program.\n\nThe delays come amid sluggish economic growth and subdued private consumption and investments. The Philippine economy grew by 2.5% in the first nine months of the year, below the government’s full-year growth target of 3.5%-4.5%.\n\nThe government is targeting 5% to 6% economic growth for 2027 and 2028.\n\nUniversity of Asia and the Pacific Economist Marco Antonio C. Agonia said further delays in key infrastructure projects could derail the country’s economic recovery.\n\n“These flagship projects are high-impact, capital-intensive initiatives meant to address longstanding bottlenecks in the domestic economy,” Mr. Agonia said in an e-mailed response to BusinessWorld .\n\n“Significant project delays will not only withhold short-term economic stimulation, but also undermine long-term productivity growth,” he added.\n\nMr. Agonia said the delays could discourage foreign investments, slow job creation in the construction sector, and further limit the",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "Justine Irish D. Tabile，资深记者\n\n菲律宾基础设施旗舰项目（IFPs）实施的持续延误可能会影响2027年和2028年的经济增长，因为这些项目可能会抑制投资、削弱就业创造，并延迟生产率提升，分析师表示。\n\n菲律宾国家经济发展署（DEPDev）表示，到2028年马科斯政府任期结束时，政府超过200个IFP项目中只有29个被列为完成目标。\n\n‘持续的延误可能会通过减少这些项目的基础设施支出和投资贡献，影响我们2027年和2028年的经济增长前景，’亚蒂纳大学经济学家塞尔·佩尔瓦尔·K·佩纳-雷耶斯表示。',\n\n‘目前预计到2028年将完成的29个项目中，如果经济无法从中受益，可能会错失潜在的增长驱动力，包括建筑业活动、改善的互联互通和降低的物流成本。这也将限制政府维持增长和吸引新投资的能力，’他补充道。',\n\n菲律宾国家经济发展署副署长乔瑟夫·J·卡普农在周五年终新闻发布会上表示，目前在本届政府任期内计划完成的29个项目中，已有8个项目完成。\n\n预计今年将完成6个项目，2027年底将完成12个项目，2028年上半年将完成3个项目。\n\nDEPDev的数据表明，截至9月，预计到2028年底完成的未完工基础设施项目数量从6月的44个减少到37个，2025年第二季度时则为60个。\n\nDEPDev将这一减少归因于项目的完成、完成时间的修订以及项目清单中包含项目的变更。\n\n在2026年至2028年间计划完成的总价值1.45万亿菲律宾比索的37个项目中，截至9月，有33个项目或约89%的项目进度滞后，只有4个项目按计划进行。\n\n今年计划完成的所有6个项目都滞后了，明年计划完成的12个项目中有9个也滞后了，2028年计划完成的19个项目中有18个也滞后了。\n\n截至9月，政府在“建得更好更多”计划下有201个基础设施项目，预计总成本为10.25万亿菲律宾比索。",
+      "tags": [
+        "基础设施项目",
+        "菲律宾经济"
+      ],
+      "entities": [
+        "基础设施项目",
+        "菲律宾经济"
+      ],
+      "detail_points": [
+        "菲律宾基础设施项目延迟可能拖累2027-2028年经济增长；仅29个项目预计在2028年前完成。",
+        "截至相关年相关月，相关个项目预计在相关年前完成，其中相关的项目落后于计划。",
+        "菲律宾经济规划与发展部预计，基础设施项目延迟将减少投资贡献，削弱就业创造和生产力提升。"
+      ],
+      "direct_url": "https://bworldonline.com/top-stories/2026/12/06/798992/infrastructure-project-delays-to-stymie-phl-economys-rebound/",
+      "related_sources": [
+        {
+          "source_name": "BusinessWorld PH",
+          "url": "https://bworldonline.com/top-stories/2026/12/06/798992/infrastructure-project-delays-to-stymie-phl-economys-rebound/"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "770e0a6d5fe5ef5a"
+      ],
+      "local_image": "images/770e0a6d5fe5ef5a.jpg"
+    },
+    {
+      "id": "6f33259def1de409",
+      "url": "https://bworldonline.com/top-stories/2026/12/06/798991/bsp-unlikely-to-repeat-aggressive-rate-hike-run-during-2022-crisis/",
+      "source_id": "bworld_en",
+      "source_name": "BusinessWorld PH",
+      "lang": "en",
+      "raw_title": "BSP unlikely to repeat aggressive rate-hike run during 2022 crisis",
+      "raw_summary": "PANGLAO, BOHOL — The Bangko Sentral ng Pilipinas (BSP) is unlikely to raise interest rates as aggressively as…",
+      "image_url": "https://bworldonline.com/wp-content/uploads/2022/12/vegetable-public-market-300x169.jpg",
+      "published_at": "2026-12-06T12:43:24+00:00",
+      "fetched_at": "2026-12-06T12:58:32.553196+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "菲律宾央行可能不会像2022年那样激进加息",
+      "summary": "菲律宾央行行长表示，尽管俄乌冲突导致油价上涨，但鉴于通胀预期更加稳定，央行可能不需要像2022年那样大幅加息。",
+      "importance": 4,
+      "tags_json": "[\"菲律宾央行\", \"BSP\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"菲律宾央行\", \"BSP\", \"利率\"]",
+      "first_shown_date": null,
+      "body_text": "PANGLAO, BOHOL — The Bangko Sentral ng Pilipinas (BSP) is unlikely to raise interest rates as aggressively as it did during the 2022 energy crisis amid Russia’s invasion of Ukraine despite the stronger oil shock from the Middle East war, its governor said.\n\nBSP Governor Eli M. Remolona, Jr. said the central bank may not need to raise policy rates by as much as the 450 basis points (bps) delivered during its previous hiking cycle as inflation expectations are now more anchored.\n\n“I wasn’t here in 2022, but growth was pretty strong in 2022. And yet, even with strong growth, the BSP felt obliged to raise the policy with a total of 450 basis points,” Mr. Remolona told a press briefing during a central banking symposium held here on Saturday.\n\n“So, we don’t have to do as much, I think, because inflation expectations are better anchored at this time.”\n\nAccording to Mr. Remolona, they prefer to deliver small hikes or none at all if inflation readings align with their own expectations.\n\n“We’ve done 125 total — three 25-basis-point hikes, and the last one was 50 because the numbers were pretty bad in terms of inflation. But otherwise, we prefer to do 25 if we’re raising the policy (rate), or none at all,” he said.\n\nThe BSP has been on a tightening path since April to temper mounting price pressures from the Middle East war-driven energy crisis and the super El Niño.\n\nIn October, it delivered an outsized 50-bp hike as it sought to chase the curve and prevent inflation risks from broadening and becoming more entrenched. It has hiked benchmark interest rates by 125 bps since April, with the key policy rate now at a near two-year high of 5.5%.\n\nMr. Remolona said they are more likely to raise rates further if inflation outpaces their projections.\n\n“If inflation is higher than what we thought it could be, then it makes a hike more likely,” he said.\n\nLatest data showed headline inflation slowed to 7.4% in November from 7.8% in October but picked up from 1.5% a year earlier. This was the first time in three months that the headline clip eased.\n\nIt also came in softer than the 7.6% median estimate in a BusinessWorld poll of 22 analysts and was within the central bank’s 7.2%-8.2% forecast.\n\nCORE INFLATION Mr. Remolona noted, however, that core inflation, which held steady at 5.4% in November, remains above their target.\n\nHe added that they monitor the core print more closely than the headline as the former is more persistent and better reflects their monetary policy adjustments.\n\n“Core has not changed. It’s still above what we would like,” Mr. Remolona said.\n\n“When we do monetary policy, it’s about the demand side, and that affects the core more than it affects the headline. The headline is contaminated by supply-side shocks. So, a more reliable indicator (and) what we would use is the core inflation,” he added.\n\nCore inflation discounts volatile food and fuel prices and removes the impact of temporary disruptions and shocks on price changes, independent of economic or monetary policy.\n\nBy using the core reading, economic managers like the BSP can determine whether prevailing consumer price movements reflect short-lived disruptions or a long-term trend.\n\nWith t",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "巴隆奥， Bohol — 菲律宾央行（BSP）行长Eli M. Remolona Jr. 表示，在俄罗斯入侵乌克兰的情况下，尽管中东战争带来的石油冲击更强，菲律宾央行不太可能像2022年能源危机期间那样激进加息。\n\nRemolona 行长在周六于当地举行的中央银行研讨会新闻发布会上表示：“我不在2022年，但2022年经济增长非常强劲。即使在强劲增长的情况下，菲律宾央行仍不得不将政策利率上调450个基点。”\n\n“现在通胀预期更加稳定，所以我们不需要像之前那样大幅上调利率。”\n\n根据 Remolona 的说法，如果通胀数据符合他们的预期，他们更倾向于小幅加息或不加息。\n\n“我们总共上调了125个基点——三次25个基点的加息，最后一次是50个基点，因为通胀数据非常糟糕。但如果通胀数据符合预期，我们更倾向于每次上调25个基点，或者根本不加息。”\n\n自4月以来，菲律宾央行一直在收紧货币政策，以缓解中东战争引发的能源危机和超级厄尔尼诺现象带来的不断上升的价格压力。\n\n10月份，它宣布了一次超出预期的50个基点加息，试图追赶曲线，防止通胀风险扩大并变得更加根深蒂固。自4月以来，基准利率已上调125个基点，目前关键政策利率达到近两年来的最高点5.5%。\n\n雷莫洛纳先生表示，如果通胀超过他们的预期，他们更有可能进一步加息。\n\n他表示：“如果通胀高于我们预期的水平，那么加息的可能性就更大。”\n\n最新数据显示，11月的通货膨胀率从10月的7.8%放缓至7.4%，但仍高于去年同期的1.5%。这是三个月来通货膨胀率首次放缓。\n\n这一数据低于《商业世界报》对22名分析师进行的民意调查中7.6%的中位数预期，也符合央行7.2%-8.2%的预测区间。",
+      "tags": [
+        "菲律宾央行",
+        "BSP"
+      ],
+      "entities": [
+        "菲律宾央行",
+        "BSP",
+        "利率"
+      ],
+      "detail_points": [
+        "菲律宾央行可能不会像2022年那样激进加息；当前通胀预期更加稳定，更可能采取小幅度加息或不加息。",
+        "自2022年4月以来，菲律宾央行已加息125个基点，基准利率升至近2年高点5.5%。",
+        "如果通胀高于预期，菲律宾央行更有可能进一步加息。"
+      ],
+      "direct_url": "https://bworldonline.com/top-stories/2026/12/06/798991/bsp-unlikely-to-repeat-aggressive-rate-hike-run-during-2022-crisis/",
+      "related_sources": [
+        {
+          "source_name": "BusinessWorld PH",
+          "url": "https://bworldonline.com/top-stories/2026/12/06/798991/bsp-unlikely-to-repeat-aggressive-rate-hike-run-during-2022-crisis/"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "6f33259def1de409"
+      ],
+      "local_image": "images/6f33259def1de409.jpg"
+    },
+    {
       "id": "77615c7ca696e86b",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVFp6U3hSbnk3anVadGQ5OGhaT2lQSndtYkRpbEdIVmtkSmRWQkhGS0w0U19pY1lGWHlkRTdsNldxbjNvNk85dkRxQTdHX0owQVRZQlN4X0JDOXNheXc1eEstRWpMdTZMYjJQLWtZUy1QYW1MRVVJTjFtUFkxNHEwWVpaakd5MUtzNnJMZFpMVDRaNkMxVGcwSGlnMkNabXY3YnFOS2RGMGx0aWtoZy1YTzJHenUtSUduVkFuRWxsWkdPVzd5alN6VEFISDJ6aEFULUVYY2Z6alVTcm1tb1E?oc=5",
       "source_id": "gnews_en_country_7dim",
@@ -467,7 +640,7 @@
       "sentiment_score": 0.3,
       "policy_flag": true,
       "entities_json": "[\"Department of Foreign Affairs (DFA)\", \"Embassy of the People\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-06",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -520,10 +693,10 @@
       "sentiment_score": 0.5,
       "policy_flag": true,
       "entities_json": "[\"菲律宾家禽业\", \"菲律宾商会\", \"政府\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-06",
       "body_text": "THE poultry industry said oversupply conditions currently prevailing in the market warrant a three-year moratorium on whole-chicken imports.\n\nAccording to a position paper compiled by the Philippine Chamber of Agriculture and Food, Inc., the proposed moratorium will help the poultry industry recover from weak farmgate prices, allow for the disposal of excess inventory, and encourage new investment.\n\nThe three-year ban was described as “a temporary and measured response to the current market imbalance, providing local farmers an opportunity to recover while giving government time to recalibrate import policy.”\n\nThe three-year timeline closely aligns with the full broiler production and breeding cycle.\n\n“Unabated imports force integrators and independent raisers into reactive downsizing, breaking the continuity of breeding schedules that require roughly 18 to 24 months just to rebuild,” according to the paper.\n\nCiting Department of Agriculture (DA) data, the chamber said imports made up about 23% of the excess inventory.\n\nIn May, the DA estimated the poultry supply at 2.569 million metric tons (MMT), against domestic demand of 1.623 MMT.\n\nThe excess supply can service around 213 days of consumption.\n\nBy July imports had hit 3.674 MMT, more than half of the 2025 total of 6,140 MT.\n\nFarmgate prices in Regions III and IV-A in January and February 2026 also plunged to P60 per kilogram on a liveweight basis, significantly lower than the DA’s benchmark cost of P105 per kilogram. — Maria Mikaela H. Tormon",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"菲律宾家禽业呼吁三年内禁止整鸡进口以恢复市场平衡，预计能帮助行业恢复并鼓励新投资。\", \"进口整鸡占菲律宾过剩库存的23%，当前供应过剩约可满足213天的消费。\", \"2026年1月和2月，菲部分地区农场价格降至每公斤60比索，远低于DA的基准成本105比索。\", \"政府希望进口禁令能给农民恢复机会，同时为政府调整进口政策提供时间。\"]",
       "resolved_url": "",
       "body_zh": "菲律宾家禽业表示，当前市场上存在供应过剩的情况，因此建议实施为期三年的整鸡进口禁令。\n\n菲律宾农业和食品商会编制的一份立场文件指出，提议的禁令将有助于家禽业从低迷的农场出货价格中恢复，允许处理多余的库存，并鼓励新的投资。\n\n三年禁令被描述为“对当前市场失衡的一种临时和适度的回应，为当地农民提供恢复的机会，同时也给政府时间重新调整进口政策。”\n\n三年的时间框架与完整的肉鸡生产和繁殖周期紧密契合。\n\n立场文件指出，‘持续的进口迫使集成商和独立饲养者进行被动的减产，打断了需要大约18到24个月才能重建的繁殖计划。’”，农业部（DA）的数据表明，进口占到了多余库存的约23%。\n\n5月时，DA估计家禽供应量为256.9万吨，而国内需求为162.3万吨。\n\n过剩的供应量可以满足大约213天的消费。\n\n到7月，进口量达到了367.4万吨，超过了2025年预计的6140万吨的一半。\n\n2026年1月和2月，III区和IV-A区的活重基础下的农场出价也暴跌至每公斤60比索，远低于DA的基准成本每公斤105比索。——Maria Mikaela H. Tormon",
       "tags": [
@@ -579,10 +752,10 @@
       "sentiment_score": 0.6,
       "policy_flag": false,
       "entities_json": "[\"SFA SEMICON菲律宾分公司\", \"三星\", \"克拉克\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-06",
       "body_text": "SFA SEMICON Philippines, a supplier to Samsung Electronics Co. Ltd., is investing over P100 billion to build a new plant in Clark, Pampanga, Finance Secretary Frederick D. Go said.\n\nThe five-hectare (ha) facility adds to the current 14-ha site in Clark Freeport Zone (CFZ).\n\nSFA’s plant is expected to begin commercial operations in the next two years, Mr. Go told reporters last week.\n\nThe expansion is expected to strengthen its ecosystem of manufacturers, suppliers, skilled workers and support services, he said.\n\nSFA is the Philippine subsidiary of South Korea’s SFA Semicon, a back-end semiconductor partner of Samsung Electronics. The company handles chip packaging, testing, and module assembly.\n\nIn the 10 months to October, SFA Semicon’s exports exceeded $25 billion.\n\nMr. Go said the expansion could help raise the Philippines’ total exports.\n\n“We are optimistic that more electronics manufacturers will follow suit and scale up to meet the surging demand for artificial intelligence (AI), which should place the Philippines in an advantageous position in the global supply chain,” he said.\n\nSFA Semicon is one of the key locators in the 4,400-ha CFZ, which is managed by state-run Clark Development Corp. (CDC).\n\nJapanese toymaker Tanika (Philippines) Corp. has also announced plans to build a $70-million manufacturing facility inside the freeport zone.\n\nMr. Go said the government will ensure that locators operate in a stable and cost-efficient environment for doing business.\n\n“An investor-friendly policy environment allows CDC and all our investment promotion agencies to land more big-ticket projects that can deliver the highest returns for the Filipino people,” Mr. Go said.\n\n“We want an industrialized and future-ready nation that competes on the global stage while sharing the gains of growth with every Filipino household,” he added. — Beatriz Marie D. Cruz",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"三星供应商SFA计划在克拉克建设新工厂，投资超过1000亿比索。\", \"新工厂将与现有14公顷设施合并，预计两年内开始商业运营。\", \"SFA是三星在菲律宾的半导体后端合作伙伴，主要处理芯片封装、测试和模块组装。\", \"政府预计该扩张将有助于提高菲律宾的总出口额。\"]",
       "resolved_url": "",
       "body_zh": "SFA SEMICON菲律宾公司是三星电子有限公司的供应商，计划投资超过1000亿菲律宾比索在帕尼巴塔克拉克建设新工厂，财政部长弗雷德里克·D·戈在新闻发布会上表示。\n\n该设施占地5公顷，将增加克拉克自由港区（CFZ）现有的14公顷土地。\n\n戈先生上周对记者说，SFA的工厂预计将在未来两年内开始商业运营。\n\n他表示，这一扩张将有助于加强制造商、供应商、熟练工人和配套服务的生态系统。\n\nSFA是韩国SFA Semicon公司的菲律宾子公司，该公司是三星电子的后端半导体合作伙伴，负责芯片封装、测试和模块组装。\n\n截至10月，SFA Semicon的出口额已超过250亿美元。\n\nGo先生表示，这一扩张有助于提高菲律宾的总出口额。\n\n他表示：“我们乐观地认为，更多的电子产品制造商将会效仿这一做法，扩大生产以满足人工智能（AI）需求激增的态势，这将使菲律宾在全球供应链中处于有利地位。”\n\nSFA半导体公司是管理方为菲律宾克拉克发展公司（CDC）管理的4400公顷克拉克自由区（CFZ）中的关键入驻企业之一。\n\n日本玩具制造商Tanika（菲律宾）公司也宣布计划在自由港区内建设一座7000万美元的制造工厂。\n\nGo先生表示，政府将确保入驻企业在一个稳定且成本效益高的环境中进行业务运营。\n\n他表示：“对投资者友好的政策环境使CDC和所有我们的投资促进机构能够吸引更多的大项目，为菲律宾人民带来最大的回报。”",
       "tags": [
@@ -638,10 +811,10 @@
       "sentiment_score": 0.5,
       "policy_flag": true,
       "entities_json": "[\"Luzon Economic Corridor\", \"Canada-ASEAN Business Council\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-06",
       "body_text": "CANADIAN companies are seeking out clean energy and advanced manufacturing investments in the Luzon Economic Corridor, the Canada-ASEAN Business Council (CABC) said.\n\n“There is potential in the Luzon Economic Corridor across areas such as transport and logistics, clean energy, digital infrastructure and advanced manufacturing,” CABC President Wayne Farmer said in an e-mail.\n\n“These are sectors where Canadian businesses have relevant expertise, including renewable energy, critical minerals, infrastructure, aerospace and digital technologies.”\n\nCanada is a member of the Luzon Economic Corridor, a multi-country partnership that seeks to link economic hubs Subic Bay, Clark, Manila, and Batangas.\n\nLaunched by the Philippines, US and Japan in 2024, the bloc also includes Canada, Australia, Denmark, France, Italy, South Korea, Sweden, Spain, the UK, and the European Union.\n\nMr. Farmer noted that Canada’s 2 million Canadian dollar contribution towards technical assistance would also help support project development and attract investors to the corridor.\n\n“There is clearly scope to build on this engagement and turning interest into concrete projects will take time, careful assessment and strong partnerships,” he said.\n\nAlongside the economic corridor, Manila and Ottawa are looking to expand opportunities in trade and investment following the conclusion talks for their bilateral free trade agreement (FTA).\n\nThe FTA covers goods, services, investment, digital trade, and small- and medium-sized enterprises. Both sides aim to sign the trade pact by 2027.\n\nCanadian businesses will need a stable regulatory environment to seamlessly trade and invest in the Philippines, Mr. Farmer said.\n\n“Like any market, it is important for companies to understand the local business environment and take the time to build the right relationships,” Mr. Farmer added.\n\n“Having reliable local advice and the right partners can make a real difference. This is also an area highlighted by Canadian businesses during consultations on the proposed FTA,” Mr. Farmer said.\n\n“Canadian companies need to understand Filipino consumer preferences, pricing expectations and the competitive landscape,” he added.\n\nCABC includes major Canadian companies such as National Bank of Canada, AtkinsRéalis, BlackBerry, Manulife, Royal Bank of Canada, TD, Brookfield, Bombardier, CAE, Magna International and Shopify. — Beatriz Marie D. Cruz",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"加拿大公司对吕宋经济走廊的兴趣集中在清洁能源和数字基础设施项目。\", \"Luzon Economic Corridor包括Subic Bay、Clark、Manila和Batangas等经济枢纽。\", \"加拿大计划贡献200万加元的技术援助，以支持项目开发和吸引投资者。\", \"加拿大和菲律宾正寻求通过双边自由贸易协定扩大贸易和投资机会。\"]",
       "resolved_url": "",
       "body_zh": "加拿大公司对吕宋经济走廊的兴趣集中在清洁能源和数字基础设施项目，加拿大-东盟商业理事会（CABC）表示。\n\n“吕宋经济走廊在运输和物流、清洁能源、数字基础设施和先进制造业等领域具有潜力，”CABC会长韦恩·法默在一封电子邮件中表示。”\n\n“这些领域是加拿大企业具有相关专长的领域，包括可再生能源、关键矿产、基础设施、航空航天和数字技术。”\n\n加拿大是吕宋经济走廊的成员国，这是一个多国合作平台，旨在连接苏比克湾、克拉克、马尼拉和巴坦加斯等经济枢纽。”\n\n该联盟由菲律宾、美国和日本于2024年发起，还包括加拿大、澳大利亚、丹麦、法国、意大利、韩国、瑞典、西班牙、英国和欧盟。”\n\n法默先生指出，加拿大贡献的200万加元技术援助资金也将有助于支持项目开发并吸引投资者进入该走廊。”\n\n“显然，有必要在此基础上进一步拓展合作，将兴趣转化为具体项目将需要时间、仔细评估和强有力的合作伙伴关系，”他说。\n\n除了吕宋经济走廊，马尼拉和渥太华还计划在双边自由贸易协定（FTA）谈判结束后，扩大贸易和投资机会。\n\n该自由贸易协定涵盖了货物、服务、投资、数字贸易和中小型企业。双方计划在2027年前签署贸易协议。\n\n农民先生表示，加拿大企业需要一个稳定的监管环境，以便无缝地在菲律宾进行贸易和投资。\n\n“就像任何市场一样，公司需要了解当地的商业环境，并花时间建立正确的关系，”农民先生补充说。\n\n“可靠的当地建议和合适的合作伙伴可以带来真正的差异。这也是在拟议的自由贸易协定咨询过程中，加拿大企业强调的一个领域，”农民先生说。",
       "tags": [
@@ -696,10 +869,10 @@
       "sentiment_score": 0.6,
       "policy_flag": true,
       "entities_json": "[\"SGV Tax Vision\", \"Philippines 2026 ASEAN Chairmanship\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-06",
       "body_text": "• The corporate tax function is evolving beyond compliance into a strategic business capability, and technology, transparency and changing stakeholder expectations are reshaping tax administration.\n\n• The updated SGV Tax Vision puts integrity, innovative technology and collaboration at the center of a sustainable tax ecosystem.\n\n• The Philippines’ 2026 ASEAN Chairmanship presents an opportunity to shape the future of taxation.\n\nC onversations with business leaders and investors increasingly demonstrate that tax is part of a broader strategic conversation: Should a business invest? Where should it expand? How con fi dently can it plan for the future?\n\nCertainty, transparency and predictability in the tax environment are not merely administrative considerations; they are foundations of business confidence and sustainable economic growth. The Bureau of Internal Revenue (BIR) continues to modernize tax administration, while technology is reshaping how companies operate and manage their tax obligations. At the same time, businesses face higher expectations around governance and accountability.\n\nThe regional context adds another dimension. As the Philippines assumed the ASEAN Chairmanship in 2026, issues such as digital tax administration, corporate tax governance and regional collaboration have become even more consequential. The 5 th SGV Tax Symposium® on Oct. 19, hosted by SGV & Co. as it celebrated its 80 th anniversary, focused on the theme “Beyond Borders: Advancing Philippine Growth through ASEAN and the Big Bold Tax Reforms” provided a timely platform to advance these conversations and to consider the kind of tax ecosystem the country needs for the future.\n\nA NEW VISION FOR SGV TAX These developments led SGV to revisit and update its Tax Vision: “Shaping a sustainable tax ecosystem where integrity, innovative technology, and collaboration drive growth for a better Philippines.”\n\nEach element of this statement is deliberate. Integrity builds trust. Innovative technology can enable smarter, more ef fi cient and more responsive tax solutions. Collaboration recognizes that neither government nor business can build an effective tax ecosystem alone. Compliance will always remain fundamental, but a well-functioning tax ecosystem can strengthen confidence, improve business decisions and support sustainable growth.\n\nTAX IN A CHANGING BUSINESS ENVIRONMENT For many years, tax management was viewed largely through the lens of regulatory compliance, risk management and reporting. While these responsibilities remain essential, they no longer fully define the role of tax.\n\nTax increasingly intersects with investment decisions, expansion strategies, restructuring and business transformation. As a result, the question “Is the business compliant?” is expanded: “How can tax help the business make better decisions, manage change and create long-term value?”\n\nTechnology is also redefining the relationship between tax authorities and taxpayers. Digitalization has the potential to make tax administration more efficient, compliance more convenient and interactions more transparent.\n\nAgainst this backdrop, the BIR’s continuing efforts to modernize tax administratio",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"菲律宾税务愿景更新，强调诚信、创新技术和合作，旨在构建可持续的税务生态系统。\", \"2026年菲律宾担任东盟轮值主席国，将推动数字税务管理、企业税务治理和区域合作。\", \"税务环境的确定性、透明度和可预测性是企业信心和可持续经济增长的基础。\", \"菲律宾税务局正通过现代税务管理提升税务行政效率，同时企业对治理和问责的期望也在提高。\"]",
       "resolved_url": "",
       "body_zh": "• 企业税职能正在从合规扩展到战略业务能力，技术和透明度以及利益相关者期望的变化正在重塑税务管理。\n\n• 更新后的SGV税务愿景将诚信、创新技术和合作置于可持续税务生态系统的核心。\n\n• 菲律宾2026年东盟轮值主席国身份为塑造税收未来提供了机会。\n\n与企业领袖和投资者的对话越来越多地表明，税收已成为更广泛的战略讨论的一部分：企业是否应该投资？它应该在哪里扩展？它对未来计划的信心有多强？\n\n税收环境的确定性、透明度和可预测性不仅是行政考虑，更是企业信心和可持续经济增长的基础。菲律宾税务局（BIR）继续现代化税务管理，而技术正在重塑公司运营和管理税务义务的方式。与此同时，企业对治理和问责的期望也更高。\n\n区域背景又增加了另一个维度。随着菲律宾在2026年担任东盟轮值主席国，数字税务管理、企业税务治理和区域合作等问题变得更为重要。SGV & Co. 在庆祝其80周年之际于10月19日举办的第5届SGV税务研讨会®，以“超越国界：通过东盟和大胆的税制改革促进菲律宾增长”为主题，及时提供了一个平台，推进这些对话，并考虑未来国家需要什么样的税务生态系统。\n\n新的税收愿景：建立信心，促进增长 这些发展促使SGV重新审视并更新其税收愿景：“塑造一个以诚信、创新技术和合作为基础的可持续税收生态系统，为更好的菲律宾促进增长。”\n\n这句话中的每个元素都是经过深思熟虑的。诚信建立信任。创新技术可以实现更智能、更高效和更响应性的税收解决方案。合作表明，政府和企业都无法独自构建有效的税收生态系统。合规始终是基础，但一个功能良好的税收生态系统可以增强信心，改善商业决策并支持可持续增长。\n\n税收在不断变化的商业环境中 过去多年，税收管理主要通过监管合规、风险管理及报告的视角来看待。虽然这些职责仍然至关重要，但它们不再完全定义税收的角色。\n\n税收越来越多地与投资决策、扩张策略、重组和商业转型交织在一起。因此，“企业是否合规？”这一问题被扩展为：“税收如何帮助企业做出更好的决策，管理变革并创造长期价值？”\n\n技术也在重新定义税务当局与纳税人间的关系。数字化有可能使税收管理更加高效，合规更加便捷，互动更加透明。\n\n在此背景下，菲律宾国税局继续努力现代化税收管理。",
       "tags": [
@@ -730,124 +903,6 @@
       "local_image": "images/e4f5c34e0dd23e46.jpg"
     },
     {
-      "id": "03b8cf2e109807e8",
-      "url": "https://bworldonline.com/corporate/2026/12/06/798980/vena-energy-mgreen-plan-p15-billion-battery-storage-projects-in-pangasinan/",
-      "source_id": "bworld_en",
-      "source_name": "BusinessWorld PH",
-      "lang": "en",
-      "raw_title": "Vena Energy, MGreen plan P15-billion battery storage projects in Pangasinan",
-      "raw_summary": "3 BARRACUDA ENERGY CORP. (3BEC), a joint venture between Vena Energy Solar (Phil) B.V. and MGEN Renewable Energy,…",
-      "image_url": "https://bworldonline.com/wp-content/uploads/2026/12/MGEN-MERALCO-300x225.jpg",
-      "published_at": "2026-12-06T12:02:40+00:00",
-      "fetched_at": "2026-12-06T12:39:31.981430+00:00",
-      "category_hint": "economy",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "Vena Energy与MGreen计划在 Pangasinan 投资150亿比索电池储能项目",
-      "summary": "Vena Energy与MGreen计划在 Pangasinan 投资150亿比索建设两个800兆瓦时电池储能设施，总储能容量1600兆瓦时。",
-      "importance": 4,
-      "tags_json": "[\"Vena Energy\", \"MGreen\"]",
-      "shock_level": "medium",
-      "sentiment": "positive",
-      "sentiment_score": 0.5,
-      "policy_flag": true,
-      "entities_json": "[\"Vena Energy\", \"MGreen\", \"Pangasinan\"]",
-      "first_shown_date": null,
-      "body_text": "3 BARRACUDA ENERGY CORP. (3BEC), a joint venture between Vena Energy Solar (Phil) B.V. and MGEN Renewable Energy, Inc. (MGreen), is proposing to develop two battery energy storage system (BESS) projects in Pangasinan at a combined cost of P15 billion.\n\nIn separate filings with the Department of Environment and Natural Resources (DENR), 3BEC said it seeks to build two standalone battery storage facilities, each with a capacity of 800 megawatt-hours (MWh), in the municipalities of Bugallon and Aguilar.\n\nThe projects will have a combined energy storage capacity of 1,600 MWh.\n\nA BESS uses batteries to store electrical energy and release it when needed to augment power supply or support grid stability.\n\n“Energy storage allows renewable energy to be stored when it is abundant and delivered when it is needed, while supporting grid stability,” 3BEC said.\n\nEach energy storage facility will occupy four hectares.\n\n“The project aims to support the country’s efforts to address the growing demand for electricity and contribute to energy security by providing a reliable energy storage facility connected to the grid,” the company said.\n\nEach project is expected to undergo approximately 20 months of preconstruction, construction, installation, testing, and commissioning.\n\nPublic scoping sessions for the projects are scheduled for Dec. 14-15.\n\nPublic scoping is an early stage of the environmental impact assessment process during which project proponents present their plans and gather concerns from stakeholders.\n\nSingapore-based Vena Energy operates six renewable energy plants in the Philippines with a combined capacity of 330.8 megawatts (MW) across Negros Occidental, Rizal, Leyte, Ilocos Norte, and Bukidnon.\n\nMGreen is a unit of Meralco PowerGen Corp. (MGEN), the power generation arm of Manila Electric Co. (Meralco).\n\nAs of July 2026, MGEN had a total net saleable capacity of 5,069.7 MW from conventional and renewable energy sources, as well as 56.4 MWh of battery energy storage capacity.\n\nIn 2024, Vena Energy and MGreen entered into an investment agreement to jointly develop a 550-MW solar farm in Bugallon through 3BEC.\n\nOnce operational, the solar farm is expected to generate about 958 million kilowatt-hours of electricity annually, equivalent to the electricity needs of more than 810,000 Philippine households.\n\nMeralco’s controlling stakeholder, Beacon Electric Asset Holdings, Inc., is partly owned by PLDT Inc.\n\nHastings Holdings, Inc., a unit of PLDT Beneficial Trust Fund subsidiary MediaQuest Holdings, Inc., has an interest in BusinessWorld through the Philippine Star Group, which it controls. — Sheldeen Joy Talavera",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "3 BARRACUDA ENERGY CORP. (3BEC)，由 Vena Energy Solar (Phil) B.V. 和 MGEN Renewable Energy, Inc. (MGreen) 联合成立，提议在 Pangasinan 投资两个电池储能系统 (BESS) 项目，总投资额为 150 亿比索。\n\n在分别向环境和自然资源部 (DENR) 提交的文件中，3BEC 表示计划在 Bugallon 和 Aguilar 两个市镇分别建设两个独立的电池储能设施，每个设施的储能容量为 800 兆瓦时 (MWh)。\n\n这两个项目合计储能容量为 1,600 MWh。\n\n电池储能系统 (BESS) 使用电池储存电能，并在需要时释放电能以增加电力供应或支持电网稳定性。\n\n3BEC 表示，'储能技术允许在可再生能源丰富时储存电能，在需要时释放电能，同时支持电网稳定性。'\n\n每个储能设施将占用 4 公顷的土地。\n\n该项目旨在支持该国应对不断增长的电力需求，并通过提供与电网连接的可靠能源存储设施来促进能源安全，”该公司表示。\n\n每个项目预计将在大约20个月的时间内完成前期建设、施工、安装、测试和调试阶段。\n\n项目公众咨询会议定于12月14日至15日举行。\n\n公众咨询是环境影响评估过程的早期阶段，在此阶段，项目发起人将展示其计划并收集利益相关者的关注。\n\n新加坡的Vena Energy在菲律宾运营着六座可再生能源发电厂，总装机容量为330.8兆瓦（MW），分布在Negros Occidental、Rizal、Leyte、Ilocos Norte和Bukidnon。\n\nMGreen是Meralco PowerGen Corp.（MGEN）的子公司，而Meralco PowerGen Corp.（MGEN）是马尼拉电气公司（Meralco）的发电部门。",
-      "tags": [
-        "Vena Energy",
-        "MGreen"
-      ],
-      "entities": [
-        "Vena Energy",
-        "MGreen",
-        "Pangasinan"
-      ],
-      "detail_points": [
-        "Vena Energy与MGreen计划在Pangasinan投资150亿比索的电池储能项目。",
-        "项目将在Bugallon和Aguilar建设两个相关兆瓦时的电池储能设施，总储能容量为相关,相关兆瓦时。",
-        "项目预计耗时约20个月，包括前期准备、建设、安装、测试和调试。",
-        "项目旨在支持菲律宾的电力需求增长和能源安全。"
-      ],
-      "direct_url": "https://bworldonline.com/corporate/2026/12/06/798980/vena-energy-mgreen-plan-p15-billion-battery-storage-projects-in-pangasinan/",
-      "related_sources": [
-        {
-          "source_name": "BusinessWorld PH",
-          "url": "https://bworldonline.com/corporate/2026/12/06/798980/vena-energy-mgreen-plan-p15-billion-battery-storage-projects-in-pangasinan/"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "03b8cf2e109807e8"
-      ],
-      "local_image": "images/03b8cf2e109807e8.jpg"
-    },
-    {
-      "id": "281c468d60a2fdcf",
-      "url": "https://bworldonline.com/corporate/2026/12/06/798979/semirara-challenges-p42-b-advance-payment-requirement-in-coal-bidding/",
-      "source_id": "bworld_en",
-      "source_name": "BusinessWorld PH",
-      "lang": "en",
-      "raw_title": "Semirara challenges P42-B advance payment requirement in coal bidding",
-      "raw_summary": "CONSUNJI-LED Semirara Mining and Power Corp. (SMPC) is challenging additional provisions in the government’s coal bidding rules, including…",
-      "image_url": "https://bworldonline.com/wp-content/uploads/2026/02/Semirara-300x200.jpg",
-      "published_at": "2026-12-06T12:02:38+00:00",
-      "fetched_at": "2026-12-06T12:39:31.981430+00:00",
-      "category_hint": "economy",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "Semirara对政府煤炭招标规则提出异议",
-      "summary": "Semirara对政府煤炭招标规则提出异议，包括420亿比索的预付款要求和10亿比索的最低签约奖金。",
-      "importance": 4,
-      "tags_json": "[\"Semirara Mining and Power Corp.\", \"政府煤炭招标规则\"]",
-      "shock_level": "medium",
-      "sentiment": "negative",
-      "sentiment_score": 0.4,
-      "policy_flag": true,
-      "entities_json": "[\"Semirara Mining and Power Corp.\", \"政府煤炭招标规则\", \"420亿比索\"]",
-      "first_shown_date": null,
-      "body_text": "CONSUNJI-LED Semirara Mining and Power Corp. (SMPC) is challenging additional provisions in the government’s coal bidding rules, including an advance payment requirement that it estimates could reach P42 billion and a minimum signature bonus of P1 billion.\n\nIn a letter dated Nov. 25, SMPC submitted its formal comments on the instructions to bidders (ITB) for the coal bid round and Joint Administrative Order No. 2026-01 of the Department of Energy (DoE) and the Department of Environment and Natural Resources.\n\nApart from the provision requiring incumbent operators to turn over key assets, the company raised concerns over Section 15.2 of the ITB, which requires the winning bidder to make an advance payment on the government’s share of coal operations.\n\nThe provision requires payment within 90 days of an amount equivalent to 20% of the total coal production committed under the five-year work program, valued at a domestic coal price of P3,500 per metric ton. This would be followed by annual advance payments based on prevailing coal prices.\n\nUnder Presidential Decree (PD) No. 972, or the Coal Development Act of 1976, the government is entitled to a share of the proceeds from coal operations.\n\nSMPC estimated that the advance government share could reach P42 billion, based on a five-year production commitment of 60 million metric tons.\n\n“This advance payment has no precedent or basis and is inconsistent with the production-sharing framework under PD 972,” the company said.\n\nSMPC said that the requirement exceeds the scope of the coal development law by calculating the government’s share based on gross sales rather than deducting operating costs. It also raised concerns over the absence of a mechanism to address payments exceeding the actual government share.\n\nThe company also questioned the minimum nonrecoverable signature bonus of P1 billion under Section 8.1.2.2.3 of the ITB, saying PD 972 does not authorize its imposition.\n\n“As an exaction without statutory basis, it is ultra vires PD 972. Furthermore, its non-cost-recoverable nature means it functions as an additional tax or levy that only the legislature can impose,” it said.\n\nIn its latest bid bulletin, the DoE said the coal development law does not prohibit the government from requiring upfront payments, including signature bonuses, in coal operating contracts, arguing that the law does not limit the state to production sharing as the sole financial arrangement.\n\n“Under established principles of Philippine administrative and contract law, what is not prohibited by the enabling statute is permissible, provided it aligns with the statutory mandate to promote the development and utilization of coal resources on terms most advantageous to the government,” the agency said.\n\nThe DoE also said the advance payment would not constitute an additional charge, as it would be fully credited against the contractor’s future government share obligations.\n\nThe DoE is conducting a coal bid round covering three coal areas with estimated reserves of 207 million metric tons.\n\nAmong the areas being offered is the Semirara mine site in Antique, SMPC’s flagship asset, which the company has operated for nearly 50 yea",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "CONSUNJI 领导的塞米拉拉矿业与电力公司（SMPC）对政府煤炭招标规则提出了异议，包括一项要求支付预付款的规定，该公司估计预付款可能达到420亿菲律宾比索，以及最低签约奖金10亿菲律宾比索的要求。\n\n11月25日，SMPC 在一封信中提交了对招标指南（ITB）和能源部（DOE）与环境和自然资源部（DENR）联合行政命令第2026-01号的正式意见。\n\n除了要求现任运营商移交关键资产的规定外，该公司还对招标指南第15.2节提出了担忧，该节要求中标者支付政府在煤炭运营中的份额。\n\n该规定要求中标者在中标后90天内支付相当于五年工作计划中承诺煤炭产量20%的金额，按国内煤炭价格每公吨3500菲律宾比索计算。随后将根据现行煤炭价格每年支付预付款。\n\n根据1976年煤炭发展法案第972号总统令，政府有权获得煤炭运营收益的一部分。\n\nSMPC 根据五年生产承诺6000万吨煤炭，估计预付款政府份额可能达到420亿菲律宾比索。\n\n“这笔预付款没有先例或依据，且与PD 972下的生产共享框架不符，”该公司表示。\n\nSMPC 表示，这一要求超出了煤炭开发法的范围，因为它根据毛销售收入而非扣除运营成本来计算政府的份额。此外，该公司还对 ITB 第 8.1.2.2.3 条中规定的最低不可收回签名奖金 10 亿比索表示担忧，称 PD 972 并未授权征收此款。\n\n该公司还质疑 ITB 第 8.1.2.2.3 条中规定的最低不可收回签名奖金 10 亿比索，称 PD 972 并未授权征收此款。\n\n作为没有法律依据的强制性收费，它超出了 PD 972 的范围。此外，其不可成本回收的性质意味着它作为额外的税收或征收，只有立法机构才能实施，”该公司表示。\n\n在最新的招标公告中，DOE 表示，煤炭开发法并未禁止政府在煤炭运营合同中要求预付款，包括签名奖金，理由是该法并未将生产共享作为唯一的财务安排方式加以限制。\n\n根据菲律宾行政法和合同法的既定原则，只要符合促进煤炭资源开发和利用的立法宗旨，且最有利于政府，该法未禁止的内容都是允许的，”该机构表示。",
-      "tags": [
-        "Semirara Mining and Power Corp.",
-        "政府煤炭招标规则"
-      ],
-      "entities": [
-        "Semirara Mining and Power Corp.",
-        "政府煤炭招标规则",
-        "420亿比索"
-      ],
-      "detail_points": [
-        "Semirara对政府煤炭招标规则提出异议，包括要求支付42亿比索的政府份额和1亿比索的不可退还签名奖金。",
-        "Semirara认为这些要求超出了煤炭发展法的范围，且缺乏机制来处理超额支付。",
-        "Semirara质疑不可退还的签名奖金没有法律依据，认为这相当于额外的税收。",
-        "政府煤炭招标规则中的一些条款引发了争议，可能影响煤炭行业的投资和运营。"
-      ],
-      "direct_url": "https://bworldonline.com/corporate/2026/12/06/798979/semirara-challenges-p42-b-advance-payment-requirement-in-coal-bidding/",
-      "related_sources": [
-        {
-          "source_name": "BusinessWorld PH",
-          "url": "https://bworldonline.com/corporate/2026/12/06/798979/semirara-challenges-p42-b-advance-payment-requirement-in-coal-bidding/"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "281c468d60a2fdcf"
-      ],
-      "local_image": "images/281c468d60a2fdcf.jpg"
-    },
-    {
       "id": "7e7da5ed5941d66b",
       "url": "https://www.rappler.com/voices/thought-leaders/vantage-point-what-sara-duterte-own-testimony-trial-confirms/",
       "source_id": "rappler_biz",
@@ -872,10 +927,10 @@
       "sentiment_score": 0.3,
       "policy_flag": true,
       "entities_json": "[\"莎拉·杜特尔特\", \"Jollibee\", \"Gencorp\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-06",
       "body_text": "Nico Villarete/Rappler; Davao City LGU website\n\nSara Duterte acknowledged a 15% interest in one Jollibee branch and P2.14 million in payments from Gencorp. Davao City awarded Gencorp P34.22 million in contracts. The company’s books can show whether any of that business fed her payouts.\n\nVice President Sara Duterte told the Senate impeachment court on Friday, December 4 that she held a 15% interest in Davao City’s Jollibee Times Square Plaza branch. Operator Gencorp Industries Inc. paid her P2.14 million from 2022 to 2025, according to company counsel. Asked how payouts were computed, Duterte said she did not know, citing an arrangement involving her father, former president Rodrigo Duterte, and businessman Jaime Cruz. The checks show what Gencorp paid; the agreement and books will show what entitled her to the money. (READ: Who is Jaime T. Cruz, Sara Duterte’s business partner? )\n\nThat paper trail is firmer than a key assumption in the prosecution’s P817.87-million estimate of undeclared assets and income attributed to Duterte and her husband, lawyer Manases Carpio. Forensic accountant Alexander Cabrera used an inferred 20% Gencorp stake to attribute P212.63 million—or 26% of his four-year figure—to Duterte. Drop that assumption and the model yields P605.25 million, all else constant. The remainder still needs proof, and applying her 15% stake to Gencorp’s companywide bank inflows compounds the error: her testimony covered one store whose receipts must cover expenses before profit-sharing.\n\nThe P4.4-billion tally of the Anti-Money Laundering Council (AMLC) roughly captures reported transactions from 2007 to 2025, which combined inflows, outflows, and undetermined entries, illustrating how rolling funds generate multiple reports. The sharper test is what the Vice President and her husband held every December 31 and how it matched their sworn Statements of Assets, Liabilities and Net Worth (SALNs). (READ: [Puso at Diwa] When AMLC’s financial intelligence speaks )\n\nBureau of Internal Revenue (BIR) financial statements showed cash on hand and in banks of P21.23 million at end-2022 and P28.97 million at end-2023. Prosecutor Chel Diokno cited P13.25 million in the broader cash-and-personal-property entry of each year’s joint SALN, leaving gaps of P7.98 million and P15.72 million. Because asset groupings differ, entries must be matched before calling either gap an omission. Duterte said she relied on records on hand and noted errors were later corrected, acknowledging an amended 2025 SALN sworn on June 26—a day after pretrial ended. Comparing both sworn versions will measure those adjustments against the public 2025 SALN’s P98.66 million year-end net worth, whereas Cabrera’s figure aggregates four years of alleged assets and income.\n\nBank testimony underscored a signature’s limits. Bank of the Philippine Islands (BPI) identified a joint time deposit held by Duterte and her father that opened with P40.65 million in 2010 and reached P41.72 million after 12 renewals. Duterte also recognized her specimen signatures on two BPI records presented on December 4, but said she never visited the bank to open those accounts—leaving signature, deposit source, an",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"莎拉·杜特尔特承认持有Jollibee 15%股份并收到Gencorp 2.14百万比索款项，具体计算方式未明。\", \"Gencorp支付款项的具体依据需通过公司账簿和协议确认，杜特尔特的资产和收入模型因此可能调整。\", \"杜特尔特的资产和收入模型可能因Gencorp持股比例调整而减少约212.63百万比索，但仍需进一步证据支持。\", \"反洗钱委员会的相关亿比索账目大致涵盖了相关年至相关年的交易记录，显示滚动资金如何产生多个报告。\"]",
       "resolved_url": "",
       "body_zh": "Nico Villarete/Rappler; Davao City LGU网站\n\n莎拉·杜特尔特承认持有达沃市一家Jollibee分店15%的股份，并从Gencorp收到了214万元的款项。达沃市授予Gencorp 3422万元的合同。公司的账簿可以显示这些业务是否为她的付款提供了依据。\n\n副总统莎拉·杜特尔特在2020年12月4日星期五向参议院弹劾法庭承认，她持有达沃市Jollibee Times Square Plaza分店15%的股份。根据Gencorp的法律顾问的说法，Gencorp从2022年到2025年向她支付了214万元。当被问及付款是如何计算的时，杜特尔特表示她不知道，称这涉及她父亲、前总统罗德里戈·杜特尔特和商人Jaime Cruz的安排。这些支票显示了Gencorp支付的金额，而协议和账簿将显示她有权获得这笔钱。（阅读：莎拉·杜特尔特的商业伙伴Jaime T. Cruz是谁？）\n\n这一证据链比检察官对杜特尔特及其丈夫未申报资产和收入8.1787亿元估计中的一个假设更为坚实。法务会计师亚历山大·卡布雷拉根据推断的20%Gencorp股份，将2126.3万元（占他四年的估计总额的26%）归因于杜特尔特。如果放弃这一假设，模型将产生60525万元的估计，其他条件不变。剩余部分仍需证明，将她的15%股份应用于Gencorp的公司范围内的银行流入会进一步增加误差：她的证词仅涉及一家商店，而该商店的收入必须在利润分享之前覆盖费用。\n\n反洗钱委员会（AMLC）总计44亿元的数字大致涵盖了2007年至2025年的报告交易，其中包括流入、流出和未确定的项目，展示了滚动资金如何产生多个报告。更严格的测试是副总统及其丈夫每年12月31日持有的资产和负债情况，以及这些情况如何与他们宣誓的《资产、负债和净值声明》（SALNs）相符。（阅读：[心与灵] 当反洗钱委员会的金融情报说话时）\n\n税务局的财务报表显示，截至2022年底现金和银行存款为2123万元，截至2023年底为2897万元。检察官Chele Diokno引用了每年联合SALNs中更广泛的现金和个人财产项目中的1325万元，留下了798万元和1572万元的缺口。由于资产分组不同，必须在调和这些缺口之前匹配项目。杜特尔特表示她依赖手头的记录，并指出后来这些错误得到了纠正，承认了6月26日宣誓的2025年修正后的SALN（预审结束后的第二天）。将两个宣誓版本进行比较，可以衡量这些调整与公众2025年SALN年末9866万元净值之间的差异，而卡布雷拉的数字则汇总了四年的声称资产和收入。\n\n银行证词强调了签名的局限性。菲律宾银行（BPI）确认了一项由杜特尔特与其父亲共同持有的联合定期存款，该存款于2010年以4065万比索启动，并在12次续存后达到4172万比索。杜特尔特还承认她在12月4日提交的BPI记录上留下的样本签名，但她表示从未亲自前往银行开设这些账户——留下签名、存款来源等问题。",
       "tags": [
@@ -984,7 +1039,7 @@
       "sentiment_score": 0.3,
       "policy_flag": true,
       "entities_json": "[\"菲律宾国防部门\", \"网络安全演习\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-06",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -1215,10 +1270,10 @@
       "sentiment_score": 0.3,
       "policy_flag": true,
       "entities_json": "[\"印度\", \"菲律宾\", \"Tejas轻型战斗机\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-06",
       "body_text": "NEW DELHI: India and Philippines explore possibilities for a defence deal, to purchase the indigenous Tejas Light Combat Aircraft (LCA) and Akash air-defence missile system. If realised, India’s strategic footprint will further expand in Southeast Asia, as the nation emerges as a trusted defence partner in the Indo-Pacific amid changing geopolitical dynamics in the region.\n\nThe reported negotiations for the purchase of indigenous Tejas LCA & Akash air defence system also reflects the deepening strategic and defence partnership between New Delhi and Manila. The proposals come amid Philippines’ efforts to modernise its armed forces and strengthen its military capabilities in the face of growing security challenges in the South China Sea. Manila is also the maiden export market for India’s BrahMos supersonic cruise Missiles.\n\nPhilippine Ambassador to India Josel Francisco Ignacio confirmed that New Delhi had presented the two indigenous defence platforms to Manila during an interview published by Min t on December 4, 2026.\n\nAlso Read: How schemes implemented by Modi govt are reshaping role of women in development journey of Bharat\n\nThe Tejas Light Combat Aircraft, developed by Hindustan Aeronautics Limited (HAL), is among India’s flagship indigenous defence manufacturing programmes. Designed as a lightweight, multirole combat aircraft, Tejas represents India’s efforts to strengthen domestic aerospace capabilities and reduce dependence on foreign military platforms.\n\nThe fighter aircraft has been developed to undertake multiple operational roles, including air defence, ground attack and offensive air support. The Philippines has been undertaking military modernisation initiatives to improve its air force capabilities, strengthen maritime security and protect its territorial interests. As Manila seeks to upgrade its military infrastructure, India’s Tejas could emerge as another option for diversifying its defence procurement sources.\n\nAlongside Tejas, India has also presented its Akash surface-to-air missile system to the Philippines. Developed by the Defence Research and Development Organisation (DRDO), Akash is an indigenous medium-range surface-to-air missile system designed to protect military installations and strategically important locations against aerial threats.\n\nAlso Read: Keralam: Bhagwan Ayyappa murty beheaded, pilgrim centre vandalised in Neyyattinkara\n\nThe system is capable of engaging multiple targets in group or autonomous modes and is operational with both the Indian Army and the Indian Air Force. For the Philippines, the proposed system could offer an additional capability to strengthen the protection of military installations and critical infrastructure. It could also complement Manila’s broader efforts to build a layered air-defence architecture as it modernises its armed forces.\n\nThe latest proposal also follows earlier indications of Philippine interest in India’s air-defence capabilities. In February 2025, Reuters reported that New Delhi expected a potential $200 million Akash missile deal with Manila.\n\nIndia’s Ministry of Defence had also identified the Philippines among the countries that had expressed interest in the Lig",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"菲律宾考虑从印度购买Tejas轻型战斗机和Akash防空导弹，深化两国防务伙伴关系。\", \"印度的战略足迹将进一步扩展至东南亚，成为该地区可信赖的防务伙伴。\", \"菲律宾正努力现代化其武装部队，以应对南中国海的安全挑战。\", \"印度的Tejas战斗机和Akash防空导弹系统是印度本土防务制造项目，有助于菲律宾提升其军事能力。\"]",
       "resolved_url": "",
       "body_zh": "新德里：印度和菲律宾正在探讨一项防务协议的可能性，以购买印度国产的光辉轻型战斗机（Tejas LCA）和阿卡什防空导弹系统。如果实现，印度的战略足迹将进一步扩大到东南亚，因为该国在印度-太平洋地区正成为可信赖的防务伙伴，而该地区的地缘政治动态正在发生变化。\n\n据报道，印度和菲律宾就购买国产光辉轻型战斗机（Tejas LCA）和阿卡什防空系统进行的谈判也反映了新德里和马尼拉之间不断加深的战略和防务伙伴关系。这些提议是在菲律宾努力现代化其武装部队、增强军事能力以应对南中国海日益严峻的安全挑战之际提出的。马尼拉也是印度布拉莫斯超音速巡航导弹的首个出口市场。\n\n菲律宾驻印度大使乔塞尔·弗朗西斯科·伊格纳西奥在2026年12月4日接受《Min t》杂志采访时确认，新德里向马尼拉提出了这两款国产防务平台。\n\n此外阅读：莫迪政府实施的方案如何重塑印度女性在发展旅程中的角色\n\n光辉轻型战斗机由印度航空发展有限公司（HAL）研发，是印度国产防务制造计划中的旗舰项目之一。这款战斗机设计为轻型、多用途战斗机，代表了印度加强国内航空航天能力、减少对外国军事平台依赖的努力。\n\n这款战斗机被开发用于执行多种作战任务，包括防空、地面攻击和进攻性空中支援。菲律宾正在实施军事现代化计划，以提高其空军能力、加强海上安全并保护其领土利益。随着马尼拉寻求升级其军事基础设施，印度的光辉战斗机可能成为其多样化防务采购来源的另一个选择。\n\n除了Tejas战斗机，印度还向菲律宾展示了其Akash地对空导弹系统。该系统由国防研究与发展组织（DRDO）开发，是一款本土的中程地对空导弹系统，旨在保护军事设施和战略重要地点免受空中威胁。\n\n此外阅读：喀拉拉邦：巴格万·阿yyappa牟蒂被砍头，内亚特宁卡朝圣中心遭破坏\n\n该系统能够在群组模式或自主模式下同时打击多个目标，并且已经在印度陆军和印度空军中投入使用。对于菲律宾而言，该提议系统可以提供额外的能力，以加强军事设施和关键基础设施的保护。它还可以补充马尼拉在现代化武装部队过程中构建多层次防空体系的更广泛努力。\n\n最新的提议也反映了菲律宾此前对印度防空能力的兴趣。2025年2月，路透社报道，新德里预计与马尼拉达成一份潜在的2亿美元Akash导弹交易。\n\n印度国防部长还曾将菲律宾列为对Lig",
       "tags": [
@@ -1366,63 +1421,63 @@
       "local_image": "images/21cab7ad06b4ecd5.jpg"
     },
     {
-      "id": "0218b3123232ba5e",
-      "url": "https://www.philstar.com/business/2026/12/06/2574822/filipino-people-unwitting-victims",
-      "source_id": "philstar_biz",
-      "source_name": "Philstar Business",
+      "id": "f1ba731ed76f4e3e",
+      "url": "https://www.globaltimes.cn/page/202612/1375715.shtml",
+      "source_id": "bing_politics",
+      "source_name": "Global Times",
       "lang": "en",
-      "raw_title": "The Filipino people as unwitting victims",
-      "raw_summary": "You can’t have a war without casualties.",
-      "image_url": "https://media.philstar.com/images/filler/business-logo-filler-thumbnail.jpg",
-      "published_at": "2026-12-05T16:00:00+00:00",
-      "fetched_at": "2026-12-05T18:36:14.584224+00:00",
-      "category_hint": "economy",
+      "raw_title": "Will US economic deal deliver for the Philippines?",
+      "raw_summary": "The US and the Philippines signed a five-year Economic Prosperity and Resilience Strategic Objective Agreement on December 3. According to the agreement, the US will mobilize public and private ...",
+      "image_url": "https://www.bing.com/th?id=ONUT.qelgMPpDriDPi9l2tj8sAg&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-05T21:59:00+00:00",
+      "fetched_at": "2026-12-06T12:58:32.553196+00:00",
+      "category_hint": "politics",
       "processed": 1,
       "processed_mode": "llm",
       "is_relevant": 1,
-      "category": "economy",
-      "title": "菲律宾比索贬值与经济状况",
-      "summary": "菲律宾比索贬值至64.148比1美元，政府债务创新高，失业率上升。",
-      "importance": 4,
-      "tags_json": "[\"菲律宾比索\", \"政府债务\"]",
-      "shock_level": "medium",
-      "sentiment": "negative",
-      "sentiment_score": 0.4,
+      "category": "diplomacy",
+      "title": "中国争取BBNJ秘书处，菲律宾政治走向存疑",
+      "summary": "中国争取在厦门设立BBNJ秘书处，菲律宾政治走向引发担忧。",
+      "importance": 3,
+      "tags_json": "[\"China\", \"BBNJ secretariat\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
       "policy_flag": true,
-      "entities_json": "[\"菲律宾比索\", \"政府债务\", \"失业率\"]",
-      "first_shown_date": "2026-12-06",
-      "body_text": "You can’t have a war without casualties.\n\nThe Marcos administration’s fight against corruption, in particular the flood control controversy, and against former president Rodrigo Duterte and Vice President Sara Duterte, may not have triggered what’s happening with the economy right now, but these have definitely fueled the fire, so to speak.\n\nThe peso remains weak at 64.148 to the dollar as of last Friday’s close. Government debt has reached a new high of P19.95 trillion. The unemployment rate was 5.4 percent in September and is expected to reach 5.8 percent for the year.\n\nWhile the headline inflation eased to 7.4 percent in November, down from 7.8 percent in October, the January-to-November average still stands at 5.8 percent, above the government’s two to four percent target range. Core inflation for November, which excludes volatile food and energy items, is unchanged at 5.4 percent from October.\n\nMeanwhile, the Philippine Stock Exchange index closed at 5,544.58 on Friday as investors weighed a weaker domestic growth outlook and rising government debt, among other factors. The PSEi is projected to trade near the 5,550-level through the end of 2026.\n\nEven the International Monetary Fund (IMF) has revised its 2026 GDP growth projection for the Philippines, down to 2.7 percent from an earlier 3.4 percent estimate following a weaker-than-expected third quarter GDP reading of 2.1 percent, slumping to its slowest non-pandemic growth in 17 years. This would mark the country’s worst economic performance in 17 years outside the pandemic.\n\nThe country’s gross domestic product expanded by just 2.1 percent during the July-September period because of softer private consumption, weaker government spending, and negative net exports as imports of fuel, food and semiconductor inputs rose. Stricter project reviews after flood-control corruption allegations slowed public construction and weighed on sentiment. Of course, higher energy and food prices compounded by the Middle East conflict are much to blame, but what our government has been doing is not helping.\n\nAccording to the IMF, growth slowed markedly before the Middle East war as stricter reviews of public infrastructure projects following the flood control corruption allegations triggered a steep fall in public construction and weighed on confidence. The energy shock compounded those headwinds, it added.\n\nThe Philippines, it said, continues to struggle to revive public investment and restore confidence after last year’s flood control scandal.\n\nThe World Bank has also cut its 2026 Philippine GDP growth forecast to 2.5 percent.\n\nAnd the ongoing controversy and uncertainty surrounding former president Duterte’s ICC trial and Sara Duterte’s impeachment trial over alleged unexplained wealth are not helping revive confidence in our future as a country.\n\nAs pointed out by the US-ASEAN Business Council in a report, the former president’s arrest has intensified political division in the country. Sara Duterte’s impeachment trial has driven the last nail into the coffin of whatever little hope remains for political peace.\n\nIt’s not that the investigation into the flood control controversy, the resulting reduced pu",
+      "entities_json": "[\"China\", \"BBNJ secretariat\", \"Xiamen\"]",
+      "first_shown_date": null,
+      "body_text": "The Philippines at a crossroads. Illustration: Xia Qing/GT\n\nChina's bid to host the BBNJ secretariat in Xiamen has received positive responses from the international community.\n\nBuilding an Asia-Pacific community is an inevitable choice that aligns with the broader trends of regional development.\n\nThe rise of politicians such as Teodoro to high positions is an ominous sign for the Philippines' national ...",
       "summary_basis": "fulltext",
-      "detail_zh": "[\"菲律宾比索贬值至64.148比1美元，政府债务创新高至19.95万亿比索，失业率预计升至5.8%。\", \"通胀率虽有所下降但仍高于政府目标，核心通胀率保持不变。\", \"菲律宾2026年GDP增长预期下调至2.7%，为17年来最差表现。\", \"股市指数预计在5550点附近波动，投资者担忧经济增长放缓和政府债务增加。\"]",
+      "detail_zh": "",
       "resolved_url": "",
-      "body_zh": "没有伤亡就没有战争。\n\n马科斯政府打击腐败，特别是防洪争议，以及前总统杜特尔特和副总统莎拉·杜特尔特，这场斗争可能没有直接引发当前的经济状况，但这些事件无疑加剧了局势，可以说火上浇油。\n\n截至上周五收盘，比索兑美元汇率仍处于弱势，为64.148比索。政府债务已达到19.95万亿比索的新高。9月份的失业率为5.4%，预计全年将达到5.8%。\n\n尽管11月的通货膨胀率从10月的7.8%小幅下降至7.4%，但1月至11月的平均通货膨胀率仍为5.8%，高于政府设定的2%至4%的目标范围。11月的核心通胀率，剔除了波动较大的食品和能源项目，保持在10月的5.4%不变。\n\n与此同时，菲律宾证券交易所指数上周五收盘于5,544.58点，投资者在考虑国内经济增长前景疲弱和政府债务上升等因素的影响下，对市场持谨慎态度。预计PSEi指数将在2026年底前徘徊在5,550点左右。\n\n甚至国际货币基金组织（IMF）也下调了对菲律宾2026年GDP增长的预测，从之前的3.4%降至2.7%，原因是第三季度GDP增长仅为2.1%，低于预期，下滑至17年来非疫情期间最慢的增长速度。这将是菲律宾自疫情之外最糟糕的经济表现，持续17年。\n\n在7月至9月期间，由于私人消费疲软、政府支出减弱以及净出口为负（因燃料、食品和半导体输入品进口增加），菲律宾国内生产总值仅增长了2.1%。洪水控制腐败指控后实施更严格的项目审查减缓了公共建设，影响了市场情绪。当然，中东冲突导致的能源和食品价格上涨无疑是主要原因，但我们的政府所采取的措施并未起到帮助作用。\n\n根据国际货币基金组织的说法，在中东战争之前，经济增长显著放缓，洪水控制腐败指控后对公共基础设施项目的更严格审查引发了公共建设的急剧下降，并打击了市场信心。国际货币基金组织补充说，能源冲击加剧了这些不利因素。\n\n该组织指出，菲律宾仍在努力恢复公共投资并重建信心，这要追溯到去年的洪水控制丑闻。\n\n世界银行也将2026年菲律宾的GDP增长预测下调至2.5%。\n\n而前总统杜特尔特的ICC审判以及副总统莎拉·杜特尔特因涉嫌不明财富而被弹劾的审判带来的持续争议和不确定性，也无助于恢复我们国家未来的信心。\n\n正如美国-东盟商业委员会在一份报告中指出的那样，前总统的被捕加剧了该国的政治分裂。副总统莎拉·杜特尔特的弹劾审判则彻底摧毁了任何政治和平的希望。",
+      "body_zh": "菲律宾正处于十字路口。插图：夏青/GT\n\n中国争取在厦门设立BBNJ秘书处的提议已获得国际社会的积极回应。\n\n构建亚太共同体是大势所趋，符合区域发展的总体趋势。\n\n像特奥多罗这样的政治人物晋升至高位，对菲律宾国家的政治走向是一个不祥的预兆...",
       "tags": [
-        "菲律宾比索",
-        "政府债务"
+        "China",
+        "BBNJ secretariat"
       ],
       "entities": [
-        "菲律宾比索",
-        "政府债务",
-        "失业率"
+        "China",
+        "BBNJ secretariat",
+        "Xiamen"
       ],
       "detail_points": [
-        "菲律宾比索贬值至64.148比1美元，政府债务创新高至19.95万亿比索，失业率预计升至5.8%。",
-        "通胀率虽有所下降但仍高于政府目标，核心通胀率保持不变。",
-        "菲律宾2026年GDP增长预期下调至2.7%，为17年来最差表现。",
-        "股市指数预计在5550点附近波动，投资者担忧经济增长放缓和政府债务增加。"
+        "中国争取BBNJ秘书处，获得国际积极回应",
+        "菲律宾政治走向存疑，提到了Teodoro",
+        "亚洲-太平洋共同体建设符合区域发展趋势",
+        "提到了菲律宾政治高层的变化，暗示潜在风险"
       ],
-      "direct_url": "https://www.philstar.com/business/2026/12/06/2574822/filipino-people-unwitting-victims",
+      "direct_url": "https://www.globaltimes.cn/page/202612/1375715.shtml",
       "related_sources": [
         {
-          "source_name": "Philstar Business",
-          "url": "https://www.philstar.com/business/2026/12/06/2574822/filipino-people-unwitting-victims"
+          "source_name": "Global Times",
+          "url": "https://www.globaltimes.cn/page/202612/1375715.shtml"
         }
       ],
       "source_count": 1,
       "merged_ids": [
-        "0218b3123232ba5e"
+        "f1ba731ed76f4e3e"
       ],
-      "local_image": "images/0218b3123232ba5e.jpg"
+      "local_image": "images/f1ba731ed76f4e3e.jpg"
     },
     {
       "id": "a8822e3be64f9ee8",
@@ -1475,63 +1530,6 @@
         "dca9a3fed24e3b20"
       ],
       "local_image": ""
-    },
-    {
-      "id": "29fda701bca23587",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWjFfaTM4VzFyc0E3c2xWYnd3UlBUR3djaktJM1pKSkdGanpMcF8wMl9NczdMSkJSekx5YkZIaC11Wng1SFo3eFpTYk5lUW5aUl82QkU4UWVaLUx5NDVJeEhqOUcxMFNmUzFYNGZVWThIUnIwMVFVZmVjS1dlT2trOFo1UWd4dXZVUGx4Y3Z4RTNVZ3l5M0xqQV8zRWFreDI0VWfSAacBQVVfeXFMUEFrblh4WUtyUzRNVzBUN1ZBZ1lvUUQ3QllXMVBhYXBDU3hlcV9jWDJmaUdvQS1lTUFIUml3RzZQMVBDQXIzUEJIYW5fZzUzOGVQWllBaURwT0ljU3JkVHNaRWhxV1Jscm50THBZOVlIQWpzXzVPcWdBc3IyZXlfY3k4R3RsSnBUSXFyR2UzYmItWTd2UmVfcWd5azZJaUtmc2tyQm9QV1k?oc=5",
-      "source_id": "gnews_en_country_7dim",
-      "source_name": "The Manila Times",
-      "lang": "en",
-      "raw_title": "Why China can’t ignore the Philippines",
-      "raw_summary": "",
-      "image_url": "https://www.bing.com/th?id=ONUT.fcGHtlwOOJ5N3B0auSZthw&pid=News&w=800&h=450&c=14",
-      "published_at": "2026-12-05T16:05:00+00:00",
-      "fetched_at": "2026-12-06T08:11:06.913910+00:00",
-      "category_hint": "mixed",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "diplomacy",
-      "title": "为什么中国不能忽视菲律宾",
-      "summary": "文章讨论了菲律宾在地缘政治中的重要性，以及中国不应忽视菲律宾的存在。",
-      "importance": 3,
-      "tags_json": "[\"菲律宾\", \"中国\"]",
-      "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.3,
-      "policy_flag": true,
-      "entities_json": "[\"菲律宾\", \"中国\"]",
-      "first_shown_date": "2026-12-06",
-      "body_text": "IN just two decades, China has significantly expanded its economic, industrial and military capacities to realize its ambitious vision of national rejuvenation. Once the whipping boy of Western colonial powers during the Opium Wars of the 19th century, China now wants to become a world-class power by 2049, the 100th anniversary of the founding of the People’s Republic. The country aims to dislodge the United States’ economic dominance, reclaim and reassert authority over Taiwan, and consolidate its maritime security over the South China Sea and the Taiwan Strait.\n\nAccording to the International Monetary Fund’s October 2026 report, China’s gross domestic product (GDP) reached $19.63 trillion, five times that of India’s $3.91 trillion and nearly eight times that of Russia’s $2.57 trillion. Yet, China’s economy lags considerably behind the US, whose GDP stood at $30.86 trillion. America’s GDP per capita is $90,000, compared to China’s $14,000.\n\nHowever, China’s economic growth has been phenomenal, owing to its competitive advantages, such as human capital, industrial economies of scale, accelerated infrastructure development, dynamic exports, and integration into global supply chains.\n\nThis economic windfall enabled China to pour enormous resources into its military. According to the 2025 Stockholm Peace Research Institute, China’s military spending reached $336 billion, dwarfing that of Russia ($190 billion), Germany ($114 billion), India ($92.1 billion), and Japan ($62.2 billion). Besides being a nuclear-armed nation, China now has three aircraft carriers, several modern destroyers, frigates and nuclear submarines, ballistic missile systems, and advanced space capabilities. Still, the US military expenditure is estimated at $954 billion, accounting for 33 percent of global military spending.\n\nHow does China’s geopolitical, military and economic ascendancy affect the world order?\n\nDuring the Nov. 19 trilateral meeting between the leaders of China, Russia and the US, Chinese President Xi Jinping raised the specter of the Thucydides Trap, a security predicament where the rise of an emerging power threatens an established one, creating conditions that could lead to war. Xi does not believe such a war is inevitable, but the threat remains.\n\nThrough its Belt and Road Initiative, China has extended its economic reach across Asia, the Middle East and Africa, investing enormous resources in railways, energy facilities, ports and other infrastructure. With deep pockets comes geopolitical influence. This has alarmed Washington’s security hawks, who view China not only as a competitor, but also as a disruptor to the established postwar international order.\n\nThe Philippines, meanwhile, continues to be a stubborn pebble in China’s shoe. The 2016 arbitral ruling in The Hague invalidated China’s claims to historic maritime rights beyond those permitted under the United Nations Convention on the Law of the Sea.\n\nThe modernization of the Philippines’ coastal defense capabilities and its expanding military alliance with the US further complicate China’s strategic calculus. Any armed confrontation with Philippine forces at Ayungin Shoal could invoke the 1951 Mutu",
-      "summary_basis": "fulltext",
-      "detail_zh": "[\"中国在20年内显著增强了经济、工业和军事实力，目标是到2049年成为世界强国。\", \"2026年国际货币基金组织报告显示，中国GDP达19.63万亿美元，远超印度和俄罗斯，但不及美国。\", \"中国军事支出达3360亿美元，远超俄罗斯、德国、印度和日本，但不及美国的9540亿美元。\"]",
-      "resolved_url": "https://www.manilatimes.net/2026/12/06/opinion/columns/why-china-cant-ignore-the-philippines/2484266",
-      "body_zh": "在短短二十年里，中国显著扩大了其经济、工业和军事能力，实现了其雄心勃勃的国家复兴愿景。在19世纪的鸦片战争中，中国曾是西方殖民强权的受害者，如今，中国希望到2049年，即中华人民共和国成立100周年之际，成为世界一流的强国。中国的目标是取代美国的经济主导地位，收回并重新确立对台湾的权威，并巩固其在南中国海和台湾海峡的海上安全。\n\n根据国际货币基金组织2026年10月的报告，中国的国内生产总值（GDP）达到19.63万亿美元，是印度3.91万亿美元的五倍，几乎是俄罗斯2.57万亿美元的八倍。然而，中国的经济仍落后于美国，美国的GDP为30.86万亿美元。美国的人均GDP为9万美元，而中国的为1.4万美元。\n\n然而，中国经济增长极为迅猛，这得益于其竞争优势，如人力资源、工业规模经济、加速基础设施建设、动态出口以及融入全球供应链。\n\n这种经济收益使中国能够投入大量资源发展军事力量。根据2025年斯德哥尔摩国际和平研究所的数据，中国的军事支出达到3360亿美元，远超俄罗斯（1900亿美元）、德国（1140亿美元）、印度（921亿美元）和日本（622亿美元）。除了拥有核武器外，中国现在还拥有三艘航空母舰、多艘现代化驱逐舰、护卫舰和核潜艇、弹道导弹系统以及先进的太空能力。尽管如此，美国的军事支出估计为9540亿美元，占全球军事支出的33%。\n\n中国的地缘政治、军事和经济崛起如何影响世界秩序？\n\n在11月19日中美俄三国领导人三边会议中，中国国家主席习近平提到了修昔底德陷阱的概念，这是一种安全困境，新兴大国的崛起威胁到现有大国，可能导致战争。习近平并不认为这种战争不可避免，但威胁仍然存在。\n\n通过“一带一路”倡议，中国将其经济触角延伸至亚洲、中东和非洲，在铁路、能源设施、港口及其他基础设施方面投入了巨额资源。雄厚的财力带来了地缘政治影响力。这让华盛顿的安全鹰派感到不安，他们不仅将中国视为竞争对手，还视其为对既定战后国际秩序的破坏者。\n\n与此同时，菲律宾继续成为中国脚下的顽石。2016年海牙仲裁裁决否定了中国在《联合国海洋法公约》允许范围之外的历史性海洋权利主张。\n\n菲律宾不断现代化其沿海防御能力，并与美国扩大军事联盟，进一步复杂化了中国的战略考量。在安群礁（Ayungin Shoal）与中国军队发生武装冲突的情况下，1951年共同防御条约可能会被触发。",
-      "tags": [
-        "菲律宾",
-        "中国"
-      ],
-      "entities": [
-        "菲律宾",
-        "中国"
-      ],
-      "detail_points": [
-        "中国在20年内显著增强了经济、工业和军事实力，目标是到2049年成为世界强国。",
-        "2026年国际货币基金组织报告显示，中国GDP达19.63万亿美元，远超印度和俄罗斯，但不及美国。",
-        "中国军事支出达3360亿美元，远超俄罗斯、德国、印度和日本，但不及美国的9540亿美元。"
-      ],
-      "direct_url": "https://www.manilatimes.net/2026/12/06/opinion/columns/why-china-cant-ignore-the-philippines/2484266",
-      "related_sources": [
-        {
-          "source_name": "The Manila Times",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWjFfaTM4VzFyc0E3c2xWYnd3UlBUR3djaktJM1pKSkdGanpMcF8wMl9NczdMSkJSekx5YkZIaC11Wng1SFo3eFpTYk5lUW5aUl82QkU4UWVaLUx5NDVJeEhqOUcxMFNmUzFYNGZVWThIUnIwMVFVZmVjS1dlT2trOFo1UWd4dXZVUGx4Y3Z4RTNVZ3l5M0xqQV8zRWFreDI0VWfSAacBQVVfeXFMUEFrblh4WUtyUzRNVzBUN1ZBZ1lvUUQ3QllXMVBhYXBDU3hlcV9jWDJmaUdvQS1lTUFIUml3RzZQMVBDQXIzUEJIYW5fZzUzOGVQWllBaURwT0ljU3JkVHNaRWhxV1Jscm50THBZOVlIQWpzXzVPcWdBc3IyZXlfY3k4R3RsSnBUSXFyR2UzYmItWTd2UmVfcWd5azZJaUtmc2tyQm9QV1k?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "29fda701bca23587"
-      ],
-      "local_image": "images/29fda701bca23587.jpg"
     },
     {
       "id": "5bba6a1ee0f45c1d",

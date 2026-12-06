@@ -3,32 +3,18 @@
   "country_zh": "东帝汶",
   "level": "degraded",
   "level_label": "⚠️ 部分异常",
-  "message": "5 个信源抓取失败（东帝汶外交防务与社会生态动态、东帝汶政府官方门户、东帝汶财政、央行与入盟、中文东帝汶政经快讯等）",
-  "checked_at": "2026-12-06T20:45:30+08:00",
+  "message": "1 个信源抓取失败（东帝汶政府官方门户）",
+  "checked_at": "2026-12-06T21:01:36+08:00",
   "sources_total": 13,
   "sources_failed": [
     {
-      "name": "东帝汶外交防务与社会生态动态",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
       "name": "东帝汶政府官方门户",
-      "error": "TimeoutError: The read operation timed out"
-    },
-    {
-      "name": "东帝汶财政、央行与入盟",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "name": "中文东帝汶政经快讯",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "name": "国际外媒东帝汶政经",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+      "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
     }
   ],
-  "sources_empty": [],
+  "sources_empty": [
+    "中文东帝汶政经快讯"
+  ],
   "curated_count": 5,
   "ai_enabled": true,
   "ai_processed_this_run": 1,

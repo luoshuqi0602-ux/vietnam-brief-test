@@ -1,5 +1,5 @@
 # 马来西亚国别动态每日简报 (2026-12-06)
-> 更新时间：2026-12-06 20:41 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 1 条）
+> 更新时间：2026-12-06 20:59 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 1 条）
 
 ## 1. 政治：党政会议、政策、法治与治理（5 条）
 
@@ -29,17 +29,17 @@
    - 马来西亚总理兼财长安瓦尔表示，马来西亚是全球唯一一个将汽油价格降至1.99林吉特/升的国家，政府每年需承担至少400亿林吉特的补贴成本。
    - 来源：Sinar Daily（12-06 07:34） | 情绪：偏多 | 主体：Anwar Ibrahim / Budi Madani RON95 / RM1.99 per litre | [原文](https://www.msn.com/en-my/news/other/no-country-dares-to-offer-petrol-at-malaysia-s-low-price-anwar/ar-AA2iXD15)
 
-2. **马来西亚寻求替代投资者应对美国AI芯片出口限制**
+2. **马来西亚经济需重新思考增长模式**
+   - 马来西亚面临K型经济风险，不同社会阶层经济状况差异巨大，需重新审视经济增长模式。
+   - 来源：The Vibes（12-06 12:30） | 情绪：中性 | 主体：马来西亚 | [原文](https://www.thevibes.com/articles/uncategorized/130392/beyond-the-5-per-cent-why-malaysia-must-rethink-economic-growth)
+
+3. **马来西亚寻求替代投资者应对美国AI芯片出口限制**
    - 马来西亚经济部长表示，美国可能对先进半导体芯片实施更严格的出口限制，马来西亚将寻求多元化投资来源，以保护国家经济利益。
    - 来源：The Vibes（12-06 12:28） | 情绪：中性 | 主体：马来西亚 / 美国 / 马来西亚经济部长 | [原文](https://www.thevibes.com/articles/news/130418/malaysia-seeks-alternative-investors-as-us-weighs-ai-chip-export-curbs)
 
-3. **马来西亚与新加坡同意JS-SEZ总体规划最终草案**
+4. **马来西亚与新加坡同意JS-SEZ总体规划最终草案**
    - 马来西亚与新加坡就柔佛—新加坡经济特区总体规划最终草案达成一致。
    - 来源：FMT Business（12-06 12:02） | 情绪：中性 | 主体：JS-SEZ / 马来西亚 / 新加坡 | [原文](https://news.google.com/rss/articles/CBMivwFBVV95cUxQQTRUWjFCSEozMHd2Yk1RT1ZnRm1yNTFpWDBVUmMzdXNyNE9FbW04V21UWmdlTTlFRTVoS0hUMFcySzJPdW5NYzZyN21tZ0V2NHJwQUYyUEZuM2lpQnlQZExibmh5S0N0OVlWLUg2dU1GUUtzZ2ZienN4RE5FSDctMXZ0QXZOWW42cFZiQnJBSkVoUU96bWVYVGtaODVqSDdaMzdnNkh1MXhUNDZHZmN4VXUxNmF6cHZ6TjhydXV6bw?oc=5)
-
-4. **美国通胀居高不下，美联储可能加息**
-   - 美国通胀持续高位，市场预期美联储将在下周再次加息以应对通胀。
-   - 来源：Malay Mail 财经（12-06 10:23） | 情绪：中性 | 主体：US Federal Reserve | [原文](https://www.malaymail.com/news/money/2026/12/06/us-inflation-stays-stubbornly-high-so-fed-is-tipped-to-raise-rates-next-week/246157)
 
 5. **梅赛德斯与工会达成成本削减协议**
    - 梅赛德斯与德国工会达成协议，员工每周额外工作2.5小时，放弃部分奖金，以避免德国工厂关闭。
@@ -51,13 +51,13 @@
 
 ## 3. 文化：文旅、文艺、非遗与体育（2 条）
 
-1. **米里石油博物馆将升级，预计2030年前完工**
+1. **雪兰莪州官方认可传统嘉文琴音乐为文化遗产**
+   - 雪兰莪州正式将传统嘉文琴音乐和表演艺术列为文化遗产，标志着该州文化身份的新发展。
+   - 来源：马新社 Bernama（英文）（12-06 20:57） | 情绪：偏多 | 主体：雪兰莪州 / 嘉文琴音乐 / Selangor Malay Customs and Heritage Corporation (PADAT) | [原文](http://www.bernama.com/en/news.php?id=2644614)
+
+2. **米里石油博物馆将升级，预计2030年前完工**
    - 米里石油博物馆将进行结构和展览空间升级，预计2030年前完工，旨在提升历史旅游产品的吸引力。
    - 来源：马新社 Bernama（英文）（12-06 20:30） | 情绪：偏多 | 主体：Miri Petroleum Museum / 13th Malaysia Plan / Sarawak Museum Department | [原文](http://www.bernama.com/en/news.php?id=2644610)
-
-2. **马来西亚需更多保护海上沉船遗产**
-   - 马来西亚需采取更多措施保护其海上沉船文化遗产。
-   - 来源：Newswav（12-06 08:22） | 情绪：中性 | [原文](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV3lSckhjdEFGT2pGYXdzTkxnekhZampsSmwtV014VjNZRjVvSHFGWjdrM0xuWXJwbmdvOWNiNTZYcjVoWVB3MDBCN0tlcGdHNEtWdkNoVDVrQzJ4R3FGRGp0R2V5QU1pU0h0dEJPSzFQN1hYNWx5Y3JleU9YdlNwUjJoV0xyS21BY1F3NjdoUmNGWXBwaXdtTFpqUXJFRU9rTE5rOTVwT0N6UQ?oc=5)
 
 ## 4. 社会：教育、医疗、民生与公共安全（3 条）
 

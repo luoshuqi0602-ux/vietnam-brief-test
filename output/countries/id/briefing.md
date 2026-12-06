@@ -1,5 +1,5 @@
 # 印尼国别动态每日简报 (2026-12-06)
-> 更新时间：2026-12-06 20:40 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 3 条）
+> 更新时间：2026-12-06 20:58 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 3 条）
 
 ## 1. 政治：党政会议、政策、法治与治理（5 条）
 
@@ -11,13 +11,13 @@
    - 印尼总统普拉博沃表示将继续完善政策以适应当前时代。
    - 来源：Antara News EN（12-06 18:55） | 情绪：偏多 | 主体：普拉博沃 / 印尼政府 | [原文](https://news.google.com/rss/articles/CBMipAFBVV95cUxQRW1FRDUzVW5xZTZ0VGJHZXRTVHhPRDFZNGFUQkxWSTVtWmtBUHZCOU9OTUVoc0NTd1RaRGc0eGZfQkdwWWJ5YlN5VF9NUWV6MW91LU10OFhLRm9sTThqUGl3Y1o1ci1ENjU1ZU5MY1RQczZJVXpoTWNoZktJOElQaDJ3dFdVM2EtZDNhVERPS1FkamVKbWEwbGxGQTZGcmNlTnJNRtIBqgFBVV95cUxOR1JlSFFNSjlLY0tkOTd6eElVRnlaWUJaS0cxeGlVemZHcm5kWTJvUmVqaldoc2N3Yjk5NzRrNExjcFJEVFRkMHFhZVpmM3ljTVZvQ25KOE53SjA3Zkc0VV9acFdPckk4LWJRU29tUWR2YW50dEpMalB5TmpKWGdtamh5djN1aG1pWFo3UDRPSTZHSEhUdW8xSlBBOGgxUWduUXM0TFU2RkJjUQ?oc=5)
 
-3. **普拉博沃誓言加强司法系统反贪**
+3. **普拉博沃计划设立新机构以遏制采购漏洞**
+   - 印尼总统普拉博沃计划设立一个新机构来遏制采购漏洞。
+   - 来源：Antara News EN（12-06 18:17） | 情绪：中性 | 主体：普拉博沃·苏比安托 | [原文](https://news.google.com/rss/articles/CBMimwFBVV95cUxQQXpkbnBQT0JiYk1GaVlmT1hUb0RuVFpKcXl6QkFDeE02TDV5MzhqWjJWQUE1dXFfOU9IalQyLV93Z3ppZzN6d3R2MDVLMmpzSENBRi0xczZDOG5TajM2SHBCU1JnQVl0Q2w5UGpVb19NVUk3ZGxMT0lncmlNa09pYU1XQWlRcXN2YWtTT2ZNWE0zQVZ2VFJyamtvd9IBmwFBVV95cUxQQXpkbnBQT0JiYk1GaVlmT1hUb0RuVFpKcXl6QkFDeE02TDV5MzhqWjJWQUE1dXFfOU9IalQyLV93Z3ppZzN6d3R2MDVLMmpzSENBRi0xczZDOG5TajM2SHBCU1JnQVl0Q2w5UGpVb19NVUk3ZGxMT0lncmlNa09pYU1XQWlRcXN2YWtTT2ZNWE0zQVZ2VFJyamtvdw?oc=5)
+
+4. **普拉博沃誓言加强司法系统反贪**
    - 印尼总统普拉博沃表示将加强司法系统，作为反腐败斗争的一部分。
    - 来源：Antara News EN（12-06 16:42） | 情绪：偏多 | 主体：普拉博沃 / 印尼 / 反贪 | [原文](https://news.google.com/rss/articles/CBMipAFBVV95cUxOQ1lRWW41SzdYNlVhV1pZeDhycUwyTkZMeVRMbFFCMTd0LVI2Q3AzYzliUlJBZU9Pa0lSOWpZUEhldXJ0bmtma241UW1SSkRBNk1HaDlGWDNqMkNUR1drZHRpQWRFRjhfblRyay1pM3l1TmlhMDRfTmIzY2VubFdyWkdHc2lDTXd4U2s3aE8taFRPY2ltYVBqU2JGakZUUHA1dUZHMNIBqgFBVV95cUxOZDB4b2NYVE5CXzI0NWowSWJqc1RCZmt5UU1GUFJhUjV0UmRieEVQUjg0Zmx5V0lSaXhoczJQSWM1VWVqLS04MFlFRExMcmFPbmcwbmxHU0ROdTdMb2ExdEtpOVR6RER6NjdEb2hBQzd0Wm9uYVp5MjV2NUdiYXpEMFNnZ3FHaFdkNTUzNU01dEJsRDZsS0tpTHRiQzM5bUYyMHR2dmNvWnRMQQ?oc=5)
-
-4. **印尼总统普拉博沃：腐败泛滥将导致国家崩溃**
-   - 印尼总统普拉博沃表示，如果腐败泛滥，国家将面临崩溃，因为腐败会引发政治、社会和经济不公。
-   - 来源：CNBC Indonesia 政经（12-06 15:23） | 情绪：偏空 | 主体：普拉博沃 / 腐败 / 国家 | [原文](https://www.cnbcindonesia.com/news/20261206141925-4-791479/prabowo-kalau-korupsi-merajalela-negara-pasti-hancur)
 
 5. **印尼选举委员会加强2029选举政党数据更新**
    - 印尼选举委员会加强政党数据更新，以确保2029年选举的透明度和公正性。

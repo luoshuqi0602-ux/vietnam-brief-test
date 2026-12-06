@@ -1,5 +1,5 @@
 # 柬埔寨国别动态每日简报 (2026-12-06)
-> 更新时间：2026-12-06 20:42 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 14 条（高冲击候选 0 条）
+> 更新时间：2026-12-06 20:59 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 17 条（高冲击候选 0 条）
 
 ## 2. 经济：发展、产业、财税、金融与贸易（5 条）
 
@@ -23,7 +23,7 @@
    - 柬埔寨政府决定从2027年起要求所有教师必须有学士学位，逐步淘汰合同教师。
    - 来源：Khmer Times（12-06 13:33） | 情绪：中性 | 主体：柬埔寨政府 / 教师 / 学士学位 | [原文](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNR0Z0SjJ0MUNBcktGZ2JfbWUxMEdzdllBaGg1amVta1RzM2lQVnh3dldjY2tVUkl0S2VHQ1EwRVJyeXRmYllaWDlLVVM0N2V6TmUtRWhMYVMyMENCMzF0eXJFTGpkeElmS2x3QjRnOHRzNlZvbmlabTdnYndPWnlzcW9JbC1pU1RNUElfVFRjMkpRNmF3bXNfTF9JemZkaFpXY3JSd1h0YmxBcE5kT2tpOGo3X2dmajBYVHpfZW4zcmRYelFZekxZSERxemJSbWhOZlE?oc=5)
 
-## 3. 文化：文旅、文艺、非遗与体育（2 条）
+## 3. 文化：文旅、文艺、非遗与体育（4 条）
 
 1. **柬埔寨庆祝“高棉传统婚礼”申遗成功**
    - 柬埔寨举行盛大活动庆祝高棉传统婚礼成功申遗
@@ -33,9 +33,21 @@
    - 柬埔寨推出夜游吴哥活动，以吸引更多游客。
    - 来源：中国新闻网（12-06 07:21） | 情绪：偏多 | 主体：柬埔寨 / 吴哥 | [原文](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrcXppTVlGWWg3Y1FRU244SVluUG9pLVlvR1NnVFctdXV1X1BkWlRVMmVvOFotNWZPb0V2Qk54bDlpS1JlLXN5cGNPMklEazBVblpWZGRlY2JyaGVnd2pJSW1zU1N1LUJF?oc=5)
 
-## 4. 社会：教育、医疗、民生与公共安全（1 条）
+3. **新一代创意人才助力金边文化地图绘制**
+   - 柬埔寨新一代创意人才正在推动金边成为地区文化中心。
+   - 来源：Kiripost（12-06 14:30） | 情绪：偏多 | 主体：新一代创意人才 / 金边 / 文化 | [原文](https://news.google.com/rss/articles/CBMirwFBVV95cUxPNFlXX1hweVhCWFZnVFNxUXl2X0FxOG42UUQ4RWpqdkVmYmhIdG5VNlJzSkRpZnJ0QWEwX3pELThxd0VFQmpMT0p0WnZJN1dJbTY2cTB4Z2VwWm9Nd2VpWFNRSTNwUUtKNnhGdGl6OFZ6Q2hSMnp5ZkhOOHI2VnBNbFBmLTh5c290MjZwdFE3anBMMFNIOHZ6YmtVVXJQU1hNOFZKOGpVclJWT09sdjJv?oc=5)
 
-1. **教育部与大学合作提升学生参与柬埔寨贸易展**
+4. **印度在柬展示商业与文化多样性**
+   - 印度在柬埔寨展示商业机会和文化多样性。
+   - 来源：Khmer Times（12-06 12:03） | 情绪：偏多 | 主体：印度 / 柬埔寨 / 商业机会 | [原文](https://news.google.com/rss/articles/CBMirgFBVV95cUxPa3BPMWJVMTQtbDRGb2p3U0YzNDdKbDBkM2xaMDd4eDV0dWt3NFB4d0NPbzRMa2hCV2xCZm5vYVlYRXRMNkxrMzNXZ0FZMzR0SVl6b0hCM3F5YkxFNGVfRW1FSUcwa3g5TVNmaWtmLS01M2pjU0FOUXVLaFBCNW0wdVhkby1oMEtONXdTUmxtNDFldEhUSEJJTkRhQ1JmXzJOaEtPbXVJdEFQZTFKdFE?oc=5)
+
+## 4. 社会：教育、医疗、民生与公共安全（2 条）
+
+1. **柬埔寨启动和平博物馆，纪念战争破坏与地雷风险**
+   - 柬埔寨在暹粒省普拉塞巴孔区启动一座地雷形状的和平博物馆，旨在纪念战争破坏并提醒民众地雷和未爆弹药的风险。
+   - 来源：The Star（12-06 06:46） | 情绪：中性 | 主体：柬埔寨 / 暹粒省 / 普拉塞巴孔区 | [原文](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/06/cambodia-opens-the-peace-museum-highlighting-uxo-risks)
+
+2. **教育部与大学合作提升学生参与柬埔寨贸易展**
    - 教育部与大学合作，提升学生参与柬埔寨贸易展的积极性。
    - 来源：Khmer Times（12-06 07:04） | 情绪：偏多 | 主体：教育部 / 大学 / 柬埔寨贸易展 | [原文](https://news.google.com/rss/articles/CBMiugFBVV95cUxNelBmR1BjTnRHSE9vdHFCdm1FQ2t0OGNKOGpWeng3dXFTS1FoclJQMmJDLUZIZHg4YUpCUFNtZU1Nems3d2pGQkN1dC15UFdvVllqd0htSEM2ZkRmeXg0c0hhdGhRZExmc0wwdWVVb1RQd3N4eFdWNlhnNlZYUzBkWUx5ZVJBUkk1VDFpMlNxb1lrRC1wNUY2YUZLN0hpTEJ3OFdOa0FMRmR6S29FMWVpWXBrc0I5SXcxTGc?oc=5)
 
