@@ -3,15 +3,26 @@
   "country_zh": "东帝汶",
   "level": "degraded",
   "level_label": "⚠️ 部分异常",
-  "message": "今日暂无符合条件的新增事件",
-  "checked_at": "2026-12-06T02:39:34+08:00",
+  "message": "3 个信源抓取失败（东帝汶外交防务与社会生态动态、东帝汶政府官方门户、中文东帝汶政经快讯）",
+  "checked_at": "2026-12-06T16:19:01+08:00",
   "sources_total": 13,
-  "sources_failed": [],
-  "sources_empty": [
-    "中文东帝汶政经快讯"
+  "sources_failed": [
+    {
+      "name": "东帝汶外交防务与社会生态动态",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "name": "东帝汶政府官方门户",
+      "error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "name": "中文东帝汶政经快讯",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    }
   ],
-  "curated_count": 0,
+  "sources_empty": [],
+  "curated_count": 5,
   "ai_enabled": true,
-  "ai_processed_this_run": 1,
+  "ai_processed_this_run": 11,
   "fx_ok": true
 }

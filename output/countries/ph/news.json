@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T02:43:04.572617+08:00",
+  "generated_at": "2026-12-06T16:20:54.973949+08:00",
   "country": {
     "code": "ph",
     "flag": "🇵🇭",
@@ -58,7 +58,7 @@
       "id": "gnews_zh_finance",
       "name": "中文菲律宾政经快讯",
       "lang": "zh",
-      "count": 16,
+      "count": 12,
       "error": null
     },
     {
@@ -72,133 +72,1039 @@
       "id": "gnews_en_intl",
       "name": "国际外媒菲律宾政经",
       "lang": "en",
-      "count": 1,
+      "count": 3,
       "error": null
     },
     {
       "id": "bing_policy",
       "name": "央行与财税立法（Bing）",
       "lang": "en",
-      "count": 8,
+      "count": 9,
       "error": null
     },
     {
       "id": "bing_macro",
       "name": "宏观、通胀与比索（Bing）",
       "lang": "en",
-      "count": 7,
+      "count": 9,
       "error": null
     },
     {
       "id": "bing_politics",
       "name": "政局与治理博弈（Bing）",
       "lang": "en",
-      "count": 11,
+      "count": 9,
       "error": null
     },
     {
       "id": "gnews_en_trade",
       "name": "菲外贸、侨汇与FDI",
       "lang": "en",
-      "count": 3,
-      "error": null
+      "count": 0,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "id": "gnews_en_policy",
       "name": "菲央行与政策线索",
       "lang": "en",
-      "count": 9,
-      "error": null
+      "count": 0,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "id": "gnews_en_country_7dim",
       "name": "菲律宾外交防务与社会生态动态",
       "lang": "en",
-      "count": 12,
+      "count": 13,
       "error": null
     },
     {
       "id": "bing_official",
       "name": "菲律宾官方机构（BSP/财政部/PSE/SEC/PSA）",
       "lang": "en",
-      "count": 6,
+      "count": 9,
       "error": null
     },
     {
       "id": "gnews_en_politics",
       "name": "菲律宾政局与治理观察",
       "lang": "en",
-      "count": 16,
+      "count": 13,
       "error": null
     },
     {
       "id": "gnews_en_credit",
       "name": "菲银行与财团信用",
       "lang": "en",
-      "count": 8,
+      "count": 9,
       "error": null
     },
     {
       "id": "bing_credit",
       "name": "银行与财团信用（Bing）",
       "lang": "en",
-      "count": 8,
+      "count": 9,
       "error": null
     }
   ],
   "fx": {
     "snap_date": "2026-12-06",
-    "as_of": "2026-12-05 00:02 UTC",
+    "as_of": "2026-12-06 00:02 UTC",
     "source": "OpenER",
     "currency": "PHP",
     "items": [
       {
         "snap_date": "2026-12-06",
         "source": "OpenER",
-        "as_of": "2026-12-05 00:02 UTC",
+        "as_of": "2026-12-06 00:02 UTC",
         "code": "USD",
-        "buy": 64.086106,
-        "transfer": 64.086106,
-        "sell": 64.086106,
-        "chg_pct": 0.0
+        "buy": 64.098955,
+        "transfer": 64.098955,
+        "sell": 64.098955,
+        "chg_pct": 0.020049587659457378
       },
       {
         "snap_date": "2026-12-06",
         "source": "OpenER",
-        "as_of": "2026-12-05 00:02 UTC",
+        "as_of": "2026-12-06 00:02 UTC",
         "code": "CNY",
-        "buy": 9.592824,
-        "transfer": 9.592824,
-        "sell": 9.592824,
-        "chg_pct": 0.0
+        "buy": 9.58715,
+        "transfer": 9.58715,
+        "sell": 9.58715,
+        "chg_pct": -0.05914838008078586
       },
       {
         "snap_date": "2026-12-06",
         "source": "OpenER",
-        "as_of": "2026-12-05 00:02 UTC",
+        "as_of": "2026-12-06 00:02 UTC",
         "code": "EUR",
-        "buy": 69.372048,
-        "transfer": 69.372048,
-        "sell": 69.372048,
-        "chg_pct": 0.0
+        "buy": 69.382352,
+        "transfer": 69.382352,
+        "sell": 69.382352,
+        "chg_pct": 0.014853244638230609
       },
       {
         "snap_date": "2026-12-06",
         "source": "OpenER",
-        "as_of": "2026-12-05 00:02 UTC",
+        "as_of": "2026-12-06 00:02 UTC",
         "code": "JPY",
-        "buy": 0.398719,
-        "transfer": 0.398719,
-        "sell": 0.398719,
-        "chg_pct": 0.0
+        "buy": 0.398774,
+        "transfer": 0.398774,
+        "sell": 0.398774,
+        "chg_pct": 0.013794175848160548
       }
     ]
   },
-  "curated_count": 13,
-  "high_shocks": 0,
-  "archive_count": 151,
+  "curated_count": 24,
+  "high_shocks": 1,
+  "archive_count": 195,
   "pdf": "briefing_latest.pdf",
   "articles": [
+    {
+      "id": "57455b632d806203",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORHZkZGJpRW1hRGlzVUJHVGtYb3JLMmFrbUpEMVphOVVGQ00zTXNMZ1lKU1R4aDBITElveGVVa1BkMVFUN2xQcW9JanFveXhuQlhSZ0ZnTFZMaFVPX3FTU0hoVEJxMTluSW9PeHdHRWx0dUJTLU14dHB5eElPdXZhcDJPNERiLUxaVVdhcTliZDh5aE0zRmxGc1FJOGdDanZVanZCaG9zeExGZFJYLVJYaGpZcXJhMTctWWtGMG53?oc=5",
+      "source_id": "gnews_en_intl",
+      "source_name": "Reuters",
+      "lang": "en",
+      "raw_title": "China fires water cannon at Philippine vessel in South China Sea",
+      "raw_summary": "",
+      "image_url": "https://www.bing.com/th?id=ONUT.OnNXHWgfjHKtv0lyx-3kCw&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-06T03:22:53+00:00",
+      "fetched_at": "2026-12-06T08:11:06.913910+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "diplomacy",
+      "title": "中国在南海向菲律宾船只喷水",
+      "summary": "中国在南海向菲律宾船只喷水，引发紧张局势。",
+      "importance": 4,
+      "tags_json": "[\"China\", \"Philippines\"]",
+      "shock_level": "high",
+      "sentiment": "negative",
+      "sentiment_score": 0.5,
+      "policy_flag": true,
+      "entities_json": "[\"China\", \"Philippines\"]",
+      "first_shown_date": null,
+      "body_text": "China’s coast guard says it has fired water cannon at a Philippine vessel for approaching a Chinese research ship in the disputed South China Sea, a move Manila condemned as “dangerous and coercive”.\n\nDespite warnings, the Philippine vessel had approached the ship, the Tan Suo Er Hao, endangering the safety of its operations, the China Coast Guard said in a statement on Saturday.\n\nManila said the Chinese research ship was operating illegally inside its maritime zone for nine days.\n\nIn a statement, the Philippines’ South China Sea task force said the Chinese coast guard vessel repeatedly crossed the bow of the Philippine coast guard vessel Teresa Magbanua, leading to a serious collision risk and endangering Philippine personnel. No crew were hurt, Manila’s coast guard said.\n\nCoast guard vessels from China and the Philippines frequently clash near disputed shoals and reefs in long-simmering tension over the vital trade waterway.\n\nThe Chinese vessel was engaged in marine surveys east of the Pratas Islands, according to the Chinese statement\n\nLast week, the Philippine coast guard challenged the same Chinese ship, deploying an aircraft and a vessel\n\nLee Lipton, the US ambassador to the Philippines, condemned China’s actions on Sunday, calling them “irresponsible and dangerous”.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "https://7news.com.au/news/world/china-fires-water-cannon-at-filipino-vessel-in-south-china-sea-c-23259133",
+      "body_zh": "中国海警表示，因菲律宾船只靠近中国研究船，中国海警使用了水炮，马尼拉对此表示谴责，称这是“危险且具有胁迫性”的行为。\n\n尽管中国海警发出警告，菲律宾船只仍靠近了中国船只“潭索二号”，威胁到了其作业安全，中国海警在周六的声明中表示。\n\n马尼拉表示，中国研究船在其领海内非法作业长达九天。\n\n菲律宾南中国海事务工作组在声明中表示，中国海警船只反复穿越菲律宾海警船只特蕾莎·马班瓦号的船首，导致严重相撞风险，危及菲律宾人员安全。菲律宾海警表示，没有船员受伤。\n\n中国和菲律宾的海警船只经常在长期存在的贸易水道争议海域附近的礁石和暗礁附近发生冲突。\n\n根据中国海警的声明，中国船只正在普天群岛东侧进行海洋调查。\n\n上周，菲律宾海岸警卫队向同一艘中国船只发出挑战，部署了一架飞机和一艘船只\n\n美国驻菲律宾大使李·利普顿在周日谴责了中国的行动，称其为‘不负责任且危险’。",
+      "tags": [
+        "China",
+        "Philippines"
+      ],
+      "entities": [
+        "China",
+        "Philippines"
+      ],
+      "detail_points": [
+        "中国海岸警卫队用水炮驱赶菲律宾船只，菲律宾谴责此举为“危险且胁迫性”的行为。",
+        "菲律宾船只接近中国研究船，中国称其非法操作。",
+        "中国和菲律宾海岸警卫队在争议海域频繁发生冲突。",
+        "美国驻菲律宾大使谴责中国的行为，称其“不负责任且危险”。"
+      ],
+      "direct_url": "https://7news.com.au/news/world/china-fires-water-cannon-at-filipino-vessel-in-south-china-sea-c-23259133",
+      "related_sources": [
+        {
+          "source_name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORHZkZGJpRW1hRGlzVUJHVGtYb3JLMmFrbUpEMVphOVVGQ00zTXNMZ1lKU1R4aDBITElveGVVa1BkMVFUN2xQcW9JanFveXhuQlhSZ0ZnTFZMaFVPX3FTU0hoVEJxMTluSW9PeHdHRWx0dUJTLU14dHB5eElPdXZhcDJPNERiLUxaVVdhcTliZDh5aE0zRmxGc1FJOGdDanZVanZCaG9zeExGZFJYLVJYaGpZcXJhMTctWWtGMG53?oc=5"
+        },
+        {
+          "source_name": "The Defense Post",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMjhsWWRpWndWalE2MFdoZ0FVdTNEclFuV2VsTzJmcFJJaGFVdWxwSEdiOFFpNlZ0czVKc3hRb0k5dW5HUDB1dGJkb0RsSGd1MmFkVXlqSFhSSi15VXhKX2FsN2JuQk5Dd1FSTEF4MG1yV3M1Yld3RDl3ZlNkZXZLb1BEWUEyajRJT0dQYVl6bU9OVkRKOGtkVElUZTNmM0nSAZ8BQVVfeXFMTjI4bFlkaVp3VmpRNjBXaGdBVXUzRHJRbldlbE8yZnBSSWhhVXVscEhHYjhRaTZWdHM1SnN4UW9JOXVuR1AwdXRiZG9EbEhndTJhZFV5akhYUkoteVV4Sl9hbDdibkJOQ3dRUkxBeDBtcldzNWJXd0Q5d2ZTZGV2S29QRFlBMmo0SU9HUGFZem1PTlZESjhrZFRJVGUzZjNJ?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "merged_ids": [
+        "57455b632d806203",
+        "2ac5cf169f37cf5e"
+      ],
+      "local_image": "images/57455b632d806203.jpg"
+    },
+    {
+      "id": "adf5dc992e069d52",
+      "url": "https://business.inquirer.net/624690/can-the-philippines-become-asias-retirement-haven",
+      "source_id": "inquirer_biz",
+      "source_name": "Inquirer Business",
+      "lang": "en",
+      "raw_title": "Can the Philippines become Asia’s retirement haven?",
+      "raw_summary": "The Philippines has long been recognized for its natural beauty, warm hospitality, and affordable cost of living. Yet one of its most promising economic opportunities remains largely untapped: becoming a preferred retirement destination for foreigners. The potential is supported by international recognition. The Philippines was named Best Retirement Destination in Asia at the 2025 TripZilla",
+      "image_url": "https://business.inquirer.net/files/2026/12/1344743.jpeg",
+      "published_at": "2026-12-06T15:36:05+00:00",
+      "fetched_at": "2026-12-06T08:11:06.913910+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "society",
+      "title": "菲律宾能否成为亚洲退休胜地？",
+      "summary": "菲律宾凭借自然美景、热情好客和生活成本低廉，被评选为2025年亚洲最佳退休目的地。",
+      "importance": 4,
+      "tags_json": "[\"菲律宾\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.7,
+      "policy_flag": false,
+      "entities_json": "[\"菲律宾\"]",
+      "first_shown_date": null,
+      "body_text": "The Philippines has long been recognized for its natural beauty, warm hospitality, and affordable cost of living.\n\nYet one of its most promising economic opportunities remains largely untapped: becoming a preferred retirement destination for foreigners.\n\nThe potential is supported by international recognition. The Philippines was named Best Retirement Destination in Asia at the 2025 TripZilla Excellence Awards and ranked No. 1 worldwide in Expatriate Group’s 2026 Retirement Abroad Index, which evaluated 20 countries based on factors including healthcare, cost of living, visa accessibility, and expatriate integration.\n\nThese distinctions suggest that the Philippines already possesses many qualities international retirees seek. The opportunity now is to translate these advantages into real estate investment.\n\nPortugal offers a compelling example of how residency incentives can stimulate real estate investment.\n\nIntroduced in 2012, Portugal’s Golden Visa program provided qualifying foreign investors with a pathway to residency, with property investment among its original options. The program attracted substantial foreign capital and helped position Portugal as an attractive destination for international investors and retirees.\n\nThe Philippines already has a comparable opportunity through the Special Resident Retiree’s Visa (SRRV), administered by the Philippine Retirement Authority.\n\nThe SRRV allows qualified foreign nationals to reside in the Philippines indefinitely, with multiple-entry privileges. Under applicable rules, eligible retirees may also convert their visa deposits into qualifying residential property investments.\n\nThe Philippines possesses several advantages that make it attractive to international retirees.\n\nIts tropical climate offers an appealing alternative to colder winters. English is widely spoken, simplifying everyday communication and access to services.\n\nThe country also has established private hospitals, English-speaking healthcare professionals, and a substantial workforce of nurses and caregivers. Housing, personal assistance, and certain healthcare services are relatively affordable compared with developed countries.\n\nThese advantages become more compelling when combined with the country’s beaches, coastal communities, and recreational destinations.\n\nOne immediate opportunity may already exist within the country’s inventory of completed but unsold condominium units.\n\nThe Philippine property industry has previously adapted residential inventory to changing market conditions. Some condominium developments were repositioned as serviced apartments or condotels, combining private residential units with hospitality services.\n\nA similar approach could be explored for the retirement market.\n\nRather than converting entire buildings, developers could designate selected floors or blocks of suitable condominium developments as active seniors residences.\n\nThese would remain independently occupied residential units but offer services specifically designed for older\n\nresidents, including healthcare coordination, wellness checks, housekeeping, meal arrangements, transportation, recreational activities, and access to caregivers when n",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "https://business.inquirer.net/624690/can-the-philippines-become-asias-retirement-haven",
+      "body_zh": "菲律宾长期以来因其自然美景、热情好客以及低廉的生活成本而闻名。”，“然而，其最具前景的经济机会之一仍未得到充分利用：成为外国退休人士的首选目的地。”，“国际认可支持这一潜力。菲律宾在2025年TripZilla卓越奖中被评为亚洲最佳退休目的地，并在Expatriate Group 2026年海外退休指数中排名第一，该指数评估了20个国家的健康医疗、生活成本、签证便利性和外籍人士融入情况。”，“这些荣誉表明，菲律宾已经具备了国际退休人士所寻求的许多品质。现在的机会是将这些优势转化为房地产投资。”，“葡萄牙提供了一个如何通过居住权激励措施刺激房地产投资的成功案例。”，“该计划于2012年推出，葡萄牙的黄金签证计划为符合条件的外国投资者提供了一条获得居住权的途径，其中房地产投资是最初选项之一。该计划吸引了大量外国资本，并帮助葡萄牙成为国际投资者和退休人士的有吸引力的目的地。”]}\n\n游戏代入，无需调整。以上翻译忠实原文，保留了所有关键信息。如果需要进一步调整或有其他要求，请告知。{\n\n菲律宾已经通过特别居民退休签证（SRRV）拥有类似的机遇，该签证由菲律宾退休局管理。\n\nSRRV 允许符合条件的外国公民无限期地居住在菲律宾，并享有多次入境特权。根据相关规定，符合条件的退休人员还可以将其签证存款转换为合格的住宅投资。\n\n菲律宾拥有多个优势，使其对国际退休人员具有吸引力。\n\n其热带气候为寒冷的冬季提供了诱人的替代选择。英语在菲律宾广泛使用，简化了日常沟通和对服务的访问。\n\n该国还拥有成熟的私立医院、说英语的医疗专业人员以及大量的护士和护理人员。与发达国家相比，住房、个人辅助服务和某些医疗服务相对负担得起。\n\n当这些优势与该国的海滩、沿海社区和休闲目的地结合时，其吸引力更为显著。",
+      "tags": [
+        "菲律宾"
+      ],
+      "entities": [
+        "菲律宾"
+      ],
+      "detail_points": [
+        "菲律宾被评选为亚洲最佳退休目的地，全球最佳退休地之一。",
+        "菲律宾具备吸引国际退休人员的条件，包括气候、语言、医疗和成本优势。",
+        "葡萄牙通过黄金签证计划成功吸引外国投资，菲律宾可借鉴类似模式。",
+        "菲律宾通过SRRV签证计划吸引外国退休人员长期居住。"
+      ],
+      "direct_url": "https://business.inquirer.net/624690/can-the-philippines-become-asias-retirement-haven",
+      "related_sources": [
+        {
+          "source_name": "Inquirer Business",
+          "url": "https://business.inquirer.net/624690/can-the-philippines-become-asias-retirement-haven"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "adf5dc992e069d52"
+      ],
+      "local_image": "images/adf5dc992e069d52.jpg"
+    },
+    {
+      "id": "e432d8e60a6178e1",
+      "url": "https://business.inquirer.net/624668/whos-betting-big-on-philippine-real-estate",
+      "source_id": "inquirer_biz",
+      "source_name": "Inquirer Business",
+      "lang": "en",
+      "raw_title": "Who’s betting big on Philippine real estate?",
+      "raw_summary": "The last decade has seen some of Asia’s biggest corporate names making long-term bets on the Philippine property market. The country’s economic growth, favorable demographics, strategic location and investor-friendly policies give these companies good reasons to expand their presence in the country. While interest rate pressures and global capital market volatility warrant caution, the bigger",
+      "image_url": "https://business.inquirer.net/files/2026/12/Property1339183.jpg",
+      "published_at": "2026-12-06T15:32:16+00:00",
+      "fetched_at": "2026-12-06T08:11:06.913910+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "菲律宾房地产市场吸引大量企业投资",
+      "summary": "过去十年，亚洲多家大型企业看好菲律宾房地产市场，因经济快速增长、有利的人口结构、战略位置和投资者友好政策。尽管利率压力和全球资本市场波动需谨慎，但这些企业仍计划扩大在菲业务。",
+      "importance": 4,
+      "tags_json": "[\"菲律宾房地产市场\", \"亚洲大型企业\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.6,
+      "policy_flag": true,
+      "entities_json": "[\"菲律宾房地产市场\", \"亚洲大型企业\"]",
+      "first_shown_date": null,
+      "body_text": "The last decade has seen some of Asia’s biggest corporate names making long-term bets on the Philippine property market.\n\nThe country’s economic growth, favorable demographics, strategic location and investor-friendly policies give these companies good reasons to expand their presence in the country.\n\nWhile interest rate pressures and global capital market volatility warrant caution, the bigger picture remains attractive. The opportunities available continue to encourage international firms to include the Philippines in their long-term regional strategies.\n\nHere are some international companies that have made significant investments in Philippine real estate.\n\nIn January 2022, it was reported that the Ty family-led Federal Land Inc. teamed up with Japanese property developer Nomura Real Estate Development Co. to create a P48 billion local joint venture company that aims to deliver world-class township developments in the Philippines.\n\nNomura was listed as the second largest real estate developer in Japan in terms of condominium unit turnover as of 2020 and the fifth largest in consolidated sales at the time of the report.\n\nNomura reportedly invested $324 million (about P16 billion) for a 34-percent interest in the company called Federal Land NRE Global Inc. (FNG).\n\nThis partnership began with The Seasons Residences, which Federal Land and NRE developed with Isetan Mitsukoshi Holdings Ltd. The country’s first residential project with a distinct Japanese concept, it is anchored by MITSUKOSHI BGC, the iconic Japanese department store chain’s first Philippine branch.\n\nIn 2023, FNG launched its first horizontal project, Yume at Riverpark in Cavite, and its first vertical project, The Observatory in Mandaluyong City. The projects introduced premium functionality, a unique concept involving intentional design guided by Japanese precision and thoughtfulness.\n\nAyala Corp. and Japan’s Mitsubishi Corp. share a business relationship that spans more than five decades. Since signing a partnership and cooperation agreement in 1974, the two firms have collaborated on ventures spanning industrial estates, renewable energy projects, water utilities and automotive dealerships.\n\nIn 1989, the two companies developed Laguna Technopark, a 470-hectare industrial park in Laguna province. This was followed by the development of other technohubs, including Cavite Technopark, which was launched in late 2015.\n\nIn November 2011, the conglomerate’s property arm, Ayala Land Inc. (ALI), disclosed that it teamed up with Mitsubishi on a venture to provide energy-saving solutions in the Philippines and overseas. ALI had said the project would be undertaken by Philippine Integrated Energy Solutions Inc. (Philenergy), which would be 60 percent owned by ALI and 40 percent by Mitsubishi.\n\nIn September this year, Mitsubishi announced it was investing P44.5 billion to increase its stake in Ayala Corp. The agreement covered a combination of primary and secondary shares, including a voluntary tender offer. Once completed, Mitsubishi’s economic ownership in Ayala will rise to 15 percent from 4.7 percent. Meanwhile, its voting stake will increase to 20 percent.\n\nThis would reinforce Mits",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "https://business.inquirer.net/624668/whos-betting-big-on-philippine-real-estate",
+      "body_zh": "过去十年，亚洲一些最大的企业纷纷押注菲律宾房地产市场，进行长期投资。\n\n该国的经济增长、有利的人口结构、战略位置以及对投资者友好的政策，使这些公司有充分的理由扩大在该国的业务存在。\n\n尽管利率压力和全球资本市场波动需要谨慎，但整体前景仍然具有吸引力。可供利用的机会继续鼓励国际公司将其菲律宾市场纳入长期区域战略。\n\n这里有一些在菲律宾房地产市场进行了重大投资的国际公司。\n\n2022年1月，据报道，以泰家族为首的联邦土地公司与日本房地产开发商野村不动产开发株式会社合作，创建了一家480亿菲律宾比索的本地合资企业，旨在为菲律宾提供世界级的城镇发展项目。\n\n截至2020年，野村不动产开发株式会社在公寓单位销售方面被列为日本第二大房地产开发商，而在报道时，其合并销售额排名第五。\n\n野村集团 reportedly 投资了 3.24 亿美元（约合 160 亿菲律宾比索）以获得联邦土地 NRE 全球有限公司（FNG）34% 的股份。\n\n这一合作关系始于联邦土地与 NRE 与伊势丹三越控股有限公司共同开发的四季居项目。该项目是该国首个具有日本概念的住宅项目，以伊势丹 BGC 为基石，这是日本知名百货连锁店在日本以外的第一家分店。\n\n2023 年，FNG 推出了其首个水平项目——河畔 Cavite 的 Yume 项目，以及首个垂直项目——马尼拉达蒂市的 The Observatory 项目。这些项目引入了高端功能，独特的设计理念由日本的精确和周到指导。\n\n艾雅拉公司与日本三菱公司之间的商业关系跨越了五十年。自 1974 年签署合作与合作协议以来，两家公司合作开展了工业区、可再生能源项目、水务和汽车经销商等多个项目。\n\n1989 年，两家公司共同开发了拉古纳科技园，这是一个占地 470 公顷的工业公园，位于拉古纳省。随后，又开发了其他科技园区，包括 2015 年底推出的 Cavite 科技园。\n\n2011 年 11 月，该集团的房地产部门艾雅拉土地有限公司（ALI）宣布，与三菱公司合作提供节能解决方案，不仅在菲律宾，还在海外。ALI 表示，该项目将由菲律宾综合能源解决方案有限公司（Philenergy）实施，该公司由 ALI 持有 60% 股份，三菱持有 40% 股份。",
+      "tags": [
+        "菲律宾房地产市场",
+        "亚洲大型企业"
+      ],
+      "entities": [
+        "菲律宾房地产市场",
+        "亚洲大型企业"
+      ],
+      "detail_points": [
+        "菲律宾房地产市场吸引亚洲大型企业投资，如联邦土地公司与日本开发商合作。",
+        "日本开发商Nomura投资相关万美元在菲律宾成立合资公司，开发高端住宅项目。",
+        "Ayala Corp.与日本三菱公司合作超过五十年，涉及多个领域。",
+        "菲律宾房地产市场因其经济增长、人口结构和政策优势对国际企业具有吸引力。"
+      ],
+      "direct_url": "https://business.inquirer.net/624668/whos-betting-big-on-philippine-real-estate",
+      "related_sources": [
+        {
+          "source_name": "Inquirer Business",
+          "url": "https://business.inquirer.net/624668/whos-betting-big-on-philippine-real-estate"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "e432d8e60a6178e1"
+      ],
+      "local_image": "images/e432d8e60a6178e1.webp"
+    },
+    {
+      "id": "e0741c8b31c718ba",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaVNWdW1rbUc1RkxvN1lUQjNocDRja0JPcFVKQXlsU0xhb0hSaGd2THF1VHBjTUdmaWI1RGVveG5LLUJnbVR5bmdDY3lfMVdfQkd6RUFZNl9yQUZRdjF3cjNud0Fad1ZSZG95U2F3Q3F1RlE3aktXbVlCdkdtWkdpSXJlSzVLeV9SSmdaUE94RG9PTjF1Y1lHYTdkcWg3MC1FMkRSVVgxajNyT09kY2lEdGEtNnRCZEtzelgxTUJtd1RRdk0?oc=5",
+      "source_id": "gnews_en_politics",
+      "source_name": "LinkedIn",
+      "lang": "en",
+      "raw_title": "MANILA, Philippines — Senate President Sherwin Gatchalian and Senate Majority Leader Juan Miguel Zubiri on Sunday called for a thorough investigation into the death of University of the Philippines (UP) Diliman student Nico Sebastian “Basti” Elepaño Roq",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-06T08:02:30+00:00",
+      "fetched_at": "2026-12-06T08:11:06.913910+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "society",
+      "title": "菲律宾参议院领袖呼吁调查UP学生死亡事件",
+      "summary": "菲律宾参议院领袖和参议院多数党领袖呼吁对UP学生死亡事件进行彻底调查。",
+      "importance": 4,
+      "tags_json": "[\"Nico Sebastian “Basti” Elepaño Roq\", \"University of the Philippines (UP)\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": false,
+      "entities_json": "[\"Nico Sebastian “Basti” Elepaño Roq\", \"University of the Philippines (UP)\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "Nico Sebastian “Basti” Elepaño Roq",
+        "University of the Philippines (UP)"
+      ],
+      "entities": [
+        "Nico Sebastian “Basti” Elepaño Roq",
+        "University of the Philippines (UP)"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaVNWdW1rbUc1RkxvN1lUQjNocDRja0JPcFVKQXlsU0xhb0hSaGd2THF1VHBjTUdmaWI1RGVveG5LLUJnbVR5bmdDY3lfMVdfQkd6RUFZNl9yQUZRdjF3cjNud0Fad1ZSZG95U2F3Q3F1RlE3aktXbVlCdkdtWkdpSXJlSzVLeV9SSmdaUE94RG9PTjF1Y1lHYTdkcWg3MC1FMkRSVVgxajNyT09kY2lEdGEtNnRCZEtzelgxTUJtd1RRdk0?oc=5",
+      "related_sources": [
+        {
+          "source_name": "LinkedIn",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaVNWdW1rbUc1RkxvN1lUQjNocDRja0JPcFVKQXlsU0xhb0hSaGd2THF1VHBjTUdmaWI1RGVveG5LLUJnbVR5bmdDY3lfMVdfQkd6RUFZNl9yQUZRdjF3cjNud0Fad1ZSZG95U2F3Q3F1RlE3aktXbVlCdkdtWkdpSXJlSzVLeV9SSmdaUE94RG9PTjF1Y1lHYTdkcWg3MC1FMkRSVVgxajNyT09kY2lEdGEtNnRCZEtzelgxTUJtd1RRdk0?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "e0741c8b31c718ba"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "93a740f3a87f3b04",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMUNRTTBNTmgtekNHMmlDZkJGTTgxR1RzTXlFWUZCOUx0T21iQ2ptOU1CUk5leDVtcloyd0dDbldOajYydmY3c2F2UlljUEVJUWwxOGtiRERtUldndl9tQXJHSDM4aU9GenV5T0ZzTGhwcmg1dnY1T1NSaDdQSlRXOG9Fb3ZORlBZcDFyaA?oc=5",
+      "source_id": "gnews_en_politics",
+      "source_name": "Philippine News Agency",
+      "lang": "en",
+      "raw_title": "Marcos cites NTF-ELCAC role in sustaining peace gains",
+      "raw_summary": "",
+      "image_url": "https://www.bing.com/th?id=ONUT.iderKsWV6zx9j_XNCoqc9Q&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-06T04:41:00+00:00",
+      "fetched_at": "2026-12-06T08:11:06.913910+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "politics",
+      "title": "马科斯强调NTF-ELCAC在维持和平成果中的作用",
+      "summary": "马科斯总统强调NTF-ELCAC在维持和平成果中的作用。",
+      "importance": 4,
+      "tags_json": "[\"NTF-ELCAC\", \"马科斯\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.6,
+      "policy_flag": true,
+      "entities_json": "[\"NTF-ELCAC\", \"马科斯\", \"菲律宾总统\"]",
+      "first_shown_date": null,
+      "body_text": "MANILA – President Ferdinand R. Marcos Jr. has underscored the importance of the National Task Force to End Local Communist Armed Conflict (NTF-ELCAC) in sustaining peace gains, saying its whole-of-nation approach remains vital as the country faces evolving security challenges.\n\nIn a message delivered by Special Assistant to the President Secretary Antonio Lagdameo Jr. during the task force’s eighth founding anniversary on Dec. 4, Marcos reaffirmed the government's development-driven strategy in addressing insurgency.\n\n“As our Armed Forces strengthen their capabilities for defense, sustaining peace will increasingly depend on capable local governments, responsive civilian institutions, and effective law enforcement. This is where the whole-of-nation Approach becomes even more vital,” Marcos said.\n\nThe President said Executive Order No. 70, signed in 2018, institutionalized the whole-of-nation approach by mobilizing government agencies and various sectors to address the root causes of insurgency and respond to the needs of geographically isolated, disadvantaged and conflict-affected communities.\n\nHe cited the administration's accomplishments under the NTF-ELCAC's Barangay Development Program, which developed 5,013 projects from July 2022 to December 2026, benefiting 13.09 million Filipinos.\n\nThese projects include 876.79 kilometers of farm-to-market roads, 697 classrooms, 420 health stations, 709 water supply and sanitation facilities, and 717 rural electrification projects.\n\nThe task force, in a statement Sunday, said the interventions have helped transform formerly conflict-affected communities into emerging centers of peace, economic opportunity and improved public service delivery.\n\nThe projects also aim to bring essential infrastructure and basic services to communities previously vulnerable to communist armed influence, including areas where access to roads, schools, electricity, potable water and health facilities has been limited.\n\n“When we speak of peace, we speak of the farmer who can bring his harvest to market safely; the child who can attend school without fear; and the community that can look towards the future with confidence,” Marcos said.\n\nThe President also highlighted government efforts to reintegrate former rebels and violent extremists through the Enhanced Comprehensive Local Integration Program (E-CLIP) and the Amnesty Program.\n\nHe said 19 applicants from the Communist Party of the Philippines-New People's Army-National Democratic Front have been granted amnesty.\n\nMarcos said these initiatives form part of the government's broader efforts to consolidate peace gains by addressing the socioeconomic conditions that contribute to armed conflict.\n\nHe also outlined the administration's priorities under the National Action Plan for Unity, Peace, and Development 2025–2028.\n\nThese include strengthening local institutions, expanding opportunities for the youth, sustaining reintegration assistance for former rebels and ensuring the continued delivery of development projects.\n\nThe NTF-ELCAC was established in 2018 under Executive Order No. 70 to institutionalize a whole-of-nation approach to ending local communist armed conflict and",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "https://www.pna.gov.ph/article/marcos-cites-ntf-elcac-role-in-sustaining-peace-gains",
+      "body_zh": "",
+      "tags": [
+        "NTF-ELCAC",
+        "马科斯"
+      ],
+      "entities": [
+        "NTF-ELCAC",
+        "马科斯",
+        "菲律宾总统"
+      ],
+      "detail_points": [
+        "马科斯总统强调NTF-ELCAC在维持和平成果中的作用，称其为政府发展策略的一部分。",
+        "NTF-ELCAC已实施5,013个项目，惠及13.09百万菲律宾人，包括道路、学校、健康站等基础设施。",
+        "马科斯表示，政府将通过增强地方能力、响应机构和有效执法来维持和平。",
+        "马科斯称2018年EO 70正式化了国家整体方法，以应对反叛和社区需求。"
+      ],
+      "direct_url": "https://www.pna.gov.ph/article/marcos-cites-ntf-elcac-role-in-sustaining-peace-gains",
+      "related_sources": [
+        {
+          "source_name": "Philippine News Agency",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMUNRTTBNTmgtekNHMmlDZkJGTTgxR1RzTXlFWUZCOUx0T21iQ2ptOU1CUk5leDVtcloyd0dDbldOajYydmY3c2F2UlljUEVJUWwxOGtiRERtUldndl9tQXJHSDM4aU9GenV5T0ZzTGhwcmg1dnY1T1NSaDdQSlRXOG9Fb3ZORlBZcDFyaA?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "93a740f3a87f3b04"
+      ],
+      "local_image": "images/93a740f3a87f3b04.jpg"
+    },
+    {
+      "id": "1f45acbf49c8976f",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdjhQT3NwUGtHUExKaDNSVmhrUHdXaEJuTVI0THl4cFZjQkRka2VMNnY1dlVJa0Q5LW41dFVmWDhDNWpGV2x4VXlwUDlTaXZRR1VQaUFESUFnN3g5RDFqR3E0eXhldlh5bFo0Q3BwQkhtZlI3WlhmOS01dE1lbXlBYmM0VTJSZVlSMk5NNzVOeHdadlEzdXBHRjRNeHJIV1QwNjF6bDJFbjM1cDNxWW01T2RBOS1iYW9ZbWNYUkVrZkx2MV9xdFdrUEZDeE1sTDJJaWc?oc=5",
+      "source_id": "gnews_en_politics",
+      "source_name": "Facebook",
+      "lang": "en",
+      "raw_title": "NEWS UPDATE: The Philippine National Police (PNP) recognized the professionalism and discipline shown by its personnel during the high-profile proceedings at the Senate, where Vice President Sara Duterte appeared before the impeachment court on Frid",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-06T04:11:52+00:00",
+      "fetched_at": "2026-12-06T08:11:06.913910+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "politics",
+      "title": "菲律宾警方认可杜特尔特副总统在参议院听证会上的表现",
+      "summary": "菲律宾警方认可杜特尔特副总统在参议院听证会上的表现和专业素养。",
+      "importance": 4,
+      "tags_json": "[\"菲律宾警方\", \"杜特尔特\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.7,
+      "policy_flag": true,
+      "entities_json": "[\"菲律宾警方\", \"杜特尔特\", \"菲律宾副总统\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "菲律宾警方",
+        "杜特尔特"
+      ],
+      "entities": [
+        "菲律宾警方",
+        "杜特尔特",
+        "菲律宾副总统"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdjhQT3NwUGtHUExKaDNSVmhrUHdXaEJuTVI0THl4cFZjQkRka2VMNnY1dlVJa0Q5LW41dFVmWDhDNWpGV2x4VXlwUDlTaXZRR1VQaUFESUFnN3g5RDFqR3E0eXhldlh5bFo0Q3BwQkhtZlI3WlhmOS01dE1lbXlBYmM0VTJSZVlSMk5NNzVOeHdadlEzdXBHRjRNeHJIV1QwNjF6bDJFbjM1cDNxWW01T2RBOS1iYW9ZbWNYUkVrZkx2MV9xdFdrUEZDeE1sTDJJaWc?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdjhQT3NwUGtHUExKaDNSVmhrUHdXaEJuTVI0THl4cFZjQkRka2VMNnY1dlVJa0Q5LW41dFVmWDhDNWpGV2x4VXlwUDlTaXZRR1VQaUFESUFnN3g5RDFqR3E0eXhldlh5bFo0Q3BwQkhtZlI3WlhmOS01dE1lbXlBYmM0VTJSZVlSMk5NNzVOeHdadlEzdXBHRjRNeHJIV1QwNjF6bDJFbjM1cDNxWW01T2RBOS1iYW9ZbWNYUkVrZkx2MV9xdFdrUEZDeE1sTDJJaWc?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "1f45acbf49c8976f"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "18c30b8c853f67b4",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUEFrd1BQUHpsTW5ZUDZDTElHdURzUkc1TGQ4Z1JmdThXLUdsaEE2UlJXV09xdFRpdWhZd2taQzAyT2JGNTA1cjZuRXNhTVRETHBTNlBSaG9nUE50LURlZ2MtX0M3TzZqUktoWUdEQmRXTE1kcFBfM1NmV29URWlBVVlQRUZXQmJPaDR3NUFwWVBhOFhHRXJLeThINjVqdVlUNWRuOHNHbEpuOWpYYlNoU3NfcU9tbUZlcUFOME9RYWFQeGp6aUV4UGc3UkVIQQ?oc=5",
+      "source_id": "gnews_en_politics",
+      "source_name": "The Star",
+      "lang": "en",
+      "raw_title": "Palace: Philippine VP Sara Duterte's testimony mere play for sympathy",
+      "raw_summary": "",
+      "image_url": "https://www.bing.com/th?id=ORMS.cea893e805c0ac5dbbfcee6390c3ca3e&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-06T04:06:00+00:00",
+      "fetched_at": "2026-12-06T08:11:06.913910+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "politics",
+      "title": "杜特尔特副总统的证词仅是博取同情",
+      "summary": "杜特尔特副总统的证词仅是博取同情。",
+      "importance": 4,
+      "tags_json": "[\"杜特尔特\", \"菲律宾副总统\"]",
+      "shock_level": "medium",
+      "sentiment": "negative",
+      "sentiment_score": 0.4,
+      "policy_flag": true,
+      "entities_json": "[\"杜特尔特\", \"菲律宾副总统\"]",
+      "first_shown_date": null,
+      "body_text": "Malacañang on Saturday rejected Vice President Sara Duterte’s claim that she was politically persecuted, accusing her of seeking public sympathy and discrediting the Marcos administration instead of refuting the unexplained wealth charge against her in her impeachment trial.\n\nPalace press officer Claire Castro said Duterte should have presented evidence to disprove the allegations against her rather than shift the blame to others. She said that President Marcos never interfered in the impeachment trial proceedings.\n\n“Defending one’s integrity against allegations of corruption, hidden wealth, money laundering, conflict of interest, and dealings with an alleged drug lord requires evidence or receipts to disprove them—not mere words, appeals for sympathy, efforts to discredit others, or finger-pointing,” Castro said in a video statement.\n\nShe issued the statement a day after Duterte’s lawyers rested their case before the Senate impeachment court following the Vice President’s testimony on Friday, ending five months of trial that began on July 6.\n\nDuterte disputed the House prosecution’s allegation that she and her husband had amassed at least P817 million in unexplained wealth and did not file a truthful statement of assets, liabilities and net worth (SALN). She described the charges against her as political persecution.\n\nShe also claimed that the impeachment case was filed after she left the Cabinet because President Marcos “did not want anyone in his administration who would not follow his orders.”\n\nHer impeachment and trial were meant to block her plans to run for president, Duterte said.\n\n“They are trying to eliminate me as a candidate for the 2028 elections because they need an ally” to cover up corruption in budgets passed under the Marcos administration, she said.\n\nDuterte made her statement following questions from Senator-judge Imee Marcos, one of her allies and President’s elder sister.\n\nDuterte alleged that the “political persecution” started in August 2023, when one of the members of the House mentioned in an interview with the media that an impeachment case was set to be filed against her.\n\nThe senator asked whether it seemed that her former allies, including former Speaker Martin Romualdez, were afraid that she might win in the 2028 elections.\n\nIn response, Duterte told the President’s sister: “Because, first of all—and I’m sorry, you are a Marcos—that if it’s a Marcos who is in power, he will not step down.”\n\n“Secondly, added to that is the numerous anomalies in the use of the people’s money that we’ve seen in the budget.”\n\nIf Duterte is convicted, she could be banned from ever holding any public office.\n\nOn Feb. 18, the 48-year-old lawyer and former Davao City mayor, announced that she would run for president, following in the footsteps of her father, Rodrigo Duterte, who is now being tried for crimes against humanity before the International Criminal Court (ICC) in The Hague, the Netherlands.\n\nCastro denied that Mr. Marcos was behind the case against Duterte, saying that he did not interfere in the mandate of Congress to impeach an official, respecting separation of powers.\n\n“President Marcos is focused on his work and addressin",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "https://newsinfo.inquirer.net/2352730/palace-sara-testimony-mere-play-for-sympathy",
+      "body_zh": "马拉卡南宫周六驳回了副总统莎拉·杜特尔特声称自己遭到政治迫害的说法，指责她博取公众同情，而非反驳她在弹劾审判中面临的无法解释的财富指控。\n\n皇宫发言人克莱尔·卡斯特罗表示，杜特尔特应该提供证据来反驳对她提出的指控，而不是将责任推给他人。她表示，菲律宾总统马科斯从未干预弹劾审判程序。\n\n“在腐败、隐藏财富、洗钱、利益冲突以及与所谓毒枭的交易等指控面前捍卫自己的清白，需要证据或收据来反驳这些指控——而不仅仅是言辞、博取同情、诋毁他人或指手画脚。”卡斯特罗在视频声明中说。\n\n卡斯特罗在杜特尔特的律师在参议院弹劾法庭结束案件陈述的第二天发表此声明。杜特尔特于周五完成了她的证词，结束了自7月6日开始的为期五个月的审判。\n\n杜特尔特否认众议院检察官的指控，称她和她的丈夫至少积累了8.17亿比索的无法解释的财富，并且没有提交真实资产、负债和净资产（SALN）的声明。她将这些指控描述为政治迫害。\n\n她还声称，弹劾案是在她离开内阁后才被提起的，因为“马科斯总统不想有任何不听从他命令的人在他的政府中。”\n\n杜特尔特副总统表示，弹劾和审判旨在阻止她参加2028年总统选举，因为她的对手需要一个盟友来掩盖马科斯政府通过的预算中的腐败问题。\n\n参议员-法官伊米·马科斯是她的盟友，也是总统的姐姐，她在提问后，杜特尔特做出了上述声明。\n\n杜特尔特指控“政治迫害”始于2023年8月，当时众议院的一名成员在接受媒体采访时提到，将对她提起弹劾案。\n\n参议员询问，她以前的盟友，包括前议长马丁·罗慕尔德兹，是否害怕她在2028年选举中获胜。\n\n对此，杜特尔特对总统的姐姐说：“首先，而且对不起，你是马科斯——如果马科斯掌权，他不会下台。”",
+      "tags": [
+        "杜特尔特",
+        "菲律宾副总统"
+      ],
+      "entities": [
+        "杜特尔特",
+        "菲律宾副总统"
+      ],
+      "detail_points": [
+        "杜特尔特副总统否认政治迫害指控，称其为博取同情。",
+        "杜特尔特声称马科斯政府不希望有不听命令的人，意图阻止她竞选2028年总统。",
+        "杜特尔特的律师团队在参议院弹劾法庭结束其案件，结束了为期五个月的弹劾程序。",
+        "马科斯政府否认干涉弹劾程序，称杜特尔特应提供证据而非寻求同情。"
+      ],
+      "direct_url": "https://newsinfo.inquirer.net/2352730/palace-sara-testimony-mere-play-for-sympathy",
+      "related_sources": [
+        {
+          "source_name": "The Star",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUEFrd1BQUHpsTW5ZUDZDTElHdURzUkc1TGQ4Z1JmdThXLUdsaEE2UlJXV09xdFRpdWhZd2taQzAyT2JGNTA1cjZuRXNhTVRETHBTNlBSaG9nUE50LURlZ2MtX0M3TzZqUktoWUdEQmRXTE1kcFBfM1NmV29URWlBVVlQRUZXQmJPaDR3NUFwWVBhOFhHRXJLeThINjVqdVlUNWRuOHNHbEpuOWpYYlNoU3NfcU9tbUZlcUFOME9RYWFQeGp6aUV4UGc3UkVIQQ?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "18c30b8c853f67b4"
+      ],
+      "local_image": "images/18c30b8c853f67b4.jpg"
+    },
+    {
+      "id": "2bbf9445210cd7cb",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZWExdUlxcVo1UkRFSGkzQkpPRkhwaWxZcFNfeEY3ajNjX0NDcEMtSWZEOWtNWEFSMWlZUGNTRE54bTI2YVhjcHJNWHk0LU1NZGNEQWM5ZFBSYWZZdGc0Q0tRN20yS3hYS0hqNUgyNVBOWXpWblBHT1hZeGVoc3hZb0lYY2JvZTRqYVc1czFIemMxaHpENkxMUGUzaVpHd3hOTWZJeXBKdG5feUx3SEdMOHZjVW05MTUyakFabkhOQ3NMWFlMeEFDa1VOM0ZubXhfMVlPX1hoaXMyUTdsMnc?oc=5",
+      "source_id": "gnews_en_politics",
+      "source_name": "Facebook",
+      "lang": "en",
+      "raw_title": "House prosecutor and human rights lawyer Chel Diokno lost his brother a day before questioning Vice President Sara Duterte during her impeachment trial at the Senate. Jose Ramon “Popoy” Icasiano Diokno died on December 3, 2026, according to a memor",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-06T03:56:49+00:00",
+      "fetched_at": "2026-12-06T08:11:06.913910+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "politics",
+      "title": "杜特尔特副面对弹劾，迪克诺兄弟不幸去世",
+      "summary": "菲律宾众议院检察官兼人权律师迪克诺的兄弟在杜特尔特副弹劾案听证会前去世。",
+      "importance": 4,
+      "tags_json": "[\"Chel Diokno\", \"Sara Duterte\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"Chel Diokno\", \"Sara Duterte\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "Chel Diokno",
+        "Sara Duterte"
+      ],
+      "entities": [
+        "Chel Diokno",
+        "Sara Duterte"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZWExdUlxcVo1UkRFSGkzQkpPRkhwaWxZcFNfeEY3ajNjX0NDcEMtSWZEOWtNWEFSMWlZUGNTRE54bTI2YVhjcHJNWHk0LU1NZGNEQWM5ZFBSYWZZdGc0Q0tRN20yS3hYS0hqNUgyNVBOWXpWblBHT1hZeGVoc3hZb0lYY2JvZTRqYVc1czFIemMxaHpENkxMUGUzaVpHd3hOTWZJeXBKdG5feUx3SEdMOHZjVW05MTUyakFabkhOQ3NMWFlMeEFDa1VOM0ZubXhfMVlPX1hoaXMyUTdsMnc?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZWExdUlxcVo1UkRFSGkzQkpPRkhwaWxZcFNfeEY3ajNjX0NDcEMtSWZEOWtNWEFSMWlZUGNTRE54bTI2YVhjcHJNWHk0LU1NZGNEQWM5ZFBSYWZZdGc0Q0tRN20yS3hYS0hqNUgyNVBOWXpWblBHT1hZeGVoc3hZb0lYY2JvZTRqYVc1czFIemMxaHpENkxMUGUzaVpHd3hOTWZJeXBKdG5feUx3SEdMOHZjVW05MTUyakFabkhOQ3NMWFlMeEFDa1VOM0ZubXhfMVlPX1hoaXMyUTdsMnc?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "2bbf9445210cd7cb"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "7613999376735bdf",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTEd0Z1hQTWxhQnBabGJudHVHNjEtTk9LcEZueDNHTUdGZk1FN3pFVzBLXy1WT0VCT3ctU3dkZ3pvVE03X1BvOWxzWXlzSGw4a0p6emVWZ1VVb0EzZ1pwXzRzVmI2ZmpFZFV0QTJ1SFE2eTNpYy1HeUt1RjN4VDJVTUlveURVY2QtZXM5dQ?oc=5",
+      "source_id": "gnews_zh_finance",
+      "source_name": "Sohu",
+      "lang": "zh",
+      "raw_title": "秦安：急着从中国发展中捞好处，菲律宾军事挑衅下民生告急，绝对不能忘了农夫和蛇的故事",
+      "raw_summary": "",
+      "image_url": "https://www.bing.com/th?id=ONUT.i0Y_bKnyQxUWc6M0OauqwQ&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-06T02:25:00+00:00",
+      "fetched_at": "2026-12-06T08:11:06.913910+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "society",
+      "title": "菲律宾军事挑衅导致民生问题",
+      "summary": "菲律宾军事挑衅导致国内民生问题加剧，民众需警惕。",
+      "importance": 4,
+      "tags_json": "[\"菲律宾\"]",
+      "shock_level": "medium",
+      "sentiment": "negative",
+      "sentiment_score": 0.4,
+      "policy_flag": true,
+      "entities_json": "[\"菲律宾\"]",
+      "first_shown_date": null,
+      "body_text": "近期，菲律宾总统小马科斯在深圳出席 APEC 会议期间，与中国风电企业就海上风电合作进行了接触。可与此同时，菲国内军方仍在南海方向持续炒作所谓“安全风险”，个别高官对华表态日趋强硬。一边想从中国的发展红利里拿好处，一边在海上不断制造摩擦，这种两面操作，让人很容易想起“农夫和蛇”的古老寓言。\n\n第一，菲律宾防长极度疯狂，连菲律宾外交部都看不下去了，绝对要痛打落水狗\n\n近期菲国内军方与外交口径出现明显分歧。防长特奥多罗在对华立场上表态激进，公开强调要维持所谓“威慑能力”，并推动提升国防开支；而菲律宾外交部则反复强调，对华关系是国家外交政策的主轴，提醒个别官员不要把个人立场凌驾于国家对外政策之上。军方喊话与外交口径相互打架，本身就说明菲内部在对华方向上并不统一。\n\n需要冷静看的是，这种激进表态背后，既有美国持续拉拢的外部因素，也有菲国内政治博弈的内部考量。面对经济下行、民生承压的局面，个别政客难以拿出真正解决问题的方案，便试图在南海议题上制造强硬姿态，积累政治资本。把地区紧张当成个人筹码，牺牲的却是国家长远利益和普通民众的生活。\n\n对这种为私利而损害双边关系的做法，中方当然要有明确底线和反制准备。但反制不是情绪化的“痛打”，而是有理有据、守住主权和规则，让挑衅者清楚：拿中方善意当筹码，是要付出代价的。\n\n菲律宾眼下的经济处境并不轻松。据菲律宾统计局和世界银行数据，2026 年第三季度 GDP 同比增长 2.1%，为疫情后最低水平；前三季度平均增速 2.5%，明显低于政府设定的全年 3.5%—4.5% 目标。农业、林业和渔业同比下降 4.8%，受厄尔尼诺和台风影响减产；工业基本持平，公共工程投资因项目审查和腐败争议明显收缩。10 月通胀升至 7.8%，失业率 5.6%，低收入家庭压力尤为突出。\n\n正是在这样的背景下，菲方希望借助中国的投资、技术和市场缓解经济压力，海上风电、基建、农业等领域都有合作空间。问题在于，经济合作讲的是互利共赢、相互尊重，而不是一边伸手要好处，一边在海上挑衅、在舆论上抹黑。\n\n这里要把话说清楚：中国对菲合作不是单方面“资助”，更不是无底线施舍。如果菲方一边享受发展红利，一边纵容军方在南海制造事端，甚至配合外部势力围堵中国，那么合作的基础就会被自己破坏。所谓“养虎为患”，提醒的正是这个道理——善意必须对等，合作必须有来有往，不能把中方的克制和开放当成可以反复利用的缺口。\n\n面对菲方这种“经济上要好处、安全上搞挑衅”的复杂局面，中方需要的不是单一手段，而是政治、经济、军事、外交相互配合的一体化防线。\n\n政治上，要把事实和立场讲清楚，让国际社会看清南海摩擦的真正源头，不被个别政客的叙事带偏；经济上，合作与风险挂钩，对友好务实的领域继续开放，对配合挑衅、损害合作环境的行为作出相应调整，让互利成为合作的前提；军事上，持续加强南海常态化巡航和海上执法，坚定维护国家主权和领土完整，守住底线不退缩；外交上，继续与东盟国家沟通协调，推动“南海行为准则”磋商，防止菲方把自身诉求包装成整个东盟的共同立场。\n\n这套防线的核心，不是主动制造对抗，而是把主动权握在自己手里：既不关上合作的大门，也不在主权问题上退让。\n\n一句话总结：菲律宾一边挑衅、一边乞讨的操作，本质上是短视的政治投机。它以为可以在南海搞摩擦的同时，继续从中国捞取经济好处，这种算盘注定打不响。农夫和蛇的故事提醒我们，对反复挑衅、不知感恩的一方，善良必须带锋芒；中国愿意与菲律宾走和平合作之路，但前提是对方尊重事实、尊重底线。 返回搜狐，查看更多",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "https://www.sohu.com/a/1111014635_121954805",
+      "body_zh": "近期，菲律宾总统小马科斯在深圳出席 APEC 会议期间，与中国风电企业就海上风电合作进行了接触。可与此同时，菲国内军方仍在南海方向持续炒作所谓“安全风险”，个别高官对华表态日趋强硬。一边想从中国的发展红利里拿好处，一边在海上不断制造摩擦，这种两面操作，让人很容易想起“农夫和蛇”的古老寓言。\n\n第一，菲律宾防长极度疯狂，连菲律宾外交部都看不下去了，绝对要痛打落水狗\n\n近期菲国内军方与外交口径出现明显分歧。防长特奥多罗在对华立场上表态激进，公开强调要维持所谓“威慑能力”，并推动提升国防开支；而菲律宾外交部则反复强调，对华关系是国家外交政策的主轴，提醒个别官员不要把个人立场凌驾于国家对外政策之上。军方喊话与外交口径相互打架，本身就说明菲内部在对华方向上并不统一。\n\n需要冷静看的是，这种激进表态背后，既有美国持续拉拢的外部因素，也有菲国内政治博弈的内部考量。面对经济下行、民生承压的局面，个别政客难以拿出真正解决问题的方案，便试图在南海议题上制造强硬姿态，积累政治资本。把地区紧张当成个人筹码，牺牲的却是国家长远利益和普通民众的生活。\n\n对这种为私利而损害双边关系的做法，中方当然要有明确底线和反制准备。但反制不是情绪化的“痛打”，而是有理有据、守住主权和规则，让挑衅者清楚：拿中方善意当筹码，是要付出代价的。\n\n菲律宾眼下的经济处境并不轻松。据菲律宾统计局和世界银行数据，2026 年第三季度 GDP 同比增长 2.1%，为疫情后最低水平；前三季度平均增速 2.5%，明显低于政府设定的全年 3.5%—4.5% 目标。农业、林业和渔业同比下降 4.8%，受厄尔尼诺和台风影响减产；工业基本持平，公共工程投资因项目审查和腐败争议明显收缩。10 月通胀升至 7.8%，失业率 5.6%，低收入家庭压力尤为突出。\n\n正是在这样的背景下，菲方希望借助中国的投资、技术和市场缓解经济压力，海上风电、基建、农业等领域都有合作空间。问题在于，经济合作讲的是互利共赢、相互尊重，而不是一边伸手要好处，一边在海上挑衅、在舆论上抹黑。\n\n这里要把话说清楚：中国对菲合作不是单方面“资助”，更不是无底线施舍。如果菲方一边享受发展红利，一边纵容军方在南海制造事端，甚至配合外部势力围堵中国，那么合作的基础就会被自己破坏。所谓“养虎为患”，提醒的正是这个道理——善意必须对等，合作必须有来有往，不能把中方的克制和开放当成可以反复利用的缺口。\n\n面对菲方这种“经济上要好处、安全上搞挑衅”的复杂局面，中方需要的不是单一手段，而是政治、经济、军事、外交相互配合的一体化防线。\n\n政治上，要把事实和立场讲清楚，让国际社会看清南海摩擦的真正源头，不被个别政客的叙事带偏；经济上，合作与风险挂钩，对友好务实的领域继续开放，对配合挑衅、损害合作环境的行为作出相应调整，让互利成为合作的前提；军事上，持续加强南海常态化巡航和海上执法，坚定维护国家主权和领土完整，守住底线不退缩；外交上，继续与东盟国家沟通协调，推动“南海行为准则”磋商，防止菲方把自身诉求包装成整个东盟的共同立场。\n\n这套防线的核心，不是主动制造对抗，而是把主动权握在自己手里：既不关上合作的大门，也不在主权问题上退让。\n\n一句话总结：菲律宾一边挑衅、一边乞讨的操作，本质上是短视的政治投机。它以为可以在南海搞摩擦的同时，继续从中国捞取经济好处，这种算盘注定打不响。农夫和蛇的故事提醒我们，对反复挑衅、不知感恩的一方，善良必须带锋芒；中国愿意与菲律宾走和平合作之路，但前提是对方尊重事实、尊重底线。 返回搜狐，查看更多",
+      "tags": [
+        "菲律宾"
+      ],
+      "entities": [
+        "菲律宾"
+      ],
+      "detail_points": [
+        "菲律宾防长特奥多罗在对华立场上激进表态，与外交口径出现明显分歧。",
+        "菲律宾国内政治博弈导致对华政策不统一，个别政客试图通过南海议题积累政治资本。",
+        "菲律宾经济面临下行压力，GDP增长低于政府目标，农业和渔业受自然灾害影响。",
+        "中国强调经济合作需互利共赢，警告菲律宾不要纵容军方在南海制造事端。"
+      ],
+      "direct_url": "https://www.sohu.com/a/1111014635_121954805",
+      "related_sources": [
+        {
+          "source_name": "Sohu",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTEd0Z1hQTWxhQnBabGJudHVHNjEtTk9LcEZueDNHTUdGZk1FN3pFVzBLXy1WT0VCT3ctU3dkZ3pvVE03X1BvOWxzWXlzSGw4a0p6emVWZ1VVb0EzZ1pwXzRzVmI2ZmpFZFV0QTJ1SFE2eTNpYy1HeUt1RjN4VDJVTUlveURVY2QtZXM5dQ?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "7613999376735bdf"
+      ],
+      "local_image": "images/7613999376735bdf.jpg"
+    },
+    {
+      "id": "730a193da2d5dd89",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yNl9xN3ZIbFFsMHB5THJHSmpLdUt3bmNKeDJoZlhTbWNxMzZhRXVEekgxU0ZKcE9MT2d4OHY4dmhTUTJhb1ZsY3N4QXBkWENsU2w4T2JtZUxmQQ?oc=5",
+      "source_id": "gnews_en_country_7dim",
+      "source_name": "DVIDS",
+      "lang": "en",
+      "raw_title": "U.S., Philippine service members strengthen partnerships through community engagement during Exercise Sama Sama 26",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-06T01:19:00+00:00",
+      "fetched_at": "2026-12-06T08:11:06.913910+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "military",
+      "title": "美菲士兵在联合演习中加强合作",
+      "summary": "美菲士兵在联合演习中加强社区参与，提升合作水平。",
+      "importance": 4,
+      "tags_json": "[\"U.S.\", \"Philippines\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.6,
+      "policy_flag": true,
+      "entities_json": "[\"U.S.\", \"Philippines\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "U.S.",
+        "Philippines"
+      ],
+      "entities": [
+        "U.S.",
+        "Philippines"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yNl9xN3ZIbFFsMHB5THJHSmpLdUt3bmNKeDJoZlhTbWNxMzZhRXVEekgxU0ZKcE9MT2d4OHY4dmhTUTJhb1ZsY3N4QXBkWENsU2w4T2JtZUxmQQ?oc=5",
+      "related_sources": [
+        {
+          "source_name": "DVIDS",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yNl9xN3ZIbFFsMHB5THJHSmpLdUt3bmNKeDJoZlhTbWNxMzZhRXVEekgxU0ZKcE9MT2d4OHY4dmhTUTJhb1ZsY3N4QXBkWENsU2w4T2JtZUxmQQ?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "730a193da2d5dd89"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "6937b488baa92673",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZ1RyNG9BR2hiRHFyOVRSUi1XZ1lTSTBWZVhpeEtiSEk2WTZKamZQWEVlTHZIWlVvVjhTSGVETEtRVWpCbXBBYTFuWm14YUkyU1VkYmJmdmlzVElHVEZEMU1aQ3hrbDVhYVFUMTRjU1ZMNTRSOTZDQWozcVFSRThfT2twNktTZ09zM0duSWdoQWltZ3Ftall1OEFZOVdNXzJLMFNmbDZ2OHY2eENxLVl6V0NoS1VXY2F0SkY3aHVCOEZkR3prUV9NdVNnR0JtNVlNdzMzM1dSNUhqYktI?oc=5",
+      "source_id": "gnews_en_credit",
+      "source_name": "Facebook",
+      "lang": "en",
+      "raw_title": "BUSINESS HEADLINES (Sunday, December 6, 2026) Subscribe to the paper: https://philstarsubscribe.com/ Philippines eyes higher export targets http://tiny.cc/khqe101 Dairy imports up 4% in 9 months http://tiny.cc/0jqe101 Philippines, Oman seek stronger ec",
+      "raw_summary": "",
+      "image_url": "https://media.philstar.com/photos/2026/12/05/dairy_2026-12-05_19-39-45.jpg",
+      "published_at": "2026-12-06T00:50:59+00:00",
+      "fetched_at": "2026-12-06T08:11:06.913910+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "菲律宾计划提高出口目标",
+      "summary": "菲律宾计划在2026年提高出口目标，9个月内乳制品进口增长4%",
+      "importance": 4,
+      "tags_json": "[\"菲律宾\", \"乳制品进口\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.5,
+      "policy_flag": true,
+      "entities_json": "[\"菲律宾\", \"乳制品进口\"]",
+      "first_shown_date": null,
+      "body_text": "MANILA, Philippines — The country’s dairy imports increased by four percent in the nine months ending September, according to government data.\n\nThe National Dairy Authority (NDA) reported that total imports of dairy and dairy products in the nine-month period totaled 2.49 billion liters in liquid milk equivalent (LME), higher than the 2.39 billion liters LME the previous year.\n\nThe agency told The STAR that the increase in imports was mainly attributed to higher shipments of skim milk and low-fat milk powder.\n\nImports of skim milk and low-fat milk powder reached 1.09 billion liters LME during the period, a 4.8-percent increase from 1.04 billion liters LME a year ago.\n\nSkim milk powder is mainly used in food manufacturing and is one of the most imported dairy products.\n\nProducts include sweetened condensed milk, ultra-high temperature liquid milk, ice cream and gelato and infant formula.\n\nThe NDA also reported that buttermilk imports reached 320.25 million liters LME, a 0.5 percent decline from 321.86 million liters LME during the same period last year.\n\nImports of whey increased by 1.3 percent to 275.73 million liters LME from 272.29 million liters LME a year ago.\n\nNDA data also showed that the Philippines imported 196.67 million liters LME of cheese, a 5.6-percent increase from 186.2 million liters LME.\n\nMeanwhile, butter and milk fat imports rose by 7.1 percent to 180.14 million liters from 168.28 million liters.\n\nThe country imports most of its dairy demand as local production remains unable to meet the nationwide requirements.\n\nThe Philippines is expected to import more dairy products next year due to steadily growing demand, according to the US Department of Agriculture.\n\nLocal dairy production rose by 30 percent in the first nine months, as total output reached 41.46 million liters from 31.97 million liters last year.\n\nLocal dairy output during the period had only met about 2.46 percent of the country’s milk requirements.\n\nPhilstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. With your meaningful insights, help shape the stories that can shape the country. Sign up now!",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "马尼拉，菲律宾 — 根据政府数据，截至9月的九个月里，该国的乳制品进口量增加了4%。\n\n国家乳品局（NDA）报告称，在这九个月期间，乳制品和乳制品的总进口量为24.9亿升液态奶当量（LME），高于去年同期的23.9亿升LME。\n\n该机构告诉《星报》，进口量增加主要是由于脱脂奶粉和低脂奶粉的进口量增加。\n\n在这一期间，脱脂奶粉和低脂奶粉的进口量达到10.9亿升LME，比去年同期的10.4亿升LME增长了4.8%。\n\n脱脂奶粉主要用于食品加工，是进口乳制品中最重要的产品之一。\n\n产品包括甜炼乳、超高温灭菌液态奶、冰淇淋和冻酸奶以及婴儿配方奶粉。\n\nNDA 还报告称，黄油乳饮料进口量达到 3.2025 亿升 LME，比去年同期的 3.2186 亿升 LME 下降了 0.5%。\n\n乳清进口量增加了 1.3%，从去年同期的 2.7229 亿升 LME 增加到 2.7573 亿升 LME。\n\nNDA 数据还显示，菲律宾进口了 1.9667 亿升 LME 的奶酪，比去年同期的 1.862 亿升 LME 增长了 5.6%。\n\n与此同时，黄油和乳脂进口量增加了 7.1%，从 1.6828 亿升增加到 1.8014 亿升。\n\n由于国内生产无法满足全国需求，该国大部分乳制品需求依赖进口。\n\n根据美国农业部的预测，由于需求持续增长，菲律宾明年将进口更多的乳制品。",
+      "tags": [
+        "菲律宾",
+        "乳制品进口"
+      ],
+      "entities": [
+        "菲律宾",
+        "乳制品进口"
+      ],
+      "detail_points": [
+        "菲律宾报告称九个月内乳制品进口增加4%，主要进口脱脂奶粉和低脂奶粉。",
+        "菲律宾乳制品本地生产仅满足全国需求的2.46%，预计明年进口量将增加。",
+        "菲律宾国防部长吉尔伯特·特奥多罗拥有马耳他国籍，引发法律和信任危机。",
+        "特奥多罗与菲律宾总统小马科斯关系紧张，公开反对缓和对华关系。"
+      ],
+      "direct_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZ1RyNG9BR2hiRHFyOVRSUi1XZ1lTSTBWZVhpeEtiSEk2WTZKamZQWEVlTHZIWlVvVjhTSGVETEtRVWpCbXBBYTFuWm14YUkyU1VkYmJmdmlzVElHVEZEMU1aQ3hrbDVhYVFUMTRjU1ZMNTRSOTZDQWozcVFSRThfT2twNktTZ09zM0duSWdoQWltZ3Ftall1OEFZOVdNXzJLMFNmbDZ2OHY2eENxLVl6V0NoS1VXY2F0SkY3aHVCOEZkR3prUV9NdVNnR0JtNVlNdzMzM1dSNUhqYktI?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZ1RyNG9BR2hiRHFyOVRSUi1XZ1lTSTBWZVhpeEtiSEk2WTZKamZQWEVlTHZIWlVvVjhTSGVETEtRVWpCbXBBYTFuWm14YUkyU1VkYmJmdmlzVElHVEZEMU1aQ3hrbDVhYVFUMTRjU1ZMNTRSOTZDQWozcVFSRThfT2twNktTZ09zM0duSWdoQWltZ3Ftall1OEFZOVdNXzJLMFNmbDZ2OHY2eENxLVl6V0NoS1VXY2F0SkY3aHVCOEZkR3prUV9NdVNnR0JtNVlNdzMzM1dSNUhqYktI?oc=5"
+        },
+        {
+          "source_name": "Philstar Business",
+          "url": "https://www.philstar.com/business/2026/12/06/2574834/dairy-imports-4-9-months"
+        }
+      ],
+      "source_count": 2,
+      "merged_ids": [
+        "6937b488baa92673",
+        "00bb7e737193588b",
+        "65277477d3ba2030",
+        "4c805f3f003a2cf4"
+      ],
+      "local_image": "images/6937b488baa92673.jpg"
+    },
+    {
+      "id": "6d8140c213386a00",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMmFVcDZ1NWxJYlluTlRXX3RSclhuek1oakdWQ2tWeHdsbmxqQlFYN1JTUkZGdV9OWXpuMVN4akJSSk5uWS1fVmRoWm1pVVdiZlJDakdwU3BXbFdlQUNETFpRcEZKWVlBcHkycFpTbExuNk1hc0U2Q3hlZ0kwR0plSElBaG5XcTFtc2d1Tm9lUmpMZmNtZW1RTWYtd3ZTclZnLUlNMVRoLWRkV3ZGY3hLZUFrZS1YQl9aaWhTMHNDUUhxWFhhSzNJdWVadHA4UFRjQWs2Sg?oc=5",
+      "source_id": "gnews_en_politics",
+      "source_name": "Facebook",
+      "lang": "en",
+      "raw_title": "Former President Rodrigo Duterte's Defense team had asked International Criminal Court (ICC) Trial Chamber III to reject Nobel Peace Prize laureate Maria Ressa as an expert witness in his crimes against humanity case. \"She has no relevant specialized kno",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-06T00:50:21+00:00",
+      "fetched_at": "2026-12-06T08:11:06.913910+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "politics",
+      "title": "杜特尔特政府律师要求国际刑事法院拒绝Maria Ressa作为专家证人",
+      "summary": "杜特尔特政府律师要求国际刑事法院拒绝Maria Ressa作为专家证人，理由是她没有相关专业知识",
+      "importance": 4,
+      "tags_json": "[\"杜特尔特政府\", \"国际刑事法院\"]",
+      "shock_level": "medium",
+      "sentiment": "negative",
+      "sentiment_score": 0.4,
+      "policy_flag": true,
+      "entities_json": "[\"杜特尔特政府\", \"国际刑事法院\", \"Maria Ressa\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "杜特尔特政府",
+        "国际刑事法院"
+      ],
+      "entities": [
+        "杜特尔特政府",
+        "国际刑事法院",
+        "Maria Ressa"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMmFVcDZ1NWxJYlluTlRXX3RSclhuek1oakdWQ2tWeHdsbmxqQlFYN1JTUkZGdV9OWXpuMVN4akJSSk5uWS1fVmRoWm1pVVdiZlJDakdwU3BXbFdlQUNETFpRcEZKWVlBcHkycFpTbExuNk1hc0U2Q3hlZ0kwR0plSElBaG5XcTFtc2d1Tm9lUmpMZmNtZW1RTWYtd3ZTclZnLUlNMVRoLWRkV3ZGY3hLZUFrZS1YQl9aaWhTMHNDUUhxWFhhSzNJdWVadHA4UFRjQWs2Sg?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMmFVcDZ1NWxJYlluTlRXX3RSclhuek1oakdWQ2tWeHdsbmxqQlFYN1JTUkZGdV9OWXpuMVN4akJSSk5uWS1fVmRoWm1pVVdiZlJDakdwU3BXbFdlQUNETFpRcEZKWVlBcHkycFpTbExuNk1hc0U2Q3hlZ0kwR0plSElBaG5XcTFtc2d1Tm9lUmpMZmNtZW1RTWYtd3ZTclZnLUlNMVRoLWRkV3ZGY3hLZUFrZS1YQl9aaWhTMHNDUUhxWFhhSzNJdWVadHA4UFRjQWs2Sg?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "6d8140c213386a00"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "62591cbc6fd70e3c",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNY2NDUzJpRlB4M2ExZWZpeVZlUXVadTNfakxhY0w5SjdtREt1ZEdQUUVMMmhCeTFfUXh2dGt6SjNCSEFYVjZ1WklHX1dLaF81aUQzTy1MRzEzY2R2aGg0T2p0NTFDQ0NUM1pTQm1xcnlwR2pTelZ0eHFBTWphTkQzaXl6ZnRPRkdHSTQ1cQ?oc=5",
+      "source_id": "gnews_zh_finance",
+      "source_name": "Sohu",
+      "lang": "zh",
+      "raw_title": "菲律宾防长特奥多罗陷“双重国籍”丑闻，两本护照可随时跑路，无后顾之忧？",
+      "raw_summary": "",
+      "image_url": "https://q4.itc.cn/images01/20261205/e70b7beca30e4c6c807991e35e452625.png",
+      "published_at": "2026-12-06T00:08:00+00:00",
+      "fetched_at": "2026-12-06T08:11:06.913910+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "politics",
+      "title": "菲律宾防长涉双重国籍丑闻",
+      "summary": "菲律宾防长特奥多罗因双重国籍问题陷入丑闻，可能利用护照逃避法律责任",
+      "importance": 4,
+      "tags_json": "[\"菲律宾防长\", \"特奥多罗\"]",
+      "shock_level": "medium",
+      "sentiment": "negative",
+      "sentiment_score": 0.4,
+      "policy_flag": true,
+      "entities_json": "[\"菲律宾防长\", \"特奥多罗\"]",
+      "first_shown_date": null,
+      "body_text": "菲律宾国防部长吉尔伯特·特奥多罗的双重国籍丑闻如同一颗震撼弹，瞬间吸引了国际舆论的目光。这位曾以强硬反华立场著称的官员，背后却隐藏着不为人知的秘密：他拥有马耳他国籍，这一发现不仅让他的政治形象大打折扣，更引发了一系列关于菲律宾内政与外交关系的深思。\n\n特奥多罗的身世背景可谓显赫，他自1964年出生于马尼拉一个政商世家，父亲在菲律宾社会保险系统任职，母亲则是前国会议员。然而，正当公众期望他成为一名真正的“爱国者”时，他的双重国籍身份暴露，仿佛给这幅充满理想的画卷泼上了一笔浓重的阴影。根据菲律宾法律，虽然允许公民拥有双重国籍，但内阁级官员不得同时持有外国国籍。特奥多罗的这种做法，无疑是对法律的挑战，对公众信任的背叛。\n\n他的解释是，马耳他的护照提供了更高的国际流动性和商业机会，这在一定程度上也反映出菲律宾护照的短板——仅有40余个国家免签。在追求更好个人利益的同时，他的选择却有可能损害国家利益。这一矛盾的存在，使得特奥多罗的忠诚度遭到广泛质疑。\n\n特奥多罗的双重国籍故事并非孤立事件，而是菲律宾政坛权力斗争的缩影。随着“小马科斯政府”对外政策的逐渐转变，特奥多罗突然间与总统小马科斯的关系紧张。小马科斯在与中国达成投资承诺后，试图缓和与北京的关系，而特奥多罗则公开反对这一政策，称“软化”对华立场不符合菲律宾利益。这种公开对抗不仅挑战了总统的权威，更反映出特奥多罗在政府内部的孤立无援。他的强硬立场使得他游走在政治边缘，随时面临被抛弃的风险。\n\n与此形成鲜明对比的是，菲律宾的商业界和外交部门对中菲关系的看法正逐步向开放和合作倾斜。11月中旬，23个商业团体呼吁菲律宾政府要重新审视与中国的关系，而外交部长特雷莎·拉扎罗亦强调需要与政府的整体政策保持一致。这些提醒恰好印证了特奥多罗在党内外的失势，他已然成为孤岛，难以获得更多支持。\n\n特奥多罗的双重国籍问题曝光的时间点极其微妙。在他与小马科斯间的权力博弈持续升温之际，菲律宾检方突然对他展开调查，似乎暗含着某种尚未揭开的政治阴谋。\n\n早在几年前就已经有媒体捕捉到特奥多罗的国籍问题，但为何在如此关键的时刻被重新翻出，背后是否存在其他利益集团的操控，无疑成为了各方热议的话题。有人分析，这可能是小马科斯及其支持者对特奥多罗的一次强力反击，用阳光照射出他内心深处的虚伪与阴暗。\n\n在国际舞台上，菲律宾的外交政策受到各方关注。从特朗普访菲的讲话来看，美国对菲方的南海政策并未表示支持，反而显露出对区域稳定的担忧。在这样的背景下，特奥多罗的表现不仅影响着菲律宾的对华关系素质，更是直接关系到美国对菲律宾的战略价值评估。特朗普的表态传递出希望菲律宾不要在复杂的大国关系中添乱的信息，暗示着对于中美关系的微妙平衡。\n\n特奥多罗的故事教会我们，在政治舞台上，身份、忠诚与利益三者之间是一种微妙而复杂的关系。作为一名政治人物，他必须清楚自己的定位以及责任。当个人利益与国家利益发生冲突时，最终的赢家是否依然能够笑到最后，恐怕未必。而他如今面对的困境，也许正是他当初在追求个人声望时所忽视的深渊。 返回搜狐，查看更多",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "https://www.sohu.com/a/1110858500_122074359",
+      "body_zh": "菲律宾国防部长吉尔伯特·特奥多罗的双重国籍丑闻如同一颗震撼弹，瞬间吸引了国际舆论的目光。这位曾以强硬反华立场著称的官员，背后却隐藏着不为人知的秘密：他拥有马耳他国籍，这一发现不仅让他的政治形象大打折扣，更引发了一系列关于菲律宾内政与外交关系的深思。\n\n特奥多罗的身世背景可谓显赫，他自1964年出生于马尼拉一个政商世家，父亲在菲律宾社会保险系统任职，母亲则是前国会议员。然而，正当公众期望他成为一名真正的“爱国者”时，他的双重国籍身份暴露，仿佛给这幅充满理想的画卷泼上了一笔浓重的阴影。根据菲律宾法律，虽然允许公民拥有双重国籍，但内阁级官员不得同时持有外国国籍。特奥多罗的这种做法，无疑是对法律的挑战，对公众信任的背叛。\n\n他的解释是，马耳他的护照提供了更高的国际流动性和商业机会，这在一定程度上也反映出菲律宾护照的短板——仅有40余个国家免签。在追求更好个人利益的同时，他的选择却有可能损害国家利益。这一矛盾的存在，使得特奥多罗的忠诚度遭到广泛质疑。\n\n特奥多罗的双重国籍故事并非孤立事件，而是菲律宾政坛权力斗争的缩影。随着“小马科斯政府”对外政策的逐渐转变，特奥多罗突然间与总统小马科斯的关系紧张。小马科斯在与中国达成投资承诺后，试图缓和与北京的关系，而特奥多罗则公开反对这一政策，称“软化”对华立场不符合菲律宾利益。这种公开对抗不仅挑战了总统的权威，更反映出特奥多罗在政府内部的孤立无援。他的强硬立场使得他游走在政治边缘，随时面临被抛弃的风险。\n\n与此形成鲜明对比的是，菲律宾的商业界和外交部门对中菲关系的看法正逐步向开放和合作倾斜。11月中旬，23个商业团体呼吁菲律宾政府要重新审视与中国的关系，而外交部长特雷莎·拉扎罗亦强调需要与政府的整体政策保持一致。这些提醒恰好印证了特奥多罗在党内外的失势，他已然成为孤岛，难以获得更多支持。\n\n特奥多罗的双重国籍问题曝光的时间点极其微妙。在他与小马科斯间的权力博弈持续升温之际，菲律宾检方突然对他展开调查，似乎暗含着某种尚未揭开的政治阴谋。\n\n早在几年前就已经有媒体捕捉到特奥多罗的国籍问题，但为何在如此关键的时刻被重新翻出，背后是否存在其他利益集团的操控，无疑成为了各方热议的话题。有人分析，这可能是小马科斯及其支持者对特奥多罗的一次强力反击，用阳光照射出他内心深处的虚伪与阴暗。\n\n在国际舞台上，菲律宾的外交政策受到各方关注。从特朗普访菲的讲话来看，美国对菲方的南海政策并未表示支持，反而显露出对区域稳定的担忧。在这样的背景下，特奥多罗的表现不仅影响着菲律宾的对华关系素质，更是直接关系到美国对菲律宾的战略价值评估。特朗普的表态传递出希望菲律宾不要在复杂的大国关系中添乱的信息，暗示着对于中美关系的微妙平衡。\n\n特奥多罗的故事教会我们，在政治舞台上，身份、忠诚与利益三者之间是一种微妙而复杂的关系。作为一名政治人物，他必须清楚自己的定位以及责任。当个人利益与国家利益发生冲突时，最终的赢家是否依然能够笑到最后，恐怕未必。而他如今面对的困境，也许正是他当初在追求个人声望时所忽视的深渊。 返回搜狐，查看更多",
+      "tags": [
+        "菲律宾防长",
+        "特奥多罗"
+      ],
+      "entities": [
+        "菲律宾防长",
+        "特奥多罗"
+      ],
+      "detail_points": [
+        "菲律宾指责中国海岸警卫队在吕宋岛附近水域使用水炮。",
+        "中国海岸警卫队称其研究船在本国领海内进行海洋调查，菲律宾船未听从警告。",
+        "事件发生在吕宋岛北部，中国船至少11次阻挡菲律宾船只，造成碰撞风险。",
+        "菲律宾称中国船试图阻止其挑战中国研究船的合法性。"
+      ],
+      "direct_url": "https://www.sohu.com/a/1110858500_122074359",
+      "related_sources": [
+        {
+          "source_name": "Sohu",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNY2NDUzJpRlB4M2ExZWZpeVZlUXVadTNfakxhY0w5SjdtREt1ZEdQUUVMMmhCeTFfUXh2dGt6SjNCSEFYVjZ1WklHX1dLaF81aUQzTy1MRzEzY2R2aGg0T2p0NTFDQ0NUM1pTQm1xcnlwR2pTelZ0eHFBTWphTkQzaXl6ZnRPRkdHSTQ1cQ?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "62591cbc6fd70e3c"
+      ],
+      "local_image": "images/62591cbc6fd70e3c.webp"
+    },
+    {
+      "id": "f65cdd2210bcaf73",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUk56eDBSTEJtUV9VdHZXeVA3RUZFUGduQ21MSlZWQ2lkZ3FhV0plS2lYQmkyUldmMDBSQndiMmtkUmtYaXh6bUo3MmtTakZPY25CQTVxZ2ZQZ0Z4N0NEcWFEbmNZc0d0LXJZeFYxNVRMR21Wa0tzY1hZWnAtWXVxbnVCZVc3YmlHR3Nab1J5eVpBUmRpMlBrZkszRDg1R0o4TXFlUmxLWVE3YThOWkpOYTg1b0l4VzlpMXhUME5XLVZjY2lsWThqRkF2NVJha3pzRFpRQU50VUROYjA?oc=5",
+      "source_id": "gnews_en_politics",
+      "source_name": "Facebook",
+      "lang": "en",
+      "raw_title": "The third witness against former president Rodrigo Duterte in the International Criminal Court trial is set to testify on the “alleged patterns of violence” during his time as mayor of Davao City and as president. https://tinyurl.com/3wfm42dv | via ONE News",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-05T23:49:00+00:00",
+      "fetched_at": "2026-12-06T08:11:06.913910+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "politics",
+      "title": "杜特尔特国际刑事法庭案第三证人出庭",
+      "summary": "菲律宾前总统杜特尔特在国际刑事法庭的第三位证人将就其担任达沃市市长和总统期间的“暴力模式”作证。",
+      "importance": 4,
+      "tags_json": "[\"国际刑事法庭\", \"杜特尔特\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"国际刑事法庭\", \"杜特尔特\", \"达沃市\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "国际刑事法庭",
+        "杜特尔特"
+      ],
+      "entities": [
+        "国际刑事法庭",
+        "杜特尔特",
+        "达沃市"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUk56eDBSTEJtUV9VdHZXeVA3RUZFUGduQ21MSlZWQ2lkZ3FhV0plS2lYQmkyUldmMDBSQndiMmtkUmtYaXh6bUo3MmtTakZPY25CQTVxZ2ZQZ0Z4N0NEcWFEbmNZc0d0LXJZeFYxNVRMR21Wa0tzY1hZWnAtWXVxbnVCZVc3YmlHR3Nab1J5eVpBUmRpMlBrZkszRDg1R0o4TXFlUmxLWVE3YThOWkpOYTg1b0l4VzlpMXhUME5XLVZjY2lsWThqRkF2NVJha3pzRFpRQU50VUROYjA?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUk56eDBSTEJtUV9VdHZXeVA3RUZFUGduQ21MSlZWQ2lkZ3FhV0plS2lYQmkyUldmMDBSQndiMmtkUmtYaXh6bUo3MmtTakZPY25CQTVxZ2ZQZ0Z4N0NEcWFEbmNZc0d0LXJZeFYxNVRMR21Wa0tzY1hZWnAtWXVxbnVCZVc3YmlHR3Nab1J5eVpBUmRpMlBrZkszRDg1R0o4TXFlUmxLWVE3YThOWkpOYTg1b0l4VzlpMXhUME5XLVZjY2lsWThqRkF2NVJha3pzRFpRQU50VUROYjA?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "f65cdd2210bcaf73"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "bfe87a44584a78dc",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeDF1VW1tSDB5azFqNUx0TUZQd3R5MWpkRW1IQ2pCZWZTSU1LNC1lbTVGTGNsZzFyU1RlYjZGQ3kwNVUzSDlBcXhmVURjTjB0SWVSUWJzUnFEc3pvOWN1cF8wRnJvYzBjWC1CMEJGRWZtRGVPSUlnN3dwUF82ZnN2R2NPd2Jpejh3cDQxVTVhVUFTdHh3T3hEQWw0dVJTVTBWT0N1Q3FPdHdHQ3RWMk5JQkZBMnZiZ0s2WEZxYV8yVWFkRlY2aXhuaExNMHNybE81NFNVcHoyTQ?oc=5",
+      "source_id": "gnews_en_politics",
+      "source_name": "Facebook",
+      "lang": "en",
+      "raw_title": "UPDATE: The camp of former president Rodrigo Duterte asks the ICC to reject Maria Ressa's proposed expert testimony, saying parts of it are only \"opinion-based.\" Defense requests to confine Ressa’s testimony to what she only has personal knowledge of. T",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-05T22:19:35+00:00",
+      "fetched_at": "2026-12-06T08:11:06.913910+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "politics",
+      "title": "杜特尔特阵营要求国际刑事法院限制刘晓案证词范围",
+      "summary": "杜特尔特阵营请求国际刑事法院限制刘晓提出的专家证词范围，认为其中部分内容仅是意见而非事实。",
+      "importance": 4,
+      "tags_json": "[\"杜特尔特\", \"国际刑事法院\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"杜特尔特\", \"国际刑事法院\", \"刘晓\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "杜特尔特",
+        "国际刑事法院"
+      ],
+      "entities": [
+        "杜特尔特",
+        "国际刑事法院",
+        "刘晓"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeDF1VW1tSDB5azFqNUx0TUZQd3R5MWpkRW1IQ2pCZWZTSU1LNC1lbTVGTGNsZzFyU1RlYjZGQ3kwNVUzSDlBcXhmVURjTjB0SWVSUWJzUnFEc3pvOWN1cF8wRnJvYzBjWC1CMEJGRWZtRGVPSUlnN3dwUF82ZnN2R2NPd2Jpejh3cDQxVTVhVUFTdHh3T3hEQWw0dVJTVTBWT0N1Q3FPdHdHQ3RWMk5JQkZBMnZiZ0s2WEZxYV8yVWFkRlY2aXhuaExNMHNybE81NFNVcHoyTQ?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeDF1VW1tSDB5azFqNUx0TUZQd3R5MWpkRW1IQ2pCZWZTSU1LNC1lbTVGTGNsZzFyU1RlYjZGQ3kwNVUzSDlBcXhmVURjTjB0SWVSUWJzUnFEc3pvOWN1cF8wRnJvYzBjWC1CMEJGRWZtRGVPSUlnN3dwUF82ZnN2R2NPd2Jpejh3cDQxVTVhVUFTdHh3T3hEQWw0dVJTVTBWT0N1Q3FPdHdHQ3RWMk5JQkZBMnZiZ0s2WEZxYV8yVWFkRlY2aXhuaExNMHNybE81NFNVcHoyTQ?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "bfe87a44584a78dc"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "21cab7ad06b4ecd5",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/06/philippines-says-china-fired-water-cannon-at-ship-in-latest-row",
+      "source_id": "bing_policy",
+      "source_name": "The Star",
+      "lang": "en",
+      "raw_title": "Philippines says China fired water cannon at ship in latest row",
+      "raw_summary": "MANILA: The Philippines accused China's coast guard on Saturday (Dec 5) of firing a water cannon at one of its vessels and manoeuvring dangerously to shield a Chinese research ship allegedly operating ...",
+      "image_url": "https://www.bing.com/th?id=ONUT.J4f6OYTTb-gXDTuGmk08uA&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-05T16:33:00+00:00",
+      "fetched_at": "2026-12-06T08:11:06.913910+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "diplomacy",
+      "title": "菲律宾指责中国在吕宋岛附近水域使用水炮",
+      "summary": "菲律宾海岸警卫队指控中国海警在吕宋岛北部水域对中国研究船使用水炮，并在两小时内多次危险接近菲律宾船只。",
+      "importance": 4,
+      "tags_json": "[\"菲律宾海岸警卫队\", \"中国海警\"]",
+      "shock_level": "medium",
+      "sentiment": "negative",
+      "sentiment_score": 0.4,
+      "policy_flag": true,
+      "entities_json": "[\"菲律宾海岸警卫队\", \"中国海警\"]",
+      "first_shown_date": null,
+      "body_text": "MANILA: The Philippines accused China's coast guard on Saturday (Dec 5) of firing a water cannon at one of its vessels and manoeuvring dangerously to shield a Chinese research ship allegedly operating within the country's waters.\n\nThe confrontation occurred in waters off the northern coast of the Philippines' main island of Luzon, which is near Taiwan, the Philippine Coast Guard (PCG) said in a statement.\n\nThe Chinese vessel crossed the bow of the Philippine ship at least 11 times in under two hours, creating a serious risk of collision, according to the PCG.\n\nA video of part of the encounter released by the PCG showed the Chinese ship activating its water cannon as the Filipino vessel approached the Chinese research vessel Tan Suo Er Hao.\n\nThe spray did not directly hit the Philippine vessel, the footage showed.\n\nManila claimed that the Tan Suo Er Hao was illegally conducting research inside the Philippines' exclusive economic zone.\n\nHours later, the same Chinese ship fired its water cannon a second time at the Philippine vessel, the PCG said.\n\nFootage of the incident released by the PCG showed water striking the glass windows of the BRP Teresa Magbanua.\n\nThe PCG said all crew members were safe, but it was not immediately clear whether the vessel sustained damage.\n\nThe PCG said the Chinese ship's actions were aimed at preventing Philippine authorities from challenging the research vessel.\n\nChina Coast Guard (CCG) spokesperson Jiang Lue said the research vessel was conducting a marine survey inside Chinese territory and blamed the Filipino ship for ignoring repeated warnings not to approach.\n\n\"In accordance with the Coast Guard Law of the People's Republic of China, the CCG vessel Zhongjian took necessary measures against the Philippine vessel, including verbal warnings, route control and water cannon discharge,\" Lue said in a statement released by China's embassy in Manila.\n\n\"These operations were legitimate, lawful, professional and restrained. We solemnly warn the Philippine side to immediately stop its provocative harassment and distortion of facts.\"\n\nThe Philippines and China have been locked in a years-long confrontation in the disputed South China Sea, most of which Beijing claims despite an international ruling that its sweeping claims have no legal basis.\n\nChina has also reacted sharply to Philippine defence plans and activities in northern areas close to Taiwan, which Beijing claims is part of its territory, and has repeatedly urged Manila to strictly adhere to its \"One China\" policy. - AFP\n\nNote : API is calculated based on 24hr running average of the most dominant parameter.\n\nSource: Department of Environment, Malaysia",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "马尼拉：菲律宾于12月5日（星期六）指责中国的海岸警卫队向其一艘船只发射了水炮，并在不到两小时内多次危险地操纵船只以保护一艘据称在中国水域内进行研究的中国研究船。\n\n菲律宾海岸警卫队（PCG）在一份声明中表示，此次对峙发生在菲律宾吕宋岛北部海岸附近，吕宋岛靠近台湾。\n\nPCG称，中国船只在不到两小时内至少11次从菲律宾船只的船头穿过，造成了相撞的严重风险。\n\nPCG发布的一段视频显示，当菲律宾船只接近中国研究船“Tan Suo Er Hao”时，中国船只启动了水炮。\n\n视频显示，水炮的喷射并未直接击中菲律宾船只。\n\n马尼拉声称，中国研究船“Tan Suo Er Hao”非法在中国专属经济区内进行研究。\n\n几小时后，菲律宾海岸警卫队（PCG）称，同一艘中国船只再次向菲律宾船只发射了水炮。\n\nPCG 发布的视频显示，水柱击中了 BRP 蒂蕾萨·马加诺号的玻璃窗户。\n\nPCG 称所有船员安全，但不清楚船只是否受损。\n\nPCG 称，中国船只的行为旨在阻止菲律宾当局挑战研究船。\n\n中国海岸警卫队（CCG）发言人江磊表示，研究船在中国领海内进行海洋调查，并指责菲律宾船只无视多次警告不要靠近。\n\n\"根据中华人民共和国海上交通安全法，CCG 船只中建号采取了必要措施，包括口头警告、路线控制和发射水炮，\" 江磊在菲律宾大使馆发布的声明中说。",
+      "tags": [
+        "菲律宾海岸警卫队",
+        "中国海警"
+      ],
+      "entities": [
+        "菲律宾海岸警卫队",
+        "中国海警"
+      ],
+      "detail_points": [
+        "菲律宾指责中国海岸警卫队在吕宋岛附近水域使用水炮。",
+        "中国海岸警卫队回应称其研究船在本国领海内进行海洋调查。",
+        "事件中，中国船两次使用水炮，击中菲律宾船只玻璃窗。",
+        "菲律宾和中国在南中国海的争端持续多年。"
+      ],
+      "direct_url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/06/philippines-says-china-fired-water-cannon-at-ship-in-latest-row",
+      "related_sources": [
+        {
+          "source_name": "The Star",
+          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/06/philippines-says-china-fired-water-cannon-at-ship-in-latest-row"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "21cab7ad06b4ecd5"
+      ],
+      "local_image": "images/21cab7ad06b4ecd5.jpg"
+    },
     {
       "id": "0218b3123232ba5e",
       "url": "https://www.philstar.com/business/2026/12/06/2574822/filipino-people-unwitting-victims",
@@ -224,10 +1130,10 @@
       "sentiment_score": 0.4,
       "policy_flag": true,
       "entities_json": "[\"菲律宾比索\", \"政府债务\", \"失业率\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-06",
       "body_text": "You can’t have a war without casualties.\n\nThe Marcos administration’s fight against corruption, in particular the flood control controversy, and against former president Rodrigo Duterte and Vice President Sara Duterte, may not have triggered what’s happening with the economy right now, but these have definitely fueled the fire, so to speak.\n\nThe peso remains weak at 64.148 to the dollar as of last Friday’s close. Government debt has reached a new high of P19.95 trillion. The unemployment rate was 5.4 percent in September and is expected to reach 5.8 percent for the year.\n\nWhile the headline inflation eased to 7.4 percent in November, down from 7.8 percent in October, the January-to-November average still stands at 5.8 percent, above the government’s two to four percent target range. Core inflation for November, which excludes volatile food and energy items, is unchanged at 5.4 percent from October.\n\nMeanwhile, the Philippine Stock Exchange index closed at 5,544.58 on Friday as investors weighed a weaker domestic growth outlook and rising government debt, among other factors. The PSEi is projected to trade near the 5,550-level through the end of 2026.\n\nEven the International Monetary Fund (IMF) has revised its 2026 GDP growth projection for the Philippines, down to 2.7 percent from an earlier 3.4 percent estimate following a weaker-than-expected third quarter GDP reading of 2.1 percent, slumping to its slowest non-pandemic growth in 17 years. This would mark the country’s worst economic performance in 17 years outside the pandemic.\n\nThe country’s gross domestic product expanded by just 2.1 percent during the July-September period because of softer private consumption, weaker government spending, and negative net exports as imports of fuel, food and semiconductor inputs rose. Stricter project reviews after flood-control corruption allegations slowed public construction and weighed on sentiment. Of course, higher energy and food prices compounded by the Middle East conflict are much to blame, but what our government has been doing is not helping.\n\nAccording to the IMF, growth slowed markedly before the Middle East war as stricter reviews of public infrastructure projects following the flood control corruption allegations triggered a steep fall in public construction and weighed on confidence. The energy shock compounded those headwinds, it added.\n\nThe Philippines, it said, continues to struggle to revive public investment and restore confidence after last year’s flood control scandal.\n\nThe World Bank has also cut its 2026 Philippine GDP growth forecast to 2.5 percent.\n\nAnd the ongoing controversy and uncertainty surrounding former president Duterte’s ICC trial and Sara Duterte’s impeachment trial over alleged unexplained wealth are not helping revive confidence in our future as a country.\n\nAs pointed out by the US-ASEAN Business Council in a report, the former president’s arrest has intensified political division in the country. Sara Duterte’s impeachment trial has driven the last nail into the coffin of whatever little hope remains for political peace.\n\nIt’s not that the investigation into the flood control controversy, the resulting reduced pu",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"菲律宾比索贬值至64.148比1美元，政府债务创新高至19.95万亿比索，失业率预计升至5.8%。\", \"通胀率虽有所下降但仍高于政府目标，核心通胀率保持不变。\", \"菲律宾2026年GDP增长预期下调至2.7%，为17年来最差表现。\", \"股市指数预计在5550点附近波动，投资者担忧经济增长放缓和政府债务增加。\"]",
       "resolved_url": "",
       "body_zh": "没有伤亡就没有战争。\n\n马科斯政府打击腐败，特别是防洪争议，以及前总统杜特尔特和副总统莎拉·杜特尔特，这场斗争可能没有直接引发当前的经济状况，但这些事件无疑加剧了局势，可以说火上浇油。\n\n截至上周五收盘，比索兑美元汇率仍处于弱势，为64.148比索。政府债务已达到19.95万亿比索的新高。9月份的失业率为5.4%，预计全年将达到5.8%。\n\n尽管11月的通货膨胀率从10月的7.8%小幅下降至7.4%，但1月至11月的平均通货膨胀率仍为5.8%，高于政府设定的2%至4%的目标范围。11月的核心通胀率，剔除了波动较大的食品和能源项目，保持在10月的5.4%不变。\n\n与此同时，菲律宾证券交易所指数上周五收盘于5,544.58点，投资者在考虑国内经济增长前景疲弱和政府债务上升等因素的影响下，对市场持谨慎态度。预计PSEi指数将在2026年底前徘徊在5,550点左右。\n\n甚至国际货币基金组织（IMF）也下调了对菲律宾2026年GDP增长的预测，从之前的3.4%降至2.7%，原因是第三季度GDP增长仅为2.1%，低于预期，下滑至17年来非疫情期间最慢的增长速度。这将是菲律宾自疫情之外最糟糕的经济表现，持续17年。\n\n在7月至9月期间，由于私人消费疲软、政府支出减弱以及净出口为负（因燃料、食品和半导体输入品进口增加），菲律宾国内生产总值仅增长了2.1%。洪水控制腐败指控后实施更严格的项目审查减缓了公共建设，影响了市场情绪。当然，中东冲突导致的能源和食品价格上涨无疑是主要原因，但我们的政府所采取的措施并未起到帮助作用。\n\n根据国际货币基金组织的说法，在中东战争之前，经济增长显著放缓，洪水控制腐败指控后对公共基础设施项目的更严格审查引发了公共建设的急剧下降，并打击了市场信心。国际货币基金组织补充说，能源冲击加剧了这些不利因素。\n\n该组织指出，菲律宾仍在努力恢复公共投资并重建信心，这要追溯到去年的洪水控制丑闻。\n\n世界银行也将2026年菲律宾的GDP增长预测下调至2.5%。\n\n而前总统杜特尔特的ICC审判以及副总统莎拉·杜特尔特因涉嫌不明财富而被弹劾的审判带来的持续争议和不确定性，也无助于恢复我们国家未来的信心。\n\n正如美国-东盟商业委员会在一份报告中指出的那样，前总统的被捕加剧了该国的政治分裂。副总统莎拉·杜特尔特的弹劾审判则彻底摧毁了任何政治和平的希望。",
       "tags": [
@@ -283,10 +1189,10 @@
       "sentiment_score": 0.5,
       "policy_flag": true,
       "entities_json": "[\"BFAR\", \"新加坡公司\", \"小龙虾孵化场\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-06",
       "body_text": "MANILA, Philippines — The Bureau of Fisheries and Aquatic Resources (BFAR) and a Singapore-based firm is set to develop the country’s first commercial-scale crayfish hatchery.\n\nBFAR and Singapore Crawfish Pte. Ltd. have signed a technology cooperation and transfer agreement to establish the Philippines’ first commercial-scale freshwater crayfish hatchery facility.\n\nThe facility will serve as a flagship aquaculture development project.\n\nThe agency said the initiative is expected to support national food security, aquaculture modernization, commodity diversification, technology transfer and generate employment.\n\nThe project is also aimed at developing a sustainable freshwater crayfish industry in the Philippines.\n\nUnder the agreement, BFAR will adopt and replicate commercially proven freshwater crayfish culture technologies and practices from established farming operations in other Asian countries.\n\nThe collaboration will be piloted at the BFAR National Fisheries Development Center in Dagupan City, where the technologies and practices will be tested, validated and adapted to Philippine conditions.\n\nThe facility will take into account local environmental, technical and operational requirements.\n\nThe partnership also seeks to promote research and innovation, strengthen institutional and technical capacities and develop locally appropriate production models.\n\nThese protocols can eventually be transferred and scaled up among local stakeholders.\n\nSingapore Crawfish will provide technical protocols, biosecurity standards, operational guidelines and other recommendations identified in the technology transfer plan.\n\nBFAR will evaluate the recommendations, provide counterpart personnel and monitor project implementation and technology adoption.\n\nPhilstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. With your meaningful insights, help shape the stories that can shape the country. Sign up now!",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"菲律宾将与新加坡公司合作开发首个商业规模小龙虾孵化场。\", \"项目旨在支持国家食品安全、水产养殖现代化、商品多样化和技术转移。\", \"技术将从亚洲其他国家引进并在菲律宾进行测试和适应。\", \"合作将促进研究和创新，增强机构和技术能力。\"]",
       "resolved_url": "",
       "body_zh": "菲律宾马尼拉——渔业和水产资源局（BFAR）与一家新加坡公司即将开发菲律宾首个商业规模小龙虾孵化场。\n\nBFAR 和新加坡小龙虾私人有限公司已签署一项技术合作与转让协议，以建立菲律宾首个商业规模淡水小龙虾孵化设施。\n\n该设施将作为旗舰水产养殖发展项目。\n\n该机构表示，该倡议有望支持国家粮食安全、水产养殖现代化、商品多样化、技术转让和创造就业机会。\n\n该项目还旨在发展菲律宾可持续的淡水小龙虾产业。\n\n根据协议，BFAR 将采用并复制其他亚洲国家已建立的养殖运营中证明有效的淡水小龙虾养殖技术和做法。\n\n该合作将在达沃市的BFAR国家渔业发展中心进行试点，测试、验证并适应当地的菲律宾条件下的技术和实践方法。\n\n该设施将考虑当地环境、技术和运营要求。\n\n该合作伙伴关系还旨在促进研究和创新，加强机构和技术能力，并开发适合当地生产的模式。\n\n这些协议最终可以转移并扩大到当地利益相关者。\n\n新加坡小龙虾将提供技术协议、生物安全标准、操作指南和其他在技术转移计划中确定的建议。\n\nBFAR 将评估建议，提供配套人员，并监督项目实施和技术采纳。",
       "tags": [
@@ -342,10 +1248,10 @@
       "sentiment_score": 0.4,
       "policy_flag": true,
       "entities_json": "[\"菲律宾政府美元债券\", \"CreditSights\", \"经济风险\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-06",
       "body_text": "MANILA, Philippines — CreditSights expects Philippine dollar-denominated government bonds to underperform in 2027 as slowing economic growth, rising energy costs and deteriorating external finances heighten the country’s credit risks.\n\nIn its 2027 emerging market sovereign credit outlook, the research firm maintained its “underperform” recommendation on Philippine sovereign dollar bonds, saying current bond prices do not adequately reflect the risks facing the economy.\n\nCreditSights said Philippine sovereign bond spreads, or the additional yield investors demand over comparable benchmark securities, averaged 98 basis points across different maturities.\n\n“Credit fundamentals have weakened, with slower growth, higher energy-price sensitivity and a less supportive external backdrop now weighing more clearly on the outlook,” it said.\n\nThe Philippine economy expanded by just 2.1 percent in the third quarter as economic activity weakened following the corruption scandal involving public infrastructure projects.\n\nCreditSights warned that disruptions to public investment could also undermine medium-term growth prospects and erode the country’s traditional growth advantage over its peers.\n\nThe research firm expects the Philippines’ current account deficit, which broadly reflects the shortfall in the country’s earnings from transactions with the rest of the world against its payments, to reach 3.6 percent of gross domestic product in 2027.\n\nHigher fuel and commodity import costs are expected to outweigh the recovery in services exports, tourism and remittances from overseas Filipinos.\n\nWhile the country’s foreign exchange reserves remain sizable, covering about twice its short-term external debt, CreditSights noted that this coverage ratio has been declining since 2020.\n\nPersistent inflationary pressures also pose challenges despite aggressive monetary tightening by the Bangko Sentral ng Pilipinas (BSP).\n\nWhile inflation dropped to 7.4 percent in November from 7.8 percent in October, inflation has been well above the government’s two to four percent target for nine straight months.\n\nThe BSP has delivered four consecutive rate hikes, bringing its benchmark interest rate to 5.50 percent.\n\n“However, real rates remain deeply negative, suggesting policy is still not especially restrictive despite rising price pressures,” CreditSights said.\n\nHigher energy prices could further widen the trade deficit and strain government finances, while escalating political tensions add to economic uncertainty.\n\nCreditSights also cited Fitch Ratings’ decision to revise the Philippines’ credit outlook to negative while retaining its investment-grade BBB rating amid weaker growth prospects, elevated government debt and deteriorating external finances.\n\n“Overall, current tight spreads do not appear to fully reflect the downside risks, in our view,” CreditSights said.\n\nPhilstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. With your meaningful insights, help shape the stories that can shape the country. Sign up now!",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"CreditSights预计2027年菲律宾美元政府债券表现不佳，因经济增长放缓、能源成本上升和外部财务状况恶化。\", \"菲律宾主权债券利差平均为98个基点，信用基本面恶化。\", \"预计2027年经常账户赤字占GDP的3.6%，外汇储备覆盖比短期外债下降。\", \"尽管通胀率有所下降但仍高于政府目标，菲律宾央行已连续四次加息。\"]",
       "resolved_url": "",
       "body_zh": "马尼拉，菲律宾 — CreditSights 预计2027年菲律宾本币政府债券的表现将不佳，因为经济增长放缓、能源成本上升以及外部财政状况恶化，增加了该国的信用风险。\n\n在2027年新兴市场主权信用展望中，这家研究机构维持了对菲律宾主权美元债券的“表现不佳”推荐，指出当前的债券价格未能充分反映经济面临的风险。\n\nCreditSights 表示，菲律宾主权债券利差，即投资者要求的收益率与可比基准证券的差额，不同到期日的平均值为98个基点。\n\n“信用基本面已经减弱，经济增长放缓、能源价格敏感度提高以及外部环境的支持力度减弱，现在对前景的影响更加明显。”它表示。\n\n菲律宾经济在第三季度仅增长2.1%，因为随着公共基础设施项目腐败丑闻导致经济活动减弱，经济增长放缓。\n\nCreditSights 警告称，公共投资的中断也可能削弱中期增长前景，并侵蚀该国相对于同行的传统增长优势。\n\n研究机构预计，菲律宾的经常账户赤字将在2027年达到国内生产总值的3.6%，这大致反映了该国与世界其他地区交易所得收入与其支付之间的差额。\n\n更高的燃料和商品进口成本预计将超过服务出口、旅游业和海外菲劳侨汇的复苏。\n\n尽管该国的外汇储备仍然相当可观，足以覆盖其短期外债的两倍，但CreditSights指出，这一覆盖率自2020年以来一直在下降。\n\n尽管菲律宾央行（Bangko Sentral ng Pilipinas，BSP）采取了积极的货币紧缩措施，持续的通胀压力仍然构成挑战。\n\n尽管11月的通胀率从10月的7.8%降至7.4%，但通胀率已经连续九个月高于政府设定的2%至4%的目标。\n\n菲律宾央行已经连续四次加息，将基准利率提高到5.50%。",
       "tags": [
@@ -377,6 +1283,63 @@
       "local_image": "images/7178d0bb0ce506f8.jpg"
     },
     {
+      "id": "7faa4d065e450079",
+      "url": "https://business.inquirer.net/624523/going-green-filinvest-continues-to-innovate-for-resilient-communities",
+      "source_id": "inquirer_biz",
+      "source_name": "Inquirer Business",
+      "lang": "en",
+      "raw_title": "Going green: Filinvest continues to innovate for resilient communities",
+      "raw_summary": "Filinvest has been investing in the future long before sustainability became a market advantage. Years before green developments gained commercial appeal, the Gotianun family-led conglomerate was already putting capital into infrastructure designed to improve resource efficiency and strengthen the resilience of its businesses. That foresight is evident in the investments it made in energy-efficient cooling",
+      "image_url": "https://business.inquirer.net/files/2026/12/1344443.png",
+      "published_at": "2026-12-06T14:51:04+00:00",
+      "fetched_at": "2026-12-06T08:11:06.913910+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "Filinvest 持续创新以建设更具弹性的社区",
+      "summary": "Filinvest 集团在可持续发展方面具有前瞻性，投资于提高资源效率和增强业务弹性的基础设施。",
+      "importance": 3,
+      "tags_json": "[\"Filinvest\", \"可持续发展\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.7,
+      "policy_flag": true,
+      "entities_json": "[\"Filinvest\", \"可持续发展\"]",
+      "first_shown_date": null,
+      "body_text": "Filinvest has been investing in the future long before sustainability became a market advantage.\n\nYears before green developments gained commercial appeal, the Gotianun family-led conglomerate was already putting capital into infrastructure designed to improve resource efficiency and strengthen the resilience of its businesses.\n\nThat foresight is evident in the investments it made in energy-efficient cooling systems and advanced water infrastructure. Guided by its sustainability framework anchored on the principles of being “Green, Inclusive and Resilient,” the Filinvest Group understood early on that the real advantage lies in preparing its developments for tomorrow’s challenges, well before these become costly problems.\n\n“For Filinvest Group, investing in sustainability is about ensuring that our developments across the Group can continue to serve people and their communities well into the future,” Mark Mulingbayan, Chief Sustainability Officer of Filinvest Development Corporation (FDC) said.\n\nWater resilience offers a particularly telling example of that foresight. Years before water security became a more urgent concern amid climate pressures and supply constraints, Filinvest had already begun developing systems that would reduce dependence on conventional sources.\n\nThrough Countrywide Water Services Inc. (CWSI), the Group has invested in desalination, reverse-osmosis treatment, sewage treatment and water reuse. These facilities strengthen water resilience by diversifying supply sources, improving operational reliability, and promoting responsible wastewater management.\n\n“Our aim is to promote water security in Filinvest developments while contributing to the protection of water sources supplying surrounding communities. Ultimately, our goal is to build water systems that can respond not only to normal demand but also to supply interruptions and emergencies,” said Maria Carmen Rosal, President of CWSI.\n\nAt Crimson Resort and Spa Mactan in Cebu for example, a desalination plant produces 470,000 liters daily, supplying the resort and neighboring Seascapes Resort Town. Another plant operated by CWSI at a non-Filinvest Hotel, Dusit Thani Mactan, has a capacity of 250,000 liters per day.\n\nThose early investments paid off particularly during Typhoon Odette in December 2021. Crimson Resort and Spa Mactan’s desalination plant helped provide potable water to nearby communities after the storm disrupted supplies. At Grand Cenia Condominium, also in Cebu, CWSI’s reverse-osmosis facility supplied drinking water that Filinvest employees could collect for their families.\n\n“For us, the investment is not simply about producing water. It is about addressing an actual supply challenge and building greater water resilience. Our experience during Typhoon Odette reinforced that reliable water infrastructure can serve a broader purpose—not only supporting our hotels and residential communities, but also helping employees and nearby residents during times of crisis,” Mark Mulingbayan added.\n\nBeyond strengthening water security, these investments also offer measurable financial returns.\n\nAccording to Rosal, one of the most tangible benefits for developments that",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "https://business.inquirer.net/624523/going-green-filinvest-continues-to-innovate-for-resilient-communities",
+      "body_zh": "Filinvest 在可持续性成为市场优势之前就已开始投资未来。\n\n在绿色开发项目获得商业吸引力之前多年，由Gotianun 家族领导的综合性企业集团就已经投入资本建设旨在提高资源效率并增强其业务韧性的基础设施。”，\n\n我们的目标是在Filinvest开发项目中促进水资源安全，同时保护为周边社区供水的水源。最终，我们的目标是建立能够应对正常需求、供应中断和紧急情况的水系统。”Filinvest公司总裁Maria Carmen Rosal表示。\n\n例如，在宿务的Crimson Resort and Spa Mactan，一座海水淡化厂每天生产47万升水，供应度假村和邻近的Seascapes Resort Town。另一座由CWSI运营的海水淡化厂位于非Filinvest酒店Dusit Thani Mactan，每天产能为25万升。\n\n这些早期的投资在2021年12月的台风Odette期间尤为奏效。Crimson Resort and Spa Mactan的海水淡化厂在风暴中断供水后帮助为附近的社区提供了饮用水。在宿务的Grand Cenia Condominium，CWSI的反渗透设施为Filinvest员工提供了饮用水，供他们为家人使用。\n\n“对我们来说，投资不仅仅是生产水。它关乎解决实际的供应挑战，建立更大的水资源韧性。Odette台风期间的经验强化了我们对可靠水基础设施作用的认识——不仅支持我们的酒店和住宅社区，还能在危机时刻帮助员工和附近居民。”Mark Mulingbayan补充道。\n\n除了增强水资源安全，这些投资还提供了可衡量的财务回报。\n\nRosal表示，对于开发项目而言，最直接的好处之一是",
+      "tags": [
+        "Filinvest",
+        "可持续发展"
+      ],
+      "entities": [
+        "Filinvest",
+        "可持续发展"
+      ],
+      "detail_points": [
+        "Filinvest 集团在可持续发展方面早有布局，投资于节能冷却系统和先进水资源基础设施，旨在提高资源效率和增强业务韧性。",
+        "Filinvest 通过 Countrywide Water Services Inc. 投资于海水淡化、反渗透处理、污水处理和水循环利用，以增强水资源的弹性。",
+        "Filinvest 的目标是确保其开发项目能够在未来继续为人们及其社区服务，特别是在应对未来挑战时。"
+      ],
+      "direct_url": "https://business.inquirer.net/624523/going-green-filinvest-continues-to-innovate-for-resilient-communities",
+      "related_sources": [
+        {
+          "source_name": "Inquirer Business",
+          "url": "https://business.inquirer.net/624523/going-green-filinvest-continues-to-innovate-for-resilient-communities"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "7faa4d065e450079"
+      ],
+      "local_image": "images/7faa4d065e450079.webp"
+    },
+    {
       "id": "d946c28346cfbbfd",
       "url": "https://www.philstar.com/business/2026/12/06/2574826/sti-nets-p514-million-july-september",
       "source_id": "philstar_biz",
@@ -401,10 +1364,10 @@
       "sentiment_score": 0.3,
       "policy_flag": false,
       "entities_json": "[\"STI Education Systems Holdings Inc.\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-06",
       "body_text": "MANILA, Philippines — STI Education Systems Holdings Inc., owner of one of the country’s largest networks of private schools, saw its net income drop in the first quarter of its current fiscal year as enrollment trends, changes in the academic calendar and higher depreciation expense reduced revenue.\n\nSTI recorded a 17-percent decline in net income to P514.1 million from July to September compared to last year’s P619.1 million.\n\nSTI said the group’s core business and revenues, which are mainly from tuition and other school fees, are recognized as income over the corresponding school term or academic year to which they pertain.\n\nAs such, it said revenue distribution across quarters may vary depending on the timing of the school calendar.\n\nTotal enrollment for the group at the start of school year 2026-2027 reached 130,722, down two percent from 132,941 for school year 2025-2026.\n\nThe dip in enrollment resulted in a seven-percent year-on-year decline in gross revenues to P1.34 billion.\n\nSTI said the revenue movement reflects changes in student population and differences in the academic calendar.\n\nThe group said the later start of tertiary classes resulted in fewer instructional days in the three months ending September than in the same period in 2025, partially offset by the earlier start of basic education to junior and senior high school classes.\n\nSTI has three major subsidiaries involved in education: STI Education Services Group (ST ESG), STI West Negros University and iACADEMY.\n\nIts largest subsidiary, STI ESG, recently completed its new campus building in Fairview, Quezon City and renovations at other STI campuses.\n\nOther subsidiaries, STI West Negros University and iACADEMY, also undertook facilities upgrades.\n\nPhilstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. With your meaningful insights, help shape the stories that can shape the country. Sign up now!",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"STI教育系统上半年净收入下降17%，主要因入学人数减少、学费收入下降及折旧费用增加。\", \"STI教育系统总入学人数下降2%，导致收入减少7%。\", \"STI教育系统正在扩大其教育设施，包括新建和翻修多个校区。\", \"STI教育系统表示，收入分布可能因学校日历的不同而变化。\"]",
       "resolved_url": "",
       "body_zh": "马尼拉，菲律宾 — STI 教育系统控股公司是菲律宾最大的私立学校网络之一的所有者，其当前财年第一季度的净利润下降，原因是入学趋势、学术日历的变化以及更高的折旧费用减少了收入。\n\nSTI 在7月至9月期间的净利润下降了17%，从去年同期的6.191亿菲律宾比索降至5.141亿菲律宾比索。\n\nSTI 表示，该集团的核心业务和收入主要来自学费和其他学校费用，这些收入会在相应的学年或学术期内确认为收入。\n\n因此，它表示，各季度的收入分布可能因学校日历的时间安排而有所不同。\n\n2026-2027学年开学时，该集团的总入学人数为130,722人，比2025-2026学年的132,941人下降了2%。\n\n入学人数的下降导致总收入同比下降7%，降至13.4亿菲律宾比索。\n\nSTI 表示，收入变动反映了学生人数的变化以及学术日历的不同。\n\n该集团表示，由于高等教育课程的启动时间较晚，导致截至9月的三个月内教学日较少，但这一影响部分被基础教育向初中和高中课程提前启动所抵消。\n\nSTI 有三大主要子公司涉足教育领域：STI 教育服务集团（ST ESG）、STI 南部西奈大学和 iACADEMY。\n\n其最大的子公司 STI ESG 最近完成了其在奎松市公平区新校区的建设，并对其他 STI 校区进行了翻新。\n\n其他子公司 STI 南部西奈大学和 iACADEMY 也进行了设施升级。\n\nPhilstar.com 是网络空间中最活跃、最有见解和鉴赏力的读者社区之一。凭借您的深刻见解，帮助塑造可能影响国家的故事。现在就注册！",
       "tags": [
@@ -433,236 +1396,6 @@
       "local_image": "images/d946c28346cfbbfd.jpg"
     },
     {
-      "id": "a54a6cc9693450e3",
-      "url": "https://www.philstar.com/business/2026/12/06/2574828/farmers-want-expedite-asf-payouts",
-      "source_id": "philstar_biz",
-      "source_name": "Philstar Business",
-      "lang": "en",
-      "raw_title": "Farmers want to expedite ASF payouts",
-      "raw_summary": "Farmers are calling on the government to hasten the distribution of compensation for hog raisers affected by the African swine fever.",
-      "image_url": "https://media.philstar.com/photos/2026/12/05/asf_2026-12-05_18-57-15.jpg",
-      "published_at": "2026-12-05T16:00:00+00:00",
-      "fetched_at": "2026-12-05T18:36:14.584224+00:00",
-      "category_hint": "economy",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "农民呼吁加快非洲猪瘟补偿金发放",
-      "summary": "农民团体呼吁政府加快非洲猪瘟受影响养殖户的补偿金发放。",
-      "importance": 4,
-      "tags_json": "[\"African swine fever (ASF)\"]",
-      "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.3,
-      "policy_flag": false,
-      "entities_json": "[\"African swine fever (ASF)\"]",
-      "first_shown_date": null,
-      "body_text": "MANILA, Philippines — Farmers are calling on the government to hasten the distribution of compensation for hog raisers affected by the African swine fever (ASF).\n\nThe Samahang Industriya ng Agrikultura (SINAG) said the government must hasten the full payment of all outstanding ASF compensation claims.\n\n“The remaining balance must have a definite funding commitment and payment schedule, not another round of indefinite promises,” the group said.\n\nThe Department of Agriculture earlier said that it is set to release about P326 million worth of compensation claims to ASF affected hog farmers.\n\nSINAG welcomed the release of the funds, noting that it was a long-overdue assistance for backyard and commercial hog raisers who have been waiting for compensation since 2023.\n\nThe group added that the funds represent government recognition of the losses suffered by farmers due to the outbreak.\n\nThe farmer group also called on the DA provide an immediate recovery and repopulation program, including proper access to ASF vaccines, biosecurity assistance, quality breeder stocks, affordable feeds and financing support.\n\nIt also urged the government to address the oversupply of imported pork by raising pork tariffs to 40 percent out-quota and 30 percent in-quota rates.\n\nSINAG likewise urged authorities to address the gap between farmgate and retail pork prices. It added that the burden of keeping food affordable should not fall solely on local producers.\n\nThe group stressed that local hog raisers have continued to sell at low farmgate prices, with some barely recovering production costs.\n\n“Meanwhile, retail pork prices remain stubbornly high. This clearly demonstrates that cheaper imports have not necessarily translated into more affordable pork for consumers. Instead, the pressure has been disproportionately borne by local producers.,” it added.\n\nPhilstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. With your meaningful insights, help shape the stories that can shape the country. Sign up now!",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "菲律宾马尼拉——农民呼吁政府加快非洲猪瘟（ASF）补偿金的发放。\n\n菲律宾农业工业联合会（SINAG）表示，政府必须加快支付所有未结清的ASF补偿金索赔。\n\n该组织表示：“剩余的款项必须有明确的资金承诺和支付计划，而不是又一次无期限的承诺。”\n\n农业部此前表示，计划发放约3.26亿比索的补偿金给受ASF影响的养猪户。\n\nSINAG 对资金的发放表示欢迎，指出这是对家庭式和商业养猪户自2023年以来等待补偿的长期援助。\n\n该组织还表示，这些资金代表了政府对农民因疫情遭受损失的认可。\n\n农民团体还呼吁DA立即提供恢复和复养计划，包括适当的非洲猪瘟疫苗、生物安全援助、优质种猪、可负担饲料和融资支持。\n\n他们还敦促政府通过将进口猪肉关税提高到超配额40%和配额内30%的税率来解决进口猪肉过剩的问题。\n\nSINAG同样呼吁当局解决农场出栏猪肉价格与零售猪肉价格之间的差距。它补充说，保持食品价格可负担不应仅由本地生产商承担。\n\n该团体强调，本地养猪户继续以低价出售，有些甚至未能完全弥补生产成本。\n\n“与此同时，零售猪肉价格仍然居高不下。这清楚地表明，更便宜的进口猪肉并未必然转化为更可负担的猪肉价格。相反，压力主要由本地生产商承担。”它补充说。\n\nPhilstar.com 是网络上最具活力、见解独到的读者社区之一。凭借您的深刻见解，帮助塑造可能影响国家的新闻故事。现在注册！",
-      "tags": [
-        "African swine fever (ASF)"
-      ],
-      "entities": [
-        "African swine fever (ASF)"
-      ],
-      "detail_points": [
-        "菲律宾农民呼吁政府加快非洲猪瘟补偿金发放。",
-        "政府计划发放约3.26亿比索的补偿金给受影响的养猪户。",
-        "农民要求政府提供恢复和复养计划，包括疫苗、生物安全协助等。",
-        "农民认为进口猪肉的过剩供应应通过提高关税来解决。"
-      ],
-      "direct_url": "https://www.philstar.com/business/2026/12/06/2574828/farmers-want-expedite-asf-payouts",
-      "related_sources": [
-        {
-          "source_name": "Philstar Business",
-          "url": "https://www.philstar.com/business/2026/12/06/2574828/farmers-want-expedite-asf-payouts"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "a54a6cc9693450e3"
-      ],
-      "local_image": "images/a54a6cc9693450e3.jpg"
-    },
-    {
-      "id": "8ae43a1e4866c48f",
-      "url": "https://www.philstar.com/business/2026/12/06/2574829/laguna-aquatech-rolls-out-p571-million-infrastructure-service-improvement-program",
-      "source_id": "philstar_biz",
-      "source_name": "Philstar Business",
-      "lang": "en",
-      "raw_title": "Laguna Aquatech rolls out P571- million infrastructure , service improvement program",
-      "raw_summary": "Manila Water Non-East Zone operating unit Laguna Water District Aquatech Resources Corp. continues to deliver gains in water availability, pressure, coverage and operational efficiency through its ongoing P571.73-million infrastructure investment program, enabling more communities across Laguna to enjoy improved water service.",
-      "image_url": "https://media.philstar.com/photos/2026/12/05/blue_2026-12-05_19-15-09.jpg",
-      "published_at": "2026-12-05T16:00:00+00:00",
-      "fetched_at": "2026-12-05T18:36:14.584224+00:00",
-      "category_hint": "economy",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "Laguna Aquatech推出5710万基础设施改善计划",
-      "summary": "Laguna Aquatech推出相关万基础设施改善计划，提高水服务覆盖范围和效率。",
-      "importance": 4,
-      "tags_json": "[\"Laguna Aquatech Resources Corp.\"]",
-      "shock_level": "low",
-      "sentiment": "positive",
-      "sentiment_score": 0.3,
-      "policy_flag": false,
-      "entities_json": "[\"Laguna Aquatech Resources Corp.\"]",
-      "first_shown_date": null,
-      "body_text": "MANILA, Philippines — Manila Water Non-East Zone operating unit Laguna Water District Aquatech Resources Corp. (Laguna Aquatech) continues to deliver gains in water availability, pressure, coverage and operational efficiency through its ongoing P571.73-million infrastructure investment program, enabling more communities across Laguna to enjoy improved water service.\n\nSince assuming joint venture operations in 2024, the company has expanded access to reliable water service across Los Baños, Bay, Calauan, Victoria, Nagcarlan and Sto. Tomas, Batangas, providing connections to an additional 3,526 customers.\n\nWater availability has increased to 97.46 percent, while customers receiving adequate water pressure have risen to 96.15 percent, up significantly from 82 percent at the start of operations.\n\nThe company also achieved a major reduction in non-revenue water , lowering system losses from 35.16 percent to 24.01 percent through sustained leak detection, pipe replacement, and network improvement initiatives. The performance exceeded targets set under the joint venture agreement.\n\nCustomer service has likewise improved, with processing and resolution times for frontline services now averaging seven to ten days, reducing waiting periods and improving service delivery.\n\nSupporting these gains is Laguna Aquatech’s extensive service improvement program covering 111 projects designed to expand water supply, strengthen infrastructure and improve system reliability. Completed projects include pipeline replacement works in Los Baños and Bay, the Dayap Mobile Booster Station in Calauan, and the energization of new water sources in Perez and Bay View.\n\nLaguna Aquatech is also accelerating the installation of advanced DMI Filtration Systems in key facilities as part of its commitment to improving water quality and achieving full compliance with national drinking water standards.\n\n“These improvements reflect our commitment to delivering better, more reliable water services while building a stronger and more resilient water system for the communities we serve,” Laguna Aquatech general manager Ariane Italia-Patricio said.\n\nAs demand continues to grow, Laguna Aquatech remains focused on expanding infrastructure, improving operational efficiency, and ensuring sustainable water services that support long-term community development.\n\nPhilstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. With your meaningful insights, help shape the stories that can shape the country. Sign up now!",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "菲律宾马尼拉——马尼拉水务非东区运营单位拉古纳水区Aquatech资源公司（拉古纳Aquatech）通过其持续进行的5710万菲律宾比索基础设施投资计划，继续在供水量、压力、覆盖率和运营效率方面取得进展，使拉古纳地区的更多社区能够享受到改进的供水服务。\n\n自2024年接管合资运营以来，该公司在洛斯巴诺斯、贝伊、卡劳安、维多利亚、纳加卡尔兰和圣托马斯（塔邦加）地区扩大了可靠供水服务的覆盖面，为3526名新客户提供连接。\n\n供水量已提高到97.46%，而获得充足水压的客户比例上升到96.15%，这一比例从运营初期的82%显著提高。\n\n该公司还通过持续的漏损检测、管道更换和网络改进措施，大幅降低了非收益水的比例，从35.16%降至24.01%，超过了合资协议下的目标。\n\n客户服务也得到了改善，前线服务的处理和解决时间平均为7至10天，减少了等待时间，提高了服务交付效率。\n\n支持这些进展的是拉古纳Aquatech广泛的服务改进计划，涵盖了111个项目，旨在扩大供水、加强基础设施并提高系统可靠性。已完成的项目包括洛斯巴诺斯和贝伊的管道更换工程、卡劳安的Dayap移动增压站以及佩雷斯和贝伊视景新水源的供电。\n\nLaguna Aquatech 正在加快在关键设施中安装先进的 DMI 过滤系统，作为其提高水质并完全符合国家饮用水标准承诺的一部分。\n\n‘这些改进体现了我们致力于提供更优质、更可靠的服务，同时为服务的社区建立一个更强大、更具韧性的水系统，’Laguna Aquatech 总经理 Ariane Italia-Patricio 表示。\n\n随着需求持续增长，Laguna Aquatech 仍然专注于扩展基础设施、提高运营效率，并确保支持长期社区发展的可持续供水服务。\n\nPhilstar.com 是网络空间中最活跃、最具见解和辨别力的读者社区之一。凭借您的深刻见解，帮助塑造可能影响国家的新闻故事。立即注册！']}\n用户请将以下内容翻译成中文，并保持格式不变：“The BSP is expected to cut the RRR by 100 basis points in the coming months, which would release around PHP 150 billion in liquidity to the banking system. This move is aimed at supporting the economy and providing liquidity to banks to finance the government’s infrastructure projects and other economic activities.” {",
-      "tags": [
-        "Laguna Aquatech Resources Corp."
-      ],
-      "entities": [
-        "Laguna Aquatech Resources Corp."
-      ],
-      "detail_points": [
-        "Laguna Aquatech推出相关万基础设施改善计划，提升水服务。",
-        "Laguna Aquatech已为111个项目提供资金，覆盖111个社区，增加3526个客户接入。",
-        "公司通过持续的漏损检测、管道更换和网络改进，将非收入水降低至24.01%。",
-        "Laguna Aquatech正在加速安装先进的DMI过滤系统，以提高水质。"
-      ],
-      "direct_url": "https://www.philstar.com/business/2026/12/06/2574829/laguna-aquatech-rolls-out-p571-million-infrastructure-service-improvement-program",
-      "related_sources": [
-        {
-          "source_name": "Philstar Business",
-          "url": "https://www.philstar.com/business/2026/12/06/2574829/laguna-aquatech-rolls-out-p571-million-infrastructure-service-improvement-program"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "8ae43a1e4866c48f"
-      ],
-      "local_image": "images/8ae43a1e4866c48f.jpg"
-    },
-    {
-      "id": "00bb7e737193588b",
-      "url": "https://www.philstar.com/business/2026/12/06/2574834/dairy-imports-4-9-months",
-      "source_id": "philstar_biz",
-      "source_name": "Philstar Business",
-      "lang": "en",
-      "raw_title": "Dairy imports up 4% in 9 months",
-      "raw_summary": "The country’s dairy imports increased by four percent in the nine months ending September, according to government data.",
-      "image_url": "https://media.philstar.com/photos/2026/12/05/dairy_2026-12-05_19-39-45.jpg",
-      "published_at": "2026-12-05T16:00:00+00:00",
-      "fetched_at": "2026-12-05T18:36:14.584224+00:00",
-      "category_hint": "economy",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "菲律宾九个月进口乳制品增加4%",
-      "summary": "菲律宾九个月进口乳制品增加4%，具体细节与最新进展请查阅原文报道。",
-      "importance": 4,
-      "tags_json": "[\"dairy imports\", \"NDA\"]",
-      "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.3,
-      "policy_flag": true,
-      "entities_json": "[\"dairy imports\", \"NDA\", \"government data\"]",
-      "first_shown_date": null,
-      "body_text": "MANILA, Philippines — The country’s dairy imports increased by four percent in the nine months ending September, according to government data.\n\nThe National Dairy Authority (NDA) reported that total imports of dairy and dairy products in the nine-month period totaled 2.49 billion liters in liquid milk equivalent (LME), higher than the 2.39 billion liters LME the previous year.\n\nThe agency told The STAR that the increase in imports was mainly attributed to higher shipments of skim milk and low-fat milk powder.\n\nImports of skim milk and low-fat milk powder reached 1.09 billion liters LME during the period, a 4.8-percent increase from 1.04 billion liters LME a year ago.\n\nSkim milk powder is mainly used in food manufacturing and is one of the most imported dairy products.\n\nProducts include sweetened condensed milk, ultra-high temperature liquid milk, ice cream and gelato and infant formula.\n\nThe NDA also reported that buttermilk imports reached 320.25 million liters LME, a 0.5 percent decline from 321.86 million liters LME during the same period last year.\n\nImports of whey increased by 1.3 percent to 275.73 million liters LME from 272.29 million liters LME a year ago.\n\nNDA data also showed that the Philippines imported 196.67 million liters LME of cheese, a 5.6-percent increase from 186.2 million liters LME.\n\nMeanwhile, butter and milk fat imports rose by 7.1 percent to 180.14 million liters from 168.28 million liters.\n\nThe country imports most of its dairy demand as local production remains unable to meet the nationwide requirements.\n\nThe Philippines is expected to import more dairy products next year due to steadily growing demand, according to the US Department of Agriculture.\n\nLocal dairy production rose by 30 percent in the first nine months, as total output reached 41.46 million liters from 31.97 million liters last year.\n\nLocal dairy output during the period had only met about 2.46 percent of the country’s milk requirements.\n\nPhilstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. With your meaningful insights, help shape the stories that can shape the country. Sign up now!",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "马尼拉，菲律宾 — 根据政府数据，截至9月的九个月里，该国乳制品进口量增加了4%。\n\n国家奶业局（NDA）报告称，在这九个月期间，乳制品和乳制品的总进口量相当于24.9亿升液态奶（LME），比上一年同期的23.9亿升LME有所增加。\n\n该机构告诉《星报》，进口量增加主要是由于脱脂奶粉和低脂奶粉的进口量增加。\n\n脱脂奶粉和低脂奶粉的进口量在该期间达到了10.9亿升LME，比去年同期的10.4亿升LME增长了4.8%。\n\n脱脂奶粉主要用于食品加工，是进口乳制品中最重要的产品之一。\n\n进口产品包括甜炼乳、超高温灭菌液态奶、冰淇淋和冻酸奶以及婴儿配方奶粉。\n\nNDA 的报告还显示，乳清进口量达到 2.7523 亿升 LME，比去年同期的 2.7229 亿升 LME 增加了 1.3%。\n\n乳脂进口量增加了 0.5%，从去年同期的 3.2186 亿升 LME 增加到 3.2025 亿升 LME。\n\nNDA 的数据显示，菲律宾进口了 1.9667 亿升 LME 的奶酪，比去年同期的 1.862 亿升 LME 增加了 5.6%。\n\n与此同时，黄油和乳脂进口量增加了 7.1%，从 1.6828 亿升增加到 1.8014 亿升。\n\n由于国内生产无法满足全国需求，菲律宾大部分乳制品需求依赖进口。\n\n美国农业部预计，由于需求持续增长，菲律宾明年将进口更多乳制品。",
-      "tags": [
-        "dairy imports",
-        "NDA"
-      ],
-      "entities": [
-        "dairy imports",
-        "NDA",
-        "government data"
-      ],
-      "detail_points": [
-        "菲律宾九个月进口乳制品增加4%，主要进口产品为脱脂奶粉和低脂奶粉，同比增加4.8%。",
-        "进口乳制品包括甜炼乳、超高温液态奶、冰淇淋、果冻和婴儿配方奶粉。",
-        "当地乳制品生产仅能满足全国需求的2.46%，进口需求依然较大。",
-        "预计相关年菲律宾乳制品进口将继续增长。"
-      ],
-      "direct_url": "https://www.philstar.com/business/2026/12/06/2574834/dairy-imports-4-9-months",
-      "related_sources": [
-        {
-          "source_name": "Philstar Business",
-          "url": "https://www.philstar.com/business/2026/12/06/2574834/dairy-imports-4-9-months"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "00bb7e737193588b"
-      ],
-      "local_image": "images/00bb7e737193588b.jpg"
-    },
-    {
-      "id": "65277477d3ba2030",
-      "url": "https://www.philstar.com/business/2026/12/06/2574835/philippines-eyes-higher-export-targets",
-      "source_id": "philstar_biz",
-      "source_name": "Philstar Business",
-      "lang": "en",
-      "raw_title": "Philippines eyes higher export targets",
-      "raw_summary": "The Philippines is seeking to raise export targets until 2028, citing the strong performance of semiconductor and electronic products, the Department of Trade and Industry said.",
-      "image_url": "https://media.philstar.com/photos/2026/12/05/as_2026-12-05_19-42-26.jpg",
-      "published_at": "2026-12-05T16:00:00+00:00",
-      "fetched_at": "2026-12-05T18:36:14.584224+00:00",
-      "category_hint": "economy",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "菲律宾计划提高出口目标",
-      "summary": "菲律宾计划在2028年前提高出口目标，特别是半导体和电子产品的表现强劲。",
-      "importance": 4,
-      "tags_json": "[\"export targets\", \"DTI\"]",
-      "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.3,
-      "policy_flag": true,
-      "entities_json": "[\"export targets\", \"DTI\", \"Philippine Export Development Plan\"]",
-      "first_shown_date": null,
-      "body_text": "MANILA, Philippines — The Philippines is seeking to raise export targets until 2028, citing the strong performance of semiconductor and electronic products, the Department of Trade and Industry (DTI) said.\n\nTrade Assistant Secretary Bianca Pearl Sykimte told reporters that the government’s export goals under the Philippine Export Development Plan (PEDP) are being reviewed, particularly because of the semiconductor and electronics industry’s performance.\n\nShe said the review may result in higher export goals.\n\n“We have to firm up the sectoral level targets. And then we have to, of course, apply the changes to the overall,” she said.\n\nThe last adjustments to the export targets were made last year when the goals were lowered amid uncertainty over the United States’ tariffs and disruptions in global trade routes.\n\nTotal exports of merchandise goods and services are projected to reach between $116.1 billion and $120.2 billion by the end of this year.\n\nIn 2027, total exports are expected to continue growing, reaching as much as $127.4 billion.\n\nFor 2028, the export goal ranges from $132.8 billion to $135.1 billion.\n\nLatest data from the Philippine Statistics Authority showed that merchandise exports hit a historic high of $10.57 billion in October.\n\nThis marked the first time monthly exports breached the $10-billion mark since performance tracking began in 1991.\n\nRecord October merchandise export performance was driven by electronic products, which remained the country’s top export in October, generating $7.40 billion and growing by 77 percent year-on-year.\n\nFrom January to October, merchandise exports also hit a record high of $84.71 billion, surpassing the previous peak of $84.48 billion in 2025.\n\nThis was driven by exports of electronic products, which rose by 37 percent as of end-October to $51.62 billion from $37.64 billion a year ago.\n\nPhilstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. With your meaningful insights, help shape the stories that can shape the country. Sign up now!",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "马尼拉，菲律宾 — 菲律宾正在寻求将出口目标提高至2028年，贸易部（DTI）表示，这主要是由于半导体和电子产品表现出色。\n\n贸易副部长比阿娜·佩尔·西基米特告诉记者，根据菲律宾出口发展计划（PEDP），政府的出口目标正在被重新审查，特别是半导体和电子行业的表现。\n\n她说，审查可能会导致更高的出口目标。\n\n“我们必须巩固各行业的目标。当然，我们必须应用这些变化到总体目标上，”她说。\n\n去年，由于美国关税的不确定性以及全球贸易路线的中断，出口目标曾被下调。\n\n今年年底，商品和服务的总出口额预计将达到1161亿美元至1202亿美元之间。\n\n2027年，总出口额预计将继续增长，达到1274亿美元。\n\n2028年的出口目标范围为1328亿美元至1351亿美元之间。\n\n菲律宾国家统计局最新数据显示，10月份商品出口达到历史最高水平105.7亿美元。\n\n这标志着自1991年开始跟踪出口表现以来，月度出口额首次突破100亿美元大关。\n\n10月份商品出口的历史性表现主要得益于电子产品，该类产品在10月份仍然是国家最大的出口商品，出口额为74亿美元，同比增长77%。\n\n从1月至10月，商品出口也达到了历史最高水平847.1亿美元，超过了2025年的前高844.8亿美元。",
-      "tags": [
-        "export targets",
-        "DTI"
-      ],
-      "entities": [
-        "export targets",
-        "DTI",
-        "Philippine Export Development Plan"
-      ],
-      "detail_points": [
-        "菲律宾计划提高2028年出口目标，因半导体和电子产品的强劲表现。",
-        "2027年菲律宾商品和服务出口预计达到1274亿美元。",
-        "2028年出口目标预计在1328亿至1351亿美元之间。",
-        "相关年相关月菲律宾商品出口创历史新高，达到相关亿美元。"
-      ],
-      "direct_url": "https://www.philstar.com/business/2026/12/06/2574835/philippines-eyes-higher-export-targets",
-      "related_sources": [
-        {
-          "source_name": "Philstar Business",
-          "url": "https://www.philstar.com/business/2026/12/06/2574835/philippines-eyes-higher-export-targets"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "65277477d3ba2030"
-      ],
-      "local_image": "images/65277477d3ba2030.jpg"
-    },
-    {
       "id": "a8822e3be64f9ee8",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZENyN1RPeFJxS0NmdUJLdl9SMld6ODlOcEtkVi1xQ1AzS0hxa1dEaWQ5N3FPbk1kUFFLaVBvR0xYaHZqZTFNOGVIYVZKaWg5U2x3aG9YM3d3UUUxZEUzcEd4TU1aSk9TTlVyWnZ2TkRRTjBFbHlsVEpTd2NIOXRYRV9QTG1OWFpBX0Jibm83MlZHQnlWUzJpSGIxWDhIdEQ1TVR0WDNULVJUY0I2a1Q3QlVoNHdtNmV6MlpWX3BCR2lZZ1dEcWRpX2VGT040eThkeW5SYTJuaw?oc=5",
       "source_id": "gnews_en_country_7dim",
@@ -687,7 +1420,7 @@
       "sentiment_score": 0.5,
       "policy_flag": true,
       "entities_json": "[\"Sinulog节\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-06",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -709,68 +1442,67 @@
       ],
       "source_count": 1,
       "merged_ids": [
-        "a8822e3be64f9ee8"
+        "a8822e3be64f9ee8",
+        "dca9a3fed24e3b20"
       ],
       "local_image": ""
     },
     {
-      "id": "301e85146eaf2bb3",
-      "url": "https://www.philstar.com/business/2026/12/06/2574825/74-filipino-professionals-eye-job-switch-2027",
-      "source_id": "philstar_biz",
-      "source_name": "Philstar Business",
+      "id": "29fda701bca23587",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWjFfaTM4VzFyc0E3c2xWYnd3UlBUR3djaktJM1pKSkdGanpMcF8wMl9NczdMSkJSekx5YkZIaC11Wng1SFo3eFpTYk5lUW5aUl82QkU4UWVaLUx5NDVJeEhqOUcxMFNmUzFYNGZVWThIUnIwMVFVZmVjS1dlT2trOFo1UWd4dXZVUGx4Y3Z4RTNVZ3l5M0xqQV8zRWFreDI0VWfSAacBQVVfeXFMUEFrblh4WUtyUzRNVzBUN1ZBZ1lvUUQ3QllXMVBhYXBDU3hlcV9jWDJmaUdvQS1lTUFIUml3RzZQMVBDQXIzUEJIYW5fZzUzOGVQWllBaURwT0ljU3JkVHNaRWhxV1Jscm50THBZOVlIQWpzXzVPcWdBc3IyZXlfY3k4R3RsSnBUSXFyR2UzYmItWTd2UmVfcWd5azZJaUtmc2tyQm9QV1k?oc=5",
+      "source_id": "gnews_en_country_7dim",
+      "source_name": "The Manila Times",
       "lang": "en",
-      "raw_title": "74% of Filipino professionals eye job switch in 2027",
-      "raw_summary": "Around three out of four Filipino professionals are seeking new jobs next year amid an economic slowdown, according to global talent solutions partner Robert Walters.",
-      "image_url": "https://media.philstar.com/photos/2026/12/05/1_2026-12-05_18-39-06.jpg",
-      "published_at": "2026-12-05T16:00:00+00:00",
-      "fetched_at": "2026-12-05T18:36:14.584224+00:00",
-      "category_hint": "economy",
+      "raw_title": "Why China can’t ignore the Philippines",
+      "raw_summary": "",
+      "image_url": "https://www.bing.com/th?id=ONUT.fcGHtlwOOJ5N3B0auSZthw&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-05T16:05:00+00:00",
+      "fetched_at": "2026-12-06T08:11:06.913910+00:00",
+      "category_hint": "mixed",
       "processed": 1,
       "processed_mode": "llm",
       "is_relevant": 1,
-      "category": "society",
-      "title": "2027年菲律宾专业人士寻求换工作",
-      "summary": "约74%的菲律宾专业人士计划在2027年换工作，尤其是在营销和销售领域。",
+      "category": "diplomacy",
+      "title": "为什么中国不能忽视菲律宾",
+      "summary": "文章讨论了菲律宾在地缘政治中的重要性，以及中国不应忽视菲律宾的存在。",
       "importance": 3,
-      "tags_json": "[\"菲律宾专业人士\", \"换工作\"]",
+      "tags_json": "[\"菲律宾\", \"中国\"]",
       "shock_level": "low",
       "sentiment": "neutral",
       "sentiment_score": 0.3,
-      "policy_flag": false,
-      "entities_json": "[\"菲律宾专业人士\", \"换工作\", \"营销\"]",
+      "policy_flag": true,
+      "entities_json": "[\"菲律宾\", \"中国\"]",
       "first_shown_date": null,
-      "body_text": "MANILA, Philippines — Around three out of four Filipino professionals are seeking new jobs next year amid an economic slowdown, according to global talent solutions partner Robert Walters.\n\nIn a report, Robert Walters found that nearly 74 percent of professionals nationwide are keen to change jobs in 2027.\n\nThe appetite to move is pronounced in marketing, where 94 percent of professionals are looking for a new role, followed by sales at 92 percent and general management at 86 percent, according to Robert Walters.\n\nFurthermore, 95 percent of the marketing professionals surveyed by Robert Walters felt confident about securing a new job in their sector.\n\nMeanwhile, 91 percent of those in administration and business support and 87 percent in sales were confident that they could find new careers in their respective industries next year.\n\nRobert Walters added that engineering and manufacturing professionals are the least confident, with just 57 percent expressing optimism about opportunities in their sector.\n\n“There’s a clear appetite for change across the Philippine workforce. And despite an economic slowdown throughout 2026, we could expect to see greater talent movement next year,” said Andrew Powell, chief commercial officer at Robert Walters.\n\n“This creates an interesting dynamic for businesses because it could lead to an increase in competition for skilled talent. Organizations will need to carefully consider how to attract, and importantly, retain top talent,” Powell added.\n\nPowell said companies should understand what their employees want from their careers if they want to keep them in their workforce. This means that companies must be able to give compelling reasons for their employees to stay, rather than assuming market uncertainty would keep them onboard, he added.\n\nThe Robert Walters’ study showed that salary expectations are aligned between professionals and employers in 2027, with 94 percent of professionals anticipating a salary increase and 96 percent of businesses planning to raise pay.\n\nPhilstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. With your meaningful insights, help shape the stories that can shape the country. Sign up now!",
+      "body_text": "IN just two decades, China has significantly expanded its economic, industrial and military capacities to realize its ambitious vision of national rejuvenation. Once the whipping boy of Western colonial powers during the Opium Wars of the 19th century, China now wants to become a world-class power by 2049, the 100th anniversary of the founding of the People’s Republic. The country aims to dislodge the United States’ economic dominance, reclaim and reassert authority over Taiwan, and consolidate its maritime security over the South China Sea and the Taiwan Strait.\n\nAccording to the International Monetary Fund’s October 2026 report, China’s gross domestic product (GDP) reached $19.63 trillion, five times that of India’s $3.91 trillion and nearly eight times that of Russia’s $2.57 trillion. Yet, China’s economy lags considerably behind the US, whose GDP stood at $30.86 trillion. America’s GDP per capita is $90,000, compared to China’s $14,000.\n\nHowever, China’s economic growth has been phenomenal, owing to its competitive advantages, such as human capital, industrial economies of scale, accelerated infrastructure development, dynamic exports, and integration into global supply chains.\n\nThis economic windfall enabled China to pour enormous resources into its military. According to the 2025 Stockholm Peace Research Institute, China’s military spending reached $336 billion, dwarfing that of Russia ($190 billion), Germany ($114 billion), India ($92.1 billion), and Japan ($62.2 billion). Besides being a nuclear-armed nation, China now has three aircraft carriers, several modern destroyers, frigates and nuclear submarines, ballistic missile systems, and advanced space capabilities. Still, the US military expenditure is estimated at $954 billion, accounting for 33 percent of global military spending.\n\nHow does China’s geopolitical, military and economic ascendancy affect the world order?\n\nDuring the Nov. 19 trilateral meeting between the leaders of China, Russia and the US, Chinese President Xi Jinping raised the specter of the Thucydides Trap, a security predicament where the rise of an emerging power threatens an established one, creating conditions that could lead to war. Xi does not believe such a war is inevitable, but the threat remains.\n\nThrough its Belt and Road Initiative, China has extended its economic reach across Asia, the Middle East and Africa, investing enormous resources in railways, energy facilities, ports and other infrastructure. With deep pockets comes geopolitical influence. This has alarmed Washington’s security hawks, who view China not only as a competitor, but also as a disruptor to the established postwar international order.\n\nThe Philippines, meanwhile, continues to be a stubborn pebble in China’s shoe. The 2016 arbitral ruling in The Hague invalidated China’s claims to historic maritime rights beyond those permitted under the United Nations Convention on the Law of the Sea.\n\nThe modernization of the Philippines’ coastal defense capabilities and its expanding military alliance with the US further complicate China’s strategic calculus. Any armed confrontation with Philippine forces at Ayungin Shoal could invoke the 1951 Mutu",
       "summary_basis": "fulltext",
       "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "菲律宾马尼拉——据全球人才解决方案合作伙伴罗伯特·沃伦特公司的一项报告，在经济放缓的情况下，大约四分之三的菲律宾专业人士计划在2027年寻找新工作。\n\n罗伯特·沃伦特的报告显示，全国近74%的专业人士希望在2027年更换工作。\n\n在营销领域，94%的专业人士正在寻找新的职位，其次是销售领域的92%和一般管理领域的86%，罗伯特·沃伦特表示。\n\n此外，罗伯特·沃伦特对营销专业人士的调查显示，95%的人对在他们所在的行业中找到新工作充满信心。\n\n与此同时，91%的行政和支持业务领域以及87%的销售领域专业人士对明年在各自行业中找到新职业充满信心。\n\n罗伯特·沃伦特还表示，工程和制造业专业人士是最不自信的，只有57%的人对他们在所在行业的机会表示乐观。\n\n菲律宾劳动力市场中明显存在变革的需求。尽管2026年整体经济有所放缓，我们仍预计明年会出现更大的人才流动。”罗伯特·沃伦斯公司的首席商务官安德鲁·鲍威尔表示。\n\n这为业务带来了有趣的动态，因为这可能导致对高技能人才的竞争加剧。组织需要仔细考虑如何吸引并重要地留住顶尖人才，”鲍威尔补充道。\n\n鲍威尔表示，如果希望留住员工，公司必须了解员工对其职业生涯的期望。这意味着公司必须能够提供令人信服的理由让员工留下来，而不是假设市场不确定性会让他们继续留在公司，他补充说。\n\n罗伯特·沃伦斯的研究显示，2027年专业人士和雇主的薪资期望是一致的，94%的专业人士预计薪资会增加，96%的企业计划提高薪资。\n\nPhilstar.com 是网络上最具活力、见解深刻且具有辨别力的读者社区之一。凭借您的深刻见解，帮助塑造能够影响国家的故事。现在就注册！",
+      "resolved_url": "https://www.manilatimes.net/2026/12/06/opinion/columns/why-china-cant-ignore-the-philippines/2484266",
+      "body_zh": "在短短二十年里，中国显著扩大了其经济、工业和军事能力，实现了其雄心勃勃的国家复兴愿景。在19世纪的鸦片战争中，中国曾是西方殖民强权的受害者，如今，中国希望到2049年，即中华人民共和国成立100周年之际，成为世界一流的强国。中国的目标是取代美国的经济主导地位，收回并重新确立对台湾的权威，并巩固其在南中国海和台湾海峡的海上安全。\n\n根据国际货币基金组织2026年10月的报告，中国的国内生产总值（GDP）达到19.63万亿美元，是印度3.91万亿美元的五倍，几乎是俄罗斯2.57万亿美元的八倍。然而，中国的经济仍落后于美国，美国的GDP为30.86万亿美元。美国的人均GDP为9万美元，而中国的为1.4万美元。\n\n然而，中国经济增长极为迅猛，这得益于其竞争优势，如人力资源、工业规模经济、加速基础设施建设、动态出口以及融入全球供应链。\n\n这种经济收益使中国能够投入大量资源发展军事力量。根据2025年斯德哥尔摩国际和平研究所的数据，中国的军事支出达到3360亿美元，远超俄罗斯（1900亿美元）、德国（1140亿美元）、印度（921亿美元）和日本（622亿美元）。除了拥有核武器外，中国现在还拥有三艘航空母舰、多艘现代化驱逐舰、护卫舰和核潜艇、弹道导弹系统以及先进的太空能力。尽管如此，美国的军事支出估计为9540亿美元，占全球军事支出的33%。\n\n中国的地缘政治、军事和经济崛起如何影响世界秩序？\n\n在11月19日中美俄三国领导人三边会议中，中国国家主席习近平提到了修昔底德陷阱的概念，这是一种安全困境，新兴大国的崛起威胁到现有大国，可能导致战争。习近平并不认为这种战争不可避免，但威胁仍然存在。\n\n通过“一带一路”倡议，中国将其经济触角延伸至亚洲、中东和非洲，在铁路、能源设施、港口及其他基础设施方面投入了巨额资源。雄厚的财力带来了地缘政治影响力。这让华盛顿的安全鹰派感到不安，他们不仅将中国视为竞争对手，还视其为对既定战后国际秩序的破坏者。\n\n与此同时，菲律宾继续成为中国脚下的顽石。2016年海牙仲裁裁决否定了中国在《联合国海洋法公约》允许范围之外的历史性海洋权利主张。\n\n菲律宾不断现代化其沿海防御能力，并与美国扩大军事联盟，进一步复杂化了中国的战略考量。在安群礁（Ayungin Shoal）与中国军队发生武装冲突的情况下，1951年共同防御条约可能会被触发。",
       "tags": [
-        "菲律宾专业人士",
-        "换工作"
+        "菲律宾",
+        "中国"
       ],
       "entities": [
-        "菲律宾专业人士",
-        "换工作",
-        "营销"
+        "菲律宾",
+        "中国"
       ],
       "detail_points": [
-        "2027年菲律宾约74%的专业人士计划换工作，营销领域换岗意愿最高。",
-        "94%的营销专业人士对找到新工作充满信心，其次是销售和一般管理。",
-        "工程和制造领域专业人士对就业前景最不乐观，仅57%表示乐观。",
-        "公司需理解员工的职业需求以留住人才，预计薪酬增长将保持一致。"
+        "中国在20年内显著增强了经济、工业和军事实力，目标是到2049年成为世界强国。",
+        "2026年国际货币基金组织报告显示，中国GDP达19.63万亿美元，远超印度和俄罗斯，但不及美国。",
+        "中国军事支出达3360亿美元，远超俄罗斯、德国、印度和日本，但不及美国的9540亿美元。"
       ],
-      "direct_url": "https://www.philstar.com/business/2026/12/06/2574825/74-filipino-professionals-eye-job-switch-2027",
+      "direct_url": "https://www.manilatimes.net/2026/12/06/opinion/columns/why-china-cant-ignore-the-philippines/2484266",
       "related_sources": [
         {
-          "source_name": "Philstar Business",
-          "url": "https://www.philstar.com/business/2026/12/06/2574825/74-filipino-professionals-eye-job-switch-2027"
+          "source_name": "The Manila Times",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWjFfaTM4VzFyc0E3c2xWYnd3UlBUR3djaktJM1pKSkdGanpMcF8wMl9NczdMSkJSekx5YkZIaC11Wng1SFo3eFpTYk5lUW5aUl82QkU4UWVaLUx5NDVJeEhqOUcxMFNmUzFYNGZVWThIUnIwMVFVZmVjS1dlT2trOFo1UWd4dXZVUGx4Y3Z4RTNVZ3l5M0xqQV8zRWFreDI0VWfSAacBQVVfeXFMUEFrblh4WUtyUzRNVzBUN1ZBZ1lvUUQ3QllXMVBhYXBDU3hlcV9jWDJmaUdvQS1lTUFIUml3RzZQMVBDQXIzUEJIYW5fZzUzOGVQWllBaURwT0ljU3JkVHNaRWhxV1Jscm50THBZOVlIQWpzXzVPcWdBc3IyZXlfY3k4R3RsSnBUSXFyR2UzYmItWTd2UmVfcWd5azZJaUtmc2tyQm9QV1k?oc=5"
         }
       ],
       "source_count": 1,
       "merged_ids": [
-        "301e85146eaf2bb3"
+        "29fda701bca23587"
       ],
-      "local_image": "images/301e85146eaf2bb3.jpg"
+      "local_image": "images/29fda701bca23587.jpg"
     },
     {
       "id": "5bba6a1ee0f45c1d",
@@ -797,10 +1529,10 @@
       "sentiment_score": 0.2,
       "policy_flag": false,
       "entities_json": "[\"大米浪费\", \"PhilRice\", \"Be RICEpons\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-06",
       "body_text": "MANILA, Philippines — Rice worth an estimated P24.4 billion goes to waste in the Philippines each year, a loss that prompted a renewed call for half-cup serving options in food establishments, not restrictions on how much people can eat.\n\nBased on 2023 data from the Department of Science and Technology-Food and Nutrition Research Institute, the Philippine Rice Research Institute (PhilRice) estimates that about 11 million sacks of rice are wasted annually, equivalent to the annual rice requirements of 5.17 million Filipinos.\n\nPhilRice deputy executive director for development Karen Eloisa Barroga said the half-cup option is part of Be RICEponsible, a campaign that encourages Filipinos to avoid wasting rice, buy rice grown by Filipino farmers, and choose healthier rice such as unpolished rice and low-glycemic rice. She said diners should remain free to order as much rice as they need.\n\n“We are not asking Filipinos to eat less rice, though proper portions and health considerations like Pinggang Pinoy remain important. Someone who needs two cups of rice should not have to settle for half a cup. The half-cup option simply gives people the choice to order what they can finish,” Barroga said.\n\nThe half-cup option is already covered by 48 local ordinances nationwide. In October, Baguio City strengthened enforcement of its ordinance requiring restaurants and eateries to offer half-cup servings at half the regular price.\n\nBarroga said preventing rice waste can help the government better estimate how much rice the country needs. Rice that ends up in the trash was still bought and had to be supplied. If households and food establishments consistently buy and prepare only what people can finish, and that reduction is reflected in demand projections, the government can avoid planning imports to cover rice that would otherwise go to waste.\n\n“Rice that ends up in the trash is rice the country had to supply, but nobody ate. If we reduce this waste and measure the savings, we can make better projections of how much rice we need to produce or import,” Barroga said.\n\nImporting more rice than the country needs, especially when shipments arrive during the local harvest, can put downward pressure on the prices farmers receive for their palay. More accurate demand projections can help the government bring in enough rice to keep supplies adequate and prices affordable for consumers while protecting farmers from the effects of excess imports.\n\nLocally produced rice accounted for nearly 97 percent of the country’s supply in 2013. This fell to 71.7 percent in 2024 before recovering to 78.1 percent in 2025.\n\n“Producing enough rice remains a challenge as farmland shrinks and weather disturbances affect harvests,” she said.\n\nBarroga emphasized that addressing rice wastage cannot replace the government’s responsibility to increase production particularly as farmers contend with rising production costs, irrigation constraints, and the threat of El Niño.\n\n“Reducing waste is not a substitute for producing more rice. We have to help farmers raise their yields and lower production costs while ensuring that the rice already produced is not wasted,” she said.\n\nThrough the Rice Com",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"每年菲律宾浪费约244亿比索的大米，相当于517万菲律宾人的年需求量。\", \"政府鼓励采用半杯米饭选项，但不限制食客点餐量。\", \"减少浪费有助于政府更准确预测大米需求，避免不必要的进口。\", \"通过减少浪费，菲律宾可以更好地规划大米生产或进口。\"]",
       "resolved_url": "",
       "body_zh": "菲律宾马尼拉——据估计，菲律宾每年浪费的大米价值达244亿比索，这一损失促使人们再次呼吁在餐饮场所提供半杯装米饭选项，而不是限制人们吃多少米饭。\n\n根据菲律宾科技部-食品与营养研究所2023年的数据，菲律宾水稻研究所（PhilRice）估计，每年浪费的大米约1100万袋，相当于517万菲律宾人的年大米需求量。\n\n菲律宾水稻研究所发展副所长卡伦·埃洛伊萨·巴罗加表示，半杯装米饭是“负责任吃米”运动的一部分，该运动鼓励菲律宾人避免浪费大米、购买菲律宾农民种植的大米，并选择更健康的大米，如糙米和低血糖指数大米。她表示，用餐者应自由选择需要多少米饭。\n\n“我们不是要求菲律宾人少吃米饭，尽管适量和健康考虑仍然很重要。需要两杯米饭的人不应该只能选择半杯。半杯装米饭只是给人们选择他们能吃完的米饭的权利。”巴罗加说。\n\n半杯装米饭已经在全国48个地方性法规中得到涵盖。今年10月，巴古伊市加强了其法规的执行力度，要求餐馆和餐饮场所以半价提供半杯装米饭。\n\n巴罗加表示，防止大米浪费可以帮助政府更好地估算国家所需的大米量。最终被扔掉的大米已经购买并需要供应。如果家庭和餐饮场所始终只购买和准备人们能吃完的大米，并且这种减少反映在需求预测中，政府就可以避免计划进口来覆盖本会浪费的大米。\n\n“最终被丢弃的大米是国家原本需要供应但没有人食用的大米。如果我们减少这种浪费并衡量节省下来的部分，我们就可以更好地预测我们需要生产或进口多少大米。”巴罗加说。\n\n当进口的大米超过国家需求，尤其是在当地收获期间收到货物时，这可能会对农民的稻谷价格产生下行压力。更准确的需求预测可以帮助政府进口足够的大米，以保持供应充足且价格对消费者来说负担得起，同时保护农民免受过度进口的影响。\n\n2013年，本地生产的稻米占国家供应量的近97%。到2024年，这一比例降至71.7%，但在2025年回升至78.1%。\n\n“随着可耕地面积减少和天气干扰影响收获，生产足够的大米仍然是一个挑战。”她说。\n\n巴罗加强调，解决大米浪费问题不能替代政府增加生产的责任，特别是在农民面临生产成本上升、灌溉限制和厄尔尼诺威胁的情况下。\n\n“减少浪费不是增加大米生产的替代方案。我们必须帮助农民提高产量并降低生产成本，同时确保已经生产的大米不会被浪费。”她说。",
       "tags": [
@@ -830,124 +1562,6 @@
         "5bba6a1ee0f45c1d"
       ],
       "local_image": "images/5bba6a1ee0f45c1d.jpg"
-    },
-    {
-      "id": "4c805f3f003a2cf4",
-      "url": "https://www.philstar.com/business/2026/12/06/2574833/philippines-oman-seek-stronger-economic-ties",
-      "source_id": "philstar_biz",
-      "source_name": "Philstar Business",
-      "lang": "en",
-      "raw_title": "Philippines, Oman seek stronger economic ties",
-      "raw_summary": "The Philippines and Oman are taking steps to deepen bilateral ties, including efforts to address double taxation on trade and investment.",
-      "image_url": "https://media.philstar.com/photos/2026/12/05/sasa_2026-12-05_19-36-19.jpg",
-      "published_at": "2026-12-05T16:00:00+00:00",
-      "fetched_at": "2026-12-05T18:36:14.584224+00:00",
-      "category_hint": "economy",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "diplomacy",
-      "title": "菲律宾与阿曼寻求深化经济合作",
-      "summary": "菲律宾与阿曼在阿曼首都马斯喀特举行第6届联合双边咨询会议，讨论加强贸易和投资等领域的合作。",
-      "importance": 3,
-      "tags_json": "[\"菲律宾\", \"阿曼\"]",
-      "shock_level": "low",
-      "sentiment": "positive",
-      "sentiment_score": 0.6,
-      "policy_flag": true,
-      "entities_json": "[\"菲律宾\", \"阿曼\", \"联合双边咨询会议\"]",
-      "first_shown_date": null,
-      "body_text": "MANILA, Philippines — The Philippines and Oman are taking steps to deepen bilateral ties, including efforts to address double taxation on trade and investment.\n\nForeign Affairs Secretary Ma. Theresa Lazaro and Omani Foreign Minister Sayyid Badr Albusaidi co-chaired the 6th Philippines-Oman Joint Bilateral Consultation Meeting (JBCM) in Muscat, elevating the mechanism to the ministerial level as the two countries marked 46 years of diplomatic relations.\n\nBoth officials reviewed the progress of bilateral relations and identified concrete opportunities to deepen cooperation in trade and investment, labor and migration, energy and food security, tourism, culture, diplomatic training and air services.\n\nThe DFA noted a key outcome of the meeting was the initialing by both foreign ministers of the Philippines-Oman Agreement on the Avoidance of Double Taxation, an important step toward creating a more conducive environment for trade and investment between the two countries.\n\nBoth countries also welcomed progress in negotiations on the Investment Promotion and Protection Agreement and expressed their commitment to advancing its conclusion.\n\nThe DFA said both sides underscored the importance of translating economic opportunities into concrete partnerships, including through business-to-business engagements such as the Oman-Philippines Investment Forum, as well as strengthening institutional cooperation and people-to-people ties.\n\nLazaro and her counterpart likewise exchanged views on developments in the Association of Southeast Asian Nations and the Middle East, and explored opportunities for closer cooperation in regional and multilateral fora.\n\nThe DFA said both officials agreed to sustain the momentum in bilateral relations through regular dialogue, high-level exchanges and practical cooperation that delivers tangible benefits to the peoples of the Philippines and Oman.\n\nPhilstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. With your meaningful insights, help shape the stories that can shape the country. Sign up now!",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "马尼拉，菲律宾 — 菲律宾与阿曼正在采取措施深化双边关系，包括努力解决贸易和投资中的双重征税问题。\n\n菲律宾外交部秘书玛·特蕾莎·拉扎罗和阿曼外交大臣萨伊德·巴德·阿尔布赛迪共同主持了在马斯喀特举行的菲律宾-阿曼第6届双边联合磋商会议（JBCM），将这一机制提升至部长级，以纪念两国建立外交关系46周年。\n\n两国官员回顾了双边关系的进展，并确定了深化贸易和投资、劳动力和移民、能源和粮食安全、旅游、文化、外交培训和航空服务等领域合作的具体机会。\n\n菲律宾外交部指出，会议的一个重要成果是两国部长共同签署了菲律宾-阿曼避免双重征税协议，这是为两国贸易和投资创造更有利环境的重要一步。\n\n两国还欢迎投资促进和保护协议谈判取得的进展，并表达了推进该协议达成的承诺。\n\n菲律宾外交部表示，双方强调将经济机会转化为具体合作的重要性，包括通过商务对接活动，如阿曼-菲律宾投资论坛，以及加强机构合作和人员往来。\n\n拉扎罗与其同行还就东南亚国家联盟和中东的发展情况交换了意见，并探讨了在区域和多边论坛中深化合作的机会。\n\n菲律宾外交部表示，双方官员一致同意通过定期对话、高层互访和实际合作来维持双边关系的势头，这些合作能够为菲律宾和阿曼两国人民带来切实的好处。\n\nPhilstar.com 是网络上最具活力、见解独到的读者社区之一。凭借您的深刻见解，帮助塑造能够影响国家的新闻故事。现在就注册吧！",
-      "tags": [
-        "菲律宾",
-        "阿曼"
-      ],
-      "entities": [
-        "菲律宾",
-        "阿曼",
-        "联合双边咨询会议"
-      ],
-      "detail_points": [
-        "菲律宾与阿曼深化双边关系，提升至部长级机制。",
-        "双方同意解决双重征税问题，推进投资促进与保护协议。",
-        "计划通过商务论坛和人员交流加强经济合作。",
-        "双方承诺在东盟和中东地区加强合作。"
-      ],
-      "direct_url": "https://www.philstar.com/business/2026/12/06/2574833/philippines-oman-seek-stronger-economic-ties",
-      "related_sources": [
-        {
-          "source_name": "Philstar Business",
-          "url": "https://www.philstar.com/business/2026/12/06/2574833/philippines-oman-seek-stronger-economic-ties"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "4c805f3f003a2cf4"
-      ],
-      "local_image": "images/4c805f3f003a2cf4.jpg"
-    },
-    {
-      "id": "f894cc5e7b8ce739",
-      "url": "https://www.philstar.com/business/2026/12/06/2574824/ayalas-paolo-borromeo-joins-ipeople-board",
-      "source_id": "philstar_biz",
-      "source_name": "Philstar Business",
-      "lang": "en",
-      "raw_title": "Ayala’s Paolo Borromeo joins iPeople board",
-      "raw_summary": "Ayala Corp. managing director Paolo Borromeo has joined the board of iPeople Inc., the listed education joint venture between the Yuchengco and Ayala groups.",
-      "image_url": "https://media.philstar.com/photos/2026/12/05/paolo_2026-12-05_18-20-33.jpg",
-      "published_at": "2026-12-05T16:00:00+00:00",
-      "fetched_at": "2026-12-05T18:36:14.584224+00:00",
-      "category_hint": "economy",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "Ayala Corp.董事加入iPeople董事会",
-      "summary": "Ayala Corp.的Paolo Borromeo加入iPeople董事会，负责教育领域投资。",
-      "importance": 3,
-      "tags_json": "[\"Ayala Corp.\", \"iPeople\"]",
-      "shock_level": "low",
-      "sentiment": "positive",
-      "sentiment_score": 0.6,
-      "policy_flag": true,
-      "entities_json": "[\"Ayala Corp.\", \"iPeople\", \"教育领域\"]",
-      "first_shown_date": null,
-      "body_text": "MANILA, Philippines — Ayala Corp. managing director Paolo Borromeo has joined the board of iPeople Inc., the listed education joint venture between the Yuchengco and Ayala groups.\n\nBorromeo was elected to iPeople’s board of directors, replacing Gerardo Ablaza Jr., who resigned.\n\nBorromeo, previously group head for corporate strategy and development at Ayala, was also appointed to iPeople’s executive committee and remuneration committee.\n\nWith focus on investments in the education sector, iPeople is a holding company under House of Investments Inc. of the Yuchengco Group of Companies and Ayala.\n\nAs Ayala’s chief social infrastructure officer, Borromeo is responsible for optimizing the positive impact of the group’s social infrastructure businesses, specifically its health care (AC Health), education (iPeople) and community development and livelihood programs (Ayala Foundation).\n\nHe is currently vice chairman of the board of AC Health, after serving as president and CEO from 2015 until 2026. He also currently serves as the vice chairman of Ayala Foundation.\n\nPrior to joining Ayala, Borromeo was a principal at a strategy consulting firm based in San Francisco, California.\n\nHe earned his Bachelor of Science in Management Engineering from Ateneo de Manila University and his Master’s in Business Administration with honors from the Wharton School at the University of Pennsylvania.\n\nPhilstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. With your meaningful insights, help shape the stories that can shape the country. Sign up now!",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "菲律宾马尼拉——Ayala Corp. 的董事总经理Paolo Borromeo已加入iPeople Inc.的董事会，iPeople Inc.是Yuchengco集团和Ayala集团的上市公司教育合资企业。\n\nBorromeo被选举为iPeople的董事会成员，接替辞职的Gerardo Ablaza Jr.。\n\nBorromeo此前担任Ayala集团的企业战略与开发负责人，还被任命为iPeople的执行委员会和薪酬委员会成员。\n\n专注于教育领域的投资，iPeople是Yuchengco集团的House of Investments Inc.和Ayala集团的控股公司。\n\n作为Ayala集团的社会基础设施负责人，Borromeo负责优化集团社会基础设施业务的积极影响，特别是其医疗保健（AC Health）、教育（iPeople）和社区发展及生计项目（Ayala Foundation）。\n\n他目前担任AC Health董事会副主席，此前从2015年至2026年担任总裁兼首席执行官。他还目前担任Ayala Foundation的副主席。\n\n在加入Ayala之前，Borromeo是位于加利福尼亚州旧金山的一家战略咨询公司的合伙人。\n\n他毕业于亚尼奥多马尼拉大学，获得管理工程学士学位，并以优异成绩获得宾夕法尼亚大学沃顿商学院工商管理硕士学位。\n\nPhilstar.com 是网络上最具活力、见解独到且具有辨别力的读者社区之一。凭借您的深刻见解，帮助塑造能够影响国家的新闻故事。现在就注册！",
-      "tags": [
-        "Ayala Corp.",
-        "iPeople"
-      ],
-      "entities": [
-        "Ayala Corp.",
-        "iPeople",
-        "教育领域"
-      ],
-      "detail_points": [
-        "Ayala Corp.董事Paolo Borromeo加入iPeople董事会。",
-        "Borromeo接替Ablaza Jr.成为iPeople董事会成员。",
-        "Borromeo同时加入iPeople的执行委员会和薪酬委员会。",
-        "Borromeo负责优化教育等领域的积极影响。"
-      ],
-      "direct_url": "https://www.philstar.com/business/2026/12/06/2574824/ayalas-paolo-borromeo-joins-ipeople-board",
-      "related_sources": [
-        {
-          "source_name": "Philstar Business",
-          "url": "https://www.philstar.com/business/2026/12/06/2574824/ayalas-paolo-borromeo-joins-ipeople-board"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "f894cc5e7b8ce739"
-      ],
-      "local_image": "images/f894cc5e7b8ce739.jpg"
     }
   ]
 }
