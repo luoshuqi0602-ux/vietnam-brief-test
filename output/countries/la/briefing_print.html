@@ -50,6 +50,7 @@
     a { color: inherit; text-decoration: none; }
 
     .sheet {
+      --fit: 1;
       width: 210mm;
       height: 296.5mm;
       max-height: 296.5mm;
@@ -652,7 +653,7 @@
   </style>
 </head>
 <body>
-  <div class="sheet tier-spacious" id="sheetRoot">
+  <div class="sheet tier-spacious" id="sheetRoot" data-page="1">
     <header class="ib-banner">
       <div>
         <div class="bn-kicker">LAOS DAILY BRIEFING · MORNING RESEARCH NOTE</div>
@@ -660,7 +661,7 @@
         <p class="bn-sub">覆盖政治、经济、文化、社会、生态、对外外交与军事七大维度的老挝每日精选动态</p>
       </div>
       <div class="bn-right">
-        <div class="bn-date">2026年12月6日 星期日 · 16:13 (UTC+8)</div>
+        <div class="bn-date">2026年12月6日 星期日 · 20:42 (UTC+8)</div>
         <div class="bn-meta">
           <span>ISSUE 20261206</span>
           <span>·</span>
@@ -679,42 +680,44 @@
 
     <footer class="foot">
       <div class="foot-left">点击标题可跳转网站免翻墙读中文全文 · 仅供内部研究参考 · 新闻内容与配图版权归原媒体所有</div>
-      <div class="foot-right"><a class="foot-link" href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/la/" target="_blank" rel="noopener noreferrer">luoshuqi0602-ux.github.io/vietnam-brief-test/countries/la</a> · v2.1.0 · 1/1</div>
+      <div class="foot-right"><a class="foot-link" href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/la/" target="_blank" rel="noopener noreferrer">luoshuqi0602-ux.github.io/vietnam-brief-test/countries/la</a> · v2.2.0 · 1/1</div>
     </footer>
   </div>
 
   <script>
-    (function fitToOnePage() {
-      var root = document.documentElement;
-      var sheet = document.getElementById("sheetRoot");
-      var wrap = document.getElementById("contentWrap");
-      var grid = document.getElementById("briefGrid");
-      if (!wrap || !grid) return;
-
-      function isOverflowing() {
+    (function fitAllSheets() {
+      function isOverflowing(wrap, grid, colL, colR) {
         var avail = wrap.clientHeight;
         if (avail <= 0) return false;
         if (grid.scrollHeight > avail + 1) return true;
-        var colL = document.getElementById("colLeft");
-        var colR = document.getElementById("colRight");
         if (colL && colL.scrollHeight > avail + 1) return true;
         if (colR && colR.scrollHeight > avail + 1) return true;
         return false;
       }
 
-      var scale = 1.0;
-      while (scale > 0.62 && isOverflowing()) {
-        scale = Math.round((scale - 0.02) * 1000) / 1000;
-        root.style.setProperty("--fit", String(scale));
-      }
-      if (isOverflowing() && sheet) {
-        sheet.classList.add("tight-clamp");
-        while (scale > 0.56 && isOverflowing()) {
+      var sheets = document.querySelectorAll(".sheet");
+      for (var i = 0; i < sheets.length; i++) {
+        var sheet = sheets[i];
+        var wrap = sheet.querySelector(".content-wrap");
+        var grid = sheet.querySelector(".ib-grid");
+        if (!wrap || !grid) continue;
+        var colL = sheet.querySelector(".col-main");
+        var colR = sheet.querySelector(".ib-sidebar");
+
+        var scale = 1.0;
+        while (scale > 0.62 && isOverflowing(wrap, grid, colL, colR)) {
           scale = Math.round((scale - 0.02) * 1000) / 1000;
-          root.style.setProperty("--fit", String(scale));
+          sheet.style.setProperty("--fit", String(scale));
         }
+        if (isOverflowing(wrap, grid, colL, colR)) {
+          sheet.classList.add("tight-clamp");
+          while (scale > 0.56 && isOverflowing(wrap, grid, colL, colR)) {
+            scale = Math.round((scale - 0.02) * 1000) / 1000;
+            sheet.style.setProperty("--fit", String(scale));
+          }
+        }
+        sheet.setAttribute("data-fit-scale", String(scale));
       }
-      if (sheet) sheet.setAttribute("data-fit-scale", String(scale));
     })();
   </script>
 </body>

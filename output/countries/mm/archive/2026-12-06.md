@@ -1,5 +1,11 @@
 # 缅甸国别动态每日简报 (2026-12-06)
-> 更新时间：2026-12-06 16:18 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 8 条（高冲击候选 1 条）
+> 更新时间：2026-12-06 20:44 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 13 条（高冲击候选 1 条）
+
+## 1. 政治：党政会议、政策、法治与治理（1 条）
+
+1. **2017年我在缅甸报道了一起屠杀事件，现在种族灭绝判决提醒我们证人证词的重要性**
+   - 2017年在缅甸发生的屠杀事件，现在种族灭绝判决再次强调了证人证词的重要性。
+   - 来源：The Guardian（12-06 19:02） | 情绪：中性 | 主体：敏昂莱 / 缅甸国家管理委员会 | [原文](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNVjAzWUd3Tk5xdmpkVVY3aWJZMmZSTVUwRDFkTi1WbFlza2N6WERDX20zRi1qeHMtcDR6TnlZLU5ybG9TWklObFp0UkVkclNZdVZuYzdYZHpYNUhONldPaUo5Ny1sNkZyenhJOVd4em5Eanp1OENFZDdZWFM4UGhTeDVsY3FIck9jbzBpVnh6T25RcE5HR2NRR2puMm5XbnV0QjYtSndZR1VrYVF6VktZdjUtSjY4SUZUQW94d2hhZzVyTVAzVU9Rbk9oWXVseGcxUnV2Y2NPRGlaclBHT2JyajZrNFk2X3M1RVMzeFIzMU1FaGU2Z1E?oc=5)
 
 ## 2. 经济：发展、产业、财税、金融与贸易（1 条）
 
@@ -7,7 +13,17 @@
    - 泰国副总理阿努廷再次访问厦门，与缅甸外长及商业副总理讨论新能源与缅甸稀土合作。
    - 来源：新浪网（12-06 07:28） | 情绪：偏多 | 主体：阿努廷 / 缅甸稀土 | [原文](https://news.google.com/rss/articles/CBMic0FVX3lxTE1PMHpVNVl0ZDhRdFJtZDhCYmNTNDNBM2tBY2hYUFdJSUhXZEhRelhjcXpxcldYWTg4ejlrQVhqVHVPbXZVZ2RGNEo3eFNqVzN0WFhBMlhqZG5fXy1OUEdwSm8wSFp3Sk1TQmRUcWkzX3FMcGs?oc=5)
 
-## 6. 对外外交：国际交往与双多边合作（6 条）
+## 4. 社会：教育、医疗、民生与公共安全（2 条）
+
+1. **马来西亚计划遣返1450名缅甸公民回国**
+   - 马来西亚计划遣返1450名缅甸公民回国，涉及非法移民问题
+   - 来源：Anadolu Ajansı（12-06 17:09） | 情绪：中性 | [原文](https://news.google.com/rss/articles/CBMivAFBVV95cUxOZ21xTmZyQ2NRMUdGTUY0X09jVWZqSzNvcl9oZkhEa1VLWDhKTmdWSk9udGZOUEtjRlpHdEJhcmdzZVNNN3VEeHZVOXhvVmVROFRpRTVYWG5tdnZLOEVpQWZsV3VkTHR0V0FkMmh0V3k4U0ZSM3pCaFR1Yko5UW5WZFlMY0NOOXNtbFQzMVk1SHBxTDBpUEwwS3VrSU93c2xVVkNGclFGcXJEeFQ2cWRfempaX3dFQnY2VkJ3ZA?oc=5)
+
+2. **FBI打击缅甸电诈，切断40个诈骗中心互联网和电话线路**
+   - 美国联邦调查局(FBI)打击缅甸电诈，切断40个诈骗中心的互联网和电话线路
+   - 来源：Sohu（12-06 16:15） | 情绪：中性 | [原文](https://news.google.com/rss/articles/CBMijAFBVV95cUxPUkhkYy1WeWJ0Tk1DdDVHanhiRHhZWUVkMDA4TjNZVkpDU3VkaWtZQWI1S1ZrZzNtc2dwb2NIWmp1bVFjTDY0Zzk4aUF4NTh6VVRpYjB2bWZCMTI2SFRKTzRvc2tJRU5TZ3lvR0VKY0llaXdDLVpScUQyVC1XcG1QUTA4bllkRl9zUkM1dQ?oc=5)
+
+## 6. 对外外交：国际交往与双多边合作（7 条）
 
 1. **联合国最高法院认定缅甸犯有罗兴亚种族灭绝罪** [高冲击候选]
    - 联合国最高法院认定缅甸对罗兴亚人犯有种族灭绝罪。
@@ -33,8 +49,16 @@
    - 缅甸代表团出席越南举办的28届GMS部长级会议及相关会议。
    - 来源：Global New Light Of Myanmar（12-06 00:01） | 情绪：中性 | 主体：缅甸代表团 / GMS部长级会议 | [原文](https://www.gnlm.com.mm/myanmar-attends-28th-gms-ministerial-conference-related-meetings/)
 
-## 7. 军事：国防建设与防务安全（1 条）
+7. **印度外交部重申中央权威，回应缅甸和平倡议**
+   - 印度外交部回应缅甸和平倡议，重申中央权威
+   - 来源：Ukhrul Times（12-06 14:37） | 情绪：中性 | [原文](https://news.google.com/rss/articles/CBMirAFBVV95cUxOdFZXMEFhazJZYUdqTHd3VXlZTnpmaXc3bGdKam5aUVhhdk5FaGlLdHN3dG9HY2F5enpCRV9oUlVZU1VkRDA3U2lWNHhsMVhZcC1WcEtEU3VyNlpKYVBwNG1nWDFmRzhhWU5NeDA3NHhWZVRiRUlXX3FXNHE4cVU5VFh1SkIzVlk2SXgycHZ3Q3o4NGk0WkNPYmVlOVJtNzJlaEVZbUpFa19wVFh1?oc=5)
+
+## 7. 军事：国防建设与防务安全（2 条）
 
 1. **缅甸军方‘4926’行动三个月未见成效**
    - 缅甸军方的‘4926’行动在三个月内未能取得进展。
    - 来源：Narinjara News（12-06 03:30） | 情绪：偏空 | 主体：缅甸军方 / Operation 4926 | [原文](https://news.google.com/rss/articles/CBMib0FVX3lxTE5aQVduS0lqdlB5OTZadGY3MGVwY1JORjRvRnlONUItVEdiMHNOdlNTMEdkd3RkMlFHR01ZalRyM081amJYZmw2cjhXSHZnWkI5MFZGcmRqT21HQTJJTnZTRWxLZTRrVDZscTR0UzloSQ?oc=5)
+
+2. **阿克伦军领导人被泰国机场拘留**
+   - 泰国移民当局在曼谷机场拘留了阿克伦军高级领导人，缅甸方面呼吁泰国政府释放此人。
+   - 来源：Myanmar Now（12-06 17:43） | 情绪：偏空 | 主体：敏昂莱 / 缅甸国家管理委员会 | [原文](https://myanmar-now.org/en/news/arakan-army-leader-reportedly-detained-at-bangkok-airport/)

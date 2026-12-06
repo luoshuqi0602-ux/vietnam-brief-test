@@ -1,15 +1,40 @@
 {
   "country": "la",
   "country_zh": "老挝",
-  "level": "ok",
-  "level_label": "✅ 运行正常",
-  "message": "全部信源与功能正常",
-  "checked_at": "2026-12-06T16:13:48+08:00",
+  "level": "degraded",
+  "level_label": "⚠️ 部分异常",
+  "message": "6 个信源抓取失败（中文老挝政经快讯、国际外媒老挝政经、老挝外交防务与社会生态动态、老挝央行与主权债线索等）",
+  "checked_at": "2026-12-06T20:43:06+08:00",
   "sources_total": 13,
-  "sources_failed": [],
+  "sources_failed": [
+    {
+      "name": "中文老挝政经快讯",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+    },
+    {
+      "name": "国际外媒老挝政经",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+    },
+    {
+      "name": "老挝外交防务与社会生态动态",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+    },
+    {
+      "name": "老挝央行与主权债线索",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+    },
+    {
+      "name": "老挝本土英文媒体聚合",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+    },
+    {
+      "name": "老挝铁路、能源与矿产FDI",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+    }
+  ],
   "sources_empty": [],
   "curated_count": 1,
   "ai_enabled": true,
-  "ai_processed_this_run": 13,
+  "ai_processed_this_run": 2,
   "fx_ok": true
 }

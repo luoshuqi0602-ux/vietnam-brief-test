@@ -1,29 +1,29 @@
 # 印尼国别动态每日简报 (2026-12-06)
-> 更新时间：2026-12-06 16:10 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 3 条）
+> 更新时间：2026-12-06 20:40 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 3 条）
 
 ## 1. 政治：党政会议、政策、法治与治理（5 条）
 
-1. **普拉博沃称其任内已创造超过500万个工作岗位**
-   - 印尼总统普拉博沃表示在其任内已创造超过500万个工作岗位，以吸收劳动力。
-   - 来源：安塔拉通讯社（英文）（12-06 15:52） | 情绪：偏多 | 主体：普拉博沃 / 印尼政府 | [原文](https://en.antaranews.com/news/447831/over-5-million-jobs-created-in-two-years-of-tenure-prabowo-says)
+1. **普拉博沃称其政府两年内创造了超过500万个工作岗位**
+   - 印尼总统普拉博沃声称其政府在两年内创造了超过500万个工作岗位。
+   - 来源：Jakarta Globe（12-06 19:21） | 情绪：偏多 | 主体：普拉博沃 / 印尼政府 | [原文](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaE9lRTNpN1ZvTWhCN3NUc0JDeEh2NjdobHVUNmhYVzRJT19sWWtXeUxJakpJNzBTYkRRTVFOUnFtemc2cFBucWNoUVlsTnlUMElmVXFEQVFFeGxRUHAyVkd3QjEzX29Tc0VPZ2x1TEdpT2JWTThWd3JCdURGZnhPOXVIcDBZWHY3d0FUQWtBVFlBSzN2SnluOHdBUjNyZHI1MFoxQm9FQ1UyWDA?oc=5)
 
-2. **印尼总统普拉博沃：腐败泛滥将导致国家崩溃**
+2. **普拉博沃继续完善适应当前时代的政策**
+   - 印尼总统普拉博沃表示将继续完善政策以适应当前时代。
+   - 来源：Antara News EN（12-06 18:55） | 情绪：偏多 | 主体：普拉博沃 / 印尼政府 | [原文](https://news.google.com/rss/articles/CBMipAFBVV95cUxQRW1FRDUzVW5xZTZ0VGJHZXRTVHhPRDFZNGFUQkxWSTVtWmtBUHZCOU9OTUVoc0NTd1RaRGc0eGZfQkdwWWJ5YlN5VF9NUWV6MW91LU10OFhLRm9sTThqUGl3Y1o1ci1ENjU1ZU5MY1RQczZJVXpoTWNoZktJOElQaDJ3dFdVM2EtZDNhVERPS1FkamVKbWEwbGxGQTZGcmNlTnJNRtIBqgFBVV95cUxOR1JlSFFNSjlLY0tkOTd6eElVRnlaWUJaS0cxeGlVemZHcm5kWTJvUmVqaldoc2N3Yjk5NzRrNExjcFJEVFRkMHFhZVpmM3ljTVZvQ25KOE53SjA3Zkc0VV9acFdPckk4LWJRU29tUWR2YW50dEpMalB5TmpKWGdtamh5djN1aG1pWFo3UDRPSTZHSEhUdW8xSlBBOGgxUWduUXM0TFU2RkJjUQ?oc=5)
+
+3. **普拉博沃誓言加强司法系统反贪**
+   - 印尼总统普拉博沃表示将加强司法系统，作为反腐败斗争的一部分。
+   - 来源：Antara News EN（12-06 16:42） | 情绪：偏多 | 主体：普拉博沃 / 印尼 / 反贪 | [原文](https://news.google.com/rss/articles/CBMipAFBVV95cUxOQ1lRWW41SzdYNlVhV1pZeDhycUwyTkZMeVRMbFFCMTd0LVI2Q3AzYzliUlJBZU9Pa0lSOWpZUEhldXJ0bmtma241UW1SSkRBNk1HaDlGWDNqMkNUR1drZHRpQWRFRjhfblRyay1pM3l1TmlhMDRfTmIzY2VubFdyWkdHc2lDTXd4U2s3aE8taFRPY2ltYVBqU2JGakZUUHA1dUZHMNIBqgFBVV95cUxOZDB4b2NYVE5CXzI0NWowSWJqc1RCZmt5UU1GUFJhUjV0UmRieEVQUjg0Zmx5V0lSaXhoczJQSWM1VWVqLS04MFlFRExMcmFPbmcwbmxHU0ROdTdMb2ExdEtpOVR6RER6NjdEb2hBQzd0Wm9uYVp5MjV2NUdiYXpEMFNnZ3FHaFdkNTUzNU01dEJsRDZsS0tpTHRiQzM5bUYyMHR2dmNvWnRMQQ?oc=5)
+
+4. **印尼总统普拉博沃：腐败泛滥将导致国家崩溃**
    - 印尼总统普拉博沃表示，如果腐败泛滥，国家将面临崩溃，因为腐败会引发政治、社会和经济不公。
    - 来源：CNBC Indonesia 政经（12-06 15:23） | 情绪：偏空 | 主体：普拉博沃 / 腐败 / 国家 | [原文](https://www.cnbcindonesia.com/news/20261206141925-4-791479/prabowo-kalau-korupsi-merajalela-negara-pasti-hancur)
-
-3. **印尼总统普拉博沃呼吁年轻一代学习历史**
-   - 印尼总统普拉博沃在万隆国立大学毕业典礼上呼吁年轻一代学习历史，强调印尼是伟大文明的后裔，如苏威达帝国。
-   - 来源：CNBC Indonesia 政经（12-06 14:30） | 情绪：偏多 | 主体：Prabowo Subianto | [原文](https://www.cnbcindonesia.com/news/20261206131519-4-791473/belajar-sejarah-prabowo-ungkap-ri-keturunan-peradaban-imperium-hebat)
-
-4. **普拉博沃成立国家采购机构**
-   - 印尼总统普拉博沃宣布将成立一个新的国家采购机构，并将在下周进行任命。该机构旨在确保国家预算支出不再流失。
-   - 来源：CNBC Indonesia 政经（12-06 13:45） | 情绪：偏多 | 主体：普拉博沃 / 国家采购机构 / 国家预算支出 | [原文](https://www.cnbcindonesia.com/news/20261206123007-4-791464/prabowo-dirikan-badan-pengadaan-belanja-negara-pelantikan-pekan-depan)
 
 5. **印尼选举委员会加强2029选举政党数据更新**
    - 印尼选举委员会加强政党数据更新，以确保2029年选举的透明度和公正性。
    - 来源：Antara News EN（12-06 00:35） | 情绪：中性 | 主体：KPU / 2029选举 | [原文](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRGZ0QWZHdElWWU9Ha1QySHp6ZUNNVkR2VUxGbXpDbjZudXhPTGZFVUhtR0hpOWpDY3FGQUJVRUJVTnBYam10NXB0QzQ1VWM3RDBqUWFpWUpxVHBZX0pwN0ZTLWttS2prYXM5c0U1ODNfWDFSZ2VUYUZ2MWVrT2pyS1ZOcHBvZ3hqMERxemFNa3l2dFU0RHR0RnJVOHVVanJfcEF6enhVRWZGSUHSAbABQVVfeXFMTVdkaUJ1Z3IzSnZERG9LVnhpZHNNTXVjVG5LVWYxOVVvZlBGdVU5SzJSRTdsOVNnSE9FRUhSVkVnWHFFdzRzWnZGdXk0ZnBiV01oakk0eTRjcHkyMl8wR1NmMFRrOVNma09DX19vZXdXQWRfaEtmcl9QZkNHM0x6QjgyckszOWtLZnZXTXFYRjNLdTZxTWhxYXZLNVhFZExPSW56czdRczJTSTFueWo3ZFk?oc=5)
 
-## 2. 经济：发展、产业、财税、金融与贸易（8 条）
+## 2. 经济：发展、产业、财税、金融与贸易（7 条）
 
 1. **印尼总统普拉博沃宣布发现价值2000亿美元的新矿产资源** [高冲击候选]
    - 印尼总统普拉博沃在新亚洲论坛上宣布，印尼发现新的矿产资源，包括黄金、铜、稀有金属等，价值估计达相关亿美元。
@@ -33,49 +33,49 @@
    - 印尼总统宣布发现价值2000亿美元稀土和3000亿美元铜金储量。
    - 来源：财联社（12-06 06:05） | 情绪：偏多 | 主体：印尼 / 稀土 / 铜金 | [原文](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1tdFNWTzJPN2R2dVZvTlFGVjZaTHc0WVpiVElfTGgyekI4aXZ1REV1NHZzdWpHVFBydDdjY2VmTm1LOVl3Y1h1Rg?oc=5)
 
-3. **印尼 Pertamina 推动绿色能源转型**
-   - 印尼 Pertamina 公司正在推动绿色能源转型，包括生物柴油、生物乙醇、可持续航空燃料和绿色氢能源。
-   - 来源：CNBC Indonesia 政经（12-06 15:00） | 情绪：偏多 | 主体：PT Pertamina (Persero) / 绿色能源 | [原文](https://www.cnbcindonesia.com/news/20261203165735-8-790957/video-kembangkan-ebt-plts-pertamina-pasok-energi-kampung-nelayan)
+3. **雅加达新添两座收费公路，总投资74.656万亿印尼盾**
+   - PT Citra Marga Nusaphala Persada (CMNP) 将在雅加达建设两座新收费公路，总投资74.656万亿印尼盾，其中Tol Pluit-Bandara预计2029年开工，2032年投入运营。
+   - 来源：CNBC Indonesia 市场（12-06 20:00） | 情绪：中性 | 主体：PT Citra Marga Nusaphala Persada (CMNP) | [原文](https://www.cnbcindonesia.com/market/20261206120625-17-791459/daftar-5-proyek-tol-baru-di-jabodetabek-nilainya-rp-74656-triliun)
 
-4. **OJK对六家公司在资本市场违规行为处以罚款**
-   - 金融服务管理局对六家公司在资本市场违规行为处以罚款，包括Alumindo Light Metal Industry等公司。
-   - 来源：CNBC Indonesia 市场（12-06 14:45） | 情绪：偏空 | 主体：OJK / Alumindo Light Metal Industry / 资本市场 | [原文](https://www.cnbcindonesia.com/market/20261206121958-17-791462/ojk-jatuhkan-sanksi-ke-6-perusahaan-dalam-kasus-pasar-modal)
+4. **印尼加强芯片生态系统**
+   - 印尼根据经合组织建议加强芯片生态系统
+   - 来源：Antara News EN（12-06 17:14） | 情绪：偏多 | 主体：印尼 / 经合组织 | [原文](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZVFkMWRMS25VS3pTUXZlc0hNMkMwMVlrZE94S2JvU3JBVUVsckw3QWtsVW5qc2tlbXBGWUkwOUp5VHpkYVF3c0RTYUR3WldnZjg0SFZTZHpobjhSVmRfU2puanY2ZjQyaVBrN2FXeEYtUnFGQVdBODR6UDN3Y1kwZjRCVEdMV0plejV4MlhiSWYyM3Joc2c3R2pyZk5GV05DS3d6SkV2Z0jSAa4BQVVfeXFMT3drc3JVUVdGMS1pUlNGOFVzSTVjcG4zY0IxdDJXODc5RkRYaFlMaThWRE9tVXVWWGNDN1V5RW03VnQxTzl0ekNwcGhOQzdhS1NrbjJaWHZCNEMzdi1WYk9KNl9NMWVJcjJGTHZoUF8ta2RWVzduTk5zbmdObWQwczFBbjVsaDJYRFREeGs0ZHhpdThxQnh6ZmczTDVDUkFwLW9ja3o1U0Z3RTEzczVR?oc=5)
 
-5. **印尼工业部应对美国18%关税威胁**
-   - 印尼工业部副部长Faisol Riza推动印尼工业符合绿色标准以满足全球市场，特别是欧盟的需求，优先脱碳的5个行业包括钢铁、纸浆和造纸、玻璃和陶瓷、纺织品和运输工具（包括电动汽车）以及水泥、化肥、化工、食品等其他行业。
-   - 来源：CNBC Indonesia 政经（12-06 14:00） | 情绪：偏多 | 主体：Faisol Riza / 印尼工业部 / 绿色标准 | [原文](https://www.cnbcindonesia.com/news/20261130165727-8-789824/video-langkah-kemenperin-hadapi-ancaman-kenaikan-tarif-18-as)
+5. **印尼政府宣布补贴工资将降至60万印尼盾**
+   - 印尼政府宣布将补贴工资从90万印尼盾降至60万印尼盾，但仍能提高实际工资和购买力。
+   - 来源：CNBC Indonesia 政经（12-06 16:09） | 情绪：中性 | 主体：印尼政府 / 补贴工资 | [原文](https://www.cnbcindonesia.com/news/20261206145813-4-791481/bsu-akan-cair-rp-600-ribu-pemerintah-ungkap-efeknya-ke-pekerja)
 
-6. **多国经济衰退风险加剧**
-   - 据CNBC Indonesia报道，法国经济已陷入技术性衰退，成为2026年末陷入经济衰退的三个国家之一。
-   - 来源：CNBC Indonesia 政经（12-06 14:00） | 情绪：偏空 | 主体：法国 / 经济衰退 / 技术性衰退 | [原文](https://www.cnbcindonesia.com/news/20261206114207-4-791453/banyak-negara-terancam-resesi-di-penghujung-2026-3-sudah-masuk-jurang)
+6. **印尼总统对生物燃料节省持乐观态度**
+   - 印尼总统对国家在生物燃料节省方面取得的进展表示乐观。
+   - 来源：Antara News EN（12-06 17:53） | 情绪：偏多 | 主体：印尼总统 | [原文](https://news.google.com/rss/articles/CBMirwFBVV95cUxQc3h4ZHpxcFc1MjVCR09jaUhEMmloQW9fSTZQMm8tdWRIelpvNGYycjN3ZVdPQThGVHFOYXhUMURLOHdUX1ctcGRIMTVyYWFoWTFiODdIOE1QOWlOMm1IVFJvYmIzSnBWVF9CNDk5VnAxY1N3XzNiUk40T2xaVzBHb3d5dFU5eG9ldllfX0tPNklCZlNvUW55QjluWWV3VUluMDJ4WGp5NlRfRnBSaUFr0gGvAUFVX3lxTFBzeHhkenFwVzUyNUJHT2NpSEQyaWhBb19JNlAyby11ZEh6Wm80ZjJyM3dlV09BOEZUcU5heFQxREs4d1RfVy1wZEgxNXJhYWhZMWI4N0g4TVA5aU4ybUhUUm9iYjNKcFZUX0I0OTlWcDFjU3dfM2JSTjRPbFpXMEdvd3l0VTl4b2V2WV9fS082SUJmU29RbnlCOW5ZZXdVSW4wMnhYank2VF9GcFJpQWs?oc=5)
 
-7. **印尼劳动密集型行业政策协调存在局限**
-   - 印尼劳动密集型行业政策协调存在局限，就业弹性下降，经济增长难以带来更多就业机会。
-   - 来源：Eurasia Review（12-06 00:01） | 情绪：偏空 | 主体：印尼 / 劳动密集型行业 / 政策协调 | [原文](https://www.eurasiareview.com/06122026-indonesias-labor-intensive-industry-and-the-limits-of-policy-coordination-oped/)
+7. **OJK加强市场行为监督以打击跨境欺诈**
+   - 金融服务管理局加强市场行为监督以打击跨境欺诈。
+   - 来源：Antara News EN（12-06 17:36） | 情绪：中性 | 主体：金融服务管理局 | [原文](https://news.google.com/rss/articles/CBMisAFBVV95cUxNZDdWdU9UZXBIWUJZWXVILXozNjVHSDNodUJxQ3ZkMF84SEQwallydTZLWGYySmtGUFlnTWZZWjVuQmdhb2ViZ25sYzNGczFnWDNLaVpnRGdiU2J1aHl1OGVRd25EeUotV3RTVkNCQWtXNTAyVEFlN0Z4X19qMV9pRTNvMU9yNi1BbzAwUUEzUEV6R0tfMjFhTUxTcnoweHFMVzV3WXlTa21UcUo1WVhXadIBsAFBVV95cUxNZDdWdU9UZXBIWUJZWXVILXozNjVHSDNodUJxQ3ZkMF84SEQwallydTZLWGYySmtGUFlnTWZZWjVuQmdhb2ViZ25sYzNGczFnWDNLaVpnRGdiU2J1aHl1OGVRd25EeUotV3RTVkNCQWtXNTAyVEFlN0Z4X19qMV9pRTNvMU9yNi1BbzAwUUEzUEV6R0tfMjFhTUxTcnoweHFMVzV3WXlTa21UcUo1WVhXaQ?oc=5)
 
-8. **新亚洲论坛促进印尼水泥业投资**
-   - 新亚洲论坛促进印尼水泥业投资，印尼水泥公司看好市场前景。
-   - 来源：CNBC Indonesia 市场（12-06 11:16） | 情绪：偏多 | 主体：新亚洲论坛 / 印尼水泥公司 | [原文](https://www.cnbcindonesia.com/market/20261206141401-17-791478/potensi-investasi-di-new-asia-forum-buat-perusahaan-semen-ri-bergeliat)
+## 3. 文化：文旅、文艺、非遗与体育（2 条）
 
-## 3. 文化：文旅、文艺、非遗与体育（1 条）
+1. **日历年尾雅加达、日惹旅游旺季预期**
+   - 印尼旅游部预计2026年圣诞节和2027年新年期间，日惹和日惹特区将成为游客最多的旅游目的地。
+   - 来源：安塔拉通讯社（英文）（12-06 20:20） | 情绪：偏多 | 主体：印尼旅游部 | [原文](https://en.antaranews.com/news/447915/central-java-yogyakarta-tipped-for-year-end-travel-surge)
 
-1. **印尼扩大创意产业市场至亚洲**
-   - 印尼 pavilion 在新加坡 ATF 2026 展示了其内容产业的扩展市场
-   - 来源：安塔拉通讯社（英文）（12-06 14:23） | 情绪：偏多 | 主体：ATF 2026 / 印尼 pavilion | [原文](https://en.antaranews.com/news/447807/indonesia-expands-creative-industrys-market-to-asia-at-atf-2026)
+2. **印尼豆腐文化获联合国教科文组织非物质文化遗产认定**
+   - 2026年12月2日，联合国教科文组织在中国厦门会议中正式将印尼豆腐文化认定为人类非物质文化遗产。
+   - 来源：安塔拉通讯社（英文）（12-06 20:08） | 情绪：偏多 | 主体：印尼豆腐文化 / 联合国教科文组织 / 非物质文化遗产 | [原文](https://en.antaranews.com/news/447911/from-indonesian-tables-to-unesco-tempehs-global-food-diplomacy)
 
 ## 4. 社会：教育、医疗、民生与公共安全（3 条）
 
-1. **印尼政府削减2026年工资补贴至60万印尼盾**
-   - 印尼政府宣布将2026年工资补贴从90万印尼盾减少至60万印尼盾，原因是补贴计划实施时间推迟。
-   - 来源：CNBC Indonesia 政经（12-06 15:10） | 情绪：中性 | 主体：Bantuan Subsidi Upah / Pemerintah / Dradjad Wibowo | [原文](https://www.cnbcindonesia.com/news/20261206140453-4-791476/bantuan-subsidi-upah-cuma-rp600000-ini-penjelasan-lengkap-pemerintah)
+1. **普拉博沃目标开设10所新医学院**
+   - 普拉博沃计划开设10所新医学院以解决医生短缺问题
+   - 来源：Antara News EN（12-06 17:07） | 情绪：偏多 | 主体：普拉博沃 / 医学院 | [原文](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUjNkRWp6d2cxT3ZiNWNFTlFyZjFKQVh2VERFOWRNRklLazVqcVU3Y1VXTVFyLWJLQmRLREswdFNEcnFPOW56M0RiS0tnYThadjNpN1g3TkdMU1pVSVpvZUVvWHpaYVlLaV9oelJmVk4zR3V3enRzbnMyWjVRVW1xWmFhU2h4SHpoMW9HTl9NcEFNRDNXa2lrZ1lRa19hb2RWUlJ2eFpTSlBOWWvSAasBQVVfeXFMTlIzZEVqendnMU92YjVjRU5RcmYxSkFYdlRERTlkTUZJS2s1anFVN2NVV01Rci1iS0JkS0RLMHRTRHJxTzluejNEYktLZ2E4WnYzaTdYN05HTFNaVUlab2VFb1h6WmFZS2lfaHpSZlZOM0d1d3p0c25zMlo1UVVtcVphYVNoeEh6aDFvR05fTXBBTUQzV2tpa2dZUWtfYW9kVlJSdnhaU0pQTllr?oc=5)
 
-2. **印尼卫生部长：缩小医疗可及性差距可吸引数十亿美元投资**
+2. **印尼2026年工资补贴减少至60万印尼盾**
+   - 印尼2026年工资补贴减少至60万印尼盾，具体细节与最新进展请查阅原文报道。
+   - 来源：CNBC Indonesia 政经（12-06 13:15） | 情绪：偏空 | 主体：印尼劳动部 / 工资补贴 | [原文](https://www.cnbcindonesia.com/news/20261206115332-4-791455/pengumuman-bantuan-subsidi-upah-2026-dipangkas-jadi-rp-600-ribu)
+
+3. **印尼卫生部长：缩小医疗可及性差距可吸引数十亿美元投资**
    - 印尼卫生部长表示，通过缩小医疗可及性差距，可以吸引大量投资，改善国民健康。
    - 来源：CNA（12-06 00:22） | 情绪：偏多 | 主体：卫生部长 / 医疗可及性 | [原文](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOGFaTEthU2RvQTFQdV84VVp3bE9EWnhfVllxVm5xYkZMRXdkV0pRTlU0VzdIdkFBa2xyeDBpdjN1Mkg4ZFpWRkFrSDFDYVFVS0RyUjJtTWtpbnBEMHdXcWMzYzZvUjEzOUdNMElLMXo5OHVsZGl2T0ktUFF1SW44eHI2WDVyU0llYS1uYm1LazlDbzg3VWM3LURxa1FzQmYwaTUzZW9ydk5rZTlQTWdOVWJVWjZjYlh0V3hsaC13M3E1NUIzdkhITHpNbkRqRzNOYjFUR3RR?oc=5)
-
-3. **普拉博沃称每年40%的预算被浪费**
-   - 印尼总统普拉博沃表示每年有40%的预算因管理不善而浪费
-   - 来源：CNBC Indonesia 政经（12-06 14:15） | 情绪：偏空 | 主体：普拉博沃 / 印尼政府 | [原文](https://www.cnbcindonesia.com/news/20261206125658-4-791469/tiap-tahun-negara-belanja-rp1000-t-prabowo-40-dihamburkan)
 
 ## 5. 生态：环保、污染治理与绿色发展（2 条）
 
@@ -83,27 +83,27 @@
    - 文章讨论了重新思考印尼森林和土地火灾治理的必要性，强调环境正义的宪法要求。
    - 来源：Independent Observer（12-06 12:07） | 情绪：中性 | 主体：印尼森林和土地火灾治理 | [原文](https://news.google.com/rss/articles/CBMiygFBVV95cUxQeWc1RnVPb0ZQdDBpOG5VY29qaTdiUHluMlhfVXpkUmxfNXJKQmsyeTNTZUNuMUpYUFloY1dmTlcyQnBUM0FxcmM4aGczM2ZGTGVWZUxLbmpITndEUmNaYWJ2UERwNmF2eWh0VkZkVDNlVTRua244Rk5SazliZWdHbHR3bUVHUWFSOTdVR1NEd2dEWXhsakFBNXFjdGdHMnNwYlNfNGU4cl9LeEQtRHU1LXpxMTU2U3Zza1dBMnB6LWlHMEt0S0ZMTnN3?oc=5)
 
-2. **印尼国家电力公司PLN在加里曼丹地区植树3200棵**
-   - 印尼国家电力公司PLN与当地政府合作，在加里曼丹受火灾破坏的土地上种植了3200棵树。
-   - 来源：安塔拉通讯社（英文）（12-06 15:28） | 情绪：偏多 | 主体：PLN / Kalimantan / 树 | [原文](https://en.antaranews.com/news/447827/pln-plants-3200-trees-on-kalimantans-fire-damaged-land)
+2. **Pertamina Eco RunFest 2026 推动环保与可持续生活方式**
+   - Pertamina Eco RunFest 2026 通过与 Rekosistem 合作，推动环保与可持续生活方式，同时作为教育平台宣传环保意识。
+   - 来源：CNBC Indonesia 政经（12-06 19:14） | 情绪：偏多 | 主体：Pertamina Eco RunFest 2026 / Rekosistem | [原文](https://www.cnbcindonesia.com/news/20261206180925-4-791501/pelari-dukung-kolaborasi-pengelolaan-sampah-di-pertamina-eco-runfest)
 
 ## 6. 对外外交：国际交往与双多边合作（4 条）
 
-1. **普拉博沃在南海的赌博**
+1. **印尼交通部支持与中企合作开发加里曼丹铁路网**
+   - 印尼交通部支持与中企合作开发加里曼丹铁路网，中国铁路工程公司与中国投资公司签署框架合作协议。
+   - 来源：CNBC Indonesia 政经（12-06 17:30） | 情绪：偏多 | 主体：印尼交通部 / 中国铁路工程公司 / 中国投资公司 | [原文](https://www.cnbcindonesia.com/news/20261206124309-4-791468/pemilik-proyek-kereta-api-kalimantan-ada-haji-isam-raksasa-ka-china)
+
+2. **普拉博沃在南海的赌博**
    - 普拉博沃发表关于南海问题的评论文章。
    - 来源：Eurasia Review（12-06 10:03） | 情绪：中性 | 主体：普拉博沃 / 南海 | [原文](https://news.google.com/rss/articles/CBMiggFBVV95cUxNMWZYeUM3elRXTVBWejVZS0lsUmdMUkNPMmdiWVFNZkJLWDBRWm1nWEd6ckJCTkozVTloVUs0aHNUTjBDWFhDMU1OdXZWWEJ2ZDBnUlZMdkJpT05OTC1wYXFteW1ETUdMUGMyREpzTkZpQWhlYWJBRnFNQm9fNVBlcW5B?oc=5)
 
-2. **印尼总统普拉博沃与卡塔尔外长讨论双边贸易和投资**
+3. **印尼总统普拉博沃与卡塔尔外长讨论双边贸易和投资**
    - 印尼总统普拉博沃与卡塔尔外长在巴厘岛会晤，讨论了双边贸易和投资关系的加强
    - 来源：The Peninsula Qatar（12-06 07:57） | 情绪：偏多 | 主体：普拉博沃·苏比安托 / 卡塔尔 / 巴厘岛 | [原文](https://thepeninsulaqatar.com/article/06/12/2026/qatar-and-indonesia-discuss-ways-to-strengthen-bilateral-trade-and-investment-ties)
 
-3. **印尼与塞拉利昂扩大战略伙伴关系**
+4. **印尼与塞拉利昂扩大战略伙伴关系**
    - 印尼与塞拉利昂同意扩大战略伙伴关系，具体合作领域未详。
    - 来源：Antara News EN（12-06 00:08） | 情绪：中性 | 主体：印尼 / 塞拉利昂 | [原文](https://news.google.com/rss/articles/CBMinwFBVV95cUxPQXQ0S29ZRkNnMDZIbHE0UGlsV25Md0dGaS1VUHl3RC11OEMwYWloRDhudWJSSWh6VDNkcXFZUGZOUDhSdEhqSkJSRVdsT1JIZ0JEY05xdmxEenN4ak9DVGk2TmZfTFJRVU90ZXhiTDlYeFFYSFpSV183d2huMDJ6ME9xVUlMT1kyR3h1QnI0amhxbVVDZUstcXpRNGZ3a1nSAaQBQVVfeXFMTnVVZ0N3LXlHbmpieDhXZ2E1LTFhYS1CaXFxTTJ4ZzB5ak1uWlRUUXdvOFdCS0h4Q1FyT2doRnlLNERselZFZ1BVdWMySE5ScGVRRjlGRm5kZ2pDWmpIY3k2Z01zU21MdS1XZ2lmVDA1ak1LTnJITkVhYy1jVEFnRWlyNXAwSVdINDgtbWNUb2VWMnE4MkJUTWRIcXR5NVpKVTFnMDA?oc=5)
-
-4. **印尼寻求与中国的技能证书互认**
-   - 印尼驻北京大使馆寻求与中国互认工人技能证书，以促进两国职业技能交流。
-   - 来源：安塔拉通讯社（英文）（12-06 11:40） | 情绪：偏多 | 主体：印尼驻北京大使馆 / 中国 | [原文](https://en.antaranews.com/news/447787/indonesia-seeks-mutual-recognition-of-skills-certificates-with-china)
 
 ## 7. 军事：国防建设与防务安全（1 条）
 

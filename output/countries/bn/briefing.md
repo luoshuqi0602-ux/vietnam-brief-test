@@ -1,5 +1,11 @@
 # 文莱国别动态每日简报 (2026-12-06)
-> 更新时间：2026-12-06 16:15 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 2 条（高冲击候选 0 条）
+> 更新时间：2026-12-06 20:43 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 3 条（高冲击候选 0 条）
+
+## 2. 经济：发展、产业、财税、金融与贸易（1 条）
+
+1. **文莱入境游客数量创新高，超过50,000人次**
+   - 文莱入境游客数量大幅增加，本月已超过50,000人次。
+   - 来源：Borneo Bulletin（12-06 17:00） | 情绪：偏多 | [原文](https://news.google.com/rss/articles/CBMilgFBVV95cUxQZEhQWm1ralotQ2tBeTg2bXVGMklEaVBSanpJcG1uSXEzQ3VuUktrS0NtX3NGMVNOZzBVSFNUUHRVZXRpQXNjMGQxNGVKc01PLVgtR3FEaXd0STRidGNGYl80QVoySGpxc0wzajh5LURqT2xrT1U2TGRzZUxrLTdPZGN4MFhXSzg0U201cW9aSUcycHp6b2c?oc=5)
 
 ## 6. 对外外交：国际交往与双多边合作（1 条）
 

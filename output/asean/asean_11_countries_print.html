@@ -1,0 +1,1026 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <title>东盟 11 国国别动态每日合集 · 2026-12-06</title>
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    :root {
+      --fit: 1;
+      --paper: #FAF9F6;
+      --surface: #FFFFFF;
+      --navy: #0F223D;
+      --navy-mid: #1E3A5F;
+      --crimson: #9E1B32;
+      --gold: #C59B57;
+      --gold-light: #DFB878;
+      --slate-bg: #F3F5F9;
+      --slate-border: #DCE2EC;
+      --ink: #0F172A;
+      --ink-body: #3A4352;
+      --ink-muted: #64748B;
+      --rule: #E2E8F0;
+      --up: #0D6B4B;
+      --down: #B42318;
+      --font-serif: "Noto Serif CJK SC", "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", Georgia, serif;
+      --font-sans: "Noto Sans CJK SC", "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 210mm;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .sheet {
+      --fit: 1;
+      width: 210mm;
+      height: 296.5mm;
+      max-height: 296.5mm;
+      padding: 6.2mm 8.2mm 5.8mm;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      background: var(--paper);
+      break-after: page;
+      page-break-after: always;
+    }
+
+    .sheet:last-of-type {
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+
+    /* ---- 1. 投行深海蓝研报顶栏 ---- */
+    .ib-banner {
+      flex: 0 0 auto;
+      background: linear-gradient(135deg, #0D1E36 0%, #152D4F 100%);
+      color: #FFFFFF;
+      border-radius: 3.5pt 3.5pt 0 0;
+      padding: 7.5pt 10.5pt 7pt;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10pt;
+      position: relative;
+    }
+
+    .ib-banner-accent {
+      flex: 0 0 auto;
+      height: 2.2pt;
+      background: linear-gradient(90deg, #9E1B32 0%, #C59B57 52%, #1E3A5F 100%);
+      border-radius: 0 0 2pt 2pt;
+      margin-bottom: 5pt;
+    }
+
+    .bn-kicker {
+      font-size: 6pt;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold-light);
+      margin-bottom: 2pt;
+    }
+
+    .bn-title {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 16.5pt;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      line-height: 1.15;
+      color: #FFFFFF;
+    }
+
+    .bn-sub {
+      margin: 2pt 0 0;
+      font-size: 6.5pt;
+      color: #B8C7DC;
+      letter-spacing: 0.02em;
+    }
+
+    .bn-right {
+      text-align: right;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 3pt;
+      flex-shrink: 0;
+    }
+
+    .bn-date {
+      font-size: 8pt;
+      font-weight: 600;
+      color: #F8FAFC;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .bn-meta {
+      font-size: 6.4pt;
+      color: #CBD5E1;
+      display: inline-flex;
+      align-items: center;
+      gap: 6pt;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .banner-pill {
+      border: 0.7pt solid var(--gold-light);
+      color: var(--gold-light);
+      padding: 1pt 5.5pt;
+      border-radius: 2.5pt;
+      font-size: 6.2pt;
+      font-weight: 600;
+      background: rgba(223, 184, 120, 0.08);
+    }
+
+    /* ---- 2. 4 张 KPI 指标卡 ---- */
+    .kpi-grid {
+      flex: 0 0 auto;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 3mm;
+      margin-bottom: 5.5pt;
+    }
+
+    .kpi-card {
+      background: var(--surface);
+      border: 0.6pt solid var(--slate-border);
+      border-top: 1.6pt solid var(--navy);
+      border-radius: 2.5pt;
+      padding: 4pt 6pt 4.5pt;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 2pt;
+    }
+
+    .kpi-pulse {
+      border-top-color: var(--crimson);
+      background: linear-gradient(180deg, #FFFFFF 0%, #FDFBF7 100%);
+    }
+
+    .kpi-top {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 4pt;
+      font-size: 6pt;
+      white-space: nowrap;
+    }
+
+    .kpi-lbl {
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: var(--navy);
+    }
+
+    .pulse-lbl { color: var(--crimson); }
+
+    .kpi-sub {
+      color: var(--ink-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .kpi-sub strong { color: var(--ink); }
+    .kpi-sub .hl { color: var(--crimson); font-weight: 700; }
+
+    .kpi-val-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 4pt;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .kpi-val {
+      font-size: 9.8pt;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.15;
+    }
+
+    .accent-val { color: var(--crimson); }
+    .muted-val { color: var(--ink-muted); font-size: 8.5pt; }
+
+    .kpi-chg {
+      font-size: 6.3pt;
+      font-weight: 700;
+      padding: 0.5pt 3.5pt;
+      border-radius: 2pt;
+    }
+
+    .kpi-chg.up { color: var(--down); background: #FEF2F2; }
+    .kpi-chg.down { color: var(--up); background: #ECFDF5; }
+    .kpi-chg.flat { color: var(--ink-muted); background: #F1F5F9; }
+
+    .kpi-note { font-size: 6pt; color: var(--ink-muted); }
+
+    .pulse-sent {
+      display: flex;
+      align-items: center;
+      gap: 4pt;
+      font-size: 6.2pt;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .ps-pos { color: var(--up); }
+    .ps-neg { color: var(--down); }
+    .ps-neu { color: var(--ink-muted); }
+    .ps-sep { color: #CBD5E1; }
+
+    .dim-bar {
+      display: flex;
+      width: 100%;
+      height: 3.2pt;
+      border-radius: 2pt;
+      overflow: hidden;
+      background: #E2E8F0;
+      margin-top: 1pt;
+    }
+
+    .bar-seg { display: block; height: 100%; }
+
+    /* ---- 3. 左宽右窄非对称研报主体 ---- */
+    .content-wrap {
+      flex: 1 1 auto;
+      min-height: 0;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .ib-grid {
+      display: grid;
+      grid-template-columns: 54.5fr 45.5fr;
+      gap: 3.8mm;
+      align-items: start;
+      min-height: 0;
+    }
+
+    .col-main {
+      background: var(--surface);
+      border: 0.6pt solid var(--slate-border);
+      border-top: 2pt solid var(--crimson);
+      border-radius: 0 0 3.5pt 3.5pt;
+      padding: calc(5pt * var(--fit)) calc(6.8pt * var(--fit));
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .ib-sidebar {
+      background: var(--slate-bg);
+      border: 0.6pt solid var(--slate-border);
+      border-top: 2pt solid var(--navy);
+      border-radius: 0 0 3.5pt 3.5pt;
+      padding: calc(5pt * var(--fit)) calc(6.5pt * var(--fit));
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .col-title-bar {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      padding-bottom: calc(3pt * var(--fit));
+      margin-bottom: calc(4.5pt * var(--fit));
+      border-bottom: 0.8pt solid #CBD5E1;
+    }
+
+    .main-title-bar {
+      border-bottom-color: #E2D5C3;
+    }
+
+    .col-kicker {
+      font-size: calc(5.8pt * var(--fit));
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      color: var(--navy);
+    }
+
+    .main-kicker { color: var(--crimson); }
+
+    .col-zh {
+      font-size: calc(6.4pt * var(--fit));
+      font-weight: 700;
+      color: var(--ink-muted);
+    }
+
+    /* ---- 栏目色带 (Section Ribbon) ---- */
+    .cat-group {
+      margin-bottom: calc(var(--grp-mb) * var(--fit));
+    }
+
+    .cat-group:last-child { margin-bottom: 0; }
+
+    .sec-ribbon {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6pt;
+      background: #EEF2F7;
+      border-left: 3pt solid var(--navy);
+      border-bottom: 0.6pt solid #CBD5E1;
+      padding: calc(1.9pt * var(--fit)) 5.5pt;
+      margin-bottom: calc(2.5pt * var(--fit));
+    }
+
+    .side-ribbon {
+      background: #FFFFFF;
+      border: 0.5pt solid var(--slate-border);
+      border-left-width: 3pt;
+      border-radius: 0 2pt 2pt 0;
+    }
+
+    .sec-l {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 5pt;
+      min-width: 0;
+      overflow: hidden;
+      white-space: nowrap;
+    }
+
+    .sec-zh {
+      font-family: var(--font-serif);
+      font-size: calc(var(--fs-sec) * var(--fit));
+      font-weight: 700;
+      color: var(--navy);
+    }
+
+    .sec-en {
+      font-size: calc(var(--fs-sec-en) * var(--fit));
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: var(--ink-muted);
+      text-transform: uppercase;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .sec-cnt {
+      font-size: calc(5.8pt * var(--fit));
+      font-weight: 700;
+      color: var(--navy);
+      background: rgba(15, 34, 61, 0.08);
+      padding: 0.4pt 4pt;
+      border-radius: 6pt;
+      font-variant-numeric: tabular-nums;
+      flex-shrink: 0;
+    }
+
+    /* ---- 单条研报新闻条目（衬线粗标题 × 无衬线正文） ---- */
+    .entry {
+      display: grid;
+      grid-template-columns: calc(var(--num-w) * var(--fit)) minmax(0, 1fr);
+      gap: calc(var(--col-gap) * var(--fit));
+      padding: calc(var(--pad-y) * var(--fit)) 0;
+      border-bottom: 0.5pt solid var(--rule);
+      align-items: start;
+    }
+
+    .ib-sidebar .entry {
+      border-bottom-color: #DCE2EC;
+    }
+
+    .entry:first-child { padding-top: 0.5pt; }
+    .entry:last-child { border-bottom: none; padding-bottom: 0.5pt; }
+
+    .entry-num {
+      font-family: var(--font-serif);
+      font-size: calc(var(--fs-num) * var(--fit));
+      font-weight: 700;
+      color: var(--crimson);
+      line-height: 1.25;
+      font-variant-numeric: tabular-nums;
+      padding-top: 0.5pt;
+    }
+
+    .side-num { color: var(--navy-mid); }
+
+    .entry-body { min-width: 0; }
+
+    .entry-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 4pt;
+      font-size: calc(var(--fs-meta) * var(--fit));
+      line-height: 1.2;
+      color: var(--ink-muted);
+      margin-bottom: calc(var(--mb-meta) * var(--fit));
+    }
+
+    .meta-l {
+      display: inline-flex;
+      align-items: center;
+      gap: 3pt;
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .meta-r {
+      display: inline-flex;
+      align-items: center;
+      gap: 3.5pt;
+      flex-shrink: 0;
+      font-weight: 700;
+    }
+
+    .cat-dot {
+      width: 4pt;
+      height: 4pt;
+      border-radius: 50%;
+      display: inline-block;
+      flex-shrink: 0;
+    }
+
+    .src-lbl { font-weight: 600; color: var(--ink-body); }
+    .sep { color: #CBD5E1; }
+    .tm-lbl { font-variant-numeric: tabular-nums; }
+    .b-shock { color: var(--crimson); font-weight: 700; }
+    .b-pos { color: var(--up); }
+    .b-neg { color: var(--down); }
+
+    .entry-title {
+      margin: 0 0 calc(var(--mb-title) * var(--fit));
+      font-family: var(--font-serif);
+      font-size: calc(var(--fs-title) * var(--fit));
+      font-weight: 700;
+      line-height: var(--lh-title);
+      color: var(--ink);
+    }
+
+    .entry-sum {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: calc(var(--fs-sum) * var(--fit));
+      line-height: var(--lh-sum);
+      color: var(--ink-body);
+    }
+
+    .entry-ents {
+      margin-top: calc(2.5pt * var(--fit));
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4.5pt;
+      font-size: calc(6.5pt * var(--fit));
+      color: var(--ink-muted);
+    }
+
+    /* ---- 少条目时的右侧栏五维覆盖度面板 ---- */
+    .cov-card {
+      margin-top: 8pt;
+      background: #FFFFFF;
+      border: 0.6pt solid var(--slate-border);
+      border-radius: 3pt;
+      padding: 6pt 7pt;
+    }
+
+    .cov-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-size: 7pt;
+      font-weight: 700;
+      color: var(--navy);
+      padding-bottom: 4pt;
+      margin-bottom: 5pt;
+      border-bottom: 0.6pt solid var(--rule);
+    }
+
+    .cov-en { font-size: 5.5pt; letter-spacing: 0.1em; color: var(--ink-muted); }
+
+    .cov-row {
+      display: grid;
+      grid-template-columns: 52pt 1fr 14pt;
+      align-items: center;
+      gap: 5pt;
+      font-size: 6.6pt;
+      margin-bottom: 2.6pt;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .cov-row:last-child { margin-bottom: 0; }
+    .cov-lbl { display: inline-flex; align-items: center; gap: 3.5pt; color: var(--ink-body); }
+    .cov-track { height: 4pt; background: #EEF2F7; border-radius: 2pt; overflow: hidden; display: block; }
+    .cov-fill { height: 100%; display: block; border-radius: 2pt; }
+    .cov-num { text-align: right; font-weight: 700; color: var(--ink); }
+
+    /* ---- 密度档位：确保 1–24 条均保留完整摘要并呈现最佳印刷比例 ---- */
+    .tier-spacious {
+      --fs-sec: 8.6pt;
+      --fs-sec-en: 5.8pt;
+      --grp-mb: 8.5pt;
+      --num-w: 17pt;
+      --col-gap: 5pt;
+      --pad-y: 7pt;
+      --fs-num: 10.8pt;
+      --fs-meta: 7pt;
+      --mb-meta: 2pt;
+      --fs-title: 10.2pt;
+      --lh-title: 1.35;
+      --mb-title: 2.5pt;
+      --fs-sum: 8.5pt;
+      --lh-sum: 1.52;
+    }
+
+    .tier-medium {
+      --fs-sec: 7.9pt;
+      --fs-sec-en: 5.4pt;
+      --grp-mb: 5.5pt;
+      --num-w: 14pt;
+      --col-gap: 4pt;
+      --pad-y: 4.4pt;
+      --fs-num: 9.2pt;
+      --fs-meta: 6.2pt;
+      --mb-meta: 1.2pt;
+      --fs-title: 8.7pt;
+      --lh-title: 1.3;
+      --mb-title: 1.8pt;
+      --fs-sum: 7.4pt;
+      --lh-sum: 1.42;
+    }
+
+    .tier-dense {
+      --fs-sec: 7.2pt;
+      --fs-sec-en: 4.9pt;
+      --grp-mb: 3.4pt;
+      --num-w: 12.5pt;
+      --col-gap: 3.2pt;
+      --pad-y: 2.5pt;
+      --fs-num: 8pt;
+      --fs-meta: 5.8pt;
+      --mb-meta: 0.8pt;
+      --fs-title: 7.9pt;
+      --lh-title: 1.25;
+      --mb-title: 1.1pt;
+      --fs-sum: 6.65pt;
+      --lh-sum: 1.32;
+    }
+
+    .tight-clamp .entry-title {
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .tight-clamp .entry-sum {
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .empty-box {
+      margin: auto 0;
+      padding: 28pt 20pt;
+      border: 0.8pt dashed var(--slate-border);
+      border-top: 2pt solid var(--navy);
+      border-radius: 4pt;
+      background: #FFFFFF;
+      text-align: center;
+      font-size: 10.5pt;
+      color: var(--ink);
+    }
+
+    .empty-kicker {
+      font-size: 6.5pt;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      color: var(--crimson);
+      margin-bottom: 6pt;
+    }
+
+    .empty-sub {
+      margin: 6pt 0 0;
+      font-size: 8pt;
+      color: var(--ink-muted);
+    }
+
+    /* ---- 4. 机构研报单行页脚 ---- */
+    .foot {
+      flex: 0 0 auto;
+      margin-top: 4pt;
+      padding-top: 3.5pt;
+      border-top: 1.2pt solid var(--navy);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10pt;
+      font-size: 6.2pt;
+      color: var(--ink-muted);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .foot-left {
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .foot-right { flex-shrink: 0; }
+    .foot-link { color: var(--crimson); font-weight: 700; }
+    .ctry-pill {
+      display: inline-block;
+      padding: 0.3pt 3.5pt;
+      margin-right: 3pt;
+      border-radius: 2pt;
+      background: #E8EEF6;
+      color: var(--navy);
+      font-size: 5.8pt;
+      font-weight: 700;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body>
+  <div class="sheet tier-dense" data-page="1">
+    <header class="ib-banner">
+      <div>
+        <div class="bn-kicker">VIETNAM DAILY BRIEFING · MORNING RESEARCH NOTE</div>
+        <h1 class="bn-title">越南国别动态每日简报</h1>
+        <p class="bn-sub">覆盖政治、经济、文化、社会、生态、对外外交与军事七大维度的每日精选动态</p>
+      </div>
+      <div class="bn-right">
+        <div class="bn-date">2026年12月6日 星期日 · 20:49 (UTC+8)</div>
+        <div class="bn-meta">
+          <span>ISSUE 20261206</span>
+          <span>·</span>
+          <span>东盟11国合集 · 1/11</span>
+          <a class="banner-pill" href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/" target="_blank" rel="noopener noreferrer">在线交互终端 ↗</a>
+        </div>
+      </div>
+    </header>
+    <div class="ib-banner-accent"></div>
+
+    <section class="kpi-grid"><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">USD / VND</span><span class="kpi-sub">VCB 卖出</span></div><div class="kpi-val-row"><span class="kpi-val">26,280.00</span><span class="kpi-chg flat">+0.00%</span></div></div><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">CNY / VND</span><span class="kpi-sub">VCB 卖出</span></div><div class="kpi-val-row"><span class="kpi-val">3,974.10</span><span class="kpi-chg flat">+0.00%</span></div></div><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">EUR / VND</span><span class="kpi-sub">VCB 卖出</span></div><div class="kpi-val-row"><span class="kpi-val">28,906.45</span><span class="kpi-chg flat">+0.00%</span></div></div><div class="kpi-card kpi-pulse"><div class="kpi-top"><span class="kpi-lbl pulse-lbl">RESEARCH PULSE</span><span class="kpi-sub">精选 <strong>24</strong> · <span class="hl">◆2</span></span></div><div class="pulse-sent"><span class="ps-pos">偏多 15</span><span class="ps-sep">·</span><span class="ps-neg">偏空 0</span><span class="ps-sep">·</span><span class="ps-neu">中性 9</span></div><div class="dim-bar"><span class="bar-seg" style="width:20.83%;background:#991B1B"></span><span class="bar-seg" style="width:25.00%;background:#1D4ED8"></span><span class="bar-seg" style="width:8.33%;background:#B45309"></span><span class="bar-seg" style="width:12.50%;background:#6D28D9"></span><span class="bar-seg" style="width:8.33%;background:#047857"></span><span class="bar-seg" style="width:16.67%;background:#0E7490"></span><span class="bar-seg" style="width:8.33%;background:#334155"></span></div></div></section>
+
+    <main class="content-wrap">
+      <div class="ib-grid"><div class="col-main"><div class="col-title-bar main-title-bar"><span class="col-kicker main-kicker">POLITICS, ECONOMY &amp; CORE DYNAMICS</span><span class="col-zh">核心政经动态</span></div><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#1D4ED8"><span class="sec-l"><span class="sec-zh">经济：发展、产业、财税、金融与贸易</span><span class="sec-en">ECONOMY, FINANCE &amp; TRADE</span></span><span class="sec-cnt">6</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">01</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">CNA</span><span class="sep">·</span><span class="tm-lbl">12-06 17:52</span></span><span class="meta-r"><span class="b-shock">◆高冲击</span><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-06.html#read-00459a44532a6afd" target="_blank" rel="noopener noreferrer">越南关税协议推动华尔街股市创纪录上涨</a></h3><p class="entry-sum">越南关税协议促使华尔街股市创下纪录涨幅。</p></div></article><article class="entry"><div class="entry-num">02</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Dan Tri 财经</span><span class="sep">·</span><span class="tm-lbl">12-06 20:10</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-06.html#read-2997b5e5ca88aa65" target="_blank" rel="noopener noreferrer">英伟达CEO回应接班人问题：若10年前指定人选，现在必然是错误选择</a></h3><p class="entry-sum">英伟达CEO在参议院银行委员会听证会上回应接班人问题，表示若10年前指定人选，现在必然是错误选择。</p></div></article><article class="entry"><div class="entry-num">03</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Dan Tri 财经</span><span class="sep">·</span><span class="tm-lbl">12-06 20:05</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-06.html#read-f36a454a96e004bd" target="_blank" rel="noopener noreferrer">黄金价格逼近1980年峰值：70%跌幅后的反弹</a></h3><p class="entry-sum">黄金价格在经历70%的跌幅后，近期反弹至接近1980年峰值水平，但市场仍需关注投资需求和美国货币政策。</p></div></article><article class="entry"><div class="entry-num">04</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Dan Tri 财经</span><span class="sep">·</span><span class="tm-lbl">12-06 18:42</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-06.html#read-179e8483098bb17c" target="_blank" rel="noopener noreferrer">越南11个月进出口创1100亿美元新纪录：国内经济区出口增长9%至1036亿美元</a></h3><p class="entry-sum">相关年相关月至相关月，越南货物出口总额达相关亿美元，同比增长相关。其中，国内经济区出口相关亿美元，增长相关，占出口总额的相关；外资经济区出口相关亿美元，增长相关，占出口总额的相关。进口方面，总额达相关亿美元，同比增长相关。</p></div></article><article class="entry"><div class="entry-num">05</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Dan Tri 财经</span><span class="sep">·</span><span class="tm-lbl">12-06 17:59</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-06.html#read-c6d1145467ad30ae" target="_blank" rel="noopener noreferrer">中国时速400公里高速列车即将投入运营：速度更快但能耗不变</a></h3><p class="entry-sum">中国时速400公里高速列车CR450即将投入运营。该列车由中国国家铁路集团设计，将作为世界上最快的高速列车投入商业运营。</p></div></article><article class="entry"><div class="entry-num">06</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">VnExpress 财经</span><span class="sep">·</span><span class="tm-lbl">12-06 11:00</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-06.html#read-586ba08b4e908230" target="_blank" rel="noopener noreferrer">KN Holdings在KNIC Nam Long Thanh启动基础设施建设</a></h3><p class="entry-sum">KN Holdings在KNIC Nam Long Thanh启动基础设施建设，计划于2027年第一季度吸引投资者开始工厂建设。</p></div></article></div></section><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#6D28D9"><span class="sec-l"><span class="sec-zh">社会：教育、医疗、民生与公共安全</span><span class="sec-en">SOCIETY, LIVELIHOOD &amp; SAFETY</span></span><span class="sec-cnt">3</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">07</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">VnExpress 越文时政社会</span><span class="sep">·</span><span class="tm-lbl">12-06 10:00</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-06.html#read-3b8a2c1ec7f8d572" target="_blank" rel="noopener noreferrer">越南退休年龄调整政策</a></h3><p class="entry-sum">越南将逐步提高退休年龄，男性到2028年达到62岁，女性到2035年达到60岁。从事特殊工种、艰苦地区或幼教的人员可提前退休。</p></div></article><article class="entry"><div class="entry-num">08</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">VnExpress 越文时政社会</span><span class="sep">·</span><span class="tm-lbl">12-06 07:00</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-06.html#read-c98afcd3587a001a" target="_blank" rel="noopener noreferrer">出租车司机社保难题</a></h3><p class="entry-sum">超过32.4万名在胡志明市运营的出租车司机需缴纳强制社保，但实施过程中遇到收入、劳动关系和数据等方面的困难。</p></div></article><article class="entry"><div class="entry-num">09</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">VnExpress 越文时政社会</span><span class="sep">·</span><span class="tm-lbl">12-06 01:00</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-06.html#read-d487b13903b50a98" target="_blank" rel="noopener noreferrer">失散34年后烈士回家</a></h3><p class="entry-sum">胡志明市一名83岁的老人在失散34年后终于与弟弟团聚，弟弟在柬埔寨战场牺牲后被误报为阵亡，家人一直为其立碑。</p></div></article></div></section><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#0E7490"><span class="sec-l"><span class="sec-zh">对外外交：国际交往与双多边合作</span><span class="sec-en">FOREIGN AFFAIRS &amp; COOPERATION</span></span><span class="sec-cnt">4</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">10</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">中华军事</span><span class="sep">·</span><span class="tm-lbl">12-06 17:57</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-06.html#read-74bda882654ac1eb" target="_blank" rel="noopener noreferrer">越南能否接任东盟算力中心？野心与挑战并存</a></h3><p class="entry-sum">文章讨论越南是否有能力接任东盟算力中心，分析其野心与面临的挑战。</p></div></article><article class="entry"><div class="entry-num">11</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">VietnamNet 政治</span><span class="sep">·</span><span class="tm-lbl">12-06 11:14</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-06.html#read-17d6ea57f6d573e1" target="_blank" rel="noopener noreferrer">越南与乌拉圭建立全面伙伴关系</a></h3><p class="entry-sum">越南副总统武氏映春对乌拉圭进行正式访问期间，与乌拉圭签署关于建立全面伙伴关系的联合声明。</p></div></article><article class="entry"><div class="entry-num">12</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Gulf Times</span><span class="sep">·</span><span class="tm-lbl">12-06 11:00</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-06.html#read-235b86a8384fd991" target="_blank" rel="noopener noreferrer">卡塔尔与越南第四轮政治磋商在多哈举行</a></h3><p class="entry-sum">卡塔尔与越南第四轮政治磋商在多哈举行，双方讨论了双边合作和共同利益问题。</p></div></article><article class="entry"><div class="entry-num">13</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">VietnamNet 财经</span><span class="sep">·</span><span class="tm-lbl">12-06 10:01</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-06.html#read-01eb133f1abf5a7b" target="_blank" rel="noopener noreferrer">越南俄企合作：俄大使授予越商俄功勋奖章</a></h3><p class="entry-sum">12月1日，俄罗斯驻越南大使Gennady Bezdetko向越南企业家及慈善家范日武授予俄罗斯功勋奖章，表彰其对中俄文化-人道合作的贡献。</p></div></article></div></section></div><aside class="ib-sidebar"><div class="col-title-bar"><span class="col-kicker">SECTORAL &amp; EXTERNAL BRIEFING</span><span class="col-zh">分领域动态全览</span></div><section class="cat-group"><div class="sec-ribbon side-ribbon" style="border-left-color:#991B1B"><span class="sec-l"><span class="sec-zh">政治</span><span class="sec-en">POLITICS, LAW &amp; GOVERNANCE</span></span><span class="sec-cnt">5</span></div><div class="cat-entries"><article class="entry"><div class="entry-num side-num">14</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">VnExpress 越文时政社会</span><span class="sep">·</span><span class="tm-lbl">12-06 17:00</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-06.html#read-5778b210453a9764" target="_blank" rel="noopener noreferrer">为何要清理党员数据？</a></h3><p class="entry-sum">为何要清理党员数据？，具体细节与最新进展请查阅原文报道。</p></div></article><article class="entry"><div class="entry-num side-num">15</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Vietnam.vn</span><span class="sep">·</span><span class="tm-lbl">12-06 15:41</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-06.html#read-c46642d4e4c3ab1f" target="_blank" rel="noopener noreferrer">越南第十六届国会标志着立法思维的重大转变</a></h3><p class="entry-sum">越南第十六届国会标志着立法思维的重大转变。</p></div></article><article class="entry"><div class="entry-num side-num">16</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Vietnam.vn</span><span class="sep">·</span><span class="tm-lbl">12-06 12:58</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-06.html#read-82040b5c207fddad" target="_blank" rel="noopener noreferrer">国会议员阮道东完成选区活动</a></h3><p class="entry-sum">国会议员阮道东在平顺省完成了国会议第二会议后的选区活动。</p></div></article><article class="entry"><div class="entry-num side-num">17</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Vietnam.vn</span><span class="sep">·</span><span class="tm-lbl">12-06 12:00</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-06.html#read-9e92ea59ce22b21a" target="_blank" rel="noopener noreferrer">日本学者：越南在维持增长动力和深化改革方面成为亮点</a></h3><p class="entry-sum">日本学者表示，越南在维持经济增长和深化改革方面表现突出。</p></div></article><article class="entry"><div class="entry-num side-num">18</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Thông tấn xã Việt Nam (TTXVN)</span><span class="sep">·</span><span class="tm-lbl">12-06 09:53</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-06.html#read-1ddbfc5c7aab56e9" target="_blank" rel="noopener noreferrer">越南政府总理黎明兴：数据平台的价值必须以国家治理效能为衡量标准</a></h3><p class="entry-sum">越南政府总理黎明兴强调数据平台应服务于国家治理效能，提升政府工作效率。</p></div></article></div></section><section class="cat-group"><div class="sec-ribbon side-ribbon" style="border-left-color:#B45309"><span class="sec-l"><span class="sec-zh">文化</span><span class="sec-en">CULTURE, HERITAGE &amp; SPORTS</span></span><span class="sec-cnt">2</span></div><div class="cat-entries"><article class="entry"><div class="entry-num side-num">19</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">VnExpress 越文时政社会 等2家</span><span class="sep">·</span><span class="tm-lbl">12-06 12:07</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-06.html#read-e37040ba9d6d035b" target="_blank" rel="noopener noreferrer">岘港市将成‘活态文化遗产’</a></h3><p class="entry-sum">岘港市修复工程于12月6日竣工，预计将成为‘活态文化遗产’，连接至韩江的历史记忆轴心。</p></div></article><article class="entry"><div class="entry-num side-num">20</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Vietnam+ (VietnamPlus)</span><span class="sep">·</span><span class="tm-lbl">12-06 08:30</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-06.html#read-89dcbd386cafafab" target="_blank" rel="noopener noreferrer">越南拥有18项联合国教科文组织非物质文化遗产</a></h3><p class="entry-sum">越南共有18项非物质文化遗产被联合国教科文组织列入名录。</p></div></article></div></section><section class="cat-group"><div class="sec-ribbon side-ribbon" style="border-left-color:#047857"><span class="sec-l"><span class="sec-zh">生态</span><span class="sec-en">ECOLOGY &amp; GREEN DEVELOPMENT</span></span><span class="sec-cnt">2</span></div><div class="cat-entries"><article class="entry"><div class="entry-num side-num">21</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Báo VietNamNet</span><span class="sep">·</span><span class="tm-lbl">12-06 16:35</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-06.html#read-d439701000940ba4" target="_blank" rel="noopener noreferrer">越南目标实现农村地区安全用水普及</a></h3><p class="entry-sum">越南政府目标在农村地区实现安全用水的普及。</p></div></article><article class="entry"><div class="entry-num side-num">22</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">VnExpress 越文时政社会</span><span class="sep">·</span><span class="tm-lbl">12-06 08:00</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-06.html#read-67d8a685ad9aeab7" target="_blank" rel="noopener noreferrer">永隆市成为西部可再生能源中心</a></h3><p class="entry-sum">永隆市利用130公里海岸线和开放经济走廊，大力发展可再生能源，推动绿色增长和吸引投资。</p></div></article></div></section><section class="cat-group"><div class="sec-ribbon side-ribbon" style="border-left-color:#334155"><span class="sec-l"><span class="sec-zh">军事</span><span class="sec-en">DEFENSE &amp; MILITARY</span></span><span class="sec-cnt">2</span></div><div class="cat-entries"><article class="entry"><div class="entry-num side-num">23</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Vietnam.vn</span><span class="sep">·</span><span class="tm-lbl">12-06 14:14</span></span><span class="meta-r"><span class="b-shock">◆高冲击</span><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-06.html#read-d45e80e3fdeec7af" target="_blank" rel="noopener noreferrer">越南自制潜艇首次亮相国防展览</a></h3><p class="entry-sum">越南自制潜艇首次亮相国防展览，展示了越南在国防工业领域的进步。</p></div></article><article class="entry"><div class="entry-num side-num">24</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">VietnamNet 政治 等2家</span><span class="sep">·</span><span class="tm-lbl">12-06 06:15</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-06.html#read-5d4cc8506e9805b0" target="_blank" rel="noopener noreferrer">越南国防展展示现代武器装备</a></h3><p class="entry-sum">越南国防展将于2026年举办，展示现代武器装备和技术，包括导弹、潜艇和多种现代化军事设备。</p></div></article></div></section></aside></div>
+    </main>
+
+    <footer class="foot">
+      <div class="foot-left">点击标题可跳转网站免翻墙读中文全文 · 仅供内部研究参考 · 新闻内容与配图版权归原媒体所有</div>
+      <div class="foot-right"><a class="foot-link" href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/" target="_blank" rel="noopener noreferrer">luoshuqi0602-ux.github.io/vietnam-brief-test</a> · v2.2.0 · 1/11</div>
+    </footer>
+  </div>
+  <div class="sheet tier-dense" data-page="2">
+    <header class="ib-banner">
+      <div>
+        <div class="bn-kicker">INDONESIA DAILY BRIEFING · MORNING RESEARCH NOTE</div>
+        <h1 class="bn-title">印尼国别动态每日简报</h1>
+        <p class="bn-sub">覆盖政治、经济、文化、社会、生态、对外外交与军事七大维度的印尼每日精选动态</p>
+      </div>
+      <div class="bn-right">
+        <div class="bn-date">2026年12月6日 星期日 · 20:49 (UTC+8)</div>
+        <div class="bn-meta">
+          <span>ISSUE 20261206</span>
+          <span>·</span>
+          <span>东盟11国合集 · 2/11</span>
+          <a class="banner-pill" href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/id/" target="_blank" rel="noopener noreferrer">在线交互终端 ↗</a>
+        </div>
+      </div>
+    </header>
+    <div class="ib-banner-accent"></div>
+
+    <section class="kpi-grid"><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">USD / IDR</span><span class="kpi-sub">OpenER 参考</span></div><div class="kpi-val-row"><span class="kpi-val">18,413.09</span><span class="kpi-chg down">-0.02%</span></div></div><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">CNY / IDR</span><span class="kpi-sub">OpenER 参考</span></div><div class="kpi-val-row"><span class="kpi-val">2,754.01</span><span class="kpi-chg down">-0.10%</span></div></div><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">EUR / IDR</span><span class="kpi-sub">OpenER 参考</span></div><div class="kpi-val-row"><span class="kpi-val">19,930.80</span><span class="kpi-chg down">-0.03%</span></div></div><div class="kpi-card kpi-pulse"><div class="kpi-top"><span class="kpi-lbl pulse-lbl">RESEARCH PULSE</span><span class="kpi-sub">精选 <strong>24</strong> · <span class="hl">◆3</span></span></div><div class="pulse-sent"><span class="ps-pos">偏多 14</span><span class="ps-sep">·</span><span class="ps-neg">偏空 2</span><span class="ps-sep">·</span><span class="ps-neu">中性 8</span></div><div class="dim-bar"><span class="bar-seg" style="width:20.83%;background:#991B1B"></span><span class="bar-seg" style="width:29.17%;background:#1D4ED8"></span><span class="bar-seg" style="width:8.33%;background:#B45309"></span><span class="bar-seg" style="width:12.50%;background:#6D28D9"></span><span class="bar-seg" style="width:8.33%;background:#047857"></span><span class="bar-seg" style="width:16.67%;background:#0E7490"></span><span class="bar-seg" style="width:4.17%;background:#334155"></span></div></div></section>
+
+    <main class="content-wrap">
+      <div class="ib-grid"><div class="col-main"><div class="col-title-bar main-title-bar"><span class="col-kicker main-kicker">POLITICS, ECONOMY &amp; CORE DYNAMICS</span><span class="col-zh">核心政经动态</span></div><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#1D4ED8"><span class="sec-l"><span class="sec-zh">经济：发展、产业、财税、金融与贸易</span><span class="sec-en">ECONOMY, FINANCE &amp; TRADE</span></span><span class="sec-cnt">7</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">01</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">CNBC Indonesia 政经</span><span class="sep">·</span><span class="tm-lbl">12-06 11:15</span></span><span class="meta-r"><span class="b-shock">◆高冲击</span><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/id/archive/2026-12-06.html#read-f69e77b0c023b70f" target="_blank" rel="noopener noreferrer">印尼总统普拉博沃宣布发现价值2000亿美元的新矿产资源</a></h3><p class="entry-sum">印尼总统普拉博沃在新亚洲论坛上宣布，印尼发现新的矿产资源，包括黄金、铜、稀有金属等，价值估计达相关亿美元。</p></div></article><article class="entry"><div class="entry-num">02</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">财联社</span><span class="sep">·</span><span class="tm-lbl">12-06 06:05</span></span><span class="meta-r"><span class="b-shock">◆高冲击</span><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/id/archive/2026-12-06.html#read-7241d5aa2312f3a9" target="_blank" rel="noopener noreferrer">印尼发现大量稀土和铜金储量</a></h3><p class="entry-sum">印尼总统宣布发现价值2000亿美元稀土和3000亿美元铜金储量。</p></div></article><article class="entry"><div class="entry-num">03</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">CNBC Indonesia 市场</span><span class="sep">·</span><span class="tm-lbl">12-06 20:00</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/id/archive/2026-12-06.html#read-a61b6752933ad56c" target="_blank" rel="noopener noreferrer">雅加达新添两座收费公路，总投资74.656万亿印尼盾</a></h3><p class="entry-sum">PT Citra Marga Nusaphala Persada (CMNP) 将在雅加达建设两座新收费公路，总投资74.656万亿印尼盾，其中Tol Pluit-Bandara预计2029年开工，2032年投入运营。</p></div></article><article class="entry"><div class="entry-num">04</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Antara News EN</span><span class="sep">·</span><span class="tm-lbl">12-06 17:14</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/id/archive/2026-12-06.html#read-054b5cc882e50b6c" target="_blank" rel="noopener noreferrer">印尼加强芯片生态系统</a></h3><p class="entry-sum">印尼根据经合组织建议加强芯片生态系统</p></div></article><article class="entry"><div class="entry-num">05</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">CNBC Indonesia 政经</span><span class="sep">·</span><span class="tm-lbl">12-06 16:09</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/id/archive/2026-12-06.html#read-177849f7bbce9c35" target="_blank" rel="noopener noreferrer">印尼政府宣布补贴工资将降至60万印尼盾</a></h3><p class="entry-sum">印尼政府宣布将补贴工资从90万印尼盾降至60万印尼盾，但仍能提高实际工资和购买力。</p></div></article><article class="entry"><div class="entry-num">06</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Antara News EN</span><span class="sep">·</span><span class="tm-lbl">12-06 17:53</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/id/archive/2026-12-06.html#read-a3346bada8cf6a4e" target="_blank" rel="noopener noreferrer">印尼总统对生物燃料节省持乐观态度</a></h3><p class="entry-sum">印尼总统对国家在生物燃料节省方面取得的进展表示乐观。</p></div></article><article class="entry"><div class="entry-num">07</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Antara News EN</span><span class="sep">·</span><span class="tm-lbl">12-06 17:36</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/id/archive/2026-12-06.html#read-25e75b329ec96da6" target="_blank" rel="noopener noreferrer">OJK加强市场行为监督以打击跨境欺诈</a></h3><p class="entry-sum">金融服务管理局加强市场行为监督以打击跨境欺诈。</p></div></article></div></section><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#B45309"><span class="sec-l"><span class="sec-zh">文化：文旅、文艺、非遗与体育</span><span class="sec-en">CULTURE, HERITAGE &amp; SPORTS</span></span><span class="sec-cnt">2</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">08</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">安塔拉通讯社（英文）</span><span class="sep">·</span><span class="tm-lbl">12-06 20:20</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/id/archive/2026-12-06.html#read-db6129c8b2f40046" target="_blank" rel="noopener noreferrer">日历年尾雅加达、日惹旅游旺季预期</a></h3><p class="entry-sum">印尼旅游部预计2026年圣诞节和2027年新年期间，日惹和日惹特区将成为游客最多的旅游目的地。</p></div></article><article class="entry"><div class="entry-num">09</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">安塔拉通讯社（英文）</span><span class="sep">·</span><span class="tm-lbl">12-06 20:08</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/id/archive/2026-12-06.html#read-e3d3e396da8503cd" target="_blank" rel="noopener noreferrer">印尼豆腐文化获联合国教科文组织非物质文化遗产认定</a></h3><p class="entry-sum">2026年12月2日，联合国教科文组织在中国厦门会议中正式将印尼豆腐文化认定为人类非物质文化遗产。</p></div></article></div></section><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#6D28D9"><span class="sec-l"><span class="sec-zh">社会：教育、医疗、民生与公共安全</span><span class="sec-en">SOCIETY, LIVELIHOOD &amp; SAFETY</span></span><span class="sec-cnt">3</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">10</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Antara News EN 等2家</span><span class="sep">·</span><span class="tm-lbl">12-06 17:07</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/id/archive/2026-12-06.html#read-d0d11ffe77831b4d" target="_blank" rel="noopener noreferrer">普拉博沃目标开设10所新医学院</a></h3><p class="entry-sum">普拉博沃计划开设10所新医学院以解决医生短缺问题</p></div></article><article class="entry"><div class="entry-num">11</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">CNBC Indonesia 政经 等2家</span><span class="sep">·</span><span class="tm-lbl">12-06 13:15</span></span><span class="meta-r"><span class="b-neg">偏空</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/id/archive/2026-12-06.html#read-aa15a0451b336139" target="_blank" rel="noopener noreferrer">印尼2026年工资补贴减少至60万印尼盾</a></h3><p class="entry-sum">印尼2026年工资补贴减少至60万印尼盾，具体细节与最新进展请查阅原文报道。</p></div></article><article class="entry"><div class="entry-num">12</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">CNA</span><span class="sep">·</span><span class="tm-lbl">12-06 00:22</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/id/archive/2026-12-06.html#read-d27c18f7da97f7fd" target="_blank" rel="noopener noreferrer">印尼卫生部长：缩小医疗可及性差距可吸引数十亿美元投资</a></h3><p class="entry-sum">印尼卫生部长表示，通过缩小医疗可及性差距，可以吸引大量投资，改善国民健康。</p></div></article></div></section><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#334155"><span class="sec-l"><span class="sec-zh">军事：国防建设与防务安全</span><span class="sec-en">DEFENSE &amp; MILITARY</span></span><span class="sec-cnt">1</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">13</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">The Defense Post</span><span class="sep">·</span><span class="tm-lbl">12-06 03:06</span></span><span class="meta-r"><span class="b-shock">◆高冲击</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/id/archive/2026-12-06.html#read-0c4ee9111f9ebc8f" target="_blank" rel="noopener noreferrer">印尼自主潜艇首次远洋测试发射鱼雷</a></h3><p class="entry-sum">印尼成功进行自主潜艇首次远洋测试，发射鱼雷。</p></div></article></div></section></div><aside class="ib-sidebar"><div class="col-title-bar"><span class="col-kicker">SECTORAL &amp; EXTERNAL BRIEFING</span><span class="col-zh">分领域动态全览</span></div><section class="cat-group"><div class="sec-ribbon side-ribbon" style="border-left-color:#991B1B"><span class="sec-l"><span class="sec-zh">政治</span><span class="sec-en">POLITICS, LAW &amp; GOVERNANCE</span></span><span class="sec-cnt">5</span></div><div class="cat-entries"><article class="entry"><div class="entry-num side-num">14</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Jakarta Globe 等2家</span><span class="sep">·</span><span class="tm-lbl">12-06 19:21</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/id/archive/2026-12-06.html#read-3230ee9ce3cc2b5f" target="_blank" rel="noopener noreferrer">普拉博沃称其政府两年内创造了超过500万个工作岗位</a></h3><p class="entry-sum">印尼总统普拉博沃声称其政府在两年内创造了超过500万个工作岗位。</p></div></article><article class="entry"><div class="entry-num side-num">15</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Antara News EN</span><span class="sep">·</span><span class="tm-lbl">12-06 18:55</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/id/archive/2026-12-06.html#read-6c57e073bedd9249" target="_blank" rel="noopener noreferrer">普拉博沃继续完善适应当前时代的政策</a></h3><p class="entry-sum">印尼总统普拉博沃表示将继续完善政策以适应当前时代。</p></div></article><article class="entry"><div class="entry-num side-num">16</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Antara News EN</span><span class="sep">·</span><span class="tm-lbl">12-06 16:42</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/id/archive/2026-12-06.html#read-31d8a11043a7cfff" target="_blank" rel="noopener noreferrer">普拉博沃誓言加强司法系统反贪</a></h3><p class="entry-sum">印尼总统普拉博沃表示将加强司法系统，作为反腐败斗争的一部分。</p></div></article><article class="entry"><div class="entry-num side-num">17</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">CNBC Indonesia 政经</span><span class="sep">·</span><span class="tm-lbl">12-06 15:23</span></span><span class="meta-r"><span class="b-neg">偏空</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/id/archive/2026-12-06.html#read-04df934ccd3d567e" target="_blank" rel="noopener noreferrer">印尼总统普拉博沃：腐败泛滥将导致国家崩溃</a></h3><p class="entry-sum">印尼总统普拉博沃表示，如果腐败泛滥，国家将面临崩溃，因为腐败会引发政治、社会和经济不公。</p></div></article><article class="entry"><div class="entry-num side-num">18</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Antara News EN</span><span class="sep">·</span><span class="tm-lbl">12-06 00:35</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/id/archive/2026-12-06.html#read-6f7787ba40f3b377" target="_blank" rel="noopener noreferrer">印尼选举委员会加强2029选举政党数据更新</a></h3><p class="entry-sum">印尼选举委员会加强政党数据更新，以确保2029年选举的透明度和公正性。</p></div></article></div></section><section class="cat-group"><div class="sec-ribbon side-ribbon" style="border-left-color:#047857"><span class="sec-l"><span class="sec-zh">生态</span><span class="sec-en">ECOLOGY &amp; GREEN DEVELOPMENT</span></span><span class="sec-cnt">2</span></div><div class="cat-entries"><article class="entry"><div class="entry-num side-num">19</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Independent Observer</span><span class="sep">·</span><span class="tm-lbl">12-06 12:07</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/id/archive/2026-12-06.html#read-81b697a6c01a214a" target="_blank" rel="noopener noreferrer">环境正义的宪法要求：重新思考印尼森林和土地火灾治理</a></h3><p class="entry-sum">文章讨论了重新思考印尼森林和土地火灾治理的必要性，强调环境正义的宪法要求。</p></div></article><article class="entry"><div class="entry-num side-num">20</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">CNBC Indonesia 政经</span><span class="sep">·</span><span class="tm-lbl">12-06 19:14</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/id/archive/2026-12-06.html#read-efcf1cc691f7d2c6" target="_blank" rel="noopener noreferrer">Pertamina Eco RunFest 2026 推动环保与可持续生活方式</a></h3><p class="entry-sum">Pertamina Eco RunFest 2026 通过与 Rekosistem 合作，推动环保与可持续生活方式，同时作为教育平台宣传环保意识。</p></div></article></div></section><section class="cat-group"><div class="sec-ribbon side-ribbon" style="border-left-color:#0E7490"><span class="sec-l"><span class="sec-zh">对外外交</span><span class="sec-en">FOREIGN AFFAIRS &amp; COOPERATION</span></span><span class="sec-cnt">4</span></div><div class="cat-entries"><article class="entry"><div class="entry-num side-num">21</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">CNBC Indonesia 政经</span><span class="sep">·</span><span class="tm-lbl">12-06 17:30</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/id/archive/2026-12-06.html#read-965df262a5995896" target="_blank" rel="noopener noreferrer">印尼交通部支持与中企合作开发加里曼丹铁路网</a></h3><p class="entry-sum">印尼交通部支持与中企合作开发加里曼丹铁路网，中国铁路工程公司与中国投资公司签署框架合作协议。</p></div></article><article class="entry"><div class="entry-num side-num">22</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Eurasia Review</span><span class="sep">·</span><span class="tm-lbl">12-06 10:03</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/id/archive/2026-12-06.html#read-240920192155f739" target="_blank" rel="noopener noreferrer">普拉博沃在南海的赌博</a></h3><p class="entry-sum">普拉博沃发表关于南海问题的评论文章。</p></div></article><article class="entry"><div class="entry-num side-num">23</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">The Peninsula Qatar</span><span class="sep">·</span><span class="tm-lbl">12-06 07:57</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/id/archive/2026-12-06.html#read-5e98ecc63d07b7ca" target="_blank" rel="noopener noreferrer">印尼总统普拉博沃与卡塔尔外长讨论双边贸易和投资</a></h3><p class="entry-sum">印尼总统普拉博沃与卡塔尔外长在巴厘岛会晤，讨论了双边贸易和投资关系的加强</p></div></article><article class="entry"><div class="entry-num side-num">24</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Antara News EN</span><span class="sep">·</span><span class="tm-lbl">12-06 00:08</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/id/archive/2026-12-06.html#read-0025e48b8ac97777" target="_blank" rel="noopener noreferrer">印尼与塞拉利昂扩大战略伙伴关系</a></h3><p class="entry-sum">印尼与塞拉利昂同意扩大战略伙伴关系，具体合作领域未详。</p></div></article></div></section></aside></div>
+    </main>
+
+    <footer class="foot">
+      <div class="foot-left">点击标题可跳转网站免翻墙读中文全文 · 仅供内部研究参考 · 新闻内容与配图版权归原媒体所有</div>
+      <div class="foot-right"><a class="foot-link" href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/id/" target="_blank" rel="noopener noreferrer">luoshuqi0602-ux.github.io/vietnam-brief-test/countries/id</a> · v2.2.0 · 2/11</div>
+    </footer>
+  </div>
+  <div class="sheet tier-dense" data-page="3">
+    <header class="ib-banner">
+      <div>
+        <div class="bn-kicker">THAILAND DAILY BRIEFING · MORNING RESEARCH NOTE</div>
+        <h1 class="bn-title">泰国国别动态每日简报</h1>
+        <p class="bn-sub">覆盖政治、经济、文化、社会、生态、对外外交与军事七大维度的泰国每日精选动态</p>
+      </div>
+      <div class="bn-right">
+        <div class="bn-date">2026年12月6日 星期日 · 20:49 (UTC+8)</div>
+        <div class="bn-meta">
+          <span>ISSUE 20261206</span>
+          <span>·</span>
+          <span>东盟11国合集 · 3/11</span>
+          <a class="banner-pill" href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/th/" target="_blank" rel="noopener noreferrer">在线交互终端 ↗</a>
+        </div>
+      </div>
+    </header>
+    <div class="ib-banner-accent"></div>
+
+    <section class="kpi-grid"><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">USD / THB</span><span class="kpi-sub">OpenER 参考</span></div><div class="kpi-val-row"><span class="kpi-val">33.99</span><span class="kpi-chg up">+0.01%</span></div></div><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">CNY / THB</span><span class="kpi-sub">OpenER 参考</span></div><div class="kpi-val-row"><span class="kpi-val">5.0840</span><span class="kpi-chg down">-0.07%</span></div></div><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">EUR / THB</span><span class="kpi-sub">OpenER 参考</span></div><div class="kpi-val-row"><span class="kpi-val">36.79</span><span class="kpi-chg up">+0.00%</span></div></div><div class="kpi-card kpi-pulse"><div class="kpi-top"><span class="kpi-lbl pulse-lbl">RESEARCH PULSE</span><span class="kpi-sub">精选 <strong>24</strong> · <span class="hl">◆0</span></span></div><div class="pulse-sent"><span class="ps-pos">偏多 16</span><span class="ps-sep">·</span><span class="ps-neg">偏空 1</span><span class="ps-sep">·</span><span class="ps-neu">中性 7</span></div><div class="dim-bar"><span class="bar-seg" style="width:20.83%;background:#991B1B"></span><span class="bar-seg" style="width:37.50%;background:#1D4ED8"></span><span class="bar-seg" style="width:8.33%;background:#B45309"></span><span class="bar-seg" style="width:8.33%;background:#6D28D9"></span><span class="bar-seg" style="width:8.33%;background:#047857"></span><span class="bar-seg" style="width:16.67%;background:#0E7490"></span></div></div></section>
+
+    <main class="content-wrap">
+      <div class="ib-grid"><div class="col-main"><div class="col-title-bar main-title-bar"><span class="col-kicker main-kicker">POLITICS, ECONOMY &amp; CORE DYNAMICS</span><span class="col-zh">核心政经动态</span></div><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#991B1B"><span class="sec-l"><span class="sec-zh">政治：党政会议、政策、法治与治理</span><span class="sec-en">POLITICS, LAW &amp; GOVERNANCE</span></span><span class="sec-cnt">5</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">01</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Nation Thailand</span><span class="sep">·</span><span class="tm-lbl">12-06 12:09</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/th/archive/2026-12-06.html#read-7e4d5239203cb6a0" target="_blank" rel="noopener noreferrer">阿努廷领导王太后皇家火化仪式彩排</a></h3><p class="entry-sum">阿努廷总理领导王太后皇家火化仪式彩排，为正式仪式做准备。</p></div></article><article class="entry"><div class="entry-num">02</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Bangkok Post 泰国政治</span><span class="sep">·</span><span class="tm-lbl">12-06 08:11</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/th/archive/2026-12-06.html#read-203ef291ac089a3d" target="_blank" rel="noopener noreferrer">众议院秘书辩护议长</a></h3><p class="entry-sum">众议院秘书辩护议长Sophon Zarum，称其对议会委员会要求惩罚高级内政部官员及传唤总理和内政部长Anutin Charnvirakul的行动表示质疑。</p></div></article><article class="entry"><div class="entry-num">03</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Nation Thailand</span><span class="sep">·</span><span class="tm-lbl">12-06 11:41</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/th/archive/2026-12-06.html#read-ff3dad6896da89fa" target="_blank" rel="noopener noreferrer">为不信任辩论安排192名议员轮值</a></h3><p class="entry-sum">泰国为即将到来的不信任辩论安排了192名议员的轮值表。</p></div></article><article class="entry"><div class="entry-num">04</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Bangkok Post 头条</span><span class="sep">·</span><span class="tm-lbl">12-06 07:13</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/th/archive/2026-12-06.html#read-409dc9bbba4c9f96" target="_blank" rel="noopener noreferrer">司法部提议扩大调查团队</a></h3><p class="entry-sum">泰国司法部计划成立20人调查小组，减少检察官对警方依赖，增强打击有组织犯罪能力。</p></div></article><article class="entry"><div class="entry-num">05</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Bangkok Post 头条</span><span class="sep">·</span><span class="tm-lbl">12-06 06:57</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/th/archive/2026-12-06.html#read-6782d38b7fc031b4" target="_blank" rel="noopener noreferrer">总理指示内阁准备辩论</a></h3><p class="entry-sum">泰国总理阿努廷·参威拉军要求内阁成员为不信任辩论做准备，解释其工作和政策。</p></div></article></div></section><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#B45309"><span class="sec-l"><span class="sec-zh">文化：文旅、文艺、非遗与体育</span><span class="sec-en">CULTURE, HERITAGE &amp; SPORTS</span></span><span class="sec-cnt">2</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">06</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">note</span><span class="sep">·</span><span class="tm-lbl">12-06 10:33</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/th/archive/2026-12-06.html#read-004d590bb8d2b5a1" target="_blank" rel="noopener noreferrer">泰国传统服饰被列入非物质文化遗产</a></h3><p class="entry-sum">泰国传统服饰“Chud Thai”被列入联合国教科文组织非物质文化遗产。</p></div></article><article class="entry"><div class="entry-num">07</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Bangkok Post 头条</span><span class="sep">·</span><span class="tm-lbl">12-06 07:25</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/th/archive/2026-12-06.html#read-424a30e56e192bdb" target="_blank" rel="noopener noreferrer">阿努廷推广泰国传统服饰</a></h3><p class="entry-sum">泰国总理阿努廷·参威拉军鼓励使用传统纺织品，推动时尚产业，增加社区收入和年轻设计师机会。</p></div></article></div></section><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#6D28D9"><span class="sec-l"><span class="sec-zh">社会：教育、医疗、民生与公共安全</span><span class="sec-en">SOCIETY, LIVELIHOOD &amp; SAFETY</span></span><span class="sec-cnt">2</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">08</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Bangkok Post 泰国政治</span><span class="sep">·</span><span class="tm-lbl">12-06 08:32</span></span><span class="meta-r"><span class="b-neg">偏空</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/th/archive/2026-12-06.html#read-108834bf6be1ff44" target="_blank" rel="noopener noreferrer">泰国在联合国发展报告中排名下滑</a></h3><p class="entry-sum">尽管在东南亚排名保持第四，泰国在全球排名下滑至第86位。</p></div></article><article class="entry"><div class="entry-num">09</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Prachachat 泰文财经</span><span class="sep">·</span><span class="tm-lbl">12-06 17:36</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/th/archive/2026-12-06.html#read-e39e3e9c1667b447" target="_blank" rel="noopener noreferrer">泰国与牛津大学合作研发热带疾病药物</a></h3><p class="entry-sum">泰国与牛津大学合作，推动Siam Medica成为全球药物研发中心。</p></div></article></div></section><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#0E7490"><span class="sec-l"><span class="sec-zh">对外外交：国际交往与双多边合作</span><span class="sec-en">FOREIGN AFFAIRS &amp; COOPERATION</span></span><span class="sec-cnt">4</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">10</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Prachachat 泰文财经 等3家</span><span class="sep">·</span><span class="tm-lbl">12-06 16:47</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/th/archive/2026-12-06.html#read-d2325791b473f6e9" target="_blank" rel="noopener noreferrer">阿努廷准备迎接安瓦尔总理访泰</a></h3><p class="entry-sum">泰国总理阿努廷将迎接马来西亚总理安瓦尔的正式访问，双方将讨论安全、贸易、投资、边境基础设施和能源合作。</p></div></article><article class="entry"><div class="entry-num">11</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">กระทรวงการต่างประเทศ</span><span class="sep">·</span><span class="tm-lbl">12-06 15:49</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/th/archive/2026-12-06.html#read-adec0f36dc19bfa8" target="_blank" rel="noopener noreferrer">马来西亚总理将访问泰国</a></h3><p class="entry-sum">马来西亚总理将对泰国进行正式访问。</p></div></article><article class="entry"><div class="entry-num">12</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Bangkok Post</span><span class="sep">·</span><span class="tm-lbl">12-06 14:18</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/th/archive/2026-12-06.html#read-8bba4b528ed3687f" target="_blank" rel="noopener noreferrer">马来西亚与泰国总理讨论边境安全</a></h3><p class="entry-sum">马来西亚总理安瓦尔与泰国总理阿努廷讨论边境安全问题</p></div></article><article class="entry"><div class="entry-num">13</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Bangkok Post</span><span class="sep">·</span><span class="tm-lbl">12-06 10:46</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/th/archive/2026-12-06.html#read-35208f34142a8729" target="_blank" rel="noopener noreferrer">阿努廷总理向中国保证泰国安全</a></h3><p class="entry-sum">阿努廷总理表示泰国是安全的，向中国传递友好信号。</p></div></article></div></section></div><aside class="ib-sidebar"><div class="col-title-bar"><span class="col-kicker">SECTORAL &amp; EXTERNAL BRIEFING</span><span class="col-zh">分领域动态全览</span></div><section class="cat-group"><div class="sec-ribbon side-ribbon" style="border-left-color:#1D4ED8"><span class="sec-l"><span class="sec-zh">经济</span><span class="sec-en">ECONOMY, FINANCE &amp; TRADE</span></span><span class="sec-cnt">9</span></div><div class="cat-entries"><article class="entry"><div class="entry-num side-num">14</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Prachachat 泰文财经</span><span class="sep">·</span><span class="tm-lbl">12-06 17:18</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/th/archive/2026-12-06.html#read-9e87e7b3a6c0f221" target="_blank" rel="noopener noreferrer">‘皮提帕特’二代接棒碧拉奇集团，推动可持续发展</a></h3><p class="entry-sum">‘皮提帕特’二代接棒碧拉奇集团，推动可持续发展，涵盖办公、零售、娱乐和餐饮四大领域。</p></div></article><article class="entry"><div class="entry-num side-num">15</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Prachachat 泰文财经</span><span class="sep">·</span><span class="tm-lbl">12-06 17:00</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/th/archive/2026-12-06.html#read-0a592306f39921b8" target="_blank" rel="noopener noreferrer">美国银行预测泰国经济</a></h3><p class="entry-sum">美国银行预测泰国经济，具体细节与最新进展请查阅原文报道。</p></div></article><article class="entry"><div class="entry-num side-num">16</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Prachachat 泰文财经</span><span class="sep">·</span><span class="tm-lbl">12-06 16:34</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/th/archive/2026-12-06.html#read-c50dc39f24bdc87b" target="_blank" rel="noopener noreferrer">泰国石油公司调整炼油厂计划</a></h3><p class="entry-sum">泰国石油公司计划将炼油厂从曼谷搬迁至ศรีราชา，并调整生产角色，转向生物炼油，以生产环保燃料。</p></div></article><article class="entry"><div class="entry-num side-num">17</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Prachachat 泰文财经</span><span class="sep">·</span><span class="tm-lbl">12-06 14:53</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/th/archive/2026-12-06.html#read-32a2d66f8049876c" target="_blank" rel="noopener noreferrer">泰国推出旧车换新车计划</a></h3><p class="entry-sum">泰国政府推出旧车换新车计划，提供8万元折扣，同时支持电动车购买和旧车改造，预计耗资6000-7000万元，旨在刺激国内汽车工业。</p></div></article><article class="entry"><div class="entry-num side-num">18</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Prachachat 泰文财经 等2家</span><span class="sep">·</span><span class="tm-lbl">12-06 14:53</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/th/archive/2026-12-06.html#read-2b797c3059846e49" target="_blank" rel="noopener noreferrer">泰国2027年经济预测</a></h3><p class="entry-sum">泰国国家经济与社会发展委员会预测相关年经济增长相关，相关年相关-相关，多家银行跟进调整经济预测，主要关注工业生产和出口。</p></div></article><article class="entry"><div class="entry-num side-num">19</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Prachachat 泰文财经</span><span class="sep">·</span><span class="tm-lbl">12-06 14:52</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/th/archive/2026-12-06.html#read-28656a16c614093b" target="_blank" rel="noopener noreferrer">泰国推出个人投资储蓄账户TISA</a></h3><p class="entry-sum">泰国财政部推出个人投资储蓄账户TISA，原计划提供80万元税收减免，后调整为60万元，预计1月1日起实施，旨在促进个人投资。</p></div></article><article class="entry"><div class="entry-num side-num">20</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Prachachat 泰文财经</span><span class="sep">·</span><span class="tm-lbl">12-06 10:49</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/th/archive/2026-12-06.html#read-83543eef3ad03e12" target="_blank" rel="noopener noreferrer">‘戈霍尔塞尔’推出社区便利批发新模式</a></h3><p class="entry-sum">戈霍尔塞尔推出社区便利批发新模式，针对小型社区零售商，旨在提升其市场竞争力。</p></div></article><article class="entry"><div class="entry-num side-num">21</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Chiang Rai Times 等3家</span><span class="sep">·</span><span class="tm-lbl">12-06 06:24</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/th/archive/2026-12-06.html#read-5f0466c7e2f2e72a" target="_blank" rel="noopener noreferrer">泰国推出100铢旅游券吸引外国居民</a></h3><p class="entry-sum">泰国旅游局宣布从12月15日起，外国居民可购买100铢旅游券，为期至2027年2月，旨在填补周一至周四的酒店空房。</p></div></article><article class="entry"><div class="entry-num side-num">22</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Prachachat 泰文财经</span><span class="sep">·</span><span class="tm-lbl">12-06 17:31</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/th/archive/2026-12-06.html#read-ca404e5d70472e45" target="_blank" rel="noopener noreferrer">泰国与英国三所大学合作培养电动汽车人才</a></h3><p class="entry-sum">泰国与英国三所大学合作，共同培养电动汽车领域的人才。</p></div></article></div></section><section class="cat-group"><div class="sec-ribbon side-ribbon" style="border-left-color:#047857"><span class="sec-l"><span class="sec-zh">生态</span><span class="sec-en">ECOLOGY &amp; GREEN DEVELOPMENT</span></span><span class="sec-cnt">2</span></div><div class="cat-entries"><article class="entry"><div class="entry-num side-num">23</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Prachachat 泰文财经</span><span class="sep">·</span><span class="tm-lbl">12-06 17:40</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/th/archive/2026-12-06.html#read-fef0f5955d12bc62" target="_blank" rel="noopener noreferrer">泰国政府启动有毒垃圾转移行动</a></h3><p class="entry-sum">泰国政府启动有毒垃圾转移行动，计划60天内处理160个工厂的有毒垃圾。</p></div></article><article class="entry"><div class="entry-num side-num">24</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Nation Thailand</span><span class="sep">·</span><span class="tm-lbl">12-06 16:45</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/th/archive/2026-12-06.html#read-968e2693cd305865" target="_blank" rel="noopener noreferrer">泰国开始转移有毒废物至沙拉武里焚烧</a></h3><p class="entry-sum">泰国开始将有毒废物转移至沙拉武里进行焚烧处理，以减少对环境的影响。</p></div></article></div></section></aside></div>
+    </main>
+
+    <footer class="foot">
+      <div class="foot-left">点击标题可跳转网站免翻墙读中文全文 · 仅供内部研究参考 · 新闻内容与配图版权归原媒体所有</div>
+      <div class="foot-right"><a class="foot-link" href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/th/" target="_blank" rel="noopener noreferrer">luoshuqi0602-ux.github.io/vietnam-brief-test/countries/th</a> · v2.2.0 · 3/11</div>
+    </footer>
+  </div>
+  <div class="sheet tier-dense" data-page="4">
+    <header class="ib-banner">
+      <div>
+        <div class="bn-kicker">MALAYSIA DAILY BRIEFING · MORNING RESEARCH NOTE</div>
+        <h1 class="bn-title">马来西亚国别动态每日简报</h1>
+        <p class="bn-sub">覆盖政治、经济、文化、社会、生态、对外外交与军事七大维度的马来西亚每日精选动态</p>
+      </div>
+      <div class="bn-right">
+        <div class="bn-date">2026年12月6日 星期日 · 20:49 (UTC+8)</div>
+        <div class="bn-meta">
+          <span>ISSUE 20261206</span>
+          <span>·</span>
+          <span>东盟11国合集 · 4/11</span>
+          <a class="banner-pill" href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/" target="_blank" rel="noopener noreferrer">在线交互终端 ↗</a>
+        </div>
+      </div>
+    </header>
+    <div class="ib-banner-accent"></div>
+
+    <section class="kpi-grid"><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">USD / MYR</span><span class="kpi-sub">OpenER 参考</span></div><div class="kpi-val-row"><span class="kpi-val">4.1846</span><span class="kpi-chg down">-0.03%</span></div></div><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">CNY / MYR</span><span class="kpi-sub">OpenER 参考</span></div><div class="kpi-val-row"><span class="kpi-val">0.6259</span><span class="kpi-chg down">-0.11%</span></div></div><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">EUR / MYR</span><span class="kpi-sub">OpenER 参考</span></div><div class="kpi-val-row"><span class="kpi-val">4.5295</span><span class="kpi-chg down">-0.04%</span></div></div><div class="kpi-card kpi-pulse"><div class="kpi-top"><span class="kpi-lbl pulse-lbl">RESEARCH PULSE</span><span class="kpi-sub">精选 <strong>24</strong> · <span class="hl">◆1</span></span></div><div class="pulse-sent"><span class="ps-pos">偏多 9</span><span class="ps-sep">·</span><span class="ps-neg">偏空 2</span><span class="ps-sep">·</span><span class="ps-neu">中性 13</span></div><div class="dim-bar"><span class="bar-seg" style="width:20.83%;background:#991B1B"></span><span class="bar-seg" style="width:25.00%;background:#1D4ED8"></span><span class="bar-seg" style="width:8.33%;background:#B45309"></span><span class="bar-seg" style="width:12.50%;background:#6D28D9"></span><span class="bar-seg" style="width:8.33%;background:#047857"></span><span class="bar-seg" style="width:16.67%;background:#0E7490"></span><span class="bar-seg" style="width:8.33%;background:#334155"></span></div></div></section>
+
+    <main class="content-wrap">
+      <div class="ib-grid"><div class="col-main"><div class="col-title-bar main-title-bar"><span class="col-kicker main-kicker">POLITICS, ECONOMY &amp; CORE DYNAMICS</span><span class="col-zh">核心政经动态</span></div><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#991B1B"><span class="sec-l"><span class="sec-zh">政治：党政会议、政策、法治与治理</span><span class="sec-en">POLITICS, LAW &amp; GOVERNANCE</span></span><span class="sec-cnt">5</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">01</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">马新社 Bernama（英文）</span><span class="sep">·</span><span class="tm-lbl">12-06 20:30</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-06.html#read-8b1fee1297542d56" target="_blank" rel="noopener noreferrer">沙捞越首长回顾领导历程及Limbang发展</a></h3><p class="entry-sum">沙捞越首长Abang Johari Tun Openg在Limbang表示感谢并回顾领导历程，称Limbang正经历变化和进步。</p></div></article><article class="entry"><div class="entry-num">02</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">FMT Nation 等2家</span><span class="sep">·</span><span class="tm-lbl">12-06 19:42</span></span><span class="meta-r"><span class="b-neg">偏空</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-06.html#read-466eb518825898d7" target="_blank" rel="noopener noreferrer">马来西亚反贪会将3人起诉泄露SPM考试题</a></h3><p class="entry-sum">马来西亚总检察长Dusuki Mokhtar表示，3人因泄露SPM考试题将被起诉，违反官方秘密法，最高可判7年监禁。</p></div></article><article class="entry"><div class="entry-num">03</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">FMT Business</span><span class="sep">·</span><span class="tm-lbl">12-06 16:25</span></span><span class="meta-r"><span class="b-neg">偏空</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-06.html#read-d5867d1baf139946" target="_blank" rel="noopener noreferrer">学术界批评安瓦尔反复呼吁教育部长存在差距</a></h3><p class="entry-sum">学术界批评安瓦尔反复呼吁教育部长存在差距，暗示教育体系存在问题。</p></div></article><article class="entry"><div class="entry-num">04</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">FMT Business 等3家</span><span class="sep">·</span><span class="tm-lbl">12-06 14:14</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-06.html#read-9d33ac98bbb514f3" target="_blank" rel="noopener noreferrer">安瓦尔将与印尼总统讨论美国芯片限制</a></h3><p class="entry-sum">马来西亚总理安瓦尔计划与印尼总统讨论美国芯片出口限制问题。</p></div></article><article class="entry"><div class="entry-num">05</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">The Star</span><span class="sep">·</span><span class="tm-lbl">12-06 13:17</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-06.html#read-812936b61fd9b5c3" target="_blank" rel="noopener noreferrer">马来西亚总理安瓦尔：过去的挣扎影响了汽油补贴和公务员加薪的决定</a></h3><p class="entry-sum">马来西亚总理安瓦尔表示，过去的经历影响了政府对汽油补贴和公务员加薪的决定。</p></div></article></div></section><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#B45309"><span class="sec-l"><span class="sec-zh">文化：文旅、文艺、非遗与体育</span><span class="sec-en">CULTURE, HERITAGE &amp; SPORTS</span></span><span class="sec-cnt">2</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">06</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">马新社 Bernama（英文）</span><span class="sep">·</span><span class="tm-lbl">12-06 20:30</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-06.html#read-2ed2439db9d58caa" target="_blank" rel="noopener noreferrer">米里石油博物馆将升级，预计2030年前完工</a></h3><p class="entry-sum">米里石油博物馆将进行结构和展览空间升级，预计2030年前完工，旨在提升历史旅游产品的吸引力。</p></div></article><article class="entry"><div class="entry-num">07</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Newswav</span><span class="sep">·</span><span class="tm-lbl">12-06 08:22</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-06.html#read-5bdefa304770dc4b" target="_blank" rel="noopener noreferrer">马来西亚需更多保护海上沉船遗产</a></h3><p class="entry-sum">马来西亚需采取更多措施保护其海上沉船文化遗产。</p></div></article></div></section><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#0E7490"><span class="sec-l"><span class="sec-zh">对外外交：国际交往与双多边合作</span><span class="sec-en">FOREIGN AFFAIRS &amp; COOPERATION</span></span><span class="sec-cnt">4</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">08</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">马新社 Bernama（英文） 等2家</span><span class="sep">·</span><span class="tm-lbl">12-06 15:58</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-06.html#read-7568fa48b66c083a" target="_blank" rel="noopener noreferrer">安瓦尔访问泰国，加强双边合作</a></h3><p class="entry-sum">马来西亚总理安瓦尔访问泰国，预计将加强两国在安全、边境发展、贸易、投资、能源和交通互联互通方面的合作。</p></div></article><article class="entry"><div class="entry-num">09</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Malay Mail 国内政经</span><span class="sep">·</span><span class="tm-lbl">12-06 15:14</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-06.html#read-d33fb0932c2db029" target="_blank" rel="noopener noreferrer">安瓦尔访泰聚焦跨境贸易与运输连通</a></h3><p class="entry-sum">马来西亚总理安瓦尔访泰，将重点讨论安全、边境发展、贸易、投资、能源和运输连通等问题。</p></div></article><article class="entry"><div class="entry-num">10</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">theSun</span><span class="sep">·</span><span class="tm-lbl">12-06 09:23</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-06.html#read-01aa61c002316882" target="_blank" rel="noopener noreferrer">马来西亚呼吁东盟和海湾合作委员会加强能源安全合作</a></h3><p class="entry-sum">马来西亚副总理敦促东盟和海湾合作委员会通过信息共享、替代供应安排和联合投资来加强能源安全合作。</p></div></article><article class="entry"><div class="entry-num">11</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">FMT Business</span><span class="sep">·</span><span class="tm-lbl">12-06 15:29</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-06.html#read-2b25f52389cacd68" target="_blank" rel="noopener noreferrer">英印苏格兰威士忌关税争议</a></h3><p class="entry-sum">英国和印度就苏格兰威士忌关税问题存在分歧，英国驻印度代理总领事表示有信心很快找到解决方案。</p></div></article></div></section><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#334155"><span class="sec-l"><span class="sec-zh">军事：国防建设与防务安全</span><span class="sec-en">DEFENSE &amp; MILITARY</span></span><span class="sec-cnt">2</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">12</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Nikkei Asia</span><span class="sep">·</span><span class="tm-lbl">12-06 14:42</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-06.html#read-3e813f672be01ee0" target="_blank" rel="noopener noreferrer">中国航展、越南防务展及沙捞越选举</a></h3><p class="entry-sum">中国航展、越南防务展及沙捞越即将举行选举，涉及国防与地方选举。</p></div></article><article class="entry"><div class="entry-num">13</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">CNA 等3家</span><span class="sep">·</span><span class="tm-lbl">12-06 11:50</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-06.html#read-e4256c8abf0ad109" target="_blank" rel="noopener noreferrer">马来西亚与卡塔尔寻求扩大防务合作</a></h3><p class="entry-sum">马来西亚副总理阿赫迈德·扎希德·哈米迪表示，两国将在技术、培训和制造等领域加强合作，并计划明年在吉隆坡举行联合防务合作委员会首次会议。</p></div></article></div></section></div><aside class="ib-sidebar"><div class="col-title-bar"><span class="col-kicker">SECTORAL &amp; EXTERNAL BRIEFING</span><span class="col-zh">分领域动态全览</span></div><section class="cat-group"><div class="sec-ribbon side-ribbon" style="border-left-color:#1D4ED8"><span class="sec-l"><span class="sec-zh">经济</span><span class="sec-en">ECONOMY, FINANCE &amp; TRADE</span></span><span class="sec-cnt">6</span></div><div class="cat-entries"><article class="entry"><div class="entry-num side-num">14</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Sinar Daily 等2家</span><span class="sep">·</span><span class="tm-lbl">12-06 07:34</span></span><span class="meta-r"><span class="b-shock">◆高冲击</span><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-06.html#read-a5926dc1dd5fa700" target="_blank" rel="noopener noreferrer">马来西亚汽油价格全球最低</a></h3><p class="entry-sum">马来西亚总理兼财长安瓦尔表示，马来西亚是全球唯一一个将汽油价格降至1.99林吉特/升的国家，政府每年需承担至少400亿林吉特的补贴成本。</p></div></article><article class="entry"><div class="entry-num side-num">15</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">The Vibes 等5家</span><span class="sep">·</span><span class="tm-lbl">12-06 12:28</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-06.html#read-3e80a94cef52d9f3" target="_blank" rel="noopener noreferrer">马来西亚寻求替代投资者应对美国AI芯片出口限制</a></h3><p class="entry-sum">马来西亚经济部长表示，美国可能对先进半导体芯片实施更严格的出口限制，马来西亚将寻求多元化投资来源，以保护国家经济利益。</p></div></article><article class="entry"><div class="entry-num side-num">16</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">FMT Business 等3家</span><span class="sep">·</span><span class="tm-lbl">12-06 12:02</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-06.html#read-384b95e44ed28d1b" target="_blank" rel="noopener noreferrer">马来西亚与新加坡同意JS-SEZ总体规划最终草案</a></h3><p class="entry-sum">马来西亚与新加坡就柔佛—新加坡经济特区总体规划最终草案达成一致。</p></div></article><article class="entry"><div class="entry-num side-num">17</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Malay Mail 财经</span><span class="sep">·</span><span class="tm-lbl">12-06 10:23</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-06.html#read-5720a3aefab9ccfb" target="_blank" rel="noopener noreferrer">美国通胀居高不下，美联储可能加息</a></h3><p class="entry-sum">美国通胀持续高位，市场预期美联储将在下周再次加息以应对通胀。</p></div></article><article class="entry"><div class="entry-num side-num">18</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">FMT Business</span><span class="sep">·</span><span class="tm-lbl">12-06 06:49</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-06.html#read-83a4b23bea74eb18" target="_blank" rel="noopener noreferrer">梅赛德斯与工会达成成本削减协议</a></h3><p class="entry-sum">梅赛德斯与德国工会达成协议，员工每周额外工作2.5小时，放弃部分奖金，以避免德国工厂关闭。</p></div></article><article class="entry"><div class="entry-num side-num">19</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">The Star</span><span class="sep">·</span><span class="tm-lbl">12-06 03:13</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-06.html#read-7dccd3c4a11bb257" target="_blank" rel="noopener noreferrer">马交所谨慎交易预期</a></h3><p class="entry-sum">分析师预计马交所本周将谨慎交易，等待美国经济数据和美联储利率决定。</p></div></article></div></section><section class="cat-group"><div class="sec-ribbon side-ribbon" style="border-left-color:#6D28D9"><span class="sec-l"><span class="sec-zh">社会</span><span class="sec-en">SOCIETY, LIVELIHOOD &amp; SAFETY</span></span><span class="sec-cnt">3</span></div><div class="cat-entries"><article class="entry"><div class="entry-num side-num">20</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Malay Mail 国内政经</span><span class="sep">·</span><span class="tm-lbl">12-06 13:00</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-06.html#read-932583eb5337df4c" target="_blank" rel="noopener noreferrer">沙捞越预计两年内成为老龄化社会</a></h3><p class="entry-sum">沙捞越预计两年内将有15%的人口超过60岁，成为马来西亚首个老龄化社会，需加强医疗等领域的准备。</p></div></article><article class="entry"><div class="entry-num side-num">21</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">马新社 Bernama（英文）</span><span class="sep">·</span><span class="tm-lbl">12-06 02:31</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-06.html#read-d48bd0b849f70b18" target="_blank" rel="noopener noreferrer">马来西亚人口与家庭发展局成立60周年</a></h3><p class="entry-sum">马来西亚人口与家庭发展局自1966年成立以来，已成为解决人口结构变化和家庭福祉的关键机构。</p></div></article><article class="entry"><div class="entry-num side-num">22</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">马新社 Bernama（英文）</span><span class="sep">·</span><span class="tm-lbl">12-06 02:31</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-06.html#read-82278abc27eee0e4" target="_blank" rel="noopener noreferrer">民主行动党呼吁扩大沙巴免费高等教育计划</a></h3><p class="entry-sum">民主行动党呼吁扩大沙巴免费高等教育计划，覆盖更多学生，目前仅涵盖四所大学的64个本科课程。</p></div></article></div></section><section class="cat-group"><div class="sec-ribbon side-ribbon" style="border-left-color:#047857"><span class="sec-l"><span class="sec-zh">生态</span><span class="sec-en">ECOLOGY &amp; GREEN DEVELOPMENT</span></span><span class="sec-cnt">2</span></div><div class="cat-entries"><article class="entry"><div class="entry-num side-num">23</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Malay Mail 国内政经</span><span class="sep">·</span><span class="tm-lbl">12-06 16:21</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-06.html#read-14d2975c12020aa4" target="_blank" rel="noopener noreferrer">Sirim展望未来，致力于在AI和EV时代保持相关性</a></h3><p class="entry-sum">Sirim作为马来西亚超过五十年的测试和认证机构，正努力适应新兴技术如电动汽车和人工智能的需求，以保持其相关性。</p></div></article><article class="entry"><div class="entry-num side-num">24</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">马新社 Bernama（英文）</span><span class="sep">·</span><span class="tm-lbl">12-06 20:30</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-06.html#read-df80999420acd89a" target="_blank" rel="noopener noreferrer">槟城瓦克夫土地开发情况</a></h3><p class="entry-sum">槟城约87%的瓦克夫土地已开发并用于宗教、教育和住房等多种用途。</p></div></article></div></section></aside></div>
+    </main>
+
+    <footer class="foot">
+      <div class="foot-left">点击标题可跳转网站免翻墙读中文全文 · 仅供内部研究参考 · 新闻内容与配图版权归原媒体所有</div>
+      <div class="foot-right"><a class="foot-link" href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/" target="_blank" rel="noopener noreferrer">luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my</a> · v2.2.0 · 4/11</div>
+    </footer>
+  </div>
+  <div class="sheet tier-dense" data-page="5">
+    <header class="ib-banner">
+      <div>
+        <div class="bn-kicker">SINGAPORE DAILY BRIEFING · MORNING RESEARCH NOTE</div>
+        <h1 class="bn-title">新加坡国别动态每日简报</h1>
+        <p class="bn-sub">覆盖政治、经济、文化、社会、生态、对外外交与军事七大维度的新加坡每日精选动态</p>
+      </div>
+      <div class="bn-right">
+        <div class="bn-date">2026年12月6日 星期日 · 20:49 (UTC+8)</div>
+        <div class="bn-meta">
+          <span>ISSUE 20261206</span>
+          <span>·</span>
+          <span>东盟11国合集 · 5/11</span>
+          <a class="banner-pill" href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/sg/" target="_blank" rel="noopener noreferrer">在线交互终端 ↗</a>
+        </div>
+      </div>
+    </header>
+    <div class="ib-banner-accent"></div>
+
+    <section class="kpi-grid"><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">USD / SGD</span><span class="kpi-sub">OpenER 参考</span></div><div class="kpi-val-row"><span class="kpi-val">1.2953</span><span class="kpi-chg down">-0.01%</span></div></div><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">CNY / SGD</span><span class="kpi-sub">OpenER 参考</span></div><div class="kpi-val-row"><span class="kpi-val">0.1937</span><span class="kpi-chg down">-0.08%</span></div></div><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">EUR / SGD</span><span class="kpi-sub">OpenER 参考</span></div><div class="kpi-val-row"><span class="kpi-val">1.4020</span><span class="kpi-chg down">-0.01%</span></div></div><div class="kpi-card kpi-pulse"><div class="kpi-top"><span class="kpi-lbl pulse-lbl">RESEARCH PULSE</span><span class="kpi-sub">精选 <strong>24</strong> · <span class="hl">◆0</span></span></div><div class="pulse-sent"><span class="ps-pos">偏多 7</span><span class="ps-sep">·</span><span class="ps-neg">偏空 4</span><span class="ps-sep">·</span><span class="ps-neu">中性 13</span></div><div class="dim-bar"><span class="bar-seg" style="width:8.33%;background:#991B1B"></span><span class="bar-seg" style="width:75.00%;background:#1D4ED8"></span><span class="bar-seg" style="width:16.67%;background:#6D28D9"></span></div></div></section>
+
+    <main class="content-wrap">
+      <div class="ib-grid"><div class="col-main"><div class="col-title-bar main-title-bar"><span class="col-kicker main-kicker">POLITICS, ECONOMY &amp; CORE DYNAMICS</span><span class="col-zh">核心政经动态</span></div><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#1D4ED8"><span class="sec-l"><span class="sec-zh">经济：发展、产业、财税、金融与贸易</span><span class="sec-en">ECONOMY, FINANCE &amp; TRADE</span></span><span class="sec-cnt">14</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">01</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">海峡时报商业</span><span class="sep">·</span><span class="tm-lbl">12-06 19:00</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/sg/archive/2026-12-06.html#read-9579eae64231325c" target="_blank" rel="noopener noreferrer">2027年投资展望：韧性面临考验</a></h3><p class="entry-sum">2027年投资者不应过分依赖经济韧性，需做好应对更多挑战的准备。</p></div></article><article class="entry"><div class="entry-num">02</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Mingtiandi</span><span class="sep">·</span><span class="tm-lbl">12-06 17:50</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/sg/archive/2026-12-06.html#read-7498d8ad8fc29e95" target="_blank" rel="noopener noreferrer">CapitaLand Ascott Trust出售悉尼酒店</a></h3><p class="entry-sum">CapitaLand Ascott Trust将悉尼酒店出售给SGX上市公司，成交金额1.39亿新元。</p></div></article><article class="entry"><div class="entry-num">03</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">中文新加坡政经快讯</span><span class="sep">·</span><span class="tm-lbl">12-06 16:41</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/sg/archive/2026-12-06.html#read-07faa53de4c883b5" target="_blank" rel="noopener noreferrer">安华指示评估美国芯片出口新规对新加坡的影响</a></h3><p class="entry-sum">安华指示相关部门评估美国芯片出口新规对新加坡的影响，涉及新加坡经济领域。</p></div></article><article class="entry"><div class="entry-num">04</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Dealroom</span><span class="sep">·</span><span class="tm-lbl">12-06 16:09</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/sg/archive/2026-12-06.html#read-ce30dc6df83e1c62" target="_blank" rel="noopener noreferrer">新加坡金管局对Azalea和UOB Kay Hian的网络安全事件发出警报</a></h3><p class="entry-sum">新加坡金管局对Azalea和UOB Kay Hian的网络安全事件发出警报，涉及新加坡金融安全。</p></div></article><article class="entry"><div class="entry-num">05</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">商业时报 BT Singapore</span><span class="sep">·</span><span class="tm-lbl">12-06 15:00</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/sg/archive/2026-12-06.html#read-7d6e775857e56909" target="_blank" rel="noopener noreferrer">新加坡竞争法加强执法或引发更多反竞争案件</a></h3><p class="entry-sum">新加坡竞争与消费者委员会（CCS）在2024年和2025年进行了近20%的反竞争协议调查，预计未来因监管趋严、经济压力和新兴技术而引发的案件数量将增加。</p></div></article><article class="entry"><div class="entry-num">06</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">BusinessToday Malaysia</span><span class="sep">·</span><span class="tm-lbl">12-06 13:46</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/sg/archive/2026-12-06.html#read-9025ca20fcbb35ce" target="_blank" rel="noopener noreferrer">马来西亚和新加坡批准柔佛-SEZ特区草案</a></h3><p class="entry-sum">马来西亚和新加坡批准了柔佛-SEZ特区的草案，将促进两国经济合作。</p></div></article><article class="entry"><div class="entry-num">07</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">8world</span><span class="sep">·</span><span class="tm-lbl">12-06 13:08</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/sg/archive/2026-12-06.html#read-5f8ae5fd81d83487" target="_blank" rel="noopener noreferrer">渣打银行恢复网上和手机银行服务 金管局跟进</a></h3><p class="entry-sum">渣打银行逐步恢复其网上和手机银行服务，新加坡金融管理局正在调查原因。</p></div></article><article class="entry"><div class="entry-num">08</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">FMT Business 等4家</span><span class="sep">·</span><span class="tm-lbl">12-06 12:02</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/sg/archive/2026-12-06.html#read-384b95e44ed28d1b" target="_blank" rel="noopener noreferrer">马来西亚与新加坡同意最终版JS-SEZ综合计划</a></h3><p class="entry-sum">马来西亚与新加坡同意最终版JS-SEZ综合计划，涉及经济合作与发展。</p></div></article><article class="entry"><div class="entry-num">09</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">FT</span><span class="sep">·</span><span class="tm-lbl">12-06 11:58</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/sg/archive/2026-12-06.html#read-daa3d02d48b0e83b" target="_blank" rel="noopener noreferrer">新加坡寻找能源安全协议</a></h3><p class="entry-sum">新加坡正在寻找能源安全协议，以确保能源供应稳定。</p></div></article><article class="entry"><div class="entry-num">10</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">海峡时报新加坡</span><span class="sep">·</span><span class="tm-lbl">12-06 05:00</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/sg/archive/2026-12-06.html#read-aa63b5b753658e4b" target="_blank" rel="noopener noreferrer">电动汽车市场增长，但需更好保护消费者</a></h3><p class="entry-sum">新加坡电动汽车市场快速增长，但随着更多品牌进入，消费者在经销商倒闭时需要更好的保护措施。</p></div></article><article class="entry"><div class="entry-num">11</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">CNA 新加坡本地</span><span class="sep">·</span><span class="tm-lbl">12-06 20:20</span></span><span class="meta-r"><span class="b-neg">偏空</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/sg/archive/2026-12-06.html#read-80fa908158d16aea" target="_blank" rel="noopener noreferrer">捷星航空退出可能影响新加坡航空市场</a></h3><p class="entry-sum">捷星航空计划2027年退出新加坡市场，可能导致未来低成本航空选项减少。</p></div></article><article class="entry"><div class="entry-num">12</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">联合早报</span><span class="sep">·</span><span class="tm-lbl">12-06 19:51</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/sg/archive/2026-12-06.html#read-34779c385f2ae3c9" target="_blank" rel="noopener noreferrer">新加坡零售房地产交易额同比增长</a></h3><p class="entry-sum">首三季新加坡零售房地产交易额同比增长至74亿元，显示新加坡作为避风港的地位。</p></div></article><article class="entry"><div class="entry-num">13</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">BigGo Finance 等2家</span><span class="sep">·</span><span class="tm-lbl">12-06 19:05</span></span><span class="meta-r"><span class="b-neg">偏空</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/sg/archive/2026-12-06.html#read-e13b56165b42a56d" target="_blank" rel="noopener noreferrer">标准银行数字银行业务在亚洲和非洲部分地区关闭</a></h3><p class="entry-sum">标准银行在亚洲和非洲部分地区关闭数字银行业务，加强网络安全控制。</p></div></article><article class="entry"><div class="entry-num">14</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">The Manila Times</span><span class="sep">·</span><span class="tm-lbl">12-06 00:02</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/sg/archive/2026-12-06.html#read-552839383acace21" target="_blank" rel="noopener noreferrer">SIA与MAS推出增强票价安排</a></h3><p class="entry-sum">新加坡航空与新加坡金融管理局将推出新的票价安排，具体细节未明。</p></div></article></div></section></div><aside class="ib-sidebar"><div class="col-title-bar"><span class="col-kicker">SECTORAL &amp; EXTERNAL BRIEFING</span><span class="col-zh">分领域动态全览</span></div><section class="cat-group"><div class="sec-ribbon side-ribbon" style="border-left-color:#1D4ED8"><span class="sec-l"><span class="sec-zh">经济（续）</span><span class="sec-en">ECONOMY, FINANCE &amp; TRADE</span></span><span class="sec-cnt">4</span></div><div class="cat-entries"><article class="entry"><div class="entry-num side-num">15</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">IDNFinancials</span><span class="sep">·</span><span class="tm-lbl">12-06 13:00</span></span><span class="meta-r"><span class="b-neg">偏空</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/sg/archive/2026-12-06.html#read-b2d3a5c4444671c6" target="_blank" rel="noopener noreferrer">新加坡可能拒绝进口印尼电力 因价格过高</a></h3><p class="entry-sum">新加坡可能拒绝从印尼进口电力，因为价格过高。</p></div></article><article class="entry"><div class="entry-num side-num">16</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">SCMP</span><span class="sep">·</span><span class="tm-lbl">12-06 12:00</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/sg/archive/2026-12-06.html#read-80ee120e60780621" target="_blank" rel="noopener noreferrer">印尼财富基金追求本地增长与外国收益</a></h3><p class="entry-sum">印尼财富基金同时追求本地经济增长与外国投资收益。</p></div></article><article class="entry"><div class="entry-num side-num">17</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">The Straits Times</span><span class="sep">·</span><span class="tm-lbl">12-06 05:00</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/sg/archive/2026-12-06.html#read-d80ecc7de3d54a99" target="_blank" rel="noopener noreferrer">华侨银行禁止使用AI代理进行交易</a></h3><p class="entry-sum">华侨银行阻止使用AI代理进行交易，其他银行也建议避免使用。</p></div></article><article class="entry"><div class="entry-num side-num">18</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">The Business Times</span><span class="sep">·</span><span class="tm-lbl">12-06 09:40</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/sg/archive/2026-12-06.html#read-fb72dee08e46e7e4" target="_blank" rel="noopener noreferrer">标准银行新加坡移动服务恢复 但网银仍无法使用</a></h3><p class="entry-sum">标准银行新加坡的移动服务已经恢复，但网银服务仍然无法使用。</p></div></article></div></section><section class="cat-group"><div class="sec-ribbon side-ribbon" style="border-left-color:#991B1B"><span class="sec-l"><span class="sec-zh">政治</span><span class="sec-en">POLITICS, LAW &amp; GOVERNANCE</span></span><span class="sec-cnt">2</span></div><div class="cat-entries"><article class="entry"><div class="entry-num side-num">19</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">The Straits Times</span><span class="sep">·</span><span class="tm-lbl">12-06 07:58</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/sg/archive/2026-12-06.html#read-e86a845948e85e66" target="_blank" rel="noopener noreferrer">新加坡总理黄循财希望新加坡成为‘照亮世界的灯塔’</a></h3><p class="entry-sum">新加坡总理黄循财在演讲中表示希望新加坡能在全球动荡中成为一道亮光。</p></div></article><article class="entry"><div class="entry-num side-num">20</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">海峡时报新加坡</span><span class="sep">·</span><span class="tm-lbl">12-06 05:00</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/sg/archive/2026-12-06.html#read-d58204a40e9bd96d" target="_blank" rel="noopener noreferrer">专家建议先提高消费者对AI支付的理解</a></h3><p class="entry-sum">专家认为在推广AI支付前，需要先提高消费者的理解力和风险意识，建议推出类似投资产品的消费者教育计划。</p></div></article></div></section><section class="cat-group"><div class="sec-ribbon side-ribbon" style="border-left-color:#6D28D9"><span class="sec-l"><span class="sec-zh">社会</span><span class="sec-en">SOCIETY, LIVELIHOOD &amp; SAFETY</span></span><span class="sec-cnt">4</span></div><div class="cat-entries"><article class="entry"><div class="entry-num side-num">21</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">海峡时报新加坡</span><span class="sep">·</span><span class="tm-lbl">12-06 12:00</span></span><span class="meta-r"><span class="b-neg">偏空</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/sg/archive/2026-12-06.html#read-265bebb7566b16c9" target="_blank" rel="noopener noreferrer">新加坡雇主对有子女的求职者存在隐性歧视</a></h3><p class="entry-sum">一项研究发现，新加坡雇主在招聘时对有子女的求职者存在隐性歧视。</p></div></article><article class="entry"><div class="entry-num side-num">22</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">海峡时报新加坡</span><span class="sep">·</span><span class="tm-lbl">12-06 05:00</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/sg/archive/2026-12-06.html#read-56378312a2a41706" target="_blank" rel="noopener noreferrer">A*STAR奖学金计划培养新加坡科学人才</a></h3><p class="entry-sum">A*STAR奖学金计划培养新加坡科学人才，支持生物技术初创企业发展。</p></div></article><article class="entry"><div class="entry-num side-num">23</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">海峡时报新加坡</span><span class="sep">·</span><span class="tm-lbl">12-06 18:20</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/sg/archive/2026-12-06.html#read-42fbc8c2696fc39d" target="_blank" rel="noopener noreferrer">低收入家庭将获400元电子券助子女上学</a></h3><p class="entry-sum">CDAC将向近8500个低收入家庭发放400元电子券，用于支付子女教育相关费用。</p></div></article><article class="entry"><div class="entry-num side-num">24</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">The Business Times</span><span class="sep">·</span><span class="tm-lbl">12-06 00:37</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/sg/archive/2026-12-06.html#read-3d0b8a46c45f5c9e" target="_blank" rel="noopener noreferrer">新加坡航空与马来西亚航空将允许旅客更改航班</a></h3><p class="entry-sum">新加坡航空与马来西亚航空将允许符合条件的旅客在2027年初之前更改航班。</p></div></article></div></section></aside></div>
+    </main>
+
+    <footer class="foot">
+      <div class="foot-left">点击标题可跳转网站免翻墙读中文全文 · 仅供内部研究参考 · 新闻内容与配图版权归原媒体所有</div>
+      <div class="foot-right"><a class="foot-link" href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/sg/" target="_blank" rel="noopener noreferrer">luoshuqi0602-ux.github.io/vietnam-brief-test/countries/sg</a> · v2.2.0 · 5/11</div>
+    </footer>
+  </div>
+  <div class="sheet tier-dense" data-page="6">
+    <header class="ib-banner">
+      <div>
+        <div class="bn-kicker">PHILIPPINES DAILY BRIEFING · MORNING RESEARCH NOTE</div>
+        <h1 class="bn-title">菲律宾国别动态每日简报</h1>
+        <p class="bn-sub">覆盖政治、经济、文化、社会、生态、对外外交与军事七大维度的菲律宾每日精选动态</p>
+      </div>
+      <div class="bn-right">
+        <div class="bn-date">2026年12月6日 星期日 · 20:49 (UTC+8)</div>
+        <div class="bn-meta">
+          <span>ISSUE 20261206</span>
+          <span>·</span>
+          <span>东盟11国合集 · 6/11</span>
+          <a class="banner-pill" href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/ph/" target="_blank" rel="noopener noreferrer">在线交互终端 ↗</a>
+        </div>
+      </div>
+    </header>
+    <div class="ib-banner-accent"></div>
+
+    <section class="kpi-grid"><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">USD / PHP</span><span class="kpi-sub">OpenER 参考</span></div><div class="kpi-val-row"><span class="kpi-val">64.10</span><span class="kpi-chg up">+0.02%</span></div></div><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">CNY / PHP</span><span class="kpi-sub">OpenER 参考</span></div><div class="kpi-val-row"><span class="kpi-val">9.5871</span><span class="kpi-chg down">-0.06%</span></div></div><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">EUR / PHP</span><span class="kpi-sub">OpenER 参考</span></div><div class="kpi-val-row"><span class="kpi-val">69.38</span><span class="kpi-chg up">+0.01%</span></div></div><div class="kpi-card kpi-pulse"><div class="kpi-top"><span class="kpi-lbl pulse-lbl">RESEARCH PULSE</span><span class="kpi-sub">精选 <strong>24</strong> · <span class="hl">◆2</span></span></div><div class="pulse-sent"><span class="ps-pos">偏多 10</span><span class="ps-sep">·</span><span class="ps-neg">偏空 8</span><span class="ps-sep">·</span><span class="ps-neu">中性 6</span></div><div class="dim-bar"><span class="bar-seg" style="width:20.83%;background:#991B1B"></span><span class="bar-seg" style="width:33.33%;background:#1D4ED8"></span><span class="bar-seg" style="width:4.17%;background:#B45309"></span><span class="bar-seg" style="width:12.50%;background:#6D28D9"></span><span class="bar-seg" style="width:4.17%;background:#047857"></span><span class="bar-seg" style="width:16.67%;background:#0E7490"></span><span class="bar-seg" style="width:8.33%;background:#334155"></span></div></div></section>
+
+    <main class="content-wrap">
+      <div class="ib-grid"><div class="col-main"><div class="col-title-bar main-title-bar"><span class="col-kicker main-kicker">POLITICS, ECONOMY &amp; CORE DYNAMICS</span><span class="col-zh">核心政经动态</span></div><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#991B1B"><span class="sec-l"><span class="sec-zh">政治：党政会议、政策、法治与治理</span><span class="sec-en">POLITICS, LAW &amp; GOVERNANCE</span></span><span class="sec-cnt">5</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">01</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Facebook</span><span class="sep">·</span><span class="tm-lbl">12-06 18:52</span></span><span class="meta-r"><span class="b-shock">◆高冲击</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/ph/archive/2026-12-06.html#read-c509aaa633db62f0" target="_blank" rel="noopener noreferrer">杜特尔特面临国际刑事法院审判</a></h3><p class="entry-sum">菲律宾前总统杜特尔特因战争罪指控（谋杀和未遂谋杀）将在11月30日至12月4日在海牙接受国际刑事法院审判。</p></div></article><article class="entry"><div class="entry-num">02</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Rappler Business</span><span class="sep">·</span><span class="tm-lbl">12-06 16:58</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/ph/archive/2026-12-06.html#read-7e7da5ed5941d66b" target="_blank" rel="noopener noreferrer">莎拉·杜特尔特承认持有Jollibee股份并收到款项</a></h3><p class="entry-sum">莎拉·杜特尔特承认持有达沃市Jollibee分店15%股份，并收到Gencorp公司2022年至2025年支付的214万元。</p></div></article><article class="entry"><div class="entry-num">03</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Philippine News Agency</span><span class="sep">·</span><span class="tm-lbl">12-06 12:41</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/ph/archive/2026-12-06.html#read-93a740f3a87f3b04" target="_blank" rel="noopener noreferrer">马科斯强调NTF-ELCAC在维持和平成果中的作用</a></h3><p class="entry-sum">马科斯总统强调NTF-ELCAC在维持和平成果中的作用。</p></div></article><article class="entry"><div class="entry-num">04</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">The Star 等2家</span><span class="sep">·</span><span class="tm-lbl">12-06 12:06</span></span><span class="meta-r"><span class="b-neg">偏空</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/ph/archive/2026-12-06.html#read-18c30b8c853f67b4" target="_blank" rel="noopener noreferrer">杜特尔特副总统的证词仅是博取同情</a></h3><p class="entry-sum">杜特尔特副总统的证词仅是博取同情。</p></div></article><article class="entry"><div class="entry-num">05</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Sohu</span><span class="sep">·</span><span class="tm-lbl">12-06 08:08</span></span><span class="meta-r"><span class="b-neg">偏空</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/ph/archive/2026-12-06.html#read-62591cbc6fd70e3c" target="_blank" rel="noopener noreferrer">菲律宾防长涉双重国籍丑闻</a></h3><p class="entry-sum">菲律宾防长特奥多罗因双重国籍问题陷入丑闻，可能利用护照逃避法律责任</p></div></article></div></section><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#6D28D9"><span class="sec-l"><span class="sec-zh">社会：教育、医疗、民生与公共安全</span><span class="sec-en">SOCIETY, LIVELIHOOD &amp; SAFETY</span></span><span class="sec-cnt">3</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">06</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Inquirer Business</span><span class="sep">·</span><span class="tm-lbl">12-06 23:36</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/ph/archive/2026-12-06.html#read-adf5dc992e069d52" target="_blank" rel="noopener noreferrer">菲律宾能否成为亚洲退休胜地？</a></h3><p class="entry-sum">菲律宾凭借自然美景、热情好客和生活成本低廉，被评选为2025年亚洲最佳退休目的地。</p></div></article><article class="entry"><div class="entry-num">07</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">LinkedIn</span><span class="sep">·</span><span class="tm-lbl">12-06 16:02</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/ph/archive/2026-12-06.html#read-e0741c8b31c718ba" target="_blank" rel="noopener noreferrer">菲律宾参议院领袖呼吁调查UP学生死亡事件</a></h3><p class="entry-sum">菲律宾参议院领袖和参议院多数党领袖呼吁对UP学生死亡事件进行彻底调查。</p></div></article><article class="entry"><div class="entry-num">08</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Sohu</span><span class="sep">·</span><span class="tm-lbl">12-06 10:25</span></span><span class="meta-r"><span class="b-neg">偏空</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/ph/archive/2026-12-06.html#read-7613999376735bdf" target="_blank" rel="noopener noreferrer">菲律宾军事挑衅导致民生问题</a></h3><p class="entry-sum">菲律宾军事挑衅导致国内民生问题加剧，民众需警惕。</p></div></article></div></section><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#0E7490"><span class="sec-l"><span class="sec-zh">对外外交：国际交往与双多边合作</span><span class="sec-en">FOREIGN AFFAIRS &amp; COOPERATION</span></span><span class="sec-cnt">4</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">09</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Reuters 等4家</span><span class="sep">·</span><span class="tm-lbl">12-06 11:22</span></span><span class="meta-r"><span class="b-shock">◆高冲击</span><span class="b-neg">偏空</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/ph/archive/2026-12-06.html#read-57455b632d806203" target="_blank" rel="noopener noreferrer">中国在南海向菲律宾船只喷水</a></h3><p class="entry-sum">中国在南海向菲律宾船只喷水，引发紧张局势。</p></div></article><article class="entry"><div class="entry-num">10</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Facebook</span><span class="sep">·</span><span class="tm-lbl">12-06 20:31</span></span><span class="meta-r"><span class="b-neg">偏空</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/ph/archive/2026-12-06.html#read-77615c7ca696e86b" target="_blank" rel="noopener noreferrer">菲律宾外交部抗议中国行动</a></h3><p class="entry-sum">菲律宾外交部向中国大使馆正式抗议，要求停止非法和胁迫行为。</p></div></article><article class="entry"><div class="entry-num">11</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">The Star</span><span class="sep">·</span><span class="tm-lbl">12-06 00:33</span></span><span class="meta-r"><span class="b-neg">偏空</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/ph/archive/2026-12-06.html#read-21cab7ad06b4ecd5" target="_blank" rel="noopener noreferrer">菲律宾指责中国在吕宋岛附近水域使用水炮</a></h3><p class="entry-sum">菲律宾海岸警卫队指控中国海警在吕宋岛北部水域对中国研究船使用水炮，并在两小时内多次危险接近菲律宾船只。</p></div></article><article class="entry"><div class="entry-num">12</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">The Manila Times</span><span class="sep">·</span><span class="tm-lbl">12-06 00:05</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/ph/archive/2026-12-06.html#read-29fda701bca23587" target="_blank" rel="noopener noreferrer">为什么中国不能忽视菲律宾</a></h3><p class="entry-sum">文章讨论了菲律宾在地缘政治中的重要性，以及中国不应忽视菲律宾的存在。</p></div></article></div></section><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#334155"><span class="sec-l"><span class="sec-zh">军事：国防建设与防务安全</span><span class="sec-en">DEFENSE &amp; MILITARY</span></span><span class="sec-cnt">2</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">13</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Facebook</span><span class="sep">·</span><span class="tm-lbl">12-06 12:50</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/ph/archive/2026-12-06.html#read-0f0a390b2a62d99e" target="_blank" rel="noopener noreferrer">菲律宾国防部门完成网络安全演习</a></h3><p class="entry-sum">菲律宾国防部门完成为期三天的网络安全演习，提升国家网络安全防御能力</p></div></article><article class="entry"><div class="entry-num">14</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Organiser</span><span class="sep">·</span><span class="tm-lbl">12-06 09:31</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/ph/archive/2026-12-06.html#read-6abfa2639e6f689e" target="_blank" rel="noopener noreferrer">菲律宾考虑购买印度战机和防空导弹</a></h3><p class="entry-sum">印度和菲律宾探讨购买印度的Tejas轻型战斗机和Akash防空导弹系统，以加强东南亚的战略存在。</p></div></article></div></section></div><aside class="ib-sidebar"><div class="col-title-bar"><span class="col-kicker">SECTORAL &amp; EXTERNAL BRIEFING</span><span class="col-zh">分领域动态全览</span></div><section class="cat-group"><div class="sec-ribbon side-ribbon" style="border-left-color:#1D4ED8"><span class="sec-l"><span class="sec-zh">经济</span><span class="sec-en">ECONOMY, FINANCE &amp; TRADE</span></span><span class="sec-cnt">8</span></div><div class="cat-entries"><article class="entry"><div class="entry-num side-num">15</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Inquirer Business</span><span class="sep">·</span><span class="tm-lbl">12-06 23:32</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/ph/archive/2026-12-06.html#read-e432d8e60a6178e1" target="_blank" rel="noopener noreferrer">菲律宾房地产市场吸引大量企业投资</a></h3><p class="entry-sum">过去十年，亚洲多家大型企业看好菲律宾房地产市场，因经济快速增长、有利的人口结构、战略位置和投资者友好政策。尽管利率压力和全球资本市场波动需谨慎，但这些企业仍计划扩大在菲业务。</p></div></article><article class="entry"><div class="entry-num side-num">16</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">BusinessWorld PH</span><span class="sep">·</span><span class="tm-lbl">12-06 20:26</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/ph/archive/2026-12-06.html#read-49fd18b7ac56458f" target="_blank" rel="noopener noreferrer">菲律宾家禽业呼吁三年内禁止进口整鸡</a></h3><p class="entry-sum">菲律宾家禽业认为当前市场供应过剩，呼吁政府实施三年整鸡进口禁令，以帮助行业恢复、处理过剩库存并鼓励新投资。</p></div></article><article class="entry"><div class="entry-num side-num">17</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">BusinessWorld PH</span><span class="sep">·</span><span class="tm-lbl">12-06 20:26</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/ph/archive/2026-12-06.html#read-13fdccd1e24397a7" target="_blank" rel="noopener noreferrer">三星供应商SFA计划在克拉克建设新工厂</a></h3><p class="entry-sum">三星供应商SFA SEMICON菲律宾分公司计划投资超过1000亿比索在克拉克建设新工厂，预计两年内开始商业运营。</p></div></article><article class="entry"><div class="entry-num side-num">18</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">BusinessWorld PH</span><span class="sep">·</span><span class="tm-lbl">12-06 20:25</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/ph/archive/2026-12-06.html#read-698e78a06d8726fb" target="_blank" rel="noopener noreferrer">加拿大公司对吕宋经济走廊的兴趣集中在清洁能源和数字基础设施项目</a></h3><p class="entry-sum">加拿大公司对吕宋经济走廊的兴趣集中在清洁能源和数字基础设施项目，加拿大-东盟商业理事会表示，该地区有潜力在运输、物流、清洁能源、数字基础设施和先进制造业等领域进行投资。</p></div></article><article class="entry"><div class="entry-num side-num">19</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">BusinessWorld PH</span><span class="sep">·</span><span class="tm-lbl">12-06 20:23</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/ph/archive/2026-12-06.html#read-e4f5c34e0dd23e46" target="_blank" rel="noopener noreferrer">新的税收愿景：建立信心，促进增长</a></h3><p class="entry-sum">新的税收愿景强调了诚信、创新技术和合作在可持续税收生态系统中的核心地位，菲律宾2026年东盟主席国提供了塑造税收未来的机遇。</p></div></article><article class="entry"><div class="entry-num side-num">20</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">BusinessWorld PH</span><span class="sep">·</span><span class="tm-lbl">12-06 20:02</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/ph/archive/2026-12-06.html#read-03b8cf2e109807e8" target="_blank" rel="noopener noreferrer">Vena Energy与MGreen计划在 Pangasinan 投资150亿比索电池储能项目</a></h3><p class="entry-sum">Vena Energy与MGreen计划在 Pangasinan 投资150亿比索建设两个800兆瓦时电池储能设施，总储能容量1600兆瓦时。</p></div></article><article class="entry"><div class="entry-num side-num">21</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">BusinessWorld PH</span><span class="sep">·</span><span class="tm-lbl">12-06 20:02</span></span><span class="meta-r"><span class="b-neg">偏空</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/ph/archive/2026-12-06.html#read-281c468d60a2fdcf" target="_blank" rel="noopener noreferrer">Semirara对政府煤炭招标规则提出异议</a></h3><p class="entry-sum">Semirara对政府煤炭招标规则提出异议，包括420亿比索的预付款要求和10亿比索的最低签约奖金。</p></div></article><article class="entry"><div class="entry-num side-num">22</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Philstar Business</span><span class="sep">·</span><span class="tm-lbl">12-06 00:00</span></span><span class="meta-r"><span class="b-neg">偏空</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/ph/archive/2026-12-06.html#read-0218b3123232ba5e" target="_blank" rel="noopener noreferrer">菲律宾比索贬值与经济状况</a></h3><p class="entry-sum">菲律宾比索贬值至64.148比1美元，政府债务创新高，失业率上升。</p></div></article></div></section><section class="cat-group"><div class="sec-ribbon side-ribbon" style="border-left-color:#B45309"><span class="sec-l"><span class="sec-zh">文化</span><span class="sec-en">CULTURE, HERITAGE &amp; SPORTS</span></span><span class="sec-cnt">1</span></div><div class="cat-entries"><article class="entry"><div class="entry-num side-num">23</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Facebook</span><span class="sep">·</span><span class="tm-lbl">12-06 01:15</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/ph/archive/2026-12-06.html#read-a8822e3be64f9ee8" target="_blank" rel="noopener noreferrer">菲律宾文化的重要性</a></h3><p class="entry-sum">Apriel Smith强调通过信仰和奉献保存菲律宾文化的重要性，特别是Cebu的Sinulog节。</p></div></article></div></section><section class="cat-group"><div class="sec-ribbon side-ribbon" style="border-left-color:#047857"><span class="sec-l"><span class="sec-zh">生态</span><span class="sec-en">ECOLOGY &amp; GREEN DEVELOPMENT</span></span><span class="sec-cnt">1</span></div><div class="cat-entries"><article class="entry"><div class="entry-num side-num">24</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Philstar Business</span><span class="sep">·</span><span class="tm-lbl">12-06 00:00</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/ph/archive/2026-12-06.html#read-5bba6a1ee0f45c1d" target="_blank" rel="noopener noreferrer">菲律宾每年浪费大量大米</a></h3><p class="entry-sum">菲律宾每年浪费约244亿比索的大米，占全国年大米需求量的5.17%，呼吁餐饮业提供半杯大米选项以减少浪费。</p></div></article></div></section></aside></div>
+    </main>
+
+    <footer class="foot">
+      <div class="foot-left">点击标题可跳转网站免翻墙读中文全文 · 仅供内部研究参考 · 新闻内容与配图版权归原媒体所有</div>
+      <div class="foot-right"><a class="foot-link" href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/ph/" target="_blank" rel="noopener noreferrer">luoshuqi0602-ux.github.io/vietnam-brief-test/countries/ph</a> · v2.2.0 · 6/11</div>
+    </footer>
+  </div>
+  <div class="sheet tier-medium" data-page="7">
+    <header class="ib-banner">
+      <div>
+        <div class="bn-kicker">CAMBODIA DAILY BRIEFING · MORNING RESEARCH NOTE</div>
+        <h1 class="bn-title">柬埔寨国别动态每日简报</h1>
+        <p class="bn-sub">覆盖政治、经济、文化、社会、生态、对外外交与军事七大维度的柬埔寨每日精选动态</p>
+      </div>
+      <div class="bn-right">
+        <div class="bn-date">2026年12月6日 星期日 · 20:49 (UTC+8)</div>
+        <div class="bn-meta">
+          <span>ISSUE 20261206</span>
+          <span>·</span>
+          <span>东盟11国合集 · 7/11</span>
+          <a class="banner-pill" href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/" target="_blank" rel="noopener noreferrer">在线交互终端 ↗</a>
+        </div>
+      </div>
+    </header>
+    <div class="ib-banner-accent"></div>
+
+    <section class="kpi-grid"><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">USD / KHR</span><span class="kpi-sub">OpenER 参考</span></div><div class="kpi-val-row"><span class="kpi-val">4,081.13</span><span class="kpi-chg down">-0.01%</span></div></div><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">CNY / KHR</span><span class="kpi-sub">OpenER 参考</span></div><div class="kpi-val-row"><span class="kpi-val">610.41</span><span class="kpi-chg down">-0.08%</span></div></div><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">EUR / KHR</span><span class="kpi-sub">OpenER 参考</span></div><div class="kpi-val-row"><span class="kpi-val">4,417.52</span><span class="kpi-chg down">-0.01%</span></div></div><div class="kpi-card kpi-pulse"><div class="kpi-top"><span class="kpi-lbl pulse-lbl">RESEARCH PULSE</span><span class="kpi-sub">精选 <strong>14</strong> · <span class="hl">◆0</span></span></div><div class="pulse-sent"><span class="ps-pos">偏多 9</span><span class="ps-sep">·</span><span class="ps-neg">偏空 1</span><span class="ps-sep">·</span><span class="ps-neu">中性 4</span></div><div class="dim-bar"><span class="bar-seg" style="width:35.71%;background:#1D4ED8"></span><span class="bar-seg" style="width:14.29%;background:#B45309"></span><span class="bar-seg" style="width:7.14%;background:#6D28D9"></span><span class="bar-seg" style="width:7.14%;background:#047857"></span><span class="bar-seg" style="width:28.57%;background:#0E7490"></span><span class="bar-seg" style="width:7.14%;background:#334155"></span></div></div></section>
+
+    <main class="content-wrap">
+      <div class="ib-grid"><div class="col-main"><div class="col-title-bar main-title-bar"><span class="col-kicker main-kicker">POLITICS, ECONOMY &amp; CORE DYNAMICS</span><span class="col-zh">核心政经动态</span></div><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#1D4ED8"><span class="sec-l"><span class="sec-zh">经济：发展、产业、财税、金融与贸易</span><span class="sec-en">ECONOMY, FINANCE &amp; TRADE</span></span><span class="sec-cnt">5</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">01</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Korea JoongAng Daily</span><span class="sep">·</span><span class="tm-lbl">12-06 12:41</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-06.html#read-d8e3c60d8bbe95c3" target="_blank" rel="noopener noreferrer">柬埔寨最高法院缩小柬假工作计划人口贩卖罪名</a></h3><p class="entry-sum">柬埔寨最高法院裁定缩小对假工作计划人口贩卖案的罪名认定</p></div></article><article class="entry"><div class="entry-num">02</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">cambodianess</span><span class="sep">·</span><span class="tm-lbl">12-06 08:11</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-06.html#read-714779fe9c29ffe8" target="_blank" rel="noopener noreferrer">洪森称柬埔寨无需银行贷款即可应对紧急需求</a></h3><p class="entry-sum">柬埔寨在前11个月税收和关税收入达63.11亿美元，足以应对紧急需求，包括武器采购，无需银行贷款。</p></div></article><article class="entry"><div class="entry-num">03</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">博度新闻</span><span class="sep">·</span><span class="tm-lbl">12-06 01:59</span></span><span class="meta-r"><span class="b-neg">偏空</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-06.html#read-82b40fa234eb9c24" target="_blank" rel="noopener noreferrer">警方追查KO66跨境投资诈骗案：283名越南人涉嫌</a></h3><p class="entry-sum">警方追查KO66跨境投资诈骗案，283名越南人涉嫌参与，诈骗窝点设在柬埔寨波贝。</p></div></article><article class="entry"><div class="entry-num">04</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Khmer Times</span><span class="sep">·</span><span class="tm-lbl">12-06 07:39</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-06.html#read-81971870a6e9ecb2" target="_blank" rel="noopener noreferrer">暹粒举办第四届吴哥产品展</a></h3><p class="entry-sum">暹粒举办第四届吴哥产品展，旨在推广当地产品。</p></div></article><article class="entry"><div class="entry-num">05</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Khmer Times</span><span class="sep">·</span><span class="tm-lbl">12-06 13:33</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-06.html#read-6d01c455547cfbba" target="_blank" rel="noopener noreferrer">柬埔寨要求所有教师2027年起必须有学士学位</a></h3><p class="entry-sum">柬埔寨政府决定从2027年起要求所有教师必须有学士学位，逐步淘汰合同教师。</p></div></article></div></section><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#B45309"><span class="sec-l"><span class="sec-zh">文化：文旅、文艺、非遗与体育</span><span class="sec-en">CULTURE, HERITAGE &amp; SPORTS</span></span><span class="sec-cnt">2</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">06</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">柬华日报</span><span class="sep">·</span><span class="tm-lbl">12-06 10:16</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-06.html#read-c67dd37431a227fe" target="_blank" rel="noopener noreferrer">柬埔寨庆祝“高棉传统婚礼”申遗成功</a></h3><p class="entry-sum">柬埔寨举行盛大活动庆祝高棉传统婚礼成功申遗</p></div></article><article class="entry"><div class="entry-num">07</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">中国新闻网</span><span class="sep">·</span><span class="tm-lbl">12-06 07:21</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-06.html#read-c8e8465c67a4fa5c" target="_blank" rel="noopener noreferrer">柬埔寨推出夜游吴哥活动吸引游客</a></h3><p class="entry-sum">柬埔寨推出夜游吴哥活动，以吸引更多游客。</p></div></article></div></section><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#047857"><span class="sec-l"><span class="sec-zh">生态：环保、污染治理与绿色发展</span><span class="sec-en">ECOLOGY &amp; GREEN DEVELOPMENT</span></span><span class="sec-cnt">1</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">08</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Khmer Times</span><span class="sep">·</span><span class="tm-lbl">12-06 16:09</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-06.html#read-228e7b467122d7c3" target="_blank" rel="noopener noreferrer">柬埔寨加强打击非法电子废物进口</a></h3><p class="entry-sum">柬埔寨加强措施打击非法电子废物进口，保护环境。</p></div></article></div></section></div><aside class="ib-sidebar"><div class="col-title-bar"><span class="col-kicker">SECTORAL &amp; EXTERNAL BRIEFING</span><span class="col-zh">分领域动态全览</span></div><section class="cat-group"><div class="sec-ribbon side-ribbon" style="border-left-color:#6D28D9"><span class="sec-l"><span class="sec-zh">社会</span><span class="sec-en">SOCIETY, LIVELIHOOD &amp; SAFETY</span></span><span class="sec-cnt">1</span></div><div class="cat-entries"><article class="entry"><div class="entry-num side-num">09</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Khmer Times</span><span class="sep">·</span><span class="tm-lbl">12-06 07:04</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-06.html#read-20506b18cf951f28" target="_blank" rel="noopener noreferrer">教育部与大学合作提升学生参与柬埔寨贸易展</a></h3><p class="entry-sum">教育部与大学合作，提升学生参与柬埔寨贸易展的积极性。</p></div></article></div></section><section class="cat-group"><div class="sec-ribbon side-ribbon" style="border-left-color:#0E7490"><span class="sec-l"><span class="sec-zh">对外外交</span><span class="sec-en">FOREIGN AFFAIRS &amp; COOPERATION</span></span><span class="sec-cnt">4</span></div><div class="cat-entries"><article class="entry"><div class="entry-num side-num">10</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Cambodgemag</span><span class="sep">·</span><span class="tm-lbl">12-06 10:17</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-06.html#read-8be701f91675a069" target="_blank" rel="noopener noreferrer">法国-柬埔寨税收条约：企业进行计算</a></h3><p class="entry-sum">法国与柬埔寨签订税收条约，企业正在评估其影响。</p></div></article><article class="entry"><div class="entry-num side-num">11</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Khmer Times</span><span class="sep">·</span><span class="tm-lbl">12-06 07:33</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-06.html#read-5f5d9ceebfb5cef0" target="_blank" rel="noopener noreferrer">柬埔寨寻求通过东盟社区日加强区域商业联系</a></h3><p class="entry-sum">柬埔寨通过东盟社区日寻求加强与东盟国家的商业联系。</p></div></article><article class="entry"><div class="entry-num side-num">12</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">The Star</span><span class="sep">·</span><span class="tm-lbl">12-06 01:02</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-06.html#read-7b2e54e01651e2d1" target="_blank" rel="noopener noreferrer">韩国大使称柬打击诈骗成效显著，盼总统访问</a></h3><p class="entry-sum">韩国大使称柬埔寨打击网络诈骗成效显著，希望总统访问柬埔寨。</p></div></article><article class="entry"><div class="entry-num side-num">13</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Phnom Penh Post</span><span class="sep">·</span><span class="tm-lbl">12-06 13:31</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-06.html#read-ed6c7e6f987a152e" target="_blank" rel="noopener noreferrer">中柬海军联合救援渔民</a></h3><p class="entry-sum">中国和柬埔寨海军联合在金边附近海域成功救援了一名渔民。</p></div></article></div></section><section class="cat-group"><div class="sec-ribbon side-ribbon" style="border-left-color:#334155"><span class="sec-l"><span class="sec-zh">军事</span><span class="sec-en">DEFENSE &amp; MILITARY</span></span><span class="sec-cnt">1</span></div><div class="cat-entries"><article class="entry"><div class="entry-num side-num">14</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Sohu</span><span class="sep">·</span><span class="tm-lbl">12-06 14:31</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-06.html#read-79312d459549283e" target="_blank" rel="noopener noreferrer">洪玛奈重启吴哥哨兵军演</a></h3><p class="entry-sum">洪玛奈重启吴哥哨兵军演，中美军舰在云壤港相隔150米，显示中柬军事合作紧密。</p></div></article></div></section></aside></div>
+    </main>
+
+    <footer class="foot">
+      <div class="foot-left">点击标题可跳转网站免翻墙读中文全文 · 仅供内部研究参考 · 新闻内容与配图版权归原媒体所有</div>
+      <div class="foot-right"><a class="foot-link" href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/" target="_blank" rel="noopener noreferrer">luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh</a> · v2.2.0 · 7/11</div>
+    </footer>
+  </div>
+  <div class="sheet tier-spacious" data-page="8">
+    <header class="ib-banner">
+      <div>
+        <div class="bn-kicker">LAOS DAILY BRIEFING · MORNING RESEARCH NOTE</div>
+        <h1 class="bn-title">老挝国别动态每日简报</h1>
+        <p class="bn-sub">覆盖政治、经济、文化、社会、生态、对外外交与军事七大维度的老挝每日精选动态</p>
+      </div>
+      <div class="bn-right">
+        <div class="bn-date">2026年12月6日 星期日 · 20:49 (UTC+8)</div>
+        <div class="bn-meta">
+          <span>ISSUE 20261206</span>
+          <span>·</span>
+          <span>东盟11国合集 · 8/11</span>
+          <a class="banner-pill" href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/la/" target="_blank" rel="noopener noreferrer">在线交互终端 ↗</a>
+        </div>
+      </div>
+    </header>
+    <div class="ib-banner-accent"></div>
+
+    <section class="kpi-grid"><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">USD / LAK</span><span class="kpi-sub">OpenER 参考</span></div><div class="kpi-val-row"><span class="kpi-val">22,439.71</span><span class="kpi-chg down">-0.00%</span></div></div><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">CNY / LAK</span><span class="kpi-sub">OpenER 参考</span></div><div class="kpi-val-row"><span class="kpi-val">3,356.26</span><span class="kpi-chg down">-0.08%</span></div></div><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">EUR / LAK</span><span class="kpi-sub">OpenER 参考</span></div><div class="kpi-val-row"><span class="kpi-val">24,289.31</span><span class="kpi-chg down">-0.01%</span></div></div><div class="kpi-card kpi-pulse"><div class="kpi-top"><span class="kpi-lbl pulse-lbl">RESEARCH PULSE</span><span class="kpi-sub">精选 <strong>1</strong> · <span class="hl">◆0</span></span></div><div class="pulse-sent"><span class="ps-pos">偏多 1</span><span class="ps-sep">·</span><span class="ps-neg">偏空 0</span><span class="ps-sep">·</span><span class="ps-neu">中性 0</span></div><div class="dim-bar"><span class="bar-seg" style="width:100.00%;background:#991B1B"></span></div></div></section>
+
+    <main class="content-wrap">
+      <div class="ib-grid"><div class="col-main"><div class="col-title-bar main-title-bar"><span class="col-kicker main-kicker">POLITICS, ECONOMY &amp; CORE DYNAMICS</span><span class="col-zh">核心政经动态</span></div><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#991B1B"><span class="sec-l"><span class="sec-zh">政治：党政会议、政策、法治与治理</span><span class="sec-en">POLITICS, LAW &amp; GOVERNANCE</span></span><span class="sec-cnt">1</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">01</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">8world</span><span class="sep">·</span><span class="tm-lbl">12-06 13:06</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/la/archive/2026-12-06.html#read-8a0e1648a6919771" target="_blank" rel="noopener noreferrer">谢健平率国会代表团访问越南和老挝</a></h3><p class="entry-sum">老挝国会代表团访问越南和老挝，加强双边关系。</p><div class="entry-ents"><span class="ent-tag">#谢健平</span><span class="ent-tag">#老挝国会代表团</span><span class="ent-tag">#越南</span></div></div></article></div></section></div><aside class="ib-sidebar"><div class="col-title-bar"><span class="col-kicker">SECTORAL &amp; EXTERNAL BRIEFING</span><span class="col-zh">分领域动态全览</span></div><div class="cov-card"><div class="cov-head"><span>七维动态分布</span><span class="cov-en">7-DIM COVERAGE</span></div><div class="cov-row"><span class="cov-lbl"><span class="cat-dot" style="background:#991B1B"></span>政治</span><span class="cov-track"><span class="cov-fill" style="width:100.0%;background:#991B1B"></span></span><span class="cov-num">1</span></div><div class="cov-row"><span class="cov-lbl"><span class="cat-dot" style="background:#1D4ED8"></span>经济</span><span class="cov-track"><span class="cov-fill" style="width:0.0%;background:#1D4ED8"></span></span><span class="cov-num">0</span></div><div class="cov-row"><span class="cov-lbl"><span class="cat-dot" style="background:#B45309"></span>文化</span><span class="cov-track"><span class="cov-fill" style="width:0.0%;background:#B45309"></span></span><span class="cov-num">0</span></div><div class="cov-row"><span class="cov-lbl"><span class="cat-dot" style="background:#6D28D9"></span>社会</span><span class="cov-track"><span class="cov-fill" style="width:0.0%;background:#6D28D9"></span></span><span class="cov-num">0</span></div><div class="cov-row"><span class="cov-lbl"><span class="cat-dot" style="background:#047857"></span>生态</span><span class="cov-track"><span class="cov-fill" style="width:0.0%;background:#047857"></span></span><span class="cov-num">0</span></div><div class="cov-row"><span class="cov-lbl"><span class="cat-dot" style="background:#0E7490"></span>对外外交</span><span class="cov-track"><span class="cov-fill" style="width:0.0%;background:#0E7490"></span></span><span class="cov-num">0</span></div><div class="cov-row"><span class="cov-lbl"><span class="cat-dot" style="background:#334155"></span>军事</span><span class="cov-track"><span class="cov-fill" style="width:0.0%;background:#334155"></span></span><span class="cov-num">0</span></div></div></aside></div>
+    </main>
+
+    <footer class="foot">
+      <div class="foot-left">点击标题可跳转网站免翻墙读中文全文 · 仅供内部研究参考 · 新闻内容与配图版权归原媒体所有</div>
+      <div class="foot-right"><a class="foot-link" href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/la/" target="_blank" rel="noopener noreferrer">luoshuqi0602-ux.github.io/vietnam-brief-test/countries/la</a> · v2.2.0 · 8/11</div>
+    </footer>
+  </div>
+  <div class="sheet tier-medium" data-page="9">
+    <header class="ib-banner">
+      <div>
+        <div class="bn-kicker">MYANMAR DAILY BRIEFING · MORNING RESEARCH NOTE</div>
+        <h1 class="bn-title">缅甸国别动态每日简报</h1>
+        <p class="bn-sub">覆盖政治、经济、文化、社会、生态、对外外交与军事七大维度的缅甸每日精选动态</p>
+      </div>
+      <div class="bn-right">
+        <div class="bn-date">2026年12月6日 星期日 · 20:49 (UTC+8)</div>
+        <div class="bn-meta">
+          <span>ISSUE 20261206</span>
+          <span>·</span>
+          <span>东盟11国合集 · 9/11</span>
+          <a class="banner-pill" href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/mm/" target="_blank" rel="noopener noreferrer">在线交互终端 ↗</a>
+        </div>
+      </div>
+    </header>
+    <div class="ib-banner-accent"></div>
+
+    <section class="kpi-grid"><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">USD / MMK</span><span class="kpi-sub">OpenER 参考</span></div><div class="kpi-val-row"><span class="kpi-val">2,101.96</span><span class="kpi-chg up">+0.00%</span></div></div><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">CNY / MMK</span><span class="kpi-sub">OpenER 参考</span></div><div class="kpi-val-row"><span class="kpi-val">314.39</span><span class="kpi-chg down">-0.08%</span></div></div><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">EUR / MMK</span><span class="kpi-sub">OpenER 参考</span></div><div class="kpi-val-row"><span class="kpi-val">2,275.21</span><span class="kpi-chg down">-0.00%</span></div></div><div class="kpi-card kpi-pulse"><div class="kpi-top"><span class="kpi-lbl pulse-lbl">RESEARCH PULSE</span><span class="kpi-sub">精选 <strong>13</strong> · <span class="hl">◆1</span></span></div><div class="pulse-sent"><span class="ps-pos">偏多 2</span><span class="ps-sep">·</span><span class="ps-neg">偏空 6</span><span class="ps-sep">·</span><span class="ps-neu">中性 5</span></div><div class="dim-bar"><span class="bar-seg" style="width:7.69%;background:#991B1B"></span><span class="bar-seg" style="width:7.69%;background:#1D4ED8"></span><span class="bar-seg" style="width:15.38%;background:#6D28D9"></span><span class="bar-seg" style="width:53.85%;background:#0E7490"></span><span class="bar-seg" style="width:15.38%;background:#334155"></span></div></div></section>
+
+    <main class="content-wrap">
+      <div class="ib-grid"><div class="col-main"><div class="col-title-bar main-title-bar"><span class="col-kicker main-kicker">POLITICS, ECONOMY &amp; CORE DYNAMICS</span><span class="col-zh">核心政经动态</span></div><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#991B1B"><span class="sec-l"><span class="sec-zh">政治：党政会议、政策、法治与治理</span><span class="sec-en">POLITICS, LAW &amp; GOVERNANCE</span></span><span class="sec-cnt">1</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">01</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">The Guardian</span><span class="sep">·</span><span class="tm-lbl">12-06 19:02</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/mm/archive/2026-12-06.html#read-d1ef8970d2a50d4c" target="_blank" rel="noopener noreferrer">2017年我在缅甸报道了一起屠杀事件，现在种族灭绝判决提醒我们证人证词的重要性</a></h3><p class="entry-sum">2017年在缅甸发生的屠杀事件，现在种族灭绝判决再次强调了证人证词的重要性。</p></div></article></div></section><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#0E7490"><span class="sec-l"><span class="sec-zh">对外外交：国际交往与双多边合作</span><span class="sec-en">FOREIGN AFFAIRS &amp; COOPERATION</span></span><span class="sec-cnt">7</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">02</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">AFP.com</span><span class="sep">·</span><span class="tm-lbl">12-06 04:33</span></span><span class="meta-r"><span class="b-shock">◆高冲击</span><span class="b-neg">偏空</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/mm/archive/2026-12-06.html#read-d19617c86908ca44" target="_blank" rel="noopener noreferrer">联合国最高法院认定缅甸犯有罗兴亚种族灭绝罪</a></h3><p class="entry-sum">联合国最高法院认定缅甸对罗兴亚人犯有种族灭绝罪。</p></div></article><article class="entry"><div class="entry-num">03</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">The Independent</span><span class="sep">·</span><span class="tm-lbl">12-06 08:00</span></span><span class="meta-r"><span class="b-neg">偏空</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/mm/archive/2026-12-06.html#read-c99b63abba19c463" target="_blank" rel="noopener noreferrer">英国前外相谴责缅甸军政府</a></h3><p class="entry-sum">英国前外相爱德·米利班德谴责缅甸军政府，并采取行动制裁其军事官员，呼吁联合国安理会召开紧急会议。</p></div></article><article class="entry"><div class="entry-num">04</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Global New Light Of Myanmar</span><span class="sep">·</span><span class="tm-lbl">12-06 07:25</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/mm/archive/2026-12-06.html#read-4b2b2506ac8337c1" target="_blank" rel="noopener noreferrer">缅甸参加2026年中国-东盟智库论坛</a></h3><p class="entry-sum">缅甸参与中国-东盟智库论坛，促进区域合作与发展。</p></div></article><article class="entry"><div class="entry-num">05</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">The Guardian</span><span class="sep">·</span><span class="tm-lbl">12-06 07:02</span></span><span class="meta-r"><span class="b-neg">偏空</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/mm/archive/2026-12-06.html#read-f13c5dc16af00791" target="_blank" rel="noopener noreferrer">英国对缅甸被废黜大使提起诉讼引发争议</a></h3><p class="entry-sum">英国对缅甸被废黜大使提起诉讼，认为这损害了国际法院的判决。</p></div></article><article class="entry"><div class="entry-num">06</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Gulf Times</span><span class="sep">·</span><span class="tm-lbl">12-06 05:00</span></span><span class="meta-r"><span class="b-neg">偏空</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/mm/archive/2026-12-06.html#read-1f278bcd93fd03e3" target="_blank" rel="noopener noreferrer">缅甸军政府在加剧平民空袭的同时取得外交进展</a></h3><p class="entry-sum">尽管缅甸军政府加剧了对平民的空袭，但仍取得了一些外交进展。</p></div></article><article class="entry"><div class="entry-num">07</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Global New Light Of Myanmar</span><span class="sep">·</span><span class="tm-lbl">12-06 00:01</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/mm/archive/2026-12-06.html#read-9cc5f5c9f42229c8" target="_blank" rel="noopener noreferrer">缅甸参加28届GMS部长级会议及相关会议</a></h3><p class="entry-sum">缅甸代表团出席越南举办的28届GMS部长级会议及相关会议。</p></div></article><article class="entry"><div class="entry-num">08</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Ukhrul Times</span><span class="sep">·</span><span class="tm-lbl">12-06 14:37</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/mm/archive/2026-12-06.html#read-a683ffc67234fa9c" target="_blank" rel="noopener noreferrer">印度外交部重申中央权威，回应缅甸和平倡议</a></h3><p class="entry-sum">印度外交部回应缅甸和平倡议，重申中央权威</p></div></article></div></section></div><aside class="ib-sidebar"><div class="col-title-bar"><span class="col-kicker">SECTORAL &amp; EXTERNAL BRIEFING</span><span class="col-zh">分领域动态全览</span></div><section class="cat-group"><div class="sec-ribbon side-ribbon" style="border-left-color:#1D4ED8"><span class="sec-l"><span class="sec-zh">经济</span><span class="sec-en">ECONOMY, FINANCE &amp; TRADE</span></span><span class="sec-cnt">1</span></div><div class="cat-entries"><article class="entry"><div class="entry-num side-num">09</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">新浪网</span><span class="sep">·</span><span class="tm-lbl">12-06 07:28</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/mm/archive/2026-12-06.html#read-649a225443c8dc84" target="_blank" rel="noopener noreferrer">阿努廷再访厦门谈缅甸稀土</a></h3><p class="entry-sum">泰国副总理阿努廷再次访问厦门，与缅甸外长及商业副总理讨论新能源与缅甸稀土合作。</p></div></article></div></section><section class="cat-group"><div class="sec-ribbon side-ribbon" style="border-left-color:#6D28D9"><span class="sec-l"><span class="sec-zh">社会</span><span class="sec-en">SOCIETY, LIVELIHOOD &amp; SAFETY</span></span><span class="sec-cnt">2</span></div><div class="cat-entries"><article class="entry"><div class="entry-num side-num">10</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Anadolu Ajansı</span><span class="sep">·</span><span class="tm-lbl">12-06 17:09</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/mm/archive/2026-12-06.html#read-87cd43f2108c1e0d" target="_blank" rel="noopener noreferrer">马来西亚计划遣返1450名缅甸公民回国</a></h3><p class="entry-sum">马来西亚计划遣返1450名缅甸公民回国，涉及非法移民问题</p></div></article><article class="entry"><div class="entry-num side-num">11</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Sohu</span><span class="sep">·</span><span class="tm-lbl">12-06 16:15</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/mm/archive/2026-12-06.html#read-80f6f194e5525712" target="_blank" rel="noopener noreferrer">FBI打击缅甸电诈，切断40个诈骗中心互联网和电话线路</a></h3><p class="entry-sum">美国联邦调查局(FBI)打击缅甸电诈，切断40个诈骗中心的互联网和电话线路</p></div></article></div></section><section class="cat-group"><div class="sec-ribbon side-ribbon" style="border-left-color:#334155"><span class="sec-l"><span class="sec-zh">军事</span><span class="sec-en">DEFENSE &amp; MILITARY</span></span><span class="sec-cnt">2</span></div><div class="cat-entries"><article class="entry"><div class="entry-num side-num">12</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Narinjara News</span><span class="sep">·</span><span class="tm-lbl">12-06 03:30</span></span><span class="meta-r"><span class="b-neg">偏空</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/mm/archive/2026-12-06.html#read-298ac62a46a6d622" target="_blank" rel="noopener noreferrer">缅甸军方‘4926’行动三个月未见成效</a></h3><p class="entry-sum">缅甸军方的‘4926’行动在三个月内未能取得进展。</p></div></article><article class="entry"><div class="entry-num side-num">13</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Myanmar Now</span><span class="sep">·</span><span class="tm-lbl">12-06 17:43</span></span><span class="meta-r"><span class="b-neg">偏空</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/mm/archive/2026-12-06.html#read-aa21633ba82646f1" target="_blank" rel="noopener noreferrer">阿克伦军领导人被泰国机场拘留</a></h3><p class="entry-sum">泰国移民当局在曼谷机场拘留了阿克伦军高级领导人，缅甸方面呼吁泰国政府释放此人。</p></div></article></div></section></aside></div>
+    </main>
+
+    <footer class="foot">
+      <div class="foot-left">点击标题可跳转网站免翻墙读中文全文 · 仅供内部研究参考 · 新闻内容与配图版权归原媒体所有</div>
+      <div class="foot-right"><a class="foot-link" href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/mm/" target="_blank" rel="noopener noreferrer">luoshuqi0602-ux.github.io/vietnam-brief-test/countries/mm</a> · v2.2.0 · 9/11</div>
+    </footer>
+  </div>
+  <div class="sheet tier-spacious" data-page="10">
+    <header class="ib-banner">
+      <div>
+        <div class="bn-kicker">BRUNEI DAILY BRIEFING · MORNING RESEARCH NOTE</div>
+        <h1 class="bn-title">文莱国别动态每日简报</h1>
+        <p class="bn-sub">覆盖政治、经济、文化、社会、生态、对外外交与军事七大维度的文莱每日精选动态</p>
+      </div>
+      <div class="bn-right">
+        <div class="bn-date">2026年12月6日 星期日 · 20:49 (UTC+8)</div>
+        <div class="bn-meta">
+          <span>ISSUE 20261206</span>
+          <span>·</span>
+          <span>东盟11国合集 · 10/11</span>
+          <a class="banner-pill" href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/bn/" target="_blank" rel="noopener noreferrer">在线交互终端 ↗</a>
+        </div>
+      </div>
+    </header>
+    <div class="ib-banner-accent"></div>
+
+    <section class="kpi-grid"><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">USD / BND</span><span class="kpi-sub">OpenER 参考</span></div><div class="kpi-val-row"><span class="kpi-val">1.2953</span><span class="kpi-chg down">-0.01%</span></div></div><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">CNY / BND</span><span class="kpi-sub">OpenER 参考</span></div><div class="kpi-val-row"><span class="kpi-val">0.1937</span><span class="kpi-chg down">-0.08%</span></div></div><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">EUR / BND</span><span class="kpi-sub">OpenER 参考</span></div><div class="kpi-val-row"><span class="kpi-val">1.4020</span><span class="kpi-chg down">-0.01%</span></div></div><div class="kpi-card kpi-pulse"><div class="kpi-top"><span class="kpi-lbl pulse-lbl">RESEARCH PULSE</span><span class="kpi-sub">精选 <strong>3</strong> · <span class="hl">◆0</span></span></div><div class="pulse-sent"><span class="ps-pos">偏多 3</span><span class="ps-sep">·</span><span class="ps-neg">偏空 0</span><span class="ps-sep">·</span><span class="ps-neu">中性 0</span></div><div class="dim-bar"><span class="bar-seg" style="width:33.33%;background:#1D4ED8"></span><span class="bar-seg" style="width:33.33%;background:#0E7490"></span><span class="bar-seg" style="width:33.33%;background:#334155"></span></div></div></section>
+
+    <main class="content-wrap">
+      <div class="ib-grid"><div class="col-main"><div class="col-title-bar main-title-bar"><span class="col-kicker main-kicker">POLITICS, ECONOMY &amp; CORE DYNAMICS</span><span class="col-zh">核心政经动态</span></div><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#1D4ED8"><span class="sec-l"><span class="sec-zh">经济：发展、产业、财税、金融与贸易</span><span class="sec-en">ECONOMY, FINANCE &amp; TRADE</span></span><span class="sec-cnt">1</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">01</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Borneo Bulletin</span><span class="sep">·</span><span class="tm-lbl">12-06 17:00</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/bn/archive/2026-12-06.html#read-0802356ad23196b9" target="_blank" rel="noopener noreferrer">文莱入境游客数量创新高，超过50,000人次</a></h3><p class="entry-sum">文莱入境游客数量大幅增加，本月已超过50,000人次。</p></div></article></div></section><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#334155"><span class="sec-l"><span class="sec-zh">军事：国防建设与防务安全</span><span class="sec-en">DEFENSE &amp; MILITARY</span></span><span class="sec-cnt">1</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">02</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">央视网</span><span class="sep">·</span><span class="tm-lbl">12-06 07:54</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/bn/archive/2026-12-06.html#read-fca584ce09fd77f4" target="_blank" rel="noopener noreferrer">文莱展开“共同命运·和平和谐-2026”维和实兵演习</a></h3><p class="entry-sum">文莱参与‘共同命运·和平和谐-2026’维和实兵演习，进行专业分训。</p><div class="entry-ents"><span class="ent-tag">#文莱</span></div></div></article></div></section></div><aside class="ib-sidebar"><div class="col-title-bar"><span class="col-kicker">SECTORAL &amp; EXTERNAL BRIEFING</span><span class="col-zh">分领域动态全览</span></div><section class="cat-group"><div class="sec-ribbon side-ribbon" style="border-left-color:#0E7490"><span class="sec-l"><span class="sec-zh">对外外交</span><span class="sec-en">FOREIGN AFFAIRS &amp; COOPERATION</span></span><span class="sec-cnt">1</span></div><div class="cat-entries"><article class="entry"><div class="entry-num side-num">03</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">BruDirect</span><span class="sep">·</span><span class="tm-lbl">12-06 00:01</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/bn/archive/2026-12-06.html#read-d4a258a52169bf11" target="_blank" rel="noopener noreferrer">东盟航空安全与互联互通计划进展</a></h3><p class="entry-sum">东盟航空安全与互联互通计划第四版通过，支持文莱航空安全和国际航空服务扩展。</p><div class="entry-ents"><span class="ent-tag">#东盟航空安全与互联互通计划</span></div></div></article></div></section><div class="cov-card"><div class="cov-head"><span>七维动态分布</span><span class="cov-en">7-DIM COVERAGE</span></div><div class="cov-row"><span class="cov-lbl"><span class="cat-dot" style="background:#991B1B"></span>政治</span><span class="cov-track"><span class="cov-fill" style="width:0.0%;background:#991B1B"></span></span><span class="cov-num">0</span></div><div class="cov-row"><span class="cov-lbl"><span class="cat-dot" style="background:#1D4ED8"></span>经济</span><span class="cov-track"><span class="cov-fill" style="width:33.3%;background:#1D4ED8"></span></span><span class="cov-num">1</span></div><div class="cov-row"><span class="cov-lbl"><span class="cat-dot" style="background:#B45309"></span>文化</span><span class="cov-track"><span class="cov-fill" style="width:0.0%;background:#B45309"></span></span><span class="cov-num">0</span></div><div class="cov-row"><span class="cov-lbl"><span class="cat-dot" style="background:#6D28D9"></span>社会</span><span class="cov-track"><span class="cov-fill" style="width:0.0%;background:#6D28D9"></span></span><span class="cov-num">0</span></div><div class="cov-row"><span class="cov-lbl"><span class="cat-dot" style="background:#047857"></span>生态</span><span class="cov-track"><span class="cov-fill" style="width:0.0%;background:#047857"></span></span><span class="cov-num">0</span></div><div class="cov-row"><span class="cov-lbl"><span class="cat-dot" style="background:#0E7490"></span>对外外交</span><span class="cov-track"><span class="cov-fill" style="width:33.3%;background:#0E7490"></span></span><span class="cov-num">1</span></div><div class="cov-row"><span class="cov-lbl"><span class="cat-dot" style="background:#334155"></span>军事</span><span class="cov-track"><span class="cov-fill" style="width:33.3%;background:#334155"></span></span><span class="cov-num">1</span></div></div></aside></div>
+    </main>
+
+    <footer class="foot">
+      <div class="foot-left">点击标题可跳转网站免翻墙读中文全文 · 仅供内部研究参考 · 新闻内容与配图版权归原媒体所有</div>
+      <div class="foot-right"><a class="foot-link" href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/bn/" target="_blank" rel="noopener noreferrer">luoshuqi0602-ux.github.io/vietnam-brief-test/countries/bn</a> · v2.2.0 · 10/11</div>
+    </footer>
+  </div>
+  <div class="sheet tier-spacious" data-page="11">
+    <header class="ib-banner">
+      <div>
+        <div class="bn-kicker">TIMOR-LESTE DAILY BRIEFING · MORNING RESEARCH NOTE</div>
+        <h1 class="bn-title">东帝汶国别动态每日简报</h1>
+        <p class="bn-sub">覆盖政治、经济、文化、社会、生态、对外外交与军事七大维度的东帝汶每日精选动态</p>
+      </div>
+      <div class="bn-right">
+        <div class="bn-date">2026年12月6日 星期日 · 20:49 (UTC+8)</div>
+        <div class="bn-meta">
+          <span>ISSUE 20261206</span>
+          <span>·</span>
+          <span>东盟11国合集 · 11/11</span>
+          <a class="banner-pill" href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/tl/" target="_blank" rel="noopener noreferrer">在线交互终端 ↗</a>
+        </div>
+      </div>
+    </header>
+    <div class="ib-banner-accent"></div>
+
+    <section class="kpi-grid"><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">EUR / USD</span><span class="kpi-sub">OpenER 参考</span></div><div class="kpi-val-row"><span class="kpi-val">1.0824</span><span class="kpi-chg down">-0.01%</span></div></div><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">AUD / USD</span><span class="kpi-sub">OpenER 参考</span></div><div class="kpi-val-row"><span class="kpi-val">0.6582</span><span class="kpi-chg down">-0.02%</span></div></div><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">SGD / USD</span><span class="kpi-sub">OpenER 参考</span></div><div class="kpi-val-row"><span class="kpi-val">0.7721</span><span class="kpi-chg up">+0.01%</span></div></div><div class="kpi-card kpi-pulse"><div class="kpi-top"><span class="kpi-lbl pulse-lbl">RESEARCH PULSE</span><span class="kpi-sub">精选 <strong>5</strong> · <span class="hl">◆0</span></span></div><div class="pulse-sent"><span class="ps-pos">偏多 3</span><span class="ps-sep">·</span><span class="ps-neg">偏空 2</span><span class="ps-sep">·</span><span class="ps-neu">中性 0</span></div><div class="dim-bar"><span class="bar-seg" style="width:60.00%;background:#6D28D9"></span><span class="bar-seg" style="width:40.00%;background:#0E7490"></span></div></div></section>
+
+    <main class="content-wrap">
+      <div class="ib-grid"><div class="col-main"><div class="col-title-bar main-title-bar"><span class="col-kicker main-kicker">POLITICS, ECONOMY &amp; CORE DYNAMICS</span><span class="col-zh">核心政经动态</span></div><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#6D28D9"><span class="sec-l"><span class="sec-zh">社会：教育、医疗、民生与公共安全</span><span class="sec-en">SOCIETY, LIVELIHOOD &amp; SAFETY</span></span><span class="sec-cnt">3</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">01</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Tatoli 葡文新闻</span><span class="sep">·</span><span class="tm-lbl">12-06 13:37</span></span><span class="meta-r"><span class="b-neg">偏空</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/tl/archive/2026-12-06.html#read-9e1a8d362b23ba8a" target="_blank" rel="noopener noreferrer">东帝汶欧库西地区道路重建项目工人受伤</a></h3><p class="entry-sum">东帝汶欧库西地区道路重建项目工人因机械故障受伤，目前仍在医院接受治疗。</p><div class="entry-ents"><span class="ent-tag">#东帝汶</span><span class="ent-tag">#欧库西地区</span><span class="ent-tag">#道路重建项目</span></div></div></article><article class="entry"><div class="entry-num">02</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Tatoli 葡文新闻</span><span class="sep">·</span><span class="tm-lbl">12-06 13:07</span></span><span class="meta-r"><span class="b-neg">偏空</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/tl/archive/2026-12-06.html#read-d29fc4b5cd78dbb4" target="_blank" rel="noopener noreferrer">东帝汶维凯克市交通局澄清地铁火灾事故</a></h3><p class="entry-sum">东帝汶维凯克市交通局负责人Saul Henrique澄清地铁火灾事故，火灾由电力线路故障引发。</p><div class="entry-ents"><span class="ent-tag">#东帝汶</span><span class="ent-tag">#维凯克市</span><span class="ent-tag">#交通局</span></div></div></article><article class="entry"><div class="entry-num">03</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Tatoli 葡文新闻</span><span class="sep">·</span><span class="tm-lbl">12-06 12:49</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/tl/archive/2026-12-06.html#read-452e6d74bd867b70" target="_blank" rel="noopener noreferrer">维基凯市政当局推行地方行政去中心化政策</a></h3><p class="entry-sum">维基凯市政当局在乌塔拉里行政区域实施地方行政去中心化政策，旨在提高社区治理水平。</p><div class="entry-ents"><span class="ent-tag">#维基凯市政当局</span><span class="ent-tag">#乌塔拉里行政区域</span></div></div></article></div></section></div><aside class="ib-sidebar"><div class="col-title-bar"><span class="col-kicker">SECTORAL &amp; EXTERNAL BRIEFING</span><span class="col-zh">分领域动态全览</span></div><section class="cat-group"><div class="sec-ribbon side-ribbon" style="border-left-color:#0E7490"><span class="sec-l"><span class="sec-zh">对外外交</span><span class="sec-en">FOREIGN AFFAIRS &amp; COOPERATION</span></span><span class="sec-cnt">2</span></div><div class="cat-entries"><article class="entry"><div class="entry-num side-num">04</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Tatoli 葡文新闻</span><span class="sep">·</span><span class="tm-lbl">12-06 10:49</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/tl/archive/2026-12-06.html#read-bc2e785bb7f2c885" target="_blank" rel="noopener noreferrer">东帝汶继续推动东盟区域连通性及跨境运输协议</a></h3><p class="entry-sum">东帝汶运输部长米格尔·马尔克斯·贡萨尔维斯·曼内卢出席东盟运输部长会议，继续推动区域连通性和跨境运输协议。</p><div class="entry-ents"><span class="ent-tag">#东帝汶</span><span class="ent-tag">#东盟运输部长会议</span></div></div></article><article class="entry"><div class="entry-num side-num">05</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Tatoli 葡文新闻</span><span class="sep">·</span><span class="tm-lbl">12-06 08:47</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/tl/archive/2026-12-06.html#read-b44439849fde03c8" target="_blank" rel="noopener noreferrer">总理夏纳纳继续与新加坡谈判东帝汶与印尼的海上边界</a></h3><p class="entry-sum">总理夏纳纳·古斯芒率领代表团前往新加坡继续与印尼进行海上边界谈判。</p><div class="entry-ents"><span class="ent-tag">#总理夏纳纳·古斯芒</span><span class="ent-tag">#新加坡</span><span class="ent-tag">#东帝汶</span></div></div></article></div></section><div class="cov-card"><div class="cov-head"><span>七维动态分布</span><span class="cov-en">7-DIM COVERAGE</span></div><div class="cov-row"><span class="cov-lbl"><span class="cat-dot" style="background:#991B1B"></span>政治</span><span class="cov-track"><span class="cov-fill" style="width:0.0%;background:#991B1B"></span></span><span class="cov-num">0</span></div><div class="cov-row"><span class="cov-lbl"><span class="cat-dot" style="background:#1D4ED8"></span>经济</span><span class="cov-track"><span class="cov-fill" style="width:0.0%;background:#1D4ED8"></span></span><span class="cov-num">0</span></div><div class="cov-row"><span class="cov-lbl"><span class="cat-dot" style="background:#B45309"></span>文化</span><span class="cov-track"><span class="cov-fill" style="width:0.0%;background:#B45309"></span></span><span class="cov-num">0</span></div><div class="cov-row"><span class="cov-lbl"><span class="cat-dot" style="background:#6D28D9"></span>社会</span><span class="cov-track"><span class="cov-fill" style="width:60.0%;background:#6D28D9"></span></span><span class="cov-num">3</span></div><div class="cov-row"><span class="cov-lbl"><span class="cat-dot" style="background:#047857"></span>生态</span><span class="cov-track"><span class="cov-fill" style="width:0.0%;background:#047857"></span></span><span class="cov-num">0</span></div><div class="cov-row"><span class="cov-lbl"><span class="cat-dot" style="background:#0E7490"></span>对外外交</span><span class="cov-track"><span class="cov-fill" style="width:40.0%;background:#0E7490"></span></span><span class="cov-num">2</span></div><div class="cov-row"><span class="cov-lbl"><span class="cat-dot" style="background:#334155"></span>军事</span><span class="cov-track"><span class="cov-fill" style="width:0.0%;background:#334155"></span></span><span class="cov-num">0</span></div></div></aside></div>
+    </main>
+
+    <footer class="foot">
+      <div class="foot-left">点击标题可跳转网站免翻墙读中文全文 · 仅供内部研究参考 · 新闻内容与配图版权归原媒体所有</div>
+      <div class="foot-right"><a class="foot-link" href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/tl/" target="_blank" rel="noopener noreferrer">luoshuqi0602-ux.github.io/vietnam-brief-test/countries/tl</a> · v2.2.0 · 11/11</div>
+    </footer>
+  </div>
+
+  <script>
+    (function fitAllSheets() {
+      function isOverflowing(wrap, grid, colL, colR) {
+        var avail = wrap.clientHeight;
+        if (avail <= 0) return false;
+        if (grid.scrollHeight > avail + 1) return true;
+        if (colL && colL.scrollHeight > avail + 1) return true;
+        if (colR && colR.scrollHeight > avail + 1) return true;
+        return false;
+      }
+
+      var sheets = document.querySelectorAll(".sheet");
+      for (var i = 0; i < sheets.length; i++) {
+        var sheet = sheets[i];
+        var wrap = sheet.querySelector(".content-wrap");
+        var grid = sheet.querySelector(".ib-grid");
+        if (!wrap || !grid) continue;
+        var colL = sheet.querySelector(".col-main");
+        var colR = sheet.querySelector(".ib-sidebar");
+
+        var scale = 1.0;
+        while (scale > 0.62 && isOverflowing(wrap, grid, colL, colR)) {
+          scale = Math.round((scale - 0.02) * 1000) / 1000;
+          sheet.style.setProperty("--fit", String(scale));
+        }
+        if (isOverflowing(wrap, grid, colL, colR)) {
+          sheet.classList.add("tight-clamp");
+          while (scale > 0.56 && isOverflowing(wrap, grid, colL, colR)) {
+            scale = Math.round((scale - 0.02) * 1000) / 1000;
+            sheet.style.setProperty("--fit", String(scale));
+          }
+        }
+        sheet.setAttribute("data-fit-scale", String(scale));
+      }
+    })();
+  </script>
+</body>
+</html>
