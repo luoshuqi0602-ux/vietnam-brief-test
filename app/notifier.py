@@ -1,4 +1,4 @@
-"""每日推送：飞书 / 企业微信 / Telegram / 邮件（全部可选，按环境变量自动启用）。
+"""每日推送：飞书 / 企业微信 / Telegram / 东盟 11 国合集 PDF 邮件（全部可选，按环境变量自动启用）。
 
 环境变量（本地写在 .env；云端写在 GitHub 仓库 Settings → Secrets and variables → Actions）：
   SITE_URL            简报网页地址（云端自动填写 GitHub Pages 地址）
@@ -7,7 +7,10 @@
   WECOM_WEBHOOK       企业微信群机器人 Webhook 地址
   TELEGRAM_BOT_TOKEN  Telegram Bot Token
   TELEGRAM_CHAT_ID    Telegram 接收者 chat_id
-  SMTP_HOST / SMTP_PORT / SMTP_USER / SMTP_PASS / MAIL_TO   邮件推送（如 QQ 邮箱 smtp.qq.com:465 + 授权码）
+  SMTP_USER           发件邮箱账号（如 yourname@qq.com 或 yourname@163.com）
+  SMTP_PASS           发件邮箱 SMTP 授权码（非登录密码）
+  MAIL_TO             收件邮箱（多个用英文逗号分隔）
+  SMTP_HOST / SMTP_PORT （可选；QQ/163/126/Foxmail/企业邮/Gmail/Outlook 自动识别，自定义企业邮可手动指定）
 """
 
 from __future__ import annotations
@@ -23,16 +26,55 @@ import ssl
 import time
 import urllib.request
 from datetime import datetime, timedelta, timezone
+from email.headerregistry import Address
+from email.message import EmailMessage
 from email.mime.multipart import MIMEMultipart
 from email.mime.text import MIMEText
 from email.utils import formataddr
-from typing import Any, Dict, List
+from pathlib import Path
+from typing import Any, Dict, List, Optional, Tuple
 
-from config import CATEGORIES, COUNTRY_CONFIG, DISPLAY
+from config import ASEAN_COUNTRIES, CATEGORIES, COUNTRY_CONFIG, DISPLAY, PROJECT_ROOT
 from indicators import format_fx_value
+from summarizer import load_dotenv
 
 TZ_CN = timezone(timedelta(hours=8))
 SHOCK_RANK = {"high": 3, "medium": 2, "low": 1}
+
+_SMTP_DOMAIN_PRESETS: Dict[str, Tuple[str, int]] = {
+    "qq.com": ("smtp.qq.com", 465),
+    "foxmail.com": ("smtp.qq.com", 465),
+    "exmail.qq.com": ("smtp.exmail.qq.com", 465),
+    "163.com": ("smtp.163.com", 465),
+    "126.com": ("smtp.126.com", 465),
+    "yeah.net": ("smtp.yeah.net", 465),
+    "sina.com": ("smtp.sina.com", 465),
+    "sina.cn": ("smtp.sina.com", 465),
+    "aliyun.com": ("smtp.aliyun.com", 465),
+    "gmail.com": ("smtp.gmail.com", 465),
+    "outlook.com": ("smtp.office365.com", 587),
+    "hotmail.com": ("smtp.office365.com", 587),
+    "live.com": ("smtp.office365.com", 587),
+}
+
+
+def _resolve_smtp_endpoint(host: str, port_raw: str, user: str) -> Tuple[str, int]:
+    """根据显式配置或发件邮箱后缀自动推断 SMTP 服务器与端口。"""
+    eff_host = (host or "").strip()
+    inferred_port = 465
+    if not eff_host and "@" in (user or ""):
+        domain = user.rsplit("@", 1)[1].strip().lower()
+        preset = _SMTP_DOMAIN_PRESETS.get(domain)
+        if preset:
+            eff_host, inferred_port = preset
+    if (port_raw or "").strip():
+        try:
+            eff_port = int(str(port_raw).strip())
+        except ValueError:
+            eff_port = inferred_port
+    else:
+        eff_port = inferred_port
+    return eff_host, eff_port
 
 
 def _post_json(url: str, payload: Dict[str, Any], timeout: int = 12) -> str:
@@ -200,7 +242,7 @@ def send_notifications(articles: List[Dict[str, Any]], fx: Dict[str, Any], statu
         channels.append(("企业微信", lambda: _send_wecom(os.environ["WECOM_WEBHOOK"], title, items, site_url)))
     if os.environ.get("TELEGRAM_BOT_TOKEN") and os.environ.get("TELEGRAM_CHAT_ID"):
         channels.append(("Telegram", lambda: _send_telegram(os.environ["TELEGRAM_BOT_TOKEN"], os.environ["TELEGRAM_CHAT_ID"], title, items, site_url, fx_text)))
-    if os.environ.get("SMTP_HOST") and os.environ.get("MAIL_TO"):
+    if os.environ.get("SINGLE_COUNTRY_EMAIL") == "1" and os.environ.get("SMTP_HOST") and os.environ.get("MAIL_TO"):
         channels.append(("邮件", lambda: _send_email(title, items, site_url, fx_text)))
 
     results = []
@@ -213,3 +255,205 @@ def send_notifications(articles: List[Dict[str, Any]], fx: Dict[str, Any], statu
         except Exception as e:
             results.append(f"{name}: 发送失败 {type(e).__name__}: {str(e)[:120]}")
     return results
+
+
+def build_asean_combined_email_message(
+    *,
+    pdf_path: Path,
+    manifest: Optional[Dict[str, Any]],
+    sender_user: str,
+    recipients: List[str],
+    site_url: str = "",
+) -> EmailMessage:
+    """构建东盟 11 国合集 PDF（一国一页，共 11 页）邮件对象（兼容 QQ / 163 / 企业邮编码规范）。"""
+    manifest = manifest or {}
+    issue_date = str(manifest.get("issue_date") or datetime.now(TZ_CN).strftime("%Y-%m-%d"))
+    total_curated = int(manifest.get("total_curated") or 0)
+    total_high = int(manifest.get("total_high_shocks") or 0)
+    countries_map = manifest.get("countries") or {}
+
+    base_url = (site_url or "").strip()
+    if base_url and not base_url.endswith("/"):
+        base_url += "/"
+    asean_url = f"{base_url}asean/index.html" if base_url else ""
+    combined_pdf_url = f"{base_url}asean/asean_11_countries_latest.pdf" if base_url else ""
+
+    pdf_bytes = Path(pdf_path).read_bytes()
+    pdf_size_mb = len(pdf_bytes) / (1024 * 1024)
+    attach_name = f"东盟11国国别动态合集_{issue_date}.pdf"
+    subject = f"东盟11国国别动态每日简报（{issue_date}）｜11国合集PDF（一国一页·共{len(ASEAN_COUNTRIES)}页）"
+
+    plain_lines = [
+        f"东盟 11 国国别动态每日简报（{issue_date}）",
+        f"今日 11 国共精选 {total_curated} 条动态（高冲击 {total_high} 条），随信附上 11 页合集 PDF（一国一页，越南排第 1 页，约 {pdf_size_mb:.2f} MB）。",
+        "",
+    ]
+    table_rows: List[str] = []
+    for idx, c in enumerate(ASEAN_COUNTRIES, 1):
+        info = countries_map.get(c["code"]) or {}
+        cnt = int(info.get("curated_count") or 0)
+        high = int(info.get("high_shocks") or 0)
+        fx_top = info.get("flagship_fx") or {}
+        fx_str = f"{fx_top.get('pair', '')} {fx_top.get('sell_fmt', '')}".strip() or c["currency"]
+        headline = str(info.get("top_headline") or "今日暂无新增入选动态")
+        plain_lines.append(f"P{idx:02d} {c['flag']} {c['name_zh']}（{cnt}条/高冲击{high} | {fx_str}）：{headline}")
+        shock_cell = (
+            f'<span style="color:#9E1B32;font-weight:700">◆{high}</span>'
+            if high
+            else '<span style="color:#94A3B8">0</span>'
+        )
+        bg = "#FFFFFF" if idx % 2 == 1 else "#F8FAFC"
+        table_rows.append(
+            f'<tr style="background:{bg}">'
+            f'<td style="padding:7px 8px;border-bottom:1px solid #E2E8F0;color:#64748B;font-variant-numeric:tabular-nums">P{idx:02d}</td>'
+            f'<td style="padding:7px 8px;border-bottom:1px solid #E2E8F0;font-weight:700;color:#0F172A;white-space:nowrap">{c["flag"]} {html.escape(c["name_zh"])}</td>'
+            f'<td style="padding:7px 8px;border-bottom:1px solid #E2E8F0;text-align:center;font-variant-numeric:tabular-nums">{cnt}</td>'
+            f'<td style="padding:7px 8px;border-bottom:1px solid #E2E8F0;text-align:center;font-variant-numeric:tabular-nums">{shock_cell}</td>'
+            f'<td style="padding:7px 8px;border-bottom:1px solid #E2E8F0;color:#334155;white-space:nowrap;font-variant-numeric:tabular-nums;font-size:12px">{html.escape(fx_str)}</td>'
+            f'<td style="padding:7px 8px;border-bottom:1px solid #E2E8F0;color:#334155;font-size:12.5px">{html.escape(headline[:56])}</td>'
+            "</tr>"
+        )
+
+    if base_url:
+        plain_lines.extend(["", f"在线 11 国合集 PDF：{combined_pdf_url}", f"东盟 11 国总览页：{asean_url}", f"越南简报主站：{base_url}"])
+
+    links_html = ""
+    if base_url:
+        links_html = (
+            '<div style="margin-top:16px;padding:12px 14px;background:#F3F5F9;border-radius:6px;font-size:13px">'
+            f'<a href="{html.escape(combined_pdf_url)}" style="display:inline-block;margin-right:14px;color:#9E1B32;font-weight:700;text-decoration:none">📑 在线打开 11 国合集 PDF ↗</a>'
+            f'<a href="{html.escape(asean_url)}" style="display:inline-block;margin-right:14px;color:#0F223D;font-weight:600;text-decoration:none">🌏 东盟 11 国全景总览 ↗</a>'
+            f'<a href="{html.escape(base_url)}" style="display:inline-block;color:#0F223D;font-weight:600;text-decoration:none">🇻🇳 越南简报主站 ↗</a>'
+            "</div>"
+        )
+
+    html_body = f"""<!DOCTYPE html>
+<html lang="zh-CN">
+<body style="margin:0;padding:16px;background:#F8FAFC;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif;color:#0F172A">
+  <div style="max-width:740px;margin:0 auto;background:#FFFFFF;border:1px solid #DCE2EC;border-radius:8px;overflow:hidden">
+    <div style="background:#0F223D;color:#FFFFFF;padding:18px 22px;border-bottom:3px solid #9E1B32">
+      <div style="font-size:11px;letter-spacing:0.14em;color:#DFB878;font-weight:700">ASEAN-11 DAILY BRIEFING · MORNING &amp; EVENING DIGEST</div>
+      <h2 style="margin:6px 0 4px;font-size:20px;line-height:1.3">东盟 11 国国别动态每日简报（{html.escape(issue_date)}）</h2>
+      <div style="font-size:12.5px;color:#CBD5E1">覆盖政治、经济、文化、社会、生态、对外外交与军事七大维度 · 随信附带严格 11 页合集 PDF（一国一页，约 {pdf_size_mb:.2f} MB）</div>
+    </div>
+    <div style="padding:18px 22px">
+      <div style="margin-bottom:14px;font-size:13.5px;color:#334155">
+        今日 11 国共精选 <strong style="color:#0F223D">{total_curated}</strong> 条动态，其中高冲击事件 <strong style="color:#9E1B32">{total_high}</strong> 条。点击附件 PDF 内任意新闻标题可直达网站免翻墙阅读中文全文。
+      </div>
+      <table style="width:100%;border-collapse:collapse;font-size:13px;border:1px solid #E2E8F0">
+        <thead>
+          <tr style="background:#EEF2F7;color:#0F223D;text-align:left">
+            <th style="padding:8px;border-bottom:1px solid #CBD5E1">页码</th>
+            <th style="padding:8px;border-bottom:1px solid #CBD5E1">国家</th>
+            <th style="padding:8px;border-bottom:1px solid #CBD5E1;text-align:center">条数</th>
+            <th style="padding:8px;border-bottom:1px solid #CBD5E1;text-align:center">高冲击</th>
+            <th style="padding:8px;border-bottom:1px solid #CBD5E1">代表汇率</th>
+            <th style="padding:8px;border-bottom:1px solid #CBD5E1">头版要闻</th>
+          </tr>
+        </thead>
+        <tbody>
+          {"".join(table_rows)}
+        </tbody>
+      </table>
+      {links_html}
+      <p style="margin:14px 0 0;font-size:11.5px;color:#64748B">本邮件由东盟 11 国国别动态自动简报系统每日 18:00 自动发送 · 仅供内部研究参考。</p>
+    </div>
+  </div>
+</body>
+</html>"""
+
+    msg = EmailMessage()
+    msg["Subject"] = subject
+    # 使用标准 Address 对象：发往 SMTP 线上自动编码为未加引号的 RFC-2047 ASCII 显示名 + 精确授权账号地址，兼容 QQ/163 SMTP
+    msg["From"] = Address("东盟11国每日简报", addr_spec=sender_user)
+    msg["To"] = ", ".join(recipients)
+    msg.set_content("\n".join(plain_lines), subtype="plain", charset="utf-8")
+    msg.add_alternative(html_body, subtype="html", charset="utf-8")
+    msg.add_attachment(
+        pdf_bytes,
+        maintype="application",
+        subtype="pdf",
+        filename=attach_name,
+    )
+    return msg
+
+
+def send_asean_combined_email(
+    *,
+    pdf_path: Path,
+    manifest: Optional[Dict[str, Any]] = None,
+    site_url: str = "",
+) -> Dict[str, Any]:
+    """通过国内/通用 SMTP 发送东盟 11 国合集 PDF 附件邮件。未配置凭证时安全跳过。"""
+    load_dotenv(PROJECT_ROOT / ".env")
+    user = os.environ.get("SMTP_USER", "").strip()
+    password = os.environ.get("SMTP_PASS", "").strip()
+    to_list = [x.strip() for x in os.environ.get("MAIL_TO", "").split(",") if x.strip()]
+    host_raw = os.environ.get("SMTP_HOST", "").strip()
+    port_raw = os.environ.get("SMTP_PORT", "").strip()
+
+    if not (user and password and to_list):
+        return {
+            "status": "skipped",
+            "message": "未检测到完整的 SMTP_USER / SMTP_PASS / MAIL_TO 环境变量，已跳过邮件推送",
+        }
+
+    host, port = _resolve_smtp_endpoint(host_raw, port_raw, user)
+    if not host:
+        return {
+            "status": "failed",
+            "message": f"无法根据发件邮箱 {user} 自动识别 SMTP 服务器，请显式配置 SMTP_HOST（如 smtp.qq.com / smtp.163.com）",
+        }
+
+    pdf_file = Path(pdf_path)
+    if not pdf_file.is_file():
+        return {
+            "status": "failed",
+            "message": f"未找到 11 国合集 PDF 附件：{pdf_file}",
+        }
+
+    msg = build_asean_combined_email_message(
+        pdf_path=pdf_file,
+        manifest=manifest,
+        sender_user=user,
+        recipients=to_list,
+        site_url=site_url or os.environ.get("SITE_URL", "").strip(),
+    )
+
+    try:
+        ctx = ssl.create_default_context()
+        if port == 465:
+            server = smtplib.SMTP_SSL(host, port, context=ctx, timeout=45)
+        else:
+            server = smtplib.SMTP(host, port, timeout=45)
+            server.ehlo()
+            server.starttls(context=ctx)
+            server.ehlo()
+        try:
+            server.login(user, password)
+            server.send_message(msg, from_addr=user, to_addrs=to_list)
+        finally:
+            try:
+                server.quit()
+            except smtplib.SMTPException:
+                # QQ 邮箱 SMTP 在 DATA 返回 250 OK 后偶尔会主动断开连接导致 QUIT 抛错，忽略即可
+                pass
+        size_kb = pdf_file.stat().st_size // 1024
+        return {
+            "status": "sent",
+            "host": host,
+            "port": port,
+            "recipients": to_list,
+            "pdf_kb": size_kb,
+            "message": f"已通过 {host}:{port} 发送至 {', '.join(to_list)}（附件 {size_kb} KB）",
+        }
+    except smtplib.SMTPAuthenticationError as e:
+        return {
+            "status": "failed",
+            "message": f"SMTP 认证失败（{host}:{port}）：请确认 SMTP_PASS 填写的是邮箱「SMTP 授权码」而非登录密码（{e}）",
+        }
+    except Exception as e:
+        return {
+            "status": "failed",
+            "message": f"SMTP 发送失败（{host}:{port}）{type(e).__name__}: {str(e)[:200]}",
+        }

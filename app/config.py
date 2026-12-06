@@ -616,6 +616,37 @@ def get_prompt_scope_hints() -> str:
     return COUNTRY_PROMPT_CONTEXT.get("prompt_scope_hints") or _VIETNAM_PROMPT_HINTS
 
 
+def get_country_site_meta(country_code: str) -> Dict[str, Any]:
+    """只读读取指定东盟国家的站点元数据（不修改全局 COUNTRY_CONFIG 状态）。"""
+    code = (country_code or "vn").strip().lower()
+    if code not in ASEAN_COUNTRY_MAP:
+        raise ValueError(f"不支持的东盟国家代码: {country_code!r}")
+    reg = ASEAN_COUNTRY_MAP[code]
+    raw_settings = load_settings(get_country_paths(code)["settings"])
+    site = raw_settings.get("site", {})
+    currency = str(site.get("currency") or reg["currency"]).upper()
+    fx_quote_mode = str(site.get("fx_quote_mode") or reg.get("fx_quote_mode") or "per_base")
+    fx_source_label = str(site.get("fx_source_label") or ("Vietcombank" if code == "vn" else "OpenER 汇价"))
+    tz_offset = float(site.get("tz_offset", 7))
+    return {
+        "code": code,
+        "flag": str(site.get("flag") or reg["flag"]),
+        "name_zh": str(site.get("country_zh") or reg["name_zh"]),
+        "name_en": str(site.get("country_en") or reg["name_en"]),
+        "title": str(site.get("title") or f"{reg['name_zh']}国别动态每日简报"),
+        "title_en": str(site.get("title_en") or f"{reg['name_en'].upper()} DAILY BRIEFING"),
+        "subtitle": str(site.get("subtitle") or ""),
+        "currency": currency,
+        "fx_quote_mode": fx_quote_mode,
+        "fx_source_label": fx_source_label,
+        "tz_offset": tz_offset,
+        "output_subdir": reg["output_subdir"],
+        "db_rel": reg["db_rel"],
+        "update_time_label": str(site.get("update_time_label") or "每日 08:30 / 12:00 / 18:00 自动更新"),
+        "footer_note": str(site.get("footer_note") or "仅供内部研究参考 · 新闻内容与配图版权归原媒体所有"),
+    }
+
+
 def activate_country(country_code: str = "vn", settings_override: Optional[Path] = None) -> Dict[str, Any]:
     """切换当前激活的东盟国家，并原地更新所有配置容器。"""
     global ACTIVE_COUNTRY_CODE

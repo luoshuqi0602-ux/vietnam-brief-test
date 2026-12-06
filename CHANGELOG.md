@@ -1,5 +1,18 @@
 # 更新记录
 
+## v2.2.0（2026-12-06）
+
+新增**东盟 11 国每日合集 PDF（严格 11 页，一国一页）**、全站一键下载入口，以及**每日北京时间 18:00 自动邮箱附件推送**：
+
+- **严格 11 页多国合集 PDF（`output/asean/asean_11_countries_latest.pdf`）**：
+  - `pdf_exporter.py` 新增 `render_multipage_pdf_html`，按东盟 11 国顺序（第 1 页越南至第 11 页东帝汶）将 11 份国别简报整合为单一矢量 PDF，每页独立自适应缩放并严格锁定 1 页 A4，页脚标注 `1/11`–`11/11`，同时自动归档至 `output/asean/archive/YYYY-MM-DD_11countries.pdf`
+  - 全部 11 页共享单次 Chrome 字体子集，整份 11 页 PDF 体积轻巧（约 1–2 MB），便于微信、手机与国内邮箱秒开
+- **全站同步上线「11国合集PDF」下载入口**：
+  - 在东盟全景总览页顶栏、全部 11 国独立站顶栏与全站左侧国家导航栏底部统一提供「📑 11国合集PDF」一键下载按钮，同时保留各国单页 PDF 与东盟 1 页联合晨报
+- **每日 18:00 自动 SMTP 附件发信（适配国内邮箱）**：
+  - `notifier.py` 新增 `send_asean_combined_email`，自动识别 QQ / Foxmail / 163 / 126 / 腾讯企业邮 / 阿里邮 / Gmail / Outlook 等 SMTP 服务器与端口，规范 RFC-2047 中文发件名与附件文件名编码，并兼容 QQ 邮箱发信后的断连特性；同时关闭单国任务的逐国邮件，杜绝重复轰炸
+  - `.github/workflows/daily-brief.yml` 仅在每日北京时间 **18:00**（`cron: "0 10 * * *"`）的 `assemble-and-deploy` 阶段（且在 Pages 上线后）自动携带 11 页 PDF 附件发信，并新增 `workflow_dispatch` 的 `send_email` 与 `countries="none"` 快速测试发信模式
+
 ## v2.1.0（2026-12-05）
 
 将全站（东盟 11 国及总览）的分类架构升级为**标准 7 大国别动态分类体系**，并同步焕新站名、信源覆盖、过滤规则与投行晨报 PDF：

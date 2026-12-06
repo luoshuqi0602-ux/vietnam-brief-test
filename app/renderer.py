@@ -525,6 +525,7 @@ def render_country_sidebar_html(
         else:
             emerging_items.append(row)
 
+    asean_all_pdf_href = rel_site_href(from_dir, "asean", "asean_11_countries_latest.pdf")
     asean_pdf_href = rel_site_href(from_dir, "asean", "briefing_latest.pdf")
     asean_csv_href = rel_site_href(from_dir, "asean", "asean_events_dataset.csv")
 
@@ -548,7 +549,8 @@ def render_country_sidebar_html(
         + "".join(emerging_items)
         + '</nav>'
         '<div class="sb-foot">'
-        f'<a class="sb-foot-link" href="{html.escape(asean_pdf_href)}" download>📄 东盟联合晨报 PDF</a>'
+        f'<a class="sb-foot-link" href="{html.escape(asean_all_pdf_href)}" download="东盟11国国别动态合集.pdf">📑 11国合集 PDF (11页)</a>'
+        f'<a class="sb-foot-link" href="{html.escape(asean_pdf_href)}" download>📄 东盟联合晨报 (1页)</a>'
         f'<a class="sb-foot-link" href="{html.escape(asean_csv_href)}" download>📊 全东盟面板 CSV</a>'
         '</div>'
         '</aside>'
@@ -699,6 +701,16 @@ def render_html(
             f'<a class="util-btn util-btn-accent" href="{link_prefix}briefing_print.html" '
             f'target="_blank" rel="noopener noreferrer" title="打开单页 A4 打印版（可在浏览器另存为 PDF）">⬇ {pdf_label}</a>'
         )
+
+    combined_pdf_href = rel_site_href(eff_from_dir, "asean", "asean_11_countries_latest.pdf")
+    day_cn_str = dt_cn.strftime("%Y-%m-%d")
+    combined_pdf_btn_html = (
+        f'<a class="util-btn" href="{html.escape(combined_pdf_href)}" '
+        f'download="东盟11国国别动态合集_{day_cn_str}.pdf" '
+        f'title="下载东盟 11 国合集 PDF（一国一页，共 11 页，越南排第 1 页）">📑 11国合集PDF</a>'
+        if not snapshot_label
+        else ""
+    )
 
     cat_counts = {c: sum(1 for a in articles if a.get("category") == c) for c in CATEGORY_ORDER}
     tab_buttons = [f'<button class="sec-tab active" data-cat="all" type="button">全部 <span class="tab-cnt">{len(articles)}</span></button>']
@@ -2126,6 +2138,7 @@ def render_html(
       </div>
       <div class="util-actions">
         {pdf_btn_html}
+        {combined_pdf_btn_html}
         <a class="util-btn" href="{link_prefix}archive/index.html">往期存档</a>
         <button class="util-btn" id="copyMdBtn" type="button">复制简报</button>
         <button class="util-btn" id="downloadCsvBtn" type="button">导出底表 CSV</button>

@@ -40,12 +40,29 @@
 └── output/                  # 根目录越南站 + asean/ 总览站 + countries/<code>/ 其余 10 国独立站
 ```
 
+## 每日 18:00 邮箱自动推送（11 国合集 PDF 附件）
+
+系统每日北京时间 **18:00** 汇总全部 11 国简报后，自动将严格 11 页合集 PDF（`东盟11国国别动态合集_YYYY-MM-DD.pdf`，一国一页，越南排第 1 页）作为附件发送到指定邮箱。
+
+在 GitHub 仓库 **Settings → Secrets and variables → Actions** 中添加以下 Secrets 即可开启：
+
+| Secret 名称 | 说明 | 示例 |
+| :--- | :--- | :--- |
+| `SMTP_USER` | 发件邮箱账号 | `yourname@qq.com` 或 `yourname@163.com` |
+| `SMTP_PASS` | 邮箱 **SMTP 授权码**（非登录密码） | QQ/163 邮箱「设置 → POP3/SMTP」开启后生成的 16 位授权码 |
+| `MAIL_TO` | 收件邮箱（多个用英文逗号分隔） | `you@qq.com` |
+| `SMTP_HOST` | （可选）自定义企业邮箱 SMTP 地址 | QQ/163/126/Foxmail/Gmail/Outlook 自动识别，无需填写 |
+| `SMTP_PORT` | （可选）SMTP 端口，默认 `465`（SSL） | `465` 或 `587` |
+
+> 可随时在 GitHub Actions 手动运行工作流，填 `countries = none`、`send_email = true`，约 1 分钟内即可使用当日已生成的 11 页合集 PDF 发送一封测试邮件。
+
 ## 本机运行（开发调试用）
 
 ```bash
 python3 app/run.py --country vn                 # 仅运行越南
 python3 app/run.py --country id,sg,th --assemble # 运行指定多国并更新东盟总览
-python3 app/run.py --country all                # 一键运行东盟全部 11 国 + 总览页 + 联合 PDF
+python3 app/run.py --country all                # 一键运行东盟全部 11 国 + 总览页 + 11 页合集 PDF
+python3 app/assemble.py --email-only            # 使用本地 .env 测试发送 11 页合集 PDF 邮件
 python3 app/run.py --country vn --serve --open  # 启动本地网页服务（左侧可直接切换已生成的全部国家）
 python3 -m unittest discover -s tests -v        # 运行离线测试
 ```

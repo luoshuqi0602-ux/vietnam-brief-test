@@ -1,10 +1,10 @@
-"""单页 A4 投行宏观晨报 PDF 导出模块（纯标准库 + 系统 Chrome/Chromium Headless）。
+"""单页与多国合集 A4 投行宏观晨报 PDF 导出模块（纯标准库 + 系统 Chrome/Chromium Headless）。
 
 融合高盛 / 中金投行宏观晨报（Institutional Morning Research Note）视觉规范：
 - 顶部深海军蓝研报眉栏 + 酒红鎏金分割线 + 期号与在线交互终端入口
-- 4 张独立 KPI 指标卡（Vietcombank 核心汇率 + 本期实证脉冲与五维占比色条）
-- 左主研报栏（54.5%）+ 右冷灰分维栏（45.5%）非对称双栏：全部 1–24 条统一归入 5 维栏目色带、
-  保留完整中文摘要与衬线粗体标题/无衬线正文对比，前端同步自适应缩放严格保证 1 页输出，零第三方 pip 依赖。
+- 4 张独立 KPI 指标卡（各国核心汇率 + 本期实证脉冲与七维占比色条）
+- 左主研报栏（54.5%）+ 右冷灰分维栏（45.5%）非对称双栏：全部 1–24 条统一归入 7 维栏目色带、
+  保留完整中文摘要与衬线粗体标题/无衬线正文对比，前端按页独立自适应缩放，支持单页与东盟 11 国合集（一国一页，共 11 页），零第三方 pip 依赖。
 """
 
 from __future__ import annotations
@@ -173,7 +173,9 @@ def _render_badges(article: Dict[str, Any]) -> str:
 def _render_kpi_cards(
     items: List[Dict[str, Any]],
     fx: Optional[Dict[str, Any]],
+    country_cfg: Optional[Dict[str, Any]] = None,
 ) -> str:
+    cfg = country_cfg or COUNTRY_CONFIG
     n = len(items)
     high_cnt = sum(1 for a in items if a.get("shock_level") == "high")
     multi_cnt = sum(1 for a in items if int(a.get("source_count") or 1) > 1)
@@ -183,8 +185,8 @@ def _render_kpi_cards(
 
     cards: List[str] = []
     if fx and fx.get("items"):
-        default_ccy = str(fx.get("currency") or COUNTRY_CONFIG.get("currency") or "VND").upper()
-        fx_src = str(fx.get("source") or COUNTRY_CONFIG.get("fx_source_label") or "")
+        default_ccy = str(fx.get("currency") or cfg.get("currency") or "VND").upper()
+        fx_src = str(fx.get("source") or cfg.get("fx_source_label") or "")
         default_sub = "VCB 卖出" if fx_src == "Vietcombank" else (f"{fx_src} 参考" if fx_src else "参考汇价")
         for r in fx["items"]:
             if not r.get("sell"):
@@ -398,7 +400,7 @@ def _render_coverage_card(items: List[Dict[str, Any]]) -> str:
     )
 
 
-def render_onepage_pdf_html(
+def _render_sheet_html(
     articles: List[Dict[str, Any]],
     *,
     generated_at: datetime,
@@ -410,8 +412,14 @@ def render_onepage_pdf_html(
     title_en_override: str = "",
     subtitle_override: str = "",
     empty_country_label: str = "",
-) -> str:
-    """生成高盛 / 中金投行宏观晨报风格严格单页 A4 HTML（供 Headless Chrome 打印为 1 页 PDF）。"""
+    country_cfg: Optional[Dict[str, Any]] = None,
+    page_num: int = 1,
+    total_pages: int = 1,
+    badge_label: str = "每日国别简报",
+    single_page_ids: bool = False,
+) -> Tuple[str, str]:
+    """渲染单张 A4 投行晨报 `.sheet` 区块（供单页与 11 国多页合集共用）。"""
+    cfg = country_cfg or COUNTRY_CONFIG
     dt_cn = generated_at.astimezone(TZ_CN)
     weekday_cn = _WEEKDAYS_CN[dt_cn.weekday()]
     date_long_cn = f"{dt_cn.year}年{dt_cn.month}月{dt_cn.day}日 {weekday_cn}"
@@ -423,15 +431,21 @@ def render_onepage_pdf_html(
     items = list(articles or [])[:24]
     n = len(items)
 
-    kpi_html = _render_kpi_cards(items, fx)
-    country_zh = empty_country_label or COUNTRY_CONFIG.get("name_zh", "越南")
+    kpi_html = _render_kpi_cards(items, fx, country_cfg=cfg)
+    country_zh = empty_country_label or str(cfg.get("name_zh") or "越南")
+
+    grid_id = ' id="briefGrid"' if single_page_ids else ""
+    left_id = ' id="colLeft"' if single_page_ids else ""
+    right_id = ' id="colRight"' if single_page_ids else ""
+    sheet_id = ' id="sheetRoot"' if single_page_ids else ""
+    wrap_id = ' id="contentWrap"' if single_page_ids else ""
 
     if n == 0:
         density_cls = "tier-empty"
         content_html = (
             '<div class="empty-box">'
             '<div class="empty-kicker">STRICT SAME-DAY BRIEFING · 严格自然日模式</div>'
-            f"<p>今日暂无符合筛选条件的新增{html.escape(country_zh)}政经事件。</p>"
+            f"<p>今日暂无符合筛选条件的新增{html.escape(country_zh)}国别动态。</p>"
             '<p class="empty-sub">系统仅收录当日有效事件，不混入往日旧闻，可访问在线互动终端查阅往期存档。</p>'
             "</div>"
         )
@@ -485,9 +499,9 @@ def render_onepage_pdf_html(
             "</div>"
         )
         content_html = (
-            '<div class="ib-grid" id="briefGrid">'
-            f'<div class="col-main" id="colLeft">{main_head}{"".join(left_sections)}</div>'
-            f'<aside class="ib-sidebar" id="colRight">{sidebar_head}{"".join(right_sections)}{cov_html}</aside>'
+            f'<div class="ib-grid"{grid_id}>'
+            f'<div class="col-main"{left_id}>{main_head}{"".join(left_sections)}</div>'
+            f'<aside class="ib-sidebar"{right_id}>{sidebar_head}{"".join(right_sections)}{cov_html}</aside>'
             "</div>"
         )
 
@@ -502,21 +516,80 @@ def render_onepage_pdf_html(
         if norm_site
         else ""
     )
-    title_zh = html.escape(title_override or COUNTRY_CONFIG["title"])
-    raw_en = (title_en_override or COUNTRY_CONFIG.get("title_en") or "VIETNAM DAILY BRIEFING").strip()
+    title_zh = html.escape(title_override or str(cfg.get("title") or f"{country_zh}国别动态每日简报"))
+    raw_en = (title_en_override or str(cfg.get("title_en") or "VIETNAM DAILY BRIEFING")).strip()
     kicker_en = html.escape(re.sub(r"\s+BRIEF$", "", raw_en, flags=re.I))
     subtitle_zh = html.escape(
         subtitle_override
-        or COUNTRY_CONFIG.get("subtitle")
+        or str(cfg.get("subtitle") or "")
         or f"覆盖政治、经济、文化、社会、生态、对外外交与军事七大维度的{country_zh}每日动态"
     )
-    footer_note = html.escape(COUNTRY_CONFIG.get("footer_note") or "仅供内部研究参考")
+    footer_note = html.escape(str(cfg.get("footer_note") or "仅供内部研究参考"))
+    badge_html = html.escape(badge_label or "每日国别简报")
+
+    sheet_html = f"""  <div class="sheet {density_cls}"{sheet_id} data-page="{page_num}">
+    <header class="ib-banner">
+      <div>
+        <div class="bn-kicker">{kicker_en} · MORNING RESEARCH NOTE</div>
+        <h1 class="bn-title">{title_zh}</h1>
+        <p class="bn-sub">{subtitle_zh}</p>
+      </div>
+      <div class="bn-right">
+        <div class="bn-date">{date_long_cn} · {time_hm_cn} (UTC+8)</div>
+        <div class="bn-meta">
+          <span>ISSUE {html.escape(issue_code)}</span>
+          <span>·</span>
+          <span>{badge_html}</span>
+          {header_site_link}
+        </div>
+      </div>
+    </header>
+    <div class="ib-banner-accent"></div>
+
+    {kpi_html}
+
+    <main class="content-wrap"{wrap_id}>
+      {content_html}
+    </main>
+
+    <footer class="foot">
+      <div class="foot-left">点击标题可跳转网站免翻墙读中文全文 · {footer_note}</div>
+      <div class="foot-right">{footer_right_site}v{APP_VERSION} · {page_num}/{total_pages}</div>
+    </footer>
+  </div>"""
+    return sheet_html, title_zh
+
+
+def _render_pdf_document_html(*, doc_title: str, sheets_html: str, multi_page: bool = False) -> str:
+    """将一张或多张 `.sheet` 封装为完整打印 HTML（按页独立自适应缩放）。"""
+    if multi_page:
+        body_sizing_css = """      margin: 0;
+      padding: 0;
+      width: 210mm;
+      background: var(--paper);"""
+        sheet_break_css = """      break-after: page;
+      page-break-after: always;
+    }
+
+    .sheet:last-of-type {
+      break-after: avoid;
+      page-break-after: avoid;"""
+    else:
+        body_sizing_css = """      margin: 0;
+      padding: 0;
+      width: 210mm;
+      height: 296.5mm;
+      max-height: 296.5mm;
+      overflow: hidden;
+      background: var(--paper);"""
+        sheet_break_css = """      break-after: avoid;
+      page-break-after: avoid;"""
 
     return f"""<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
   <meta charset="UTF-8" />
-  <title>{title_zh} · {html.escape(day_str)} 投行宏观晨报</title>
+  <title>{doc_title}</title>
   <style>
     @page {{
       size: A4 portrait;
@@ -547,13 +620,7 @@ def render_onepage_pdf_html(
     * {{ box-sizing: border-box; }}
 
     html, body {{
-      margin: 0;
-      padding: 0;
-      width: 210mm;
-      height: 296.5mm;
-      max-height: 296.5mm;
-      overflow: hidden;
-      background: var(--paper);
+{body_sizing_css}
       color: var(--ink);
       font-family: var(--font-sans);
       -webkit-print-color-adjust: exact;
@@ -564,6 +631,7 @@ def render_onepage_pdf_html(
     a {{ color: inherit; text-decoration: none; }}
 
     .sheet {{
+      --fit: 1;
       width: 210mm;
       height: 296.5mm;
       max-height: 296.5mm;
@@ -572,8 +640,7 @@ def render_onepage_pdf_html(
       flex-direction: column;
       overflow: hidden;
       background: var(--paper);
-      break-after: avoid;
-      page-break-after: avoid;
+{sheet_break_css}
     }}
 
     /* ---- 1. 投行深海蓝研报顶栏 ---- */
@@ -1166,74 +1233,124 @@ def render_onepage_pdf_html(
   </style>
 </head>
 <body>
-  <div class="sheet {density_cls}" id="sheetRoot">
-    <header class="ib-banner">
-      <div>
-        <div class="bn-kicker">{kicker_en} · MORNING RESEARCH NOTE</div>
-        <h1 class="bn-title">{title_zh}</h1>
-        <p class="bn-sub">{subtitle_zh}</p>
-      </div>
-      <div class="bn-right">
-        <div class="bn-date">{date_long_cn} · {time_hm_cn} (UTC+8)</div>
-        <div class="bn-meta">
-          <span>ISSUE {html.escape(issue_code)}</span>
-          <span>·</span>
-          <span>每日国别简报</span>
-          {header_site_link}
-        </div>
-      </div>
-    </header>
-    <div class="ib-banner-accent"></div>
-
-    {kpi_html}
-
-    <main class="content-wrap" id="contentWrap">
-      {content_html}
-    </main>
-
-    <footer class="foot">
-      <div class="foot-left">点击标题可跳转网站免翻墙读中文全文 · {footer_note}</div>
-      <div class="foot-right">{footer_right_site}v{APP_VERSION} · 1/1</div>
-    </footer>
-  </div>
+{sheets_html}
 
   <script>
-    (function fitToOnePage() {{
-      var root = document.documentElement;
-      var sheet = document.getElementById("sheetRoot");
-      var wrap = document.getElementById("contentWrap");
-      var grid = document.getElementById("briefGrid");
-      if (!wrap || !grid) return;
-
-      function isOverflowing() {{
+    (function fitAllSheets() {{
+      function isOverflowing(wrap, grid, colL, colR) {{
         var avail = wrap.clientHeight;
         if (avail <= 0) return false;
         if (grid.scrollHeight > avail + 1) return true;
-        var colL = document.getElementById("colLeft");
-        var colR = document.getElementById("colRight");
         if (colL && colL.scrollHeight > avail + 1) return true;
         if (colR && colR.scrollHeight > avail + 1) return true;
         return false;
       }}
 
-      var scale = 1.0;
-      while (scale > 0.62 && isOverflowing()) {{
-        scale = Math.round((scale - 0.02) * 1000) / 1000;
-        root.style.setProperty("--fit", String(scale));
-      }}
-      if (isOverflowing() && sheet) {{
-        sheet.classList.add("tight-clamp");
-        while (scale > 0.56 && isOverflowing()) {{
+      var sheets = document.querySelectorAll(".sheet");
+      for (var i = 0; i < sheets.length; i++) {{
+        var sheet = sheets[i];
+        var wrap = sheet.querySelector(".content-wrap");
+        var grid = sheet.querySelector(".ib-grid");
+        if (!wrap || !grid) continue;
+        var colL = sheet.querySelector(".col-main");
+        var colR = sheet.querySelector(".ib-sidebar");
+
+        var scale = 1.0;
+        while (scale > 0.62 && isOverflowing(wrap, grid, colL, colR)) {{
           scale = Math.round((scale - 0.02) * 1000) / 1000;
-          root.style.setProperty("--fit", String(scale));
+          sheet.style.setProperty("--fit", String(scale));
         }}
+        if (isOverflowing(wrap, grid, colL, colR)) {{
+          sheet.classList.add("tight-clamp");
+          while (scale > 0.56 && isOverflowing(wrap, grid, colL, colR)) {{
+            scale = Math.round((scale - 0.02) * 1000) / 1000;
+            sheet.style.setProperty("--fit", String(scale));
+          }}
+        }}
+        sheet.setAttribute("data-fit-scale", String(scale));
       }}
-      if (sheet) sheet.setAttribute("data-fit-scale", String(scale));
     }})();
   </script>
 </body>
 </html>
 """
+
+
+def render_onepage_pdf_html(
+    articles: List[Dict[str, Any]],
+    *,
+    generated_at: datetime,
+    fx: Optional[Dict[str, Any]] = None,
+    site_url: str = "",
+    issue_date: str = "",
+    output_dir: Optional[Path] = None,
+    title_override: str = "",
+    title_en_override: str = "",
+    subtitle_override: str = "",
+    empty_country_label: str = "",
+) -> str:
+    """生成高盛 / 中金投行宏观晨报风格严格单页 A4 HTML（供 Headless Chrome 打印为 1 页 PDF）。"""
+    dt_cn = generated_at.astimezone(TZ_CN)
+    day_str = issue_date or dt_cn.strftime("%Y-%m-%d")
+    sheet_html, title_zh = _render_sheet_html(
+        articles,
+        generated_at=generated_at,
+        fx=fx,
+        site_url=site_url,
+        issue_date=day_str,
+        output_dir=output_dir,
+        title_override=title_override,
+        title_en_override=title_en_override,
+        subtitle_override=subtitle_override,
+        empty_country_label=empty_country_label,
+        page_num=1,
+        total_pages=1,
+        badge_label="每日国别简报",
+        single_page_ids=True,
+    )
+    return _render_pdf_document_html(
+        doc_title=f"{title_zh} · {html.escape(day_str)} 投行宏观晨报",
+        sheets_html=sheet_html,
+        multi_page=False,
+    )
+
+
+def render_multipage_pdf_html(
+    pages: List[Dict[str, Any]],
+    *,
+    generated_at: datetime,
+    issue_date: str = "",
+    doc_title: str = "东盟 11 国国别动态每日合集",
+) -> str:
+    """生成多国合集 A4 打印 HTML（一国一页，每页独立自适应缩放，供 Chrome 导出严格 N 页 PDF）。"""
+    dt_cn = generated_at.astimezone(TZ_CN)
+    day_str = issue_date or dt_cn.strftime("%Y-%m-%d")
+    total = len(pages)
+    sheet_parts: List[str] = []
+    for idx, spec in enumerate(pages, 1):
+        sheet_html, _ = _render_sheet_html(
+            spec.get("articles") or [],
+            generated_at=spec.get("generated_at") or generated_at,
+            fx=spec.get("fx"),
+            site_url=str(spec.get("site_url") or ""),
+            issue_date=str(spec.get("issue_date") or day_str),
+            output_dir=spec.get("output_dir"),
+            title_override=str(spec.get("title_override") or ""),
+            title_en_override=str(spec.get("title_en_override") or ""),
+            subtitle_override=str(spec.get("subtitle_override") or ""),
+            empty_country_label=str(spec.get("empty_country_label") or ""),
+            country_cfg=spec.get("country_cfg"),
+            page_num=idx,
+            total_pages=total,
+            badge_label=str(spec.get("badge_label") or f"东盟{total}国合集 · {idx}/{total}"),
+            single_page_ids=False,
+        )
+        sheet_parts.append(sheet_html)
+    return _render_pdf_document_html(
+        doc_title=f"{html.escape(doc_title)} · {html.escape(day_str)}",
+        sheets_html="\n".join(sheet_parts),
+        multi_page=True,
+    )
 
 
 def find_browser_binary() -> Optional[str]:
@@ -1276,8 +1393,13 @@ def count_pdf_pages(pdf_bytes: bytes) -> int:
     return int(m.group(1)) if m else 0
 
 
-def export_html_to_pdf(html_path: Path, pdf_path: Path, timeout: int = 35) -> bool:
-    """使用系统 Chrome/Chromium Headless 将单页 HTML 渲染为 PDF。成功返回 True，不可用时安全返回 False。"""
+def export_html_to_pdf(
+    html_path: Path,
+    pdf_path: Path,
+    timeout: int = 45,
+    expected_pages: Optional[int] = None,
+) -> bool:
+    """使用系统 Chrome/Chromium Headless 将单页或多页 HTML 渲染为 PDF。成功返回 True，不可用时安全返回 False。"""
     binary = find_browser_binary()
     if not binary:
         return False
@@ -1287,6 +1409,7 @@ def export_html_to_pdf(html_path: Path, pdf_path: Path, timeout: int = 35) -> bo
     if not src.exists():
         return False
     dst.parent.mkdir(parents=True, exist_ok=True)
+    vbudget = 3000 if (expected_pages and expected_pages > 1) else 2000
 
     for headless_flag in ("--headless=new", "--headless"):
         with tempfile.TemporaryDirectory(prefix="vb_pdf_") as tmp_dir:
@@ -1304,7 +1427,7 @@ def export_html_to_pdf(html_path: Path, pdf_path: Path, timeout: int = 35) -> bo
                 f"--user-data-dir={profile_dir}",
                 "--no-pdf-header-footer",
                 "--run-all-compositor-stages-before-draw",
-                "--virtual-time-budget=2000",
+                f"--virtual-time-budget={vbudget}",
                 f"--print-to-pdf={tmp_pdf}",
                 src.as_uri(),
             ]
@@ -1322,6 +1445,8 @@ def export_html_to_pdf(html_path: Path, pdf_path: Path, timeout: int = 35) -> bo
             if tmp_pdf.exists():
                 data = tmp_pdf.read_bytes()
                 if len(data) > 2000 and data.startswith(b"%PDF"):
+                    if expected_pages is not None and count_pdf_pages(data) != expected_pages:
+                        continue
                     dst.write_bytes(data)
                     return True
     return False

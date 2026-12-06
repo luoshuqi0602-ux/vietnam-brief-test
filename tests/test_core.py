@@ -627,6 +627,8 @@ class MultiCountryAseanTests(unittest.TestCase):
                 self.assertIn("countrySidebar", page_html)
                 self.assertIn("东盟全景总览", page_html)
                 self.assertIn("东帝汶", page_html)
+                self.assertIn("asean_11_countries_latest.pdf", page_html)
+                self.assertIn("11国合集PDF", page_html)
                 self.assertIn(f"{fx_code}/{ccy}", page_html)
 
             res = assemble.assemble_asean(base, site_url="https://ex.github.io/asean/", skip_pdf=True)
@@ -637,10 +639,139 @@ class MultiCountryAseanTests(unittest.TestCase):
             self.assertIn("东盟 11 国国别动态总览", overview_html)
             self.assertIn("countrySidebar", overview_html)
             self.assertIn("东帝汶议会审议", overview_html)
+            self.assertIn("11国合集", overview_html)
+            combined_print = (base / "output" / "asean" / "asean_11_countries_print.html").read_text(encoding="utf-8")
+            self.assertEqual(combined_print.count('class="sheet '), 11)
+            self.assertIn(" · 1/11<", combined_print)
+            self.assertIn(" · 11/11<", combined_print)
             panel_csv = res["panel_csv"].read_text(encoding="utf-8-sig")
             self.assertIn("country_code,country_zh,country_en,event_date", panel_csv.splitlines()[0])
             self.assertIn("ID,印尼,Indonesia", panel_csv)
             self.assertIn("TL,东帝汶,Timor-Leste", panel_csv)
+
+    def test_export_real_11_country_combined_pdf_is_strictly_11_pages(self):
+        if not pdf_exporter.find_browser_binary():
+            self.skipTest("当前环境未安装 Chrome/Chromium，跳过 11 页合集 PDF 导出验证")
+        now = datetime(2026, 12, 6, 10, 0, 0, tzinfo=timezone.utc)
+        sample_helper = PdfExporterTests()
+        counts_by_idx = [24, 16, 12, 8, 24, 10, 6, 4, 8, 0, 5]
+        pages = []
+        for idx, c in enumerate(config.ASEAN_COUNTRIES):
+            meta = config.get_country_site_meta(c["code"])
+            cnt = counts_by_idx[idx]
+            arts = sample_helper._sample_articles(cnt) if cnt else []
+            fx_code = "EUR" if meta["currency"] == "USD" else "USD"
+            pages.append(
+                {
+                    "code": c["code"],
+                    "articles": arts,
+                    "fx": {
+                        "currency": meta["currency"],
+                        "source": meta["fx_source_label"],
+                        "items": [{"code": fx_code, "sell": 25000.0 if idx == 0 else 10.5, "chg_pct": -0.15}],
+                    },
+                    "site_url": f"https://ex.github.io/vb/{c['output_subdir']}/" if c["output_subdir"] else "https://ex.github.io/vb/",
+                    "issue_date": "2026-12-06",
+                    "country_cfg": meta,
+                    "empty_country_label": c["name_zh"],
+                    "badge_label": f"东盟11国合集 · {idx + 1}/11",
+                }
+            )
+        html_doc = pdf_exporter.render_multipage_pdf_html(pages, generated_at=now, issue_date="2026-12-06")
+        self.assertNotIn("{{", html_doc)
+        self.assertNotIn("}}", html_doc)
+        self.assertEqual(html_doc.count('class="sheet '), 11)
+        self.assertIn("越南国别动态每日简报", html_doc)
+        self.assertIn("东帝汶国别动态每日简报", html_doc)
+        self.assertIn(" · 1/11<", html_doc)
+        self.assertIn(" · 11/11<", html_doc)
+
+        with tempfile.TemporaryDirectory() as tmp:
+            html_file = Path(tmp) / "asean11.html"
+            pdf_file = Path(tmp) / "asean11.pdf"
+            html_file.write_text(html_doc, encoding="utf-8")
+            ok = pdf_exporter.export_html_to_pdf(html_file, pdf_file, timeout=60, expected_pages=11)
+            self.assertTrue(ok, "Chrome Headless 应成功导出严格 11 页东盟合集 PDF")
+            data = pdf_file.read_bytes()
+            self.assertEqual(pdf_exporter.count_pdf_pages(data), 11, "11 国合集 PDF 必须严格等于 11 页（一国一页）")
+
+
+class CombinedEmailNotifierTests(unittest.TestCase):
+    def test_resolve_smtp_endpoint_auto_inference(self):
+        import notifier
+
+        self.assertEqual(notifier._resolve_smtp_endpoint("", "", "alice@qq.com"), ("smtp.qq.com", 465))
+        self.assertEqual(notifier._resolve_smtp_endpoint("", "", "bob@foxmail.com"), ("smtp.qq.com", 465))
+        self.assertEqual(notifier._resolve_smtp_endpoint("", "", "carol@163.com"), ("smtp.163.com", 465))
+        self.assertEqual(notifier._resolve_smtp_endpoint("", "", "dave@outlook.com"), ("smtp.office365.com", 587))
+        self.assertEqual(notifier._resolve_smtp_endpoint("smtp.custom.cn", "587", "x@custom.cn"), ("smtp.custom.cn", 587))
+
+    def test_build_and_send_combined_email_with_pdf_attachment(self):
+        import os
+        import smtplib
+        import notifier
+
+        manifest = {
+            "issue_date": "2026-12-06",
+            "total_curated": 188,
+            "total_high_shocks": 14,
+            "countries": {
+                "vn": {
+                    "curated_count": 24,
+                    "high_shocks": 3,
+                    "top_headline": "越南央行维持信贷增长配额并引导房贷利率下行",
+                    "flagship_fx": {"pair": "USD/VND", "sell_fmt": "26,280.00"},
+                }
+            },
+        }
+        with tempfile.TemporaryDirectory() as tmp:
+            pdf_file = Path(tmp) / "asean_11_countries_latest.pdf"
+            pdf_file.write_bytes(b"%PDF-1.4\n%fake-11-page-pdf\n%%EOF\n")
+
+            msg = notifier.build_asean_combined_email_message(
+                pdf_path=pdf_file,
+                manifest=manifest,
+                sender_user="sender@qq.com",
+                recipients=["dest@163.com"],
+                site_url="https://ex.github.io/vb/",
+            )
+            self.assertIn("2026-12-06", msg["Subject"])
+            self.assertIn("11页", msg["Subject"])
+            self.assertIn("sender@qq.com", msg["From"])
+            wire_from = next(ln for ln in msg.as_string().splitlines() if ln.startswith("From:"))
+            self.assertTrue(wire_from.isascii(), f"SMTP 传输层 From 头必须纯 ASCII RFC-2047：{wire_from}")
+            self.assertIn("<sender@qq.com>", wire_from)
+            self.assertIn("=?utf-8?", wire_from.lower())
+            atts = list(msg.iter_attachments())
+            self.assertEqual(len(atts), 1)
+            self.assertEqual(atts[0].get_content_type(), "application/pdf")
+            self.assertEqual(atts[0].get_filename(), "东盟11国国别动态合集_2026-12-06.pdf")
+            self.assertTrue(atts[0].get_payload(decode=True).startswith(b"%PDF-1.4"))
+
+            # 未配置环境变量时应安全跳过
+            with mock.patch.dict(os.environ, {"SMTP_USER": "", "SMTP_PASS": "", "MAIL_TO": ""}, clear=False):
+                skipped = notifier.send_asean_combined_email(pdf_path=pdf_file, manifest=manifest)
+                self.assertEqual(skipped["status"], "skipped")
+
+            # Mock SMTP_SSL 发送，并验证兼容 QQ 邮箱 quit() 偶发断连
+            fake_srv = mock.MagicMock()
+            fake_srv.quit.side_effect = smtplib.SMTPServerDisconnected("bye")
+            env = {
+                "SMTP_HOST": "",
+                "SMTP_PORT": "",
+                "SMTP_USER": "sender@qq.com",
+                "SMTP_PASS": "authcode16chars",
+                "MAIL_TO": "dest@163.com",
+                "SITE_URL": "https://ex.github.io/vb/",
+            }
+            with mock.patch.dict(os.environ, env, clear=False), mock.patch.object(smtplib, "SMTP_SSL", return_value=fake_srv) as m_ssl:
+                res = notifier.send_asean_combined_email(pdf_path=pdf_file, manifest=manifest)
+                self.assertEqual(res["status"], "sent")
+                m_ssl.assert_called_once()
+                self.assertEqual(m_ssl.call_args[0][0], "smtp.qq.com")
+                self.assertEqual(m_ssl.call_args[0][1], 465)
+                fake_srv.login.assert_called_once_with("sender@qq.com", "authcode16chars")
+                fake_srv.send_message.assert_called_once()
 
 
 if __name__ == "__main__":

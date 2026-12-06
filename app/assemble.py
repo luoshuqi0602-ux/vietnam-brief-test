@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """东盟 11 国总览汇编模块：汇总各国运行成果，产出
-1) output/countries_manifest.json          —— 全站左侧导航实时元数据（11 国今日条数、高冲击数、汇率、状态）
-2) output/asean/index.html                 —— 东盟 11 国全景总览页（11 国矩阵卡 + 跨国高冲击要闻流 + 站内精读窗）
-3) output/asean/briefing_latest.pdf        —— 东盟 11 国联合投行宏观晨报（严格单页 A4 PDF）
-4) output/asean/asean_events_dataset.csv   —— 全东盟 11 国合并跨国实证面板 CSV（Stata / Python / Excel 即用）
-5) output/asean/asean_fx_rates.csv         —— 全东盟 11 国合并日度汇率面板 CSV
+1) output/countries_manifest.json                  —— 全站左侧导航实时元数据（11 国今日条数、高冲击数、汇率、状态）
+2) output/asean/index.html                         —— 东盟 11 国全景总览页（11 国矩阵卡 + 跨国高冲击要闻流 + 站内精读窗）
+3) output/asean/asean_11_countries_latest.pdf      —— 东盟 11 国国别动态合集 PDF（严格 11 页，一国一页，越南排第 1 页）
+4) output/asean/briefing_latest.pdf                —— 东盟 11 国联合投行宏观晨报（严格单页 A4 PDF）
+5) output/asean/asean_events_dataset.csv           —— 全东盟 11 国合并跨国实证面板 CSV（Stata / Python / Excel 即用）
+6) output/asean/asean_fx_rates.csv                 —— 全东盟 11 国合并日度汇率面板 CSV
 """
 
 from __future__ import annotations
@@ -32,10 +33,11 @@ from config import (
     CATEGORY_ORDER,
     PROJECT_ROOT,
     get_country_paths,
+    get_country_site_meta,
     rel_site_href,
 )
 from indicators import format_fx_value
-from pdf_exporter import export_html_to_pdf, render_onepage_pdf_html
+from pdf_exporter import export_html_to_pdf, render_multipage_pdf_html, render_onepage_pdf_html
 from renderer import (
     APP_VERSION,
     SIDEBAR_CSS,
@@ -261,6 +263,7 @@ def render_asean_overview_html(
     total_panel_events: int,
     generated_at: datetime,
     pdf_ok: bool,
+    combined_pdf_ok: bool = False,
 ) -> str:
     """渲染东盟 11 国全景总览页 output/asean/index.html（共用左侧国家切换栏 + 11 国矩阵卡 + 跨国筛选流 + 精读窗）。"""
     dt_cn = generated_at.astimezone(TZ_CN)
@@ -367,10 +370,17 @@ def render_asean_overview_html(
     for cat in CATEGORY_ORDER:
         cat_tabs.append(f'<button class="sec-tab" data-cat="{cat}" type="button">{html.escape(CATEGORIES[cat]["label"])}</button>')
 
+    combined_pdf_btn_html = (
+        f'<a class="util-btn util-btn-accent" href="asean_11_countries_latest.pdf" '
+        f'download="东盟11国国别动态合集_{day}.pdf" '
+        f'title="下载东盟 11 国合集 PDF（一国一页，共 11 页，越南排第 1 页）">📑 11国合集PDF (11页)</a>'
+        if combined_pdf_ok
+        else '<a class="util-btn util-btn-accent" href="asean_11_countries_print.html" target="_blank" rel="noopener noreferrer">📑 11国合集打印版</a>'
+    )
     pdf_btn_html = (
-        f'<a class="util-btn util-btn-accent" href="briefing_latest.pdf" download="东盟11国政经晨报_{day}.pdf">⬇ 东盟联合晨报 PDF</a>'
+        f'<a class="util-btn" href="briefing_latest.pdf" download="东盟11国联合晨报_{day}.pdf">⬇ 联合晨报 (1页)</a>'
         if pdf_ok
-        else '<a class="util-btn util-btn-accent" href="briefing_print.html" target="_blank" rel="noopener noreferrer">⬇ 东盟联合打印版</a>'
+        else '<a class="util-btn" href="briefing_print.html" target="_blank" rel="noopener noreferrer">⬇ 联合打印版</a>'
     )
 
     articles_json = json.dumps(all_today_articles, ensure_ascii=False).replace("</", "<\\/")
@@ -382,7 +392,7 @@ def render_asean_overview_html(
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#FBF8F3" />
-  <title>东盟 11 国金融实证政经总览 · ASEAN-11 EMPIRICAL FINANCE</title>
+  <title>东盟 11 国国别动态总览 · ASEAN-11 DAILY BRIEFING</title>
   <script>
     (function () {{
       try {{
@@ -576,6 +586,7 @@ def render_asean_overview_html(
           <span>更新于 {time_hm_cn} (UTC+8)</span>
         </div>
         <div class="util-actions">
+          {combined_pdf_btn_html}
           {pdf_btn_html}
           <a class="util-btn" href="asean_events_dataset.csv" download="asean11_empirical_events_{dt_cn.strftime('%Y%m%d')}.csv">📊 全东盟面板 CSV</a>
           <a class="util-btn" href="asean_fx_rates.csv" download="asean11_fx_rates_{dt_cn.strftime('%Y%m%d')}.csv">💱 11国汇率 CSV</a>
@@ -795,11 +806,12 @@ def assemble_asean(
 
     manifest_countries: Dict[str, Any] = {}
     per_country_articles: Dict[str, List[Dict[str, Any]]] = {}
+    country_pages: List[Dict[str, Any]] = []
     all_today_articles: List[Dict[str, Any]] = []
     total_curated = 0
     total_high = 0
 
-    for c in ASEAN_COUNTRIES:
+    for idx_c, c in enumerate(ASEAN_COUNTRIES, 1):
         code = c["code"]
         c_out = get_country_paths(code, base_dir)["output"]
         news_data = _read_json_safe(c_out / "news.json")
@@ -835,6 +847,22 @@ def assemble_asean(
 
         country_href = rel_site_href("asean", c["output_subdir"], "index.html")
         country_site_url = f"{eff_site_url}{c['output_subdir']}/" if (eff_site_url and c["output_subdir"]) else eff_site_url
+        base_meta = get_country_site_meta(code)
+        saved_country = news_data.get("country") if isinstance(news_data.get("country"), dict) else {}
+        merged_cfg = {**base_meta, **{k: v for k, v in saved_country.items() if v not in (None, "")}}
+        country_pages.append(
+            {
+                "code": code,
+                "articles": arts,
+                "fx": fx or None,
+                "site_url": country_site_url,
+                "issue_date": day,
+                "output_dir": c_out,
+                "country_cfg": merged_cfg,
+                "empty_country_label": c["name_zh"],
+                "badge_label": f"东盟11国合集 · {idx_c}/{len(ASEAN_COUNTRIES)}",
+            }
+        )
         enriched_arts: List[Dict[str, Any]] = []
         for a in arts:
             item = {
@@ -876,25 +904,37 @@ def assemble_asean(
         reverse=True,
     )
 
-    # 1. 写入全站 manifest（供 11 国页面左侧边栏实时拉取角标）
-    manifest = {
-        "generated_at": dt_cn.isoformat(),
-        "issue_date": day,
-        "total_countries": len(ASEAN_COUNTRIES),
-        "total_curated": total_curated,
-        "total_high_shocks": total_high,
-        "countries": manifest_countries,
-    }
-    manifest_path = output_root / "countries_manifest.json"
-    manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")
-
     # 2. 合并全东盟 11 国实证事件底表与汇率面板 CSV
     panel_csv, total_panel_events = _merge_panel_events(base_dir)
     (asean_dir / "asean_events_dataset.csv").write_text(panel_csv, encoding="utf-8-sig")
     panel_fx_csv, total_panel_fx = _merge_panel_fx(base_dir)
     (asean_dir / "asean_fx_rates.csv").write_text(panel_fx_csv, encoding="utf-8-sig")
 
-    # 3. 生成东盟 11 国联合投行宏观晨报（严格单页 A4 PDF）
+    # 3A. 生成东盟 11 国合集 PDF（严格 11 页，一国一页，越南排第 1 页）
+    combined_print_html = asean_dir / "asean_11_countries_print.html"
+    combined_pdf_path = asean_dir / "asean_11_countries_latest.pdf"
+    combined_print_text = render_multipage_pdf_html(
+        country_pages,
+        generated_at=now,
+        issue_date=day,
+        doc_title="东盟 11 国国别动态每日合集",
+    )
+    combined_print_html.write_text(combined_print_text, encoding="utf-8")
+    combined_pdf_ok = (
+        False
+        if skip_pdf
+        else export_html_to_pdf(
+            combined_print_html,
+            combined_pdf_path,
+            timeout=60,
+            expected_pages=len(ASEAN_COUNTRIES),
+        )
+    )
+    if combined_pdf_ok:
+        shutil.copy2(combined_pdf_path, asean_archive_dir / f"{day}_11countries.pdf")
+    has_combined_pdf = combined_pdf_ok or combined_pdf_path.is_file()
+
+    # 3B. 生成东盟 11 国联合投行宏观晨报（严格单页 A4 PDF）
     top_regional = _select_regional_top_articles(per_country_articles, limit=24)
     regional_fx_items: List[Dict[str, Any]] = []
     for k_code, k_sub in (("vn", "越南盾"), ("id", "印尼盾"), ("th", "泰铢"), ("sg", "新元"), ("my", "林吉特")):
@@ -927,10 +967,23 @@ def assemble_asean(
         empty_country_label="东盟11国",
     )
     asean_print_html.write_text(asean_print_text, encoding="utf-8")
-    pdf_ok = False if skip_pdf else export_html_to_pdf(asean_print_html, asean_pdf_path)
+    pdf_ok = False if skip_pdf else export_html_to_pdf(asean_print_html, asean_pdf_path, expected_pages=1)
     if pdf_ok:
         shutil.copy2(asean_pdf_path, asean_archive_dir / f"{day}.pdf")
     has_asean_pdf = pdf_ok or asean_pdf_path.is_file()
+
+    # 1. 写入全站 manifest（供 11 国页面左侧边栏实时拉取角标与合集 PDF 路径）
+    manifest = {
+        "generated_at": dt_cn.isoformat(),
+        "issue_date": day,
+        "total_countries": len(ASEAN_COUNTRIES),
+        "total_curated": total_curated,
+        "total_high_shocks": total_high,
+        "combined_pdf": "asean/asean_11_countries_latest.pdf" if has_combined_pdf else "",
+        "countries": manifest_countries,
+    }
+    manifest_path = output_root / "countries_manifest.json"
+    manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")
 
     # 4. 生成东盟全景总览网页 output/asean/index.html
     overview_html = render_asean_overview_html(
@@ -939,6 +992,7 @@ def assemble_asean(
         total_panel_events=total_panel_events,
         generated_at=now,
         pdf_ok=has_asean_pdf,
+        combined_pdf_ok=has_combined_pdf,
     )
     overview_path = asean_dir / "index.html"
     overview_path.write_text(overview_html, encoding="utf-8")
@@ -946,13 +1000,15 @@ def assemble_asean(
     print(
         f"[🌏 东盟 11 国总览] 汇编完成: 今日汇总 {total_curated} 条（高冲击 {total_high} 条）"
         f" | 面板底表 {total_panel_events} 条 | 汇率记录 {total_panel_fx} 条"
-        f" | 联合PDF: {'已生成' if pdf_ok else '仅打印HTML'}"
+        f" | 11国合集PDF(11页): {'已生成' if combined_pdf_ok else '仅打印HTML'}"
+        f" | 联合晨报PDF(1页): {'已生成' if pdf_ok else '仅打印HTML'}"
     )
     return {
         "manifest": manifest_path,
         "overview_html": overview_path,
         "panel_csv": asean_dir / "asean_events_dataset.csv",
         "panel_fx_csv": asean_dir / "asean_fx_rates.csv",
+        "combined_pdf": combined_pdf_path if combined_pdf_ok else None,
         "pdf": asean_pdf_path if pdf_ok else None,
         "total_curated": total_curated,
         "total_high_shocks": total_high,
@@ -960,11 +1016,33 @@ def assemble_asean(
     }
 
 
+def _dispatch_combined_email(base_dir: Path, *, strict: bool = False) -> Dict[str, Any]:
+    from notifier import send_asean_combined_email
+
+    output_root = base_dir / "output"
+    pdf_path = output_root / "asean" / "asean_11_countries_latest.pdf"
+    manifest = _read_json_safe(output_root / "countries_manifest.json")
+    site_url = os.environ.get("SITE_URL", "").strip()
+    res = send_asean_combined_email(pdf_path=pdf_path, manifest=manifest, site_url=site_url)
+    print(f"[📧 邮件推送] {res.get('status')}: {res.get('message', '')}")
+    if strict and res.get("status") == "failed":
+        raise SystemExit(1)
+    return res
+
+
 def main() -> None:
-    parser = argparse.ArgumentParser(description="汇总东盟 11 国简报产出并生成全景总览与面板 CSV")
-    parser.add_argument("--skip-pdf", action="store_true", help="跳过东盟联合单页 PDF 导出")
+    parser = argparse.ArgumentParser(description="汇总东盟 11 国简报产出并生成全景总览、11 国合集 PDF、面板 CSV 与邮件推送")
+    parser.add_argument("--skip-pdf", action="store_true", help="跳过 PDF 导出")
+    parser.add_argument("--send-email", action="store_true", help="汇编完成后发送 11 国合集 PDF 邮件")
+    parser.add_argument("--email-only", action="store_true", help="仅使用已生成的 11 国合集 PDF 发送邮件（不重新汇编）")
+    parser.add_argument("--strict-email", action="store_true", help="邮件发送失败时以非零状态码退出")
     args = parser.parse_args()
+    if args.email_only:
+        _dispatch_combined_email(PROJECT_ROOT, strict=args.strict_email)
+        return
     assemble_asean(PROJECT_ROOT, skip_pdf=args.skip_pdf)
+    if args.send_email:
+        _dispatch_combined_email(PROJECT_ROOT, strict=args.strict_email)
 
 
 if __name__ == "__main__":
