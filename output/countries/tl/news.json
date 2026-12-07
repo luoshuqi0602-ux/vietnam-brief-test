@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T02:30:40.313255+08:00",
+  "generated_at": "2026-12-07T17:11:07.138620+08:00",
   "country": {
     "code": "tl",
     "flag": "🇹🇱",
@@ -37,7 +37,7 @@
       "id": "gnews_en_country_7dim",
       "name": "东帝汶外交防务与社会生态动态",
       "lang": "en",
-      "count": 3,
+      "count": 8,
       "error": null
     },
     {
@@ -51,14 +51,14 @@
       "id": "tl_gov_en",
       "name": "东帝汶政府官方门户",
       "lang": "en",
-      "count": 10,
-      "error": null
+      "count": 0,
+      "error": "TimeoutError: The read operation timed out"
     },
     {
       "id": "gnews_en_policy",
       "name": "东帝汶财政、央行与入盟",
       "lang": "en",
-      "count": 2,
+      "count": 7,
       "error": null
     },
     {
@@ -79,21 +79,21 @@
       "id": "gnews_en_intl",
       "name": "国际外媒东帝汶政经",
       "lang": "en",
-      "count": 3,
+      "count": 8,
       "error": null
     },
     {
       "id": "bing_trade",
       "name": "大日出气田、贸易与外资（Bing）",
       "lang": "en",
-      "count": 1,
+      "count": 2,
       "error": null
     },
     {
       "id": "bing_macro",
       "name": "宏观、石油基金与多边评估（Bing）",
       "lang": "en",
-      "count": 4,
+      "count": 5,
       "error": null
     },
     {
@@ -107,61 +107,172 @@
       "id": "bing_credit",
       "name": "银行、能源公司与基建融资（Bing）",
       "lang": "en",
-      "count": 3,
+      "count": 2,
       "error": null
     }
   ],
   "fx": {
     "snap_date": "2026-12-07",
-    "as_of": "2026-12-06 00:02 UTC",
+    "as_of": "2026-12-07 00:02 UTC",
     "source": "OpenER",
     "currency": "USD",
     "items": [
       {
         "snap_date": "2026-12-07",
         "source": "OpenER",
-        "as_of": "2026-12-06 00:02 UTC",
+        "as_of": "2026-12-07 00:02 UTC",
         "code": "EUR",
-        "buy": 1.082426,
-        "transfer": 1.082426,
-        "sell": 1.082426,
-        "chg_pct": 0.0
+        "buy": 1.082057,
+        "transfer": 1.082057,
+        "sell": 1.082057,
+        "chg_pct": -0.03409009022326364
       },
       {
         "snap_date": "2026-12-07",
         "source": "OpenER",
-        "as_of": "2026-12-06 00:02 UTC",
+        "as_of": "2026-12-07 00:02 UTC",
         "code": "AUD",
-        "buy": 0.658216,
-        "transfer": 0.658216,
-        "sell": 0.658216,
-        "chg_pct": 0.0
+        "buy": 0.658317,
+        "transfer": 0.658317,
+        "sell": 0.658317,
+        "chg_pct": 0.01534450697035893
       },
       {
         "snap_date": "2026-12-07",
         "source": "OpenER",
-        "as_of": "2026-12-06 00:02 UTC",
+        "as_of": "2026-12-07 00:02 UTC",
         "code": "SGD",
-        "buy": 0.772051,
-        "transfer": 0.772051,
-        "sell": 0.772051,
-        "chg_pct": 0.0
+        "buy": 0.771824,
+        "transfer": 0.771824,
+        "sell": 0.771824,
+        "chg_pct": -0.029402202704236928
       },
       {
         "snap_date": "2026-12-07",
         "source": "OpenER",
-        "as_of": "2026-12-06 00:02 UTC",
+        "as_of": "2026-12-07 00:02 UTC",
         "code": "CNY",
-        "buy": 0.149568,
-        "transfer": 0.149568,
-        "sell": 0.149568,
-        "chg_pct": 0.0
+        "buy": 0.149835,
+        "transfer": 0.149835,
+        "sell": 0.149835,
+        "chg_pct": 0.1785141206675154
       }
     ]
   },
-  "curated_count": 0,
+  "curated_count": 2,
   "high_shocks": 0,
-  "archive_count": 37,
+  "archive_count": 40,
   "pdf": "briefing_latest.pdf",
-  "articles": []
+  "articles": [
+    {
+      "id": "865c02a579d23593",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUmlXazY1N1Zyc1VYV0x5SVltR0hJWDRvckNlRlNqLW1PYlItdzA4RlJlcDhfTDVuZl9tWTF4c1l1aUxtZGFmcktqSmRqRkVvSTlQSklMXzVLZ2dRY0FoVXpmb1VPbmYxS2UwYnV2WWJQMEdCQ1JHYlg5WFN1MUtEcGh4V0E?oc=5",
+      "source_id": "gnews_en_policy",
+      "source_name": "东帝汶财政、央行与入盟",
+      "lang": "en",
+      "raw_title": "Timor-Leste, ASEAN, and the Question of Myanmar - The Diplomat – Asia-Pacific Current Affairs Magazine",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-07T04:41:15+00:00",
+      "fetched_at": "2026-12-07T09:10:16.275088+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "diplomacy",
+      "title": "东帝汶、东盟与缅甸问题",
+      "summary": "文章讨论东帝汶、东盟与缅甸问题",
+      "importance": 3,
+      "tags_json": "[\"Timor-Leste\", \"ASEAN\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"Timor-Leste\", \"ASEAN\", \"Myanmar\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "Timor-Leste",
+        "ASEAN"
+      ],
+      "entities": [
+        "Timor-Leste",
+        "ASEAN",
+        "Myanmar"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUmlXazY1N1Zyc1VYV0x5SVltR0hJWDRvckNlRlNqLW1PYlItdzA4RlJlcDhfTDVuZl9tWTF4c1l1aUxtZGFmcktqSmRqRkVvSTlQSklMXzVLZ2dRY0FoVXpmb1VPbmYxS2UwYnV2WWJQMEdCQ1JHYlg5WFN1MUtEcGh4V0E?oc=5",
+      "related_sources": [
+        {
+          "source_name": "东帝汶财政、央行与入盟",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUmlXazY1N1Zyc1VYV0x5SVltR0hJWDRvckNlRlNqLW1PYlItdzA4RlJlcDhfTDVuZl9tWTF4c1l1aUxtZGFmcktqSmRqRkVvSTlQSklMXzVLZ2dRY0FoVXpmb1VPbmYxS2UwYnV2WWJQMEdCQ1JHYlg5WFN1MUtEcGh4V0E?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "865c02a579d23593"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "0ef00bd11ccf0650",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbmQ0cGM4b3dqWUpkeE9keGhrUjA0SFQ4clR6aEFJQkN5Xy1YZ2Jfak0ycXhSeU1sQ1hHSzFTZjFQeXVYNWxZd0FlQ1VzMHRwRG1KMEZab1ItQXhoWGdsUWlUYjNETjNVUnVic2trTkVEMzhLVlJtcDJJcDU3X1V0emJlTzZfTE5PblZmRTIzTFpkTnc2Q2tXTtIBngFBVV95cUxQQTJhSFVIcnJVY2w0SWdVQl95MlFYZEUwS1Bfd1dxR0M0VmpwZzBkQ3BrT1U2LW5nUFBEdUtlOVRFekViTmFjMUZnWXdCUjIzNDR1S0V5cldyTm9GU0lFSWZHQnZ6NWR6cEFMMmFtN3QzSDRTQXpNdkdYZ1lMRm9icldTVEtSS0FoWFIzSmlmRVdJeVNaY0FEdThIX3N6UQ?oc=5",
+      "source_id": "gnews_en_intl",
+      "source_name": "Antara News EN",
+      "lang": "en",
+      "raw_title": "Bobibos, Indonesian RON 98 biofuel, debuts in Timor-Leste",
+      "raw_summary": "",
+      "image_url": "https://www.bing.com/th?id=ONUT.qhiY_bP3skX3DJW27aEAMw&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-06T23:16:05+00:00",
+      "fetched_at": "2026-12-07T09:10:16.275088+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "印尼RON 98生物燃料在东帝汶首次亮相",
+      "summary": "印尼RON 98生物燃料在东帝汶首次亮相，标志着该国生物燃料市场的进一步发展",
+      "importance": 3,
+      "tags_json": "[\"印尼RON 98生物燃料\", \"东帝汶\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.7,
+      "policy_flag": true,
+      "entities_json": "[\"印尼RON 98生物燃料\", \"东帝汶\"]",
+      "first_shown_date": null,
+      "body_text": "An Indonesian-developed biofuel made from rice straw was officially launched in Dili, Timor-Leste, on Saturday (Dec. 5), under the brand name ...",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "https://en.antaranews.com/news/447963/bobibos-indonesian-ron-98-biofuel-debuts-in-timor-leste",
+      "body_zh": "一种由印尼开发的以稻草为原料的RON 98生物燃料于周六（12月5日）在东帝汶帝力正式推出，品牌名为...",
+      "tags": [
+        "印尼RON 98生物燃料",
+        "东帝汶"
+      ],
+      "entities": [
+        "印尼RON 98生物燃料",
+        "东帝汶"
+      ],
+      "detail_points": [
+        "印尼开发的以稻秆为原料的RON 98生物燃料在帝力首次亮相",
+        "东帝汶引入新型生物燃料以促进能源多样化"
+      ],
+      "direct_url": "https://en.antaranews.com/news/447963/bobibos-indonesian-ron-98-biofuel-debuts-in-timor-leste",
+      "related_sources": [
+        {
+          "source_name": "Antara News EN",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbmQ0cGM4b3dqWUpkeE9keGhrUjA0SFQ4clR6aEFJQkN5Xy1YZ2Jfak0ycXhSeU1sQ1hHSzFTZjFQeXVYNWxZd0FlQ1VzMHRwRG1KMEZab1ItQXhoWGdsUWlUYjNETjNVUnVic2trTkVEMzhLVlJtcDJJcDU3X1V0emJlTzZfTE5PblZmRTIzTFpkTnc2Q2tXTtIBngFBVV95cUxQQTJhSFVIcnJVY2w0SWdVQl95MlFYZEUwS1Bfd1dxR0M0VmpwZzBkQ3BrT1U2LW5nUFBEdUtlOVRFekViTmFjMUZnWXdCUjIzNDR1S0V5cldyTm9GU0lFSWZHQnZ6NWR6cEFMMmFtN3QzSDRTQXpNdkdYZ1lMRm9icldTVEtSS0FoWFIzSmlmRVdJeVNaY0FEdThIX3N6UQ?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "0ef00bd11ccf0650"
+      ],
+      "local_image": "images/0ef00bd11ccf0650.jpg"
+    }
+  ]
 }

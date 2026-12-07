@@ -3,15 +3,20 @@
   "country_zh": "东帝汶",
   "level": "degraded",
   "level_label": "⚠️ 部分异常",
-  "message": "今日暂无符合条件的新增事件",
-  "checked_at": "2026-12-07T02:30:42+08:00",
+  "message": "1 个信源抓取失败（东帝汶政府官方门户）",
+  "checked_at": "2026-12-07T17:11:09+08:00",
   "sources_total": 13,
-  "sources_failed": [],
+  "sources_failed": [
+    {
+      "name": "东帝汶政府官方门户",
+      "error": "TimeoutError: The read operation timed out"
+    }
+  ],
   "sources_empty": [
     "中文东帝汶政经快讯"
   ],
-  "curated_count": 0,
+  "curated_count": 2,
   "ai_enabled": true,
-  "ai_processed_this_run": 2,
+  "ai_processed_this_run": 13,
   "fx_ok": true
 }

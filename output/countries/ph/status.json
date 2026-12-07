@@ -3,18 +3,20 @@
   "country_zh": "菲律宾",
   "level": "degraded",
   "level_label": "⚠️ 部分异常",
-  "message": "1 个信源抓取失败（菲律宾官方机构（BSP/财政部/PSE/SEC/PSA））",
-  "checked_at": "2026-12-07T02:37:13+08:00",
+  "message": "1 个信源抓取失败（菲外贸、侨汇与FDI）",
+  "checked_at": "2026-12-07T17:10:20+08:00",
   "sources_total": 18,
   "sources_failed": [
     {
-      "name": "菲律宾官方机构（BSP/财政部/PSE/SEC/PSA）",
-      "error": "ParseError: not well-formed (invalid token): line 1, column 41"
+      "name": "菲外贸、侨汇与FDI",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     }
   ],
-  "sources_empty": [],
+  "sources_empty": [
+    "国际外媒菲律宾政经"
+  ],
   "curated_count": 24,
   "ai_enabled": true,
-  "ai_processed_this_run": 72,
+  "ai_processed_this_run": 85,
   "fx_ok": true
 }
