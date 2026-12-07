@@ -1,20 +1,17 @@
 {
   "country": "th",
   "country_zh": "泰国",
-  "level": "degraded",
-  "level_label": "⚠️ 部分异常",
-  "message": "1 个信源抓取失败（泰国关税与BOI外资）",
-  "checked_at": "2026-12-07T22:52:38+08:00",
+  "level": "ok",
+  "level_label": "✅ 运行正常",
+  "message": "全部信源与功能正常",
+  "checked_at": "2026-12-08T07:40:33+08:00",
   "sources_total": 18,
-  "sources_failed": [
-    {
-      "name": "泰国关税与BOI外资",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
-    }
+  "sources_failed": [],
+  "sources_empty": [
+    "国际外媒泰国政经"
   ],
-  "sources_empty": [],
-  "curated_count": 24,
+  "curated_count": 10,
   "ai_enabled": true,
-  "ai_processed_this_run": 41,
+  "ai_processed_this_run": 40,
   "fx_ok": true
 }
