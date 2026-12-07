@@ -1,73 +1,69 @@
 # 泰国国别动态每日简报 (2026-12-07)
-> 更新时间：2026-12-07 16:58 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 0 条）
+> 更新时间：2026-12-07 22:52 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 2 条）
 
 ## 1. 政治：党政会议、政策、法治与治理（5 条）
 
-1. **泰国总理面临不信任辩论，涉及腐败和经济问题**
-   - 泰国总理因腐败和经济问题面临不信任辩论。
-   - 来源：SCMP（12-07 15:10） | 情绪：中性 | 主体：泰国总理 | [原文](https://news.google.com/rss/articles/CBMiugFBVV95cUxPSHJIX0p3MGF4WlBtWVlIcnRzX2F6RFVUTEd1elRnN0Rva0tjajJON1dFbEI3ZmlrM2tjeEpiYjY2U0d3WFVfcXRvUlJ4Nm11Q3lubmpiMnJfWjFFbHZhZ0ppMDlsb0NwaGlscjFpcUh4d1B5VWxvdU5iQi1IdkFybUdpR3paTENuRWVmY1RWOURITF9mNUw2LWJnYlZQRUcyX3RLNzhIMUdkdTUwNU1SMExvSk55VjBEYlHSAboBQVVfeXFMTmVwSk41dUc4RjJUUnhmbVk0b3N1ZFhWd0h2bElfcHhoZ09sMG1VZWRGZlItWW5vQ2huM0NuNlpsdUFnemo0d1doSUFBNDExODhJLWtGUFRtVzdPa0ZIZ2RZNUZNd1ROSDNkZXNrN1ZZME9VaklkQ25rNDlGdXhlaGk1UWdPa3lCVXpGVXo1WTRvNUpUWUlsNTF3d1VlaUxmSzhERzJjcG9WTDNCTk9JT0J1OTAzRGxlR1Jn?oc=5)
+1. **泰国总理面临不信任投票** [高冲击候选]
+   - 泰国反对党指控总理阿努廷·参威拉军腐败，要求其在议会中接受不信任投票。
+   - 来源：KSAT（12-07 12:09） | 情绪：偏空 | 主体：泰国总理 / 阿努廷·参威拉军 / 不信任投票 | [原文](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSWFZNk5lbFBUdEtTNDZNeXJxSlpLUldFdlRIMWNhVFk2SWFtbXk3WW1Ka2FaZkJtZGhaa0xnOWlaTXRvRE5udHN3U1czdS1TaW83bkE2bFZiUHFLeC00YXh2MGc1anZBdGxNbDVmYzUweDBKR1lMXzJrR1owdzlObGpjQTFobnNINmpMUkR3R3VjRjF1MkV4OTRKNHNuSDRheEFzMUF6T0xyb0lwQXQwbjl4UmUxTDFZYzR2ZTBnUmluMVZrc0VjZnRtS3JpUWU0WFJqX21tYWo4YXZF?oc=5)
 
-2. **泰国总理及内阁成员直面不信任投票**
-   - 泰国总理阿努廷及17名内阁成员面临不信任投票挑战
-   - 来源：凤凰网（12-07 12:40） | 情绪：中性 | 主体：阿努廷 / 内阁成员 / 不信任投票 | [原文](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oTTlfcWhLRVRBbGdKOFFRcHM4WFdOVWMyVVFnazVrVFpkSEx6SDc3eERsdEMzYkpqZF8xSVNrVHRFNS1mOTU1X1Jtbl8?oc=5)
+2. **帕里特指责阿努廷及其盟友操纵参议院选举**
+   - 人民党议员帕里特·瓦查拉辛杜指控总理阿努廷·参威拉军及其政治盟友在无信心辩论首日密谋操纵2024年参议院选举。
+   - 来源：Bangkok Post 头条（12-07 20:32） | 情绪：偏空 | 主体：帕里特·瓦查拉辛杜 / 阿努廷·参威拉军 / 人民党 | [原文](https://www.bangkokpost.com/thailand/politics/3368029/parit-blasts-anutin-allies-over-senate-election)
 
-3. **泰国议会开始对总理及17名部长不信任辩论**
-   - 泰国议会开始对总理及17名部长进行不信任辩论，涉及政治信任危机。
-   - 来源：WTVB（12-07 10:41） | 情绪：中性 | 主体：泰国议会 / 总理 / 17名部长 | [原文](https://news.google.com/rss/articles/CBMipAFBVV95cUxOUFJrU1FDd0JlcjN5dFJ1cUJzSDlGNXdlMFE0Q3NkTU1WN1gzMHFyVm5FZTZjb1QyNktDNlpMNVVqWEdlZ0Y0N1pjM0lvWnVWR29OZ0VZNk1vbUFWZ3U3ajdCOGNwUlJidi1ZZ0s5VnpRdnpVcEsxR19FMUwwUXJoSmpPdGQ1Y0tVTkdiU3BLVEIyZ0lHNFhkN0UtbGJiclFZWGFhWQ?oc=5)
+3. **泰国内阁成员涉嫌滥用职权争夺土地**
+   - 泰国人民党领导人指责总理阿努廷及其数字经济和社会部长涉嫌滥用职权争夺争议土地。
+   - 来源：Bangkok Post 头条（12-07 20:19） | 情绪：偏空 | 主体：阿努廷·参威拉军 / 数字经济和社会部 | [原文](https://www.bangkokpost.com/thailand/politics/3368025/pm-takes-flak-over-land-dispute)
 
-4. **泰国信心投票可能为阿努廷内阁改组铺路**
+4. **“披沙利”揭露选举参议员过程中的违法行为**
+   - “披沙利”指控“阿努廷”及其团队在参议员选举中存在违法行为，要求其解释。
+   - 来源：Prachachat 泰文财经（12-07 18:47） | 情绪：偏空 | 主体：อนุทิน ชาญวีรกูล | [原文](https://www.prachachat.net/politics/news-2107919)
+
+5. **泰国信心投票可能为阿努廷内阁改组铺路**
    - 泰国可能进行信心投票，这可能为阿努廷内阁的改组铺平道路。
    - 来源：Bloomberg（12-07 08:00） | 情绪：中性 | 主体：阿努廷内阁 | [原文](https://news.google.com/rss/articles/CBMiswFBVV95cUxNUHh1WTYwTnhJZkc0SE96SUh1OFB1YmhsRXVlRHkyVzVmTmo3VEcxZ0d1LWpzTXlKbl83U3JKN0FOcG4wM3A5RElvczlkSXUzZVNJS0FqMVRKTVVoWEdsaUc5T0Z4b2Y4M0tLSERBVXcyQTNLT3Fpa2loeEczamNYR3E1MklvWmQ4cXVoRGk1Q1d5d2preHR3QmZUOFZER1hOX2lhcEJ4dHZBSVJ0SUFmUnF1SQ?oc=5)
 
-5. **商务部长Suphajee准备应对质询**
-   - 商务部长Suphajee Suthumpun表示将在质询辩论中回答所有问题，不再称自己为‘尿布部长’。
-   - 来源：Bangkok Post 泰国政治（12-07 06:30） | 情绪：中性 | 主体：Suphajee Suthumpun | [原文](https://www.bangkokpost.com/thailand/general/3367675/suphajee-toughens-up)
+## 2. 经济：发展、产业、财税、金融与贸易（10 条）
 
-## 2. 经济：发展、产业、财税、金融与贸易（11 条）
+1. **谷歌在泰国投资10亿美元建设数据中心和云基础设施** [高冲击候选]
+   - 谷歌计划在泰国投资10亿美元建设数据中心和云基础设施，预计到2029年可为泰国GDP贡献40亿美元，并支持14,000个工作岗位。
+   - 来源：Developing Telecoms（12-07 13:34） | 情绪：偏多 | 主体：Google / 泰国 / Chonburi | [原文](https://developingtelecoms.com/telecom-technology/data-centres-networks/21243-google-to-invest-us-1bn-in-thailand-data-centre-and-cloud-infrastructure.html)
 
-1. **日航与三菱重工合作拓展亚洲航空维修市场**
+2. **台湾母公司股价重挫影响泰国子公司上市**
+   - 台湾母公司Delta Electronics股价触及跌停，台湾股市指数下跌5.07%，科技股普遍下挫，可能影响泰国子公司DELTA上市表现。
+   - 来源：Prachachat 泰文财经（12-07 20:30） | 情绪：偏空 | 主体：Delta Electronics / DELTA / 台湾股市 | [原文](https://www.prachachat.net/finance/news-2107947)
+
+3. **泰国数字经济报告预测2026年GMV达2.4万亿泰铢**
+   - 泰国数字经济报告预测2026年GMV将达2.4万亿泰铢，年增长19%。
+   - 来源：Prachachat 泰文财经（12-07 18:29） | 情绪：偏多 | 主体：数字经济 / 泰国 / e-Conomy SEA 2026 | [原文](https://www.prachachat.net/tech/news-2107905)
+
+4. **日航与三菱重工合作拓展亚洲航空维修市场**
    - 日本航空与三菱重工合作成立合资公司Aero Breath，计划于2026年在名古屋机场提供航空维修服务，主要针对小型飞机。
    - 来源：Prachachat 泰文财经（12-07 15:37） | 情绪：中性 | 主体：JAL / 三菱重工 / Aero Breath | [原文](https://www.prachachat.net/business/news-2106733)
 
-2. **泰国铁路公司BTS成立27年历程：从第一条地铁线到多元业务平台**
+5. **泰国铁路公司BTS成立27年历程：从第一条地铁线到多元业务平台**
    - 泰国铁路公司BTS从第一条地铁线发展成为多元业务平台，历经多个经济和政治挑战。
    - 来源：Prachachat 泰文财经（12-07 15:05） | 情绪：偏多 | 主体：泰国铁路公司BTS | [原文](https://www.prachachat.net/economic/news-2107860)
 
-3. **泰证交所TISA项目启动，9只股票受青睐，市场影响有限**
+6. **泰证交所TISA项目启动，9只股票受青睐，市场影响有限**
    - 泰证交所推出TISA项目，允许个人投资者自主选择股票，市场影响有限。
    - 来源：Prachachat 泰文财经（12-07 14:57） | 情绪：偏多 | 主体：泰国证交所 / TISA | [原文](https://www.prachachat.net/finance/news-2107857)
 
-4. **准备迎接量子计算时代的数据中心**
+7. **准备迎接量子计算时代的数据中心**
    - 随着AI的快速发展，全球数据中心投资迅速增长，未来可能迎来新的技术变革。
    - 来源：Prachachat 泰文财经（12-07 14:13） | 情绪：偏多 | 主体：数据中心 / 量子计算 | [原文](https://www.prachachat.net/columns/news-2106641)
 
-5. **泰国房地产开发商‘กานดา’扩大在普吉岛的房产项目**
+8. **泰国房地产开发商‘กานดา’扩大在普吉岛的房产项目**
    - 泰国房地产开发商‘กานดา’计划在普吉岛开发高端别墅和公寓，以满足国内外市场需求。
    - 来源：Prachachat 泰文财经（12-07 13:22） | 情绪：偏多 | 主体：กานดา / 普吉岛 | [原文](https://www.prachachat.net/real-estate/news-2106814)
 
-6. **FTA基金转型助力泰国农业适应新贸易规则**
+9. **FTA基金转型助力泰国农业适应新贸易规则**
    - 泰国农业面临新贸易规则挑战，FTA基金从应急援助转向支持产业升级，推动市场导向生产、降低成本、提升标准和市场连接。
    - 来源：Prachachat 泰文财经（12-07 13:22） | 情绪：中性 | 主体：FTA基金 / 泰国农业 / Anutin Charnvirakul | [原文](https://www.prachachat.net/economic/news-2106988)
 
-7. **AVATR计划在泰国生产右舵车，目标2027年成为顶级豪华品牌**
+10. **AVATR计划在泰国生产右舵车，目标2027年成为顶级豪华品牌**
    - AVATR计划在泰国生产右舵车，预计相关年开始生产至少两款新车，目标相关年成为泰国顶级豪华汽车品牌。
    - 来源：Prachachat 泰文财经（12-07 12:53） | 情绪：偏多 | 主体：AVATR / 泰国 / 右舵车 | [原文](https://www.prachachat.net/automotive/news-2107800)
-
-8. **泰国数据中心投资前景乐观**
-   - 尽管面临全球AI和芯片风险，分析师仍看好泰国数据中心长期投资前景，关键因素包括电力供应、基础设施准备和财务纪律。
-   - 来源：Bangkok Post 商业（12-07 08:08） | 情绪：偏多 | 主体：泰国 / 数据中心 / AI | [原文](https://www.bangkokpost.com/business/investment/3367780/analysts-upbeat-about-longterm-data-centre-outlook)
-
-9. **外资担忧泰国投资促进委员会新规**
-   - 泰国投资促进委员会出台新规定，引起外资担忧。
-   - 来源：Bangkok Post（12-07 05:16） | 情绪：中性 | 主体：BoI / 泰国投资促进委员会 | [原文](https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ3g1X09FaFhpQXVua09sdDF4TzZTMXdCa09SV0RZMzlubElaVm9wYUFwOW5jdWItVEhhNjk0NW1FV0NEUVo3THVvdnlES3FscjBlWTRia3QtM1Q0NWZxTlFfWmZqY3FTYWVueWhaTjlUdmp4T1ZZUERTS283eTlWdWlfVU4wTHVMVng3REdXZDhRNFpoR2h3?oc=5)
-
-10. **泰国朱拉隆功大学推动伊斯兰认证产业发展**
-   - 朱拉隆功大学举办国际会议，推动伊斯兰认证产业从生产出口转向知识和技术创新。
-   - 来源：Prachachat 泰文财经（12-07 15:53） | 情绪：偏多 | 主体：朱拉隆功大学 / 伊斯兰认证产业 / 泰国 | [原文](https://www.prachachat.net/education/news-2107871)
-
-11. **WorldHotels计划在亚太地区新增200家酒店**
-   - WorldHotels计划在亚太地区新增200家酒店，主要针对新兴市场和年轻旅行者。
-   - 来源：Bangkok Post 商业（12-07 08:27） | 情绪：偏多 | 主体：WorldHotels / 亚太地区 / 新兴市场 | [原文](https://www.bangkokpost.com/business/general/3367725/worldhotels-targets-200-more-branches-in-asia)
 
 ## 3. 文化：文旅、文艺、非遗与体育（2 条）
 
@@ -79,15 +75,19 @@
    - 公主出席2026年丝绸节，为泰国丝绸文化发展提供支持，展示13个泰国品牌的手工艺品和文化表演。
    - 来源：Prachachat 泰文财经（12-07 12:56） | 情绪：偏多 | 主体：公主 / 丝绸节 | [原文](https://www.prachachat.net/biz-movement/news-2107791)
 
-## 4. 社会：教育、医疗、民生与公共安全（2 条）
+## 4. 社会：教育、医疗、民生与公共安全（3 条）
 
-1. **泰国难民权利面临威胁**
+1. **泰国和平社会委员会审议他信特赦申请**
+   - 泰国和平社会委员会拟审议他信特赦申请，预计180天内完成52项审查。
+   - 来源：东盟头条（12-07 18:27） | 情绪：中性 | 主体：他信 / 特赦 / 和平社会委员会 | [原文](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5uOTI3RnRQRmNUM3hkUkNNbjFFSDhBY0dDUG5LbFBxb1Z1aXk5OG5BbzJHeU4zb0t0TTh5RkZDVUtqS3hhSnBjMmctYw?oc=5)
+
+2. **泰国难民权利面临威胁**
    - 报道批评泰国政府不要为了方便而牺牲难民权利。
    - 来源：Shan Herald Agency for News（12-07 15:39） | 情绪：偏空 | 主体：泰国政府 / 难民权利 | [原文](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5vcHJlZEhVV3p3ZUc3V01FQnhtbEE4VWhFVGdxTC1TV2NTRXVkdE9qRmZnLXZYMm1zaVg1NTZyZTU4aE5DWDI0Y1JVeUktdGtqWFE4SDBB?oc=5)
 
-2. **泰国第三季度失业率微升**
-   - 泰国第三季度失业率略有上升，就业市场面临一定压力。
-   - 来源：SME & Entrepreneurship Magazine（12-07 12:00） | 情绪：中性 | 主体：泰国 / 失业率 | [原文](https://news.google.com/rss/articles/CBMigAFBVV95cUxPZVFKUWxHaEVScmRWajliUjhYUDJrLWlBd0dKbURKUjNPMHV2Nnc0UThnZVZROXhtV1RTVWwzLXlEOG9BSFRHSkNrU2hHejlBQzM3dWxQOEN2bXhXS0QxdFp4azNEVUN3Y2ZOaHBDYWpSNzA2dzVRWmNsak5RTXNVbg?oc=5)
+3. **泰国皇家理工大学授予荣誉博士学位**
+   - 泰国皇家理工大学授予6位来自政治、外交、经济、工程和信息技术领域的杰出人士荣誉博士学位。
+   - 来源：Prachachat 泰文财经（12-07 17:09） | 情绪：中性 | 主体：泰国皇家理工大学 / 荣誉博士学位 / 政治 | [原文](https://www.prachachat.net/education/news-2107894)
 
 ## 5. 生态：环保、污染治理与绿色发展（2 条）
 

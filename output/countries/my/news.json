@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T16:59:55.669966+08:00",
+  "generated_at": "2026-12-07T23:01:56.761802+08:00",
   "country": {
     "code": "my",
     "flag": "🇲🇾",
@@ -65,43 +65,43 @@
       "id": "gnews_en_intl",
       "name": "国际外媒大马政经",
       "lang": "en",
-      "count": 4,
+      "count": 3,
       "error": null
     },
     {
       "id": "gnews_en_policy",
       "name": "大马央行与政策线索",
       "lang": "en",
-      "count": 8,
+      "count": 12,
       "error": null
     },
     {
       "id": "bing_official",
       "name": "大马官方机构（BNM/财政部/MITI/MIDA/Bursa）",
       "lang": "en",
-      "count": 8,
+      "count": 9,
       "error": null
     },
     {
       "id": "gnews_en_politics",
       "name": "大马政局与反贪观察",
       "lang": "en",
-      "count": 15,
-      "error": null
+      "count": 0,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "id": "gnews_en_trade",
       "name": "大马芯片、柔新特区与关税",
       "lang": "en",
-      "count": 15,
+      "count": 14,
       "error": null
     },
     {
       "id": "gnews_en_credit",
       "name": "大马银行与企业信用",
       "lang": "en",
-      "count": 0,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "count": 10,
+      "error": null
     },
     {
       "id": "bing_policy",
@@ -121,14 +121,14 @@
       "id": "bing_politics",
       "name": "政局、反贪与GLC（Bing）",
       "lang": "en",
-      "count": 5,
+      "count": 8,
       "error": null
     },
     {
       "id": "bing_credit",
       "name": "银行、国油与信用（Bing）",
       "lang": "en",
-      "count": 8,
+      "count": 9,
       "error": null
     },
     {
@@ -142,7 +142,7 @@
       "id": "gnews_en_country_7dim",
       "name": "马来西亚外交防务与社会生态动态",
       "lang": "en",
-      "count": 15,
+      "count": 16,
       "error": null
     }
   ],
@@ -196,298 +196,674 @@
   },
   "curated_count": 24,
   "high_shocks": 0,
-  "archive_count": 396,
+  "archive_count": 464,
   "pdf": "briefing_latest.pdf",
   "articles": [
     {
-      "id": "fa032b4c24e26802",
-      "url": "http://www.bernama.com/en/news.php?id=2644930",
+      "id": "5adc33c5c13e0696",
+      "url": "http://www.bernama.com/en/news.php?id=2645164",
       "source_id": "bernama_en",
       "source_name": "马新社 Bernama（英文）",
       "lang": "en",
-      "raw_title": "General : S'wak Polls: Three Decades After Bakun, Benefits Must Go Beyond Megawatts",
-      "raw_summary": "By Anasathia Jenis BELAGA (Sarawak), Dec 7 (Bernama) -- The economic benefits of the Bakun Hydroelectric Dam must translate into improved quality of life and well-being for the local community, particularly residents of Belaga and the Kapit Division.",
-      "image_url": "",
-      "published_at": "2026-12-07T08:45:02.155288+00:00",
-      "fetched_at": "2026-12-07T08:45:02.317491+00:00",
+      "raw_title": "Politics : Bumiputera Votes A Deciding Factor In DAP-SUPP Urban Seat Contest Ã¢ÂÂ Analyst",
+      "raw_summary": "KUCHING, Dec 7 (Bernama) -- Support from Bumiputera voters in Chinese-majority urban constituencies is seen as one of the deciding factors in the contest between DAP and the Sarawak United Peoples’ Party (SUPP) in the 13th Sarawak state election.",
+      "image_url": "https://www.bernama.com/storage/photos/335222f7af42bffa5ef6358ff7dcbdfe6b16bbe02106f-medium",
+      "published_at": "2026-12-07T14:47:16.213673+00:00",
+      "fetched_at": "2026-12-07T14:47:16.486000+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "politics",
+      "title": "土著选民决定大马民主行动党与沙巴联合人民党选举",
+      "summary": "分析指出，土著选民在华人为主的州选区中扮演关键角色，选民结构因城市化和自动注册选民制度而发生变化。",
+      "importance": 4,
+      "tags_json": "[\"DAP\", \"SUPP\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"DAP\", \"SUPP\", \"13th Sarawak state election\"]",
+      "first_shown_date": null,
+      "body_text": "KUCHING, Dec 7 (Bernama) -- Support from Bumiputera voters in Chinese-majority urban constituencies is seen as one of the deciding factors in the contest between DAP and the Sarawak United Peoples’ Party (SUPP) in the 13th Sarawak state election.\n\nUniversiti Malaysia Sabah (UMS) political analyst Associate Professor Datuk Dr Lee Kuok Tiung said the urban voter landscape in the state had undergone significant demographic shifts following urbanisation and migration, as well as the implementation of Undi18 and automatic voter registration.\n\nHe said the growing number of Bumiputera voters in these constituencies had added a new dimension to political contests in seats previously dominated by Chinese voters.\n\n“I believe this group plays a very important role in determining who wins the urban seats. Chinese votes are usually split between those who support the government and the opposition.\n\n“But Dayak and Malay-Melanau voters, these indigenous communities, tend to be more solid in their support. They tend to move together or form an end-block,” he told reporters after appearing on Bernama TV’s ‘Aspirasi Kenyalang’ programme here today.\n\nElaborating, Lee identified Kota Sentosa and Tanjong Batu as among the state constituencies likely to see fierce contests, while support from Dayak voters, particularly longhouse communities, would be a critical factor to watch in Bawang Assan.\n\nIn Tanjong Batu, Bintulu, he said voter turnout would also be a key determinant of the outcome, given SUPP’s narrow victory there with a majority of just 23 votes in the 2021 state election.\n\nApart from demographic changes, Lee said the Sarawak First sentiment, public acceptance of Sarawak Premier Tan Sri Abang Johari Tun Openg’s leadership and the performance of the Gabungan Parti Sarawak (GPS) administration would also pose challenges for DAP in its bid to win voter support.\n\nHe said DAP’s decision not to involve its party leaders from the peninsula in the campaign this time also reflected the party’s awareness of the strong state-centric sentiment in Sarawak.\n\nCommenting on DAP’s strategy of fielding Members of Parliament as candidates for state seats, Lee said the approach offered advantages in terms of their stature and name recognition among voters, but could also invite scrutiny of their track records.\n\nWith only a few days of the campaign period remaining, he said DAP needed to highlight its candidates’ achievements and plans to convince voters, while also relying on a narrative of strengthening the check-and-balance role in the Sarawak state legislative assembly.\n\n“Perhaps the people will assess what they have brought to Sarawak at the Federal level in their capacity as Members of Parliament. In this context, I think they still have a few days to show their report cards,” he said.\n\nIn the upcoming Sarawak polls, DAP is contesting 14 seats, while SUPP, a component party of GPS, is contesting 18 seats.\n\nThe Election Commission (EC) has set polling day on Dec 12, while early voting will take place tomorrow.\n\nFollow the latest developments on the 13th Sarawak state election via the official portal: https://election.bernama.com/prn/sarawak/2026/ .",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "DAP",
+        "SUPP"
+      ],
+      "entities": [
+        "DAP",
+        "SUPP",
+        "13th Sarawak state election"
+      ],
+      "detail_points": [
+        "土著选民在华人为主的选区至关重要，可能决定选举结果",
+        "Kota Sentosa和Tanjong Batu等选区将激烈竞争",
+        "Dayak和马来-黑:animated选民支持稳定，可能影响Bawang Assan的结果"
+      ],
+      "direct_url": "http://www.bernama.com/en/news.php?id=2645164",
+      "related_sources": [
+        {
+          "source_name": "马新社 Bernama（英文）",
+          "url": "http://www.bernama.com/en/news.php?id=2645164"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "5adc33c5c13e0696"
+      ],
+      "local_image": "images/5adc33c5c13e0696.jpg"
+    },
+    {
+      "id": "46c872423a835d33",
+      "url": "http://www.bernama.com/en/news.php?id=2645178",
+      "source_id": "bernama_en",
+      "source_name": "马新社 Bernama（英文）",
+      "lang": "en",
+      "raw_title": "General : Sarawak Polls: DAP Rejects Name-calling, Petty Politics - Yii",
+      "raw_summary": "KUCHING, Dec 7 (Bernama) -- - DAP Sarawak will not engage in name-calling or petty politics in its campaign for the 13th Sarawak State Election, says DAP candidate for Batu Lintang, Dr Kelvin Yii.",
+      "image_url": "https://www.bernama.com/storage/photos/c0c12fc2e6b18b0ad3a47b06e45ec4b76b16c2c5748b5-medium",
+      "published_at": "2026-12-07T14:47:16.213292+00:00",
+      "fetched_at": "2026-12-07T14:47:16.486000+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "politics",
+      "title": "沙捞越选举：DAP拒绝人身攻击和小政客行为",
+      "summary": "DAP沙捞越候选人Kelvin Yii表示，DAP将专注于呈现正确的叙述，并强调州政府管理中的制衡机制的重要性。",
+      "importance": 4,
+      "tags_json": "[\"DAP\", \"Kelvin Yii\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"DAP\", \"Kelvin Yii\", \"Batu Lintang\"]",
+      "first_shown_date": null,
+      "body_text": "KUCHING, Dec 7 (Bernama) -- - DAP Sarawak will not engage in name-calling or petty politics in its campaign for the 13th Sarawak State Election, says DAP candidate for Batu Lintang, Dr Kelvin Yii.\n\nHe said instead, the party would focus on presenting a proper narrative and reinforcing the importance of checks and balances in the state administration.\n\nYii said the party would remain committed to raising issues affecting the people, despite being labelled a “scammer” by its political rival.\n\n“There cannot be zero opposition in any democratic country. That would be unhealthy and dangerous.\n\n“Growth, progress, development and even investments in any country must be supported by good governance and strong systems of accountability,” he told Bernama when met at a ceramah programme here today.\n\nThe Bandar Kuching MP was responding to remarks by a Gabungan Parti Sarawak (GPS) candidate, who reportedly accused DAP of using misleading campaign tactics likened to those employed by scam syndicates.\n\nThe Election Commission has set Dec 12 as polling day for the Sarawak election, with early voting tomorrow.\n\nFor the latest updates, visit https://election.bernama.com/prn/sarawak/2026/.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "古晋，12月7日（Bernama）——沙捞越民主行动党（DAP）候选人、巴图林当区候选人Kelvin Yii博士表示，在即将到来的第13届沙捞越州选举中，该党不会进行人身攻击或小政客行为。\n\n他指出，该党将专注于呈现一个恰当的故事，并强化州政府管理中制衡机制的重要性。\n\nYii表示，尽管其政治对手将其贴上“骗子”的标签，该党仍会致力于解决民众关切的问题。\n\n“任何民主国家都不可能完全没有反对派，那样会是不健康的，也是危险的。”\n\n“任何国家的增长、进步、发展以及投资都必须依靠良好的治理和强有力的问责制度的支持。”\n\n他在今天在此地参加一场演讲活动时对Bernama表示。\n\n该国会议员回应了Gabungan Parti Sarawak（GPS）候选人此前的言论，后者指控DAP使用了类似于诈骗集团的误导性竞选策略。\n\n选举委员会将沙捞越选举的投票日定在12月12日，明天开始进行提前投票。\n\n请访问 https://election.bernama.com/prn/sarawak/2026/ 获取最新消息。",
+      "tags": [
+        "DAP",
+        "Kelvin Yii"
+      ],
+      "entities": [
+        "DAP",
+        "Kelvin Yii",
+        "Batu Lintang"
+      ],
+      "detail_points": [
+        "DAP沙捞越候选人Kelvin Yii承诺不会进行人身攻击或小政客行为",
+        "DAP将专注于呈现正确的叙述并强调州政府问责制的重要性",
+        "DAP称尽管受到对手攻击，仍会继续关注民众问题"
+      ],
+      "direct_url": "http://www.bernama.com/en/news.php?id=2645178",
+      "related_sources": [
+        {
+          "source_name": "马新社 Bernama（英文）",
+          "url": "http://www.bernama.com/en/news.php?id=2645178"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "46c872423a835d33"
+      ],
+      "local_image": "images/46c872423a835d33.jpg"
+    },
+    {
+      "id": "622e31301aeee9cd",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/07/tesla-spacex-call-off-merger-talks-over-valuation-deadlock",
+      "source_id": "fmt_biz",
+      "source_name": "FMT Business",
+      "lang": "en",
+      "raw_title": "Tesla, SpaceX call off merger talks over valuation deadlock",
+      "raw_summary": "The collapse of the talks deals a potential setback to Elon Musk’s plans to unify his business empire and accelerate his AI ambitions.",
+      "image_url": "https://media.freemalaysiatoday.com/v3/2026/10/6dfce834-66fb-4c08-bf12-1af9beb4ea2a-tesla-spacex-logo-tile-211026.jpg",
+      "published_at": "2026-12-07T13:04:19+00:00",
+      "fetched_at": "2026-12-07T14:47:16.486000+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "特斯拉与SpaceX终止合并谈判",
+      "summary": "特斯拉与SpaceX因估值分歧终止合并谈判，股价波动。",
+      "importance": 4,
+      "tags_json": "[\"特斯拉\", \"SpaceX\"]",
+      "shock_level": "medium",
+      "sentiment": "negative",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"特斯拉\", \"SpaceX\"]",
+      "first_shown_date": null,
+      "body_text": "Tesla’s shares fell more than 9% in premarket trading, while SpaceX gained more than 2%.\n\nA successful deal would have ranked among the largest in history and unified Tesla’s energy, robotics and manufacturing operations and SpaceX’s rockets, Starlink satellite network and xAI business.\n\nMusk leads both the companies and has repeatedly touted the potential benefits of combining them.\n\nBoth Tesla and SpaceX are building Terfab, a chip manufacturing joint venture in Texas, which Musk has said is central to getting enough semiconductors to power the companies’ ambitions in AI and robotics.\n\nEarlier this year, he pointed to the growing overlap between the businesses, and in October said that the companies had formed special committees to explore a merger.\n\nHe added that he was not part of the discussions as he was a conflicted party.\n\nAny deal would have required approval from shareholders of both companies.\n\nIt would also have invited intense scrutiny from global regulators as Tesla has a large vehicle factory in Shanghai and SpaceX is a major Pentagon and US government contractor whose businesses are tied to national security.\n\nMusk, the world’s richest person, is worth about US$890 billion, according to Forbes.\n\nHe became the first person with a net worth above US$1 trillion when SpaceX went public on June 12, and nearly all of his fortune is tied up in the two companies.\n\nStay current - Follow FMT on WhatsApp, Google news and Telegram",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "特斯拉的股价在盘前交易中下跌了超过9%，而SpaceX的股价则上涨了超过2%。\n\n如果交易成功，这将是有史以来最大的几笔交易之一，并将统一特斯拉的能源、机器人和制造业务以及SpaceX的火箭、星链卫星网络和xAI业务。\n\n马斯克同时领导这两家公司，并多次强调合并的潜在好处。\n\n特斯拉和SpaceX都在德克萨斯州建设了一个芯片制造合资企业——Terfab，马斯克表示，这是获取足够半导体以支持公司在人工智能和机器人领域的雄心的关键。\n\n今年早些时候，他指出了两家公司业务之间的日益重叠，并在10月表示，两家公司已经成立了特别委员会来探讨合并的可能性。\n\n他还补充说，他没有参与这些讨论，因为他是一个利益冲突方。\n\n任何交易都需要获得两家公司股东的批准。\n\n此外，由于特斯拉在上海拥有大型汽车工厂，而SpaceX是主要的五角大楼和美国政府承包商，其业务与国家安全密切相关，因此任何交易都将受到全球监管机构的严格审查。\n\n据福布斯报道，世界首富马斯克的净资产约为8900亿美元。\n\n当SpaceX于6月12日上市时，他成为首位净资产超过1万亿美元的人，几乎所有的财富都集中在这两家公司身上。",
+      "tags": [
+        "特斯拉",
+        "SpaceX"
+      ],
+      "entities": [
+        "特斯拉",
+        "SpaceX"
+      ],
+      "detail_points": [
+        "特斯拉与SpaceX终止合并谈判",
+        "特斯拉股价下跌超过9%，SpaceX股价上涨超过2%",
+        "合并将统一特斯拉和SpaceX的业务，但需股东和监管机构批准"
+      ],
+      "direct_url": "https://www.freemalaysiatoday.com/category/business/2026/12/07/tesla-spacex-call-off-merger-talks-over-valuation-deadlock",
+      "related_sources": [
+        {
+          "source_name": "FMT Business",
+          "url": "https://www.freemalaysiatoday.com/category/business/2026/12/07/tesla-spacex-call-off-merger-talks-over-valuation-deadlock"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "622e31301aeee9cd"
+      ],
+      "local_image": "images/622e31301aeee9cd.jpg"
+    },
+    {
+      "id": "0430d8661b28c008",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/07/ihh-healthcare-to-transfer-gleneagles-india-stake-to-fortis",
+      "source_id": "fmt_biz",
+      "source_name": "FMT Business",
+      "lang": "en",
+      "raw_title": "IHH Healthcare to transfer Gleneagles India stake to Fortis",
+      "raw_summary": "IHH Healthcare Bhd’s wholly-owned subsidiary, Northern TK Venture Pte Ltd, will transfer its 99.2% equity interest in Gleneagles Healthcare India Pte Ltd to Fortis Healthcare Ltd.",
+      "image_url": "https://media.freemalaysiatoday.com/wp-content/uploads/2023/03/2dcf6321-ihh-healthcare-berhad-030323.jpg",
+      "published_at": "2026-12-07T12:36:00+00:00",
+      "fetched_at": "2026-12-07T14:47:16.486000+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "society",
+      "title": "IHH Healthcare转让Gleneagles India股权",
+      "summary": "IHH Healthcare将Gleneagles India股权转给Fortis，预计增加IHH在Fortis的持股比例，显示医疗行业跨国合作的趋势。",
+      "importance": 4,
+      "tags_json": "[\"IHH Healthcare\", \"Gleneagles India\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.6,
+      "policy_flag": true,
+      "entities_json": "[\"IHH Healthcare\", \"Gleneagles India\", \"Fortis\"]",
+      "first_shown_date": null,
+      "body_text": "Under these proposed transactions, IHH’s indirect wholly-owned subsidiary, Northern TK Venture Pte Ltd (NTK), will transfer its entire 99.2% equity interest in Gleneagles India to Fortis.\n\nIn exchange, IHH will receive newly issued Fortis shares valued at approximately ₹2,200 crore (about RM897.44 million).\n\nIHH said the transactions is subject to customary closing conditions and requisite Fortis shareholders’ and regulatory approvals.\n\n“Upon completion of the transactions in the first quarter of 2027, IHH’s shareholding in Fortis is expected to increase from approximately 31.2% to 35.4%,” it said in a statement.\n\nThe transactions support IHH’s ambition to be among the top three private healthcare providers in India and to expand bed capacity from more than 6,500 currently to 12,000 over the next three to five years.\n\nIHH Group COO and the Gleneagles India board chairman Ashok Pandit said bringing Gleneagles India and Fortis together under one platform is a natural next step, building on the strong foundation of the operations and maintenance partnership.\n\n“Together with fresh growth capital for Fortis, the consolidation reflects our confidence in the future of healthcare in India and our commitment to grow our investments in the country,” he said.\n\nThe consolidation will also strengthen IHH’s competitive positioning across existing and new markets by deepening Fortis’ presence in Mumbai and Bengaluru and bringing established hospital operations in Hyderabad and Chennai into its network.\n\nThe proposed capital infusion will help strengthen Fortis’ balance sheet and enhance its financial flexibility to pursue organic expansion and strategic acquisitions.\n\nStay current - Follow FMT on WhatsApp, Google news and Telegram",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "在这些拟议的交易中，IHH 的间接全资子公司北方TK投资私人有限公司（NTK）将向福斯转让其持有的Gleneagles India 99.2%的股权。\n\n作为交换，IHH 将收到价值约220亿印度卢比（约合8.9744亿令吉）的新发行福斯股份。\n\nIHH 表示，这些交易需满足常规交割条件，并获得福斯股东和相关监管机构的批准。\n\nIHH 在一份声明中表示：“预计在2027年第一季度完成这些交易后，IHH 在福斯的持股比例将从约31.2%增加到35.4%。”\n\n这些交易支持IHH 成为印度前三家私立医疗服务提供商之一的雄心，并计划在未来三到五年内将床位容量从目前的超过6,500张扩大到12,000张。\n\nIHH 集团首席运营官兼Gleneagles India董事会主席阿肖克·潘迪特表示，将Gleneagles India和福斯整合到一个平台上是自然而然的下一步，这将建立在双方运营和维护合作伙伴关系的强大基础上。\n\n“与Fortis注入新的增长资本一起，此次整合反映了我们对印度医疗保健未来充满信心，并且我们致力于在该国增加投资的承诺。”他说。\n\n此次整合还将通过加深Fortis在孟买和班加罗尔的影响力，并将海得拉巴和钦奈的成熟医院运营纳入其网络，从而加强IHH在现有和新市场的竞争力定位。”\n\n拟议中的资本注入将有助于加强Fortis的资产负债表，并增强其财务灵活性，以追求有机扩张和战略收购。”\n\n请保持关注 - 请在WhatsApp、Google新闻和Telegram上关注FMT",
+      "tags": [
+        "IHH Healthcare",
+        "Gleneagles India"
+      ],
+      "entities": [
+        "IHH Healthcare",
+        "Gleneagles India",
+        "Fortis"
+      ],
+      "detail_points": [
+        "IHH Healthcare将Gleneagles India 99.2%股权转给Fortis，交易后持股将从31.2%增至35.4%。",
+        "交易对价为约2200亿印度卢比（约897.44亿令吉）。",
+        "交易支持IHH在印度成为前三名私营医疗保健提供者，计划扩大床位容量至12000张。",
+        "交易将加强IHH在印度市场的竞争力，深化Fortis在孟买和班加罗尔的影响力。"
+      ],
+      "direct_url": "https://www.freemalaysiatoday.com/category/business/2026/12/07/ihh-healthcare-to-transfer-gleneagles-india-stake-to-fortis",
+      "related_sources": [
+        {
+          "source_name": "FMT Business",
+          "url": "https://www.freemalaysiatoday.com/category/business/2026/12/07/ihh-healthcare-to-transfer-gleneagles-india-stake-to-fortis"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "0430d8661b28c008"
+      ],
+      "local_image": "images/0430d8661b28c008.jpg"
+    },
+    {
+      "id": "5512460f72ff9780",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/07/eu-eases-merger-rules-to-help-firms-take-on-us-chinese-rivals",
+      "source_id": "fmt_biz",
+      "source_name": "FMT Business",
+      "lang": "en",
+      "raw_title": "EU eases merger rules to help firms take on US, Chinese rivals",
+      "raw_summary": "The new rules will allow Brussels to consider the impact of mergers on innovation, investment and companies’ resilience, while continuing to protect consumer rights.",
+      "image_url": "https://media.freemalaysiatoday.com/wp-content/uploads/2026/05/2904d23f-eu-flags.jpg",
+      "published_at": "2026-12-07T11:01:00+00:00",
+      "fetched_at": "2026-12-07T14:47:16.486000+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "politics",
+      "title": "欧盟放宽并购规则以应对中美竞争",
+      "summary": "欧盟放宽并购规则，旨在提升欧洲工业竞争力，应对中美挑战。",
+      "importance": 4,
+      "tags_json": "[\"欧盟\", \"美国\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"欧盟\", \"美国\", \"中国\"]",
+      "first_shown_date": null,
+      "body_text": "The biggest shake-up of the merger rulebook in two decades comes as the EU worries it will fall further behind the world’s biggest economies if it does not do more to boost European industry.\n\nUntil now, the EU has focused on prioritising consumers in its merger rulings, blocking deals if they risk higher prices and unfair competition – and the European Commission vowed it would continue to do so.\n\nHowever, the new rules, which come into force on Jan 1, also “reflect today’s changed geopolitical and trade context”, the commission, the bloc’s powerful competition regulator, said in a statement.\n\n“Our new merger guidelines provide a modern, predictable framework that recognise the changing realities of global competition,” commission president Ursula von der Leyen said in the statement.\n\n“We create the conditions for European companies to grow, innovate and achieve the scale they need to become global champions,” she said.\n\nBerlin and Paris have long urged changes to merger rules, particularly since the EU blocked a rail tie-up between Germany’s Siemens and France’s Alstom in 2019.\n\nThe hope had been to create a desperately desired European champion, like the aerospace sector’s Airbus, to face down the state-backed Chinese train maker CRRC.\n\nAt the time, Brussels feared the merger would have led to higher train fares.\n\n“European companies need room to grow, invest and innovate, and our markets need to stay open, competitive and able to withstand shocks,” EU competition chief Teresa Ribera said.\n\n“After 20 months of intensive work, our new merger guidelines are an important milestone in modernising European competition policy,” she said.\n\nThe shake-up comes after a landmark 2024 report by the economists Enrico Letta and Mario Draghi – the former head of the European Central Bank – warning that the bloc needed fundamental changes to keep up with the US and China.\n\nRibera insisted that consumer rights would be protected and that the new rules did not mean a free-for-all.\n\n“It is very obvious there is not a blank cheque,” she said.\n\n“Our core mission is to ensure a proper level playing field that looks into the future, but not at the cost of reducing options for consumers, or backing a kind of monopoly or oligopoly in a concrete market,” she said.\n\nUnder the new regime, Brussels will now take into account the impact of mergers and acquisitions on innovation and investment, as well as their ability to support the “resilience” of the companies involved.\n\nAs competition in the tech sector intensifies, the new rules also aim to facilitate tie-ups between innovative companies, or those driven by research and development projects.\n\nThe eased rules look set to have a significant impact in sectors such as telecoms, currently very fragmented in Europe.\n\nThe EU last month showed its willingness to create cross-border champions with its approval of Italian bank UniCredit’s takeover of Germany’s Commerzbank.\n\nStay current - Follow FMT on WhatsApp, Google news and Telegram",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "欧盟在二十年来最大的并购规则改革中，担心如果不采取更多措施促进欧洲工业发展，将落后于世界最大经济体。\n\n此前，欧盟在并购裁决中一直优先考虑消费者利益，如果交易可能带来更高的价格和不公平竞争，就会阻止这些交易——欧盟委员会承诺将继续这样做。\n\n然而，从1月1日起生效的新规则也“反映了今天改变的地缘政治和贸易背景”，欧盟委员会在一份声明中表示，该委员会是欧盟强大的竞争监管机构。\n\n“我们的新并购指导方针提供了一个现代、可预测的框架，认识到全球竞争格局的变化现实，”欧盟委员会主席乌尔苏拉·冯德莱恩在声明中说。\n\n“我们为欧洲公司创造条件，使其能够成长、创新并达到成为全球冠军所需的规模，”她在声明中说。\n\n柏林和巴黎长期以来一直敦促修改并购规则，特别是自2019年欧盟阻止德国西门子和法国阿尔斯通之间的铁路合并以来。\n\n希望是能够创建一个像航空航天领域的空客这样的欧洲冠军企业，以对抗得到国家支持的中国铁路制造商中车集团。\n\n当时，布鲁塞尔担心这次合并会导致火车票价上涨。\n\n‘欧洲公司需要成长的空间，需要投资和创新，我们的市场需要保持开放、竞争性和抵御冲击的能力，’欧盟竞争事务专员特蕾莎·里贝拉说。\n\n‘在历时20个月的密集工作后，我们新的合并指南是现代更新欧洲竞争政策的重要里程碑，’她说。\n\n这一改革是在经济学家恩里科·莱塔和马里奥·德拉吉的2024年里程碑报告之后进行的，德拉吉曾是欧洲央行的前负责人，警告说，欧盟需要根本性的变化才能跟上美国和中国的步伐。\n\n里贝拉坚持认为，消费者权益将得到保护，新的规则并不意味着放任自流。",
+      "tags": [
+        "欧盟",
+        "美国"
+      ],
+      "entities": [
+        "欧盟",
+        "美国",
+        "中国"
+      ],
+      "detail_points": [
+        "欧盟放宽并购规则，自2024年1月1日起生效。",
+        "新规考虑全球竞争现实，旨在促进欧洲公司成长和创新。",
+        "新规旨在应对中美竞争，欧盟希望提升欧洲工业竞争力。",
+        "新规强调保护消费者权益，但允许欧洲公司扩大规模和投资。"
+      ],
+      "direct_url": "https://www.freemalaysiatoday.com/category/business/2026/12/07/eu-eases-merger-rules-to-help-firms-take-on-us-chinese-rivals",
+      "related_sources": [
+        {
+          "source_name": "FMT Business",
+          "url": "https://www.freemalaysiatoday.com/category/business/2026/12/07/eu-eases-merger-rules-to-help-firms-take-on-us-chinese-rivals"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "5512460f72ff9780"
+      ],
+      "local_image": "images/5512460f72ff9780.jpg"
+    },
+    {
+      "id": "2edeb4fceaa27730",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/07/stocks-drop-as-traders-struggle-to-recover-from-latest-tech-led-losses",
+      "source_id": "fmt_biz",
+      "source_name": "FMT Business",
+      "lang": "en",
+      "raw_title": "Stocks drop as traders struggle to recover from latest tech-led losses",
+      "raw_summary": "Traders were also gearing up for the Federal Reserve's next policy meeting this week.",
+      "image_url": "https://media.freemalaysiatoday.com/wp-content/uploads/2026/06/b368f5cf-14107124.webp",
+      "published_at": "2026-12-07T10:46:19+00:00",
+      "fetched_at": "2026-12-07T14:47:16.486000+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "股市下跌，投资者对科技股反弹失去信心",
+      "summary": "股市下跌，投资者对科技股反弹失去信心，因最新数据显示美国就业市场疲软。",
+      "importance": 4,
+      "tags_json": "[\"股市\", \"科技股\"]",
+      "shock_level": "medium",
+      "sentiment": "negative",
+      "sentiment_score": 0.3,
+      "policy_flag": false,
+      "entities_json": "[\"股市\", \"科技股\"]",
+      "first_shown_date": null,
+      "body_text": "Traders were also gearing up for the Federal Reserve’s (Fed) next policy meeting this week, after data Friday showing a surprise loss of US jobs last month that tempered talk of a bumper interest rate hike.\n\nLast week’s rally in tech firms – which came off the back of a torrid November – came to a juddering halt Friday after the Wall Street Journal said ChatGPT-maker OpenAI’s fourth-quarter revenues were falling short of its internal targets.\n\nThe news reinforced long-running fears about the hundreds of billions of dollars companies have pumped into the artificial intelligence buildout in recent years and when they will see a return on that, if ever.\n\nThose concerns – as well as the prospect of rising interest rates – have been a major reason for a selloff that has hit the tech sector since the middle of the year, after a surge that pushed several markets and tech firms to record highs.\n\nThe Journal report sparked a tech rout in Asia led by Seoul’s plunge of 5% and losses of more than 2% for Tokyo and Taipei.\n\nTaipei plunged more than 5% as chipmakers suffered a heavy selloff after Taiwan’s government said it was reviewing an expansion of export controls on advanced semiconductors.\n\nThe move is part of a cooperation with the US to probe potential illegal transshipment of chips after the Nvidia scandal intensified scrutiny over its top-end semiconductors being smuggled into China.\n\nSeoul and Tokyo were also down along with Shanghai, Sydney, Seoul, Singapore, Bangkok, Wellington and Jakarta. Hong Kong, Mumbai and Manila bucked the trend.\n\nLondon was flat at the open, while Paris and Frankfurt edged down.\n\nUS futures slipped as Wall Street’s 23-hour trading day started, with Asian investors now able to buy and sell during the local market opening.\n\nBitcoin staged a comeback by climbing more than 7% to around US$48,200, a day after sinking to as low as US$40,875 on Sunday amid fears that AI threatens the encryption underpinning cryptocurrencies.\n\nThe digital unit – already under pressure following last month’s tech rout – has dived about 25% since Friday and is well down from its record high above US$126,000 touched in October 2025.\n\nMonday’s gains came after AI titans OpenAI and Anthropic said Saturday they had independently identified “weaknesses” in cryptography protocols but dismissed any “immediate threat” to the public.\n\nThe firms have revealed in recent months their AI models’ ability to solve complicated maths problems, raising concern that they could crack the codes that keep everyday online activity secure.\n\nOpenAI and Anthropic said in a joint statement they “promptly reported these weaknesses to the US government and have been working closely with them since then, including close consultation on what to disclose and when, while emphasising the need to move responsibly and quickly”.\n\nAccording to The New York Times, the National Security Agency asked OpenAI and Anthropic to suspend their cryptography research, but they appeared to confirm they are continuing to run encryption tests.\n\n“Slowing legitimate research will not prevent adversaries from making similar discoveries,” their statement said.\n\nMeanwhile, Michael Saylor, boss of majo",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "交易员们也在为本周即将举行的美国联邦储备委员会（美联储）下一次政策会议做准备，此前上周五公布的数据显示，上个月美国意外失去了工作岗位，这使得大幅加息的言论有所降温。\n\n上周科技股的反弹——这反弹是在经历了一个艰难的11月之后——在周五因《华尔街日报》报道，ChatGPT 制作商 OpenAI 的第四季度收入未能达到内部目标而戛然而止。\n\n这一消息强化了长期以来对近年来公司投入数百亿美元进行人工智能建设的担忧，以及它们何时能够获得回报，如果有的话。\n\n这些担忧——以及利率上升的前景——是自今年年中以来科技板块抛售的主要原因之一，当时科技市场和科技公司股价飙升至历史高位。\n\n《华尔街日报》的报道引发了亚洲科技股的抛售，首尔股市暴跌5%，东京和台北股市分别下跌超过2%。\n\n台北股市暴跌超过5%，因为台湾政府表示正在审查对先进半导体出口管制的扩大，导致芯片制造商遭受了严重的抛售。\n\n这一举措是与美国合作调查潜在非法芯片转运的一部分，随着英伟达事件加剧了对该公司高端半导体被走私到中国的审查。\n\n首尔、东京、上海、悉尼、新加坡、曼谷、惠灵顿和雅加达股市下跌。香港、孟买和马尼拉则逆向而行。\n\n伦敦股市开盘持平，而巴黎和法兰克福股市小幅下跌。\n\n美国股市期货下跌，因为华尔街的23小时交易日开始，亚洲投资者现在可以在当地市场开盘时进行买卖。\n\n比特币反弹，上涨超过7%，至约48,200美元，此前一天曾跌至40,875美元，市场担心人工智能可能威胁到支撑加密货币的加密技术。\n\n这一数字货币在上个月科技股暴跌后已经面临压力，自周五以来已下跌约25%，远低于2025年10月触及的历史高点126,000美元。",
+      "tags": [
+        "股市",
+        "科技股"
+      ],
+      "entities": [
+        "股市",
+        "科技股"
+      ],
+      "detail_points": [
+        "股市下跌，投资者对科技股反弹失去信心。",
+        "OpenAI第四季度收入未达内部目标，加剧科技股担忧。",
+        "亚洲股市普遍下跌，尤其是韩国、日本和台湾。",
+        "加密货币比特币反弹，但整体科技股市场仍处于下跌趋势。"
+      ],
+      "direct_url": "https://www.freemalaysiatoday.com/category/business/2026/12/07/stocks-drop-as-traders-struggle-to-recover-from-latest-tech-led-losses",
+      "related_sources": [
+        {
+          "source_name": "FMT Business",
+          "url": "https://www.freemalaysiatoday.com/category/business/2026/12/07/stocks-drop-as-traders-struggle-to-recover-from-latest-tech-led-losses"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "2edeb4fceaa27730"
+      ],
+      "local_image": "images/2edeb4fceaa27730.webp"
+    },
+    {
+      "id": "a518ae44fc02795a",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/07/anwar-urges-mcmc-to-speed-up-internet-coverage-for-ipgs-matriculation-colleges/246365",
+      "source_id": "malaymail_my",
+      "source_name": "Malay Mail 国内政经",
+      "lang": "en",
+      "raw_title": "Anwar urges MCMC to speed up Internet coverage for IPGs, matriculation colleges",
+      "raw_summary": "KUALA LUMPUR, Dec 7 — Prime Minister Datuk Seri Anwar Ibrahim has urged the Malaysian Communications and Multimedi...",
+      "image_url": "https://www.malaymail.com/malaymail/uploads/images/2026/12/07/378557.webp",
+      "published_at": "2026-12-07T10:46:00+00:00",
+      "fetched_at": "2026-12-07T14:47:16.486000+00:00",
       "category_hint": "politics",
       "processed": 1,
       "processed_mode": "llm",
       "is_relevant": 1,
       "category": "society",
-      "title": "沙捞越选举：巴枯水电站效益应惠及当地居民",
-      "summary": "沙捞越政府强调巴枯水电站的经济效益应转化为当地居民的生活改善，特别是贝尔加和卡皮特地区。",
+      "title": "安瓦尔敦促MCMC加快IPGs和预科学院的互联网覆盖",
+      "summary": "马来西亚总理安瓦尔·易卜拉欣敦促马来西亚通信与多媒体委员会（MCMC）加快互联网覆盖到教师教育学院（IPGs）和预科学院，以确保更多学生能够获得高质量的互联网连接进行学习。",
       "importance": 4,
-      "tags_json": "[\"巴枯水电站\", \"贝尔加\"]",
+      "tags_json": "[\"Anwar Ibrahim\", \"MCMC\"]",
       "shock_level": "medium",
       "sentiment": "positive",
-      "sentiment_score": 0.5,
-      "policy_flag": true,
-      "entities_json": "[\"巴枯水电站\", \"贝尔加\", \"卡皮特\"]",
-      "first_shown_date": null,
-      "body_text": "BELAGA (Sarawak), Dec 7 (Bernama) -- The economic benefits of the Bakun Hydroelectric Dam must translate into improved quality of life and well-being for the local community, particularly residents of Belaga and the Kapit Division.\n\nAlmost three decades after making way for the construction of the dam, the aspirations of the local community have moved beyond the provision of basic amenities to include efforts to build economic strength.\n\nWhile Bakun has strengthened Sarawak's position in the hydroelectric power sector, communities in the resettlement areas want the economic benefits generated by the project to create more opportunities for them to increase their income, build careers and expand businesses without having to migrate to urban areas.\n\nPunan National Association (PNA) president Daniel Batin said the success of the dam should not be measured solely by its electricity generation capacity and contribution to Sarawak's economy, but also by the extent to which the local community benefits from the development.\n\n“Special attention must be given to communities relocated to Sungai Asap, particularly in terms of livelihood recovery, job opportunities and the development of the agriculture and entrepreneurship sectors.\n\n“Issues relating to compensation, customary land rights and the preservation of the community's cultural heritage must also continue to receive attention,” he told Bernama here recently.\n\nHe said the road network also needed to be further improved to facilitate residents' mobility and ensure smoother transportation of agricultural produce to economic centres such as Bintulu and Miri.\n\nDaniel said economic opportunities should continue to be expanded for local residents, particularly through participation in the supply, transportation and services sectors.\n\nHe also stressed the importance of improving access to education, healthcare, clean water, electricity and telecommunications to support the community's overall socioeconomic development.\n\nMeanwhile, Uma Ukit longhouse headman in Belaga, Ngarik Lijap, 64, said the construction of the dam had brought major changes to the lives of the Ukit ethnic community, particularly in terms of resettlement, basic amenities and socioeconomic development.\n\nHe said the community, comprising 93 longhouse households, was among the first groups relocated from their original settlement in Ulu Balui to the Bakun Resettlement Scheme in Sungai Asap in 1998 following the construction of the Bakun Hydroelectric Project.\n\nHe said residents had become increasingly able to adapt to their new surroundings and had also enjoyed an improved standard of living through infrastructure facilities and continued support from government agencies and the dam operator, Sarawak Energy Berhad (SEB).\n\n“Although residents faced various challenges in adapting to their new surroundings during the initial stages of relocation, the assistance provided since 1998 has greatly helped improve their lives and living standards.\n\n“Among the initiatives that have directly benefited the community are agricultural training and financial assistance from SEB and relevant government departments, as well as guidance in handicraft produ",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "沙捞越，12月7日（Bernama）——巴枯水电站的经济效益必须转化为当地社区，尤其是贝拉加和卡皮特区居民生活质量的提升和福祉的改善。\n\n在为大坝建设让路近三十年后，当地社区的期望已经超越了基本设施的提供，转而寻求增强经济实力的努力。\n\n虽然巴枯增强了沙捞越在水电发电领域的地位，但搬迁地区的社区希望该项目产生的经济效益能够为他们创造更多的机会，增加收入，建立职业生涯并扩展业务，而无需迁移到城市地区。\n\n巴枯民族协会（Punan National Association，PNA）主席丹尼尔·巴丁表示，大坝的成功不应仅以其发电能力和对沙捞越经济的贡献来衡量，还应体现在当地社区从发展项目中受益的程度上。\n\n“必须特别关注被搬迁到砂瓦伊河阿萨普河段的社区，尤其是在生计恢复、就业机会以及农业和创业领域的发展方面。”\n\n“补偿问题、传统土地权利以及社区文化遗产的保护等问题也必须继续受到关注。”\n\n他最近在接受Bernama采访时说。\n\n他说，还需要进一步改善道路网络，以方便居民出行，并确保农产品能够更顺畅地运往如宾图鲁和美里这样的经济中心。\n\n丹尼尔表示，应继续为当地居民扩大经济机会，特别是通过参与供应、运输和服务等行业。\n\n他还强调了改善教育、医疗、清洁用水、电力和电信接入的重要性，以支持社区的整体经济社会发展。\n\n与此同时，来自巴拉加的乌卡特长屋头目乌玛·乌基特（Uma Ukit），64岁，表示大坝的建设给乌卡特族社区带来了重大变化，尤其是在安置、基本设施和社会经济发展的方面。\n\n他说，该社区由93个长屋家庭组成，是首批在1998年大坝项目建成后从乌卢巴鲁原住地搬迁到沙捞越河沙普的大坝安置计划中的第一批群体。\n\n他表示，居民们逐渐适应了新环境，并通过基础设施设施和政府机构以及大坝运营商沙捞越能源有限公司（SEB）的持续支持，生活水平得到了提高。",
-      "tags": [
-        "巴枯水电站",
-        "贝尔加"
-      ],
-      "entities": [
-        "巴枯水电站",
-        "贝尔加",
-        "卡皮特"
-      ],
-      "detail_points": [
-        "巴枯水电站应惠及当地居民，特别是Belaga和Kapit地区的居民，改善生活质量。",
-        "Punan National Association主席Daniel Batin强调，水电站的成功不应仅衡量于发电能力和经济贡献，还应关注当地社区的受益程度。",
-        "需特别关注Sungai Asap地区居民的生计恢复、就业机会和农业及创业发展。",
-        "需改善道路网络，方便居民出行和农产品运输。"
-      ],
-      "direct_url": "http://www.bernama.com/en/news.php?id=2644930",
-      "related_sources": [
-        {
-          "source_name": "马新社 Bernama（英文）",
-          "url": "http://www.bernama.com/en/news.php?id=2644930"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "fa032b4c24e26802"
-      ],
-      "local_image": ""
-    },
-    {
-      "id": "d67f23f214eab912",
-      "url": "http://www.bernama.com/en/news.php?id=2644942",
-      "source_id": "bernama_en",
-      "source_name": "马新社 Bernama（英文）",
-      "lang": "en",
-      "raw_title": "General : Trans-Borneo Railway Study Completed, To Be Presented To Federal Cabinet Ã¢ÂÂ Ewon",
-      "raw_summary": "KOTA KINABALU, Dec 7 (Bernama) -- A study on the proposed Trans-Borneo Railway project under the Transport Ministry was completed in August, the Sabah state assembly was told today.",
-      "image_url": "",
-      "published_at": "2026-12-07T08:45:02.155099+00:00",
-      "fetched_at": "2026-12-07T08:45:02.317491+00:00",
-      "category_hint": "politics",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "politics",
-      "title": "跨婆罗洲铁路研究完成，将呈交联邦内阁审议",
-      "summary": "交通部完成跨婆罗洲铁路项目研究，预计很快呈交联邦内阁审议。",
-      "importance": 4,
-      "tags_json": "[\"Trans-Borneo Railway\", \"Federal Cabinet\"]",
-      "shock_level": "medium",
-      "sentiment": "neutral",
       "sentiment_score": 0.3,
       "policy_flag": true,
-      "entities_json": "[\"Trans-Borneo Railway\", \"Federal Cabinet\", \"Sabah Industrial Development, Entrepreneurship and Transport Minister\"]",
+      "entities_json": "[\"Anwar Ibrahim\", \"MCMC\", \"IPGs\"]",
       "first_shown_date": null,
-      "body_text": "KOTA KINABALU, Dec 7 (Bernama) -- A study on the proposed Trans-Borneo Railway project under the Transport Ministry was completed in August, the Sabah state assembly was told today.\n\nDeputy Chief Minister III Datuk Ewon Benedick, who is also Sabah Industrial Development, Entrepreneurship and Transport Minister, said the study was expected to be presented to the Federal Cabinet soon for consideration and further action.\n\n“I have also asked the Transport Ministry to present the findings to the Sabah State Cabinet,” he said in reply to Datuk Seri Dr Jeffrey Kitingan (STAR-Tambunan) during the question-and-answer session.\n\nJeffrey wanted to know whether the state government would work with the Federal Government to build a railway line linking Sepanggar to Keningau through a tunnel under the Crocker Range, as well as develop an inland port and industrial area in Keningau.\n\nEwon said the state government was open to working with the Federal Government to study rail infrastructure proposals that could improve connectivity, boost economic growth and create new development opportunities in Sabah’s interior, including Keningau.\n\nHe said the Sabah State Railway Department was currently conducting a feasibility study on a proposed rail link from Putatan Station to Kota Kinabalu Industrial Park and then to Sepanggar Port. The study is expected to be completed in February next year.\n\nEwon said the proposal to build a railway line through a tunnel under the Crocker Range, along with an inland port and industrial area in Keningau, required further study.\n\nThis would include assessments of its technical feasibility, development costs, socioeconomic impact and the suitability of the proposed route before any decision could be made, he said.\n\nMeanwhile, State Local Government and Housing Minister Datuk Dr Mohd Arifin Mohd Arif said the construction of the South West Coast Sanitary Landfill in Mandahan, near Kimanis, was expected to begin next year.\n\nHe said the RM47 million project, funded by the Housing and Local Government Ministry through the National Solid Waste Management Department (JPSPN), would be carried out in five phases.\n\nIt would include sanitary landfill facilities and suitable pollution control systems.\n\n“This is an important project to improve solid waste management in a more systematic, sustainable and environmentally friendly manner, particularly in Sabah’s south-west coast area,” he said.\n\nMohd Arifin said construction could only begin after all technical requirements, environmental approvals and clearances from the relevant authorities had been obtained.\n\nHe said the project would be carried out in phases, with work expected to begin in 2027.\n\nThe actual start and completion dates would be confirmed once all necessary approvals were obtained and the implementing agency had finalised the schedule.",
+      "body_text": "KUALA LUMPUR, Dec 7 — Prime Minister Datuk Seri Anwar Ibrahim has urged the Malaysian Communications and Multimedia Commission (MCMC) to expedite the expansion of Internet coverage to teacher education institutes (IPGs) and matriculation colleges to ensure more students have access to quality Internet connectivity for learning.\n\n“I appreciate MCMC’s efforts to expand Internet coverage at public institutions of higher learning (IPTAs), as well as educational and training institutions under Mara and Kesuma (Human Resources Ministry), involving a total cost of RM663 million. I have also asked MCMC to expedite the expansion of coverage to IPGs and matriculation colleges to ensure more students have access to quality Internet connectivity for learning,” he said in a Facebook post.\n\nEarlier, Anwar chaired the fourth meeting of the Council of Digital Economy and the Fourth Industrial Revolution (MED4IRN) for 2026 to review the progress in implementing the national digital agenda as well as measures to extend its benefits to the people and economic sectors.\n\nHe said the meeting also discussed issues involving digital business platforms, which required immediate coordination between ministries and agencies.\n\nIn this regard, the Prime Minister urged CEDIFORCE to step up engagement efforts to ensure local traders have fair opportunities to compete without compromising consumer interests.\n\n“What is important is that digital progress must bring tangible benefits, whether through better access to education, greater convenience in daily activities or wider business opportunities for the people,” he said. — Bernama",
       "summary_basis": "fulltext",
       "detail_zh": "",
       "resolved_url": "",
-      "body_zh": "亚庇，12月7日（Bernama）——据今天在沙巴州议会会议上告知，交通部负责的跨婆罗洲铁路项目研究已于8月完成。\n\n沙巴工业发展、创业及交通部副部长兼三等副首席部长欧文·本德克表示，该研究预计很快将呈交联邦内阁审议并进一步采取行动。\n\n“我已要求交通部将研究结果呈交沙巴州内阁。”他在回答沙巴州议员Jeffrey Kitingan（STAR-Tambunan）的问题时说。\n\nJeffrey询问沙巴州政府是否会与联邦政府合作，修建一条从Sepanggar经克罗克山隧道连接至Keningau的铁路线，并在Keningau发展内陆港口和工业区。\n\nEwon表示，沙巴州政府愿意与联邦政府合作研究铁路基础设施提案，以改善连接性、促进经济增长并为沙巴内陆地区，包括Keningau，创造新的发展机遇。\n\n他表示，沙巴州铁路部门目前正在对从Putatan车站至亚庇工业区，然后至Sepanggar港口的铁路连接线进行可行性研究，预计该研究将于明年2月完成。\n\n埃翁表示，穿越克罗克山脉隧道修建铁路线的提议，以及在肯宁瑙建设内陆港口和工业区，需要进一步研究。\n\n这将包括对其技术可行性、开发成本、社会经济影响以及拟议路线的适宜性进行评估，然后才能做出决定，他说。\n\n与此同时，沙捞越州地方政府和住房部长拿督莫哈末阿里芬·莫哈末阿里表示，位于金曼斯附近的曼达汉西南海岸卫生填埋场的建设预计将于明年开始。\n\n他表示，由住房与地方政府部通过国家固体废物管理局（JPSPN）资助的4700万林吉特项目将分五个阶段进行。\n\n该项目将包括卫生填埋设施和适当的污染控制系统。\n\n“这是一个重要的项目，旨在以更系统、可持续和环保的方式改善固体废物管理，特别是在沙捞越西南海岸地区，”他说。",
+      "body_zh": "吉隆坡，12月7日 — 马来西亚总理丹斯里慕尤丁敦促马来西亚通讯及多媒体委员会（MCMC）加快在教师教育学院（IPGs）和预科学院扩展互联网覆盖，以确保更多学生能够获得高质量的互联网连接进行学习。\n\n“我赞赏MCMC在扩展公立高等教育机构（IPTAs）以及马拉和凯斯玛（人力资源部）下属教育和培训机构的互联网覆盖方面所做的努力，涉及总成本为6亿6300万令吉。我也要求MCMC加快在IPGs和预科学院扩展互联网覆盖，以确保更多学生能够获得高质量的互联网连接进行学习，”他在脸书上发布的一条帖子中说。\n\n此前，慕尤丁主持了2026年马来西亚数字经济和第四次工业革命委员会（MED4IRN）的第四次会议，以审查实施国家数字议程的进展情况以及扩大其利益的措施。\n\n他表示，会议还讨论了涉及数字商务平台的问题，需要各部门和机构之间立即协调。\n\n在这方面，总理敦促CEDIFORCE加强沟通，确保本地商贩有公平的机会竞争，而不损害消费者利益。\n\n“重要的是，数字进步必须带来实际利益，无论是通过更好的教育机会、日常活动中的更大便利，还是为人们提供更多商业机会。” —— 伯纳姆通讯",
       "tags": [
-        "Trans-Borneo Railway",
-        "Federal Cabinet"
+        "Anwar Ibrahim",
+        "MCMC"
       ],
       "entities": [
-        "Trans-Borneo Railway",
-        "Federal Cabinet",
-        "Sabah Industrial Development, Entrepreneurship and Transport Minister"
+        "Anwar Ibrahim",
+        "MCMC",
+        "IPGs"
       ],
       "detail_points": [
-        "跨婆罗洲铁路项目研究完成，预计呈交联邦内阁审议。",
-        "Sabah工业发展、创业和运输部长Ewon Benedick表示，研究结果将提交给Sabah州内阁审议。",
-        "Sabah州铁路部门正进行从Putatan站到Kota Kinabalu工业区再到Sepanggar港的铁路可行性研究，预计相关年相关月完成。",
-        "需进一步研究铁路隧道、内陆港口和工业区的可行性、成本、社会经济影响和路线适宜性。"
+        "安瓦尔敦促MCMC加快IPGs和预科学院的互联网覆盖，以确保更多学生获得高质量的网络连接",
+        "MCMC已投入6.63亿令吉扩展公共高等教育机构和教育培训机构的互联网覆盖",
+        "会议讨论了数字经济和工业革命的进展，强调了数字进步带来的实际利益"
       ],
-      "direct_url": "http://www.bernama.com/en/news.php?id=2644942",
+      "direct_url": "https://www.malaymail.com/news/malaysia/2026/12/07/anwar-urges-mcmc-to-speed-up-internet-coverage-for-ipgs-matriculation-colleges/246365",
       "related_sources": [
         {
-          "source_name": "马新社 Bernama（英文）",
-          "url": "http://www.bernama.com/en/news.php?id=2644942"
+          "source_name": "Malay Mail 国内政经",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/07/anwar-urges-mcmc-to-speed-up-internet-coverage-for-ipgs-matriculation-colleges/246365"
         }
       ],
       "source_count": 1,
       "merged_ids": [
-        "d67f23f214eab912"
+        "a518ae44fc02795a"
       ],
-      "local_image": ""
+      "local_image": "images/a518ae44fc02795a.webp"
     },
     {
-      "id": "93eae080a5338803",
-      "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/07/anwar-urges-talks-to-resolve-dispute-over-century-old-perak-monastery",
+      "id": "937389ff9cffe3da",
+      "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/07/sarawak-deputy-minister-disputes-dap-s-claim-on-free-varsity-education",
       "source_id": "fmt_nation",
       "source_name": "FMT Nation",
       "lang": "en",
-      "raw_title": "Anwar urges talks to resolve dispute over century-old Perak monastery",
-      "raw_summary": "The prime minister says the monastery's heritage value and the local community's beliefs must be respected.",
-      "image_url": "https://media.freemalaysiatoday.com/v3/2026/12/f057bd04-b706-43e5-9ff3-15e42d2c2656-Dhamma-Sakyamuni-Caves-Monastery-pic-resize.jpg",
-      "published_at": "2026-12-07T08:30:00+00:00",
-      "fetched_at": "2026-12-07T08:45:02.317491+00:00",
+      "raw_title": "Sarawak deputy minister disputes DAP’s claim on free varsity education",
+      "raw_summary": "State deputy minister of education, innovation and talent development Dr Annuar Rapaee says Sarawak students pursuing studies elsewhere also receive various forms of financial assistance.",
+      "image_url": "https://media.freemalaysiatoday.com/wp-content/uploads/2024/05/0e9260bb-annuar-rapaee-fb-100524-1.webp",
+      "published_at": "2026-12-07T10:45:00+00:00",
+      "fetched_at": "2026-12-07T14:47:16.486000+00:00",
       "category_hint": "politics",
       "processed": 1,
       "processed_mode": "llm",
       "is_relevant": 1,
-      "category": "politics",
-      "title": "安瓦尔敦促对话解决百年寺庙争议",
-      "summary": "安瓦尔在Facebook上呼吁就百年寺庙争议进行对话，强调保护当地文化遗产和历史价值。",
+      "category": "society",
+      "title": "沙捞越副部长驳斥DAP关于免费大学教育的声明",
+      "summary": "沙捞越教育、创新和人才发展部副部长安努亚·拉帕伊反驳了民主行动党关于近90%的沙捞越学生未获得学分制（FTES）资助的声明，指出该计算忽略了其他形式的财政支持。",
       "importance": 4,
-      "tags_json": "[\"Anwar Ibrahim\", \"YTL\"]",
+      "tags_json": "[\"Annuar Rapaee\", \"DAP\"]",
       "shock_level": "medium",
       "sentiment": "neutral",
       "sentiment_score": 0.3,
       "policy_flag": true,
-      "entities_json": "[\"Anwar Ibrahim\", \"YTL\", \"Perak monastery\"]",
+      "entities_json": "[\"Annuar Rapaee\", \"DAP\", \"Chong Chieng Jen\"]",
       "first_shown_date": null,
-      "body_text": "In a Facebook post, Anwar said that the community’s heritage, history and beliefs must be given due attention.\n\n“I have informed YTL to be sensitive to the community’s sensitivities and to preserve the interests of this old monastery, which has historical and heritage value for the local community,” he said.\n\n“The government’s policy is clear, which is to preserve existing houses of worship, with safety and regulatory compliance addressed properly and responsibly.”\n\nAssociated Pan Malaysia Cement (APMC), a YTL Cement subsidiary, holds the lease on the land on which the monastery is located.\n\nIn 2023, APMC reportedly won an appeal to evict the monastery from the land.\n\nIn August, the monks urged the government to declare the monastery and the surrounding hillside a national heritage site.\n\nThe monastery has also reportedly said a blockade by APMC stopped devotees from entering for the annual Kathina ceremony.\n\nStay current - Follow FMT on WhatsApp, Google news and Telegram",
+      "body_text": "This overlooks other forms of financial support available to Sarawakian students, says Sarawak deputy minister of education, innovation and talent development Dr Annuar Rapaee.\n\nAnnuar was responding to Sarawak DAP chairman Chong Chieng Jen’s claim that nearly 90% of Sarawakians pursuing bachelor’s degrees nationwide were not covered by FTES.\n\nAnnuar said Chong’s calculations were based on estimated Sarawakian university enrolment nationwide and excluded other state-funded assistance, such as scholarships, convertible education loans and loan repayment incentives, Bernama reported.\n\nHe said the proportion of students expected to benefit from FTES at the four participating Sarawak-owned institutions was about 52% at Swinburne University of Technology Sarawak Campus, 48% at Curtin University Malaysia, 74.7% at University of Technology Sarawak and 50% at i-CATS University College.\n\n“Therefore, the claim that nearly 90% of Sarawakian students are excluded from free tertiary education is definitely incorrect,” he said.\n\nAnnuar, the Gabungan Parti Sarawak-Parti Pesaka Bumiputera Bersatu (GPS-PBB) candidate for the Nangka state seat, said Sarawakian students pursuing their studies elsewhere were not necessarily without financial assistance.\n\nHe said Yayasan Sarawak awarded scholarships to some students, while the majority received education loans that could be partially converted into scholarships if they performed well academically.\n\nStudents with good results could also apply for loan repayment reductions ranging from 25% to 75%.\n\n“This means that although they may not be covered directly under FTES, their education is still heavily subsidised through scholarships or convertible loans,” Annuar said.\n\nAnnuar said Sarawakian graduates with National Higher Education Fund Corporation (PTPTN) loans were also eligible for a state-funded repayment incentive.\n\nUnder the initiative, the Sarawak government pays 30% of the outstanding PTPTN loan balance once an eligible borrower has repaid at least 30% of the original loan.\n\nHe said more than RM114 million had been spent on this initiative, benefitting more than 30,000 Sarawakian borrowers.\n\nAnnuar said the state government was studying the possibility of extending free tertiary education to Sarawakian students at Universiti Malaysia Sarawak (Unimas), Universiti Putra Malaysia Bintulu Campus and Universiti Teknologi Mara (UiTM) Sarawak.\n\n“Following my discussions with the vice-chancellor of Unimas and the heads of UPM Bintulu and UiTM Sarawak, we should be able to implement it,” he said.\n\nChong had previously claimed that nearly 90% of Sarawakians pursuing bachelor’s degrees nationwide were not covered by FTES, which currently covers 64 programmes at four Sarawak-owned institutions.\n\nHe estimated that about 58,500 Sarawakians were pursuing bachelor’s degrees nationwide, compared with 6,246 students who had accepted FTES offers as of Sept 30.\n\nStay current - Follow FMT on WhatsApp, Google news and Telegram",
       "summary_basis": "fulltext",
       "detail_zh": "",
       "resolved_url": "",
-      "body_zh": "安瓦尔在Facebook上发文表示，必须重视社区的遗产、历史和信仰。\n\n“我已经通知YTL要对社区的敏感性保持敏感，并保护这座具有历史和文化遗产价值的老寺庙的利益。”他说道。\n\n“政府的政策很明确，就是要妥善且负责任地保护现有的宗教场所，确保安全和符合监管要求。”\n\nYTL水泥的关联公司——关联潘马水泥（APMC）持有该寺庙所在地的土地租赁权。\n\n2023年，APMC据报道成功上诉，要求驱逐寺庙。\n\n今年8月，僧侣们敦促政府将寺庙及其周围的山坡列为国家级文化遗产。\n\n该寺庙还表示，APMC 的封锁阻止了信徒参加一年一度的卡西纳仪式。\n\n请关注 FMT 在 WhatsApp、Google 新闻和 Telegram 上的最新动态",
+      "body_zh": "沙捞越教育、创新和人才发展部副部长安努尔·拉帕伊博士表示，这忽视了其他形式的财政支持，这些支持可供沙捞越学生使用。\n\n安努尔正在回应沙捞越民主行动党主席钟顺勤关于全国近90%的沙捞越学生正在攻读学士学位但未被FTES（免费大学教育计划）覆盖的说法。\n\n安努尔表示，钟顺勤的计算基于对全国沙捞越学生入学人数的估算，并排除了其他州政府资助的援助，如奖学金、可转换教育贷款和贷款偿还激励措施，据Bernama报道。\n\n他指出，在参与的四所沙捞越拥有的机构中，预计受益于FTES的学生比例分别为斯威本科技大学沙捞越校区的52%、 Curtin大学马来西亚分校的48%、沙捞越科技大学的74.7%和i-CATS大学学院的50%。\n\n“因此，近90%的沙捞越学生被排除在免费高等教育之外的说法显然是不正确的，”他说。\n\n作为Gabungan Parti Sarawak-Parti Pesaka Bumiputera Bersatu (GPS-PBB)的候选人，安努尔表示，正在其他地方攻读学位的沙捞越学生未必没有财政援助。\n\n他说，沙捞越基金会向一些学生颁发了奖学金，而大多数学生则获得了教育贷款，如果他们的学术成绩优异，这些贷款可以部分转换为奖学金。”\n\n成绩优异的学生还可以申请贷款减免，减免比例从25%到75%不等。”\n\n“这意味着虽然他们可能不直接符合每学分学费补贴（FTES）的覆盖范围，但他们的教育仍然通过奖学金或可转换贷款得到了大量补贴，”安努尔说。”\n\n安努尔表示，持有国民高等教育基金公司（PTPTN）贷款的沙捞越毕业生也有资格获得州政府资助的还款激励。”\n\n根据该倡议，一旦符合条件的借款人至少偿还了原始贷款的30%，州政府将支付剩余贷款余额的30%。”\n\n他说，该倡议已经花费了超过1.14亿林吉特，惠及了超过3万名沙捞越借款人。”",
       "tags": [
-        "Anwar Ibrahim",
-        "YTL"
+        "Annuar Rapaee",
+        "DAP"
       ],
       "entities": [
-        "Anwar Ibrahim",
-        "YTL",
-        "Perak monastery"
+        "Annuar Rapaee",
+        "DAP",
+        "Chong Chieng Jen"
       ],
       "detail_points": [
-        "安瓦尔敦促对话解决百年寺庙争议，保护寺庙的历史和文化遗产。",
-        "YTL子公司Associated Pan Malaysia Cement持有寺庙土地的租赁权，2023年赢得驱逐寺庙的上诉。",
-        "寺庙要求政府将寺庙及其周围山地列为国家遗产。",
-        "寺庙称APMC的封锁阻止信徒参加年度Kathina仪式。"
+        "沙捞越副部长驳斥DAP关于免费大学教育的声明，称90%学生未受惠说法不准确",
+        "FTES覆盖比例在不同大学和学院有所不同，最高为74.7%，最低为48%",
+        "Sarawakian学生可通过奖学金、教育贷款等方式获得资助"
       ],
-      "direct_url": "https://www.freemalaysiatoday.com/category/nation/2026/12/07/anwar-urges-talks-to-resolve-dispute-over-century-old-perak-monastery",
+      "direct_url": "https://www.freemalaysiatoday.com/category/nation/2026/12/07/sarawak-deputy-minister-disputes-dap-s-claim-on-free-varsity-education",
       "related_sources": [
         {
           "source_name": "FMT Nation",
-          "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/07/anwar-urges-talks-to-resolve-dispute-over-century-old-perak-monastery"
+          "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/07/sarawak-deputy-minister-disputes-dap-s-claim-on-free-varsity-education"
         }
       ],
       "source_count": 1,
       "merged_ids": [
-        "93eae080a5338803"
+        "937389ff9cffe3da"
       ],
-      "local_image": "images/93eae080a5338803.jpg"
+      "local_image": "images/937389ff9cffe3da.webp"
     },
     {
-      "id": "762cb7fb78f0b91e",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1HaHVPTkh6TmhjZ1lnMUJIX3drTGhrdVdnX09BSWVLT25MQkNTMldlcHJ6QVNJS2VkcHkyemlIMDR5a051VDdsaGlnVDFISVQ4?oc=5",
-      "source_id": "gnews_en_policy",
-      "source_name": "The Edge Malaysia",
+      "id": "658878f8006ebe80",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/07/ringgit-ends-higher-against-us-dollar-major-currencies",
+      "source_id": "fmt_biz",
+      "source_name": "FMT Business",
       "lang": "en",
-      "raw_title": "Mizuho expects BNM to raise OPR to 3% by March",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-07T08:27:44+00:00",
-      "fetched_at": "2026-12-07T08:45:02.317491+00:00",
-      "category_hint": "politics",
+      "raw_title": "Ringgit ends higher against US dollar, major currencies",
+      "raw_summary": "Weaker-than-expected US labour market data and Fitch Ratings’ upward revision of Malaysia’s sovereign credit rating outlook lifted the ringgit.",
+      "image_url": "https://media.freemalaysiatoday.com/wp-content/uploads/2023/03/555cc4c5-us-vs-ringgit-up-fmt-260323-1.jpg",
+      "published_at": "2026-12-07T10:30:00+00:00",
+      "fetched_at": "2026-12-07T14:47:16.486000+00:00",
+      "category_hint": "economy",
       "processed": 1,
       "processed_mode": "llm",
       "is_relevant": 1,
       "category": "economy",
-      "title": "Mizuho预计马来西亚央行将提高隔夜政策利率至3%",
-      "summary": "Mizuho预测马来西亚国家银行将在3月前将隔夜政策利率提高至3%。",
+      "title": "林吉特兑美元及其他主要货币走强",
+      "summary": "马来西亚国家银行首席经济学家Mohd Afzanizam Rashid表示，美国非农就业数据弱于预期可能影响美联储决策，标普上调马来西亚主权信用评级展望也有助于提振林吉特。",
       "importance": 4,
-      "tags_json": "[\"Mizuho\", \"BNM\"]",
+      "tags_json": "[\"ringgit\", \"US dollar\"]",
       "shock_level": "medium",
       "sentiment": "neutral",
       "sentiment_score": 0.3,
       "policy_flag": true,
-      "entities_json": "[\"Mizuho\", \"BNM\", \"OPR\"]",
+      "entities_json": "[\"ringgit\", \"US dollar\", \"FOMC\"]",
       "first_shown_date": null,
-      "body_text": "",
-      "summary_basis": "snippet",
+      "body_text": "Bank Muamalat Malaysia Bhd chief economist Afzanizam Rashid said the weaker-than-expected US nonfarm payrolls (NFP) figure, which fell by 6,000 in November against consensus estimates of an increase of 92,000, suggested that the US labour market might not be entirely robust.\n\n“This could effectively tilt the balance among Federal Open Market Committee (FOMC) members when they reconvene on Dec 8-9,” he told Bernama.\n\nAdditionally, Afzanizam said Fitch Ratings’ revision of Malaysia’s sovereign rating outlook from stable to positive last week may also have helped improve risk appetite towards the ringgit.\n\nAt 6pm, the ringgit rose to 4.1605/4.1645 versus the greenback from last Friday’s close of 4.1855/4.1900.\n\nAt the close, the ringgit strengthened against a basket of major currencies.\n\nIt rose against the euro to 4.5137/4.5181 from 4.5220/4.5269 at Friday’s close, edged up against the British pound to 5.4062/5.4114 from 5.4093/5.4152 and firmed versus the Japanese yen to 2.5929/2.5955 from 2.5987/2.6017.\n\nThe ringgit also settled mostly higher against its Asean peers.\n\nIt strengthened against the Philippine peso to 6.48/6.49 from 6.53/6.54 at Friday’s close, rose against the Singapore dollar to 3.2170/3.2203 from 3.2268/3.2305 and gained versus the Indonesian rupiah to 226.1/226.4 from 227.2/227.5.\n\nHowever, the local currency eased against the Thai baht to 12.2921/12.3097 from 12.2843/12.3022.\n\nStay current - Follow FMT on WhatsApp, Google news and Telegram",
+      "summary_basis": "fulltext",
       "detail_zh": "",
       "resolved_url": "",
-      "body_zh": "",
+      "body_zh": "马来西亚穆斯林银行首席经济学家阿兹纳兹·拉希德表示，美国11月非农就业人数意外下降6000人，低于预期的增加9.2万人，这表明美国劳动力市场可能并不像预期的那样强劲。\n\n“这可能在美联储公开市场委员会（FOMC）成员在12月8日至9日再次开会时，影响他们对经济前景的看法。”他在接受Bernama采访时说。”，\n\n此外，阿兹纳兹表示，穆迪上周将马来西亚主权评级展望从稳定上调至正面，也可能有助于提高对林吉特的风险偏好。”\n\n当天下午6点，林吉特兑美元汇率从上周五的4.1855/4.1900升至4.1605/4.1645。”\n\n收盘时，林吉特兑一篮子主要货币走强。”\n\n林吉特兑欧元汇率从上周五的4.5220/4.5269升至4.5137/4.5181，兑英镑从4.4093/4.4152升至5.4062/5.4114，兑日元从2.5987/2.6017升至2.5929/2.5955。”\n\n林吉特兑东盟其他国家货币也大多走强。\n\n林吉特兑菲律宾比索升值至6.48/6.49，而上周五收盘价为6.53/6.54；兑新加坡元升值至3.2170/3.2203，上周五收盘价为3.2268/3.2305；兑印尼卢比升值至226.1/226.4，上周五收盘价为227.2/227.5。\n\n不过，林吉特兑泰铢贬值至12.2921/12.3097，上周五收盘价为12.2843/12.3022。\n\n请保持关注 - 请在WhatsApp、Google新闻和Telegram上关注FMT",
       "tags": [
-        "Mizuho",
-        "BNM"
+        "ringgit",
+        "US dollar"
       ],
       "entities": [
-        "Mizuho",
-        "BNM",
-        "OPR"
+        "ringgit",
+        "US dollar",
+        "FOMC"
       ],
-      "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1HaHVPTkh6TmhjZ1lnMUJIX3drTGhrdVdnX09BSWVLT25MQkNTMldlcHJ6QVNJS2VkcHkyemlIMDR5a051VDdsaGlnVDFISVQ4?oc=5",
+      "detail_points": [
+        "林吉特兑美元及其他主要货币走强",
+        "美国非农就业数据弱于预期，可能影响FOMC会议决策",
+        "Fitch Ratings上调马来西亚主权评级展望，提振市场对林吉特的风险偏好"
+      ],
+      "direct_url": "https://www.freemalaysiatoday.com/category/business/2026/12/07/ringgit-ends-higher-against-us-dollar-major-currencies",
       "related_sources": [
         {
-          "source_name": "The Edge Malaysia",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1HaHVPTkh6TmhjZ1lnMUJIX3drTGhrdVdnX09BSWVLT25MQkNTMldlcHJ6QVNJS2VkcHkyemlIMDR5a051VDdsaGlnVDFISVQ4?oc=5"
+          "source_name": "FMT Business",
+          "url": "https://www.freemalaysiatoday.com/category/business/2026/12/07/ringgit-ends-higher-against-us-dollar-major-currencies"
+        },
+        {
+          "source_name": "Malay Mail 财经",
+          "url": "https://www.malaymail.com/news/money/2026/12/07/ringgit-ends-stronger-against-major-currencies-buoyed-by-fitchs-positive-outlook-on-malaysia/246361"
         }
       ],
-      "source_count": 1,
+      "source_count": 2,
       "merged_ids": [
-        "762cb7fb78f0b91e"
+        "658878f8006ebe80",
+        "d2a6608972af772b"
       ],
-      "local_image": ""
+      "local_image": "images/658878f8006ebe80.jpg"
     },
     {
-      "id": "1dd80002683f5cdd",
-      "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/07/ex-umno-division-no-2-among-3-masterminds-of-rmaf-drug-ring",
-      "source_id": "fmt_nation",
-      "source_name": "FMT Nation",
+      "id": "9c4ca5f3e2f176ed",
+      "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/07/bursa-initiates-legal-action-against-zetrix-ai-over-outstanding-dividends",
+      "source_id": "fmt_biz",
+      "source_name": "FMT Business",
       "lang": "en",
-      "raw_title": "Ex-Umno division No 2 among 3 ‘masterminds’ of RMAF drug ring",
-      "raw_summary": "Police say they have identified three active drug smuggling syndicates using RMAF assets, operating in the Klang Valley, Sabah and Sarawak.",
-      "image_url": "https://media.freemalaysiatoday.com/v3/2026/12/c5a270be-f956-4b4e-a51f-f3343e178a3c-devid-udin-fb-071226.jpg",
-      "published_at": "2026-12-07T08:21:00+00:00",
-      "fetched_at": "2026-12-07T08:45:02.317491+00:00",
-      "category_hint": "politics",
+      "raw_title": "Bursa initiates legal action against Zetrix AI over outstanding dividends",
+      "raw_summary": "The originating summons was filed in the Kuala Lumpur High Court against Zetrix AI Bhd and its share registrar, GAP Advisory Sdn Bhd.",
+      "image_url": "https://media.freemalaysiatoday.com/v3/2026/08/047cf631-439a-49b3-b988-db2456bb2992-zetrix-ai-file-pic-28826.webp",
+      "published_at": "2026-12-07T10:02:00+00:00",
+      "fetched_at": "2026-12-07T14:47:16.486000+00:00",
+      "category_hint": "economy",
       "processed": 1,
       "processed_mode": "llm",
       "is_relevant": 1,
-      "category": "politics",
-      "title": "前UMNO分部负责人被指为RMAF毒品团伙主谋之一",
-      "summary": "马来西亚警察总长Khalid Ismail表示，前UMNO分部负责人Devid Udin被怀疑是RMAF毒品团伙的主谋之一，目前已被通缉。",
+      "category": "economy",
+      "title": "Bursa对Zetrix AI提起法律诉讼",
+      "summary": "Bursa在高庭对Zetrix及其注册股息公司GAP Advisory提起诉讼，因Zetrix未能按时支付股息。",
       "importance": 4,
-      "tags_json": "[\"Devid Udin\", \"RMAF毒品团伙\"]",
+      "tags_json": "[\"Bursa\", \"Zetrix\"]",
       "shock_level": "medium",
       "sentiment": "negative",
       "sentiment_score": 0.3,
       "policy_flag": true,
-      "entities_json": "[\"Devid Udin\", \"RMAF毒品团伙\", \"Khalid Ismail\"]",
+      "entities_json": "[\"Bursa\", \"Zetrix\", \"GAP Advisory\"]",
       "first_shown_date": null,
-      "body_text": "Inspector-General of Police Khalid Ismail said Devid Udin, 47, is a businessman and also a local politician, Harian Metro reported.\n\nKhalid said Devid is believed to have fled the country after the syndicate was exposed, while the other two alleged masterminds were identified by police as Nadzrib Faisal and Nurulaida Jamaludin.\n\nDevid was formerly the Kalabakan Umno deputy chief from 2020 to 2023. He vied for the Kalabakan Umno chief’s post in 2023 but lost to Samasuddin Yusop in a five-cornered fight.\n\nAn Umno supreme council member told FMT that Devid left the party before the Sabah state election in November 2025.\n\nKhalid said police have identified three active drug smuggling syndicates, using RMAF assets, operating in the Klang Valley, Sabah and Sarawak.\n\nHe said Devid, Nadzrib and Nurulaida are believed to have been involved in drug distribution in Sabah.\n\nKhalid added that drug syndicate members are believed to have leveraged their personal relationships with RMAF personnel to facilitate drug trafficking using the air force’s assets.\n\nHe said the RMAF personnel involved would be paid up to RM5,000 for a shipment weighing 90kg to 100kg. Police have identified at least 21 transactions involving the syndicate, which is believed to have been operating since 2024.\n\nHe added that police would employ the Security Offences (Special Measures) Act 2012 (Sosma) to cripple these drug rings.\n\nA syndicate’s use of RMAF assets to smuggle drugs was exposed after 96.64kg of methamphetamine, with a value of about RM4.83 million, and 6.98kg of chemicals were found while they were about to be loaded onto an aircraft at the Subang air base on Nov 17.\n\nSeveral people have since been arrested and charged, including three RMAF officers.\n\nStay current - Follow FMT on WhatsApp, Google news and Telegram",
+      "body_text": "Bursa said the originating summons was filed in the Kuala Lumpur High Court against Zetrix and its share registrar, GAP Advisory Sdn Bhd.\n\nThis follows Zetrix’s failure to pay several accounts the final dividend of 2.89 sen per share for the 2025 financial year within the timeframe outlined under its Main Market Listing Requirements.\n\nIt also failed to comply with Bursa’s directive on Nov 6 to pay the dividends, particularly to shareholders whose accounts were not subject to a court injunction on Sept 14 against the payment of the dividends for certain accounts.\n\n“Via the directive, Bursa required Zetrix to effect payment of all outstanding cash dividends to the shareholders whose accounts were not subject to the ad interim injunction order immediately, and in any event, no later than Nov 23.\n\n“On Nov 20, Bursa rejected Zetrix’s application for an extension to effect the payment. Zetrix’s appeal against Bursa’s rejection was also dismissed on Dec 4.\n\n“In addition, following the withdrawal of the ad interim injunction order on Nov 11, the 2025 final dividend remains unpaid to shareholders whose accounts were previously subject to the said order,” it said in a statement.\n\nOn Sept 14, the High Court granted a Zetrix substantial shareholder an ad interim injunction to restrain the cash dividend payment to certain central depository system accounts.\n\nThe shareholder reportedly claimed “beneficial ownership” of the system, and that the accountholders involved failed to “follow instructions” to opt for a dividend reinvestment plan instead of cash dividend payments.\n\nThis is the latest of the MYEG Group subsidiary’s troubles, following the revelation that it owes the road transport department (JPJ) RM314 million in arrears involving fees and summonses it collected since May.\n\nJPJ has since suspended Zetrix’s services while the police and the Malaysian Anti-Corruption Commission have launched investigations into the matter.\n\nStay current - Follow FMT on WhatsApp, Google news and Telegram",
       "summary_basis": "fulltext",
       "detail_zh": "",
       "resolved_url": "",
-      "body_zh": "吉迪尔·伊斯梅尔总警监表示，47岁的德维德·乌丁是一名商人，同时也是一名地方政治人物，据《马新报》报道。\n\n吉迪尔表示，德维德在毒品团伙被揭露后被认为已经逃离了国家，而另外两名被警方认定的主谋分别是纳兹里布·费萨尔和努鲁莱达·贾马鲁丁。\n\n德维德曾于2020年至2023年担任卡拉巴坎巫统副部长。他在2023年竞选卡拉巴坎巫统部长一职，但输给了萨马苏丁·尤素夫，在五角竞逐中落败。\n\n一名巫统最高理事会成员告诉《马六甲纪事报》，德维德在2025年11月的沙巴州选举前离开了该党。\n\n吉迪尔表示，警方已经识别出三个活跃的毒品走私团伙，这些团伙利用皇家马来西亚空军的资产，在吉隆坡谷地、沙巴和沙捞越运营。\n\n他表示，德维德、纳兹里布和努鲁莱达被认为在沙巴参与了毒品分销。\n\nKhalid 补充说，毒品团伙成员被认为利用与马来西亚皇家空军人员的个人关系，利用空军的资产进行毒品走私。”，\n\n他指出，涉及的皇家空军人员每走私一次重量在90公斤到100公斤的毒品，将获得高达5000令吉的报酬。警方已经确认了至少21笔涉及该团伙的交易，该团伙被认为自2024年起就开始运营。”，\n\n他还表示，警方将利用2012年《特别措施反安全罪行法令》（Sosma）来打击这些毒品团伙。”，\n\n警方是在11月17日，当这批毒品正准备装载到士邦空军基地的一架飞机上时，发现96.64公斤的甲基苯丙胺（价值约483万令吉）和6.98公斤的化学物质，从而揭露了该团伙利用皇家空军资产走私毒品的行为。”，\n\n自那以后，已有数人被捕并被起诉，包括三名皇家空军军官。”，\n\n请保持关注 - 请在WhatsApp、Google新闻和Telegram上关注FMT。",
+      "body_zh": "马来西亚交易所表示，已向Zetrix和其股票注册代理GAP Advisory Sdn Bhd在吉隆坡高庭提起了原诉传票。\n\n这起诉讼源于Zetrix未能在马来西亚交易所主板上市规则规定的时间内支付2025财年的最终股息每股2.89 sen，以及未能遵守11月6日马来西亚交易所的指示，特别是对于那些在9月14日因某些账户未支付股息而受到临时禁令限制的股东账户。\n\n马来西亚交易所要求Zetrix立即向未受临时禁令影响的股东支付所有未支付的现金股息，并最迟在11月23日前完成支付。\n\n11月20日，马来西亚交易所拒绝了Zetrix延长支付期限的申请。Zetrix对马来西亚交易所拒绝其申请的上诉也被于12月4日驳回。\n\n此外，随着11月11日临时禁令的撤销，2025财年的最终股息仍未支付给之前受该禁令影响的股东账户。\n\n9月14日，高等法院授予Zetrix的一名主要股东一项临时禁令，禁止向某些中央存管系统账户支付现金股息。\n\n该股东声称对系统拥有‘实际所有权’，并称涉及的账户持有人未能‘遵循指示’选择将股息再投资而非支付现金股息。”，",
       "tags": [
-        "Devid Udin",
-        "RMAF毒品团伙"
+        "Bursa",
+        "Zetrix"
       ],
       "entities": [
-        "Devid Udin",
-        "RMAF毒品团伙",
-        "Khalid Ismail"
+        "Bursa",
+        "Zetrix",
+        "GAP Advisory"
       ],
       "detail_points": [
-        "前UMNO分部负责人Devid Udin涉嫌毒品走私，被指为RMAF毒品团伙主谋之一。",
-        "Devid Udin曾是Kalabakan UMNO副部长，后因选举失利离开该党。",
-        "警方已确认三个活跃的毒品走私团伙使用RMAF资产在Klang Valley、Sabah和Sarawak运营。",
-        "警方将利用《国家安全（特别措施）法令2012》打击这些毒品团伙。"
+        "Bursa对Zetrix AI提起法律诉讼，因未按时支付股息及未遵守指令",
+        "Zetrix AI未能支付2025年股息，违反Bursa指令",
+        "Zetrix AI面临JPJ欠款相关万令吉及多项调查",
+        "Zetrix AI的股东获得临时禁令，阻止支付特定账户的现金股息"
       ],
-      "direct_url": "https://www.freemalaysiatoday.com/category/nation/2026/12/07/ex-umno-division-no-2-among-3-masterminds-of-rmaf-drug-ring",
+      "direct_url": "https://www.freemalaysiatoday.com/category/nation/2026/12/07/bursa-initiates-legal-action-against-zetrix-ai-over-outstanding-dividends",
       "related_sources": [
         {
-          "source_name": "FMT Nation",
-          "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/07/ex-umno-division-no-2-among-3-masterminds-of-rmaf-drug-ring"
+          "source_name": "FMT Business",
+          "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/07/bursa-initiates-legal-action-against-zetrix-ai-over-outstanding-dividends"
+        },
+        {
+          "source_name": "The Edge Malaysia",
+          "url": "https://theedgemalaysia.com/edge-tv-detail?id=node/828803"
+        },
+        {
+          "source_name": "Malaysiakini",
+          "url": "https://www.malaysiakini.com/news/890704-bursa-malaysia-seeks-court-order-for-payment-of-outstanding-zetrix-dividends"
         }
       ],
-      "source_count": 1,
+      "source_count": 3,
       "merged_ids": [
-        "1dd80002683f5cdd"
+        "9c4ca5f3e2f176ed",
+        "160522b41edcdd9f",
+        "5e96b590d35c1374"
       ],
-      "local_image": "images/1dd80002683f5cdd.jpg"
+      "local_image": "images/9c4ca5f3e2f176ed.webp"
+    },
+    {
+      "id": "c02dad2a6feaa67f",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/07/bursa-ends-lower-amid-subdued-trading",
+      "source_id": "fmt_biz",
+      "source_name": "FMT Business",
+      "lang": "en",
+      "raw_title": "Bursa ends lower amid subdued trading",
+      "raw_summary": "Most Asian markets declined as sentiment was dampened by renewed concerns over AI investment, says analyst.",
+      "image_url": "https://media.freemalaysiatoday.com/v3/2026/11/b21fb404-b4c9-4581-9a9d-c15725289fa0-Bursa-down.webp",
+      "published_at": "2026-12-07T09:48:00+00:00",
+      "fetched_at": "2026-12-07T14:47:16.486000+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "亚洲股市普遍下跌，马来西亚股市跟随",
+      "summary": "马来西亚股市在亚洲市场普遍下跌的背景下收低，市场情绪受到人工智能投资担忧的影响。",
+      "importance": 4,
+      "tags_json": "[\"Bursa Malaysia\", \"Thong Pak Leng\"]",
+      "shock_level": "medium",
+      "sentiment": "negative",
+      "sentiment_score": -0.2,
+      "policy_flag": false,
+      "entities_json": "[\"Bursa Malaysia\", \"Thong Pak Leng\", \"Nvidia\"]",
+      "first_shown_date": null,
+      "body_text": "Rakuten Trade Sdn Bhd vice-president of equity research Thong Pak Leng said most Asian markets declined as sentiment was dampened by renewed concerns over artificial intelligence (AI) investment following Nvidia’s delayed quarterly filing and OpenAI’s weaker-than-expected revenue reports.\n\nThong said the unexpected contraction in US nonfarm payrolls last Friday had complicated the US Federal Reserve’s monetary policy outlook amid persistent inflationary pressures, while the US 10-year Treasury yield remained elevated above 5%.\n\n“Back home, we remain cautious in the immediate term as persistent selling and weak buying participation suggest that investor confidence has yet to recover.\n\n“Nevertheless, the recent correction has brought valuations of selected blue chips to increasingly attractive levels,” he told Bernama.\n\nGiven prevailing uncertainties and weakening buying momentum, the stockbroking firm anticipates the FTSE Bursa Malaysia KLCI to trend within the 1,550-1,580 range this week, with selective bargain hunting likely to provide some support against further downside.\n\nAt 5pm, the FBM KLCI slipped 17.01 points, or 1.07%, to 1,565.40 from Friday’s close of 1,582.41.\n\nThe benchmark index opened 1.63 points higher at its intraday peak of 1,584.04 before reversing its gains to touch an intraday low of 1,561.41 in the afternoon session.\n\nMarket breadth was negative, with losers outnumbering gainers 693 to 350, while 502 counters were unchanged, 1,204 untraded and 14 suspended.\n\nTurnover trimmed to 2.71 billion units valued at RM2.04 billion against Friday’s 2.97 billion units valued at RM2.22 billion.\n\nAmong the heavyweight stocks, Maybank dropped 16 sen to RM10.14, Public Bank and Tenaga Nasional lost 8 sen to RM4.61 and RM12.82, respectively, while CIMB and IHH erased 9 sen each to RM7.21 and RM7.57, respectively.\n\nIn active trade, MMAG, Borneo Oil and NexG Bina were flat at 1.5 sen, 0.5 sen and 2 sen, respectively. Axiata and Central Global were 3 sen higher at RM1.54 and 89.5 sen, respectively.\n\nAmong top gainers, Nestle surged RM4.82 to RM101, Fraser & Neave jumped RM1.08 to RM21.86, Dutch Lady firmed 30 sen to RM28.50, Petronas Dagangan advanced 28 sen to RM19.58, and Far East Holdings rose 15 sen to RM4.15.\n\nUnited Plantations led the decliners, falling RM1.20 to RM30, MPI gave up 82 sen to RM34.58, RHB Bank slid 34 sen to RM7.32, while Allianz and Pentamaster each slipped 20 sen to RM18.54 and RM4.71, respectively.\n\nIn the broader market, the FBM ACE Index slipped 21.17 points to 4,814.21, the FBM Mid 70 Index slumped 125.97 points to 16,332.27, and the FBM Emas Index shrank 111.00 points to 11,563.20.\n\nThe FBM Emas Shariah Index declined 77.50 points to 11,402.62 and the FBM Top 100 Index dropped 114.76 points to 11,398.45.\n\nSector-wise, the energy index sank 12.39 points to 740.73, the financial services index tumbled 270.72 points to 18,610.11, the plantation index dipped 44.47 points to 8,520.90, and the industrial products and services index eased 1.68 points to 160.17.\n\nThe Main Market volume decreased to 1.15 billion units worth RM1.80 billion from 1.44 billion units worth RM1.99 billion last Friday.\n\nWarrants turnover was al",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "Bursa Malaysia",
+        "Thong Pak Leng"
+      ],
+      "entities": [
+        "Bursa Malaysia",
+        "Thong Pak Leng",
+        "Nvidia"
+      ],
+      "detail_points": [
+        "亚洲股市普遍下跌，马来西亚股市跟随",
+        "Rakuten Trade认为KLCI本周可能在1550-1580区间波动",
+        "市场情绪受AI投资担忧影响，美国非农数据复杂化美联储政策"
+      ],
+      "direct_url": "https://www.freemalaysiatoday.com/category/business/2026/12/07/bursa-ends-lower-amid-subdued-trading",
+      "related_sources": [
+        {
+          "source_name": "FMT Business",
+          "url": "https://www.freemalaysiatoday.com/category/business/2026/12/07/bursa-ends-lower-amid-subdued-trading"
+        },
+        {
+          "source_name": "KLSE Screener",
+          "url": "https://www.klsescreener.com/v2/news/view/1839932/bursa-malaysia-ends-lower-on-continued-selling-pressure"
+        },
+        {
+          "source_name": "tradersunion",
+          "url": "https://tradersunion.com/news/institutions/show/4584726-foreign-inflow-malaysia-stocks-mbsb/"
+        }
+      ],
+      "source_count": 3,
+      "merged_ids": [
+        "c02dad2a6feaa67f",
+        "b995ff0da3377c33",
+        "78f11006f0aab75a",
+        "da10f5d61d9b9fa3"
+      ],
+      "local_image": "images/c02dad2a6feaa67f.webp"
     },
     {
       "id": "db5b5d9403d8524f",
@@ -514,10 +890,10 @@
       "sentiment_score": 0.3,
       "policy_flag": true,
       "entities_json": "[\"马来西亚防长\", \"马来西亚武装部队\", \"安瓦尔\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-07",
       "body_text": "KUALA LUMPUR, Dec 7 — The Malaysian Armed Forces (MAF) remains on constant alert against foreign intelligence threats, including cyber threats, to safeguard the country’s security and sovereignty, Defence Minister Datuk Seri Mohamed Khaled Nordin said.\n\nHe said intelligence activities could occur anywhere, requiring the MAF to remain prepared for all threats, including emerging ones.\n\nHowever, he said the MAF’s intelligence operations were classified military matters and should not be made public.\n\n“Intelligence activities carried out by the Armed Forces should remain confidential and not be revealed to the public.\n\n“If such information is made public, it is no longer intelligence, as everyone would already know about it,” he said at a press conference after launching the 2026/2027 Operasi Murni at Mindef Camp here today.\n\nAlso present were Chief of Defence Force Gen Tan Sri Malek Razak Sulaiman, Army Chief Gen Tan Sri Azhan Md Othman, Air Force Chief Gen Tan Sri Muhamad Norazlan Aris, and MAF Headquarters Chief of Staff Lieutenant-General Datuk Seri Muhammad Huzaimi Sabri.\n\nOthers in attendance included Deputy Chief of Navy Vice-Admiral Datuk Badarudin Taha and Principal Assistant Director (Crisis/Disaster/Training) at Bukit Aman’s Internal Security and Public Order Department SAC Azhari Nusi.\n\nMohamed Khaled was commenting on Prime Minister Datuk Seri Anwar Ibrahim’s disclosure about foreign intelligence operations in neighbouring countries. — Bernama",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"马来西亚防长表示军队对外国间谍威胁保持警惕，包括网络威胁。\", \"军队的谍报活动属于军事机密，不应公开。\", \"防长强调军队需准备应对所有威胁，包括新兴威胁。\", \"此次声明回应了总理关于邻国谍报活动的披露。\"]",
       "resolved_url": "",
       "body_zh": "吉隆坡，12月7日 — 马来西亚武装部队（MAF）对来自外国间谍的威胁保持警惕，包括网络威胁，以保护国家的安全和主权，国防部长拿督斯里莫哈末凯里诺丁表示。\n\n他表示，情报活动可能发生在任何地方，因此MAF需要为所有威胁做好准备，包括新兴的威胁。\n\n然而，他表示，MAF的情报行动属于机密军事事务，不应公开。\n\n“武装部队进行的情报活动应保持机密，不应向公众透露。”\n\n“如果此类信息被公开，就不再是情报，因为每个人都会知道这些信息。””他在今天在Mindef营地举行的2026/2027 Operasi Murni启动仪式后的新闻发布会上表示。\n\n出席的还有国防部队总长丹斯里马利克拉兹萨利曼、陆军总长丹斯里阿赞莫达汉、空军总长丹斯里穆罕默德诺拉兹兰阿里斯以及MAF总部参谋长拿督斯里穆罕默德胡兹迈希萨布里。\n\n出席者还包括海军副司令Datuk Badarudin Taha少将和布特拉曼警察内部安全与秩序部门危机/灾难/培训主管助理总监Azhari Nusi警监。\n\n穆罕默德·凯勒评论了总理安瓦尔·易卜拉欣关于邻国存在外国情报活动的披露。——Bernama",
       "tags": [
@@ -573,7 +949,7 @@
       "sentiment_score": 0.3,
       "policy_flag": true,
       "entities_json": "[\"沙捞越\", \"马来西亚\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-07",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -602,119 +978,6 @@
       "local_image": ""
     },
     {
-      "id": "744203591b54df6a",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/07/igp-names-sabah-politician-among-three-wanted-over-rm483m-drug-smuggling-ring/246333",
-      "source_id": "malaymail_my",
-      "source_name": "Malay Mail 国内政经",
-      "lang": "en",
-      "raw_title": "IGP names Sabah politician among three wanted over RM4.83m drug smuggling ring",
-      "raw_summary": "SUBANG, Dec 7 — Sabah politician and businessman Devid Udin is among the three identified masterminds of a drug smugglin...",
-      "image_url": "https://www.malaymail.com/malaymail/uploads/images/2026/12/07/378503.webp",
-      "published_at": "2026-12-07T07:51:00+00:00",
-      "fetched_at": "2026-12-07T08:45:02.317491+00:00",
-      "category_hint": "politics",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "politics",
-      "title": "沙巴政治家涉嫌毒品走私被捕",
-      "summary": "沙巴政治家和商人德维德·乌丁涉嫌毒品走私，被警方列为通缉犯。",
-      "importance": 4,
-      "tags_json": "[\"沙巴政治家\", \"德维德·乌丁\"]",
-      "shock_level": "medium",
-      "sentiment": "negative",
-      "sentiment_score": 0.4,
-      "policy_flag": true,
-      "entities_json": "[\"沙巴政治家\", \"德维德·乌丁\", \"毒品走私\"]",
-      "first_shown_date": null,
-      "body_text": "SUBANG, Dec 7 — Sabah politician and businessman Devid Udin is among the three identified masterminds of a drug smuggling syndicate that involved Royal Malaysian Air Force (RMAF) personnel, Inspector-General of Police Tan Sri Mohd Khalid Ismail said today.\n\nMohd Khalid said all three have allegedly fled Malaysia after other suspects were arrested, and that police are asking the public to help share information on the trio.\n\n“When there were arrests, the masterminds automatically fled the country. Until now, we are still trying to trace the three individuals,” he said at a press conference here at the Subang Air Base.\n\nThe IGP said Devid is considered the mastermind, while the two others acted as coordinators who coordinated the entry of drugs into Malaysia and the distribution of the drugs within the country and to other countries.\n\nFor Devid, who is 47 and a Malaysian, his last-known address was TB 17435, Taman Kuhara Jaya in Tawau, Sabah.\n\nThe two other individuals are 34-year-old Malaysian Nurulaida Jamaludin and Nadzrib Faisal (KK-M. 170/94), who both have the same last-known address of No. 14, Kg Tambalang, Sulaman Tuaran, Sabah.\n\nThe IGP said the police have contacted their counterparts abroad to ensure the three main suspects can be tracked down and brought to justice.\n\nHe said this during a joint press conference with Chief of Defence Force Gen Tan Sri Malek Razak Sulaiman.\n\nOn November 17, 96.94 kilogrammes of suspected methamphetamine worth RM4.83 million and 6.98 kilogrammes of chemicals were discovered during a routine inspection of luggage that was scheduled to be loaded onto a Royal Malaysian Air Force (RMAF) aircraft at the Subang Air Base.\n\nThis resulted in the discovery of a smuggling syndicate, reportedly to have exploited military air transport facilities to smuggle drugs from Peninsular Malaysia to Sabah before distributing them abroad, including to neighbouring countries such as Indonesia and the Philippines.",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "沙邦，12月7日 — 沙巴政治家和商人德维德·乌丁是被认定的三个毒品走私集团主谋之一，马来西亚皇家空军（RMAF）人员也牵涉其中，警察总监拿督斯里莫哈末哈利德·伊斯梅尔今天在新闻发布会上表示。\n\n莫哈末哈利德表示，所有三人都涉嫌在其他嫌疑人被捕后逃离马来西亚，并请求公众提供这三人的相关信息。\n\n“当有逮捕行动时，主谋会自动逃离国家。至今，我们仍在努力追踪这三名个人，”他在沙邦空军基地举行的新闻发布会上说。\n\n警察总监说，德维德被认为是主谋，而另外两人则作为协调者，负责毒品进入马来西亚以及在国内外分发毒品。\n\n对于47岁的马来西亚人德维德，他的最后已知地址是沙巴塔乌的Taman Kuhara Jaya TB 17435。\n\n另外两人分别是34岁的马来西亚人努鲁莱达·贾马鲁丁和纳兹里布·费萨尔（KK-M. 170/94），他们的最后已知地址都是沙巴苏拉曼塔兰的Kg Tambalang 14号。\n\nIGP 表示，警方已联系国外同行，确保这三名主要嫌疑人能够被追踪并绳之以法。\n\n他在与国防部队总长丹斯里马利克·拉兹兰·萨利曼举行的联合记者会上表示。\n\n11月17日，在对计划装载到皇家马来西亚空军（RMAF）飞机上的行李进行例行检查时，发现了96.94公斤疑似冰毒，价值483万林吉特，以及6.98公斤化学品。\n\n这导致发现了一个走私团伙，据称利用军事航空运输设施，将毒品从马来半岛走私到沙巴，然后再分销到国外，包括邻国印度尼西亚和菲律宾。",
-      "tags": [
-        "沙巴政治家",
-        "德维德·乌丁"
-      ],
-      "entities": [
-        "沙巴政治家",
-        "德维德·乌丁",
-        "毒品走私"
-      ],
-      "detail_points": [
-        "Sabah政治家Devid Udin涉嫌毒品走私，被指为RMAF毒品团伙主谋之一。",
-        "Devid Udin、Nurulaida Jamaludin和Nadzrib Faisal被指为协调毒品走私的协调者。",
-        "警方在Subang空军基地例行检查中发现96.94公斤疑似甲基苯丙胺和6.98公斤化学品。",
-        "警方已与国外执法部门合作追踪嫌疑人。"
-      ],
-      "direct_url": "https://www.malaymail.com/news/malaysia/2026/12/07/igp-names-sabah-politician-among-three-wanted-over-rm483m-drug-smuggling-ring/246333",
-      "related_sources": [
-        {
-          "source_name": "Malay Mail 国内政经",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/07/igp-names-sabah-politician-among-three-wanted-over-rm483m-drug-smuggling-ring/246333"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "744203591b54df6a"
-      ],
-      "local_image": "images/744203591b54df6a.webp"
-    },
-    {
-      "id": "e8111cfed42ef098",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORWVGbWVKVGl6c0M3dzBPZU5Ic1gtQUVaRk54UEJwUFQ4N3RVd19yZEVHWWFYMWdrQ29TaW9CSXhPUUlUZnh4OWllMUhkYWtfSUN6NTJaU3pIZDQzd2NtYzFCSEYxWVdtZ0ZYV3oycXNQTWVHeWdpUURuNWFUdFRiUUtXQ3Ayb2hzTXRtTmF1TjVxRzVCcklLQVJQWU5OT3hnUjJxU3V1dDZaaWswaHE2dDhnX0ZoUFRiMlY4SWh5SGZPeXF2VXhqYXJwSdIB0AFBVV95cUxQWFRJdFBEVFg4M3JvRGxoSkVpODRtUFJSSXRXLTQ0bkpwX3NsQ3NJancyNmx3VFRDc1dJVS1ubmFvQVpXRjFsZXdJX0h4NDU1QXFLbk1VTXE1bkVxc2NsQjJOVFJRY3ZTUzc0QTQtcnBuMjNVLVhUTlF6UEdhZHk3NnRkc2Q2VDUyd09YTjVXUmZkNnhRMlpiaUlHSWRHbm0wdnJyeldNMDJEUnJ1LURsMWNVbWt6T1gybS15Z2lrYzJmMDRQdndNZVVfbnFrakkx?oc=5",
-      "source_id": "gnews_en_politics",
-      "source_name": "Malay Mail",
-      "lang": "en",
-      "raw_title": "Anwar in Bangkok for talks with Anutin on trade, security and connectivity",
-      "raw_summary": "",
-      "image_url": "https://www.malaymail.com/malaymail/uploads/images/2026/12/07/378493.webp",
-      "published_at": "2026-12-07T06:55:15+00:00",
-      "fetched_at": "2026-12-07T08:45:02.317491+00:00",
-      "category_hint": "politics",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "diplomacy",
-      "title": "安瓦尔访问曼谷与安纳通会谈贸易、安全与互联互通",
-      "summary": "马来西亚总理安瓦尔访问泰国首都曼谷，与泰国副总理兼国防部长安纳通会谈，讨论贸易、安全与互联互通议题。",
-      "importance": 4,
-      "tags_json": "[\"Anwar Ibrahim\", \"Anutin\"]",
-      "shock_level": "medium",
-      "sentiment": "neutral",
-      "sentiment_score": 0.3,
-      "policy_flag": true,
-      "entities_json": "[\"Anwar Ibrahim\", \"Anutin\", \"Kuala Lumpur\"]",
-      "first_shown_date": null,
-      "body_text": "",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "Anwar Ibrahim",
-        "Anutin"
-      ],
-      "entities": [
-        "Anwar Ibrahim",
-        "Anutin",
-        "Kuala Lumpur"
-      ],
-      "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORWVGbWVKVGl6c0M3dzBPZU5Ic1gtQUVaRk54UEJwUFQ4N3RVd19yZEVHWWFYMWdrQ29TaW9CSXhPUUlUZnh4OWllMUhkYWtfSUN6NTJaU3pIZDQzd2NtYzFCSEYxWVdtZ0ZYV3oycXNQTWVHeWdpUURuNWFUdFRiUUtXQ3Ayb2hzTXRtTmF1TjVxRzVCcklLQVJQWU5OT3hnUjJxU3V1dDZaaWswaHE2dDhnX0ZoUFRiMlY4SWh5SGZPeXF2VXhqYXJwSdIB0AFBVV95cUxQWFRJdFBEVFg4M3JvRGxoSkVpODRtUFJSSXRXLTQ0bkpwX3NsQ3NJancyNmx3VFRDc1dJVS1ubmFvQVpXRjFsZXdJX0h4NDU1QXFLbk1VTXE1bkVxc2NsQjJOVFJRY3ZTUzc0QTQtcnBuMjNVLVhUTlF6UEdhZHk3NnRkc2Q2VDUyd09YTjVXUmZkNnhRMlpiaUlHSWRHbm0wdnJyeldNMDJEUnJ1LURsMWNVbWt6T1gybS15Z2lrYzJmMDRQdndNZVVfbnFrakkx?oc=5",
-      "related_sources": [
-        {
-          "source_name": "Malay Mail",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORWVGbWVKVGl6c0M3dzBPZU5Ic1gtQUVaRk54UEJwUFQ4N3RVd19yZEVHWWFYMWdrQ29TaW9CSXhPUUlUZnh4OWllMUhkYWtfSUN6NTJaU3pIZDQzd2NtYzFCSEYxWVdtZ0ZYV3oycXNQTWVHeWdpUURuNWFUdFRiUUtXQ3Ayb2hzTXRtTmF1TjVxRzVCcklLQVJQWU5OT3hnUjJxU3V1dDZaaWswaHE2dDhnX0ZoUFRiMlY4SWh5SGZPeXF2VXhqYXJwSdIB0AFBVV95cUxQWFRJdFBEVFg4M3JvRGxoSkVpODRtUFJSSXRXLTQ0bkpwX3NsQ3NJancyNmx3VFRDc1dJVS1ubmFvQVpXRjFsZXdJX0h4NDU1QXFLbk1VTXE1bkVxc2NsQjJOVFJRY3ZTUzc0QTQtcnBuMjNVLVhUTlF6UEdhZHk3NnRkc2Q2VDUyd09YTjVXUmZkNnhRMlpiaUlHSWRHbm0wdnJyeldNMDJEUnJ1LURsMWNVbWt6T1gybS15Z2lrYzJmMDRQdndNZVVfbnFrakkx?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "e8111cfed42ef098"
-      ],
-      "local_image": "images/e8111cfed42ef098.webp"
-    },
-    {
       "id": "69318a909e5113ee",
       "url": "https://www.freemalaysiatoday.com/category/business/2026/12/07/bain-backed-software-firm-whi-pulls-ipo-after-cyberattack",
       "source_id": "fmt_biz",
@@ -739,10 +1002,10 @@
       "sentiment_score": 0.4,
       "policy_flag": true,
       "entities_json": "[\"WHI\", \"网络攻击\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-07",
       "body_text": "WHI, which is backed by Bain Capital and Singapore sovereign wealth fund GIC, had been due to announce IPO pricing on Monday that could have given it a market capitalisation of up to US$2.38 billion, and list on the Tokyo exchange on Dec 15.\n\nReuters reported earlier the company was unlikely to be ready to announce IPO pricing following the cyberattack.\n\nThe Japanese firm last week said cloud storage at a subsidiary had been accessed by an attacker in November, with more than 2,000 files containing personal data downloaded.\n\nWHI said “with the aim of prioritising our response to the data leak incident”, its board on Monday approved the cancellation of the IPO following talks with company’s selling shareholders.\n\nOne-third of Japanese firms have ​been hit by cyberattacks targeting either their own systems or those of service providers, according to a Reuters survey.\n\nThe spate of recent cyberattacks has led investors to scrutinise corporate governance and risk-management systems more closely, said a finance industry source working on corporate fundraising.\n\nRakuten last month cancelled the planned issuance of 200 billion yen of corporate bonds following a data breach at the group’s brokerage subsidiary.\n\nThe company cited “various circumstances” for the cancellation and concluded it needed to assess the potential credit risk and impact on earnings following the hack, two sources said.\n\nRakuten did not reply to a request for comment. Rakuten Securities has said personal details of some 4.5 million customers were leaked.\n\nIndustry experts say advances in AI have made cybercrime faster, cheaper and harder to detect.\n\nStay current - Follow FMT on WhatsApp, Google news and Telegram",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"WHI取消IPO计划，原计划定价可能达23.8亿美元，上市日期为12月15日；取消原因是数据泄露事件的应对需要。\", \"WHI董事会在与出售股东讨论后，决定取消IPO以优先处理数据泄露事件。\", \"近期日本企业因数据泄露取消债券发行，反映出投资者对网络安全和风险管理的重视。\"]",
       "resolved_url": "",
       "body_zh": "软件公司WHI由贝恩资本和新加坡主权财富基金GIC支持，原定于周一宣布IPO定价，这可能使其市值达到23.8亿美元，并于12月15日在东京交易所上市。\n\n路透社此前报道，由于遭受网络攻击，该公司可能无法准备好宣布IPO定价。\n\n上周，这家日本公司表示，其子公司在11月遭到攻击者访问云存储，超过2000份包含个人数据的文件被下载。\n\nWHI表示，“为了优先处理数据泄露事件”，其董事会在与公司出售股东讨论后，于周一批准取消IPO。\n\n根据路透社的一项调查，三分之一的日本企业已受到针对自身系统或服务提供商的网络攻击。\n\n近期频发的网络攻击促使投资者更加仔细地审视企业的公司治理和风险管理体系，一位参与企业融资的金融行业人士表示。\n\n上个月，Rakuten 取消了计划发行2000亿日元的企业债券，原因是其子公司经纪子公司发生数据泄露事件。\n\n消息人士称，该公司表示取消发行是出于‘各种情况’的考虑，并认为需要评估此次黑客攻击可能带来的信用风险和对收益的影响。Rakuten 没有回复置评请求。Rakuten Securities 表示，约有450万客户的个人信息被泄露。\n\n行业专家表示，人工智能的进步使得网络犯罪更快、更便宜且更难被发现。",
       "tags": [
@@ -772,178 +1035,62 @@
       "local_image": "images/69318a909e5113ee.jpg"
     },
     {
-      "id": "9148c24357bbe79a",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOS0lvSTJNa0gyYTFiUXpUUElqRl95Q2FwUmdjQlVtc1JFWldfN3FNcjROd1lFUHY3SlNNYlZpZGRPeUEzT1V3SHpnOTB0MG92bW9fcmo1UF9RM2JTa0dNZXJoWFFHSm4xYXFabUlZd09jWU1EX0pMSkM5dW90bTdlWDhyaDFmNUFocnRTd0ZobkFUUVVGWkotRTJRbHprVHdPRlZKeUYtUkw?oc=5",
-      "source_id": "gnews_en_intl",
-      "source_name": "Nikkei Asia",
-      "lang": "en",
-      "raw_title": "Malaysia stays open to US and Chinese AI despite tech rivalry",
-      "raw_summary": "",
-      "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F3%2F3%2F3%2F7%2F13537333-2-eng-GB%2Fd50c4a47ff02-photo_SXM2026120300011196.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
-      "published_at": "2026-12-07T06:03:00+00:00",
-      "fetched_at": "2026-12-07T08:45:02.317491+00:00",
-      "category_hint": "mixed",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "马来西亚在中美技术竞争中保持开放",
-      "summary": "尽管中美在技术领域存在竞争，马来西亚仍对两国的人工智能技术持开放态度。",
-      "importance": 4,
-      "tags_json": "[\"马来西亚\"]",
-      "shock_level": "medium",
-      "sentiment": "positive",
-      "sentiment_score": 0.6,
-      "policy_flag": true,
-      "entities_json": "[\"马来西亚\"]",
-      "first_shown_date": null,
-      "body_text": "Investment authority chairman cites 'strategic optionality' for businesses\n\nA data center under construction in Malaysia's Johor state, pictured in December 2025. Data centers are becoming a hot potato issue in the country. (Photo by Ken Kobayashi)\n\nPUTRAJAYA, Malaysia -- Malaysia remains open to AI technologies from the U.S., China and elsewhere, so companies operating in the country can exercise \"strategic optionality\" in choosing who to partner with, the chairman of the Southeast Asian country's investment authority said, emphasizing its neutral stance amid intensifying tech rivalry between the two superpowers.",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "https://asia.nikkei.com/business/technology/malaysia-stays-open-to-us-and-chinese-ai-despite-tech-rivalry",
-      "body_zh": "马来西亚投资局主席表示，马来西亚对来自美国、中国和其他国家的AI技术持开放态度，因此该国运营的企业可以在选择合作伙伴时拥有“战略选择权”，东南亚投资局主席强调了其在中美技术竞争加剧背景下保持中立的立场。\n\n2025年12月，马来西亚柔佛州正在建设中的数据中心。数据中心已成为该国的一个热点问题。（照片由Ken Kobayashi拍摄）",
-      "tags": [
-        "马来西亚"
-      ],
-      "entities": [
-        "马来西亚"
-      ],
-      "detail_points": [
-        "马来西亚投资局主席表示，马来西亚对来自美国、中国及其他国家的AI技术保持开放态度。",
-        "马来西亚采取中立立场，允许企业在技术竞争中选择合作伙伴。",
-        "马来西亚在中美技术竞争中保持开放，为跨国公司提供战略选择。"
-      ],
-      "direct_url": "https://asia.nikkei.com/business/technology/malaysia-stays-open-to-us-and-chinese-ai-despite-tech-rivalry",
-      "related_sources": [
-        {
-          "source_name": "Nikkei Asia",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOS0lvSTJNa0gyYTFiUXpUUElqRl95Q2FwUmdjQlVtc1JFWldfN3FNcjROd1lFUHY3SlNNYlZpZGRPeUEzT1V3SHpnOTB0MG92bW9fcmo1UF9RM2JTa0dNZXJoWFFHSm4xYXFabUlZd09jWU1EX0pMSkM5dW90bTdlWDhyaDFmNUFocnRTd0ZobkFUUVVGWkotRTJRbHprVHdPRlZKeUYtUkw?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "9148c24357bbe79a"
-      ],
-      "local_image": "images/9148c24357bbe79a.jpg"
-    },
-    {
-      "id": "6c7b286fd999061f",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbTBINnhlQ1VqZlVEQ25nNHBOcEJ1UUc2clBsU3lhT0ZKVFR3dTRfajlGZmJPRjBGZmVaTnh4OE1sNjhvLUZZVXFXZ2IxQzhfcFBoRHhKdk1qU3Z1elpMT0RndEYxRU90WHRWNk9WSVBnaVRXUDN5dTlkemNUa1ZBVWNnYTZKN1lIVXlGV1hTUkZtbWxxc1pqNDRfSjdvUzRmdF95LWg4RWVKcGZrY3VLRg?oc=5",
-      "source_id": "gnews_en_intl",
-      "source_name": "Bloomberg",
-      "lang": "en",
-      "raw_title": "Ringgit Seen Extending Drop as Chip Curbs, Fed Worries Mount",
-      "raw_summary": "",
-      "image_url": "https://www.bing.com/th?id=ONUT.Tz9uqxRwMvOoeLzZw9urbQ&pid=News&w=800&h=450&c=14",
-      "published_at": "2026-12-07T01:15:00+00:00",
-      "fetched_at": "2026-12-07T08:45:02.317491+00:00",
-      "category_hint": "mixed",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "林吉特可能延续下跌趋势，因芯片限制与美联储担忧加剧",
-      "summary": "林吉特可能延续下跌趋势，市场担忧美国对芯片出口的限制以及美联储的政策动向。",
-      "importance": 4,
-      "tags_json": "[\"林吉特\", \"芯片限制\"]",
-      "shock_level": "medium",
-      "sentiment": "negative",
-      "sentiment_score": 0.3,
-      "policy_flag": true,
-      "entities_json": "[\"林吉特\", \"芯片限制\", \"美联储\"]",
-      "first_shown_date": null,
-      "body_text": "The Malaysian ringgit risks extending its slide past a one-year low as US tariff threats, tighter chip curbs and Federal Reserve rate-hike bets weigh on sentiment, strategists say.",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "https://www.bloomberg.com/news/articles/2026-12-06/ringgit-seen-extending-slide-as-chip-curbs-fed-worries-mount",
-      "body_zh": "由于美国的关税威胁、芯片限制收紧以及美联储加息的预期，策略师认为林吉特可能延续跌破一年来最低点的下跌趋势。",
-      "tags": [
-        "林吉特",
-        "芯片限制"
-      ],
-      "entities": [
-        "林吉特",
-        "芯片限制",
-        "美联储"
-      ],
-      "detail_points": [
-        "林吉特可能延续下跌趋势，因美国关税威胁、芯片限制及美联储加息预期影响市场情绪。",
-        "马来西亚面临美国关税威胁和芯片供应限制，导致林吉特贬值压力增大。",
-        "市场策略师认为，林吉特可能突破一年低点，反映出当前经济环境的不利因素。"
-      ],
-      "direct_url": "https://www.bloomberg.com/news/articles/2026-12-06/ringgit-seen-extending-slide-as-chip-curbs-fed-worries-mount",
-      "related_sources": [
-        {
-          "source_name": "Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbTBINnhlQ1VqZlVEQ25nNHBOcEJ1UUc2clBsU3lhT0ZKVFR3dTRfajlGZmJPRjBGZmVaTnh4OE1sNjhvLUZZVXFXZ2IxQzhfcFBoRHhKdk1qU3Z1elpMT0RndEYxRU90WHRWNk9WSVBnaVRXUDN5dTlkemNUa1ZBVWNnYTZKN1lIVXlGV1hTUkZtbWxxc1pqNDRfSjdvUzRmdF95LWg4RWVKcGZrY3VLRg?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "6c7b286fd999061f"
-      ],
-      "local_image": "images/6c7b286fd999061f.jpg"
-    },
-    {
-      "id": "d8a0162ba8e71120",
-      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/07/fitch-s-positive-revision-lifts-ringgit-against-us-dollar-at-open",
-      "source_id": "fmt_biz",
+      "id": "4c74ebdb49affaac",
+      "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/07/zahid-credits-anwar-s-diplomacy-for-boosting-malaysia-s-global-standing",
+      "source_id": "bing_politics",
       "source_name": "FMT Business",
       "lang": "en",
-      "raw_title": "Fitch’s positive revision lifts ringgit against US dollar at open",
-      "raw_summary": "The finance ministry said Fitch's first positive outlook on Malaysia since January 2008 reflects the country's improving medium-term growth prospects, providing a boost to the ringgit, says an analyst.",
-      "image_url": "https://media.freemalaysiatoday.com/wp-content/uploads/2024/03/8bc5efb2-ringgit_up-new-2024-3.webp",
-      "published_at": "2026-12-07T00:37:00+00:00",
-      "fetched_at": "2026-12-07T08:45:02.317491+00:00",
-      "category_hint": "economy",
+      "raw_title": "Zahid credits Anwar’s diplomacy for boosting Malaysia’s global standing",
+      "raw_summary": "The deputy prime minister says Anwar Ibrahim's ties with world leaders have created opportunities for Malaysia to play a greater role in resolving regional and world conflicts.",
+      "image_url": "https://www.bing.com/th?id=ONUT.uqpbOGkBZFoi21WKLnW9pA&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-06T22:55:00+00:00",
+      "fetched_at": "2026-12-07T14:47:16.486000+00:00",
+      "category_hint": "politics",
       "processed": 1,
       "processed_mode": "llm",
       "is_relevant": 1,
-      "category": "economy",
-      "title": "穆迪上调马来西亚展望提振林吉特",
-      "summary": "穆迪上调马来西亚展望，分析师认为这将提振林吉特。",
+      "category": "politics",
+      "title": "扎希德称赞安瓦尔的外交提升马来西亚国际地位",
+      "summary": "马来西亚副总理称赞安瓦尔与世界领导人的关系为马来西亚在解决区域和世界冲突中扮演更大角色创造了机会。",
       "importance": 4,
-      "tags_json": "[\"穆迪\"]",
+      "tags_json": "[\"Anwar Ibrahim\", \"Zahid\"]",
       "shock_level": "medium",
       "sentiment": "positive",
-      "sentiment_score": 0.6,
+      "sentiment_score": 0.7,
       "policy_flag": true,
-      "entities_json": "[\"穆迪\"]",
+      "entities_json": "[\"Anwar Ibrahim\", \"Zahid\"]",
       "first_shown_date": null,
-      "body_text": "At 8 am, the local currency rose to 4.1850/4.1905 against the greenback, up from Friday’s close of 4.1855/4.1900.\n\nThe finance ministry said this marks the first time since January 2008 that Fitch has accorded Malaysia a “positive” outlook which reflects Malaysia’s strengthening medium-term growth prospects.\n\nThe country’s growth prospects are supported by broad-based investments in manufacturing, data centres and cloud infrastructure, as well as its key role in global semiconductor supply chains.\n\nMeanwhile, Bank Muamalat Malaysia Bhd chief economist Afzanizam Rashid said the US Dollar Index (DXY) is currently trading below the 105-point mark following last Friday’s weaker-than-expected US Nonfarm Payroll (NFP) report.\n\n“The NFP registered a contraction of 6,000 jobs in November versus job creations of 92,000 projected by consensus estimates.\n\n“The latest data suggests that the US labour market is not entirely robust, which will influence the Federal Reserve’s (Fed) decision-making process when it meets on Dec 8-9,” he told Bernama.\n\nAfzanizam noted that while a 25-basis-point adjustment in the Fed Funds Rate (FFR) remains on the table, markets will be paying closer attention to the Fed’s three-year economic outlook and its implications for future FFR dynamics, following September projections that rate reductions could occur in 2028.\n\nAt today’s opening, the ringgit traded lower against a basket of major currencies.\n\nIt weakened versus the euro to 4.5286/4.5345 from 4.5220/4.5269 at Friday’s close, slipped against the British pound to 5.4338/5.4409 from 5.4093/5.4152, and was slightly lower vis-à-vis the Japanese yen at 2.6031/2.6067 from 2.5987/2.6017 previously.\n\nThe ringgit opened mixed against its Asean peers.\n\nIt edged down versus the Singapore dollar to 3.2294/3.2339 from 3.2268/3.2305 at Friday’s close and eased versus the Thai baht to 12.3208/12.3432 from 12.2843/12.3022.\n\nThe ringgit remained unchanged against the Philippine peso at 6.53/6.54 and was flat vis-à-vis the Indonesian rupiah at 227.2/227.5.\n\nStay current - Follow FMT on WhatsApp, Google news and Telegram",
+      "body_text": "The deputy prime minister said the close ties and trust Anwar built positioned Malaysia as a respected strategic partner, opening opportunities for the country to play a more active role as a middle power in resolving regional and global conflicts.\n\n“This is about the trust placed in countries with the credibility to act as middle powers. Qatar shares a similar approach with Malaysia, where Anwar, as prime minister, has established good relations with friendly nations.\n\n“This was evident in the efforts undertaken by our prime minister. Not only was Malaysia the chair of Asean last year, but it also managed to mediate the conflict between Thailand and Cambodia, leading to discussions on a ceasefire,” he told Malaysian media in Doha today.\n\nZahid has completed a four-day working visit to Qatar in conjunction with the Doha Forum 2026.\n\nDuring the visit, he also held bilateral meetings with several world leaders, including those from Qatar, Lebanon, Georgia, and North Macedonia.\n\nHe said the positive reception and openness shown by foreign leaders towards the Malaysian delegation at the forum showed that Malaysia was increasingly recognised for its diplomatic engagement and expertise.\n\nZahid said the emergence of middle powers such as Malaysia and Qatar was becoming a game changer in the global geopolitical landscape, which had previously relied too heavily on major powers.\n\n“This approach should be expanded, particularly as negotiations between Russia and Ukraine are also expected to take place, with major powers and middle powers working together to help create a peaceful world,” he said.\n\nHe said Malaysia had also shared its experience in peacefully resolving overlapping claims, particularly through its 40-year-old joint development model with Thailand for offshore fossil fuel resources.\n\nThe model could serve as a reference for other countries facing overlapping claims over offshore natural resources.\n\n“Malaysia’s priority now is to ensure that all the good relations established at the highest level are translated into concrete follow-up actions to realise every memorandum of understanding and bilateral discussion reached,” he said.\n\nStay current - Follow FMT on WhatsApp, Google news and Telegram",
       "summary_basis": "fulltext",
       "detail_zh": "",
       "resolved_url": "",
-      "body_zh": "上午8点，当地货币兑美元汇率升至4.1850/4.1905，高于上周五的收盘价4.1855/4.1900。\n\n财政部表示，这是自2008年1月以来，标普首次给予马来西亚“正面”的展望，反映了马来西亚中长期经济增长前景的增强。\n\n该国的增长前景得益于制造业、数据中心和云计算基础设施的广泛投资，以及其在全球半导体供应链中的关键作用。\n\n与此同时，马来西亚穆斯林银行首席经济学家阿夫赞尼扎·拉希德表示，由于上周五美国非农就业报告（NFP）弱于预期，美元指数（DXY）目前低于105点。\n\n“11月的非农就业报告显示，就业人数减少了6000人，而共识预期是增加9.2万人。”\n\n“最新数据显示，美国劳动力市场并不完全强劲，这将影响美联储（Fed）在12月8日至9日会议上的决策过程。”\n\n他告诉 Bernama。\n\n阿兹纳兹表示，虽然联邦基金利率（FFR）上调25个基点仍有可能，但市场将更加关注美联储对未来三年经济前景的预测及其对未来FFR动态的影响，特别是在9月份的预测中提到2028年可能会出现降息的情况下。\n\n今天开盘时，林吉特兑一篮子主要货币走低。\n\n相对于欧元，林吉特从周五收盘的4.5220/4.5269贬值至4.5286/4.5345；相对于英镑，林吉特从5.4093/5.4152贬值至5.4338/5.4409；相对于日元，林吉特从2.5987/2.6017略微贬值至2.6031/2.6067。\n\n林吉特兑东盟国家货币表现不一。\n\n相对于新加坡元，林吉特从周五收盘的3.2268/3.2305贬值至3.2294/3.2339；相对于泰铢，林吉特从12.2843/12.3022贬值至12.3208/12.3432。\n\n林吉特兑菲律宾比索保持不变，为6.53/6.54；兑印尼盾也保持不变，为227.2/227.5。",
+      "body_zh": "副首相表示，安瓦尔建立的紧密关系和信任使马来西亚成为受尊重的战略伙伴，为该国在解决区域和全球冲突中发挥更加积极的中间力量角色提供了机会。\n\n“这关乎信任那些能够作为中间力量行动的国家。卡塔尔与马来西亚有着相似的方法，安瓦尔作为总理时，已经与友好国家建立了良好的关系。”\n\n“这一点在我们总理的努力中得到了体现。去年，马来西亚是东盟轮值主席国，还成功调解了泰国与柬埔寨之间的冲突，促成了停火讨论。”他在多哈今天对马来西亚媒体表示。\n\n扎希德完成了为期四天的多哈论坛2026相关的工作访问。\n\n访问期间，他还与包括卡塔尔、黎巴嫩、格鲁吉亚和北马其顿在内的多个国家领导人举行了双边会晤。\n\n他表示，在论坛上，外国领导人对马来西亚代表团的积极接待和开放态度表明，马来西亚在外交参与和专业领域越来越受到认可。\n\n扎希德表示，像马来西亚和卡塔尔这样的中等国家正在成为全球地缘政治格局中的游戏规则改变者，此前全球格局过于依赖大国。”,\n\n“随着俄罗斯和乌克兰之间的谈判预计也将进行，大国和中等国家应共同合作，帮助创造一个和平的世界，”他说。”,\n\n他还表示，马来西亚也分享了其在和平解决重叠领土声索方面的经验，特别是通过其40年的海上化石燃料资源联合开发模式与泰国合作。”,\n\n这种模式可以为其他面临海上自然资源重叠声索的国家提供参考。”,\n\n“马来西亚现在的优先事项是确保在最高层建立的所有良好关系都能转化为具体的后续行动，以实现每一份谅解备忘录和双边讨论的成果，”他说。”,\n\n请保持关注 - 在WhatsApp、Google新闻和Telegram上关注《前锋报》",
       "tags": [
-        "穆迪"
+        "Anwar Ibrahim",
+        "Zahid"
       ],
       "entities": [
-        "穆迪"
+        "Anwar Ibrahim",
+        "Zahid"
       ],
       "detail_points": [
-        "穆迪上调马来西亚展望至“正面”，反映马来西亚中长期增长前景改善；",
-        "马来西亚经济增长受制造业、数据中心和云基础设施投资推动，且在全球半导体供应链中扮演关键角色；",
-        "美联储12月会议可能调整联邦基金利率，市场关注未来利率动态；",
-        "林吉特兑美元汇率上升至4.1850/4.1905，但兑欧元、英镑和日元有所贬值。"
+        "扎希德称赞安瓦尔提升马来西亚国际地位",
+        "安瓦尔通过外交建立信任，使马来西亚成为战略伙伴",
+        "马来西亚在解决地区冲突中发挥积极作用",
+        "马来西亚和卡塔尔在国际事务中合作，共同推动和平"
       ],
-      "direct_url": "https://www.freemalaysiatoday.com/category/business/2026/12/07/fitch-s-positive-revision-lifts-ringgit-against-us-dollar-at-open",
+      "direct_url": "https://www.freemalaysiatoday.com/category/nation/2026/12/07/zahid-credits-anwar-s-diplomacy-for-boosting-malaysia-s-global-standing",
       "related_sources": [
         {
           "source_name": "FMT Business",
-          "url": "https://www.freemalaysiatoday.com/category/business/2026/12/07/fitch-s-positive-revision-lifts-ringgit-against-us-dollar-at-open"
-        },
-        {
-          "source_name": "Malay Mail 财经",
-          "url": "https://www.malaymail.com/news/money/2026/12/07/ringgit-edges-higher-after-fitch-affirms-malaysia-rating/246270"
+          "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/07/zahid-credits-anwar-s-diplomacy-for-boosting-malaysia-s-global-standing"
         }
       ],
-      "source_count": 2,
+      "source_count": 1,
       "merged_ids": [
-        "d8a0162ba8e71120",
-        "4ee980f975bdc74b"
+        "4c74ebdb49affaac"
       ],
-      "local_image": "images/d8a0162ba8e71120.webp"
+      "local_image": "images/4c74ebdb49affaac.jpg"
     },
     {
       "id": "adca5966ba19ac8e",
@@ -970,7 +1117,7 @@
       "sentiment_score": 0.6,
       "policy_flag": true,
       "entities_json": "[\"HAVELSAN\", \"Boustead\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-07",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -1004,235 +1151,6 @@
       "local_image": ""
     },
     {
-      "id": "47c88681734928ee",
-      "url": "https://www.thestar.com.my/business/business-news/2026/12/07/bursa-malaysia-aims-to-become-regional-etf-distribution-player",
-      "source_id": "bing_official",
-      "source_name": "The Star",
-      "lang": "en",
-      "raw_title": "Bursa Malaysia aims to become regional ETF distribution player",
-      "raw_summary": "Bursa Malaysia Bhd aims to become a key player in regional exchange-traded fund (ETF) distribution by offering greater investment diversity to Malaysian and ASEAN investors, with a healthy pipeline of ...",
-      "image_url": "https://www.bing.com/th?id=ONUT.YZGXNOH8OLlpret3NTFf9g&pid=News&w=800&h=450&c=14",
-      "published_at": "2026-12-06T18:27:00+00:00",
-      "fetched_at": "2026-12-07T08:45:02.317491+00:00",
-      "category_hint": "politics",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "Bursa Malaysia计划成为区域ETF分销商",
-      "summary": "Bursa Malaysia计划成为区域ETF分销商，为马来西亚和东盟投资者提供更多的投资多样性。",
-      "importance": 4,
-      "tags_json": "[\"Bursa Malaysia\"]",
-      "shock_level": "medium",
-      "sentiment": "positive",
-      "sentiment_score": 0.7,
-      "policy_flag": true,
-      "entities_json": "[\"Bursa Malaysia\"]",
-      "first_shown_date": null,
-      "body_text": "KUALA LUMPUR: Bursa Malaysia Bhd aims to become a key player in regional exchange-traded fund (ETF) distribution by offering greater investment diversity to Malaysian and ASEAN investors, with a healthy pipeline of listings expected through to 2030.\n\nIts director of securities market Leong See Meng said the inaugural cross-listing of four Hong Kong-listed ETFs on Bursa Malaysia today marked an important first step to achieving this.\n\n\"We do foresee ourselves to be a main player in the regional ETF distribution by bringing diversity into Malaysia, not only for Malaysian customers, but potentially for ASEAN customers to invest through Malaysia as well to gain exposure through this partnership.\n\n\"With that, it's liquidity begetting liquidity and interest begetting interest. It will build from that point onwards. We do see a healthy pipeline coming through all the way until 2030,” he told a press conference after the ETF cross-listing ceremony here today.\n\nFour exchange-traded funds (ETFs) from three Hong Kong issuers began trading on Bursa Malaysia today, marking the first cross-listing of Hong Kong-listed ETFs in Malaysia.\n\nThe four that made their debut on the Main Market include ChinaAMC Asia High Dividend ETF and ChinaAMC Hang Seng Biotech ETF. The other two are CSOP Hang Seng Pioneer Technology Index ETF and Da Cheng Galaxy HKEX Bursa Malaysia Large Cap ETF.\n\nThe four ETFs brought the total number of ETFs on Bursa Malaysia to 20. This paves the way for more foreign issuers to enter the market, particularly those from Hong Kong. They are expected to enter the market next year under Bursa Malaysia’s NEXT30 business plan, he said.\n\n\"By 2030, we aspire to hit the capital market target in line with the Securities Commission’s set target as part of the Capital Market Masterplan 2026-2030. The NEXT30 target aligns with that. ETFs are going to be a key contributing factor to the increase in market cap and vibrancy,” he said.\n\nBased on Bursa Malaysia’s 2025 ETF survey, which revealed that 55 per cent of 1,829 respondents wanted to trade foreign ETFs through their existing Central Depository System (CDS) accounts, he said investors were increasingly seeking diversified ETF offerings. The number of ETF accounts saw commendable growth last year.\n\n\"The interest in the market is actually building up, and it's very strong.\n\n\"We want to provide Malaysian investors with easier access to a broader range of ETFs. This offers exposure to Hong Kong and China markets through high-dividend stocks, biotechnology and technology as well as joint diversification through an index. This combines the strengths of Bursa Malaysia and Hong Kong Exchanges and Clearing Limited (HKEX).\n\n\"With this broader offering, we believe demand will grow as investors gain access to a wider spectrum of investment opportunities than currently available,” he said.\n\nHe said ETFs offered a relatively low-cost, passive investment option compared with mutual funds, providing diversified exposure through reputable fund managers.\n\n\"To encourage greater investor participation, we actively conduct education programmes through social media, conferences and direct engagement with investor groups,” he",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "吉隆坡：马来西亚交易所Bursa Malaysia Berhad计划通过为马来西亚和东盟投资者提供更广泛的投资选择，成为区域交易所交易基金（ETF）分销的关键参与者。预计到2030年，将有一系列上市计划推出。\n\n其证券市场总监Leong See Meng表示，今天在马来西亚交易所首次上市四只香港ETF标志着实现这一目标的重要第一步。\n\n\"我们确实预计自己将成为区域ETF分销的主要参与者，通过引入多样性，不仅为马来西亚客户，而且可能为东盟客户通过马来西亚进行投资，从而获得这种合作关系的曝光。\n\n\"这样一来，流动性会带来更多的流动性，兴趣会带来更多的兴趣。这将从这一点开始逐步发展。我们确实看到，从现在到2030年，有一系列健康的上市计划。\"他在今天举行的ETF跨境上市仪式后的新闻发布会上表示。\n\n今天，来自三家香港发行人的四只交易所交易基金（ETF）开始在马来西亚交易所交易，标志着香港ETF首次在马来西亚上市。\n\n在主板上市的四只ETF包括中银香港亚洲高股息ETF和中银香港恒生生物科技ETF。另外两只分别是南方东英恒生先锋科技指数ETF和大成银河恒生香港交易所上市大型股ETF。\n\nBursa Malaysia 上市的 ETF 数量增至 20 只，为更多外国发行人进入市场铺平了道路，尤其是来自香港的发行人。他表示，这些发行人预计将在 Bursa Malaysia 的 NEXT30 业务计划下于明年进入市场。\n\n他表示：“到 2030 年，我们希望达到证券委员会设定的资本市场目标，这是资本市场总体规划 2026-2030 的一部分。NEXT30 目标与此一致。ETF 将成为增加市场资本化和活力的关键因素。”\n\n根据 Bursa Malaysia 的 2025 年 ETF 调查，该调查显示 1,829 名受访者中有 55% 希望通过现有的中央存管系统 (CDS) 账户交易外国 ETF，他表示投资者越来越寻求多样化的 ETF 产品。去年 ETF 账户数量实现了显著增长。\n\n“市场兴趣实际上正在增强，而且非常强劲。”\n\n“我们希望为马来西亚投资者提供更便捷的途径，以获取更广泛的 ETF。这将使投资者能够通过高股息股票、生物科技和科技以及指数联合分散投资，接触到香港和中国市场。”\n\n“凭借这一更广泛的提供，我们相信随着投资者获得比目前更多的投资机会，需求将会增长。”",
-      "tags": [
-        "Bursa Malaysia"
-      ],
-      "entities": [
-        "Bursa Malaysia"
-      ],
-      "detail_points": [
-        "Bursa Malaysia计划成为区域ETF分销商，推出四只香港ETF；",
-        "Bursa Malaysia预计未来十年将有大量ETF上市，目标是成为区域ETF分销商；",
-        "Bursa Malaysia的NEXT30计划旨在增加市场资本化和活跃度，ETF将成为关键贡献因素。"
-      ],
-      "direct_url": "https://www.thestar.com.my/business/business-news/2026/12/07/bursa-malaysia-aims-to-become-regional-etf-distribution-player",
-      "related_sources": [
-        {
-          "source_name": "The Star",
-          "url": "https://www.thestar.com.my/business/business-news/2026/12/07/bursa-malaysia-aims-to-become-regional-etf-distribution-player"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "47c88681734928ee"
-      ],
-      "local_image": "images/47c88681734928ee.jpg"
-    },
-    {
-      "id": "092f56ae23ff7939",
-      "url": "http://www.bernama.com/en/news.php?id=2644956",
-      "source_id": "bernama_en",
-      "source_name": "马新社 Bernama（英文）",
-      "lang": "en",
-      "raw_title": "General : Sabah Seeks To Keep Pan Borneo Highway Phase 1 Cost Within Ceiling",
-      "raw_summary": "KOTA KINABALU, Dec 7 (Bernama) -- The Sabah government is taking steps to keep the cost of Phase 1 of the Pan Borneo Highway project within the approved ceiling of RM24.896 billion, the state assembly was told today.",
-      "image_url": "",
-      "published_at": "2026-12-07T08:45:02.154971+00:00",
-      "fetched_at": "2026-12-07T08:45:02.317491+00:00",
-      "category_hint": "politics",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "society",
-      "title": "沙巴政府寻求将婆罗洲公路一期成本控制在预算内",
-      "summary": "沙巴政府寻求将婆罗洲公路一期成本控制在预算内，具体细节与最新进展请查阅原文报道。",
-      "importance": 3,
-      "tags_json": "[\"Pan Borneo Highway\", \"Sabah Works and Utilities Minister\"]",
-      "shock_level": "medium",
-      "sentiment": "neutral",
-      "sentiment_score": 0.3,
-      "policy_flag": true,
-      "entities_json": "[\"Pan Borneo Highway\", \"Sabah Works and Utilities Minister\", \"Joachim Gunsalam\"]",
-      "first_shown_date": null,
-      "body_text": "KOTA KINABALU, Dec 7 (Bernama) -- The Sabah government is taking steps to keep the cost of Phase 1 of the Pan Borneo Highway project within the approved ceiling of RM24.896 billion, the state assembly was told today.\n\nDeputy Chief Minister Datuk Seri Dr Joachim Gunsalam said any request for additional funds would have to be submitted to the Federal Government through the Works Ministry for consideration and approval.\n\nThe Sabah Works and Utilities Minister said the approved allocation for Phase 1 comprised RM10.337 billion for Phase 1A under the 11th Malaysia Plan (11MP), RM569.818 million for WP09 under the First Rolling Plan (RP1) of the 12th Malaysia Plan (12MP), and RM13.989 billion for Phase 1B under RP3 of the 12MP.\n\nAs of March 31 this year, RM11.153 billion had been allocated for the project, of which RM10.547 billion had been spent.\n\n“Based on the total approved allocation, the RM10.547 billion spent represents 42.4 per cent. Of the 35 work packages, four had been completed, while the remaining 31 were still under construction at various stages,” he said during the sitting today.\n\nHe was replying to Datuk Seri Wilfred Madius Tangau (GRS-Tamparuli), who asked whether the remaining funds would be enough to complete the Sabah Pan Borneo Highway project and, if not, where additional funding would come from.\n\nJoachim said the number of completed work packages should not be compared directly with the percentage of money spent because the two figures were calculated differently.\n\nHe said project spending covered construction work, compensation for land and structures, utility relocation, consultancy fees and other related costs.\n\nPayments to contractors were made every month based on the value of work completed and certified. They were not made only after a work package was fully completed.\n\n“This means the spending recorded also includes payments for work carried out under the 31 packages that are still under construction,” he said.\n\nJoachim said RM606 million of the funds already channelled to the project had yet to be spent. Another RM13.743 billion from the approved ceiling had yet to be disbursed.\n\n“Taking both amounts into account, the total balance under the approved ceiling was RM14.349 billion as of March 31, 2026. Whether this amount is enough to complete the project will depend on the progress of the work and the cost of completing the remaining packages,” he said.\n\nHe said the state government recognised the need to identify the causes of delays and learn from the project’s implementation to prevent the same problems from happening again.\n\nThe government had identified measures to address the problems affecting work packages still under construction and to improve the planning of future projects, he said.\n\nFor the ongoing packages, the focus was on resolving site and technical issues, improving contractors’ performance and strengthening contract monitoring and enforcement.\n\nHe said future government projects also needed better planning from the start. This included preparing sites, coordinating utility relocation, completing designs and obtaining Environmental Impact Assessment (EIA) approvals.\n\n“The government’s priority now is",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "Pan Borneo Highway",
-        "Sabah Works and Utilities Minister"
-      ],
-      "entities": [
-        "Pan Borneo Highway",
-        "Sabah Works and Utilities Minister",
-        "Joachim Gunsalam"
-      ],
-      "detail_points": [
-        "沙巴政府寻求将婆罗洲公路一期成本控制在相关亿林吉特预算内；",
-        "婆罗洲公路一期预算分为相关MP、RP相关和RP相关三个阶段，截至相关月底已花费相关亿林吉特；",
-        "已完成四个工作包，剩余相关个工作包仍在施工中，未使用资金为相关万林吉特和相关亿林吉特。"
-      ],
-      "direct_url": "http://www.bernama.com/en/news.php?id=2644956",
-      "related_sources": [
-        {
-          "source_name": "马新社 Bernama（英文）",
-          "url": "http://www.bernama.com/en/news.php?id=2644956"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "092f56ae23ff7939"
-      ],
-      "local_image": ""
-    },
-    {
-      "id": "49a85f1266dcb2e3",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9SbHFWOXBMNkFib1NNQ2liZjJCanFwNEZaUWYza1MxOU9uQnZyNDBmMnY2azBmWFlJLUZVV1g5RnY1d1hYUDJqX0pnOS01cmow?oc=5",
-      "source_id": "gnews_en_trade",
-      "source_name": "The Edge Malaysia",
-      "lang": "en",
-      "raw_title": "The State of the Nation: Fresh round of US tariffs poses limited near-term threat to Malaysia’s exports",
-      "raw_summary": "",
-      "image_url": "https://www.bing.com/th?id=ONUT.ssZInN3dbDe-I45wRoeqWg&pid=News&w=800&h=450&c=14",
-      "published_at": "2026-12-07T08:00:00+00:00",
-      "fetched_at": "2026-12-07T08:45:02.317491+00:00",
-      "category_hint": "economy",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "美国新关税对马来西亚出口影响有限",
-      "summary": "马来西亚政府表示，美国新关税对马来西亚出口构成的威胁在短期内有限。",
-      "importance": 3,
-      "tags_json": "[\"美国新关税\", \"马来西亚政府\"]",
-      "shock_level": "medium",
-      "sentiment": "neutral",
-      "sentiment_score": 0.3,
-      "policy_flag": true,
-      "entities_json": "[\"美国新关税\", \"马来西亚政府\"]",
-      "first_shown_date": null,
-      "body_text": "",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "美国新关税",
-        "马来西亚政府"
-      ],
-      "entities": [
-        "美国新关税",
-        "马来西亚政府"
-      ],
-      "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9SbHFWOXBMNkFib1NNQ2liZjJCanFwNEZaUWYza1MxOU9uQnZyNDBmMnY2azBmWFlJLUZVV1g5RnY1d1hYUDJqX0pnOS01cmow?oc=5",
-      "related_sources": [
-        {
-          "source_name": "The Edge Malaysia",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9SbHFWOXBMNkFib1NNQ2liZjJCanFwNEZaUWYza1MxOU9uQnZyNDBmMnY2azBmWFlJLUZVV1g5RnY1d1hYUDJqX0pnOS01cmow?oc=5"
-        },
-        {
-          "source_name": "tradersunion",
-          "url": "https://tradersunion.com/news/geopolitics-trade/show/4587759-malaysia-us-tariff-export-impact/"
-        }
-      ],
-      "source_count": 2,
-      "merged_ids": [
-        "49a85f1266dcb2e3",
-        "72655cd52bc5f80a"
-      ],
-      "local_image": "images/49a85f1266dcb2e3.jpg"
-    },
-    {
-      "id": "ece63e7e067313b1",
-      "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/07/govt-loses-medical-negligence-appeal-involving-ex-security-guard",
-      "source_id": "fmt_nation",
-      "source_name": "FMT Nation",
-      "lang": "en",
-      "raw_title": "Govt loses medical negligence appeal involving ex-security guard",
-      "raw_summary": "The Court of Appeal upholds the High Court's ruling and awards the man another RM132,000 for loss of future earnings.",
-      "image_url": "https://media.freemalaysiatoday.com/wp-content/uploads/2024/03/4233a51a-mahkamah-rayuan-fmt-210324-1.webp",
-      "published_at": "2026-12-07T07:58:00+00:00",
-      "fetched_at": "2026-12-07T08:45:02.317491+00:00",
-      "category_hint": "politics",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "society",
-      "title": "政府在医疗疏忽案中败诉",
-      "summary": "马来西亚政府在医疗疏忽案中败诉，需支付额外13.2万林吉特给原告。",
-      "importance": 3,
-      "tags_json": "[\"政府\", \"医疗疏忽案\"]",
-      "shock_level": "medium",
-      "sentiment": "negative",
-      "sentiment_score": 0.3,
-      "policy_flag": true,
-      "entities_json": "[\"政府\", \"医疗疏忽案\"]",
-      "first_shown_date": null,
-      "body_text": "The Court of Appeal today dismissed the government’s appeal against the finding of liability and the damages awarded to B Ramesh.\n\nThe three-member bench, chaired by Justice Choo Ka Sing, allowed Ramesh’s cross-appeal, awarding him an additional RM132,000 for future loss of earnings.\n\nJustices Evrol Mariette Peters and Nadzarin Wok Nordin were the other members of the bench.\n\nIn dismissing the government’s appeal, Choo said the High Court judge had correctly evaluated the evidence and applied the relevant legal principles in finding that the medical officers had been negligent.\n\nRamesh sued the government and several medical practitioners at the Ipoh Hospital over the treatment he received after sustaining deep glass-cut injuries that damaged tendons in his forearms.\n\nHe alleged that the second, third and seventh defendants failed to promptly diagnose the extent of his injuries, refer him to microvascular specialists and arrange timely tendon repair surgery.\n\nHe also contended that delays in starting physiotherapy and rehabilitation contributed to his development of CRPS, severe stiffness in his hands and long-term disability.\n\nThe High Court, in a judgment dated Sept 6, 2024, found in his favour and awarded him RM371,000 in damages, together with RM100,000 in costs.\n\nThe government appealed the findings on liability and the damages amount, while Ramesh cross-appealed, arguing the award was inadequate, particularly regarding his future loss of earnings.\n\nThe Court of Appeal found no reason to disturb the High Court’s awards under the other heads of damages but allowed Ramesh’s claim for RM132,000 in future loss of earnings.\n\nThe government was also ordered to pay Ramesh RM20,000 in costs.\n\nManmohan Singh Dhillon, Thineshvary Maniselvam and Nisa Malihah Amnia appeared for Ramesh, while senior federal counsel Shazreen Nadia Zulkipli and federal counsel Nur Syafi Sai’aan represented the government.\n\nStay current - Follow FMT on WhatsApp, Google news and Telegram",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "上诉法院今天驳回了政府针对医疗疏忽判决的上诉，并否决了赔偿给 B Ramesh 的金额。\n\n由陈家声法官（Choo Ka Sing）担任主席的三名法官团允许 Ramesh 提起的交叉上诉，额外赔偿他 132,000 马币作为未来收入损失的赔偿。\n\n法官团的其他成员是 Evrol Mariette Peters 和 Nadzarin Wok Nordin。\n\n在驳回政府上诉时，陈家声表示，高等法院法官正确地评估了证据并应用了相关法律原则，认定医疗官员存在疏忽。\n\nRamesh 因在伊波医院接受治疗时遭受深玻璃切割伤，导致前臂肌腱受损，起诉了政府和几位医疗从业者。\n\n他指控第二、第三和第七被告未能及时诊断其伤情、将其转介给显微血管专科医生，并安排及时的肌腱修复手术。\n\n他还辩称，物理治疗和康复的延误导致了他患上复杂区域疼痛综合症（CRPS）、双手严重僵硬以及长期残疾。\n\n高等法院于2024年9月6日的判决支持了他的主张，并判决他获得37.1万令吉的赔偿金，以及10万令吉的诉讼费用。\n\n政府对责任认定和赔偿金额提出了上诉，而Ramesh则对赔偿金额提出了交叉上诉，认为赔偿金额不足以弥补他未来收入损失。\n\n上诉法院认为，高等法院在其他赔偿项下的判决并无不当，但允许Ramesh就未来收入损失追加13.2万令吉的赔偿。\n\n政府还被命令向Ramesh支付2万令吉的诉讼费用。\n\nRamesh的案件由Manmohan Singh Dhillon、Thineshvary Maniselvam和Nisa Malihah Amnia代理，而政府则由高级联邦律师Shazreen Nadia Zulkipli和联邦律师Nur Syafi Sai’aan代理。",
-      "tags": [
-        "政府",
-        "医疗疏忽案"
-      ],
-      "entities": [
-        "政府",
-        "医疗疏忽案"
-      ],
-      "detail_points": [
-        "政府在医疗疏忽案中败诉，需支付RM132,000给Ramesh作为未来收入损失赔偿。",
-        "高院判决医疗官员疏忽，政府需支付RM371,000赔偿金及RM100,000诉讼费用。",
-        "上诉法院维持原判，但增加Ramesh未来收入损失赔偿。",
-        "政府需改进基础设施以应对不可预测的天气条件。"
-      ],
-      "direct_url": "https://www.freemalaysiatoday.com/category/nation/2026/12/07/govt-loses-medical-negligence-appeal-involving-ex-security-guard",
-      "related_sources": [
-        {
-          "source_name": "FMT Nation",
-          "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/07/govt-loses-medical-negligence-appeal-involving-ex-security-guard"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "ece63e7e067313b1"
-      ],
-      "local_image": "images/ece63e7e067313b1.webp"
-    },
-    {
       "id": "0536b9c13e1f6a69",
       "url": "https://www.malaymail.com/news/malaysia/2026/12/07/malaysia-to-face-super-el-nino-into-early-2027-minister-tells-sabah-assembly/246329",
       "source_id": "malaymail_my",
@@ -1257,10 +1175,10 @@
       "sentiment_score": 0.3,
       "policy_flag": true,
       "entities_json": "[\"Arthur Joseph Kurup\", \"Sabah State Legislative Assembly\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-07",
       "body_text": "KOTA KINABALU, Dec 7 — Malaysia will be facing Super El Nino conditions into the first quarter of 2027, Natural Resources and Environmental Sustainability Minister Datuk Seri Arthur Joseph Kurup told the Sabah State Legislative Assembly today.\n\nSpeaking during the debate on Sabah’s 2027 budget, Arthur said temperatures could rise by up to 2°C above normal. He also warned of more hotspots nationwide and heavier rainfall during the current northeast monsoon.\n\n“The weather is becoming less predictable, so we need to invest more in mitigation and adaptation to ensure our infrastructure can cope,” he said.\n\nArthur cited dredging and maintaining rivers and widening drains and ditches to improve water flow and reduce the risk of flooding.\n\nHe said Sabah had received RM126 million under the federal Ecological Fiscal Transfer (EFT) programme since it began in 2019, and this year alone, the state received RM30.7 million, the largest allocation in the country.\n\nHowever, he said the allocation was reserved for conservation work such as planting trees, identifying new boundaries and gazetting new areas for protection.\n\n“The EFT cannot be used for the infrastructure work we need to deal with unpredictable weather,” he said, calling for funding for those projects. — Bernama",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"马来西亚将面临超级厄尔尼诺现象，预计2027年第一季度气温可能上升2°C。\", \"全国将出现更多热点和更重的降雨，天气变得难以预测。\", \"政府需增加对减缓和适应措施的投资，以确保基础设施能够应对。\", \"Sabah州已获得12600万令吉用于生态保护工作，但需更多资金用于基础设施项目。\"]",
       "resolved_url": "",
       "body_zh": "亚庇，12月7日 — 马来西亚自然资源与可持续发展部长丹斯里苏瑟里·阿瑟·乔瑟夫·库鲁普在今天向沙巴州立法议会发表辩论时指出，马来西亚将面临超级厄尔尼诺现象，直至2027年第一季度。\n\n阿瑟在讨论沙巴2027年预算时说，气温可能比正常水平高出2°C。他还警告说，全国可能会出现更多的热点地区和更重的降雨量，尤其是在当前的东北季风期间。\n\n“天气变得越来越不可预测，所以我们需要在缓解和适应方面投入更多，以确保我们的基础设施能够应对。”他说。\n\n阿瑟提到了疏浚河流和维护，以及拓宽排水沟和沟渠，以改善水流并减少洪水风险。\n\n他说，自2019年生态财政转移（EFT）计划启动以来，沙巴已经收到了1.26亿令吉的资金，而今年沙巴获得的拨款为3070万令吉，是全国最多的。\n\n然而，他表示，这些拨款仅用于保护工作，如植树、确定新的边界和划定新的保护区。\n\n“EFT 不能用于我们需要应对不可预测天气的基础设施工作，”他说，并呼吁为这些项目提供资金。——Bernama",
       "tags": [
@@ -1315,7 +1233,7 @@
       "sentiment_score": 0.4,
       "policy_flag": true,
       "entities_json": "[\"马来西亚\", \"泰国\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-07",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -1368,10 +1286,10 @@
       "sentiment_score": 0.3,
       "policy_flag": true,
       "entities_json": "[\"Khaled Nordin\", \"Ministry of Defence\", \"Malaysian Armed Forces\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-07",
       "body_text": "KUALA LUMPUR, Dec 7 — The Ministry of Defence (MINDEF) is reviewing its standard operating procedure (SOP) for military aircraft movements after police recently linked 21 flights to suspected drug smuggling.\n\nMinister Datuk Seri Mohamed Khaled Nordin said the review would assess whether existing rules were effective and how they were followed in practice.\n\nHe said the Malaysian Armed Forces (MAF) have yet to question personnel suspected of involvement because they remain in police custody.\n\n“So, it is more a matter of how we can improve our regulations; naturally, we need to investigate whether these regulations are aligned with - or effective in the context of - what is actually happening on the ground.\n\n“We do have regulations in place, but given how things unfold in practice, we need to examine whether they (the SOP) are effective or not,” told a press conference after launching Operation Murni 2026/2027 at Kementah Camp today.\n\nAlso at the launch were Chief of Defence Force Gen Tan Sri Malek Razak Sulaiman, Army Chief Gen Tan Sri Azhan Md Othman, Air Force Chief Gen Tan Sri Muhamad Norazlan Aris and Armed Forces Headquarters Chief of Staff Lt Gen Datuk Seri Muhammad Huzaimi Sabri.\n\nElaborating, Mohamed Khaled said more than 5,000 flights had been recorded since 2024, but the figure of 21 flights suspected of being linked to the case came from police.\n\nThe MAF, he said, had yet to take statements from the detained suspects for their internal investigation.\n\nOn Nov 27, Home Minister Datuk Seri Saifuddin Nasution Ismail reportedly said that a syndicate operating in Tawau and Labuan was believed to have used Royal Malaysian Air Force assets on 21 occasions to smuggle three tonnes of methamphetamine with an estimated market value of RM156 million.\n\nHe said seven flights in Tawau were believed to have carried 1.8 tonnes of the drug, while 14 flights in Labuan were believed to have carried 1.2 tonnes. — Bernama",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"马来西亚防长审查军机飞行规则，因21次疑似毒品走私飞行事件。\", \"现有规则的有效性将被评估，以确定是否需要改进。\", \"军方尚未对涉案人员进行内部调查，因他们仍在警方拘留中。\", \"涉及毒品走私的军机飞行事件发生在Tawau和Labuan。\"]",
       "resolved_url": "",
       "body_zh": "吉隆坡，12月7日 — 马来西亚国防部长拿督斯里莫哈末凯里·诺丁表示，政府正在审查军机飞行的标准操作程序（SOP），因为警方最近将21次飞行与疑似毒品走私联系起来。\n\n莫哈末凯里·诺丁部长说，审查将评估现有规则是否有效以及这些规则在实际操作中是如何执行的。\n\n他表示，马来西亚武装部队尚未对涉嫌参与的人员提出质疑，因为这些人员仍在警方拘留中。\n\n“因此，这更多是一个如何改进我们规章制度的问题；当然，我们需要调查这些规章制度是否与实际情况相符，或者是否有效。”他在今天在金马汤营地启动2026/2027年‘纯净’行动（Operation Murni 2026/2027）后举行的新闻发布会上表示。\n\n一同出席启动仪式的还有国防部队总长丹斯里马烈·拉兹兰·苏莱曼、陆军总长丹斯里阿赞·莫哈末·奥马、空军总长丹斯里穆罕默德·诺拉兹兰·阿里斯以及武装部队总部参谋长丹斯里莫哈末胡兹艾米·萨布里。\n\n莫哈末·哈利德进一步解释说，自2024年以来记录了超过5000次飞行，但涉嫌与案件有关的21次飞行的数字来自警方。\n\n他表示，马来西亚国防军尚未从拘留的嫌疑人那里获取口供进行内部调查。\n\n11月27日，内政部长拿督斯里赛福丁·纳苏丁·伊萨表示，据信一个在塔乌和拉布安运营的团伙曾21次使用皇家马来西亚空军的资产走私了约3吨冰毒，估计市值为1.56亿林吉特。\n\n他称，在塔乌的7次飞行中，据信携带了1.8吨毒品，而在拉布安的14次飞行中，据信携带了1.2吨毒品。——Bernama",
       "tags": [
@@ -1403,6 +1321,65 @@
       "local_image": "images/01dc44ab429df5d2.webp"
     },
     {
+      "id": "eddd3a4fb6741c9b",
+      "url": "http://www.bernama.com/en/news.php?id=2645156",
+      "source_id": "bernama_en",
+      "source_name": "马新社 Bernama（英文）",
+      "lang": "en",
+      "raw_title": "General : Relocation Of Textile Musuem To Provide Better Facilities, Enhance Visitor Experience",
+      "raw_summary": "KUALA LUMPUR, Dec 7 (Bernama) -- The relocation of the National Textile Museum to a new site is expected to pave the way for better accessibility facilities and infrastructure to enhance visitor experience, while ensuring the institution remains relevant and close to the community.",
+      "image_url": "https://www.bernama.com/storage/photos/c63a82d6bebc27d885a3171bdd0684236b169945cef87-medium",
+      "published_at": "2026-12-07T14:47:16.213927+00:00",
+      "fetched_at": "2026-12-07T14:47:16.486000+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "culture",
+      "title": "马来西亚纺织博物馆将搬迁至新址",
+      "summary": "马来西亚纺织博物馆将搬迁至新址，以提供更好的设施和服务，增强游客体验。",
+      "importance": 4,
+      "tags_json": "[\"纺织博物馆\", \"National Textile Museum\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"纺织博物馆\", \"National Textile Museum\", \"KUALA LUMPUR\"]",
+      "first_shown_date": null,
+      "body_text": "KUALA LUMPUR, Dec 7 (Bernama) -- The relocation of the National Textile Museum to a new site is expected to pave the way for better accessibility facilities and infrastructure to enhance visitor experience, while ensuring the institution remains relevant and close to the community.\n\nNational Unity Ministry secretary-general Datuk Haslina Abdul Hamid said the move is part of future plans to strengthen the museum's role as an institution that preserves and promotes the nation's cultural treasures.\n\nThe new building, located on Lorong Binjai here, is expected to open at the end of 2027.\n\nShe said museums do not merely serve as repositories of heritage treasures, but also as lifelong learning spaces, research centres, and platforms for social dialogue in shaping societal values and connecting heritage with present-day realities.\n\n“To broaden its impact on society, the Department of Museums Malaysia (JMM) is implementing various more inclusive and future-oriented strategic initiatives through the Museum Digitalisation Programme, in line with the National Unity Ministry's 2026–2030 Digitalisation Strategic Plan.\n\n“At the same time, the Museum Matching Grant has been introduced as a catalyst for strategic collaboration between museums and higher education institutions, the creative industry, the private sector, non-governmental organisations (NGOs), and communities in carrying out research and innovation programmes that benefit the country,” she said when officiating the Sustainable Textile: New Creativity exhibition at the National Textile Museum here today.\n\nAlso present was the daughter of the Raja Muda of Perlis and founder of the Khatreena brand, Puteri Sharifah Khatreena Nuraniah Tuanku Syed Faizuddin Putra Jamalullail.\n\nHaslina said the organisation of the Sustainable Textile exhibition is also among the initiatives to encourage corporate sector involvement and strengthen public-private partnerships in developing museum institutions.\n\n“Through the matching grant concept, collaboration between the government and the private sector opens up opportunities to share resources, expertise, and ideas to revitalise the role and boost the appeal of museums,” she said.\n\nShe said JMM's collaboration with strategic partners, particularly Raks Design and Event, in organising the exhibition also highlights textile heritage through a creative and contemporary approach.\n\nAccording to her, the initiative demonstrates the potential of creative industry and private sector involvement in supporting museums' efforts to strengthen cultural education, encourage social innovation, invigorate the creative economy, and foster sustainability practices.\n\nThe Sustainable Textile: New Creativity exhibition runs at Galeri Saindera, National Textile Museum, from Nov 24 to March 31, 2027, featuring 86 garments and creative works produced using an upcycling approach that transforms used textiles into new artworks and designs with their own aesthetic value, function, and identity.\n\nThe collection draws inspiration from the traditional attire of various ethnic groups, the beauty of nature, and the nation's historical landmarks, showcasing the potential of discarded textile mater",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "吉隆坡，12月7日（Bernama）——将国家纺织博物馆搬迁至新址有望为游客提供更好的便利设施和基础设施，提升参观体验，同时确保该机构与社区保持紧密联系。\n\n国家团结部秘书长拿督哈斯琳·阿卜杜·哈米德表示，此次搬迁是未来计划的一部分，旨在加强博物馆作为保存和推广国家文化珍宝的机构的作用。\n\n新建筑位于这里林邦街，预计将于2027年底对外开放。\n\n她表示，博物馆不仅仅是文化遗产的储存库，也是终身学习空间、研究机构和社会对话平台，有助于塑造社会价值观并将文化遗产与当今现实联系起来。\n\n“为了扩大其对社会的影响，马来西亚博物馆局正在通过博物馆数字化计划实施一系列更具包容性和前瞻性的战略举措，以配合国家团结部2026-2030年数字化战略计划。”\n\n“同时，博物馆匹配资助计划已被引入，作为博物馆与高等教育机构、创意产业、私营部门、非政府组织（NGO）和社区进行研究和创新项目合作的催化剂，这些项目将惠及国家。”她在今天主持国家纺织博物馆举办的可持续纺织：新创意展览时说。\n\n也出席的有 Perlis 共和王子殿下和 Khatreena 品牌创始人 Puteri Sharifah Khatreena Nuraniah Tuanku Syed Faizuddin Putra Jamalullail 的女儿。\n\nHaslina 表示，可持续纺织品展览的组织也是鼓励企业界参与和加强公私合作发展博物馆机构的举措之一。\n\n“通过匹配拨款的概念，政府与私营部门之间的合作为分享资源、专业知识和想法以重振博物馆的作用并提升其吸引力提供了机会，”她说。\n\n她表示，JMM 与战略合作伙伴，特别是 Raks Design and Event，合作组织展览，通过创意和现代的方法展示了纺织遗产。\n\n据她介绍，这一举措展示了创意产业和私营部门参与支持博物馆加强文化教育、鼓励社会创新、激发创意经济活力和促进可持续实践的潜力。\n\n可持续纺织品：新创意展览将于 2027 年 11 月 24 日至 2028 年 3 月 31 日在国家纺织博物馆 Galeri Saindera 展出，展出 86 件采用升级改造方法制作的服装和创意作品，这些作品将使用过的纺织品转化为具有自身美学价值、功能和身份的新艺术作品和设计。",
+      "tags": [
+        "纺织博物馆",
+        "National Textile Museum"
+      ],
+      "entities": [
+        "纺织博物馆",
+        "National Textile Museum",
+        "KUALA LUMPUR"
+      ],
+      "detail_points": [
+        "马来西亚纺织博物馆将搬迁至新址，预计2027年底开放，旨在提升访客体验和社区相关性。",
+        "新博物馆将作为文化遗产保护和促进机构，同时也是终身学习空间和研究平台。",
+        "博物馆数字计划和匹配补助金计划将促进博物馆与高等教育机构、创意产业等的战略合作。",
+        "展览如可持续纺织品展鼓励企业参与和加强公私合作。"
+      ],
+      "direct_url": "http://www.bernama.com/en/news.php?id=2645156",
+      "related_sources": [
+        {
+          "source_name": "马新社 Bernama（英文）",
+          "url": "http://www.bernama.com/en/news.php?id=2645156"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "eddd3a4fb6741c9b"
+      ],
+      "local_image": "images/eddd3a4fb6741c9b.jpg"
+    },
+    {
       "id": "751a6d674f92470a",
       "url": "https://www.malaymail.com/news/malaysia/2026/12/07/anwar-calls-for-preservation-of-ipohs-sakyamuni-cave-monastery/246336",
       "source_id": "malaymail_my",
@@ -1427,10 +1404,10 @@
       "sentiment_score": 0.3,
       "policy_flag": true,
       "entities_json": "[\"Ipoh的释迦牟尼洞寺\", \"YTL公司\", \"安瓦尔\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-07",
       "body_text": "KUALA LUMPUR, Dec 7 — Prime Minister Datuk Seri Anwar Ibrahim has called for the historical and cultural significance of Ipoh’s Sakyamuni Cave Monastery to be preserved, amid concerns over issues affecting the religious site.\n\nIn a statement today, Anwar said the government was aware of the matter involving the monastery and stressed that due consideration must be given to its heritage value, history and the beliefs of the community.\n\nHe said he had informed YTL to be mindful of public sensitivities and to safeguard the interests of the longstanding monastery, which holds historical and heritage significance for the local community.\n\nThe prime minister also called for the matter to be prioritised and resolved swiftly through discussions involving the monastery’s management and the relevant authorities.\n\nHe said any resolution should take into account both the site’s heritage importance and community sensitivities.\n\nAnwar reiterated that the government’s policy was to preserve existing houses of worship, while ensuring that issues involving safety and regulatory compliance are handled responsibly and appropriately.",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"安瓦尔呼吁保护Ipoh的释迦牟尼洞寺，强调其历史和文化价值需得到保护\", \"政府已通知YTL公司注意公众敏感性并保护该历史悠久的寺庙\", \"政府承诺解决该问题，兼顾寺庙的历史重要性和社区敏感性\"]",
       "resolved_url": "",
       "body_zh": "吉隆坡，12月7日 — 马来西亚总理丹斯里慕尤丁呼吁保护伊波的释迦牟尼洞寺的历史和文化意义，因为该宗教遗址面临一些问题的困扰。\n\n在今天的声明中，慕尤丁表示政府已经意识到该寺庙的问题，并强调必须考虑到其文化遗产价值、历史以及社区的信仰。\n\n他表示已经通知YTL集团要考虑到公众的敏感性，并保护这座历史悠久的寺庙的利益，该寺庙对当地社区具有历史和文化遗产的重要性。\n\n总理还呼吁通过涉及寺庙管理方和相关部门的讨论，优先处理并迅速解决该问题。\n\n他表示任何解决方案都应考虑到该遗址的历史重要性和社区的敏感性。\n\n慕尤丁重申政府的政策是保护现有的宗教场所，同时确保涉及安全和合规性的问题能够得到负责任和适当的处理。",
       "tags": [
@@ -1468,7 +1445,7 @@
       "lang": "en",
       "raw_title": "General : LKIM Allocates RM1.8 Million To Install Solar Power Systems On 168 Fishing Boats",
       "raw_summary": "KOTA BHARU, Dec 7 (Bernama) -- The Fisheries Development Authority of Malaysia (LKIM) has allocated RM1.8 million for a pilot project to install solar power systems on 168 fishing boats nationwide.",
-      "image_url": "",
+      "image_url": "https://www.bernama.com/storage/photos/833f5637f9c3d4cdef0540d08eb2ae9d682c50d853f19-medium",
       "published_at": "2026-12-07T08:45:02.155014+00:00",
       "fetched_at": "2026-12-07T08:45:02.317491+00:00",
       "category_hint": "politics",
@@ -1485,10 +1462,10 @@
       "sentiment_score": 0.4,
       "policy_flag": false,
       "entities_json": "[\"LKIM\", \"solar power systems\", \"fishing boats\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-07",
       "body_text": "KOTA BHARU, Dec 7 (Bernama) -- The Fisheries Development Authority of Malaysia (LKIM) has allocated RM1.8 million for a pilot project to install solar power systems on 168 fishing boats nationwide.\n\nIts chairman Muhammad Faiz Fadzil said the initiative, which began in October, prioritised Zone A fishermen, particularly those in the low-income (B40) group.\n\nHe said the solar power systems were expected to provide an alternative to generators commonly used to power lights during night-time fishing operations.\n\n“An allocation of RM7,000 is provided for each boat, with 168 selected boats nationwide targeted to benefit from this initiative.\n\n“In Kelantan, eight boats are involved in the pilot project, and its effectiveness will be assessed to determine the potential for reducing fuel costs, thereby helping to increase fishermen’s net income,” he told reporters after meeting Kota Bharu fishermen at the Kuala Besar LKIM Complex here today.\n\nMeanwhile, he said LKIM also allocated RM2 million annually to its disaster relief and welfare fund for fishermen nationwide to assist those affected by the monsoon season and other disasters.\n\nMuhammad Faiz said the assistance covered flood damage to homes, accidents at sea and damage to fishing boats, with an initial RM100,000 distributed to fishermen in Kelantan.\n\n“Fishermen unable to go out to sea due to the current monsoon season are also eligible to receive the RM300 Fishermen’s Living Allowance (ESHN),” he said.\n\nOn social protection, he encouraged fishermen approaching retirement to make their own contributions to the Employees Provident Fund (EPF) and the Social Security Organisation (PERKESO) in preparation for their retirement.\n\nFishermen receiving the ESHN are automatically covered by PERKESO through contribution deductions, while those not receiving the allowance are encouraged to contribute voluntarily, he said.\n\n“We need to educate fishermen to become more self-reliant and manage their income wisely so that they can afford to make voluntary contributions to ensure they have adequate protection and financial security in times of hardship.\n\n“There are currently between 35,000 and 36,000 ESHN recipients nationwide, with the figure fluctuating from time to time as recipient records are reviewed and updated,” he said.",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"LKIM为168艘渔船安装太阳能系统拨款180万令吉\", \"项目优先考虑低收入渔民，每艘船拨款7000令吉\", \"试点项目在Kelantan有8艘渔船参与，评估其减少燃油成本的效果\"]",
       "resolved_url": "",
       "body_zh": "哥打巴鲁，12月7日（Bernama）——马来西亚渔业发展局（LKIM）已拨款180万令吉用于在全国范围内安装太阳能系统的试点项目，涉及168艘渔船。\n\n其主席穆罕默德·法兹·法兹尔表示，该项目于10月开始实施，优先考虑A区渔民，特别是低收入（B40）群体的渔民。\n\n他表示，太阳能系统预计将为夜间捕鱼作业提供替代发电机的电力来源。\n\n“每艘船将获得7000令吉的拨款，全国共有168艘选定的渔船将受益于这一项目。”\n\n“在 Kelantan，有8艘船参与了试点项目，其效果将被评估以确定减少燃料成本的潜力，从而帮助增加渔民的净收入。”他在今天在哥打巴鲁 LKIM 复合体与当地渔民会面后对记者说。\n\n同时，他表示，LKIM 每年还拨款200万令吉用于全国渔民的灾害救济和福利基金，以帮助那些受到季风季节和其他灾害影响的人。\n\n穆罕默德·法兹表示，援助涵盖了房屋水灾损害、海上事故以及渔船受损，最初向Kelantan的渔民发放了10万令吉的援助金。\n\n他还表示，由于当前的季风季节无法出海的渔民也有资格获得300令吉的渔民生活津贴（ESHN）。\n\n在社会保护方面，他鼓励即将退休的渔民自行向雇员公积金局（EPF）和社会保障机构（PERKESO）缴纳自己的贡献，为退休做准备。\n\n他表示，获得ESHN的渔民会自动通过扣缴贡献金的方式加入PERKESO，而没有获得津贴的渔民则被鼓励自愿缴纳贡献金。\n\n“我们需要教育渔民变得更加自给自足，并明智地管理他们的收入，以便他们能够负担得起自愿缴纳贡献金，确保他们在困难时期有足够的保护和财务保障。”\n\n“目前全国大约有3.5万至3.6万名ESHN的受益者，这一数字会根据受益人记录的审查和更新而有所波动。”",
       "tags": [
@@ -1516,7 +1493,7 @@
       "merged_ids": [
         "7697296d724513bd"
       ],
-      "local_image": ""
+      "local_image": "images/7697296d724513bd.jpg"
     },
     {
       "id": "0ce59d65f3e59842",
@@ -1543,10 +1520,10 @@
       "sentiment_score": 0.3,
       "policy_flag": true,
       "entities_json": "[\"马来西亚\", \"新加坡\", \"美国\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-07",
       "body_text": "Malaysian Prime Minister Anwar Ibrahim said measures were being considered in response to the latest US tariff announcement and export restrictions on advanced artificial intelligence chips affecting ...",
       "summary_basis": "snippet",
-      "detail_zh": "",
+      "detail_zh": "[\"马来西亚与新加坡分享关于美国贸易政策的笔记\", \"美国最新关税和出口限制措施影响先进人工智能芯片\", \"马来西亚考虑相应措施应对这些政策\"]",
       "resolved_url": "https://vietnamnews.vn/world/1805986/malaysia-singapore-share-notes-on-us-trade-policies.html",
       "body_zh": "马来西亚总理安瓦尔·易卜拉欣表示，正在考虑针对最新美国关税公告以及对先进人工智能芯片出口限制的应对措施，这些措施影响了...",
       "tags": [
@@ -1575,6 +1552,64 @@
         "0ce59d65f3e59842"
       ],
       "local_image": "images/0ce59d65f3e59842.jpg"
+    },
+    {
+      "id": "2dbbd92eca630559",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSnR6TXpQdlAxd2RGUjFpdng4XzJYem4zU0c2dTQzNkRGbU9qcDNhSEJnVEJ1bmdfcjY0amNMMUxUTXlMWDhfaWVERmhXMU1WY1lObFF5R01HMGY4VDlZb2t5NVY3d2EzLTE0azJLbW43X19CdlRMYWREWDhSRUZ0MlZaTzhKYlRhWExMcG1TMTA3eDNvZzJJSTYtZHZIeEhGV3hHLW1fUU1BTDdTQ01oNU84RjVLMUVB?oc=5",
+      "source_id": "gnews_en_country_7dim",
+      "source_name": "KSAT",
+      "lang": "en",
+      "raw_title": "Malaysia sends nearly 1,500 Myanmar nationals home in new wave of return",
+      "raw_summary": "",
+      "image_url": "https://www.bing.com/th?id=ONUT.iFaQe0kvYiNeC43A9uD9wg&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-07T04:09:19+00:00",
+      "fetched_at": "2026-12-07T14:47:16.486000+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "diplomacy",
+      "title": "马来西亚遣返近1500名缅甸人",
+      "summary": "马来西亚新一轮遣返行动，遣返近1500名缅甸人回国。",
+      "importance": 2,
+      "tags_json": "[\"Malaysia\", \"Myanmar\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.4,
+      "policy_flag": false,
+      "entities_json": "[\"Malaysia\", \"Myanmar\"]",
+      "first_shown_date": null,
+      "body_text": "Prime Minister Anwar Ibrahim told Parliament last month that Malaysia intended to repatriate 6,803 Myanmar nationals during December. About 1,500 would be transported by sea, while the remaining 5,303 ...",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "https://www.usnews.com/news/world/articles/2026-12-06/malaysia-sends-nearly-1-500-myanmar-nationals-home-in-new-wave-of-return",
+      "body_zh": "马来西亚总理安瓦尔·易卜拉欣上月在国会告诉议员，马来西亚计划在12月遣返6803名缅甸国民。其中约1500人将通过海上运送，剩余的5303人...",
+      "tags": [
+        "Malaysia",
+        "Myanmar"
+      ],
+      "entities": [
+        "Malaysia",
+        "Myanmar"
+      ],
+      "detail_points": [
+        "马来西亚总理安瓦尔·易卜拉欣表示，计划在相关月遣返相关,相关名缅甸人，约相关,相关人将通过海运。",
+        "遣返行动旨在解决非法移民问题，但具体数字未完全公布。",
+        "遣返行动涉及大量缅甸人，可能对缅甸和马来西亚的双边关系产生影响。",
+        "政府希望通过遣返行动加强边境管理和维护社会秩序。"
+      ],
+      "direct_url": "https://www.usnews.com/news/world/articles/2026-12-06/malaysia-sends-nearly-1-500-myanmar-nationals-home-in-new-wave-of-return",
+      "related_sources": [
+        {
+          "source_name": "KSAT",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSnR6TXpQdlAxd2RGUjFpdng4XzJYem4zU0c2dTQzNkRGbU9qcDNhSEJnVEJ1bmdfcjY0amNMMUxUTXlMWDhfaWVERmhXMU1WY1lObFF5R01HMGY4VDlZb2t5NVY3d2EzLTE0azJLbW43X19CdlRMYWREWDhSRUZ0MlZaTzhKYlRhWExMcG1TMTA3eDNvZzJJSTYtZHZIeEhGV3hHLW1fUU1BTDdTQ01oNU84RjVLMUVB?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "2dbbd92eca630559"
+      ],
+      "local_image": "images/2dbbd92eca630559.jpg"
     }
   ]
 }

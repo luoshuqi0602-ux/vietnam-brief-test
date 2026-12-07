@@ -1,67 +1,55 @@
 # 印尼国别动态每日简报 (2026-12-07)
-> 更新时间：2026-12-07 16:59 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 0 条）
+> 更新时间：2026-12-07 22:58 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 1 条）
 
 ## 1. 政治：党政会议、政策、法治与治理（5 条）
 
-1. **印尼国会与政府就人寿保险赔偿上限达成一致**
-   - 印尼国会委员会、财政部、金融服务管理局和保险保障机构同意将人寿保险赔偿上限定为每人500万印尼盾。
-   - 来源：CNBC Indonesia 市场（12-07 16:26） | 情绪：偏多 | 主体：DPR / Kementerian Keuangan / Otoritas Jasa Keuangan | [原文](https://www.cnbcindonesia.com/market/20261207152410-17-791712/dpr-pemerintah-sepakat-batas-penjaminan-polis-rp500-juta-per-orang)
+1. **印尼巴布亚骚乱考验普拉博沃推动粮食与能源安全政策** [高冲击候选]
+   - 上周巴布亚原住民与非原住民居民冲突导致至少62人死亡、69人受伤、11000人流离失所，当局归咎于网络谣言，但分析人士指出深层次的不满。
+   - 来源：SCMP（12-07 10:55） | 情绪：偏空 | 主体：Prabowo Subianto | [原文](https://www.scmp.com/week-asia/health-environment/article/3377060/deadly-unrest-indonesias-papua-tests-prabowos-push-food-energy-security)
 
-2. **印尼内政部长推动地方成立政府培训小组**
-   - 印尼内政部长穆哈默德·提托·卡纳万敦促地方首长成立政府培训小组，以加强地方政府能力并确保乡镇层面培训计划顺利实施
-   - 来源：CNBC Indonesia 政经（12-07 16:08） | 情绪：偏多 | 主体：印尼内政部长 / 地方政府培训小组 | [原文](https://www.cnbcindonesia.com/news/20261207145650-4-791706/mendagri-dorong-pemda-segera-bentuk-satgas-penataran-pemerintah)
+2. **罗马尼亚能源部长因个人原因辞职**
+   - 罗马尼亚能源部长Dumitru Chisalita因个人原因辞职，辞职发生在新政府成立不到两个月后，辞职原因是希望能源部独立自主。
+   - 来源：CNBC Indonesia 政经（12-07 22:40） | 情绪：中性 | 主体：Dumitru Chisalita / Rumania / Perdana Menteri Luca Niculescu | [原文](https://www.cnbcindonesia.com/news/20261207153030-4-791715/menteri-energi-tiba-tiba-mengundurkan-diri-singgung-profesionalisme)
 
-3. **普拉博沃：印尼面临挑战，领导层成熟**
-   - 印尼总统普拉博沃表示，印尼面临各种挑战，但领导层已经成熟应对。
-   - 来源：Kompas.com（12-07 15:41） | 情绪：偏多 | 主体：普拉博沃 / 印尼 | [原文](https://news.google.com/rss/articles/CBMiswFBVV95cUxPM3NwYThLZWF4cDVja2dGMXdtbEljakpRVWdJU0ZQQ1drWG5UOHNUU1o0NXJmdjZnSmhRT2RtYWVVZzlONUw1d2xwT3BfZUx6ckN3eWZwdDBIaFp6U1V6Ml9PclNPckV2OWF0bW5SVVZEbnVLTS1qcHY2YzBfbXlxajFsT1BBZGVnS1EwMzRzREJEbUk0aXQ4VTgzakpyNkhBckJFbVp1YmhoVDFJS0F3Mmd6MA?oc=5)
+3. **普拉博沃推动全球医疗标准**
+   - 印尼总统普拉博沃强调推动全球医疗标准，提升印尼医疗体系的国际竞争力。
+   - 来源：Antara News EN（12-07 17:35） | 情绪：偏多 | 主体：普拉博沃 / 全球医疗标准 | [原文](https://news.google.com/rss/articles/CBMingFBVV95cUxNMzdsSnhJTU1Vd2E3RmQwc1hndnBzdHpEYk8yc05TbDg3TXRVN1pFQW12MHFvdTVTZ0pNZVFWbm40NU5EaDJYZkkyQnRoLWxtVDRGZ3lCdVViVW9KVHpiTzhVeGRHejE4YlE2czVqRU52Q0FvamtEZDdrRVViVDVQclNwdkJiSGpOUEhrTkdfanVUcTlYV05VX2FFeU4yZw?oc=5)
 
-4. **普拉博沃强调教育与技术对国家独立的重要性**
-   - 印尼总统普拉博沃表示，教育和技术掌握是实现国家独立的关键。
-   - 来源：和平日报（12-07 14:54） | 情绪：偏多 | 主体：普拉博沃 | [原文](https://news.google.com/rss/articles/CBMi3wJBVV95cUxNSWpxdWtjay1xZGRLaTF3YnZNTTFENlYzRVNEUjFRbnpkekVaTmI3aXNBck5iTl91SXVEQnhEalZnY3Q2eUQ3MUFxaER6bmw1Ui1LN1FJN2xzTy1zbnhSYzh0bFBvcU9FVWtHYldpLWMtZUVlcUQxN0N3TDIzelgtQjhaSmRjWnRpRkZDTjZFcmRLRm14LWlqSVQxdW92QUVIbE5naDRER0tFVzlaVVQ4R292TlBPd3B5ZWZjQTlwU3BWYW5jbXEtWXRKT0JZTWw0d0NfV0ZaNWVyWko2bHdTaEhoTVFNai1GQ0lkM0JyWU9keXFEdDI5eHhJU0NyTVdFanJSZzFuRHhUUDZRVEZwMDFqbWFBcnQtd3JRNkVzYlBGY3U4V2lGQlFQZGNubzVxOTNCd0NqTU5QUm4wLTFBMUtUNUctMk9zeE1WaUs2OVR5QUlHcmh5czFtbW1WZk0?oc=5)
+4. **普拉博沃争取全球邮轮业支持以开发印尼旅游业潜力**
+   - 普拉博沃正在争取全球邮轮业的支持，以开发印尼的旅游业潜力。
+   - 来源：Jakarta Globe（12-07 12:41） | 情绪：偏多 | 主体：普拉博沃 / 印尼 / 邮轮业 | [原文](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdm0xQWZyT3JNNndfRjBBTWVncFFwTkNxYTFkVmlUNUdEb0o0ZkhHSGVnOThBZVdCT1oyNUNnRU90TmVYSThNODJJd05kb2ZzaHo5ZFY3b3VXZlNYWDV3MGQtVFVzQXd3YU1NYlZfeVY4azdodE1VWE0walgwX2xfNzBqbXYwMi1oVzBUa0NtMUhXYkJfRDh2S0diNUpBMVUtdWE2Q2Q4Mmo4Zw?oc=5)
 
 5. **普拉博沃对毕业生讲话**
    - 印尼总统普拉博沃在毕业典礼上发表讲话
    - 来源：The Jakarta Post（12-07 11:32） | 情绪：中性 | 主体：普拉博沃 / 毕业生 | [原文](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOVFFSbVZ4czNqR1Y4d3lycXowd1hReXkzN3g0RzBJSWNUYzBYNVY1MWhIaENQQUtwWkdGRUhROVJNc2VpOUk4aXoxUDhMZ3BtUmNRWkdkWHhWdk85YUpwSGk1ZXlmZ3dsUFdYT2xYQk9mb3d6N3gxLVRINDJpUUMtTWNKOGhFdm05RnFuejAxYlgyemdIbUhMeVNhQVV3RkVraEpqdDhpMW9Wa2ZBYXd4UmN0eHpZVzFoUGJTd0JpUUE0d0FZSVBRVnJ1TjhwOW5UM2NxZzFFcFlNc2hYM3FkTDN6bVVDNmlvVlRUdm8zYmxrN2s?oc=5)
 
-## 2. 经济：发展、产业、财税、金融与贸易（10 条）
+## 2. 经济：发展、产业、财税、金融与贸易（7 条）
 
-1. **普拉博沃正式启用21兆瓦垃圾发电项目**
-   - 印尼总统普拉博沃正式启用位于Palembang的21兆瓦垃圾发电项目，旨在解决垃圾管理问题。
-   - 来源：CNBC Indonesia 政经（12-07 16:38） | 情绪：偏多 | 主体：Prabowo Subianto / Palembang / Proyek Sampah menjadi Energi Listrik | [原文](https://www.cnbcindonesia.com/news/20261207153415-4-791716/sah-prabowo-resmikan-proyek-sampah-jadi-listrik-21-mw-di-palembang)
+1. **BRI财富对话2026探讨2027年经济与投资前景**
+   - BRI与CNBC印尼联合举办财富对话，讨论全球经济前景、投资策略和资本市场强化。
+   - 来源：CNBC Indonesia 政经（12-07 21:59） | 情绪：偏多 | 主体：BRI / CNBC印尼 / 全球经济 | [原文](https://www.cnbcindonesia.com/news/20261207202959-7-791798/bri-wealth-dialogues-2026-kupas-tantangan-ekonomi-dan-investasi-2027)
 
-2. **8家保险公司被特殊监管，恐无法参与保单担保计划**
-   - 金融服务管理局（OJK）表示，目前有8家保险公司处于特殊监管之下，可能无法参与保单担保计划。OJK主席弗里德丽卡·维迪亚萨里·德维表示，只有健康的保险公司才能参与保单担保计划，保险公司健康状况的一个指标是风险基础资本比率（RBC）至少为120%。
-   - 来源：CNBC Indonesia 市场（12-07 16:25） | 情绪：中性 | 主体：金融服务管理局 (OJK) / 保险公司 | [原文](https://www.cnbcindonesia.com/market/20261207140930-17-791689/8-asuransi-masuk-pengawasan-khusus-terancam-tak-ikut-penjaminan-polis)
+2. **印尼PTBA投资1500万美元生产钾肥支持农业**
+   - 印尼国有煤炭公司PTBA投资相关万美元生产钾肥，支持农业发展，推动能源转型和经济贡献。
+   - 来源：CNBC Indonesia 政经（12-07 21:45） | 情绪：偏多 | 主体：PTBA / 钾肥 / 农业 | [原文](https://www.cnbcindonesia.com/news/20261207193847-8-791793/ptba-investasi-usd15-juta-produksi-kalium-humat-dukung-sektor-pangan)
 
-3. **Danantara提出经济增长目标**
-   - Danantara认为投资是实现6%-7%经济增长目标的关键
-   - 来源：CNBC Indonesia 市场（12-07 16:23） | 情绪：偏多 | 主体：Danantara / 印尼政府 | [原文](https://www.cnbcindonesia.com/market/20261207113147-17-791623/danantara-ungkap-syarat-ekonomi-ri-tumbuh-6-investasi-harus-ngebut)
+3. **印尼 Pertamina 获得714亿印尼盾土地补偿**
+   - 印尼检察院资产回收局协助PT Pertamina解决在Palembang Kenten地区的土地所有权争议，补偿价值约714亿印尼盾。
+   - 来源：CNBC Indonesia 政经（12-07 21:40） | 情绪：偏多 | 主体：PT Pertamina / 土地补偿 / Palembang | [原文](https://www.cnbcindonesia.com/news/20261207171131-4-791768/sengketa-tuntas-pertamina-kuasai-lahan-rp714-miliar-di-palembang)
 
-4. **印尼财长助理讨论2026年财政政策**
-   - 印尼财长助理Luky Alfirman在BRI Wealth Dialogues 2026上讨论了面对全球经济压力的财政政策方向。
-   - 来源：CNBC Indonesia 市场（12-07 15:59） | 情绪：中性 | 主体：Luky Alfirman / 印尼 / 财政政策 | [原文](https://www.cnbcindonesia.com/market/20261207143439-19-791700/video-di-depan-nasabah-prioritas-wamenkeu-ungkap-kondisi-apbn-2026)
+4. **印尼国会议员讨论矿产下游化政策**
+   - 印尼国会议员Sugeng Suparwoto强调矿产下游化对经济的重要性，特别是在矿产品价格上涨的背景下，有助于推动经济和投资。
+   - 来源：CNBC Indonesia 政经（12-07 21:30） | 情绪：偏多 | 主体：Sugeng Suparwoto / 印尼国会议员 / 矿产下游化政策 | [原文](https://www.cnbcindonesia.com/news/20261207192403-8-791788/video-komisi-xii-ungkap-potensi-hilirisasi--jawab-soal-rkab-tambang)
 
 5. **印尼2026年预算赤字扩大至263亿美元**
    - 印尼2026年预算赤字扩大至263亿美元，主要是由于年末支出增加。
    - 来源：Jakarta Globe（12-07 15:51） | 情绪：中性 | 主体：印尼 / 预算赤字 | [原文](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcDRGWVNlVnU3eF84NlFOVnVjU0Q1ckxyRE9QN0cybXFrT21iLVhnU0hqRGNOSTRMOF9PMlV4RGNTamc3NVZiM1RwdnBaZVBSWGEzc0FWcEF2YlF5UDZfX01GSTdxSzIwUlBuU3RXN3Y2VnE3TkZwQnFlZ1UyRVZHTUFTRy11ZUFHWFpIR3ViZDJaUGVjeDJmTVByOHp5czFjM0t0WGktaldmQQ?oc=5)
 
-6. **印尼铝土矿储量激增76%至21390万吨**
-   - 印尼PT Antam公司铝土矿储量从相关万吨增至相关万吨，增长相关，有助于长期稳定铝工业原材料供应。
-   - 来源：CNBC Indonesia 政经（12-07 15:50） | 情绪：偏多 | 主体：PT Antam Tbk | [原文](https://www.cnbcindonesia.com/news/20261207135847-4-791686/melejit-76-cadangan-bauksit-antam-tembus-2139-juta-ton)
+6. **印尼按购买力平价排名世界第七大经济体**
+   - IMF预测，印尼今年按购买力平价计算的GDP将达到5.48万亿美元。
+   - 来源：Jakarta Globe（12-07 04:39） | 情绪：中性 | 主体：IMF / 印尼 | [原文](https://jakartaglobe.id/business/indonesia-ranks-as-worlds-seventhlargest-economy-by-purchasing-power)
 
-7. **印尼证交所看好亚洲市场竞争力**
-   - 印尼证交所认为尽管年初市场受到压力，但印尼股市仍具有较强的竞争力和投资价值。
-   - 来源：CNBC Indonesia 市场（12-07 15:42） | 情绪：偏多 | 主体：印尼证交所 / BEI | [原文](https://www.cnbcindonesia.com/market/20261207143224-17-791698/bos-bei-pede-bursa-ri-bersaing-di-asia-fundamental-kuat-valuasi-murah)
-
-8. **印尼财长：美国政策影响全球市场，警惕资本流动**
-   - 印尼财长承认美国政策对全球市场影响，特别是利率变动可能引发资本流动。
-   - 来源：CNBC Indonesia 市场（12-07 15:33） | 情绪：中性 | 主体：印尼财长 / 美国政策 | [原文](https://www.cnbcindonesia.com/market/20261207142450-17-791694/hadapi-skenario-buruk-ri-siap-hadapi-gejolak-ekonomi-global)
-
-9. **印尼2026年财政收入仍欠234.6万亿印尼盾**
-   - 印尼财政部表示，截至相关年相关月底，财政收入总计相关万亿印尼盾，同比增长相关。政府需在相关年相关月补足相关万亿印尼盾的收入缺口，以达成相关年财政预算目标。
-   - 来源：CNBC Indonesia 政经（12-07 15:20） | 情绪：中性 | 主体：印尼财政部 / Suahasil Nazara / 2026年财政预算 | [原文](https://www.cnbcindonesia.com/news/20261207130406-4-791670/penerimaan-negara-masih-kurang-rp2346-triliun-di-desember-2026)
-
-10. **Nestle和Bunge将First Resources列入‘不购买’名单**
+7. **Nestle和Bunge将First Resources列入‘不购买’名单**
    - Nestle和Bunge将First Resources列入‘不购买’名单，因该公司涉嫌违反棕榈油供应链标准。
    - 来源：Reuters（12-07 15:28） | 情绪：偏空 | 主体：Nestle / Bunge / First Resources | [原文](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZ3B2SzR3RnJrZW5WaTRHQ3Z2clFiWGZ1a3RQdGtidzNIWXYwaDBjVkpBaC05aW9hekRiQkRHZ3p3eFNRMzBCdnlVOE1VZHlQRDhQNWJXZmoxR3BGOFNRcjE0MXdHMDFTNkhaMHZaZUFERERndGMtSXFtZWlwekpLOFdWbWpaX2lYbHBlRGRycGxoNUQ3TlU2ZkFWVkJjS19uT2JRZHFpNV9PNUJkR21lRUFyWjExMEliOE9BQ3V2S3V3QjVobFJSeGM3MWJoWUNQa1E?oc=5)
 
@@ -73,31 +61,45 @@
 
 ## 4. 社会：教育、医疗、民生与公共安全（3 条）
 
-1. **印尼劳动保护法：劳动力市场规则改变**
+1. **印尼从骚乱城市撤离数百人**
+   - 印尼正在从受骚乱影响的城市撤离数百人。
+   - 来源：Bangkok Post（12-07 14:55） | 情绪：中性 | 主体：印尼 / 骚乱城市 | [原文](https://news.google.com/rss/articles/CBMipgFBVV95cUxQVEF4REwya3Q0OVc2VksybVd0d3k0N1hTNzVmbkdKMldUWUZFZmYwUDBkdU10Mno0TTliQmhSTjMta2JEWW11azZBekMzVFRneERyUGZncnNYSzg0Vk01NTFMNFhZWHVTU2hZZXNMTGtnVHFQUGc4TW93U0xVV19wQUc0RmJhajBJODVHWVZoVkNGQUxBTjBrM05teG0xYWxidDZ5UmZ3?oc=5)
+
+2. **印尼劳动保护法：劳动力市场规则改变**
    - 印尼政府推出新的劳动保护法，旨在改变劳动力市场的规则。
    - 来源：Vietnam.vn（12-07 09:34） | 情绪：偏多 | [原文](https://news.google.com/rss/articles/CBMipgFBVV95cUxOVzdOaU5yZTNQMGNFdmRqckh0endUNElkd3l2eXN2XzlVM0hCVGtNZzMyQzFFU1ZsUFpzSmE5cWd3bGc4ai1tZDdTZG9hOGd5bkJFN01IZUwzeEE2aWI5N3hUZEtYSTNyZXMtOGhjQmpHSEN5U2tLa1VwSEdnM2kwZWpVTEo1MjNDdTNuSHdIdDFLdTRVdFlQR3RWMlA3bjBxWkJyRERR?oc=5)
-
-2. **跨国教育加剧印尼技能失配**
-   - 跨国教育加剧了印尼的技能失配问题。
-   - 来源：Times Higher Education（12-07 03:15） | 情绪：偏空 | 主体：transnational education / Indonesia | [原文](https://news.google.com/rss/articles/CBMioAFBVV95cUxPTllKVmxDQWx2UFZXNW1KRVp4WmgzZk9RdS1EZi03eGUzSWdKUktRSEpFMzdlSEs3VDhnNVh2eE1wQVZBclc3WUpsZjAtM1Zza2hsV1JhdWNld3U1QUprU2VDM01IUHJuSW5IN2owdjRpWGVJRFBBNlRhU05VcXlSbS1sbU1ybEVKTTZoNjREYzA4VGZDWVloNmsxTGpuMXAz?oc=5)
 
 3. **印尼计划在印尼东部和加里曼丹开发新的红葱头生产基地**
    - 印尼农业部计划在印尼东部和加里曼丹开发新的红葱头生产基地，以扩大生产分布，缓解全国红葱头供应不足的问题。
    - 来源：CNBC Indonesia 政经（12-07 15:45） | 情绪：偏多 | 主体：印尼农业部 | [原文](https://www.cnbcindonesia.com/news/20261207130321-4-791662/kementan-mau-buka-sentra-baru-bawang-merah-lokasinya-keluar-jawa)
 
-## 6. 对外外交：国际交往与双多边合作（3 条）
+## 5. 生态：环保、污染治理与绿色发展（2 条）
 
-1. **印尼国防部长欢迎巴布亚新几内亚国防部长访问雅加达**
-   - 印尼国防部长Sjafrie Sjamsoeddin欢迎巴布亚新几内亚国防部长访问雅加达。
-   - 来源：Kompas.com（12-07 14:16） | 情绪：中性 | 主体：印尼国防部长Sjafrie Sjamsoeddin / 巴布亚新几内亚国防部长 | [原文](https://news.google.com/rss/articles/CBMivgFBVV95cUxNM1FERnMwVm5UQ1lzTG9vNFkyYlVUR09TdWJRRlNvckljbVVETENBelZ2dENKQU9BMTk4bmVCSGxQWjVJbXZ0WTcyZDdKR0pvOFRseGkwVEJiVkdMa2lvQWpzY1U5dG5Pa2Z5TnJqc194SWRucjc5YWppVjJOOGV1UUtsbk5kZlBZUlRCUGFxWnlfMmw2azBteWxkeTZZcktKU1VQcWx3cG9pQ0FaMXlvcXNGaDRBN3BtZEIzVTdn?oc=5)
+1. **印尼获得挪威1亿美元森林保护资金**
+   - 印尼与挪威签署第三项贡献协议，金额为1亿美元，旨在基于成果的合作伙伴关系中保护森林。
+   - 来源：安塔拉通讯社（英文）（12-07 22:24） | 情绪：偏多 | 主体：Indonesia / Norway / 森林保护 | [原文](https://en.antaranews.com/news/448207/indonesia-secures-us100-million-from-norway-for-forest-protection)
 
-2. **普拉博沃会晤游轮企业家，瞄准巴厘岛和未开发岛屿**
-   - 印尼总统普拉博沃会晤游轮企业家，讨论开发巴厘岛和未开发岛屿作为旅游目的地。
-   - 来源：Kompas.com（12-07 09:51） | 情绪：偏多 | 主体：普拉博沃·苏比安托 | [原文](https://news.google.com/rss/articles/CBMixgFBVV95cUxOV1NuWUVZRWxNWmxsaHduYXZXN0E0ZzJpeDNsSUVTd2kydm5Eek9aOHRTbjRxd0ltaTd1TnBfd2xWR0ZCcjNnMWhmT2VzR212LWpKdF91RE05NWYxVEFpMXhlbjk0Y0FmeUNwS25hNXgwTmVUTGJEVnprTTh5WWFINWl2ZFc0M0xySHFxUFRxVkpObmJ2ZElNcUstVkttMV8tZVNZTFRTNVpyRHZIazJOZXBQWU5EeVBOcVBUNEcwck9GUW5oT2c?oc=5)
+2. **巨港垃圾发电厂正式运营，推动印尼垃圾能源化转型**
+   - 巨港垃圾发电厂正式商业运营，为印尼垃圾能源化转型提供示范
+   - 来源：Shangbao Indonesia（12-07 18:03） | 情绪：偏多 | 主体：巨港垃圾发电厂 / 垃圾能源化转型 | [原文](https://news.google.com/rss/articles/CBMid0FVX3lxTE9oci1LejAxNHVTMGhlQzJEdWZReG1EYklXSGZsMUtIRkFvajZBOUtmV1lNdXVEVWlGdkRRdlNwdE5WM3NGME04Sm9leERoc0RmY0Nwa2o3cjd0cEwwSGdRRUIyd0JqdUUtMVUtOFVoSEZKU2lzZTI4?oc=5)
 
-3. **普拉博沃总统为英国研究机构揭幕新大楼**
-   - 普拉博沃总统为位于万隆的英国研究与创新署新大楼揭幕，该大楼配备了75间教室和45间实验室。
-   - 来源：和平日报（12-07 14:55） | 情绪：偏多 | 主体：普拉博沃 / 英国研究与创新署 / 万隆 | [原文](https://news.google.com/rss/articles/CBMi3wJBVV95cUxOUUhYRjFLRjdsWTAydmxKUHFvNHpWSEc2YndUMmRpb29LWE90N2hEWFJVVlhZMm9sRXZGaGxLWXBKT0llaWxwNi1qZk1RMVpXai1TMWpuOVFRY3doR2I4YVV5ZnYwR28xT3BLeU1JWkpvVVVKLXVreGtHeVEwRDNHUzlUUjNRVXpORXBHTlNxRjZrOGtyaTlMMGJLblJsSmpnRmJZcHF1dTN1Y3dCMnBOTmNaYThJYmhjdlBheEo1OXlUemc0ZlU5U1E5eHhDNW5jM0hDQ0d0cEJodzdJandhVHZtemxydnBJOUg2UXJ1UFc0NDA4bzdKcGIwd0RjdzZ2bTdZV0NwYVBVaUtKRkNhSGg2X1VWcVhoNFFuV0QtSjZyUzRRVkpEakFVN1pKODVKeDFXUG02bmtfVmY3LTZMTGpxU3hieEVLWFBCYlQ5WlN2eFU2bWQ3cFFqN3EyY00?oc=5)
+## 6. 对外外交：国际交往与双多边合作（4 条）
+
+1. **印尼坚持南海行为准则必须具强制性**
+   - 印尼强调南海行为准则谈判中必须包含强有力的执行机制，以加强区域合作。
+   - 来源：安塔拉通讯社（英文）（12-07 19:58） | 情绪：偏多 | 主体：印尼 / 南海 / 东盟 | [原文](https://en.antaranews.com/news/448171/indonesia-insists-south-china-sea-code-of-conduct-must-be-enforceable)
+
+2. **印尼Danantara基金与阿塞拜疆国油基金签署投资意向书**
+   - 印尼Danantara基金与阿塞拜疆国油基金签署投资意向书，涉及能源领域合作。
+   - 来源：Jakarta Globe（12-07 18:11） | 情绪：偏多 | 主体：Danantara / 阿塞拜疆国油基金 | [原文](https://news.google.com/rss/articles/CBMikgFBVV95cUxPaC1jcDVkWVk3cXlETFNLakZGcUNBYTBwazlrWmExRE9QZmlpRXFUVVJqbDI0Q3JjUlAzSkJlNVZCSmZpQUVIbHBLVnFzYnYxanJ0dW9aZWtPZWgzbzJGUXcxeUwxYWUzbjVYaWt5Y21yVEQxbDhua2F2aVZ4elVxeDZfLVB6aDVQWnVjTzd2Y2xIUQ?oc=5)
+
+3. **印尼总统强调打造“印尼的深圳”**
+   - APEC峰会后，印尼总统强调推动印尼成为具有国际竞争力的经济特区。
+   - 来源：www.hkcna.hk（12-07 17:50） | 情绪：偏多 | 主体：印尼总统 / APEC峰会 | [原文](https://news.google.com/rss/articles/CBMib0FVX3lxTE1kaU5uNFJiOEYzZ0lpRW8xWnJhMFVNRmNocW5Idmp3U2FIVHE1dXBsRHc3V2FDNmJJTkFORU0tRWJfM241QkxrYThEOUxWWWtJeVhRYTBjQnpKREx0YmhwREdjSnZ3VjA3YUhyMHZCZw?oc=5)
+
+4. **印尼敦促联合国改革以加强区域参与**
+   - 印尼呼吁联合国进行改革，以增强其在区域事务中的参与度。
+   - 来源：Antara News EN（12-07 19:50） | 情绪：偏多 | 主体：印尼 / 联合国 | [原文](https://news.google.com/rss/articles/CBMiowFBVV95cUxPaHNXVjdTVXoxT2s4ZDRNeDRXN2dVTi1vMU1FdmJERVNhNnVjM3NKMjJZNVdPdnhnclRCR2RLemR6QmpfNDhOc3RjRFRXTVM4UHh4TnAtcGJTOUxsYkoySm1oSGdfWU01RTlYeHRGb2xPRlNpOXBMNkhaSFY0ZUdRaEluc3dEbXVRbE16ZUFTNHE0N0Njcm9aU3poeXl6Wm5MQmZ30gGjAUFVX3lxTE9oc1dWN1NVejFPazhkNE14NFc3Z1VOLW8xTUV2YkRFU2E2dWMzc0oyMlk1V092eGdyVEJHZEt6ZHpCal80OE5zdGNEVFdNUzhQeHhOcC1wYlM5TGxiSjJKbWhIZ19ZTTVFOVh4dEZvbE9GU2k5cEw2SFpIVjRlR1FoSW5zd0RtdVFsTXplQVM0cTQ3Q2Nyb1pTemh5eXpabkxCZnc?oc=5)
 
 ## 7. 军事：国防建设与防务安全（2 条）
 

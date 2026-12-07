@@ -1,5 +1,11 @@
 # 老挝国别动态每日简报 (2026-12-07)
-> 更新时间：2026-12-07 17:07 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 10 条（高冲击候选 0 条）
+> 更新时间：2026-12-07 23:10 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 12 条（高冲击候选 0 条）
+
+## 1. 政治：党政会议、政策、法治与治理（1 条）
+
+1. **老挝与古巴最高法院深化司法合作**
+   - 老挝与古巴最高法院加强司法合作，但未提及具体合作内容。
+   - 来源：ຂ່າວສານປະເທດລາວ（12-07 15:54） | 情绪：中性 | 主体：老挝最高法院 / 古巴最高法院 | [原文](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fVWs0Z2ZuZll5bjFXT1VsQlF3ZFRLdjd2dG9DejRpMm9UUFFWZWNUNUpJV3BsRHo3X0ItNTFiMkJNdHRiVXo0MEE5QlpqN0xSd041WTJn?oc=5)
 
 ## 2. 经济：发展、产业、财税、金融与贸易（7 条）
 
@@ -36,6 +42,12 @@
 1. **老挝与中国文化外交65周年庆典**
    - 老挝和中国庆祝65年外交关系，通过音乐促进文化交流。
    - 来源：ຂ່າວສານປະເທດລາວ（12-07 15:04） | 情绪：偏多 | 主体：老挝 / 中国 | [原文](https://news.google.com/rss/articles/CBMiVkFVX3lxTE4ybFNvbHVLMXloQmJqLWszZkNjYmxMZUdrampFQUFZZU9PY0VKTjhRWVVabTduX1ZTUTRKbktmNWprVnNOZW5MOG5IOHpIcG91OEN1Mkl3?oc=5)
+
+## 4. 社会：教育、医疗、民生与公共安全（1 条）
+
+1. **老挝在南部地区设定可持续社区发展和地方赋权标准**
+   - 老挝在南部地区设定可持续社区发展和地方赋权标准，推动当地社会经济发展。
+   - 来源：The Star（12-07 19:56） | 情绪：偏多 | 主体：老挝 | [原文](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQSEk1bnBqb1N2OVNuNmYtaXRrT2ZjakU0a3hJZ2V1algtd29oSjlCSEo5TVRsaGViMlJLdHZRYnZVYW1oTzExLTh6ZWs3cEVGUmNyMTFZQ1VYdy1JdnBhVnRTOGNIX2QxTTJ4bVVGQ3hEZTlWaXJmZXdaUHdGNjU4OFdpZnJYV0RYMWtTNUFGMVpsUXJvVGIwZUw2WktWTnIxSVdSWHgwbUNNMlNzSDFNeElKU2lwSWYyNVJTY3g1eWk0cWJROE5VTmpBQ0QyZDJZXzN0ajlzOVhQbnJZWjFORnNWZVJNQzlNN2V1S3JoRWtnR3hZbmdz?oc=5)
 
 ## 6. 对外外交：国际交往与双多边合作（2 条）
 
