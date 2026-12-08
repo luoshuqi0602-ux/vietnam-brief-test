@@ -1,100 +1,112 @@
 # 菲律宾国别动态每日简报 (2026-12-08)
-> 更新时间：2026-12-08 07:47 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 23 条（高冲击候选 0 条）
+> 更新时间：2026-12-08 19:34 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 1 条）
 
-## 1. 政治：党政会议、政策、法治与治理（4 条）
+## 1. 政治：党政会议、政策、法治与治理（5 条）
 
-1. **参议院议长否认议员间正在进行政治操作**
-   - 菲律宾参议院议长驳斥有关参议员正在幕后协商以确保对副总统莎拉·杜特尔特的定罪或无罪的传言。
-   - 来源：LinkedIn（12-08 06:25） | 情绪：中性 | 主体：参议院 / 参议院议长 / 副总统莎拉·杜特尔特 | [原文](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOEtBeGZBTnJrZDhuSldxd2NQcmN4X1ZHeVdNQUhwTm9ZNDF4X2dqb2NIRThZY0FhanRpUEZTTnlCLVJpV1hjMVlaZ2NKVnRiRHhzRVlmZkotbXBGMnVZMENLNm8zaDNlZS1DQ0cxdWZqMUxqTFJocWJtbnZfQ01NRVpPRy1SOEFmckwyVmVHT05NcGhHd1FYWmpwbUwtbzJuWVFhbGVxRGdhY3NOMGJ6OHhQSnNwaUVRenAtQ2pwalh6XzA?oc=5)
+1. **马科斯寻求‘亲菲律宾’继任者以应对杜特尔特可能被弹劾** [高冲击候选]
+   - 如果杜特尔特-卡皮奥下周被弹劾，马科斯将寻找一位‘致力于国家建设’的领导人。
+   - 来源：scmp.com（12-08 01:15） | 情绪：中性 | 主体：马科斯 / 杜特尔特 | [原文](https://www.scmp.com/week-asia/politics/article/3377251/marcos-eyes-pro-philippines-successor-ahead-sara-dutertes-impeachment-ruling)
 
-2. **杜特尔特律师试图质疑专家证人的发现**
+2. **杜特尔特前政府时期的Davao死亡 squad死亡人数争议**
+   - 杜特尔特前政府时期的Davao死亡 squad死亡人数争议在国际刑事法院庭审中被讨论。
+   - 来源：Facebook（12-08 19:05） | 情绪：偏空 | 主体：Rodrigo Duterte / International Criminal Court (ICC) | [原文](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOT1BQQ1N2MnNpenc2SU9hSF8xd2tiYTVSMUdLZVlITlNnVkpzRWFCelFXNnlEYzhlbVBPQW5lSWZfN0UzZlQ4YTJGZVF4d09HUFhJblVuMHI5QzRCMWhJQUh4bUFVaFhmMjFaRnpDZDRZLXFXNHlZVDM1RjlmRWRhQ0ZWZmRLeWtqY1ljZU45cjVlMVc2RzVYNjJTOS1HVDY5M244WjFoNzl3OTR3eUdORTdaYTlNRWVtSEEwVnRqOVhNUXZINklIb1BKMkVuSEJFR0xMbg?oc=5)
+
+3. **菲律宾防长出事，马科斯两难**
+   - 菲律宾防长出事，马科斯面临是否保人还是换将的两难抉择。
+   - 来源：Sohu（12-08 15:12） | 情绪：中性 | 主体：Ferdinand Marcos Jr. / Sara Duterte / Philippines | [原文](https://news.google.com/rss/articles/CBMijAFBVV95cUxNMHpsdmhwTUtnbGx4elRIYzd0TTlFMjMxZEhUTm5CREdUcWVMMHFKTlpUS2ZyMlNUVGRMODFhRWk5Tmk1NzdaclIwTDdCdTQ5cUJvaG45cGdOUG1FQWsxdEkyS3hRby0yNmF1eW1peW9KRnJYWGJiYXFwaUlYNW1tOVBFWjhuZE9CX1ZBcQ?oc=5)
+
+4. **菲政府反对在黎刹纪念碑前建六车道高架路**
+   - 菲律宾政府反对在黎刹纪念碑前建六车道高架路，作为南方接入链接高速公路（SALEX）的一部分。
+   - 来源：Rappler Business（12-08 11:45） | 情绪：偏空 | 主体：菲律宾政府 / 黎刹纪念碑 | [原文](https://www.rappler.com/philippines/salex-construction-opposition-rizal-monument/)
+
+5. **杜特尔特律师试图质疑专家证人的发现**
    - 杜特尔特的律师试图质疑专家证人的发现。
    - 来源：Inquirer.net（12-08 03:39） | 情绪：中性 | 主体：杜特尔特 / 律师 | [原文](https://news.google.com/rss/articles/CBMipAFBVV95cUxPd21qWDVuOV9CUzFjRzRiLVNmM2E3by1MUDB2VHFxZlNjSnhxRXo1dEFaVzdpR21xS0ZCUGdfNEVla3Jnd01oeVRPbC1FVjFmQzhEWURnajBhakFkdkJjOXFPRWZiZWhJdkhWMHFRNC00MEQ0TGU5NnpvVGFmTEN4N3FGUWFFeTVhendWZkdkUnNJZFh2ZDFzVTU3Si03NVJpVVRhX9IBqgFBVV95cUxQVC1qREp5QlFUSU93TGxfcUg5cXhYTWVJYUpwN0JoeGxMZ054cEFfSHNYdW1hRzkzNHNUTjlDT3NQLXY1VzFpMFhoVnRsY05xNUNiYzRlaVp2aHJPVUtSU0M0YjdObWstaUg1QXlBaWZtSXg0ek9CTEV6Z3d5RzFWdGdicU1iNXJaVWpydmg0RWJ3YVRXWlFaZjVKamthMU9KVlU1MkVjWVZxZw?oc=5)
 
-3. **专家证人：杜特尔特毒品战争加剧菲律宾社会问题**
-   - 政治学教授Sol Iglesias在国际刑事法院听证会上表示，杜特尔特毒品战争导致的“无罪感”损害了菲律宾社会，许多人仍需面对大规模暴力行动带来的问题。
-   - 来源：Facebook（12-08 01:11） | 情绪：偏空 | 主体：Sol Iglesias / 杜特尔特 / 国际刑事法院 | [原文](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNa1J5Z25rLUVlV2pBQ0ZXSWo3ckIxSXVjMzZTSVRpVDA2TzBteFNGb0oxN1RQLVo0c3VNZkx0MUhtRW9wV2FaOXdBN0tHeHZNc1RiN0MxQ2dTcUxfeXllUzQxcU51eDRSd212QmxsUmxxT2ZfV2FKQUlicTVwS2x1YUdfMnF3djgzU1VZZXBZRUxwTzlWQ3RTeDM5UEJySGZYbjdYZU5kdEtfRUVsVHZha091c3dwSFpveG9FYzhGS2ctaW5RdUZsdy1RZWRKd1h4OXJ1aHlmOS14cW8?oc=5)
+## 2. 经济：发展、产业、财税、金融与贸易（9 条）
 
-4. **杜特尔特副总统将与团队分享真相**
-   - 杜特尔特副总统表示团队将如实汇报，暗示政府将处理有关她的调查。
-   - 来源：Facebook（12-08 07:23） | 情绪：中性 | 主体：杜特尔特 / 调查 | [原文](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQd2diaHhMRzhPdXNwQzhCR19VVHFIOG1iSkg4MGxnbWViR3ZSOXgybzlyUWV4MnhUQXRjd01PVW9HTUlMdVZzMElkYjFQXzhVUFZqY1Q0TmhnUzZTN21LRjdPNGNWQzVzY1lfY3pZMFBXUGpUcC1BRnVhb2JKQzRLMHdpNmtjam05U2dmU29yZWlpMUxQZW9YWE94cWZxU0pzblpvbmRwWjEtUjRBSmp2TnFWZWZUcW15N1B5RWFqUXZGMV9uMFd0Z2E4UWZRUnRoWVRLWDJLWlVTTXFO?oc=5)
+1. **BYD能否超越丰田成为全球最大汽车制造商**
+   - BYD计划在没有进入美国市场的情况下成为全球最大的汽车制造商。
+   - 来源：BusinessWorld PH（12-08 18:29） | 情绪：中性 | 主体：BYD / Toyota / US Congress | [原文](https://bworldonline.com/bloomberg/2026/12/08/799524/can-byd-really-dethrone-toyota/)
 
-## 2. 经济：发展、产业、财税、金融与贸易（18 条）
+2. **菲律宾债券收益率可能下降，通胀预期放缓**
+   - Manulife IM认为菲律宾通胀可能已经见顶，预计2027年将逐渐去通胀化，但强厄尔尼诺现象和中东局势不确定性可能增加市场波动。
+   - 来源：BusinessWorld PH（12-08 18:20） | 情绪：中性 | 主体：Manulife IM / Bangko Sentral ng Pilipinas | [原文](https://bworldonline.com/banking-finance/2026/12/08/799530/risk-sentiment-may-improve-as-market-expects-inflation-to-ease/)
 
-1. **菲律宾外汇储备回升至1000亿美元**
+3. **澳大利亚央行维持利率不变**
+   - 澳大利亚央行维持现金利率在4.85%，预计未来将逐步降息。
+   - 来源：BusinessWorld PH（12-08 18:14） | 情绪：中性 | 主体：Reserve Bank of Australia | [原文](https://bworldonline.com/banking-finance/2026/12/08/799475/australias-central-bank-keeps-policy-stance-restrictive/)
+
+4. **BOI提前实现1000亿比索投资承诺**
+   - BOI在相关年底之前已实现相关亿比索的投资承诺，共相关个项目，预计创造相关,相关个就业机会。
+   - 来源：GMA News Money（12-08 16:22） | 情绪：偏多 | 主体：BOI / 投资承诺 | [原文](https://www.gmanetwork.com/news/money/economy/1012017/boi-hits-p1-trillion-approved-investment-pledges-target-ahead-of-end-2026/story/)
+
+5. **BCDA新任负责人推动工业化以减少菲律宾对进口的依赖**
+   - BCDA新任总裁Ariel Nepomuceno表示，菲律宾需要制造业和生产更多本土消费产品，以实现经济繁荣。
+   - 来源：Rappler Business（12-08 16:10） | 情绪：偏多 | 主体：BCDA / Ariel Nepomuceno | [原文](https://www.rappler.com/business/bcda-chief-pushes-industrialization-break-philippine-dependence-imports/)
+
+6. **Ramon Ang欲夺Semirara煤矿**
+   - 能源部长Garin表示，已有超过五家公司注册参与12月11日的煤炭拍卖，SMC的Ramon Ang有望参与竞标菲律宾最大的煤矿。
+   - 来源：Rappler Business（12-08 15:28） | 情绪：中性 | 主体：Ramon Ang / San Miguel Corporation / Philippines | [原文](https://www.rappler.com/newsbreak/inside-track/ramon-ang-consuji-semirara-coal-mine-auction/)
+
+7. **菲律宾面临公共财政与信任危机**
+   - 菲律宾正面临公共财政危机，同时公众对政府官员的信任度也在下降，涉及多项经济和社会问题。
+   - 来源：Rappler Business（12-08 10:25） | 情绪：偏空 | 主体：菲律宾 | [原文](https://www.rappler.com/business/ask-the-tax-whiz-stop-taxing-patience-audit-powerful-respect-filipino-taxpayer/)
+
+8. **菲律宾外汇储备回升至1000亿美元**
    - 菲律宾外汇储备在相关月回升至相关亿美元，为三个月来的最高水平。
    - 来源：Inquirer Business（12-08 10:10） | 情绪：偏多 | 主体：Bangko Sentral ng Pilipinas (BSP) | [原文](https://business.inquirer.net/625353/ph-foreign-reserves-back-to-100-b-level)
 
-2. **SMPC可能退出Semirara煤矿竞标**
-   - SMPC因认为拍卖规则对其不利，可能退出新的煤炭运营合同竞标。
-   - 来源：Inquirer Business（12-08 10:09） | 情绪：中性 | 主体：SMPC / DOE | [原文](https://business.inquirer.net/625356/consunjis-may-drop-out-of-semirara-coal-mine-bid)
-
-3. **农业贷款需大幅增加以促进国家繁荣**
+9. **农业贷款需大幅增加以促进国家繁荣**
    - 财政部建议农业联盟将农业信贷建议提交给土地银行和菲律宾央行，以增加农业贷款。
    - 来源：Inquirer Business（12-08 10:01） | 情绪：偏多 | 主体：农业联盟 / 土地银行 / 菲律宾央行 | [原文](https://business.inquirer.net/625365/for-national-progress-lending-to-agriculture-must-increase)
 
-4. **全球最低税率挑战下的菲律宾**
-   - 菲律宾面临全球最低税率挑战，需应对国际税收规则变化。
-   - 来源：BusinessMirror（12-08 00:01） | 情绪：中性 | 主体：全球最低税率 | [原文](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYU9jc3lMd3JsVkJhVVN3WUpTLTdYNkx1eWF6YWU3UFpRdlA3Z0xERUkyNWNxVGFndTJnd2RFcmVvWk12ZXZfQU9zeXBMSDlrNFZaVlFuNWtILVNnRm1ZYmRaalFvNWdNQ3pYaENNQkU0MXFoUHQ1Qy1IVFpoSGoxbktvankzYmdQc3RHZVQ3cTlJZ19oSlVicUhMWjFkZTN4SllhNU5KQjRxcHZINlk0VVZPVGMyc09Q?oc=5)
+## 3. 文化：文旅、文艺、非遗与体育（2 条）
 
-5. **PEZA预计2027年投资达5000亿比索**
-   - 菲律宾经济区管理局预计2027年投资将达5000亿比索，创历史新高。
-   - 来源：Philstar Business（12-08 00:00） | 情绪：偏多 | 主体：PEZA | [原文](https://www.philstar.com/business/2026/12/08/2575250/ecozone-investments-seen-hit-record-p500-billion-2027)
+1. **Ateneo Art Awards展览展示国家身份复杂性**
+   - Ateneo Art Awards展览展示国家身份复杂性和个人转变，将持续至2027年2月27日。
+   - 来源：BusinessWorld PH（12-08 19:04） | 情绪：偏多 | 主体：Ateneo Art Awards / Ateneo De Manila University | [原文](https://bworldonline.com/arts-and-leisure/2026/12/08/799518/identities-reflected-and-critiqued-through-art/)
 
-6. **VinFast计划在克拉克建设电动汽车制造基地**
-   - 越南电动汽车制造商VinFast计划在新克拉克城建设制造设施，项目占地500公顷，旨在吸引零部件制造商并发展本地电动汽车供应链。
-   - 来源：Philstar Business（12-08 00:00） | 情绪：偏多 | 主体：VinFast / New Clark City / 电动汽车制造 | [原文](https://www.philstar.com/business/2026/12/08/2575264/vinfast-soon-break-ground-ev-hub-clark)
+2. **《Gabriela》音乐剧在第39届Aliw Awards中获奖**
+   - 《Gabriela》音乐剧在第39届Aliw Awards中获得最佳音乐剧等五个奖项。
+   - 来源：BusinessWorld PH（12-08 19:03） | 情绪：偏多 | 主体：Gabriela: The Musical / Aliw Awards | [原文](https://bworldonline.com/arts-and-leisure/2026/12/08/799539/gabriela-the-musical-wins-big-at-the-2026-aliw-awards/)
 
-7. **SM Prime调整公司章程支持酒店业扩张**
-   - SM Prime Holdings Inc.计划修改公司章程，明确包括度假村、旅游设施、会员俱乐部和MICE设施，以支持其在酒店业的扩张。
-   - 来源：Philstar Business（12-08 00:00） | 情绪：中性 | 主体：SM Prime Holdings Inc. | [原文](https://www.philstar.com/business/2026/12/08/2575259/sm-prime-supports-stronger-hospitality-push)
-
-8. **EastWest Bank通过股票配售筹集90亿比索**
-   - EastWest Banking Corp.通过股票配售筹集约90亿比索，以支持贷款增长和财富管理及数字银行业务扩张。
-   - 来源：Philstar Business（12-08 00:00） | 情绪：中性 | 主体：EastWest Banking Corp. | [原文](https://www.philstar.com/business/2026/12/08/2575260/eastwest-bank-raises-p9-billion-rights-offer)
-
-9. **BCDA总裁：Pax Silica项目暂无进展**
-   - BCDA总裁表示，尽管有消息称马尼拉和华盛顿正在讨论Pax Silica项目，但目前尚未达成任何投资或开发协议。
-   - 来源：Inquirer Business（12-08 10:05） | 情绪：中性 | 主体：BCDA / Pax Silica | [原文](https://business.inquirer.net/625350/no-deal-on-pax-silica-yet-says-bcda-chief)
-
-10. **PSEi指数因抄底交易上涨**
-   - 菲律宾股市在投资者抄底交易的推动下，本周开盘表现积极，PSEi指数上涨1.15%，收于5,608.30点。
-   - 来源：Inquirer Business（12-08 10:04） | 情绪：偏多 | 主体：PSEi | [原文](https://business.inquirer.net/625349/psei-buoyed-by-bargain-hunting)
-
-11. **农业部在帕纳马格帕开设Kadiwa中心**
-   - 农业部在帕纳马格帕开设Kadiwa中心，旨在为当地消费者提供更实惠的农产品。
-   - 来源：Inquirer Business（12-08 10:02） | 情绪：偏多 | 主体：农业部 / Kadiwa | [原文](https://business.inquirer.net/625364/da-rolls-out-kadiwa-center-in-pampanga)
-
-12. **菲律宾大米和玉米库存增长双位数**
-   - 菲律宾统计局报告称，11月大米和玉米库存分别增长10.3%和42.7%，总量达到282万吨。
-   - 来源：Philstar Business（12-08 00:00） | 情绪：中性 | 主体：菲律宾统计局 | [原文](https://www.philstar.com/business/2026/12/08/2575252/rice-corn-stocks-double-digits)
-
-13. **马尼拉水务连续三年获得CDP水A评级**
-   - 马尼拉水务连续三年获得CDP水A评级，表明其在水管理方面持续改进和透明度。
-   - 来源：Philstar Business（12-08 00:00） | 情绪：偏多 | 主体：马尼拉水务 | [原文](https://www.philstar.com/business/2026/12/08/2575254/manila-water-earns-3rd-straight-cdp-water-rating)
-
-14. **克拉克国际机场客运量和航班量增长双位数**
-   - 克拉克国际机场在航空业艰难时期，客运量和航班量分别增长15%和28%，主要得益于涡轮螺旋桨飞机的增加。
-   - 来源：Philstar Business（12-08 00:00） | 情绪：偏多 | 主体：克拉克国际机场 | [原文](https://www.philstar.com/business/2026/12/08/2575256/clark-airport-traffic-grows-double-digits)
-
-15. **比索汇率受伊朗事件影响**
-   - 比索汇率自伊朗事件后持续下跌。
-   - 来源：Facebook（12-08 02:00） | 情绪：偏空 | [原文](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPU0wxYUszNUY0emRZMzhRZkQtenJwZ29xWmp5RWl5OHczMUF4SlQwcjhLZjN1WjF6UWoybXhJVEVqcXhhUm5wT2I5N0dzWk00Q1JnN1R3NXh0RE80MURXYWhMNDcyQzdvVG96ZVQteTNPTXpUZ1VHeWVrUUJZVzZiZS1JSVNVUTlQNGFnMi0yOTRqazlFYnhtZGFwX1NDT0sybmxzMmlybnpJZERUY2M1dklmV0RyU0IwLWxHV21zTG5BZVlmN1owSnVZZ3ladUV2WDdncklJd1k?oc=5)
-
-16. **菲律宾能源部资助43个电动汽车充电站**
-   - 菲律宾能源部宣布资助43个电动汽车充电站，这些充电站将设在政府财产附近的主要道路附近。
-   - 来源：GMA News Money（12-08 00:56） | 情绪：偏多 | 主体：菲律宾能源部 / 电动汽车充电站 | [原文](https://www.gmanetwork.com/news/money/motoring/1011937/doe-funds-43-more-ev-charging-stations-in-luzon-visayas/story/)
-
-17. **GoTyme扩展汇款服务至20种货币**
-   - GoTyme银行扩展汇款服务至20种货币，支持200多个国家的国际转账。
-   - 来源：Philstar Business（12-08 00:00） | 情绪：偏多 | 主体：GoTyme银行 | [原文](https://www.philstar.com/business/2026/12/08/2575248/gotyme-expands-remittance-service-20-currencies)
-
-18. **Solaire FUNaloMAX加强玩家信任**
-   - Solaire Resort通过在线游戏平台FUNaloMAX增强玩家信任和监管透明度。
-   - 来源：Philstar Business（12-08 00:00） | 情绪：偏多 | 主体：Solaire Resort / FUNaloMAX | [原文](https://www.philstar.com/business/2026/12/08/2575249/solaires-funalomax-strengthens-player-trust)
-
-## 4. 社会：教育、医疗、民生与公共安全（1 条）
+## 4. 社会：教育、医疗、民生与公共安全（3 条）
 
 1. **杜特尔特毒品战争为二战后最暴力时期**
    - 杜特尔特毒品战争是二战后菲律宾最暴力的时期。
    - 来源：Inquirer.net（12-08 01:38） | 情绪：偏空 | 主体：Rodrigo Duterte | [原文](https://news.google.com/rss/articles/CBMipwFBVV95cUxQcURyaXVzUjFabEx3d3BheEFNSmFQSGk5MHFJaHhiZm5xMVRqdFRMaEhUN3VYQ3hYZFFNVjBNalNndDdvRUx3SWdDcWE0cmllZXgxX284TFNWUnJsX3JpNkxRb3RjWnFTMEZXa2NyejBZc2RYMEZrUnhGSWVFMlhtbk1TeWlTWm94VkJ3TGVaSUJKVHF0QmlvZ1hLQ1pOR3NTdWxWV2J6VdIBrAFBVV95cUxNWDBsMWhaMVB4VDJXLVUtcGNzWm0xVGY3RDFabVUtbFFLQ0IwWEswTS0tUzVYclN3S1ByblJ3MndlRlRCRGtacEY0QlBPZGpTODViaUkwcU5LVkNhRFdfQ3Jza09mbE1pNW02b05NR0lWVFQ2TXFiOVViVnpiVnpxbzdlbkY5dC1YVjg1YnJIa1Zxd0JkYTFRa0JSSUMwaWE0RVhLUENGT09uTk02?oc=5)
+
+2. **美国AI发展对菲律宾的影响**
+   - 菲律宾有大量工人从事AI相关工作，但美国的AI野心需要更多劳动力支持。
+   - 来源：The Diplomat（12-08 00:00） | 情绪：中性 | 主体：菲律宾 / 美国 / AI | [原文](https://thediplomat.com/2026/12/the-cost-of-americas-ai-boom-land-and-labor-in-the-philippines/)
+
+3. **Monzelle从家庭作坊成长为商场甜品店**
+   - Monzelle从2000年家庭作坊发展成为在全国商场销售无麸质甜品的烘焙店，但面临消费者支出下降和成本上升的挑战。
+   - 来源：BusinessWorld PH（12-08 18:35） | 情绪：偏多 | 主体：Monzelle / Maricel L. Dizon / Quezon City政府 | [原文](https://bworldonline.com/bw-launchpad/2026/12/08/799561/monzelle-grows-from-family-livelihood-to-mall-dessert-business/)
+
+## 5. 生态：环保、污染治理与绿色发展（1 条）
+
+1. **亚银批准6.5亿美元贷款支持菲律宾气候行动**
+   - 亚银批准相关亿美元贷款支持菲律宾气候行动，旨在应对气候变化带来的自然灾害和风险。
+   - 来源：GMA News Money（12-08 16:51） | 情绪：偏多 | 主体：亚银 / 菲律宾 / 气候行动 | [原文](https://www.gmanetwork.com/news/money/economy/1012020/adb-approves-650-million-loan-for-ph-climate-change-efforts/story/)
+
+## 6. 对外外交：国际交往与双多边合作（3 条）
+
+1. **东盟-印度战略对话：深化合作**
+   - 东盟-印度战略对话旨在加强双方在安全和经济韧性方面的合作。
+   - 来源：BusinessWorld PH（12-08 18:30） | 情绪：偏多 | 主体：ASEAN / India / Stratbase Institute | [原文](https://bworldonline.com/opinion/2026/12/08/799526/beyond-declarations-turning-asean-india-goodwill-into-action/)
+
+2. **杜特尔特向新盟友中国提供电信角色**
+   - 菲律宾总统杜特尔特向中国提供电信领域合作机会，加强双边关系。
+   - 来源：Yeni Safak English（12-08 15:06） | 情绪：偏多 | 主体：杜特尔特 / 中国 | [原文](https://news.google.com/rss/articles/CBMingFBVV95cUxNeXZqVjVpV1VpVy01NkpRQTdLaUsyWkZGTENWd0JReG9kbzRNaEY4YU1YaHM1ZjZSSXVIY2VnZ0Q5eUk2bW9uQjhVSkpwX0ZkRjFHUHZjNUlpYmprV2tiMVJ4OGtiN3NvTGpuV1NLVHZ3c185NzgzeDgyVW14U0VaV2pSUnBaSnRWYmh4b1VWemE1UDg1RjRHRXR3Qkp1dw?oc=5)
+
+3. **菲律宾结束东盟+3联合主席任期**
+   - 菲律宾财政部和菲律宾央行共同主持东盟+3财金和央行副手会议，推进区域金融稳定和市场深化。
+   - 来源：The Manila Times（12-08 05:18） | 情绪：偏多 | 主体：DOF / BSP / 东盟+3 | [原文](https://www.manilatimes.net/2026/12/08/tmt-newswire/ph-concludes-asean3-co-chairship-with-key-milestones/2485464)
+
+## 7. 军事：国防建设与防务安全（1 条）
+
+1. **菲律宾考虑韩国国防工业模式**
+   - 菲律宾计划借鉴韩国国防制造业的成功经验，但面临工业基础薄弱和资金限制等挑战。
+   - 来源：SCMP（12-08 00:00） | 情绪：中性 | 主体：菲律宾 / 南韩 / 国防工业 | [原文](https://www.msn.com/en-xl/money/economy/philippines-eyes-south-korean-model-for-its-defence-production-industry-can-it-succeed/ar-AA2j3RsV)

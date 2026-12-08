@@ -1,25 +1,69 @@
 # 新加坡国别动态每日简报 (2026-12-08)
-> 更新时间：2026-12-08 07:42 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 7 条（高冲击候选 0 条）
+> 更新时间：2026-12-08 19:33 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 0 条）
 
-## 1. 政治：党政会议、政策、法治与治理（1 条）
+## 1. 政治：党政会议、政策、法治与治理（5 条）
 
 1. **新加坡第15届议会开幕**
    - 新加坡第15届议会开幕，讨论经济和社会流动性议题
    - 来源：CNA（12-08 04:52） | 情绪：中性 | 主体：新加坡第15届议会 | [原文](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVGEwdGJLV3B6WUx3Y1JJOUtQTkdpMTVna1NPOFp4T3Jfcm8yUms4VE9YNDRvT2dDM19qbllnSGZMZTc3MUwyYXVKdmlZWFhCNGdQVG1VU3c1a3hfdUtXaloyZV9pTUFxUFRCM1pEblk0eEZUZzFDV2VNVDU1YWZabDJHQUVSeVh4MXdDcnV5TTdyTG8yUVAxOFdUZnU4OXhvcEpyelVsX2xHbG1QeFF5WFBpVEpadlYtN3dSWTJCSE5SYlVIdWpoZXpQZjlsc243U1pCNXI4Vl9WOHlPS29DVjc0RUxRdGRHRE9yLWJHMA?oc=5)
 
-## 2. 经济：发展、产业、财税、金融与贸易（3 条）
+2. **Dan Brown作品启发新加坡人追求核工程**
+   - Nuclear Learning & Understanding Society (NUCLEUS)旨在普及核能教育，其主席Matthew Chew因中学物理竞赛而对核工程产生兴趣。
+   - 来源：海峡时报新加坡（12-08 10:00） | 情绪：偏多 | 主体：NUCLEUS / Matthew Chew | [原文](https://www.straitstimes.com/singapore/environment/how-dan-browns-angels-and-demons-inspired-this-singaporean-to-pursue-nuclear-engineering)
 
-1. **新加坡企业对未来招聘持乐观态度**
-   - 新加坡企业对未来招聘持乐观态度，预计2027年第一季度的净就业前景为26%，为2025年第二季度以来最高。
-   - 来源：商业时报 BT Singapore（12-08 07:00） | 情绪：偏多 | 主体：新加坡企业 / ManpowerGroup / 就业前景 | [原文](https://www.businesstimes.com.sg/singapore/singapore-firms-more-upbeat-about-hiring-prospects-manpowergroup)
+3. **SBS Transit任命Tommy Tan为集团COO**
+   - SBS Transit任命Tommy Tan为集团首席运营官，从2027年1月1日起生效，他还将继续担任巴士业务的首席执行官。
+   - 来源：海峡时报新加坡（12-08 09:40） | 情绪：中性 | 主体：SBS Transit / Tommy Tan / Jeffrey Sim | [原文](https://www.straitstimes.com/singapore/sbs-transit-appoints-tommy-tan-as-group-coo)
 
-2. **新加坡和香港发卡机构面临50亿奖励账单**
-   - 新加坡和香港的信用卡发卡机构预计到2030年将面临50亿美元的奖励账单。
-   - 来源：Asian Banking & Finance（12-08 06:00） | 情绪：中性 | 主体：新加坡 / 香港 | [原文](https://news.google.com/rss/articles/CBMivgFBVV95cUxOaHdKTmRLUk0zQ3Nld2RSTE5UZzVOYmVUbGk3T2ZsNzNJZmpFQm5kXzBLWWtfREJQTzVSSktCWlpSQTI3U3hWUGRxSlFWZ2JRUDR0bFBTV21VTEtWM3VYOHcyeVB3bGRrVHRYQWRyYXR2WXl1Zmgwd2JmbW9jVzJnTlVKOVJ0bkc4Z0xqbXZoblVaSkFkeUFZVjhjbkM2UlgxWEJpTkFwSkd5YzhSSloyUkVXWV9VdFpuc1dmMFhn?oc=5)
+4. **韩国总统提名的国会议员引发争议**
+   - 韩国总统提名的国会议员Han Jun-ho因在新加坡发表不当言论引发争议。
+   - 来源：SCMP（12-08 07:43） | 情绪：偏空 | 主体：韩国总统 / Han Jun-ho / 国会议员 | [原文](https://www.msn.com/en-xl/news/other/han-jun-ho-s-singapore-slur-puts-south-korea-s-lawmaker-nominee-jinx-in-spotlight/ar-AA2j54Zy)
 
-3. **新加坡银行增加招聘以服务台湾财富客户**
-   - 新加坡银行增加招聘以更好地服务台湾财富客户。
-   - 来源：Hubbis（12-08 05:05） | 情绪：偏多 | 主体：新加坡银行 / 台湾财富客户 | [原文](https://news.google.com/rss/articles/CBMikAFBVV95cUxQM0g0UHJFMEdySWJteXJVdzMtVkZWWEJGVTF4S2UyT2ZvRk9ER0diNDZVVnJqbTBFSXVsRnpXRDdXZ1JHSEJXcGpqakFjTjltMGRNOElpMlo1WVNUNXRxbEVpX1BfT1Vwd1puR1BUcEhTcDNqczU1a1VEaG9aWnU4QWgtR0hnSk5hM1VCUGJ5bVA?oc=5)
+5. **两人因在巴厘岛从事非法放贷活动被捕**
+   - 两名新加坡人因在巴厘岛从事非法放贷活动并为新加坡借款人发放贷款而被起诉。
+   - 来源：CNA 新加坡本地（12-08 13:33） | 情绪：中性 | 主体：新加坡 / 印尼 / 新加坡警察部队 | [原文](https://www.channelnewsasia.com/singapore/singaporeans-bali-unlicensed-moneylending-loans-deported-6623041)
+
+## 2. 经济：发展、产业、财税、金融与贸易（10 条）
+
+1. **新加坡物流业面临跨境包裹激增挑战**
+   - 新加坡物流业因海外网购需求增长而面临包裹激增，运营商需确保配送网络跟上需求增长。
+   - 来源：CNA 新加坡本地（12-08 19:15） | 情绪：中性 | 主体：物流业 / 跨境包裹 / SingPost | [原文](https://www.channelnewsasia.com/singapore/overseas-shopping-cross-border-parcels-singapore-logistics-6635841)
+
+2. **新加坡将实施新的集体销售改革**
+   - Neptune Court等非分层住宅发展项目将实施新的集体销售改革，允许业主通过多数同意进行集体销售。
+   - 来源：海峡时报新加坡（12-08 19:10） | 情绪：中性 | 主体：Neptune Court / 集体销售改革 / 新加坡 | [原文](https://www.straitstimes.com/singapore/housing/neptune-court-plans-to-form-collective-sale-committee-when-new-framework-is-in-place)
+
+3. **新加坡DayOne数据中心项目在葡萄牙启动**
+   - 新加坡DayOne数据中心将在葡萄牙投资7亿新元，建设440MW的数据中心园区。
+   - 来源：海峡时报商业（12-08 17:00） | 情绪：偏多 | 主体：DayOne数据中心 | [原文](https://www.straitstimes.com/business/singapores-dayone-joins-portugals-data-centre-boom-with-7-billion-project)
+
+4. **星展银行推出数字黄金交易平台**
+   - 星展银行推出数字黄金交易平台，允许客户以1克起购买和销售黄金，无需自行保管。
+   - 来源：CNA 亚洲新闻台商业（12-08 15:05） | 情绪：偏多 | 主体：星展银行 / DBS / 黄金 | [原文](https://www.channelnewsasia.com/singapore/dbs-gold-tokenised-first-retail-investors-6631331)
+
+5. **新加坡支持绿色航空燃料全球试用项目**
+   - 新加坡将支持国际航空运输协会的绿色航空燃料全球试用项目，以降低绿色航空燃料成本。
+   - 来源：海峡时报新加坡（12-08 15:00） | 情绪：偏多 | 主体：新加坡 / 国际航空运输协会 / 绿色航空燃料 | [原文](https://www.straitstimes.com/singapore/transport/singapore-to-help-support-efforts-to-make-green-jet-fuel-cheaper-with-new-global-trial-project)
+
+6. **华侨银行扩大与新加坡科技学院合作推进前沿科技研究**
+   - 华侨银行与新加坡科技学院合作，将在未来三年推进人工智能、量子技术和智能建筑解决方案的研究，并将2000名员工迁至数码区。
+   - 来源：海峡时报新加坡（12-08 14:50） | 情绪：偏多 | 主体：华侨银行 / 新加坡科技学院 | [原文](https://www.straitstimes.com/singapore/ocbc-expands-sit-partnership-for-frontier-tech-moves-2000-staff-to-punggol-digital-district)
+
+7. **Glencore审查Radiant World业务活动**
+   - Glencore继续审查与Radiant World的业务活动，并将在审查完成后采取必要措施。
+   - 来源：海峡时报商业（12-08 14:00） | 情绪：中性 | 主体：Glencore / Radiant World | [原文](https://www.straitstimes.com/business/companies-markets/glencore-ceo-says-review-into-past-activities-with-radiant-world-ongoing)
+
+8. **亚洲股市小幅上涨，投资者对AI持谨慎态度**
+   - 亚洲股市和美元小幅上涨，投资者对AI持谨慎态度，澳元因澳央行维持利率不变而走弱。
+   - 来源：海峡时报商业（12-08 11:15） | 情绪：中性 | 主体：MAS / S$NEER / SGX | [原文](https://www.straitstimes.com/business/asian-shares-extend-slump-as-ai-jitters-weigh-oil-aussie-dollar-fall)
+
+9. **奢侈品牌开始像大众消费品品牌一样运营**
+   - LVMH、Kering等奢侈品牌开始采取成本削减、降低入门价格等大众市场策略，应对销售下滑。
+   - 来源：CNA 亚洲新闻台商业（12-08 11:13） | 情绪：中性 | 主体：LVMH / Kering / Burberry | [原文](https://www.channelnewsasia.com/luxury/obsessions/luxury-brands-turnaround-strategies-lvmh-kering-burberry-6621626)
+
+10. **新加坡中国企业在华投资计划减少**
+   - 尽管地缘政治不确定性，仍有28%的中国企业在新加坡计划增加投资，但较去年下降。
+   - 来源：The Straits Times（12-08 03:15） | 情绪：中性 | 主体：中国 / 新加坡 / 投资 | [原文](https://www.straitstimes.com/business/fewer-chinese-businesses-plan-to-invest-more-in-singapore-in-2027-survey)
 
 ## 3. 文化：文旅、文艺、非遗与体育（1 条）
 
@@ -27,12 +71,40 @@
    - 新加坡国家博物馆推出BTS主题舞蹈和文化遗产路线
    - 来源：PressReader（12-08 03:18） | 情绪：偏多 | 主体：新加坡国家博物馆 | [原文](https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ0VKU0M5U0tXYWoyd0RJRm90NnlnbHMzMGE5UVB1NmplSmtST1Vzbk1meUI4akpncjRmbm5XQy1oU3EydEhwZjFTZ0FoNVJieHhvekdNRUFVdExzNzlvUXk0QUhHeEFHQmVzRnQwOWRKeFZac2FjbUp0NkxIWGNyaW9NNG4zNWotRnI1dFB1N3EtVzNi?oc=5)
 
-## 4. 社会：教育、医疗、民生与公共安全（2 条）
+## 4. 社会：教育、医疗、民生与公共安全（3 条）
 
-1. **专家建议改善骑行安全**
+1. **新加坡旧住宅和商业建筑为集体销售做准备**
+   - 新加坡旧住宅和商业建筑为2027年新集体销售框架做准备，以提高成功概率。
+   - 来源：海峡时报新加坡（12-08 19:10） | 情绪：中性 | 主体：旧住宅和商业建筑 / 集体销售 / Katong Shopping Centre | [原文](https://www.straitstimes.com/singapore/housing/ageing-private-residential-commercial-buildings-prep-for-en-bloc-sales-ahead-of-2027-regime-changes)
+
+2. **男子因家暴被判监禁并鞭刑**
+   - 男子因在2025年两次家暴妻子，分别被判监禁和鞭刑。
+   - 来源：海峡时报新加坡（12-08 16:45） | 情绪：偏空 | 主体：Jonathan Mark Chu Ming Li | [原文](https://www.straitstimes.com/singapore/courts-crime/jail-caning-for-domestic-abuser-wife-sustained-rib-fracture-bruises-after-dispute)
+
+3. **专家建议改善骑行安全**
    - 专家建议通过改善道路设计和提高驾驶员意识来解决骑行事故增多的问题。
    - 来源：海峡时报新加坡（12-08 05:00） | 情绪：偏多 | 主体：骑行安全 / 道路设计 / 驾驶员行为 | [原文](https://www.straitstimes.com/singapore/transport/tackling-rise-in-cyclist-accidents-will-need-better-road-design-motorist-behaviour-experts)
 
-2. **两名新加坡人因涉嫌参与海外无照放贷团伙被遣返回国**
-   - 两名新加坡人因涉嫌参与海外无照放贷团伙被印尼遣返回国，并将面临指控。
-   - 来源：海峡时报新加坡（12-08 06:45） | 情绪：偏空 | 主体：新加坡警方 / 印尼 / 无照放贷团伙 | [原文](https://www.straitstimes.com/singapore/2-men-allegedly-part-of-unlicensed-moneylending-syndicate-deported-to-spore-to-be-charged)
+## 5. 生态：环保、污染治理与绿色发展（1 条）
+
+1. **新加坡南洋理工大学研发追踪碳捕获岩石软件**
+   - 南洋理工大学研发软件用于追踪碳捕获岩石，助力环保。
+   - 来源：NTU Singapore（12-08 02:21） | 情绪：偏多 | 主体：南洋理工大学 / 碳捕获 | [原文](https://news.google.com/rss/articles/CBMigAFBVV95cUxNdDlFZXR0Mk9TTDEtc214SS0tNXdyTGJRWVoyaGg5NlRhTmEtazE4ZzBoNkprdm5kTWhhNjBvYlJxQzJTbFlaUE1SNEdTaEpTZVI3YXp1Zzh0YmhiOUVuRWU5enJqc3JUcnUyeWJyZVFJN0RUSUdxck5VUGFMUWRKUA?oc=5)
+
+## 6. 对外外交：国际交往与双多边合作（4 条）
+
+1. **新加坡与阿曼在外交政策上有共同原则**
+   - 新加坡和阿曼在外交政策上坚持法律原则，这加强了两国双边合作的愿望。
+   - 来源：海峡时报新加坡（12-08 19:00） | 情绪：偏多 | 主体：新加坡 / 阿曼 / 外交政策 | [原文](https://www.straitstimes.com/singapore/spore-oman-share-principled-foreign-policy-approach-which-small-states-need-to-gain-trust-president)
+
+2. **新加坡总理迎接新加坡议会议长首次正式访问**
+   - 新加坡总理迎接新加坡议会议长进行首次正式访问，但未透露具体细节。
+   - 来源：VOV.VN（12-08 10:33） | 情绪：中性 | 主体：新加坡总理 / 新加坡议会议长 | [原文](https://news.google.com/rss/articles/CBMizAFBVV95cUxNUWtVUEJrb0lvenlYbDg2YTRjVHNpTmFuUzAwVEFmdGtfYVlEU1hpdDNCcVZmSnprQWVWd2JTWkUyX0cxMjNlWHJNdUFuNjNFdi0wN3ZVbGRSaTFHdmVoZ1VTTUw0ZUJRdm5BSXdwT09nM0pMcFI5VWgxLVhTOEdqcFRFbEVzNkJYRXdLeUxGZHI5dGZBaWplWEgzTFFuZHRodkh6NWttTnFQOVMyMjkyc3U1aWZ1aTVEdGNFRmFaSk5sUExuNy1mV041bXA?oc=5)
+
+3. **新加坡与越南推进三方合作**
+   - 新加坡与越南在人工智能和半导体领域推进三方合作，升级工业园区，达成数据中心和AI中心合作意向。
+   - 来源：note（12-08 07:00） | 情绪：偏多 | 主体：新加坡 / 越南 / 人工智能 | [原文](https://note.com/gonviet/n/n0d24aa1f7bc8?hl=en)
+
+4. **新加坡国立大学推出核工程辅修课程**
+   - 新加坡国立大学推出核工程辅修课程，为核能人才储备做准备。
+   - 来源：AsiaOne（12-08 01:34） | 情绪：偏多 | 主体：新加坡国立大学 / 核工程 | [原文](https://www.asiaone.com/singapore/nus-minor-nuclear-engineering)
