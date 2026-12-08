@@ -1,5 +1,5 @@
 # 柬埔寨国别动态每日简报 (2026-12-08)
-> 更新时间：2026-12-08 19:29 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 1 条）
+> 更新时间：2026-12-08 23:25 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 1 条）
 
 ## 1. 政治：党政会议、政策、法治与治理（1 条）
 
@@ -63,23 +63,23 @@
 
 ## 3. 文化：文旅、文艺、非遗与体育（2 条）
 
-1. **洪玛奈总理呼吁民众自信穿着高棉传统服饰**
+1. **柬埔寨抗议泰国在Ta Krabei寺庙及其周边地区开展旅游活动**
+   - 柬埔寨文化与艺术部对泰国当局在Ta Krabei寺庙及其周边地区组织的旅游活动提出强烈抗议，要求立即停止未经同意的活动。
+   - 来源：The Star（12-08 07:23） | 情绪：偏空 | 主体：柬埔寨文化与艺术部 / 泰国当局 / Ta Krabei寺庙 | [原文](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/08/cambodia-lodges-protest-over-thai-tourism-activities-at-ta-krabei-temple)
+
+2. **洪玛奈总理呼吁民众自信穿着高棉传统服饰**
    - 洪玛奈总理呼吁民众自信穿着高棉传统服饰，强调文化自信。
    - 来源：柬华日报（12-08 17:07） | 情绪：偏多 | 主体：洪玛奈 / 柬埔寨 / 传统服饰 | [原文](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5CaHMyakxCa19PSXIxVUVGaE4wS3VWdmV3UDA2aUg1cDFhakEySXFZRkJhSk8wYXFYSXJJb3JoQkFNdTVmSnp5VDVYVnZGZXNzc2FLLS1Scw?oc=5)
 
-2. **暹粒与日本加强旅游、安全和文化交流**
-   - 暹粒省与日本在旅游、安全和文化交流方面加强了合作。
-   - 来源：Khmer Times（12-08 01:14） | 情绪：偏多 | [原文](https://news.google.com/rss/articles/CBMipgFBVV95cUxQRzFqbGpfZEZ5bGRQNk5FdnloNHFkLVJDQ2hwanQxUS1qd1dBcXMwbC1ta1pfV2RRWWJBaTVYV1pCM3RreGVWZkR5dDhLZHd3RUFHZ2c5aVltSk1OcEgyUlc5cGdFY0ZrTzZiNXNpem5sTDdwOUFDRTJwcXJtR2UzWURsQW9QeXRCLTU2aEx3elJ2OU5ObGlQdGJDXzZBZjBNaHlfQjZR?oc=5)
-
 ## 4. 社会：教育、医疗、民生与公共安全（3 条）
 
-1. **柬在国际会议上关注2万流离失所者**
+1. **柬埔寨警方正解救被诱骗赴俄参战公民**
+   - 柬埔寨警方与相关部门合作解救被诱骗赴俄参战的公民，已有8人寻求帮助
+   - 来源：The Star（12-08 11:57） | 情绪：偏空 | 主体：柬埔寨 / 警察 / 公民 | [原文](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/08/cambodia-working-to-free-citizens-allegedly-duped-into-fighting-for-russia-in-ukraine)
+
+2. **柬在国际会议上关注2万流离失所者**
    - 柬埔寨在国际会议上强调关注2万流离失所者的困境，呼吁国际社会提供援助。
    - 来源：Khmer Times（12-08 01:03） | 情绪：偏多 | 主体：柬埔寨 / 流离失所者 / 国际会议 | [原文](https://news.google.com/rss/articles/CBMiswFBVV95cUxQRDJqQWJ1eGFjdTQ0UGNrYXUwUGxhR2pQSnl1OE9jOU1Ka3JTVlJsZ1NSNTZxcFo1b2pVdWt6a1duck5IbmRJQjBkZVptNmtOOUJBcmNKSEZWYkM0bWwzWm9nS3dpN183LVFlQ05hTEhZblNxMEFWd3RCYTgzNDE1ZExyOWo4ZHoxVC16ekFxbmNWQVd3UWJzUnJKLWZRSVREbExqZ283bFRybFNlRnZFYTlWOA?oc=5)
-
-2. **马来西亚奖学金助力柬埔寨劳动力发展**
-   - 超过100个马来西亚奖学金项目将支持柬埔寨劳动力队伍的增长。
-   - 来源：Khmer Times（12-08 07:14） | 情绪：偏多 | 主体：马来西亚奖学金 / 柬埔寨劳动力 | [原文](https://news.google.com/rss/articles/CBMipgFBVV95cUxQV3lTNk9TRnZwcnFsbVZ5UFZuT3V2Z0djSFVxSkR1N3FfVnBIbmVDWDIzeWtneDBFMFN1Yy1TTFlyZmZrTlpSa0Y4Q0Zlb1lKRzRPQWxPVFlxWGRjd2hfZmVTT0VxenpLU1FmNVRVVmo0dWpqdTBtU0xkT0JZcGR6TmQ3ZU5aU2p1NjVwZFVpeW9yUjdJYkpxZktMY2Z1OVFyMVBqcjh3?oc=5)
 
 3. **柬埔寨1月至11月航空旅客流量下降12%**
    - 柬埔寨1月至11月期间的航空旅客流量下降了12%。

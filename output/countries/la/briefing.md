@@ -1,11 +1,17 @@
 # 老挝国别动态每日简报 (2026-12-08)
-> 更新时间：2026-12-08 19:30 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 14 条（高冲击候选 0 条）
+> 更新时间：2026-12-08 23:27 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 16 条（高冲击候选 0 条）
+
+## 1. 政治：党政会议、政策、法治与治理（1 条）
+
+1. **老挝禁止国际非政府组织筹款，行政费用上限30%**
+   - 老挝政府禁止国际非政府组织筹款，并规定行政费用不得超过30%。
+   - 来源：Laotian Times（12-08 17:03） | 情绪：偏空 | 主体：老挝政府 / 国际非政府组织 | [原文](https://news.google.com/rss/articles/CBMipgFBVV95cUxPa3BaSG5MekRaOHN5NTRxQ1U4bkFOQ0VBLUEzZFBtYzQtOG5jNFBjZzhXemJ5Q1NUYTFnYUFHZ3N3SlFRZEpHSDJUOGdqNkR5V2IxLU5MRFRPalZWQTNobHllbHAwRTJqNHkxNHBaQlFLelJ3MmhHQ1kxQ2xiZFlQRmdVTFNncGpQLS1hdm5SdGdwaU8xQUFBYlY1elNhTG5rTURnajl3?oc=5)
 
 ## 2. 经济：发展、产业、财税、金融与贸易（7 条）
 
-1. **老挝和越南启动ADB资助的跨境电力贸易研究**
-   - 老挝和越南启动ADB资助的跨境电力贸易研究，旨在促进两国电力贸易合作。
-   - 来源：London Daily News（12-08 19:25） | 情绪：偏多 | 主体：ADB / 老挝 / 越南 | [原文](https://news.google.com/rss/articles/CBMirwFBVV95cUxNOTBkUUVLb0pBOHFJUDdVblFVYnNacnlYV3h0NDltRGVyU05EX0QzdF9YR0tZWFJ3cGZXQUNMSzBIbDgzQ2syOFd5NkZYTVpmRnJDQVVMTFdfVlpva2N5RTV6dWZVVmEwR2syVzB5WGY5NFZ5bjNaQ0Exa1FkeFd3bUxGX3pMOUFXNXE0UGZPaEQ2amhFa0E3V0w4LXZobzFOZzlKcG51dXNuZ3dvLXZN?oc=5)
+1. **越南与老挝计划扩大电力贸易**
+   - 越南和老挝计划在亚洲开发银行支持下扩大电力贸易，目标是到2030年至少出口8吉瓦电力。
+   - 来源：en.baochinhphu（12-08 17:42） | 情绪：偏多 | 主体：亚洲开发银行 / 老挝 / 越南 | [原文](https://en.baochinhphu.vn/viet-nam-laos-seeks-to-expand-power-trade-with-adb-support-111261208164246755.htm)
 
 2. **中国电建老挝南俄3水电站投产发电**
    - 中国电建承建的老挝南俄3水电站正式投产发电，为老挝电力供应提供重要支持。
@@ -51,16 +57,20 @@
    - 老挝青年通过中老铁路实现就业和梦想
    - 来源：中国网（12-08 11:18） | 情绪：偏多 | 主体：中老铁路 | [原文](https://news.google.com/rss/articles/CBMia0FVX3lxTE9NZjdXSDVsbTRRazcwSmJjTGZMcE9GaDBLNDlKU09IdjY3SGxOMVJ2b0VBUXlxN2c3UnpkY1JwLWMza0xwT19Pa3hzZkdtbXVyN0NSWUp4Y0ZZcmdzQlYtR29CY05SLWoySXdR?oc=5)
 
-## 6. 对外外交：国际交往与双多边合作（3 条）
+## 6. 对外外交：国际交往与双多边合作（4 条）
 
-1. **老挝国家议长会见塔吉克斯坦总统，加强议会关系**
+1. **老挝与塔吉克斯坦同意扩大重点领域合作**
+   - 老挝与塔吉克斯坦同意扩大重点领域合作，但未提及具体合作领域。
+   - 来源：东盟头条（12-08 15:57） | 情绪：中性 | 主体：老挝 / 塔吉克斯坦 | [原文](https://news.google.com/rss/articles/CBMiS0FVX3lxTFB0ajJnZWJsVG9oS1NfUURnQXlHRWoxM2xKdTBsZHFjOW0wVHl6cWR2SlFqcGxsNEJnV0dRMGUwb0NZcGV4S09PeHRCWQ?oc=5)
+
+2. **老挝国家议长会见塔吉克斯坦总统，加强议会关系**
    - 老挝国家议长与塔吉克斯坦总统会面，旨在加强两国议会之间的联系。
    - 来源：ຂ່າວສານປະເທດລາວ（12-08 12:02） | 情绪：偏多 | 主体：老挝国家议长 / 塔吉克斯坦总统 | [原文](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9adHlFTmM5ZUl5YjRreFlOLVBaRVd4cmpBMlZzOGhZdlZETnlTVjZ0ZzdST09HSHJiSGNRbmRFQ2w5WkRCM0lZZTJBTF9paXlRVnBXT1hn?oc=5)
 
-2. **老挝元首访问中国**
+3. **老挝元首访问中国**
    - 老挝国家主席访问中国，双方讨论了中老合作、中老铁路等议题。
    - 来源：网易新闻客户端（12-08 06:58） | 情绪：偏多 | 主体：老挝主席 / 中国 / 中老铁路 | [原文](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5BM0tVR3B2UlRNSHQyNy1TZkZDS1NxajZTZjl6LXZSU1lFZmUyWW5OMlZoNUtneE9xYU9jdE13Q3pyN1RGdGoxUEoxZ2pRNmhwaGJuRkFGeTYzOWlPVmVjRmJqZw?oc=5)
 
-3. **老缅双边合作审查**
+4. **老缅双边合作审查**
    - 老挝和缅甸审查双边合作，准备联合委员会会议。
    - 来源：ຂ່າວສານປະເທດລາວ（12-08 12:09） | 情绪：中性 | 主体：Laos / Myanmar | [原文](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Yb2h6VkdTVE01RVRvZGdPeTdCUy1iWlQ1Qm9wVjE4QUQyTTN4Mmx3M3lRb0NpNXNyUklLaHF3Q1NXbDBPRHBpWWtaQzNELVo5VXB0MG1B?oc=5)
