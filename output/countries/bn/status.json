@@ -1,18 +1,26 @@
 {
   "country": "bn",
   "country_zh": "文莱",
-  "level": "ok",
-  "level_label": "✅ 运行正常",
-  "message": "全部信源与功能正常",
-  "checked_at": "2026-12-08T23:29:33+08:00",
+  "level": "degraded",
+  "level_label": "⚠️ 部分异常",
+  "message": "2 个信源抓取失败（宏观、通胀与多边评估（Bing）、文莱官方机构（BDCB/MOFE/BIA/LegCo））",
+  "checked_at": "2026-12-09T05:54:55+08:00",
   "sources_total": 13,
-  "sources_failed": [],
-  "sources_empty": [
-    "国际外媒文莱政经",
-    "文莱本土英文报刊聚合"
+  "sources_failed": [
+    {
+      "name": "宏观、通胀与多边评估（Bing）",
+      "error": "ParseError: not well-formed (invalid token): line 1, column 41"
+    },
+    {
+      "name": "文莱官方机构（BDCB/MOFE/BIA/LegCo）",
+      "error": "ParseError: not well-formed (invalid token): line 1, column 41"
+    }
   ],
-  "curated_count": 5,
+  "sources_empty": [
+    "国际外媒文莱政经"
+  ],
+  "curated_count": 1,
   "ai_enabled": true,
-  "ai_processed_this_run": 3,
+  "ai_processed_this_run": 6,
   "fx_ok": true
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T23:29:25.226818+08:00",
+  "generated_at": "2026-12-09T05:54:52.411431+08:00",
   "country": {
     "code": "bn",
     "flag": "🇧🇳",
@@ -37,7 +37,7 @@
       "id": "gnews_zh_finance",
       "name": "中文文莱政经快讯",
       "lang": "zh",
-      "count": 2,
+      "count": 1,
       "error": null
     },
     {
@@ -51,35 +51,35 @@
       "id": "bing_macro",
       "name": "宏观、通胀与多边评估（Bing）",
       "lang": "en",
-      "count": 4,
-      "error": null
+      "count": 0,
+      "error": "ParseError: not well-formed (invalid token): line 1, column 41"
     },
     {
       "id": "gnews_en_country_7dim",
       "name": "文莱外交防务与社会生态动态",
       "lang": "en",
-      "count": 6,
+      "count": 9,
       "error": null
     },
     {
       "id": "gnews_en_macro",
       "name": "文莱宏观与能源线索",
       "lang": "en",
-      "count": 1,
+      "count": 2,
       "error": null
     },
     {
       "id": "bing_official",
       "name": "文莱官方机构（BDCB/MOFE/BIA/LegCo）",
       "lang": "en",
-      "count": 3,
-      "error": null
+      "count": 0,
+      "error": "ParseError: not well-formed (invalid token): line 1, column 41"
     },
     {
       "id": "gnews_en_local",
       "name": "文莱本土英文报刊聚合",
       "lang": "en",
-      "count": 0,
+      "count": 1,
       "error": null
     },
     {
@@ -93,7 +93,7 @@
       "id": "bing_policy",
       "name": "监管、财政与伊斯兰金融（Bing）",
       "lang": "en",
-      "count": 5,
+      "count": 6,
       "error": null
     },
     {
@@ -107,336 +107,111 @@
       "id": "bing_credit",
       "name": "银行与龙头企业信用（Bing）",
       "lang": "en",
-      "count": 1,
+      "count": 3,
       "error": null
     }
   ],
   "fx": {
-    "snap_date": "2026-12-08",
+    "snap_date": "2026-12-09",
     "as_of": "2026-12-08 00:02 UTC",
     "source": "OpenER",
     "currency": "BND",
     "items": [
       {
-        "snap_date": "2026-12-08",
+        "snap_date": "2026-12-09",
         "source": "OpenER",
         "as_of": "2026-12-08 00:02 UTC",
         "code": "USD",
         "buy": 1.292948,
         "transfer": 1.292948,
         "sell": 1.292948,
-        "chg_pct": -0.20708056537702407
+        "chg_pct": 0.0
       },
       {
-        "snap_date": "2026-12-08",
+        "snap_date": "2026-12-09",
         "source": "OpenER",
         "as_of": "2026-12-08 00:02 UTC",
         "code": "CNY",
         "buy": 0.193564,
         "transfer": 0.193564,
         "sell": 0.193564,
-        "chg_pct": -0.2915572039354985
+        "chg_pct": 0.0
       },
       {
-        "snap_date": "2026-12-08",
+        "snap_date": "2026-12-09",
         "source": "OpenER",
         "as_of": "2026-12-08 00:02 UTC",
         "code": "EUR",
         "buy": 1.404926,
         "transfer": 1.404926,
         "sell": 1.404926,
-        "chg_pct": 0.21256168211899623
+        "chg_pct": 0.0
       },
       {
-        "snap_date": "2026-12-08",
+        "snap_date": "2026-12-09",
         "source": "OpenER",
         "as_of": "2026-12-08 00:02 UTC",
         "code": "JPY",
         "buy": 0.008063,
         "transfer": 0.008063,
         "sell": 0.008063,
-        "chg_pct": 0.02481081751644046
+        "chg_pct": 0.0
       }
     ]
   },
-  "curated_count": 5,
+  "curated_count": 1,
   "high_shocks": 0,
-  "archive_count": 53,
+  "archive_count": 57,
   "pdf": "briefing_latest.pdf",
   "articles": [
     {
-      "id": "b71f8bb1248f925c",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE03WTd6TDJnUDFEVG9YcDJZSVk4YXM4ZjZsTkVmNjNoRE1nUVdPUlR1WW0wNk5YaW9uRGl3S2FSbU1zUl95NEVyTzhGWQ?oc=5",
-      "source_id": "gnews_zh_finance",
-      "source_name": "东盟头条",
-      "lang": "zh",
-      "raw_title": "中国外交部亚洲司司长沈敏娟会见文莱新任驻华大使希沙姆",
-      "raw_summary": "",
-      "image_url": "https://www.bing.com/th?id=ONUT.Dm9Pznq0xwYWu8uxKbRVqw&pid=News&w=800&h=450&c=14",
-      "published_at": "2026-12-08T07:54:40+00:00",
-      "fetched_at": "2026-12-08T11:30:36.433963+00:00",
-      "category_hint": "mixed",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "diplomacy",
-      "title": "中国外交部会见文莱新任大使",
-      "summary": "中国外交部亚洲司司长沈敏娟会见文莱新任驻华大使希沙姆",
-      "importance": 4,
-      "tags_json": "[\"中国外交部\", \"文莱新任驻华大使希沙姆\"]",
-      "shock_level": "medium",
-      "sentiment": "neutral",
-      "sentiment_score": 0.3,
-      "policy_flag": true,
-      "entities_json": "[\"中国外交部\", \"文莱新任驻华大使希沙姆\"]",
-      "first_shown_date": "2026-12-08",
-      "body_text": "东盟头条12月8日电 中国外交部消息，2026年12月7日，中国外交部亚洲司司长沈敏娟会见文莱新任驻华大使希沙姆。\n\n沈欢迎希沙姆来华履新并表示，在两国元首战略引领下，中文已就共建命运共同体达成重要共识。今年是中文建交35周年，中方愿同文方加强战略沟通，推进好重点项目建设，持续深化经贸等各领域合作，推动中文命运共同体建设走深走实。\n\n希沙姆祝贺中方成功举办亚太经合组织第三十三次领导人非正式会议，表示文方愿同中方落实好两国元首共识，推动经贸、农业等各领域务实合作取得更多成果，更好助力文经济社会发展。",
-      "summary_basis": "fulltext",
-      "detail_zh": "[\"中国外交部亚洲司司长沈敏娟会见文莱新任驻华大使希沙姆\", \"双方表示愿加强战略沟通，推进重点项目建设，深化经贸合作\", \"希沙姆祝贺中方成功举办亚太经合组织会议，愿推动更多务实合作\", \"中文建交35周年，双方愿推动命运共同体建设走深走实\"]",
-      "resolved_url": "https://www.aseantop.com/post/36424",
-      "body_zh": "东盟头条12月8日电 中国外交部消息，2026年12月7日，中国外交部亚洲司司长沈敏娟会见文莱新任驻华大使希沙姆。\n\n沈欢迎希沙姆来华履新并表示，在两国元首战略引领下，中文已就共建命运共同体达成重要共识。今年是中文建交35周年，中方愿同文方加强战略沟通，推进好重点项目建设，持续深化经贸等各领域合作，推动中文命运共同体建设走深走实。\n\n希沙姆祝贺中方成功举办亚太经合组织第三十三次领导人非正式会议，表示文方愿同中方落实好两国元首共识，推动经贸、农业等各领域务实合作取得更多成果，更好助力文经济社会发展。",
-      "tags": [
-        "中国外交部",
-        "文莱新任驻华大使希沙姆"
-      ],
-      "entities": [
-        "中国外交部",
-        "文莱新任驻华大使希沙姆"
-      ],
-      "detail_points": [
-        "中国外交部亚洲司司长沈敏娟会见文莱新任驻华大使希沙姆",
-        "双方表示愿加强战略沟通，推进重点项目建设，深化经贸合作",
-        "希沙姆祝贺中方成功举办亚太经合组织会议，愿推动更多务实合作",
-        "中文建交35周年，双方愿推动命运共同体建设走深走实"
-      ],
-      "direct_url": "https://www.aseantop.com/post/36424",
-      "related_sources": [
-        {
-          "source_name": "东盟头条",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE03WTd6TDJnUDFEVG9YcDJZSVk4YXM4ZjZsTkVmNjNoRE1nUVdPUlR1WW0wNk5YaW9uRGl3S2FSbU1zUl95NEVyTzhGWQ?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "b71f8bb1248f925c"
-      ],
-      "local_image": "images/b71f8bb1248f925c.jpg"
-    },
-    {
-      "id": "088d705251de0b0f",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ITU5Xbmc0M0tnMjhtVTVqMzItdGFsUEt0WDM0ZmtUd0hVMDJYWFpmcEVVQ19pRVRaeDRDUzQ0ZFhSS0ZjNk1uU1FWSmtid0pFMVJVSlBoVFVRQjJXRmpjVXk4VDdoZmZCV0VUSWR3SQ?oc=5",
-      "source_id": "gnews_en_country_7dim",
-      "source_name": "联合日报",
+      "id": "d43db3b114334951",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU2pCZHdrUFZQeFN0V3ZvN0pIck5nRWY3dkZSb1dKUk5vLXFXUk1LcENFTmRJd1BCOEtQNWh0WmVzbWlFcU9heFV4ZmJOcVRCcFdmN0RjbzJfTEZlMVBLaVVyWmpFMDZoRFJ5eEVQYU1hYmRKVVNJYV9HbWp0UWJ4NHdnMXJUaVRwUGI5N09QeVBuNFdtZmhZTy1wZjhjQQ?oc=5",
+      "source_id": "gnews_en_local",
+      "source_name": "Borneo Bulletin",
       "lang": "en",
-      "raw_title": "Brunei-China Joint Multinational Drills: Halbi Inspects Peacekeeping Exercise",
+      "raw_title": "BruneiID benefits to reach well beyond government and its services",
       "raw_summary": "",
       "image_url": "",
-      "published_at": "2026-12-08T04:30:41+00:00",
-      "fetched_at": "2026-12-08T11:30:36.433963+00:00",
+      "published_at": "2026-12-08T20:02:29+00:00",
+      "fetched_at": "2026-12-08T21:54:30.648280+00:00",
       "category_hint": "mixed",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "military",
-      "title": "文莱与中国联合军演：哈立比视察维和演习",
-      "summary": "Brunei-China Joint Multinational Drills: Halbi Inspects Peacekeeping Exercise",
-      "importance": 4,
-      "tags_json": "[\"文莱\", \"中国\"]",
-      "shock_level": "medium",
-      "sentiment": "neutral",
-      "sentiment_score": 0.3,
-      "policy_flag": true,
-      "entities_json": "[\"文莱\", \"中国\", \"哈立比\"]",
-      "first_shown_date": "2026-12-08",
-      "body_text": "",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "文莱",
-        "中国"
-      ],
-      "entities": [
-        "文莱",
-        "中国",
-        "哈立比"
-      ],
-      "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ITU5Xbmc0M0tnMjhtVTVqMzItdGFsUEt0WDM0ZmtUd0hVMDJYWFpmcEVVQ19pRVRaeDRDUzQ0ZFhSS0ZjNk1uU1FWSmtid0pFMVJVSlBoVFVRQjJXRmpjVXk4VDdoZmZCV0VUSWR3SQ?oc=5",
-      "related_sources": [
-        {
-          "source_name": "联合日报",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ITU5Xbmc0M0tnMjhtVTVqMzItdGFsUEt0WDM0ZmtUd0hVMDJYWFpmcEVVQ19pRVRaeDRDUzQ0ZFhSS0ZjNk1uU1FWSmtid0pFMVJVSlBoVFVRQjJXRmpjVXk4VDdoZmZCV0VUSWR3SQ?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "088d705251de0b0f"
-      ],
-      "local_image": ""
-    },
-    {
-      "id": "4ecb6383d207ad11",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE45dU1GOGlIMElqY1ZwSHRfbGRJTndwZnhiV0dlZmRZM0xhTjUtWG1mSHB6VXEwN1ppYnpqWXowWGNmS2E5WWlpRzNSNkVaQk5TXzBrRzhfMGtkcTdyT1RtRTVNQ1RVMV9yVl9XYjBYcw?oc=5",
-      "source_id": "gnews_en_country_7dim",
-      "source_name": "联合日报",
-      "lang": "en",
-      "raw_title": "Guangxi Communication Delegation Visits Brunei, Discusses Cooperation with Brunei-China Friendship Association",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-08T04:07:01+00:00",
-      "fetched_at": "2026-12-08T11:30:36.433963+00:00",
-      "category_hint": "mixed",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "diplomacy",
-      "title": "广西代表团访问文莱，讨论与中国友谊协会合作",
-      "summary": "Guangxi Communication Delegation Visits Brunei, Discusses Cooperation with Brunei-China Friendship Association",
-      "importance": 4,
-      "tags_json": "[\"广西代表团\", \"文莱\"]",
-      "shock_level": "medium",
-      "sentiment": "neutral",
-      "sentiment_score": 0.3,
-      "policy_flag": true,
-      "entities_json": "[\"广西代表团\", \"文莱\", \"中国友谊协会\"]",
-      "first_shown_date": "2026-12-08",
-      "body_text": "",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "广西代表团",
-        "文莱"
-      ],
-      "entities": [
-        "广西代表团",
-        "文莱",
-        "中国友谊协会"
-      ],
-      "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE45dU1GOGlIMElqY1ZwSHRfbGRJTndwZnhiV0dlZmRZM0xhTjUtWG1mSHB6VXEwN1ppYnpqWXowWGNmS2E5WWlpRzNSNkVaQk5TXzBrRzhfMGtkcTdyT1RtRTVNQ1RVMV9yVl9XYjBYcw?oc=5",
-      "related_sources": [
-        {
-          "source_name": "联合日报",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE45dU1GOGlIMElqY1ZwSHRfbGRJTndwZnhiV0dlZmRZM0xhTjUtWG1mSHB6VXEwN1ppYnpqWXowWGNmS2E5WWlpRzNSNkVaQk5TXzBrRzhfMGtkcTdyT1RtRTVNQ1RVMV9yVl9XYjBYcw?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "4ecb6383d207ad11"
-      ],
-      "local_image": ""
-    },
-    {
-      "id": "f26e6fb5f7850eaf",
-      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/08/malaysian-fined-bnd24700-over-vape-products-in-brunei",
-      "source_id": "bing_politics",
-      "source_name": "The Star",
-      "lang": "en",
-      "raw_title": "Malaysian fined BND24,700 over vape products in Brunei",
-      "raw_summary": "A 28-year-old Malaysian man was fined BND24,700 by the Kuala Belait Magistrate's Court on Tuesday (Dec 8) for possessing various types of vape pods and vape accessories.",
-      "image_url": "https://www.bing.com/th?id=ONUT.4lIoBEixDaRlptd4mTFc5Q&pid=News&w=800&h=450&c=14",
-      "published_at": "2026-12-08T00:37:00+00:00",
-      "fetched_at": "2026-12-08T15:28:57.894077+00:00",
-      "category_hint": "politics",
       "processed": 1,
       "processed_mode": "llm",
       "is_relevant": 1,
       "category": "economy",
-      "title": "马来西亚人因电子烟产品在文莱被罚款",
-      "summary": "一名28岁的马来西亚男子因在文莱非法持有电子烟产品被罚款BND24,700。",
-      "importance": 3,
-      "tags_json": "[\"马来西亚\", \"文莱\"]",
-      "shock_level": "medium",
-      "sentiment": "neutral",
+      "title": "文莱ID计划惠及范围扩大",
+      "summary": "文莱ID计划将惠及政府及其服务领域以外的更多方面。",
+      "importance": 4,
+      "tags_json": "[\"文莱ID计划\"]",
+      "shock_level": "low",
+      "sentiment": "positive",
       "sentiment_score": 0.5,
       "policy_flag": true,
-      "entities_json": "[\"马来西亚\", \"文莱\", \"电子烟产品\"]",
+      "entities_json": "[\"文莱ID计划\"]",
       "first_shown_date": null,
-      "body_text": "BANDAR SERI BEGAWAN: A 28-year-old Malaysian man was fined BND24,700 by the Kuala Belait Magistrate’s Court on Tuesday (Dec 8) for possessing various types of vape pods and vape accessories.\n\nMohd Yazrol Yahya was charged before Magistrate Nur Eleana Datuk Paduka Hairol Arni on two counts under Section 146(1)(d) of the Excise Order 2006.\n\nThe first charge involved the possession of 190 units of various types of vape pods, while the second charge involved 10 units of vape accessories.\n\nFor the first charge, the court imposed a fine of BND24,000, or 13 months’ imprisonment in default of payment. For the second charge, he was fined BND700, or one month’s imprisonment in default of payment.\n\nShould he fail to settle the fine totalling BND24,700, he is liable to a 14 months’ imprisonment sentence.\n\nAll items, various types of vape pods and vape accessories, were ordered to be forfeited to the government for disposal.\n\nThe case stemmed from an incident on August 13, 2026, at around 7pm, when Customs Inspection Officers at the Sungai Tujoh Control Post in Kuala Belait arrested the man at the arrivals section of the control post.\n\nThe case was prosecuted by a prosecuting officer from the Royal Customs and Excise Department. - Borneo Bulletin/ANN\n\nNote : API is calculated based on 24hr running average of the most dominant parameter.\n\nSource: Department of Environment, Malaysia",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "斯里巴加湾市：周二（12月8日），一名28岁的马来西亚男子在 Kuala Belait 地方法院因持有各种类型的电子烟弹和电子烟配件被罚款24,700文莱元。\n\nMohd Yazrol Yahya 因两项违反2006年消费税条例第146(1)(d)条的指控被 Magistrate Nur Eleana Datuk Paduka Hairol Arni 起诉。\n\n第一项指控涉及持有190个不同类型的电子烟弹，第二项指控涉及10个电子烟配件。\n\n对于第一项指控，法院判处罚款24,000文莱元，或在未支付的情况下判处13个月监禁。对于第二项指控，他被判处罚款700文莱元，或在未支付的情况下判处1个月监禁。\n\n如果他未能支付总计24,700文莱元的罚款，他将面临14个月监禁的处罚。\n\n所有物品，包括不同类型的电子烟弹和电子烟配件，均被命令归政府处理。\n\n案件起源于2026年8月13日傍晚7点左右，在文莱凯拉莱区孙杰图乔控制站，海关检查官员在入境检查区逮捕了一名男子。\n\n此案由皇家关税和消费税局的一名公诉人提起公诉。- 《北邮公报/ANN》\n\n注：API是基于24小时运行平均值计算的最主导参数。\n\n来源：马来西亚环境部",
-      "tags": [
-        "马来西亚",
-        "文莱"
-      ],
-      "entities": [
-        "马来西亚",
-        "文莱",
-        "电子烟产品"
-      ],
-      "detail_points": [
-        "一名28岁马来西亚男子因持有多种电子烟产品在文莱被罚款BND24,700。",
-        "首项罪名涉及190个不同类型的电子烟弹，罚款BND24,000或13个月监禁。",
-        "第二项罪名涉及10个电子烟配件，罚款BND700或1个月监禁。",
-        "案件源于2026年8月13日傍晚在文莱Kuala Belait Sungai Tujoh检查站的入境检查。"
-      ],
-      "direct_url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/08/malaysian-fined-bnd24700-over-vape-products-in-brunei",
-      "related_sources": [
-        {
-          "source_name": "The Star",
-          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/08/malaysian-fined-bnd24700-over-vape-products-in-brunei"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "f26e6fb5f7850eaf"
-      ],
-      "local_image": "images/f26e6fb5f7850eaf.jpg"
-    },
-    {
-      "id": "a40029c8c37e70b7",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE44VjAtOWttYVV3czNZdjRqeE16RmJYTUExT1lVamt3YzUxaWgxNzJhX216ekJVdzRwQ2xubEo3bzhwTktEMFJXLWR0Q1RfVHBsejRiSEJfNnQzRU0tVmJrTUg5UE9HNlZzcHdVUHprWHNWTXVEYl9lSVNHN29wdw?oc=5",
-      "source_id": "gnews_en_country_7dim",
-      "source_name": "Asia News Network",
-      "lang": "en",
-      "raw_title": "Brunei’s nationwide PSI readings remain below 50",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-08T02:00:12+00:00",
-      "fetched_at": "2026-12-08T11:30:36.433963+00:00",
-      "category_hint": "mixed",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "ecology",
-      "title": "文莱全国PSI指数低于50",
-      "summary": "文莱全国PSI指数持续低于50",
-      "importance": 2,
-      "tags_json": "[\"PSI指数\"]",
-      "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.5,
-      "policy_flag": false,
-      "entities_json": "[\"PSI指数\"]",
-      "first_shown_date": "2026-12-08",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
       "resolved_url": "",
       "body_zh": "",
       "tags": [
-        "PSI指数"
+        "文莱ID计划"
       ],
       "entities": [
-        "PSI指数"
+        "文莱ID计划"
       ],
       "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE44VjAtOWttYVV3czNZdjRqeE16RmJYTUExT1lVamt3YzUxaWgxNzJhX216ekJVdzRwQ2xubEo3bzhwTktEMFJXLWR0Q1RfVHBsejRiSEJfNnQzRU0tVmJrTUg5UE9HNlZzcHdVUHprWHNWTXVEYl9lSVNHN29wdw?oc=5",
+      "direct_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU2pCZHdrUFZQeFN0V3ZvN0pIck5nRWY3dkZSb1dKUk5vLXFXUk1LcENFTmRJd1BCOEtQNWh0WmVzbWlFcU9heFV4ZmJOcVRCcFdmN0RjbzJfTEZlMVBLaVVyWmpFMDZoRFJ5eEVQYU1hYmRKVVNJYV9HbWp0UWJ4NHdnMXJUaVRwUGI5N09QeVBuNFdtZmhZTy1wZjhjQQ?oc=5",
       "related_sources": [
         {
-          "source_name": "Asia News Network",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE44VjAtOWttYVV3czNZdjRqeE16RmJYTUExT1lVamt3YzUxaWgxNzJhX216ekJVdzRwQ2xubEo3bzhwTktEMFJXLWR0Q1RfVHBsejRiSEJfNnQzRU0tVmJrTUg5UE9HNlZzcHdVUHprWHNWTXVEYl9lSVNHN29wdw?oc=5"
+          "source_name": "Borneo Bulletin",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU2pCZHdrUFZQeFN0V3ZvN0pIck5nRWY3dkZSb1dKUk5vLXFXUk1LcENFTmRJd1BCOEtQNWh0WmVzbWlFcU9heFV4ZmJOcVRCcFdmN0RjbzJfTEZlMVBLaVVyWmpFMDZoRFJ5eEVQYU1hYmRKVVNJYV9HbWp0UWJ4NHdnMXJUaVRwUGI5N09QeVBuNFdtZmhZTy1wZjhjQQ?oc=5"
         }
       ],
       "source_count": 1,
       "merged_ids": [
-        "a40029c8c37e70b7"
+        "d43db3b114334951"
       ],
       "local_image": ""
     }

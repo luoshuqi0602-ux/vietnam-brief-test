@@ -1,20 +1,15 @@
 {
   "country": "kh",
   "country_zh": "柬埔寨",
-  "level": "degraded",
-  "level_label": "⚠️ 部分异常",
-  "message": "1 个信源抓取失败（Cambodia Investment Review）",
-  "checked_at": "2026-12-08T23:25:21+08:00",
+  "level": "ok",
+  "level_label": "✅ 运行正常",
+  "message": "全部信源与功能正常",
+  "checked_at": "2026-12-09T05:47:34+08:00",
   "sources_total": 14,
-  "sources_failed": [
-    {
-      "name": "Cambodia Investment Review",
-      "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
-    }
-  ],
+  "sources_failed": [],
   "sources_empty": [],
-  "curated_count": 24,
+  "curated_count": 4,
   "ai_enabled": true,
-  "ai_processed_this_run": 14,
+  "ai_processed_this_run": 10,
   "fx_ok": true
 }
