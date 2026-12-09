@@ -1,112 +1,110 @@
-# 印尼国别动态每日简报 (2026-12-08)
-> 更新时间：2026-12-08 23:21 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 2 条）
+# 印尼国别动态每日简报 (2026-12-09)
+> 更新时间：2026-12-09 20:06 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 1 条）
 
 ## 1. 政治：党政会议、政策、法治与治理（5 条）
 
-1. **印尼警方发现前警察总长企图推翻普拉博沃叛国罪新证据** [高冲击候选]
-   - 印尼警方发现新证据，指前警察总长涉嫌企图推翻普拉博沃总统叛国罪。
-   - 来源：8world（12-08 16:18） | 情绪：偏空 | 主体：前警察总长 / 普拉博沃 | [原文](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTEFLZUxUdWpjNnVHWE1LWmcwQzVXQzh5UjZLNzZkZlRkS1c2MGd6TkJ5MWJjUkZaZkZBQmpsdHM3UEF4U1FJSnlpSEZ4X3d0dVQ4dHE2NUVFVXo0dThqOFgyeXRJZnBqVHc5Z2hHZ3FpUU1MbjR2djk1cnZ6TkcxcGVPc0tRbTg4OWktcGQ1d3hNWFBBU1hhRWZFLUUwUURURWZ6YXJEWktPM1JubmhZMERRQ3JYZUpz?oc=5)
+1. **印尼叛国案调查引发政治危机** [高冲击候选]
+   - 印尼正在进行的叛国案调查成为总统普拉博沃任期内最大的政治危机之一。
+   - 来源：Associated Press News（12-09 02:47） | 情绪：偏空 | 主体：Prabowo Subianto / 印尼 | [原文](https://apnews.com/article/indonesia-treason-plot-prabowo-subianto-6edb8250ae5da50145ba8d324e4a9b48)
 
-2. **印尼警方发现企图替换普拉博沃的叛国案文件** [高冲击候选]
-   - 印尼警方发现有关企图替换普拉博沃的叛国案文件，涉及政治安全与反腐
-   - 来源：The Straits Times（12-08 13:10） | 情绪：偏空 | 主体：印尼警方 / 普拉博沃 / 叛国案 | [原文](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPd2NKZUsycVlpR3dlMHN1TVcyYkd0a1JIT2xWMi16OTM0N2tOOHI2al9hVmFVbTZlSDQwa1h0aUtybWdtUlpQNXd2ZDB2SWZFbUJfTkJUUFBZVXcyekxmVWtrT2hreEZ1WkRDNExvS0ZNMEZHUXFlYWloZFZFVVY5M1hHNlk5MjRFSW9BSWJsRlRYLUtVU0xaeWhWdnVDM29acWlzOGFRbmVQb2ZoaGNKTmExczhFbUUtQzk3TlpNam52eXlZQjRvOA?oc=5)
+2. **普拉博沃等待新副总统**
+   - 印尼总统普拉博沃表示正紧张等待新副总统人选，此消息在雅加达卡朗万格宣布新建电动车电池厂。
+   - 来源：CNBC Indonesia 政经（12-09 19:00） | 情绪：中性 | 主体：普拉博沃·苏比安托 / 印尼总统 | [原文](https://www.cnbcindonesia.com/news/20261209163312-8-792487/prabowo-ikut-tegang-tunggu-wapres-baru)
 
-3. **普拉博沃敦促议会批准欧盟协议，出口商警告越南**
-   - 印尼总统普拉博沃敦促议会批准与欧盟的贸易协议，但出口商担心越南的竞争压力。
-   - 来源：Jakarta Globe（12-08 17:48） | 情绪：中性 | 主体：普拉博沃 / 议会 / 欧盟协议 | [原文](https://news.google.com/rss/articles/CBMipgFBVV95cUxNYmpZcHU2ZDZ6Z1JkcTZpb1JsS1dCeEhKLUw5WkdtZ184dXdBcVd2blFwTFVDZVN4QThrN0lZRXFqblFBQmhqNDMwQ0tFTmV6Q0tvdXJtV090U01HM2xqV0tURVdseUFHSW5pWlhOaDl0UWdpQkJQdWVYQVc4TWxjdGczbGVGak9sYXRORG5SdGxOT3BxZ01RUzFPUHpfQldNWHg0Qk53?oc=5)
+3. **普拉博沃：印尼经济增速超5%**
+   - 印尼总统普拉博沃表示，尽管面临挑战，印尼经济仍保持5%以上的增长。
+   - 来源：Independent Observer（12-09 17:50） | 情绪：偏多 | 主体：普拉博沃 / 印尼经济 | [原文](https://news.google.com/rss/articles/CBMikgFBVV95cUxQcm0ybkVsRWItSTJZSTlHMVoxZFAzUGxKRnpHRGVPbjZ0LUIzcGVPd2JKSjN1ZzREaWowZ2pKenNKS29jUDhad1RiNWplcldBUFJ6cmE1R0dFMDVINW9nREw0Wks4RmIteW9FdUhKcVM2cm5yeWJxZjVqUUlmTzZLcEdsR1hJd0s1SGdxdmdpZDR3UQ?oc=5)
 
-4. **普拉博沃在Palembang启动17.7 MW垃圾发电站**
-   - 印尼总统普拉博沃在Palembang启动17.7 MW垃圾发电站。
-   - 来源：The Jakarta Post（12-08 15:59） | 情绪：偏多 | 主体：普拉博沃 / Palembang / 垃圾发电站 | [原文](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRHVzcC1YMFVLbUlkbl9ydkl5YlVLZ1ZrTWtDc04yXzZFVVJiWnBuRFhPLWQ0cEFxOVB3Wk9SSUpUUXJmQTRnNjRoR05FUmQxY2hXdjFxMmlfZU9xV3lFNHpHeUFhYlFqZmxPVEExRHU0TGI2NEN6aVJMcWdTZFNXZzFXSGJpdWJIVWp6VkVtZGpGR0RYeWU4elFnNmZ6S2pEWldUTmpHUzJVYkdqOGpDaE1pbmp5SFlNU0RoQnNISS04UXFtTFUxenlXd2wxaFV3aVRGcUQ1SkhON2diTnVsZVNtUlZkUlE?oc=5)
+4. **普拉博沃宣称三周内吸引创纪录285.5亿美元投资**
+   - 印尼总统普拉博沃宣布在三周内吸引到创纪录的285.5亿美元投资。
+   - 来源：Jakarta Globe（12-09 17:14） | 情绪：偏多 | 主体：普拉博沃 / 印尼 | [原文](https://news.google.com/rss/articles/CBMirAFBVV95cUxPMlBmQnd5NVRXQ1R4R2tsNXp4X3hKbWd1WXFqRWRITHJjYU9PdzhaX3Jnb3NPMTBzTUo5bEx2SHhRN1JNTEJ2ODE1SkliWGRLOGNFYUNFazBFc0s1YUU0Q0tOV3NJLVU5MXFZME14aHdHejZKNFdPMUhraDhpODJxVV9FNXBnb1hXblZNT0tPNEFfWDljOXpjbW5leWtHanlzaTVvSHlhX0EzLWJa?oc=5)
 
-5. **立法者质疑国企对国家预算的依赖**
-   - 印尼立法者对国企Danantara依赖国家预算的情况提出质疑。
-   - 来源：The Jakarta Post（12-08 11:39） | 情绪：中性 | 主体：SOE / Danantara | [原文](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOcjJHOVNTTFVpdldYS1VxLVRBZlg2NFhncl9LcWd4TnVxU1FtQl96V2FZV1lKeFhWNXpKbTY3OTllUDNhbXVNc183U0NDdF9GbTc3aGlkZnJ2WEZ3TGtHSmtuNldSV1RjWjBiRU1iX3I0dnoxMEM5ZERsZHlGYWpDR2pTTk1nMklaWk1kamkxRktaN2FvTlZCUnd0dzY3V2Y4YXNmc1o0NEdwWG9TaWJtMlMzLUV0SVVFdXZyRDBlMS10MndUZVg0bXdCVWplYzBOdDlxb1h3Q1dTRWs3NHJJTGVrYlFyWVU0TEJZV1dPTQ?oc=5)
+5. **印尼调整非银行金融机构资本门槛与恢复规则**
+   - 印尼修订非银行金融机构的资本门槛和恢复规则。
+   - 来源：MLex（12-09 11:25） | 情绪：中性 | 主体：印尼金融服务管理局 / 非银行金融机构 | [原文](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiaGloLVp2U2ZyYXZKTW5FYmJJc09SRU8yRWRQcVo5RGU2a2NpcEhheDJ2ek94NUZWcnU2Z0NzTlVwM2o4YXpicC1pQ0pwWXppQmhCXzRzYk95d9IBWkFVX3lxTFBiaGloLVp2U2ZyYXZKTW5FYmJJc09SRU8yRWRQcVo5RGU2a2NpcEhheDJ2ek94NUZWcnU2Z0NzTlVwM2o4YXpicC1pQ0pwWXppQmhCXzRzYk95dw?oc=5)
 
 ## 2. 经济：发展、产业、财税、金融与贸易（9 条）
 
-1. **Danantara CEO 获投资与经济转型领导奖**
-   - 印尼投资与采矿工作计划负责人 Rosan Roeslani 获 CNBC Indonesia 投资与经济转型领导奖，表彰其在提升国内投资和优化国家资产方面的工作。
-   - 来源：CNBC Indonesia 政经（12-08 23:13） | 情绪：偏多 | 主体：Rosan Roeslani / Danantara / CNBC Indonesia Awards 2026 | [原文](https://www.cnbcindonesia.com/news/20261208152541-4-792082/sukses-pimpin-dua-lembaga-besar-ceo-danantara-terima-apresiasi-ini)
+1. **印尼金融稳定委员会主任称印尼更准备应对快速到来的全球危机**
+   - 印尼金融稳定委员会主任表示，印尼在应对快速到来的全球危机方面准备得更好。
+   - 来源：Jakarta Globe（12-09 19:28） | 情绪：偏多 | 主体：印尼金融稳定委员会 / 全球危机 | [原文](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVnNYUkVqX0ZPY1BQaXBhbkJLYmhtZVFvbTFTVk9lY2g5VWlfTno0Z2JYa2ZpUW5aTmExZVAtempyNmZTd1ozdGpwSnM2aWROSlhEeDlReFpOR0F3YmYxbk05QW01Q2ZnYzZxUy1XQVphdEx1UDFlbDdPalBoSWRUM1o3ZGtaTzVVZlNEdEZHTFdQY3FvZ2JGS2lEeExFbEhjUGVDUVNxajVmdw?oc=5)
 
-2. **PT PP 获可持续基础设施发展奖**
-   - PT PP 获 CNBC Indonesia 颁发的可持续基础设施发展奖，表彰其在推动印尼经济可持续发展方面的贡献。
-   - 来源：CNBC Indonesia 政经（12-08 23:10） | 情绪：偏多 | 主体：PT PP / CNBC Indonesia Awards 2026 / Excellence in Sustainable Infrastructure Development | [原文](https://www.cnbcindonesia.com/news/20261208164542-8-792132/video-pt-pp-raih-excellence-in-sustainable-infrastructure-developmen)
+2. **印尼改革股票市场规则以维持新兴市场地位**
+   - 印尼金融服务管理局 OJK 改革股票市场规则，以维持印尼作为新兴市场的地位。
+   - 来源：Antara News EN（12-09 18:50） | 情绪：偏多 | 主体：OJK | [原文](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTkRVUHRvWnp2ZVFHVV9hRVVOa25ZSnozQmdlaFJfUFN2dTFqZnViREpZc3pDMFpXd2l0ZXZXY2lpQ0lpTFBIZWRXam9La3E4aTU0cm9mV1NkRGhxOEtZSWVOeXV3bTZBaF9DX1hPNTV3SkVhdjdqX2UwTWRTX3Fvb0xXbmtMN215bllEQXNBRzYybkFiekdGMjM4ZXBoTVJfeGpacjFPZkVIbnPSAbABQVVfeXFMTzFORWVsZ2p6UURJMkdfY05VcVJXOWFZN1pJZ0RTS1BDbEZOb1dENFJOYUhYRi1fM204MXJpWTFKTkhxdXBEdzlveGgyTHlGYXB0TDFGUHo5NVB1YkRUS19WQmVhZGY1LVNNSjFLV2puZno3b090OWg2X2FKcWdtR1gzaWt3blZfZnJqT1hBUHA1ZFd5NzIzaG1ubnJTbmd5RFFiZ1pMbmlmZ3Nnb05lZGE?oc=5)
 
-3. **Pertamina计划增加对Cepu油田区块的持股**
-   - 印尼国家石油公司Pertamina计划增加对Cepu油田区块的持股比例，以增强其在该区块的控制权。
-   - 来源：Antara News EN（12-08 17:29） | 情绪：中性 | 主体：Pertamina / Cepu油田 | [原文](https://news.google.com/rss/articles/CBMioAFBVV95cUxOb0JkOU1iLUJwVkM4Z1VJb1pTb3lfQ3k3WC0taHFFTUxTRHJoZ3V0ckJHelBBN000WDFMTDRmamRxeWhDNnNXR0V5b0psakZsU1piOFNXZHluUldhTm1pRjJLbzEyX3NOcnhfUDhiU1QxeWNGV3NKNHpQc0hWTFpaQ3pRN0NLMEJLTkc3MVVYS0VydTlyTnYxR1hHUVR6YnpO0gGmAUFVX3lxTE5oNGFZZ25yRy05THRlVkJZQmc0d01MZkIwQzJSUHotTlR4eEY0empydWxfRmkyV2dFMWVYd19nVllRZGgzUFJOYjVvaWRuTWstRHEtanFyX2I4T1BtUko0QnFEWDNDamhnalgxS0JsS19neGZjQXVZT1NrY09yS1VMRFZFUTBpMkVOMktuNEl3dEZVazRoeE9naEs0M2JDYV9YVlYxN3c?oc=5)
+3. **印尼需700亿美元推动工业化**
+   - 印尼总统普拉博沃表示，印尼需要700亿美元资金以推动工业化进程。
+   - 来源：Antara News EN（12-09 15:51） | 情绪：偏多 | 主体：普拉博沃 | [原文](https://news.google.com/rss/articles/CBMipgFBVV95cUxQODR4MC1jcFpxUkJiWlRnMGJlbE5Rb0d5ZHgwT0Z0dmhlTlFaSjJWam1TTVQ5bU4xWUlUbzlsOS13czN5WFg0aWV4TUlnYnhPOVd6WWZpYUh2MkJwWGVEZlIzRVVpbGR6WXAtblg2cnlIQ3M5NlZDV1NrajhzRUtoVnp3c2thMnBNbGRBVjJ2MHBNaGJ5eE03ZFNKT0djam9XMkQzYlBB0gGrAUFVX3lxTE5HaENKWXVILXVjLURKLUU0eTl5MW1YTFA5SnJZMTFrVV9BUmNvc3ZvZmh1emRPaUlrWTJ1cElKQklUZG9YSEdUcGdkWjA0T3Izd295VExTT0R0UlpiWW9LZklkQ1l5VVNKMXEzNjBkclo1X0R2M1VvYTZ6YlNSY1NWOWpQWk1scDc2eVNObUhIVmh2VUxFMDVOYl9ld2hqSjRDaFVsVzc2Mjdpbw?oc=5)
 
-4. **埃克森美孚出售印尼Cepu油气区块**
-   - 上游监管机构宣布，埃克森美孚将出售印尼Cepu油气区块。
-   - 来源：Reuters（12-08 16:03） | 情绪：中性 | 主体：埃克森美孚 / 印尼Cepu油气区块 | [原文](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTENZdEhhOUJ3WkFnNV9lVWhTSU9DeFhrU0tyVFBHWWdqVnNLdlB3a1ZENmsyMnF6ajJfcHRoNmNGaHpxNTJ1eVF1VWplMjhrb2dhU2lyZEYteDhvd0tXZk1PMUtJbVhOcEhSak5WaXpUZW53Z2VHb1BiTkItSzlmVWRtZmljSVo2SnlrZjRZNGc3NmwtakVfbnI5NmhkSHl2Tkp3RlVOUnYyZll6VzczRk9lSDJvckN0REZiQWxfNnM?oc=5)
+4. **普拉博沃在西爪哇启用6.7亿美元电动车电池厂**
+   - 印尼总统普拉博沃在西爪哇省启用了价值6.7亿美元的电动车电池厂。
+   - 来源：Jakarta Globe（12-09 14:39） | 情绪：偏多 | 主体：普拉博沃 / 电动车电池厂 | [原文](https://news.google.com/rss/articles/CBMimgFBVV95cUxPZ0Y3S2Z0QTZ0WVRMNksyTm5CNllBWXhJbThHbGxiMGd3emRfLWZkUkRfOU5Nc2pqdXBQZWh0dV84V1hVN3ZTU05OU2FaOXNvQTB6TEZHZC1FRjFaWTgwRTk5c05ib0RyNkppTERqQ1hsNGRSVm9JcmQ0VDdDeDJkd3FmYlpEbF9DTGRuZk1KZ2dmV2VzLTlUV0l3?oc=5)
 
-5. **中国电动汽车制造商小鹏考虑在印尼建厂**
-   - 中国电动汽车制造商小鹏表示对在印尼建厂持开放态度。
-   - 来源：Jakarta Globe（12-08 12:12） | 情绪：偏多 | [原文](https://news.google.com/rss/articles/CBMimAFBVV95cUxOZk9JbXpjdVZvbTZTanFRUHRiTVdqUnN2SDdfRW15d19mUkZlRHozcktiV2huZXB0a0NKc0o0dWR5ZHRPR1RPbEwxcHBvMU90bVExelo1aTlLWmlrUExFejYxSHpYRWtnZjJSRmd6c2xtQ3JINHlvM2lSVjQtT1FLeDVPRVlWYUM3YXR0bmN1QVpOSEctSnZSYg?oc=5)
+5. **印尼镍矿产量受限但未提升价格**
+   - 印尼限制镍矿产量，但镍价未见明显提升
+   - 来源：Reuters（12-09 14:09） | 情绪：中性 | 主体：印尼 / 镍矿 / 出口限制 | [原文](https://news.google.com/rss/articles/CBMitwFBVV95cUxORmpRN1lXZzhEWnpHWUgyQkxXZ0lHV2VjQy1FQk1qbmJWWFNnaEtnYUthemVlc0dQQ3RLa0hJcUJEQU1DUG5BN2w4dndhakkzRUNPeTROdzdzYldqU0dPdWlnZElxTWZ5c2N6SEZZSHdCS0tlVWhnaFhUUktnOWRoQmZnaVRWMWVwanJ1VlZyVjhXdmlBR0FmT2xuY0FvOHZrNnAwVFctdl9Qb1ZPTUNnZFk1TUtkLUk?oc=5)
 
-6. **印尼与乌拉圭启动贸易协定谈判**
-   - 印尼与乌拉圭启动贸易协定谈判，乌拉圭是首个与印尼开始贸易谈判的Mercosur成员国。
-   - 来源：Jakarta Globe（12-08 10:00） | 情绪：中性 | 主体：印尼 / 乌拉圭 / Mercosur | [原文](https://jakartaglobe.id/business/indonesia-launches-trade-pact-talks-with-uruguay-as-mercosur-deal-stalls)
+6. **印尼股市首只MSCI IPO首日暴跌25%**
+   - 印尼股市首只MSCI成分股上市首日下跌25%。
+   - 来源：Bloomberg（12-09 11:27） | 情绪：偏空 | 主体：印尼股市 / MSCI | [原文](https://news.google.com/rss/articles/CBMisgFBVV95cUxOUmFLYTV3bGVtMEY1VDFLTkhYY1BFckZGcXQ2WU4wMUJ6d3VnWWpvZ3UzZC16UnZsWlhueU5uSXJmeUZRZm0tZ1F0RzhaN0FHUW1KQ2NWNERGeDN2LXhqVDZVS3hsY0VTUDdpQktrLWVIanRheHpHLWN6WUZyMzJwV0Ewa2JzNkRuSTVZNmFOWGVzRWpHMzRmRElzYlJPbDVGclg1X2V2eWdYb2RIMTRuSG93?oc=5)
 
-7. **印尼总统将出席第三座电动汽车电池厂落成典礼**
-   - 印尼总统普拉博沃将在雅加达出席第三座电动汽车电池厂落成典礼，标志着印尼在成为全球电动汽车供应链重要参与者方面取得进展。
-   - 来源：Jakarta Globe（12-08 06:34） | 情绪：偏多 | 主体：Indonesia / Prabowo Subianto / Contemporary Amperex Technology Indonesia Battery (CATIB) | [原文](https://jakartaglobe.id/business/indonesia-to-inaugurate-third-ev-battery-plant-as-downstream-push-gains-momentum)
+7. **印尼总统普拉博沃启动CATL电池厂**
+   - 印尼总统普拉博沃在雅加达启动一家由中国CATL公司支持的电动汽车电池厂，并为电池材料项目奠基。
+   - 来源：Reuters（12-09 06:45） | 情绪：偏多 | 主体：Prabowo Subianto / CATL / 印尼电池厂 | [原文](https://www.msn.com/en-us/news/other/indonesias-prabowo-launches-battery-cell-plant-backed-by-catl-consortium/ar-AA2jaWBz)
 
-8. **印尼资本市场筹集238.6万亿印尼盾，接近全年目标**
-   - 截至12月7日，印尼资本市场筹集了238.63万亿印尼盾，达到全年目标的95.5%。
-   - 来源：Jakarta Globe（12-08 02:28） | 情绪：偏多 | 主体：印尼资本市场 / OJK / 238.63万亿印尼盾 | [原文](https://jakartaglobe.id/business/indonesias-capital-market-raises-rp2386-trillion-despite-delayed-offerings)
+8. **印尼政府希望在1月前批准与美国的贸易协议**
+   - 印尼协调经济部长Airlangga Hartarto表示，政府希望在1月前完成批准与美国的贸易协议的准备工作。
+   - 来源：The Jakarta Post（12-09 06:25） | 情绪：偏多 | 主体：Airlangga Hartarto / 印尼贸易协议 | [原文](https://www.thejakartapost.com/business/2026/12/09/indonesia-eyes-us-trade-deal-ratification-by-january)
 
-9. **印尼核心通胀放缓但日常消费品价格仍上涨**
-   - 印尼核心通胀有所缓解，但许多日常消费品和服务的价格仍面临上涨压力。
-   - 来源：The Jakarta Post（12-08 00:00） | 情绪：中性 | 主体：印尼央行 / BPS | [原文](https://www.thejakartapost.com/business/2026/12/08/inflation-story-beneath-indonesias-core)
-
-## 3. 文化：文旅、文艺、非遗与体育（2 条）
-
-1. **南苏门答腊收到印度政府赠送的纳兰达铜版复制品**
-   - 南苏门答腊省收到了印度政府赠送的纳兰达铜版复制品，作为文化交流的一部分。
-   - 来源：安塔拉通讯社（英文）（12-08 21:07） | 情绪：偏多 | 主体：印尼 / 南苏门答腊省 / 印度 | [原文](https://en.antaranews.com/news/448519/south-sumatra-receives-replica-of-ninth-century-nalanda-inscription)
-
-2. **印尼宗教事务部准备6000座清真寺支持年末假期旅行**
-   - 印尼宗教事务部准备6000座清真寺提供旅行友好设施，以支持年末假期旅行。
-   - 来源：安塔拉通讯社（英文）（12-08 17:16） | 情绪：偏多 | 主体：印尼宗教事务部 | [原文](https://en.antaranews.com/news/448439/indonesia-enlists-6000-mosques-to-support-year-end-holiday-travel)
+9. **印尼正与美国协商关税调整至18%**
+   - 印尼正与美国协商关税调整至18%，具体细节与最新进展请查阅原文报道。
+   - 来源：Reuters（12-09 05:38） | 情绪：偏多 | 主体：Airlangga Hartarto / 印尼关税 | [原文](https://www.msn.com/en-us/news/other/indonesia-working-on-agreement-amending-us-tariffs-to-18-minister-says/ar-AA2jac2c)
 
 ## 4. 社会：教育、医疗、民生与公共安全（3 条）
 
-1. **印尼灾难管理局发布2026年圣诞节和2027年新年期间365个高风险区域警告**
-   - 印尼灾难管理局宣布70个县市的365个区域处于灾害预警状态，以应对即将到来的圣诞节和新年期间可能发生的水文气象灾害。
-   - 来源：CNBC Indonesia 政经（12-08 18:50） | 情绪：中性 | 主体：BNPB / Letjen TNI Kristomei Sianturi / 365个区域 | [原文](https://www.cnbcindonesia.com/news/20261208160226-7-792103/bnpb-beri-peringatan-titik-titik-merah-bermunculan-di-wilayah-ri-ini)
+1. **印尼政府发放工资补贴，民众消费增加**
+   - 印尼政府发放工资补贴，民众消费增加，具体细节与最新进展请查阅原文报道。
+   - 来源：CNBC Indonesia 政经（12-09 19:35） | 情绪：偏多 | 主体：工资补贴 / 消费 | [原文](https://www.cnbcindonesia.com/news/20261209173845-4-792583/bantuan-subsidi-upah-cair-konsumsi-masyarakat-naik-rp3-t)
 
-2. **印尼渔业部：渔民福利提升**
-   - 印尼渔业部：渔民福利提升，具体细节与最新进展请查阅原文报道。
-   - 来源：CNBC Indonesia 政经（12-08 17:31） | 情绪：偏多 | 主体：KKP / 渔民 / NTN | [原文](https://www.cnbcindonesia.com/news/20261208162641-4-792117/top-kesejahteraan-nelayan-ri-meningkat-ini-buktinya)
+2. **2026 CNBC印尼商业奖揭晓**
+   - 2026 CNBC印尼商业奖表彰了对印尼经济增长有贡献的商业和工业人士，包括Hutama Karya、Bupati Bekasi和印尼总统Prabowo Subianto。
+   - 来源：CNBC Indonesia 政经（12-09 18:47） | 情绪：偏多 | 主体：Hutama Karya / Bupati Bekasi / Prabowo Subianto | [原文](https://www.cnbcindonesia.com/news/20261209165935-7-792519/bertabur-nama-besar-ini-peraih-cnbc-indonesia-awards-2026)
 
-3. **印尼将启动100个垃圾处理试点项目**
-   - 印尼计划在2027年初启动约100个垃圾处理试点项目，以加速全国垃圾处理工作。
-   - 来源：CNBC Indonesia 政经（12-08 17:30） | 情绪：偏多 | 主体：Zulhas / 垃圾处理 / 试点项目 | [原文](https://www.cnbcindonesia.com/news/20261208141616-4-792051/atasi-darurat-sampah-zulhas-siapkan-100-proyek-percontohan-di-2027)
+3. **印尼渔业部长加速渔业养殖目标**
+   - 印尼渔业部长Sakti Wahyu Trenggono表示，2027年将加速渔业养殖目标，从1500个点增加到38500个点，以响应总统Prabowo Subianto的要求。
+   - 来源：CNBC Indonesia 政经（12-09 18:47） | 情绪：偏多 | 主体：Sakti Wahyu Trenggono / Prabowo Subianto | [原文](https://www.cnbcindonesia.com/news/20261209174205-4-792586/target-trenggono-ri-punya-38500-titik-budidaya-ikan-tematik-di-2027)
 
 ## 5. 生态：环保、污染治理与绿色发展（2 条）
 
-1. **印尼林火造成310亿新元损失**
-   - 今年印尼林火造成高达310亿新元的经济损失。
-   - 来源：联合早报（12-08 19:51） | 情绪：偏空 | [原文](https://news.google.com/rss/articles/CBMiaEFVX3lxTE00dGVqbG5pRGVlb2pfQU45dUVaRmd6VVAzeWRfaThscnJSazBmUjVHa2owUG1BenFnV0oycW94aG9TR1pyUDg4aFVlbVlobWROWWZ1TWRJYkE0S296aUNueFZzbmpxMnQ0?oc=5)
+1. **印尼推动生态修复行动**
+   - 印尼政府正在推动具体的生态修复行动，以应对环境问题。
+   - 来源：Antara News EN（12-09 17:48） | 情绪：偏多 | 主体：印尼政府 / 生态修复 | [原文](https://news.google.com/rss/articles/CBMinAFBVV95cUxOcy1aLTJsUjlpOURCZldSVU5TZmNTQTd6alc0RVBxMGY1NldtZ0UwdWJqYkwtQTZuTjV0RHFIdjlyMjBPaXBFMnNmT3kwM0VUOEdEaU00M1pORnhjR1g5WXpVdV9kOWI3a3ViaFZtWWZfa0NOX0pVSmRvVVBoRHJDemJnM2tIa1pRd2ZJdGpobDA1ZHJuM1JtSnBkdGXSAaIBQVVfeXFMTWNwWC1jSkRZSFBGeVpQeUNMQlUtODhvT25qTG96NWRDbEpjM0J3ekRLUXdTMENIOUpZVUE4Z1JQS2lKQjVEWTU3ZkJtaDF4aHVWT3hLQUhkUW0xQkRxdXRjQlVPcHRKY0hGV0VSWGhEUGZsMWpoUVFnakE2LWNkRkZTbU9HckVPVjNoMm5wLV92TXF4ckFjS0MzT2dKdzFTUXFB?oc=5)
 
-2. **印尼调查苏门答腊森林破坏**
-   - 印尼林业部正在调查苏门答腊Bukit Barisan森林公园的森林破坏事件，涉及非法开发。
-   - 来源：安塔拉通讯社（英文）（12-08 19:37） | 情绪：偏空 | 主体：印尼林业部 | [原文](https://en.antaranews.com/news/448507/indonesia-probes-sumatra-forest-destruction-for-illegal-development)
+2. **印尼支持循环经济和生产者计划以减少垃圾填埋**
+   - 印尼支持循环经济和生产者计划以减少垃圾填埋，推动可持续发展。
+   - 来源：Antara News EN（12-09 15:01） | 情绪：偏多 | 主体：印尼 / 循环经济 / 生产者计划 | [原文](https://news.google.com/rss/articles/CBMirwFBVV95cUxPdm9iNnhBUFJsb2l3QkYwMkpMS3d3Y3JhZEVjeGJwSHI5Y3lIMUlibnJRaVkyeExvdk5sbGhweVhWTGdRRUtSeWpMU1ZwanY2V3Z2X3RtYmFnOVN0aG5WaWVhSEVLZFVmbzBiaS1qUDVUdVF1Vl9ENjI5WFZpd2VUTnZnaF9xWUpubFhTaUFKTHg0UDZGNmpHVHJPdk85MDQxaWxwRFJQY1FnOHl2dmVN0gGvAUFVX3lxTE92b2I2eEFQUmxvaXdCRjAySkxLd3djcmFkRWN4YnBIcjljeUgxSWJuclFpWTJ4TG92TmxsaHB5WFZMZ1FFS1J5akxTVnBqdjZXdnZfdG1iYWc5U3RoblZpZWFIRUtkVWZvMGJpLWpQNVR1UXVWX0Q2MjlYVml3ZVROdmdoX3FZSm5sWFNpQUpMeDRQNkY2akdUck92TzkwNDFpbHBEUlBjUWc4eXZ2ZU0?oc=5)
 
-## 6. 对外外交：国际交往与双多边合作（1 条）
+## 6. 对外外交：国际交往与双多边合作（4 条）
 
-1. **欧盟称印尼-欧盟CEPA为最雄心勃勃的贸易协议**
-   - 欧盟称印尼-欧盟CEPA为最雄心勃勃的贸易协议，双方正制定实施步骤。
-   - 来源：kalderanews（12-08 00:00） | 情绪：偏多 | 主体：印尼 / 欧盟 / I-EU CEPA | [原文](https://www.kalderanews.com/2026/12/eu-calls-i-eu-cepa-indonesias-most-ambitious-deal-as-rollout-begins/)
+1. **普拉博沃总统宣布电动汽车电池工厂投产**
+   - 印尼总统普拉博沃宣布在西爪哇省卡拉万格投产电动汽车电池工厂，法国总统马克龙宣布新建8座核电站。
+   - 来源：CNBC Indonesia 政经（12-09 19:41） | 情绪：偏多 | 主体：普拉博沃 / 电动汽车电池工厂 / 法国总统马克龙 | [原文](https://www.cnbcindonesia.com/news/20261209182527-8-792614/prabowo-resmikan-pabrik-baterai-ev--8-reaktor-nuklir-baru-prancis)
 
-## 7. 军事：国防建设与防务安全（2 条）
+2. **印尼将通过总统令批准IEU-CEPA**
+   - 印尼计划在2026年底前通过总统令批准与欧盟的全面经济伙伴关系协定（IEU-CEPA）
+   - 来源：安塔拉通讯社（英文）（12-09 17:28） | 情绪：中性 | 主体：IEU-CEPA / 印尼总统 / 印尼外经贸部 | [原文](https://en.antaranews.com/news/448783/ri-to-ratify-ieu-cepa-via-presidential-regulation-by-end-of-2026)
 
-1. **印尼称军事升级不结盟**
-   - 印尼称其军事升级仅用于防御，否认与澳大利亚和巴布亚新几内亚结盟。
-   - 来源：联合早报（12-08 22:03） | 情绪：中性 | 主体：印尼 / 军事升级 / 澳大利亚 | [原文](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQR2d2bll4VGZLYWExTnc5WTlKZzhfSm9SdWdMZDl4SUdMSk1hZExXalY4ODhldy1ES3VXQWE5RFpsOEhkb3RFR1BrU3lSenliZ3VVRlJVNWk1MnYyUV92RVEydVpHM0dBSWNZS0s0OXozU1B6d3d4eWhoREgtQ3Rrc2xLalNOV2FxTkhIX21FWS1FR09INmJPTVY1ZE5mWnZKZmlKc0JLdW9SYXN0WDIwM0NxOVd3c0I2LWpnZDJacEdGd1E?oc=5)
+3. **印尼总统呼吁扩大中印尼电池和镍矿合作**
+   - 印尼总统普拉博沃呼吁印尼和中国扩大合作领域，超越电动汽车电池和镍矿加工项目。
+   - 来源：Jakarta Globe（12-09 02:58） | 情绪：偏多 | 主体：Prabowo Subianto / 印尼 / 中国 | [原文](https://jakartaglobe.id/business/prabowo-seeks-to-expand-indonesiachina-battery-and-nickel-partnership)
 
-2. **沙特阿拉伯高层建筑遭无人机袭击**
-   - 沙特阿拉伯高层建筑Faisaliah遭无人机袭击，造成部分建筑损坏，但无人员伤亡。
-   - 来源：CNBC Indonesia 政经（12-08 06:00） | 情绪：偏空 | 主体：沙特阿拉伯 / 无人机 / Faisaliah | [原文](https://www.cnbcindonesia.com/news/20261207212632-7-791812/penampakan-pencakar-langit-arab-saudi-usai-dihantam-drone-houthi)
+4. **土耳其财长与MSCI讨论市场改革**
+   - 土耳其财长与MSCI讨论了市场改革计划，以期在2027年6月前解决市场冻结问题。
+   - 来源：CNBC Indonesia 市场（12-09 18:05） | 情绪：中性 | 主体：Morgan Stanley Capital International (MSCI) / 土耳其财长 | [原文](https://www.cnbcindonesia.com/market/20261209151736-17-792441/lobi-msci-turki-janji-reformasi-pasar-modal-tuntas-sebelum-juni-2027)
+
+## 7. 军事：国防建设与防务安全（1 条）
+
+1. **印尼军队向洪灾地区派遣1100名士兵**
+   - 印尼伊索坎达马杜军区司令玛赫萨·弗特里亚迪部署1100名士兵和一辆净水车前往洪灾地区提供援助。
+   - 来源：安塔拉通讯社（英文）（12-09 18:54） | 情绪：偏多 | 主体：玛赫萨·弗特里亚迪 / 印尼伊索坎达马杜军区 | [原文](https://en.antaranews.com/news/448811/indonesian-army-deploys-1100-troops-to-flood-hit-bener-meriah)
