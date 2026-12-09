@@ -1,15 +1,20 @@
 {
   "country": "mm",
   "country_zh": "缅甸",
-  "level": "ok",
-  "level_label": "✅ 运行正常",
-  "message": "全部信源与功能正常",
-  "checked_at": "2026-12-09T20:19:07+08:00",
+  "level": "degraded",
+  "level_label": "⚠️ 部分异常",
+  "message": "1 个信源抓取失败（稀土、边贸与能源通道（Bing））；今日暂无符合条件的新增事件",
+  "checked_at": "2026-12-10T01:53:31+08:00",
   "sources_total": 15,
-  "sources_failed": [],
+  "sources_failed": [
+    {
+      "name": "稀土、边贸与能源通道（Bing）",
+      "error": "ParseError: not well-formed (invalid token): line 1, column 41"
+    }
+  ],
   "sources_empty": [],
-  "curated_count": 11,
+  "curated_count": 0,
   "ai_enabled": true,
-  "ai_processed_this_run": 32,
+  "ai_processed_this_run": 15,
   "fx_ok": true
 }

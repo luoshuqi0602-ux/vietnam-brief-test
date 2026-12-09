@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T20:19:52.985076+08:00",
+  "generated_at": "2026-12-10T01:54:36.355894+08:00",
   "country": {
     "code": "bn",
     "flag": "🇧🇳",
@@ -37,7 +37,7 @@
       "id": "gnews_zh_finance",
       "name": "中文文莱政经快讯",
       "lang": "zh",
-      "count": 0,
+      "count": 3,
       "error": null
     },
     {
@@ -93,416 +93,75 @@
       "id": "bing_policy",
       "name": "监管、财政与伊斯兰金融（Bing）",
       "lang": "en",
-      "count": 7,
+      "count": 5,
       "error": null
     },
     {
       "id": "bing_politics",
       "name": "苏丹治理与政策改革（Bing）",
       "lang": "en",
-      "count": 12,
-      "error": null
+      "count": 0,
+      "error": "ParseError: not well-formed (invalid token): line 1, column 41"
     },
     {
       "id": "bing_credit",
       "name": "银行与龙头企业信用（Bing）",
       "lang": "en",
-      "count": 3,
-      "error": null
+      "count": 0,
+      "error": "ParseError: not well-formed (invalid token): line 1, column 41"
     }
   ],
   "fx": {
-    "snap_date": "2026-12-09",
+    "snap_date": "2026-12-10",
     "as_of": "2026-12-09 00:02 UTC",
     "source": "OpenER",
     "currency": "BND",
     "items": [
       {
-        "snap_date": "2026-12-09",
+        "snap_date": "2026-12-10",
         "source": "OpenER",
         "as_of": "2026-12-09 00:02 UTC",
         "code": "USD",
         "buy": 1.293138,
         "transfer": 1.293138,
         "sell": 1.293138,
-        "chg_pct": 0.014695099880266837
+        "chg_pct": 0.0
       },
       {
-        "snap_date": "2026-12-09",
+        "snap_date": "2026-12-10",
         "source": "OpenER",
         "as_of": "2026-12-09 00:02 UTC",
         "code": "CNY",
         "buy": 0.193441,
         "transfer": 0.193441,
         "sell": 0.193441,
-        "chg_pct": -0.06354487404683308
+        "chg_pct": 0.0
       },
       {
-        "snap_date": "2026-12-09",
+        "snap_date": "2026-12-10",
         "source": "OpenER",
         "as_of": "2026-12-09 00:02 UTC",
         "code": "EUR",
         "buy": 1.404539,
         "transfer": 1.404539,
         "sell": 1.404539,
-        "chg_pct": -0.027545934803677577
+        "chg_pct": 0.0
       },
       {
-        "snap_date": "2026-12-09",
+        "snap_date": "2026-12-10",
         "source": "OpenER",
         "as_of": "2026-12-09 00:02 UTC",
         "code": "JPY",
         "buy": 0.008049,
         "transfer": 0.008049,
         "sell": 0.008049,
-        "chg_pct": -0.17363264293687364
+        "chg_pct": 0.0
       }
     ]
   },
-  "curated_count": 6,
+  "curated_count": 0,
   "high_shocks": 0,
-  "archive_count": 63,
+  "archive_count": 65,
   "pdf": "briefing_latest.pdf",
-  "articles": [
-    {
-      "id": "81d2e20e1c9e8779",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVGdHQlhSbVlJQVVFdDNGOExlWTZDN3lnWmJ5Y21YZ0xJSlNBYUdQM0xEUHRHTDdVaDZXUDRFdmtadjJ2VlN0VUwzaGRWeWRPYlZLNHpLZC1jaElpMi1vTDRtall4M0lja1BnOFh5cmhhX2pmS2NZd1IzYktWQS1YZTZZbGNwQQ?oc=5",
-      "source_id": "gnews_en_country_7dim",
-      "source_name": "Wisevoter",
-      "lang": "en",
-      "raw_title": "Brunei Foreign Minister Holds Energy Talks With UAE Officials in Abu Dhabi",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-09T03:06:00+00:00",
-      "fetched_at": "2026-12-09T12:17:46.682985+00:00",
-      "category_hint": "mixed",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "diplomacy",
-      "title": "文莱外交部长与阿联酋官员在阿布扎比讨论能源合作",
-      "summary": "文莱外交部长阿卜杜勒·马特恩与阿联酋工业和先进技术部长在阿布扎比会面，讨论了能源合作事宜。",
-      "importance": 4,
-      "tags_json": "[\"文莱\", \"阿联酋\"]",
-      "shock_level": "medium",
-      "sentiment": "positive",
-      "sentiment_score": 0.4,
-      "policy_flag": true,
-      "entities_json": "[\"文莱\", \"阿联酋\", \"阿卜杜勒·马特恩\"]",
-      "first_shown_date": null,
-      "body_text": "",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "文莱",
-        "阿联酋"
-      ],
-      "entities": [
-        "文莱",
-        "阿联酋",
-        "阿卜杜勒·马特恩"
-      ],
-      "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVGdHQlhSbVlJQVVFdDNGOExlWTZDN3lnWmJ5Y21YZ0xJSlNBYUdQM0xEUHRHTDdVaDZXUDRFdmtadjJ2VlN0VUwzaGRWeWRPYlZLNHpLZC1jaElpMi1vTDRtall4M0lja1BnOFh5cmhhX2pmS2NZd1IzYktWQS1YZTZZbGNwQQ?oc=5",
-      "related_sources": [
-        {
-          "source_name": "Wisevoter",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVGdHQlhSbVlJQVVFdDNGOExlWTZDN3lnWmJ5Y21YZ0xJSlNBYUdQM0xEUHRHTDdVaDZXUDRFdmtadjJ2VlN0VUwzaGRWeWRPYlZLNHpLZC1jaElpMi1vTDRtall4M0lja1BnOFh5cmhhX2pmS2NZd1IzYktWQS1YZTZZbGNwQQ?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "81d2e20e1c9e8779"
-      ],
-      "local_image": ""
-    },
-    {
-      "id": "b1033cfcd5b63bb2",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxON25BcDh3VW5YQnVRcWk4VXladndGN3RqMUFhT1VlWk84bWV2ODZOZ0p5VUpjek14SXVEck9kZFZzXzhmQVNoeDR4dWdMLW1uMlN5eHEwRDg2dUU5alpCMk1UNzJpa1JKZG8wQzJDOExZM3BmTU1ZN1c4T3hvRDV1MA?oc=5",
-      "source_id": "gnews_en_local",
-      "source_name": "Borneo Bulletin",
-      "lang": "en",
-      "raw_title": "Brunei discusses energy cooperation with UAE",
-      "raw_summary": "",
-      "image_url": "https://www.bing.com/th?id=ONUT.SFBIC8wPDbmILH7UkvmngQ&pid=News&w=800&h=450&c=14",
-      "published_at": "2026-12-09T02:51:25+00:00",
-      "fetched_at": "2026-12-09T12:17:46.682985+00:00",
-      "category_hint": "mixed",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "文莱与阿联酋在能源合作方面进行讨论",
-      "summary": "文莱与阿联酋在能源合作方面进行了讨论，包括太阳能和风能以及废物管理。",
-      "importance": 4,
-      "tags_json": "[\"文莱\", \"阿联酋\"]",
-      "shock_level": "medium",
-      "sentiment": "positive",
-      "sentiment_score": 0.4,
-      "policy_flag": true,
-      "entities_json": "[\"文莱\", \"阿联酋\", \"太阳能\"]",
-      "first_shown_date": null,
-      "body_text": "BANDAR SERI BEGAWAN: Foreign Affairs Minister Prince ‘Abdul Mateen held talks with United Arab Emirates (UAE) officials on energy cooperation and strengthening bilateral ties during his visit to Abu Dhabi.\n\nDuring a meeting with UAE Minister of Industry and Advanced Technology Dr Sultan Ahmed Al Jaber at the Abu Dhabi National Oil Company (ADNOC) headquarters on Tuesday (Dec 8), both sides reaffirmed the importance of energy cooperation and agreed to explore potential collaboration in solar and wind energy, as well as waste management.\n\nIn the afternoon, the Prince paid a courtesy call on UAE President and Ruler of Abu Dhabi Sheikh Mohamed Zayed Al Nahyan at Al Shati Palace.\n\nBoth sides reaffirmed the longstanding brotherly relations between the royal families and peoples of Brunei Darussalam and the UAE, while welcoming further opportunities to deepen cooperation in areas of strategic interest.\n\nThe Prince later attended a dinner hosted by UAE Deputy Prime Minister and Minister of Foreign Affairs Sheikh Abdullah Zayed Al Nahyan at Talea by Antonio Guida Restaurant in Abu Dhabi.\n\nDuring the dinner, both sides discussed bilateral relations and exchanged views on regional and international issues of mutual concern.\n\nThe Prince is visiting the UAE from Dec 6 to 9.\n\nBrunei Darussalam and the UAE established diplomatic relations on May 28, 1992, and will mark the 35th anniversary of ties in 2027. – Borneo Bulletin/ANN\n\nNote : API is calculated based on 24hr running average of the most dominant parameter.\n\nSource: Department of Environment, Malaysia",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/09/brunei039s-prince-mateen-discusses-energy-cooperation-with-uae",
-      "body_zh": "斯里巴加湾市：在访问阿联酋阿布扎比期间，外交与贸易部长王子‘阿卜杜·马特恩与阿联酋官员就能源合作及加强双边关系进行了会谈。\n\n周二（12月8日），双方在阿布扎比国家石油公司（ADNOC）总部与阿联酋工业与先进技术部长苏丹·艾哈迈德·阿勒贾比举行会面，双方重申了能源合作的重要性，并同意探索在太阳能和风能以及废物管理方面的潜在合作。\n\n下午，王子访问了阿布扎比酋长国总统兼阿布扎比统治者谢赫·穆罕默德·扎耶德·阿勒纳哈扬在阿什蒂宫，并向其进行了礼节性拜访。\n\n双方重申了文莱达鲁萨兰国和阿联酋王室和人民之间长期的兄弟般关系，并欢迎在战略利益领域进一步深化合作的机会。\n\n王子随后出席了阿联酋副总统兼外交与国际合作部长谢赫·阿卜杜拉·扎耶德·阿勒纳哈扬在阿布扎比安东尼奥·古迪拉餐厅的塔莱亚餐厅举办的晚宴。\n\n在晚宴上，双方讨论了双边关系，并就共同关心的地区和国际问题交换了意见。\n\n王子将于12月6日至9日访问阿联酋。\n\n文莱达鲁萨兰与阿联酋于1992年5月28日建立外交关系，并将于2027年庆祝建交35周年。——《borneo bulletin/ann》\n\n注：API是基于最主导参数24小时运行平均值计算的。\n\n来源：马来西亚环境部",
-      "tags": [
-        "文莱",
-        "阿联酋"
-      ],
-      "entities": [
-        "文莱",
-        "阿联酋",
-        "太阳能"
-      ],
-      "detail_points": [
-        "文莱外交部长与阿联酋官员讨论能源合作与双边关系",
-        "双方同意在太阳能、风能和废物管理领域探索合作机会",
-        "文莱与阿联酋将于2027年迎来建交35周年",
-        "访问时间为12月6日至9日"
-      ],
-      "direct_url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/09/brunei039s-prince-mateen-discusses-energy-cooperation-with-uae",
-      "related_sources": [
-        {
-          "source_name": "Borneo Bulletin",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxON25BcDh3VW5YQnVRcWk4VXladndGN3RqMUFhT1VlWk84bWV2ODZOZ0p5VUpjek14SXVEck9kZFZzXzhmQVNoeDR4dWdMLW1uMlN5eHEwRDg2dUU5alpCMk1UNzJpa1JKZG8wQzJDOExZM3BmTU1ZN1c4T3hvRDV1MA?oc=5"
-        },
-        {
-          "source_name": "thediplomaticinsight",
-          "url": "https://thediplomaticinsight.com/brunei-uae-cooperation-renewable-energy/"
-        }
-      ],
-      "source_count": 2,
-      "merged_ids": [
-        "b1033cfcd5b63bb2",
-        "588c2b0b7c581558"
-      ],
-      "local_image": "images/b1033cfcd5b63bb2.jpg"
-    },
-    {
-      "id": "cf4ebb5859b4769a",
-      "url": "https://wilayah.com.my/brunei-sultan-calls-for-stronger-energy-sector-coordination-operational-safety-and-long-term-business-sustainability/",
-      "source_id": "bing_trade",
-      "source_name": "wilayah.com.my",
-      "lang": "en",
-      "raw_title": "Brunei Sultan Calls for Stronger Energy Sector Coordination, Operational Safety and Long-Term Business Sustainability",
-      "raw_summary": "BANDAR SERI BEGAWAN, Dec 8, 2026 – Sultan Haji Hassanal Bolkiah of Brunei Darussalam has emphasised the importance of stronger corporate coordination, operational safety and long-term business ...",
-      "image_url": "https://www.bing.com/th?id=ONUT.LQk5orKAVH582UMjHwv8Jg&pid=News&w=800&h=450&c=14",
-      "published_at": "2026-12-09T00:06:00+00:00",
-      "fetched_at": "2026-12-09T12:17:46.682985+00:00",
-      "category_hint": "economy",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "文莱苏丹强调能源部门协调与长期业务可持续性",
-      "summary": "文莱苏丹哈桑纳尔·博尔基亚在文莱液化天然气公司和文莱气体运输公司第四季度董事会上强调了能源部门的协调与长期业务可持续性的重要性。",
-      "importance": 4,
-      "tags_json": "[\"文莱\", \"文莱苏丹哈桑纳尔·博尔基亚\"]",
-      "shock_level": "medium",
-      "sentiment": "positive",
-      "sentiment_score": 0.5,
-      "policy_flag": true,
-      "entities_json": "[\"文莱\", \"文莱苏丹哈桑纳尔·博尔基亚\", \"文莱液化天然气公司\"]",
-      "first_shown_date": null,
-      "body_text": "BANDAR SERI BEGAWAN, Dec 8, 2026 – Sultan Haji Hassanal Bolkiah of Brunei Darussalam has emphasised the importance of stronger corporate coordination, operational safety and long-term business sustainability in strengthening the performance of the country’s energy sector amid an evolving global business environment.\n\nThe Sultan delivered the remarks while chairing the 232nd Board of Directors Meeting of Brunei LNG Sendirian Berhad (BLNG) and the 118th Board of Directors Meeting of Brunei Gas Carriers Sendirian Berhad (BGC) for the fourth quarter of 2026.\n\nThe meetings took place at the Prime Minister’s Office building in Bandar Seri Begawan on December 7.\n\nUpon arrival, the Sultan was received by Minister at the Prime Minister’s Office for Energy, Upstream and Downstream, Dato Seri Setia Awang Haji Mohamad Azmi bin Haji Mohd Hanifah, and Minister of Finance II Dato Seri Setia Dr Awang Haji Mohd Amin Liew bin Abdullah, both of whom serve on the boards of BLNG and BGC.\n\nDuring his address, the Sultan acknowledged the achievements of both companies throughout 2026, particularly their efforts to strengthen operational reliability, implement projects and maintain commercial performance.\n\nThe meetings also reviewed the companies’ performance during the year and examined their respective business plans, providing an opportunity to assess corporate priorities and future strategic direction.\n\nThe Sultan stressed that each company must continue safeguarding its commercial viability and strengthening its long-term value through clearly defined strategic objectives and the ability to realise its potential within a constantly changing energy and business environment.\n\nOperational safety was identified as a fundamental consideration in corporate decision-making, particularly when determining business priorities and allocating organisational resources.\n\nThe Sultan emphasised that safety must remain central to these decisions to ensure that operations can continue securely, efficiently and without unnecessary disruption.\n\nHe also highlighted the importance of closer coordination and cooperation between the Brunei Shell Joint Venture companies and Brunei Gas Carriers in improving overall performance and achieving shared objectives.\n\nThe emphasis on collaboration reflects the importance placed on aligning corporate strategies, operational requirements and organisational resources across Brunei’s energy-related enterprises.\n\nThe meetings were attended by key stakeholders, including shareholder directors representing the Government of Brunei Darussalam, Shell plc and Mitsubishi Corporation, alongside members of the leadership teams of BLNG and BGC.\n\nTheir participation brought together government, international corporate and operational leadership perspectives during the review of business performance and strategic planning.\n\nThe Sultan was also scheduled to chair the 421st Board of Directors Meeting of Brunei Shell Petroleum Sendirian Berhad (BSP) and the 199th Board of Directors Meeting of Brunei Shell Marketing Sendirian Berhad (BSM) on December 8.\n\nBoth meetings form part of the fourth-quarter corporate governance schedule for 2026.\n\nThe latest discussions u",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "2026年12月8日，文莱达鲁萨兰苏丹哈桑纳尔·博尔基亚强调了在不断变化的全球商业环境中，加强能源部门表现的重要性，包括增强企业间的协调、运营安全以及长期业务可持续性。\n\n苏丹在主持文莱液化天然气私人有限公司（BLNG）第四季度第232次董事会会议和文莱气体运输私人有限公司（BGC）第四季度第118次董事会会议时发表了上述讲话。\n\n会议于2026年12月7日在斯里巴加湾市总理办公室大楼举行。\n\n苏丹抵达时受到了能源、上游和下游事务部长拿督赛义德阿旺·哈吉·穆罕默德·阿兹米·本·穆罕默德·哈尼法和财政部副部长拿督赛义德阿旺·哈吉·穆罕默德·阿敏·李·阿卜杜拉的迎接，他们两人均担任BLNG和BGC的董事会成员。\n\n在讲话中，苏丹认可了两家公司在2026年取得的成就，特别是他们在增强运营可靠性、实施项目和保持商业表现方面所做的努力。\n\n会议还回顾了两家公司在一年中的表现，并审议了各自的商业计划，为评估企业优先事项和未来战略方向提供了机会。\n\n文莱苏丹强调，每家公司必须继续确保其商业可行性，并通过明确的战略目标来增强其长期价值，同时能够在不断变化的能源和商业环境中实现其潜力。”，“运营安全被确定为公司决策中的基本考虑因素，尤其是在确定业务优先级和分配组织资源时。”，“文莱苏丹强调，安全必须始终是这些决策的核心，以确保运营能够安全、高效地进行，且不会出现不必要的中断。”，“他还强调了Brunei Shell合资企业公司和Brunei Gas Carriers之间更紧密的协调与合作的重要性，以提高整体表现并实现共同目标。”，“强调合作反映了对在文莱能源相关企业中对齐公司战略、运营需求和组织资源的重要性。”，“会议由包括代表文莱达鲁萨兰政府、壳牌公司和三菱公司的股东董事，以及BLNG和BGC领导团队成员在内的关键利益相关方参加。”]}\n游戏代币可以用于购买游戏内的物品或服务，也可以在游戏内外进行交易。请将这句话翻译成英文。 {",
-      "tags": [
-        "文莱",
-        "文莱苏丹哈桑纳尔·博尔基亚"
-      ],
-      "entities": [
-        "文莱",
-        "文莱苏丹哈桑纳尔·博尔基亚",
-        "文莱液化天然气公司"
-      ],
-      "detail_points": [
-        "文莱苏丹强调能源部门的协调与长期业务可持续性",
-        "会议涉及Brunei LNG和Brunei Gas Carriers的第四季度业绩",
-        "安全被视为企业决策中的关键因素",
-        "各公司需通过明确的战略目标来保障其商业可行性和长期价值"
-      ],
-      "direct_url": "https://wilayah.com.my/brunei-sultan-calls-for-stronger-energy-sector-coordination-operational-safety-and-long-term-business-sustainability/",
-      "related_sources": [
-        {
-          "source_name": "wilayah.com.my",
-          "url": "https://wilayah.com.my/brunei-sultan-calls-for-stronger-energy-sector-coordination-operational-safety-and-long-term-business-sustainability/"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "cf4ebb5859b4769a"
-      ],
-      "local_image": "images/cf4ebb5859b4769a.jpg"
-    },
-    {
-      "id": "0dc36dd161c0ed22",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMzg5Q0tZNE9KUnZnQnVYd1NFUk5jUEE5MmlSMWdXTGJFUlpFS2tRS2ZlMFZEN2lvZ1UwcjFCRUxVUTA1MGpfLW1XbFoxalExN1Q4MlJjNGZiSDAyZmdlbHB0RGVMT1NRMjVEZGdlN0owQ3g5bGdWczdFRktpRG1wWEVzcG9RYW5KcW5SZmU1VUthcXJ5QWpPQ3MyUHM?oc=5",
-      "source_id": "gnews_en_local",
-      "source_name": "Borneo Bulletin",
-      "lang": "en",
-      "raw_title": "Brunei-India ties special, says outgoing envoy",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-08T22:00:32+00:00",
-      "fetched_at": "2026-12-09T12:17:46.682985+00:00",
-      "category_hint": "mixed",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "diplomacy",
-      "title": "文莱与印度关系特殊",
-      "summary": "文莱前大使表示文莱与印度关系特殊。",
-      "importance": 4,
-      "tags_json": "[\"文莱\", \"印度\"]",
-      "shock_level": "medium",
-      "sentiment": "positive",
-      "sentiment_score": 0.5,
-      "policy_flag": true,
-      "entities_json": "[\"文莱\", \"印度\", \"文莱前大使\"]",
-      "first_shown_date": null,
-      "body_text": "",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "文莱",
-        "印度"
-      ],
-      "entities": [
-        "文莱",
-        "印度",
-        "文莱前大使"
-      ],
-      "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMzg5Q0tZNE9KUnZnQnVYd1NFUk5jUEE5MmlSMWdXTGJFUlpFS2tRS2ZlMFZEN2lvZ1UwcjFCRUxVUTA1MGpfLW1XbFoxalExN1Q4MlJjNGZiSDAyZmdlbHB0RGVMT1NRMjVEZGdlN0owQ3g5bGdWczdFRktpRG1wWEVzcG9RYW5KcW5SZmU1VUthcXJ5QWpPQ3MyUHM?oc=5",
-      "related_sources": [
-        {
-          "source_name": "Borneo Bulletin",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMzg5Q0tZNE9KUnZnQnVYd1NFUk5jUEE5MmlSMWdXTGJFUlpFS2tRS2ZlMFZEN2lvZ1UwcjFCRUxVUTA1MGpfLW1XbFoxalExN1Q4MlJjNGZiSDAyZmdlbHB0RGVMT1NRMjVEZGdlN0owQ3g5bGdWczdFRktpRG1wWEVzcG9RYW5KcW5SZmU1VUthcXJ5QWpPQ3MyUHM?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "0dc36dd161c0ed22"
-      ],
-      "local_image": ""
-    },
-    {
-      "id": "9fd0a2194e9be13e",
-      "url": "https://www.korea.net/Government/Briefing-Room/Press-Releases/view?articleId=2020298&type=N&insttCode=A260104",
-      "source_id": "bing_policy",
-      "source_name": "Korea.net",
-      "lang": "en",
-      "raw_title": "5th ROK-Brunei Darussalam Policy Consultation (July 1)",
-      "raw_summary": "[Related National Policy Task] No. 120: Emerging as a G7+ Diplomatic Power through Contributions and Active Engagement in the International Community ...",
-      "image_url": "",
-      "published_at": "2026-12-08T16:01:00+00:00",
-      "fetched_at": "2026-12-09T12:17:46.682985+00:00",
-      "category_hint": "politics",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "diplomacy",
-      "title": "文莱与韩国政策咨询",
-      "summary": "文莱与韩国进行第五次政策咨询，讨论成为G7+外交大国的策略。",
-      "importance": 4,
-      "tags_json": "[\"文莱\", \"韩国\"]",
-      "shock_level": "medium",
-      "sentiment": "positive",
-      "sentiment_score": 0.6,
-      "policy_flag": true,
-      "entities_json": "[\"文莱\", \"韩国\", \"G7+\"]",
-      "first_shown_date": null,
-      "body_text": "[Related National Policy Task] No. 120: Emerging as a G7+ Diplomatic Power through Contributions and Active Engagement in the International Community ...",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "[相关国家政策任务] 第120项：通过在国际社会中的贡献和积极参与成为G7+外交力量...",
-      "tags": [
-        "文莱",
-        "韩国"
-      ],
-      "entities": [
-        "文莱",
-        "韩国",
-        "G7+"
-      ],
-      "detail_points": [
-        "文莱参与国际事务并寻求成为G7+外交力量",
-        "相关政策任务编号为120",
-        "内容涉及文莱在国际社区中的贡献和积极参与"
-      ],
-      "direct_url": "https://www.korea.net/Government/Briefing-Room/Press-Releases/view?articleId=2020298&type=N&insttCode=A260104",
-      "related_sources": [
-        {
-          "source_name": "Korea.net",
-          "url": "https://www.korea.net/Government/Briefing-Room/Press-Releases/view?articleId=2020298&type=N&insttCode=A260104"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "9fd0a2194e9be13e"
-      ],
-      "local_image": ""
-    },
-    {
-      "id": "d43db3b114334951",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU2pCZHdrUFZQeFN0V3ZvN0pIck5nRWY3dkZSb1dKUk5vLXFXUk1LcENFTmRJd1BCOEtQNWh0WmVzbWlFcU9heFV4ZmJOcVRCcFdmN0RjbzJfTEZlMVBLaVVyWmpFMDZoRFJ5eEVQYU1hYmRKVVNJYV9HbWp0UWJ4NHdnMXJUaVRwUGI5N09QeVBuNFdtZmhZTy1wZjhjQQ?oc=5",
-      "source_id": "gnews_en_local",
-      "source_name": "Borneo Bulletin",
-      "lang": "en",
-      "raw_title": "BruneiID benefits to reach well beyond government and its services",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-08T20:02:29+00:00",
-      "fetched_at": "2026-12-08T21:54:30.648280+00:00",
-      "category_hint": "mixed",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "文莱ID计划惠及范围扩大",
-      "summary": "文莱ID计划将惠及政府及其服务领域以外的更多方面。",
-      "importance": 4,
-      "tags_json": "[\"文莱ID计划\"]",
-      "shock_level": "low",
-      "sentiment": "positive",
-      "sentiment_score": 0.5,
-      "policy_flag": true,
-      "entities_json": "[\"文莱ID计划\"]",
-      "first_shown_date": "2026-12-09",
-      "body_text": "",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "文莱ID计划"
-      ],
-      "entities": [
-        "文莱ID计划"
-      ],
-      "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU2pCZHdrUFZQeFN0V3ZvN0pIck5nRWY3dkZSb1dKUk5vLXFXUk1LcENFTmRJd1BCOEtQNWh0WmVzbWlFcU9heFV4ZmJOcVRCcFdmN0RjbzJfTEZlMVBLaVVyWmpFMDZoRFJ5eEVQYU1hYmRKVVNJYV9HbWp0UWJ4NHdnMXJUaVRwUGI5N09QeVBuNFdtZmhZTy1wZjhjQQ?oc=5",
-      "related_sources": [
-        {
-          "source_name": "Borneo Bulletin",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU2pCZHdrUFZQeFN0V3ZvN0pIck5nRWY3dkZSb1dKUk5vLXFXUk1LcENFTmRJd1BCOEtQNWh0WmVzbWlFcU9heFV4ZmJOcVRCcFdmN0RjbzJfTEZlMVBLaVVyWmpFMDZoRFJ5eEVQYU1hYmRKVVNJYV9HbWp0UWJ4NHdnMXJUaVRwUGI5N09QeVBuNFdtZmhZTy1wZjhjQQ?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "d43db3b114334951"
-      ],
-      "local_image": ""
-    }
-  ]
+  "articles": []
 }
