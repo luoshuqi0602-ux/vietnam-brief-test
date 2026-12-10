@@ -1,110 +1,106 @@
-# 菲律宾国别动态每日简报 (2026-12-10)
-> 更新时间：2026-12-10 23:14 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 1 条）
+# 菲律宾国别动态每日简报 (2026-12-11)
+> 更新时间：2026-12-11 03:37 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 0 条）
 
-## 1. 政治：党政会议、政策、法治与治理（5 条）
+## 1. 政治：党政会议、政策、法治与治理（3 条）
 
-1. **菲律宾马科斯与杜特尔特家族关键对决** [高冲击候选]
-   - 菲律宾总统马科斯和前总统杜特尔特家族迎来关键对决。
-   - 来源：凤凰网（12-10 00:03） | 情绪：中性 | 主体：费迪南德·马科斯 / 莎拉·杜特尔特 | [原文](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5OZlpHbzBWYzdzZmMwSzNadVM1WVNSZkxpeFVHeHNocnJIUmV6SHE0VUExS3lZR2JiY3lkSGt6bXFrTk9vOXEtT0cxdkc?oc=5)
+1. **莎拉弹劾前夜传兵变，前总参喊话军队行动**
+   - 莎拉弹劾前夜，前总参长发出警告，称军队将采取行动。
+   - 来源：手机网易网（12-11 01:23） | 情绪：偏空 | 主体：莎拉·杜特尔特 / 前总参长 | [原文](https://news.google.com/rss/articles/CBMigwFBVV95cUxPemk1WXczcGlkTGpONXppRUZ2alpRbGd4SEZFaVNUSUJsRzdwZjRjcmZ2bjFMaExZYUZTbFA5SnpqemQzMV9Fd0pQZ2VRbWZFMDh1a3J2MlZRbGhPYTl1RDVKeEM3MjUtaGxfdHVxNzVHRUZKY19VdWppbnpKTXV2RzIwYw?oc=5)
 
-2. **马科斯政府将尊重参院对杜特尔特副总统弹劾案的裁决**
-   - 马科斯政府表示将让参院决定杜特尔特副总统的弹劾案。
-   - 来源：BusinessWorld PH（12-10 20:47） | 情绪：中性 | 主体：Sara Duterte-Carpio | [原文](https://bworldonline.com/the-nation/2026/12/10/800217/palace-defers-to-senate-on-duterte-ouster-vote/)
+2. **杜特尔特 ICC 诉讼再添证人**
+   - 菲律宾记者Vincent Go成为杜特尔特 ICC 诉讼的第五位证人，ICC 检察官称其为今年最后一位证人。
+   - 来源：Facebook（12-11 00:45） | 情绪：中性 | 主体：Rodrigo Duterte / ICC / Vincent Go | [原文](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNaFRIbkt0SVAzUHZLd2ZDZURhUk5PcmRTejBsZEVLdEU0VlNNLW51THRFS0xTNXFLdThRbTlFZkJfaUxGM1h2YWQ3eHVRM284c0lsamdHbV9YRFJrdC1leEE3MklkeTkyMks0RW5zbUwxU2cxMlBpMUdZWEg3SWR5YUtONE8zVEVaaEV3UE1pYzNIT0ZKZjVIeTBudWRkS1lnQUZLcmpFdDhBNE9zU19MVEctajFEZDYxZjFSeE83YVJyQ1o0NnZKNUV3YVZPMnZmbHhZVEl0cUNGQkxv?oc=5)
 
-3. **菲律宾大使批评政府腐败**
-   - 前菲律宾驻美国大使Jose Cuisia Jr.批评政府腐败达到前所未有的水平，影响外国直接投资和投资者信心。
-   - 来源：Rappler Business（12-10 14:51） | 情绪：偏空 | 主体：菲律宾 / Jose Cuisia Jr. / SEC | [原文](https://www.rappler.com/newsbreak/inside-track/philippine-stock-market-reforms-unprecedented-government-corruption/)
+3. **菲律宾副总统萨拉上诉被驳回**
+   - 菲律宾副总统萨拉的上诉被无情驳回，杜特尔特家族面临更大压力。
+   - 来源：Sohu（12-11 00:22） | 情绪：偏空 | 主体：Sara Duterte / Rodrigo Duterte | [原文](https://news.google.com/rss/articles/CBMijAFBVV95cUxNNzdtNGlBQ3RndGU2VUtZZFljRG95Zk1RdkthOGpBQUNBVldUMU9CQ3gzenJ1bjgyajdwMVI5akpFOVhSUmFxemtGbEUwbDhwUGI0QWNIWGl0XzJQaHVpeTRvYnExQUtzQ0YtdFBPcmZkeTZUOTIwZGJsMWlDbDVkdlZ0d0xweTJDa0psdw?oc=5)
 
-4. **菲律宾移民局确认Legarda和Leviste仍逃亡海外**
-   - 菲律宾移民局表示，Legarda和Leviste因涉嫌贪污和掠夺35.8亿比索的太阳能合同而被法院发出逮捕令，目前仍逃亡海外。
-   - 来源：tradersunion（12-10 12:57） | 情绪：偏空 | 主体：菲律宾 / Legarda / Leviste | [原文](https://tradersunion.com/news/regulators/show/4647372-philippines-legarda-leviste-abroad-arrest-orders/)
+## 2. 经济：发展、产业、财税、金融与贸易（18 条）
 
-5. **菲律宾弹劾决战莎拉盟友被迫道歉**
-   - 12月10日，菲律宾弹劾决战中，莎拉的铁杆盟友被迫道歉，局势紧张。
-   - 来源：Sohu（12-10 03:05） | 情绪：偏空 | 主体：莎拉·杜特尔特 / 弹劾 | [原文](https://news.google.com/rss/articles/CBMijAFBVV95cUxQTVFUSEJ4YlBYUXlHREdtdXhuSFk1cmFLZ3VKR0VTLTBoWTJWTk5KcU8wRlotWm5ZakdvblFpUnVWWnJFRElWZy1MNG1jaFBvOVdmdXpTd3ZpLVBaZjRtVzQzS0l2U01PLUI1aW8xV1hCLVZpQ1YySmVuYV9WcFZxTExMRVBVbzZTd2psRA?oc=5)
+1. **菲律宾获得日本国际协力机构389.5亿比索贷款**
+   - 菲律宾获得日本国际协力机构389.5亿比索贷款，用于支持全民健康和减贫项目。
+   - 来源：Inquirer Business（12-11 10:28） | 情绪：偏多 | 主体：Department of Finance (DOF) / Japan International Cooperation Agency (Jica) | [原文](https://business.inquirer.net/625798/dof-gets-p-38-95-b-jica-loans-for-health-anitipoverty-programs)
 
-## 2. 经济：发展、产业、财税、金融与贸易（12 条）
+2. **欧盟企业对菲律宾贸易和投资信心减弱**
+   - 2026年欧盟企业对菲律宾贸易和投资信心减弱，因贸易壁垒影响预期收益。
+   - 来源：Inquirer Business（12-11 10:26） | 情绪：偏空 | 主体：European Chamber of Commerce of the Philippines (ECCP) / European Union (EU) | [原文](https://business.inquirer.net/625789/eu-firms-growing-less-bullish-on-ph)
 
-1. **菲律宾FDI流入量创十年新高**
-   - 菲律宾FDI流入量创十年新高，具体细节与最新进展请查阅原文报道。
-   - 来源：BusinessWorld PH（12-10 21:08） | 情绪：偏多 | 主体：FDI / 菲律宾央行 | [原文](https://bworldonline.com/top-stories/2026/12/10/800192/fdi-inflows-surge-year-on-year-but-slip-to-3-month-low/)
+3. **SM集团预计2027年面临挑战**
+   - SM集团预计2027年因通胀加剧和比索贬值面临挑战，但省城购物中心仍为增长动力。
+   - 来源：Inquirer Business（12-11 10:24） | 情绪：偏空 | 主体：SM Investments Corp. / Inflation / Peso | [原文](https://business.inquirer.net/625799/sm-group-sees-tough-2027-as-inflation-rises-peso-weakens)
 
-2. **菲比索兑美元可能在2027年底达到62比索**
-   - Oxford Economics预测2027年底菲比索兑美元可能达到62比索，受当前账户赤字、外资疲软及潜在的新石油冲击影响。
-   - 来源：BusinessWorld PH（12-10 21:08） | 情绪：偏空 | 主体：菲比索 / Oxford Economics | [原文](https://bworldonline.com/top-stories/2026/12/10/800191/peso-may-trade-at-p62-vs-dollar-by-end-2027-think-thank/)
+4. **维斯塔地产未能按时支付31.7亿比索债券**
+   - 维斯塔地产未能按时支付相关亿比索债券，预计将在相关月相关日前与债券持有人达成协议。
+   - 来源：Inquirer Business（12-11 10:22） | 情绪：偏空 | 主体：Vista Land & Lifescapes Inc. / Philippine Rating Services Corp. | [原文](https://business.inquirer.net/625797/vista-land-misses-p3-17-b-bond-payment)
 
-3. **参议院批准与日本的双重征税条约**
-   - 参议院周四通过了与日本修订的双重征税条约，预计这将促进马尼拉和东京之间的投资和经济交流。
-   - 来源：BusinessWorld PH（12-10 21:05） | 情绪：偏多 | 主体：双重征税条约 / 参议院 / 日本 | [原文](https://bworldonline.com/economy/2026/12/10/800203/senate-set-to-ratify-japan-double-taxation-treaty/)
+5. **Meralco子公司在电力供应拍卖中领先**
+   - Meralco PowerGen Corp.在母公司基线容量拍卖中成为顶级竞标者，计划开发1200兆瓦燃煤电厂。
+   - 来源：Inquirer Business（12-11 10:14） | 情绪：偏多 | 主体：Meralco PowerGen Corp. | [原文](https://business.inquirer.net/625793/meralco-subsidiary-primed-to-win-in-power-supply-auction)
 
-4. **菲律宾寻求10亿美元从亚投行融资UPLIFT计划**
-   - 菲律宾财政部表示，亚投行的经济韧性与财政稳定计划可帮助资助政府的UPLIFT计划。
-   - 来源：BusinessWorld PH（12-10 21:03） | 情绪：偏多 | 主体：Department of Finance (DoF) / Asian Infrastructure Investment Bank (AIIB) / UPLIFT program | [原文](https://bworldonline.com/economy/2026/12/10/800201/phl-seeking-1b-from-aiib-to-fund-uplift/)
+6. **菲律宾镍业向联合国可持续发展贡献12.2亿比索**
+   - 菲律宾镍业协会表示，该行业向联合国可持续发展项目贡献了12.2亿比索，占其对经济、社会和环境贡献的一小部分。
+   - 来源：Inquirer Business（12-11 09:44） | 情绪：偏多 | 主体：菲律宾镍业协会 | [原文](https://business.inquirer.net/625771/ph-nickel-sector-puts-p1-22b-toward-un-goals)
 
-5. **菲律宾9月FDI净流入5.17亿美元**
-   - 菲律宾9月FDI净流入创10年新高，但谨慎情绪使流入量降至三个月低点。
-   - 来源：BusinessWorld PH（12-10 21:00） | 情绪：偏多 | 主体：Philippine FDI | [原文](https://bworldonline.com/infographics/2026/12/10/800023/philippine-fdi-net-inflows-hit-517m-in-september/)
+7. **菲律宾农业贸易赤字创历史新高**
+   - 菲律宾农业贸易赤字在10月达到最高水平，主要是由于国内农业部门囤积农产品以防止价格进一步上涨。
+   - 来源：Inquirer Business（12-11 09:42） | 情绪：中性 | 主体：菲律宾统计局 | [原文](https://business.inquirer.net/625769/farm-imports-surge-trade-deficit-peaks-ahead-of-el-nino)
 
-6. **菲律宾去年遭遇诈骗人数及损失**
-   - 菲律宾去年遭遇诈骗的人数达到84%，损失金额达1218亿比索。
-   - 来源：GMA News Money（12-10 18:24） | 情绪：偏空 | 主体：菲律宾 / 诈骗 | [原文](https://www.gmanetwork.com/news/money/economy/1012236/84-of-pinoys-encountered-a-scam-in-last-12-months-p121-billion-losses-report/story/)
+8. **菲律宾经济区管理局计划开发更多政府所有生态区**
+   - 菲律宾经济区管理局计划启动五个政府主导的生态区开发项目，以增加政府拥有的生态区数量。
+   - 来源：Inquirer Business（12-11 09:40） | 情绪：偏多 | 主体：菲律宾经济区管理局 | [原文](https://business.inquirer.net/625767/peza-chief-wants-more-govt-owned-ecozones)
 
-7. **菲律宾股市因美联储加息下跌**
-   - 菲律宾股市因美联储加息而下跌，PSEi指数收盘下跌0.28%。
-   - 来源：GMA News Money（12-10 16:44） | 情绪：偏空 | 主体：PSEi | [原文](https://www.gmanetwork.com/news/money/companies/1012231/ph-shares-decline-on-fed-rate-hike/story/)
+9. **IBM：2027年东南亚企业AI投资将面临挑战**
+   - IBM预测，2027年东南亚企业在人工智能领域的投资可能会面临挑战，因为许多项目尚未达到预期效果，而技术成本预计会上升。
+   - 来源：Inquirer Business（12-11 09:36） | 情绪：偏空 | 主体：IBM | [原文](https://business.inquirer.net/625764/ibm-rising-ai-costs-to-test-asean-firms-in-2027)
 
-8. **菲律宾2026年可能增加600万吨大米进口**
-   - 菲律宾农业部预计2026年大米进口量可能增加至600万吨，因受El Niño影响。
-   - 来源：GMA News Money（12-10 11:31） | 情绪：中性 | 主体：菲律宾农业部 / 大米进口 / El Niño | [原文](https://www.gmanetwork.com/news/money/economy/1012202/ph-rice-imports-may-rise-to-6-million-mt-in-2026-amid-el-ni-o-da/story/)
+10. **SMPC 请求法院阻止Semirara煤炭拍卖**
+   - SMPC向菲律宾上诉法院申请阻止政府拍卖Semirara岛的煤炭开采权，称新规则违反现有法律。
+   - 来源：GMA News Money（12-11 00:32） | 情绪：中性 | 主体：SMPC / Semirara Mining and Power Corporation / Court of Appeals | [原文](https://www.gmanetwork.com/news/money/companies/1012279/smpc-seeks-ca-halt-on-semirara-coal-bidding/story/)
 
-9. **菲律宾证交会主席预计2027年有3至5家公司上市**
-   - 菲律宾证交会主席预计2027年将有3至5家公司进行首次公开募股。
-   - 来源：Rappler Business（12-10 10:41） | 情绪：偏多 | 主体：菲律宾证交会 / 菲律宾股市交易所 / Ayala Land | [原文](https://www.rappler.com/business/sec-ipo-pipeline-2027-ayala-land-delisting/)
+11. **菲律宾比索2027年或趋于稳定**
+   - Oxford Economics预计菲律宾比索在2027年将趋于稳定，因本地利率上升可能提升国内资产吸引力。
+   - 来源：Inquirer Business（12-11 00:11） | 情绪：中性 | 主体：Oxford Economics / 菲律宾比索 | [原文](https://business.inquirer.net/625725/peso-to-steady-in-27-but-stay-weak-oxford-economics)
 
-10. **菲律宾2026年前三季度外资流入下降10.3%**
-   - 菲律宾央行数据显示，2026年1月至9月外资直接投资净流入同比下降10.3%，降至54亿美元。
-   - 来源：GMA News Money（12-10 10:14） | 情绪：偏空 | 主体：Bangko Sentral ng Pilipinas (BSP) / FDI | [原文](https://www.gmanetwork.com/news/money/economy/1012195/ph-foreign-investment-inflows-down-10-3-in-jan-sept-2026-bsp-data/story/)
+12. **菲律宾财政部长峰会讨论增长与韧性**
+   - 菲律宾将召开财政部长峰会，讨论经济增长和韧性问题。
+   - 来源：The Manila Times（12-11 00:02） | 情绪：偏多 | 主体：菲律宾财政部长 / 峰会 / 经济增长 | [原文](https://news.google.com/rss/articles/CBMirgFBVV95cUxOa3B3LVpKMzYzNWNHN0lCcnRXdl9pLTRGa0dNZU5iZEltdFF6aTdtZGdnS2k4cHNjOWR6bHdSbm51T1A0ZzdiUkk2ZWN2TlhrQUF2RDFUbmZtWXk1ODN0ZGxjMFhURF9BRWJvNWl3cU9xbVpVZS1WY1ViTG5QbXNUbmp0VkpWVHQxcGlFQUw2Y2xGRXRLcTVab0ZfTWtNbVVRVUo2bTE2d1F3UVl6T3fSAbMBQVVfeXFMTWpkXzBnc3ViQzFtbFY5a3lkZlVoSTg1TkJtQV9MQU8zT01sVGhwRld5NndPYjZpVDZnWHhXTHVJeUtiSFBIZDlqOVNreVZOZEdaZG9xRGhQX0NyWXptdm9UN3hfSVRtQzZLdTJSU09SRFNMZVo5LWk4Q1BsTlA2UkpDZ2FyNkptZ1A0NXlrbnU5VWQ0aEZhQzNPMmFEeldyQnY1b3FMNEN6TUVnR3RTaFM0MVE?oc=5)
 
-11. **菲律宾保险业保费增长17%**
-   - 菲律宾人寿和非人寿保险公司第三季度保费增长超过16.55%，高于同期支付的福利和索赔。
-   - 来源：Inquirer Business（12-10 10:14） | 情绪：偏多 | 主体：菲律宾保险业 / 保费 | [原文](https://business.inquirer.net/625587/insurance-firms-saw-17-growth-in-premiums)
+13. **Angkas和Wildflour计划2027年下半年IPO**
+   - 摩托车出租车运营商Angkas和餐厅连锁Wildflour Hospitality Group计划在2027年下半年进行IPO。
+   - 来源：Inquirer Business（12-11 10:16） | 情绪：偏多 | 主体：Angkas / Wildflour Hospitality Group | [原文](https://business.inquirer.net/625795/angkas-wildflour-eye-ipos-in-second-half-of-2027)
 
-12. **美投资者对奥罗拉国际机场改造项目感兴趣**
-   - 菲律宾一家由美投资者支持的公司对开发和运营奥罗拉国际机场表示兴趣，政府计划于2027年开放该机场。
-   - 来源：Inquirer Business（12-10 10:12） | 情绪：偏多 | 主体：Aurora Pacific Economic Zone and Freeport Authority (Apeco) | [原文](https://business.inquirer.net/625584/american-investor-keen-on-p4-b-aurora-airport-makeover)
+14. **AI推广为何在扩大前停滞——菲律宾马尼拉**
+   - AI可以加快公司速度但未必提升质量。组织假设错误、部门脱节或不愿挑战决策时，自动化会放大问题。当前AI讨论中，一种观点预测AI代理将消除公司，使其达到一人拥有十亿美元公司的目标。
+   - 来源：Inquirer Business（12-11 10:12） | 情绪：中性 | 主体：Artificial intelligence (AI) / MANILA | [原文](https://business.inquirer.net/625794/why-ai-rollouts-stall-before-they-scale-the-3cs-leaders-often-overlook)
 
-## 3. 文化：文旅、文艺、非遗与体育（1 条）
+15. **酒店不再只是住宿地——菲律宾马尼拉**
+   - Park Inn by Radisson酒店及其他SMHCC品牌酒店旨在成为探索门户，而不仅仅是临时住宿地，提供安全和便利。
+   - 来源：Inquirer Business（12-11 10:10） | 情绪：中性 | 主体：Park Inn by Radisson / SMHCC | [原文](https://business.inquirer.net/625806/hotels-are-no-longer-just-lodging-places)
 
-1. **菲律宾旅游部启动国际媒体宣传活动**
-   - 菲律宾旅游部计划于12月启动国际媒体宣传活动，以吸引更多外国游客。
-   - 来源：BusinessMirror（12-10 14:35） | 情绪：偏多 | 主体：菲律宾旅游部 / DOT | [原文](https://businessmirror.com.ph/2026/12/10/love-the-philippines-drive-goes-global-dec-23/)
+16. **Globe电信从中国银行获得5亿比索贷款——菲律宾马尼拉**
+   - Globe电信从中国银行获得5亿比索贷款，用于资本支出计划，预计今年资本支出将低于10亿美元，其中89%用于数据相关领域。
+   - 来源：Inquirer Business（12-11 09:48） | 情绪：中性 | 主体：Globe Telecom Inc. / Bank of China | [原文](https://business.inquirer.net/625778/globe-taps-p5-b-loan-from-bank-of-china)
 
-## 4. 社会：教育、医疗、民生与公共安全（3 条）
+17. **Cebu Pacific达到3亿乘客里程碑**
+   - Cebu Pacific达到3亿乘客里程碑，具体细节与最新进展请查阅原文报道。
+   - 来源：Inquirer Business（12-11 00:41） | 情绪：偏多 | 主体：Cebu Pacific | [原文](https://business.inquirer.net/625727/cebu-pacific-caps-year-with-300m-passenger-milestone)
 
-1. **菲律宾失业率升至5.7%：更多人进入劳动力市场但未能就业**
-   - 菲律宾统计局数据显示，10月失业人数增至302万人，失业率为5.7%，较上月和去年同期均有所上升。
-   - 来源：Philstar Business（12-10 00:00） | 情绪：中性 | 主体：失业率 / 菲律宾统计局 / 劳动力市场 | [原文](https://www.philstar.com/business/2026/12/10/2575739/unemployment-rate-rises-57-october)
+18. **菲律宾央行协调BPI BanKo解决客户问题**
+   - 菲律宾央行表示正与BPI BanKo合作解决客户问题，但未详细说明问题内容。
+   - 来源：GMA News Money（12-11 00:06） | 情绪：中性 | 主体：菲律宾央行 / BPI BanKo / 客户问题 | [原文](https://www.gmanetwork.com/news/money/companies/1012280/bsp-coordinating-with-bpi-banko-to-address-customer-concerns/story/)
 
-2. **日本向菲律宾提供390亿比索贷款**
-   - 日本和菲律宾签署1000亿日元贷款协议，用于保持运输成本低廉和扩大医疗服务。
-   - 来源：bnc.bilyonaryo（12-10 00:00） | 情绪：偏多 | 主体：日本 / 菲律宾 / JICA贷款 | [原文](https://bnc.bilyonaryo.com/japan-lends-philippines-p39b-to-keep-transport-affordable-expand-healthcare/business/)
+## 4. 社会：教育、医疗、民生与公共安全（2 条）
 
-3. **Unilab呼吁集体行动打击假冒药品**
-   - Unilab在马尼拉湾安汉中心举办论坛，呼吁集体行动打击假冒药品。
-   - 来源：Inquirer Business（12-10 16:00） | 情绪：偏多 | 主体：Unilab | [原文](https://business.inquirer.net/625700/unilab-calls-for-collective-action-against-counterfeit-medicines)
+1. **BFAR和ATI向Alabat岛农民和渔民提供4456万比索援助——菲律宾马尼拉**
+   - BFAR和ATI向Alabat岛的农民和渔民提供了4456万比索的农业、渔业和企业支持，包括农用物资和升级。
+   - 来源：Inquirer Business（12-11 09:46） | 情绪：中性 | 主体：BFAR / ATI / Alabat Island | [原文](https://business.inquirer.net/625776/alabat-island-farmers-fishers-get-p44-56m-in-aidbfar)
 
-## 6. 对外外交：国际交往与双多边合作（1 条）
+2. **劳工部称失业率上升或因劳动参与率增加及气候现象**
+   - 劳工部表示，失业率上升可能是因为劳动参与率增加、部分行业放缓以及厄尔尼诺现象的影响。
+   - 来源：GMA News Money（12-11 01:17） | 情绪：中性 | 主体：DOLE / PSA | [原文](https://www.gmanetwork.com/news/money/economy/1012284/el-ni-o-slowing-industries-likely-factors-in-unemployment-rise-dole/story/)
 
-1. **安瓦尔讨论菲律宾军事扩张问题**
-   - 安瓦尔与马科斯讨论了菲律宾在巴拉巴克岛的军事扩张问题，马科斯表示扩张旨在对抗中国军事力量。
-   - 来源：FMT Business（12-10 03:18） | 情绪：中性 | 主体：安瓦尔 / 马科斯 / 巴拉巴克岛 | [原文](https://www.freemalaysiatoday.com/category/nation/2026/12/10/anwar-says-he-discussed-philippines-military-expansion-on-balabac-with-marcos)
+## 7. 军事：国防建设与防务安全（1 条）
 
-## 7. 军事：国防建设与防务安全（2 条）
-
-1. **菲军方重申政治中立**
-   - 菲军方表示将保持政治中立，不介入政治纠纷。
-   - 来源：BusinessWorld PH（12-10 20:48） | 情绪：中性 | 主体：Armed Forces of the Philippines | [原文](https://bworldonline.com/the-nation/2026/12/10/800218/afp-vows-to-remain-politically-neutral-as-calls-grow-for-military-intervention/)
-
-2. **美菲海军潜水员进行联合训练**
-   - 美菲海军潜水员在Sama Sama 2026期间进行联合潜水训练。
-   - 来源：DVIDS（12-10 11:39） | 情绪：中性 | 主体：美菲海军 / Sama Sama 2026 | [原文](https://news.google.com/rss/articles/CBMiugFBVV95cUxQTVN0aHJHaE1VdE9Qejg3Y1RqQWxqcktscVl2SDU2RWNHRU9zbVdpZ2JqRzJUOGpzaldzR0tfVGlYRjVlbTFuYWhMT0tpTmZaSnZYVkFxSjFObm9rOUp5WndhRWJReTdtV2N4cmZIQWpTbWxVeENqN3c1S0FLU0xQTm5FVHJmOU1JWHpkWXVrZk9qMzBWVHh1VFBOS1ltM0ZydmhDbWR0bXN5LVdxSjlkTHFIOXZzVTh6b1E?oc=5)
+1. **菲律宾强化国防，重视AI与网络安全**
+   - 菲律宾政府强调加强国防，重点在于人工智能和网络安全。
+   - 来源：ET CIO SEA（12-11 00:06） | 情绪：偏多 | 主体：菲律宾政府 / 人工智能 / 网络安全 | [原文](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbEdqRGo1ZHF5a3RBc3ZPQlhObFMzelpZc0tDbFRsMnJ1S2xjcmhzUW04UE13QV9KOGNiaHU4RXd3ek1fZFpmQlJtUllPNThndjBSTlBVLWlUMkZ2VnZOQVFWTm1DV1pJMDJVMFZ2VWs5MjZXYkN2NDJSRDVBWkJ5YTQycVVTYU5xWWtHVE4tRklVMDJWaUFyVTJqXzg1OGlCbWhUTXZMN0kzQ0Jzck85VnhERTVCbWc3a0pvYXlZYjUteWo5N0xnNWxNUjdFUFFYNlN6bmt3?oc=5)

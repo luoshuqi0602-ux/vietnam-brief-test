@@ -1,0 +1,2364 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="柬埔寨简报" />
+  <meta name="theme-color" content="#FBF8F3" />
+  <title>柬埔寨国别动态每日简报 · CAMBODIA DAILY BRIEFING</title>
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("vb_theme");
+        if (saved === "dark" || (!saved && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <style>
+    :root {
+      --bg: #FBF8F3;
+      --bg-glass: rgba(251, 248, 243, 0.92);
+      --surface: #FFFFFF;
+      --surface-warm: #F3EDE2;
+      --surface-subtle: #F7F3EB;
+      --ink: #121417;
+      --ink-body: #373D47;
+      --ink-muted: #6E7683;
+      --rule: #E6DFD3;
+      --rule-strong: #121417;
+      --accent: #990F3D;
+      --accent-hover: #7A0B30;
+      --accent-soft: rgba(153, 15, 61, 0.08);
+      --up: #0D6B4B;
+      --down: #A61B29;
+      --radius: 10px;
+      --shadow-card: 0 1px 2px rgba(18, 20, 23, 0.04);
+      --shadow-hover: 0 8px 24px rgba(18, 20, 23, 0.08);
+      --font-serif: "Songti SC", "STSong", "Noto Serif SC", "Source Han Serif SC", Georgia, "Times New Roman", serif;
+      --font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Inter", system-ui, sans-serif;
+    }
+
+    [data-theme="dark"] {
+      --bg: #0F1216;
+      --bg-glass: rgba(15, 18, 22, 0.92);
+      --surface: #171B21;
+      --surface-warm: #1D232C;
+      --surface-subtle: #1B2028;
+      --ink: #F3F4F6;
+      --ink-body: #C5CBD6;
+      --ink-muted: #8A93A2;
+      --rule: #262E3B;
+      --rule-strong: #E5E7EB;
+      --accent: #E85D85;
+      --accent-hover: #F27A9B;
+      --accent-soft: rgba(232, 93, 133, 0.14);
+      --up: #34D399;
+      --down: #F87171;
+      --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.28);
+      --shadow-hover: 0 10px 28px rgba(0, 0, 0, 0.42);
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    a { color: inherit; }
+
+    .tabular { font-variant-numeric: tabular-nums; }
+
+    /* ---- 1. 顶部单行汇率与状态行情条 ---- */
+    .market-ribbon {
+      background: var(--surface-warm);
+      border-bottom: 1px solid var(--rule);
+      font-size: 12px;
+      color: var(--ink-body);
+    }
+
+    .market-ribbon-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 7px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 36px;
+    }
+
+    .tk-track {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      white-space: nowrap;
+      flex: 1;
+    }
+
+    .tk-track::-webkit-scrollbar { display: none; }
+
+    .tk-label {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .tk-sep { color: var(--rule); opacity: 0.9; }
+
+    .tk-item {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 5px;
+      font-variant-numeric: tabular-nums;
+      flex-shrink: 0;
+    }
+
+    .tk-code { font-weight: 600; color: var(--ink-muted); font-size: 11.5px; }
+    .tk-val { font-weight: 700; color: var(--ink); }
+    .tk-chg { font-weight: 600; font-size: 11px; }
+    .tk-chg.up { color: var(--down); }
+    .tk-chg.down { color: var(--up); }
+    .tk-chg.flat { color: var(--ink-muted); }
+
+    .tk-csv {
+      margin-left: 4px;
+      font-size: 11.5px;
+      color: var(--ink-muted);
+      text-decoration: none;
+      border-bottom: 1px dotted var(--ink-muted);
+      flex-shrink: 0;
+    }
+
+    .tk-csv:hover { color: var(--accent); border-color: var(--accent); }
+
+    .ribbon-stats {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      white-space: nowrap;
+      color: var(--ink-muted);
+      font-size: 11.5px;
+      font-variant-numeric: tabular-nums;
+      flex-shrink: 0;
+    }
+
+    .ribbon-stats strong { color: var(--ink); font-weight: 650; }
+    .ribbon-stats .accent-num { color: var(--accent); }
+
+    /* ---- 2. FT / 经济学人经典报头 ---- */
+    .masthead {
+      max-width: 1240px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 14px 24px 0;
+    }
+
+    .masthead-util {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding-bottom: 12px;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+    }
+
+    .edition-date {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .live-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--up);
+      display: inline-block;
+    }
+
+    .util-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .util-btn {
+      appearance: none;
+      background: transparent;
+      border: 1px solid var(--rule);
+      color: var(--ink-body);
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+    }
+
+    .util-btn:hover {
+      border-color: var(--ink);
+      color: var(--ink);
+      background: var(--surface);
+    }
+
+    .util-btn-accent {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .util-btn-accent:hover {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+
+    .util-btn:disabled { opacity: 0.55; cursor: wait; }
+
+    .masthead-title-block {
+      border-top: 2px solid var(--rule-strong);
+      border-bottom: 1px solid var(--rule);
+      position: relative;
+      padding: 18px 0 16px;
+      text-align: center;
+    }
+
+    .masthead-title-block::before {
+      content: "";
+      position: absolute;
+      top: 3px;
+      left: 0;
+      right: 0;
+      height: 1px;
+      background: var(--rule);
+    }
+
+    .brand-eyebrow {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    .brand-title {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: clamp(26px, 3.2vw, 36px);
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      line-height: 1.2;
+      color: var(--ink);
+    }
+
+    .brand-sub {
+      margin: 7px 0 0;
+      font-size: 13.5px;
+      color: var(--ink-muted);
+      letter-spacing: 0.01em;
+    }
+
+    /* ---- 3. 吸顶板块导航与筛选栏 ---- */
+    .section-nav-wrap {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--bg-glass);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .section-nav {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      min-height: 48px;
+    }
+
+    .sec-tabs {
+      display: flex;
+      align-items: stretch;
+      gap: 4px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+
+    .sec-tabs::-webkit-scrollbar { display: none; }
+
+    .sec-tab {
+      appearance: none;
+      border: none;
+      border-bottom: 2px solid transparent;
+      background: transparent;
+      color: var(--ink-muted);
+      padding: 12px 10px 10px;
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .sec-tab:hover { color: var(--ink); }
+
+    .sec-tab.active {
+      color: var(--ink);
+      border-bottom-color: var(--accent);
+    }
+
+    .tab-cnt {
+      font-size: 11.5px;
+      font-weight: 500;
+      color: var(--ink-muted);
+      margin-left: 2px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .nav-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .shock-toggle {
+      appearance: none;
+      border: 1px solid var(--rule);
+      background: transparent;
+      color: var(--ink-body);
+      padding: 5px 10px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.15s ease;
+    }
+
+    .shock-toggle:hover { border-color: var(--accent); color: var(--accent); }
+    .shock-toggle.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+
+    .search-box {
+      width: 175px;
+      border: 1px solid var(--rule);
+      background: var(--surface);
+      color: var(--ink);
+      border-radius: 6px;
+      padding: 5px 10px;
+      font-size: 12.5px;
+      outline: none;
+      transition: border-color 0.15s ease, width 0.2s ease;
+    }
+
+    .search-box:focus { border-color: var(--ink); width: 215px; }
+    .search-box::placeholder { color: var(--ink-muted); }
+
+    .view-switch {
+      display: inline-flex;
+      border: 1px solid var(--rule);
+      border-radius: 6px;
+      overflow: hidden;
+      background: var(--surface);
+    }
+
+    .view-btn {
+      appearance: none;
+      border: none;
+      background: transparent;
+      color: var(--ink-muted);
+      padding: 5px 9px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .view-btn + .view-btn { border-left: 1px solid var(--rule); }
+    .view-btn:hover { color: var(--ink); }
+    .view-btn.active { background: var(--ink); color: var(--bg); }
+
+    /* ---- 主体容器 ---- */
+    .container {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 24px 24px 64px;
+    }
+
+    .snapshot-banner {
+      background: var(--surface-warm);
+      border-left: 3px solid var(--accent);
+      padding: 10px 14px;
+      margin-bottom: 20px;
+      font-size: 13px;
+      color: var(--ink-body);
+    }
+
+    .snapshot-banner a { color: var(--accent); font-weight: 600; text-decoration: none; }
+
+    /* ---- 4. 头版焦点 + 今日速览 (World in Brief) ---- */
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+      gap: 28px;
+      padding-bottom: 32px;
+      margin-bottom: 32px;
+      border-bottom: 1px solid var(--rule);
+      align-items: stretch;
+    }
+
+    .lead-card {
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-card);
+      transition: box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+
+    .lead-card:hover {
+      box-shadow: var(--shadow-hover);
+      border-color: var(--ink-muted);
+    }
+
+    .lead-media-link {
+      position: relative;
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      overflow: hidden;
+      background: var(--surface-warm);
+      text-decoration: none;
+    }
+
+    .lead-media-link img,
+    .story-media-link img,
+    .split-media-link img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+
+    .lead-card:hover .lead-media-link img,
+    .story-card:hover .story-media-link img,
+    .split-card:hover .split-media-link img {
+      transform: scale(1.028);
+    }
+
+    .lead-body {
+      padding: 20px 22px 18px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .lead-title {
+      margin: 6px 0 10px;
+      font-family: var(--font-serif);
+      font-size: clamp(20px, 2.1vw, 25px);
+      font-weight: 700;
+      line-height: 1.35;
+      color: var(--ink);
+    }
+
+    .lead-title a { text-decoration: none; }
+    .lead-title a:hover { color: var(--accent); }
+
+    .lead-summary {
+      margin: 0;
+      font-size: 14.5px;
+      line-height: 1.68;
+      color: var(--ink-body);
+    }
+
+    /* 右侧：今日速览 · WORLD IN BRIEF */
+    .brief-panel {
+      background: var(--surface-warm);
+      border-top: 3px solid var(--accent);
+      border-radius: 0 0 var(--radius) var(--radius);
+      padding: 20px 22px 18px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brief-panel-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      padding-bottom: 12px;
+      margin-bottom: 4px;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .brief-panel-title {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--ink);
+      letter-spacing: 0.02em;
+    }
+
+    .brief-panel-kicker {
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .brief-panel-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      justify-content: space-between;
+    }
+
+    .wib-item {
+      display: grid;
+      grid-template-columns: 28px 1fr;
+      gap: 10px;
+      padding: 13px 0;
+      border-bottom: 1px solid var(--rule);
+      align-items: start;
+    }
+
+    .wib-item:last-child { border-bottom: none; padding-bottom: 2px; }
+
+    .wib-num {
+      font-family: var(--font-serif);
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--accent);
+      line-height: 1.35;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .wib-kicker {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11.5px;
+      color: var(--ink-muted);
+      margin-bottom: 3px;
+    }
+
+    .wib-headline {
+      margin: 0 0 4px;
+      font-size: 15px;
+      font-weight: 650;
+      line-height: 1.42;
+      color: var(--ink);
+    }
+
+    .wib-headline a { text-decoration: none; }
+    .wib-headline a:hover { color: var(--accent); }
+
+    .wib-snippet {
+      margin: 0;
+      font-size: 12.5px;
+      line-height: 1.5;
+      color: var(--ink-body);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    /* ---- 5. 分板块标题（杂志视图） ---- */
+    .cat-section { margin-bottom: 38px; }
+    .cat-section:last-child { margin-bottom: 0; }
+
+    .section-head {
+      border-top: 2px solid var(--rule-strong);
+      padding-top: 12px;
+      margin-bottom: 18px;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .section-head-left {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .section-title {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--ink);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .section-kicker {
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+
+    .section-desc {
+      font-size: 12.5px;
+      color: var(--ink-muted);
+    }
+
+    /* ---- 6. 现代「上图下文」卡片（Perplexity / Apple News / 财新） ---- */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .story-card {
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-card);
+      transition: transform 0.18s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+
+    .story-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-hover);
+      border-color: var(--ink-muted);
+    }
+
+    .story-media-link {
+      position: relative;
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      background: var(--surface-warm);
+      text-decoration: none;
+    }
+
+    .media-shock-tag {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: rgba(153, 15, 61, 0.9);
+      color: #fff;
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      padding: 2px 8px;
+      border-radius: 4px;
+      backdrop-filter: blur(4px);
+    }
+
+    /* 无图快讯：自然纯文字报刊排版（彻底去除突兀大黑块占位） */
+    .story-card.text-only {
+      background: linear-gradient(180deg, var(--surface) 0%, var(--surface-subtle) 100%);
+    }
+
+    .story-card.text-only .story-content {
+      padding: 20px 20px 16px;
+    }
+
+    .story-card.text-only .story-title {
+      font-family: var(--font-serif);
+      font-size: 18.5px;
+      line-height: 1.44;
+      -webkit-line-clamp: 3;
+      margin-bottom: 10px;
+    }
+
+    .story-card.text-only .story-summary {
+      font-size: 14px;
+      line-height: 1.7;
+      -webkit-line-clamp: 6;
+    }
+
+    .text-only-kicker {
+      font-size: 10.5px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .split-card.no-media {
+      grid-template-columns: 1fr;
+    }
+
+    .read-inline-btn {
+      appearance: none;
+      border: 1px solid var(--rule);
+      background: var(--surface-warm);
+      color: var(--ink);
+      padding: 2px 8px;
+      border-radius: 5px;
+      font-size: 11.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+    }
+
+    .read-inline-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .ext-link {
+      color: var(--ink-muted);
+      text-decoration: none;
+      font-size: 11.5px;
+      font-weight: 500;
+    }
+
+    .ext-link:hover { color: var(--accent); }
+
+    .clickable-trigger { cursor: pointer; }
+
+    .story-content {
+      padding: 15px 17px 14px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .kicker-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12px;
+      color: var(--ink-muted);
+      margin-bottom: 6px;
+    }
+
+    .kicker-left {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .cat-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      flex-shrink: 0;
+      display: inline-block;
+    }
+
+    .cat-name {
+      font-weight: 650;
+      color: var(--ink-body);
+    }
+
+    .kicker-right {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+      font-size: 11.5px;
+      font-weight: 600;
+    }
+
+    .shock-txt { color: var(--accent); }
+    .sent-pos { color: var(--up); }
+    .sent-neg { color: var(--down); }
+
+    .story-title {
+      margin: 0 0 8px;
+      font-size: 16.5px;
+      font-weight: 650;
+      line-height: 1.42;
+      color: var(--ink);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .story-title a { text-decoration: none; }
+    .story-title a:hover { color: var(--accent); }
+
+    .story-summary {
+      margin: 0;
+      font-size: 13.5px;
+      line-height: 1.62;
+      color: var(--ink-body);
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .story-footer {
+      padding-top: 10px;
+      border-top: 1px solid var(--rule);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      font-size: 11.5px;
+      color: var(--ink-muted);
+    }
+
+    .meta-tags {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .entity-txt { color: var(--ink-muted); }
+    .basis-txt { color: var(--up); font-weight: 600; }
+
+    .sources-links {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      flex-wrap: wrap;
+    }
+
+    .multi-label {
+      color: var(--ink-body);
+      font-weight: 600;
+    }
+
+    .rel-src {
+      color: var(--ink-body);
+      text-decoration: none;
+      padding: 1px 6px;
+      border-radius: 4px;
+      background: var(--surface-warm);
+      border: 1px solid var(--rule);
+      font-size: 11px;
+      transition: border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .rel-src:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .read-more {
+      color: var(--ink-body);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .read-more:hover { color: var(--accent); }
+
+    /* ---- 7. 左图右文列表视图 (Split View) ---- */
+    .split-list {
+      max-width: 940px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .split-card {
+      display: grid;
+      grid-template-columns: 220px minmax(0, 1fr);
+      gap: 20px;
+      padding: 20px 0;
+      border-bottom: 1px solid var(--rule);
+      align-items: start;
+    }
+
+    .split-card:first-child { padding-top: 4px; }
+
+    .split-media-link {
+      position: relative;
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      border-radius: 8px;
+      overflow: hidden;
+      background: var(--surface-warm);
+      border: 1px solid var(--rule);
+      text-decoration: none;
+    }
+
+    .split-body {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      min-width: 0;
+    }
+
+    .split-title {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 650;
+      line-height: 1.38;
+      color: var(--ink);
+    }
+
+    .split-title a { text-decoration: none; }
+    .split-title a:hover { color: var(--accent); }
+
+    .split-summary {
+      margin: 2px 0 4px;
+      font-size: 14px;
+      line-height: 1.62;
+      color: var(--ink-body);
+    }
+
+    .split-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      font-size: 12px;
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }
+
+    /* ---- 8. 极简早报视图 (Economist World in Brief / Readhub 扫读模式) ---- */
+    .brief-stream {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-top: 3px solid var(--rule-strong);
+      border-radius: 0 0 var(--radius) var(--radius);
+      padding: 8px 28px 16px;
+    }
+
+    .brief-entry {
+      display: grid;
+      grid-template-columns: 38px minmax(0, 1fr);
+      gap: 12px;
+      padding: 16px 0;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .brief-entry:last-child { border-bottom: none; }
+
+    .brief-idx {
+      font-family: var(--font-serif);
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--accent);
+      line-height: 1.35;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .brief-entry-title {
+      margin: 2px 0 6px;
+      font-size: 16.5px;
+      font-weight: 650;
+      line-height: 1.42;
+      color: var(--ink);
+    }
+
+    .brief-entry-title a { text-decoration: none; }
+    .brief-entry-title a:hover { color: var(--accent); }
+
+    .brief-entry-sum {
+      margin: 0 0 8px;
+      font-size: 14px;
+      line-height: 1.64;
+      color: var(--ink-body);
+    }
+
+    /* ---- 空状态 & 页脚 ---- */
+    .empty-state {
+      background: var(--surface);
+      border: 1px dashed var(--rule);
+      border-radius: var(--radius);
+      padding: 48px 20px;
+      text-align: center;
+      color: var(--ink-muted);
+      font-size: 14px;
+    }
+
+    .page-footer {
+      margin-top: 48px;
+      padding-top: 18px;
+      border-top: 2px solid var(--rule-strong);
+      font-size: 12px;
+      color: var(--ink-muted);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .footer-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .footer-sources {
+      font-size: 11.5px;
+      line-height: 1.65;
+      color: var(--ink-muted);
+      opacity: 0.9;
+    }
+
+    /* ---- 9. 免梯子站内精读阅读抽屉 (Reader Modal) ---- */
+    .reader-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 900;
+      background: rgba(15, 18, 22, 0.56);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .reader-backdrop.open { display: flex; }
+
+    .reader-sheet {
+      width: 100%;
+      max-width: 740px;
+      max-height: 88vh;
+      background: var(--bg);
+      color: var(--ink);
+      border: 1px solid var(--rule);
+      border-radius: 14px;
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.34);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    .reader-head {
+      padding: 13px 20px;
+      background: var(--surface);
+      border-bottom: 1px solid var(--rule);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .reader-head-meta {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .reader-head-actions {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .reader-scroll {
+      padding: 24px 28px 28px;
+      overflow-y: auto;
+      flex: 1;
+    }
+
+    .reader-title {
+      margin: 0 0 8px;
+      font-family: var(--font-serif);
+      font-size: clamp(21px, 2.5vw, 27px);
+      font-weight: 700;
+      line-height: 1.35;
+      color: var(--ink);
+    }
+
+    .reader-raw-title {
+      margin: 0 0 18px;
+      font-size: 13.5px;
+      line-height: 1.5;
+      color: var(--ink-muted);
+    }
+
+    .reader-photo {
+      width: 100%;
+      max-height: 360px;
+      object-fit: cover;
+      border-radius: 10px;
+      border: 1px solid var(--rule);
+      margin-bottom: 20px;
+      display: block;
+    }
+
+    .reader-brief-box {
+      background: var(--surface-warm);
+      border-left: 3px solid var(--accent);
+      border-radius: 0 8px 8px 0;
+      padding: 16px 18px;
+      margin-bottom: 22px;
+    }
+
+    .reader-box-label {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .reader-lead-sum {
+      margin: 0 0 10px;
+      font-size: 15px;
+      font-weight: 600;
+      line-height: 1.65;
+      color: var(--ink);
+    }
+
+    .reader-points {
+      margin: 8px 0 0;
+      padding-left: 18px;
+      color: var(--ink-body);
+      font-size: 14px;
+      line-height: 1.72;
+    }
+
+    .reader-points li { margin-bottom: 6px; }
+    .reader-points li:last-child { margin-bottom: 0; }
+
+    .reader-orig-section {
+      border-top: 1px solid var(--rule);
+      padding-top: 18px;
+    }
+
+    .reader-sec-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+
+    .reader-orig-title {
+      margin: 0;
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: var(--ink-muted);
+    }
+
+    .reader-lang-tabs {
+      display: inline-flex;
+      border: 1px solid var(--rule);
+      border-radius: 6px;
+      overflow: hidden;
+      background: var(--surface);
+    }
+
+    .reader-lang-btn {
+      appearance: none;
+      border: none;
+      background: transparent;
+      color: var(--ink-muted);
+      padding: 4px 10px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .reader-lang-btn + .reader-lang-btn { border-left: 1px solid var(--rule); }
+    .reader-lang-btn:hover { color: var(--ink); }
+    .reader-lang-btn.active { background: var(--accent); color: #fff; }
+
+    .reader-zh-para {
+      margin: 0 0 15px;
+      font-size: 15.5px;
+      line-height: 1.85;
+      color: var(--ink);
+    }
+
+    .reader-orig-para {
+      margin: 0 0 13px;
+      font-size: 14.5px;
+      line-height: 1.78;
+      color: var(--ink-body);
+    }
+
+    .reader-bi-block {
+      margin-bottom: 16px;
+      padding-bottom: 14px;
+      border-bottom: 1px dashed var(--rule);
+    }
+
+    .reader-bi-block:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+
+    .reader-bi-zh {
+      margin: 0 0 6px;
+      font-size: 15px;
+      line-height: 1.78;
+      color: var(--ink);
+    }
+
+    .reader-bi-orig {
+      margin: 0;
+      font-size: 13px;
+      line-height: 1.66;
+      color: var(--ink-muted);
+    }
+
+    .reader-orig-empty {
+      font-size: 13.5px;
+      color: var(--ink-muted);
+      font-style: italic;
+    }
+
+    .reader-foot {
+      padding: 12px 20px;
+      background: var(--surface);
+      border-top: 1px solid var(--rule);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      flex-shrink: 0;
+    }
+
+    .reader-ext-group {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      font-size: 12.5px;
+    }
+
+    .toast {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      background: var(--ink);
+      color: var(--bg);
+      padding: 10px 16px;
+      border-radius: 8px;
+      font-size: 13px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.22);
+      opacity: 0;
+      transform: translateY(8px);
+      pointer-events: none;
+      transition: all 0.2s ease;
+      z-index: 999;
+    }
+
+    .toast.show { opacity: 1; transform: translateY(0); }
+
+    /* ---- 响应式适配 ---- */
+    @media (max-width: 1040px) {
+      .cards-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .hero-grid { grid-template-columns: 1fr; gap: 20px; }
+      .ribbon-stats { display: none; }
+    }
+
+    @media (max-width: 720px) {
+      .market-ribbon-inner, .masthead, .section-nav, .container { padding-left: 16px; padding-right: 16px; }
+      .section-nav { flex-direction: column; align-items: stretch; padding-top: 4px; padding-bottom: 10px; gap: 8px; }
+      .nav-controls { justify-content: space-between; flex-wrap: wrap; }
+      .search-box { flex: 1; min-width: 130px; width: auto; }
+      .search-box:focus { width: auto; }
+      .cards-grid { grid-template-columns: 1fr; gap: 16px; }
+      .split-card { grid-template-columns: 1fr; gap: 12px; }
+      .brief-stream { padding: 6px 16px 12px; }
+      .masthead-util { font-size: 12px; }
+      .reader-backdrop { padding: 0; align-items: flex-end; }
+      .reader-sheet { max-height: 92vh; border-radius: 14px 14px 0 0; }
+      .reader-scroll { padding: 18px 18px 24px; }
+    }
+
+    /* ---- 左侧东盟 11 国导航栏（FT / EIU 报刊终端风）---- */
+    .site-shell {
+      display: flex;
+      min-height: 100vh;
+      align-items: stretch;
+    }
+
+    .site-main {
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .site-main > .market-ribbon,
+    .site-main > .section-nav-wrap,
+    .site-main > .container,
+    .site-main > .masthead {
+      width: 100%;
+    }
+
+    .country-sidebar {
+      width: 224px;
+      flex: 0 0 224px;
+      position: sticky;
+      top: 0;
+      height: 100vh;
+      overflow-y: auto;
+      background: var(--surface-subtle, #F5EFE4);
+      border-right: 1px solid var(--rule);
+      padding: 14px 10px 16px;
+      display: flex;
+      flex-direction: column;
+      z-index: 70;
+      scrollbar-width: thin;
+    }
+
+    [data-theme="dark"] .country-sidebar {
+      background: #12161C;
+    }
+
+    .sb-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 2px 6px 12px;
+      border-bottom: 1px solid var(--rule);
+      margin-bottom: 10px;
+    }
+
+    .sb-eyebrow {
+      font-size: 9.5px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      line-height: 1.2;
+    }
+
+    .sb-brand {
+      margin: 3px 0 0;
+      font-family: var(--font-serif);
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--ink);
+      letter-spacing: 0.03em;
+      line-height: 1.25;
+    }
+
+    .sb-close-btn {
+      display: none;
+      appearance: none;
+      border: 1px solid var(--rule);
+      background: var(--surface);
+      color: var(--ink-body);
+      width: 28px;
+      height: 28px;
+      border-radius: 6px;
+      font-size: 13px;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .sb-group-label {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      padding: 10px 8px 5px;
+    }
+
+    .sb-nav {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      flex: 1;
+    }
+
+    .sb-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 7px 9px;
+      border-radius: 7px;
+      text-decoration: none;
+      color: var(--ink-body);
+      font-size: 13px;
+      font-weight: 500;
+      border: 1px solid transparent;
+      border-left: 3px solid transparent;
+      transition: background 0.14s ease, color 0.14s ease, border-color 0.14s ease;
+    }
+
+    .sb-item:hover {
+      background: var(--surface);
+      color: var(--ink);
+      border-color: var(--rule);
+      border-left-color: var(--rule-strong);
+    }
+
+    .sb-item.active {
+      background: var(--surface);
+      color: var(--accent);
+      font-weight: 700;
+      border-color: var(--rule);
+      border-left: 3px solid var(--accent);
+      box-shadow: 0 1px 2px rgba(18, 20, 23, 0.05);
+    }
+
+    .sb-item.sb-overview {
+      margin-bottom: 2px;
+      font-weight: 600;
+    }
+
+    .sb-left {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      min-width: 0;
+    }
+
+    .sb-flag {
+      font-size: 15px;
+      line-height: 1;
+      flex-shrink: 0;
+    }
+
+    .sb-name {
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .sb-code {
+      font-size: 10px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      letter-spacing: 0.04em;
+    }
+
+    .sb-right {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      flex-shrink: 0;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .sb-shock-dot {
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--accent);
+      display: none;
+    }
+
+    .sb-shock-dot.show {
+      display: inline-block;
+    }
+
+    .sb-cnt {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      background: var(--surface-warm, #EDE5D8);
+      padding: 1px 6px;
+      border-radius: 99px;
+      min-width: 22px;
+      text-align: center;
+    }
+
+    .sb-item.active .sb-cnt {
+      background: var(--accent-soft, rgba(153, 15, 61, 0.1));
+      color: var(--accent);
+    }
+
+    .sb-foot {
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px solid var(--rule);
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .sb-foot-link {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 8px;
+      border-radius: 6px;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--ink-body);
+      text-decoration: none;
+      border: 1px solid var(--rule);
+      background: var(--surface);
+      transition: border-color 0.14s ease, color 0.14s ease;
+    }
+
+    .sb-foot-link:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .mobile-country-btn {
+      display: none;
+      appearance: none;
+      border: 1px solid var(--accent);
+      background: var(--surface);
+      color: var(--accent);
+      padding: 3px 9px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .sidebar-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 18, 22, 0.45);
+      z-index: 240;
+      backdrop-filter: blur(2px);
+    }
+
+    .sidebar-backdrop.open {
+      display: block;
+    }
+
+    @media (max-width: 1280px) {
+      .cards-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    @media (max-width: 1080px) {
+      .country-sidebar {
+        position: fixed;
+        left: 0;
+        top: 0;
+        bottom: 0;
+        width: 256px;
+        z-index: 250;
+        transform: translateX(-100%);
+        transition: transform 0.2s ease;
+        box-shadow: 0 16px 40px rgba(0, 0, 0, 0.25);
+      }
+      .country-sidebar.open {
+        transform: translateX(0);
+      }
+      .sb-close-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .mobile-country-btn {
+        display: inline-flex;
+      }
+    }
+
+  </style>
+</head>
+<body>
+<div class="site-shell">
+  <aside class="country-sidebar" id="countrySidebar" aria-label="东盟11国切换导航"><div class="sb-head"><div><div class="sb-eyebrow">ASEAN · 11 EMPIRICAL</div><div class="sb-brand">东盟政经终端</div></div><button class="sb-close-btn" id="sidebarCloseBtn" type="button" aria-label="关闭国家菜单">✕</button></div><nav class="sb-nav"><a class="sb-item sb-overview" href="../../../asean/index.html" data-sb-country="asean"><span class="sb-left"><span class="sb-flag">🌏</span><span class="sb-name">东盟全景总览</span></span><span class="sb-right"><span class="sb-cnt" data-sb-count="asean">222</span></span></a><div class="sb-group-label">核心经济体 · ASEAN-6</div><a class="sb-item" href="../../../index.html" data-sb-country="vn"><span class="sb-left"><span class="sb-flag">🇻🇳</span><span class="sb-name">越南</span><span class="sb-code">VN</span></span><span class="sb-right"><span class="sb-shock-dot show" data-sb-shock="vn" title="今日含高冲击事件"></span><span class="sb-cnt" data-sb-count="vn">24</span></span></a><a class="sb-item" href="../../id/index.html" data-sb-country="id"><span class="sb-left"><span class="sb-flag">🇮🇩</span><span class="sb-name">印尼</span><span class="sb-code">ID</span></span><span class="sb-right"><span class="sb-shock-dot" data-sb-shock="id" title="今日含高冲击事件"></span><span class="sb-cnt" data-sb-count="id">24</span></span></a><a class="sb-item" href="../../th/index.html" data-sb-country="th"><span class="sb-left"><span class="sb-flag">🇹🇭</span><span class="sb-name">泰国</span><span class="sb-code">TH</span></span><span class="sb-right"><span class="sb-shock-dot show" data-sb-shock="th" title="今日含高冲击事件"></span><span class="sb-cnt" data-sb-count="th">24</span></span></a><a class="sb-item" href="../../my/index.html" data-sb-country="my"><span class="sb-left"><span class="sb-flag">🇲🇾</span><span class="sb-name">马来西亚</span><span class="sb-code">MY</span></span><span class="sb-right"><span class="sb-shock-dot" data-sb-shock="my" title="今日含高冲击事件"></span><span class="sb-cnt" data-sb-count="my">24</span></span></a><a class="sb-item" href="../../sg/index.html" data-sb-country="sg"><span class="sb-left"><span class="sb-flag">🇸🇬</span><span class="sb-name">新加坡</span><span class="sb-code">SG</span></span><span class="sb-right"><span class="sb-shock-dot" data-sb-shock="sg" title="今日含高冲击事件"></span><span class="sb-cnt" data-sb-count="sg">24</span></span></a><a class="sb-item" href="../../ph/index.html" data-sb-country="ph"><span class="sb-left"><span class="sb-flag">🇵🇭</span><span class="sb-name">菲律宾</span><span class="sb-code">PH</span></span><span class="sb-right"><span class="sb-shock-dot show" data-sb-shock="ph" title="今日含高冲击事件"></span><span class="sb-cnt" data-sb-count="ph">24</span></span></a><div class="sb-group-label">新兴与前沿 · CLMBT</div><a class="sb-item active" href="../index.html" data-sb-country="kh"><span class="sb-left"><span class="sb-flag">🇰🇭</span><span class="sb-name">柬埔寨</span><span class="sb-code">KH</span></span><span class="sb-right"><span class="sb-shock-dot" data-sb-shock="kh" title="今日含高冲击事件"></span><span class="sb-cnt" data-sb-count="kh">2</span></span></a><a class="sb-item" href="../../la/index.html" data-sb-country="la"><span class="sb-left"><span class="sb-flag">🇱🇦</span><span class="sb-name">老挝</span><span class="sb-code">LA</span></span><span class="sb-right"><span class="sb-shock-dot show" data-sb-shock="la" title="今日含高冲击事件"></span><span class="sb-cnt" data-sb-count="la">13</span></span></a><a class="sb-item" href="../../mm/index.html" data-sb-country="mm"><span class="sb-left"><span class="sb-flag">🇲🇲</span><span class="sb-name">缅甸</span><span class="sb-code">MM</span></span><span class="sb-right"><span class="sb-shock-dot show" data-sb-shock="mm" title="今日含高冲击事件"></span><span class="sb-cnt" data-sb-count="mm">19</span></span></a><a class="sb-item" href="../../bn/index.html" data-sb-country="bn"><span class="sb-left"><span class="sb-flag">🇧🇳</span><span class="sb-name">文莱</span><span class="sb-code">BN</span></span><span class="sb-right"><span class="sb-shock-dot" data-sb-shock="bn" title="今日含高冲击事件"></span><span class="sb-cnt" data-sb-count="bn">5</span></span></a><a class="sb-item" href="../../tl/index.html" data-sb-country="tl"><span class="sb-left"><span class="sb-flag">🇹🇱</span><span class="sb-name">东帝汶</span><span class="sb-code">TL</span></span><span class="sb-right"><span class="sb-shock-dot" data-sb-shock="tl" title="今日含高冲击事件"></span><span class="sb-cnt" data-sb-count="tl">17</span></span></a></nav><div class="sb-foot"><a class="sb-foot-link" href="../../../asean/asean_11_countries_latest.pdf" download="东盟11国国别动态合集.pdf">📑 11国合集 PDF (11页)</a><a class="sb-foot-link" href="../../../asean/briefing_latest.pdf" download>📄 东盟联合晨报 (1页)</a><a class="sb-foot-link" href="../../../asean/asean_events_dataset.csv" download>📊 全东盟面板 CSV</a></div></aside><div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+  <div class="site-main">
+  <div class="market-ribbon" role="region" aria-label="市场汇率与本期概览">
+    <div class="market-ribbon-inner">
+      <button class="mobile-country-btn" id="mobileCountryBtn" type="button">☰ 🇰🇭 柬埔寨 ▾</button>
+      <div class="tk-track"><span class="tk-label">OpenER</span><span class="tk-item"><span class="tk-code">USD/KHR</span><span class="tk-val">4,073.30</span><span class="tk-chg flat">+0.00%</span></span><span class="tk-sep">·</span><span class="tk-item"><span class="tk-code">CNY/KHR</span><span class="tk-val">609.27</span><span class="tk-chg flat">+0.00%</span></span><span class="tk-sep">·</span><span class="tk-item"><span class="tk-code">EUR/KHR</span><span class="tk-val">4,432.05</span><span class="tk-chg flat">+0.00%</span></span><span class="tk-sep">·</span><span class="tk-item"><span class="tk-code">JPY/KHR</span><span class="tk-val">25.28</span><span class="tk-chg flat">+0.00%</span></span><a class="tk-csv" href="../fx_rates.csv" download title="下载日度汇率序列 CSV">下载汇率</a></div>
+      <div class="ribbon-stats">
+        <span>今日精选 <strong>2</strong></span>
+        <span>高冲击 <strong class="accent-num">0</strong></span>
+        <span>沉淀底表 <strong>281</strong></span>
+        <span>信源 <strong>14/14</strong></span>
+      </div>
+    </div>
+  </div>
+
+  <header class="masthead">
+    <div class="masthead-util">
+      <div class="edition-date">
+        <span class="live-dot" aria-hidden="true"></span>
+        <span>2026年12月11日 星期五</span>
+        <span>·</span>
+        <span>更新于 03:29 (UTC+8)</span>
+      </div>
+      <div class="util-actions">
+        <a class="util-btn util-btn-accent" href="2026-12-11.pdf" download="柬埔寨政经简报_2026-12-11.pdf" title="下载单页 A4 极简早报 PDF（与极简早报一致）">⬇ 下载当期 PDF</a>
+        
+        <a class="util-btn" href="../archive/index.html">往期存档</a>
+        <button class="util-btn" id="copyMdBtn" type="button">复制简报</button>
+        <button class="util-btn" id="downloadCsvBtn" type="button">导出底表 CSV</button>
+        <button class="util-btn" id="refreshBtn" type="button">立即刷新</button>
+        <button class="util-btn" id="themeToggleBtn" type="button" aria-label="切换深浅色主题">☾ 深色</button>
+      </div>
+    </div>
+
+    <div class="masthead-title-block">
+      <div class="brand-eyebrow">CAMBODIA DAILY BRIEFING</div>
+      <h1 class="brand-title">柬埔寨国别动态每日简报</h1>
+      <p class="brand-sub">覆盖政治、经济、文化、社会、生态、对外外交与军事七大维度的柬埔寨每日精选动态</p>
+    </div>
+  </header>
+
+  <nav class="section-nav-wrap" aria-label="研究维度与视图切换">
+    <div class="section-nav">
+      <div class="sec-tabs" id="catTabs">
+        <button class="sec-tab active" data-cat="all" type="button">全部 <span class="tab-cnt">2</span></button>
+          <button class="sec-tab" data-cat="politics" type="button">政治 <span class="tab-cnt">0</span></button>
+          <button class="sec-tab" data-cat="economy" type="button">经济 <span class="tab-cnt">2</span></button>
+          <button class="sec-tab" data-cat="culture" type="button">文化 <span class="tab-cnt">0</span></button>
+          <button class="sec-tab" data-cat="society" type="button">社会 <span class="tab-cnt">0</span></button>
+          <button class="sec-tab" data-cat="ecology" type="button">生态 <span class="tab-cnt">0</span></button>
+          <button class="sec-tab" data-cat="diplomacy" type="button">对外外交 <span class="tab-cnt">0</span></button>
+          <button class="sec-tab" data-cat="military" type="button">军事 <span class="tab-cnt">0</span></button>
+      </div>
+      <div class="nav-controls">
+        <button class="shock-toggle" id="shockOnlyBtn" type="button">⚡ 高冲击 (0)</button>
+        <input class="search-box" id="searchInput" type="search" placeholder="搜政治、经济、外交、防务、民生…" aria-label="搜索简报" />
+        <div class="view-switch" role="group" aria-label="视图切换">
+          <button class="view-btn active" data-view="grid" type="button">上图卡片</button>
+          <button class="view-btn" data-view="split" type="button">左图列表</button>
+          <button class="view-btn" data-view="brief" type="button">极简早报</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="snapshot-banner">历史存档期次：<strong>2026-12-11</strong> · <a href="../index.html">返回最新一期简报 →</a></div>
+    <section id="feedContainer"></section>
+
+    <footer class="page-footer">
+      <div class="footer-top">
+        <div>仅供内部研究参考 · 新闻内容与配图版权归原媒体所有</div>
+        <div class="tabular">AI 中文实证提炼 · 信源连通 14/14 · v2.2.0</div>
+      </div>
+      <div class="footer-sources" id="sourceStatus"></div>
+    </footer>
+  </main>
+  </div>
+</div>
+
+  <div class="reader-backdrop" id="readerModal" role="dialog" aria-modal="true" aria-labelledby="readerTitle">
+    <div class="reader-sheet">
+      <div class="reader-head">
+        <div class="reader-head-meta" id="readerMeta"></div>
+        <div class="reader-head-actions">
+          <button class="util-btn" id="readerPrevBtn" type="button">← 上一篇</button>
+          <button class="util-btn" id="readerNextBtn" type="button">下一篇 →</button>
+          <button class="util-btn util-btn-accent" id="readerCloseBtn" type="button" aria-label="关闭阅读窗">✕ 关闭</button>
+        </div>
+      </div>
+      <div class="reader-scroll" id="readerBody"></div>
+      <div class="reader-foot" id="readerFoot"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    const ARTICLES = [{"id": "afd8edaec84ab919", "category": "economy", "category_label": "经济", "category_full": "经济：发展、产业、财税、金融与贸易", "category_kicker": "ECONOMY, FINANCE & TRADE", "title": "亚银下调柬2027年经济增长预期至4.5%", "raw_title": "ADB trims Cambodia’s 2027 growth forecast to 4.5%", "summary": "亚银下调柬2027年经济增长预期至4.5%，具体细节与最新进展请查阅原文报道。", "body_text": "", "body_zh": "", "detail_points": [], "image_url": "", "source_name": "Khmer Times", "lang": "en", "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbklNbmdZcHQ1c0Uxd2l1WXFBTnJ6eVp1blVSYllJSEduZ2VzNkNfWE5zUGFqZU1HYnNpNDNSUVE2Rl9lYkVhSHZORHZUVDBSQWlzM2hJaU82LWdVQkNUak5mMUJjWmp2alhOV1dXTENtOWFqTk8yQ0E1LThjU2hmR3BmeWdKNUtsNFEtR1RINzM?oc=5", "direct_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbklNbmdZcHQ1c0Uxd2l1WXFBTnJ6eVp1blVSYllJSEduZ2VzNkNfWE5zUGFqZU1HYnNpNDNSUVE2Rl9lYkVhSHZORHZUVDBSQWlzM2hJaU82LWdVQkNUak5mMUJjWmp2alhOV1dXTENtOWFqTk8yQ0E1LThjU2hmR3BmeWdKNUtsNFEtR1RINzM?oc=5", "published_at": "2026-12-10T17:22:27+00:00", "published_display": "12-11 01:22", "event_date": "2026-12-11", "importance": 4, "shock_level": "medium", "sentiment": "negative", "sentiment_score": 0.3, "policy_flag": true, "entities": ["ADB", "柬埔寨"], "tags": ["ADB", "柬埔寨"], "processed_mode": "llm", "summary_basis": "snippet", "source_count": 1, "related_sources": [{"source_name": "Khmer Times", "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbklNbmdZcHQ1c0Uxd2l1WXFBTnJ6eVp1blVSYllJSEduZ2VzNkNfWE5zUGFqZU1HYnNpNDNSUVE2Rl9lYkVhSHZORHZUVDBSQWlzM2hJaU82LWdVQkNUak5mMUJjWmp2alhOV1dXTENtOWFqTk8yQ0E1LThjU2hmR3BmeWdKNUtsNFEtR1RINzM?oc=5"}]}, {"id": "6b0be3423d9f59b5", "category": "economy", "category_label": "经济", "category_full": "经济：发展、产业、财税、金融与贸易", "category_kicker": "ECONOMY, FINANCE & TRADE", "title": "DPs预测2027年柬基础设施支出达18.3亿美元", "raw_title": "DPs forecast $1.83B Cambodia infrastructure spend in 2027", "summary": "DPs预测2027年柬基础设施支出将达18.3亿美元。", "body_text": "", "body_zh": "", "detail_points": [], "image_url": "", "source_name": "Khmer Times", "lang": "en", "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeldneVJFd3h3ZEpCeUlCYmlwUmI1MlFveGtJbWJiSmtLN2JKZ0RnMmo3RElzNGl2dTJoQ3Jxc0xXXzFvSUZSbVd1eGlLSElEYllaQmlaZHlkZEY4bEFzWFdkdy1Ubnp2b1NoV3cwX2J5djl4aHkwb0dQNXR6di1zMTl2dVFya0loeE1zd0dBZ0dhRm9oYUFrdlhKMjk?oc=5", "direct_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeldneVJFd3h3ZEpCeUlCYmlwUmI1MlFveGtJbWJiSmtLN2JKZ0RnMmo3RElzNGl2dTJoQ3Jxc0xXXzFvSUZSbVd1eGlLSElEYllaQmlaZHlkZEY4bEFzWFdkdy1Ubnp2b1NoV3cwX2J5djl4aHkwb0dQNXR6di1zMTl2dVFya0loeE1zd0dBZ0dhRm9oYUFrdlhKMjk?oc=5", "published_at": "2026-12-10T17:18:40+00:00", "published_display": "12-11 01:18", "event_date": "2026-12-11", "importance": 4, "shock_level": "low", "sentiment": "neutral", "sentiment_score": 0.3, "policy_flag": true, "entities": ["DPs", "柬埔寨"], "tags": ["DPs", "柬埔寨"], "processed_mode": "llm", "summary_basis": "snippet", "source_count": 1, "related_sources": [{"source_name": "Khmer Times", "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeldneVJFd3h3ZEpCeUlCYmlwUmI1MlFveGtJbWJiSmtLN2JKZ0RnMmo3RElzNGl2dTJoQ3Jxc0xXXzFvSUZSbVd1eGlLSElEYllaQmlaZHlkZEY4bEFzWFdkdy1Ubnp2b1NoV3cwX2J5djl4aHkwb0dQNXR6di1zMTl2dVFya0loeE1zd0dBZ0dhRm9oYUFrdlhKMjk?oc=5"}]}];
+    const SOURCES = [{"id": "cir_en", "name": "Cambodia Investment Review", "lang": "en", "count": 10, "error": null}, {"id": "gnews_zh_finance", "name": "中文柬埔寨政经快讯", "lang": "zh", "count": 8, "error": null}, {"id": "bing_trade", "name": "关税、运河与外资（Bing）", "lang": "en", "count": 12, "error": null}, {"id": "gnews_en_intl", "name": "国际外媒柬埔寨政经", "lang": "en", "count": 1, "error": null}, {"id": "bing_macro", "name": "宏观与多边评估（Bing）", "lang": "en", "count": 10, "error": null}, {"id": "bing_politics", "name": "政局与治理（Bing）", "lang": "en", "count": 11, "error": null}, {"id": "gnews_en_country_7dim", "name": "柬埔寨外交防务与社会生态动态", "lang": "en", "count": 10, "error": null}, {"id": "bing_official", "name": "柬埔寨官方机构（NBC/CDC/财政部/CSX）", "lang": "en", "count": 3, "error": null}, {"id": "gnews_en_local", "name": "柬埔寨本土英文主流报刊", "lang": "en", "count": 11, "error": null}, {"id": "gnews_en_policy", "name": "柬央行与财税政策线索", "lang": "en", "count": 11, "error": null}, {"id": "gnews_en_trade", "name": "柬贸易、关税与FDI", "lang": "en", "count": 7, "error": null}, {"id": "gnews_en_credit", "name": "柬银行与小额信贷风险", "lang": "en", "count": 6, "error": null}, {"id": "bing_policy", "name": "监管、财税与金融政策（Bing）", "lang": "en", "count": 6, "error": null}, {"id": "bing_credit", "name": "银行、MFI与地产信用（Bing）", "lang": "en", "count": 7, "error": null}];
+    const BRIEFING_MD = "# 柬埔寨国别动态每日简报 (2026-12-11)\n> 更新时间：2026-12-11 03:29 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 2 条（高冲击候选 0 条）\n\n## 2. 经济：发展、产业、财税、金融与贸易（2 条）\n\n1. **亚银下调柬2027年经济增长预期至4.5%**\n   - 亚银下调柬2027年经济增长预期至4.5%，具体细节与最新进展请查阅原文报道。\n   - 来源：Khmer Times（12-11 01:22） | 情绪：偏空 | 主体：ADB / 柬埔寨 | [原文](https://news.google.com/rss/articles/CBMikAFBVV95cUxQbklNbmdZcHQ1c0Uxd2l1WXFBTnJ6eVp1blVSYllJSEduZ2VzNkNfWE5zUGFqZU1HYnNpNDNSUVE2Rl9lYkVhSHZORHZUVDBSQWlzM2hJaU82LWdVQkNUak5mMUJjWmp2alhOV1dXTENtOWFqTk8yQ0E1LThjU2hmR3BmeWdKNUtsNFEtR1RINzM?oc=5)\n\n2. **DPs预测2027年柬基础设施支出达18.3亿美元**\n   - DPs预测2027年柬基础设施支出将达18.3亿美元。\n   - 来源：Khmer Times（12-11 01:18） | 情绪：中性 | 主体：DPs / 柬埔寨 | [原文](https://news.google.com/rss/articles/CBMinAFBVV95cUxQeldneVJFd3h3ZEpCeUlCYmlwUmI1MlFveGtJbWJiSmtLN2JKZ0RnMmo3RElzNGl2dTJoQ3Jxc0xXXzFvSUZSbVd1eGlLSElEYllaQmlaZHlkZEY4bEFzWFdkdy1Ubnp2b1NoV3cwX2J5djl4aHkwb0dQNXR6di1zMTl2dVFya0loeE1zd0dBZ0dhRm9oYUFrdlhKMjk?oc=5)\n";
+    const EVENTS_CSV = "country_code,country_zh,country_en,event_date,published_at_cn,category_code,category_label,shock_level,policy_flag,sentiment,sentiment_score,importance,entities,title,summary,source_name,lang,url,processed_mode\r\nKH,柬埔寨,Cambodia,2026-12-11,2026-12-11 01:22:27,economy,经济：发展、产业、财税、金融与贸易,medium,1,negative,0.3,4,ADB; 柬埔寨,亚银下调柬2027年经济增长预期至4.5%,亚银下调柬2027年经济增长预期至4.5%，具体细节与最新进展请查阅原文报道。,Khmer Times,en,https://news.google.com/rss/articles/CBMikAFBVV95cUxQbklNbmdZcHQ1c0Uxd2l1WXFBTnJ6eVp1blVSYllJSEduZ2VzNkNfWE5zUGFqZU1HYnNpNDNSUVE2Rl9lYkVhSHZORHZUVDBSQWlzM2hJaU82LWdVQkNUak5mMUJjWmp2alhOV1dXTENtOWFqTk8yQ0E1LThjU2hmR3BmeWdKNUtsNFEtR1RINzM?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-11,2026-12-11 01:18:40,economy,经济：发展、产业、财税、金融与贸易,low,1,neutral,0.3,4,DPs; 柬埔寨,DPs预测2027年柬基础设施支出达18.3亿美元,DPs预测2027年柬基础设施支出将达18.3亿美元。,Khmer Times,en,https://news.google.com/rss/articles/CBMinAFBVV95cUxQeldneVJFd3h3ZEpCeUlCYmlwUmI1MlFveGtJbWJiSmtLN2JKZ0RnMmo3RElzNGl2dTJoQ3Jxc0xXXzFvSUZSbVd1eGlLSElEYllaQmlaZHlkZEY4bEFzWFdkdy1Ubnp2b1NoV3cwX2J5djl4aHkwb0dQNXR6di1zMTl2dVFya0loeE1zd0dBZ0dhRm9oYUFrdlhKMjk?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-10,2026-12-10 21:18:56,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.7,4,Funan Techo Canal,柬中签署关于德崇扶南运河基础设施的换函,柬埔寨与中国签署换函，支持德崇扶南运河基础设施项目。,Khmer Times,en,https://news.google.com/rss/articles/CBMivAFBVV95cUxPRnRTTjMtaUZTOF9ublo1U29QOTJBX29kd1FXOHNlc08ydzBzVUNyVURldkdBNDV5UzBvOFJlWFB4VWxRcWdxM1Z0by16ai01WDBXTGpyVEpmWE9scmhTQ1B1Nk1qWDFmTk9SYTRTU0UwNk5sZlVQUWFUU204Qlp6bElaNWFJdVh1Q0xQVTBLRUMxRC1ESjJwTmhVLTRRdHAwc2dBNGNPLXgzWmpRYm9kWGtWb3VrNGNSTU56NQ?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-10,2026-12-10 18:45:00,society,社会：教育、医疗、民生与公共安全,low,1,positive,0.6,3,Anti-Cybercrime Laboratory,印柬计划在警察学院建立反网络犯罪实验室,印度与柬埔寨计划在警察学院建立反网络犯罪实验室，加强网络安全合作。,The Star,en,https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdm5VZUVTNnZGNUFkRUVIYVBrRmFBalg2ZF9NZEJ4RWZPZ21RU3NJZnBLZVpYZFFxdmZoUnc5QmxVZ0Joa3otZGNCQjNPZ3V1dF9FVDBqRnVUVkxaT1BrQ3IwVF9RRUJyd3BHUG1uTWdndmVUWVFrMnZHV0Q3ZEJqclpJOUpaaTJGbXdCN3hnVWlFanB2YUlNdTh3akRiOHVpeTZsOVlEVzdMb1huanNLVmpzWU1IbFgtSHpzR192TlRyMTlLTGFlelVRM1V0UVlv?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-10,2026-12-10 18:21:36,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.5,4,Phnom Penh to Bavet expressway; Cambodia; Southeast Asia,柬埔寨至越南边境高速路将促进制造业发展,柬埔寨135公里的金边至 Bavet 高速路将缩短货运时间，促进区域出口。,Civil Mentors Official,en,https://www.msn.com/en-us/news/other/the-135-km-phnom-penh-to-bavet-expressway-that-could-pull-cambodia-into-southeast-asia-s-next-manufacturing-boom/vi-AA2jia3k,llm\r\nKH,柬埔寨,Cambodia,2026-12-10,2026-12-10 18:19:28,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.3,3,Angkor Resources; Block VIII drilling tender; Cambodia,柬埔寨批准Angkor Resources Block VIII钻探招标,柬埔寨批准Angkor Resources Block VIII钻探招标。,Yahoo Finance,en,https://news.google.com/rss/articles/CBMijwFBVV95cUxNVXpsbWVWV0c2NnBkcndYM2VwSnR3aXVkRnFhREV6cEo0NnFlbU9JMUNVa2ptZGRpX3FCQTVScUVNLXhQWjNVV19kZEQ0ZUVkZm5OYkh0dWUycWlLNG94WFI0WDJBMUcwRUlQRUlteFdqakZBSGVtajZjX3RGazk0cF9QMGNYRXNKTkZSMVFnZw?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-10,2026-12-10 18:06:41,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.3,4,APD银行; NBC,APD需在21天内处理储户或面临NBC法律行动,柬埔寨央行NBC要求APD银行在21天内解决储户问题，否则将采取法律行动。,Kiripost,en,https://news.google.com/rss/articles/CBMiowFBVV95cUxNby1uRlQtTHF5QW80QkhjZWUtUVJOU3lLNWljZk1tNktJdHpKQjkzLUY2dHNPRVdLa25aZElzTmF6OE5KOVpPVnJNM2Z6OXQ2RjFnZVdaaTdSUEtubURKT092Vnl0dmVRYWdKTWtrVlJhdVpOTFQxYmlZOVJkVDNCakRMendoU2FXRHNDbXBGbFpyWmpPTzFhS2hCSGxRV3FVcFFj?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-10,2026-12-10 17:06:00,diplomacy,对外外交：国际交往与双多边合作,medium,1,negative,0.4,4,Cambodia; Prak Sokhonn; Russia,柬外长寻求俄罗斯归还被诱骗参战的公民,柬外长Prak Sokhonn与俄罗斯大使会面，寻求归还被诱骗参战的公民。,cambojanews,en,https://cambojanews.com/prak-sokhonn-asks-russia-to-return-cambodians-allegedly-tricked-into-ukraine-war/,llm\r\nKH,柬埔寨,Cambodia,2026-12-10,2026-12-10 17:04:24,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.3,4,APD银行; NBC,柬埔寨央行通报APD银行三项筹资方案及兑付现状,柬埔寨央行通报APD银行三项筹资方案及兑付现状，涉及银行业监管。,柬华日报,zh,https://news.google.com/rss/articles/CBMiV0FVX3lxTFBCUWY3UlFGSF9CNlVTSm13Z3lxWU03VTJfaFZsUEwzMC14TmlfRGRkQTh6OW9aU2Fya3pmZFFQTC1FRS1SVEM1OFhLWTFvdUFremZaUlpIYw?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-10,2026-12-10 16:36:35,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.6,4,柬埔寨; 德崇扶南运河; 中国,中国援助柬埔寨德崇扶南运河配套项目,中国与柬埔寨签署德崇扶南运河项目配套道路桥梁工程立项换文仪式,东盟头条,zh,https://news.google.com/rss/articles/CBMiS0FVX3lxTE5zVGlKV2puYkJrSURrR1Rsbk5fX1pQeGFxaU10TTBqRFNPSVlGM3pQaWhMSEhQZjBPSkt5T3R1MkRVc1NzYjJ6c3BjQQ?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-10,2026-12-10 16:35:40,economy,经济：发展、产业、财税、金融与贸易,low,1,neutral,0.4,3,柬埔寨; 空运; 乘客数量,柬埔寨空运增长12% 航客下降,柬埔寨空运量增长12%，但乘客数量下降，俄罗斯航线将于12月24日开通,Kiripost,en,https://news.google.com/rss/articles/CBMivgFBVV95cUxNYko1UDdsNGZHbWV4VEdvbWRYdWRFeG1xS1Q5b0RXcHUyNzY5UVM2OW1hUnVDOFBLbXNFOEhJMDU5SFVQeGplT003Ri1IOG5fNk5uX0hJY1JnbGZISVRvcXhucmlvV2J3UklmYjh1S1psOWM1bmp6TGVZenU0bTZabk14Q0NoNF9rQzROQ2VBX3NadGVfUXVoMVlYRVNCYm9xRHZtVTRsbGNMQTc4czJzVGpFMkpqMm9xQlpnVE93?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-10,2026-12-10 16:23:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,negative,0.3,4,美国; 柬埔寨; 汽车业,美国关税影响柬埔寨汽车业,美国征收关税影响柬埔寨汽车业，柬埔寨正努力提升汽车业竞争力,柬中時報,zh,https://news.google.com/rss/articles/CBMiR0FVX3lxTFBaM1BEb3hxMVR4NmwxSWhZXzNEYmpmVmFlVENwOUlVY1FjRXVUSWxaY3JwNFo3eW5sLTYyRDRzQ2NTRThsRldr?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-10,2026-12-10 16:22:56,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.5,4,柬埔寨; 世界银行; 洞里萨湖,柬埔寨与世界银行探讨水资源合作,柬埔寨与世界银行讨论洞里萨湖流域长期投资规划，旨在加强水资源管理与利用。,东盟头条,zh,https://news.google.com/rss/articles/CBMiS0FVX3lxTE54b1N2RTVjZkc4Z3RZMElDYm9mOFQ3elozcEtFY3dtNjZiMThWRDFpeEJlcXhEQ3ZtSWV5eHBDcG9RM0M0czhsa01yTQ?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-10,2026-12-10 16:17:01,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.5,4,洪玛奈; 柬埔寨; 汽车制造与组装业,洪玛奈呼吁本土投资者进军汽车制造与组装业,柬埔寨首相洪玛奈呼吁本土投资者进军汽车制造与组装业,柬华日报,zh,https://news.google.com/rss/articles/CBMiV0FVX3lxTFBObjJRYW1leEVobUVna0xEbDBxcG4yLWI1MEdwSEZyRVVWdjEydmpxMzB6dENqS0U2THlVSkFnODc3NW4zVmxuMG1TOU1aM1RzUGZ0elgxdw?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-10,2026-12-10 15:52:30,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.5,4,洪玛奈; 柬埔寨; 汽车产业,柬埔寨首相洪玛奈：政府正推动汽车产业向技术密集型转型现有15家汽车组装厂其中10家已投入运营,柬埔寨首相洪玛奈表示政府正推动汽车产业向技术密集型转型，目前已有15家汽车组装厂，其中10家已投入运营,东盟头条,zh,https://news.google.com/rss/articles/CBMiS0FVX3lxTE5QS0ZrV2NjYzlQQjJYSTVoSzZrQzNSdFNvanhZV254TGxrdmFfbURiWTNSWmFyd3E5a283LV9xZTFxN00taU9nSi1tTQ?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-10,2026-12-10 15:29:43,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.6,4,柬埔寨; 投资项目; 就业岗位,柬埔寨批准21个投资项目，预计创造2.9万个就业岗位,柬埔寨批准21个投资项目，预计创造2.9万个就业岗位，总投资额达9.68亿美元,Kiripost,en,https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdGFNNGNQb0dxbncyN3dIaVJQTDNrZmJhYy1nVzEta0VLdi02OHZ5N1I2aWxZZ3Q5RE45UnFTMGNZb1VDS1pmd1Q0WUE1aGhWSlRCVkVvdHdtRldZQXQ5bW9od1JLcDlObEVCVlRsaHBmTjQwWUR2RlBLM0pTYjVaR3Vfbk95VlRuNW0xYmU0NTcwWWxjQ2daU0I0aUJaaG5JUU9DZ3VRY2djMGRBcHlJNFVCTFRCUkhT?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-10,2026-12-10 15:16:16,politics,政治：党政会议、政策、法治与治理,medium,1,negative,0.3,4,柬埔寨反腐败组织,柬埔寨反腐败组织推动反腐,柬埔寨反腐败组织呼吁政府加强反腐力度，全球排名下滑。,CamboJA News,en,https://news.google.com/rss/articles/CBMiiwFBVV95cUxQc0J0ZlFWQTZUeEpFNFVlTUFPRTV6WkVmR3RJOE5iVW1zb3dnVkpYWkI3RncxbGc2LUdYTkVfcFhSaE16RFFUa2x0ajc2NE9kZkJ6R2JqQXc0MXFzS19DcVRBWGw4VUVZLVJ5SDhNdVg5R3RCeDFTbm9jR1NRYVdsdm15X2xFeGNfZXd3?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-10,2026-12-10 15:09:05,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.3,4,,柬埔寨前11个月国际贸易增长五分之一,柬埔寨前11个月的国际贸易增长了五分之一。,Phnom Penh Post,en,https://news.google.com/rss/articles/CBMirgFBVV95cUxOcmxBclFGUHhDWUpCZ0RuaWJrUF81cjVtMXk0ZnNvNjR2cWVxenJaNXp5WTVZMjhhTndtMGZKVm5JYlNpaHhsbWNYY3hrYkIzY2YtVmM5RlUxS05aTnZaamJaeW5tT21GclJFTUVONDBuZE1GWWRPYWxEN2ZZM1JwWmFlenRTR2VsRUR6bXNmUjVCNVFUNWlvR2VDQWhzb1FfWlRjT2lEU0p1czJWZ2c?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-10,2026-12-10 14:58:00,diplomacy,对外外交：国际交往与双多边合作,low,0,neutral,0.5,3,白俄罗斯; 柬埔寨,白俄罗斯准备向柬埔寨供应设备,白俄罗斯准备向柬埔寨供应设备，但未提及具体合作细节。,СБ. Беларусь сегодня,en,https://news.google.com/rss/articles/CBMie0FVX3lxTE5UUllXT21hN0RSS0hYSE5LT3lWV1lKS2twUWJEeDREUWt6TWNKbTlBUmd0TXRRU2doZVRlVk94aWRGWGxvbGR4ZzNsWG56cS1CdG5ZZXRnRGo0V0NPT0RfOE9jZEQzNlZ4dmJYbldGdzZTdTA1RjVtVko5cw?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-10,2026-12-10 14:48:00,economy,经济：发展、产业、财税、金融与贸易,low,0,positive,0.7,3,Unity Metals; 柬埔寨; O'Phlay金矿,Unity Metals在柬埔寨O'Phlay金矿发现垂直深度达350米,Unity Metals在柬埔寨O'Phlay金矿发现垂直深度达350米，钻孔26DDCM008发现62.6米含金量1.1克/吨。,kalkine,en,https://kalkine.com.au/news/mining/unity-metals-limited-asxum1-extends-ophlay-gold-discovery-to-350-metres-vertical-depth-in-cambodia,llm\r\nKH,柬埔寨,Cambodia,2026-12-10,2026-12-10 12:30:04,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.6,3,洪玛奈; 柬埔寨; 汽车零部件,洪玛奈呼吁汽车制造商与柬企业合作生产汽车零部件,柬埔寨首相洪玛奈呼吁汽车制造商与柬企业合作生产汽车零部件。,Phnom Penh Post,en,https://news.google.com/rss/articles/CBMitgFBVV95cUxPLU5hX0Y0VzktTzVfSVBETlp4cDBqOHZ2RXZKOEtiSFkyelV2TUdkUXR1Zmw3NU1mQUlCTUZBYThmQ2dseTBsOGZYRXE1WnhRRWhtQlFoMklHQVM3RmdsbkN3SE52OWlPWXNyTEFNSEcwc0Uxc1g5TzJxWm0yM29WLURIMFVjdnBUNmNlYXRvT2FpYXNneWNDWmFRa1lObU5WTG5hRGt4bDZhWEhBN0NBdjRTLW9Ldw?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-10,2026-12-10 11:45:45,diplomacy,对外外交：国际交往与双多边合作,medium,1,neutral,0.5,3,Cambodia; South Korea,柬韩关系30周年后的未来,探讨柬埔寨与韩国30周年关系后的未来发展方向。,Phnom Penh Post,en,https://news.google.com/rss/articles/CBMipAFBVV95cUxQcXdMaG1jaG1acWNfMnB5QmJHWVVZV3pTdkU0c041RXhWcGI0dUxUbGxDcDY2eV96Y0J2bFFLYVZEaDIwdE8wSWx5MElyRnExaGRlb0dFNldhc240aEE0Z21VNF9Ua01oQjI4NjMteEVFeS1oQzFiNDc1Y05Ma3lFSXBLWmtvdjBBNnFOY3NKbjJhYmtwekJHeDVCY3RDcVdHYmdKSA?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-10,2026-12-10 11:37:33,culture,文化：文旅、文艺、非遗与体育,low,1,neutral,0.5,2,Cambodia; Khmer civilization,辽宁博物馆展出柬埔寨文物,介绍辽宁博物馆展出的柬埔寨文物，展示高棉文明。,China Daily Global Edition,en,https://news.google.com/rss/articles/CBMiggFBVV95cUxNUGZtREhoNkNrR0RWdTdkVWNQNU5JVjgtZDZSbmhnbUhpZ1ZpVHBFQV9iNkFPVllJQVNFNUVXSW9Zb0gydDJpM2Nvel9oUlA0SlplZ2VxWi1KYlB3d0FqWlhSeFhkbGFHd0xyYWxjVEtIVEtnZ0htQ2kwYW5LUlR2RTRR?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-10,2026-12-10 11:37:00,society,社会：教育、医疗、民生与公共安全,low,1,positive,0.5,4,Future Forum; Cambodia; 2027年政策建议,柬埔寨青年学者提出2027年政策建议,柬埔寨未来论坛发布2027年政策建议，涵盖教育、气候、女性就业等议题。,cambojanews,en,https://cambojanews.com/climate-emergency-digital-id-among-young-researchers-proposals-for-cambodia/,llm\r\nKH,柬埔寨,Cambodia,2026-12-10,2026-12-10 10:57:00,society,社会：教育、医疗、民生与公共安全,medium,1,neutral,0.3,3,Cambodia; 社会安全注册和贡献要求,柬埔寨修订社会安全注册和贡献要求,柬埔寨于2026年11月6日修订社会安全注册和贡献要求，并引入非合规罚款。,ASEAN Briefing,en,https://www.aseanbriefing.com/news/cambodia-new-social-security-rules-employers/,llm\r\nKH,柬埔寨,Cambodia,2026-12-10,2026-12-10 10:55:13,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.6,4,暹粒; 7400万美元; 气候适应,暹粒将获得7400万美元气候适应道路资金,暹粒将获得7400万美元用于建设气候适应性道路，提升基础设施韧性。,Cambodianess,en,https://news.google.com/rss/articles/CBMikAFBVV95cUxOZ3pYY3R4dkJGM2psTUxhUGU3ZGZ6RElLcnVMa1p2T3h1VXgyN1pkRnJNdlkxUXJMdjZXU2NUT1h6RkotV2o2TWp0RzRnX1NTMm9mSmF2dkd1dGw5NXJUdEJvaEpENHN3VU5PaHR5NGt1R0VxX3AzTFozby04SE1sYzVzQkxqNnoxTlBEbzdFZV8?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-10,2026-12-10 10:14:27,military,军事：国防建设与防务安全,medium,1,neutral,0.4,4,柬埔寨; 俄罗斯; 军事人员,柬埔寨寻求俄罗斯支持归还军事人员,柬埔寨寻求俄罗斯支持，希望迅速归还被扣押的军事人员。,Phnom Penh Post,en,https://news.google.com/rss/articles/CBMisgFBVV95cUxQYlZERV8zcjY3QnlWeGFjYW9udVlxU0Y5MHhGWEQtTFp1ZDJBRzFzYTJ5Vk40bXJVNzJsdC00bXVELUpZRENtOFpDbHVpbXFJS1VBLTNzSXB3MDBWVFNwcDBKbUIxWUQtS0YzUUl2QjN2aDVFa180eG1tc290MEVhclJSQXBnQ0NacXZGXzJCcWg5RGhBMVdHem1vZ2Z0QkthQUxLeEtoQV9ZRE9tbXQ4NUFn?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-10,2026-12-10 10:10:00,military,军事：国防建设与防务安全,low,1,positive,0.6,4,越南; 老挝; 柬埔寨,越南强调与柬老三国军事合作,越南副防长表示，越南将优先加强与老挝和柬埔寨的军事关系。,happyvietnam.vnanet,en,https://happyvietnam.vnanet.vn/en/vietnam-laos-cambodia-defence-cooperation,llm\r\nKH,柬埔寨,Cambodia,2026-12-10,2026-12-10 09:43:39,military,军事：国防建设与防务安全,medium,1,neutral,0.3,4,柬埔寨; 俄罗斯,柬埔寨寻求俄罗斯协助寻找并遣返涉嫌参与军事行动的国民,柬埔寨请求俄罗斯协助寻找并遣返涉嫌参与军事行动的国民。,គណបក្សប្រជាជនកម្ពុជា,en,https://news.google.com/rss/articles/CBMiUkFVX3lxTE5XWmhSR0gySm5MMEstSFFrb0VFWHFrYTluZDZCZ1hvN1ZjTXQzaFgxdnhEVEo1d1g0UWNVZkI0TTlqUVlzT0JEWGZUNUtyeXQtdmc?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-10,2026-12-10 09:17:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.4,4,世界银行; 柬埔寨; 经济增长,世界银行建议柬埔寨提高生产力，降低费用，加强本地供应商,世界银行预计柬埔寨2026年经济增长将放缓至3.5%，建议提高生产力、降低成本并加强本地供应商。,Cambodia Investment Review,en,https://cambodiainvestmentreview.com/2026/12/10/world-bank-urges-cambodia-to-lift-productivity-cut-costs-and-strengthen-local-suppliers-to-drive-growth-downgrades-2026-growth-forecast-to-3-5/,llm\r\nKH,柬埔寨,Cambodia,2026-12-10,2026-12-10 08:50:00,society,社会：教育、医疗、民生与公共安全,low,1,neutral,0.3,3,柬埔寨; 韩国游客; 安全保障,柬埔寨的安全保障措施能否吸引韩国游客回归,柬埔寨表示已不再被视为韩国游客的高风险目的地，但仍需强调安全保障以恢复游客信心。,cambodianess,en,https://cambodianess.com/article/cambodias-safety-reassurance-is-a-positive-signal-but-can-it-bring-korean-tourists-back,llm\r\nKH,柬埔寨,Cambodia,2026-12-10,2026-12-10 08:27:30,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.6,4,\"KOFI Co., Ltd.; 柬埔寨干达省\",KOFI在柬埔寨开设咖啡加工设施,KOFI公司在柬埔寨干达省开设咖啡加工设施，计划创造超过50个就业机会，以提升国内咖啡产业价值。,Cambodia Investment Review,en,https://cambodiainvestmentreview.com/2026/12/10/kofi-opens-coffee-processing-facility-to-keep-more-value-in-cambodias-coffee-industry/,llm\r\nKH,柬埔寨,Cambodia,2026-12-10,2026-12-10 07:39:05,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.8,4,ABA Bank; 《银行家》,ABA银行连续八年获《银行家》年度银行奖,ABA银行连续八年获得《银行家》年度银行奖，彰显其金融实力和数字创新。,Cambodia Investment Review,en,https://cambodiainvestmentreview.com/2026/12/10/aba-named-bank-of-the-year-2026-by-the-banker-for-the-eighth-time/,llm\r\nKH,柬埔寨,Cambodia,2026-12-10,2026-12-10 07:26:12,diplomacy,对外外交：国际交往与双多边合作,low,1,positive,0.5,3,柬埔寨; 中国,柬中将加强旅游推广和投资推介,柬埔寨和中国将加强旅游推广和投资推介，促进双边合作。,Khmer Times,en,https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ180QVVJbzF0azhHc2pES2YxQU4xdk5weHIwdHdOWWlrOG1NbkpsWnF1dFZkLXBLSEI1c2JFZ2k2dDUydllMSEZGMHRyS0FsMFBKNUtDdENieDlLMjJsUGstUEF2Vk9LQm5kMmJHRDJHTWpzdDNfM0xFZkRmMmhUVkhXS2FHMExzRWlEd05NUzBZOFNoUzB3b0ZNTGlDWThHS0RUbGMwRnAzblBWb1JR?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-10,2026-12-10 07:23:11,military,军事：国防建设与防务安全,medium,1,neutral,0.3,4,柬埔寨; 俄罗斯,柬寻求俄协助寻找并遣返参与军事行动的本国公民,柬政府请求俄罗斯协助寻找并遣返涉嫌被招募参与军事行动的本国公民。,Khmer Times,en,https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTUh2VTFkalNWeWt2U1N5ZFdLck5jdWdSRW5NRG8wVDdwTlgwNXhFLW43RFhwYzZMYllud3dVRktWME5QdjVocVEyMUtrcEFDUWU3aXBTTzhTc2M0S01vbG5paTM3Q3JvMEs1amdyRWJwelZOdmNvMGdJalhhdUlCLUNEMjB1akJGd1BXSDJFbFd5aDFfQm55aG9qeml0WVlvdTYwN1k2ZUNoRFFEbzVWTkVxaG1nZEQybktVbld3YnlqcGRlTkpmcVBjcmJJTFNpODN4T0E5bU51OENtY0tn?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-10,2026-12-10 07:15:01,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.5,4,柬埔寨; 出口,柬出口强劲缓解经济增长放缓,尽管2026年经济增长放缓至3.5%，但强劲的出口为柬埔寨提供了缓冲。,Khmer Times,en,https://news.google.com/rss/articles/CBMioAFBVV95cUxQSlZ6V2ZCZkQ0ak9jbmYxb003dk1uZUtLeDMzMTdHdm0wTk54dWZOOHh0NG9OVENONzlBNjhMeXRDX2F3eF91TEh6d0lNQmFzeDE3WWpkZTBIeVY5Q184b2I1LWVDU3NoSFgzd1pDaUR0NDBieWMwX1BxbEw3OWZTX2k5UWdHNXZ2NE9uSmItaTV6N0Zvd3NwV1M5LVpWNTJq?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-10,2026-12-10 07:00:16,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.6,4,柬埔寨; 中国; 供应链,柬欲吸引中国投资以强化本地供应链,柬政府计划吸引中国投资以增强本地供应链的稳定性。,Khmer Times,en,https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRmJaN3BLWk9iSVBSY3VnZWNxdzNXdHYxNEhhNncySXhMVi1fZWlqTFA3VC1XaEN0b3ViZ0VCWnJQMmh2SGswSTNmT21iZUFsLVc0MVEwalU5UWNkN2lIVmcxMnpralFSVlJMSnZyVDNFVjFRNFhJQW0zZHRrZnhRcE1nRTRDaGliZ0ZRMDRtZmZ3Sk5sbVNMcnN1bEk1Q2NMdkUtNExFYkg2dw?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-10,2026-12-10 06:13:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,negative,0.2,4,柬埔寨; 经济增长; 出口,柬埔寨出口导向型经济增长模式面临挑战,柬埔寨经济增长将从2025年的5.3%放缓至2026年的3.5%，反映出出口增长与家庭和企业财务状况脱节的问题。,Devdiscourse,en,https://www.devdiscourse.com/article/business/4018885-cambodias-economic-slowdown-exposes-the-cracks-in-its-export-led-growth-model,llm\r\nKH,柬埔寨,Cambodia,2026-12-10,2026-12-10 05:53:18,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.7,4,亚洲开发银行; 柬埔寨; 公路建设,亚银批准3000万美元贷款支持柬公路建设,亚洲开发银行批准3000万美元贷款，用于支持柬埔寨公路建设。,中国新闻网,zh,https://news.google.com/rss/articles/CBMiaEFVX3lxTE5NWDJ4TGhDV2lQOFJWeXVIRzNYclpoRC1uVEhvb1ZpbklxTVZMVENKbVVSNmlMV0Nkc1hkWlRUb3lqZFpPeEw3bGxKNTZxRHZqU1ZvQ2lDS1E3R2Y3QUtLNU1oU3dhOXJK?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-10,2026-12-10 01:39:28,military,军事：国防建设与防务安全,medium,1,positive,0.5,4,柬埔寨; 中国,柬中‘金色巨龙’军演结束，呼吁提升国防现代化,柬埔寨与中国结束‘金色巨龙’军演，强调提升国防现代化水平。,Khmer Times,en,https://news.google.com/rss/articles/CBMirwFBVV95cUxNRHE1cU13eFBuV2pub2xrNDg2UnJ3Wk82cEpjSHRSTU5JdGtuODVpUEo2a2JnVGhsVFRYamZDRUdSVFBXdEg3SlJzUnY5bHc2UWJhQjcyZTJLNUx2QlJITUliS09zd1g4MlRiamQxUmF0cTVIS3h5VFpMd3lNQmN2a2FJLWd5TjBQc0hscUNiTjBERWJZNHJacEduMVdrYmV5cmI0OTBMVmNhbVhsd2FB?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-10,2026-12-10 01:24:31,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.7,4,71.2亿美元; 柬埔寨发展理事会,柬批准71.2亿美元投资,柬埔寨批准71.2亿美元投资，涉及多个领域，总额达71.2亿美元。,Khmer Times,en,https://news.google.com/rss/articles/CBMinAFBVV95cUxQck9kWVpJVTV3bW84clliNVJ2ZkFGbUNsSHFPNzZnWXRDYnR5QnVUdUluWWp3Rk1WWVVpVFFGTUdULU1YUy1ycjJrY3d6cm1zRlQySC1WWW5VcmlfUGxfcDNUYWlRU1YwRTJJSUhyZkEzR2pQTVBkRTkwNGxfd29zR3lkQjc1QjdtdDFmaFN3UlN5d2YwREFVd2w4WGM?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-10,2026-12-10 01:22:55,economy,经济：发展、产业、财税、金融与贸易,medium,1,negative,0.4,3,世界银行; 柬双速经济增长,柬双速经济增长引发担忧,世界银行表示，柬双速经济增长模式引发增长担忧，需关注不平衡风险。,Khmer Times,en,https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMGV3VWJTa3gyeHJoSlpYTktheUgwVGljRG1qTXZraUkwOUsydU91V2txMlRESjBPZ2pxSUdwaFVfSHFmRjlfLWNDb0w1dzNfVm1xT3RNRDVUSHQ0WUtVakRsc3pGMEhoZXB2bjRMM3ItYUNfWjNoY0tacnppbXl1aTBKbnY5LVNneG9FUVJJcUpwYkpaN3ZGdFAzTk1CNXltMnV2LTEtY2hhUQ?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-10,2026-12-10 01:18:02,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.3,4,柬埔寨; 海外机构,柬埔寨被敦促利用海外机构促进贸易,柬埔寨被建议利用海外机构促进贸易发展，以增强其国际商业联系。,Khmer Times,en,https://news.google.com/rss/articles/CBMingFBVV95cUxNV2JUNDlaNE40Vk9FNlluMFdWX0NVcUdkX0tZemlqbV9BMkpwZEltTzFSMVR5RTc2SnlPYW95QVo1SDdhczZvLXN5SE8wQ3BicWJwOE9Sd2p4WUd3RDdNMV9iSGhHQ1FHRjl6clNiOGJjT0dnYVZCeDBtcDVLTG42SmdUVWdfaHBvU2lDQ2ZWZTVRVWxUV0VCb2loeEQ3dw?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-10,2026-12-10 01:02:31,diplomacy,对外外交：国际交往与双多边合作,low,1,neutral,0.3,3,柬埔寨; 菲律宾,柬埔寨和菲律宾深化关系,柬埔寨和菲律宾计划在70周年纪念日前深化双边关系。,Khmer Times,en,https://news.google.com/rss/articles/CBMisgFBVV95cUxPQ2xRdUd6dUJhNGVZSHlFQnpYYUNMdVJuWGREYjc3R0tGNlBFZk00WndZbmxudE1RRThJbzhFaXd1Ql9UajlaVzZjVmlQWmVEOTcwd25yaWFsZU9BX2o0VVhlVEdoblhMd1FYWW45VGhwSEI5ZTBUT21wc2ZfUkMtdVo5RFV0ejB1QlNZVTh4bUp4S3FLRFFzYzFOOTh4TDJ6OHB3c2FPcVpZREVGR2NNMHV3?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-10,2026-12-10 00:50:00,military,军事：国防建设与防务安全,medium,1,positive,0.6,4,柬中联合军演,柬中举行最大规模联合军演,柬中两国举行自2016年以来最大规模的联合军事演习，提升军事合作。,Today.Az,en,https://news.google.com/rss/articles/CBMiWEFVX3lxTE0xM0FvbkZLdlc3MzdKTE0zdWVaMXdhTTBEQUlONUVzbFpXWGJQWUNpSmJqMllNeFBZVlQyaUEwUWVmc3h0bExsUExqRHUyYkVjN0w4UnFnc00?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-09,2026-12-09 21:58:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.3,4,白俄罗斯; 柬埔寨; 机械供应,白俄罗斯与柬埔寨讨论机械供应和联合制造项目,白俄罗斯与柬埔寨讨论了机械供应和联合制造项目，计划深化工业合作。,BelTA,en,https://eng.belta.by/economics/view/belarus-cambodia-discuss-machinery-supplies-joint-manufacturing-projects-190132-2026/,llm\r\nKH,柬埔寨,Cambodia,2026-12-09,2026-12-09 21:53:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.7,4,柬埔寨; 大米出口,柬埔寨大米出口首次突破100万吨,柬埔寨大米出口首次突破100万吨，具体细节与最新进展请查阅原文报道。,bne IntelliNews,en,https://www.intellinews.com/cambodias-rice-exports-top-1mn-tonnes-for-first-time/,llm\r\nKH,柬埔寨,Cambodia,2026-12-09,2026-12-09 21:51:26,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.6,4,柬埔寨; 大型投资项目,柬埔寨持续吸引大型投资项目,柬埔寨政府继续吸引大型投资项目，促进经济发展。,中国新闻网,zh,https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrZGZ6VTkzbGN0UTlOcnVMQWxiNC1CblBlWWVSZDFFdXRocFNtczlGX1JZX1FIbm4xRXBxZTVRdVp5VXVPN29SRDNhQkNXR0hqTmJzeUtWeUx0UHhQWVFNUThDYmhIZzRS?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-09,2026-12-09 21:19:47,diplomacy,对外外交：国际交往与双多边合作,low,1,neutral,0.3,3,柬埔寨; 俄罗斯,柬请求俄罗斯归还招募公民,柬埔寨向俄罗斯请求归还被招募的公民。,Stop Russian Recruiters,en,https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWFBJYTZCbk1NNmNoRmtPMVFaTU94dE1VOG1ad3plaFE4dUZta1lsMVJzMGVKU1Juc0RiY2tlNTlhLVBCNUFwUzlOWVBLSW93TkFGWlRpZ0dlZ3RtT3cyVEcwOXZuUENfdmhiNVhaRE1Wbzg1Q2RQMGdkOEs4NHFMUlJNQnV0UV9NU0RZLWQta2RoSk9MempkbV9kQUYydGFYc0JxdnRfczZZVFZydlJmcFVnRzJweXp4akx3?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-09,2026-12-09 20:51:00,military,军事：国防建设与防务安全,medium,1,neutral,0.3,4,中国; 柬埔寨,中国与柬埔寨举行最大规模联合军事演习,中国与柬埔寨举行为期15天的联合军事演习，涉及1626名柬埔寨和1314名中国士兵。,AzerNews,en,https://www.azernews.az/region/268948.html,llm\r\nKH,柬埔寨,Cambodia,2026-12-09,2026-12-09 20:42:12,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.7,4,柬埔寨; 优惠贷款,柬埔寨第三季度获得5.54亿美元优惠贷款,柬埔寨在第三季度获得5.54亿美元的优惠贷款，主要用于基础设施建设。,Khmer Times,en,https://news.google.com/rss/articles/CBMinAFBVV95cUxNREZhcXlnM0RMdm8xYU1ZTEhoYkRYZGVUUXIzT20yNEJXaEx3SjN2OEdfdE5FZmk1MTlMZHpEbEhCUWlOcTc0MDhsSkFGWjdkLTFTZ3k0U3hNZlNDdWJOQjMwX3kxcWQ4TS1pQlZnTHZ4OFFkdUszRGFGWk1sS1dQbzBabU5RU3VESHJrYzZMbXlwT3lTYWxuSHB4YTQ?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-09,2026-12-09 20:36:54,military,军事：国防建设与防务安全,medium,1,positive,0.7,4,洪玛奈; 柬埔寨,洪玛奈重申柬独立外交政策，欢迎与友好国家军事合作,柬埔寨首相洪玛奈表示，柬将继续坚持独立外交政策，并欢迎与友好国家在军事领域的合作。,Khmer Times,en,https://news.google.com/rss/articles/CBMi4gFBVV95cUxQM3FvY0ViR3p6YjZNenVUQV9XQk9ZbGxlbFV6Qk8zWDNtc2pnZ3A4ZkVfUW1ULUk1RGRfYUl6UjMxSmJpVW1VeWdRRnZSalYtY1FiQVNoVkxkWnl4dERXbGtCOWdFcHJCazltcW5aMG0tZHR5dFlibmp6S1BRV2F4N1BTaDAtTTFEOFRPYk9MZDZ0ZllSaWt2ZjE0ZGlLM2VWMXRWdUs1WDJGcG93MGxmbUhjay1vbzdBLS1RMjNNZG9aN1BJbU5TR2k5bFhoMEV0RTNmODh0aTgtdVFHYjZ0YmV3?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-09,2026-12-09 19:47:31,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.6,4,洪森; 柬埔寨,洪森称柬埔寨推进机器人、AI零部件生产,柬埔寨首相洪森表示，柬埔寨正在推进机器人和人工智能零部件的生产，以促进本国制造业的发展。,Khmer Times,en,https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQ3ZJaDVjUWdGbDc1aEM4cHdMOXJFRkFXMXI5NzFsZFJNT1dsazlBd3pJSlFsemU1bC1tbzNUZjVNZk1tbWdjamozZ1NBZm9kTUpWMGdRd085REdabXBJZ0hjN00zeWZNdTU3dTF6UUNmMFE1TW1DaFZXOUNhT1lGc2JGSk95eUhVSGVzQVNiMmJ1QTEyMjVRWXB6TXR4U29sU3hvMkZaNDVQdTBRT3ZPcnFfMnlsZ2V1TUdoSTVzRXo3Rzg?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-09,2026-12-09 19:34:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.3,4,世界银行; 柬埔寨,世界银行报告：柬埔寨2026年经济增长放缓至3.5%,世界银行报告指出，柬埔寨2026年经济增长将从2025年的5.3%放缓至3.5%，主要受生活成本上升、边境中断、旅游业和汇款减少、高家庭债务和信贷紧缩影响。,Xinhua,en,https://english.news.cn/asiapacific/20261209/aac8bc99c0044a0899ea6a206315d918/c.html,llm\r\nKH,柬埔寨,Cambodia,2026-12-09,2026-12-09 19:29:20,diplomacy,对外外交：国际交往与双多边合作,low,1,negative,0.4,3,柬埔寨; 泰国,泰军无视柬抗议，称塔克威寺庙属泰国领土,泰国军队无视柬埔寨抗议，坚持称塔克威寺庙属于泰国领土。,Khaosod English,en,https://news.google.com/rss/articles/CBMizAFBVV95cUxOOUJ1bmtObW9oeEt2ZFpQR3dxQ25RbDR3Mjhmc01ka2YzVTdfRVkyVUhldGdQa2VJVl9aWnViZXpQS1pEQWItRUlmVnp0RWpCbmF1amExYXdjNkhpS0RIM2VXaXBPazY5X3Jna19Zb2RfTTZQNENTaWFlc3JkV3Jic0tPdGV1bnNkbTZVSDBuYjRFaUlkd0RGMEc3by00THVGYkF2aFlPQUJPU2ZEN2VzdmlVZS1rT3pWdXRXdWRWNVdsYzFyM20yeU82VGzSAcwBQVVfeXFMTjlCdW5rTm1vaHhLdmRaUEd3cUNuUWw0dzI4ZnNNZGtmM1U3X0VZMlVIZXRnUGtlSVZfWlp1YmV6UEtaREFiLUVJZlZ6dEVqQm5hdWphMWF3YzZIaUtESDNlV2lwT2s2OV9yZ2tfWW9kX002UDRDU2lhZXNyZFdyYnNLT3RldW5zZG02VUgwbmI0RWlJZHdERjBHN28tNEx1RmJBdmhZT0FCT1NmRDdlc3ZpVWUta096VnV0V3VkVjVXbGMxcjNtMnlPNlRs?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-09,2026-12-09 19:22:51,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.6,3,柬埔寨; X射线技术,柬寻求投资X射线技术以提升出口和附加值,柬埔寨寻求投资X射线技术以提升出口商品的附加值。,Khmer Times,en,https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbkpZc0cwNFRuSnNoMlJIeTNSdVQ5TEZnWi1tN0t3QXZkcWl0d0c5UVRoQUVQMTdiUlJVUVB4dTN5cG9CZFJGQ1VCbmtpS0pfbTdkb0RscE1ncVlKU1J4MlUzbVZJeFV0Z0RKTE1BcFFOQW5fVWg0U00tcE1qMTF0eDlHUGdiN0k3cERFcWplVTZQbWQ0M1U4R3lfY00xUnZONUlWd3BQYkpYZWt3TExwb2NqaXYzN1dDWnNCYWgyOFN1VWxtemRVcg?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-09,2026-12-09 18:19:34,military,军事：国防建设与防务安全,medium,1,positive,0.7,4,洪玛奈; 柬埔寨; 中国,洪玛奈赞扬中国军事合作,柬埔寨首相洪玛奈对中国军事合作表示赞赏，结束军事演习。,Cambodianess,en,https://news.google.com/rss/articles/CBMimgFBVV95cUxQT0xFWjZYX1o4VThoWk9YMUpxS0w0VElVOU9lb05RbHloYksxcnZFUTlTTHE1Qk1lSE05RDJ4Xy13QWk1VUpyR0RCeEF6ZFpYeDJwSmpQYnB0RGpwbDcxVVpnX3psZHhMN1hmSXBtdXVUcGlEekRKRnFMOHdtNDdSdkUzQW1IRzIwb3dOMkMyUFB2aUp3Qkc0NFhR?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-09,2026-12-09 18:17:42,society,社会：教育、医疗、民生与公共安全,medium,1,neutral,0.4,3,洪玛奈; 柬埔寨,洪玛奈要求司法部加强青年帮派问题惩处,柬埔寨首相洪玛奈要求司法部研究修法，加大对青年帮派问题的惩处力度，以维护社会治安。,东盟头条,zh,https://news.google.com/rss/articles/CBMiS0FVX3lxTE1rY1BtMXBPN003ancwREhkZW9EZjctVDRLcjVfeU03WEIzTGxKZU5GZUFUbngwMGkwVDFLaFZNcGtMSkJyeE5WbE9fQQ?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-09,2026-12-09 17:02:08,military,军事：国防建设与防务安全,medium,1,positive,0.6,4,洪玛奈; 柬埔寨,洪玛奈：柬埔寨欢迎军事合作,柬埔寨首相洪玛奈表示柬埔寨始终欢迎与友好国家开展军事合作。,柬华日报,zh,https://news.google.com/rss/articles/CBMiV0FVX3lxTE9xNWR1M2ZmdXB2VnFZZHNhM0EzRHBuS3o1LWVqZnhkUEVzWHpXQ0JRbk5maDBYZV9KNjZGcndFYXFMVVpjdGdpNHZVekZsMXhqaHdrUGNXNA?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-09,2026-12-09 16:50:26,culture,文化：文旅、文艺、非遗与体育,low,1,positive,0.5,3,洪玛奈; 柬埔寨; 联合国教科文组织,洪玛奈：柬埔寨无需盗取文化,洪玛奈表示在获得联合国教科文组织认可后，柬埔寨无需盗取文化。,Khaosod English,en,https://news.google.com/rss/articles/CBMi1gFBVV95cUxPM0lIaXdsVmlBWElvbVdaOFBMY1JXSWpkYl8tdzA0Y2xDMWd4OWtGRm9BU0tLaGJ3TG1HZi10dU9Pckw1TnREbjAtem5ycTlWYlBSUmlielZxU1B1X1NudUo1aUFnYnJYUUgzemdySURCOXlrSEtFYWdwYXpaUkhyZW42clNrRmowbDg3NUZzbXlVR2JyTW42MF9xSmxadHVTTm9MQ2ptWnhKRG9XWGNyT3RwWmlTckROWXJ2WW5kUllvdkFZdk51NkZ4ejdEeVR1TE9JSExn0gHbAUFVX3lxTE1KLWZnMWdvalpoUElJa3FKcHAwOUk4UkcxejZtam5HaFYyalBITUNsSmhJWkRYWTRSZmxTWnBOVGpaN25VUVozQmxOLWl1NVRiRkdkTWp1ZndTRFkyYlloQ0thREQtYlVmdEdITGIzZWZEMnFwOElZblJoY0d4SkdybElmQ1ZkTDB5YlhXb3psR3MyVEpGbUlQX0ltLUE0elRoWjYzU3BjbFNBVVJJY0tqNXFIV3pYNzc4dktYOGJXdlZuZk91Y1JFb09QSkYtMWpQd2xwWnlVR09ONA?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-09,2026-12-09 16:18:02,culture,文化：文旅、文艺、非遗与体育,low,0,positive,0.6,3,柬埔寨; 中国媒体集团; 露天电影院,柬埔寨举办第十一届露天电影院活动,柬埔寨文化与fine艺术部与中国媒体集团联合举办露天电影院活动，展示中国电影，吸引400多名两国嘉宾参加。,Newspoint,en,https://www.msn.com/en-in/entertainment/general/cambodia-launches-11th-open-air-cinema-featuring-chinese-films/ar-AA2jd5l2,llm\r\nKH,柬埔寨,Cambodia,2026-12-09,2026-12-09 16:16:37,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.3,4,柬埔寨,柬埔寨前9个月偿还公债6.44亿美元,柬埔寨在前9个月偿还了6.44亿美元的公债。,柬华日报,zh,https://news.google.com/rss/articles/CBMiV0FVX3lxTE5xSHNIN25yN1V0Z01ReGJGWS1OZkxzd0poRkhPXzV1YnpkeVczd1pvMTBNZl9JMnhWWXBiaVpNNTI2TmpnVGo1TVo5RV93VlRVRXJoVUNfMA?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-09,2026-12-09 16:15:00,military,军事：国防建设与防务安全,medium,1,positive,0.7,4,柬埔寨; 中国,柬埔寨与中国的金龙军事演习圆满结束,柬埔寨和中国于12月9日结束了为期15天的金龙联合军事演习，两国总理和大使均对此次军事合作的成功表示赞赏。,The Star,en,https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/09/cambodia-china-conclude-golden-dragon-military-exercise-reaffirm-defence-ties,llm\r\nKH,柬埔寨,Cambodia,2026-12-09,2026-12-09 15:52:30,military,军事：国防建设与防务安全,medium,1,neutral,0.3,4,柬埔寨; 洪玛奈,柬埔寨首相洪玛奈出席中柬“金龙-2026”联演闭幕式,柬埔寨首相洪玛奈出席了中柬“金龙-2026”联演的闭幕式。,东盟头条,zh,https://news.google.com/rss/articles/CBMiS0FVX3lxTE5jaFZoMTBSQjNkVjZ4aWhPblpXTDZPdGdkdlNGRUw4WXEwTlI5RzZVMl94WHpJVWgybjRtTHdUbnJSUDd2NmtLa2NEWQ?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-09,2026-12-09 15:05:10,ecology,生态：环保、污染治理与绿色发展,medium,1,neutral,0.4,4,柬埔寨,柬埔寨在2026年联合国水会议中强调水资源安全挑战,柬埔寨在2026年联合国水会议上强调水资源安全面临的挑战。,គណបក្សប្រជាជនកម្ពុជា,en,https://news.google.com/rss/articles/CBMiUkFVX3lxTE1BeFJkUHZxVFIySmJGYkgxcWVmaWdXOTdhdzZDVWZYQ0VwSlJIRzUtc3dpUURyYVBPV0FNSDFNNkJkMjNYZE9TMXdfZU9PY2VRYmc?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-09,2026-12-09 15:00:20,military,军事：国防建设与防务安全,medium,1,positive,0.6,4,柬埔寨; 洪森,洪森：柬埔寨愿意与友好国家进行军事合作,柬埔寨首相洪森表示柬埔寨愿意与友好国家进行军事合作。,គណបក្សប្រជាជនកម្ពុជា,en,https://news.google.com/rss/articles/CBMiUkFVX3lxTE0tUlU5a2VCMzk2Tlk5aTNva3kxYWRLejZlQ2lBOHVCdnlNR2c1TkRlT0ZHcWN5M204dGw1OGFqY01mc2otR2t0Szd4WnpWOE9pLXc?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-09,2026-12-09 14:53:47,economy,经济：发展、产业、财税、金融与贸易,low,1,positive,0.7,3,Cat Van Loi; 柬埔寨,柬埔寨Cat Van Loi公司支持现代基础设施建设,柬埔寨Cat Van Loi公司生产的低烟无卤柔性金属导管支持现代基础设施建设。,Phnom Penh Post,en,https://news.google.com/rss/articles/CBMi3wFBVV95cUxQaVB0YmtFUW45UVVjdUNyb1NOOXdCSHptaW8tMVlpLWlqRmVfdVdBcEtmbEZlang1RnluZ0RfQU1leVByZHJYMVNXbGZUZWpZLU5UQnh4VUdMMGNVVDk2YVFkLUI4S2hSakZqSk1nakpvQ1hMSllNLWp0MjFHSDRaUk9XZUgya3BVbE5TVTRQTzVac3BOUGg4eXhSRnh0TWE3ZjBoWFVaVUNlQkhGS2VtQ0FhOEt2SDRqZDZWRWljeUp0WHlqdFdKZlN3cHhJNDZnRERPOWVqWU0tbkJsRHBV?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-09,2026-12-09 14:49:37,military,军事：国防建设与防务安全,medium,0,positive,0.7,4,柬中金龙2026联合军事演习; 柬埔寨; 中国,柬中金龙2026联合军事演习结束,柬埔寨与中国举行的金龙2026联合军事演习结束。,គណបក្សប្រជាជនកម្ពុជា,en,https://news.google.com/rss/articles/CBMiUkFVX3lxTFB2TUtBQ0tTWkxOYXl1TVliTWFSN21WbS1jZDBldGZsaXJnSmp5Vm81YlZWQnlrSHhFOEw4X053OFRuX05pMDJSUVBiRVRpa3I2aEE?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-09,2026-12-09 14:31:51,military,军事：国防建设与防务安全,medium,1,positive,0.7,4,柬埔寨; 中国; 金龙军事演习,柬中完成金龙军事演习，重申防务关系,柬埔寨与中国完成金龙军事演习，双方重申了防务合作关系。,Phnom Penh Post,en,https://news.google.com/rss/articles/CBMiswFBVV95cUxPelU2c3Q4UG1aX2dSVFk0OHFiT3ZjNVQteTU1eGVuT29jMVd0R1NfVDBMaTFZOTJxWGlHTTE1ZEd4eHpsc2t3VW90Ym5HTUpDeWkyeVc1dnRQNVhaTlZyLU1VR05tVjNkamhCd2FLUTM3SVpfN0c0Y1JRcWNwUktzc2Rjbkt6NnJCNnpUV2lhUUI0N0g3ajR1cUtMdmJSVzZxLWVoYWthZlJrZGQwbmViVHFEYw?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-09,2026-12-09 14:28:17,culture,文化：文旅、文艺、非遗与体育,low,1,positive,0.6,3,柬埔寨旅游局; 数字媒体中心,柬旅游局推出媒体中心助力旅游业,柬埔寨旅游局推出数字媒体中心，旨在帮助推广柬埔寨旅游目的地，提升本地旅游业的国际影响力。,Cambodia Investment Review,en,https://cambodiainvestmentreview.com/2026/12/09/cambodia-tourism-board-launches-media-centre-to-help-local-companies-reach-global-travellers/,llm\r\nKH,柬埔寨,Cambodia,2026-12-09,2026-12-09 14:02:17,economy,经济：发展、产业、财税、金融与贸易,low,1,positive,0.5,4,柬埔寨; 非洲; 数字支付系统,柬埔寨将向非洲出口数字支付系统,柬埔寨计划将其数字支付系统出口到非洲，促进当地数字经济发展。,Africa Intelligence,en,https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaWlXNVEyVXI0T2ROckNLUGNYdXZhWXpfS01sS2xiaUJNbWZFNFhmVXEzdEJaQjJfMC1ldW1nd2ZULUM2U1pheFVqb3k1enpFb0JSRnRGYnRlLXhYb1J6MUlGVDRxZEE4aGFnVlZ1QUZ1eXhSVERiRkk2MFlPR3ZpbTRWclRZWi1vVGUwcUtHanNyZnd4VjREUFRnN0VVc0puRU9GbnVBVkI3a1BjajhNSmNwQmlzQ1ljTEJITTYza0NfNG8zcVBqbjZKcmNEbWhCZjkxTkdxZWxzUQ?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-09,2026-12-09 13:53:27,military,军事：国防建设与防务安全,low,1,neutral,0.4,3,柬埔寨; 军事基地; 私人活动,柬军基地私人活动禁令出台，执行情况存疑,柬埔寨军方禁止在军事基地举办私人活动，但执行情况尚不确定。,Cambodianess,en,https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd1VzQ1EzeUNfeUppR09Jb3J3d25kTEdMYXNEY1lXbjRONVZ3c2tQMk5SZmtfd2hfay1PVXBwdExXOHZZMkI0My1mUUF4WU1vMGhIRXV0R1E5VENWUnhHQnNZRXpZaUU1cndTN1JYZzBqME1SaEV2dVBhUVIxU0ViLWlSRGpNUlRsNGFaSHdTaW9yNzM4NUFUeGlFYzVNNzdWQUpKVEtsZ1ZVUQ?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-09,2026-12-09 13:41:46,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.8,4,柬埔寨发展理事会; 投资资本,柬发展理事会批准投资资本近10亿美元,柬埔寨发展理事会批准的投资资本在11月达到近10亿美元。,Phnom Penh Post,en,https://news.google.com/rss/articles/CBMiowFBVV95cUxOZEtmYldYc3JjTDBuMDZLV2hJRmJoRmlONzUxdXZzVjYtQVdLRmNJQjhoNWFFcGZhazJNZE5OVm5uZS1uc09Ja2NSZ3NLSmVkQVJBcy1UNkQyY0JjeGVfSDg0MmJEYy1qRkRpZHFYTGpYN1VWNUc3TllldGNzNXFEYjVpMG1BWjFXTVFWdEFjVlVibXJHZjlabENmZXZxM3V1RUNj?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-09,2026-12-09 13:19:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.3,4,柬埔寨; 公共债务; 政府,柬埔寨2026年第三季度公共债务增至139.8亿美元,柬埔寨2026年第三季度末公共债务达139.8亿美元，较去年同期增长10.8%。,Cambodia Investment Review,en,https://cambodiainvestmentreview.com/2026/12/09/cambodias-q3-2026-public-debt-rises-to-13-98-billion-external-debt-at-27-of-gdp/,llm\r\nKH,柬埔寨,Cambodia,2026-12-09,2026-12-09 13:14:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.8,3,柬埔寨矿能部; EnerCam区块八; Angkor Resources Corp.,柬埔寨批准Enercam区块八钻探承包商招标,柬埔寨矿能部批准EnerCam区块八钻探承包商招标，Angkor Resources Corp.继续推进钻探计划。,Yahoo Finance,en,https://finance.yahoo.com/energy/articles/angkor-resources-enercam-advances-block-131453822.html,llm\r\nKH,柬埔寨,Cambodia,2026-12-09,2026-12-09 12:36:42,economy,经济：发展、产业、财税、金融与贸易,low,0,positive,0.5,3,韩国友利银行; 柬埔寨; AI人才,韩国友利银行加强柬埔寨数字人才发展承诺,韩国友利银行通过奖学金、行业实习等方式支持柬埔寨年轻AI人才。,Cambodia Investment Review,en,https://cambodiainvestmentreview.com/2026/12/09/kb-kookmin-bank-strengthens-commitment-to-cambodias-digital-talent-development/,llm\r\nKH,柬埔寨,Cambodia,2026-12-09,2026-12-09 12:02:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.6,4,亚银; 柬埔寨; 暹粒省,亚银批准7400万美元贷款支持柬埔寨暹粒省气候适应性道路项目,亚银批准7400万美元贷款支持柬埔寨暹粒省气候适应性道路项目，具体细节与最新进展请查阅原文报道。,The Morung Express,en,https://www.morungexpress.com/adb-backs-74-million-climate-resilient-road-project-in-cambodias-siem-reap-province,llm\r\nKH,柬埔寨,Cambodia,2026-12-09,2026-12-09 11:43:00,military,军事：国防建设与防务安全,medium,1,neutral,0.3,4,柬埔寨; 中国; 军事演习,柬中两国完成15天军事演习,柬中两国于柬埔寨干拉省联合军事学院举行闭幕式，完成为期15天的金龙2026联合军事演习。,UA.NEWS,en,https://ua.news/en/dovkolo-svitu/kambodzha-i-kitai-zavershili-15-denni-viiskovi-navchannia-anadolu,llm\r\nKH,柬埔寨,Cambodia,2026-12-09,2026-12-09 11:32:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.6,4,ADB; 柬埔寨; 暹粒环路,ADB批准3000万美元贷款用于暹粒环路改善,亚洲开发银行批准3000万美元贷款，用于改善柬埔寨暹粒省关键道路走廊，提升气候适应性、连通性和市场准入。,The Star,en,https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/09/siem-reap-ring-road-improvement-on-way-thanks-to-us30mil-adb-loan,llm\r\nKH,柬埔寨,Cambodia,2026-12-09,2026-12-09 11:15:50,society,社会：教育、医疗、民生与公共安全,low,0,negative,0.4,3,柬埔寨; 毕业生; 就业,柬埔寨毕业生就业困境,柬埔寨评论文章指出，尽管毕业生受过良好教育，但面临低薪就业问题。,Cambodia Investment Review,en,https://cambodiainvestmentreview.com/2026/12/09/opinion-educated-yet-underpaid-the-struggles-of-cambodias-young-graduates/,llm\r\nKH,柬埔寨,Cambodia,2026-12-09,2026-12-09 10:50:08,economy,经济：发展、产业、财税、金融与贸易,low,0,neutral,0.5,3,轮胎企业; 柬埔寨项目,轮胎企业签约柬埔寨项目,轮胎上游企业签约柬埔寨项目，但具体细节未披露。,中国轮胎商务网,zh,https://news.google.com/rss/articles/CBMiTkFVX3lxTE9SeE5Mbl9zX0dnNHFpZ044Z1p1SFJVdlBtSG1hRlJQRVJvcW1UQ3gwU1NzMTdJa2ZxVjFkVi1hT1dkd3pnWHhqOERZN3UwQQ?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-09,2026-12-09 10:50:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.5,4,柬埔寨; 公共债务; 139.8亿美元,柬埔寨债务逼近140亿美元,截至2026年9月，柬埔寨公共债务增至139.8亿美元，政府表示债务可控。,cambodianess,en,https://cambodianess.com/article/cambodias-debt-nears-14-billion-as-government-maintains-it-is-manageable,llm\r\nKH,柬埔寨,Cambodia,2026-12-09,2026-12-09 10:43:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.7,4,亚银; 柬埔寨; 暹粒省,亚银批准7400万美元气候适应型道路项目,亚银批准3000万美元贷款，用于柬埔寨暹粒省关键文化旅游道路升级。,Xinhua,en,https://english.news.cn/20261209/e2a4b3667b124094887401a5be56c2c5/c.html,llm\r\nKH,柬埔寨,Cambodia,2026-12-09,2026-12-09 10:21:29,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.7,4,亚银; 柬埔寨; 暹粒省,亚银批准3000万美元暹粒道路升级贷款,亚银批准3000万美元贷款，用于升级暹粒省关键道路。,Cambodia Investment Review,en,https://cambodiainvestmentreview.com/2026/12/09/adb-approves-30-million-loan-for-climate-resilient-siem-reap-road/,llm\r\nKH,柬埔寨,Cambodia,2026-12-09,2026-12-09 09:21:00,economy,经济：发展、产业、财税、金融与贸易,low,1,neutral,0.4,3,柬埔寨; 债券市场,柬埔寨债券市场需要信任和资本,分析认为，柬埔寨债券市场需要建立信任并吸引资本。,Kiripost,en,https://news.google.com/rss/articles/CBMijwFBVV95cUxPSHZaMXRlcUZHX0VSMTkzSjJQVGE0aEliOFQ0a1Q2RGJVNWVNU1lHaWNManNBUDZWVlBzV1huc3RMcEliUWtDaXlUODFCZnhIZ0Mya3JxR3JmNHFUcVlBR1dnY3VUSUVXZ0pjdUc5bFlRWXBmRUVkeWlwVkxuRlY4LS1oNkJlelNvbGJwVlUzNA?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-09,2026-12-09 08:40:43,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.6,4,柬埔寨; 投资者倡议; 数字平台,柬埔寨通过投资者倡议扩大数字平台和技术以促进就业市场和经济增长,柬埔寨通过投资者倡议，利用数字平台和技术来扩大就业市场，推动经济增长。,Construction & Property News,en,https://news.google.com/rss/articles/CBMi9wFBVV95cUxQNVIteXJiS0w2U2w4bElfRjlwQUo2Z2NSTV9zUVl2cjlxcDNVaFFXdGtRQVRjY0I3MHdkYmV4bnRWWEdFWldhbmNHM013eTNOQzBRVVFldUh5bVltNVVqVmNjRDJoSXp6bngzMkhWWWQ2eXR2YVZNX0QwLUltWXIyVGdvZzY2ZzE1akttZ3NWVHBHNVdrN0doVlRLQ3pvWnR4NkxEMU5XQU1PSmpvOC1vdzNHUkV1REUxLVVRR1lFMEZJZWpIWVNKMzNGR0wySlkyd09yRjVLUTk5NEZDNkF6UnJDT09pVkx1emhZMVozZ19sSkhLaXJv?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-09,2026-12-09 08:40:43,society,社会：教育、医疗、民生与公共安全,low,0,positive,0.8,3,柬埔寨清洁城市奖; 45个市和区,全国45个市和区荣获柬埔寨清洁城市奖,全国相关个市和区荣获柬埔寨清洁城市奖，为期相关-相关年。,Construction & Property News,en,https://news.google.com/rss/articles/CBMiygFBVV95cUxOTDhtSFlrUVpfcUZ4Tk5jdHZZdVBzZzFPVi1aMm5jMGttQWY3cFdrMlFPel9od0dVMG56ZklVOWZsVUxLSG91dFY2QjhoVnUyZDRJb2tqUWJxVTFPdHRNTlEyZThVUTUtWFBpR0VRbk1HekY0N1FtWHdLbnAtTVhmb2YwNW1wRjZKS1BFTlo4Mkl6Ty1FT3BTdVJjcUZTV1dENUd6d1JuYVhaZVY2ZUxJWXpPYlhucFlLenFYY1pMTFZ1RUFwNlhYcnZR?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-09,2026-12-09 08:22:08,diplomacy,对外外交：国际交往与双多边合作,medium,1,positive,0.5,3,柬埔寨; 投资走廊; 法语圈国家,柬埔寨开放四个新的投资走廊,柬埔寨在法语圈国家中开放四个新的投资走廊。,Cambodgemag,en,https://news.google.com/rss/articles/CBMimAFBVV95cUxNaDhjSnkyLVU1bFk1TFFMay1qYWhHbHd2dE5RN3JRMnQteUxYdGhqZGZvZlh2aWpiUTlVUWtEUENSb2ZVUlJrR2hfOVgtOVVOOVdJMjV4Z3JERzh0R1dFVnM2eFZCemQwbTBaZ3VEOXFfbHB4R2tkU2VVUFlDT3JqT280aWhiQjY3M1RWTGZON2lRYjU0WHRKVA?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-09,2026-12-09 08:00:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.7,4,老挝; 柬埔寨; 181 MW太阳能项目,老挝向柬埔寨出口来自181 MW太阳能项目的电力,老挝向柬埔寨出口来自181 MW太阳能项目的电力，该项目位于老挝南部 Champasak 省。,pv magazine International,en,https://www.pv-magazine.com/2026/12/09/laos-starts-exports-from-181-mw-solar-project-to-cambodia/,llm\r\nKH,柬埔寨,Cambodia,2026-12-09,2026-12-09 05:34:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.3,4,柬埔寨; 世界银行; 经济增长,世界银行报告：柬埔寨2026年经济增长放缓至3.5%,世界银行报告称，柬埔寨2026年经济增长将从2025年的5.3%放缓至3.5%，主要受生活成本上升、边境中断、旅游业和汇款减少等因素影响。,Xinhua,en,https://english.news.cn/20261209/d6ba8891ccab4506851b47ee49acb8bf/c.html,llm\r\nKH,柬埔寨,Cambodia,2026-12-09,2026-12-09 05:16:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.7,3,柬埔寨; 农业部; 柬埔寨大米出口,柬埔寨大米出口突破100万吨，政府呼吁升级碾米厂,柬埔寨大米出口已突破相关万吨，政府呼吁升级碾米厂以提高出口价值。,cambodianess,en,https://cambodianess.com/article/rice-mill-upgrades-urged-as-cambodias-exports-pass-one-million-tonnes,llm\r\nKH,柬埔寨,Cambodia,2026-12-09,2026-12-09 03:59:00,society,社会：教育、医疗、民生与公共安全,medium,1,negative,0.5,3,柬埔寨; 妇女暴力; 执法不力,柬埔寨妇女暴力问题严重，执法不力,柬埔寨妇女暴力问题严重，尽管有NGO和权利组织的努力，但执法不力导致许多案件未得到公正处理。,cambojanews,en,https://cambojanews.com/weak-enforcement-fuels-violence-against-women-in-cambodia-rights-groups-say/,llm\r\nKH,柬埔寨,Cambodia,2026-12-09,2026-12-09 01:31:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.6,4,亚银; 柬埔寨; 暹粒省,亚银批准3000万美元贷款用于改善柬埔寨暹粒省道路,亚银批准3000万美元贷款，用于改善柬埔寨暹粒省的道路，提高道路的抗灾能力。,Asian Development Bank,en,https://www.adb.org/news/adb-approves-30-million-financing-build-more-resilient-safer-and-reliable-road-links-cambodia,llm\r\nKH,柬埔寨,Cambodia,2026-12-09,2026-12-09 01:18:16,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.7,3,柬埔寨,柬埔寨计划实现130万吨大米出口目标,柬埔寨计划在本年度实现130万吨大米出口的目标。,Khmer Times,en,https://news.google.com/rss/articles/CBMijwFBVV95cUxPd2R1WGRqdHdVMTJ5d0tNcktPWXYxX2t5dU5zSlBfYTBLWVQzTDM3eDZBbjBYaUUxYk50cGRoeC0zbWZ3Nk9pYTc0bWtjS3RwSjh0ZzlyT0FBWWJnN3g3MUJNTkM1bzVTMnZMUVdNLWJQY1B4b1pwTmtXakdJaENzRllhUzhNcjQ0WERiTE1pRQ?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-09,2026-12-09 01:16:10,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.6,4,NBC; BOL,NBC与BOL签署经济与网络安全合作协议,柬埔寨国家银行与BOL签署合作协议，涉及经济与网络安全领域。,Khmer Times,en,https://news.google.com/rss/articles/CBMiigFBVV95cUxOVGZLMkdzMDY1Qjdxd01VbDIxTzBNbjZIRXV6UUU2X3VqWWNZcVpjLUJQWjZjbVM0ZkdVMnN6R1dCQ3YyOUp2djBCZG8wSUJfZ0JuSmpTVjlNUWZSSFVLQk9WRU5abDEtZ1pyVlkwak1QajdlQ1NPLWNJZkJUXzBEQnpGSlRtTFRPNVE?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-09,2026-12-09 01:15:29,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.7,4,Minebea,Minebea计划2029年前在柬投资19亿美元,日本Minebea公司计划在2029年前在柬埔寨投资19亿美元。,Khmer Times,en,https://news.google.com/rss/articles/CBMikgFBVV95cUxNT2gyc2Utc3NWVDNuM1RLdnBFc0xsSDU2VF96dGhTdkRwbFJJMXRWSXNNZG95STdIUS1mNndORk03NS1LNTl5NWFYOGxNVHp3ZnloQnFrQmZuYVdYMkdrYzJwRDdJaklVTUZjc3hOYUZDMnhVcU5KZExzUlllRlVNQzJpRlRUeVcwTTF0VHJjak82Zw?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-09,2026-12-09 01:13:53,economy,经济：发展、产业、财税、金融与贸易,low,1,neutral,0.4,3,AI,AI对柬埔寨上市公司表现评价准确,AI对柬埔寨上市公司的表现评价大部分准确，但在债券和收益方面表现不佳。,Khmer Times,en,https://news.google.com/rss/articles/CBMivwFBVV95cUxQZzhDTk9BYy1WNFBLQnhfN0FtbUxLNWRZX1dKYzZ6R2NBMm1ITGl0S0VRREZRVjJFTm1WU2h3eGlPamM0NEZNYXRzckpQRm5kV1d6UjBXdzNmc1MyZXYtZGpRRmdSNHd6ZUhBSEg0ZGg5VkRkU0FUTWpoZ183MVhYR2RSNnBQeV9HeFV5YkVPZWlRTkNQcFJaRkdyLWhTcEIwS0xueDRkZGR6Q2RiYmhZcVN3YjhJdFFkdTRQS1hIWQ?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-09,2026-12-09 01:12:56,economy,经济：发展、产业、财税、金融与贸易,low,1,positive,0.5,3,柬埔寨; 山东企业; 投资潜力,柬埔寨向山东企业展示投资潜力以促进资本流入,柬埔寨向山东企业展示了投资潜力，以期吸引更多资本流入。,Khmer Times,en,https://news.google.com/rss/articles/CBMivAFBVV95cUxNc1ZJNjhLRTlqN0hMdEt2ZlJyM0VxWVlhb0xKU0FOeVVLaG5oYjBSLURHeWlhbzl4WjFQMmdaQ3pEM2RqQmIxR0Exckx4bXJPeFVrWHZOUHNsNnEyUWltUlE3a3Jhd29PZ2lxVW5GOUp6ZmRaTExOY2FMLTlpcnU1ekJPeEV6YlhPOE1RcndMMGc5REhWN2JUckxibTNfS0h1OUc3dWV5VUJTd1NaQVFRempTS3RaMWFRZUZVeA?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-09,2026-12-09 01:04:39,military,军事：国防建设与防务安全,medium,1,neutral,0.3,4,柬中; 2026金龙联合军演,柬中2026金龙联合军演结束,柬中2026金龙联合军演已结束。,Khmer Times,en,https://news.google.com/rss/articles/CBMiqwFBVV95cUxOekdrclNyWTltd1RPMmU5RkdtVFhTNVRnNHNEVF8xejdXUXVCdThsTTRxR0RXN2g0Z0dBazEtSlZyZnBpSExKSUFBLU1mSGp1OXAxYU1aMUFtMGpCdW5oakVLWFNzY2pXUDB2MmNsMF9TSkRFbmVoblhpbENZZDNLX3RUeU9PZk1Dcm0zNkpleGxwVlRST2gtcllWejZqOEtMYnU0a2tIaEFma3c?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-09,2026-12-09 00:01:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.3,4,柬埔寨; 世界银行; 生产力,柬埔寨经济增长前景放缓，世界银行呼吁提高生产力,柬埔寨面临经济增长放缓，成本上升和信贷紧缩。世界银行强调提高生产力对创造更好薪酬的工作和持续进步至关重要。,tradersunion,en,https://tradersunion.com/news/institutions/show/4623549-cambodia-growth-productivity-jobs-world-bank/,llm\r\nKH,柬埔寨,Cambodia,2026-12-09,2026-12-09 00:01:00,politics,政治：党政会议、政策、法治与治理,medium,1,neutral,0.3,4,柬埔寨; 韩国; 电诈嫌犯,柬韩联合工作组逮捕73名涉柬电诈嫌犯,柬韩联合工作组在柬开展长时间追踪行动，逮捕73名涉嫌参与电诈活动的嫌犯。,Korea.net,en,https://www.korea.net/Government/Briefing-Room/Press-Releases/view?articleId=2020094&type=N&insttCode=A260104,llm\r\nKH,柬埔寨,Cambodia,2026-12-09,2026-12-09 00:01:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,negative,0.3,3,柬埔寨; 台湾; 香港,柬埔寨富豪资产因跨国诈骗案被多国查封,台湾、香港和新加坡的检察官查封了涉嫌跨国诈骗案的柬埔寨富豪资产。,BusinessMirror,en,https://businessmirror.com.ph/2025/11/05/cambodian-tycoons-assets-worth-hundreds-of-millions-seized-in-multi-nation-scam-probe/,llm\r\nKH,柬埔寨,Cambodia,2026-12-08,2026-12-08 22:55:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.7,3,OCK Group; edotco Cambodia,OCK集团计划控股edotco柬埔寨80%股份,OCK集团计划收购edotco柬埔寨80%的股份，扩大在柬电信业务。,Wisevoter,en,https://news.google.com/rss/articles/CBMiekFVX3lxTE5fQkJoMnRqbVpLb2ZaQ0tOODJwSzQ2TlJuYmRyT0pheW5QeFZEdUhRWUFidmc4ZzFFT3ZIcnFkOGw1NlZaaExfal93S29zZVFQVnhmNGMxNFB4aGZFMGlDbUJIV0hnX0NrVWpLanU1YmthTXptTjUyODZB?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-08,2026-12-08 22:34:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.5,4,柬埔寨; 投资项目; 就业,柬埔寨批准440个投资项目，总额71.3亿美元,柬埔寨在前11个月批准了440个投资项目，总额71.3亿美元，预计创造26.5万个就业岗位。,Xinhua,en,https://english.news.cn/20261209/e569ef3173d94e08a66114c00ccc9371/c.html,llm\r\nKH,柬埔寨,Cambodia,2026-12-08,2026-12-08 22:06:10,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.4,3,Cambodia; Experts,专家建议柬埔寨重新思考增长模式,专家建议柬埔寨重新思考增长模式，具体细节与最新进展请查阅原文报道。,BusinessToday Malaysia,en,https://news.google.com/rss/articles/CBMisgFBVV95cUxNTF9ReVVQN0J1RjE3RzRVQXhPUm1TTjZNUERCM3ViTER0SnVOR3dGUFRxQXNrUnplQVRJd1EtZE9qd3dmdUFnYlJUeDlubzBqRGNScjg3RWVfbWF5YU45aGl1aUVwVDY5YWtyZkh4aDM5T0g0TXdFcjMzanJ0aGtwRkpyLWtsQVMwdkZCUjh4MWV0bms1ZVh4dnRNNm9TWHU5UU01UDdOcFV3ak9SRXUyemxR?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-08,2026-12-08 21:16:24,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.4,3,Cambodia; Experts,柬埔寨需重新考虑增长模式以应对2029年低收入国家毕业,专家建议柬埔寨在2029年低收入国家毕业前重新考虑其增长模式。,Cambodianess,en,https://news.google.com/rss/articles/CBMirAFBVV95cUxQc1FKYnZKN1ZrYjNTczUycFFnNzV6dU5PVUJEQkh2Zm1Tbk56QTFKOHo2U3NlUV9rRHlXeDdfdkVxTUdadHY0am1kSFZUcDJRWWl3WXZxTzBrTDN0RkN3dUFUNjlmOEF0MDY3dWprMWJua3JMcXprOWNLUDFVSHVzUUFjY2dDUHdSSC1SQzBEOEsxME9jN204MFZKS0tINFpoam1CalNmQ2hidUdR?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-08,2026-12-08 20:42:14,economy,经济：发展、产业、财税、金融与贸易,low,1,neutral,0.5,3,柬埔寨,柬出口和进口潜力产品类别,越南网站列出与柬埔寨有出口和进口潜力的产品类别。,Vietnam.vn,en,https://news.google.com/rss/articles/CBMijAFBVV95cUxNQTR1NXJQNXFndndsWGUxTERsem9sZFhyRWJtQkxEa3RORURzY21ISmZYTEJDZU5TWHFueklLZzY4ZTZlVl9ySnBTbVAtbWdBcmc3bWZ2Sl9rQUF0Q016SXB1bjJLWVl1a1Frd3RLT0tncU5NUWRlamk0VmQzTW03UDBnZ1BBSEZYcWtqNw?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-08,2026-12-08 20:20:00,diplomacy,对外外交：国际交往与双多边合作,medium,1,neutral,0.3,4,柬埔寨; 泰国; 塔克拉比寺,柬埔寨抗议泰国在塔克拉比寺的旅游活动,柬埔寨就泰国在塔克拉比寺的旅游活动提出抗议，加剧了柬泰边境纠纷。,Phnom Penh Post,en,https://news.google.com/rss/articles/CBMirAFBVV95cUxQQXZuaEhHWUpEd1FSZVZFdnpTaS1WS1BoY1ZXSXRtNzRocm9uaEg3NVNCWHhCRnVYckVWZ0dZY0NLSnU1MGU4T0FlM3JXbDNOclQ4X2k0d3RSdEZCUlF3aXFxTlN2T3dwNUtweHlTMV95SEc1UEozNHAxdFZfZmFvMlIwZHlJVzZicGpsMlZlVUx5THhnRzF0YkxKR0pqbTdpLV9FQnVVTXhHS1JH?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-08,2026-12-08 19:47:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,negative,0.4,3,任力,柬埔寨商人任力否认洗钱指控,柬埔寨商人任力否认涉及洗钱指控，律师质疑泰方执法行动。,柬中時報,zh,https://news.google.com/rss/articles/CBMiR0FVX3lxTE85emRJNXU2dTR4c2FFWFBfclc2MDgxcDN6U1J0LWc1VzBweVJFQVpTdC1DZllQS0lrRTAwcTFxVFlucFJXWkI4?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-08,2026-12-08 19:00:00,society,社会：教育、医疗、民生与公共安全,medium,1,negative,0.4,4,柬埔寨; 泰国; 电诈网络,柬埔寨反电诈治理面临网络极端主义挑战,柬埔寨边境纠纷加剧，源于历史领土争议和大规模电诈网络的在线极端主义。,Bloomberg,en,https://www.bloomberg.com/opinion/articles/2026-12-08/scam-centers-are-making-cambodia-border-feud-worse,llm\r\nKH,柬埔寨,Cambodia,2026-12-08,2026-12-08 18:55:16,society,社会：教育、医疗、民生与公共安全,low,1,neutral,0.5,3,柬埔寨; 联合国; 亚太地区,柬埔寨报告SDG进展，亚太地区可能仅实现12%目标,柬埔寨报告SDG进展，亚太地区可能仅实现12%目标，具体细节与最新进展请查阅原文报道。,Khmer Times,en,https://news.google.com/rss/articles/CBMiswFBVV95cUxNcWJ5VnZKaWV4bjAwQlBndW9NR2sweldNOU1SaGpnV3BqV1JvYjBSVVc3aEtqRTZ6UlhDSFVUQ3NTWlpaTGRHZVZMRWM2UWdxOHpWWk04QnYweEl2V2pGWUJtcFJRZGN0Ym42eThqTEhyMmhaakQyTkhMLW83NGQydVNoeU1lRlB6V0lsMWVyRld4MlRubmF1eWJLd2trbWVVV2MtTnh6bkpZSURpTThSWm5MNA?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-08,2026-12-08 18:28:05,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.5,3,APD; National Bank of Cambodia,APD和股东向央行出售资产,APD和股东向柬埔寨央行出售资产以应对储户抗议。,Kiripost,en,https://news.google.com/rss/articles/CBMirgFBVV95cUxNMVFiX0ozMXdUeHZ6M2RZM1Q0cGlUaUlscUtLZmVXTzJ4VWdmMEFQMDloU1dxMFFTZ3VXNEJ3UlFiRGgyMkxMaE9RQnN3WkNMUHF0U0ZTNGNCd2luUHNiQmpua3lrRGxLZE55NjVHZWI3MFlyVGRZMktDUUZ1SFdUcW9sbkk1S1NBVlFSa01yTkxldUw4LW9FRlpxLUZyU2VjaTduOW56b1dVRHlVVHc?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-08,2026-12-08 18:25:27,society,社会：教育、医疗、民生与公共安全,low,1,neutral,0.5,3,柬埔寨; 联合国; 亚太地区,柬埔寨将在2027年联合国审查中展示SDG进展,柬埔寨将展示其在联合国亚太地区2027年审查中的SDG进展和面临的挑战,Khmer Times,en,https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNmVkNm9mS3p3bE1pWTdmQnQycjNHelBkYTJtMzUtbC1wN3N0cDVjX0JENHZ2Z3AteFdSQmtyVzVJN2xxcG1tZEtTSlR6dmhRbkdvazVDNVp2aHAwNkpBZzRHVlhCX2x6QmM1TzlhWXp3RjlWM1ppUTlzdXNFa2pxN3ZQWFo3WDJCWXpseDVUREJWTExJckMxVUpCd3NOeDgzN24yTV9FMll6dw?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-08,2026-12-08 17:35:30,military,军事：国防建设与防务安全,high,1,negative,0.7,4,泰国军队; 柬埔寨,泰国军队在柬军事行动中炮击自身阵地,泰国军队在对柬军事行动中炮击自身阵地，议员指控。,Khmer Times,en,https://news.google.com/rss/articles/CBMixgFBVV95cUxNODF6R2FOaC1kcHFTZXFYRW5hTTI1OGdOOURNYWk1Z3BIaXZac0oycDlvcEVuTkFUcEdRYUFQLWdhSzZsSWNPUmo3Z0lDdVFnMjIyT21paGNOZnBYNERtWHZ2TXM3ZjREVDdQTWdTU05aYnEwNXJVQWpGbmJROHpFWl9iMmJGQnBIYnlPek9OOWxGb0JNWjQ0SnVJZjJXLVB6V2k5SlB1UkkzY2NDOGl3OXM0LTR2SlhBWktzaGM1NFdkQ1dJQkE?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-08,2026-12-08 17:24:15,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.7,4,洪玛奈; 柬埔寨; 工厂,洪玛奈：柬埔寨3452家工厂吸纳就业近140万人,洪玛奈总理强调工厂对就业的贡献，提及3452家工厂吸纳近140万工人就业。,柬华日报,zh,https://news.google.com/rss/articles/CBMiV0FVX3lxTE51ZFZzNUg1Q09fNi1peGVrTjdFdUJtY1d4RGh0WW1ncGEzS1QwMkRib3hKSk1Sb21xYjRYdnhXalh3U2JoMDBrU19PVF9rcW8zWHY1RzV6OA?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-08,2026-12-08 17:10:51,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.5,4,柬埔寨; 债务; 中国,柬埔寨偿还6.44亿美元债务，中国份额最大,柬埔寨偿还6.44亿美元债务，其中中国获得最大份额。,Khmer Times,en,https://news.google.com/rss/articles/CBMirwFBVV95cUxNVk9tZ3VTNW5aa2xQeTZkRFcxcDJVQVl5R252MGlyUVRPQVNXQm5ZRmN6bFBDYzdnYzlfbldQTE14Q0tfbHZMQk9Bdm81WFlGd2c4blh5Umc0SDVaSEo1c3FRUm9wQVczNjRlN3pNQWR2d1loanVoZVFFSU9MZWl1ZHplQ3ZuV3dXcGo2Wklnc3BJdUVfVFRxZmgyR1RRLVd3bnplbGdCaHc1a0dEZlE0?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-08,2026-12-08 17:07:34,culture,文化：文旅、文艺、非遗与体育,medium,1,positive,0.6,3,洪玛奈; 柬埔寨; 传统服饰,洪玛奈总理呼吁民众自信穿着高棉传统服饰,洪玛奈总理呼吁民众自信穿着高棉传统服饰，强调文化自信。,柬华日报,zh,https://news.google.com/rss/articles/CBMiV0FVX3lxTE5CaHMyakxCa19PSXIxVUVGaE4wS3VWdmV3UDA2aUg1cDFhakEySXFZRkJhSk8wYXFYSXJJb3JoQkFNdTVmSnp5VDVYVnZGZXNzc2FLLS1Scw?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-08,2026-12-08 16:46:15,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.7,3,日本美蓓亚; 柬埔寨; 微型滚珠轴承,柬埔寨授予日本美蓓亚10年独家经营权,柬埔寨授予日本美蓓亚10年微型滚珠轴承独家经营权，促进双边贸易。,柬华日报,zh,https://news.google.com/rss/articles/CBMiV0FVX3lxTFBBRGVvQzNlUEdQd3dsMDVnWi1tTXBDMGRZNFNnVzFkZUQ2NzFzOGJ2eWJmQ1hNMGtkMGkzUkx3c3NwNmRqV1NVZnR6RE5uOFd3SzJwM0F1MA?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-08,2026-12-08 16:42:13,diplomacy,对外外交：国际交往与双多边合作,medium,1,positive,0.6,3,菲律宾; 金边; 双边贸易,菲律宾计划在金边举办经济路演,菲律宾计划在金边举办经济路演，以加速双边贸易。,Phnom Penh Post,en,https://news.google.com/rss/articles/CBMitAFBVV95cUxQMVROYy1TVUNSekNEcmN1ZnM3Sjk1VVVuMDNhU0laeExodjNVZFFhVndZMkVuNy11OVNoMlRTMGhsY0x0Q3FNWl9hQkR2aC1zMEJTX3ZfdmhpTmNCSTBoN01vT0VGNHBhLUdPd1RpdzNlYkJBOTRzOWlSaU04RzhMT29BMGpENkpJbG1ldVJTMVJzRnpoanBzMzVnV1JFNzNVTmM4RVozWTR3ZEg4LXpfbGFKRjY?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-08,2026-12-08 16:01:33,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.8,3,柬埔寨; 大米出口,柬埔寨大米出口突破100万吨,柬埔寨大米出口量历史性突破100万吨，创历史新高。,柬华日报,zh,https://news.google.com/rss/articles/CBMiV0FVX3lxTE1NRnBmY0dnVmh1SWlkTzIwc1o3eWxrRUZxQ01qZkNRcEo2Uk1BWWY1NEVpRGpaYV9tWHpmTkY5VjA5U3NNSVd5cDJ0WWJTNjRLZmtvS0Q1OA?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-08,2026-12-08 15:48:54,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.6,4,柬埔寨; 全球企业,柬使团向180家全球企业推介投资潜力,柬埔寨使团在首尔向180家全球企业推介投资机会，强调柬埔寨的投资潜力。,Khmer Times,en,https://news.google.com/rss/articles/CBMiygFBVV95cUxQOEM0Z0s3a2RXRHU2SFRhVkdzemFXak1rSF9DOFIzZEt2RTI1NEcxTURIUDRtdDJpZmlJZEJNYkFrclJGMkFxaFh4ekdOLVpkaXM1N3FMcW5OUFRmZGhBUEtJaXhnY0Z4VWktZE5SXzdCODV3OW83dTNyN2dHa1lGSTk4VVBBdG9zU2xqcWthZE5JNFd1MFF6dVFKbmRHQ290WENJdkVSX0J0T011ZnJmejRpTExiM1J6N2UyQ1N2T0JYUjY4SG9Zbm1n?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-08,2026-12-08 15:08:21,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.7,4,洪玛奈; 柬埔寨高科技产品; 出口,洪玛奈称柬高科技产品出口至25国以上,柬埔寨首相洪玛奈表示，柬埔寨高科技产品已出口至全球25个以上国家和地区。,东盟头条,zh,https://news.google.com/rss/articles/CBMiS0FVX3lxTE50NnV1SVVBazhkbm1BSFpNbVVMMGNTRnJLQzhZX0FRckkzTnBjeXBEdFpVSmZiLWlOTlhHbzRTNk80V194QjFWSkVSSQ?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-08,2026-12-08 15:08:21,diplomacy,对外外交：国际交往与双多边合作,low,1,positive,0.5,3,柬埔寨国家警察总署; 越南; 边防合作,柬警总署赴越参加边防合作会议,柬埔寨国家警察总署代表团赴越南参加边防合作会议，加强两国边防合作。,东盟头条,zh,https://news.google.com/rss/articles/CBMiS0FVX3lxTE8zXy0zRFlwcFhhbVRTVWoyM2dxTWd3aVFYNlFEaVozU1hsd0RabVctd3hRblRwekoxcjlJTm5XbU5sek1WMnFKdndiMA?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-08,2026-12-08 14:18:51,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.7,4,柬埔寨; Minebea公司; 球轴承,洪玛奈授予Minebea公司柬埔寨球轴承独家10年权利,柬埔寨首相洪玛奈授予日本Minebea公司柬埔寨球轴承独家10年权利。,Kiripost,en,https://news.google.com/rss/articles/CBMinAFBVV95cUxOX3VLZk5Ca19xamlkMklOZmc5aloxQUR4ZVNOWE94YnZGY1JHQ3pINUltTVRmbEFGQXZ1Ym96dkFLWDdtN0sxMHRBdDZ3cldjcWdxb1QwcDJsT0d1VVc3VjBHVjFQN0JGd084ZGRWdTBfZWVaeXdYbzlMTEZySW95Mk0yRUtkaXVYSEVqUE5yZmlaemVVWmNaYlFEVXQ?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-08,2026-12-08 14:06:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.8,4,Ock; 柬埔寨塔楼; 盈利增长,Ock收购柬埔寨塔楼可能使盈利增长47%,Ock收购柬埔寨塔楼项目预计可使公司盈利增长47%，提升公司业绩。,BusinessToday,en,https://www.businesstoday.com.my/2026/12/08/ocks-earnings-could-rise-47-from-cambodia-tower-acquisition-kenanga/,llm\r\nKH,柬埔寨,Cambodia,2026-12-08,2026-12-08 13:13:09,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.5,4,柬埔寨; 技术浪潮,柬埔寨无法错过下一次技术浪潮，但也不能追逐每一个趋势,文章讨论了柬埔寨在技术浪潮中的机遇与挑战，建议谨慎选择技术趋势。,Cambodia Investment Review,en,https://cambodiainvestmentreview.com/2026/12/08/opinion-cambodia-cannot-afford-to-miss-the-next-technology-wave-but-it-cannot-chase-every-trend-either/,llm\r\nKH,柬埔寨,Cambodia,2026-12-08,2026-12-08 12:32:46,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.5,4,柬埔寨; 大米出口,柬埔寨制定关键优先事项以推动大米出口增长势头,柬埔寨政府制定关键优先事项，旨在进一步推动大米出口的增长势头。,Phnom Penh Post,en,https://news.google.com/rss/articles/CBMiswFBVV95cUxOeVBEcjducWpsNHVWM253V0JUSXNYYUNmOS1MSThfaVFEa2t5STluM291UjhFM3lQVldpd1JMUld0T0ZPVTJYUzFHREJycXRKd1EzZmx0bU9nZzZ6X2R6OHMyc1dLdExCYkZHS1gtTURjZE03R3VESThUYUxNdS1FQUh5QlN6NGZhVzJrcDNMcTYtTjJ6SWpoNXFSa09oLVFkajdsb29lUEQ4NEo1Ry1kbWdpUQ?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-08,2026-12-08 12:25:00,society,社会：教育、医疗、民生与公共安全,medium,0,positive,0.6,4,柬埔寨; 就业岗位,柬埔寨运营工厂达3452家 创造近140万个就业岗位,柬埔寨运营工厂数量达到3452家，创造了近140万个就业岗位。,柬中時報,zh,https://news.google.com/rss/articles/CBMiR0FVX3lxTE1zTkszU0hETWxlc3g5d1JTQVd2THptelBpTlVGTUZrOEotY25PZHA1ZU5ka3BFWlNxQXdCMFhzZjVaR3VMaUtF?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-08,2026-12-08 12:21:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.7,4,洪玛奈; 柬埔寨; 制造业,洪玛奈总理：柬埔寨正迈向区域制造业中心,洪玛奈总理表示，柬埔寨正朝着成为区域制造业中心的目标迈进。,柬中時報,zh,https://news.google.com/rss/articles/CBMiR0FVX3lxTFAxc0FOUGZyUXdNNzN3UTV6ZjM5anRwNllYZXVuYnNHQWVpMUllSkFTbHpTSGVZRHZQMk0ycDIwZ2h0U1E3ekNv?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-08,2026-12-08 11:57:00,society,社会：教育、医疗、民生与公共安全,medium,1,negative,0.4,4,柬埔寨; 警察; 公民,柬埔寨警方正解救被诱骗赴俄参战公民,柬埔寨警方与相关部门合作解救被诱骗赴俄参战的公民，已有8人寻求帮助,The Star,en,https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/08/cambodia-working-to-free-citizens-allegedly-duped-into-fighting-for-russia-in-ukraine,llm\r\nKH,柬埔寨,Cambodia,2026-12-08,2026-12-08 11:32:31,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.5,4,ACLEDA银行; 永续债券,ACLEDA银行获监管批准发行10亿美元永续债券,ACLEDA银行获得监管批准，计划发行相关亿美元永续债券，年息率为相关。,Cambodia Investment Review,en,https://cambodiainvestmentreview.com/2026/12/08/regulatory-approval-clears-acleda-banks-100-million-perpetual-bond-offering-with-8-coupon/,llm\r\nKH,柬埔寨,Cambodia,2026-12-08,2026-12-08 11:03:17,diplomacy,对外外交：国际交往与双多边合作,low,1,positive,0.5,3,柬埔寨新闻部大臣; 青海省新闻代表团,柬埔寨新闻部大臣会见青海省新闻代表团,柬埔寨新闻部大臣与青海省新闻代表团会面，讨论深化中柬媒体合作。,东盟头条,zh,https://news.google.com/rss/articles/CBMiS0FVX3lxTE0xUVpJcFhueTdZZW9tdmNhWGUtQktSazZQVEppRnppSEtUNFZURkhtZUE5UEM4OVZoQ09BWG9NdnJGS09NenBIYThhRQ?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-08,2026-12-08 10:59:01,economy,经济：发展、产业、财税、金融与贸易,low,1,positive,0.6,3,AIA集团; 柬埔寨保险市场,AIA集团总裁看好柬埔寨保险市场潜力,AIA集团总裁访问柬埔寨，认为该国保险市场具有巨大发展潜力。,គណបក្សប្រជាជនកម្ពុជា,en,https://news.google.com/rss/articles/CBMiUkFVX3lxTE8yT2JGNkxuUjRoUzZZTEI3bzFYejRxTE9iR3R4aWwzRHlKaTRvR05oUHZFZG5MMUxiaGlpdWktd2lXcC1IeUFnSmR1UWxLQmRwREE?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-08,2026-12-08 10:51:13,diplomacy,对外外交：国际交往与双多边合作,low,1,positive,0.5,3,柬菲两国,柬菲两国承诺深化双边关系,柬菲两国在70周年纪念前夕承诺加强双边关系。,គណបក្សប្រជាជនកម្ពុជា,en,https://news.google.com/rss/articles/CBMiUkFVX3lxTE9fODJtVHgwT05OZ2NuMURMQm5qazF4R3duLU82N3RQakQzS0ZldGtRR2NWRmtEeUFOQjk3Vzl4NjNJN2c4cTFpYXRpVjhHQTdKSlE?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-08,2026-12-08 10:15:48,society,社会：教育、医疗、民生与公共安全,low,1,positive,0.7,3,联合国儿童基金会; 柬儿童营养不良项目,柬启动新项目减少儿童营养不良,柬通过新联合国儿童基金会支持项目，计划到2030年将儿童营养不良率减半。,Asia News Network,en,https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcUJNdHRSN0EzXzB0ZldkWnVUSDZWWXFJNmYwRmgtWkg2WXA2d29DeUlUSmcwb3VLSWJOQVZCeFpfV3pkV3RjV05HQjR0Z3NJa253bmZaSmlYRVFWZk82THlMRl95d2p0VmhOYVp0cG40UUFNV0FtM1JQYVhLcnRHYkdRT1Eyd0FXR1d4a3VEOXZqRl9WZmM5WHpSZ1c0M1V6b2RJZUY1VDg?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-08,2026-12-08 09:58:26,culture,文化：文旅、文艺、非遗与体育,low,0,positive,0.6,3,暹粒半程马拉松,柬埔寨暹粒半程马拉松人气渐旺，明年目标2万名参赛者,暹粒半程马拉松赛事人气逐渐增加，计划明年参赛人数达到2万名。,Asia News Network,en,https://news.google.com/rss/articles/CBMiswFBVV95cUxQYW9jNUhabGZVdV9aNEJObmw2b3daNVkyQzY0bS1vYzFRS0FhVkRMYTU5QkxVZ21oZjczektwUklVNzNNS1JPbzJqVWhid1IzQW9mSVhvQ01aWmFtX2dkc1dMWUk2b21YZ1FSRm9mNmlCbXRJdlBSdGY5b1ZiZHAyVVVhNzhnLUJ3TjdPOFU0TnVBZ09CeGwtbmhYY004cU5OSTdxd3lsbWt2TDFlWlRKV1g3NA?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-08,2026-12-08 09:05:11,diplomacy,对外外交：国际交往与双多边合作,low,1,neutral,0.5,3,柬埔寨; 泰国; 停火协议,柬泰交火一年后，停火协议仍存疑问,柬泰交火一年后，停火协议的有效性仍受到质疑,Asia News Network,en,https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOXZSTGlKMkt2N19fVmtfWEhacDZ3VVhOWDhTb3ZGUVlQQ0VuV3VTTEJNXzJjVkt2eHpGVzhGSVhrYVpIZlJuZkhoWTdwempfaTFWeTdTVFYtbENVZ3FtZXUtY0FDZ2NTbGZaYXVJU3Uwd2hzcGxENWI2cm5rTV9udnhWdkIyOG9DOTlNa1FpNGNMZjU5T1JUdlZCSUdaZmdHUVY5M0M3aFdDaVE?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-08,2026-12-08 08:24:49,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.7,3,西哈努克港新集装箱码头,西哈努克港新集装箱码头一期工程接近完工,西哈努克港新集装箱码头一期工程接近完工，标志着港口扩建进程加快。,Construction & Property News,en,https://news.google.com/rss/articles/CBMiuAFBVV95cUxNc0g2bHl6d0FhUVA5WVVWaFVxNURkbW9VSG5JZkl1STBqVUxNM0h0OHVqZkdFQXVvN0RKYXQ0T1M5T3lpbHBLbUU4WVdvdEdhVFkzNURoZ2NfbmtfVjNCN3pnYmh4U0NnYm1xRmlEbkN0eF8wa1Nvc2RHbWZHYTRSVFZTUExpazE0ZW9IZjg5ZzJnZHByaXBFNVNhRks5R21reThoTE9UWU8wVzNLcThQQjNlSHFJQXFm?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-08,2026-12-08 07:23:00,culture,文化：文旅、文艺、非遗与体育,medium,1,negative,0.3,4,柬埔寨文化与艺术部; 泰国当局; Ta Krabei寺庙,柬埔寨抗议泰国在Ta Krabei寺庙及其周边地区开展旅游活动,柬埔寨文化与艺术部对泰国当局在Ta Krabei寺庙及其周边地区组织的旅游活动提出强烈抗议，要求立即停止未经同意的活动。,The Star,en,https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/08/cambodia-lodges-protest-over-thai-tourism-activities-at-ta-krabei-temple,llm\r\nKH,柬埔寨,Cambodia,2026-12-08,2026-12-08 07:14:09,society,社会：教育、医疗、民生与公共安全,low,1,positive,0.7,3,马来西亚奖学金; 柬埔寨劳动力,马来西亚奖学金助力柬埔寨劳动力发展,超过100个马来西亚奖学金项目将支持柬埔寨劳动力队伍的增长。,Khmer Times,en,https://news.google.com/rss/articles/CBMipgFBVV95cUxQV3lTNk9TRnZwcnFsbVZ5UFZuT3V2Z0djSFVxSkR1N3FfVnBIbmVDWDIzeWtneDBFMFN1Yy1TTFlyZmZrTlpSa0Y4Q0Zlb1lKRzRPQWxPVFlxWGRjd2hfZmVTT0VxenpLU1FmNVRVVmo0dWpqdTBtU0xkT0JZcGR6TmQ3ZU5aU2p1NjVwZFVpeW9yUjdJYkpxZktMY2Z1OVFyMVBqcjh3?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-08,2026-12-08 07:14:09,society,社会：教育、医疗、民生与公共安全,low,1,positive,0.5,3,马来西亚奖学金计划,马来西亚奖学金计划助力柬埔寨劳动力发展,马来西亚将提供超过100个奖学金名额，以促进柬埔寨劳动力发展。,Khmer Times,en,https://news.google.com/rss/articles/CBMiowFBVV95cUxOOHREcG1weHV6MEhMeWd1c2NaUEdtWFRrbDVGMEJVRWxyU2xKNjY4WDZ4MlNYQWJESExfb2hRbjhyWVBYRDhTMHh0NktiN2dDWWQyYkFoazhyREM1d2NQcmV5cmtpNWRocVgxZWo5R3NXa1VUYTJSNVkxckgxa2FpQkdLeDczZWVzT3FJczJTTXBkT0JEaWdSdkUzSWsyeVp6bFFZ?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-08,2026-12-08 07:06:11,economy,经济：发展、产业、财税、金融与贸易,low,0,neutral,0.3,3,柬埔寨航空; 俄罗斯; 航班,柬埔寨航空开通飞往俄罗斯的航班,柬埔寨航空将于12月24日开通飞往俄罗斯的航班，这是其首次开通至俄罗斯的服务。,bne IntelliNews,en,https://www.msn.com/en-us/travel/air-travel/air-cambodia-to-launch-vladivostok-route-to-russia/ar-AA2j59VY,llm\r\nKH,柬埔寨,Cambodia,2026-12-08,2026-12-08 07:02:24,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.8,4,柬埔寨商会; 5G; 数字支付,柬埔寨数字经济发展论坛讨论5G、AI与网络安全,柬埔寨商会数字经济论坛讨论了5G、数字支付、人工智能、网络安全和电子商务等议题。,Cambodia Investment Review,en,https://cambodiainvestmentreview.com/2026/12/08/eurocham-forum-highlights-5g-ai-and-cybersecurity-priorities-for-cambodias-digital-economy/,llm\r\nKH,柬埔寨,Cambodia,2026-12-08,2026-12-08 07:00:00,politics,政治：党政会议、政策、法治与治理,medium,1,negative,0.6,4,CIVICUS; Cambodia,全球公民自由报告再次将柬埔寨列为‘镇压’,CIVICUS Monitor年度报告再次将柬埔寨列为‘镇压’，自2018年以来，柬埔寨一直保持这一评级。,cambojanews,en,https://cambojanews.com/global-civic-freedom-report-again-classifies-cambodia-as-repressed/,llm\r\nKH,柬埔寨,Cambodia,2026-12-08,2026-12-08 06:38:00,society,社会：教育、医疗、民生与公共安全,low,1,neutral,0.4,3,Hun Sen; Cambodia,洪森要求柬埔寨僧侣严肃讲经,柬埔寨首相洪森要求僧侣在讲经时不要开玩笑，强调应提供有益的建议而非娱乐。,UCA News,en,https://www.ucanews.com/news/hun-sen-tells-cambodias-buddhist-clergy-to-stop-joking-around/116591,llm\r\nKH,柬埔寨,Cambodia,2026-12-08,2026-12-08 05:54:28,economy,经济：发展、产业、财税、金融与贸易,low,1,positive,0.6,3,开放天空政策; 柬埔寨,柬埔寨继续实施开放天空政策支持经济发展,柬埔寨继续实施开放天空政策以促进经济发展。,中国新闻网,zh,https://news.google.com/rss/articles/CBMiaEFVX3lxTFByMDRaTklVUldWUUNzeFJxcWtRVk5EY1M5cjJEWDhETlRBSDNfLVlLUGc2Q3pxaUhOcERKTGliQUdLX2dXQV9VY0lFTzRCaGJOZmt6bGIwbnhha3VxNThTZFNvMEV2MFJG?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-08,2026-12-08 05:33:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.6,4,柬埔寨; 中国; JETRO,中国重视柬埔寨经济援助背景,JETRO报告显示，2024年和2025年柬埔寨GDP增长率分别为6.0%和5.0%，人均GDP从2023年的2546美元增至2025年的2762美元。中国连续两年是柬埔寨最大的投资者。,note,en,https://note.com/cute_viola782/n/nae800824a8e2?hl=en,llm\r\nKH,柬埔寨,Cambodia,2026-12-08,2026-12-08 02:14:00,diplomacy,对外外交：国际交往与双多边合作,medium,1,positive,0.7,4,柬埔寨; 南韩; 网络诈骗,柬埔寨感谢韩国打击网络诈骗合作,柬埔寨内政部长感谢韩国对打击网络诈骗的支持，两国加强合作打击犯罪网络。,cambodianess,en,https://cambodianess.com/article/cambodia-thanks-south-korea-for-support-in-crackdown-on-online-scams,llm\r\nKH,柬埔寨,Cambodia,2026-12-08,2026-12-08 01:55:34,society,社会：教育、医疗、民生与公共安全,low,0,neutral,0.5,3,招聘人员; Facebook; Telegram,柬埔寨：招聘人员利用社交媒体招募工人,柬埔寨有招聘人员利用Facebook和Telegram等社交媒体平台招募工人。,Stop Russian Recruiters,en,https://news.google.com/rss/articles/CBMi3wFBVV95cUxQT2NVNzVWRlJjQVVRbzk4b1VsLTVFc1FLR04tWm44NkNfSDYyUkhFT3VxV3pGZ0x4R2R3aG9YQjhIZWllcEt4SGxzMEhEX3hYY0hpNElkTVREang3M0xudTRUc0h5V0Vtd2lZVUhQcDY0MDNFUGNxTThQd2JfVlBqVTNyNW85NjlncDd2ZDZsc2VoOUFkMGN6Z3VFQ3VnQXg0d3FfcFgydUUzY09xMXNfRlBjbXZGaUN0R1duc0lTb294NVRfTVo1dmRjSzBzc0xNTllWNVdMbmVheThQYmYw?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-08,2026-12-08 01:36:30,military,军事：国防建设与防务安全,medium,1,positive,0.7,4,Hun Sen; 武器订单,洪森称武器订单90%已交付,洪森表示价值10亿美元的武器订单已交付90%,Khmer Times,en,https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ0JQWFNPczN6NjhQQzNKcWlNWDFUcFVKcUlONzlBbDdDTmwzSTRBdV9XblJ0M0daaklYS3VPU21qREtudk1HbkZPRDczdUFLRG9NdGcyamU3YmczUmNVTXRUS1JRb2xUQkpzNjlKN25FY1d6QlBSd3o3emlnWWlYS1hUbmR2b1VwdW81SDZZN2hVZlhzR3FF?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-08,2026-12-08 01:33:34,economy,经济：发展、产业、财税、金融与贸易,low,1,positive,0.5,3,柬埔寨; 韩国; 技能差距,柬韩深化科研合作,柬韩加强科研合作以解决技能差距问题,Khmer Times,en,https://news.google.com/rss/articles/CBMipAFBVV95cUxPaTZSZDc0NGUyOUlPUGZHVEdRMkk5QjFlMUdiWVAzZVhmUlFqOTItOTMwZnZiTUducWRJYWZGZjJtTzk0SV9BTDAzdkpsMkdoVEoydW15ek9EOHV2a3Z1am1VUUtwRUkyWU01RnFraWxud05VeDlSSWRjdVJJdllBeEJtY0VYNjJiZlVOaUFiQTA2ODB4b0JVRVJ1c3paemRCdF9uVw?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-08,2026-12-08 01:20:53,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.3,4,柬埔寨国家银行; 公共债务,柬埔寨公共债务增长10.8%至139.8亿美元,柬埔寨公共债务增长10.8%至139.8亿美元，具体细节与最新进展请查阅原文报道。,Khmer Times,en,https://news.google.com/rss/articles/CBMiigFBVV95cUxNVVJhRGdIRDFLUm95OG1FZkZ0TlpPNDY2UERsOWVUaUxNZk1reVlVdUNlZVNnWVYxM0JxWnA0QTE2QV81cWdJX1ZNZVdoTkZhRVI3NXNoenBXNXBzamN6aUc4X2JUUUpEQ0gtYnc2T0llLV9NaUpWRU5QeDc2cXdmMXN6aWJ5WnhpWHc?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-08,2026-12-08 01:19:20,society,社会：教育、医疗、民生与公共安全,low,0,neutral,0.3,3,,柬埔寨1月至11月航空旅客流量下降12%,柬埔寨1月至11月期间的航空旅客流量下降了12%。,Khmer Times,en,https://news.google.com/rss/articles/CBMingFBVV95cUxQWWZFSk16QkI2YmJLbHJuNl9iYkJMUHAwVTc1VHo4Szl2LWxRYWZfNkl3RHdwQVZHeHFTVzdjdVVlZExTXzBzWkRvYXduYTh1ejQ0UlNIdm1ld2hrZDczVFljbngxbzlqMDhBR3pENUlraG9ZejF6em53djVOOERsOFFLaF83cV9qNkF2emxoTWpycGFKcUZUUi1jc3Vrdw?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-08,2026-12-08 01:18:32,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.5,4,柬埔寨国家银行; 瑞尔,柬埔寨央行称扩大瑞尔使用是经济主权的关键,柬埔寨央行表示，扩大瑞尔的使用是实现经济主权的关键。,Khmer Times,en,https://news.google.com/rss/articles/CBMilgFBVV95cUxOVjE3RVk0MU84NHRSOThKQnRHenRRU2NjM2M1WXZvaVkyQmx4SFZFMi1ZWnRkLUlWeHZFemJXVnBmU1hJSkNjN0pRdENuczF3WHdMdDNZTlZ2d1lrZllLTHd1SzZEVk9aQnhvLWxnSF93dXZVWWdQS3hMTjBDbFBYZWp1VFJuTUpVYjAtdTBIR3hENDFMQ0E?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-08,2026-12-08 01:16:27,diplomacy,对外外交：国际交往与双多边合作,medium,1,positive,0.6,4,柬埔寨; 古巴; 商业协议,柬古首次签署商业协议,柬埔寨与古巴签署首个商业协议，加强双边经济合作。,Khmer Times,en,https://news.google.com/rss/articles/CBMiigFBVV95cUxQZndJMkQwTno0cFVnNGtFZ3hSVGRqZFlUS2JfaTZRcVN1SWFPTU1qQjN3ekxTT2Y5V2ZOUExDalVRVlZ6Ykpyd25DVFhyZ2N2S1NxVWliSnA5QTB3UnVJWUo3MXh6c0xBZXRVZ1g2STk1aEwybTdGQUdfU1dVcGJlNlYwb2ROa0t2WVE?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-08,2026-12-08 01:14:57,culture,文化：文旅、文艺、非遗与体育,low,0,positive,0.7,3,,暹粒与日本加强旅游、安全和文化交流,暹粒省与日本在旅游、安全和文化交流方面加强了合作。,Khmer Times,en,https://news.google.com/rss/articles/CBMipgFBVV95cUxQRzFqbGpfZEZ5bGRQNk5FdnloNHFkLVJDQ2hwanQxUS1qd1dBcXMwbC1ta1pfV2RRWWJBaTVYV1pCM3RreGVWZkR5dDhLZHd3RUFHZ2c5aVltSk1OcEgyUlc5cGdFY0ZrTzZiNXNpem5sTDdwOUFDRTJwcXJtR2UzWURsQW9QeXRCLTU2aEx3elJ2OU5ObGlQdGJDXzZBZjBNaHlfQjZR?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-08,2026-12-08 01:12:29,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.8,4,法国开发署; 柬埔寨; 发展项目,法国开发署增加对柬四项目投资,法国开发署和法国政府增加对柬埔寨四个发展项目的承诺，支持柬经济发展。,Khmer Times,en,https://news.google.com/rss/articles/CBMitAFBVV95cUxNUXA3LVVTUHZEUkNaMTVZSXhwaDlLaHFkV0oxT1RsR21yZEVyNHRiTEdybUd4QkRrRFpNZmFTMmJOMjN3WjVLZXRkUUw5UTNWeFQ1MzM1WV9id05JZVl4eVlpZnVnUGVhdW13cjdsSGVnM2JNcmxlNGhFcTRndlRSZE56Ylh3NURyRDVPYlk1UmJveks0ZnBLSlM3b3NpaXlMTnRycUhaMFg3aW9TZHRib012VkI?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-08,2026-12-08 01:03:57,society,社会：教育、医疗、民生与公共安全,medium,1,positive,0.5,4,柬埔寨; 流离失所者; 国际会议,柬在国际会议上关注2万流离失所者,柬埔寨在国际会议上强调关注2万流离失所者的困境，呼吁国际社会提供援助。,Khmer Times,en,https://news.google.com/rss/articles/CBMiswFBVV95cUxQRDJqQWJ1eGFjdTQ0UGNrYXUwUGxhR2pQSnl1OE9jOU1Ka3JTVlJsZ1NSNTZxcFo1b2pVdWt6a1duck5IbmRJQjBkZVptNmtOOUJBcmNKSEZWYkM0bWwzWm9nS3dpN183LVFlQ05hTEhZblNxMEFWd3RCYTgzNDE1ZExyOWo4ZHoxVC16ekFxbmNWQVd3UWJzUnJKLWZRSVREbExqZ283bFRybFNlRnZFYTlWOA?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-08,2026-12-08 00:00:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.6,4,Envision Energy; Cambodia; green technology,远景能源深化柬埔寨能源合作,远景能源与柬埔寨政府高层讨论深化能源转型与绿色工业发展合作，推动东南亚未来能源系统建设。,Yahoo Finance,en,https://finance.yahoo.com/energy/articles/envision-energy-deepens-cambodia-engagement-032200837.html,llm\r\nKH,柬埔寨,Cambodia,2026-12-08,2026-12-08 00:00:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.8,4,柬埔寨发展理事会; 柬埔寨,柬埔寨批准440个投资项目，总额71.3亿美元,柬埔寨发展理事会宣布，截至2026年11月，已批准约71.3亿美元的固定资产投资项目，涉及440个项目，预计创造约26.5万个就业岗位。,Xinhua,en,https://english.news.cn/asiapacific/20261209/78622e618d93442aab7ce31af7644f81/c.html,llm\r\nKH,柬埔寨,Cambodia,2026-12-07,2026-12-07 17:38:56,diplomacy,对外外交：国际交往与双多边合作,medium,1,positive,0.5,3,洪玛奈; 菲律宾; 驻柬大使,洪玛奈首相会见菲律宾新任驻柬大使,洪玛奈首相在金边会见菲律宾新任驻柬大使，共商深化多领域双边合作,柬华日报,zh,https://news.google.com/rss/articles/CBMiV0FVX3lxTE1yMC1IMzQxNHVOaElpMnFNQXdTQUFDRnVnS0pFMGN1aGNOSjhQTmE4cWwtWFZZUlgtOUpYSmI5RjhMWF9ueEI0VmpmaFlmdTI5RXhLWWtjYw?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-07,2026-12-07 17:32:39,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.6,3,柬埔寨; 韩国; 研究合作,柬韩加强研究合作以应对技能短缺,柬埔寨与韩国加强研究合作，以应对技能短缺问题,Khmer Times,en,https://news.google.com/rss/articles/CBMivAFBVV95cUxQN2ZGWERxUWJWVU5kdzdrclZCNktLQk9LRTRGTkxTY3JKVlN5S1BuVm1PVVRMcUN5TW1GSGd2ODAxVDJJYnk4NHZBWldic0d5U2NZX1VhN0RmN3AtbjUxZmtYMkpBd3hHbzdDQXRLRUJwaHR0dWVBOWo2Z2RwMEt5bVJ5STJEUzhNLUR3RjFnT3dvSHJvTW1WeFROM29GWWU2MnlrSjdIRVlNQmEyWXRlYnUzV0NjeGVZRGViNg?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-07,2026-12-07 17:32:18,society,社会：教育、医疗、民生与公共安全,low,1,positive,0.6,3,柬埔寨; UNICEF,柬埔寨通过新项目目标2030年减半儿童消瘦率,柬埔寨启动由UNICEF支持的新项目，目标在2030年前将儿童消瘦率减半。,Phnom Penh Post,en,https://news.google.com/rss/articles/CBMitgFBVV95cUxPOE44TDl3eDRrak5YMVFWTG0td1JHYWFlc2NzUTFsdXhKU2JaZERRU09LZmlxWGVJaHFDU2JzWFlpY1JwcG5IX3hXMU9BcEg1RlZMLWplNTl6LV9faVBKWDRTVHVZbW5jWnEta1dGTE8wNHpnTV93X0xLUVY4X0ExVG5jMll0dWNuSWVxSTRtY1JudGVBUVBld1Z1Wk5hUjVBSVNKVG5kTnIzaVRCRHVqQklSRkZOdw?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-07,2026-12-07 17:24:34,military,军事：国防建设与防务安全,medium,1,neutral,0.5,4,柬埔寨; 洪森,洪森称柬埔寨已拨款超10亿美元用于军事采购，90%已交付,柬埔寨首相洪森表示，政府已拨款超过10亿美元用于军事采购，其中90%的装备已交付。,Khmer Times,en,https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeUlZOE5LdTNKMUJuOURWZTNyU2RFQjNVY2s0cmNucmI3UDZEMU95RUNPWFVJZ01waHBpV2JtRUVfQm5ZNmpQSFI1R1d0WTZUbXNpTGo5ZnZNczZ5UUZGS0UydmZFVTBJSnNOM3FZZk5vZEgxaDU4bVk4cFItbG1NdXBPaG9QLVh6MXFJRTNzeEZBRVJGbXBPQ09hOHVEZlhlTmZpYlFSeDlVT25QQ2RyQm00TnViNXVpNnVuZVg3cEkxWlE?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-07,2026-12-07 17:18:56,society,社会：教育、医疗、民生与公共安全,low,0,neutral,0.5,3,Metfone; 柬埔寨,Metfone推出柬埔寨数字医疗服务,Metfone在柬埔寨推出数字医疗服务MetHealth。,Telecompaper,en,https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdW5ZbHVkM0pCMXhqdDZDSVhnSUo0WFhVLWxFZkNZc2tzM3pIVG9oU1JZODhZc2duM2x4UTVkbzNPdUtkMDEwaTlWdV9vMXRVRWI2MjlfY1NYMjNsQWFqdlBGSUpKVk1BODBaeTJsQU44MkZCcW5udkxOUnVKZnBfMzJJbm5hWllnRUI3TVZsNGFBVk8wc0Q1M1VxUkxUMWthVGFGU21fRVN1bkJOUjQxT04ybUNpU01Bc1h6MTRHc0s?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-07,2026-12-07 17:16:49,society,社会：教育、医疗、民生与公共安全,low,1,positive,0.5,3,柬埔寨; 中国; 高校,柬埔寨高校与中国高校签署合作备忘录,柬埔寨三所公立高校与中国高校签署合作备忘录，推动人工智能融入高等教育,东盟头条,zh,https://news.google.com/rss/articles/CBMiS0FVX3lxTFBxZ2w1QW5tUTM1ZW1NRXlJTUt6S0hMXzZCajdUb1MxTEJIVmpUc2VzVk93U0Q4eTduWW93UjRGYkxwak93THVsMlQyWQ?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-07,2026-12-07 17:11:09,military,军事：国防建设与防务安全,medium,1,neutral,0.3,4,柬埔寨; 洪森; 武器订单,洪森称柬埔寨武器订单90%已到货,柬埔寨首相洪森表示，90%的武器订单已到货,CamboJA News,en,https://news.google.com/rss/articles/CBMihgFBVV95cUxOcHpldkctY1hBaGhRcXl4b1VmbGpXMllZV0s1azgzVHVKYlVCRGFYVlVOT1ZFTkFUQlFWWFRKZnVxMHcyb1pvUHlmS1BoN1BvUXhqOTFtTmpKUEJTUEsxZzJkTUVYcFJrUURjN1g1QTBXZHhvQmt0XzdZWTBlRWd6emQzMl9Ydw?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-07,2026-12-07 16:33:29,economy,经济：发展、产业、财税、金融与贸易,low,1,positive,0.4,3,柬埔寨; Metfone; 5G FWA,柬埔寨Metfone推出5G FWA互联网服务,柬埔寨Metfone公司推出5G FWA互联网服务，面向住宅用户,Telecompaper,en,https://news.google.com/rss/articles/CBMitgFBVV95cUxObTFfQ0tqcHI2T0pRa0VxRnJBYjd5dkVlbVM4LXJjTnNCb2ZkVFpVUjgxT0ZPUURpak1icDRkVF9sV0gwWFVQVzJTYlRRMU1SSnhVYTZ5Y0tnMU9VUjBZZ01xbGZ4NnNLLVcwQldrN1dkLUQtSmNzdnQtdkxmZWh4bVZZTTdjbXoyMVJaMXZRdzF6ZzdwWnRSMzRadFh6VWNsQzA3UXh0RGNpU0dtYWJhdG1uYkdvUQ?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-07,2026-12-07 15:55:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.4,3,柬埔寨政府; 2.3亿美元贷款; 排水防洪工程,柬埔寨拟获2.3亿美元贷款建设四城排水防洪工程,柬埔寨政府拟获2.3亿美元贷款建设四城排水防洪工程，涉及基础设施建设。,维度网,zh,https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5WUFMSTRDTTdNSXVuczl2YjczeHZZc3A3UGNJODB5aTRoZEp2azVfelFaaHNJel9HVi1DdHpSVUJlWVAyX0xpTlFQRGRGWGdXaEdnRDJ4a2g?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-07,2026-12-07 15:35:45,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.7,4,柬埔寨财长,柬埔寨财长宣布公债管理持续改善,柬埔寨财长宣布，该国公债管理状况持续改善。,Phnom Penh Post,en,https://news.google.com/rss/articles/CBMivAFBVV95cUxNTktJVnd1UlpJdG5id24ydXhQa1ozZlFzcjVfVDFhSTdsV1ZRUEZnQ0ppSHBBVG1CV2ZRVlp5TVZJTG5IZWlKN2dEY1p5VU94bW5vbklua3ZOeEVENm4xaDc2NmREOE9VV1RsZGJoREFWMWJkTW5lazhkYTczeDQyNkFDVy12czE0RFdLV2FtOThKbFBCZkE1QVhIMmg3UW84Qmpjb20yNnZhdElNc3l3TFdjOGluWHN1SjhkXw?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-07,2026-12-07 15:22:54,military,军事：国防建设与防务安全,medium,1,neutral,0.3,4,柬埔寨参议院主席洪森; 10亿美元军购; 中国,柬埔寨参议院主席洪森披露约10亿美元军购装备九成已到货,柬埔寨参议院主席洪森披露约10亿美元军购装备九成已到货，采购来源不限于中国。,东盟头条,zh,https://news.google.com/rss/articles/CBMiS0FVX3lxTE00QU81NTVtNkJZdmNYOFlyRy1hemxnUW1GbkZNTDBndjZEV1FqZXlsWmVtMzZSS3JOdXc0cHp3ZWthalg2ZFhOTUZWNA?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-07,2026-12-07 13:06:34,society,社会：教育、医疗、民生与公共安全,low,1,positive,0.5,3,柬埔寨; 官员; 公共设施,柬埔寨官员接受能效培训,柬埔寨官员接受公共设施能效培训，以识别节能措施,Phnom Penh Post,en,https://news.google.com/rss/articles/CBMisAFBVV95cUxOcS0ya09nRUsyT1VGRmVQSnN1bDc1eEdLblV5dUc2dTVBbVhHTlJWcjV4bTlrbHFSVTYzemJaSENVbXNQemZfcTR5WTY1UlhraF95cVNxakk0bWNvUTY1Ylc3Y3RBWkVDNUZ3X2QtemtVeUlWdE44d3I2NzczajFzUlFvYXZxQVNoNE1PZWhKVGVFYWVYUjVGbkFQVDFlQTA3X0Vzc3pqaDJNWkhwU3dnUw?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-07,2026-12-07 11:24:48,military,军事：国防建设与防务安全,medium,1,neutral,0.3,4,洪森; 柬埔寨; 国防预算,洪森澄清柬国防预算及个人拨款,洪森澄清柬国防预算为10亿美元，个人拨款1亿美元用于国防。,Phnom Penh Post,en,https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMWR6YzJZRUo4Qi1Zc3ZibUtZY1Q3UlRraGFhUEk4S1hkNVFKVHoydXdRR1pHOXhBNWtNV0JqN3FVWWRGVnVVbEhZUkxDSTZEYWVoTU9HZkVpVWx5ODVzSGlGaHcxNkk3ejNHSGEyb3JLNzU4NHBUbHFOZ2F5cDlIeTBybV96NFhmOWVWaUh5ZmsxbHRiUGR4b0VIVDlma1VrU3AxRTJTeVc2TlFVRWZ5Um01RzlmNUs0czVUUVlzTks?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-07,2026-12-07 10:37:20,culture,文化：文旅、文艺、非遗与体育,low,1,positive,0.8,3,塔普伦寺,印度-柬埔寨合作项目让塔普伦寺东门重现笑容,印度-柬埔寨合作项目让塔普伦寺东门重现笑容，修复工作正在进行。,Phnom Penh Post,en,https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc1kyYW0xQWgtWnY3bUc0SDhycWFoc0NaZXhrYnE1MW5RT2o1SmRpbFF3eWxidi1fTTlxaDY2ZVNIMmJ4R040TGw2bjJvbWl1WkdOakhBbkVCYTE1MmpfU2lqcEF2V2x1dHR3cHhVRDk1SDhUUzZaWVYxTk12QWQ4aml2SFV1V0JnSHlRWThkUmVILTlVQWxKMkpDUTB5NnZpOUFXRktiZXBLQQ?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-07,2026-12-07 10:17:17,culture,文化：文旅、文艺、非遗与体育,low,0,positive,0.8,3,高棉传统婚礼,柬埔寨传统婚礼申遗成功,柬埔寨首相表示，高棉传统婚礼申遗成功，呼吁各方共同庆祝。,东盟头条,zh,https://news.google.com/rss/articles/CBMiS0FVX3lxTE5tc3gxbXRxNUtBalFQbjk0SVZkZDVJVVg0OVRhcVE0NWNOTWRwUXJoN1ItcTlMUndndEV3U1d2dVlPcG1EUG4wSjlySQ?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-07,2026-12-07 10:11:47,military,军事：国防建设与防务安全,medium,0,positive,0.7,4,柬美军事演习,柬美军事演习续约,柬美两国决定续约军事演习，加强双边军事合作。,Eurasia Review,en,https://news.google.com/rss/articles/CBMivAFBVV95cUxQRS1UcTBJM1dTMFhYU2RGV3RwYVlaWml0ZlpfdVk5eXJZb0pFc0NOdlVkOVlXZ0oxQ3dTRHNpUEZ6WHVPQmZQZlEyYi1uSEtHbUlPTXlvVy1CTzdpNmFhdlVKeFVhSFVCLS1yel9mRU00Tndrb1dFT19raU9EclkxLWtWOTlzcG5hdm9mSjRmRk5sR1JPUk9EdXFucV9CWWxZTURXVk1rNE41ZmZrQmxxcHlyVkN1d01mVmpNNA?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-07,2026-12-07 09:45:22,economy,经济：发展、产业、财税、金融与贸易,low,0,positive,0.6,3,柬埔寨航空; 俄罗斯,柬埔寨航空开通至俄罗斯航线,柬埔寨航空扩大远程航线网络，首飞俄罗斯。,Khmer Times,en,https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQS1mV3AyRHVpUXhacnV2WEhCTXFQcXBGX2dPaHBQZ21KSXdLdEZMY1RrUVlVTmhxeFFHMlhINHVuOUtZTDl5OUtjQlU5MFJMT05DRXA4dzZXbDJIY0QwS3dQZndpNXI1SmVHSHlxVkExVGs1RXBzOTVjWVJvT0Z1cncxZW9OTW1xQlFBSzBGcjRuVWROSlNvcHZBSlJFYkRyZWQ4QUpTSExWZw?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-07,2026-12-07 09:25:18,economy,经济：发展、产业、财税、金融与贸易,medium,0,neutral,0.5,4,Raymond Sia; 黑天鹅风险,柬埔寨‘黑天鹅’风险预警,柬埔寨投资评论员Raymond Sia撰文，讨论柬埔寨面临的‘黑天鹅’风险。,Cambodia Investment Review,en,https://cambodiainvestmentreview.com/2026/12/07/opinion-preparing-for-cambodias-cygne-noir-black-swan/,llm\r\nKH,柬埔寨,Cambodia,2026-12-07,2026-12-07 09:02:28,culture,文化：文旅、文艺、非遗与体育,low,0,positive,0.5,3,柬埔寨; 潮商社区; 世界潮商大会,柬埔寨举办第十一次世界潮商大会,柬埔寨潮商社区历史悠久，贡献社会文化经济建设。此次大会旨在促进潮商文化传承与商业联系。,Cambodia Investment Review,en,https://cambodiainvestmentreview.com/2026/12/07/global-teochew-community-gathers-in-cambodia-to-celebrate-heritage-and-build-business-ties/,llm\r\nKH,柬埔寨,Cambodia,2026-12-07,2026-12-07 08:52:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,negative,0.4,4,柬埔寨; 外债; 公债,柬埔寨新签外债激增243%,柬埔寨公债攀升至近140亿美元，同比激增243%，显示外债负担加重。,柬中時報,zh,https://news.google.com/rss/articles/CBMiR0FVX3lxTE9RbGhybXhudEtFOGtZNGVkN3lwUXA3ei1sNWZHOGpjZlpMZHBETFFTbEZxOWtxSm1MWGg2c29RNVEtUjM2Q3Nr?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-07,2026-12-07 08:39:42,economy,经济：发展、产业、财税、金融与贸易,low,1,positive,0.6,3,柬埔寨; 德崇扶南运河; 建设工地,德崇扶南运河项目第二阶段启动,柬埔寨同时启动11个建设工地，推进德崇扶南运河项目第二阶段。,Construction & Property News,en,https://news.google.com/rss/articles/CBMixgFBVV95cUxPTWdCNUZFRzY3V3M5ZGlZOUF4eUNvLUxhbmdOU0sxX19TV3d3V2lDTEJ0bXZpV3lZUXVDZHQzTkl4NHNELXBhdGF2dFZOUEZ0VU9ReTBRWnd2cXZCSjNTRFhVSDNCaWgyVzZ3M2I2V3hZV1ByMnhWZGsxZExjUVVXQVZpZGF6a2dMSW5GTVEwTWJ0dXhFcThrQUU5WXVHNDRib2Vyb0NudXVlQzFlVGhPaDF5VGxXMzA0azVoX2dGZXBLVEVqNGc?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-07,2026-12-07 08:39:42,culture,文化：文旅、文艺、非遗与体育,low,0,positive,0.5,3,柬埔寨; 建筑师协会; VERNADOC项目,柬埔寨建筑师协会推进传统建筑记录,柬埔寨建筑师协会推进志愿者驱动的VERNADOC项目，记录传统建筑以供未来参考。,Construction & Property News,en,https://news.google.com/rss/articles/CBMiigJBVV95cUxQUVdOUU5yUTFSaGtXZjl1OF9tZGppRW16OHZ5T0ZncUE2MDZVbjQ5bkJyTWlyZHFUTUR1ejQ3R2ZRNXBnSVdnNTEweXJ6czBjNU1HVFJkeW1EUDBXa2ZKRVNweUJiY0RydW5hUUtvT3dHUlFnYnhfdEdyQlJlempzMS15UnNzV3VnMG1YVnZQN0JLREMxWEx5UXlZdlNCcDJpNzViMXgydEEyWlJlVjR1T05FMGkwa2F6RlNmX2kyRkYzNTVvcDVyZXZLcDZSYzUzOTg3NkVvSWFjS1h4a2xDM2hTX2ZQa0ZFalJJd0Y3YlMwTmlEUlZKMWRRNmFrYnpKLUo0SXRnT2FEUQ?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-07,2026-12-07 07:34:50,economy,经济：发展、产业、财税、金融与贸易,low,0,positive,0.5,4,PRUWealth Elite; 普鲁德兰柬埔寨,普鲁德兰柬埔寨推出PRUWealth Elite财富保险产品,普鲁德兰柬埔寨推出新的财富保险产品PRUWealth Elite，旨在帮助建立家庭和个体增长财富，传承家族遗产。,Cambodia Investment Review,en,https://cambodiainvestmentreview.com/2026/12/07/prudential-cambodia-unveils-pruwealth-elite-grow-wealth-safeguard-family-legacy/,llm\r\nKH,柬埔寨,Cambodia,2026-12-07,2026-12-07 06:58:52,economy,经济：发展、产业、财税、金融与贸易,low,0,positive,0.4,4,ALPS; Andreas Rieder; Convivo Hospitality,瑞士餐饮品牌创始人Andreas Rieder谈在金边发展,瑞士餐饮品牌创始人Andreas Rieder分享了他在金边开设瑞士餐厅ALPS的灵感和愿景，以及他对柬埔寨酒店业的看法。,Cambodia Investment Review,en,https://cambodiainvestmentreview.com/2026/12/07/eurocham-interview-andreas-rieder-on-bringing-swiss-dining-to-phnom-penh-and-developing-local-talent/,llm\r\nKH,柬埔寨,Cambodia,2026-12-07,2026-12-07 05:45:00,culture,文化：文旅、文艺、非遗与体育,low,1,positive,0.7,3,柬埔寨; 作家节; 文学创作,柬埔寨作家节呼吁持续支持文学创作,柬埔寨作家节呼吁持续支持文学创作，强调文学是国家灵魂，促进文学与教育发展。,cambodianess,en,https://cambodianess.com/article/as-cambodia-honors-writers-they-call-for-greater-recognition-and-support,llm\r\nKH,柬埔寨,Cambodia,2026-12-07,2026-12-07 05:15:00,politics,政治：党政会议、政策、法治与治理,low,1,neutral,0.5,3,洪森; 柬埔寨; 和平解决,洪森强调柬埔寨和平解决冲突,洪森在佛教僧侣大会发言，强调柬埔寨和平解决冲突，新武器仅用于紧急情况。,cambodianess,en,https://cambodianess.com/article/hun-sen-says-cambodia-seeks-peace-despite-new-weapons,llm\r\nKH,柬埔寨,Cambodia,2026-12-07,2026-12-07 05:02:00,military,军事：国防建设与防务安全,medium,1,neutral,0.3,4,中柬; 金龙-2026; 联合军演,中柬“金龙-2026”联合军演完成海上和空中实兵演练,中柬“金龙-2026”联合军演在柬埔寨完成海上和空中实兵演练，提升两军联合应对海上突发事件的能力。,China Military,en,http://eng.chinamil.com.cn/2025xb/H_251454/L_251456/16504418.html,llm\r\nKH,柬埔寨,Cambodia,2026-12-07,2026-12-07 04:54:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.6,4,在线肥皂制造企业注册系统; 柬埔寨,柬埔寨推出在线肥皂制造企业注册系统,柬埔寨推出在线肥皂制造企业注册系统，简化手续，减轻行政负担，支持中小企业发展。,cambodianess,en,https://cambodianess.com/article/cambodia-pilots-online-soap-business-registration-system,llm\r\nKH,柬埔寨,Cambodia,2026-12-07,2026-12-07 01:15:24,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.7,4,洪森; 财政; 收入,洪森强调财政实力、收入征管和预算灵活性,洪森在讲话中强调了柬埔寨的财政实力、收入征管和预算灵活性。,Khmer Times,en,https://news.google.com/rss/articles/CBMitwFBVV95cUxQaVZTOWdmX0hlb2pjT3JYdzlfMzd0UGRmUW5KUjlJNlpHWmNQa0pvRVR4WG96TjJzbEphejZRX2ZKZkczWVRCWFZsel9ENjh5R0s4bFFOWXNaWmNVT1NQLW1qNU5PdV9qOUxwZGlHU2ZLMzJTMjNQUjM4RG1fY3JjdXhhMVAwdklMbWdEZmIwaDVoQWhHclBZYXdIODdyMXhnb01uelp4V3pMRmhQd1QwcnUya05pdFE?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-07,2026-12-07 01:14:41,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.6,3,柬埔寨央行; GIZ; 社会金融,柬埔寨央行与GIZ启动社会金融分类工作,柬埔寨央行与GIZ启动了社会金融分类工作，旨在推动社会金融发展。,Khmer Times,en,https://news.google.com/rss/articles/CBMijAFBVV95cUxNbE5XWjM2LVJqejdJbEJuRU5RZ0gzQnZ4WVlSeDF2eE1MSDZ0Tm0wdUduZWpJMGhOMGFkVFhqdl9hSExPdVkxemVnN1REb29MYmQySWx4STdGTDlCb19pTkhwcWVhNFJYcXRQSG9WamI5YWJacUp1YWNzUHNCSXNEUkNCdndITTZPQnQ4Yw?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-07,2026-12-07 01:13:00,society,社会：教育、医疗、民生与公共安全,low,0,neutral,0.4,3,柬医疗代表团; 马来西亚; 顶级医院,柬医疗代表团访问马来西亚顶级医院,柬医疗代表团访问了马来西亚顶级医院，探讨先进的医疗护理技术。,Khmer Times,en,https://news.google.com/rss/articles/CBMitgFBVV95cUxNcGVxaklQTTVLdTNBOTFyc2pMVFhLRl9pSXp5cnpsQ1lUbW9adHpJOEhQMXlJNVQzeGE4RExlVmkwZGZzSjdLeW5ZOERjQk0tRUY3TGY5SGtQaEZmeTF2RU5iTk5GZk40Yi14VWdTWEQzcWJnLXFhcDBWNk5LeFFYZHJCVzhFd0d2ZHg4SDZEdlBhcnBsTTNoX05RZzJ1RWpqOXlvZlBpNUY3UWdVOXlycXpIRVpQQQ?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-07,2026-12-07 01:12:26,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.3,4,US Section 301 tariffs; Cambodia; 光伏,美国301关税对柬埔寨经济的影响,分析美国301条款关税如何影响柬埔寨经济，特别是对光伏和纺织产业的冲击。,Khmer Times,en,https://news.google.com/rss/articles/CBMinAFBVV95cUxPMnNBRHpMZkZUVmxDSFNZVms3amhxTzdiQWYwdUM0YWtBN3Y4LVZFd3VVaXdQZ3pFRkM1Zjljbk0xbEo0eG9ldkNGY2puak9GemFMWFRMcTFNY1JFLVVxSEpBSXdBSUNTOWRvR1RBbHJCVERLOHBPbDBFUHJSd2RCQjBxOXBNMVJrVXlXSGczRlNYdEVXVWR1Z2JKY0s?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-07,2026-12-07 01:10:12,diplomacy,对外外交：国际交往与双多边合作,low,0,positive,0.5,4,印度大使馆; 金边,印度大使馆在金边展示贸易和文化机会,印度大使馆在金边展示了贸易和文化机会，促进两国之间的经济和文化交流。,Khmer Times,en,https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUVV0cjBDV1lPTXRzOFBwWUxPYURPdW9GQXNTSEhiN1h6eVhYLVhtLV9zUWpyaGVNSUVRaVZ5VVQ2Zlk4LVhGeEpMMVo5TWQ1VHdPSjRlWE5fc3U3ZFJxb0UzUnFIXzJlM2huRlVLN0tlRnpuOF9nMVI2M183NEEyeHVPLXNXTmNaQ1ZZQmpkTWJzUEhnUjdiRmZlQ3Bta0ZZRjM4YzhYXzNrQQ?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-07,2026-12-07 00:10:00,military,军事：国防建设与防务安全,medium,1,neutral,0.3,4,Hun Sen; Cambodia; defense spending,洪森澄清柬埔寨国防支出,洪森澄清称，柬埔寨已从国家预算中拨款10亿美元购买军事装备，其中90%的坦克已到货。,The Star,en,https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/07/cambodia-committed-us1bil-to-defence-spending-hun-sen-clarifies-personally-contributed-100mil,llm\r\nKH,柬埔寨,Cambodia,2026-12-07,2026-12-07 00:00:00,military,军事：国防建设与防务安全,medium,1,positive,0.7,4,Cambodia; United States; Angkor Sentinel military exercise,柬美重启军事演习,柬美计划于2027年2月重启安哥尔哨兵军事演习，旨在加强双边防务合作。,Eurasia Review,en,https://www.eurasiareview.com/07122026-renewal-of-cambodia-u-s-military-exercise-fortifies-bilateral-defense-commitment/,llm\r\nKH,柬埔寨,Cambodia,2026-12-07,2026-12-07 00:00:00,society,社会：教育、医疗、民生与公共安全,low,1,positive,0.5,3,Korea; Cambodia; rehabilitation healthcare services,韩国帮助柬埔寨提升康复医疗服务,韩国为柬埔寨培训14名医疗专业人员，提升其康复医疗服务能力。,Korea.net,en,https://www.korea.net/Government/Briefing-Room/Press-Releases/view?articleId=2019920&type=N&insttCode=A260111,llm\r\nKH,柬埔寨,Cambodia,2026-12-07,2026-12-07 00:00:00,economy,经济：发展、产业、财税、金融与贸易,low,0,positive,0.8,3,菲律宾武术队; 洪玛奈; 第32届东南亚运动会,菲律宾武术队在柬表现优异,菲律宾武术队在最近的第32届东南亚运动会上为菲律宾代表团贡献了六枚金牌，获得柬埔寨首相洪玛奈的高度赞扬。,BusinessMirror,en,https://businessmirror.com.ph/2023/05/17/zubiri-arnis-makes-strides-in-cambodia/,llm\r\nKH,柬埔寨,Cambodia,2026-12-06,2026-12-06 22:26:26,society,社会：教育、医疗、民生与公共安全,medium,1,neutral,0.3,3,黑天鹅事件; 柬埔寨,柬埔寨‘黑天鹅’事件准备,柬埔寨正在为可能的‘黑天鹅’事件做准备，具体措施未详。,Kiripost,en,https://news.google.com/rss/articles/CBMigAFBVV95cUxPOER0dGNHcktDVU1jT295QWtuY1Fid3lPNVhTRG5FNnB5T2RKWVZtd1NCWWNCMEF1M0pLdTFWcGZlRE1ucnBaVV9UVDBsTnZMWTQ5aldnT191SGNwN0dRazBmbWY3LXIyYjNENklwSXVHNE1DV056RjZJTEVaUmNCdw?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-06,2026-12-06 22:00:36,military,军事：国防建设与防务安全,medium,1,positive,0.7,4,柬美军事演习; 双边防务承诺,柬美军事演习续约强化双边防务承诺,柬美两国续约军事演习，进一步强化双边防务合作，提升地区安全。,柬埔寨外交防务与社会生态动态,en,https://news.google.com/rss/articles/CBMitgFBVV95cUxPY25MOWlZaUNrX0NQcHRzU2FvYS1GWExEZVJaaGVFZEUxNG5TeDdzZ0tRSWZoVDlXMzhrVzNnWWx3V2VEcUVzeVUzQVMxOEhnbTh2NlpLczF1Q3ROTUNDUEF2dzBxVmNSX0R6N09vald1TmZwbExtdUZzUlltTi12QmFSVGZUWGFDeFdmZlY5THR3d1k5N0o5ekxwNU9SbVlZSE1EUHdfa3I2aDgtMHVYRmwxM1FiUQ?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-06,2026-12-06 22:00:25,military,军事：国防建设与防务安全,high,1,positive,0.7,4,柬埔寨; 美国; 联合军演,柬美重启联合军演，强化双边防务承诺,柬埔寨与美国重启联合军演，加强双边防务合作。,中文柬埔寨政经快讯,zh,https://news.google.com/rss/articles/CBMi0wJBVV95cUxQLXdkZllYTWNHWXNrNHdCWF9uM05XUWZyM00xb3ZDaURWbHoxQWFLUnB2VXVjWjVIdjNCTmZWdjlQNWFsdENfdG5ldHlFR24yemZNZy1OTmdVSjRuTVpfdlhoU29VeUl4cWxjRDAzdVhRa1pyNVhtcTZmdnNnNDBKZUF0WlJhcDJUTHROVDRGWWFrUVVzaWpoazNDOXFHVWxUNkZUQVZNaUptTlh2bGxtSHNOTUNNWUg4R0Q2ZXVCNm8zM00xYnlrZW9xR1o1ZUVmSURIWnZjSDkyWWp5dm5JM0FaX1hEQVUwVzh5VmNmM1FnWWgtejZEV1BTVmVjS1lNQjN1MVdqakdhMjNHd0g4ZEdfd1J6aThhWkFQVGdQTzRuTU82N2lRRVN1N3hEdVVhNEJVTUJiQlE5U1Yzc0l3Q1ZZeGt6Z0NTOU9SaDRELVdYRHM?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-06,2026-12-06 21:17:57,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.6,3,柬埔寨; BIFOCO; 越南,柬贸易官员出席BIFOCO产品发布会,柬埔寨贸易官员出席越南BIFOCO产品发布会，促进双边贸易合作。,Khmer Times,en,https://news.google.com/rss/articles/CBMiqAFBVV95cUxQX0ktVHpsbElwN3YzRHpNWVdzdUh1OW5KdUR1SGJpVUtYaVNDYm1qUllFT3N1bXpJVTJQU1ZBMHlTM2w4djZiYmhseGRUaDZIbE81a0QtRzlHSV9UY2RFMXdzTkxid1l5aFI0c3owR3BjcnhrR2VPVFRLWUdDX2pJZl8wb3lVdUJidFkyMi1pVkpkNWRNdXg1N1JQTjJEeS1HRU92Qm5iN0o?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-06,2026-12-06 16:09:27,ecology,生态：环保、污染治理与绿色发展,low,1,positive,0.5,4,柬埔寨; 电子废物,柬埔寨加强打击非法电子废物进口,柬埔寨加强措施打击非法电子废物进口，保护环境。,Khmer Times,en,https://news.google.com/rss/articles/CBMinwFBVV95cUxOdUFEWlFpUERzSGV3OVExYW9xYnh5NGpWSEI5Q3llVzhadEdvTDhveU5vUmhGeTcxQWhESXozX0F2QzVOTDdVZ1JyWE4yM3lTNVhVVDloc19FOWx1UTZvSXBaYXlTTjlLc2ZQU3JWV0E1SUwzOHRwaWpySngzSS01UmYxempuQ091UnBOVHJUc3R0THdNaHRmNjc0bkNaTHM?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-06,2026-12-06 14:31:52,military,军事：国防建设与防务安全,medium,1,neutral,0.3,4,洪玛奈; 吴哥哨兵军演; 中美军舰,洪玛奈重启吴哥哨兵军演,洪玛奈重启吴哥哨兵军演，中美军舰在云壤港相隔150米，显示中柬军事合作紧密。,Sohu,zh,https://news.google.com/rss/articles/CBMijAFBVV95cUxQTXFFS0VCMTg4bVVZNEpPWThNcWVnZ0M2cF9yMjNTcUlTSzNXMUhCWHVWRE1nTS1zMUw4S3dKdnhwSm9KUHYzOHFZNGJrV0JFZEUzcm9saHhGOEwydTVSU2dnWVhKZTNqY2U0eTJHTXpDRHRNeFRfbnFOOW5odWZKWnBnNGNJVS0zN0Zyeg?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-06,2026-12-06 14:30:12,culture,文化：文旅、文艺、非遗与体育,low,0,positive,0.6,3,新一代创意人才; 金边; 文化,新一代创意人才助力金边文化地图绘制,柬埔寨新一代创意人才正在推动金边成为地区文化中心。,Kiripost,en,https://news.google.com/rss/articles/CBMirwFBVV95cUxPNFlXX1hweVhCWFZnVFNxUXl2X0FxOG42UUQ4RWpqdkVmYmhIdG5VNlJzSkRpZnJ0QWEwX3pELThxd0VFQmpMT0p0WnZJN1dJbTY2cTB4Z2VwWm9Nd2VpWFNRSTNwUUtKNnhGdGl6OFZ6Q2hSMnp5ZkhOOHI2VnBNbFBmLTh5c290MjZwdFE3anBMMFNIOHZ6YmtVVXJQU1hNOFZKOGpVclJWT09sdjJv?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-06,2026-12-06 13:33:59,economy,经济：发展、产业、财税、金融与贸易,low,1,neutral,0.3,3,柬埔寨政府; 教师; 学士学位,柬埔寨要求所有教师2027年起必须有学士学位,柬埔寨政府决定从2027年起要求所有教师必须有学士学位，逐步淘汰合同教师。,Khmer Times,en,https://news.google.com/rss/articles/CBMi0gFBVV95cUxNR0Z0SjJ0MUNBcktGZ2JfbWUxMEdzdllBaGg1amVta1RzM2lQVnh3dldjY2tVUkl0S2VHQ1EwRVJyeXRmYllaWDlLVVM0N2V6TmUtRWhMYVMyMENCMzF0eXJFTGpkeElmS2x3QjRnOHRzNlZvbmlabTdnYndPWnlzcW9JbC1pU1RNUElfVFRjMkpRNmF3bXNfTF9JemZkaFpXY3JSd1h0YmxBcE5kT2tpOGo3X2dmajBYVHpfZW4zcmRYelFZekxZSERxemJSbWhOZlE?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-06,2026-12-06 13:31:45,diplomacy,对外外交：国际交往与双多边合作,low,1,positive,0.5,3,中国海军; 柬埔寨海军; 渔民,中柬海军联合救援渔民,中国和柬埔寨海军联合在金边附近海域成功救援了一名渔民。,Phnom Penh Post,en,https://news.google.com/rss/articles/CBMirgFBVV95cUxPWkNYV0pXQ2trRTZqeVZXejlmLWxLc0xXQVA5d1V5aGtOMXRFdW1BQlZjekx2Ni1lQWFCX3lMbzNscUxyY2s5S05mWkJfTHExU2t1ZmxyTFJKTmNpejE3cGpWQnFOQ1JmWDcyTTJtdjZRTmxzQzBHd012U2pqNkhEX180dldlS2Z5T19NOGZBeFJSc2theTVrR3ZqclowN1pMeldvbWpuajVBSW45ZWc?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-06,2026-12-06 12:41:42,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.3,4,柬埔寨最高法院,柬埔寨最高法院缩小柬假工作计划人口贩卖罪名,柬埔寨最高法院裁定缩小对假工作计划人口贩卖案的罪名认定,Korea JoongAng Daily,en,https://news.google.com/rss/articles/CBMiugFBVV95cUxQdjFVYW9VOTl5bUl2bVdnVjFMV0hDWVZVcE5hZWFzV2V0M3ZHdlIzbmtmWU5fdEtoQVZvNVdkSmMxVVUxQjJUQWcycDI0TlFuNmdmbjZqRE8wVlVGV3J1YXJDR1dDUWJ2Wl81aFBmcTVRQVpBSWp4NW1HbDhIOEk3cEpzeXVYckJkOWkyOXhER3R0ZGVCTnRJd0JudFdQdFFBQ2JCd0RsMW9qYnVLSG1EWWlsaHBCamF5b2c?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-06,2026-12-06 12:03:00,culture,文化：文旅、文艺、非遗与体育,low,0,positive,0.5,3,印度; 柬埔寨; 商业机会,印度在柬展示商业与文化多样性,印度在柬埔寨展示商业机会和文化多样性。,Khmer Times,en,https://news.google.com/rss/articles/CBMirgFBVV95cUxPa3BPMWJVMTQtbDRGb2p3U0YzNDdKbDBkM2xaMDd4eDV0dWt3NFB4d0NPbzRMa2hCV2xCZm5vYVlYRXRMNkxrMzNXZ0FZMzR0SVl6b0hCM3F5YkxFNGVfRW1FSUcwa3g5TVNmaWtmLS01M2pjU0FOUXVLaFBCNW0wdVhkby1oMEtONXdTUmxtNDFldEhUSEJJTkRhQ1JmXzJOaEtPbXVJdEFQZTFKdFE?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-06,2026-12-06 10:35:49,culture,文化：文旅、文艺、非遗与体育,medium,1,positive,0.5,4,柬埔寨金边; 世界潮人企业家大会,柬埔寨金边举办首届世界潮人企业家大会,柬埔寨金边成为首个举办世界潮人企业家大会的城市,Cambodgemag,en,https://news.google.com/rss/articles/CBMizwFBVV95cUxOUXVFRnBJc1h6ZXgxWHR2alRCb2JxOUlpNzA1cERMeXFFbjVqQWZfSjZHQlk2Q2J3SnRJaUJkeVJCOGtDZldLaVdvYlN2NWNQd3dhZGhjX0gwNnJxT19uQkRqZm1RVzMybWtXYmJ5MWVmS1F3ZktLTEJiLXJMNzF1SGEycjYtVFIzTURqcXNCbmp0Ul9sbEI2eEx6Skh0SktwT2JuWmJpMEdPcjZzZzJOek9Ldldwd3ZTWnI2bGF1c0pWZW55RjJqQU9Qb0hCYlk?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-06,2026-12-06 10:17:39,diplomacy,对外外交：国际交往与双多边合作,medium,1,neutral,0.4,4,法国; 柬埔寨; 税收条约,法国-柬埔寨税收条约：企业进行计算,法国与柬埔寨签订税收条约，企业正在评估其影响。,Cambodgemag,en,https://news.google.com/rss/articles/CBMikwFBVV95cUxQTVNhdHpSVlVvcWFUamVDa3RYd0czQmtNQ05KdjFpbU1WeU0xaXBsNFZIN1pyQ0VpMFlma2EwXzZNZ3Z3VFpvMHRNWTVTWHBhU0ppVFAyQkZJbjZUUmV5N1k0a3N6TDRlWnZtaWZTbEZCaUxpUWU0MVBfcVZ1Ym1YVDFnUlVHZnFjRTNyRk53RGxwZ1E?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-06,2026-12-06 10:16:28,culture,文化：文旅、文艺、非遗与体育,medium,1,positive,0.7,4,高棉传统婚礼,柬埔寨庆祝“高棉传统婚礼”申遗成功,柬埔寨举行盛大活动庆祝高棉传统婚礼成功申遗,柬华日报,zh,https://news.google.com/rss/articles/CBMiV0FVX3lxTFBJVWFCa1kxR1A1TzhvNHNfOC1lSE4zVXE2NWFrWjJjZDRPdUZqT2VRUDdVRGVRdUV0WHF5bVZhdzJJLWxOaVRPLWI5bDVyZG1ibEM0NWhxUQ?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-06,2026-12-06 08:11:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.7,4,Hun Sen; Cambodia; National Bank of Cambodia,洪森称柬埔寨无需银行贷款即可应对紧急需求,柬埔寨在前11个月税收和关税收入达63.11亿美元，足以应对紧急需求，包括武器采购，无需银行贷款。,cambodianess,en,https://cambodianess.com/article/hun-sen-says-cambodia-covers-1b-without-bank-loans-for-urgent-needs,llm\r\nKH,柬埔寨,Cambodia,2026-12-06,2026-12-06 07:40:18,diplomacy,对外外交：国际交往与双多边合作,medium,1,neutral,0.3,4,联合国海洋法委员会; 柬泰争议海域,联合国海洋法委员会将访问柬泰争议海域,联合国海洋法委员会将访问柬泰争议海域，涉及柬泰两国海洋权益争端。,Khmer Times,en,https://news.google.com/rss/articles/CBMirAFBVV95cUxOWGxjMTZ5TWgwWkJLMW5UZ2JlZS1QUVVONzkxSjN5bXIxRFpINHZLWnlmcEQ2V2ZlcnFhVVJsSEcxaldIYXl4NzRCc3QyeUgxY1FWZVd3SzlJbkREUGZQWVhWZTgyUlRMdW1jU1JuTDFzRmdQdkYzWU15cTVpQzFzalZLMlBIS2FhRE1vYm1XaUJ2V1BFV1BhalJCQlgzRW1fak1ORFpSOXFaTm9y?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-06,2026-12-06 07:39:40,economy,经济：发展、产业、财税、金融与贸易,low,1,positive,0.5,4,暹粒; 吴哥产品展,暹粒举办第四届吴哥产品展,暹粒举办第四届吴哥产品展，旨在推广当地产品。,Khmer Times,en,https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSS1HNjVkOHRWTElGYW52Tk5hOGE0NGlyVXVmbko3U1c0QXV1YjRIOVVOLTF0VXh6eFM5LTgtVnpkZ0Uyb2JYSy1EdF9jLVBFcHJmcGIwZWxLV1JtRkZsVzJrUmZ1UHRJaVhDSkNIMFB4dG9yZFM0RWppQl9nNWpSLV90b1lQaFZJU05lYkJiLURNbGdhcENtNko5TWR1ZEFnWk9yTXlDeHo?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-06,2026-12-06 07:33:36,diplomacy,对外外交：国际交往与双多边合作,medium,1,positive,0.6,4,柬埔寨; 东盟社区日,柬埔寨寻求通过东盟社区日加强区域商业联系,柬埔寨通过东盟社区日寻求加强与东盟国家的商业联系。,Khmer Times,en,https://news.google.com/rss/articles/CBMitAFBVV95cUxQb0RKaTh5MmhuMW1COTY2NmJzQ1lXU2xaOGpIYjhTbXphdGplcktBNnZRSndtOWdJN3VaNTVnSDVmOXdkTlJTakZZX2IzWnVjelloVXlfZFg1NVdCTVlqc3gxM1ZjRnRHdWV4akZKeEhBZUVza3ZXZWFZVUN4V1pLTzFxVGNrcVg3bkpPdGpLQjJrNWZsVk5nRm5hS3ZSUnlZay1NM2w0MG1vcXBaM0F6UU1ZVWI?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-06,2026-12-06 07:21:18,culture,文化：文旅、文艺、非遗与体育,low,1,positive,0.5,4,柬埔寨; 吴哥,柬埔寨推出夜游吴哥活动吸引游客,柬埔寨推出夜游吴哥活动，以吸引更多游客。,中国新闻网,zh,https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrcXppTVlGWWg3Y1FRU244SVluUG9pLVlvR1NnVFctdXV1X1BkWlRVMmVvOFotNWZPb0V2Qk54bDlpS1JlLXN5cGNPMklEazBVblpWZGRlY2JyaGVnd2pJSW1zU1N1LUJF?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-06,2026-12-06 07:04:32,society,社会：教育、医疗、民生与公共安全,low,1,positive,0.5,4,教育部; 大学; 柬埔寨贸易展,教育部与大学合作提升学生参与柬埔寨贸易展,教育部与大学合作，提升学生参与柬埔寨贸易展的积极性。,Khmer Times,en,https://news.google.com/rss/articles/CBMiugFBVV95cUxNelBmR1BjTnRHSE9vdHFCdm1FQ2t0OGNKOGpWeng3dXFTS1FoclJQMmJDLUZIZHg4YUpCUFNtZU1Nems3d2pGQkN1dC15UFdvVllqd0htSEM2ZkRmeXg0c0hhdGhRZExmc0wwdWVVb1RQd3N4eFdWNlhnNlZYUzBkWUx5ZVJBUkk1VDFpMlNxb1lrRC1wNUY2YUZLN0hpTEJ3OFdOa0FMRmR6S29FMWVpWXBrc0I5SXcxTGc?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-06,2026-12-06 06:46:00,society,社会：教育、医疗、民生与公共安全,medium,1,neutral,0.4,4,柬埔寨; 暹粒省; 普拉塞巴孔区,柬埔寨启动和平博物馆，纪念战争破坏与地雷风险,柬埔寨在暹粒省普拉塞巴孔区启动一座地雷形状的和平博物馆，旨在纪念战争破坏并提醒民众地雷和未爆弹药的风险。,The Star,en,https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/06/cambodia-opens-the-peace-museum-highlighting-uxo-risks,llm\r\nKH,柬埔寨,Cambodia,2026-12-06,2026-12-06 01:59:56,economy,经济：发展、产业、财税、金融与贸易,medium,1,negative,0.6,3,警方; KO66跨境投资诈骗案; 越南人,警方追查KO66跨境投资诈骗案：283名越南人涉嫌,警方追查KO66跨境投资诈骗案，283名越南人涉嫌参与，诈骗窝点设在柬埔寨波贝。,博度新闻,zh,https://news.google.com/rss/articles/CBMiTEFVX3lxTFBVRDg3MFFsazJWQURxTFB4RGIzMERCV2l3STdxZXV2eTN6dTlubnAzdm1mUTJZRlhQT0JUaTNzMmxrdUFId21NTGFTZDk?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-06,2026-12-06 01:02:00,diplomacy,对外外交：国际交往与双多边合作,medium,1,positive,0.7,3,韩国大使; 柬埔寨; 网络诈骗,韩国大使称柬打击诈骗成效显著，盼总统访问,韩国大使称柬埔寨打击网络诈骗成效显著，希望总统访问柬埔寨。,The Star,en,https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/06/south-korean-ambassador-cites-success-of-scam-crackdown-invites-president-to-visit-cambodia,llm\r\nKH,柬埔寨,Cambodia,2026-12-06,2026-12-06 00:58:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,negative,0.6,3,柬埔寨CPI; 5.94%年同比; 5.0%非燃油价格CPI,柬埔寨10月CPI接近6% 通胀加速,柬埔寨10月CPI年同比上升5.94%，通胀加速，排除燃油价格影响的CPI也上升至5.0%。,note,en,https://note.com/toultompoung1/n/nf7580273aa49?hl=en,llm\r\nKH,柬埔寨,Cambodia,2026-12-05,2026-12-05 20:23:30,culture,文化：文旅、文艺、非遗与体育,medium,0,positive,0.7,3,塔普伦寺,柬埔寨吴哥公园塔普伦寺古门重新开放,吴哥公园塔普伦寺古门经过多年修复后重新开放。,Xinhua,en,https://news.google.com/rss/articles/CBMifEFVX3lxTFA0SXU5el9kMi1qRDFSTTE3U0Q0LTZnNzl3TllVZDF5dEx4RVFHanhldGxuUG9vcHJFTE1xc204WkFmRkFmZ1g2bG5SZkRMLXUycFNPeURRQUtkREo2QzFZbk9WajBWRjBKRE9HRTRhLVZiOGdKZldvNVNrVlk?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-05,2026-12-05 19:55:36,culture,文化：文旅、文艺、非遗与体育,medium,0,positive,0.7,3,辽博; 柬埔寨珍贵文物,辽博展出柬埔寨珍贵文物再现古代高棉文明,辽博展出柬埔寨珍贵文物，展示古代高棉文明。,中国新闻网,zh,https://news.google.com/rss/articles/CBMiakFVX3lxTE1HOWpqZFNQQWc5Y21hVE5TTDBFZ1RMWWZ6R19manMyVjBTaGJUYXJoRzdJVlRvcXl6OGUxdmpvV3dVcVZTOFBDNm1kenNRX003UktjUVVZcjBPMjlBUTRQdzN2MDRfM191NFE?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-05,2026-12-05 17:30:13,society,社会：教育、医疗、民生与公共安全,low,1,positive,0.7,3,柬埔寨归国移民劳工中心,柬埔寨归国移民劳工中心启用,柬埔寨归国移民劳工中心在金边揭牌启用,柬华日报,zh,https://news.google.com/rss/articles/CBMiV0FVX3lxTE1TUE4tUE4wSDgyTUxZcTEtcVFIMENtU2xMMTJCSV9udVpjN3RSVjlrNHZXTkRyWkMzeEE2WUdXbDlfenBPaEJzLVo0QWF5N3UyTmtxQ01fWQ?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-05,2026-12-05 17:12:27,diplomacy,对外外交：国际交往与双多边合作,medium,1,positive,0.8,4,柬埔寨; 东盟公路网,柬签署东盟公路网备忘录,柬埔寨签署“东盟公路网”备忘录，强化区域陆路互联互通,柬华日报,zh,https://news.google.com/rss/articles/CBMiV0FVX3lxTE51ME1ONDJzYVd5QVVvcGVPMThqSXFhVnpsRmFTUHBIdWhwLVNyLWxHY29xS1NxdURfQ05QY3V4ODZYamVYd2tRdWJSVklKMUk5cmdQcnBlYw?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-05,2026-12-05 17:07:39,politics,政治：党政会议、政策、法治与治理,high,1,neutral,0.6,5,洪森,洪森称自掏腰包购武,洪森称自己花费超过3亿美元购买武器装备,Khaosod English,en,https://news.google.com/rss/articles/CBMizgFBVV95cUxONE1TcmRoYVV5cHY3MEl0NEZwQzI0T0o2MXZ1djdIcUM5VkRCOUVEQzhBc2JtVkc0YjM1Z2VLV0FNLXhjNEJ4a2RjZjBrZ3hwX2tnbTZSY1l4cWJnMlRKRGIzT0tUc1Q4aEVVelloRUZhYTJ6bFFXQWVOQWt1bUc4WndvX0tKWTVCRHBnc3daRU5JYVNyOGxGWlZlWDV4Z0pRVm5rYkVEaENSdHg2eXlDM25tN08xalJiT1JqQk0tNUVPY0FkajV3eWF1cVpPUdIBzgFBVV95cUxONE1TcmRoYVV5cHY3MEl0NEZwQzI0T0o2MXZ1djdIcUM5VkRCOUVEQzhBc2JtVkc0YjM1Z2VLV0FNLXhjNEJ4a2RjZjBrZ3hwX2tnbTZSY1l4cWJnMlRKRGIzT0tUc1Q4aEVVelloRUZhYTJ6bFFXQWVOQWt1bUc4WndvX0tKWTVCRHBnc3daRU5JYVNyOGxGWlZlWDV4Z0pRVm5rYkVEaENSdHg2eXlDM25tN08xalJiT1JqQk0tNUVPY0FkajV3eWF1cVpPUQ?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-05,2026-12-05 17:01:45,diplomacy,对外外交：国际交往与双多边合作,medium,1,positive,0.6,4,柬埔寨; 联合国; 人权建议,柬接受联合国人权建议比例达84.36%,柬埔寨政府表示接受联合国人权建议的比例为84.36%，显示了对国际人权标准的重视和接受程度。,Khmer Times,en,https://news.google.com/rss/articles/CBMirAFBVV95cUxPQ0FELTJDOXg5WU4wMVNzc1h5NUczS3p1dDIwMUoxNlh3NXVlV01PTWxycHNRRVRmYXBLZ3VteFVESU14UkFETW1EdkNaU3RIMFlISnZmTEhFemJUbVBLN003aEdOZkJvT1R0b1EwMm5tQ3c4ZHAtWkxWV2FCTGlNUGp6b2RMZFIyaXZTRnJQQUtNVlg0a0dzc044MmljZzVxeEk4blM2UVRiTVdO?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-05,2026-12-05 16:52:25,diplomacy,对外外交：国际交往与双多边合作,medium,1,positive,0.5,4,柬埔寨; 东盟; 商业部大臣,柬商业部大臣倡议推进东盟共同体建设,柬埔寨商业部大臣提出通过教育文化、社区经济和商业合作三方面推进东盟共同体建设，旨在加强区域内的经济联系和文化交流。,东盟头条,zh,https://news.google.com/rss/articles/CBMiS0FVX3lxTE45VnJLbGQxU193SzdXSFlBc0psSzlwYzV3QzZnMkhBb01KX2RqT2Z3QWNSUnRmdU9PenZJbzhSdFB0OVRNekFDVXpJTQ?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-05,2026-12-05 16:52:25,diplomacy,对外外交：国际交往与双多边合作,medium,1,positive,0.7,4,柬埔寨; 韩国; 大使,韩驻柬大使汇报柬安全状况改善,韩国驻柬埔寨大使向韩国总统汇报称，柬埔寨的安全状况有所改善，多数地区已成为可安心旅游的目的地。,东盟头条,zh,https://news.google.com/rss/articles/CBMiS0FVX3lxTFB1RUk4WHZYTFRCTVdNR2RpSnpOMF91ZmdvZ0I2V3ZrZ3kwUUZ5cTJldWszN3ROY3dnaWc3a0M1dXRlUlZEYnlXSkRSWQ?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-05,2026-12-05 16:16:09,diplomacy,对外外交：国际交往与双多边合作,medium,1,positive,0.6,4,柬埔寨; 韩国; 大使,南韩大使称柬反电诈成效显著,南韩大使在向总统汇报时表示，柬埔寨在打击电信诈骗方面取得了显著成效，并邀请总统访问柬埔寨。,Phnom Penh Post,en,https://news.google.com/rss/articles/CBMixgFBVV95cUxON0prNjA0RzhKYnQtMG9mYldvcmQ5YkFjMV9KMnJ2cENxMzc1dEx4dUxzQ1Q2OGtFLXBaY0FOaUhQNS1NY2wtd1AxVVdfbG9MTnlvakpkcGhWSEFQWG9lb3lCUW1YVGwycWtjM0Z5THJKc1dhdmxRUzVuTVkxejJod05xR2Rma1duNk9zMGdNMHdVd2p6LW90MFRUM2JNbWU4c3N0ZXlzUW5MeWZvcG9leDdiVlhERmQ2d2w5aXc3T0h0UjBjNHc?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-05,2026-12-05 15:48:02,politics,政治：党政会议、政策、法治与治理,medium,1,neutral,0.3,2,柬埔寨金边,柬埔寨金边举办治国理政读书分享会,治国理政读书分享会在柬埔寨金边举办，讨论治国理政经验。,东盟头条,zh,https://news.google.com/rss/articles/CBMiS0FVX3lxTE9iWFdvX0JMWi16blRCV21RRXltWmdxRjJQV0hTRk5wRnBwMUJTbEhVWXVKemxxRHYta2tuOEY5SEUwZ2d6aEl3Tjh4bw?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-05,2026-12-05 15:41:56,diplomacy,对外外交：国际交往与双多边合作,medium,1,positive,0.7,4,柬泰海洋法公约调解委员会,柬泰海洋法公约调解委员会赴两国考察,柬泰海洋法公约调解委员会赴两国实地考察，促进海洋法合作。,东盟头条,zh,https://news.google.com/rss/articles/CBMiS0FVX3lxTE1wbUtSS1JCcDFGNlhKUVZDeGZsTkdra0lEZ0FqQUhEOWVxUXZ3c1ZNQ0VkX1JNYVdUc1pSMUIxanREeElmMENiVkFZNA?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-05,2026-12-05 15:18:42,culture,文化：文旅、文艺、非遗与体育,medium,1,neutral,0.3,2,柬埔寨,柬埔寨首次举办潮人企业家大会,柬埔寨首次举办世界潮人企业家大会，促进潮人企业家交流。,Kiripost,en,https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeWo0c21GTjlBT0ZxYjFuTXhYVklGa19Kd0ZIS2pyMGdJdTRJSmVGNjU0eHRPZ3NnMWZ5VXExOWhPNXBDWWlpSVhOTHdSbG1iZTUySl95SWZJS3FvVnM1NG42VUZTNzhaUktQX0YwbVdMalpWbUdBQldVbjJlTlhDaHA1WTNnSkQ2V3ZieVFVWW5VVTd2aWZKUkdkRHkwSXVoc0FFNG1kVTk?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-05,2026-12-05 15:15:49,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.5,3,柬埔寨; 对华出口,柬埔寨推介农产品投资机遇,柬埔寨推介榴莲、腰果等农产品投资机遇，力促对华出口。,东盟头条,zh,https://news.google.com/rss/articles/CBMiS0FVX3lxTFBxaUVwRjRZNmFSc1E0cnF5NkVDU3RGS0dHcjhQZjNINXo5ZTVaSlpvU2tJX1BGNGpSZ1FaaG1fN0IxVDZJb3VhR1o1UQ?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-05,2026-12-05 14:46:19,economy,经济：发展、产业、财税、金融与贸易,low,0,positive,0.5,4,普鲁迪森柬埔寨; PRUWealth精英计划,普鲁迪森柬埔寨推出PRUWealth精英计划：增长财富，守护家庭遗产,普鲁迪森柬埔寨推出PRUWealth精英计划，旨在帮助客户增长财富并守护家庭遗产。,Phnom Penh Post,en,https://news.google.com/rss/articles/CBMitgFBVV95cUxQNnMwOVA3blJVT0FhTEx2cEpDQ0EwMVdFXzloQTBRX2pHUTRMV1NpU2Q0NW1EV2V2S0taNGF4bU0tbWRPMFJWNU40V1dMQVZidDZjVjRLc2hfSU03dWFXWFpyTmpncW5EQ0F3amRBQ00tdk5OM2EyRmN5bVlKSG5UeU5TV2Y0d0JCSWxJWjYzNzBkOVN4WXM3UTgyTk9ybFg4cFFUcTc4bzJ4RnlZekJpSURxTmFPUQ?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-05,2026-12-05 13:27:00,diplomacy,对外外交：国际交往与双多边合作,medium,1,neutral,0.3,5,联合国海洋法公约委员会; 柬埔寨; 泰国,联合国海洋法公约委员会将访问柬泰争议海域,联合国海洋法公约委员会将从12月7日至11日访问柬泰争议海域，这是柬埔寨外交部发起的和解程序的重要一步。,Xinhua,en,https://english.news.cn/20261205/fb08cf2225dc4c43988d621e76a18408/c.html,llm\r\nKH,柬埔寨,Cambodia,2026-12-05,2026-12-05 13:27:00,diplomacy,对外外交：国际交往与双多边合作,medium,1,neutral,0.3,4,UNCLOS commission; Cambodia; Thailand,联合国海洋法公约委员会将访问柬泰争议海域,联合国海洋法公约委员会将访问柬泰争议海域，推进仲裁程序。,Xinhuanet,en,http://www.chinaview.cn/20261205/fb08cf2225dc4c43988d621e76a18408/c.html,llm\r\nKH,柬埔寨,Cambodia,2026-12-05,2026-12-05 13:15:00,culture,文化：文旅、文艺、非遗与体育,low,1,positive,0.8,4,塔普伦寺,柬埔寨吴哥公园塔普伦寺古门修复完成,吴哥公园塔普伦寺古门经过多年的修复后重新开放。,Xinhua,en,https://news.google.com/rss/articles/CBMifEFVX3lxTE9udGM4RXl6NG1aX2NoNXNrSmhNT3dVSHd2SUg3THVnLTJMX19kRTBtZVMtNmVyUlY0YVQwQ2RaNzd5Q1VSaHFNWkl3aXJJOHZnQkZ6ZG9JUWJGaGhCUlcwcl95aVlweFZCUmFmRC1XQ3pxaWFYaWRfVWp4TkI?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-05,2026-12-05 12:44:19,economy,经济：发展、产业、财税、金融与贸易,low,0,positive,0.4,4,Metfone; 5G FWA互联网服务,Metfone推出5G FWA互联网服务,Metfone推出5G FWA互联网服务，为柬埔寨家庭提供新的连接选项。,Phnom Penh Post,en,https://news.google.com/rss/articles/CBMizwFBVV95cUxPN3p3T0ZDREtTU1ZoWXR4eGpHQXZIVzkwSGs0aTZDSmxIbkthbnk1N0xvS05GU0k0UWs2MWNrYjdBZ3phSlkxcGZoRnVFMF9DZ09CTld4T2RKRzJGMEpHZEU5SF82VHlSRGVROTZVYVJhMkYxS3FvbW1uWjlsSHBiZVRVenNuWE52QnVnUGoyeW5lOWh0NVdOQ1BiVF93TWViZGJSTEZUTWE1MFhPV05FZ25XeGZEVXFNRG1aeGJVWDgyTHVjZ2FOdFZuVmQtNW8?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-05,2026-12-05 11:27:29,culture,文化：文旅、文艺、非遗与体育,low,0,positive,0.6,3,柬埔寨旅游局,柬埔寨旅游局推出媒体中心推广本国旅游景点,柬埔寨旅游局推出媒体中心，旨在推广本国旅游景点。,Khmer Times,en,https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSUdqZXBsVlA2YVZrTl80Y1RVYS01dWlDMTdoZkJWOUwtZHBjaGQ1dUFwZ0lxbUlZWDlJaTZ5X0F6azQ4Wjl6Q3BTdURndW1QTkJ6NGlFVlppdWxaV3h6d19sb3RfaHZKY3dYZXR0US1hT2VoMHFFMWViTnRkT1lXT2RRTkFsLXVLbGNxRUNhMXhjTkhKXy04aTkxWHFtUDBpeXI0T2h3b0VrNmNXN0Nfb1NfZ1drX1NX?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-05,2026-12-05 11:19:01,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.7,3,柬埔寨华青总会; 国企; 民企,柬埔寨华青总会专场对接会共拓东盟新蓝海,国企民企与潮商合作出海,柬华日报,zh,https://news.google.com/rss/articles/CBMiV0FVX3lxTE1pZW9qbkQyUmRKM29sd0l2M1o1UGFPS0JQVnNVZ2F2UjJqX0hfY2NuMkJGei1nbUkxTzJyTGQwNnJ4cDNJRTl2c29OcnRycmQ1M3JXbld2OA?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-05,2026-12-05 09:17:00,military,军事：国防建设与防务安全,medium,1,neutral,0.4,4,乌克兰; 柬埔寨,乌克兰无人机战经验促使柬埔寨重新考虑国防战略,柬国防策略可能调整,Kiripost,en,https://news.google.com/rss/articles/CBMiswFBVV95cUxOZ3lfOVZZSV9TMlRucU5BT3Q4Uzg5SVNTdjlaX0xyNTV1VTR1ckVaWk00a2hoX2E1ckZ1NDVOTGRZdFdaSng4ZzhlVHhZTXJPMEtDVkRndUJ2WDU4TjEwZVMwVnQ3WHlYUmFPeU9hdEpMWmlwMW5IUDFOT3ZiNjFPbU02QmhGWExhZVVWSkpwZ3liX2hjaWg5OW4xYWRtNmtEMjJMcUhvQXZCWndqc24tM2doOA?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-05,2026-12-05 08:01:04,diplomacy,对外外交：国际交往与双多边合作,medium,1,positive,0.5,4,柬埔寨; 越南,柬越承诺深化九领域双边合作,柬埔寨与越南承诺在九个关键领域加强和扩大双边合作。,Construction & Property News,en,https://news.google.com/rss/articles/CBMizgFBVV95cUxQcDFMTm5NdzltVzdnY2x0Wjl1czhjTGRILW1kWGoxeWpTeGhNMmt4cnlmUmZ3QVVCd3ZudnM5Ni1yNERxQ1RJY1pOM09FczVVWlowY0plYkdPMktXLVhaT21NdlF4ZjNpckZzenQwTTJaMXlBMnVRVzlHNTMtQ2dZSFpYMHJpRzdIbmdCZ0U0ajM4Y1Fqb1NkcFlhbng2N1g3S1ZBcmY1a2E0VEw5dUphanF5R1dQazFQcVhQanVkQlp0NTFGeW11aERVaTkzUQ?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-05,2026-12-05 07:51:11,economy,经济：发展、产业、财税、金融与贸易,low,1,positive,0.7,3,柬埔寨; 花生果仁; 东京商展,柬花生果仁在东京商展上获国际关注,柬埔寨花生果仁在东京Business Chance EXPO 2026上获得国际曝光。,Khmer Times,en,https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQN1VXRW9tTlFOZkVxN0dEZ0FrUTgyOHRtYklidFMwb3pZUmdaUkxzak9QczBtRmxyQ3dBRTkweGxBNnVQWlYwdXZaMXdvYjBmaUV2Zi1tNkRhYUk?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-05,2026-12-05 07:42:07,economy,经济：发展、产业、财税、金融与贸易,low,1,positive,0.6,3,柬埔寨; GMS会谈; 河内,柬加入河内GMS会谈讨论区域投资与数字化,柬埔寨参加河内GMS会谈，讨论区域投资与数字化议题。,Khmer Times,en,https://news.google.com/rss/articles/CBMitgFBVV95cUxONzUycUxsSW1kTnp3UEczZWNyTlBfY19nQjFOd3ZfazhRYjlYZlhfRmR3RW04RENGSDNIQ2NEWGJHWmRLZjNkVG5mQWE5cGhIMWMwekc4QnY1eDBJd0NGTU5OLUpabGVqSzFTZWRuM1Jzb2duQlNWQ1l3WE5IWnAxbkRPTnJ2MDZoelZxd2RBRXFtQzR0Vm02WVdsWjJOVTBlTWI5M1NNcnk0bTNaT2JjS3ZXVC1OUQ?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-05,2026-12-05 07:37:15,economy,经济：发展、产业、财税、金融与贸易,low,1,positive,0.6,3,柬埔寨; 老挝; 跨境桥梁,柬老挝商讨跨境桥梁与铁路连接,柬埔寨与老挝商讨跨境桥梁和铁路连接，以增强互联互通。,Khmer Times,en,https://news.google.com/rss/articles/CBMiugFBVV95cUxNVmV5TFhMcElxNUxfRXIydUdlenJ2cGp6LUk2UDdJaEgwYy1veElDRmRYQWlaVUM0NUN1Y3drWVpnT04wN0NGalpaN3FEV0FBa3EwSWp4eHkxay1mWDNUamg0SnRsYjFNVHFmXzhLX0IzWUFSeFlHZGYtcnFFY3V2bGJQV0pINExyZFJSV1c5TzZ5SmtZQWhrTHcxSVpiOWh0Yl9KaS05NmExd3V1SlYwbl9aNDM5aGxER0E?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-05,2026-12-05 07:18:47,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.6,4,柬埔寨政府; 智能电网技术,政府承诺支持柬埔寨智能电网技术走向全球,柬埔寨政府承诺支持智能电网技术的全球推广，旨在提升国家能源效率和可持续性。,Khmer Times,en,https://news.google.com/rss/articles/CBMiowFBVV95cUxQQWRPNnVEQTJock5oek9aRFB6azRGeGxhVmxqTF9jOU9DdjVLZktNWGZHbEtTUlR6aHp4aVdYTlFSM0Y5MXRsM3RKbW1zY1VjNXJ1N0Vsb19KRGh6T3YyMVhua0oyYjJMSF9kWTNOYVl4UWprVmdFMDJaaTFpdkRZcUdOV2E4T3FKckdmTlVoM1JCcm01cE1aT21DaU1IOUJoWHpZ?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-05,2026-12-05 06:51:33,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.5,4,洪玛奈; 中小企业,洪玛奈强调中小企业需提升质量与公众信任,柬埔寨首相洪玛奈强调中小企业需提升产品质量和公众信任，以实现可持续发展。,Cambodianess,en,https://news.google.com/rss/articles/CBMirgFBVV95cUxNbVpzczFWd1Z3Vy1QclJFVmJteXhnRy1TYklhNHplYml2X1FUTUMwZHlQcmFySVFORUFoMmpRN0ZxZjBzNVNiXzE5UDZnZmlZbFhNeE1PN3VRbVJYc0lycDgwekwwaEFnVDRkNUozRUNXR3lQQ3ViSFB5Z1FfT2dGMTI2QmhuclEwaUliVzBGcW52NlF3Q29vZTdwUDlzQ0RVdkxXODAtZHREZjUySlE?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-05,2026-12-05 05:40:02,ecology,生态：环保、污染治理与绿色发展,medium,1,negative,0.4,4,气候变迁; 制衣工人,气候变迁对柬埔寨制衣工人影响加剧,气候变迁导致柬埔寨制衣工人面临更大压力，时尚品牌也需关注这一问题。,Phys.org,en,https://news.google.com/rss/articles/CBMigAFBVV95cUxPZUI5d2VXUU9iSmd1MUs5a3l3dndmMFZRRnVkTlpmOTJIS01JV2hyd3ljclBRdGlNOE1lblRqYUhoUmV2dTFBbXJZUEY2MVdMRUZuM001OUhFZXZkQlBIb2RuRkhaajJpOERodFNwbE5kYkFwdHZUMGYzbFdmYWh3eQ?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-04,2026-12-04 21:40:00,ecology,生态：环保、污染治理与绿色发展,low,0,negative,0.4,3,,柬埔寨服装工人受气候变暖影响,气候变暖对柬埔寨服装工人产生影响，时尚品牌也将面临压力。,Phys.org,en,https://phys.org/news/2026-12-garment-workers-cambodia-climate-fashion.html,llm\r\nKH,柬埔寨,Cambodia,2026-12-04,2026-12-04 20:15:00,society,社会：教育、医疗、民生与公共安全,low,0,negative,0.3,3,,柬埔寨毕业生就业困境,柬埔寨许多毕业生面临就业难、工资低等问题。,cambodianess,en,https://cambodianess.com/article/educated-yet-underpaid-the-struggles-of-cambodias-young-graduates,llm\r\nKH,柬埔寨,Cambodia,2026-12-04,2026-12-04 16:17:00,military,军事：国防建设与防务安全,medium,1,positive,0.6,4,洪森,洪森称柬埔寨有足够资源购买武器,柬埔寨首相洪森表示，如果需要，柬埔寨有足够的财政资源购买武器以自卫。,The Star,en,https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/04/cambodia-prepared-kingdom-can-afford-us1bil-for-weapons-if-needed-says-hun-sen,llm\r\nKH,柬埔寨,Cambodia,2026-12-04,2026-12-04 13:38:39,economy,经济：发展、产业、财税、金融与贸易,low,0,neutral,0.3,4,PPCBank; Phnom Penh; Veng Sreng,PPCBank在金边工业区开设第27家分行,PPCBank在金边的Veng Sreng商业和工业区开设了第27家分行，位于Phum Trapeang Thloeng 3的Building No. 73C。,Cambodia Investment Review,en,https://cambodiainvestmentreview.com/2026/12/04/ppcbank-expands-into-phnom-penhs-industrial-west-with-27th-branch/,llm\r\nKH,柬埔寨,Cambodia,2026-12-04,2026-12-04 11:54:00,economy,经济：发展、产业、财税、金融与贸易,low,0,neutral,0.3,4,Investing in Cambodia Expo; Phnom Penh,2026年柬埔寨投资展将于12月5日举行,2026年柬埔寨投资展和研讨会将在金边的Himawari Hotel & Apartment举行，旨在连接参展商和潜在投资者。,Cambodia Investment Review,en,https://cambodiainvestmentreview.com/2026/12/04/investing-in-cambodia-expo-to-connect-exhibitors-and-investors-on-december-5/,llm\r\nKH,柬埔寨,Cambodia,2026-12-04,2026-12-04 10:21:34,economy,经济：发展、产业、财税、金融与贸易,medium,1,negative,0.3,4,LOLC (Cambodia) Plc.; NPL Ratio,LOLC柬埔寨第三季度利润下降至660万美元，不良贷款率上升至17%以上,LOLC (Cambodia) Plc.第三季度净利润约为660万美元，同比下降49.2%，不良贷款比例上升至17.39%。,Cambodia Investment Review,en,https://cambodiainvestmentreview.com/2026/12/04/lolc-cambodia-q3-profit-halves-yoy-to-6-6m-as-npl-ratio-rises-to-17/,llm\r\nKH,柬埔寨,Cambodia,2026-12-04,2026-12-04 09:50:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.6,4,柬埔寨证券交易所; Borey Vimean Samnang; 柬埔寨发展理事会,柬埔寨证券交易所接近10亿美元筹资目标，交易量激增,柬埔寨证券交易所（CSX）的平均日交易额在9月创下纪录，达到145万美元，比上半年的21.3万美元大幅增长。Borey Vimean Samnang成为第13家在12月2日上市的公司，筹集了约650万美元。,Yahoo Finance,en,https://finance.yahoo.com/markets/stocks/articles/cambodias-stock-exchange-nears-1bn-095125193.html,llm\r\nKH,柬埔寨,Cambodia,2026-12-04,2026-12-04 09:46:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.5,3,柬埔寨; 澜湄国家; 农业技术,中国农业科技助力柬埔寨及其他澜湄国家气候智能农业,柬埔寨官员和专家表示，中国的先进农业技术和设备对提升柬埔寨及其他澜湄国家的气候智能农业至关重要，特别是在无人机收割技术方面。,People's Daily Online,en,https://en.people.cn/n3/2026/1204/c90000-20526091.html,llm\r\nKH,柬埔寨,Cambodia,2026-12-04,2026-12-04 07:53:44,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.7,4,柬埔寨税务部门; AmCham Tax Forum 2026; Phnom Penh,柬埔寨税务部门计划简化房产税缴纳流程,柬埔寨税务部门计划将房产登记和税款缴纳合并为一个应用程序，引入自动银行扣款，并开发在线增值税退款系统，以提高税务管理的可预测性。,Cambodia Investment Review,en,https://cambodiainvestmentreview.com/2026/12/04/cambodia-tax-department-outlines-plans-of-single-property-form-online-vat-refunds-and-automated-payments-at-amcham-2026-tax-forum/,llm\r\nKH,柬埔寨,Cambodia,2026-12-04,2026-12-04 03:44:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.7,4,德崇国际机场; 柬埔寨; 中国建设公司,柬埔寨新建德崇国际机场，提升国家航空枢纽地位,柬埔寨新建的德崇国际机场由中国公司承建，是柬埔寨首个4F级国际航空枢纽，也是南亚最大的单体钢结构建筑。,PR Newswire,en,https://www.prnewswire.com/news-releases/china-cambodia-economic-and-cultural-bonds-forged-through-infrastructure-302957588.html,llm\r\nKH,柬埔寨,Cambodia,2026-12-04,2026-12-04 00:59:00,culture,文化：文旅、文艺、非遗与体育,low,1,positive,0.6,3,地雷形状和平博物馆; 暹粒省; 普萨特巴孔区,柬埔寨在暹粒省新建地雷形状和平博物馆,柬埔寨在暹粒省普萨特巴孔区新建地雷形状和平博物馆，旨在展示战争遗迹并纪念战争造成的破坏。,The Peninsula Qatar,en,https://thepeninsulaqatar.com/article/04/12/2026/cambodia-opens-new-peace-museum-shaped-like-a-landmine-to-highlight-uxo-risks,llm\r\nKH,柬埔寨,Cambodia,2026-12-03,2026-12-03 21:25:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,negative,0.4,4,8星运动服工厂; 柬埔寨; 服装业,柬埔寨服装业面临工厂关闭潮,柬埔寨8星运动服工厂即将关闭，将导致700名工人失业，反映出柬埔寨服装业面临的经济困境。,The Straits Times,en,https://www.straitstimes.com/asia/se-asia/factory-closures-thailand-border-conflict-weigh-on-cambodias-economy,llm\r\nKH,柬埔寨,Cambodia,2026-12-03,2026-12-03 16:00:06,diplomacy,对外外交：国际交往与双多边合作,medium,1,neutral,0.3,4,柬埔寨,柬埔寨审慎推迟退出最不发达国家身份以争取更多贸易时间,柬埔寨决定暂时不退出最不发达国家行列，以获得更多贸易优惠。,SCMP,en,https://news.google.com/rss/articles/CBMizgFBVV95cUxPWTdFUFpUanVJN3NONHo5UEV2M3V2Ym5EdDVRNll6QUdSeWJwVHU2MnA1a2RLajI3LVVldU5iMnQ1cTRlYS1iM3VORndhS1M2a19vMkRpdUtzbUpGb0VsN0h4cTNNemhmcEEwbHlCWW4tRVNNNWhFM1U0NzVyTVExanNBb3B1dzBTTHJPM0tGUGdhUjRNczN6SDVDVnhYSmNUMEpVei03WGZfZzN2ZnptWWtnc0VtaUhRRW96VGMzTjBVeDlOODBvam5EVnhMd9IBzgFBVV95cUxOM2h3Y25YazFEeUJ0ZTJLWmQ3QWN0bUZ3a1pMNkVHbEhGdTVWdWFJNXNOWWMydTlGeUdvN3RscDhUYUNkemtDVkZyU3FzME1fNjJ6N01rOFBaaG1lbUQtbXZxODdEc1RoalpkNkdibG1Ca0ZraFA5d3oxenY5bHNGZmpCWWptbFhYVlZHdmZyWGJMckFoaUJZMFU5d0dlZWVQcUJhVWNRNjNTRUlMV3RjaG5kLTdjUnFhNXhieFdKVk9ndkg2N2t1S3REY09uZw?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-12-03,2026-12-03 12:52:36,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.4,3,柬埔寨国家银行; 柬埔寨政府,柬新法规要求企业展示瑞尔汇率,柬政府发布第3644号指令，规定商业部门的本地发展职能。,Cambodia Investment Review,en,https://cambodiainvestmentreview.com/2026/12/03/bun-associates-legal-update-new-khmer-riel-price-display-rules-for-businesses/,llm\r\nKH,柬埔寨,Cambodia,2026-12-03,2026-12-03 11:13:03,diplomacy,对外外交：国际交往与双多边合作,medium,1,positive,0.6,3,巴南格; 柬青年,巴南格为柬青年开启欧洲之路,巴南格为柬青年开启欧洲之路，签署三项新合作谅解备忘录。,Cambodia Investment Review,en,https://cambodiainvestmentreview.com/2026/12/03/bamnang-opens-european-pathways-for-cambodian-youth-with-three-new-mous/,llm\r\nKH,柬埔寨,Cambodia,2026-12-03,2026-12-03 10:11:28,ecology,生态：环保、污染治理与绿色发展,medium,1,negative,0.5,3,COP31; 柬埔寨气候专家,COP31失败，柬无法等待另一场气候峰会,柬气候专家Sonny Inbaraj Krishnan认为COP31失败，柬无法等待另一场气候峰会。,Cambodia Investment Review,en,https://cambodiainvestmentreview.com/2026/12/03/opinion-cop31-failed-cambodia-cannot-afford-to-wait-for-another-climate-summit/,llm\r\nKH,柬埔寨,Cambodia,2026-12-03,2026-12-03 08:00:06,economy,经济：发展、产业、财税、金融与贸易,medium,1,neutral,0.4,4,柬埔寨,柬埔寨推迟退出最不发达国家行列以应对贸易不确定性,柬埔寨决定将退出最不发达国家行列的时间推迟至2029年，以应对全球不确定性，避免美国关税带来的更大威胁。,SCMP,en,https://www.msn.com/en-xl/money/general/prudent-cambodia-delays-un-least-developed-country-exit-for-firmer-trade-footing/ar-AA2iLSAF,llm\r\nKH,柬埔寨,Cambodia,2026-12-03,2026-12-03 08:00:06,politics,政治：党政会议、政策、法治与治理,medium,1,neutral,0.3,4,柬埔寨; 联合国; 最不发达国家,柬埔寨推迟退出最不发达国家身份以应对全球不确定性,柬埔寨决定将退出最不发达国家身份的时间推迟至2029年，以应对全球不确定性，避免美国关税带来的更大威胁。,SCMP,en,https://www.msn.com/en-xl/news/other/prudent-cambodia-delays-un-least-developed-country-exit-for-firmer-trade-footing/ar-AA2iLSAF,llm\r\nKH,柬埔寨,Cambodia,2026-12-03,2026-12-03 02:46:00,ecology,生态：环保、污染治理与绿色发展,low,0,neutral,0.3,3,柬埔寨; 服装工人; 气候变暖,柬埔寨服装工人受气候影响,柬埔寨90万服装工人面临气候变暖带来的影响，时尚品牌需关注供应链劳工权益。,The Conversation,en,https://theconversation.com/garment-workers-in-cambodia-are-feeling-the-heat-from-climate-change-fashion-brands-soon-will-too-295335,llm\r\nKH,柬埔寨,Cambodia,2026-12-03,2026-12-03 00:00:00,diplomacy,对外外交：国际交往与双多边合作,medium,1,neutral,0.3,4,柬埔寨总理洪玛奈; 公民; 乌克兰,柬埔寨调查公民被诱骗至乌克兰参战,柬埔寨总理洪玛奈下令调查公民被诱骗至俄罗斯参战乌克兰的指控。,The TimesDaily,en,https://www.timesdaily.com/news/cambodia-to-investigate-plea-from-man-forced-to-fight-in-ukraine/article_5b2a7a4a-e097-420b-85bd-f2a0ad03bc36.html,llm\r\nKH,柬埔寨,Cambodia,2026-12-03,2026-12-03 00:00:00,military,军事：国防建设与防务安全,medium,0,positive,0.8,4,中国军队; 柬埔寨军队,中柬联合军事演习提升反恐、反海盗和人道救援能力,中柬两国在柬埔寨举行联合军事演习，提升反恐、反海盗和人道救援能力。,aseantop,en,https://www.aseantop.com/post/36169,llm\r\nKH,柬埔寨,Cambodia,2026-12-02,2026-12-02 14:43:00,diplomacy,对外外交：国际交往与双多边合作,medium,1,negative,0.4,3,Cambodia; Hun Manet; Ukraine,柬埔寨调查乌克兰战争中被迫参战的公民,柬埔寨总理洪玛奈下令调查有关公民被诱骗到俄罗斯参与乌克兰战争的指控。,The Hill,en,https://thehill.com/homenews/ap/ap-international/ap-cambodia-to-investigate-viral-plea-purportedly-from-man-forced-to-fight-in-ukraine/,llm\r\nKH,柬埔寨,Cambodia,2026-12-02,2026-12-02 12:21:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,positive,0.7,4,柬埔寨证券交易所; Borey Vimean Samnang Plc,柬埔寨证券交易所迎来第13家上市公司,柬埔寨证券交易所迎来第13家上市公司，房地产开发商Borey Vimean Samnang Plc成功上市，融资约650万美元。,Xinhua,en,https://english.news.cn/20261202/12d8c3437b6044b282bd72d2562304c5/c.html,llm\r\nKH,柬埔寨,Cambodia,2026-12-02,2026-12-02 10:03:39,politics,政治：党政会议、政策、法治与治理,medium,1,neutral,0.3,4,洪森; 柬埔寨,洪森指示调查柬公民被诱骗赴乌参战事件,柬埔寨总理洪森指示对一名柬公民被诱骗赴俄参战的视频进行调查，该视频显示该公民在被欺骗后在被占领的乌克兰接受军事训练。,SCMP,en,https://www.msn.com/en-xl/news/other/cambodia-investigates-viral-plea-from-man-forced-to-fight-in-ukraine-war/ar-AA2iGiks,llm\r\nKH,柬埔寨,Cambodia,2026-11-30,2026-11-30 00:27:00,politics,政治：党政会议、政策、法治与治理,medium,1,neutral,0.5,4,洪玛奈; 洪森; 柬埔寨,柬埔寨领导层面临多重挑战,柬埔寨首相洪玛奈在接替洪森担任总理后，面临边境冲突、国际压力、网络犯罪和经济不确定性等多重挑战。,Eurasia Review,en,https://www.eurasiareview.com/30112026-beyond-succession-judging-cambodias-leadership-amid-overlapping-crises-oped/,llm\r\nKH,柬埔寨,Cambodia,2026-11-29,2026-11-29 18:36:00,society,社会：教育、医疗、民生与公共安全,medium,1,positive,0.7,4,柬埔寨警方; 韩国人; 绑架案件,柬埔寨警方逮捕289嫌疑人，减少93%绑架案件,柬埔寨警方打击绑架案件取得显著成效，逮捕289嫌疑人，成功解救10名韩国人。,UPI,en,https://www.upi.com/Top_News/World-News/2026/11/29/cambodia-korea-desk-kidnapping-online-scams/8471795994925/,llm\r\nKH,柬埔寨,Cambodia,2026-11-28,2026-11-28 16:34:00,diplomacy,对外外交：国际交往与双多边合作,medium,1,positive,0.8,4,越南总理黎文兴; 柬埔寨首相洪玛奈; CLMV峰会,越南总理与柬埔寨首相会晤，加强双边合作机制,越南总理黎文兴与柬埔寨首相洪玛奈在河内会晤，同意提高双边合作机制效率，确保实质性和有效关系。会晤前，双方将出席CLMV和ACMECS峰会。,VTV,en,https://english.vtv.vn/vietnam-cambodia-to-further-enhance-bilateral-cooperation-mechanisms-104261209163455749.htm,llm\r\nKH,柬埔寨,Cambodia,2026-11-27,2026-11-27 16:00:16,military,军事：国防建设与防务安全,medium,1,neutral,0.4,4,中国; 柬埔寨; 071型两栖登陆舰,中国-柬埔寨军事演习：中国071型两栖登陆舰首次海外卸载坦克,中国-柬埔寨联合军事演习在西哈努克港举行，中国071型两栖登陆舰首次进行海外卸载坦克行动。,SCMP,en,https://news.google.com/rss/articles/CBMiygFBVV95cUxOdnFaZHNoSjI1WFlnQzF5ZWZOVV9XeGZFRUJUNnpnTmtxZmdqazJOUFE4QUNoN3BEN2NsYmdBUHpoSjJXazlyRkFoeDFsdV9mSGY3VVotNUpUNWNPNnJuOExnem0zNUNjb0Y5RHF3ZlB4UVZNMkZVSWFXMGVGOE9CeDR1endILXhhazVtcDBVekQ5VUpCUERuRTNEdnMtNDJ6eGZTakVrY3lhZkdCampoMGlITUxXOWd6SnFWSWN4SFl0Z3l3WWxtN3hR0gHKAUFVX3lxTFBLTkV4UXVleUtlalhzdVotdUlWVEt0M2M3MTl2QW9WTlRDamIxYktGbGFzbjBPc05GMnFpYzVDRC11QXFocjd2a3VuakZtemp3ZjRDYWRWdjdNcFE2akNwU3VhS0F6OXZBZFNiTTlaNER2Z2doRjc1VE1CNmR3enpMbVZPZEtBZ3oweHNRNVp4VzFHN19mRlpIR2wtczN6dVhfQWduc1BpYXd1eEtzOFNKVFZtdmJwQU9Eem9WRGJRRGZFV1JSeXJIM1E?oc=5,llm\r\nKH,柬埔寨,Cambodia,2026-11-25,2026-11-25 17:39:00,military,军事：国防建设与防务安全,medium,1,neutral,0.4,4,中国; 柬埔寨; 联合军事演习,柬埔寨与中国举行第八届联合军事演习,柬埔寨与中国于12月6日举行第八届联合军事演习，重点在于反恐、人道援助、反海盗和救灾。,New York Post,en,https://nypost.com/2026/11/25/world-news/cambodia-hosts-chinese-military-for-golden-dragon-joint-exercise-to-strengthen-ties-between-the-2-nations/,llm\r\nKH,柬埔寨,Cambodia,2026-11-20,2026-11-20 00:00:00,economy,经济：发展、产业、财税、金融与贸易,medium,1,negative,0.6,3,柬埔寨; 美国利率; 柬埔寨央行,柬埔寨面临经济增长风险,柬埔寨央行行长Chea Serey表示，美国利率上升、进口通胀和更高的融资成本给柬埔寨经济带来压力。,Bloomberg,en,https://www.bloomberg.com/news/videos/2026-11-20/cambodia-sees-growth-risk-as-high-us-rates-hit-economy-video,llm\r\nKH,柬埔寨,Cambodia,2026-11-15,2026-11-15 13:01:11,culture,文化：文旅、文艺、非遗与体育,low,0,positive,0.8,4,暹粒; 金边,柬埔寨文化之旅,柬埔寨旅游提供从暹粒的古老寺庙到金边繁华街道的非凡旅程，沿途还有令人着迷的水上村庄和文化地标。,YouTube,en,https://www.msn.com/en-us/news/other/exploring-cambodias-most-fascinating-cultural-attractions/vi-AA2hu258,llm\r\nKH,柬埔寨,Cambodia,2026-10-15,2026-10-15 01:00:00,society,社会：教育、医疗、民生与公共安全,medium,1,neutral,0.4,3,柬埔寨; 诈骗中心,柬埔寨诈骗中心整治成效,柬埔寨在2025年7月和12月的泰柬边境冲突后，诈骗中心运营引起了国际关注，整治行动正在进行中。,csis.org,en,https://www.csis.org/analysis/cambodias-scam-center-cleanup-it-working,llm\r\n";
+    const CAT_META = {"politics": {"label": "政治", "full_label": "政治：党政会议、政策、法治与治理", "en_kicker": "POLITICS, LAW & GOVERNANCE", "desc": "党政会议、政策法规、法治建设、政务改革、反腐倡廉与国家治理", "color": "#991B1B", "bg": "#FEF2F2", "border": "#FECACA"}, "economy": {"label": "经济", "full_label": "经济：发展、产业、财税、金融与贸易", "en_kicker": "ECONOMY, FINANCE & TRADE", "desc": "宏观发展、产业制造、财税金融、国际贸易关税、外资与资本市场", "color": "#1D4ED8", "bg": "#EFF6FF", "border": "#BFDBFE"}, "culture": {"label": "文化", "full_label": "文化：文旅、文艺、非遗与体育", "en_kicker": "CULTURE, HERITAGE & SPORTS", "desc": "文旅政策、文化艺术、非遗保护、重大体育赛事与文明建设", "color": "#B45309", "bg": "#FFFBEB", "border": "#FDE68A"}, "society": {"label": "社会", "full_label": "社会：教育、医疗、民生与公共安全", "en_kicker": "SOCIETY, LIVELIHOOD & SAFETY", "desc": "教育科研、医疗卫生、养老社保、就业民生保障与重大公共安全", "color": "#6D28D9", "bg": "#F5F3FF", "border": "#DDD6FE"}, "ecology": {"label": "生态", "full_label": "生态：环保、污染治理与绿色发展", "en_kicker": "ECOLOGY & GREEN DEVELOPMENT", "desc": "环境保护、污染治理、资源保护、气候应对与绿色能源转型", "color": "#047857", "bg": "#ECFDF5", "border": "#A7F3D0"}, "diplomacy": {"label": "对外外交", "full_label": "对外外交：国际交往与双多边合作", "en_kicker": "FOREIGN AFFAIRS & COOPERATION", "desc": "元首与高层外事访问、大国关系、东盟及多边外交与战略合作", "color": "#0E7490", "bg": "#ECFEFF", "border": "#A5F3FC"}, "military": {"label": "军事", "full_label": "军事：国防建设与防务安全", "en_kicker": "DEFENSE & MILITARY", "desc": "国防政策、军队现代化建设、防务装备展、海防边防与军事交流", "color": "#334155", "bg": "#F8FAFC", "border": "#CBD5E1"}};
+    const CAT_ORDER = ["politics", "economy", "culture", "society", "ecology", "diplomacy", "military"];
+    const UPDATE_LABEL = "每日 08:30 / 12:00 / 18:00 自动更新";
+
+    let activeCat = "all";
+    let activeView = "grid";
+    let shockOnly = false;
+    let keyword = "";
+    let currentFiltered = ARTICLES.slice();
+    let currentReaderId = null;
+    let readerLangMode = "zh";
+
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => el.classList.remove("show"), 2800);
+    }
+
+    function catColor(cat) {
+      return (CAT_META[cat] && CAT_META[cat].color) || "#990F3D";
+    }
+
+    window.handleImgError = function(imgEl) {
+      const wrap = imgEl.parentElement;
+      if (!wrap) return;
+      const card = wrap.closest("article");
+      wrap.remove();
+      if (card) {
+        if (card.classList.contains("story-card")) card.classList.add("text-only");
+        if (card.classList.contains("split-card")) card.classList.add("no-media");
+      }
+    };
+
+    function mediaImgHtml(item, showShockCorner) {
+      if (!item.image_url) return "";
+      const corner = showShockCorner && item.shock_level === "high"
+        ? `<span class="media-shock-tag">⚡ 高冲击</span>` : "";
+      return `<img src="${escapeHtml(item.image_url)}" alt="${escapeHtml(item.title)}" loading="lazy" referrerpolicy="no-referrer"
+        onerror="handleImgError(this)" />${corner}`;
+    }
+
+    function sentimentHtml(sent) {
+      if (sent === "positive") return `<span class="sent-pos">偏多</span>`;
+      if (sent === "negative") return `<span class="sent-neg">偏空</span>`;
+      return "";
+    }
+
+    function sourcesFooterRight(item) {
+      const rel = (item.related_sources || []).filter((s) => s && s.source_name && s.url);
+      const readBtn = `<button class="read-inline-btn" data-open="${escapeHtml(item.id)}" type="button">中文全文</button>`;
+      if (item.source_count > 1 && rel.length > 1) {
+        const chips = rel.slice(0, 2)
+          .map((s) => `<a class="rel-src" href="${escapeHtml(s.url)}" target="_blank" rel="noopener noreferrer" title="打开外部原媒体网站（外文原版）">${escapeHtml(s.source_name)} ↗</a>`)
+          .join("");
+        return `<div class="sources-links">${readBtn}<span class="multi-label">同题 ${item.source_count} 家</span>${chips}</div>`;
+      }
+      const extUrl = item.direct_url || item.url;
+      const tip = extUrl.includes("news.google.com") ? "Google 跳转链接（需海外网络，建议点击中文全文）" : "访问原媒体外部网站（原版语言）";
+      return `<div class="sources-links">${readBtn}<a class="ext-link" href="${escapeHtml(extUrl)}" target="_blank" rel="noopener noreferrer" title="${tip}">原外网 ↗</a></div>`;
+    }
+
+    function footerMetaLeft(item) {
+      const basis = item.summary_basis === "fulltext" ? `<span class="basis-txt">正文提炼</span>` : "";
+      const ents = (item.entities || []).slice(0, 2)
+        .map((e) => `<span class="entity-txt">#${escapeHtml(e)}</span>`).join("");
+      return `<div class="meta-tags">${basis}${ents}</div>`;
+    }
+
+    function storyCardHtml(item) {
+      const sent = sentimentHtml(item.sentiment);
+      const hasImg = Boolean(item.image_url);
+      const shockInline = !hasImg && item.shock_level === "high" ? `<span class="shock-txt">⚡ 高冲击</span>` : "";
+      const cardCls = hasImg ? "story-card" : "story-card text-only";
+      const topBorder = hasImg ? "" : ` style="border-top:3px solid ${catColor(item.category)}"`;
+      const mediaBlock = hasImg
+        ? `<div class="story-media-link clickable-trigger" data-open="${escapeHtml(item.id)}">${mediaImgHtml(item, true)}</div>`
+        : "";
+      const textLeadKicker = hasImg ? "" : `<div class="text-only-kicker">${escapeHtml(item.category_kicker)}</div>`;
+      const summaryText = (!hasImg && item.detail_points && item.detail_points.length)
+        ? `${item.summary} ${item.detail_points[0]}`
+        : item.summary;
+
+      return `<article class="${cardCls}"${topBorder}>
+        ${mediaBlock}
+        <div class="story-content">
+          <div class="clickable-trigger" data-open="${escapeHtml(item.id)}">
+            ${textLeadKicker}
+            <div class="kicker-row">
+              <div class="kicker-left">
+                <span class="cat-dot" style="background:${catColor(item.category)}"></span>
+                <span class="cat-name">${escapeHtml(item.category_label)}</span>
+                <span>·</span>
+                <span>${escapeHtml(item.source_name)}</span>
+                <span>·</span>
+                <span class="tabular">${escapeHtml(item.published_display)}</span>
+              </div>
+              <div class="kicker-right">${shockInline}${sent}</div>
+            </div>
+            <h3 class="story-title"><a href="#read-${escapeHtml(item.id)}" data-open="${escapeHtml(item.id)}">${escapeHtml(item.title)}</a></h3>
+            <p class="story-summary">${escapeHtml(summaryText)}</p>
+          </div>
+          <div class="story-footer">
+            ${footerMetaLeft(item)}
+            ${sourcesFooterRight(item)}
+          </div>
+        </div>
+      </article>`;
+    }
+
+    function pickHeroAndBrief(list) {
+      if (!list.length) return { lead: null, brief: [] };
+      const isGoodHeroPhoto = (a) => Boolean(a.image_url) && !a.image_url.includes("static-images.vnncdn.net");
+      const lead = list.find((a) => a.source_count > 1 && isGoodHeroPhoto(a) && a.source_name !== "note")
+        || list.find((a) => a.shock_level === "high" && isGoodHeroPhoto(a) && a.source_name !== "note")
+        || list.find((a) => isGoodHeroPhoto(a) && a.source_name !== "note")
+        || list.find((a) => a.image_url)
+        || list[0];
+      const others = list.filter((a) => a.id !== lead.id);
+      const brief = [];
+      const seenCats = new Set([lead.category]);
+      for (const a of others) {
+        if (brief.length >= 4) break;
+        if (!seenCats.has(a.category)) {
+          brief.push(a);
+          seenCats.add(a.category);
+        }
+      }
+      for (const a of others) {
+        if (brief.length >= 4) break;
+        if (!brief.includes(a)) brief.push(a);
+      }
+      return { lead, brief };
+    }
+
+    function heroSectionHtml(lead, brief) {
+      if (!lead) return "";
+      const shockTxt = lead.shock_level === "high" ? `<span class="shock-txt">⚡ 高冲击候选</span>` : "";
+      const sent = sentimentHtml(lead.sentiment);
+      const leadMedia = lead.image_url
+        ? `<div class="lead-media-link clickable-trigger" data-open="${escapeHtml(lead.id)}">${mediaImgHtml(lead, false)}</div>`
+        : "";
+      const wibRows = brief.map((item, idx) => {
+        const num = String(idx + 1).padStart(2, "0");
+        return `<li class="wib-item clickable-trigger" data-open="${escapeHtml(item.id)}">
+          <div class="wib-num">${num}</div>
+          <div>
+            <div class="wib-kicker">
+              <span class="cat-dot" style="background:${catColor(item.category)}"></span>
+              <span class="cat-name">${escapeHtml(item.category_label)}</span>
+              <span>·</span>
+              <span>${escapeHtml(item.source_name)}</span>
+            </div>
+            <h3 class="wib-headline"><a href="#read-${escapeHtml(item.id)}" data-open="${escapeHtml(item.id)}">${escapeHtml(item.title)}</a></h3>
+            <p class="wib-snippet">${escapeHtml(item.summary)}</p>
+          </div>
+        </li>`;
+      }).join("");
+
+      return `<section class="hero-grid" aria-label="头版焦点与今日速览">
+        <article class="lead-card">
+          ${leadMedia}
+          <div class="lead-body">
+            <div class="clickable-trigger" data-open="${escapeHtml(lead.id)}">
+              <div class="kicker-row">
+                <div class="kicker-left">
+                  <span class="cat-dot" style="background:${catColor(lead.category)}"></span>
+                  <span class="cat-name">${escapeHtml(lead.category_label)}</span>
+                  <span>·</span>
+                  <span>头版焦点</span>
+                  <span>·</span>
+                  <span>${escapeHtml(lead.source_name)}</span>
+                  <span>·</span>
+                  <span class="tabular">${escapeHtml(lead.published_display)}</span>
+                </div>
+                <div class="kicker-right">${shockTxt}${sent}</div>
+              </div>
+              <h2 class="lead-title"><a href="#read-${escapeHtml(lead.id)}" data-open="${escapeHtml(lead.id)}">${escapeHtml(lead.title)}</a></h2>
+              <p class="lead-summary">${escapeHtml(lead.summary)}</p>
+            </div>
+            <div class="story-footer">
+              ${footerMetaLeft(lead)}
+              ${sourcesFooterRight(lead)}
+            </div>
+          </div>
+        </article>
+        <aside class="brief-panel" aria-label="今日速览">
+          <div class="brief-panel-head">
+            <h2 class="brief-panel-title">今日速览</h2>
+            <span class="brief-panel-kicker">WORLD IN BRIEF</span>
+          </div>
+          <ol class="brief-panel-list">${wibRows}</ol>
+        </aside>
+      </section>`;
+    }
+
+    function splitRowHtml(item) {
+      const shockTxt = item.shock_level === "high" ? `<span class="shock-txt">⚡ 高冲击</span>` : "";
+      const sent = sentimentHtml(item.sentiment);
+      const hasImg = Boolean(item.image_url);
+      const mediaBlock = hasImg
+        ? `<div class="split-media-link clickable-trigger" data-open="${escapeHtml(item.id)}">${mediaImgHtml(item, false)}</div>`
+        : "";
+      return `<article class="split-card${hasImg ? "" : " no-media"}">
+        ${mediaBlock}
+        <div class="split-body">
+          <div class="clickable-trigger" data-open="${escapeHtml(item.id)}">
+            <div class="kicker-row" style="margin-bottom:4px">
+              <div class="kicker-left">
+                <span class="cat-dot" style="background:${catColor(item.category)}"></span>
+                <span class="cat-name">${escapeHtml(item.category_label)}</span>
+                <span>·</span>
+                <span>${escapeHtml(item.source_name)}</span>
+                <span>·</span>
+                <span class="tabular">${escapeHtml(item.published_display)}</span>
+              </div>
+              <div class="kicker-right">${shockTxt}${sent}</div>
+            </div>
+            <h3 class="split-title"><a href="#read-${escapeHtml(item.id)}" data-open="${escapeHtml(item.id)}">${escapeHtml(item.title)}</a></h3>
+            <p class="split-summary">${escapeHtml(item.summary)}</p>
+          </div>
+          <div class="split-footer">
+            ${footerMetaLeft(item)}
+            ${sourcesFooterRight(item)}
+          </div>
+        </div>
+      </article>`;
+    }
+
+    function briefEntryHtml(item, idx) {
+      const num = String(idx + 1).padStart(2, "0");
+      const shockTxt = item.shock_level === "high" ? `<span class="shock-txt">⚡ 高冲击</span>` : "";
+      const sent = sentimentHtml(item.sentiment);
+      return `<article class="brief-entry">
+        <div class="brief-idx">${num}</div>
+        <div>
+          <div class="clickable-trigger" data-open="${escapeHtml(item.id)}">
+            <div class="kicker-row" style="margin-bottom:2px">
+              <div class="kicker-left">
+                <span class="cat-dot" style="background:${catColor(item.category)}"></span>
+                <span class="cat-name">${escapeHtml(item.category_label)}</span>
+                <span>·</span>
+                <span>${escapeHtml(item.source_name)}</span>
+                <span>·</span>
+                <span class="tabular">${escapeHtml(item.published_display)}</span>
+              </div>
+              <div class="kicker-right">${shockTxt}${sent}</div>
+            </div>
+            <h3 class="brief-entry-title"><a href="#read-${escapeHtml(item.id)}" data-open="${escapeHtml(item.id)}">${escapeHtml(item.title)}</a></h3>
+            <p class="brief-entry-sum">${escapeHtml(item.summary)}</p>
+          </div>
+          <div class="split-footer">
+            ${footerMetaLeft(item)}
+            ${sourcesFooterRight(item)}
+          </div>
+        </div>
+      </article>`;
+    }
+
+    function renderReaderTextContent(item) {
+      const zhParas = (item.body_zh || "").split(/\n\n+/).map((p) => p.trim()).filter(Boolean);
+      const origParas = (item.body_text || "").split(/\n\n+/).map((p) => p.trim()).filter(Boolean);
+      const hasZh = zhParas.length > 0;
+      const hasOrig = origParas.length > 0;
+      const isNativeZh = item.lang === "zh";
+
+      if (!hasZh && !hasOrig) {
+        return `<p class="reader-orig-empty">该来源仅公开了上述标题与摘要，未开放正文页面；如需查看完整原版报道，可点击下方链接访问外文原网页。</p>`;
+      }
+
+      const effMode = (!hasZh && readerLangMode !== "orig") ? "orig" : (isNativeZh ? "zh" : readerLangMode);
+      if (effMode === "zh") {
+        const list = hasZh ? zhParas : origParas;
+        return list.map((p) => `<p class="reader-zh-para">${escapeHtml(p)}</p>`).join("");
+      }
+      if (effMode === "bi") {
+        const count = Math.max(zhParas.length, origParas.length);
+        const blocks = [];
+        for (let i = 0; i < count; i++) {
+          const z = zhParas[i] ? `<p class="reader-bi-zh">${escapeHtml(zhParas[i])}</p>` : "";
+          const o = origParas[i] ? `<p class="reader-bi-orig">${escapeHtml(origParas[i])}</p>` : "";
+          blocks.push(`<div class="reader-bi-block">${z}${o}</div>`);
+        }
+        return blocks.join("");
+      }
+      return origParas.map((p) => `<p class="reader-orig-para">${escapeHtml(p)}</p>`).join("");
+    }
+
+    function openReader(id) {
+      const item = ARTICLES.find((a) => a.id === id);
+      if (!item) return;
+      currentReaderId = id;
+      const modal = document.getElementById("readerModal");
+      const metaEl = document.getElementById("readerMeta");
+      const bodyEl = document.getElementById("readerBody");
+      const footEl = document.getElementById("readerFoot");
+
+      metaEl.innerHTML = `
+        <span class="cat-dot" style="background:${catColor(item.category)}"></span>
+        <span class="cat-name">${escapeHtml(item.category_full)}</span>
+        <span>·</span>
+        <span>${escapeHtml(item.source_name)}</span>
+        <span>·</span>
+        <span class="tabular">${escapeHtml(item.published_display)}</span>`;
+
+      const photoHtml = item.image_url
+        ? `<img class="reader-photo" src="${escapeHtml(item.image_url)}" alt="${escapeHtml(item.title)}" referrerpolicy="no-referrer" onerror="this.remove()" />`
+        : "";
+      const rawTitleHtml = (item.raw_title && item.raw_title.trim() !== item.title.trim())
+        ? `<p class="reader-raw-title">原标题：${escapeHtml(item.raw_title)}</p>`
+        : "";
+      const basisLabel = item.summary_basis === "fulltext" ? "基于原文正文提炼 · 免翻墙直读" : "基于公开摘要整理 · 免翻墙直读";
+      const pts = (item.detail_points || []).filter(Boolean);
+      const ptsHtml = pts.length
+        ? `<ul class="reader-points">${pts.map((p) => `<li>${escapeHtml(p)}</li>`).join("")}</ul>`
+        : "";
+
+      const hasZh = Boolean((item.body_zh || "").trim());
+      const hasOrig = Boolean((item.body_text || "").trim());
+      const showTabs = hasZh && hasOrig && item.lang !== "zh";
+      const tabsHtml = showTabs ? `<div class="reader-lang-tabs" role="tablist">
+          <button class="reader-lang-btn${readerLangMode === "zh" ? " active" : ""}" data-rmode="zh" type="button">中文译文</button>
+          <button class="reader-lang-btn${readerLangMode === "bi" ? " active" : ""}" data-rmode="bi" type="button">双语对照</button>
+          <button class="reader-lang-btn${readerLangMode === "orig" ? " active" : ""}" data-rmode="orig" type="button">外文原文</button>
+        </div>` : "";
+      const secHeading = (item.lang === "zh" || hasZh) ? "正文全文（云端同步翻译）" : "原文内容摘录";
+
+      bodyEl.innerHTML = `
+        <h2 class="reader-title" id="readerTitle">${escapeHtml(item.title)}</h2>
+        ${rawTitleHtml}
+        ${photoHtml}
+        <div class="reader-brief-box">
+          <div class="reader-box-label">
+            <span>中文精读提要</span>
+            <span>${basisLabel}</span>
+          </div>
+          <p class="reader-lead-sum">${escapeHtml(item.summary)}</p>
+          ${ptsHtml}
+        </div>
+        <div class="reader-orig-section">
+          <div class="reader-sec-head">
+            <h3 class="reader-orig-title">${secHeading}</h3>
+            ${tabsHtml}
+          </div>
+          <div id="readerTextMount">${renderReaderTextContent(item)}</div>
+        </div>`;
+
+      const extUrl = item.direct_url || item.url;
+      const isGnews = extUrl.includes("news.google.com");
+      const rel = (item.related_sources || []).filter((s) => s && s.source_name && s.url);
+      const relLinks = rel.length > 1
+        ? rel.map((s) => `<a class="rel-src" href="${escapeHtml(s.url)}" target="_blank" rel="noopener noreferrer" title="跳转外部原媒体网站（原版语言）">${escapeHtml(s.source_name)} ↗</a>`).join("")
+        : `<a class="util-btn" href="${escapeHtml(extUrl)}" target="_blank" rel="noopener noreferrer">访问 ${escapeHtml(item.source_name)} 外文原网页 ↗</a>`;
+      const vpnHint = isGnews ? `<span style="color:var(--ink-muted);font-size:11.5px">（外链经 Google 跳转，国内直连建议以上方站内译文为准）</span>` : "";
+
+      footEl.innerHTML = `
+        <div class="reader-ext-group">${relLinks}${vpnHint}</div>
+        <div class="meta-tags">${footerMetaLeft(item)}</div>`;
+
+      const idx = currentFiltered.findIndex((a) => a.id === id);
+      document.getElementById("readerPrevBtn").disabled = idx <= 0;
+      document.getElementById("readerNextBtn").disabled = idx < 0 || idx >= currentFiltered.length - 1;
+
+      bodyEl.scrollTop = 0;
+      modal.classList.add("open");
+      document.body.style.overflow = "hidden";
+    }
+
+    document.getElementById("readerBody").addEventListener("click", (e) => {
+      const btn = e.target.closest(".reader-lang-btn");
+      if (!btn || !currentReaderId) return;
+      readerLangMode = btn.dataset.rmode || "zh";
+      document.querySelectorAll(".reader-lang-btn").forEach((b) => b.classList.toggle("active", b === btn));
+      const item = ARTICLES.find((a) => a.id === currentReaderId);
+      const mount = document.getElementById("readerTextMount");
+      if (item && mount) mount.innerHTML = renderReaderTextContent(item);
+    });
+
+    function closeReader() {
+      document.getElementById("readerModal").classList.remove("open");
+      document.body.style.overflow = "";
+      currentReaderId = null;
+      if (location.hash && location.hash.startsWith("#read-")) {
+        try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {}
+      }
+    }
+
+    function stepReader(delta) {
+      if (!currentReaderId) return;
+      const idx = currentFiltered.findIndex((a) => a.id === currentReaderId);
+      const next = currentFiltered[idx + delta];
+      if (next) openReader(next.id);
+    }
+
+    document.getElementById("readerCloseBtn").addEventListener("click", closeReader);
+    document.getElementById("readerPrevBtn").addEventListener("click", () => stepReader(-1));
+    document.getElementById("readerNextBtn").addEventListener("click", () => stepReader(1));
+    document.getElementById("readerModal").addEventListener("click", (e) => {
+      if (e.target === e.currentTarget) closeReader();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (!currentReaderId) return;
+      if (e.key === "Escape") closeReader();
+      else if (e.key === "ArrowLeft") stepReader(-1);
+      else if (e.key === "ArrowRight") stepReader(1);
+    });
+
+    document.getElementById("feedContainer").addEventListener("click", (e) => {
+      const ext = e.target.closest("a.rel-src, a.ext-link");
+      if (ext) return;
+      const trigger = e.target.closest("[data-open]");
+      if (!trigger) return;
+      e.preventDefault();
+      openReader(trigger.getAttribute("data-open"));
+    });
+
+    function render() {
+      const q = keyword.trim().toLowerCase();
+      const filtered = ARTICLES.filter((a) => {
+        if (activeCat !== "all" && a.category !== activeCat) return false;
+        if (shockOnly && a.shock_level !== "high") return false;
+        if (!q) return true;
+        const hay = `${a.title} ${a.summary} ${a.source_name} ${a.category_full} ${(a.entities || []).join(" ")}`.toLowerCase();
+        return hay.includes(q);
+      });
+      currentFiltered = filtered;
+
+      const container = document.getElementById("feedContainer");
+      if (!ARTICLES.length) {
+        container.innerHTML = `<div class="empty-state">今日暂无符合条件的新增事件，可点击顶部「往期存档」查阅历史期次。</div>`;
+        return;
+      }
+      if (!filtered.length) {
+        container.innerHTML = `<div class="empty-state">当前筛选条件下暂无匹配事件，可清空搜索词或取消「⚡ 高冲击」。</div>`;
+        return;
+      }
+
+      if (activeView === "grid") {
+        const showEditorial = activeCat === "all" && !shockOnly && !q;
+        if (showEditorial) {
+          const { lead, brief } = pickHeroAndBrief(filtered);
+          const rest = lead ? filtered.filter((a) => a.id !== lead.id) : filtered;
+          const sections = CAT_ORDER.map((code) => {
+            const group = rest.filter((a) => a.category === code);
+            if (!group.length) return "";
+            const meta = CAT_META[code];
+            return `<section class="cat-section">
+              <div class="section-head">
+                <div class="section-head-left">
+                  <h2 class="section-title"><span class="cat-dot" style="background:${meta.color};width:8px;height:8px"></span>${escapeHtml(meta.full_label)}</h2>
+                  <span class="section-kicker">${escapeHtml(meta.en_kicker)}</span>
+                </div>
+                <span class="section-desc">${escapeHtml(meta.desc)}</span>
+              </div>
+              <div class="cards-grid">${group.map(storyCardHtml).join("")}</div>
+            </section>`;
+          }).join("");
+          container.innerHTML = heroSectionHtml(lead, brief) + sections;
+        } else {
+          container.innerHTML = `<div class="cards-grid">${filtered.map(storyCardHtml).join("")}</div>`;
+        }
+      } else if (activeView === "split") {
+        container.innerHTML = `<div class="split-list">${filtered.map(splitRowHtml).join("")}</div>`;
+      } else {
+        container.innerHTML = `<div class="brief-stream">${filtered.map(briefEntryHtml).join("")}</div>`;
+      }
+    }
+
+    function syncThemeBtn() {
+      const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+      const btn = document.getElementById("themeToggleBtn");
+      if (btn) btn.textContent = isDark ? "☀ 纸感" : "☾ 深色";
+      const metaTheme = document.querySelector('meta[name="theme-color"]');
+      if (metaTheme) metaTheme.setAttribute("content", isDark ? "#0F1216" : "#FBF8F3");
+    }
+
+    document.getElementById("themeToggleBtn").addEventListener("click", () => {
+      const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      if (next === "dark") document.documentElement.setAttribute("data-theme", "dark");
+      else document.documentElement.removeAttribute("data-theme");
+      try { localStorage.setItem("vb_theme", next); } catch (e) {}
+      syncThemeBtn();
+    });
+    syncThemeBtn();
+
+    document.getElementById("catTabs").addEventListener("click", (e) => {
+      const btn = e.target.closest(".sec-tab");
+      if (!btn) return;
+      document.querySelectorAll(".sec-tab").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      activeCat = btn.dataset.cat;
+      render();
+    });
+
+    document.getElementById("shockOnlyBtn").addEventListener("click", (e) => {
+      shockOnly = !shockOnly;
+      e.currentTarget.classList.toggle("active", shockOnly);
+      render();
+    });
+
+    document.querySelectorAll(".view-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".view-btn").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        activeView = btn.dataset.view;
+        render();
+      });
+    });
+
+    document.getElementById("searchInput").addEventListener("input", (e) => {
+      keyword = e.target.value;
+      render();
+    });
+
+    document.getElementById("downloadCsvBtn").addEventListener("click", () => {
+      const blob = new Blob(["﻿" + EVENTS_CSV], { type: "text/csv;charset=utf-8;" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "cambodia_empirical_events_20261211.csv";
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast("已导出实证事件底表 CSV（支持 Excel / Stata / Python）");
+    });
+
+    document.getElementById("copyMdBtn").addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(BRIEFING_MD);
+        showToast("已复制 Markdown 简报，可直接发飞书 / 企微 / 笔记");
+      } catch {
+        showToast("浏览器限制剪贴板访问，可直接打开 output/briefing.md");
+      }
+    });
+
+    const IS_LOCAL_SERVER = location.protocol.startsWith("http") && ["127.0.0.1", "localhost"].includes(location.hostname);
+    if (!IS_LOCAL_SERVER) {
+      const rb = document.getElementById("refreshBtn");
+      rb.textContent = UPDATE_LABEL;
+      rb.classList.remove("util-btn-accent");
+    }
+
+    document.getElementById("refreshBtn").addEventListener("click", async () => {
+      const btn = document.getElementById("refreshBtn");
+      if (!IS_LOCAL_SERVER) {
+        showToast(location.protocol === "file:"
+          ? "离线预览：运行 local/本机运行并打开简报.command 可立即抓取最新新闻"
+          : "云端版每日北京时间 08:00 自动发布，也可在 GitHub Actions 手动运行");
+        return;
+      }
+      btn.disabled = true;
+      btn.textContent = "抓取更新中…";
+      try {
+        const res = await fetch("/api/refresh?country=kh", { method: "POST" });
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        showToast("已更新最新新闻与 CSV 底表，正在刷新页面…");
+        setTimeout(() => location.reload(), 500);
+      } catch (err) {
+        showToast("刷新失败，请检查终端日志");
+        btn.disabled = false;
+        btn.textContent = "立即刷新";
+      }
+    });
+
+    document.getElementById("sourceStatus").textContent =
+      "监测信源：" + SOURCES.map((s) => `${s.name}(${s.error ? "异常" : s.count + "条"})`).join(" · ");
+
+    function openFromHash() {
+      if (location.hash && location.hash.startsWith("#read-")) {
+        const aid = decodeURIComponent(location.hash.slice(6));
+        if (aid && ARTICLES.some((a) => a.id === aid)) openReader(aid);
+      }
+    }
+    window.addEventListener("hashchange", openFromHash);
+
+    render();
+    openFromHash();
+    
+    (function initCountrySidebar() {
+      const sb = document.getElementById("countrySidebar");
+      const bd = document.getElementById("sidebarBackdrop");
+      const openBtn = document.getElementById("mobileCountryBtn");
+      const closeBtn = document.getElementById("sidebarCloseBtn");
+      function toggle(show) {
+        if (!sb || !bd) return;
+        sb.classList.toggle("open", show);
+        bd.classList.toggle("open", show);
+        document.body.style.overflow = show ? "hidden" : "";
+      }
+      if (openBtn) openBtn.addEventListener("click", () => toggle(true));
+      if (closeBtn) closeBtn.addEventListener("click", () => toggle(false));
+      if (bd) bd.addEventListener("click", () => toggle(false));
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && sb && sb.classList.contains("open")) toggle(false);
+      });
+
+      if (location.protocol !== "file:") {
+        fetch("../../../countries_manifest.json", { cache: "no-cache" })
+          .then((r) => (r.ok ? r.json() : null))
+          .then((data) => {
+            if (!data || !data.countries) return;
+            if (typeof data.total_curated === "number") {
+              const aEl = document.querySelector('[data-sb-count="asean"]');
+              if (aEl) aEl.textContent = String(data.total_curated);
+            }
+            Object.entries(data.countries).forEach(([code, info]) => {
+              const cEl = document.querySelector('[data-sb-count="' + code + '"]');
+              if (cEl && typeof info.curated_count === "number") {
+                cEl.textContent = String(info.curated_count);
+              }
+              const sEl = document.querySelector('[data-sb-shock="' + code + '"]');
+              if (sEl) {
+                sEl.classList.toggle("show", Number(info.high_shocks || 0) > 0);
+              }
+            });
+          })
+          .catch(() => {});
+      }
+    })();
+
+  </script>
+</body>
+</html>
