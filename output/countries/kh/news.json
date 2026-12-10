@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T08:39:57.130993+08:00",
+  "generated_at": "2026-12-10T23:06:55.187507+08:00",
   "country": {
     "code": "kh",
     "flag": "🇰🇭",
@@ -30,14 +30,14 @@
       "id": "gnews_zh_finance",
       "name": "中文柬埔寨政经快讯",
       "lang": "zh",
-      "count": 6,
+      "count": 9,
       "error": null
     },
     {
       "id": "bing_trade",
       "name": "关税、运河与外资（Bing）",
       "lang": "en",
-      "count": 12,
+      "count": 11,
       "error": null
     },
     {
@@ -65,29 +65,29 @@
       "id": "gnews_en_country_7dim",
       "name": "柬埔寨外交防务与社会生态动态",
       "lang": "en",
-      "count": 16,
+      "count": 12,
       "error": null
     },
     {
       "id": "bing_official",
       "name": "柬埔寨官方机构（NBC/CDC/财政部/CSX）",
       "lang": "en",
-      "count": 4,
+      "count": 3,
       "error": null
     },
     {
       "id": "gnews_en_local",
       "name": "柬埔寨本土英文主流报刊",
       "lang": "en",
-      "count": 12,
+      "count": 11,
       "error": null
     },
     {
       "id": "gnews_en_policy",
       "name": "柬央行与财税政策线索",
       "lang": "en",
-      "count": 6,
-      "error": null
+      "count": 0,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "id": "gnews_en_trade",
@@ -100,14 +100,14 @@
       "id": "gnews_en_credit",
       "name": "柬银行与小额信贷风险",
       "lang": "en",
-      "count": 10,
-      "error": null
+      "count": 0,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "id": "bing_policy",
       "name": "监管、财税与金融政策（Bing）",
       "lang": "en",
-      "count": 10,
+      "count": 11,
       "error": null
     },
     {
@@ -166,11 +166,377 @@
       }
     ]
   },
-  "curated_count": 10,
+  "curated_count": 24,
   "high_shocks": 0,
-  "archive_count": 235,
+  "archive_count": 269,
   "pdf": "briefing_latest.pdf",
   "articles": [
+    {
+      "id": "78587f362fefd396",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRnRTTjMtaUZTOF9ublo1U29QOTJBX29kd1FXOHNlc08ydzBzVUNyVURldkdBNDV5UzBvOFJlWFB4VWxRcWdxM1Z0by16ai01WDBXTGpyVEpmWE9scmhTQ1B1Nk1qWDFmTk9SYTRTU0UwNk5sZlVQUWFUU204Qlp6bElaNWFJdVh1Q0xQVTBLRUMxRC1ESjJwTmhVLTRRdHAwc2dBNGNPLXgzWmpRYm9kWGtWb3VrNGNSTU56NQ?oc=5",
+      "source_id": "gnews_en_trade",
+      "source_name": "Khmer Times",
+      "lang": "en",
+      "raw_title": "Cambodia, China sign exchange of letters backing Funan Techo Canal infrastructure",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-10T13:18:56+00:00",
+      "fetched_at": "2026-12-10T15:01:53.369113+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "柬中签署关于德崇扶南运河基础设施的换函",
+      "summary": "柬埔寨与中国签署换函，支持德崇扶南运河基础设施项目。",
+      "importance": 4,
+      "tags_json": "[\"Funan Techo Canal\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.7,
+      "policy_flag": true,
+      "entities_json": "[\"Funan Techo Canal\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "Funan Techo Canal"
+      ],
+      "entities": [
+        "Funan Techo Canal"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRnRTTjMtaUZTOF9ublo1U29QOTJBX29kd1FXOHNlc08ydzBzVUNyVURldkdBNDV5UzBvOFJlWFB4VWxRcWdxM1Z0by16ai01WDBXTGpyVEpmWE9scmhTQ1B1Nk1qWDFmTk9SYTRTU0UwNk5sZlVQUWFUU204Qlp6bElaNWFJdVh1Q0xQVTBLRUMxRC1ESjJwTmhVLTRRdHAwc2dBNGNPLXgzWmpRYm9kWGtWb3VrNGNSTU56NQ?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Khmer Times",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRnRTTjMtaUZTOF9ublo1U29QOTJBX29kd1FXOHNlc08ydzBzVUNyVURldkdBNDV5UzBvOFJlWFB4VWxRcWdxM1Z0by16ai01WDBXTGpyVEpmWE9scmhTQ1B1Nk1qWDFmTk9SYTRTU0UwNk5sZlVQUWFUU204Qlp6bElaNWFJdVh1Q0xQVTBLRUMxRC1ESjJwTmhVLTRRdHAwc2dBNGNPLXgzWmpRYm9kWGtWb3VrNGNSTU56NQ?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "78587f362fefd396"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "d180d3893ab50598",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNby1uRlQtTHF5QW80QkhjZWUtUVJOU3lLNWljZk1tNktJdHpKQjkzLUY2dHNPRVdLa25aZElzTmF6OE5KOVpPVnJNM2Z6OXQ2RjFnZVdaaTdSUEtubURKT092Vnl0dmVRYWdKTWtrVlJhdVpOTFQxYmlZOVJkVDNCakRMendoU2FXRHNDbXBGbFpyWmpPTzFhS2hCSGxRV3FVcFFj?oc=5",
+      "source_id": "gnews_en_local",
+      "source_name": "Kiripost",
+      "lang": "en",
+      "raw_title": "21 Days Left for APD to Deal with Depositors Or Face Legal Action by NBC",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-10T10:06:41+00:00",
+      "fetched_at": "2026-12-10T15:01:53.369113+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "APD需在21天内处理储户或面临NBC法律行动",
+      "summary": "柬埔寨央行NBC要求APD银行在21天内解决储户问题，否则将采取法律行动。",
+      "importance": 4,
+      "tags_json": "[\"APD银行\", \"NBC\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"APD银行\", \"NBC\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "APD银行",
+        "NBC"
+      ],
+      "entities": [
+        "APD银行",
+        "NBC"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNby1uRlQtTHF5QW80QkhjZWUtUVJOU3lLNWljZk1tNktJdHpKQjkzLUY2dHNPRVdLa25aZElzTmF6OE5KOVpPVnJNM2Z6OXQ2RjFnZVdaaTdSUEtubURKT092Vnl0dmVRYWdKTWtrVlJhdVpOTFQxYmlZOVJkVDNCakRMendoU2FXRHNDbXBGbFpyWmpPTzFhS2hCSGxRV3FVcFFj?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Kiripost",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNby1uRlQtTHF5QW80QkhjZWUtUVJOU3lLNWljZk1tNktJdHpKQjkzLUY2dHNPRVdLa25aZElzTmF6OE5KOVpPVnJNM2Z6OXQ2RjFnZVdaaTdSUEtubURKT092Vnl0dmVRYWdKTWtrVlJhdVpOTFQxYmlZOVJkVDNCakRMendoU2FXRHNDbXBGbFpyWmpPTzFhS2hCSGxRV3FVcFFj?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "d180d3893ab50598"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "457b5c9ee8cfde49",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdGFNNGNQb0dxbncyN3dIaVJQTDNrZmJhYy1nVzEta0VLdi02OHZ5N1I2aWxZZ3Q5RE45UnFTMGNZb1VDS1pmd1Q0WUE1aGhWSlRCVkVvdHdtRldZQXQ5bW9od1JLcDlObEVCVlRsaHBmTjQwWUR2RlBLM0pTYjVaR3Vfbk95VlRuNW0xYmU0NTcwWWxjQ2daU0I0aUJaaG5JUU9DZ3VRY2djMGRBcHlJNFVCTFRCUkhT?oc=5",
+      "source_id": "gnews_en_trade",
+      "source_name": "Kiripost",
+      "lang": "en",
+      "raw_title": "Cambodia Approves 21 Investment Projects Worth $968 Million, Expected to Create 29,000 Jobs",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-10T07:29:43+00:00",
+      "fetched_at": "2026-12-10T15:01:53.369113+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "柬埔寨批准21个投资项目，预计创造2.9万个就业岗位",
+      "summary": "柬埔寨批准21个投资项目，预计创造2.9万个就业岗位，总投资额达9.68亿美元",
+      "importance": 4,
+      "tags_json": "[\"柬埔寨\", \"投资项目\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.6,
+      "policy_flag": true,
+      "entities_json": "[\"柬埔寨\", \"投资项目\", \"就业岗位\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "柬埔寨",
+        "投资项目"
+      ],
+      "entities": [
+        "柬埔寨",
+        "投资项目",
+        "就业岗位"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdGFNNGNQb0dxbncyN3dIaVJQTDNrZmJhYy1nVzEta0VLdi02OHZ5N1I2aWxZZ3Q5RE45UnFTMGNZb1VDS1pmd1Q0WUE1aGhWSlRCVkVvdHdtRldZQXQ5bW9od1JLcDlObEVCVlRsaHBmTjQwWUR2RlBLM0pTYjVaR3Vfbk95VlRuNW0xYmU0NTcwWWxjQ2daU0I0aUJaaG5JUU9DZ3VRY2djMGRBcHlJNFVCTFRCUkhT?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Kiripost",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdGFNNGNQb0dxbncyN3dIaVJQTDNrZmJhYy1nVzEta0VLdi02OHZ5N1I2aWxZZ3Q5RE45UnFTMGNZb1VDS1pmd1Q0WUE1aGhWSlRCVkVvdHdtRldZQXQ5bW9od1JLcDlObEVCVlRsaHBmTjQwWUR2RlBLM0pTYjVaR3Vfbk95VlRuNW0xYmU0NTcwWWxjQ2daU0I0aUJaaG5JUU9DZ3VRY2djMGRBcHlJNFVCTFRCUkhT?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "457b5c9ee8cfde49"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "a1cf2054db4936eb",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQc0J0ZlFWQTZUeEpFNFVlTUFPRTV6WkVmR3RJOE5iVW1zb3dnVkpYWkI3RncxbGc2LUdYTkVfcFhSaE16RFFUa2x0ajc2NE9kZkJ6R2JqQXc0MXFzS19DcVRBWGw4VUVZLVJ5SDhNdVg5R3RCeDFTbm9jR1NRYVdsdm15X2xFeGNfZXd3?oc=5",
+      "source_id": "gnews_en_trade",
+      "source_name": "CamboJA News",
+      "lang": "en",
+      "raw_title": "Groups Push Cambodia on Corruption as Global Ranking Slips",
+      "raw_summary": "",
+      "image_url": "https://www.bing.com/th?id=ONUT.nF8gzoHkk-qhr3Z7z_NE3Q&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-10T07:16:16+00:00",
+      "fetched_at": "2026-12-10T15:01:53.369113+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "politics",
+      "title": "柬埔寨反腐败组织推动反腐",
+      "summary": "柬埔寨反腐败组织呼吁政府加强反腐力度，全球排名下滑。",
+      "importance": 4,
+      "tags_json": "[\"柬埔寨反腐败组织\"]",
+      "shock_level": "medium",
+      "sentiment": "negative",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"柬埔寨反腐败组织\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "柬埔寨反腐败组织"
+      ],
+      "entities": [
+        "柬埔寨反腐败组织"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQc0J0ZlFWQTZUeEpFNFVlTUFPRTV6WkVmR3RJOE5iVW1zb3dnVkpYWkI3RncxbGc2LUdYTkVfcFhSaE16RFFUa2x0ajc2NE9kZkJ6R2JqQXc0MXFzS19DcVRBWGw4VUVZLVJ5SDhNdVg5R3RCeDFTbm9jR1NRYVdsdm15X2xFeGNfZXd3?oc=5",
+      "related_sources": [
+        {
+          "source_name": "CamboJA News",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQc0J0ZlFWQTZUeEpFNFVlTUFPRTV6WkVmR3RJOE5iVW1zb3dnVkpYWkI3RncxbGc2LUdYTkVfcFhSaE16RFFUa2x0ajc2NE9kZkJ6R2JqQXc0MXFzS19DcVRBWGw4VUVZLVJ5SDhNdVg5R3RCeDFTbm9jR1NRYVdsdm15X2xFeGNfZXd3?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "a1cf2054db4936eb"
+      ],
+      "local_image": "images/a1cf2054db4936eb.jpg"
+    },
+    {
+      "id": "b295a332a2572b96",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcmxBclFGUHhDWUpCZ0RuaWJrUF81cjVtMXk0ZnNvNjR2cWVxenJaNXp5WTVZMjhhTndtMGZKVm5JYlNpaHhsbWNYY3hrYkIzY2YtVmM5RlUxS05aTnZaamJaeW5tT21GclJFTUVONDBuZE1GWWRPYWxEN2ZZM1JwWmFlenRTR2VsRUR6bXNmUjVCNVFUNWlvR2VDQWhzb1FfWlRjT2lEU0p1czJWZ2c?oc=5",
+      "source_id": "gnews_en_trade",
+      "source_name": "Phnom Penh Post",
+      "lang": "en",
+      "raw_title": "Cambodian international trade up one-fifth in first eleven months of year",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-10T07:09:05+00:00",
+      "fetched_at": "2026-12-10T15:01:53.369113+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "柬埔寨前11个月国际贸易增长五分之一",
+      "summary": "柬埔寨前11个月的国际贸易增长了五分之一。",
+      "importance": 4,
+      "tags_json": "[\"经济\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "经济"
+      ],
+      "entities": [],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcmxBclFGUHhDWUpCZ0RuaWJrUF81cjVtMXk0ZnNvNjR2cWVxenJaNXp5WTVZMjhhTndtMGZKVm5JYlNpaHhsbWNYY3hrYkIzY2YtVmM5RlUxS05aTnZaamJaeW5tT21GclJFTUVONDBuZE1GWWRPYWxEN2ZZM1JwWmFlenRTR2VsRUR6bXNmUjVCNVFUNWlvR2VDQWhzb1FfWlRjT2lEU0p1czJWZ2c?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Phnom Penh Post",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcmxBclFGUHhDWUpCZ0RuaWJrUF81cjVtMXk0ZnNvNjR2cWVxenJaNXp5WTVZMjhhTndtMGZKVm5JYlNpaHhsbWNYY3hrYkIzY2YtVmM5RlUxS05aTnZaamJaeW5tT21GclJFTUVONDBuZE1GWWRPYWxEN2ZZM1JwWmFlenRTR2VsRUR6bXNmUjVCNVFUNWlvR2VDQWhzb1FfWlRjT2lEU0p1czJWZ2c?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "b295a332a2572b96"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "02a978d63e2ca5d1",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYlZERV8zcjY3QnlWeGFjYW9udVlxU0Y5MHhGWEQtTFp1ZDJBRzFzYTJ5Vk40bXJVNzJsdC00bXVELUpZRENtOFpDbHVpbXFJS1VBLTNzSXB3MDBWVFNwcDBKbUIxWUQtS0YzUUl2QjN2aDVFa180eG1tc290MEVhclJSQXBnQ0NacXZGXzJCcWg5RGhBMVdHem1vZ2Z0QkthQUxLeEtoQV9ZRE9tbXQ4NUFn?oc=5",
+      "source_id": "gnews_en_country_7dim",
+      "source_name": "Phnom Penh Post",
+      "lang": "en",
+      "raw_title": "Cambodia seeks Russian support for swift return of alleged military recruits",
+      "raw_summary": "",
+      "image_url": "https://www.bing.com/th?id=ONUT.S9UMFMHD9D3mGdFFW_WcJA&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-10T02:14:27+00:00",
+      "fetched_at": "2026-12-10T15:01:53.369113+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "military",
+      "title": "柬埔寨寻求俄罗斯支持归还军事人员",
+      "summary": "柬埔寨寻求俄罗斯支持，希望迅速归还被扣押的军事人员。",
+      "importance": 4,
+      "tags_json": "[\"柬埔寨\", \"俄罗斯\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.4,
+      "policy_flag": true,
+      "entities_json": "[\"柬埔寨\", \"俄罗斯\", \"军事人员\"]",
+      "first_shown_date": null,
+      "body_text": "PHNOM PENH: Cambodia has asked Russia to help locate and repatriate several Cambodian nationals who were allegedly lured abroad by promises of highly paid employment, then recruited for military service.\n\nDeputy Prime Minister Prak Sokhonn, Minister of Foreign Affairs and International Cooperation, raised the issue with Russian ambassador to Cambodia Anatoly Borovik during a December 9 meeting.\n\nHe expressed the Cambodian government’s grave concern over reports of the alleged recruitment.\n\nThe meeting followed Prime Minister Hun Manet’s instruction to relevant government institutions to take all necessary measures to ensure the safety of the Cambodian nationals concerned and facilitate their swift return home.\n\n“His Excellency the Deputy Prime Minister underscored that the Constitution of the Kingdom of Cambodia does not allow the deployment of the country’s military personnel on foreign soil, except under the auspices of the UN,” a foreign ministry statement noted.\n\nSokhonn sought assistance from Russian authorities to verify reports of military recruitment, locate the Cambodians concerned, and facilitate their safe and prompt return to the Kingdom.\n\nBorovik assured the minister of that Russia is committed to taking prompt action to address the matter, while also declaring that the Russian government has not sought to recruit Cambodian nationals for military service.\n\nAt least eight Cambodian citizens have been identified among the foreign nationals recruited into the Russian armed forces as the fighting in Ukraine continues, with experts warning of the risks faced by recruits sent to the frontline.\n\nAccording to widely reported figures, nearly 46,000 foreign nationals from more than 150 countries and territories had been recruited, with more than 5,100 killed.\n\nThe eight Cambodian nationals were among 480 identified recruits from across Southeast Asia.\n\nCambodian authorities have expressed concerns that some individuals were misled into travelling abroad by promises of civilian employment and citizenship offers before being pressed into military service.\n\nThe Ministry of Labour and Vocational Training has warned citizens to remain vigilant about suspicious overseas job offers, particularly those involving destinations without established legal labour recruitment arrangements. - Phnom Penh Post/ANN\n\nNote : API is calculated based on 24hr running average of the most dominant parameter.\n\nSource: Department of Environment, Malaysia",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/10/cambodia-seeks-russian-support-for-swift-return-of-alleged-military-recruits",
+      "body_zh": "金边：柬埔寨请求俄罗斯帮助寻找并遣返几名据称被承诺高薪工作诱骗出国，随后被招募入伍的柬埔寨公民。\n\n副总理兼外交与国际合作部长普拉·索坤在12月9日与俄罗斯驻柬埔寨大使安纳托利·波罗维克会面时提出了这一问题。\n\n他表达了柬埔寨政府对这些招募报道严重关切。\n\n此次会面是在首相洪玛奈指示相关政府部门采取必要措施确保这些柬埔寨公民的安全并协助他们迅速回国之后进行的。\n\n外交部声明指出：‘副总理阁下强调，柬埔寨王国宪法不允许将本国军事人员部署到国外，除非在联合国的赞助下。’\n\n索坤寻求俄罗斯当局的帮助，以核实军事招募的报道，找到这些柬埔寨公民，并协助他们安全和迅速返回王国。\n\n博罗维克向该国部长保证，俄罗斯政府将迅速采取行动解决这一问题，同时声明俄罗斯政府并未试图招募柬埔寨公民加入军事服务。\n\n随着乌克兰战争持续，至少有八名柬埔寨公民被发现加入了俄罗斯武装部队，专家警告，这些被派往前线的招募人员面临的风险。\n\n据广泛报道的数据，已有来自150多个国家和地区近4.6万名外国公民被招募，其中超过5100人丧生。\n\n这八名柬埔寨公民是东南亚地区480名被识别的招募人员之一。\n\n柬埔寨当局表示担忧，一些个人在承诺提供平民就业和公民身份的情况下被误导出国，最终被强迫加入军事服务。\n\n劳动与职业教育部警告公民要警惕可疑的海外就业机会，特别是那些涉及没有建立合法劳动力招募安排的目的地。- 《金边邮报》/ANN",
+      "tags": [
+        "柬埔寨",
+        "俄罗斯"
+      ],
+      "entities": [
+        "柬埔寨",
+        "俄罗斯",
+        "军事人员"
+      ],
+      "detail_points": [],
+      "direct_url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/10/cambodia-seeks-russian-support-for-swift-return-of-alleged-military-recruits",
+      "related_sources": [
+        {
+          "source_name": "Phnom Penh Post",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYlZERV8zcjY3QnlWeGFjYW9udVlxU0Y5MHhGWEQtTFp1ZDJBRzFzYTJ5Vk40bXJVNzJsdC00bXVELUpZRENtOFpDbHVpbXFJS1VBLTNzSXB3MDBWVFNwcDBKbUIxWUQtS0YzUUl2QjN2aDVFa180eG1tc290MEVhclJSQXBnQ0NacXZGXzJCcWg5RGhBMVdHem1vZ2Z0QkthQUxLeEtoQV9ZRE9tbXQ4NUFn?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "02a978d63e2ca5d1"
+      ],
+      "local_image": "images/02a978d63e2ca5d1.jpg"
+    },
+    {
+      "id": "c19bb22b170e2af7",
+      "url": "https://cambodiainvestmentreview.com/2026/12/10/world-bank-urges-cambodia-to-lift-productivity-cut-costs-and-strengthen-local-suppliers-to-drive-growth-downgrades-2026-growth-forecast-to-3-5/",
+      "source_id": "cir_en",
+      "source_name": "Cambodia Investment Review",
+      "lang": "en",
+      "raw_title": "World Bank Urges Cambodia to Lift Productivity, Cut Costs and Strengthen Local Suppliers to Drive Growth, Downgrades 2026 Growth Forecast to 3.5%",
+      "raw_summary": "Cambodia Investment Review Cambodia’s economic growth is projected to slow to 3.5% in 2026, down from 5.3% in 2025, as pressure on households and domestic businesses weighs on the economy, the World Bank Group said in its latest Cambodia Economic Update. The report, Growth Under Strain, cites higher living costs, border disruptions, weaker tourism and […]",
+      "image_url": "https://cambodiainvestmentreview.com/wp-content/uploads/2026/12/5fcd3330-006e-44b9-b54f-2330461f33a0.png",
+      "published_at": "2026-12-10T01:17:00+00:00",
+      "fetched_at": "2026-12-10T15:01:53.369113+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "世界银行建议柬埔寨提高生产力，降低费用，加强本地供应商",
+      "summary": "世界银行预计柬埔寨2026年经济增长将放缓至3.5%，建议提高生产力、降低成本并加强本地供应商。",
+      "importance": 4,
+      "tags_json": "[\"世界银行\", \"柬埔寨\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.4,
+      "policy_flag": true,
+      "entities_json": "[\"世界银行\", \"柬埔寨\", \"经济增长\"]",
+      "first_shown_date": null,
+      "body_text": "Cambodia Investment Review Cambodia’s economic growth is projected to slow to 3.5% in 2026, down from 5.3% in 2025, as pressure on households and domestic businesses weighs on the economy, the World Bank Group said in its latest Cambodia Economic Update. The report, Growth Under Strain, cites higher living costs, border disruptions, weaker tourism and […]",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "柬埔寨投资回顾 报告指出，由于家庭和国内企业面临的压力影响了经济，柬埔寨的经济增长预计将在2026年放缓至3.5%，低于2025年的5.3%。世界银行集团在其最新发布的《柬埔寨经济更新》中表示。报告《在压力之下增长》提到，生活成本上升、边境中断、旅游业疲软和 […]",
+      "tags": [
+        "世界银行",
+        "柬埔寨"
+      ],
+      "entities": [
+        "世界银行",
+        "柬埔寨",
+        "经济增长"
+      ],
+      "detail_points": [],
+      "direct_url": "https://cambodiainvestmentreview.com/2026/12/10/world-bank-urges-cambodia-to-lift-productivity-cut-costs-and-strengthen-local-suppliers-to-drive-growth-downgrades-2026-growth-forecast-to-3-5/",
+      "related_sources": [
+        {
+          "source_name": "Cambodia Investment Review",
+          "url": "https://cambodiainvestmentreview.com/2026/12/10/world-bank-urges-cambodia-to-lift-productivity-cut-costs-and-strengthen-local-suppliers-to-drive-growth-downgrades-2026-growth-forecast-to-3-5/"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "c19bb22b170e2af7"
+      ],
+      "local_image": "images/c19bb22b170e2af7.png"
+    },
     {
       "id": "5b79a8841ace7f9f",
       "url": "https://cambodiainvestmentreview.com/2026/12/10/kofi-opens-coffee-processing-facility-to-keep-more-value-in-cambodias-coffee-industry/",
@@ -196,10 +562,10 @@
       "sentiment_score": 0.6,
       "policy_flag": true,
       "entities_json": "[\"KOFI Co., Ltd.\", \"柬埔寨干达省\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-10",
       "body_text": "Cambodia Investment Review KOFI Co., Ltd. has inaugurated a coffee processing facility in Kandal Province, adding capacity to roast, produce instant coffee and package products in Cambodia as the country looks to develop its domestic coffee industry. The facility uses modern processing technology and is expected to create more than 50 jobs, according to KOFI […]",
       "summary_basis": "snippet",
-      "detail_zh": "",
+      "detail_zh": "[\"KOFI在柬埔寨Kandal省开设咖啡加工设施，用于烘焙、生产即溶咖啡和包装产品，预计创造超过50个就业机会。\", \"柬埔寨正致力于发展国内咖啡产业。\", \"该设施采用现代加工技术。\"]",
       "resolved_url": "",
       "body_zh": "柬埔寨投资评论KOFI公司已在干丹省 inaugurated 一座咖啡加工设施，旨在通过现代加工技术提高生产能力，生产烘焙咖啡、即溶咖啡并包装产品，以促进该国国内咖啡产业的发展。据KOFI称，该设施预计可创造超过50个就业岗位。",
       "tags": [
@@ -253,10 +619,10 @@
       "sentiment_score": 0.8,
       "policy_flag": true,
       "entities_json": "[\"ABA Bank\", \"《银行家》\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-10",
       "body_text": "Cambodia Investment Review ABA Bank, Cambodia’s largest commercial bank, has been named Bank of the Year 2026 in Cambodia by The Banker, a Financial Times Group publication. This marks the eighth time ABA has received the prestigious recognition, reflecting its financial strength, digital innovation and contribution to Cambodia’s economic and social development. Advancing Digital Banking […]",
       "summary_basis": "snippet",
-      "detail_zh": "",
+      "detail_zh": "[\"ABA银行连续八年获得《银行家》年度银行奖。\", \"ABA是柬埔寨最大的商业银行，获奖反映了其金融实力、数字创新和对经济与社会发展的贡献。\", \"ABA银行正推进数字银行业务。\"]",
       "resolved_url": "",
       "body_zh": "柬埔寨投资评论 ABA 银行，柬埔寨最大的商业银行，被《银行家》杂志评为2026年柬埔寨年度银行。这是 ABA 第八次获得这一殊荣，反映了其强大的财务实力、数字创新以及对柬埔寨经济和社会发展做出的贡献。推进数字银行业务 […]",
       "tags": [
@@ -310,7 +676,7 @@
       "sentiment_score": 0.3,
       "policy_flag": true,
       "entities_json": "[\"柬埔寨\", \"俄罗斯\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-10",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -363,7 +729,7 @@
       "sentiment_score": 0.5,
       "policy_flag": true,
       "entities_json": "[\"柬埔寨\", \"出口\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-10",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -416,7 +782,7 @@
       "sentiment_score": 0.6,
       "policy_flag": true,
       "entities_json": "[\"柬埔寨\", \"中国\", \"供应链\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-10",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -470,7 +836,7 @@
       "sentiment_score": 0.5,
       "policy_flag": true,
       "entities_json": "[\"柬埔寨\", \"中国\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-10",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -552,113 +918,396 @@
       "local_image": ""
     },
     {
-      "id": "dfe68e60add59480",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0xM0FvbkZLdlc3MzdKTE0zdWVaMXdhTTBEQUlONUVzbFpXWGJQWUNpSmJqMllNeFBZVlQyaUEwUWVmc3h0bExsUExqRHUyYkVjN0w4UnFnc00?oc=5",
-      "source_id": "gnews_en_trade",
-      "source_name": "Today.Az",
-      "lang": "en",
-      "raw_title": "China, Cambodia conclude largest joint military drills since 2016",
-      "raw_summary": "",
-      "image_url": "https://www.azernews.az/media/2026/12/09/17968107493421560764_1200x630.jpg",
-      "published_at": "2026-12-09T16:50:00+00:00",
-      "fetched_at": "2026-12-09T17:49:59.157809+00:00",
-      "category_hint": "economy",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "military",
-      "title": "柬中举行最大规模联合军演",
-      "summary": "柬中两国举行自2016年以来最大规模的联合军事演习，提升军事合作。",
-      "importance": 4,
-      "tags_json": "[\"柬中联合军演\"]",
-      "shock_level": "medium",
-      "sentiment": "positive",
-      "sentiment_score": 0.6,
-      "policy_flag": true,
-      "entities_json": "[\"柬中联合军演\"]",
-      "first_shown_date": "2026-12-10",
-      "body_text": "China and Cambodia have concluded their 15-day joint military exercises, dubbed \"Golden Dragon.\"\n\nThe eighth edition of the annual drills involved 1,626 Cambodian and 1,314 Chinese troops. In terms of the number of participants and scope, it was the largest joint exercise since 2016.\n\nAccording to Cambodia's Ministry of National Defense, the exercise covered humanitarian assistance, counterterrorism and anti-piracy operations, urban combat and hostage rescue, maritime search and rescue, casualty evacuation and medical aid, vessel boarding, inspection and seizure operations, and counter-drone defense. The drills were held at three locations in Cambodia, including the Ream Naval Base, which was expanded with Chinese support.\n\nThe exercise was led by Cambodian Defense Minister Tea Seiha and Rear Admiral Liu Sumin, commander of the People's Liberation Army's Guangzhou Naval Base. China deployed an amphibious landing ship, a guided-missile frigate and a supply vessel, as well as two types of tanks.\n\nExperts believe the drills matter to China as a way to expand military cooperation in Southeast Asia, test its military logistics capabilities at foreign ports and strengthen defense ties with Cambodia. For Cambodia, military cooperation with China helps improve the combat readiness, technical capabilities and maritime security of its armed forces.\n\nNotably, the United States and Cambodia plan to resume their Angkor Sentinel joint military exercises, suspended in 2017, in February 2027. This suggests Cambodia is seeking to maintain military ties with both China and the US.\n\nHere we are to serve you with news right now. It does not cost much, but worth your attention.\n\nBy subscribing to our online newspaper, you can have full digital access to all news, analysis, and much more.\n\nYou can also follow AzerNEWS on Twitter @AzerNewsAz or Facebook @AzerNewsNewspaper\n\nProces du 13-November : ce que ces hommes opaques ont dans la tete, par Emmanuel Carrere\n\nLorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti animi ipsam modi veniam quos? Blanditiis optio incidunt eum omnis ratione error temporibus iure porro esse, laborum vitae voluptatem tempore nostrum!\n\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Integer consectetur quam eget ipsum dictum accumsan. Donec non lectus id risus rutrum ullamcorper sit amet vel nulla.",
-      "summary_basis": "fulltext",
-      "detail_zh": "[\"柬中举行第8届“金龙”联合军演，共1626名柬军和1314名中方参演，为2016年以来最大规模。\", \"军演涵盖人道援助、反恐反海盗、城市作战、海上搜救等项目，地点包括柬埔寨雷am海军基地。\", \"此次军演有助于中国在东南亚扩大军事合作，测试海外港口军事物流能力，加强与柬埔寨的防务关系。\", \"美国和柬埔寨计划于2027年2月恢复中断的‘安哥尔哨兵’联合军演，显示柬欲同时保持与中美军事联系。\"]",
-      "resolved_url": "https://www.azernews.az/region/268948.html",
-      "body_zh": "中国和柬埔寨结束了为期15天的代号为“金龙”的联合军事演习。\n\n这是年度演习的第八届，参演的柬埔寨和中国军人分别为1626人和1314人。从参演人数和规模来看，这是自2016年以来规模最大的一次联合演习。\n\n据柬埔寨国防部消息，此次演习涵盖了人道主义援助、反恐和反海盗行动、城市作战和人质救援、海上搜救、伤员撤离和医疗援助、舰艇登临检查和扣押行动，以及反无人机防御等内容。演习地点包括柬埔寨的三个地点，其中雷am海军基地得到了中国的扩建支持。\n\n此次演习由柬埔寨国防大臣茶西哈和中国人民解放军广州海军基地司令刘 Summers 指挥。中国派出了两栖登陆舰、导弹驱逐舰和补给舰，以及两种类型的坦克。\n\n专家认为，此次演习对中国的意义在于扩大在东南亚的军事合作，测试其在外国港口的军事后勤能力，并加强与柬埔寨的防务关系。对于柬埔寨而言，与中国的军事合作有助于提高其武装部队的战斗准备、技术能力和海上安全。\n\n值得注意的是，美国和柬埔寨计划在2027年2月恢复2017年暂停的“安哥尔哨兵”联合军事演习。这表明柬埔寨希望同时维持与中美两国的军事联系。\n\n柬中举行最大规模联合军演，这是一条重要新闻，尽管不花费太多，但值得您的关注。\n\n通过订阅我们的在线报纸，您可以获得所有新闻、分析等内容的完整数字访问权限。\n\n您还可以在Twitter @AzerNewsAz或Facebook @AzerNewsNewspaper上关注AzerNEWS。\n\n11月13日事件：这些神秘男子的想法是什么，由埃马纽埃尔·卡里雷撰写。\n\nLorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti animi ipsam modi veniam quos? Blanditiis optio incidunt eum omnis ratione error temporibus iure porro esse, laborum vitae voluptatem tempore nostrum!\n\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Integer consectetur quam eget ipsum dictum accumsan. Donec non lectus id risus rutrum ullamcorper sit amet vel nulla。",
-      "tags": [
-        "柬中联合军演"
-      ],
-      "entities": [
-        "柬中联合军演"
-      ],
-      "detail_points": [
-        "柬中举行第8届“金龙”联合军演，共1626名柬军和1314名中方参演，为2016年以来最大规模。",
-        "军演涵盖人道援助、反恐反海盗、城市作战、海上搜救等项目，地点包括柬埔寨雷am海军基地。",
-        "此次军演有助于中国在东南亚扩大军事合作，测试海外港口军事物流能力，加强与柬埔寨的防务关系。",
-        "美国和柬埔寨计划于2027年2月恢复中断的‘安哥尔哨兵’联合军演，显示柬欲同时保持与中美军事联系。"
-      ],
-      "direct_url": "https://www.azernews.az/region/268948.html",
-      "related_sources": [
-        {
-          "source_name": "Today.Az",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0xM0FvbkZLdlc3MzdKTE0zdWVaMXdhTTBEQUlONUVzbFpXWGJQWUNpSmJqMllNeFBZVlQyaUEwUWVmc3h0bExsUExqRHUyYkVjN0w4UnFnc00?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "dfe68e60add59480"
-      ],
-      "local_image": "images/dfe68e60add59480.jpg"
-    },
-    {
-      "id": "66f9f4f61bdd6174",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMGV3VWJTa3gyeHJoSlpYTktheUgwVGljRG1qTXZraUkwOUsydU91V2txMlRESjBPZ2pxSUdwaFVfSHFmRjlfLWNDb0w1dzNfVm1xT3RNRDVUSHQ0WUtVakRsc3pGMEhoZXB2bjRMM3ItYUNfWjNoY0tacnppbXl1aTBKbnY5LVNneG9FUVJJcUpwYkpaN3ZGdFAzTk1CNXltMnV2LTEtY2hhUQ?oc=5",
-      "source_id": "gnews_en_trade",
+      "id": "17a55dcf8b43aca1",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNV2JUNDlaNE40Vk9FNlluMFdWX0NVcUdkX0tZemlqbV9BMkpwZEltTzFSMVR5RTc2SnlPYW95QVo1SDdhczZvLXN5SE8wQ3BicWJwOE9Sd2p4WUd3RDdNMV9iSGhHQ1FHRjl6clNiOGJjT0dnYVZCeDBtcDVLTG42SmdUVWdfaHBvU2lDQ2ZWZTVRVWxUV0VCb2loeEQ3dw?oc=5",
+      "source_id": "gnews_en_country_7dim",
       "source_name": "Khmer Times",
       "lang": "en",
-      "raw_title": "Cambodia’s two-speed economy raises growth concerns, World Bank says",
+      "raw_title": "Cambodia urged to use overseas missions to boost business",
       "raw_summary": "",
       "image_url": "",
-      "published_at": "2026-12-09T17:22:55+00:00",
-      "fetched_at": "2026-12-09T17:49:59.157809+00:00",
-      "category_hint": "economy",
+      "published_at": "2026-12-09T17:18:02+00:00",
+      "fetched_at": "2026-12-10T15:01:53.369113+00:00",
+      "category_hint": "mixed",
       "processed": 1,
       "processed_mode": "llm",
       "is_relevant": 1,
       "category": "economy",
-      "title": "柬双速经济增长引发担忧",
-      "summary": "世界银行表示，柬双速经济增长模式引发增长担忧，需关注不平衡风险。",
-      "importance": 3,
-      "tags_json": "[\"世界银行\", \"柬双速经济增长\"]",
+      "title": "柬埔寨被敦促利用海外机构促进贸易",
+      "summary": "柬埔寨被建议利用海外机构促进贸易发展，以增强其国际商业联系。",
+      "importance": 4,
+      "tags_json": "[\"柬埔寨\", \"海外机构\"]",
       "shock_level": "medium",
-      "sentiment": "negative",
-      "sentiment_score": 0.4,
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
       "policy_flag": true,
-      "entities_json": "[\"世界银行\", \"柬双速经济增长\"]",
-      "first_shown_date": "2026-12-10",
+      "entities_json": "[\"柬埔寨\", \"海外机构\"]",
+      "first_shown_date": null,
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
       "resolved_url": "",
       "body_zh": "",
       "tags": [
-        "世界银行",
-        "柬双速经济增长"
+        "柬埔寨",
+        "海外机构"
       ],
       "entities": [
-        "世界银行",
-        "柬双速经济增长"
+        "柬埔寨",
+        "海外机构"
       ],
       "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMGV3VWJTa3gyeHJoSlpYTktheUgwVGljRG1qTXZraUkwOUsydU91V2txMlRESjBPZ2pxSUdwaFVfSHFmRjlfLWNDb0w1dzNfVm1xT3RNRDVUSHQ0WUtVakRsc3pGMEhoZXB2bjRMM3ItYUNfWjNoY0tacnppbXl1aTBKbnY5LVNneG9FUVJJcUpwYkpaN3ZGdFAzTk1CNXltMnV2LTEtY2hhUQ?oc=5",
+      "direct_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNV2JUNDlaNE40Vk9FNlluMFdWX0NVcUdkX0tZemlqbV9BMkpwZEltTzFSMVR5RTc2SnlPYW95QVo1SDdhczZvLXN5SE8wQ3BicWJwOE9Sd2p4WUd3RDdNMV9iSGhHQ1FHRjl6clNiOGJjT0dnYVZCeDBtcDVLTG42SmdUVWdfaHBvU2lDQ2ZWZTVRVWxUV0VCb2loeEQ3dw?oc=5",
       "related_sources": [
         {
           "source_name": "Khmer Times",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMGV3VWJTa3gyeHJoSlpYTktheUgwVGljRG1qTXZraUkwOUsydU91V2txMlRESjBPZ2pxSUdwaFVfSHFmRjlfLWNDb0w1dzNfVm1xT3RNRDVUSHQ0WUtVakRsc3pGMEhoZXB2bjRMM3ItYUNfWjNoY0tacnppbXl1aTBKbnY5LVNneG9FUVJJcUpwYkpaN3ZGdFAzTk1CNXltMnV2LTEtY2hhUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNV2JUNDlaNE40Vk9FNlluMFdWX0NVcUdkX0tZemlqbV9BMkpwZEltTzFSMVR5RTc2SnlPYW95QVo1SDdhczZvLXN5SE8wQ3BicWJwOE9Sd2p4WUd3RDdNMV9iSGhHQ1FHRjl6clNiOGJjT0dnYVZCeDBtcDVLTG42SmdUVWdfaHBvU2lDQ2ZWZTVRVWxUV0VCb2loeEQ3dw?oc=5"
         }
       ],
       "source_count": 1,
       "merged_ids": [
-        "66f9f4f61bdd6174"
+        "17a55dcf8b43aca1"
       ],
       "local_image": ""
+    },
+    {
+      "id": "7327dd4828c69ea5",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLU5hX0Y0VzktTzVfSVBETlp4cDBqOHZ2RXZKOEtiSFkyelV2TUdkUXR1Zmw3NU1mQUlCTUZBYThmQ2dseTBsOGZYRXE1WnhRRWhtQlFoMklHQVM3RmdsbkN3SE52OWlPWXNyTEFNSEcwc0Uxc1g5TzJxWm0yM29WLURIMFVjdnBUNmNlYXRvT2FpYXNneWNDWmFRa1lObU5WTG5hRGt4bDZhWEhBN0NBdjRTLW9Ldw?oc=5",
+      "source_id": "gnews_en_local",
+      "source_name": "Phnom Penh Post",
+      "lang": "en",
+      "raw_title": "Hun Manet urges carmakers to work with Cambodian firms to produce vehicle parts",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-10T04:30:04+00:00",
+      "fetched_at": "2026-12-10T15:01:53.369113+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "洪玛奈呼吁汽车制造商与柬企业合作生产汽车零部件",
+      "summary": "柬埔寨首相洪玛奈呼吁汽车制造商与柬企业合作生产汽车零部件。",
+      "importance": 3,
+      "tags_json": "[\"洪玛奈\", \"柬埔寨\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.6,
+      "policy_flag": true,
+      "entities_json": "[\"洪玛奈\", \"柬埔寨\", \"汽车零部件\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "洪玛奈",
+        "柬埔寨"
+      ],
+      "entities": [
+        "洪玛奈",
+        "柬埔寨",
+        "汽车零部件"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLU5hX0Y0VzktTzVfSVBETlp4cDBqOHZ2RXZKOEtiSFkyelV2TUdkUXR1Zmw3NU1mQUlCTUZBYThmQ2dseTBsOGZYRXE1WnhRRWhtQlFoMklHQVM3RmdsbkN3SE52OWlPWXNyTEFNSEcwc0Uxc1g5TzJxWm0yM29WLURIMFVjdnBUNmNlYXRvT2FpYXNneWNDWmFRa1lObU5WTG5hRGt4bDZhWEhBN0NBdjRTLW9Ldw?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Phnom Penh Post",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLU5hX0Y0VzktTzVfSVBETlp4cDBqOHZ2RXZKOEtiSFkyelV2TUdkUXR1Zmw3NU1mQUlCTUZBYThmQ2dseTBsOGZYRXE1WnhRRWhtQlFoMklHQVM3RmdsbkN3SE52OWlPWXNyTEFNSEcwc0Uxc1g5TzJxWm0yM29WLURIMFVjdnBUNmNlYXRvT2FpYXNneWNDWmFRa1lObU5WTG5hRGt4bDZhWEhBN0NBdjRTLW9Ldw?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "7327dd4828c69ea5"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "78563ab2166345e3",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcXdMaG1jaG1acWNfMnB5QmJHWVVZV3pTdkU0c041RXhWcGI0dUxUbGxDcDY2eV96Y0J2bFFLYVZEaDIwdE8wSWx5MElyRnExaGRlb0dFNldhc240aEE0Z21VNF9Ua01oQjI4NjMteEVFeS1oQzFiNDc1Y05Ma3lFSXBLWmtvdjBBNnFOY3NKbjJhYmtwekJHeDVCY3RDcVdHYmdKSA?oc=5",
+      "source_id": "gnews_en_local",
+      "source_name": "Phnom Penh Post",
+      "lang": "en",
+      "raw_title": "What’s next after 30th Anniversary of Cambodia–South Korea Relations?",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-10T03:45:45+00:00",
+      "fetched_at": "2026-12-10T15:01:53.369113+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "diplomacy",
+      "title": "柬韩关系30周年后的未来",
+      "summary": "探讨柬埔寨与韩国30周年关系后的未来发展方向。",
+      "importance": 3,
+      "tags_json": "[\"Cambodia\", \"South Korea\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.5,
+      "policy_flag": true,
+      "entities_json": "[\"Cambodia\", \"South Korea\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "Cambodia",
+        "South Korea"
+      ],
+      "entities": [
+        "Cambodia",
+        "South Korea"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcXdMaG1jaG1acWNfMnB5QmJHWVVZV3pTdkU0c041RXhWcGI0dUxUbGxDcDY2eV96Y0J2bFFLYVZEaDIwdE8wSWx5MElyRnExaGRlb0dFNldhc240aEE0Z21VNF9Ua01oQjI4NjMteEVFeS1oQzFiNDc1Y05Ma3lFSXBLWmtvdjBBNnFOY3NKbjJhYmtwekJHeDVCY3RDcVdHYmdKSA?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Phnom Penh Post",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcXdMaG1jaG1acWNfMnB5QmJHWVVZV3pTdkU0c041RXhWcGI0dUxUbGxDcDY2eV96Y0J2bFFLYVZEaDIwdE8wSWx5MElyRnExaGRlb0dFNldhc240aEE0Z21VNF9Ua01oQjI4NjMteEVFeS1oQzFiNDc1Y05Ma3lFSXBLWmtvdjBBNnFOY3NKbjJhYmtwekJHeDVCY3RDcVdHYmdKSA?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "78563ab2166345e3"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "21c22e7d8e2f53b1",
+      "url": "https://www.aseanbriefing.com/news/cambodia-new-social-security-rules-employers/",
+      "source_id": "bing_policy",
+      "source_name": "ASEAN Briefing",
+      "lang": "en",
+      "raw_title": "Cambodia’s New Social Security Rules: Employer Obligations and Penalties",
+      "raw_summary": "Cambodia’s new social security rules revise employer registration, contribution thresholds, reporting requirements, and penalties.",
+      "image_url": "https://www.bing.com/th?id=ONUT._zTj_NwdwT6a8Fl6IJnfsQ&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-10T02:57:00+00:00",
+      "fetched_at": "2026-12-10T15:01:53.369113+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "society",
+      "title": "柬埔寨修订社会安全注册和贡献要求",
+      "summary": "柬埔寨于2026年11月6日修订社会安全注册和贡献要求，并引入非合规罚款。",
+      "importance": 3,
+      "tags_json": "[\"Cambodia\", \"社会安全注册和贡献要求\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"Cambodia\", \"社会安全注册和贡献要求\"]",
+      "first_shown_date": null,
+      "body_text": "Cambodia revised its social security registration and contribution requirements on November 6, 2026, through Prakas No. 274/26 and introduced financial penalties for non-compliance through Prakas No. 275/26. Both regulations took effect immediately.\n\nFor foreign-owned businesses, the revised penalty framework increases financial exposure, as fines are calculated according to the number of employees affected by each violation.\n\nThe revised registration framework replaces the July 2022 regulation while retaining several existing employer obligations. It covers employers and workers subject to Cambodia’s Labour Law and extends to air and maritime transport personnel and domestic workers.\n\nBusinesses must register with the National Social Security Fund (NSSF) within 30 days of commencing operations or employing workers. Companies established through Cambodia’s online business registration system are automatically registered with the NSSF.\n\nFor businesses operating multiple locations, each branch must be registered separately, although social security contributions can be administered centrally or at branch level.\n\nExisting unregistered businesses were granted a 30-day transitional period from November 6, 2026, to complete their registration. This period has now elapsed.\n\nEmployers must register newly hired employees within three days of commencing work if they do not already hold an NSSF membership card.\n\nFor employees with existing membership, employers must declare their employment through the NSSF online portal or NSSF Enterprise App within the same period.\n\nEmployers must also provide the NSSF with at least 30 days’ advance notice of business closures, employment contract suspensions, resumption of operations, relocation of business premises, and changes in legal status.\n\nEmployers must submit monthly workforce reports supported by payroll records and remit employer and employee social security contributions by the 20th day of the following month. Contributions must be paid in Cambodian riel using the monthly exchange rate prescribed by the NSSF.\n\nEmployers are not required to make pension scheme contributions for NSSF members aged 60 or above.\n\nMonthly workforce records must also reflect employee departures. When employment contracts are terminated, employers must report the affected workers to the NSSF after recording their departures through the Labour Centralised Management System (LACMS).\n\nAlongside the revised registration and reporting procedures, a separate inter-ministerial regulation issued on October 19, 2026, increased the wage thresholds used to calculate mandatory social security contributions, effective from the November 2026 contribution period.\n\nThe contributory wage is the amount used to calculate social security payments and may differ from an employee’s actual salary.\n\nFor employees subject to the maximum contribution across all applicable schemes, monthly employer contributions increase by KHR 16,200 (US$4.05) per employee, while employee pension deductions increase by KHR 6,000 (US$1.50).\n\nEmployers must apply the revised thresholds when calculating November 2026 contributions, payable by December 20, 2026.\n\nEmployment c",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "2026年11月6日，柬埔寨通过第274/26号普卡修订了其社会安全注册和贡献要求，并通过第275/26号普卡引入了对不合规行为的罚款措施。两项规定立即生效。\n\n对于外资企业，修订后的处罚框架增加了财务风险，罚款根据每次违规影响的员工数量计算。\n\n修订后的注册框架取代了2022年7月的规定，同时保留了部分现有雇主义务。它涵盖了受柬埔寨劳动法管辖的雇主和工人，以及航空和海运运输人员以及家庭佣工。\n\n企业必须在其开始运营或雇佣工人后的30天内向国家社会安全基金（NSSF）注册。通过柬埔寨在线企业注册系统设立的企业将自动注册到NSSF。\n\n对于在多个地点运营的企业，每个分支机构必须单独注册，尽管社会安全贡献可以在中央或分支机构层面进行管理。\n\n此前未注册的企业被授予了一个30天的过渡期，从2026年11月6日起完成注册。这一过渡期现已结束。\n\n雇主必须在新雇员开始工作后的三天内进行注册，除非他们已经持有社会保障基金（NSSF）会员卡。\n\n对于已有会员的雇员，雇主必须在相同的时间内通过NSSF在线门户或NSSF企业应用程序进行就业申报。\n\n雇主还必须提前至少30天通知NSSF有关业务关闭、就业合同暂停、恢复运营、搬迁办公地点以及法律状态变更等信息。\n\n雇主必须在下月的20日前提交包含工资单记录的月度员工报告，并按NSSF规定的月度汇率缴纳雇主和员工的社会保障贡献。\n\n对于60岁及以上的NSSF会员，雇主无需为其缴纳养老金计划的贡献。\n\n月度员工记录还必须反映员工离职情况。当就业合同终止时，雇主必须通过劳动集中管理系统（LACMS）记录离职员工的信息，并在记录后向NSSF报告受影响的员工。",
+      "tags": [
+        "Cambodia",
+        "社会安全注册和贡献要求"
+      ],
+      "entities": [
+        "Cambodia",
+        "社会安全注册和贡献要求"
+      ],
+      "detail_points": [
+        "柬埔寨修订社会安全注册和贡献要求",
+        "新规定立即生效，对违规企业处以罚款",
+        "未注册企业需在30天内完成注册"
+      ],
+      "direct_url": "https://www.aseanbriefing.com/news/cambodia-new-social-security-rules-employers/",
+      "related_sources": [
+        {
+          "source_name": "ASEAN Briefing",
+          "url": "https://www.aseanbriefing.com/news/cambodia-new-social-security-rules-employers/"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "21c22e7d8e2f53b1"
+      ],
+      "local_image": "images/21c22e7d8e2f53b1.jpg"
+    },
+    {
+      "id": "a6450f32a86fff1c",
+      "url": "https://cambojanews.com/climate-emergency-digital-id-among-young-researchers-proposals-for-cambodia/",
+      "source_id": "bing_policy",
+      "source_name": "cambojanews",
+      "lang": "en",
+      "raw_title": "Climate Emergency, Digital ID Among Young Researchers’ Proposals for Cambodia",
+      "raw_summary": "Young researchers at Future Forum, a Phnom Penh-based think tank, published a collection of essays Wednesday that forecasts challenges facing Cambodia in 20 ...",
+      "image_url": "https://www.bing.com/th?id=ONUT.969WI4jipJr5NIinJGA3Dw&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-10T03:37:00+00:00",
+      "fetched_at": "2026-12-10T15:01:53.369113+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "society",
+      "title": "柬埔寨青年学者提出2027年政策建议",
+      "summary": "柬埔寨未来论坛发布2027年政策建议，涵盖教育、气候、女性就业等议题。",
+      "importance": 4,
+      "tags_json": "[\"Future Forum\", \"Cambodia\"]",
+      "shock_level": "low",
+      "sentiment": "positive",
+      "sentiment_score": 0.5,
+      "policy_flag": true,
+      "entities_json": "[\"Future Forum\", \"Cambodia\", \"2027年政策建议\"]",
+      "first_shown_date": null,
+      "body_text": "Listen to the audio version of this article (generated by AI).\n\nYoung researchers at Future Forum, a Phnom Penh-based think tank, published a collection of essays Wednesday that forecasts challenges facing Cambodia in 2027 and the policy changes needed to meet them.\n\nThe publication, “Signals of Change 2027,” features essays by 24 fellows on topics including school decentralization, climate change, women’s jobs in the garment industry, the enforcement of building regulations and 5G coverage.\n\nThe essays share a central concern, according to the foreword. “Cambodia has achieved significant development, from infrastructure to healthcare. The greater challenge now is ensuring these advancements benefit people effectively.”\n\nThe publication describes a country in transition, Chhengpor Aun, Future Forum’s director of programs said. “In 2027 we see Cambodia facing a tougher test of its institutions and of how well policies are systemically planned and implemented.”\n\nSpeaking at the launch, held at Future Forum’s office, Christian DesRoches, Canadian Ambassador to Cambodia, urged the fellows to follow the evidence, embrace constructive disagreement and be ambitious about their nation’s future. Canada funded some of the essays, according to the publication.\n\n“Our goal here as development partners is not to prescribe Cambodia’s future. It’s to support the people who will build it, the people who are in this room this evening,” he said.\n\nMany of the essays go beyond forecasting to offer policy recommendations.\n\nNorak Prak proposes that Phnom Penh declare a climate change emergency next year and extend the measures to the whole country by 2030 through a national strategic plan.\n\nIn an essay on the scam industry, Heang Chen, argues that Cambodia should build a digital ID system linking every bank account to secure digital identity. That, he writes, could keep criminal syndicates from laundering their proceeds through the formal banking system.\n\n“This publication is just a start,” Chhengpor said. “We welcome challenges and alternatives to better our ideas and proposals.”\n\nHe said he hoped other stakeholders would put forward their own proposals so decision-makers have more options to choose from.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "听由人工智能生成的文章音频版本。\n\n金边一家智库 Future Forum 的青年研究人员周三发布了一本论文集，预测了2027年柬埔寨面临的挑战以及需要采取的政策变化以应对这些挑战。\n\n这本名为《2027年变革信号》的出版物收录了24位研究员的文章，主题包括学校去中心化、气候变化、服装行业女性的工作、建筑法规的执行以及5G覆盖情况。\n\n根据前言，这些文章的核心关注点是：“柬埔寨在基础设施和医疗保健等方面取得了显著发展。现在更大的挑战是如何确保这些进步能够有效地惠及人民。”\n\nFuture Forum 项目主任 Chhengpor Aun 表示，这本出版物描述了一个正在转型的国家。“到2027年，我们看到柬埔寨面临着对其机构以及政策系统性规划和执行能力的更严峻考验。”\n\n在 Future Forum 办公室举行的发布会上，加拿大驻柬埔寨大使 Christian DesRoches 呼吁研究员们遵循证据、拥抱建设性的分歧，并对国家的未来抱有雄心。根据出版物，加拿大资助了其中一些文章。\n\n“作为发展伙伴，我们的目标不是为柬埔寨制定未来，而是支持那些将构建未来的人，今晚在场的这些人，”他说。\n\n许多文章不仅进行了预测，还提出了政策建议。\n\n诺拉克·普拉克提议，金边明年宣布气候危机紧急状态，并通过国家战略计划在2030年前将这些措施扩展到全国。\n\n在关于诈骗行业的一篇文章中，亨·陈认为，柬埔寨应该建立一个数字身份系统，将每个银行账户与安全的数字身份联系起来。他认为，这可以防止犯罪团伙通过正规银行系统洗钱。\n\n“这项出版物只是一个开始，”彻姆波尔说。“我们欢迎挑战和替代方案，以改进我们的想法和建议。”\n\n他说，他希望其他利益相关者也能提出自己的建议，以便决策者有更多的选择。",
+      "tags": [
+        "Future Forum",
+        "Cambodia"
+      ],
+      "entities": [
+        "Future Forum",
+        "Cambodia",
+        "2027年政策建议"
+      ],
+      "detail_points": [
+        "柬埔寨青年学者发布2027年政策建议集，涵盖教育、气候、就业等议题。",
+        "政策建议强调确保发展成果惠及民众，提升机构效能。",
+        "加拿大大使呼吁学者们基于证据提出建设性意见。",
+        "出版物提出多项具体政策建议，如气候紧急状态和数字身份系统。"
+      ],
+      "direct_url": "https://cambojanews.com/climate-emergency-digital-id-among-young-researchers-proposals-for-cambodia/",
+      "related_sources": [
+        {
+          "source_name": "cambojanews",
+          "url": "https://cambojanews.com/climate-emergency-digital-id-among-young-researchers-proposals-for-cambodia/"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "a6450f32a86fff1c"
+      ],
+      "local_image": "images/a6450f32a86fff1c.jpg"
+    },
+    {
+      "id": "47b07b9dfea49f44",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5UUllXT21hN0RSS0hYSE5LT3lWV1lKS2twUWJEeDREUWt6TWNKbTlBUmd0TXRRU2doZVRlVk94aWRGWGxvbGR4ZzNsWG56cS1CdG5ZZXRnRGo0V0NPT0RfOE9jZEQzNlZ4dmJYbldGdzZTdTA1RjVtVko5cw?oc=5",
+      "source_id": "gnews_en_trade",
+      "source_name": "СБ. Беларусь сегодня",
+      "lang": "en",
+      "raw_title": "Belarus ready to supply equipment to Cambodia",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-10T06:58:00+00:00",
+      "fetched_at": "2026-12-10T15:01:53.369113+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "diplomacy",
+      "title": "白俄罗斯准备向柬埔寨供应设备",
+      "summary": "白俄罗斯准备向柬埔寨供应设备，但未提及具体合作细节。",
+      "importance": 3,
+      "tags_json": "[\"白俄罗斯\", \"柬埔寨\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.5,
+      "policy_flag": false,
+      "entities_json": "[\"白俄罗斯\", \"柬埔寨\"]",
+      "first_shown_date": null,
+      "body_text": "Belarus is ready not only to supply agricultural, cargo, road construction, and special automotive equipment to Cambodia and provide its service support, but also to move on to deeper co-operation at ...",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "https://www.sb.by/en/belarus-ready-to-supply-equipment-to-cambodia.html",
+      "body_zh": "白俄罗斯不仅准备向柬埔寨供应农业、货运、道路建设和特种汽车设备，并提供售后服务，还准备进一步深化合作……",
+      "tags": [
+        "白俄罗斯",
+        "柬埔寨"
+      ],
+      "entities": [
+        "白俄罗斯",
+        "柬埔寨"
+      ],
+      "detail_points": [
+        "白俄罗斯准备向柬埔寨供应农业、货运、道路建设及特种车辆设备。",
+        "白俄罗斯计划深化与柬埔寨的合作。",
+        "具体合作领域包括服务支持和技术转移。"
+      ],
+      "direct_url": "https://www.sb.by/en/belarus-ready-to-supply-equipment-to-cambodia.html",
+      "related_sources": [
+        {
+          "source_name": "СБ. Беларусь сегодня",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5UUllXT21hN0RSS0hYSE5LT3lWV1lKS2twUWJEeDREUWt6TWNKbTlBUmd0TXRRU2doZVRlVk94aWRGWGxvbGR4ZzNsWG56cS1CdG5ZZXRnRGo0V0NPT0RfOE9jZEQzNlZ4dmJYbldGdzZTdTA1RjVtVko5cw?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "47b07b9dfea49f44"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "902109ebf0df5ec9",
+      "url": "https://cambodianess.com/article/cambodias-safety-reassurance-is-a-positive-signal-but-can-it-bring-korean-tourists-back",
+      "source_id": "bing_policy",
+      "source_name": "cambodianess",
+      "lang": "en",
+      "raw_title": "Cambodia’s Safety Reassurance Is a Positive Signal, but Can It Bring Korean Tourists Back?",
+      "raw_summary": "Last week, a South Korean envoy said Cambodia is no longer a risky destination for Korean tourists. While this signals a positive shift ...",
+      "image_url": "https://www.bing.com/th?id=ONUT.b6ZgKwWDdn7D5MGD_LiA8Q&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-10T00:50:00+00:00",
+      "fetched_at": "2026-12-10T15:01:53.369113+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "society",
+      "title": "柬埔寨的安全保障措施能否吸引韩国游客回归",
+      "summary": "柬埔寨表示已不再被视为韩国游客的高风险目的地，但仍需强调安全保障以恢复游客信心。",
+      "importance": 3,
+      "tags_json": "[\"柬埔寨\", \"韩国游客\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"柬埔寨\", \"韩国游客\", \"安全保障\"]",
+      "first_shown_date": null,
+      "body_text": "PHNOM PENH – Last week, a South Korean envoy said Cambodia is no longer a risky destination for Korean tourists. While this signals a positive shift in Cambodia’s international image, challenges remain in attracting South Korean tourists back.\n\nIndustry experts say Cambodia needs to emphasize safety to regain their confidence.\n\nSpeaking during the first livestreamed briefing by heads of overseas diplomatic missions on December 2, Kim Chang Yong told South Korean President Lee Jae Myung about the positive changes from Cambodia’s crackdown on online scams. He thanked both governments for their commitment to combating crimes targeting Korean citizens.\n\nApart from a very small number of border areas, Kim said the overall security situation in Cambodia is good and publicly invited the Korean public to visit the country.\n\nKim also invited Lee to visit Cambodia, saying that both the Korean community in Cambodia and the Cambodian government look forward to welcoming him. Beyond the invitation, his remarks carried weight on diplomatic and security matters.\n\nPeter Brongers, a Dutch tourism expert who has worked in Southeast Asia for 30 years, said Kim’s remarks offer Korean travelers a chance to see Cambodia with fresh eyes.\n\nBrongers said Kim’s previous role as Commissioner General of the National Police Agency, rather than as a career diplomat, makes his remarks particularly significant.\n\nHe said that when a senior police officer appointed to Phnom Penh specifically to tackle online scam operations reports directly to his president that security conditions in Cambodia have improved, Korean families will take that assessment seriously. The remarks also reflect developments on the ground.\n\n“The government’s crackdown has been forceful and visible. There has also been strong cooperation with Korean law enforcement through the joint task force,” Brongers said.\n\nEk Bunly, a senior research fellow at the Cambodian Center for Regional Studies, said Kim’s remarks are positive and significant for Cambodia’s broader international reputation. However, restoring public confidence and reviving tourism will take longer.\n\nThat credibility may matter especially because the remarks came from a South Korean diplomat representing his government, rather than from Cambodian authorities.\n\nGiven the ambassador’s professional background and law enforcement experience, Bunly said his remarks send a positive diplomatic signal that an important partner is recognising Cambodia’s efforts to combat online scam operations.\n\n“I am surprised to see such positive remarks from the ambassador. His demeanor towards Cambodia is much more positive than I imagined it would be, compared to last year when he was appointed as Korea’s top envoy,” he said.\n\nEven so, Bunly added, government confidence and public confidence are two different things.\n\nIn October 2024, South Korea ramped up pressure on Cambodia to combat online scam networks following the death of a young South Korean man who was allegedly tortured by Chinese nationals involved in an online scam operation.\n\nThe Korean government subsequently issued travel advisories for parts of Cambodia.\n\nIn the first ten months of 2025, the count",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "柬埔寨",
+        "韩国游客"
+      ],
+      "entities": [
+        "柬埔寨",
+        "韩国游客",
+        "安全保障"
+      ],
+      "detail_points": [
+        "柬埔寨表示不再被视为对韩国游客的风险目的地。",
+        "韩国外交官称安全状况改善，邀请韩国游客访问。",
+        "专家认为强调安全是吸引韩国游客的关键。",
+        "政府打击网络诈骗成效显著，但恢复信心需时。"
+      ],
+      "direct_url": "https://cambodianess.com/article/cambodias-safety-reassurance-is-a-positive-signal-but-can-it-bring-korean-tourists-back",
+      "related_sources": [
+        {
+          "source_name": "cambodianess",
+          "url": "https://cambodianess.com/article/cambodias-safety-reassurance-is-a-positive-signal-but-can-it-bring-korean-tourists-back"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "902109ebf0df5ec9"
+      ],
+      "local_image": "images/902109ebf0df5ec9.jpg"
     },
     {
       "id": "295b38a93b4b34f7",
@@ -685,7 +1334,7 @@
       "sentiment_score": 0.5,
       "policy_flag": true,
       "entities_json": "[\"柬埔寨\", \"中国\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-10",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -712,6 +1361,116 @@
         "295b38a93b4b34f7"
       ],
       "local_image": ""
+    },
+    {
+      "id": "5c2a605dbe4fa8e6",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQ2xRdUd6dUJhNGVZSHlFQnpYYUNMdVJuWGREYjc3R0tGNlBFZk00WndZbmxudE1RRThJbzhFaXd1Ql9UajlaVzZjVmlQWmVEOTcwd25yaWFsZU9BX2o0VVhlVEdoblhMd1FYWW45VGhwSEI5ZTBUT21wc2ZfUkMtdVo5RFV0ejB1QlNZVTh4bUp4S3FLRFFzYzFOOTh4TDJ6OHB3c2FPcVpZREVGR2NNMHV3?oc=5",
+      "source_id": "gnews_en_local",
+      "source_name": "Khmer Times",
+      "lang": "en",
+      "raw_title": "VIDEO: Cambodia, Philippines move to deepen ties ahead of 70th anniversary",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-09T17:02:31+00:00",
+      "fetched_at": "2026-12-10T15:01:53.369113+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "diplomacy",
+      "title": "柬埔寨和菲律宾深化关系",
+      "summary": "柬埔寨和菲律宾计划在70周年纪念日前深化双边关系。",
+      "importance": 3,
+      "tags_json": "[\"柬埔寨\", \"菲律宾\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"柬埔寨\", \"菲律宾\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "柬埔寨",
+        "菲律宾"
+      ],
+      "entities": [
+        "柬埔寨",
+        "菲律宾"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQ2xRdUd6dUJhNGVZSHlFQnpYYUNMdVJuWGREYjc3R0tGNlBFZk00WndZbmxudE1RRThJbzhFaXd1Ql9UajlaVzZjVmlQWmVEOTcwd25yaWFsZU9BX2o0VVhlVEdoblhMd1FYWW45VGhwSEI5ZTBUT21wc2ZfUkMtdVo5RFV0ejB1QlNZVTh4bUp4S3FLRFFzYzFOOTh4TDJ6OHB3c2FPcVpZREVGR2NNMHV3?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Khmer Times",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQ2xRdUd6dUJhNGVZSHlFQnpYYUNMdVJuWGREYjc3R0tGNlBFZk00WndZbmxudE1RRThJbzhFaXd1Ql9UajlaVzZjVmlQWmVEOTcwd25yaWFsZU9BX2o0VVhlVEdoblhMd1FYWW45VGhwSEI5ZTBUT21wc2ZfUkMtdVo5RFV0ejB1QlNZVTh4bUp4S3FLRFFzYzFOOTh4TDJ6OHB3c2FPcVpZREVGR2NNMHV3?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "5c2a605dbe4fa8e6"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "cc544eec6bdfde13",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUGZtREhoNkNrR0RWdTdkVWNQNU5JVjgtZDZSbmhnbUhpZ1ZpVHBFQV9iNkFPVllJQVNFNUVXSW9Zb0gydDJpM2Nvel9oUlA0SlplZ2VxWi1KYlB3d0FqWlhSeFhkbGFHd0xyYWxjVEtIVEtnZ0htQ2kwYW5LUlR2RTRR?oc=5",
+      "source_id": "gnews_en_country_7dim",
+      "source_name": "China Daily Global Edition",
+      "lang": "en",
+      "raw_title": "Cambodian artifacts shed light on the Khmer civilization at Liaoning Provincial Museum",
+      "raw_summary": "",
+      "image_url": "https://www.bing.com/th?id=ONUT.0Z9NyP-tWzQR2lko0Udvgw&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-10T03:37:33+00:00",
+      "fetched_at": "2026-12-10T15:01:53.369113+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "culture",
+      "title": "辽宁博物馆展出柬埔寨文物",
+      "summary": "介绍辽宁博物馆展出的柬埔寨文物，展示高棉文明。",
+      "importance": 2,
+      "tags_json": "[\"Cambodia\", \"Khmer civilization\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.5,
+      "policy_flag": true,
+      "entities_json": "[\"Cambodia\", \"Khmer civilization\"]",
+      "first_shown_date": null,
+      "body_text": "Visitors to the Liaoning Provincial Museum in Shenyang, Liaoning province, currently have the opportunity to admire 136 artifacts from Cambodia, including Buddhist statues, architectural components, and ceramics, accompanied by seven types of ancient Chinese texts.\n\nAngkor: The Sacred Heritage of Ancient Khmer opened on Saturday and is jointly hosted by the museum in Liaoning and the National Museum of Cambodia. It will run until March 14, 2027.\n\nThe exhibition is divided into three sections, showcasing the development of the Khmer civilization through cultural relics made of stone, bronze, ceramics, and wood.\n\nThe Khmer civilization reached its peak during the Angkor period from the 9th to the 14th centuries.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "https://www.chinadaily.com.cn/a/202612/10/WS6b1a1e7ee4b03ebf851a165e.html",
+      "body_zh": "辽宁省沈阳市的辽宁博物馆目前展出136件柬埔寨文物，包括佛教造像、建筑构件和陶瓷，还配有七种古代中文文本供参观者阅读。\n\n《吴哥：古代高棉的神圣遗产》展览于周六开幕，由辽宁博物馆和柬埔寨国家博物馆联合主办，将持续至2027年3月14日。\n\n展览分为三个部分，通过石器、青铜器、陶瓷和木器等文物展示高棉文明的发展历程。\n\n高棉文明在9至14世纪的吴哥时期达到了鼎盛。",
+      "tags": [
+        "Cambodia",
+        "Khmer civilization"
+      ],
+      "entities": [
+        "Cambodia",
+        "Khmer civilization"
+      ],
+      "detail_points": [
+        "展览名称：Angkor: The Sacred Heritage of Ancient Khmer",
+        "展出时间：至2027年3月14日",
+        "展品类型：佛教造像、建筑构件、陶瓷、古代中国文献"
+      ],
+      "direct_url": "https://www.chinadaily.com.cn/a/202612/10/WS6b1a1e7ee4b03ebf851a165e.html",
+      "related_sources": [
+        {
+          "source_name": "China Daily Global Edition",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUGZtREhoNkNrR0RWdTdkVWNQNU5JVjgtZDZSbmhnbUhpZ1ZpVHBFQV9iNkFPVllJQVNFNUVXSW9Zb0gydDJpM2Nvel9oUlA0SlplZ2VxWi1KYlB3d0FqWlhSeFhkbGFHd0xyYWxjVEtIVEtnZ0htQ2kwYW5LUlR2RTRR?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "cc544eec6bdfde13"
+      ],
+      "local_image": "images/cc544eec6bdfde13.jpg"
     }
   ]
 }
