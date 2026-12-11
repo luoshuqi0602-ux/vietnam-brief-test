@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T00:17:16.986829+08:00",
+  "generated_at": "2026-12-12T04:44:57.355581+08:00",
   "country": {
     "code": "mm",
     "flag": "🇲🇲",
@@ -30,8 +30,8 @@
       "id": "myanmar_now_en",
       "name": "Myanmar Now",
       "lang": "en",
-      "count": 10,
-      "error": null
+      "count": 0,
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "id": "rfa_mm",
@@ -79,14 +79,14 @@
       "id": "bing_politics",
       "name": "政局、大选与冲突治理（Bing）",
       "lang": "en",
-      "count": 10,
+      "count": 9,
       "error": null
     },
     {
       "id": "bing_trade",
       "name": "稀土、边贸与能源通道（Bing）",
       "lang": "en",
-      "count": 9,
+      "count": 8,
       "error": null
     },
     {
@@ -107,7 +107,7 @@
       "id": "gnews_en_trade",
       "name": "缅甸稀土、能源与边贸",
       "lang": "en",
-      "count": 13,
+      "count": 14,
       "error": null
     },
     {
@@ -173,9 +173,63 @@
       }
     ]
   },
-  "curated_count": 0,
-  "high_shocks": 0,
-  "archive_count": 280,
+  "curated_count": 1,
+  "high_shocks": 1,
+  "archive_count": 290,
   "pdf": "briefing_latest.pdf",
-  "articles": []
+  "articles": [
+    {
+      "id": "cc55e6db158767d7",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE13MTh6RGJvT05TbmhPbncyd0I4SEx4akVkTDdpejVaRkNWSUdHbl96aWdlc0tzMFk2eTNpaVFyT2J4blo5ZlB3bHlWNjlNQWxVeGN6QjF1WkM0VUpUVE54T25UbnlPbERlT2xXNDN6cw?oc=5",
+      "source_id": "gnews_en_country_7dim",
+      "source_name": "Narinjara News",
+      "lang": "en",
+      "raw_title": "Myanmar Air Force Bombing in Paletwa Township Leaves 2 Dead, Including a Child, and 6 Injured",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-11T16:58:57+00:00",
+      "fetched_at": "2026-12-11T20:44:01.287117+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "military",
+      "title": "缅甸空军在帕莱瓦镇空袭致2死6伤",
+      "summary": "缅甸空军在帕莱瓦镇进行空袭，造成2人死亡，其中包括一名儿童，6人受伤。",
+      "importance": 4,
+      "tags_json": "[\"缅甸空军\", \"帕莱瓦镇\"]",
+      "shock_level": "high",
+      "sentiment": "negative",
+      "sentiment_score": 0.2,
+      "policy_flag": true,
+      "entities_json": "[\"缅甸空军\", \"帕莱瓦镇\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "缅甸空军",
+        "帕莱瓦镇"
+      ],
+      "entities": [
+        "缅甸空军",
+        "帕莱瓦镇"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE13MTh6RGJvT05TbmhPbncyd0I4SEx4akVkTDdpejVaRkNWSUdHbl96aWdlc0tzMFk2eTNpaVFyT2J4blo5ZlB3bHlWNjlNQWxVeGN6QjF1WkM0VUpUVE54T25UbnlPbERlT2xXNDN6cw?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Narinjara News",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE13MTh6RGJvT05TbmhPbncyd0I4SEx4akVkTDdpejVaRkNWSUdHbl96aWdlc0tzMFk2eTNpaVFyT2J4blo5ZlB3bHlWNjlNQWxVeGN6QjF1WkM0VUpUVE54T25UbnlPbERlT2xXNDN6cw?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "cc55e6db158767d7"
+      ],
+      "local_image": ""
+    }
+  ]
 }
