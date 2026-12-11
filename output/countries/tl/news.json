@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T03:34:43.588263+08:00",
+  "generated_at": "2026-12-11T11:19:25.117410+08:00",
   "country": {
     "code": "tl",
     "flag": "🇹🇱",
@@ -37,7 +37,7 @@
       "id": "gnews_en_country_7dim",
       "name": "东帝汶外交防务与社会生态动态",
       "lang": "en",
-      "count": 3,
+      "count": 4,
       "error": null
     },
     {
@@ -51,21 +51,21 @@
       "id": "tl_gov_en",
       "name": "东帝汶政府官方门户",
       "lang": "en",
-      "count": 0,
-      "error": "TimeoutError: The read operation timed out"
+      "count": 10,
+      "error": null
     },
     {
       "id": "gnews_en_policy",
       "name": "东帝汶财政、央行与入盟",
       "lang": "en",
-      "count": 9,
+      "count": 10,
       "error": null
     },
     {
       "id": "gnews_zh_finance",
       "name": "中文东帝汶政经快讯",
       "lang": "zh",
-      "count": 1,
+      "count": 2,
       "error": null
     },
     {
@@ -79,14 +79,14 @@
       "id": "gnews_en_intl",
       "name": "国际外媒东帝汶政经",
       "lang": "en",
-      "count": 6,
+      "count": 7,
       "error": null
     },
     {
       "id": "bing_trade",
       "name": "大日出气田、贸易与外资（Bing）",
       "lang": "en",
-      "count": 0,
+      "count": 2,
       "error": null
     },
     {
@@ -113,55 +113,221 @@
   ],
   "fx": {
     "snap_date": "2026-12-11",
-    "as_of": "2026-12-10 00:02 UTC",
+    "as_of": "2026-12-11 00:02 UTC",
     "source": "OpenER",
     "currency": "USD",
     "items": [
       {
         "snap_date": "2026-12-11",
         "source": "OpenER",
-        "as_of": "2026-12-10 00:02 UTC",
+        "as_of": "2026-12-11 00:02 UTC",
         "code": "EUR",
-        "buy": 1.088074,
-        "transfer": 1.088074,
-        "sell": 1.088074,
-        "chg_pct": 0.0
+        "buy": 1.080638,
+        "transfer": 1.080638,
+        "sell": 1.080638,
+        "chg_pct": -0.6834094004635712
       },
       {
         "snap_date": "2026-12-11",
         "source": "OpenER",
-        "as_of": "2026-12-10 00:02 UTC",
+        "as_of": "2026-12-11 00:02 UTC",
         "code": "AUD",
-        "buy": 0.65954,
-        "transfer": 0.65954,
-        "sell": 0.65954,
-        "chg_pct": 0.0
+        "buy": 0.653017,
+        "transfer": 0.653017,
+        "sell": 0.653017,
+        "chg_pct": -0.9890226521515081
       },
       {
         "snap_date": "2026-12-11",
         "source": "OpenER",
-        "as_of": "2026-12-10 00:02 UTC",
+        "as_of": "2026-12-11 00:02 UTC",
         "code": "SGD",
-        "buy": 0.773685,
-        "transfer": 0.773685,
-        "sell": 0.773685,
-        "chg_pct": 0.0
+        "buy": 0.772471,
+        "transfer": 0.772471,
+        "sell": 0.772471,
+        "chg_pct": -0.15691140451216418
       },
       {
         "snap_date": "2026-12-11",
         "source": "OpenER",
-        "as_of": "2026-12-10 00:02 UTC",
+        "as_of": "2026-12-11 00:02 UTC",
         "code": "CNY",
-        "buy": 0.149576,
-        "transfer": 0.149576,
-        "sell": 0.149576,
-        "chg_pct": 0.0
+        "buy": 0.149516,
+        "transfer": 0.149516,
+        "sell": 0.149516,
+        "chg_pct": -0.04011338717439746
       }
     ]
   },
-  "curated_count": 0,
+  "curated_count": 3,
   "high_shocks": 0,
-  "archive_count": 102,
+  "archive_count": 107,
   "pdf": "briefing_latest.pdf",
-  "articles": []
+  "articles": [
+    {
+      "id": "245bdfae21e78e3a",
+      "url": "https://timor-leste.gov.tl/?p=54609&lang=en",
+      "source_id": "tl_gov_en",
+      "source_name": "东帝汶政府官方门户",
+      "lang": "en",
+      "raw_title": "Meeting of the Council of Ministers",
+      "raw_summary": "9 am, Government Palace",
+      "image_url": "",
+      "published_at": "2026-12-10T23:29:07+00:00",
+      "fetched_at": "2026-12-11T03:17:37.641584+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "politics",
+      "title": "部长会议召开",
+      "summary": "东帝汶内阁召开会议，讨论具体议程。",
+      "importance": 3,
+      "tags_json": "[\"政治\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "The official Timor-Leste government website, Agenda",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "东帝汶政府官方网站 Agenda",
+      "tags": [
+        "政治"
+      ],
+      "entities": [],
+      "detail_points": [],
+      "direct_url": "https://timor-leste.gov.tl/?p=54609&lang=en",
+      "related_sources": [
+        {
+          "source_name": "东帝汶政府官方门户",
+          "url": "https://timor-leste.gov.tl/?p=54609&lang=en"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "245bdfae21e78e3a"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "76c091dcf71f0e4b",
+      "url": "https://tatoli.tl/2026/12/11/falta-sanitaria-no-moru-protesaun-sai-obstakulu-ba-prosesu-aprendizajen-iha-pre-eskolar-daraloi/",
+      "source_id": "tatoli_pt",
+      "source_name": "Tatoli 葡文新闻",
+      "lang": "pt",
+      "raw_title": "Falta sanitária no moru protesaun sai obstákulu ba prosesu aprendizajen iha Pré-Eskolár Daraloi",
+      "raw_summary": "VIKEKE, 11 Dezembru 2026 (TATOLI)—Koordenadora Pré-Eskolár Daraloi, Ester Guterres, husu Ministériu Edukasaun (ME) atu konstrui moru protesaun no fasilidade sanitária iha eskola ne’e, ne’ebé lokaliza iha Suku Matahoi, Postu Administrativu Uatulari, Munisípiu Vikeke, tanba durante tinan barak eskola ne’e laiha fasilidade sanitária, ne’ebé sai obstákulu ba prosesu aprendizajen. “Durante ne’e, ami enfrenta problema prinsipál ida ... The post Falta sanitária no moru protesaun sai obstákulu ba prosesu aprendizajen iha Pré-Eskolár Daraloi appeared first on TATOLI Agência Noticiosa de Timor-Leste .",
+      "image_url": "https://tatoli.tl/wp-content/uploads/2026/12/Koordenadora.jpeg",
+      "published_at": "2026-12-11T01:47:31+00:00",
+      "fetched_at": "2026-12-11T03:17:37.641584+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "society",
+      "title": "东帝汶学前学校卫生设施不足影响学习进程",
+      "summary": "东帝汶学前学校缺乏卫生设施，影响学生学习，需建设更多卫生设施以保护学校，包括实验室等。",
+      "importance": 4,
+      "tags_json": "[\"东帝汶学前学校\", \"卫生设施\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"东帝汶学前学校\", \"卫生设施\", \"学习进程\"]",
+      "first_shown_date": null,
+      "body_text": "VIKEKE, 11 Dezembru 2026 (TATOLI) —Koordenadora Pré-Eskolár Daraloi, Ester Guterres, husu Ministériu Edukasaun (ME) atu konstrui moru protesaun no fasilidade sanitária iha eskola ne’e, ne’ebé lokaliza iha Suku Matahoi, Postu Administrativu Uatulari, Munisípiu Vikeke, tanba durante tinan barak eskola ne’e laiha fasilidade sanitária, ne’ebé sai obstákulu ba prosesu aprendizajen.\n\n“Durante ne’e, ami enfrenta problema prinsipál ida mak fasilidade sanitária. Eskola ne’e kuaze tinan barak ona laiha sanitária. Aleinde ne’e, ami presiza mós moru protesaun atu proteje eskola, inklui jardín labarik sira-nian, ne’ebé agora estragu hotu ona. Tanba ne’e, ami husu Ministériu Edukasaun atu tau-matan ba eskola ida-ne’e,” Ester dehan ba TATOLI iha Pré-Eskolár Daraloi, Sesta ne’e.\n\nKoordenadora ne’e esplika katak, tanba laiha fasilidade sanitária, profesór sira la konsege kontinua hanorin to’o oras 12:00 liu, no dalabarak tenke fila bá uma. Situasaun ne’e mós afeta estudante sira, liuliu labarik ne’ebé presiza fasilidade sanitária durante atividade aprendizajen.\n\n“Ha’u ko’alia tuir realidade. Bainhira ha’u hanorin liu tuku 12:00, ha’u tenke fila bá uma tanba problema sanitária. Problema ne’e la’ós ba ami profesór de’it, maibé mós ba estudante sira. Dalabarak, bainhira labarik sira hakarak hasee ka halo defekasaun, ami tenke haruka sira fila bá uma. Ida-ne’e sai dezafiu boot ida ba ami,” nia hato’o.\n\nAleinde problema sanitária no moru protesaun, Ester Guterres rekomenda mós ba Ministériu Edukasaun atu apoiu ekipamentu eskola, liuliu kadeira no meza, tanba ekipamentu ne’ebé disponivel iha Pré-Eskolár Daraloi agora limitadu tebes atu responde ba nesesidade estudante sira durante prosesu aprendizajen.\n\nTuir dadus husi Pré-Eskolár Daraloi, eskola ne’e iha estudante hamutuk 90-resin, ne’ebé fahe ba sala rua, A no B, ho profesór na’in-rua ne’ebé ativu hanorin estudante sira.\n\nIha fatin hanesan, Xefe Suku Matahoi, António Amaral, esplika katak, iha tempu uluk, konstrusaun edifísiu Pré-Eskolár Daraloi tama nu’udár prioridade Suku Matahoi nian liuhusi Programa Nasionál Dezenvolvimentu Suku (PNDS). Maibé, orsamentu ne’ebé aloka kobre de’it konstrusaun edifísiu, la inklui fasilidade sanitária no moru protesaun.\n\n“Tanba ne’e, iha momentu ne’ebá ami labele konstrui sanitária no moru protesaun. Ami labele kontinua tau prioridade ba projetu hanesan iha kada oportunidade, tanba Suku Matahoi iha aldeia 12, no kada aldeia mós iha nesesidade rasik. Tanba ne’e, kestaun moru protesaun no sanitária ne’e, se bele, Ministériu Edukasaun buka dalan atu rezolve, tanba problema ne’ebé profesór sira hato’o ne’e importante tebes ba eskola,” nia tenik.\n\nHatán ba preokupasaun hirak-ne’e, Inspetór Servisu Edukasaun Munisípiu Vikeke, Agustinho Amaral, informa katak Servisu Edukasaun Munisipál sei rejista problema sira-ne’ebé Pré-Eskolár Daraloi enfrenta no aprezenta ba nivel nasionál atu buka solusaun.\n\n“Problema ne’ebé Pré-Eskolár Daraloi enfrenta, hanesan falta fasilidade sanitária, moru protesaun no ekipamentu eskola, ha’u rejista ona. Ha’u sei aprezenta problema hirak-ne’e ba Diretór Edukasaun Munisípiu atu buka solusaun,” nia afirma.\n\nFalta fasilidade sanitária no infraestrutura adekuada i",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "2026年12月11日（TATOLI）——学前学校协调员埃斯特·古特雷斯表示，帝力教育部正在努力改善学校卫生设施，特别是在乌塔拉里行政区马塔霍伊区，由于学校缺乏卫生设施，成为学习过程中的主要障碍。\n\n‘目前，我们面临的主要问题是缺乏卫生设施。学校里几乎没有卫生设施。因此，我们必须尽快改善卫生设施，包括建立一个简易的洗手间。此外，我们还必须向教育部报告学校的情况，以便他们能够采取措施。’埃斯特在接受TATOLI采访时表示，她负责学前学校协调工作，共有6所学校。\n\n埃斯特解释说，如果没有卫生设施，教师无法连续工作到下午12点后。这种状况主要影响学生，特别是在进行学习活动时需要卫生设施。\n\n‘我意识到现实情况。当我在下午12点后离开时，就面临卫生问题。这个问题不仅影响我作为教师的工作，也影响学生。此外，如果没有足够的卫生设施，学生在学习过程中可能会遇到困难。’她补充道。\n\n面对卫生设施不足的问题，埃斯特古特雷斯建议教育部支持学校设备，包括椅子和桌子，因为目前学前学校协调工作中的设备非常有限，无法满足学生在学习过程中的需求。\n\n根据TATOLI的报道，该学前学校共有90名学生，分布在A和B两个教室，教师轮流指导学生。\n\n据Suku Matahoi区督学António Amaral解释，在当前阶段，Suku Matahoi区将学前学校卫生设施的建设视为Programa Nasionál Dezenvolvimentu Suku（国家发展计划）的优先事项。然而，由于缺乏资金用于建设，包括卫生设施，这在很大程度上限制了项目的推进。\n\n‘尽管如此，在每个机会中，我都强调了卫生设施建设的重要性。Suku Matahoi区有12个村庄，每个村庄都存在这方面的需求。目前，尽管卫生设施的建设尚未完成，教育部已经开始着手解决这一问题，这非常重要，因为学校教师对此表示关切。’Amaral说道。\n\nVikeke市立教育服务督察Agustinho Amaral表示，市立教育服务部门已经记录了学前学校在基础设施方面面临的问题，特别是在卫生设施方面。\n\n‘我们记录了学前学校面临的问题，特别是在卫生设施、学校设备不足方面。我们已经向市立教育主任提出了这一问题，寻求解决方案。’Amaral强调。\n\n由于缺乏适当的卫生设施，基础设施不足的问题依然存在。",
+      "tags": [
+        "东帝汶学前学校",
+        "卫生设施"
+      ],
+      "entities": [
+        "东帝汶学前学校",
+        "卫生设施",
+        "学习进程"
+      ],
+      "detail_points": [
+        "东帝汶学前学校缺乏卫生设施影响学生学习进程，教师面临卫生问题挑战",
+        "东帝汶国家商业银行负责人António Amaral表示，学校建设优先级在Suku Matahoi地区计划中，但资金不足限制了卫生设施的建设",
+        "东帝汶青年在政治、社会、经济和技术领域进行反思，面临自由与经济依赖的矛盾"
+      ],
+      "direct_url": "https://tatoli.tl/2026/12/11/falta-sanitaria-no-moru-protesaun-sai-obstakulu-ba-prosesu-aprendizajen-iha-pre-eskolar-daraloi/",
+      "related_sources": [
+        {
+          "source_name": "Tatoli 葡文新闻",
+          "url": "https://tatoli.tl/2026/12/11/falta-sanitaria-no-moru-protesaun-sai-obstakulu-ba-prosesu-aprendizajen-iha-pre-eskolar-daraloi/"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "76c091dcf71f0e4b"
+      ],
+      "local_image": "images/76c091dcf71f0e4b.jpg"
+    },
+    {
+      "id": "a259f6a3bbdf8c31",
+      "url": "https://tatoli.tl/2026/12/11/reflesaun-2026-ita-livre-ona-husi-inimigu-bainhira-mak-ita-livre-husi-kiak-no-dependensia-ba-importasaun/",
+      "source_id": "tatoli_pt",
+      "source_name": "Tatoli 葡文新闻",
+      "lang": "pt",
+      "raw_title": "Reflesaun 2026: Ita Livre ona husi Inimigu, Bainhira mak Ita Livre husi Kiak no Dependénsia ba Importasaun?",
+      "raw_summary": "Reflesaun akadémiku no juventude kona-ba polítika, sosiál, ekonomia no teknolojia Husi: Carlos Soares Ribeiro Tinan 2026 besik remata ona. Ba ami ne’ebé servisu iha mundu akadémiku no ba joventude Timor-oan sira, rohan tinan nian sai momentu di’ak atu hapara uitoan no halo refleksaun kona-ba dalan ne’ebé nasaun ne’e la’o ona. Ita-nia avó no inan-aman sira ... The post Reflesaun 2026: Ita Livre ona husi Inimigu, Bainhira mak Ita Livre husi Kiak no Dependénsia ba Importasaun? appeared first on TATOLI Agência Noticiosa de Timor-Leste .",
+      "image_url": "https://tatoli.tl/wp-content/uploads/2026/12/le.jpg",
+      "published_at": "2026-12-11T00:26:09+00:00",
+      "fetched_at": "2026-12-11T03:17:37.641584+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "society",
+      "title": "2026年反思：东帝汶青年在政治、社会、经济和技术领域的反思",
+      "summary": "2026年反思活动关注东帝汶青年在政治、社会、经济和技术领域的反思，讨论自由与依赖进口经济的关系。",
+      "importance": 4,
+      "tags_json": "[\"东帝汶青年\", \"政治\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"东帝汶青年\", \"政治\", \"社会\"]",
+      "first_shown_date": null,
+      "body_text": "Reflesaun akadémiku no juventude kona-ba polítika, sosiál, ekonomia no teknolojia\n\nTinan 2026 besik remata ona. Ba ami ne’ebé servisu iha mundu akadémiku no ba joventude Timor-oan sira, rohan tinan nian sai momentu di’ak atu hapara uitoan no halo refleksaun kona-ba dalan ne’ebé nasaun ne’e la’o ona. Ita-nia avó no inan-aman sira funu, no balun fó sira-nia vida, hodi liberta rai ne’e husi okupasaun. Ohin loron ita livre ona husi inimigu ne’ebé kaer kilat. Maibé pergunta ida sei hela iha jerasaun foun nia neon: bainhira mak ita sei livre totál husi kiak no husi dependénsia ba ekonomia importasaun?\n\nTinan 2026 fó lisaun klaru ida: libertasaun polítika la automatikamente lori libertasaun ekonómika. Iha tinan ne’e, Timor-Leste hahú ninia moris nu’udar membru ASEAN, kabu submarinu liga ona nasaun ba mundu, no ekonomia hetan projesaun kresimentu besik 5%. Maibé iha tinan hanesan, valór esportasaun sasán iha trimestre ida la to’o US$ 10 millaun, no Fundu Petrolíferu la simu tan rendimentu foun husi kampu Bayu-Undan. Kontradisaun ida-ne’e mak hamosu pergunta haat ne’ebé artigu ida-ne’e koko atu hatán: saida mak ita konkista ona, saida mak ita seidauk konkista, bainhira mak ita sei konkista, no oinsá. Refleksaun ne’e halo liuhusi dimensaun haat: polítika, sosiál, ekonomia no teknolojia.\n\nIha dimensaun polítika, konkista boot liu iha tinan sira ikus ne’e mak integrasaun rejionál. Iha loron 26 Outubru 2025, Timor-Leste sai membru ba dala-sanulu-resin-ida ASEAN nian iha Kuala Lumpur, hafoin prosesu naruk tinan 14 ne’ebé hahú ho aplikasaun iha 2011 (Al Jazeera, 2025). Iha Juñu 2026, Parlamentu Nasionál aprova instrumentu legál sira ne’ebé presiza hodi formaliza adezaun Timor-Leste nian ba Karta ASEAN (Lowy Institute, 2026). Hamutuk ho adezaun ba Organizasaun Mundiál Komérsiu iha 2024, pasu sira-ne’e hametin pozisaun Timor-Leste iha mapa diplomátiku rejionál no globál.\n\nMaski nune’e, soberania formál la hanesan ho kapasidade estadu nian. Membru ASEAN lori mós obrigasaun: harmonizasaun regra komérsiu, padraun alfándega, rejime investimentu, no partisipasaun ativa iha reuniaun barak kada tinan. Peskizadór balun iha Dili avisa ona katak produtividade ki’ik no kualidade governasaun ne’ebé seidauk forte bele limita benefísiu ekonómiku husi membru ne’e (The Jakarta Post, 2025). Tanba ne’e, pergunta prinsipál agora la’ós tan “ita livre ka lae”, maibé “ita-nia instituisaun forte natoon ka lae atu uza liberdade ne’e ho efikásia”. Polítika públika ne’ebé di’ak mak polítika ne’ebé kria regra estável no previzível ba investidór no ba emprezáriu lokál, la’ós projetu boot ne’ebé hahú no para tuir siklu eleitorál.\n\nKapasidade institusionál ne’e iha relasaun direta ho realidade sosiál. Iha dimensaun sosiál, ita konkista ona dame no estabilidade, ne’ebé sai baze ba dezenvolvimentu hotu. Asesu ba edukasaun aumenta, universidade sira buras, no Fundu Monetáriu Internasionál (FMI) rasik rekoñese katak Timor-Leste iha populasaun ida ne’ebé joven liu iha rejiaun Ázia-Pasífiku, no ida-ne’e fó potensiál boot ba kresimentu iha futuru (FMI, 2025).\n\nMaibé dame seidauk hamoos kiak husi uma-kain barak. Tuir Banku Mundiál, taxa kiak iha liña nasionál tun ba 37,0% iha 2024 (Banku Mundiál,",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "学术反思：东帝汶青年在政治、社会、经济和技术领域的反思\n\n2026年反思。在2026年，东帝汶青年在学术服务领域进行了反思，回顾了过去几年来他们生活中的变化和反思。他们思考了自由与就业之间的关系，以及如何摆脱进口依赖。他们提出了一个关键问题：我们如何才能完全摆脱经济依赖？\n\n2026年更加明确：政治自由自动带来经济自由。在这一时期，东帝汶作为东盟成员国正式加入，成为全球网络的一部分，经济增长预期达到5%。然而，在这一过程中，石油出口在第一季度达到10亿美元，石油主权财富基金的收益开始下降。这引发了关于如何维持增长的问题：我们如何才能取得成功，我们如何才能维持成功，我们如何才能实现成功，以及如何实现。反思没有局限于单一维度：政治、社会、经济和技术。\n\n在政治维度上，取得的成就包括区域整合。2025年10月26日，东帝汶正式成为东盟成员国，加入吉隆坡，正式完成2011年启动的申请过程（Al Jazeera, 2025）。2026年6月，国民议会通过了法律文件，正式批准东帝汶加入东盟宪章（Lowy Institute, 2026）。2024年加入世界贸易组织，使东帝汶在区域和全球外交地图上占据更有利的位置。然而，正式主权带来了国家能力的挑战。作为东盟成员国，东帝汶承担了更多义务：协调贸易规则、统一海关标准、投资制度，并积极参与每年的会议（The Jakarta Post, 2025）。此外，现在的问题更多是“我们如何建立强大的制度”，而不是“我们如何自由地行动”。公共政策需要创造稳定和可预测的环境，以吸引投资者和本地企业，而不是仅仅关注选举周期。\n\n制度能力直接影响社会现实。在社会维度上，取得的成就包括稳定，这是未来发展的基础。教育支持增加，大学数量增加，国际货币基金组织（IMF）认可东帝汶在亚洲-太平洋地区年轻人口中的潜力，这为未来增长提供了可能（IMF, 2025）。\n\n迈贝·达梅发现，青年在2024年的占比达到了37%。根据世界银行的数据，在2024年，青年群体的比例达到了37.0%（世界银行，",
+      "tags": [
+        "东帝汶青年",
+        "政治"
+      ],
+      "entities": [
+        "东帝汶青年",
+        "政治",
+        "社会"
+      ],
+      "detail_points": [
+        "东帝汶于2025年10月正式成为东盟第11个成员国，2026年6月通过法律文件正式加入东盟",
+        "东帝汶石油主权财富基金面临收益下降风险，2026年第一季度出口价值约10亿美元",
+        "东帝汶在政治领域取得的成就包括区域整合，但面临经济主权的挑战"
+      ],
+      "direct_url": "https://tatoli.tl/2026/12/11/reflesaun-2026-ita-livre-ona-husi-inimigu-bainhira-mak-ita-livre-husi-kiak-no-dependensia-ba-importasaun/",
+      "related_sources": [
+        {
+          "source_name": "Tatoli 葡文新闻",
+          "url": "https://tatoli.tl/2026/12/11/reflesaun-2026-ita-livre-ona-husi-inimigu-bainhira-mak-ita-livre-husi-kiak-no-dependensia-ba-importasaun/"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "a259f6a3bbdf8c31"
+      ],
+      "local_image": "images/a259f6a3bbdf8c31.jpg"
+    }
+  ]
 }

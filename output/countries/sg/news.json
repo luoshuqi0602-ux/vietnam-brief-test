@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T03:25:20.024984+08:00",
+  "generated_at": "2026-12-11T11:16:46.184787+08:00",
   "country": {
     "code": "sg",
     "flag": "🇸🇬",
@@ -23,21 +23,21 @@
       "id": "cna_biz",
       "name": "CNA 亚洲新闻台商业",
       "lang": "en",
-      "count": 3,
+      "count": 2,
       "error": null
     },
     {
       "id": "cna_sg",
       "name": "CNA 新加坡本地",
       "lang": "en",
-      "count": 16,
+      "count": 15,
       "error": null
     },
     {
       "id": "gnews_zh_finance",
       "name": "中文新加坡政经快讯",
       "lang": "zh",
-      "count": 11,
+      "count": 10,
       "error": null
     },
     {
@@ -51,8 +51,8 @@
       "id": "gnews_en_intl",
       "name": "国际外媒新加坡政经",
       "lang": "en",
-      "count": 5,
-      "error": null
+      "count": 0,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "id": "bing_macro",
@@ -65,7 +65,7 @@
       "id": "bing_politics",
       "name": "政局、预算与治理（Bing）",
       "lang": "en",
-      "count": 9,
+      "count": 8,
       "error": null
     },
     {
@@ -79,42 +79,42 @@
       "id": "bing_official",
       "name": "新加坡官方机构（MAS/MTI/SGX/EDB/MOF）",
       "lang": "en",
-      "count": 9,
+      "count": 10,
       "error": null
     },
     {
       "id": "gnews_en_politics",
       "name": "新加坡政局与治理观察",
       "lang": "en",
-      "count": 13,
+      "count": 12,
       "error": null
     },
     {
       "id": "gnews_en_trade",
       "name": "新加坡贸易与关税线索",
       "lang": "en",
-      "count": 12,
+      "count": 4,
       "error": null
     },
     {
       "id": "gnews_en_policy",
       "name": "新加坡金管局与监管线索",
       "lang": "en",
-      "count": 13,
+      "count": 11,
       "error": null
     },
     {
       "id": "gnews_en_credit",
       "name": "新加坡银行与主权资本",
       "lang": "en",
-      "count": 12,
+      "count": 13,
       "error": null
     },
     {
       "id": "st_biz",
       "name": "海峡时报商业",
       "lang": "en",
-      "count": 7,
+      "count": 8,
       "error": null
     },
     {
@@ -148,55 +148,665 @@
   ],
   "fx": {
     "snap_date": "2026-12-11",
-    "as_of": "2026-12-10 00:02 UTC",
+    "as_of": "2026-12-11 00:02 UTC",
     "source": "OpenER",
     "currency": "SGD",
     "items": [
       {
         "snap_date": "2026-12-11",
         "source": "OpenER",
-        "as_of": "2026-12-10 00:02 UTC",
+        "as_of": "2026-12-11 00:02 UTC",
         "code": "USD",
-        "buy": 1.292516,
-        "transfer": 1.292516,
-        "sell": 1.292516,
-        "chg_pct": 0.0
+        "buy": 1.294547,
+        "transfer": 1.294547,
+        "sell": 1.294547,
+        "chg_pct": 0.1571353855580816
       },
       {
         "snap_date": "2026-12-11",
         "source": "OpenER",
-        "as_of": "2026-12-10 00:02 UTC",
+        "as_of": "2026-12-11 00:02 UTC",
         "code": "CNY",
-        "buy": 0.19333,
-        "transfer": 0.19333,
-        "sell": 0.19333,
-        "chg_pct": 0.0
+        "buy": 0.193556,
+        "transfer": 0.193556,
+        "sell": 0.193556,
+        "chg_pct": 0.11689856721667821
       },
       {
         "snap_date": "2026-12-11",
         "source": "OpenER",
-        "as_of": "2026-12-10 00:02 UTC",
+        "as_of": "2026-12-11 00:02 UTC",
         "code": "EUR",
-        "buy": 1.406353,
-        "transfer": 1.406353,
-        "sell": 1.406353,
-        "chg_pct": 0.0
+        "buy": 1.398937,
+        "transfer": 1.398937,
+        "sell": 1.398937,
+        "chg_pct": -0.5273213766387149
       },
       {
         "snap_date": "2026-12-11",
         "source": "OpenER",
-        "as_of": "2026-12-10 00:02 UTC",
+        "as_of": "2026-12-11 00:02 UTC",
         "code": "JPY",
-        "buy": 0.008022,
-        "transfer": 0.008022,
-        "sell": 0.008022,
-        "chg_pct": 0.0
+        "buy": 0.008019,
+        "transfer": 0.008019,
+        "sell": 0.008019,
+        "chg_pct": -0.037397157816000136
       }
     ]
   },
-  "curated_count": 0,
+  "curated_count": 11,
   "high_shocks": 0,
-  "archive_count": 562,
+  "archive_count": 581,
   "pdf": "briefing_latest.pdf",
-  "articles": []
+  "articles": [
+    {
+      "id": "77f3fb6a5dbad075",
+      "url": "https://www.businesstimes.com.sg/singapore/economy-policy/layoffs-and-severance-pay-what-know-ahead-2027",
+      "source_id": "bt_sg",
+      "source_name": "商业时报 BT Singapore",
+      "lang": "en",
+      "raw_title": "Layoffs and severance pay: What to know ahead of 2027",
+      "raw_summary": "Workers must stay relevant, maintain contacts within their sector: NTUC’s Patrick Tay and Marsh’s Ravi Nippani",
+      "image_url": "https://cassette.sphdigital.com.sg/image/businesstimes/e4c52504baef95861d98a3c906ee418846ab517bff78bc27ac14e2d9cebdf299?t=og&f=webp&w=240",
+      "published_at": "2026-12-11T02:38:58+00:00",
+      "fetched_at": "2026-12-11T03:11:09.653997+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "新加坡就业市场分析：裁员与新聘并存",
+      "summary": "新加坡就业市场出现裁员与新聘并存的现象，尽管第三季度就业人数有所增长，但裁员数量也在增加。",
+      "importance": 4,
+      "tags_json": "[\"NTUC\", \"Patrick Tay\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.4,
+      "policy_flag": true,
+      "entities_json": "[\"NTUC\", \"Patrick Tay\", \"Marsh's Ravi Nippani\"]",
+      "first_shown_date": null,
+      "body_text": "Workers must stay relevant, maintain contacts within their sector: NTUC’s Patrick Tay and Marsh’s Ravi Nippani\n\n[SINGAPORE] Almost everyone in a Singapore office today knows someone who was let go this year. Almost everyone also knows someone who just landed a new job.\n\nAnd that is what makes the year ahead so hard to read.\n\nThe official numbers show the same split. According to preliminary estimates from the Ministry of Manpower (MOM) , total employment grew by 27,700 in the third quarter, while retrenchments rose to 4,800.\n\nMOM’s full Q3 report is due around mid-December, and the final numbers may differ.\n\nIn a recent episode of The Business Times’ podcast Lens on Singapore, two people who have long been involved in the labour sector discussed this issue.\n\nPatrick Tay, assistant secretary-general of the National Trades Union Congress, deals with retrenchments on the ground. Ravi Nippani, workforce and rewards leader for Singapore at Marsh, advises employers on pay and workforce planning.\n\nAsia Pacific Sustainability Index 2026\n\nSustainability has reached Apac boardrooms but are board members sufficiently equipped? Find out more in our report.\n\nTay looks after workers in the electronics industry, and described a sector pulling in two directions, noting that demand tied to data centres and generative artificial intelligence has gone up “manyfold”. But manufacturing is a wide field, and firms who cannot ride that wave are still having to restructure their operations.\n\nSome of those plans to reorganise are already on his desk. He shared that he is handling “a couple of layoffs to be executed early next year, in manufacturing electronics”.\n\nNippani sees the same mix from the employer’s side. Companies finalising their 2027 manpower plans are potentially cutting, freezing and hiring, depending on the sector.\n\n“I don’t think it’ll be fair to say there’s one common theme,” he said.\n\nMOM’s second-quarter report shows fewer retrenched residents finding work within six months. The six-month re-entry rate fell from 60.7 per cent in the first quarter to 54.9 per cent in Q2.\n\nTay said this is likely to take time to ease, because the gap between the skills employers want and the skills workers have will keep adding to unemployment “for the next couple of years”.\n\nWhile many workers still believe the longer they stay, the safer they are, neither speaker agreed with this.\n\nAccording to Tay, layoffs now cut across the board. “No one is spared, from the first year to the 25th year.”\n\nNippani put it another way. The better question, in his opinion, is whether your skills fit where the company – and your job – is heading.\n\nHe noted that years of service count in only one place: the severance package. Someone with 20 years has built up more, and the payout usually shows it.\n\nTay described being on site at a recent retrenchment. “The people crying were not the people retrenched,” he said. They were the colleagues left behind who felt guilty.\n\nSome companies, he shared, tell the union six months or even a year ahead. Others tell workers the day before, leaving no time to negotiate or plan.\n\nNippani pointed out that employers worry about confidentiality and how the",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "NTUC 的 Patrick Tay 和 Marsh 的 Ravi Nippani 表示，员工必须保持相关性，维持与所在行业的联系。\n\n[新加坡] 今天，在新加坡办公室工作的几乎每个人都知道今年有人被裁员。几乎每个人也都认识刚刚找到新工作的某人。\n\n而这正是让未来一年难以预测的原因。\n\n官方数据显示，情况也是如此。根据人力部 (MOM) 的初步估计，第三季度总就业人数增加了 27,700 人，而裁员人数上升至 4,800 人。\n\nMOM 的完整第三季度报告预计将在 12 月中旬发布，最终数字可能会有所不同。\n\n在《商业时报》播客《新加坡视角》的最近一期节目中，两位长期从事劳动领域的人士讨论了这一问题。\n\n新加坡全国职工总会助理秘书长Patrick Tay负责处理裁员事宜。Marsh新加坡劳动力与奖励负责人Ravi Nippani则为雇主提供薪酬和劳动力规划建议。\n\n亚太可持续发展指数2026\n\n可持续发展已进入亚太地区的董事会，但董事会成员是否已经做好了充分准备？请参阅我们的报告以获取更多信息。\n\nTay负责电子行业的工人，他描述了一个处于两难境地的行业，指出数据中心和生成式人工智能的需求已经“大幅增加”。但制造业是一个广泛的领域，无法跟上这一波浪潮的公司仍然需要重组其运营。\n\n他提到，一些重组计划已经在他的案头。他分享说，“有几家制造电子产品的公司在明年年初将执行裁员计划。”\n\nNippani从雇主的角度也看到了同样的混合情况。正在制定2027年劳动力计划的公司可能会根据行业不同而削减、冻结或招聘员工。",
+      "tags": [
+        "NTUC",
+        "Patrick Tay"
+      ],
+      "entities": [
+        "NTUC",
+        "Patrick Tay",
+        "Marsh's Ravi Nippani"
+      ],
+      "detail_points": [
+        "新加坡就业市场呈现裁员与新聘并存态势，第三季度总就业增长相关,相关人，同时有相关,相关人被裁。",
+        "NTUC的Patrick Tay和Marsh的Ravi Nippani讨论了电子行业需求增长与制造业重组之间的矛盾。",
+        "MOM报告指出，居民在六个月内重新就业的比例从60.7%下降到54.9%，恢复就业难度增加。",
+        "未来就业市场不确定性加大，企业需灵活调整人力规划。"
+      ],
+      "direct_url": "https://www.businesstimes.com.sg/singapore/economy-policy/layoffs-and-severance-pay-what-know-ahead-2027",
+      "related_sources": [
+        {
+          "source_name": "商业时报 BT Singapore",
+          "url": "https://www.businesstimes.com.sg/singapore/economy-policy/layoffs-and-severance-pay-what-know-ahead-2027"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "77f3fb6a5dbad075"
+      ],
+      "local_image": "images/77f3fb6a5dbad075.webp"
+    },
+    {
+      "id": "9d2ad1c51431858f",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBEMEZOQkxiNWtDS1hNVGZ2R00xX2w1cE4zc3lLaTZXREY1NGt0TEVvdkZLMlNQMkdGeEFpSFBzVU1IdTNjZzRRRzloaEx6T3h0eWNua3RYSTJ3M0tpWmc?oc=5",
+      "source_id": "gnews_en_politics",
+      "source_name": "The Straits Times",
+      "lang": "en",
+      "raw_title": "Jensen Huang investigations ‘for America to decide’, ‘certainly not Singapore’: PM Wong",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-10T19:58:08+00:00",
+      "fetched_at": "2026-12-11T03:11:09.653997+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "politics",
+      "title": "黄循财：黄仁勋调查由美国决定",
+      "summary": "新加坡总理黄循财表示，黄仁勋的调查应由美国决定，新加坡不会介入。",
+      "importance": 4,
+      "tags_json": "[\"黄循财\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"黄循财\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "黄循财"
+      ],
+      "entities": [
+        "黄循财"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBEMEZOQkxiNWtDS1hNVGZ2R00xX2w1cE4zc3lLaTZXREY1NGt0TEVvdkZLMlNQMkdGeEFpSFBzVU1IdTNjZzRRRzloaEx6T3h0eWNua3RYSTJ3M0tpWmc?oc=5",
+      "related_sources": [
+        {
+          "source_name": "The Straits Times",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBEMEZOQkxiNWtDS1hNVGZ2R00xX2w1cE4zc3lLaTZXREY1NGt0TEVvdkZLMlNQMkdGeEFpSFBzVU1IdTNjZzRRRzloaEx6T3h0eWNua3RYSTJ3M0tpWmc?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "9d2ad1c51431858f"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "0eb8913b7784295d",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9HcjZ6YnFMYzZzbnA5Q2lFZUkwTEpBV2hUalBWSnFFSU9zalZuM1B1XzBwRGs5Uml5Qk5YNnNaYnF4ZEctdV93NFlCMlRsRmN2TldreWRRZHFDa1pKVXlSUW5JRDU?oc=5",
+      "source_id": "gnews_zh_finance",
+      "source_name": "财新",
+      "lang": "zh",
+      "raw_title": "樟宜机场170万个护照信息泄漏 新加坡民航局要求加强网络监管",
+      "raw_summary": "",
+      "image_url": "https://img.caixin.com/2026-12-11/179695369702127_560_373.jpg",
+      "published_at": "2026-12-11T01:42:00+00:00",
+      "fetched_at": "2026-12-11T03:11:09.653997+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "ecology",
+      "title": "樟宜机场170万个护照信息泄露，民航局要求加强网络监管",
+      "summary": "新加坡樟宜机场发生护照信息泄露事件，涉及170万份护照信息，民航局要求加强网络监管。",
+      "importance": 3,
+      "tags_json": "[\"新加坡民航局\"]",
+      "shock_level": "medium",
+      "sentiment": "negative",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"新加坡民航局\"]",
+      "first_shown_date": null,
+      "body_text": "【财新网】 航空系统再遇网络安全问题。当地时间12月10日，新加坡樟宜机场集团（下称“樟宜机场”）称正调查一起网络安全事件，该事件已导致与航班预订相关的个人数据泄漏，其中包括170万名乘客的护照信息。\n\n前述数据泄漏事件在12月6日被发现。樟宜机场称，该事件涉及（第三方）未经授权访问其一个基于云端的计算环境，但未影响任何关键机场系统。樟宜机场还强调，信用卡或银行账户信息没有泄漏。\n\n截至目前，樟宜机场已隔离受影响的系统，航班正常运营、飞行安全和乘客出行未受影响，事件原因仍在调查中。\n\n推荐进入 财新数据库 ，可随时查阅公司股价走势、结构人员变化等投资信息。",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "https://companies.caixin.com/2026-12-11/102514205.html",
+      "body_zh": "【财新网】 航空系统再遇网络安全问题。当地时间12月10日，新加坡樟宜机场集团（下称“樟宜机场”）称正调查一起网络安全事件，该事件已导致与航班预订相关的个人数据泄漏，其中包括170万名乘客的护照信息。\n\n前述数据泄漏事件在12月6日被发现。樟宜机场称，该事件涉及（第三方）未经授权访问其一个基于云端的计算环境，但未影响任何关键机场系统。樟宜机场还强调，信用卡或银行账户信息没有泄漏。\n\n截至目前，樟宜机场已隔离受影响的系统，航班正常运营、飞行安全和乘客出行未受影响，事件原因仍在调查中。\n\n推荐进入 财新数据库 ，可随时查阅公司股价走势、结构人员变化等投资信息。",
+      "tags": [
+        "新加坡民航局"
+      ],
+      "entities": [
+        "新加坡民航局"
+      ],
+      "detail_points": [
+        "新加坡樟宜机场发生网络安全事件，导致170万名乘客的护照信息泄露。",
+        "事件涉及第三方未经授权访问樟宜机场的云端计算环境，但未影响关键机场系统和信用卡信息。",
+        "樟宜机场已隔离受影响系统，航班运营和乘客出行未受影响，事件原因仍在调查中。",
+        "该事件凸显了航空系统网络安全问题，需加强网络监管。"
+      ],
+      "direct_url": "https://companies.caixin.com/2026-12-11/102514205.html",
+      "related_sources": [
+        {
+          "source_name": "财新",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9HcjZ6YnFMYzZzbnA5Q2lFZUkwTEpBV2hUalBWSnFFSU9zalZuM1B1XzBwRGs5Uml5Qk5YNnNaYnF4ZEctdV93NFlCMlRsRmN2TldreWRRZHFDa1pKVXlSUW5JRDU?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "0eb8913b7784295d"
+      ],
+      "local_image": "images/0eb8913b7784295d.jpg"
+    },
+    {
+      "id": "9aa24edf800a2c6a",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMFppb3JsOTk4TUxqSFU2VGNNRHdRSEhHalFNSndCd1ZUTVMyNkpYWXZHX0JzVlpPcVlYaEV3TXQtV1B3QVBzME5LZ1JubDlELTlvX0duN25OcVBZRWtYX0hwNjhMNnBQeFFjUEtUejlHcHRlVjNuS3ZQTF9Yak1rWDhLRDlyNDQtQlphTVY5UVhpMEZCbXJBWGoyQWJobWlv?oc=5",
+      "source_id": "gnews_en_policy",
+      "source_name": "The Business Times",
+      "lang": "en",
+      "raw_title": "Stocks to watch: SGX, Bumitama Agri, Del Monte Pacific",
+      "raw_summary": "",
+      "image_url": "https://www.bing.com/th?id=ONUT.x-1h2sTy7SlfNw26euZ55Q&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-11T00:22:00+00:00",
+      "fetched_at": "2026-12-11T03:11:09.653997+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "今日关注股票：新加坡交易所、邦美达农业、德尔蒙太平洋",
+      "summary": "今日关注新加坡交易所、邦美达农业和德尔蒙太平洋的股票动态。",
+      "importance": 4,
+      "tags_json": "[\"新加坡交易所\", \"邦美达农业\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": false,
+      "entities_json": "[\"新加坡交易所\", \"邦美达农业\", \"德尔蒙太平洋\"]",
+      "first_shown_date": null,
+      "body_text": "[SINGAPORE] The following companies saw new developments that may affect trading of their securities on Friday (Dec 11):\n\nSingapore Exchange : The regulator of the local bourse announced on Thursday that companies facing calls by shareholders to convene general meetings will be required to facilitate or go to court to stop them , under a rule change starting from Jan 11. The amendment comes more than two years after Singapore Exchange Regulation (SGX RegCo) opened a consultation on the issue in 2024. Shares of SGX ended at S$21.14, S$0.09 or 0.4 per cent higher before the announcement.\n\nBumitama Agri : The plantation company said on Thursday that the National Environment Agency is investigating it for possible haze-related offences. Bumitama said that it had received a letter from the government agency on Tuesday that it was investigating the company for three potential offences under the transboundary haze law. Shares of Bumitama fell 0.8 per cent or S$0.01 to close at S$1.18 on Thursday.\n\nDel Monte Pacific : The F&B company reported on Thursday a net profit of US$18.1 million for the second quarter of its 2027 financial year ended Oct 31, a 7.6 per cent increase from US$16.8 million in the same period a year earlier. This was driven by stronger sales, better gross margin, improved operating income and decreasing financial costs. Shares of Del Monte Pacific fell 4.4 per cent or S$0.002 to close at S$0.043 before the results were released.\n\n‘Young people have no money to spend any more’: China is having a good year. Many Chinese are not\n\nIndonesia’s tycoons lose US$128 billion as market rout slashes fortunes\n\nSingaporean nominee director of firm linked to Chinese CEO in US Nvidia chips case plans to resign\n\nSea to build S$1.2 billion AI data centre on Jurong Island",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "https://www.businesstimes.com.sg/companies-markets/stocks-watch-sgx-bumitama-agri-del-monte-pacific",
+      "body_zh": "[新加坡] 以下公司在周五（12月11日）可能出现新的发展，可能会影响其证券的交易：\n\n新加坡交易所：当地证券监管机构周四宣布，将要求面临股东要求召开股东大会的公司采取措施或通过法律手段阻止，从1月11日起生效。这一修改是在新加坡交易所监管公司（SGX RegCo）在2024年启动咨询后两年多才作出的。在宣布这一消息之前，SGX的股价收于21.14新元，上涨0.09新元或0.4%。\n\n邦美达农业：这家种植公司周四表示，国家环境局正在调查其可能与烟霾相关的违法行为。邦美达表示，政府机构周二向其发出一封信，称正在调查该公司三项潜在的违法行为。在宣布这一消息之前，邦美达的股价周四下跌0.8%，或0.01新元，收于1.18新元。\n\n德尔蒙太平洋：食品和饮料公司周四报告称，截至10月31日的2027财年第二季度净利润为1810万美元，比去年同期的1680万美元增长了7.6%。这主要是由于销售额增长、毛利率改善、营业利润提高以及财务成本减少。在公布业绩之前，德尔蒙太平洋的股价下跌4.4%，或0.002新元，收于0.043新元。\n\n'年轻人已经没有钱花了'：中国今年表现不错。许多中国人没有钱花了\n\n印尼的亿万富翁损失了1280亿美元，因为股市暴跌削减了他们的财富\n\n与涉及中国CEO在美国英伟达芯片案件中的新加坡公司有关的名义董事计划辞职\n\nSea将在Jurong岛建造价值12亿新元的人工智能数据中心",
+      "tags": [
+        "新加坡交易所",
+        "邦美达农业"
+      ],
+      "entities": [
+        "新加坡交易所",
+        "邦美达农业",
+        "德尔蒙太平洋"
+      ],
+      "detail_points": [
+        "新加坡交易所宣布从2024年11月11日起，公司必须协助或通过法律手段阻止股东要求召开股东大会。",
+        "Bumitama Agri因可能违反跨边界烟霾法，正接受国家环境局调查。",
+        "Del Monte Pacific第二季度净利润同比增长7.6%，股价在公布财报前下跌。",
+        "今日关注的股票包括新加坡交易所、邦美达农业和德尔蒙太平洋。"
+      ],
+      "direct_url": "https://www.businesstimes.com.sg/companies-markets/stocks-watch-sgx-bumitama-agri-del-monte-pacific",
+      "related_sources": [
+        {
+          "source_name": "The Business Times",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMFppb3JsOTk4TUxqSFU2VGNNRHdRSEhHalFNSndCd1ZUTVMyNkpYWXZHX0JzVlpPcVlYaEV3TXQtV1B3QVBzME5LZ1JubDlELTlvX0duN25OcVBZRWtYX0hwNjhMNnBQeFFjUEtUejlHcHRlVjNuS3ZQTF9Yak1rWDhLRDlyNDQtQlphTVY5UVhpMEZCbXJBWGoyQWJobWlv?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "9aa24edf800a2c6a",
+        "d842719ebb269585"
+      ],
+      "local_image": "images/9aa24edf800a2c6a.jpg"
+    },
+    {
+      "id": "ad470e093002c5eb",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbmpGX1ltdEozZGsxUTFWNFc1VFBxRjJHblRjZTRFWEJGVHJWeTJhdUd4MG5pdmVFelpxd2RKd0VhblRhT3hWWDloWE5qMjNvT3hHN284VTZRTV91SjNzREtUZm9tZ0gzZUFKRjBTV0dTbXl3X3lhbWcwY3ZBWl9teWxwcW04ZUxaSWNZ?oc=5",
+      "source_id": "gnews_en_trade",
+      "source_name": "Tech in Asia",
+      "lang": "en",
+      "raw_title": "Taiwan’s ITRI, Singapore’s Nexstrom test 2D chipmaking",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-11T00:01:00+00:00",
+      "fetched_at": "2026-12-11T03:11:09.653997+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "台湾工研院与新加坡Nexstrom测试2D芯片制造",
+      "summary": "台湾工研院与新加坡Nexstrom合作测试2D芯片制造技术。",
+      "importance": 4,
+      "tags_json": "[\"台湾工研院\", \"新加坡Nexstrom\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": false,
+      "entities_json": "[\"台湾工研院\", \"新加坡Nexstrom\", \"2D芯片制造\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "台湾工研院",
+        "新加坡Nexstrom"
+      ],
+      "entities": [
+        "台湾工研院",
+        "新加坡Nexstrom",
+        "2D芯片制造"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbmpGX1ltdEozZGsxUTFWNFc1VFBxRjJHblRjZTRFWEJGVHJWeTJhdUd4MG5pdmVFelpxd2RKd0VhblRhT3hWWDloWE5qMjNvT3hHN284VTZRTV91SjNzREtUZm9tZ0gzZUFKRjBTV0dTbXl3X3lhbWcwY3ZBWl9teWxwcW04ZUxaSWNZ?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Tech in Asia",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbmpGX1ltdEozZGsxUTFWNFc1VFBxRjJHblRjZTRFWEJGVHJWeTJhdUd4MG5pdmVFelpxd2RKd0VhblRhT3hWWDloWE5qMjNvT3hHN284VTZRTV91SjNzREtUZm9tZ0gzZUFKRjBTV0dTbXl3X3lhbWcwY3ZBWl9teWxwcW04ZUxaSWNZ?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "ad470e093002c5eb"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "e5a11a08cd97cf65",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRFZTY0VaWUtXUWpUcHJFaHJtQjR1SmxmZDlOUTRpb1ZYeFgtcVp5elE4b3pxUmhCdTBGa2tLUG9Gb25QUkFhcEdmc29fN212OE02VDY3M2NvMkEtcGE4VmtNZHpVLWJTbUxSTjR0ZDNBeG1CNkVpTnF2dl9GcENOdFVIMVA3SUdnUlFSZl9tOXhsVWV5NS1VR3p6c2pHT1U?oc=5",
+      "source_id": "gnews_en_credit",
+      "source_name": "Insurance Asia",
+      "lang": "en",
+      "raw_title": "FWD Private expands Singapore wealth insurance operations",
+      "raw_summary": "",
+      "image_url": "https://www.bing.com/th?id=ONUT.znGJLgkQuh0N9twnlMKM6g&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-10T22:15:00+00:00",
+      "fetched_at": "2026-12-11T03:11:09.653997+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "富德私人保险扩大新加坡财富保险业务",
+      "summary": "富德私人保险在新加坡扩展财富保险业务。",
+      "importance": 4,
+      "tags_json": "[\"富德私人保险\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": false,
+      "entities_json": "[\"富德私人保险\"]",
+      "first_shown_date": null,
+      "body_text": "The insurer plans to broaden its wealth transfer products in 2027.\n\nFWD Private is expanding its high-net-worth (HNW) operations in Singapore in response to rising demand for wealth planning, protection, and succession services in the city-state.\n\nThe move follows rapid growth in Singapore's wealth management sector.\n\nAccording to the Monetary Authority of Singapore, more than 2,000 single-family offices had received tax incentives by the end of 2025, managing assets primarily for families from the Asia-Pacific region, as well as Europe and the Americas. Singapore serves as one of three jurisdictions where FWD Group manages HNW clients, alongside Hong Kong SAR and Bermuda.\n\nFor 2027, FWD Private plans to build stronger partnerships with international brokers and independent financial advisers in Singapore.\n\nThe insurer will also expand its wealth transfer products and refine customer service for clients with complex financial needs.\n\nSince opening in May 2024, the Singapore branch has supported its distribution partners with specialist underwriting, digital applications, and bilingual assistance.\n\nAdrian Vincent, chief executive officer of FWD Life Insurance Company (Bermuda) Limited Singapore Branch, said that as client assets increasingly span different businesses and markets, families require tailored succession and legacy planning.\n\nHe noted that the company aims to bring the technical expertise demonstrated by its Bermuda operations closer to families and advisers in Singapore.\n\nThe announcement follows a recent world record set by FWD Private's Bermuda business, which issued a life insurance policy valued at $318m—the highest-value single life insurance policy on record.\n\nA lot of the companies we partner with started as readers. They'd been following our coverage for a while, saw their own customers and competitors in it, and eventually asked the obvious question: could we do something with you? The answer is usually yes. The shape of it depends on what you're trying to do.\n\nThe options are broader than most people assume — thought leadership articles, sponsored content, industry summits across Southeast Asia, regional awards programmes, podcasts, and media placements in print and digital. Some partners use one channel; most use a mix. We figure out the right combination by starting with your brief, not with our rate card.\n\nSo if the question has been on your mind, here's the easy way to ask it.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "https://sbr.com.sg/insurance/news/fwd-private-expands-singapore-wealth-insurance-operations",
+      "body_zh": "富德私人保险计划在2027年扩大其财富转移产品业务。\n\n富德私人正在扩大其在新加坡的高净值（HNW）业务，以应对该城市对财富规划、保护和传承服务需求的上升。\n\n这一举措紧随新加坡财富管理行业的快速增长。\n\n根据新加坡金融管理局的数据，截至2025年底，已有超过2000家单一家族办公室获得了税收优惠，管理的资产主要来自亚太地区、欧洲和美洲的家庭。新加坡是富德集团管理HNW客户业务的三个司法管辖区之一，另外两个是香港特别行政区和百慕大。\n\n对于2027年，富德私人计划与新加坡的国际经纪人和独立财务顾问建立更紧密的合作关系。\n\n保险公司还将扩大其财富转移产品，并为有复杂财务需求的客户提供更精细的服务。\n\n自2024年5月开业以来，新加坡分公司通过提供专业承保、数字化申请和双语支持，支持其分销合作伙伴。\n\nFWD Life Insurance Company (Bermuda) Limited 新加坡分公司的首席执行官阿德里安·维尼森表示，随着客户资产跨越不同的业务和市场，家庭需要定制化的继任和遗产规划。\n\n他指出，公司旨在将其百慕大运营中展示的技术专长更接近新加坡的家庭和顾问。\n\n这一宣布紧随FWD Private百慕大业务最近创下的世界纪录之后，该公司签发了一项价值3.18亿美元的人寿保险单，这是有记录以来最高价值的单一个人寿保险单。\n\n我们很多合作伙伴最初都是我们的读者。他们已经跟随我们的报道一段时间，看到了自己的客户和竞争对手，最终提出了一个自然而然的问题：我们能否与你们合作？答案通常是肯定的，具体形式取决于你们想要实现的目标。\n\n合作选项比大多数人想象的要广泛得多——思想领导力文章、赞助内容、东南亚地区行业峰会、区域奖项计划、播客以及印刷和数字媒体的置入。有些合作伙伴使用一种渠道；大多数合作伙伴使用多种渠道。我们通过从您的需求陈述开始，而不是从我们的报价单开始，来确定合适的组合。",
+      "tags": [
+        "富德私人保险"
+      ],
+      "entities": [
+        "富德私人保险"
+      ],
+      "detail_points": [
+        "富德私人保险计划在2027年扩大新加坡财富转移产品，响应财富规划、保护和传承服务需求增长。",
+        "新加坡财富管理市场快速增长，超过2000家单一家族办公室获得税收优惠，管理来自亚太、欧洲和美洲的家庭资产。",
+        "FWD Private将与新加坡国际经纪人和独立财务顾问建立更紧密的合作关系，并扩大财富转移产品和服务。",
+        "富德私人保险的业务扩展反映了客户资产跨不同市场的需求增加，需要定制的传承和遗产规划。"
+      ],
+      "direct_url": "https://sbr.com.sg/insurance/news/fwd-private-expands-singapore-wealth-insurance-operations",
+      "related_sources": [
+        {
+          "source_name": "Insurance Asia",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRFZTY0VaWUtXUWpUcHJFaHJtQjR1SmxmZDlOUTRpb1ZYeFgtcVp5elE4b3pxUmhCdTBGa2tLUG9Gb25QUkFhcEdmc29fN212OE02VDY3M2NvMkEtcGE4VmtNZHpVLWJTbUxSTjR0ZDNBeG1CNkVpTnF2dl9GcENOdFVIMVA3SUdnUlFSZl9tOXhsVWV5NS1VR3p6c2pHT1U?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "e5a11a08cd97cf65"
+      ],
+      "local_image": "images/e5a11a08cd97cf65.jpg"
+    },
+    {
+      "id": "6880d77bf98f7ce1",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdlNwS1ZuTmRhakNZc0JrdXBGUmZONk92NXVNcFFGdlc2cGNpVzRaS2RfMDhoZnZhSXhocG43TGd2b0ozY25rRFpMNDlUcHB5eGlJVEhmWTFQcWdjTzFxQVowWFVFMzdRdXVaN2JiN0xqUGt1Q1BZaWVPTlhnVFFfY01XRWE2czRDVVIxWm03WC1MbExSS2sxd3J0V3dVdHc3Mk51WVhyVlAzdw?oc=5",
+      "source_id": "gnews_en_policy",
+      "source_name": "Singapore Business Review",
+      "lang": "en",
+      "raw_title": "SGX RegCo mandates issuer support for shareholder-requested meetings",
+      "raw_summary": "",
+      "image_url": "https://sbr.com.sg/s3/files/styles/opengraph/public/2026-12/shutterstock_2560785943-2-1.jpg?h=e7c7f7c9&itok=bpAyBXdQ",
+      "published_at": "2026-12-11T01:41:29+00:00",
+      "fetched_at": "2026-12-11T03:11:09.653997+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "politics",
+      "title": "SGX要求发行人支持股东请求的会议",
+      "summary": "SGX监管公司要求发行人支持股东请求召开的会议。",
+      "importance": 3,
+      "tags_json": "[\"SGX\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.5,
+      "policy_flag": true,
+      "entities_json": "[\"SGX\"]",
+      "first_shown_date": null,
+      "body_text": "Assistance may include publishing notices and securing board attendance.\n\nSingapore Exchange Regulation (SGX RegCo) will require listed issuers to support shareholders who have called for a general meeting and formally requested assistance, effective 11 January 2027.\n\nAssistance may include publishing announcements on SGXNet, collating proxy forms, and securing the board’s attendance at the shareholder-requested meeting under the amended rules.\n\nMeanwhile, issuers that dispute the validity of a shareholder’s request for a meeting must apply to court for a ruling.\n\n“Facilitating the exercise of shareholder rights can elevate market discipline and strengthen investor protection,” said Tan Boon Gin, CEO of SGX RegCo.\n\n“We hope boards and management see these rule amendments as a catalyst to engage minority shareholders and take into account the interests of all shareholders,” Tan added.\n\nSGX RegCo said the rule amendments follow strong support from respondents to its public consultation on facilitating shareholder-requested meetings.\n\nThe changes are also in line with recommendations from the Equities Market Review Group to strengthen investor confidence.\n\nA lot of the companies we partner with started as readers. They'd been following our coverage for a while, saw their own customers and competitors in it, and eventually asked the obvious question: could we do something with you? The answer is usually yes. The shape of it depends on what you're trying to do.\n\nThe options are broader than most people assume — thought leadership articles, sponsored content, industry summits across Southeast Asia, regional awards programmes, podcasts, and media placements in print and digital. Some partners use one channel; most use a mix. We figure out the right combination by starting with your brief, not with our rate card.\n\nSo if the question has been on your mind, here's the easy way to ask it.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "https://sbr.com.sg/markets-investing/news/sgx-regco-mandates-issuer-support-shareholder-requested-meetings",
+      "body_zh": "",
+      "tags": [
+        "SGX"
+      ],
+      "entities": [
+        "SGX"
+      ],
+      "detail_points": [
+        "新加坡交易所要求上市公司支持股东请求的会议，包括发布通知、收集代理投票表和确保董事会出席。",
+        "股东请求召开会议的有效性有争议时，发行人需向法院申请裁决。",
+        "此举旨在提升市场纪律并加强投资者保护，反映了对投资者信心的加强。",
+        "规则变更得到了公众咨询的广泛支持，并符合股票市场审查小组的建议。"
+      ],
+      "direct_url": "https://sbr.com.sg/markets-investing/news/sgx-regco-mandates-issuer-support-shareholder-requested-meetings",
+      "related_sources": [
+        {
+          "source_name": "Singapore Business Review",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdlNwS1ZuTmRhakNZc0JrdXBGUmZONk92NXVNcFFGdlc2cGNpVzRaS2RfMDhoZnZhSXhocG43TGd2b0ozY25rRFpMNDlUcHB5eGlJVEhmWTFQcWdjTzFxQVowWFVFMzdRdXVaN2JiN0xqUGt1Q1BZaWVPTlhnVFFfY01XRWE2czRDVVIxWm03WC1MbExSS2sxd3J0V3dVdHc3Mk51WVhyVlAzdw?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "6880d77bf98f7ce1"
+      ],
+      "local_image": "images/6880d77bf98f7ce1.jpg"
+    },
+    {
+      "id": "19e3deb5cb64a29a",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNY2FnbkdxM3lEUzFxTFBJNi1QZmFyaU1KanJ4eTJ4NXFvZVhzVmpWTnB4d0tyVGMtYWhZR19Dd180c3M5Y0FBZTdvdERxSGc2MnRub1dpbHRobGx3cTgxdzIzVFRIcTR2QnJxbEdUdmJlcklnVHExS0ZlaXo2VmFER0dZWlE1Umk5NE11dWdJTHNwdDhVc1pZbHJXQXZ2MzYyV1NHRlpYcVY0MmY4dzg2NExkMA?oc=5",
+      "source_id": "gnews_en_credit",
+      "source_name": "FF News",
+      "lang": "en",
+      "raw_title": "Singapore Bank Rankings 2026: How Gen Z and Baby Boomers Differ in Brand Loyalty",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-11T01:30:22+00:00",
+      "fetched_at": "2026-12-11T03:11:09.653997+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "新加坡银行2026排名：Z世代与婴儿潮一代品牌忠诚度差异",
+      "summary": "新加坡银行2026排名报告分析Z世代与婴儿潮一代品牌忠诚度差异",
+      "importance": 3,
+      "tags_json": "[\"新加坡银行\", \"Z世代\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.5,
+      "policy_flag": true,
+      "entities_json": "[\"新加坡银行\", \"Z世代\", \"婴儿潮一代\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "新加坡银行",
+        "Z世代"
+      ],
+      "entities": [
+        "新加坡银行",
+        "Z世代",
+        "婴儿潮一代"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNY2FnbkdxM3lEUzFxTFBJNi1QZmFyaU1KanJ4eTJ4NXFvZVhzVmpWTnB4d0tyVGMtYWhZR19Dd180c3M5Y0FBZTdvdERxSGc2MnRub1dpbHRobGx3cTgxdzIzVFRIcTR2QnJxbEdUdmJlcklnVHExS0ZlaXo2VmFER0dZWlE1Umk5NE11dWdJTHNwdDhVc1pZbHJXQXZ2MzYyV1NHRlpYcVY0MmY4dzg2NExkMA?oc=5",
+      "related_sources": [
+        {
+          "source_name": "FF News",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNY2FnbkdxM3lEUzFxTFBJNi1QZmFyaU1KanJ4eTJ4NXFvZVhzVmpWTnB4d0tyVGMtYWhZR19Dd180c3M5Y0FBZTdvdERxSGc2MnRub1dpbHRobGx3cTgxdzIzVFRIcTR2QnJxbEdUdmJlcklnVHExS0ZlaXo2VmFER0dZWlE1Umk5NE11dWdJTHNwdDhVc1pZbHJXQXZ2MzYyV1NHRlpYcVY0MmY4dzg2NExkMA?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "19e3deb5cb64a29a"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "0e050125a3ba4935",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5xaDZRUU4zWUdlM3NFU2F1R1I2NFUzbnFVRVR5aV9sZkdjQnhwdEhPNDMtNTE2SHhSSjV5bUJ0aXozdkVXSnQzVXhHT0IyYnh4dEQxNjFIT2Z3V28xQ3B6VTFGSUpMYjVHZHdmWUxVMnZueTdO?oc=5",
+      "source_id": "gnews_zh_finance",
+      "source_name": "联合早报",
+      "lang": "zh",
+      "raw_title": "新加坡股市星期五开盘下挫1.53%",
+      "raw_summary": "",
+      "image_url": "https://www.bing.com/th?id=ONUT._r3LDaJPsIiZM47Eu2bxsw&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-11T01:23:58+00:00",
+      "fetched_at": "2026-12-11T03:11:09.653997+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "新加坡股市周五开盘下挫1.53%",
+      "summary": "新加坡股市周五开盘下跌1.53%",
+      "importance": 3,
+      "tags_json": "[\"新加坡股市\"]",
+      "shock_level": "low",
+      "sentiment": "negative",
+      "sentiment_score": -0.2,
+      "policy_flag": true,
+      "entities_json": "[\"新加坡股市\"]",
+      "first_shown_date": null,
+      "body_text": "截至上午9时07分，海指下跌74.96点或1.53%，报4834.18点。全场交易量8270万股，交易额1亿9588万元。上升股43只，下跌股178只。\n\n涨幅最大的是胜科工业（Sembcorp Industries），上扬1.57%，报5.81元。其他上涨股是DFI零售集团（DFI Retail Group）、泰国酿酒（Thai Beverage）和香港置地（Hongkong Land），涨幅介于0.47%至1.45%。\n\n跌幅最大的是华侨银行（OCBC），下挫2.42%至25.42元；大华银行（UOB）也跌2.27%，报34.4元；星展集团跌1.73%至63.72元。新交所（SGX）也跌2.22%，报20.67元。",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "https://www.zaobao.com.sg/finance/singapore/story20261211-10138052",
+      "body_zh": "截至上午9时07分，海指下跌74.96点或1.53%，报4834.18点。全场交易量8270万股，交易额1亿9588万元。上升股43只，下跌股178只。\n\n涨幅最大的是胜科工业（Sembcorp Industries），上扬1.57%，报5.81元。其他上涨股是DFI零售集团（DFI Retail Group）、泰国酿酒（Thai Beverage）和香港置地（Hongkong Land），涨幅介于0.47%至1.45%。\n\n跌幅最大的是华侨银行（OCBC），下挫2.42%至25.42元；大华银行（UOB）也跌2.27%，报34.4元；星展集团跌1.73%至63.72元。新交所（SGX）也跌2.22%，报20.67元。",
+      "tags": [
+        "新加坡股市"
+      ],
+      "entities": [
+        "新加坡股市"
+      ],
+      "detail_points": [
+        "新加坡股市周五开盘下跌1.53%，海峡时报指数报4834.18点。",
+        "华侨银行领跌，下跌2.42%至25.42元；大华银行和星展集团分别下跌2.27%和1.73%。",
+        "涨幅最大的是胜科工业，上涨1.57%至5.81元；DFI零售集团、泰国酿酒和香港置地分别上涨0.47%至1.45%。",
+        "全天交易量为8270万股，交易额为1亿9588万元。"
+      ],
+      "direct_url": "https://www.zaobao.com.sg/finance/singapore/story20261211-10138052",
+      "related_sources": [
+        {
+          "source_name": "联合早报",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5xaDZRUU4zWUdlM3NFU2F1R1I2NFUzbnFVRVR5aV9sZkdjQnhwdEhPNDMtNTE2SHhSSjV5bUJ0aXozdkVXSnQzVXhHT0IyYnh4dEQxNjFIT2Z3V28xQ3B6VTFGSUpMYjVHZHdmWUxVMnZueTdO?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "0e050125a3ba4935"
+      ],
+      "local_image": "images/0e050125a3ba4935.jpg"
+    },
+    {
+      "id": "157590670d13c90c",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZkFIWUdta0plNThkTTVhTVBJWVhnaEszc0RLTHlPWEZFZ1pITXF4cEJPWFd5N0ZndWdWajVrRG5SMy15NFJiZTBTSDBJQjlTdU45TWFGSk51VlpleUtYeTRKdlB4a0RDeGIwbWpxMXN1N0VYWGhQbDZ0bURlTTZUaDlPandoRFpSZEFSRFRBbE0zOTF1WjdvZExRTWZMNVZfNW5TSDRGeVdMMkRtS01J?oc=5",
+      "source_id": "gnews_zh_finance",
+      "source_name": "Moomoo",
+      "lang": "zh",
+      "raw_title": "早间简报 | 美股因通胀高企大幅下挫；新加坡交易所收紧有关强制召开会议的规定",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-11T01:12:00+00:00",
+      "fetched_at": "2026-12-11T03:11:09.653997+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "新加坡交易所收紧会议规定",
+      "summary": "新加坡交易所加强会议规定，以提高透明度和合规性。",
+      "importance": 3,
+      "tags_json": "[\"MAS\", \"SGX\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"MAS\", \"SGX\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "MAS",
+        "SGX"
+      ],
+      "entities": [
+        "MAS",
+        "SGX"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZkFIWUdta0plNThkTTVhTVBJWVhnaEszc0RLTHlPWEZFZ1pITXF4cEJPWFd5N0ZndWdWajVrRG5SMy15NFJiZTBTSDBJQjlTdU45TWFGSk51VlpleUtYeTRKdlB4a0RDeGIwbWpxMXN1N0VYWGhQbDZ0bURlTTZUaDlPandoRFpSZEFSRFRBbE0zOTF1WjdvZExRTWZMNVZfNW5TSDRGeVdMMkRtS01J?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Moomoo",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZkFIWUdta0plNThkTTVhTVBJWVhnaEszc0RLTHlPWEZFZ1pITXF4cEJPWFd5N0ZndWdWajVrRG5SMy15NFJiZTBTSDBJQjlTdU45TWFGSk51VlpleUtYeTRKdlB4a0RDeGIwbWpxMXN1N0VYWGhQbDZ0bURlTTZUaDlPandoRFpSZEFSRFRBbE0zOTF1WjdvZExRTWZMNVZfNW5TSDRGeVdMMkRtS01J?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "157590670d13c90c"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "88e3185b37204fd1",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWDN3RjhnUGxWbjRVdW5wWDZxUlNZblBTdzdXYWVBekJBY0hXOTlkTnR3QVV4VDFuaWVrcldLWWFlV0JWV2p1dDBmTTdBQW1JTmFadTZYaGtyeXlPNnFNRERmYkVFa1A0elNaNmJGOURwRXdoZUp2U1BGR21YV0p4Mm52QUdObVVLTVBkeDBNemhmLWxkOGdQdE1rRWNYd010Zm5obWpQa0tXSUJKWFJIR2tfTQ?oc=5",
+      "source_id": "gnews_en_credit",
+      "source_name": "FF News",
+      "lang": "en",
+      "raw_title": "DBS and Digital Challengers Lead Singapore Bank Customer Satisfaction Rankings 2026",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-11T01:10:22+00:00",
+      "fetched_at": "2026-12-11T03:11:09.653997+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "星展银行及数字挑战者引领2026年新加坡银行客户满意度排名",
+      "summary": "星展银行及数字挑战者在2026年新加坡银行客户满意度排名中表现突出。",
+      "importance": 3,
+      "tags_json": "[\"DBS\", \"OCBC\"]",
+      "shock_level": "low",
+      "sentiment": "positive",
+      "sentiment_score": 0.5,
+      "policy_flag": false,
+      "entities_json": "[\"DBS\", \"OCBC\", \"UOB\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "DBS",
+        "OCBC"
+      ],
+      "entities": [
+        "DBS",
+        "OCBC",
+        "UOB"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWDN3RjhnUGxWbjRVdW5wWDZxUlNZblBTdzdXYWVBekJBY0hXOTlkTnR3QVV4VDFuaWVrcldLWWFlV0JWV2p1dDBmTTdBQW1JTmFadTZYaGtyeXlPNnFNRERmYkVFa1A0elNaNmJGOURwRXdoZUp2U1BGR21YV0p4Mm52QUdObVVLTVBkeDBNemhmLWxkOGdQdE1rRWNYd010Zm5obWpQa0tXSUJKWFJIR2tfTQ?oc=5",
+      "related_sources": [
+        {
+          "source_name": "FF News",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWDN3RjhnUGxWbjRVdW5wWDZxUlNZblBTdzdXYWVBekJBY0hXOTlkTnR3QVV4VDFuaWVrcldLWWFlV0JWV2p1dDBmTTdBQW1JTmFadTZYaGtyeXlPNnFNRERmYkVFa1A0elNaNmJGOURwRXdoZUp2U1BGR21YV0p4Mm52QUdObVVLTVBkeDBNemhmLWxkOGdQdE1rRWNYd010Zm5obWpQa0tXSUJKWFJIR2tfTQ?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "88e3185b37204fd1"
+      ],
+      "local_image": ""
+    }
+  ]
 }
