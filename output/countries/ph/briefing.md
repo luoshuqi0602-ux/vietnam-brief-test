@@ -1,104 +1,92 @@
-# 菲律宾国别动态每日简报 (2026-12-12)
-> 更新时间：2026-12-12 23:16 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 0 条）
-
-## 1. 政治：党政会议、政策、法治与治理（5 条）
-
-1. **杜特尔特在海牙拘留中心度过第二个圣诞节**
-   - 杜特尔特自2025年3月被捕以来一直在海牙拘留中心，将在拘留中度过第二个圣诞节。
-   - 来源：Facebook（12-12 08:41） | 情绪：中性 | 主体：杜特尔特 / 海牙拘留中心 | [原文](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZVJlSXl4WTNYR1JBYnYycFc0UE5wdHZGam11Zmdua1p5ZFUwVU92ZGxySEhNYVJJVnJPSHVFZW1OWmxiZ3NQeDlKMEpSRDY2N2g3MTk0WEZVMm9wLTlPQWN0SGZhbU1LbmlLWk9yM3N0ZFBQTUhzeVhuUmFlbFJSMDFKMlZJdjh0Vnh3NHdjUTNHcTBhUENtM3N6MzNqWEVMaW84eTRyeHpvSzVkOTIxTTBaT01kWTBBYzQzb3lVSGQxOTFzeXpMVnhIWHNWaHQtUk9Mc0NFVjdfRlZFVHc?oc=5)
-
-2. **莎拉·杜特尔特弹劾案宣判可能的场景**
-   - 关于副总统莎拉·杜特尔特的弹劾案宣判日，可能有哪些场景？
-   - 来源：Philstar.com（12-12 08:12） | 情绪：中性 | 主体：莎拉·杜特尔特 / 弹劾案 | [原文](https://news.google.com/rss/articles/CBMivwFBVV95cUxOdDV3Z1NXSWlvQTlpWHpkX2JpMkVyN2JUQmFTOFROSGkzc2xfN240cGF0d1dHWndVc09oVTJ5bWdPWmV2clhNRmpLN3JVQThLUk5DNlMxdkZRT3BycjdLMm5VdmloTjY5am5MeXFTbDhBRFE4Mkx4aXZxeFo1ckZMNnlPQ3F3M2dtTGFONWhKMUhvT0htUFNEQ1VCRWpwYmVFa3ZZZXFUQ1ktWFFKR081TmpfdHVfMm1adFNsMmJFc9IBxgFBVV95cUxQN1VmRUJpdmhFbnFDY2NVcml5dUQwRFp4MmNEOEpiSFgzc1FfbkVvMUxYVmhhMkdsdUd1VlBvR0VDV1dSNEZnU1k4cmhyaHB4MThPMF80QjVFYi1hRU0wNFFJQ1p2dllnbVVMY1c0RVcxUDNBYTZkcGtuRzRLaHRVRlUzZEM4Q3NFT0l3aDVqdm1NVGRmc3FBSTd2djhyUTNadkhmdXY5dEwzUUIybDBUdkhFdE1LOU5nNThKY1E5NGxTN3NDNWc?oc=5)
-
-3. **参议院通过2027年预算，将基本服务列为双院优先事项**
-   - 参议院通过2027年预算案，强调基本服务的优先地位。
-   - 来源：Philippine News Agency（12-12 06:57） | 情绪：中性 | 主体：参议院 / 2027年预算 / 基本服务 | [原文](https://news.google.com/rss/articles/CBMimgFBVV95cUxPbVJRUVkwV1FuS2tiLUJKOHdmQ0hXME5hTktLWGZFdVVzS3NPM011Uk4yY2pCbk1mYzQ2ZXpoUnJSTnJWSV9OaF9iX3ptcjdDTGRIN05hX3lRa3JUR2xqbEJUUlNYZTVCZUZfQ3ZEbEsxckdQbXVXOXV2MHA3VlVCNFo5bFdSTWtDSEhCZG9Bc2xTMUhBN1M3b1dn?oc=5)
-
-4. **菲律宾民众要求正义**
-   - 在危机中，菲律宾民众要求真正的正义。
-   - 来源：Fight Back! News（12-12 02:49） | 情绪：偏空 | 主体：Philippines | [原文](https://news.google.com/rss/articles/CBMilwFBVV95cUxPQzdSaXdaWnB1ZXVocUp1eWx2b01xQmZMN3pDdmZyYlcwZTdyYmRsOHBKQXMxcUJGeXBtb05mazdRVFpNb3BDdmZJWlp5SmlxVC12VjltRlNzSjFOZXczQk1uNjVtSWRzd3FlSzRjYnBHWDkzNG1uNXdJZU1SSVFZeFBnbG5iU1U4RzFnNnVfb19hc0ItR3Rv?oc=5)
-
-5. **Gardiola及其女儿因挪用公款和贪污被逮捕**
-   - 菲律宾最高法院命令逮捕Gardiola及其女儿，指控他们挪用公款和贪污。
-   - 来源：Facebook（12-12 01:38） | 情绪：偏空 | 主体：Gardiola / 菲律宾 / 最高法院 | [原文](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVFpvbEdFaG52S0hCallEWTBlX3gtZ212a3hPY0J3V01GRUxBb28zaGFJRDZPbnVTS2dmakFqSTU2YlJIWUdGWXEwSUVmNzl6RWFXMUhscDUyZWtWVDEtWktOWkZHN0phWkJHRk1hQXlQUDdSSl9IVHBNMFdTV0h5U1djZ0hVUDA2UHdXVTI4aTNsQkJJMHMtdkFxSzBNTXJPMEFhSlFCSEFMbnF6dklvVFRrTWlMdGFWTzdLeC1fTVZYZFFMdGliTk41RmxNM1R1clZ0S09fRjhXV0E?oc=5)
+# 菲律宾国别动态每日简报 (2026-12-13)
+> 更新时间：2026-12-13 03:37 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 20 条（高冲击候选 0 条）
 
 ## 2. 经济：发展、产业、财税、金融与贸易（16 条）
 
-1. **柴油和汽油价格预计下周下调**
-   - 预计下周柴油和汽油价格将下调，可能减轻车主负担。
-   - 来源：GMA News Money（12-12 15:44） | 情绪：偏多 | 主体：柴油 / 汽油 | [原文](https://www.gmanetwork.com/news/money/economy/1012423/over-p4-liter-diesel-p0-10-liter-gasoline-rollback-expected-next-week/story/)
+1. **菲律宾应对全球不确定性**
+   - 菲律宾面临全球不确定性，选择通过应对措施增强经济和机构能力。
+   - 来源：Inquirer Business（12-13 10:02） | 情绪：偏多 | 主体：菲律宾 | [原文](https://business.inquirer.net/626210/rising-to-the-challenge-forged-in-fire-building-a-stronger-philippines)
 
-2. **菲律宾央行与警方签署信息共享协议打击金融犯罪**
-   - 菲律宾央行与菲律宾国家警察反网络犯罪小组签署信息共享协议，以打击金融账户诈骗等犯罪。
-   - 来源：GMA News Money（12-12 13:48） | 情绪：偏多 | 主体：菲律宾央行 / 菲律宾国家警察反网络犯罪小组 / 金融账户诈骗 | [原文](https://www.gmanetwork.com/news/money/economy/1012414/bsp-pnp-anti-cybercrime-group-sign-info-sharing-pact-to-fight-financial-crimes/story/)
+2. **PEZA计划投资30亿比索发展5个生态区**
+   - 菲律宾经济区管理局计划投资约30亿比索，支持五个生态区的发展，以吸引更多投资。
+   - 来源：Philstar Business（12-13 00:00） | 情绪：偏多 | 主体：PEZA | [原文](https://www.philstar.com/business/2026/12/13/2576414/peza-plans-spend-p3-billion-develop-5-ecozones)
 
-3. **亚银投资新加坡公司Engtek扩大菲律宾业务**
-   - 亚银投资2700万美元帮助Engtek扩大菲律宾制造设施，增强东南亚数字基础设施供应链韧性。
-   - 来源：Inquirer Business（12-12 13:32） | 情绪：偏多 | 主体：ADB / Engtek / 菲律宾 | [原文](https://business.inquirer.net/626030/adb-invests-27m-in-singapore-based-engtek)
+3. **菲律宾企业加强与东盟的贸易联系**
+   - 菲律宾企业正转向东南亚以维持国际贸易增长，因能源成本上升、关税和全球贸易不确定性威胁盈利能力。
+   - 来源：Philstar Business（12-13 00:00） | 情绪：中性 | [原文](https://www.philstar.com/business/2026/12/13/2576415/philippines-firms-deepen-asean-trade-ties)
 
-4. **菲律宾准备采用全球债券定价标准**
-   - 菲律宾央行指示当地银行准备从1月4日起采用全球债券定价标准，以期纳入JP Morgan政府债券指数。
-   - 来源：Inquirer Business（12-12 10:30） | 情绪：偏多 | 主体：菲律宾央行 / JP Morgan政府债券指数 | [原文](https://business.inquirer.net/626035/all-set-for-ph-shift-to-global-bond-pricing-practice)
+4. **菲律宾央行要求银行采用国际债券定价规则**
+   - 菲律宾央行要求银行和其他金融机构为1月4日的国际债券定价标准做好准备，以促进外国参与国内债务市场。
+   - 来源：Philstar Business（12-13 00:00） | 情绪：偏多 | 主体：BSP | [原文](https://www.philstar.com/business/2026/12/13/2576416/bsp-orders-banks-adopt-global-bond-pricing-rules)
 
-5. **黑石以115亿比索收购Aboitiz InfraCapital 40%股权**
-   - Aboitiz Equity Ventures Inc.完成相关亿比索交易，将黑石全球基础设施合作伙伴的相关股权纳入Aboitiz InfraCapital Inc.
-   - 来源：Inquirer Business（12-12 10:22） | 情绪：偏多 | 主体：Aboitiz Equity Ventures Inc. / BlackRock / Aboitiz InfraCapital Inc. | [原文](https://business.inquirer.net/626037/blackrock-seals-p11-5-b-aboitiz-infracapital-buy-in-deal)
+5. **菲律宾财政部和JICA签署400亿比索贷款协议**
+   - 菲律宾财政部和日本国际协力机构签署了总额近390亿比索的贷款协议，以增强菲律宾经济的韧性并加强全民健康保险计划。
+   - 来源：Philstar Business（12-13 00:00） | 情绪：偏多 | 主体：DOF / JICA | [原文](https://www.philstar.com/business/2026/12/13/2576417/dof-jica-sign-p40-billion-loan-deals)
 
-6. **BCDA新任总裁将BCDA打造为工业化的引擎**
-   - BCDA新任总裁Ariel Nepomuceno正在制定计划，将BCDA转型为推动菲律宾工业化的中心力量。
-   - 来源：Inquirer Business（12-12 10:20） | 情绪：偏多 | 主体：BCDA / Ariel Nepomuceno | [原文](https://business.inquirer.net/626031/bcda-groomed-as-driver-of-industrialization)
+6. **菲律宾房地产开发商在亚洲获奖**
+   - 菲律宾房地产开发商在2026年PropertyGuru亚洲房地产奖中获得七个区域奖项，展示了菲律宾在房地产开发、建筑设计和社区建设方面的成就。
+   - 来源：GMA News Money（12-13 03:20） | 情绪：偏多 | 主体：菲律宾 / 房地产开发商 | [原文](https://www.gmanetwork.com/news/money/companies/1012456/ph-developers-win-7-reg-l-honors-at-2026-propertyguru-asia-property-awards/story/)
 
-7. **ACEN向Zambales能源项目投资70亿比索**
-   - ACEN Corp.向其全资子公司Giga Ace 8 Inc.投资约70亿比索，用于Zambales两个能源项目的部署。
-   - 来源：Inquirer Business（12-12 10:18） | 情绪：偏多 | 主体：ACEN Corp. / Giga Ace 8 Inc. | [原文](https://business.inquirer.net/626032/acen-pumps-p7b-into-zambales-energy-projects)
+7. **NTC测试移动速度，SM升级商场网络**
+   - NTC与SM合作，在SM Nuvali商场测试移动宽带速度，并展示最新的网络基础设施。
+   - 来源：Philstar Business（12-13 00:00） | 情绪：中性 | 主体：NTC / SM / Nuvali mall | [原文](https://www.philstar.com/business/2026/12/13/2576395/ntc-tests-mobile-speeds-sm-upgrades-mall-connectivity)
 
-8. **菲律宾住房贷款发放创纪录**
-   - 菲律宾Pag-Ibig基金在前11个月发放了近900亿比索的多用途贷款，创下历史新高。
-   - 来源：Inquirer Business（12-12 10:10） | 情绪：偏多 | 主体：Pag-Ibig Fund / Philippines | [原文](https://business.inquirer.net/626022/pag-ibig-multi-purpose-loan-releases-hit-record-high-of-nearly-p90b)
+8. **菲律宾预付款行业收入下降**
+   - 菲律宾预付款行业在前九个月的净收入下降了40.4%，至31.6亿比索。
+   - 来源：Philstar Business（12-13 00:00） | 情绪：偏空 | 主体：pre-need industry / Insurance Commissioner | [原文](https://www.philstar.com/business/2026/12/13/2576396/pre-need-industry-nets-p316-billion-9-months)
 
-9. **菲律宾外国直接投资下降**
-   - 菲律宾外国直接投资下降，具体细节与最新进展请查阅原文报道。
-   - 来源：Daily Guardian（12-12 03:32） | 情绪：偏空 | 主体：Philippines / Foreign Direct Investment | [原文](https://news.google.com/rss/articles/CBMioAFBVV95cUxPNm8tTkhrblVTcVVWM1Jtck81U2lZZ2pLRjVtbVRnRWxvX3RvR0lhWXN4eUhKSUdMbEZPNTdJQjRxNFNkc04yNUFnMkRaWU9zeHdMZE91TDR2bGtBSzRTakZrM1p3RFhheTBSSFJkTXNlQVV2US1PT29xcDJTT3B1TWh6RXpsTmpBUnY2ZXhITXRzMHZvX19qSkhRN2RFdHVn?oc=5)
+9. **德尔蒙特报告上半年强劲利润**
+   - 德尔蒙特太平洋有限公司报告称，截至10月的上半年净利润增长53.2%，至3420万美元。
+   - 来源：Philstar Business（12-13 00:00） | 情绪：偏多 | 主体：Del Monte Pacific Ltd. / DMPL | [原文](https://www.philstar.com/business/2026/12/13/2576404/del-monte-reports-strong-h1-profit)
 
-10. **菲律宾央行领导的小组表彰八项金融包容性倡议**
-   - 菲律宾央行领导的小组表彰了八项金融包容性倡议。
-   - 来源：Daily Guardian（12-12 03:32） | 情绪：偏多 | 主体：菲律宾央行 / 金融包容性倡议 | [原文](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbzBGWGs2eEZ3RUFqUHNBVkZ1a2docGZjaWNDUmRsdjMxY3JhRlpOSUg2VEpFck0yS0lfYXgtZDBqU0RycGxBbi1YQlM1ZFBha0hxRnJ1VGgycnZtcjAxRTQ0dDhXV3p4dzl1eURnb0h5WlJPQjhNYTgydURsRzBSSmZsS1ZzY3lWaWxBWjRXQ3dUckN3QTdqQ0NRTkRGcHVFTGdIY09wN1JNUUU?oc=5)
+10. **菲家庭面临圣诞消费压力**
+   - 通胀高企，家庭面临食品、交通和教育费用上涨的压力，圣诞消费可能影响家庭预算。
+   - 来源：Philstar Business（12-13 00:00） | 情绪：偏空 | [原文](https://www.philstar.com/business/2026/12/13/2576406/bethlehem-knew-hard-times-too)
 
-11. **Semirara Mining与政府对簿公堂**
-   - Semirara Mining and Power Corp (SMPC)已将政府告上法庭，要求法院阻止10个煤炭区块的开发和生产合同招标。
-   - 来源：Philstar Business（12-12 00:00） | 情绪：中性 | 主体：Semirara Mining and Power Corp (SMPC) / 政府 | [原文](https://www.philstar.com/business/2026/12/12/2576195/sanctity-contracts-works-both-ways)
+11. **Sun Life主导菲律宾寿险市场**
+   - Sun Life在菲律宾寿险市场占据主导地位，其子公司Sun Life Grepa增长迅速。
+   - 来源：Philstar Business（12-13 00:00） | 情绪：偏多 | [原文](https://www.philstar.com/business/2026/12/13/2576409/sun-life-dominates-life-insurance-market)
 
-12. **拟扩大存款保险覆盖范围**
-   - 菲律宾众议院议员提交法案，提议扩大存款保险覆盖范围，包括合作社和非银行金融机构的存款。
-   - 来源：Philstar Business（12-12 00:00） | 情绪：中性 | 主体：菲律宾众议院议员 / 菲律宾存款保险系统 | [原文](https://www.philstar.com/business/2026/12/12/2576196/bills-seek-wider-deposit-insurance-coverage)
+12. **菲律宾交通部启动无栏杆收费试点**
+   - 菲律宾交通部于去年12月11日启动为期六个月的无栏杆收费试点，计划在明年6月结束。
+   - 来源：Philstar Business（12-13 00:00） | 情绪：中性 | 主体：Department of Transportation (DOTr) / Bangkok Sentral ng Pilipinas | [原文](https://www.philstar.com/business/2026/12/13/2576410/knee-jerk-solution)
 
-13. **日本政府支持塔威塔威省金枪鱼和海胆养殖**
-   - 日本政府帮助塔威塔威省修复金枪鱼和海胆孵化场，预计会增加当地供应。
-   - 来源：Philstar Business（12-12 17:39） | 情绪：偏多 | 主体：日本政府 / 塔威塔威省 / 金枪鱼 | [原文](https://www.philstar.com/agriculture/2026/12/12/2576390/japan-helps-boost-finfish-abalone-production-tawi-tawi)
+13. **菲律宾数字金融未来展望**
+   - 菲律宾正在经历一场数字金融革命，支付供应商、收集客户款项和发放薪资等任务现在成为竞争力的关键。
+   - 来源：Philstar Business（12-13 00:00） | 情绪：中性 | 主体：Bangko Sentral ng Pilipinas / HSBC Philippines | [原文](https://www.philstar.com/business/2026/12/13/2576413/why-next-leap-treasury-story)
 
-14. **菲律宾柴油价格预计12月15日下调**
-   - Jetti石油公司总裁预计，菲律宾柴油价格下周可能下调3.30至3.50比索/升，汽油价格预计小幅上涨。
-   - 来源：Inquirer Business（12-12 13:48） | 情绪：中性 | 主体：Jetti Petroleum / diesel / gasoline | [原文](https://business.inquirer.net/626195/diesel-on-track-for-new-rollback-dec-15)
+14. **证券会推动资本市场改革**
+   - 菲律宾证券会呼吁加快资本市场改革，称目前资本市场对经济贡献不足。
+   - 来源：Philstar Business（12-13 00:00） | 情绪：中性 | 主体：Securities and Exchange Commission | [原文](https://www.philstar.com/business/2026/12/13/2576405/capital-market-not-doing-enough-economy)
 
-15. **DoubleDragon计划在日本开设新酒店**
-   - DoubleDragon Corp计划在日本开设482间客房的Hotel101-Niseko，预计未来表现良好。
-   - 来源：Philstar Business（12-12 00:00） | 情绪：偏多 | 主体：DoubleDragon Corp / Hotel101-Niseko | [原文](https://www.philstar.com/business/2026/12/12/2576198/doubledragon-eyes-strongoccupancyas-hotel101-opens-hokkaido)
+15. **AI能否降低菲律宾人的借贷成本**
+   - 对于需要补充库存或寻求额外营运资金的小商店主和市场摊贩来说，获得融资意味着保持业务运营和关闭业务之间的区别。
+   - 来源：Philstar Business（12-13 00:00） | 情绪：中性 | 主体：sari-sari store owner / market vendor | [原文](https://www.philstar.com/business/2026/12/13/2576411/can-ai-make-borrowing-cheaper-filipinos)
 
-16. **马尼拉储蓄银行推广大学生金融知识**
-   - 马尼拉储蓄银行在菲律宾大学推广金融教育活动，提高学生理财意识
-   - 来源：Daily Tribune（12-12 01:33） | 情绪：偏多 | 主体：Metrobank / PUP | [原文](https://news.google.com/rss/articles/CBMilAFBVV95cUxQSDJURkhvU0ZrYWxLaFZUTS1rRk85OGhWWFkwU2NWODJQaTB5Q2JyLVpMbHNMVi1sekpoeFc4RWtDbV9aT3dUVnoySTBrc2lzY19uaWN0ZkZsajdtLWktbmoycExuTWM5THVjNnVFNWFqdFcxaXBhUUxVdkZsWURUdzhsWHJIck5UeU51ZzhyT0JubXlm?oc=5)
+16. **菲律宾央行与菲律宾经济学会讨论AI**
+   - 菲律宾央行和菲律宾经济学会在巴古伊市举办了一场关于人工智能的知识分享活动，参与者包括学生、教育工作者、研究人员、政策制定者和行业代表。
+   - 来源：Philstar Business（12-13 00:00） | 情绪：中性 | 主体：Bangko Sentral ng Pilipinas / Philippine Economic Society | [原文](https://www.philstar.com/business/2026/12/13/2576412/bsp-economists-highlight-ai-baguio-dialogue)
 
-## 4. 社会：教育、医疗、民生与公共安全（3 条）
+## 3. 文化：文旅、文艺、非遗与体育（1 条）
 
-1. **菲律宾民众遭遇诈骗严重**
-   - 菲律宾84%的民众在过去一年中遭遇诈骗，总损失高达1218亿比索
-   - 来源：博度新闻（12-12 00:56） | 情绪：偏空 | 主体：菲律宾民众 | [原文](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5mUU85b0ZTXzN3UWRYRC1HYUVCOXhfZExIOVFuWDRVVTJfaF9RMTNuRHFLeXl4RUZJbXdselhkV2otbUo2a290R3FmN0w?oc=5)
+1. **日本文化影响菲律宾糖果市场**
+   - 菲律宾人对日本文化的喜爱推动了东京奶酪工厂的成功。
+   - 来源：Philstar Business（12-13 00:00） | 情绪：偏多 | [原文](https://www.philstar.com/business/2026/12/13/2576407/pinoys-love-japanese-culture-sweets-fuels-tokyo-milk-cheese-factorys-philippines-success)
 
-2. **菲律宾Unilab基金会与伊洛伊洛省合作提升社区医疗工作者能力**
-   - Unilab基金会与伊洛伊洛省政府合作，为43名社区医疗工作者举办能力提升培训，旨在推动全民健康覆盖。
-   - 来源：Inquirer Business（12-12 18:44） | 情绪：偏多 | 主体：Unilab Foundation / Iloilo province / Barangay Health Workers | [原文](https://business.inquirer.net/626201/investing-in-the-frontlines-unilab-foundation-iloilo-province-partner-to-elevate-barangay-health-workers)
+## 4. 社会：教育、医疗、民生与公共安全（1 条）
 
-3. **菲律宾贫困率可能因新基准线提高至25.8%**
-   - 菲律宾贫困率可能因采用新的基本需求基准线而提高至25.8%，这反映了与东南亚其他国家相似的生活标准。
-   - 来源：Inquirer Business（12-12 13:44） | 情绪：中性 | 主体：Philippine Institute for Development Studies / poverty rate | [原文](https://business.inquirer.net/626193/pids-poverty-rate-could-hit-25-8-under-higher-threshold)
+1. **Robinsons Land制定安全标准**
+   - Robinsons Land公司制定全面的安全标准，确保其物业的安全和健康环境。
+   - 来源：Inquirer Business（12-13 10:03） | 情绪：偏多 | 主体：Robinsons Land | [原文](https://business.inquirer.net/626214/robinsons-land-sets-blueprint-for-safer-properties)
+
+## 5. 生态：环保、污染治理与绿色发展（1 条）
+
+1. **ACEN追加投资菲律宾太阳能项目**
+   - ACEN公司追加7亿比索投资菲律宾Zambales的太阳能和储能项目。
+   - 来源：Philstar Business（12-13 00:00） | 情绪：偏多 | [原文](https://www.philstar.com/business/2026/12/13/2576408/acen-allots-additional-p7-billion-zambales-solar-venture)
+
+## 6. 对外外交：国际交往与双多边合作（1 条）
+
+1. **菲律宾领导推动东盟经济一体化**
+   - 尽管中东战争影响，菲律宾在东盟主席国期间仍推动了区域经济一体化目标。
+   - 来源：Inquirer Business（12-13 10:04） | 情绪：偏多 | 主体：菲律宾 / 东盟 | [原文](https://business.inquirer.net/626211/asean-community-finds-common-ground-under-ph-leadership)
