@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T11:12:41.543759+08:00",
+  "generated_at": "2026-12-12T23:20:32.453203+08:00",
   "country": {
     "code": "la",
     "flag": "🇱🇦",
@@ -30,7 +30,7 @@
       "id": "gnews_zh_finance",
       "name": "中文老挝政经快讯",
       "lang": "zh",
-      "count": 7,
+      "count": 9,
       "error": null
     },
     {
@@ -44,8 +44,8 @@
       "id": "bing_policy",
       "name": "外汇管制与财税政策（Bing）",
       "lang": "en",
-      "count": 8,
-      "error": null
+      "count": 0,
+      "error": "ParseError: not well-formed (invalid token): line 1, column 41"
     },
     {
       "id": "bing_macro",
@@ -65,49 +65,49 @@
       "id": "bing_trade",
       "name": "电力出口、铁路与外资（Bing）",
       "lang": "en",
-      "count": 11,
+      "count": 10,
       "error": null
     },
     {
       "id": "bing_credit",
       "name": "电力国企与银行信用（Bing）",
       "lang": "en",
-      "count": 11,
+      "count": 10,
       "error": null
     },
     {
       "id": "gnews_en_country_7dim",
       "name": "老挝外交防务与社会生态动态",
       "lang": "en",
-      "count": 13,
+      "count": 11,
       "error": null
     },
     {
       "id": "gnews_en_policy",
       "name": "老挝央行与主权债线索",
       "lang": "en",
-      "count": 2,
+      "count": 4,
       "error": null
     },
     {
       "id": "bing_official",
       "name": "老挝官方机构（BOL/财政部/LSX/EDL）",
       "lang": "en",
-      "count": 11,
+      "count": 9,
       "error": null
     },
     {
       "id": "gnews_en_local",
       "name": "老挝本土英文媒体聚合",
       "lang": "en",
-      "count": 4,
+      "count": 1,
       "error": null
     },
     {
       "id": "gnews_en_trade",
       "name": "老挝铁路、能源与矿产FDI",
       "lang": "en",
-      "count": 8,
+      "count": 9,
       "error": null
     }
   ],
@@ -159,11 +159,341 @@
       }
     ]
   },
-  "curated_count": 4,
-  "high_shocks": 0,
-  "archive_count": 220,
+  "curated_count": 14,
+  "high_shocks": 1,
+  "archive_count": 231,
   "pdf": "briefing_latest.pdf",
   "articles": [
+    {
+      "id": "d59cefd6c0daf6ce",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVERHalZPNGc1LWtwcTVvV3V6YmpXYi1MeHJBSEg4bGtHczR3XzR2MzNsSjIzYkRFVHZvNWxQUm9mWGpoVzF1NFZhRGVrWHpoRTRsNzZUckh5MU1pNjdDTU5aOGNpSklHR1ZtTVVUVzlaRnJISVZZWlVidVpSOU5YOWJZbnM?oc=5",
+      "source_id": "gnews_en_policy",
+      "source_name": "조선일보",
+      "lang": "en",
+      "raw_title": "Exclusive: China Opens Third Overseas Military Base in Laos",
+      "raw_summary": "",
+      "image_url": "https://www.bing.com/th?id=ONUT.pXNiY52pHUddAKmM-afJ-g&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-12T03:09:49+00:00",
+      "fetched_at": "2026-12-12T15:18:08.214772+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "military",
+      "title": "中国在老挝开设第三军事基地",
+      "summary": "中国在老挝开设第三个海外军事基地。",
+      "importance": 4,
+      "tags_json": "[\"中国\", \"老挝\"]",
+      "shock_level": "high",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"中国\", \"老挝\", \"军事基地\"]",
+      "first_shown_date": null,
+      "body_text": "In the early morning this past October, several dark green military trucks stood in a row on the tarmac at Ban Keun Airport in Vientiane Province, Laos. Heavy equipment resembling excavators was lined up in front of the heavily guarded main gate. This is the site where, on Sept. 29, the Chinese People’s Liberation Army (PLA) and the Lao military jointly opened the “China-Laos Joint Support Training Center” and the “China-Laos Friendship Aviation Academy.” Brian Hart, deputy director of the China Power Project at the U.S. Center for Strategic and International Studies (CSIS), views this as China’s first overseas facility focused on air power. According to photos taken by U.S. satellite company Planet Labs the day after the opening and reported by Reuters, eight K-8 (Chinese designation JL-8) twin-seat trainer and light attack aircraft were parked there—twice the number of K-8s estimated to be in the Lao Air Force’s fleet (about four), according to the UK’s International Institute for Strategic Studies (IISS).\n\nBan Keun is China’s third overseas military facility, following Djibouti (2017) and Cambodia’s Ream Naval Base (2025). The U.S.-China Economic and Security Review Commission (USCC) also designated this site as China’s “third overseas military base” in its annual report to Congress last month. The airstrip was once used as a covert operations base by the CIA during the Vietnam War, known as “Lima Site 44.” Reuters reported that helicopters from Air America, an airline operated by the CIA from 1968, transported Hmong troops from this location to other battlefields. Half a century after the U.S. used the airstrip to try to halt the communist takeover of Indochina, Chinese troops have now moved in. Laos describes the site as a pilot training center, but neighboring Vietnam and Thailand, which share borders with Laos, are scrutinizing China’s intentions.\n\nLocated about 50 kilometers north of the capital Vientiane—a 90-minute drive—the airport is surrounded by multiple layers of fencing, concertina wire, and CCTV cameras pointed at the runway. Some trucks carried equipment whose purpose was unclear. Inside hangars numbered 1 through 5, vehicles and equipment were stored, and some hangars were still under construction. Even on the 70th day after opening, the tarmac was dominated by military trucks.\n\nPlanet Labs photos from Sept. 30 showed more than 24 support vehicles. Satellite images obtained by CNN revealed a 2,000-meter runway and a tarmac capable of accommodating 22 aircraft. Until construction began late last year, the site was nothing but farmland and a dirt runway; in less than a year, it was transformed into a military airfield. The Associated Press, analyzing satellite images, reported that there is land available to extend the runway by more than 1,000 meters, which would allow bombers to operate from the site.\n\nChinese military aircraft analyst Andreas Rupprecht told the Hong Kong-based South China Morning Post (SCMP) that the presence of Chinese Air Force planes is “not a possibility but a certainty.” He cited the fact that Lao K-8s are usually painted in camouflage, while Chinese Air Force K-8s typically have lighter paint schemes",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "https://www.chosun.com/english/world-en/2026/12/12/5Z67FB7QMZFMPCPCU7EINL4BUY/",
+      "body_zh": "今年10月初的一个清晨，几辆深绿色的军用卡车停在了老挝万象省班凯恩机场的停机坪上。机场主入口前排列着一些看起来像挖掘机的重型设备，周围有严密的安保措施。9月29日，中国人民解放军（PLA）和老挝军队在此联合开启了“中老联合支援训练中心”和“中老友谊航空学院”。美国战略与国际研究中心（CSIS）的中国力量项目副主管布莱恩·哈特（Brian Hart）认为，这是中国首个专注于空中力量的海外设施。据美国卫星公司Planet Labs在开幕后的次日拍摄的照片并由路透社报道，该设施停放了8架K-8（中国代号为JL-8）双座教练机和轻型攻击机，数量是老挝空军机队估计数量（约4架）的两倍，根据英国国际战略研究所（IISS）的数据。\n\n班凯恩是继2017年吉布提和2025年柬埔寨的雷姆海军基地之后，中国在海外设立的第三个军事设施。美国-中国经济与安全审查委员会（USCC）在其上个月提交给国会的年度报告中也将此地列为中国的“第三个海外军事基地”。该机场曾是美国中央情报局（CIA）在越南战争期间的一个秘密行动基地，被称为“利马44号基地”。路透社报道，1968年，由CIA运营的Air America航空公司从这里运送了赫蒙族部队前往其他战场。在半个世纪前美国使用该机场试图阻止共产主义在印度支那的接管后，中国军队现在入驻了这里。老挝称该地为飞行员培训中心，但与老挝接壤的邻国越南和泰国正密切关注中国的意图。\n\n该机场位于万象以北约50公里处，驱车约90分钟即可到达。机场周围有多层铁丝网、防爆钢丝和指向跑道的闭路电视摄像头。一些卡车装载的设备用途不明。1号至5号机库内存放着车辆和设备，有些机库仍在建设中。即使在开幕后的第70天，停机坪上仍以军用卡车为主。\n\n9月30日，Planet Labs拍摄的照片显示了超过24辆支援车辆。CNN获得的卫星图像显示，该设施拥有2000米长的跑道和可容纳22架飞机的停机坪。直到去年年底开始施工前，这里还是一片农田和一条土跑道；不到一年时间，它就变成了一个军事机场。美联社分析卫星图像后报道，该地有扩展跑道超过1000米的土地，这将使轰炸机能够从这里起降。\n\n中国军事航空分析师安德烈亚斯·鲁普雷希特（Andreas Rupprecht）告诉香港南华早报（SCMP），中国空军飞机的存在“不是一种可能性，而是一种确定性”。他指出，老挝的K-8通常涂有迷彩，而中国空军的K-8通常涂有较浅的涂装方案。",
+      "tags": [
+        "中国",
+        "老挝"
+      ],
+      "entities": [
+        "中国",
+        "老挝",
+        "军事基地"
+      ],
+      "detail_points": [
+        "中国在老挝万象开设第三军事基地，名为“中国-老挝联合支援训练中心”和“中国-老挝友谊航空学院”，该基地位于原CIA秘密基地Lima Site 44。",
+        "基地包括8架K-8教练机和轻型攻击机，是中国首个专注于空中力量的海外设施。",
+        "该基地距离万象约90分钟车程，周围有多层防护设施，表明中国在此加强军事存在。",
+        "基地的设立引起周边国家如越南和泰国的关注，他们担心中国意图。"
+      ],
+      "direct_url": "https://www.chosun.com/english/world-en/2026/12/12/5Z67FB7QMZFMPCPCU7EINL4BUY/",
+      "related_sources": [
+        {
+          "source_name": "조선일보",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVERHalZPNGc1LWtwcTVvV3V6YmpXYi1MeHJBSEg4bGtHczR3XzR2MzNsSjIzYkRFVHZvNWxQUm9mWGpoVzF1NFZhRGVrWHpoRTRsNzZUckh5MU1pNjdDTU5aOGNpSklHR1ZtTVVUVzlaRnJISVZZWlVidVpSOU5YOWJZbnM?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "d59cefd6c0daf6ce"
+      ],
+      "local_image": "images/d59cefd6c0daf6ce.jpg"
+    },
+    {
+      "id": "e704e049606adb68",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMHlsSWdKSWpHWTVTQlFBV214X0pNaTRPeEhhRnJvX3lmOWZyZmZlS3JUbEhQR3NkRVNOUHdZbEFhTDk2NHk0cXdKY1hqM1FVSGFwUmZybk9YcUREai1zTjNrZmJZZ3lVVDM5QXo5X1FpQTgxX1ZJcDhZSnVDWXFqQUpJT3V2cnU1d080Y1FNcG03a0ZFRWJqNjR6MGEtNFdGQXJKaXh0YlFRLTh5?oc=5",
+      "source_id": "gnews_en_trade",
+      "source_name": "Vietnam.vn",
+      "lang": "en",
+      "raw_title": "Lao Cai International Border Gate Customs collected revenue exceeding the target set by the Ministry of Finance by 27%.",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-12T14:22:02+00:00",
+      "fetched_at": "2026-12-12T15:18:08.214772+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "老寨国际口岸海关收入超财政部目标27%",
+      "summary": "老寨国际口岸海关收入超出财政部设定的目标27%。",
+      "importance": 4,
+      "tags_json": "[\"老寨国际口岸\", \"财政部\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.6,
+      "policy_flag": true,
+      "entities_json": "[\"老寨国际口岸\", \"财政部\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "老寨国际口岸",
+        "财政部"
+      ],
+      "entities": [
+        "老寨国际口岸",
+        "财政部"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMHlsSWdKSWpHWTVTQlFBV214X0pNaTRPeEhhRnJvX3lmOWZyZmZlS3JUbEhQR3NkRVNOUHdZbEFhTDk2NHk0cXdKY1hqM1FVSGFwUmZybk9YcUREai1zTjNrZmJZZ3lVVDM5QXo5X1FpQTgxX1ZJcDhZSnVDWXFqQUpJT3V2cnU1d080Y1FNcG03a0ZFRWJqNjR6MGEtNFdGQXJKaXh0YlFRLTh5?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMHlsSWdKSWpHWTVTQlFBV214X0pNaTRPeEhhRnJvX3lmOWZyZmZlS3JUbEhQR3NkRVNOUHdZbEFhTDk2NHk0cXdKY1hqM1FVSGFwUmZybk9YcUREai1zTjNrZmJZZ3lVVDM5QXo5X1FpQTgxX1ZJcDhZSnVDWXFqQUpJT3V2cnU1d080Y1FNcG03a0ZFRWJqNjR6MGEtNFdGQXJKaXh0YlFRLTh5?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "e704e049606adb68"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "f6e9b48ab9cb2cba",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdE83eklLOTllb3hTYVJpSUhoX2JjRDRpRkZscUk2b2x6ekVLbm5PNVJfS053Yk85SmlUTTFEakdLWUNLOGFaNmc3aVFLUWhKcmRjYkFGcEtHTjVvdVJ3Rkh5dlhNVDI1YWdnNXZBamdtTU50Wk9FZFJlN2ZaTVFMTnJJOFkxTWJrU19ELVRkb1VER1VnZGpITjBLbW5qZkxxUFZVVVdxNnhTUWQ5bk5vZA?oc=5",
+      "source_id": "gnews_en_trade",
+      "source_name": "Vietnam.vn",
+      "lang": "en",
+      "raw_title": "Lao Cai: Efforts to overcome difficulties and accelerate progress on key national railway projects.",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-12T14:22:01+00:00",
+      "fetched_at": "2026-12-12T15:18:08.214772+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "老寨：克服困难加速推进国家重点铁路项目",
+      "summary": "老寨正努力克服困难，加速推进国家重点铁路项目。",
+      "importance": 4,
+      "tags_json": "[\"国家重点铁路项目\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.5,
+      "policy_flag": true,
+      "entities_json": "[\"国家重点铁路项目\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "国家重点铁路项目"
+      ],
+      "entities": [
+        "国家重点铁路项目"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdE83eklLOTllb3hTYVJpSUhoX2JjRDRpRkZscUk2b2x6ekVLbm5PNVJfS053Yk85SmlUTTFEakdLWUNLOGFaNmc3aVFLUWhKcmRjYkFGcEtHTjVvdVJ3Rkh5dlhNVDI1YWdnNXZBamdtTU50Wk9FZFJlN2ZaTVFMTnJJOFkxTWJrU19ELVRkb1VER1VnZGpITjBLbW5qZkxxUFZVVVdxNnhTUWQ5bk5vZA?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdE83eklLOTllb3hTYVJpSUhoX2JjRDRpRkZscUk2b2x6ekVLbm5PNVJfS053Yk85SmlUTTFEakdLWUNLOGFaNmc3aVFLUWhKcmRjYkFGcEtHTjVvdVJ3Rkh5dlhNVDI1YWdnNXZBamdtTU50Wk9FZFJlN2ZaTVFMTnJJOFkxTWJrU19ELVRkb1VER1VnZGpITjBLbW5qZkxxUFZVVVdxNnhTUWQ5bk5vZA?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "f6e9b48ab9cb2cba"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "e374db917d15796d",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1MV29aLWxQOXltVkpTeFpMZEhvTlhWUm8yTDRzU2diczJIM3gxQXpOaTZIU0J0OEM4T3BYUlNjZ1Nub0hLMDdGVFdTdUcyUmRoT1kxQXloQzB0VUFVMEwza3RseDRJYUdRa2t5NGdrU2gxdw?oc=5",
+      "source_id": "gnews_zh_finance",
+      "source_name": "中国新闻网",
+      "lang": "zh",
+      "raw_title": "老挝副总理高度评价云南与老挝北部合作成果 期待进一步深化合作",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-12T07:40:33+00:00",
+      "fetched_at": "2026-12-12T15:18:08.214772+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "diplomacy",
+      "title": "老挝副总理评价云南与老挝北部合作",
+      "summary": "老挝副总理高度评价云南与老挝北部的合作成果，并期待进一步深化合作。",
+      "importance": 4,
+      "tags_json": "[\"老挝副总理\", \"云南\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.7,
+      "policy_flag": true,
+      "entities_json": "[\"老挝副总理\", \"云南\", \"老挝北部\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "老挝副总理",
+        "云南"
+      ],
+      "entities": [
+        "老挝副总理",
+        "云南",
+        "老挝北部"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1MV29aLWxQOXltVkpTeFpMZEhvTlhWUm8yTDRzU2diczJIM3gxQXpOaTZIU0J0OEM4T3BYUlNjZ1Nub0hLMDdGVFdTdUcyUmRoT1kxQXloQzB0VUFVMEwza3RseDRJYUdRa2t5NGdrU2gxdw?oc=5",
+      "related_sources": [
+        {
+          "source_name": "中国新闻网",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1MV29aLWxQOXltVkpTeFpMZEhvTlhWUm8yTDRzU2diczJIM3gxQXpOaTZIU0J0OEM4T3BYUlNjZ1Nub0hLMDdGVFdTdUcyUmRoT1kxQXloQzB0VUFVMEwza3RseDRJYUdRa2t5NGdrU2gxdw?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "e374db917d15796d"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "84beb870649dd655",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTFBTVDAzdUpNUVFJR1dRdXVwdUh0MkxVOHU5ZnIyT2RkUHZETmRJZDgyVk5XMHZOc1UtX241ZlFFUHBIa3JIdzNlc181UVhTaElYeTJJM0pHWjlPTnVvd0E0cjRBNHMyWjEyS0lxT016TmVUZEFlSWJ6TkpKWkdEQm9nT2ZhSVdpR1d1NQ?oc=5",
+      "source_id": "gnews_en_policy",
+      "source_name": "Wisevoter",
+      "lang": "en",
+      "raw_title": "China and Laos Open Joint Air Training Center at Ban Keun Airport",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-12T03:33:00+00:00",
+      "fetched_at": "2026-12-12T15:18:08.214772+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "military",
+      "title": "中老共建航空训练中心",
+      "summary": "中国和老挝在班凯恩机场开设联合航空训练中心。",
+      "importance": 4,
+      "tags_json": "[\"班凯恩机场\", \"中国\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"班凯恩机场\", \"中国\", \"老挝\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "班凯恩机场",
+        "中国"
+      ],
+      "entities": [
+        "班凯恩机场",
+        "中国",
+        "老挝"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTFBTVDAzdUpNUVFJR1dRdXVwdUh0MkxVOHU5ZnIyT2RkUHZETmRJZDgyVk5XMHZOc1UtX241ZlFFUHBIa3JIdzNlc181UVhTaElYeTJJM0pHWjlPTnVvd0E0cjRBNHMyWjEyS0lxT016TmVUZEFlSWJ6TkpKWkdEQm9nT2ZhSVdpR1d1NQ?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Wisevoter",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTFBTVDAzdUpNUVFJR1dRdXVwdUh0MkxVOHU5ZnIyT2RkUHZETmRJZDgyVk5XMHZOc1UtX241ZlFFUHBIa3JIdzNlc181UVhTaElYeTJJM0pHWjlPTnVvd0E0cjRBNHMyWjEyS0lxT016TmVUZEFlSWJ6TkpKWkdEQm9nT2ZhSVdpR1d1NQ?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "84beb870649dd655"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "aa518b3e923432d0",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1MUWRMQXM3NWowSlU1SzFVNkpLLUpuQjYxSzVnQWpTR3BsM3NROVRrdzRpcmRjZXB2V25jMVVtQkg1QVdGdWhsaFR4UVBpM1NfTlRORQ?oc=5",
+      "source_id": "gnews_zh_finance",
+      "source_name": "见道网",
+      "lang": "zh",
+      "raw_title": "老中海关万象会晤，五项共识疏通跨境堵点",
+      "raw_summary": "",
+      "image_url": "https://www.bing.com/th?id=ONUT.LUfqy2nEHkfxy8tKf8LceA&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-12T02:54:00+00:00",
+      "fetched_at": "2026-12-12T15:18:08.214772+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "老中海关万象会晤",
+      "summary": "老中海关在万象举行会晤，达成五项共识以疏通跨境贸易堵点。",
+      "importance": 4,
+      "tags_json": "[\"老中海关\", \"万象\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.7,
+      "policy_flag": true,
+      "entities_json": "[\"老中海关\", \"万象\", \"跨境贸易\"]",
+      "first_shown_date": null,
+      "body_text": "当钢铁巨龙穿梭在崇山峻岭之间，中老铁路的脉搏正跳动得愈发强劲。面对跨越国境的滚滚车流与物流，一场关乎通关效率与区域繁荣的对话，正在两国海关之间悄然展开。\n\n2026年12月10日， 老挝财政部海关司与中国昆明海关在万象举行年度第六次会晤，就口岸通关、铁路旅客查验、智慧海关、边境执法等议题进行磋商，并签署合作备忘录。 会晤正值老中铁路客货运量攀升、磨丁-磨憨口岸压力凸显，双方在机制层面回应堵点，合作向制度化与技术化深化。\n\n老方由副司长普塔尼贡・肯纳翁率团，中方由关长石正进率团。普塔尼贡称，两国海关合作是落实全面战略合作伙伴关系的具体实践。\n\n双方就五项重点达成共识： 加快磨丁-磨憨口岸货物放行，保障季节性农产品通行；逐步实现铁路旅客一次查验；以电子数据互联提升智慧海关水平。同时加强信息交流，打击偷逃税、违禁品和毒品走私；共同管理澜沧江-湄公河水路运输。普塔尼贡还提出治理拥堵、开农产品绿色通道、提前申报等建议。关键词：老中铁路、互联互通\n\n双方签署合作备忘录，普塔尼贡称这将为后续落实打下基础，促进贸易、投资与互联互通增长。 观察人士认为，议题已涉及数据互联与制度对接，海关合作从保畅通转向提效率、强监管、促联通并重。（此文出自见道官网www.seetao.com未经允许不得转载否则必究，转载请注明见道网+原文链接）见道网互联互通栏目编辑/公紫薇",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "https://www.seetao.com/details/285617.html",
+      "body_zh": "当钢铁巨龙穿梭在崇山峻岭之间，中老铁路的脉搏正跳动得愈发强劲。面对跨越国境的滚滚车流与物流，一场关乎通关效率与区域繁荣的对话，正在两国海关之间悄然展开。\n\n2026年12月10日， 老挝财政部海关司与中国昆明海关在万象举行年度第六次会晤，就口岸通关、铁路旅客查验、智慧海关、边境执法等议题进行磋商，并签署合作备忘录。 会晤正值老中铁路客货运量攀升、磨丁-磨憨口岸压力凸显，双方在机制层面回应堵点，合作向制度化与技术化深化。\n\n老方由副司长普塔尼贡・肯纳翁率团，中方由关长石正进率团。普塔尼贡称，两国海关合作是落实全面战略合作伙伴关系的具体实践。\n\n双方就五项重点达成共识： 加快磨丁-磨憨口岸货物放行，保障季节性农产品通行；逐步实现铁路旅客一次查验；以电子数据互联提升智慧海关水平。同时加强信息交流，打击偷逃税、违禁品和毒品走私；共同管理澜沧江-湄公河水路运输。普塔尼贡还提出治理拥堵、开农产品绿色通道、提前申报等建议。关键词：老中铁路、互联互通\n\n双方签署合作备忘录，普塔尼贡称这将为后续落实打下基础，促进贸易、投资与互联互通增长。 观察人士认为，议题已涉及数据互联与制度对接，海关合作从保畅通转向提效率、强监管、促联通并重。（此文出自见道官网www.seetao.com未经允许不得转载否则必究，转载请注明见道网+原文链接）见道网互联互通栏目编辑/公紫薇",
+      "tags": [
+        "老中海关",
+        "万象"
+      ],
+      "entities": [
+        "老中海关",
+        "万象",
+        "跨境贸易"
+      ],
+      "detail_points": [
+        "2026年12月10日，老挝财政部海关司与中国昆明海关在万象举行年度第六次会晤。",
+        "双方就口岸通关、铁路旅客查验、智慧海关、边境执法等议题进行磋商，并签署合作备忘录。",
+        "会晤旨在提升通关效率，解决磨丁-磨憨口岸压力，促进区域繁荣。",
+        "双方同意加快货物放行、实现铁路旅客一次查验、提升智慧海关水平。"
+      ],
+      "direct_url": "https://www.seetao.com/details/285617.html",
+      "related_sources": [
+        {
+          "source_name": "见道网",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1MUWRMQXM3NWowSlU1SzFVNkpLLUpuQjYxSzVnQWpTR3BsM3NROVRrdzRpcmRjZXB2V25jMVVtQkg1QVdGdWhsaFR4UVBpM1NfTlRORQ?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "aa518b3e923432d0"
+      ],
+      "local_image": "images/aa518b3e923432d0.jpg"
+    },
     {
       "id": "c0078d075a1c21d1",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVTB4cHVRZFhUcjBmSEJPVmxtZDBRcmQ3c1B3V2g3cGVEWVhqaUxqRmo1aHc4OXlDRHEtdXdkQi0tazdwdllVZWNFbnNLWTB6NWFCVnU4R1RzQmlDLXFlX054UEY2Umd4UzM4N2U3Y2ZadkFXclVCaTJRQXNmYS12UFlLZkYyajFPaXprUnFSZ0RXRTJIdW5PVWx1elZSTVE?oc=5",
@@ -189,7 +519,7 @@
       "sentiment_score": 0.8,
       "policy_flag": true,
       "entities_json": "[\"老挝\", \"柬埔寨\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-12",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -218,6 +548,122 @@
       "local_image": ""
     },
     {
+      "id": "7a6619c9a4d6d1ba",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5QNHhCbi1hQVRadGhMVFBmWWp5YXZjdjVEUzF0NEYwNFJmMWQzUVF2ME9VbWxPclRJWnV1M28xb0tOS3ZzZ1BGMW1pcw?oc=5",
+      "source_id": "gnews_zh_finance",
+      "source_name": "东盟头条",
+      "lang": "zh",
+      "raw_title": "中国云南—老挝北部合作工作组第十六次会议在昆明举行",
+      "raw_summary": "",
+      "image_url": "https://www.bing.com/th?id=ONUT.LfvYbkjtcMbH8oaKuZqm4w&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-12T10:21:10+00:00",
+      "fetched_at": "2026-12-12T15:18:08.214772+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "中国云南—老挝北部合作工作组会议召开",
+      "summary": "中国云南与老挝北部合作工作组第十六次会议在昆明举行。",
+      "importance": 3,
+      "tags_json": "[\"中国云南\", \"老挝北部\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.4,
+      "policy_flag": true,
+      "entities_json": "[\"中国云南\", \"老挝北部\"]",
+      "first_shown_date": null,
+      "body_text": "老挝政府副总理、财政部部长兼老中合作委员会主席山迪帕·丰威汉，省委副书记、代省长刘奇凡出席会议并致辞，分别代表双方签署会议纪要。\n\n受省委书记莫高义委托，刘奇凡代表省委、省政府欢迎与会嘉宾。他说，今年6月，习近平总书记和通伦总书记在北京举行会谈并达成重要共识，为中老两国赓续传统友谊、深化务实合作指明了前进方向。中国云南—老挝北部合作工作组机制启动22年以来，有力促进了双方“硬联通”、“软联通”、“心联通”。我们将以此次会议为契机，与老方进一步深化平台联动、供需对接、人文交融、区域治理，在共织经贸网、共建产业链、共架连心桥、共筑大安全上不断取得新进展，推动双方合作走深走实，为构建新时代全天候中老命运共同体作出更大贡献。\n\n山迪帕·丰威汉表示，老挝与中国山水相连、人文相亲。云南是两国交流合作的前沿门户，在推进老中命运共同体建设上发挥着重要作用。多年实践证明，老挝北部—中国云南合作工作组机制运转高效，树立了以地方合作成果辐射带动老挝全域发展的典范。老方愿同云南一道，在两党两国最高领导人战略引领下，继续发挥现有合作机制作用，以老中铁路沿线综合开发为牵引，全面提升互联互通水平，密切各层级人员往来，深化贸易、投资、农业、金融、教育、医疗等传统领域合作，积极拓展科技创新、数字经济、绿色发展等新兴领域合作，持续增进两国人民福祉。\n\n会议期间，刘奇凡与山迪帕·丰威汉一行举行会见，并共同参观滇老合作成效纪实展。\n\n老中合作委员会常务副主席山丹·赛雅颂、老挝北部各省有关领导、政府部门嘉宾，云南省刘勇、姜山和省级有关部门单位、部分州市负责同志，中老企业代表参加上述活动。",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "https://www.sohu.com/a/1113624106_121106902",
+      "body_zh": "老挝政府副总理、财政部部长兼老中合作委员会主席山迪帕·丰威汉，省委副书记、代省长刘奇凡出席会议并致辞，分别代表双方签署会议纪要。\n\n受省委书记莫高义委托，刘奇凡代表省委、省政府欢迎与会嘉宾。他说，今年6月，习近平总书记和通伦总书记在北京举行会谈并达成重要共识，为中老两国赓续传统友谊、深化务实合作指明了前进方向。中国云南—老挝北部合作工作组机制启动22年以来，有力促进了双方“硬联通”、“软联通”、“心联通”。我们将以此次会议为契机，与老方进一步深化平台联动、供需对接、人文交融、区域治理，在共织经贸网、共建产业链、共架连心桥、共筑大安全上不断取得新进展，推动双方合作走深走实，为构建新时代全天候中老命运共同体作出更大贡献。\n\n山迪帕·丰威汉表示，老挝与中国山水相连、人文相亲。云南是两国交流合作的前沿门户，在推进老中命运共同体建设上发挥着重要作用。多年实践证明，老挝北部—中国云南合作工作组机制运转高效，树立了以地方合作成果辐射带动老挝全域发展的典范。老方愿同云南一道，在两党两国最高领导人战略引领下，继续发挥现有合作机制作用，以老中铁路沿线综合开发为牵引，全面提升互联互通水平，密切各层级人员往来，深化贸易、投资、农业、金融、教育、医疗等传统领域合作，积极拓展科技创新、数字经济、绿色发展等新兴领域合作，持续增进两国人民福祉。\n\n会议期间，刘奇凡与山迪帕·丰威汉一行举行会见，并共同参观滇老合作成效纪实展。\n\n老中合作委员会常务副主席山丹·赛雅颂、老挝北部各省有关领导、政府部门嘉宾，云南省刘勇、姜山和省级有关部门单位、部分州市负责同志，中老企业代表参加上述活动。",
+      "tags": [
+        "中国云南",
+        "老挝北部"
+      ],
+      "entities": [
+        "中国云南",
+        "老挝北部"
+      ],
+      "detail_points": [
+        "中国云南—老挝北部合作工作组会议召开，双方签署会议纪要。",
+        "会议由老挝政府副总理山迪帕·丰威汉和中国云南省代省长刘奇凡主持。",
+        "双方表示将继续深化平台联动、供需对接、人文交融、区域治理等合作。",
+        "会议强调了老中铁路沿线综合开发的重要性，以提升互联互通水平。"
+      ],
+      "direct_url": "https://www.sohu.com/a/1113624106_121106902",
+      "related_sources": [
+        {
+          "source_name": "东盟头条",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5QNHhCbi1hQVRadGhMVFBmWWp5YXZjdjVEUzF0NEYwNFJmMWQzUVF2ME9VbWxPclRJWnV1M28xb0tOS3ZzZ1BGMW1pcw?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "7a6619c9a4d6d1ba"
+      ],
+      "local_image": "images/7a6619c9a4d6d1ba.jpg"
+    },
+    {
+      "id": "0dc6c7100267600f",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE03ak85ZVk4NnpnVHNnUEc1Tkk5cmYzYS1XZ2oxM1I1UFlZUGt1RU5hcjNMM3VreGNIbk4wZEdGdF9NTEhhZ0c2UU1sU1VIbk0?oc=5",
+      "source_id": "gnews_zh_finance",
+      "source_name": "手机新浪网",
+      "lang": "zh",
+      "raw_title": "中老两军合作协调委员会第十次会议在老挝举行",
+      "raw_summary": "",
+      "image_url": "https://www.bing.com/th?id=ONUT._PMfj0IKaqR1CY5nhhOz_g&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-12T09:32:52+00:00",
+      "fetched_at": "2026-12-12T15:18:08.214772+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "military",
+      "title": "中老两军合作协调委员会会议召开",
+      "summary": "中老两军合作协调委员会第十次会议在老挝举行。",
+      "importance": 3,
+      "tags_json": "[\"中国\", \"老挝\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.4,
+      "policy_flag": true,
+      "entities_json": "[\"中国\", \"老挝\"]",
+      "first_shown_date": null,
+      "body_text": "据国防部发布消息，12月12日，中国和老挝两军合作协调委员会第十次会议在老挝举行。双方就两军交往、中国—东盟防务合作、国际地区形势等共同关心的问题深入交换意见，一致表示要坚决落实两党两国最高领导人重要共识，进一步深化战略协作、拓展务实合作、加强多边协调，为构建新时代全天候中老命运共同体、维护地区和平稳定作出积极贡献。\n\n24小时滚动播报最新的财经资讯和视频，更多粉丝福利扫描二维码关注（sinafinance）\n\n新浪简介 | 广告服务 | About Sina 联系我们 | 招聘信息 | 通行证注册 产品答疑 | 网站律师 | SINA English",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "https://finance.sina.com.cn/jjxw/2026-12-12/doc-inkcwkwh5341528.shtml",
+      "body_zh": "据国防部发布消息，12月12日，中国和老挝两军合作协调委员会第十次会议在老挝举行。双方就两军交往、中国—东盟防务合作、国际地区形势等共同关心的问题深入交换意见，一致表示要坚决落实两党两国最高领导人重要共识，进一步深化战略协作、拓展务实合作、加强多边协调，为构建新时代全天候中老命运共同体、维护地区和平稳定作出积极贡献。\n\n24小时滚动播报最新的财经资讯和视频，更多粉丝福利扫描二维码关注（sinafinance）\n\n新浪简介 | 广告服务 | About Sina 联系我们 | 招聘信息 | 通行证注册 产品答疑 | 网站律师 | SINA English",
+      "tags": [
+        "中国",
+        "老挝"
+      ],
+      "entities": [
+        "中国",
+        "老挝"
+      ],
+      "detail_points": [
+        "中老两军合作协调委员会第十次会议在老挝举行，双方一致表示要深化战略协作、拓展务实合作、加强多边协调。",
+        "会议讨论了两军交往、中国—东盟防务合作及国际地区形势等议题。",
+        "双方承诺坚决落实两党两国最高领导人的重要共识，为构建新时代全天候中老命运共同体作出积极贡献。",
+        "会议强调了进一步深化中老军事合作的重要性，以维护地区和平稳定。"
+      ],
+      "direct_url": "https://finance.sina.com.cn/jjxw/2026-12-12/doc-inkcwkwh5341528.shtml",
+      "related_sources": [
+        {
+          "source_name": "手机新浪网",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE03ak85ZVk4NnpnVHNnUEc1Tkk5cmYzYS1XZ2oxM1I1UFlZUGt1RU5hcjNMM3VreGNIbk4wZEdGdF9NTEhhZ0c2UU1sU1VIbk0?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "0dc6c7100267600f"
+      ],
+      "local_image": "images/0dc6c7100267600f.jpg"
+    },
+    {
       "id": "32f005ee0af3a4f3",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNU0lTc1o4TzRBTGRnT09TaGNVOFNkdklQTllCMXREZ20wend6d0FmZFl1bHVmMW4ydmRCeTdtd2R2STVnRkhBeklNeHJFam5aaGU4Nm1pcFZCQ25Lams1MU1xdHltTmxndzY4ZUpxajJGQlk4Z1pVY0p2clNaU3NWT1ZoNXkwMDlXTDVqdkJ6clJybnFubjlRTWJ3?oc=5",
       "source_id": "gnews_en_country_7dim",
@@ -242,7 +688,7 @@
       "sentiment_score": 0.7,
       "policy_flag": true,
       "entities_json": "[\"老挝军医\", \"越南\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-12",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -295,7 +741,7 @@
       "sentiment_score": 0.5,
       "policy_flag": false,
       "entities_json": "[\"匈牙利\", \"老挝\", \"万象\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-12",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -325,6 +771,116 @@
       "local_image": ""
     },
     {
+      "id": "cc70bc3f6a388a26",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONUdReVBLSFZZZUFwVzQxN2RuTUJYQ1owRXFNOF9ZTlNuUHFqdlo2cE1VNEowdVptY212dFkwS1k3Nm9QY01wRVpxcW1YRmFlVkpDcXNaY1NkWWk0V0VhUG80czgxbWlLa2IxTWJPUkw0Q25kcTlJSlMxZDVybnNDUzVORjBJWHpSMmRoTjRNWHlybmtKVkR5a1NkRjgzd2FQYVBaZm1HSUd6X21TUnkzU1NxUDJNSXVx?oc=5",
+      "source_id": "gnews_en_trade",
+      "source_name": "The Star",
+      "lang": "en",
+      "raw_title": "Laos to modernise tourism promotion in the digital age",
+      "raw_summary": "",
+      "image_url": "https://www.bing.com/th?id=ONUT.PuqaXM9bc9QcP76xeAdIhg&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-12T11:47:00+00:00",
+      "fetched_at": "2026-12-12T15:18:08.214772+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "culture",
+      "title": "老挝将数字化转型旅游业推广",
+      "summary": "老挝计划利用数字技术提升旅游业推广效果。",
+      "importance": 3,
+      "tags_json": "[\"老挝\"]",
+      "shock_level": "low",
+      "sentiment": "positive",
+      "sentiment_score": 0.5,
+      "policy_flag": true,
+      "entities_json": "[\"老挝\"]",
+      "first_shown_date": null,
+      "body_text": "VIENTIANE (Xinhua): Laos is leveraging digital technology and creative storytelling to showcase ts unique tourism attractions and draw more international visitors.\n\nAccording to the Lao Ministry of Culture and Tourism on Friday, a seminar was held in the Lao capital Vientiane on Wednesday, highlighting the growing role of digital innovation and creative storytelling in promoting tourism destinations.\n\nThe seminar highlighted how evolving travel preferences have made digital platforms and social media increasingly important in shaping travelers' choices, as they seek destination information and authentic experiences before their journeys.\n\nIn Laos, digital tourism promotion has been identified as a key priority in the country's tourism development strategy. Efforts are underway to shift from traditional promotional approaches towards more comprehensive digital marketing initiatives.\n\nMeanwhile, improved regional connectivity, particularly through the China-Laos Railway, has made travel more convenient, creating further opportunities to attract visitors. -- Xinhua\n\nNote : API is calculated based on 24hr running average of the most dominant parameter.\n\nSource: Department of Environment, Malaysia",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/12/laos-to-modernise-tourism-promotion-in-the-digital-age",
+      "body_zh": "万象（新华社）：老挝正利用数字技术和创意叙事来展示其独特的旅游景点，并吸引更多国际游客。\n\n据老挝文化与旅游部周五消息，老挝首都万象于周三举办了一场研讨会，强调了数字创新和创意叙事在推广旅游目的地方面日益重要的作用。\n\n研讨会强调了不断变化的旅行偏好如何使数字平台和社交媒体在塑造旅行者的选择中变得越来越重要，因为旅行者在出行前会寻求目的地信息和真实的体验。\n\n在老挝，数字旅游推广已被确定为国家旅游发展策略中的关键优先事项。目前正在努力从传统的推广方法转向更全面的数字营销活动。\n\n与此同时，通过中老铁路等区域互联互通的改善，旅行变得更加便捷，为吸引更多游客创造了更多机会。——新华社\n\n注：API基于24小时运行平均值中最主要参数计算。\n\n来源：马来西亚环境部",
+      "tags": [
+        "老挝"
+      ],
+      "entities": [
+        "老挝"
+      ],
+      "detail_points": [
+        "老挝利用数字技术和创意故事推广其独特的旅游资源，吸引更多国际游客。",
+        "老挝文化与旅游部在万象举办了一场关于数字创新和创意故事在旅游业推广中的作用的研讨会。",
+        "数字化已成为老挝旅游业发展的关键优先事项，正从传统推广转向更全面的数字营销。",
+        "中老铁路的区域连接改善使旅行更加便捷，为吸引更多游客创造了更多机会。"
+      ],
+      "direct_url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/12/laos-to-modernise-tourism-promotion-in-the-digital-age",
+      "related_sources": [
+        {
+          "source_name": "The Star",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONUdReVBLSFZZZUFwVzQxN2RuTUJYQ1owRXFNOF9ZTlNuUHFqdlo2cE1VNEowdVptY212dFkwS1k3Nm9QY01wRVpxcW1YRmFlVkpDcXNaY1NkWWk0V0VhUG80czgxbWlLa2IxTWJPUkw0Q25kcTlJSlMxZDVybnNDUzVORjBJWHpSMmRoTjRNWHlybmtKVkR5a1NkRjgzd2FQYVBaZm1HSUd6X21TUnkzU1NxUDJNSXVx?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "cc70bc3f6a388a26"
+      ],
+      "local_image": "images/cc70bc3f6a388a26.jpg"
+    },
+    {
+      "id": "473afaf930676c46",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQVR2QkpGWVhRVGlaTTBJdGdqeEgzRU42WDF2X18yMnFCQjhfUXI4QzBTdXZfbWRqV2FJeDdrT2IyNVYxSFZ2d3pHTXVROXJyTkV4X2l4SG52YTd1bkRtUmFsQ2sweWxkNDVvUzEwOVRDZVJlSFJEaF9IQXdha1dCaldKZ05MSmJUdlRpVTFjNklkdmYyM3lqS0g5Z2Y4VFY2bDZKbl9ZUUZLT1N4cktVUnhsaGdHZWg0WF95b0pYb3BWMWdnMGowWl9HOA?oc=5",
+      "source_id": "gnews_en_country_7dim",
+      "source_name": "Vietnam.vn",
+      "lang": "en",
+      "raw_title": "National Economics University welcomed nearly 1,747 new postgraduate students, including 24 from Laos and China.",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-12T09:19:54+00:00",
+      "fetched_at": "2026-12-12T15:18:08.214772+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "society",
+      "title": "老挝和中国新研究生入学人数",
+      "summary": "国立经济大学迎来近1747名新研究生，其中包括24名老挝和中国学生。",
+      "importance": 3,
+      "tags_json": "[\"国立经济大学\", \"老挝\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.5,
+      "policy_flag": false,
+      "entities_json": "[\"国立经济大学\", \"老挝\", \"中国\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "国立经济大学",
+        "老挝"
+      ],
+      "entities": [
+        "国立经济大学",
+        "老挝",
+        "中国"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQVR2QkpGWVhRVGlaTTBJdGdqeEgzRU42WDF2X18yMnFCQjhfUXI4QzBTdXZfbWRqV2FJeDdrT2IyNVYxSFZ2d3pHTXVROXJyTkV4X2l4SG52YTd1bkRtUmFsQ2sweWxkNDVvUzEwOVRDZVJlSFJEaF9IQXdha1dCaldKZ05MSmJUdlRpVTFjNklkdmYyM3lqS0g5Z2Y4VFY2bDZKbl9ZUUZLT1N4cktVUnhsaGdHZWg0WF95b0pYb3BWMWdnMGowWl9HOA?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQVR2QkpGWVhRVGlaTTBJdGdqeEgzRU42WDF2X18yMnFCQjhfUXI4QzBTdXZfbWRqV2FJeDdrT2IyNVYxSFZ2d3pHTXVROXJyTkV4X2l4SG52YTd1bkRtUmFsQ2sweWxkNDVvUzEwOVRDZVJlSFJEaF9IQXdha1dCaldKZ05MSmJUdlRpVTFjNklkdmYyM3lqS0g5Z2Y4VFY2bDZKbl9ZUUZLT1N4cktVUnhsaGdHZWg0WF95b0pYb3BWMWdnMGowWl9HOA?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "473afaf930676c46"
+      ],
+      "local_image": ""
+    },
+    {
       "id": "cfefc3b86fa9a7f2",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBnejk3cTViT01ITTJMLTFwNHhwTTVGV01ReUxJbTZYb0t0dVBEY2RtVEJKQnM1UGFKajR3NDE1MkZmOVV0dEZ0am9Uem50cnFGLThRS3I4Z2V2WTRvV3VPQnd1bjVuMEhjOTBGRw?oc=5",
       "source_id": "gnews_en_country_7dim",
@@ -349,7 +905,7 @@
       "sentiment_score": 0.6,
       "policy_flag": true,
       "entities_json": "[\"越南\", \"老挝\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-12",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",

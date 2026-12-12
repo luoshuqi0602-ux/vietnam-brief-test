@@ -1,17 +1,44 @@
 {
   "country": "ph",
   "country_zh": "菲律宾",
-  "level": "ok",
-  "level_label": "✅ 运行正常",
-  "message": "全部信源与功能正常",
-  "checked_at": "2026-12-12T11:17:35+08:00",
+  "level": "degraded",
+  "level_label": "⚠️ 部分异常",
+  "message": "7 个信源抓取失败（中文菲律宾政经快讯、国际外媒菲律宾政经、菲外贸、侨汇与FDI、菲央行与政策线索等）",
+  "checked_at": "2026-12-12T23:16:16+08:00",
   "sources_total": 18,
-  "sources_failed": [],
-  "sources_empty": [
-    "国际外媒菲律宾政经"
+  "sources_failed": [
+    {
+      "name": "中文菲律宾政经快讯",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+    },
+    {
+      "name": "国际外媒菲律宾政经",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+    },
+    {
+      "name": "菲外贸、侨汇与FDI",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+    },
+    {
+      "name": "菲央行与政策线索",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+    },
+    {
+      "name": "菲律宾外交防务与社会生态动态",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "name": "菲律宾政局与治理观察",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+    },
+    {
+      "name": "菲银行与财团信用",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+    }
   ],
-  "curated_count": 23,
+  "sources_empty": [],
+  "curated_count": 24,
   "ai_enabled": true,
-  "ai_processed_this_run": 31,
+  "ai_processed_this_run": 9,
   "fx_ok": true
 }

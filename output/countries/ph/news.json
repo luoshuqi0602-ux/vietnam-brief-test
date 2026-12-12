@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T11:17:16.994236+08:00",
+  "generated_at": "2026-12-12T23:16:04.323317+08:00",
   "country": {
     "code": "ph",
     "flag": "🇵🇭",
@@ -58,8 +58,8 @@
       "id": "gnews_zh_finance",
       "name": "中文菲律宾政经快讯",
       "lang": "zh",
-      "count": 11,
-      "error": null
+      "count": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "id": "bing_trade",
@@ -73,20 +73,20 @@
       "name": "国际外媒菲律宾政经",
       "lang": "en",
       "count": 0,
-      "error": null
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "id": "bing_policy",
       "name": "央行与财税立法（Bing）",
       "lang": "en",
-      "count": 7,
+      "count": 6,
       "error": null
     },
     {
       "id": "bing_macro",
       "name": "宏观、通胀与比索（Bing）",
       "lang": "en",
-      "count": 5,
+      "count": 7,
       "error": null
     },
     {
@@ -100,49 +100,49 @@
       "id": "gnews_en_trade",
       "name": "菲外贸、侨汇与FDI",
       "lang": "en",
-      "count": 9,
-      "error": null
+      "count": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "id": "gnews_en_policy",
       "name": "菲央行与政策线索",
       "lang": "en",
-      "count": 10,
-      "error": null
+      "count": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "id": "gnews_en_country_7dim",
       "name": "菲律宾外交防务与社会生态动态",
       "lang": "en",
-      "count": 10,
-      "error": null
+      "count": 0,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "id": "bing_official",
       "name": "菲律宾官方机构（BSP/财政部/PSE/SEC/PSA）",
       "lang": "en",
-      "count": 9,
+      "count": 6,
       "error": null
     },
     {
       "id": "gnews_en_politics",
       "name": "菲律宾政局与治理观察",
       "lang": "en",
-      "count": 12,
-      "error": null
+      "count": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "id": "gnews_en_credit",
       "name": "菲银行与财团信用",
       "lang": "en",
-      "count": 9,
-      "error": null
+      "count": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "id": "bing_credit",
       "name": "银行与财团信用（Bing）",
       "lang": "en",
-      "count": 5,
+      "count": 10,
       "error": null
     }
   ],
@@ -194,11 +194,126 @@
       }
     ]
   },
-  "curated_count": 23,
+  "curated_count": 24,
   "high_shocks": 0,
-  "archive_count": 1064,
+  "archive_count": 1071,
   "pdf": "briefing_latest.pdf",
   "articles": [
+    {
+      "id": "86c5f07dfb472d71",
+      "url": "https://www.gmanetwork.com/news/money/economy/1012423/over-p4-liter-diesel-p0-10-liter-gasoline-rollback-expected-next-week/story/",
+      "source_id": "gma_money",
+      "source_name": "GMA News Money",
+      "lang": "en",
+      "raw_title": "Over P4/liter diesel, P0.10/liter gasoline rollback expected next week",
+      "raw_summary": "Motorists may soon heave a sigh of relief as pump prices of diesel and gasoline might be slashed in the coming week.",
+      "image_url": "https://images.gmanews.tv/webpics/2025/06/jeepney_in_gas_station_2025_06_24_19_53_02.jpg",
+      "published_at": "2026-12-12T07:44:55+00:00",
+      "fetched_at": "2026-12-12T15:13:48.501729+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "柴油和汽油价格预计下周下调",
+      "summary": "预计下周柴油和汽油价格将下调，可能减轻车主负担。",
+      "importance": 4,
+      "tags_json": "[\"柴油\", \"汽油\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.6,
+      "policy_flag": true,
+      "entities_json": "[\"柴油\", \"汽油\"]",
+      "first_shown_date": null,
+      "body_text": "Motorists may soon heave a sigh of relief as pump prices of diesel and gasoline might be slashed in the coming week.\n\nCiting the Mean of Platts Singapore trading and foreign exchange averages in the past five days, an oil industry source said the following are the estimated fuel price cuts next week:\n\nThe industry source noted that the week-on-week adjustments in ocean freight, insurance, and biofuels were not included in the estimate.\n\n\"Diesel eased further as export availability from Asian refiners and improving US inventory following sustained refinery throughput have contributed to the reduction of immediate supply concerns,\" the source said.\n\n\"Asian gasoline also fell due to ample supply from China and Northeast Asia as strong diesel margins have encouraged high refinery runs, leading to higher gasoline production as well,\" the source added.\n\nThe source, moreover, said prices further declined \"as oil continued to drift lower due to supply glut concerns and rising prospect of easing geopolitical risks in the Middle East, following the recent political developments in Israel and the US House vote to curb the Iran war.\"\n\nOil companies announce official price adjustments every Monday, to be implemented on the following day.\n\nThis week, effective December 8 , fuel firms hiked the per liter prices of gasoline by P2.90, diesel by P1.30, and kerosene by P0.65. — VDV, GMA News",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "司机们可能很快可以松一口气了，因为下周柴油和汽油的泵价格可能会下调。\n\n据一位石油行业消息人士称，根据过去五天新加坡普氏交易和外汇平均价格的中值，以下是一周内预计的燃油价格下调情况：\n\n该消息人士指出，海上运费、保险和生物燃料的周环比调整未包含在估计中。\n\n\"柴油价格进一步下降，因为亚洲炼油商的出口供应增加以及美国库存因持续的炼油厂产量而改善，这缓解了短期内供应紧张的担忧，\"该消息人士说。\n\n\"亚洲汽油价格也因中国和东北亚充足的供应而下降，由于柴油利润率高，炼油厂的运行率增加，导致汽油产量也增加，\"该消息人士补充道。\n\n此外，该消息人士表示，\"油价继续下跌，因为供应过剩的担忧和中东地缘政治风险缓解的前景增加，这与最近以色列和美国众议院投票限制伊朗战争的政治发展有关。\"\n\n石油公司每周一宣布官方价格调整，将于次日生效。\n\n本周，自12月8日起，燃油公司将汽油每升价格上调2.90菲律宾比索，柴油每升价格上调1.30菲律宾比索，煤油每升价格上调0.65菲律宾比索。—— VDV, GMA News",
+      "tags": [
+        "柴油",
+        "汽油"
+      ],
+      "entities": [
+        "柴油",
+        "汽油"
+      ],
+      "detail_points": [
+        "柴油和汽油价格预计下周下调，主要受亚洲炼油厂出口供应增加及中东地缘政治风险缓解影响。",
+        "油企每周一宣布价格调整，周二生效。",
+        "本周汽油、柴油和煤油价格分别上调2.90比索、1.30比索和0.65比索。"
+      ],
+      "direct_url": "https://www.gmanetwork.com/news/money/economy/1012423/over-p4-liter-diesel-p0-10-liter-gasoline-rollback-expected-next-week/story/",
+      "related_sources": [
+        {
+          "source_name": "GMA News Money",
+          "url": "https://www.gmanetwork.com/news/money/economy/1012423/over-p4-liter-diesel-p0-10-liter-gasoline-rollback-expected-next-week/story/"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "86c5f07dfb472d71"
+      ],
+      "local_image": "images/86c5f07dfb472d71.jpg"
+    },
+    {
+      "id": "a96fd425ade5610c",
+      "url": "https://www.gmanetwork.com/news/money/economy/1012414/bsp-pnp-anti-cybercrime-group-sign-info-sharing-pact-to-fight-financial-crimes/story/",
+      "source_id": "gma_money",
+      "source_name": "GMA News Money",
+      "lang": "en",
+      "raw_title": "BSP, PNP Anti-Cybercrime Group sign info sharing pact to fight financial crimes",
+      "raw_summary": "The Bangko Sentral ng Pilipinas (BSP) and the Philippine National Police Anti-Cybercrime Group (PNP-ACG) have forged an information sharing agreement (ISA) to bolster the investigation and prosecution of financial account scams and related offenses under the Anti-Financial Account Scamming Act (AFASA).",
+      "image_url": "https://images.gmanews.tv/webpics/2026/12/BSP,_PNP_Anti-Cybercrime_Group_sign_info_sharing_pact_to_fight_financial_crimes_Courtesy_BSP_20261212_2026_12_12_13_47_55.jpg",
+      "published_at": "2026-12-12T05:48:55+00:00",
+      "fetched_at": "2026-12-12T15:13:48.501729+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "菲律宾央行与警方签署信息共享协议打击金融犯罪",
+      "summary": "菲律宾央行与菲律宾国家警察反网络犯罪小组签署信息共享协议，以打击金融账户诈骗等犯罪。",
+      "importance": 4,
+      "tags_json": "[\"菲律宾央行\", \"菲律宾国家警察反网络犯罪小组\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.7,
+      "policy_flag": true,
+      "entities_json": "[\"菲律宾央行\", \"菲律宾国家警察反网络犯罪小组\", \"金融账户诈骗\"]",
+      "first_shown_date": null,
+      "body_text": "The Bangko Sentral ng Pilipinas (BSP) and the Philippine National Police Anti-Cybercrime Group (PNP-ACG) have forged an information sharing agreement (ISA) to bolster the investigation and prosecution of financial account scams and related offenses under the Anti-Financial Account Scamming Act (AFASA).\n\nIn a news release on Saturday, the BSP said the ISA was signed by BSP General Counsel Roberto Figueroa, representing BSP Governor Eli Remolona, Jr., with PNP ACG Director Police Major General Leon Victor Zamora Rosete on December 11, 2026.\n\nThe central bank said the accord establishes procedures for the PNP-ACG to request and obtain financial account information from the BSP's Consumer Account Protection Office pursuant to AFASA and BSP Circular No. 1214.\n\nIt also provides safeguards to ensure that shared information is used solely for authorized purposes and protected in accordance with applicable laws and regulations, according to the BSP.\n\n\"Financial scams and cyber-enabled financial crimes cannot be effectively addressed by any single institution acting alone. This partnership reinforces a fundamental principle: effective financial consumer protection requires effective coordination between financial regulators and law enforcement authorities,\" said Figueroa.\n\nFor his part, Deputy Governor and AFASA Technical Working Group adviser Elmore Capule said, \"Through this partnership, we are reinforcing our shared commitment to safeguard Filipinos and preserve confidence in the financial system.\"\n\nThe BSP, moreover, said the ISA will support more effective investigations into financial account scams by strengthening coordination between the BSP and the PNP ACG in cases covered by AFASA.\n\nThe agreement also provides for collaboration on capacity-building initiatives and the sharing of relevant data on financial fraud, policy-related trends, and operational issues to support policy formulation and strengthen anti-scam efforts.\n\nEarlier this year, the BSP said it also signed information sharing agreements with the National Bureau of Investigation, Cybercrime Investigation and Coordinating Center, Securities and Exchange Commission, and the Department of Justice. — VDV, GMA News",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "菲律宾央行（BSP）与菲律宾国家警察网络犯罪小组（PNP-ACG）签署了一份信息共享协议（ISA），以加强打击金融账户诈骗及相关犯罪的调查和起诉工作，这些犯罪行为受到《反金融账户诈骗法》（AFASA）的管辖。\n\n在周六的一份新闻稿中，菲律宾央行表示，该协议于2026年12月11日由菲律宾央行总法律顾问罗伯托·费尔南德斯代表菲律宾央行行长埃利·雷莫洛纳签署，与PNP-ACG主任警察上校莱昂·维克多·扎莫拉·罗塞特共同签署。\n\n央行表示，该协议规定了PNP-ACG向菲律宾央行消费者账户保护办公室请求和获取金融账户信息的程序，依据《反金融账户诈骗法》和菲律宾央行第1214号公告。\n\n菲律宾央行还表示，该协议提供了保障措施，确保共享的信息仅用于授权目的，并根据适用的法律法规进行保护。\n\n菲律宾央行总法律顾问费尔南德斯表示：“金融诈骗和网络支持的金融犯罪无法仅靠单一机构单独行动来有效应对。这种合作关系强化了一个基本原则：有效的金融消费者保护需要金融监管机构与执法机构之间的有效协调。”\n\n菲律宾央行副行长兼《反金融账户诈骗法》技术工作组顾问埃尔莫尔·卡普勒表示：“通过这种合作关系，我们强化了共同保护菲律宾人并维护金融系统信心的承诺。”\n\n此外，菲律宾央行表示，该信息共享协议将通过加强菲律宾央行和国家警察反犯罪组（PNP ACG）之间的协调，更有效地调查金融账户诈骗案，特别是在AFASA涵盖的案件中。\n\n该协议还规定了在能力建设倡议以及金融欺诈、政策相关趋势和运营问题的相关数据共享方面的合作，以支持政策制定并加强反诈骗努力。\n\n今年早些时候，菲律宾央行还与国家调查局、网络犯罪调查和协调中心、证券交易委员会以及司法部签署了信息共享协议。——VDV, GMA新闻",
+      "tags": [
+        "菲律宾央行",
+        "菲律宾国家警察反网络犯罪小组"
+      ],
+      "entities": [
+        "菲律宾央行",
+        "菲律宾国家警察反网络犯罪小组",
+        "金融账户诈骗"
+      ],
+      "detail_points": [
+        "菲律宾央行与警方签署信息共享协议打击金融诈骗。",
+        "协议于2026年12月11日签署，旨在加强金融账户诈骗案件的调查和起诉。",
+        "协议确保共享信息仅用于授权目的并符合相关法律法规。"
+      ],
+      "direct_url": "https://www.gmanetwork.com/news/money/economy/1012414/bsp-pnp-anti-cybercrime-group-sign-info-sharing-pact-to-fight-financial-crimes/story/",
+      "related_sources": [
+        {
+          "source_name": "GMA News Money",
+          "url": "https://www.gmanetwork.com/news/money/economy/1012414/bsp-pnp-anti-cybercrime-group-sign-info-sharing-pact-to-fight-financial-crimes/story/"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "a96fd425ade5610c"
+      ],
+      "local_image": "images/a96fd425ade5610c.jpg"
+    },
     {
       "id": "9ee559438e71ab6c",
       "url": "https://business.inquirer.net/626030/adb-invests-27m-in-singapore-based-engtek",
@@ -224,10 +339,10 @@
       "sentiment_score": 0.5,
       "policy_flag": true,
       "entities_json": "[\"ADB\", \"Engtek\", \"菲律宾\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-12",
       "body_text": "MANILA, Philippines — The Asian Development Bank (ADB) has invested $27 million in Eng Teknologi International Pte. Ltd. (Engtek)—a precision engineering and manufacturing firm—to help expand its facility in the Philippines and strengthen the resilience of the digital infrastructure supply chain in Southeast Asia.\n\nIn a statement, ADB said the equity investment would support the expansion of Engtek’s manufacturing facility in Laguna, which produces liquid-cooling components needed by data centers globally.\n\nREAD: Gov’t, development lenders urged to invest in PH’s digital infrastructure\n\nThe project will help transfer process engineering expertise, customer-quality systems, and production standards from Engtek’s regional operations to the Philippines.\n\nEngtek is a Singapore-incorporated precision engineering and manufacturing platform with operations in Malaysia, the Philippines and Singapore.\n\nIt manufactures high-precision metal components for equipment manufacturers and Tier-1 suppliers in the heating, ventilation and air-conditioning, semiconductor equipment, automotive and data center thermal-management sectors.\n\nAccording to ADB, the investment will support the Philippines’ AI+ Infrastructure Masterplan 2026–2033, which aims to strengthen the country’s position as a regional hub for artificial intelligence (AI) and technologies by developing digital infrastructure, data centers, advanced manufacturing and skilled talent.\n\nThe project will support this goal by helping build manufacturing capabilities, improve industrial competitiveness and serve as a model for scaling up digital infrastructure investments in emerging manufacturing hubs, the bank added.\n\nREAD: Digital infrastructure, AI key to smart spending strategy\n\n“This investment will help boost the Philippines’ position in the rapidly growing digital infrastructure value chain while creating at least 500 new jobs and expanding advanced manufacturing capabilities,” said ADB country director for the Philippines Andrew Jeffries.\n\n“The country has a strong electronics and semiconductor industry, and this project is expected to attract more private investment into the sector by demonstrating the viability of manufacturing critical data center components in the Philippines,” Jeffries added.\n\nFollowing investment from PrimeMovers Equity in 2023, Engtek has expanded its regional manufacturing capabilities and strengthened its position in semiconductor and digital infrastructure supply chains, helping position the company for further growth and institutional investment. INQ",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"亚银投资新加坡公司Engtek扩大菲律宾业务，投资额2700万美元，支持菲律宾数字基础设施建设。\", \"Engtek制造液冷组件，用于全球数据中心，计划转移工程和生产标准。\", \"该项目支持菲律宾AI+基础设施2026-2033年规划，旨在成为东南亚AI技术中心。\", \"投资预计创造至少500个新工作岗位，提升先进制造业能力。\"]",
       "resolved_url": "",
       "body_zh": "马尼拉，菲律宾 — 亚洲开发银行（ADB）向Eng Teknologi International Pte. Ltd.（Engtek）——一家精密工程和制造公司——投资了2700万美元，以帮助扩大其在菲律宾的设施，并加强东南亚地区数字基础设施供应链的韧性。\n\n在一份声明中，ADB 表示，此次股权投资将支持Engtek 在拉古纳的制造设施的扩张，该设施生产全球数据中心所需的液冷组件。\n\n阅读更多：政府和开发贷款机构被敦促投资菲律宾的数字基础设施\n\n该项目将有助于将过程工程专业知识、客户质量系统和生产标准从Engtek 的区域运营转移到菲律宾。\n\nEngtek 是一家在新加坡注册的精密工程和制造平台，其运营地点包括马来西亚、菲律宾和新加坡。\n\n该公司为加热、通风和空调设备制造商、半导体设备制造商、汽车制造商和数据中心热管理领域的Tier-1 供应商制造高精度金属组件。\n\n根据亚洲开发银行的说法，这笔投资将支持菲律宾2026-2033年人工智能+基础设施总体规划，该计划旨在通过发展数字基础设施、数据中心、先进制造和高技能人才，强化菲律宾作为区域人工智能和技术枢纽的地位。\n\n该项目将通过帮助提升制造能力、提高工业竞争力，并作为新兴制造枢纽扩大数字基础设施投资的典范，来支持这一目标，银行补充道。\n\n据亚洲开发银行菲律宾国别主任安德鲁·杰弗里斯表示：“这笔投资将有助于提升菲律宾在快速增长的数字基础设施价值链中的地位，同时创造至少500个新工作岗位，并扩大先进制造能力。”\n\n杰弗里斯还补充说：“该国拥有强大的电子和半导体行业，该项目有望通过展示在菲律宾制造关键数据中心组件的可行性，吸引更多的私人投资进入该行业。”\n\n在2023年获得PrimeMovers Equity的投资后，Engtek扩大了其区域制造能力，加强了其在半导体和数字基础设施供应链中的地位，有助于该公司进一步增长并吸引机构投资。INQ",
       "tags": [
@@ -580,7 +695,7 @@
       "sentiment_score": 0.3,
       "policy_flag": true,
       "entities_json": "[\"杜特尔特\", \"海牙拘留中心\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-12",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -633,10 +748,10 @@
       "sentiment_score": 0.3,
       "policy_flag": true,
       "entities_json": "[\"莎拉·杜特尔特\", \"弹劾案\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-12",
       "body_text": "MANILA, Philippines — The Senate is tentatively set to vote on December 17 on whether to convict or acquit Vice President Sara Duterte over allegations of unexplained wealth and irregularities in her financial declarations.\n\nThe outcome will depend on how many senator-judges vote to convict her.\n\nHere's what could happen when the Senate delivers its verdict.\n\nThe Senate impeachment court has scheduled the final arguments of the prosecution and defense for December 16 at 3 p.m. Each side will have one hour to present its arguments.\n\nVoting will take place the following day, December 17, at 1 p.m.\n\nThe proceedings will begin with Senate President Pro Tempore Francis Escudero, who is presiding over the impeachment court, presenting the Senate's findings and the court's determination of the voting threshold.\n\nThe Clerk of Court will then read the remaining impeachment charge under Article II before the senator-judges are asked to vote.\n\nThe senator-judges will then vote alphabetically, saying either “guilty” or “not guilty”. Senate President Sherwin Gatchalian will cast his vote last.\n\nThis is the expected alphabetical roll call, not confirmation that all 24 senators will participate. The impeachment court must first determine which senators are legally and factually capable of taking part in the vote.\n\nEach senator may explain their vote for up to 15 minutes or submit a written explanation. Escudero will then announce the Senate's judgment in open court.\n\nThe 1987 Constitution requires a two-thirds vote of all Senate members to convict an impeached official.\n\nArticle XI, Section 3(6) states: \"No person shall be convicted without the concurrence of two-thirds of all the Members of the Senate.\"\n\nWith 24 senators, the usual threshold would be 16 votes.\n\nHowever, on September 22, the Senate impeachment court voted 13-1 to overturn Senate President Pro Tempore Francis Escudero's earlier ruling setting the threshold at 16 votes.\n\nUnder the revised interpretation, only senators who are “legally and factually capable” of participating in the trial will be counted in computing the required votes. This may exclude those who are detained, legally barred from performing their duties, missing or physically unable to participate.\n\nFour senators identified as unable to attend the trial for now are Ronald “Bato” dela Rosa, Jinggoy Estrada, Rodante Marcoleta and Loren Legarda. Dela Rosa is in hiding following an International Criminal Court arrest warrant, Estrada and Marcoleta are detained over separate cases, while Legarda has been on medical leave abroad.\n\nThe court will determine who should be excluded. The remaining senators will form the basis for computing the two-thirds requirement, with any fraction rounded up. Escudero said the ruling applies only to Duterte's trial and will not bind future impeachment courts.\n\nThe Supreme Court on December 9 denied the consolidated petitions challenging the revised voting threshold .\n\nWith the voting multiplicand reduced to 20, at least 14 guilty votes are needed to convict Duterte.\n\nThe final determination of the multiplicand will be announced before voting begins.\n\nIf at least 14 senator-judges vote guilty, Duterte",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"菲律宾参议院将于12月17日投票决定是否弹劾莎拉·杜特尔特。\", \"投票结果取决于多少参议员投票认定其有罪。\", \"参议院将按字母顺序投票，最后由议长投票。\", \"宪法要求至少三分之二的参议员投票认定有罪。\"]",
       "resolved_url": "https://www.philstar.com/headlines/2026/12/12/2576141/what-are-possible-scenarios-vp-sara-dutertes-impeachment-verdict-day",
       "body_zh": "菲律宾，马尼拉——参议院初步定于12月17日投票决定是否裁定副总统莎拉·杜特尔特因未解释的财富和财务申报中的不规范行为而有罪或无罪。\n\n结果将取决于有多少参议员法官投票裁定她有罪。\n\n以下是参议院宣判可能的情况。\n\n参议院弹劾法庭已安排在12月16日下午3点进行控诉方和辩护方的最终辩论。每方将有1小时时间陈述其观点。\n\n投票将于次日，即12月17日下午1点进行。\n\n程序将从参议院临时议长弗朗西斯·埃斯库德罗主持弹劾法庭的发言开始，他将宣读参议院的调查结果和法庭确定的投票门槛。\n\n随后，书记官将宣读第二条弹劾条款，然后参议员法官将按照字母顺序投票，说‘有罪’或‘无罪’。参议院议长谢尔win·加查利亚ン将最后投票。\n\n这只是一个预计的字母顺序点名投票，而不是确认所有24名参议员都将参与。首先，弹劾法庭必须确定哪些参议员在法律和事实上具备参与投票的资格。\n\n每位参议员可以最多解释15分钟，或提交书面说明。埃斯库德罗随后将在公开法庭宣布参议院的判决。\n\n1987年宪法要求，弹劾官员需获得参议院全体成员三分之二的投票才能定罪。\n\n第十一章第3条第6款规定：‘任何人不得在参议院全体成员三分之二的同意下被定罪。’",
       "tags": [
@@ -691,12 +806,12 @@
       "sentiment_score": 0.3,
       "policy_flag": true,
       "entities_json": "[\"参议院\", \"2027年预算\", \"基本服务\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-12",
       "body_text": "2027 BUDGET APPROVED. Senators gather in the session hall on Thursday (Dec. 10, 2026) as the Senate approves the proposed PHP7.2-trillion national budget on third and final reading, with 16 affirmative votes, one negative vote, and one abstention. The measure will next go to a bicameral conference committee to reconcile the Senate and House versions. (Screengrab from Senate livestream)\n\nMANILA – The Senate approved the proposed PHP7.2-trillion 2027 national budget on third and final reading Thursday, sending its version to bicameral talks with the House of Representatives scheduled to begin Dec. 11.\n\nHouse Bill No. 10858 received 16 affirmative votes, one negative vote from Senate Minority Leader Alan Peter Cayetano, and one abstention from Senator Imee Marcos.\n\n“Kalusugan, pagkain, edukasyon, trabaho at seguridad. Iyan po ang mga bagay na dapat maramdaman ng bawat pamilyang Pilipino sa budget na ating ipinasa ngayong araw (Health, food, education, jobs and security. These are what every Filipino family should feel from the budget we passed today),” Senate finance committee chairperson JV Ejercito said after the vote.\n\nPresident Ferdinand R. Marcos Jr. certified the bill as urgent, citing the need to keep essential public services funded and sustain government responses to the energy emergency, the El Niño, and rising costs faced by households.\n\nEjercito said the Senate sought to put basic needs first despite limited fiscal space.\n\nHe credited senators, government agencies, Senate staff and civil society partners for their work on the spending bill.\n\nThe Senate’s budget calendar sets bicameral conference deliberations for Dec. 11 to 13, starting at 1 p.m. at the Philippine International Convention Center in Pasay City.\n\nLawmakers from both chambers will reconcile differences between their versions of the measure.\n\n“We still have work to do in the Bicameral Conference Committee. Rest assured that your Committee on Finance will work to preserve the Senate’s priority in funding basic services and uphold the same standards of transparency and accountability,” Ejercito said. (PNA)\n\nSC: Petitions vs impeachment court’s voting threshold involve ‘political question’\n\nDND bats for 'positive masculinity' in security sector\n\nArrest warrant, HDO out vs Gardiola, 17 others over flood control projects\n\nDOJ issues ILBO vs 14 Upsilon members amid frat death probe\n\nSC: Petitions vs impeachment court’s voting threshold involve ‘political question’\n\nDND bats for 'positive masculinity' in security sector\n\nArrest warrant, HDO out vs Gardiola, 17 others over flood control projects\n\nDOJ issues ILBO vs 14 Upsilon members amid frat death probe",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"菲律宾参议院通过2027年预算，总额7.2万亿比索。\", \"预算将基本服务列为双院优先事项，包括健康、食品、教育、就业和安全。\", \"预算旨在维持关键公共服务，应对能源危机、厄尔尼诺现象和家庭成本上升。\", \"预算案将提交两院会商委员会进行审议。\"]",
       "resolved_url": "https://www.pna.gov.ph/article/senate-passes-2027-budget-sets-basic-services-as-bicam-priority",
-      "body_zh": "",
+      "body_zh": "2027年预算获批。参议院于周四（2026年12月10日）在会议厅聚集，以16票赞成、1票反对和1票弃权的投票结果，最终通过了拟议的7.2万亿菲律宾比索的2027年国家预算。该措施将提交给参众两院联合委员会，以协调参议院和众议院的版本。（参议院直播截图）\n\n马尼拉——参议院于周四（2026年12月10日）以16票赞成、1票反对和1票弃权的投票结果，最终通过了拟议的7.2万亿菲律宾比索的2027年国家预算，并将其版本提交给将于12月11日开始的参众两院联合委员会讨论。\n\n众议院第10858号议案获得了16票赞成，来自参议院少数党领袖艾伦·彼得·卡耶塔诺的一票反对，以及参议员伊米·马科斯的一票弃权。\n\n‘健康、食物、教育、工作和安全。这些都是今天通过的预算中每个菲律宾家庭应该感受到的东西（Health, food, education, jobs and security. These are what every Filipino family should feel from the budget we passed today）’，参议院财政委员会主席JV埃斯科托在投票后表示。\n\n总统费迪南德·R·马科斯（菲律宾）将该法案认证为紧急法案，理由是需要确保基本公共服务的资金，并维持政府对能源紧急情况、厄尔尼诺现象和家庭面临的不断上升成本的应对措施。\n\n埃斯科托表示，尽管财政空间有限，参议院仍力求将基本需求放在首位。\n\n他感谢参议员、政府机构、参议院工作人员以及民间社会合作伙伴在支出法案上的工作。\n\n参议院的预算日程表定于12月11日至13日在帕赛市菲律宾国际会议中心下午1点开始，进行两院会议审议。\n\n两院议员将就各自的法案版本之间的差异进行协调。\n\n‘我们仍然需要在两院会议委员会中继续努力。请放心，财政委员会将致力于保留参议院在基本服务资金方面的优先权，并保持同样的透明度和问责标准，’埃斯佩尔托说。（菲律宾国家通讯社）',\n\n12\n\n司法部支持在安全领域倡导‘积极男性气质’\n\n12",
       "tags": [
         "参议院",
         "2027年预算"
@@ -803,7 +918,7 @@
       "sentiment_score": 0.4,
       "policy_flag": true,
       "entities_json": "[\"菲律宾央行\", \"金融包容性倡议\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-12",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -967,10 +1082,10 @@
       "sentiment_score": 0.5,
       "policy_flag": true,
       "entities_json": "[\"菲律宾民众\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-12",
       "body_text": "全球反诈骗联盟（GASA）发布《2026年菲律宾诈骗现状报告》，数据显示，84%的菲律宾成年人在过去一年内遭遇诈骗，全部诈骗案件合计损失预估1218亿比索。近半数菲律宾人（44%）曾和诈骗人员产生接触，当中三分之一最终被骗，受害者平均损失14027比索。联盟菲律宾分会主席德里克·阿迪尔称，菲律宾人均一年会收到151次诈骗试探，平均每周3次，情况十分严峻。 报告还提到，82%的受害者身心受到影响，2 ...",
       "summary_basis": "snippet",
-      "detail_zh": "",
+      "detail_zh": "[\"84%的菲律宾成年人在过去一年内遭遇诈骗，损失预估1218亿比索。\", \"44%的菲律宾人曾与诈骗人员接触，其中三分之一被骗，平均损失14027比索。\", \"菲律宾人均一年会收到151次诈骗试探，平均每周3次。\"]",
       "resolved_url": "https://www.bodu365.co/a/206706.html",
       "body_zh": "全球反诈骗联盟（GASA）发布《2026年菲律宾诈骗现状报告》，数据显示，84%的菲律宾成年人在过去一年内遭遇诈骗，全部诈骗案件合计损失预估1218亿比索。近半数菲律宾人（44%）曾和诈骗人员产生接触，当中三分之一最终被骗，受害者平均损失14027比索。联盟菲律宾分会主席德里克·阿迪尔称，菲律宾人均一年会收到151次诈骗试探，平均每周3次，情况十分严峻。 报告还提到，82%的受害者身心受到影响，2 ...",
       "tags": [
@@ -1143,10 +1258,10 @@
       "sentiment_score": 0.3,
       "policy_flag": true,
       "entities_json": "[\"Unilab Foundation\", \"Iloilo province\", \"Barangay Health Workers\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-12",
       "body_text": "Bringing Universal Health Care closer to every Filipino begins with investing in the people who bring healthcare closest to communities.\n\nRecognizing the indispensable role of Barangay Health Workers (BHWs) in the Philippine healthcare system, Unilab Foundation (ULF), in partnership with the Provincial Government of Iloilo, through its Provincial Health Office, brought together 43 BHW municipal presidents from across the province for a three-day immersive capacity-building program entitled BHW Level Up: #AngMakabagongBHW – Empowering Barangay Health Workers in Advancing Universal Health Care, held at Seda Atria, Iloilo City.\n\nThe initiative brought together expertise from the provincial government of Iloilo headed by Governor Arthur R. Defensor Jr, healthcare institutions, academe, and the development sector to elevate the quality of learning opportunities available to grassroots health workers. Among its highlights was a special session on healthy aging and community-based elderly care delivered by Dr. Ivan John Chin, a geriatrician from the Geriatric Care Center of Western Visayas Medical Center, and Health Communication and Community Organizing by Dr. Rosana Grace Belo-Delariarte, from the West Visayas State University College of Nursing and former President of the Philippine Nurses Association.\n\nBringing Quality Learning Opportunities to the Grassroots\n\nBHWs are among the most accessible and trusted members of the local healthcare system. From promoting immunization and maternal and child health to supporting disease prevention, health education, and patient referrals, BHWs serve as a critical link between Filipino households and formal healthcare institutions.\n\nDespite their expanding responsibilities, however, access to structured, sustained, and competency-based training remains a challenge, particularly in underserved and geographically isolated communities.\n\nBHW Level Up seeks to address this gap by bringing together the technical expertise of health professionals, the institutional knowledge of local government, and the development experience of ULF to create a learning environment responsive to the realities of grassroots healthcare delivery.\n\nBuilding the Makabagong Barangay Health Worker\n\nDesigned around the four attributes of a modern BHW — Mapagkalinga, Mahusay, Maagap, and Mapagkakatiwalaan at Makabago — the three-day program combined technical discussions, case-based learning, practical workshops, leadership development, and experiential activities.\n\nParticipants explored essential competencies in community health education, effective communication, preventive care, recognition of health warning signs, patient referral pathways, responsible health documentation, digital literacy, population development, disaster preparedness, and community-based elderly care.\n\nThe program also introduced basic project management and a health innovation challenge, providing BHW leaders with opportunities to develop and present solutions to health challenges encountered in their respective communities.\n\nBeyond conventional classroom instruction, the training incorporated cultural and experiential learning activities, including a session on the",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"Unilab基金会与伊洛伊洛省政府合作，为43名BHW市政主席举办为期三天的提升能力培训。\", \"培训包括健康老龄化和社区老年护理等专题讲座，以及健康传播和社区组织培训。\", \"BHWs在菲律宾基层医疗系统中扮演重要角色，但面临培训机会有限的挑战。\"]",
       "resolved_url": "",
       "body_zh": "普及全民医疗保健始于投资那些将医疗服务带到社区的人。\n\n认识到 Barangay Health Workers (BHWs) 在菲律宾医疗保健系统中的不可或缺作用，Unilab 基金会 (ULF) 与伊洛伊洛省省政府合作，通过其省卫生办公室，在 Seda Atria, 伊洛伊洛市举办了为期三天的沉浸式能力提升项目，名为 BHW Level Up: #AngMakabagongBHW – 促进全民医疗保健的 Barangay Health Workers 的赋能，共有来自全省的 43 名 BHW 市长参加。\n\n该倡议汇集了伊洛伊洛省政府（由伊洛伊洛省长 Arthur R. Defensor Jr 领导）、医疗机构、学术界和开发部门的专家，以提升基层卫生工作者的学习机会质量。其中亮点包括由来自西维萨亚斯医疗中心老年科护理中心的骨科医生 Ivan John Chin 主讲的关于健康老龄化和社区老年护理的特别讲座，以及来自西维萨亚斯州立大学护理学院的 Rosana Grace Belo-Delariarte 博士关于健康传播和社区组织的讲座，她是菲律宾护士协会前会长。\n\n将高质量的学习机会带到基层\n\nBHWs 是当地医疗保健系统中最可接近和值得信赖的成员之一。从推广免疫接种和孕产妇及儿童健康到支持疾病预防、健康教育和患者转诊，BHWs 在菲律宾家庭与正式医疗机构之间起到了关键的联系作用。\n\n然而，尽管他们的职责范围不断扩大，但在偏远和地理隔离的社区中，获得结构化、持续和基于能力的培训仍然是一项挑战。\n\nBHW Level Up 旨在通过汇集医疗专业人员的技术专长、地方政府的机构知识以及ULF的发展经验，创建一个响应基层医疗服务现实的学习环境，以解决这一缺口问题。\n\n构建有成效的社区医疗工作者\n\n该计划围绕现代BHW的四个特征——仁爱、优秀、高效、信任与变革——设计，为期三天，结合了技术讨论、案例学习、实践工作坊、领导力发展和体验性活动。\n\n参与者探讨了社区健康教育、有效沟通、预防护理、健康警示信号的识别、患者转诊路径、负责任的健康记录、数字素养、人口发展、灾害准备以及社区老年人护理等基本能力。\n\n该计划还介绍了基本的项目管理和健康创新挑战，为BHW领导者提供了开发并展示他们所在社区所遇到的健康挑战解决方案的机会。\n\n除了传统的课堂教学，培训还融入了文化与体验性学习活动，包括一个关于",
       "tags": [
@@ -1177,6 +1292,65 @@
       "local_image": "images/ff22d1e95dc5afd3.jpg"
     },
     {
+      "id": "d526d9c287f14804",
+      "url": "https://www.philstar.com/agriculture/2026/12/12/2576390/japan-helps-boost-finfish-abalone-production-tawi-tawi",
+      "source_id": "philstar_biz",
+      "source_name": "Philstar Business",
+      "lang": "en",
+      "raw_title": "Japan helps boost finfish, abalone production in Tawi-Tawi",
+      "raw_summary": "Stakeholders are optimistic about a boost in supplies of finfish and abalone in Tawi-Tawi after the rehabilitation of old hatcheries for both species in its capital town, Bongao, by the Japanese government.",
+      "image_url": "https://media.philstar.com/photos/2026/12/12/hatchery-2_2026-12-12_17-40-08.jpg",
+      "published_at": "2026-12-12T09:39:00+00:00",
+      "fetched_at": "2026-12-12T15:13:48.501729+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "日本政府支持塔威塔威省金枪鱼和海胆养殖",
+      "summary": "日本政府帮助塔威塔威省修复金枪鱼和海胆孵化场，预计会增加当地供应。",
+      "importance": 4,
+      "tags_json": "[\"日本政府\", \"塔威塔威省\"]",
+      "shock_level": "low",
+      "sentiment": "positive",
+      "sentiment_score": 0.5,
+      "policy_flag": true,
+      "entities_json": "[\"日本政府\", \"塔威塔威省\", \"金枪鱼\"]",
+      "first_shown_date": null,
+      "body_text": "COTABATO CITY, Philippines — Stakeholders are optimistic about a boost in supplies of finfish and abalone in Tawi-Tawi after the rehabilitation of old hatcheries for both species in its capital town, Bongao, by the Japanese government.\n\nThe Japanese government is a partner of the Bangsamoro regional agencies and ministries in peace and development initiatives.\n\nThe finfish and abalone hatcheries in Bongao are operating under the supervision of the Tawi-Tawi provincial office of the Ministry of Agriculture, Fisheries and Agrarian Reform-Bangsamoro Autonomous Region in Muslim Mindanao, whose newly appointed minister, the lawyer Ishak Mastura, is also serving as an elected member of the 80-seat BARMM parliament.\n\nFinfish refers to all kinds of marine fishes with fins while abalones are sea snails, whose flesh is edible and a delicacy among dwellers in seafront areas, consumed raw, or sometimes cooked in different recipes.\n\nRadio reports in Cotabato City on Saturday, December 12, stated that the newly improved finfish and abalone hatcheries were personally turned over last week to local executives and provincial officials of MAFAR-BARMM by the First Secretary and Agriculture Attache Akasaka Hidenori of the Japanese Embassy in Metro Manila.\n\nThe improvement of both hatcheries was a joint initiative of the Japanese government and the Food and Agriculture Organization of the United Nations.\n\n“We are grateful to the foreign benefactors that cooperated in rehabilitating the finfish and abalone hatcheries in Bongao,” Mastura said.\n\nWhile in Tawi-Tawi, Hidenori also visited the mayor of the island Simunul town, Yusof Tidal, and, while there, talked to fishermen about the cooperation of BARMM and local government units in capacity-building programs meant to increase their productivity.\n\nHidenori had reportedly assured the group of their planned setting up of a solar-powered ice plant, to produce ice they need in preserving catches from the sea, via the Japanese government and FAO’s program dubbed Development of Sustainable Fishery Value Chains in the Bangsamoro Autonomous Region in Muslim Mindanao.\n\nMastura and his superior, BARMM Chief Minister Abdulraof Macacua, separately told reporters in Cotabato City on Saturday that they will support extensively the programs of the Japanese government and FAO aiming to empower the fisherfolk in the autonomous region.\n\nBesides Tawi-Tawi, BARMM has four other provinces, Maguindanao del Norte, Maguindanao del Sur, Lanao del Sur and Basilan, that have coastal towns.\n\nPhilstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. With your meaningful insights, help shape the stories that can shape the country. Sign up now!",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "菲律宾 cotabato 市 — 在日本政府对塔威塔威省首府邦加奥镇的金枪鱼和海胆孵化场进行修复后，各方对这两种水产品的供应增加持乐观态度。\n\n日本政府是巴萨姆罗地区机构和部门和平与发展倡议的合作伙伴。\n\n邦加奥的金枪鱼和海胆孵化场由菲律宾农业、渔业和土地改革部-穆斯林棉兰老自治邦政府的塔威塔威省办公室监督，该部门新任命的部长、律师伊沙克·马斯图拉也担任巴萨姆罗自治邦政府议会80名成员中的当选议员。\n\n金枪鱼指的是所有具有鳍的海洋鱼类，而海胆是海螺，其肉质可食用且是沿海地区居民的佳肴，通常生食或用不同食谱烹饪。\n\n科达巴托市的广播报道于12月12日周六指出，上周，日本驻马尼拉大都会大使馆的一等秘书兼农业专员阿卡萨卡·惠登奥亲自将改进后的金枪鱼和海胆孵化场移交给邦加奥的地方执行官和塔威塔威省官员。\n\n两个孵化场的改进是日本政府和联合国粮食及农业组织联合倡议的一部分。\n\n“我们感谢外国捐助者在邦加奥修复金枪鱼和海胆孵化场方面的合作，”马斯图拉说。\n\n在塔威塔威省期间，平田还访问了西穆努尔镇的市长尤素夫·蒂达尔，并与渔民交谈，讨论巴拉姆地区政府单位与地方政府单位在能力建设项目中的合作，这些项目旨在提高他们的生产效率。\n\n据报道，平田向该小组保证，日本政府和FAO将通过名为‘穆斯林棉兰老自治地区可持续渔业价值链发展’的项目，帮助他们设立太阳能制冰厂，以生产保存海洋捕捞物所需的冰块。\n\n马斯图拉和他的上级巴拉姆自治政府首席部长阿卜杜拉夫·马卡库亚分别在哥打巴托市向记者透露，他们将大力支持日本政府和FAO旨在增强该自治地区渔民能力的项目。\n\n除了塔威塔威省，巴拉姆自治政府还有四个沿海省份，分别是北马京达瑙省、南马京达瑙省、 Lanao del Sur 和巴西兰省。",
+      "tags": [
+        "日本政府",
+        "塔威塔威省"
+      ],
+      "entities": [
+        "日本政府",
+        "塔威塔威省",
+        "金枪鱼"
+      ],
+      "detail_points": [
+        "日本政府支持塔威塔威省金枪鱼和海胆养殖。",
+        "日本政府与当地农业渔业部门合作，改善了Bongao镇的孵化场。",
+        "项目由日本大使馆和联合国粮农组织共同发起。",
+        "计划设立太阳能冰厂以提高渔业产品的保存能力。"
+      ],
+      "direct_url": "https://www.philstar.com/agriculture/2026/12/12/2576390/japan-helps-boost-finfish-abalone-production-tawi-tawi",
+      "related_sources": [
+        {
+          "source_name": "Philstar Business",
+          "url": "https://www.philstar.com/agriculture/2026/12/12/2576390/japan-helps-boost-finfish-abalone-production-tawi-tawi"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "d526d9c287f14804"
+      ],
+      "local_image": "images/d526d9c287f14804.jpg"
+    },
+    {
       "id": "f1fc1094f372dd97",
       "url": "https://business.inquirer.net/626195/diesel-on-track-for-new-rollback-dec-15",
       "source_id": "inquirer_biz",
@@ -1201,10 +1375,10 @@
       "sentiment_score": 0.3,
       "policy_flag": false,
       "entities_json": "[\"Jetti Petroleum\", \"diesel\", \"gasoline\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-12",
       "body_text": "Local petroleum products may have mixed price movements next week, with diesel slated for a rollback of up to P3.50 a liter.\n\nIn an advisory on Friday, Jetti Petroleum president Leo Bellas said diesel prices could drop by P3.30 to P3.50 per liter next week.\n\nGasoline, meanwhile, is expected to inch up by 20 to 40 centavos per liter.\n\nThe forecast is based on the first four days of trading at the Mean of Platts Singapore (MOPS), and foreign exchange movements. MOPS is the basis for the pricing of refined petroleum products in Southeast Asia.\n\nIt did not include costs of ocean freight, insurance and biofuels.\n\nBellas said that while global oil prices have been seeing some easing amid a better supply forecast, shipping attacks in crucial maritime trade routes continued to affect prices.\n\nIn particular, Asian gasoline went up slightly this week due to potentially lower exports from China and higher demand during the holidays.\n\n“On the side note, the peso depreciation this week reduced the estimated rollback on diesel by almost P0.15, and pushed the gasoline increase estimate higher by nearly P0.10,” he added.",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"菲律宾柴油价格预计于12月15日下调，可能降低3.30至3.50比索/升。\", \"汽油价格预计上涨20至40比索/升。\", \"下调柴油价格的预测基于MOPS和汇率变动，但未包括运费、保险和生物燃料成本。\"]",
       "resolved_url": "",
       "body_zh": "当地成品油价格下周可能会出现涨跌互现的情况，柴油预计下调幅度为每升3.30至3.50菲律宾比索。\n\n周五，Jetti Petroleum总裁Leo Bellas在一份公告中表示，柴油价格可能在下周每升下跌3.30至3.50菲律宾比索。\n\n汽油则预计上涨20至40分每升。\n\n这一预测是基于新加坡Platts均价（MOPS）前四天的交易情况以及外汇市场的变动。MOPS是东南亚地区精炼石油产品的定价基准。\n\n该预测未包括海运费、保险费和生物燃料的成本。\n\nBellas指出，尽管全球油价因供应前景改善而有所缓解，但关键海运航线上的航运袭击事件仍对价格产生影响。\n\n特别是，亚洲汽油价格本周小幅上涨，原因是中国可能减少出口且节假日需求增加。”，“顺便提一下，本周比索贬值使柴油降价幅度减少了约15分比索，并将汽油价格上涨的估计值提高了近10分比索。”]}\n用户提供了一个包含标题和两段内容的菲律宾财经新闻，要求将其翻译成简体中文。以下是翻译后的JSON格式内容：{\n\n{'paragraphs_zh': ['亚洲汽油本周因中国可能减少出口和节假日需求增加而小幅上涨。', '顺便提一下，本周比索贬值使柴油降价幅度减少了约15分比索，并将汽油价格上涨的估计值提高了近10分比索。']}",
       "tags": [
@@ -1259,10 +1433,10 @@
       "sentiment_score": 0.3,
       "policy_flag": true,
       "entities_json": "[\"Philippine Institute for Development Studies\", \"poverty rate\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-12",
       "body_text": "The country’s poverty rate could be as high as 25.8 percent under a higher basic-needs threshold that better reflects living standards in comparable Southeast Asian economies, the Philippine Institute for Development Studies (PIDS) said.\n\nThis comes as the Philippines recently attained upper-middle-income status after recording a gross national income per capita of $4,850 in 2025, within the World Bank’s threshold of $4,636 to $14,375 for upper-middle-income economies.\n\nIn its latest study, the state-run think tank said raising the poverty threshold by 20 percent to 40 percent, in line with regional benchmarks for upper-middle-income countries, would bring the estimated poverty rate to between 17.5 percent and 25.8 percent.\n\nAt the higher end of the range, this would add about 18.28 million people to the number of Filipinos considered poor.\n\nThe range is more than double the 9.7-percent poverty incidence, equivalent to 11.08 million poor Filipinos, recorded in 2025, which was the lowest rate on record and the first time the country fell into single-digit poverty.\n\n“The Philippines’ reclassification as an upper-middle-income economy reflects real achievements, including broader access to basic services and a substantial reduction in official income poverty,” PIDS said.\n\n“But progress remains uneven and fragile. Poverty is concentrated in agriculture, rural areas, and lagging regions; inequality remains high; and many households live close enough to the poverty line to be at risk of falling below it after a setback,” it added.\n\nPIDS said the national poverty threshold is about $4.08 per person per day, roughly half the World Bank’s $8.30 benchmark for upper-middle-income economies.\n\n“The country’s reclassification as upper-middle-income makes it timely to reexamine whether the national line reflects current consumption patterns and living standards,” the think tank said.\n\nIt likewise warned that many Filipinos remain clustered just above the official poverty line, leaving them vulnerable to setbacks such as higher prices, job losses and climate-related shocks.\n\nEven with government assistance, the combined effects of the Middle East conflict and El Niño could raise the simulated poverty rate from a 10.2-percent post-shock baseline to between 10.6 percent and 11.8 percent, PIDS said.",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"菲律宾贫困率可能因新基准线提高至25.8%，比现有基准线高出20%-40%。\", \"PIDS表示，提高基准线将使贫困率估计值增加至17.5%-25.8%，约1828万人将被认定为贫困人口。\", \"菲律宾重新被分类为中上收入经济体，但贫困问题依然存在，集中在农业、农村和落后地区。\", \"PIDS建议重新审视国家贫困线是否反映当前消费模式和生活水平。\"]",
       "resolved_url": "",
       "body_zh": "菲律宾贫困率可能因采用更高的基本需求基准线而提高至25.8%，该基准线更好地反映了与东南亚其他国家相当的生活标准，菲律宾研究所（PIDS）表示。\n\n这正值菲律宾在2025年达到中上收入国家地位，人均国民总收入达到4,850美元，符合世界银行中上收入经济体门槛4,636美元至14,375美元的标准。\n\n在其最新的研究中，这家政府智库表示，将贫困基准线提高20%至40%，与中上收入国家的区域基准相符，将使估计的贫困率上升至17.5%至25.8%之间。\n\n在这一范围的高端，这将使被认为是贫困人口的菲律宾人数量增加约1828万人。\n\n这一范围是2025年记录的9.7%贫困率的两倍多，相当于1108万贫困人口，这是有记录以来最低的贫困率，也是菲律宾首次贫困人口率降至个位数。\n\n“菲律宾重新被归类为中上收入经济体反映了实际成就，包括更广泛的公共服务获取和官方收入贫困的大幅减少，”PIDS表示。\n\n但进展仍然不均衡且脆弱。贫困主要集中在农业、农村地区和落后地区；不平等程度仍然很高；许多家庭的生活水平接近贫困线，一旦遭遇不利因素，就有可能跌入贫困线以下，”该报告补充道。\n\nPIDS 表示，全国贫困线约为每人每天 4.08 美元，大约是世界银行为上中等收入经济体设定的 8.30 美元基准线的一半。\n\n该智库表示，鉴于该国被重新归类为上中等收入经济体，现在是时候重新审视全国贫困线是否反映了当前的消费模式和生活水平。\n\n它还警告称，许多菲律宾人仍然生活在官方贫困线附近，使得他们容易受到不利因素的影响，如价格上涨、失业和气候相关冲击。\n\n即使有政府援助，PIDS 表示，中东冲突和厄尔尼诺现象的综合影响可能会将模拟的贫困率从冲击后的 10.2% 基准提高到 10.6% 至 11.8% 之间。",
       "tags": [
@@ -1291,59 +1465,6 @@
         "b6d57e245e3fbcd7"
       ],
       "local_image": "images/b6d57e245e3fbcd7.webp"
-    },
-    {
-      "id": "e0be777d5390901b",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40enNaNlhiLWEtSW9FQkNtejFwLWZ5V0ZmcTNmUC1qbTJLYjlYTXNiemRQRDFPMy1sZmlfZ1B6OTRsbGpIUkZ5bm1xSzFHZzUwVk5XcFRITTl3Sll0dTlHNTBoWlFLcHNSQ1U0Qg?oc=5",
-      "source_id": "gnews_en_policy",
-      "source_name": "astig.ph",
-      "lang": "en",
-      "raw_title": "Peso bond prices lose a 20 percent tax add-on on Jan. 4, and early sellers may get different amounts",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-11T19:35:58+00:00",
-      "fetched_at": "2026-12-12T03:09:11.668764+00:00",
-      "category_hint": "politics",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "比索债券价格因20%税收调整而下跌",
-      "summary": "比索债券价格因20%税收调整而下跌，早卖者可能获得不同金额。",
-      "importance": 4,
-      "tags_json": "[\"比索债券\", \"20%税收调整\"]",
-      "shock_level": "low",
-      "sentiment": "negative",
-      "sentiment_score": 0.2,
-      "policy_flag": true,
-      "entities_json": "[\"比索债券\", \"20%税收调整\"]",
-      "first_shown_date": null,
-      "body_text": "",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "比索债券",
-        "20%税收调整"
-      ],
-      "entities": [
-        "比索债券",
-        "20%税收调整"
-      ],
-      "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40enNaNlhiLWEtSW9FQkNtejFwLWZ5V0ZmcTNmUC1qbTJLYjlYTXNiemRQRDFPMy1sZmlfZ1B6OTRsbGpIUkZ5bm1xSzFHZzUwVk5XcFRITTl3Sll0dTlHNTBoWlFLcHNSQ1U0Qg?oc=5",
-      "related_sources": [
-        {
-          "source_name": "astig.ph",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40enNaNlhiLWEtSW9FQkNtejFwLWZ5V0ZmcTNmUC1qbTJLYjlYTXNiemRQRDFPMy1sZmlfZ1B6OTRsbGpIUkZ5bm1xSzFHZzUwVk5XcFRITTl3Sll0dTlHNTBoWlFLcHNSQ1U0Qg?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "e0be777d5390901b"
-      ],
-      "local_image": ""
     },
     {
       "id": "8ab1b69a098f0759",
@@ -1428,10 +1549,10 @@
       "sentiment_score": 0.6,
       "policy_flag": true,
       "entities_json": "[\"Metrobank\", \"PUP\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-12",
       "body_text": "JESSE Llamado, Chippy Dimayuga and Nycole Abad take part in a panel discussion during the Campus Talks forum, sharing insights on financial literacy and responsible money management.\n\nMetrobank has brought its financial mindfulness campaign to the Polytechnic University of the Philippines (PUP), engaging more than 200 students in discussions on responsible spending, saving and financial decision-making.\n\nThe bank’s Financial Mindfulness Campus Series introduced students to practical ways of managing their allowances, setting aside money for personal goals and developing healthier financial habits.\n\nThe PUP session also featured Ask Earnest, Metrobank’s artificial intelligence-powered financial mindfulness chatbot, which allows users to explore personal finance questions at their own pace.\n\nStudents shared different approaches to saving, with some preferring digital bank accounts and e-wallets to avoid unnecessary spending, while others opted for cash to keep track of their remaining budgets.\n\n“When you see that you have money to spend, the urge to spend becomes stronger compared to when it’s saved in online banks or wallets,” one student said.\n\nMetrobank said the discussions highlighted how financial habits differ depending on individual needs, priorities and relationships with money.\n\nChatbot promotes accessible financial education\n\nThrough Ask Earnest, students can explore financial concepts and seek guidance on everyday money decisions, including budgeting their allowances, saving for personal goals, understanding financial products and learning about investments.\n\nAlso read GCash helps gamers spend smarter\n\nOne student who saves for multiple goals said the chatbot could help determine how to allocate funds between immediate needs and future plans.\n\n“I believe it will surely help me make smarter financial decisions,” the student said. “For example, I could ask how to allocate my funds to maximize what I can do now while helping sustain my financial decisions in the future.”\n\nMetrobank said the initiative aims to encourage students to pause and understand their financial situations before making spending or saving decisions.\n\nPick your Chinese zodiac sign for a daily forecast by Master Hanz Cua.",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"马尼拉储蓄银行在Polytechnic University of the Philippines推广金融知识。\", \"超过200名学生参与讨论，学习如何管理零用钱、设定个人目标和培养良好的财务管理习惯。\", \"Metrobank推出Ask Earnest聊天机器人，帮助学生探索个人财务问题并做出明智的财务决策。\", \"该活动旨在鼓励学生在做出消费或储蓄决定前先停下来理解自己的财务状况。\"]",
       "resolved_url": "https://tribune.net.ph/2026/12/11/metrobank-promotes-financial-literacy-among-pup-students",
       "body_zh": "杰西·拉马多、奇皮·迪马约加和妮可莱·阿巴德参加了一场在校园论坛上举行的圆桌讨论，分享了有关金融知识和负责任财务管理的见解。\n\n马尼拉储蓄银行将其金融意识宣传活动带到了菲律宾理工大学（PUP），与超过200名学生讨论了负责任的消费、储蓄和财务决策。\n\n该银行的金融意识校园系列向学生们介绍了管理零用钱的实际方法，包括为个人目标储蓄以及培养更健康的财务习惯。\n\nPUP会话还介绍了马尼拉储蓄银行的人工智能金融意识聊天机器人‘Earnest’，用户可以自行探索个人财务管理问题。\n\n学生们分享了不同的储蓄方法，一些人更喜欢使用数字银行账户和电子钱包以避免不必要的开支，而另一些人则选择使用现金来跟踪剩余预算。\n\n“当你看到有可以花的钱时，花掉的冲动会比存在线上银行或钱包里时更强。”一名学生说道。\n\n马尼拉储蓄银行表示，这些讨论突显了根据个人需求、优先事项和与金钱的关系，金融习惯会有所不同。\n\n聊天机器人推广可访问的金融教育\n\n通过Ask Earnest，学生们可以探索金融概念，并寻求关于日常金钱决策的指导，包括管理零用钱、为个人目标储蓄、理解金融产品以及学习投资知识。\n\n此外阅读：GCash帮助游戏玩家更聪明地消费\n\n一位为多个目标储蓄的学生表示，聊天机器人可以帮助确定如何在即时需求和未来计划之间分配资金。\n\n“我相信这将帮助我做出更明智的金融决策，”该学生说，“例如，我可以询问如何分配资金以最大化我现在可以做的事情，同时帮助维持我未来的财务决策。”",
       "tags": [
@@ -1460,62 +1581,6 @@
         "aa8c80f520ebf60c"
       ],
       "local_image": ""
-    },
-    {
-      "id": "bdec8bfc965fcca7",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMEFkRTBfVl9fdkhFNzA1b3lIVTVlaUhJOXJPZ0hlVURFZzlGc0lldTZURl8xakVnbmc0TzFNaDVENGhHMG9POF9KQ0JiekdVV3p0dDlGcjVHcm4xSGZVZG4xdWFLY1hTWC14enloVVFRLWtrV2RnRUZqYm1YUkQ0UGgteWswYkxLTnBoVjZSOHY5ZmpOMWQxX2hpMktSVnloU2tENDJkRlBDQdIBrwFBVV95cUxQdVhQWklwSlA2YWdmR0QwcWp2SWdyY1BUdWVta2Z0OHF5UTI1d0FYUVUtclcwZDRnWWk2TW9uOVFfTFhlN0VsWngydWhkSzdMZURleWlhdGxzZEpVdmFaaFRvMHhrbVh1OE1kemJzNzNoX1FYbFFOWEVleS1qcjR1VEg5Umt2WDdlMkxSTUxkckU0S2dmdHc3N3Q0anJGUTVaZi05NmVTN0xiSHhKVEIw?oc=5",
-      "source_id": "gnews_en_country_7dim",
-      "source_name": "The Manila Times",
-      "lang": "en",
-      "raw_title": "Healthcare must be tops for the Philippines",
-      "raw_summary": "",
-      "image_url": "https://www.bing.com/th?id=ONUT.EUQ0Jqn2_di6YDWkvuWEtw&pid=News&w=800&h=450&c=14",
-      "published_at": "2026-12-11T16:05:00+00:00",
-      "fetched_at": "2026-12-12T03:09:11.668764+00:00",
-      "category_hint": "mixed",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "society",
-      "title": "菲律宾医疗保健必须优先",
-      "summary": "呼吁将医疗保健作为菲律宾的首要任务。",
-      "importance": 3,
-      "tags_json": "[\"菲律宾\"]",
-      "shock_level": "low",
-      "sentiment": "positive",
-      "sentiment_score": 0.5,
-      "policy_flag": true,
-      "entities_json": "[\"菲律宾\"]",
-      "first_shown_date": null,
-      "body_text": "AS someone struggling with several physical maladies, I have significant difficulty coping with the private healthcare system of the country, so I got curious about how others are coping with our healthcare systems, both private and public. I have been in and out of a low-tier private clinic, and only the aid of family and friends have kept me alive and kicking at age 86, and undergoing dialysis three times a week. I do not have government medical insurance, as I have bucked the “system” since my youthful revolutionary days.\n\nI have had the fortune of being assisted by private Chinese-Filipino donors once in a while, especially the Federation of Filipino-Chinese Chambers of Commerce, and some other benefactors who appreciate “My Say.” But it’s really an uphill climb to the months of survival. All this made me think about what I may have lost in bucking the “system” and not having public health insurance, so I asked around for others’ experience. One example that really struck me is the case of a colleague’s 50-plus-year-old mother suffering from an ovarian tumor.\n\nOne of the procedures to check on the ovary is a CT scan, and it could cost up to P15,000 in a private hospital in Manila. With public health insurance and connections to politicos, they got a free, government-sponsored CT scan in a Manila public hospital. My friend has to accompany his mother at four in the morning, before the break of dawn, to line up for a scan. The mother finally got her ovaries scanned only at 2 p.m. That’s a 14-hour-long wait behind a queue of dozens of CT scan patients.\n\nThis got me curious about the much-talked-about social media topic — China’s private and public healthcare system. Streams of Americans crossing the oceans flying to China for medical treatments there. Google’s artificial intelligence confirms this, saying: “More Americans are traveling to mainland China for medical care — driven by steep US out-of-pocket costs, shorter wait times and access to specialized therapies — amid a broader rise of roughly 1.28 million foreign patients treated in China in 2025 (up over 73 percent from three years earlier).”\n\nCosts of surgeries is shockingly so much lower in China compared to the US. For example, gallbladder surgery costs under $2,000 in Shenzhen compared to $10,000 in the US. Or hip replacements of $13,000 compared to $48,000 in the US, and some cancer immunotherapies at around $80,000 compared to US at $500,000. China also has newer therapies and “medical pilot zones” that offer cutting edge treatments not yet approved for nationwide use.\n\nThis got me researching on Filipinos going to China for treatment. To get a sense of this since the number of Filipinos doing this is not tracked, I followed some Filipino Reddit conversations about this. Fit_Racoon540 says this: “... super cheap and super fast!!! I highly recommend. na ER ako nung 2024: inclusive of gamot, x-ray, laboratory at ct scan, at saka yung gamutan na ha ha, 4k php pang nagastos ko.” There’s a site called “China MedPass” advertising free online medical assessment for Filipinos and travel assistance for medical treatment in China.\n\nGoing back to my concern about the Philippines’ public hea",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "https://www.manilatimes.net/2026/12/12/opinion/columns/healthcare-must-be-tops-for-the-philippines/2488505",
-      "body_zh": "作为一名饱受多种身体疾病困扰的人，我很难应对这个国家的私营医疗系统，因此我对其他人如何应对我们的医疗系统，无论是私营的还是公立的，都产生了兴趣。我在一家低级别的私人诊所进出，多亏了家人的帮助和朋友的支持，我才在86岁的时候还能坚持下去，并且每周进行三次透析。我没有政府医疗保险，因为我从青年革命时期就开始抵制“体制”。\n\n我有幸偶尔得到一些私人华裔捐赠者的帮助，尤其是菲律宾华商总会和一些其他感激“我的声音”的捐助者。但要生存几个月，这确实是一项艰巨的任务。这让我思考，抵制“体制”和没有公共健康保险可能让我失去了什么，所以我询问了其他人的情况。一个例子是，一位同事的母亲已经50多岁了，患有卵巢肿瘤。\n\n检查卵巢的一种方法是进行CT扫描，这在马尼拉的一家私立医院可能需要花费高达15,000比索。有了公共健康保险和政治人物的联系，他们得以在马尼拉的一家公立医院免费接受政府资助的CT扫描。我的朋友不得不在黎明前四点陪同他的母亲排队等候扫描。直到下午两点，母亲才终于完成了卵巢扫描，这中间等待了14个小时，后面还排着几十个CT扫描的病人。\n\n这让我对社交媒体上热议的中国私营和公立医疗系统产生了兴趣。成千上万的美国人跨越大洋飞往中国接受治疗。谷歌的人工智能确认了这一点，说：“越来越多的美国人正在前往中国大陆接受医疗服务——这主要是由于美国高昂的自付费用、较短的等待时间和对专门疗法的访问——预计到2025年，大约有128万外国患者在中国接受治疗，比三年前增加了73%以上。”\n\n与美国相比，中国手术费用低得惊人。例如，在深圳，胆囊手术费用不到2,000美元，而在美国则需要10,000美元。髋关节置换手术在中国为13,000美元，而在美国则为48,000美元。一些癌症免疫疗法在中国约为80,000美元，而在美国则为500,000美元。中国还有最新的疗法和“医疗试点区”，提供尚未在全国范围内批准使用的前沿治疗。\n\n这让我开始研究菲律宾人前往中国接受治疗的情况。由于没有追踪菲律宾人前往中国治疗的人数，我跟踪了一些菲律宾Reddit上的讨论。Fit_Racoon540 说：“……非常便宜，非常快！！！我强烈推荐。2024年急诊时，包括药物、X光、实验室检查和CT扫描，还有治疗，总共花费4,000比索。”有一个名为“China MedPass”的网站，为菲律宾人提供免费在线医疗评估，并提供前往中国的医疗治疗协助。\n\n回到我对菲律宾公共卫生的关注.",
-      "tags": [
-        "菲律宾"
-      ],
-      "entities": [
-        "菲律宾"
-      ],
-      "detail_points": [
-        "作者因自身医疗问题对菲律宾医疗体系表示不满，认为私人医疗费用高昂且等待时间长。",
-        "作者提到一位同事的母亲因卵巢肿瘤在公立医院排队14小时才进行CT扫描。",
-        "中国医疗体系因其较低的手术费用和较短的等待时间受到美国患者的青睐。",
-        "中国在2025年治疗的外国患者数量比三年前增长了73%。"
-      ],
-      "direct_url": "https://www.manilatimes.net/2026/12/12/opinion/columns/healthcare-must-be-tops-for-the-philippines/2488505",
-      "related_sources": [
-        {
-          "source_name": "The Manila Times",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMEFkRTBfVl9fdkhFNzA1b3lIVTVlaUhJOXJPZ0hlVURFZzlGc0lldTZURl8xakVnbmc0TzFNaDVENGhHMG9POF9KQ0JiekdVV3p0dDlGcjVHcm4xSGZVZG4xdWFLY1hTWC14enloVVFRLWtrV2RnRUZqYm1YUkQ0UGgteWswYkxLTnBoVjZSOHY5ZmpOMWQxX2hpMktSVnloU2tENDJkRlBDQdIBrwFBVV95cUxQdVhQWklwSlA2YWdmR0QwcWp2SWdyY1BUdWVta2Z0OHF5UTI1d0FYUVUtclcwZDRnWWk2TW9uOVFfTFhlN0VsWngydWhkSzdMZURleWlhdGxzZEpVdmFaaFRvMHhrbVh1OE1kemJzNzNoX1FYbFFOWEVleS1qcjR1VEg5Umt2WDdlMkxSTUxkckU0S2dmdHc3N3Q0anJGUTVaZi05NmVTN0xiSHhKVEIw?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "bdec8bfc965fcca7"
-      ],
-      "local_image": "images/bdec8bfc965fcca7.jpg"
     }
   ]
 }
