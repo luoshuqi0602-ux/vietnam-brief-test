@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T04:44:57.355581+08:00",
+  "generated_at": "2026-12-12T11:13:37.835888+08:00",
   "country": {
     "code": "mm",
     "flag": "🇲🇲",
@@ -31,7 +31,7 @@
       "name": "Myanmar Now",
       "lang": "en",
       "count": 0,
-      "error": "HTTPError: HTTP Error 403: Forbidden"
+      "error": "ParseError: syntax error: line 1, column 0"
     },
     {
       "id": "rfa_mm",
@@ -58,7 +58,7 @@
       "id": "gnews_en_intl",
       "name": "国际外媒缅甸政经",
       "lang": "en",
-      "count": 4,
+      "count": 3,
       "error": null
     },
     {
@@ -86,7 +86,7 @@
       "id": "bing_trade",
       "name": "稀土、边贸与能源通道（Bing）",
       "lang": "en",
-      "count": 8,
+      "count": 7,
       "error": null
     },
     {
@@ -100,7 +100,7 @@
       "id": "gnews_en_policy",
       "name": "缅甸央行与制裁线索",
       "lang": "en",
-      "count": 3,
+      "count": 4,
       "error": null
     },
     {
@@ -114,68 +114,68 @@
       "id": "bing_official",
       "name": "缅甸金融与监管（CBM/FATF/制裁）",
       "lang": "en",
-      "count": 10,
+      "count": 9,
       "error": null
     },
     {
       "id": "bing_credit",
       "name": "银行流动性与企业信用（Bing）",
       "lang": "en",
-      "count": 10,
+      "count": 11,
       "error": null
     }
   ],
   "fx": {
     "snap_date": "2026-12-12",
-    "as_of": "2026-12-11 00:02 UTC",
+    "as_of": "2026-12-12 00:02 UTC",
     "source": "OpenER",
     "currency": "MMK",
     "items": [
       {
         "snap_date": "2026-12-12",
         "source": "OpenER",
-        "as_of": "2026-12-11 00:02 UTC",
+        "as_of": "2026-12-12 00:02 UTC",
         "code": "USD",
-        "buy": 2111.975653,
-        "transfer": 2111.975653,
-        "sell": 2111.975653,
-        "chg_pct": 0.0
+        "buy": 2110.834319,
+        "transfer": 2110.834319,
+        "sell": 2110.834319,
+        "chg_pct": -0.05404105858790008
       },
       {
         "snap_date": "2026-12-12",
         "source": "OpenER",
-        "as_of": "2026-12-11 00:02 UTC",
+        "as_of": "2026-12-12 00:02 UTC",
         "code": "CNY",
-        "buy": 315.774691,
-        "transfer": 315.774691,
-        "sell": 315.774691,
-        "chg_pct": 0.0
+        "buy": 315.424595,
+        "transfer": 315.424595,
+        "sell": 315.424595,
+        "chg_pct": -0.11086892331089565
       },
       {
         "snap_date": "2026-12-12",
         "source": "OpenER",
-        "as_of": "2026-12-11 00:02 UTC",
+        "as_of": "2026-12-12 00:02 UTC",
         "code": "EUR",
-        "buy": 2282.281803,
-        "transfer": 2282.281803,
-        "sell": 2282.281803,
-        "chg_pct": 0.0
+        "buy": 2278.276231,
+        "transfer": 2278.276231,
+        "sell": 2278.276231,
+        "chg_pct": -0.17550733633045706
       },
       {
         "snap_date": "2026-12-12",
         "source": "OpenER",
-        "as_of": "2026-12-11 00:02 UTC",
+        "as_of": "2026-12-12 00:02 UTC",
         "code": "JPY",
-        "buy": 13.082987,
-        "transfer": 13.082987,
-        "sell": 13.082987,
-        "chg_pct": 0.0
+        "buy": 13.084412,
+        "transfer": 13.084412,
+        "sell": 13.084412,
+        "chg_pct": 0.010892008071254063
       }
     ]
   },
-  "curated_count": 1,
+  "curated_count": 5,
   "high_shocks": 1,
-  "archive_count": 290,
+  "archive_count": 300,
   "pdf": "briefing_latest.pdf",
   "articles": [
     {
@@ -203,7 +203,7 @@
       "sentiment_score": 0.2,
       "policy_flag": true,
       "entities_json": "[\"缅甸空军\", \"帕莱瓦镇\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-12",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -228,6 +228,221 @@
       "source_count": 1,
       "merged_ids": [
         "cc55e6db158767d7"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "5f0851c589ac5f45",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA0UF9ZekJaS00wQzR4Szh6RldjQUZObDhocEV6UHFWaWhERW1sREt2SFhfOVA0by1qNW5Ec3A2NXpsdjIzMGh2eDlGSnJMYnZfdHF0WTBvUF9zWlBNTjVHSXRrNDdwQS1nbWxucjJsSzZwcG91YXRLbGNn?oc=5",
+      "source_id": "gnews_en_trade",
+      "source_name": "Global New Light Of Myanmar",
+      "lang": "en",
+      "raw_title": "Myanmar fishery exports top US$414M in Apr-Nov",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-11T22:54:02+00:00",
+      "fetched_at": "2026-12-12T03:12:13.533415+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "缅甸渔业出口在4月至11月期间超过4.14亿美元",
+      "summary": "缅甸渔业出口在4月至11月期间达到4.14亿美元",
+      "importance": 3,
+      "tags_json": "[\"缅甸中央银行\", \"缅元官方汇率与黑市/市场汇率价差\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.7,
+      "policy_flag": true,
+      "entities_json": "[\"缅甸中央银行\", \"缅元官方汇率与黑市/市场汇率价差\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "缅甸中央银行",
+        "缅元官方汇率与黑市/市场汇率价差"
+      ],
+      "entities": [
+        "缅甸中央银行",
+        "缅元官方汇率与黑市/市场汇率价差"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA0UF9ZekJaS00wQzR4Szh6RldjQUZObDhocEV6UHFWaWhERW1sREt2SFhfOVA0by1qNW5Ec3A2NXpsdjIzMGh2eDlGSnJMYnZfdHF0WTBvUF9zWlBNTjVHSXRrNDdwQS1nbWxucjJsSzZwcG91YXRLbGNn?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Global New Light Of Myanmar",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA0UF9ZekJaS00wQzR4Szh6RldjQUZObDhocEV6UHFWaWhERW1sREt2SFhfOVA0by1qNW5Ec3A2NXpsdjIzMGh2eDlGSnJMYnZfdHF0WTBvUF9zWlBNTjVHSXRrNDdwQS1nbWxucjJsSzZwcG91YXRLbGNn?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "5f0851c589ac5f45"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "316ffb32bbab8ef3",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CczdWTUt3OG5aeTRMYzBYV2FOSTZhMmc4N3QzMVRIcG1ZbDg5MWpwRUJCVmVsLW9KZmZXM3R5alhTdWpDMFRYX0h5SWhwVGdvV1EzSk1lYkg4Ynlvclh4SDJRbkg2b3lMWmRqem1JbnotZlU5ek9vaWNkMmVJUGM?oc=5",
+      "source_id": "gnews_en_trade",
+      "source_name": "Global New Light Of Myanmar",
+      "lang": "en",
+      "raw_title": "Myanmar’s rice exports top 1.2M tonnes in 8 months",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-11T21:55:11+00:00",
+      "fetched_at": "2026-12-12T03:12:13.533415+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "缅甸8个月大米出口量突破120万吨",
+      "summary": "缅甸在8个月内出口大米超过120万吨，显示了该国大米出口的强劲势头。",
+      "importance": 3,
+      "tags_json": "[\"缅甸\", \"大米出口\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.7,
+      "policy_flag": false,
+      "entities_json": "[\"缅甸\", \"大米出口\", \"120万吨\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "缅甸",
+        "大米出口"
+      ],
+      "entities": [
+        "缅甸",
+        "大米出口",
+        "120万吨"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CczdWTUt3OG5aeTRMYzBYV2FOSTZhMmc4N3QzMVRIcG1ZbDg5MWpwRUJCVmVsLW9KZmZXM3R5alhTdWpDMFRYX0h5SWhwVGdvV1EzSk1lYkg4Ynlvclh4SDJRbkg2b3lMWmRqem1JbnotZlU5ek9vaWNkMmVJUGM?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Global New Light Of Myanmar",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CczdWTUt3OG5aeTRMYzBYV2FOSTZhMmc4N3QzMVRIcG1ZbDg5MWpwRUJCVmVsLW9KZmZXM3R5alhTdWpDMFRYX0h5SWhwVGdvV1EzSk1lYkg4Ynlvclh4SDJRbkg2b3lMWmRqem1JbnotZlU5ek9vaWNkMmVJUGM?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "316ffb32bbab8ef3"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "58eeb0d2a64dad71",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbmxHTFItV2pNakR2ZzNiSVg1OEszN3ZqOUIzYlJhdGxOVHA5Yi1jLTJJNkVacmxGajc4TjNqLXFlRXpfeWlxejZHTk9LWVc5b3NtdkFTaU00Z3A1WFllWnJsRFBtZE1BeVE3ZVJyNEVzd3hEc2xQSGpBaUVzN0c2eThkNnRjemxfV3ctUDVJZGJScnJjMFhzbW1kclgtU0U?oc=5",
+      "source_id": "gnews_en_policy",
+      "source_name": "Global New Light Of Myanmar",
+      "lang": "en",
+      "raw_title": "12th AMCA, related meeting attendees visit Mandalay cultural heritage site",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-11T22:37:17+00:00",
+      "fetched_at": "2026-12-12T03:12:13.533415+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "culture",
+      "title": "中国-缅甸食品文化交流活动在仰光举行",
+      "summary": "中国-缅甸食品文化交流活动在仰光举行，促进两国文化交流与合作。",
+      "importance": 3,
+      "tags_json": "[\"中国\", \"缅甸\"]",
+      "shock_level": "low",
+      "sentiment": "positive",
+      "sentiment_score": 0.5,
+      "policy_flag": false,
+      "entities_json": "[\"中国\", \"缅甸\", \"食品文化交流活动\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "中国",
+        "缅甸"
+      ],
+      "entities": [
+        "中国",
+        "缅甸",
+        "食品文化交流活动"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbmxHTFItV2pNakR2ZzNiSVg1OEszN3ZqOUIzYlJhdGxOVHA5Yi1jLTJJNkVacmxGajc4TjNqLXFlRXpfeWlxejZHTk9LWVc5b3NtdkFTaU00Z3A1WFllWnJsRFBtZE1BeVE3ZVJyNEVzd3hEc2xQSGpBaUVzN0c2eThkNnRjemxfV3ctUDVJZGJScnJjMFhzbW1kclgtU0U?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Global New Light Of Myanmar",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbmxHTFItV2pNakR2ZzNiSVg1OEszN3ZqOUIzYlJhdGxOVHA5Yi1jLTJJNkVacmxGajc4TjNqLXFlRXpfeWlxejZHTk9LWVc5b3NtdkFTaU00Z3A1WFllWnJsRFBtZE1BeVE3ZVJyNEVzd3hEc2xQSGpBaUVzN0c2eThkNnRjemxfV3ctUDVJZGJScnJjMFhzbW1kclgtU0U?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "58eeb0d2a64dad71"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "c38568c5e4bd2273",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPN1J2eXhOcXdzeExUdV9aWVVFYWlZR3JzSUxFYWYyMXdXeHdVZ05fNy1zZjAyT1dfRGlNTlBuSmd4X2tVWGRuSWFIQ09UVW0zMG1XY2ViUGh4ejNBdVdTczYwXzhzT29tWWs4T054eWtQdGhiRGdhSGhqM3VLTmR3WlVJRUVGRUFnUWhUQUtfTQ?oc=5",
+      "source_id": "gnews_en_trade",
+      "source_name": "Global New Light Of Myanmar",
+      "lang": "en",
+      "raw_title": "China-Myanmar Food and Cultural Exchange Event held in Yangon",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-11T22:00:05+00:00",
+      "fetched_at": "2026-12-12T03:12:13.533415+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "culture",
+      "title": "第12届AMCA相关会议参观 Mandalay 文化遗产地",
+      "summary": "第12届AMCA相关会议的与会者参观了 Mandalay 文化遗产地，促进文化交流。",
+      "importance": 3,
+      "tags_json": "[\"AMCA\", \"Mandalay\"]",
+      "shock_level": "low",
+      "sentiment": "positive",
+      "sentiment_score": 0.5,
+      "policy_flag": false,
+      "entities_json": "[\"AMCA\", \"Mandalay\", \"文化遗产地\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "AMCA",
+        "Mandalay"
+      ],
+      "entities": [
+        "AMCA",
+        "Mandalay",
+        "文化遗产地"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPN1J2eXhOcXdzeExUdV9aWVVFYWlZR3JzSUxFYWYyMXdXeHdVZ05fNy1zZjAyT1dfRGlNTlBuSmd4X2tVWGRuSWFIQ09UVW0zMG1XY2ViUGh4ejNBdVdTczYwXzhzT29tWWs4T054eWtQdGhiRGdhSGhqM3VLTmR3WlVJRUVGRUFnUWhUQUtfTQ?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Global New Light Of Myanmar",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPN1J2eXhOcXdzeExUdV9aWVVFYWlZR3JzSUxFYWYyMXdXeHdVZ05fNy1zZjAyT1dfRGlNTlBuSmd4X2tVWGRuSWFIQ09UVW0zMG1XY2ViUGh4ejNBdVdTczYwXzhzT29tWWs4T054eWtQdGhiRGdhSGhqM3VLTmR3WlVJRUVGRUFnUWhUQUtfTQ?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "c38568c5e4bd2273"
       ],
       "local_image": ""
     }
