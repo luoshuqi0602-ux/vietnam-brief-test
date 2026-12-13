@@ -1,112 +1,84 @@
-# 菲律宾国别动态每日简报 (2026-12-13)
-> 更新时间：2026-12-13 22:10 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 0 条）
+# 菲律宾国别动态每日简报 (2026-12-14)
+> 更新时间：2026-12-14 03:11 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 19 条（高冲击候选 0 条）
 
-## 1. 政治：党政会议、政策、法治与治理（5 条）
+## 1. 政治：党政会议、政策、法治与治理（1 条）
 
-1. **杜特尔特女儿和兄弟遇害，赴ICC寻求正义**
-   - 杜特尔特女儿和兄弟在政府的禁毒战争中遇害，她前往ICC寻求正义。
-   - 来源：CBC（12-13 17:03） | 情绪：中性 | 主体：杜特尔特 / ICC | [原文](https://news.google.com/rss/articles/CBMimwFBVV95cUxPeVpLQkRuY1AwRXV6Y2VhNU9kTnFvU2hkSXBrRU05ak1kODQwU21abWFyU3VWTWlTQ1BRQ0dRNERVWHpCelI5alhtTUtKMGtKVGpMZklpSEEwcGRTQjdLUDF4MlUzTDhuLXNOc2xfcTUyd0syaEowRmVXSTdBaC1NOGtNVXRkWW1ZaDB4RXlqTzNuWGFaSnczTUlFaw?oc=5)
+1. **马科斯总统：菲律宾人民的希望和信仰不会被熄灭**
+   - 菲律宾总统马科斯表示，菲律宾人民的希望和信仰不会被熄灭。
+   - 来源：Philstar.com（12-14 00:00） | 情绪：偏多 | 主体：Ferdinand Marcos Jr. | [原文](https://news.google.com/rss/articles/CBMirgFBVV95cUxPS01hUDFvN3YzMjZwX0RBRFo1aUlraG1oOGpVc2xJcF94dm91U21wYnNVX0h3RDZFaHkyM214bVJpTUU5LVpsaTRrN0poMThlS3h6MXIzd0NiSlF3N2V5UE43V2l1Tkg5VWwyRXJ1eVJpTFVOWDNzdm85UXFCNWZXWGJ0NExIOEkxbVRqT2dtbWM5Z2g2RE5BOUh5bmZiMVhWWGZhd2VRc2Z1dHZqQ2fSAbQBQVVfeXFMUFluNFh6c0ZQbnBUSTVvYzNfeWM0Q1E5TFN5YVVtWnpnY2lXOWFRYk0zTUhXTWc2UWxIUi1CRU1iTjAwQ29DbEwzcHUybE01d3JITFVodlY5SFVhVzRkZjVfZkpkMF9OZ1NkUDhpb1h4QlpHMUN4ZkI2RmE0YmQ5WXdsZnAxZk9UZWNvOWVzcnAxZTIxZktXbzJrM1FLZFR5cVVXNHo2UjZxa0NHcmEwcUlCcmhJ?oc=5)
 
-2. **菲律宾考虑引入美国式儿童保护法**
-   - 菲律宾国会议员Ann Matibag提议引入类似美国国土安全部的全国性儿童保护和反人口贩卖意识提升法案。
-   - 来源：Philstar.com（12-13 06:00） | 情绪：偏多 | 主体：Ann Matibag / 菲律宾国会 / 美国国土安全部 | [原文](https://www.philstar.com/nation/2026/12/13/2576631/us-style-child-protection-law-eyed-philippines)
+## 2. 经济：发展、产业、财税、金融与贸易（16 条）
 
-3. **杜特尔特律师引用《Dirty Harry》**
-   - 杜特尔特律师引用《Dirty Harry》为‘惩罚者’辩护。
-   - 来源：Inquirer.net（12-13 05:45） | 情绪：中性 | 主体：杜特尔特 | [原文](https://news.google.com/rss/articles/CBMiowFBVV95cUxNUFJRd25sN3VPRTFGTE1FSlc2dms4WmkzdHRXLTNjWEJQbjNjTmhacng2UVNkdlJVa2RBaUFKd2hISWJvSG44enN6dkRPQ3pFTDJCdEVWRHBBZlFKWW1TQXRiLWRYWUV5eVlYN0lFVVV3WEhrcEg2Nk5tS09DMzlqNDNhSnRxTWlBSmZUNGRoNVZ5eVYzVFVaTUxHenBlMkZHLS130gGoAUFVX3lxTE1wS1pfeUVTX2dRMTBYcFlGaHBvOUlxZkJmM01RLURjenE4ZW0yY2xfQlhUbV9UcTBNN2k3YWVZVWJlUWlnZFdVSVFreGFRT1lEanJFSnJGSWMwMFFSeV90N0JSTVpNTk1WMjY5b1BXWURJMmpza0syYUVzYjFQeUtycElkQWFNZkdvX0hRZTdoRjJnZU9XbzRZV3RPZ1JZOTVFQ2FjczlWWQ?oc=5)
+1. **菲律宾央行预计2026年最后一次加息至5.75%**
+   - 菲律宾央行预计将在2026年最后一次政策会议上加息至5.75%，以对抗通胀，随后将转向刺激疲软的经济。
+   - 来源：Inquirer Business（12-14 10:12） | 情绪：中性 | 主体：Bangko Sentral ng Pilipinas / Monetary Board / 菲股综合指数 | [原文](https://business.inquirer.net/626292/poll-bsp-to-cap-2026-with-rate-hike-to-5-75)
 
-4. **马科斯夫妇参加感恩弥撒**
-   - 马科斯夫妇参加感恩弥撒，菲律宾主教及教廷代表出席
-   - 来源：Facebook（12-13 14:32） | 情绪：偏多 | 主体：马科斯 / Luis Antonio Tagle / Luis Antonio Tagle | [原文](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbDRoMG9BWWhfeF9pcXd6NUdZdVQxdHd3NG1EemdkWTF2N3hSdGhuYnpOLUFrbUJRM0duQzh4dURISldrMWRGTVhOd21uZjNKczdIR2F1cmdCUk1LMTVvTlYtS24tN3E4bEk3SmpzUlRNaGRuaEM0OENoYzVSci1Pd2dzUWRVVm5EaDZucFZvRkJ6ZzhMcTc3QWFXejF6M0V6bFQ3OWlKWl9CdkpRRW9NS0lKdktsREc4TkxlaDZsSXJRZU9jdWlZNks2QWloTFdXSF9JakZmMzlEcWZy?oc=5)
+2. **PLDT数据中心子公司推动菲律宾数据中心扩展**
+   - PLDT的数据中心子公司Vitro正在推动菲律宾数据中心容量的扩展，以应对国外监管限制和国内公众反对。
+   - 来源：Inquirer Business（12-14 10:07） | 情绪：中性 | 主体：PLDT / Vitro / 数据中心 | [原文](https://business.inquirer.net/626299/pldts-vitro-defends-push-for-more-data-centers)
 
-5. **马科斯扩大对家庭、教育者、农民和海员的支持**
-   - 马科斯宣布扩大对家庭、教育者、农民和海员的支持
-   - 来源：Presidential Communications Office – PCO（12-13 14:24） | 情绪：偏多 | 主体：马科斯 | [原文](https://news.google.com/rss/articles/CBMivAFBVV95cUxNMXRST3d6QUNOTjVQTTVGdE1DUnd0OWpaOU14QUpqS2hlSHBZOXdpLWhqY0FadjktV2E1TG5JQ01fajY3N25nY2VYSUlLRUF6NDlMSmxzVnpQMkpobEhlVU9pbmNHeDRWdlY5eHpkZVB5UDRWbEdqa2dQc1VqQTJwM2ozQUhuYUVHekN1bFJ5VTgwdnJrS2xKUHRZZm5JeU9oUXZKaGxiNGZHVnp5UlhEOU05aFg3UG0zZVJ0dg?oc=5)
+3. **菲律宾能源部寻求开发10.7亿比索地热风险缓解基金**
+   - 菲律宾能源部正在吸引早期申请者参与10.7亿比索的地热风险缓解基金项目。
+   - 来源：Inquirer Business（12-14 10:06） | 情绪：中性 | 主体：菲律宾能源部 / 地热资源 / 风险缓解基金 | [原文](https://business.inquirer.net/626298/doe-seeks-developers-for-p-10-7-b-derisking-facility)
 
-## 2. 经济：发展、产业、财税、金融与贸易（8 条）
+4. **菲律宾证券交易委员会将证券注册费上限定为100万比索**
+   - 菲律宾证券交易委员会将从2027年1月1日起将证券注册费上限定为100万比索，以与东南亚同行保持一致。
+   - 来源：Inquirer Business（12-14 10:05） | 情绪：中性 | 主体：菲律宾证券交易委员会 / 证券注册费 | [原文](https://business.inquirer.net/626297/sec-caps-securities-filing-fee-at-p-1-million)
 
-1. **菲律宾央行可能在本周加息——经济学家预计加息周期即将结束**
-   - 菲律宾央行可能在本周进行一次25个基点的加息，但随着通胀放缓和经济增长疲软，加息周期可能即将结束。
-   - 来源：BusinessWorld PH（12-13 21:43） | 情绪：中性 | 主体：BSP / BSP行长雷莫洛纳 | [原文](https://bworldonline.com/top-stories/2026/12/13/800601/bsp-rate-hike-expected-this-week/)
+5. **菲律宾肉类进口放缓**
+   - 菲律宾肉类进口预计在2026年底放缓，受临时猪肉进口禁令、比索疲软和国内经济增长缓慢影响。
+   - 来源：Inquirer Business（12-14 10:04） | 情绪：中性 | 主体：肉进口 / 比索 / 菲律宾央行 | [原文](https://business.inquirer.net/626295/philippine-meat-imports-slowing-down-toward-end-2026)
 
-2. **第三季度经常账户赤字扩大**
-   - 第三季度菲律宾经常账户赤字扩大60.7%，主要由于全球油价上涨和比索贬值导致进口成本上升。
-   - 来源：BusinessWorld PH（12-13 21:42） | 情绪：偏空 | 主体：BSP | [原文](https://bworldonline.com/top-stories/2026/12/13/800602/current-account-deficit-widens-in-third-quarter/)
+6. **马尼拉公寓库存减少**
+   - 马尼拉公寓库存降至约26个月的供应量，买家需求超过新项目推出速度。
+   - 来源：Inquirer Business（12-14 10:03） | 情绪：中性 | 主体：公寓库存 / 买家需求 / 马尼拉 | [原文](https://business.inquirer.net/626296/metro-manila-condo-demand-holds-up-amid-uncertainty)
 
-3. **菲律宾最大银行资产增长近10%**
-   - 菲律宾最大银行的总资产在9月底增长了近10%，尽管经济增长放缓和通胀率上升限制了整体资产负债表的增长。
-   - 来源：BusinessWorld PH（12-13 21:40） | 情绪：中性 | 主体：菲律宾央行 / BSP / BDO | [原文](https://bworldonline.com/top-stories/2026/12/13/800598/assets-of-biggest-phl-banks-rise-by-nearly-10/)
+7. **新加坡团队赢得东南亚数据科学竞赛**
+   - 新加坡团队赢得东南亚数据科学竞赛，展示卫星早期预警平台，旨在保护水稻生产免受台风影响。
+   - 来源：BusinessWorld PH（12-14 00:05） | 情绪：偏多 | 主体：新加坡 / 菲律宾 | [原文](https://bworldonline.com/sparkup/2026/12/14/800415/singapore-wins-10th-regional-data-science-contest-in-manila/)
 
-4. **Villar集团资产有望支持SM投资公司零售和房地产业务**
-   - SM投资公司可以通过其现有的零售和房地产业务，利用Villar集团的购物中心和土地资产进行扩张。
-   - 来源：BusinessWorld PH（12-13 21:37） | 情绪：偏多 | 主体：SM投资公司 / Villar集团 | [原文](https://bworldonline.com/corporate/2026/12/13/800605/villar-assets-seen-complementing-sms-retail-property-businesses-analysts/)
+8. **南科特巴托举办创业创新峰会**
+   - 南科特巴托举办创业创新峰会，讨论创业发展、孵化器、商业化和投资机会。
+   - 来源：BusinessWorld PH（12-14 00:04） | 情绪：偏多 | 主体：南科特巴托 / 菲律宾 | [原文](https://bworldonline.com/sparkup/2026/12/14/800421/summit-tackles-startup-development-in-south-cotabato/)
 
-5. **Ayala Land股价因投资者抄底而上涨**
-   - Ayala Land股价上周因投资者抄底而上涨，同时得到了母公司股票购买计划的支持。
-   - 来源：BusinessWorld PH（12-13 21:37） | 情绪：偏多 | 主体：Ayala Land | [原文](https://bworldonline.com/corporate/2026/12/13/800604/ali-shares-rise-on-bargain-hunting/)
+9. **菲律宾制造业历史回顾与未来展望**
+   - 菲律宾制造业历史回顾与未来展望，具体细节与最新进展请查阅原文报道。
+   - 来源：Philstar Business（12-14 00:00） | 情绪：中性 | 主体：菲律宾制造业 / 工业政策 / Jeffrey Williamson | [原文](https://www.philstar.com/business/2026/12/14/2576608/success-stories)
 
-6. **联邦土地计划在2029年前在BGC开发新零售项目**
-   - 联邦土地计划在未来两到三年内在BGC开发新的零售项目，目前正在与潜在合作伙伴进行讨论。
-   - 来源：BusinessWorld PH（12-13 21:37） | 情绪：偏多 | 主体：联邦土地 / BGC | [原文](https://bworldonline.com/corporate/2026/12/13/800603/federal-land-eyes-new-bgc-retail-venture-by-2029/)
+10. **政府债务支付激增至320亿比索**
+   - 菲律宾政府10月的债务支付激增至320.46亿比索，同比增长387%，主要用于偿还国内贷款。
+   - 来源：Philstar Business（12-14 00:00） | 情绪：偏空 | 主体：政府债务 / 国内贷款 / BTr | [原文](https://www.philstar.com/business/2026/12/14/2576611/debt-payments-soar-p320-billion-october)
 
-7. **DMCI矿业收购可能保留Consunji集团的煤炭利益**
-   - DMCI矿业的收购可能使Consunji集团继续保留国内煤炭资源的使用权。
-   - 来源：BusinessWorld PH（12-13 21:37） | 情绪：偏多 | 主体：DMCI矿业 / Consunji集团 | [原文](https://bworldonline.com/corporate/2026/12/13/800600/dmci-mining-bid-seen-preserving-consunji-groups-coal-interests/)
+11. **菲律宾外债增至1578.1亿美元**
+   - 菲律宾截至9月底的外债增至1578.1亿美元，同比增长5.8%，主要由于政府借贷增加，但央行表示外债仍可控。
+   - 来源：Philstar Business（12-14 00:00） | 情绪：中性 | 主体：外债 / Bangko Sentral ng Pilipinas | [原文](https://www.philstar.com/business/2026/12/14/2576613/foreign-debt-climbs-15781-billion-september)
 
-8. **菲律宾航空公司扩大国际网络至印度**
-   - 菲律宾航空公司（PAL）将开通马尼拉至印度德里和孟买的直飞航班，每周共七班，促进两国在信息技术、业务流程管理、制药和基础设施方面的合作。
-   - 来源：BusinessWorld PH（12-13 21:36） | 情绪：偏多 | 主体：PAL / 菲律宾航空公司 / Manila | [原文](https://bworldonline.com/corporate/2026/12/13/800599/pal-to-launch-nonstop-flights-to-delhi-mumbai/)
+12. **菲律宾股市将受央行行动影响**
+   - 投资者密切关注央行即将召开的货币政策会议，预计这将影响菲律宾股市。
+   - 来源：Philstar Business（12-14 00:00） | 情绪：中性 | 主体：菲律宾央行 / 菲律宾股市 | [原文](https://www.philstar.com/business/2026/12/14/2576615/stocks-take-cue-bsp-action)
 
-## 3. 文化：文旅、文艺、非遗与体育（1 条）
+13. **菲律宾第三季度外债增加但仍可控**
+   - 菲律宾第三季度外债增加但仍可控，具体细节与最新进展请查阅原文报道。
+   - 来源：Inquirer Business（12-14 10:11） | 情绪：中性 | 主体：Bangko Sentral ng Pilipinas / 菲股综合指数 | [原文](https://business.inquirer.net/626293/ph-external-debt-up-in-q3-but-still-manageable)
 
-1. **日本文化影响菲律宾糖果市场**
-   - 菲律宾人对日本文化的喜爱推动了东京奶酪工厂的成功。
-   - 来源：Philstar Business（12-13 00:00） | 情绪：偏多 | [原文](https://www.philstar.com/business/2026/12/13/2576407/pinoys-love-japanese-culture-sweets-fuels-tokyo-milk-cheese-factorys-philippines-success)
+14. **政府降低12月16日至31日的航空燃油附加费**
+   - 政府宣布从12月16日至31日降低航空燃油附加费，从Level 13降至Level 11，机票价格将有所下降。
+   - 来源：Inquirer Business（12-14 10:10） | 情绪：偏多 | 主体：Civil Aeronautics Board / 菲股综合指数 | [原文](https://business.inquirer.net/626302/cheaper-plane-tickets-loom-for-holiday-bookings)
 
-## 4. 社会：教育、医疗、民生与公共安全（3 条）
+15. **菲律宾SEC推出三年注册费折扣**
+   - 菲律宾SEC推出三年注册费折扣，简化费率结构，降低企业筹资成本，提升竞争力。
+   - 来源：Philstar Business（12-14 00:00） | 情绪：偏多 | 主体：SEC / 注册费 | [原文](https://www.philstar.com/business/2026/12/14/2576614/sec-gives-3-year-discount-period-registration-statement-filing-fee)
 
-1. **菲律宾政府健康支出预计增加**
-   - 世界银行预计菲律宾到2031年将缩小全民健康覆盖融资缺口，政府健康支出和非预算发展援助将增加至95.9菲律宾比索/人。
-   - 来源：BusinessWorld PH（12-13 21:25） | 情绪：偏多 | 主体：世界银行 / 菲律宾 / 政府健康支出 | [原文](https://bworldonline.com/economy/2026/12/13/800706/phl-govt-spending-on-health-expected-to-rise-world-bank/)
+16. **Venuespring推出AI场馆预订平台**
+   - Venuespring转型为AI驱动的场馆预订平台，提供一站式场馆搜索和预订服务。
+   - 来源：BusinessWorld PH（12-14 00:02） | 情绪：偏多 | 主体：Venuespring | [原文](https://bworldonline.com/sparkup/2026/12/14/800425/venuespring-launches-new-ai-enabled-venue-booking-marketplace/)
 
-2. **Megawide计划2028年底前交付27.8亿比索学校项目**
-   - Megawide Construction Corp.计划在2028年底前交付27.8亿比索的学校建设项目，涉及2680个教室。
-   - 来源：BusinessWorld PH（12-13 21:37） | 情绪：中性 | 主体：Megawide Construction Corp. / Department of Education | [原文](https://bworldonline.com/corporate/2026/12/13/800606/megawide-targets-end-2028-delivery-of-p27-8-billion-school-projects/)
+## 4. 社会：教育、医疗、民生与公共安全（2 条）
 
-3. **菲律宾肉类产品监管机构警告违规者**
-   - 菲律宾肉类产品监管机构NMIS今年已查获近297吨违规肉类，警告违规者将面临更重罚款。
-   - 来源：GMA News Money（12-13 09:47） | 情绪：偏空 | 主体：菲律宾 / 肉类产品监管 / 违规肉类 | [原文](https://www.gmanetwork.com/news/money/economy/1012465/nmis-seizes-nearly-297-mt-of-hot-meat-in-2026-warns-heftier-fines/story/)
+1. **UP Manila与RISE合作推动菲律宾健康创新**
+   - UP Manila与RISE签署谅解备忘录，通过SEA HI Hub促进菲律宾与全球健康创新合作。
+   - 来源：BusinessWorld PH（12-14 00:03） | 情绪：偏多 | 主体：UP Manila / RISE / SEA HI Hub | [原文](https://bworldonline.com/sparkup/2026/12/14/800426/up-manila-rise-team-up-to-bring-global-health-innovation-and-clinical-research-to-the-philippines/)
 
-## 5. 生态：环保、污染治理与绿色发展（2 条）
-
-1. **ACEN追加投资菲律宾太阳能项目**
-   - ACEN公司追加7亿比索投资菲律宾Zambales的太阳能和储能项目。
-   - 来源：Philstar Business（12-13 00:00） | 情绪：偏多 | [原文](https://www.philstar.com/business/2026/12/13/2576408/acen-allots-additional-p7-billion-zambales-solar-venture)
-
-2. **菲律宾假日购物的环境成本**
-   - 分析了菲律宾假日购物对环境的影响。
-   - 来源：The Star（12-13 18:55） | 情绪：中性 | 主体：菲律宾假日购物 / 环境成本 | [原文](https://news.google.com/rss/articles/CBMitwFBVV95cUxQUkxDVHQ2XzJvS0NELTc4aUlxMXVyUmE0b2xTYlNtQkcxa2FKSWZ4bkVqa29vMUlaalBjay1EMGlfRG9WQTNLU28wYS1qNGZlUUNabHdpdWxHclA0Sll6S0VqRVlNTUoyS2NZQnhZYWxVc3g5WHE4ZDNQaG54MmdLblZGOEdEdzNqTGxZTlJRRmV5akNFeEFJQkxBdk9uQzNIeC1wazYtbDZhanNJckNWNVQybFN1MDg?oc=5)
-
-## 6. 对外外交：国际交往与双多边合作（4 条）
-
-1. **菲律宾领导推动东盟经济一体化**
-   - 尽管中东战争影响，菲律宾在东盟主席国期间仍推动了区域经济一体化目标。
-   - 来源：Inquirer Business（12-13 10:04） | 情绪：偏多 | 主体：菲律宾 / 东盟 | [原文](https://business.inquirer.net/626211/asean-community-finds-common-ground-under-ph-leadership)
-
-2. **澳大利亚削减菲律宾反恐资金引发担忧**
-   - 澳大利亚削减对菲律宾反恐资金支持后，专家警告可能释放的恐怖分子将对澳大利亚构成威胁。
-   - 来源：news.com.au（12-13 01:31） | 情绪：偏空 | 主体：澳大利亚政府 / 菲律宾反恐 | [原文](https://www.news.com.au/lifestyle/real-life/news-life/bondi-massacre-links-prompt-fresh-warning-after-australia-cuts-philippines-antiterror-funding/news-story/990852e2d5271792a828efab66f48b19)
-
-3. **菲律宾与印度加强领事关系**
-   - 菲律宾与印度重申加强领事合作，促进人员交流和旅游。
-   - 来源：Manila Standard（12-13 10:27） | 情绪：偏多 | 主体：菲律宾 / 印度 / 领事关系 | [原文](https://manilastandard.net/news/314830128/philippines-india-push-stronger-consular-ties-easier-travel.html)
-
-4. **特朗普将签署越南贸易协议，但菲律宾尚未签署**
-   - 特朗普将签署越南贸易协议，但菲律宾尚未签署，涉及越南与美国的贸易关系。
-   - 来源：astig.ph（12-13 06:09） | 情绪：中性 | 主体：特朗普 / 越南 / 贸易协议 | [原文](https://news.google.com/rss/articles/CBMigwFBVV95cUxOYnQ1SU1mVlphb3FVVUpRcExfak9HUFJDRDY3akZmaVdrdkFXa3VXb3dkS3JDWGFqeHp1Qlc0RXVsZ0d5QUVRYms3LTVGUHBfN2NWdHpqMHM5QTN4SjFMMVNveGJvUVd6NmhOTjZmOXllV0ljUDc0alcxazVzQ0VpZ1l2bw?oc=5)
-
-## 7. 军事：国防建设与防务安全（1 条）
-
-1. **菲律宾武装部队总司令访问保护群礁岛官兵**
-   - 菲律宾武装部队总司令访问了保护群礁岛的官兵，并为孩子们送上了圣诞礼物。
-   - 来源：Facebook（12-13 16:46） | 情绪：偏多 | 主体：菲律宾武装部队总司令 / 保护群礁岛 | [原文](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMExOd1Y2Nm90MnJiRW9CckZQZlk4ZjM5dkdGTVJhMG85Tjc5QkNwS1cwdmgzZGpuNHBsWWxfQm1EVkJpUXRCSWV6cXltMlJPd0FaZHFITnQ2c0doLW9KbVVKWVNqZC1sZHZEUm40UVpRVUNicGdHWkQwYUVzR1VfMTNPV3BjWlVER3FfWXZCTVRscEJNSlIzd1BnZEFtTWR4ZXFtUXp5RXpUUk9KVkdYekJ0UUNxNEE0NGRhdnEyOW9RZ3VOQmFTcUI2NGowUGVsSW9TUw?oc=5)
+2. **Megaworld在北win全球城开通新主干道**
+   - Megaworld在北win全球城开通1.5公里六车道主干道，提升交通便利性。
+   - 来源：BusinessWorld PH（12-14 00:02） | 情绪：偏多 | 主体：Megaworld / 北win全球城 | [原文](https://bworldonline.com/spotlight/2026/12/14/800383/megaworld-opens-major-access-road-in-northwin-global-city-as-bulacans-new-central-business-district-prepares-to-welcome-businesses-investments/)
