@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T09:50:13.926603+08:00",
+  "generated_at": "2026-12-13T22:03:13.406458+08:00",
   "country": {
     "code": "bn",
     "flag": "🇧🇳",
@@ -23,8 +23,8 @@
       "id": "bizbrunei_en",
       "name": "Biz Brunei",
       "lang": "en",
-      "count": 10,
-      "error": null
+      "count": 0,
+      "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "id": "thescoop_en",
@@ -37,7 +37,7 @@
       "id": "gnews_zh_finance",
       "name": "中文文莱政经快讯",
       "lang": "zh",
-      "count": 0,
+      "count": 1,
       "error": null
     },
     {
@@ -51,21 +51,21 @@
       "id": "bing_macro",
       "name": "宏观、通胀与多边评估（Bing）",
       "lang": "en",
-      "count": 6,
+      "count": 4,
       "error": null
     },
     {
       "id": "gnews_en_country_7dim",
       "name": "文莱外交防务与社会生态动态",
       "lang": "en",
-      "count": 6,
+      "count": 4,
       "error": null
     },
     {
       "id": "gnews_en_macro",
       "name": "文莱宏观与能源线索",
       "lang": "en",
-      "count": 5,
+      "count": 3,
       "error": null
     },
     {
@@ -79,21 +79,21 @@
       "id": "gnews_en_local",
       "name": "文莱本土英文报刊聚合",
       "lang": "en",
-      "count": 1,
-      "error": null
+      "count": 0,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "id": "bing_trade",
       "name": "油气、石化与贸易FDI（Bing）",
       "lang": "en",
-      "count": 7,
+      "count": 6,
       "error": null
     },
     {
       "id": "bing_policy",
       "name": "监管、财政与伊斯兰金融（Bing）",
       "lang": "en",
-      "count": 4,
+      "count": 5,
       "error": null
     },
     {
@@ -159,9 +159,9 @@
       }
     ]
   },
-  "curated_count": 2,
+  "curated_count": 4,
   "high_shocks": 0,
-  "archive_count": 103,
+  "archive_count": 106,
   "pdf": "briefing_latest.pdf",
   "articles": [
     {
@@ -189,7 +189,7 @@
       "sentiment_score": 0.4,
       "policy_flag": true,
       "entities_json": "[\"文莱苏丹\", \"查尔斯三世国王\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-13",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -218,6 +218,57 @@
       "local_image": ""
     },
     {
+      "id": "e53bf22085dc8c35",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWHI3TzNaZDg0QmdBWUlSNWlmVjRhZThYVGFqNzhxb1pTMGVtZEJ4NFVUMjBfV0ptOTB3S2I2MTFYWlZHS0FoVnpReEtQelB0dU93WkhPNVI1Z3VVTDhEOWUwSmtKUF93bENuWUY2T1dyUzBlRW05M0I5T0pOM2toRQ?oc=5",
+      "source_id": "gnews_en_country_7dim",
+      "source_name": "Borneo Bulletin",
+      "lang": "en",
+      "raw_title": "Brunei wins five awards at Indonesia contest",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-12T20:08:47+00:00",
+      "fetched_at": "2026-12-13T14:02:14.262979+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "文莱在印尼竞赛中获奖",
+      "summary": "文莱在印尼竞赛中获得五项奖项，与经济相关。",
+      "importance": 3,
+      "tags_json": "[\"文莱\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.6,
+      "policy_flag": true,
+      "entities_json": "[\"文莱\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "文莱"
+      ],
+      "entities": [
+        "文莱"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWHI3TzNaZDg0QmdBWUlSNWlmVjRhZThYVGFqNzhxb1pTMGVtZEJ4NFVUMjBfV0ptOTB3S2I2MTFYWlZHS0FoVnpReEtQelB0dU93WkhPNVI1Z3VVTDhEOWUwSmtKUF93bENuWUY2T1dyUzBlRW05M0I5T0pOM2toRQ?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Borneo Bulletin",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWHI3TzNaZDg0QmdBWUlSNWlmVjRhZThYVGFqNzhxb1pTMGVtZEJ4NFVUMjBfV0ptOTB3S2I2MTFYWlZHS0FoVnpReEtQelB0dU93WkhPNVI1Z3VVTDhEOWUwSmtKUF93bENuWUY2T1dyUzBlRW05M0I5T0pOM2toRQ?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "e53bf22085dc8c35"
+      ],
+      "local_image": ""
+    },
+    {
       "id": "fc63dd428a70e78d",
       "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNb19uVUpFM2hpZl9qQS1oMTNOMk1YS2g0M3dGenFzOG51bncyejFVdnEwMG5Ia05BbXcyaklIWlduSjhnVl9rZWNPeUdLaXlGM1FCOVpoRHJZTGpuMm9wRm5YOGtTMXRNU3dLcy1hQmNnT3VvLVp6bklqQUhKUVYyN3MtbVpYcHJTLUZmMnF6bzJqRUZORlRMckZSU3dzQXF0WlVoenhpMmxtTEg1blJUZEVEblI0Y2trT0ltR1NyUGVMc0pxX09PRnpkQlBlSWdPenAxZnM1ZVFuekZjYkV4NEVuUnFhWHM5ZjZ2Z293UEJVUThqcFJubEc3WmczYjVsYldpeklSVmsxbXAtTlhxQ0FHN3BsM21mdUcySmVUcEE2eDh0b2hLRE13ZlZMTlhNUmc?oc=5",
       "source_id": "gnews_en_macro",
@@ -242,7 +293,7 @@
       "sentiment_score": 0.6,
       "policy_flag": true,
       "entities_json": "[\"壳牌\", \"文莱\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-13",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -269,6 +320,64 @@
         "fc63dd428a70e78d"
       ],
       "local_image": ""
+    },
+    {
+      "id": "90a4ad907fe3a003",
+      "url": "https://bdnews24.com/diaspora/5yceldq1we",
+      "source_id": "bing_trade",
+      "source_name": "bdnews24.com",
+      "lang": "en",
+      "raw_title": "Government recruitment drive offers 379 Bangladeshis jobs across Brunei",
+      "raw_summary": "Bangladesh is opening 379 job opportunities in Brunei, offering workers a route into jobs ranging from general labour to skilled trades, with some positions paying nearly Tk 4,000 a day. The ...",
+      "image_url": "https://www.bing.com/th?id=ONUT.NX_2Kq4gPKEca24GW7PSxg&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-12T19:38:00+00:00",
+      "fetched_at": "2026-12-13T14:02:14.262979+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "孟加拉国在文莱招聘379人",
+      "summary": "孟加拉国在文莱提供379个工作岗位，涉及多种技术工种，与经济相关。",
+      "importance": 3,
+      "tags_json": "[\"文莱\", \"孟加拉国\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.7,
+      "policy_flag": true,
+      "entities_json": "[\"文莱\", \"孟加拉国\"]",
+      "first_shown_date": null,
+      "body_text": "Bangladesh is opening 379 job opportunities in Brunei, offering workers a route into jobs ranging from general labour to skilled trades, with some positions paying nearly Tk 4,000 a day.\n\nThe Bangladesh Overseas Employment and Services (BOESL) announced the recruitment drive in six separate notices on Thursday.\n\nWorkers will be placed with employers in Brunei, with vacancies for heavy-equipment operators, masons, painters, plumbers, carpenters and welders. General labourers make up the largest group.\n\nDaily wages range from 20 to 38 Brunei dollars, with the top rate worth about Tk 4,000. Some positions instead offer monthly salaries of 600 to 800 Brunei dollars.\n\nApplicants must have two to three years of experience in the relevant trade.\n\nAge limits vary by position, from 20 to 50, while some jobs require applicants to be at least 25. Certain posts also require primary or secondary education.\n\nThose selected will sign two-year contracts, which may be renewed. The working day will be eight hours. Employers will provide accommodation and pay airfares, but workers must cover their own food costs.\n\nOvertime, medical care, insurance and leave will be governed by Brunei’s labour laws.\n\nApplications opened on Dec 11 and must be submitted online by 4pm on Dec 15 through BOESL’s portal. Applicants must pay a non-refundable fee of Tk 100, including charges, and provide passport details, education records and work experience.\n\nInterviewees must bring their original passports, English CVs and experience certificates.\n\nBOESL has warned applicants against fraud, saying selected candidates will pay the prescribed service charge only by pay order.\n\n“BOESL has no agents, sub-agents, representatives or branch offices,” its notice says.\n\nApplicants facing technical problems can contact their district employment and manpower office or call the Overseas Employment Platform hotline at 09614445271 during office hours. Details are available on BOESL’s website.\n\n'You Can See Everything' and the art of seeing nothing\n\nThe Ganges is more than a river to share\n\nDali in the clouds, where art and adventure meet\n\nWhat Dhaka can do to get a Portuguese embassy",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "孟加拉国在文莱开放379个就业机会，为工人提供了从普通劳工到技术工种的多种岗位选择，部分职位的日薪接近4000塔卡。\n\n孟加拉国海外就业与服务局（BOESL）于周四在六份独立公告中宣布了这一招聘活动。\n\n工人将被安置在文莱的雇主处工作，职位包括重型设备操作员、泥瓦匠、油漆工、水管工、木工和焊接工。普通劳工占最大比例。\n\n日薪范围从20到38文莱元，最高日薪约为4000塔卡。部分职位则提供月薪600到800文莱元。\n\n申请者必须具备相关工种2到3年的从业经验。\n\n年龄限制因职位而异，从20岁到50岁不等，部分职位要求申请者至少25岁。某些职位还要求具备小学或中学教育背景。\n\n被选中的人员将签署为期两年的合同，合同到期后可以续签。工作时间为每天八小时。雇主将提供住宿并支付往返机票费用，但工人的餐饮费用需自理。\n\n加班、医疗、保险和休假将受文莱劳动法的管辖。\n\n申请于12月11日开始，必须在12月15日下午4点前通过BOESL的门户网站在线提交。申请人需支付100塔卡（包括手续费）的不可退还费用，并提供护照详情、教育记录和工作经历。\n\n面试者需携带原件护照、英文简历和工作经历证明。\n\nBOESL 已警告申请人谨防欺诈，称被选中的候选人只能通过汇票支付规定的服务费。\n\nBOESL 的公告中写道：‘BOESL 没有代理、次级代理、代表或分支机构。’",
+      "tags": [
+        "文莱",
+        "孟加拉国"
+      ],
+      "entities": [
+        "文莱",
+        "孟加拉国"
+      ],
+      "detail_points": [
+        "孟加拉国在文莱招聘379人，涵盖从普通劳工到技术工种的职位，最高日薪约4000塔卡。",
+        "申请者需具备相关领域2-3年工作经验，年龄在20-50岁之间，部分职位要求至少25岁或基础教育。",
+        "申请截止日期为相关月相关日相关时，需支付相关塔卡不可退还的费用，并提供护照、教育记录和工作经历等信息。",
+        "合同期限为两年，可续签，工作时间为每天8小时，雇主提供住宿和往返机票，但生活费自理。"
+      ],
+      "direct_url": "https://bdnews24.com/diaspora/5yceldq1we",
+      "related_sources": [
+        {
+          "source_name": "bdnews24.com",
+          "url": "https://bdnews24.com/diaspora/5yceldq1we"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "90a4ad907fe3a003"
+      ],
+      "local_image": "images/90a4ad907fe3a003.jpg"
     }
   ]
 }
