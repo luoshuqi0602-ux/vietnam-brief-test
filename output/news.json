@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T03:34:10.644930+08:00",
+  "generated_at": "2026-12-13T09:51:27.818346+08:00",
   "country": {
     "code": "vn",
     "flag": "🇻🇳",
@@ -44,7 +44,7 @@
       "id": "vnexpress_en_travel",
       "name": "VnExpress 文旅频道",
       "lang": "en",
-      "count": 5,
+      "count": 6,
       "error": null
     },
     {
@@ -87,27 +87,27 @@
       "name": "国际外媒越南动态",
       "lang": "en",
       "count": 0,
-      "error": null
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "id": "bing_macro",
       "name": "宏观与市场（Bing）",
       "lang": "en",
-      "count": 8,
+      "count": 9,
       "error": null
     },
     {
       "id": "bing_official",
       "name": "官方机构发布（政府/国会/央行）",
       "lang": "en",
-      "count": 11,
+      "count": 12,
       "error": null
     },
     {
       "id": "bing_politics",
       "name": "政局与治理（Bing）",
       "lang": "en",
-      "count": 11,
+      "count": 10,
       "error": null
     },
     {
@@ -121,28 +121,28 @@
       "id": "bing_trade",
       "name": "经贸与FDI（Bing）",
       "lang": "en",
-      "count": 10,
+      "count": 12,
       "error": null
     },
     {
       "id": "gnews_en_trade",
       "name": "美越关税与产业线索",
       "lang": "en",
-      "count": 9,
+      "count": 16,
       "error": null
     },
     {
       "id": "gnews_en_politics",
       "name": "越南党政与治理观察",
       "lang": "en",
-      "count": 12,
+      "count": 13,
       "error": null
     },
     {
       "id": "gnews_en_diplomacy_defense",
       "name": "越南外交与国防安全",
       "lang": "en",
-      "count": 14,
+      "count": 15,
       "error": null
     },
     {
@@ -177,8 +177,8 @@
       "id": "gnews_en_society_culture",
       "name": "越南社会民生与文旅非遗",
       "lang": "en",
-      "count": 6,
-      "error": null
+      "count": 0,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "id": "bing_credit",
@@ -191,20 +191,20 @@
       "id": "bing_defense_diplomacy",
       "name": "防务与外交（Bing）",
       "lang": "en",
-      "count": 6,
+      "count": 7,
       "error": null
     }
   ],
   "fx": {
     "snap_date": "2026-12-13",
-    "as_of": "2026-12-13 02:26",
+    "as_of": "2026-12-13 08:45",
     "source": "Vietcombank",
     "currency": "VND",
     "items": [
       {
         "snap_date": "2026-12-13",
         "source": "Vietcombank",
-        "as_of": "2026-12-13 02:26",
+        "as_of": "2026-12-13 08:45",
         "code": "USD",
         "buy": 25840.0,
         "transfer": 25870.0,
@@ -214,7 +214,7 @@
       {
         "snap_date": "2026-12-13",
         "source": "Vietcombank",
-        "as_of": "2026-12-13 02:26",
+        "as_of": "2026-12-13 08:45",
         "code": "CNY",
         "buy": 3803.44,
         "transfer": 3841.86,
@@ -224,7 +224,7 @@
       {
         "snap_date": "2026-12-13",
         "source": "Vietcombank",
-        "as_of": "2026-12-13 02:26",
+        "as_of": "2026-12-13 08:45",
         "code": "EUR",
         "buy": 27485.28,
         "transfer": 27762.91,
@@ -234,7 +234,7 @@
       {
         "snap_date": "2026-12-13",
         "source": "Vietcombank",
-        "as_of": "2026-12-13 02:26",
+        "as_of": "2026-12-13 08:45",
         "code": "JPY",
         "buy": 155.83,
         "transfer": 157.4,
@@ -243,11 +243,74 @@
       }
     ]
   },
-  "curated_count": 7,
-  "high_shocks": 1,
+  "curated_count": 23,
+  "high_shocks": 2,
   "archive_count": 2000,
   "pdf": "briefing_latest.pdf",
   "articles": [
+    {
+      "id": "29d310e8c7b43dfc",
+      "url": "https://vietnamnet.vn/doi-tac-nuoc-ngoai-mong-muon-mua-vu-khi-do-viet-nam-che-tao-2584596.html",
+      "source_id": "vietnamnet_vi_pol",
+      "source_name": "VietnamNet 政治",
+      "lang": "vi",
+      "raw_title": "Đối tác nước ngoài đánh giá cao năng lực tự chủ của công nghiệp quốc phòng Việt Nam",
+      "raw_summary": "Tại Triển lãm Quốc phòng quốc tế Việt Nam, nhiều đối tác nước ngoài bất ngờ trước khả năng nghiên cứu, sản xuất các loại vũ khí tích hợp hệ thống, có hàm lượng công nghệ nền, công nghệ lõi cao của Việt Nam.",
+      "image_url": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/12/doi-tac-nuoc-ngoai-danh-gia-cao-nang-luc-tu-chu-cua-cong-nghiep-quoc-phong-viet-nam-2270.jpg?width=0&s=b8HbnmuIyDhR4UFFPEDfEg",
+      "published_at": "2026-12-12T22:34:00+00:00",
+      "fetched_at": "2026-12-13T01:41:24.085770+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "military",
+      "title": "外国合作伙伴高度评价越南国防工业自主能力",
+      "summary": "在越南国际防务展上，许多外国合作伙伴对越南自主研究和生产的高科技武器表示惊讶。",
+      "importance": 4,
+      "tags_json": "[\"越南国际防务展\", \"越南国防工业\"]",
+      "shock_level": "high",
+      "sentiment": "positive",
+      "sentiment_score": 0.8,
+      "policy_flag": true,
+      "entities_json": "[\"越南国际防务展\", \"越南国防工业\"]",
+      "first_shown_date": null,
+      "body_text": "Tại Triển lãm Quốc phòng quốc tế Việt Nam, nhiều đối tác nước ngoài bất ngờ trước khả năng nghiên cứu, sản xuất các loại vũ khí tích hợp hệ thống, có hàm lượng công nghệ nền, công nghệ lõi cao của Việt Nam.\n\nTriển lãm Quốc phòng quốc tế Việt Nam năm nay giới thiệu hàng trăm vũ khí, khí tài tiêu biểu do chính các đơn vị trong Quân đội nghiên cứu, chế tạo. Riêng Tổng cục Công nghiệp quốc phòng và Tập đoàn Công nghiệp - Viễn thông Quân đội (Viettel) giới thiệu gần 600 sản phẩm tự nghiên cứu, sản xuất, trong đó có 263 sản phẩm mới.\n\nHai đơn vị tiếp tục khẳng định những bước tiến trong nghiên cứu, làm chủ công nghệ sản xuất các loại vũ khí, trang bị kỹ thuật tiên tiến, hiện đại, đáp ứng yêu cầu nhiệm vụ của Quân đội.\n\nThiếu tướng Nguyễn Hồng Sơn - Cục trưởng Cục Quản lý công nghệ, Tổng cục Công nghiệp quốc phòng - đánh giá triển lãm mở ra nhiều cơ hội hợp tác nghiên cứu, sản xuất và chuyển giao công nghệ giữa công nghiệp quốc phòng Việt Nam với các đối tác quốc tế.\n\nTổng cục Công nghiệp quốc phòng mang đến hơn 500 sản phẩm tiêu biểu được nghiên cứu trong những năm gần đây. Các sản phẩm tập trung vào nhóm vũ khí, trang bị kỹ thuật tiên tiến, hiện đại, có tính tích hợp hệ thống cao, chứa đựng nhiều công nghệ nền, công nghệ lõi và hàm lượng khoa học công nghệ cao. Trong số này có các sản phẩm tàu quân sự, xe tăng, pháo tự hành, xe thiết giáp và hệ thống vũ khí thông minh.\n\nĐáng chú ý, Tổng cục giới thiệu mô hình tàu hộ vệ chống ngầm đa năng có lượng giãn nước 2.100 tấn, tầm hoạt động lớn. Toàn bộ vũ khí, trang bị kỹ thuật trên tàu đều do công nghiệp quốc phòng Việt Nam nghiên cứu, sản xuất.\n\nTrong lĩnh vực vũ khí trên bộ, các sản phẩm như xe tăng T1 , xe thiết giáp chở quân chiến đấu XTC-03 và tổ hợp pháo phản lực nhiệt áp PNA-2 cho thấy những bước tiến trong nghiên cứu, chế tạo các loại vũ khí có tính cơ động cao, hỏa lực mạnh và khả năng tích hợp công nghệ thông minh.\n\nMột số phương tiện có khả năng triển khai từ tàu đổ bộ, hoạt động trên mặt nước. Hệ thống vũ khí được trang bị máy tính đường đạn tích hợp trí tuệ nhân tạo, hỗ trợ tự động bám bắt mục tiêu và thực hiện nhiệm vụ trong nhiều điều kiện khác nhau, cả ngày lẫn đêm.\n\nĐáng chú ý, mức độ tự chủ đối với các loại vũ khí, trang bị được giới thiệu tại triển lãm cơ bản đạt khoảng 95%.\n\nThiếu tướng Nguyễn Hồng Sơn cho biết ngoại trừ một số loại động cơ chưa được đầu tư sản xuất do nhu cầu số lượng còn hạn chế, công nghiệp quốc phòng Việt Nam đã làm chủ các công nghệ nền tích hợp trên phương tiện.\n\nVới hệ thống phương tiện không người lái, Việt Nam có khả năng tự chủ toàn bộ các sản phẩm của hệ thống. Tuy nhiên, một số vật tư, linh kiện, trong đó có động cơ là những thành phần cần tiếp tục nghiên cứu, đầu tư sản xuất.\n\nĐiều này cho thấy năng lực nghiên cứu, chế tạo của công nghiệp quốc phòng Việt Nam đang từng bước chuyển biến theo hướng làm chủ các công nghệ có hàm lượng khoa học cao theo tinh thần của Nghị quyết số 57 của Bộ Chính trị, từ đó góp phần giảm phụ thuộc vào nguồn cung bên ngoài, tạo nền tảng phát triển các sản phẩm vũ khí, trang bị kỹ thuật hiện đại.\n\nNghiên cứu, sản xuất các phương tiện không người lái là một trong những hướng phát triển đáng chú ý của công nghiệp quốc phòng Việt Nam",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "在越南国际防务展览会上，许多外国合作伙伴对越南在研究和生产集成系统、高基础技术和核心技术武器方面的能力感到惊讶。\n\n今年的越南国际防务展览会展示了数百种由军队内部单位自主研发和制造的武器和装备。特别是总参谋部工业总局和越南军事-电信集团（Viettel）展示了近600种自主研发和生产的商品，其中263种是新产品。\n\n两家单位继续强调在研究和掌握先进和现代化武器及技术装备生产技术方面取得的进步，以满足军队的任务需求。\n\n总参谋部科技管理处处长阮红山少将评价，展览为越南防务工业与国际合作伙伴在研究、生产和转让技术方面的合作提供了许多机会。\n\n总参谋部带来了超过500种近年来研究的代表性产品，这些产品集中在先进和现代化的武器和技术装备上，具有高度集成系统的特点，包含许多基础技术和核心科技。其中，包括军舰、坦克、自行火炮、装甲车和智能武器系统等产品。\n\n值得一提的是，总参谋部展示了排水量为2100吨的多用途潜艇护卫舰模型，其活动范围广泛。舰上的所有武器和技术装备都是由越南防务工业自主研发和生产的。\n\n在地面武器领域，展出的坦克T1、装甲战斗车辆XTC-03和火箭炮PNA-2等产品展示了在研究和制造机动性高、火力强且具备智能技术的武器方面取得的进步。\n\n一些可以由登陆舰部署并在水面操作的装备也展示了其能力。这些武器装备配备了集成人工智能的弹道计算机，能够自动锁定目标并在多种条件下执行任务，无论是白天还是夜晚。\n\n值得注意的是，展出的武器装备基本实现了95%的自主化程度。\n\n越南人民军少将阮鸿山表示，除了由于数量有限而未投资生产的少数发动机外，越南国防工业已经掌握了各种装备的基础集成技术。\n\n在无人系统方面，越南能够完全自主生产整个系统的各种产品。然而，一些原材料和零部件，尤其是发动机，仍需进一步研究和生产。\n\n这表明越南国防工业的研究和制造能力正在逐步转向掌握高技术含量的技术，这与中央政治局第57号决议的精神相符，有助于减少对外供应的依赖，为开发现代武器和装备技术产品奠定基础。",
+      "tags": [
+        "越南国际防务展",
+        "越南国防工业"
+      ],
+      "entities": [
+        "越南国际防务展",
+        "越南国防工业"
+      ],
+      "detail_points": [
+        "越南国防工业展示了多种自主生产的先进武器和军事装备，包括多用途护卫舰、坦克、自行火炮和智能武器系统。",
+        "越南国家主席梁强率领高级代表团访问美国出席G相关峰会，并进行双边活动。",
+        "G相关峰会聚焦于增长、数字资产、经济政策、全球失衡、AI技术、能源安全、贸易平等等议题。",
+        "越南希望通过G相关峰会推动国际多边主义，增强与G相关国家的合作，促进全球经济治理改革。"
+      ],
+      "direct_url": "https://vietnamnet.vn/doi-tac-nuoc-ngoai-mong-muon-mua-vu-khi-do-viet-nam-che-tao-2584596.html",
+      "related_sources": [
+        {
+          "source_name": "VietnamNet 政治",
+          "url": "https://vietnamnet.vn/doi-tac-nuoc-ngoai-mong-muon-mua-vu-khi-do-viet-nam-che-tao-2584596.html"
+        },
+        {
+          "source_name": "Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbmtYODM1LUQzSE1CR0ZHczB6QzM5ZU5PV3lVOWhxdzBsWU1naUVvdlIzMm8wMXhGTjlzN1pzTTJRMWI4Yncxc3h2SzVXS0MzLVhzX3VKMExSSFZhV3U5LVlQWHl4Q0VlTi1jMmRBeU52MThXbUxYcWRJWWxRMHRFY1FtQTRkZk5jM3FRT25GNkhfTVF4ZE9TdnFmX3ZKTEFpWFJpUmtaTzlXME54cGc?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "merged_ids": [
+        "29d310e8c7b43dfc",
+        "c47bdaa1033aca58"
+      ],
+      "local_image": "images/29d310e8c7b43dfc.jpg"
+    },
     {
       "id": "a1434b794660d066",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2VUZqblIyRmRUZk1BQldrX3gtRF83a1ZHSGp2T3plLTdDSFRxMkc1MzVIeDhocmhfZjI2Y0xibExxRy1mWHlQS0laangzLWh0d2JyZVlSNkR3TDk2Yl9qYTk2Q0cxNGZyNkU4Z0JVYXJUbTZTMlhWNFYzSFUxUkU?oc=5",
@@ -273,7 +336,7 @@
       "sentiment_score": 0.9,
       "policy_flag": true,
       "entities_json": "[\"越南国产武器\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-13",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -300,6 +363,497 @@
       "local_image": ""
     },
     {
+      "id": "f0f080ed1d2ccce4",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNX0U4VE9xellwaU12elVtcWlUT1B3LXVvc1RXNHNtUXMzLUZnaS15S3RLN3NpOWVQTEpwVEhHWWlHamFValJrbTZjd2FkSXZqd2xmZEdSNmJGSkVleVRXN3NndVFOMFVLcWY5cHdrb2t6TU81dEZteU1vRXZQcUZ3bVYtaGZmUUpiMGNkNlU3NFBtblV1ei01YzRncm5lSVE0b3VFYm9yRHVMOFJwUmZPd1dkQmwwVmVDaWhGX29ucVVSUQ?oc=5",
+      "source_id": "gnews_en_policy",
+      "source_name": "Vietnam.vn",
+      "lang": "en",
+      "raw_title": "National Assembly Chairman Tran Thanh Man and his wife successfully concluded their official visit to the Russian Federation.",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-13T01:38:44+00:00",
+      "fetched_at": "2026-12-13T01:41:24.085770+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "diplomacy",
+      "title": "越南国会主席结束对俄罗斯的正式访问",
+      "summary": "越南国会主席陈青敏及其夫人成功完成对俄罗斯联邦的正式访问。",
+      "importance": 4,
+      "tags_json": "[\"越南国会主席陈青敏\", \"俄罗斯联邦\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.5,
+      "policy_flag": true,
+      "entities_json": "[\"越南国会主席陈青敏\", \"俄罗斯联邦\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "越南国会主席陈青敏",
+        "俄罗斯联邦"
+      ],
+      "entities": [
+        "越南国会主席陈青敏",
+        "俄罗斯联邦"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNX0U4VE9xellwaU12elVtcWlUT1B3LXVvc1RXNHNtUXMzLUZnaS15S3RLN3NpOWVQTEpwVEhHWWlHamFValJrbTZjd2FkSXZqd2xmZEdSNmJGSkVleVRXN3NndVFOMFVLcWY5cHdrb2t6TU81dEZteU1vRXZQcUZ3bVYtaGZmUUpiMGNkNlU3NFBtblV1ei01YzRncm5lSVE0b3VFYm9yRHVMOFJwUmZPd1dkQmwwVmVDaWhGX29ucVVSUQ?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNX0U4VE9xellwaU12elVtcWlUT1B3LXVvc1RXNHNtUXMzLUZnaS15S3RLN3NpOWVQTEpwVEhHWWlHamFValJrbTZjd2FkSXZqd2xmZEdSNmJGSkVleVRXN3NndVFOMFVLcWY5cHdrb2t6TU81dEZteU1vRXZQcUZ3bVYtaGZmUUpiMGNkNlU3NFBtblV1ei01YzRncm5lSVE0b3VFYm9yRHVMOFJwUmZPd1dkQmwwVmVDaWhGX29ucVVSUQ?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "f0f080ed1d2ccce4"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "2f59d85ef173617a",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZ2tOVDZ5X0s5NHhDSEM4eVRpQlpGSFlmdUdTMGtRcXBlN0hVa0RVSmM5MFI5dmpoaWlmeEhXTGJFY1Q5Nmg0b2ZUbkNmSURIOU15Z3VzUWYyeWJxZE5Tc05Hay0zUUhVVC1veE5xZU9rc1BCSC1CSExHaWo4RUkybGRmOTVLbGVjX196bUhnWUF2Uy1QZnM2ZHE1MHJaNEk?oc=5",
+      "source_id": "gnews_en_policy",
+      "source_name": "Vietnam.vn",
+      "lang": "en",
+      "raw_title": "The State Bank of Vietnam proposes new regulations on controlling accounting data and annual settlements.",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-13T01:38:41+00:00",
+      "fetched_at": "2026-12-13T01:41:24.085770+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "越南国家银行提议新会计数据控制和年度结算规定",
+      "summary": "越南国家银行提议新的会计数据控制和年度结算规定。",
+      "importance": 4,
+      "tags_json": "[\"越南国家银行\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.4,
+      "policy_flag": true,
+      "entities_json": "[\"越南国家银行\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "越南国家银行"
+      ],
+      "entities": [
+        "越南国家银行"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZ2tOVDZ5X0s5NHhDSEM4eVRpQlpGSFlmdUdTMGtRcXBlN0hVa0RVSmM5MFI5dmpoaWlmeEhXTGJFY1Q5Nmg0b2ZUbkNmSURIOU15Z3VzUWYyeWJxZE5Tc05Hay0zUUhVVC1veE5xZU9rc1BCSC1CSExHaWo4RUkybGRmOTVLbGVjX196bUhnWUF2Uy1QZnM2ZHE1MHJaNEk?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZ2tOVDZ5X0s5NHhDSEM4eVRpQlpGSFlmdUdTMGtRcXBlN0hVa0RVSmM5MFI5dmpoaWlmeEhXTGJFY1Q5Nmg0b2ZUbkNmSURIOU15Z3VzUWYyeWJxZE5Tc05Hay0zUUhVVC1veE5xZU9rc1BCSC1CSExHaWo4RUkybGRmOTVLbGVjX196bUhnWUF2Uy1QZnM2ZHE1MHJaNEk?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "2f59d85ef173617a"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "56726e70c36ac2d4",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNeXQ0UW5WM0JRaWJyeF9QUDZocDJYS2hxb0VabDFaM2hvZEZla3J0ckNGWVE1QXBCX1hhVDR2MEhiUDRFREpNX1pxZDY5anA5MHRXamt4ZmZ5Q09mRDV5STRfU2pod0IzZHU2Z1ZITUtpQVc2d2hFZ3JqWXNCT25DTE43MDNjWlY4SHU3b3dHYlZTWjRFejJjZW1GeDFJWGlIZERHLUxUX1g1X2lyREVnQllxRHRROFRyR1BlbHo2bGdsZkJobFFXTWJXNG1zZmxmbFE?oc=5",
+      "source_id": "gnews_en_politics",
+      "source_name": "Tuoi Tre News",
+      "lang": "en",
+      "raw_title": "Party General Secretary, President To Lam arrives in Miami for activities in United States",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-13T00:47:00+00:00",
+      "fetched_at": "2026-12-13T01:41:24.085770+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "diplomacy",
+      "title": "苏林抵达美国迈阿密进行活动",
+      "summary": "苏林抵达美国迈阿密进行相关活动。",
+      "importance": 4,
+      "tags_json": "[\"苏林\", \"美国\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.5,
+      "policy_flag": true,
+      "entities_json": "[\"苏林\", \"美国\"]",
+      "first_shown_date": null,
+      "body_text": "As host of APEC 2027, Vietnam's participation in the G20 Summit also provides an important opportunity to enhance exchanges and garner support from G20 members and partners for its initiatives and ...",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "https://en.vietnamplus.vn/party-general-secretary-president-to-lam-arrives-in-miami-for-activities-in-united-states-post357101.vnp",
+      "body_zh": "作为2027年APEC东道主，越南参加G20峰会也为增强与G20成员国及伙伴的支持，推动其倡议和...",
+      "tags": [
+        "苏林",
+        "美国"
+      ],
+      "entities": [
+        "苏林",
+        "美国"
+      ],
+      "detail_points": [
+        "越南国家主席梁强访问美国迈阿密，参加G20峰会。",
+        "梁强将与G20成员国领导人和嘉宾讨论全球经济问题。",
+        "梁强将传达越南支持多边主义和国际合作的信息。",
+        "越南希望通过G20峰会加强与G20国家的关系，推动全球经济治理改革。"
+      ],
+      "direct_url": "https://en.vietnamplus.vn/party-general-secretary-president-to-lam-arrives-in-miami-for-activities-in-united-states-post357101.vnp",
+      "related_sources": [
+        {
+          "source_name": "Tuoi Tre News",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNeXQ0UW5WM0JRaWJyeF9QUDZocDJYS2hxb0VabDFaM2hvZEZla3J0ckNGWVE1QXBCX1hhVDR2MEhiUDRFREpNX1pxZDY5anA5MHRXamt4ZmZ5Q09mRDV5STRfU2pod0IzZHU2Z1ZITUtpQVc2d2hFZ3JqWXNCT25DTE43MDNjWlY4SHU3b3dHYlZTWjRFejJjZW1GeDFJWGlIZERHLUxUX1g1X2lyREVnQllxRHRROFRyR1BlbHo2bGdsZkJobFFXTWJXNG1zZmxmbFE?oc=5"
+        },
+        {
+          "source_name": "Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVm4yRkFpRGhIUmFCdHRJQi1wektLLWxESVV6b2dWNkp2cW9GanRCUy05dHd3dTdiTDREckJMZnBMN0hETFZxeDEwV21HamZITGdEYkhFbHo3MEpPU2lQdkwyYXZjYWotb3BKY2xRQUFjRnpIb1psT0hfRi11clBpLWNSQnlDZmlEalRsaVo5X0RSY1lyWXc?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "merged_ids": [
+        "56726e70c36ac2d4",
+        "b641484d3129bbf2"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "9e68304c096461c9",
+      "url": "https://vietnamnet.vn/tong-bi-thu-chu-tich-nuoc-to-lam-den-miami-my-2584646.html",
+      "source_id": "vietnamnet_vi_pol",
+      "source_name": "VietnamNet 政治",
+      "lang": "vi",
+      "raw_title": "Tổng Bí thư, Chủ tịch nước Tô Lâm đến Miami, bắt đầu các hoạt động tại Mỹ",
+      "raw_summary": "Chiều 12/12 (giờ địa phương, tức rạng sáng nay giờ Việt Nam), Tổng Bí thư, Chủ tịch nước Tô Lâm và đoàn đại biểu cấp cao Việt Nam đã đến thành phố Miami (Florida, Mỹ), bắt đầu các hoạt động tham dự hội nghị thượng đỉnh G20.",
+      "image_url": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/13/tong-bi-thu-chu-tich-nuoc-to-lam-den-miami-bat-dau-cac-hoat-dong-tai-my-445.jpg?width=0&s=eVYg_qOvN7Hp2rr11dcZvQ",
+      "published_at": "2026-12-13T00:15:42+00:00",
+      "fetched_at": "2026-12-13T01:41:24.085770+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "diplomacy",
+      "title": "越南国家主席访问美国出席G20峰会并进行双边活动",
+      "summary": "越南国家主席苏林及其代表团访问美国，出席G20峰会并进行双边活动。G20是全球主要经济体的重要交流平台。",
+      "importance": 4,
+      "tags_json": "[\"越南国家主席\", \"苏林\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"越南国家主席\", \"苏林\", \"G20峰会\"]",
+      "first_shown_date": null,
+      "body_text": "Chiều 12/12 (giờ địa phương, tức rạng sáng nay giờ Việt Nam), Tổng Bí thư, Chủ tịch nước Tô Lâm và đoàn đại biểu cấp cao Việt Nam đã đến thành phố Miami (Florida, Mỹ), bắt đầu các hoạt động tham dự hội nghị thượng đỉnh G20.\n\nTổng Bí thư, Chủ tịch nước Tô Lâm và đoàn cũng sẽ có các hoạt động song phương tại Mỹ.\n\nG20 là diễn đàn quy tụ các nền kinh tế phát triển và mới nổi hàng đầu thế giới, chiếm khoảng 85% GDP và hai phần ba dân số toàn cầu. Đây là cơ chế quan trọng để các nền kinh tế lớn trao đổi, phối hợp chính sách và cùng tìm kiếm giải pháp cho những vấn đề chung của kinh tế thế giới.\n\nChương trình nghị sự hội nghị năm nay tập trung vào 4 trụ cột gồm: tăng trưởng và gỡ bỏ các rào cản quy định, chú trọng tài sản số, các chính sách kinh tế, cải cách vì tăng trưởng và vấn đề mất cân đối toàn cầu; công nghệ và đổi mới sáng tạo, trong đó chú trọng trí tuệ nhân tạo (AI); năng lượng, chú trọng vai trò của nhiên liệu hóa thạch và an ninh năng lượng; thương mại, tập trung bảo đảm cạnh tranh bình đẳng.\n\nTổng Bí thư, Chủ tịch nước sẽ cùng nguyên thủ các quốc gia, các lãnh đạo G20 và các nước khách mời trao đổi, đánh giá sâu sắc về bức tranh chung của kinh tế thế giới hiện nay, những vấn đề lớn đang đặt ra, tìm ra các giải pháp thúc đẩy tăng trưởng và tăng cường hợp tác toàn cầu trong các lĩnh vực then chốt như năng lượng, khoa học công nghệ, đổi mới sáng tạo…\n\nTổng Bí thư, Chủ tịch nước Tô Lâm tham dự hội nghị sẽ chuyển tải thông điệp mạnh mẽ của Việt Nam tiếp tục đề cao chủ nghĩa đa phương, đề cao hợp tác quốc tế, sự tham gia bình đẳng của các quốc gia, không phân biệt quy mô hay trình độ phát triển.\n\nViệt Nam cũng mong muốn đóng góp tiếng nói cùng các nước G20 thúc đẩy cải cách các thể chế kinh tế - tài chính quốc tế theo hướng thích ứng và quản trị hiệu quả hơn các vấn đề mới đang nổi lên, tăng cường tính đại diện, minh bạch, đáp ứng phù hợp hơn nhu cầu của các nước đang phát triển.\n\nTham dự hội nghị cũng là dịp quan trọng để Tổng Bí thư, Chủ tịch nước Tô Lâm gặp gỡ, tiếp xúc với các nguyên thủ quốc gia và lãnh đạo các nước G20 và các đối tác nhằm tiếp tục tăng cường tin cậy chính trị, thúc đẩy quan hệ song phương một cách thực chất, đột phá, nhất là mở rộng thị trường, thu hút nguồn vốn, công nghệ,… tạo động lực cho việc thực hiện mục tiêu tăng trưởng.\n\nBộ Ngoại giao cho biết, từ ngày 10-12/12, Thứ trưởng Ngoại giao Nguyễn Minh Hằng đã dẫn đầu đoàn công tác liên ngành của Bộ Ngoại giao và Bộ Tài chính tham dự hội nghị quan chức cao cấp G20 (hội nghị Sherpa) lần thứ tư tại Miami.\n\nĐây là hội nghị Sherpa cuối cùng trong năm 2026 nhằm hoàn tất quá trình chuẩn bị cho Hội nghị thượng đỉnh G20 sẽ diễn ra từ ngày 14-15/12. Tham dự hội nghị có quan chức cao cấp các thành viên G20 và nước khách mời, trong đó có Việt Nam.\n\nDưới sự chủ trì của nước chủ nhà Mỹ, hội nghị đã rà soát kết quả hợp tác G20 trong năm 2026 và tập trung trao đổi nội dung văn kiện chung dự kiến sẽ được trình lên lãnh đạo các nước tham dự hội nghị thượng đỉnh G20. Đồng thời, quan chức cao cấp các nước cũng tham gia chương trình khảo sát địa điểm tổ chức Hội nghị thượng đỉnh tại Khu nghỉ dưỡng Trump National Doral Miami.\n\nNhân dịp tham dự, Thứ trưởng Nguyễn Minh Hằng đã có các cuộc gặp",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "越南国家主席",
+        "苏林"
+      ],
+      "entities": [
+        "越南国家主席",
+        "苏林",
+        "G20峰会"
+      ],
+      "detail_points": [],
+      "direct_url": "https://vietnamnet.vn/tong-bi-thu-chu-tich-nuoc-to-lam-den-miami-my-2584646.html",
+      "related_sources": [
+        {
+          "source_name": "VietnamNet 政治",
+          "url": "https://vietnamnet.vn/tong-bi-thu-chu-tich-nuoc-to-lam-den-miami-my-2584646.html"
+        },
+        {
+          "source_name": "VnExpress 综合新闻",
+          "url": "https://e.vnexpress.net/news/news/politics/vietnam-top-leader-arrives-in-miami-for-g20-summit-bilateral-engagements-in-us-5155317.html"
+        }
+      ],
+      "source_count": 2,
+      "merged_ids": [
+        "9e68304c096461c9",
+        "eda915e9d74b1f9d"
+      ],
+      "local_image": "images/9e68304c096461c9.jpg"
+    },
+    {
+      "id": "70aac7160e29ff8f",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9jMi1HckZ1cDFxR3hNVzBDeVZPRXY3Wmd6QTFhZVNSQXU3OGdXd1dZc0xPU1hwYjJyNXA0Skl4ZzNvNkpHMUQzbDZ6amZ3UlJuT3VMakFyY2ozZzZK?oc=5",
+      "source_id": "gnews_zh_finance",
+      "source_name": "Vietnam+ (VietnamPlus)",
+      "lang": "zh",
+      "raw_title": "越共中央总书记、国家主席苏林抵达迈阿密 开始访美行程",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-12T23:00:29+00:00",
+      "fetched_at": "2026-12-13T01:41:24.085770+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "diplomacy",
+      "title": "苏林抵达迈阿密 开始访美行程",
+      "summary": "苏林抵达迈阿密，开始访美行程。",
+      "importance": 4,
+      "tags_json": "[\"苏林\", \"迈阿密\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.5,
+      "policy_flag": true,
+      "entities_json": "[\"苏林\", \"迈阿密\", \"访美\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "苏林",
+        "迈阿密"
+      ],
+      "entities": [
+        "苏林",
+        "迈阿密",
+        "访美"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9jMi1HckZ1cDFxR3hNVzBDeVZPRXY3Wmd6QTFhZVNSQXU3OGdXd1dZc0xPU1hwYjJyNXA0Skl4ZzNvNkpHMUQzbDZ6amZ3UlJuT3VMakFyY2ozZzZK?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Vietnam+ (VietnamPlus)",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9jMi1HckZ1cDFxR3hNVzBDeVZPRXY3Wmd6QTFhZVNSQXU3OGdXd1dZc0xPU1hwYjJyNXA0Skl4ZzNvNkpHMUQzbDZ6amZ3UlJuT3VMakFyY2ozZzZK?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "70aac7160e29ff8f"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "d7ed17bfc3fe595b",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTUN3UGxEcS04dTBqdWJ4Zm90c2xSejNFdU9UaDBzd1QzeWdJNjl1ZXM0bk1UOHVDa2k3dVBUcVJKT240aUlvY1NqblNIdDh5M2xha0dxVlo4RE5HNTJpTVN4ajZFR0RMTTFmZjZ6bmFYUTRuSTRvMEFkMm5IUzJ6eGllZW9PQm03SGZLbmhwSWF3ZGRlWkNWRXlMZFRpX0d2VnVBOWJQSUxBb1FQbzVv?oc=5",
+      "source_id": "gnews_en_policy",
+      "source_name": "Vietnam.vn",
+      "lang": "en",
+      "raw_title": "The Speaker of the National Assembly receives the delegation of the Russia-Vietnam Friendship Association and the Russian Veterans Association.",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-12T22:34:33+00:00",
+      "fetched_at": "2026-12-13T01:41:24.085770+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "diplomacy",
+      "title": "越南国会主席会见俄罗斯友协和退伍军人协会代表团",
+      "summary": "越南国会主席会见了俄罗斯友协和退伍军人协会的代表团。",
+      "importance": 4,
+      "tags_json": "[\"越南国会主席\", \"俄罗斯友协\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.7,
+      "policy_flag": true,
+      "entities_json": "[\"越南国会主席\", \"俄罗斯友协\", \"退伍军人协会\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "越南国会主席",
+        "俄罗斯友协"
+      ],
+      "entities": [
+        "越南国会主席",
+        "俄罗斯友协",
+        "退伍军人协会"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTUN3UGxEcS04dTBqdWJ4Zm90c2xSejNFdU9UaDBzd1QzeWdJNjl1ZXM0bk1UOHVDa2k3dVBUcVJKT240aUlvY1NqblNIdDh5M2xha0dxVlo4RE5HNTJpTVN4ajZFR0RMTTFmZjZ6bmFYUTRuSTRvMEFkMm5IUzJ6eGllZW9PQm03SGZLbmhwSWF3ZGRlWkNWRXlMZFRpX0d2VnVBOWJQSUxBb1FQbzVv?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTUN3UGxEcS04dTBqdWJ4Zm90c2xSejNFdU9UaDBzd1QzeWdJNjl1ZXM0bk1UOHVDa2k3dVBUcVJKT240aUlvY1NqblNIdDh5M2xha0dxVlo4RE5HNTJpTVN4ajZFR0RMTTFmZjZ6bmFYUTRuSTRvMEFkMm5IUzJ6eGllZW9PQm03SGZLbmhwSWF3ZGRlWkNWRXlMZFRpX0d2VnVBOWJQSUxBb1FQbzVv?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "d7ed17bfc3fe595b"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "589550df1959570d",
+      "url": "https://vietnamnet.vn/uav-nang-1-5-tan-co-toc-do-toi-200km-h-tung-bay-ra-truong-sa-2584355.html",
+      "source_id": "vietnamnet_vi_pol",
+      "source_name": "VietnamNet 政治",
+      "lang": "vi",
+      "raw_title": "UAV nặng 1,5 tấn có tốc độ tới 200km/h, từng bay ra Trường Sa",
+      "raw_summary": "Tại Triển lãm Quốc phòng quốc tế Việt Nam 2026, Tập đoàn Công nghiệp - Viễn thông Quân đội (Viettel) giới thiệu nhiều dòng UAV, từ thiết bị bay nhỏ gọn dành cho cá nhân đến máy bay không người lái có sải cánh 17m.",
+      "image_url": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/12/h-tung-bay-ra-truong-sa-1942.jpg?width=0&s=Pq-jv-_kROw11UzVQxOWCQ",
+      "published_at": "2026-12-12T22:16:00+00:00",
+      "fetched_at": "2026-12-13T01:41:24.085770+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "military",
+      "title": "越南国防工业展示新型无人机",
+      "summary": "越南国防工业展示新型无人机，具体细节与最新进展请查阅原文报道。",
+      "importance": 4,
+      "tags_json": "[\"越南国防工业\", \"VTUAV-MALE无人机\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": false,
+      "entities_json": "[\"越南国防工业\", \"VTUAV-MALE无人机\"]",
+      "first_shown_date": null,
+      "body_text": "Tại Triển lãm Quốc phòng quốc tế Việt Nam 2026, Tập đoàn Công nghiệp - Viễn thông Quân đội (Viettel) giới thiệu nhiều dòng UAV, từ thiết bị bay nhỏ gọn dành cho cá nhân đến máy bay không người lái có sải cánh 17m.\n\nSo với kỳ triển lãm năm 2024, danh mục máy bay không người lái của Viettel năm nay được mở rộng đáng kể, trải dài từ các dòng UAV trinh sát cấp chiến thuật, UAV vận tải đến UAV đa năng tầm xa và UAV chiến đấu cấp chiến dịch, do đội ngũ kỹ sư Việt Nam phát triển\n\nNổi bật tại khu vực trưng bày trong nhà là UAV đa năng tầm xa VTUAV-MALE với sải cánh lên tới 17m, chiều dài 8,5m, khối lượng cất cánh tối đa 1,5 tấn, tốc độ tới 200km/h và mang 400kg tải hữu ích (quang điện tử, radar, trinh sát điện tử, chuyển tiếp thông tin, vũ khí).\n\nTập đoàn hiện tự chủ nhiều công nghệ lõi từ thân vỏ, điều khiển đến cảm biến.\n\nSở hữu kích thước tương đương một máy bay cỡ nhỏ, VTUAV-MALE được phát triển cho các nhiệm vụ kéo dài trên nhiều môi trường, từ đất liền đến biển, đảo. Khả năng tích hợp linh hoạt nhiều loại trang bị như thiết bị quang điện tử, ra đa, trinh sát điện tử, chuyển tiếp thông tin và vũ khí, cho phép UAV đảm nhiệm đa dạng chức năng thay vì chỉ phục vụ một mục đích duy nhất.\n\nThượng tá Nguyễn Hoàng Việt - Trưởng phòng Kinh doanh K1, Tổng công ty Công nghiệp công nghệ cao Viettel - cho biết thiết bị đã hoàn tất nghiệm thu, thử nghiệm và thực hiện nhiều chuyến bay ra Trường Sa. Thượng tá Việt cho hay có thể so sánh UAV đa năng này giống như một vệ tinh cỡ nhỏ bay ở tầm thấp, do thấp hơn vệ tinh nên độ quan sát ở dưới sẽ rõ nét hơn.\n\nNgoài nhiệm vụ quân sự, VTUAV-MALE còn hữu ích trong phòng chống thiên tai, giúp trinh sát vạch tuyến đường cứu hộ an toàn và phủ sóng di động cho những vùng bị chia cắt.\n\nViettel cũng mang tới triển lãm 3 mẫu UAV trinh sát cấp chiến thuật gồm VTUAV-R20, VTUAV-QR7 và VTUAV-QR20. Nhóm sản phẩm thể hiện sự đa dạng hóa thiết kế UAV, từ cánh bằng đến đa cánh quạt, phù hợp với các nhu cầu quan sát, giám sát khác nhau.\n\nCả 3 sản phẩm đều được trưng bày dưới dạng sản phẩm thật tại gian trưng bày trong nhà.\n\nKhông chỉ phục vụ nhu cầu quan sát, UAV còn có thể trở thành phương tiện vận chuyển hàng hóa tới những nơi đường bộ khó tiếp cận. Tại triển lãm năm nay, có 3 phiên bản UAV vận tải VTUAV-QC50, VTUAV-QC100 và VTUAV-QC150, hướng tới các ứng dụng hậu cần, vận chuyển hàng hóa khẩn cấp và cứu trợ thiên tai.\n\nCác sản phẩm được tích hợp công nghệ giám sát tải, hỗ trợ ổn định hàng hóa, cảm biến tránh va chạm và dù cứu hộ.\n\nMột sản phẩm khác được giới thiệu tại triển lãm năm nay là mô hình UAV chiến đấu cấp chiến dịch VTUAV-C20. Sự xuất hiện của sản phẩm bổ sung một phân khúc chuyên biệt vào danh mục máy bay không người lái của Viettel tại VDE 2026.\n\nVTUAV-C20 có sải cánh 2,6m, chiều dài 3,5m, khối lượng cất cánh tối đa 200kg và tải tối đa 20kg. Theo thông số công bố, máy bay có cự ly hoạt động 500km, thời gian bay liên tục tối đa 4 giờ.\n\nTại Triển lãm Quốc phòng quốc tế Việt Nam 2026, VTUAV-C20 được giới thiệu dưới dạng mô hình.\n\nTại lễ khai mạc triển lãm diễn ra ngày 10/12, các UAV do Viettel nghiên cứu, chế tạo dự kiến phối hợp trình diễn cùng các trực thăng của Quân chủng Phòng không - Không quân. Đây là nội dung mới tro",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "在2026年越南国际国防展览会上，越南军事电信工业集团（Viettel）展示了多种型号的无人机，从个人使用的便携式飞行器到翼展达17米的大型无人机。\n\n与2024年的展览相比，Viettel今年展示的无人机种类显著增加，涵盖了战术侦察无人机、运输无人机、远程多用途无人机和战役级战斗无人机，这些机型均由越南工程师团队自主研发。\n\n在室内展区最引人注目的是VTUAV-MALE远程多用途无人机，其翼展达到17米，长度为8.5米，最大起飞重量为1.5吨，最高速度可达200公里/小时，并可携带400公斤的有效载荷（包括光电设备、雷达、电子侦察设备、信息中继和武器）。\n\n目前，Viettel在机身、控制和传感器技术方面实现了许多核心技术的自主。\n\nVTUAV-MALE的尺寸与小型飞机相当，适用于多种环境任务，从陆地到海洋和岛屿。该无人机能够灵活集成多种设备，如光电设备、雷达、电子侦察设备、信息中继和武器，使其能够承担多种功能，而不仅仅是单一任务。\n\nViettel高科技工业总公司销售部K1主任阮黄越上校表示，该设备已经通过了验收测试和飞行试验，并多次飞往西沙群岛。阮黄越上校认为，这款多用途无人机可以与小型卫星相提并论，由于其飞行高度较低，因此在低空观察方面更为清晰。\n\n除了军事任务，VTUAV-MALE 还在防灾减灾中发挥作用，帮助侦察并规划安全的救援路线，以及为被分割地区提供移动通信覆盖。\n\nViettel 还带来了 3 款战术侦察无人机 VTUAV-R20、VTUAV-QR7 和 VTUAV-QR20 参展。这些产品展示了无人机设计的多样化，从固定翼到多旋翼，以满足不同的观察和监控需求。\n\n这三款产品都在室内展览馆以实物形式展出。\n\n除了用于观察，无人机还可以作为运输工具，将货物运送到难以到达的地方。今年的展览中，有 3 个版本的 VTUAV-QC50、VTUAV-QC100 和 VTUAV-QC150 运输无人机，旨在满足后勤、紧急货物运输和救灾应用的需求。\n\n这些产品集成了负载监控技术，支持货物稳定，配备了防碰撞传感器和降落伞救援装置。\n\n今年展览还展示了 VTUAV-C20 战役级战斗无人机的模型。该产品的出现为 Viettel 在 VDE 2026 的无人机产品线增添了专门细分市场。",
+      "tags": [
+        "越南国防工业",
+        "VTUAV-MALE无人机"
+      ],
+      "entities": [
+        "越南国防工业",
+        "VTUAV-MALE无人机"
+      ],
+      "detail_points": [
+        "越南国防工业在国际防务展上展示多种新型无人机，包括VTUAV-MALE等型号，展示其在军事和救灾领域的应用潜力。",
+        "VTUAV-MALE无人机具备相关米翼展、相关米长、相关吨最大起飞重量和相关公里/小时的速度，可携带相关公斤有效载荷。",
+        "越南国防工业已实现多项关键技术的自主，包括无人机的机身、控制和传感器技术。",
+        "无人机不仅用于军事任务，还适用于灾害救援和通信覆盖等民用领域。"
+      ],
+      "direct_url": "https://vietnamnet.vn/uav-nang-1-5-tan-co-toc-do-toi-200km-h-tung-bay-ra-truong-sa-2584355.html",
+      "related_sources": [
+        {
+          "source_name": "VietnamNet 政治",
+          "url": "https://vietnamnet.vn/uav-nang-1-5-tan-co-toc-do-toi-200km-h-tung-bay-ra-truong-sa-2584355.html"
+        },
+        {
+          "source_name": "VnExpress 越文财经",
+          "url": "https://vnexpress.net/dai-gia-ban-le-thai-lan-thu-1-ty-usd-o-viet-nam-5155537.html"
+        }
+      ],
+      "source_count": 2,
+      "merged_ids": [
+        "589550df1959570d",
+        "a1ed2599cadff590"
+      ],
+      "local_image": "images/589550df1959570d.jpg"
+    },
+    {
+      "id": "a5fd4159065d68f4",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWDdNMFZERGx5dlZmcXltem10cUVrWW5lbUNrNzRFbk5SOVRsaU9HZU01MTFEbFpfTWRGQTd5YXl1THA2VHE3WVBUOFIxR0RKNjBBX00ta2FpZkFqT18zTEhfS0VXSGJybk9jUHg0c0hESjBTLTNwejdRN1Iwa0hlckstQ3ZOYnpjWm44UV9RLXVPRU1qTWt4QzBDVnBNbU5aRmNwWFNQakZwNGpfX2tGa1dRaS1YVEVN?oc=5",
+      "source_id": "gnews_en_trade",
+      "source_name": "Reuters",
+      "lang": "en",
+      "raw_title": "Trump to sign trade deal with Vietnam during G20 summit, White House says",
+      "raw_summary": "",
+      "image_url": "https://www.bing.com/th?id=ONUT.J3Mzr1MbLnfOgWmCCw7Gjw&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-12T20:00:32+00:00",
+      "fetched_at": "2026-12-13T01:41:24.085770+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "特朗普在G20峰会期间签署对越贸易协议",
+      "summary": "特朗普在G20峰会上签署对越贸易协议。",
+      "importance": 4,
+      "tags_json": "[\"越南\", \"特朗普\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"越南\", \"特朗普\", \"G20峰会\"]",
+      "first_shown_date": null,
+      "body_text": "By Andrea Shalal, Steve Holland and Doina Chiacu\n\nDORAL, Florida, Dec 12 (Reuters) - US President Donald Trump will sign a trade agreement with Vietnam during next week's G20 leaders' summit as negotiators make progress on a similar deal with India, US officials said on Saturday, but no announcements were expected on US-China ties.\n\nThe meeting will end the United States' rotating presidency of the Group of 20 major economies, with Britain to take the helm next year. Trump has sought to narrow the group's focus to pro-growth policies and deregulation this year.\n\nIn addition to the agreement that Trump plans to sign with Vietnamese President To Lam, there is a \"good chance\" that negotiators could announce \"substantial completion of a trade deal\" with Indian Prime Minister Narendra Modi, a US official said.\n\n\"We've had a lot of positive conversations with them over the past few days, closing out text and nailing down commitments, so we feel pretty positive about that,\" the official said, adding that discussions will continue in coming days.\n\nTrump will hold bilateral meetings with Turkish President Tayyip Erdogan and Chinese President Xi Jinping during the two-day gathering at his Trump National Doral Miami golf resort near Miami, White House spokeswoman Anna Kelly told reporters.\n\nTRUMP EXPECTS TO EXTEND CHINA TRUCE\n\nKelly said she expected that no announcement on US-China relations would be made after Trump's dinner on Tuesday with Xi, their fourth meeting this year. \"The two leaders will continue to set the tone for a fair and reciprocal economic relationship between our two countries,\" she said.\n\nTrump and Xi are likely to discuss artificial intelligence, economics and geopolitics in broad terms, and take stock of the current trade deal, another US official said.\n\nThe US leader has said he expects to extend a truce that is limiting US-China tariffs imposed during his second term to 20%, but no \"giant negotiation\" was expected before the current terms end on January 10, the official added.\n\n\"Our sense is that if things continue on the trajectory where they've been, where the Chinese have been stepping up their (agricultural) purchases, they've been ensuring the flow of critical minerals, then there's no reason not to extend the truce, and that's what we hope happens,\" the official said.\n\nTrump will also meet jointly with the leaders of Armenia, Azerbaijan, Uzbekistan and Kazakhstan, who will sign a declaration on the importance of building lasting peace and prosperity across Central Asia and the South Caucasus region, Kelly said.\n\nThe leaders will commit to further advancing a trade and transportation route connecting their region, she said. Trump launched the route during an Armenia-Azerbaijan peace summit he hosted at the White House in 2025.\n\nTrump is due to arrive late on Saturday in Florida, where he will be joined by Vice President JD Vance, Treasury Secretary Scott Bessent, and Secretary of State Marco Rubio, as well as other top cabinet officials.\n\nVance will proclaim the end of the era of globalism in remarks to top US industry executives at Trump's Doral golf resort during an event hosted by the Business Roundtable. Bessent and oth",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "https://www.msn.com/en-us/news/news/trump-to-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says/ar-AA2jqdwm",
+      "body_zh": "特朗普在G20峰会期间签署对越贸易协议\n\n由 Andrea Shalal, Steve Holland 和 Doina Chiacu 报道\n\n佛罗里达州达拉尔，2022年12月12日（路透社）- 美国总统唐纳德·特朗普将在下周举行的G20领导人峰会上签署一项与越南的贸易协议，美国官员周六表示，谈判人员正在与印度就类似协议取得进展，但预计不会宣布美国与中国的关系进展。\n\n此次会议将结束美国作为二十国集团主要经济体轮值主席国的任期，英国将在明年接任。特朗普今年希望将该集团的关注点缩小到促进增长的政策和减少监管。\n\n除了特朗普计划与越南苏林总统签署的协议外，美国官员表示，与印度总理纳伦德拉·莫迪达成“贸易协议”的“实质性完成”也“有很大机会”。\n\n“我们过去几天与他们进行了许多积极的对话，完成了文本并确定了承诺，所以我们对此感到非常乐观，”该官员说，并补充说讨论将在未来几天继续进行。\n\n特朗普将在迈阿密附近特朗普全国达拉尔迈阿密高尔夫度假村举行的为期两天的会议期间分别与土耳其总统塔伊普·埃尔多安和中国国家主席习近平举行双边会晤，白宫发言人安娜·凯利对记者说。\n\n特朗普在G20峰会期间签署对越贸易协议\n\n凯利表示，预计在周二特朗普与习近平的晚餐会后不会宣布中美关系的任何声明。这是他们今年的第四次会面。“两国领导人将继续为两国之间公平和互惠的经济关系定下基调，”她说。\n\n据另一位美国官员称，特朗普和习近平可能会就人工智能、经济和地缘政治进行广泛的讨论，并对当前的贸易协议进行评估。”\n\n特朗普表示，他预计会将限制中美关税的停战期延长至20%，但另一位官员补充说，在当前条款于1月10日到期之前，不会进行“大规模谈判”。\n\n“我们感觉，如果事情继续沿着目前的轨迹发展，中国在农产品采购方面有所增加，并确保关键矿产的流通，那么延长停战期就没有理由，我们希望这种情况发生，”该官员说。”\n\n凯利还表示，特朗普还将与亚美尼亚、阿塞拜疆、乌兹别克斯坦和哈萨克斯坦的领导人会面，这些国家的领导人将签署一份关于在中亚和南高加索地区建立持久和平与繁荣的重要性的声明。",
+      "tags": [
+        "越南",
+        "特朗普"
+      ],
+      "entities": [
+        "越南",
+        "特朗普",
+        "G20峰会"
+      ],
+      "detail_points": [
+        "特朗普将在G20峰会上签署对越贸易协议，同时与印度的贸易协议谈判也取得进展。",
+        "特朗普计划与越南总统苏林签署贸易协议，但预计不会宣布中美关系的进展。",
+        "特朗普将在峰会上与土耳其总统埃尔多安和中国国家主席习近平举行双边会晤。",
+        "特朗普预计会延长中美贸易休战期，但具体谈判可能在1月10日之前不会进行。"
+      ],
+      "direct_url": "https://www.msn.com/en-us/news/news/trump-to-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says/ar-AA2jqdwm",
+      "related_sources": [
+        {
+          "source_name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWDdNMFZERGx5dlZmcXltem10cUVrWW5lbUNrNzRFbk5SOVRsaU9HZU01MTFEbFpfTWRGQTd5YXl1THA2VHE3WVBUOFIxR0RKNjBBX00ta2FpZkFqT18zTEhfS0VXSGJybk9jUHg0c0hESjBTLTNwejdRN1Iwa0hlckstQ3ZOYnpjWm44UV9RLXVPRU1qTWt4QzBDVnBNbU5aRmNwWFNQakZwNGpfX2tGa1dRaS1YVEVN?oc=5"
+        },
+        {
+          "source_name": "Mint",
+          "url": "https://www.livemint.com/news/us-news/trump-to-meet-chinas-xi-jinping-sign-vietnam-trade-deal-during-two-day-g20-leaders-summit-in-florida-11797124546868.html"
+        },
+        {
+          "source_name": "1News",
+          "url": "https://www.1news.co.nz/2026/12/13/trump-expected-to-meet-with-xi-erdogan-and-sign-vietnam-trade-deal/"
+        },
+        {
+          "source_name": "Inquisitr",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhT0VkYTVDOVFtcEV6VWdBOGM4M29Pb05YRGRIUTc3TTFPSnFWVldYdDFSTmIzWFlHU3BoNzR1U0NZaFF5a1VnOW5rdGFBZjlYaXozWUMyRzF1am1zNU40dmd1LW9wQQ?oc=5"
+        },
+        {
+          "source_name": "New York Post",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMktQbjJOYWpoclZrRExPZlE0UGdEa1ltSDAycVRFNXRhVVRlSnVlVkFxdWtYLXZYTFdoMTNETkhkV29GUnlUaExyT0hPZzZMR0lBLVNsN1U0cnlIZlFKd2xETzhCcE1wcGVXNTlOU3pJZ2hWb1ByWE41ak0tcnZNczBnSFlSSk8wREVIOWNIR0ZnVkdFdzJJUnE5NGs4aW9kR1Bsemw1cDBMTW9yTzc2VVU4eEI2TTBSRGxkZ1lrX1d6SU0?oc=5"
+        },
+        {
+          "source_name": "صوت الإمارات",
+          "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQaDZjNmswWTQ0OHB0ZjlZYllmVng5VlExemJJUkFHcHFRTHJVcVVFTkZpcXR5T1EyMmNZS2FBUlUyeEdhRm00bXIxODNObHMwQlhmUTNaSUZaQkxWc0dyajU2RGtqeTlpLTVJYW82QlVKRDMxaHlEc2p4bTBWSmFPZmUzaF9UaHIwNk01MWtwYnp5VzY3YlNHM2RoaDJKYVNUaFc4UzFVd1hmTmx0VEhfb3REbFhCVloydFVOa2JXTW14aEpVNmdEM2Zrbkd0dzBzOFhqcmRraEJNY0RLY3dPbVRTeXlSUVhIU1NiNWVWWGhja3Fpb1VJS25hazgzNkl0SXBCNnEwQjA2M2RBUmp3WXlFYzhkZEE?oc=5"
+        },
+        {
+          "source_name": "The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOdVRZUFpVdW1YNWxUSjM0QnhzODhfT2piRUdpMTkwWXJwRE1iRVFZbTRoaVFBd3BscklMMVVhZTNpVnBuMmtyVUNWWEdiaUFMVlBmTUQ2SmpRM2pzQWVsbm9BTGdrQzdiTGw2ZmI5eXZEVUg1ZzN0RjhBeVkzSmkxV3dFTHNtODFNczZZNk9RMFNiMFRPQlZvSkZxSDhpeU1LVEdKa1VXZGlIUHVXdUFzb2lBRjFjdHpzYXdGSDZlX3lJbWRWSkhMcTh1azk4RXl4bWhlSFZ2ZEsxX0dOV0F0X1dqaEpkVHdJTkhZRTZycHAxRFdzLU52SzRhQm1sQVdzLWfSAYcCQVVfeXFMT0phVzFfR0pwWnJWeGdLaG50SXl5LXhzSmR3MTBYb2tyVFBjMEZhZGYyNHVNVVcyaWZEV3FjVWRucWVYWnVRaklBQ1pNOUxfcDg5Wmp0UnF4NFhJWlBJWkV4T0E0OUtMTG9rV3BUUHAzYWtxMER5aU1FX2U0SjAxZTJrVk9yMlhGRnJKVUhEcF9zNzFDX2lQMmdBYlcyS2ZDc1E2STNzOGNHTlpVWHAwcER3ZUNiX1JKdU1BX3kzSE1keTRiM190MTVEQkUwTEgzclVaVU1VY0hzQUIzUDBwRzdCQWNfV0Z1ZVZQclBPZTJtV0RKb3JTZU1UTmJ1WXRHS3otOTZ1cnc?oc=5"
+        },
+        {
+          "source_name": "Firstpost",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPalBkaGJsYnh2T3BKY0JRRWVZRGpMQWJmRGVjZ3M2RmRNUkNxendlckV3MWh5eHlyNlVfRk43SU1ENFRuUXQzU2tTWHJGMGltbEVjUDlVdUF2dFZHRmdIMDF3ckVUaWVZUkNZbDh2YzNtY1puVVY0OFFaNEc1YmhYbkhzVm5DV2c1OEZGZTJTeDhmRGxXdTliNExHcG9CMUM4d0dQZ1BIN2hqaS15RFYyNFVHNkw0TGJmcHNVTQ?oc=5"
+        }
+      ],
+      "source_count": 8,
+      "merged_ids": [
+        "a5fd4159065d68f4",
+        "c3a0083305b270cc",
+        "b4faa8a85d2aa155",
+        "d8d5c16efc23e6ae",
+        "13c1a104c741a1d6",
+        "cc8ff84b7d07e9f6",
+        "e8d2866c9240aa66",
+        "88a2cc774e1126d7"
+      ],
+      "local_image": "images/a5fd4159065d68f4.jpg"
+    },
+    {
       "id": "b9459b9248c815e0",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPa2liNVlSOVYzWkI1VVFGMHRJSHVJSDhMU1YwYTNzendQTF83bk53UVhKaS04Vm9pQy1PV2RSX0Jfck96SWtHazFsdW9TYnFkNXJCNmdhaTk3MlJJdTdlWGlUU2ZQT2ljTmZZQkREbVc0ZHA1Tm9zbmlpR0NKMXJ4cGJiRHMwamI5NkhSZnpLZFVUT2NOMVdXeF84dnhBOXNo?oc=5",
       "source_id": "gnews_en_trade",
@@ -324,10 +878,10 @@
       "sentiment_score": 0.5,
       "policy_flag": true,
       "entities_json": "[\"特朗普\", \"越南贸易协议\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-13",
       "body_text": "US President Donald Trump will sign a trade agreement with Vietnam during the upcoming G20 summit, marking a significant step in US-Vietnam economic relations.",
       "summary_basis": "snippet",
-      "detail_zh": "",
+      "detail_zh": "[\"特朗普计划在G20峰会上签署越南贸易协议，加强美越经济关系。\", \"SGI Capital报告称，房地产市场低迷导致投资者卖股还房贷，影响市场流动性。\", \"政府债券偿债压力将在相关年激增，到期偿债额达近相关,相关亿越南盾。\"]",
       "resolved_url": "https://www.newsbytesapp.com/news/world/trump-plans-vietnam-trade-deal-signing-at-miami-resort/tldr",
       "body_zh": "美国总统唐纳德·特朗普将在即将举行的二十国集团峰会期间在迈阿密度假村签署与越南的贸易协议，标志着美越经济关系迈出了重要一步。",
       "tags": [
@@ -381,10 +935,10 @@
       "sentiment_score": 0.4,
       "policy_flag": true,
       "entities_json": "[\"SGI资本\", \"房地产市场\", \"投资者\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-13",
       "body_text": "Áp lực trả nợ vay mua nhà và giao dịch bất động sản giảm khiến nhiều nhà đầu tư phải bán cổ phiếu để xoay xở dòng tiền.\n\nTại báo cáo mới công bố, SGI Capital - công ty quản lý quỹ mở The Ballad Fund - cho biết thị trường bất động sản giảm giá và kém thanh khoản kéo dài đang tác động trực tiếp đến khả năng cân đối dòng tiền, trả nợ vay của nhiều hộ gia đình. Theo SGI Capital, một bộ phận lớn người mua nhà đồng thời tham gia đầu tư chứng khoán , khiến áp lực tiền mặt từ địa ốc lan sang thị trường cổ phiếu.\n\n\"Ngày càng nhiều người vay mua nhà quyết tâm hạ giá bán để thoát khỏi khoản nợ ngân hàng khi hết thời gian ân hạn gốc và lãi\", nhóm phân tích khái quát.\n\nTuy nhiên, thanh khoản yếu khiến việc bán tài sản không dễ dàng, kể cả khi chủ nhà chấp nhận giảm giá. Trong khi đó, nhu cầu tiền mặt để trả nợ đang thúc đẩy một bộ phận người mua nhà chấp nhận bán cổ phiếu để trang trải nghĩa vụ tài chính.\n\nỞ góc độ doanh nghiệp, dòng tiền từ hoạt động kinh doanh bất động sản ách tắc cũng buộc chủ đầu tư tìm cách huy động vốn qua phát hành thêm, cầm cố cổ phiếu vay margin, trái phiếu hoặc bán bớt cổ phần. SGI Capital cho rằng đây là tác động chéo giữa hai thị trường tài sản. Trong đó, bất động sản chiếm tỷ trọng lớn trong tài sản của các hộ gia đình Việt, khoảng 60-80%.\n\nBáo cáo dẫn số liệu của AMRO Bank, ngân hàng lớn thứ ba tại Hà Lan và là một trong những nhà băng nước ngoài đầu tiên có mặt tại Việt Nam, cho thấy tốc độ tăng trưởng vay nợ hộ gia đình tăng nhanh trong vài năm gần đây, vượt 60% GDP. SGI Capital đánh giá đây là điểm đáng lo ngại trong chu kỳ suy giảm địa ốc hiện nay, so với giai đoạn 2011-2013. Khi giá nhà đi xuống, lượng hàng thứ cấp từ các khoản vay mua nhà hết ân hạn tiếp tục gia tăng, trong khi thị trường có thêm nguồn cung sơ cấp từ các dự án mới ra mắt gây thêm áp lực lên giá và thanh khoản.\n\nNhóm phân tích nhận định chu kỳ tiền rẻ và tăng trưởng tín dụng nhanh trong nước đã kết thúc từ cuối năm 2025. Theo khảo sát của SGI Capital tại một số công ty chứng khoán lớn, dư nợ margin vẫn duy trì ở mức cao trong khi dòng tiền nội rút ra khiến số dư tiền mặt và sức mua trên tài khoản nhà đầu tư liên tục suy giảm. Giá trị giao dịch khớp lệnh trên HoSE trong tháng 12 chỉ còn khoảng 7.000-8.000 tỷ đồng mỗi phiên, thấp nhất kể từ năm 2020.\n\nNhà đầu tư theo dõi thị trường chứng khoán tại một công ty ở TP HCM. Ảnh: Thanh Tùng\n\nThực tế, áp lực vay nợ đã được phản ánh trong báo cáo ngành ngân hàng 9 tháng đầu năm nay của tổ chức xếp hạng tín nhiệm VISRating. Tỷ lệ nợ xấu toàn ngành tăng lên 2,3% vào cuối quý III. Tình trạng này xuất hiện trên diện rộng, rõ nét hơn tại các ngân hàng quy mô vừa và nhỏ. Các khoản vay mua nhà, tiêu dùng và dư nợ doanh nghiệp trong lĩnh vực bất động sản, xây dựng, sản xuất là những nguồn đóng góp chính vào mức tăng nợ xấu.\n\nGhi nhận của VnExpess hồi tháng 10 cũng cho thấy nhiều người mua nhà hết thời gian hỗ trợ lãi suất phải đối mặt với mức lãi vay thả nổi tăng cao. Tại các sàn môi giới, hơn 60% nhu cầu bán lại nhà đất đến từ nhóm nhà đầu tư chịu áp lực tài chính khi khoản vay mua nhà bước vào kỳ điều chỉnh lãi suất.\n\nSGI Capital dự báo quá trình hạ đòn bẩy tài chính có thể cần thêm 6-12 tháng đối với thị trường chứng",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"SGI Capital报告指出，家庭债务负担加重，房地产市场低迷导致投资者卖股还房贷。\", \"相关年政府债券发行集中在相关年期，导致相关年偿债压力激增。\", \"相关年越南政府债务总额超过相关,相关万亿越南盾，占GDP的相关。\"]",
       "resolved_url": "",
       "body_zh": "房地产市场低迷导致投资者卖股还房贷，交易量下降使得许多投资者不得不通过出售股票来应对现金流问题。\n\n在最新发布的报告中，SGI Capital - 球歌基金的基金管理公司 - 表示，房地产市场的价格下跌和流动性不足已经直接影响了许多家庭的现金流平衡和还贷能力。SGI Capital 指出，许多购房者同时参与股票投资，导致房地产领域的现金流压力蔓延到股票市场。\n\n\"越来越多的购房者在贷款本金和利息宽限期结束后，决心降价出售房产以摆脱银行债务的负担。\" 分析团队总结道。\n\n然而，由于流动性不足，即使卖家愿意降价，出售房产也并不容易。与此同时，还贷需求促使一些购房者不得不通过出售股票来应对财务义务。\n\n从企业角度来看，房地产经营活动的现金流受阻也迫使开发商通过增发股票、抵押股票融资、发行债券或出售部分股份来筹集资金。SGI Capital 认为，这是两个资产市场之间的交叉影响。在越南，房地产在家庭资产中占有重要地位，约占 60-80%。\n\n报告引用荷兰第三大银行 AMRO 银行的数据，该银行也是最早进入越南的外国银行之一，显示近年来家庭贷款增长速度超过 GDP 的 60%。SGI Capital 认为，这是当前房地产周期性低迷阶段的一个值得关注的点，与 2011-2013 年的情况相比。当房价下跌时，贷款购房的次级库存继续增加，而新项目的供应进一步增加了价格和流动性压力。\n\nSGI资本的分析师认为，国内宽松的信贷周期和快速的信贷增长已经结束，时间点为2025年底。根据SGI Capital对几家大型证券公司的调查，保证金余额仍然维持在高位，而内资流出导致现金余额和投资者账户购买力持续下降。胡志明证券交易所12月的成交额每交易日仅约7000亿至8000亿越南盾，这是自2020年以来最低水平。\n\n一名正在胡志明市一家公司关注股市的投资者。图：Thanh Tùng\n\n实际情况中，债务压力已经在评级机构VISRating发布的今年前九个月银行业报告中有所体现。截至第三季度末，不良贷款比例上升至2.3%。这种情况在规模中等和较小的银行中尤为明显。住房贷款、消费贷款以及房地产、建筑和制造业企业的贷款余额是不良贷款增加的主要来源。\n\n越南express在10月份的报道中也指出，许多购房者在优惠利率期结束后，面临着浮动利率贷款大幅增加的问题。在房地产中介市场上，超过60%的房产出售需求来自因房贷进入利率调整期而承受财务压力的投资人。\n\nSGI资本预测，去杠杆化过程可能需要6到12个月的时间才能对股市产生影响。",
       "tags": [
@@ -439,10 +993,10 @@
       "sentiment_score": 0.3,
       "policy_flag": true,
       "entities_json": "[\"政府债券\", \"国家审计署\", \"财政部\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-13",
       "body_text": "Trái phiếu Chính phủ năm ngoái tập trung vào kỳ hạn 10 năm khiến số nợ đến hạn trả vào năm 2035 tăng đột biến, lên gần 462.000 tỷ đồng, theo Kiểm toán Nhà nước.\n\nTại báo cáo kiểm toán quyết toán ngân sách nhà nước năm 2025 gửi Quốc hội, Kiểm toán Nhà nước cho biết lượng trái phiếu Chính phủ phát hành năm 2025 đạt 371.500 tỷ đồng, tương đương 74,3% kế hoạch.\n\nHuy động vốn chủ yếu tập trung ở kỳ hạn 10 năm khiến số nợ đến hạn trả dồn vào năm 2035, khoảng 461.893 tỷ đồng. Mức này gấp gần 3,2 lần mức bình quân hàng năm giai đoạn 2025-2033.\n\nTính tới cuối 2025, tổng nợ công của Việt Nam hơn 4,28 triệu tỷ đồng, tăng hơn 9,4% so với năm trước đó, tương đương 33,35% GDP.\n\nTrong đó, nợ Chính phủ hơn 4,07 triệu tỷ đồng, tăng gần 11,4%. Nợ Chính phủ bảo lãnh giảm 19,2%, còn 202.105 tỷ, trong khi nợ chính quyền địa phương tăng xấp xỉ 10,4%, lên hơn 71.551 tỷ đồng.\n\nChính phủ đã chi hơn 450.291 tỷ đồng, tương đương gần 16,8% tổng thu ngân sách để trả nợ trong năm ngoái. Nợ công bình quân đầu người là 41,88 triệu đồng, tăng 3,23 triệu so với năm trước.\n\nCác chỉ tiêu này vẫn trong ngưỡng Quốc hội cho phép, gồm trần nợ công 60% GDP, nợ Chính phủ 50% GDP và nghĩa vụ trả nợ trực tiếp của Chính phủ (không tính cho vay lại) tối đa 25% tổng thu ngân sách.\n\nTuy nhiên, cơ quan kiểm toán lưu ý bội chi ngân sách, quy mô nợ công và nghĩa vụ trả nợ đều có xu hướng tăng. Năm 2025, bội chi ngân sách là 400.163 tỷ đồng, tương đương 3,1% GDP, tăng 0,3 điểm phần trăm so với năm trước đó.\n\nGiao dịch tiền mặt tại một ngân hàng. Ảnh: Giang Huy\n\nCũng theo báo cáo của Kiểm toán Nhà nước, ngân sách vẫn phải đi vay để bù đắp thâm hụt, trong khi việc quản lý, sử dụng nguồn lực chưa hiệu quả tạo thêm áp lực vay nợ và chi tiêu.\n\nNgoài áp lực trả nợ, Kiểm toán Nhà nước cũng chỉ ra bất cập trong giải ngân vốn đầu tư công. Tình trạng giao dự toán nhưng không sử dụng hết, chuyển nguồn lớn, chậm giải ngân vốn đầu tư công, nhất là vay nước ngoài, vẫn diễn ra.\n\nTỷ lệ giải ngân vốn công trong năm ngoái đạt 97,8% kế hoạch, tương ứng hơn 885.282 tỷ đồng. Các khoản tạm ứng theo hợp đồng chiếm tới 31,4% tổng số giải ngân (gần 278.000 tỷ đồng).\n\nTheo cơ quan kiểm toán, áp lực hoàn thành chỉ tiêu giải ngân là một phần nguyên nhân dẫn đến có chủ đầu tư nới lỏng thủ tục tạm ứng. Điều này tạo điều kiện cho nhà thầu giữ vốn ngân sách kéo dài mà không đưa vào triển khai, không đóng góp vào tăng trưởng kinh tế.\n\nLũy kế đến cuối 2025, tổng số dư tạm ứng vốn đầu tư phát triển hơn 338.351 tỷ đồng. Trong đó, gần 10.358 tỷ quá hạn chưa thu hồi, tăng 33,5% so với năm trước đó. Số dư tạm ứng quá hạn do trung ương quản lý hơn 2.243 tỷ đồng, còn tại các địa phương là 8.115 tỷ đồng. Một số dự án có khoản tạm ứng quá hạn nhiều năm nhưng chưa được thu hồi.\n\nBên cạnh đó, gần 1.500 dự án đầu tư công chậm tiến độ, 9.692 dự án chưa tuân thủ quy định về thời gian quyết toán. Nợ đọng xây dựng cơ bản đến cuối năm ngoái còn gần 6.054 tỷ đồng, thậm chí một số đơn vị vẫn phát sinh nợ mới trong năm.\n\nKiểm toán Nhà nước kiến nghị Chính phủ chỉ đạo kiểm điểm, làm rõ trách nhiệm các bộ ngành, địa phương để xảy ra tình trạng dự án chậm giải ngân, phát sinh phí phạt vốn vay, nợ đọng xây dựng cơ bản và chậm thu hồi tạm ứng quá hạn.",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"2025年越南政府债务偿债压力激增，2035年到期偿债额达461.893亿越南盾。\", \"政府债券发行集中在相关年期，导致相关年偿债压力激增近相关倍。\", \"相关年越南政府债务占GDP比例为相关，其中政府债务占相关。\"]",
       "resolved_url": "",
       "body_zh": "政府去年集中发行了10年期国债，导致2035年到期债务激增至近4.62万亿越南盾，根据国家审计署的数据。\n\n国家审计署在提交给国会的2025年国家预算决算报告中表示，2025年政府债券发行量达到3.715万亿越南盾，相当于计划的74.3%。\n\n由于主要集中在10年期债券的融资，2035年到期的债务总额约为4.61893万亿越南盾，几乎是2025年至2033年期间平均每年水平的3.2倍。\n\n截至2025年底，越南政府债务总额超过428万亿越南盾，较前一年增长9.4%，相当于GDP的33.35%。\n\n其中，政府债务超过407万亿越南盾，增长近11.4%。政府担保债务减少19.2%，降至2.02105万亿越南盾，而地方政府债务增加约10.4%，超过71551亿越南盾。\n\n政府去年用于偿还债务的支出超过450.291万亿越南盾，相当于总预算收入的近16.8%。人均政府债务为418.8万越南盾，较前一年增加32300越南盾。\n\n这些指标仍在国会允许的范围内，包括国债上限60%GDP、政府债务上限50%GDP以及政府直接偿债责任（不包括再贷款）上限为总财政收入的25%。\n\n然而，审计署指出，财政赤字、政府债务规模和偿债责任都有增大的趋势。2025年，财政赤字为400.163万亿越南盾，相当于3.1%GDP，比前一年增加了0.3个百分点。\n\n在一家银行进行的现金交易。图片：江辉\n\n根据审计署的报告，预算仍然需要通过借款来弥补赤字，而资源管理与使用效率不足也增加了借款和支出的压力。\n\n除了偿债压力，审计署还指出了公共投资资金使用中的问题。预算分配但未完全使用、大规模资金转移、公共投资资金特别是外国贷款资金的拨付缓慢等问题仍然存在。\n\n去年公共投资资金的拨付比例达到了计划的97.8%，相当于885.282万亿越南盾。合同预付款占总拨付金额的31.4%（接近278万亿越南盾）。",
       "tags": [
@@ -473,6 +1027,230 @@
       "local_image": "images/50227fe4a032b97b.jpg"
     },
     {
+      "id": "033ab3ed338a435b",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc0lsZmhaaUdSYlpLWm0zSXF4eThXWTNScUVseDJPT1FkZU4tUUtWTU1DSmdXRUU3WnY1dkZRcVM3Yy16N21xOHBDUDBRZkxvQlc1VmlNa2d4Y3NPRXA4SG82eXFhWGRHY1h2SzRHOVBsYXlFUm4tVUxyRzNLY3lsRHo0NnhoNVJoZHFvZ0ZjSzRYVnZoZFdMRG9OQ1E4enY1eHhLMFE5NkcyZXJjR2NmdHdDVzA3cU01?oc=5",
+      "source_id": "gnews_en_diplomacy_defense",
+      "source_name": "الهيئة العامة للاستعلامات",
+      "lang": "en",
+      "raw_title": "Egypt seeks to expand defense cooperation with Vietnam, Turkey, Czech Republic",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-12T20:56:46+00:00",
+      "fetched_at": "2026-12-13T01:41:24.085770+00:00",
+      "category_hint": "diplomacy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "military",
+      "title": "埃及寻求扩大与越南、土耳其和捷克的防务合作",
+      "summary": "埃及寻求扩大与越南、土耳其和捷克的防务合作。",
+      "importance": 3,
+      "tags_json": "[\"埃及\", \"越南\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.5,
+      "policy_flag": true,
+      "entities_json": "[\"埃及\", \"越南\", \"土耳其\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "埃及",
+        "越南"
+      ],
+      "entities": [
+        "埃及",
+        "越南",
+        "土耳其"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc0lsZmhaaUdSYlpLWm0zSXF4eThXWTNScUVseDJPT1FkZU4tUUtWTU1DSmdXRUU3WnY1dkZRcVM3Yy16N21xOHBDUDBRZkxvQlc1VmlNa2d4Y3NPRXA4SG82eXFhWGRHY1h2SzRHOVBsYXlFUm4tVUxyRzNLY3lsRHo0NnhoNVJoZHFvZ0ZjSzRYVnZoZFdMRG9OQ1E4enY1eHhLMFE5NkcyZXJjR2NmdHdDVzA3cU01?oc=5",
+      "related_sources": [
+        {
+          "source_name": "الهيئة العامة للاستعلامات",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc0lsZmhaaUdSYlpLWm0zSXF4eThXWTNScUVseDJPT1FkZU4tUUtWTU1DSmdXRUU3WnY1dkZRcVM3Yy16N21xOHBDUDBRZkxvQlc1VmlNa2d4Y3NPRXA4SG82eXFhWGRHY1h2SzRHOVBsYXlFUm4tVUxyRzNLY3lsRHo0NnhoNVJoZHFvZ0ZjSzRYVnZoZFdMRG9OQ1E4enY1eHhLMFE5NkcyZXJjR2NmdHdDVzA3cU01?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "033ab3ed338a435b"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "8f03dbc27ca711ac",
+      "url": "https://e.vnexpress.net/photo/places/vung-taus-300-year-old-fishing-village-bustles-at-sunrise-5152384.html",
+      "source_id": "vnexpress_en_travel",
+      "source_name": "VnExpress 文旅频道",
+      "lang": "en",
+      "raw_title": "Vung Tau's 300-year-old fishing village bustles at sunrise",
+      "raw_summary": "Phuoc Hai, 110 kilometers from Saigon, comes alive at dawn as fishing boats return to shore.",
+      "image_url": "https://vcdn1-dulich.vnecdn.net/2026/11/26/LDT-63-1795688811.jpg?w=900&h=0&q=100&dpr=1&fit=crop&s=K3AOknFHLa_j2CdSrRt70A",
+      "published_at": "2026-12-12T23:00:00+00:00",
+      "fetched_at": "2026-12-13T01:41:24.085770+00:00",
+      "category_hint": "culture",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "culture",
+      "title": "福海村日出时分的渔村生活",
+      "summary": "福海村位于胡志明市以南16公里，是一个未被开发的渔村，居民喜欢在日出时分拍摄渔村生活。",
+      "importance": 4,
+      "tags_json": "[\"福海村\"]",
+      "shock_level": "low",
+      "sentiment": "positive",
+      "sentiment_score": 0.6,
+      "policy_flag": false,
+      "entities_json": "[\"福海村\"]",
+      "first_shown_date": null,
+      "body_text": "Phuoc Hai village, at the foot of Minh Dam Mountain, 16 kilometers from central Vung Tau, has golden sand, clear waters, and an unspoiled setting. Unlike Vung Tau's busier beaches, it retains the charm of a fishing village.\n\nSaigon resident Lu Duy Tuong often visits Phuoc Hai to photograph sunrise, drawn by the fishing boats along the shore and the bustle of fishermen returning from sea.\n\nTuong usually shoots the sunrise at two different times. The first is at 4:30-6 a.m., when the sun begins to rise.\n\nThis is also when the village is at its liveliest, as fishing boats return one after another. The women arrive at shore at dawn to meet the boats and wait to buy seafood.\n\nThen, at 6-7 a.m., when the seafood trading picks up and the morning light offers ideal conditions for photography and brings out more colors, he shoots again.\n\nAccording to the former Dat Do District portal, Phuoc Hai village came into existence circa 1725, when a man named Tran Van Mau came here to settle. He used wild forest vines to weave fishing nets, and attracted other settlers who followed him. The community grew into Luoi Re Hamlet, later renamed Hai Chu and eventually Phuoc Hai.\n\nAlthough the coastline has changed, the fishermen’s lifestyles remain unchanged. Basket boats lining up along the sand have become the signature image of Phuoc Hai.\n\nAround 7 a.m., the boats begin to come ashore one by one. Owners untangle nets, sort fish, and tidy their gear. This is Tuong's favorite moment, thanks to the rhythm of work, from nimble hands sorting the catch to the chatter after a trip at sea.\n\nAround 7 a.m., the boats begin to come ashore one by one. Owners untangle nets, sort fish, and tidy their gear. This is Tuong's favorite moment, thanks to the rhythm of work, from nimble hands sorting the catch to the chatter after a trip at sea.\n\nAround 7 a.m., the boats begin to come ashore one by one. Owners untangle nets, sort fish, and tidy their gear. This is Tuong's favorite moment, thanks to the rhythm of work, from nimble hands sorting the catch to the chatter after a trip at sea.\n\nIn the photo, a fisherman removes a white sardine he has just caught. It is the main ingredient of goi ca mai - white sardine salad, a Phuoc Hai specialty.\n\nThe fish is mixed with vinegar, rock sugar, tamarind, garlic, chili, and shrimp paste for a sweet, sour, and spicy flavor.\n\nVisitors can buy crab, shrimp, and squid from boats that have just landed on the beach. They can ask for it to be cooked on the spot and enjoy it right by the sea.\n\nIn the village, workers at fish-drying yards begin setting up racks in the morning. They arrange the fish on trays to dry in the sun.\n\nIn the village, workers at fish-drying yards begin setting up racks in the morning. They arrange the fish on trays to dry in the sun.\n\nIn the village, workers at fish-drying yards begin setting up racks in the morning. They arrange the fish on trays to dry in the sun.\n\nOne sun dried croaker (dried outdoors under the sun for one single day) is among Phuoc Hai's specialties, and fetches VND150,000 - VND300,000 ($5.80 - $11.60) per kilograme depending on the size.\n\nFrom Saigon, visitors can reach Phuoc Hai via National Highway 51.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "福海村位于明Dam山脚下，距离胡志明市南部的富国市中心约16公里，拥有金色的沙滩、清澈的海水和未被破坏的环境。与富国市繁忙的海滩不同，这里保留了渔村的魅力。\n\n胡志明市居民卢杜伊特常来福海拍摄日出，被岸边的渔船和渔民从海上归来时的繁忙景象所吸引。\n\n卢杜伊特通常会在两个不同的时间拍摄日出。第一次是在凌晨4:30到6:00之间，这时太阳刚刚升起。\n\n这时，渔村最为热闹，一艘艘渔船相继返回。妇女们在黎明时分抵达岸边迎接渔船，并等待购买海鲜。\n\n然后，在上午6:00到7:00之间，当海鲜交易开始繁忙，清晨的光线为摄影提供了理想条件，也带来了更多的色彩，他再次拍摄。\n\n据前达多县门户网站报道，福海村大约成立于1725年，当时一个名叫陈文茂的人来到这里定居。他用野生森林藤蔓编织渔网，吸引了其他追随者定居，社区逐渐发展成为罗雷社，后来改名为海朱，最终定名为福海。\n\n尽管海岸线发生了变化，渔民的生活方式却依旧不变。沙滩上排列整齐的篮子船成为了福海村的标志性景象。\n\n大约早上7点，渔船陆续靠岸。船主们解开渔网，分类鱼货，整理装备。对于Tuong来说，这是他最喜欢的一刻，因为从灵巧的手指分拣捕获物到出海归来后的闲聊，一切都井然有序。\n\n大约早上7点，渔船陆续靠岸。船主们解开渔网，分类鱼货，整理装备。对于Tuong来说，这是他最喜欢的一刻，因为从灵巧的手指分拣捕获物到出海归来后的闲聊，一切都井然有序。\n\n大约早上7点，渔船陆续靠岸。船主们解开渔网，分类鱼货，整理装备。对于Tuong来说，这是他最喜欢的一刻，因为从灵巧的手指分拣捕获物到出海归来后的闲聊，一切都井然有序。\n\n照片中，一位渔民刚刚捕获了一条白沙丁鱼。这正是福海村特色菜‘白沙丁鱼沙拉’的主要食材。\n\n鱼肉与醋、岩糖、酸豆、蒜、辣椒和虾酱混合，制成酸甜辣味的沙拉。",
+      "tags": [
+        "福海村"
+      ],
+      "entities": [
+        "福海村"
+      ],
+      "detail_points": [
+        "福海村位于越南东南部，是一个未被开发的渔村，保留了传统的渔民生活方式。",
+        "游客常在黎明时分前往福海村拍摄日出，捕捉渔民归来和海鲜交易的场景。",
+        "福海村的历史可追溯至1725年，最初由Tran Van Mau建立，后逐渐发展成为现在的渔村。",
+        "渔民们每天清晨将渔船靠岸，卸下渔获，整理渔具，这一过程是游客拍摄的亮点。"
+      ],
+      "direct_url": "https://e.vnexpress.net/photo/places/vung-taus-300-year-old-fishing-village-bustles-at-sunrise-5152384.html",
+      "related_sources": [
+        {
+          "source_name": "VnExpress 文旅频道",
+          "url": "https://e.vnexpress.net/photo/places/vung-taus-300-year-old-fishing-village-bustles-at-sunrise-5152384.html"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "8f03dbc27ca711ac"
+      ],
+      "local_image": "images/8f03dbc27ca711ac.jpg"
+    },
+    {
+      "id": "787fb082870d1436",
+      "url": "https://vnexpress.net/nha-tho-hong-tan-dinh-khoac-ao-moi-don-tuoi-150-5155052.html",
+      "source_id": "vnexpress_vi_thoisu",
+      "source_name": "VnExpress 越文时政社会",
+      "lang": "vi",
+      "raw_title": "Nhà thờ hồng Tân Định 'khoác áo mới' đón tuổi 150",
+      "raw_summary": "Nhà thờ Tân Định xây thêm công trình kiến trúc, tất bật trang hoàng đón Giáng sinh và kỷ niệm 150 năm thành lập vào ngày 16/12.",
+      "image_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/12/wm1-0594a27b21d1a18ff8c0-1797041363.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=qI5PAdZAGuTCa6GVOQ06QA",
+      "published_at": "2026-12-12T23:00:00+00:00",
+      "fetched_at": "2026-12-13T01:41:24.085770+00:00",
+      "category_hint": "society",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "society",
+      "title": "河内红新定堂迎来150周年庆典",
+      "summary": "河内红新定堂为迎接150周年庆典，进行了翻新，并准备迎接圣诞节。",
+      "importance": 4,
+      "tags_json": "[\"河内红新定堂\"]",
+      "shock_level": "low",
+      "sentiment": "positive",
+      "sentiment_score": 0.5,
+      "policy_flag": false,
+      "entities_json": "[\"河内红新定堂\"]",
+      "first_shown_date": null,
+      "body_text": "TP HCM Nhà thờ Tân Định xây thêm công trình kiến trúc, tất bật trang hoàng đón Giáng sinh và kỷ niệm 150 năm thành lập vào ngày 16/12.\n\nNhà thờ Tân Định trên đường Hai Bà Trưng, phường Xuân Hòa, TP HCM, hoàn thành ngày 16/12/1876 sau 6 năm xây dựng, mang phong cách kiến trúc Gothic với gam màu hồng đặc trưng.\n\nÔng Gioan Phêrô Nguyễn Hoài Lộc, Chủ tịch Hội đồng Mục vụ giáo xứ Tân Định, cho biết để chuẩn bị kỷ niệm 150 năm thành lập, nhà thờ triển khai nhiều hạng mục, trong đó có cải tạo nhà mục vụ cũ và xây mới nhà mục vụ giáo lý.\n\nNhà thờ Tân Định trên đường Hai Bà Trưng, phường Xuân Hòa, TP HCM, hoàn thành ngày 16/12/1876 sau 6 năm xây dựng, mang phong cách kiến trúc Gothic với gam màu hồng đặc trưng.\n\nÔng Gioan Phêrô Nguyễn Hoài Lộc, Chủ tịch Hội đồng Mục vụ giáo xứ Tân Định, cho biết để chuẩn bị kỷ niệm 150 năm thành lập, nhà thờ triển khai nhiều hạng mục, trong đó có cải tạo nhà mục vụ cũ và xây mới nhà mục vụ giáo lý.\n\nNhà thờ có tên chính thức là Thánh Tâm Chúa Giêsu, mang phong cách kiến trúc Gothic kết hợp Roman và Baroque. Qua nhiều lần tu sửa, công trình vẫn giữ sắc hồng.\n\nNổi bật ở mặt tiền là tháp chuông chính cao 52,6 m, bên trong treo bộ chuông gần một thế kỷ, nặng tổng cộng khoảng 5,5 tấn. Trên đỉnh tháp đặt cây thánh giá bằng đồng cao 3 m. Các tháp phụ bố trí đối xứng hai bên, tạo tổng thể cân đối, bề thế.\n\nNhà thờ có tên chính thức là Thánh Tâm Chúa Giêsu, mang phong cách kiến trúc Gothic kết hợp Roman và Baroque. Qua nhiều lần tu sửa, công trình vẫn giữ sắc hồng.\n\nNổi bật ở mặt tiền là tháp chuông chính cao 52,6 m, bên trong treo bộ chuông gần một thế kỷ, nặng tổng cộng khoảng 5,5 tấn. Trên đỉnh tháp đặt cây thánh giá bằng đồng cao 3 m. Các tháp phụ bố trí đối xứng hai bên, tạo tổng thể cân đối, bề thế.\n\nHai dãy hành lang lợp ngói đỏ chạy dọc hai bên thánh đường, với hệ mái phụ giật cấp. Những ô cửa vòm, hàng cột và phù điêu sơn trắng nổi bật trên nền tường hồng, tạo nên vẻ cổ kính cho công trình.\n\nHai dãy hành lang lợp ngói đỏ chạy dọc hai bên thánh đường, với hệ mái phụ giật cấp. Những ô cửa vòm, hàng cột và phù điêu sơn trắng nổi bật trên nền tường hồng, tạo nên vẻ cổ kính cho công trình.\n\nHai dãy hành lang lợp ngói đỏ chạy dọc hai bên thánh đường, với hệ mái phụ giật cấp. Những ô cửa vòm, hàng cột và phù điêu sơn trắng nổi bật trên nền tường hồng, tạo nên vẻ cổ kính cho công trình.\n\nTrước lễ Giáng sinh và kỷ niệm 150 năm thành lập nhà thờ, công nhân tất bật dựng hang đá, trang trí đèn và lắp đặt biểu trưng 150 năm ở mặt tiền công trình.\n\nTrước lễ Giáng sinh và kỷ niệm 150 năm thành lập nhà thờ, công nhân tất bật dựng hang đá, trang trí đèn và lắp đặt biểu trưng 150 năm ở mặt tiền công trình.\n\nSo với ba năm trước, khuôn viên nhà thờ có thêm dãy nhà mục vụ giáo lý với kiến trúc hài hòa cùng các công trình hiện hữu.\n\nNhà mục vụ giáo lý khởi công tháng 10/2025, sau lễ đặt viên đá đầu tiên do Tổng giám mục Giuse Nguyễn Năng chủ sự. Ông dự kiến tiếp tục chủ sự thánh lễ làm phép và khánh thành công trình trong thời gian tới.\n\nSau hơn một năm xây dựng, công trình cơ bản hoàn thiện với hai khối nhà nối liền, hệ thống hành lang vòm ở tầng trệt. Công trình mang phong cách kiến trúc châu Âu cổ điển, nổi bật với tường vàng, mái ngói",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "胡志明市新定堂教堂在圣诞节和12月16日150周年庆典到来之际，增加了新的建筑结构，并忙着装饰布置。\n\n胡志明市新定堂教堂位于春和区 Hai Bà Trưng路，于1876年12月16日竣工，历时6年建设，具有哥特式建筑风格，以粉红色为特色。\n\n新定堂教区牧灵委员会主席阮怀禄神父表示，为了纪念成立150周年，教堂实施了多项计划，其中包括改造旧牧灵中心并新建教理中心。\n\n胡志明市新定堂教堂位于春和区 Hai Bà Trưng路，于1876年12月16日竣工，历时6年建设，具有哥特式建筑风格，以粉红色为特色。\n\n新定堂教区牧灵委员会主席阮怀禄神父表示，为了纪念成立150周年，教堂实施了多项计划，其中包括改造旧牧灵中心并新建教理中心。\n\n教堂正式名称为耶稣圣心堂，具有哥特式、罗马式和巴洛克式建筑风格的结合。经过多次修缮，建筑仍保留着粉红色的外观。\n\n正面是高52.6米的钟楼，内部悬挂着近一个世纪的钟，总重约5.5吨。钟楼顶部放置着3米高的铜十字架。两侧对称布置着附属钟楼，整体显得庄重而均衡。\n\n教堂正式名称为耶稣圣心堂，采用哥特式、罗马式和巴洛克式建筑风格。经过多次修缮，建筑仍保留着粉红色的外观。\n\n正面是高52.6米的钟楼，内部悬挂着近一个世纪的钟，总重约5.5吨。钟楼顶部放置着3米高的铜十字架。两侧对称布置着附属钟楼，整体显得庄重而均衡。\n\n教堂两侧是红色瓦片覆盖的两排长廊，配有起伏的屋顶。拱形窗户、柱子和白色浮雕在粉红色的墙面上突出，赋予建筑古朴的风格。\n\n教堂两侧是红色瓦片覆盖的两排长廊，配有起伏的屋顶。拱形窗户、柱子和白色浮雕在粉红色的墙面上突出，赋予建筑古朴的风格。\n\n教堂两侧是红色瓦片覆盖的两排长廊，配有起伏的屋顶。拱形窗户、柱子和白色浮雕在粉红色的墙面上突出，赋予建筑古朴的风格。",
+      "tags": [
+        "河内红新定堂"
+      ],
+      "entities": [
+        "河内红新定堂"
+      ],
+      "detail_points": [
+        "河内红新定堂将于12月16日庆祝150周年，正在进行多项翻新和扩建工程，包括新建和翻修教理教室。",
+        "该教堂由Gioan Phêrô Nguyễn Hoài Lộc主教领导，采用哥特式建筑风格，外墙为粉红色。",
+        "教堂正面的主钟楼高相关米，内有近一个世纪的钟，重约相关吨。",
+        "教堂的两排红色瓦屋顶走廊和拱门、柱子和白色浮雕在粉红色墙面上形成古朴的外观。"
+      ],
+      "direct_url": "https://vnexpress.net/nha-tho-hong-tan-dinh-khoac-ao-moi-don-tuoi-150-5155052.html",
+      "related_sources": [
+        {
+          "source_name": "VnExpress 越文时政社会",
+          "url": "https://vnexpress.net/nha-tho-hong-tan-dinh-khoac-ao-moi-don-tuoi-150-5155052.html"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "787fb082870d1436"
+      ],
+      "local_image": "images/787fb082870d1436.jpg"
+    },
+    {
+      "id": "7fbfe3a1dfb8bdbc",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWGcyT0F4LWx6MnlJOFNYWFJTNmJSbmNQY2ROWm51LVZ1Uy0tZEJ5X3dNWldUaVhvdkpqeFFRNlhlNkpFcVFBbW9nVHdnNEZ1Q2RGbUFRQ0VrSEJXWHJ1a19nS3l1bWFOSkpsUlVzRjVXX0VKVWNqOGk1VFVDeG44QjZEcS1nUzhONGVLQ0JTQmpuSEJqVEtMNDlldE9lM2pZb3VvVEVtOHhodnlTVUZrOFJpVnlpY2c?oc=5",
+      "source_id": "gnews_en_diplomacy_defense",
+      "source_name": "Magzter",
+      "lang": "en",
+      "raw_title": "Vietnam bets on homegrown drones to modernize its military",
+      "raw_summary": "",
+      "image_url": "https://www.bing.com/th?id=ONUT.qTjND5zHJ4MXZ0Io7VrWbA&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-12T22:07:02+00:00",
+      "fetched_at": "2026-12-13T01:41:24.085770+00:00",
+      "category_hint": "diplomacy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "泰国零售巨头在越南收入达10亿美元",
+      "summary": "泰国零售巨头Central Retail在越南前相关个月的收入约为相关亿泰铢，相当于近相关亿美元。其中，食品销售是其主要收入来源，销售额为相关亿泰铢，同比增长相关。",
+      "importance": 4,
+      "tags_json": "[\"Central Retail\", \"泰国零售巨头\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": false,
+      "entities_json": "[\"Central Retail\", \"泰国零售巨头\"]",
+      "first_shown_date": null,
+      "body_text": "The backpack drones of Vietnam’s Real-time Robotics have won powerful friends in the US, where the company is among a select group of manufacturers to secure Department of Defense approval for import, ...",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "https://businessmirror.com.ph/2026/12/13/vietnam-bets-on-homegrown-drones-to-modernize-its-military/",
+      "body_zh": "越南实时机器人公司的背包无人机在美国赢得了强大的盟友，该公司是获得国防部进口批准的精选制造商之一……",
+      "tags": [
+        "Central Retail",
+        "泰国零售巨头"
+      ],
+      "entities": [
+        "Central Retail",
+        "泰国零售巨头"
+      ],
+      "detail_points": [
+        "泰国零售巨头在越南的收入达到相关亿美元。",
+        "Real-time Robotics的背包无人机在美国获得了国防部的进口批准。",
+        "文章未提供更多信息，可能涉及公司业务扩展或产品应用。",
+        "文章提到了美国国防部对Real-time Robotics的认可，但未详细说明。"
+      ],
+      "direct_url": "https://businessmirror.com.ph/2026/12/13/vietnam-bets-on-homegrown-drones-to-modernize-its-military/",
+      "related_sources": [
+        {
+          "source_name": "Magzter",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWGcyT0F4LWx6MnlJOFNYWFJTNmJSbmNQY2ROWm51LVZ1Uy0tZEJ5X3dNWldUaVhvdkpqeFFRNlhlNkpFcVFBbW9nVHdnNEZ1Q2RGbUFRQ0VrSEJXWHJ1a19nS3l1bWFOSkpsUlVzRjVXX0VKVWNqOGk1VFVDeG44QjZEcS1nUzhONGVLQ0JTQmpuSEJqVEtMNDlldE9lM2pZb3VvVEVtOHhodnlTVUZrOFJpVnlpY2c?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "7fbfe3a1dfb8bdbc"
+      ],
+      "local_image": "images/7fbfe3a1dfb8bdbc.jpg"
+    },
+    {
       "id": "c9627b970686faa8",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYU9UU3VmZDdEcS1rVkdvNXA3U1gxNVFWV09JaFl5djRORk5WaUphM1E1dndmdUlvaUo0TnpyS21nb1RtdnB2aWJYLWxZb2NfMlkwbi1rRmNJbnVVdDhaOTcyWXNxX2tzTjRaSmFmT1p6TldjMG9NNHlhTGNRX19Md3FFaThUclBvMDdF?oc=5",
       "source_id": "gnews_en_society_culture",
@@ -497,7 +1275,7 @@
       "sentiment_score": 0.7,
       "policy_flag": false,
       "entities_json": "[\"河内之声2026\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-13",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -524,6 +1302,176 @@
       "local_image": ""
     },
     {
+      "id": "b77315020868e0c5",
+      "url": "https://dantri.com.vn/kinh-doanh/yeu-to-phia-sau-khien-gia-vang-khong-tang-nhu-ky-vong-20261213064706693.htm",
+      "source_id": "dantri_vi_biz",
+      "source_name": "Dan Tri 财经",
+      "lang": "vi",
+      "raw_title": "Yếu tố phía sau khiến giá vàng không tăng như kỳ vọng",
+      "raw_summary": "(Dân trí) - Dù bất ổn địa chính trị và giá dầu leo thang, giá vàng lại không tăng vọt như số đông kỳ vọng. Giới chuyên môn chỉ ra những biến số then chốt đang âm thầm quyết định đường đi của kim loại quý.",
+      "image_url": "https://cdnphoto.dantri.com.vn/OH3mPcFGEpwIQF0YAjTYq5oQB_0=/2026/12/13/gold-1797118979323.webp",
+      "published_at": "2026-12-13T00:07:35+00:00",
+      "fetched_at": "2026-12-13T01:41:24.085770+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "黄金价格未如预期上涨的原因",
+      "summary": "尽管市场面临重大变故，黄金价格却未如预期上涨，反而持续下跌。",
+      "importance": 3,
+      "tags_json": "[\"黄金价格\", \"市场变故\"]",
+      "shock_level": "low",
+      "sentiment": "negative",
+      "sentiment_score": 0.3,
+      "policy_flag": false,
+      "entities_json": "[\"黄金价格\", \"市场变故\"]",
+      "first_shown_date": null,
+      "body_text": "Thông thường, mỗi khi thị trường đối mặt biến cố lớn, vàng luôn là kênh trú ẩn được ưu tiên hàng đầu. Tuy nhiên, diễn biến thực tế lại cho thấy điều ngược lại.\n\nTheo Goldsilver, kim loại quý liên tục trượt giá trong giai đoạn từ đầu tháng 3 đến cuối tháng 10, bất chấp những xung đột tại Trung Đông gây gián đoạn nguồn cung dầu mỏ. Kết phiên giao dịch tuần, theo dữ liệu từ GoldPrice, giá vàng lùi về mốc 3.731,24 USD/ounce. Tính chung cả giai đoạn biến động, giá kim loại quý đã mất khoảng 1/3 giá trị so với mức đỉnh thiết lập hồi đầu năm.\n\nDiễn biến ngược dòng này khiến không ít nhà đầu tư băn khoăn: Yếu tố nào thực sự chi phối kim loại quý khi các tin tức nóng không còn phát huy tác dụng?\n\nGiá vàng giảm trong giai đoạn từ đầu tháng 3 đến cuối tháng 10, ngay cả khi chiến sự tại Trung Đông gây gián đoạn nguồn cung dầu mỏ (Ảnh: Bloomberg).\n\nGiá dầu đẩy kỳ vọng lãi suất đi lên\n\nLý giải về việc tin nóng phản tác dụng, các chuyên gia trên chương trình The GoldSilver Show phân tích rằng cú sốc giá dầu không đơn thuần tạo ra tâm lý sợ hãi, mà nó kích hoạt một phản ứng dây chuyền bất lợi cho vàng.\n\nCụ thể, khi giá dầu leo thang, kỳ vọng lạm phát lập tức bị đẩy lên cao. Điều này khiến thị trường dự báo Cục Dự trữ Liên bang Mỹ (Fed) sẽ phải ghìm lãi suất ở mức cao trong thời gian dài hơn. Hệ quả trực tiếp là lợi suất thực - khoản lợi nhuận thu về sau khi đã trừ đi yếu tố lạm phát - tăng vọt.\n\nTheo chuyên gia David Morgan, bài học từ thời kỳ cựu Chủ tịch Fed Paul Volcker cho thấy khoảng cách giữa lãi suất và lạm phát mới là nhân tố quyết định. Khi lợi suất trái phiếu chính phủ Mỹ kỳ hạn 10 năm bảo vệ trước lạm phát (TIPS) duy trì ở mức hấp dẫn, chi phí cơ hội của việc nắm giữ một tài sản không trả lãi như vàng trở nên quá đắt đỏ.\n\nĐồng quan điểm, chuyên gia Trey Reik lưu ý rằng dù chuyên gia Gerald Celente từng nhìn nhận căng thẳng bùng phát tại Iran là một bước ngoặt, nhưng thực tế hiệu quả phòng ngừa rủi ro của vàng đã bị vô hiệu hóa. Kỳ vọng Fed thắt chặt tiền tệ không chỉ nâng đỡ lợi suất thực mà còn tiếp sức cho đồng USD, khiến vàng trở nên đắt đỏ đối với người mua quốc tế và triệt tiêu hoàn toàn nhu cầu trú ẩn ban đầu.\n\nVàng bị bán tháo để tìm thanh khoản\n\nMột nguyên nhân trực diện khác khiến các đợt bùng nổ tin tức không cứu nổi giá vàng nằm ở hành vi quản trị dòng tiền của giới đầu tư tổ chức.\n\nBà Amy Gauer, chiến lược gia trưởng về hàng hóa của Morgan Stanley, nhận định trên MarketWatch rằng kim loại quý đã không thể làm tròn sứ mệnh trú ẩn an toàn trong năm qua, đặc biệt sau các biến cố lớn tại khu vực Iran.\n\nBáo cáo phân tích rõ, ở những thời điểm biến động chạm đỉnh điểm, phản xạ đầu tiên của nhiều quỹ lớn là bán tháo những tài sản có tính thanh khoản cao như vàng để bù đắp thua lỗ hoặc đáp ứng các lệnh gọi ký quỹ ở những thị trường khác. Vàng lúc này không còn được mua vào để phòng thủ, mà bị biến thành công cụ tạo thanh khoản khẩn cấp, đẩy giao dịch vàng vật chất vào giai đoạn ứ đọng và kéo giá trượt dốc sâu hơn.\n\nMặc dù vậy, phía Morgan Stanley đánh giá nhịp lao dốc mang tính kỹ thuật này đang đưa thị trường bước vào vùng tích lũy với mức giá hấp dẫn hơn cho các nhà đầu tư tổ chức.\n\nNợ công và lực mua ngân hàng trung ương nâng đỡ giá vàng\n\nD",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "通常，在市场面临重大变故时，黄金总是首选的避险渠道。然而，实际情况却恰恰相反。\n\n据Goldsilver分析，从3月初到10月底，尽管中东冲突扰乱了石油供应，但贵金属价格却持续下跌。据GoldPrice的数据，黄金价格在本周交易结束时回落至每盎司3731.24美元。在整个波动期间，贵金属的价值已损失约三分之一，回到了年初的水平。\n\n这种反常的走势让不少投资者感到困惑：在热点新闻不再发挥作用的情况下，是什么因素真正影响了贵金属的价格？\n\n从3月初到10月底，尽管中东冲突扰乱了石油供应，但黄金价格仍持续下跌（图片来源：Bloomberg）。\n\n油价上涨推高了利率预期\n\n关于热点新闻失效的原因，The GoldSilver Show节目中的专家分析认为，油价的冲击不仅引发了恐惧心理，还触发了一连串不利于黄金的连锁反应。\n\n具体而言，当油价上涨时，通胀预期立即被推高。这使得市场预期美国联邦储备委员会（Fed）将不得不将利率维持在较高水平更长时间。直接结果是实际收益率——扣除通胀因素后的收益率——急剧上升。\n\n据大卫·莫根（David Morgan）专家指出，前美联储主席保罗·沃尔克（Paul Volcker）时期的教训表明，利率与通胀之间的差距才是决定性因素。当美国10年期通胀保护国债（TIPS）收益率保持在有吸引力的水平时，持有不支付利息资产如黄金的机会成本变得过于昂贵。\n\n同持此观点的专家特里·雷克（Trey Reik）指出，尽管 Gerald Celente 认为伊朗紧张局势升级是一个转折点，但黄金作为风险防范工具的效果实际上被削弱了。市场预期美联储将收紧货币政策不仅推高了实际收益率，还支撑了美元，使黄金对国际买家来说变得昂贵，从而完全抵消了最初避险需求。\n\n黄金被抛售以换取流动性\n\n另一个直接原因是机构投资者的流动性管理行为导致金价在突发消息下未能反弹。\n\n摩根士丹利（Morgan Stanley）贵金属策略师艾米·高尔（Amy Gauer）在接受 MarketWatch 采访时指出，贵金属在过去一年未能履行安全避险的角色，尤其是在伊朗地区发生重大事件之后。",
+      "tags": [
+        "黄金价格",
+        "市场变故"
+      ],
+      "entities": [
+        "黄金价格",
+        "市场变故"
+      ],
+      "detail_points": [
+        "3月至10月期间，尽管中东冲突导致石油供应中断，黄金价格仍持续下跌。",
+        "黄金价格从年初的高点下跌约三分之一。",
+        "油价上涨导致市场预期美联储将维持高利率，从而推高实际收益率，减少黄金吸引力。",
+        "黄金被抛售以寻求流动性，因为持有无息资产的成本变得过高。"
+      ],
+      "direct_url": "https://dantri.com.vn/kinh-doanh/yeu-to-phia-sau-khien-gia-vang-khong-tang-nhu-ky-vong-20261213064706693.htm",
+      "related_sources": [
+        {
+          "source_name": "Dan Tri 财经",
+          "url": "https://dantri.com.vn/kinh-doanh/yeu-to-phia-sau-khien-gia-vang-khong-tang-nhu-ky-vong-20261213064706693.htm"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "b77315020868e0c5"
+      ],
+      "local_image": "images/b77315020868e0c5.webp"
+    },
+    {
+      "id": "0a0bc0484f4d0bdb",
+      "url": "https://vnexpress.net/bien-500-ha-dat-phen-thanh-canh-dong-thu-lai-28-ty-dong-5155143.html",
+      "source_id": "vnexpress_vi_thoisu",
+      "source_name": "VnExpress 越文时政社会",
+      "lang": "vi",
+      "raw_title": "Biến 500 ha đất phèn thành cánh đồng thu lãi 28 tỷ đồng",
+      "raw_summary": "Từ vùng đất trũng nhiễm phèn, ông Tuấn ở xã Hòa Điền cải tạo thành cánh đồng lúa hiện đại, thu lãi khoảng 28 tỷ đồng mỗi năm.",
+      "image_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/11/nd-1796985785-1737-1796985838.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=cmByvKu1ppk_OmgCXHhq_g",
+      "published_at": "2026-12-12T23:00:00+00:00",
+      "fetched_at": "2026-12-13T01:41:24.085770+00:00",
+      "category_hint": "society",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "society",
+      "title": "将500公顷盐碱地改造为高产稻田",
+      "summary": "将500公顷盐碱地改造为高产稻田，具体细节与最新进展请查阅原文报道。",
+      "importance": 3,
+      "tags_json": "[\"阮清坛\"]",
+      "shock_level": "low",
+      "sentiment": "positive",
+      "sentiment_score": 0.7,
+      "policy_flag": true,
+      "entities_json": "[\"阮清坛\"]",
+      "first_shown_date": null,
+      "body_text": "An Giang Từ vùng đất trũng nhiễm phèn, ông Tuấn ở xã Hòa Điền cải tạo thành cánh đồng lúa hiện đại, thu lãi khoảng 28 tỷ đồng mỗi năm.\n\nHơn 25 năm trước, vùng Lung Lớn chủ yếu là đất trũng, nhiễm phèn nặng, tràm, năn và cỏ dại mọc um tùm. Người dân cho rằng nơi đây khó trồng lúa, ngay cả các nhà khoa học thời điểm đó cũng khuyến cáo nên trồng tràm để hạn chế rủi ro.\n\nÔng Nguyễn Thanh Tuấn, 51 tuổi, vẫn quyết định bám trụ trên vùng đất này. Năm 1999, cha ông là Nguyễn Thanh Sơn được Nhà nước giao khoán 700 ha đất thuộc dự án trồng mía, thời hạn 50 năm. Tuy nhiên, đất trũng, nhiễm phèn khiến cây mía sinh trưởng kém, năng suất thấp, gia đình liên tục thua lỗ.\n\nNăm 2005, gia đình trả lại 200 ha, giữ 500 ha để chuyển sang trồng lúa. Những vụ đầu tiên gặp nhiều khó khăn, cây lúa còi cọc, năng suất chỉ đạt 3-4 tấn mỗi ha. Có thời điểm, hai cha con bất lực nhìn ruộng lúa bị phèn làm quéo rễ, khô cháy, công sức và tiền bạc bỏ ra nhưng thu hoạch không đáng kể.\n\nÔng Tuấn kiểm tra hạt lúa. Ảnh: An Minh\n\nĐể cải tạo đất, gia đình đầu tư xây đê bao, hệ thống thủy lợi nội đồng, chia cánh đồng thành nhiều khu nhằm chủ động dẫn nước ngọt, thau chua, rửa mặn và xổ phèn. Sau nhiều năm cải tạo, bón vôi, điều chỉnh dinh dưỡng và kiểm soát độ mặn, cây lúa dần phát triển ổn định. Năng suất tăng từ 3-4 tấn lên 4-5 tấn mỗi ha, sau đó tiếp tục cải thiện nhờ kỹ thuật canh tác mới.\n\nKhi giải quyết được bài toán đất đai, gia đình lại đối mặt khó khăn về đầu ra. Có thời điểm, lúa thu hoạch chất thành hàng dài nhưng vẫn phải chờ thương lái. Ông nhận ra sản xuất nhiều chưa đủ, người nông dân cần thay đổi giống, phương thức canh tác và cách tiếp cận thị trường để nâng giá trị hạt lúa.\n\nNăm 2015, ông chuyển sang trồng lúa nếp nhưng có thời điểm giá giảm mạnh, gia đình tiếp tục thua lỗ. Sau đó, ông thử nghiệm các giống ST24, ST25 song đầu ra vẫn chưa ổn định. Việc sản xuất ba vụ mỗi năm, thu hoạch đồng loạt trên diện tích lớn khiến gia đình bị động khi giá lúa xuống thấp, trong khi không đủ kho để dự trữ.\n\nSau nhiều lần thử nghiệm, ông chuyển sang canh tác hai vụ mỗi năm với giống ST25. Năng suất ổn định hơn nhưng đầu ra vẫn chưa thực sự bền vững.\n\nNăm 2020, sau quá trình tìm hiểu thị trường, ông quyết định hợp tác với doanh nghiệp, chuyển sang sản xuất lúa hữu cơ phục vụ xuất khẩu bằng giống lúa Nhật DS1. Đây là bước chuyển quan trọng trong tư duy sản xuất của người nông dân đã dành hàng chục năm cải tạo đất phèn.\n\nÔng áp dụng phương pháp sạ thưa bằng máy, giảm lượng giống từ khoảng 300 kg xuống còn 60 kg mỗi ha. Cách làm này giúp cây lúa có điều kiện nở bụi, phát triển khỏe, hạn chế sâu bệnh, giảm chi phí giống, phân bón và thuốc bảo vệ thực vật.\n\nTrên cánh đồng 500 ha, ông đầu tư 6 máy kéo, 4 máy cấy, 2 máy gặt đập liên hợp và 2 máy bay không người lái. Ông còn cải tiến máy làm đất \"4 trong 1\", giúp rút ngắn thời gian cày xới, san phẳng mặt ruộng. Máy bay không người lái được sử dụng để sạ giống và bón phân.\n\nÔng Tuấn sử dụng cơ giới vào nhiều công đoạn sản xuất. Ảnh: An Minh\n\nĐể chủ động sản xuất, ông chia ruộng thành nhiều khu, xuống giống cách nhau vài ngày, mất khoảng một tháng mới hoàn thành toàn bộ diện tích. Việc gieo trồng luân phiên giúp ông theo dõi sâu bệnh, kịp t",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "从一片低洼的盐碱地，安江省和甸社的阮Thanh 花生改造成了现代化的稻田，每年获利约28亿越南盾。\n\n25年前，龙隆地区主要是低洼地，盐碱严重，长满了芦苇、杂草和野草。当地人认为这里不适合种稻，就连当时的科学家也建议种植芦苇以减少风险。\n\n51岁的阮Thanh 花生仍然决定坚守这片土地。1999年，他的父亲阮Thanh 山被国家承包了700公顷属于甘蔗种植项目的土地，期限为50年。然而，由于土地低洼、盐碱，甘蔗生长不良，产量低，家庭连续亏损。\n\n2005年，家庭退回了200公顷，保留了500公顷转而种植水稻。最初的几次尝试遇到了许多困难，水稻生长不良，产量仅为每公顷3-4吨。有时，父子俩无能为力地看着稻田因盐碱而枯萎，根部腐烂，尽管投入了大量时间和金钱，但收获却微乎其微。\n\n阮Thanh 花生检查稻谷。图：安明\n\n为了改造土地，家庭投资修建了堤坝和田间水利系统，将稻田划分为多个区域，以便主动引入淡水、排水、冲洗盐分和排盐碱。经过多年的改造、施用石灰、调整营养和控制盐分，水稻逐渐稳定生长。产量从每公顷3-4吨提高到4-5吨，随后通过新的耕作技术进一步提高。\n\n解决了土地问题后，家庭又面临着销售渠道的难题。有时，收获的稻谷堆积成排，但仍需等待商贩收购。他意识到，产量高并不足够，农民需要改变稻种、耕作方式和市场对接方式，以提升稻谷的价值。\n\n2015年，他开始种植糯米，但价格曾大幅下跌，家庭再次亏损。随后，他尝试种植ST24和ST25等品种，但销售渠道仍不稳定。由于每年种植三季稻，一次性大面积收割，当稻价下跌时，家庭会处于被动状态，且没有足够的仓库来储存。\n\n经过多次试验，他改为每年种植两季稻，使用ST25品种。产量更加稳定，但销售渠道仍未实现真正的可持续性。\n\n2020年，在了解市场后，他决定与企业合作，改种日本品种DS1有机稻，用于出口。这是农民在数十年改造盐碱地后思维转变的重要一步。\n\n他采用机器稀播技术，将每公顷的种子量从约300公斤减少到60公斤。这种方法有助于稻苗生长茂盛，减少病虫害，降低种子、肥料和农药的成本。\n\n在500公顷的稻田中，他投资了6台拖拉机、4台插秧机、2台联合收割机和2台无人机。他还改进了一种“四合一”的耕地机，以缩短翻耕和平整稻田的时间。无人机用于播种和施肥。",
+      "tags": [
+        "阮清坛"
+      ],
+      "entities": [
+        "阮清坛"
+      ],
+      "detail_points": [
+        "将500公顷盐碱地改造为高产稻田，经过多年努力，产量从3-4吨/公顷提高到4-5吨/公顷，最终实现盈利。",
+        "1999年，农民阮清坛承包700公顷土地种植甘蔗，但因土地盐碱化导致亏损。",
+        "2005年，他转而种植水稻，通过改良土壤和调整种植技术，产量逐渐稳定。"
+      ],
+      "direct_url": "https://vnexpress.net/bien-500-ha-dat-phen-thanh-canh-dong-thu-lai-28-ty-dong-5155143.html",
+      "related_sources": [
+        {
+          "source_name": "VnExpress 越文时政社会",
+          "url": "https://vnexpress.net/bien-500-ha-dat-phen-thanh-canh-dong-thu-lai-28-ty-dong-5155143.html"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "0a0bc0484f4d0bdb"
+      ],
+      "local_image": "images/0a0bc0484f4d0bdb.jpg"
+    },
+    {
+      "id": "dd878a0a39c3e144",
+      "url": "https://vnexpress.net/co-nhan-quy-hiem-ve-ho-thuy-loi-tru-ngu-5155395.html",
+      "source_id": "vnexpress_vi_thoisu",
+      "source_name": "VnExpress 越文时政社会",
+      "lang": "vi",
+      "raw_title": "Cò nhạn quý hiếm về hồ thủy lợi trú ngụ",
+      "raw_summary": "Sau một ngày kiếm ăn trên đồng ruộng, hàng nghìn con cò nhạn, bay về hồ Vân Tiền, xã Trung Thuần, đậu kín các tán cây ven hồ.",
+      "image_url": "https://vcdn1-vnexpress.vnecdn.net/2026/12/12/anh-1797067344.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=zYzYWyUdSHiC544ksyEYxA",
+      "published_at": "2026-12-12T21:00:00+00:00",
+      "fetched_at": "2026-12-13T01:41:24.085770+00:00",
+      "category_hint": "society",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "ecology",
+      "title": "珍稀白鹤飞往水库栖息",
+      "summary": "数千只珍稀白鹤飞往位于广治省的范田水库栖息，该水库周围有自然杨树林，环境原始，生态多样。",
+      "importance": 3,
+      "tags_json": "[\"范田水库\", \"广治省\"]",
+      "shock_level": "low",
+      "sentiment": "positive",
+      "sentiment_score": 0.7,
+      "policy_flag": false,
+      "entities_json": "[\"范田水库\", \"广治省\"]",
+      "first_shown_date": null,
+      "body_text": "Quảng Trị Sau một ngày kiếm ăn trên đồng ruộng, hàng nghìn con cò nhạn, bay về hồ Vân Tiền, xã Trung Thuần, đậu kín các tán cây ven hồ.\n\nHồ thủy lợi Vân Tiền nằm ở phía tây bắc thôn Vân Tiền, xã Trung Thuần, rộng hơn 20 ha, bao quanh bởi hơn 171 ha rừng dẻ tự nhiên. Khu vực còn giữ cảnh quan nguyên sơ, hệ sinh thái đa dạng, tách biệt với khu dân cư và rừng sản xuất.\n\nMặt hồ trong xanh, có nhiều loài thủy sản sinh sống. Hoạt động khai thác ít diễn ra, không có ghe thuyền qua lại. Trong rừng cũng hiếm người lui tới, thỉnh thoảng chỉ có người vào thu gom củi khô. Không gian yên tĩnh tạo điều kiện cho nhiều loài chim hoang dã tìm đến trú ngụ.\n\nNhững tháng gần đây, hàng nghìn con cò nhạn, còn gọi là cò ốc (tên khoa học Anastomus oscitans ), tìm về hồ Vân Tiền.\n\nHồ thủy lợi Vân Tiền nằm ở phía tây bắc thôn Vân Tiền, xã Trung Thuần, rộng hơn 20 ha, bao quanh bởi hơn 171 ha rừng dẻ tự nhiên. Khu vực còn giữ cảnh quan nguyên sơ, hệ sinh thái đa dạng, tách biệt với khu dân cư và rừng sản xuất.\n\nMặt hồ trong xanh, có nhiều loài thủy sản sinh sống. Hoạt động khai thác ít diễn ra, không có ghe thuyền qua lại. Trong rừng cũng hiếm người lui tới, thỉnh thoảng chỉ có người vào thu gom củi khô. Không gian yên tĩnh tạo điều kiện cho nhiều loài chim hoang dã tìm đến trú ngụ.\n\nNhững tháng gần đây, hàng nghìn con cò nhạn, còn gọi là cò ốc (tên khoa học Anastomus oscitans ), tìm về hồ Vân Tiền.\n\nCò nhạn mỏ dài hơn 10 cm, màu vàng xám; đầu, cổ và bụng màu trắng. Chân đỏ, dài khoảng 20 cm, sải cánh rộng, mỗi con nặng hơn một kg.\n\nLoài chim này có tên trong Sách đỏ Việt Nam, thường sinh sống ở các vùng đất ngập nước như hồ, ao, sông, kênh mương, bãi bùn và ruộng lúa. Chúng ưu tiên những nơi có nguồn thức ăn dồi dào, ít chịu tác động của con người.\n\nCò nhạn mỏ dài hơn 10 cm, màu vàng xám; đầu, cổ và bụng màu trắng. Chân đỏ, dài khoảng 20 cm, sải cánh rộng, mỗi con nặng hơn một kg.\n\nLoài chim này có tên trong Sách đỏ Việt Nam, thường sinh sống ở các vùng đất ngập nước như hồ, ao, sông, kênh mương, bãi bùn và ruộng lúa. Chúng ưu tiên những nơi có nguồn thức ăn dồi dào, ít chịu tác động của con người.\n\nBan ngày, đàn chim tỏa đi kiếm ăn trên các cánh đồng ở xã Trung Thuần và khu vực lân cận. Thức ăn chủ yếu là ốc, ếch, nhái, cua và các loài côn trùng lớn.\n\nBan ngày, đàn chim tỏa đi kiếm ăn trên các cánh đồng ở xã Trung Thuần và khu vực lân cận. Thức ăn chủ yếu là ốc, ếch, nhái, cua và các loài côn trùng lớn.\n\nKhi trời nhá nhem tối, sau một ngày kiếm ăn, đàn cò nhạn bắt đầu trở về hồ. Chúng chao lượn nhiều vòng trên mặt nước rồi sà xuống những tán cây ven bờ tìm chỗ nghỉ qua đêm.\n\nCò nhạn chọn nhiều khu vực quanh hồ làm nơi trú ngụ. Hàng nghìn con đậu thành từng đàn trên các cành cây, tạo nên khung cảnh sinh động giữa rừng xanh và mặt nước.\n\nKhi trời nhá nhem tối, sau một ngày kiếm ăn, đàn cò nhạn bắt đầu trở về hồ. Chúng chao lượn nhiều vòng trên mặt nước rồi sà xuống những tán cây ven bờ tìm chỗ nghỉ qua đêm.\n\nCò nhạn chọn nhiều khu vực quanh hồ làm nơi trú ngụ. Hàng nghìn con đậu thành từng đàn trên các cành cây, tạo nên khung cảnh sinh động giữa rừng xanh và mặt nước.\n\nHàng chục con cò nhạn đậu trên các cành cây vươn ra mặt hồ. Đàn chim thường chọn những vị trí yên tĩn",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "广义省在一天的稻田觅食后，成千上万的白鹤飞往范前水库，栖息在中纯乡中纯村范前水库周边的树林中。\n\n范前水库位于中纯乡中纯村范前村西北部，面积超过20公顷，周围环绕着171公顷的天然杨树林。该区域保持原始景观，生态系统多样，与居民区和生产林区隔离。\n\n湖水清澈，栖息着多种水生生物。采捕活动很少，没有船只往来。森林中也很少有人活动，偶尔只有人来收集干柴。宁静的环境为许多野生鸟类提供了栖息地。\n\n近期，成千上万的白鹤，也被称为白鹭（学名Anastomus oscitans），飞往范前水库。\n\n范前水库位于中纯乡中纯村范前村西北部，面积超过20公顷，周围环绕着171公顷的天然杨树林。该区域保持原始景观，生态系统多样，与居民区和生产林区隔离。\n\n湖水清澈，栖息着多种水生生物。采捕活动很少，没有船只往来。森林中也很少有人活动，偶尔只有人来收集干柴。宁静的环境为许多野生鸟类提供了栖息地。\n\n最近几个月，成千上万只长嘴白鹤飞往范田水库栖息。\n\n长嘴白鹤的嘴长超过10厘米，呈灰黄色；头部、颈部和腹部呈白色。脚红色，长约20厘米，翼展宽广，每只体重超过1公斤。\n\n这种鸟类被列入越南红色名录，通常生活在湿地地区，如湖泊、池塘、河流、沟渠、沼泽和稻田。它们更倾向于那些食物丰富且受人类影响较小的地方。\n\n白天，鸟群飞往中纯社及其周边的稻田觅食。主要食物包括螺、蛙、蟾蜍、蟹和大型昆虫。",
+      "tags": [
+        "范田水库",
+        "广治省"
+      ],
+      "entities": [
+        "范田水库",
+        "广治省"
+      ],
+      "detail_points": [
+        "数千只白鹤飞往水库栖息，该水库位于广治省中部，面积超过20公顷，周围是171公顷的天然落叶松林。",
+        "水库环境原始，生态系统多样，远离居民区和生产林区，为野生鸟类提供了理想的栖息地。",
+        "白鹤是一种珍稀鸟类，主要在湿地、池塘、河流、沟渠、沼泽和稻田中觅食，偏好未受人类干扰的环境。"
+      ],
+      "direct_url": "https://vnexpress.net/co-nhan-quy-hiem-ve-ho-thuy-loi-tru-ngu-5155395.html",
+      "related_sources": [
+        {
+          "source_name": "VnExpress 越文时政社会",
+          "url": "https://vnexpress.net/co-nhan-quy-hiem-ve-ho-thuy-loi-tru-ngu-5155395.html"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "dd878a0a39c3e144"
+      ],
+      "local_image": "images/dd878a0a39c3e144.webp"
+    },
+    {
       "id": "25f8396d372837ff",
       "url": "https://vnexpress.net/gan-mot-nam-bien-ban-ve-thanh-xe-thiet-giap-da-nhiem-5155273.html",
       "source_id": "vnexpress_vi_thoisu",
@@ -548,10 +1496,10 @@
       "sentiment_score": 0.3,
       "policy_flag": true,
       "entities_json": "[\"装甲车XTC-03\", \"越南国防部\", \"国际防务展\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-13",
       "body_text": "Để XTC-03 vừa cơ động trên bộ, bơi biển, vừa trực tiếp chiến đấu và bảo vệ binh sĩ, các kỹ sư quân đội phải nhiều lần hiệu chỉnh những thiết kế đã được mô phỏng trên máy tính.\n\nTại Triển lãm Quốc phòng quốc tế Việt Nam 2026 ở sân bay Gia Lâm, Hà Nội, Tổng cục Công nghiệp quốc phòng lần đầu giới thiệu xe thiết giáp chở quân chiến đấu XTC-03. Phương tiện nặng 16,8 tấn, sử dụng 8 bánh chủ động, chở được kíp xe ba người và 8 chiến sĩ bộ binh, đạt tốc độ tối đa 85 km/h trên đường nhựa và bơi trên biển với tốc độ khoảng 10 km/h.\n\nĐầu năm 2026, mẫu xe này mới bắt đầu được nghiên cứu. Gần một năm sau, từ những bản vẽ trên máy tính, các kỹ sư quân đội đã chế tạo phương tiện hoàn chỉnh, trải qua các nội dung đánh giá, thử nghiệm theo yêu cầu đề ra trước khi đưa đến triển lãm.\n\nĐại tá Lê Anh Sơn, Phó cục trưởng Cục Quản lý công nghệ, Tổng cục Công nghiệp quốc phòng, đại diện ban chủ nhiệm nhiệm vụ, cho biết ý tưởng phát triển XTC-03 xuất phát từ yêu cầu xây dựng dòng xe thiết giáp đa dụng, phù hợp với địa hình Việt Nam nhiều sông ngòi, bờ biển dài và yêu cầu tác chiến hiện đại.\n\nNhà máy Z111 thuộc Tổng cục Công nghiệp quốc phòng được giao chủ trì, phối hợp với các đơn vị trong toàn quân nghiên cứu, chế tạo. Chiếc xe không chỉ làm nhiệm vụ đưa bộ binh đến chiến trường mà còn phải đáp ứng yêu cầu triển khai lực lượng từ tàu đổ bộ, trực tiếp chiến đấu và chi viện hỏa lực.\n\nXe thiết giáp XTC-03. Ảnh: Giang Huy\n\nNgay từ khi xây dựng phương án thiết kế, nhóm nghiên cứu phải đáp ứng ba yêu cầu: xe có khả năng cơ động cao trên nhiều địa hình, hỏa lực mạnh và bảo vệ tốt những người bên trong.\n\nĐể đáp ứng yêu cầu chiến đấu, XTC-03 được trang bị pháo tự động 30 mm kết hợp súng máy 7,62 mm. Hệ thống điều khiển hỏa lực có khả năng tự động ổn định đường ngắm, bắt bám mục tiêu và khai hỏa ngay cả khi xe đang di chuyển. Kính ngắm toàn cảnh cùng hệ thống quan sát, ngắm bắn cả ngày lẫn đêm giúp kíp xe bao quát khu vực xung quanh.\n\nKhả năng bảo vệ của xe được thiết kế theo tiêu chuẩn NATO STANAG 4569, với các cấp chống đạn, kháng mìn khác nhau. Ngoài lớp giáp, xe còn tích hợp hệ thống cảnh báo chiếu xạ laser, phóng đạn khói, phòng chống tác nhân hạt nhân, sinh học, hóa học và chữa cháy tự động.\n\nKhó khăn là ba yêu cầu về sức cơ động, hỏa lực và khả năng bảo vệ có mối liên hệ chặt chẽ với nhau. Tăng độ dày của lớp giáp sẽ làm xe nặng hơn, ảnh hưởng đến khả năng di chuyển trên cạn và sức nổi trên mặt nước. Bổ sung vũ khí, thiết bị điện tử cũng đồng nghĩa với việc phải tính toán lại không gian bố trí và sự phân bố khối lượng của phương tiện. \"Đây là mẫu xe hoàn toàn mới, có cấu hình phức tạp, trong khi mục tiêu đặt ra là tự chủ nghiên cứu, thiết kế các kết cấu và công nghệ quan trọng\", đại tá Sơn nói.\n\nSau khi xác định các chỉ tiêu kỹ thuật, nhóm nghiên cứu xây dựng phương án thiết kế tổng thể rồi phân chia nhiệm vụ cho từng đơn vị chuyên ngành. Các cụm chi tiết được mô phỏng trên máy tính, ghép thành mô hình 3D hoàn chỉnh của chiếc xe. Từ đây, các kỹ sư xây dựng bản vẽ kỹ thuật 2D để chuyển sang chế tạo thực tế.\n\nTrung tá Cù Xuân Phong, Viện Cơ khí động lực, Học viện Kỹ thuật quân sự, cho biết XTC-03 tích hợp nhiều hệ thống phức tạp, trong khi nhóm nghiên cứu chưa có mẫu xe",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"XTC-03装甲车研发进展，需多次调整设计，2026年首次展出。具备多用途作战能力，适用于越南地形和现代作战需求。\", \"采用NATO标准防护，配备激光预警、烟雾弹发射器等。\", \"XTC-03装甲车由Z111工厂主导研发，需满足高机动性、强大火力和人员保护要求。\", \"装甲车展示多用途作战能力，包括运输步兵、从登陆舰部署、直接作战和提供火力支援。\"]",
       "resolved_url": "",
       "body_zh": "为了使XTC-03既能陆地机动，又能海上航行，并直接参与战斗和保护士兵，军队工程师们多次调整了已经通过计算机模拟的设计方案。\n\n在2026年越南国际防务展上，位于河内的嘉林机场，国防工业总局首次展示了新型战斗装甲车XTC-03。该装甲车重16.8吨，采用8轮驱动，可搭载3名车组人员和8名步兵，最高公路行驶速度可达85公里/小时，在海上行驶速度约为10公里/小时。\n\n2026年初，这款装甲车开始进行研究。近一年后，从计算机图纸开始，军队工程师们制造出了完整的车辆，并经过了所有要求的评估和测试，最终才送到展览会上展示。\n\n国防工业总局科技管理处副处长、该项目负责人代表黎安山大校表示，XTC-03的研发灵感来源于建立多用途装甲车的需求，以适应越南众多河流和漫长海岸线以及现代作战要求。\n\n国防工业总局下属的Z111工厂负责主导，与全军各单位合作进行研究和制造。这款装甲车不仅要负责将步兵运送到战场，还要满足从登陆舰部署、直接参与战斗和提供火力支援的要求。\n\nXTC-03装甲车。图：江辉\n\n从制定设计方案之初，研究团队就必须满足三个要求：车辆能够在多种地形上具备高机动性、火力强大以及对车内人员提供良好的保护。\n\n为了满足战斗需求，XTC-03配备了30毫米自动炮和7.62毫米机枪。火控系统能够自动稳定瞄准、锁定目标并在车辆移动时进行射击。全景观瞄系统和全天候观瞄、瞄准设备使车组人员能够全面覆盖周围区域。\n\n车辆的防护设计符合北约STANAG 4569标准，具备不同级别的防弹和防地雷能力。除了装甲层，车辆还集成了激光告警系统、烟幕发射器以及防核、生化、化学和自动灭火系统。\n\n难点在于机动性、火力和防护能力三者之间紧密相关。增加装甲厚度会使得车辆更重，影响陆地和水上行驶能力。增加武器和电子设备也需要重新计算布局和载具的重量分布。“这是一款全新的车型，结构复杂，目标是实现自主研究、设计关键结构和核心技术”，宋大校说道。\n\n在确定了技术指标后，研究团队制定了总体设计方案，并将任务分配给各个专业单位。各细节组件在计算机上进行模拟，最终组合成完整的车辆3D模型。在此基础上，工程师们绘制了2D技术图纸，用于实际制造。\n\n军事工程动力研究院的杜春峰中校表示，XTC-03集成了许多复杂系统，而研究团队尚未拥有此类车型的原型。",
       "tags": [
@@ -607,10 +1555,10 @@
       "sentiment_score": 0.3,
       "policy_flag": true,
       "entities_json": "[\"阮文亨陵墓\", \"胡志明市\", \"海猫村\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-13",
       "body_text": "TP Huế Lăng Trường Hưng là nơi an nghỉ của chúa Hiền Nguyễn Phúc Tần (1620 -1687), người có công lớn trong việc mở mang bờ cõi về phương Nam.\n\nLăng Trường Hưng nằm ở làng Hải Cát, phường Kim Long, cách bờ sông Hương gần một km, được bao phủ bởi rừng keo tràm.\n\nChúa Nguyễn Phúc Tần được người dân Đàng Trong gọi là chúa Hiền, ghi dấu ấn trong việc củng cố chính quyền, phát triển quân đội, kinh tế và mở rộng lãnh thổ về phương Nam. Dưới thời ông, lãnh thổ Đàng Trong mở rộng đến vùng Gia Định - Đồng Nai, nay thuộc TP HCM.\n\nLăng Trường Hưng nằm ở làng Hải Cát, phường Kim Long, cách bờ sông Hương gần một km, được bao phủ bởi rừng keo tràm.\n\nChúa Nguyễn Phúc Tần được người dân Đàng Trong gọi là chúa Hiền, ghi dấu ấn trong việc củng cố chính quyền, phát triển quân đội, kinh tế và mở rộng lãnh thổ về phương Nam. Dưới thời ông, lãnh thổ Đàng Trong mở rộng đến vùng Gia Định - Đồng Nai, nay thuộc TP HCM.\n\nLăng chúa Nguyễn Phúc Tần được vua Gia Long cho xây dựng lại sau khi thống nhất đất nước. Cổng chính vào lăng là cửa vòm, được xây bằng gạch vồ. Tường thành bên ngoài cao hơn 2,5 m được xây dựng bằng đá gan gà.\n\nLăng chúa Nguyễn Phúc Tần được vua Gia Long cho xây dựng lại sau khi thống nhất đất nước. Cổng chính vào lăng là cửa vòm, được xây bằng gạch vồ. Tường thành bên ngoài cao hơn 2,5 m được xây dựng bằng đá gan gà.\n\nPhía trước cổng lăng có khoảng sân nhỏ, nơi đặt các chậu trồng hoa, cây cảnh. Dân gian thường gọi lăng Trường Hưng là lăng Chín Chậu vì phía trước đặt 9 chậu lớn trồng cây cảnh. Sau này, lăng được trùng tu, bổ sung một chậu thành 10 chiếc.\n\nPhía trước cổng lăng có khoảng sân nhỏ, nơi đặt các chậu trồng hoa, cây cảnh. Dân gian thường gọi lăng Trường Hưng là lăng Chín Chậu vì phía trước đặt 9 chậu lớn trồng cây cảnh. Sau này, lăng được trùng tu, bổ sung một chậu thành 10 chiếc.\n\nLăng Trường Hưng có hai vòng thành bằng đá gan gà và gạch vồ bao quanh tẩm mộ. Trải qua hơn 200 năm, công trình vẫn giữ được nét kiến trúc ban đầu. Vòng thành ngoài chu vi khoảng 210 m, cao 2,57 m; vòng thành trong chu vi 53 m, cao khoảng 2 m.\n\nLăng Trường Hưng có hai vòng thành bằng đá gan gà và gạch vồ bao quanh tẩm mộ. Trải qua hơn 200 năm, công trình vẫn giữ được nét kiến trúc ban đầu. Vòng thành ngoài chu vi khoảng 210 m, cao 2,57 m; vòng thành trong chu vi 53 m, cao khoảng 2 m.\n\nPhía sau cổng chính là bức bình phong cuốn thư đắp hình đôi lân, mặt sau trang trí hình rồng. Trải qua năm tháng và chịu tác động của thời tiết, bức bình phòng đắp đôi lân bị phai nhạt và rêu phong.\n\nPhía sau cổng chính là bức bình phong cuốn thư đắp hình đôi lân, mặt sau trang trí hình rồng. Trải qua năm tháng và chịu tác động của thời tiết, bức bình phòng đắp đôi lân bị phai nhạt và rêu phong.\n\nPhía sau cổng chính là bức bình phong cuốn thư đắp hình đôi lân, mặt sau trang trí hình rồng. Trải qua năm tháng và chịu tác động của thời tiết, bức bình phòng đắp đôi lân bị phai nhạt và rêu phong.\n\nTẩm mộ chúa Nguyễn Phúc Tần được xây dựng hình chữ nhật theo dạng ba tầng giật cấp. Trước mộ có nhà bia cùng tấm bia đá khắc dòng chữ \"Thái Tông Hiếu Triết Trường Hưng Lăng\".\n\nTẩm mộ chúa Nguyễn Phúc Tần được xây dựng hình chữ nhật theo dạng ba tầng giật cấp. Trước mộ có nhà bia cùng tấm bia đá k",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"阮文亨陵墓位于胡志明市郊区，是阮朝开国君主阮福贞的陵寝，建于1687年。\", \"陵墓周围有高相关米的石墙，外层由石块砌成，内层由砖块砌成，保持原有建筑风格。\", \"陵墓前有9个大花盆，后增加至10个，被称为“九盆”。\", \"阮福贞在位期间巩固政权，发展军队和经济，领土扩展至今胡志明市地区。\"]",
       "resolved_url": "",
       "body_zh": "胡志明市顺化陵是阮文亨（1620-1687）的安息之地，他在扩大南方疆域方面功勋卓著。\n\n顺化陵位于金龙坊海猫村，距香江河岸约一公里，被松树和木麻黄树覆盖。\n\n阮文亨在越南南部被称为仁主，他在巩固政权、发展军队、经济和向南方扩展领土方面留下了深刻的印记。在他的统治下，顺化王国的疆域扩展到了嘉定-同奈地区，如今属于胡志明市。\n\n顺化陵位于金龙坊海猫村，距香江河岸约一公里，被松树和木麻黄树覆盖。\n\n阮文亨在越南南部被称为仁主，他在巩固政权、发展军队、经济和向南方扩展领土方面留下了深刻的印记。在他的统治下，顺化王国的疆域扩展到了嘉定-同奈地区，如今属于胡志明市。\n\n阮文亨的陵墓是在阮朝嘉隆皇帝统一国家后重建的。陵墓的正门是一座拱门，用砖砌成。外围城墙高2.5米，用花岗岩建造。\n\n阮文亨陵墓是在阮文亨统一国家后，由嘉定皇帝下令重建的。陵墓的正门是一座拱门，用砖砌成。外围墙高2.5米，用花岗岩建造。\n\n陵墓前有一个小庭院，摆放着花盆和盆景。民间常称阮文亨陵为‘九盆’陵，因为前面放置了9个大盆景。后来，陵墓经过修复，又增加了一个盆，变成了10个。\n\n陵墓前的小庭院摆放着花盆和盆景，民间常称阮文亨陵为‘九盆’陵，因为前面放置了9个大盆景。后来，陵墓经过修复，又增加了一个盆，变成了10个。\n\n阮文亨陵墓用花岗岩和砖围绕着墓室，历经200多年，建筑仍保留着最初的风格。外环墙周长约为210米，高2.57米；内环墙周长53米，高约2米。\n\n阮文亨陵墓用花岗岩和砖围绕着墓室，历经200多年，建筑仍保留着最初的风格。外环墙周长约为210米，高2.57米；内环墙周长53米，高约2米。\n\n正门后面是雕刻有双麒麟的卷帘屏风，背面装饰有龙纹。历经岁月和天气的影响，雕刻双麒麟的屏风颜色变得淡薄，表面长满了青苔。",
       "tags": [
