@@ -1,110 +1,106 @@
-# 菲律宾国别动态每日简报 (2026-12-14)
-> 更新时间：2026-12-14 23:17 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 0 条）
+# 菲律宾国别动态每日简报 (2026-12-15)
+> 更新时间：2026-12-15 04:55 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 0 条）
 
-## 1. 政治：党政会议、政策、法治与治理（5 条）
+## 1. 政治：党政会议、政策、法治与治理（2 条）
 
-1. **杜特尔特副总统弹劾案影响商业信心**
-   - 参议院对杜特尔特副总统的弹劾案结果可能影响投资者信心，特别是在菲律宾经济复苏和吸引私人资本方面。
-   - 来源：BusinessWorld PH（12-14 22:50） | 情绪：中性 | 主体：杜特尔特副总统 / 参议院 / 投资者信心 | [原文](https://bworldonline.com/top-stories/2026/12/14/801059/vp-dutertes-impeachment-verdict-puts-reforms-biz-confidence-in-focus/)
+1. **杜特尔特辩护团队提交弹劾案证据**
+   - 杜特尔特的辩护团队已向参议院提交了弹劾案的证据，准备进行弹劾审判。
+   - 来源：菲律宾政局与治理观察（12-15 02:00） | 情绪：中性 | 主体：杜特尔特 / 弹劾 | [原文](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOV01HaUpFR1RSZjlXbzJfbTVSOXFyTE96c3Y5d1RoYjlLYzVOS3NPSzBaWWR3bjVNeXRrUzk1WEtEdGEwQi1XcDFkMGw3MG1oNDhtMlZrMlhVQ3hBbEplbDhuSjdocEVERTdnYmJQOGdpeVNjaHFyeDNOQ21ZLTdVMzN1YjRCd0tYUW5pdVNMVlE0SzkxZktPTHRDTDNHWTdvaTdzWmhxU3Q5a0k1VjZUVE5iQnlWZHpU?oc=5)
 
-2. **拉克松将领导参议院调查UP Diliman学生死亡事件**
-   - 菲律宾参议院主席谢尔温·加查利亚宁宣布，拉克松将领导参议院调查UP Diliman学生死亡事件，涉及兄弟会行径。
-   - 来源：BusinessWorld PH（12-14 21:57） | 情绪：中性 | 主体：Panfilo Lacson / UP Diliman / Senate | [原文](https://bworldonline.com/the-nation/2026/12/14/801029/lacson-to-lead-senate-probe-of-up-diliman-students-death/)
+2. **莎拉·杜特尔特的银行记录成为弹劾证据**
+   - 法律专家认为莎拉·杜特尔特的银行记录和财产申报将成为弹劾案的重要证据。
+   - 来源：GMA Network（12-15 00:02） | 情绪：中性 | 主体：莎拉·杜特尔特 | [原文](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOOFZ4WXJBYXZCTVZzYWU3OWJHUi02QlREMjA1N0txRzF0SHQwY0NmWVU3SHZ6NmxwOUJXeXQ5bEs4MDBqTk1VbDFIdHQzWHRBZGFaSWQwdEk3LS1ycnBiZ3VkQlRIU2V0NHdRb0F3clZsYVNvYVdPY2dXRGhFS3hGUEZwMXJ6NlV5RFRSTnNva1Q2bWYyY1oxT2ZQQWF5U21PUmZMSm5pclNKMUtEQXJWTW5nbmlVNnhxdlc4bHBPcV9hWUJ2SUdWNmptaTBPUnpBcW9PN3E3ZDhCWWxhQTRr0gHkAUFVX3lxTE1aWWFWdGsxcVlQbC1Tc0h5NVE5WlZiYXhELW84alh1TkJqbG9PelRPV1lQbWxrZFliUXJtb1Q5REwwdWwwVjNFdEw4czFOZEJLN09qVTVhQW5BV3F1TUFxVjRnWm03anZHM0Zrc0M0TlRvVU55ZGlZeG53U0JyRS1LWU5oMHJoUS1FMTljRDNYNkpjTmZsNFo3ZzZYTVJncGItbEE0SnhMbFQ0Y01NZ1Q2VkJkUnVLNHlQMGE2ZklPbW9lazM5TXZ6SGpxOHJkTFVpNkVDOFdUSllIakZrUnFtTGlFZg?oc=5)
 
-3. **选民对副总统弹劾裁决意见分歧**
-   - 选民对副总统弹劾裁决意见分歧，具体细节与最新进展请查阅原文报道。
-   - 来源：BusinessWorld PH（12-14 21:49） | 情绪：中性 | 主体：PUBLiCUS Asia, Inc. / VP Sara Duterte-Carpio / impeachment proceedings | [原文](https://bworldonline.com/the-nation/2026/12/14/801025/voters-split-on-vp-impeachment-verdict/)
+## 2. 经济：发展、产业、财税、金融与贸易（20 条）
 
-4. **莎拉·杜特尔特是否会在弹劾判决日返回参议院？**
-   - 莎拉·杜特尔特可能在弹劾判决日返回参议院，但具体细节未明。
-   - 来源：Rappler（12-14 20:36） | 情绪：中性 | 主体：莎拉·杜特尔特 / 参议院 / 弹劾判决 | [原文](https://news.google.com/rss/articles/CBMirAFBVV95cUxNeGZKZVh4TnoxQV92MGtGSUtVYWpldEYyMXdwR0NIRnR2Mnl3dUVXQ29XY3I5YkE2Q0RuSkhpeWxMYXZYdm0zaFFvYXdBYWxwaTh6dXQtTnZ1anpUOUFPSWp2X2RLSVMxLVBncXg4VE0xN1RQUFRnYTJXSF9yVmZWNnlRU2xZLTc4OXVKczY4TV9IY3czNTZvUnZDczhnQzJrakRKdTVyTno3MnQ2?oc=5)
+1. **菲律宾税务局暂停税务审计**
+   - 菲律宾税务局宣布在假期期间暂停现场审计及相关操作，直到1月初，以减轻纳税人和企业的负担。
+   - 来源：Inquirer Business（12-15 10:34） | 情绪：中性 | 主体：BIR / 税务局 | [原文](https://business.inquirer.net/626511/bir-to-suspend-audits-during-holiday-season)
 
-5. **马科斯总统承诺继续扩大政府项目以减轻菲律宾人自付医疗费用**
-   - 菲律宾总统马科斯表示将扩大政府项目以减轻菲律宾人自付医疗费用。
-   - 来源：LinkedIn（12-14 10:21） | 情绪：偏多 | 主体：Ferdinand Marcos Jr. | [原文](https://news.google.com/rss/articles/CBMivAFBVV95cUxNZzM3Zk9zXzFhcnlaM2pfOXdISG9SYjdzWlJhVDJzOWRDVk8wSWdvdnBNaTdmaXI2VkRSN1E0Y0dKR2YzcFNlUFlqZmlWVmQ0Ui1SX0F6ZDR1alJkOEZKeGh4WEg5N05xQjlyU1BqUE4zMjhrMi1zWWtHRlFGc0F3N2NaNm0yU3g3TUhuRjFzWUdOd3dmZ2wwZmdKdGtkY0R5NW9HeVRBbUJGQldqZzkwQmxtVFhubFl0OFNDUQ?oc=5)
+2. **BCDA新负责人将重新审视Pax Silica项目保障**
+   - BCDA新总裁兼CEO Ariel Nepomuceno表示将重新审视Pax Silica项目的关键保障措施，包括对受影响社区的援助和国家主权保护。
+   - 来源：Inquirer Business（12-15 10:30） | 情绪：中性 | 主体：BCDA / Pax Silica | [原文](https://business.inquirer.net/626515/new-bcda-chief-signals-review-of-pax-silica-safeguards)
 
-## 2. 经济：发展、产业、财税、金融与贸易（12 条）
+3. **2027年贸易和工业部预计吸引投资增长20%**
+   - 菲律宾贸易和工业部预计2027年投资审批增长20%，尽管全球经济不确定性仍然存在。
+   - 来源：Inquirer Business（12-15 10:28） | 情绪：偏多 | 主体：DTI / BOI | [原文](https://business.inquirer.net/626518/in-2027-dti-eyes-up-to-20-more-investments)
 
-1. **2027年水电气价格上调**
-   - 马尼拉及周边地区2027年第一季度水费将上调，电力价格可能因El Niño现象和中东地缘政治冲突导致的燃料价格波动而上涨。
-   - 来源：BusinessWorld PH（12-14 22:55） | 情绪：中性 | 主体：水费 / 电力价格 / El Niño现象 | [原文](https://bworldonline.com/top-stories/2026/12/14/801063/water-power-rates-to-go-up-in-2027/)
+4. **菲律宾经济预计缓慢复苏**
+   - 菲律宾经济预计今年将低于潜在增长率，2027年前缓慢复苏，2028年可能增长5.5%。
+   - 来源：Inquirer Business（12-15 10:24） | 情绪：中性 | 主体：菲律宾经济 / GDP / 2027年 | [原文](https://business.inquirer.net/626517/below-potential-growth-seen-for-ph)
 
-2. **央行面临气候冲击下的政策抉择**
-   - 国际货币基金组织指出，气候变化引发的经济冲击使菲律宾央行在控制通胀和促进经济复苏之间面临艰难选择。
-   - 来源：BusinessWorld PH（12-14 22:43） | 情绪：中性 | 主体：气候变化 / 央行 / 通胀 | [原文](https://bworldonline.com/top-stories/2026/12/14/801056/bsp-faces-difficult-policy-trade-off-from-climate-shocks/)
+5. **菲律宾央行准备24/7比索支付系统**
+   - 菲律宾央行正在为24/7比索支付系统做准备，要求银行和其他网络参与者保持运营准备并加强监督、报告、网络安全和应急安排。
+   - 来源：Inquirer Business（12-15 10:16） | 情绪：偏多 | 主体：Bangko Sentral ng Pilipinas (BSP) / peso Real-Time Gross Settlement (RTGS) system | [原文](https://business.inquirer.net/626516/bsp-readies-near-24-7-peso-payment-system)
 
-3. **投资署2027年投资审批目标创纪录**
-   - 投资署预计2027年投资审批金额将达到1.2万亿比索，尽管面临全球不确定性。
-   - 来源：BusinessWorld PH（12-14 22:35） | 情绪：偏多 | 主体：投资审批 / 投资署 / 全球不确定性 | [原文](https://bworldonline.com/top-stories/2026/12/14/801053/boi-eyes-new-record-for-2027-investment-approvals/)
+6. **菲律宾将进口8.5万吨精炼糖以稳定供应**
+   - 菲律宾计划在2026-2027作物年度进口8.5万吨精炼糖，以确保充足的缓冲库存并稳定国内零售价格。
+   - 来源：Inquirer Business（12-15 10:14） | 情绪：偏多 | 主体：Sugar Regulatory Administration (SRA) / crop year 2026 to 2027 | [原文](https://business.inquirer.net/626520/ph-to-import-85000-mt-of-refined-sugar-for-stable-supply)
 
-4. **PhilRatings下调Vista Land债券评级，警告“非常接近违约”风险**
-   - PhilRatings下调Vista Land债券评级，警告“非常接近违约”风险，具体细节与最新进展请查阅原文报道。
-   - 来源：BusinessWorld PH（12-14 22:30） | 情绪：偏空 | 主体：Vista Land & Lifescapes / PhilRatings / Philippine Rating Services Corp. | [原文](https://bworldonline.com/corporate/2026/12/14/801050/philratings-downgrades-vista-land-bonds-flags-very-near-default-risk/)
+7. **菲律宾扩大大米支持基金覆盖范围至堆肥设施**
+   - 菲律宾农业部扩大大米竞争力增强基金，用于资助农民组织建设堆肥设施，将农业残余物转化为有机肥料。
+   - 来源：Inquirer Business（12-15 10:12） | 情绪：偏多 | 主体：Department of Agriculture (DA) / Rice Competitiveness Enhancement Fund (RCEF) | [原文](https://business.inquirer.net/626514/rice-support-fund-coverage-extends-to-composting)
 
-5. **Megawide和Consunji公司对另一个NSCR合同感兴趣**
-   - Megawide Construction Corp.和D.M. Consunji, Inc.对另一个涉及马尼拉八公里铁路段的NSCR项目合同感兴趣。
-   - 来源：BusinessWorld PH（12-14 22:22） | 情绪：中性 | 主体：Megawide Construction Corp. / D.M. Consunji, Inc. / North-South Commuter Railway | [原文](https://bworldonline.com/corporate/2026/12/14/801046/megawide-consunji-firms-eye-another-nscr-contract/)
+8. **菲律宾股市小幅上涨，投资者谨慎等待央行会议**
+   - 菲律宾股市在尾盘出现小幅上涨，PSEi指数收于5,580.13点，投资者对即将召开的央行会议保持谨慎。
+   - 来源：Inquirer Business（12-15 01:06） | 情绪：中性 | 主体：PSEi / Bangko Sentral ng Pilipinas (BSP) | [原文](https://business.inquirer.net/626504/late-bargain-hunting-nudges-psei-above-5500)
 
-6. **PLDT考虑为VITRO筹集资金的选项**
-   - PLDT正在考虑通过公开上市或战略合作伙伴关系为数据中心子公司VITRO筹集资金，因利率上升可能影响其REIT发行的估值。
-   - 来源：BusinessWorld PH（12-14 22:16） | 情绪：中性 | 主体：PLDT / VITRO / REIT | [原文](https://bworldonline.com/corporate/2026/12/14/800906/pldt-weighs-fundraising-options-for-vitro/)
+9. **维拉集团进军赌场业**
+   - 维拉集团在面临其上市房地产开发公司Vista Land & Lifescapes Inc.挑战的情况下，开设了Atlas Casino，为Villar City增加了新的娱乐和休闲体验。
+   - 来源：Philstar Business（12-15 00:00） | 情绪：偏多 | 主体：Villar Group / Vista Land & Lifescapes Inc. / Atlas Casino | [原文](https://www.philstar.com/business/2026/12/15/2576822/villar-group-enters-casino-business)
 
-7. **参众两院同意将114亿比索转移至零余额账单计划**
-   - 菲律宾参众两院同意将医疗援助计划资金114亿比索转移至零余额账单计划，使卫生部预算总额增至2839.9亿比索。
-   - 来源：BusinessWorld PH（12-14 21:43） | 情绪：中性 | 主体：Department of Health / Medical Assistance Program / Zero Balance Billing Program | [原文](https://bworldonline.com/top-stories/2026/12/14/801023/senate-house-agree-to-shift-p11-4b-to-zero-balance-billing/)
+10. **农业部解除英国牛肉和牛进口禁令**
+   - 菲律宾农业部解除对英国牛肉和牛的临时进口禁令，因英国已解决疯牛病病例。
+   - 来源：Philstar Business（12-15 00:00） | 情绪：偏多 | 主体：Department of Agriculture (DA) / UK / BSE | [原文](https://www.philstar.com/business/2026/12/15/2576826/da-lifts-ban-beef-cattle-imports-uk)
 
-8. **吕宋经济走廊成为关键增长区**
-   - 菲律宾统计局数据显示，中央吕宋地区2025年GDP增长4.5%，略高于全国4.4%的增长率，成为关键增长区。
-   - 来源：GMA News Money（12-14 20:57） | 情绪：中性 | 主体：Central Luzon / Philippine Statistics Authority | [原文](https://www.gmanetwork.com/news/money/companies/1004756/property-investors-eye-region-3-as-key-growth-corridor/story/)
+11. **菲律宾航空进入印度新市场**
+   - 菲律宾航空将开通飞往印度德里和孟买的直飞航班，标志着进入新兴国际走廊。
+   - 来源：Philstar Business（12-15 00:00） | 情绪：偏多 | 主体：菲律宾航空 | [原文](https://www.philstar.com/business/2026/12/15/2576830/pal-enters-delhi-mumbai-markets)
 
-9. **Vista Land确认因债券违约而被信用评级下调**
-   - Vista Land确认因未能按时支付3.17亿比索的债券而被信用评级下调至“Ca”。
-   - 来源：Inquirer Business（12-14 20:10） | 情绪：偏空 | 主体：Vista Land / 信用评级 / 债券违约 | [原文](https://business.inquirer.net/626401/vista-land-confirms-credit-downgrade-after-missed-bond-payment)
+12. **菲律宾上诉法院拒绝Consunji集团暂停Semirara煤矿拍卖申请**
+   - 菲律宾上诉法院拒绝了Consunji集团暂停Semirara煤矿拍卖的申请，Consunji集团已提出紧急重新审议。
+   - 来源：Philstar Business（12-15 00:00） | 情绪：中性 | 主体：Consunji Group / Semirara Mining and Power Corp. / Court of Appeals (CA) | [原文](https://www.philstar.com/business/2026/12/15/2576833/ca-rejects-consunjis-bid-halt-semirara-coal-auction)
 
-10. **Metrobank荣获菲律宾年度银行**
-   - Metrobank因其强劲的财务表现和可持续增长的努力被评为2026年菲律宾年度银行。
-   - 来源：Inquirer Business（12-14 19:00） | 情绪：偏多 | 主体：Metrobank | [原文](https://business.inquirer.net/625614/metrobank-named-bank-of-the-year-in-the-philippines-by-the-banker)
+13. **菲律宾央行考虑将银行间支付系统运营时间延长至22小时**
+   - 菲律宾央行考虑将银行间支付系统运营时间延长至22小时，以允许金融机构在周末也能进行交易。
+   - 来源：Philstar Business（12-15 00:00） | 情绪：偏多 | 主体：Bangko Sentral ng Pilipinas (BSP) / PhilPaSSplus | [原文](https://www.philstar.com/business/2026/12/15/2576837/bsp-eyes-22-hour-daily-interbank-settlements)
 
-11. **Vista Land在Dot Property和Lamudi东南亚房地产奖中获奖**
-   - Vista Land在Dot Property和Lamudi东南亚房地产奖中获得三项重要荣誉，巩固了其作为菲律宾领先综合房地产开发商的地位。
-   - 来源：Inquirer Business（12-14 18:32） | 情绪：偏多 | 主体：Vista Land | [原文](https://business.inquirer.net/626384/vista-land-triumphs-at-dot-property-and-lamudi-southeast-asia-real-estate-awards-with-three-major-honors)
+14. **菲律宾投资委员会预计明年批准1.2万亿比索的投资项目**
+   - 菲律宾投资委员会预计明年将批准1.2万亿比索的投资项目，比今年的目标高出10%至20%。
+   - 来源：Philstar Business（12-15 00:00） | 情绪：偏多 | 主体：Board of Investments (BOI) / P1.2 trillion | [原文](https://www.philstar.com/business/2026/12/15/2576839/boi-targets-p12-trillion-project-approvals)
 
-12. **麦格维德中标2680间教室建设合同**
-   - 麦格维德建筑公司赢得三项总值278亿比索的合同，为教育部建设2680间教室，合同期限至2028年底。
-   - 来源：Inquirer Business（12-14 16:37） | 情绪：偏多 | 主体：Megawide Construction Corp. / Department of Education (DepEd) / Public-Private Partnership for School Infrastructure Project Phase III (PSIP III) | [原文](https://business.inquirer.net/626375/megawide-bags-p28-b-deped-deal-for-2680-classrooms)
+15. **通胀限制央行复苏经济增长的空间**
+   - 菲律宾央行表示，当前的通胀水平限制了其进一步降低利率以促进经济增长的能力。
+   - 来源：Philstar.com（12-15 01:25） | 情绪：偏空 | 主体：通胀 / 央行 / 利率 | [原文](https://news.google.com/rss/articles/CBMimAFBVV95cUxOdDBNLWlWeG5mZ3VGa2c3ZWlNbEx2blJ6UG1ud18wM3AyWUJYVjduY3pjRl9Pa3JNYzlJNHZabmx3alp6cjJ6dncwNXN3T0MwUFNQaEhUeWFaNDdqVHdTVWlBdTlBOUZKdnRvWFhJejhzeWVBUHplbmNiNmhJSzdGd2lOMjBKcDlyRVctaHUxQnFMNjU0SnF5VtIBnwFBVV95cUxPSGZNZjFCNHBJMTNGRFRnNmZiN0loZHM5eXV1dVFyU2paSXNGczg1eXpMSUJtdnlodGFZSUhpTVBIdkE5ckk5VXYyRWNJUkhBZzJvb25QeTBEQzJyclNnTnRjdndYTVFzUVV6a3kxTGlDMC1kVWZ3VVloWm5PTWR6dVFEN0FvSm81RWdiYWp6WnpCUXVWLTNhMTl5Z19KZEE?oc=5)
 
-## 4. 社会：教育、医疗、民生与公共安全（3 条）
+16. **菲律宾IT协会支持移民局数字化转型**
+   - 菲律宾IT协会支持移民局数字化转型，认为这是加强边境安全和提高效率的关键。
+   - 来源：Philstar Business（12-15 00:00） | 情绪：偏多 | 主体：Institute of Chief Information Officers of the Philippines (CIOPH) / Bureau of Immigration (BI) | [原文](https://www.philstar.com/technology/2026/12/15/2576836/digital-transformation-crucial-border-security-says-it-group)
 
-1. **马科斯呼吁扩大无余额账单计划**
-   - 马科斯总统呼吁扩大政府的无余额账单计划，以减少患者的自付医疗费用，吸引更多私立医院参与。
-   - 来源：BusinessWorld PH（12-14 22:02） | 情绪：偏多 | 主体：马科斯 / 无余额账单计划 | [原文](https://bworldonline.com/the-nation/2026/12/14/801034/marcos-seeks-to-expand-no-balance/)
+17. **菲律宾物流业迎来旺季**
+   - 菲律宾企业对即将到来的购物季持乐观态度，尽管面临贸易不确定性和供应链问题。
+   - 来源：Inquirer Business（12-15 10:20） | 情绪：偏多 | 主体：菲律宾企业 / 购物季 / 供应链 | [原文](https://business.inquirer.net/626530/the-logistics-advantage-turning-peak-season-challenges-into-growth)
 
-2. **医疗解决方案公司押注菲律宾人才推动虚拟医疗服务扩张**
-   - 美国医疗解决方案集团扩大菲律宾业务，利用人工智能和远程医疗服务需求增长创造就业机会。
-   - 来源：Philstar Business（12-14 17:20） | 情绪：偏多 | 主体：Medical Solutions Group | [原文](https://www.philstar.com/business-as-usual/2026/12/14/2576800/medical-solutions-bets-filipino-talent-drive-its-virtual-healthcare-expansion)
+18. **SMPC寻求法院重新考虑煤炭合同招标**
+   - SMPC请求法院重新考虑其对煤炭合同招标的临时禁令申请被驳回一事。
+   - 来源：Inquirer Business（12-15 10:18） | 情绪：偏空 | 主体：SMPC / 煤炭合同 / 临时禁令 | [原文](https://business.inquirer.net/626510/smpc-asks-court-to-rethink-denial-of-tro-vs-coal-contract-bidding)
 
-3. **DA扩大RCEF资金支持社区堆肥设施以改善农业土壤质量**
-   - 农业部表示，RCEF将扩大资金支持，以资助社区堆肥设施，改善农业土壤质量。
-   - 来源：GMA News Money（12-14 17:06） | 情绪：偏多 | 主体：DA / RCEF | [原文](https://www.gmanetwork.com/news/money/economy/1012593/rcef-to-fund-community-composting-facilities-says-da/story/)
+19. **马尼拉将从1月起上调水费**
+   - 马尼拉地区将从1月起上调水费，以应对供水成本的增加。
+   - 来源：Philstar.com（12-15 02:30） | 情绪：中性 | 主体：水费 | [原文](https://news.google.com/rss/articles/CBMimwFBVV95cUxNOXYtS3p1RFdSaE5hS2V4OHVTV1pHQkF2UmZHVThhY2dpMjBIUE1VcTN0MFFHYXFITDhfSmpNSW5hendJZDc3QU5LWFI5bGpKWmtkRUlud1BxTHY4SzBnODBNWWNYcHpncF9wRFdLOVRPRWxnZjc2eE0xa0VxZmdZV0xHanNZU015OGh4N2NVWXgyQVU4YVNJSldNRdIBogFBVV95cUxPRFhqeFlsanQyZVVicGNpcElFZHQtNWNsSjFLTFBpc1dFWTFEcmpfQUhITlpEVXlsb082MXpDaFhkVzNLQnpwbXVzd2hySXRFOW9tMUJXMnFIYVYwblF4R2QxMjRrbGxzX0swcWNzcTZXMjNzTHFpblNrZ2ttSTMtNG1ybUhSNkRCOE1TWVRTcS0zNGZxS1hORXozVGJ5aGFjb0E?oc=5)
 
-## 5. 生态：环保、污染治理与绿色发展（1 条）
+20. **世纪房产集团发行10亿比索债券**
+   - 世纪房产集团发行10亿比索的固定利率公司债券，用于土地储备和债务再融资。
+   - 来源：Philstar Business（12-15 00:00） | 情绪：中性 | 主体：世纪房产集团 | [原文](https://www.philstar.com/business/2026/12/15/2576821/century-properties-raising-p1-billion-land-banking-refinancing)
 
-1. **菲律宾央行因节能和环保获政府企业类能源效率卓越奖**
-   - 菲律宾央行在能源效率方面表现突出，获得政府企业类能源效率卓越奖
-   - 来源：Facebook（12-14 15:50） | 情绪：偏多 | 主体：Bangko Sentral ng Pilipinas / Energy Efficiency Excellence Award / Government-Owned and -Controlled Corporation | [原文](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNV1NieTNEODNZR01LVS1QMGJjTzlZbk9FQ0dsWThZVDVweTE0NTdOQTJOWUZYM1ppWEZqZUhTYXZVQk5sLUNmYm5IMUVna2d0NmFFSzJBWGY1dW9zaGtDN0ViQmJxRDNUcUhocDJYN0JXR2xldUlabWVHZFpIbU92NEJUNVBjTUlDc0FVeU9LNG1BaWdMLTBuSU45b1ZSUFpiNVNpYWIxUkJOVVlkTGhMRGNqMlN5dVNRRVJRNmR3STF3ZG5zTW84RjFZdGY0TGxicmgwMA?oc=5)
+## 3. 文化：文旅、文艺、非遗与体育（1 条）
 
-## 6. 对外外交：国际交往与双多边合作（1 条）
+1. **Filinvest Mall引入特斯拉充电站**
+   - Filinvest Mall将成为菲律宾首个同时提供特斯拉超级充电站和目的地充电站的地点，以支持电动汽车充电设施。
+   - 来源：Philstar Business（12-15 00:00） | 情绪：偏多 | 主体：Filinvest Mall / Tesla Superchargers / Destination Chargers | [原文](https://www.philstar.com/business/2026/12/15/2576824/filinvest-mall-hosts-tesla-superchargers-destination-chargers)
 
-1. **菲律宾参议院支持日本税收条约**
-   - 菲律宾参议院通过了与日本的税收条约，旨在促进投资。
-   - 来源：Traders Union（12-14 20:46） | 情绪：偏多 | 主体：Philippine Senate / Japan tax treaty | [原文](https://news.google.com/rss/articles/CBMimgFBVV95cUxPcU8tRjI1OEQyRlFmUFNHdVNDVXluVXVpYURCV1E1QkpXdnlGMUNhbFJEYTFscTBPc2N6ZmpJOWltckdOdjJqYWR0OUVxWmlRTWlDZmtmT24xUGh5UldCazV6VzQ1bzJVaHpvanNzRjRfLVkxYmE4RHgwSG5fanJTYm82ckFwVk9SSDhkY3dkZzdfVU05UWtabklR?oc=5)
+## 4. 社会：教育、医疗、民生与公共安全（1 条）
 
-## 7. 军事：国防建设与防务安全（2 条）
-
-1. **马科斯政府延长国防现代化项目资金**
-   - 马科斯政府因第一、二阶段国防现代化项目延期，决定将资金延长至2034年，尽管法律将于2027年到期。
-   - 来源：Facebook（12-14 20:48） | 情绪：中性 | 主体：Marcos administration / Revised AFP Modernization Program | [原文](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPNmZWMGktRWMwbmh1XzJ2ZW9jMEh3WlVzVFZiQl9hQjQ5SWx6MkpPUHNuZ3lOTVhENE9OckNxUkJqYmd2Yl9FcU5fVloxckJCdFNvbkZObWk0V0dCWHphR0pDVk1GM0ZGMUhnMjhJemh0dDdlXzZtMExBeDZCNHNKeGktX3J2OW9yLUxnRW56YVBjcEJ5TVZBLUZ3ekxuaFNiMHNyTHo5aXRUbG8tbmE2VVdxdHFrSS01MFI2WkRCOEVfWkdJSk5RbmkzUWdlOEdKanRTbE4wRWdmaUhh?oc=5)
-
-2. **菲律宾选择韩国AT-1K Raybolt反坦克导弹系统补充TOW-2As**
-   - 菲律宾选择韩国AT-1K Raybolt反坦克导弹系统以补充现有的TOW-2A系统。
-   - 来源：Мілітарний（12-14 19:35） | 情绪：中性 | 主体：Philippines / South Korea / AT-1K Raybolt | [原文](https://news.google.com/rss/articles/CBMifEFVX3lxTE1CWTA0VHF0cmJ4ZGoyaGtUMkRmbUVVWGU2N1BWcnBNZHZkdExmMDhLTmlrWFZjVmtlTF9CblFkbzk3OUhjSHc1cFZ4TkVCcWhDdHBQQWJTMEY5Uk4wSnJMeWpPSzRiS0JNeG9XQjVFMXM5anh5VkFsWnl1ajI?oc=5)
+1. **BDO和SM超级商城的‘感恩节’活动关注OFW财务未来**
+   - BDO和SM超级商城推出‘感恩节’活动，旨在关注OFW的财务未来。
+   - 来源：OneNews.PH（12-15 01:06） | 情绪：偏多 | 主体：BDO / SM超级商城 | [原文](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZi1lWW82R2Zjcnk1R21uZ0VnaVRRMDU2Q2pmaE9RMXh0V3RoTDJ5OVFLWENidG9vTjhQbWg0OUZBSGlLcm9KSGZDMmRXQTVGUDVRM2FLRUItMWZqSjlSYmR1UTRLS2VabUI3OFdzazJIWURwck5SSVpBeTYyZXlzeklqZjhpZFRGSUdNSTh5VXlCMEhDWThEZVg4d2MwME1sTlhkR1pMRmcxZw?oc=5)

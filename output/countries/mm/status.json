@@ -3,18 +3,18 @@
   "country_zh": "缅甸",
   "level": "degraded",
   "level_label": "⚠️ 部分异常",
-  "message": "1 个信源抓取失败（缅甸外交防务与社会生态动态）",
-  "checked_at": "2026-12-14T23:13:06+08:00",
+  "message": "1 个信源抓取失败（Myanmar Now）",
+  "checked_at": "2026-12-15T04:46:59+08:00",
   "sources_total": 15,
   "sources_failed": [
     {
-      "name": "缅甸外交防务与社会生态动态",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "name": "Myanmar Now",
+      "error": "ParseError: syntax error: line 1, column 0"
     }
   ],
   "sources_empty": [],
-  "curated_count": 19,
+  "curated_count": 1,
   "ai_enabled": true,
-  "ai_processed_this_run": 34,
+  "ai_processed_this_run": 16,
   "fx_ok": true
 }

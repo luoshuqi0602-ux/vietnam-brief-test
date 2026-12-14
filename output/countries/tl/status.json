@@ -1,21 +1,12 @@
 {
   "country": "tl",
   "country_zh": "东帝汶",
-  "level": "degraded",
-  "level_label": "⚠️ 部分异常",
-  "message": "2 个信源抓取失败（Tatoli 葡文新闻、东帝汶国家通讯社 Tatoli（英文））",
-  "checked_at": "2026-12-14T23:11:25+08:00",
+  "level": "ok",
+  "level_label": "✅ 运行正常",
+  "message": "全部信源与功能正常",
+  "checked_at": "2026-12-15T04:50:00+08:00",
   "sources_total": 13,
-  "sources_failed": [
-    {
-      "name": "Tatoli 葡文新闻",
-      "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
-    },
-    {
-      "name": "东帝汶国家通讯社 Tatoli（英文）",
-      "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
-    }
-  ],
+  "sources_failed": [],
   "sources_empty": [
     "入盟整合与财税立法（Bing）",
     "大日出气田、贸易与外资（Bing）",
@@ -23,8 +14,8 @@
     "政局与议会治理（Bing）",
     "银行、能源公司与基建融资（Bing）"
   ],
-  "curated_count": 12,
+  "curated_count": 2,
   "ai_enabled": true,
-  "ai_processed_this_run": 15,
+  "ai_processed_this_run": 17,
   "fx_ok": true
 }
