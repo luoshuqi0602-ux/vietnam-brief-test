@@ -1,104 +1,110 @@
 # 菲律宾国别动态每日简报 (2026-12-14)
-> 更新时间：2026-12-14 09:40 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 0 条）
+> 更新时间：2026-12-14 23:17 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 0 条）
 
-## 1. 政治：党政会议、政策、法治与治理（3 条）
+## 1. 政治：党政会议、政策、法治与治理（5 条）
 
-1. **杜特尔特副总统弹劾案临近，宗教团体呼吁祈祷与问责**
-   - 宗教团体呼吁为杜特尔特副总统弹劾案祈祷与问责，近期民调显示支持其定罪和下台的人数增加。
-   - 来源：Facebook（12-14 07:16） | 情绪：中性 | 主体：Sara Duterte / VP / Catholic leaders | [原文](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNb2tsd2lTSFFRS0RCYjlYVWxyWVpXOHhld3dqM2xYcjFFemNhM21BXzdFM0J6R2p6ai1vMzNfWmZkcU9YbmlPcDFfQWM2YThXdUYwQ09Bb0RsOWtCU1dKV3hjeGg1SUJWSjh4V1NXWXNuNEVSWWVoQXpEVFZBa3JGWE9RM1dTYmJYc0pNMlpKb3JtaG1GWnpOejZpUnE2MXFCb3d2UldQb2F2QVByNlI3RE1LVGRqeFctVW16alNkRWhSdVdhd19hMHpaMkV3emkxanA5WF96Tmc2TUk0emc?oc=5)
+1. **杜特尔特副总统弹劾案影响商业信心**
+   - 参议院对杜特尔特副总统的弹劾案结果可能影响投资者信心，特别是在菲律宾经济复苏和吸引私人资本方面。
+   - 来源：BusinessWorld PH（12-14 22:50） | 情绪：中性 | 主体：杜特尔特副总统 / 参议院 / 投资者信心 | [原文](https://bworldonline.com/top-stories/2026/12/14/801059/vp-dutertes-impeachment-verdict-puts-reforms-biz-confidence-in-focus/)
 
-2. **菲律宾总统祈祷避免分裂性冲突**
-   - 菲律宾总统马科斯祈祷菲律宾避免仇恨、暴力和冲突，保护菲律宾人民。
-   - 来源：Facebook（12-14 07:34） | 情绪：偏多 | 主体：菲律宾总统马科斯 / 菲律宾人民 / 和平祈祷 | [原文](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQN0EwQmU0cEU1U1pVbWpKT1NjTEF6UUc5TGlyQWlWYVRuUDNYY0UtaTg2MkFYR2J5RXA4dTFxOVBLdmZlQl9xMFF6aXp4TXRCYVNQSjlVVnI4dkRsX2hHNHFmeWJWWkZfY0RNZm1CNllIVXh4V3U3Nl9DeFJUNTFDdDBxUmV4SmZBM2doVHFwUnB5d0hINXloVkRUOW9EcXZTeWhfMVVjaW1VRjUxQllmNVg3bXliYmUxZ0R2Vlk2SkJZanRqSkFfVVhuTDY4VzNlcUNwWF9VMnBkWjJK?oc=5)
+2. **拉克松将领导参议院调查UP Diliman学生死亡事件**
+   - 菲律宾参议院主席谢尔温·加查利亚宁宣布，拉克松将领导参议院调查UP Diliman学生死亡事件，涉及兄弟会行径。
+   - 来源：BusinessWorld PH（12-14 21:57） | 情绪：中性 | 主体：Panfilo Lacson / UP Diliman / Senate | [原文](https://bworldonline.com/the-nation/2026/12/14/801029/lacson-to-lead-senate-probe-of-up-diliman-students-death/)
 
-3. **马科斯总统：菲律宾人民的希望和信仰不会被熄灭**
-   - 菲律宾总统马科斯表示，菲律宾人民的希望和信仰不会被熄灭。
-   - 来源：Philstar.com（12-14 00:00） | 情绪：偏多 | 主体：Ferdinand Marcos Jr. | [原文](https://news.google.com/rss/articles/CBMirgFBVV95cUxPS01hUDFvN3YzMjZwX0RBRFo1aUlraG1oOGpVc2xJcF94dm91U21wYnNVX0h3RDZFaHkyM214bVJpTUU5LVpsaTRrN0poMThlS3h6MXIzd0NiSlF3N2V5UE43V2l1Tkg5VWwyRXJ1eVJpTFVOWDNzdm85UXFCNWZXWGJ0NExIOEkxbVRqT2dtbWM5Z2g2RE5BOUh5bmZiMVhWWGZhd2VRc2Z1dHZqQ2fSAbQBQVVfeXFMUFluNFh6c0ZQbnBUSTVvYzNfeWM0Q1E5TFN5YVVtWnpnY2lXOWFRYk0zTUhXTWc2UWxIUi1CRU1iTjAwQ29DbEwzcHUybE01d3JITFVodlY5SFVhVzRkZjVfZkpkMF9OZ1NkUDhpb1h4QlpHMUN4ZkI2RmE0YmQ5WXdsZnAxZk9UZWNvOWVzcnAxZTIxZktXbzJrM1FLZFR5cVVXNHo2UjZxa0NHcmEwcUlCcmhJ?oc=5)
+3. **选民对副总统弹劾裁决意见分歧**
+   - 选民对副总统弹劾裁决意见分歧，具体细节与最新进展请查阅原文报道。
+   - 来源：BusinessWorld PH（12-14 21:49） | 情绪：中性 | 主体：PUBLiCUS Asia, Inc. / VP Sara Duterte-Carpio / impeachment proceedings | [原文](https://bworldonline.com/the-nation/2026/12/14/801025/voters-split-on-vp-impeachment-verdict/)
 
-## 2. 经济：发展、产业、财税、金融与贸易（17 条）
+4. **莎拉·杜特尔特是否会在弹劾判决日返回参议院？**
+   - 莎拉·杜特尔特可能在弹劾判决日返回参议院，但具体细节未明。
+   - 来源：Rappler（12-14 20:36） | 情绪：中性 | 主体：莎拉·杜特尔特 / 参议院 / 弹劾判决 | [原文](https://news.google.com/rss/articles/CBMirAFBVV95cUxNeGZKZVh4TnoxQV92MGtGSUtVYWpldEYyMXdwR0NIRnR2Mnl3dUVXQ29XY3I5YkE2Q0RuSkhpeWxMYXZYdm0zaFFvYXdBYWxwaTh6dXQtTnZ1anpUOUFPSWp2X2RLSVMxLVBncXg4VE0xN1RQUFRnYTJXSF9yVmZWNnlRU2xZLTc4OXVKczY4TV9IY3czNTZvUnZDczhnQzJrakRKdTVyTno3MnQ2?oc=5)
 
-1. **麦格维德中标2680间教室建设合同**
+5. **马科斯总统承诺继续扩大政府项目以减轻菲律宾人自付医疗费用**
+   - 菲律宾总统马科斯表示将扩大政府项目以减轻菲律宾人自付医疗费用。
+   - 来源：LinkedIn（12-14 10:21） | 情绪：偏多 | 主体：Ferdinand Marcos Jr. | [原文](https://news.google.com/rss/articles/CBMivAFBVV95cUxNZzM3Zk9zXzFhcnlaM2pfOXdISG9SYjdzWlJhVDJzOWRDVk8wSWdvdnBNaTdmaXI2VkRSN1E0Y0dKR2YzcFNlUFlqZmlWVmQ0Ui1SX0F6ZDR1alJkOEZKeGh4WEg5N05xQjlyU1BqUE4zMjhrMi1zWWtHRlFGc0F3N2NaNm0yU3g3TUhuRjFzWUdOd3dmZ2wwZmdKdGtkY0R5NW9HeVRBbUJGQldqZzkwQmxtVFhubFl0OFNDUQ?oc=5)
+
+## 2. 经济：发展、产业、财税、金融与贸易（12 条）
+
+1. **2027年水电气价格上调**
+   - 马尼拉及周边地区2027年第一季度水费将上调，电力价格可能因El Niño现象和中东地缘政治冲突导致的燃料价格波动而上涨。
+   - 来源：BusinessWorld PH（12-14 22:55） | 情绪：中性 | 主体：水费 / 电力价格 / El Niño现象 | [原文](https://bworldonline.com/top-stories/2026/12/14/801063/water-power-rates-to-go-up-in-2027/)
+
+2. **央行面临气候冲击下的政策抉择**
+   - 国际货币基金组织指出，气候变化引发的经济冲击使菲律宾央行在控制通胀和促进经济复苏之间面临艰难选择。
+   - 来源：BusinessWorld PH（12-14 22:43） | 情绪：中性 | 主体：气候变化 / 央行 / 通胀 | [原文](https://bworldonline.com/top-stories/2026/12/14/801056/bsp-faces-difficult-policy-trade-off-from-climate-shocks/)
+
+3. **投资署2027年投资审批目标创纪录**
+   - 投资署预计2027年投资审批金额将达到1.2万亿比索，尽管面临全球不确定性。
+   - 来源：BusinessWorld PH（12-14 22:35） | 情绪：偏多 | 主体：投资审批 / 投资署 / 全球不确定性 | [原文](https://bworldonline.com/top-stories/2026/12/14/801053/boi-eyes-new-record-for-2027-investment-approvals/)
+
+4. **PhilRatings下调Vista Land债券评级，警告“非常接近违约”风险**
+   - PhilRatings下调Vista Land债券评级，警告“非常接近违约”风险，具体细节与最新进展请查阅原文报道。
+   - 来源：BusinessWorld PH（12-14 22:30） | 情绪：偏空 | 主体：Vista Land & Lifescapes / PhilRatings / Philippine Rating Services Corp. | [原文](https://bworldonline.com/corporate/2026/12/14/801050/philratings-downgrades-vista-land-bonds-flags-very-near-default-risk/)
+
+5. **Megawide和Consunji公司对另一个NSCR合同感兴趣**
+   - Megawide Construction Corp.和D.M. Consunji, Inc.对另一个涉及马尼拉八公里铁路段的NSCR项目合同感兴趣。
+   - 来源：BusinessWorld PH（12-14 22:22） | 情绪：中性 | 主体：Megawide Construction Corp. / D.M. Consunji, Inc. / North-South Commuter Railway | [原文](https://bworldonline.com/corporate/2026/12/14/801046/megawide-consunji-firms-eye-another-nscr-contract/)
+
+6. **PLDT考虑为VITRO筹集资金的选项**
+   - PLDT正在考虑通过公开上市或战略合作伙伴关系为数据中心子公司VITRO筹集资金，因利率上升可能影响其REIT发行的估值。
+   - 来源：BusinessWorld PH（12-14 22:16） | 情绪：中性 | 主体：PLDT / VITRO / REIT | [原文](https://bworldonline.com/corporate/2026/12/14/800906/pldt-weighs-fundraising-options-for-vitro/)
+
+7. **参众两院同意将114亿比索转移至零余额账单计划**
+   - 菲律宾参众两院同意将医疗援助计划资金114亿比索转移至零余额账单计划，使卫生部预算总额增至2839.9亿比索。
+   - 来源：BusinessWorld PH（12-14 21:43） | 情绪：中性 | 主体：Department of Health / Medical Assistance Program / Zero Balance Billing Program | [原文](https://bworldonline.com/top-stories/2026/12/14/801023/senate-house-agree-to-shift-p11-4b-to-zero-balance-billing/)
+
+8. **吕宋经济走廊成为关键增长区**
+   - 菲律宾统计局数据显示，中央吕宋地区2025年GDP增长4.5%，略高于全国4.4%的增长率，成为关键增长区。
+   - 来源：GMA News Money（12-14 20:57） | 情绪：中性 | 主体：Central Luzon / Philippine Statistics Authority | [原文](https://www.gmanetwork.com/news/money/companies/1004756/property-investors-eye-region-3-as-key-growth-corridor/story/)
+
+9. **Vista Land确认因债券违约而被信用评级下调**
+   - Vista Land确认因未能按时支付3.17亿比索的债券而被信用评级下调至“Ca”。
+   - 来源：Inquirer Business（12-14 20:10） | 情绪：偏空 | 主体：Vista Land / 信用评级 / 债券违约 | [原文](https://business.inquirer.net/626401/vista-land-confirms-credit-downgrade-after-missed-bond-payment)
+
+10. **Metrobank荣获菲律宾年度银行**
+   - Metrobank因其强劲的财务表现和可持续增长的努力被评为2026年菲律宾年度银行。
+   - 来源：Inquirer Business（12-14 19:00） | 情绪：偏多 | 主体：Metrobank | [原文](https://business.inquirer.net/625614/metrobank-named-bank-of-the-year-in-the-philippines-by-the-banker)
+
+11. **Vista Land在Dot Property和Lamudi东南亚房地产奖中获奖**
+   - Vista Land在Dot Property和Lamudi东南亚房地产奖中获得三项重要荣誉，巩固了其作为菲律宾领先综合房地产开发商的地位。
+   - 来源：Inquirer Business（12-14 18:32） | 情绪：偏多 | 主体：Vista Land | [原文](https://business.inquirer.net/626384/vista-land-triumphs-at-dot-property-and-lamudi-southeast-asia-real-estate-awards-with-three-major-honors)
+
+12. **麦格维德中标2680间教室建设合同**
    - 麦格维德建筑公司赢得三项总值278亿比索的合同，为教育部建设2680间教室，合同期限至2028年底。
    - 来源：Inquirer Business（12-14 16:37） | 情绪：偏多 | 主体：Megawide Construction Corp. / Department of Education (DepEd) / Public-Private Partnership for School Infrastructure Project Phase III (PSIP III) | [原文](https://business.inquirer.net/626375/megawide-bags-p28-b-deped-deal-for-2680-classrooms)
 
-2. **PhilRatings下调Vista Land债券评级**
-   - PhilRatings将Vista Land & Lifescapes Inc.的债券评级从PRS Aaa下调至PRS Ca minus，因该公司未能按时支付3.17亿比索的债券款项。
-   - 来源：Inquirer Business（12-14 16:14） | 情绪：偏空 | 主体：PhilRatings / Vista Land & Lifescapes Inc. | [原文](https://business.inquirer.net/626373/philratings-downgrades-vista-land-bonds)
+## 4. 社会：教育、医疗、民生与公共安全（3 条）
 
-3. **菲律宾央行预计2026年最后一次加息至5.75%**
-   - 菲律宾央行预计将在2026年最后一次政策会议上加息至5.75%，以对抗通胀，随后将转向刺激疲软的经济。
-   - 来源：Inquirer Business（12-14 10:12） | 情绪：中性 | 主体：Bangko Sentral ng Pilipinas / Monetary Board / 菲股综合指数 | [原文](https://business.inquirer.net/626292/poll-bsp-to-cap-2026-with-rate-hike-to-5-75)
+1. **马科斯呼吁扩大无余额账单计划**
+   - 马科斯总统呼吁扩大政府的无余额账单计划，以减少患者的自付医疗费用，吸引更多私立医院参与。
+   - 来源：BusinessWorld PH（12-14 22:02） | 情绪：偏多 | 主体：马科斯 / 无余额账单计划 | [原文](https://bworldonline.com/the-nation/2026/12/14/801034/marcos-seeks-to-expand-no-balance/)
 
-4. **PLDT数据中心子公司推动菲律宾数据中心扩展**
-   - PLDT的数据中心子公司Vitro正在推动菲律宾数据中心容量的扩展，以应对国外监管限制和国内公众反对。
-   - 来源：Inquirer Business（12-14 10:07） | 情绪：中性 | 主体：PLDT / Vitro / 数据中心 | [原文](https://business.inquirer.net/626299/pldts-vitro-defends-push-for-more-data-centers)
+2. **医疗解决方案公司押注菲律宾人才推动虚拟医疗服务扩张**
+   - 美国医疗解决方案集团扩大菲律宾业务，利用人工智能和远程医疗服务需求增长创造就业机会。
+   - 来源：Philstar Business（12-14 17:20） | 情绪：偏多 | 主体：Medical Solutions Group | [原文](https://www.philstar.com/business-as-usual/2026/12/14/2576800/medical-solutions-bets-filipino-talent-drive-its-virtual-healthcare-expansion)
 
-5. **菲律宾能源部寻求开发10.7亿比索地热风险缓解基金**
-   - 菲律宾能源部正在吸引早期申请者参与10.7亿比索的地热风险缓解基金项目。
-   - 来源：Inquirer Business（12-14 10:06） | 情绪：中性 | 主体：菲律宾能源部 / 地热资源 / 风险缓解基金 | [原文](https://business.inquirer.net/626298/doe-seeks-developers-for-p-10-7-b-derisking-facility)
+3. **DA扩大RCEF资金支持社区堆肥设施以改善农业土壤质量**
+   - 农业部表示，RCEF将扩大资金支持，以资助社区堆肥设施，改善农业土壤质量。
+   - 来源：GMA News Money（12-14 17:06） | 情绪：偏多 | 主体：DA / RCEF | [原文](https://www.gmanetwork.com/news/money/economy/1012593/rcef-to-fund-community-composting-facilities-says-da/story/)
 
-6. **菲律宾证券交易委员会将证券注册费上限定为100万比索**
-   - 菲律宾证券交易委员会将从2027年1月1日起将证券注册费上限定为100万比索，以与东南亚同行保持一致。
-   - 来源：Inquirer Business（12-14 10:05） | 情绪：中性 | 主体：菲律宾证券交易委员会 / 证券注册费 | [原文](https://business.inquirer.net/626297/sec-caps-securities-filing-fee-at-p-1-million)
+## 5. 生态：环保、污染治理与绿色发展（1 条）
 
-7. **菲律宾肉类进口放缓**
-   - 菲律宾肉类进口预计在2026年底放缓，受临时猪肉进口禁令、比索疲软和国内经济增长缓慢影响。
-   - 来源：Inquirer Business（12-14 10:04） | 情绪：中性 | 主体：肉进口 / 比索 / 菲律宾央行 | [原文](https://business.inquirer.net/626295/philippine-meat-imports-slowing-down-toward-end-2026)
+1. **菲律宾央行因节能和环保获政府企业类能源效率卓越奖**
+   - 菲律宾央行在能源效率方面表现突出，获得政府企业类能源效率卓越奖
+   - 来源：Facebook（12-14 15:50） | 情绪：偏多 | 主体：Bangko Sentral ng Pilipinas / Energy Efficiency Excellence Award / Government-Owned and -Controlled Corporation | [原文](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNV1NieTNEODNZR01LVS1QMGJjTzlZbk9FQ0dsWThZVDVweTE0NTdOQTJOWUZYM1ppWEZqZUhTYXZVQk5sLUNmYm5IMUVna2d0NmFFSzJBWGY1dW9zaGtDN0ViQmJxRDNUcUhocDJYN0JXR2xldUlabWVHZFpIbU92NEJUNVBjTUlDc0FVeU9LNG1BaWdMLTBuSU45b1ZSUFpiNVNpYWIxUkJOVVlkTGhMRGNqMlN5dVNRRVJRNmR3STF3ZG5zTW84RjFZdGY0TGxicmgwMA?oc=5)
 
-8. **马尼拉公寓库存减少**
-   - 马尼拉公寓库存降至约26个月的供应量，买家需求超过新项目推出速度。
-   - 来源：Inquirer Business（12-14 10:03） | 情绪：中性 | 主体：公寓库存 / 买家需求 / 马尼拉 | [原文](https://business.inquirer.net/626296/metro-manila-condo-demand-holds-up-amid-uncertainty)
+## 6. 对外外交：国际交往与双多边合作（1 条）
 
-9. **菲律宾政府要求Semirara提高煤炭收益**
-   - 菲律宾政府拥有Semirara岛的煤炭资源，但不能自动获得开采权，需通过拍卖等方式获取。
-   - 来源：Rappler Business（12-14 08:04） | 情绪：中性 | 主体：Semirara / 菲律宾政府 / 煤炭资源 | [原文](https://www.rappler.com/voices/thought-leaders/vantage-point-semirara-mining-auction-national-interest-not-blank-check/)
+1. **菲律宾参议院支持日本税收条约**
+   - 菲律宾参议院通过了与日本的税收条约，旨在促进投资。
+   - 来源：Traders Union（12-14 20:46） | 情绪：偏多 | 主体：Philippine Senate / Japan tax treaty | [原文](https://news.google.com/rss/articles/CBMimgFBVV95cUxPcU8tRjI1OEQyRlFmUFNHdVNDVXluVXVpYURCV1E1QkpXdnlGMUNhbFJEYTFscTBPc2N6ZmpJOWltckdOdjJqYWR0OUVxWmlRTWlDZmtmT24xUGh5UldCazV6VzQ1bzJVaHpvanNzRjRfLVkxYmE4RHgwSG5fanJTYm82ckFwVk9SSDhkY3dkZzdfVU05UWtabklR?oc=5)
 
-10. **新加坡团队赢得东南亚数据科学竞赛**
-   - 新加坡团队赢得东南亚数据科学竞赛，展示卫星早期预警平台，旨在保护水稻生产免受台风影响。
-   - 来源：BusinessWorld PH（12-14 00:05） | 情绪：偏多 | 主体：新加坡 / 菲律宾 | [原文](https://bworldonline.com/sparkup/2026/12/14/800415/singapore-wins-10th-regional-data-science-contest-in-manila/)
+## 7. 军事：国防建设与防务安全（2 条）
 
-11. **南科特巴托举办创业创新峰会**
-   - 南科特巴托举办创业创新峰会，讨论创业发展、孵化器、商业化和投资机会。
-   - 来源：BusinessWorld PH（12-14 00:04） | 情绪：偏多 | 主体：南科特巴托 / 菲律宾 | [原文](https://bworldonline.com/sparkup/2026/12/14/800421/summit-tackles-startup-development-in-south-cotabato/)
+1. **马科斯政府延长国防现代化项目资金**
+   - 马科斯政府因第一、二阶段国防现代化项目延期，决定将资金延长至2034年，尽管法律将于2027年到期。
+   - 来源：Facebook（12-14 20:48） | 情绪：中性 | 主体：Marcos administration / Revised AFP Modernization Program | [原文](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPNmZWMGktRWMwbmh1XzJ2ZW9jMEh3WlVzVFZiQl9hQjQ5SWx6MkpPUHNuZ3lOTVhENE9OckNxUkJqYmd2Yl9FcU5fVloxckJCdFNvbkZObWk0V0dCWHphR0pDVk1GM0ZGMUhnMjhJemh0dDdlXzZtMExBeDZCNHNKeGktX3J2OW9yLUxnRW56YVBjcEJ5TVZBLUZ3ekxuaFNiMHNyTHo5aXRUbG8tbmE2VVdxdHFrSS01MFI2WkRCOEVfWkdJSk5RbmkzUWdlOEdKanRTbE4wRWdmaUhh?oc=5)
 
-12. **菲律宾制造业历史回顾与未来展望**
-   - 菲律宾制造业历史回顾与未来展望，具体细节与最新进展请查阅原文报道。
-   - 来源：Philstar Business（12-14 00:00） | 情绪：中性 | 主体：菲律宾制造业 / 工业政策 / Jeffrey Williamson | [原文](https://www.philstar.com/business/2026/12/14/2576608/success-stories)
-
-13. **政府债务支付激增至320亿比索**
-   - 菲律宾政府10月的债务支付激增至320.46亿比索，同比增长387%，主要用于偿还国内贷款。
-   - 来源：Philstar Business（12-14 00:00） | 情绪：偏空 | 主体：政府债务 / 国内贷款 / BTr | [原文](https://www.philstar.com/business/2026/12/14/2576611/debt-payments-soar-p320-billion-october)
-
-14. **菲律宾外债增至1578.1亿美元**
-   - 菲律宾截至9月底的外债增至1578.1亿美元，同比增长5.8%，主要由于政府借贷增加，但央行表示外债仍可控。
-   - 来源：Philstar Business（12-14 00:00） | 情绪：中性 | 主体：外债 / Bangko Sentral ng Pilipinas | [原文](https://www.philstar.com/business/2026/12/14/2576613/foreign-debt-climbs-15781-billion-september)
-
-15. **菲律宾股市将受央行行动影响**
-   - 投资者密切关注央行即将召开的货币政策会议，预计这将影响菲律宾股市。
-   - 来源：Philstar Business（12-14 00:00） | 情绪：中性 | 主体：菲律宾央行 / 菲律宾股市 | [原文](https://www.philstar.com/business/2026/12/14/2576615/stocks-take-cue-bsp-action)
-
-16. **菲律宾央行面临通胀与增长的两难选择**
-   - 菲律宾央行将在12月17日决定是否提高基准利率，专业预测者无法达成一致。
-   - 来源：briefasia.com（12-14 00:00） | 情绪：中性 | 主体：菲律宾央行 / 基准利率 | [原文](https://www.briefasia.com/en/article/philippines-central-bank-inflation-growth-dilemma-rate-decision)
-
-17. **菲律宾第三季度外债增加但仍可控**
-   - 菲律宾第三季度外债增加但仍可控，具体细节与最新进展请查阅原文报道。
-   - 来源：Inquirer Business（12-14 10:11） | 情绪：中性 | 主体：Bangko Sentral ng Pilipinas / 菲股综合指数 | [原文](https://business.inquirer.net/626293/ph-external-debt-up-in-q3-but-still-manageable)
-
-## 4. 社会：教育、医疗、民生与公共安全（4 条）
-
-1. **马科斯总统宣布医疗补助计划**
-   - 马科斯总统宣布，符合条件的菲律宾人可通过PhilHealth的YAKAP和GAMOT计划每年获得最高2万比索的免费药品，并实施No Balance Billing政策减轻患者负担。
-   - 来源：Facebook（12-14 09:25） | 情绪：偏多 | 主体：President Ferdinand Marcos Jr. / PhilHealth | [原文](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOLXJ5c21WMDJBdGtzMXltSmZSZXdESEt4VkZLbzZkczNveTlDcVFfcGNSbGFZdnBKMXNELURUbldURktEYmxsWjBLMjRhS0FiSENDQURQSm40LUFxZWV2WF9ZeHJSaml2MnZNYjFvZ3pJYjAyZXlZS3BxTGdKOHZFYUFsY1BkOG9ZODlGWm5HTWtObzZ3ckhzbXVBOGkyVEVhenkwUHhSQzNGYktDSG8zdUE0T1JMd3JmekxCenFBYzZHUEdsaEpweEhaNDVsaHhNSzVKVkEzNTEyMlJYbGxZ?oc=5)
-
-2. **马科斯总统鼓励民众使用政府提供的免费药品**
-   - 马科斯总统鼓励民众使用政府提供的免费药品，以减轻民众的医疗费用负担。
-   - 来源：Facebook（12-14 09:12） | 情绪：偏多 | 主体：Ferdinand Marcos Jr. / DOH | [原文](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUWREWFp6MGZFbFRCYkowaVN4QjdOY2Z6N3pobXpibWhzem90MnFqNUpCTURra2lQckNVWnBnVDZuWVpLZHpCaEVZWHhOd1FhZ19rSHgzZkxhUXpCVnF2U1BtYTJXeURTclBrcy12M2lrRV84YnlnX2ppYXBtcmhkYnVmRjc4SkpZaF81TmVEbjFfOWlPWTZzem1LR2lJYkNJQnhiRzFjdnZNMzV0cDNtbzA0Vi00dWxLTnkxN1ZEcXFjNjRITWVxLTcxNWdLRmFmcmllR0Z5WQ?oc=5)
-
-3. **马科斯总统视察中国医院**
-   - 马科斯总统访问中国医院，检查PhilHealth无余额账单政策的实施情况。
-   - 来源：Facebook（12-14 08:27） | 情绪：偏多 | 主体：PhilHealth | [原文](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeW13TTAyWEd1eFFlRHRCa0M3aDZmTmh0cDBGZXJnY1ROUklVVkJHRFFXTG9FeEx1b3ZQTlpOS0wtUjFDNm90Z0F2MDRtWXZiQS0wVHJQa0w3emZta0NUVTM4X1VsWjZUMnkyb05HclpxVG5hQUFCSFF4VnA3ZnlrSUtoUE1yd0N5dm80RXBqRjN3T1hFVnpWWEZ3RGJXUzhqekdBLWdNQmVzVVE2d3RqTkFmOWJlUmxIM1BTV2hvaC1WSlF1cUxHYnVhUVRrLXU5Qnc?oc=5)
-
-4. **UP Manila与RISE合作推动菲律宾健康创新**
-   - UP Manila与RISE签署谅解备忘录，通过SEA HI Hub促进菲律宾与全球健康创新合作。
-   - 来源：BusinessWorld PH（12-14 00:03） | 情绪：偏多 | 主体：UP Manila / RISE / SEA HI Hub | [原文](https://bworldonline.com/sparkup/2026/12/14/800426/up-manila-rise-team-up-to-bring-global-health-innovation-and-clinical-research-to-the-philippines/)
+2. **菲律宾选择韩国AT-1K Raybolt反坦克导弹系统补充TOW-2As**
+   - 菲律宾选择韩国AT-1K Raybolt反坦克导弹系统以补充现有的TOW-2A系统。
+   - 来源：Мілітарний（12-14 19:35） | 情绪：中性 | 主体：Philippines / South Korea / AT-1K Raybolt | [原文](https://news.google.com/rss/articles/CBMifEFVX3lxTE1CWTA0VHF0cmJ4ZGoyaGtUMkRmbUVVWGU2N1BWcnBNZHZkdExmMDhLTmlrWFZjVmtlTF9CblFkbzk3OUhjSHc1cFZ4TkVCcWhDdHBQQWJTMEY5Uk4wSnJMeWpPSzRiS0JNeG9XQjVFMXM5anh5VkFsWnl1ajI?oc=5)

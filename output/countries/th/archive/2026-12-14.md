@@ -1,91 +1,83 @@
 # 泰国国别动态每日简报 (2026-12-14)
-> 更新时间：2026-12-14 09:35 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 23 条（高冲击候选 0 条）
+> 更新时间：2026-12-14 22:56 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 1 条）
 
-## 1. 政治：党政会议、政策、法治与治理（7 条）
+## 1. 政治：党政会议、政策、法治与治理（5 条）
 
-1. **泰国警方对Guntouch进行第二次质询**
+1. **泰国纳拉陶逸区议员遇刺或涉政治冲突** [高冲击候选]
+   - 泰国纳拉陶逸区议员遇刺，安全官员称是由于地方政治冲突，袭击者被雇佣来掩盖动机。
+   - 来源：Bangkok Post 泰国政治（12-14 06:16） | 情绪：偏空 | 主体：Narathiwat Provincial Administrative Organisation (PAO) councillor / Local Political Conflict | [原文](https://www.bangkokpost.com/thailand/politics/3371890/politics-suspected-in-narathiwat-councillors-murder)
+
+2. **泰国与荷兰签署AI芯片合作协议**
+   - 泰国与荷兰Axelera AI公司签署三年合作协议，开放教学和原型设计通道，不涉及芯片制造或服务器采购。
+   - 来源：Thailand Business News（12-14 11:35） | 情绪：中性 | 主体：泰国 / 荷兰 / Axelera AI | [原文](https://www.thailand-business-news.com/news/345629-thailand-opens-dutch-edge-chip-lane-under-siam-silica)
+
+3. **泰国警方对Guntouch进行第二次质询**
    - 泰国警方对Guntouch Pongpaiboonwet进行第二次质询，涉及其基金会运营和公共捐款处理。
    - 来源：Bangkok Post 泰国政治（12-14 06:19） | 情绪：中性 | 主体：Guntouch Pongpaiboonwet / 泰国警方 / 基金会 | [原文](https://www.bangkokpost.com/thailand/general/3371900/dsi-summons-guntouch-for-second-round-of-questioning)
 
-2. **纳拉陶逸府议员遇害或涉政治冲突**
-   - 安全官员表示，纳拉陶逸府一名地方行政组织议员遇害可能与地方政治冲突有关，袭击者被雇佣以掩盖动机。
-   - 来源：Bangkok Post 泰国政治（12-14 06:16） | 情绪：偏空 | 主体：纳拉陶逸府 / 地方行政组织 / 议员 | [原文](https://www.bangkokpost.com/thailand/general/3371890/politics-suspected-in-narathiwat-councillors-murder)
-
-3. **副总理提议AI驱动增长**
+4. **副总理提议AI驱动增长**
    - 副总理Yodchanan Wongsawat建议泰国应成为全球知识和创新提供者，整合健康、先进医疗研究和人工智能。
    - 来源：Bangkok Post 泰国政治（12-14 06:12） | 情绪：偏多 | 主体：Yodchanan Wongsawat | [原文](https://www.bangkokpost.com/thailand/general/3371880/deputy-prime-minister-pitches-ailed-growth)
 
-4. **人民党副党魁敦促东部经济走廊委员会处理参议院案件**
-   - 人民党副党魁敦促东部经济走廊委员会处理参议院案件，涉及东部经济走廊相关立法问题。
-   - 来源：Bangkok Post 泰国政治（12-14 05:40） | 情绪：中性 | 主体：人民党 / 东部经济走廊委员会 / 参议院 | [原文](https://www.bangkokpost.com/thailand/general/3371805/peoples-party-deputy-leader-presses-ec-on-senate-case)
-
-5. **国籍欺诈案中三人被捕**
-   - 一名中国夫妇和一名泰国男子因涉嫌伪造一名12岁男孩的亲子关系，非法为其获得泰国国籍被捕，案件涉及四家公司。
-   - 来源：Bangkok Post 泰国政治（12-14 06:03） | 情绪：偏空 | 主体：中国夫妇 / 泰国男子 / 12岁男孩 | [原文](https://www.bangkokpost.com/thailand/general/3371870/three-people-arrested-in-nationality-fraud-bust)
-
-6. **政府在Suan Dusit民调中得分3.72**
-   - 政府在上周不信任辩论中的表现平均得分为3.72，而反对派得分为6.79，根据Suan Dusit Poll的调查。
-   - 来源：Bangkok Post 泰国政治（12-14 05:51） | 情绪：偏空 | 主体：Suan Dusit Poll | [原文](https://www.bangkokpost.com/thailand/general/3371825/govt-graded-372-out-of-10-in-suan-dusit-poll)
-
-7. **民众反对车辆刺激措施**
-   - 一项Nida Poll调查显示，大多数泰国人反对“Chuay Thai Plus”计划下的三项政府刺激措施，包括旧车换购、电动摩托车和免费更换零件。
-   - 来源：Bangkok Post 泰国政治（12-14 05:49） | 情绪：偏空 | 主体：Nida Poll / Chuay Thai Plus | [原文](https://www.bangkokpost.com/thailand/general/3371810/voters-pan-vehicle-perks)
+5. **泰国国家行政法院将审查四部法案**
+   - 泰国国家行政法院预计在12月31日前将审查四部法案提交给总理。
+   - 来源：Vinetur（12-14 13:50） | 情绪：中性 | 主体：泰国国家行政法院 / 总理 | [原文](https://www.vinetur.com/en/20261214113185/thailands-council-of-state-expects-to-send-its-review-of-four-bills-to-the-prime-minister-before-dec-31.html)
 
 ## 2. 经济：发展、产业、财税、金融与贸易（10 条）
 
-1. **美国投资者期待年底市场回暖**
+1. **AI无法取代劳动力**
+   - 经济上一切最终取决于人，GDP增长、通货膨胀、汇率变化等最终影响社会的居住条件。
+   - 来源：Prachachat 泰文财经（12-14 11:45） | 情绪：中性 | 主体：泰国央行 / 东部经济走廊办公室 | [原文](https://www.prachachat.net/columns/news-2109476)
+
+2. **KKP推出全球Horizon信用卡服务**
+   - KKP推出全球Horizon信用卡服务，整合存款、投资和全球消费功能，支持9种货币兑换和150种货币消费。
+   - 来源：Prachachat 泰文财经（12-14 11:38） | 情绪：偏多 | 主体：KKP / Horizon信用卡 | [原文](https://www.prachachat.net/finance/news-2110711)
+
+3. **阿努廷推动泰国成为健康和旅游中心**
+   - 阿努廷总理推动泰国成为健康和旅游中心，目标吸引30%的GDP投资，涵盖7个行业。
+   - 来源：Prachachat 泰文财经（12-14 11:18） | 情绪：偏多 | 主体：阿努廷 / 健康中心 / 旅游 | [原文](https://www.prachachat.net/politics/news-2110684)
+
+4. **泰国政府延长电商平台佣金不变政策至2020年5月**
+   - 泰国政府延长电商平台佣金不变政策至相关年相关月，与TikTok、Lazada、Shopee等平台协商，要求提前相关天通知涨价。
+   - 来源：Prachachat 泰文财经（12-14 11:09） | 情绪：中性 | 主体：泰国政府 / 电商平台 / TikTok | [原文](https://www.prachachat.net/politics/news-2110665)
+
+5. **泰国股市短期反弹，关注政府21项快速政策**
+   - 泰国股市短期反弹，受油价下跌和美国政府停摆结束影响，关注政府21项快速政策，建议关注旅游旺季和税收优惠基金投资机会。
+   - 来源：Prachachat 泰文财经（12-14 10:59） | 情绪：中性 | 主体：泰国股市 / 政府政策 / 旅游旺季 | [原文](https://www.prachachat.net/finance/news-2110661)
+
+6. **国际金价维持在3700美元上方，关注各国央行加息**
+   - 国际金价维持在3700美元上方，受油价下跌支撑，关注各国央行未来加息动向。
+   - 来源：Prachachat 泰文财经（12-14 10:49） | 情绪：中性 | 主体：国际金价 / 各国央行 / 加息 | [原文](https://www.prachachat.net/finance/news-2110659)
+
+7. **泰国老牌肉企转型零售业**
+   - 泰国老牌肉企转型零售业，具体细节与最新进展请查阅原文报道。
+   - 来源：Prachachat 泰文财经（12-14 10:46） | 情绪：偏多 | 主体：泰国肉 / 泰国 | [原文](https://www.prachachat.net/business/news-2109586)
+
+8. **泰国股市ESG评分提升**
+   - 泰国股市将从SET ESG评级转向FTSE Russell ESG评分，市场期待提升国际竞争力。
+   - 来源：Prachachat 泰文财经（12-14 10:37） | 情绪：偏多 | 主体：泰国股市 / FTSE Russell ESG评分 | [原文](https://www.prachachat.net/finance/news-2109524)
+
+9. **美国投资者期待年底市场回暖**
    - 美国股市低迷，投资者将关注科技公司财报及零售销售等经济数据。
    - 来源：Bangkok Post 商业（12-14 07:23） | 情绪：中性 | 主体：Oracle / Micron Technology / US stock market | [原文](https://www.bangkokpost.com/business/general/3371985/us-investors-pine-for-seasonal-cheer)
 
-2. **油价下跌**
-   - 原油期货价格降至8月以来最低水平，因库存增加和美国经济放缓担忧。
-   - 来源：Bangkok Post 商业（12-14 07:21） | 情绪：偏空 | 主体：crude oil futures / inventories / US economy | [原文](https://www.bangkokpost.com/business/general/3372000/declining-risk-premium-hits-oil)
-
-3. **鹰派美联储利率预期抑制金价**
-   - 金价因美联储官员暗示未来将至少加息两次而上涨，但周内仍小幅下跌。
-   - 来源：Bangkok Post 商业（12-14 07:12） | 情绪：偏空 | 主体：gold prices / bargain-hunting / Federal Reserve | [原文](https://www.bangkokpost.com/business/general/3371995/hawkish-us-rate-outlook-keeps-gold-prices-in-check)
-
-4. **2027年保险基金将赔付155亿泰铢**
+10. **2027年保险基金将赔付155亿泰铢**
    - 泰国法定保险基金计划在相关年赔付相关亿泰铢，累计赔付预计到相关年将达到相关亿泰铢。
    - 来源：Bangkok Post 商业（12-14 06:52） | 情绪：中性 | 主体：General Insurance Fund / 155亿泰铢 / 480亿泰铢 | [原文](https://www.bangkokpost.com/business/general/3372020/general-insurance-fund-set-to-pay-b155bn-in-claims-next-year)
 
-5. **TikTok Shop泰国净利润达30.9亿泰铢**
-   - TikTok Shop在泰国的净利润达到30.9亿泰铢，超过Shopee。
-   - 来源：亿邦动力（12-14 06:35） | 情绪：偏多 | 主体：TikTok Shop / Shopee | [原文](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5mT0ZDbTZuY29sUXM1dVVYakJWcnJFTWE0b2hpM0FMWHFaTjFyV2l6Ym8yeW5wUTRjaXhWMlU1UkJKNXNxYld3M2EteG13NVZ3TjUyRWQxRGE?oc=5)
-
-6. **泰国银行家协会支持7个行业纳入泰国重塑计划，目标2027年GDP增长3%以上**
-   - 泰国银行家协会支持7个行业纳入泰国重塑计划，目标2027年GDP增长3%以上。
-   - 来源：BigGo Finance（12-14 02:55） | 情绪：偏多 | 主体：泰国银行家协会 / 泰国重塑计划 / GDP | [原文](https://news.google.com/rss/articles/CBMidkFVX3lxTE4xWHJQczZqbFZ6bVlMRU9CYXd2eFFZMTB0bFUzTEgwRmphaWo3YkVHSXNoSUVuQmwxMVZnWU1SVFNtQzlXYktObWhyeVhDRjdBOW9YeXRXX3BBTnZfcVZaUmI3U2dTVHpKeElxR09DanNpaktscHc?oc=5)
-
-7. **华为推出泰国智能太阳能系统**
-   - 华为数字能源推出新一代人工智能驱动的家庭能源存储系统，旨在引领泰国住宅太阳能市场。
-   - 来源：Bangkok Post 商业（12-14 06:59） | 情绪：偏多 | 主体：华为 / 泰国 / 智能太阳能系统 | [原文](https://www.bangkokpost.com/business/general/3372055/huawei-launches-ai-solar-system-for-thai-homes)
-
-8. **泰国东部经济走廊镇屋价格下跌**
-   - 由于购买力疲弱和抵押贷款紧缩，泰国东部经济走廊镇屋价格正在下降。
-   - 来源：Bangkok Post 商业（12-14 06:41） | 情绪：中性 | 主体：EEC / REIC | [原文](https://www.bangkokpost.com/business/general/3371980/eec-townhouse-prices-fall-amid-weak-purchasing-power)
-
-9. **Modena利用色彩策略提升市场竞争力**
-   - 泰国办公椅品牌Modena通过色彩心理学策略增强市场竞争力，应对办公室综合症和工作模式变化带来的需求增长。
-   - 来源：Bangkok Post 商业（12-14 06:53） | 情绪：偏多 | 主体：Modena / 泰国 / 办公椅 | [原文](https://www.bangkokpost.com/business/general/3372030/modena-turns-to-colour-strategy-for-sales)
-
-10. **泰国银行在客户服务方面落后于东盟**
-   - 尽管在数字化方面取得进展，泰国银行在客户服务方面仍落后于东盟其他国家。
-   - 来源：Asian Banking & Finance（12-14 05:00） | 情绪：中性 | 主体：泰国银行 / 东盟 | [原文](https://news.google.com/rss/articles/CBMirAFBVV95cUxQeTBKX2tnR0g3WHFxMXZsMWt2Tm5xaG1LTWJwalUzS0Z1NVg3WUlBaTdrSnVEdy1VWXd6T0VodXJWak4tQ19tQlZlTWtlS0ZPbjMtek05Q0thbnE5Q1NTUmU1WnFCQUVsVzJJeGxOcTdJSkVSdDl3VmtoaF9welY1czBrenJyYmotTDBvUE1WS1lsZVlvdDJEZXF5cEVVMU1tMW9NT0trTlFKZF9y?oc=5)
-
 ## 4. 社会：教育、医疗、民生与公共安全（3 条）
 
-1. **教育改革迫在眉睫**
+1. **NT提升政府机构网络安全**
+   - NT与ThaiCERT合作提升政府机构网络安全，推出AI治理策略，保护56,000个政府部门免受数据泄露风险。
+   - 来源：Prachachat 泰文财经（12-14 11:32） | 情绪：偏多 | 主体：NT / ThaiCERT | [原文](https://www.prachachat.net/tech/news-2110700)
+
+2. **教育改革迫在眉睫**
    - 泰国政府需紧急改革教育体系以提升劳动力技能，防止失业问题泛滥。
    - 来源：Bangkok Post 商业（12-14 06:48） | 情绪：中性 | 主体：教育改革 / 劳动力技能 / 失业问题 | [原文](https://www.bangkokpost.com/business/general/3372010/education-reform-essential-to-workforce-upgrade)
 
-2. **曼谷呼吁民众两天居家办公以应对空气污染**
-   - 曼谷呼吁民众两天居家办公以应对当前的空气污染问题。
-   - 来源：The Star（12-14 07:50） | 情绪：中性 | 主体：曼谷 | [原文](https://news.google.com/rss/articles/CBMisgFBVV95cUxNRHRPT1pmU1V2TlBZNzVkcUxGWEwtWXYyUlB0Slpjb2dDb1FHTWZWYjllS3hRZk9oUFVYSVVJRTdyMF9XbXVTcTF0V3Rpa0h2a1c1XzZ0Vm1BdlZtQWhYY0ROT2lvWVZVMVJwVHRVeUt0c3NnT3B2VFZqM2FuWThfMDRSQzRkY19hMExmZDdscFFObEd6OU9fUF9aMFhHWGlYRC1Od2ZrWmV4NUpENFRCNlFn?oc=5)
-
-3. **经济疲软影响新年礼品篮销售**
-   - 新年临近，经济疲软促使消费者选择更小、更实惠的礼品篮。
-   - 来源：Bangkok Post 头条（12-14 06:36） | 情绪：中性 | [原文](https://www.bangkokpost.com/business/general/3371965/gift-baskets-hampered-by-weak-economy)
+3. **泰国航空任命首位女性CEO**
+   - 泰国航空国际公共有限公司计划任命Varangkana Luerojvong为首位女性CEO，待董事会批准。
+   - 来源：Kaohoon 泰国证券财经（12-14 18:45） | 情绪：偏多 | 主体：泰国航空 / Varangkana Luerojvong | [原文](https://www.kaohooninternational.com/markets/596483)
 
 ## 5. 生态：环保、污染治理与绿色发展（2 条）
 
@@ -97,8 +89,22 @@
    - 泰国工业区管理局建议建立一个4,000-5,000rai的循环经济园区，以处理和回收废旧电池和电子废物。
    - 来源：Bangkok Post 头条（12-14 06:39） | 情绪：偏多 | 主体：IEAT | [原文](https://www.bangkokpost.com/business/general/3371975/call-for-large-ev-battery-and-ewaste-recycling-plant)
 
-## 6. 对外外交：国际交往与双多边合作（1 条）
+## 6. 对外外交：国际交往与双多边合作（2 条）
 
 1. **智利寻求与泰国深化贸易关系**
    - 智利希望将其与泰国的贸易关系扩展为更广泛的投资伙伴关系，作为泰国企业进入拉丁美洲的基地。
    - 来源：Bangkok Post 泰国政治（12-14 06:22） | 情绪：偏多 | 主体：智利 / 泰国 / 拉丁美洲 | [原文](https://www.bangkokpost.com/thailand/general/3371905/chile-seeks-closer-trade-ties-with-thais)
+
+2. **老挝、中国和泰国目标在2030年前完成新铁路桥**
+   - 三国计划在2030年前完成新铁路桥建设
+   - 来源：The Diplomatic Insight（12-14 19:17） | 情绪：中性 | 主体：老挝 / 中国 / 泰国 | [原文](https://news.google.com/rss/articles/CBMijAFBVV95cUxNZTJHbHczTThvWGZCbGVTYmxJOS1aalh4WVhqbzFtZTJkZDFoM0htUnFZeENfS2pmWG91VFM4OU42S3hrc0tRd0JWQmFuaDU4Mmx5V2ZZNEdzSTZ4eV9GaU91c052UXpEdWk2ckN6a2xPbXVTblVsYzhKa2Rpam1yaVNSWWE0R3BnQWlxYQ?oc=5)
+
+## 7. 军事：国防建设与防务安全（2 条）
+
+1. **泰国军队报告柬埔寨军队在Preah Vihear集结**
+   - 泰国军队报告称，柬埔寨军队在Preah Vihear地区集结。
+   - 来源：Nation Thailand（12-14 17:23） | 情绪：中性 | 主体：泰国军队 / 柬埔寨军队 / Preah Vihear | [原文](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qV2J4dTIxTTEzVFBaaFN6RkFtTUI1SWxZMzNhV0ZCNm1UeUc0WWJCb0lTaGpqajNmcWsyMndlSWJWYllMR004bkpndjBxem00M3pxemRNY3BDemk2OTJB?oc=5)
+
+2. **泰国大使欢迎新加坡访问期间的泰国空军司令**
+   - 泰国大使在新加坡访问期间欢迎泰国空军司令
+   - 来源：INDiplomacy（12-14 20:23） | 情绪：中性 | 主体：泰国大使 / 泰国空军司令 / 新加坡 | [原文](https://news.google.com/rss/articles/CBMixgFBVV95cUxNaHRTSHZudU1MNTNMZnR1TzlpeGlJSWk0eWFReFVseDI0X21MdEtHZjJhLU8wNUhMYWtvMDlwbW5GYm56aXRTVVR1Y3NmM1J0VW9fWlk2N2JheGoySXJrOXIzR3RoSmJJZm5nSjRXaGs4YTlSWDFDTmp3VU9DRDVJYTVRNFVCcjRoQS1WMG4wUGxTM2hxVlJuUDJsbDhWbmxQbi1QV3lvaWdoQUV3ejFGSkpKcDV2LUJzcnU2akZmYkcwRnJuZkE?oc=5)

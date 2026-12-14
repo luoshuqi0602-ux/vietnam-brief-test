@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T09:32:55.940986+08:00",
+  "generated_at": "2026-12-14T23:00:45.242946+08:00",
   "country": {
     "code": "id",
     "flag": "🇮🇩",
@@ -58,56 +58,56 @@
       "id": "gnews_zh_finance",
       "name": "中文印尼政经快讯",
       "lang": "zh",
-      "count": 9,
+      "count": 10,
       "error": null
     },
     {
       "id": "gnews_en_country_7dim",
       "name": "印尼外交防务与社会生态动态",
       "lang": "en",
-      "count": 16,
-      "error": null
+      "count": 0,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "id": "gnews_en_policy",
       "name": "印尼央行与监管线索",
       "lang": "en",
-      "count": 12,
+      "count": 13,
       "error": null
     },
     {
       "id": "bing_official",
       "name": "印尼官方机构（BI/OJK/财政部/BPS）",
       "lang": "en",
-      "count": 12,
+      "count": 11,
       "error": null
     },
     {
       "id": "gnews_en_politics",
       "name": "印尼政局与治理观察",
       "lang": "en",
-      "count": 14,
+      "count": 16,
       "error": null
     },
     {
       "id": "gnews_en_trade",
       "name": "印尼矿产关税与FDI",
       "lang": "en",
-      "count": 5,
+      "count": 12,
       "error": null
     },
     {
       "id": "gnews_en_credit",
       "name": "印尼银行与信用风险",
       "lang": "en",
-      "count": 6,
+      "count": 11,
       "error": null
     },
     {
       "id": "gnews_en_intl",
       "name": "国际外媒印尼政经",
       "lang": "en",
-      "count": 1,
+      "count": 3,
       "error": null
     },
     {
@@ -121,35 +121,35 @@
       "id": "bing_macro",
       "name": "宏观与印尼盾市场（Bing）",
       "lang": "en",
-      "count": 11,
+      "count": 10,
       "error": null
     },
     {
       "id": "bing_politics",
       "name": "政局、反腐与国企（Bing）",
       "lang": "en",
-      "count": 8,
+      "count": 10,
       "error": null
     },
     {
       "id": "bing_policy",
       "name": "监管与货币政策（Bing）",
       "lang": "en",
-      "count": 10,
+      "count": 9,
       "error": null
     },
     {
       "id": "bing_trade",
       "name": "资源下游化与关税FDI（Bing）",
       "lang": "en",
-      "count": 10,
+      "count": 9,
       "error": null
     },
     {
       "id": "bing_credit",
       "name": "银行与公司信用（Bing）",
       "lang": "en",
-      "count": 9,
+      "count": 8,
       "error": null
     }
   ],
@@ -201,11 +201,961 @@
       }
     ]
   },
-  "curated_count": 14,
-  "high_shocks": 0,
-  "archive_count": 1282,
+  "curated_count": 24,
+  "high_shocks": 1,
+  "archive_count": 1380,
   "pdf": "briefing_latest.pdf",
   "articles": [
+    {
+      "id": "19a628c08b6722a9",
+      "url": "https://www.cnbcindonesia.com/news/20261214200814-4-794139/raksasa-otomotif-kalah-gugatan-tagihan-pajak-rp22-t-bisnis-bisa-bubar",
+      "source_id": "cnbc_id_news",
+      "source_name": "CNBC Indonesia 政经",
+      "lang": "id",
+      "raw_title": "Raksasa Otomotif Kalah Gugatan Tagihan Pajak Rp22 T, Bisnis Bisa Bubar",
+      "raw_summary": "Volkswagen menghadapi tekanan di India setelah pengadilan menolak gugatan pajak sebesar US$1,2 miliar. Penyelidikan mencakup transaksi impor 12 tahun terakhir.",
+      "image_url": "https://awsimages.detik.net.id/visual/2018/03/10/d00df485-a2e8-487c-8783-3f6fac3bfb5c_169.jpeg?w=1200&q=90",
+      "published_at": "2026-12-14T14:00:00+00:00",
+      "fetched_at": "2026-12-14T14:42:19.746383+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "大众汽车因逃税面临印度税务部门巨额罚款",
+      "summary": "印度税务部门裁定大众汽车需缴纳12亿美元的税款，可能导致其在印度的业务破产。",
+      "importance": 4,
+      "tags_json": "[\"大众汽车\", \"印度税务部门\"]",
+      "shock_level": "high",
+      "sentiment": "negative",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"大众汽车\", \"印度税务部门\", \"12亿美元税款\"]",
+      "first_shown_date": null,
+      "body_text": "Jakarta, CNBC Indonesia - Volkswagen menghadapi tekanan baru di pasar India setelah pengadilan menolak gugatan produsen mobil asal Jerman itu terhadap tagihan pajak sebesar US$1,2 miliar atau sekitar Rp22 triliun. Otoritas pajak India menuding Volkswagen salah mengklasifikasikan barang impor untuk menghindari bea masuk yang lebih tinggi.\n\nPutusan Pengadilan Tinggi Bombay pada Senin (14/12/2026) tersebut membuka jalan bagi otoritas pajak untuk melanjutkan penyelidikan terhadap aktivitas impor Volkswagen. Pemeriksaan bahkan dapat mencakup transaksi impor selama 12 tahun terakhir.\n\nVolkswagen sebelumnya menyebut perkara ini sebagai persoalan \"hidup dan mati\" bagi kelangsungan bisnisnya di India. Perusahaan membantah seluruh tuduhan terkait kesalahan klasifikasi impor dan menilai periode pemeriksaan selama 12 tahun tidak masuk akal.\n\nJika tuntutan pajak tersebut diberlakukan, investasi Volkswagen di pasar otomotif terbesar ketiga dunia itu terancam habis. Saat ini, pangsa pasar perusahaan di India hanya sekitar 2%.\n\nMeski demikian, Volkswagen masih memiliki opsi untuk mengajukan banding ke Mahkamah Agung India. Perusahaan juga tidak diwajibkan langsung membayar tagihan pajak tersebut.\n\nNamun, Volkswagen berpotensi dikenai denda tambahan hingga 100% dari nilai tuntutan awal, sehingga total kewajiban yang harus dibayar bisa mencapai dua kali lipat.\n\nUnit Volkswagen di India menyatakan masih mempelajari langkah hukum yang dapat ditempuh perusahaan sekaligus tetap bekerja sama dengan otoritas setempat.\n\n\"Kami tetap berkomitmen menjalankan bisnis secara bertanggung jawab dan sepenuhnya mematuhi seluruh hukum serta peraturan yang berlaku,\" demikian pernyataan Volkswagen, dilansir Reuters .\n\nPutusan ini menambah daftar persoalan yang tengah membelit Volkswagen. Di China, pasar terbesarnya, perusahaan patungan Volkswagen hanya mampu mencatatkan keuntungan yang sangat tipis atau nyaris impas.\n\nSementara di Jerman, para pekerja mengancam melakukan aksi mogok terkait upah dan rencana pemangkasan tenaga kerja, setelah perusahaan membukukan kinerja kuartalan terburuk dalam lebih dari satu dekade.\n\nVolkswagen juga telah lama kesulitan memperbesar bisnisnya di India. Perusahaan kini dikabarkan tengah berunding untuk melepas sebagian kepemilikan bisnis domestiknya kepada JSW Group.\n\nKonglomerasi tersebut baru saja meluncurkan merek mobil sendiri, JSW Motors, dan berambisi menjadi produsen otomotif global.\n\nPerselisihan pajak ini bermula pada 2024 ketika otoritas India menuduh Volkswagen mengimpor ratusan komponen kendaraan Audi, Skoda, dan Volkswagen melalui pengiriman terpisah sebelum merakitnya menjadi mobil utuh.\n\nPemerintah mengenakan bea masuk 10% untuk komponen yang diimpor secara terpisah tersebut. Tarif ini jauh lebih rendah dibandingkan bea masuk 30%-35% yang berlaku untuk impor perangkat lengkap kendaraan.\n\nPenyelidikan mencakup aktivitas impor Volkswagen sepanjang 2012-2024. Hasilnya, otoritas mengeluarkan tagihan pajak yang belum dibayar sebesar US$1,2 miliar, belum termasuk denda dan bunga.\n\nDalam gugatannya, Volkswagen menyampaikan bahwa jika tuntutan tersebut diberlakukan, nilai kewajibannya akan menghapus seluruh investasi perusahaan di India sel",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "雅加达，CNBC印尼 - 大众汽车在印度面临新的压力，印度法院驳回了这家德国汽车制造商对高达12亿美元（约220万亿印尼盾）税务罚款的上诉。印度税务部门指控大众汽车错误地对进口商品进行了分类，以逃避较高的关税。\n\n孟买高等法院于12月14日（2026年）的裁决为印度税务部门继续调查大众汽车的进口活动铺平了道路。调查甚至可能追溯到过去12年的所有进口交易。\n\n大众汽车此前曾将这一问题描述为对其在印度业务存亡的关键问题。该公司否认所有关于进口分类错误的指控，并认为追溯12年的检查不合理。\n\n如果税务要求被实施，大众汽车在世界第三大汽车市场印度的投资将面临巨大风险。目前，该公司在印度的市场份额仅为约2%。\n\n尽管如此，大众汽车仍有权向印度最高法院提起上诉。公司也不必立即支付税务罚款。\n\n然而，大众汽车可能面临额外罚款，最高可达最初要求的100%，因此最终需要支付的金额可能达到最初要求的两倍。\n\n大众汽车印度分公司表示，将继续研究可采取的法律措施，同时继续与当地当局合作。\n\n\"我们仍然致力于负责任地运营业务，并完全遵守所有适用的法律和规定，\"大众汽车在路透社的声明中表示。\n\n这一判决增加了大众汽车面临的诸多问题。在中国，其最大的市场，大众汽车的合资企业仅录得微薄或几乎持平的利润。\n\n而在德国，由于工资问题和裁员计划，工人威胁要进行罢工，大众汽车刚刚录得近十年来最差的季度业绩。\n\n大众汽车长期以来一直难以扩大其在印度的业务。据称，该公司正与JSW集团就出售其国内业务的部分股权进行谈判。\n\n这家集团刚刚推出了自己的汽车品牌JSW Motors，并计划成为全球汽车制造商。",
+      "tags": [
+        "大众汽车",
+        "印度税务部门"
+      ],
+      "entities": [
+        "大众汽车",
+        "印度税务部门",
+        "12亿美元税款"
+      ],
+      "detail_points": [
+        "大众汽车因逃税面临印度税务部门巨额罚款，金额达12亿美元或22万亿印尼盾。",
+        "Volkswagen否认所有指控，并计划上诉。",
+        "如果罚款被征收，大众汽车在印度市场的投资将受到威胁。",
+        "此判决增加了大众汽车面临的法律问题，包括在中国和德国的困境。"
+      ],
+      "direct_url": "https://www.cnbcindonesia.com/news/20261214200814-4-794139/raksasa-otomotif-kalah-gugatan-tagihan-pajak-rp22-t-bisnis-bisa-bubar",
+      "related_sources": [
+        {
+          "source_name": "CNBC Indonesia 政经",
+          "url": "https://www.cnbcindonesia.com/news/20261214200814-4-794139/raksasa-otomotif-kalah-gugatan-tagihan-pajak-rp22-t-bisnis-bisa-bubar"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "19a628c08b6722a9"
+      ],
+      "local_image": "images/19a628c08b6722a9.jpg"
+    },
+    {
+      "id": "e16d74a6020a0ec5",
+      "url": "https://www.cnbcindonesia.com/market/20261214104911-17-793890/61-proyek-di-ri-dapat-penjaminan-pemerintah-rp113-t-ini-daftarnya",
+      "source_id": "cnbc_id_market",
+      "source_name": "CNBC Indonesia 市场",
+      "lang": "id",
+      "raw_title": "61 Proyek di RI dapat Penjaminan Pemerintah Rp113 T, Ini Daftarnya",
+      "raw_summary": "PT PII mencatat investasi infrastruktur Rp732 triliun dengan penjaminan Rp113 triliun.",
+      "image_url": "https://awsimages.detik.net.id/visual/2025/12/12/logo-pt-penjaminan-infrastruktur-indonesia-pii-1765529883095_169.jpeg?w=1200&q=90",
+      "published_at": "2026-12-14T14:40:00+00:00",
+      "fetched_at": "2026-12-14T14:42:19.746383+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "印尼政府为61个基础设施项目提供113万亿印尼盾的政府担保",
+      "summary": "印尼政府通过PT Penjaminan Infrastruktur Indonesia为61个基础设施项目提供了总计113万亿印尼盾的担保，涉及732万亿印尼盾的投资。",
+      "importance": 4,
+      "tags_json": "[\"PT Penjaminan Infrastruktur Indonesia\", \"61个基础设施项目\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.5,
+      "policy_flag": true,
+      "entities_json": "[\"PT Penjaminan Infrastruktur Indonesia\", \"61个基础设施项目\", \"732万亿印尼盾\"]",
+      "first_shown_date": null,
+      "body_text": "Seminyak, CNBC Indonesia - PT Penjaminan Infrastruktur Indonesia (Persero) atau PT PII mencatat total nilai investasi proyek infrastruktur yang telah dijamin hingga saat ini mencapai Rp732 triliun. Dari nilai investasi tersebut, total nilai penjaminan yang diberikan PT PII tercatat sebesar Rp113 triliun.\n\nDeputi Direktur PT PII Muhammad Ridho menjelaskan portofolio tersebut terdiri dari 61 proyek yang mencakup penjaminan proyek untuk skema Kerja Sama Pemerintah dan Badan Usaha (KPBU) serta 24 penjaminan kredit ( credit guarantee ) atas pinjaman BUMN dari lembaga keuangan internasional.\n\n\"Sampai dengan saat ini PT PII sudah memberikan penjaminan untuk nilai investasinya di angka Rp732 triliun. Adapun total nilai penjaminan PII sendiri saat ini di Rp113 triliun yang terdiri dari 61 proyek, ada penjaminan proyek dan ada 24 credit guarantee ,\" ujar Ridho dalam Diskusi Pengelolaan Risiko Fiskal dan Pembiayaan Infrastruktur di Bali, Jumat (11/12/2026).\n\nRidho memaparkan, penjaminan tersebut telah menjangkau delapan sektor infrastruktur, meliputi telekomunikasi, air minum, ketenagalistrikan, pariwisata, jalan, transportasi, konservasi energi, dan persampahan. Sebarannya mencakup hampir seluruh pulau besar di Indonesia.\n\nSebagai BUMN yang 100% dimiliki Kementerian Keuangan, PT PII bertindak sebagai alat fiskal untuk memagari Anggaran Pendapatan dan Belanja Negara (APBN) melalui fungsi ring fencing . Dengan skema ini, apabila terjadi klaim atas proyek yang dijamin, PT PII menjadi pihak pertama yang menanggung kewajiban sebelum berdampak langsung ke APBN.\n\nMeski berstatus korporasi, penjaminan yang diterbitkan PT PII tetap merupakan penjaminan pemerintah ( sovereign guarantee ). Sebelum menerbitkan jaminan, PT PII terlebih dahulu menilai kelayakan proyek, menyusun mitigasi dan alokasi risiko, serta memantau kinerja proyek secara berkala.\n\nMemasuki 2027, PT PII akan banyak memfokuskan penjaminan pada proyek KPBU dan Kerja Sama Pemerintah Daerah dengan Badan Usaha (KPDBU) seiring meningkatnya minat pemerintah daerah mencari pembiayaan kreatif di tengah keterbatasan Transfer ke Daerah (TKD).\n\nSalah satu sektor daerah yang berkembang adalah alat penerangan jalan seperti di Madiun dengan efisiensi tagihan PLN hampir 50%, Kabupaten Batang, serta yang tengah berproses di Metro Lampung, Kabupaten Bandung, dan Denpasar. Selain itu, PT PII juga memantau pipeline penjaminan kredit BUMN, termasuk rencana pinjaman PLN dari lembaga keuangan multilateral.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "雅加达/ CNBC印尼 - 印尼基础设施担保公司PT Penjaminan Infrastruktur Indonesia（PT PII）记录显示，截至当前，该公司已为基础设施项目的总投资额提供了732万亿印尼盾的担保。其中，PT PII提供的担保总额为113万亿印尼盾，涵盖了61个项目，包括政府和社会资本合作（KPBU）项目以及来自国际金融机构的24项信贷担保。\n\nPT PII副董事Muhammad Ridho解释说，这些项目组合包括电信、供水、电力、旅游、道路、交通、能源节约和垃圾处理等八个基础设施领域，分布几乎涵盖了印尼的所有主要岛屿。\n\n作为财政部100%控股的国有企业，PT PII作为财政工具，通过环形隔离功能保护国家预算（APBN）。如果担保项目发生索赔，PT PII将首先承担义务，从而避免直接影响国家预算。\n\n尽管PT PII是一家公司，但其提供的担保仍然是政府担保（主权担保）。在发行担保之前，PT PII会首先评估项目的可行性，制定风险缓解和分配计划，并定期监控项目绩效。\n\n2027年，PT PII 将更多地专注于为 KPBU 和地方政府与企业合作项目（KPDBU）提供担保，这与地方政府日益增加的意愿相吻合，即在转移支付受限的情况下寻找创新融资方式。\n\n地方发展的一个领域是道路照明工具，例如在马迪ún，PLN 的账单效率接近 50%，在巴塘县，以及正在 Lampung 市、Bandung 县和 Denpasar 的项目中进行中。此外，PT PII 还监控国企信贷担保管道，包括来自多边金融机构的 PLN 贷款计划。",
+      "tags": [
+        "PT Penjaminan Infrastruktur Indonesia",
+        "61个基础设施项目"
+      ],
+      "entities": [
+        "PT Penjaminan Infrastruktur Indonesia",
+        "61个基础设施项目",
+        "732万亿印尼盾"
+      ],
+      "detail_points": [
+        "印尼政府为61个基础设施项目提供113万亿印尼盾的政府担保。",
+        "PT Penjaminan Infrastruktur Indonesia (PT PII)已为732万亿印尼盾的投资提供担保，其中113万亿印尼盾来自政府担保。",
+        "担保覆盖电信、供水、电力、旅游、道路、交通、能源和废物处理等八个领域。",
+        "2027年，PT PII将更多关注KPBU和KPDBU项目，以应对地方财政限制。"
+      ],
+      "direct_url": "https://www.cnbcindonesia.com/market/20261214104911-17-793890/61-proyek-di-ri-dapat-penjaminan-pemerintah-rp113-t-ini-daftarnya",
+      "related_sources": [
+        {
+          "source_name": "CNBC Indonesia 市场",
+          "url": "https://www.cnbcindonesia.com/market/20261214104911-17-793890/61-proyek-di-ri-dapat-penjaminan-pemerintah-rp113-t-ini-daftarnya"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "e16d74a6020a0ec5"
+      ],
+      "local_image": "images/e16d74a6020a0ec5.jpg"
+    },
+    {
+      "id": "1e216718c5d4bc54",
+      "url": "https://www.cnbcindonesia.com/news/20261214200234-4-794138/siaga-nataru-pertamina-nre-andalkan-pembangkit-listrik-hingga-26-gw",
+      "source_id": "cnbc_id_news",
+      "source_name": "CNBC Indonesia 政经",
+      "lang": "id",
+      "raw_title": "Siaga Nataru, Pertamina NRE Andalkan Pembangkit Listrik Hingga 2,6 GW",
+      "raw_summary": "Pertamina New dan Renewable Energy siagakan pembangkit listrik 2,55-2,6 GW untuk Nataru.",
+      "image_url": "https://awsimages.detik.net.id/visual/2026/08/07/pertamina-nre-1786085722621_169.jpeg?w=1200&q=90",
+      "published_at": "2026-12-14T14:25:36+00:00",
+      "fetched_at": "2026-12-14T14:42:19.746383+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "Pertamina新可再生能源公司为Nataru期间准备2.6GW发电能力",
+      "summary": "Pertamina新可再生能源公司为Nataru期间准备了相关-相关GW的发电能力，以确保电力供应稳定。",
+      "importance": 4,
+      "tags_json": "[\"Pertamina新可再生能源公司\", \"2.55-2.6GW发电能力\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.5,
+      "policy_flag": true,
+      "entities_json": "[\"Pertamina新可再生能源公司\", \"2.55-2.6GW发电能力\", \"Nataru期间\"]",
+      "first_shown_date": null,
+      "body_text": "Jakarta, CNBC Indonesia - Pertamina New & Renewable Energy (PNRE) mengoperasikan pembangkit listrik berkapasitas total 2,55-2,6 Giga Watt (GW) untuk menjaga keandalan pasokan listrik selama periode Satuan Tugas (Satgas) Natal dan Tahun Baru (Nataru). Seluruh kapasitas pembangkit tersebut disiagakan untuk menopang kebutuhan listrik di sejumlah wilayah operasional, termasuk saat menghadapi beban puncak libur akhir tahun.\n\nCorporate Secretary PNRE Sri Nur Hidayati menegaskan manajemen telah berkomitmen menjaga operasional pembangkit termasuk yang dikelola anak usahanya yakni Pertamina Geothermal Energy agar pasokan listrik tetap terjaga.\n\n\"Nah, ini kapasitas produksi di Subholding PNRE tadi seperti saya sampaikan kita ada 2,55 atau 2,6 GW yang terbesar adalah PLTGU atau gas uap ini 1.790 Mega Watt (MW) untuk kapasitasnya, kemudian untuk panas bumi 727,5 MW, PLTS 55,7 MW, kemudian untuk mesin gas ada 5 MW, dan PLTBG ada 2,4 MW,\" ujar Sri dalam Konferensi Pers Persiapan Nataru Pertamina, di SPBU MT Haryono, Jakarta, Senin (14/12/2026).\n\nSelain kapasitas pembangkit utama tersebut, PNRE juga mengoperasikan layanan operasi dan pemeliharaan (operational and maintenance services) sebesar sekitar 147 MW serta pembangkit listrik tenaga surya (PLTS) di 755 SPBU berkapasitas 1,8 MW.\n\nDari sisi penyaluran, PNRE menopang beban puncak listrik sebesar 24% di Sei Mangkei atau sekitar 4,4 MW, 10% di Sumatra Selatan atau sekitar 10 MW, 16% di Lampung melalui Ulubelu sebesar 220 MW, 30% di Jawa Barat sebesar 2.025 MW dari total beban puncak 6.709 MW, serta 25% di Sulawesi melalui Lahendong sebesar 120 MW.\n\nUntuk memperkuat pasokan listrik tersebut, Sri memastikan pembangkit listrik tenaga gas dan uap (PLTGU) Jawa-1 beroperasi sebagai penopang beban dasar (base load).\n\n\"Tadi untuk ini ya PLTGU memang sebagai pikiran sebagai base load ya. Jadi kita untuk pasok ke JSP ini kurang lebih sekitar 30% yaitu sebagai base load-nya,\" katanya.\n\nDalam menjamin keandalan pembangkit listrik, PNRE memantau kondisi fasilitas secara langsung melalui pusat kendali di kantor pusat, termasuk memantau LNG di FSRU Jawa-1 Regas, produksi harian, CCTV, hingga deteksi anomali. Perusahaan juga membentuk tim satgas, forum komunikasi direksi dan pekerja lapangan bernama Commander's Calls, serta satuan tanggap darurat.\n\n\"Ini jadi untuk memonitor kondisi pembangkit listrik kami yang ada di wilayah operasional, kita melalui control roomadanya di head office ya, di kantor Graha. Kita sebutnya Control Room Nova, dan ini kita memonitor untuk semua apa namanya, monitoring plant-nya secara real time. Jadi jika ada indikasi gangguan di operasional pembangkit, ini bisa langsung ke-detect di control room,\" tandasnya.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "雅加达，CNBC印尼 - Pertamina新可再生能源公司（PNRE）运营着总发电能力为2.55-2.6吉瓦（GW）的发电设施，以确保在圣诞和新年（Nataru）期间的电力供应稳定。所有发电能力均已准备就绪，以支持运营区域的电力需求，包括在面对年末假期高峰负荷时。\n\nPNRE公司秘书Sri Nur Hidayati强调，管理层已承诺确保发电设施的运营，包括其子公司Pertamina地热能源公司运营的发电设施，以确保电力供应稳定。\n\n\"这些发电设施来自PNRE子公司的生产能力，如我所说，总共有2.55或2.6 GW，其中最大的是蒸汽发电站（PLTGU），容量为1790兆瓦（MW），其次是地热发电站727.5 MW，蒸汽涡轮发电站（PLTS）55.7 MW，燃气发动机5 MW，以及生物气体发电站（PLTBG）2.4 MW，\" Sri在Pertamina Nataru准备会议上的新闻发布会上说道，地点位于雅加达MT Haryono加油站，时间为2026年12月14日。\n\n除了主要发电设施外，PNRE还运营着约147 MW的运营和维护服务，以及755个加油站的太阳能发电设施（PLTS），总容量为1.8 MW。\n\n在电力调度方面，PNRE支持了Sei Mangkei的24%高峰负荷，即约4.4 MW，苏门答腊南部的10%高峰负荷，即约10 MW，以及通过Ulubelu的220 MW支持了 Lampung的16%高峰负荷，即约16%。此外，PNRE还支持了爪哇西部的30%高峰负荷，即约2025 MW，占总高峰负荷6709 MW的30%，以及苏拉威西的25%高峰负荷，即约120 MW，通过Lahendong实现。\n\n为了加强电力供应，Sri确认了爪哇-1蒸汽发电站（PLTGU）作为基荷电力（base load）的支持运行。\n\n“过去主要是PLTGU作为基荷电源。因此，为了满足JSP的电力供应，大约需要30%的基荷电源。”他说。”\n\n为了确保电力供应的可靠性，PNRE直接监控设施状况，通过总部控制中心进行，包括监控Java-1 FSRU的LNG、每日生产、监控摄像头以及异常检测。公司还成立了应急小组、管理层和现场员工的沟通论坛‘指挥官呼叫’，以及应急响应单位。”\n\n“这用于监控我们在运营区域内的发电设施状况，通过位于格拉哈总部的控制室进行。我们称之为Nova控制室，我们会实时监控所有发电厂的运行情况。因此，如果发电设施出现任何运营问题的迹象，这些都可以在控制室中立即被检测到。”他说。”",
+      "tags": [
+        "Pertamina新可再生能源公司",
+        "2.55-2.6GW发电能力"
+      ],
+      "entities": [
+        "Pertamina新可再生能源公司",
+        "2.55-2.6GW发电能力",
+        "Nataru期间"
+      ],
+      "detail_points": [
+        "Pertamina新可再生能源公司为Nataru期间准备相关GW发电能力。",
+        "主要发电设施包括相关 MW的蒸汽发电、相关 MW的地热发电、相关 MW的太阳能发电和相关 MW的生物质发电。",
+        "PNRE还提供约相关 MW的运营维护服务和相关个SPBU的相关 MW太阳能发电。",
+        "PLTGU Jawa-1作为基础负荷电源，确保了约30%的电力供应。"
+      ],
+      "direct_url": "https://www.cnbcindonesia.com/news/20261214200234-4-794138/siaga-nataru-pertamina-nre-andalkan-pembangkit-listrik-hingga-26-gw",
+      "related_sources": [
+        {
+          "source_name": "CNBC Indonesia 政经",
+          "url": "https://www.cnbcindonesia.com/news/20261214200234-4-794138/siaga-nataru-pertamina-nre-andalkan-pembangkit-listrik-hingga-26-gw"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "1e216718c5d4bc54"
+      ],
+      "local_image": "images/1e216718c5d4bc54.jpg"
+    },
+    {
+      "id": "180062cda45612d3",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaFA2akxQTmVlLWxCQ0EwYVZ0bUZXSEVpdmF3SzZOblkwbzNLN3o1cE1BU1R6M1NPaUdCU0JSQ2xRMXc0VWpkcGlwM25ZX1haaHd0aFFQNGE4OW5wOGY1WUpkQmRKTXdDUXpqZ1dTeDFfalplOHAyaFE0UGY5VHJMa1lOTWxpdHMzMjZlUWo3ZHlyQjVZ?oc=5",
+      "source_id": "gnews_en_politics",
+      "source_name": "The Southeast Asia Desk",
+      "lang": "en",
+      "raw_title": "🇮🇩🏛️ Andi Amran Sulaiman elected as Indonesia’s vice-president: A new leader, unfinished challenges",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-14T14:02:35+00:00",
+      "fetched_at": "2026-12-14T14:42:19.746383+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "politics",
+      "title": "印尼新任副总统Andi Amran Sulaiman宣誓就职",
+      "summary": "Andi Amran Sulaiman正式宣誓成为印尼新任副总统，面临未完成的挑战。",
+      "importance": 4,
+      "tags_json": "[\"Andi Amran Sulaiman\", \"印尼副总统\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"Andi Amran Sulaiman\", \"印尼副总统\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "Andi Amran Sulaiman",
+        "印尼副总统"
+      ],
+      "entities": [
+        "Andi Amran Sulaiman",
+        "印尼副总统"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaFA2akxQTmVlLWxCQ0EwYVZ0bUZXSEVpdmF3SzZOblkwbzNLN3o1cE1BU1R6M1NPaUdCU0JSQ2xRMXc0VWpkcGlwM25ZX1haaHd0aFFQNGE4OW5wOGY1WUpkQmRKTXdDUXpqZ1dTeDFfalplOHAyaFE0UGY5VHJMa1lOTWxpdHMzMjZlUWo3ZHlyQjVZ?oc=5",
+      "related_sources": [
+        {
+          "source_name": "The Southeast Asia Desk",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaFA2akxQTmVlLWxCQ0EwYVZ0bUZXSEVpdmF3SzZOblkwbzNLN3o1cE1BU1R6M1NPaUdCU0JSQ2xRMXc0VWpkcGlwM25ZX1haaHd0aFFQNGE4OW5wOGY1WUpkQmRKTXdDUXpqZ1dTeDFfalplOHAyaFE0UGY5VHJMa1lOTWxpdHMzMjZlUWo3ZHlyQjVZ?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "180062cda45612d3"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "ba596c91afacab0c",
+      "url": "https://www.cnbcindonesia.com/news/20261214181454-4-794114/kacau-ri-rugi-rp-22-triliun-per-tahun-gegara-bencana-alam",
+      "source_id": "cnbc_id_news",
+      "source_name": "CNBC Indonesia 政经",
+      "lang": "id",
+      "raw_title": "Kacau! RI Rugi Rp 22 Triliun per Tahun Gegara Bencana Alam",
+      "raw_summary": "BNPB melaporkan kerugian ekonomi akibat bencana alam di Indonesia mencapai Rp 22 triliun. Bencana ini yang paling dominan.",
+      "image_url": "https://awsimages.detik.net.id/visual/2026/11/11/gubernur-aceh-muzakir-manaf-menetapkan-status-siaga-darurat-bencana-hidrometeorologi-aceh-tahun-2026-terhitung-mulai-11-novemb-1794404113030_169.jpeg?w=1200&q=90",
+      "published_at": "2026-12-14T13:50:00+00:00",
+      "fetched_at": "2026-12-14T14:42:19.746383+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "society",
+      "title": "印尼每年因自然灾害损失22万亿盾",
+      "summary": "印尼国家抗灾署报告称，2026年1月至12月间记录了超过2620起灾害事件，平均每天发生一次灾害，经济损失达22万亿盾，未考虑更大规模灾害的影响。",
+      "importance": 4,
+      "tags_json": "[\"印尼国家抗灾署\", \"印尼财政部\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"印尼国家抗灾署\", \"印尼财政部\"]",
+      "first_shown_date": null,
+      "body_text": "Jakarta, CNBC Indonesia - Badan Nasional Penanggulangan Bencana (BNPB) mengungkapkan kerugian ekonomi akibat bencana alam di Indonesia rata-rata mencapai Rp 22 triliun, merujuk catatan Kementerian Keuangan. Nilai kerugian tersebut bahkan belum memperhitungkan potensi dampak apabila terjadi bencana dengan skala yang lebih hebat dan meluas.\n\nDeputi Bidang Sistem dan Strategi BNPB Raditya Jati menyatakan sepanjang 1 Januari hingga 11 Desember 2026 tercatat lebih dari 2.620 kejadian bencana di Tanah Air, atau rata-rata terjadi satu kali bencana setiap tiga jam.\n\nDia memerinci, lebih dari 99% di antaranya merupakan bencana hidrometeorologi seperti banjir, banjir bandang, tanah longsor, kekeringan, hingga kebakaran hutan. Raditya memaparkan rangkaian bencana tersebut mengakibatkan 6,47 juta jiwa menderita dan mengungsi serta merusak lebih dari 163.000 unit rumah.\n\n\"Dan kita tahu dari data yang kita dapatkan 6,47 juta jiwa menderita dan mengungsi, dan lebih dari 163.000 rumah rusak. Kerugian ekonomi rata-rata kalau dari Kementerian Keuangan menyebutkan Rp22 triliun, itu belum kalau ada terjadi bencana yang lebih hebat dan meluas,\" ujar Raditya dalam Forum Kebijakan Pemberdayaan Masyarakat di Kementerian PPN/Bappenas, Jakarta, Senin (14/12/2026).\n\nMenurut Raditya, dibalik besarnya kerugian ekonomi dan kerusakan fisik tersebut tersimpan ancaman kemiskinan baru bagi masyarakat terdampak. Bencana alam kerap membuat sawah gagal panen, nelayan tidak bisa melaut, warung tutup, hingga anak-anak terhenti sekolahnya.\n\nIa menegaskan keluarga yang telah susah payah keluar dari garis kemiskinan bisa kembali jatuh miskin dalam sekejap akibat diterjang bencana.\n\n\"Maka kami sampaikan, bencana adalah mesin pencetak kemiskinan yang baru. Keluarga yang susah payah kita angkat dari kemiskinan dapat kembali ke titik nol satu malam kalau terjadi banjir,\" tegasnya.\n\nLebih lanjut, Raditya menekankan bahwa suatu fenomena alam tidak otomatis berubah menjadi bencana apabila kapasitas masyarakat ditingkatkan dan kerentanan ditekan. Bencana baru terjadi ketika ancaman dan kerentanan bertemu hingga menimbulkan korban jiwa, warga terdampak, kerugian sosial ekonomi, serta kerusakan infrastruktur.\n\n\"Jadi akan menjadi bencana itu adalah keputusan manusia. Kenapa? Karena kita harus mampu meningkatkan kapasitas dan mengurangi risiko bila ancaman dan kerentanan itu bertemu. Akan menjadi bencana bila ada korban jiwa, warga terdampak, kerugian sosial ekonomi, dan kerusakan infrastruktur. Namun kalau fenomena alam itu terjadi, belum tentu menjadi bencana,\" jelas Raditya.\n\nOleh karena itu, Raditya mengingatkan pentingnya memastikan seluruh program pengentasan kemiskinan dan pemberdayaan masyarakat memiliki ketangguhan terhadap risiko bencana.\n\n\"Karena itu kita perlu jujur bertanya sudahkah program pengentasan kemiskinan dan pemberdayaan kita resilient terhadap bencana? Pembangunan yang tidak sadar risiko sesungguhnya sedang menabung bencana,\" pungkasnya.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "雅加达， CNBC 印度尼西亚 - 印度尼西亚国家抗灾署 (BNPB) 表示，由于自然灾害造成的经济损失平均达到 22 万亿印尼盾，这一数据来自财政部的记录。这些损失尚未计算如果发生更大规模和更广泛的灾害可能带来的潜在影响。\n\n印度尼西亚国家抗灾署灾害系统与战略副主管 Raditya Jati 表示，截至 2026 年 12 月 11 日，全国记录了超过 2620 起灾害事件，平均每三小时发生一次灾害。\n\n他进一步指出，超过 99% 的灾害是水文气象灾害，包括洪水、滑坡、泥石流、干旱和森林火灾。Raditya 详细说明了这些灾害导致 647 万人受灾和流离失所，超过 16.3 万栋房屋受损。\n\n\"我们从数据中了解到，647 万人受灾和流离失所，超过 16.3 万栋房屋受损。财政部的数据表明，平均经济损失为 22 万亿印尼盾，如果发生更大规模和更广泛的灾害，损失会更大，”Raditya 在经济事务协调部 (Kementerian PPN/Bappenas) 举办的社区赋权政策论坛上表示，日期为 2026 年 12 月 14 日。\n\nRaditya 指出，尽管经济损失和物理破坏巨大，但受灾社区面临新的贫困威胁。自然灾害经常导致农田歉收、渔民无法出海、小商贩关门以及孩子们无法上学。\n\n他强调，那些好不容易摆脱贫困的家庭可能在瞬间因灾害而再次陷入贫困。\n\n“因此，灾害是新的贫困制造机。那些我们费尽心力从贫困中解救出来的家庭，如果发生洪水，一夜之间又回到了起点。”他强调道。\n\n进一步而言，Raditya 强调，自然现象并不必然转变为灾害，前提是社会的承受能力得到提升，脆弱性得到抑制。只有当威胁与脆弱性相遇并导致人员伤亡、受影响的居民、社会经济损失以及基础设施破坏时，才会成为灾害。“所以，灾害的形成是人的决定。为什么？因为我们必须能够提升社会的承受能力并减少威胁与脆弱性相遇时的风险。如果发生人员伤亡、受影响的居民、社会经济损失以及基础设施破坏，才会成为灾害。但如果自然现象发生，未必会成为灾害。”Raditya 解释道。\n\n因此，Raditya 提醒，确保所有减贫和社区赋权计划具备抵御灾害风险的能力至关重要。“因此，我们需要诚实地问自己，我们的减贫和赋权计划是否具有灾害韧性？实际上，不意识到风险的建设正在储蓄着灾害。”他总结道。",
+      "tags": [
+        "印尼国家抗灾署",
+        "印尼财政部"
+      ],
+      "entities": [
+        "印尼国家抗灾署",
+        "印尼财政部"
+      ],
+      "detail_points": [
+        "印尼每年因自然灾害损失约22万亿盾，未考虑更严重灾害的影响",
+        "2026年1月至11月记录超过2620起灾害事件，平均每3小时发生一次灾害",
+        "灾害导致相关万人受灾或流离失所，超过相关万栋房屋受损",
+        "灾害加剧贫困风险，可能导致家庭重新陷入贫困"
+      ],
+      "direct_url": "https://www.cnbcindonesia.com/news/20261214181454-4-794114/kacau-ri-rugi-rp-22-triliun-per-tahun-gegara-bencana-alam",
+      "related_sources": [
+        {
+          "source_name": "CNBC Indonesia 政经",
+          "url": "https://www.cnbcindonesia.com/news/20261214181454-4-794114/kacau-ri-rugi-rp-22-triliun-per-tahun-gegara-bencana-alam"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "ba596c91afacab0c"
+      ],
+      "local_image": "images/ba596c91afacab0c.jpg"
+    },
+    {
+      "id": "cdc0dde6f8d4b116",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWFJ4UHJLZnVBSG5YSUFHMXY2LVhCTnFmenFWNmFHSHF5T0RZT0pDQnBxQTVSWFA2SVpPZlg2MFFuekVfNERXbkNBdXREdkQwSGRzWTZPZ28yQUhpOGM0ZGRzXzVYQ0p4R2w3emNoRVQxRGY3U0lKZ1NlRXoxajM5Q3poYUVlT0FfOVJPTGJrR3BMZlNOR3RVYlRER2lSS1BCT2s3V3lRdmVNV0VqVGZTejNOYTQ?oc=5",
+      "source_id": "gnews_en_politics",
+      "source_name": "Independent Observer",
+      "lang": "en",
+      "raw_title": "Prabowo Advances Trade, Tech, and Health Partnerships Across Four Strategic Meetings in Miami",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-14T13:15:14+00:00",
+      "fetched_at": "2026-12-14T14:42:19.746383+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "diplomacy",
+      "title": "普拉博沃在迈阿密四场战略会议中推进贸易、科技和健康伙伴关系",
+      "summary": "印尼总统普拉博沃在迈阿密进行四场战略会议，推进贸易、科技和健康领域的国际合作。",
+      "importance": 4,
+      "tags_json": "[\"普拉博沃·苏比安托\", \"印尼总统\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.6,
+      "policy_flag": true,
+      "entities_json": "[\"普拉博沃·苏比安托\", \"印尼总统\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "普拉博沃·苏比安托",
+        "印尼总统"
+      ],
+      "entities": [
+        "普拉博沃·苏比安托",
+        "印尼总统"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWFJ4UHJLZnVBSG5YSUFHMXY2LVhCTnFmenFWNmFHSHF5T0RZT0pDQnBxQTVSWFA2SVpPZlg2MFFuekVfNERXbkNBdXREdkQwSGRzWTZPZ28yQUhpOGM0ZGRzXzVYQ0p4R2w3emNoRVQxRGY3U0lKZ1NlRXoxajM5Q3poYUVlT0FfOVJPTGJrR3BMZlNOR3RVYlRER2lSS1BCT2s3V3lRdmVNV0VqVGZTejNOYTQ?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Independent Observer",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWFJ4UHJLZnVBSG5YSUFHMXY2LVhCTnFmenFWNmFHSHF5T0RZT0pDQnBxQTVSWFA2SVpPZlg2MFFuekVfNERXbkNBdXREdkQwSGRzWTZPZ28yQUhpOGM0ZGRzXzVYQ0p4R2w3emNoRVQxRGY3U0lKZ1NlRXoxajM5Q3poYUVlT0FfOVJPTGJrR3BMZlNOR3RVYlRER2lSS1BCT2s3V3lRdmVNV0VqVGZTejNOYTQ?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "cdc0dde6f8d4b116"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "4dbb6c98fb412e04",
+      "url": "https://www.cnbcindonesia.com/market/20261214171542-17-794104/warga-makin-kepincut-ev-kredit-kendaraan-listrik-leasing-naik-338",
+      "source_id": "cnbc_id_market",
+      "source_name": "CNBC Indonesia 市场",
+      "lang": "id",
+      "raw_title": "Warga Makin Kepincut EV, Kredit Kendaraan Listrik Leasing Naik 33,8%",
+      "raw_summary": "Pembiayaan kendaraan listrik multifinance tumbuh 33,81% yoy.",
+      "image_url": "https://awsimages.detik.net.id/visual/2026/11/05/ilustrasi-leasing-dok-magnific-1793855946011_169.jpeg?w=1200&q=90",
+      "published_at": "2026-12-14T12:05:41+00:00",
+      "fetched_at": "2026-12-14T14:42:19.746383+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "印尼电动车信贷增长33.8%",
+      "summary": "尽管政府将在相关年减少电动车税收优惠，但民众对电动车的兴趣仍在增加，导致电动车信贷增长相关至相关万亿印尼盾。",
+      "importance": 4,
+      "tags_json": "[\"OJK\", \"印尼金融服务管理局\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.6,
+      "policy_flag": true,
+      "entities_json": "[\"OJK\", \"印尼金融服务管理局\"]",
+      "first_shown_date": null,
+      "body_text": "Jakarta, CNBC Indonesia - Minat masyarakat akan kendaraan listrik ( electric vehicles /EV) kian meningkat meski pemerintah mengurangi insentif pajak pada 2027. Hal ini terlihat dari pembiayaan kendaraan listrik tumbuh 33,81% yoy menjadi Rp27,96 triliun per Oktober 2026,\n\nKepala Eksekutif Pengawas Lembaga Pembiayaan, Perusahaan Modal Ventura, LKM dan LJK Lainnya Otoritas Jasa Keuangan (OJK) Agusman mengatakan, pembiayaan kendaraan listrik oleh industri multifinance diperkirakan masih tumbuh seiring meningkatnya minat masyarakat dan bertambahnya pilihan model kendaraan.\n\n\"Di tengah perubahan skema insentif di daerah yang berpotensi memengaruhi permintaan, pembiayaan kendaraan listrik diperkirakan masih memiliki prospek yang positif,\" ungkap Agusman dalam jawaban tertulis, dikutip Senin, (14/12/2026).\n\nDiketahui, berdasarkan Permendagri Nomor 11 Tahun 2026, insentif untuk kendaraan listrik berbasis baterai (KBLBB) kini berbentuk pembebasan atau pengurangan PKB dan BBNKB yang kewenangannya berada di pemerintah daerah. Sebelumnya, pemerintah memberlakukan pembebasan pajak kendaraan listrik secara nasional.\n\nDengan ini, Agusman mengimbau perusahaan multifinance perlu tetap menerapkan prinsip kehati-hatiandan manajemen risiko yang memadai dalam penyaluran pembiayaan kendaraan listrik.\n\nPeluang pembiayaan mobil listrik oleh leasing atau perusaan pembiayaan tak bisa dipisahkan dengan proyeksi pertumbuhan adopsi kendaraan listrik domestik yang diperkirakan meningkat.\n\nDewan Ekonomi Nasional (DEN) memproyeksikan Indonesia berpotensi masuk ke dalam jajaran 15 besar pasar mobil listrik terbesar di dunia. Hal itu lantaran laju pertumbuhan adopsi kendaraan listrik domestik yang sangat pesat dan fenomenal dalam beberapa tahun terakhir.\n\nSekretaris Eksekutif DEN Septian Hario Seto mengungkapkan bukti pesatnya pertumbuhan tersebut terlihat dari realisasi volume penjualan mobil listrik nasional. Pada tahun lalu, penjualan mobil listrik di Indonesia tercatat telah menembus angka 100.000 unit, yang berhasil menempatkan tanah air ke dalam jajaran 20 besar pasar mobil listrik global.\n\n\"Kenapa? Karena pasar mobil listrik kita cukup besar. Tahun lalu kita sekitar 100-an ribu itu masuk 20 pasar mobil listrik terbesar di dunia. Tahun ini di bulan Agustus-September kalau enggak salah angkanya udah melebihi itu gitu ,\" ujar Seto dalam acara Minerba Convention & Exhibition (Convex) 2026, di Jiexpo, dikutip Rabu (4/11/2026).\n\nSeto menjelaskan bahwa laju penjualan hingga kuartal III-2026 menunjukkan tren kenaikan konsisten. Dengan realisasi yang sudah melampaui capaian tahun sebelumnya, ukuran pasar mobil listrik Indonesia diproyeksikan akan tumbuh jauh lebih masif pada 2026 ini hingga menembus peringkat 15 besar dunia.\n\n\"Jadi paling mungkin 2026 ini kita akan lebih besar gitu. Jadi saya kira kita bisa masuk mungkin sekitar top 15 dunia untuk pasar mobil listrik, di mana kalau kita lihat 2-3 tahun lalu itu angkanya sangat kecil, jadi pertumbuhannya sangat sangat fenomenal,\" paparnya.\n\nPesatnya pertumbuhan pasar dalam negeri tersebut dinilai menjadi modal krusial bagi pemerintah untuk konsisten menegakkan aturan Tingkat Komponen Dalam Negeri (TKDN). Pengetatan komponen lokal",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "雅加达， CNBC印尼 - 尽管政府在2027年减少了电动车税收优惠，民众对电动车的兴趣仍在不断上升。这从电动车融资额在2026年10月增长33.81%，达到27.96万亿印尼盾可以看出。\n\n金融服务管理局（OJK）多金融公司监管负责人、以及Ventura、LKM和LJK其他公司的执行主管Agusman表示，随着民众兴趣的增加和可选车型的增多，多金融行业的电动车融资预计仍将增长。\n\n\"在税收优惠方案发生变化的地区，电动车融资预计仍将保持积极的前景，\" Agusman在12月14日的书面答复中表示。\n\n根据2026年第11号部长条例，电动车（特别是基于电池的电动车）的税收优惠现在表现为地方当局可以免除或减少车辆购置税和车辆进口税。此前，政府在全国范围内实施了电动车免税政策。\n\nAgusman建议，多金融公司需要继续坚持谨慎管理和风险控制原则，以确保电动车融资的顺利进行。\n\n汽车租赁或融资公司的电动车融资机会与国内电动车采用率的增长预期密不可分。\n\n印尼国家经济委员会（DEN）预测印尼有可能跻身全球前15大电动车市场。这主要是由于近年来国内电动车采用率的快速增长和显著提升。\n\nDEN秘书长Septian Hario Seto 表示，国内电动车销量的增长速度令人瞩目。去年，印尼电动车销量突破10万辆，成功跻身全球前20大电动车市场。\n\n\"为什么呢？因为我们的电动车市场相当大。去年我们大约有10万辆，已经进入了全球前20大电动车市场。今年8月至9月，销量可能已经超过这个数字了，\" Seto 在2026年矿业与博览会（Convex）上表示，该活动在Jiexpo举行，消息来源于2026年11月4日。\n\nSeto 解释说，截至2026年第三季度，电动车销量的增长趋势显示出持续上升的趋势。由于销量已经超过了去年的水平，印尼电动车市场的规模预计将在2026年大幅增长，甚至可能跻身全球前15大市场。\n\n\"所以2026年我们可能会更大。我认为我们可能进入全球前15大电动车市场，而2-3年前这个数字非常小，所以增长非常非常显著，\" 他补充道。\n\n国内市场的快速增长被认为是对政府持续推行本地化零部件（TKDN）规定的重要支持。",
+      "tags": [
+        "OJK",
+        "印尼金融服务管理局"
+      ],
+      "entities": [
+        "OJK",
+        "印尼金融服务管理局"
+      ],
+      "detail_points": [
+        "印尼电动车信贷增长相关，达相关万亿盾",
+        "尽管税收优惠减少，电动车信贷仍增长，预计未来仍将保持积极前景",
+        "电动车税收优惠现由地方政府决定，之前为全国统一免税",
+        "电动车市场潜力大，预计印尼将进入全球前15大电动车市场"
+      ],
+      "direct_url": "https://www.cnbcindonesia.com/market/20261214171542-17-794104/warga-makin-kepincut-ev-kredit-kendaraan-listrik-leasing-naik-338",
+      "related_sources": [
+        {
+          "source_name": "CNBC Indonesia 市场",
+          "url": "https://www.cnbcindonesia.com/market/20261214171542-17-794104/warga-makin-kepincut-ev-kredit-kendaraan-listrik-leasing-naik-338"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "4dbb6c98fb412e04"
+      ],
+      "local_image": "images/4dbb6c98fb412e04.jpg"
+    },
+    {
+      "id": "6031635c17296db7",
+      "url": "https://www.cnbcindonesia.com/market/20261214105556-17-793892/ada-danantara-pemerintah-masih-harus-beri-jaminan-bumn-ini-alasannya",
+      "source_id": "cnbc_id_market",
+      "source_name": "CNBC Indonesia 市场",
+      "lang": "id",
+      "raw_title": "Ada Danantara Pemerintah Masih Harus Beri Jaminan BUMN, Ini Alasannya",
+      "raw_summary": "Kementerian Keuangan menyatakan Bank Dunia dan ADB belum menerima penjaminan dari BPI Danantara untuk BUMN.",
+      "image_url": "https://awsimages.detik.net.id/visual/2026/10/31/gedung-danantara-indonesia-dok-istimewa-1793421159678_169.jpeg?w=1200&q=90",
+      "published_at": "2026-12-14T11:50:00+00:00",
+      "fetched_at": "2026-12-14T14:42:19.746383+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "印尼财政部：国际金融机构仍需政府担保支持国企",
+      "summary": "印尼财政部表示，国际金融机构如世界银行和亚洲开发银行仍需政府直接担保才能接受Danantara主权基金对国企的担保。",
+      "importance": 4,
+      "tags_json": "[\"Danantara\", \"印尼财政部\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"Danantara\", \"印尼财政部\", \"世界银行\"]",
+      "first_shown_date": null,
+      "body_text": "Seminyak, CNBC Indonesia - Kementerian Keuangan mengungkapkan lembaga keuangan internasional seperti Bank Dunia (World Bank) dan Asian Development Bank (ADB) belum dapat menerima penjaminan dari Badan Pengelola Investasi (BPI) Danantara bagi BUMN. Lembaga multilateral tersebut hingga kini masih mensyaratkan penjaminan langsung dari pemerintah.\n\nDirektur Pengelolaan Risiko Keuangan Negara Direktorat Jenderal Pengelolaan Pembiayaan dan Risiko (DJPPR) Kementerian Keuangan Tony Prianto menjelaskan, secara hukum Undang-Undang Danantara memang telah memberikan landasan bagi BPI Danantara untuk memberikan penjaminan kepada holding maupun entitas BUMN di bawahnya. Namun, penerimaan pasar dan pemberi pinjaman menjadi persoalan tersendiri.\n\n\"Danantara bisa memberikan jaminan? Bisa, ke holding -nya. Tetapi apakah itu sudah bisa diterima market ? Untuk saat ini kalau kita diskusi di World Bank, ADB memang belum bisa menerima penjaminan dari Danantara kepada BUMN. Jadi tetap masih meminta untuk penjaminan pemerintah yang diberikan,\" ujar Tony dalam Diskusi Pengelolaan Risiko Fiskal dan Pembiayaan Infrastruktur di Bali, Jumat (11/12/2026).\n\nMenurut Tony, pemberi pinjaman multilateral dan bilateral tetap meminta jaminan yang diterbitkan Kementerian Keuangan agar fasilitas pembiayaan memperoleh bunga setara negara.\n\nMelalui penjaminan pemerintah, proyek atau BUMN penerima penugasan mendapatkan nilai tambah berupa credit enhancement , sehingga biaya pinjaman yang semula berbasis bunga korporat bisa setara bunga pemerintah Indonesia.\n\nManfaat serupa ditegaskan Deputi Direktur PT Penjaminan Infrastruktur Indonesia (Persero) Muhammad Ridho. Ia menyatakan penjaminan pemerintah ( sovereign guarantee ) mampu mendongkrak peringkat kredit BUMN hingga setara AAA (id).\n\n\"Kalau diberikan penjaminan oleh pemerintah itu bisa setara AAA (id) untuk Indonesia. Misalnya ada BUMN peringkatnya single A , ketika diberikan penjaminan dia jadi triple A , maka akan ada kenaikan rating sehingga cost of fund yang didapatkan bisa lebih murah,\" kata Ridho.\n\nSelain menekan cost of fund , penjaminan pemerintah juga memperpanjang tenor pembiayaan proyek infrastruktur, seperti hingga 25 tahun untuk proyek KPBU air minum dan ketenagalistrikan.\n\nTenor tersebut jauh lebih panjang dibandingkan pembiayaan perbankan umum yang berkisar 10 hingga 15 tahun. Aturan Otoritas Jasa Keuangan (OJK) juga memungkinkan pengecualian batas maksimum pemberian kredit bagi BUMN yang memperoleh penjaminan pemerintah.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "巴厘岛， CNBC 印度尼西亚 - 印度尼西亚财政部表示，世界银行（World Bank）和亚洲开发银行（ADB）等国际金融机构尚未接受印尼新设主权财富与国企投资管理基金 Danantara 管理的印尼新设主权财富基金（BPI Danantara）提供的担保支持印尼国企（BUMN）。这些多边机构至今仍要求直接来自政府的担保支持。\n\n财政部金融风险管理司司长托尼·普里安托解释说，根据《印尼新设主权财富基金法》，BPI Danantara 本可以为控股公司及其下属的国企提供担保。然而，市场接受度和贷款方的问题仍然是一个独立的问题。“Danantara 可以提供担保？可以，对控股公司来说可以。但市场是否接受？目前在与世界银行和亚洲开发银行的讨论中，他们仍然无法接受 Danantara 对国企的担保。因此，他们仍然要求政府直接提供的担保支持，”托尼在巴厘岛举行的财政风险管理与基础设施融资讨论会上说道（2026年12月11日）。\n\n托尼表示，多边和双边贷款方仍然要求由财政部发行的担保，以使融资设施获得与国家利率相当的利息。\n\n通过政府担保，接受任务的项目或国企可以获得信用增强的好处，从而使原本基于企业利率的贷款成本能够与印尼政府的利率相当。\n\n印尼基础设施担保公司（PT Penjaminan Infrastruktur Indonesia，Persero）副董事穆罕默德·里多也强调了政府担保的好处。他表示，政府担保能够提升国企的信用评级至相当于 AAA（印尼标准）。\n\n“如果由政府提供担保，这相当于为印尼提供了AAA级的担保。例如，如果一家国企的信用评级为单A级，当其获得政府担保后，信用评级将提升至三A级，从而提高信用评级，使得融资成本降低。”里德ho说道。\n\n除了降低融资成本外，政府担保还能延长基础设施项目的融资期限，例如，对于供水和电力的KPBU项目，融资期限可延长至25年。”\n\n该期限远长于普通银行融资的10至15年期限。金融服务管理局（OJK）的规则还允许对获得政府担保的国企的信贷上限进行例外处理。”",
+      "tags": [
+        "Danantara",
+        "印尼财政部"
+      ],
+      "entities": [
+        "Danantara",
+        "印尼财政部",
+        "世界银行"
+      ],
+      "detail_points": [
+        "国际金融机构仍需政府担保支持印尼国企融资",
+        "印尼财政部表示，世界银行和亚洲开发银行仍要求政府直接担保",
+        "政府担保可提升国企信用评级至AAA级，降低融资成本",
+        "政府担保还能延长基础设施项目融资期限，如可达25年"
+      ],
+      "direct_url": "https://www.cnbcindonesia.com/market/20261214105556-17-793892/ada-danantara-pemerintah-masih-harus-beri-jaminan-bumn-ini-alasannya",
+      "related_sources": [
+        {
+          "source_name": "CNBC Indonesia 市场",
+          "url": "https://www.cnbcindonesia.com/market/20261214105556-17-793892/ada-danantara-pemerintah-masih-harus-beri-jaminan-bumn-ini-alasannya"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "6031635c17296db7"
+      ],
+      "local_image": "images/6031635c17296db7.jpg"
+    },
+    {
+      "id": "f22fb0a351611482",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORFplcm5JSDl6cmZjeFgxUVpxTW52WnM0Y2h5RTUyQ0UtQUtxRVdxY182T0ExaGlPYlZORjVja3ZaZnV2THNmRjRTT3plcUU5X1lEbHR4Ti1ieVhDNEhJVkp6THN1UWY3RVhjYXZQQ0hqbmw3OTQ4TEpNNGl4MmlFSGdVZWpVS18tczRXTjMyeXJxeGRqOHBMWHVsSVYxTGxITEVVc1BuUEJmTGVmUk15dm1GRXMwMXFPZU8weUVqcw?oc=5",
+      "source_id": "gnews_en_policy",
+      "source_name": "Indonesia Business Post",
+      "lang": "en",
+      "raw_title": "Prabowo offers Pandu Sjahrir US ambassador or special envoy role",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-14T11:32:01+00:00",
+      "fetched_at": "2026-12-14T14:42:19.746383+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "politics",
+      "title": "普拉博沃提议潘杜·沙尔里担任美国大使或特别代表",
+      "summary": "印尼总统普拉博沃提议让潘杜·沙尔里担任美国大使或特别代表，以加强两国关系。",
+      "importance": 4,
+      "tags_json": "[\"普拉博沃\", \"潘杜·沙尔里\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.7,
+      "policy_flag": true,
+      "entities_json": "[\"普拉博沃\", \"潘杜·沙尔里\", \"美国\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "普拉博沃",
+        "潘杜·沙尔里"
+      ],
+      "entities": [
+        "普拉博沃",
+        "潘杜·沙尔里",
+        "美国"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORFplcm5JSDl6cmZjeFgxUVpxTW52WnM0Y2h5RTUyQ0UtQUtxRVdxY182T0ExaGlPYlZORjVja3ZaZnV2THNmRjRTT3plcUU5X1lEbHR4Ti1ieVhDNEhJVkp6THN1UWY3RVhjYXZQQ0hqbmw3OTQ4TEpNNGl4MmlFSGdVZWpVS18tczRXTjMyeXJxeGRqOHBMWHVsSVYxTGxITEVVc1BuUEJmTGVmUk15dm1GRXMwMXFPZU8weUVqcw?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Indonesia Business Post",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORFplcm5JSDl6cmZjeFgxUVpxTW52WnM0Y2h5RTUyQ0UtQUtxRVdxY182T0ExaGlPYlZORjVja3ZaZnV2THNmRjRTT3plcUU5X1lEbHR4Ti1ieVhDNEhJVkp6THN1UWY3RVhjYXZQQ0hqbmw3OTQ4TEpNNGl4MmlFSGdVZWpVS18tczRXTjMyeXJxeGRqOHBMWHVsSVYxTGxITEVVc1BuUEJmTGVmUk15dm1GRXMwMXFPZU8weUVqcw?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "f22fb0a351611482"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "8d15436af1958f21",
+      "url": "https://www.cnbcindonesia.com/market/20261214144016-17-794024/angka-phk-naik-risiko-gagal-bayar-bnpl-menghantui",
+      "source_id": "cnbc_id_market",
+      "source_name": "CNBC Indonesia 市场",
+      "lang": "id",
+      "raw_title": "Angka PHK Naik, Risiko Gagal Bayar BNPL Menghantui",
+      "raw_summary": "Kemnaker mencatat 80.801 PHK di 2026, berisiko menekan industri BNPL.",
+      "image_url": "https://awsimages.detik.net.id/visual/2022/07/21/ilustrasi-buy-now-pay-later_169.png?w=1200&q=90",
+      "published_at": "2026-12-14T09:45:16+00:00",
+      "fetched_at": "2026-12-14T14:42:19.746383+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "society",
+      "title": "印尼失业率上升，BNPL行业面临风险",
+      "summary": "印尼失业率上升，BNPL行业面临风险，具体细节与最新进展请查阅原文报道。",
+      "importance": 4,
+      "tags_json": "[\"印尼\", \"失业率\"]",
+      "shock_level": "medium",
+      "sentiment": "negative",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"印尼\", \"失业率\", \"BNPL\"]",
+      "first_shown_date": null,
+      "body_text": "Jakarta, CNBC Indonesia - Kementerian Ketenagakerjaan (Kemnaker) menyebutkan terdapat 80.801 tenaga kerja yang melaporkan terkena pemutusan hubungan kerja (PHK) selama periode Januari hingga November 2026. Hal ini diprediksi dapat menekan industri buy now pay later (BNPL) atau yang lebih akrab disebut paylater.\n\nDikutip dari satudata.kemnaker.go.id , angka PHK tersebut terdapat pada sistem Jaminan Kehilangan Pekerjaan (JKP). Wilayah yang paling banyak terkena PHK menurut provinsi domisili tenaga kerjanya adalah Jawa Barat, yaitu sekitar 20,75%.\n\nAngka itu meningkat dibandingkan dengan periode Januari hingga Oktober 2026 yang sebesar 72.336 tenaga kerja.\n\nAgusman, Kepala Eksekutif Pengawasan Lembaga Pembiayaan, Perusahaan Modal Ventura, Lembaga Keuangan Mikro, dan Lembaga Jasa Keuangan Lainnya OJK, menyatakan pelemahan kondisi ketenagakerjaan, termasuk PHK, berisiko menurunkan kemampuan bayar sebagian debitur.\n\nDengan demikian, hal itu dapat memengaruhi kualitas pembiayaan paylater. \"Kualitas pembiayaan BNPL terus dipantau, dan perusahaan trus didorong untuk memperkuat analisis kemampuan bayar serta melakukan penagihan sesuai prinsip pelindungan konsumen,\" ujarnya dalam jawaban tertulis, Minggu (13/12/2026).\n\nSelain itu, perusahaan pembiayaan juga perlu memantau profil risiko dan menyesuaikan limit debitur. Agusman menyebut, restrukturisasi dapat menjadi salah satu upaya bagi debitur yang mengalami penurunan kemampuan bayar. Namun, restrukturisasi juga harus tetap memperhatikan prinsip kehati-hatian.\n\nTerkait dengan penyaluran kredit BNPL, OJK melaporkan per Oktober 2026 baki debet kredit paylater perbankan yang dilaporkan dalam SLIK senilai Rp32,13 triliun. Angka ini tumbuh 24,92% YoY. Jumlah rekening peminjam paylater di perbankan sebanyak 35,5 juta.\n\nSementara, pembiayaan paylater dari perusahaan pembiayaan tumbuh 25,70% pada periode yang sama menjadi Rp13,64 triliun dengan non-performing financing (NPF) gross sebesar 3,23%.\n\nTerkait dengan proyeksi tahun depan, Agusman mengatakan pembiayaan BNPL oleh perusahaan pembiayaan diperkirakan masih tumbuh pada 2027. \"Peluang yang dapat dioptimalkan antara lain kerja sama dengan ekosistem digital dan pemanfaatan alternative credit scoring ,\" jelas Agusman.\n\nAdapun tantangan seperti risiko over-indebtedness dapat dimitigasi melalui penerapan manajemen risiko dan prinsip pelindungan konsumen yang baik, sehingga pembiayaan BNPL dapat tumbuh sehat dan berkelanjutan.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "雅加达，CNBC印尼 - 印尼劳动与社会保障部表示，在2026年1月至11月期间，有80,801名劳动力报告了被解雇的情况。这预计将对现在被称为paylater的BNPL（Buy Now Pay Later）行业构成风险。\n\n根据kemnaker.go.id的数据，这些解雇记录在失业保障系统（JKP）中。根据劳动力的居住地，解雇人数最多的省份是西爪哇省，占约20.75%。\n\n这一数字比2026年1月至10月期间的72,336名劳动力有所增加。\n\n印尼金融服务管理局（OJK）监督部门负责人Agusman表示，劳动力市场的疲软，包括解雇，可能会降低部分债务人的支付能力。\n\n因此，这可能会影响BNPL贷款的质量。他在书面回答中表示：“BNPL贷款的质量持续受到监控，公司被敦促加强支付能力分析，并根据消费者保护原则进行催收。”\n\n此外，贷款公司还需要监控风险概况并调整债务人的信用额度。Agusman指出，债务人支付能力下降的情况下，重组可能是其中一种应对措施。然而，重组也必须继续遵循谨慎原则。\n\n关于BNPL信贷的发放，金融服务管理局（OJK）报告称，截至2026年10月，银行在SLIK中报告的分期付款贷款余额为3.213万亿印尼盾，同比增长24.92%。银行分期付款贷款账户数量为3550万。\n\n与此同时，来自融资公司的分期付款融资在同期增长了25.70%，达到1.364万亿印尼盾，不良融资总额（NPF）为3.23%。\n\n关于明年的预测，Agusman表示，融资公司的BNPL融资预计仍将在2027年增长。“可以优化的机遇包括与数字生态系统合作以及利用替代信用评分。”Agusman解释道。\n\n而诸如过度负债的风险可以通过实施风险管理措施和良好的消费者保护原则来缓解，从而使BNPL融资能够健康和可持续地增长。",
+      "tags": [
+        "印尼",
+        "失业率"
+      ],
+      "entities": [
+        "印尼",
+        "失业率",
+        "BNPL"
+      ],
+      "detail_points": [
+        "印尼失业率上升，相关年相关月至相关月有相关,相关人被解雇，其中Jawa Barat占比相关；",
+        "BNPL行业面临风险，PHK增加可能影响债务人的还款能力；",
+        "OJK建议加强债务人还款能力分析，调整风险敞口并考虑债务重组；",
+        "截至相关年相关月，BNPL信贷余额为相关万亿印尼盾，同比增长相关，非信贷损失率为相关。"
+      ],
+      "direct_url": "https://www.cnbcindonesia.com/market/20261214144016-17-794024/angka-phk-naik-risiko-gagal-bayar-bnpl-menghantui",
+      "related_sources": [
+        {
+          "source_name": "CNBC Indonesia 市场",
+          "url": "https://www.cnbcindonesia.com/market/20261214144016-17-794024/angka-phk-naik-risiko-gagal-bayar-bnpl-menghantui"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "8d15436af1958f21"
+      ],
+      "local_image": "images/8d15436af1958f21.jpg"
+    },
+    {
+      "id": "c73e4501a165eb6d",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQN253OG41LWMwNFJUMzZBUjU5Rm4wS3hIaFd2VXVpNi1ORDhlbm1FbkU3MjhqdnUzRTJ5TFBSQjFhMTFXbFJ3bUZYSDJCeGtLcFJKeC1NVlJuZ0RqWk84RzhwejRLTmwybU42aDlYbGpmOXYwZExEbnBSWUdxQmhLNVh1cDloS3dvV0dyaUR1VEtVTGFPWHpDaWtVWE1Oby0tc2NERGsxNDJSRV9GN2pV?oc=5",
+      "source_id": "gnews_en_policy",
+      "source_name": "Indonesia Expat",
+      "lang": "en",
+      "raw_title": "Indonesian Minister of Law Confirms Continued Restrictions on Dual Citizenship",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-14T09:29:40+00:00",
+      "fetched_at": "2026-12-14T14:42:19.746383+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "politics",
+      "title": "印尼司法部长确认继续限制双重国籍",
+      "summary": "印尼司法部长确认将继续限制双重国籍政策。",
+      "importance": 4,
+      "tags_json": "[\"印尼司法部长\", \"双重国籍\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"印尼司法部长\", \"双重国籍\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "印尼司法部长",
+        "双重国籍"
+      ],
+      "entities": [
+        "印尼司法部长",
+        "双重国籍"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQN253OG41LWMwNFJUMzZBUjU5Rm4wS3hIaFd2VXVpNi1ORDhlbm1FbkU3MjhqdnUzRTJ5TFBSQjFhMTFXbFJ3bUZYSDJCeGtLcFJKeC1NVlJuZ0RqWk84RzhwejRLTmwybU42aDlYbGpmOXYwZExEbnBSWUdxQmhLNVh1cDloS3dvV0dyaUR1VEtVTGFPWHpDaWtVWE1Oby0tc2NERGsxNDJSRV9GN2pV?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Indonesia Expat",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQN253OG41LWMwNFJUMzZBUjU5Rm4wS3hIaFd2VXVpNi1ORDhlbm1FbkU3MjhqdnUzRTJ5TFBSQjFhMTFXbFJ3bUZYSDJCeGtLcFJKeC1NVlJuZ0RqWk84RzhwejRLTmwybU42aDlYbGpmOXYwZExEbnBSWUdxQmhLNVh1cDloS3dvV0dyaUR1VEtVTGFPWHpDaWtVWE1Oby0tc2NERGsxNDJSRV9GN2pV?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "c73e4501a165eb6d"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "d1890bdf0f3dd35c",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM3IzYWtqZnNZMlpsQms3ejJNRlhWM2txTkNYTnBqdVU4NnYxcFo3WVRtSnM0VUdJM0t3eXFfUi1hQ1g3Y1IyQlR2eEp4Z090Y1JtcWx4R1FMam5WVHN2bGwteV9BblpEX24telAxUUROMTdTNUthQzlNLXlhcVc0eDFCVFd1MWMtUTJMdjRpN0RTUUN2RVZSak1jUjY5UjRGSjA0dGZPQTJOZ3J60gGsAUFVX3lxTE4zcjNha2pmc1kyWmxCazd6Mk1GWFYza3FOQ1hOcGp1VTg2djFwWjdZVG1KczRVR0kzS3d5cV9SLWFDWDdjUjJCVHZ4SnhnT3RjUm1xbHhHUUxqblZUc3ZsbC15X0FuWkRfbi16UDFRRE4xN1M1S2FDOU0teWFxVzR4MUJUV3UxYy1RMkx2NGk3RFNRQ3ZFVlJqTWNSNjlSNEZKMDR0Zk9BMk5ncno?oc=5",
+      "source_id": "gnews_en_policy",
+      "source_name": "Antara News EN",
+      "lang": "en",
+      "raw_title": "Indonesia prepares legal sanctions for firms missing waste targets",
+      "raw_summary": "",
+      "image_url": "https://www.bing.com/th?id=ONUT.Us4zysgiIkIP9FriitoLyQ&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-14T08:28:53+00:00",
+      "fetched_at": "2026-12-14T14:42:19.746383+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "ecology",
+      "title": "印尼准备对未达标废弃物目标的企业实施法律制裁",
+      "summary": "印尼将对未能达到废弃物目标的企业实施法律制裁，以加强环境保护。",
+      "importance": 4,
+      "tags_json": "[\"Indonesia\", \"firms\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.5,
+      "policy_flag": true,
+      "entities_json": "[\"Indonesia\", \"firms\", \"waste targets\"]",
+      "first_shown_date": null,
+      "body_text": "Jakarta (ANTARA) - Indonesia's Environment Ministry is preparing legal sanctions for manufacturers that fail to meet waste reduction mandates under a new ministerial regulation undergoing final harmonization, Environment Minister Jumhur Hidayat said Monday.\n\n\"We are preparing a new ministerial regulation regarding waste reduction as the responsibility of producers, along with legal consequences,\" Hidayat told reporters in Jakarta.\n\nThe ministry expects to finalize inter-ministerial harmonization — aimed at aligning cross-agency perspectives and ensuring robust enforcement — by year-end or early 2027.\n\nHidayat said tougher rules are needed due to dismal corporate compliance. Out of 842 producers that received government guidance to draft waste reduction road maps, only 386 registered on the official tracking platform.\n\nBy 2025, just 79 submitted implementation reports, and only 26 actively carried out and reported reduction measures.\n\nStricter oversight is required to prevent compliant companies from being treated on par with violators and to curb hard-to-decompose packaging waste, he said.\n\nMinistry Secretary Rosa Vivien Ratnawati previously noted that extended producer responsibility rules obligate manufacturers to collect post-consumer product packaging rather than simply producing and selling goods.\n\nAlongside penalties, the government is preparing incentives for businesses that incorporate a high proportion of reusable packaging materials as part of Indonesia's broader push toward a circular economy.\n\nConsultations with industry players are also underway to support public waste-sorting initiatives.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "https://jatim.antaranews.com/berita/1130979/indonesia-prepares-legal-sanctions-for-firms-missing-waste-targets",
+      "body_zh": "雅加达（ANTARA）- 印尼环境部正在为未能达到新的废弃物减少规定的企业准备法律制裁，环境部长朱穆尔·海亚特在周一表示，该规定正在接受最终协调。\n\n\"我们正在制定一项新的部长级规定，要求生产商承担废弃物减少的责任，并规定相应的法律后果，\"海亚特在雅加达向记者透露。\n\n该部门预计将在今年年底前或2027年初完成跨部门协调，以确保各部门视角的一致性和严格的执行力度。\n\n海亚特表示，由于企业合规情况令人失望，需要更严格的规则。在842家收到政府指导以制定废弃物减少路线图的企业中，只有386家在官方跟踪平台上注册。\n\n到2025年，只有79家企业提交了实施报告，而只有26家企业积极实施并报告了减少措施。\n\n他指出，需要更严格的监督，以防止合规企业与违规企业受到同等对待，并遏制难以分解的包装废弃物。\n\n印尼秘书处部长罗莎·维薇安·拉特纳瓦蒂此前曾指出，扩展生产者责任规定要求制造商收集消费者使用后的包装产品，而不仅仅是生产和销售商品。\n\n除了处罚措施外，政府还准备为那些在产品包装中大量使用可重复使用材料的企业提供激励措施，以推动印尼向循环经济的更广泛转型。\n\n政府还与行业参与者进行咨询，以支持公众垃圾分类倡议。",
+      "tags": [
+        "Indonesia",
+        "firms"
+      ],
+      "entities": [
+        "Indonesia",
+        "firms",
+        "waste targets"
+      ],
+      "detail_points": [
+        "印尼环境部准备对未达标废弃物目标的企业实施法律制裁；",
+        "新法规预计年底或2027年初完成，842家企业中仅386家注册；",
+        "政府将对使用可重复使用包装材料的企业提供激励措施；",
+        "加强监管以防止合规企业与违规企业同等对待。"
+      ],
+      "direct_url": "https://jatim.antaranews.com/berita/1130979/indonesia-prepares-legal-sanctions-for-firms-missing-waste-targets",
+      "related_sources": [
+        {
+          "source_name": "Antara News EN",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM3IzYWtqZnNZMlpsQms3ejJNRlhWM2txTkNYTnBqdVU4NnYxcFo3WVRtSnM0VUdJM0t3eXFfUi1hQ1g3Y1IyQlR2eEp4Z090Y1JtcWx4R1FMam5WVHN2bGwteV9BblpEX24telAxUUROMTdTNUthQzlNLXlhcVc0eDFCVFd1MWMtUTJMdjRpN0RTUUN2RVZSak1jUjY5UjRGSjA0dGZPQTJOZ3J60gGsAUFVX3lxTE4zcjNha2pmc1kyWmxCazd6Mk1GWFYza3FOQ1hOcGp1VTg2djFwWjdZVG1KczRVR0kzS3d5cV9SLWFDWDdjUjJCVHZ4SnhnT3RjUm1xbHhHUUxqblZUc3ZsbC15X0FuWkRfbi16UDFRRE4xN1M1S2FDOU0teWFxVzR4MUJUV3UxYy1RMkx2NGk3RFNRQ3ZFVlJqTWNSNjlSNEZKMDR0Zk9BMk5ncno?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "d1890bdf0f3dd35c"
+      ],
+      "local_image": "images/d1890bdf0f3dd35c.jpg"
+    },
+    {
+      "id": "77d20ce8c95e0a69",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSkVTaVlOYU9ycFlNejNVajZacm1DNnJCXzlQalZXQk9JZHVpM1IyUTBJTDgzUmRKYnJLSTFvTW1RWG1TNGctcDI5a3N2dUZxZWlKaXB5bndOY1kyMjUzSlZYb05GSk5aSGg2UVZBRkVFMnNqYnJvQm5nU2Z3cW02SnM1MUdQNEVLR2lsdGJ0NkhUN2l2eFRXQlhCNUx3ejZKMlR2cHRiTzPSAagBQVVfeXFMTkpFU2lZTmFPcnBZTXozVWo2WnJtQzZyQl85UGpWV0JPSWR1aTNSMlEwSUw4M1JkSmJyS0kxb01tUVhtUzRnLXAyOWtzdnVGcWVpSmlweW53TmNZMjI1M0pWWG9ORkpOWkhoNlFWQUZFRTJzamJyb0JuZ1Nmd3FtNkpzNTFHUDRFS0dpbHRidDZIVDdpdnhUV0JYQjVMd3o2SjJUdnB0Yk8z?oc=5",
+      "source_id": "gnews_en_politics",
+      "source_name": "Antara News EN",
+      "lang": "en",
+      "raw_title": "Prabowo hails positive progress in Indonesia-US trade relations",
+      "raw_summary": "",
+      "image_url": "https://www.bing.com/th?id=ONUT.nINhkHpn0IX5qWn3hg7d6A&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-14T06:25:15+00:00",
+      "fetched_at": "2026-12-14T14:42:19.746383+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "diplomacy",
+      "title": "普拉博沃赞扬印尼与美国贸易关系取得积极进展",
+      "summary": "印尼总统普拉博沃赞扬印尼与美国的贸易关系取得积极进展。",
+      "importance": 4,
+      "tags_json": "[\"普拉博沃\", \"印尼\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.7,
+      "policy_flag": true,
+      "entities_json": "[\"普拉博沃\", \"印尼\", \"美国\"]",
+      "first_shown_date": null,
+      "body_text": "Indonesian President Prabowo Subianto lauded the positive developments in trade relations between Indonesia and the United States at the Indonesia-US CEO ...",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "https://en.antaranews.com/news/449823/prabowo-hails-positive-progress-in-indonesia-us-trade-relations",
+      "body_zh": "印尼总统普拉博沃·苏比安托在印尼-美国CEO论坛上赞扬了印尼与美国贸易关系取得的积极进展。",
+      "tags": [
+        "普拉博沃",
+        "印尼"
+      ],
+      "entities": [
+        "普拉博沃",
+        "印尼",
+        "美国"
+      ],
+      "detail_points": [
+        "印尼总统普拉博沃赞扬印尼与美国贸易关系取得积极进展；",
+        "未提供具体细节，但暗示双边贸易关系改善；",
+        "贸易关系改善可能促进两国经济合作与投资。"
+      ],
+      "direct_url": "https://en.antaranews.com/news/449823/prabowo-hails-positive-progress-in-indonesia-us-trade-relations",
+      "related_sources": [
+        {
+          "source_name": "Antara News EN",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSkVTaVlOYU9ycFlNejNVajZacm1DNnJCXzlQalZXQk9JZHVpM1IyUTBJTDgzUmRKYnJLSTFvTW1RWG1TNGctcDI5a3N2dUZxZWlKaXB5bndOY1kyMjUzSlZYb05GSk5aSGg2UVZBRkVFMnNqYnJvQm5nU2Z3cW02SnM1MUdQNEVLR2lsdGJ0NkhUN2l2eFRXQlhCNUx3ejZKMlR2cHRiTzPSAagBQVVfeXFMTkpFU2lZTmFPcnBZTXozVWo2WnJtQzZyQl85UGpWV0JPSWR1aTNSMlEwSUw4M1JkSmJyS0kxb01tUVhtUzRnLXAyOWtzdnVGcWVpSmlweW53TmNZMjI1M0pWWG9ORkpOWkhoNlFWQUZFRTJzamJyb0JuZ1Nmd3FtNkpzNTFHUDRFS0dpbHRidDZIVDdpdnhUV0JYQjVMd3o2SjJUdnB0Yk8z?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "77d20ce8c95e0a69"
+      ],
+      "local_image": "images/77d20ce8c95e0a69.jpg"
+    },
+    {
+      "id": "0a2d8c0783260c2d",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdnEtVEozVEU0ckhaMEF1emNDdVZxWFhUaFNZZzU4OEVJYXhjZGNxaW9QeVh3NkZHSEU1M3NjRG9nQ0JfWG9vVW5DLUpSVDMyeHE2VHE4VDhhN25kOS1MQWNmeHZ5dTZIT19GSWFDSGhsVGJ3eGVraV90ZGZoU2NQUzRISEJyaGNiZE1JMzNqWVFFakQ2bmc?oc=5",
+      "source_id": "gnews_en_trade",
+      "source_name": "Jakarta Globe",
+      "lang": "en",
+      "raw_title": "Indonesia Expects Double-Digit Drop in 2027 Palm Oil Export",
+      "raw_summary": "",
+      "image_url": "https://img2.beritasatu.com/cache/jakartaglobe/960x620-w/2026/12/1797204832-5627x3751.webp",
+      "published_at": "2026-12-14T05:50:00+00:00",
+      "fetched_at": "2026-12-14T14:42:19.746383+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "印尼预计2027年棕榈油出口大幅下降",
+      "summary": "印尼预计2027年棕榈油出口将出现两位数的下降。",
+      "importance": 4,
+      "tags_json": "[\"印尼\", \"棕榈油出口\"]",
+      "shock_level": "medium",
+      "sentiment": "negative",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"印尼\", \"棕榈油出口\"]",
+      "first_shown_date": null,
+      "body_text": "Jakarta. Indonesian palm oil producers are bracing for a double-digit drop in exports next year, dragged by lower output yet higher demand.\n\nThe Indonesian Palm Oil Association (Gapki) estimated the country’s export of this key commodity will fall 12.27% year-on-year (yoy) to 29.73 million tons in 2027.\n\nGapki executive director Mukti Sardjono attributed the decline to El Niño, which has been pushing up global temperatures and thus stressing plantation crops. But at home, consumption will likely keep on climbing up as Indonesia allocates more and more of its palm oil to biodiesel production.\n\n“We are expecting an export volume drop next year. … However, we are expecting the price to remain at a relatively good level at around $1,200 per ton,” Mukti said at the recent Energi & Mineral Festival 2026 in Jakarta.\n\nCrude and processed palm oil exports will likely reach around 23.81 million tons in 2027. Indonesia mainly dedicates its biodiesel to its domestic needs, leaving none for foreign markets.\n\nIndonesian diesel sold at the country’s pumps now contains a 50% palm oil blend as part of a nationwide policy known as the B50. The blend rate has continued to jump in recent years. Mukti said that the current production — while “stagnant” —was “sufficient for the biodiesel rollout”, although there is a need to pick up output.\n\nGapki pitched the idea of the government setting up a “dedicated area” for the biodiesel to avoid disruptions to supplies for export. Mukti also proposed having state-owned companies work on this dedicated production zone, while floating Indonesia’s easternmost region of Papua as a possible site.\n\nGapki estimated that the total palm oil production would shrink 3.11% yoy to 59.87 million metric tons in 2027.\n\n“If our production remains stagnant, our exports will be the victim. Because we would prioritize filling our own stomachs,” Mukti said as palm oil is a mainstay ingredient in many packaged food products.\n\nRoughly 9.60% of Indonesian non-oil exports between January and October had come from palm oil, the statistics bureau BPS reported. The full-year palm oil export totaled $22.95 billion and 20.64 million tons in volume as of end-October.\n\nChina and India are the traditional markets for Indonesian palm oil suppliers.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "https://jakartaglobe.id/business/indonesia-expects-doubledigit-drop-in-2027-palm-oil-export",
+      "body_zh": "",
+      "tags": [
+        "印尼",
+        "棕榈油出口"
+      ],
+      "entities": [
+        "印尼",
+        "棕榈油出口"
+      ],
+      "detail_points": [
+        "印尼预计2027年棕榈油出口将下降12.27%，至2973万吨，主要受El Niño影响及国内生物柴油需求增加所致。",
+        "印尼棕榈油产量预计下降3.11%，至5987万吨。",
+        "印尼政府计划通过设立专用生产区来避免生物柴油供应中断，可能选址为东加里曼丹省。",
+        "印尼柴油中50%为棕榈油混合，以满足国内需求。"
+      ],
+      "direct_url": "https://jakartaglobe.id/business/indonesia-expects-doubledigit-drop-in-2027-palm-oil-export",
+      "related_sources": [
+        {
+          "source_name": "Jakarta Globe",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdnEtVEozVEU0ckhaMEF1emNDdVZxWFhUaFNZZzU4OEVJYXhjZGNxaW9QeVh3NkZHSEU1M3NjRG9nQ0JfWG9vVW5DLUpSVDMyeHE2VHE4VDhhN25kOS1MQWNmeHZ5dTZIT19GSWFDSGhsVGJ3eGVraV90ZGZoU2NQUzRISEJyaGNiZE1JMzNqWVFFakQ2bmc?oc=5"
+        },
+        {
+          "source_name": "УкрАгроКонсалт",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRmlIVnpyOVV5QTJzanl1bmZIS1lodDdHY3NSUTJLT2RaZ3lac3pya2F2WWZPeTJReEw1N19rRFRsNGdjTWtmMlYtOENXUjh2TmQ5blhkMjRRdkpsY1BNUG5oSzc1cTJvMTZZZUUyUmRONUJDQ2dRaVhfaWxkQmVFRDdPX014Qjd3cUM1OEVmV2Y3Smc5ZnoyTEtfTC1Wd0p0LUFhR1d3cmhPcUtnaFZVVWtwNGtnQ1la?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "merged_ids": [
+        "0a2d8c0783260c2d",
+        "21d21640217f1ac4"
+      ],
+      "local_image": "images/0a2d8c0783260c2d.webp"
+    },
+    {
+      "id": "9998fd6c3975577a",
+      "url": "https://www.thejakartapost.com/business/2026/12/14/govt-open-to-fuel-price-hike-as-subsidy-bill-balloons",
+      "source_id": "bing_credit",
+      "source_name": "The Jakarta Post",
+      "lang": "en",
+      "raw_title": "Govt 'open' to fuel price hike as subsidy bill balloons",
+      "raw_summary": "The government is keeping the option to hike fuel prices on the table as higher global oil prices and a weaker rupiah have pushed subsidy spending this year far beyond the initially budgeted amount.",
+      "image_url": "https://img.jakpost.net/c/2026/10/21/2026_10_21_180847_1792558144._large.jpg",
+      "published_at": "2026-12-14T04:33:00+00:00",
+      "fetched_at": "2026-12-14T14:42:19.746383+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "政府考虑提高燃油价格以应对补贴支出增加",
+      "summary": "由于全球油价上涨和印尼盾贬值，政府可能考虑提高燃油价格以应对不断扩大的补贴支出。",
+      "importance": 4,
+      "tags_json": "[\"印尼政府\", \"财政部\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"印尼政府\", \"财政部\"]",
+      "first_shown_date": null,
+      "body_text": "Your browser is out of date, and may not be compatible with our website. A list of the most popular web browsers can be found below. Just click on the icons to get to the download page.\n\nCan't find what you're looking for?\n\nCan't find what you're looking for?\n\nhe government is keeping the option to hike fuel prices on the table as higher global oil prices and a weaker rupiah have pushed subsidy spending this year far beyond the initially budgeted amount.\n\nFinance Minister Suahasil Nazara revealed in a press conference on Monday that the subsidy bill has reached Rp 475.3 trillion (US$25.8 billion) as per November, in a spending post reserved for certain fuels, electricity, liquefied petroleum gas, fertilizer and cheap loans.\n\n“I would like to convey that, in December 2026, we will still have to disburse energy subsidies and compensation to PLN and Pertamina worth at least another Rp 100 trillion,” said Suahasil.\n\nThat would bring subsidy spending for the full year to at least Rp 575 trillion, far above the original allocation of Rp 338 trillion set out in the 2026 budget and still exceeding the Rp 500 trillion earmarked in a July revision of the budget.\n\nSince early on in the Iran war, which began with United States-Israeli missile strikes in February and has severely constrained global oil supplies, driving up prices, the government has stuck to its commitment not to increase fixed gasoline and diesel prices for consumers, maintaining that the budget could absorb the shock even if global oil prices ended up averaging $100 per barrel this year.\n\nThe initial budget plan assumed that the Indonesia Crude Price (ICP), the government’s oil price benchmark tracking global prices, would average $70 per barrel this year. The figure was revised to $83 per barrel in July to account for the fallout from the Middle East conflict, but that is still well below the average ICP of $94.5 logged as of Nov. 30.\n\nWith exclusive interviews and in-depth coverage of the region's most pressing business issues, \"Prospects\" is the go-to source for staying ahead of the curve in Indonesia's rapidly evolving business landscape.\n\nThe government subsidizes some products sold by state-owned energy company Pertamina so they can be sold at a fixed prices below the fluctuating international market prices, whereby the budget serves as a “shock absorber”, in Suahasil’s words.\n\n© 2016 - 2026 PT. Bina Media Tenggara\n\nShare your experiences, suggestions, and any issues you've encountered on The Jakarta Post. We're here to listen.\n\nThank you for sharing your thoughts. We appreciate your feedback.\n\nQuickly share this news with your network—keep everyone informed with just a single click!\n\nCustomize your reading experience by adjusting the text size to small, medium, or large—find what’s most comfortable for you.\n\nGet the best experience—faster access, exclusive features, and a seamless way to stay updated.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "政府正在考虑提高燃油价格，以应对补贴支出增加，因为全球油价上涨和印尼卢比贬值已使今年的补贴支出远远超出年初预算。”财政部长苏哈希利·纳扎拉在周一的新闻发布会上透露，截至11月，补贴账单已达到475.3万亿印尼盾（约合258亿美元），这笔支出专门用于某些燃料、电力、液化石油气、化肥和廉价贷款。“我希望传达的是，到2026年12月，我们仍需向国家电力公司（PLN）和 Pertamina 分配至少100万亿印尼盾的能源补贴和补偿。”苏哈希利表示。\n\n这将使全年补贴支出至少达到57.5万亿印尼盾，远高于2026年预算中最初设定的33.8万亿印尼盾，并且仍然超过了7月份预算修订中预留的50万亿印尼盾。\n\n自2月份美国和以色列导弹袭击开始的伊朗战争爆发以来，这场战争严重限制了全球石油供应，推高了油价，政府一直坚持不提高固定汽油和柴油价格的承诺，认为即使今年全球油价平均达到每桶100美元，预算也能吸收冲击。\n\n最初的预算计划假设印尼原油价格（ICP），即政府跟踪的国际油价基准，今年平均为每桶70美元。7月份将这一数字修订为每桶83美元，以反映中东冲突的影响，但这一数字仍然远低于截至11月30日记录的平均ICP每桶94.5美元。\n\n凭借独家采访和对东南亚地区最紧迫商业问题的深入报道，《前景》是了解印尼快速变化的商业环境不可或缺的来源。\n\n政府补贴由国家石油公司 Pertamina 销售的一些产品，使其能够在波动的国际市场价格之下以固定价格销售，预算则充当“减震器”，正如苏哈西利所说。",
+      "tags": [
+        "印尼政府",
+        "财政部"
+      ],
+      "entities": [
+        "印尼政府",
+        "财政部"
+      ],
+      "detail_points": [
+        "印尼政府考虑提高燃油价格，因全球油价上涨和印尼盾贬值导致补贴支出超出预算。",
+        "2026年补贴支出预计至少为575万亿印尼盾，远超原定的338万亿印尼盾。",
+        "政府承诺不提高固定汽油和柴油价格，即使全球油价达到100美元/桶。",
+        "政府补贴包括燃料、电力、液化石油气、化肥和廉价贷款。"
+      ],
+      "direct_url": "https://www.thejakartapost.com/business/2026/12/14/govt-open-to-fuel-price-hike-as-subsidy-bill-balloons",
+      "related_sources": [
+        {
+          "source_name": "The Jakarta Post",
+          "url": "https://www.thejakartapost.com/business/2026/12/14/govt-open-to-fuel-price-hike-as-subsidy-bill-balloons"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "9998fd6c3975577a"
+      ],
+      "local_image": "images/9998fd6c3975577a.jpg"
+    },
+    {
+      "id": "1f5e08f8215e542e",
+      "url": "https://jakartaglobe.id/business/indonesia-us-seal-34-billion-business-deals-ahead-of-g20-talks",
+      "source_id": "bing_official",
+      "source_name": "Jakarta Globe",
+      "lang": "en",
+      "raw_title": "Indonesia, US Seal $3.4 Billion Business Deals Ahead of G20 Talks",
+      "raw_summary": "Danantara Investment Management revealed a $250 million deal with HighPeak Energy, one of the companies running the US’ largest oil-producing basin. Energi Mega Persada, an oil and gas company ...",
+      "image_url": "https://www.bing.com/th?id=ONUT.BCAm2myceE8OrGK-NEV3mg&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-14T03:51:00+00:00",
+      "fetched_at": "2026-12-14T14:42:19.746383+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "印尼与美国签署34亿美元商业协议",
+      "summary": "印尼主权财富基金Danantara与美国HighPeak Energy达成2.5亿美元协议，涉及能源领域。",
+      "importance": 4,
+      "tags_json": "[\"Danantara\", \"HighPeak Energy\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.6,
+      "policy_flag": true,
+      "entities_json": "[\"Danantara\", \"HighPeak Energy\"]",
+      "first_shown_date": null,
+      "body_text": "Jakarta. Indonesia announced Monday that it had secured commercial deals worth around $3.4 billion ahead of G20 leaders’ talks in Miami.\n\nThe business executives showed off the signed memoranda of understanding (MoUs) to President Prabowo Subianto at a forum on Sunday local time, just a day before the meeting with US President Donald Trump and other G20 leaders.\n\nAccording to the presidential press bureau, many of these deals came from the sovereign fund Danantara’s subsidiaries.\n\nDanantara Investment Management revealed a $250 million deal with HighPeak Energy, one of the companies running the US’ largest oil-producing basin. Energi Mega Persada, an oil and gas company controlled by Bakrie Group, also expanded into the US market with a $200 million deal involving HighPeak Energy.\n\nDanantara Development Management Fund (DDMF) — whose stated aims focus on projects with social and economic impact — has partnered with cybersecurity firm Palo Alto Networks under a $100 million deal.\n\nDDMF and ammunition-component maker D&M Holdings also agreed on a “defense industry and manufacturing facility development”.\n\n“The value of this cooperation, however, is still to be confirmed,” the press bureau wrote in a statement.\n\nDDMF and Latitude Energy shook hands on a $2 billion deal in coal gasification and low-emission power generation.\n\nPertamina — the state-owned oil firm also overseen by Danantara — and Baker Hughes announced an $800 million deal for energy technology, equipment procurement, and services for the oil and gas industry. There is a $500,000 deal between Pertamina and Colorado School of Mines for research, technology, and human capital.\n\nUS investment inflows into Indonesia between January and September 2026 reached $3.4 billion, government data showed. This put the US as the fourth-largest foreign investor over the said nine-month period. Trade is on the rise despite Trump’s persistent tariff hikes. The full-year trade went up by around 12.9% year-on-year (yoy) to $41 billion as of October. The surplus for Jakarta reached almost $16 billion.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "雅加达。印尼周一宣布，在迈阿密举行的二十国集团领导人会议前，印尼已签署价值约34亿美元的商业协议。\n\n当地时间周日，商业高管们在论坛上向总统普拉博沃·苏比安托展示了已签署的谅解备忘录（MoU），这距离与美国总统唐纳德·特朗普及其他二十国集团领导人会面仅有一天时间。\n\n根据总统新闻局的声明，许多这些协议来自主权基金丹纳塔拉（Danantara）及其子公司的成果。\n\n丹纳塔拉投资管理公司宣布与美国最大石油生产盆地之一的HighPeak Energy达成2.5亿美元的合作协议。由巴克里集团控制的能源公司Energi Mega Persada也通过与HighPeak Energy的2亿美元协议，扩大了其在美国市场的业务。\n\n丹纳塔拉发展管理基金（DDMF），其目标是专注于具有社会和经济影响的项目，已与网络安全公司帕洛阿尔托网络（Palo Alto Networks）达成1亿美元的合作协议。\n\nDDMF还与弹药组件制造商D&M Holdings达成了“国防工业和制造设施发展”的合作协议。\n\n“此次合作的价值仍有待确认，”新闻局在一份声明中写道。\n\nDDMF和Latitude Energy在煤制气和低排放发电方面达成了20亿美元的协议。\n\n由Danantara监管的国有石油公司Pertamina与Baker Hughes宣布达成8亿美元的协议，用于能源技术、设备采购和油气行业的服务。Pertamina与科罗拉多矿业学院之间还达成了50万美元的协议，用于研究、技术和人力资源。\n\n政府数据显示，截至2026年9月，美国对印尼的投资流入达到34亿美元，使其成为该九个月期间第四大外国投资者。尽管特朗普持续提高关税，贸易额仍在增长。截至10月，全年的贸易额同比增长约12.9%，达到410亿美元。雅加达的贸易顺差接近160亿美元。",
+      "tags": [
+        "Danantara",
+        "HighPeak Energy"
+      ],
+      "entities": [
+        "Danantara",
+        "HighPeak Energy"
+      ],
+      "detail_points": [
+        "印尼与美国签署34亿美元商业协议，涵盖能源、网络安全、防务、煤炭气化等领域。",
+        "Danantara Investment Management与HighPeak Energy签署2.5亿美元协议，Energi Mega Persada与HighPeak Energy签署2亿美元协议。",
+        "DDMF与Palo Alto Networks签署1亿美元协议，与D&M Holdings签署防务和制造设施开发协议。",
+        "Pertamina与Baker Hughes签署8亿美元协议，与Colorado School of Mines签署50万美元研究协议。"
+      ],
+      "direct_url": "https://jakartaglobe.id/business/indonesia-us-seal-34-billion-business-deals-ahead-of-g20-talks",
+      "related_sources": [
+        {
+          "source_name": "Jakarta Globe",
+          "url": "https://jakartaglobe.id/business/indonesia-us-seal-34-billion-business-deals-ahead-of-g20-talks"
+        },
+        {
+          "source_name": "The Jakarta Post",
+          "url": "https://www.thejakartapost.com/business/2026/12/14/indonesia-us-seal-3-4b-energy-tech-deals-at-g20"
+        },
+        {
+          "source_name": "Business Standard",
+          "url": "https://www.business-standard.com/world-news/indonesia-us-sign-3-4-billion-mous-across-energy-defence-cybersecurity-126121401163_1.html"
+        },
+        {
+          "source_name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/economy/policy/articles/indonesia-us-sign-3-4bn-060618216.html"
+        },
+        {
+          "source_name": "联合早报",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNSmlGWTRUZ0R3MklsREFrQnFIZGI5SjlRMTJUTG5vUEFhdUIwbDd0Q2FNR1R4SXZLSnJPM0Q4enB6akM5T2lCUWllU1hVMkw4dGtOaEdMdGVaalUza1dmbW5zTjd3UVhlcG1TYzg5ODJDRWNtQWJ1STNEMURlRDBMc2xSNmRaWHdWZU5ZUDd2dnduY2VHdkVWbDRlZ0FZYkZXLTFvU1BQUGt5R19TNEF4MDA1S01IcnhLNnVtS0hnZDN3YjlJXzJ6RmRRMEV3YnVTNWVydDNYZHB0LVJwOUNyQm40dzdVT28?oc=5"
+        },
+        {
+          "source_name": "Egypt Oil & Gas",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUUQ5am90cGFfcjBHWW82dnEwQm81S0k4Qmg3ZmxSSzM3YzFsU0REaGNnb3g4T2djdk9fQk5zZW5sRHplaEY1M1NXMHpWYzFZRWNFeGY0d09CcHI5TlY2N292WWZYVDVacWF0elYyYk12SjJULS1jNlJxNkYyVW9FNEp6bW5DTV8tTEpCRVBWQ0l0V1lKRS1OSE8ySEROeXc?oc=5"
+        },
+        {
+          "source_name": "finance.biggo.com",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5GQVNuM183SjRMYVBGX0ZvT3BwYWpKY2p4aUxjS1l3bl9IQjFKLXVXc2lod2JobXZYUlpqNHNkdHl3RUFZMFh0OEFVMmR1elN6VXpnWkZ6em5XZGJQUGFrbGxKeE1nZjF5cnY3a2lQQjk0eEhqanc?oc=5"
+        }
+      ],
+      "source_count": 7,
+      "merged_ids": [
+        "1f5e08f8215e542e",
+        "f2aac488998a1bc6",
+        "1b3983d7427a291b",
+        "657cd42a97d60815",
+        "af1b185d083492cc",
+        "14b8335c6b69ac33",
+        "fd4cf9dc94095037"
+      ],
+      "local_image": "images/1f5e08f8215e542e.jpg"
+    },
     {
       "id": "27bc094e48b9875e",
       "url": "https://www.cnbcindonesia.com/news/20261214072643-4-793799/catat-daftar-lowongan-cpns-2026-buat-lulusan-sma-smk",
@@ -231,7 +1181,7 @@
       "sentiment_score": 0.3,
       "policy_flag": true,
       "entities_json": "[\"CPNS\", \"PANRB\", \"Rini Widyantini\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-14",
       "body_text": "Jakarta, CNBC Indonesia - Pemerintah resmi membuka pendaftaran seleksi Calon Pegawai Negeri Sipil (CPNS) Tahun 2026 mulai 27 November 2026 dan akan ditutup pada 21 Desember 2026.\n\nMenteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi (PANRB) Rini Widyantini mengungkapkan total kebutuhan CPNS tahun 2026 sebanyak 154.052 untuk mendukung program prioritas, sesuai pertimbangan dari Menteri Keuangan.\n\nRini menjelaskan seleksi CPNS tahun ini bertujuan untuk memaksimalkan pelayanan kepada masyarakat pada bidang kesehatan, pendidikan, pengentasan kemiskinan, hingga pencegahan kebakaran hutan, serta mendukung Program Hasil Terbaik Cepat lainnya.\n\n\"Panitia Seleksi Nasional (Panselnas) menyepakati pengadaan CPNS untuk program prioritas nasional 2026 sebanyak 154.052 formasi,\" jelas Menteri Rini saat konferensi pers terkait seleksi CASN 2026, dikutip Senin (14/12/2026).\n\nRini mengatakan formasi CPNS 2026 dibagi menjadi dua kelompok. Pertama, untuk mendukung Program Hasil Terbaik Cepat dan Program Prioritas Presiden sebanyak 118.208 formasi. Formasi itu untuk mengisi bidang kehutanan sebanyak 70.000; tenaga dosen sebesar 26.614; tenaga kesehatan sebanyak 13.362; guru dan tenaga kependidikan sebanyak 3.621; audit internal pemerintah sebanyak 2.007; pelayanan pemenuhan gizi sebesar 1.618; serta 986 formasi untuk pengawas koperasi.\n\nKedua adalah formasi pada sektor prioritas nasional lainnya sebesar 35.844. Kelompok ini terdiri atas sektor hukum, hak asasi manusia, peradilan, dan pemasyarakatan sebesar 19.016. Formasi untuk bidang statistik dan data pembangunan sebanyak 7.285.\n\nKebutuhan ASN pada bidang swasembada pangan dan ekonomi biru disediakan 4.496. Sementara pada bidang penerimaan dan pengawasan keuangan sebanyak 2.867. Bidang pembangunan generasi unggul disiapkan 1.395 formasi. Sedangkan pada bidang keamanan, siber, dan diplomasi disiapkan sebanyak 785 formasi.\n\nDari data BKN terdapat Ada 24 instansi pemerintah pusat yang membuka seleksi CPNS 2026 di Indonesia. Instansi ini terdiri dari 15 kementerian dan 9 lembaga, tanpa formasi instansi daerah.\n\nDari pantauan CNBC Indonesia, ternyata di antara 24 Instansi tersebut masih terdapat instansi yang membuka lowongan bagi pelamar lulusan SLTA dan SMK sederajat. Berikut ini daftarnya:\n\nSMK Perkebunan, SMK Pertanian, SMK Perikanan, SMK Kehutanan\n\nSMK Perkebunan, SMK Pertanian, SMK Perikanan, SMK Kehutanan\n\nKementerian Imigrasi dan Pemasyarakatan\n\nPetugas Lalu Lintas Barang Impor, Ekspor, dan Barang Kena Cukai\n\nSLTA/SMA sederajat, SMK Analis Kimia, SMK Kimia, SMK Kimia Industri\n\nSLTA sederajat, SMA IPA, SMA IPS, SMK Peternakan, dan 5 prodi lainnya\n\nS-2 Dokter Hewan, S-2 Budidaya Tanaman Perkebunan, S-2 Penyuluhan Pertanian, S-2 Pertanian Berkelanjutan, dan 37 prodi lainnya\n\nPengendali Organisme Pengganggu Tumbuhan Pemula\n\nSMA IPA, MA IPA, SMK Rekayasa Perangkat Lunak, SMK Informatika Jurusan Komputer Teknik Jaringan, dan 9 prodi lainnya\n\nSUPM Nautika Perikanan Laut, SUPM Penangkapan Ikan, SMK Teknologi Penangkapan Ikan, SUPM Nautika Kapal Penangkapan Ikan, SUPM Teknologi Penangkapan Ikan\n\nSLTA, SMU, SMK, SUPM Perikanan, dan 2 prodi lainnya\n\nSLTA, SMU, SMK, SUPM Perikanan, dan 2 prodi lainnya\n\nSUPM Bud",
       "summary_basis": "fulltext",
       "detail_zh": "",
@@ -246,7 +1196,12 @@
         "PANRB",
         "Rini Widyantini"
       ],
-      "detail_points": [],
+      "detail_points": [
+        "印尼相关年公务员招聘正式启动，计划招聘相关,相关人，主要集中在医疗、教育、扶贫等领域。",
+        "招聘分为两大类，第一类支持快速成果项目和总统优先项目，第二类支持其他优先领域。",
+        "招聘由24个中央政府机构负责，包括15个部委和9个机构。",
+        "招聘截止日期为2026年12月21日。"
+      ],
       "direct_url": "https://www.cnbcindonesia.com/news/20261214072643-4-793799/catat-daftar-lowongan-cpns-2026-buat-lulusan-sma-smk",
       "related_sources": [
         {
@@ -262,58 +1217,63 @@
       "local_image": "images/27bc094e48b9875e.jpg"
     },
     {
-      "id": "d0279e0ecd03f3b4",
-      "url": "https://www.cnbcindonesia.com/market/20261214071544-17-793795/18-pinjol-tersandung-kredit-macet-tinggi-ojk-beberkan-biang-keroknya",
-      "source_id": "cnbc_id_market",
-      "source_name": "CNBC Indonesia 市场",
-      "lang": "id",
-      "raw_title": "18 Pinjol Tersandung Kredit Macet Tinggi, OJK Beberkan Biang Keroknya",
-      "raw_summary": "OJK mencatat 18 penyelenggara pinjaman online dengan kredit macet di atas 5% hingga Oktober 2026.",
-      "image_url": "https://awsimages.detik.net.id/visual/2021/10/15/infografis-jangan-coba-coba-ini-risiko-besar-nekat-tak-bayar-pinjol-1_169.jpeg?w=1200&q=90",
-      "published_at": "2026-12-14T00:40:31+00:00",
-      "fetched_at": "2026-12-14T01:29:12.598723+00:00",
+      "id": "f4b34d65b2fd33c9",
+      "url": "https://www.msn.com/en-xl/news/other/indonesia-dangles-mystery-us-200-billion-rare-earths-find-in-pitch-to-washington/ar-AA2jvzLv",
+      "source_id": "bing_trade",
+      "source_name": "SCMP",
+      "lang": "en",
+      "raw_title": "Indonesia dangles mystery US$200 billion rare earths find in pitch to Washington",
+      "raw_summary": "Officials have withheld the location of the newly touted deposits, while a US trade pact could narrow Jakarta's room to manoeuvre Indonesian President Prabowo Subianto is expected to leverage the ...",
+      "image_url": "https://www.bing.com/th?id=ONUT.12ULyL30Zf3UC6Hr-395FA&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-14T00:32:51+00:00",
+      "fetched_at": "2026-12-14T14:42:19.746383+00:00",
       "category_hint": "economy",
       "processed": 1,
       "processed_mode": "llm",
       "is_relevant": 1,
-      "category": "economy",
-      "title": "OJK披露18家P2P贷款机构不良贷款率超5%",
-      "summary": "OJK披露18家P2P贷款机构不良贷款率超5%，具体细节与最新进展请查阅原文报道。",
+      "category": "diplomacy",
+      "title": "印尼向华盛顿展示潜在200亿美元稀土矿藏",
+      "summary": "印尼政府正在向华盛顿展示潜在的200亿美元稀土矿藏，但具体位置尚未公布。",
       "importance": 4,
-      "tags_json": "[\"OJK\", \"P2P贷款机构\"]",
+      "tags_json": "[\"印尼\", \"华盛顿\"]",
       "shock_level": "medium",
       "sentiment": "neutral",
       "sentiment_score": 0.3,
       "policy_flag": true,
-      "entities_json": "[\"OJK\", \"P2P贷款机构\", \"TWP90\"]",
+      "entities_json": "[\"印尼\", \"华盛顿\", \"稀土矿藏\"]",
       "first_shown_date": null,
-      "body_text": "Jakarta, CNBC Indonesia - Otoritas Jasa Keuangan (OJK) mencatat hingga Oktober 2026 sebanyak 18 penyelenggara pinjaman daring atau pinjaman online yang memiliki kredit macet (TWP90) di atas 5%.\n\nAgusman, Kepala Eksekutif Pengawasan Lembaga Pembiayaan, Perusahaan Modal Ventura, Lembaga Keuangan Mikro, dan Lembaga Jasa Keuangan Lainnya OJK mengatakan jumlah tersebut bertambah dibandingkan September 2026 yang sebanyak 17 penyelenggara.\n\n\"Penyelenggara tersebut diwajibkan menyusun serta melaksanakan action plan untuk memperbaiki kualitas pendanaannya,\" ujarnya dalam jawaban tertulis, Minggu (13/12/2026).\n\nSebelumnya, OJK menyebutkan tingkat kredit macet pinjaman online naik menjadi 5,93% per Oktober 2026 dari 5,36% pada September 2026. Angka ini di atas threshold atau batas aman sebesar 5%.\n\nAgusman menjelaskan peningkatan TWP90 industri pinjol tersebut antara lain dipengaruhi oleh penurunan kemampuan bayar sebagian borrower.\n\nTerkait dengan gelombang pemutusan hubungan kerja (PHK) yang mencapai 80.801 pekerja hingga November 2026, Agusman melihat hal ini berisiko memengaruhi kemampuan bayar sebagian peminjam.\n\n\"Namun dampaknya terhadap TWP90 bergantung pada kondisi keuangan masing-masing borrower,\" jelasnya.\n\nPenyelenggara pun didorong untuk proaktif demi mencegah kenaikan kredit macet, di antaranya melalui penguatan early warning system , pemantauan perubahan kemampuan bayar, dan komunikasi yang intensif dengan borrower yang mengalami kesulitan pembayaran.\n\n\"Terhadap Penyelenggara yang melanggar ketentuan, OJK mengenakan sanksi administratif secara konsisten, termasuk Pembatasan Kegiatan Usaha (PKU), sementara dari sisi Borrower, kelompok usia produktif masih mendominasi pendanaan macet,\" tutup Agusman.\n\nAdapun, hingga September 2026 terdapat total sebanyak 94 penyelenggara P2P lending di Indonesia. Outstanding pembiayaan pinjol mencapai Rp106,16 triliun atau tumbuh 14,25% YoY.\n\nJika dibandingkan dengan bulan sebelumnya, terdapat perlambatan. Per September 2026 nilai outstanding P2P lending senilai Rp106,48 triliun dengan pertumbuhan 17,02% YoY.",
+      "body_text": "Indonesian President Prabowo Subianto is expected to leverage the country's abundant rare earth reserves during G20 talks this week, even as analysts question whether Jakarta has the technical expertise and capital to cash in on its resource wealth.\n\nPrabowo touched down in Miami in the United States on Saturday and is set to join three main summit sessions: Growth and Deregulation, Energy Abundance, and Innovation.\n\nAccording to a statement from the Coordinating Ministry for Economic Affairs, those themes align with Indonesia 's priorities of accelerating investment, creating jobs, strengthening energy resilience, advancing downstream industries and developing critical minerals.\n\nHis trip follows an announcement at the New Asia Forum in Bali earlier this month that Indonesia had recently discovered new rare earth deposits worth US$200 billion, alongside copper and gold reserves within a single concession area valued at US$300 billion. Yet Prabowo did not specify the type of rare earths or the location of the discoveries in his speech.\n\n\"We have many critical and strategic minerals ... So, our potential in the future is quite significant,\" he said on December 3. This Week in Asia has reached out to the Energy Ministry for clarification.\n\nJoyce Fong Fogwill, a director at Singapore-based boutique law firm Blackstone & Gold, suggested Jakarta's decision to \"keep its cards close to its chest\" could be deliberate.\n\n\"This could be a strategic play to keep interest levels high and flush out its options at this early stage,\" she said, though she warned that the approach had a shelf life with prospective investors. \"More details will of course have to be disclosed at least in private to enable discussions to progress.\"\n\nIn October, Prabowo said in a separate speech that a report approved by the Joint Ore Reserves Committee had identified five mining concessions (IUPs) holding proven mineral reserves worth 5,400 trillion rupiah (US$300 billion) at the time. Separately, Indonesia's Geological Agency reported that the country held 118,920 metric tonnes of contained rare earth metal resources - though no proven reserves - at the end of 2025.\n\nProbo Darono Yakti, an international relations lecturer at Surabaya's Airlangga University, said revealing the latest discovery ahead of the G20 summit was \"strategically significant\".\n\n\"This can serve as the perfect carrot to dangle in front of Washington, given its determination to reduce its dependence on China for critical minerals,\" he said.\n\nStill, Probo cautioned Jakarta against overconfidence, drawing a sharp distinction between geological potential and actionable political leverage.\n\n\"Having reserves is fundamentally different from possessing the technological, industrial and financial capabilities to extract and refine the minerals,\" he said, noting that China's dominance in rare earths stemmed not merely from its raw reserves, but from its control over the downstream supply chain. \"This is not something Indonesia has or will be capable of in the near future.\"\n\nJasmine Herawan, a spokeswoman at the Government Communication Agency, said the reserves \"present an opportunity to strengthen the national economy",
       "summary_basis": "fulltext",
       "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "雅加达， CNBC印尼 - 印尼金融服务管理局（OJK）披露截至2026年10月，共有18家在线贷款机构的逾期贷款率（TWP90）超过5%。\n\nOJK贷款机构监管负责人Agusman表示，这一数字较2026年9月的17家有所增加。\n\n\"这些机构被要求制定并执行行动计划以改善其资金质量，\"他在书面回答中表示，时间为2026年12月13日。\n\n此前，OJK表示，截至2026年10月，线上贷款的逾期贷款率上升至5.93%，而9月份这一数字为5.36%。这一比率超过了5%的安全阈值。\n\nAgusman解释说，线上贷款行业的逾期贷款率上升主要是由于部分借款人的还款能力下降。\n\n关于截至2026年11月累计80,801人失业的裁员潮，Agusman认为这可能会影响部分借款人的还款能力。\n\n“不过，不良贷款率对TWP90的影响取决于每位借款人的财务状况，”他解释道。”\n\n监管机构被敦促采取主动措施以防止不良贷款率上升，其中包括加强早期预警系统、监控还款能力的变化以及与遇到支付困难的借款人的频繁沟通。”\n\n“对于违反规定的机构，金融服务管理局将始终如一地采取行政制裁，包括暂停业务活动（PKU），而在借款方方面，青壮年群体仍主导着不良贷款。”金融服务管理局负责人阿古斯曼总结道。”\n\n截至2026年9月，印尼共有94家P2P贷款机构。P2P贷款余额达到106.16万亿印尼盾，同比增长14.25%。”\n\n与上个月相比，增长有所放缓。截至2026年9月，P2P贷款余额为106.48万亿印尼盾，同比增长17.02%。”",
+      "resolved_url": "https://www.scmp.com/week-asia/politics/article/3377996/indonesia-dangles-mystery-us200-billion-rare-earths-find-pitch-washington",
+      "body_zh": "印尼总统普拉博沃·苏比安托预计将在本周的G20会谈中利用该国丰富的稀土矿藏资源，尽管分析师质疑雅加达是否有足够的技术和资本来利用其资源财富。\n\n普拉博沃于周六抵达美国迈阿密，并将参加三个主要峰会会期：经济增长与去监管、能源丰富以及创新。\n\n经济统筹部长办公室在一份声明中表示，这些主题与印尼加速投资、创造就业、增强能源韧性、推进下游产业和开发关键矿物的优先事项相一致。\n\n普拉博沃的访问紧随本月早些时候在巴厘岛新亚洲论坛上宣布的印尼最近在单一让渡区发现价值200亿美元的新稀土矿藏以及铜和金矿藏之后。然而，普拉博沃在演讲中没有具体说明发现的稀土种类或地点。\n\n12月3日，他表示：‘我们拥有许多关键和战略矿物……因此，我们未来的潜力相当显著。’亚洲本周已联系能源部以求澄清。\n\n新加坡一家精品律师事务所Blackstone & Gold的董事Joyce Fong Fogwill建议，雅加达决定‘保留其牌’可能是有意为之。\n\n“这可能是一种策略，旨在保持投资者的兴趣水平，并在早期阶段展示其所有选项，”她说，但警告称，这种方法对潜在投资者的吸引力有限。“当然，更多的细节至少需要在私下披露，以便讨论能够继续进行。”\n\n10月，普拉博沃在一次单独的演讲中表示，联合矿产储备委员会批准的报告已确定了五个采矿许可（IUP），这些许可持有当时价值5400万亿印尼盾（300亿美元）的已探明矿产储量。此外，印尼地质局报告称，截至2025年底，该国拥有118,920公吨的稀有金属资源储量，但没有探明储量。\n\n苏拉瓦蒂大学的国际关系讲师普博·达罗诺·雅克提表示，在二十国集团峰会前公布最新的发现具有“战略意义”。\n\n\"这可以作为完美的诱饵，摆在华盛顿面前，鉴于其减少对中国关键矿产依赖的决心，”他说。\n\n然而，普博警告雅加达不要过于自信，明确区分地质潜力与实际的政治影响力之间的区别。\n\n\"拥有储备与拥有提取和精炼这些矿物所需的科技、工业和金融能力是根本不同的，”他说，指出中国的稀有金属主导地位不仅源于其原始储量，还在于其对下游供应链的控制。“这并不是印尼现在或短期内能够实现的事情。”",
       "tags": [
-        "OJK",
-        "P2P贷款机构"
+        "印尼",
+        "华盛顿"
       ],
       "entities": [
-        "OJK",
-        "P2P贷款机构",
-        "TWP90"
+        "印尼",
+        "华盛顿",
+        "稀土矿藏"
       ],
-      "detail_points": [],
-      "direct_url": "https://www.cnbcindonesia.com/market/20261214071544-17-793795/18-pinjol-tersandung-kredit-macet-tinggi-ojk-beberkan-biang-keroknya",
+      "detail_points": [
+        "印尼总统普拉博沃将在G20峰会上展示其稀土矿藏，估计价值200亿美元。",
+        "印尼已发现一个包含稀土、铜和金的矿藏，总价值300亿美元。",
+        "分析师质疑印尼是否有技术能力和资金来开发这些资源。",
+        "印尼政府计划通过保持信息保密来吸引投资者的兴趣。"
+      ],
+      "direct_url": "https://www.scmp.com/week-asia/politics/article/3377996/indonesia-dangles-mystery-us200-billion-rare-earths-find-pitch-washington",
       "related_sources": [
         {
-          "source_name": "CNBC Indonesia 市场",
-          "url": "https://www.cnbcindonesia.com/market/20261214071544-17-793795/18-pinjol-tersandung-kredit-macet-tinggi-ojk-beberkan-biang-keroknya"
+          "source_name": "SCMP",
+          "url": "https://www.msn.com/en-xl/news/other/indonesia-dangles-mystery-us-200-billion-rare-earths-find-in-pitch-to-washington/ar-AA2jvzLv"
         }
       ],
       "source_count": 1,
       "merged_ids": [
-        "d0279e0ecd03f3b4"
+        "f4b34d65b2fd33c9"
       ],
-      "local_image": "images/d0279e0ecd03f3b4.jpg"
+      "local_image": "images/f4b34d65b2fd33c9.jpg"
     },
     {
       "id": "08eda1986f74ae6a",
@@ -340,10 +1300,10 @@
       "sentiment_score": 0.5,
       "policy_flag": true,
       "entities_json": "[\"普拉博沃\", \"BPKP\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-14",
       "body_text": "Jakarta, CNBC Indonesia - Presiden Prabowo Subianto ingin melakukan pemberantasan korupsi di pemerintahannya. Dia memberikan peringatan kepada birokrat melanggar akan menghadapi instansi penegakan hukum seperti Kepolisian, TNI, hingga Kejaksaan Agung.\n\nNamun Prabowo juga menyoroti peran Badan Pengawasan Keuangan dan Pembangunan (BPKP), yang juga bisa membuat para koruptor 'ngeri' ketika diaudit.\n\nHal tersebut disampaikan Prabowo saat meluncurkan program Perlindungan Sosial (Perlinsos) Digital di Gedung Aneka Bhakti, Kementerian Sosial, Jakarta, Kamis (10/12/2026).\n\n\"Saudara-saudara, kita akan menghemat uang banyak, percaya sama saya saudara-saudara ini. Tidak hanya ini, ya. Ini ya, macam-macam lagi kita hemat. Tiap kali kita menemukan harta karun, harta karun, waduh. Jadi kalau ada yang nakal-nakal, melanggar-melanggar ya enggak apa-apa. Saya punya Kapolri, saya punya Jaksa Agung, saya punya Panglima TNI,\" kata Prabowo, dikutip, Senin (14/12/2026).\n\n\"Saya punya ini siapa ini? BPKP, berdiri Ateh (Kepala BPK M. Yusuf Ateh) ini ditakuti juga nih. Kalau dia sudah audit, waduh, alamat ada yang ada yang harus ke Gedung Bundar itu,\" Tambahnya.\n\nAteh yang saat itu hadir pada acara itu, langsung memberikan hormat kepada presiden. Gedung Bundar sendiri dikenal sebagai sebutan untuk gedung yang menjadi bagian dari kompleks Kejaksaan Agung.\n\nLebih lanjut, Prabowo menegaskan bahwa kekayaan negara harus dijaga dan dikelola dengan baik. Menurutnya, kekayaan yang tidak dikelola secara benar berpotensi hilang atau dimanfaatkan oleh pihak lain.\n\n\"Kekayaan di mana pun, kekayaan milik siapa pun kalau tidak dijaga, tidak dikelola dengan baik, kekayaan itu akan direbut oleh orang lain. Ini adalah hukum manusia,\" ungkapnya.\n\nKepala negara juga menilai pemerintah yang bersih harus didukung kemampuan dan kecerdasan dalam mengelola negara. Dengan demikian, aset serta anggaran yang dimiliki pemerintah dapat dimanfaatkan secara tepat sasaran.\n\n\"Kelemahan inilah yang sedang diatasi oleh digitalisasi pemerintahan atau yang kita sebut GovTech,\" jelas Prabowo.",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"印尼总统普拉博沃警告官员不要腐败，强调警方、军队、检察官和审计署的作用\"]",
       "resolved_url": "",
       "body_zh": "雅加达， CNBC 印度尼西亚 - 印度尼西亚总统普拉博沃·苏比安托希望在其政府中打击腐败。他警告官员们，如果违反规定，将面临警察、军队和最高检察院等执法机构的制裁。\n\n然而，普拉博沃也强调了审计署（BPKP）的作用，该机构也可以让腐败分子感到恐惧。\n\n普拉博沃在2026年12月10日于社会事务部的Aneka Bhakti大楼宣布启动数字社会保护（Perlinsos）计划时发表了上述言论，该消息于2026年12月14日被引用。\n\n\"各位，我们会节省很多钱，相信我，各位。不仅如此，我们还有很多其他方面可以节省。每次我们发现宝藏，宝藏，天啊。所以如果有人胡作非为，违反规定，没关系。我有警察总长，我有最高检察院检察长，我有武装部队总司令，\" 普拉博沃说道。\n\n\"我有这些是谁？审计署的负责人，M.尤素夫·阿特赫也让人害怕。如果他进行审计，天啊，地址有问题的人必须去最高检察院大楼，\" 他补充道。\n\n当时在场的阿特赫立即向总统致敬。最高检察院大楼通常被称为最高检察院大楼的一部分。\n\n此外，普拉博沃强调，国家财富必须得到妥善保护和管理。他认为，如果财富没有得到正确的管理，可能会流失或被他人利用。”\n\n\"无论在哪里，无论谁的财富，如果得不到妥善保护和管理，这些财富就会被他人夺取。这是人类的法则，”他说道。”\n\n国家元首还认为，一个清廉的政府需要具备管理和治理国家的能力与智慧。因此，政府拥有的资产和预算可以得到精准利用。”\n\n\"正是这一弱点，通过政府数字化或我们称之为GovTech的方式正在被解决，”普拉博沃解释道。”",
       "tags": [
@@ -371,63 +1331,63 @@
       "local_image": "images/08eda1986f74ae6a.jpg"
     },
     {
-      "id": "4a56fc523eaf30e4",
-      "url": "https://www.cnbcindonesia.com/market/20261214052615-17-793776/ojk-bongkar-3-entitas-ilegal-ada-tawaran-cuan-35-dalam-15-hari",
-      "source_id": "cnbc_id_market",
-      "source_name": "CNBC Indonesia 市场",
-      "lang": "id",
-      "raw_title": "OJK Bongkar 3 Entitas Ilegal, Ada Tawaran Cuan 35% dalam 15 Hari",
-      "raw_summary": "OJK hentikan tiga entitas keuangan ilegal: KSP Naveed Artha Mulia, NR Investasi, dan Investasi by MK. Masyarakat diimbau waspada.",
-      "image_url": "https://awsimages.detik.net.id/visual/2018/09/03/a4154110-a67e-49d2-be5f-d5aa2393f2ee_169.jpeg?w=1200&q=90",
-      "published_at": "2026-12-13T23:00:15+00:00",
-      "fetched_at": "2026-12-14T01:29:12.598723+00:00",
+      "id": "f20a424dfcc5314f",
+      "url": "https://www.msn.com/en-us/news/other/indonesia-to-pay-544-billion-to-pertamina-pln-to-subsidise-fuel-electricity-in-december/ar-AA2juXQR",
+      "source_id": "bing_macro",
+      "source_name": "Reuters",
+      "lang": "en",
+      "raw_title": "Indonesia to pay $5.44 billion to Pertamina, PLN to subsidise fuel, electricity in December",
+      "raw_summary": "By Stefanno Sulaiman JAKARTA, Dec 14 (Reuters) - Indonesia's government will pay at least 100 trillion rupiah ($5.44 billion) more to state firms Pertamina and Perusahaan Listrik Negara (PLN) in ...",
+      "image_url": "https://www.bing.com/th?id=ONUT.r0Ey0UQMIEsCEFYVBsAEsg&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-13T23:31:55+00:00",
+      "fetched_at": "2026-12-14T14:42:19.746383+00:00",
       "category_hint": "economy",
       "processed": 1,
       "processed_mode": "llm",
       "is_relevant": 1,
       "category": "economy",
-      "title": "OJK取缔三家非法金融机构",
-      "summary": "OJK通过Satgas PASTI取缔了三家非法金融机构，包括Naveed Artha Mulia KSP、NR Investasi和Investasi by MK，因无照经营且可能损害公众利益。",
+      "title": "印尼将向 Pertamina 和 PLN 补贴544亿印尼盾",
+      "summary": "印尼政府将向 Pertamina 和 PLN 补贴至少100万亿印尼盾，以补贴燃料和电力。",
       "importance": 4,
-      "tags_json": "[\"OJK\", \"Satgas PASTI\"]",
+      "tags_json": "[\"印尼政府\", \"Pertamina\"]",
       "shock_level": "medium",
-      "sentiment": "negative",
-      "sentiment_score": 0.5,
+      "sentiment": "positive",
+      "sentiment_score": 0.6,
       "policy_flag": true,
-      "entities_json": "[\"OJK\", \"Satgas PASTI\", \"Naveed Artha Mulia KSP\"]",
+      "entities_json": "[\"印尼政府\", \"Pertamina\", \"PLN\"]",
       "first_shown_date": null,
-      "body_text": "Jakarta, CNBC Indonesia - Otoritas Jasa Keuangan (OJK) melalui Satuan Tugas Pemberantasan Aktivitas Keuangan Ilegal (Satgas PASTI) telah menghentikan kegiatan tiga entitas keuangan ilegal, antara lain, Koperasi Simpan Pinjam (KSP) Naveed Artha Mulia, NR Investasi dan Investasi by MK.\n\n\"Penghentian dilakukan karena ketiga entitas tersebut diduga melakukan kegiatan di sektor keuangan tanpa izin dan berpotensi merugikan masyarakat,\" ujar Sekretariat Satuan Tugas Pemberantasan Aktivitas Keuangan Ilegal Hudiyanto dalam keterangan resminya, Senin (14/12/2026).\n\nHudiyanto memaparkan, KSP Naveed Artha Mulia menawarkan berbagai fasilitas pembiayaan berbasis syariah dengan menggunakan merek Naveed Syariah. Namun, entitas tersebut tidak memiliki izin usaha, baik sebagai Koperasi Simpan Pinjam (KSP) maupun Koperasi Simpan Pinjam dan Pembiayaan Syariah (KSPPS).\n\nSelain itu, situs web yang digunakan oleh entitas tersebut juga tidak tercatat sebagai Penyelenggara Sistem Elektronik (PSE) di Kementerian Komunikasi dan Digital Republik Indonesia (Komdigi).\n\nSedangkan entitas NR Investasi menawarkan penyaluran dana pinjaman sebesar Rp100 juta kepada masyarakat dengan bunga sebesar 40% dalam jangka waktu 15 hari.\n\n\"Dari bunga tersebut, NR Investasi memperoleh keuntungan sebesar 20%, sedangkan 20% lainnya diinvestasikan oleh peminjam dana. Selanjutnya, dana tersebut digunakan untuk melakukan aktivitas trading melalui platform Exness,\" ungkapnya.\n\nSelain penawaran dana pinjaman, NR Investasi juga menawarkan skema investasi melalui penyetoran deposit dengan iming-iming imbal hasil tinggi dalam jangka waktu tertentu.\n\nSementara itu, Investasi by MK menawarkan investasi dengan mengatasnamakan modal usaha melalui skema penyetoran deposit. Masyarakat dijanjikan imbal hasil sebesar 35% dalam jangka waktu 10 sampai dengan 15 hari. Namun, hingga batas waktu yang dijanjikan, Investasi by MK tidak membayarkan imbal hasil maupun mengembalikan pokok modal kepada masyarakat.\n\nBerdasarkan hasil verifikasi dan klarifikasi, Satgas PASTI mengidentifikasi bahwa NR Investasi dan Investasi by MK menawarkan investasi melalui skema penyetoran deposit dengan iming-iming imbal hasil tinggi dalam jangka waktu singkat.\n\n\"Kedua entitas tersebut tidak memiliki izin dari OJK maupun perizinan berusaha pada sistem Kementerian Investasi dan Hilirisasi/Badan Koordinasi Penanaman Modal (Kemeninves),\" ucapnya.\n\nMenindaklanjuti hasil verifikasi dan temuan tersebut, Satgas PASTI telah menghentikan kegiatan NR Investasi dan Investasi by MK serta akan berkoordinasi dengan aparat penegak hukum untuk mendukung proses penindakan lebih lanjut sesuai dengan ketentuan yang berlaku.\n\nOJK mengumbau agar masyarakat yang merasa dirugikan atau menjadi korban dari kegiatan kedua entitas tersebut diimbau untuk segera melaporkan kejadian yang dialami kepada aparat penegak hukum setempat guna mendukung percepatan proses penanganan.\n\nSelain itu, Satgas PASTI telah menghentikan kegiatan usaha KSP Naveed Artha Mulia sampai dengan terpenuhinya persyaratan perizinan sesuai ketentuan yang berlaku.\n\nMeskipun kegiatan usahanya dihentikan, pengurus KSP Naveed Artha Mulia tetap bertanggung jawab untuk memenuhi seluruh hak dan",
+      "body_text": "JAKARTA, Dec 14 (Reuters) - Indonesia's government will pay at least 100 trillion rupiah ($5.44 billion) more to state firms Pertamina and Perusahaan Listrik Negara (PLN) in December to cover the additional costs of subsidising fuel and electricity, while an option to raise subsidised fuel prices remained on the table, officials said on Monday.\n\n• \"We need this (payment) so that Pertamina and PLN can continue to provide subsidised goods to people,\" Finance Minister Suahasil Nazara said in a press conference\n\n• The government has to compensate the two state firms for selling fuel and electricity to consumers below market prices\n\n• Indonesia has previously estimated that this year's energy subsidies could surpass 800 trillion rupiah\n\n• The government has spent 388.8 trillion rupiah on energy subsidies and compensation from January to November, higher than the initial full-year budget allocation of 381.3 trillion rupiah, another finance ministry official said\n\n• Reuters reported that Indonesia is considering raising subsidised fuel prices next year for the first time in five years amid the huge energy subsidy allocation\n\n• When asked at the same press conference about the plan to raise subsidised fuel prices, Deputy Finance Minister Luky Alfirman said the government \"will remain agile and flexible,\" and that the option remained open\n\n• \"We will provide things such as social protection assistance, and so on. It will always come as one package (if there is a hike),\" Luky said\n\n(Reporting by Stefanno Sulaiman, Writing by Ananda Teresia; Editing by David Stanway)",
       "summary_basis": "fulltext",
       "detail_zh": "",
       "resolved_url": "",
-      "body_zh": "雅加达，CNBC印尼 - 印尼金融服务管理局（OJK）通过打击非法金融活动特别工作组（Satgas PASTI）已停止三家非法金融机构的运营，包括Naveed Artha Mulia储蓄合作社、NR投资和MK投资等实体。\n\n停止运营的原因是这些实体涉嫌未经许可从事金融服务活动，可能对公众造成损失，”特别工作组秘书处Hudiyanto在周一（2026年12月14日）的声明中表示。\n\nHudiyanto解释说，Naveed Artha Mulia储蓄合作社提供基于伊斯兰教法的各种融资服务，并使用Naveed Syariah品牌。然而，该实体既没有储蓄合作社的营业执照，也没有储蓄和融资合作社的营业执照（KSPPS）。\n\n此外，该实体使用的网站也没有在印尼通讯与数字部（Komedigi）注册为电子系统运营商（PSE）。\n\n而NR投资则向公众提供高达100万印尼盾的贷款，年利率为40%，贷款期限为15天。\n\nHudiyanto表示，从这笔利息中，NR投资获得了20%的利润，其余20%则由借款人投资。随后，这些资金被用于通过Exness平台进行交易。\n\n除了提供贷款资金外，NR Investasi还通过存款提供投资方案，并承诺在一定时间内获得高额回报。””，“与此同时，Investasi by MK通过存款提供投资方案，名义上是投资于企业的资金。社区被告知在10到15天的时间内可以获得35%的回报。然而，直到承诺的时间结束，Investasi by MK也没有支付任何回报，也没有归还本金。””，“根据验证和澄清结果，PASTI工作组确定NR Investasi和Investasi by MK通过短期高回报的存款方案提供投资。””，““这两个实体没有获得金融服务管理局OJK的许可，也没有获得投资协调和矿产下游化部（Kemeninves）的业务许可。””，“根据验证结果和发现，PASTI工作组已暂停NR Investasi和Investasi by MK的活动，并将与执法机构协调，以支持进一步的法律程序。””，“金融服务管理局敦促受到这两个实体活动损害或成为受害者的人立即向当地执法机构报告，以支持加快处理过程。”",
+      "body_zh": "雅加达，12月14日（路透社）——印尼政府将在12月向 Pertamina 和国家电力公司（PLN）额外支付至少100万亿印尼盾（54.4亿美元），以弥补燃料和电力补贴增加的成本，同时官员们表示，提高补贴燃料价格的选项仍然摆在桌面上。\n\n• “我们需要这笔款项，以便 Pertamina 和 PLN 能够继续向民众提供补贴商品，”财政部长苏哈希利·纳扎拉在新闻发布会上表示。\n\n• 政府必须补偿这两家国有企业，因为它们以低于市场价格的价格向消费者销售燃料和电力。\n\n• 印尼此前估计，今年的能源补贴可能超过800万亿印尼盾。\n\n• 另一位财政部长官员表示，截至11月，政府在能源补贴和补偿方面的支出已达388.8万亿印尼盾，高于年初预算分配的381.3万亿印尼盾。\n\n• 路透社报道，印尼正在考虑在能源补贴分配巨大的情况下，自五年来首次提高补贴燃料价格。\n\n• 在同一场新闻发布会上，被问及提高补贴燃料价格的计划时，财政部副部长卢基·阿尔费尔曼表示，政府“将保持灵活和敏捷”，并且仍有此选项可供选择\n\n• “我们将提供诸如社会保护援助等措施，如果价格上涨，这些措施将总是作为一个整体包提供”，卢基说\n\n(报道：斯蒂凡诺·苏莱曼，撰稿：安达纳·特丽莎；编辑：大卫·斯坦威)",
       "tags": [
-        "OJK",
-        "Satgas PASTI"
+        "印尼政府",
+        "Pertamina"
       ],
       "entities": [
-        "OJK",
-        "Satgas PASTI",
-        "Naveed Artha Mulia KSP"
+        "印尼政府",
+        "Pertamina",
+        "PLN"
       ],
       "detail_points": [
-        "OJK取缔三家非法金融机构，包括KSP Naveed Artha Mulia、NR Investasi和Investasi by MK，因其未获许可且可能损害公众利益。",
-        "NR Investasi提供100万印尼盾贷款，年利率高达40%，从中获利20%，其余20%由借款人投资，用于交易平台Exness。",
-        "Investasi by MK承诺10-15天内35%的回报，但未支付任何收益或归还本金。",
-        "OJK强调通过教育和指导促进早期自愿合规，旨在提高未来世代的财务透明度。"
+        "印尼政府将向 Pertamina 和 PLN 补贴至少100万亿印尼盾，以覆盖燃料和电力补贴的额外成本。",
+        "政府需补偿这两家国有企业因以低于市场价格销售燃料和电力而产生的损失。",
+        "今年能源补贴可能超过800万亿印尼盾，前11个月已支出388.8万亿印尼盾。",
+        "政府考虑明年首次提高燃料补贴价格，但表示将保持灵活性。"
       ],
-      "direct_url": "https://www.cnbcindonesia.com/market/20261214052615-17-793776/ojk-bongkar-3-entitas-ilegal-ada-tawaran-cuan-35-dalam-15-hari",
+      "direct_url": "https://www.msn.com/en-us/news/other/indonesia-to-pay-544-billion-to-pertamina-pln-to-subsidise-fuel-electricity-in-december/ar-AA2juXQR",
       "related_sources": [
         {
-          "source_name": "CNBC Indonesia 市场",
-          "url": "https://www.cnbcindonesia.com/market/20261214052615-17-793776/ojk-bongkar-3-entitas-ilegal-ada-tawaran-cuan-35-dalam-15-hari"
+          "source_name": "Reuters",
+          "url": "https://www.msn.com/en-us/news/other/indonesia-to-pay-544-billion-to-pertamina-pln-to-subsidise-fuel-electricity-in-december/ar-AA2juXQR"
         }
       ],
       "source_count": 1,
       "merged_ids": [
-        "4a56fc523eaf30e4"
+        "f20a424dfcc5314f"
       ],
-      "local_image": "images/4a56fc523eaf30e4.jpg"
+      "local_image": "images/f20a424dfcc5314f.jpg"
     },
     {
       "id": "506a42ec437b91f7",
@@ -454,7 +1414,7 @@
       "sentiment_score": 0.3,
       "policy_flag": true,
       "entities_json": "[\"印尼\", \"能源碳交易法规第13/2026号\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-14",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -483,58 +1443,132 @@
       "local_image": ""
     },
     {
-      "id": "315bb340e4b22f64",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5oSURnY3pnU3ZYTjlUblp5VGE0dzVEaFNRZjZtbkdjUFVadEVybDRHV1pBbjlJeFlZZjBNZS12OTB3NnhQRlVzaDFheC1HM0xHeXpIMlpreGRmdGtNMXNpM1Q2MA?oc=5",
-      "source_id": "gnews_zh_finance",
-      "source_name": "手机新浪网",
-      "lang": "zh",
-      "raw_title": "印尼派了500名工人来我国学电动车电池技术，现在他们全都回国了，很多人还进了卡拉旺电池厂的要害部门。印尼手里捏着镍矿，一边自己搞电池产业链，一边麻利地攒齐了本土的技术班底。这合作表面上看两边都有赚头，其实藏着挺多变数。人家握着矿产，技术又一",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-13T16:00:00+00:00",
-      "fetched_at": "2026-12-13T18:54:02.901151+00:00",
-      "category_hint": "mixed",
+      "id": "11c1bfea8db216a2",
+      "url": "https://www.msn.com/en-us/news/other/indonesia-and-us-sign-seven-mous-worth-34-billion/ar-AA2juhKg",
+      "source_id": "bing_official",
+      "source_name": "Reuters",
+      "lang": "en",
+      "raw_title": "Indonesia and US sign seven MoUs worth $3.4 billion",
+      "raw_summary": "JAKARTA, Dec 14 (Reuters) - Indonesia and the United States have signed memorandums of understanding worth a total of $3.4 billion on the sidelines of the G20 summit in Miami, Indonesia's presidential ...",
+      "image_url": "https://www.bing.com/th?id=ONUT.noutT5ASVQydVLg4GIXX5g&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-13T19:59:09+00:00",
+      "fetched_at": "2026-12-14T14:42:19.746383+00:00",
+      "category_hint": "politics",
       "processed": 1,
       "processed_mode": "llm",
       "is_relevant": 1,
-      "category": "economy",
-      "title": "印尼派遣工人学习电动车电池技术回国",
-      "summary": "印尼派遣500名工人学习电动车电池技术，回国后进入电池厂要害部门，显示其在电池产业链上的布局和技术积累。",
+      "category": "diplomacy",
+      "title": "印尼与美国签署七项谅解备忘录",
+      "summary": "印尼和美国在迈阿密G20峰会期间签署七项谅解备忘录，总价值34亿美元。",
       "importance": 4,
-      "tags_json": "[\"印尼\", \"电池技术\"]",
+      "tags_json": "[\"Indonesia\", \"United States\"]",
       "shock_level": "medium",
       "sentiment": "positive",
-      "sentiment_score": 0.6,
+      "sentiment_score": 0.7,
       "policy_flag": true,
-      "entities_json": "[\"印尼\", \"电池技术\", \"卡拉旺电池厂\"]",
-      "first_shown_date": "2026-12-14",
-      "body_text": "",
-      "summary_basis": "snippet",
+      "entities_json": "[\"Indonesia\", \"United States\", \"G20 summit\"]",
+      "first_shown_date": null,
+      "body_text": "JAKARTA, Dec 14 (Reuters) - Indonesia and the United States have signed memorandums of understanding worth a total of $3.4 billion on the sidelines of the G20 summit in Miami, Indonesia's presidential office said on Monday, adding that it expected growth to reach 8% to 10% this year.\n\n• The agreements covered a number of sectors, including energy, defence, cybersecurity, and the development of human resources, the presidential office said in a statement\n\n• Indonesian President Prabowo Subianto witnessed the signing of the seven agreements and expressed his appreciation for the positive development in trade between the two countries\n\n• Prabowo said he was confident that Indonesia's economy could grow in the range of 8% to 10%\n\n• \"I am confident that we will achieve it and all the figures are pointing in that direction,\" he said\n\n• The agreements included an MoU valued at $800 million between state energy firm Pertamina and US firm Baker Hughes on the supply of equipment and energy technology\n\n• Danantara Development Management Fund and Palo Alto Networks also signed an agreement valued at $100 million on cybersecurity technology\n\n• Indonesia's Energy Mega Persada and HighPeak Energy also signed a deal on oil and gas exploration, valued at $200 million\n\n(Reporting by Stefanno Sulaiman, Writing by Ananda Teresia; Editing by David Stanway )",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "雅加达，2022年12月14日（路透社）- 印尼和美国在迈阿密举行的G20峰会上签署了总价值34亿美元的七项谅解备忘录，印尼总统办公室周一表示，并补充说，预计今年经济增长将达到8%至10%。\n\n• 这些协议涵盖了包括能源、国防、网络安全和人力资源开发在内的多个领域，总统办公室在一份声明中表示\n\n• 印尼总统普拉博沃·苏比安托见证了这七项协议的签署，并对两国贸易关系的积极发展表示赞赏\n\n• 普拉博沃表示，他有信心印尼经济能够实现8%至10%的增长\n\n• “我有信心我们会实现这一目标，所有数据都指向这个方向，”他说\n\n• 这些协议包括印尼国家能源公司 Pertamina 与美国公司贝克休斯之间价值8亿美元的谅解备忘录，涉及设备供应和能源技术\n\n• 印尼新设主权财富与国企投资管理基金Danantara和Palo Alto Networks签署了一份价值1亿美元的网络安全技术协议\n\n• 印尼能源巨擘 Mega Persada 和 HighPeak Energy 签署了一份石油和天然气勘探协议，价值2亿美元\n\n(报道：斯蒂法诺·苏莱曼；撰稿：安南达·特丽莎；编辑：大卫·斯坦威)",
+      "tags": [
+        "Indonesia",
+        "United States"
+      ],
+      "entities": [
+        "Indonesia",
+        "United States",
+        "G20 summit"
+      ],
+      "detail_points": [
+        "印尼与美国签署七项谅解备忘录，总价值34亿美元，涵盖能源、防务、网络安全等人力资源等领域。",
+        "印尼总统普拉博沃表示有信心经济增速可达8%至10%。",
+        "签署的协议包括PT Pertamina与Baker Hughes的8亿美元设备和技术供应协议，Danantara与Palo Alto Networks的1亿美元网络安全技术协议。",
+        "印尼经济有望在2026年实现8%至10%的增长。"
+      ],
+      "direct_url": "https://www.msn.com/en-us/news/other/indonesia-and-us-sign-seven-mous-worth-34-billion/ar-AA2juhKg",
+      "related_sources": [
+        {
+          "source_name": "Reuters",
+          "url": "https://www.msn.com/en-us/news/other/indonesia-and-us-sign-seven-mous-worth-34-billion/ar-AA2juhKg"
+        },
+        {
+          "source_name": "Antara News EN",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSHRCZC14Z3JIU3BiNi12WHR5ajVYZ1RyeVJidzBkS0huUXVUaklzaWxtaWw3MUdTc0JaX0IxdkU3VkR6LU01QlhaLWZXRm1BeGpIQUxYdW9FczIwbzdZYUVjaU5UYUpTd2Z4ejlZV055T1c4NVo2bjBJSXV2MmZqeU45YlZySnFsQWsybFgwdGdsUElZeGFIU2ZEb01yZVZUdHV5cUtB0gGrAUFVX3lxTE5zZVJlSGdUak8tN2dSWXZtRTJfaHd6SjJEakxoSmkxU01yNEkzTE5MYTUyRmlMLU1NbEhpc2tCUGRNaHpZeXhsZTJrSzc5TWJuamlrR01FU2NPejRVYXg4U0hmdjBTSk8wSkZWZEJQZndPQVZPdlZYT1dZdUpGYWZsazl0TTBEbW1NaHVvb093NlozclJVNzNBaWVHZV9iTXVBVzFKclY2VC10WQ?oc=5"
+        },
+        {
+          "source_name": "Shangbao Indonesia",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1yUmJrc1lhQnlJNk5iV3JqbGUtSFVMOFlPYzAtQnNxcGVVZTJKc1VzYWNYMW4wSWROOVlsZmowWG15LWNDc0RBYzlHUzhSRUVxRG1WX0lvalpqeklhVTVfSFU0OFE2M2dqY3RGYXdPemR6bHhKVHgw?oc=5"
+        }
+      ],
+      "source_count": 3,
+      "merged_ids": [
+        "11c1bfea8db216a2",
+        "6a5042db38d18195",
+        "69f75348fc07374a"
+      ],
+      "local_image": "images/11c1bfea8db216a2.jpg"
+    },
+    {
+      "id": "0f59794790d58500",
+      "url": "https://www.cnbcindonesia.com/news/20261214195028-4-794137/kpk-geledah-6-anak-usaha-dan-telusuri-perusahaan-terafiliasi-djarum",
+      "source_id": "cnbc_id_news",
+      "source_name": "CNBC Indonesia 政经",
+      "lang": "id",
+      "raw_title": "KPK Geledah 6 Anak Usaha dan Telusuri Perusahaan Terafiliasi Djarum",
+      "raw_summary": "KPK mengungkap potensi pemeriksaan lebih lanjut terkait dugaan korupsi cukai rokok yang melibatkan PT Djarum dan enam perusahaan terafiliasinya.",
+      "image_url": "https://awsimages.detik.net.id/visual/2023/11/30/komisi-pemberantasan-korupsi-kpk-6_169.jpeg?w=1200&q=90",
+      "published_at": "2026-12-14T12:56:20+00:00",
+      "fetched_at": "2026-12-14T14:42:19.746383+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "politics",
+      "title": "印尼反贪会调查Djarum关联公司，涉烟草税收腐败",
+      "summary": "印尼反贪会KPK调查Djarum关联公司，已有6家被搜查，调查仍在进行中。",
+      "importance": 3,
+      "tags_json": "[\"KPK\", \"Djarum\"]",
+      "shock_level": "medium",
+      "sentiment": "negative",
+      "sentiment_score": 0.5,
+      "policy_flag": true,
+      "entities_json": "[\"KPK\", \"Djarum\", \"反贪会\"]",
+      "first_shown_date": null,
+      "body_text": "Jakarta, CNBC Indonesia - Komisi Pemberantasan Korupsi (KPK) mengungkapkan ada potensi pemeriksaan pihak lainnya selain dari enam perusahaan terafiliasi oleh PT Djarum dalam dugaan korupsi tata kelola cukai rokok.\n\nJuru Bicara KPK Budi Prasetyo mengatakan saat ini baru enam perusahaan terafiliasi PT Djarum yang sudah dilakukan penggeledahan.\n\n\"Setidaknya sudah ada 6 perusahaan anak atau yang terafiliasi dengan PT Djarum yang sudah dilakukan penggeledahan,\" kata Budi di Gedung Merah Putih KPK, Senin (14/12/2026).\n\nBudi menjelaskan proses penyidikan masih dilakukan dan hasil dari penggeledahan masih dilakukan penelahaan, kajian, dan analisis terhadap dokumen-dokumen yang diamankan. Namun, potensi pemeriksaan perusahaan lainnya pun juga ada.\n\n\"Apakah kemudian nanti juga akan berkembang jadi ada perusahaan-perusahaan lain yang diduga terafiliasi dan diduga melakukan praktik serupa? Nah, nanti kita lihat perkembangannya,\" terang Budi.\n\nApalagi, PT Djarum sendiri memiliki beberapa anak usaha dan perusahaan terafiliasi, sehingga potensi ada pemeriksaan pihak lainnya pun terbuka lebar.\n\n\"PT Djarum itu selain ada perusahaan induk, ada juga perusahaan-perusahaan anak, yang itu terafiliasi dengan perusahaan induknya, PT Djarum,\" jelas Budi.\n\nSebelumnya dalam proses penyidikan, KPK telah menggeledah Kantor Bea Cukai Kudus, kantor PT Djarum di Kudus, serta sejumlah perusahaan yang diduga terafiliasi. Penggeledahan juga dilakukan di Kantor Bea Cukai Semarang dan Kantor Wilayah Bea Cukai Jawa Tengah.\n\nDari rangkaian penggeledahan tersebut, penyidik menyita sejumlah dokumen dan barang bukti elektronik (BBE). KPK juga mengamankan sejumlah uang dari Kantor Bea Cukai Semarang dan Kantor Wilayah Bea Cukai Jawa Tengah.",
+      "summary_basis": "fulltext",
       "detail_zh": "",
       "resolved_url": "",
       "body_zh": "",
       "tags": [
-        "印尼",
-        "电池技术"
+        "KPK",
+        "Djarum"
       ],
       "entities": [
-        "印尼",
-        "电池技术",
-        "卡拉旺电池厂"
+        "KPK",
+        "Djarum",
+        "反贪会"
       ],
-      "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5oSURnY3pnU3ZYTjlUblp5VGE0dzVEaFNRZjZtbkdjUFVadEVybDRHV1pBbjlJeFlZZjBNZS12OTB3NnhQRlVzaDFheC1HM0xHeXpIMlpreGRmdGtNMXNpM1Q2MA?oc=5",
+      "detail_points": [
+        "印尼反贪会调查Djarum关联公司，涉及烟草税收腐败。",
+        "已有6家与Djarum相关的公司被搜查，但可能还有其他公司被调查。",
+        "调查过程中已从多个海关办公室和Djarum公司获取了文件和电子证据。",
+        "Djarum拥有多个子公司和关联公司，可能还有其他公司被调查。"
+      ],
+      "direct_url": "https://www.cnbcindonesia.com/news/20261214195028-4-794137/kpk-geledah-6-anak-usaha-dan-telusuri-perusahaan-terafiliasi-djarum",
       "related_sources": [
         {
-          "source_name": "手机新浪网",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5oSURnY3pnU3ZYTjlUblp5VGE0dzVEaFNRZjZtbkdjUFVadEVybDRHV1pBbjlJeFlZZjBNZS12OTB3NnhQRlVzaDFheC1HM0xHeXpIMlpreGRmdGtNMXNpM1Q2MA?oc=5"
+          "source_name": "CNBC Indonesia 政经",
+          "url": "https://www.cnbcindonesia.com/news/20261214195028-4-794137/kpk-geledah-6-anak-usaha-dan-telusuri-perusahaan-terafiliasi-djarum"
         }
       ],
       "source_count": 1,
       "merged_ids": [
-        "315bb340e4b22f64"
+        "0f59794790d58500"
       ],
-      "local_image": ""
+      "local_image": "images/0f59794790d58500.jpg"
     },
     {
       "id": "d017ae57d84cd978",
@@ -561,10 +1595,10 @@
       "sentiment_score": 0.0,
       "policy_flag": false,
       "entities_json": "[]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-14",
       "body_text": "From $1 meals to cut-price hotels, companies chase price-conscious consumers\n\nSe’Indonesia is betting that its low-priced beef and rice dishes will be a recipe for success in the Southeast Asian nation's competitive restaurant industry. (Photo obtained by Nikkei)\n\nJAKARTA -- From bowls of beef and rice for under a dollar to a night in a capsule hotel for just $15, Indonesian businesses are serving up low-cost offerings to tempt price-conscious consumers as the nation's middle class shrinks.",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"印尼企业推出低价牛肉和米饭套餐及胶囊酒店等低价产品，吸引价格敏感的消费者。\", \"随着中产阶级缩小，印尼企业正转向低端市场，提供如1美元餐和15美元胶囊酒店等低价服务。\", \"这种策略旨在满足价格敏感的消费者需求，尤其是在竞争激烈的餐饮行业。\", \"企业希望通过低价产品吸引消费者，同时扩大市场份额。\"]",
       "resolved_url": "https://asia.nikkei.com/business/business-trends/indonesian-businesses-go-downmarket-as-middle-class-shrinks",
       "body_zh": "从一美元的套餐到经济型酒店，企业吸引价格敏感的消费者\n\n印尼寄希望于其低价牛肉和米饭菜肴能在东南亚国家竞争激烈的餐饮行业中取得成功。（图片来源于 Nikkei）\n\n雅加达——从不到一美元的牛肉和米饭套餐到只需15美元的胶囊酒店一晚，印尼企业正提供低价产品来吸引价格敏感的消费者，因为该国中产阶级正在缩小。",
       "tags": [
@@ -589,392 +1623,6 @@
         "d017ae57d84cd978"
       ],
       "local_image": "images/d017ae57d84cd978.jpg"
-    },
-    {
-      "id": "3d9ba90b54c3a548",
-      "url": "https://www.cnbcindonesia.com/news/20261213213657-4-793760/djp-mulai-tampung-setoran-pajak-sppg-mbg",
-      "source_id": "cnbc_id_news",
-      "source_name": "CNBC Indonesia 政经",
-      "lang": "id",
-      "raw_title": "DJP Mulai Tampung Setoran Pajak SPPG MBG",
-      "raw_summary": "Direktorat Jenderal Pajak (DJP) resmi memperoleh setoran penerimaan pajak perdana di Indonesia dari Program Makan Bergizi Gratis (MBG).",
-      "image_url": "https://awsimages.detik.net.id/visual/2026/10/15/sejumlah-siswa-di-jakarta-mengikuti-uji-coba-penyajian-makan-bergizi-gratis-mbg-dengan-sistem-prasmanan-di-sekolah-smp-kemala--1792054481539_169.jpeg?w=1200&q=90",
-      "published_at": "2026-12-13T23:25:00+00:00",
-      "fetched_at": "2026-12-14T01:29:12.598723+00:00",
-      "category_hint": "politics",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "印尼税务局正式收取MBG营养餐计划首笔税款",
-      "summary": "印尼税务局从MBG营养餐计划中正式收取首笔税款，通过Bengkulu和Lampung税务局，显示了教育和辅导的协同作用，有助于早期自愿合规。",
-      "importance": 4,
-      "tags_json": "[\"DJP\", \"MBG\"]",
-      "shock_level": "low",
-      "sentiment": "positive",
-      "sentiment_score": 0.6,
-      "policy_flag": true,
-      "entities_json": "[\"DJP\", \"MBG\"]",
-      "first_shown_date": null,
-      "body_text": "Jakarta, CNBC Indonesia - Direktorat Jenderal Pajak (DJP) resmi memperoleh setoran penerimaan pajak perdana di Indonesia dari Program Makan Bergizi Gratis (MBG).\n\nSetoran pajak ini diperoleh DJP melalui Kantor Wilayah Direktorat Jenderal Pajak (Kanwil DJP) Bengkulu dan Lampung yang dibayarkan Yayasan Alfian Husin.\n\nKepala Kanwil DJP Bengkulu dan Lampung, Sigit Danang Joyo mengatakan, menghimpun pajak dari pelaksanaan Program MBG menjadi bukti sinergi melalui edukasi dan pendampingan dapat mendorong kepatuhan sukarela sejak dini.\n\n\"Program MBG adalah investasi besar negara untuk generasi masa depan. Tata kelola keuangannya harus akuntabel, dan pemenuhan kewajiban pajak adalah bagian tak terpisahkan dari integritas. Capaian perdana dari Lampung ini diharapkan menjadi percontohan nasional,\" ujar Sigit dikutip dari siaran pers DJP Nomor SP-56/WPJ.28/2026, Senin (14/12/2026).\n\nSetoran pajak ini berawal dari inisiatif Kepala Bidang Penyuluhan, Pelayanan, dan Hubungan Masyarakat (P2Humas) Kanwil DJP Bengkulu dan Lampung, Taufiq, yang menjalin koordinasi dengan Kepala Pelayanan Pemenuhan Gizi (KPPG), Achmad Hery Setiawan. Kolaborasi ini bertujuan memastikan program prioritas pemerintah berjalan dengan tata kelola yang baik dan memenuhi ketentuan perpajakan.\n\n\"Kami mendorong agar pelaksanaan Program MBG tidak hanya berfokus pada aspek pelayanan dan pemenuhan gizi masyarakat, tetapi juga tertib dalam pemenuhan kewajiban perpajakannya. Melalui pendekatan edukasi dan pendampingan yang persuasif, kami memastikan pengelola program memahami hak serta kewajiban pajaknya sesuai ketentuan,\" ujar Taufiq.\n\nUpaya tersebut menurut DJP mendapat dukungan dari jajaran SPPG. Achmad Hery Setiawan menindaklanjuti koordinasi tersebut dengan menerbitkan surat imbauan kepada seluruh yayasan dan SPPG agar memenuhi kewajiban perpajakan sebagai bagian dari tata kelola program yang transparan dan akuntabel.\n\n\"Kami sangat mendukung upaya peningkatan kepatuhan pajak dalam pelaksanaan Program MBG. Tata kelola yang transparan dan akuntabel harus berjalan beriringan dengan pemenuhan kewajiban perpajakan oleh setiap yayasan maupun SPPG,\" tegas Achmad Hery Setiawan.\n\nSelanjutnya, tim penyuluh pajak Kanwil DJP Bengkulu dan Lampung melaksanakan edukasi teknis perpajakan kepada SPPG di wilayah Lampung.\n\nSelain edukasi, Kanwil DJP Bengkulu dan Lampung juga membuka ruang konsultasi bagi pengelola program. Salah satunya melalui konsultasi bersama Yayasan Alfian Husin yang diterima oleh Taufiq beserta jajaran untuk membahas tata kelola dan aspek perpajakan dalam pelaksanaan Program MBG.\n\nLebih lanjut, Kanwil DJP Bengkulu dan Lampung mengajak seluruh yayasan dan SPPG yang terlibat dalam Program MBG untuk turut memenuhi kewajiban perpajakannya sesuai ketentuan yang berlaku.\n\nYayasan dan SPPG juga diimbau untuk tidak ragu memanfaatkan layanan edukasi dan konsultasi di kantor pajak terdekat agar memperoleh pemahaman yang tepat mengenai kewajiban perpajakan. Dengan demikian, semakin banyak pengelola program yang berkontribusi dalam mewujudkan tata kelola anggaran negara yang bersih, transparan, dan akuntabel.",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "雅加达， CNBC印尼 - 印度尼西亚税务局（DJP）正式从“免费营养餐计划”（MBG）中收取了首笔税款。\n\n这笔税款通过南苏门答腊和廖内税务局（Kanwil DJP）从阿尔菲安·胡辛基金会处获得。\n\n南苏门答腊和廖内税务局（Kanwil DJP）负责人西吉特·丹昂·乔约表示，从“免费营养餐计划”的实施中征收税款是教育和指导的成果，有助于早期培养自愿合规。“免费营养餐计划”是国家对未来的投资，其财务运作必须透明，履行纳税义务是其完整性的一部分。南苏门答腊的这一首次成功预计将成为全国的典范。”西吉特在印尼税务局新闻稿第SP-56/WPJ.28/2026号文件中表示，日期为2026年12月14日。\n\n这笔税款的收取始于南苏门答腊和廖内税务局宣传、服务和公众关系部门负责人塔菲克的倡议，他与营养服务提供负责人阿赫马德·赫里·塞蒂亚万密切合作。双方的合作旨在确保政府优先项目在良好的管理下运行，并符合税务规定。”塔菲克表示，“我们鼓励“免费营养餐计划”的实施不仅关注服务和营养供给，还应遵守纳税义务。通过教育和说服性的指导，我们确保项目管理者了解其纳税权利和义务。”\n\n税务局表示，这一努力得到了SPPG各机构的支持。阿赫迈德·赫里·塞蒂亚万随后根据这一协调，向所有基金会和SPPG发布了通知，要求他们履行纳税义务，作为透明和负责任的项目管理的一部分。\n\n\"我们非常支持提高MBG计划执行中的税收合规性。透明和负责任的管理必须与每个基金会和SPPG履行纳税义务同步进行，\"阿赫迈德·赫里·塞蒂亚万强调道。\n\n随后， Bengkulu和Lampung税务局的税务辅导员团队对Lampung地区的SPPG进行了税务技术教育。\n\n除了教育，Bengkulu和Lampung税务局还为项目管理者开设了咨询空间。例如，雅夫安·胡辛基金会的咨询会由塔菲克及其团队参加，讨论了MBG计划的管理以及税务方面的问题。\n\n此外，Bengkulu和Lampung税务局呼吁所有参与MBG计划的基金会和SPPG履行其纳税义务，符合现行规定。\n\n基金会和SPPG也被敦促不要犹豫利用最近的税务办公室提供的教育和咨询服务，以正确理解纳税义务。这样，越来越多的项目管理者将为实现政府预算管理的清洁、透明和负责任做出贡献。",
-      "tags": [
-        "DJP",
-        "MBG"
-      ],
-      "entities": [
-        "DJP",
-        "MBG"
-      ],
-      "detail_points": [
-        "印尼税务局正式收取MBG营养餐计划首笔税款，由Yayasan Alfian Husin支付。",
-        "这是通过Bengkulu和Lampung的Kanwil DJP实现的，标志着对政府营养计划财务透明度的重视。",
-        "税务局强调教育和指导的重要性，确保计划的财务合规性。",
-        "此举旨在提高非政府组织和SPPG的税务合规性，确保透明和负责任的管理。"
-      ],
-      "direct_url": "https://www.cnbcindonesia.com/news/20261213213657-4-793760/djp-mulai-tampung-setoran-pajak-sppg-mbg",
-      "related_sources": [
-        {
-          "source_name": "CNBC Indonesia 政经",
-          "url": "https://www.cnbcindonesia.com/news/20261213213657-4-793760/djp-mulai-tampung-setoran-pajak-sppg-mbg"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "3d9ba90b54c3a548"
-      ],
-      "local_image": "images/3d9ba90b54c3a548.jpg"
-    },
-    {
-      "id": "9cb774c960e75a16",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVTAydUdVQ3E5Yi1EOTFVOXN6aG0yUVd1aDY0bWRCbGhvWnRYUU11bnI4ZGsycXR4TE9JRk5BVUJKLUk2cFk1SDE5Q3gyQW10V1lzUkp5VTR0TzhLcWVzUjBfRkljQU9ZQUxhcXl0YTJadmJXNzdpaGthclB6aGR1N1VhWV9OeVh0QzFSOVloUm5rUjVr?oc=5",
-      "source_id": "gnews_zh_finance",
-      "source_name": "UMY",
-      "lang": "zh",
-      "raw_title": "加强出口部门是印尼盾复兴成功的关键",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-13T22:32:21+00:00",
-      "fetched_at": "2026-12-14T01:29:12.598723+00:00",
-      "category_hint": "mixed",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "加强出口部门是印尼盾复兴关键",
-      "summary": "加强出口部门被认为是印尼盾复兴成功的关键。",
-      "importance": 3,
-      "tags_json": "[\"印尼盾\", \"出口部门\"]",
-      "shock_level": "low",
-      "sentiment": "positive",
-      "sentiment_score": 0.7,
-      "policy_flag": true,
-      "entities_json": "[\"印尼盾\", \"出口部门\"]",
-      "first_shown_date": null,
-      "body_text": "",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "印尼盾",
-        "出口部门"
-      ],
-      "entities": [
-        "印尼盾",
-        "出口部门"
-      ],
-      "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVTAydUdVQ3E5Yi1EOTFVOXN6aG0yUVd1aDY0bWRCbGhvWnRYUU11bnI4ZGsycXR4TE9JRk5BVUJKLUk2cFk1SDE5Q3gyQW10V1lzUkp5VTR0TzhLcWVzUjBfRkljQU9ZQUxhcXl0YTJadmJXNzdpaGthclB6aGR1N1VhWV9OeVh0QzFSOVloUm5rUjVr?oc=5",
-      "related_sources": [
-        {
-          "source_name": "UMY",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVTAydUdVQ3E5Yi1EOTFVOXN6aG0yUVd1aDY0bWRCbGhvWnRYUU11bnI4ZGsycXR4TE9JRk5BVUJKLUk2cFk1SDE5Q3gyQW10V1lzUkp5VTR0TzhLcWVzUjBfRkljQU9ZQUxhcXl0YTJadmJXNzdpaGthclB6aGR1N1VhWV9OeVh0QzFSOVloUm5rUjVr?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "9cb774c960e75a16"
-      ],
-      "local_image": ""
-    },
-    {
-      "id": "2caeb4aa356336cc",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPY1BIaDRUMEh4SUc0S2EyYkdVRmljaGJFQkY1NVFkYWNuWnpEZ1N6Yy02dWhQMWVER2JlMlVUVXdEeTlrbGVZZU5IN05fM0VOb0trVnJqakIxVnlZM2g3S0d6VFVKWTNZQ3JPOWpBWjJFbzFKM2pZZFZMaHk1SFc2cjhTenRqLTY4enE0OVZ2LXNZeUxn?oc=5",
-      "source_id": "gnews_en_policy",
-      "source_name": "PPC Land",
-      "lang": "en",
-      "raw_title": "Indonesia's data rules start January 16. Their enforcer does not exist yet",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-13T19:12:08+00:00",
-      "fetched_at": "2026-12-14T01:29:12.598723+00:00",
-      "category_hint": "politics",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "politics",
-      "title": "印尼数据保护法规1月16日生效，监管机构尚未成立",
-      "summary": "印尼数据保护法规将于1月16日生效，但目前监管机构尚未成立。",
-      "importance": 3,
-      "tags_json": "[\"印尼数据保护法规\", \"监管机构\"]",
-      "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.3,
-      "policy_flag": true,
-      "entities_json": "[\"印尼数据保护法规\", \"监管机构\"]",
-      "first_shown_date": null,
-      "body_text": "",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "印尼数据保护法规",
-        "监管机构"
-      ],
-      "entities": [
-        "印尼数据保护法规",
-        "监管机构"
-      ],
-      "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPY1BIaDRUMEh4SUc0S2EyYkdVRmljaGJFQkY1NVFkYWNuWnpEZ1N6Yy02dWhQMWVER2JlMlVUVXdEeTlrbGVZZU5IN05fM0VOb0trVnJqakIxVnlZM2g3S0d6VFVKWTNZQ3JPOWpBWjJFbzFKM2pZZFZMaHk1SFc2cjhTenRqLTY4enE0OVZ2LXNZeUxn?oc=5",
-      "related_sources": [
-        {
-          "source_name": "PPC Land",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPY1BIaDRUMEh4SUc0S2EyYkdVRmljaGJFQkY1NVFkYWNuWnpEZ1N6Yy02dWhQMWVER2JlMlVUVXdEeTlrbGVZZU5IN05fM0VOb0trVnJqakIxVnlZM2g3S0d6VFVKWTNZQ3JPOWpBWjJFbzFKM2pZZFZMaHk1SFc2cjhTenRqLTY4enE0OVZ2LXNZeUxn?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "2caeb4aa356336cc"
-      ],
-      "local_image": ""
-    },
-    {
-      "id": "4ae85396fc6e4ed1",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HdGY1a0s2Z2dhQ1ZWOHlRelpaT3c5MHJFMzlmWksyNDExVnJlYVF3UkFZTS1adDBTWkozcVN1RkplWHB1STlSel90VjNVUDg1XzdsSHg2Yzl4MjFjaHhxcU5pR3k5ZzVqTHFvcW5FQTRjWFBoRnc?oc=5",
-      "source_id": "gnews_en_policy",
-      "source_name": "BigGo Finance",
-      "lang": "en",
-      "raw_title": "Indonesia's Antam Gold Price Unchanged on December 12, 2026; Buyback at IDR 2.22 Million per Gram",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-13T18:55:00+00:00",
-      "fetched_at": "2026-12-14T01:29:12.598723+00:00",
-      "category_hint": "politics",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "印尼Antam黄金价格12月12日不变，回购价222万印尼盾/克",
-      "summary": "印尼Antam黄金价格12月12日保持不变，回购价为222万印尼盾/克。",
-      "importance": 3,
-      "tags_json": "[\"Antam\", \"黄金价格\"]",
-      "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.3,
-      "policy_flag": false,
-      "entities_json": "[\"Antam\", \"黄金价格\", \"回购价\"]",
-      "first_shown_date": null,
-      "body_text": "",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "Antam",
-        "黄金价格"
-      ],
-      "entities": [
-        "Antam",
-        "黄金价格",
-        "回购价"
-      ],
-      "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HdGY1a0s2Z2dhQ1ZWOHlRelpaT3c5MHJFMzlmWksyNDExVnJlYVF3UkFZTS1adDBTWkozcVN1RkplWHB1STlSel90VjNVUDg1XzdsSHg2Yzl4MjFjaHhxcU5pR3k5ZzVqTHFvcW5FQTRjWFBoRnc?oc=5",
-      "related_sources": [
-        {
-          "source_name": "BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HdGY1a0s2Z2dhQ1ZWOHlRelpaT3c5MHJFMzlmWksyNDExVnJlYVF3UkFZTS1adDBTWkozcVN1RkplWHB1STlSel90VjNVUDg1XzdsSHg2Yzl4MjFjaHhxcU5pR3k5ZzVqTHFvcW5FQTRjWFBoRnc?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "4ae85396fc6e4ed1"
-      ],
-      "local_image": ""
-    },
-    {
-      "id": "21d5c4da4d9407a4",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaHVTVEFnWkhubXpjS1FBN2NGS0xRVExRUy1xUEt0LW9ZMkRjSWo3d3lHczVoc0tQMmdyc3lnX29raS1QaEw2QzZTM2RUXzR6aGtXbWJraHgxQUVWQTRWTWwxWXQtLWh6SGRsOGR1SC0yUnZxa3M4b25hVW41TVBvRDY2UlJfZzk2SGNOY0c4MmxIUlJWTjhNMW56a19sZ0dlSGM3WUh0XzBZTjduYm1KUW9fWVY5T0pGdDBTN2NjSVdBT3RmWDg0blhzMmt3SDVNZmZ3dXI0RE4?oc=5",
-      "source_id": "gnews_en_trade",
-      "source_name": "autoevolution",
-      "lang": "en",
-      "raw_title": "A Group of Indonesian Engineers Create the Fastest Electric Moped Ever – Hits 186 Mph in Seconds",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-13T17:52:29+00:00",
-      "fetched_at": "2026-12-13T18:54:02.901151+00:00",
-      "category_hint": "economy",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "印尼工程师创造最快电动踏板车",
-      "summary": "一组印尼工程师创造了最快的电动踏板车，时速可达186英里。",
-      "importance": 3,
-      "tags_json": "[\"印尼\"]",
-      "shock_level": "low",
-      "sentiment": "positive",
-      "sentiment_score": 0.8,
-      "policy_flag": false,
-      "entities_json": "[\"印尼\"]",
-      "first_shown_date": "2026-12-14",
-      "body_text": "This electric moped build shows a computer-limited top speed of up to 186.4 mph, forcing the rear wheel to morph due to centrifugal force ...",
-      "summary_basis": "snippet",
-      "detail_zh": "[\"印尼政府准备推进双重国籍法案的批准\", \"Yusril Ihza Mahendra表示，居住和工作在他国的人可以拥有双重国籍，但居住在印尼的人不应允许成为其他国家公民\", \"Yusril表示支持与海外组织的咨询会议，但对双重国籍政策仍有疑虑\"]",
-      "resolved_url": "https://www.autoevolution.com/news/a-group-of-indonesian-engineers-create-the-fastest-electric-moped-ever-hits-186-mph-in-seconds-279817.html",
-      "body_zh": "这款电动踏板车的最高速度被计算机限制在每小时186.4英里，因此在离心力的作用下，后轮被迫变形……",
-      "tags": [
-        "印尼"
-      ],
-      "entities": [
-        "印尼"
-      ],
-      "detail_points": [
-        "印尼政府准备推进双重国籍法案的批准",
-        "Yusril Ihza Mahendra表示，居住和工作在他国的人可以拥有双重国籍，但居住在印尼的人不应允许成为其他国家公民",
-        "Yusril表示支持与海外组织的咨询会议，但对双重国籍政策仍有疑虑"
-      ],
-      "direct_url": "https://www.autoevolution.com/news/a-group-of-indonesian-engineers-create-the-fastest-electric-moped-ever-hits-186-mph-in-seconds-279817.html",
-      "related_sources": [
-        {
-          "source_name": "autoevolution",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaHVTVEFnWkhubXpjS1FBN2NGS0xRVExRUy1xUEt0LW9ZMkRjSWo3d3lHczVoc0tQMmdyc3lnX29raS1QaEw2QzZTM2RUXzR6aGtXbWJraHgxQUVWQTRWTWwxWXQtLWh6SGRsOGR1SC0yUnZxa3M4b25hVW41TVBvRDY2UlJfZzk2SGNOY0c4MmxIUlJWTjhNMW56a19sZ0dlSGM3WUh0XzBZTjduYm1KUW9fWVY5T0pGdDBTN2NjSVdBT3RmWDg0blhzMmt3SDVNZmZ3dXI0RE4?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "21d5c4da4d9407a4"
-      ],
-      "local_image": ""
-    },
-    {
-      "id": "15685d5ca2c37261",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSnZzTW12b0VKNFUtak83WVhjbTZ5OHJjVmRZRmRhVnhHNTNPUkh0ZmtIOTZJeVp0MkVQbkYtVVktZjByUnV0VTRGQjZEc3FsUXJ0d0podkxVLUxxalRES085bGw5NTY0TjhJQnJLcUUtcjBYSWVESzlTVEM1UUptbExRQ2FjMm1jY1d5ZnpuZTktS1g4dnhJ?oc=5",
-      "source_id": "gnews_en_policy",
-      "source_name": "Jakarta Globe",
-      "lang": "en",
-      "raw_title": "Why Indonesians Living Here Also Deserve to Be Dual Citizens",
-      "raw_summary": "",
-      "image_url": "https://www.bing.com/th?id=ONUT.KDDSKNKDSfzQzDjS2bxKlw&pid=News&w=800&h=450&c=14",
-      "published_at": "2026-12-13T17:33:00+00:00",
-      "fetched_at": "2026-12-13T18:54:02.901151+00:00",
-      "category_hint": "politics",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "politics",
-      "title": "印尼人是否应拥有双重国籍",
-      "summary": "文章讨论了印尼人是否应该拥有双重国籍的问题。",
-      "importance": 3,
-      "tags_json": "[\"印尼\"]",
-      "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.5,
-      "policy_flag": true,
-      "entities_json": "[\"印尼\"]",
-      "first_shown_date": "2026-12-14",
-      "body_text": "Indonesia’s Coordinating Minister for Law, Human Rights, Immigration, and Corrections, Yusril Ihza Mahendra, announced Monday that Indonesia is preparing to move forward with the ratification of dual citizenship.\n\nThis comes as great news to me, as the husband and father of Indonesian citizens. We currently reside in “Planet Bekasi,” and one of our one-year-old boy’s first words was “dondel.” He gets so excited when ondel-ondel (traditional giant Betawi puppets) and their retinue of musicians come by our house!\n\nAnother statement made Monday by Yusril prompts me to write: “If [Indonesian citizens] live and work in that country, that is acceptable. But if someone lives here, why should they be allowed to become citizens of the United States…? That could create problems.”\n\nBefore I begin, let it not go unsaid that I commend Indonesian legislators and policymakers for taking up this issue and facilitating consultation sessions with diaspora organizations like APAB, PERCA, and IDN-U. The comment above, however, indicates that some confusion still lingers, so I write with the hope that my family’s story can inform the deliberations about dual citizenship currently underway.\n\nSince 2008, I have spent over a decade in Indonesia, but my time here has been putus-putus (on and off) -- a year here, a year back in the United States, two years here, and so on. I first taught at an SMK (vocational high school) in Majene, West Sulawesi, then headed back to the Bronx to get a second master’s degree so I could return as a US State Department English Language Fellow, first at UNIMED (Medan State University) for a year and then at IAIN Ar-Raniry (Ar-Raniry State Institute of Islamic Studies) in Aceh for another. I headed back to NYC to enroll in a doctoral program at Columbia University but was back a year later as an Institute of Current World Affairs Fellow.\n\nTwo years after that, I returned to NYC and my doctoral program… and COVID-19. When Indonesia finally reopened, I was among the first to return. It felt great to be back.\n\nSomewhere in the midst of all that, I also spent a summer studying hip-hop in Aceh and street art in Yogyakarta as a Fund for Teachers Fellow, and another summer helping bules (Western foreigners) learn Indonesian as resident director of the Critical Language Scholarship Program in Malang. And alhamdulillah (praise be to God), I met my jodoh (soulmate) in Jakarta! We were married in a mangrove forest right here in Jakarta in 2023. It is for her and our baby boy that I write.\n\nMy wife would never consider relinquishing her Indonesian citizenship -- bangga buatan Indonesia (proudly made in Indonesia)! While our son was born in the States last year, he holds an Indonesian passport, has a KTP (national identity card), and is listed on their KK (family registration card). Our plans have always involved going back and forth between grandparents and cultural contexts, and we are thrilled that our son likely won’t have to choose between his grandmothers, our cultures, dondel and hockey.\n\nBut what about my wife? On the second day of this presidential administration, she was accused of unlawful presence in the US and commanded to leave. An attor",
-      "summary_basis": "fulltext",
-      "detail_zh": "[\"作者及其家人长期居住在印尼\", \"作者及其家人在印尼和美国之间有频繁的居住往来\", \"作者希望其家庭故事能为双重国籍政策的讨论提供参考\"]",
-      "resolved_url": "https://jakartaglobe.id/opinion/why-indonesians-living-here-also-deserve-to-be-dual-citizens",
-      "body_zh": "印尼协调法律、人权、移民和矫正事务部长尤斯里·伊扎·马哈纳德周一宣布，印尼正准备推进双重国籍的批准程序。\n\n这对于我来说是个好消息，因为我是一名印尼公民的丈夫和父亲。我们目前居住在‘ Bekasi星球’，我们一岁的儿子的第一个词是‘dondel’。每当传统巨幅巴厘人偶及其乐队来到我们家时，他都会非常兴奋！\n\n尤斯里周一的另一项声明促使我写下：‘如果他们在那里生活和工作，这是可以接受的。但如果有人住在这里，为什么他们可以成为美国公民……？这可能会引起问题。’',\n\n在这一切之中，我还曾作为Fund for Teachers Fellow在亚齐学习嘻哈文化，在日惹学习街头艺术度过一个夏天；又曾作为批判性语言奖学金项目在马兰甘的居民导演，帮助西方外国人学习印尼语度过另一个夏天。而且，感谢上帝，我在雅加达遇到了我的灵魂伴侣！我们在2023年在这里的红树林森林中举行了婚礼。我为她和我们的男婴写作。\n\n我的妻子从未考虑放弃她的印尼国籍——这是印尼制造的骄傲！虽然我们的儿子去年在美国出生，但他持有印尼护照，拥有国民身份证，并被列在家庭登记卡上。我们的计划一直包括在祖父母和文化背景之间来回，我们很高兴我们的儿子很可能不会在祖母、我们的文化、dondel和hockey之间做出选择。\n\n但关于我的妻子呢？在总统任期的第二天，她被指控在美国非法居留，并被命令离开。",
-      "tags": [
-        "印尼"
-      ],
-      "entities": [
-        "印尼"
-      ],
-      "detail_points": [
-        "作者及其家人长期居住在印尼",
-        "作者及其家人在印尼和美国之间有频繁的居住往来",
-        "作者希望其家庭故事能为双重国籍政策的讨论提供参考"
-      ],
-      "direct_url": "https://jakartaglobe.id/opinion/why-indonesians-living-here-also-deserve-to-be-dual-citizens",
-      "related_sources": [
-        {
-          "source_name": "Jakarta Globe",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSnZzTW12b0VKNFUtak83WVhjbTZ5OHJjVmRZRmRhVnhHNTNPUkh0ZmtIOTZJeVp0MkVQbkYtVVktZjByUnV0VTRGQjZEc3FsUXJ0d0podkxVLUxxalRES085bGw5NTY0TjhJQnJLcUUtcjBYSWVESzlTVEM1UUptbExRQ2FjMm1jY1d5ZnpuZTktS1g4dnhJ?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "15685d5ca2c37261"
-      ],
-      "local_image": "images/15685d5ca2c37261.jpg"
-    },
-    {
-      "id": "eab4b27b19226f7a",
-      "url": "https://www.cnbcindonesia.com/market/20261214061609-17-793782/emiten-raffi-ahmad--rans--buka-suara-soal-proyek-kementerian-dan-bumn",
-      "source_id": "cnbc_id_market",
-      "source_name": "CNBC Indonesia 市场",
-      "lang": "id",
-      "raw_title": "Emiten Raffi Ahmad (RANS) Buka Suara Soal Proyek Kementerian dan BUMN",
-      "raw_summary": "PT Rans Entertainment menjelaskan kerja sama komersial dengan kementerian dan BUMN, menyoroti capaian proyek dan transparansi",
-      "image_url": "https://awsimages.detik.net.id/visual/2026/09/05/direktur-utama-dan-co-founder-rans-entertainment-nagita-slavina-saat-menyampaikan-pemaparan-dalam-lampung-financial-festival-d-1788593990559_169.jpeg?w=1200&q=90",
-      "published_at": "2026-12-13T23:35:22+00:00",
-      "fetched_at": "2026-12-14T01:29:12.598723+00:00",
-      "category_hint": "economy",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "politics",
-      "title": "Raffi Ahmad公司回应与政府合作",
-      "summary": "Raffi Ahmad公司公开回应与多个政府部门和国企的合作情况，强调合作始于公司成立之初。",
-      "importance": 2,
-      "tags_json": "[\"Raffi Ahmad\", \"BUMN\"]",
-      "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "policy_flag": false,
-      "entities_json": "[\"Raffi Ahmad\", \"BUMN\"]",
-      "first_shown_date": null,
-      "body_text": "Jakarta, CNBC Indonesia - PT Rans Entertainmen Indonesia Tbk (RANS) buka suara mengenai kerja sama komersial dengan sejumlah kementerian dan Badan Usaha Milik Negara (BUMN) yang menjadi sorotan publik. Perseroan membeberkan ruang lingkup pekerjaan hingga capaian dari proyek-proyek tersebut.\n\nMengutip keterbukaan informasi Bursa Efek Indonesia (BEI), manajemen RANS menjelaskan bahwa RANS telah bekerja sama dengan berbagai klien, termasuk BUMN dan institusi pemerintah sejak awal berdiri. Kerja sama tersebut telah terjalin jauh sebelum Raffi Ahmad diangkat sebagai Utusan Khusus Presiden (UKP) pada Oktober 2024.\n\nDirektur Utama RANS Nagita Slavina mengatakan, RANS telah membangun ekosistem bisnis di bidang media, entertainment, produksi konten, dan pemasaran digital dengan kegiatan komersial sejak 2019. Skala distribusi dan audiens RANS juga tercermin dari portofolio kanal digitalnya.\n\n\"Sejak 2019 hingga September 2026, RANS Group memiliki total klien sebanyak 1.501 baik brand maupun distributor dengan kontribusi pendapatan terbesar berasal dari klien swasta,\" ujar Nagita.\n\nMenurutnya, kondisi tersebut menunjukkan bahwa sumber pendapatan RANS tidak hanya bergantung pada klien pemerintah atau satu segmen pelanggan tertentu.\n\nManajemen juga membeberkan empat pekerjaan bersama kementerian sepanjang 2024-2026. Pekerjaan tersebut melibatkan Kementerian Kelautan dan Perikanan (KKP) serta Kementerian Kebudayaan.\n\nRinciannya, terdapat tiga pekerjaan bersama KKP yang berkaitan dengan kegiatan di Rote, Karawang, dan Natuna, serta satu pekerjaan bersama Kementerian Kebudayaan.\n\nRANS menjelaskan bahwa nilai kontrak dari pekerjaan tersebut tidak seluruhnya menjadi keuntungan perusahaan. Sebab, terdapat berbagai komponen biaya yang harus dikeluarkan, mulai dari produksi, talent, manpower, event organizer, perjalanan, logistik, hingga kebutuhan operasional lainnya.\n\nDari sisi capaian, empat pekerjaan tersebut menghasilkan total 52,6 juta views, 24,8 juta impressions, dan 5,8 juta engagement.\n\nRANS juga menyebut telah merealisasikan 154 benefit dari 132 benefit yang disepakati dalam kontrak. Dengan demikian, realisasi deliverables mencapai sekitar 117% dari target.\n\nNagita juga menjelaskan, nilai kerja sama komersial RANS perlu dilihat secara proporsional dalam konteks skala dan perkembangan industri pemasaran digital nasional. Berdasarkan laporan Digital 2026 dari We Are Social dan Meltwater, belanja iklan di Indonesia pada 2025 mencapai US$6,97 miliar, dengan belanja iklan digital sebesar US$3,64 miliar.\n\nSementara itu, belanja influencer advertising mencapai hampir Rp4 triliun, meningkat 15,6% dibandingkan tahun sebelumnya dan mencakup sekitar 6,7% dari total belanja iklan digital, dengan pertumbuhan influencer marketing sebesar 14,4%.\n\n\"Pemanfaatan kanal digital juga semakin berkembang di sektor pemerintahan, sebagaimana disampaikan oleh Organisation for Economic Co-operation and Development (OECD) dalam publikasinya Reforming Government Communication for the Age of Algorithms (2026), yang menyoroti pergeseran strategi komunikasi pemerintah dengan semakin melibatkan content creator dan komunitas digital,\" jelasnya.\n\nSelain itu, Ia juga meluruskan informasi y",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "雅加达，CNBC印尼 - PT Rans Entertainment Indonesia Tbk (RANS) 对其与多个政府部门和国有企业进行的商业合作进行了回应。RANS 描述了合作的范围以及这些项目的成果。\n\n引用印尼证券交易所（BEI）的信息披露，RANS 管理层表示，RANS 自成立以来就与包括国有企业和政府机构在内的多个客户合作。这些合作关系早在2024年10月拉斐·阿罕默德被任命为特别代表（UKP）之前就已经建立。\n\nRANS 首席执行官娜吉塔·斯拉维娜表示，RANS 自2019年起在媒体、娱乐、内容生产和数字营销领域建立了商业生态系统。其分销规模和受众范围也体现在其数字频道组合中。“自2019年9月至2026年9月，RANS 集团共有1501个客户，包括品牌和分销商，其中最大的收入贡献来自私营客户，”娜吉塔说。\n\n她表示，这种情况表明，RANS 的收入来源不仅依赖于政府客户或某一特定客户群体。\n\n管理层还透露了2024年至2026年间与四个政府部门合作的四个项目。这些项目涉及海洋与渔业部以及文化部。\n\n具体而言，Raffi Ahmad公司与海洋与投资统筹部合作了三项工作，分别涉及罗特伊、卡拉万和纳土纳的活动，以及与文化部的一项合作工作。\n\nRANS解释说，这些合同的价值并非全部转化为公司的利润。因为还涉及各种成本，包括生产、人才、人力、活动组织者、交通、物流以及运营需求等。\n\n从成果来看，这四项工作总共产生了5260万次观看、2480万次印象和580万次互动。\n\nRANS还表示，已经实现了132项合同中约定的154项收益。因此，交付成果的实现率达到了约117%。\n\n娜吉塔还解释说，RANS的商业合作价值需要在国家数字营销行业规模和发展的背景下进行比例分析。根据We Are Social和Meltwater发布的《2026年数字报告》，2025年印尼的广告支出达到69.7亿美元，其中数字广告支出为36.4亿美元。\n\n与此同时，网红广告支出接近4000万亿印尼盾，同比增长15.6%，占总数字广告支出的约6.7%，网红营销增长率为14.4%。",
-      "tags": [
-        "Raffi Ahmad",
-        "BUMN"
-      ],
-      "entities": [
-        "Raffi Ahmad",
-        "BUMN"
-      ],
-      "detail_points": [
-        "Raffi Ahmad公司回应与政府和国企合作，强调合作始于2019年，涵盖媒体、娱乐、内容生产和数字营销等领域。",
-        "公司与多个政府部门和国企合作，包括Kementerian Kelautan dan Perikanan和Kementerian Kebudayaan，涉及Rote、Karawang和Natuna等地的活动。",
-        "合作项目共产生52,6百万观看量、24,8百万印象和5,8百万互动，完成率为117%。",
-        "公司收入来源多元化，不依赖单一客户或政府。"
-      ],
-      "direct_url": "https://www.cnbcindonesia.com/market/20261214061609-17-793782/emiten-raffi-ahmad--rans--buka-suara-soal-proyek-kementerian-dan-bumn",
-      "related_sources": [
-        {
-          "source_name": "CNBC Indonesia 市场",
-          "url": "https://www.cnbcindonesia.com/market/20261214061609-17-793782/emiten-raffi-ahmad--rans--buka-suara-soal-proyek-kementerian-dan-bumn"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "eab4b27b19226f7a"
-      ],
-      "local_image": "images/eab4b27b19226f7a.jpg"
     }
   ]
 }
