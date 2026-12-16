@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T03:54:15.970941+08:00",
+  "generated_at": "2026-12-16T08:08:42.396674+08:00",
   "country": {
     "code": "id",
     "flag": "🇮🇩",
@@ -65,7 +65,7 @@
       "id": "gnews_en_country_7dim",
       "name": "印尼外交防务与社会生态动态",
       "lang": "en",
-      "count": 14,
+      "count": 15,
       "error": null
     },
     {
@@ -79,7 +79,7 @@
       "id": "bing_official",
       "name": "印尼官方机构（BI/OJK/财政部/BPS）",
       "lang": "en",
-      "count": 10,
+      "count": 9,
       "error": null
     },
     {
@@ -100,8 +100,8 @@
       "id": "gnews_en_credit",
       "name": "印尼银行与信用风险",
       "lang": "en",
-      "count": 13,
-      "error": null
+      "count": 0,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "id": "gnews_en_intl",
@@ -128,21 +128,21 @@
       "id": "bing_politics",
       "name": "政局、反腐与国企（Bing）",
       "lang": "en",
-      "count": 9,
+      "count": 10,
       "error": null
     },
     {
       "id": "bing_policy",
       "name": "监管与货币政策（Bing）",
       "lang": "en",
-      "count": 9,
+      "count": 8,
       "error": null
     },
     {
       "id": "bing_trade",
       "name": "资源下游化与关税FDI（Bing）",
       "lang": "en",
-      "count": 9,
+      "count": 10,
       "error": null
     },
     {
@@ -155,57 +155,232 @@
   ],
   "fx": {
     "snap_date": "2026-12-16",
-    "as_of": "2026-12-15 00:02 UTC",
+    "as_of": "2026-12-16 00:02 UTC",
     "source": "OpenER",
     "currency": "IDR",
     "items": [
       {
         "snap_date": "2026-12-16",
         "source": "OpenER",
-        "as_of": "2026-12-15 00:02 UTC",
+        "as_of": "2026-12-16 00:02 UTC",
         "code": "USD",
-        "buy": 18434.148331,
-        "transfer": 18434.148331,
-        "sell": 18434.148331,
-        "chg_pct": 0.0
+        "buy": 18432.534751,
+        "transfer": 18432.534751,
+        "sell": 18432.534751,
+        "chg_pct": -0.008753211545377431
       },
       {
         "snap_date": "2026-12-16",
         "source": "OpenER",
-        "as_of": "2026-12-15 00:02 UTC",
+        "as_of": "2026-12-16 00:02 UTC",
         "code": "CNY",
-        "buy": 2750.652306,
-        "transfer": 2750.652306,
-        "sell": 2750.652306,
-        "chg_pct": 0.0
+        "buy": 2748.12749,
+        "transfer": 2748.12749,
+        "sell": 2748.12749,
+        "chg_pct": -0.09178971818767198
       },
       {
         "snap_date": "2026-12-16",
         "source": "OpenER",
-        "as_of": "2026-12-15 00:02 UTC",
+        "as_of": "2026-12-16 00:02 UTC",
         "code": "EUR",
-        "buy": 19823.8391,
-        "transfer": 19823.8391,
-        "sell": 19823.8391,
-        "chg_pct": 0.0
+        "buy": 19825.515092,
+        "transfer": 19825.515092,
+        "sell": 19825.515092,
+        "chg_pct": 0.008454426973231465
       },
       {
         "snap_date": "2026-12-16",
         "source": "OpenER",
-        "as_of": "2026-12-15 00:02 UTC",
+        "as_of": "2026-12-16 00:02 UTC",
         "code": "JPY",
-        "buy": 113.960532,
-        "transfer": 113.960532,
-        "sell": 113.960532,
-        "chg_pct": 0.0
+        "buy": 113.868343,
+        "transfer": 113.868343,
+        "sell": 113.868343,
+        "chg_pct": -0.08089555075085533
       }
     ]
   },
-  "curated_count": 1,
+  "curated_count": 5,
   "high_shocks": 0,
-  "archive_count": 1570,
+  "archive_count": 1585,
   "pdf": "briefing_latest.pdf",
   "articles": [
+    {
+      "id": "e43348b79938103e",
+      "url": "https://www.cnbcindonesia.com/news/20261216062157-4-794560/dasco-ungkap-hasil-pertemuan-dengan-menkeu-gubernur-bi-jelang-rdg",
+      "source_id": "cnbc_id_news",
+      "source_name": "CNBC Indonesia 政经",
+      "lang": "id",
+      "raw_title": "Dasco Ungkap Hasil Pertemuan dengan Menkeu-Gubernur BI Jelang RDG",
+      "raw_summary": "Wakil Ketua DPR Sufmi Dasco mengadakan rapat dengan pejabat ekonomi untuk membahas stabilitas ekonomi menjelang tahun baru.",
+      "image_url": "https://awsimages.detik.net.id/visual/2026/09/24/gubernur-bank-indonesia-destry-damayanti-dan-menteri-keuangan-suahasil-nazara-saat-mengikuti-rapat-koordinasi-dengan-wakil-ket-1790234924328_169.jpeg?w=1200&q=90",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "fetched_at": "2026-12-16T00:05:55.893970+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "印尼央行行长与财长、国企官员会晤讨论经济稳定",
+      "summary": "印尼央行行长Destry Damayanti与财长Suahasil Nazara、国秘Prasetyo Hadi及Danantara COO Dony Oskaria会晤，讨论经济与财政政策，但未透露具体措施。",
+      "importance": 4,
+      "tags_json": "[\"Bank Indonesia\", \"OJK\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"Bank Indonesia\", \"OJK\", \"Danantara\"]",
+      "first_shown_date": null,
+      "body_text": "Jakarta, CNBC Indonesia - Wakil Ketua Dewan Perwakilan Rakyat Sufmi Dasco Ahmad mengadakan rapat dengan Gubernur Bank Indonesia Destry Damayanti, Menteri Keuangan Suahasil Nazara, Menteri Sekretaris Negara Prasetyo Hadi, serta COO Danantara Dony Oskaria, kemarin Selasa (15/12/2026).\n\nMereka membahas perkembangan keuangan dan ekonomi nasional serta memperkuat koordinasi untuk menjaga stabilitas ekonomi menjelang pergantian tahun. Meski demikian, tidak dijelaskan apa saja langkah-langkah yang bakal ditempuh oleh otoritas moneter dan fiskal untuk menjaga stabilitas ekonomi tersebut.\n\n\"Pertemuan ini menjadi ruang bertukar pandangan mengenai berbagai dinamika ekonomi yang perlu menjadi perhatian bersama,\" ujar Dasco dalam unggahan di akun Instagram, dikutip Rabu (16/12/2026).\n\nSekadar catatan, pemerintah menargetkan pertumbuhan ekonomi sebesar 5,4% dalam Anggaran Pendapatan dan Belanja Negara (APBN) 2026. Sepanjang tahun berjalan, realisasi pertumbuhan ekonomi Indonesia sudah mencapai 5,45% hingga kuartal III-2026.\n\nDari sisi nilai tukar, rupiah kembali mengakhiri perdagangan di zona merah terhadap dolar Amerika Serikat (AS) pada Selasa (15/12/2026). Merujuk data Refinitiv, rupiah ditutup melemah tipis 0,03% ke posisi Rp18.410/US$, setelah mengawali perdagangan dengan pelemahan sebesar 0,08% di level Rp18.420/US$. Sepanjang perdagangan hari ini, mata uang Garuda bergerak di rentang Rp18.400/US$ hingga Rp18.440/US$.\n\nPertemuan antara Dasco, otoritas moneter hingga pemerintah terjadi di sela rapat dewan gubernur (RDG) Bank Indonesia yang terjadi pada 15 Desember 2026 dan 16 Desember 2026. Adapun, Bank Indonesia dijadwalkan mengumumkan keputusan mengenai suku bunga acuan atau BI Rate pada hari ini, Rabu (16/12/2026).\n\nHasil polling CNBC Indonesia terhadap 12 lembaga dan institusi menunjukkan sebanyak enam responden memperkirakan BI Rate akan dipertahankan di level saat ini di 6,00%, sementara enam lainnya memproyeksikan kenaikan sebesar 25 basis poin (bps) menjadi 6,25%. Bahkan, salah satunya tidak menutup kemungkinan BI mengambil langkah lebih agresif dengan menaikkan suku bunga sebesar 50 bps menjadi 6,50%.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "雅加达，CNBC印尼 - 国民代表委员会副主席苏夫米·达斯科·阿卜杜拉姆在2026年12月15日（星期二）与印尼央行行长德斯特里·达马扬提、财政部长苏哈希尔·纳扎拉、国家秘书普拉西托·哈迪以及印尼新设主权财富与国企投资管理基金Danantara的首席运营官多尼·奥克西拉会面。\n\n他们讨论了国家的财政和经济状况，并加强了协调以确保在年末过渡期间经济稳定。尽管如此，没有详细说明中央银行和财政当局将采取哪些措施来维护经济稳定。\n\n\"此次会议成为共同讨论各种经济动态的空间，\"达斯科在Instagram发布的帖子中表示，引用了2026年12月16日（星期三）的报道。\n\n据记载，政府预计2026年国家预算（APBN）中经济增速目标为5.4%。截至2026年第三季度，印尼经济实际增速已达到5.45%。\n\n从汇率角度看，印尼盾在2026年12月15日（星期二）再次在与美国美元的交易中结束于负区间。根据Refinitiv的数据，印尼盾收盘时贬值0.03%，报收于18410印尼盾/1美元，开盘时贬值0.08%，报收于18420印尼盾/1美元。今日交易中，印尼盾的汇率在18400印尼盾/1美元至18440印尼盾/1美元之间波动。\n\n达斯科与中央银行和政府之间的会面发生在2026年12月15日至16日的印尼央行行长会议（RDG）期间。印尼央行计划于2026年12月16日（星期三）宣布关于基准利率或BI-Rate的决定。\n\n对 CNBC 印尼进行的调查结果显示，12 家机构中有 6 家预计基准利率 BI-Rate 将保持在当前水平 6.00%，而另外 6 家则预计利率将上调 25 个基点至 6.25%。甚至有一家机构表示，印尼央行有可能采取更为激进的措施，将利率上调 50 个基点至 6.50%。",
+      "tags": [
+        "Bank Indonesia",
+        "OJK"
+      ],
+      "entities": [
+        "Bank Indonesia",
+        "OJK",
+        "Danantara"
+      ],
+      "detail_points": [
+        "印尼央行行长与财长、国企官员会晤讨论经济稳定",
+        "讨论了经济和金融动态，强调跨部门协调以维护经济稳定",
+        "会晤于12月15日至16日举行",
+        "市场预计印尼央行可能维持或上调基准利率"
+      ],
+      "direct_url": "https://www.cnbcindonesia.com/news/20261216062157-4-794560/dasco-ungkap-hasil-pertemuan-dengan-menkeu-gubernur-bi-jelang-rdg",
+      "related_sources": [
+        {
+          "source_name": "CNBC Indonesia 政经",
+          "url": "https://www.cnbcindonesia.com/news/20261216062157-4-794560/dasco-ungkap-hasil-pertemuan-dengan-menkeu-gubernur-bi-jelang-rdg"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "e43348b79938103e"
+      ],
+      "local_image": "images/e43348b79938103e.jpg"
+    },
+    {
+      "id": "0d39477fdda923b6",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTzdNOUI4c2RPLUg1ZjdVOEJlZno2LTJKUGh2SUlOUkdvdHFQbXZhSXBVNXlkWThYUER6ZWdnQWlzUFdzc3dpbVBHZ3pfZnNNeUhoQUxsUWU1VDBsUGRQMGp0QjREZTBxZjNkclNRTzg2Z1gtZDA0ZVNJZUxTOGl0andtZXZzeDlRa3lmUFgyRkp0dEZhdjRzczJFUXZrT2p1clg1aDlORk9yUQ?oc=5",
+      "source_id": "gnews_en_politics",
+      "source_name": "Tempo.co English",
+      "lang": "en",
+      "raw_title": "G20: Prabowo, MIKTA Leaders Discuss Middle Powers' Role in Global Challenges",
+      "raw_summary": "",
+      "image_url": "https://www.bing.com/th?id=ONUT.vS1Mrd1JkQlvrHqyRwuB0Q&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-15T23:35:05+00:00",
+      "fetched_at": "2026-12-16T00:05:55.893970+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "diplomacy",
+      "title": "G20：普拉博沃与MIKTA领导人讨论中等国家在全球挑战中的作用",
+      "summary": "G20峰会上，印尼总统普拉博沃与MIKTA国家领导人讨论了中等国家在全球挑战中的作用。",
+      "importance": 4,
+      "tags_json": "[\"普拉博沃\", \"MIKTA\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"普拉博沃\", \"MIKTA\"]",
+      "first_shown_date": null,
+      "body_text": "At the G20 Summit in Miami, Prabowo joins MIKTA leaders in promoting multilateralism and stronger cooperation among nations.",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "https://en.tempo.co/read/2125753/g20-prabowo-mikta-leaders-discuss-middle-powers-role-in-global-challenges",
+      "body_zh": "在迈阿密举行的G20峰会上，普拉博沃与MIKTA领导人共同推动多边主义，并促进各国之间的更强合作。",
+      "tags": [
+        "普拉博沃",
+        "MIKTA"
+      ],
+      "entities": [
+        "普拉博沃",
+        "MIKTA"
+      ],
+      "detail_points": [
+        "普拉博沃与MIKTA领导人讨论中等国家在全球挑战中的作用",
+        "在G20峰会上，普拉博沃与其他国家领导人讨论多边主义和国际合作",
+        "强调中等国家在全球挑战中的角色"
+      ],
+      "direct_url": "https://en.tempo.co/read/2125753/g20-prabowo-mikta-leaders-discuss-middle-powers-role-in-global-challenges",
+      "related_sources": [
+        {
+          "source_name": "Tempo.co English",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTzdNOUI4c2RPLUg1ZjdVOEJlZno2LTJKUGh2SUlOUkdvdHFQbXZhSXBVNXlkWThYUER6ZWdnQWlzUFdzc3dpbVBHZ3pfZnNNeUhoQUxsUWU1VDBsUGRQMGp0QjREZTBxZjNkclNRTzg2Z1gtZDA0ZVNJZUxTOGl0andtZXZzeDlRa3lmUFgyRkp0dEZhdjRzczJFUXZrT2p1clg1aDlORk9yUQ?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "0d39477fdda923b6"
+      ],
+      "local_image": "images/0d39477fdda923b6.jpg"
+    },
+    {
+      "id": "3549476c727b2d81",
+      "url": "https://www.cnbcindonesia.com/news/20261215185642-7-794516/potret-buruh-otomotif-tolak-phk-massal-bawa-peti-mati-batu-nisan",
+      "source_id": "cnbc_id_news",
+      "source_name": "CNBC Indonesia 政经",
+      "lang": "id",
+      "raw_title": "Potret Buruh Otomotif Tolak PHK Massal, Bawa Peti Mati-Batu Nisan",
+      "raw_summary": "Dalam aksi protes ini, demonstran berencana akan melakukan mogok kerja pada tahun 2027.",
+      "image_url": "https://awsimages.detik.net.id/visual/2026/12/15/para-pengunjuk-rasa-ksi-protes-saat-volkswagen-menggelar-putaran-negosiasi-upah-terbaru-di-tengah-ketegangan-yang-kian-meningk-1797336051256_169.jpeg?w=1200&q=90",
+      "published_at": "2026-12-15T22:00:00+00:00",
+      "fetched_at": "2026-12-16T00:05:55.893970+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "society",
+      "title": "汽车工人抗议裁员，计划2027年罢工",
+      "summary": "汽车工人在Volkswagen德国工厂进行抗议，计划2027年罢工，抗议裁员和关闭工厂。",
+      "importance": 4,
+      "tags_json": "[\"Volkswagen\", \"IG Metall\"]",
+      "shock_level": "medium",
+      "sentiment": "negative",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"Volkswagen\", \"IG Metall\", \"印尼工人\"]",
+      "first_shown_date": null,
+      "body_text": "Dalam aksi protes ini, demonstran berencana akan melakukan mogok kerja pada tahun 2027.\n\nPara pengunjuk rasa membawa replika peti mati dalam sebuah aksi protes saat Volkswagen menggelar putaran negosiasi upah terbaru, di tengah ketegangan yang terus meningkat dengan serikat pekerja IG Metall terkait restrukturisasi produsen mobil Jerman tersebut, di Zwickau, Jerman, Selasa (15/12/2026). (REUTERS/Axel Schmidt)\n\nDalam aksi protes ini, demonstran berencana akan melakukan mogok kerja pada tahun 2027, di tengah perselisihan yang kian memanas terkait pemutusan hubungan kerja (PHK) dan penutupan lokasi pabrik. (REUTERS/Axel Schmidt)\n\nMelansir dari Reuters, sekitar 4.000 pekerja ikut dalam demonstrasi dipicu oleh rencana perusahaan untuk memangkas sekitar 100.000 lapangan kerja dan kemungkinan menutup empat pabrik. (REUTERS/Axel Schmidt)\n\nVolkswagen saat ini tengah berada di bawah tekanan untuk menekan biaya produksi di Jerman, seiring dengan meningkatnya persaingan dari perusahaan China serta beban biaya tarif impor. (REUTERS/Axel Schmidt)\n\nSituasi ini juga dipandang sebagai ujian bagi model \"ekonomi pasar sosial\" Jerman, yang memadukan upaya maksimalisasi laba dengan pengaruh kuat dari serikat pekerja merupkan sebuah model yang terbukti berhasil selama masa kejayaan ekonomi Jerman. (REUTERS/Axel Schmidt)\n\nKemunduran industri otomotif yang merupakan sektor terpenting bagi Jerman mengancam standar yang telah diperjuangkan selama bertahun-tahun, seperti ketentuan jam kerja 35 jam per minggu. Standar ini bahkan sudah mulai melemah dalam kesepakatan yang dicapai baru-baru ini antara Mercedes-Benz dan para pekerjanya. (REUTERS/Axel Schmidt)\n\n\"Hari ini adalah kesempatan terakhir, atau tidak ada jalan lain,\" ujar kepala negosiator serikat pekerja IG Metall, Thorsten Groeger, kepada para pekerja yang membawa peti mati, batu nisan, dan spanduk. Mereka mengecam pihak manajemen karena dianggap telah mengkhianati komitmen yang sebelumnya telah disepakati. (REUTERS/Axel Schmidt)\n\nSementara itu, ketua dewan pekerja Volkswagen, Daniela Cavallo, menyerukan perombakan jajaran direksi perusahaan, dengan menyatakan bahwa kerja sama dengan kepemimpinan saat ini sudah tidak dimungkinkan lagi. (REUTERS/Axel Schmidt)\n\nDisisi lain Volkswagen meminta para karyawan di Jerman untuk bekerja lebih lama saat dibutuhkan tanpa tambahan bayaran, serta menuntut pembekuan gaji selama dua tahun. Langkah ini merupakan bagian dari serangkaian usulan pemotongan biaya yang menurut perusahaan diperlukan agar biaya operasional mereka dapat bersaing dengan para kompetitor. (REUTERS/Axel Schmidt)\n\nIG Metall menuduh Volkswagen melanggar komitmennya terhadap pabrik-pabrik di Jerman dan meminta para pembuat kebijakan untuk menangani masalah daya saing, di tengah kekhawatiran akan hilangnya puluhan ribu lapangan kerja yang dapat memicu kemunduran industri di Jerman. (REUTERS/Axel Schmidt)",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "在此次抗议活动中，示威者计划在2027年进行罢工。\n\n示威者在大众汽车在德国茨维考举行最新的工资谈判期间，举着棺材的复制品进行抗议，正值与德国汽车制造商大众汽车的工会IG Metall因重组而紧张关系不断升级之际，时间是2026年12月15日。（路透社/Axel Schmidt）\n\n在此次抗议活动中，示威者计划在2027年进行罢工，正值关于裁员和关闭工厂的争议日益激烈之际。（路透社/Axel Schmidt）\n\n据路透社报道，约4000名工人参加了抗议活动，原因是公司计划裁员约10万人，并可能关闭四个工厂。（路透社/Axel Schmidt）\n\n大众汽车目前正面临在德国降低生产成本的压力，这与来自中国公司的竞争加剧以及进口关税成本增加有关。（路透社/Axel Schmidt）\n\n这种情况也被视为对德国‘社会市场经济’模式的考验，这种模式结合了最大化利润的努力和强大的工会影响力，这种模式在德国经济繁荣时期已被证明是成功的。（路透社/Axel Schmidt）\n\n汽车工业的衰退对德国这个至关重要的产业构成了威胁，这可能动摇多年来争取到的标准，比如每周35小时的工作时间。即使是在梅赛德斯-奔驰与工人达成的新协议中，这些标准也开始显得脆弱。 (REUTERS/Axel Schmidt)\n\n\"今天是最后的机会，否则就别无选择，”德国金属工会（IG Metall）的谈判代表Thorsten Groeger对携带棺材、墓碑和横幅的工人说道。他们谴责管理层背叛了先前达成的承诺。 (REUTERS/Axel Schmidt)\n\n与此同时，大众汽车工会主席Daniela Cavallo呼吁对公司董事会进行重组，表示与当前管理层的合作已经不可能。 (REUTERS/Axel Schmidt)\n\n另一方面，大众汽车要求德国员工在需要时延长工作时间而不增加报酬，并要求在接下来的两年内冻结工资。这是一系列旨在降低成本的提议的一部分，公司认为这些措施是必要的，以便与竞争对手在运营成本上保持竞争力。 (REUTERS/Axel Schmidt)\n\n德国金属工会指责大众汽车违背了对德国工厂的承诺，并要求政策制定者解决竞争力问题，以免因数十万个工作岗位的流失导致德国产业的倒退。 (REUTERS/Axel Schmidt)",
+      "tags": [
+        "Volkswagen",
+        "IG Metall"
+      ],
+      "entities": [
+        "Volkswagen",
+        "IG Metall",
+        "印尼工人"
+      ],
+      "detail_points": [
+        "汽车工人计划2027年罢工",
+        "因裁员和工厂关闭计划，约4000名工人计划罢工",
+        "Volkswagen计划裁员约10万人并关闭四个工厂",
+        "德国的‘社会市场经济’模式面临考验"
+      ],
+      "direct_url": "https://www.cnbcindonesia.com/news/20261215185642-7-794516/potret-buruh-otomotif-tolak-phk-massal-bawa-peti-mati-batu-nisan",
+      "related_sources": [
+        {
+          "source_name": "CNBC Indonesia 政经",
+          "url": "https://www.cnbcindonesia.com/news/20261215185642-7-794516/potret-buruh-otomotif-tolak-phk-massal-bawa-peti-mati-batu-nisan"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "3549476c727b2d81"
+      ],
+      "local_image": "images/3549476c727b2d81.jpg"
+    },
     {
       "id": "7194fbd0129a7c44",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUGFpOUdWWVA0eW50aHNTd3poMmhYR2VTS3ZnUlkxRk95RW45YlVSRWFuRFptNnFIUDBmLW5vXzFkVXRsMmJuUlR4dWdhZmZTVVUyTnRRTGtNQjE3TEhfdW95d1MxbURncWt4NHcweTE0czF4NzNGZUdJN3A3YzdRb2RBSGpyTkl6NFUtTG5Ob0ZSTEFhaEs3c01kYVR1UWRsek1KYmZ1Ynh6bzFlQ2daejEySHVXQXBOYUFMU3NEaDJJQnI1RWIzeURTZw?oc=5",
@@ -231,7 +406,7 @@
       "sentiment_score": 0.5,
       "policy_flag": true,
       "entities_json": "[\"Pertamina\", \"马哈卡姆区块\", \"曼帕图气田\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-16",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -259,6 +434,64 @@
         "7194fbd0129a7c44"
       ],
       "local_image": ""
+    },
+    {
+      "id": "bcdd5efb6fa07d08",
+      "url": "https://www.cnbcindonesia.com/market/20261216064423-17-794565/ini-gaji-maksimal-penerima-bantuan-subsidi-upah-2026",
+      "source_id": "cnbc_id_market",
+      "source_name": "CNBC Indonesia 市场",
+      "lang": "id",
+      "raw_title": "Ini Gaji Maksimal Penerima Bantuan Subsidi Upah 2026",
+      "raw_summary": "Pemerintah siapkan program BSU, memberikan Rp600.000 untuk pekerja dengan syarat tertentu. Cek kriteria penerimanya!",
+      "image_url": "https://awsimages.detik.net.id/visual/2026/12/14/suasana-pencairan-bagi-warga-penerima-bantuan-subsidi-upah-bsu-tunai-di-kantor-pos-cabang-jakarta-selatan-fatmawati-jakarta-se-1797236602713_169.jpeg?w=1200&q=90",
+      "published_at": "2026-12-15T23:50:04+00:00",
+      "fetched_at": "2026-12-16T00:05:55.893970+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "society",
+      "title": "印尼政府推出2026年工资补贴计划",
+      "summary": "印尼政府推出Bantuan Subsidi Upah（BSU）计划，向符合条件的工人提供60万印尼盾的现金补贴，以维持购买力和生活需求。",
+      "importance": 3,
+      "tags_json": "[\"Kementerian Ketenagakerjaan\", \"BSU\"]",
+      "shock_level": "low",
+      "sentiment": "positive",
+      "sentiment_score": 0.5,
+      "policy_flag": true,
+      "entities_json": "[\"Kementerian Ketenagakerjaan\", \"BSU\"]",
+      "first_shown_date": null,
+      "body_text": "Jakarta, CNBC Indonesia - Pemerintah kembali menyiapkan program Bantuan Subsidi Upah (BSU) 2026 untuk membantu pekerja dan buruh sebagai bentuk dukungan mempertahankan daya beli dan membantu memenuhi kebutuhan hidup.\n\nMengutip laman resmi Kementerian Ketenagakerjaan (Kemnaker), melalui program ini, pemerintah memberikan bantuan tunai sebesar Rp600.000 kepada pekerja yang memenuhi kriteria sebagai penerima.\n\n\"Program Bantuan Pemerintah berupa subsidi gaji/upah dalam bentuk uang tunai sebesar Rp600.000,\" mengutip website resmi Kemenaker, dikutip Rabu (16/12/2026).\n\nNamun, tidak semua pekerja bisa mendapatkan bantuan tersebut. Pemerintah menetapkan sejumlah persyaratan yang harus dipenuhi calon penerima BSU 2026.\n\nSalah satu kriteria utamanya adalah pekerja harus memiliki gaji atau upah paling banyak Rp3,5 juta per bulan atau sebesar Upah Minimum Provinsi (UMP) maupun Upah Minimum Kabupaten/Kota (UMK).\n\nSelain batas penghasilan, calon penerima juga harus merupakan Warga Negara Indonesia (WNI) yang dibuktikan dengan kepemilikan Nomor Induk Kependudukan (NIK).\n\nPekerja juga diwajibkan tercatat sebagai peserta aktif program jaminan sosial ketenagakerjaan BPJS Ketenagakerjaan dalam kategori Penerima Upah (PU) sampai dengan Agustus 2026.\n\nArtinya, status kepesertaan BPJS Ketenagakerjaan menjadi salah satu aspek penting dalam menentukan kelayakan pekerja untuk memperoleh bantuan tersebut.\n\nKemnaker juga menetapkan prioritas penerima BSU 2026 bagi pekerja atau buruh yang tidak sedang menerima Program Keluarga Harapan (PKH) pada periode sebelum penyaluran BSU dilakukan.\n\nDi samping itu, bantuan ini tidak diperuntukkan bagi Aparatur Sipil Negara (ASN), prajurit Tentara Nasional Indonesia (TNI), maupun anggota Kepolisian Negara Republik Indonesia (Polri).\n\nDengan demikian, terdapat lima persyaratan utama yang perlu diperhatikan pekerja untuk memperoleh BSU 2026, yakni:\n\nWarga Negara Indonesia (WNI) yang dibuktikan dengan Nomor Induk Kependudukan (NIK).\n\nPeserta aktif BPJS Ketenagakerjaan kategori Penerima Upah (PU) sampai dengan Agustus 2026.\n\nMemiliki gaji atau upah maksimal Rp3,5 juta per bulan atau sebesar UMP/UMK.\n\nDiprioritaskan tidak sedang menerima PKH pada periode sebelum penyaluran BSU dilakukan.\n\nBukan ASN, anggota TNI, maupun anggota Polri.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "雅加达， CNBC 印度尼西亚 - 印尼政府再次准备推出2026年工资补贴计划（BSU），以帮助工人和劳工，作为维持购买力和帮助满足生活需求的支持措施。\n\n根据劳动与社会保障部（Kemnaker）官方网站的信息，通过该计划，政府将向符合条件的工人提供60万印尼盾的现金补贴。\n\n\"政府提供的工资补贴计划将以现金形式提供，金额为60万印尼盾，\" 据劳动与社会保障部官方网站信息，于2026年12月16日引用。\n\n然而，并非所有工人都能获得该补贴。政府为2026年工资补贴计划的受益人设定了若干条件。\n\n其中一项主要条件是，工人每月的工资或薪资不得超过350万印尼盾，相当于省级最低工资（UMP）或县级最低工资（UMK）。\n\n除了收入上限，申请人还必须是印尼公民，需通过持有身份证号码（NIK）来证明。\n\n工人还必须在截至2026年8月的期间内作为参与BPJS Ketenagakerjaan的社会保障计划的活跃参与者，属于受薪者（PU）类别进行注册。\n\n这意味着，BPJS Ketenagakerjaan的参保状态成为确定工人是否有资格获得该补助的一个重要因素。\n\n劳动部还规定了2026年工资补贴（BSU）的优先接收对象，即在发放工资补贴期间未接受“希望家庭计划”（PKH）的工人或雇员。\n\n此外，这项补助不适用于公务员（ASN）、印尼国防军（TNI）成员或印尼国家警察（Polri）成员。\n\n因此，工人需要满足五个主要条件才能获得2026年工资补贴，即：\n\n持有印尼国籍（WNI），并以身份证号码（NIK）证明。",
+      "tags": [
+        "Kementerian Ketenagakerjaan",
+        "BSU"
+      ],
+      "entities": [
+        "Kementerian Ketenagakerjaan",
+        "BSU"
+      ],
+      "detail_points": [
+        "印尼政府推出2026年工资补贴计划，向符合条件的工人提供60万印尼盾的现金补贴。",
+        "补贴对象需满足月收入不超过相关万印尼盾或当地最低工资标准，且为印尼公民并持有NIK。",
+        "补贴不适用于公务员、军人和警察。",
+        "该计划旨在维持购买力并满足基本生活需求。"
+      ],
+      "direct_url": "https://www.cnbcindonesia.com/market/20261216064423-17-794565/ini-gaji-maksimal-penerima-bantuan-subsidi-upah-2026",
+      "related_sources": [
+        {
+          "source_name": "CNBC Indonesia 市场",
+          "url": "https://www.cnbcindonesia.com/market/20261216064423-17-794565/ini-gaji-maksimal-penerima-bantuan-subsidi-upah-2026"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "bcdd5efb6fa07d08"
+      ],
+      "local_image": "images/bcdd5efb6fa07d08.jpg"
     }
   ]
 }

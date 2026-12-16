@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T03:50:32.618306+08:00",
+  "generated_at": "2026-12-16T08:11:00.025346+08:00",
   "country": {
     "code": "th",
     "flag": "🇹🇭",
@@ -58,7 +58,7 @@
       "id": "gnews_zh_finance",
       "name": "中文泰国政经快讯",
       "lang": "zh",
-      "count": 11,
+      "count": 14,
       "error": null
     },
     {
@@ -79,35 +79,35 @@
       "id": "bing_macro",
       "name": "宏观与泰铢股市（Bing）",
       "lang": "en",
-      "count": 11,
+      "count": 10,
       "error": null
     },
     {
       "id": "bing_politics",
       "name": "政局与宪政治理（Bing）",
       "lang": "en",
-      "count": 11,
+      "count": 9,
       "error": null
     },
     {
       "id": "gnews_en_trade",
       "name": "泰国关税与BOI外资",
       "lang": "en",
-      "count": 5,
+      "count": 6,
       "error": null
     },
     {
       "id": "gnews_en_country_7dim",
       "name": "泰国外交防务与社会生态动态",
       "lang": "en",
-      "count": 9,
+      "count": 8,
       "error": null
     },
     {
       "id": "gnews_en_policy",
       "name": "泰国央行与监管线索",
       "lang": "en",
-      "count": 11,
+      "count": 9,
       "error": null
     },
     {
@@ -128,75 +128,930 @@
       "id": "gnews_en_credit",
       "name": "泰国银行与企业信用",
       "lang": "en",
-      "count": 0,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "count": 4,
+      "error": null
     },
     {
       "id": "bing_policy",
       "name": "货币与金融监管（Bing）",
       "lang": "en",
-      "count": 11,
+      "count": 10,
       "error": null
     },
     {
       "id": "bing_credit",
       "name": "银行与企业债信用（Bing）",
       "lang": "en",
-      "count": 10,
+      "count": 8,
       "error": null
     }
   ],
   "fx": {
     "snap_date": "2026-12-16",
-    "as_of": "2026-12-15 00:02 UTC",
+    "as_of": "2026-12-16 00:02 UTC",
     "source": "OpenER",
     "currency": "THB",
     "items": [
       {
         "snap_date": "2026-12-16",
         "source": "OpenER",
-        "as_of": "2026-12-15 00:02 UTC",
+        "as_of": "2026-12-16 00:02 UTC",
         "code": "USD",
-        "buy": 34.062425,
-        "transfer": 34.062425,
-        "sell": 34.062425,
-        "chg_pct": 0.0
+        "buy": 33.964058,
+        "transfer": 33.964058,
+        "sell": 33.964058,
+        "chg_pct": -0.28878448906675347
       },
       {
         "snap_date": "2026-12-16",
         "source": "OpenER",
-        "as_of": "2026-12-15 00:02 UTC",
+        "as_of": "2026-12-16 00:02 UTC",
         "code": "CNY",
-        "buy": 5.082626,
-        "transfer": 5.082626,
-        "sell": 5.082626,
-        "chg_pct": 0.0
+        "buy": 5.06374,
+        "transfer": 5.06374,
+        "sell": 5.06374,
+        "chg_pct": -0.37157957323635815
       },
       {
         "snap_date": "2026-12-16",
         "source": "OpenER",
-        "as_of": "2026-12-15 00:02 UTC",
+        "as_of": "2026-12-16 00:02 UTC",
         "code": "EUR",
-        "buy": 36.630281,
-        "transfer": 36.630281,
-        "sell": 36.630281,
-        "chg_pct": 0.0
+        "buy": 36.530784,
+        "transfer": 36.530784,
+        "sell": 36.530784,
+        "chg_pct": -0.27162499790815015
       },
       {
         "snap_date": "2026-12-16",
         "source": "OpenER",
-        "as_of": "2026-12-15 00:02 UTC",
+        "as_of": "2026-12-16 00:02 UTC",
         "code": "JPY",
-        "buy": 0.210575,
-        "transfer": 0.210575,
-        "sell": 0.210575,
-        "chg_pct": 0.0
+        "buy": 0.209815,
+        "transfer": 0.209815,
+        "sell": 0.209815,
+        "chg_pct": -0.3609165380505808
       }
     ]
   },
-  "curated_count": 0,
+  "curated_count": 15,
   "high_shocks": 0,
-  "archive_count": 1052,
+  "archive_count": 1078,
   "pdf": "briefing_latest.pdf",
-  "articles": []
+  "articles": [
+    {
+      "id": "9a05575ee38fb5c7",
+      "url": "https://www.bangkokpost.com/business/general/3373305/tceb-banking-on-festival-economy",
+      "source_id": "bangkokpost_biz",
+      "source_name": "Bangkok Post 商业",
+      "lang": "en",
+      "raw_title": "TCEB banking on festival economy",
+      "raw_summary": "Thailand's festival economy and the number of participants are expected to grow by 10-20% next year, driven by international events and efforts to attract new events, according to the Thailand Convention and Exhibition Bureau (TCEB).",
+      "image_url": "https://www.bing.com/th?id=ONUT.nBvyNVZdYqKq8sbSzgzvcA&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-15T23:22:00+00:00",
+      "fetched_at": "2026-12-16T00:06:03.378976+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "泰国节庆经济预期增长10-20%",
+      "summary": "泰国节庆经济预计明年增长10-20%，得益于国际活动和新活动的吸引。",
+      "importance": 4,
+      "tags_json": "[\"Thailand Convention and Exhibition Bureau (TCEB)\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.6,
+      "policy_flag": false,
+      "entities_json": "[\"Thailand Convention and Exhibition Bureau (TCEB)\"]",
+      "first_shown_date": null,
+      "body_text": "Thailand's festival economy and the number of participants are expected to grow by 10-20% next year, driven by international events and efforts to attract new events, according to the Thailand Convention and Exhibition Bureau (TCEB).",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "泰国节庆经济和参与者数量预计明年增长10-20%，泰国会议与展览局（TCEB）表示，这一增长动力来自于国际活动以及吸引新活动的努力。",
+      "tags": [
+        "Thailand Convention and Exhibition Bureau (TCEB)"
+      ],
+      "entities": [
+        "Thailand Convention and Exhibition Bureau (TCEB)"
+      ],
+      "detail_points": [
+        "泰国节庆经济预计增长10-20%，受国际活动和新活动吸引推动。",
+        "泰国会展局（TCEB）预测明年节庆经济将增长10-20%。",
+        "泰国政府正努力吸引更多国际活动和新活动参与。"
+      ],
+      "direct_url": "https://www.bangkokpost.com/business/general/3373305/tceb-banking-on-festival-economy",
+      "related_sources": [
+        {
+          "source_name": "Bangkok Post 商业",
+          "url": "https://www.bangkokpost.com/business/general/3373305/tceb-banking-on-festival-economy"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "9a05575ee38fb5c7"
+      ],
+      "local_image": "images/9a05575ee38fb5c7.jpg"
+    },
+    {
+      "id": "c9f41f45b5f38f26",
+      "url": "https://www.bangkokpost.com/business/general/3373095/consumer-confidence-up-in-november-amid-cheaper-energy",
+      "source_id": "bangkokpost_biz",
+      "source_name": "Bangkok Post 商业",
+      "lang": "en",
+      "raw_title": "Consumer confidence up in November amid cheaper energy",
+      "raw_summary": "The Consumer Confidence Index (CCI) rose to 52.5 in November from 50.9 in October, partly due to cheaper energy prices, according to the Center for Economic and Business Forecasting at the University of the Thai Chamber of Commerce (UTCC).",
+      "image_url": "https://www.bing.com/th?id=ONUT.OihualVvPKkh7scw-o2cxw&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-15T22:52:00+00:00",
+      "fetched_at": "2026-12-16T00:06:03.378976+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "11月消费者信心指数上升",
+      "summary": "11月泰国消费者信心指数升至52.5，部分原因是能源价格下降。",
+      "importance": 4,
+      "tags_json": "[\"Consumer Confidence Index (CCI)\", \"University of the Thai Chamber of Commerce (UTCC)\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.7,
+      "policy_flag": false,
+      "entities_json": "[\"Consumer Confidence Index (CCI)\", \"University of the Thai Chamber of Commerce (UTCC)\"]",
+      "first_shown_date": null,
+      "body_text": "The Consumer Confidence Index (CCI) rose to 52.5 in November from 50.9 in October, partly due to cheaper energy prices, according to the Center for Economic and Business Forecasting at the University of the Thai Chamber of Commerce (UTCC).",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "泰国商会大学（UTCC）经济与商业预测中心表示，11月消费者信心指数（CCI）从10月的50.9上升至52.5，部分原因是能源价格下降。",
+      "tags": [
+        "Consumer Confidence Index (CCI)",
+        "University of the Thai Chamber of Commerce (UTCC)"
+      ],
+      "entities": [
+        "Consumer Confidence Index (CCI)",
+        "University of the Thai Chamber of Commerce (UTCC)"
+      ],
+      "detail_points": [
+        "相关月泰国消费者信心指数上升至相关，较上月增长相关。",
+        "消费者信心指数上升部分归因于能源价格下降。",
+        "泰国商业预测中心指出消费者信心有所提升。"
+      ],
+      "direct_url": "https://www.bangkokpost.com/business/general/3373095/consumer-confidence-up-in-november-amid-cheaper-energy",
+      "related_sources": [
+        {
+          "source_name": "Bangkok Post 商业",
+          "url": "https://www.bangkokpost.com/business/general/3373095/consumer-confidence-up-in-november-amid-cheaper-energy"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "c9f41f45b5f38f26"
+      ],
+      "local_image": "images/c9f41f45b5f38f26.jpg"
+    },
+    {
+      "id": "f23cc39d696bf568",
+      "url": "https://www.bangkokpost.com/business/general/3373255/cabinet-okays-tax-on-dietary-liquid-supplements",
+      "source_id": "bangkokpost_biz",
+      "source_name": "Bangkok Post 商业",
+      "lang": "en",
+      "raw_title": "Cabinet okays tax on dietary liquid supplements",
+      "raw_summary": "The cabinet has approved the imposition of excise tax on beverages registered as dietary supplements to ensure fair competition with manufacturers of functional drinks, which are already subject to excise tax.",
+      "image_url": "https://www.bing.com/th?id=ONUT.n_zsc-hnT2IK0oxPMAhTtA&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-15T22:39:00+00:00",
+      "fetched_at": "2026-12-16T00:06:03.378976+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "内阁批准对膳食补充饮料征税",
+      "summary": "内阁批准对注册为膳食补充剂的饮料征税，以确保与已征税的功能饮料公平竞争。",
+      "importance": 4,
+      "tags_json": "[\"泰国内阁\", \"膳食补充饮料\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"泰国内阁\", \"膳食补充饮料\", \"功能饮料\"]",
+      "first_shown_date": null,
+      "body_text": "The cabinet has approved the imposition of excise tax on beverages registered as dietary supplements to ensure fair competition with manufacturers of functional drinks, which are already subject to excise tax.",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "内阁已批准对注册为膳食补充饮料的饮品征收消费税，以确保与已征收消费税的功能饮料制造商之间的公平竞争。",
+      "tags": [
+        "泰国内阁",
+        "膳食补充饮料"
+      ],
+      "entities": [
+        "泰国内阁",
+        "膳食补充饮料",
+        "功能饮料"
+      ],
+      "detail_points": [
+        "泰国内阁批准对膳食补充饮料征税。",
+        "此措施旨在与已征税的功能饮料制造商保持公平竞争。",
+        "膳食补充饮料将被征收消费税。"
+      ],
+      "direct_url": "https://www.bangkokpost.com/business/general/3373255/cabinet-okays-tax-on-dietary-liquid-supplements",
+      "related_sources": [
+        {
+          "source_name": "Bangkok Post 商业",
+          "url": "https://www.bangkokpost.com/business/general/3373255/cabinet-okays-tax-on-dietary-liquid-supplements"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "f23cc39d696bf568"
+      ],
+      "local_image": "images/f23cc39d696bf568.jpg"
+    },
+    {
+      "id": "9f84a68a5be809ef",
+      "url": "https://www.bangkokpost.com/thailand/general/3373250/yims-lawyers-challenge-asset-freezes",
+      "source_id": "bangkokpost_top",
+      "source_name": "Bangkok Post 头条",
+      "lang": "en",
+      "raw_title": "Yim's lawyers challenge asset freezes",
+      "raw_summary": "Lawyers representing Yim Leak and his family accused Thai authorities of violating their clients' rights to due process and the presumption of innocence, questioning the legal and evidentiary grounds for asset freezes linked to suspected scam-related activities and money laundering.",
+      "image_url": "https://www.bing.com/th?id=ONUT.beRAxEhLpRgry8d-TtDV0w&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-15T22:30:00+00:00",
+      "fetched_at": "2026-12-16T00:06:03.378976+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "politics",
+      "title": "Yim律师质疑资产冻结合法性",
+      "summary": "Yim Leak及其家人的律师质疑泰国当局冻结资产的行为，认为侵犯了被告的正当程序权和无罪推定权。",
+      "importance": 4,
+      "tags_json": "[\"Yim Leak\", \"泰国当局\"]",
+      "shock_level": "medium",
+      "sentiment": "negative",
+      "sentiment_score": 0.5,
+      "policy_flag": true,
+      "entities_json": "[\"Yim Leak\", \"泰国当局\", \"资产冻结\"]",
+      "first_shown_date": null,
+      "body_text": "Lawyers representing Yim Leak and his family accused Thai authorities of violating their clients' rights to due process and the presumption of innocence, questioning the legal and evidentiary grounds for asset freezes linked to suspected scam-related activities and money laundering.",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "Yim Leak及其家人的代理律师指责泰国当局侵犯了其客户的正当程序权利和无罪推定原则，质疑与涉嫌欺诈活动和洗钱相关的资产冻结的法律和证据基础。",
+      "tags": [
+        "Yim Leak",
+        "泰国当局"
+      ],
+      "entities": [
+        "Yim Leak",
+        "泰国当局",
+        "资产冻结"
+      ],
+      "detail_points": [
+        "Yim律师及其家人代理律师质疑泰国当局冻结资产的合法性和证据基础，认为侵犯了被告的正当程序权和无罪推定权。",
+        "泰国当局因涉嫌欺诈和洗钱活动冻结了Yim及其家人的资产。",
+        "Yim及其家人代理律师对资产冻结的法律和证据基础提出质疑。",
+        "此事件可能影响泰国司法系统的公信力和投资者信心。"
+      ],
+      "direct_url": "https://www.bangkokpost.com/thailand/general/3373250/yims-lawyers-challenge-asset-freezes",
+      "related_sources": [
+        {
+          "source_name": "Bangkok Post 头条",
+          "url": "https://www.bangkokpost.com/thailand/general/3373250/yims-lawyers-challenge-asset-freezes"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "9f84a68a5be809ef"
+      ],
+      "local_image": "images/9f84a68a5be809ef.jpg"
+    },
+    {
+      "id": "b45d98ed779d5ad6",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMVR4NnYzZ05jY0l6YmoxSmdTNktjYkZ3aklsQTd0TDlfRHVXWl9LNXNWNkY4ak1sNFBRR0dEQ21Hc0RMY0I2OWNpT2gyT2dBQ2FTMGtwRkUteEs4YW9maVR6TXg5dGZQYVB3OXJTVl82OWtTdDFvZVMzYmtaSFdCOGFhZC1SY2twQnB2clVDcHJ6UV94?oc=5",
+      "source_id": "gnews_en_policy",
+      "source_name": "Bangkok Post",
+      "lang": "en",
+      "raw_title": "Thai-US interest rate gap set to widen",
+      "raw_summary": "",
+      "image_url": "https://www.bing.com/th?id=ONUT.HLBfQdsUVPGeRZzrrXkgCg&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-15T22:22:00+00:00",
+      "fetched_at": "2026-12-16T00:06:03.378976+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "泰美利率差将扩大",
+      "summary": "泰国和美国之间的利率差距将扩大。",
+      "importance": 4,
+      "tags_json": "[\"泰国\", \"美国\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"泰国\", \"美国\", \"利率差距\"]",
+      "first_shown_date": null,
+      "body_text": "The widening gap between Thai and US policy rates is expected to reach its highest level in nearly three decades, putting further pressure on the baht and potentially driving it down to 34.50 per US ...",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "https://www.bangkokpost.com/business/general/3373315/thaius-interest-rate-gap-set-to-widen",
+      "body_zh": "泰美政策利率差距预计将达到近三十年来的最高水平，进一步对泰铢造成压力，并可能使其贬值至每美元34.50左右...",
+      "tags": [
+        "泰国",
+        "美国"
+      ],
+      "entities": [
+        "泰国",
+        "美国",
+        "利率差距"
+      ],
+      "detail_points": [
+        "泰美利率差预计将达到近相关年来最高水平，可能导致泰铢进一步贬值至每美元相关。",
+        "泰美利率差的扩大将给泰铢带来更大压力。",
+        "利率差扩大可能影响泰国金融市场稳定和汇率走势。",
+        "泰国央行可能需要采取措施应对利率差扩大的影响。"
+      ],
+      "direct_url": "https://www.bangkokpost.com/business/general/3373315/thaius-interest-rate-gap-set-to-widen",
+      "related_sources": [
+        {
+          "source_name": "Bangkok Post",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMVR4NnYzZ05jY0l6YmoxSmdTNktjYkZ3aklsQTd0TDlfRHVXWl9LNXNWNkY4ak1sNFBRR0dEQ21Hc0RMY0I2OWNpT2gyT2dBQ2FTMGtwRkUteEs4YW9maVR6TXg5dGZQYVB3OXJTVl82OWtTdDFvZVMzYmtaSFdCOGFhZC1SY2twQnB2clVDcHJ6UV94?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "b45d98ed779d5ad6"
+      ],
+      "local_image": "images/b45d98ed779d5ad6.jpg"
+    },
+    {
+      "id": "027143f03468d14e",
+      "url": "https://www.bangkokpost.com/property/3373285/bangkok-condo-market-to-see-intense-competition-in-2027",
+      "source_id": "bangkokpost_top",
+      "source_name": "Bangkok Post 头条",
+      "lang": "en",
+      "raw_title": "Bangkok condo market to see intense competition in 2027",
+      "raw_summary": "Bangkok's condominium market will face intense competition in 2027 as weak purchasing power weighs on monthly absorption rates across all price segments, according to real estate research and consulting firm Terra Media and Consulting Co.",
+      "image_url": "https://static.bangkokpost.com/media/content/dcx/2026/12/16/6343920_700.jpg",
+      "published_at": "2026-12-15T22:12:00+00:00",
+      "fetched_at": "2026-12-16T00:06:03.378976+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "2027年曼谷公寓市场竞争激烈",
+      "summary": "2027年曼谷公寓市场竞争将非常激烈，由于购买力疲软，各价格段的月吸收率都将受到影响。",
+      "importance": 4,
+      "tags_json": "[\"曼谷公寓市场\", \"购买力\"]",
+      "shock_level": "medium",
+      "sentiment": "negative",
+      "sentiment_score": 0.4,
+      "policy_flag": true,
+      "entities_json": "[\"曼谷公寓市场\", \"购买力\", \"月吸收率\"]",
+      "first_shown_date": null,
+      "body_text": "Bangkok's condominium market will face intense competition in 2027 as weak purchasing power weighs on monthly absorption rates across all price segments, according to real estate research and consulting firm Terra Media and Consulting Co.\n\n.ytic eht fo strikstuo eht no snoitacol dna stnemges elbadroffa sdrawot sucof rieht detfihs srepoleved sa 6202 fo flah dnoces eht ni dewols sehcnual odnoc wen dias ,rotcerid gniganam s'ynapmoc eht ,eedkapgnoW artimuS\n\n.dias ehs \",rewop gnisahcrup eligarf gnitcelfer ,reit ecirp yreve ssorca enilced ot deunitnoc setar noitprosba ylhtnom ,6202 fo flah rettal eht ni sehcnual wen kcab delacs srepoleved hguohtlA\"\n\n.ertem erauqs rep thab 000,48 fo ecirp elaserp egareva na ta stinu 000,43 gnisirpmoc ,kokgnaB retaerG ni dehcnual erew stcejorp muinimodnoc wen 64 taht dewohs 6202 fo retrauq driht eht rof ataD\n\n.retrauq driht eht ni stinu 008,5 dna retrauq dnoces eht ni stinu 005,4 ot retrauq tsrif eht ni stinu 006,12 morf degnulp sehcnual ylretrauQ\n\n.6202 fo shtnom enin tsrif eht gnirud stinu 003,32 rof detnuocca hcihw ,m qs rep thab 000,08 woleb decirp ,tnemges tegdub eht ni detartnecnoc ylivaeh deniamer ylppus weN\n\n.stinu 007,3 htiw ,tnemges thab 000,001–000,08 eht dna ,stinu 007,5 gnisirpmoc ,tnemges m qs rep thab 000,051–000,001 eht yb dewollof saw sihT\n\n.thab 000,002 evoba decirp stinu 001,1 htiw derapmoc ,egnar thab 000,002–000,051 eht ni dehcnual erew stinu 63 ylno ,elihwnaeM\n\n.stinu 000,2 htiw ,nohtnomahttuhP–eaK gnaB–mesaktehP dna ;stinu 002,3 htiw ,iamakkE–rolgnohT–moldihC–tivmuhkuS ;stinu 005,3 htiw ,tebihtanattaR–neuhcahcarP–kahcutahC ;stinu 006,7 htiw ,inahT muhtaP ;stinu 007,8 htiw ,tewarP–noT gnolhK–nrakanattaP erew sehcnual wen rof senoz gnidael evif ehT\n\n.m qs rep thab 000,48 ta tebihtanattaR–neuhcahcarP–kahcutahC yb dewollof ,m qs rep thab 000,092 ta ecirp elaserp egareva tsehgih eht dedrocer iamakkE–rolgnohT–moldihC–tivmuhkuS\n\n.m qs rep thab 000,24 ta inahT muhtaP dna m qs rep thab 000,66 ta tewarP–noT gnolhK–nrakanattaP yb dewollof ,m qs rep thab 000,86 ta driht deknar nohtnomahttuhP–eaK gnaB–mesaktehP\n\n.6202 fo retrauq driht eht ni stinu 6.6 ot 3202 fo retrauq driht eht ni htnom rep tcejorp rep stinu 4.11 fo kaep a morf ylidaets denilced noitprosba muinimodnoc llarevO\n\n.tnemges thab 000,001–000,08 eht ni stinu 2.8 dna tnemges thab 000,08–000,06 eht ni tcejorp rep stinu 9 degareva noitprosba ylhtnom erehw ,tekcarb m qs rep thab 000,001–000,06 eht ni detartnecnoc deniamer dnameD\n\n.egnar thab 000,001–000,08 eht ni stinu 000,53 dna tekcarb thab 000,08–000,06 eht ni gniniamer stinu 000,14 htiw ,seirotnevni dlosnu tsegral eht deirrac osla stnemges elbadroffa eseht ,revewoH\n\n.stinu 000,42 fo ylppus latot a fo tuo stinu dlosnu 000,8 htiw ,htnom rep tcejorp rep stinu 1.3 fo etar noitprosba hsigguls a dedrocer iamakkE–rolgnohT–moldihC–tivmuhkuS sa hcus snoitacol ytic-renni ,tsartnoc nI\n\n.tcejorp rep stinu 02–7 fo setar noitprosba ylhtnom gnidrocer ,stops thgirb sa degreme seitisrevinu raen saera dna iruB nohT ni snoitacol detneiro-tisnart ,nwodwols tekram redaorb eht etipseD\n\n.tawaskuS–anaruB taR dna eaK gnaB–arhP ahT yb dewollof ,htnom rep tcejorp rep stinu 4.11 fo etar noitprosba egareva na htiw tekram eh",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "2027年，曼谷公寓市场竞争将异常激烈，由于购买力疲弱，所有价格段的月吸收率都将承压，根据房地产研究与咨询公司Terra Media and Consulting Co.的预测。\n\nehcty fo tsircid eht no snoitacol dna stnemges elbadroffa sdrawot sucof rieht detfihs srepoleved sa 6202 fo flah dnoces eht ni dewols sehcnual odnoc wen dias ,rotcerid gniganam s'ynapmoc eht ,eedkapgnoW artimuS\n\ndias ehs \",rewop gnisahcrup eligarf gnitcelfer ,reit ecirp yreve ssorca enilced ot deunitnoc setar noitprosba ylhtnom ,6202 fo flah rettal eht ni sehcnual wen kcab delacs srepoleved hguohtlA\"\n\nertem erauqs rep thab 000,48 fo ecirp elaserp egareva na ta stinu 000,43 gnisirpmoc ,kokgnaB retaerG ni dehcnual erew stcejorp muinimodnoc wen 64 taht dewohs 6202 fo retrauq driht eht rof ataD\n\nretrauq driht eht ni stinu 008,5 dna retrauq dnoces eht ni stinu 005,4 ot retrauq tsrif eht ni stinu 006,12 morf degnulp sehcnual ylretrauQ\n\n6202 fo shtnom enin tsrif eht gnirud stinu 003,32 rof detnuocca hcihw ,m qs rep thab 000,08 woleb decirp ,tnemges tegdub eht ni detartnecnoc ylivaeh deniamer ylppus weN\n\n截至2027年，公寓供应量为73,001–80,001套，而公寓需求量为75,005–51,001套，表明市场供大于求。\n\n供应量为1,100套，需求量为2,002–51,002套，表明需求量在2006年达到顶峰后有所下降。\n\n供应量为200套，需求量为2,300套，表明需求量在2005年达到顶峰后有所下降。供应量为5,300套，需求量为6,700套，表明需求量在2004年达到顶峰后有所下降。供应量为7,800套，需求量为8,600套，表明需求量在2003年达到顶峰后有所下降。\n\n需求量为48,000套，供应量为2,000套，表明需求量在2002年达到顶峰后有所下降。需求量为92,000套，供应量为48,000套，表明需求量在2001年达到顶峰后有所下降。\n\n供应量为24,000套，需求量为66,000套，表明需求量在2000年达到顶峰后有所下降。供应量为86,000套，需求量为2,320套，表明需求量在1998年达到顶峰后有所下降。\n\n2002年，公寓供应量为6.6万套，而2002年公寓需求量为3.2万套，表明需求量在1997年达到顶峰后有所下降。",
+      "tags": [
+        "曼谷公寓市场",
+        "购买力"
+      ],
+      "entities": [
+        "曼谷公寓市场",
+        "购买力",
+        "月吸收率"
+      ],
+      "detail_points": [],
+      "direct_url": "https://www.bangkokpost.com/property/3373285/bangkok-condo-market-to-see-intense-competition-in-2027",
+      "related_sources": [
+        {
+          "source_name": "Bangkok Post 头条",
+          "url": "https://www.bangkokpost.com/property/3373285/bangkok-condo-market-to-see-intense-competition-in-2027"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "027143f03468d14e"
+      ],
+      "local_image": "images/027143f03468d14e.jpg"
+    },
+    {
+      "id": "d4999bbc3d323abd",
+      "url": "https://www.bangkokpost.com/business/motoring/3373175/motor-expo-sees-recordhigh-vehicle-bookings-over-12-days",
+      "source_id": "bangkokpost_biz",
+      "source_name": "Bangkok Post 商业",
+      "lang": "en",
+      "raw_title": "Motor Expo sees record-high vehicle bookings over 12 days",
+      "raw_summary": "Vehicle bookings during the 12-day Motor Expo have reached 94,871 cars and 11,757 motorcycles, marking an all-time high since the event began.",
+      "image_url": "https://www.bing.com/th?id=ONUT.5xUmvG2DKDZVChlSuzeUPg&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-15T22:00:00+00:00",
+      "fetched_at": "2026-12-16T00:06:03.378976+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "曼谷车展创纪录销量",
+      "summary": "曼谷车展创纪录销量，具体细节与最新进展请查阅原文报道。",
+      "importance": 4,
+      "tags_json": "[\"Motor Expo\", \"Bangkok Post 商业\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.7,
+      "policy_flag": false,
+      "entities_json": "[\"Motor Expo\", \"Bangkok Post 商业\"]",
+      "first_shown_date": null,
+      "body_text": "Vehicle bookings during the 12-day Motor Expo have reached 94,871 cars and 11,757 motorcycles, marking an all-time high since the event began.",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "为期12天的曼谷车展期间，车辆预订量达到94,871辆汽车和11,757辆摩托车，创下该活动举办以来的历史新高。",
+      "tags": [
+        "Motor Expo",
+        "Bangkok Post 商业"
+      ],
+      "entities": [
+        "Motor Expo",
+        "Bangkok Post 商业"
+      ],
+      "detail_points": [
+        "曼谷车展创纪录销量，94,871 辆汽车和 11,757 辆摩托车创下历史新高。",
+        "此次销量超过以往任何一届。",
+        "反映了泰国汽车市场需求旺盛。"
+      ],
+      "direct_url": "https://www.bangkokpost.com/business/motoring/3373175/motor-expo-sees-recordhigh-vehicle-bookings-over-12-days",
+      "related_sources": [
+        {
+          "source_name": "Bangkok Post 商业",
+          "url": "https://www.bangkokpost.com/business/motoring/3373175/motor-expo-sees-recordhigh-vehicle-bookings-over-12-days"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "d4999bbc3d323abd"
+      ],
+      "local_image": "images/d4999bbc3d323abd.jpg"
+    },
+    {
+      "id": "7be0c28d2afd270a",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNampLSS1tZFhMYzlHTlJBOV9tTUVCdU0wM29jNFJyUko0TVphaEotV0pwRlhrcURXaHpORDVmN2c5Y1pIT0ZUUGtFc21UMHlCZnlyM2NEUEw3TXlDMldJa3Z2Q2ZLbTRvNXJJRlBDWTNlbmphQTc2ejJXa193blBDcWt4MlZFY0NPd3REcmhCMWtSdDNwY2puWDZYQ2ZZUmtzQ1RaZ0xpZy1xQQ?oc=5",
+      "source_id": "gnews_en_trade",
+      "source_name": "StockTitan",
+      "lang": "en",
+      "raw_title": "Aether Holdings Signs Framework for Thai AI Data Center",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-15T21:57:21+00:00",
+      "fetched_at": "2026-12-16T00:06:03.378976+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "Aether Holdings签署泰国AI数据中心框架",
+      "summary": "Aether Holdings签署框架协议，将建设泰国AI数据中心。",
+      "importance": 4,
+      "tags_json": "[\"Aether Holdings\", \"泰国AI数据中心\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.6,
+      "policy_flag": false,
+      "entities_json": "[\"Aether Holdings\", \"泰国AI数据中心\"]",
+      "first_shown_date": null,
+      "body_text": "Aether Compute will utilize Cho Thavee Public Company Limited's existing approximately 14-acre factory site in Khon Kaen, with a reported 0.85 MW of existing power capacity, as the proposed foundation for an AI data center joint venture\n\nThe partnership is intended to combine CHO's industrial real estate, reported existing power and local operating experience with Aether Compute's technical and delivery capabilities.\n\nAether to hold a 47.5% interest in the proposed joint venture, alongside opportunities to support the project by providing infrastructure development, deployment and managed services.\n\nCHO to contribute the site access through below-market long-term leases and purchase options.\n\nAdvance Capital Partners to support initial project setup, regulatory coordination and capital-raising activities.\n\nNew York, New York--(Newsfile Corp. - November 19, 2026) - Aether Holdings, Inc. (NASDAQ: ATHR) (\"Aether\" or the \"Company\"), a technology holding company focused on expanding its AI infrastructure and enterprise technology services business through its Aether Compute subsidiary, today announced that it has entered into a binding tripartite framework agreement with Cho Thavee Public Company Limited (SET: CHO) (\"CHO\") and Advance Capital Partners Limited (\"ACP\"), a Singapore-based capital partner, establishing the principal terms for a proposed joint venture to develop and operate an AI data center project in Khon Kaen, Thailand.\n\nFounded in 1994 and headquartered in Khon Kaen, CHO is a Thai manufacturer of trailers, specialty vehicles and transit buses. Aether Compute identified CHO's existing factory as a strong starting point for AI infrastructure development in Thailand and proposed the joint venture to CHO. The partnership combines CHO's industrial real estate, existing power and local operating experience with Aether Compute's technical and delivery capabilities, with potential room for expansion within the site.\n\nThe proposed initial phase would target the approximately 14-acre factory site, which has reported existing power capacity of 0.85 MW, subject to site assessment and required approvals. This phased approach could allow initial development to proceed around available resources, with any additional capacity pursued only as customer demand, power availability, financing and project economics support.\n\nUnder the framework agreement, CHO would contribute the proposed site to the joint venture through below-market long-term site leases and purchase options, along with its existing power and local operating experience, with site selection and development phasing subject to assessment and required project approvals.\n\nAether Compute would contribute enterprise technology expertise and support the project through AetherMDC infrastructure planning and deployment services and its AetherPod modular data center offering. Its anticipated role would extend from configuring and integrating systems to providing platform licensing and ongoing managed services.\n\nUpon formation of the joint venture, Aether and CHO would each hold 47.5% of the joint venture and ACP would hold the remaining 5% in connection with its role in facilitating initial setu",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "https://www.theglobeandmail.com/investing/markets/stocks/ATHR/pressreleases/8915004/aether-holdings-signs-binding-framework-agreement-for-jv-to-develop-ai-data-center-in-thailand/",
+      "body_zh": "Aether Compute 将利用Cho Thavee公共有限公司在呵叻拥有的约14英亩现有工厂场地，以及报告称的0.85兆瓦的现有电力容量，作为拟议中的人工智能数据中心合资企业的基础。\n\n该合作伙伴关系旨在结合CHO的工业房地产、现有电力和当地运营经验，以及Aether Compute的技术和交付能力。\n\nAether将在拟议的合资企业中持有47.5%的股份，并有机会通过提供基础设施开发、部署和管理服务来支持该项目。\n\nCHO将通过低于市场水平的长期租赁和购买选择权提供场地接入。\n\nAdvance Capital Partners将支持初始项目设置、监管协调和筹资活动。\n\n纽约，纽约——(Newsfile Corp. - 2026年11月19日)——专注于通过其Aether Compute子公司扩大其人工智能基础设施和企业技术服务业务的Aether Holdings, Inc.（纳斯达克股票代码：ATHR）（“Aether”或“公司”）今日宣布，已与Cho Thavee公共有限公司（SET：CHO）（“CHO”）和新加坡资本合作伙伴Advance Capital Partners Limited（“ACP”）签署了一份具有约束力的三方框架协议，以建立在泰国呵叻开发和运营一个人工智能数据中心项目的合资企业主要条款。\n\nCHO 成立于 1994 年，总部位于孔敬，是一家泰国的拖车、特种车辆和中型客车制造商。Aether Compute 认为 CHO 的现有工厂是泰国发展人工智能基础设施的理想起点，并向 CHO 提出了合资企业的建议。该合作伙伴关系结合了 CHO 的工业房地产、现有电力供应和当地运营经验，以及 Aether Compute 的技术能力和交付能力，未来有可能在该地点进行扩展。\n\n提议的初始阶段将针对大约 14 英亩的工厂用地，该用地已报告现有电力容量为 0.85 兆瓦，具体取决于现场评估和所需审批。这种分阶段的方法可能允许初期开发围绕可用资源进行，而任何额外的容量将仅在客户需求、电力供应、融资和项目经济性支持的情况下进行。\n\n根据框架协议，CHO 将通过低于市场水平的长期租赁和购买选择权，将提议的场地贡献给合资企业，并提供其现有的电力供应和当地运营经验，场地选择和开发阶段将取决于评估和所需项目审批。\n\nAether Compute 将贡献企业技术专长，并通过 AetherMDC 基础设施规划和部署服务以及其 AetherPod 模块化数据中心解决方案支持该项目。其预期角色将从配置和集成系统扩展到提供平台许可和持续的管理服务。\n\n在合资企业成立后，Aether 和 CHO 将各自持有合资企业的 47.5% 股权，而 ACP 将持有剩余的 5%，这与其在促进初始设置中的角色有关。",
+      "tags": [
+        "Aether Holdings",
+        "泰国AI数据中心"
+      ],
+      "entities": [
+        "Aether Holdings",
+        "泰国AI数据中心"
+      ],
+      "detail_points": [
+        "Aether Holdings 将与 Cho Thavee 合作开发泰国 AI 数据中心。",
+        "Aether 拥有合资企业 47.5% 的股份。",
+        "项目位于坤敬省，现有约 14 英亩土地和 0.85 MW 电力。",
+        "项目初期将利用现有设施，未来有扩展空间。"
+      ],
+      "direct_url": "https://www.theglobeandmail.com/investing/markets/stocks/ATHR/pressreleases/8915004/aether-holdings-signs-binding-framework-agreement-for-jv-to-develop-ai-data-center-in-thailand/",
+      "related_sources": [
+        {
+          "source_name": "StockTitan",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNampLSS1tZFhMYzlHTlJBOV9tTUVCdU0wM29jNFJyUko0TVphaEotV0pwRlhrcURXaHpORDVmN2c5Y1pIT0ZUUGtFc21UMHlCZnlyM2NEUEw3TXlDMldJa3Z2Q2ZLbTRvNXJJRlBDWTNlbmphQTc2ejJXa193blBDcWt4MlZFY0NPd3REcmhCMWtSdDNwY2puWDZYQ2ZZUmtzQ1RaZ0xpZy1xQQ?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "7be0c28d2afd270a"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "cc00f2cd625fe200",
+      "url": "https://www.bangkokpost.com/business/general/3373125/warning-over-tough-new-ecommerce-regulations",
+      "source_id": "bangkokpost_biz",
+      "source_name": "Bangkok Post 商业",
+      "lang": "en",
+      "raw_title": "Warning over tough new e-commerce regulations",
+      "raw_summary": "Imposing improper regulations on digital platforms could create unexpected damage to the e-commerce ecosystem and local small and medium-sized enterprises (SMEs) in 2027, according to the Thai Digital Platform Trade Association (TDPA).",
+      "image_url": "https://www.bing.com/th?id=ONUT.k2f7A0BZ1RwmVY9_5K2L2A&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-15T21:53:00+00:00",
+      "fetched_at": "2026-12-16T00:06:03.378976+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "泰国数字平台贸易协会警告新电商法规",
+      "summary": "泰国数字平台贸易协会警告，2027年实施的新电商法规可能对电商生态系统和中小企业造成意外损害。",
+      "importance": 4,
+      "tags_json": "[\"泰国数字平台贸易协会\", \"电商法规\"]",
+      "shock_level": "medium",
+      "sentiment": "negative",
+      "sentiment_score": 0.4,
+      "policy_flag": true,
+      "entities_json": "[\"泰国数字平台贸易协会\", \"电商法规\", \"2027年\"]",
+      "first_shown_date": null,
+      "body_text": "Imposing improper regulations on digital platforms could create unexpected damage to the e-commerce ecosystem and local small and medium-sized enterprises (SMEs) in 2027, according to the Thai Digital Platform Trade Association (TDPA).",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "泰国数字平台贸易协会（TDPA）警告称，对数字平台施加不当的监管措施可能会在2027年对电子商务生态系统以及本地的小型和中型企业造成意想不到的损害。",
+      "tags": [
+        "泰国数字平台贸易协会",
+        "电商法规"
+      ],
+      "entities": [
+        "泰国数字平台贸易协会",
+        "电商法规",
+        "2027年"
+      ],
+      "detail_points": [
+        "泰国数字平台贸易协会警告新电商法规可能带来意外损害。",
+        "新法规可能影响数字平台和中小企业。",
+        "潜在风险包括对电商生态系统的破坏。"
+      ],
+      "direct_url": "https://www.bangkokpost.com/business/general/3373125/warning-over-tough-new-ecommerce-regulations",
+      "related_sources": [
+        {
+          "source_name": "Bangkok Post 商业",
+          "url": "https://www.bangkokpost.com/business/general/3373125/warning-over-tough-new-ecommerce-regulations"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "cc00f2cd625fe200"
+      ],
+      "local_image": "images/cc00f2cd625fe200.jpg"
+    },
+    {
+      "id": "82afeff5fd11a2d4",
+      "url": "https://www.bangkokpost.com/business/general/3373165/set-calls-for-reforms-to-broaden-market",
+      "source_id": "bangkokpost_biz",
+      "source_name": "Bangkok Post 商业",
+      "lang": "en",
+      "raw_title": "SET calls for reforms to broaden market",
+      "raw_summary": "The Stock Exchange of Thailand (SET) is pushing for major legal reforms in 2027, including the introduction of dual-class shares and allowing individuals aged 18 to invest independently in the Thai capital market, as part of efforts to attract quality listings, improve liquidity and expand the investor base.",
+      "image_url": "https://www.bing.com/th?id=ONUT.lNR7NbYevWB-Rk6LZHFgmA&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-15T21:40:00+00:00",
+      "fetched_at": "2026-12-16T00:06:03.378976+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "SET呼吁改革以扩大市场",
+      "summary": "泰国证券交易所提议2027年进行重大法律改革，包括引入双重股权结构和允许18岁以上个人独立投资泰国资本市场，以吸引更多优质上市企业。",
+      "importance": 4,
+      "tags_json": "[\"SET\", \"泰国证券交易所\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.8,
+      "policy_flag": true,
+      "entities_json": "[\"SET\", \"泰国证券交易所\"]",
+      "first_shown_date": null,
+      "body_text": "The Stock Exchange of Thailand (SET) is pushing for major legal reforms in 2027, including the introduction of dual-class shares and allowing individuals aged 18 to invest independently in the Thai capital market, as part of efforts to attract quality listings, improve liquidity and expand the investor base.",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "泰国证券交易所（SET）呼吁在2027年进行重大法律改革，包括引入双层股权结构和允许18岁以上的个人独立投资泰国资本市场，旨在吸引优质上市企业、提高市场流动性并扩大投资者基础。",
+      "tags": [
+        "SET",
+        "泰国证券交易所"
+      ],
+      "entities": [
+        "SET",
+        "泰国证券交易所"
+      ],
+      "detail_points": [
+        "SET呼吁2027年进行重大法律改革，包括引入双层股权和降低18岁投资者门槛，以吸引更多优质上市企业、提高流动性并扩大投资者基础。",
+        "泰国计划通过简化审批流程和减少许可延迟，推动企业投资增长，目标是实现相关的投资占GDP比例。",
+        "泰国将设立协调团队跟踪改革进展，并制定季度目标跟踪表，政府将私营部门视为增长的主要驱动力。"
+      ],
+      "direct_url": "https://www.bangkokpost.com/business/general/3373165/set-calls-for-reforms-to-broaden-market",
+      "related_sources": [
+        {
+          "source_name": "Bangkok Post 商业",
+          "url": "https://www.bangkokpost.com/business/general/3373165/set-calls-for-reforms-to-broaden-market"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "82afeff5fd11a2d4"
+      ],
+      "local_image": "images/82afeff5fd11a2d4.jpg"
+    },
+    {
+      "id": "55721434a54dbcb5",
+      "url": "https://www.thailand-business-news.com/news/345819-thai-joint-committee-endorses-44-reforms-to-accelerate-business-approvals-under-reinvent-thailand",
+      "source_id": "bing_official",
+      "source_name": "Thailand Business News",
+      "lang": "en",
+      "raw_title": "Thai Joint Committee Endorses 44 Reforms to Accelerate Business Approvals Under Reinvent Thailand",
+      "raw_summary": "Thailand’s Joint Public and Private Sector Committee for Economic Problem Solving (JPPCC), chaired by Prime Minister Anutin Charnvirakul on 14 December, endorse ...",
+      "image_url": "",
+      "published_at": "2026-12-15T16:00:00+00:00",
+      "fetched_at": "2026-12-16T00:06:03.378976+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "politics",
+      "title": "泰国联合委员会批准44项改革以加速企业审批",
+      "summary": "泰国联合公共和私营部门经济问题解决委员会批准44项改革措施，旨在减少许可延迟，提高投资确定性，促进经济增长。",
+      "importance": 4,
+      "tags_json": "[\"Thailand\", \"Joint Public and Private Sector Committee for Economic Problem Solving\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.6,
+      "policy_flag": true,
+      "entities_json": "[\"Thailand\", \"Joint Public and Private Sector Committee for Economic Problem Solving\", \"Prime Minister Anutin Charnvirakul\"]",
+      "first_shown_date": null,
+      "body_text": "Thailand’s Joint Public and Private Sector Committee for Economic Problem Solving (JPPCC), chaired by Prime Minister Anutin Charnvirakul on 14 December, endorsed 44 proposals to remove regulatory barriers and speed business approvals. The measures, to be submitted to Cabinet promptly, aim to cut licensing delays and give firms greater certainty on investment timelines and costs as the government pursues higher growth potential.\n\nDeputy Prime Minister Pakorn Nilprapunt noted that the proposals address immediate obstacles while aligning with longer-term competitiveness goals. Deputy Prime Minister and Finance Minister Ekniti Nitithanprapas outlined the four-year strategy, observing that private investment has already averaged roughly 14 percent growth since early 2026; sustaining double-digit rates would make the 30 percent investment-to-GDP objective achievable. The seven sectors—agriculture and food processing, automotive and components, smart electronics, high-value tourism, medical services and wellness, retail and wholesale, and the creative economy—each carry defined 2030 revenue targets, with medical and wellness the largest at THB 1.1 trillion.\n\nA coordinating “playmaker” team of industry and government representatives will track progress, with the National Economic and Social Development Council developing a dashboard for quarterly targets. The government positions the private sector as the primary growth driver, with ministries and the Bank of Thailand providing support and stability. Execution will determine whether the reforms translate into measurable reductions in approval times and stronger domestic value creation.\n\nSources / References Nation Thailand: nationthailand.com/business/economy/40074620 Thailand Business News: thailand-business-news.com/top-news/business Thailand Business News (historical): thailand-business-news.com/pr-news/jsccib-joins-forces-with-public-sector-and-world-bank-to-launch-the-bangkok-business-summit-2026-reinvent-thailand-resilient-asean\n\nPlease enter your username or email address to reset your password.\n\n- Select Visibility - Public Private",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "泰国经济问题解决联合公私部门委员会（JPPCC），由总理阿努廷·参威拉军领导，于12月14日批准了44项提案，旨在消除监管障碍，加快企业审批速度。这些措施将迅速提交内阁审议，旨在缩短许可延迟时间，并为企业提供更明确的投资时间表和成本预期，以实现更高的经济增长潜力。\n\n副总理帕孔·尼勒帕蓬指出，这些提案解决了当前的障碍，并与长期竞争力目标保持一致。副总理兼财政部长埃克尼提·尼提他纳蓬概述了四年战略，观察到自2026年初以来，私人投资平均增长了约14%；维持两位数的增长率将使30%的投资占GDP目标变得可行。七个行业——农业和食品加工、汽车和零部件、智能电子、高价值旅游、医疗服务和保健、零售和批发、以及创意经济——每个行业都有2030年的收入目标，其中医疗服务和保健行业最高，为1.1万亿泰铢。\n\n一个协调的“操盘手”团队，由行业和政府代表组成，将跟踪进展情况，泰国国家经济与社会发展委员会将开发一个季度目标的仪表盘。政府将私营部门定位为主导增长的动力，各部委和泰国央行将提供支持和稳定性。执行情况将决定这些改革是否能够转化为可衡量的审批时间缩短和更强的国内价值创造。\n\n来源/参考：泰国国家新闻：nationthailand.com/business/economy/40074620 泰国商业新闻：thailand-business-news.com/top-news/business 泰国商业新闻（历史）：thailand-business-news.com/pr-news/jsccib-joins-forces-with-public-sector-and-world-bank-to-launch-the-bangkok-business-summit-2026-reinvent-thailand-resilient-asean\n\n请输入用户名或电子邮件地址以重置密码。\n\n- 请选择可见性 - 公开 私人",
+      "tags": [
+        "Thailand",
+        "Joint Public and Private Sector Committee for Economic Problem Solving"
+      ],
+      "entities": [
+        "Thailand",
+        "Joint Public and Private Sector Committee for Economic Problem Solving",
+        "Prime Minister Anutin Charnvirakul"
+      ],
+      "detail_points": [
+        "泰国联合委员会批准44项改革措施，旨在加速企业审批，减少许可延迟，提高投资确定性。",
+        "泰国将重点发展七个关键行业，其中医疗和保健行业目标2030年收入达1.1万亿泰铢。",
+        "政府将通过行业和政府代表组成的协调团队来监督改革进展，并通过季度目标跟踪表进行管理。"
+      ],
+      "direct_url": "https://www.thailand-business-news.com/news/345819-thai-joint-committee-endorses-44-reforms-to-accelerate-business-approvals-under-reinvent-thailand",
+      "related_sources": [
+        {
+          "source_name": "Thailand Business News",
+          "url": "https://www.thailand-business-news.com/news/345819-thai-joint-committee-endorses-44-reforms-to-accelerate-business-approvals-under-reinvent-thailand"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "55721434a54dbcb5"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "779607a1da1924b3",
+      "url": "https://www.thailand-business-news.com/finance/343225-southeast-asia-scales-cross-border-qr-rails-as-thailand-tests-zero-fee-margins",
+      "source_id": "bing_official",
+      "source_name": "Thailand Business News",
+      "lang": "en",
+      "raw_title": "Southeast Asia Scales Cross-Border QR Rails as Thailand Tests Zero-Fee Margins",
+      "raw_summary": "Central banks across ASEAN have paired standardized QR codes with 24/7 fast payment rails to push local-currency settlement across borders, reduce reliance on e ...",
+      "image_url": "https://www.bing.com/th?id=ONUT.Cs3Zh9Sa76mG6XDo4u0ROw&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-15T16:00:00+00:00",
+      "fetched_at": "2026-12-16T00:06:03.378976+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "东南亚跨境二维码支付增长显著 泰国测试零费率",
+      "summary": "东南亚非卡数字支付从2021年到2026年增长289%，达到1.1万亿美元，泰国央行正推动标准化二维码和24/7快速支付通道。",
+      "importance": 4,
+      "tags_json": "[\"Southeast Asia\", \"Thailand\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.5,
+      "policy_flag": true,
+      "entities_json": "[\"Southeast Asia\", \"Thailand\", \"Central banks\"]",
+      "first_shown_date": null,
+      "body_text": "BANGKOK — Non-card digital payments across Southeast Asia rose 289% between 2021 and 2026 to reach $1.1 trillion in gross transaction value, according to the annual e-Conomy SEA reports compiled by Google, Temasek, and Bain & Company, as reported by Nikkei Asia.\n\nCentral banks across ASEAN have paired standardized QR codes with 24/7 fast payment rails to push local-currency settlement across borders, reduce reliance on external card networks and U.S.-dollar clearing, and bring unbanked households into formal accounts [https://asia.nikkei.com/economy/indonesian-ministers-at-odds-over-mass-bank-account-opening-plan].\n\nThailand sits at the center of Southeast Asia’s cross-border QR push through PromptPay and national QR standards enforced by the Bank of Thailand. According to Bank of Thailand disclosures and cross-border payment tracking, Thai QR and PromptPay rails connect with regional partners including Cambodia, Laos, Malaysia, Indonesia, Singapore, and Vietnam, alongside markets outside ASEAN such as Japan, Hong Kong, South Korea, and China.\n\nIn October 2025, the Bank of Thailand launched a cross-border QR payment linkage connecting participating Thai banks with Alipay, UnionPay, and WeChat Pay . Private networks extend reach further: Kasikornbank’s partnership with Alipay enables payments across China and 53 other countries, and apps such as TagThai allow foreign visitors from non-linked countries to scan Thai QR codes using linked foreign cards.\n\nThai retailers—from street stalls in Bangkok reporting QR shares up to 80% of daily sales to hospitality and retail chains—gain frictionless checkout for inbound travelers from linked Asian markets without forcing shoppers to carry cash or pay high card-acquiring fees. That convenience carries operational trade-offs for small merchants, who must verify instant settlement confirmations and manage reconciliation, while banks absorb heavy IT upgrade costs without domestic fee revenue.\n\nFor Thai commercial banks and payment firms, payment processing itself yields thin or near-zero margins, intensified by regional fee bans such as Indonesia’s September 2026 rule prohibiting merchant fees on QR transactions under 100,000 rupiah ( $5.45 ). Revenue opportunities shift toward foreign-exchange spreads, cross-border remittance volume, merchant analytics, credit, savings, and insurance embedded inside banking apps and wallets.\n\nScaling from bilateral QR links to high-value commercial settlements faces practical hurdles that ASEAN finance officials and central banks are working through. ASEAN finance officials counted 29 QR and person-to-person payment linkages across ASEAN and external partners by December 2025, yet each corridor still requires rule alignment on dispute liability, sanctions screening, and anti-money-laundering compliance.\n\nCommercial banks and payment operators in Thailand face concrete milestones ahead of the Q4 2027 Project Nexus pilot timeline and ongoing ASEAN+3 talks with Japan, China, and South Korea, while exporters and importers continue relying on correspondent banking and tailored local-receiving accounts for invoice settlement and trade documentation.\n\nPlease enter your username o",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "曼谷——根据谷歌、淡马锡和贝恩公司联合编写的年度《东南亚数字经济报告》显示，从2021年到2026年，东南亚地区的非卡数字支付增长了289%，达到1.1万亿美元的交易总额。\n\n东盟各国的中央银行将标准化二维码与24/7快速支付通道相结合，以推动本地货币跨境结算，减少对外部信用卡网络和美元清算的依赖，并将未开户家庭纳入正式账户体系 [https://asia.nikkei.com/economy/indonesian-ministers-at-odds-over-mass-bank-account-opening-plan]。\n\n泰国通过PromptPay和泰国央行实施的全国二维码标准，在东南亚跨境二维码支付中处于中心地位。根据泰国央行的披露和跨境支付追踪数据，泰国的二维码和PromptPay通道与包括柬埔寨、老挝、马来西亚、印度尼西亚、新加坡和越南在内的区域伙伴相连，同时也与东盟以外的市场如日本、香港、韩国和中国相连。\n\n2025年10月，泰国央行推出了跨境二维码支付链接，将参与的泰国银行与支付宝、银联和微信支付连接起来。私营网络进一步扩大了这一范围：卡沙里银行与支付宝的合作使支付覆盖中国及53个国家，而TagThai等应用程序则允许来自未连接国家的外国游客使用关联的外国信用卡扫描泰国二维码。\n\n泰国零售商——从曼谷街头摊贩的二维码销售占比高达80%的日常销售额，到酒店和零售连锁店——为来自链接亚洲市场的入境游客提供了无摩擦的结账体验，无需强迫购物者携带现金或支付高昂的信用卡手续费。然而，这种便利性对小型商家来说带来了运营上的权衡，他们必须验证即时结算确认并管理对账，而银行则承担了沉重的IT升级成本，却没有国内的手续费收入。\n\n对于泰国商业银行和支付公司而言，支付处理本身带来的利润率微薄或接近零，这加剧了如印度尼西亚2026年9月禁止二维码交易手续费（低于10万印尼盾，约5.45美元）的区域收费禁令的影响。收入机会转向外汇差价、跨境汇款量、商户分析、信贷、储蓄和保险等嵌入银行应用程序和钱包中的服务。\n\n东南亚各国从双边二维码链接扩展到高价值商业结算面临实际障碍，东盟金融官员和央行正在解决这些问题。截至2025年12月，东盟及其外部合作伙伴之间已有29个二维码和个人对个人支付链接，但每个通道仍需在纠纷责任、制裁筛查和反洗钱合规方面进行规则协调。\n\n泰国的商业银行和支付运营商在2027年第四季度项目Nexus试点时间表之前面临具体里程碑，同时东盟+3与日本、中国和韩国的持续谈判也在进行中，而出口商和进口商继续依赖代理银行业务和定制的本地接收账户进行发票结算和贸易文件处理。",
+      "tags": [
+        "Southeast Asia",
+        "Thailand"
+      ],
+      "entities": [
+        "Southeast Asia",
+        "Thailand",
+        "Central banks"
+      ],
+      "detail_points": [
+        "东南亚跨境二维码支付增长显著，2021年至2026年增长289%，达到1.1万亿美元。",
+        "泰国通过PromptPay和国家标准推动跨境二维码支付，连接包括柬埔寨、老挝、马来西亚等在内的多个国家。",
+        "泰国与Alipay、UnionPay和WeChat Pay等网络合作，扩大支付范围，方便游客使用。"
+      ],
+      "direct_url": "https://www.thailand-business-news.com/finance/343225-southeast-asia-scales-cross-border-qr-rails-as-thailand-tests-zero-fee-margins",
+      "related_sources": [
+        {
+          "source_name": "Thailand Business News",
+          "url": "https://www.thailand-business-news.com/finance/343225-southeast-asia-scales-cross-border-qr-rails-as-thailand-tests-zero-fee-margins"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "779607a1da1924b3"
+      ],
+      "local_image": "images/779607a1da1924b3.jpg"
+    },
+    {
+      "id": "ed9e3e7649cdf48a",
+      "url": "https://www.bangkokpost.com/thailand/general/3373185/lawmaker-may-face-suit-over-claims",
+      "source_id": "bangkokpost_th",
+      "source_name": "Bangkok Post 泰国政治",
+      "lang": "en",
+      "raw_title": "Lawmaker may face suit over claims",
+      "raw_summary": "Defence Minister Lt Gen Adul Boonthumjaroen said the military is exploring possible legal action against a Thai Ruam Palang Party MP who claimed Thai troops were ordered to fire on their own bases.",
+      "image_url": "",
+      "published_at": "2026-12-15T18:00:00+00:00",
+      "fetched_at": "2026-12-16T00:06:03.378976+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "politics",
+      "title": "泰国防长称或将对议员采取法律行动",
+      "summary": "泰国国防部长表示，军方正在考虑对一名声称泰国军队被命令向自己基地开火的泰国民主党议员采取法律行动。",
+      "importance": 3,
+      "tags_json": "[\"泰国民主党\", \"泰国国防部长\"]",
+      "shock_level": "medium",
+      "sentiment": "negative",
+      "sentiment_score": 0.4,
+      "policy_flag": true,
+      "entities_json": "[\"泰国民主党\", \"泰国国防部长\", \"泰国军队\"]",
+      "first_shown_date": null,
+      "body_text": "Defence Minister Lt Gen Adul Boonthumjaroen said the military is exploring possible legal action against a Thai Ruam Palang Party MP who claimed Thai troops were ordered to fire on their own bases.",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "国防部长陆军中将阿杜尔·邦吞贾伦称，军方正在考虑对泰国人民力量党的一名议员采取法律行动，该议员声称泰国军队曾被命令向自己的基地开火。",
+      "tags": [
+        "泰国民主党",
+        "泰国国防部长"
+      ],
+      "entities": [
+        "泰国民主党",
+        "泰国国防部长",
+        "泰国军队"
+      ],
+      "detail_points": [
+        "泰国防长称或将对议员采取法律行动，因议员声称泰国军队被命令向自己的基地开火。",
+        "涉及议员来自 Thai Ruam Palang 党。",
+        "事件发生在泰国政治领域。",
+        "可能引发泰国政治局势进一步紧张。"
+      ],
+      "direct_url": "https://www.bangkokpost.com/thailand/general/3373185/lawmaker-may-face-suit-over-claims",
+      "related_sources": [
+        {
+          "source_name": "Bangkok Post 泰国政治",
+          "url": "https://www.bangkokpost.com/thailand/general/3373185/lawmaker-may-face-suit-over-claims"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "ed9e3e7649cdf48a"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "37a66dc6cf424f95",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE05OXNoWHZNUHZDN0VtYTJhM19nV2FLMi13VldXT3ptaWhFQ2NCZjZocVl6d2dDbjJtY3gxUzJ5cG5sR0NRaEowcVdjWkJVdGR6UEkyWkg5UzFKTDd2TEVDX3VZSzhtdw?oc=5",
+      "source_id": "gnews_zh_finance",
+      "source_name": "每日经济新闻",
+      "lang": "zh",
+      "raw_title": "以后去泰国要多一笔费用！泰国宣布：将向外国游客收取每人450泰铢入境费，“为外国游客提供安全保障”",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-15T17:24:00+00:00",
+      "fetched_at": "2026-12-16T00:06:03.378976+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "泰国将向外国游客收取入境费",
+      "summary": "泰国政府宣布将向外国游客收取每人450泰铢的入境费，以提供外国游客安全保障。",
+      "importance": 3,
+      "tags_json": "[\"泰国政府\", \"外国游客\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"泰国政府\", \"外国游客\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "泰国政府",
+        "外国游客"
+      ],
+      "entities": [
+        "泰国政府",
+        "外国游客"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE05OXNoWHZNUHZDN0VtYTJhM19nV2FLMi13VldXT3ptaWhFQ2NCZjZocVl6d2dDbjJtY3gxUzJ5cG5sR0NRaEowcVdjWkJVdGR6UEkyWkg5UzFKTDd2TEVDX3VZSzhtdw?oc=5",
+      "related_sources": [
+        {
+          "source_name": "每日经济新闻",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE05OXNoWHZNUHZDN0VtYTJhM19nV2FLMi13VldXT3ptaWhFQ2NCZjZocVl6d2dDbjJtY3gxUzJ5cG5sR0NRaEowcVdjWkJVdGR6UEkyWkg5UzFKTDd2TEVDX3VZSzhtdw?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "37a66dc6cf424f95"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "6d1cd8a841b2c69d",
+      "url": "https://www.bangkokpost.com/business/general/3373230/health-consciousness-sets-a-new-consumption-standard",
+      "source_id": "bangkokpost_biz",
+      "source_name": "Bangkok Post 商业",
+      "lang": "en",
+      "raw_title": "Health consciousness sets a new consumption standard",
+      "raw_summary": "Growing health consciousness among Thai consumers is changing how brands communicate with and approach customers. More than a passing trend, the shift is likely to become a new standard in everyday consumption.",
+      "image_url": "https://www.bing.com/th?id=ONUT.QILBGTb6cGNc--JRv0w_ww&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-15T22:49:00+00:00",
+      "fetched_at": "2026-12-16T00:06:03.378976+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "society",
+      "title": "健康意识改变消费标准",
+      "summary": "泰国消费者健康意识增强，促使品牌改变与顾客的沟通方式，健康消费成为新的标准。",
+      "importance": 3,
+      "tags_json": "[\"社会\"]",
+      "shock_level": "low",
+      "sentiment": "positive",
+      "sentiment_score": 0.8,
+      "policy_flag": false,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "Growing health consciousness among Thai consumers is changing how brands communicate with and approach customers. More than a passing trend, the shift is likely to become a new standard in everyday consumption.",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "泰国消费者日益增强的健康意识正在改变品牌与顾客沟通和接触的方式。这不仅仅是一种短暂的趋势，很可能会成为日常消费中的新标准。",
+      "tags": [
+        "社会"
+      ],
+      "entities": [],
+      "detail_points": [
+        "泰国消费者健康意识增强，改变消费标准。",
+        "品牌需调整与顾客的沟通方式。",
+        "健康意识成为长期趋势，影响日常消费。",
+        "可能推动健康相关产品和服务需求增长。"
+      ],
+      "direct_url": "https://www.bangkokpost.com/business/general/3373230/health-consciousness-sets-a-new-consumption-standard",
+      "related_sources": [
+        {
+          "source_name": "Bangkok Post 商业",
+          "url": "https://www.bangkokpost.com/business/general/3373230/health-consciousness-sets-a-new-consumption-standard"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "6d1cd8a841b2c69d"
+      ],
+      "local_image": "images/6d1cd8a841b2c69d.jpg"
+    }
+  ]
 }
