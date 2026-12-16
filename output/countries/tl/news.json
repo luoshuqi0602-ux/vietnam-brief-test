@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T12:55:17.603986+08:00",
+  "generated_at": "2026-12-16T20:26:30.009959+08:00",
   "country": {
     "code": "tl",
     "flag": "🇹🇱",
@@ -23,15 +23,15 @@
       "id": "tatoli_pt",
       "name": "Tatoli 葡文新闻",
       "lang": "pt",
-      "count": 0,
-      "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
+      "count": 10,
+      "error": null
     },
     {
       "id": "tatoli_en",
       "name": "东帝汶国家通讯社 Tatoli（英文）",
       "lang": "en",
-      "count": 0,
-      "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
+      "count": 10,
+      "error": null
     },
     {
       "id": "gnews_en_country_7dim",
@@ -58,7 +58,7 @@
       "id": "gnews_en_policy",
       "name": "东帝汶财政、央行与入盟",
       "lang": "en",
-      "count": 6,
+      "count": 7,
       "error": null
     },
     {
@@ -79,8 +79,8 @@
       "id": "gnews_en_intl",
       "name": "国际外媒东帝汶政经",
       "lang": "en",
-      "count": 0,
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+      "count": 7,
+      "error": null
     },
     {
       "id": "bing_trade",
@@ -100,7 +100,7 @@
       "id": "bing_politics",
       "name": "政局与议会治理（Bing）",
       "lang": "en",
-      "count": 0,
+      "count": 1,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "name": "银行、能源公司与基建融资（Bing）",
       "lang": "en",
       "count": 0,
-      "error": null
+      "error": "ParseError: not well-formed (invalid token): line 1, column 41"
     }
   ],
   "fx": {
@@ -159,11 +159,419 @@
       }
     ]
   },
-  "curated_count": 4,
+  "curated_count": 15,
   "high_shocks": 0,
-  "archive_count": 200,
+  "archive_count": 214,
   "pdf": "briefing_latest.pdf",
   "articles": [
+    {
+      "id": "98faf7cbdae77298",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5WcmZPeEZaV2dYMUxwSk5KaVJOM0FCMVE3b3VrRmg4WmlKRXl2bVVObk5xT2tKTFkwdUg3YmRzV1FGU1diUy1lSThxa21Eaml6ZGp2ZmxsaS1TLTE0Y1JtZlltSUh5bTUzaHdhM2dBcll1S1NaLUJOLWJUcw?oc=5",
+      "source_id": "gnews_en_intl",
+      "source_name": "وزارة الخارجية الإماراتية",
+      "lang": "en",
+      "raw_title": "UAE and Timor-Leste Presidents discuss strengthening bilateral relations",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-16T08:59:06+00:00",
+      "fetched_at": "2026-12-16T12:15:24.450371+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "diplomacy",
+      "title": "阿联酋与东帝汶总统讨论加强双边关系",
+      "summary": "阿联酋和东帝汶总统讨论了加强双边关系的问题，属于外交领域的重要动态。",
+      "importance": 4,
+      "tags_json": "[\"UAE\", \"Timor-Leste\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.7,
+      "policy_flag": true,
+      "entities_json": "[\"UAE\", \"Timor-Leste\"]",
+      "first_shown_date": null,
+      "body_text": "ABU DHABI, 15th November, 2026 (WAM) -- UAE President His Highness Sheikh Mohamed bin Zayed Al Nahyan today received His Excellency José Ramos-Horta, President of the Democratic Republic of Timor-Leste, who is on a working visit to the UAE.\n\nDuring the meeting, the two leaders discussed bilateral cooperation, particularly in the fields of the economy, trade, investment and renewable energy, and opportunities to further strengthen ties to support lasting growth and prosperity. They reaffirmed their commitment to advancing cooperation between the two countries.\n\nThe meeting also addressed the importance of the 2026 UN Water Conference, which the UAE will host in December, in advancing international efforts to find innovative solutions to water challenges, improve water management and ensure the sustainability of water resources, a key factor in global development.\n\nThe two leaders also highlighted cooperation through the Association of Southeast Asian Nations (ASEAN) as an important framework for strengthening bilateral relations. The UAE is a Sectoral Dialogue Partner of ASEAN and places great importance on its economic and investment ties with the association.\n\nThey also discussed issues of mutual interest, underscoring the importance of promoting coexistence, cooperation and peace in building strong societies, enabling countries to prosper and helping secure a better future for generations to come.\n\nThe meeting was attended by H.H. Sheikh Hamdan bin Mohamed bin Zayed Al Nahyan, Deputy Chairman of the Presidential Court for Special Affairs; Sheikh Mohamed bin Hamad bin Tahnoun Al Nahyan, Adviser to the UAE President; a number of ministers and officials; and the delegation accompanying the President of Timor-Leste.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "https://wam.ae/article/c39nyzf-uae-and-timor-leste-presidents-discuss",
+      "body_zh": "阿布扎比，2026年11月15日（瓦赫通格通讯社）——阿联酋总统谢赫·穆罕默德·本·扎耶德·阿勒纳哈扬今天接见了东帝汶民主共和国总统若泽·拉莫斯-奥尔塔，后者正在阿联酋进行工作访问。\n\n在会面中，两国领导人讨论了双边合作，特别是在经济、贸易、投资和可再生能源领域的机会，以及进一步加强关系以支持持久增长和繁荣。他们重申了加强两国之间合作的承诺。\n\n会议还讨论了2026年12月阿联酋将主办的联合国水大会的重要性，该大会旨在推进国际努力，寻找创新解决方案以应对水挑战，改善水资源管理，并确保水资源的可持续性，这是全球发展的重要因素。\n\n两国领导人还强调了通过东盟框架加强双边关系的重要性。阿联酋是东盟的专题对话伙伴，并高度重视与东盟的经济和投资联系。\n\n他们还讨论了共同关心的问题，强调促进共存、合作和和平对于建设强大社会的重要性，使国家能够繁荣，并帮助确保为子孙后代创造更好的未来。\n\n会议由阿联酋总统特别事务副主席谢赫·哈姆丹·本·穆罕默德·本·扎耶德·阿勒纳哈扬、阿联酋总统顾问谢赫·穆罕默德·本·哈马德·本·塔赫农·阿勒纳哈扬、多位部长和官员以及随行的东帝汶总统代表团出席。",
+      "tags": [
+        "UAE",
+        "Timor-Leste"
+      ],
+      "entities": [
+        "UAE",
+        "Timor-Leste"
+      ],
+      "detail_points": [
+        "阿联酋总统穆罕默德会见东帝汶总统若泽·拉莫斯-奥尔塔，讨论双边经济、贸易、投资和可再生能源合作等议题。",
+        "双方强调了东盟框架下加强双边关系的重要性，阿联酋是东盟的对话伙伴。",
+        "阿联酋将主办2026年联合国水大会，旨在解决全球水资源管理问题。",
+        "双方讨论了促进和平与合作的重要性，以建设强大的社会，促进国家繁荣。"
+      ],
+      "direct_url": "https://wam.ae/article/c39nyzf-uae-and-timor-leste-presidents-discuss",
+      "related_sources": [
+        {
+          "source_name": "وزارة الخارجية الإماراتية",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5WcmZPeEZaV2dYMUxwSk5KaVJOM0FCMVE3b3VrRmg4WmlKRXl2bVVObk5xT2tKTFkwdUg3YmRzV1FGU1diUy1lSThxa21Eaml6ZGp2ZmxsaS1TLTE0Y1JtZlltSUh5bTUzaHdhM2dBcll1S1NaLUJOLWJUcw?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "98faf7cbdae77298"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "cb2ca0365d35b100",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQcGhyNzl4eGdjcXJiNzhrcjdjWHJZcnJaTGVCM3YzQWItX3lOREh1MmxOdUwzZTlrODNVYnQ0OUwtUVU4NEp2NVhERDVaY01ZMEJHM3VNWU1PVjdwbzg4RHJJTU4zbFo3akRZTENBNTRNTnd4UkVzSC1oRlhuSU5QSm9ESll1U0FoM2MzZXNpejVoRWo3TGczSDRvYV85WkJsSkJwMnAtYUhKX29wSWtOR0RqWEJnWDYyaDZFQWdvcTNZWngzQlZUdE5mb2JUS3pWVXpiU2k4a0NHY2xFNHVHSUh3SmhJdzZjSEdZejZJWlRmMUVEVjVhSUN6SVVNX3VUM0pIenRlaTN1dw?oc=5",
+      "source_id": "gnews_en_policy",
+      "source_name": "The Australian",
+      "lang": "en",
+      "raw_title": "Wong warns Timor Leste on oil field",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-16T08:48:37+00:00",
+      "fetched_at": "2026-12-16T12:15:24.450371+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "黄警告东帝汶注意油田问题",
+      "summary": "黄警告东帝汶注意油田问题，涉及东帝汶的石油主权基金和财政可持续性，属于经济领域的重要动态。",
+      "importance": 4,
+      "tags_json": "[\"Timor Leste\", \"oil field\"]",
+      "shock_level": "medium",
+      "sentiment": "negative",
+      "sentiment_score": 0.5,
+      "policy_flag": true,
+      "entities_json": "[\"Timor Leste\", \"oil field\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "Timor Leste",
+        "oil field"
+      ],
+      "entities": [
+        "Timor Leste",
+        "oil field"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQcGhyNzl4eGdjcXJiNzhrcjdjWHJZcnJaTGVCM3YzQWItX3lOREh1MmxOdUwzZTlrODNVYnQ0OUwtUVU4NEp2NVhERDVaY01ZMEJHM3VNWU1PVjdwbzg4RHJJTU4zbFo3akRZTENBNTRNTnd4UkVzSC1oRlhuSU5QSm9ESll1U0FoM2MzZXNpejVoRWo3TGczSDRvYV85WkJsSkJwMnAtYUhKX29wSWtOR0RqWEJnWDYyaDZFQWdvcTNZWngzQlZUdE5mb2JUS3pWVXpiU2k4a0NHY2xFNHVHSUh3SmhJdzZjSEdZejZJWlRmMUVEVjVhSUN6SVVNX3VUM0pIenRlaTN1dw?oc=5",
+      "related_sources": [
+        {
+          "source_name": "The Australian",
+          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQcGhyNzl4eGdjcXJiNzhrcjdjWHJZcnJaTGVCM3YzQWItX3lOREh1MmxOdUwzZTlrODNVYnQ0OUwtUVU4NEp2NVhERDVaY01ZMEJHM3VNWU1PVjdwbzg4RHJJTU4zbFo3akRZTENBNTRNTnd4UkVzSC1oRlhuSU5QSm9ESll1U0FoM2MzZXNpejVoRWo3TGczSDRvYV85WkJsSkJwMnAtYUhKX29wSWtOR0RqWEJnWDYyaDZFQWdvcTNZWngzQlZUdE5mb2JUS3pWVXpiU2k4a0NHY2xFNHVHSUh3SmhJdzZjSEdZejZJWlRmMUVEVjVhSUN6SVVNX3VUM0pIenRlaTN1dw?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "cb2ca0365d35b100"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "b2920cf9124232a5",
+      "url": "https://tatoli.tl/2026/12/16/prezidente-ramos-horta-atribui-premiu-direitu-umanu-ba-vensedor-nain-neen/",
+      "source_id": "tatoli_pt",
+      "source_name": "Tatoli 葡文新闻",
+      "lang": "pt",
+      "raw_title": "Prezidente Ramos-Horta atribui prémiu direitu umanu ba vensedór na’in-neen",
+      "raw_summary": "DILI, 16 Dezembru 2026 (TATOLI)–Prezidente Repúblika, José Ramos-Horta, kuarta ne’e, atribui Prémiu Direitu Umanu Sérgio Vieira de Mello 2026 edisaun da-19 ba vendsedór na’in-neen (6), nu’udar rekoñesimentu ba sira-nia serbisu hodi promove no defende direitu ekonómiku, sosiál, no kulturál iha Timor-Leste. Xefe Estadu entrega prémiu ne’e ba vensedór Santina Imaculada de Oliveira, Aniceto do Rosário ... The post Prezidente Ramos-Horta atribui prémiu direitu umanu ba vensedór na’in-neen appeared first on TATOLI Agência Noticiosa de Timor-Leste .",
+      "image_url": "https://tatoli.tl/wp-content/uploads/2026/12/DSC09964-copy.jpg",
+      "published_at": "2026-12-16T08:06:07+00:00",
+      "fetched_at": "2026-12-16T12:15:24.450371+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "politics",
+      "title": "若泽·拉莫斯-奥尔塔总统颁发人权奖",
+      "summary": "东帝汶总统若泽·拉莫斯-奥尔塔颁发2026年度塞尔吉奥·维埃拉·德梅洛人权奖，表彰获奖者在东帝汶促进和捍卫经济、社会和文化权利的贡献。",
+      "importance": 4,
+      "tags_json": "[\"若泽·拉莫斯-奥尔塔\", \"塞尔吉奥·维埃拉·德梅洛\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.7,
+      "policy_flag": true,
+      "entities_json": "[\"若泽·拉莫斯-奥尔塔\", \"塞尔吉奥·维埃拉·德梅洛\"]",
+      "first_shown_date": null,
+      "body_text": "DILI, 16 Dezembru 2026 (TATOLI)– Prezidente Repúblika, José Ramos-Horta, kuarta ne’e, atribui Prémiu Direitu Umanu Sérgio Vieira de Mello 2026 edisaun da-19 ba vendsedór na’in-neen (6), nu’udar rekoñesimentu ba sira-nia serbisu hodi promove no defende direitu ekonómiku, sosiál, no kulturál iha Timor-Leste.\n\nXefe Estadu entrega prémiu ne’e ba vensedór Santina Imaculada de Oliveira, Aniceto do Rosário Tilman Ung “Laloran”, Asosiasaun ba Ema sira ne’ebé Afetadu ba Moras Lepra, Institutu ba Dezenvolvimentu Investimentu Sosiál iha Timór (ID), Januario Soares, Justino Barbosa Pereira. Manan-na’in sira ida-idak simu sertifikadu no prémiu osan hamutuk $10.000.\n\nPrezidente Repúblika esplika, iha edisaun ne’e juri eskluzivamente hili kandidatu sira iha kategoria direitu ekonómiku, sosiál, no kulturál, la konsidera elejivel aplikasaun sira-ne’ebé hatama iha kategoria direitu sivíl no polítiku.\n\nTuir Xefe Estadu, desizaun ne’e ho objetivu atu rekoñese indivídu no organizasaun sira-ne’ebé servisu diretamente ho komunidade vulnerável sira, inklui ema sira-ne’ebé afetadu moras lepra, família kbiit laek, traballadór sira, no sidadaun sira ne’ebé hasoru difikuldade atu hetan asesu ba justisa no direitu fundamentál sira seluk.\n\n“Premiadu sira husi edisaun ba da-19 ne’e, ne’ebé serbisu iha área direitu ekonómiku, sosiál no kulturál sira, fó hanoin mai ita katak direitu umanu sira labele fahe no katak dignidade husi ema ida-idak tenke hetan protesaun iha dimensaun hotu-hotu moris nian,” nia hateten.\n\nPrezidente Repúblika subliña mós katak prémiu ne’e konstitui omenajen ida ba antigu-reprezentante espesiál husi Sekretáriu-Jerál Nasaun Unida nian iha Timór-Leste, Sérgio Vieira de Mello, ne’ebé hala’o kna’ar iha nasaun ne’e entre tinan 1999 no 2002 no mate iha Irake hafoin atentadu hasoru instalasaun sira ONU nian.\n\nRamos-Horta mós hatudu nia intensaun atu hametin, iha tinan lima tuirmai, inisiativa sira hodi prevene no kombate violénsia hasoru feto no labarik sira, konsidera katak ida-ne’e kontinua ezije resposta ida-ne’ebé konsistente liu hosi sosiedade no instituisaun sira.\n\nDiretora Casa de Abrigo Centro Esperança para Mulheres (Sentru Esperansa ba Abrigu ba Feto) iha Salele, Munisípiu Kovalima, Madre Santina Imaculada de Oliveira, hateten durante ne’e fó abrigu, protesaun, no apoiu ba feto no labarik sira-ne’ebé sai vítima ba violénsia doméstika, abuzu seksuál, tráfiku umanu, no forma violénsia sira seluk.\n\nMadre, husi Kongregasaun Irmán Misionária Servidora Espíritu Santu nian afirma katak distinsaun ne’e konstitui rekoñesimentu ba serbisu ne’ebé hala’o iha tinan balun nia laran hodi defende direitu feto no labarik sira-nian.\n\n“Prémiu ne’e la’ós de’it hanesan razaun ksolok nian, maibé mós hanesan inspirasaun ida hodi kontinua misaun tulun feto sira no labarik sira-ne’ebé presiza ha’u-nia apoiu, agradese agradese ba Estadu no Prezidénsia Repúblika ba rekoñesimentu ne’e,” nia dehan.\n\nMaske sentru ne’e lokaliza iha Salele, Santina Imaculada esplika katak nia serbisu kobre vítima sira husi munisípiu oioin iha nasaun tomak hodi garante apoiu no protesaun ba sira-ne’ebé hasoru situasaun violénsia.\n\nVensedór seluk ne’ebé hetan onra mak Januário Soares, xefe Ekipa Ri",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "帝力，2026年12月16日（塔托利）——东帝汶总统若泽·拉莫斯-奥尔塔于12月19日星期四颁发了2026年人权塞尔吉奥·维埃拉·德梅洛奖，以表彰在东帝汶促进和捍卫经济、社会和文化权利方面做出杰出贡献的个人和组织。\n\n总统向桑蒂娜·伊马辛达·奥利维拉、阿尼塞托·罗萨里奥·蒂尔曼·“拉拉兰”、天主教援助麻风病患者协会、帝汶社会投资发展研究所（ID）和简纳里奥·索萨、朱斯汀·巴尔博萨·佩雷拉颁发了奖项。他们每人获得了一张证书和10,000美元的奖金。\n\n东帝汶总统解释说，在此次颁奖中，评审团仅从经济、社会和文化权利类别中挑选了候选人，考虑了他们在民事和政治权利类别中的卓越应用。\n\n总统表示，此次颁奖旨在表彰那些直接为弱势社区提供服务的个人和组织，包括麻风病患者、家庭成员、工人和面临重大困难的公民，以帮助他们获得司法和基本权利的评估。\n\n“此次第19届颁奖中，获奖者在经济、社会和文化权利领域提供的服务，反映了他们对人权和尊严的贡献，特别是在1999年至2002年期间，他们作为联合国东帝汶特别代表在伊拉克的行动中发挥了重要作用。”\n\n东帝汶总统强调，此次奖项是对联合国东帝汶特别代表塞尔吉奥·维埃拉·德梅洛的纪念，他在1999年至2002年间在伊拉克的行动中发挥了重要作用。\n\n若泽·拉莫斯-奥尔塔总统表示，这一奖项旨在预防和打击针对妇女的性暴力，他认为这是持续提供一致回应社会和机构需求的关键。”，“在萨莱莱市科瓦利马区的希望之家庇护所，若泽·拉莫斯-奥尔塔向Madre桑蒂娜·伊马库拉达·德·奥利韦拉颁发了该奖项，Madre桑蒂娜·伊马库拉达·德·奥利韦拉是希望之家庇护所的负责人，该庇护所为受害妇女提供庇护、保护和支持，帮助她们摆脱家庭暴力、性虐待和人口贩卖等暴力行为。”，“Madre桑蒂娜·伊马库拉达·德·奥利韦拉来自灵性修女会，她表示，这一荣誉是对她和她的团队为保护妇女权利所做工作的认可。”，“‘这个奖项不仅是对灵性修女会工作的认可，也是对我们继续为妇女提供支持的激励，我们感谢国家和总统的认可。’Madre桑蒂娜·伊马库拉达·德·奥利韦拉说道。”，“希望之家位于萨莱莱市，桑蒂娜·伊马库拉达解释说，她们的服务主要针对该市的受害者，确保她们在遭受暴力时能够获得支持和保护。”，“获奖者Januário Soares先生是该团队的负责人。”]}\n用户提供了一个关于若泽·拉莫斯-奥尔塔总统颁发人权奖的段落，以下是翻译后的结果。请确认是否需要进一步修改或调整。如果确认无误，可以继续处理其他段落。如果需要调整，请告知具体修改内容。{",
+      "tags": [
+        "若泽·拉莫斯-奥尔塔",
+        "塞尔吉奥·维埃拉·德梅洛"
+      ],
+      "entities": [
+        "若泽·拉莫斯-奥尔塔",
+        "塞尔吉奥·维埃拉·德梅洛"
+      ],
+      "detail_points": [
+        "东帝汶总统若泽·拉莫斯-奥尔塔颁发人权奖，表彰在东帝汶经济、社会和文化领域服务的个人和组织。",
+        "获奖者包括Santina Imaculada de Oliveira、Aniceto do Rosário Tilman Ung等，每人获得10,000美元奖金。",
+        "该奖项旨在表彰为东帝汶人民提供直接服务的个人和组织，特别是那些帮助弱势群体的人。",
+        "奖项以联合国前特别代表塞尔吉奥·维埃拉·德梅洛的名字命名，表彰其在东帝汶的贡献。"
+      ],
+      "direct_url": "https://tatoli.tl/2026/12/16/prezidente-ramos-horta-atribui-premiu-direitu-umanu-ba-vensedor-nain-neen/",
+      "related_sources": [
+        {
+          "source_name": "Tatoli 葡文新闻",
+          "url": "https://tatoli.tl/2026/12/16/prezidente-ramos-horta-atribui-premiu-direitu-umanu-ba-vensedor-nain-neen/"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "b2920cf9124232a5"
+      ],
+      "local_image": "images/b2920cf9124232a5.jpg"
+    },
+    {
+      "id": "a74558d73bfa7ec2",
+      "url": "https://tatoli.tl/2026/12/16/ramos-horta-promulga-oje-2027-no-rekomenda-hasae-manorin-profisional-saude-sira-nia-salariu/",
+      "source_id": "tatoli_pt",
+      "source_name": "Tatoli 葡文新闻",
+      "lang": "pt",
+      "raw_title": "Ramos-Horta promulga OJE 2027 no rekomenda hasa’e manorin-profisionál saúde sira-nia saláriu",
+      "raw_summary": "DILI, 16 Dezembru 2026 (TATOLI)–Prezidente Repúblika, José Ramos-Horta, tersa (15/12) ne’e, promulga ona Orsamentu Jerál Estadu (OJE) ba tinan 2027 ho orsamentu millaun $2.568, ne’ebé aprova husi Parlamentu Nasionál iha 04 Dezembru. Prezidente Repúblika, José Ramos-Horta, rekomenda hadi’a governu no lembransa kondisaun hasa’e saláriu ba serbisu profisionál saúde no manorin sira, liuliu sira-ne’ebé lokaliza iha ... The post Ramos-Horta promulga OJE 2027 no rekomenda hasa’e manorin-profisionál saúde sira-nia saláriu appeared first on TATOLI Agência Noticiosa de Timor-Leste .",
+      "image_url": "https://tatoli.tl/wp-content/uploads/2026/12/DSC02388-copy.jpg",
+      "published_at": "2026-12-16T07:39:23+00:00",
+      "fetched_at": "2026-12-16T12:15:24.450371+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "society",
+      "title": "拉莫斯-奥尔塔总统签署2027年预算并建议提高专业医疗人员薪酬",
+      "summary": "东帝汶总统若泽·拉莫斯-奥尔塔签署2027年预算，并建议政府提高专业医疗人员的薪酬，特别是在偏远地区。",
+      "importance": 4,
+      "tags_json": "[\"若泽·拉莫斯-奥尔塔\", \"专业医疗人员\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.6,
+      "policy_flag": true,
+      "entities_json": "[\"若泽·拉莫斯-奥尔塔\", \"专业医疗人员\"]",
+      "first_shown_date": null,
+      "body_text": "DILI, 16 Dezembru 2026 (TATOLI)– Prezidente Repúblika, José Ramos-Horta, tersa (15/12) ne’e, promulga ona Orsamentu Jerál Estadu (OJE) ba tinan 2027 ho orsamentu millaun $2.568, ne’ebé aprova husi Parlamentu Nasionál iha 04 Dezembru.\n\nPrezidente Repúblika, José Ramos-Horta, rekomenda hadi’a governu no lembransa kondisaun hasa’e saláriu ba serbisu profisionál saúde no manorin sira, liuliu sira-ne’ebé lokaliza iha área izoladu sira.\n\n“Ha’u simu tiha ona no promulga tiha ona. Ha’u lahatene haruka tiha ona ba Prezidente Parlamentu ka lae, maibé horisehik ha’u asina tiha ona,” Prezidente José Ramos-Horta hateten ba jornalista sira, iha marjen serimónia entrega Prémiu Direitu Umanu Sérgio Vieira de Mello, ne’ebé hala’o iha Palásiu Prezidensiál Nicolao Lobato, Bairru Pite, ohin.\n\nHafoin konfirma tiha promulgasaun dekretu nian, Xefe Estadu aprezenta rekomendasaun pesoál sira kona-ba valorizasaun ba profisionál sira-ne’ebé presta servisu públiku, destaka liuliu traballadór responsável sira ba limpeza no saneamentu ospitál nian, tanba risku sira husi espozisaun ba baktéria no ajente infesiozu sira seluk.\n\nTuir nia haree, traballadór sira-ne’e tenke hetan kompensasaun adisionál, aleinde sira-nia remunerasaun normál, hodi konsidera risku sira-ne’ebé asosiadu ho sira-nia kna’ar.\n\n“Profisionál sira saneamentu nian tenke simu remunerasaun rua: saláriu normál no kompensasaun ba risku,” nia hateten.\n\nPrezidente Repúblika mós konsidera nesesáriu atu hadi’a saláriu médiku sira-ne’ebé servisu iha munisípiu no área rurál sira, nune’e mós asegura ba sira uma ne’ebé dignu no sentru saúde ho kondisaun ne’ebé adekuadu ba ezersísiu sira-nia profisaun.\n\nKona-ba edukasaun, Xefe Estadu mós defende atu hasa’e saláriu ba profesór sira-ne’ebé servisu iha área foho no aldeia izoladu, konsidera katak kustu moris iha lokalizasaun hirak ne’e bele aas liu duké hirak ne’ebé hanorin iha kapitál.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "帝力，2026年12月16日（塔托利）——东帝汶总统若泽·拉莫斯-奥尔塔于12月15日签署了2027年预算法案，该预算总额为2.568亿美元，已于12月4日在国民议会获得批准。\n\n东帝汶总统若泽·拉莫斯-奥尔塔建议政府提高专业医疗人员的薪酬，特别是在偏远地区工作的人员，这些地区位于隔离区域。\n\n“我签署并批准了这项法案。我将这项法案提交给议会总统，以便他进行审查，”东帝汶总统若泽·拉莫斯-奥尔塔在接受记者提问时说道，这是在尼科拉奥·洛巴托总统府皮特区举行的塞尔吉奥·维埃拉·德梅洛人权奖颁奖仪式上发表的讲话。\n\n确认签署该法令后，国家元首提出了一个关于提高专业人员薪酬的建议，特别是那些在隔离地区工作的清洁工和医院工作人员，他们面临细菌和感染病原体的风险。\n\n此外，这些工作人员还将获得额外的补偿，这将增加他们正常薪酬之外的风险补偿，因为他们的工作存在风险。\n\n“专业卫生人员的薪酬应包括两部分：正常薪酬和风险补偿。”他补充道。\n\n总统认为有必要提高农村地区医疗人员的薪酬，确保这些人员在中心卫生设施中提供足够的专业服务。\n\n在教育方面，总统还建议提高在偏远地区学校服务的专业教师的薪酬，考虑到这些教师在孤立地区的艰苦条件下工作，他们的薪酬应该更加体面。",
+      "tags": [
+        "若泽·拉莫斯-奥尔塔",
+        "专业医疗人员"
+      ],
+      "entities": [
+        "若泽·拉莫斯-奥尔塔",
+        "专业医疗人员"
+      ],
+      "detail_points": [
+        "东帝汶总统若泽·拉莫斯-奥尔塔签署2027年预算，批准总额2.568亿美元的预算。",
+        "总统建议提高专业医疗人员的薪酬，特别是在偏远地区工作的人员。",
+        "总统认为医疗工作者面临的风险需要额外的补偿，以确保他们得到应有的尊重。",
+        "总统强调需要提高农村和偏远地区医疗人员的薪酬，以确保医疗服务的质量。"
+      ],
+      "direct_url": "https://tatoli.tl/2026/12/16/ramos-horta-promulga-oje-2027-no-rekomenda-hasae-manorin-profisional-saude-sira-nia-salariu/",
+      "related_sources": [
+        {
+          "source_name": "Tatoli 葡文新闻",
+          "url": "https://tatoli.tl/2026/12/16/ramos-horta-promulga-oje-2027-no-rekomenda-hasae-manorin-profisional-saude-sira-nia-salariu/"
+        },
+        {
+          "source_name": "东帝汶政府官方门户",
+          "url": "https://timor-leste.gov.tl/?p=54843&lang=en"
+        }
+      ],
+      "source_count": 2,
+      "merged_ids": [
+        "a74558d73bfa7ec2",
+        "b92cbb7f1d4d9ae6"
+      ],
+      "local_image": "images/a74558d73bfa7ec2.jpg"
+    },
+    {
+      "id": "3c38da9e10df9e2c",
+      "url": "https://timor-leste.gov.tl/?p=54818&lang=en",
+      "source_id": "tl_gov_en",
+      "source_name": "东帝汶政府官方门户",
+      "lang": "en",
+      "raw_title": "Timor-Leste and Australia strengthen their strategic partnership through a Joint Action Plan and new cooperation initiatives",
+      "raw_summary": "available soon",
+      "image_url": "",
+      "published_at": "2026-12-16T05:38:47+00:00",
+      "fetched_at": "2026-12-16T12:15:24.450371+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "diplomacy",
+      "title": "东帝汶与澳大利亚加强战略伙伴关系",
+      "summary": "东帝汶和澳大利亚通过联合行动计划和新的合作倡议加强战略伙伴关系。",
+      "importance": 4,
+      "tags_json": "[\"东帝汶\", \"澳大利亚\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.6,
+      "policy_flag": true,
+      "entities_json": "[\"东帝汶\", \"澳大利亚\"]",
+      "first_shown_date": null,
+      "body_text": "The official Timor-Leste government website, News",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "东帝汶政府官方网站，新闻",
+      "tags": [
+        "东帝汶",
+        "澳大利亚"
+      ],
+      "entities": [
+        "东帝汶",
+        "澳大利亚"
+      ],
+      "detail_points": [],
+      "direct_url": "https://timor-leste.gov.tl/?p=54818&lang=en",
+      "related_sources": [
+        {
+          "source_name": "东帝汶政府官方门户",
+          "url": "https://timor-leste.gov.tl/?p=54818&lang=en"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "3c38da9e10df9e2c"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "b30eccdd448e2d00",
+      "url": "https://en.tatoli.tl/2026/12/16/australia-announces-100-vocational-training-scholarships-for-timorese-students/14/",
+      "source_id": "tatoli_en",
+      "source_name": "东帝汶国家通讯社 Tatoli（英文）",
+      "lang": "en",
+      "raw_title": "Australia announces 100 vocational training scholarships for Timorese students",
+      "raw_summary": "DILI, 16 December 2026 (TATOLI) — Australia will offer up to 100 new scholarships for Timorese students to undertake vocational training at Australian technical colleges, as part of efforts to strengthen Timor-Leste’s workforce and support its economic development. Australian Foreign Minister Penny Wong announced the initiative during a joint media conference following productive discussions with ...",
+      "image_url": "https://en.tatoli.tl/wp-content/uploads/2026/12/PW-KXG-1200x527.jpg",
+      "published_at": "2026-12-16T05:23:00+00:00",
+      "fetched_at": "2026-12-16T12:15:24.450371+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "society",
+      "title": "澳大利亚宣布为东帝汶学生提供100个职业培训奖学金",
+      "summary": "澳大利亚将为东帝汶学生提供100个职业培训奖学金，以加强东帝汶劳动力市场并支持其经济发展。",
+      "importance": 4,
+      "tags_json": "[\"Timor-Leste\", \"vocational training scholarships\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.6,
+      "policy_flag": true,
+      "entities_json": "[\"Timor-Leste\", \"vocational training scholarships\", \"Australian Foreign Minister Penny Wong\"]",
+      "first_shown_date": null,
+      "body_text": "DILI, 16 December 2026 (TATOLI) — Australia will offer up to 100 new scholarships for Timorese students to undertake vocational training at Australian technical colleges, as part of efforts to strengthen Timor-Leste’s workforce and support its economic development.\n\nAustralian Foreign Minister Penny Wong announced the initiative during a joint media conference following productive discussions with Timor-Leste Prime Minister Kay Rala Xanana Gusmão at the Government Palace in Dili on Wednesday.\n\nThe scholarships will provide Timorese students with opportunities to develop practical skills and gain technical qualifications that can contribute to the country’s growing economy.\n\nWong said Australia remained committed to being a strong and reliable partner to Timor-Leste, highlighting the importance of the two countries’ long-standing cooperation.\n\n“Australia will keep striving to be the best possible partner to Timor-Leste, today and into the future,” she said.\n\nShe described Australia as Timor-Leste’s largest development and security partner, adding that the two countries shared an ambitious vision for their bilateral relationship.\n\n“Timor-Leste’s prosperity matters to Australians,” Wong said. “A stronger Timorese economy creates new opportunities for Australian businesses and contributes to a more peaceful, stable and prosperous region for us all.”\n\nPM Gusmão thanked Australia for its commitments, including support for English-language courses, vocational training and Timorese businesses.\n\n“We thank Australia for the new support Minister Wong announced today for English language courses, vocational training and Timorese businesses,” he said.\n\nGusmão said the two countries shared close ties as neighbours and friends, built on a long history of cooperation and solidarity.\n\nHe also highlighted the Joint Plan of Action signed during Wong’s visit, saying it would help both countries implement the New Partnership for a New Era, agreed by Gusmão and Australian Prime Minister Anthony Albanese during Albanese’s official visit to Timor-Leste in January 2026.\n\nThe plan provides a framework for translating the broader partnership into practical cooperation and advancing shared priorities between the two countries.\n\nBefore meeting Gusmão, Wong met Timor-Leste Foreign Minister Bendito Freitas at the Ministry of Foreign Affairs and Cooperation in Dili, where the two ministers signed the Joint Plan of Action.\n\nThe agreement is intended to advance bilateral cooperation under the New Partnership for a New Era and strengthen collaboration across areas of mutual interest.\n\nWong also met with President José Ramos-Horta at the Presidential Palace, where the two leaders discussed strengthening bilateral cooperation in areas of mutual interest.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "帝力，2026年12月16日（塔托利）——澳大利亚将为东帝汶学生提供最多100个职业培训奖学金，以在澳大利亚技术学院进行职业培训，作为加强东帝汶劳动力和促进其经济发展努力的一部分。\n\n澳大利亚外交部长佩妮·黄在周三于帝力政府宫与东帝汶总理夏纳纳·古斯芒进行富有成效的讨论后举行的联合记者会上宣布了这一倡议。\n\n这些奖学金将为东帝汶学生提供发展实用技能和获得技术资格的机会，这些技能可以为该国不断增长的经济做出贡献。\n\n黄表示，澳大利亚将继续致力于成为东帝汶最可靠和强大的合作伙伴，并强调了两国长期合作的重要性。\n\n“澳大利亚将继续努力成为东帝汶今天和未来的最佳合作伙伴，”她说。\n\n她将澳大利亚描述为东帝汶最大的发展和安全合作伙伴，并补充说，两国共享双边关系的雄心勃勃的愿景。\n\n“东帝汶的繁荣对澳大利亚来说很重要，”黄英贤部长说。‘一个更强大的东帝汶经济为澳大利亚企业创造了新的机会，并有助于我们共同生活在一个更加和平、稳定和繁荣的地区。’\n\n东帝汶总理夏纳纳·古斯芒感谢澳大利亚的承诺，包括支持英语课程、职业培训和东帝汶企业的发展。\n\n‘我们感谢黄英贤部长今天宣布的新支持，包括英语课程、职业培训和东帝汶企业的发展，’他说。',",
+      "tags": [
+        "Timor-Leste",
+        "vocational training scholarships"
+      ],
+      "entities": [
+        "Timor-Leste",
+        "vocational training scholarships",
+        "Australian Foreign Minister Penny Wong"
+      ],
+      "detail_points": [
+        "澳大利亚将提供100个职业培训奖学金给东帝汶学生",
+        "澳东双方强调长期合作与共同发展",
+        "奖学金旨在提升东帝汶劳动力技能，促进经济发展",
+        "奖学金计划将帮助东帝汶学生获得技术资格，支持其经济成长"
+      ],
+      "direct_url": "https://en.tatoli.tl/2026/12/16/australia-announces-100-vocational-training-scholarships-for-timorese-students/14/",
+      "related_sources": [
+        {
+          "source_name": "东帝汶国家通讯社 Tatoli（英文）",
+          "url": "https://en.tatoli.tl/2026/12/16/australia-announces-100-vocational-training-scholarships-for-timorese-students/14/"
+        },
+        {
+          "source_name": "Tatoli 葡文新闻",
+          "url": "https://tatoli.tl/2026/12/16/xanana-apresia-governu-australia-fo-bolsa-estudu-ba-estudante-timoroan-100/"
+        }
+      ],
+      "source_count": 2,
+      "merged_ids": [
+        "b30eccdd448e2d00",
+        "f0ba02e622efc1d3"
+      ],
+      "local_image": "images/b30eccdd448e2d00.jpg"
+    },
+    {
+      "id": "b83f92daae327d2c",
+      "url": "https://en.tatoli.tl/2026/12/16/australia-pledges-to-establish-australian-centre-for-english-in-dili/12/",
+      "source_id": "tatoli_en",
+      "source_name": "东帝汶国家通讯社 Tatoli（英文）",
+      "lang": "en",
+      "raw_title": "Australia pledges to establish Australian Centre for English in Díli",
+      "raw_summary": "DÍLI, 16 December 2026 (TATOLI) — Australia will establish a new English language centre in Timor-Leste to provide subsidised training for up to 7,000 Timorese people over the next decade, as part of efforts to strengthen bilateral relations and support the country’s regional integration. Australian Foreign Minister Penny Wong announced the initiative following her meeting ...",
+      "image_url": "https://en.tatoli.tl/wp-content/uploads/2026/12/kxg-PW-1111111111111111111111111111111111111-1200x527.jpg",
+      "published_at": "2026-12-16T03:55:12+00:00",
+      "fetched_at": "2026-12-16T12:15:24.450371+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "society",
+      "title": "澳大利亚将在帝力建立英语语言中心",
+      "summary": "澳大利亚将在东帝汶建立一个新英语语言中心，提供补贴培训，以加强双边关系并支持该国的区域整合。",
+      "importance": 4,
+      "tags_json": "[\"Timor-Leste\", \"Australian Foreign Minister Penny Wong\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.6,
+      "policy_flag": true,
+      "entities_json": "[\"Timor-Leste\", \"Australian Foreign Minister Penny Wong\", \"Timor-Leste Prime Minister Kay Rala Xanana Gusmão\"]",
+      "first_shown_date": null,
+      "body_text": "DÍLI, 16 December 2026 (TATOLI) — Australia will establish a new English language centre in Timor-Leste to provide subsidised training for up to 7,000 Timorese people over the next decade, as part of efforts to strengthen bilateral relations and support the country’s regional integration.\n\nAustralian Foreign Minister Penny Wong announced the initiative following her meeting with Timor-Leste Prime Minister Kay Rala Xanana Gusmão at the Government Palace in Dili on Wednesday.\n\nThe Australian Centre for English is expected to expand access to English language training, improve employment opportunities and help Timor-Leste strengthen its participation in the Association of Southeast Asian Nations (ASEAN).\n\n“This will help open doors to employment and support Timor-Leste’s participation in ASEAN,” Wong said.\n\nShe said Australia remained committed to being a strong partner in Timor-Leste’s development, highlighting the close relationship between the two countries and their shared interests in regional stability and economic growth.\n\n“Australia is proud to be Timor-Leste’s largest development and security partner, and our two countries share an ambitious vision for our partnership,” she said. “Timor-Leste’s prosperity matters to Australians. A stronger Timorese economy creates new opportunities for Australian businesses and contributes to a more peaceful, stable and prosperous region for us all.”\n\nPrime Minister Xanana Gusmão welcomed Australia’s support, describing the two countries as close neighbours and friends with a longstanding history of cooperation and solidarity.\n\nHe thanked Australia for its new support in English language education, vocational training and assistance to Timorese businesses.\n\n“English is the working language of ASEAN. The Centre will help us prepare to chair ASEAN in 2029 and give more Timorese the skills to take part in its work,” he said.\n\nHe said the partnership between Timor-Leste and Australia was built on shared commitments to democracy, international law, human rights and respect for national sovereignty.\n\nGusmão highlighted the New Partnership for a New Era, which he and Australian Prime Minister Anthony Albanese signed in January 2026, as the framework for guiding future bilateral cooperation.\n\n“The signing of the Joint Plan of Action during this visit will help us put our commitments into practice,” he said.\n\nDuring her visit to Dili on Tuesday, Wong also met with Timor-Leste Foreign Minister Bendito Freitas at the Ministry of Foreign Affairs and Cooperation, where the two ministers signed a Joint Plan of Action for 2026–2030.\n\nThe plan is designed to translate the New Partnership for a New Era into practical cooperation, with priorities including regional integration, economic development, security, labour mobility and stronger institutional and people-to-people ties.\n\nWong also met with President José Ramos-Horta at the Presidential Palace, where the two leaders discussed strengthening bilateral cooperation in areas of mutual interest.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "帝力，2026年12月16日（TATOLI）——澳大利亚将在东帝汶建立一个新的英语语言中心，计划在未来十年为多达7000名东帝汶人提供补贴培训，作为加强双边关系和支持该国区域整合努力的一部分。\n\n澳大利亚外交部长佩妮·黄在周三与东帝汶总理夏纳纳·古斯芒在帝力政府宫会面后宣布了这一倡议。\n\n澳大利亚英语中心预计将进一步扩大英语语言培训的覆盖面，提高就业机会，并帮助东帝汶加强其在东南亚国家联盟（ASEAN）中的参与度。\n\n“这将有助于打开就业大门，并支持东帝汶参与东盟，”黄说。\n\n她表示，澳大利亚仍然致力于成为东帝汶发展和安全的强有力伙伴，强调两国之间密切的关系以及他们在区域稳定和经济增长方面的共同利益。\n\n“澳大利亚很自豪能够成为东帝汶最大的发展和安全伙伴，我们两国都对我们的伙伴关系有着雄心勃勃的愿景，”她说，“东帝汶的繁荣对澳大利亚人来说很重要。一个更强大的东帝汶经济为澳大利亚企业创造了新的机会，并有助于我们所有人所期望的更加和平、稳定和繁荣的地区。”\n\n总理夏纳纳·古斯芒欢迎澳大利亚的支持，称两国是亲密的邻国和朋友，有着长期的合作和团结的历史。\n\n他感谢澳大利亚在英语教育、职业培训以及帮助东帝汶企业方面的新支持。\n\n“英语是东盟的工作语言。该中心将帮助我们为2029年担任东盟轮值主席国做准备，并赋予更多东帝汶人参与东盟工作的技能。”他说道。\n\n他表示，东帝汶与澳大利亚之间的伙伴关系建立在对民主、国际法、人权和尊重国家主权的共同承诺之上。\n\n古斯芒提到，他和澳大利亚总理安东尼·阿尔巴内塞于2026年1月签署的新时代新伙伴关系，作为未来双边合作的指导框架。\n\n“在此次访问期间签署的行动计划将帮助我们落实我们的承诺。”他说道。",
+      "tags": [
+        "Timor-Leste",
+        "Australian Foreign Minister Penny Wong"
+      ],
+      "entities": [
+        "Timor-Leste",
+        "Australian Foreign Minister Penny Wong",
+        "Timor-Leste Prime Minister Kay Rala Xanana Gusmão"
+      ],
+      "detail_points": [
+        "澳大利亚将在帝力建立英语语言中心",
+        "中心将提供英语培训，支持东帝汶加入东盟",
+        "培训将惠及7000名东帝汶人，提升就业机会",
+        "中心将帮助东帝汶准备2029年东盟轮值主席国"
+      ],
+      "direct_url": "https://en.tatoli.tl/2026/12/16/australia-pledges-to-establish-australian-centre-for-english-in-dili/12/",
+      "related_sources": [
+        {
+          "source_name": "东帝汶国家通讯社 Tatoli（英文）",
+          "url": "https://en.tatoli.tl/2026/12/16/australia-pledges-to-establish-australian-centre-for-english-in-dili/12/"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "b83f92daae327d2c"
+      ],
+      "local_image": "images/b83f92daae327d2c.jpg"
+    },
     {
       "id": "0d67f085c8718362",
       "url": "https://timor-leste.gov.tl/?p=54762&lang=en",
@@ -189,9 +597,9 @@
       "sentiment_score": 0.8,
       "policy_flag": true,
       "entities_json": "[\"国际货币基金组织\", \"东帝汶经济增长\"]",
-      "first_shown_date": null,
-      "body_text": "The official Timor-Leste government website, News",
-      "summary_basis": "snippet",
+      "first_shown_date": "2026-12-16",
+      "body_text": "The International Monetary Fund (IMF) forecasts growth of 4% in Timor-Leste’s non-oil economy in 2026 and 3.7 per cent in 2027, according to the report on the annual consultation under Article IV of the institution’s Articles of Agreement, published on December 10 th 2026. The report highlights the resilience of the Timorese economy in the face of the international economic climate and the contribution of the measures adopted by the Government to mitigate the effects of rising international energy prices.\n\nThe assessment, finalised by the IMF Executive Board on November 19 th 2026, identifies domestic demand, public expenditure, credit expansion and exports of services as factors underpinning economic growth. The IMF forecasts that average annual inflation will stand at 2.1 per cent in 2026 and 2.2 per cent in 2027.\n\nAccording to the institution’s projections, nominal non-oil Gross Domestic Product (GDP) is expected to reach around 2.17 billion US dollars in 2026 and 2.32 billion in 2027. Nominal GDP per capita is expected to rise from US$1,438 in 2025 to US$1,520 in 2026 and US$1,602 in 2027.\n\nThe report also highlights the soundness of the financial system and the progress made on legislative and institutional reforms, particularly in the areas of banking legislation, the insolvency regime and the register of security interests in movable property. Lending to the private sector is expected to grow by 11.9 % in 2026.\n\nThe IMF sees Timor-Leste’s full membership of the Association of Southeast Asian Nations (ASEAN) as an opportunity to boost economic growth in the medium term through regional economic integration, private sector development and the implementation of structural reforms.\n\nThe institution also presents an alternative scenario for economic development, based on the implementation of structural and fiscal reforms, under which Timor-Leste could achieve annual economic growth rates of around 6 per cent in the long term.\n\nAmong its key recommendations, the IMF emphasises the need to continue economic diversification, improve the business environment, strengthen domestic revenue mobilisation and the efficiency of public spending, safeguard investment in infrastructure and human capital development, and ensure the sustainability of public finances.\n\nWith regard to the Petroleum Fund, the report highlights the risks associated with maintaining current levels of withdrawals and with reliance on oil revenues to finance public expenditure, in the absence of further reforms.\n\nThe areas for reform identified by the IMF are in line with several of the priorities set out in the Programme of the 9 th Constitutional Government, namely the diversification of the economy, the development of the private sector, job creation, the modernisation of public administration, investment in infrastructure and human capital, and regional economic integration.",
+      "summary_basis": "fulltext",
       "detail_zh": "",
       "resolved_url": "",
       "body_zh": "据东帝汶政府官方网站新闻报道，IMF预测2026年东帝汶经济增长4%。",
@@ -203,7 +611,12 @@
         "国际货币基金组织",
         "东帝汶经济增长"
       ],
-      "detail_points": [],
+      "detail_points": [
+        "非石油GDP预计在相关年达到相关亿美元，相关年达到相关亿美元",
+        "私人部门贷款预计在2026年增长11.9%",
+        "IMF认为东帝汶加入东盟将促进经济增长",
+        "IMF建议东帝汶继续经济多元化，改善商业环境"
+      ],
       "direct_url": "https://timor-leste.gov.tl/?p=54762&lang=en",
       "related_sources": [
         {
@@ -242,12 +655,12 @@
       "sentiment_score": 0.5,
       "policy_flag": true,
       "entities_json": "[\"东帝汶\", \"印尼\", \"外长\"]",
-      "first_shown_date": null,
-      "body_text": "The official Timor-Leste government website, News",
-      "summary_basis": "snippet",
+      "first_shown_date": "2026-12-16",
+      "body_text": "The Minister of Foreign Affairs and Cooperation, Bendito dos Santos Freitas, accompanied by his delegation, conducted a working visit to the Consulate of Timor-Leste in Atambua on 11 th December 2026, in the Belu Administrative Region, in the Indonesian province of East Nusa Tenggara (NTT), to assess the operations of the consular mission and strengthen cross-border cooperation between the two countries.\n\nThe Minister was welcomed by Timor-Leste's Consular Agent in Atambua, Bonifácio Fátima Martins Belo, the Administrator of the Belu Administrative Region, Willybrodus Lay, as well as diplomats and staff members of the consular mission.\n\nThis was the first visit by a Minister of Foreign Affairs and Cooperation of Timor-Leste to the consular mission in Atambua since its establishment. The visit provided an opportunity to assess the operating conditions of the services, the assistance provided to Timorese citizens, the facilities, and the challenges faced by the mission in carrying out its duties.\n\nAs part of the visit, Bendito dos Santos Freitas and his delegation attended a luncheon hosted by the Administrator of the Belu Administrative Region and his wife at their official residence.\n\nDuring the meeting, both officials reaffirmed their commitment to strengthening the bonds of friendship and bilateral relations between Timor-Leste and Indonesia, particularly cooperation with the Belu Administrative Region and the province of East Nusa Tenggara.\n\nThe officials also discussed the acquisition of permanent premises for the Consulate of Timor-Leste in Atambua, with a view to improving consular services provided to citizens and promoting new opportunities for cross-border economic and social cooperation.\n\nThe process of acquiring permanent premises for the consular mission had already been discussed at a meeting in October 2026 between a delegation from the Ministry of Foreign Affairs and Cooperation, led by the Secretary-General, Antonito de Araújo, and the land administration authorities of Belu.\n\nWith Timor-Leste's accession as the 11th full Member State of the Association of Southeast Asian Nations (ASEAN), regional connectivity has become particularly important in cooperation between Timor-Leste and Indonesia, particularly in the areas of trade, tourism, and cross-border mobility.",
+      "summary_basis": "fulltext",
       "detail_zh": "",
       "resolved_url": "",
-      "body_zh": "东帝汶官方政府网站，新闻",
+      "body_zh": "东帝汶外交与合作部长本迪托·多斯桑托斯·费尔南特斯及其代表团于2026年12月11日访问了位于印尼东努沙登加拉省贝尔乌行政区的帝力领事馆，评估领事馆的运作情况并加强两国之间的跨境合作。\n\n领事馆由帝力领事代理本诺法蒂马·马丁斯·贝洛、贝尔乌行政区行政长官威利布罗德斯·莱以及领事馆外交官和工作人员迎接。\n\n这是东帝汶外交与合作部长首次访问帝力领事馆。此次访问提供了评估领事馆服务运行状况、为帝力公民提供的援助、设施以及领事馆在履行职责时面临的挑战的机会。\n\n访问期间，本迪托·多斯桑托斯·费尔南特斯及其代表团出席了贝尔乌行政区行政长官及其夫人的官方住所举办的午餐会。\n\n在会面中，双方官员重申了加强东帝汶与印尼之间友谊纽带和双边关系的承诺，特别是与贝尔乌行政区和东努沙登加拉省的合作。\n\n双方还讨论了为帝力领事馆购置永久办公场所的问题，以改善为公民提供的领事服务并促进跨境经济和社会合作的新机会。\n\n2026年10月，在东帝汶外交部和合作部秘书长安东尼托·德·阿劳若率领的一个代表团与贝卢土地管理部门官员举行的会议上，已经讨论了领事馆永久办公地点的获取问题。\n\n随着东帝汶于2025年10月正式成为东盟第11个成员国，区域互联互通在东帝汶与印度尼西亚的合作中变得尤为重要，特别是在贸易、旅游和跨境移动领域。",
       "tags": [
         "东帝汶",
         "印尼"
@@ -257,7 +670,12 @@
         "印尼",
         "外长"
       ],
-      "detail_points": [],
+      "detail_points": [
+        "东帝汶外长Bendito dos Santos Freitas访问印尼东努沙登加拉省帝巴湾领事馆，评估领事馆运营并加强双边合作。",
+        "访问包括与领事馆工作人员、地方官员及外交人员会面，讨论领事馆永久办公地点问题。",
+        "东帝汶计划通过PALM计划允许东帝汶工人在澳大利亚勘探，以促进双边经济合作。",
+        "东帝汶正努力加强与印尼的友好关系，特别是在东努沙登加拉省Belu地区。"
+      ],
       "direct_url": "https://timor-leste.gov.tl/?p=54749&lang=en",
       "related_sources": [
         {
@@ -270,6 +688,227 @@
         "d02c1f48a87f6368"
       ],
       "local_image": ""
+    },
+    {
+      "id": "e16baf883a3d39be",
+      "url": "https://tatoli.tl/2026/12/16/stae-hakat-too-suku-makadike-uaitame-hodi-fasilita-rejistu-biometriku-ba-eleitor/",
+      "source_id": "tatoli_pt",
+      "source_name": "Tatoli 葡文新闻",
+      "lang": "pt",
+      "raw_title": "STAE hakat to’o Suku Makadike Uaitame hodi fasilita rejistu biométriku ba eleitór",
+      "raw_summary": "VIKEKE, 16 Dezembru 2026 (TATOLI)—Sekretariadu Tékniku Administrasaun Eleitorál (STAE) destaka ekipa ba Suku Makadike Uaitame, Munisípiu Vikeke, hodi fasilita komunidade no joven sira-ne’ebé iha idade elejivel hodi halo kartaun eleitorál foun no atualiza dadus biométriku nu’udár preparasaun ba eleisaun. Xefe Suku Makadike Uaitame, José Pinto Soares, haktuir ekipa ne’e mós atende eleitór sira-ne’ebé presiza renova ... The post STAE hakat to’o Suku Makadike Uaitame hodi fasilita rejistu biométriku ba eleitór appeared first on TATOLI Agência Noticiosa de Timor-Leste .",
+      "image_url": "https://tatoli.tl/wp-content/uploads/2026/12/Eleitor.jpeg",
+      "published_at": "2026-12-16T07:07:37+00:00",
+      "fetched_at": "2026-12-16T12:15:24.450371+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "politics",
+      "title": "东帝汶选举技术秘书处协助生物识别注册",
+      "summary": "东帝汶选举技术秘书处在维凯克市穆希皮乌协助社区和年轻人办理选民卡并更新生物识别信息，为选举做准备。",
+      "importance": 3,
+      "tags_json": "[\"政治\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "VIKEKE, 16 Dezembru 2026 (TATOLI) —Sekretariadu Tékniku Administrasaun Eleitorál (STAE) destaka ekipa ba Suku Makadike Uaitame, Munisípiu Vikeke, hodi fasilita komunidade no joven sira-ne’ebé iha idade elejivel hodi halo kartaun eleitorál foun no atualiza dadus biométriku nu’udár preparasaun ba eleisaun.\n\nXefe Suku Makadike Uaitame, José Pinto Soares, haktuir ekipa ne’e mós atende eleitór sira-ne’ebé presiza renova no atualiza sira-nia dadus biométriku.\n\n“Ekipa STAE destaka diretamente ba ami-nia suku hodi trata kartaun eleitorál ba abitante sira. Balun halo kartaun foun, enkuantu ferik-katuas sira halo renovasaun no atualizasaun dadus biométriku. Bainhira servisu ne’e besik diretamente komunidade, ha’u sente katak bele fasilita liután ema sira-ne’ebé hela iha área remota atu asesu no trata sira-nia dokumentu,” José Pinto Soares dehan ba TATOLI iha Postu Administrativu Vikeke Vila, Kuarta ne’e.\n\nAutoridade komunitária ne’e relata katak ekipa STAE hala’o atendimentu direta durante loron ida de’it iha Suku Makadike Uaitame. Tanba ne’e, komunidade no joven sira ho idade tinan 17 ne’ebé seidauk iha kartaun eleitorál, inklui eleitór adultu sira, balun seidauk hetan atendimentu.\n\n“Atendimentu ne’ebé hala’o durante loron ida de’it iha ami-nia suku, eleitór hamutuk na’in-60 konsege trata sira-nia dokumentu. Maibé, eleitór barak seidauk konsege trata tanba balun seidauk iha sertidaun RDTL (sertidaun moris) no Billete Identidade (BI). Dokumentu rua ne’e mak rekizitu importante,” nia informa.\n\nNune’e, nia husu atu iha atendimentu ba komunidade, ekipa STAE bele akompaña ho funsionáriu husi Servisu Notariadu atu fasilita prosesu emisaun sertidaun moris no Billete Identidade ba komunidade.\n\n“Tanba ne’e, ha’u sei haruka karta pedidu ida ba Servisu Notariadu atu komunidade bele halo sira-nia sertidaun moris no BI. Se lae, bainhira eleisaun mai, eleitór barak sei la konsege partisipa iha eleisaun tanba laiha kartaun eleitorál. Ho ida-ne’e, ha’u sei esforsu atu koordena tan ekipa STAE no Notariadu atu maifali ami-nia suku, tanba distánsia husi ami-nia suku ba sentru servisu dook,” nia hato’o.\n\nTuir dadus, eleitór iha Suku Makadike Uaitame durante eleisaun suku tinan 2023, totál hamutuk na’in-688, ne’ebé maihusi aldeia neen, mak Bubulita, Borubai, Digamasi, Luruboru, Matadalan no Keturai.\n\nAntes ne’e, iha 26 Novembru 2026, Sekretariadu Tékniku Administrasaun Eleitorál (STAE), Komisaun Nasionál Eleisaun (CNE-sigla portugeza) no Servisu Rejistu no Notariadu Munisípiu Vikeke hala’o atendimentu móvel iha Suku Makadike de Baixo, Postu Administrativu Uatulari, atu fasilita komunidade asesu ba dokumentu sivíl, liuliu sertidaun moris no kartaun eleitorál biométriku.\n\nAtendimentu móvel ne’e sai nu’udár esforsu atu hakbesik servisu públiku ba komunidade iha área remota, tanba distánsia dook husi sentru administrativu sai obstákulu ba sidadaun sira atu trata dokumentu identidade no atualiza dadus eleitorál.\n\nIha 03 Dezembru 2026, komunidade Suku Afaloikai, Postu Administrativu Uatukarbau, mós husu STAE atu kontinua atendimentu resenseamentu eleitorál no atualizasaun kartaun biométriku, tanba atendimentu durante loron ida de’it seidauk konsege atende komunidade tomak.\n\nIha",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "2026年12月16日，帝力（TATOLI）——东帝汶选举技术秘书处（STAE）在维克基市乌阿提迈区的协助下，今天为该区适龄选民提供了生物识别注册服务，以便更新选民卡上的生物识别数据，为即将到来的选举做准备。\n\n乌阿提迈区的区长若泽·皮诺特·索阿雷斯领导的团队特别关注了需要重新注册和更新生物识别数据的选民。\n\n“STAE团队直接负责处理我们区居民的选民卡。如果没有选民卡，他们将帮助选民重新注册并更新生物识别数据。我们直接为社区提供服务，让他们能够方便地在偏远地区处理自己的文件。”若泽·皮诺特·索阿雷斯在接受帝力维克基行政大楼的TATOLI采访时说。\n\n社区负责人表示，STAE团队在乌阿提迈区工作期间提供了直接服务。此外，该区17岁及以上的年轻选民，包括成年选民，都得到了服务。\n\n“在我们区的工作期间，选民们得到了直接服务，超过60名选民处理了他们的文件。此外，一些选民还获得了RDTL（出生证明）和身份证（BI）。这些文件非常重要。”他补充道。\n\n最后，STAE团队还陪同工作人员在社区内协助办理出生证明和身份证的发放手续。\n\n“今天，我们开始在社区进行生物识别注册，以便为即将到来的选举做好准备。为此，我们将确保选民能够参与即将到来的大规模选举。为此，我们将协调STAE（选举技术秘书处）和市政公证处团队，无论距离多远，都在社区服务中心提供服务。”这是他们的说法。\n\n在2023年第二次区级选举期间，共有688名选民在马卡迪克·乌亚特梅区登记，其中来自马布卢塔、博鲁拜、迪加马西、卢鲁布鲁、马塔达兰和库塔莱的选民占多数。\n\n此前，在2026年11月26日，选举技术秘书处（STAE）、国家选举委员会（CNE，葡萄牙语缩写）和市政公证处服务处（Vikeke）在马卡迪克下区乌亚特拉里行政区提供移动服务，为社区提供民事登记、身份证件和生物识别选民卡的注册服务。\n\n移动服务旨在克服偏远地区社区获取公共服务的障碍，特别是在距离行政中心较远的情况下，以便处理身份证明文件和更新选民登记信息。\n\n在2026年12月3日，阿法洛凯区乌阿图卡布区的社区继续接受选民登记和生物识别选民卡更新服务，同时在接下来的几天里，STAE将继续为社区提供这些服务。",
+      "tags": [
+        "政治"
+      ],
+      "entities": [],
+      "detail_points": [
+        "东帝汶选举技术秘书处（STAE）在维凯克地区苏库马迪克乌伊特县协助进行生物识别注册。",
+        "维凯克地区苏库马迪克乌伊特县县长José Pinto Soares带领团队为符合条件的选民办理生物识别卡。",
+        "STAE团队直接为社区提供服务，帮助选民更新生物识别信息，解决相关问题。",
+        "该计划旨在提高选民服务，并促进跨区域的经济和社会合作。"
+      ],
+      "direct_url": "https://tatoli.tl/2026/12/16/stae-hakat-too-suku-makadike-uaitame-hodi-fasilita-rejistu-biometriku-ba-eleitor/",
+      "related_sources": [
+        {
+          "source_name": "Tatoli 葡文新闻",
+          "url": "https://tatoli.tl/2026/12/16/stae-hakat-too-suku-makadike-uaitame-hodi-fasilita-rejistu-biometriku-ba-eleitor/"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "e16baf883a3d39be"
+      ],
+      "local_image": "images/e16baf883a3d39be.jpg"
+    },
+    {
+      "id": "8396c5024e61fa10",
+      "url": "https://tatoli.tl/2026/12/16/australia-la-tolera-esplorasaun-ba-traballador-timoroan-sira-iha-programa-palm/",
+      "source_id": "tatoli_pt",
+      "source_name": "Tatoli 葡文新闻",
+      "lang": "pt",
+      "raw_title": "Austrália la tolera esplorasaun ba traballadór timoroan sira iha programa PALM",
+      "raw_summary": "DILI, 16 Dezembru 2026 (TATOLI)–Ministra Negósiu Estranjeiru Austrália, Penny Wong, afirma katak Governu Austrália la tolera prátika essplorasaun iha forma saida de’it hasoru traballadór timoroan sira-ne’ebé partisipa iha programa Pacific Australia Labour Mobility (PALM) no kompromete atu foti medida hasoru prátika hirak-ne’e bainhira akontese. “Traballadór PALM iha Austrália hetan protesaun hanesan ho traballadór sira Austrália ... The post Austrália la tolera esplorasaun ba traballadór timoroan sira iha programa PALM appeared first on TATOLI Agência Noticiosa de Timor-Leste .",
+      "image_url": "https://tatoli.tl/wp-content/uploads/2022/10/Trabaillador-Australia.jpg",
+      "published_at": "2026-12-16T06:44:34+00:00",
+      "fetched_at": "2026-12-16T12:15:24.450371+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "diplomacy",
+      "title": "澳大利亚允许东帝汶工人在PALM计划中勘探",
+      "summary": "澳大利亚外交部长佩妮·黄表示，澳大利亚政府允许东帝汶工人在PALM计划中勘探，并承诺采取适当措施解决相关问题。",
+      "importance": 3,
+      "tags_json": "[\"对外外交\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "DILI, 16 Dezembru 2026 (TATOLI)– Ministra Negósiu Estranjeiru Austrália, Penny Wong, afirma katak Governu Austrália la tolera prátika essplorasaun iha forma saida de’it hasoru traballadór timoroan sira-ne’ebé partisipa iha programa Pacific Australia Labour Mobility (PALM) no kompromete atu foti medida hasoru prátika hirak-ne’e bainhira akontese.\n\n“Traballadór PALM iha Austrália hetan protesaun hanesan ho traballadór sira Austrália nian, no ida-ne’e duni mak tenke akontese. Ami la tolera eksplorasaun. Se problema hirak-ne’e mosu, hau bele fó kompromisu katak ami-nia Governu sei halo esforsu tomak atu foti medida hasoru prátika hirak-ne’e,” Ministra Negósiu Estranjeiru Austrália, Penny Wong, hato’o deklarasaun ne’e bainhira responde pergunta husi jornalista kona-ba protesaun ba traballadór migrante, hafoin enkontru ho Primeiru-Ministru (PM) Kay Rala Xanana Gusmão, iha Palásiu Governu, ohin.\n\nGovernu Austrália mós hatudu disponibilidade atu konsidera mekanizmu ida-ne’ebé bele permite traballadór sira muda ba empregadór seluk, nu’udar parte husi esforsu atu hadi’a protesaun no bein-estar traballadór sira.\n\n“Ami la hakarak traballadór sira hetan esperiénsia ne’ebé la di’ak, no ami hakarak sira servisu ho empregadór sira-ne’ebé trata sira ho di’ak,” nia hateten.\n\nTuir Penny Wong, iha tinan hirak ikus ne’e, Governu Austrália halo ona esforsu atu hadi’a pagamentu saláriu, kondisaun servisu no mekanizmu protesaun ba traballadór sira ne’ebé partisipa iha programa ne’e.\n\nAleinde fó oportunidade empregu, Penny Wong mós enfatiza katak programa PALM iha objetivu atu suporta dezenvolvimentu ekonómiku nasaun sira ne’ebé partisipa, liuhusi remesa, treinamentu no hadi’a kapasidade traballadór sira-nian.\n\n“Ba ami, programa ne’e la’ós de’it kona-ba forsa traballu. Programa ne’e mós kona-ba oinsá ami fó oportunidade dezenvolvimentu ba individu no sira-nia família, liuhusi remesa, treinamentu no dezenvolvimentu abilidade,” nia esplika.\n\nNu’udar ezemplu, Penny Wonghaktuir kona-ba nia esperénsia vizita ba Café Atsabe, iha kuarta-feira dadeer, ne’ebé nia hasoru na’in ba negósiu ida-ne’ebé uluk servisu iha Austrália liuhusi programa PALM.\n\n“Na’in negósiu ne’e uza abilidade, esperiénsia no poupansa ne’ebé nia hetan durante servisu iha rai-li’ur atu harii negósiu kafé ida. Negósiu ne’e la’ós de’it faan kafé, maibé mós dezenvolve kadeia fornecimentu ne’ebé envolve agrikultór kafé sira iha Atsabe, Munisípiu Ermera,” nia haktuir.\n\nTuir Wong, susesu ne’e sai nu’udar ezemplu ida kona-ba oinsá programa PALM bele fó benefísiu ba tempu naruk ba traballadór sira no ekonomia Timor-Leste nian.\n\nIha parte seluk, Primeiru-Ministru, Kay Rala Xanana Gusmão hato’o apresiasaun ba Governu Austrália tanba fó oportunidade servisu ba povu Timor-Leste.\n\n“Traballadór Timor-Leste sira fó apoiu ba negósiu sira iha Austrália no hetan rendimentu atu sustenta sira-nia família iha rai-laran. Bainhira sira fila fali ba Timor-Leste, sira lori abilidade no esperiénsia ne’ebé ajuda harii ita-nia ekonomia,” dehan Xefe Governu nian.\n\nBazeia ba dadus husi Sekretariadu Estadu ba Formasaun Profisionál no Empregu (SEFOPE), ne’ebé TATOLI publika iha 08 Jullu 2026, rejista ona viajen traballadór Timor-Leste ba",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "帝力，2026年12月16日（塔托利）——澳大利亚外交部长 Penny Wong 表示，澳大利亚政府允许东帝汶工人以临时工身份参与太平洋澳大利亚劳动力流动性计划（PALM），同时不会因勘探活动而采取任何额外措施。\n\n“在澳大利亚的 PALM 临时工人与澳大利亚本地工人享有同等权利，不会因任何原因受到歧视。我们允许勘探活动，但如果有任何问题，我们不会妥协，我们的政府不会采取任何额外措施来应对这些问题。”澳大利亚外交部长 Penny Wong 在回应记者关于临时移民工人待遇的问题时说道，她还与总理（总理）夏纳纳·古斯芒在政府大厦会面。\n\n澳大利亚政府表示，他们愿意考虑允许其他工人参与勘探活动的机制，以支持临时工的就业和福祉。\n\n“我们允许临时工人参与，他们没有经验，但我们会确保他们得到应有的服务待遇。”她补充道。\n\nPenny Wong 在会面中表示，澳大利亚政府不会在临时工人参与计划中支付工资、服务条件或任何额外的临时工人待遇。\n\n尽管如此，Penny Wong 强调，PALM 计划旨在支持本地经济的发展，包括汇款、培训和提高工人的能力。\n\n“我同意，该计划旨在提供劳动力。该计划旨在为个人和家庭提供发展机会，增加收入，储蓄和技能培训，”她解释道。\n\n作为例子，佩妮·黄表示，她期望本周四访问阿特塞贝咖啡馆时，能够见证该计划在澳大利亚提供服务的谈判。\n\n“这些谈判旨在利用在咖啡行业服务期间积累的能力、经验和储蓄。谈判旨在不仅提供咖啡，还促进阿特塞贝市种植咖啡的农业供应，”她补充道。”\n\n黄表示，通过这种方式，该计划为东帝汶工人在澳大利亚进行谈判并提高家庭收入提供了机会。\n\n此外，东帝汶总理夏纳纳·古斯芒对澳大利亚政府提供的服务机会表示赞赏。\n\n“东帝汶工人在澳大利亚进行谈判并获得收入，以维持家庭生计，这对东帝汶来说非常重要。这将帮助我们提高技能和经验，以促进东帝汶的经济，”东帝汶政府首脑表示。”",
+      "tags": [
+        "对外外交"
+      ],
+      "entities": [],
+      "detail_points": [
+        "澳大利亚允许东帝汶工人参与PALM计划，以勘探澳大利亚资源。",
+        "澳大利亚外长Penny Wong表示，该计划旨在支持东帝汶的经济发展，包括工资、服务条件和工人保障。",
+        "PALM计划旨在为东帝汶工人提供就业机会，支持个人和家庭发展，以及提高技能。",
+        "Penny Wong强调，该计划将促进东帝汶的经济多元化，而非单纯依赖资源勘探。"
+      ],
+      "direct_url": "https://tatoli.tl/2026/12/16/australia-la-tolera-esplorasaun-ba-traballador-timoroan-sira-iha-programa-palm/",
+      "related_sources": [
+        {
+          "source_name": "Tatoli 葡文新闻",
+          "url": "https://tatoli.tl/2026/12/16/australia-la-tolera-esplorasaun-ba-traballador-timoroan-sira-iha-programa-palm/"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "8396c5024e61fa10"
+      ],
+      "local_image": "images/8396c5024e61fa10.jpg"
+    },
+    {
+      "id": "6d10062119327bc2",
+      "url": "https://tatoli.tl/2026/12/16/reitor-unital-apela-ba-graduadu-sira-atu-uza-konesimentu-ba-dezenvolvimentu-nasaun/",
+      "source_id": "tatoli_pt",
+      "source_name": "Tatoli 葡文新闻",
+      "lang": "pt",
+      "raw_title": "Reitór UNITAL apela ba graduadu sira atu uza koñesimentu ba dezenvolvimentu nasaun",
+      "raw_summary": "DILI, 16 Dezembru 2026 (TATOLI)—Reitór Universidade Oriental de Timor Lorosa’e (UNITAL), Claudino Ninas Nabais, apela ba graduadu sira atu aplika koñesimentu no kualifikasaun akadémika ne’ebé sira hetan hodi kontribui ba dezenvolvimentu sosiedade, instituisaun no nasaun. Reitór Claudino Ninas Nabais hato’o apelu ne’e iha ninia diskursu durante serimónia graduasaun UNITAL, ne’ebé hala’o iha Salaun Sentru Konvensaun ... The post Reitór UNITAL apela ba graduadu sira atu uza koñesimentu ba dezenvolvimentu nasaun appeared first on TATOLI Agência Noticiosa de Timor-Leste .",
+      "image_url": "https://tatoli.tl/wp-content/uploads/2026/12/UNITAL-1.jpeg",
+      "published_at": "2026-12-16T07:26:34+00:00",
+      "fetched_at": "2026-12-16T12:15:24.450371+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "UNITAL校长呼吁毕业生应用所学知识贡献社会",
+      "summary": "东帝汶东方大学校长克劳迪诺·尼纳斯·纳巴伊呼吁毕业生应用所学知识和学术资格，为社会、机构和社区的发展做出贡献。",
+      "importance": 4,
+      "tags_json": "[\"克劳迪诺·尼纳斯·纳巴伊\"]",
+      "shock_level": "low",
+      "sentiment": "positive",
+      "sentiment_score": 0.8,
+      "policy_flag": true,
+      "entities_json": "[\"克劳迪诺·尼纳斯·纳巴伊\"]",
+      "first_shown_date": null,
+      "body_text": "DILI, 16 Dezembru 2026 (TATOLI) —Reitór Universidade Oriental de Timor Lorosa’e (UNITAL), Claudino Ninas Nabais, apela ba graduadu sira atu aplika koñesimentu no kualifikasaun akadémika ne’ebé sira hetan hodi kontribui ba dezenvolvimentu sosiedade, instituisaun no nasaun.\n\nReitór Claudino Ninas Nabais hato’o apelu ne’e iha ninia diskursu durante serimónia graduasaun UNITAL, ne’ebé hala’o iha Salaun Sentru Konvensaun Dili (CCD-sigla portugeza), Kuarta ne’e.\n\nNia fó lembra ba graduadu sira katak diploma no títulu akadémiku ne’ebé sira hetan la’ós destinasaun ikus husi susesu, maibé etapa ida iha sira-nia jornada moris no profisionál.\n\n“Imi-nia títulu akadémiku la’ós destinasaun ikus ba susesu, maibé etapa ida iha jornada atu alkansa susesu. Títulu ne’e tenke sai fundamentu no instrumentu ba imi atu halo mudansa no dezenvolvimentu iha imi-nia moris, sosiedade no nasaun,” nia dehan.\n\nNia esplika katak graduadu sira hetan grau akadémiku liuhusi mehi, esforsu no sakrifísiu durante tinan barak. Graduadu balun estuda durante tinan lima ka liu, no enfrenta dezafiu oioin durante prosesu aprendizajen.\n\nTanba ne’e, nia hato’o apresiasaun ba graduadu sira-ne’ebé hatudu reziliénsia, kompromisu no dedikasaun atu supera difikuldade, inklui limitasaun finanseira no obstákulu seluk durante sira-nia estudu.\n\nNabais mós subliña katak diploma ne’ebé graduadu sira simu tenke hanesan fini ida-ne’ebé sira presiza kuda, tau-matan no haki’ak didi’ak, atubele fó fuan di’ak ba sira-nia an rasik, família no sosiedade iha futuru.\n\nNia hateten katak grau akadémiku bele sai ponte ba graduadu sira atu tama iha merkadu traballu, kria oportunidade empregu rasik ka sai líder no jestór iha instituisaun públika no privada.\n\n“UNITAL fiar ba kualidade graduadu sira-ne’ebé universidade forma ona no konsidera katak sira prontu atu kontribui ba sosiedade, instituisaun governu no setór privadu,” nia afirma.\n\nReitór ne’e mós asegura katak graduadu sira hotu kompleta ona sira-nia obrigasaun akadémika no kumpre padraun kurríkulu ne’ebé universidade estabelese. Nune’e, sira iha kompeténsia no kualifikasaun tuir sira-nia área espesialidade.\n\nIha parte seluk, estudante finalista Elisa dos Reis Tilman hateten katak nia prontu atu tama iha merkadu traballu hafoin ramata estudu universitáriu, hodi aplika koñesimentu no esperiénsia ne’ebé nia hetan durante prosesu aprendizajen iha universidade.\n\nNia fó-hanoin katak hafoin ramata estudu, graduadu sira labele hein de’it oportunidade servisu, maibé tenke buka oportunidade rasik no kontribui ba sosiedade liuhusi koñesimentu ne’ebé sira hetan husi dosente sira durante prosesu aprendizajen.\n\nIha serimónia ne’e, UNITAL gradua estudante hamutuk na’in-690, kompostu husi graduadu lisensiatura na’in-688 no graduadu mestradu na’in-rua (2).\n\nAntes ne’e, iha 18 Jullu 2025, Universidade Orientál Timor Lorosa’e (UNITAL) realiza serimónia graduasaun ba da-XV, ho tema “Forma jerasaun ida inkluzivu, inovadór, proativu ba dezenvolvimentu sustentável Timor-Leste nian”. Iha serimónia ne’e, Reitór UNITAL, Claudino Ninas Nabais, enkoraja graduadu sira atu fiar ba koñesimentu sientífiku no kompeténsia ne’ebé sira hetan durante prosesu formasaun akadémika, atubele kompet",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "帝力，2026年12月16日（塔托利）——东帝汶东方大学（UNITAL）校长克劳迪诺·尼纳斯·纳贝斯呼吁毕业生应用所学知识和技能，为社会和社区的发展贡献力量。\n\n克劳迪诺·尼纳斯·纳贝斯校长在东帝汶大学（UNITAL）毕业典礼上发表讲话，地点位于帝力中心会议厅（CCD，葡萄牙语缩写），时间为四月。\n\n他提醒毕业生们，获得学位和学术证书不仅是他们人生旅程中的一个重要阶段，也是迈向成功的关键一步。\n\n“我的学位证书不仅是成功之路的起点，也是我人生旅程中实现成功的关键工具。学位是实现个人发展、社会进步的基石，”他说。\n\n他还解释说，毕业生们在获得学术学位的过程中，经历了努力和牺牲。他们花了五年时间学习，面对学习过程中的各种挑战。\n\n此外，他赞扬毕业生们展现了坚韧不拔、妥协和奉献精神，克服困难，包括经济限制和学习期间遇到的障碍。\n\nUNITAL校长呼吁毕业生应用所学知识贡献社会，利用所学技能为未来的工作、家庭和社会做出贡献。\n\n他强调，毕业生应成为市场上的就业者，创造就业机会，成为政府机构或私营部门的领导者。\n\n‘UNITAL致力于培养有能力为社会、政府机构和私营部门做出贡献的毕业生，’校长表示。\n\n校长还保证，毕业生已经完成了学术义务，并且达到了大学课程设定的标准。因此，他们在专业领域具备了竞争力和资格。\n\n作为例子，最后一年的学生Elisa dos Reis Tilman表示，她已经准备好进入劳动力市场，应用她在大学学习期间获得的知识和经验。\n\n她强调，尽管有这些知识和经验，毕业生仍然需要利用教师在学习过程中传授的知识，为社会做出贡献。",
+      "tags": [
+        "克劳迪诺·尼纳斯·纳巴伊"
+      ],
+      "entities": [
+        "克劳迪诺·尼纳斯·纳巴伊"
+      ],
+      "detail_points": [
+        "UNITAL校长呼吁毕业生应用所学知识贡献社会，强调学位是实现梦想的桥梁，鼓励毕业生在职业生涯中持续发展。",
+        "校长Claudino Ninas Nabais在毕业典礼上强调，学位不仅是成功的起点，更是实现个人和社会发展的工具。",
+        "校长赞扬毕业生的韧性、承诺和克服困难的决心，特别是经济困难和学习期间的挑战。"
+      ],
+      "direct_url": "https://tatoli.tl/2026/12/16/reitor-unital-apela-ba-graduadu-sira-atu-uza-konesimentu-ba-dezenvolvimentu-nasaun/",
+      "related_sources": [
+        {
+          "source_name": "Tatoli 葡文新闻",
+          "url": "https://tatoli.tl/2026/12/16/reitor-unital-apela-ba-graduadu-sira-atu-uza-konesimentu-ba-dezenvolvimentu-nasaun/"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "6d10062119327bc2"
+      ],
+      "local_image": "images/6d10062119327bc2.jpg"
+    },
+    {
+      "id": "e38a5fe573930b3f",
+      "url": "https://tatoli.tl/2026/12/16/depois-nakukun-kalan-tomak-passabe-lakan-fali-ona/",
+      "source_id": "tatoli_pt",
+      "source_name": "Tatoli 葡文新闻",
+      "lang": "pt",
+      "raw_title": "Depois nakukun kalan tomak, Pássabe lakan fali ona",
+      "raw_summary": "OEKUSI, 16 Dezembru 2026 (TATOLI)– Depois komunidade iha sub-rejiaun Pássabe nakukun kalan tomak, ahi lakan fali ona iha kuarta meiudia ne’e, hafoin ekipa Elétrisidade Timor-Leste (EDTL) Rejiaun Administrativa Espesiál Oekusi Ambeno (RAEOA) normaliza poste ne’ebé avária iha suku Malelat. Poste ne’e monu iha tersa lorokraik horsehik tanba dezastre naturál, anin bo’ot, hodi afeta liña elétrika ... The post Depois nakukun kalan tomak, Pássabe lakan fali ona appeared first on TATOLI Agência Noticiosa de Timor-Leste .",
+      "image_url": "https://tatoli.tl/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-16.48.24.jpeg",
+      "published_at": "2026-12-16T08:21:11+00:00",
+      "fetched_at": "2026-12-16T12:15:24.450371+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "society",
+      "title": "帕斯贝社区恢复供电",
+      "summary": "帕斯贝社区恢复了供电，东帝汶国家电力公司和欧库西特别行政区政府正在努力恢复正常供电，属于社会领域的重要动态。",
+      "importance": 3,
+      "tags_json": "[\"Pássabe\", \"EDTL\"]",
+      "shock_level": "low",
+      "sentiment": "positive",
+      "sentiment_score": 0.8,
+      "policy_flag": true,
+      "entities_json": "[\"Pássabe\", \"EDTL\", \"RAEOA\"]",
+      "first_shown_date": null,
+      "body_text": "OEKUSI, 16 Dezembru 2026 (TATOLI) – Depois komunidade iha sub-rejiaun Pássabe nakukun kalan tomak, ahi lakan fali ona iha kuarta meiudia ne’e, hafoin ekipa Elétrisidade Timor-Leste (EDTL) Rejiaun Administrativa Espesiál Oekusi Ambeno (RAEOA) normaliza poste ne’ebé avária iha suku Malelat.\n\nPoste ne’e monu iha tersa lorokraik horsehik tanba dezastre naturál, anin bo’ot, hodi afeta liña elétrika labele lakan komesa husi tersa lorokraik to’o kuarta meiudia.\n\nXefe Departamentu EDTL Oekusi, Antão Cabal, hateten ekipa dezloka kedas ba terrenu hodi halo revista, maibé tanba distansia do’ok no kalan, foin normaliza iha kuarta dadersan ne’e.\n\n“Horkalan, ekipa destakamentu ho funsionáriu sira iha sub-rejiaun Pássabe, sira komesa halo ona levantamentu hodi revista poste ne’ebé horsehik lorokraik avária ka monu iha suku Malelat, ne’ebé ohin mós ekipa husi EDTL sentrál arranka ona ba terrenu hodi normaliza, nune’e labele afeta ba ita-nia komunidade sira,” nia hateten.\n\nNia esplika, kauza husi poste ne’ebé avária tanba dezastre naturál, anin bo’ot maka akontese monu, maibé agradese tanba dezastre ne’e akontese iha rai mamuk, dook husi komunidade sira.\n\nNia agradese mós ba komunidade sira tanba kontribui informasaun lalais, bainhira akontese dezastre, komunidade partilla kedas informasaun ba EDTL inklui sirkula iha mídia sosiál.\n\n“Perténsia Pássabe, horkalan ita hamate, ne’ebé ita husu deskulpa ba komunidade sira, tanba ho dezastre ne’e afeta mós ita-nia ekipamentu liña distribuisaun iha área Oésilo nian, komesa husi Noel-Ekat to’o aldeia Quibiselo, ne’e mak ohin ekipa sira komesa hadi’a ona,” nia hateten.\n\nIha parte seluk, Xefe Suku Abani, Carlos Elo, rekomenda ba ekipa EDTL Oekusi atu halo ona normalizasaun ba poste sira-ne’ebé destaka iha fatin risku, nune’e to’o tempu udan labele fó impaktu.\n\n“Ohin meiudia ne’e lakan ona, ami hatene katak horsehik postu ida monu iha suku Malelat, to’o lorokraik ahi komesa la lakan ona, ne’ebé situasaun ne’e ami la’ós ejize ba EDTL atu hadi’a lalaís maske horkalan ami nakukun, maibé ha’u rekomenda, di’akliu hadi’a poste sira-ne’ebé iha fatin risku, nune’e to’o tempu udan bo’ot labele hetan estragu hanesan akontese dadaun, maibé nu’udar povu ita agradese tanba husi EDTL esforsa hodi hadi’a ona, no agora ahi lakan ona,” nia hateten.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "欧库西，2026年12月16日（塔托利）——欧库西特别行政区行政管理特别行政区（RAEOA）电力公司（EDTL）的特别部署团队在帕斯贝社区恢复供电后，通过紧急维修恢复了该地区第三轮停电的电力供应，使该地区恢复了正常供电。\n\n第三轮停电是由自然灾害引发的，导致了第三轮停电期间电力线路损坏，影响了该地区大部分地区的电力供应。\n\n东帝汶电力公司欧库西部门负责人安东尼·卡巴尔领导的团队前往现场检查，尽管距离较远且无法立即到达，仍迅速恢复了该地区大部分地区的电力供应。\n\n“特别部署团队在帕斯贝社区的成员迅速行动，恢复了第三轮停电期间第三轮停电期间损坏的电力线路，使该地区恢复了正常供电，感谢电力公司总部的团队迅速行动，恢复了电力供应，确保了受影响社区的正常生活。”卡巴尔表示。\n\n卡巴尔解释说，由于电力线路损坏是自然灾害引发的，虽然没有人员伤亡，但感谢社区的积极参与，及时提供信息，帮助电力公司总部迅速恢复了电力供应，确保了社区的正常生活。\n\n“帕斯贝社区，我们深感抱歉，由于欧西洛地区输电线路设备受损，导致该社区停电，我们已于圣诞节前夕开始修复工作，目前已有部分恢复供电。”负责人表示。\n\n另一方面，苏库·阿巴尼村长卡洛斯·埃洛建议电力公司欧克苏斯尽快恢复正常供电，特别是在存在风险的情况下，需要更多时间来评估影响。\n\n“我们正在努力修复，目前已经在马莱拉特村恢复了部分电力供应，但还需要更多时间来完全恢复，我们建议尽快恢复供电，特别是在存在风险的情况下，需要更多时间来评估影响，而不是立即恢复供电，我们感谢欧克苏斯的努力，但现在还需要更多时间来完全恢复。”负责人表示。",
+      "tags": [
+        "Pássabe",
+        "EDTL"
+      ],
+      "entities": [
+        "Pássabe",
+        "EDTL",
+        "RAEOA"
+      ],
+      "detail_points": [
+        "帕斯贝社区恢复供电，电力公司紧急修复了因自然灾害损坏的电线。",
+        "电力公司Oekusi行政特别部门（RAEOA）的团队在受灾地区进行了现场检查，迅速恢复了供电。",
+        "社区居民积极配合，提供灾情信息，帮助电力公司及时了解情况并采取行动。"
+      ],
+      "direct_url": "https://tatoli.tl/2026/12/16/depois-nakukun-kalan-tomak-passabe-lakan-fali-ona/",
+      "related_sources": [
+        {
+          "source_name": "Tatoli 葡文新闻",
+          "url": "https://tatoli.tl/2026/12/16/depois-nakukun-kalan-tomak-passabe-lakan-fali-ona/"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "e38a5fe573930b3f"
+      ],
+      "local_image": "images/e38a5fe573930b3f.jpg"
     },
     {
       "id": "50eedbf5adbe576c",
@@ -296,7 +935,7 @@
       "sentiment_score": 0.7,
       "policy_flag": true,
       "entities_json": "[\"东帝汶政府\", \"残疾人国家行动计划\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-16",
       "body_text": "The official Timor-Leste government website, News",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -349,7 +988,7 @@
       "sentiment_score": 0.6,
       "policy_flag": true,
       "entities_json": "[\"东帝汶政府\", \"公路翻修工程\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-16",
       "body_text": "The official Timor-Leste government website, News",
       "summary_basis": "snippet",
       "detail_zh": "",

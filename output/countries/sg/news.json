@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T12:48:18.278369+08:00",
+  "generated_at": "2026-12-16T20:10:08.412609+08:00",
   "country": {
     "code": "sg",
     "flag": "🇸🇬",
@@ -23,7 +23,7 @@
       "id": "cna_biz",
       "name": "CNA 亚洲新闻台商业",
       "lang": "en",
-      "count": 2,
+      "count": 0,
       "error": null
     },
     {
@@ -51,57 +51,57 @@
       "id": "gnews_en_intl",
       "name": "国际外媒新加坡政经",
       "lang": "en",
-      "count": 4,
-      "error": null
+      "count": 0,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "id": "bing_macro",
       "name": "宏观、通胀与新元市场（Bing）",
       "lang": "en",
-      "count": 9,
+      "count": 8,
       "error": null
     },
     {
       "id": "bing_politics",
       "name": "政局、预算与治理（Bing）",
       "lang": "en",
-      "count": 11,
+      "count": 12,
       "error": null
     },
     {
       "id": "gnews_en_country_7dim",
       "name": "新加坡外交防务与社会生态动态",
       "lang": "en",
-      "count": 6,
-      "error": null
+      "count": 0,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "id": "bing_official",
       "name": "新加坡官方机构（MAS/MTI/SGX/EDB/MOF）",
       "lang": "en",
-      "count": 10,
-      "error": null
+      "count": 0,
+      "error": "ParseError: not well-formed (invalid token): line 1, column 41"
     },
     {
       "id": "gnews_en_politics",
       "name": "新加坡政局与治理观察",
       "lang": "en",
-      "count": 8,
+      "count": 12,
       "error": null
     },
     {
       "id": "gnews_en_trade",
       "name": "新加坡贸易与关税线索",
       "lang": "en",
-      "count": 9,
+      "count": 6,
       "error": null
     },
     {
       "id": "gnews_en_policy",
       "name": "新加坡金管局与监管线索",
       "lang": "en",
-      "count": 12,
-      "error": null
+      "count": 0,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "id": "gnews_en_credit",
@@ -128,7 +128,7 @@
       "id": "bing_trade",
       "name": "贸易、关税与芯片管制（Bing）",
       "lang": "en",
-      "count": 9,
+      "count": 11,
       "error": null
     },
     {
@@ -194,11 +194,597 @@
       }
     ]
   },
-  "curated_count": 21,
+  "curated_count": 24,
   "high_shocks": 0,
-  "archive_count": 994,
+  "archive_count": 1040,
   "pdf": "briefing_latest.pdf",
   "articles": [
+    {
+      "id": "34a4be47e7e97b98",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1iaXc1a3hHSDRKcVI5SzBfcnk5QkNlUVBuaG9nTGx1YThkSVFiRFc3QTJNSnh6X1ZjXzdFbFZsQ2FEdG4xYWpOS2RsZk1Ga3hjcDlBVFpUeXN5aHhjVldFaDYyTTM1WGc4emZRVA?oc=5",
+      "source_id": "gnews_zh_finance",
+      "source_name": "联合早报",
+      "lang": "zh",
+      "raw_title": "白士泮：新加坡人工智能代理金融的监管与治理",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-16T11:00:00+00:00",
+      "fetched_at": "2026-12-16T12:01:30.146171+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "politics",
+      "title": "白士泮：新加坡人工智能代理金融的监管与治理",
+      "summary": "新加坡金融管理局（MAS）副局长白士泮讨论了人工智能在金融领域的监管与治理问题。",
+      "importance": 5,
+      "tags_json": "[\"MAS\", \"白士泮\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.4,
+      "policy_flag": true,
+      "entities_json": "[\"MAS\", \"白士泮\", \"人工智能\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "MAS",
+        "白士泮"
+      ],
+      "entities": [
+        "MAS",
+        "白士泮",
+        "人工智能"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1iaXc1a3hHSDRKcVI5SzBfcnk5QkNlUVBuaG9nTGx1YThkSVFiRFc3QTJNSnh6X1ZjXzdFbFZsQ2FEdG4xYWpOS2RsZk1Ga3hjcDlBVFpUeXN5aHhjVldFaDYyTTM1WGc4emZRVA?oc=5",
+      "related_sources": [
+        {
+          "source_name": "联合早报",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1iaXc1a3hHSDRKcVI5SzBfcnk5QkNlUVBuaG9nTGx1YThkSVFiRFc3QTJNSnh6X1ZjXzdFbFZsQ2FEdG4xYWpOS2RsZk1Ga3hjcDlBVFpUeXN5aHhjVldFaDYyTTM1WGc4emZRVA?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "34a4be47e7e97b98"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "2aef4d1367a16e44",
+      "url": "https://www.straitstimes.com/singapore/dpm-gan-congratulates-new-indonesia-v-p-amran-says-he-brings-wealth-of-experience-to-office",
+      "source_id": "st_sg",
+      "source_name": "海峡时报新加坡",
+      "lang": "en",
+      "raw_title": "DPM Gan congratulates new Indonesia V-P Amran, says he brings ‘wealth of experience’ to office",
+      "raw_summary": "He pointed to 2027 as a key year for both nations, which will mark 60 years of diplomatic relations.",
+      "image_url": "https://cassette.sphdigital.com.sg/image/straitstimes/252814b3e8882117d5c9f733d597c893557816939ed28332af0306e237fff28d?t=og",
+      "published_at": "2026-12-16T11:18:17+00:00",
+      "fetched_at": "2026-12-16T12:01:30.146171+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "diplomacy",
+      "title": "颜金勇祝贺印尼新副总统",
+      "summary": "颜金勇祝贺印尼新任副总统安德里·阿曼·苏莱曼，并表示新加坡将深化与印尼的双边关系。",
+      "importance": 4,
+      "tags_json": "[\"颜金勇\", \"印尼\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.7,
+      "policy_flag": true,
+      "entities_json": "[\"颜金勇\", \"印尼\", \"安德里·阿曼·苏莱曼\"]",
+      "first_shown_date": null,
+      "body_text": "Indonesia's newly elected vice president, Andi Amran Sulaiman, was sworn in to serve the remainder of the 2024-2029 term alongside Indonesia’s President Prabowo Subianto.\n\nSINGAPORE – Deputy Prime Minister Gan Kim Yong has congratulated Indonesia’s newly appointed Vice-President Andi Amran Sulaiman , affirming Singapore’s commitment to deepening bilateral ties ahead of major regional milestones in 2027.\n\nIn a letter congratulating Amran on his Dec 11 inauguration, Gan, who is also Minister for Energy, Trade and Industry, noted that the new Vice-President brings “a wealth of experience” from his past roles as Agriculture Minister and National Food Agency chief.\n\nAmran, 58, was sworn in to serve the remainder of the 2024-2029 term alongside Indonesia’s President Prabowo Subianto.\n\nHis appointment followed a midterm leadership change triggered after Indonesia’s former vice-president Gibran Rakabuming Raka – the eldest son of former president Joko Widodo – resigned on Nov 12 amid controversy over his overseas academic qualifications and a parliamentary impeachment motion.\n\nGibran has maintained that his departure was a personal choice, and not a response to the credentials controversy.\n\nNominated by Prabowo alongside Coordinating Minister for Human Development and Cultural Affairs Sugiono, Amran – a non-partisan businessman from South Sulawesi – was selected by Indonesia’s People’s Consultative Assembly after Sugiono stepped aside.\n\nHighlighting the “longstanding and multifaceted relationship” between Singapore and Indonesia, Gan underscored that their bilateral ties are underpinned by close cooperation and warm people-to-people links.\n\nHe pointed to 2027 as a particularly significant year for both nations, which will mark 60 years of diplomatic relations.\n\nThat year also commemorates the 60th anniversary of ASEAN, the regional grouping comprising Brunei, Cambodia, Indonesia, Laos, Malaysia, Myanmar, the Philippines, Singapore, Thailand, Timor-Leste and Vietnam, and aimed at driving economic growth, political cooperation and social development across the region.\n\nSingapore will take over the rotating ASEAN chairmanship from the Philippines in 2027.\n\n“I look forward to working closely with you to further strengthen our bilateral partnership and contribute to the peace, stability and prosperity of our region,” Gan wrote, in his letter to Amran.\n\nGan also wished Amran every success in his new role and extended an invitation to welcome him to Singapore at his earliest convenience.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "印度尼西亚新当选的副总统安迪·阿曼·苏莱曼在与印度尼西亚总统普拉博沃·苏比安托一同宣誓就职，担任2024年至2029年的余下任期。\n\n新加坡 – 副总理颜金勇祝贺印度尼西亚新任命的副总统安迪·阿曼·苏莱曼，并表示新加坡致力于深化双边关系，以迎接2027年区域重大里程碑。\n\n在12月11日的就职典礼上，颜金勇致信祝贺阿曼，他同时也是能源、贸易和工业部长，指出新副总统带来了“丰富的经验”，这些经验来自他之前担任农业部长和国家食品机构负责人的职务。\n\n现年58岁的阿曼在与印度尼西亚总统普拉博沃·苏比安托一同宣誓就职，担任2024年至2029年的余下任期。\n\n他的任命是在印尼前副总统吉布兰·拉卡布乌明·拉卡因海外学术资格争议及议会弹劾动议辞职后触发的中期领导层变动。\n\n吉布兰坚称他的辞职是个人选择，而非对资格争议的回应。\n\n阿姆兰由统筹社会及文化事务部长苏吉诺提名，这位来自南苏拉威西的非党派商人随后由印度尼西亚人民协商会议选出，苏吉诺则退居二线。\n\n颜金勇强调了新加坡与印度尼西亚之间“长期而多方面的关系”，指出两国双边关系的基础是紧密的合作和温暖的人际联系。\n\n他指出，2027年对两国来说是一个特别重要的年份，届时两国将迎来建交60周年。\n\n同年，东南亚国家联盟（ASEAN）也将迎来成立60周年，该组织由文莱、柬埔寨、印度尼西亚、老挝、马来西亚、缅甸、菲律宾、新加坡、泰国、东帝汶和越南组成，旨在推动本区域的经济增长、政治合作和社会发展。\n\n2027年，新加坡将从菲律宾手中接过东盟轮值主席国的职务。\n\n“我期待与您密切合作，进一步加强双边伙伴关系，并为本地区的和平、稳定和繁荣作出贡献，”颜金勇在写给阿姆兰的信中写道。",
+      "tags": [
+        "颜金勇",
+        "印尼"
+      ],
+      "entities": [
+        "颜金勇",
+        "印尼",
+        "安德里·阿曼·苏莱曼"
+      ],
+      "detail_points": [
+        "颜金勇祝贺印尼新副总统Andi Amran Sulaiman，强调新加坡将深化与印尼的双边关系，2027年是两国建交60周年和东盟成立60周年的重要年份。",
+        "印尼央行意外加息相关个基点，将基准利率提高至相关，以捍卫被低估的印尼盾。",
+        "印尼央行行长Destry Damayanti表示，此举旨在稳定印尼盾，防止进口通胀，并应对美联储进一步加息的压力。"
+      ],
+      "direct_url": "https://www.straitstimes.com/singapore/dpm-gan-congratulates-new-indonesia-v-p-amran-says-he-brings-wealth-of-experience-to-office",
+      "related_sources": [
+        {
+          "source_name": "海峡时报新加坡",
+          "url": "https://www.straitstimes.com/singapore/dpm-gan-congratulates-new-indonesia-v-p-amran-says-he-brings-wealth-of-experience-to-office"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "2aef4d1367a16e44"
+      ],
+      "local_image": "images/2aef4d1367a16e44.jpg"
+    },
+    {
+      "id": "6179f6d4902761ea",
+      "url": "https://www.businesstimes.com.sg/singapore/daily-debrief-what-happened-today-dec-16-2026",
+      "source_id": "bt_sg",
+      "source_name": "商业时报 BT Singapore",
+      "lang": "en",
+      "raw_title": "Daily Debrief: What Happened Today (Dec 16, 2026)",
+      "raw_summary": "Stories you might have missed",
+      "image_url": "https://cassette.sphdigital.com.sg/image/businesstimes/c891e7e55ca7cd617c344207bff9582cfa60fb4f747f532748fe278821eeaf39?t=og&f=webp&w=240",
+      "published_at": "2026-12-16T10:45:00+00:00",
+      "fetched_at": "2026-12-16T12:01:30.146171+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "新加坡成为全球对冲基金中心新篇章",
+      "summary": "新加坡总理黄循财将访问加拿大，与加拿大总理卡尼商讨双边经济合作框架。",
+      "importance": 4,
+      "tags_json": "[\"新加坡\", \"加拿大\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.6,
+      "policy_flag": true,
+      "entities_json": "[\"新加坡\", \"加拿大\", \"黄循财\"]",
+      "first_shown_date": null,
+      "body_text": "The rise of Singapore as a global hedge fund hub – and what comes next\n\n[SINGAPORE] Singapore is entering a new phase in its development as a global hedge fund hub, as competition among financial centres for investment capital and talent intensifies.\n\nPM Wong to visit Canada Dec 16 to 17; will exchange economic framework with Canadian PM Carney\n\n[OTTAWA] Prime Minister Lawrence Wong will visit Ottawa from Dec 16 to 17, where he will exchange a framework with his Canadian counterpart Mark Carney to set the direction for the next phase of bilateral cooperation, the Prime Minister’s Office said on Wednesday (Dec 16).\n\nAnalysts raise target prices on Sembcorp, citing promising energy, land sale deals\n\nAsia Pacific Sustainability Index 2026\n\nSustainability has reached Apac boardrooms but are board members sufficiently equipped? Find out more in our report.\n\n[SINGAPORE] Analysts have raised their target prices on Sembcorp Industries after seeing promise in their recent moves in energy investments, data centre and land sale agreements.\n\nIndonesia’s central bank hikes rates again to defend rupiah\n\n[JAKARTA] Indonesia’s central bank raised its benchmark interest rate for a second consecutive month on Wednesday, opting for a 25-basis-point hike to defend what it said was an undervalued rupiah amid global market uncertainty.\n\nVanda RE sticks to 2029 target for Riau solar power exports to Singapore amid pricing row\n\n[JOHOR BAHRU] A US$3 billion solar and battery project in Indonesia’s Riau Islands to supply power to Singapore in 2029 is proceeding as planned, said developer Vanda RE.\n\nSingapore’s private hospitals look to overseas MediSave scheme expansion amid Johor investment push\n\n[SINGAPORE] Private healthcare operators are eyeing opportunities from the expanded Overseas MediSave Scheme, as they ramp up investments in Johor.\n\nShare with us your feedback on BT's products and services\n\nAnalysts raise target prices on Sembcorp, citing promising energy, land sale deals\n\nSingapore’s private hospitals look to overseas MediSave scheme expansion amid Johor investment push\n\n‘South-east Asia plus one’ becomes new norm as disruption redraws supply chains\n\nNvidia’s Jensen Huang admitted to sex with more foreign women, prompting national security concerns",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "新加坡成为全球对冲基金中心新篇章及其未来展望\n\n[新加坡] 新加坡正进入其作为全球对冲基金中心发展的新阶段，随着金融中心之间在吸引投资资本和人才方面的竞争加剧。\n\n[渥太华] 新加总理黄循财将于12月16日至17日访问渥太华，在此期间，他将与加拿大总理马克·卡尼交换经济框架，以确定双边合作下一阶段的方向，总理办公室在周三（12月16日）表示。\n\n分析师上调胜科海事的目标价，因其能源和土地销售交易前景看好\n\n亚太可持续发展指数2026\n\n可持续性已进入亚太地区董事会会议室，但董事会成员是否已做好充分准备？请参阅我们的报告以获取更多信息。\n\n[新加坡] 分析师因看到其近期在能源投资、数据中心和土地销售协议方面的前景，上调了对胜科工业的目标股价。\n\n印尼央行再次加息以捍卫印尼盾\n\n[雅加达] 在全球市场不确定性加剧的情况下，印尼央行周三再次上调基准利率，选择了25个基点的加息幅度，以捍卫其认为被低估的印尼盾。\n\nVanda RE 在价格争端中仍坚持2029年向新加坡出口太阳能电力的目标\n\n[ Johor Bahru] 印尼勿里岛价值30亿美元的太阳能和电池项目计划于2029年向新加坡供电，开发商Vanda RE表示该项目正在按计划进行。",
+      "tags": [
+        "新加坡",
+        "加拿大"
+      ],
+      "entities": [
+        "新加坡",
+        "加拿大",
+        "黄循财"
+      ],
+      "detail_points": [
+        "新加坡正进入成为全球对冲基金中心的新阶段，竞争加剧。",
+        "新加坡总理Lawrence Wong将访问加拿大，与加拿大总理Mark Carney商讨双边合作框架。",
+        "分析师上调Sembcorp目标价，因公司近期在能源投资和土地销售方面取得进展。"
+      ],
+      "direct_url": "https://www.businesstimes.com.sg/singapore/daily-debrief-what-happened-today-dec-16-2026",
+      "related_sources": [
+        {
+          "source_name": "商业时报 BT Singapore",
+          "url": "https://www.businesstimes.com.sg/singapore/daily-debrief-what-happened-today-dec-16-2026"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "6179f6d4902761ea"
+      ],
+      "local_image": "images/6179f6d4902761ea.webp"
+    },
+    {
+      "id": "56828a1cfc18045d",
+      "url": "https://www.straitstimes.com/business/indonesia-central-bank-surprises-with-rate-hike-to-defend-too-cheap-rupiah",
+      "source_id": "st_biz",
+      "source_name": "海峡时报商业",
+      "lang": "en",
+      "raw_title": "Indonesia central bank surprises with rate hike to defend ‘too cheap’ rupiah",
+      "raw_summary": "Indonesia’s central bank has raised the benchmark rate by 150 basis points since May.",
+      "image_url": "https://cassette.sphdigital.com.sg/image/straitstimes/4e8b04585928aad270a2832c4d2e594d429e20df34a1f9b3ad6c8df6b1920426?t=og",
+      "published_at": "2026-12-16T10:15:00+00:00",
+      "fetched_at": "2026-12-16T12:01:30.146171+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "印尼央行意外加息以捍卫“太便宜”的印尼盾",
+      "summary": "印尼央行在12月16日意外加息25个基点，基准利率升至6.25%，以捍卫被认为被低估的印尼盾。",
+      "importance": 4,
+      "tags_json": "[\"印尼央行\", \"印尼盾\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"印尼央行\", \"印尼盾\", \"基准利率\"]",
+      "first_shown_date": null,
+      "body_text": "The rupiah sank to a fresh record low of 18,440 per US dollar on Dec 15.\n\nJAKARTA – Indonesia’s central bank raised its benchmark interest rate on Dec 16 for a second consecutive month, opting for a 25-basis-point hike to defend what it said was an undervalued rupiah.\n\nBank Indonesia (BI) raised the benchmark seven-day reverse repurchase rate to 6.25%, defying expectations among the majority economists surveyed by Reuters who had expected it to hold steady .\n\nBI also raised its two other policy rates by the same amount.\n\nIndonesia’s central bank has raised the benchmark rate by 150 basis points since May as it bids to defend the rupiah, 2026’s worst-performing emerging Asian currency, which sank to a fresh record low of 18,440 per US dollar on Dec 15.\n\nThe currency gained as much as 0.19% following the rate announcement, after trading sideways earlier in the day. The yield on Indonesia’s benchmark 10-year government bond stood at 8.134%, a six-year high.\n\nBI’s Governor Destry Damayanti said the decision was aimed at bolstering the central bank’s stabilisation measure for the rupiah, which she described as “too cheap compared to its fundamentals”. She also said BI wanted to guard against imported inflation in 2027.\n\nThe US Federal Reserve’s latest interest rate hike last week and market bets for further increases in 2027 have piled pressure on the rupiah, already battered by stock market outflows.\n\nBI sought to pre-empt the effect of further tightening by the Fed on the currency, Destry said. Indonesia’s central bank expects two more increases to the Fed funds rate in the first quarter of 2027.\n\n“We need to anchor the inflation into 2027 with what happened to the rupiah recently,” Destry told reporters. “We are very focused on maintaining stability.”\n\nInflation remained relatively contained, easing further to 3.01% in November from 3.23% in October and within Bank Indonesia’s 1.5% to 3.5% target range for 2026 and 2027.\n\n“While annual inflation is expected to remain in BI’s target range, persistent currency weakness could translate into broader imported price pressures, warranting a hawkish bias,” said DBS bank economist Radhika Rao.\n\n“Speculation over a fuel subsidy cut in 2027 also strengthens our view for further rate hikes.”\n\nSteady prices for subsidised fuel have helped keep inflation under control, but Reuters has reported that the government is considering a price hike of up to 30% in 2027.\n\nBI has run simulations to test the impact of price hikes for subsidised fuel, and has also calculated the direct and indirect impact on inflation, BI’s Senior Deputy Governor Aida Budiman said.\n\nBut she said that such decisions on fuel prices were up to the government, and a potential hike was not included in the bank’s baseline inflation forecast for 2027.\n\nSome economists expect BI to extend its tightening cycle into 2027, including Bank Danamon’s Irman Faiz, who expects BI to match any hike by the Fed after it occurs. REUTERS",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "印尼盾在12月15日跌至创纪录低点，每美元18,440盾。\n\n雅加达——印尼央行在12月16日连续第二个月上调基准利率，选择了上调25个基点，以捍卫其认为被低估的印尼盾。\n\n印尼银行（BI）将基准七天逆回购利率上调至6.25%，这与路透社调查中大多数经济学家预期的维持不变相反。\n\nBI还上调了其其他两个政策利率同样幅度。\n\n自5月以来，印尼央行已将基准利率上调150个基点，试图捍卫印尼盾，这是2026年表现最差的新兴亚洲货币之一，印尼盾在12月15日跌至创纪录低点，每美元18,440盾。\n\n在利率决定宣布后，印尼盾一度上涨0.19%，此前一天交易基本持平。印尼10年期政府债券收益率为8.134%，为六年来的最高水平。\n\nBI 的行长 Destry Damayanti 表示，这一决定旨在加强央行对印尼盾的稳定措施，她形容印尼盾“相对于其基本面来说过于便宜”。她还表示，BI 想要防范 2027 年的输入型通胀压力。\n\n上周美国联邦储备委员会的最新加息以及市场对 2027 年进一步加息的预期已经给印尼盾带来了压力，而股市资金流出更是加剧了这一压力。\n\nDestry 表示，BI 试图通过提前应对美联储进一步收紧政策对货币的影响。印尼央行预计 2027 年第一季度还将加息两次。\n\n“我们需要将通胀锚定在 2027 年，特别是在最近印尼盾的情况之后，”Destry 对记者说。“我们非常关注维持稳定。”\n\n通胀仍然相对可控，11 月进一步降至 3.01%，而 10 月为 3.23%，仍在印尼央行 2026 年和 2027 年 1.5% 至 3.5% 的目标范围内。\n\nDBS 银行经济学家 Radhika Rao 表示：“虽然年度通胀预计仍将保持在 BI 的目标范围内，但持续的货币疲软可能会转化为更广泛的输入型价格压力，这需要采取鹰派立场。”",
+      "tags": [
+        "印尼央行",
+        "印尼盾"
+      ],
+      "entities": [
+        "印尼央行",
+        "印尼盾",
+        "基准利率"
+      ],
+      "detail_points": [
+        "印尼央行连续第二个月加息25个基点，基准利率升至6.25%，以应对印尼盾贬值。",
+        "印尼央行行长Destry Damayanti表示，印尼盾被低估，需要采取措施稳定汇率。",
+        "分析师认为，印尼盾持续贬值可能带来更广泛的进口价格压力，央行可能保持鹰派立场。"
+      ],
+      "direct_url": "https://www.straitstimes.com/business/indonesia-central-bank-surprises-with-rate-hike-to-defend-too-cheap-rupiah",
+      "related_sources": [
+        {
+          "source_name": "海峡时报商业",
+          "url": "https://www.straitstimes.com/business/indonesia-central-bank-surprises-with-rate-hike-to-defend-too-cheap-rupiah"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "56828a1cfc18045d"
+      ],
+      "local_image": "images/56828a1cfc18045d.jpg"
+    },
+    {
+      "id": "7fd69467d52a44ca",
+      "url": "https://www.businesstimes.com.sg/international/pm-wong-exchange-economic-framework-canadian-pm-carney-during-two-day-ottawa-visit",
+      "source_id": "bt_sg",
+      "source_name": "商业时报 BT Singapore",
+      "lang": "en",
+      "raw_title": "PM Wong to exchange economic framework with Canadian PM Carney during two-day Ottawa visit",
+      "raw_summary": "Also on the agenda are a joint statement on supply chain resilience and deals on finance, quantum tech",
+      "image_url": "https://cassette.sphdigital.com.sg/image/businesstimes/22fbc4e666c9300662f9a0c69af7f35554b34c0d764288493fe2f95c9008e857?t=og&f=webp&w=240",
+      "published_at": "2026-12-16T10:09:19+00:00",
+      "fetched_at": "2026-12-16T12:01:30.146171+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "diplomacy",
+      "title": "新加坡总理访问加拿大将交换经济框架",
+      "summary": "新加坡总理黄循财将访问加拿大渥太华，与加拿大总理贾斯汀·特鲁多交换经济框架，并讨论供应链韧性及金融、量子科技等议题。",
+      "importance": 4,
+      "tags_json": "[\"新加坡总理黄循财\", \"加拿大总理贾斯汀·特鲁多\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.5,
+      "policy_flag": true,
+      "entities_json": "[\"新加坡总理黄循财\", \"加拿大总理贾斯汀·特鲁多\", \"渥太华\"]",
+      "first_shown_date": null,
+      "body_text": "Also on the agenda are a joint statement on supply chain resilience and deals on finance, quantum tech\n\n[OTTAWA] Singapore’s Prime Minister Lawrence Wong will visit Ottawa, where he will exchange a framework with his Canadian counterpart Mark Carney to set the direction for the next phase of bilateral cooperation, the Prime Minister’s Office (PMO) said on Wednesday (Dec 16).\n\nPM Wong, who is also finance minister, will be in the Canadian capital from Wednesday to Thursday on his first visit to Canada.\n\nPMO said the trip reaffirms the “longstanding and warm” relations between the two countries, and will allow them to strengthen economic ties and exchange views on regional and international developments.\n\nThe two leaders will exchange the Canada-Singapore Economic Partnership Framework on Wednesday. They will also issue a joint statement on supply chain resilience, and exchange agreements in sustainable finance and quantum technology.\n\nCarney and his wife, Diana Fox Carney, will host a dinner in honour of PM Wong.\n\nOn Thursday, PM Wong will make a courtesy call on Governor-General Louise Arbour, take part in a fireside chat with Carney and attend a roundtable with the Canada-Singapore Parliamentary Friendship Group.\n\nAsia Pacific Sustainability Index 2026\n\nSustainability has reached Apac boardrooms but are board members sufficiently equipped? Find out more in our report.\n\nPM Wong will be accompanied by his wife Loo Tze Lui, as well as Minister for Foreign Affairs Vivian Balakrishnan and Minister for Energy, Trade and Industry (Energy and Industry) Tan See Leng.\n\nCanada was among the first countries to recognise Singapore’s independence in 1965; the two countries marked 60 years of diplomatic relations in 2025.\n\nThe last bilateral visit to Ottawa by a sitting Singapore prime minister was in 1995 by Goh Chok Tong.\n\nPM Wong and Carney met on the sidelines of the Asia-Pacific Economic Cooperation (Apec) Economic Leaders’ Meeting from Nov 18 to 19, and spoke by phone in September.\n\nIn October 2025, Carney made a working visit to Singapore, where PM Wong hosted him for breakfast at the Istana.\n\nCanada was Singapore’s 30th-largest trading partner in goods in 2025, with total goods trade of S$5.28 billion. It came in 21st in services, with trade of S$8.77 billion.\n\nSingapore is also Canada’s largest source of foreign direct investment from Asean.\n\nCanada is a founding member of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership (CPTPP), which entered into force in December 2018. The deal marked Singapore’s first trade agreement with Canada.\n\nNegotiations for an Asean-Canada free trade agreement were substantially concluded on Nov 15 on the sidelines of the 49th Asean Summit in Manila.\n\nBoth sides are working towards a signing in 2027, when Singapore chairs the Asean grouping . The year will also mark the 50th anniversary of Asean-Canada dialogue relations.\n\nPM Wong will be on leave from Friday to Dec 22, after the visit.\n\nSenior Minister and Coordinating Minister for National Security K Shanmugam will be acting prime minister on Wednesday.Deputy Prime Minister and Minister for Energy, Trade and Industry (Trade) Gan Kim Yong will",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "此外，议程还包括一份关于供应链韧性的联合声明以及金融、量子科技领域的合作协议。\n\n[渥太华] 新加坡总理黄循财将于周三（12月16日）访问渥太华，并与加拿大同行马克·卡尼交换经济框架文件，以确定双边合作下一阶段的方向，总理办公室（PMO）在周三表示。\n\n黄循财总理同时也是财政部长，他将于周三至周四访问加拿大，这是他首次访问加拿大。\n\n总理办公室表示，此次访问重申了两国之间“长期而温暖”的关系，并将使两国能够加强经济联系并就区域和国际形势交换意见。\n\n两位领导人将于周三交换加拿大-新加坡经济伙伴关系框架文件。他们还将发布一份关于供应链韧性的联合声明，并交换可持续金融和量子技术的合作协议。\n\n卡尼及其妻子戴安娜·福克斯·卡尼将为黄循财举办晚宴。\n\n周四，黄循财总理将对总督路易丝·阿博尔进行礼节性访问，参加卡尼的篝火交谈，并出席新加坡与加拿大议会友谊小组的圆桌会议。\n\n亚太可持续发展指数2026\n\n可持续发展已进入亚太地区的董事会，但董事会成员是否已经做好了充分准备？请参阅我们的报告以获取更多信息。\n\n黄循财总理将由夫人卢子莉、外交部长维文·巴拉 Krishnan 和能源与贸易及工业部长（能源与工业）Tan See Leng 陪同。\n\n加拿大是最早承认新加坡独立的国家之一；两国在2025年庆祝建交60周年。\n\n上一位访问渥太华的新加坡在职总理是1995年的吴作栋。",
+      "tags": [
+        "新加坡总理黄循财",
+        "加拿大总理贾斯汀·特鲁多"
+      ],
+      "entities": [
+        "新加坡总理黄循财",
+        "加拿大总理贾斯汀·特鲁多",
+        "渥太华"
+      ],
+      "detail_points": [
+        "新加坡总理Lawrence Wong将访问加拿大，与Mark Carney交换经济框架，加强双边合作。",
+        "双方将签署供应链韧性联合声明，并在可持续金融和量子技术方面达成协议。",
+        "这是新加坡总理自1995年以来首次访问加拿大，强调两国长期友好关系。",
+        "访问将包括与加拿大总理和议会友好的圆桌会议。"
+      ],
+      "direct_url": "https://www.businesstimes.com.sg/international/pm-wong-exchange-economic-framework-canadian-pm-carney-during-two-day-ottawa-visit",
+      "related_sources": [
+        {
+          "source_name": "商业时报 BT Singapore",
+          "url": "https://www.businesstimes.com.sg/international/pm-wong-exchange-economic-framework-canadian-pm-carney-during-two-day-ottawa-visit"
+        },
+        {
+          "source_name": "CNA 新加坡本地",
+          "url": "https://www.channelnewsasia.com/singapore/pm-wong-first-visit-canada-bilateral-6720096"
+        },
+        {
+          "source_name": "海峡时报新加坡",
+          "url": "https://www.straitstimes.com/singapore/politics/spore-canada-to-strengthen-economic-ties-during-pm-wong-visit-to-ottawa"
+        },
+        {
+          "source_name": "The Hill Times",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQk9TeU5jVmRQanhYMERTamx6Vi12aTlaUXRkUTIyQWQzZFdtSU1WVzlHWXhtMGE0aGN3dEZTUjlGZUFmQnpxb0xuVEhTRGVKSzNVdTFqRkpXSnJGRDQtdzBGOTdhZVJjdTdYUDZMdmxicGJsbmtza05LbTNvM09yaFdfUlBYQXppaW9ZbUNOM2t3SE9nb3RPS0ZXMkFwV0RxdFdXYkdVSGJuV3BMQi1jdWxFRThreS1EakZwNUlsdw?oc=5"
+        }
+      ],
+      "source_count": 4,
+      "merged_ids": [
+        "7fd69467d52a44ca",
+        "5811b895fe2165b6",
+        "98d01c4d652aeb2c",
+        "e4de86fdad85c3c4"
+      ],
+      "local_image": "images/7fd69467d52a44ca.webp"
+    },
+    {
+      "id": "eef3ef89e77a22f0",
+      "url": "https://www.channelnewsasia.com/singapore/new-private-home-sales-rise-194-in-november-despite-no-new-launches-6719686",
+      "source_id": "cna_sg",
+      "source_name": "CNA 新加坡本地",
+      "lang": "en",
+      "raw_title": "New private home sales rise 19.4% in November despite no new launches",
+      "raw_summary": "More new private homes are expected to be sold than launched in 2026, marking the first time this has happened since 2022.",
+      "image_url": "",
+      "published_at": "2026-12-16T09:09:57+00:00",
+      "fetched_at": "2026-12-16T12:01:30.146171+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "私人住宅销售增长19.4%",
+      "summary": "尽管没有新推出项目，新加坡11月私人住宅销售仍增长19.4%，预计2026年将首次出现销售量超过推出量的情况。",
+      "importance": 4,
+      "tags_json": "[\"新家坡\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.7,
+      "policy_flag": true,
+      "entities_json": "[\"新家坡\"]",
+      "first_shown_date": null,
+      "body_text": "More new private homes are expected to be sold than launched in 2026, marking the first time this has happened since 2022.\n\nA general view shows residential high-rise buildings in Singapore on Feb 27, 2026. (File photo: AFP/Roslan Rahman)\n\nThis audio is generated by an AI tool.\n\nSINGAPORE: New private home sales rose 19.4 per cent year-on-year in November despite a lack of new launches, with developers selling 388 units, excluding executive condominiums (ECs).\n\nMore new private homes are expected to be sold than launched in 2026, marking the first time this has happened since 2022.\n\nFlash estimates released by the Urban Redevelopment Authority on Tuesday (Dec 15) showed that homes outside the Core Central Region accounted for more than 90 per cent of November's sales.\n\nThomson Reserve – which launched on Oct 31 – was the month's best-selling project, with 126 units sold at a median price of about S$2,850 (US$2190) per square foot (psf).\n\nCNA Games Guess Word Crack the word, one row at a time Buzzword Create words using the given letters Mini Sudoku Tiny puzzle, mighty brain teaser Mini Crossword Small grid, big challenge Word Search Spot as many words as you can Show More Show Less This was followed by Lucerne Grand at Lakeside, where 36 units were sold.\n\nThe two projects, both launched in October, accounted for more than 40 per cent of November's sales.\n\nNovember was the second month this year, after June, in which no new units were released for sale.\n\nMr Mohan Sandrasegeran, head of research and data analytics at SRI, said the quieter launch calendar gave prospective buyers more time to consider previously launched developments.\n\n\"It also provided a much-needed breathing space for previously launched projects . T his allows attractive projects to be in the eyes of prospective home buyers and investors, especially (those) who need more time to evaluate their purchasing options,” he noted.\n\nMore than 6,800 units were launched in the first 11 months of 2026, nearly 40 per cent fewer than in the same period last year.\n\nDespite fewer launches this year, real estate agency Huttons Group said demand for new private homes remained strong, helping developers clear their existing stock.\n\nWhile sales are expected to slow further in December amid the festive season, analysts anticipate a bumper crop of new private homes in 2027.\n\nDemand could also be supported by a larger number of Housing and Development Board flats reaching their minimum occupation period (MOP) , meaning flat owners will be able to upgrade to a private home.\n\nUp to 13,000 new private homes are expected to be launched next year – about double the number this year, said Mr Lee Sze Teck, senior director of data analytics at Huttons Group.\n\n“Of course, this increased supply is also being met with more possible demand in the market because in 2027, we are seeing quite a high number of flats that is going to meet the five-year MOP , which is about 40 per cent higher than what we had in 2026,” he added.\n\nAmong the projects expected to hit the market in the first quarter of 2027 are developments in Chuan Grove, Lentor and River Valley.\n\nAnalysts expect private home price growth to moderate t",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "2026年的新私人住宅销售量预计会超过推出量，这是自2022年以来首次出现这种情况。\n\n2026年2月27日，新加坡的住宅高层建筑全景。（资料照片：AFP/罗尔兰·拉赫曼）\n\n这段音频是由AI工具生成的。\n\n新加坡：尽管11月没有新的推出项目，但新私人住宅销售量仍同比增长19.4%，开发商共售出388套住宅（不包括执行共管公寓）。\n\n2026年的新私人住宅销售量预计会超过推出量，这是自2022年以来首次出现这种情况。\n\n12月15日，城市重建局发布的初步数据显示，11月的销售中，核心中央区以外的住宅占比超过90%。\n\nThomson Reserve – 10月31日推出的项目 – 是该月销量最好的项目，共售出126套单位，中位价格约为每平方英尺2850新元（约合2190美元）。\n\n紧随其后的是Lakeside的Lucerne Grand项目，共售出36套单位。\n\n这两个在10月推出的项目占了11月销量的超过40%。\n\n11月是今年继6月之后的第二个没有新单位推出销售的月份。\n\nSRI研究和数据分析部门负责人Mohan Sandrasegeran表示，较为平静的开盘日历给了潜在买家更多时间来考虑之前推出的项目。\n\n\"这也为之前推出的项目提供了急需的喘息空间。这使得吸引人的项目能够出现在潜在购房者和投资者的眼中，尤其是那些需要更多时间评估购买选项的人，”他补充道。",
+      "tags": [
+        "新家坡"
+      ],
+      "entities": [
+        "新家坡"
+      ],
+      "detail_points": [
+        "新加坡11月私人住宅销售增长19.4%，尽管没有新推出项目。",
+        "Thomson Reserve和Lucerne Grand是11月销售最好的项目，分别售出126和36个单位。",
+        "2026年前11个月，超过6800个单位被推出，比去年同期减少近40%。",
+        "尽管推出项目减少，但新私人住宅需求依然强劲，帮助开发商清空库存。"
+      ],
+      "direct_url": "https://www.channelnewsasia.com/singapore/new-private-home-sales-rise-194-in-november-despite-no-new-launches-6719686",
+      "related_sources": [
+        {
+          "source_name": "CNA 新加坡本地",
+          "url": "https://www.channelnewsasia.com/singapore/new-private-home-sales-rise-194-in-november-despite-no-new-launches-6719686"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "eef3ef89e77a22f0"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "6aad414ca260946f",
+      "url": "https://www.straitstimes.com/singapore/politics/malaymuslim-community-can-progress-further-by-ensuring-broader-access-to-opportunities-zaqy",
+      "source_id": "st_sg",
+      "source_name": "海峡时报新加坡",
+      "lang": "en",
+      "raw_title": "Malay/Muslim community can progress further by ensuring broader access to opportunities: Zaqy",
+      "raw_summary": "Zaqy wants to change the perception that the Malay/Muslim community is “a community always in need”.",
+      "image_url": "https://cassette.sphdigital.com.sg/image/straitstimes/3adabc0201cd05d2cb860e0cb36f02fc5e99a68fd20199be659c94ddef423059?t=og",
+      "published_at": "2026-12-16T09:00:00+00:00",
+      "fetched_at": "2026-12-16T12:01:30.146171+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "society",
+      "title": "马来/穆斯林社群需扩大机会接触以促进进一步发展",
+      "summary": "新加坡副部长Zaqy Mohamad表示，随着更多马来/穆斯林进入中产阶级，可以通过建立社会资本来进一步发展，包括让成功的职业穆斯林回馈社会，并确保年轻人通过专业网络和海外经历获得更广泛的机会。",
+      "importance": 4,
+      "tags_json": "[\"Zaqy Mohamad\", \"Malay/Muslim community\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.6,
+      "policy_flag": true,
+      "entities_json": "[\"Zaqy Mohamad\", \"Malay/Muslim community\"]",
+      "first_shown_date": null,
+      "body_text": "The community today has its largest pool of capabilities and talent since independence, said Acting Minister-in-charge of Muslim Affairs Zaqy Mohamad.\n\nSINGAPORE – With more Malay/Muslims now in the middle class, further progress can be made by building up social capital, said Acting Minister-in-charge of Muslim Affairs Zaqy Mohamad.\n\nThis means getting Muslim professionals who have achieved success to give back, while ensuring that young people have broader access to opportunities through professional networks and overseas stints.\n\nIn a media interview on Dec 10, Zaqy noted that over 35% of Malay residents here aged 25 and above now have a diploma, degree or professional qualification, compared with about a quarter in 2020.\n\nIn short, the Malay/Muslim community today has its largest pool of resources, capabilities and talent than at any time since independence, he said.\n\nAt the same time, a person’s socio-economic background still heavily shapes who they know and their pathways to success. Addressing this gap is among his priorities in the coming years, said Zaqy, who took on the Muslim Affairs portfolio five months ago.\n\n“We all know today the exposures are different for a child, say, from an upper-income family, low-income family and middle-income family,” he said.\n\n“Experiences are different because of the access to resources, access to networks, and for minorities, it is even worse because even if you are middle income, you may not have access to the who’s who (out there).”\n\nTo even the playing field, self-help group Mendaki announced in October that it will send some 1,500 Malay/Muslim youth on overseas learning journeys over the next three years.\n\nThat month, Zaqy accompanied 17 lower-income students from the Institute of Technical Education, polytechni cs a nd universities to Shenzhen and Guangzhou in China to visit tech firms and meet Malay professionals working there.\n\nFor most of the students, it was their first time flying out of Singapore. “For the first time, they actually saw technology from companies like Huawei and others, and how these were being applied here in our backyard here in Asia.”\n\nHe added: “For many of our kids who have the potential but don’t have the means or the networks, that is where our Malay/Muslim organisations can step in and make a difference to bridge their social gap.”\n\nEfforts are also being made to expand mentoring through Mendaki’s Professional Networks, which provide a platform for younger workers to learn directly from industry experts. It now has more than 2,000 professionals who volunteer as mentors to some 1,400 youth, while firms such as Micron and MSD Pharma (Singapore) have stepped forward to offer professional guidance.\n\nLooking at early childhood, the minister said he wants to tackle the perception among some parents that pre-school is just for play, when a lot of development and building of social skills takes place in that setting.\n\nHe noted that the community is slightly over-represented among children who do not attend pre-school regularly, and this is an issue Mendaki has now invested resources to tackle.\n\n“We have hired more social workers on the ground to go door-knocking, literally",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "马来/穆斯林社群今天拥有自独立以来最大的能力和人才库，马来事务署署长扎基·穆罕默德表示。\n\n新加坡——随着越来越多的马来/穆斯林进入中产阶级，进一步的进步可以通过建立社会资本来实现，马来事务署署长扎基·穆罕默德表示。\n\n这意味着让已经取得成功的穆斯林专业人士回馈社会，同时确保年轻人通过专业网络和海外经历获得更广泛的机会。\n\n在12月10日的媒体采访中，扎基指出，目前25岁及以上马来居民中，超过35%的人拥有文凭、学位或专业资格，而2020年这一比例约为四分之一。\n\n简而言之，他说，马来/穆斯林社群今天拥有的资源、能力和人才是自独立以来最多的。\n\n同时，一个人的社会经济背景仍然在很大程度上决定了他们认识谁以及通往成功之路。解决这一差距是扎基在未来几年的优先事项之一，他五个月前接任了马来事务的职务。\n\n“我们都知道，一个高收入家庭的孩子、低收入家庭的孩子和中等收入家庭的孩子所接触的机会是不同的，”他说。\n\n“这些差异是因为资源获取和人脉网络的差异，对于少数族裔来说，情况甚至更糟，即使你是中等收入，也可能无法接触到那些关键人物。”\n\n为了缩小这种差距，自助组织Mendaki在10月宣布，未来三年将带领约1500名马来/穆斯林青年进行海外学习之旅。\n\n当月，Zaqy陪同了来自理工学院、理工学院和大学的17名低收入学生前往中国深圳和广州，参观科技公司并会见当地工作的马来专业人士。\n\n对于大多数学生来说，这是他们第一次离开新加坡。“这是他们第一次亲眼看到华为等公司以及这些技术在这里亚洲地区的应用。”\n\n他还补充说：“对于那些有潜力但缺乏资源或人脉的孩子，我们的马来/穆斯林组织可以介入，帮助缩小他们的社会差距。”",
+      "tags": [
+        "Zaqy Mohamad",
+        "Malay/Muslim community"
+      ],
+      "entities": [
+        "Zaqy Mohamad",
+        "Malay/Muslim community"
+      ],
+      "detail_points": [
+        "马来/穆斯林社群目前拥有自独立以来最大的人才库。",
+        "超过35%的马来居民25岁以上拥有文凭、学位或专业资格，比2020年翻了一番。",
+        "马来/穆斯林社群的社会资本和机会接触需要扩大，以促进进一步发展。",
+        "政府计划通过海外学习之旅等方式，帮助年轻一代获得更广泛的机会。"
+      ],
+      "direct_url": "https://www.straitstimes.com/singapore/politics/malaymuslim-community-can-progress-further-by-ensuring-broader-access-to-opportunities-zaqy",
+      "related_sources": [
+        {
+          "source_name": "海峡时报新加坡",
+          "url": "https://www.straitstimes.com/singapore/politics/malaymuslim-community-can-progress-further-by-ensuring-broader-access-to-opportunities-zaqy"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "6aad414ca260946f"
+      ],
+      "local_image": "images/6aad414ca260946f.jpg"
+    },
+    {
+      "id": "2ef3b4477c18414c",
+      "url": "https://www.straitstimes.com/singapore/courts-crime/jail-for-saf-captain-caught-with-nudes-he-solicited-from-minors-online",
+      "source_id": "st_sg",
+      "source_name": "海峡时报新加坡",
+      "lang": "en",
+      "raw_title": "Jail for SAF captain caught with nudes he solicited from minors online",
+      "raw_summary": "Dylan Yoon Ker Tern, 26, told one of his victims that he had a fetish for girls in school uniform.",
+      "image_url": "https://cassette.sphdigital.com.sg/image/straitstimes/67da3fa571205be97d8d0a585a5396b3bac6ccbd3b88c7c3516ead0b2d7da738?t=og",
+      "published_at": "2026-12-16T08:30:34+00:00",
+      "fetched_at": "2026-12-16T12:01:30.146171+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "society",
+      "title": "新加坡武装部队上尉因网络诱骗未成年少女获刑12周",
+      "summary": "Dylan Yoon Ker Tern在服役期间通过Snapchat诱骗未成年少女，并发送性行为照片换取她们的裸照，最终被判12周监禁。",
+      "importance": 4,
+      "tags_json": "[\"Dylan Yoon Ker Tern\", \"Singapore Armed Forces (SAF)\"]",
+      "shock_level": "medium",
+      "sentiment": "negative",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"Dylan Yoon Ker Tern\", \"Singapore Armed Forces (SAF)\"]",
+      "first_shown_date": null,
+      "body_text": "Dylan Yoon Ker Tern used Snapchat to send messages to girls, including minors under the age of 15.\n\nSINGAPORE – While serving as a captain with the Singapore Armed Forces (SAF), Dylan Yoon Ker Tern sought out young girls online and sent them images of himself performing sex acts in exchange for their nudes.\n\nThe 26-year-old did not stop even after he was arrested in August 2025. While out on bail, he preyed on a 13-year-old girl and tried to persuade her to send him photos of herself.\n\nYoon, who had earlier pleaded guilty to one count each of possessing child abuse material and sexual communication with a minor, was on Dec 16 handed a 12-week jail sentence.\n\nAnother charge for possession of obscene films was taken into consideration for sentencing.\n\nCourt documents show Yoon used Snapchat to send messages to girls, including minors under the age of 15, asking for and exchanging nudes with them.\n\nIn February and March 2025, a then 14-year-old sent him four such videos and two images, which he kept on his phone.\n\nThe police found the videos and images, along with two other files involving another child, when they arrested him at his residence in August 2025.\n\nIn September 2026, while on bail, he preyed on a 13-year-old girl he had found via a Reddit subforum which draws thousands of visitors and features discussions about school life, including exams and study advice.\n\nHe started messaging her on Snapchat, sending her explicit videos of himself while asking her to send him nudes.\n\nHe told her that he had a fetish for girls in school uniform and asked her to have sex with him in a public toilet.\n\nThe girl ignored him and her mother filed a police report in October.\n\nHe was arrested shortly after and has been remanded since.\n\nIn court, Yoon, who was represented by Kanthan Raghavendra from Kalidass Law, said he was sorry and wanted to apologise to the victims.\n\nHe said he was fully accountable for his actions, adding that he would ensure no one would suffer because of what he had done.\n\nFor possessing child abuse material, he could have been jailed for up to five years, fined and caned.\n\nDavid Sun is The Straits Times’ crime correspondent. He has a background in criminology and is a licensed private investigator.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "尹尚恩（Dylan Yoon Ker Tern）使用Snapchat向女孩发送信息，包括未满15岁的未成年人。\n\n新加坡——尹尚恩（Dylan Yoon Ker Tern）在新加坡武装部队（SAF）服役期间，通过网络寻找年轻女孩，并向她们发送自己进行性行为的照片，以换取她们的裸照。\n\n这名26岁的男子在2025年8月被捕后仍未停止这种行为。在保释期间，他诱骗了一名13岁女孩，并试图说服她向他发送自己的照片。\n\n尹尚恩此前对一项持有儿童色情材料罪和一项与未成年人进行性交流罪供认不讳，于12月16日被判处12周监禁。\n\n另一项持有淫秽影片的罪名在量刑时被考虑在内。\n\n法庭文件显示，尹尚恩使用Snapchat向包括未满15岁的女孩发送信息，要求并交换裸照。\n\n2025年2月和3月，一名当时14岁的少女向他发送了四段这样的视频和两幅图片，他将这些视频和图片保存在手机上。\n\n2025年8月，警方在他住所将其逮捕时，发现了这些视频和图片，以及涉及另一名儿童的另外两个文件。\n\n2026年9月，他在保释期间，通过一个名为Reddit的子论坛找到了一名13岁的女孩，该论坛吸引了数千名访客，并讨论了学校生活，包括考试和学习建议。\n\n他开始通过Snapchat与这名女孩聊天，向她发送自己裸露的视频，并要求她发送裸照给他。\n\n他告诉女孩他有穿校服的女孩的癖好，并要求她在公共厕所与他发生性行为。\n\n女孩没有理会他，她的母亲在2026年10月向警方报案。",
+      "tags": [
+        "Dylan Yoon Ker Tern",
+        "Singapore Armed Forces (SAF)"
+      ],
+      "entities": [
+        "Dylan Yoon Ker Tern",
+        "Singapore Armed Forces (SAF)"
+      ],
+      "detail_points": [
+        "新加坡武装部队上尉Yoon Ker Tern因网络诱骗未成年少女获12周监禁，使用Snapchat发送性内容并要求裸照。",
+        "Yoon此前因持有儿童色情材料和与未成年人进行性交流被起诉，另一起持有色情影片的指控被考虑在内。",
+        "Yoon在审讯中表示后悔并承诺不再让受害者受到伤害。",
+        "案件涉及多名未成年人，包括一名13岁和一名14岁的女孩。"
+      ],
+      "direct_url": "https://www.straitstimes.com/singapore/courts-crime/jail-for-saf-captain-caught-with-nudes-he-solicited-from-minors-online",
+      "related_sources": [
+        {
+          "source_name": "海峡时报新加坡",
+          "url": "https://www.straitstimes.com/singapore/courts-crime/jail-for-saf-captain-caught-with-nudes-he-solicited-from-minors-online"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "2ef3b4477c18414c"
+      ],
+      "local_image": "images/2ef3b4477c18414c.jpg"
+    },
+    {
+      "id": "1ec2642adced97f5",
+      "url": "https://www.straitstimes.com/singapore/politics/pm-wong-meets-german-chancellor-uk-pm-at-g20-summit",
+      "source_id": "st_sg",
+      "source_name": "海峡时报新加坡",
+      "lang": "en",
+      "raw_title": "PM Wong meets German Chancellor, UK PM at G20 summit",
+      "raw_summary": "Singapore will cooperate more with the countries in areas such as defence and technology.",
+      "image_url": "https://cassette.sphdigital.com.sg/image/straitstimes/3a417ecd400a338249977f3973cc0790f5875e71b12111887ea88ebdcb431691?t=og",
+      "published_at": "2026-12-16T05:11:37+00:00",
+      "fetched_at": "2026-12-16T12:01:30.146171+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "diplomacy",
+      "title": "新加坡总理会见德国和英国领导人",
+      "summary": "新加坡总理黄循财在G20峰会上分别会见了德国总理和英国首相，双方承诺在国防和科技等领域加强合作。",
+      "importance": 4,
+      "tags_json": "[\"新加坡总理\", \"德国总理\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.7,
+      "policy_flag": true,
+      "entities_json": "[\"新加坡总理\", \"德国总理\", \"英国首相\"]",
+      "first_shown_date": null,
+      "body_text": "Prime Minister Lawrence Wong met British Prime Minister Andy Burnham on the sidelines of the G20 summit on Dec 15.\n\nMIAMI – Prime Minister Lawrence Wong met the leaders of Germany and Britain on Dec 15, and they committed to more cooperation in areas such as defence and technology.\n\nHe met German Federal Chancellor Friedrich Merz and British Prime Minister Andy Burnham on the sidelines of the second day of the Group of 20 summit in Miami, hosted by the United States in 2026 .\n\nOn the first day, PM Wong met leaders from the European Commission, France and Norway.\n\nThe PM said Singapore and Germany will strengthen cooperation in areas such as defence, artificial intelligence and emerging technologies.\n\nAs open and outward-looking economies, the two countries have a shared interest in keeping global markets open, strengthening supply chain resilience and upholding a rules-based international order, he added.\n\nPrime Minister Lawrence Wong met German Federal Chancellor Friedrich Merz on the sidelines of the G20 Summit on Dec 15.\n\nMerz made his first official visit to Singapore in October, where both leaders announced a refreshed road map to further bilateral ties and collaboration, building on a strategic partnership established in 2024.\n\nPM Wong also noted that Singapore and Britain enjoy a close and enduring friendship, underpinned by their strategic partnership and decades of mutual trust.\n\nCooperation between the two countries spans many areas, including trade and investment, defence and security, and science, technology and innovation.\n\nPM Wong and Burnham, who took over as head of government in July 2026, discussed ways to further strengthen the bilateral partnership, and exchanged views on regional and international developments, he said.\n\nSingapore also values Britain’s continued engagement with South-east Asia, including as an ASEAN dialogue partner and through the Five Power Defence Arrangements (FPDA), he added.\n\nThe FPDA is a consultative security framework established in 1971 to safeguard the external defence of Singapore and Malaysia, amid the withdrawal of British forces from Singapore.\n\nPM Wong said 2027 would be a timely opportunity for both countries to work more closely together to uphold multilateralism, support an open and rules-based international trading system, and address shared global challenges.\n\nSingapore assumes the ASEAN chairmanship in 2027, and Britain will hold the G20 presidency.\n\nIn a statement issued after the conclusion of the summit on Dec 15, Singapore’s Ministry of Foreign Affairs said PM Wong had 12 bilateral meetings on the sidelines of the two-day summit.\n\nThese included meetings with Indonesian President Prabowo Subianto, Vietnam’s President To Lam, European Council president Antonio Costa, Japanese Prime Minister Sanae Takaichi and Poland’s President Karol Nawrocki.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "12月15日，新加坡总理黄循财在二十国集团峰会期间会见了英国首相安德鲁·伯纳姆。\n\n迈阿密——12月15日，新加坡总理黄循财会见了德国和英国的领导人，并承诺在国防和科技等领域加强合作。\n\n黄循财在2026年美国迈阿密举办的二十国集团峰会第二天，分别会见了德国联邦总理菲利普·默茨和英国首相安德鲁·伯纳姆。\n\n在峰会的第一天，黄循财会见了来自欧盟委员会、法国和挪威的领导人。\n\n黄循财表示，新加坡和德国将在国防、人工智能和新兴技术等领域加强合作。\n\n作为开放和外向型经济体，两国都对保持全球市场开放、增强供应链韧性以及维护基于规则的国际秩序有着共同利益。\n\n新加坡总理黄循财在12月15日二十国集团峰会期间会见了德国联邦总理菲舍尔·梅尔茨。\n\n梅尔茨于10月首次正式访问新加坡，两国领导人宣布更新双边关系和合作的路线图，进一步巩固2024年建立的战略伙伴关系。\n\n黄循财总理还指出，新加坡与英国之间享有密切且持久的友谊，这基于两国的战略伙伴关系以及数十年来的相互信任。\n\n两国在贸易和投资、国防和安全、科学、技术和创新等多个领域展开了合作。\n\n黄循财总理与7月接任政府首脑的伯纳姆讨论了进一步加强双边伙伴关系的方式，并就区域和国际形势交换了意见。\n\n新加坡也重视英国继续与东南亚国家联盟（东盟）对话伙伴以及通过五国防务协定（FPDA）参与东南亚事务。",
+      "tags": [
+        "新加坡总理",
+        "德国总理"
+      ],
+      "entities": [
+        "新加坡总理",
+        "德国总理",
+        "英国首相"
+      ],
+      "detail_points": [
+        "新加坡总理Lawrence Wong在G20峰会上分别会见了德国总理Friedrich Merz和英国首相Andy Burnham。",
+        "新加坡和德国承诺在国防、人工智能和新兴技术等领域加强合作。",
+        "新加坡和英国强调开放和外向型经济的重要性，支持全球市场开放和基于规则的国际秩序。",
+        "新加坡和德国的战略伙伴关系始于2024年，这是梅茨首次正式访问新加坡。"
+      ],
+      "direct_url": "https://www.straitstimes.com/singapore/politics/pm-wong-meets-german-chancellor-uk-pm-at-g20-summit",
+      "related_sources": [
+        {
+          "source_name": "海峡时报新加坡",
+          "url": "https://www.straitstimes.com/singapore/politics/pm-wong-meets-german-chancellor-uk-pm-at-g20-summit"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "1ec2642adced97f5"
+      ],
+      "local_image": "images/1ec2642adced97f5.jpg"
+    },
+    {
+      "id": "892c4ba791d235b0",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBwOU9HWlAxSDc1dkxfYkVpUUkzODZzaUpZQ3BvUlhNRzhMWjloSnNsUHhrYV94cG5YRHY4R21fVnVRYlNjXzNpcFo4MkRmWWlyU083cGkwZXhpcnd4RUE?oc=5",
+      "source_id": "gnews_en_politics",
+      "source_name": "The Straits Times",
+      "lang": "en",
+      "raw_title": "Singapore's 'new way forward' | ST-BT Budget 2022 Roundtable",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-16T05:11:28+00:00",
+      "fetched_at": "2026-12-16T12:01:30.146171+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "新加坡2022财政预算圆桌会议",
+      "summary": "新加坡财政部长黄循财主持了关于新加坡‘新前进方式’的2022财政预算圆桌会议。",
+      "importance": 4,
+      "tags_json": "[\"新加坡财政部长\", \"新加坡财政预算\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.6,
+      "policy_flag": true,
+      "entities_json": "[\"新加坡财政部长\", \"新加坡财政预算\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "新加坡财政部长",
+        "新加坡财政预算"
+      ],
+      "entities": [
+        "新加坡财政部长",
+        "新加坡财政预算"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBwOU9HWlAxSDc1dkxfYkVpUUkzODZzaUpZQ3BvUlhNRzhMWjloSnNsUHhrYV94cG5YRHY4R21fVnVRYlNjXzNpcFo4MkRmWWlyU083cGkwZXhpcnd4RUE?oc=5",
+      "related_sources": [
+        {
+          "source_name": "The Straits Times",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBwOU9HWlAxSDc1dkxfYkVpUUkzODZzaUpZQ3BvUlhNRzhMWjloSnNsUHhrYV94cG5YRHY4R21fVnVRYlNjXzNpcFo4MkRmWWlyU083cGkwZXhpcnd4RUE?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "892c4ba791d235b0"
+      ],
+      "local_image": ""
+    },
     {
       "id": "093813d2589cf32b",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9aZTlJaE9RQjV4ak14c0RUay1LTXVhbnRQVUdqRkc1ZFlKTmh0V0pWSVN3ZDdja29DTFFQa05BdG1VX0ZLYXh4ZU5sYzk0Rm9iSDV5OGdkZk9PQ1ZtUjNCd2pnTkxUSFNiQWJXd1pOTTc?oc=5",
@@ -224,10 +810,10 @@
       "sentiment_score": 0.5,
       "policy_flag": true,
       "entities_json": "[\"黄循财\", \"G20\", \"AI\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-16",
       "body_text": "尽管 人工智能 发展迅速，本地企业仍未充分利用这项科技来创造新商机和提高营收。 黄循财 总理强调，我国必须加速采用这项技术促进生产力与经济增长，进而改善人民生活。\n\n黄总理美东时间星期二（12月15日，新加坡时间16日）出席在美国迈阿密举行的 二十国集团 （G20）领导人峰会第二场全体会议，围绕能源与创新课题作出发言。\n\n针对人工智能（AI），也就是美国所称的“超级智能”（superintelligence，简称SI），他说，大家谈得最多的是前沿AI技术和更强大AI系统可能带来的风险，以及人类会不会失去对这些系统的控制。\n\n“但同样值得关注的是，现有AI技术的应用速度仍不够快，未能充分发挥AI创造价值、提升生产力、促进经济增长和改善人民生活的潜力。”\n\n谈到企业，黄总理指出，企业若能运用AI推动业务转型，将可以释放更大的潜力。这不仅是为了削减成本、精简人力，更是为了扩大营收规模、开辟新业务，以及增加收入。这也是政府正大力推动的方向。\n\n人力部 今年4月公布的一项调查显示， 本地71.5％的企业仍未采用AI ；即使已采用AI的企业，也只有极少数把AI融入核心业务流程，多数还停留在策划或试行阶段。\n\n至于政府对AI的运用，他说：“我们正探索如何在政府部门中更有效地运用AI，提供更高效、更及时的公共服务，以及提升我国抵御网络攻击的能力。”\n\n例如，在金融领域，AI可协助当局更有效地侦测和防范诈骗；在医疗领域，可提供更精准、更个人化的医疗服务；在物流领域，可提高机场和港口的运作效率；在先进制造业，则可更广泛运用工业AI、机器人和物理AI（Physical AI），提升生产力和竞争力。\n\n与此同时，黄总理指出，在推进AI的过程中，难免会犯错，而最宝贵的经验，不仅来自成功的案例，也来自犯过的错误。\n\n主持这场全体会议的美国总统 特朗普 ，在黄总理结束发言后说：“新加坡不会犯错。你刚才说，我们在推进过程中会犯错，这么说很好，但我不得不说，新加坡不会犯错。”\n\n黄总理也在峰会举行第二天会见德国总理 默茨 和英国首相伯纳姆，并已结束访美行程。\n\n他事后在脸书发文说：“作为一个小型开放的经济体，世界发生的事都会影响新加坡。我国长期受邀出席G20峰会，未来也会继续尽一分力，与各方寻求共识、应对共同挑战，加强国际合作。”",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"黄循财在美国G20峰会强调加速AI技术应用以促进经济增长和提升生产力\", \"本地71.5%企业仍未采用AI，仅少数企业将AI融入核心业务流程\", \"美国实施新的出口限制，影响新加坡银行数据中心融资业务\", \"新加坡银行担忧AI业务增长放缓将影响贷款增长和手续费收入\"]",
       "resolved_url": "https://www.zaobao.com.sg/news/singapore/story20261216-10161109",
       "body_zh": "尽管 人工智能 发展迅速，本地企业仍未充分利用这项科技来创造新商机和提高营收。 黄循财 总理强调，我国必须加速采用这项技术促进生产力与经济增长，进而改善人民生活。\n\n黄总理美东时间星期二（12月15日，新加坡时间16日）出席在美国迈阿密举行的 二十国集团 （G20）领导人峰会第二场全体会议，围绕能源与创新课题作出发言。\n\n针对人工智能（AI），也就是美国所称的“超级智能”（superintelligence，简称SI），他说，大家谈得最多的是前沿AI技术和更强大AI系统可能带来的风险，以及人类会不会失去对这些系统的控制。\n\n“但同样值得关注的是，现有AI技术的应用速度仍不够快，未能充分发挥AI创造价值、提升生产力、促进经济增长和改善人民生活的潜力。”\n\n谈到企业，黄总理指出，企业若能运用AI推动业务转型，将可以释放更大的潜力。这不仅是为了削减成本、精简人力，更是为了扩大营收规模、开辟新业务，以及增加收入。这也是政府正大力推动的方向。\n\n人力部 今年4月公布的一项调查显示， 本地71.5％的企业仍未采用AI ；即使已采用AI的企业，也只有极少数把AI融入核心业务流程，多数还停留在策划或试行阶段。\n\n至于政府对AI的运用，他说：“我们正探索如何在政府部门中更有效地运用AI，提供更高效、更及时的公共服务，以及提升我国抵御网络攻击的能力。”\n\n例如，在金融领域，AI可协助当局更有效地侦测和防范诈骗；在医疗领域，可提供更精准、更个人化的医疗服务；在物流领域，可提高机场和港口的运作效率；在先进制造业，则可更广泛运用工业AI、机器人和物理AI（Physical AI），提升生产力和竞争力。\n\n与此同时，黄总理指出，在推进AI的过程中，难免会犯错，而最宝贵的经验，不仅来自成功的案例，也来自犯过的错误。\n\n主持这场全体会议的美国总统 特朗普 ，在黄总理结束发言后说：“新加坡不会犯错。你刚才说，我们在推进过程中会犯错，这么说很好，但我不得不说，新加坡不会犯错。”\n\n黄总理也在峰会举行第二天会见德国总理 默茨 和英国首相伯纳姆，并已结束访美行程。\n\n他事后在脸书发文说：“作为一个小型开放的经济体，世界发生的事都会影响新加坡。我国长期受邀出席G20峰会，未来也会继续尽一分力，与各方寻求共识、应对共同挑战，加强国际合作。”",
       "tags": [
@@ -283,10 +869,10 @@
       "sentiment_score": 0.3,
       "policy_flag": false,
       "entities_json": "[\"美国\", \"新加坡银行\", \"数据中心融资\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-16",
       "body_text": "美国收紧先进晶片出口限制，冲击东南亚数据中心发展热潮。新加坡银行业明年的贷款增长和手续费收入恐受影响，银行业者也开始担忧交易减少和花红缩水。\n\n彭博社星期三（12月16日）报道，自2023年以来，星展集团（DBS）、大华银行（UOB）和华侨银行（OCBC）在为数据中心相关企业牵头安排银团贷款方面领先同业。三家新加坡银行也参与安排多笔大型融资交易，涉及以中国科技巨头字节跳动、阿里巴巴和腾讯为客户的企业。\n\n不过，美国特朗普政府 今年11月实施新的出口限制 ，加大企业从美国进口先进晶片以及向中国企业出售算力的难度，冲击数据中心开发商和贷款机构原先寄望的人工智能（AI）业务增长。\n\n信贷研究机构CreditSights分析师预计，新加坡银行业2027财年的贷款增长率，可能放缓至中个位数。新加坡银行今年首九个月的贷款增幅介于6%至14%，高于预期。\n\n多名银行业人士透露， 美国晶片出口限制 带来的不确定性，加上AI相关资产价格波动，预计加大明年争取融资交易和达到与花红挂钩的业绩目标的难度。不过，部分银行可能根据市场环境调整业绩目标。\n\n据知情人士透露，一家新加坡银行在年终业绩检讨中发现，相当大一部分贷款手续费收入来自数据中心融资交易，引发内部讨论这类交易减少会如何影响未来的花红。\n\n星展集团发言人说，集团主要为传统云计算设施提供融资，预计即将开展的交易不会受到显著影响。\n\n大华银行指出，数据中心贷款占银行整体贷款组合不到2%，且主要涉及西方客户。华侨银行则说，银行绝大部分数据中心业务风险敞口来自美国超大规模云服务供应商。\n\n彭博行业研究（Bloomberg Intelligence）指出，美国收紧晶片出口限制，可能导致新加坡银行的数据中心贷款和手续费收入增长放缓，但由于相关风险敞口相对有限，信贷风险仍可得到控制。\n\n法国外贸银行（Natixis）数据显示，自2023年以来，东南亚数据中心获得约480亿美元（约624亿新元）的银团贷款，其中约三分之一由这区域的贷款机构提供。这家银行估计，新加坡、马来西亚、印度尼西亚和泰国的数据中心容量，可能有三分之一或更多与中国客户有关。\n\n不过，部分银行业人士认为，美国新规主要针对先进AI晶片，令数据储存、交易处理和传统云计算服务等业务所受的影响相对有限。\n\n根据波士顿咨询公司（BCG）估算，传统计算业务在2023年占东南亚数据中心需求超过90%，预计到了2030年仍将占大部分需求。中国客户腾出的数据中心容量，也有可能由美国云服务巨头填补。",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"美国收紧先进晶片出口限制，影响东南亚数据中心发展热潮\", \"星展集团、大华银行和华侨银行在数据中心融资交易中领先\", \"美国新规主要针对先进AI晶片，对传统计算业务影响有限\", \"新加坡银行数据中心贷款占比较小，信贷风险可控\"]",
       "resolved_url": "https://www.zaobao.com.sg/finance/singapore/story20261216-10160992",
       "body_zh": "美国收紧先进晶片出口限制，冲击东南亚数据中心发展热潮。新加坡银行业明年的贷款增长和手续费收入恐受影响，银行业者也开始担忧交易减少和花红缩水。\n\n彭博社星期三（12月16日）报道，自2023年以来，星展集团（DBS）、大华银行（UOB）和华侨银行（OCBC）在为数据中心相关企业牵头安排银团贷款方面领先同业。三家新加坡银行也参与安排多笔大型融资交易，涉及以中国科技巨头字节跳动、阿里巴巴和腾讯为客户的企业。\n\n不过，美国特朗普政府 今年11月实施新的出口限制 ，加大企业从美国进口先进晶片以及向中国企业出售算力的难度，冲击数据中心开发商和贷款机构原先寄望的人工智能（AI）业务增长。\n\n信贷研究机构CreditSights分析师预计，新加坡银行业2027财年的贷款增长率，可能放缓至中个位数。新加坡银行今年首九个月的贷款增幅介于6%至14%，高于预期。\n\n多名银行业人士透露， 美国晶片出口限制 带来的不确定性，加上AI相关资产价格波动，预计加大明年争取融资交易和达到与花红挂钩的业绩目标的难度。不过，部分银行可能根据市场环境调整业绩目标。\n\n据知情人士透露，一家新加坡银行在年终业绩检讨中发现，相当大一部分贷款手续费收入来自数据中心融资交易，引发内部讨论这类交易减少会如何影响未来的花红。\n\n星展集团发言人说，集团主要为传统云计算设施提供融资，预计即将开展的交易不会受到显著影响。\n\n大华银行指出，数据中心贷款占银行整体贷款组合不到2%，且主要涉及西方客户。华侨银行则说，银行绝大部分数据中心业务风险敞口来自美国超大规模云服务供应商。\n\n彭博行业研究（Bloomberg Intelligence）指出，美国收紧晶片出口限制，可能导致新加坡银行的数据中心贷款和手续费收入增长放缓，但由于相关风险敞口相对有限，信贷风险仍可得到控制。\n\n法国外贸银行（Natixis）数据显示，自2023年以来，东南亚数据中心获得约480亿美元（约624亿新元）的银团贷款，其中约三分之一由这区域的贷款机构提供。这家银行估计，新加坡、马来西亚、印度尼西亚和泰国的数据中心容量，可能有三分之一或更多与中国客户有关。\n\n不过，部分银行业人士认为，美国新规主要针对先进AI晶片，令数据储存、交易处理和传统云计算服务等业务所受的影响相对有限。\n\n根据波士顿咨询公司（BCG）估算，传统计算业务在2023年占东南亚数据中心需求超过90%，预计到了2030年仍将占大部分需求。中国客户腾出的数据中心容量，也有可能由美国云服务巨头填补。",
       "tags": [
@@ -319,6 +905,75 @@
       "local_image": "images/83ff60827f652bff.jpg"
     },
     {
+      "id": "37581faa7072c172",
+      "url": "https://www.thestar.com/news/canada/singapore-s-prime-minister-expected-to-talk-trade-during-visit-to-canada/article_e5d7ce78-f17a-5234-a8c7-d372e9c6995b.html",
+      "source_id": "bing_politics",
+      "source_name": "The Star",
+      "lang": "en",
+      "raw_title": "Singapore’s prime minister expected to talk trade during visit to Canada",
+      "raw_summary": "OTTAWA - Singapore's Prime Minister Lawrence Wong is making an official visit to Ottawa today, part of Canada's efforts to build closer ties in the Indo-Pacific region.",
+      "image_url": "https://www.bing.com/th?id=ONUT.d7ZexGk49P-Q3Bt5LXu3uQ&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-16T01:00:00+00:00",
+      "fetched_at": "2026-12-16T12:01:30.146171+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "diplomacy",
+      "title": "新加坡总理黄循财访加：讨论贸易合作",
+      "summary": "新加坡总理黄循财访问加拿大，讨论贸易合作，这是新加坡总理自1995年以来首次访问加拿大。",
+      "importance": 4,
+      "tags_json": "[\"新加坡\", \"加拿大\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.6,
+      "policy_flag": true,
+      "entities_json": "[\"新加坡\", \"加拿大\", \"新加坡总理\"]",
+      "first_shown_date": null,
+      "body_text": "Prime Minister Mark Carney meets with Singapore Prime Minister Lawrence Wong in Singapore, Wednesday, Oct. 29, 2025. THE CANADIAN PRESS/Adrian Wyld\n\nOTTAWA - Singapore’s Prime Minister Lawrence Wong is making an official visit to Ottawa today, part of Canada’s efforts to build closer ties in the Indo-Pacific region.\n\nWong’s trip is the first official visit by a Singaporean prime minister since 1995 and he is likely to discuss trade with Prime Minister Mark Carney.\n\nCanada recently concluded negotiations on a free-trade agreement with the Association of Southeast Asian Nations and Singapore is chairing the ASEAN bloc next year.\n\nMultiple Asian leaders have visited Canada in recent months, years after the Carney government launched an Indo-Pacific strategy.\n\nThe prime minister’s itinerary says he will greet Wong on Parliament Hill in the late afternoon, with the leaders to then participate in a welcoming ceremony, have a meeting and attend a dinner together.\n\nRideau Hall says Wong will stop by Thursday to meet with Gov. Gen. Louise Arbour.\n\nThis report by The Canadian Press was first published Dec. 16, 2026.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "新加坡总理黄循财于2025年10月29日星期三在新加坡与加拿大总理马克·卡尼会面。THE CANADIAN PRESS/Adrian Wyld\n\n渥太华 - 新加坡总理黄循财今天正在访问渥太华，这是加拿大努力加强与印度-太平洋地区联系的一部分。\n\n黄循财此行是自1995年以来新加坡总理首次正式访问加拿大，他很可能将与加拿大总理马克·卡尼讨论贸易问题。\n\n加拿大最近与东南亚国家联盟及其成员国新加坡完成了自由贸易协定的谈判，新加坡明年将担任东盟轮值主席国。\n\n近年来，多位亚洲领导人访问了加拿大，这发生在卡尼政府推出印度-太平洋战略之后。\n\n总理的日程安排显示，他将在下午晚些时候在国会山迎接黄循财，随后两国领导人将参加欢迎仪式、举行会晤并共进晚餐。\n\nRideau Hall 表示，黄循财将于周四来访并与总督 Louise Arbour 会面。\n\n加拿大通讯社于 2026 年 12 月 16 日首次发布了此报道。",
+      "tags": [
+        "新加坡",
+        "加拿大"
+      ],
+      "entities": [
+        "新加坡",
+        "加拿大",
+        "新加坡总理"
+      ],
+      "detail_points": [
+        "新加坡总理Lawrence Wong访问加拿大，这是自1995年以来新加坡总理首次访问加拿大。",
+        "Wong将与加拿大总理Mark Carney讨论贸易合作，加拿大刚与东盟达成自由贸易协定。",
+        "新加坡明年将担任东盟轮值主席国，Wong的访问旨在加强两国在印度-太平洋地区的联系。",
+        "Wong还将与加拿大总督Louise Arbour会面。"
+      ],
+      "direct_url": "https://www.thestar.com/news/canada/singapore-s-prime-minister-expected-to-talk-trade-during-visit-to-canada/article_e5d7ce78-f17a-5234-a8c7-d372e9c6995b.html",
+      "related_sources": [
+        {
+          "source_name": "The Star",
+          "url": "https://www.thestar.com/news/canada/singapore-s-prime-minister-expected-to-talk-trade-during-visit-to-canada/article_e5d7ce78-f17a-5234-a8c7-d372e9c6995b.html"
+        },
+        {
+          "source_name": "AsiaOne",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLXhSdEJ0WnotRE9ELUF2RXA0bnJEZ1dqWUpPbU5Oa3UyaXlIa2ZZSjZqODdVbWJ6VzhtbFVOT3YydnNWZlowUkIxc3QxczFHSmwtTGt4MTg5SUdtNk1yUS1ZVml6V1RzZGhPaUJ4WklSMXl5a3gtWnJTVElNdkFoVmFaX3JkWFltalZQay1US1liRVh4Zk1lbng2NkFTQzQ?oc=5"
+        },
+        {
+          "source_name": "联合早报",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1nc1N0VGR2MUhycS1INk9uZUEtSG54VDlLdjcxcUVHcFBncUVGWW9WR1ZkcjB4bF80M3l2TFR1MWx1QV9iaFJiTGhYZkJZUzdPamgtcFItNFV1NTJqYnljcW90TkF3WHRpVnBCWnByVHc?oc=5"
+        }
+      ],
+      "source_count": 3,
+      "merged_ids": [
+        "37581faa7072c172",
+        "1854d0d10459adc4",
+        "dc20d4e15ab6c56d"
+      ],
+      "local_image": "images/37581faa7072c172.jpg"
+    },
+    {
       "id": "7f422af2dd6692fb",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZU1zVmM3QWN0ZDQ4ZlZQZGlSSF9HbHREYlAwUFVlRjJGTWx5TVBBSVFPSjdGbzNZN1pwcWs3Tl9uVXl4SlJSR0h6dWE5d05yVjgxa21UcWlQeFdzcXBQdUJNV25iMEt3OWdNdDJCUXRvU0doY0RScm9uTmtMeGJkMTB5UFFfYVlIaEctSGQ5cGVRUC1DVXJsTkZPRG5TMGZOVWNwbVVFYl9jRC1xaFJSS0doQUtDOUx5aUNSS0pKNFM3TFhsemc?oc=5",
       "source_id": "gnews_en_policy",
@@ -343,10 +998,10 @@
       "sentiment_score": 0.7,
       "policy_flag": true,
       "entities_json": "[\"SGX\", \"Baltic Exchange\", \"Mercuria Energy Trading\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-16",
       "body_text": "[SINGAPORE] The Singapore Exchange’s (SGX) unit, Baltic Exchange, won a court judgment against commodities trader Mercuria Energy Trading over the accuracy of its tanker pricing data.\n\nMercuria Energy Trading alleged that Baltic Exchange had continued publishing its benchmark crude tanker index, known ​as TD3C, despite the effective closure of the Strait of Hormuz. The Geneva-based commodities trader claimed that this had cost it millions of dollars.\n\nThe Baltic Exchange provides benchmark prices for the global shipping of commodities such as oil, coal and grain. Its data is used by traders, shipowners and banks.\n\nIn proceedings brought before England’s High Court on May 2, the Baltic Exchange denied the allegations. The court ruled in its favour on Tuesday (Dec 15).\n\n“SGX group notes that the court has ruled in favour of Baltic and dismissed Mercuria’s claim for declaratory relief,” said the exchange on Wednesday.\n\nSGX said that its unit would defend its position “vigorously” if Mercuria Energy Trading appealed the ruling.\n\nThe judgment is not expected to have a material impact on SGX’s financial performance for FY2027, said the bourse.\n\nShares of SGX ended 2.2 per cent or S$0.44 lower at S$19.92 before the news on Tuesday.",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"Baltic Exchange胜诉Mercuria Energy Trading，关于TD3C基准指数的准确性争议\", \"Mercuria Energy Trading声称因Baltic Exchange继续发布TD3C指数而蒙受损失\", \"法院判决Baltic Exchange胜诉，SGX表示不会对判决结果产生重大财务影响\", \"SGX子公司Baltic Exchange将继续为传统大宗商品提供基准价格\"]",
       "resolved_url": "https://www.businesstimes.com.sg/companies-markets/sgx-unit-baltic-exchange-wins-court-judgment-against-mercuria-energy-trading?utm_source=msn-news&utm_medium=cf-syn",
       "body_zh": "[新加坡] 新加坡交易所(SGX)的子公司Baltic Exchange在一项法庭判决中胜诉商品交易商Mercuria Energy Trading，该判决涉及Baltic Exchange发布的油轮价格基准数据的准确性问题。\n\nMercuria Energy Trading 声称，尽管霍尔木兹海峡实际上已经关闭，Baltic Exchange 仍继续发布其基准油轮指数TD3C，这导致该公司蒙受了数百万美元的损失。\n\nBaltic Exchange 提供全球大宗商品（如石油、煤炭和谷物）运输的基准价格。其数据被交易商、船东和银行使用。\n\n5月2日，Baltic Exchange 在英国高等法院提起诉讼，否认了Mercuria Energy Trading 的指控。法院于12月15日裁定Baltic Exchange 获胜。\n\n新加坡交易所表示，Baltic Exchange 已经在周三（12月15日）宣布，法院已裁定支持Baltic Exchange 并驳回了Mercuria Energy Trading 的求偿请求。\n\n新加坡交易所表示，如果Mercuria Energy Trading 上诉，其子公司将“坚决”捍卫自己的立场。\n\n交易所表示，这一判决预计不会对SGX在2027财年的财务表现产生重大影响。\n\n在周二的消息公布前，SGX的股价收盘下跌2.2%，报19.92新元，每股下跌0.44新元。",
       "tags": [
@@ -402,10 +1057,10 @@
       "sentiment_score": 0.7,
       "policy_flag": true,
       "entities_json": "[\"新加坡\", \"荷兰\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-16",
       "body_text": "He also had separate meetings with the leaders of Germany and the UK on the sidelines of the two-day summit in Florida\n\n[MIAMI] Singapore and the Netherlands have agreed to enhance their bilateral partnership in numerous areas including political and security cooperation, maritime and trade, semiconductors, and sustainability.\n\nSingapore Prime Minister Lawrence Wong and his Netherlands counterpart Rob Jetten issued a joint statement on these plans on the sidelines of the G20 summit in Miami, said the city-state’s Ministry of Foreign Affairs in a statement on Tuesday (Dec 15).\n\nOn political and security cooperation, both countries pledged to defend and strengthen multilateralism, including through the United Nations, the rules-based international order, maritime security and free trade.\n\nThey will explore deeper security cooperation, including on maritime security and the protection of critical underwater infrastructure.\n\nThe two countries will enhance collaboration in security and defence technologies, under an existing memorandum of understanding (MOU) on defence technologies which was signed in 2023. This includes projects on unmanned surface vessels.\n\nSingapore and the Netherlands will also step up cybersecurity cooperation, and deepen cooperation on science and technology for public security, under an agreement signed in 2025 between Singapore’s Home Team Science and Technology Agency, and the Dutch Ministry of Justice and Security.\n\nAsia Pacific Sustainability Index 2026\n\nSustainability has reached Apac boardrooms but are board members sufficiently equipped? Find out more in our report.\n\nOn trade, both sides will build on existing links by leveraging their strategic positions, including through the ports of Singapore and Rotterdam.\n\nThey will also work closely on trade issues at platforms such as the G20 and the World Trade Organization, promoting open, rules-based trade and resilient supply chains.\n\nThe countries’ maritime cooperation will focus on port-to-port collaboration, following a cooperation agreement signed in 2025 to strengthen the Singapore-Rotterdam Green and Digital Shipping Corridor.\n\nIn the area of high-tech cooperation, the two countries will work to make businesses more resilient to geopolitical shocks and safeguard long-term competitiveness, including by promoting secure and diversified value chains.\n\nThey will strengthen cooperation on semiconductors through a bilateral working group, and explore cooperation in areas such as artificial intelligence, quantum technologies and agri-food innovation – including seeds R&D, as well as high-tech farming.\n\nThe two nations will explore deeper collaboration in research, talent development and cross-border technology partnerships.\n\nOn sustainability, Singapore and the Netherlands will continue to work together on climate adaptation and resilience in multilateral forums.\n\nThey will also strengthen cooperation on water management and coastal protection under an MOU between Singapore’s Ministry of Sustainability and the Environment, and the Netherlands’ Ministry of Infrastructure and Water Management.\n\nBoth sides will exchange knowledge on carbon capture, utilisation and storage, an",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"新加坡与荷兰深化防务科技、芯片和海事合作，签署多项MOU和协议，包括无人水面舰艇项目和网络安全合作。\", \"新加坡和荷兰承诺捍卫和加强多边主义，包括通过联合国和基于规则的国际秩序。\", \"两国将在贸易和可持续发展方面加强合作，特别是在港口合作和绿色数字航运走廊方面。\", \"新加坡强调在AI应用方面不应忽视创造价值的重要性，指出本地企业AI使用率低，需进一步推动AI在提高就业和生活水平方面的应用。\"]",
       "resolved_url": "https://www.businesstimes.com.sg/international/pm-wong-g20-singapore-netherlands-deepen-defence-tech-chips-and-maritime-cooperation",
       "body_zh": "他还分别与在佛罗里达举行的为期两天峰会期间的德国和英国领导人会面。\n\n[迈阿密] 新加坡和荷兰同意在政治和安全合作、海事和贸易、半导体以及可持续性等多个领域深化双边伙伴关系。\n\n新加坡总理黄循财和荷兰同行罗布·杰滕在迈阿密举行的二十国集团峰会期间发布了关于这些计划的联合声明，新加坡外交部在周二（12月15日）的一份声明中表示。\n\n在政治和安全合作方面，两国承诺捍卫和加强多边主义，包括通过联合国、基于规则的国际秩序、海上安全和自由贸易。\n\n他们将探索更深入的安全合作，包括海上安全和关键海底基础设施的保护。\n\n两国将在一项于2023年签署的关于国防技术的合作谅解备忘录下加强安全和国防技术的合作。这包括无人驾驶水面舰艇等项目。\n\n新加坡和荷兰还将通过新加坡内政部科学与技术局与荷兰司法与安全部于2025年签署的一项协议，加强网络安全合作，并深化公共安全领域的科学技术合作。\n\n亚洲太平洋可持续发展指数2026\n\n可持续性已进入亚太地区董事会，但董事会成员是否已经做好了充分准备？请参阅我们的报告以获取更多信息。\n\n在贸易方面，双方将通过利用各自的地理位置优势，进一步加强现有的联系，包括通过新加坡港和鹿特丹港。\n\n他们还将密切合作，在G20和世界贸易组织等平台上处理贸易问题，推动开放、基于规则的贸易和有弹性的供应链。\n\n两国的海事合作将集中在港口到港口的合作上，这遵循了2025年签署的合作协议，以加强新加坡-鹿特丹绿色和数字航运走廊。",
       "tags": [
@@ -468,7 +1123,7 @@
       "first_shown_date": "2026-12-16",
       "body_text": "A small dividend raise can tell you more than a big one.\n\nIt depends on where the new payout sits in the company's own record.\n\nParts 1 to 3 of our review covered the first 12 of the 16 Straits Times Index (SGX: ^STI) blue chips that, by our count, raised their dividends in 2026.\n\nThe last four lifted their payouts by roughly 2% to 8%.\n\nOne payout keeps climbing, while another has only won back lost ground.\n\nDistribution per unit (DPU) / Dividend per share (DPS) (year ago)\n\nCapitaLand Integrated Commercial Trust (SGX: C38U)\n\nFrasers Centrepoint Trust (SGX: J69U)\n\nFY2026 (October 2025 to September 2026)\n\nJardine Matheson Holdings (SGX: J36) – interim\n\nUnited Overseas Bank (SGX: U11) – interim\n\nCapitaLand Integrated Commercial Trust (SGX: C38U), or CICT, is Singapore's largest real estate investment trust (REIT).\n\nFor the first half of 2026 (1H2026), its distribution per unit (DPU) rose 7.1% year on year (YoY) to S$0.0602.\n\nThat was its fifth straight rise in half-year DPU, and each rise has been bigger than the last.\n\nHigher rents drove much of the growth.\n\nRental reversions for the first nine months of 2026 (9M2026) came in at 4.6% for retail and 7.1% for Singapore offices.\n\nDistributable income rose 13.3% to S$466.7 million, nearly twice as fast as DPU, because more units shared the gain.\n\nCICT bought Paragon on 1 July 2026 at a 3.9% net yield, so it first counts in the second-half DPU.\n\nOn the flip side, aggregate leverage rose to 39.7% from 37.4% over the third quarter.\n\nFrasers Centrepoint Trust (SGX: J69U), or FCT, is Singapore's largest suburban retail mall owner.\n\nFor the financial year to September 2026 (FY2026), DPU rose 2.0% to S$0.1235, a new high.\n\nThe pace picked up through the year, from 1.4% in the first half to 2.6% in the second.\n\nNet property income (NPI) grew far faster, up 15.7% to S$321.7 million, mainly on a full year's contribution from Northpoint City South Wing.\n\nRetail committed occupancy stood at 99.7%, and FY2026 rental reversion came in at 6.6%.\n\nThe average cost of debt fell to 3.2% from 3.8%, a saving that rests on interest rates.\n\nFCT also sold White Sands on 30 September 2026.\n\nOnce FCT repays borrowings with the proceeds, aggregate leverage will fall from 38.7% to 36.8%.\n\nJardine Matheson Holdings (SGX: J36), or Jardines, is a diversified, Asia Pacific-focused investment company.\n\nFor 1H2026, it declared an interim dividend of US$0.65 per share, up 8.3% from US$0.60.\n\nFor the full year, Jardines expects to pay at least US$2.50 per share, an increase it puts at 6%.\n\nThat is a forecast, not a declared dividend.\n\nOn its own guidance, earnings only just keep up.\n\nIn October, Jardines raised its 2026 underlying earnings per share (EPS) guidance to between US$5.50 and US$5.65, from US$5.33.\n\nThat points to growth of 3% to 6%, adjusted for disposals.\n\nA 6% dividend rise sits at the top of that range.\n\nIn the third quarter of 2026 (3Q2026), the portfolio performed ahead of half-year expectations.\n\nMandarin Oriental's underlying profit fell 60% while its Hong Kong hotel closed for renovation.\n\nThe update also gave no cash or debt figures.\n\nUnited Overseas Bank (SGX: U11), or UOB, serves more than 8 million customers a",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"2026年，16家STI蓝筹股中有12家提高股息，其中CapitaLand Integrated Commercial Trust和Frasers Centrepoint Trust的DPU分别增长7.1%和2.0%。\", \"CapitaLand Integrated Commercial Trust的DPU连续五次增长，主要得益于租金上涨和Paragon的收购。\", \"Frasers Centrepoint Trust的NPI增长15.7%，主要得益于Northpoint City South Wing的贡献。\", \"新加坡房地产投资信托的股息增长反映了市场对房地产市场的信心，但部分信托的杠杆率有所上升。\"]",
       "resolved_url": "https://sg.news.yahoo.com/2026-review-16-sgx-blue-233000155.html",
       "body_zh": "小幅提高股息可能传达的信息比大幅提高更为丰富。\n\n这取决于新派发股息在公司自身历史记录中的位置。\n\n我们回顾的前三部分涵盖了16家海峡时报指数（SGX: ^STI）蓝筹股中前12家在2026年提高股息的公司。\n\n最后四家公司的股息提高了约2%到8%。\n\n一家公司的股息持续增长，而另一家则仅恢复了失去的股息。\n\n每单位分配（DPU）/ 每股股息（DPS）（上年同期）\n\nCapitaLand Integrated Commercial Trust (SGX: C38U)\n\nFrasers Centrepoint Trust (SGX: J69U)\n\nFY2026 (October 2025 to September 2026)\n\nJardine Matheson Holdings (SGX: J36) – 临时股息\n\nUnited Overseas Bank (SGX: U11) – 临时股息\n\nCapitaLand Integrated Commercial Trust (SGX: C38U)，或CICT，是新加坡最大的房地产投资信托（REIT）。",
       "tags": [
@@ -582,7 +1237,7 @@
       "first_shown_date": "2026-12-16",
       "body_text": "Prime Minister Lawrence Wong speaks during the G20 Leaders' Summit at Trump National Doral in Miami on Dec 14.\n\nMIAMI – Countries should be equally concerned that they are not moving fast enough in using AI to improve lives as they are about the risks of losing control of the technology, said Prime Minister Lawrence Wong.\n\n“We do need guardrails, but I think we should be just as concerned that we are not moving fast enough to create value for our people,” he said to a room of world leaders at the Group of 20 (G20) summit in Miami on Dec 15.\n\nPM Wong was speaking during the second session of the summit, where US President Donald Trump opened the floor to the leaders to speak on energy and “super intelligence”, a term he uses to refer to AI.\n\nPresident Trump in his opening remarks acknowledged that like any new technology, super intelligence would bring challenges.\n\nThe United States “totally rejects any attempt to construct a globalist regime to restrict or overregulate super intelligence”, he said, adding that it will discuss with many countries - in particular China - what regulation or guardrails are needed for the technology.\n\nPM Wong opened his statement by noting that other leaders during the session had raised the risks that come with losing control over frontier AI systems.\n\nBut he seconded points made by European Commission President Ursula von der leyen and European Council President Antonio Costa on the need to harness AI to create value.\n\nSingapore is very concerned that it is not moving fast enough on this front, he said.\n\nPM Wong said that beyond developing the most powerful AI and guardrails around such systems, “it is also about translating the AI that we already have today into better-paying jobs and better living standards for our people”.\n\nHe noted that based on surveys, fewer than half of Singapore firms are using AI, and among those who do, most of them are using it superficially like a chatbot.\n\nThere is more that can be harnessed when firms use AI to transform operations – “and not just to cut costs and remove manpower, but to raise their top line, to create new businesses, to raise revenues”, he said.\n\nThe Singapore government is looking at harnessing AI better to make public services more efficient and responsive, and improve its defences against cyberattacks, said PM Wong.\n\nIt is also looking at how to utilise AI systematically across all key sectors of the economy, such as in finance, healthcare, logistics and advanced manufacturing. Singapore is learning lessons on AI use through this process, he noted.\n\nThe G20 will be a useful platform for Singapore to share lessons on how countries can cooperate, share best practices and harness AI more effectively across different industries and sectors, said PM Wong.\n\n“Along the way, I am sure we will make some mistakes, and sometimes the best sharing comes not just from good examples, but also from the mistakes we make,” he said.\n\nThe Republic is also learning how to manage social concerns that workers have about job disruption, and how to best retrain and re-equip workers with the skills to take on new roles that may emerge, he added.\n\nPresident Trump, who had called on Singa",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"新加坡总理黄循财在G20峰会上强调AI应用的重要性，认为不应忽视创造价值的风险。\", \"黄循财指出，新加坡企业中只有少数在使用AI，且多为表面应用，如聊天机器人。\", \"新加坡政府正寻求推动AI在提高就业和生活水平方面的应用，而非仅限于降低成本和减少人力。\", \"新加坡政府计划进一步推广AI技术，以创造新的业务和提高收入。\"]",
       "resolved_url": "",
       "body_zh": "新加坡总理黄循财于12月14日在佛罗里达州迈阿密特朗普国家多拉尔高尔夫俱乐部举行的G20领导人峰会上发言。\n\n迈阿密 – 新加坡总理黄循财在迈阿密举行的G20峰会上表示，各国在利用人工智能改善生活方面不应比担心失去对技术控制的风险来得慢。\n\n“我们需要护栏，但我认为我们同样应该担心我们是否足够快地为人民创造价值，”他在12月15日的G20峰会上对在场的世界领导人说。\n\n黄循财在峰会的第二场会议上发言，美国总统唐纳德·特朗普在会上邀请各国领导人就能源以及“超级智能”（他用来指代人工智能）发表意见。\n\n特朗普在开场发言中承认，像任何新技术一样，超级智能也会带来挑战。\n\n美国“完全拒绝任何试图构建全球主义制度来限制或过度监管超级智能的企图”，他说，并补充说将与包括中国在内的许多国家讨论该技术所需的监管或护栏。\n\n黄循财在发言中指出，在会期内，其他领导人提到了失去对前沿人工智能系统控制所带来的风险。\n\n但他重申了欧洲委员会主席乌尔苏拉·冯德莱恩和欧洲理事会主席安东尼奥·科斯塔的观点，即需要利用人工智能来创造价值。\n\n新加坡非常担心在这方面进展不够快，他说。\n\n黄循财表示，除了开发最强大的人工智能并围绕这些系统建立护栏之外，“这也是将我们今天已经拥有的人工智能转化为更好的工作和更高的生活水平的问题”。\n\n他指出，根据调查，不到一半的新加坡企业正在使用人工智能，而其中大多数只是像聊天机器人那样浅层次地使用。\n\n当企业利用人工智能来转型运营时，可以挖掘出更多的潜力——“不仅仅是降低成本和减少人力，而是提高收入，创造新的业务，增加收入”，他说。",
       "tags": [
@@ -624,117 +1279,180 @@
       "local_image": "images/ad843d63b6ba08e6.jpg"
     },
     {
-      "id": "03f227eee476bb59",
-      "url": "https://www.msn.com/en-xl/money/economy/singapore-boosts-state-revenue-from-global-minimum-tax/ar-AA2jDEFM",
-      "source_id": "bing_policy",
-      "source_name": "VnExpress International",
+      "id": "071924b5298cd3ad",
+      "url": "https://www.straitstimes.com/business/singapores-three-data-centre-reits-fall-amid-growing-doubts-over-ai-spending",
+      "source_id": "bing_macro",
+      "source_name": "The Straits Times",
       "lang": "en",
-      "raw_title": "Singapore boosts state revenue from global minimum tax",
-      "raw_summary": "The implementation of the global minimum tax is helping Singapore increase state budget revenue while reducing the tax benefits enjoyed by multinational corporations under its tax incentive policies.",
-      "image_url": "https://www.bing.com/th?id=ONUT.UBStdJnbH41VnocJxrOoJQ&pid=News&w=800&h=450&c=14",
-      "published_at": "2026-12-15T20:10:17+00:00",
-      "fetched_at": "2026-12-16T04:43:21.988718+00:00",
-      "category_hint": "politics",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "新加坡从全球最低税率中增加收入",
-      "summary": "全球最低税率政策帮助新加坡增加国家预算收入，减少跨国公司在新加坡的税收优惠。",
-      "importance": 4,
-      "tags_json": "[\"全球最低税率\", \"新加坡政府\"]",
-      "shock_level": "medium",
-      "sentiment": "positive",
-      "sentiment_score": 0.6,
-      "policy_flag": true,
-      "entities_json": "[\"全球最低税率\", \"新加坡政府\", \"跨国公司\"]",
-      "first_shown_date": null,
-      "body_text": "The implementation of the global minimum tax is helping Singapore increase state budget revenue while reducing the tax benefits enjoyed by multinational corporations under its tax incentive policies.\n\nThree U.S. corporations - Micron Technology, Apple and Visa - alone recorded nearly US$12 billion in Singapore top-up tax charges in fiscal year 2026, The Straits Times reported.\n\nThe latest financial reports of these corporations highlight the growing impact of the global minimum tax on Singapore's corporate income tax revenue.\n\nThe policy applies to fiscal years beginning on or after Jan. 1, 2025, allowing Singapore to impose additional taxes on multinational corporations whose effective tax rate on profits generated in the country falls below 15% after tax incentives, exemptions and reductions are taken into account.\n\nThe top-up applies to corporations whose consolidated annual revenue is 750 million euro (US805 million) or more in at least two of the four preceding financial years.\n\nCentral Business District from top of Marina Sands Hotel, Singapore. Photo by Robert Harding RF via AFP\n\nSingapore has long offered exemptions, incentives, refundable credits or lower income tax rates from qualifying activities to attract investments such as regional headquarters and manufacturing plants.\n\nThe 15% global minimum tax emerged from a decade-long international effort to stop large multinational corporations from shifting profits to low-tax jurisdictions.\n\nSingapore collected S$34.4 billion (US$26.4 billion) in corporate income tax in FY2025/2026, referring to the period from April 1, 2025, to March 31, 2026.\n\nThe duty is the largest source of the city-state's revenue collection, accounting for 35.4% of the S$97.3 billion in total tax revenue collected in FY2025/2026. It has forecast corporate income tax collections of S$37.77 billion for FY2026/2027.",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "https://e.vnexpress.net/news/business/economy/singapore-boosts-state-revenue-from-global-minimum-tax-5156618.html",
-      "body_zh": "全球最低税率的实施帮助新加坡增加政府预算收入，同时减少了跨国公司在其税收激励政策下享受的税收优惠。\n\n《海峡时报》报道，仅三家美国公司——Micron Technology、Apple 和 Visa，在2026财政年度就因新加坡补充税缴纳了近120亿美元。\n\n这些公司的最新财务报告突显了全球最低税率对其公司所得税收入的日益影响。\n\n该政策适用于2025年1月1日或之后开始的财政年度，允许新加坡对那些在考虑税收优惠、豁免和减少后，其在本国产生的利润的有效税率低于15%的跨国公司征收补充税。\n\n补充税适用于至少在前四个财政年度中的两个年度内，合并年度收入达到7.5亿欧元（约8.05亿美元）或以上的公司。\n\n新加坡滨海湾环球酒店顶层拍摄的新加坡中央商务区。图片由AFP通过Robert Harding RF提供。\n\n新加坡长期以来通过提供豁免、激励措施、可退还的税收抵免或符合条件活动的较低企业所得税率来吸引诸如区域总部和制造工厂等投资。\n\n15%的全球最低税率源自长达十年的国际努力，旨在阻止大型跨国公司将其利润转移到低税率地区。\n\n新加坡在2025/2026财年（从2025年4月1日至2026年3月31日）收集了344亿新元（约合264亿美元）的企业所得税。\n\n企业所得税是该城市国家收入的主要来源，占2025/2026财年总计973亿新元总税收收入的35.4%。新加坡预计在2026/2027财年（从2026年4月1日至2027年3月31日）的企业所得税收入为377.7亿新元。",
-      "tags": [
-        "全球最低税率",
-        "新加坡政府"
-      ],
-      "entities": [
-        "全球最低税率",
-        "新加坡政府",
-        "跨国公司"
-      ],
-      "detail_points": [
-        "新加坡从全球最低税率中增加收入，三家公司2026财年需缴纳近12亿美元补充税。",
-        "政策适用于2025年1月1日或之后的财政年度，对有效税率低于15%的跨国公司征收补充税。",
-        "2025/2026财年新加坡企业所得税收入为344亿新元，占总税收收入的35.4%。",
-        "新加坡正通过提高税率应对跨国公司转移利润至低税率地区的问题。"
-      ],
-      "direct_url": "https://e.vnexpress.net/news/business/economy/singapore-boosts-state-revenue-from-global-minimum-tax-5156618.html",
-      "related_sources": [
-        {
-          "source_name": "VnExpress International",
-          "url": "https://www.msn.com/en-xl/money/economy/singapore-boosts-state-revenue-from-global-minimum-tax/ar-AA2jDEFM"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "03f227eee476bb59"
-      ],
-      "local_image": "images/03f227eee476bb59.jpg"
-    },
-    {
-      "id": "8420d01e84dc8a36",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPT1FXcnlscmY3NFF4MmJBblYtVDl5YWJjbmdhYlRWU19vMVhrR0Z4XzMxa1ZPSDFIM0pLZWVMR29oRDhJd01SWEhhbE5OUzkzbzlfN3ZXcjF0N1NOdFJQdFo0dWVwTmJPSHMxQkNMOXMtamlOQTFrbzM5OVVHbldPR0tOVDMza2lSc3VWeVBLazdjZGZnYkRtS2g4SThCbWFHcDduZUw3WTFFUVlVY1gwTDM5bjNqOTVtWXdZMnA5V0VHNGhCeWpnM3FhazExMkt2TnJFODMzRGZPZ05IOHZoMExnMUFTVDF4YzhiRW9SUQ?oc=5",
-      "source_id": "gnews_en_credit",
-      "source_name": "Smartkarma",
-      "lang": "en",
-      "raw_title": "Mapletree’s SGD 1.5bn Singapore IPO Filing Kills CapitaLand Merger Hopes — Tactical SHORT CLI",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-15T20:05:07+00:00",
-      "fetched_at": "2026-12-16T00:08:41.308392+00:00",
+      "raw_title": "Singapore’s three data centre REITs fall amid growing doubts over AI spending",
+      "raw_summary": "Singapore data centre REITs fall as doubts grow over AI spending and higher US interest rates weigh on markets. Read more at straitstimes.com.",
+      "image_url": "https://www.bing.com/th?id=ONUT.G_JdVEIpVchyiBVJ-PQtgg&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-15T20:25:00+00:00",
+      "fetched_at": "2026-12-16T12:01:30.146171+00:00",
       "category_hint": "economy",
       "processed": 1,
       "processed_mode": "llm",
       "is_relevant": 1,
       "category": "economy",
-      "title": "Mapletree的1.5亿新加坡IPO文件终结CapitaLand合并希望",
-      "summary": "Mapletree提交1.5亿新加坡元IPO文件，终结CapitaLand合并计划，市场策略转向短期做空CLI。",
+      "title": "新加坡数据中心REITs下跌：AI投资疑虑加剧",
+      "summary": "新加坡三家数据中心REITs在12月16日下跌，跌幅在4%到9%之间，市场对AI投资持怀疑态度。",
       "importance": 4,
-      "tags_json": "[\"Mapletree\", \"CapitaLand\"]",
+      "tags_json": "[\"新加坡\", \"数据中心REITs\"]",
       "shock_level": "medium",
       "sentiment": "negative",
       "sentiment_score": 0.4,
       "policy_flag": true,
-      "entities_json": "[\"Mapletree\", \"CapitaLand\", \"CLI\"]",
-      "first_shown_date": "2026-12-16",
-      "body_text": "",
-      "summary_basis": "snippet",
+      "entities_json": "[\"新加坡\", \"数据中心REITs\", \"AI投资\"]",
+      "first_shown_date": null,
+      "body_text": "Keppel DC REIT fell 2.45%, while Digital Core REIT shed 1.18% and NTT DC REIT lost 0.55% on Dec 16, continuing an overall slide over the past weeks.\n\nSINGAPORE – All three data centre real estate investment trusts (REITs) listed on the Singapore Exchange closed lower on Dec 16. They are down between 4% and 9% over the past month.\n\nKeppel DC REIT fell 2.45% to close Dec 16 at $1.99. It is down more than 9% over the past month.\n\nMeanwhile, Digital Core Reit shed 1.18%, closing the day at US 42 cents and bringing its losses over the past month to 6.7%.\n\nNTT DC REIT lost 0.55% to close at 90 US cents, down 4.3% from a month ago. The counter first traded without a dividend entitlement on Nov 18 .\n\nThe weakness in data centre REITs comes against a backdrop of growing investor scepticism over the sustainability of the artificial intelligence investment boom.\n\nData centre REITs have benefitted from the AI boom, as technology giants such as Microsoft, Amazon and Alphabet expand their computing capacity to support the development and adoption of AI.\n\nHowever, a slowdown in infrastructure spending could temper demand for additional data centre space and limit the ability of landlords to command higher rents.\n\nInvestors have also been questioning whether the billions of dollars being poured into AI infrastructure will generate sufficient returns to justify the spending.\n\nAdding to these concerns was the US Federal Reserve’s decision to raise interest rates on Dec 9 , with policymakers projecting at least two more hikes in 2027.\n\nHigher interest rates could lead to steeper borrowing costs, making it more expensive for Reits to finance acquisitions and refinance existing debt, potentially weighing on distributions to unit holders.\n\nMeanwhile, rising bond yields could make REITs less attractive to income-seeking investors.\n\nStill, analysts said the impact of a slowdown in AI spending on existing data centre rental income could take time to materialise, given the long-term leases typically signed by operators.\n\nKeppel DC REIT, for instance, reported a portfolio occupancy rate of 93% as at Sept 30, up from 92.5% three months earlier. Its weighted average lease expiry stood at 6.5 years by lettable area.\n\nMeanwhile, Digital Core REIT announced on Dec 14 that it would double the frequency of its distributions to unit holders, from twice a year to quarterly, starting from the first quarter of 2027.",
+      "summary_basis": "fulltext",
       "detail_zh": "",
       "resolved_url": "",
-      "body_zh": "",
+      "body_zh": "12月16日，凯德数据中心REIT下跌2.45%，数码核心数据中心REIT下跌1.18%，NTT数据中心REIT下跌0.55%，延续了过去几周的整体下跌趋势。\n\n新加坡——12月16日，新加坡交易所上市的三家数据中心房地产投资信托（REITs）全部收低。过去一个月，它们的跌幅在4%至9%之间。\n\n凯德数据中心REIT下跌2.45%，收于1.99新元。过去一个月，其跌幅超过9%。\n\n与此同时，数码核心REIT下跌1.18%，收盘于42美分，过去一个月的跌幅达到6.7%。\n\nNTT数据中心REIT下跌0.55%，收于90美分，较一个月前下跌4.3%。该REIT于11月18日首次上市时没有分红权。\n\n数据中心REITs的疲软表现正值投资者对人工智能投资热潮的可持续性越来越持怀疑态度的背景下。\n\n数据中心REITs得益于人工智能（AI）热潮，随着微软、亚马逊和谷歌等科技巨头扩大计算能力以支持AI的发展和应用，数据中心REITs从中受益匪浅。\n\n然而，基础设施支出放缓可能会抑制对额外数据中心空间的需求，限制房东提高租金的能力。\n\n投资者也开始质疑，投入数十亿美元建设AI基础设施是否能带来足够的回报来证明这些支出的合理性。\n\n此外，美国联邦储备系统在12月9日决定加息，政策制定者预计2027年还将至少加息两次。\n\n更高的利率可能会导致借贷成本上升，使REITs融资收购和再融资现有债务变得更加昂贵，这可能会影响向单位持有人分配的收益。\n\n与此同时，不断上升的债券收益率可能会使REITs对寻求收入的投资者来说吸引力下降。",
       "tags": [
-        "Mapletree",
-        "CapitaLand"
+        "新加坡",
+        "数据中心REITs"
       ],
       "entities": [
-        "Mapletree",
-        "CapitaLand",
-        "CLI"
+        "新加坡",
+        "数据中心REITs",
+        "AI投资"
       ],
-      "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPT1FXcnlscmY3NFF4MmJBblYtVDl5YWJjbmdhYlRWU19vMVhrR0Z4XzMxa1ZPSDFIM0pLZWVMR29oRDhJd01SWEhhbE5OUzkzbzlfN3ZXcjF0N1NOdFJQdFo0dWVwTmJPSHMxQkNMOXMtamlOQTFrbzM5OVVHbldPR0tOVDMza2lSc3VWeVBLazdjZGZnYkRtS2g4SThCbWFHcDduZUw3WTFFUVlVY1gwTDM5bjNqOTVtWXdZMnA5V0VHNGhCeWpnM3FhazExMkt2TnJFODMzRGZPZ05IOHZoMExnMUFTVDF4YzhiRW9SUQ?oc=5",
+      "detail_points": [
+        "新加坡数据中心REITs在12月16日下跌，Keppel DC REIT跌9%，Digital Core REIT跌6.7%，NTT DC REIT跌4.3%。",
+        "投资者对AI投资的可持续性产生怀疑，担忧基础设施支出放缓可能减少对数据中心空间的需求。",
+        "高利率可能增加REITs融资成本，影响分红，而债券收益率上升可能使REITs对收入投资者吸引力下降。",
+        "AI基础设施投资回报的不确定性也引发投资者质疑。"
+      ],
+      "direct_url": "https://www.straitstimes.com/business/singapores-three-data-centre-reits-fall-amid-growing-doubts-over-ai-spending",
       "related_sources": [
         {
-          "source_name": "Smartkarma",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPT1FXcnlscmY3NFF4MmJBblYtVDl5YWJjbmdhYlRWU19vMVhrR0Z4XzMxa1ZPSDFIM0pLZWVMR29oRDhJd01SWEhhbE5OUzkzbzlfN3ZXcjF0N1NOdFJQdFo0dWVwTmJPSHMxQkNMOXMtamlOQTFrbzM5OVVHbldPR0tOVDMza2lSc3VWeVBLazdjZGZnYkRtS2g4SThCbWFHcDduZUw3WTFFUVlVY1gwTDM5bjNqOTVtWXdZMnA5V0VHNGhCeWpnM3FhazExMkt2TnJFODMzRGZPZ05IOHZoMExnMUFTVDF4YzhiRW9SUQ?oc=5"
+          "source_name": "The Straits Times",
+          "url": "https://www.straitstimes.com/business/singapores-three-data-centre-reits-fall-amid-growing-doubts-over-ai-spending"
         }
       ],
       "source_count": 1,
       "merged_ids": [
-        "8420d01e84dc8a36"
+        "071924b5298cd3ad"
       ],
-      "local_image": ""
+      "local_image": "images/071924b5298cd3ad.jpg"
+    },
+    {
+      "id": "d8c32c5d25249df6",
+      "url": "https://www.straitstimes.com/singapore/courts-crime/ex-lawyer-s-k-kumar-facing-charges-over-allegations-of-cheating-and-criminal-breach-of-trust",
+      "source_id": "st_sg",
+      "source_name": "海峡时报新加坡",
+      "lang": "en",
+      "raw_title": "Ex-lawyer S. K. Kumar facing charges over allegations of cheating and criminal breach of trust",
+      "raw_summary": "The 66-year-old, who was struck off the rolls in 2017, faces 13 charges in total.",
+      "image_url": "https://cassette.sphdigital.com.sg/image/straitstimes/eb87c609bee31376d38618f0996d0560e2ddb6b27cde2c9466d4720141903ca5?t=og",
+      "published_at": "2026-12-16T07:28:47+00:00",
+      "fetched_at": "2026-12-16T12:01:30.146171+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "politics",
+      "title": "前律师S.K. Kumar因涉嫌欺诈和刑事信任违约被起诉",
+      "summary": "S.K. Kumar因涉嫌欺诈和刑事信任违约被起诉，还被指控未经授权从事法律职业。",
+      "importance": 3,
+      "tags_json": "[\"S. K. Kumar\", \"新加坡\"]",
+      "shock_level": "medium",
+      "sentiment": "negative",
+      "sentiment_score": 0.4,
+      "policy_flag": true,
+      "entities_json": "[\"S. K. Kumar\", \"新加坡\"]",
+      "first_shown_date": null,
+      "body_text": "S. K. Kumar is also accused of having acted as an advocate or solicitor, even though he was unauthorised under the Legal Profession Act.\n\nSINGAPORE – Former lawyer S. K. Kumar, who was struck off the rolls in 2017 , was in court on Dec 16 where he was handed cheating and criminal breach of trust charges.\n\nThe 66-year-old, who was referred to as Udeh Kumar Sethuraju in court documents, is also accused of having acted as an advocate or solicitor, even though he was unauthorised under the Legal Profession Act.\n\nHe faces 13 charges in total. They comprise four charges under the Legal Profession Act, seven counts of criminal breach of trust and two counts of cheating.\n\nThe police said in a statement that he was struck off the rolls on March 22, 2017, for misleading the court by making false statements and other acts of professional misconduct.\n\nKumar is accused of misappropriating nearly $154,000 in total between November 2019 and May 2023. Seven clients of his firm S. K. Kumar Law Practice had entrusted the monies to him.\n\nHe is also accused of duping two of his law firm’s clients into paying him $15,000 in total in April and May 2023.\n\nKumar is also said to have drafted legal documents and provided legal advice for clients of the law firm, even though he did not have a valid practising certificate.\n\nHis pre-trial conference will take place on Dec 18.\n\nFor each count of criminal breach of trust, an offender can be jailed for up to seven years, fined or both.\n\nIf convicted of cheating, he can be jailed for up to 10 years and fined.\n\nAn offender convicted of offences under the Legal Profession Act can be jailed for up to six months, fined up to $25,000, or both for each charge.\n\nShaffiq Alkhatib is The Straits Times’ court correspondent, covering mainly criminal cases heard at the State Courts.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "S.K. Kumar 还被指控未经授权从事律师或法律顾问工作，尽管根据《律师职业法》，他被禁止从事此类工作。\n\n新加坡 – 前律师 S.K. Kumar 在 2017 年被取消律师资格后，于 12 月 16 日在法庭上被指控欺诈和刑事信任违约。\n\n66 岁的他在法庭文件中被称为 Udeh Kumar Sethuraju，也被指控未经授权从事律师或法律顾问工作，尽管根据《律师职业法》，他被禁止从事此类工作。\n\n他总共面临 13 项指控，包括 4 项《律师职业法》下的指控、7 项刑事信任违约指控以及 2 项欺诈指控。\n\n警方在一份声明中表示，Kumar 于 2017 年 3 月 22 日被取消律师资格，原因是他在法庭上提交了虚假陈述和其他职业不当行为。\n\nKumar 被指控在 2019 年 11 月至 2023 年 5 月期间挪用近 154,000 新元。这七位他律师事务所 S.K. Kumar Law Practice 的客户将款项交给了他。\n\n他被指控在2023年4月和5月欺骗其律所的两位客户，让他们总共支付了15,000新元给他。\n\n据称，Kumar 在没有有效执业证书的情况下为律所的客户起草法律文件并提供法律咨询。\n\n他的审前会议将于12月18日举行。\n\n对于每项刑事信任违约罪，罪犯最高可被判处七年监禁、罚款或两者并处。\n\n如果因欺诈罪被判有罪，最高可被判处十年监禁并罚款。\n\n根据《律师职业法》，如果因相关罪行被判有罪，最高可被判处六个月监禁、25,000新元罚款或两者并处。",
+      "tags": [
+        "S. K. Kumar",
+        "新加坡"
+      ],
+      "entities": [
+        "S. K. Kumar",
+        "新加坡"
+      ],
+      "detail_points": [
+        "前律师S.K. Kumar因涉嫌欺诈和刑事信任违约被起诉，面临13项指控，包括4项违反《律师职业法》、7项刑事信任违约和2项欺诈。",
+        "Kumar在2017年被取消律师资格，因误导法庭和专业不当行为。",
+        "他被指控在2019年11月至2023年5月期间挪用约15.4万美元，并欺骗两名客户支付总计1.5万美元。",
+        "每项刑事信任违约罪名最高可判七年监禁、罚款或两者兼施，欺诈罪名最高可判十年监禁、罚款。"
+      ],
+      "direct_url": "https://www.straitstimes.com/singapore/courts-crime/ex-lawyer-s-k-kumar-facing-charges-over-allegations-of-cheating-and-criminal-breach-of-trust",
+      "related_sources": [
+        {
+          "source_name": "海峡时报新加坡",
+          "url": "https://www.straitstimes.com/singapore/courts-crime/ex-lawyer-s-k-kumar-facing-charges-over-allegations-of-cheating-and-criminal-breach-of-trust"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "d8c32c5d25249df6"
+      ],
+      "local_image": "images/d8c32c5d25249df6.jpg"
+    },
+    {
+      "id": "e5eba7bd43d3199c",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNR3FKV2pKd1Z6eEE4Q1hiRFhEOTZZSTRwZ19maE4yaFFXbTNmbHRTZmxJbkFySlYwaGExUkliUU8wbFp4Mm8yQl8zUVdBY3RlVnkwSWRlTVJJTTNyUkFvUGR1cXEzQnQwdndLdkRhXy1rQi1UZG96ZGdmNlhEZzFKS2pmZnJYRWtueVBGUjh5U3FUNjNXckZUdW9FTlM0dWVsV2VMa01Tb1VqVlI2LUVtVHU0SjZuM0VQeWs3eW52RzJWcmFsLUJscVk5bmVrOU1SQU5IeA?oc=5",
+      "source_id": "gnews_en_trade",
+      "source_name": "The Business Times",
+      "lang": "en",
+      "raw_title": "Singapore’s Silicon Box teams up with Taiwan’s UMC to advance panel-level packaging solutions",
+      "raw_summary": "",
+      "image_url": "https://www.bing.com/th?id=ONUT.LmZH-tI3AQCITM-_FvX_Kw&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-16T06:00:00+00:00",
+      "fetched_at": "2026-12-16T12:01:30.146171+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "新加坡硅盒与台湾UMC合作",
+      "summary": "新加坡硅盒与台湾UMC合作推进面板级封装解决方案。",
+      "importance": 3,
+      "tags_json": "[\"新加坡硅盒\", \"台湾UMC\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.6,
+      "policy_flag": true,
+      "entities_json": "[\"新加坡硅盒\", \"台湾UMC\", \"封装解决方案\"]",
+      "first_shown_date": null,
+      "body_text": "The partnership comes as the chip industry seeks new packaging methods to meet AI’s growing performance demands\n\n[SINGAPORE] Silicon Box, a Singapore-headquartered semiconductor packaging company, is partnering with the Taiwan-headquartered semiconductor foundry United Microelectronics Corporation (UMC) to advance the commercialisation of panel-level packaging solutions.\n\nTheir partnership comes at a time when the semiconductor industry is turning towards different advanced packaging solutions to meet the increasingly growing performance demands of artificial intelligence infrastructure.\n\nBJ Han, co-founder and CEO of Silicon Box, said: “Our collaboration with UMC marks an important industry milestone, as we jointly introduce a new production scheme leveraging UMC’s advanced silicon capabilities and Silicon Box’s panel-level packaging.”\n\nHe expressed confidence in the partnership’s ability to scale production rapidly and at high yield, from Silicon Box’s state-of-the-art production facility in Singapore.\n\nAs AI and high-performance computing (HPC) workloads grow, demand for advanced packaging that enables high-density integration of compute, high bandwidth memory (HBM) and power management components is outpacing available manufacturing capacity.\n\nThis coming together of Silicon Box and UMC is aimed at solving the constraints in current packaging in the semiconductor supply chain.\n\nAsia Pacific Sustainability Index 2026\n\nSustainability has reached Apac boardrooms but are board members sufficiently equipped? Find out more in our report.\n\nCurrently, square chips are stacked on round wafers measuring 300 mm in diameter. This stacking is the backbone of the industry, with most of the tools and machinery have been designed for working with such wafers.\n\nIn layman’s terms, panel-level packaging is akin to putting the square chips on square panels, a practice that is increasingly being seen as a viable solution to two issues – easing the packaging bottleneck and meeting AI’s growing performance demand needs.\n\nPutting a square chip on a square panel would also enable more chips to be fitted, which could potentially lead to greater efficiency.\n\nTo be clear, panel-level packaging has been around for at least a decade, but most of the equipment is still made for packaging on circular wafers.\n\nSingapore-based Silicon Box, founded in 2021, focuses on advancing panel-level packaging and chiplet integration solutions on a commercial scale.\n\nGC Hung, senior vice-president at UMC, said: “By partnering with Silicon Box, we are extending our wafer-level integration and power delivery expertise to panel-level packaging, with proven and validated results...\n\n“This aligns with UMC’s strategy to collaborate across its ecosystem to help customers, by reducing integration complexity and bringing advanced packaging solutions to market with greater confidence.”\n\nUnder the tie-up, UMC will bring its silicon fab capabilities and its portfolio of power delivery and wafer integration technologies; Silicon Box will iterate its own panel-level packaging solutions.\n\nSilicon Box said it has shipped two billion units that used its panel-level packaging solution since 2023.\n\nBot",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "https://www.businesstimes.com.sg/startups-tech/technology/singapores-silicon-box-teams-taiwans-umc-advance-panel-level-packaging-solutions",
+      "body_zh": "硅片行业寻求新的封装方法以满足人工智能日益增长的性能需求，因此与新加坡硅盒与台湾UMC的合作应运而生。\n\n【新加坡】总部位于新加坡的半导体封装公司硅盒与总部位于台湾的半导体代工厂联华电子（UMC）合作，旨在推进面板级封装解决方案的商业化。\n\n在半导体行业转向采用不同类型的先进封装解决方案以满足人工智能基础设施日益增长的性能需求之际，双方的合作显得尤为重要。\n\n硅盒联合创始人兼首席执行官韩博杰表示：“我们与UMC的合作标志着行业的一个重要里程碑，我们将共同推出一种新的生产方案，利用UMC的先进硅片技术和硅盒的面板级封装技术。”\n\n他表达了对双方合作能够迅速且高效地扩大生产规模的信心，这得益于硅盒在新加坡的先进生产设施。\n\n随着人工智能和高性能计算（HPC）工作负载的增长，对能够实现高密度集成计算、高带宽内存（HBM）和电源管理组件的先进封装的需求正超过现有的制造能力。\n\n硅盒与UMC的合作旨在解决半导体供应链中当前封装所面临的限制问题。\n\n亚太可持续发展指数2026\n\n可持续发展已经进入亚太地区的董事会会议室，但董事会成员是否已经做好了充分的准备？请参阅我们的报告以获取更多信息。\n\n目前，正方形芯片堆叠在直径为300毫米的圆形晶圆上。这种堆叠是行业的支柱，大多数工具和设备都是为处理这种晶圆而设计的。\n\n用通俗的话来说，面板级封装类似于将正方形芯片放置在正方形面板上，这种方法越来越被视为解决两个问题的一种可行方案——缓解封装瓶颈和满足人工智能日益增长的性能需求。\n\n将正方形芯片放置在正方形面板上还可以使更多的芯片得以安装，这可能会带来更高的效率。",
+      "tags": [
+        "新加坡硅盒",
+        "台湾UMC"
+      ],
+      "entities": [
+        "新加坡硅盒",
+        "台湾UMC",
+        "封装解决方案"
+      ],
+      "detail_points": [
+        "新加坡硅盒公司与台湾UMC合作，共同推进面板级封装解决方案的商业化。",
+        "半导体行业转向不同先进封装技术以满足AI性能需求，硅盒公司和UMC合作旨在解决当前封装瓶颈。",
+        "面板级封装将芯片直接放置在面板上，有助于提高集成密度和带宽，满足AI需求。",
+        "当前芯片堆叠在直径300毫米的圆片上，面板级封装是一种新的解决方案，旨在提高效率。"
+      ],
+      "direct_url": "https://www.businesstimes.com.sg/startups-tech/technology/singapores-silicon-box-teams-taiwans-umc-advance-panel-level-packaging-solutions",
+      "related_sources": [
+        {
+          "source_name": "The Business Times",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNR3FKV2pKd1Z6eEE4Q1hiRFhEOTZZSTRwZ19maE4yaFFXbTNmbHRTZmxJbkFySlYwaGExUkliUU8wbFp4Mm8yQl8zUVdBY3RlVnkwSWRlTVJJTTNyUkFvUGR1cXEzQnQwdndLdkRhXy1rQi1UZG96ZGdmNlhEZzFKS2pmZnJYRWtueVBGUjh5U3FUNjNXckZUdW9FTlM0dWVsV2VMa01Tb1VqVlI2LUVtVHU0SjZuM0VQeWs3eW52RzJWcmFsLUJscVk5bmVrOU1SQU5IeA?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "e5eba7bd43d3199c"
+      ],
+      "local_image": "images/e5eba7bd43d3199c.jpg"
     },
     {
       "id": "e2522f313edc921b",
@@ -761,10 +1479,10 @@
       "sentiment_score": 0.4,
       "policy_flag": true,
       "entities_json": "[\"Mary Chia\", \"mm2 Entertainment\", \"Lao Huo Tang\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-16",
       "body_text": "Under the Employment Act, it is an offence if employers fail to pay salaries within seven days after the end of each salary period.\n\nSINGAPORE – The fina ncial struggles of companies here in 2026 – including a number of familiar consumer brands – have come to light through cases of unpaid salaries and missed mandatory Central Provident Fund (CPF) contributions.\n\nAmong those that faced court action over unpaid CPF contributions were beauty and wellness chain Mary Chia, former Cathay Cineplexes operator mm2 Entertainment, and restaurant chains Lao Huo Tang, Kenny Rogers Roasters and Komala’s. Staff at gym chain Anytime Fitness were also owed CPF.\n\nMeanwhile, central kitchen operator Crystal Jade Food Manufacturing was investigated for potential salary offences, and private kindergarten and student care centre operator Little Professors was probed for CPF arrears and unpaid salaries.\n\nWhile such lapses occur every year, legal experts say these incidents are a timely reminder for workers to act at the first sign of payment issues, as waiting makes it harder to recover what is owed.\n\nFor affected workers, the immediate priority is to get back unpaid salaries and CPF contributions, and they have separate avenues to do so.\n\nSalary-related claims include regular and overtime pay, guaranteed bonuses or commissions, and notice pay. Under the Employment Act, it is an offence if employers fail to pay salaries within seven days after the end of each salary period.\n\nSamuel Yuen, managing director of Yuen Law, said affected employees should first approach their employers, and if necessary, make a formal demand in writing.\n\nHe noted that for unresolved salary disputes, employees can file a mediation claim with the Tripartite Alliance for Dispute Management (TADM). If the dispute cannot be resolved at mediation, they can then file a formal claim with the Employment Claims Tribunals to adjudicate the matter.\n\nTo prevent arrears from accumulating, the Ministry of Manpower (MOM) and TADM encourage employees to file their claims early. Individuals can file claims of up to $20,000 with TADM, or up to $30,000 through their union.\n\nMOM also proactively monitors indicators of salary-related risks such as worker feedback, salary claims, late salary payment patterns and levy defaults. It conducts targeted inspections when it identifies possible breaches of employment laws.\n\nOver the past five years, from 2021 to 2025 , more than 90% of employees have fully recovered their salaries each year, MOM, the CPF Board and TADM said in a joint response to queries from The Straits Times.\n\nIn 2025, 92% of employees fully recovered their salaries through mediation at TADM or through adjudication at the Employment Claims Tribunals. Another 5% received partial recovery or financial assistance, while the remaining 3% did not recover their salaries.\n\nSeparately, the latest available full-year MOM data showed that 2.84 salary claims were filed for every 1,000 employees in 2025. This was up from 2.63 claims per 1,000 employees in 2024, and surpassed the pre-pandemic figure of 2.68 in 2019.\n\nMOM, CPF Board and TADM said the uptick in salary and wro ngful dismissal claims can be attribute",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"新加坡工人面临未支付工资和CPF拖欠问题，多个知名品牌被起诉。\", \"雇主未在每个工资周期结束后七天内支付工资是违法行为。\", \"受影响的工人可以通过调解或正式申诉途径追讨欠款。\", \"政府鼓励员工尽早提出申诉以防止欠款累积。\"]",
       "resolved_url": "",
       "body_zh": "根据《雇佣法》，如果雇主未能在每个工资周期结束后七天内支付工资，则构成违法行为。\n\n新加坡 – 2026年，当地一些公司的财务困境浮出水面，其中包括一些熟悉的消费品品牌，这些困境通过未支付工资和未缴纳强制公积金（CPF）贡献的案例得以显现。\n\n因未缴纳强制公积金贡献而面临法庭行动的企业包括美容和保健连锁店玛丽池亚、前 Cathay 电影院运营商 mm2 娱乐公司，以及连锁餐厅老火堂、肯尼罗杰斯烤肉店和科马拉。健身房连锁 Anytime Fitness 的员工也未收到强制公积金贡献。\n\n与此同时，中央厨房运营商 Crystal Jade Food Manufacturing 因可能的工资违法行为受到调查，私人幼儿园和学生护理中心运营商 Little Professors 因强制公积金欠款和未支付工资而受到调查。\n\n虽然此类疏忽每年都会发生，但法律专家表示，这些事件提醒工人在出现支付问题的最初迹象时采取行动，因为等待会使得追回应得款项变得更加困难。\n\n对于受影响的工人来说，当务之急是追回未支付的工资和强制公积金贡献，他们可以通过不同的途径来实现这一点。\n\n工资相关的索赔包括正常工资、加班费、保证的奖金或佣金以及通知工资。根据《雇佣法》，如果雇主未能在每个工资期结束后七天内支付工资，将构成犯罪。\n\nYuen Law 的董事总经理 Samuel Yuen 表示，受影响的员工应首先向雇主提出，必要时应书面提出正式要求。\n\n他指出，对于未解决的工资纠纷，员工可以向三方争议管理联盟（TADM）提交调解申请。如果调解无法解决纠纷，他们可以向雇佣索赔法庭提交正式申请，以裁定此事。\n\n为了防止拖欠工资累积，人力部（MOM）和 TADM 鼓励员工尽早提交索赔。个人可以向 TADM 提交最高 20,000 新元的索赔，或通过工会提交最高 30,000 新元的索赔。\n\n人力部还主动监控与工资相关的风险指标，如工人反馈、工资索赔、延迟支付工资模式和征费违约情况。在发现可能违反雇佣法的行为时，会进行有针对性的检查。\n\n人力部、中央公积金局和 TADM 在答复《海峡时报》查询时表示，过去五年（2021 年至 2025 年），每年超过 90% 的员工已全额收回其工资。",
       "tags": [
@@ -796,396 +1514,60 @@
       "local_image": "images/e2522f313edc921b.jpg"
     },
     {
-      "id": "bac72191dbae6fd3",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZUhWS01ONEdYZm0tRFU3M1RiTGkwNzlZTW90b29oS0FqTGd0VlI5Vng5MFRjV3hlWFpiYXBLOUZFZUltV0t2cE9CUjBRUHAxTTRKZFlPT1JDSEpGZVJEaldPNHczclpnRVdibVVpMGVNckRmNERyc1NoUlc1YUxybXpSSWlNdzdIUVpJWHY2RWZvY05ySG5Z?oc=5",
-      "source_id": "gnews_en_credit",
-      "source_name": "FXStreet",
+      "id": "5361b5c7b3ba63cc",
+      "url": "https://www.straitstimes.com/singapore/politics/spores-religious-guidance-on-modern-challenges-can-be-a-contribution-to-islamic-world-says-zaqy",
+      "source_id": "st_sg",
+      "source_name": "海峡时报新加坡",
       "lang": "en",
-      "raw_title": "Singapore Dollar: May weaken against US Dollar – UOB",
-      "raw_summary": "",
-      "image_url": "https://www.bing.com/th?id=ONUT.yxtu5ZImNG7yENoSSHYr5g&pid=News&w=800&h=450&c=14",
-      "published_at": "2026-12-15T19:57:00+00:00",
-      "fetched_at": "2026-12-16T00:08:41.308392+00:00",
-      "category_hint": "economy",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "新加坡元可能弱于美元",
-      "summary": "星展银行预测新加坡元可能在5月对美元走弱。",
-      "importance": 3,
-      "tags_json": "[\"新加坡元\", \"美元\"]",
-      "shock_level": "medium",
-      "sentiment": "neutral",
-      "sentiment_score": 0.4,
-      "policy_flag": true,
-      "entities_json": "[\"新加坡元\", \"美元\", \"星展银行\"]",
-      "first_shown_date": "2026-12-16",
-      "body_text": "United Overseas Bank (UOB) strategists Quek Ser Leang and Lee Sue Ann note that the Singapore Dollar (SGD) could weaken further against the US Dollar (USD) after USD/SGD broke above its previous ...",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "https://www.fxstreet.com/news//singapore-dollar-may-weaken-against-us-dollar-uob-202612151957",
-      "body_zh": "星展银行（UOB）策略师Quek Ser Leang和Lee Sue Ann指出，在USD/SGD突破其先前...之后，新加坡元（SGD）可能进一步弱于美元（USD）。",
-      "tags": [
-        "新加坡元",
-        "美元"
-      ],
-      "entities": [
-        "新加坡元",
-        "美元",
-        "星展银行"
-      ],
-      "detail_points": [
-        "新加坡元可能弱于美元，UOB策略师认为SGD/USD突破前一水平后可能进一步走弱。",
-        "具体原因和后续走势需进一步观察市场动态。",
-        "新加坡金融管理局将密切关注汇率变动。",
-        "市场参与者需关注后续经济数据和政策动向。"
-      ],
-      "direct_url": "https://www.fxstreet.com/news//singapore-dollar-may-weaken-against-us-dollar-uob-202612151957",
-      "related_sources": [
-        {
-          "source_name": "FXStreet",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZUhWS01ONEdYZm0tRFU3M1RiTGkwNzlZTW90b29oS0FqTGd0VlI5Vng5MFRjV3hlWFpiYXBLOUZFZUltV0t2cE9CUjBRUHAxTTRKZFlPT1JDSEpGZVJEaldPNHczclpnRVdibVVpMGVNckRmNERyc1NoUlc1YUxybXpSSWlNdzdIUVpJWHY2RWZvY05ySG5Z?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "bac72191dbae6fd3"
-      ],
-      "local_image": "images/bac72191dbae6fd3.jpg"
-    },
-    {
-      "id": "b8eb429fefcf3c35",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOM3lLcWJkcjQ1aWotMzFfMGhwVzlxVmVtbFAweDNEblBjbjJMWTRYRmZPa0VRb1k3cHlfNkVvbUtabXFqLWF5b1YzSHE2RURyQnJxbEZOZjQybmF4TFk2eWhUOTd1Uk9DaHhfU1ZaQmtuaTFTOTd0TmFHeFlFdzh3bWNPZlFuaTdpbUZRdzRNV0EzWDNuOXpNdmZ6OTB5VE80VHowQWQzMUxTNGYyZkVkQWc5Rk1ZdDRlZlRjXw?oc=5",
-      "source_id": "gnews_en_credit",
-      "source_name": "WealthBriefingAsia",
-      "lang": "en",
-      "raw_title": "Singapore's DBS Hopes Move To Buy Chunk Of Indonesia Bank Wins Clearance",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-15T19:51:39+00:00",
-      "fetched_at": "2026-12-16T00:08:41.308392+00:00",
-      "category_hint": "economy",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "星展银行收购印尼银行获批准",
-      "summary": "星展银行收购印尼某银行的部分股权获得批准。",
-      "importance": 3,
-      "tags_json": "[\"星展银行\", \"印尼银行\"]",
-      "shock_level": "medium",
-      "sentiment": "positive",
-      "sentiment_score": 0.6,
-      "policy_flag": true,
-      "entities_json": "[\"星展银行\", \"印尼银行\"]",
-      "first_shown_date": "2026-12-16",
-      "body_text": "",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "星展银行",
-        "印尼银行"
-      ],
-      "entities": [
-        "星展银行",
-        "印尼银行"
-      ],
-      "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOM3lLcWJkcjQ1aWotMzFfMGhwVzlxVmVtbFAweDNEblBjbjJMWTRYRmZPa0VRb1k3cHlfNkVvbUtabXFqLWF5b1YzSHE2RURyQnJxbEZOZjQybmF4TFk2eWhUOTd1Uk9DaHhfU1ZaQmtuaTFTOTd0TmFHeFlFdzh3bWNPZlFuaTdpbUZRdzRNV0EzWDNuOXpNdmZ6OTB5VE80VHowQWQzMUxTNGYyZkVkQWc5Rk1ZdDRlZlRjXw?oc=5",
-      "related_sources": [
-        {
-          "source_name": "WealthBriefingAsia",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOM3lLcWJkcjQ1aWotMzFfMGhwVzlxVmVtbFAweDNEblBjbjJMWTRYRmZPa0VRb1k3cHlfNkVvbUtabXFqLWF5b1YzSHE2RURyQnJxbEZOZjQybmF4TFk2eWhUOTd1Uk9DaHhfU1ZaQmtuaTFTOTd0TmFHeFlFdzh3bWNPZlFuaTdpbUZRdzRNV0EzWDNuOXpNdmZ6OTB5VE80VHowQWQzMUxTNGYyZkVkQWc5Rk1ZdDRlZlRjXw?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "b8eb429fefcf3c35"
-      ],
-      "local_image": ""
-    },
-    {
-      "id": "290a7a290c332b08",
-      "url": "https://www.businesstimes.com.sg/singapore/smes/singapore-startup-concreteai-seeks-cut-concrete-testing-time-and-save-costs",
-      "source_id": "bt_sg",
-      "source_name": "商业时报 BT Singapore",
-      "lang": "en",
-      "raw_title": "Singapore startup ConcreteAI seeks to cut concrete testing time and save costs",
-      "raw_summary": "It wants to make testing more sustainable, with its tech deployed in projects such as Changi’s Terminal 5",
-      "image_url": "https://cassette.sphdigital.com.sg/image/businesstimes/8bc191297b4bf0097b5343dc888a868efea9ffb4e6093b596195931d8f6e3688?t=og&f=webp&w=240",
-      "published_at": "2026-12-16T04:11:45+00:00",
-      "fetched_at": "2026-12-16T04:43:21.988718+00:00",
-      "category_hint": "economy",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "新加坡初创公司ConcreteAI缩短混凝土测试时间",
-      "summary": "新加坡建筑科技初创公司ConcreteAI开发技术，计划将混凝土测试时间缩短30%，以提高可持续性并应用于如樟宜机场第五航站楼的项目。",
-      "importance": 3,
-      "tags_json": "[\"ConcreteAI\"]",
-      "shock_level": "low",
-      "sentiment": "positive",
-      "sentiment_score": 0.5,
-      "policy_flag": false,
-      "entities_json": "[\"ConcreteAI\"]",
-      "first_shown_date": null,
-      "body_text": "It wants to make testing more sustainable, with its tech deployed in projects such as Changi’s Terminal 5\n\n[SINGAPORE] For decades, companies in Singapore’s construction industry that need to test and monitor the strength of concrete have typically gone through a very manual process of taking samples from sites and sending them to laboratories.\n\nFor projects that have tight deadlines, waiting for these results to come in adds precious time to the already constrained building process.\n\nSingapore-based construction technology startup ConcreteAI is looking to shorten the duration of testing cycles by as much as 30 per cent, using embedded sensors and real-time data to give contractors a closer look at how concrete behaves as it cures.\n\n“For example, in a building project, we save (customers) about four days per floor. If they are building a 10-storey building, they are looking at about one-month time of savings,” said ConcreteAI’s CEO and co-founder Chang Qingyang in an interview with The Business Times .\n\nTypically, concrete cubes are tested at 28 days to confirm design strength for quality control. ConcreteAI’s technology instead gives contractors real-time visibility into in-situ strength based on temperature, hydration and curing history, allowing them to assess concrete strength before the conventional 28-day testing period.\n\nBeyond time savings, the technology can also help contractors reduce costs, said Chang. To accelerate concrete strength development, contractors may opt for higher-grade concrete, which achieves greater early strength but comes at a higher price.\n\nAsia Pacific Sustainability Index 2026\n\nSustainability has reached Apac boardrooms but are board members sufficiently equipped? Find out more in our report.\n\nBy shortening the time needed to test concrete strength, ConcreteAI’s technology can reduce costs by up to 10 times compared to using higher-grade concrete, she said.\n\nOne of its offerings is a dual-system approach that combines in-situ monitoring with a matched curing system.\n\nWhile conventional concrete cube tests are conducted under controlled laboratory conditions, this system replicates the conditions of the actual concrete structure when curing test samples.\n\nThis allows contractors to compare the samples’ strength development with that of concrete poured onsite, providing a more representative assessment of its performance.\n\n“When contractors have a dual system to compare the results, they have better confidence,” Chang said.\n\nConcreteAI also provides thermal crack simulation and compliance reporting for construction projects.\n\nEven as it pushes ahead with its technology systems, ConcreteAI is also looking to support the construction industry’s shift towards lower-carbon materials.\n\nAccording to the World Economic Forum, concrete production is a significant source of carbon emissions, and low-carbon alternatives can help reduce the embodied carbon of construction projects.\n\nHowever, Chang said there are some misconceptions that low-carbon concrete takes longer to gain strength, potentially delaying construction schedules.\n\n“In the industry, there’s a myth that if (contractors) use low-carbon concrete, they will ha",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "它希望通过部署技术来使其测试更加可持续，例如在樟宜机场第五航站楼的项目中使用其技术\n\n[新加坡] 在新加坡建筑行业，需要测试和监控混凝土强度的公司通常会通过一个非常手动的过程从现场取样并送往实验室进行测试。\n\n对于有严格时间限制的项目，等待这些结果会增加本已受限的建筑过程中的宝贵时间。\n\n新加坡建筑科技初创公司ConcreteAI希望通过嵌入式传感器和实时数据，将测试周期缩短多达30%，从而让承包商更接近地了解混凝土在固化过程中的表现。\n\n例如，在一个建筑项目中，我们为（客户）每层楼节省大约四天的时间。如果他们正在建造一个十层楼的建筑，他们可以节省大约一个月的时间，”ConcreteAI的首席执行官兼联合创始人张青阳在接受《商业时报》采访时说。\n\n通常情况下，混凝土立方体会在28天后进行测试以确认设计强度用于质量控制。而ConcreteAI的技术则根据温度、水化和固化历史，为承包商提供实时的现场强度可见性，使他们可以在传统的28天测试周期之前评估混凝土强度。\n\n除了节省时间，这项技术还可以帮助承包商降低成本， Chang 表示。为了加速混凝土强度的发展，承包商可能会选择更高标号的混凝土，这种混凝土早期强度更高，但价格也更高。”\n\n亚太可持续发展指数 2026\n\n可持续发展已经进入亚太地区的董事会，但董事会成员是否已经做好了充分准备？请参阅我们的报告以获取更多信息。\n\n通过缩短测试混凝土强度所需的时间，ConcreteAI 的技术可以将成本最多降低 10 倍，相比使用更高标号的混凝土，她说道。\n\n其提供的服务之一是一种结合现场监测与匹配养护系统的双重系统方法。\n\n而传统的混凝土立方体测试是在受控实验室条件下进行的，这种系统则是在养护试样时模拟实际混凝土结构的条件。",
-      "tags": [
-        "ConcreteAI"
-      ],
-      "entities": [
-        "ConcreteAI"
-      ],
-      "detail_points": [
-        "ConcreteAI利用嵌入式传感器缩短混凝土测试时间，减少约30%，节省约4天/层的施工时间。",
-        "技术可实时监测混凝土强度，避免传统28天测试周期，降低成本约10倍。",
-        "技术应用于新加坡樟宜机场第五航站楼项目。"
-      ],
-      "direct_url": "https://www.businesstimes.com.sg/singapore/smes/singapore-startup-concreteai-seeks-cut-concrete-testing-time-and-save-costs",
-      "related_sources": [
-        {
-          "source_name": "商业时报 BT Singapore",
-          "url": "https://www.businesstimes.com.sg/singapore/smes/singapore-startup-concreteai-seeks-cut-concrete-testing-time-and-save-costs"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "290a7a290c332b08"
-      ],
-      "local_image": "images/290a7a290c332b08.webp"
-    },
-    {
-      "id": "fc8b3408b7c5edaf",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNN1drbU5yQzB2eWFMcVI4QUpNNTBOVldrUi12cTNBUEdmbkZ0TVZOTFF4eXdSUzgtSzllWFF2WUpBWjE3RzNLc0NZeWcyVmt1LUhTZk1hMTgxalltV1d6VV84NjludkFUR1IySU5Fek11RGh3N3dHcFVLbi1WMk94Wm82dTdjOVI3cG51dEFmV001dThPQzcwcFBMUEtJU3pDUnZacXNHOU0yWjMxbVVncWxZQkdxaXBUc2ZUWHAwUl8?oc=5",
-      "source_id": "gnews_en_policy",
-      "source_name": "The Business Times",
-      "lang": "en",
-      "raw_title": "Stocks to watch: SIA, SGX, Venture Corp, Addvalue Technologies, Manulife US Reit",
-      "raw_summary": "",
-      "image_url": "https://www.bing.com/th?id=ONUT.hMcWq9frVEYxjGvmqbMIow&pid=News&w=800&h=450&c=14",
-      "published_at": "2026-12-16T00:35:00+00:00",
-      "fetched_at": "2026-12-16T04:43:21.988718+00:00",
+      "raw_title": "Singapore’s religious guidance on modern challenges can be a contribution to Islamic world, says Zaqy",
+      "raw_summary": "Zaqy hopes to bring greater awareness to the different routes religious studies students can take.",
+      "image_url": "https://cassette.sphdigital.com.sg/image/straitstimes/82954c76c616370fda6375749accd93e968b2ec0ef8cba315f482636a0966009?t=og",
+      "published_at": "2026-12-16T09:00:00+00:00",
+      "fetched_at": "2026-12-16T12:01:30.146171+00:00",
       "category_hint": "politics",
       "processed": 1,
       "processed_mode": "llm",
       "is_relevant": 1,
-      "category": "economy",
-      "title": "关注的股票：SIA、SGX、Venture Corp、Addvalue Technologies、Manulife US Reit",
-      "summary": "新加坡航空、新加坡交易所、新加坡企业发展局、Addvalue Technologies和Manulife US Reit等股票值得关注。",
+      "category": "culture",
+      "title": "新加坡在宗教指导方面可为伊斯兰世界作出贡献",
+      "summary": "新加坡宗教事务部长Zaqy Mohamad认为，新加坡在全球化和紧凑的城市环境中，可以为伊斯兰世界提供宗教指导方面的思想领导力。",
       "importance": 3,
-      "tags_json": "[\"SIA\", \"SGX\"]",
-      "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.6,
-      "policy_flag": false,
-      "entities_json": "[\"SIA\", \"SGX\", \"Venture Corp\"]",
-      "first_shown_date": null,
-      "body_text": "[SINGAPORE] The following companies saw new developments that may affect trading of their securities on Wednesday (Dec 16):\n\nSingapore Airlines (SIA) : The national carrier on Tuesday reported a year-on-year increase of 0.5 per cent in passenger traffic for November amid a 2.9 per cent rise in passenger capacity. It said SIA and low-cost carrier Scoot carried a total of 3.6 million passengers in November, a 2 per cent increase from a year earlier. But its passenger load factor decreased – the percentage of available seating capacity occupied by passengers. SIA shares closed 2 per cent or S$0.14 lower at S$6.83 on Tuesday, before the news.\n\nSingapore Exchange (SGX) : The bourse operator’s unit, Baltic Exchange, has won a court judgment against commodities trader Mercuria Energy Trading. The trader had claimed the subsidiary failed to meet statutory and contractual obligations in producing a key benchmark for the cost of shipping oil from the Middle East. The judgment is not expected to have a material impact on SGX’s financial performance for FY2027. SGX said that its unit would defend its position if Mercuria Energy Trading were to appeal the ruling. Shares of SGX ended 2.2 per cent or S$0.44 lower at S$19.92 before the news on Tuesday.\n\nVenture Corp : The technology solutions provider told the bourse on Tuesday that BlackRock was no longer a substantial shareholder as of Dec 11. BlackRock’s deemed interest has fallen from 5.1 per cent to 4.8 per cent. The counter finished 1.1 per cent or S$0.15 lower at S$13.45 on Tuesday, prior to the filing.\n\nAddvalue Technologies : The communications technology company announced on Tuesday that it secured US$5.5 million in new orders, including a new customer in space connectivity. Addvalue said these were secured from five clients for the acquisition of Inter-Satellite Data Relay System terminals. Following this, the group‘s order book now totals US$21.6 million. Addvalue shares ended 1.1 per cent or S$0.001 higher at S$0.093 on Tuesday, before the news.\n\nManulife US Reit : The real estate investment trust’s (Reit) manager said on Tuesday that all three key resolutions were passed by its unitholders at its extraordinary general meeting that same day. These comprise a renewal of its disposition mandate, a renewal of its acquisition mandate and a proposed trust deed amendment. It requested a lifting of its trading halt on Wednesday morning pre-opening. Its units last closed on Monday at US$0.034.\n\n‘South-east Asia plus one’ becomes new norm as disruption redraws supply chains\n\nNext-gen Asean leaders bet on ecosystems, tech and agility to scale across the region\n\nMalaysia, Singapore can win bigger deals together: Economy Minister Akmal\n\n20 years and counting: How Singapore’s Quantedge bucks industry norms to build an US$8.2 billion hedge fund",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "https://www.businesstimes.com.sg/companies-markets/stocks-watch-sia-sgx-venture-corp-addvalue-technologies-manulife-us-reit",
-      "body_zh": "[新加坡] 以下公司在12月16日（星期三）出现了一些新动态，可能会影响其证券的交易：\n\n新加坡航空公司（SIA）：该国航空公司周二报告称，尽管乘客容量增加了2.9%，但11月份的乘客流量同比上升了0.5%。SIA和低成本航空公司Scoot在11月总共运送了360万名乘客，比去年同期增加了2%。但其载客率有所下降，即乘客占可用座位容量的百分比有所减少。SIA的股价在周二收盘时下跌了2%，即0.14新元，至6.83新元，消息公布前已经下跌。\n\n新加坡交易所（SGX）：交易所运营商的子公司波罗的海交易所赢得了与大宗商品交易商Mercuria Energy Trading的法庭判决。Mercuria Energy Trading曾声称子公司未能履行法定和合同义务，未能生产出中东原油运输成本的关键基准。该判决预计不会对SGX 2027财年的财务表现产生重大影响。SGX表示，如果Mercuria Energy Trading对判决提出上诉，其子公司将捍卫自己的立场。SGX的股价在周二收盘时下跌了2.2%，即0.44新元，至19.92新元，消息公布前已经下跌。\n\nVenture Corp：这家技术解决方案提供商周二通知交易所，截至12月11日，BlackRock不再是其主要股东。BlackRock的持股比例从5.1%下降至4.8%。该股票在周二收盘时下跌了1.1%，即0.15新元，至13.45新元，消息公布前已经下跌。\n\nAddvalue Technologies：这家通信技术公司周二宣布，它获得了550万美元的新订单，其中包括一个新的太空连接客户。Addvalue表示，这些订单来自五家客户，用于购买卫星间数据中继系统终端。这使得该集团的订单总额达到2160万美元。Addvalue的股价在周二收盘时上涨了1.1%，即0.001新元，至0.093新元，消息公布前已经上涨。\n\nManulife US Reit：该房地产投资信托（Reit）的管理人周二表示，其在当天召开的特别股东大会上通过了三项关键决议，包括延长其处置权、延长其收购权以及一项信托契约修正案。它请求在周三开盘前解除其交易暂停。其单位在周一收盘时最后报0.034美元。\n\n‘东南亚加一’成为新常态，随着供应链被颠覆重绘\n\n新一代东盟领导人押注生态系统、技术和灵活性以在整个地区扩展\n\n马来西亚和新加坡可以一起赢得更大的交易：经济部长阿克马\n\n20年计：新加坡的Quantedge如何打破行业常规建立82亿美元的对冲基金",
-      "tags": [
-        "SIA",
-        "SGX"
-      ],
-      "entities": [
-        "SIA",
-        "SGX",
-        "Venture Corp"
-      ],
-      "detail_points": [
-        "新加坡航空(SIA)11月客流量同比增长0.5%，载客量增加2%，但载客率下降。",
-        "SIA股价周二收盘下跌2%至6.83新元。",
-        "SGX子公司Baltic Exchange赢得与Mercuria Energy Trading的法律诉讼，预计不会对SGX财务业绩产生重大影响。",
-        "SGX股价周二收盘下跌2.2%至19.92新元。"
-      ],
-      "direct_url": "https://www.businesstimes.com.sg/companies-markets/stocks-watch-sia-sgx-venture-corp-addvalue-technologies-manulife-us-reit",
-      "related_sources": [
-        {
-          "source_name": "The Business Times",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNN1drbU5yQzB2eWFMcVI4QUpNNTBOVldrUi12cTNBUEdmbkZ0TVZOTFF4eXdSUzgtSzllWFF2WUpBWjE3RzNLc0NZeWcyVmt1LUhTZk1hMTgxalltV1d6VV84NjludkFUR1IySU5Fek11RGh3N3dHcFVLbi1WMk94Wm82dTdjOVI3cG51dEFmV001dThPQzcwcFBMUEtJU3pDUnZacXNHOU0yWjMxbVVncWxZQkdxaXBUc2ZUWHAwUl8?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "fc8b3408b7c5edaf"
-      ],
-      "local_image": "images/fc8b3408b7c5edaf.jpg"
-    },
-    {
-      "id": "8f5d17391bafd74d",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE01NF9HQjRzUnU3V19wQVNhZF9VeENKVDg3TjhhWExoLVM3Z0FYaVJ0UXN0dVE5UTZNV0dOc1RmSnliTFFWRTRMbVMydUR0MEpLRUlFZkdXYmcyYjd2TElleg?oc=5",
-      "source_id": "gnews_zh_finance",
-      "source_name": "Longbridge",
-      "lang": "zh",
-      "raw_title": "手握 3 万新元准备投资，听起来令人兴奋。但关键在于：挑选优质公司只是成功的一半。更大的问题在于，这些公司的股票在当前价格下是否值得买入。 我不会简单地将资金分散到四只热门股上。我会专注于三家企业，每家在投资组合中承担不同的角色。 1. 星…",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-15T23:47:54+00:00",
-      "fetched_at": "2026-12-16T04:43:21.988718+00:00",
-      "category_hint": "mixed",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "投资建议：挑选优质公司并关注当前价格",
-      "summary": "投资者在投资时应挑选优质公司，但更重要的是评估这些公司在当前价格下的投资价值。",
-      "importance": 3,
-      "tags_json": "[\"星展银行\", \"华侨银行\"]",
-      "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.5,
-      "policy_flag": false,
-      "entities_json": "[\"星展银行\", \"华侨银行\", \"大华银行\"]",
-      "first_shown_date": null,
-      "body_text": "",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "星展银行",
-        "华侨银行"
-      ],
-      "entities": [
-        "星展银行",
-        "华侨银行",
-        "大华银行"
-      ],
-      "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE01NF9HQjRzUnU3V19wQVNhZF9VeENKVDg3TjhhWExoLVM3Z0FYaVJ0UXN0dVE5UTZNV0dOc1RmSnliTFFWRTRMbVMydUR0MEpLRUlFZkdXYmcyYjd2TElleg?oc=5",
-      "related_sources": [
-        {
-          "source_name": "Longbridge",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE01NF9HQjRzUnU3V19wQVNhZF9VeENKVDg3TjhhWExoLVM3Z0FYaVJ0UXN0dVE5UTZNV0dOc1RmSnliTFFWRTRMbVMydUR0MEpLRUlFZkdXYmcyYjd2TElleg?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "8f5d17391bafd74d"
-      ],
-      "local_image": ""
-    },
-    {
-      "id": "b723b399568e6c85",
-      "url": "https://www.straitstimes.com/business/companies-markets/how-spore-furniture-brand-castlery-navigates-tariffs-to-expand-in-us-its-largest-market",
-      "source_id": "st_biz",
-      "source_name": "海峡时报商业",
-      "lang": "en",
-      "raw_title": "Bold moves help Castlery stay profitable amid US trade tariffs",
-      "raw_summary": "The Singapore furniture brand taps dual supply chains as it expands overseas, including in America.",
-      "image_url": "https://cassette.sphdigital.com.sg/image/straitstimes/5253c9cef3a646699323c92fd3b15144ce684ab04096d6fc29df3aa151ad7a24?t=og",
-      "published_at": "2026-12-15T22:00:00+00:00",
-      "fetched_at": "2026-12-16T00:08:41.308392+00:00",
-      "category_hint": "economy",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "Castlery应对美国贸易关税策略",
-      "summary": "Castlery创始人Declan Ee表示，公司通过平衡利润和产品价格来应对美国贸易关税，同时强调了自主设计和制造的重要性。",
-      "importance": 3,
-      "tags_json": "[\"Castlery\", \"Declan Ee\"]",
-      "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.3,
-      "policy_flag": false,
-      "entities_json": "[\"Castlery\", \"Declan Ee\", \"美国贸易关税\"]",
-      "first_shown_date": "2026-12-16",
-      "body_text": "Castlery co-founder Declan Ee said it has been a balancing act between protecting profit margins and slight price increases for some products.\n\nSINGAPORE – Navigating the effects of the US trade tariffs has led Castlery co-founder Declan Ee to make some pretty big decisions to keep the company profitable.\n\n“Margins have been affected,” said Ee, who started the local furniture brand in 2013 as an online store with three other friends.\n\nBesides Singapore, Castlery retails in four other countries, including the United States.\n\nIt designs its own furniture, and having its own manufacturing suppliers removes middleman mark-ups and gives it control over materials and production.\n\nDespite US President Donald Trump’s return to the White House in 2025, bringing fresh tariffs and heightened risks for businesses importing furniture into the country, Castlery went ahead with its expansion plans, opening its first US showroom in New York in May 2026 . It has been retailing online in the US since 2019.\n\nFurniture imported from China into the US faces tariff rates of between 20% and 37.5%, prompting Ee to have dual supply chains to reduce its tariff exposure. One serves the US market, which makes up 65% of sales, and the other serves the rest of the world.\n\nChina used to manufacture 60% to 70% of Castlery’s goods, but this is down to 20%. The rest is produced in Asian countries such as Vietnam, Thailand and India.\n\nHaving two supply chains has affected the cost of goods as it is not as efficient as doing everything in one place, said Ee .\n\nOverall freight surcharges have also increased due to the volatile oil prices linked to the US-Iran conflict around the Strait of Hormuz. This has driven up fuel surcharges by shipping carriers and last-mile delivery providers.\n\nProfit margins have dropped consecutively in the past two years and are in the single digits, though Ee said it is generally in line with the industry, where a couple of percentage points are lost on gross margin from the product, and another 1% to 2% on logistics.\n\n“Then it swings, depending on the seasonality and things you can’t control, like the sudden spike in fuel surcharge or returns from customers because of whatever reason.”\n\nAll this has led to a balancing act between protecting profit margins and “slight” price increases for some products, as Ee noted that price increases will affect the volume of sales.\n\n“It’s about understanding which products have better pricing power. You can’t do a 5% increase for everything,” he said. “Certain things you even cut because they are not doing well.”\n\nHowever, having its own supply chain and operations has helped Castlery weather the storm. It has 20 to 25 factories and suppliers worldwide.\n\nIn February 2025, Castlery extended its partnership with shipping and integrated logistics giant Maersk with a 10-year ocean and integrated logistics service agreement.\n\nWith the contract and volume Castlery has, it gets preferential rates for the shipping containers sent to its 12 warehouses globally – two in Asia, six in the US, and four in Australia.\n\nDespite the overheads involved, Castlery is growing its physical footprint in contrast to its early days as an",
-      "summary_basis": "fulltext",
-      "detail_zh": "[\"Castlery调整供应链以应对美国关税，减少从中国进口的比例，转向越南、泰国和印度等亚洲国家生产，以降低关税影响。\", \"公司面临利润空间下降，整体成本增加，尤其是由于运费上涨和燃油附加费增加。\", \"Castlery计划继续在美国市场扩张，尽管面临关税风险，已在纽约开设了首个美国展厅。\", \"公司通过双重供应链策略来减少关税暴露，但这也增加了成本。\"]",
-      "resolved_url": "",
-      "body_zh": "Castlery 共同创始人 Declan Ee 表示，他们一直在平衡保护利润空间和对某些产品进行小幅提价之间的关系。\n\n新加坡——Castlery 共同创始人 Declan Ee 在应对美国贸易关税的影响时，做出了不少重大决定，以确保公司保持盈利。\n\n‘利润空间受到了影响，’Ee 说道，他于2013年与三位朋友一起创立了这家本地家具品牌，最初是一个在线商店。\n\n除了新加坡，Castlery 还在包括美国在内的四个其他国家销售产品。\n\n该公司自行设计家具，拥有自己的制造供应商，这消除了中间商加价，并使公司能够控制材料和生产。\n\n尽管美国总统唐纳德·特朗普在2025年重返白宫，带来了新的关税和对进口家具业务的更高风险，但 Castlery 仍按计划推进扩张计划，在2026年5月在美国纽约开设了第一家展厅。自2019年起，该公司就开始在美国进行在线销售。\n\n从中国进口到美国的家具面临20%至37.5%的关税税率，促使伊决定建立双重供应链以减少关税风险。其中一个供应链服务于占销售65%的美国市场，另一个则服务于其他市场。\n\n过去，中国曾生产Castlery产品的大约60%至70%，但现在这一比例已降至20%，其余产品则在越南、泰国和印度等亚洲国家生产。\n\n拥有双重供应链影响了商品的成本，因为这不像在一个地方完成所有生产那样高效，伊表示。\n\n由于与美国-伊朗冲突相关的霍尔木兹海峡石油价格波动，整体运费附加费也有所增加。这导致了承运商和最后一英里交付服务提供商的燃油附加费上涨。\n\n过去两年的利润 margin 一直在下降，目前处于个位数水平，尽管伊表示这与行业状况相符，行业通常会在产品毛利润上损失几个百分点，并在物流上再损失1%至2%。\n\n‘然后会有所波动，这取决于季节性因素和其他无法控制的因素，比如突然上涨的燃油附加费或因各种原因来自客户的退货。’",
-      "tags": [
-        "Castlery",
-        "Declan Ee"
-      ],
-      "entities": [
-        "Castlery",
-        "Declan Ee",
-        "美国贸易关税"
-      ],
-      "detail_points": [
-        "Castlery调整供应链以应对美国关税，减少从中国进口的比例，转向越南、泰国和印度等亚洲国家生产，以降低关税影响。",
-        "公司面临利润空间下降，整体成本增加，尤其是由于运费上涨和燃油附加费增加。",
-        "Castlery计划继续在美国市场扩张，尽管面临关税风险，已在纽约开设了首个美国展厅。",
-        "公司通过双重供应链策略来减少关税暴露，但这也增加了成本。"
-      ],
-      "direct_url": "https://www.straitstimes.com/business/companies-markets/how-spore-furniture-brand-castlery-navigates-tariffs-to-expand-in-us-its-largest-market",
-      "related_sources": [
-        {
-          "source_name": "海峡时报商业",
-          "url": "https://www.straitstimes.com/business/companies-markets/how-spore-furniture-brand-castlery-navigates-tariffs-to-expand-in-us-its-largest-market"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "b723b399568e6c85"
-      ],
-      "local_image": "images/b723b399568e6c85.jpg"
-    },
-    {
-      "id": "98be113dc21d5076",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNT0lrd0xBMXhDQWZPX2g2WXR0U1RaM0xybVdQRWplaDBERHJLNUNyb0ZLemM4aHQxTE1wQlozUDBfS0RSTHE5TVJYazF0M3VRTEhWcnZvUldPbzI4WEZrSVEzY1laazVWX0xrcUJSaWgyYUVGV2xNSTV1Tk50dFVXNjdnNWcyS2NnamstaGVMaUIxTUFz?oc=5",
-      "source_id": "gnews_en_credit",
-      "source_name": "Insurance Asia",
-      "lang": "en",
-      "raw_title": "Tokio Marine Insurance Singapore poised for growth: S&P",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-15T22:00:00+00:00",
-      "fetched_at": "2026-12-16T00:08:41.308392+00:00",
-      "category_hint": "economy",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "Tokio Marine保险新加坡业务前景乐观",
-      "summary": "S&P对Tokio Marine Insurance Singapore的前景表示乐观。",
-      "importance": 3,
-      "tags_json": "[\"Tokio Marine Insurance Singapore\", \"S&P\"]",
+      "tags_json": "[\"新加坡\"]",
       "shock_level": "low",
       "sentiment": "positive",
-      "sentiment_score": 0.3,
-      "policy_flag": false,
-      "entities_json": "[\"Tokio Marine Insurance Singapore\", \"S&P\"]",
-      "first_shown_date": "2026-12-16",
-      "body_text": "",
-      "summary_basis": "snippet",
+      "sentiment_score": 0.6,
+      "policy_flag": true,
+      "entities_json": "[\"新加坡\"]",
+      "first_shown_date": null,
+      "body_text": "Acting Minister-in-charge of Muslim Affairs Zaqy Mohamad sees potential to help the religious affairs sector grow.\n\nSINGAPORE – As a globally connected hub and a compact city-state, Singapore will face many challenges sooner than other countries.\n\nThis allows the Republic to give back to the wider Islamic world through its thought leadership, such as in religious guidance (fatwas), said Acting Minister-in-charge of Muslim Affairs Zaqy Mohamad.\n\nFor instance, Singapore is the first country in the world to have issued a fatwa on cultivated meat, an issue that countries with large agricultural sectors can defer. Other fields where Singapore may have to help its Muslims navigate sooner than elsewhere include bioethics, artificial intelligence and finance, he added.\n\nZaqy also cited the Covid-19 pandemic, when Singapore was one of the first countries to provide religious guidance on Friday prayers.\n\nOn Feb 18, 2020 – the same month the city-state saw its first community case – the Fatwa Committee here issued a ruling to address mosque precautions against Covid-19 transmission, while guiding the Muslim community on fulfilling their religious obligations safely.\n\nFurther fatwas were issued in subsequent months, including on safe-distancing in prayer rows, multiple Friday prayer sessions and the temporary closure of mosques, alongside the Islamic principles relied on to reach these decisions.\n\nIn 2022, Singapore’s Fatwa Committee was conferred an award by a global Islamic authority for its contributions in dealing with the pandemic and other contemporary issues affecting Muslims.\n\nThe committee was the first recipient from a minority Muslim country to receive the Imam Al-Qarafi Award for Distinction in Fatwa from the General Secretariat for Fatwa Authorities Worldwide. The citation recognised the fatwas for stressing peaceful coexistence and social cohesion, and called Singapore’s Muslim community a model for others to emulate.\n\nSingapore thus needs asatizah (religious teachers) who can see looming challenges and are able to work with overseas scholars and industry partners to contextualise them into new guidance for the community, said Zaqy.\n\n“That is why there is benefit for the Singapore College of Islamic Studies to be situated with the Singapore University of Social Sciences, so they can understand some of these trends,” he said of the college, which was launched on Nov 30.\n\nReflecting on his five months in the role of Acting Minister-in-charge of Muslim Affairs following the resignation of his predecessor Faishal Ibrahim, Zaqy admitted that the appointment took him out of his comfort zone.\n\nThis is despite his long association with Mendaki – he was a former beneficiary, tutor and deputy chairman before becoming the self-help group’s chairman in 2025.\n\n“Where I have grown the last five months was getting involved in religious affairs, because the MUIS side of the house was something new to me and totally unexpected,” he said, referring to the Islamic Religious Council of Singapore.\n\n“Unexpected because I didn’t expect to step into the role – I know I am not typically a natural fit, not the asatizah type, not in that mould. But I see potential to",
+      "summary_basis": "fulltext",
       "detail_zh": "",
       "resolved_url": "",
-      "body_zh": "",
+      "body_zh": "负责宗教事务的政务部长扎基·穆罕默德认为，新加坡有可能帮助宗教事务领域的发展。\n\n新加坡是一个全球连接的枢纽和一个紧凑的城市国家，因此它将比其他国家更早面临许多挑战。\n\n这使得共和国能够通过思想领导力，例如在宗教指导（教义解释）方面，向更广泛的伊斯兰世界作出贡献，负责宗教事务的政务部长扎基·穆罕默德表示。\n\n例如，新加坡是世界上第一个就培养肉发布教义解释的国家，这是一个农业大国可以稍后再处理的问题。他还提到，新加坡可能需要比其他国家更早帮助其穆斯林应对生物伦理学、人工智能和金融等领域的问题。\n\n扎基还提到了新冠疫情，当时新加坡是最早提供周五祈祷宗教指导的国家之一。\n\n2020年2月18日，当这个城市国家首次出现社区病例的同一个月，这里的教义委员会发布了关于清真寺防范新冠疫情传播的裁决，并指导穆斯林社区安全履行宗教义务。\n\n随后几个月发布了进一步的教法意见，包括关于祈祷行距的安全距离、多场周五祈祷以及清真寺的临时关闭等，这些都是基于伊斯兰教义作出的决定。\n\n2022年，新加坡的教法委员会因其在应对疫情和其他影响穆斯林的当代问题方面的贡献，获得了全球伊斯兰权威机构颁发的奖项。\n\n该委员会是首个获得全球教法权威机构总秘书处颁发的伊玛目阿尔-卡拉菲杰出教法意见奖的少数穆斯林国家的接收者。表彰词认可了教法意见强调和平共存和社会凝聚力，并称新加坡的穆斯林社区是其他人的榜样。\n\n因此，新加坡需要能够预见潜在挑战并能够与海外学者和行业伙伴合作，将这些挑战转化为社区新指导方针的宗教教师，扎基说。\n\n‘这就是为什么新加坡伊斯兰学院与新加坡社会科学大学共址是有益的，这样他们可以理解一些这些趋势，’他谈到该学院时说，该学院于11月30日成立。\n\n回顾自己在前任穆斯林事务代理部长法希尔·伊布拉欣辞职后担任代理部长的五个月经历，扎基承认这一任命使他走出舒适区。",
       "tags": [
-        "Tokio Marine Insurance Singapore",
-        "S&P"
+        "新加坡"
       ],
       "entities": [
-        "Tokio Marine Insurance Singapore",
-        "S&P"
+        "新加坡"
       ],
-      "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNT0lrd0xBMXhDQWZPX2g2WXR0U1RaM0xybVdQRWplaDBERHJLNUNyb0ZLemM4aHQxTE1wQlozUDBfS0RSTHE5TVJYazF0M3VRTEhWcnZvUldPbzI4WEZrSVEzY1laazVWX0xrcUJSaWgyYUVGV2xNSTV1Tk50dFVXNjdnNWcyS2NnamstaGVMaUIxTUFz?oc=5",
+      "detail_points": [
+        "新加坡可利用其全球连接性和紧凑性为伊斯兰世界提供宗教指导方面的思想领导力，特别是在清真食品、生物伦理、人工智能和金融等领域。",
+        "2020年2月，新加坡首次发布关于礼拜防疫的宗教指导，为穆斯林社区提供了安全履行宗教义务的指导。",
+        "2022年，新加坡的宗教指导委员会因其在应对疫情和其他影响穆斯林的当代问题上的贡献获得了全球伊斯兰权威机构颁发的奖项。",
+        "新加坡需要能够预见挑战并能与海外学者和行业伙伴合作，将这些挑战转化为新指导的阿萨提扎（宗教教师）。"
+      ],
+      "direct_url": "https://www.straitstimes.com/singapore/politics/spores-religious-guidance-on-modern-challenges-can-be-a-contribution-to-islamic-world-says-zaqy",
       "related_sources": [
         {
-          "source_name": "Insurance Asia",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNT0lrd0xBMXhDQWZPX2g2WXR0U1RaM0xybVdQRWplaDBERHJLNUNyb0ZLemM4aHQxTE1wQlozUDBfS0RSTHE5TVJYazF0M3VRTEhWcnZvUldPbzI4WEZrSVEzY1laazVWX0xrcUJSaWgyYUVGV2xNSTV1Tk50dFVXNjdnNWcyS2NnamstaGVMaUIxTUFz?oc=5"
+          "source_name": "海峡时报新加坡",
+          "url": "https://www.straitstimes.com/singapore/politics/spores-religious-guidance-on-modern-challenges-can-be-a-contribution-to-islamic-world-says-zaqy"
         }
       ],
       "source_count": 1,
       "merged_ids": [
-        "98be113dc21d5076"
+        "5361b5c7b3ba63cc"
       ],
-      "local_image": ""
+      "local_image": "images/5361b5c7b3ba63cc.jpg"
     },
     {
       "id": "b6b1c1a75f2ef33e",
@@ -1239,176 +1621,6 @@
         "b6b1c1a75f2ef33e"
       ],
       "local_image": ""
-    },
-    {
-      "id": "9e04469eba95208b",
-      "url": "https://www.straitstimes.com/singapore/transport/driving-trains-and-fixing-faults-meet-the-mrt-networks-first-responders",
-      "source_id": "st_sg",
-      "source_name": "海峡时报新加坡",
-      "lang": "en",
-      "raw_title": "Driving trains and fixing faults: Meet the MRT network’s ‘first responders’",
-      "raw_summary": "Beyond assisting commuters, SMRT station staff are also responsible for investigating and resolving operational faults – sometimes operating driverless trains.",
-      "image_url": "https://cassette.sphdigital.com.sg/image/straitstimes/369908d4c3be06f458a860860658e45f8b3cbccbd089ec492e7a9ccad197ca13?t=og",
-      "published_at": "2026-12-15T20:00:00+00:00",
-      "fetched_at": "2026-12-16T00:08:41.308392+00:00",
-      "category_hint": "politics",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "society",
-      "title": "新加坡地铁网络的‘第一响应者’",
-      "summary": "SMRT站务人员负责调查和解决运营故障，确保地铁服务正常运行。",
-      "importance": 3,
-      "tags_json": "[\"SMRT\", \"Sungei Bedok MRT\"]",
-      "shock_level": "low",
-      "sentiment": "positive",
-      "sentiment_score": 0.6,
-      "policy_flag": false,
-      "entities_json": "[\"SMRT\", \"Sungei Bedok MRT\"]",
-      "first_shown_date": "2026-12-16",
-      "body_text": "Beyond assisting commuters, SMRT station staff are also responsible for investigating and resolving operational faults – sometimes even operating driverless trains\n\nWhen small objects like earrings fall into the gap beneath the platform screen door, trains cannot depart due to safety reasons until the fault is resolved. SMRT staff like Sungei Bedok MRT’s assistant station manager Chen Runxin, 39, have to quickly identify the obstruction to avoid service delays.\n\nAn earring falls into the gap beneath the platform screen door, preventing it from closing fully. For safety reasons, the train cannot depart until the fault is resolved.\n\nMRT station staff have only minutes – sometimes as little as two during peak hours – to identify and resolve the issue before the next train arrives.\n\nIf not, service along the MRT line could be affected.\n\n“Once you start to have a delay, it will snowball into something bigger,” says Salihin Sapa’at, SMRT’s senior station manager at the upcoming Thomson-East Coast Line (TEL) station Sungei Bedok , which opens on Dec 26.\n\nSungei Bedok MRT’s senior station manager Salihin Sapa’at, 42, briefs his team every morning at around 7am.\n\n“The optimum time to recover a train (such as fixing an operational fault or getting a stalled train moving) is two to five minutes, depending on whether it’s peak hour or not,” he adds.\n\nThe 42-year-old has spent more than five years as an SMRT station manager, responding to situations like these.\n\nWhile commuters may often see station staff like Salihin in customer service duties – navigating tourists to the right MRT stations, or attending to elderly or lost commuters – their job goes beyond that.\n\nAssistant station manager Chen Runxin trained for six months after joining SMRT. She is now based at the Sungei Bedok station, getting the new interchange ready for service.\n\nSalihin likens SMRT station staff to the rail network’s “first responders”, undergoing six months of training before being deployed.\n\nThey learn to assist vulnerable passengers, investigate and resolve operational faults, respond to fire alarms and manage crowds during disruptions and emergencies.\n\nSometimes, they even have to drive trains.\n\nEvery SMRT station manager is trained to operate driverless trains when faults prevent them from being moved remotely, helping to keep the network running.\n\nIn cases where driverless trains are stalled and unable to be moved remotely, SMRT station managers like Chen Runxin have to drive them manually back to the MRT depot once passengers disembark.\n\nChen Runxin, assistant station manager at Sungei Bedok, once had to manually drive a stalled train on the TEL from Marine Parade back to the Mandai Depot.\n\nThe driverless train had suffered an emergency brake fault, and the Operations Control Centre (OCC) could not move it remotely.\n\n“At first I was quite nervous, because it was hard to hear what OCC was saying in the tunnels,” recalls the 39-year-old, who joined SMRT in 2023. “But after a few minutes, I was like: ‘Okay… I can do this.’”\n\nChen says she used to feel nervous early in her career when encountering train faults and other emergencies, but has learnt to adapt to the pressures of th",
-      "summary_basis": "fulltext",
-      "detail_zh": "[\"新加坡地铁网络的站务人员除了协助乘客外，还需调查和解决运营故障，甚至在必要时操作无人驾驶列车。\", \"站务人员在高峰时段只有几分钟时间来识别和解决问题，以避免服务延误。\", \"SMRT站务人员接受六个月的培训，具备协助弱势乘客、调查和解决运营故障、应对火灾警报和管理紧急情况的能力。\", \"站务人员有时甚至需要亲自驾驶列车，确保地铁网络的正常运行。\"]",
-      "resolved_url": "",
-      "body_zh": "除了帮助乘客，SMRT 站台工作人员还负责调查和解决运营故障——有时甚至要操作无人驾驶列车。\n\n当耳环等小物件掉入站台屏蔽门下方的缝隙时，出于安全原因，列车无法发车，直到故障解决。例如，Sungei Bedok MRT 站的助理站务员陈润欣（39岁）必须迅速识别障碍物，以避免服务延误。\n\n耳环掉入站台屏蔽门下方的缝隙，导致屏蔽门无法完全关闭。出于安全原因，列车无法发车，直到故障解决。\n\n在高峰时段，MRT 站台工作人员只有几分钟——有时甚至只有两分钟——来识别和解决故障，直到下一班列车到达。\n\n如果未能及时解决，MRT 线路的服务可能会受到影响。\n\n‘一旦开始出现延误，就会引发更大的问题，’SMRT 即将开通的汤申-东海岸线（TEL）Sungei Bedok 站的高级站务员萨利欣·萨帕’阿特（Salihin Sapa’at）说，该站将于12月26日开通。\n\nSungei Bedok MRT 的资深站务主任萨利欣·萨帕特，42 岁，每天早上大约 7 点向他的团队简报情况。\n\n“在非高峰时段，恢复一列列车（例如修复运营故障或使停驶的列车重新运行）的最佳时间是两到五分钟；而在高峰时段，这一时间可能会延长，”他补充说。\n\n这位 42 岁的站务主任已经担任 SMRT 站务主任超过五年，应对这类情况。\n\n虽然乘客们可能经常看到站务人员像萨利欣这样的人员在客户服务方面的工作——引导游客到正确的 MRT 站点，或者照顾年长或迷路的乘客——他们的工作远不止这些。\n\nSMRT 助理站务主任陈润心加入 SMRT 后接受了六个月的培训，现在她在盛港站，为新的换乘站准备投入使用。\n\n萨利欣将 SMRT 站务人员比作铁路网络的‘第一响应者’，在被部署前需要接受六个月的培训。",
-      "tags": [
-        "SMRT",
-        "Sungei Bedok MRT"
-      ],
-      "entities": [
-        "SMRT",
-        "Sungei Bedok MRT"
-      ],
-      "detail_points": [
-        "新加坡地铁网络的站务人员除了协助乘客外，还需调查和解决运营故障，甚至在必要时操作无人驾驶列车。",
-        "站务人员在高峰时段只有几分钟时间来识别和解决问题，以避免服务延误。",
-        "SMRT站务人员接受六个月的培训，具备协助弱势乘客、调查和解决运营故障、应对火灾警报和管理紧急情况的能力。",
-        "站务人员有时甚至需要亲自驾驶列车，确保地铁网络的正常运行。"
-      ],
-      "direct_url": "https://www.straitstimes.com/singapore/transport/driving-trains-and-fixing-faults-meet-the-mrt-networks-first-responders",
-      "related_sources": [
-        {
-          "source_name": "海峡时报新加坡",
-          "url": "https://www.straitstimes.com/singapore/transport/driving-trains-and-fixing-faults-meet-the-mrt-networks-first-responders"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "9e04469eba95208b"
-      ],
-      "local_image": "images/9e04469eba95208b.jpg"
-    },
-    {
-      "id": "7381a75dff3d9785",
-      "url": "https://propnewstime.com/latestnewsstories/NDI4Mjc=/global-resource-construction-secures-sgd-28-6-million-contract-to-upgrade-singapore-hdb-car-park-electrical-systems-for-ev-charging",
-      "source_id": "bing_macro",
-      "source_name": "Prop News Time",
-      "lang": "en",
-      "raw_title": "Global Resource Construction secures SGD 28.6 million contract to upgrade Singapore HDB car park electrical systems for EV charging",
-      "raw_summary": "The Gulf conflict has disrupted global supply chains, pushed ...",
-      "image_url": "https://www.bing.com/th?id=ONUT.i3dcqVIMkbpGQEt8HOOXaQ&pid=News&w=800&h=450&c=14",
-      "published_at": "2026-12-15T16:00:00+00:00",
-      "fetched_at": "2026-12-16T04:43:21.988718+00:00",
-      "category_hint": "economy",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "新加坡HDB停车场电气系统升级合同",
-      "summary": "Global Resource Construction获得约2860万新元合同，升级新加坡HDB停车场的电动汽车充电系统。",
-      "importance": 3,
-      "tags_json": "[\"Global Resource Construction\", \"HDB\"]",
-      "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.3,
-      "policy_flag": false,
-      "entities_json": "[\"Global Resource Construction\", \"HDB\"]",
-      "first_shown_date": null,
-      "body_text": "The Gulf conflict has disrupted global supply chains, pushed...\n\nREITs have changed the way commercial real estate is owned a...\n\nWhat really powers the cloud? Behind every Google search, A...\n\nWhat really powers the cloud? Behind every Google search, A...\n\nLuxury real estate is one of the most talked-about segments ...\n\nGlobal Resource Construction Ltd has secured an upgrading works contract worth approximately SGD 28.6 million through its wholly owned subsidiary, Chip Eng Seng Contractors (1988) Pte Ltd. The contract was awarded by EV-Electric (EVE) Charging Pte Ltd and covers the design and construction works required to upgrade consumer switchrooms at Housing and Development Board (HDB) multi-storey car parks across Singapore. The upgrades will increase electrical capacity to support the additional load required for the installation and operation of electric vehicle charging infrastructure.\n\nGlobal Resource Construction secures SGD 28.6 million contract to upgrade Singapore HDB car park electrical systems for EV charging\n\nHave something to say? Post your comment\n\nEnter the email ID used to register with us\n\nThe information contained in this Site has been provided by Prop News Time for information purposes only. This information does not constitute legal, professional or commercial advice. Communication, content and material within the Site may include photographs and conceptual representations of projects under development. All computer-generated images shown on the Site are only indicative of actual designs and are sourced from third party sites.\n\nThe information on this Site may contain certain technical inaccuracies and typographical errors. Any errors or omissions brought to the attention of Prop News Time will be corrected as soon as possible. The content of this Site is being constantly modified to meet the terms, stipulations and recommendations of the Real Estate Regulation Act, 2016 (“RERA”) and rules made thereunder and may vary from the content available as of date. All content may be updated from time to time and may at times be out of date. Prop News Time accepts no responsibility for keeping the information on this website up to date or any liability whatsoever for any failure to do so.\n\nWhile every care has been taken to ensure that the content is useful, reliable and accurate, all content and information on the Site is provided on an \"as is\" and \"as available\" basis. Prop News Time does not accept any responsibility or liability with regard to the content, accuracy, legality and reliability of the information provided herein, or, for any loss or damage caused arising directly or indirectly in connection with reliance on the use of such information. No information given under this Site creates a warranty or expands the scope of any warranty that cannot be disclaimed under applicable law.\n\nThis Site provides links to other websites owned by third parties. Any reference or mention of third-party websites, projects or services is for purely informational purposes only. This information does not constitute either an endorsement or a recommendation. Prop News Time accepts no responsibility for the content, reliability and inform",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "海湾冲突扰乱了全球供应链，推高了...\n\n房地产投资信托(REITs)改变了商业地产的所有方式...\n\n云背后的真正动力是什么？每一次谷歌搜索背后，...\n\n云背后的真正动力是什么？每一次谷歌搜索背后，...\n\n豪华房地产是讨论最多的一个细分市场之一...\n\n全球资源建设有限公司通过其全资子公司Chip Eng Seng Contractors (1988) Pte Ltd获得了价值约2860万新元的升级工程合同。该合同由EV-Electric (EVE) Charging Pte Ltd授予，涵盖新加坡HDB多层停车场的消费者开关室升级设计和施工工作。升级将增加电气容量，以支持电动汽车充电基础设施的安装和运行所需的额外负载。\n\nGlobal Resource Construction 获得了一份价值 2860 万新元的合同，用于升级新加坡 HDB 停车场的电气系统以支持电动汽车充电\n\n有什么要说的？发表评论\n\n输入用于注册的电子邮件地址\n\n本网站上的信息仅由 Prop News Time 提供，仅供信息参考。这些信息不构成法律、专业或商业建议。网站内的信息和内容可能包括正在开发项目的照片和概念性表示。网站上展示的所有计算机生成图像仅说明实际设计，并来源于第三方网站\n\n本网站上的信息可能包含某些技术不准确性和拼写错误。任何错误或遗漏一经指出，Prop News Time 将尽快更正。网站内容不断修改以符合 2016 年房地产条例法（RERA）及其下制定的规定，并可能与发布日期的内容有所不同。Prop News Time 保留随时更新内容的权利，内容可能有时会过时。Prop News Time 对保持网站信息的时效性不承担任何责任，也不对任何未能做到这一点所引起的任何责任或义务负责\n\n尽管已尽最大努力确保内容有用、可靠且准确，但网站上的所有内容和信息均按“现状”和“可用”提供。Prop News Time 对本信息中的内容、准确性、合法性及可靠性不承担任何责任，也不对依赖此类信息而导致的直接或间接损失或损害承担责任。本网站上的任何信息均不构成任何担保，也不扩大任何无法根据适用法律放弃的担保范围",
-      "tags": [
-        "Global Resource Construction",
-        "HDB"
-      ],
-      "entities": [
-        "Global Resource Construction",
-        "HDB"
-      ],
-      "detail_points": [
-        "Global Resource Construction获得约2860万新元合同，升级新加坡HDB停车场电气系统以支持电动汽车充电。",
-        "合同由EV-Electric Charging授予，涉及HDB多层停车场的消费者开关室升级。",
-        "升级将增加电力容量以支持电动汽车充电基础设施的安装和运行。"
-      ],
-      "direct_url": "https://propnewstime.com/latestnewsstories/NDI4Mjc=/global-resource-construction-secures-sgd-28-6-million-contract-to-upgrade-singapore-hdb-car-park-electrical-systems-for-ev-charging",
-      "related_sources": [
-        {
-          "source_name": "Prop News Time",
-          "url": "https://propnewstime.com/latestnewsstories/NDI4Mjc=/global-resource-construction-secures-sgd-28-6-million-contract-to-upgrade-singapore-hdb-car-park-electrical-systems-for-ev-charging"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "7381a75dff3d9785"
-      ],
-      "local_image": "images/7381a75dff3d9785.jpg"
-    },
-    {
-      "id": "d47b0e274b0d51c0",
-      "url": "https://www.businesstoday.com.my/2026/12/16/sellers-take-the-lead-as-singapore-shares-lose-ground/",
-      "source_id": "bing_official",
-      "source_name": "BusinessToday",
-      "lang": "en",
-      "raw_title": "Sellers Take The Lead As Singapore Shares Lose Ground",
-      "raw_summary": "Singapore shares opened lower on Wednesday, with the benchmark Straits Times Index (STI) falling 0.9% as decliners outnumbered advancers in early trade.",
-      "image_url": "https://www.bing.com/th?id=ONUT.nluhWTgLNlCjVhAkMbSk3A&pid=News&w=800&h=450&c=14",
-      "published_at": "2026-12-15T16:00:00+00:00",
-      "fetched_at": "2026-12-16T04:43:21.988718+00:00",
-      "category_hint": "politics",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "新加坡股市开盘下跌",
-      "summary": "新加坡股市开盘下跌，海峡时报指数（STI）下跌0.9%，早盘时下跌股多于上涨股。",
-      "importance": 3,
-      "tags_json": "[\"Straits Times Index (STI)\"]",
-      "shock_level": "low",
-      "sentiment": "negative",
-      "sentiment_score": 0.3,
-      "policy_flag": false,
-      "entities_json": "[\"Straits Times Index (STI)\"]",
-      "first_shown_date": null,
-      "body_text": "Singapore shares opened lower on Wednesday, with the benchmark Straits Times Index (STI) falling 0.9% as decliners outnumbered advancers in early trade.",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "新加坡股市周三开盘下跌，海峡时报指数（STI）下跌0.9%，早盘时下跌股票数量多于上涨股票。",
-      "tags": [
-        "Straits Times Index (STI)"
-      ],
-      "entities": [
-        "Straits Times Index (STI)"
-      ],
-      "detail_points": [
-        "STI开盘下跌0.9%，早盘时下跌股多于上涨股。",
-        "新加坡股市开盘表现疲软。",
-        "市场情绪可能受到外部因素影响。"
-      ],
-      "direct_url": "https://www.businesstoday.com.my/2026/12/16/sellers-take-the-lead-as-singapore-shares-lose-ground/",
-      "related_sources": [
-        {
-          "source_name": "BusinessToday",
-          "url": "https://www.businesstoday.com.my/2026/12/16/sellers-take-the-lead-as-singapore-shares-lose-ground/"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "d47b0e274b0d51c0"
-      ],
-      "local_image": "images/d47b0e274b0d51c0.jpg"
     }
   ]
 }

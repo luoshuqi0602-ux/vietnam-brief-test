@@ -3,33 +3,23 @@
   "country_zh": "东帝汶",
   "level": "degraded",
   "level_label": "⚠️ 部分异常",
-  "message": "3 个信源抓取失败（Tatoli 葡文新闻、东帝汶国家通讯社 Tatoli（英文）、国际外媒东帝汶政经）",
-  "checked_at": "2026-12-16T12:55:28+08:00",
+  "message": "1 个信源抓取失败（银行、能源公司与基建融资（Bing））",
+  "checked_at": "2026-12-16T20:26:40+08:00",
   "sources_total": 13,
   "sources_failed": [
     {
-      "name": "Tatoli 葡文新闻",
-      "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
-    },
-    {
-      "name": "东帝汶国家通讯社 Tatoli（英文）",
-      "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
-    },
-    {
-      "name": "国际外媒东帝汶政经",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+      "name": "银行、能源公司与基建融资（Bing）",
+      "error": "ParseError: not well-formed (invalid token): line 1, column 41"
     }
   ],
   "sources_empty": [
     "东帝汶官方与能源（BCTL/财政部/石油基金）",
     "入盟整合与财税立法（Bing）",
     "大日出气田、贸易与外资（Bing）",
-    "宏观、石油基金与多边评估（Bing）",
-    "政局与议会治理（Bing）",
-    "银行、能源公司与基建融资（Bing）"
+    "宏观、石油基金与多边评估（Bing）"
   ],
-  "curated_count": 4,
+  "curated_count": 15,
   "ai_enabled": true,
-  "ai_processed_this_run": 6,
+  "ai_processed_this_run": 21,
   "fx_ok": true
 }

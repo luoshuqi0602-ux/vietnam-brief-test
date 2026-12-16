@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T12:50:43.114807+08:00",
+  "generated_at": "2026-12-16T20:08:42.520029+08:00",
   "country": {
     "code": "id",
     "flag": "🇮🇩",
@@ -58,14 +58,14 @@
       "id": "gnews_zh_finance",
       "name": "中文印尼政经快讯",
       "lang": "zh",
-      "count": 16,
+      "count": 15,
       "error": null
     },
     {
       "id": "gnews_en_country_7dim",
       "name": "印尼外交防务与社会生态动态",
       "lang": "en",
-      "count": 16,
+      "count": 15,
       "error": null
     },
     {
@@ -79,35 +79,35 @@
       "id": "bing_official",
       "name": "印尼官方机构（BI/OJK/财政部/BPS）",
       "lang": "en",
-      "count": 8,
+      "count": 11,
       "error": null
     },
     {
       "id": "gnews_en_politics",
       "name": "印尼政局与治理观察",
       "lang": "en",
-      "count": 15,
+      "count": 14,
       "error": null
     },
     {
       "id": "gnews_en_trade",
       "name": "印尼矿产关税与FDI",
       "lang": "en",
-      "count": 0,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "count": 14,
+      "error": null
     },
     {
       "id": "gnews_en_credit",
       "name": "印尼银行与信用风险",
       "lang": "en",
-      "count": 14,
+      "count": 10,
       "error": null
     },
     {
       "id": "gnews_en_intl",
       "name": "国际外媒印尼政经",
       "lang": "en",
-      "count": 2,
+      "count": 5,
       "error": null
     },
     {
@@ -121,21 +121,21 @@
       "id": "bing_macro",
       "name": "宏观与印尼盾市场（Bing）",
       "lang": "en",
-      "count": 7,
+      "count": 11,
       "error": null
     },
     {
       "id": "bing_politics",
       "name": "政局、反腐与国企（Bing）",
       "lang": "en",
-      "count": 8,
+      "count": 10,
       "error": null
     },
     {
       "id": "bing_policy",
       "name": "监管与货币政策（Bing）",
       "lang": "en",
-      "count": 9,
+      "count": 11,
       "error": null
     },
     {
@@ -202,41 +202,640 @@
     ]
   },
   "curated_count": 24,
-  "high_shocks": 0,
-  "archive_count": 1640,
+  "high_shocks": 3,
+  "archive_count": 1741,
   "pdf": "briefing_latest.pdf",
   "articles": [
     {
-      "id": "77fe9bda5a98999d",
-      "url": "https://www.cnbcindonesia.com/news/20261216103115-4-794649/ri-as-resmi-tandatangani-perjanjian-perdagangan-tarif-art-tetap-19",
-      "source_id": "cnbc_id_news",
-      "source_name": "CNBC Indonesia 政经",
-      "lang": "id",
-      "raw_title": "RI-AS Resmi Tandatangani Perjanjian Perdagangan: Tarif ART Tetap 19%",
-      "raw_summary": "Pemerintah Indonesia tandatangani amendemen perjanjian perdagangan dengan AS, menurunkan tarif menjadi 18%",
-      "image_url": "https://awsimages.detik.net.id/visual/2026/12/16/menteri-koordinator-bidang-perekonomian-airlangga-hartarto-menandatangani-amendemen-perjanjian-perdagangan-resiprokal-agreemen-1797392479693_169.jpeg?w=1200&q=90",
-      "published_at": "2026-12-16T04:35:00+00:00",
-      "fetched_at": "2026-12-16T04:38:02.701578+00:00",
+      "id": "70f489dae46aa80d",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNUl2UWYtQVdHVG9DWGxWMC1HVl94OG0wenpiVWNjT1JzX3c3Wi1ROXhKWHFITmZIcWwxbFRIVjhldG93OENNeWdfWUpWaVZOeWIwLWhBZWVlekZQVE10T1JEV3lmdWN2VjNpTGxEWnd4cF9fNTZabFpLUkNHUDkxSVptcEZhY1NQQUZYOWo5QXdSeXRoTWg1VlJqRTAxR2dIZnZNRU52a0d3RGhRLTlv?oc=5",
+      "source_id": "gnews_en_policy",
+      "source_name": "Reuters",
+      "lang": "en",
+      "raw_title": "Indonesia central bank surprises with rate hike to defend 'too cheap' rupiah",
+      "raw_summary": "",
+      "image_url": "https://www.bing.com/th?id=ONUT._JE-dgt1Jeg9q4QaVjVDxw&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-16T09:12:55+00:00",
+      "fetched_at": "2026-12-16T11:52:19.100202+00:00",
       "category_hint": "politics",
       "processed": 1,
       "processed_mode": "llm",
       "is_relevant": 1,
       "category": "economy",
-      "title": "印尼正式签署美双边贸易协议：ART关税维持19%不变",
-      "summary": "印尼与美国正式签署双边贸易协议的修正案，维持19%的关税不变，此前关税已于2025年4月确定。",
+      "title": "印尼央行意外加息以捍卫“太便宜”的盾币",
+      "summary": "印尼央行意外上调利率，旨在防止盾币贬值至“太便宜”的水平。",
       "importance": 4,
-      "tags_json": "[\"印尼\", \"美国\"]",
+      "tags_json": "[\"Bank Indonesia\", \"Rupiah\"]",
+      "shock_level": "high",
+      "sentiment": "negative",
+      "sentiment_score": 0.5,
+      "policy_flag": true,
+      "entities_json": "[\"Bank Indonesia\", \"Rupiah\"]",
+      "first_shown_date": null,
+      "body_text": "By Gayatri Suroyo and Fransiska Nangoy\n\nJAKARTA, Dec 16 (Reuters) - Indonesia's central bank raised its benchmark interest rate on Wednesday for a second consecutive month, opting for a 25-basis-point hike to defend what it said was an undervalued rupiah.\n\nBank Indonesia (BI) raised the benchmark 7-day reverse repurchase rate to 6.25%, defying expectations among the majority economists surveyed by Reuters who had expected it to hold steady.\n\nBI also raised its two other policy rates by the same amount.\n\nThe central bank has raised the benchmark rate by 150 basis points since May as it bids to defend the rupiah, this year's worst-performing emerging Asian currency, which sank to a fresh record low of 18,440 per dollar on Tuesday.\n\nThe currency gained as much as 0.19% following the rate announcement, after trading sideways earlier in the day. The yield on Indonesia's benchmark 10-year government bond stood at 8.134%, a six-year high.\n\nGovernor Destry Damayanti said the decision was aimed at bolstering the central bank's stabilisation measure for the rupiah, which she described as \"too cheap compared to its fundamentals.\" She also said BI wanted to guard against imported inflation in 2027.\n\nThe US Federal Reserve's latest interest rate hike last week and market bets for further increases next year have piled pressure on the rupiah, already battered by stock market outflows.\n\nBI sought to preempt the effect of further tightening by the Fed on the currency, Destry said. Indonesia's central bank expects two more increases to the fed funds rate in the first quarter of next year.\n\n\"We need to anchor the inflation into 2027 with what happened to the rupiah recently,\" Destry told reporters. \"We are very focused on maintaining stability.\"\n\nInflation remained relatively contained, easing further to 3.01% in November from 3.23% a month earlier and within Bank Indonesia's 1.5% to 3.5% target range for 2026 and 2027.\n\n\"While annual inflation is expected to remain in BI’s target range, persistent currency weakness could translate into broader imported price pressures, warranting a hawkish bias,\" said DBS economist Radhika Rao.\n\n\"Speculation over a fuel subsidy cut in 2027 also strengthens our view for further rate hikes.\"\n\nSteady prices for subsidised fuel have helped keep inflation under control, but Reuters has reported that the government is considering a price hike of up to 30% next year.\n\nBI has run simulations to test the impact of price hikes for subsidised fuel, and has also calculated the direct and indirect impact on inflation, Senior Deputy Governor Aida Budiman said. But she said that such decisions on fuel prices were up to the government, and a potential hike was not included in the bank's baseline inflation forecast for 2027.\n\nSome economists expect BI to extend its tightening cycle into 2027, including Bank Danamon's Irman Faiz, who expects BI to match any hike by the Fed after it occurs.\n\n(Reporting by Gayatri Suroyo, Stefanno Sulaiman and Fransiska Nangoy; Additional reporting by Bernadette Christina Munthe and Sameer Manekar; Editing by Martin Petty and Kevin Buckland)",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "https://www.msn.com/en-us/news/other/indonesia-central-bank-surprises-with-rate-hike-to-defend-too-cheap-rupiah/ar-AA2jFtFN",
+      "body_zh": "Gayatri Suroyo 和 Fransiska Nangoy\n\n雅加达，2022年12月16日（路透社）——印尼央行周三连续第二个月上调基准利率，选择了上调25个基点以捍卫其认为被低估的印尼盾。\n\n印尼央行（BI）将基准7天逆回购利率上调至6.25%，这与路透社调查中大多数经济学家预期的维持不变相反。\n\n印尼央行还将其其他两个政策利率上调了相同幅度。\n\n自5月以来，印尼央行已将基准利率上调了150个基点，试图捍卫印尼盾，这是今年表现最差的新兴亚洲货币，周二印尼盾创下了新的历史低点，达到每美元18,440盾。\n\n在利率决定宣布后，货币汇率一度上涨0.19%，早些时候则保持横盘。印尼10年期政府债券收益率为8.134%，创六年来新高。\n\n印尼央行行长德斯特里·达马扬提表示，此次加息旨在加强央行对盾币的稳定措施，她形容盾币“相对于其基本面来说过于便宜”。她还表示，印尼央行希望防范2027年的输入型通胀压力。\n\n上周美国联邦储备委员会宣布加息，市场预期明年还将进一步加息，这给已经因股市资金流出而受挫的盾币带来了更大的压力。\n\n德斯特里表示，印尼央行希望通过提前加息来抵消美联储进一步收紧政策对货币的影响。印尼央行预计将在明年第一季度再次上调联邦基金利率两次。\n\n\"我们需要将通胀锚定在2027年，考虑到最近盾币的情况，\"德斯特里在回答记者提问时表示，\"我们非常关注维持稳定。\"\n\n尽管11月通胀率进一步降至3.01%，较上月的3.23%有所缓解，但仍处于印尼央行2026年和2027年1.5%至3.5%的目标范围内。\n\n\"虽然年度通胀率预计仍将保持在印尼央行的目标范围内，但持续的货币疲软可能会转化为更广泛的输入型价格压力，这需要采取鹰派立场，\"星展银行经济学家拉迪卡·拉奥表示。",
+      "tags": [
+        "Bank Indonesia",
+        "Rupiah"
+      ],
+      "entities": [
+        "Bank Indonesia",
+        "Rupiah"
+      ],
+      "detail_points": [
+        "印尼央行意外加息25个基点至6.25%，为连续第二次上调基准利率，旨在捍卫贬值的盾币。",
+        "BI表示盾币被低估，预计未来美联储将进一步加息，印尼央行需应对进口通胀压力。",
+        "自5月以来，印尼央行已将基准利率上调150个基点，以稳定盾币。",
+        "市场预计印尼央行未来可能继续加息，以应对持续贬值的盾币和潜在的通胀压力。"
+      ],
+      "direct_url": "https://www.msn.com/en-us/news/other/indonesia-central-bank-surprises-with-rate-hike-to-defend-too-cheap-rupiah/ar-AA2jFtFN",
+      "related_sources": [
+        {
+          "source_name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNUl2UWYtQVdHVG9DWGxWMC1HVl94OG0wenpiVWNjT1JzX3c3Wi1ROXhKWHFITmZIcWwxbFRIVjhldG93OENNeWdfWUpWaVZOeWIwLWhBZWVlekZQVE10T1JEV3lmdWN2VjNpTGxEWnd4cF9fNTZabFpLUkNHUDkxSVptcEZhY1NQQUZYOWo5QXdSeXRoTWg1VlJqRTAxR2dIZnZNRU52a0d3RGhRLTlv?oc=5"
+        },
+        {
+          "source_name": "FMT Business",
+          "url": "https://www.freemalaysiatoday.com/category/business/2026/12/16/indonesia-hikes-rates-to-defend-battered-rupiah"
+        },
+        {
+          "source_name": "Shangbao Indonesia",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBiUnlfaVJIMFZvQlJiaTZ5MC1QOEtEUDg3OGNONUxsT1JNU21EdDlESWl0dkpCbzA0ZGtUT2FWa0RzdU41VFE3STVDcmJmcm1FY2Q5b0hrN1YtVlVjdml4VnBGUmNmaXJBN1k3eDNoZHBTOHNRNDh1TlNB?oc=5"
+        },
+        {
+          "source_name": "FXStreet",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOHFRdWN4OXdoWk5waE1kRnB3YzU5elFoamd6cy1ySDBzWmFSRmc0bmNZR1pZaXJLVmpHY243a21Lc1g0RHdCTlM4dDd0ZVJIc2tVeWpGY1JVamZhbV9ZdWZrNkVQamNySFQyV3JFUENmWmJtWXZ4OHpmcUdDclVUNHQwZGJETFQ5eUpRak1EUEZiUzJMTlk1ZG85M1lXVE80ZHRFOTRIQQ?oc=5"
+        },
+        {
+          "source_name": "Finimize",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSzhZbnNnblRucXd2bDFFdUgwOGpyMmVjVjJSSk1lZmVac2Q4TnlMTDdvVHR5ZFhGa2NHa0NjQWNSRHA1eTdjSTFUUy1JNjNpaVJJSWRNN3NBRThHQ01vblc4S095YlZ5cnNIczZZdHQwQ0t0Uk5lTEU1eUJjNkFpbmh5djdvWnV3UERj?oc=5"
+        }
+      ],
+      "source_count": 5,
+      "merged_ids": [
+        "70f489dae46aa80d",
+        "4933d758458b501e",
+        "2922679400bfbea0",
+        "8c2ebec36a122f69",
+        "5704e2f78658dafd"
+      ],
+      "local_image": "images/70f489dae46aa80d.jpg"
+    },
+    {
+      "id": "bb46d2df1fa1a9ff",
+      "url": "https://www.msn.com/en-us/money/economy/bank-indonesia-tightens-again-as-fed-rates-dollar-pressure-rupiah/ar-AA2jETqP",
+      "source_id": "bing_policy",
+      "source_name": "The Wall Street Journal",
+      "lang": "en",
+      "raw_title": "Bank Indonesia tightens again as Fed rates, dollar pressure rupiah",
+      "raw_summary": "Indonesia’s central bank delivered its fifth rate hike of the year as pressure from tighter U.S. monetary policy weighs on an already-weak rupiah.",
+      "image_url": "https://www.bing.com/th?id=ONUT.kuYArRVEDMdln74qplNmEQ&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-16T01:45:00+00:00",
+      "fetched_at": "2026-12-16T11:52:19.100202+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "印尼央行再次加息",
+      "summary": "印尼央行实施第五次年内加息，应对美元政策压力和盾币贬值",
+      "importance": 4,
+      "tags_json": "[\"印尼央行\", \"盾币\"]",
+      "shock_level": "high",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"印尼央行\", \"盾币\"]",
+      "first_shown_date": null,
+      "body_text": "Indonesia’s central bank delivered its fifth rate hike of the year and signaled more could follow, as tighter U.S. monetary policy weighs on an already weak rupiah.\n\nThe quarter-percentage-point increase means Bank Indonesia has now raised rates by 150 basis points this cycle, bringing them to levels last seen in 2024.\n\nWednesday’s move lifted the benchmark seven-day reverse repo rate to 6.25% and brought the overnight deposit and lending facility rates to 5.50% and 7.00%, respectively.\n\nEconomists were split on what to expect at the Indonesian central bank’s final meeting of the year, with a Wall Street Journal poll divided on whether policymakers would tighten again or pause to gauge the impact of prior hikes.\n\nBank Indonesia’s tone is likely to dampen expectations of a shift toward lower rates anytime soon.\n\nAn increasingly hawkish-looking rate path for the Federal Reserve gives BI good reason to tighten further.\n\nSince the Fed’s meeting last week, markets are pricing in a more aggressive monetary stance in the U.S.\n\nEconomic data showing stubborn inflation and a string of comments by Fed officials strengthen those views, sending the dollar to fresh 21-month highs.\n\nThe rupiah, meanwhile, keeps setting new record lows. It strengthened slightly in the wake of Wednesday’s BI decision but is still at historically weak levels.\n\nThe Indonesian currency has now shed about 9% against the greenback year to date, a performance that also reflects a broader selloff of Indonesian assets over investability concerns and the impact of the Middle East energy shock.\n\nThe central bank said it is ready to take further action as needed to stabilize the rupiah and keep inflation on target.\n\nPolicy makers flagged continued risks from the conflict in the Middle East, U.S. tariffs and volatility in global financial markets, projecting weak global growth in 2026.\n\nNotably, BI expects inflation to stay elevated, raising the likelihood of more tightening by the Fed. It is bracing for another rate hike this month, and sees scope for more tightening ahead.\n\nOn the bright side, inflation at home has shown signs of steadying, cooling over the past months, while official figures indicate still-robust gross domestic product growth.\n\nAgainst that backdrop, it makes sense for BI to risk potentially curbing growth with more restrictive policy if that prevents U.S.-Indonesia rate differentials from adding more pressure on the rupiah and provides some support against market headwinds.\n\n“[BI] policymakers clearly feel they have more work to do in order shore up the currency as well as their own credibility,” said Jason Tuvey, deputy chief emerging markets economist at Capital Economics.\n\nThose efforts will have to continue next year, especially if the government pursues looser fiscal policy to try to lift economic growth, which won’t do the rupiah any favors, he added.\n\nBank Indonesia’s hopes that the currency will appreciate are likely to be disappointed, said Capital Economics, expecting the rupiah to weaken to 19,250 against the dollar by end-2027, versus 18,385 now.\n\nWrite to Fabiana Negrin Ochoa at fabiana.negrinochoa@wsj.com",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "https://www.wsj.com/economy/central-banking/bank-indonesia-tightens-again-as-fed-rates-dollar-pressure-rupiah-f5c5b728?mod=RSSMSN",
+      "body_zh": "印尼央行宣布今年第五次加息，并暗示未来可能继续加息，因为美国货币政策的收紧进一步削弱了本已疲弱的印尼盾。\n\n此次0.25个百分点的加息意味着印尼央行在本轮加息周期中已累计加息150个基点，将利率水平提升至2024年时的水平。\n\n周三的加息举措将基准七天逆回购利率上调至6.25%，同时将隔夜存款和贷款便利利率分别调整至5.50%和7.00%。\n\n经济学家对印尼央行年内最后一次会议的预期存在分歧，路透社的一项调查显示，市场对政策制定者是否会再次加息或暂停加息以评估此前加息的影响意见不一。\n\n印尼央行的态度可能会进一步降低市场对短期内降息的预期。\n\n美联储越来越鹰派的加息路径为印尼央行进一步收紧政策提供了充足理由。\n\n自美联储上周会议以来，市场预期美国将采取更为激进的货币政策立场。\n\n经济数据显示顽固的通胀以及美联储官员的一系列言论强化了这种观点，美元因此创下21个月新高。\n\n与此同时，印尼卢比继续创出新低。在印尼央行周三决定后略有回升，但仍处于历史低位。\n\n印尼卢比今年迄今已对美元贬值约9%，这一表现也反映了印尼资产因投资性担忧和中东能源冲击而遭受更广泛的抛售。\n\n央行表示，它准备在必要时采取进一步行动以稳定卢比并使通胀保持在目标水平。\n\n政策制定者指出，中东冲突、美国关税以及全球金融市场波动带来的风险仍然存在，并预计2026年全球经济增长将疲弱。",
+      "tags": [
+        "印尼央行",
+        "盾币"
+      ],
+      "entities": [
+        "印尼央行",
+        "盾币"
+      ],
+      "detail_points": [
+        "印尼央行再次加息相关个基点，基准利率升至相关，为年内第五次加息。",
+        "市场预期央行可能暂停加息以评估前几次加息的影响，但BI态度鹰派，暗示未来可能继续加息。",
+        "美联储紧缩政策和全球不确定性加剧了印尼盾的贬值压力，印尼央行表示将继续采取必要措施稳定盾币。",
+        "印尼央行预计通胀将保持高位，可能需要进一步加息，同时关注中东冲突、美国关税和全球金融市场波动的影响。"
+      ],
+      "direct_url": "https://www.wsj.com/economy/central-banking/bank-indonesia-tightens-again-as-fed-rates-dollar-pressure-rupiah-f5c5b728?mod=RSSMSN",
+      "related_sources": [
+        {
+          "source_name": "The Wall Street Journal",
+          "url": "https://www.msn.com/en-us/money/economy/bank-indonesia-tightens-again-as-fed-rates-dollar-pressure-rupiah/ar-AA2jETqP"
+        },
+        {
+          "source_name": "CNBC Indonesia 市场",
+          "url": "https://www.cnbcindonesia.com/market/20261216142127-19-794784/video-bi-naik-lagi-25-bps-menjadi-625-di-rdg-desember-2026"
+        },
+        {
+          "source_name": "Malay Mail",
+          "url": "https://www.malaymail.com/news/money/2026/12/16/indonesia-hikes-rates-again-in-bid-to-rescue-struggling-rupiah/247428"
+        },
+        {
+          "source_name": "Indonesia Investments",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQUtrcjlsaVNlNGFNa0pQMUthelNacWNfOVRQRkhENEpBWWFzTC1keWFhdWJORWd2b01GOGdiR0ttQThZQ3RUWjVNbjM3bHB0LVZQX0lWYTd3UHZxQ21VWXpMQ1IzN2pFRTl4TEU5bWpvNk91R19jZmcxZi1kUUlfcDFtaXJnYVl4UFZZSWhoblJlYVBVcnIzLUV1TmY0MUpvM2FkYUVHX01McXZuZ2RGak95RjZnY1VSb2lQNVF4NTRvdlF2ejhUWXZrX2xkRDNLQUVRZThvb08wLWJlMFBOQg?oc=5"
+        }
+      ],
+      "source_count": 4,
+      "merged_ids": [
+        "bb46d2df1fa1a9ff",
+        "794db186f8fdaf6a",
+        "f969e7dbf9404da4",
+        "4a9798e87ac576b8"
+      ],
+      "local_image": "images/bb46d2df1fa1a9ff.jpg"
+    },
+    {
+      "id": "e5053e34bc573067",
+      "url": "https://ijr.com/discover/indonesia-raises-rates-to-6-25-to-support-rupiah-93babfdc",
+      "source_id": "bing_policy",
+      "source_name": "Independent Journal Review",
+      "lang": "en",
+      "raw_title": "Indonesia raises rates to 6.25% to support rupiah",
+      "raw_summary": "Bank Indonesia raised its benchmark rate by 25 basis points to 6.25% for a second consecutive month, seeking to stabilize the weakening rupiah and keep inflation within its target amid global ...",
+      "image_url": "https://www.bing.com/th?id=ONUT.IeDg8XcmPriSah8PU0cB9Q&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-15T23:21:00+00:00",
+      "fetched_at": "2026-12-16T11:52:19.100202+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "印尼央行将基准利率提高至6.25%",
+      "summary": "印尼央行连续第二次将基准利率上调25个基点至6.25%，以稳定盾币并控制通胀。",
+      "importance": 4,
+      "tags_json": "[\"印尼央行\", \"盾币\"]",
+      "shock_level": "high",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"印尼央行\", \"盾币\", \"通胀\"]",
+      "first_shown_date": null,
+      "body_text": "Bank Indonesia raised its benchmark rate by 25 basis points to 6.25% for a second consecutive month, seeking to stabilize the weakening rupiah and keep inflation within its target amid global uncertainty. The move was unexpected by many market watchers and comes as Indonesia faces pressure from rising energy costs, fiscal concerns and potential investment outflows.\n\nRight-leaning outlets: Malay Mail frames the move as a bid to rescue the struggling rupiah.\n\nEvery figure the desk verified · share any card",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "印尼央行将基准利率上调25个基点至6.25%，这是连续第二个月上调，旨在稳定疲软的印尼盾并控制通胀，同时应对全球不确定性。这一举措令许多市场观察家感到意外，印尼正面临能源成本上升、财政担忧以及潜在投资外流的压力。\n\n右倾媒体：《马来邮报》将此举视为试图挽救疲弱的印尼盾。",
+      "tags": [
+        "印尼央行",
+        "盾币"
+      ],
+      "entities": [
+        "印尼央行",
+        "盾币",
+        "通胀"
+      ],
+      "detail_points": [],
+      "direct_url": "https://ijr.com/discover/indonesia-raises-rates-to-6-25-to-support-rupiah-93babfdc",
+      "related_sources": [
+        {
+          "source_name": "Independent Journal Review",
+          "url": "https://ijr.com/discover/indonesia-raises-rates-to-6-25-to-support-rupiah-93babfdc"
+        },
+        {
+          "source_name": "21财经",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQd20zaFo0V2d4dVh2VGgxSTc2VXp6VUhFdGczYkZycDltTjZBeEU0NjNzV1ZvN0VkV0tST2pFMmh0RkhJVTVYbjd5UUdra1hLamhTaDRtMEtUdDhVWl9pT0NMYTRaTXBkRGdBa3BrdEU5RWdQMXJsdzIxcUw0RTN0RUd6aFR1a0JPZExXeQ?oc=5"
+        },
+        {
+          "source_name": "Xinhua",
+          "url": "https://english.news.cn/20261216/d48cc2114fe14ed3aa4443fdbec7a5c9/c.html"
+        },
+        {
+          "source_name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-16/indonesia-hikes-key-rate-to-6-25-after-rupiah-tests-record-lows"
+        },
+        {
+          "source_name": "CNBC Indonesia 市场",
+          "url": "https://www.cnbcindonesia.com/market/20261216171942-19-794865/video-bi-rate-naik-jadi-625-ihsg-melemah-rupiah-menguat"
+        },
+        {
+          "source_name": "Tempo.co English",
+          "url": "https://en.tempo.co/read/2125789/why-bank-indonesia-raised-its-benchmark-rate-to-6-25-pct"
+        },
+        {
+          "source_name": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rRUt0MDh2OWtYUGtfLTRMQzFKVTZaa1RZeGNwbXI3U05IRGw5d1lmVzBFWTM1SjJnckhQME5hSWh2Q1hhVFk1M3Z3cGdqMjcybHM3dDZCU2tEbW5QTnNoaFhyQ2pQSUF0eGlTRzhZQmlJYlRad3c?oc=5"
+        },
+        {
+          "source_name": "AAstocks",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdVVlbjlSTGxWcm1mXzRZb0J2cDlnRUxrOWJPeXZ3ZEtoZGRPRHBVcTJGcTJ4dGI1Mm5Ua0ZEQ0pFZ2M3UE5jLS1UZFFoVzRnX0d0eUxxcXFMQlNXbjItd1JDTlVIdU9mX3c5UmpsUG5TVlRZZFRwMDQ2bmdybEZLbkkzbU11Zw?oc=5"
+        },
+        {
+          "source_name": "Shangbao Indonesia",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9QdkM3UFp0S3pZRWNUdDZWcjdzWm5jNnlFV0hoSUlkWDlKR0lzQlJhT19sbHJMN2hSLVJjVWZ2Y0ViYnVRbDFnUW5XSi1BZGJQSmFjNV91clpSUEdtZGU0WWJKbS1JUWlWY1B3eHVsakFtZVdYcUNmOUNR?oc=5"
+        }
+      ],
+      "source_count": 9,
+      "merged_ids": [
+        "e5053e34bc573067",
+        "cbf65f8e8875d010",
+        "61630d5e368bc871",
+        "5f4007a07c0cdb41",
+        "0b2ac119eadac8d2",
+        "e9b778feaeab67d5",
+        "70a4ac4f95cb539b",
+        "8c560ae14f4d6be0",
+        "2a94421af709217f",
+        "a32ffebf8249bb59",
+        "15f4063d0746a422",
+        "9efd4cbc39ec6ae2"
+      ],
+      "local_image": "images/e5053e34bc573067.jpg"
+    },
+    {
+      "id": "dab8286f975feddf",
+      "url": "https://www.cnbcindonesia.com/market/20261216161707-17-794840/jadi-prioritas-bi-qris-segera-bisa-dipakai-di-arab-saudi-uzbekistan",
+      "source_id": "cnbc_id_market",
+      "source_name": "CNBC Indonesia 市场",
+      "lang": "id",
+      "raw_title": "Jadi Prioritas BI! QRIS Segera Bisa Dipakai di Arab Saudi-Uzbekistan",
+      "raw_summary": "Bank Indonesia mempercepat pengembangan QRIS lintas negara dengan Arab Saudi dan Uzbekistan",
+      "image_url": "https://awsimages.detik.net.id/visual/2026/11/18/deputi-gubernur-bi-filianingsih-hendarta-saat-konferensi-hasil-rapat-dewan-gubernur-rdg-di-jakarta-rabu-18112026-1794989089123_169.jpeg?w=1200&q=90",
+      "published_at": "2026-12-16T11:20:00+00:00",
+      "fetched_at": "2026-12-16T11:52:19.100202+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "印尼央行加速QRIS跨境支付系统",
+      "summary": "印尼央行正加速QRIS跨境支付系统的开发，计划与沙特和乌兹别克斯坦签署协议。",
+      "importance": 4,
+      "tags_json": "[\"印尼央行\", \"沙特\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.6,
+      "policy_flag": true,
+      "entities_json": "[\"印尼央行\", \"沙特\", \"乌兹别克斯坦\"]",
+      "first_shown_date": null,
+      "body_text": "Jakarta, CNBC Indonesia - Bank Indonesia (BI) mempercepat pengembangan sistem pembayaran Quick Response Code Indonesian Standard (QRIS) lintas negara atau cross-border.\n\nDeputi Gubernur BI Filianingsih Hendarta mengatakan BI tengah memfinalisasi kerja sama penggunaan QRIS antar negara dengan Arab Saudi dan ditargetkan dapat segera memasuki tahap penandatanganan nota kesepahaman atau memorandum of understanding (MoU).\n\nProses finalisasi MoU antara BI dan Saudi Arabia Monetary Authority (SAMA) telah memasuki tahap akhir. BI berharap penandatanganan kesepakatan tersebut dapat dilakukan sebelum akhir 2026 atau paling lambat awal 2027.\n\n\"Saat ini kita sudah di tahap finalisasi antara BI dengan Saudi Arabia Monetary Authority. Mudah-mudahan di bulan ini sebelum akhir tahun atau paling tidak di awal itu kita sudah bisa signing MoU,\" ujar Filianingsih dalam konferensi pers hasil Rapat Dewan Gubernur (RDG) BI, di Thamrin, pada Rabu (16/12/2026).\n\nMenurut Filianingsih, kerja sama QRIS dengan Arab Saudi menjadi salah satu prioritas BI. Sebab, sistem pembayaran lintas negara tersebut diharapkan dapat mempermudah transaksi masyarakat Indonesia yang berkunjung ke Arab Saudi, khususnya jemaah haji dan umrah.\n\n\"QRIS dengan Saudi ini merupakan salah satu fokus kita. Jadi ini prioritas kita karena ini sangat mendukung jemaah kita, baik jemaah haji maupun jemaah umrah,\" jelasnya.\n\nSetelah penandatanganan MoU, kerja sama pembayaran lintas negara tersebut akan berlanjut ke tahapan teknis sebelum dapat diimplementasikan.\n\nFilianingsih juga menyampaikan bahwa BI tengah mempersiapkan kerja sama QRIS dengan Uzbekistan. Negara tersebut dinilai memiliki potensi sebagai salah satu destinasi tambahan bagi masyarakat Indonesia, terutama jemaah umrah yang mengikuti perjalanan lanjutan atau umrah plus.\n\nUntuk Uzbekistan, BI telah memasuki tahap finalisasi persiapan dan bersiap melakukan uji coba melalui skema production trial run.\n\nBI menargetkan proses sandboxing dapat dimulai pada akhir Desember 2026 hingga triwulan pertama 2027. Setelah tahapan uji coba selesai, implementasi diharapkan dapat dilakukan dalam waktu relatif dekat.\n\n\"Jadi kalau pertanyaannya kapan mulai, nah biasanya kita kalau habis uji coba itu kita dalam waktu dekat kita sudah bisa melakukan implementasi,\" kata Filianingsih.\n\nDalam uji coba tersebut, BI memperkirakan akan melibatkan enam penyedia jasa pembayaran (PJP) dari Indonesia.\n\nPengembangan QRIS lintas negara menjadi bagian dari upaya BI memperluas konektivitas sistem pembayaran Indonesia dengan negara lain.\n\nFilianingsih mengungkapkan, saat ini Indonesia telah memiliki enam koridor QRIS antarnegara. Penggunaannya juga menunjukkan perkembangan yang signifikan, terutama dari sisi transaksi wisatawan asing yang berkunjung ke Indonesia.\n\nBI mencatat transaksi QRIS lintas negara yang masuk ke Indonesia (inbound) mencapai 3,6 juta transaksi dengan nominal sekitar Rp1,02 triliun. Sementara itu, transaksi masyarakat Indonesia yang menggunakan QRIS di luar negeri (outbound) tercatat sebanyak 441.000 transaksi dengan nominal Rp175 miliar.\n\n\"Jadi lebih banyak kita menerima wisatawan yang datang ke Indonesia dengan menggunakan QRIS,\" ungkapnya.\n\nKe depan, pen",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "雅加达， CNBC印尼 - 印尼央行（BI）加快了快速响应代码印尼标准（QRIS）跨境支付系统的开发。\n\nBI副行长Filianingsih Hendarta表示，BI正与沙特阿拉伯的沙特阿拉伯货币局（SAMA）就跨境使用QRIS进行合作，并计划尽快进入协议签署阶段。\n\nBI与SAMA之间的协议最终化过程已进入尾声。BI希望能在2026年底前或最迟2027年初签署该协议。\n\n\"目前我们已经进入了BI与SAMA之间的最终化阶段。希望能在本月年底前或最迟明年年初完成协议签署。\" Filianingsih在BI行长委员会会议（RDG）后的新闻发布会上表示。\n\nFilianingsih指出，与沙特阿拉伯的QRIS合作是BI的一个优先事项。因为该跨境支付系统有望简化前往沙特阿拉伯的印尼民众的交易，特别是朝圣者和朝觐者。\n\n\"沙特阿拉伯的QRIS是我们的一项重点。这是我们的一项优先事项，因为它非常支持我们的朝圣者，无论是朝圣者还是朝觐者。\" 她补充道。\n\n在签署谅解备忘录后，跨境支付系统的合作将进入技术阶段，之后才能实施。\n\nFilianingsih 还表示，印尼央行正在筹备与乌兹别克斯坦的 QRIS 合作。该国被认为是一个具有潜力的额外目的地，特别是对于跟随后续旅程或‘朝觐加’的印尼朝圣者。\n\n对于乌兹别克斯坦，印尼央行已进入准备的最终阶段，并准备通过生产试运行方案进行测试。\n\n印尼央行的目标是在 2026 年底至 2027 年第一季度开始沙盒测试。在测试阶段完成后，实施预计将在相对较短的时间内进行。\n\n\"所以如果问什么时候开始，通常我们在完成测试后，很快就能进行实施，\" Filianingsih 说道。\n\n在测试中，印尼央行预计将涉及六家支付服务提供商（PJP）。",
+      "tags": [
+        "印尼央行",
+        "沙特"
+      ],
+      "entities": [
+        "印尼央行",
+        "沙特",
+        "乌兹别克斯坦"
+      ],
+      "detail_points": [
+        "印尼央行加速QRIS跨境支付系统，与沙特阿拉伯即将签署MoU，预计2026年底前或2027年初完成。",
+        "QRIS跨境支付系统将首先服务印尼朝圣者，特别是前往沙特的朝圣者。",
+        "BI正与乌兹别克斯坦商讨QRIS合作，预计2026年底至2027年初开始沙盒测试。"
+      ],
+      "direct_url": "https://www.cnbcindonesia.com/market/20261216161707-17-794840/jadi-prioritas-bi-qris-segera-bisa-dipakai-di-arab-saudi-uzbekistan",
+      "related_sources": [
+        {
+          "source_name": "CNBC Indonesia 市场",
+          "url": "https://www.cnbcindonesia.com/market/20261216161707-17-794840/jadi-prioritas-bi-qris-segera-bisa-dipakai-di-arab-saudi-uzbekistan"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "dab8286f975feddf"
+      ],
+      "local_image": "images/dab8286f975feddf.jpg"
+    },
+    {
+      "id": "1bb3673e824464e5",
+      "url": "https://www.cnbcindonesia.com/news/20261216180924-4-794876/pengusaha-tesktil-air-minum-kemasan-protes-kebijakan-nataru-karena-ini",
+      "source_id": "cnbc_id_news",
+      "source_name": "CNBC Indonesia 政经",
+      "lang": "id",
+      "raw_title": "Pengusaha Tesktil-Air Minum Kemasan Protes Kebijakan Nataru karena Ini",
+      "raw_summary": "Sektor usaha protes aturan kebijakan terutama soal angkutan Nataru 2026/2027. Ini alasannya.",
+      "image_url": "https://awsimages.detik.net.id/visual/2026/12/16/konferensi-pers-di-menara-kadin-jakarta-rabu-16122026-cnbc-indonesiaemir-yanwardhana-1797419418314_169.jpeg?w=1200&q=90",
+      "published_at": "2026-12-16T11:15:00+00:00",
+      "fetched_at": "2026-12-16T11:52:19.100202+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "纺织-包装水行业抗议Nataru政策",
+      "summary": "纺织-包装水行业抗议2026/2027年Nataru政策，认为新规定比往年更严格。",
+      "importance": 4,
+      "tags_json": "[\"纺织-包装水行业\", \"Nataru政策\"]",
+      "shock_level": "medium",
+      "sentiment": "negative",
+      "sentiment_score": 0.4,
+      "policy_flag": true,
+      "entities_json": "[\"纺织-包装水行业\", \"Nataru政策\", \"APSyFI\"]",
+      "first_shown_date": null,
+      "body_text": "Jakarta, CNBC Indonesia - Beberapa sektor usaha melakukan protes terhadap aturan pembatasan angkutan periode Natal dan Tahun Baru (Nataru) 2026/2027. Sebabnya aturan ini berbeda dari tahun sebelumnya. Aturan kali ini, berlangsung lebih lama dari periode Nataru tahun - tahun lalu, yang berlangsung dari tanggal 18 Desember 2026 - 5 Januari 2027.\n\nMenurut Ketua Umum Asosiasi Produsen Serat & Benang Filamen Indonesia (APSyFI) Redma Gita Wirawasta menjelaskan aturan ini berlangsung hingga 19 hari dan berlangsung secara penuh. Sementara aturan sebelumnya hanya hanya 11 hari dengan waktu jeda.\n\n\"Kenapa kita hari ini, teman-teman agak kencang menghadapi hal ini masalahnya 19 hari terlalu lama ini paling lama dari peraturan sebelumnya,\" kata Redma, dalam konferensi pers di Menara Kadin, Jakarta, Rabu (16/12/2026).\n\nDalam kesempatan juga dihadiri beberapa perwakilan sektor industri lain seperti Asosiasi Pertekstilan Indonesia (API), Asosiasi Industri Besi dan Baja Indonesia, Asosiasi Pengusaha Truk Indonesia, Himpunan Industri Mebel dan Kerajinan Indonesia, Perkumpulan Pengusaha Air Dalam Kemasan Nusantara, dan lainnya.\n\nMenurutnya hal ini memberikan kerugian yang besar bagi sektor usaha dan negara. Pelarangan angkutan barang dari dan ke pelabuhan menyebabkan kegiatan ekspor - impor terhenti selama 19 hari, yang menyebabkan adanya penumpukan kontainer di pelabuhan.\n\n\"Akan terjadi kongesti di pelabuhan di hari ke 7 dengan dampak kemacetan di sekitar pelabuhan selama 1 bulan berikutnya akibat penumpukan 700.000 teus kontainer di pelabuhan, dan 700.000 teus tambahan pasca tanggal 5 Januari 2027,\" katanya.\n\nKondisi ini akan menjadi sebab peningkatan dweling time dan menjadi tambahan biaya logistik yang sangat tinggi,\" tambahnya.\n\nDari sisi ekonomi, dia menjabarkan negara bakal kehilangan devisa ekspor mencapai US$ 20 miliar dengan tambahan besaran penalti atau denda atas keterlambatan dan pembatalan order ekspor. Hal ini akan menjadi beban industri dan kepercayaan Indonesia di hadapan pebisnis internasional.\n\n\"Kondisi ini juga menyebabkan kehilangan pendapatan dari sektor pajak sekitar Rp50 triliun, sehingga peraturan ini tidak sejalan dengan upaya pemerintah dalam meningkatkan pendapatan pajak, menahan laju tren PHK,\" tuturnya.\n\nLebih lanjut, menurutnya dari sisi manufaktur kegiatan distribusi bahan baku akan terhenti, sehingga operasional industri akan terhenti secara nasional. Hal ini akan membuat kerugian besar bagi perusahaan maupun karyawan.\n\nRedma juga mengatakan protes ini juga disampaikan melalui surat resmi terhadap kementerian dan lembaga terkait, termasuk ke Presiden RI Presiden Prabowo Subianto. Hanya saja menurutnya prosesnya berlangsung disebut menemui jalan buntu. Padahal menurutnya ada 20 juta orang tenaga kerja yang terlibat dalam kegiatan ekonomi terhenti akibat aturan ini.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "雅加达， CNBC 印度尼西亚 - 一些行业部门对2026/2027年圣诞节和新年（Nataru）期间的运输限制规定进行了抗议。原因是这项规定与往年不同。此次规定持续时间比往年Nataru期间更长，从2026年12月18日到2027年1月5日，共持续19天，而往年规定只有11天，中间有休息时间。\n\n印尼纤维纱线生产商协会（APSyFI）会长雷玛·吉塔·维拉瓦斯塔解释说，此次规定持续时间过长，是导致抗议的原因。“我们今天为什么如此激烈地反对这个问题，因为19天的时间比之前的任何规定都要长得多，”雷玛在雅加达卡迪纳大厦举行的新闻发布会上说，时间是2026年12月16日。\n\n此次抗议还吸引了其他一些行业代表的参与，包括印度尼西亚纺织协会（API）、印度尼西亚钢铁和钢铁制品协会、印度尼西亚卡车企业家协会、印度尼西亚家具和工艺品联合会、印度尼西亚包装水企业家协会联合会等。\n\n他表示，这一规定给企业和国家带来了巨大的损失。禁止从和到港口的货物运输导致出口-进口活动在19天内完全停止，从而导致港口集装箱堆积。\n\n“在第7天，港口将出现拥堵，随后一个月内，由于70万个标准箱的堆积，以及1月5日之后的70万个额外标准箱，港口周围将出现交通拥堵，”他说。\n\n这种情况将导致通关时间增加，并带来非常高的物流成本，”他补充说。”\n\n从经济角度来看，国家将失去约200亿美元的出口外汇，加上因延误和取消出口订单而产生的罚款。这将给行业带来负担，并削弱印尼在国际商界中的信誉。”\n\n此外，他还指出，这将导致税收收入减少约500万亿印尼盾，因此这项规定与政府增加税收收入的努力背道而驰，无法遏制裁员趋势。”\n\n此外，从制造业的角度来看，原材料的分发活动将停止，这将使全国工业运营陷入停滞。这将给公司和员工带来巨大损失。”\n\nRedma还表示，抗议活动也通过正式信函提交给了相关部门，甚至总统普拉博沃·苏比安托。然而，据他所说，这一过程遇到了瓶颈。据他估计，有2000万人因这项规定而陷入经济活动停滞。”",
+      "tags": [
+        "纺织-包装水行业",
+        "Nataru政策"
+      ],
+      "entities": [
+        "纺织-包装水行业",
+        "Nataru政策",
+        "APSyFI"
+      ],
+      "detail_points": [
+        "纺织-包装水行业抗议Nataru政策，新政策比往年更长，持续19天，导致物流中断和集装箱堆积。",
+        "禁止货物在Nataru期间进出港口，预计造成约20亿美元的出口损失和50万亿印尼盾的税收损失。",
+        "该政策可能损害印尼的国际贸易地位和经济利益。"
+      ],
+      "direct_url": "https://www.cnbcindonesia.com/news/20261216180924-4-794876/pengusaha-tesktil-air-minum-kemasan-protes-kebijakan-nataru-karena-ini",
+      "related_sources": [
+        {
+          "source_name": "CNBC Indonesia 政经",
+          "url": "https://www.cnbcindonesia.com/news/20261216180924-4-794876/pengusaha-tesktil-air-minum-kemasan-protes-kebijakan-nataru-karena-ini"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "1bb3673e824464e5",
+        "70225667032d9166"
+      ],
+      "local_image": "images/1bb3673e824464e5.jpg"
+    },
+    {
+      "id": "cbf10f9dfa49a5c2",
+      "url": "https://www.cnbcindonesia.com/news/20261216180055-4-794872/wapres-amran-tancap-gas-benahi-masalah-papua-ini-rinciannya",
+      "source_id": "cnbc_id_news",
+      "source_name": "CNBC Indonesia 政经",
+      "lang": "id",
+      "raw_title": "Wapres Amran Tancap Gas Benahi Masalah Papua, Ini Rinciannya",
+      "raw_summary": "Wakil Presiden Amran Sulaiman mengambil keputusan strategis usai blusukan di Papua. Ini keputusannya.",
+      "image_url": "https://awsimages.detik.net.id/visual/2026/12/15/wakil-presiden-ri-andi-amran-sulaiman-saat-silaturahmi-dengan-jajaran-kementan-dan-bapanas-di-auditorium-kementan-jakarta-sela-1797307745566_169.jpeg?w=1200&q=90",
+      "published_at": "2026-12-16T11:05:56+00:00",
+      "fetched_at": "2026-12-16T11:52:19.100202+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "society",
+      "title": "副总统Amran前往Papua进行灾后重建",
+      "summary": "印尼副总统Amran前往Papua进行灾后重建工作，计划投入796亿印尼盾用于基础设施修复。",
+      "importance": 4,
+      "tags_json": "[\"印尼副总统Amran\", \"Papua\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.7,
+      "policy_flag": true,
+      "entities_json": "[\"印尼副总统Amran\", \"Papua\", \"灾后重建\"]",
+      "first_shown_date": null,
+      "body_text": "Jakarta, CNBC Indonesia - Wakil Presiden RI Andi Amran Sulaiman langsung tancap gas menindaklanjuti hasil kunjungannya ke Papua, khususnya Wamena. Pemerintah menyiapkan anggaran Rp796 miliar untuk pemulihan wilayah terdampak, mulai dari pembangunan rumah, pasar, gereja hingga perbaikan jaringan telekomunikasi.\n\nAmran mengatakan, langkah tersebut merupakan tindak lanjut arahan Presiden Prabowo Subianto. Pemerintah juga mulai merealisasikan bantuan alat dan mesin pertanian (alsintan) untuk mendukung aktivitas ekonomi masyarakat setempat.\n\n\"Ini atas arahan Bapak Presiden, kami sudah laporkan ke beliau, bahwa solusi jangka pendek, yaitu Rp796 miliar itu kita realisasikan. kita sekarang sudah bekerja,\" ujar Amran dalam konferensi pers di kompleks Istana Wakil Presiden, Jakarta, Rabu (16/12/2026).\n\nDia mengatakan, sejumlah alsintan yang dijanjikan saat kunjungan sebelumnya telah tiba di Wamena menggunakan pesawat Hercules. Sementara itu, peralatan tambahan akan dikirim melalui kapal TNI Angkatan Laut.\n\n\"Nanti masih ada peralatan banyak kita kirim melalui kapal angkatan laut, insyaallah 5 hari, (atau) 1 minggu sudah tiba juga, dan minggu depannya sudah operasi, membuka lapangan kerja, kemudian tanam kopi, padi, hortikultura. Ini jangka pendek,\" katanya.\n\nSelain pemulihan infrastruktur, pemerintah menyiapkan strategi jangka panjang melalui investasi dan pengembangan potensi ekonomi lokal, terutama komoditas kopi.\n\nAmran mengungkapkan, kopi dari Wamena, Papua Pegunungan, memiliki permintaan pasar yang besar. Bahkan, permintaan yang diterima pemerintah disebut mencapai 100.000 ton dengan nilai sekitar Rp20 triliun.\n\n\"Permintaan kopi-kopi Wamena, Papua Pegunungan terbaik dunia. Permintaannya itu sampai 100.000 ton nilainya Rp20 triliun. Ini yang kita kejar ke depan, 3-4 tahun, 5 tahun kita kejar ke depan,\" jelas dia.\n\nUntuk mengejar peluang tersebut, pemerintah berencana menggandakan penanaman kopi mulai Januari mendatang. Amran menegaskan, perkebunan tersebut nantinya menjadi milik masyarakat Papua, sementara pembangunan industri pengolahannya akan dilakukan oleh BUMN.\n\n\"Januari, sekarang sebelumnya sudah tanam, Januari kita tambah dua kali lipat tanaman kopi, dan yang melakukan adalah saudara kita. Ini adalah miliknya mereka. Jadi masyarakat yang punya, bukan industri, tapi dia yang punya nanti industrinya dibangun oleh BUMN. Ini clear,\" jelas Amran.\n\nMenurutnya, pengembangan komoditas unggulan tersebut diharapkan menjadi solusi permanen untuk meningkatkan kesejahteraan masyarakat, sekaligus membuka lapangan kerja.\n\nBahkan, pemerintah memperkirakan pengembangan investasi dan pembukaan lapangan kerja di seluruh Papua berpotensi menyerap sekitar 100.000 tenaga kerja.\n\n\"Kita estimasi membangun saja pengangguran di sana, kita hitung totalnya itu Papua 134.000 ya, dihitung tadi enam provinsi. Kalau kita buka 100.000 seluruh Papua, pengangguran selesai,\" ungkapnya.\n\nSelain pemulihan di Wamena, pemerintah juga menyiapkan pembangunan infrastruktur jalan di Provinsi Papua Tengah dengan anggaran Rp1,9 triliun.\n\nAmran mengatakan, proyek tersebut akan segera dikerjakan setelah mendapatkan persetujuan Presiden Prabowo. Pembangunan jalan diharapkan dapat menekan bi",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "雅加达， CNBC印尼 - 印尼副总统安迪·阿曼·苏莱曼迅速跟进其对 Papua 的访问，特别是 Wamena 地区。政府已准备拨款796亿印尼盾用于受灾地区的恢复工作，包括建设房屋、市场、教堂以及修复电信网络。\n\n阿曼表示，这些措施是根据总统普拉博沃·苏比安托的指示进行的。政府也开始实施农业机械（Alsintan）援助，以支持当地社区的经济活动。\n\n\"这是根据总统先生的指示，我们已经向他汇报，短期解决方案796亿印尼盾已经落实。我们现在已经开始工作，\"阿曼在雅加达副总统官邸举行的新闻发布会上说，日期为2026年12月16日。\n\n他表示，在之前的访问中承诺提供的农业机械已经通过军用运输机赫尔墨斯号运抵 Wamena。而额外的设备将通过海军船只运送。\n\n\"接下来，我们还将通过海军船只运送大量设备，预计5天或1周内到达，然后在下周开始运营，创造就业机会，种植咖啡、水稻和园艺作物。这属于短期措施，\"他说。\n\n除了基础设施的恢复，政府还制定了长期策略，通过投资和开发当地经济潜力，特别是咖啡等商品。\n\n阿敏表示，瓦梅纳山地巴布亚地区的咖啡市场需求很大。政府甚至收到的市场需求达到10万吨，价值约20万亿印尼盾。\n\n\"瓦梅纳山地巴布亚的咖啡是世界上最好的。市场需求达到10万吨，价值约20万亿印尼盾。这是我们未来要追求的目标，3到4年，5年内我们要追求这个目标，\" 他解释道。\n\n为了抓住这些机会，政府计划从明年1月开始将咖啡种植面积翻倍。阿敏强调，这些种植园最终将属于巴布亚民众，而加工工业的建设将由国企负责。\n\n\"从1月开始，现在已经有种植，1月我们将种植面积增加一倍，这将由我们的同胞来完成。这是他们的财产。所以是民众拥有，而不是工业，但将来工业将由国企建设。这是明确的，\" 阿敏解释道。\n\n他表示，发展这一特色产品有望成为永久性解决方案，以提高民众福祉，同时创造就业机会。\n\n政府预计，整个巴布亚的投资和发展就业机会的开发潜力可以吸收约10万人的劳动力。",
+      "tags": [
+        "印尼副总统Amran",
+        "Papua"
+      ],
+      "entities": [
+        "印尼副总统Amran",
+        "Papua",
+        "灾后重建"
+      ],
+      "detail_points": [
+        "印尼副总统Amran前往Papua进行灾后重建，政府拨款796亿印尼盾用于基础设施修复。",
+        "政府计划通过提供农业机械支持当地经济活动，首批机械已通过飞机运抵Wamena。",
+        "政府将投资咖啡产业，目标是未来3-5年内实现100万吨咖啡产量，价值约20万亿印尼盾。"
+      ],
+      "direct_url": "https://www.cnbcindonesia.com/news/20261216180055-4-794872/wapres-amran-tancap-gas-benahi-masalah-papua-ini-rinciannya",
+      "related_sources": [
+        {
+          "source_name": "CNBC Indonesia 政经",
+          "url": "https://www.cnbcindonesia.com/news/20261216180055-4-794872/wapres-amran-tancap-gas-benahi-masalah-papua-ini-rinciannya"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "cbf10f9dfa49a5c2"
+      ],
+      "local_image": "images/cbf10f9dfa49a5c2.jpg"
+    },
+    {
+      "id": "a61970893b2ebe6c",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZ3E2Q3NrcUlxQ3N3bVJUVDctTjk3S0RZZllXVkpnQ1duNUdUWXIzRzUzZmtKT0tCbDVWaXVnNFFqN3YteFhqdXNyVDY4SVAwSXNhZzZYTmdBemgyeWQ5VTJzOU5JMFNGbnpIQVBHcl9ZcWEyR3JSV0gzdHdnOHcxNlJ1QTBiVm82RUY4Si1UT1I2THhZdV9zb0FtdFU3UQ?oc=5",
+      "source_id": "gnews_en_policy",
+      "source_name": "Jakarta Globe",
+      "lang": "en",
+      "raw_title": "Bank Indonesia Targets QRIS Deal With Saudi Arabia by Early 2027",
+      "raw_summary": "",
+      "image_url": "https://www.bing.com/th?id=ONUT.mDPiq6sOca2NGbrye5KTeQ&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-16T10:29:00+00:00",
+      "fetched_at": "2026-12-16T11:52:19.100202+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "印尼央行目标2027年初与沙特达成QRIS协议",
+      "summary": "印尼央行计划在2027年初与沙特达成QRIS（快速支付系统）协议。",
+      "importance": 4,
+      "tags_json": "[\"Bank Indonesia\", \"Saudi Arabia\"]",
       "shock_level": "medium",
       "sentiment": "neutral",
       "sentiment_score": 0.3,
       "policy_flag": true,
-      "entities_json": "[\"印尼\", \"美国\", \"ART关税\"]",
+      "entities_json": "[\"Bank Indonesia\", \"Saudi Arabia\", \"QRIS\"]",
       "first_shown_date": null,
-      "body_text": "Jakarta, CNBC Indonesia - Pemerintah Indonesia secara resmi menandatangani amendemen perjanjian perdagangan resiprokal atau agreement on reciprocal trade (ART) dengan Amerika Serikat.\n\nPenandatanganan ini dilakukan di sela Konferensi Tingkat Tinggi (KTT) Group of 20 di Miami, Amerika Serikat pada 15 Desember 2026.\n\nMelalui amandemen ini, kedua negara menyepakati penyempurnaan kerangka tarif yang memberikan perlakuan lebih kompetitif bagi produk Indonesia, yakni tetap menjadi 19%, sebagaimana kesepakatan sebelumnya pada Februari lalu.\n\nMeski begitu, besaran tarif yang ditetapkan ini sudah jauh menurun dibanding awal penetapan pada April 2025 oleh pemerintahan Presiden AS Donald Trump sebesar 32%.\n\nSelain itu, pengecualian tarif tambahan bagi produk-produk unggulan Indonesia seperti minyak kelapa sawit (CPO), karet alam, kopi, dan kakao tetap dipertahankan dalam kerangka perjanjian ini.\n\nAdapun, amandemen ini memberikan landasan yang lebih kuat bagi Pemerintah Indonesia dalam menindaklanjuti proses investigasi Section 301 bersama Pemerintah Amerika Serikat. Sebab, proses keputusan akhir (final determination) Section 301 dari pihak USTR masih tetap berjalan dan dijadwalkan paling lambat Maret 2027.\n\n\"Bagi Pemerintah Indonesia, penyelesaian amendemen agreement on reciprocal trade memiliki arti strategis dalam memperkuat kepastian dan prediktabilitas kebijakan perdagangan di tengah meningkatnya ketidakpastian ekonomi global,\" ujar Airlangga dalam siaran pers, Rabu (16/12/2026).\n\nPerundingan perdagangan antara Indonesia dan Amerika Serikat dimulai sejak April 2025, menyusul kebijakan tarif resiprokal yang diumumkan Presiden Amerika Serikat Donald Trump.\n\nMelalui negosiasi yang panjang, Indonesia menurunkan tarif resiprokal Amerika Serikat terhadap produk Indonesia dari 32% menjadi 19%. Kesepakatan tersebut kemudian dikukuhkan melalui penandatanganan agreement on reciprocal trade oleh Airlangga dan USTR Ambassador Jamieson Greer.\n\nHal ini juga diikuti dengan penandatanganan pernyataan bersama mengenai implementasi agreement on reciprocal trade oleh Presiden Prabowo Subianto dan Presiden AS Donald Trump di Washington D.C pada 19 Februari 2026.\n\nKesepakatan awal tidak hanya mengatur besaran tarif, tetapi juga memberikan pengecualian tarif untuk sejumlah produk unggulan Indonesia, seperti minyak kelapa sawit, karet, kopi, dan kakao. Selain itu, produk tekstil Indonesia juga mendapatkan peluang perlakuan tarif yang lebih baik.\n\nNamun, pada 11 Maret 2026, Pemerintah Amerika Serikat melalui USTR memulai investigasi berdasarkan Section 301 terhadap sejumlah mitra dagang, termasuk Indonesia. Investigasi ini terkait isu kelebihan kapasitas produksi di sektor manufaktur.\n\nKemudian pada 25 November 2026, USTR mengusulkan pengenaan tarif hingga 18% terhadap produk Indonesia, meski tetap ada pengecualian untuk beberapa produk.\n\nHal ini mendorong Pemerintah Indonesia untuk kembali berunding agar perubahan kebijakan tarif Amerika Serikat tetap memperhatikan kesepakatan yang sudah ada dalam agreement on reciprocal trade sebelumnya.\n\nDalam perundingan amendemen agreement on reciprocal trade, Pemerintah Indonesia meminta kepastian batas atas tarif tambahan yang dapat",
+      "body_text": "Jakarta. Bank Indonesia (BI) is accelerating preparations for a cross-border digital payment agreement with Saudi Arabia’s central bank, allowing Indonesian pilgrims to use their domestic payment applications for transactions during the Hajj and Umrah pilgrimages.\n\nBI Deputy Governor Filianingsih Hendarta said on Wednesday that a memorandum of understanding (MoU) with the Saudi central bank was in the final stages of preparation, with the agreement expected to be signed before the end of 2026 or by early 2027 at the latest.\n\nThe partnership will enable cross-border transactions using the Quick Response Code Indonesian Standard (QRIS), Indonesia’s standardized QR-based payment system.\n\n“This is a priority for us because it will greatly benefit our pilgrims, both those performing Hajj and Umrah,” Filianingsih said at a press conference in Jakarta.\n\nShe explained that cross-border QRIS cooperation requires an agreement between the respective central banks before proceeding to technical trials and commercial implementation.\n\nOnce the system becomes operational, Indonesians visiting Saudi Arabia will be able to use compatible domestic payment applications to make purchases at participating merchants in the kingdom.\n\nCurrency conversion will take place automatically, allowing Indonesian customers to pay in rupiah while Saudi merchants receive payments in their local currency.\n\nThe arrangement is expected to reduce pilgrims’ reliance on cash and the need to exchange currency before making purchases in Saudi Arabia.\n\nHowever, BI has yet to announce a definitive launch date for the service.\n\nThe planned expansion into Saudi Arabia could significantly broaden the use of QRIS among Indonesian travelers, particularly given the large number of Indonesians undertaking religious pilgrimages to the kingdom each year.\n\nFor the 2027 Hajj season, Indonesia has secured a quota of 221,000 pilgrims.\n\nExpanding Indonesia’s Cross-Border Payment Network Beyond Saudi Arabia, BI is also preparing to establish QRIS connectivity with Uzbekistan, an increasingly popular religious tourism destination among Indonesians.\n\nFilianingsih said cross-border QR payment services could become operational relatively quickly once the necessary technical trials had been successfully completed.\n\n“Usually, once we have completed the trials, we can proceed with implementation shortly afterward,” she said.\n\nMeanwhile, Hong Kong visitors to Indonesia are expected to be able to make QR-based payments at participating Indonesian merchants starting in the third week of December 2026.\n\nIndonesia currently has QRIS payment partnerships with six countries: Thailand, Malaysia, Singapore, Japan, South Korea, and China.\n\nBI is also exploring opportunities to establish similar arrangements with India, Vietnam, and Australia.\n\nBI recorded 3.6 million cross-border QRIS transactions by international visitors in Indonesia, with a combined value of Rp 1.02 trillion ($55.4 million).\n\nMeanwhile, Indonesians made 441,000 QRIS transactions overseas, totaling Rp 175 billion ($9.5 million).",
       "summary_basis": "fulltext",
       "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "雅加达， CNBC印尼 - 印尼政府正式签署与美国的双边贸易协定修正案或互惠贸易协定（ART）修正案。\n\n签署仪式于2026年12月15日在美国迈阿密举行的二十国集团峰会期间举行。\n\n通过此次修正案，两国同意完善关税框架，使印尼产品更具竞争力，关税维持在19%，与去年2月的协议一致。\n\n尽管如此，这一关税水平相比美国前总统唐纳德·特朗普政府于2025年4月首次设定的32%已经有了显著下降。\n\n此外，对印尼优势产品如棕榈油、天然橡胶、咖啡和可可的额外关税豁免仍然保留在该协定框架内。\n\n此次修正案为印尼政府继续与美国政府进行301条款调查提供了更强有力的基础。因为美国贸易代表办公室（USTR）的最终决定（最终裁定）过程仍在进行中，并计划最迟于2027年3月完成。\n\n“对于印尼政府而言，双边贸易协定修正案的达成具有战略意义，有助于增强贸易政策的确定性和可预测性，尤其是在全球经济不确定性加剧的背景下，”Airlangga 在新闻稿中表示，日期为 2026 年 12 月 16 日星期三。\n\n美国与印尼的贸易谈判始于 2025 年 4 月，随后美国总统唐纳德·特朗普宣布了互惠关税政策。\n\n经过长时间的谈判，印尼将美国互惠关税从 32% 降低至 19%。该协议随后通过 Airlangga 和美国贸易代表杰米森·格莱尔签署互惠贸易协定而正式确定。\n\n随后，印尼总统普拉博沃·苏比安托和美国总统唐纳德·特朗普于 2026 年 2 月 19 日在华盛顿特区签署了关于实施互惠贸易协定的联合声明。\n\n最初的协议不仅规定了关税水平，还为一些印尼特色产品提供了关税豁免，包括棕榈油、橡胶、咖啡和可可。此外，印尼纺织品也获得了更优惠的关税待遇。\n\n然而，2026 年 3 月 11 日，美国贸易代表根据第 301 条对包括印尼在内的多个贸易伙伴展开了调查，其中包括制造业产能过剩问题。",
+      "resolved_url": "https://jakartaglobe.id/business/bank-indonesia-targets-qris-deal-with-saudi-arabia-by-early-2027",
+      "body_zh": "雅加达。印尼央行（BI）正在加快与沙特中央银行达成跨境数字支付协议的准备工作，允许印尼朝圣者在朝圣期间使用国内支付应用程序进行交易。\n\n印尼央行副行长Filianingsih Hendarta在周三的新闻发布会上表示，与沙特中央银行的谅解备忘录（MoU）正处于最终准备阶段，协议预计将在2026年底前或最晚于2027年初签署。\n\n该伙伴关系将使跨境交易能够使用快速响应码印尼标准（QRIS），这是印尼标准化的基于二维码的支付系统。\n\n‘这对我们来说是一个优先事项，因为它将大大造福我们的朝圣者，无论是进行朝圣还是朝觐。’Filianingsih在雅加达举行的新闻发布会上说。\n\n她解释说，跨境QRIS合作需要在进行技术试验和商业实施之前，由各自中央银行达成协议。\n\n一旦系统投入运营，前往沙特阿拉伯的印尼人将能够使用兼容的国内支付应用程序在参与商户处进行购买。\n\n货币兑换将自动进行，允许印尼客户用印尼盾支付，而沙特商家则以当地货币收款。\n\n该安排有望减少朝圣者对现金的依赖，并减少他们在前往沙特阿拉伯购物前兑换货币的需要。\n\n然而，印尼央行尚未宣布该服务的确切启动日期。\n\n计划将QRIS扩展到沙特阿拉伯可能会显著扩大印尼游客使用QRIS的范围，尤其是考虑到每年有大量印尼人前往该王国进行宗教朝圣。\n\n对于2027年的朝觐季节，印尼已获得22.1万名朝圣者的配额。\n\n印尼跨境支付网络的扩展，印尼央行还计划与日益受到印尼人欢迎的宗教旅游目的地乌兹别克斯坦建立QRIS连接。",
+      "tags": [
+        "Bank Indonesia",
+        "Saudi Arabia"
+      ],
+      "entities": [
+        "Bank Indonesia",
+        "Saudi Arabia",
+        "QRIS"
+      ],
+      "detail_points": [
+        "印尼央行正加速与沙特央行达成QRIS跨境支付协议，预计2026年底前或2027年初签署协议。",
+        "该协议将允许印尼朝圣者使用国内支付应用在沙特进行交易。",
+        "印尼央行正准备与乌兹别克斯坦建立QRIS跨境支付连接。",
+        "该协议有望减少朝圣者对现金的依赖，并简化货币兑换过程。"
+      ],
+      "direct_url": "https://jakartaglobe.id/business/bank-indonesia-targets-qris-deal-with-saudi-arabia-by-early-2027",
+      "related_sources": [
+        {
+          "source_name": "Jakarta Globe",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZ3E2Q3NrcUlxQ3N3bVJUVDctTjk3S0RZZllXVkpnQ1duNUdUWXIzRzUzZmtKT0tCbDVWaXVnNFFqN3YteFhqdXNyVDY4SVAwSXNhZzZYTmdBemgyeWQ5VTJzOU5JMFNGbnpIQVBHcl9ZcWEyR3JSV0gzdHdnOHcxNlJ1QTBiVm82RUY4Si1UT1I2THhZdV9zb0FtdFU3UQ?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "a61970893b2ebe6c"
+      ],
+      "local_image": "images/a61970893b2ebe6c.jpg"
+    },
+    {
+      "id": "d04d075cf7fb5a8b",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSWpTcHViOTlqWUJkc2pSRHNmN0VCSEw1ZVRELTRESVlqQjMyN21xTkdqOUExYW9KMmYyazlBSU5VbVlzdXlWLWFndTduUkQ5SkhPOGpwcnZxQ2swbDVpclE2U296bVcycmtsMGViYmcza3Rxck9sYWdsbEktZUNSMnpYVVFJZUM5TVQ5d3JidGxwV1dGSTF2NFpTUVZ3cjh2WVhNamR3RlRzdm42?oc=5",
+      "source_id": "gnews_en_politics",
+      "source_name": "The Straits Times",
+      "lang": "en",
+      "raw_title": "Indonesian police probe Presidential Palace circle in treason case",
+      "raw_summary": "",
+      "image_url": "https://www.bing.com/th?id=ONUT.uym-sCBCWfzXvD9GNQp7zg&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-16T10:05:00+00:00",
+      "fetched_at": "2026-12-16T11:52:19.100202+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "politics",
+      "title": "印尼警方调查总统府圈子叛国案",
+      "summary": "印尼警方正在调查一起涉及总统府圈子的叛国案。",
+      "importance": 4,
+      "tags_json": "[\"印尼警方\", \"总统府\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"印尼警方\", \"总统府\", \"叛国案\"]",
+      "first_shown_date": null,
+      "body_text": "Sign up now: Get insights on Asia's fast-moving developments\n\nFive people linked to Indonesia’s Presidential Palace were reportedly in a WhatsApp group with three senior police officers seeking details on President Prabowo Subianto’s health, meetings and activities.\n\nJAKARTA – Indonesia’s National Police are investigating five individuals linked to the country’s Presidential Palace, in the latest development into the treason scandal implicating former top cop Listyo Sigit Prabowo.\n\nInvestigators said the five persons were in the same WhatsApp messaging group “Garda Melati” with three senior police officers, who allegedly used the chat group to look for information about Indonesian President Prabowo Subianto’s health, meetings and activities.\n\nWhile the five persons from the Palace remain a witness, the three police officers, Dedy Murti, Rio Wahyu Anggoro and Eko Prasetyo, were named suspects for involvement in the plot to undermine public confidence in Prabowo’s government.\n\n“We have questioned the five individuals from the Palace circle about how they gather information,” Criminal Investigation Agency director of general crimes Susatyo Purnomo Condro told a press briefing on Dec 15.\n\nHe did not reveal the identities of the five Palace workers.\n\nThe latest development brings the total number of suspects in the case to nine, including Listyo, the second-longest serving chief in the history of the police force, Ahrie Sonta Nasution and Iman Imanuddin.\n\nAll have been fired from the police force.\n\nAhrie and Iman were also allegedly members of the chat group.\n\nThe case emerged in November following an investigation into alleged illegal wiretapping involving Listyo and several other generals, who were arrested in one of the biggest recent scandals to hit the country.\n\nListyo and his associates allegedly wiretapped phones belonging to Prabowo as well as government officials, politicians, businesspeople, activists and journalists.\n\nAfter being removed as police chief in a Cabinet reshuffle on Oct 1, Listyo was appointed presidential chief of staff, only to be dismissed a month later on Nov 4 following the wiretapping scandal. THE JAKARTA POST/ASIA NEWS NETWORK",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "https://www.straitstimes.com/asia/se-asia/indonesian-police-probe-presidential-palace-circle-in-treason-case",
+      "body_zh": "订阅现在：了解亚洲快速发展的最新动态\n\n有五人与印尼总统府有关，他们被指在WhatsApp群组“Garda Melati”中与三名高级警官交流，寻求有关总统普拉博沃·苏比安托的健康状况、会议和活动的信息。\n\n雅加达 – 印尼国家警察正在调查与总统府有关的五人，这是关于前高级警官利斯托·西吉特·普拉博沃涉及叛国案的最新进展。\n\n调查人员表示，这五人与三名高级警官在同一个WhatsApp聊天群组“Garda Melati”中，这些警官据称利用该聊天群组寻找有关印尼总统普拉博沃·苏比安托的健康状况、会议和活动的信息。\n\n虽然这五人来自总统府圈子仍被视为证人，但三名警官德迪·穆尔蒂、里奥·瓦赫尤·安格戈罗和埃科·帕拉西约被列为涉嫌参与破坏公众对普拉博沃政府信心的阴谋的嫌疑人。\n\n“我们已经询问了来自总统府圈子的五人，了解他们是如何收集信息的，”刑事调查局一般犯罪部门负责人苏萨托约·普尔诺莫·康多在12月15日的新闻发布会上表示。\n\n他没有透露这五名宫内工作人员的身份。\n\n最新进展使案件中的嫌疑人总数达到九人，其中包括Listyo，他是历史上在职时间第二长的警官，Ahrie Sonta Nasution和Iman Imanuddin。\n\n所有涉案人员已被开除出警队。\n\nAhrie和Iman也被指控是聊天群组的成员。\n\n此案于11月在调查涉及Listyo和其他几名将军的非法窃听事件后浮出水面，这些将军中有几人在最近最大的丑闻之一中被捕。\n\nListyo和他的同伙涉嫌窃听了普拉博沃以及政府官员、政治家、商人、活动人士和记者的电话。",
+      "tags": [
+        "印尼警方",
+        "总统府"
+      ],
+      "entities": [
+        "印尼警方",
+        "总统府",
+        "叛国案"
+      ],
+      "detail_points": [
+        "印尼警方调查总统府圈子涉嫌叛国案，五名与总统府有关人士被列为证人，三名警察被列为嫌疑人。",
+        "调查发现，这些人与三名高级警察在WhatsApp群聊中寻求总统健康、会议和活动信息。",
+        "目前已有九人被列为嫌疑人，包括前警察总长Listyo Sigit Prabowo。",
+        "Listyo因窃听丑闻被解雇后，曾担任总统首席幕僚。"
+      ],
+      "direct_url": "https://www.straitstimes.com/asia/se-asia/indonesian-police-probe-presidential-palace-circle-in-treason-case",
+      "related_sources": [
+        {
+          "source_name": "The Straits Times",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSWpTcHViOTlqWUJkc2pSRHNmN0VCSEw1ZVRELTRESVlqQjMyN21xTkdqOUExYW9KMmYyazlBSU5VbVlzdXlWLWFndTduUkQ5SkhPOGpwcnZxQ2swbDVpclE2U296bVcycmtsMGViYmcza3Rxck9sYWdsbEktZUNSMnpYVVFJZUM5TVQ5d3JidGxwV1dGSTF2NFpTUVZ3cjh2WVhNamR3RlRzdm42?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "d04d075cf7fb5a8b"
+      ],
+      "local_image": "images/d04d075cf7fb5a8b.jpg"
+    },
+    {
+      "id": "ca3def989b5b25fd",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQS0o0N2RWTEh1MVBOWFF4akNYalB4ckdyeUlzbFVnbzlsM08wR1pidldBdTB2b3F6WmdOMjBXVU5TdWx0UTdrSmo5SDVfZzVmd2dqbHlzbm0tYWxwTXZ4UHhUb0FXbTMyUW1JUzN2eVZOcDgzV2VPTHhxRmxkOTMyRW1PM1NDMVhsYlU2cG5lSlZnQ0l1ZkE?oc=5",
+      "source_id": "gnews_en_politics",
+      "source_name": "Tempo.co English",
+      "lang": "en",
+      "raw_title": "UI Economics Faculty Responds to Prabowo's Danantara Remark",
+      "raw_summary": "",
+      "image_url": "https://www.bing.com/th?id=ONUT.7_s4yjzdO_9svHImrjitAg&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-16T09:53:01+00:00",
+      "fetched_at": "2026-12-16T11:52:19.100202+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "politics",
+      "title": "UI经济学院回应普拉博沃关于Danantara的言论",
+      "summary": "UI经济学院对普拉博沃关于Danantara的言论作出回应。",
+      "importance": 4,
+      "tags_json": "[\"UI经济学院\", \"普拉博沃\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"UI经济学院\", \"普拉博沃\", \"Danantara\"]",
+      "first_shown_date": null,
+      "body_text": "President Prabowo previously urged economists, including those from FEB UI, to base their views on evidence during a cabinet meeting.",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "https://en.tempo.co/read/2125788/ui-economics-faculty-responds-to-prabowos-danantara-remark",
+      "body_zh": "总统普拉博沃此前曾在内阁会议上敦促经济学家，包括来自UI经济学院的经济学家，基于证据提出他们的观点。",
+      "tags": [
+        "UI经济学院",
+        "普拉博沃"
+      ],
+      "entities": [
+        "UI经济学院",
+        "普拉博沃",
+        "Danantara"
+      ],
+      "detail_points": [
+        "印尼总统普拉博沃在内阁会议上呼吁经济学家基于证据发表观点。",
+        "此言论针对的是Danantara（印尼新设主权财富与国企投资管理基金）。",
+        "普拉博沃希望经济学家能够提供基于事实的建议和分析。"
+      ],
+      "direct_url": "https://en.tempo.co/read/2125788/ui-economics-faculty-responds-to-prabowos-danantara-remark",
+      "related_sources": [
+        {
+          "source_name": "Tempo.co English",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQS0o0N2RWTEh1MVBOWFF4akNYalB4ckdyeUlzbFVnbzlsM08wR1pidldBdTB2b3F6WmdOMjBXVU5TdWx0UTdrSmo5SDVfZzVmd2dqbHlzbm0tYWxwTXZ4UHhUb0FXbTMyUW1JUzN2eVZOcDgzV2VPTHhxRmxkOTMyRW1PM1NDMVhsYlU2cG5lSlZnQ0l1ZkE?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "ca3def989b5b25fd"
+      ],
+      "local_image": "images/ca3def989b5b25fd.jpg"
+    },
+    {
+      "id": "30bf21cda8e73494",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQmxyRjY3OFJkQVFXQ1kwSkhTSzY2RldMMWFaY2tfQlJjeU53ak9CazUyY2N1Tm1IaDl3RlQ5MWx5bkRGd0xoOHlKQ0FxRnhXMVRpOGZYd2xsM01WOTlRSTE3NGxwNmliVWh6b3lJeEJRdFc1U0ZZZ0pySmFLWEx1ZTJsLVdMMWlkMWxBS2FDaFpkNmZoOXFKTDllUV9sRFNNem96RUo4MHp2VWVCRjFn0gGvAUFVX3lxTFBCbHJGNjc4UmRBUVdDWTBKSFNLNjZGV0wxYVpja19CUmN5TndqT0JrNTJjY3VObUhoOXdGVDkxbHluREZ3TGg4eUpDQXFGeFcxVGk4Zlh3bGwzTVY5OVFJMTc0bHA2aWJVaHpveUl4QlF0VzVTRllnSnJKYUtYTHVlMmwtV0wxaWQxbEFLYUNoWmQ2Zmg5cUpMOWVRX2xEU016b3pFSjgwenZVZUJGMWc?oc=5",
+      "source_id": "gnews_en_trade",
+      "source_name": "Antara News EN",
+      "lang": "en",
+      "raw_title": "Indonesia secures US market access through trade agreement amendment",
+      "raw_summary": "",
+      "image_url": "https://www.bing.com/th?id=ONUT.r663b4Gfxx7M0IUTW7GMmw&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-16T09:06:40+00:00",
+      "fetched_at": "2026-12-16T11:52:19.100202+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "印尼通过贸易协定修正案确保美国市场准入",
+      "summary": "印尼与美国达成贸易协定修正案，扩大印尼产品在美国市场的销售机会。",
+      "importance": 4,
+      "tags_json": "[\"印尼\", \"美国\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.5,
+      "policy_flag": true,
+      "entities_json": "[\"印尼\", \"美国\", \"贸易协定\"]",
+      "first_shown_date": null,
+      "body_text": "The Indonesian government has secured greater certainty for export market access to the United States (US) by signing an amendment to the Agreement on ...",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "https://en.antaranews.com/news/450251/indonesia-secures-us-market-access-through-trade-agreement-amendment",
+      "body_zh": "印尼政府通过签署《...贸易协定修正案》确保了对美国市场的出口市场准入更加确定。",
       "tags": [
         "印尼",
         "美国"
@@ -244,45 +843,55 @@
       "entities": [
         "印尼",
         "美国",
-        "ART关税"
+        "贸易协定"
       ],
       "detail_points": [
-        "印尼正式签署与美国双边贸易协议，维持ART关税19%不变，较此前32%大幅下降。",
-        "协议涵盖对印尼出口产品的关税豁免，如棕榈油、天然橡胶、咖啡和可可。",
-        "协议为印尼进一步推进301条款调查提供法律基础，预计最终决定将在2027年3月前作出。",
-        "协议有助于增强印尼贸易政策的确定性和可预测性，应对全球经济不确定性。"
+        "印尼通过贸易协定修正案确保对美国的市场准入，但不完全免除关税影响。",
+        "美国贸易代表办公室威胁对印尼出口征收相关的关税，印尼需在下月前与美国协商。",
+        "市场担忧印尼央行可能在12月会议上加息，影响股市表现。",
+        "印尼股市开盘下跌，投资者情绪受多重因素影响，包括汇率、燃料价格调整预期等。"
       ],
-      "direct_url": "https://www.cnbcindonesia.com/news/20261216103115-4-794649/ri-as-resmi-tandatangani-perjanjian-perdagangan-tarif-art-tetap-19",
+      "direct_url": "https://en.antaranews.com/news/450251/indonesia-secures-us-market-access-through-trade-agreement-amendment",
       "related_sources": [
         {
-          "source_name": "CNBC Indonesia 政经",
-          "url": "https://www.cnbcindonesia.com/news/20261216103115-4-794649/ri-as-resmi-tandatangani-perjanjian-perdagangan-tarif-art-tetap-19"
+          "source_name": "Antara News EN",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQmxyRjY3OFJkQVFXQ1kwSkhTSzY2RldMMWFaY2tfQlJjeU53ak9CazUyY2N1Tm1IaDl3RlQ5MWx5bkRGd0xoOHlKQ0FxRnhXMVRpOGZYd2xsM01WOTlRSTE3NGxwNmliVWh6b3lJeEJRdFc1U0ZZZ0pySmFLWEx1ZTJsLVdMMWlkMWxBS2FDaFpkNmZoOXFKTDllUV9sRFNNem96RUo4MHp2VWVCRjFn0gGvAUFVX3lxTFBCbHJGNjc4UmRBUVdDWTBKSFNLNjZGV0wxYVpja19CUmN5TndqT0JrNTJjY3VObUhoOXdGVDkxbHluREZ3TGg4eUpDQXFGeFcxVGk4Zlh3bGwzTVY5OVFJMTc0bHA2aWJVaHpveUl4QlF0VzVTRllnSnJKYUtYTHVlMmwtV0wxaWQxbEFLYUNoWmQ2Zmg5cUpMOWVRX2xEU016b3pFSjgwenZVZUJGMWc?oc=5"
+        },
+        {
+          "source_name": "Jakarta Globe",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOc0lwWllzRzN4TTBRbTRndXFkeFRZckw4ckNrYmd3X29fQ2JEa19JRElONnUwbEZZbWhiSFp0ZVY4dzJzZWVqRUZGczBfcVV0OTlHclplaGQ5UHduN3ZqLWJkMzUxbkxvUnBETlBYRXMtM3lUbGI5ZGxnNmdhcGxOWjlCVmZVVEU?oc=5"
+        },
+        {
+          "source_name": "Shangbao Indonesia",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Fb09SN18yNDFmanhRN2lab2dkWkNYNVZsX2RmLTZzRlJ3Qy1pc3Z5TC1MX2pScVU0bUJITWhyMkJTRHBTM1BXTy1FYmZOaGFZaXgxMllTZUJ4a0pSUndyTl82cjRST3dQbW5XaDBtTWY0RzJkY2NN?oc=5"
         }
       ],
-      "source_count": 1,
+      "source_count": 3,
       "merged_ids": [
-        "77fe9bda5a98999d"
+        "30bf21cda8e73494",
+        "162e7b12804b8c37",
+        "46e6f736c98ccf02"
       ],
-      "local_image": "images/77fe9bda5a98999d.jpg"
+      "local_image": "images/30bf21cda8e73494.jpg"
     },
     {
-      "id": "076db06b78400ac1",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hbHFlSjkxcnN4aXpuaWozZmYwVi1odVFwbmhEbThtd3VlY2xRSk1SdEhrRWhXNE41Z2lwQWdVa0Q3UndSZnNJWHFfYzl6ZzZwMWZuNEwtbkhfMURoamtPaEY0QQ?oc=5",
-      "source_id": "gnews_zh_finance",
-      "source_name": "e南洋",
-      "lang": "zh",
-      "raw_title": "防美国进一步加征关税 印尼修订双边贸易协议",
+      "id": "adcfd75a008abfe3",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMENBYUY4ekhCSzRDSnhiUHNBek93MlJBb28zdENQLTVCaE9CeElZbnNnbUZrcGMtQlBWX3NjdUFxNUJqdXlkV2hUZ082SGwwUE5DWFlTQzRaNldTcEdmVWM1eXQwc25US050TEw2bnRzWmJPdWhLMGNROFpha2JZR3VEeExtZEMxclA2MGx6ZFNKcURfRXFxTUMwTUlra295R1NUdnlCZ2hQT2xwWDlrOFpzMFFzQQ?oc=5",
+      "source_id": "gnews_en_trade",
+      "source_name": "Bloomberg",
+      "lang": "en",
+      "raw_title": "Indonesia Says US Tariffs Cut to 18% in Revised Trade Deal",
       "raw_summary": "",
       "image_url": "",
-      "published_at": "2026-12-16T04:28:59+00:00",
-      "fetched_at": "2026-12-16T04:38:02.701578+00:00",
-      "category_hint": "mixed",
+      "published_at": "2026-12-16T06:08:00+00:00",
+      "fetched_at": "2026-12-16T11:52:19.100202+00:00",
+      "category_hint": "economy",
       "processed": 1,
       "processed_mode": "llm",
       "is_relevant": 1,
       "category": "economy",
-      "title": "印尼修订双边贸易协议以防止美国进一步加征关税",
-      "summary": "印尼修订双边贸易协议以防止美国进一步加征关税，具体细节与最新进展请查阅原文报道。",
+      "title": "印尼宣布美关税降至18%",
+      "summary": "印尼宣布在修订后的贸易协议中将美国关税降至18%，可能影响双边贸易关系。",
       "importance": 4,
       "tags_json": "[\"印尼\", \"美国\"]",
       "shock_level": "medium",
@@ -306,76 +915,82 @@
         "关税"
       ],
       "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hbHFlSjkxcnN4aXpuaWozZmYwVi1odVFwbmhEbThtd3VlY2xRSk1SdEhrRWhXNE41Z2lwQWdVa0Q3UndSZnNJWHFfYzl6ZzZwMWZuNEwtbkhfMURoamtPaEY0QQ?oc=5",
+      "direct_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMENBYUY4ekhCSzRDSnhiUHNBek93MlJBb28zdENQLTVCaE9CeElZbnNnbUZrcGMtQlBWX3NjdUFxNUJqdXlkV2hUZ082SGwwUE5DWFlTQzRaNldTcEdmVWM1eXQwc25US050TEw2bnRzWmJPdWhLMGNROFpha2JZR3VEeExtZEMxclA2MGx6ZFNKcURfRXFxTUMwTUlra295R1NUdnlCZ2hQT2xwWDlrOFpzMFFzQQ?oc=5",
       "related_sources": [
         {
-          "source_name": "e南洋",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hbHFlSjkxcnN4aXpuaWozZmYwVi1odVFwbmhEbThtd3VlY2xRSk1SdEhrRWhXNE41Z2lwQWdVa0Q3UndSZnNJWHFfYzl6ZzZwMWZuNEwtbkhfMURoamtPaEY0QQ?oc=5"
+          "source_name": "Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMENBYUY4ekhCSzRDSnhiUHNBek93MlJBb28zdENQLTVCaE9CeElZbnNnbUZrcGMtQlBWX3NjdUFxNUJqdXlkV2hUZ082SGwwUE5DWFlTQzRaNldTcEdmVWM1eXQwc25US050TEw2bnRzWmJPdWhLMGNROFpha2JZR3VEeExtZEMxclA2MGx6ZFNKcURfRXFxTUMwTUlra295R1NUdnlCZ2hQT2xwWDlrOFpzMFFzQQ?oc=5"
+        },
+        {
+          "source_name": "InvestorTrust",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcWtmOEM3TnlXN1J0Uk5OTl9oc0RmOVRqU2dBS2hNQnRLWmt5Si1TRjY3amo3YnE3SndRSV95TFA5ZWFkWkNDZDBlV3ZaQzl2eDZiLXI1bmQ2WlQwQ0JTbHU3ZTJSSTVZeUtGSzIzWkhXYWZDMGxoNlg1ak96ZUJjbENtcUVYWHVzbGJVcVB1cGV1UzRnTnFxR2lZVXVOcjhDa3VVM29yWFFzd0tsQkcyNWRzemprZw?oc=5"
         }
       ],
-      "source_count": 1,
+      "source_count": 2,
       "merged_ids": [
-        "076db06b78400ac1"
+        "adcfd75a008abfe3",
+        "6539807e2cf06852"
       ],
       "local_image": ""
     },
     {
-      "id": "c1fcabd9058faeb4",
-      "url": "https://www.cnbcindonesia.com/market/20261216101912-17-794646/masih-dikaji-bei-bantah-berlakukan-ara-arb-simetris-mulai-2027",
-      "source_id": "cnbc_id_market",
-      "source_name": "CNBC Indonesia 市场",
-      "lang": "id",
-      "raw_title": "Masih Dikaji, BEI Bantah Berlakukan ARA dan ARB Simetris Mulai 2027",
-      "raw_summary": "Bursa Efek Indonesia menegaskan kabar auto rejection simetris mulai 2 Januari 2027 tidak benar.",
-      "image_url": "https://awsimages.detik.net.id/visual/2019/08/08/b2852ebd-0b64-4632-9952-f9b07a5c2d30_169.jpeg?w=1200&q=90",
-      "published_at": "2026-12-16T03:23:30+00:00",
-      "fetched_at": "2026-12-16T04:38:02.701578+00:00",
+      "id": "bbebc9df8a5ff255",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVktMSUdHd29VYi1LUlFfX2FDRUlKRU9NanE1RlhVWC1WTzhGYXhrMmg4ZEJTX1lCeURvUlRBQzVNcHNtTjN2NGVEajF6dkpnTzdadFlTcFJxSjFoTDlGNldJekZkLTJPVGZlRFJIZGNFenA0Y2lQekEyVk9xX0gtMXc0dENJajFkOGszRm9kbzdqNGdubmZCY2FuR0xjdw?oc=5",
+      "source_id": "gnews_en_credit",
+      "source_name": "Jakarta Globe",
+      "lang": "en",
+      "raw_title": "Jakarta Stocks Fall as Investors Brace for Possible BI Rate Hike",
+      "raw_summary": "",
+      "image_url": "https://www.bing.com/th?id=ONUT.MXTVvmtxf4_2s7XlPBnPHg&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-16T03:30:00+00:00",
+      "fetched_at": "2026-12-16T11:52:19.100202+00:00",
       "category_hint": "economy",
       "processed": 1,
       "processed_mode": "llm",
       "is_relevant": 1,
       "category": "economy",
-      "title": "印尼证交所否认2027年起实施对称自动拒绝机制",
-      "summary": "印尼证交所BEI否认将于2027年1月1日起实施对称自动拒绝机制（ARA和ARB），目前仍在与金融服务管理局OJK讨论相关机制。",
+      "title": "雅加达股市下跌，投资者担忧印尼央行可能加息",
+      "summary": "印尼股市因投资者担忧印尼央行可能上调基准利率而下跌。",
       "importance": 4,
-      "tags_json": "[\"BEI\", \"OJK\"]",
+      "tags_json": "[\"Jakarta Stocks\", \"BI Rate Hike\"]",
       "shock_level": "medium",
-      "sentiment": "neutral",
+      "sentiment": "negative",
       "sentiment_score": 0.3,
       "policy_flag": true,
-      "entities_json": "[\"BEI\", \"OJK\"]",
+      "entities_json": "[\"Jakarta Stocks\", \"BI Rate Hike\", \"Bank Indonesia\"]",
       "first_shown_date": null,
-      "body_text": "Jakarta, CNBC Indonesia - Bursa Efek Indonesia (BEI) menegaskan kabar mengenai pemberlakuan auto rejection atas (ARA) dan auto rejection bawah (ARB) secara simetris mulai 2 Januari 2027 tidak benar. Saat ini, BEI masih melakukan kajian dan berdiskusi dengan Otoritas Jasa Keuangan (OJK) terkait mekanisme batas pergerakan harga saham tersebut.\n\nDirektur Perdagangan dan Pengaturan Anggota Bursa BEI Irvan Susandy mengatakan, ketentuan ARA dan ARB yang berlaku saat ini berdasarkan surat keputusan (SK) terakhir hanya berlaku hingga 31 Desember 2026. Oleh karena itu, BEI tengah mengevaluasi bersama OJK apakah ketentuan tersebut akan dipertahankan atau mengalami perubahan.\n\n\"Saya pastikan bahwa sebelum 31 Desember 2026 kita akan sudah mengumumkan apakah tetap seperti sekarang atau memang akan ada perubahan,\" ujar Irvan kepada wartawan, di Gedung BEI, Jakarta, Rabu, (16/12/2026).\n\nIa menjelaskan, perubahan yang tengah dikaji mencakup kemungkinan penerapan batas ARA dan ARB secara simetris maupun kembali ke skema asimetris seperti sebelumnya, yakni 15%. Namun, hingga saat ini belum ada keputusan final mengenai mekanisme yang akan diterapkan pada perdagangan saham tahun depan.\n\n\"Nah, perubahannya bisa simetris atau kembali lagi asimetris seperti sebelumnya 15%. Ini masih didiskusikan, jadi sampai saat ini kami nyatakan bahwa berita yang menyatakan bahwa per 2 Januari akan auto rejection simetris itu tidak benar,\" tegasnya.\n\nIrvan mengatakan, dalam proses kajian tersebut BEI mempertimbangkan berbagai aspek, mulai dari perkembangan pasar domestik hingga masukan dari para pelaku pasar. Selain itu, BEI juga memantau perkembangan pasar global dan mekanisme transaksi yang diterapkan di sejumlah bursa negara lain sebagai bahan evaluasi.\n\nSeluruh opsi masih terbuka, termasuk mempertahankan ketentuan yang berlaku saat ini, kembali menerapkan skema simetris atau asimetris, maupun mengubah besaran batas auto rejection.\n\nIa menambahkan, kepentingan investor menjadi salah satu pertimbangan utama dalam menentukan kebijakan tersebut. Aspek yang diperhatikan meliputi likuiditas pasar, perkembangan pasar modal, serta perlindungan investor ritel maupun institusi.\n\nSelain itu, BEI juga mempertimbangkan perkembangan geopolitik dan kondisi sektor keuangan lainnya dalam proses evaluasi. Termasuk di dalamnya perkembangan kajian Morgan Stanley Capital International (MSCI) yang hingga kini masih ditunggu oleh otoritas bursa.\n\nSebagaimana diketahui, ketentuan yang berlaku sampai dengan 31 Desember 2026 masih mempertahankan ARA dan ARB asimetris. Rinciannya, ARB diketok sebesar 15% untuk Efek Bersifat Ekuitas dengan harga di atas Rp10.\n\nSementara ARA ditetapkan berjenjang dari 35% untuk harga Rp11 hingga kurang dari Rp200, 25% untuk harga saham Rp200 sampai kurang dari Rp5.000 dan 20% untuk harga di atas Rp5.000.\n\nSementara itu, sejalan dengan penyesuaian batasan harga minimum menjadi Rp1, untuk Efek dengan rentang harga Rp1 sampai dengan Rp10, batasan ARA dan ARB ditetapkan sebesar Rp1.",
+      "body_text": "Jakarta. Indonesian stocks opened lower on Wednesday, slipping 0.28% as concerns over a potential interest rate hike by Bank Indonesia (BI), rupiah weakness and possible fuel price increases weighed on investor sentiment ahead of the central bank’s policy decision.\n\nJakarta Composite Index (JCI) fell 14 points to 5,106 at the opening bell. The index moved between 5,083 and 5,109 during early trading.\n\nData from RTI showed that 665.02 million shares changed hands in the opening minutes, with a transaction value of Rp 222.68 billion ($12.1 million) across 63,863 transactions. Decliners outnumbered gainers, with 272 stocks falling, 132 rising and 247 remaining unchanged.\n\nPhintraco Sekuritas said the JCI remained in a bearish trend, although a short-term rebound remained possible as the stochastic RSI entered oversold territory. However, the negative MACD histogram continued to widen, signaling persistent downward momentum.\n\n“If the JCI manages to strengthen above the 5,170-5,195 range, accompanied by higher trading volume, it could extend its rebound,” Phintraco Sekuritas wrote in its Wednesday research note.\n\nThe brokerage warned that a close below 5,100 could trigger further declines. Investors were also awaiting the outcome of BI’s December policy meeting on Wednesday, with market consensus expecting the central bank to keep its benchmark BI Rate at 6%.\n\nMeanwhile, the government is reportedly reviewing options to raise subsidized fuel prices by Rp 2,000 per liter for Pertalite (RON 90) and Biosolar. The proposed adjustment could increase Pertalite prices by around 20% and Biosolar prices by 30%, with subsidized 3-kilogram LPG also potentially affected.\n\nThe move is aimed at easing fiscal pressure from rising energy subsidies, but higher fuel prices could add to inflation through increased transportation, logistics and distribution costs, Phintraco said.\n\nSuch increases could erode household purchasing power and raise business operating costs, although reducing subsidies could give the government more fiscal room and ease the burden on the state budget.\n\nPhintraco also flagged Indonesia’s rising external debt, which reached $461.3 billion, equivalent to around Rp 8,497 trillion, in October 2026. While the debt-to-GDP ratio remained relatively manageable at 30.8%, with most borrowings carrying long-term maturities, the brokerage warned that rising debt warranted caution amid rupiah weakness.\n\n“The situation could become a negative catalyst, particularly for banking, property and infrastructure stocks, as well as issuers with exposure to US dollar-denominated debt,” Phintraco said.\n\nKiwoom Sekuritas Indonesia separately highlighted the possibility of a BI rate hike, citing pressure on the rupiah and potential fuel price increases.\n\nSeveral economists believe BI could raise its benchmark rate by at least 25 basis points from the current 6% at its December policy meeting. Some projections even point to a 50-basis-point increase to 6.5% to counter rupiah depreciation and a more hawkish stance from the US Federal Reserve.\n\nThe potential fuel price adjustment in early 2027 could further complicate the inflation outlook, although economists remain d",
       "summary_basis": "fulltext",
       "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "雅加达， CNBC印尼 - 印尼证券交易所（BEI）否认了将于2027年1月1日起实施对称自动拒绝机制（ARA和ARB）的说法。目前，BEI仍在与金融服务管理局（OJK）研究这一价格波动限制机制的机制。\n\nBEI交易和会员管理总监Irvan Susandy表示，现行的ARA和ARB规定基于最近的决定性文件，仅适用于2026年12月31日。因此，BEI正与OJK共同评估这些规定是否需要继续执行或进行修改。\n\n\"我保证，在2026年12月31日之前，我们将宣布是否保持现状或确实会有所改变，”Irvan在接受记者的采访时说道，地点为雅加达BEI大厦，日期为2026年12月16日。\n\n他解释说，正在研究的变更包括可能实施对称的ARA和ARB机制，或者恢复之前的非对称机制，即15%。然而，目前尚未就明年股票交易将采用的机制做出最终决定。\n\n\"换句话说，变化可能是对称的，或者恢复到之前的非对称机制，即15%。这仍在讨论中，因此目前我们声明，关于2027年1月1日起将实施对称自动拒绝机制的说法是不正确的，”他强调。\n\nIrvan表示，在研究过程中，BEI考虑了多个方面，包括国内市场的发展情况以及市场参与者的意见。此外，BEI还密切关注国际市场的发展，并研究了其他国家证券交易所的交易机制作为评估依据。\n\n所有选项仍然开放，包括维持现行规定、重新实施对称或不对称机制，或者改变自动拒绝机制的阈值大小。\n\n他还补充说，投资者利益是制定政策时的主要考虑因素。考虑的因素包括市场流动性、资本市场的发展以及保护零售和机构投资者。\n\n此外，印尼证交所还考虑了地缘政治发展和其他金融部门的状况，作为评估过程的一部分。其中包括摩根士丹利资本国际（MSCI）的研究进展，该研究结果目前仍在监管机构的期待中。\n\n据所知，截至2026年12月31日现行的规定仍然保留了不对称自动拒绝机制（ARA）和不对称自动拒绝阈值（ARB）。具体而言，对于价格高于10印尼盾的权益类证券，ARB阈值为15%。\n\n而ARA则分阶段设定，价格在11至200印尼盾之间的证券，ARA阈值为35%；价格在200至5000印尼盾之间的证券，ARA阈值为25%；价格高于5000印尼盾的证券，ARA阈值为20%。\n\n与此同时，随着最低价格门槛调整为1印尼盾，对于价格在1至10印尼盾之间的证券，自动拒绝机制和自动拒绝阈值的设定也调整为1印尼盾。",
+      "resolved_url": "https://jakartaglobe.id/business/jakarta-stocks-fall-as-investors-brace-for-possible-bi-rate-hike",
+      "body_zh": "雅加达。印尼股市周三开盘下跌，跌幅为0.28%，因市场担忧印尼央行（BI）可能加息、印尼卢比走弱以及燃料价格可能上涨，这些因素影响了投资者情绪，等待央行的政策决定。\n\n雅加达综合指数（JCI）开盘下跌14点，至5,106点。在早盘交易中，该指数在5,083至5,109之间波动。\n\n根据RTI的数据，在开盘的几分钟内，共有6.6502亿股股票易手，成交金额为222.68亿印尼盾（约合1210万美元），共进行了63,863笔交易。下跌的股票数量多于上涨的股票，有272只股票下跌，132只股票上涨，247只股票持平。\n\nPhintraco Sekuritas 表示，尽管JCI的随机RSI指标进入超卖区域，短期内可能出现反弹，但负面的MACD柱状图继续扩大，表明持续的下行趋势。\n\n“如果JCI能够突破5,170-5,195区间，并且伴随成交量增加，它可能会延续反弹。”Phintraco Sekuritas 在其周三的研究报告中写道。\n\n该券商警告称，如果收盘价低于5,100点，可能会引发进一步的下跌。投资者也在等待周三印尼央行12月政策会议的结果，市场普遍预期央行将维持基准BI-Rate在6%不变。\n\n与此同时，政府正在考虑将 Pertalite（RON 90）和 Biosolar 的补贴燃料价格每升提高 2000 印尼盾。提议的调整可能将 Pertalite 的价格提高约 20%，Biosolar 的价格提高 30%，同时补贴的 3 千克液化石油气也可能受到影响。\n\n此举旨在缓解不断上涨的能源补贴给财政带来的压力，但燃料价格上涨可能会通过增加运输、物流和分销成本来推高通胀，Phintraco 表示。\n\n这样的增加可能会侵蚀家庭的购买力并提高企业的运营成本，尽管减少补贴可以给政府更多的财政空间，并减轻国家预算的负担。\n\nPhintraco 还提到了印尼不断上升的外债问题，截至 2026 年 10 月，外债达到 4613 亿美元，相当于约 8497 万亿印尼盾。虽然外债与 GDP 比例保持在相对可管理的 30.8%，且大多数借款具有长期到期日，但经纪公司警告称，在印尼盾疲软的情况下，不断上升的债务需要谨慎对待。\n\n‘这种情况可能会成为负面催化剂，特别是对银行、房地产和基础设施股票，以及对美元计价债务有敞口的发行人来说，’Phintraco 表示。\n\n另外，Kiwoom Sekuritas Indonesia 强调了印尼央行可能加息的可能性，理由是印尼盾的压力和燃料价格可能上涨。",
       "tags": [
-        "BEI",
-        "OJK"
+        "Jakarta Stocks",
+        "BI Rate Hike"
       ],
       "entities": [
-        "BEI",
-        "OJK"
+        "Jakarta Stocks",
+        "BI Rate Hike",
+        "Bank Indonesia"
       ],
       "detail_points": [
-        "印尼证交所否认2027年起实施对称自动拒绝机制，目前仍在与金融服务管理局讨论。",
-        "现行的自动拒绝机制（ARA和ARB）将于2026年12月31日到期，BEI正评估是否延续或调整。",
-        "可能的调整包括对称或非对称机制，具体取决于市场发展和投资者需求。",
-        "BEI考虑的因素包括市场流动性、资本市场发展和投资者保护。"
+        "印尼调整对美关税，但中国投资审查仍存不确定性。",
+        "美国贸易代表办公室发现印尼制造业因中国投资存在结构性产能过剩。",
+        "印尼需在下月前与美国协商，否则可能面临高达25%的关税。",
+        "修正后的贸易协定旨在增强贸易政策的确定性和可预测性。"
       ],
-      "direct_url": "https://www.cnbcindonesia.com/market/20261216101912-17-794646/masih-dikaji-bei-bantah-berlakukan-ara-arb-simetris-mulai-2027",
+      "direct_url": "https://jakartaglobe.id/business/jakarta-stocks-fall-as-investors-brace-for-possible-bi-rate-hike",
       "related_sources": [
         {
-          "source_name": "CNBC Indonesia 市场",
-          "url": "https://www.cnbcindonesia.com/market/20261216101912-17-794646/masih-dikaji-bei-bantah-berlakukan-ara-arb-simetris-mulai-2027"
+          "source_name": "Jakarta Globe",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVktMSUdHd29VYi1LUlFfX2FDRUlKRU9NanE1RlhVWC1WTzhGYXhrMmg4ZEJTX1lCeURvUlRBQzVNcHNtTjN2NGVEajF6dkpnTzdadFlTcFJxSjFoTDlGNldJekZkLTJPVGZlRFJIZGNFenA0Y2lQekEyVk9xX0gtMXc0dENJajFkOGszRm9kbzdqNGdubmZCY2FuR0xjdw?oc=5"
         }
       ],
       "source_count": 1,
       "merged_ids": [
-        "c1fcabd9058faeb4"
+        "bbebc9df8a5ff255"
       ],
-      "local_image": "images/c1fcabd9058faeb4.jpg"
+      "local_image": "images/bbebc9df8a5ff255.jpg"
     },
     {
       "id": "28b0ce34c4b8fa63",
@@ -402,10 +1017,10 @@
       "sentiment_score": 0.6,
       "policy_flag": true,
       "entities_json": "[\"印尼政府\", \"2045年教育改革\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-16",
       "body_text": "For many Indonesian families, sending a child to university is a financial calculation that extends well beyond tuition. Transportation, meals, housing, internet access and learning materials all add to the bill. A student who must reduce paid work to attend classes also gives up income. For households already balancing essential expenses, the question is not whether higher education is valuable, but whether they can afford the opportunity without sacrificing basic needs.\n\nThis is not merely a private household problem. It is a national development challenge. Indonesia is Southeast Asia’s largest economy and has set a long-term ambition to become a high-income country by 2045. Its National Long-Term Development Plan for 2025–2045, established under Law No. 59 of 2024 , provides the policy horizon for that ambition. Reaching it will require more than infrastructure and capital investment. It will depend on whether people can acquire the knowledge and skills to adapt to technological change, raise productivity and participate in a more competitive economy.\n\nThe debate about affordable education should therefore move beyond tuition prices. Indonesia needs education that ordinary families can reach without weakening academic standards. Affordable education must not mean cheap quality.\n\nArticle 31 of Indonesia’s Constitution recognizes every citizen’s right to education. But a constitutional guarantee does not, by itself, remove the practical barriers families face. Access has several stages: enrolling, staying enrolled, completing a program and acquiring knowledge and skills that matter beyond graduation.\n\nA student who receives an admission letter but cannot afford transportation or learning materials does not have secure access. Nor does a student whose family can pay the first semester but not the next few. Enrollment figures capture only the first step; retention, completion and learning outcomes matter just as much.\n\nIndonesia’s Ministry of Higher Education, Science and Technology reported in its 2025 performance report that the gross enrollment ratio for higher education reached 32.89% in 2025, against a target of 33.94%. The national figure, however, conceals substantial regional differences. Statistics Indonesia (BPS) data by province recorded a gross enrollment ratio of 74.70% in Yogyakarta and 13.34% in Papua Pegunungan. Its data by settlement classification showed 38.58% in urban areas and 23.14% in rural areas. The measure covers people ages 19 to 23.\n\nThese figures do not measure the ability or ambition of young people in different provinces. They reveal how unevenly educational opportunities are distributed. For students in remote districts, attending university may require relocation, long journeys or reliable internet access that their households cannot easily afford. The real price of education therefore includes distance, time, housing, connectivity and income lost while studying.\n\nA scholarship that covers tuition but leaves a student unable to pay for transportation, food or housing may not prevent withdrawal. Affordability policy must consider the full cost of participation, not only the amount on a university invoice.\n\nLower",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"印尼宪法第31条确认公民享有教育权利，但实际可及性面临多重障碍。\", \"高等教育毛入学率2025年达到32.89%，未达33.94%目标，表明入学率虽高但实际教育质量仍需关注。\", \"平价教育不应牺牲教育质量，需确保学生能够负担起学费外的其他费用，如交通、学习材料等。\", \"教育政策应关注学生从入学到毕业的全过程，确保教育质量与实际需求相匹配。\"]",
       "resolved_url": "https://www.eurasiareview.com/16122026-affordable-education-must-not-mean-cheap-quality-indonesias-2045-test-analysis/",
       "body_zh": "",
       "tags": [
@@ -460,12 +1075,12 @@
       "sentiment_score": 0.7,
       "policy_flag": true,
       "entities_json": "[\"普拉博沃\", \"MIKTA国家\"]",
-      "first_shown_date": null,
-      "body_text": "At the G20 Summit in Miami, Prabowo joins MIKTA leaders in promoting multilateralism and stronger cooperation among nations.",
-      "summary_basis": "snippet",
-      "detail_zh": "",
+      "first_shown_date": "2026-12-16",
+      "body_text": "President Prabowo Subianto and fellow MIKTA leaders on the sidelines of G20 Summit. Photo: BPMI Setpres\n\nFajar Nugraha • 16 December 2026 17:59\n\nJakarta: President Prabowo Subianto and fellow MIKTA leaders, including Mexican President Claudia Sheinbaum, Australian Prime Minister Anthony Albanese and South Korean President Lee Jae Myung, discussed the role of middle powers in addressing various global challenges. The leaders met on Tuesday during the MIKTA Leaders' Gathering on the sidelines of the G20 Summit at Trump National Doral Miami in Florida. Australia, as the 2026 MIKTA chair, hosted the meeting. The Presidential Secretariat's official statement, received in the early hours of Wednesday, said leaders agreed that MIKTA, as a platform for middle powers, should bridge different interests, strengthen dialogue among countries, and build cooperation between developed and developing nations. As quoted from Antara on Wednesday, December 16, 2026, the gathering produced a joint statement reaffirming the group's commitment to the principles of multilateralism, particularly amid global uncertainty and conflicts in several regions. According to the statement, MIKTA highlighted several complex and interconnected challenges, including wars, armed conflicts, genocide in Palestine, energy supply chain disruptions caused by conflicts, food crises, inequality and the impact of climate change. MIKTA said a strong, effective and inclusive multilateral system must continue to rest on the UN Charter and the United Nations. It said reforms are needed at the UN and in the international financial architecture to create a more representative, accountable, and effective world order for managing conflicts and addressing problems. \"For Indonesia, the meeting in Miami has its own significance. Indonesia marked an important milestone in MIKTA's history as host of the first MIKTA leaders' meeting on the sidelines of the 2022 G20 Summit in Bali. President Prabowo's participation reflects Indonesia's commitment to remain active in multilateral diplomacy, bridge differences, and build a more peaceful, just, inclusive, and prosperous world order,\" the Presidential Secretariat noted. MIKTA, established on September 25, 2013, is a consultative forum and cooperation platform for countries seen as middle powers: Indonesia, Mexico, South Korea, Turkiye, and Australia.",
+      "summary_basis": "fulltext",
+      "detail_zh": "[\"普拉博沃在G20峰会上与MIKTA领导人讨论多边主义和国家间合作\", \"普拉博沃支持加强多边主义和国际合作\", \"MIKTA是印尼、墨西哥、印度、韩国和土耳其五个国家组成的集团\"]",
       "resolved_url": "https://en.tempo.co/read/2125753/g20-prabowo-mikta-leaders-discuss-middle-powers-role-in-global-challenges",
-      "body_zh": "在迈阿密举行的G20峰会上，普拉博沃与MIKTA领导人共同推动多边主义，并促进各国之间的更强合作。",
+      "body_zh": "雅加达：普拉博沃·苏比安托总统与墨西哥总统克劳迪娅·希恩鲍姆、澳大利亚总理安东尼·阿尔巴内塞和韩国总统李在明等MIKTA成员国领导人，在二十国集团峰会期间会面，讨论了中等国家在全球挑战中所扮演的角色。领导人于周二在佛罗里达州迈阿密特朗普全国多拉米阿举行的MIKTA领导人聚会上会面。澳大利亚作为2026年MIKTA轮值主席国，主办了此次会议。总统秘书处在周三凌晨发布的官方声明中表示，领导人一致认为，作为中等国家的平台，MIKTA应弥合不同利益，加强国家间的对话，并促进发达国家和发展中国家之间的合作。据2026年12月16日雅加达Antara通讯社报道，此次聚会还发布了联合声明，重申了该集团对多边主义原则的承诺，特别是在全球不确定性加剧和多个地区冲突的情况下。声明指出，MIKTA强调了战争、武装冲突、巴勒斯坦的种族灭绝、冲突导致的能源供应链中断、粮食危机、不平等以及气候变化的影响等复杂且相互关联的挑战。MIKTA表示，一个强大、有效且包容的多边体系必须继续基于《联合国宪章》和联合国。声明还指出，需要对联合国及其国际金融架构进行改革，以创建一个更具代表性和有效性的世界秩序，用于管理冲突和解决各种问题。“对于印度尼西亚而言，迈阿密的会议具有重要意义。印度尼西亚作为2022年二十国集团巴厘峰会期间举行的第一次MIKTA领导人会议的东道国，标志着MIKTA历史上的一个重要里程碑。普拉博沃总统的参与反映了印度尼西亚对积极参与多边外交、弥合分歧和构建一个更加和平、公正、包容和繁荣的世界秩序的承诺，”总统秘书处指出。MIKTA成立于2013年9月25日，是一个咨询论坛和合作平台，旨在促进被视为中等国家的国家之间的对话与合作：印度尼西亚、墨西哥、韩国、土耳其和澳大利亚。",
       "tags": [
         "普拉博沃",
         "MIKTA国家"
@@ -498,383 +1113,63 @@
       "local_image": "images/ff4ee8bb72072293.jpg"
     },
     {
-      "id": "dddffa26d734c1d9",
-      "url": "https://www.cnbcindonesia.com/market/20261216095046-17-794629/cuan-ilegal-dari-saham-3-emiten-ojk-paksa-kembalikan-dana-rp116-m",
-      "source_id": "cnbc_id_market",
-      "source_name": "CNBC Indonesia 市场",
-      "lang": "id",
-      "raw_title": "Cuan Ilegal dari Saham 3 Emiten, OJK Paksa Kembalikan Dana Rp1,16 M",
-      "raw_summary": "OJK memerintahkan pengembalian keuntungan tidak sah Rp1,16 miliar terkait manipulasi saham LUCY, RONY, dan POLL.",
-      "image_url": "https://awsimages.detik.net.id/visual/2026/10/28/layar-menampilkan-pergerakan-indeks-harga-saham-gabungan-ihsg-di-gedung-bursa-efek-indonesia-bei-jakarta-rabu-28102026-1793171038632_169.jpeg?w=1200&q=90",
-      "published_at": "2026-12-16T02:58:26+00:00",
-      "fetched_at": "2026-12-16T04:38:02.701578+00:00",
+      "id": "5262738a194b5de4",
+      "url": "https://www.msn.com/en-xl/money/economy/indonesia-s-us-trade-fix-buys-relief-yet-a-bigger-china-linked-test-awaits/ar-AA2jG4Yy",
+      "source_id": "bing_trade",
+      "source_name": "SCMP",
+      "lang": "en",
+      "raw_title": "Indonesia’s US trade fix buys relief, yet a bigger China-linked test awaits",
+      "raw_summary": "Jakarta trimmed its US tariff rate to 18 per cent in Miami, but a probe into Chinese-funded plants could still bring 25 per cent levies Indonesia has signed an amended reciprocal trade pact with ...",
+      "image_url": "https://www.bing.com/th?id=ONUT.ihkU7OU5ofbfaxBFOITKxA&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-16T02:50:17+00:00",
+      "fetched_at": "2026-12-16T11:52:19.100202+00:00",
       "category_hint": "economy",
       "processed": 1,
       "processed_mode": "llm",
       "is_relevant": 1,
       "category": "economy",
-      "title": "印尼金融服务管理局要求退还非法收益",
-      "summary": "印尼金融服务管理局要求退还因股票操纵获利的非法收益，涉及三家公司。",
+      "title": "印尼调整对美关税，但中国投资审查仍存不确定性",
+      "summary": "印尼已将对美国的关税率降至18%，但中国投资审查可能导致更高关税。",
       "importance": 4,
-      "tags_json": "[\"印尼金融服务管理局\", \"LUCY\"]",
+      "tags_json": "[\"Indonesia\", \"US\"]",
       "shock_level": "medium",
-      "sentiment": "negative",
+      "sentiment": "neutral",
       "sentiment_score": 0.3,
       "policy_flag": true,
-      "entities_json": "[\"印尼金融服务管理局\", \"LUCY\", \"RONY\"]",
+      "entities_json": "[\"Indonesia\", \"US\", \"tariff rate\"]",
       "first_shown_date": null,
-      "body_text": "Jakarta, CNBC Indonesia - Otoritas Jasa Keuangan (OJK) memerintahkan pengembalian keuntungan tidak sah atau disgorgement sebesar Rp1,16 miliar terkait kasus manipulasi perdagangan saham PT Lima Dua Lima Tiga Tbk (LUCY), PT Aesler Grup Internasional Tbk (RONY), dan PT Pollux Properti Indonesia Tbk (POLL).\n\nPerintah pengembalian dana tersebut dijatuhkan kepada Margaretha Lily Maramis dan R. Srihardjo Widjoseno. Keduanya dinilai melakukan pelanggaran dalam transaksi perdagangan saham yang menciptakan gambaran semu dan/atau menyesatkan mengenai aktivitas perdagangan di pasar modal.\n\nMengutip keterangan resmi OJK yang disampaikan pada Rabu (16/12/2026), total keuntungan tidak sah yang harus dikembalikan dari ketiga perkara tersebut mencapai Rp1.162.437.868.\n\nNilai tersebut terdiri dari pengembalian keuntungan tidak sah dari transaksi saham LUCY sebesar Rp499.636.455, saham RONY sebesar Rp120.515.456, serta saham POLL sebesar Rp542.285.957.\n\nDari ketiga kasus tersebut, perkara manipulasi saham POLL mencatatkan nilai pengembalian keuntungan tidak sah terbesar, yakni Rp542,28 juta. Sementara itu, kasus LUCY berada di posisi kedua dengan Rp499,63 juta, disusul RONY sebesar Rp120,51 juta.\n\nOJK menyatakan pelanggaran tersebut berkaitan dengan Pasal 91 dan Pasal 92 Undang-Undang Nomor 8 Tahun 1995 tentang Pasar Modal sebagaimana telah diubah dengan Undang-Undang Nomor 4 Tahun 2023 tentang Pengembangan dan Penguatan Sektor Keuangan (UUP2SK).\n\nDalam pemeriksaan perdagangan saham LUCY pada periode 22 Maret hingga 26 Agustus 2022, OJK menemukan pertemuan transaksi antarnasabah sebanyak 445.304.600 saham atau 29,08% dari total volume perdagangan di pasar reguler.\n\nNilai transaksi tersebut mencapai Rp59,79 miliar atau 8,49% dari total nilai perdagangan di pasar reguler.\n\nDari jumlah tersebut, sebanyak 388.812.900 saham atau 87,31% terjadi dengan selisih waktu satu menit atau kurang. Nilai transaksinya mencapai Rp53,62 miliar atau 89,68% dari total nilai transaksi antar nasabah.\n\nOJK juga menemukan aliran dana keluar dan/atau masuk antara rekening Margaretha Lily Maramis dan R. Srihardjo Widjoseno dengan rekening nasabah terkait sekurang-kurangnya Rp137,30 miliar.\n\nAtas pelanggaran tersebut, Margaretha Lily Maramis dan R. Srihardjo Widjoseno diperintahkan secara bersama-sama mengembalikan keuntungan tidak sah sebesar Rp499,63 juta.\n\nSelain pengembalian dana, OJK mencabut izin Wakil Perantara Pedagang Efek (WPPE) atas nama Margaretha Lily Maramis melalui keputusan Nomor KEP-849/PM.021/PJ-WPPE/TTE/2024 tanggal 16 Oktober 2024.\n\nOJK juga melarang keduanya melakukan kegiatan di sektor pasar modal selama 10 tahun, termasuk menjadi nasabah perusahaan efek, baik secara langsung maupun tidak langsung.\n\nDalam pemeriksaan saham RONY pada periode 25 September hingga 27 November 2020, OJK menemukan pertemuan transaksi antar nasabah mencapai 35,63 juta saham atau 58,77% dari total volume perdagangan di pasar reguler.\n\nNilai transaksi tersebut mencapai Rp13,04 miliar atau 61,82% dari total nilai perdagangan di pasar reguler.\n\nDari jumlah tersebut, sebanyak 17,92 juta saham atau 50,30% terjadi dengan selisih waktu paling lama satu menit. Nilainya mencapai Rp6,93 miliar atau 5",
+      "body_text": "Indonesia has signed an amended reciprocal trade pact with Washington to shield its key exports from potential US tariff increases - though the deal alone is not expected to spare exporters from duties tied to Chinese-backed industrial overcapacity.\n\nEarlier this month, the US Trade Representative (USTR) threatened to impose a baseline tariff of 18 per cent on Indonesian exports following its Section 301 trade investigation, which found \"structural excess capacity\" in Jakarta's manufacturing sector due to Chinese investments.\n\nIn its findings, the USTR also said that China's domination in Indonesia's nickel sector had \"driven competitors out of the market, impaired the development of alternate sources and made the global supply of nickel susceptible to disruption\".\n\nDo you have questions about the biggest topics and trends from around the world? Get the answers with SCMP Knowledge , our new platform of curated content with explainers, FAQs, analyses and infographics brought to you by our award-winning team.\n\nJakarta had until next month to consult the US on the matter, but if Washington determined that the process and Jakarta's commitments were inadequate, it could impose a proposed tariff of \"up to 25 per cent ... on all products of Indonesia\", the USTR said in a December 3 Federal Register notice.\n\nThe agency said exemptions would be granted to several goods, including aluminium, steel and copper products, passenger vehicles, informational materials such as books, and \"raw materials that, if subject to the proposed additional tariffs, could lead to the unavailability of domestic supply\".\n\nJakarta sought to neutralise that threat by signing an amended Agreement on Reciprocal Trade (ART) with Washington on Tuesday on the sidelines of the G20 summit in Miami.\n\n\"For the government of Indonesia, the completion of the amendment to the ART holds strategic significance in strengthening the certainty and predictability of trade policy amid growing global economic uncertainty,\" Coordinating Economic Minister Airlangga Hartarto said in a statement.\n\nAirlangga said the revised ART, which he signed with US Trade Representative Jamieson Greer , would \"provide a stronger foundation\" for Jakarta in its consultation with the USTR.\n\nIt would also protect labour-intensive industries such as textiles and footwear, whose main export destination is the US, as well as \"preserve tariff exemptions for a number of key products, such as palm oil, rubber, coffee and cocoa\", Airlangga said.\n\nIn February, Jakarta and Washington agreed to cut the US reciprocal tariff on Indonesian exports from 32 per cent to 19 per cent while granting zero-tariff exemptions to 1,819 Indonesian product lines.\n\nUnder the February deal, Indonesia agreed to exempt more than 99 per cent of US exports from tariffs. Jakarta also committed to purchasing US$33 billion worth of American agriculture, energy and aviation goods, while scrapping non-tariff barriers such as local content and halal certification requirements for US firms.\n\nHowever, the original pact lost its legal footing a day after it was signed when the US Supreme Court ruled that US President Donald Trump lacked authority to impose",
       "summary_basis": "fulltext",
       "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "雅加达，CNBC印尼 - 印尼金融服务管理局（OJK）要求退还1160万印尼盾的非法收益，涉及PT Lima Dua Lima Tiga Tbk（LUCY）、PT Aesler Grup Internasional Tbk（RONY）和PT Pollux Properti Indonesia Tbk（POLL）的股票操纵案。\n\n该退款命令针对玛格丽塔·莉莉·马拉米斯和R.斯里哈多·维多森诺。两人被认定在股票交易中存在违法行为，导致市场虚假或误导性信息。\n\n根据OJK于2026年12月16日发布的官方声明，从这三个案件中需要退还的非法收益总额为1,162,437,868印尼盾。\n\n其中，LUCY股票的非法收益为499,636,455印尼盾，RONY股票为120,515,456印尼盾，POLL股票为542,285,957印尼盾。\n\n在这三个案件中，POLL股票操纵案的非法收益退还金额最高，为542280000印尼盾。其次是LUCY股票案，为499630000印尼盾，最后是RONY股票案，为120510000印尼盾。\n\nOJK表示，这些违法行为涉及《1995年第8号资本市场法》第91条和第92条，以及《2023年第4号关于金融发展和强化的法律》（UUP2SK）。\n\n在对LUCY股票在2022年3月22日至8月26日期间的交易检查中，金融服务管理局（OJK）发现客户之间的交易会面数量为445,304,600股，占定期市场交易总量的29.08%。\n\n这些交易的总金额达到59.79亿印尼盾，占定期市场交易总额的8.49%。\n\n其中，有388,812,900股或87.31%的交易发生在不到一分钟的时间间隔内。这些交易的总金额达到53.62亿印尼盾，占客户之间交易总额的89.68%。\n\n金融服务管理局还发现玛格丽塔·莉莉·马拉米斯和R.斯里哈多·维多森诺与相关客户账户之间至少有137.30亿印尼盾的资金流动。\n\n针对这些违规行为，玛格丽塔·莉莉·马拉米斯和R.斯里哈多·维多森诺被要求共同退还非法收益4996300印尼盾。\n\n除了退还资金外，金融服务管理局还根据2024年10月16日第KEP-849/PM.021/PJ-WPPE/TTE/2024号决定撤销玛格丽塔·莉莉·马拉米斯作为代理股票经纪代表（WPPE）的资格。",
+      "resolved_url": "https://www.scmp.com/week-asia/politics/article/3378339/indonesias-us-trade-fix-buys-relief-yet-bigger-china-linked-test-awaits",
+      "body_zh": "印尼已与华盛顿签署了一份修订后的互惠贸易协议，以保护其关键出口免受潜在的美国关税增加影响——尽管该协议本身并不预计能免除与中方支持的工业产能过剩相关的出口关税。\n\n本月早些时候，美国贸易代表办公室（USTR）威胁要对印尼出口征收18%的基础关税，原因是其针对雅加达制造业部门因中国投资而出现的‘结构性产能过剩’进行了301条款贸易调查。\n\n在调查结果中，USTR 还表示，中国在印尼镍产业的主导地位“已将竞争对手驱逐出市场，阻碍了替代来源的发展，并使全球镍供应变得容易受到干扰”。\n\n您有关于全球最大的话题和趋势的问题吗？请访问SCMP Knowledge，我们的新平台，这里汇集了由获奖团队编纂的解释性内容、常见问题解答、分析和图表。\n\n雅加达有直到下个月的时间与美国就此进行磋商，但如果华盛顿认为这一过程和雅加达的承诺不足，它可能会对所有印尼产品征收最高25%的关税，USTR 在12月3日的联邦公报中表示。\n\n该机构表示，将对包括铝、钢和铜制品、乘用车、图书等信息材料以及‘如果征收提议的额外关税可能导致国内供应短缺’的原材料给予豁免。\n\n雅加达试图通过在迈阿密举行的二十国集团峰会期间与华盛顿签署修订后的《互惠贸易协定》（ART）来抵消这一威胁。\n\n经济统筹部长艾尔朗加·哈塔托在一份声明中表示：“对于印度尼西亚政府而言，修订后的《互惠贸易协定》的完成具有战略意义，有助于在日益增长的全球经济不确定性中增强贸易政策的确定性和可预测性。”\n\n艾尔朗加表示，他与美国贸易代表杰米森·格雷尔共同签署的修订后的《互惠贸易协定》将为雅加达与美国贸易代表办公室（USTR）的磋商提供“更坚实的基础”。\n\n该协定还将保护以美国为主要出口市场的劳动密集型产业，如纺织品和鞋类，并保留棕榈油、橡胶、咖啡和可可等关键产品的关税豁免。”艾尔朗加说。\n\n今年2月，雅加达和华盛顿同意将美国对印尼出口商品的互惠关税从32%降至19%，并为1819种印尼产品线提供零关税豁免。\n\n根据2月的协议，印尼同意免除超过99%的美国出口商品的关税。雅加达还承诺购买价值330亿美元的美国农产品、能源和航空产品，并取消对美国企业的非关税壁垒，如本地成分和清真认证要求。",
       "tags": [
-        "印尼金融服务管理局",
-        "LUCY"
+        "Indonesia",
+        "US"
       ],
       "entities": [
-        "印尼金融服务管理局",
-        "LUCY",
-        "RONY"
+        "Indonesia",
+        "US",
+        "tariff rate"
       ],
       "detail_points": [
-        "印尼金融服务管理局要求退还非法收益，总额达相关亿印尼盾",
-        "涉及PT Lima Dua Lima Tiga Tbk、PT Aesler Grup Internasional Tbk和PT Pollux Properti Indonesia Tbk三家公司股票操纵案",
-        "OJK对两名涉嫌操纵股票交易的个人罚款并禁止其在证券市场活动10年"
+        "印尼与美国签署修正后的贸易协定，旨在保护关键出口免受潜在关税影响。",
+        "美国贸易代表办公室认为中国在印尼镍产业的主导地位导致市场竞争减少。",
+        "印尼政府需在下月前与美国协商，否则可能面临全面的关税制裁。",
+        "修正后的贸易协定为某些商品提供了豁免，包括铝、钢、铜产品等。"
       ],
-      "direct_url": "https://www.cnbcindonesia.com/market/20261216095046-17-794629/cuan-ilegal-dari-saham-3-emiten-ojk-paksa-kembalikan-dana-rp116-m",
+      "direct_url": "https://www.scmp.com/week-asia/politics/article/3378339/indonesias-us-trade-fix-buys-relief-yet-bigger-china-linked-test-awaits",
       "related_sources": [
         {
-          "source_name": "CNBC Indonesia 市场",
-          "url": "https://www.cnbcindonesia.com/market/20261216095046-17-794629/cuan-ilegal-dari-saham-3-emiten-ojk-paksa-kembalikan-dana-rp116-m"
+          "source_name": "SCMP",
+          "url": "https://www.msn.com/en-xl/money/economy/indonesia-s-us-trade-fix-buys-relief-yet-a-bigger-china-linked-test-awaits/ar-AA2jG4Yy"
         }
       ],
       "source_count": 1,
       "merged_ids": [
-        "dddffa26d734c1d9"
+        "5262738a194b5de4"
       ],
-      "local_image": "images/dddffa26d734c1d9.jpg"
-    },
-    {
-      "id": "dcffd491abe00f38",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE45eXo2R2dVQ2xhWUdGbkFWYVZIN2V3NW1rMzFocWtrUmJRdklJaFJLVGdyZ3Z3Ul9mSFpTY2RucGU5WUgycDk1MUlabmkxdUx3Unh4emRWV2VlVndu?oc=5",
-      "source_id": "gnews_zh_finance",
-      "source_name": "BT财经",
-      "lang": "zh",
-      "raw_title": "印尼政府追加100万亿印尼盾能源补贴支持燃油与电力价格稳定- RCEP资讯",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-16T02:34:50+00:00",
-      "fetched_at": "2026-12-16T04:38:02.701578+00:00",
-      "category_hint": "mixed",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "印尼政府追加100万亿印尼盾能源补贴支持燃油与电力价格稳定",
-      "summary": "印尼政府将追加100万亿印尼盾用于能源补贴，以稳定燃油和电力价格。",
-      "importance": 4,
-      "tags_json": "[\"政府\", \"能源补贴\"]",
-      "shock_level": "medium",
-      "sentiment": "positive",
-      "sentiment_score": 0.5,
-      "policy_flag": true,
-      "entities_json": "[\"政府\", \"能源补贴\"]",
-      "first_shown_date": null,
-      "body_text": "",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "政府",
-        "能源补贴"
-      ],
-      "entities": [
-        "政府",
-        "能源补贴"
-      ],
-      "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE45eXo2R2dVQ2xhWUdGbkFWYVZIN2V3NW1rMzFocWtrUmJRdklJaFJLVGdyZ3Z3Ul9mSFpTY2RucGU5WUgycDk1MUlabmkxdUx3Unh4emRWV2VlVndu?oc=5",
-      "related_sources": [
-        {
-          "source_name": "BT财经",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE45eXo2R2dVQ2xhWUdGbkFWYVZIN2V3NW1rMzFocWtrUmJRdklJaFJLVGdyZ3Z3Ul9mSFpTY2RucGU5WUgycDk1MUlabmkxdUx3Unh4emRWV2VlVndu?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "dcffd491abe00f38"
-      ],
-      "local_image": ""
-    },
-    {
-      "id": "62a761a37de30158",
-      "url": "https://www.cnbcindonesia.com/market/20261216092640-17-794618/buntut-manipulasi-saham-ini-daftar-rekening-investor-yang-ditutup-ojk",
-      "source_id": "cnbc_id_market",
-      "source_name": "CNBC Indonesia 市场",
-      "lang": "id",
-      "raw_title": "Buntut Manipulasi Saham, Ini Daftar Rekening Investor yang Ditutup OJK",
-      "raw_summary": "OJK tutup 15 rekening efek terkait manipulasi saham 3 emiten. Total keuntungan tidak sah harus dikembalikan mencapai Rp1,16 miliar.",
-      "image_url": "https://awsimages.detik.net.id/visual/2024/03/26/ilustrasi-ojk-cnbc-indonesiafaisal-rahman-1_169.jpeg?w=1200&q=90",
-      "published_at": "2026-12-16T02:33:01+00:00",
-      "fetched_at": "2026-12-16T04:38:02.701578+00:00",
-      "category_hint": "economy",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "印尼金融服务管理局关闭涉嫌操纵股市的投资者账户",
-      "summary": "印尼金融服务管理局关闭了15名与LUCY、RONY和POLL公司股票操纵案有关的投资者账户。",
-      "importance": 4,
-      "tags_json": "[\"OJK\", \"LUCY\"]",
-      "shock_level": "medium",
-      "sentiment": "neutral",
-      "sentiment_score": 0.3,
-      "policy_flag": true,
-      "entities_json": "[\"OJK\", \"LUCY\", \"RONY\"]",
-      "first_shown_date": null,
-      "body_text": "Jakarta, CNBC Indonesia - Otoritas Jasa Keuangan (OJK) memerintahkan penutupan rekening efek milik 15 nasabah yang terkait dengan kasus manipulasi perdagangan saham PT Lima Dua Lima Tiga Tbk (LUCY), PT Aesler Grup Internasional Tbk (RONY), dan PT Pollux Properti Indonesia Tbk (POLL).\n\nPerintah tersebut menyasar rekening nasabah yang tersebar di sejumlah perusahaan sekuritas di Indonesia. Beberapa di antaranya merupakan nasabah PT MNC Sekuritas, PT Sucor Sekuritas, PT KGI Sekuritas Indonesia, hingga PT Korea Investment and Sekuritas Indonesia.\n\nPenutupan rekening ini menjadi bagian dari tindak lanjut OJK atas pemeriksaan dugaan manipulasi perdagangan ketiga saham tersebut. Dalam pemeriksaannya, OJK menemukan pola transaksi yang menciptakan gambaran semu dan/atau menyesatkan mengenai aktivitas perdagangan saham.\n\nSelain memerintahkan penutupan rekening efek, OJK juga menjatuhkan sanksi kepada Margaretha Lily Maramis dan R. Srihardjo Widjoseno. Keduanya diperintahkan mengembalikan keuntungan tidak sah dari transaksi saham LUCY sebesar Rp499,63 juta.\n\nSecara keseluruhan, OJK memerintahkan pengembalian keuntungan tidak sah sebesar Rp1,16 miliar dari perkara manipulasi perdagangan saham LUCY, RONY, dan POLL.\n\nOJK juga menjatuhkan larangan kepada Margaretha Lily Maramis dan R. Srihardjo Widjoseno untuk melakukan kegiatan di sektor pasar modal selama 10 tahun, termasuk menjadi nasabah perusahaan efek baik secara langsung maupun tidak langsung.\n\nLangkah penindakan ini menjadi bagian dari upaya OJK memperkuat pengawasan dan penegakan hukum di pasar modal, khususnya terhadap praktik transaksi saham yang dapat menciptakan harga dan aktivitas perdagangan semu.\n\nLantas, siapa saja investor yang rekening efeknya diperintahkan untuk ditutup OJK?\n\nBerikut daftar 15 pihak dan perusahaan efek yang diperintahkan menutup rekening efek:\n\nPT Waterfront Sekuritas Indonesia, rekening atas nama Terry Halim.\n\nPT Investindo Nusantara Sekuritas, rekening atas nama Evi Nopel.\n\nPT Pluang Maju Sekuritas, rekening atas nama Ervina.\n\nPT Korea Investment and Sekuritas Indonesia, rekening atas nama Ahmad Ardiansyah.\n\nPT KGI Sekuritas Indonesia, rekening atas nama Muhammad Hanafi.\n\nPT MNC Sekuritas, rekening atas nama Muhammad Rais.\n\nPT Panca Global Sekuritas, rekening atas nama Ibrahim Chairil Tanri.\n\nPT Elit Sukses Sekuritas, rekening atas nama Ivan Febian Ananda.\n\nPT Wanteg Sekuritas, rekening atas nama Rendra Ruby Baskara.\n\nPT Indo Harvest Sekuritas dan PT Laba Sekuritas Indonesia, rekening atas nama Dhyanakirti V.M.A.\n\nPT Anugerah Sekuritas Indonesia, rekening atas nama Trifina Winnie Lukmanto.\n\nPT Sucor Sekuritas, rekening atas nama Saripudin dan Rida Suryani.\n\nPT Dwidana Sakti Sekuritas, rekening atas nama R. Srihardjo Widjoseno.\n\nPT Royal Investium Sekuritas, rekening atas nama Ratna Dewi Lastar.\n\nPada saham LUCY, OJK menemukan pertemuan transaksi antar nasabah sebanyak 445.304.600 saham atau 29,08% dari total volume perdagangan di pasar reguler. Nilai transaksi tersebut mencapai Rp59,79 miliar atau 8,49% dari total nilai perdagangan di pasar reguler.\n\nDari jumlah tersebut, sebanyak 388.812.900 saham atau 87,31% terjadi dengan selisih waktu satu menit atau kurang. Nilai",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "雅加达，CNBC印尼 - 印尼金融服务管理局（OJK）下令关闭与PT Lima Dua Lima Tiga Tbk（LUCY）、PT Aesler Grup Internasional Tbk（RONY）和PT Pollux Properti Indonesia Tbk（POLL）股票操纵案有关的15名投资者的股票账户。\n\n这些账户分布在印尼多家证券公司。其中包括PT MNC证券、PT Sucor证券、PT KGI印尼证券和PT Korea Investment and证券。\n\n关闭这些账户是OJK对股票操纵案进行调查后的后续措施。在调查中，OJK发现了一些交易模式，这些模式扭曲了或误导了LUCY、RONY和POLL股票的交易活动。\n\n除了关闭股票账户外，OJK还对Margaretha Lily Maramis和R. Srihardjo Widjoseno处以罚款，要求他们归还LUCY股票交易中不正当获利的499630000印尼盾。\n\n总体而言，OJK要求归还因股票操纵案而获得的不正当获利共计1160000000印尼盾。\n\nOJK还对Margaretha Lily Maramis和R. Srihardjo Widjoseno下达了10年的市场禁入令，禁止他们直接或间接从事证券市场活动，包括成为证券公司的客户。\n\n这一行动是金融服务管理局（OJK）加强资本市场监管和执法努力的一部分，特别是针对可能制造虚假价格和交易活动的股票交易行为。\n\n那么，哪些投资者的证券账户被OJK下令关闭呢？\n\n以下是被下令关闭账户的15个个人和证券公司名单：\n\nPT Waterfront Sekuritas Indonesia，账户持有人为Terry Halim。\n\nPT Investindo Nusantara Sekuritas，账户持有人为Evi Nopel。\n\nPT Pluang Maju Sekuritas，账户持有人为Ervina。",
-      "tags": [
-        "OJK",
-        "LUCY"
-      ],
-      "entities": [
-        "OJK",
-        "LUCY",
-        "RONY"
-      ],
-      "detail_points": [
-        "印尼金融服务管理局关闭15个涉嫌操纵股市的投资者账户",
-        "涉及PT Waterfront Sekuritas Indonesia、PT Investindo Nusantara Sekuritas等多家证券公司",
-        "OJK禁止两名涉嫌操纵股票交易的个人在证券市场活动10年"
-      ],
-      "direct_url": "https://www.cnbcindonesia.com/market/20261216092640-17-794618/buntut-manipulasi-saham-ini-daftar-rekening-investor-yang-ditutup-ojk",
-      "related_sources": [
-        {
-          "source_name": "CNBC Indonesia 市场",
-          "url": "https://www.cnbcindonesia.com/market/20261216092640-17-794618/buntut-manipulasi-saham-ini-daftar-rekening-investor-yang-ditutup-ojk"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "62a761a37de30158"
-      ],
-      "local_image": "images/62a761a37de30158.jpg"
-    },
-    {
-      "id": "1c61aa687f510e81",
-      "url": "https://www.cnbcindonesia.com/market/20261216085901-17-794612/warning-likuiditas-ketat-ancam-bank-di-2027",
-      "source_id": "cnbc_id_market",
-      "source_name": "CNBC Indonesia 市场",
-      "lang": "id",
-      "raw_title": "Warning! Likuiditas Ketat Ancam Bank di 2027",
-      "raw_summary": "Kepala Ekonom Bank Syariah Indonesia, Banjaran Indrastomo, memprediksi likuiditas perbankan akan ketat hingga 2027",
-      "image_url": "https://awsimages.detik.net.id/visual/2025/06/20/kawasan-scbd-dok-scbdcom-1750393491986_169.png?w=1200&q=90",
-      "published_at": "2026-12-16T02:30:01+00:00",
-      "fetched_at": "2026-12-16T04:38:02.701578+00:00",
-      "category_hint": "economy",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "银行流动性紧张将持续至2027年上半年",
-      "summary": "银行流动性紧张预计将持续至2027年上半年，因流动性竞争预计将持续至2027年上半年。",
-      "importance": 4,
-      "tags_json": "[\"OJK\", \"银行\"]",
-      "shock_level": "medium",
-      "sentiment": "neutral",
-      "sentiment_score": 0.3,
-      "policy_flag": true,
-      "entities_json": "[\"OJK\", \"银行\"]",
-      "first_shown_date": null,
-      "body_text": "Jakarta, CNBC Indonesia - Kepala Ekonom PT Bank Syariah Indonesia Banjaran Surya Indrastomo mengatakan likuiditas perbankan akan tetap menjadi momok di sektor keuangan hingga semester I-2027.\n\nHal ini terjadi karena persaingan terkait likuiditas bank yang terjadi dalam 6-9 bulan ke belakang diproyeksikan masih terjadi hingga semester I-2027.\n\nFenomena likuiditas bank yang ketat terjadi di tengah pertumbuhan kredit dan pembiayaan. OJK mencatat pertumbuhan kredit sebesar 13,21% secara tahunan pada Oktober 2026. Sehingga total penyaluran kredit menjadi sebesar Rp9.306,5 triliun.\n\nBerdasarkan jenis penggunaan, kredit investasi tumbuh tertinggi yaitu sebesar 21,32% secara tahunan, diikuti oleh kredit modal kerja sebesar 12,99% secara tahunan, sedangkan kredit konsumsi sebesar 4,73% secara tahunan.\n\n\"Kredit pembiayaan masih tumbuh tinggi, tetapi dalam 6-9 bulan ini, likuiditas ini cukup menantang. Memang kekhawatiran kami di semester satu tahun depan ini masih menjadi momok di sektor keuangan, karena persaingan terkait dengan likuiditas,\" ujar Banjaran dalam Squawk Box CNBC Indonesia, dikutip Rabu (16/12/2026).\n\nMenurutnya, Bank Indonesia yang mendapatkan mandat mendorong pertumbuhan ekonomi harus memiliki komitmen untuk memastikan likuiditas di perbankan tersedia. Sebab, Bank Indonesia memiliki mandat menjaga pertumbuhan kredit dan pembiayaan untuk mendorong pertumbuhan ekonomi.\n\nDi sisi lain, dia menilai kenaikan suku bunga acuan atau BI Rate berpotensi menekan permintaan terhadap kredit dan pembiayaan tahun depan.\n\nNamun, menurutnya bank tetap bisa memiliki program untuk mengunci bunga pada level tertentu. Hal ini diterapkan oleh bank syariah yang memiliki skema berbasis murabahah.\n\n\"Ada plafon-plafon yang sifatnya kayak kita bisa lock pricing-nya, itu akan jadi menarik dan tadi dengan kata itu, support terhadap syariah insyaallah akan support daripada pertumbuhan yang lebih tinggi,\" ujarnya.\n\nPotensi Suku Bunga Naik ke 6,5% pada 2027\n\nBanjaran menilai Bank Indonesia berpotensi untuk menaikkan suku bunga acuan atau BI Rate sebesar 25 basispoin hingga 50 basispoin pada 2027. Dengan kata lain, Banjaran menilai BI Rate bakal naik ke level 6,25% hingga 6,5%.\n\nBanjaran tidak melihat peluang kenaikan BI Rate pada sisa tahun ini. Dia menilai BI Rate bakal tetap bertahan pada level 6% untuk sisa tahun berjalan. Sebab, dia menilai rupiah yang bertengger pada level Rp18.400/US$ bakal dilihat sebagai sebuah kenormalan baru (new normal). Sehingga Bank Indonesia tidak memiliki urgensi untuk menaikkan suku bunga acuan pada sisa tahun berjalan.\n\n\"Kalau untuk tahun ini kayaknya sudah bertahan, kalau di Amerika Serikat (Bank Sentral The Federal Reserve) dot plot-nya sudah jelas tahun depan,\" ujar Banjaran dalam Squawk Box CNBC Indonesia, dikutip Rabu (16/12/2026).",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "雅加达， CNBC印尼 - PT Bank Syariah Indonesia班jaran苏里亚·印达斯塔莫首席经济学家表示，银行流动性问题将在2027年上半年之前继续成为金融领域的阴影。\n\n这是因为过去6-9个月银行流动性竞争预计将持续到2027年上半年。\n\n银行流动性紧张的现象发生在信贷和融资增长的同时。金融服务管理局(OJK)的数据显示，截至2026年10月，信贷年增长率达到了13.21%。因此，信贷总额达到了9306.5万亿印尼盾。\n\n根据用途分类，投资信贷年增长率最高，为21.32%，其次是工作资本信贷，年增长率为12.99%，而消费信贷年增长率为4.73%。\n\n\"信贷增长仍然很高，但在接下来的6-9个月里，流动性问题相当具有挑战性。确实，我们对明年的上半年仍然感到担忧，因为流动性竞争仍然是金融领域的阴影，\"班jaran在CNBC印尼的Squawk Box中表示，于2026年12月16日引用。\n\n据他所说，获得促进经济增长授权的印尼央行必须承诺确保银行流动性充足。因为印尼央行的职责是维持信贷和融资的增长，以推动经济增长。\n\n另一方面，他认为基准利率或BI-Rate的上调可能会抑制明年的信贷和融资需求。\n\n不过，他表示银行仍然可以实施锁定利率在一定水平的计划。这一做法已经在采用 murabahah 方案的伊斯兰银行中实施。\n\n\"有某些限额，我们可以锁定利率，这将非常有吸引力，而且正如我所说，这将支持伊斯兰金融，从而支持更高的增长，\" 他说。\n\n基准利率可能在2027年升至6.5%的潜在可能性\n\n班贾兰认为，印尼央行有可能在2027年将基准利率或BI-Rate上调25至50个基点。换句话说，班贾兰认为BI-Rate将升至6.25%至6.5%的水平。\n\n班贾兰不认为今年余下时间会提高基准利率。他认为基准利率将在6%的水平上保持不变，因为他认为目前汇率稳定在18,400印尼盾兑1美元将是新的常态。因此，印尼央行在余下时间提高基准利率的需求并不紧迫。",
-      "tags": [
-        "OJK",
-        "银行"
-      ],
-      "entities": [
-        "OJK",
-        "银行"
-      ],
-      "detail_points": [],
-      "direct_url": "https://www.cnbcindonesia.com/market/20261216085901-17-794612/warning-likuiditas-ketat-ancam-bank-di-2027",
-      "related_sources": [
-        {
-          "source_name": "CNBC Indonesia 市场",
-          "url": "https://www.cnbcindonesia.com/market/20261216085901-17-794612/warning-likuiditas-ketat-ancam-bank-di-2027"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "1c61aa687f510e81"
-      ],
-      "local_image": "images/1c61aa687f510e81.jpg"
-    },
-    {
-      "id": "417d46058eb16444",
-      "url": "https://www.cnbcindonesia.com/market/20261216090513-17-794614/rupiah-pagi-ini-dibuka-ke-rp18438-per-dolar-as",
-      "source_id": "cnbc_id_market",
-      "source_name": "CNBC Indonesia 市场",
-      "lang": "id",
-      "raw_title": "Rupiah Pagi Ini Dibuka ke Rp18.438 per Dolar AS",
-      "raw_summary": "Rupiah dibuka melemah 0,15% terhadap dolar AS. Fokus pasar tertuju pada keputusan suku bunga BI hari ini, dengan ekspektasi beragam di kalangan analis.",
-      "image_url": "https://awsimages.detik.net.id/visual/2022/07/04/ilustrasi-dolar-amerika-serikat-as-25_169.jpeg?w=1200&q=90",
-      "published_at": "2026-12-16T02:07:10+00:00",
-      "fetched_at": "2026-12-16T04:38:02.701578+00:00",
-      "category_hint": "economy",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "印尼盾兑美元开盘价为18438",
-      "summary": "印尼盾兑美元开盘价为18438，具体细节与最新进展请查阅原文报道。",
-      "importance": 4,
-      "tags_json": "[\"印尼央行\", \"印尼盾\"]",
-      "shock_level": "medium",
-      "sentiment": "neutral",
-      "sentiment_score": 0.3,
-      "policy_flag": true,
-      "entities_json": "[\"印尼央行\", \"印尼盾\"]",
-      "first_shown_date": null,
-      "body_text": "Jakarta, CNBC Indonesia - Rupiah kembali membuka perdagangan di zona merah terhadap dolar Amerika Serikat (AS) pada Rabu (16/12/2026).\n\nMerujuk data Refinitiv, rupiah dibuka melemah 0,15% ke posisi Rp18.438/US$, setelah pada perdagangan sebelumnya ditutup melemah tipis 0,03% di level Rp18.410/US$.\n\nSementara itu, indeks dolar AS (DXY) yang mengukur kekuatan greenback terhadap enam mata uang utama dunia pada pukul 09.00 WIB terpantau menguat 0,10% ke posisi 105,828.\n\nDari dalam negeri, perhatian pelaku pasar tertuju pada keputusan suku bunga Bank Indonesia (BI) yang akan diumumkan hari ini.\n\nMenjelang pengumuman hasil Rapat Dewan Gubernur (RDG) terakhir tahun ini, ekspektasi pasar masih terbelah antara mempertahankan atau kembali menaikkan suku bunga acuan.\n\nHasil polling CNBC Indonesia terhadap 12 lembaga dan institusi menunjukkan enam responden memperkirakan BI akan mempertahankan suku bunga acuan di level 6%, sementara enam lainnya memproyeksikan kenaikan sebesar 25 basis poin (bps) menjadi 6,25%.\n\nBahkan, salah satu responden tidak menutup kemungkinan kenaikan yang lebih agresif sebesar 50 bps menjadi 6,50%.\n\nSejumlah responden menyebut keputusan BI kali ini sebagai tough call atau pilihan yang sulit.\n\nDi satu sisi, kenaikan suku bunga berpotensi menjaga daya tarik aset keuangan domestik di tengah tekanan terhadap rupiah. Namun, suku bunga yang semakin tinggi juga berisiko meningkatkan biaya pembiayaan dan menahan laju pertumbuhan ekonomi domestik.\n\nSementara dari eksternal, tekanan inflasi di tingkat produsen AS mulai mereda menjelang akhir tahun.\n\nBerdasarkan laporan Biro Statistik Tenaga Kerja AS ( Bureau of Labor Statistics /BLS), indeks harga produsen ( producer price index /PPI) pada November 2026 naik 5,7% secara tahunan ( year-on-year /yoy), melambat dibandingkan Oktober yang telah direvisi menjadi 6,3%.\n\nAngka tersebut juga lebih rendah dari konsensus pasar sebesar 5,8%.\n\nSecara bulanan ( month-to-month /mtm), harga produsen turun 0,1%, berbalik dari kenaikan sebesar 0,1% pada Oktober.\n\nPenurunan tersebut terutama didorong oleh merosotnya harga barang di tingkat produsen sebesar 1,4%, sementara harga jasa masih meningkat 0,5%.\n\nPerbedaan arah pergerakan harga barang dan jasa tersebut menunjukkan bahwa tekanan inflasi di tingkat produsen belum mereda secara merata.\n\nPerkembangan ini turut menjadi perhatian pasar dalam menilai prospek kebijakan moneter bank sentral AS (The Fed) pada 2027, setelah kembali menaikkan suku bunga acuannya pekan lalu.\n\nDari pasar komoditas, harga minyak dunia merosot hingga menyentuh level penutupan terendah dalam empat bulan.\n\nMengutip Reuters, harga minyak mentah Brent dan West Texas Intermediate (WTI) AS sama-sama turun 1,9% pada perdagangan Selasa (15/12/2026), masing-masing menjadi US$83,17 dan US$76,08 per barel.\n\nKekhawatiran terhadap perlambatan ekonomi global dan potensi kelebihan pasokan minyak pada 2027 lebih mendominasi pasar dibandingkan risiko gangguan pasokan akibat ketegangan di Timur Tengah.\n\nBagi Indonesia sebagai negara pengimpor neto minyak, penurunan harga minyak dunia berpotensi mengurangi kebutuhan dolar AS untuk membiayai impor, sehingga dapat membantu meredakan tekanan terhadap ru",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "雅加达， CNBC印尼 - 印尼盾在2026年12月16日开盘时兑美元汇率下跌，再次进入负值区域。\n\n根据Refinitiv的数据，印尼盾开盘时贬值0.15%，报收于18438印尼盾/1美元，而前一天的收盘价为18410印尼盾/1美元，贬值幅度仅为0.03%。\n\n与此同时，衡量美元对六种主要货币汇率强弱的美元指数（DXY）在上午9点00分（印尼时间）上涨0.10%，报收于105.828。\n\n在国内方面，市场参与者关注印尼央行（BI）今天将公布的利率决定。\n\n在今天即将公布的最后一次货币政策委员会会议（RDG）结果之前，市场预期仍然存在分歧，即央行是会维持利率不变还是再次上调。\n\nCNBC印尼对12家机构和机构进行的调查显示，有6家机构预计印尼央行将维持基准利率在6%，而另外6家机构则预计利率将上调25个基点至6.25%。\n\n甚至，一位受访者不排除更激进的加息可能性，幅度达到50个基点，使基准利率达到6.5%。\n\n一些受访者称，央行此次加息决定是一个艰难的选择。\n\n一方面，加息有助于在外汇压力下保持国内金融资产的吸引力。但另一方面，利率的不断上升也增加了融资成本，并可能抑制国内经济增长的速度。\n\n从外部来看，美国生产者价格指数（PPI）通胀压力在年底之前开始缓解。\n\n根据美国劳工统计局（BLS）的报告，2026年11月的生产者价格指数同比上涨5.7%，低于10月修订后的6.3%。\n\n这一数字也低于市场共识的5.8%。",
-      "tags": [
-        "印尼央行",
-        "印尼盾"
-      ],
-      "entities": [
-        "印尼央行",
-        "印尼盾"
-      ],
-      "detail_points": [],
-      "direct_url": "https://www.cnbcindonesia.com/market/20261216090513-17-794614/rupiah-pagi-ini-dibuka-ke-rp18438-per-dolar-as",
-      "related_sources": [
-        {
-          "source_name": "CNBC Indonesia 市场",
-          "url": "https://www.cnbcindonesia.com/market/20261216090513-17-794614/rupiah-pagi-ini-dibuka-ke-rp18438-per-dolar-as"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "417d46058eb16444"
-      ],
-      "local_image": "images/417d46058eb16444.jpg"
-    },
-    {
-      "id": "dacde4d2e22eafb3",
-      "url": "https://www.cnbcindonesia.com/market/20261216085453-17-794611/ihsg-dibuka-melemah-028-ke-level-5106",
-      "source_id": "cnbc_id_market",
-      "source_name": "CNBC Indonesia 市场",
-      "lang": "id",
-      "raw_title": "IHSG Dibuka Melemah 0,28% ke Level 5.106",
-      "raw_summary": "IHSG dibuka di zona merah pada 16 Desember 2026, turun 0,65%. Fokus pasar pada keputusan suku bunga BI dan data ekonomi penting.",
-      "image_url": "https://awsimages.detik.net.id/visual/2026/10/28/layar-menampilkan-pergerakan-indeks-harga-saham-gabungan-ihsg-di-gedung-bursa-efek-indonesia-bei-jakarta-rabu-28102026-1793171038708_169.jpeg?w=1200&q=90",
-      "published_at": "2026-12-16T02:02:04+00:00",
-      "fetched_at": "2026-12-16T04:38:02.701578+00:00",
-      "category_hint": "economy",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "印尼综合指数开盘下跌0.28%",
-      "summary": "相关月相关日开盘时，印尼综合指数（IHSG）报相关点，较前一交易日收盘价下跌相关点或相关。",
-      "importance": 4,
-      "tags_json": "[\"印尼综合指数\"]",
-      "shock_level": "medium",
-      "sentiment": "negative",
-      "sentiment_score": 0.3,
-      "policy_flag": false,
-      "entities_json": "[\"印尼综合指数\"]",
-      "first_shown_date": null,
-      "body_text": "Jakarta, CNBC Indonesia - Indeks Harga Saham Gabungan (IHSG) mengawali perdagangan Rabu (16/12/2026) di zona merah. Pada pembukaan pukul 09.00 WIB, indeks acuan bursa saham Indonesia ini tercatat di level 5.106,04, turun 14,46 poin atau 0,28%.\n\nTekanan jual berlanjut tak lama setelah pembukaan. Berdasarkan data per pukul 09.00 WIB, IHSG berada di posisi 5.086,99, melemah 33,51 poin atau 0,65% dari penutupan kemarin.\n\nDari sisi aktivitas, volume perdagangan tercatat sebanyak 4,18 juta lot dengan nilai transaksi mencapai Rp145,96 miliar pada menit-menit awal perdagangan. P\n\nPasar pada hari ini akan menghadapi beberapa sentimen dan rilis data ekonomi penting, salah satunya keputusan suku bunga Bank Indonesia.\n\nSelain keputusan tersebut, ada pula perkembangan utang luar negeri Indonesia serta hasil rilis data pengangguran China dan Inggris.\n\nDari luar negeri, perhatian tertuju pada neraca perdagangan Jepang, inflasi Inggris, dan penjualan ritel Amerika Serikat.\n\n1. Pasar Terbelah, BI Bakal Tahan atau Naikkan Suku Bunga?\n\nKeputusan suku bunga BI menjadi salah satu agenda paling penting bagi pasar keuangan domestik pada Rabu (16/12/2026).\n\nEkspektasi pelaku pasar masih terbelah mengenai langkah yang akan diambil bank sentral di tengah tekanan terhadap rupiah dan kenaikan suku bunga AS.\n\nBerdasarkan hasil polling CNBC Indonesia terhadap 12 lembaga dan institusi, sebanyak enam responden memperkirakan BI akan mempertahankan suku bunga acuan di level 6%.\n\nApabila BI kembali menaikkan suku bunga kali ini, bank sentral akan mencatatkan kenaikan selama dua bulan berturut-turut.\n\nSelain keputusan suku bunga, perhatian pasar juga tertuju pada pernyataan Gubernur BI Destry Damayanti mengenai stabilitas rupiah, prospek inflasi, serta arah kebijakan moneter memasuki 2027.\n\n2. Utang Luar Negeri RI Tembus US$461,3 Miliar, Masih Aman?\n\nUtang luar negeri (ULN) Indonesia kembali meningkat pada Oktober, didorong oleh kenaikan utang pemerintah dan bank sentral.\n\nBerdasarkan laporan terbaru BI yang dirilis Selasa (15/12/2026), posisi ULN Indonesia mencapai US$461,3 miliar, meningkat dibandingkan September sebesar US$460,3 miliar.\n\nDengan demikian, utang luar negeri Indonesia bertambah sekitar US$1 miliar dalam satu bulan.\n\n3. KTT G20 Jadi Sorotan: Dunia Mulai Menjauh dari AS?\n\nPara pemimpin dunia mulai memperkuat kerja sama tanpa melibatkan Amerika Serikat (AS) dalam Konferensi Tingkat Tinggi (KTT) G20 yang digelar Presiden Donald Trump di Florida. Brasil, Kanada, dan Meksiko bahkan mengumumkan kerangka kerja sama baru di tengah kebijakan tarif tinggi Washington.\n\nPada Selasa (15/12/2026), ketiga negara sepakat memperkuat kolaborasi di bidang perdagangan, mineral kritis, ketahanan pangan, dan perubahan iklim. Menariknya, AS tidak dilibatkan dalam inisiatif tersebut. Ketiganya diketahui sama-sama terdampak kebijakan tarif Trump.\n\n4. Jepang Bakal Rilis Neraca Dagang\n\nDari Jepang, pemerintah dijadwalkan mengumumkan neraca perdagangan November yang akan memperlihatkan perkembangan ekspor dan impor di tengah tingginya harga energi serta fluktuasi nilai tukar yen.\n\nSebagai gambaran, neraca perdagangan Jepang pada Oktober mencatat defisit sebesar 476,5 miliar yen, lebih keci",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "雅加达， CNBC 印度尼西亚 - 印尼综合指数（IHSG）在2026年12月16日周三开盘时处于下跌状态。上午09:00时，印尼基准股价指数开盘报5,106.04点，下跌14.46点或0.28%。\n\n开盘后不久，卖压持续。根据上午09:00时的数据，IHSG位于5,086.99点，较前一交易日收盘价下跌33.51点或0.65%。\n\n从交易活动来看，开盘初期的成交量为4,180,000手，成交金额达到145.96亿印尼盾。\n\n今天市场将面临一些情绪和重要经济数据的发布，其中包括印尼央行的利率决定。\n\n除了利率决定，还有印尼外债情况以及中国和英国失业率数据的发布。\n\n此外，市场还关注日本的贸易收支、英国的通货膨胀率以及美国零售销售数据。\n\n市场分歧，印尼央行将按兵不动或加息？\n\n印尼央行的利率决定是12月16日（星期三）金融市场最关注的议题之一。\n\n市场参与者对于央行是否会采取行动以应对印尼卢比的压力和美国利率上升的预期仍然存在分歧。\n\n根据 CNBC 印尼对 12 家机构和组织进行的民意调查结果，有 6 家受访者预计印尼央行将维持基准利率在 6% 的水平。\n\n如果印尼央行再次加息，这将是连续两个月的加息。\n\n除了利率决定，市场还密切关注印尼央行行长 Destry Damayanti 的声明，包括关于印尼卢比稳定性的观点、通货膨胀前景以及货币政策走向 2027 年的计划。",
-      "tags": [
-        "印尼综合指数"
-      ],
-      "entities": [
-        "印尼综合指数"
-      ],
-      "detail_points": [],
-      "direct_url": "https://www.cnbcindonesia.com/market/20261216085453-17-794611/ihsg-dibuka-melemah-028-ke-level-5106",
-      "related_sources": [
-        {
-          "source_name": "CNBC Indonesia 市场",
-          "url": "https://www.cnbcindonesia.com/market/20261216085453-17-794611/ihsg-dibuka-melemah-028-ke-level-5106"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "dacde4d2e22eafb3"
-      ],
-      "local_image": "images/dacde4d2e22eafb3.jpg"
-    },
-    {
-      "id": "4ead103e9cfd396d",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8xRkNIUWRLbUdkUl9tUllzdERYUVBKdzVEOTdUeUNKVEd1OEpjMWR2RUFGZm9BNFg1UjNSb0ZVLVNiRFBQTXowUlllRC16bDNWUFR4SnM1M0VmRzNQcTBXMFhrblM0UzRzQm1VcC1CMkxObzF1VGtoY1p3?oc=5",
-      "source_id": "gnews_zh_finance",
-      "source_name": "Shangbao Indonesia",
-      "lang": "zh",
-      "raw_title": "经济学家预计印尼央行12月维持6%利率 盾币承压，加息可能性仍未排除",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-16T02:01:00+00:00",
-      "fetched_at": "2026-12-16T04:38:02.701578+00:00",
-      "category_hint": "mixed",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "经济学家预计印尼央行12月维持6%利率",
-      "summary": "经济学家预计印尼央行将在12月维持6%的基准利率，但加息的可能性尚未完全排除。",
-      "importance": 4,
-      "tags_json": "[\"印尼央行\", \"基准利率\"]",
-      "shock_level": "medium",
-      "sentiment": "neutral",
-      "sentiment_score": 0.3,
-      "policy_flag": true,
-      "entities_json": "[\"印尼央行\", \"基准利率\"]",
-      "first_shown_date": null,
-      "body_text": "",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "印尼央行",
-        "基准利率"
-      ],
-      "entities": [
-        "印尼央行",
-        "基准利率"
-      ],
-      "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8xRkNIUWRLbUdkUl9tUllzdERYUVBKdzVEOTdUeUNKVEd1OEpjMWR2RUFGZm9BNFg1UjNSb0ZVLVNiRFBQTXowUlllRC16bDNWUFR4SnM1M0VmRzNQcTBXMFhrblM0UzRzQm1VcC1CMkxObzF1VGtoY1p3?oc=5",
-      "related_sources": [
-        {
-          "source_name": "Shangbao Indonesia",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8xRkNIUWRLbUdkUl9tUllzdERYUVBKdzVEOTdUeUNKVEd1OEpjMWR2RUFGZm9BNFg1UjNSb0ZVLVNiRFBQTXowUlllRC16bDNWUFR4SnM1M0VmRzNQcTBXMFhrblM0UzRzQm1VcC1CMkxObzF1VGtoY1p3?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "4ead103e9cfd396d"
-      ],
-      "local_image": ""
+      "local_image": "images/5262738a194b5de4.jpg"
     },
     {
       "id": "04ecb987835b973b",
@@ -901,7 +1196,7 @@
       "sentiment_score": 0.5,
       "policy_flag": true,
       "entities_json": "[\"普拉博沃\", \"Danantara基金\", \"国企\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-16",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -931,293 +1226,6 @@
       "local_image": ""
     },
     {
-      "id": "00b663df0692fd5e",
-      "url": "https://www.cnbcindonesia.com/market/20261216084330-17-794609/djp-periksa-lagi-peserta-tax-amnesty-kepercayaan-pengusaha-bisa-pudar",
-      "source_id": "cnbc_id_market",
-      "source_name": "CNBC Indonesia 市场",
-      "lang": "id",
-      "raw_title": "DJP Periksa Lagi Peserta Tax Amnesty, Kepercayaan Pengusaha Bisa Pudar",
-      "raw_summary": "Pengusaha khawatir pemeriksaan ulang pajak dapat merusak kepercayaan terhadap kebijakan pemerintah.",
-      "image_url": "https://awsimages.detik.net.id/visual/2023/03/20/kantor-wilayah-pajak-jakarta-selatan-bekerjasama-dengan-transmedia-membuka-layanan-pelaporan-spt-tahunan-pajak-di-gedung-bank--3_169.jpeg?w=1200&q=90",
-      "published_at": "2026-12-16T01:55:04+00:00",
-      "fetched_at": "2026-12-16T04:38:02.701578+00:00",
-      "category_hint": "economy",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "税改复查引发企业担忧",
-      "summary": "印尼企业担心重新检查曾参与税收赦免计划的纳税人可能影响商业信心。",
-      "importance": 4,
-      "tags_json": "[\"APJP\", \"Bob Azam\"]",
-      "shock_level": "medium",
-      "sentiment": "negative",
-      "sentiment_score": 0.3,
-      "policy_flag": true,
-      "entities_json": "[\"APJP\", \"Bob Azam\", \"税改\"]",
-      "first_shown_date": null,
-      "body_text": "Jakarta, CNBC Indonesia - Para pengusaha khawatir rencana pemeriksaan ulang terhadap wajib pajak yang pernah mengikuti program pengampunan pajak atau tax amnesty dapat mengganggu kepercayaan dunia usaha terhadap kebijakan pemerintah.\n\nKetua Asosiasi Pengusaha Jalur Prioritas (APJP) Bob Azam menilai pemerintah perlu menjaga konsistensi kebijakan perpajakan, terutama terhadap kebijakan yang telah diberikan pada masa lalu.\n\nPemeriksaan lanjutan terhadap peserta tax amnesty dinilai tetap dapat dilakukan, tetapi harus didasarkan pada indikasi awal adanya pelanggaran.\n\nBob Azam mengatakan pemerintah perlu menjaga kepercayaan masyarakat terhadap kebijakan tax amnesty agar dunia usaha memiliki kepastian dalam menjalankan kegiatan bisnisnya.\n\n\"Saya rasa pemerintah perlu menjaga kepercayaan ya terhadap kebijakan masa lalu ya supaya konsisten di masa depan juga, jadi kita berharap bahwa kebijakan-kebijakan itu bisa sustain ya, kalau toh ada pemeriksaan lanjutan itu, harus ada indikasi terlebih dahulu. Jangan sampai tanpa ada indikasi orang diperiksa gitu loh,\" ujar Bob Azam kepada CNBC Indonesia pada Selasa (15/12/2026).\n\nMenurutnya, pemeriksaan tanpa adanya indikasi awal berpotensi mencederai kepercayaan masyarakat terhadap kebijakan pemerintah, khususnya di sektor perpajakan. Hal tersebut menjadi salah satu kekhawatiran dunia usaha.\n\nDia menegaskan, penegakan hukum tetap diperlukan apabila memang ditemukan pelanggaran. Namun, proses pemeriksaan seharusnya diawali dengan indikasi yang jelas.\n\n\"Jadi perlu sekali dijaga konsistensi kebijakan ya, tapi kalau memang ada pelanggaran ya saya rasa memang harus ada penegakan hukum, tapi harus didahului dengan indikasi permulaan. Jadi jangan sampai orang tanpa ada indikasi apa-apa, tiba-tiba diperiksa, ditanya-tanya dan lain sebagainya,\" tegas Bob.\n\nBob juga mengingatkan pemerintah agar memperhatikan kondisi perekonomian dan dunia usaha yang saat ini sedang menghadapi tekanan. Menurutnya, pemerintah dan pengusaha perlu membangun kepercayaan satu sama lain agar aktivitas ekonomi tetap berjalan.\n\n\"Kita berharap bahwa di tengah-tengah situasi ekonomi yang sedang dalam kondisi tertekan seperti ini, kita sama-sama membangun trust satu sama lain antara pengusaha dan pemerintah,\" ujarnya.\n\nSelain itu, Bob menyoroti pentingnya keseimbangan antara upaya pemerintah meningkatkan penerimaan negara dan realisasi belanja pemerintah. Dia mengingatkan agar pengetatan pengumpulan pajak juga diikuti dengan belanja negara yang terjaga.\n\n\"Kita sama-sama menjaga agar fiskal pemerintah juga dapat terjaga dengan kehati-hatian terutama belanjanya. Jadi jangan sampai collecting-nya diperketat, dikencangkan, tapi tidak terefleksi di spending-nya gitu loh. Itu juga dapat mencederai juga kepercayaan daripada masyarakat dan juga dunia usaha,\" tuturnya.\n\nSementara itu, Ketua Himpunan Peritel dan Penyewa Pusat Perbelanjaan Indonesia (Hippindo), Budihardjo Iduansjah, menilai program tax amnesty pada dasarnya dapat memberikan kesempatan bagi wajib pajak yang pernah melakukan kesalahan administrasi atau perhitungan untuk memperbaiki kepatuhan perpajakannya.\n\nNamun, dia mengingatkan kondisi dunia usaha saat ini sedang tidak mudah. Pengusaha tenga",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "雅加达， CNBC印尼 - 企业界对政府计划重新审查曾经参与税收宽免计划的纳税人的担忧加剧，担心这可能破坏企业界对政府政策的信任。\n\n优先通道企业家协会（APJP）主席鲍·阿扎姆认为，政府需要保持税收政策的一致性，特别是对过去已经给予的政策。\n\n尽管重新审查税收宽免计划的参与者是可以的，但必须基于初步迹象表明存在违规行为。\n\n鲍·阿扎姆表示，政府需要维护公众对税收宽免政策的信任，以便企业界在开展业务时能够获得确定性。“我认为政府需要维护对过去政策的信任，以便未来也能保持一致性。因此，我们希望这些政策能够持续下去。如果确实有进一步审查，必须先有初步迹象。否则，没有迹象就进行审查可能会损害公众对政府政策的信任，特别是在税收领域。”鲍·阿扎姆在2026年12月15日对CNBC印尼表示。\n\n他认为，没有初步迹象的审查可能会损害公众对政府税收政策的信任，这也是企业界的一个主要担忧。\n\n他强调，如果确实发现违法行为，仍需依法执行。但检查过程应该以明确的初步迹象开始。因此，不能在没有任何迹象的情况下，突然进行检查和询问等行为。\n\n\"所以政策的一致性非常重要，但如果确实存在违法行为，我认为确实需要依法执行，但必须先有初步迹象。也就是说，不能在没有任何迹象的情况下，突然进行检查和询问等行为。\" 鲍勃强调。\n\n鲍勃还提醒政府要关注当前经济和企业界面临的压力。他认为，政府和企业需要相互建立信任，以确保经济活动的持续进行。\n\n\"我们希望在当前经济形势受到压力的情况下，政府和企业能够相互建立信任。\n\n此外，鲍勃还强调了政府增加国家收入努力与公共支出实现之间的平衡。他提醒说，税收征收的加强也必须伴随着政府支出的稳定。\n\n\"我们都需要小心地保持政府财政的稳定，特别是支出方面。所以，不能只加强税收征收，而忽视支出的稳定性，否则这也会损害企业和公众的信任。\" 他补充道。",
-      "tags": [
-        "APJP",
-        "Bob Azam"
-      ],
-      "entities": [
-        "APJP",
-        "Bob Azam",
-        "税改"
-      ],
-      "detail_points": [
-        "企业担忧税改复查可能破坏对政府政策的信任，呼吁保持政策一致性",
-        "APJP主席Bob Azam强调，税改复查应基于明确的初步证据，避免无端审查",
-        "政府需维护民众对税收政策的信任，确保经济活动的确定性"
-      ],
-      "direct_url": "https://www.cnbcindonesia.com/market/20261216084330-17-794609/djp-periksa-lagi-peserta-tax-amnesty-kepercayaan-pengusaha-bisa-pudar",
-      "related_sources": [
-        {
-          "source_name": "CNBC Indonesia 市场",
-          "url": "https://www.cnbcindonesia.com/market/20261216084330-17-794609/djp-periksa-lagi-peserta-tax-amnesty-kepercayaan-pengusaha-bisa-pudar"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "00b663df0692fd5e"
-      ],
-      "local_image": "images/00b663df0692fd5e.jpg"
-    },
-    {
-      "id": "d9f2341f5235e05f",
-      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQUzF1aVNXeXZBOHFucnh3MDBna0FGZWtuWUwyRmNBRGRwNlI0WTFZV0dNV2s1SjJWcllJU0syZWFaNWJ3RjBRSHJPejFqX1pTeXZadFlzS3Y4VkhkbU1wUXFUbDZ4cWhGZlhQOS1xVU0zVTdIVV9qSmVrN2cxT0F3Ym95ZHFmNzFuRFV4ZnJES21XcWhROGs4SmpUSXVVMWc2QTVORE1tV2ZYNnd1STQxM19nSXBRMWR0ZEwwYzhoYTgzd2M3Y3RRZnFvRTJzZHZYaV9LVG9MVHEzNE1jY3phUHdCQy1pbW5VWUVJNFdLdkdjZDNjUGhYWTZJNFdHdEtYUWJoRFNiQ2hfUXBGbV9XeERFdm5Iek1lNjZMU2pjQ2dHNjFlZU14MlpEcVBRUkppZnhxRg?oc=5",
-      "source_id": "gnews_zh_finance",
-      "source_name": "IDNFinancials",
-      "lang": "zh",
-      "raw_title": "等待央行利率决议，IHSG承压于外国投资者抛售",
-      "raw_summary": "",
-      "image_url": "https://www.bing.com/th?id=ONUT.eN2ohGxEFghDfsxVEs3L-w&pid=News&w=800&h=450&c=14",
-      "published_at": "2026-12-16T01:50:00+00:00",
-      "fetched_at": "2026-12-16T04:38:02.701578+00:00",
-      "category_hint": "mixed",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "等待央行利率决议，IHSG承压于外国投资者抛售",
-      "summary": "印尼股市IHSG因外国投资者抛售承压，等待央行利率决议。",
-      "importance": 4,
-      "tags_json": "[\"央行利率决议\", \"IHSG\"]",
-      "shock_level": "medium",
-      "sentiment": "negative",
-      "sentiment_score": 0.3,
-      "policy_flag": true,
-      "entities_json": "[\"央行利率决议\", \"IHSG\", \"外国投资者\"]",
-      "first_shown_date": null,
-      "body_text": "雅加达——Indeks Harga Saham Gabungan (IHSG)预计在周三（12月16日）走势涨跌互现、偏弱为主，市场同时等待印尼央行董事会会议（RDG BI）的结果。\n\n上一交易日周二（12月15日），IHSG收跌0.97%，报5,120.5点，成交金额为7.82万亿印尼盾。\n\nCGS International Sekuritas Indonesia分析师预计，周三IHSG的支撑位位于5,030-4,940点区间，阻力位则为5,210-5,300点。\n\n毛棕榈油（CPO）、锡、黄金及煤炭等商品价格上涨，被视为有助于遏制IHSG跌势的正面情绪。\n\n“华尔街指数走弱及外国投资者持续抛售，预计将对市场构成负面情绪，”CGS International分析师在今日发布的报告中表示。\n\n与此同时，Phintraco Sekuritas分析师指出，市场共识预计央行本月将维持基准利率（BI Rate）在6%的水平不变。\n\n投资者也被认为关注2027年补贴燃油（BBM）价格上调的讨论，以及印尼外债增至2026年10月的4613亿美元。\n\n“若IHSG能在5,170-5,195点上方站稳并伴随成交量增加，则有望延续反弹。然而，若IHSG收于5,100点下方，预计将延续跌势，”Phintraco分析师表示。\n\n另一方面，BRI Danareksa Sekuritas分析师关注美元走强及美联储（The Fed）的鹰派立场，这些因素将印尼盾压至约每美元18,420印尼盾。此外，截至11月的APBN赤字为464.7万亿印尼盾，市场参与者仍在消化这一数据。\n\n技术面上，BRI Danareksa分析师认为，IHSG跌破趋势线支撑后承压，并运行于5,286点的MA20之下。当指数测试0.5-0.618斐波那契支撑区间（5,155-5,077点）时，MACD形成看跌交叉。\n\n“只要该区域能够守住，技术性反弹的机会仍然存在，初步阻力位在5,205–5,246点。然而，若5,077点支撑被跌破，则需警惕进一步下跌风险，”BRI Danareksa分析师解释道。\n\n在全球市场方面，周二华尔街走弱，能源、原材料及工业板块股票普遍回调。此次下跌被认为是美国核心生产者物价通胀上升所致。\n\n道琼斯指数下跌1.62%，标普500指数下跌1.3%，纳斯达克综合指数下跌0.87%。（KR）",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "https://www.idnfinancials.com/cn/news/73309/%E7%AD%89%E5%BE%85%E5%A4%AE%E8%A1%8C%E5%88%A9%E7%8E%87%E5%86%B3%E8%AE%AEihsg%E6%89%BF%E5%8E%8B%E4%BA%8E%E5%A4%96%E5%9B%BD%E6%8A%95%E8%B5%84%E8%80%85%E6%8A%9B%E5%94%AE",
-      "body_zh": "雅加达——Indeks Harga Saham Gabungan (IHSG)预计在周三（12月16日）走势涨跌互现、偏弱为主，市场同时等待印尼央行董事会会议（RDG BI）的结果。\n\n上一交易日周二（12月15日），IHSG收跌0.97%，报5,120.5点，成交金额为7.82万亿印尼盾。\n\nCGS International Sekuritas Indonesia分析师预计，周三IHSG的支撑位位于5,030-4,940点区间，阻力位则为5,210-5,300点。\n\n毛棕榈油（CPO）、锡、黄金及煤炭等商品价格上涨，被视为有助于遏制IHSG跌势的正面情绪。\n\n“华尔街指数走弱及外国投资者持续抛售，预计将对市场构成负面情绪，”CGS International分析师在今日发布的报告中表示。\n\n与此同时，Phintraco Sekuritas分析师指出，市场共识预计央行本月将维持基准利率（BI Rate）在6%的水平不变。\n\n投资者也被认为关注2027年补贴燃油（BBM）价格上调的讨论，以及印尼外债增至2026年10月的4613亿美元。\n\n“若IHSG能在5,170-5,195点上方站稳并伴随成交量增加，则有望延续反弹。然而，若IHSG收于5,100点下方，预计将延续跌势，”Phintraco分析师表示。\n\n另一方面，BRI Danareksa Sekuritas分析师关注美元走强及美联储（The Fed）的鹰派立场，这些因素将印尼盾压至约每美元18,420印尼盾。此外，截至11月的APBN赤字为464.7万亿印尼盾，市场参与者仍在消化这一数据。\n\n技术面上，BRI Danareksa分析师认为，IHSG跌破趋势线支撑后承压，并运行于5,286点的MA20之下。当指数测试0.5-0.618斐波那契支撑区间（5,155-5,077点）时，MACD形成看跌交叉。\n\n“只要该区域能够守住，技术性反弹的机会仍然存在，初步阻力位在5,205–5,246点。然而，若5,077点支撑被跌破，则需警惕进一步下跌风险，”BRI Danareksa分析师解释道。\n\n在全球市场方面，周二华尔街走弱，能源、原材料及工业板块股票普遍回调。此次下跌被认为是美国核心生产者物价通胀上升所致。\n\n道琼斯指数下跌1.62%，标普500指数下跌1.3%，纳斯达克综合指数下跌0.87%。（KR）",
-      "tags": [
-        "央行利率决议",
-        "IHSG"
-      ],
-      "entities": [
-        "央行利率决议",
-        "IHSG",
-        "外国投资者"
-      ],
-      "detail_points": [
-        "印尼股市IHSG预计在央行利率决议前承压，周二收跌0.97%至5,120.5点",
-        "市场关注燃油补贴上调和外债增加，预计央行本月将维持基准利率6%不变",
-        "分析师认为，若IHSG能站稳5,170-5,195点，有望延续反弹，否则可能延续跌势"
-      ],
-      "direct_url": "https://www.idnfinancials.com/cn/news/73309/%E7%AD%89%E5%BE%85%E5%A4%AE%E8%A1%8C%E5%88%A9%E7%8E%87%E5%86%B3%E8%AE%AEihsg%E6%89%BF%E5%8E%8B%E4%BA%8E%E5%A4%96%E5%9B%BD%E6%8A%95%E8%B5%84%E8%80%85%E6%8A%9B%E5%94%AE",
-      "related_sources": [
-        {
-          "source_name": "IDNFinancials",
-          "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQUzF1aVNXeXZBOHFucnh3MDBna0FGZWtuWUwyRmNBRGRwNlI0WTFZV0dNV2s1SjJWcllJU0syZWFaNWJ3RjBRSHJPejFqX1pTeXZadFlzS3Y4VkhkbU1wUXFUbDZ4cWhGZlhQOS1xVU0zVTdIVV9qSmVrN2cxT0F3Ym95ZHFmNzFuRFV4ZnJES21XcWhROGs4SmpUSXVVMWc2QTVORE1tV2ZYNnd1STQxM19nSXBRMWR0ZEwwYzhoYTgzd2M3Y3RRZnFvRTJzZHZYaV9LVG9MVHEzNE1jY3phUHdCQy1pbW5VWUVJNFdLdkdjZDNjUGhYWTZJNFdHdEtYUWJoRFNiQ2hfUXBGbV9XeERFdm5Iek1lNjZMU2pjQ2dHNjFlZU14MlpEcVBRUkppZnhxRg?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "d9f2341f5235e05f"
-      ],
-      "local_image": "images/d9f2341f5235e05f.jpg"
-    },
-    {
-      "id": "b315536783069903",
-      "url": "https://www.cnbcindonesia.com/market/20261216080336-17-794584/anak-usaha-doid-masuk-pengawasan-negatif-fitch-ini-alasannya",
-      "source_id": "cnbc_id_market",
-      "source_name": "CNBC Indonesia 市场",
-      "lang": "id",
-      "raw_title": "Anak Usaha DOID Masuk Pengawasan Negatif Fitch, Ini Alasannya",
-      "raw_summary": "Fitch Ratings memberikan peringkat CCC-(idn) untuk PT Bukit Makmur Mandiri Utama (BUMA) dengan status rating watch negative.",
-      "image_url": "https://awsimages.detik.net.id/visual/2019/10/30/651e703b-40c8-417b-96de-0a1ef577259b_169.png?w=1200&q=90",
-      "published_at": "2026-12-16T01:25:36+00:00",
-      "fetched_at": "2026-12-16T04:38:02.701578+00:00",
-      "category_hint": "economy",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "Fitch 将 BUMA 子公司评级置于负面观察名单",
-      "summary": "Fitch Ratings 将 BUMA 子公司 DOID 的评级置于负面观察名单，原因是该公司在煤炭开采领域的业务状况不佳。",
-      "importance": 4,
-      "tags_json": "[\"Fitch Ratings\", \"BUMA\"]",
-      "shock_level": "medium",
-      "sentiment": "negative",
-      "sentiment_score": 0.5,
-      "policy_flag": true,
-      "entities_json": "[\"Fitch Ratings\", \"BUMA\", \"DOID\"]",
-      "first_shown_date": null,
-      "body_text": "Jakarta, CNBC Indonesia - Lembaga pemeringkat global Fitch Ratings memberikan peringkat nasional jangka panjang CCC-(idn) PT Bukit Makmur Mandiri Utama (BUMA) di rating watch negative (RWN).\n\nSebagai informasi, perusahaan tersebut merupakan anak usaha PT BUMA Internasional Grup Tbk. (DOID) yang bergerak di sektor kontraktor pertambangan batu bara.\n\nMengutip informasi di website resmi Fitch, peringkat tersebut diberikan pada Kamis (3/12/2026). Selain itu, Fitch juga menempatkan peringkat nasional jangka panjang CC (idn) untuk obligasi dan suku rupiah tanpa jaminan BUMA yang masih outstanding di RWN.\n\nDiketahui, status RWN mencerminkan langkah aktif perseroan dalam menempuh distressed debt exchange (DDE) dan meningkatnya risiko terjadinya DDE atau pertukaran utang bermasalah tersebut.\n\n\"Hal ini menyusul pengumuman BUMA bahwa perusahaan akan menyelenggarakan Rapat Umum Pemegang Obligasi (RUPO) dan Rapat Umum Pemegang Sukuk (RUPSU),\" ujar Fitch, dikutip Rabu (16/12/2026).\n\nAgenda yang dibahas dalam rapat tersebut yaitu perpanjangan jadwal pelunasan pokok, perubahan tingkat kupon obligasi atau imbal hasil sukuk, serta pengesampingan ketentuan rasio keuangan (financial covenant) atas obligasi dan sukuk rupiahnya.\n\n\"Kami menilai rencana perpanjangan jatuh tempo tersebut kemungkinan besar akan tergolong DDE apabila dilaksanakan,\" tulis Fitch.\n\nFitch menjelaskan Peringkat Nasional 'CCC' menunjukkan tingkat risiko gagal bayar yang sangat tinggi dibandingkan dengan emiten atau obligasi lain di negara atau serikat moneter yang sama.\n\nSementara, Peringkat Nasional 'CC' menunjukkan tingkat risiko gagal bayar adalah salah satu yang tertinggi relatif terhadap emiten atau obligasi lain di negara atau serikat moneter yang sama.\n\nSementara itu, melalui keterbukaan informasi kepada BEI pada 14 Desember 2026, manajemen BUMA menyatakan penempatan status RWN tersebut merupakan penilaian independen Fitch terhadap profil kredit perseroan berdasarkan analisis dan asumsi atas berbagai faktor yang relevan.\n\n\"Penempatan status RWN tidak mengubah tingkat peringkat Perseroan, Obligasi, dan Sukuk pada saat ini,\" tulis manajemen Bukit Makmur Mandiri Utama.\n\nPerseroan, lanjut manajemen, terus melakukan pemantauan terhadap kondisi keuangan dan likuiditasnya, serta mengupayakan langkah-langkah pengelolaan kewajiban keuangan dan kebutuhan pendanaannya.\n\nStrategi tersebut termasuk melalui rencana perubahan ketentuan obligasi dan sukuk yang akan dimintakan persetujuan pemegang obligasi dan sukuk sesuai dengan ketentuan perjanjian perwaliamanatan yang berlaku.",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "雅加达，CNBC印尼 - 全球评级机构标普全球评级将PT Bukit Makmur Mandiri Utama（BUMA）子公司的长期国家信用评级置于负面观察名单（RWN）。\n\n据信息，该公司是PT BUMA Internasional Grup Tbk.（DOID）的子公司，主要从事煤炭开采承包业务。\n\n据标普全球评级官网信息，该评级于2026年12月3日发布。此外，标普全球评级还将BUMA未偿还的无担保印尼盾债券的长期国家信用评级置于负面观察名单。\n\n据了解，负面观察名单反映了公司积极寻求困境债务交换（DDE）以及发生困境债务交换的风险增加。\n\n\"这紧跟BUMA宣布将召开债券持有人会议和伊斯兰债券持有人会议的消息，\"标普全球评级表示，引用2026年12月16日的消息。\n\n会议将讨论延长本金偿还期限、改变债券票面利率或伊斯兰债券收益率，以及豁免其印尼盾债券和伊斯兰债券的财务条款。\n\n“我们评估如果执行该展期计划，很可能会被归类为DDE（债务延期偿付）。”Fitch如是写道。\n\nFitch 解释说，‘CCC’ 国家评级表明违约风险非常高，比同国家或货币联盟内的其他发行人或债券高出许多。\n\n而‘CC’ 国家评级则表明违约风险是相对同国家或货币联盟内的其他发行人或债券中最高的。\n\n与此同时，BUMA 于 2026 年 12 月 14 日向印尼证券交易所（BEI）公开信息，管理团队表示，将公司置于负面观察名单是 Fitch 对公司信用状况的独立评估，基于对各种相关因素的分析和假设。\n\n“将公司置于负面观察名单不会改变公司、债券和可转换债券当前的评级水平。”Bukit Makmur Mandiri Utama 的管理团队如是写道。\n\n公司继续监控其财务和流动性状况，并努力采取措施管理其财务义务和融资需求。",
-      "tags": [
-        "Fitch Ratings",
-        "BUMA"
-      ],
-      "entities": [
-        "Fitch Ratings",
-        "BUMA",
-        "DOID"
-      ],
-      "detail_points": [
-        "Fitch将BUMA子公司评级置于负面观察名单，反映其可能进行债务重组",
-        "BUMA计划召开RUPO和RUPSU讨论债务延期、利率调整和财务契约豁免",
-        "BUMA管理层表示，Fitch的评级不影响当前的评级，公司将继续运营"
-      ],
-      "direct_url": "https://www.cnbcindonesia.com/market/20261216080336-17-794584/anak-usaha-doid-masuk-pengawasan-negatif-fitch-ini-alasannya",
-      "related_sources": [
-        {
-          "source_name": "CNBC Indonesia 市场",
-          "url": "https://www.cnbcindonesia.com/market/20261216080336-17-794584/anak-usaha-doid-masuk-pengawasan-negatif-fitch-ini-alasannya"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "b315536783069903"
-      ],
-      "local_image": "images/b315536783069903.jpg"
-    },
-    {
-      "id": "41b730511363e3a7",
-      "url": "https://www.cnbcindonesia.com/market/20261216081739-17-794589/ojk-tetapkan-sanksi-kasus-manipulasi-saham-lucy-rony-dan-poll",
-      "source_id": "cnbc_id_market",
-      "source_name": "CNBC Indonesia 市场",
-      "lang": "id",
-      "raw_title": "OJK Tetapkan Sanksi Kasus Manipulasi Saham LUCY, RONY dan POLL",
-      "raw_summary": "OJK menjatuhkan sanksi terhadap sejumlah pihak dalam kasus manipulasi saham PT LUCY, RONY, dan POLL.",
-      "image_url": "https://awsimages.detik.net.id/visual/2024/03/26/ilustrasi-ojk-cnbc-indonesiafaisal-rahman_169.jpeg?w=1200&q=90",
-      "published_at": "2026-12-16T01:19:20+00:00",
-      "fetched_at": "2026-12-16T04:38:02.701578+00:00",
-      "category_hint": "economy",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "印尼金融服务管理局对股票操纵案作出处罚",
-      "summary": "印尼金融服务管理局对LUCY、RONY和POLL三家公司涉嫌股票操纵案作出处罚，要求返还非法收益并进行法律追责。",
-      "importance": 4,
-      "tags_json": "[\"OJK\", \"LUCY\"]",
-      "shock_level": "medium",
-      "sentiment": "neutral",
-      "sentiment_score": 0.3,
-      "policy_flag": true,
-      "entities_json": "[\"OJK\", \"LUCY\", \"RONY\"]",
-      "first_shown_date": null,
-      "body_text": "Jakarta, CNBC Indonesia - Otoritas Jasa Keuangan (OJK) kembali menjatuhkan sanksi administratif terhadap sejumlah pihak terkait dugaan manipulasi perdagangan saham PT Lima Dua Lima Tiga Tbk (LUCY), PT Aesler Grup Internasional Tbk (RONY), dan PT Pollux Properti Indonesia Tbk (POLL).\n\nDalam penindakan tersebut, OJK juga memerintahkan pengembalian keuntungan tidak sah (disgorgement) sebagai bagian dari upaya penegakan hukum di sektor pasar modal.\n\nBerdasarkan keterangan resmi OJK, penetapan sanksi tersebut merupakan tindak lanjut dari hasil pemeriksaan atas transaksi saham LUCY selama periode 22 Maret-26 Agustus 2022, RONY pada 25 September-27 November 2020, serta POLL pada 9 Agustus 2019-10 Januari 2020.\n\nHasil pemeriksaan menemukan adanya pelanggaran Pasal 91 dan Pasal 92 Undang-Undang Nomor 8 Tahun 1995 tentang Pasar Modal sebagaimana telah diubah melalui Undang-Undang Nomor 4 Tahun 2023 tentang Pengembangan dan Penguatan Sektor Keuangan (UUPPSK).\n\nPelanggaran tersebut dilakukan oleh Margaretha Lily Maramis dan/atau R. Srihardjo Widjoseno. OJK menemukan pola transaksi yang bertujuan menciptakan gambaran semu atau menyesatkan mengenai aktivitas perdagangan saham.\n\nDalam pemeriksaan tersebut, OJK mengidentifikasi keterlibatan total 15 nasabah dalam pola transaksi ketiga saham. Transaksi antar nasabah tersebut dinilai tidak mencerminkan interaksi permintaan dan penawaran yang sesungguhnya di pasar.\n\nPada saham LUCY, pertemuan transaksi antar nasabah mencapai 445,30 juta saham atau 29,08% dari total volume perdagangan di pasar reguler. Nilai transaksi tersebut mencapai Rp59,79 miliar atau setara 8,49% dari total nilai perdagangan di pasar reguler.\n\nDari jumlah tersebut, sebanyak 388,81 juta saham atau 87,31% dari total volume pertemuan transaksi terjadi dengan selisih waktu paling lama satu menit. Nilainya mencapai Rp53,62 miliar atau 89,68% dari total nilai transaksi antar nasabah.\n\nSementara itu, pada saham RONY, pertemuan transaksi antar nasabah mencapai 35,63 juta saham atau 58,77% dari total volume perdagangan di pasar reguler. Nilai transaksinya mencapai Rp13,04 miliar atau 61,82% dari total nilai perdagangan.\n\nDari transaksi tersebut, sebanyak 17,92 juta saham atau 50,30% terjadi dengan selisih waktu paling lama satu menit. Nilainya mencapai Rp6,93 miliar atau 53,18% dari total nilai transaksi antar nasabah.\n\nAdapun pada saham POLL, OJK menemukan pertemuan transaksi antar nasabah sebanyak 3,11 juta saham atau 8,49% dari total volume perdagangan di pasar reguler. Nilai transaksinya mencapai Rp24,46 miliar atau 8,05% dari total nilai perdagangan.\n\nDari jumlah tersebut, sebanyak 2,06 juta saham atau 66,34% terjadi dengan selisih waktu paling lama satu menit. Nilainya mencapai Rp16,67 miliar atau 68,18% dari total nilai transaksi antar nasabah.\n\nOJK juga menemukan adanya aliran dana keluar dan/atau masuk antara rekening Margaretha Lily Maramis dan R. Srihardjo Widjoseno dengan rekening nasabah yang terkait dalam transaksi ketiga saham tersebut.\n\nUntuk periode pemeriksaan saham LUCY, total aliran dana yang teridentifikasi mencapai Rp137,30 miliar. Sementara itu, pada saham RONY tercatat sebesar Rp135,70 miliar dan saham POLL sebesar Rp128,23 m",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "雅加达，CNBC印尼 - 印尼金融服务管理局（OJK）再次对与PT Lima Dua Lima Tbk（LUCY）、PT Aesler Grup Internasional Tbk（RONY）和PT Pollux Properti Indonesia Tbk（POLL）股票操纵案有关的多方施以行政处罚。\n\n在此次调查中，OJK 还要求返还非法收益，作为法律执行的一部分。\n\n根据 OJK 的官方声明，此次处罚是针对 LUCY 股票交易（2022年3月22日至8月26日）、RONY（2020年9月25日至11月27日）和 POLL（2019年8月9日至2020年1月10日）的调查结果。\n\n调查结果显示，存在违反1995年第8号法律（关于资本市场）第91条和第92条以及2023年第4号法律（关于金融发展和强化）的第19条的规定。\n\n这些违规行为由 Margaretha Lily Maramis 和/或 R. Srihardjo Widjoseno 执行。OJK 发现了旨在制造虚假或误导性交易活动形象的交易模式。\n\n在调查过程中，OJK 识别出共有15名客户参与了第三种股票的交易模式。这些客户之间的交易被认为未能反映真实市场上的需求和供应互动。\n\n在LUCY股票交易中，客户之间的交易量达到445,30万股，占常规市场总交易量的29.08%。交易金额达到59.79亿印尼盾，相当于常规市场总交易金额的8.49%。\n\n其中，388,81万股或87.31%的交易量在最长时间相差一分钟内完成。交易金额达到53.62亿印尼盾，占客户之间总交易金额的89.68%。\n\n而在RONY股票交易中，客户之间的交易量达到35,63万股，占常规市场总交易量的58.77%。交易金额达到13.04亿印尼盾，相当于常规市场总交易金额的61.82%。\n\n从这些交易中，17,92万股或50.30%在最长时间相差一分钟内完成。交易金额达到6.93亿印尼盾，占客户之间总交易金额的53.18%。\n\n至于POLL股票，印尼金融服务管理局发现客户之间的交易量为3,11万股，占常规市场总交易量的8.49%。交易金额达到24.46亿印尼盾，相当于总交易金额的8.05%。\n\n其中，2,06万股或66.34%在最长时间相差一分钟内完成。交易金额达到16.67亿印尼盾，占客户之间总交易金额的68.18%。",
-      "tags": [
-        "OJK",
-        "LUCY"
-      ],
-      "entities": [
-        "OJK",
-        "LUCY",
-        "RONY"
-      ],
-      "detail_points": [
-        "OJK对LUCY、RONY和POLL股票操纵案作出处罚，涉及15名投资者，要求返还非法收益。",
-        "发现操纵交易模式旨在误导市场参与者，影响股价。",
-        "LUCY股票操纵案中，相关万股交易占总成交量相关，价值相关亿印尼盾。",
-        "RONY股票操纵案中，相关万股交易占总成交量相关，价值相关亿印尼盾。"
-      ],
-      "direct_url": "https://www.cnbcindonesia.com/market/20261216081739-17-794589/ojk-tetapkan-sanksi-kasus-manipulasi-saham-lucy-rony-dan-poll",
-      "related_sources": [
-        {
-          "source_name": "CNBC Indonesia 市场",
-          "url": "https://www.cnbcindonesia.com/market/20261216081739-17-794589/ojk-tetapkan-sanksi-kasus-manipulasi-saham-lucy-rony-dan-poll"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "41b730511363e3a7"
-      ],
-      "local_image": "images/41b730511363e3a7.jpg"
-    },
-    {
-      "id": "86b1f708459f1b10",
-      "url": "https://www.cnbcindonesia.com/market/20261216075327-17-794576/wall-street-loyo-bursa-asia-ikut-berguguran",
-      "source_id": "cnbc_id_market",
-      "source_name": "CNBC Indonesia 市场",
-      "lang": "id",
-      "raw_title": "Wall Street Loyo, Bursa Asia Ikut Berguguran",
-      "raw_summary": "Bursa saham Asia melemah pada 16 Desember 2026, tertekan oleh inflasi AS dan keraguan belanja AI.",
-      "image_url": "https://awsimages.detik.net.id/visual/2025/04/04/japan-financial-markets-1743746448303_169.jpeg?w=1200&q=90",
-      "published_at": "2026-12-16T01:10:28+00:00",
-      "fetched_at": "2026-12-16T04:38:02.701578+00:00",
-      "category_hint": "economy",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "亚洲股市跟随美国市场下跌",
-      "summary": "亚洲股市普遍下跌，跟随美国股市的下跌趋势，因投资者对美国通胀和AI支出的持续性表示担忧。",
-      "importance": 4,
-      "tags_json": "[\"经济\"]",
-      "shock_level": "medium",
-      "sentiment": "negative",
-      "sentiment_score": 0.4,
-      "policy_flag": false,
-      "entities_json": "[]",
-      "first_shown_date": null,
-      "body_text": "Jakarta, CNBC Indonesia - Bursa saham Asia kompak melemah pada perdagangan Rabu (16/12/2026), mengikuti pelemahan Wall Street di tengah meningkatnya kekhawatiran investor terhadap inflasi Amerika Serikat (AS) dan keberlanjutan belanja kecerdasan buatan (AI).\n\nMelansir CNBC , Indeks Nikkei 225 Jepang turun 1,9%, Kospi Korea Selatan merosot 2,42%, sementara S&P/ASX 200 Australia melemah 1,39%.\n\nSentimen negatif dari Wall Street turut membebani pergerakan pasar saham Asia setelah data inflasi grosir inti AS tercatat lebih tinggi dari perkiraan. Kondisi tersebut memicu kekhawatiran bahwa Federal Reserve (The Fed) berpotensi kembali menaikkan suku bunga pada tahun depan.\n\nSelain itu, investor juga mencermati meningkatnya keraguan terhadap keberlanjutan belanja besar-besaran untuk pengembangan teknologi AI. Saham Nvidia anjlok lebih dari 3% pada perdagangan semalam dan menyentuh level terendah baru sepanjang tahun ini.\n\nDari Jepang, data perdagangan menunjukkan pertumbuhan ekspor pada November 2026 melambat ke level terendah sejak Februari 2026. Ekspor Jepang tumbuh 11,5% secara tahunan ( year-on-year /yoy), jauh di bawah estimasi analis yang disurvei Reuters sebesar 15,1% dan melambat tajam dibandingkan pertumbuhan 20,5% pada Oktober 2026.\n\nPerlambatan tersebut terutama dipengaruhi oleh melemahnya pengiriman barang ke Amerika Utara dan Eropa Barat. Ekspor Jepang ke Amerika Utara hanya tumbuh 6,8%, turun dari 24% pada bulan sebelumnya, sedangkan pengiriman ke Eropa Barat tumbuh 2,5%, jauh lebih rendah dibandingkan 21,9% pada Oktober.\n\nMeski demikian, ekspor semikonduktor masih menjadi penopang kinerja perdagangan Jepang di tengah lonjakan permintaan global yang didorong oleh perkembangan AI. Pengiriman chip Jepang melonjak 47,2% pada November 2026.\n\nDi sisi lain, impor Jepang melonjak 27,5%, melampaui perkiraan analis Reuters sebesar 25,7%. Kondisi tersebut turut memperlebar defisit perdagangan Jepang menjadi 1,21 triliun yen atau setara US$7,48 miliar, sekaligus menjadi defisit terbesar sejak Januari 2025.",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "雅加达，CNBC印尼 - 亚洲股市在2026年12月16日的交易中集体下跌，跟随美国股市的疲软态势，投资者对美国通胀以及人工智能支出的持续性愈发担忧。\n\n据CNBC报道，日经225指数下跌1.9%，韩国综合指数(Kospi)下滑2.42%，澳大利亚标普/ASX 200指数也下跌1.39%。\n\n华尔街的负面情绪也影响了亚洲股市的走势，因为美国核心通胀数据高于预期。这引发了市场对美联储可能在明年再次加息的担忧。\n\n此外，投资者还关注对大规模人工智能技术开发支出持续性的怀疑。英伟达的股价在前一天的交易中下跌超过3%，创下年内新低。\n\n从日本来看，12月2026年11月的贸易数据显示，出口增长放缓至2026年2月以来的最低水平。日本出口同比增长11.5%（年同比/yoy），远低于路透社调查分析师的预期15.1%，并且较10月2026年的20.5%的同比增长大幅放缓。\n\n这一放缓主要是由于对北美和西欧的货物出口减少。日本对北美的出口仅增长6.8%，低于上月的24%，而对西欧的出口增长2.5%，远低于10月的21.9%。\n\n尽管如此，半导体出口仍然是推动日本贸易表现的因素之一，尤其是在全球需求因人工智能发展而激增的情况下。2026年11月，日本芯片出口增长了47.2%。\n\n另一方面，日本进口增长了27.5%，超过了路透社分析师预测的25.7%。这种情况进一步扩大了日本的贸易逆差至1.21万亿日元，相当于74.8亿美元，成为自2025年1月以来最大的贸易逆差。",
-      "tags": [
-        "经济"
-      ],
-      "entities": [],
-      "detail_points": [
-        "亚洲股市跟随美国市场下跌，主要指数如日经相关、韩国Kospi和澳大利亚S&P/ASX 相关分别下跌相关、相关和相关。",
-        "美国通胀数据高于预期，引发市场对美联储未来加息的担忧。",
-        "投资者对大规模AI技术投资的可持续性表示担忧，Nvidia股价下跌超过3%。",
-        "日本相关月出口增长放缓至相关，低于预期，尤其是对北美和欧洲的出口。"
-      ],
-      "direct_url": "https://www.cnbcindonesia.com/market/20261216075327-17-794576/wall-street-loyo-bursa-asia-ikut-berguguran",
-      "related_sources": [
-        {
-          "source_name": "CNBC Indonesia 市场",
-          "url": "https://www.cnbcindonesia.com/market/20261216075327-17-794576/wall-street-loyo-bursa-asia-ikut-berguguran"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "86b1f708459f1b10"
-      ],
-      "local_image": "images/86b1f708459f1b10.jpg"
-    },
-    {
       "id": "01bbb0e93c26804b",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtYUlNbkxUX3Zyc3Nwc3FuUzQyc0tvNGdUMGhfbHNZa2x6NF83NjlVdHFubVRrQ1M2amZNN1pjdG9feWZWYmlQZU9RWVhnelc5NVZYclVjTW1MQm9QbWNxNUNBcHdfMDFkQm93?oc=5",
       "source_id": "gnews_zh_finance",
@@ -1242,7 +1250,7 @@
       "sentiment_score": 0.3,
       "policy_flag": true,
       "entities_json": "[\"廖建裕\", \"普拉博沃\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-16",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -1295,7 +1303,7 @@
       "sentiment_score": 0.5,
       "policy_flag": true,
       "entities_json": "[\"印尼央行\", \"印尼盾\", \"加息\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-16",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -1325,63 +1333,62 @@
       "local_image": ""
     },
     {
-      "id": "e43348b79938103e",
-      "url": "https://www.cnbcindonesia.com/news/20261216062157-4-794560/dasco-ungkap-hasil-pertemuan-dengan-menkeu-gubernur-bi-jelang-rdg",
-      "source_id": "cnbc_id_news",
-      "source_name": "CNBC Indonesia 政经",
-      "lang": "id",
-      "raw_title": "Dasco Ungkap Hasil Pertemuan dengan Menkeu-Gubernur BI Jelang RDG",
-      "raw_summary": "Wakil Ketua DPR Sufmi Dasco mengadakan rapat dengan pejabat ekonomi untuk membahas stabilitas ekonomi menjelang tahun baru.",
-      "image_url": "https://awsimages.detik.net.id/visual/2026/09/24/gubernur-bank-indonesia-destry-damayanti-dan-menteri-keuangan-suahasil-nazara-saat-mengikuti-rapat-koordinasi-dengan-wakil-ket-1790234924328_169.jpeg?w=1200&q=90",
-      "published_at": "2026-12-16T00:00:00+00:00",
-      "fetched_at": "2026-12-16T00:05:55.893970+00:00",
+      "id": "fc30c9991435b18b",
+      "url": "https://www.thejakartapost.com/business/2026/12/16/indonesia-starts-registrations-for-export-monitoring-ahead-of-new-year-launch",
+      "source_id": "bing_official",
+      "source_name": "The Jakarta Post",
+      "lang": "en",
+      "raw_title": "Indonesia starts registrations for export monitoring ahead of new year launch",
+      "raw_summary": "state ​firm appointed by the Indonesian government to track the country's commodity exports has opened its monitoring ‌portal for registrations ahead of its full launch in the new year, it said on ...",
+      "image_url": "https://www.bing.com/th?id=ONUT.pwcW5IQCp984pTxQSIROkw&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-15T23:55:00+00:00",
+      "fetched_at": "2026-12-16T11:52:19.100202+00:00",
       "category_hint": "politics",
       "processed": 1,
       "processed_mode": "llm",
       "is_relevant": 1,
       "category": "economy",
-      "title": "印尼央行行长与财长、国企官员会晤讨论经济稳定",
-      "summary": "印尼央行行长Destry Damayanti与财长Suahasil Nazara、国秘Prasetyo Hadi及Danantara COO Dony Oskaria会晤，讨论经济与财政政策，但未透露具体措施。",
+      "title": "印尼启动出口监控注册",
+      "summary": "印尼政府指定公司已开放新一年出口监控门户注册，为即将全面启动做准备。",
       "importance": 4,
-      "tags_json": "[\"Bank Indonesia\", \"OJK\"]",
+      "tags_json": "[\"印尼政府\", \"印尼国家公司\"]",
       "shock_level": "medium",
       "sentiment": "neutral",
       "sentiment_score": 0.3,
       "policy_flag": true,
-      "entities_json": "[\"Bank Indonesia\", \"OJK\", \"Danantara\"]",
-      "first_shown_date": "2026-12-16",
-      "body_text": "Jakarta, CNBC Indonesia - Wakil Ketua Dewan Perwakilan Rakyat Sufmi Dasco Ahmad mengadakan rapat dengan Gubernur Bank Indonesia Destry Damayanti, Menteri Keuangan Suahasil Nazara, Menteri Sekretaris Negara Prasetyo Hadi, serta COO Danantara Dony Oskaria, kemarin Selasa (15/12/2026).\n\nMereka membahas perkembangan keuangan dan ekonomi nasional serta memperkuat koordinasi untuk menjaga stabilitas ekonomi menjelang pergantian tahun. Meski demikian, tidak dijelaskan apa saja langkah-langkah yang bakal ditempuh oleh otoritas moneter dan fiskal untuk menjaga stabilitas ekonomi tersebut.\n\n\"Pertemuan ini menjadi ruang bertukar pandangan mengenai berbagai dinamika ekonomi yang perlu menjadi perhatian bersama,\" ujar Dasco dalam unggahan di akun Instagram, dikutip Rabu (16/12/2026).\n\nSekadar catatan, pemerintah menargetkan pertumbuhan ekonomi sebesar 5,4% dalam Anggaran Pendapatan dan Belanja Negara (APBN) 2026. Sepanjang tahun berjalan, realisasi pertumbuhan ekonomi Indonesia sudah mencapai 5,45% hingga kuartal III-2026.\n\nDari sisi nilai tukar, rupiah kembali mengakhiri perdagangan di zona merah terhadap dolar Amerika Serikat (AS) pada Selasa (15/12/2026). Merujuk data Refinitiv, rupiah ditutup melemah tipis 0,03% ke posisi Rp18.410/US$, setelah mengawali perdagangan dengan pelemahan sebesar 0,08% di level Rp18.420/US$. Sepanjang perdagangan hari ini, mata uang Garuda bergerak di rentang Rp18.400/US$ hingga Rp18.440/US$.\n\nPertemuan antara Dasco, otoritas moneter hingga pemerintah terjadi di sela rapat dewan gubernur (RDG) Bank Indonesia yang terjadi pada 15 Desember 2026 dan 16 Desember 2026. Adapun, Bank Indonesia dijadwalkan mengumumkan keputusan mengenai suku bunga acuan atau BI Rate pada hari ini, Rabu (16/12/2026).\n\nHasil polling CNBC Indonesia terhadap 12 lembaga dan institusi menunjukkan sebanyak enam responden memperkirakan BI Rate akan dipertahankan di level saat ini di 6,00%, sementara enam lainnya memproyeksikan kenaikan sebesar 25 basis poin (bps) menjadi 6,25%. Bahkan, salah satunya tidak menutup kemungkinan BI mengambil langkah lebih agresif dengan menaikkan suku bunga sebesar 50 bps menjadi 6,50%.",
+      "entities_json": "[\"印尼政府\", \"印尼国家公司\"]",
+      "first_shown_date": null,
+      "body_text": "Your browser is out of date, and may not be compatible with our website. A list of the most popular web browsers can be found below. Just click on the icons to get to the download page.\n\nCan't find what you're looking for?\n\nCan't find what you're looking for?\n\nExporters have expressed concerns about the costs of complying with the mandatory monitoring scheme.\n\nstate ​firm appointed by the Indonesian government to track the country's commodity exports has opened its monitoring ‌portal for registrations ahead of its full launch in the new year, it said on Wednesday, as industry groups complained about the cost of complying with the new system.\n\nDanantara Sumberdaya Indonesia (DSI) is part of President Prabowo Subianto 's efforts to tighten state control over commodity shipments, tackle issues ​such as transfer pricing and under-invoicing and ensure that the country reaps more benefits from its vast reserves ​of natural resources.\n\nExporters of coal, palm oil and ferroalloys, as well as customs brokers, have ⁠been able to register on DSI's export monitoring portal starting from Tuesday, DSI said in a Wednesday statement.\n\nThe ​portal will go into full operation on Jan. 1, 2027 and will allow DSI to collect data relating to export contracts, shipment ​volumes, prices, product specifications, ship tracking and the repatriation of earnings for the three commodities it covers, and analyze any price anomalies.\n\nExporters have expressed concerns about the costs of complying with the mandatory monitoring scheme.\n\nAccording to palm oil producer group GAPKI, DSI has proposed a verification fee ​of 0.5 percent of the export sales value and a fixed fee of Rp 2.5 million (US$136) for every contract that ​palm oil exporters upload to its system.\n\nWith exclusive interviews and in-depth coverage of the region's most pressing business issues, \"Prospects\" is the go-to source for staying ahead of the curve in Indonesia's rapidly evolving business landscape.\n\nGAPKI said it has conveyed its objections to the government about the fee, saying it ‌would burden ⁠the industry and could reduce the price paid to farmers for oil palm fresh fruit bunches.\n\n\"To be frank, we at GAPKI have objections,\" GAPKI chairman Eddy Martono said.\n\n\"We want to look at the overall burden; we don't want these additional costs to become too heavy because this is not the only burden we face,\" he added, noting the various levies ​already borne by the sector.\n\nIndonesian ​coal miner association APBI ⁠said it was still waiting for an official notice about the service fees the industry might face.\n\n\"For us, it's not just about the fee itself, but also about the ​value of the services provided, operational efficiency and predictability,\" APBI executive director Gita Mahyarani ​said.\n\nIn a briefing ⁠last month, DSI said its platform would not disrupt export flows and would also ensure the size of the fee would not significantly impact the finances of exporters or affect prices.\n\nThe government originally intended that all Indonesia's commodity exports should be channeled through DSI, making it ⁠the country's ​sole exporter by the start of 2027.\n\nMarket participants are still waiting for ​it to be f",
       "summary_basis": "fulltext",
-      "detail_zh": "[\"印尼央行行长与财长、国企官员会晤讨论经济稳定\", \"讨论了经济和金融动态，强调跨部门协调以维护经济稳定\", \"会晤于12月15日至16日举行\", \"市场预计印尼央行可能维持或上调基准利率\"]",
+      "detail_zh": "",
       "resolved_url": "",
-      "body_zh": "雅加达，CNBC印尼 - 国民代表委员会副主席苏夫米·达斯科·阿卜杜拉姆在2026年12月15日（星期二）与印尼央行行长德斯特里·达马扬提、财政部长苏哈希尔·纳扎拉、国家秘书普拉西托·哈迪以及印尼新设主权财富与国企投资管理基金Danantara的首席运营官多尼·奥克西拉会面。\n\n他们讨论了国家的财政和经济状况，并加强了协调以确保在年末过渡期间经济稳定。尽管如此，没有详细说明中央银行和财政当局将采取哪些措施来维护经济稳定。\n\n\"此次会议成为共同讨论各种经济动态的空间，\"达斯科在Instagram发布的帖子中表示，引用了2026年12月16日（星期三）的报道。\n\n据记载，政府预计2026年国家预算（APBN）中经济增速目标为5.4%。截至2026年第三季度，印尼经济实际增速已达到5.45%。\n\n从汇率角度看，印尼盾在2026年12月15日（星期二）再次在与美国美元的交易中结束于负区间。根据Refinitiv的数据，印尼盾收盘时贬值0.03%，报收于18410印尼盾/1美元，开盘时贬值0.08%，报收于18420印尼盾/1美元。今日交易中，印尼盾的汇率在18400印尼盾/1美元至18440印尼盾/1美元之间波动。\n\n达斯科与中央银行和政府之间的会面发生在2026年12月15日至16日的印尼央行行长会议（RDG）期间。印尼央行计划于2026年12月16日（星期三）宣布关于基准利率或BI-Rate的决定。\n\n对 CNBC 印尼进行的调查结果显示，12 家机构中有 6 家预计基准利率 BI-Rate 将保持在当前水平 6.00%，而另外 6 家则预计利率将上调 25 个基点至 6.25%。甚至有一家机构表示，印尼央行有可能采取更为激进的措施，将利率上调 50 个基点至 6.50%。",
+      "body_zh": "您的浏览器已过时，可能无法兼容我们的网站。请参阅下方列出的最受欢迎的网络浏览器。只需点击图标即可前往下载页面。\n\n找不到您要查找的内容？\n\n找不到您要查找的内容？\n\n出口商对遵守强制监控方案的成本表示担忧。\n\n印尼政府指定的丹纳塔拉·苏尔马达尼（Danantara Sumberdaya Indonesia，简称DSI）公司已在其官方网站上开放注册门户，以便在新年前全面启动该监控系统，据其周三表示，行业团体则抱怨新系统的合规成本。\n\n丹纳塔拉·苏尔马达尼是印尼总统普拉博沃·苏比安托旨在加强对商品出口的管控、解决诸如转移定价和低报价格等问题，并确保从该国丰富的自然资源中获得更大利益的努力的一部分。\n\n煤炭、棕榈油和铁合金的出口商，以及海关代理，从周二开始可以在DSI的出口监控门户网站上进行注册，DSI在周三的声明中表示。\n\n该门户网站将于2027年1月1日全面运行，并将使DSI能够收集与出口合同、货物数量、价格、产品规格、船只跟踪和收入汇回相关的数据，并分析任何价格异常情况。\n\n出口商对遵守强制性监控方案的成本表示了担忧。\n\n根据棕榈油生产商协会GAPKI的说法，DSI提议的验证费用为出口销售额的0.5%，对于棕榈油出口商上传到系统的每份合同，固定费用为250万印尼盾（约136美元）。\n\nGAPKI表示，它已向政府传达了对费用的反对意见，称这将加重行业负担，并可能降低农民获得鲜果串的价格。\n\n凭借独家采访和对印尼快速变化的商业环境中最紧迫商业问题的深入报道，“前景”是了解印尼商业环境动态的首选来源。",
       "tags": [
-        "Bank Indonesia",
-        "OJK"
+        "印尼政府",
+        "印尼国家公司"
       ],
       "entities": [
-        "Bank Indonesia",
-        "OJK",
-        "Danantara"
+        "印尼政府",
+        "印尼国家公司"
       ],
       "detail_points": [
-        "印尼央行行长与财长、国企官员会晤讨论经济稳定",
-        "讨论了经济和金融动态，强调跨部门协调以维护经济稳定",
-        "会晤于12月15日至16日举行",
-        "市场预计印尼央行可能维持或上调基准利率"
+        "印尼政府启动出口监控注册系统，要求出口商注册并支付费用，以监控煤炭、棕榈油和铁合金等商品的出口情况。",
+        "GAPKI表示，DSI提出的验证费为出口销售额的0.5%，固定费为250万印尼盾，这可能会影响农民收入。",
+        "该系统将于2027年1月1日全面运行，将收集并分析相关数据，以确保国家从自然资源出口中获得更大利益。",
+        "出口商对新系统表示担忧，认为这将增加成本，可能影响行业运作。"
       ],
-      "direct_url": "https://www.cnbcindonesia.com/news/20261216062157-4-794560/dasco-ungkap-hasil-pertemuan-dengan-menkeu-gubernur-bi-jelang-rdg",
+      "direct_url": "https://www.thejakartapost.com/business/2026/12/16/indonesia-starts-registrations-for-export-monitoring-ahead-of-new-year-launch",
       "related_sources": [
         {
-          "source_name": "CNBC Indonesia 政经",
-          "url": "https://www.cnbcindonesia.com/news/20261216062157-4-794560/dasco-ungkap-hasil-pertemuan-dengan-menkeu-gubernur-bi-jelang-rdg"
+          "source_name": "The Jakarta Post",
+          "url": "https://www.thejakartapost.com/business/2026/12/16/indonesia-starts-registrations-for-export-monitoring-ahead-of-new-year-launch"
         }
       ],
       "source_count": 1,
       "merged_ids": [
-        "e43348b79938103e"
+        "fc30c9991435b18b"
       ],
-      "local_image": "images/e43348b79938103e.jpg"
+      "local_image": "images/fc30c9991435b18b.jpg"
     },
     {
       "id": "3549476c727b2d81",
@@ -1443,119 +1450,227 @@
       "local_image": "images/3549476c727b2d81.jpg"
     },
     {
-      "id": "df92d120bb7412ef",
-      "url": "https://www.intellinews.com/garuda-indonesia-plans-337-1mn-rights-issue/",
-      "source_id": "bing_official",
-      "source_name": "bne IntelliNews",
+      "id": "f3066082c8d7340f",
+      "url": "https://www.ft.com/content/bf250e74-7381-4e5f-b029-86b3e13cf5e0?syn-25a6b1a6=1",
+      "source_id": "bing_politics",
+      "source_name": "FT",
       "lang": "en",
-      "raw_title": "Garuda Indonesia plans $337.1mn rights issue",
-      "raw_summary": "PT Garuda Indonesia (IDX: GIAA) plans to raise as much as IDR6.21 trillion ($353mn) through its third rights issue, with its controlling shareholder paying for its portion in shares of the airline's ...",
-      "image_url": "https://www.bing.com/th?id=ONUT.mRxBFYARUDzAY1qkdPnpXg&pid=News&w=800&h=450&c=14",
-      "published_at": "2026-12-15T16:00:00+00:00",
-      "fetched_at": "2026-12-16T04:38:02.701578+00:00",
+      "raw_title": "Indonesia raises interest rates for fifth time this year",
+      "raw_summary": "Central bank has been among the most aggressive in raising rates as rupiah remains Asia’s worst-performing currency ...",
+      "image_url": "",
+      "published_at": "2026-12-15T17:51:00+00:00",
+      "fetched_at": "2026-12-16T11:52:19.100202+00:00",
       "category_hint": "politics",
       "processed": 1,
       "processed_mode": "llm",
       "is_relevant": 1,
       "category": "economy",
-      "title": "印尼国营航空公司Garuda印尼计划发行新股",
-      "summary": "印尼国营航空公司Garuda印尼计划通过发行新股筹集资金，其控股股东将以股票而非现金支付其部分股份。",
-      "importance": 3,
-      "tags_json": "[\"Garuda印尼\", \"印尼国营航空公司\"]",
+      "title": "印尼年内第五次加息",
+      "summary": "印尼央行年内第五次上调利率，因其是今年亚洲最激进的加息央行之一，盾币仍为表现最差的亚洲货币。",
+      "importance": 4,
+      "tags_json": "[\"印尼央行\"]",
       "shock_level": "medium",
       "sentiment": "neutral",
-      "sentiment_score": 0.5,
-      "policy_flag": false,
-      "entities_json": "[\"Garuda印尼\", \"印尼国营航空公司\", \"发行新股\"]",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"印尼央行\"]",
       "first_shown_date": null,
-      "body_text": "PT Garuda Indonesia (IDX: GIAA) plans to raise as much as IDR6.21 trillion ($353mn) through its third rights issue, with its controlling shareholder paying for its portion in shares of the airline's maintenance unit rather than cash.\n\nPT Garuda Indonesia (IDX: GIAA) plans to raise as much as IDR6.21 trillion ($337.1mn) through its third rights issue, with its controlling shareholder paying for its portion in shares of the airline’s maintenance unit rather than cash, IDN Financials reports.\n\nThe deal would give Indonesia’s flag carrier firmer control of PT Garuda Maintenance Facility Aero Asia (GMF), which repairs and overhauls aircraft. It would also bring in cash for cabin and connectivity upgrades planned for 2027. PT Danantara Asset Management (DAM), which holds 91.11% of Garuda, will take up all of its rights.\n\nA filing with the Indonesia Stock Exchange (IDX) on December 15 showed that the airline will offer up to 98.69bn new Series E shares at IDR63 each. The new shares will make up 19.51% of the company’s issued and paid-up capital once the offering is complete. Holders will receive 242,433,592 rights for every 1bn shares they own, and each right entitles them to buy one new share.\n\nDAM will contribute 82.10bn Series B shares in GMF, equal to 65.77% of the maintenance company’s issued capital. It will receive new Garuda shares in return, based on a valuation of GMF set by a public appraisal firm. The government, through the State-Owned Enterprise Regulatory Agency (BP BUMN), will not exercise the rights attached to its 3.75bn Series A Dwiwarna shares, a 0.92% stake.\n\nGaruda expects to raise about IDR552.7bn in cash after issuance costs. The money will go first towards inflight connectivity. Lounge upgrades, cabin refurbishment and aircraft repainting will follow. Any shortfall will come from the airline’s own cash.\n\nThe company puts the cost of its transformation programme at $212mn between 2027 and 2031, assuming an exchange rate of IDR17,600 to the dollar. For 2027 alone it expects to need $86.7mn. About 63% of that sum covers connectivity on 41 aircraft, 23% covers four lounge areas, 11% covers cabins on 50 aircraft and 3% covers repainting nine planes.\n\nShareholders who do not take part face dilution of up to 19.51%. The recording date is December 28, and rights will trade and be exercised from December 30 to January 8, 2027.\n\nManagement also noted that the offering will not by itself bring Garuda into line with the exchange’s 12.5% minimum free float rule, which must be met by March 31, 2027. The company said it is still weighing options and will continue to coordinate with the IDX.\n\nGaruda Indonesia plans $337.1mn rights issue",
-      "summary_basis": "fulltext",
+      "body_text": "Central bank has been among the most aggressive in raising rates as rupiah remains Asia’s worst-performing currency ...",
+      "summary_basis": "snippet",
       "detail_zh": "",
       "resolved_url": "",
-      "body_zh": "印尼国营航空公司Garuda印尼计划通过第三次增发新股筹集高达6.21万亿印尼盾（约35300万美元），其控股股东将以持有的航空公司维修单位的股份支付其份额，而非现金支付。\n\n印尼国营航空公司Garuda印尼计划通过第三次增发新股筹集高达6.21万亿印尼盾（约33710万美元），其控股股东将以持有的航空公司维修单位的股份支付其份额，而非现金支付，IDN Financials报道。\n\n该交易将使印尼国家航空公司更牢固地控制PT Garuda Maintenance Facility Aero Asia（GMF），该公司负责维修和翻新飞机。此举还将为2027年计划进行的客舱和连接性升级筹集资金。持有91.11% Garuda股份的印尼新设主权财富与国企投资管理基金（DAM）将全额认购其配股权。\n\n12月15日向印尼证券交易所（IDX）提交的文件显示，航空公司将以每股63印尼盾的价格发行最多98.69亿新的E系列股份。发行完成后，新股份将占公司已发行和实收股本的19.51%。持有者每持有10亿股将获得242433592份认股权，每份认股权可购买一股新股。\n\nDAM将贡献82.1亿B系列GMF股份，相当于维修公司已发行股本的65.77%。根据一家公共评估机构设定的GMF估值，DAM将获得相应数量的新Garuda股份。印尼国有企业监管机构（BP BUMN）将不会行使其持有的37.5亿A系列Dwiwarna股份的认股权，即0.92%的股份。\n\nGaruda预计在扣除发行费用后将筹集约552.7亿印尼盾的资金。这笔资金将首先用于机上连接性升级。随后将进行休息室升级、客舱翻新和飞机重新喷漆。任何资金缺口将由航空公司自有资金填补。\n\n公司预计其转型计划在2027年至2031年间耗资2.12亿美元，假设美元兑印尼盾汇率为17,600印尼盾。仅2027年，公司预计需要8670万美元。其中约63%的资金用于41架飞机的连通性，23%的资金用于四个休息室区域，11%的资金用于50架飞机的客舱，3%的资金用于重新喷漆9架飞机。\n\n未参与此次新股发行的股东将面临最高19.51%的股权稀释。登记日期为2027年12月28日，权利股将在2027年12月30日至2028年1月8日期间交易并行使。\n\n管理层还指出，此次新股发行本身并不能使印尼国营航空公司Garuda达到交易所规定的最低自由流通股12.5%的要求，该要求必须在2027年3月31日前满足。公司表示仍在考虑各种选项，并将继续与印尼证券交易所（IDX）协调。\n\n印尼国营航空公司Garuda计划发行3.371亿美元的权利股。",
+      "body_zh": "印尼央行是提高利率最积极的央行之一，因为印尼卢比仍然是亚洲表现最差的货币……",
       "tags": [
-        "Garuda印尼",
-        "印尼国营航空公司"
+        "印尼央行"
       ],
       "entities": [
-        "Garuda印尼",
-        "印尼国营航空公司",
-        "发行新股"
+        "印尼央行"
       ],
       "detail_points": [
-        "印尼国营航空公司Garuda计划通过第三轮配股筹集最多6.21万亿印尼盾。",
-        "大股东Danantara将以其持有的航空维修子公司股份支付配股部分，而非现金。",
-        "配股将使Danantara持有Garuda的股份比例从相关增至相关，并为相关年的机舱和连接性升级筹集资金。",
-        "预计配股将为Garuda带来约552.7亿印尼盾的现金，主要用于机舱翻新、机舱重涂和机上连接性升级。"
+        "印尼央行年内第五次加息，显示其在应对汇率波动方面的决心。",
+        "印尼盾是亚洲表现最差的货币之一，央行持续加息以稳定汇率。",
+        "加息举措旨在控制通胀压力，但可能对经济活动产生负面影响。",
+        "市场预期印尼央行将继续关注汇率波动并采取相应措施。"
       ],
-      "direct_url": "https://www.intellinews.com/garuda-indonesia-plans-337-1mn-rights-issue/",
+      "direct_url": "https://www.ft.com/content/bf250e74-7381-4e5f-b029-86b3e13cf5e0?syn-25a6b1a6=1",
       "related_sources": [
         {
-          "source_name": "bne IntelliNews",
-          "url": "https://www.intellinews.com/garuda-indonesia-plans-337-1mn-rights-issue/"
+          "source_name": "FT",
+          "url": "https://www.ft.com/content/bf250e74-7381-4e5f-b029-86b3e13cf5e0?syn-25a6b1a6=1"
         }
       ],
       "source_count": 1,
       "merged_ids": [
-        "df92d120bb7412ef"
+        "f3066082c8d7340f"
       ],
-      "local_image": "images/df92d120bb7412ef.jpg"
+      "local_image": ""
     },
     {
-      "id": "0d9cd2a1fa90b64c",
-      "url": "https://www.cnbcindonesia.com/news/20261216102107-4-794645/jelang-zero-odol-2027-pengusaha-logistik-protes-minta-penyesuaian",
-      "source_id": "cnbc_id_news",
-      "source_name": "CNBC Indonesia 政经",
-      "lang": "id",
-      "raw_title": "Jelang Zero ODOL 2027, Pengusaha Logistik Protes Minta Penyesuaian",
-      "raw_summary": "ALFI minta pemerintah sesuaikan regulasi angkutan barang menjelang kebijakan Zero ODOL 2027.",
-      "image_url": "https://awsimages.detik.net.id/visual/2026/12/14/ilustrasi-truk-odol-dok-jasa-marga-1797244829152_169.jpeg?w=1200&q=90",
-      "published_at": "2026-12-16T04:15:00+00:00",
-      "fetched_at": "2026-12-16T04:38:02.701578+00:00",
-      "category_hint": "politics",
+      "id": "c2f49afcab4ac24a",
+      "url": "https://www.thejakartapost.com/opinion/2026/12/16/a-new-vp-old-questions-about-political-patronage",
+      "source_id": "bing_credit",
+      "source_name": "The Jakarta Post",
+      "lang": "en",
+      "raw_title": "A new VP, old questions about political patronage",
+      "raw_summary": "Andi Amran Sulaiman’s elevation to vice president tests safeguards against conflicts of interest, President Prabowo Subianto’s coalition-building and public accountability.",
+      "image_url": "https://www.bing.com/th?id=ONUT.e0GDCnjIlPL98z1Tv3JCSQ&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-15T16:00:00+00:00",
+      "fetched_at": "2026-12-16T11:52:19.100202+00:00",
+      "category_hint": "economy",
       "processed": 1,
       "processed_mode": "llm",
       "is_relevant": 1,
-      "category": "society",
-      "title": "印尼物流协会呼吁调整零超载政策",
-      "summary": "印尼物流协会ALFI要求政府调整货物运输规定，以适应技术进步，避免影响物流效率和竞争力。",
+      "category": "politics",
+      "title": "印尼新任副总统引发政治利益冲突担忧",
+      "summary": "印尼总统普拉博沃·苏比安托提名安迪·阿姆兰·苏里亚曼为新任副总统，引发对其利益冲突的担忧，考验政府反腐措施。",
       "importance": 4,
-      "tags_json": "[\"ALFI\"]",
+      "tags_json": "[\"普拉博沃·苏比安托\", \"安迪·阿姆兰·苏里亚曼\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"普拉博沃·苏比安托\", \"安迪·阿姆兰·苏里亚曼\"]",
+      "first_shown_date": null,
+      "body_text": "Your browser is out of date, and may not be compatible with our website. A list of the most popular web browsers can be found below. Just click on the icons to get to the download page.\n\nCan't find what you're looking for?\n\nCan't find what you're looking for?\n\nAndi Amran Sulaiman’s elevation to vice president tests safeguards against conflicts of interest, President Prabowo Subianto’s coalition-building and public accountability.\n\nThe appointment of Andi Amran Sulaiman as new vice president⁠ raises questions that go far beyond political succession.\n\nIt puts the spotlight on the growing intersection of political power, business interests and elite networks under President Prabowo Subianto , at a time when Indonesia’s democratic institutions need stronger oversight and accountability.\n\nAs Prabowo consolidates his political coalition ahead of the 2029 elections, Amran’s appointment could strengthen the administration’s political and business ties. His background as agriculture minister makes him a natural fit for the president’s flagship push for food security and self-sufficiency.\n\nBut his track record in office and connections to influential business figures also cast doubt on whose interests government policies ultimately serve.\n\nThe question is not simply whether Amran can help Prabowo deliver on his political promises. It is whether his appointment will strengthen public accountability or further blur the boundaries between political authority and private business interests.\n\nAs agriculture minister, Amran has made food self-sufficiency a central priority. However, agricultural success cannot be measured solely by higher rice production or reduced imports. It must also translate into better livelihoods for farmers, affordable food prices and more efficient distribution.\n\nWhether you're looking to broaden your horizons or stay informed on the latest developments, \"Viewpoint\" is the perfect source for anyone seeking to engage with the issues that matter most.\n\nThe OECD’s 2026 assessment of agricultural policies⁠ highlights how Indonesia’s emphasis on self-sufficiency and trade restrictions can widen the gap between domestic and international prices while discouraging food diversification.\n\nThe question is whether Amran’s policy approach addresses the structural challenges facing Indonesia’s agricultural sector, rather than simply pursuing production targets.\n\nAnother concern is Amran’s familial relationship⁠ with a business mogul Andi Syamsuddin Arsyad, widely known as Haji Isam. The South Kalimantan-based tycoon therefore is reportedly linked to his extensive business interests in mining, palm oil, biodiesel, logistics and sugar.\n\nHaji Isam’s business network also intersects with several of Prabowo’s policy priorities, including the development of food and energy estates in Merauke, Papua, through companies associated with his Jhonlin Group.\n\nThese connections matter in the context of the business-politics nexus: the close relationship between economic power and political influence. Australian political scientist Eve Warburton, in her research on business figures entering Indonesian public office, has examined how ties between commercial and",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "印尼新任副总统安迪·阿姆兰·苏莱曼的任命引发了对利益冲突防范措施的担忧，考验着普拉博沃·苏比安托总统联盟构建和公共问责制的能力。\n\n安迪·阿姆兰·苏莱曼的任命不仅关乎政治接班，还引发了更深层次的问题。\n\n这将公众的目光聚焦在印尼总统普拉博沃·苏比安托领导下的政治权力、商业利益和精英网络日益交织的现象上，此时印尼的民主机构亟需更强的监督和问责机制。\n\n随着普拉博沃在2029年选举前巩固其政治联盟，阿马兰的任命可能加强政府的政治和商业联系。作为农业部长的经历使他成为总统推动粮食安全和自给自足计划的自然人选。\n\n然而，他在任期间的表现记录以及与有影响力的商业人物的联系也引发了对其政府政策最终服务于谁的疑虑。\n\n问题不仅在于阿马兰能否帮助普拉博沃实现其政治承诺，还在于他的任命是否会加强公众问责制，还是进一步模糊政治权力与私人商业利益之间的界限。\n\n作为农业部长，阿马兰将粮食自给自足作为首要任务。然而，农业成功不能仅通过提高大米产量或减少进口来衡量。它还必须转化为农民更好的生计、更实惠的食物价格和更高效的分配。\n\n无论你是想拓宽视野还是了解最新动态，‘观点’都是关注最重要问题的理想来源。\n\n经合组织2026年对农业政策的评估指出，印尼对自给自足和贸易限制的重视可能会扩大国内与国际价格之间的差距，并抑制食物多样化。",
+      "tags": [
+        "普拉博沃·苏比安托",
+        "安迪·阿姆兰·苏里亚曼"
+      ],
+      "entities": [
+        "普拉博沃·苏比安托",
+        "安迪·阿姆兰·苏里亚曼"
+      ],
+      "detail_points": [
+        "印尼新任副总统Andi Amran Sulaiman的任命引发了政治利益冲突的担忧。",
+        "Amran的农业部长背景使其成为总统推动粮食安全和自给自足政策的自然人选。",
+        "然而，他的背景和商业联系引发了对其政策是否真正服务于公众利益的质疑。",
+        "Amran的任命可能加强政府的政治和商业联系，但需警惕其对公共问责制的影响。"
+      ],
+      "direct_url": "https://www.thejakartapost.com/opinion/2026/12/16/a-new-vp-old-questions-about-political-patronage",
+      "related_sources": [
+        {
+          "source_name": "The Jakarta Post",
+          "url": "https://www.thejakartapost.com/opinion/2026/12/16/a-new-vp-old-questions-about-political-patronage"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "c2f49afcab4ac24a"
+      ],
+      "local_image": "images/c2f49afcab4ac24a.jpg"
+    },
+    {
+      "id": "a0ebc05000bacf2b",
+      "url": "https://en.antaranews.com/news/450293/diversification-added-value-spur-forestry-competitiveness-ministry",
+      "source_id": "antara_en",
+      "source_name": "安塔拉通讯社（英文）",
+      "lang": "en",
+      "raw_title": "Diversification, added value spur forestry competitiveness: Ministry",
+      "raw_summary": "The Forestry Ministry underscored the importance of product diversification and adding value to forestry products in ...",
+      "image_url": "https://img.antaranews.com/cache/255x170/2026/12/16/IMG_3737.jpeg",
+      "published_at": "2026-12-16T11:07:31+00:00",
+      "fetched_at": "2026-12-16T11:52:19.100202+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "ecology",
+      "title": "林业部强调产品多样化和增值",
+      "summary": "印尼林业部强调产品多样化和增值以提升林业竞争力。",
+      "importance": 4,
+      "tags_json": "[\"印尼林业部\", \"产品多样化\"]",
+      "shock_level": "low",
+      "sentiment": "positive",
+      "sentiment_score": 0.6,
+      "policy_flag": true,
+      "entities_json": "[\"印尼林业部\", \"产品多样化\", \"增值\"]",
+      "first_shown_date": null,
+      "body_text": "The Forestry Ministry underscored the importance of product diversification and adding value to forestry products in accelerating the competitiveness of ...",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "林业部强调了加快林业产品竞争力的重要性，特别是在产品多样化和增加附加值方面。",
+      "tags": [
+        "印尼林业部",
+        "产品多样化"
+      ],
+      "entities": [
+        "印尼林业部",
+        "产品多样化",
+        "增值"
+      ],
+      "detail_points": [
+        "林业部强调林业产品多样化和增值以提升竞争力",
+        "印尼环境部长称淘汰化石燃料在印尼不可行且不公平",
+        "环境部长表示印尼工业和电力部门将继续依赖化石燃料"
+      ],
+      "direct_url": "https://en.antaranews.com/news/450293/diversification-added-value-spur-forestry-competitiveness-ministry",
+      "related_sources": [
+        {
+          "source_name": "安塔拉通讯社（英文）",
+          "url": "https://en.antaranews.com/news/450293/diversification-added-value-spur-forestry-competitiveness-ministry"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "a0ebc05000bacf2b"
+      ],
+      "local_image": "images/a0ebc05000bacf2b.jpg"
+    },
+    {
+      "id": "cd4466ed7e691b19",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNX3pWN2xGNXBkbWQxeXRvUkcxd1F2MDR0Tk1kdHJ0SXVwd1lucmdPdXdjNFJNSnpVamhhZ0VENXBQbThuaGpTZ1JMMjRlQXQ5MThqeWtJUU9IbkdlVTdkenV0MFFMQV9kZWFycTZjYWxSSnJ5QS1RTE9UbmRfdktQLXJsT2llNWd6TkZzeE15MllaOEFVYlZ3dDFwOHBudVY1dm5WTUJnMkRzRXRaS0I3dTVucTYxN3BRTjNrWDNpYw?oc=5",
+      "source_id": "gnews_en_country_7dim",
+      "source_name": "The Jakarta Post",
+      "lang": "en",
+      "raw_title": "Phasing out fossil fuels ‘impossible’ for Indonesia: Environment Minister",
+      "raw_summary": "",
+      "image_url": "https://www.bing.com/th?id=ONUT.XBgdILJ6sjgAekuPaEgRDA&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-16T08:33:40+00:00",
+      "fetched_at": "2026-12-16T11:52:19.100202+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "ecology",
+      "title": "印尼环境部长称淘汰化石燃料不可能",
+      "summary": "印尼环境部长表示，由于经济依赖化石燃料，淘汰化石燃料在短期内不可能实现。",
+      "importance": 4,
+      "tags_json": "[\"印尼环境部长\"]",
       "shock_level": "low",
       "sentiment": "neutral",
       "sentiment_score": 0.3,
       "policy_flag": true,
-      "entities_json": "[\"ALFI\"]",
+      "entities_json": "[\"印尼环境部长\"]",
       "first_shown_date": null,
-      "body_text": "Jakarta, CNBC Indonesia - Asosiasi Logistik dan Forwarder Indonesia (ALFI) meminta pemerintah menyesuaikan regulasi angkutan barang menjelang penerapan kebijakan Zero Over Dimension Over Loading (ODOL) pada 2027. Penyesuaian dinilai diperlukan agar aturan tersebut tidak menghambat efisiensi distribusi barang dan daya saing industri logistik nasional.\n\nSekretaris Jenderal ALFI Trismawan Sanjaya mengatakan, perkembangan teknologi kendaraan angkutan barang saat ini semakin pesat. Kendaraan dirancang untuk mengangkut barang dengan bobot dan dimensi besar secara lebih efisien, sehingga regulasi yang berlaku perlu menyesuaikan perkembangan tersebut.\n\nMenurutnya, penyesuaian aturan juga penting untuk mendukung efisiensi biaya logistik, serta meningkatkan daya saing produk nasional di pasar global.\n\n\"Kemajuan teknologi kendaraan angkutan barang semakin berkembang untuk lebih efisien angkut barang berat dan dimensi besar, agar lebih efektif dan ekonomis terhadap biaya logistik atas barang yang didistribusikan, sehingga perlu penyesuaian regulasi,\" kata Trismawan kepada CNBC Indonesia, Rabu (16/12/2026).\n\n\"Penyesuaian untuk dapat akomodir kegiatan logistik yang lebih efisien dan efektif dalam mendorong daya saing produk nasional ke pasar global, juga perlu penyediaan akses jalan yang layak dan tanpa pembatasan operasional bagi angkutan truk barang,\" sambungnya.\n\nTrismawan menilai, pemerintah juga perlu memperhatikan kesiapan infrastruktur jalan. Menurutnya, akses jalan yang layak dan tidak membatasi operasional angkutan barang menjadi bagian penting dalam mendukung kelancaran distribusi.\n\nPersoalan ini juga berkaitan dengan perkembangan kendaraan listrik yang mulai didorong pemerintah sebagai alternatif kendaraan berbahan bakar fosil.\n\nIa mencontohkan, truk listrik memiliki tantangan tersendiri karena bobot baterainya lebih berat dibandingkan truk diesel maupun bensin. Kondisi tersebut membuat kapasitas angkut barang menjadi lebih kecil apabila kendaraan tetap harus mengikuti ketentuan regulasi yang berlaku saat ini.\n\n\"Sementara Kendaraan truk listrik khususnya justru punya beban battery yang sangat berat dibanding truk diesel atau bensin, sehingga kemampuan daya angkut barang semakin berkurang jika ikuti regulasi yang ada, di lain sisi pemerintah akan dorong pemanfaatan energi alternatif selain bahan bakar fosil. Salah satunya truk listrik, dimana truk listrik sangat baik untuk menekan angka polusi karbon (gas rumah kaca), maka akan jadi dilema di lapangan, seandainya belum ada penyesuaian kebijakannya,\" jelas dia.\n\nKarena itu, ALFI berharap pemerintah dapat mengkaji kembali ketentuan yang berlaku agar perkembangan teknologi kendaraan angkutan barang tetap bisa berjalan seiring dengan penerapan kebijakan Zero ODOL.\n\nDi sisi lain, Trismawan juga menyoroti wacana pemberian denda dan sanksi terhadap kendaraan yang melanggar ketentuan ODOL melalui revisi Undang-Undang Lalu Lintas dan Angkutan Jalan (UU LLAJ).\n\nMenurutnya, rencana pemberian sanksi tersebut harus menjadi perhatian seluruh pihak untuk mulai meningkatkan kepatuhan terhadap peraturan yang berlaku. Namun, besarnya denda tidak serta-merta menjadi solusi untuk menciptakan ketertiban apabila peneg",
+      "body_text": "Your browser is out of date, and may not be compatible with our website. A list of the most popular web browsers can be found below. Just click on the icons to get to the download page.\n\nCan't find what you're looking for?\n\nCan't find what you're looking for?\n\nIn an interview with The Jakarta Post in early December, Environment Minister Mohammad Jumhur Hidayat described calls to phase out fossil fuels as “simply impossible” and “unfair” for Indonesia, whose industries and power sector will continue to rely heavily on fossil fuels.\n\nnvironment Minister Mohammad Jumhur Hidayat has defended Indonesia’s reluctance to phase out fossil fuels amid growing global pressure to accelerate the transition to renewable energy, arguing that the cost of such an ambitious shift would be prohibitive as the country seeks to meet rising energy demand and achieve its economic growth targets.\n\nIn an interview with The Jakarta Post in early December, Jumhur described calls to phase out fossil fuels as “simply impossible” and “unfair” for Indonesia, whose industries and power sector will continue to rely heavily on fossil fuels.\n\nHe was referring to the deep divisions at the recent United Nations climate talks, COP31, in Turkey, which ended without global agreement on phasing out fossil fuels.\n\n“We don’t have to agree on everything that is demanded, especially from the European Union, when it comes to phasing out fossil fuels,” Jumhur said.\n\nRead also: No permits for data centers ‘anywhere’: Environment minister\n\nDelivered straight to your inbox three times weekly, this curated briefing provides a concise overview of the day's most important issues, covering a wide range of topics from politics to culture and society.\n\nThe European Union, the United Kingdom and several climate-vulnerable Pacific island countries refused the latest draft agreement, which which made no mention of phasing out fossil fuels and offered no firm commitments on climate financing for developing countries.\n\n© 2016 - 2026 PT. Bina Media Tenggara\n\nShare your experiences, suggestions, and any issues you've encountered on The Jakarta Post. We're here to listen.\n\nThank you for sharing your thoughts. We appreciate your feedback.\n\nQuickly share this news with your network—keep everyone informed with just a single click!\n\nCustomize your reading experience by adjusting the text size to small, medium, or large—find what’s most comfortable for you.\n\nGet the best experience—faster access, exclusive features, and a seamless way to stay updated.",
       "summary_basis": "fulltext",
       "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "雅加达，CNBC印尼 - 印尼物流和货运协会（ALFI）呼吁政府在2027年实施零超载政策（Zero Over Dimension Over Loading, ODOL）之前调整货物运输的法规。协会认为，调整法规是必要的，以避免这些规定阻碍货物分发的效率和印尼物流行业的竞争力。\n\nALFI秘书长Trismawan Sanjaya表示，当前货物运输车辆的技术发展迅速，车辆被设计得更高效地运输重量和尺寸较大的货物，因此现行法规需要适应这些变化。\n\n他认为，调整法规对于降低物流成本、提高国内产品在国际市场上的竞争力也非常重要。“随着货物运输车辆技术的进步，更加高效地运输重量和尺寸较大的货物变得越来越容易，这有助于降低物流成本，因此需要调整法规。”Trismawan在接受CNBC印尼采访时说，日期为2026年12月16日。\n\n“为了提高物流活动的效率和效果，以促进国内产品在国际市场上的竞争力，也需要提供合适的道路通行权，而不对卡车运输业务进行限制。”他补充道。”\n\nTrismawan还认为，政府还需要关注道路基础设施的准备情况。他认为，提供合适的道路通行权，不阻碍货物运输业务，是确保物流顺畅的关键部分。\n\n这个问题还与政府推动的电动汽车发展有关，作为化石燃料汽车的替代品。\n\n他举例说，电动卡车面临着特殊挑战，因为其电池重量比柴油或汽油卡车重得多。因此，如果卡车仍然必须遵守现行的法规，其载货能力会变得更小。\n\n\"目前，电动卡车尤其是其电池重量远超柴油或汽油卡车，这意味着如果继续遵守现行法规，其载货能力会大幅下降。另一方面，政府正推动使用替代能源，其中就包括电动卡车，因为电动卡车有助于减少碳排放（温室气体），这在实践中会形成一种困境，除非相关政策进行调整。\" 他解释道。\n\n因此，印尼物流协会希望政府能够重新审视现行规定，以确保货物运输车辆的技术发展能够与零超载政策同步进行。\n\n另一方面，Trismawan 还提到了关于对违反零超载规定的车辆处以罚款和制裁的讨论，这是通过修订《道路交通和道路运输法》（UU LLAJ）来实现的。\n\n他认为，这些处罚措施应引起所有方面的关注，以提高遵守现行规定的合规性。然而，罚款的金额并不一定能立即创造秩序，除非执法得到加强。",
+      "resolved_url": "https://www.thejakartapost.com/indonesia/2026/12/16/phasing-out-fossil-fuels-impossible-for-indonesia-environment-minister",
+      "body_zh": "在12月初接受《雅加达邮报》采访时，环境部长穆罕默德·朱穆尔·海达亚特表示，淘汰化石燃料“完全不可能”且“对印尼不公平”，因为印尼的工业和电力部门将继续大量依赖化石燃料。\n\n环境部长穆罕默德·朱穆尔·海达亚特在12月初接受《雅加达邮报》采访时，为印尼不愿淘汰化石燃料的做法进行了辩护，称在全球加速向可再生能源转型的压力下，印尼寻求满足不断增长的能源需求并实现经济增长目标，这样的雄心勃勃的转变成本将难以承受。\n\n在12月初接受《雅加达邮报》采访时，朱穆尔表示，淘汰化石燃料“完全不可能”且“对印尼不公平”，因为印尼的工业和电力部门将继续大量依赖化石燃料。\n\n他指的是最近在土耳其举行的第31届联合国气候大会COP31上出现的深刻分歧，该会议在淘汰化石燃料方面未能达成全球协议。\n\n‘我们不必在淘汰化石燃料的问题上完全同意所有要求，尤其是来自欧盟的要求。’尤穆尔说道。”\n\n请参阅：任何地方都不发放数据中心许可：环境部长声明\n\n每周三次直接发送到您的邮箱，这份精选简报为您提供当天最重要的问题概览，涵盖政治、文化和社会等广泛话题。”\n\n欧盟、英国以及几个气候脆弱的太平洋岛国拒绝了最新的草案协议，该协议未提及淘汰化石燃料，并未就向发展中国家提供气候融资作出明确承诺。”",
       "tags": [
-        "ALFI"
+        "印尼环境部长"
       ],
       "entities": [
-        "ALFI"
+        "印尼环境部长"
       ],
-      "detail_points": [
-        "印尼物流协会呼吁调整零超载政策，以适应技术进步和提升物流效率与竞争力。",
-        "技术发展使得卡车设计更高效，需要政策调整以支持成本效益和国际竞争力。",
-        "政策调整需考虑基础设施准备情况，特别是对电动卡车的特殊挑战。",
-        "调整政策以促进更高效的物流活动，支持国内产品在国际市场上的竞争力。"
-      ],
-      "direct_url": "https://www.cnbcindonesia.com/news/20261216102107-4-794645/jelang-zero-odol-2027-pengusaha-logistik-protes-minta-penyesuaian",
+      "detail_points": [],
+      "direct_url": "https://www.thejakartapost.com/indonesia/2026/12/16/phasing-out-fossil-fuels-impossible-for-indonesia-environment-minister",
       "related_sources": [
         {
-          "source_name": "CNBC Indonesia 政经",
-          "url": "https://www.cnbcindonesia.com/news/20261216102107-4-794645/jelang-zero-odol-2027-pengusaha-logistik-protes-minta-penyesuaian"
+          "source_name": "The Jakarta Post",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNX3pWN2xGNXBkbWQxeXRvUkcxd1F2MDR0Tk1kdHJ0SXVwd1lucmdPdXdjNFJNSnpVamhhZ0VENXBQbThuaGpTZ1JMMjRlQXQ5MThqeWtJUU9IbkdlVTdkenV0MFFMQV9kZWFycTZjYWxSSnJ5QS1RTE9UbmRfdktQLXJsT2llNWd6TkZzeE15MllaOEFVYlZ3dDFwOHBudVY1dm5WTUJnMkRzRXRaS0I3dTVucTYxN3BRTjNrWDNpYw?oc=5"
         }
       ],
       "source_count": 1,
       "merged_ids": [
-        "0d9cd2a1fa90b64c"
+        "cd4466ed7e691b19"
       ],
-      "local_image": "images/0d9cd2a1fa90b64c.jpg"
+      "local_image": "images/cd4466ed7e691b19.jpg"
     }
   ]
 }
