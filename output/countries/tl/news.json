@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:16:32.922453+08:00",
+  "generated_at": "2026-12-16T12:55:17.603986+08:00",
   "country": {
     "code": "tl",
     "flag": "🇹🇱",
@@ -23,15 +23,15 @@
       "id": "tatoli_pt",
       "name": "Tatoli 葡文新闻",
       "lang": "pt",
-      "count": 10,
-      "error": null
+      "count": 0,
+      "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
     },
     {
       "id": "tatoli_en",
       "name": "东帝汶国家通讯社 Tatoli（英文）",
       "lang": "en",
-      "count": 10,
-      "error": null
+      "count": 0,
+      "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
     },
     {
       "id": "gnews_en_country_7dim",
@@ -58,14 +58,14 @@
       "id": "gnews_en_policy",
       "name": "东帝汶财政、央行与入盟",
       "lang": "en",
-      "count": 5,
+      "count": 6,
       "error": null
     },
     {
       "id": "gnews_zh_finance",
       "name": "中文东帝汶政经快讯",
       "lang": "zh",
-      "count": 0,
+      "count": 1,
       "error": null
     },
     {
@@ -79,8 +79,8 @@
       "id": "gnews_en_intl",
       "name": "国际外媒东帝汶政经",
       "lang": "en",
-      "count": 6,
-      "error": null
+      "count": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "id": "bing_trade",
@@ -159,9 +159,223 @@
       }
     ]
   },
-  "curated_count": 0,
+  "curated_count": 4,
   "high_shocks": 0,
-  "archive_count": 195,
+  "archive_count": 200,
   "pdf": "briefing_latest.pdf",
-  "articles": []
+  "articles": [
+    {
+      "id": "0d67f085c8718362",
+      "url": "https://timor-leste.gov.tl/?p=54762&lang=en",
+      "source_id": "tl_gov_en",
+      "source_name": "东帝汶政府官方门户",
+      "lang": "en",
+      "raw_title": "IMF forecasts 4 per cent growth for the national economy in 2026 and highlights its resilience in the face of the international economic climate",
+      "raw_summary": "available soon",
+      "image_url": "",
+      "published_at": "2026-12-16T01:00:25+00:00",
+      "fetched_at": "2026-12-16T04:54:36.678706+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "IMF预测2026年东帝汶经济增长4%",
+      "summary": "国际货币基金组织预测2026年东帝汶经济增长4%，并强调其在国际经济环境中的韧性。",
+      "importance": 4,
+      "tags_json": "[\"国际货币基金组织\", \"东帝汶经济增长\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.8,
+      "policy_flag": true,
+      "entities_json": "[\"国际货币基金组织\", \"东帝汶经济增长\"]",
+      "first_shown_date": null,
+      "body_text": "The official Timor-Leste government website, News",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "据东帝汶政府官方网站新闻报道，IMF预测2026年东帝汶经济增长4%。",
+      "tags": [
+        "国际货币基金组织",
+        "东帝汶经济增长"
+      ],
+      "entities": [
+        "国际货币基金组织",
+        "东帝汶经济增长"
+      ],
+      "detail_points": [],
+      "direct_url": "https://timor-leste.gov.tl/?p=54762&lang=en",
+      "related_sources": [
+        {
+          "source_name": "东帝汶政府官方门户",
+          "url": "https://timor-leste.gov.tl/?p=54762&lang=en"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "0d67f085c8718362"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "d02c1f48a87f6368",
+      "url": "https://timor-leste.gov.tl/?p=54749&lang=en",
+      "source_id": "tl_gov_en",
+      "source_name": "东帝汶政府官方门户",
+      "lang": "en",
+      "raw_title": "Minister for Foreign Affairs and Cooperation visits the Consulate in Atambua and strengthens cross-border cooperation with Indonesia",
+      "raw_summary": "available soon",
+      "image_url": "",
+      "published_at": "2026-12-16T00:43:10+00:00",
+      "fetched_at": "2026-12-16T04:54:36.678706+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "diplomacy",
+      "title": "东帝汶外长访问印尼领事馆",
+      "summary": "东帝汶外长访问Atambua领事馆，加强与印尼的跨境合作。",
+      "importance": 4,
+      "tags_json": "[\"东帝汶\", \"印尼\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.5,
+      "policy_flag": true,
+      "entities_json": "[\"东帝汶\", \"印尼\", \"外长\"]",
+      "first_shown_date": null,
+      "body_text": "The official Timor-Leste government website, News",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "东帝汶官方政府网站，新闻",
+      "tags": [
+        "东帝汶",
+        "印尼"
+      ],
+      "entities": [
+        "东帝汶",
+        "印尼",
+        "外长"
+      ],
+      "detail_points": [],
+      "direct_url": "https://timor-leste.gov.tl/?p=54749&lang=en",
+      "related_sources": [
+        {
+          "source_name": "东帝汶政府官方门户",
+          "url": "https://timor-leste.gov.tl/?p=54749&lang=en"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "d02c1f48a87f6368"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "50eedbf5adbe576c",
+      "url": "https://timor-leste.gov.tl/?p=54789&lang=en",
+      "source_id": "tl_gov_en",
+      "source_name": "东帝汶政府官方门户",
+      "lang": "en",
+      "raw_title": "Government launches a review of the National Action Plan for People with Disabilities for the period 2026–2030",
+      "raw_summary": "available soon",
+      "image_url": "",
+      "published_at": "2026-12-16T02:46:48+00:00",
+      "fetched_at": "2026-12-16T04:54:36.678706+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "society",
+      "title": "政府启动残疾人国家行动计划审查",
+      "summary": "东帝汶政府启动2026-2030年残疾人国家行动计划审查。",
+      "importance": 3,
+      "tags_json": "[\"东帝汶政府\", \"残疾人国家行动计划\"]",
+      "shock_level": "low",
+      "sentiment": "positive",
+      "sentiment_score": 0.7,
+      "policy_flag": true,
+      "entities_json": "[\"东帝汶政府\", \"残疾人国家行动计划\"]",
+      "first_shown_date": null,
+      "body_text": "The official Timor-Leste government website, News",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "东帝汶政府官方网站，新闻",
+      "tags": [
+        "东帝汶政府",
+        "残疾人国家行动计划"
+      ],
+      "entities": [
+        "东帝汶政府",
+        "残疾人国家行动计划"
+      ],
+      "detail_points": [],
+      "direct_url": "https://timor-leste.gov.tl/?p=54789&lang=en",
+      "related_sources": [
+        {
+          "source_name": "东帝汶政府官方门户",
+          "url": "https://timor-leste.gov.tl/?p=54789&lang=en"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "50eedbf5adbe576c"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "77369f498ab27f63",
+      "url": "https://timor-leste.gov.tl/?p=54767&lang=en",
+      "source_id": "tl_gov_en",
+      "source_name": "东帝汶政府官方门户",
+      "lang": "en",
+      "raw_title": "Government lays the foundation stone for the refurbishment of the road between Tilomar and Fatumea, with an investment of 15.57 million",
+      "raw_summary": "available soon",
+      "image_url": "",
+      "published_at": "2026-12-16T01:21:16+00:00",
+      "fetched_at": "2026-12-16T04:54:36.678706+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "society",
+      "title": "政府为Tilomar至Fatumea公路翻修奠基",
+      "summary": "东帝汶政府为Tilomar至Fatumea公路翻修工程奠基，投资1557万美元。",
+      "importance": 3,
+      "tags_json": "[\"东帝汶政府\", \"公路翻修工程\"]",
+      "shock_level": "low",
+      "sentiment": "positive",
+      "sentiment_score": 0.6,
+      "policy_flag": true,
+      "entities_json": "[\"东帝汶政府\", \"公路翻修工程\"]",
+      "first_shown_date": null,
+      "body_text": "The official Timor-Leste government website, News",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "东帝汶政府官方网站新闻发布，关于 Tilomar 至 Fatumea 公路翻修奠基仪式的报道",
+      "tags": [
+        "东帝汶政府",
+        "公路翻修工程"
+      ],
+      "entities": [
+        "东帝汶政府",
+        "公路翻修工程"
+      ],
+      "detail_points": [],
+      "direct_url": "https://timor-leste.gov.tl/?p=54767&lang=en",
+      "related_sources": [
+        {
+          "source_name": "东帝汶政府官方门户",
+          "url": "https://timor-leste.gov.tl/?p=54767&lang=en"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "77369f498ab27f63"
+      ],
+      "local_image": ""
+    }
+  ]
 }

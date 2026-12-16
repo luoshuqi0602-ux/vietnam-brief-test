@@ -4,19 +4,19 @@
   "level": "degraded",
   "level_label": "⚠️ 部分异常",
   "message": "1 个信源抓取失败（Cambodia Investment Review）",
-  "checked_at": "2026-12-16T08:13:09+08:00",
+  "checked_at": "2026-12-16T12:53:33+08:00",
   "sources_total": 14,
   "sources_failed": [
     {
       "name": "Cambodia Investment Review",
-      "error": "ParseError: not well-formed (invalid token): line 1, column 7"
+      "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
     }
   ],
   "sources_empty": [
     "国际外媒柬埔寨政经"
   ],
-  "curated_count": 3,
+  "curated_count": 10,
   "ai_enabled": true,
-  "ai_processed_this_run": 14,
+  "ai_processed_this_run": 12,
   "fx_ok": true
 }

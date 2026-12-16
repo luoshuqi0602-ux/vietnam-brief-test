@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:13:08.347178+08:00",
+  "generated_at": "2026-12-16T12:53:18.949942+08:00",
   "country": {
     "code": "kh",
     "flag": "🇰🇭",
@@ -24,7 +24,7 @@
       "name": "Cambodia Investment Review",
       "lang": "en",
       "count": 0,
-      "error": "ParseError: not well-formed (invalid token): line 1, column 7"
+      "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
     },
     {
       "id": "gnews_zh_finance",
@@ -37,7 +37,7 @@
       "id": "bing_trade",
       "name": "关税、运河与外资（Bing）",
       "lang": "en",
-      "count": 9,
+      "count": 8,
       "error": null
     },
     {
@@ -58,28 +58,28 @@
       "id": "bing_politics",
       "name": "政局与治理（Bing）",
       "lang": "en",
-      "count": 10,
+      "count": 8,
       "error": null
     },
     {
       "id": "gnews_en_country_7dim",
       "name": "柬埔寨外交防务与社会生态动态",
       "lang": "en",
-      "count": 12,
+      "count": 7,
       "error": null
     },
     {
       "id": "bing_official",
       "name": "柬埔寨官方机构（NBC/CDC/财政部/CSX）",
       "lang": "en",
-      "count": 5,
+      "count": 6,
       "error": null
     },
     {
       "id": "gnews_en_local",
       "name": "柬埔寨本土英文主流报刊",
       "lang": "en",
-      "count": 11,
+      "count": 14,
       "error": null
     },
     {
@@ -93,21 +93,21 @@
       "id": "gnews_en_trade",
       "name": "柬贸易、关税与FDI",
       "lang": "en",
-      "count": 7,
+      "count": 6,
       "error": null
     },
     {
       "id": "gnews_en_credit",
       "name": "柬银行与小额信贷风险",
       "lang": "en",
-      "count": 15,
+      "count": 12,
       "error": null
     },
     {
       "id": "bing_policy",
       "name": "监管、财税与金融政策（Bing）",
       "lang": "en",
-      "count": 10,
+      "count": 9,
       "error": null
     },
     {
@@ -166,11 +166,175 @@
       }
     ]
   },
-  "curated_count": 3,
+  "curated_count": 10,
   "high_shocks": 0,
-  "archive_count": 508,
+  "archive_count": 517,
   "pdf": "briefing_latest.pdf",
   "articles": [
+    {
+      "id": "0fd3f284211d12d5",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE00ZzNXMDN4dnNrZUxHYTktcDhnZkcwUjZyeG9aamR0aURjaTNLbVdhQmRDT0xCWjR3d1NsQVUtd3BOdEdLX0JJ?oc=5",
+      "source_id": "gnews_zh_finance",
+      "source_name": "柬中時報",
+      "lang": "zh",
+      "raw_title": "洪玛耐总理：柬埔寨须重塑经济增长模式 跨越“中等收入陷阱”",
+      "raw_summary": "",
+      "image_url": "https://cdn.cc-times.com/cc-times.com/images/62778/x_large/%E6%9F%AC%E4%B8%AD%E6%97%B6%E6%8A%A5-%E7%A9%BA%E6%8B%8D.JPG?1797393075",
+      "published_at": "2026-12-16T02:54:00+00:00",
+      "fetched_at": "2026-12-16T04:50:39.708872+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "洪玛耐总理：柬埔寨须重塑经济增长模式",
+      "summary": "洪玛耐总理表示，柬埔寨需要改变经济增长模式，以避免陷入中等收入陷阱。",
+      "importance": 4,
+      "tags_json": "[\"洪玛奈\", \"柬埔寨\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.6,
+      "policy_flag": true,
+      "entities_json": "[\"洪玛奈\", \"柬埔寨\"]",
+      "first_shown_date": null,
+      "body_text": "（金边讯）洪玛耐总理今日（12月16日）表示，过去支撑柬埔寨经济高速增长的发展模式正面临挑战，柬埔寨必须构建新的经济增长模式，以跨越“中等收入陷阱”，迈入高收入国家行列。\n\n洪玛耐在2026年柬埔寨展望大会开幕式上表示，政府将推动人力资源、金融、机构与监管、公共财政、企业治理及社会保障六大领域转型。\n\n他表示，在人力资源方面，政府将加强高技能人才培养和职业技术教育，鼓励企业参与员工技能提升和再培训，并加快数字技术和人工智能的应用，以提高劳动生产率。此外，政府还将拓宽企业融资渠道，简化企业注册、执照审批及贸易相关行政手续，提高公共服务效率和透明度，进一步改善营商环境。\n\n他指出，在公共财政方面，政府将深化预算制度改革，加强财政收入管理，优化预算配置，提高财政支出效益。此外，政府将鼓励企业加大技术创新投入，推动生产向更高附加值环节延伸，同时扩大社会保障覆盖面，尤其加强对非正规就业人员的保障。\n\n洪玛耐强调，私营领域在推动柬埔寨退出最不发达国家行列、跨越“中等收入陷阱”的进程中发挥着核心作用。\n\n他说，私营领域是创造就业、增加居民收入的重要力量，也是推动技术创新、吸引投资、开拓新市场和促进经济多元化的主要动力。构建新的经济增长模式是政府与私营领域的共同责任。\n\n洪玛耐指出，退出最不发达国家行列是柬埔寨经济社会发展的重要里程碑，有助于提升国际地位、增强投资者信心，并提高柬埔寨在区域和国际谈判中的议价能力。不过，柬埔寨也将逐步失去部分贸易优惠，面临更严格的原产地规则，主要出口商品可能被征收更高关税，获得无偿援助、优惠贷款和技术援助的机会也将减少。\n\n他表示，政府对此既不过度乐观，也不过分悲观，因此决定申请为期5年的过渡期，直至2029年底，以争取更充足的准备时间。",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "https://cc-times.com/posts/34653",
+      "body_zh": "（金边讯）洪玛耐总理今日（12月16日）表示，过去支撑柬埔寨经济高速增长的发展模式正面临挑战，柬埔寨必须构建新的经济增长模式，以跨越“中等收入陷阱”，迈入高收入国家行列。\n\n洪玛耐在2026年柬埔寨展望大会开幕式上表示，政府将推动人力资源、金融、机构与监管、公共财政、企业治理及社会保障六大领域转型。\n\n他表示，在人力资源方面，政府将加强高技能人才培养和职业技术教育，鼓励企业参与员工技能提升和再培训，并加快数字技术和人工智能的应用，以提高劳动生产率。此外，政府还将拓宽企业融资渠道，简化企业注册、执照审批及贸易相关行政手续，提高公共服务效率和透明度，进一步改善营商环境。\n\n他指出，在公共财政方面，政府将深化预算制度改革，加强财政收入管理，优化预算配置，提高财政支出效益。此外，政府将鼓励企业加大技术创新投入，推动生产向更高附加值环节延伸，同时扩大社会保障覆盖面，尤其加强对非正规就业人员的保障。\n\n洪玛耐强调，私营领域在推动柬埔寨退出最不发达国家行列、跨越“中等收入陷阱”的进程中发挥着核心作用。\n\n他说，私营领域是创造就业、增加居民收入的重要力量，也是推动技术创新、吸引投资、开拓新市场和促进经济多元化的主要动力。构建新的经济增长模式是政府与私营领域的共同责任。\n\n洪玛耐指出，退出最不发达国家行列是柬埔寨经济社会发展的重要里程碑，有助于提升国际地位、增强投资者信心，并提高柬埔寨在区域和国际谈判中的议价能力。不过，柬埔寨也将逐步失去部分贸易优惠，面临更严格的原产地规则，主要出口商品可能被征收更高关税，获得无偿援助、优惠贷款和技术援助的机会也将减少。\n\n他表示，政府对此既不过度乐观，也不过分悲观，因此决定申请为期5年的过渡期，直至2029年底，以争取更充足的准备时间。",
+      "tags": [
+        "洪玛奈",
+        "柬埔寨"
+      ],
+      "entities": [
+        "洪玛奈",
+        "柬埔寨"
+      ],
+      "detail_points": [
+        "柬埔寨总理洪玛耐表示，柬埔寨需重塑经济增长模式，以跨越‘中等收入陷阱’，迈入高收入国家行列。",
+        "政府将推动人力资源、金融、机构与监管、公共财政、企业治理及社会保障六大领域转型。",
+        "洪玛耐强调私营领域在推动柬埔寨退出最不发达国家行列、跨越‘中等收入陷阱’进程中发挥核心作用。",
+        "退出最不发达国家行列有助于提升国际地位、增强投资者信心，并提高柬埔寨在区域和国际谈判中的议价能力。"
+      ],
+      "direct_url": "https://cc-times.com/posts/34653",
+      "related_sources": [
+        {
+          "source_name": "柬中時報",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE00ZzNXMDN4dnNrZUxHYTktcDhnZkcwUjZyeG9aamR0aURjaTNLbVdhQmRDT0xCWjR3d1NsQVUtd3BOdEdLX0JJ?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "0fd3f284211d12d5"
+      ],
+      "local_image": "images/0fd3f284211d12d5.jpg"
+    },
+    {
+      "id": "05742307a63f2dbd",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1YdVpROC1rQk05RGJabF9EVUgxQ1FvWTZhZ0ZOdk9mQ2g1YUY0RVI0U3FaaDIxM3I1TjN3SmkxTzFhZEV2TUh0NUNjNVhUQ0hDdzl3YWNMRjVmdHZMdXBqVXlNOEZ6RkJpTWlWX0xTc0NnMER0OVN3Y0JjWk5sUQ?oc=5",
+      "source_id": "gnews_en_local",
+      "source_name": "Kiripost",
+      "lang": "en",
+      "raw_title": "Beyond GFT, SMEs Strengthen Cambodia’s Economy",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-16T02:52:56+00:00",
+      "fetched_at": "2026-12-16T04:50:39.708872+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "中小企业助力柬埔寨经济",
+      "summary": "文章讨论了中小企业如何增强柬埔寨经济，强调了GFT（可能指柬埔寨出口加工区）的重要性。",
+      "importance": 4,
+      "tags_json": "[\"中小企业\", \"柬埔寨经济\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.6,
+      "policy_flag": true,
+      "entities_json": "[\"中小企业\", \"柬埔寨经济\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "中小企业",
+        "柬埔寨经济"
+      ],
+      "entities": [
+        "中小企业",
+        "柬埔寨经济"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1YdVpROC1rQk05RGJabF9EVUgxQ1FvWTZhZ0ZOdk9mQ2g1YUY0RVI0U3FaaDIxM3I1TjN3SmkxTzFhZEV2TUh0NUNjNVhUQ0hDdzl3YWNMRjVmdHZMdXBqVXlNOEZ6RkJpTWlWX0xTc0NnMER0OVN3Y0JjWk5sUQ?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Kiripost",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1YdVpROC1rQk05RGJabF9EVUgxQ1FvWTZhZ0ZOdk9mQ2g1YUY0RVI0U3FaaDIxM3I1TjN3SmkxTzFhZEV2TUh0NUNjNVhUQ0hDdzl3YWNMRjVmdHZMdXBqVXlNOEZ6RkJpTWlWX0xTc0NnMER0OVN3Y0JjWk5sUQ?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "05742307a63f2dbd"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "0087bdfc0eb4da17",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9xMXhLelhKbERGMFVCa2xxb2dNWmlrUmhpUWhRMTZqZmJMXzR6YlROV0M2bnhueXpqdll4a3VhNEttOENoWlpJ?oc=5",
+      "source_id": "gnews_zh_finance",
+      "source_name": "柬中時報",
+      "lang": "zh",
+      "raw_title": "洪玛耐总理：柬埔寨经济顶住多重冲击 明年增速有望回升至4.8%",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-16T02:36:00+00:00",
+      "fetched_at": "2026-12-16T04:50:39.708872+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "洪玛耐总理：柬埔寨经济顶住多重冲击 明年增速有望回升至4.8%",
+      "summary": "洪玛耐总理表示，尽管面临多重挑战，柬埔寨经济明年有望恢复至4.8%的增长速度。",
+      "importance": 4,
+      "tags_json": "[\"洪玛奈\", \"柬埔寨\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.7,
+      "policy_flag": true,
+      "entities_json": "[\"洪玛奈\", \"柬埔寨\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "洪玛奈",
+        "柬埔寨"
+      ],
+      "entities": [
+        "洪玛奈",
+        "柬埔寨"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9xMXhLelhKbERGMFVCa2xxb2dNWmlrUmhpUWhRMTZqZmJMXzR6YlROV0M2bnhueXpqdll4a3VhNEttOENoWlpJ?oc=5",
+      "related_sources": [
+        {
+          "source_name": "柬中時報",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9xMXhLelhKbERGMFVCa2xxb2dNWmlrUmhpUWhRMTZqZmJMXzR6YlROV0M2bnhueXpqdll4a3VhNEttOENoWlpJ?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "0087bdfc0eb4da17"
+      ],
+      "local_image": ""
+    },
     {
       "id": "92716fd00a602104",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNY1c5VVRTaXdHRERkODRiMTZFT0lCLWVfRnhTdlRNdFV6Y01DRGhxWm5zVUNxdEI1NlVXOEtsSG9GZktlX2luN2RaR21YTFZSZkN1RzdHdzN4VkVpekplUDYtOXYzNTFmZ016UlVRSGxDUklrcDlxMkVUd1lXQjFSbFVfUDVxV2VHYVROQlVCR0JULWxCY1RN?oc=5",
@@ -196,7 +360,7 @@
       "sentiment_score": 0.7,
       "policy_flag": true,
       "entities_json": "[\"柬埔寨\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-16",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -276,6 +440,65 @@
       "local_image": ""
     },
     {
+      "id": "9702fa357759112e",
+      "url": "https://www.yahoo.com/news/world/articles/gulf-thailand-row-continues-bangkok-042126088.html",
+      "source_id": "bing_trade",
+      "source_name": "Yahoo",
+      "lang": "en",
+      "raw_title": "Gulf of Thailand row continues as Bangkok wants it bilateral, Phnom Penh wants the UN",
+      "raw_summary": "Anutin won 346 votes, 55 more than his coalition's 291 seats; 17 ministers named in the motion also survived. Thailand says it will suspend talks at every level if Cambodia ...",
+      "image_url": "https://www.bing.com/th?id=ONUT.AsrKbmHaUZRZh_e4wzdvkA&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-15T16:00:00+00:00",
+      "fetched_at": "2026-12-16T04:50:39.708872+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "diplomacy",
+      "title": "泰国与柬埔寨在泰国湾争端上的立场分歧",
+      "summary": "泰国要求双边解决，而柬埔寨希望联合国介入。联合国委员会已开始现场考察，预计在9月14日成立后的12个月内提交报告。争议水域估计蕴藏11-12万亿立方英尺天然气。",
+      "importance": 4,
+      "tags_json": "[\"泰国\", \"柬埔寨\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"泰国\", \"柬埔寨\", \"联合国\"]",
+      "first_shown_date": null,
+      "body_text": "Anutin won 346 votes, 55 more than his coalition's 291 seats; 17 ministers named in the motion also survived.\n\nThailand says it will suspend talks at every level if Cambodia sticks to compulsory UNCLOS procedures, and the border crossings stay shut.\n\nThe UN commission began site visits on December 7 and must report within 12 months of its formation on September 14, unless both sides extend it.\n\nThe disputed waters are estimated to hold 11-12 trillion cubic feet of gas.\n\nCambodia will talk directly to Thailand about their disputed sea boundary only if a UN conciliation process carries on alongside, Prime Minister Hun Manet said on December 12.\n\nHe was answering Thai Prime Minister Anutin Charnvirakul, who told his weekly television programme that morning that Phnom Penh had offered to negotiate without the compulsory procedures of the UN Convention on the Law of the Sea (UNCLOS). The two leaders met informally in Hanoi on November 28. Hun Manet also said they had not discussed reopening the border, Cambodianess reported.\n\nHun Manet said Cambodia would continue to take part in compulsory conciliation under UNCLOS and would explore direct maritime talks only in parallel with that process and existing land-boundary agreements, according to Agence Kampuchea Presse .\n\nAlmost a year after the December 2025 fighting, the neighbours are pursuing their quarrel by different means. Anutin draws his strength from home, where a censure vote on December 11 gave him more support than his coalition commands, and he wants the dispute kept between the two capitals. Hun Manet, leading the smaller country, is relying on a compulsory legal process that Thailand is taking part in and cannot simply stop by ending bilateral talks.\n\nAnutin won 346 votes to 148, with five abstentions, and the 17 ministers named alongside him in the opposition motion survived by similar margins, The Nation reported. His coalition held 291 of the 499 seats. Kla Tham, whose 57 MPs sit outside the government, had said they would back it. That could account for most of the difference, though no party breakdown of the vote has been confirmed. The two-seat United Thai Nation party walked out of the coalition the same day over energy prices and governance.\n\nVotes on Prime Minister Anutin Charnvirakul on December 11, 2026, against party strength in the Thai House. Source: The Nation. IntelliNews\n\nAnutin called the extra 50-plus votes better than he had expected and said stable government mattered to investors and to foreign partners in negotiations. He used the same broadcast to set out his terms. Demarcation of the land border under a 2000 memorandum is 60-70% complete and will carry on, he said, but the 2001 maritime memorandum is finished. If Cambodia sticks to compulsory procedures, Thailand is ready to suspend talks at every level, from regional army commanders to the two leaders. The border crossings stay shut. 'They will not reopen, not yet,' he said, according to Khaosod English .\n\nIn the same programme he said the opposition MP who had alleged during the censure debate that Thai soldiers fired on their own positions should not claim to be Thai, and likened such talk to opening the city",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "安纳通获得了346票，比其联盟的291个席位多55票；在动议中提名的17名部长也得以幸存下来。\n\n泰国表示，如果柬埔寨坚持《联合国海洋法公约》（UNCLOS）的强制程序，并且边境过境点保持关闭状态，泰国将暂停所有级别的谈判。\n\n联合国委员会于12月7日开始实地考察，并应在9月14日成立后的12个月内提交报告，除非双方延长考察期限。\n\n争议水域据估计蕴藏有11-12万亿立方英尺的天然气。\n\n洪玛奈在12月12日表示，柬埔寨只会在联合国调停程序继续进行的情况下，才会直接与泰国讨论其争议海域边界的问题。\n\n他回应了泰国总理安纳通·查那维拉库尔，后者在当天早上的电视节目中表示，金边已经提出愿意在不采用《联合国海洋法公约》强制程序的情况下进行谈判。两位领导人于11月28日在河内进行了非正式会面。洪玛奈还表示，他们没有讨论重新开放边境的问题，据柬埔寨媒体报道。\n\n洪玛奈表示，柬埔寨将继续参与根据《联合国海洋法公约》进行的强制性调解，并且只有在这一过程和现有陆地边界协议并行的情况下才会探索直接的海上对话，据柬埔寨国家通讯社报道。\n\n自2025年12月的战斗发生近一年后，邻国采取了不同的方式来解决争端。阿努廷在国内获得了支持，12月11日的谴责投票中，他获得了比其政党联盟更多的支持，他希望将争端留在两国首都之间解决。作为较小的国家领导人，洪玛奈依赖于一个泰国也参与其中的强制性法律程序，泰国无法仅通过终止双边对话就停止这一过程。\n\n阿努廷以346票对148票获胜，有5票弃权，与反对派提案中列出的17名部长级官员也以相似的票数幸存下来，据《民族报》报道。他的政党联盟在499个席位中占了291个席位。来自政府外的57名议员克拉·萨姆表示他们会支持这一提案，这可能解释了大部分差异，尽管尚未确认投票的政党分布。同一天，由于能源价格和治理问题，统一泰国民族党的两个席位退出了政党联盟。\n\n2026年12月11日对阿努廷·查那维拉库拉总理的投票与泰国众议院政党实力。来源：《民族报》。IntelliNews\n\n阿努廷表示，额外获得的50多票比他预期的要好，并称稳定政府对投资者和谈判中的外国伙伴都很重要。他在同一场广播中提出了自己的条件。他说，根据2000年备忘录划定的陆地边界已完成60-70%，将继续进行，但2001年关于海上边界的备忘录已经完成。如果柬埔寨坚持强制程序，泰国准备在所有层面暂停对话，从区域军队指挥官到两国领导人。边境通道仍然关闭。“它们不会重新开放，至少目前不会，”据《Khao Soi英文版》报道。\n\n在同一个节目中，他称在谴责辩论中指控泰国士兵向自己阵地开火的反对派议员不应自称泰国人，并将这种言论比作打开了城市的大门。",
+      "tags": [
+        "泰国",
+        "柬埔寨"
+      ],
+      "entities": [
+        "泰国",
+        "柬埔寨",
+        "联合国"
+      ],
+      "detail_points": [
+        "泰国总理安纳通表示，若柬埔寨坚持联合国海洋法公约（UNCLOS）的强制程序，泰国将暂停所有级别的会谈。",
+        "泰国湾争议水域估计蕴藏11-12万亿立方英尺天然气。",
+        "柬埔寨总理洪森表示，只有在联合国调停程序继续进行的情况下，才会直接与泰国讨论海上边界问题。",
+        "两国采取不同方式解决争议，泰国依赖国内支持，希望争端仅限于两国首都之间，而柬埔寨则依赖联合国强制法律程序。"
+      ],
+      "direct_url": "https://www.yahoo.com/news/world/articles/gulf-thailand-row-continues-bangkok-042126088.html",
+      "related_sources": [
+        {
+          "source_name": "Yahoo",
+          "url": "https://www.yahoo.com/news/world/articles/gulf-thailand-row-continues-bangkok-042126088.html"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "9702fa357759112e"
+      ],
+      "local_image": "images/9702fa357759112e.jpg"
+    },
+    {
       "id": "94cad6be46b2eeca",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQXdNRmpQU0hNUDU4QnlnX2hxb1JfUDIzdjl3UHNXMTVpRm1BOWF4TnZXa2hEUTdmQXotaW5MUmhYNThOaTlJekY1ajRuQUVMakQta3hqY3BPWkdfT1VERFRCLWlKMU5pdFB1WmdZTl9uUFV6VE5jd3hXQjFoci1vdldZMWUxczdQaXRCMnZhcHNYNVNhZmp2WVFn?oc=5",
       "source_id": "gnews_en_trade",
@@ -325,6 +548,165 @@
       "source_count": 1,
       "merged_ids": [
         "94cad6be46b2eeca"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "e16f3d4c76c5eb13",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE44cGpwZkhsUERVZXU2aHZTSDRESmRTUXU2SHVUb2c3a1V2U3VVdTFpRTRZYm5yNy1VTHRRYk45M2RfdUJmb1kzeEVQMzFJUGRDajlnRXVIWmt2dUNFTnc?oc=5",
+      "source_id": "gnews_zh_finance",
+      "source_name": "江南大学新闻网",
+      "lang": "zh",
+      "raw_title": "国家卓越工程师学院召开中国-柬埔寨卓越工程师学院与在柬企业线上交流会",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-16T02:34:39+00:00",
+      "fetched_at": "2026-12-16T04:50:39.708872+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "国家卓越工程师学院召开中国-柬埔寨卓越工程师学院与在柬企业线上交流会",
+      "summary": "国家卓越工程师学院与中国-柬埔寨卓越工程师学院召开线上交流会，讨论在柬企业合作。",
+      "importance": 3,
+      "tags_json": "[\"柬埔寨\"]",
+      "shock_level": "low",
+      "sentiment": "positive",
+      "sentiment_score": 0.4,
+      "policy_flag": true,
+      "entities_json": "[\"柬埔寨\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "柬埔寨"
+      ],
+      "entities": [
+        "柬埔寨"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE44cGpwZkhsUERVZXU2aHZTSDRESmRTUXU2SHVUb2c3a1V2U3VVdTFpRTRZYm5yNy1VTHRRYk45M2RfdUJmb1kzeEVQMzFJUGRDajlnRXVIWmt2dUNFTnc?oc=5",
+      "related_sources": [
+        {
+          "source_name": "江南大学新闻网",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE44cGpwZkhsUERVZXU2aHZTSDRESmRTUXU2SHVUb2c3a1V2U3VVdTFpRTRZYm5yNy1VTHRRYk45M2RfdUJmb1kzeEVQMzFJUGRDajlnRXVIWmt2dUNFTnc?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "e16f3d4c76c5eb13"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "7f1a54efa49e96d5",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMm5VcVcyNGUwbjZkclN0aHREZ1FGMmpRZm14emJIb0E2d3FuWFBISWZiQXpLYjk4WXJRb2dxTFBQNVQwZWhKNktHaU9vREY5TFpfcW1MbXVQWmxvcVZVQ3JoTVFvdUw1MkdveWp3QmhxMXhOallDQThweko3WllzSFZXSVE1M1JXQUJwaER1ZGZFamdWUGJ6TUYyTWdmc1YwREZmQzAzVE1fTlZ5b3JYNXJKYjRGS09nS3Z2c2F6UkxXOGRsaUhaemJ4S19oc1c0bjJGZW5tTQ?oc=5",
+      "source_id": "gnews_en_policy",
+      "source_name": "Khmer Times",
+      "lang": "en",
+      "raw_title": "MISTI, Phnom Penh Capital Administration host outreach campaign to help MSMEs access business support",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-16T01:55:45+00:00",
+      "fetched_at": "2026-12-16T04:50:39.708872+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "MISTI和金边首都行政局举办活动帮助小微企业获得商业支持",
+      "summary": "MISTI和金边首都行政局联合举办活动，旨在帮助小微企业获得商业支持。",
+      "importance": 3,
+      "tags_json": "[\"MISTI\", \"金边首都行政局\"]",
+      "shock_level": "low",
+      "sentiment": "positive",
+      "sentiment_score": 0.7,
+      "policy_flag": true,
+      "entities_json": "[\"MISTI\", \"金边首都行政局\", \"小微企业\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "MISTI",
+        "金边首都行政局"
+      ],
+      "entities": [
+        "MISTI",
+        "金边首都行政局",
+        "小微企业"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMm5VcVcyNGUwbjZkclN0aHREZ1FGMmpRZm14emJIb0E2d3FuWFBISWZiQXpLYjk4WXJRb2dxTFBQNVQwZWhKNktHaU9vREY5TFpfcW1MbXVQWmxvcVZVQ3JoTVFvdUw1MkdveWp3QmhxMXhOallDQThweko3WllzSFZXSVE1M1JXQUJwaER1ZGZFamdWUGJ6TUYyTWdmc1YwREZmQzAzVE1fTlZ5b3JYNXJKYjRGS09nS3Z2c2F6UkxXOGRsaUhaemJ4S19oc1c0bjJGZW5tTQ?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Khmer Times",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMm5VcVcyNGUwbjZkclN0aHREZ1FGMmpRZm14emJIb0E2d3FuWFBISWZiQXpLYjk4WXJRb2dxTFBQNVQwZWhKNktHaU9vREY5TFpfcW1MbXVQWmxvcVZVQ3JoTVFvdUw1MkdveWp3QmhxMXhOallDQThweko3WllzSFZXSVE1M1JXQUJwaER1ZGZFamdWUGJ6TUYyTWdmc1YwREZmQzAzVE1fTlZ5b3JYNXJKYjRGS09nS3Z2c2F6UkxXOGRsaUhaemJ4S19oc1c0bjJGZW5tTQ?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "7f1a54efa49e96d5"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "97c801db881d27a2",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc3BHOVZrS2RfWGpJZ2E5NzZrMDIwQ2hnQUZBVTI0aDVGUVhyVlNRbXNGVHo5WWZVTVc1VHIwTnQ2UTI2dHk3bTZXcm9sOVdvWFhhWFp3RmVxQVd6UzNWdElIcVlYQVc4NGYtTm16N05xeFJ0VEE3SXRjdmNNMzVETmtWV1VLTl9ObjJuQWNyblYzRXpja2pPbFZqbDhmZVZyT0lZVTN4dkFRYUU?oc=5",
+      "source_id": "gnews_en_policy",
+      "source_name": "Construction & Property News",
+      "lang": "en",
+      "raw_title": "ARDB Disburses Roughly $215 Million to Support Cambodia’s Rice Value Chain",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-16T01:22:54+00:00",
+      "fetched_at": "2026-12-16T04:50:39.708872+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "ARDB拨款约2.15亿美元支持柬埔寨大米价值链",
+      "summary": "ARDB拨款约2.15亿美元支持柬埔寨大米价值链。",
+      "importance": 3,
+      "tags_json": "[\"ARDB\", \"柬埔寨\"]",
+      "shock_level": "low",
+      "sentiment": "positive",
+      "sentiment_score": 0.6,
+      "policy_flag": true,
+      "entities_json": "[\"ARDB\", \"柬埔寨\", \"大米价值链\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "ARDB",
+        "柬埔寨"
+      ],
+      "entities": [
+        "ARDB",
+        "柬埔寨",
+        "大米价值链"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc3BHOVZrS2RfWGpJZ2E5NzZrMDIwQ2hnQUZBVTI0aDVGUVhyVlNRbXNGVHo5WWZVTVc1VHIwTnQ2UTI2dHk3bTZXcm9sOVdvWFhhWFp3RmVxQVd6UzNWdElIcVlYQVc4NGYtTm16N05xeFJ0VEE3SXRjdmNNMzVETmtWV1VLTl9ObjJuQWNyblYzRXpja2pPbFZqbDhmZVZyT0lZVTN4dkFRYUU?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Construction & Property News",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc3BHOVZrS2RfWGpJZ2E5NzZrMDIwQ2hnQUZBVTI0aDVGUVhyVlNRbXNGVHo5WWZVTVc1VHIwTnQ2UTI2dHk3bTZXcm9sOVdvWFhhWFp3RmVxQVd6UzNWdElIcVlYQVc4NGYtTm16N05xeFJ0VEE3SXRjdmNNMzVETmtWV1VLTl9ObjJuQWNyblYzRXpja2pPbFZqbDhmZVZyT0lZVTN4dkFRYUU?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "97c801db881d27a2"
       ],
       "local_image": ""
     }
