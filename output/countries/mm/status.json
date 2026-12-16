@@ -3,8 +3,8 @@
   "country_zh": "缅甸",
   "level": "degraded",
   "level_label": "⚠️ 部分异常",
-  "message": "2 个信源抓取失败（Myanmar Now、缅甸外交防务与社会生态动态）",
-  "checked_at": "2026-12-16T23:28:44+08:00",
+  "message": "6 个信源抓取失败（Myanmar Now、中文缅甸政经快讯、国际外媒缅甸政经、缅甸外交防务与社会生态动态等）；今日暂无符合条件的新增事件",
+  "checked_at": "2026-12-17T03:53:18+08:00",
   "sources_total": 15,
   "sources_failed": [
     {
@@ -12,13 +12,29 @@
       "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
+      "name": "中文缅甸政经快讯",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+    },
+    {
+      "name": "国际外媒缅甸政经",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+    },
+    {
       "name": "缅甸外交防务与社会生态动态",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+    },
+    {
+      "name": "缅甸央行与制裁线索",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+    },
+    {
+      "name": "缅甸稀土、能源与边贸",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     }
   ],
   "sources_empty": [],
-  "curated_count": 24,
+  "curated_count": 0,
   "ai_enabled": true,
-  "ai_processed_this_run": 15,
+  "ai_processed_this_run": 8,
   "fx_ok": true
 }

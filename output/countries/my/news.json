@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T23:16:39.167037+08:00",
+  "generated_at": "2026-12-17T03:48:46.843031+08:00",
   "country": {
     "code": "my",
     "flag": "🇲🇾",
@@ -51,7 +51,7 @@
       "id": "gnews_zh_finance",
       "name": "中文大马政经快讯",
       "lang": "zh",
-      "count": 8,
+      "count": 9,
       "error": null
     },
     {
@@ -86,7 +86,7 @@
       "id": "gnews_en_politics",
       "name": "大马政局与反贪观察",
       "lang": "en",
-      "count": 13,
+      "count": 15,
       "error": null
     },
     {
@@ -100,7 +100,7 @@
       "id": "gnews_en_credit",
       "name": "大马银行与企业信用",
       "lang": "en",
-      "count": 15,
+      "count": 11,
       "error": null
     },
     {
@@ -114,14 +114,14 @@
       "id": "bing_macro",
       "name": "宏观与林吉特市场（Bing）",
       "lang": "en",
-      "count": 9,
+      "count": 8,
       "error": null
     },
     {
       "id": "bing_politics",
       "name": "政局、反贪与GLC（Bing）",
       "lang": "en",
-      "count": 7,
+      "count": 9,
       "error": null
     },
     {
@@ -135,1349 +135,149 @@
       "id": "bernama_en",
       "name": "马新社 Bernama（英文）",
       "lang": "en",
-      "count": 10,
-      "error": null
+      "count": 0,
+      "error": "URLError: <urlopen error timed out>"
     },
     {
       "id": "gnews_en_country_7dim",
       "name": "马来西亚外交防务与社会生态动态",
       "lang": "en",
-      "count": 8,
+      "count": 9,
       "error": null
     }
   ],
   "fx": {
-    "snap_date": "2026-12-16",
+    "snap_date": "2026-12-17",
     "as_of": "2026-12-16 00:02 UTC",
     "source": "OpenER",
     "currency": "MYR",
     "items": [
       {
-        "snap_date": "2026-12-16",
+        "snap_date": "2026-12-17",
         "source": "OpenER",
         "as_of": "2026-12-16 00:02 UTC",
         "code": "USD",
         "buy": 4.179743,
         "transfer": 4.179743,
         "sell": 4.179743,
-        "chg_pct": 0.14557941493655802
+        "chg_pct": 0.0
       },
       {
-        "snap_date": "2026-12-16",
+        "snap_date": "2026-12-17",
         "source": "OpenER",
         "as_of": "2026-12-16 00:02 UTC",
         "code": "CNY",
         "buy": 0.623163,
         "transfer": 0.623163,
         "sell": 0.623163,
-        "chg_pct": 0.062462466320041085
+        "chg_pct": 0.0
       },
       {
-        "snap_date": "2026-12-16",
+        "snap_date": "2026-12-17",
         "source": "OpenER",
         "as_of": "2026-12-16 00:02 UTC",
         "code": "EUR",
         "buy": 4.495614,
         "transfer": 4.495614,
         "sell": 4.495614,
-        "chg_pct": 0.16282312302236282
+        "chg_pct": 0.0
       },
       {
-        "snap_date": "2026-12-16",
+        "snap_date": "2026-12-17",
         "source": "OpenER",
         "as_of": "2026-12-16 00:02 UTC",
         "code": "JPY",
         "buy": 0.025821,
         "transfer": 0.025821,
         "sell": 0.025821,
-        "chg_pct": 0.0736377025036883
+        "chg_pct": 0.0
       }
     ]
   },
-  "curated_count": 24,
+  "curated_count": 3,
   "high_shocks": 0,
-  "archive_count": 1743,
+  "archive_count": 1757,
   "pdf": "briefing_latest.pdf",
   "articles": [
     {
-      "id": "d1eb38177e47d422",
-      "url": "http://www.bernama.com/en/news.php?id=2648966",
-      "source_id": "bernama_en",
-      "source_name": "马新社 Bernama（英文）",
-      "lang": "en",
-      "raw_title": "Business : Data Centres Required To Meet PUE, 30 Pct Renewable Energy Targets - MITI",
-      "raw_summary": "KUALA LUMPUR, Dec 16 (Bernama) -- Data centres must achieve a Power Usage Effectiveness (PUE) ratio between 1.4 and 1.7, use at least 30 per cent renewable energy, and are encouraged to develop their own power generation plants to supply electricity to their facilities.",
-      "image_url": "",
-      "published_at": "2026-12-16T15:09:24.752856+00:00",
-      "fetched_at": "2026-12-16T15:09:25.059940+00:00",
-      "category_hint": "politics",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "马来西亚要求数据中心达到PUE和可再生能源目标",
-      "summary": "马来西亚投资、贸易及工业部要求数据中心实现1.4至1.7的PUE比率，并使用至少30%的可再生能源，鼓励开发自发电设施以减轻对国家资源的压力。",
-      "importance": 4,
-      "tags_json": "[\"MITI\", \"PUE\"]",
-      "shock_level": "medium",
-      "sentiment": "neutral",
-      "sentiment_score": 0.3,
-      "policy_flag": true,
-      "entities_json": "[\"MITI\", \"PUE\", \"可再生能源\"]",
-      "first_shown_date": null,
-      "body_text": "KUALA LUMPUR, Dec 16 (Bernama) -- Data centres must achieve a Power Usage Effectiveness (PUE) ratio between 1.4 and 1.7, use at least 30 per cent renewable energy, and are encouraged to develop their own power generation plants to supply electricity to their facilities.\n\nThe Ministry of Investment, Trade and Industry (MITI) said these requirements are aimed at ensuring the industry’s growth does not place an excessive burden on the country’s resources.\n\nTo manage pressure on water supply, the ministry said the National Water Services Commission’s (SPAN) Water Supply Guidelines for Data Centre Development also prioritised the use of reclaimed water, required storage tanks with a minimum capacity of two days’ supply, and set a maximum Water Usage Effectiveness (WUE) level of 2.2 cubic metres per megawatt-hour (m³/MWh).\n\nOn incentives, MITI said two schemes were available to data centre companies, namely the Digital Ecosystem Acceleration Scheme and Malaysia Digital.\n\n“The government only considers incentives for projects that genuinely meet the criteria, including the development of a skilled local workforce, compliance with energy efficiency and green technology standards, and the involvement of local vendors,” the ministry said in a written reply to the Dewan Negara.\n\nMITI was responding to Senator Hussin Ismail regarding the government’s evaluation of the economic benefits derived from data centre investments.\n\nHe particularly asked about the creation of high-skilled jobs, technology transfer, and the involvement of local businesses, while also considering the use of energy and water resources as well as the incentives provided to investors.\n\nThe ministry said cost-benefit analyses were carried out thoroughly to ensure that only high-quality investments were approved and granted incentives.\n\nThrough regular monitoring by implementing agencies such as the Malaysian Investment Development Authority (MIDA) and the Malaysia Digital Economy Corporation (MDEC), all incentive recipients are required to submit annual compliance reports to ensure that their investment commitments, creation of high-skilled jobs and contributions to the local economy are fully met throughout the incentive period.",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "吉隆坡，12月16日（Bernama）——数据中心必须实现1.4至1.7的电力使用效率（PUE）比率，至少使用30%的可再生能源，并鼓励开发自己的发电设施以向其设施供电。\n\n投资、贸易及工业部（MITI）表示，这些要求旨在确保该行业的增长不会对国家资源造成过度负担。\n\n为管理对供水的压力，该部表示，国家水务委员会（SPAN）的数据中心发展供水指南优先考虑使用再生水，要求储水罐的最小容量为两天的供应量，并设定了每兆瓦时2.2立方米的最高水使用效率（WUE）水平。\n\n在激励措施方面，MITI表示，数据公司有两项方案可供选择，即数字生态系统加速计划和马来西亚数字计划。\n\n‘政府仅考虑那些真正符合标准的项目的激励措施，包括开发熟练的本地劳动力、遵守能源效率和绿色技术标准以及使用本地供应商，’该部在对国民议会的书面答复中表示。\n\nMITI 正在回应国民议会议员胡辛·伊萨姆关于政府对数据中心投资带来的经济效益评估的问题。\n\n他特别询问了高技能岗位的创造、技术转移以及本地企业的参与情况，并考虑了能源和水资源的使用以及对投资者提供的激励措施。\n\n该部门表示，进行了全面的成本效益分析，以确保仅批准高质量的投资并提供激励措施。\n\n通过马来西亚投资发展局（MIDA）和马来西亚数字经济机构（MDEC）等执行机构的定期监控，所有获得激励的企业都必须提交年度合规报告，以确保在整个激励期间其投资承诺、高技能岗位的创造以及对当地经济的贡献完全符合要求。",
-      "tags": [
-        "MITI",
-        "PUE"
-      ],
-      "entities": [
-        "MITI",
-        "PUE",
-        "可再生能源"
-      ],
-      "detail_points": [
-        "数据中 心必须达到1.4-1.7的PUE比率，使用至少30%的可再生能源，鼓励开发自备发电设施。",
-        "政府将对符合标准的数据中心提供激励，包括数字生态系统加速计划和马来西亚数字计划。",
-        "水资源管理方面，要求使用回用 水，设置至少两天供应量的储水罐，设定最大WUE水平为2.2立方米/兆瓦时。",
-        "政府将通过成本效益分析确保只有高质量的投资才能获得激励。"
-      ],
-      "direct_url": "http://www.bernama.com/en/news.php?id=2648966",
-      "related_sources": [
-        {
-          "source_name": "马新社 Bernama（英文）",
-          "url": "http://www.bernama.com/en/news.php?id=2648966"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "d1eb38177e47d422"
-      ],
-      "local_image": ""
-    },
-    {
-      "id": "833ce4bea4533b64",
-      "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/16/no-reason-for-bn-to-leave-unity-govt-unless-pressured-says-tok-mat",
-      "source_id": "fmt_nation",
-      "source_name": "FMT Nation",
-      "lang": "en",
-      "raw_title": "No need for BN to leave unity govt unless pressured, says Tok Mat",
-      "raw_summary": "Barisan Nasional deputy chairman Mohamad Hasan says the coalition remains committed to the administration it formed with Pakatan Harapan",
-      "image_url": "https://storage.googleapis.com/fmt-media-ecb9/v3/2026/07/4a01b14a-8381-47ba-9050-b2c4a8703c45-mohamad-hasan-tok-mat-manifesto-bn-negeri-sembilan-240726-2.webp",
-      "published_at": "2026-12-16T12:16:00+00:00",
-      "fetched_at": "2026-12-16T15:09:25.059940+00:00",
-      "category_hint": "politics",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "politics",
-      "title": "巫统最高理事会会议未讨论退出联合政府",
-      "summary": "巫统最高理事会会议未讨论退出联合政府，而是聚焦于马六甲州选举后的总结，以帮助准备下一届大选。",
-      "importance": 4,
-      "tags_json": "[\"巫统\", \"联合政府\"]",
-      "shock_level": "medium",
-      "sentiment": "neutral",
-      "sentiment_score": 0.3,
-      "policy_flag": true,
-      "entities_json": "[\"巫统\", \"联合政府\", \"下一届大选\"]",
-      "first_shown_date": null,
-      "body_text": "Mohamad said the Umno supreme council meeting last night did not discuss withdrawing support for the government, but focused on a post-mortem of the Melaka state election to help the party prepare for the next general election, Sinar Harian reported.\n\n“Why should we leave the unity government? We are doing fine in the government and working to build the country’s economy,” he was quoted as saying in Seremban today.\n\n“Unless we are pressured to leave, that would be a different matter. But nobody has asked us to leave. This is a government formed jointly by Umno-BN and Pakatan Harapan, so there is no reason for us to leave.”\n\nSpeculation had emerged that the Umno and BN supreme council meetings last night were convened to determine their positions on continued support for the unity government.\n\nHowever, Umno secretary-general Asyraf Wajdi Dusuki said the meeting was part of the party’s monthly schedule and covered political and economic developments, as well as public welfare.\n\nMohamad, who is also the foreign minister, said the priority was to ensure the country continued to be governed effectively amid global uncertainty and a less favourable investment climate.\n\nHe said all parties in the government had their respective responsibilities and must remain committed to ensuring the smooth running of the administration.\n\n“Cabinet meetings are going well. There are no problems. It is outsiders who are making all sorts of calculations.\n\n“We each have our own roles. As ministers, we must manage our respective ministries well,” he said.\n\nOn Umno’s position in Penang, Mohamad said the party might feel sidelined as it was no longer being offered positions at the village and local council levels.\n\n“I think that is one of the reasons Umno Penang decided to ask its only representative in the state government not to remain in the administration,” he said.\n\nStay current - Follow FMT on WhatsApp, Google news and Telegram",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "莫哈末表示，昨晚巫统最高理事会会议并未讨论退出联合政府的问题，而是集中讨论了马六甲州选举的总结，以帮助该党为下次大选做准备，据《新海峡时报》报道。\n\n“我们为什么要退出联合政府？我们在政府中做得很好，正在努力建设国家经济，”他在今日的瑟雷班发表讲话时被引述说。”\n\n“除非有人要求我们退出，那将是一个不同的问题。但没有人要求我们退出。这是一个由巫统-国盟和希望联盟联合组成的政府，所以没有理由退出。”\n\n有关巫统和国盟最高理事会会议昨晚召开以决定继续支持联合政府的立场的猜测已经出现。”\n\n然而，巫统秘书长阿斯拉夫·瓦齐迪·杜斯库表示，会议是该党每月例行议程的一部分，涵盖了政治和经济发展的讨论，以及公共福利。”\n\n作为外交部长的莫哈末表示，优先事项是确保国家在当前全球不确定性加剧和投资环境不利的情况下，仍能有效治理。\n\n他说，政府中的所有政党都有各自的职责，必须致力于确保政府运作顺畅。\n\n“内阁会议进展顺利，没有问题。是外界在进行各种各样的计算。”\n\n“我们各自都有自己的角色。作为部长，我们必须管理好各自的部门。””，他说。\n\n关于巫统在槟城的地位，莫哈末表示，该党可能感到被边缘化，因为不再被提供村和地方理事会的职位。\n\n“我认为这是巫统槟城决定让其在州政府中的唯一代表不留在政府中的一个原因。””，他说。\n\n请保持关注 - 请在WhatsApp、Google新闻和Telegram上关注《前锋报》",
-      "tags": [
-        "巫统",
-        "联合政府"
-      ],
-      "entities": [
-        "巫统",
-        "联合政府",
-        "下一届大选"
-      ],
-      "detail_points": [
-        "巫统最高理事会会议未讨论退出联合政府，而是聚焦于选举后分析以准备下次大选。",
-        "除非受到压力，否则巫统没有理由退出联合政府。",
-        "政府认为内阁会议进展顺利，不存在问题，强调各政党应履行职责确保政府运作顺畅。",
-        "在彭亨州，巫统可能因不再获得村和地方理事会职位而感到边缘化。"
-      ],
-      "direct_url": "https://www.freemalaysiatoday.com/category/nation/2026/12/16/no-reason-for-bn-to-leave-unity-govt-unless-pressured-says-tok-mat",
-      "related_sources": [
-        {
-          "source_name": "FMT Nation",
-          "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/16/no-reason-for-bn-to-leave-unity-govt-unless-pressured-says-tok-mat"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "833ce4bea4533b64",
-        "0772029eae2852bc"
-      ],
-      "local_image": "images/833ce4bea4533b64.webp"
-    },
-    {
-      "id": "cf1aba583768f6f2",
-      "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/16/negeri-sembilan-dku-wants-6-plaintiffs-cited-for-contempt-over-court-papers",
-      "source_id": "fmt_nation",
-      "source_name": "FMT Nation",
-      "lang": "en",
-      "raw_title": "Negeri Sembilan DKU wants 6 plaintiffs cited for contempt over court papers",
-      "raw_summary": "The Dewan Keadilan dan Undang claims that the six deliberately avoided being served with court papers for separate committal proceedings.",
-      "image_url": "https://media.freemalaysiatoday.com/wp-content/uploads/2024/08/03886af1-seremban-high-court-kompleks-mahkamah-seremban-fb-220824-1.webp",
-      "published_at": "2026-12-16T11:51:31+00:00",
-      "fetched_at": "2026-12-16T11:52:47.131937+00:00",
-      "category_hint": "politics",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "politics",
-      "title": "雪兰莪大臣欲对5名原告提起藐视法庭控诉",
-      "summary": "雪兰莪大臣欲对5名原告提起藐视法庭控诉，其中4人出席法庭，另1人缺席。",
-      "importance": 4,
-      "tags_json": "[\"雪兰莪大臣\", \"5名原告\"]",
-      "shock_level": "medium",
-      "sentiment": "neutral",
-      "sentiment_score": 0.3,
-      "policy_flag": true,
-      "entities_json": "[\"雪兰莪大臣\", \"5名原告\", \"雪兰莪\"]",
-      "first_shown_date": "2026-12-16",
-      "body_text": "The five plaintiffs present in the High Court in Seremban today were Johol undang Muhammed Abdullah, former Sungai Ujong undang Mubarak Thahak @ Dohak, former Jelebu undang Maarof Mat Rashad, former Rembau undang Abdul Rahim Yasin, and former Sungai Ujong Shahbandar Badarudin Abdul Khalid, Bernama reported.\n\nAnother plaintiff, Tunku Besar of Tampin Tunku Syed Razman Tunku Syed Idrus Al-Qadri, was absent.\n\nLawyer Shafrin Halim, representing the DKU and Raja Norazli, told the court the plaintiffs knew about the committal proceedings and had continued taking legal action through their lawyers.\n\nHe said they had filed an appeal, applied to stay the proceedings at the Court of Appeal, and sought a judicial review, despite their lawyers informing the defendants that they had no instructions to accept service of the committal papers.\n\n“These steps demonstrate that the plaintiffs were fully aware and actively engaged and able to instruct their solicitors, and on top of that, they have filed court processes when it suited them, which is not consistent with their alleged unavailability, no instruction to accept service,” he said.\n\nShafrin said the plaintiffs had deliberately avoided being served to delay the committal proceedings, which were initially scheduled for July 28.\n\nHe said attempts to serve the papers at their homes on July 14, 17 and 22 failed because the plaintiffs were either absent, unwell, or unwilling to meet those delivering the documents.\n\nHowever, lawyer Asmawi Ismail, representing Mubarak, Abdul Rahim and Badarudin, argued that the service of court documents on an undang must respect the institution’s customs and protocols.\n\nHe said those serving the documents should first request an audience through the undang’s secretary or the relevant Balai Undang Luak, and coordinate with the DKU secretary or the state secretary’s office.\n\nThe dispute began on May 5, when Mubarak and five others filed a suit seeking copies of the minutes of a special DKU meeting held on April 17.\n\nThe minutes included a decision to remove Mubarak as the undang of Sungei Ujong.\n\nOn June 5, the High Court granted an interim injunction to preserve the status quo, including the composition of the DKU and Raja Norazli’s position as its secretary, pending further court proceedings.\n\nRaja Norazli later alleged that the injunction had been breached after media reports said some of the plaintiffs, particularly Maarof, were involved in the purported appointment of a Yang Dipertuan Besar under Article 11 of the Negeri Sembilan Constitution.\n\nThe DKU and Raja Norazli subsequently obtained leave from the High Court to begin committal proceedings against the six plaintiffs.\n\nThe hearing before Justice Roz Mawar Rozain continues next Tuesday.\n\nStay current - Follow FMT on WhatsApp, Google news and Telegram",
-      "summary_basis": "fulltext",
-      "detail_zh": "[\"5名前乡长和一名太平太子爷因未被送达传票而欲对DKU提起藐视法庭控诉\", \"律师称原告故意避免送达以拖延程序\", \"案件始于5月5日，原告要求获取4月17日特别DKU会议的会议记录\", \"原告之一的律师认为送达文件需遵循机构习俗和程序\"]",
-      "resolved_url": "",
-      "body_zh": "雪兰莪大臣的五名原告今天出现在塞伦班高等法院，他们是 Johol 乌达姆·穆罕默德·阿卜杜勒·拉赫曼、前顺吉乌jong 乌达姆·穆巴arak·达哈克 @ 奥哈克、前杰鲁布 乌达姆·马鲁夫·马·拉沙德、前雷巴乌 乌达姆·阿卜杜勒·拉赫曼·亚辛以及前顺吉乌jong 希班达尔·阿卜杜勒·卡里德，Bernama 报道称。\n\n另一名原告，坦平的敦·伯萨尔·敦·赛义德·拉兹曼·敦·赛义德·伊德鲁斯·阿勒·卡德里，缺席。\n\nDKU 和拉贾·诺拉兹利的律师沙弗林·哈立姆告诉法庭，原告们知道有关藐视法庭的程序，并且继续通过律师进行法律行动。\n\n他说，尽管被告的律师告知他们没有接受藐视法庭文件的指示，他们还是提起了上诉，申请在上诉法院暂停程序，并寻求司法审查。\n\n“这些步骤表明原告们完全知情并积极参与，而且在合适的时候提交了法庭程序，这与他们声称的不可用和没有接受服务的指示不一致，”他说。\n\n沙弗林表示，原告们故意避免被送达文件，以拖延原定于7月28日举行的藐视法庭程序。\n\n7月14日、17日和22日，试图在原告的住所送达文件的努力失败了，因为原告要么不在家，要么身体不适，要么不愿意与送达文件的人会面。\n\n然而，代表穆巴克、阿卜杜勒·拉赫姆和巴达鲁丁的律师阿斯瓦伊·伊萨姆表示，向undang送达法庭文件必须尊重该机构的习俗和程序。\n\n他指出，送达文件的人应该首先通过undang的秘书或相关Balai Undang Luak请求会面，并与DKU秘书或州秘书办公室协调。\n\n这场争端始于5月5日，当时穆巴克和其他五人提起诉讼，要求获得4月17日特别DKU会议的会议记录副本。\n\n会议记录中包括一项决定，即解除穆巴克作为士姑来undang的职务。\n\n6月5日，高等法院授予临时禁令，以维持现状，包括DKU的组成和拉惹诺拉兹利作为其秘书的职位，直到进一步的法庭程序。",
-      "tags": [
-        "雪兰莪大臣",
-        "5名原告"
-      ],
-      "entities": [
-        "雪兰莪大臣",
-        "5名原告",
-        "雪兰莪"
-      ],
-      "detail_points": [
-        "5名前乡长和一名太平太子爷因未被送达传票而欲对DKU提起藐视法庭控诉",
-        "律师称原告故意避免送达以拖延程序",
-        "案件始于5月5日，原告要求获取4月17日特别DKU会议的会议记录",
-        "原告之一的律师认为送达文件需遵循机构习俗和程序"
-      ],
-      "direct_url": "https://www.freemalaysiatoday.com/category/nation/2026/12/16/negeri-sembilan-dku-wants-6-plaintiffs-cited-for-contempt-over-court-papers",
-      "related_sources": [
-        {
-          "source_name": "FMT Nation",
-          "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/16/negeri-sembilan-dku-wants-6-plaintiffs-cited-for-contempt-over-court-papers"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "cf1aba583768f6f2"
-      ],
-      "local_image": "images/cf1aba583768f6f2.webp"
-    },
-    {
-      "id": "f818ff87140f6bcc",
-      "url": "https://www.malaymail.com/news/money/2026/12/16/top-glove-targets-20pc-sales-volume-growth-in-fy2027/247453",
-      "source_id": "malaymail_money",
-      "source_name": "Malay Mail 财经",
-      "lang": "en",
-      "raw_title": "Top Glove targets 20pc sales volume growth in FY2027",
-      "raw_summary": "KUALA LUMPUR, Dec 16 — Rubber glove manufacturer Top Glove Corporation Bhd is targeting a 20 per cent increase in sales...",
-      "image_url": "https://www.malaymail.com/malaymail/uploads/images/2026/12/16/380100.webp",
-      "published_at": "2026-12-16T11:18:00+00:00",
-      "fetched_at": "2026-12-16T11:52:47.131937+00:00",
-      "category_hint": "economy",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "Top Glove目标2027财年手套销量增长20%",
-      "summary": "Top Glove计划在2027财年将手套销量提升至约580亿件，受全球需求增长和产能提升支持。",
-      "importance": 4,
-      "tags_json": "[\"Top Glove\", \"KUALA LUMPUR\"]",
-      "shock_level": "medium",
-      "sentiment": "positive",
-      "sentiment_score": 0.6,
-      "policy_flag": false,
-      "entities_json": "[\"Top Glove\", \"KUALA LUMPUR\", \"橡胶手套\"]",
-      "first_shown_date": "2026-12-16",
-      "body_text": "KUALA LUMPUR, Dec 16 — Rubber glove manufacturer Top Glove Corporation Bhd is targeting a 20 per cent increase in sales volume to about 58 billion pieces of rubber gloves in financial year 2027 (FY2027), supported by rising global demand and higher production capacity.\n\nIts joint managing director Lim Jin Feng said the company also expects quarterly sales volume to grow steadily by between five and 10 per cent as it gradually ramps up production capacity.\n\nHe said the gradual expansion would allow the company to accommodate the necessary production line modifications and additional manpower requirements while maintaining operational efficiency.\n\n“In terms of the average selling price (ASP) decrease, the market is healthier now.\n\n“So, any cost we can pass through or if the cost is reducing, we will also pass through the reduced cost. In a way, that is the better way to manage the margin,” he said during an online briefing on the group’s first quarter (1Q) FY2027 results today.\n\nTop Glove’s net profit surged to RM106.43 million in 1Q of its financial year ending Aug 31, 2027 (FY2027), nearly tripling from RM38.58 million a year earlier.\n\nRevenue jumped to RM1.23 billion in 1Q FY2027 from RM883.57 million previously, amid an improving global demand-supply balance.\n\nOn global expansion plans, Top Glove joint managing director Ng Yong Lin said the company plans to expand its natural rubber glove production capacity in Thailand to more than three billion pieces annually by installing 14 double-former production lines.\n\nHe said the first production line in Thailand is targeted to begin operations in April 2027, with capacity to be built up progressively.\n\nIn Vietnam, the company plans to convert existing polyvinyl chloride glove production lines to manufacture natural rubber gloves, starting with two double-former lines, with operations expected to begin by late February or early March 2027.\n\nHe said Thailand and Vietnam offer advantages over Malaysia in labour availability, while minimum wages in both countries are also significantly lower.\n\n“There are other benefits such as heat energy, as they are using biomass for coal.\n\n“Coal in Vietnam, biomass in Thailand, which is easily 30 per cent to 40 per cent cheaper than using natural gas in Malaysia; even other utilities like electricity or water are also slightly cheaper in Thailand and Vietnam,” he said.\n\nMeanwhile, Ng said the nine per cent increase in natural gas tariffs, expected to take effect in January 2027, would raise the group’s cost of production by about one per cent.\n\nTherefore, he said the company would mitigate the impact by continuing to improve energy efficiency through automation and artificial intelligence, while increasing production output to reduce gas consumption per glove produced.\n\n“Over the past five years, we have improved our natural gas and energy usage efficiency by more than 30 per cent.\n\n“We will continue with these efforts and may also consider adjusting the ASP of selected products,” he said. — Bernama",
-      "summary_basis": "fulltext",
-      "detail_zh": "[\"Top Glove目标2027财年手套销量增长20%\", \"公司预计季度销量增长5-10%，支持产能扩张\", \"净利同比增长相关，达相关亿林吉特\", \"计划在泰国增加30亿只手套产能，越南将转换生产线生产天然橡胶手套\"]",
-      "resolved_url": "",
-      "body_zh": "吉隆坡，12月16日 — 橡胶手套制造商Top Glove Corporation Bhd计划在2027财年（FY2027）将手套销量提高20%，达到约580亿只，这得益于全球需求的增长和更高的生产能力。\n\n联合总经理林进丰表示，公司预计季度销量将稳步增长，增幅在5%至10%之间，随着生产能力逐步提升。\n\n他表示，逐步扩大生产能力将使公司能够适应必要的生产线调整和增加的人力需求，同时保持运营效率。\n\n“关于平均售价（ASP）的下降，市场现在更健康了。”\n\n“因此，我们可以将任何可以转嫁的成本或成本降低的部分转嫁给消费者。这样，从某种意义上说，这是管理利润率的更好方式。”他在今天举行的集团2027财年第一季度（1Q）业绩在线简报会上表示。\n\nTop Glove在截至2027年8月31日的2027财年第一季度（1Q FY2027）的净利润飙升至1.0643亿林吉特，几乎是去年同期3858万林吉特的三倍。\n\n2027财年第一季度，Top Glove的收入从之前的8.8357亿林吉特跃升至12.3亿林吉特，这得益于全球供需平衡的改善。\n\n关于全球扩张计划，Top Glove联合董事Ng Yong Lin表示，公司计划在泰国安装14条双模成型生产线，以扩大天然橡胶手套的年生产能力至超过30亿只。\n\n他表示，泰国的第一条生产线预计将于2027年4月开始运营，并将逐步提升产能。\n\n在越南，公司计划将现有的聚氯乙烯手套生产线转换为生产天然橡胶手套，首先将安装两条双模成型生产线，预计运营将于2027年2月底或3月初开始。\n\n他表示，与马来西亚相比，泰国和越南在劳动力供应方面具有优势，两国的最低工资也显著较低。\n\n他还提到，其他优势包括热能利用，因为它们使用生物质作为煤炭。",
-      "tags": [
-        "Top Glove",
-        "KUALA LUMPUR"
-      ],
-      "entities": [
-        "Top Glove",
-        "KUALA LUMPUR",
-        "橡胶手套"
-      ],
-      "detail_points": [
-        "Top Glove目标2027财年手套销量增长20%",
-        "公司预计季度销量增长5-10%，支持产能扩张",
-        "净利同比增长相关，达相关亿林吉特",
-        "计划在泰国增加30亿只手套产能，越南将转换生产线生产天然橡胶手套"
-      ],
-      "direct_url": "https://www.malaymail.com/news/money/2026/12/16/top-glove-targets-20pc-sales-volume-growth-in-fy2027/247453",
-      "related_sources": [
-        {
-          "source_name": "Malay Mail 财经",
-          "url": "https://www.malaymail.com/news/money/2026/12/16/top-glove-targets-20pc-sales-volume-growth-in-fy2027/247453"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "f818ff87140f6bcc"
-      ],
-      "local_image": "images/f818ff87140f6bcc.webp"
-    },
-    {
-      "id": "0de0c9a0e67198f0",
-      "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/16/anwar-says-agong-wants-him-cabinet-to-continue-leading-govt",
-      "source_id": "fmt_nation",
-      "source_name": "FMT Nation",
-      "lang": "en",
-      "raw_title": "Anwar says Agong wants him, Cabinet to continue leading govt",
-      "raw_summary": "Prime Minister Anwar Ibrahim says Sultan Ibrahim advised him and the Cabinet to continue shouldering their responsibilities.",
-      "image_url": "https://media.freemalaysiatoday.com/v3/2026/12/1d3a5461-c803-44e7-8b79-ce8869e757b8-Anwar-Ibrahim-Sultan-Ibrahim-fb-161226-1.jpg",
-      "published_at": "2026-12-16T10:29:00+00:00",
-      "fetched_at": "2026-12-16T11:52:47.131937+00:00",
-      "category_hint": "politics",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "politics",
-      "title": "安瓦尔会晤苏丹：继续领导政府",
-      "summary": "安瓦尔在Facebook上表示，他与苏丹会面并被建议继续肩负责任以维护国家稳定、推动经济增长和加强国防安全。",
-      "importance": 4,
-      "tags_json": "[\"Anwar Ibrahim\", \"Sultan Ibrahim\"]",
-      "shock_level": "medium",
-      "sentiment": "positive",
-      "sentiment_score": 0.7,
-      "policy_flag": true,
-      "entities_json": "[\"Anwar Ibrahim\", \"Sultan Ibrahim\", \"Istana Pasir Pelangi\"]",
-      "first_shown_date": "2026-12-16",
-      "body_text": "In a Facebook post, Anwar said he was granted an audience by Sultan Ibrahim at Istana Pasir Pelangi in Johor Bahru today to brief the king on current developments involving matters of national interest.\n\n“His Majesty advised me and my team to continue shouldering our responsibility to safeguard national stability, drive economic growth, and strengthen the country’s defence and security.\n\n“God willing, I will continue to uphold and carry out His Majesty’s advice and instructions for the wellbeing of the people and the interests of the country,” he said.\n\nEarlier today, Sabah Umno treasurer Salleh Said Keruak said there was speculation that certain political parties were seeking to change the government or force an early election.\n\nThe former Sabah chief minister said the government should be allowed to serve its full term, warning against a return to the political instability between 2018 and 2022 when Malaysia had three changes of government.\n\nThe next general election (GE16) must be held no later than February 2028 unless Anwar calls for Parliament to be dissolved before its term ends in December next year.\n\nSpeculation over the timing of GE16 comes amid questions about Umno’s commitment to the unity government following signs of a possible shift towards closer cooperation with Perikatan Nasional.\n\nBarisan Nasional, which Umno leads, had cooperated with PN in recent state elections, resulting in decisive victories.\n\nThe cooperation saw the two coalitions secure a combined two-thirds majority in Negeri Sembilan and Melaka, while BN won 48 out of 56 seats in Johor after PAS urged its supporters to back BN in constituencies where PN was not contesting.\n\nStay current - Follow FMT on WhatsApp, Google news and Telegram",
-      "summary_basis": "fulltext",
-      "detail_zh": "[\"安瓦尔会晤苏丹，获其建议继续领导政府，确保国家稳定与经济增长；\", \"前沙巴州长警告避免2018-2022年政治不稳，呼吁政府完成任期；\", \"下一届大选（GE16）最迟于2028年2月举行，除非安瓦尔提前解散国会。\"]",
-      "resolved_url": "",
-      "body_zh": "安瓦尔在Facebook上发布了一条帖子，称今天他在柔佛州首府新山的Pasir Pelangi皇宫与苏丹伊布拉欣会面，向国王简报了涉及国家利益的当前发展情况。\n\n国王建议我和我的团队继续承担起保护国家稳定、推动经济增长以及加强国家防御和安全的责任。\n\n‘愿上帝保佑，我将遵循国王的建议和指示，为人民的福祉和国家的利益而努力。’安瓦尔说。\n\n早些时候，沙巴巫统财政司萨勒赫·赛义德·库鲁克表示，有政治党派在猜测是否要改变政府或提前举行选举。\n\n前沙巴州首席部长警告称，政府应完成其任期，不要回到2018年至2022年间的政治不稳定时期，当时马来西亚经历了三次政府更迭。\n\n下一届大选（GE16）最迟应在2028年2月举行，除非安瓦尔在明年12月任期结束前解散国会。\n\n关于第16届大选（GE16）的时间问题引发了猜测，尤其是在巫统（Umno）对联合政府的团结承诺有所动摇的情况下，有迹象显示巫统可能与国民联盟（Perikatan Nasional）进一步合作。”，“巫统领导的国民阵线（Barisan Nasional）在最近的州选举中与国民联盟合作，取得了决定性的胜利。”，“这种合作使两个联盟在纳闽和马六甲两地联合赢得了三分之二以上的多数席位，而在柔佛州，巫统赢得了48个席位中的56个，这是因为伊斯兰党（PAS）敦促其支持者在国民联盟不参选的选区支持巫统。”，“请保持关注 - 请在WhatsApp、Google新闻和Telegram上关注《前锋报》（FMT）",
-      "tags": [
-        "Anwar Ibrahim",
-        "Sultan Ibrahim"
-      ],
-      "entities": [
-        "Anwar Ibrahim",
-        "Sultan Ibrahim",
-        "Istana Pasir Pelangi"
-      ],
-      "detail_points": [
-        "安瓦尔会晤苏丹，获其建议继续领导政府，确保国家稳定与经济增长；",
-        "前沙巴州长警告避免2018-2022年政治不稳，呼吁政府完成任期；",
-        "下一届大选（GE16）最迟于2028年2月举行，除非安瓦尔提前解散国会。"
-      ],
-      "direct_url": "https://www.freemalaysiatoday.com/category/nation/2026/12/16/anwar-says-agong-wants-him-cabinet-to-continue-leading-govt",
-      "related_sources": [
-        {
-          "source_name": "FMT Nation",
-          "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/16/anwar-says-agong-wants-him-cabinet-to-continue-leading-govt"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "0de0c9a0e67198f0"
-      ],
-      "local_image": "images/0de0c9a0e67198f0.jpg"
-    },
-    {
-      "id": "447c7ca38c6760d6",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/16/negeri-sembilan-mb-samsung-sdi-eyes-rm15b-semiconductor-valley-expansion-after-south-korea-mission/247431",
-      "source_id": "malaymail_my",
-      "source_name": "Malay Mail 国内政经",
-      "lang": "en",
-      "raw_title": "Negeri Sembilan MB: Samsung SDI eyes RM15b semiconductor valley expansion after South Korea mission",
-      "raw_summary": "SEREMBAN, Dec 16 — Samsung SDI has proposed a RM15 billion expansion project at the Negeri Sembilan Semiconductor Valley...",
-      "image_url": "https://www.malaymail.com/malaymail/uploads/images/2026/12/16/380058.webp",
-      "published_at": "2026-12-16T09:05:00+00:00",
-      "fetched_at": "2026-12-16T11:52:47.131937+00:00",
-      "category_hint": "politics",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "三星SDI计划在Negeri Sembilan半导体谷投资150亿林吉特",
-      "summary": "三星SDI计划在Negeri Sembilan半导体谷投资150亿林吉特，预计创造2000个高技能工作岗位。",
-      "importance": 4,
-      "tags_json": "[\"三星SDI\", \"Negeri Sembilan半导体谷\"]",
-      "shock_level": "medium",
-      "sentiment": "positive",
-      "sentiment_score": 0.7,
-      "policy_flag": true,
-      "entities_json": "[\"三星SDI\", \"Negeri Sembilan半导体谷\", \"MVV Techvalley\"]",
-      "first_shown_date": "2026-12-16",
-      "body_text": "SEREMBAN, Dec 16 — Samsung SDI has proposed a RM15 billion expansion project at the Negeri Sembilan Semiconductor Valley (NSSV), which is expected to create 2,000 high-skilled job opportunities following the Negeri Sembilan state government’s recent investment promotion mission to South Korea.\n\nMenteri Besar Datuk Ismail Lasim said a prominent home appliance company from South Korea will also invest RM385 million in MVV Techvalley, which is expected to create 300 job opportunities by 2028.\n\n“Both proposals are among the outcomes of discussions held during the mission which took place from Dec 7 to 11 that included working visits to the Samsung SDI facility in Cheonan and the research and development (R&D) centre of a home appliance company in Seoul,” he said in his Facebook post here today.\n\nIsmail said the mission was led by him and included the State Secretary, the State Economic Planning Unit (UPEN), Invest NS, Perbadanan Negeri Sembilan (PNS), Syarikat Air Negeri Sembilan (SAINS) as well as representatives from relevant agencies and industrial sectors.\n\nMeanwhile, he also attended the Negeri Sembilan Investment Seminar – The Next Growth Frontier on Dec 10, which brought together about 30 companies and potential investors from South Korea.\n\nHe noted that the effort to attract high-quality investments is part of the state government’s ongoing commitment to strengthening high-tech industries, fostering technology transfer, and creating more job opportunities for the people. — Bernama",
-      "summary_basis": "fulltext",
-      "detail_zh": "[\"三星SDI计划在NSSV投资150亿林吉特，创造2000个高技能岗位；另一韩国家电公司投资385亿林吉特，创造300个岗位。\", \"投资促进团访问三星SDI和家电研发中心，讨论了技术问题和设施问题的责任归属。\", \"此次访问旨在加强高科技产业，促进技术转移，创造更多就业机会。\", \"投资促进活动是州政府持续承诺的一部分。\"]",
-      "resolved_url": "",
-      "body_zh": "赛尔马班，12月16日 — 三星SDI提议在柔佛州半导体谷（NSSV）投资15亿林吉特，预计该项目将创造2000个高技能就业机会，这得益于柔佛州政府最近对韩国的投资促进访问。\n\n柔佛州首席部长丹斯里依斯迈·拉西姆表示，一家来自韩国的知名家电公司将投资3850万林吉特于MVV Techvalley，预计到2028年将创造300个就业机会。\n\n他在今天的Facebook帖子中表示：“这两个提议是代表团于12月7日至11日访问期间讨论的结果，期间访问了三星SDI在忠南的设施以及首尔一家家电公司的研发（R&D）中心。”\n\n依斯迈表示，此次访问由他领导，包括州秘书、州经济发展单位（UPEN）、投资NS、柔佛州发展机构（PNS）、柔佛州水务公司（SAINS）以及相关部门和产业代表。\n\n同时，他还出席了12月10日举行的柔佛州投资研讨会——下一个增长前沿，该研讨会吸引了约30家来自韩国的公司和潜在投资者。\n\n他指出，吸引高质量投资的努力是州政府持续致力于加强高科技产业、促进技术转移以及为人民创造更多就业机会的一部分。——Bernama",
-      "tags": [
-        "三星SDI",
-        "Negeri Sembilan半导体谷"
-      ],
-      "entities": [
-        "三星SDI",
-        "Negeri Sembilan半导体谷",
-        "MVV Techvalley"
-      ],
-      "detail_points": [
-        "三星SDI计划在NSSV投资150亿林吉特，创造2000个高技能岗位；另一韩国家电公司投资385亿林吉特，创造300个岗位。",
-        "投资促进团访问三星SDI和家电研发中心，讨论了技术问题和设施问题的责任归属。",
-        "此次访问旨在加强高科技产业，促进技术转移，创造更多就业机会。",
-        "投资促进活动是州政府持续承诺的一部分。"
-      ],
-      "direct_url": "https://www.malaymail.com/news/malaysia/2026/12/16/negeri-sembilan-mb-samsung-sdi-eyes-rm15b-semiconductor-valley-expansion-after-south-korea-mission/247431",
-      "related_sources": [
-        {
-          "source_name": "Malay Mail 国内政经",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/16/negeri-sembilan-mb-samsung-sdi-eyes-rm15b-semiconductor-valley-expansion-after-south-korea-mission/247431"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "447c7ca38c6760d6"
-      ],
-      "local_image": "images/447c7ca38c6760d6.webp"
-    },
-    {
-      "id": "e58f1f0da8ed28b7",
-      "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/16/states-told-to-improve-facilities-around-ecrl-stations",
-      "source_id": "fmt_nation",
-      "source_name": "FMT Nation",
-      "lang": "en",
-      "raw_title": "States told to improve facilities around ECRL stations",
-      "raw_summary": "Government spokesman Fahmi Fadzil says state governments must provide facilities such as feeder transport services connecting ECRL stations to towns.",
-      "image_url": "https://media.freemalaysiatoday.com/v3/2026/08/e356b5ac-8ff3-42d7-9433-a846b0caaa3c-ECRL-STESEN-TERMINAL-BERSEPADU-GOMBAK-MALAYSIA-RAIL-LINK-13082026-Bani-Alif-FMT-.webp",
-      "published_at": "2026-12-16T07:57:00+00:00",
-      "fetched_at": "2026-12-16T11:52:47.131937+00:00",
-      "category_hint": "politics",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "society",
-      "title": "内阁讨论ECRL站周边设施问题",
-      "summary": "内阁讨论了ECRL站周边设施问题，指出技术问题归联邦政府管理，设施问题归州政府管理。",
-      "importance": 4,
-      "tags_json": "[\"内阁\", \"ECRL站\"]",
-      "shock_level": "medium",
-      "sentiment": "neutral",
-      "sentiment_score": 0.3,
-      "policy_flag": true,
-      "entities_json": "[\"内阁\", \"ECRL站\", \"联邦政府\"]",
-      "first_shown_date": "2026-12-16",
-      "body_text": "Fahmi said the Cabinet today discussed public complaints about the lack of feeder transport and water supply disruptions at ECRL stations since the railway began operations last week.\n\nHe said several technical issues identified by ECRL fell under the federal government’s purview through the transport ministry and Malaysia Rail Link (MRL), which manages the ECRL.\n\n“This includes operational problems such as train doors that could not be opened (but) issues related to facilities around ECRL stations fall under the state governments’ purview,” he said at a post-Cabinet press conference today.\n\n“The prime minister said he had repeatedly reminded state governments over the past three years that they were responsible for providing public transport links between ECRL stations and town centres, as well as developing facilities around the stations.”\n\nA post on Threads went viral on Sunday, claiming that many ECRL passengers in Kuala Terengganu were stranded at the station for more than two hours while waiting for public transport to their destinations across the state.\n\nTerengganu executive councillor Wan Sukairi Wan Abdullah has since said the state government was looking into providing public transport, including buses and feeder vans, to connect ECRL stations with towns and popular destinations.\n\nFMT columnist Rosli Khan said earlier this month that the success of the ECRL would depend on more than the trains themselves, as many of the east coast’s most attractive destinations are not immediately adjacent to the railway stations.\n\nHe suggested that convenient feeder bus services, taxis, e-hailing and car rental options be made available at the stations to provide last-mile connectivity.\n\nThe ECRL service between Gombak and Kota Bharu began operations on Dec 12.\n\nStay current - Follow FMT on WhatsApp, Google news and Telegram",
-      "summary_basis": "fulltext",
-      "detail_zh": "[\"内阁讨论了ECRL站周边设施问题，包括缺乏接驳运输和供水中断。\", \"联邦政府负责运营问题，州政府负责提供接驳运输和设施发展。\", \"总理提醒州政府需提供站到镇中心的公共交通和设施。\", \"ECRL服务于12月12日开始运营。\"]",
-      "resolved_url": "",
-      "body_zh": "法米表示，内阁今天讨论了公众对ECRL车站缺乏辅助交通和供水中断的投诉问题，自上周铁路开始运营以来就存在这些问题。\n\n他表示，ECRL识别出的几个技术问题属于联邦政府的管辖范围，通过交通部和马来西亚铁路公司（MRL）进行管理，MRL负责管理ECRL。\n\n“这包括列车门无法开启等运营问题，但与ECRL车站周边设施相关的问题则属于州政府的管辖范围，”他在今天的内阁记者会上说。\n\n“总理表示，过去三年他反复提醒州政府，他们有责任提供从ECRL车站到城镇中心的公共交通连接，并开发车站周边的设施。”\n\n周日，一条推文在Threads上迅速传播，声称许多在哥打丁宜的ECRL乘客在车站等待超过两个小时，等待前往州内目的地的公共交通。\n\n哥打丁宜执行议员万苏凯里·万阿卜杜拉随后表示，州政府正在调查提供公共交通，包括巴士和辅助小巴，以连接ECRL车站与城镇和热门目的地。\n\nFMT专栏作家罗利·汗本月早些时候表示，ECRL的成功不仅仅取决于列车本身，因为东海岸许多最吸引人的目的地并不直接毗邻火车站。\n\n他建议在车站提供便捷的接驳巴士服务、出租车、网约车和汽车租赁选项，以提供最后一公里的连接。\n\n从哥打巴鲁到哥美拔的ECRL服务已于12月12日开始运营。\n\n请保持关注 - 请在WhatsApp、Google新闻和Telegram上关注FMT",
-      "tags": [
-        "内阁",
-        "ECRL站"
-      ],
-      "entities": [
-        "内阁",
-        "ECRL站",
-        "联邦政府"
-      ],
-      "detail_points": [
-        "内阁讨论了ECRL站周边设施问题，包括缺乏接驳运输和供水中断。",
-        "联邦政府负责运营问题，州政府负责提供接驳运输和设施发展。",
-        "总理提醒州政府需提供站到镇中心的公共交通和设施。",
-        "ECRL服务于12月12日开始运营。"
-      ],
-      "direct_url": "https://www.freemalaysiatoday.com/category/nation/2026/12/16/states-told-to-improve-facilities-around-ecrl-stations",
-      "related_sources": [
-        {
-          "source_name": "FMT Nation",
-          "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/16/states-told-to-improve-facilities-around-ecrl-stations"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "e58f1f0da8ed28b7"
-      ],
-      "local_image": "images/e58f1f0da8ed28b7.webp"
-    },
-    {
-      "id": "559f5889809bca7f",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUFdqbXVGc2ZOd3EzMF9UMUdIOUM4bDlRVTNOWndoWi1TS2ZWcmd1eWljZHNhTkFWM2x5X3doaTBRelZVSDh5T2szN3ZXUFZWblZuRDdxWkpTWHkwVmt4NnM1aVJPbl8zQ2pPcVJCblhuekRHUU9tSnZ0b09jMG1DY0RyakdMNFk1akNkeE1SZWNERU9QSWNvTnoxZWdxYV9kTlRtUjVGdU81UDQ?oc=5",
-      "source_id": "gnews_en_policy",
-      "source_name": "Bloomberg",
-      "lang": "en",
-      "raw_title": "Malaysian PM Anwar’s Approval Rating Rises as Election Looms",
-      "raw_summary": "",
-      "image_url": "https://www.bing.com/th?id=ONUT.KBg4id2RtD7fGTjXxiJ6uQ&pid=News&w=800&h=450&c=14",
-      "published_at": "2026-12-16T06:14:00+00:00",
-      "fetched_at": "2026-12-16T11:52:47.131937+00:00",
-      "category_hint": "politics",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "politics",
-      "title": "安瓦尔支持率上升",
-      "summary": "马来西亚总理安瓦尔在大选临近之际支持率上升。",
-      "importance": 4,
-      "tags_json": "[\"Anwar Ibrahim\"]",
-      "shock_level": "medium",
-      "sentiment": "positive",
-      "sentiment_score": 0.5,
-      "policy_flag": true,
-      "entities_json": "[\"Anwar Ibrahim\"]",
-      "first_shown_date": "2026-12-16",
-      "body_text": "Malaysian Prime Minister Anwar Ibrahim’s approval rating rose to 56% in December, as fuel subsidies and a voter-friendly budget helped bolster public sentiment ahead of a likely election year, ...",
-      "summary_basis": "snippet",
-      "detail_zh": "[\"安瓦尔的支持率上升反映了其政府在经济政策上的表现，特别是在燃料补贴方面。\"]",
-      "resolved_url": "https://www.bloomberg.com/news/articles/2026-12-16/malaysia-s-anwar-approval-rating-rises-as-election-looms",
-      "body_zh": "马来西亚总理安瓦尔·易卜拉欣的批准率在12月上升至56%，燃料补贴和一个对选民友好的预算帮助改善了公众情绪，这可能为即将到来的选举年奠定了基础，...",
-      "tags": [
-        "Anwar Ibrahim"
-      ],
-      "entities": [
-        "Anwar Ibrahim"
-      ],
-      "detail_points": [
-        "安瓦尔的支持率上升反映了其政府在经济政策上的表现，特别是在燃料补贴方面。"
-      ],
-      "direct_url": "https://www.bloomberg.com/news/articles/2026-12-16/malaysia-s-anwar-approval-rating-rises-as-election-looms",
-      "related_sources": [
-        {
-          "source_name": "Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUFdqbXVGc2ZOd3EzMF9UMUdIOUM4bDlRVTNOWndoWi1TS2ZWcmd1eWljZHNhTkFWM2x5X3doaTBRelZVSDh5T2szN3ZXUFZWblZuRDdxWkpTWHkwVmt4NnM1aVJPbl8zQ2pPcVJCblhuekRHUU9tSnZ0b09jMG1DY0RyakdMNFk1akNkeE1SZWNERU9QSWNvTnoxZWdxYV9kTlRtUjVGdU81UDQ?oc=5"
-        },
-        {
-          "source_name": "The Edge Malaysia",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5tNUhuZ2p1a0FiVE5uaXhIM0N3TGZ5Qm9kVkxkZ0pEbW1LNFQ1U0otWGtjT2QtY1RBMTl4YVR0RFN5NmNhMkVvQ3NKa1JhT0Q1?oc=5"
-        },
-        {
-          "source_name": "The Vibes",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91Ykh3QkJlZ25EYXJlQ1VZZS05TlZiYU81WEtaRXA3TzdKemtpa2NMNTkyR09nd3VmNXJxZ1RJUGQ5elFFZlpQd2I2d2hDOGJlOF93VF9UU2labGhGMW44d1Y1T2hYLXpzcUE?oc=5"
-        },
-        {
-          "source_name": "BusinessToday Malaysia",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMXczTkFVcXVYeGQ3c3laZ0FfUU5BOF9nOHVZend5VnFXMU5MVUxQY2N5dmNjUUpuck1mLUxXTV9TeG5UcUVtWHpRdXdrZVZUZ2JreHlPSVBNTXJnWGVVd2k4MW5tWU9KYlh3aF9WSWliTUtiRThrNmdGM1RMWmV6SWhqUDVHS082M28wNHZGblZTdjlGUWdNSFNYTkh0eUlndW9RUE1vTjFYY3BaTWd6NU9ZSW5aQlNzMm9hLWFtOTBlRmlKUmV3cmVPWFZXTFNhZ0ZHeDdn?oc=5"
-        },
-        {
-          "source_name": "联合早报",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOT2tNS0d2SmdRSk1FMVhtaF9ndWxISjFoY2pObEMzMlZOYm92MGZhM1B0VUpjQXdLT1o1cGVBUEhxQXFfYmY3dThqX0REWEZ5ZTJnWXlGb1VwNm1ITll3eEcxT3VnLUxESlJJMzNlTC1ZUlZ6clJuYUktd3hJc3Nsbl9vU2JlN0h1NDdUQm1kSkNKWEU?oc=5"
-        }
-      ],
-      "source_count": 5,
-      "merged_ids": [
-        "559f5889809bca7f",
-        "006ad8d260e547a8",
-        "f53dfd27f8d83589",
-        "4dd065b1f5ff651e",
-        "cb65072357110ef0"
-      ],
-      "local_image": "images/559f5889809bca7f.jpg"
-    },
-    {
-      "id": "f721defa5207e759",
-      "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/16/malaysia-to-respond-after-envoy-s-messages-surface-in-nepal-case",
-      "source_id": "fmt_nation",
-      "source_name": "FMT Nation",
-      "lang": "en",
-      "raw_title": "Malaysia to respond after envoy’s messages surface in Nepal case",
-      "raw_summary": "Malaysia’s chargé d’affaires in Nepal, Firdaus Azman, acknowledges reports regarding the issue and says an official response will be issued.",
-      "image_url": "https://media.freemalaysiatoday.com/wp-content/uploads/2024/03/d55ddf44-wisma-putra-fmt-290324-1.webp",
-      "published_at": "2026-12-16T03:45:00+00:00",
-      "fetched_at": "2026-12-16T04:38:03.250379+00:00",
-      "category_hint": "politics",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "diplomacy",
-      "title": "马来西亚将回应尼泊尔案件中的WhatsApp消息",
-      "summary": "马来西亚外交部副部长Firdaus Azman表示已准备好回应尼泊尔中央调查局关于Firdaus与尼泊尔公司之间的281条WhatsApp消息，这些消息涉及4500万林吉特的非法生物医学测试资金转移。",
-      "importance": 4,
-      "tags_json": "[\"Firdaus Azman\", \"尼泊尔中央调查局\"]",
-      "shock_level": "medium",
-      "sentiment": "neutral",
-      "sentiment_score": 0.5,
-      "policy_flag": true,
-      "entities_json": "[\"Firdaus Azman\", \"尼泊尔中央调查局\", \"Macrotech Pvt Ltd\"]",
-      "first_shown_date": "2026-12-16",
-      "body_text": "“Yes, I am aware of the news reports in Kathmandu about the WhatsApp messages in the charge sheet involving a Nepali company.\n\n“I have already sent my draft response to Wisma Putra. The statement will be issued by the ministry or myself, once approved,” Firdaus Azman said when contacted.\n\nNepal’s Central Investigation Bureau found at least 281 messages between Firdaus and Macrotech Pvt Ltd director Kailash Khadka, which were included in a 316-page charge sheet concerning a RM45 million transfer linked to biomedical tests for migrant workers bound for Malaysia.\n\nThe charges, filed at the Kathmandu district court, relate to unauthorised biomedical fees charged by Macrotech to workers who were selected to work in Malaysia, going against an agreement signed in 2024.\n\nReports also stated that Nepalese authorities could not act against Firdaus and two other former diplomats named in the document because of diplomatic immunity.\n\nBesides Kailash, reports said 28 other individuals, including former minister Rameshwar Ray Yadav, former chief secretary Eknarayan Aryal and former secretary Binod KC, had been charged with fraud and organised crime.\n\nAlso included on the list was Bestinet Sdn Bhd’s managing director V Rathakrishnan, who was listed as “absent”.\n\nBestinet has denied any involvement in the alleged fraudulent activity and is currently embroiled in defamation suits against media outlets Bloomberg, Malaysiakini, MalaysiaNow and Harapan Daily.\n\nAlso facing defamation suits are former minister Rafizi Ramli and former Malaysian Anti-Corruption Commission chief Latheefa Koya. Both had commented on Bloomberg’s report alleging that Bestinet’s fees, which were the subject of the latest report, were illegal.\n\nIn an official denial last week, the embassy said it had neither collected medical service fees itself nor received any financial benefits from them.\n\nStay current - Follow FMT on WhatsApp, Google news and Telegram",
-      "summary_basis": "fulltext",
-      "detail_zh": "[\"马来西亚将回应尼泊尔案件中的WhatsApp消息，涉及至少281条Firdaus与Macrotech Pvt Ltd董事Kailash Khadka之间的消息。\", \"案件涉及4500万令吉的生物医学测试费用争议，违反了2024年签署的协议。\", \"尼泊尔当局因外交豁免权无法对Firdaus和两名前外交官采取行动。\", \"Bestinet Sdn Bhd的董事V Rathakrishnan被列为缺席，Bestinet否认任何欺诈行为，并面临诽谤诉讼。\"]",
-      "resolved_url": "",
-      "body_zh": "“是的，我知道加德满都关于指控书中涉及尼泊尔公司的WhatsApp消息的新闻报道。”\n\n“我已经将我的草稿回复发送给了普特拉马大厦。一旦获得批准，声明将由该部或我自己发布。””Firdaus Azman在接受采访时说。\n\n尼泊尔中央调查局在一份长达316页的指控书中发现了Firdaus与Macrotech Pvt Ltd董事Kailash Khadka之间的至少281条消息，这些消息与一笔涉及马来西亚移民工人生物医学测试的4500万林吉特转账有关。\n\n这些指控已在加德满都地方法院提起诉讼，涉及Macrotech向被选中前往马来西亚工作的工人收取未经授权的生物医学费用，这违反了2024年签署的协议。\n\n据报道，由于外交豁免权，尼泊尔当局无法对Firdaus以及文件中提及的另外两名前外交官采取行动。\n\n除了Kailash，还有28名其他个人被指控犯有诈骗和有组织犯罪，包括前部长Rameshwar Ray Yadav、前首席秘书Eknarayan Aryal和前秘书Binod KC。\n\n名单中还包括Bestinet Sdn Bhd的董事总经理V Rathakrishnan，他被列为“缺席”。\n\nBestinet否认与所谓的欺诈行为有任何牵连，并目前正在就诽谤诉讼与媒体机构彭博、马新社、马来西亚现在和希望日报交锋。”\n\n前部长拉菲兹·拉米和前马来西亚反贪污委员会主席拉提法·科亚也面临诽谤诉讼。两人曾就彭博的报道发表评论，该报道指控Bestinet的费用在最新报告中被指为非法。”\n\n上周，大使馆在一份官方声明中否认了这一说法，称其既未自行收取医疗服务费用，也未从中获得任何财务利益。”\n\n请保持关注 - 请在WhatsApp、Google新闻和Telegram上关注FMT",
-      "tags": [
-        "Firdaus Azman",
-        "尼泊尔中央调查局"
-      ],
-      "entities": [
-        "Firdaus Azman",
-        "尼泊尔中央调查局",
-        "Macrotech Pvt Ltd"
-      ],
-      "detail_points": [
-        "马来西亚将回应尼泊尔案件中的WhatsApp消息，涉及至少281条Firdaus与Macrotech Pvt Ltd董事Kailash Khadka之间的消息。",
-        "案件涉及4500万令吉的生物医学测试费用争议，违反了2024年签署的协议。",
-        "尼泊尔当局因外交豁免权无法对Firdaus和两名前外交官采取行动。",
-        "Bestinet Sdn Bhd的董事V Rathakrishnan被列为缺席，Bestinet否认任何欺诈行为，并面临诽谤诉讼。"
-      ],
-      "direct_url": "https://www.freemalaysiatoday.com/category/nation/2026/12/16/malaysia-to-respond-after-envoy-s-messages-surface-in-nepal-case",
-      "related_sources": [
-        {
-          "source_name": "FMT Nation",
-          "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/16/malaysia-to-respond-after-envoy-s-messages-surface-in-nepal-case"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "f721defa5207e759"
-      ],
-      "local_image": "images/f721defa5207e759.webp"
-    },
-    {
-      "id": "5f5c8412691f9f69",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE45ajlmVG55WWtlb0FKUWNISFdGaHppRnFDVG13c1d1eGlSZHlzVjRob2tSYmZ4bElGNTNUeG9ZTFpueF9XUDJKVGZvRnd6Ny1v?oc=5",
-      "source_id": "gnews_en_policy",
-      "source_name": "The Edge Malaysia",
-      "lang": "en",
-      "raw_title": "BNM extends Qualified Resident Investor programme until June 2033",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-16T03:38:35+00:00",
-      "fetched_at": "2026-12-16T04:38:03.250379+00:00",
-      "category_hint": "politics",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "马来西亚国家银行延长合格居民投资者计划至2033年6月",
-      "summary": "马来西亚国家银行延长合格居民投资者计划至2033年6月，旨在促进外国投资。",
-      "importance": 4,
-      "tags_json": "[\"BNM\", \"合格居民投资者计划\"]",
-      "shock_level": "medium",
-      "sentiment": "positive",
-      "sentiment_score": 0.5,
-      "policy_flag": true,
-      "entities_json": "[\"BNM\", \"合格居民投资者计划\"]",
-      "first_shown_date": "2026-12-16",
-      "body_text": "Bank Negara Malaysia (BNM) has extended the Qualified Resident Investor (QRI) programme by five years from June 30, 2028 until June 30, 2033. The central bank said the extension provides certainty for ...",
-      "summary_basis": "snippet",
-      "detail_zh": "[\"马来西亚国家银行将合格居民投资者计划（QRI）延长至 2033 年 6 月，提供长达五年的确定性。\", \"QRI 计划旨在吸引外国直接投资，通过延长计划期限，进一步促进马来西亚的资本市场发展。\"]",
-      "resolved_url": "https://www.bernama.com/en/news.php?id=2648686",
-      "body_zh": "马来西亚国家银行（央行）已将合格居民投资者（QRI）计划延长五年，从2028年6月30日延长至2033年6月30日。央行表示，延长该计划为...",
-      "tags": [
-        "BNM",
-        "合格居民投资者计划"
-      ],
-      "entities": [
-        "BNM",
-        "合格居民投资者计划"
-      ],
-      "detail_points": [
-        "马来西亚国家银行将合格居民投资者计划（QRI）延长至 2033 年 6 月，提供长达五年的确定性。",
-        "QRI 计划旨在吸引外国直接投资，通过延长计划期限，进一步促进马来西亚的资本市场发展。"
-      ],
-      "direct_url": "https://www.bernama.com/en/news.php?id=2648686",
-      "related_sources": [
-        {
-          "source_name": "The Edge Malaysia",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE45ajlmVG55WWtlb0FKUWNISFdGaHppRnFDVG13c1d1eGlSZHlzVjRob2tSYmZ4bElGNTNUeG9ZTFpueF9XUDJKVGZvRnd6Ny1v?oc=5"
-        },
-        {
-          "source_name": "BusinessToday Malaysia",
-          "url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxPRWdYZGFNNWpaVzNUdTZNWk0xMERnVmhNUnF2bEhJR1IzV0RZLTZFbjM3cnkwNllEWkwzeFo5bUhaQUlzOGlXT2RNbkFSbmQ3WkFUYUxqd3FQQU0yMlFPMldPaDhlTTN2OHJLdmw4Ri1ZcFVNQ2I4WTdNX1VPUUJuV2M2SVR2WF9BV3hzVkxkTDB2VGVVbDExUzVIaEw5X2JfQVlFekxRRU56RVMtRWxOd2hMZ1N2UVJXS25NX0h5Zlhja0ZELVk1Vmk5MHhUVzRyWlRYbm1nX2lhSmtjUWFpTFBLSUFTRFIyTFZXM2xGaFVFTjlaZ3pXbEJRQ09RdnhtTGd5Sl9hYTBVTDdRT3M5TFIwaEJxcFFqNFEyRHFfNVhTZlB6X1BXUzVqYWxNbFNkcVhJMVR0VDJRMmF1RmgwcFVac0cyYzFuREpfRkxwaEg1eUlvRHBiYjhEZk5OYTI3bXZVTW9RcDVoX3hRUVRHcW5aaE42aVg1?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "merged_ids": [
-        "5f5c8412691f9f69",
-        "9b9b845b275ffc0e"
-      ],
-      "local_image": ""
-    },
-    {
-      "id": "358318af364c3d12",
-      "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/16/khaled-dismisses-claims-that-1st-lcs-will-lack-combat-capability",
-      "source_id": "fmt_nation",
-      "source_name": "FMT Nation",
-      "lang": "en",
-      "raw_title": "Khaled dismisses claims that 1st LCS will lack combat capability",
-      "raw_summary": "Defence minister also says the total cost of procuring and integrating the Turkish Atmaca missile system has yet to be finalised.",
-      "image_url": "https://media.freemalaysiatoday.com/wp-content/uploads/2026/06/84fab8e4-khaled-nordin-bernama-140626-1.webp",
-      "published_at": "2026-12-16T02:09:30+00:00",
-      "fetched_at": "2026-12-16T04:38:03.250379+00:00",
-      "category_hint": "politics",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "military",
-      "title": "马来西亚防长否认首艘 LCS 缺乏作战能力",
-      "summary": "马来西亚防长 Khaled 在议会书面答复中否认首艘 LCS 缺乏作战能力，称将配备多种武器系统支持海军作战。",
-      "importance": 4,
-      "tags_json": "[\"Khaled\", \"LCS\"]",
-      "shock_level": "medium",
-      "sentiment": "neutral",
-      "sentiment_score": 0.3,
-      "policy_flag": true,
-      "entities_json": "[\"Khaled\", \"LCS\", \"马来西亚海军\"]",
-      "first_shown_date": "2026-12-16",
-      "body_text": "In a written parliamentary reply, Khaled said the LCS would still be equipped with various weapons systems to support the navy in its operations.\n\nHe said the systems include a 57mm main gun for anti-surface warfare, surface-to-air missiles for anti-air warfare, sonar and torpedoes for anti-submarine warfare, and communications intelligence and chaff launchers for electronic warfare.\n\n“Although the (Turkish) Atmaca missile system will not yet be available when the LCS is delivered in 2027, claims that the vessel will have no combat capability are inaccurate,” he said.\n\nHe said that in terms of financial implications, the total cost of procuring and integrating the Atmaca anti-ship missile system has yet to be finalised.\n\nThis is because technical requirements, including the provision of the launcher system and its integration with the ship’s combat management system (CMS), are still being reviewed, he said.\n\nKhaled said the actual timeframe for the LCS to achieve full operational capability would depend on the provision of the launcher system and the integration of the Atmaca missiles with the ship’s CMS.\n\nHe was responding to senator Nik Mohamad Abduh Nik Abdul Aziz, who asked how long it would take for the LCS to achieve full operational readiness.\n\nThe senator asked about the extent to which the alternative weapons systems being evaluated by the ministry could ensure the country’s defence capabilities once the ship is delivered in 2027, if it has yet to achieve full operational readiness.\n\nNik Abduh also asked whether additional funding or new allocations would be needed.\n\nEarlier this week, defence analyst Zaki Salleh urged the minister to disclose the first LCS’s capabilities at handover, the Atmaca’s procurement cost, its delivery and integration schedules and updated completion timelines for the remaining four vessels.\n\nZaki said the first vessel could be handed over without its planned anti-ship and air-defence missiles, leaving it short of its full intended combat capabilities.\n\nHe estimated that integrating Turkey’s Atmaca anti-ship missiles with the vessel’s CMS could take at least two years, with launcher, fire-control and electronic compatibility requiring testing and verification.\n\nStay current - Follow FMT on WhatsApp, Google news and Telegram",
-      "summary_basis": "fulltext",
-      "detail_zh": "[\"马来西亚防长否认首艘LCS缺乏作战能力，称将配备多种武器系统支持海军作战。\", \"LCS将配备57mm主炮、防空导弹、声呐和鱼雷等系统，但Atmaca反舰导弹系统尚未到位。\", \"Atmaca导弹系统与LCS的CMS集成需时，预计至少需两年时间。\", \"LCS的全面作战能力取决于Atmaca导弹系统的集成进度。\"]",
-      "resolved_url": "",
-      "body_zh": "在书面议会答复中，凯里表示，LCS 将配备各种武器系统以支持海军的作战行动。\n\n他表示，这些系统包括用于反水面作战的57毫米主炮、用于反空作战的舰对空导弹、用于反潜作战的声呐和鱼雷，以及用于电子战的情报通信和箔条发射器。\n\n“尽管土耳其的阿特马卡反舰导弹系统在2027年交付LCS时可能尚未到位，但声称该舰不具备作战能力的说法是不准确的。”他说道。\n\n他指出，从财务影响来看，采购和整合阿特马卡反舰导弹系统的总成本尚未最终确定。\n\n这是因为技术要求，包括发射系统的提供及其与舰船作战管理系统（CMS）的整合，仍在审查中，他说道。\n\n凯里表示，LCS 实现全面作战能力的实际时间框架将取决于发射系统的提供以及阿特马卡导弹与舰船 CMS 的整合。\n\n他回应了参议员 Nik Mohamad Abduh Nik Abdul Aziz 的提问，后者询问首艘 LCS 达到全面作战准备状态需要多长时间。\n\n参议员询问了国防部正在评估的替代武器系统在 2027 年交付船只后，能否确保国家的防御能力，以及如果尚未达到全面作战准备状态是否需要额外的资金或新的拨款。\n\nNik Abduh 还询问是否需要额外的资金或新的拨款。\n\n本周早些时候，防务分析师 Zaki Salleh 建议部长在移交时披露首艘 LCS 的现有能力、Atmaca 的采购成本、交付和整合时间表以及剩余四艘船只的最新完工时间表。\n\nZaki 表示，首艘船只可能在没有计划中的反舰和防空导弹的情况下移交，使其缺乏全部预期的作战能力。\n\n他估计将土耳其的 Atmaca 反舰导弹与该船的 CMS 整合可能需要至少两年时间，发射器、火控和电子兼容性需要进行测试和验证。",
-      "tags": [
-        "Khaled",
-        "LCS"
-      ],
-      "entities": [
-        "Khaled",
-        "LCS",
-        "马来西亚海军"
-      ],
-      "detail_points": [
-        "马来西亚防长否认首艘LCS缺乏作战能力，称将配备多种武器系统支持海军作战。",
-        "LCS将配备57mm主炮、防空导弹、声呐和鱼雷等系统，但Atmaca反舰导弹系统尚未到位。",
-        "Atmaca导弹系统与LCS的CMS集成需时，预计至少需两年时间。",
-        "LCS的全面作战能力取决于Atmaca导弹系统的集成进度。"
-      ],
-      "direct_url": "https://www.freemalaysiatoday.com/category/nation/2026/12/16/khaled-dismisses-claims-that-1st-lcs-will-lack-combat-capability",
-      "related_sources": [
-        {
-          "source_name": "FMT Nation",
-          "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/16/khaled-dismisses-claims-that-1st-lcs-will-lack-combat-capability"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "358318af364c3d12"
-      ],
-      "local_image": "images/358318af364c3d12.webp"
-    },
-    {
-      "id": "397ac75b5573ffaf",
-      "url": "https://www.businesstoday.com.my/2026/12/16/malaysia-plans-to-extend-ecrl-to-rantau-panjang-thai-border/",
-      "source_id": "bing_politics",
-      "source_name": "BusinessToday",
-      "lang": "en",
-      "raw_title": "Malaysia Plans To Extend ECRL To Rantau Panjang, Thai Border",
-      "raw_summary": "Malaysia is planning to extend the East Coast Rail Link (ECRL) to Rantau Panjang and further to the Thai border, with both countries having reached an agreement in principle on several points.",
-      "image_url": "https://www.bing.com/th?id=ONUT.rSfqmd9gtNUW9GxR2Gx7mg&pid=News&w=800&h=450&c=14",
-      "published_at": "2026-12-15T23:57:00+00:00",
-      "fetched_at": "2026-12-16T11:52:47.131937+00:00",
-      "category_hint": "politics",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "diplomacy",
-      "title": "马来西亚计划延长ECRL至泰国边境",
-      "summary": "马来西亚计划将东海岸铁路连接线（ECRL）延长至Rantau Panjang，并进一步延伸至泰国边境，两国已就多项关键点达成原则性协议。",
-      "importance": 4,
-      "tags_json": "[\"马来西亚\", \"东海岸铁路连接线（ECRL）\"]",
-      "shock_level": "medium",
-      "sentiment": "positive",
-      "sentiment_score": 0.6,
-      "policy_flag": true,
-      "entities_json": "[\"马来西亚\", \"东海岸铁路连接线（ECRL）\", \"泰国\"]",
-      "first_shown_date": "2026-12-16",
-      "body_text": "In Local News , Public Transport / by Mick Chan / 16 December 2026 6:25 pm\n\nThe Malaysian government plans to extend the East Coast Rail Link (ECRL) alignment to Rantau Panjang, Kelantan and onwards to the Thailand border, with several points agreed upon in principle between Malaysia and Thailand, reported Bernama . The matter has been raised by prime minister Datuk Seri Anwar Ibrahim in today’s Cabinet meeting, said minister of communications Datuk Seri Fahmi Fadzil. “Several points have been agreed upon in principle, and these will be followed up by the ministry of transport and other relevant ministries,” Fahmi said. Online ticket sales for the ECRL began December 5, with commercial operations and physical station counter ticket sales having started on December 12 . As of December 9, 111,000 ECRL ticket have been sold. The first phase of the rail service, linking Gombak and Kota Bharu began on the same date. One-way economy-class tickets for the Gombak-Kota Bharu route start at RM125 for Transit services and RM147 for Express services, the latter with limited stops. Fares for the Gombak-Kuala Terengganu route start at RM95 (Transit) and RM110 (Express), while the Gombak-KotaSAS fares start at RM60 and RM68 respectively. Add paultan.org as a preferred source on Google Search Add Follow paultan.org on Google News Follow --> Sell your car for a higher price, get paid in 24 hours\n\nOpen roads and closed circuits hold great allure for Mick Chan. Driving heaven to him is exercising a playful chassis on twisty paths; prizes ergonomics and involvement over gadgetry. Spent three years at a motoring newspaper and short stint with a magazine prior to joining this website.\n\nYou can either post as a guest or have an option to register . Among the advantages of registering is once a name has been registered, a guest cannot post using that name. If you have an account, please login before commenting. If you wish to have a profile photo next to your name, register at Gravatar using the same e-mail address you use to comment.",
-      "summary_basis": "fulltext",
-      "detail_zh": "[\"马来西亚计划将ECRL延伸至泰国边境，涉及Rantau Panjang和Kelantan，需与泰国进一步协商具体细节。\", \"ECRL线上售票于12月5日开始，商业运营及实体售票站于12月12日启动，首阶段服务已于同日开通。\", \"ECRL首阶段票价从RM125至RM147不等，涵盖不同路线和班次。\", \"交通部长表示，相关事宜将由交通部及其他相关部门跟进。\"]",
-      "resolved_url": "https://paultan.org/2026/12/16/malaysia-plans-to-extend-ecrl-east-coast-rail-link-to-rantau-panjang-thailand-border-fahmi-fadzil/",
-      "body_zh": "马来西亚计划延长ECRL至泰国边境\n\n本地新闻 / 公共运输 / 陈志明 / 2026年12月16日 18:25\n\n马来西亚政府计划将东海岸铁路连接线（ECRL）延伸至Kelantan的Rantau Panjang，并进一步延伸至泰国边境，马来西亚和泰国之间已就多个关键点达成原则性协议，据Bernama报道。马来西亚总理Datuk Seri Anwar Ibrahim在今天的内阁会议上提出了这一事项，通信部长Datuk Seri Fahmi Fadzil表示：“已就多个关键点达成原则性协议，这些事项将由交通部和其他相关部门跟进。”在线售票于12月5日开始，商业运营和实体车站售票于12月12日开始。截至12月9日，已售出11.1万张ECRL车票。铁路服务的第一阶段，连接Gombak和Kota Bharu于同日开始。Gombak至Kota Bharu单程经济舱票价分别为Transit服务125林吉特和Express服务147林吉特，后者停靠较少。Gombak至Kuala Terengganu的票价分别为Transit服务95林吉特和Express服务110林吉特，而Gombak至KotaSAS的票价分别为60林吉特和68林吉特。\n\n开放的道路和封闭的电路对陈志明有着极大的吸引力。对他来说，驾驶是一种享受，可以在曲折的道路上尽情操控，更注重人体工程学和参与感而非高科技。他在一家汽车报纸工作了三年，之后在这家网站短暂任职。\n\n您既可以作为访客发布，也可以选择注册。注册的好处之一是，一旦注册了用户名，访客将无法使用该用户名发布。如果您已有账户，请登录后再发表评论。如果您希望在用户名旁边显示头像，请使用与评论相同的电子邮件地址在Gravatar注册。",
-      "tags": [
-        "马来西亚",
-        "东海岸铁路连接线（ECRL）"
-      ],
-      "entities": [
-        "马来西亚",
-        "东海岸铁路连接线（ECRL）",
-        "泰国"
-      ],
-      "detail_points": [
-        "马来西亚计划将ECRL延伸至泰国边境，涉及Rantau Panjang和Kelantan，需与泰国进一步协商具体细节。",
-        "ECRL线上售票于12月5日开始，商业运营及实体售票站于12月12日启动，首阶段服务已于同日开通。",
-        "ECRL首阶段票价从RM125至RM147不等，涵盖不同路线和班次。",
-        "交通部长表示，相关事宜将由交通部及其他相关部门跟进。"
-      ],
-      "direct_url": "https://paultan.org/2026/12/16/malaysia-plans-to-extend-ecrl-east-coast-rail-link-to-rantau-panjang-thailand-border-fahmi-fadzil/",
-      "related_sources": [
-        {
-          "source_name": "BusinessToday",
-          "url": "https://www.businesstoday.com.my/2026/12/16/malaysia-plans-to-extend-ecrl-to-rantau-panjang-thai-border/"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "397ac75b5573ffaf"
-      ],
-      "local_image": "images/397ac75b5573ffaf.jpg"
-    },
-    {
-      "id": "415d5c26ea1117b5",
-      "url": "https://www.thestar.com.my/business/business-news/2026/12/16/bursa-malaysia-ranked-42nd-in-time039s-world039s-best-companies-in-sustainable-growth-2027",
-      "source_id": "bing_official",
-      "source_name": "The Star",
-      "lang": "en",
-      "raw_title": "Bursa Malaysia ranked 42nd in Time's World's Best Companies in Sustainable Growth 2027",
-      "raw_summary": "Bursa Malaysia Bhd has been ranked 42nd globally in Time's World's Best Companies in Sustainable Growth 2027 list.",
-      "image_url": "https://www.bing.com/th?id=ONUT.-eBDw12S357qbh5JQ3YKRQ&pid=News&w=800&h=450&c=14",
-      "published_at": "2026-12-15T22:54:00+00:00",
-      "fetched_at": "2026-12-16T15:09:25.059940+00:00",
-      "category_hint": "politics",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "马来西亚交易所排名全球可持续增长第42位",
-      "summary": "马来西亚交易所Bursa Malaysia在Time杂志评选的全球可持续增长公司排名中位列第42位，是4家上榜的马来西亚公司中排名最高的，也是银行和金融服务行业中第6高的公司。",
-      "importance": 4,
-      "tags_json": "[\"Bursa Malaysia\", \"Time\"]",
-      "shock_level": "medium",
-      "sentiment": "positive",
-      "sentiment_score": 0.7,
-      "policy_flag": true,
-      "entities_json": "[\"Bursa Malaysia\", \"Time\", \"可持续增长\"]",
-      "first_shown_date": null,
-      "body_text": "KUALA LUMPUR: Bursa Malaysia Bhd has been ranked 42nd globally in Time’s World’s Best Companies in Sustainable Growth 2027 list.\n\nIn a statement today, the exchange said the ranking places it among the top 10 per cent of the 500 companies featured.\n\n\"With an overall score of 88.25 out of 100, Bursa Malaysia was the highest-ranked among four\n\nMalaysian companies on the list and sixth among 58 companies in the banking and financial services sector,” it said.\n\nChief executive officer Datuk Fad’l Mohamed said the recognition came as the exchange concluded its strategic roadmap 2024-2026 and prepared to enter its next growth phase under Next30 (2027-2030).\n\n\"It affirms the importance of building a financially strong and resilient business, guided by the same principles of long-term value creation that we advocate among Malaysian listed companies,” he said.\n\nHe said Next30 would focus on strengthening Bursa Malaysia’s core businesses, diversifying its earnings and investing in capabilities to support sustainable growth.\n\n\"By fostering a vibrant and inclusive capital market, we aim to deliver lasting value to our shareholders while advancing our ambition to become a leading, trusted, and globally connected ASEAN marketplace,” he said.\n\nBursa Malaysia said the ranking, developed by Time in collaboration with global data and research company Statista, assessed companies on three equally weighted criteria, namely revenue growth, financial stability and environmental impact, with its analysis highlighting the exchange’s performance across all three areas.\n\nThe assessment considers revenue growth relative to industry peers, established measures of financial health, and environmental indicators including greenhouse gas emissions, energy use, water consumption and waste management, it said.\n\n”Revenue growth between 2023 and 2025 placed Bursa Malaysia among the top three per cent of companies evaluated, while consistent profitability supported its financial stability.\n\n\"It also ranked among the top 100 companies for environmental performance, supported by its Scope 3 results and transparent reporting on waste and water management,” it said.\n\nThe exchange also said it recorded an operating revenue compound annual growth rate of nine per cent between 2023 and 2025, while maintaining an annual return on equity of more than 30 per cent since 2023.\n\n\"Bursa Malaysia also delivered a total shareholder return of 38 per cent over the same period,” it added. - Bernama\n\nNote : API is calculated based on 24hr running average of the most dominant parameter.\n\nSource: Department of Environment, Malaysia",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "吉隆坡：马来西亚交易所Bursa Malaysia Bhd 在《时代》杂志2027年全球最佳可持续增长公司榜单中排名第42位。\n\n在一份声明中，该交易所表示，这一排名使其跻身500家公司中表现最优秀的前10%。\n\n\"Bursa Malaysia 以88.25分（满分100分）的成绩在榜单中名列前茅，是四家上榜的马来西亚公司中得分最高的，并且在58家银行和金融服务公司中排名第6位，”该交易所表示。\n\n首席执行官Datuk Fad’l Mohamed 表示，这一认可是在交易所完成了2024-2026年战略路线图，并准备进入Next30（2027-2030年）下一个增长阶段后获得的。\n\n\"这肯定了建立一个财务稳健且具有韧性的业务的重要性，这些原则与我们在马来西亚上市公司中倡导的长期价值创造原则一致，”他表示。\n\n他说，Next30 将专注于加强马来西亚交易所的核心业务，多元化收入来源，并投资于支持可持续增长的能力。\n\n“通过培养充满活力和包容性的资本市场，我们旨在为股东创造持久价值，同时推进成为领先、值得信赖且全球连接的东盟市场之一的雄心。”他说。\n\n马来西亚交易所表示，该排名由《时代》杂志与全球数据和研究公司Statista合作开发，根据收入增长、财务稳定性和环境影响三个方面同等权重的标准评估公司，其分析突显了交易所在这三个方面表现优异。\n\n评估考虑了与行业同行相比的收入增长、财务健康状况的公认指标，以及包括温室气体排放、能源使用、水资源消耗和废物管理在内的环境指标，它说。\n\n“2023年至2025年的收入增长使马来西亚交易所跻身评估的前三个百分点，而持续的盈利能力支持了其财务稳定性。”它说。\n\n“它还因其范围3结果和透明的废物和水资源管理报告而跻身表现最佳的前100家公司之一。”它说。",
-      "tags": [
-        "Bursa Malaysia",
-        "Time"
-      ],
-      "entities": [
-        "Bursa Malaysia",
-        "Time",
-        "可持续增长"
-      ],
-      "detail_points": [
-        "马来西亚交易所Bursa Malaysia在全球可持续增长排名中位列第42位。",
-        "Bursa Malaysia在可持续增长排名中的得分为88.25/100，是马来西亚四家公司中得分最高的。",
-        "Next30战略将侧重于加强核心业务、多元化收入和投资能力以支持可持续增长。",
-        "评估考虑了收入增长、财务稳定性和环境影响三个同等权重的指标。"
-      ],
-      "direct_url": "https://www.thestar.com.my/business/business-news/2026/12/16/bursa-malaysia-ranked-42nd-in-time039s-world039s-best-companies-in-sustainable-growth-2027",
-      "related_sources": [
-        {
-          "source_name": "The Star",
-          "url": "https://www.thestar.com.my/business/business-news/2026/12/16/bursa-malaysia-ranked-42nd-in-time039s-world039s-best-companies-in-sustainable-growth-2027"
-        },
-        {
-          "source_name": "BusinessToday",
-          "url": "https://www.businesstoday.com.my/2026/12/16/bursa-malaysia-ranks-42nd-in-times-worlds-best-companies-in-sustainable-growth-2027/"
-        }
-      ],
-      "source_count": 2,
-      "merged_ids": [
-        "415d5c26ea1117b5",
-        "a101f50cfc6dc394"
-      ],
-      "local_image": "images/415d5c26ea1117b5.jpg"
-    },
-    {
-      "id": "5ce7a5495a6181a1",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQURfNVpRUTQySWNpYVJDdmRSa1hhWEEtbU5MYVhCWEpla3pJQ2ZlbXhNalVMOGEzZzhUVV9DZWhSTGp5d1hicmtYdUZtRWdvTDRWMDZJU2Q2REsteGczR3VLdXo4UTZpOGZWS0JJLXpUMlhhZDJlUG1TdHF6OHhSLW1FMXRuUFMxTE0xUEEtMDI1N21LOXQ5WDVNcm5JTGo1QW81QzVKNUZtN0Jpbnc?oc=5",
-      "source_id": "gnews_en_trade",
-      "source_name": "The Star",
-      "lang": "en",
-      "raw_title": "No signs of US policy-led investment delays: Mida",
-      "raw_summary": "",
-      "image_url": "https://www.bing.com/th?id=ONUT.2wYW4bOVsWl6AFNxj0ny0g&pid=News&w=800&h=450&c=14",
-      "published_at": "2026-12-15T20:39:20+00:00",
-      "fetched_at": "2026-12-16T00:06:00.815652+00:00",
-      "category_hint": "economy",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "马来西亚投资发展局：美国政策未影响投资延迟",
-      "summary": "马来西亚投资发展局表示，美国政策未导致投资延迟。",
-      "importance": 4,
-      "tags_json": "[\"MIDA\"]",
-      "shock_level": "medium",
-      "sentiment": "neutral",
-      "sentiment_score": 0.5,
-      "policy_flag": true,
-      "entities_json": "[\"MIDA\"]",
-      "first_shown_date": "2026-12-16",
-      "body_text": "KUALA LUMPUR: The Malaysian Investment Development Authority (Mida) has received no indication of investment cancellations or delays arising from US policies, although it is too early to determine the full impact of the latest US measures.\n\nDeputy director for Mida’s electrical and electronics division, Haizril Abd Rahman, said the Investment, Trade and Industry Ministry is working with US regulators to seek exemptions on certain products.\n\n“We are not receiving any feedback that investors would pull out or postpone their investments,” he said during a panel discussion at the 22nd Bursa Malaysia-HLIB Stratum Focus Series yesterday.\n\nExisting companies in Malaysia, however, had asked how to “manoeuvre through these US measures”, he noted.\n\nThe panel was moderated by Hong Leong Investment Bank (HLIB) chief economist Felicia Ling and HLIB senior equity analyst Toh Woo Kim.\n\nThe event, themed “Fabulous Engineering Champions”, was co-hosted by HLIB and Bursa Malaysia.\n\nIn his keynote, Haizril said approved investments in the first nine months of 2026 exceeded RM350bil, up 20.7%, or 81% of 2025’s record RM431bil. Foreign investment of RM212bil, up over 40%, had already surpassed last year’s RM207bil.\n\nOf more than 6,000 manufacturing projects approved since 2021, over 87% were in production, under construction or installing machinery.\n\n“That is the pipeline that is turning into production capacity and into orders for the engineering and construction firms,” he said.\n\nSeparately, HLIB group managing director and chief executive Lee Jim Leng later said that semiconductor companies were largely cash-rich and seldom tapped the capital markets.\n\nWhere firms did raise funds for expansion and innovation, most went the share placement route, she explained.\n\nValuations had come down “quite a fair bit” in the past two to three weeks, but the market remained sufficiently liquid and deep for those who needed to raise funds.\n\nThe bigger task was building the ecosystem, she said.\n\nLee credited Mida for allocating funds to develop it, “not so much to fund projects per se, but mainly to develop a better ecosystem for Malaysia to attract more investments”.\n\nThat meant talent – with Vitrox Corp Bhd even building schools for engineers and technicians – as well as water and energy for data centres.\n\nFunding through the budget was not an issue, she said, as Budget 2027 included RM1.2bil to scale local semiconductor firms.\n\nIn her opening remarks, Lee said more than 30 major semiconductor projects worth about US$20bil (RM83.55bil) were under construction, and that a global shortage of experienced fabrication contractors opened doors for Malaysian firms.\n\n“With the right support, right ecosystem, I am sure Malaysian companies will be in a good position to scale and to look at themselves as a global player,” she said.\n\nShe added that Malaysia is one of the world’s top six semiconductor players.\n\nNote : API is calculated based on 24hr running average of the most dominant parameter.\n\nSource: Department of Environment, Malaysia",
-      "summary_basis": "fulltext",
-      "detail_zh": "[\"马来西亚投资发展局表示美国政策未影响投资延迟\", \"马东铁首段工程正式通车，总理安瓦尔称赞中方合作\", \"马东铁将连接南海与马六甲海峡，提升区域供应链效率\"]",
-      "resolved_url": "https://www.thestar.com.my/business/business-news/2026/12/16/no-signs-of-us-policy-led-investment-delays-mida",
-      "body_zh": "吉隆坡：马来西亚投资发展局（MIDA）尚未收到因美国政策导致的投资取消或延迟的任何迹象，尽管目前尚无法确定最新美国措施的全部影响。\n\nMIDA 电子与电气部门副主管哈兹里·阿卜杜勒·拉赫曼表示，投资、贸易及工业部正在与美国监管机构合作，寻求某些产品的豁免。\n\n他表示：“我们没有收到任何投资者会撤资或推迟投资的反馈。”在昨日举行的第22届马来西亚交易所-HLIB焦点系列研讨会上，哈兹里如是说。\n\n不过，他指出，现有的马来西亚公司询问了如何“应对这些美国措施”。\n\n该研讨会由HLIB首席经济学家林泓霞和HLIB高级股票分析师托伍金主持。\n\n活动主题为“卓越的工程冠军”，由HLIB和马来西亚交易所共同主办。\n\n在主旨演讲中，哈芝里尔表示，截至2026年前三季度，批准的投资额超过3500亿林吉特，同比增长20.7%，占2025年创纪录的4310亿林吉特的81%。外国投资达到2120亿林吉特，同比增长超过40%，已超过去年的2070亿林吉特。\n\n自2021年以来，超过6000个制造业项目中，超过87%的项目已经投产、在建或正在安装机器设备。\n\n“这就是正在转化为生产能力并转化为工程和建筑公司订单的管道项目，”他说。\n\n另外，HLIB集团总裁兼首席执行官李吉令后来表示，半导体公司大多资金充裕，很少利用资本市场。\n\n她解释说，如果公司需要扩大规模或进行创新，大多数情况下会选择通过增发股票筹集资金。\n\n过去两到三周，估值有所下降，但市场仍然足够流动和深邃，为需要筹集资金的人提供了足够的流动性。",
-      "tags": [
-        "MIDA"
-      ],
-      "entities": [
-        "MIDA"
-      ],
-      "detail_points": [
-        "马来西亚投资发展局表示美国政策未影响投资延迟",
-        "马东铁首段工程正式通车，总理安瓦尔称赞中方合作",
-        "马东铁将连接南海与马六甲海峡，提升区域供应链效率"
-      ],
-      "direct_url": "https://www.thestar.com.my/business/business-news/2026/12/16/no-signs-of-us-policy-led-investment-delays-mida",
-      "related_sources": [
-        {
-          "source_name": "The Star",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQURfNVpRUTQySWNpYVJDdmRSa1hhWEEtbU5MYVhCWEpla3pJQ2ZlbXhNalVMOGEzZzhUVV9DZWhSTGp5d1hicmtYdUZtRWdvTDRWMDZJU2Q2REsteGczR3VLdXo4UTZpOGZWS0JJLXpUMlhhZDJlUG1TdHF6OHhSLW1FMXRuUFMxTE0xUEEtMDI1N21LOXQ5WDVNcm5JTGo1QW81QzVKNUZtN0Jpbnc?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "5ce7a5495a6181a1"
-      ],
-      "local_image": "images/5ce7a5495a6181a1.jpg"
-    },
-    {
-      "id": "29d165baca9a40ff",
-      "url": "http://www.bernama.com/en/news.php?id=2648989",
-      "source_id": "bernama_en",
-      "source_name": "马新社 Bernama（英文）",
-      "lang": "en",
-      "raw_title": "General : 5.23 Million Pupils To Receive RM200 Early Schooling Aid From Jan 10 - MOE",
-      "raw_summary": "KUALA LUMPUR, Dec 16 (Bernama) -- The Early Schooling Aid (BAP), which has been increased to RM200 per student for the next school year, up from RM150 previously, will benefit 5.23 million pupils nationwide.",
-      "image_url": "",
-      "published_at": "2026-12-16T15:09:24.752163+00:00",
-      "fetched_at": "2026-12-16T15:09:25.059940+00:00",
-      "category_hint": "politics",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "society",
-      "title": "2023年全国523万小学生将获200令吉开学援助",
-      "summary": "马来西亚教育部宣布，从，全国523万小学生将获得每人200令吉的开学援助，以减轻家庭负担。",
-      "importance": 3,
-      "tags_json": "[\"教育部\", \"BAP\"]",
-      "shock_level": "medium",
-      "sentiment": "positive",
-      "sentiment_score": 0.7,
-      "policy_flag": true,
-      "entities_json": "[\"教育部\", \"BAP\", \"5.23万小学生\"]",
-      "first_shown_date": null,
-      "body_text": "KUALA LUMPUR, Dec 16 (Bernama) -- The Early Schooling Aid (BAP), which has been increased to RM200 per student for the next school year, up from RM150 previously, will benefit 5.23 million pupils nationwide.\n\nIn a statement today, the Ministry of Education (MOE) said with a total allocation of RM1.045 billion, the one-off cash assistance would be given to all Malaysian students regardless of their parents’ or guardians’ income level, to ease the financial burden on families in meeting school expenses at the beginning of the year.\n\nThe MOE said distribution of the BAP would begin on Jan 10 for schools in Group A states and Jan 11 for schools in Group B states, and continue until Feb 28.\n\n“The BAP will be distributed in cash through engagement sessions between schools and parents or guardians.\n\n“This face-to-face handover approach at the school allows parents to gain a closer insight into their children’s educational progress, while also providing an opportunity to discuss and seek advice from teachers on learning and discipline matters to support the students’ holistic educational development,” it said.\n\nThe assistance is available to Malaysian citizen pupils from Standard One to Form Five or equivalent who are enrolled in government schools (SK) and government-aided schools (SBK), private schools registered with the MOE, Sekolah Agama Rakyat and state religious schools registered with the respective state religious authorities, as well as PERMATA Colleges under the supervision of the MOE’s PERMATA division.\n\nAlso eligible are students at Sekolah Bimbingan Jalinan Kasih under the supervision of the MOE’s Daily School Management Division (BPSH), Integrity Schools (SI) and Henry Gurney Schools under the supervision of the Malaysian Prisons Department, MARA Junior Science Colleges (MRSM) under MARA, and the Royal Military College under the supervision of the Ministry of Defence.\n\n“The MOE remains committed to ensuring that students’ welfare and families’ well-being continue to be prioritised in its efforts to strengthen access to quality education for all,” the statement said.",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "吉隆坡，12月16日（Bernama）——从下个学年开始，小学生将获得的开学援助（BAP）将从之前的150令吉增加至200令吉，全国将有523万名小学生受益。\n\n教育部今日在一份声明中表示，总额为10.45亿令吉的一次性现金援助将不分家长或监护人的收入水平，发放给所有马来西亚学生，以减轻家庭在年初支付学校费用的经济负担。\n\n教育部表示，开学援助将于1月10日开始分发给A组州属学校，1月11日开始分发给B组州属学校，并将持续到2月28日。\n\n“开学援助将以现金形式通过学校与家长或监护人的交流会发放。”\n\n“这种面对面的发放方式在学校进行，可以让家长更深入地了解孩子的教育进展，同时提供一个与教师讨论和寻求学习及纪律问题建议的机会，以支持学生的全面发展。””，它补充道。\n\n该援助适用于马来西亚公民小学生，从一年级到五年级或同等年级，就读于政府学校（SK）、政府资助学校（SBK）、教育部注册的私立学校、华文学校和宗教学校，以及教育部PERMATA部门监管的PERMATA学院。\n\n此外，马来西亚教育部日常学校管理司（BPSH）监督下的爱心辅导学校（Sekolah Bimbingan Jalinan Kasih）、清廉学校（SI）和马来西亚监狱部门监督下的亨利·古纳伊学校（Henry Gurney Schools）、马来西亚伊斯兰理科学院（MARA Junior Science Colleges，简称MRSM）以及国防部监督下的皇家军事学院的学生也符合资格。\n\n声明说：‘教育部仍然致力于确保学生的福祉和家庭的福祉在其努力提高所有学生获得高质量教育的机会时得到优先考虑。’",
-      "tags": [
-        "教育部",
-        "BAP"
-      ],
-      "entities": [
-        "教育部",
-        "BAP",
-        "5.23万小学生"
-      ],
-      "detail_points": [
-        "全国相关万小学生将获相关令吉开学援助，比去年增加相关令吉，总额相关亿令吉",
-        "援助将分阶段发放，从1月10日开始，持续至2月28日",
-        "援助对象包括政府学校、政府资助学校、私立学校、宗教学校及军警学校的学生",
-        "此举旨在减轻家庭负担，支持学生全面发展"
-      ],
-      "direct_url": "http://www.bernama.com/en/news.php?id=2648989",
-      "related_sources": [
-        {
-          "source_name": "马新社 Bernama（英文）",
-          "url": "http://www.bernama.com/en/news.php?id=2648989"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "29d165baca9a40ff"
-      ],
-      "local_image": ""
-    },
-    {
-      "id": "d36d9c6db08fb608",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/16/fahmi-form-six-students-to-receive-rm2500-annual-aid-rm200-school-assistance-from-jan-10/247425",
-      "source_id": "malaymail_my",
-      "source_name": "Malay Mail 国内政经",
-      "lang": "en",
-      "raw_title": "Fahmi: Form Six students to receive RM2,500 annual aid, RM200 school assistance from Jan 10",
-      "raw_summary": "KUALA LUMPUR, Dec 16 — Form Six students nationwide will receive an annual cash allowance of RM2,500 starting next year,...",
-      "image_url": "https://www.malaymail.com/malaymail/uploads/images/2026/12/16/380052.webp",
-      "published_at": "2026-12-16T08:28:00+00:00",
-      "fetched_at": "2026-12-16T11:52:47.131937+00:00",
-      "category_hint": "politics",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "society",
-      "title": "马来西亚将为六年级学生提供年度补助",
-      "summary": "马来西亚政府决定从，为六年级学生提供每年2500令吉的补助。",
-      "importance": 3,
-      "tags_json": "[\"Fahmi Fadzil\", \"Fadhlina Sidek\"]",
-      "shock_level": "medium",
-      "sentiment": "positive",
-      "sentiment_score": 0.5,
-      "policy_flag": true,
-      "entities_json": "[\"Fahmi Fadzil\", \"Fadhlina Sidek\"]",
-      "first_shown_date": "2026-12-16",
-      "body_text": "KUALA LUMPUR, Dec 16 — Form Six students nationwide will receive an annual cash allowance of RM2,500 starting next year, unity government spokesman Datuk Seri Fahmi Fadzil announced today.\n\nFahmi, who is also communications minister, said the allocation was proposed by Education Minister Datuk Seri Fadhlina Sidek and endorsed during today’s Cabinet meeting.\n\n“Starting next year, an annual allowance of RM2,500 will be provided to all Form Six students and distributed according to the mechanism already announced by the Education Ministry,” Fahmi told reporters at his weekly post-Cabinet media briefing.\n\nThe Education Ministry will disburse the RM2,500 sum in three staged instalments, beginning in the first semester of the upcoming school year.\n\n“The government believes that this latest initiative, in addition to other forms of assistance schemes through the Education Ministry, reflects on the ongoing commitment to easing the financial burden on families and ensuring that student welfare and access to education remain protected,” he said.\n\nRM200 Early Schooling Aid distribution from Jan 10\n\nFahmi also said the RM200 Early Schooling Aid (BAP) per student would begin to be distributed on January 10, 2027, for schools in Group A states, followed by January 11 for schools in Group B states.\n\nThe distribution will continue until February 28, 2027.\n\nGroup A comprises Johor, Kedah, Kelantan and Terengganu, while Group B covers the remaining states and federal territories.\n\n“The BA amounts to RM200 per child. Parents are encouraged to meet with teachers at the school to obtain the necessary information and establish a line of communication between families and the school.\n\n“The presence of parents at the school during this session provides an opportunity to establish an initial communication between families and the school, in addition to facilitating the distribution of available assistance,” Fahmi said.\n\n* Editor’s note: An earlier version of this article contained an error which has since been rectified.",
-      "summary_basis": "fulltext",
-      "detail_zh": "[\"马来西亚将从2027年起为六年级学生提供每年2500令吉的现金补助。\", \"补助将分三个阶段发放，从新学年的第一学期开始。\", \"该措施旨在减轻家庭负担，确保学生福利和教育机会不受影响。\", \"早前的200令吉早教援助将于2027年1月10日开始分发。\"]",
-      "resolved_url": "",
-      "body_zh": "吉隆坡，12月16日 — 从明年开始，全国六年级学生将获得每年2500令吉的现金补助，联合政府发言人拿督斯里法米·法兹尔宣布称。\n\n法米同时也是通讯部长，他表示这一分配是由教育部长拿督斯里法兹利·赛迪提议，并在今天的内阁会议上获得批准。\n\n“从明年开始，全国六年级学生将获得每年2500令吉的补助，并根据教育部门已经宣布的机制进行分配。”法米在每周内阁会议后的记者会上对记者说。\n\n教育部门将分三个阶段发放2500令吉，从即将开始的新学年的第一学期开始。\n\n“政府认为，除了教育部门提供的其他形式的援助计划外，这一最新举措反映了政府持续致力于减轻家庭的经济负担，并确保学生的福利和教育机会得到保护。”他说。\n\n从1月10日起发放200令吉早期教育援助金\n\n法希米还表示，从2027年1月10日起，A组州属的学校将开始发放每位学生的200令吉早期教育补助（BAP），随后B组州属的学校将在1月11日开始发放，直至2月28日结束。\n\nA组州属包括柔佛、吉打、吉兰丹和特兰安努，B组则涵盖其余州属和联邦直辖区。\n\n“BAP的金额为每位儿童200令吉。家长被鼓励与学校教师会面，获取必要的信息，并建立家庭与学校之间的沟通渠道。”法希米说。\n\n“家长在此次会议期间出现在学校，为家庭与学校之间建立初步沟通提供了机会，同时也有助于发放可用的援助。”法希米补充道。”]}\nassistant {\n\n编辑注：本文先前版本中存在错误，现已更正。",
-      "tags": [
-        "Fahmi Fadzil",
-        "Fadhlina Sidek"
-      ],
-      "entities": [
-        "Fahmi Fadzil",
-        "Fadhlina Sidek"
-      ],
-      "detail_points": [
-        "马来西亚将从2027年起为六年级学生提供每年2500令吉的现金补助。",
-        "补助将分三个阶段发放，从新学年的第一学期开始。",
-        "该措施旨在减轻家庭负担，确保学生福利和教育机会不受影响。",
-        "早前的200令吉早教援助将于2027年1月10日开始分发。"
-      ],
-      "direct_url": "https://www.malaymail.com/news/malaysia/2026/12/16/fahmi-form-six-students-to-receive-rm2500-annual-aid-rm200-school-assistance-from-jan-10/247425",
-      "related_sources": [
-        {
-          "source_name": "Malay Mail 国内政经",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/16/fahmi-form-six-students-to-receive-rm2500-annual-aid-rm200-school-assistance-from-jan-10/247425"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "d36d9c6db08fb608"
-      ],
-      "local_image": "images/d36d9c6db08fb608.webp"
-    },
-    {
-      "id": "88008b1d51172770",
-      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/16/goldman-sachs-shifts-fed-rate-hike-forecast-to-january-after-williams-remarks",
-      "source_id": "fmt_biz",
-      "source_name": "FMT Business",
-      "lang": "en",
-      "raw_title": "Goldman Sachs shifts Fed rate hike forecast to January after Williams’ remarks",
-      "raw_summary": "The Wall Street brokerage expects the Federal Reserve's final rate increase in January instead of March after New York Fed president John Williams signalled slower monetary policy tightening.",
-      "image_url": "https://media.freemalaysiatoday.com/v3/2026/12/1f6415b5-7aee-422b-ba9c-9080e3842577-AFP__20240507__2151203860__v4__MidRes__MilkenInstituteSGlobalConferenceHeldInBev.jpg",
-      "published_at": "2026-12-16T05:49:04+00:00",
-      "fetched_at": "2026-12-16T11:52:47.131937+00:00",
-      "category_hint": "economy",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "高盛调整美联储加息预期至1月",
-      "summary": "高盛将美联储加息预期从3月提前至1月，认为通胀仍然过高，风险偏向于上行。",
-      "importance": 3,
-      "tags_json": "[\"Goldman Sachs\", \"Fed rate hike\"]",
-      "shock_level": "medium",
-      "sentiment": "negative",
-      "sentiment_score": 0.4,
-      "policy_flag": true,
-      "entities_json": "[\"Goldman Sachs\", \"Fed rate hike\", \"January\"]",
-      "first_shown_date": "2026-12-16",
-      "body_text": "The Wall Street brokerage’s Tuesday forecast – a hike in January instead of March – contrasts with those of its peers, most of which expect the Fed to continue hiking rates through March, with Morgan Stanley projecting further tightening through April.\n\nWilliams warned that inflation remained “persistently too high” and that risks were tilted to the upside.\n\n“President Williams’ speech suggests that the Fed leadership is less likely than we had thought to push for continuing to hike at an every-other-meeting pace,” Goldman strategists said in a note.\n\nIt did not specify the size of the increase although Goldman had earlier expected a quarter-point hike in March.\n\nLast week, the US central bank raised its benchmark interest rate by a quarter of a percentage point to a range of 4.00%-4.25%.\n\nFed officials also projected at least another half of a percentage point worth of rate increases for next year.\n\nWilliams also said it would likely take until 2029 to get inflation back to 2% and that price pressures would likely ebb to 2.5% next year.\n\nIn November, he saw inflation back on target in 2028.\n\nUS producer prices eased in November, data on Tuesday showed, but an increase in the cost of services suggested inflation could stay elevated for a while.\n\nTraders see an 82% chance of a rate hike in January, according to CME’s FedWatch Tool.\n\nStay current - Follow FMT on WhatsApp, Google news and Telegram",
-      "summary_basis": "fulltext",
-      "detail_zh": "[\"高盛将美联储首次加息时间预期从3月提前至1月，与多数同行预期不符；\", \"美联储主席威廉姆斯表示通胀仍然过高，且上行风险偏高；\", \"美联储预计明年至少还将加息相关个基点；\", \"市场预期1月加息概率达82%，显示市场对美联储紧缩政策的预期增强。\"]",
-      "resolved_url": "",
-      "body_zh": "高盛周二的预测——1月加息而非3月加息——与同行们的预期形成对比，后者大多预计美联储将在3月继续加息，摩根士丹利则预计加息将持续到4月。\n\n威廉斯警告称，通胀仍然“居高不下”，风险倾向于上行。\n\n‘威廉斯总统的讲话表明，美联储领导层继续每两次会议加息一次的可能性比我们预期的要小，’高盛策略师在一份报告中表示。',\n\n威廉姆斯还表示，可能要到2029年才能将通胀率拉回到2%，并且明年价格压力可能会降至2.5%左右。”，\n\n{'paragraphs_zh': ['11月的数据表明，美国生产者价格在11月有所缓解，但服务成本的上涨表明通胀可能在一段时间内保持高位。”，', {'paragraphs_zh': ['据CME的FedWatch工具显示，交易员预计1月份有82%的可能性加息。”，', {'paragraphs_zh': ['请保持关注 - 请在WhatsApp、Google新闻和Telegram上关注FMT。”，', {'paragraphs_zh': ['根据CME的FedWatch工具，交易员预计1月份有82%的可能性加息。', '请保持关注 - 请在WhatsApp、Google新闻和Telegram上关注FMT。']}]}]}]}",
-      "tags": [
-        "Goldman Sachs",
-        "Fed rate hike"
-      ],
-      "entities": [
-        "Goldman Sachs",
-        "Fed rate hike",
-        "January"
-      ],
-      "detail_points": [
-        "高盛将美联储首次加息时间预期从3月提前至1月，与多数同行预期不符；",
-        "美联储主席威廉姆斯表示通胀仍然过高，且上行风险偏高；",
-        "美联储预计明年至少还将加息相关个基点；",
-        "市场预期1月加息概率达82%，显示市场对美联储紧缩政策的预期增强。"
-      ],
-      "direct_url": "https://www.freemalaysiatoday.com/category/business/2026/12/16/goldman-sachs-shifts-fed-rate-hike-forecast-to-january-after-williams-remarks",
-      "related_sources": [
-        {
-          "source_name": "FMT Business",
-          "url": "https://www.freemalaysiatoday.com/category/business/2026/12/16/goldman-sachs-shifts-fed-rate-hike-forecast-to-january-after-williams-remarks"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "88008b1d51172770"
-      ],
-      "local_image": "images/88008b1d51172770.jpg"
-    },
-    {
-      "id": "152a4cd6ed6dfd4e",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYmQ3cElPU0NCUVZlMVM3MnI4ZWgxLVg0SjhUNGJ3UlVzSDVKLVJkOXFYTVZyRGV0UGV0RnY1eFQ3alZTZ0FmUUtyVC1OdjhIRzdrRmtobDk2dWV6ck9LYTJuNmo5Z1J0a3V3VmVibWVRbVJ4YU96Y0tkcEpQMVdETjFiQVoydVl0aWh0T2dzYk1tNC15UGUycGN3dlYxUVBoNUxpVXJLTGpXOVRs?oc=5",
+      "id": "1ea7993905b11fdc",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNV0R3empDYlZRXzN4SDU5VHJEQkRBdk9mU3U5NDQyNXFwbTJZM3VfU1RnZG44SlIyS0Z5dmlLdFIyeEptTy03UC01OVo2c1I2N1VnWjQtZFF0c0V6a0Vybm1tOWRDMXBEWnR6cUhSczF1UkliR3RmWUhSNjl0N1hsdXk5SFdzejZKaXFCVjJsUW5yQ2l3?oc=5",
       "source_id": "gnews_en_politics",
-      "source_name": "FMT Business",
+      "source_name": "Bioengineer.org",
       "lang": "en",
-      "raw_title": "MACC must investigate jungle railway contracts",
+      "raw_title": "Malaysia Case Study Finds Reform Mandates Do Not Ensure Execution",
       "raw_summary": "",
-      "image_url": "https://www.bing.com/th?id=ONUT.Nv4dj_vMFLBsyz8fizmquQ&pid=News&w=800&h=450&c=14",
-      "published_at": "2026-12-16T00:00:00+00:00",
-      "fetched_at": "2026-12-16T04:38:03.250379+00:00",
+      "image_url": "https://www.bing.com/th?id=ONUT.K-_Pq1hdsyBqHGEViFlL6A&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-16T18:51:23+00:00",
+      "fetched_at": "2026-12-16T19:45:15.665177+00:00",
       "category_hint": "politics",
       "processed": 1,
       "processed_mode": "llm",
       "is_relevant": 1,
       "category": "politics",
-      "title": "反贪会须调查丛林铁路合约",
-      "summary": "律师Faizal Rahman建议反贪会调查与丛林铁路合约相关的项目。",
-      "importance": 3,
-      "tags_json": "[\"MACC\", \"Faizal Rahman\"]",
+      "title": "马来西亚改革令执行不力",
+      "summary": "马来西亚一项研究发现，改革令并不确保执行到位。",
+      "importance": 4,
+      "tags_json": "[\"马来西亚\"]",
       "shock_level": "medium",
       "sentiment": "neutral",
       "sentiment_score": 0.3,
       "policy_flag": true,
-      "entities_json": "[\"MACC\", \"Faizal Rahman\", \"丛林铁路合约\"]",
-      "first_shown_date": "2026-12-16",
-      "body_text": "Stop blaming the rain – that was the message in a well-written article published by FMT on Dec 13, highlighting Malaysia’s persistent failure to plan and manage development projects in harmony with nature.\n\nThe article also touched on the billions of ringgit spent on post-disaster relief, repairs and rehabilitation following major floods. However, another dimension deserves equally serious attention: what happens to the billions allocated for rehabilitation when the contractors entrusted with the work fail to deliver?\n\nThe rehabilitation of the East Coast railway line in Kelantan, commonly referred to as the jungle railway, provides a particularly troubling example. Just because it is located away from the public view in the remote areas of Kelantan, it does not mean that the ministry responsible can sweep it under the carpet.\n\nAt least two successive contracts involving the same contractor have raised serious questions about procurement decisions, contract administration and the management of public funds in Malaysia.\n\nThe project involves Package C of the East Coast railway rehabilitation programme for Keretapi Tanah Melayu Bhd (KTMB), covering a 209km single-track railway between Gua Musang and Tumpat in Kelantan.\n\nThe scope of work was substantial and important to KTMB and its users. It included track rehabilitation and restoration, slope stabilisation and drainage improvements to prevent future washouts and minimise the risk of similar flood damage.\n\nThe transport ministry awarded the original contract in 2015, valued at RM301.4 million, to a private company.\n\nWork commenced in 2016, with completion scheduled for the second quarter of 2019.\n\nHowever, the project was never delivered as promised. By March 2022, the contract was nearly three years overdue and was eventually terminated because of the contractor’s failure to meet its obligations and completion targets.\n\nDespite the payments reportedly made, the rehabilitation works remained incomplete. That should have marked the end of the contractor’s involvement in the project. But incredibly, it was not.\n\nIn a decision that demands an explanation, the government subsequently reappointed the same contractor to undertake essentially the same rehabilitation works under a revised contract valued at RM185.74 million, with completion scheduled for August 2027.\n\nOne has to ask: what exactly was the justification for awarding the same deal to the same contractor that had already failed to deliver on the original RM301.4 million contract?\n\nSome serious questions need to be asked. Was there a proper performance assessment? Were the reasons for the original failure adequately investigated?\n\nWere the contractor’s financial and technical capabilities reassessed? Most importantly, who approved the decision to reinstate the contractor, and on what grounds?\n\nHave we not heard the old saying, once bitten, twice shy? Unfortunately, the “second bite at the cherry” appears to be heading in the same direction.\n\nIn October this year, physical progress under the revised RM185.74 million contract reportedly stood at only around 6%, against a scheduled progress of approximately 48%. That is an alarming shortfall.",
-      "summary_basis": "fulltext",
-      "detail_zh": "[\"反贪会需调查丛林铁路合约，多个合同延期且未完成，质疑采购决策、合同管理和资金管理。\", \"东海岸铁路线项目覆盖209公里，包括轨道修复、边坡稳定和排水改善。\", \"原合同于2015年签订，2016年开工，原定2019年第二季度完工，但至今未完成。\", \"政府重新任命原承包商，需解释原因。\"]",
-      "resolved_url": "https://www.freemalaysiatoday.com/category/opinion/2026/12/16/macc-must-investigate-jungle-railway-contracts",
-      "body_zh": "停止怪罪天气 – 这是12月13日《新海峡时报》上一篇写得很好的文章传达的信息，强调马来西亚在规划和管理发展项目时与自然和谐共存方面持续失败的问题。\n\n文章还提到了在重大洪水之后用于灾后救济、修复和恢复的数十亿林吉特。然而，另一个维度同样值得同样严肃的关注：当负责执行工作的承包商未能履行职责时，分配用于恢复的资金会发生什么？\n\n东海岸铁路线（通常称为丛林铁路）的恢复项目提供了一个特别令人担忧的例子。仅仅因为它位于远离公众视线的Kelantan偏远地区，并不意味着负责该部门可以将其置之不理。\n\n涉及同一承包商的两个连续合同引发了关于采购决策、合同管理以及马来西亚公共资金管理的重大质疑。\n\n该项目涉及东海岸铁路恢复计划中Keretapi Tanah Melayu Bhd（KTMB）的C包，覆盖从Gua Musang到Tumpat的209公里单轨铁路。\n\n工作范围相当广泛且对KTMB及其用户至关重要，包括轨道恢复和修复、边坡稳定以及排水改进，以防止未来发生冲刷并最大限度地减少类似洪水损害的风险。\n\n交通部在2015年将原合同授予了一家私营公司，合同价值3.014亿林吉特。\n\n工程于2016年开始，原定于2019年第二季度完工。\n\n然而，该项目从未按承诺交付。截至2022年3月，合同已逾期近3年，并因承包商未能履行其义务和完工目标而最终被终止。\n\n尽管据报道已支付了款项，但恢复工作仍未完成。承包商本应退出该项目。但令人难以置信的是，情况并非如此。\n\n政府随后在一项需要解释的决定中，重新任命了同一承包商，以在修订后的合同下承担几乎相同的恢复工作，合同价值1.8574亿林吉特，原定于2027年8月完工。\n\n必须问的是：为何要将同样的合同授予已经未能履行3.014亿林吉特原合同义务的同一承包商？",
-      "tags": [
-        "MACC",
-        "Faizal Rahman"
-      ],
-      "entities": [
-        "MACC",
-        "Faizal Rahman",
-        "丛林铁路合约"
-      ],
-      "detail_points": [
-        "反贪会需调查丛林铁路合约，多个合同延期且未完成，质疑采购决策、合同管理和资金管理。",
-        "东海岸铁路线项目覆盖209公里，包括轨道修复、边坡稳定和排水改善。",
-        "原合同于2015年签订，2016年开工，原定2019年第二季度完工，但至今未完成。",
-        "政府重新任命原承包商，需解释原因。"
-      ],
-      "direct_url": "https://www.freemalaysiatoday.com/category/opinion/2026/12/16/macc-must-investigate-jungle-railway-contracts",
-      "related_sources": [
-        {
-          "source_name": "FMT Business",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYmQ3cElPU0NCUVZlMVM3MnI4ZWgxLVg0SjhUNGJ3UlVzSDVKLVJkOXFYTVZyRGV0UGV0RnY1eFQ3alZTZ0FmUUtyVC1OdjhIRzdrRmtobDk2dWV6ck9LYTJuNmo5Z1J0a3V3VmVibWVRbVJ4YU96Y0tkcEpQMVdETjFiQVoydVl0aWh0T2dzYk1tNC15UGUycGN3dlYxUVBoNUxpVXJLTGpXOVRs?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "152a4cd6ed6dfd4e"
-      ],
-      "local_image": "images/152a4cd6ed6dfd4e.jpg"
-    },
-    {
-      "id": "b78b4f2e51e8d64f",
-      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/16/canada-brazil-mexico-to-deepen-trade-ties-after-g20-talks",
-      "source_id": "fmt_biz",
-      "source_name": "FMT Business",
-      "lang": "en",
-      "raw_title": "Canada, Brazil, Mexico to deepen trade ties after G20 talks",
-      "raw_summary": "The agreement underscores efforts by three of the Americas' largest economies to strengthen regional ties as US tariffs and trade policies disrupt longstanding commercial relationships.",
-      "image_url": "https://media.freemalaysiatoday.com/wp-content/uploads/2025/05/4e1c789b-luiz-inacio-lula-da-silva-16042025.webp",
-      "published_at": "2026-12-15T23:27:18+00:00",
-      "fetched_at": "2026-12-16T04:38:03.250379+00:00",
-      "category_hint": "economy",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "diplomacy",
-      "title": "加拿大、巴西、墨西哥在G20会谈后深化贸易关系",
-      "summary": "G20会谈后，加拿大、巴西、墨西哥同意深化贸易关系，以加强区域联系。",
-      "importance": 3,
-      "tags_json": "[\"加拿大\", \"巴西\"]",
-      "shock_level": "medium",
-      "sentiment": "positive",
-      "sentiment_score": 0.5,
-      "policy_flag": true,
-      "entities_json": "[\"加拿大\", \"巴西\", \"墨西哥\"]",
-      "first_shown_date": "2026-12-16",
-      "body_text": "The three nations, all hit by Trump’s trade measures, announced a new framework for cooperation following talks between Brazilian president Luiz Inacio Lula da Silva, Canadian prime minister Mark Carney and Mexican president Claudia Sheinbaum on the sidelines of a G20 summit hosted by the US.\n\nIn a joint statement, the leaders pledged to strengthen supply chains, expand investment and cooperate on food security, climate change and combating organized crime.\n\nThe agreement underscores efforts by three of the Americas’ largest economies to strengthen regional ties as Trump’s tariffs and trade policies disrupt longstanding commercial relationships.\n\n“We will seek to expand trade and investment among us,” Lula wrote on X, adding that the leaders planned to meet again in 2027.\n\nSheinbaum told reporters the agreement was not intended to oppose Washington, stressing that Mexico’s trade negotiations with the US were continuing.\n\n“We are continuing the negotiation work,” she said.\n\nUS Trade Representative Jamieson Greer said Washington and Mexico had held constructive talks and he hoped to reach an agreement before year-end.\n\nMexico is seeking relief from US tariffs on automobiles, steel and aluminium. Sheinbaum said on Monday that no interim agreement would be signed during the summit.\n\nCanada is also negotiating separately with Washington. Carney said ahead of the trilateral meeting that Ottawa would not accept a bad trade deal simply to help US automakers.\n\nCritical minerals emerged as a key area for cooperation, with the three countries pledging to develop more secure and diversified supply chains in a sector dominated by China and increasingly central to US industrial and national security policy.\n\n“Brazil, Canada, and Mexico possess strengths that can contribute to secure, sustainable, and diversified critical mineral value chains throughout the Americas,” the leaders said.\n\nThey also pledged to expand domestic processing and industrial capacity, seeking to capture more of the economic benefits of mining rather than simply exporting raw materials.\n\nThe initiative could provide another avenue for the three countries to develop mineral supply chains as Washington seeks to reduce reliance on China for materials used in electric vehicles, batteries and advanced technologies.\n\nThe leaders also reaffirmed their support for a rules-based international trading system and stronger multilateral cooperation, without directly criticising the US.\n\n“Together, Brazil, Canada, and Mexico will work to build a more resilient, competitive, sustainable, and prosperous inter-American region,” they said.\n\nThe leaders also confirmed that Mexico would hold the rotating G20 presidency in 2029, following Britain in 2027 and South Korea in 2028.\n\nStay current - Follow FMT on WhatsApp, Google news and Telegram",
-      "summary_basis": "fulltext",
-      "detail_zh": "[\"加拿大、巴西、墨西哥在G20会谈后宣布深化贸易关系，签署合作框架。\", \"三国承诺加强供应链、投资合作，关注食品、气候和反犯罪。\", \"加拿大、巴西、墨西哥寻求缓解美国关税，特别是在汽车、钢铁和铝方面。\", \"三国计划在关键矿物领域合作，开发更安全、多元化的供应链。\"]",
-      "resolved_url": "",
-      "body_zh": "加拿大、巴西和墨西哥这三个国家在特朗普的贸易措施影响下，在美国主办的G20峰会上与巴西总统路易斯·因纳乔·卢拉·达席瓦、加拿大总理马克·卡尼和墨西哥总统克劳迪娅·希恩鲍姆会晤后，宣布了一个新的合作框架。\n\n在一份联合声明中，领导人承诺加强供应链、扩大投资，并在粮食安全、气候变化和打击有组织犯罪方面进行合作。\n\n该协议突显了这三个美洲最大经济体为加强区域联系而做出的努力，因为特朗普的关税和贸易政策扰乱了长期存在的商业关系。\n\n‘我们将寻求在彼此之间扩大贸易和投资，’卢拉在X上写道，并补充说领导人计划在2027年再次会面。\n\n希恩鲍姆在记者会上表示，该协议并非旨在反对华盛顿，强调墨西哥与美国的贸易谈判仍在继续。\n\n‘我们仍在继续进行谈判工作，’她说。\n\n美国贸易代表杰米森·格雷尔表示，华盛顿和墨西哥进行了建设性的会谈，并希望在年底前达成协议。\n\n墨西哥正在寻求缓解来自美国对汽车、钢铁和铝的关税。塞尼巴乌姆周一表示，在峰会上不会签署临时协议。\n\n加拿大也在与华盛顿单独谈判。卡尼在三边会议前表示，渥太华不会为了帮助美国汽车制造商而接受一个糟糕的贸易协议。\n\n关键矿产成为合作的关键领域，三国承诺在由中国主导且日益成为美国工业和国家安全政策核心的领域，发展更安全和多元化的供应链。\n\n“巴西、加拿大和墨西哥拥有能够为美洲地区的安全、可持续和多元化的关键矿产价值链做出贡献的优势。”领导人表示。\n\n他们还承诺扩大国内加工和工业生产能力，寻求从矿产开采中获得更多的经济利益，而不仅仅是出口原材料。",
-      "tags": [
-        "加拿大",
-        "巴西"
-      ],
-      "entities": [
-        "加拿大",
-        "巴西",
-        "墨西哥"
-      ],
-      "detail_points": [
-        "加拿大、巴西、墨西哥在G20会谈后宣布深化贸易关系，签署合作框架。",
-        "三国承诺加强供应链、投资合作，关注食品、气候和反犯罪。",
-        "加拿大、巴西、墨西哥寻求缓解美国关税，特别是在汽车、钢铁和铝方面。",
-        "三国计划在关键矿物领域合作，开发更安全、多元化的供应链。"
-      ],
-      "direct_url": "https://www.freemalaysiatoday.com/category/business/2026/12/16/canada-brazil-mexico-to-deepen-trade-ties-after-g20-talks",
-      "related_sources": [
-        {
-          "source_name": "FMT Business",
-          "url": "https://www.freemalaysiatoday.com/category/business/2026/12/16/canada-brazil-mexico-to-deepen-trade-ties-after-g20-talks"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "b78b4f2e51e8d64f"
-      ],
-      "local_image": "images/b78b4f2e51e8d64f.webp"
-    },
-    {
-      "id": "4ab98db497b499f5",
-      "url": "http://www.bernama.com/en/news.php?id=2648575",
-      "source_id": "bernama_en",
-      "source_name": "马新社 Bernama（英文）",
-      "lang": "en",
-      "raw_title": "World : Ops Ihsan Pledges Transparent, Timely Distribution Of RM20.7 Mln Palestine Aid",
-      "raw_summary": "KUALA LUMPUR, Dec 15 (Bernama) -- Ops Ihsan has pledged to ensure the transparent and timely distribution of RM20.7 million in humanitarian aid allocated by the Government of Malaysia for the Palestinian people.",
-      "image_url": "https://www.bernama.com/storage/photos/7d2ba9b1b6d39a9f64ba219f39738e4f6b215fc48c6fd-medium",
-      "published_at": "2026-12-15T19:46:11.200431+00:00",
-      "fetched_at": "2026-12-15T19:46:11.539506+00:00",
-      "category_hint": "politics",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "diplomacy",
-      "title": "Ops Ihsan承诺透明及时分配2070万林吉特巴勒斯坦援助",
-      "summary": "Ops Ihsan承诺将透明及时地分配2070万林吉特的巴勒斯坦人道主义援助，该援助由马来西亚政府提供。",
-      "importance": 3,
-      "tags_json": "[\"Ops Ihsan\", \"Malaysian Government\"]",
-      "shock_level": "medium",
-      "sentiment": "positive",
-      "sentiment_score": 0.7,
-      "policy_flag": true,
-      "entities_json": "[\"Ops Ihsan\", \"Malaysian Government\", \"Palestinian people\"]",
-      "first_shown_date": "2026-12-16",
-      "body_text": "KUALA LUMPUR, Dec 15 (Bernama) -- Ops Ihsan has pledged to ensure the transparent and timely distribution of RM20.7 million in humanitarian aid allocated by the Government of Malaysia for the Palestinian people.\n\nOps Ihsan expressed its deepest appreciation to the Government for the funding, which was announced in conjunction with the International Day of Solidarity with the Palestinian People on Nov 29.\n\nThe funding comprises RM16.9 million through the Humanitarian Trust Fund for the People of Palestine\n\n(AAKRP) and RM3.8 million from Yayasan Waqaf Malaysia (YWM).\n\nIt will support humanitarian work through Ops Ihsan, the United Nations Relief and Works Agency for Palestine Refugees in the Near East (UNRWA) and humanitarian programmes in Jordan.\n\nOps Ihsan Chairman Adjunct Prof Jismi Johari said the trust placed by the Government comes with great responsibility.\n\n“Families in Gaza are facing winter in tents and damaged shelters, and many have already been hit by recent flooding. Warmth, shelter and food cannot wait.\n\n“Ops Ihsan will ensure that every ringgit entrusted to us reaches those who need it most, as quickly as possible and with full transparency,” he said in a statement on Tuesday.\n\nIn light of this, Ops Ihsan is committed to delivering winter assistance without delay to affected families in Gaza, particularly women and children.\n\nThe assistance will include food and clean water, tents and shelter, blankets and winter clothing. It will also address health and education needs.\n\nOps Ihsan, which comprises 52 organisations involved in delivering humanitarian assistance in a structured and coordinated manner, said it will report transparently to the Government and the public on how the allocation was used.\n\nOps Ihsan also urged that humanitarian aid be allowed into Gaza without restriction and called on Malaysians to continue their prayers for their brothers and sisters in Gaza and the West Bank.\n\nThe public was also encouraged to keep contributing through AAKRP, managed by the Foreign Ministry, YWM and other official, legitimate channels, and to be wary of unverified fundraising appeals on social media, it said.\n\nEarlier, the Government of Malaysia, through the Foreign Ministry, contributed RM16.9 million in humanitarian assistance from the AAKRP, bringing the total humanitarian assistance disbursed and approved through the fund to RM108.97 million.\n\nForeign Minister Datuk Seri Mohamad Hasan presented the contributions at a ceremony held at Parliament on Tuesday.\n\nThe assistance comprises RM10 million for Ops Ihsan, US$1 million for UNRWA and US$670,000 for humanitarian and welfare programmes coordinated by the Palestine Affairs Unit (UHEP) of the Embassy of Malaysia in Jordan.\n\nAs at Nov 30, 2026, AAKRP had received RM118.59 million in contributions from the Malaysian public and corporate sector, reflecting Malaysia’s enduring solidarity with the Palestinian people.\n\nThe allocation channelled through Ops Ihsan will be distributed among nine Malaysian non-governmental organisations (NGOs) under its umbrella that are currently operating on the ground in Gaza.\n\nThey are Malaysian Humanitarian Aid and Relief (MAHAR), Global Peace Mission (",
-      "summary_basis": "fulltext",
-      "detail_zh": "[\"Ops Ihsan承诺透明及时分配2070万林吉特援助给巴勒斯坦人民。\", \"援助资金将通过AAKRP和YWM提供，支持联合国近东巴勒斯坦难民救济和工程处等组织的工作。\", \"Ops Ihsan将确保每一分钱都用于需要的人，并定期向政府和公众报告资金使用情况。\"]",
-      "resolved_url": "",
-      "body_zh": "吉隆坡，12月15日（Bernama）——Ops Ihsan 承诺确保政府拨款的2070万林吉特人道主义援助能够透明及时地分配给巴勒斯坦人民。\n\nOps Ihsan 对政府提供的资金表示最深切的感谢，这笔资金是在11月29日国际声援巴勒斯坦人民日宣布的。\n\n这笔资金包括通过巴勒斯坦人民人道信托基金（AAKRP）的1690万林吉特以及马来西亚伊斯兰信托基金会（YWM）的380万林吉特。\n\n这些资金将通过Ops Ihsan、近东巴勒斯坦难民联合国救济和工程处（UNRWA）以及在约旦的人道主义项目支持人道主义工作。\n\nOps Ihsan 主席Adjunct Prof Jismi Johari 表示，政府的信任伴随着巨大的责任。\n\n加沙的家庭正面临帐篷和受损庇护所中的寒冬，许多家庭已经受到最近洪水的影响。温暖、庇护和食物不能等待。\n\n‘Ops Ihsan 将确保每一分钱都尽快、透明地分配给最需要的人，’他在周二的一份声明中说。\n\n鉴于此，Ops Ihsan 承诺尽快向加沙受影响的家庭提供冬季援助，特别是妇女和儿童。\n\n援助将包括食物和清洁水、帐篷和庇护所、毯子和冬季衣物。还将解决健康和教育需求。\n\nOps Ihsan 由 52 个组织组成，这些组织以有组织和协调的方式提供人道主义援助，表示将向政府和公众透明地报告资金使用情况。\n\nOps Ihsan 还呼吁允许人道主义援助不受限制地进入加沙，并呼吁马来西亚人继续为加沙和西岸的兄弟姐妹祈祷。",
-      "tags": [
-        "Ops Ihsan",
-        "Malaysian Government"
-      ],
-      "entities": [
-        "Ops Ihsan",
-        "Malaysian Government",
-        "Palestinian people"
-      ],
-      "detail_points": [
-        "Ops Ihsan承诺透明及时分配2070万林吉特援助给巴勒斯坦人民。",
-        "援助资金将通过AAKRP和YWM提供，支持联合国近东巴勒斯坦难民救济和工程处等组织的工作。",
-        "Ops Ihsan将确保每一分钱都用于需要的人，并定期向政府和公众报告资金使用情况。"
-      ],
-      "direct_url": "http://www.bernama.com/en/news.php?id=2648575",
-      "related_sources": [
-        {
-          "source_name": "马新社 Bernama（英文）",
-          "url": "http://www.bernama.com/en/news.php?id=2648575"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "4ab98db497b499f5"
-      ],
-      "local_image": "images/4ab98db497b499f5.jpg"
-    },
-    {
-      "id": "0fb64bdd73e65e9f",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZnFiUkhVYW56LXBCTzVWODN3YjBxeElGNUV6ZVVBWkR0LWJXTWNoenUtV0FqZTFKSTNRZzJJTjNxaGdBNGFLOFN0eHdIcExPTllWelVrM2VLMGFyRGEwNm5pNFFDUnJubjM2cV9lUnVkMWlSUFZPaE9LdnRodV8tUFFNaXZ6Z1RwYjF5aW10ajFreURrSDNYdkhkbnZCM2JwM0tYNlZ6aDNQZlQxeC16Z1BNMlB1NEJjMU5YTG84Y3lkUQ?oc=5",
-      "source_id": "gnews_en_trade",
-      "source_name": "FMT Business",
-      "lang": "en",
-      "raw_title": "AGC says sufficient evidence to proceed with Penang rep’s trial",
-      "raw_summary": "",
-      "image_url": "https://media.freemalaysiatoday.com/wp-content/uploads/2026/02/df4ab681-fahmi-zainol-fb-pic-27226.webp",
-      "published_at": "2026-12-16T11:40:00+00:00",
-      "fetched_at": "2026-12-16T15:09:25.059940+00:00",
-      "category_hint": "economy",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "politics",
-      "title": "AGC表示有足够的证据继续对槟城代表进行审判",
-      "summary": "AGC表示有足够的证据继续对槟城代表进行审判，但未提供具体细节。",
-      "importance": 2,
-      "tags_json": "[\"AGC\"]",
-      "shock_level": "medium",
-      "sentiment": "neutral",
-      "sentiment_score": 0.4,
-      "policy_flag": true,
-      "entities_json": "[\"AGC\"]",
+      "entities_json": "[\"马来西亚\"]",
       "first_shown_date": null,
-      "body_text": "GEORGE TOWN: The Attorney-General’s Chambers said today there is sufficient evidence to continue prosecuting Pantai Jerejak assemblyman Fahmi Zainol over allegations that he assaulted his wife.\n\nFahmi, 35, pleaded not guilty on Feb 27 to voluntarily causing hurt to his wife, Nur Hidayah Abd Jabar, at their home in Bayan Lepas five days earlier.\n\nHis trial at the Balik Pulau magistrates’ court is scheduled to resume on Jan 12.\n\nPenang prosecution director Muna Jaafar told FMT the decision to charge Fahmi was made after the AGC’s prosecution division in Putrajaya reviewed the case.\n\n“Having examined all the evidence and facts, the department is satisfied that there is sufficient evidence to proceed with the case against the accused.\n\n“As such, the trial will continue,” she said in a written response to FMT.\n\nThis comes a day after Fahmi lodged a report with the Malaysian Anti-Corruption Commission, alleging double standards in the AGC’s handling of two domestic violence cases involving Penang assemblymen.\n\nFahmi had questioned why he was still facing trial when no charges were brought against another assemblyman who was investigated for allegedly assaulting his wife.\n\nOn Nov 30, Penang police chief Dennis Lim said the AGC had classified the other case as requiring no further action (NFA), adding that all parties involved had withdrawn their police reports.\n\nFahmi’s lawyer, Shamsher Singh Thind, had written to the AGC on the same day, saying his client’s wife had also withdrawn her police report and testified in court in August that her injuries were unintentional.\n\nHowever, Muna did not address FMT’s questions on the differences in the evidence or circumstances of the two cases that led to the separate decisions.\n\nFahmi was charged under Section 323 of the Penal Code, read with Section 326A, which carries a maximum jail term of two years, a fine of up to RM2,000, or both, upon conviction.\n\nFahmi was relieved of his duties as Penang’s state agrotechnology, food security and cooperative development committee chairman and suspended from all his PKR positions after being charged.\n\nHe was formerly the Penang PKR deputy chairman, Penang PKR Youth chief, PKR Youth election director, Permatang Pauh PKR Youth chief and a member of the Penang PKR state leadership council.",
+      "body_text": "Malaysia Case Study Finds Reform Mandates Do Not Ensure Execution\n\nA qualitative study of Malaysian health reform records found that formal policy ownership and high recognition of health system problems did not reliably translate into sustained, cross-agency execution. The researchers examined the 1Care for 1Malaysia initiative, the 2023 Health White Paper and two parliamentary inquiries held in 2025. Across these distinct episodes, agencies and committees addressed financing, medical costs and workforce governance, but responsibility for carrying reforms through multiple administrative stages remained distributed. The study describes this gap as a decoupling between design-stage ownership and operational stewardship. Its findings do not show that institutions were wholly inactive: the records document policy planning, public scrutiny and workforce adjustments. Instead, the analysis asks how visible problems and formal mandates can coexist with incomplete implementation pathways.\n\nThe authors use “colony-style institutional silence” as a process-oriented heuristic for examining this pattern. The term does not mean that officials coordinated secretly or that policy concerns went unspoken. It describes a possible field-level pattern in which individually understandable practices across organizations combine with weak ownership of execution. The researchers distinguish public recognition of a problem from an institution’s acceptance of responsibility for implementing a response. They also separate directly documented practices, such as a mandate being assigned or a decision deferred, from higher-level interpretations about how those practices interact. The framework is presented as a way to organize evidence about fragmented stewardship, not as a universal causal model of health reform failure or a measure of Malaysia’s health system performance.\n\nThe study is a qualitative historical case study combining theory-guided documentary analysis with process tracing. Its corpus included 55 publicly available documents dated across 1983 to 2025: 15 policy and planning documents, 10 parliamentary records, 15 stakeholder publications and 15 media reports. The researchers focused detailed analysis on the 1Care episode from 2009 to 2012 and the 2025 parliamentary inquiries, using the 2023 Health White Paper as a contextual baseline rather than as a separate focal case. The windows were treated as complementary views of reform activity, not as a continuous causal sequence. The authors say that linking one episode to another would require explicit documentary evidence, such as institutional references connecting decisions across time.\n\nResearchers coded textual passages using six categories. “Elephant-naming” tracked articulation of a policy problem, while “ownership claims” captured formal acceptance or assignment of implementation responsibility. Four other codes assessed hypothesized mechanisms: responsibility deflection, synchronized avoidance, false-signal amplification and ant-mill dynamics. The latter terms had demanding evidentiary thresholds. For example, parallel statements by agencies were not enough to establish synchronized avoidance; the resea",
       "summary_basis": "fulltext",
       "detail_zh": "",
-      "resolved_url": "https://www.freemalaysiatoday.com/category/nation/2026/12/16/agc-says-sufficient-evidence-to-proceed-with-penang-rep-s-trial",
-      "body_zh": "槟城：总检察署今天表示，有足够的证据继续对槟城代表法希米·扎因乌尔涉嫌家暴其妻子 Nur Hidayah Abd Jabar 的案件进行审判。\n\n35岁的法希米于2月27日对在Bayan Lepas家中五天前殴打妻子 Nur Hidayah Abd Jabar 的指控表示不认罪。\n\n法希米的审判将于1月12日在Balik Pulau地方法院恢复进行。\n\n槟城公诉人 Muna Jaafar 告诉《星报》，总检察署Putrajaya的公诉部门在审查此案后决定对法希米提出指控。\n\n“在审查所有证据和事实后，部门认为有足够的证据继续对被告进行起诉。”她在书面回复《星报》时说。\n\n“因此，审判将继续进行。”\n\n这发生在法希米向马来西亚反贪污委员会提交报告的第二天，指控AGC在处理两名槟城州议员涉及的家庭暴力案件中存在双重标准。\n\n法希米质疑为什么他仍在接受审判，而另一名被指控殴打妻子的州议员却没有被提起诉讼。\n\n11月30日，槟城警察局长林文信表示，AGC已将另一案件列为无需进一步行动（NFA），并指出所有涉及方均已撤回他们的警方报告。\n\n法希米的律师沙姆瑟·辛格·廷德在同一天向AGC发函，称他的客户妻子也已撤回警方报告，并在8月出庭作证称其伤势是无意造成的。\n\n然而，穆纳并未回答FMT关于两个案件证据或情况差异导致不同处理决定的问题。\n\n法希米因违反《刑法》第323条（读与第326A条），最高可判处两年监禁、罚款2000令吉或两者并罚。",
+      "resolved_url": "https://bioengineer.org/malaysia-case-study-finds-reform-mandates-do-not-ensure-execution/",
+      "body_zh": "马来西亚案例研究发现改革指令并不保证执行\n\n一项对马来西亚卫生改革记录的定性研究发现，正式的政策所有权和对卫生系统问题的高度认识，并不能可靠地转化为持续的、跨机构的执行。研究人员考察了2009年至2012年的1Care for 1Malaysia倡议、2023年的健康白皮书以及2025年的两次议会调查。在这几个不同的时期，机构和委员会讨论了资金、医疗费用和劳动力治理问题，但将改革贯穿多个行政阶段的责任却分散开来。研究描述了设计阶段的所有权与运营监护之间的脱节。研究结果并未显示机构完全无所作为：记录中记载了政策规划、公众监督和劳动力调整。相反，分析探讨了显而易见的问题和正式指令如何与不完整的实施路径共存的问题。\n\n作者使用“殖民式机构沉默”作为过程导向的启发性概念来研究这一模式。这一术语并不意味着官员们秘密协调或政策关切未被提及。它描述了一种可能的领域层面模式，在这种模式中，组织内可理解的做法结合了执行所有权的薄弱。研究人员区分了对问题的公众认识与机构接受实施响应的责任。他们还区分了直接记录的做法，如指令被分配或决策被推迟，以及更高层次的关于这些做法如何互动的解释。该框架被呈现为组织关于碎片化监护权的证据的一种方式，而不是健康改革失败的普遍因果模型，也不是衡量马来西亚卫生系统绩效的指标。\n\n该研究是一项定性的历史案例研究，结合了理论指导下的文件分析和过程追踪。其文献库包括1983年至2025年间55份公开可用的文件：15份政策和规划文件、10份议会记录、15份利益相关者出版物和15份媒体报告。研究人员将详细分析集中在2009年至2012年的1Care时期和2025年的议会调查上，将2023年的健康白皮书作为背景基准，而不是单独的焦点案例。这些窗口被视为改革活动的互补视角，而不是连续的因果序列。作者表示，将一个时期与另一个时期联系起来需要明确的文件证据，例如机构间连接决策的时间性参考。\n\n研究人员使用六类对文本段落进行了编码。“大象命名”追踪了政策问题的表述，而“所有权主张”则捕捉了正式接受或分配实施责任的情况。其他四种编码评估了假设的机制：责任转移、同步回避、虚假信号放大和磨坊效应。后三种术语设定了较高的证据门槛。例如，机构间的平行陈述不足以证明同步回避；研究结果仅表明了平行陈述的存在，但未证明同步回避的发生。",
       "tags": [
-        "AGC"
+        "马来西亚"
       ],
       "entities": [
-        "AGC"
+        "马来西亚"
       ],
       "detail_points": [
-        "AGC表示有足够的证据继续对槟城代表Fahmi Zainol进行审判",
-        "Fahmi被控在家中对其妻子造成伤害，他否认指控",
-        "案件将于1月12日在Balik Pulau地方法院开庭",
-        "Fahmi此前质疑为何自己仍在受审，而另一名议员的案件被撤销"
+        "马来西亚健康改革存在设计与执行脱节问题，政策制定与执行责任分散，导致改革措施未能持续实施。",
+        "研究通过理论指导的文件分析和过程追踪，结合1983年至2025年的55份公开文件，揭示了机构间执行责任的分散。",
+        "研究指出，虽然机构普遍认识到了问题，但并未完全承担起执行责任，导致改革措施未能完全落实。",
+        "研究提出“殖民式机构沉默”概念，描述了组织间可理解的实践与执行责任分散的结合。"
       ],
-      "direct_url": "https://www.freemalaysiatoday.com/category/nation/2026/12/16/agc-says-sufficient-evidence-to-proceed-with-penang-rep-s-trial",
+      "direct_url": "https://bioengineer.org/malaysia-case-study-finds-reform-mandates-do-not-ensure-execution/",
       "related_sources": [
         {
-          "source_name": "FMT Business",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZnFiUkhVYW56LXBCTzVWODN3YjBxeElGNUV6ZVVBWkR0LWJXTWNoenUtV0FqZTFKSTNRZzJJTjNxaGdBNGFLOFN0eHdIcExPTllWelVrM2VLMGFyRGEwNm5pNFFDUnJubjM2cV9lUnVkMWlSUFZPaE9LdnRodV8tUFFNaXZ6Z1RwYjF5aW10ajFreURrSDNYdkhkbnZCM2JwM0tYNlZ6aDNQZlQxeC16Z1BNMlB1NEJjMU5YTG84Y3lkUQ?oc=5"
-        },
-        {
-          "source_name": "FMT Nation",
-          "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/16/agc-says-sufficient-evidence-to-proceed-with-penang-rep-s-trial"
+          "source_name": "Bioengineer.org",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNV0R3empDYlZRXzN4SDU5VHJEQkRBdk9mU3U5NDQyNXFwbTJZM3VfU1RnZG44SlIyS0Z5dmlLdFIyeEptTy03UC01OVo2c1I2N1VnWjQtZFF0c0V6a0Vybm1tOWRDMXBEWnR6cUhSczF1UkliR3RmWUhSNjl0N1hsdXk5SFdzejZKaXFCVjJsUW5yQ2l3?oc=5"
         }
       ],
-      "source_count": 2,
+      "source_count": 1,
       "merged_ids": [
-        "0fb64bdd73e65e9f",
-        "d85feb3aa35c9063"
+        "1ea7993905b11fdc"
       ],
-      "local_image": "images/0fb64bdd73e65e9f.webp"
+      "local_image": "images/1ea7993905b11fdc.jpg"
     },
     {
-      "id": "8a88e52a16db14f1",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMXdGZ1FqZXRzd280TmxIWXVCUGR6clZXYW05dGljSTU0eVFua1lyWG1TYnVVVzhWa1U5c1kxUUZQcDZoWGdES2E2ZFFuNDNwNHR0eVBhV2pYUHhodVdIOUZhbVFQZHNOMGhJZTRJSEM3eW5MWVpQUUZVcV8xYi0xYVFUem5nelhtZXVpTXJ4OGUzQWc?oc=5",
-      "source_id": "gnews_en_trade",
+      "id": "9cf716382b0a7713",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQ0ZUd3o3dGFrclVnMHBlZm5QVk9weWVPOTVwdjVNVktVNFVxRThiVnlLNFpQSzNOOHVENUw5cEh5cGFOTWd1NjdER0VWRDF3SkdacE03S2E1Z1VleE4wMjNOWnoyQjRyYVFwUHhRaG9DcXRqOWJWel9RXzQ1dm5sd3V3bHBkYzFQcWthcXcyU0l2Zw?oc=5",
+      "source_id": "gnews_en_politics",
       "source_name": "The Sun Malaysia",
       "lang": "en",
-      "raw_title": "Malaysia remains committed to carbon tax, but timing crucial: Anwar",
+      "raw_title": "Too early to demand resignations over RMAF security breach: Anwar",
       "raw_summary": "",
       "image_url": "",
-      "published_at": "2026-12-16T11:35:56+00:00",
-      "fetched_at": "2026-12-16T15:09:25.059940+00:00",
-      "category_hint": "economy",
+      "published_at": "2026-12-16T16:36:36+00:00",
+      "fetched_at": "2026-12-16T19:45:15.665177+00:00",
+      "category_hint": "politics",
       "processed": 1,
       "processed_mode": "llm",
       "is_relevant": 1,
-      "category": "ecology",
-      "title": "安瓦尔表示马来西亚将坚持实施碳税，但时机至关重要",
-      "summary": "马来西亚财政部长安瓦尔表示，尽管面临挑战，马来西亚仍致力于实施碳税，但实施时机至关重要。",
-      "importance": 2,
+      "category": "politics",
+      "title": "安瓦尔：目前尚早要求辞职以应对空军安全漏洞",
+      "summary": "马来西亚总理安瓦尔表示，目前尚早要求辞职以应对空军安全漏洞。",
+      "importance": 4,
       "tags_json": "[\"安瓦尔·易卜拉欣\"]",
       "shock_level": "medium",
       "sentiment": "neutral",
-      "sentiment_score": 0.4,
+      "sentiment_score": 0.3,
       "policy_flag": true,
       "entities_json": "[\"安瓦尔·易卜拉欣\"]",
       "first_shown_date": null,
@@ -1493,138 +293,74 @@
         "安瓦尔·易卜拉欣"
       ],
       "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMXdGZ1FqZXRzd280TmxIWXVCUGR6clZXYW05dGljSTU0eVFua1lyWG1TYnVVVzhWa1U5c1kxUUZQcDZoWGdES2E2ZFFuNDNwNHR0eVBhV2pYUHhodVdIOUZhbVFQZHNOMGhJZTRJSEM3eW5MWVpQUUZVcV8xYi0xYVFUem5nelhtZXVpTXJ4OGUzQWc?oc=5",
+      "direct_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQ0ZUd3o3dGFrclVnMHBlZm5QVk9weWVPOTVwdjVNVktVNFVxRThiVnlLNFpQSzNOOHVENUw5cEh5cGFOTWd1NjdER0VWRDF3SkdacE03S2E1Z1VleE4wMjNOWnoyQjRyYVFwUHhRaG9DcXRqOWJWel9RXzQ1dm5sd3V3bHBkYzFQcWthcXcyU0l2Zw?oc=5",
       "related_sources": [
         {
           "source_name": "The Sun Malaysia",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMXdGZ1FqZXRzd280TmxIWXVCUGR6clZXYW05dGljSTU0eVFua1lyWG1TYnVVVzhWa1U5c1kxUUZQcDZoWGdES2E2ZFFuNDNwNHR0eVBhV2pYUHhodVdIOUZhbVFQZHNOMGhJZTRJSEM3eW5MWVpQUUZVcV8xYi0xYVFUem5nelhtZXVpTXJ4OGUzQWc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQ0ZUd3o3dGFrclVnMHBlZm5QVk9weWVPOTVwdjVNVktVNFVxRThiVnlLNFpQSzNOOHVENUw5cEh5cGFOTWd1NjdER0VWRDF3SkdacE03S2E1Z1VleE4wMjNOWnoyQjRyYVFwUHhRaG9DcXRqOWJWel9RXzQ1dm5sd3V3bHBkYzFQcWthcXcyU0l2Zw?oc=5"
         }
       ],
       "source_count": 1,
       "merged_ids": [
-        "8a88e52a16db14f1"
+        "9cf716382b0a7713"
       ],
       "local_image": ""
     },
     {
-      "id": "6fb8bb8c0e045226",
-      "url": "http://www.bernama.com/en/news.php?id=2648556",
-      "source_id": "bernama_en",
-      "source_name": "马新社 Bernama（英文）",
+      "id": "b0b5fb8d79aa85aa",
+      "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/17/61-drug-smuggling-cases-linked-to-malaysia-detected-overseas",
+      "source_id": "fmt_nation",
+      "source_name": "FMT Nation",
       "lang": "en",
-      "raw_title": "World : Bernama Editor-in-chief: AI Driving JournalismÃ¢ÂÂs Shift From Gatekeeping To Verification And Navigation",
-      "raw_summary": "KUALA LUMPUR, Dec 15 (Bernama) -- Media organisations must embrace artificial intelligence (AI) and adapt to technological changes to remain relevant as journalism evolves from traditional gatekeeping towards verification and navigation, says Malaysian National News Agency (Bernama) Editor-in-Chief Datuk Arul Rajoo Durar Raj.",
-      "image_url": "https://www.bernama.com/storage/photos/17f6d5ec5ee676c581277e7230c418906b216ae61d7b5-medium",
-      "published_at": "2026-12-15T19:46:11.200863+00:00",
-      "fetched_at": "2026-12-15T19:46:11.539506+00:00",
+      "raw_title": "61 drug smuggling cases linked to Malaysia detected overseas",
+      "raw_summary": "The home ministry says foreign authorities seized 1.9 tonnes of drugs worth RM87.55 million and arrested 85 people this year.",
+      "image_url": "https://storage.googleapis.com/fmt-media-ecb9/v3/2026/07/d1911822-1e64-4ecb-b6cb-6ea4ddba8718-polis-klia-bernama-310726-2.webp",
+      "published_at": "2026-12-16T16:00:00+00:00",
+      "fetched_at": "2026-12-16T19:45:15.665177+00:00",
       "category_hint": "politics",
       "processed": 1,
       "processed_mode": "llm",
       "is_relevant": 1,
-      "category": "culture",
-      "title": "马新社社长：AI推动新闻业从守门人向验证和导航转变",
-      "summary": "马新社社长表示媒体组织应拥抱AI，适应技术变革，以适应新闻业从传统守门人向验证和导航的转变。",
-      "importance": 3,
-      "tags_json": "[\"马新社\"]",
-      "shock_level": "low",
-      "sentiment": "positive",
-      "sentiment_score": 0.5,
+      "category": "society",
+      "title": "马来西亚85人因毒品走私被捕",
+      "summary": "马来西亚85人因毒品走私被捕，其中69人为男性，16人为女性。",
+      "importance": 4,
+      "tags_json": "[\"马来西亚\"]",
+      "shock_level": "medium",
+      "sentiment": "negative",
+      "sentiment_score": 0.3,
       "policy_flag": true,
-      "entities_json": "[\"马新社\"]",
-      "first_shown_date": "2026-12-16",
-      "body_text": "KUALA LUMPUR, Dec 15 (Bernama) -- Media organisations must embrace artificial intelligence (AI) and adapt to technological changes to remain relevant as journalism evolves from traditional gatekeeping towards verification and navigation, says Malaysian National News Agency (Bernama) Editor-in-Chief Datuk Arul Rajoo Durar Raj.\n\nHe said the emergence of the internet and social media platforms had been the most significant development in media discourse over the past two decades, bringing both opportunities and challenges to the global media landscape.\n\n“The most significant development in media discourse over the past 20 years has been the emergence of the internet and social media platforms. These have introduced a new dimension to the media landscape, bringing both positive developments and new challenges,” he said in an exclusive interview with TV BRICS.\n\nArul Rajoo said the COVID-19 pandemic in 2020 had also significantly transformed media operations, with movement restrictions forcing organisations worldwide to explore new ways of sustaining their operations.\n\n“The COVID-19 pandemic in 2020 became one of the most significant events to change how the media operate. With movement restrictions imposed around the world, media organisations had to find new ways to survive, including creative collaborations, a greater focus on digital reporting and data sharing.\n\n“For BERNAMA, the pandemic underscored the importance of remaining a 'trusted source' amid the global influx of information,” he said.\n\nOn the changing role of journalism, he said the industry had moved beyond its traditional function of selecting and filtering information, with greater emphasis now placed on verifying information and guiding audiences through an increasingly complex information landscape.\n\n“The role of journalism has shifted from 'gatekeeping' to 'verification and navigation'. With artificial intelligence (AI) playing an increasingly prominent role across many industries, media organisations must also adapt and incorporate AI into their day-to-day operations,” he said.\n\nLooking ahead, Arul Rajoo anticipated greater integration of AI-driven news verification tools and immersive storytelling technologies, alongside stronger international cooperation among media organisations.\n\n“Over the next 20 years, we anticipate the integration of AI-driven news verification and immersive storytelling technologies, such as virtual reality (VR) and augmented reality (AR).\n\n“There will also be greater collaboration between media organisations around the world, including through platforms such as the Organisation of Asia-Pacific News Agencies (OANA) and BRICS,” he said.\n\nOn the development of a shared global media agenda, he said the exchange of technological knowledge and economic opportunities could help strengthen the industry across different countries.\n\n“New technologies and economic synergies that benefit the media industry should be shared with colleagues from other countries,” he said.\n\nOn Malaysia’s international profile, Arul Rajoo said foreign media should focus on major international events hosted by the country, as well as domestic initiatives that demonstrate its contributi",
-      "summary_basis": "fulltext",
-      "detail_zh": "[\"AI推动新闻业从守门人向验证和导航转变\", \"互联网和社交媒体改变了媒体格局\", \"新冠疫情加速媒体转型，强调数字报道和数据共享\", \"媒体需适应技术变化，利用AI提升新闻验证能力\"]",
-      "resolved_url": "",
-      "body_zh": "吉隆坡，12月15日（马新社）——媒体机构必须拥抱人工智能（AI）并适应技术变革，以在新闻业从传统守门人向验证和导航转变的过程中保持相关性，马来西亚国家新闻社（马新社）社长拿督阿鲁·拉吉欧·杜拉拉吉欧表示。\n\n他表示，互联网和社交媒体平台的出现是过去二十年媒体话语中最重要的发展，为全球媒体景观带来了机遇和挑战。\n\n“过去二十年中媒体话语中最重要的发展是互联网和社交媒体平台的出现。这些平台为媒体景观带来了新的维度，带来了积极的发展和新的挑战，”他在接受TV BRICS独家采访时说。\n\n阿鲁·拉吉欧表示，2020年的新冠疫情也显著改变了媒体运营方式，出行限制迫使全球组织探索新的维持运营方式。\n\n“2020年的新冠疫情成为改变媒体运营方式的重要事件之一。在全球出行限制的情况下，媒体组织不得不寻找新的生存方式，包括创意合作、更注重数字报道和数据共享。”\n\n“对于马新社而言，新冠疫情强调了保持‘可信来源’的重要性，尤其是在全球信息洪流中。”他说道。\n\n在新闻业的角色变化方面，他说，行业已经超越了传统的信息筛选和过滤功能，现在更加注重信息验证和引导观众穿越日益复杂的信息环境。\n\n“新闻业的角色已经从‘守门人’转变为‘验证和导航’。随着人工智能（AI）在许多行业中的作用日益突出，媒体组织也必须适应并将其融入日常运营中，”他说。\n\n展望未来，阿鲁尔·拉乔伊预计，新闻验证工具和沉浸式叙事技术将得到更大程度的整合，同时媒体组织之间的国际合作也将加强。”他说，“在未来20年里，我们预计将整合基于AI的新闻验证和沉浸式叙事技术，如虚拟现实（VR）和增强现实（AR）。\n\n“还将有更多来自世界各地的媒体组织之间的合作，包括通过组织亚太新闻机构（OANA）和金砖国家等平台进行合作。”他说。\n\n关于全球媒体议程的发展，他说，技术知识和经济机会的交流可以帮助不同国家的行业加强。",
-      "tags": [
-        "马新社"
-      ],
-      "entities": [
-        "马新社"
-      ],
-      "detail_points": [
-        "AI推动新闻业从守门人向验证和导航转变",
-        "互联网和社交媒体改变了媒体格局",
-        "新冠疫情加速媒体转型，强调数字报道和数据共享",
-        "媒体需适应技术变化，利用AI提升新闻验证能力"
-      ],
-      "direct_url": "http://www.bernama.com/en/news.php?id=2648556",
-      "related_sources": [
-        {
-          "source_name": "马新社 Bernama（英文）",
-          "url": "http://www.bernama.com/en/news.php?id=2648556"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "6fb8bb8c0e045226"
-      ],
-      "local_image": "images/6fb8bb8c0e045226.jpg"
-    },
-    {
-      "id": "ed65f4354607744b",
-      "url": "http://www.bernama.com/en/news.php?id=2648980",
-      "source_id": "bernama_en",
-      "source_name": "马新社 Bernama（英文）",
-      "lang": "en",
-      "raw_title": "General : Melaka Recognised As The 12th National Geopark - NRES",
-      "raw_summary": "MELAKA, Dec 16 (Bernama) -- Melaka has reached another significant milestone in its efforts to preserve its geological heritage and strengthen sustainable tourism development after being recognised as the 12th National Geopark, effective from Dec 15, 2025 until Dec 14, 2030.",
-      "image_url": "",
-      "published_at": "2026-12-16T15:09:24.752493+00:00",
-      "fetched_at": "2026-12-16T15:09:25.059940+00:00",
-      "category_hint": "politics",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "culture",
-      "title": "马六甲被认定为第12个国家地质公园",
-      "summary": "马六甲被认定为第12个国家地质公园，有效期至2030年，有助于其可持续旅游业发展。",
-      "importance": 2,
-      "tags_json": "[\"马六甲\", \"国家地质公园\"]",
-      "shock_level": "low",
-      "sentiment": "positive",
-      "sentiment_score": 0.6,
-      "policy_flag": true,
-      "entities_json": "[\"马六甲\", \"国家地质公园\", \"自然资源与环境可持续性部\"]",
+      "entities_json": "[\"马来西亚\"]",
       "first_shown_date": null,
-      "body_text": "MELAKA, Dec 16 (Bernama) -- Melaka has reached another significant milestone in its efforts to preserve its geological heritage and strengthen sustainable tourism development after being recognised as the 12th National Geopark, effective from Dec 15, 2025 until Dec 14, 2030.\n\nThe four-year recognition was granted through the Second Meting of the National Geopark Committee (JGK) for 2026, which was chaired by the secretary-general of the Ministry of Natural Resources and Environmental Sustainability (NRES).\n\nThe NRES said the recognition opens up a new dimension for Melaka, which has long been renowned for its historical treasures and cultural heritage, as the state’s geological heritage is now also recognised as a valuable asset in enriching its identity and tourism appeal.\n\n“The recognition also provides Melaka with opportunities to expand its sustainable geotourism sector by combining tourism experiences, geoscience education and appreciation of its natural and cultural heritage.\n\n“This recognition offers a new dimension to Melaka’s tourism sector through the development of sustainable geotourism, integrating tourism experiences, geoscience education and appreciation of natural and cultural heritage, thus creating new economic opportunities for local communities,” it said in a statement today.\n\nIn a related development, the NRES said five National Geoparks, namely Gombak-Hulu Langat Geopark, Stong Geopark, Kinta Valley Geopark, Jerai Geopark and Labuan Geopark, had also been revalidated for another four-year period.\n\nWith this latest development, Malaysia now has nine National Geoparks and four UNESCO Global Geoparks (UGGp), further strengthening the country’s position within the geopark development agenda at both the national and international levels.\n\nAccording to the NRES, a geopark is not merely a recognition of unique geological heritage, but also a model of sustainable regional development that integrates aspects of environmental conservation, education, research, tourism and community well-being.\n\n“This approach allows the country’s geological treasures to be preserved and used responsibly as a resource for economic development without compromising the integrity of its natural heritage for future generations,” it added.\n\nThe NRES remains committed to strengthening the geopark development ecosystem in line with the National Geopark Development Plan (PPGN) 2021-2030 and National Geopark Implementation Plan (PLGN), through strategic cooperation between the Federal Government, state governments, local authorities, research institutions, industry players and local communities.\n\n“Cross-sector collaboration is essential to ensuring that geoparks develop as quality geotourism destinations, geoscience learning centres and catalysts for local economic growth.\n\n“The NRES also hopes that more National Geoparks will achieve international recognition, similar to Langkawi, Kinabalu, Lenggong and Sarawak Delta, which have already been designated as UNESCO Global Geoparks,” it added.\n\nThe ministry stressed that recognition should not be viewed as the end goal, but rather as a catalyst for progressive, inclusive and competitive geopark development thr",
+      "body_text": "The home ministry said 85 people, comprising 69 men and 16 women, were arrested in connection with the cases.\n\nThailand recorded the most number of arrests involving Malaysians, with 23, followed by Indonesia (17), Singapore (10), Taiwan (eight), and Japan and Mauritius (five each).\n\nThe Philippines recorded four arrests, India and Hong Kong three each, Macau two, and South Korea, Nigeria, the Maldives, Sri Lanka and Brunei one each.\n\nThe ministry was responding to senator Shamsuddin Abd Ghaffar, who asked about the number of drug smuggling cases involving Malaysia that had been detected by foreign authorities this year, as well as weaknesses in the country’s exit-point control system.\n\nOn efforts to strengthen security controls at the country’s exit points, the ministry said the police and the Malaysian Border Control and Protection Agency had reviewed screening procedures and intelligence-sharing at the country’s exit points.\n\nIt said the review found that baggage screening based on International Civil Aviation Organization standards focused more on detecting weapons and explosives than drugs, while drug and alcohol tests on pilots were conducted randomly.\n\n“The five-year validity period of e-Vetting for permanent security pass holders, as well as the absence of e-Vetting checks for daily pass applicants, require reassessment to strengthen access controls,” it said.\n\nOther areas requiring improvement included the ability of scanners to detect drugs and non-metallic substances, the use of artificial intelligence in CCTV systems, manual inspections, and coordination between agencies.\n\nThe ministry said a security improvement plan for KLIA and other international entry points, containing 17 recommendations, was being implemented in stages after receiving Cabinet approval on Aug 19.\n\nStay current - Follow FMT on WhatsApp, Google news and Telegram",
       "summary_basis": "fulltext",
       "detail_zh": "",
       "resolved_url": "",
-      "body_zh": "马六甲，12月16日（Bernama）——马六甲在保护其地质遗产和加强可持续旅游业发展方面又迈出了重要的一步，于2025年12月15日起被认定为第12个国家地质公园，有效期至2030年12月14日。\n\n这一为期四年的认定是通过自然资源与可持续发展部秘书长主持的2026年第二次国家地质公园委员会会议授予的。\n\n自然资源与可持续发展部表示，这一认定为马六甲带来了新的维度，因为这个长期以来以历史宝藏和文化遗产闻名的州，现在其地质遗产也被认为是丰富其身份和旅游业吸引力的重要资产。\n\n“这一认定还为马六甲提供了扩展可持续地质旅游产业的机会，通过结合旅游体验、地质科学教育和对其自然和文化遗产的欣赏。”\n\n“这一认定通过发展可持续地质旅游为马六甲的旅游业带来了新的维度，整合了旅游体验、地质科学教育和对自然和文化遗产的欣赏，从而为当地社区创造了新的经济机会。””，自然资源与可持续发展部在一份声明中说。\n\n在相关发展方面，自然资源与可持续发展部表示，吉巴- Hulu Langat 地质公园、斯东地质公园、基纳瓦拉谷地质公园、杰拉伊地质公园和拉布安地质公园也已重新认定，有效期为四年。\n\n随着这一最新发展，马来西亚现在拥有九个国家地质公园和四个联合国教科文组织全球地质公园（UGGp），进一步强化了该国在国家和国际层面的地质公园发展议程中的地位。\n\n根据自然资源与环境部的说法，地质公园不仅仅是对独特地质遗产的认可，也是一个将环境保护、教育、研究、旅游和社区福祉等方面整合为一体的可持续区域发展模式。\n\n“这种做法允许国家的地质宝藏得以负责任地保存和利用，作为经济发展的资源，而不损害后代的自然遗产完整性，”它补充道。\n\n自然资源与环境部致力于根据《2021-2030年国家地质公园发展计划（PPGN）》和《国家地质公园实施计划（PLGN）》加强地质公园发展生态系统，通过联邦政府、州政府、地方政府、研究机构、行业参与者和当地社区之间的战略合作。\n\n“跨部门合作对于确保地质公园发展成为高质量的地质旅游目的地、地质科学学习中心以及推动当地经济增长的催化剂至关重要，”它补充道。\n\n“自然资源与环境部也希望更多的国家地质公园能够获得国际认可，类似于兰卡威、 Kinabalu、Lenggong 和沙捞越河口，它们已经获得了联合国教科文组织全球地质公园的称号，”它补充道。",
+      "body_zh": "",
       "tags": [
-        "马六甲",
-        "国家地质公园"
+        "马来西亚"
       ],
       "entities": [
-        "马六甲",
-        "国家地质公园",
-        "自然资源与环境可持续性部"
+        "马来西亚"
       ],
       "detail_points": [
-        "马六甲被认定为第12个国家地质公园，有效期至2030年",
-        "该认定将促进马六甲的可持续地质旅游发展",
-        "马六甲将结合旅游体验、地质科学教育和文化遗产欣赏，创造新的经济机会",
-        "目前马来西亚共有9个国家地质公园和4个联合国教科文组织全球地质公园"
+        "马来西亚85人因毒品走私被捕，其中69人为男性，16人为女性。",
+        "泰国是马来西亚毒品走私被捕人数最多的国家，其次是印度尼西亚、新加坡和台湾。",
+        "马来西亚政府正审查边境控制和安检程序，发现基于ICAO标准的行李安检主要针对武器和爆炸物，而非毒品。",
+        "政府计划加强KLIA和其他国际入境点的安全措施，包括实施17项建议的改进计划。"
       ],
-      "direct_url": "http://www.bernama.com/en/news.php?id=2648980",
+      "direct_url": "https://www.freemalaysiatoday.com/category/nation/2026/12/17/61-drug-smuggling-cases-linked-to-malaysia-detected-overseas",
       "related_sources": [
         {
-          "source_name": "马新社 Bernama（英文）",
-          "url": "http://www.bernama.com/en/news.php?id=2648980"
-        },
-        {
-          "source_name": "The Sun Malaysia",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSmdKcjlxdDEtbDlVWVVSbFJ6cHdsYXZCRkE4VWV4UEQ0WDcyQjRYRTR6eWpqVG5wa3NhZkdIbW1rX1d3YU4tY3ZOS2xoWWlRMDdJbm1xWWl2dTVTSy1LWWhSZ1BBYTJVVzBBallqZDNCNUo5RHdnS0JLdUhMY0laZ1ZR?oc=5"
+          "source_name": "FMT Nation",
+          "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/17/61-drug-smuggling-cases-linked-to-malaysia-detected-overseas"
         }
       ],
-      "source_count": 2,
+      "source_count": 1,
       "merged_ids": [
-        "ed65f4354607744b",
-        "1c2bcfaa07b57f52"
+        "b0b5fb8d79aa85aa"
       ],
-      "local_image": ""
+      "local_image": "images/b0b5fb8d79aa85aa.webp"
     }
   ]
 }
