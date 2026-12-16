@@ -1,17 +1,25 @@
 # 柬埔寨国别动态每日简报 (2026-12-16)
-> 更新时间：2026-12-16 20:13 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 0 条）
+> 更新时间：2026-12-16 23:22 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 0 条）
 
-## 1. 政治：党政会议、政策、法治与治理（2 条）
+## 1. 政治：党政会议、政策、法治与治理（4 条）
 
-1. **洪玛奈首相会见英国传播机构高层**
+1. **柬埔寨五家安保公司及两人因涉嫌诈骗被制裁**
+   - 美国制裁五家柬埔寨安保公司及两人，因涉嫌诈骗。
+   - 来源：Kiripost（12-16 20:05） | 情绪：偏空 | 主体：柬埔寨 / 美国 / 五家安保公司 | [原文](https://news.google.com/rss/articles/CBMitwFBVV95cUxOdTZsZVZqeFNJZ0dDNGV2SUx0T1F2NVlNY2JnZVNLMjVWZ3hRczdfWUJNTWFGeHdTZ2hoaXpIdUFYbE5rLWx6X3FWRXd3YWF4VG1KZDVjQUVySUJ4RFRfdExMOHM0ODk0Y29QOGRuRHpQVllGbHBoeFZnYnNWcmwwOTMyc19Walo5ZUduMkJMQS1PODNBX3V6WFoybm5fSHRDS24yRkZnZE5MY3VPY3hDbFlZMHFZZEE?oc=5)
+
+2. **洪玛奈首相会见英国传播机构高层**
    - 洪玛奈首相与英国传播机构高层会面，旨在促进柬埔寨旅游业和吸引外资。
    - 来源：柬华日报（12-16 18:01） | 情绪：偏多 | 主体：洪玛奈 / 英国传播机构 | [原文](https://news.google.com/rss/articles/CBMiV0FVX3lxTE80azJGOUxZaXExaGFzSjZrM2dMTnNzVm9ad2RTUFQxVWhBTVdTRjFQT1g3OE9TM1FXZDdmWFlfOEJ5UFNyVGI0RW52ckZRRUF5dHRIU3laUQ?oc=5)
 
-2. **美国制裁柬埔寨诈骗行业相关企业及军官**
+3. **柬埔寨政府警告国内网络诈骗损失超1000万美元**
+   - 柬埔寨政府警告国内网络诈骗损失超1000万美元，呼吁加快诈骗检测。
+   - 来源：Kiripost（12-16 17:35） | 情绪：偏空 | 主体：柬埔寨政府 / 网络诈骗 / 1000万美元 | [原文](https://news.google.com/rss/articles/CBMitwFBVV95cUxNWDhHUXJUcW1WUXpoYnFFZjBORHNTZ0JiSmNVRHhOV3hHb215SUt0WWFpM2pSUUpFdWtQNUpRWG1PTGMyaHZyUWlZeDhsWEtDa2FKQ2tSOXk5SC1WZzczeFp5MWNDTzB3bkY0SDhrZUs3NkQ3RUk1SVdWVEVQTjFnWThoWUVWaXJsR3NJemNOMnA5MDJ5MU1ZYlBCWWFoeWVQWGJvYnJCVUcwZ2hWSzVDdWpoLWtfU00?oc=5)
+
+4. **美国制裁柬埔寨诈骗行业相关企业及军官**
    - 美国制裁了与柬埔寨诈骗行业相关的数家安保公司和一名军官，指控他们协助网络诈骗和人口贩卖。
    - 来源：Malay Mail（12-16 02:02） | 情绪：偏空 | 主体：美国 / 柬埔寨 / 诈骗行业 | [原文](https://www.malaymail.com/news/world/2026/12/16/us-turns-up-the-heat-on-cambodias-scam-industry-sanctions-security-firms-and-army-colonel/247418)
 
-## 2. 经济：发展、产业、财税、金融与贸易（16 条）
+## 2. 经济：发展、产业、财税、金融与贸易（15 条）
 
 1. **柬埔寨1-11月纺织品出口增长7.3%**
    - 柬埔寨1-11月纺织品、服装、鞋类、旅行用品出口增长7.3%。
@@ -53,29 +61,25 @@
    - 文章讨论了中小企业如何增强柬埔寨经济，强调了GFT（可能指柬埔寨出口加工区）的重要性。
    - 来源：Kiripost（12-16 10:52） | 情绪：偏多 | 主体：中小企业 / 柬埔寨经济 | [原文](https://news.google.com/rss/articles/CBMifkFVX3lxTE1YdVpROC1rQk05RGJabF9EVUgxQ1FvWTZhZ0ZOdk9mQ2g1YUY0RVI0U3FaaDIxM3I1TjN3SmkxTzFhZEV2TUh0NUNjNVhUQ0hDdzl3YWNMRjVmdHZMdXBqVXlNOEZ6RkJpTWlWX0xTc0NnMER0OVN3Y0JjWk5sUQ?oc=5)
 
-11. **柬埔寨大米出口创历史新高**
+11. **柬埔寨获得亚银5220万美元贷款用于建设六省医疗基础设施**
+   - 亚银批准5220万美元贷款，用于在柬埔寨六省建设及升级四所新医院和两所现有医院，预计惠及300万民众，包括53.5万个未服务家庭。
+   - 来源：Healthcare Asia Magazine（12-16 06:26） | 情绪：偏多 | 主体：柬埔寨 / 亚银 / 医疗基础设施 | [原文](https://www.msn.com/en-xl/money/general/cambodia-secures-52-2m-adb-loan-for-resilient-health-infrastructure/ar-AA2jGw8J)
+
+12. **柬埔寨大米出口创历史新高**
    - 柬埔寨大米出口创历史新高，达到历史最高水平。
    - 来源：УкрАгроКонсалт（12-16 03:16） | 情绪：偏多 | 主体：柬埔寨 | [原文](https://news.google.com/rss/articles/CBMilwFBVV95cUxNY1c5VVRTaXdHRERkODRiMTZFT0lCLWVfRnhTdlRNdFV6Y01DRGhxWm5zVUNxdEI1NlVXOEtsSG9GZktlX2luN2RaR21YTFZSZkN1RzdHdzN4VkVpekplUDYtOXYzNTFmZ016UlVRSGxDUklrcDlxMkVUd1lXQjFSbFVfUDVxV2VHYVROQlVCR0JULWxCY1RN?oc=5)
 
-12. **世界银行预测柬埔寨GDP将达到557亿美元**
+13. **世界银行预测柬埔寨GDP将达到557亿美元**
    - 世界银行预测柬埔寨GDP将在缓慢增长中达到557亿美元。
    - 来源：Khmer Times（12-16 01:24） | 情绪：偏多 | 主体：世界银行 / 柬埔寨 | [原文](https://news.google.com/rss/articles/CBMingFBVV95cUxPWm5VWlFlSWQ4RTZzbGxScHdkdEI5V1BqM2NrcjBVRkItR094M0ljMU5CVW0xRnJoSF92NWgzbjFUcEMxR0dqenBFZG4xd09IRFV4OFg0NnlXelBvMm04eDdrOTlrTjF4UnpMalRpb2pjSWdieS01WGJnZFFycWxUdDhHU1g3RUhrQmxSQlpWeDhaYnBIVWVXanlISVlGQQ?oc=5)
 
-13. **柬埔寨将进行核心改革以适应LDC毕业过渡期**
+14. **柬埔寨将进行核心改革以适应LDC毕业过渡期**
    - 柬埔寨将在未来五年内进行核心改革，以适应低收入国家毕业过渡期。
    - 来源：Kiripost（12-16 17:26） | 情绪：中性 | 主体：柬埔寨 / LDC毕业过渡期 | [原文](https://news.google.com/rss/articles/CBMitgFBVV95cUxQTXFrNzdGTGlIa0RwNENMclhkSXEyNTExblBrdHYyTnBjeDUtVHlta0VuT0xFMmFYeFNyRk1SS0RfMk9Rc2tublU0NmxndkNOdUFmVjhTZHJRck9vbVhndVYxbnk3M01rS0hiOGNMQ3g1SlExUEhfWVBONUlnQWhuOE54dHJ4b3l5VlRnYmltWDJ1a0lLNHhCNVdTQkYyc2hlOTFEM3NCVHBNWWp0UXlrVjR4bElPQQ?oc=5)
-
-14. **Flexport任命Nathan Phillips为越南与柬埔寨总经理**
-   - Flexport任命Nathan Phillips为越南与柬埔寨总经理，涉及柬商业运营。
-   - 来源：Flexport（12-16 00:25） | 情绪：中性 | 主体：Flexport / Nathan Phillips | [原文](https://news.google.com/rss/articles/CBMimgFBVV95cUxNQXdNRmpQU0hNUDU4QnlnX2hxb1JfUDIzdjl3UHNXMTVpRm1BOWF4TnZXa2hEUTdmQXotaW5MUmhYNThOaTlJekY1ajRuQUVMakQta3hqY3BPWkdfT1VERFRCLWlKMU5pdFB1WmdZTl9uUFV6VE5jd3hXQjFoci1vdldZMWUxczdQaXRCMnZhcHNYNVNhZmp2WVFn?oc=5)
 
 15. **MISTI和金边首都行政局举办活动帮助小微企业获得商业支持**
    - MISTI和金边首都行政局联合举办活动，旨在帮助小微企业获得商业支持。
    - 来源：Khmer Times（12-16 09:55） | 情绪：偏多 | 主体：MISTI / 金边首都行政局 / 小微企业 | [原文](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMm5VcVcyNGUwbjZkclN0aHREZ1FGMmpRZm14emJIb0E2d3FuWFBISWZiQXpLYjk4WXJRb2dxTFBQNVQwZWhKNktHaU9vREY5TFpfcW1MbXVQWmxvcVZVQ3JoTVFvdUw1MkdveWp3QmhxMXhOallDQThweko3WllzSFZXSVE1M1JXQUJwaER1ZGZFamdWUGJ6TUYyTWdmc1YwREZmQzAzVE1fTlZ5b3JYNXJKYjRGS09nS3Z2c2F6UkxXOGRsaUhaemJ4S19oc1c0bjJGZW5tTQ?oc=5)
-
-16. **柬埔寨举办亚太电信联盟第17届会议**
-   - 柬埔寨举办了第17届亚太电信联盟会议，讨论了区域数字战略。
-   - 来源：Khmer Times（12-16 01:13） | 情绪：偏多 | 主体：柬埔寨 / 亚太电信联盟 / 数字战略 | [原文](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVzY4S2ZvazE0YkNWeTNnSmwzcDVlSzdWeWx6LW1MRVl4Slp6dUEwOTdBbEVELUlZZTQxQUttVjNaZ2pHdjFEYXQ0RGxhaEpzSlFDSVlrc1JyZHNsWkhYWks5OGNSUVFRV090UV9zMUlnbGp0bWF3bzJBcGdsNVZDcjVWSkppc2VUYjdCQm5hSU1vWl9wZERPVU5DdmRmTFVjcmVSdFFDSFVVX2hhLTBwQmhvZjJjNkdGb2w0eEpzYWtHdw?oc=5)
 
 ## 3. 文化：文旅、文艺、非遗与体育（1 条）
 
@@ -83,13 +87,9 @@
    - Siem Reap博物馆是暹粒的另一处文化遗产宝藏。
    - 来源：Cambodgemag（12-16 07:53） | 情绪：偏多 | 主体：Siem Reap博物馆 | [原文](https://news.google.com/rss/articles/CBMifkFVX3lxTFBLRkp3Z2xvc2ZrOXM1RlFyYmlySGktZENQcF9DWURiSzl2X0NmM3FxempGT20tTXZvZ1VuYzBQVWM2V21Zd3ctZFJ5a3h0MUhYQ1RBOTBZcV95ODhtTmRnZWtGOVUxcFBySlZRQzlMVkJJb2JlUTh2U2NuaUlZZw?oc=5)
 
-## 4. 社会：教育、医疗、民生与公共安全（2 条）
+## 4. 社会：教育、医疗、民生与公共安全（1 条）
 
-1. **柬埔寨政府警告国内网络诈骗**
-   - 柬埔寨政府报告国内网络诈骗损失超过1000万美元，呼吁加快诈骗侦测。
-   - 来源：Kiripost（12-16 17:35） | 情绪：偏空 | 主体：柬埔寨政府 / 网络诈骗 | [原文](https://news.google.com/rss/articles/CBMitgFBVV95cUxOQXRIN0NEVHpLRnVOMlJ1QlhfcFpqdmNwNTJ4eUY5dnFBN3NieXV4Ymk5NGNUVF9XZHY4ZEotY0QtaVloTXQtTmFXaUFCNm9IZ2x2QXhNYTJHeXg0OWpuUWtPcGM5Qm03c2I2b0w5UkxZMlc2eG9NWmZFOVF0UHJNeDBrMno1WnhOeVIyZVBOUnVMSU1MbGJVM1AyWGJjaUp1ZHdGV2hoeTNGdkpQcEJEclhNRDd2dw?oc=5)
-
-2. **柬埔寨培训65名利益相关者进行儿童保护程序**
+1. **柬埔寨培训65名利益相关者进行儿童保护程序**
    - 柬埔寨政府与Caritas Cambodia联合培训了65名政府官员、社区代表和非政府组织工作人员进行儿童保护程序。
    - 来源：Herald Malaysia（12-16 00:00） | 情绪：偏多 | 主体：柬埔寨 / Caritas Cambodia / 儿童保护 | [原文](https://www.heraldmalaysia.com/news/caritas-cambodia-government-train-65-stakeholders-on-child-protection-procedures/93839/1)
 

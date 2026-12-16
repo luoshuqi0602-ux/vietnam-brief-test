@@ -1,5 +1,5 @@
 # 菲律宾国别动态每日简报 (2026-12-16)
-> 更新时间：2026-12-16 20:20 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 1 条）
+> 更新时间：2026-12-16 23:31 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 2 条）
 
 ## 1. 政治：党政会议、政策、法治与治理（5 条）
 
@@ -11,59 +11,59 @@
    - 莎拉·杜特尔特表示自己无罪，称弹劾案为政治迫害，强调自己已尽力争取无罪。
    - 来源：SCMP（12-16 00:23） | 情绪：偏空 | 主体：莎拉·杜特尔特 | [原文](https://www.scmp.com/news/asia/southeast-asia/article/3378276/philippines-sara-duterte-peace-ahead-impeachment-verdict)
 
-3. **农业部考虑寻求马科斯总统批准进口大米价格上限**
+3. **马科斯总统审查2027年预算，拟否决可疑拨款**
+   - 马科斯总统将审查2027年7.2万亿比索的国家预算，以决定是否否决可疑拨款，恢复教育、健康和社会保护的拨款。
+   - 来源：BusinessWorld PH（12-16 21:45） | 情绪：中性 | 主体：Ferdinand R. Marcos, Jr. / 参议院 | [原文](https://bworldonline.com/the-nation/2026/12/16/801731/marcos-to-scrutinize-2027-budget-as-vetoes-sought/)
+
+4. **杜特尔特副总统反对马科斯政府**
+   - 杜特尔特副总统在参院弹劾投票前表示将反对马科斯政府，与马科斯家族关系破裂。
+   - 来源：BusinessWorld PH（12-16 21:42） | 情绪：偏空 | 主体：Sara Duterte-Carpio / Ferdinand R. Marcos, Jr. | [原文](https://bworldonline.com/the-nation/2026/12/16/801728/vp-respect-my-opposition-to-marcos/)
+
+5. **农业部考虑寻求马科斯总统批准进口大米价格上限**
    - 农业部考虑寻求马科斯总统批准对进口大米实施价格上限，以保护当地养猪业的生计。
    - 来源：GMA News Money（12-16 13:49） | 情绪：偏多 | 主体：农业部 / 马科斯总统 | [原文](https://www.gmanetwork.com/news/money/economy/1012801/da-mulls-seeking-marcos-nod-for-price-cap-on-imported-rice/story/)
 
-4. **莎拉弹劾审判长坚持定罪门槛16票**
-   - 菲律宾莎拉弹劾审判长坚持定罪门槛为16票，称自己不是法庭，此举立于不败之地。
-   - 来源：Sohu（12-16 08:58） | 情绪：中性 | 主体：莎拉 | [原文](https://news.google.com/rss/articles/CBMijAFBVV95cUxQVGRMSGt6Y3hvWGdFZ056OWVvV2lvMjVWZk5ac0daQ1NmbEJzeUthZHBVRzNBLTRmRV9sZGQ1VGIzbjhXVnVIQUV6anpXZThyTDEzNlZlUzk4dDNmamFOeEFCNkViSllHU2xGc0MtZXBxNlZ3Wi1GS3pFSElXWXB6YW9MS0lfdTMyVkZPUA?oc=5)
-
-5. **菲律宾反对派退出，批评参院‘叛徒’行为**
-   - 菲律宾反对派团体退出参院杜特尔特副总统弹劾案，批评参院‘叛徒’行为。
-   - 来源：Philstar.com（12-16 00:00） | 情绪：偏空 | 主体：参院 / 杜特尔特 / 副总统 | [原文](https://news.google.com/rss/articles/CBMipAFBVV95cUxOOGJIcnotTl9OVlM1ZTFHMmotZFdPcnRhYjNMUUdueFlfZHllWWIzZFhVR1pHbFQ3b01ua01yOE0zVzdmX0diUHNVQl8wZ1Z3NVVkY3g3aGE4Mk1GYlZ4ZjFRV1MzY0F2NFNvNDNMeFB6dVFvRFo5NVNKbVp3d2VlRUdDYkZwN3J2QmY0U3ZXOEV2T1hjNTNtcWFDbmFEdEVXOVNQWNIBqwFBVV95cUxOTHBHd2ZGQ1hmUVZuMkRjNW5HVGhJQnppM042WndDUGl3VE1fMzk3WFNfZGlTOFJQb0tGRHhDeFk0MHBVR1plSFYwVGk1VVNRaGN3U1FwYzk1ZGZ5d2l3SXZGQXFUS1htcnVQYlV5NDFxRmZJYTBDRmhNb3pKUWtFUWNBTDFKY19YbFhQdWRtdnZFM096OWZ3S1dyYjFKLVBkcXhIZF9VNnlWcnM?oc=5)
-
 ## 2. 经济：发展、产业、财税、金融与贸易（10 条）
 
-1. **DITO电信公司未能按时支付7.6亿比索的利息**
+1. **众议院通过税收宽免法案**
+   - 众议院通过一项税收宽免法案，允许纳税人以2023年较低税率结算未缴税款，以增加税收合规。
+   - 来源：BusinessWorld PH（12-16 21:41） | 情绪：偏多 | 主体：House of Representatives / Ryan S. Recto / Tax Amnesty Act of 2027 | [原文](https://bworldonline.com/the-nation/2026/12/16/801805/house-oks-tax-amnesty-bill-on-second-reading/)
+
+2. **杜特尔特三世呼吁提前为农民提供援助**
+   - 杜特尔特三世呼吁政府在厄尔尼诺现象来临前提前向农民提供援助，以确保粮食安全和生计支持。
+   - 来源：BusinessWorld PH（12-16 21:41） | 情绪：偏多 | 主体：杜特尔特三世 / 厄尔尼诺现象 / 农民 | [原文](https://bworldonline.com/the-nation/2026/12/16/801725/dy-calls-for-early-el-nino-aid-to-farmers/)
+
+3. **BPO员工呼吁制定保护工人权益的AI法律**
+   - BPO行业员工网络呼吁立法保护工人权益，防止因AI政策不明确导致的裁员和浮动状态。
+   - 来源：BusinessWorld PH（12-16 21:40） | 情绪：偏空 | 主体：BPO员工 / AI / 工人权益 | [原文](https://bworldonline.com/the-nation/2026/12/16/801806/bpo-employees-urge-worker-friendly-ai-law/)
+
+4. **人权委员会主席及官员因报销异常被暂停职务**
+   - 人权委员会主席及三名官员因涉嫌报销异常被反贪机构暂停职务六个月。
+   - 来源：BusinessWorld PH（12-16 21:39） | 情绪：偏空 | 主体：人权委员会 / 报销异常 / 反贪机构 | [原文](https://bworldonline.com/the-nation/2026/12/16/801724/chr-chair-officials-suspended-over-reimbursement-anomalies/)
+
+5. **政府在卡洛坎开设免费餐厨房**
+   - 政府在卡洛坎开设第六个免费餐厨房，计划明年再建立六个，以实现全国十二个厨房的目标。
+   - 来源：BusinessWorld PH（12-16 21:39） | 情绪：偏多 | 主体：政府 / 免费餐厨房 / 卡洛坎 | [原文](https://bworldonline.com/the-nation/2026/12/16/801723/free-meal-kitchen-opens-in-caloocan/)
+
+6. **MORE Power获准扩展服务区域**
+   - 菲律宾参议院批准MORE Power在伊洛伊洛省七个新城镇扩展电力服务，为公司扩大在西维萨亚斯地区的业务铺平道路。
+   - 来源：GMA News Money（12-16 21:35） | 情绪：偏多 | 主体：MORE Power / Iloilo province / Western Visayas | [原文](https://www.gmanetwork.com/news/money/companies/1012862/more-power-franchise-expansion-gets-senate-nod/story/)
+
+7. **DITO电信公司未能按时支付7.6亿比索的利息**
    - DITO电信公司未能按时支付7.6亿比索的利息，违反了规定的债务与股本比率。
    - 来源：Inquirer Business（12-16 20:54） | 情绪：偏空 | 主体：DITO Telecommunity Corp. | [原文](https://business.inquirer.net/626832/bleeding-dito-misses-p7-6-b-interest-payment)
 
-2. **Ayala出售IMI全部股权给印度公司**
+8. **Ayala出售IMI全部股权给印度公司**
    - 菲律宾大型企业集团Ayala出售旗下电子制造公司IMI的全部股权给印度公司，预计净收益在85亿至92.3亿比索之间。
    - 来源：Rappler Business（12-16 19:19） | 情绪：中性 | 主体：Ayala / IMI / 印度公司 | [原文](https://www.rappler.com/business/ayala-imi-sell-stake-india-motherson/)
 
-3. **菲律宾股市下跌，投资者获利了结**
+9. **菲律宾股市下跌，投资者获利了结**
    - 菲律宾股市PSEi下跌1.46%，投资者获利了结，等待菲律宾央行即将召开的政策会议。
    - 来源：GMA News Money（12-16 19:15） | 情绪：偏空 | 主体：PSEi / 菲律宾央行 / 政策会议 | [原文](https://www.gmanetwork.com/news/money/companies/1012855/psei-down-1-46-on-profit-taking/story/)
 
-4. **比索兑美元汇率回升至63比索**
+10. **比索兑美元汇率回升至63比索**
    - 菲律宾比索因海外菲劳侨汇季节性增加而回升至63比索兑1美元，收盘价为63.991比索。
    - 来源：GMA News Money（12-16 17:41） | 情绪：偏多 | 主体：比索 / 海外菲劳侨汇 | [原文](https://www.gmanetwork.com/news/money/economy/1012842/peso-strengthens-back-to-p63-1-level/story/)
-
-5. **Metrobank与ICBC-Manila签署跨境银行合作协议**
-   - Metrobank与ICBC-Manila签署谅解备忘录，探索跨境银行业务合作，包括贸易融资、外汇服务和客户转介。
-   - 来源：GMA News Money（12-16 14:12） | 情绪：偏多 | 主体：Metrobank / ICBC-Manila | [原文](https://www.gmanetwork.com/news/money/companies/1012803/metrobank-icbc-manila-ink-pact-on-cross-border-banking-for-ph-china-clients/story/)
-
-6. **菲律宾大米产量预计第四季度下降**
-   - 菲律宾统计局数据显示，预计2026年第四季度大米产量将下降至633万吨，比2025年同期下降7.6%。
-   - 来源：GMA News Money（12-16 11:37） | 情绪：偏空 | 主体：菲律宾统计局 / 大米产量 | [原文](https://www.gmanetwork.com/news/money/economy/1012786/palay-production-may-decline-in-q4-psa/story/)
-
-7. **菲律宾拟提高含糖饮料税，小商店担忧生存**
-   - 菲律宾计划将含糖饮料税提高233%，小商店担心销售下滑导致关店。
-   - 来源：Inquirer Business（12-16 10:05） | 情绪：偏空 | 主体：含糖饮料税 / sari-sari store / carinderia owners | [原文](https://business.inquirer.net/626653/sari-sari-stores-fear-they-wont-survive-233-sugary-drink-tax-hike)
-
-8. **ACEN出售Ayala Land旗下REIT全部股权**
-   - ACEN出售其在Ayala Land旗下REIT的全部股权，以筹集资金扩大可再生能源业务。
-   - 来源：Inquirer Business（12-16 10:03） | 情绪：偏多 | 主体：ACEN / AREIT / Ayala Land | [原文](https://business.inquirer.net/626658/acen-sells-entire-stake-in-areit)
-
-9. **SEC提议强制披露审计质量报告**
-   - 菲律宾证券交易委员会提议要求上市公司外部审计师报告12项审计质量指标，以标准化审计决策。
-   - 来源：Inquirer Business（12-16 10:02） | 情绪：偏多 | 主体：SEC / 审计质量指标 | [原文](https://business.inquirer.net/626654/sec-pushes-mandatory-audit-quality-reporting)
-
-10. **菲律宾经济需强化制造业与农业**
-   - 经济学家指出，菲律宾经济长期以来依赖OFWs和BPOs，现在这两部分出现不稳定，需加强制造业和农业以寻求长期解决方案。
-   - 来源：Philstar Business（12-16 00:00） | 情绪：偏多 | 主体：农业 / 制造业 | [原文](https://www.philstar.com/business/2026/12/16/2577037/forgotten-legs)
 
 ## 3. 文化：文旅、文艺、非遗与体育（1 条）
 
@@ -73,17 +73,17 @@
 
 ## 4. 社会：教育、医疗、民生与公共安全（3 条）
 
-1. **如何通过社区韧性建设促进企业繁荣**
+1. **菲律宾进入最高警戒状态** [高冲击候选]
+   - 菲律宾全国进入最高警戒状态，马尼拉部署3500多名警力严防动荡。
+   - 来源：Sohu（12-16 15:36） | 情绪：偏空 | 主体：菲律宾政府 | [原文](https://news.google.com/rss/articles/CBMijAFBVV95cUxNbXBxSXhuQ3V5M0Z6Vldsd3o2cGNWaGFKU1BvRTB0Z3lDeXpfdGE3Q3hDUXVuVzhHR0tZcjgwMFJtU21LTFAzWmlnMDRJNWJmMEJldEUyZjdoUnBjdFJyWkZDc2pBTElRckFGOW9PanV0RU82UmVyX0JqeWpVZjF6STNoTE5YUjFyVnZOTg?oc=5)
+
+2. **菲 gig 工作者需更强劳动保护**
+   - 亚洲开发银行研究指出，菲律宾 gig 工作者需要更强的劳动和社会保护。
+   - 来源：Manila Bulletin（12-16 19:57） | 情绪：中性 | 主体：Asian Development Bank / gig workers | [原文](https://news.google.com/rss/articles/CBMivwFBVV95cUxNVC1XUGJWZmR2bXdIQmgtamo1TEFHVE9NTDd5bTFRYnhyYzNnRWNPTnkyOG1QZWFwX2F6eEttQ0xpMEhhSmNOaEEzN0J3a1NsSHdzdzIySWVKR2N0dHVmZU1ZeHU0U1o0Q0wwLVB5SmtTTzNlNjBVSm5Jek4wajJZU3pNX0FNMGdlelRZUHRBVUk3ZV91Z2NuY2lsZGVYODdVVlJXZW1KMDhiaktCYmZFLTc4WVhMUk16dnE1SFJiUQ?oc=5)
+
+3. **如何通过社区韧性建设促进企业繁荣**
    - 菲律宾在2025年世界风险指数中排名第一，强调投资灾害准备是社会和经济的必要之举。ASSIST与企业、基金会、地方政府和学校合作，通过实用教育和可持续基础设施提升社区韧性。
    - 来源：BusinessWorld PH（12-16 09:00） | 情绪：偏多 | 主体：ASSIST | [原文](https://bworldonline.com/spotlight/2026/12/16/801268/beyond-disaster-relief-how-businesses-can-invest-in-community-resilience/)
-
-2. **教育改革：马尼拉改造公立学校**
-   - 菲律宾总统莎拉·杜特尔特表示，公立学校系统需要改革，确保每个孩子都有平等的机会成功，强调教育不应取决于父母的收入。
-   - 来源：Facebook（12-16 07:00） | 情绪：偏多 | 主体：菲律宾总统莎拉·杜特尔特 | [原文](https://news.google.com/rss/articles/CBMia0FVX3lxTE5COWEzRGtyRDRKWk5Uem01Q1U2MU54UzlkQ3NnVXNNWFFrNEJ5SlQ4Z3BqTG1pdUtjbGRMUGF4d1VYcUczU25FcGJKWk1MMHh4MnVmUW94S3hhRTd4WlUycjZjZExIandyazdZ?oc=5)
-
-3. **FLORA奖表彰菲律宾乡村女教师**
-   - MFI和TOWNS基金会计划表彰菲律宾乡村女教师，通过FLORA：2027年菲律宾乡村教育成就奖来认可她们的工作。
-   - 来源：BusinessWorld PH（12-16 19:12） | 情绪：偏多 | 主体：FLORA / MFI / TOWNS Foundation | [原文](https://bworldonline.com/the-nation/2026/12/16/801556/flora-awards-to-honor-rural-filipina-educators/)
 
 ## 5. 生态：环保、污染治理与绿色发展（1 条）
 

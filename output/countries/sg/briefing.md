@@ -1,5 +1,5 @@
 # 新加坡国别动态每日简报 (2026-12-16)
-> 更新时间：2026-12-16 20:10 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 0 条）
+> 更新时间：2026-12-16 23:19 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 0 条）
 
 ## 1. 政治：党政会议、政策、法治与治理（4 条）
 
@@ -63,25 +63,31 @@
    - 新加坡宗教事务部长Zaqy Mohamad认为，新加坡在全球化和紧凑的城市环境中，可以为伊斯兰世界提供宗教指导方面的思想领导力。
    - 来源：海峡时报新加坡（12-16 17:00） | 情绪：偏多 | 主体：新加坡 | [原文](https://www.straitstimes.com/singapore/politics/spores-religious-guidance-on-modern-challenges-can-be-a-contribution-to-islamic-world-says-zaqy)
 
-2. **新加坡国立大学与斯里兰卡探索高等教育与技能发展合作**
-   - 新加坡国立大学与斯里兰卡探讨高等教育与技能发展合作项目，旨在提升两国教育与培训水平。
-   - 来源：Island.lk（12-16 05:21） | 情绪：偏多 | 主体：新加坡国立大学 / 斯里兰卡 | [原文](https://news.google.com/rss/articles/CBMitAFBVV95cUxNNElhc192R3M3X2ZXamtiZXBqejJBZkVDUkJnUkRHd0lIRExJbVdCelM4eG5PWmZiV21DdXFTUzg0ZGo1U3VtbFZUVUVLcHBDaWdCWnBEVDdpdHhYcVM1NjJJODVKY1FhMnRmU3VxMHRudU16bWVScWk1d0t5NlpLQVJxMzNlVWc3RGtYSk1OSlUxenVXZTh6bU44Um81R3REVFVzQ3JyTzgwRngyeV9tY2JrQjI?oc=5)
+2. **新加坡城市发展为印度提供经验**
+   - 印度NITI Aayog副主席认为新加坡的城市规划和资源管理为印度提供重要经验。
+   - 来源：Press Trust of India（12-16 03:35） | 情绪：偏多 | 主体：新加坡 / 印度 / 城市规划 | [原文](https://www.msn.com/en-in/news/other/singapore-offers-lessons-for-indias-long-term-urban-development-niti-aayog-vice-chairman/ar-AA2jGzSa)
 
 ## 4. 社会：教育、医疗、民生与公共安全（3 条）
 
-1. **马来/穆斯林社群需扩大机会接触以促进进一步发展**
+1. **新加坡律师因利益冲突违规被取消执照**
+   - 新加坡法院因律师在明知其公司高级经理挪用22.5万新元的情况下仍继续为其服务，决定取消其律师执照。
+   - 来源：海峡时报新加坡（12-16 20:40） | 情绪：偏空 | 主体：Jason Dendroff / conflict of interest rules | [原文](https://www.straitstimes.com/singapore/courts-crime/lawyer-struck-off-for-flouting-conflict-rules-after-employee-embezzles-225k-from-client)
+
+2. **马来/穆斯林社群需扩大机会接触以促进进一步发展**
    - 新加坡副部长Zaqy Mohamad表示，随着更多马来/穆斯林进入中产阶级，可以通过建立社会资本来进一步发展，包括让成功的职业穆斯林回馈社会，并确保年轻人通过专业网络和海外经历获得更广泛的机会。
    - 来源：海峡时报新加坡（12-16 17:00） | 情绪：偏多 | 主体：Zaqy Mohamad / Malay/Muslim community | [原文](https://www.straitstimes.com/singapore/politics/malaymuslim-community-can-progress-further-by-ensuring-broader-access-to-opportunities-zaqy)
 
-2. **新加坡武装部队上尉因网络诱骗未成年少女获刑12周**
+3. **新加坡武装部队上尉因网络诱骗未成年少女获刑12周**
    - Dylan Yoon Ker Tern在服役期间通过Snapchat诱骗未成年少女，并发送性行为照片换取她们的裸照，最终被判12周监禁。
    - 来源：海峡时报新加坡（12-16 16:30） | 情绪：偏空 | 主体：Dylan Yoon Ker Tern / Singapore Armed Forces (SAF) | [原文](https://www.straitstimes.com/singapore/courts-crime/jail-for-saf-captain-caught-with-nudes-he-solicited-from-minors-online)
 
-3. **新加坡工人面临未支付工资和CPF拖欠问题**
-   - 新加坡多家公司因未支付工资和未缴纳强制公积金（CPF）而面临法律诉讼，包括知名消费品牌。
-   - 来源：海峡时报商业（12-16 12:08） | 情绪：偏空 | 主体：Mary Chia / mm2 Entertainment / Lao Huo Tang | [原文](https://www.straitstimes.com/business/unpaid-salaries-and-cpf-arrears-what-options-are-available-for-workers-in-singapore)
+## 5. 生态：环保、污染治理与绿色发展（1 条）
 
-## 6. 对外外交：国际交往与双多边合作（5 条）
+1. **新加坡陆路交通管理局将使用更多环保材料建设交通基础设施**
+   - 新加坡陆路交通管理局将在建设及维护交通基础设施时使用更多环保和回收材料，以减少环境足迹。
+   - 来源：海峡时报新加坡（12-16 20:47） | 情绪：偏多 | 主体：Land Transport Authority (LTA) / Cross Island Line (CRL) / low-carbon materials | [原文](https://www.straitstimes.com/singapore/transport/lta-to-use-more-eco-friendly-materials-in-building-of-transport-infrastructure)
+
+## 6. 对外外交：国际交往与双多边合作（4 条）
 
 1. **颜金勇祝贺印尼新副总统**
    - 颜金勇祝贺印尼新任副总统安德里·阿曼·苏莱曼，并表示新加坡将深化与印尼的双边关系。
@@ -98,10 +104,6 @@
 4. **新加坡总理黄循财访加：讨论贸易合作**
    - 新加坡总理黄循财访问加拿大，讨论贸易合作，这是新加坡总理自1995年以来首次访问加拿大。
    - 来源：The Star（12-16 09:00） | 情绪：偏多 | 主体：新加坡 / 加拿大 / 新加坡总理 | [原文](https://www.thestar.com/news/canada/singapore-s-prime-minister-expected-to-talk-trade-during-visit-to-canada/article_e5d7ce78-f17a-5234-a8c7-d372e9c6995b.html)
-
-5. **新加坡总理警告避免在AI竞赛中落后**
-   - 新加坡总理警告，新加坡需警惕在人工智能竞赛中落后。
-   - 来源：Anadolu Ajansı（12-16 07:16） | 情绪：中性 | 主体：新加坡总理 | [原文](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSVZJZXBsX3l1N2prbDlJS3NfQlB5aUUwa1VzSGptV25mR2hMd3JwNjZrTEdYX2FhaEs0V2hjeGE5LVpjODZyM1FMcnI4cjk1WjNtcFhzbjNWQ1d0NDdFYWlCVWVhZmhDekRKRS1mdENWdXN3NHFJS2NqdEZQdF9kRjZzdnNSeTkxSmpLVmp4VHRZN2pEcGpqOFZ2azBaeVpxbEYxRHY1clVxLVFTUmY0TlNrU2NJeUJG?oc=5)
 
 ## 7. 军事：国防建设与防务安全（1 条）
 

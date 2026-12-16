@@ -1,5 +1,5 @@
 # 老挝国别动态每日简报 (2026-12-16)
-> 更新时间：2026-12-16 20:14 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 16 条（高冲击候选 0 条）
+> 更新时间：2026-12-16 23:25 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 18 条（高冲击候选 0 条）
 
 ## 1. 政治：党政会议、政策、法治与治理（2 条）
 
@@ -11,7 +11,7 @@
    - 老挝国家主席通伦·西苏里主持第十二届中央委员会第四次全体会议，讨论并通过了两项决议，旨在将党的指导方针和政策转化为实际行动。
    - 来源：Xinhua（12-16 00:00） | 情绪：偏多 | 主体：通伦·西苏里 / 老挝人民革命党 / 老挝中央委员会 | [原文](https://english.news.cn/asiapacific/20261216/c10977bf6d464f738e386aa996e93844/c.html)
 
-## 2. 经济：发展、产业、财税、金融与贸易（8 条）
+## 2. 经济：发展、产业、财税、金融与贸易（9 条）
 
 1. **老挝电力出口与燃料进口挑战**
    - 老挝面临电力出口和燃料进口的安全挑战。
@@ -41,7 +41,11 @@
    - 老挝劳动力在中老铁路建设中发挥重要作用。
    - 来源：Vientiane Times（12-16 02:11） | 情绪：偏多 | 主体：中老铁路 | [原文](https://www.vientianetimes.org.la/freefreenews/freecontent_242_Laoworkforce_y26.php)
 
-8. **老挝要求水电站减少发电以节约水资源**
+8. **广东升兴集团加大在老挝的‘软实力’推广**
+   - 广东升兴集团正在加强在老挝的‘软实力’推广活动，提升其在当地的品牌影响力。
+   - 来源：Mining Magazine（12-16 23:07） | 情绪：中性 | 主体：广东升兴集团 | [原文](https://news.google.com/rss/articles/CBMirwFBVV95cUxOTmZTM010V05mUV9kdWFHNEhtQnJnbnFwWnZkdndOX1FFdXh5TDhDZlQ5X3dBdkljSkpnbk82bVB3cjhCTVpObWliVXJwQnBjb19tbUJKSnQxSkstNTdtWklmWXpZR2RNR2hIdzU0ck5DMDRpT0JGcTAwbWZ3VkJ6UXplczJkVS1MWHFpcXZrVFZuQzI4blhOd0F5LUJNWEp6VEowSVJleVV5aDZkcjRn?oc=5)
+
+9. **老挝要求水电站减少发电以节约水资源**
    - 老挝要求水电站减少发电以节约水资源，为2027年旱季做准备。
    - 来源：Vietnam.vn（12-16 09:29） | 情绪：中性 | 主体：老挝 | [原文](https://news.google.com/rss/articles/CBMilgFBVV95cUxNcHdCb0d5NEZ6amdjQ293S1hlcEllRF9YNDN2dXhtOE5wWHhjWXNwQ1ItLWJGQmw4U2oxd2lXeW1VZXNBekVMV2ZpUV9KS2ROd2hLcFl2ajI0aXNHS0dqX2RNc2lPUWdFMjJ4ZVQ2NkpkMUlJUk81T1V4Rm5JU2pndlFFR3l3NTNKeWVVcUQtNmJBMmJzUkE?oc=5)
 
@@ -67,7 +71,7 @@
    - 老挝与区域伙伴正在加强努力保护湄公河水质。
    - 来源：ຂ່າວສານປະເທດລາວ（12-16 11:14） | 情绪：偏多 | 主体：老挝 / 湄公河 | [原文](https://news.google.com/rss/articles/CBMiVkFVX3lxTE01d1ExdFlkdVBsbTJRUXBMUmdJbGlQd211ejdFakczY3MzblRaYXFGMmpDdEs1M3Izc2ZGWXRjaW40cVFvdU80ZXVWR3NqUXpIVmd1NFRR?oc=5)
 
-## 6. 对外外交：国际交往与双多边合作（2 条）
+## 6. 对外外交：国际交往与双多边合作（3 条）
 
 1. **俄罗斯外长会见老挝总理**
    - 俄罗斯联邦外交部长谢尔盖·拉夫罗夫会见老挝人民民主共和国总理沙伦赛·贡马西。
@@ -76,3 +80,7 @@
 2. **老挝互联网服务商支持缅甸诈骗受制裁**
    - 美国制裁老挝一家互联网服务商，因其支持缅甸诈骗活动。
    - 来源：Myanmar Now（12-16 14:14） | 情绪：偏空 | 主体：美国 / 老挝 / 缅甸 | [原文](https://news.google.com/rss/articles/CBMirAFBVV95cUxQSWx6VWYzaTlOYlpETS1TdzhJal9Qd2pQTWZnOFZHOGY0Rk9kLWJCN0JaenZ2aldLMG9hMWxqX09vUU9ya1Y5bV82aFZ5dTRrZnEzZEZIa2RzVWlEMXB4RGxXWVg2RFVsTjNjMHdmbnUwTGNGdzNDX3g1WTRWaE1YUkY2ZzdqZ3dIdkhrWWdnMlNQVDNJZHhib29tYlRqcGEwYW1La055M0gwck1o?oc=5)
+
+3. **澜湄国家在老挝召开合作会议**
+   - 澜湄国家在老挝万象召开会议，讨论2026年合作优先事项和可持续发展计划。
+   - 来源：Xinhuanet（12-16 07:24） | 情绪：偏多 | 主体：澜湄国家 / 万象 | [原文](http://www.chinaview.cn/20261216/b418f69700f74b21a59b5f3ba0e84e61/c.html)

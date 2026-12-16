@@ -1,5 +1,5 @@
 # 泰国国别动态每日简报 (2026-12-16)
-> 更新时间：2026-12-16 20:00 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 0 条）
+> 更新时间：2026-12-16 23:14 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 0 条）
 
 ## 1. 政治：党政会议、政策、法治与治理（4 条）
 
@@ -19,61 +19,57 @@
    - 泰国取消5925名地方政府考试作弊考生资格，涉及人事任免与反腐治理。
    - 来源：Nation Thailand（12-16 16:48） | 情绪：中性 | 主体：泰国 / 5925名考生 / 地方政府考试 | [原文](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5leTBxa1kwcTE3MGRpWTNrNlpZVmxUZWxsUHdoV0FIam5sQVJQR0M5RHRLcERMeEdUdklqc0xZejFLTHpRUFMxSUhkWXVxM21ZTkFPX0t6WTVhVG1xMWU3dGlB?oc=5)
 
-## 2. 经济：发展、产业、财税、金融与贸易（12 条）
+## 2. 经济：发展、产业、财税、金融与贸易（10 条）
 
 1. **泰国证券公司预测零售业2027年利润增长10%**
    - Krungsri Securities预测泰国零售业2027年核心利润增长10%，尽管消费者支出复苏脆弱，但利润 margins 改善和企业重组节省成本推动增长。
    - 来源：Kaohoon 泰国证券财经（12-16 12:30） | 情绪：偏多 | 主体：Krungsri Securities / MRDIYT / CPALL | [原文](https://www.kaohooninternational.com/markets/596557)
 
-2. **泰国将对所有外国游客征收一次性入境费**
-   - 泰国内阁批准从12月15日起对所有外国游客征收一次性入境费450泰铢。
-   - 来源：Hindustan Times（12-16 11:39） | 情绪：中性 | 主体：泰国内阁 / 入境费 / 总理阿努廷 | [原文](https://www.hindustantimes.com/lifestyle/travel/thailand-approves-one-time-entry-fee-for-all-tourists-here-is-what-indians-need-to-know-before-visiting-101797419828359.html)
-
-3. **泰国节庆经济预期增长10-20%**
+2. **泰国节庆经济预期增长10-20%**
    - 泰国节庆经济预计明年增长10-20%，得益于国际活动和新活动的吸引。
    - 来源：Bangkok Post 商业（12-16 07:22） | 情绪：偏多 | 主体：Thailand Convention and Exhibition Bureau (TCEB) | [原文](https://www.bangkokpost.com/business/general/3373305/tceb-banking-on-festival-economy)
 
-4. **11月消费者信心指数上升**
+3. **11月消费者信心指数上升**
    - 11月泰国消费者信心指数升至52.5，部分原因是能源价格下降。
    - 来源：Bangkok Post 商业（12-16 06:52） | 情绪：偏多 | 主体：Consumer Confidence Index (CCI) / University of the Thai Chamber of Commerce (UTCC) | [原文](https://www.bangkokpost.com/business/general/3373095/consumer-confidence-up-in-november-amid-cheaper-energy)
 
-5. **内阁批准对膳食补充饮料征税**
+4. **内阁批准对膳食补充饮料征税**
    - 内阁批准对注册为膳食补充剂的饮料征税，以确保与已征税的功能饮料公平竞争。
    - 来源：Bangkok Post 商业（12-16 06:39） | 情绪：中性 | 主体：泰国内阁 / 膳食补充饮料 / 功能饮料 | [原文](https://www.bangkokpost.com/business/general/3373255/cabinet-okays-tax-on-dietary-liquid-supplements)
 
-6. **泰国提高家庭太阳能补贴**
-   - 泰国政府将家庭太阳能安装补贴提高50%，并降低最低系统容量要求，以促进太阳能系统的安装。
-   - 来源：FMT Business（12-16 06:23） | 情绪：偏多 | 主体：Thailand / 家庭太阳能补贴 | [原文](https://www.msn.com/en-my/money/general/thailand-raises-household-solar-subsidies-by-50-to-boost-uptake/ar-AA2jEG5a)
-
-7. **泰美利率差将扩大**
+5. **泰美利率差将扩大**
    - 泰国和美国之间的利率差距将扩大。
    - 来源：Bangkok Post（12-16 06:22） | 情绪：中性 | 主体：泰国 / 美国 / 利率差距 | [原文](https://news.google.com/rss/articles/CBMilAFBVV95cUxQMVR4NnYzZ05jY0l6YmoxSmdTNktjYkZ3aklsQTd0TDlfRHVXWl9LNXNWNkY4ak1sNFBRR0dEQ21Hc0RMY0I2OWNpT2gyT2dBQ2FTMGtwRkUteEs4YW9maVR6TXg5dGZQYVB3OXJTVl82OWtTdDFvZVMzYmtaSFdCOGFhZC1SY2twQnB2clVDcHJ6UV94?oc=5)
 
-8. **2027年曼谷公寓市场竞争激烈**
+6. **2027年曼谷公寓市场竞争激烈**
    - 2027年曼谷公寓市场竞争将非常激烈，由于购买力疲软，各价格段的月吸收率都将受到影响。
    - 来源：Bangkok Post 头条（12-16 06:12） | 情绪：偏空 | 主体：曼谷公寓市场 / 购买力 / 月吸收率 | [原文](https://www.bangkokpost.com/property/3373285/bangkok-condo-market-to-see-intense-competition-in-2027)
 
-9. **曼谷车展创纪录销量**
+7. **曼谷车展创纪录销量**
    - 曼谷车展创纪录销量，具体细节与最新进展请查阅原文报道。
    - 来源：Bangkok Post 商业（12-16 06:00） | 情绪：偏多 | 主体：Motor Expo / Bangkok Post 商业 | [原文](https://www.bangkokpost.com/business/motoring/3373175/motor-expo-sees-recordhigh-vehicle-bookings-over-12-days)
 
-10. **泰国数字平台贸易协会警告新电商法规**
+8. **泰国数字平台贸易协会警告新电商法规**
    - 泰国数字平台贸易协会警告，2027年实施的新电商法规可能对电商生态系统和中小企业造成意外损害。
    - 来源：Bangkok Post 商业（12-16 05:53） | 情绪：偏空 | 主体：泰国数字平台贸易协会 / 电商法规 / 2027年 | [原文](https://www.bangkokpost.com/business/general/3373125/warning-over-tough-new-ecommerce-regulations)
 
-11. **SET呼吁改革以扩大市场**
+9. **SET呼吁改革以扩大市场**
    - 泰国证券交易所提议2027年进行重大法律改革，包括引入双重股权结构和允许18岁以上个人独立投资泰国资本市场，以吸引更多优质上市企业。
    - 来源：Bangkok Post 商业（12-16 05:40） | 情绪：偏多 | 主体：SET / 泰国证券交易所 | [原文](https://www.bangkokpost.com/business/general/3373165/set-calls-for-reforms-to-broaden-market)
 
-12. **泰国政府财政状况改善**
+10. **泰国政府财政状况改善**
    - 泰国财政部报告政府财政状况改善，维持预算赤字低于GDP 3%的计划。
    - 来源：Bangkok Post 商业（12-16 02:00） | 情绪：偏多 | 主体：财政部 / 政府财政 / 预算赤字 | [原文](https://www.bangkokpost.com/business/general/3373105/ministry-reports-improved-government-fiscal-position)
 
-## 3. 文化：文旅、文艺、非遗与体育（1 条）
+## 3. 文化：文旅、文艺、非遗与体育（2 条）
 
 1. **泰国振兴传统米酒sato**
    - 泰国振兴传统米酒sato，将其重新引入国内市场并推向国际市场。
    - 来源：NHK（12-16 10:14） | 情绪：偏多 | 主体：泰国 / sato / 米酒 | [原文](https://www3.nhk.or.jp/nhkworld/news/20261215de92153/)
+
+2. **泰国2027Tomorrowland音乐节预注册开启**
+   - 泰国2027Tomorrowland音乐节预注册开启，具体细节与最新进展请查阅原文报道。
+   - 来源：Rustourismnews.com（12-16 14:17） | 情绪：偏多 | 主体：Tomorrowland / Thailand / Pattaya | [原文](https://www.rustourismnews.com/2026/12/16/tomorrowland-thailand-2027-registration-opens-after-five-billion-baht-festival-success/)
 
 ## 4. 社会：教育、医疗、民生与公共安全（3 条）
 
@@ -89,9 +85,13 @@
    - 泰国消费者健康意识增强，促使品牌改变与顾客的沟通方式，健康消费成为新的标准。
    - 来源：Bangkok Post 商业（12-16 06:49） | 情绪：偏多 | [原文](https://www.bangkokpost.com/business/general/3373230/health-consciousness-sets-a-new-consumption-standard)
 
-## 5. 生态：环保、污染治理与绿色发展（1 条）
+## 5. 生态：环保、污染治理与绿色发展（2 条）
 
-1. **泰国加快推进汽车减排**
+1. **泰国提高住宅太阳能补贴50%**
+   - 泰国内阁批准了住宅太阳能补贴计划的修订条件，将每户最高补贴从50,000泰铢提高到75,000泰铢，并将最低系统容量从5千瓦降低到3千瓦。
+   - 来源：pv magazine International（12-16 13:33） | 情绪：偏多 | 主体：Thailand / 住宅太阳能补贴 / 内阁 | [原文](https://www.pv-magazine.com/2026/12/16/thailand-raises-residential-solar-rebates-by-50-lowers-minimum-system-size/)
+
+2. **泰国加快推进汽车减排**
    - 泰国正采取措施应对PM2.5污染，加快汽车减排。
    - 来源：东盟头条（12-16 09:55） | 情绪：中性 | 主体：泰国 / 汽车减排 / PM2.5污染 | [原文](https://news.google.com/rss/articles/CBMiS0FVX3lxTFByLUNIR2taSERlelJueVJVaEEzZVByaVJPejFlTTl6LS1odmRHVHEzOVNCTnBUZC1nLVN5MzdVcVh5VDlKNnU0UGs5aw?oc=5)
 
