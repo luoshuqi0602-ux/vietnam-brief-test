@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T03:53:04.599682+08:00",
+  "generated_at": "2026-12-17T14:48:06.095957+08:00",
   "country": {
     "code": "mm",
     "flag": "🇲🇲",
@@ -30,8 +30,8 @@
       "id": "myanmar_now_en",
       "name": "Myanmar Now",
       "lang": "en",
-      "count": 0,
-      "error": "HTTPError: HTTP Error 403: Forbidden"
+      "count": 10,
+      "error": null
     },
     {
       "id": "rfa_mm",
@@ -44,8 +44,8 @@
       "id": "gnews_zh_finance",
       "name": "中文缅甸政经快讯",
       "lang": "zh",
-      "count": 0,
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+      "count": 10,
+      "error": null
     },
     {
       "id": "irrawaddy_en",
@@ -58,14 +58,14 @@
       "id": "gnews_en_intl",
       "name": "国际外媒缅甸政经",
       "lang": "en",
-      "count": 0,
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+      "count": 1,
+      "error": null
     },
     {
       "id": "bing_policy",
       "name": "外汇管制与金融政策（Bing）",
       "lang": "en",
-      "count": 11,
+      "count": 10,
       "error": null
     },
     {
@@ -86,35 +86,35 @@
       "id": "bing_trade",
       "name": "稀土、边贸与能源通道（Bing）",
       "lang": "en",
-      "count": 10,
+      "count": 9,
       "error": null
     },
     {
       "id": "gnews_en_country_7dim",
       "name": "缅甸外交防务与社会生态动态",
       "lang": "en",
-      "count": 0,
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+      "count": 11,
+      "error": null
     },
     {
       "id": "gnews_en_policy",
       "name": "缅甸央行与制裁线索",
       "lang": "en",
-      "count": 0,
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+      "count": 4,
+      "error": null
     },
     {
       "id": "gnews_en_trade",
       "name": "缅甸稀土、能源与边贸",
       "lang": "en",
-      "count": 0,
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+      "count": 11,
+      "error": null
     },
     {
       "id": "bing_official",
       "name": "缅甸金融与监管（CBM/FATF/制裁）",
       "lang": "en",
-      "count": 9,
+      "count": 11,
       "error": null
     },
     {
@@ -127,55 +127,501 @@
   ],
   "fx": {
     "snap_date": "2026-12-17",
-    "as_of": "2026-12-16 00:02 UTC",
+    "as_of": "2026-12-17 00:02 UTC",
     "source": "OpenER",
     "currency": "MMK",
     "items": [
       {
         "snap_date": "2026-12-17",
         "source": "OpenER",
-        "as_of": "2026-12-16 00:02 UTC",
+        "as_of": "2026-12-17 00:02 UTC",
         "code": "USD",
-        "buy": 2099.481814,
-        "transfer": 2099.481814,
-        "sell": 2099.481814,
-        "chg_pct": 0.0
+        "buy": 2099.572832,
+        "transfer": 2099.572832,
+        "sell": 2099.572832,
+        "chg_pct": 0.004335260224341323
       },
       {
         "snap_date": "2026-12-17",
         "source": "OpenER",
-        "as_of": "2026-12-16 00:02 UTC",
+        "as_of": "2026-12-17 00:02 UTC",
         "code": "CNY",
-        "buy": 313.014122,
-        "transfer": 313.014122,
-        "sell": 313.014122,
-        "chg_pct": 0.0
+        "buy": 312.814371,
+        "transfer": 312.814371,
+        "sell": 312.814371,
+        "chg_pct": -0.06381533162902855
       },
       {
         "snap_date": "2026-12-17",
         "source": "OpenER",
-        "as_of": "2026-12-16 00:02 UTC",
+        "as_of": "2026-12-17 00:02 UTC",
         "code": "EUR",
-        "buy": 2258.143492,
-        "transfer": 2258.143492,
-        "sell": 2258.143492,
-        "chg_pct": 0.0
+        "buy": 2244.891386,
+        "transfer": 2244.891386,
+        "sell": 2244.891386,
+        "chg_pct": -0.5868584546087988
       },
       {
         "snap_date": "2026-12-17",
         "source": "OpenER",
-        "as_of": "2026-12-16 00:02 UTC",
+        "as_of": "2026-12-17 00:02 UTC",
         "code": "JPY",
-        "buy": 12.969704,
-        "transfer": 12.969704,
-        "sell": 12.969704,
-        "chg_pct": 0.0
+        "buy": 12.95151,
+        "transfer": 12.95151,
+        "sell": 12.95151,
+        "chg_pct": -0.14028076508144963
       }
     ]
   },
-  "curated_count": 0,
+  "curated_count": 8,
   "high_shocks": 0,
-  "archive_count": 473,
+  "archive_count": 493,
   "pdf": "briefing_latest.pdf",
-  "articles": []
+  "articles": [
+    {
+      "id": "c9310b80bbd42c0f",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdE9NbzZ5YUlpVDNzc252U2JQdWdIbGU4aE5RSEowSnBjLTF2Z1FmSklDUHgtVHlJTktqcExoZlpJb1hzZ0tpM0V2dVRzQVMxMk4yVU9TQlpfSEN2dzdQQkpvV21mOE9MVEV0WW1saXhJa1dxSXRWOWt4cjlmeGg2NnJlc3Y?oc=5",
+      "source_id": "gnews_en_trade",
+      "source_name": "New Age BD",
+      "lang": "en",
+      "raw_title": "Stable Rakhine vital for trilateral economic corridor, says adviser",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-16T21:58:57+00:00",
+      "fetched_at": "2026-12-17T06:42:47.568558+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "若若汗稳定对缅中泰经济走廊至关重要",
+      "summary": "缅甸顾问表示，若若汗稳定对促进缅中泰经济走廊至关重要。",
+      "importance": 4,
+      "tags_json": "[\"缅中泰经济走廊\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.6,
+      "policy_flag": true,
+      "entities_json": "[\"缅中泰经济走廊\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "缅中泰经济走廊"
+      ],
+      "entities": [
+        "缅中泰经济走廊"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdE9NbzZ5YUlpVDNzc252U2JQdWdIbGU4aE5RSEowSnBjLTF2Z1FmSklDUHgtVHlJTktqcExoZlpJb1hzZ0tpM0V2dVRzQVMxMk4yVU9TQlpfSEN2dzdQQkpvV21mOE9MVEV0WW1saXhJa1dxSXRWOWt4cjlmeGg2NnJlc3Y?oc=5",
+      "related_sources": [
+        {
+          "source_name": "New Age BD",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdE9NbzZ5YUlpVDNzc252U2JQdWdIbGU4aE5RSEowSnBjLTF2Z1FmSklDUHgtVHlJTktqcExoZlpJb1hzZ0tpM0V2dVRzQVMxMk4yVU9TQlpfSEN2dzdQQkpvV21mOE9MVEV0WW1saXhJa1dxSXRWOWt4cjlmeGg2NnJlc3Y?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "c9310b80bbd42c0f"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "17f68eb098088f2a",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1FQXBnSXdkcWpzbXNOekRuU3ZQMWlnYmFyamRBV1dCYWRnc2Q3OVM4UTNnaTFKM3BlcXNCQXh5NkFHX29CZ3ZWMnRKMVJNdFI1dkVsSlhlUG52WlRVLVNzVWxYSmNtVkVnT1F4V01yWQ?oc=5",
+      "source_id": "gnews_en_country_7dim",
+      "source_name": "Narinjara News",
+      "lang": "en",
+      "raw_title": "Myanmar’s Arakan Army Rejects Junta Leader’s Call to Disarm",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-16T21:12:57+00:00",
+      "fetched_at": "2026-12-17T06:42:47.568558+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "politics",
+      "title": "阿克尔军拒绝停武",
+      "summary": "阿克尔军拒绝了军政府领导人要求其停武的呼吁。",
+      "importance": 4,
+      "tags_json": "[\"阿克尔军\", \"军政府领导人\"]",
+      "shock_level": "medium",
+      "sentiment": "negative",
+      "sentiment_score": 0.4,
+      "policy_flag": true,
+      "entities_json": "[\"阿克尔军\", \"军政府领导人\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "阿克尔军",
+        "军政府领导人"
+      ],
+      "entities": [
+        "阿克尔军",
+        "军政府领导人"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1FQXBnSXdkcWpzbXNOekRuU3ZQMWlnYmFyamRBV1dCYWRnc2Q3OVM4UTNnaTFKM3BlcXNCQXh5NkFHX29CZ3ZWMnRKMVJNdFI1dkVsSlhlUG52WlRVLVNzVWxYSmNtVkVnT1F4V01yWQ?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Narinjara News",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1FQXBnSXdkcWpzbXNOekRuU3ZQMWlnYmFyamRBV1dCYWRnc2Q3OVM4UTNnaTFKM3BlcXNCQXh5NkFHX29CZ3ZWMnRKMVJNdFI1dkVsSlhlUG52WlRVLVNzVWxYSmNtVkVnT1F4V01yWQ?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "17f68eb098088f2a"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "3e5c33da3b884af4",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMUR3dTMyUERHS1ZrQ0xBcHVWbktlQkd1YWM4NkhsWDN4MEd5c1ZVWTh1ZUx3aFRjTy1xREg3QXRFZTJPT1kweWNKaHV5MFNHOFRVS1ZDY0JBRUtTaFYwTF8zd09RLWVUdmFFOFlQelNNOFpwTk5DNEY3c09oZklrSg?oc=5",
+      "source_id": "gnews_en_trade",
+      "source_name": "Global New Light Of Myanmar",
+      "lang": "en",
+      "raw_title": "Myanmar-China Investment, Trade Expo 2026 Kicks Off",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-16T20:59:35+00:00",
+      "fetched_at": "2026-12-17T06:42:47.568558+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "缅中贸易投资展2026开幕",
+      "summary": "缅甸与中国投资贸易展览会在2026年启动，旨在促进双边经济合作。",
+      "importance": 4,
+      "tags_json": "[\"缅甸\", \"中国\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.7,
+      "policy_flag": true,
+      "entities_json": "[\"缅甸\", \"中国\", \"投资贸易展览会\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "缅甸",
+        "中国"
+      ],
+      "entities": [
+        "缅甸",
+        "中国",
+        "投资贸易展览会"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMUR3dTMyUERHS1ZrQ0xBcHVWbktlQkd1YWM4NkhsWDN4MEd5c1ZVWTh1ZUx3aFRjTy1xREg3QXRFZTJPT1kweWNKaHV5MFNHOFRVS1ZDY0JBRUtTaFYwTF8zd09RLWVUdmFFOFlQelNNOFpwTk5DNEY3c09oZklrSg?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Global New Light Of Myanmar",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMUR3dTMyUERHS1ZrQ0xBcHVWbktlQkd1YWM4NkhsWDN4MEd5c1ZVWTh1ZUx3aFRjTy1xREg3QXRFZTJPT1kweWNKaHV5MFNHOFRVS1ZDY0JBRUtTaFYwTF8zd09RLWVUdmFFOFlQelNNOFpwTk5DNEY3c09oZklrSg?oc=5"
+        },
+        {
+          "source_name": "Asia News Network",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTEpiY2ZEMTgyb1dwRmhrX0VWQnQ0VEVELUtCOFE0WFhGNjE5ZHFJbTNVWGFxbkxENWdrVjc3NE1aYy1SSTRWbVNPR2NDbXVPNk9uay10MVQ0NVB6WjhWbWN0YWJkWGtYSlU0cy1TaS1kalJHc0tNNlg5a25PODhvWWtsNWdEb1lQZnk2TGZDWE5KRFdmTXp3ZzJOZWI4eHNueXhfU0VLSkM4RUJ1SDNEWS1ZOFBaaXQtS20w?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "merged_ids": [
+        "3e5c33da3b884af4",
+        "a9ac6b398e18e907"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "2d7bebabf37ddceb",
+      "url": "https://news.bitcoin.com/regulation-and-legal/us-targets-telecom-firm-accused-of-powering-crypto-scam-compounds-in-myanmar/",
+      "source_id": "bing_official",
+      "source_name": "Bitcoin.com News",
+      "lang": "en",
+      "raw_title": "US Targets Telecom Firm Accused of Powering Crypto Scam Compounds in Myanmar",
+      "raw_summary": "U.S. authorities charge Chinese national Wu Huagang and sanction Laos Mobile over alleged links to cryptocurrency investment scam compounds in Myanmar.",
+      "image_url": "https://www.bing.com/th?id=ONUT.2b-ct9Lc1TuNJDm7yaxdHA&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-16T16:00:00+00:00",
+      "fetched_at": "2026-12-17T06:42:47.568558+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "politics",
+      "title": "美国制裁缅甸电信公司及负责人",
+      "summary": "美国司法部指控中国公民吴华刚为缅甸加密货币投资骗局提供电信基础设施，并对其公司实施制裁。",
+      "importance": 4,
+      "tags_json": "[\"Wu Huagang\", \"US Justice Department\"]",
+      "shock_level": "medium",
+      "sentiment": "negative",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"Wu Huagang\", \"US Justice Department\", \"US Treasury Department\"]",
+      "first_shown_date": null,
+      "body_text": "The U.S. Justice Department has charged Chinese national Wu Huagang with allegedly providing telecommunications infrastructure to cryptocurrency investment scam compounds in Myanmar, while the Treasury Department imposed sanctions on his company.\n\nThe U.S. Department of Justice’s Scam Center Strike Force has unsealed criminal charges against Wu Huagang, a Chinese national also known as “Jerry,” accusing him of supplying critical telecommunications infrastructure to a major cryptocurrency investment scam compound in Myanmar.\n\nU.S. Attorney Jeanine Pirro announced the charges alongside officials from the FBI and the Justice Department’s Criminal Division. The announcement coincided with economic sanctions the U.S. Treasury Department imposed. Its Office of Foreign Assets Control (OFAC) added Wu’s company, Laos Mobile, to its Specially Designated Nationals and Blocked Persons List, blocking its assets subject to U.S. jurisdiction and generally prohibiting U.S. persons from conducting transactions with the firm.\n\n“ Scam compounds do not operate in a vacuum,” Pirro said. “They depend on communications providers, money launderers, and criminal facilitators who keep the lights on while Americans are robbed of their savings. If you are helping these organizations operate, you should expect to find yourself in our crosshairs.”\n\nThe criminal complaint alleges Wu ran or controlled Laos Mobile to support cryptocurrency fraud at fortified Tai Chang compounds near the Myanmar-Thailand border, which investigators say net millions monthly from global victims.\n\nCourt filings allege that Laos Mobile routed telecommunications lines from Thailand across the border into the Tai Chang compound and leased proxy services from U.S.-based providers. The infrastructure provided internet access to banks of cellphones and computers inside the facility, allowing scammers to conceal their locations and appear to be operating from within the United States while contacting potential victims through American social media and other online platforms.\n\nProsecutors allege that Wu knew his services were facilitating fraud and continued communicating with Tai Chang associates and paying for the compound’s internet infrastructure, even after law enforcement authorities notified him that the operation was under investigation.\n\nMyanmar has emerged as a major global hub for online fraud syndicates operating along its border with Thailand. According to the complaint and public reporting cited by investigators, many workers inside these compounds are themselves victims of human trafficking. They are lured to Southeast Asia with false promises of legitimate employment before having their passports confiscated.\n\nOnce inside the facilities, trafficked workers are reportedly subjected to beatings, torture, ransom demands, and other forms of coercion to force them to participate in online scams.\n\n“Scam centers operating in Burma [Myanmar] and elsewhere are victimizing people in San Diego and across the nation while enriching a network of criminal facilitators,” said Mark Remily, special agent in charge of the FBI’s San Diego field office. “Working with our partners around the world, the FBI w",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "美国司法部指控中国籍人士吴华刚涉嫌向缅甸加密货币投资骗局提供电信基础设施，同时财政部对其公司实施了制裁。\n\n美国司法部打击骗局中心突击队解封了对吴华刚（也被称为“杰里”）的刑事指控，指控他向缅甸一个主要的加密货币投资骗局提供关键的电信基础设施。\n\n美国联邦检察官珍妮内·皮罗与联邦调查局及司法部刑事司官员一同宣布了这些指控，并与财政部实施的经济制裁相配合。美国财政部海外资产控制办公室（OFAC）将吴的公司老挝移动公司列入特别指定国民和被封锁人员名单，冻结其在美国司法管辖下的资产，并一般禁止美国人在与该公司进行交易。\n\n“骗局组织不会在真空中运作，”皮罗说，“它们依赖于电信提供商、洗钱者和犯罪协助者，这些人在美国人储蓄被窃取时保持电信服务的运行。如果你在帮助这些组织运作，你应该预料到自己会成为我们的目标。”\n\n刑事起诉书指控吴运营或控制老挝移动公司，以支持在缅甸-泰国边境附近的泰昌堡垒型骗局中进行的加密货币欺诈，调查人员称，这些骗局每月从全球受害者那里获利数百万。\n\n法庭文件指控老挝移动公司将电信线路从泰国边境接入泰昌骗局中心，并从美国基于的提供商租用代理服务。该基础设施为设施内的手机和电脑提供互联网接入，使诈骗者能够隐藏其位置，并在通过美国社交媒体和其他在线平台联系潜在受害者时，伪装成在美国境内运作。\n\n检察官指控吴某明知其服务在帮助诈骗，并在执法机关通知他该行动正在调查后，仍然与泰昌关联人保持联系，并为该住宅区支付互联网基础设施费用。\n\n缅甸已成为位于其与泰国边境地区的在线诈骗团伙的主要全球枢纽。根据调查人员引用的起诉书和公开报道，这些住宅区内的许多工人都本身就是人口贩卖的受害者。他们被虚假承诺的合法就业机会诱骗到东南亚，到达后护照被没收。\n\n一旦进入设施，被贩卖的工人据报道会遭受殴打、折磨、赎金要求以及其他形式的胁迫，被迫参与在线骗局。\n\n‘在缅甸和其他地方运营的诈骗中心正在使圣地亚哥乃至全国的人受害，同时为犯罪协助网络带来财富，’圣地亚哥联邦调查局（FBI）负责人马克·雷米利说。‘与世界各地的合作伙伴合作，联邦调查局正在对此进行调查。’",
+      "tags": [
+        "Wu Huagang",
+        "US Justice Department"
+      ],
+      "entities": [
+        "Wu Huagang",
+        "US Justice Department",
+        "US Treasury Department"
+      ],
+      "detail_points": [
+        "美国司法部对提供电信基础设施的中国公民吴华刚提起刑事指控，指控其支持缅甸加密货币投资诈骗活动。",
+        "美国财政部对吴华刚的公司Laos Mobile实施制裁，将其列入特别指定国民和被封锁人员名单。",
+        "吴华刚的公司为位于缅甸-泰国边境的Tai Chang诈骗中心提供电信基础设施，帮助诈骗者隐藏位置并伪装成在美国操作。",
+        "美国政府警告称，任何帮助这些组织运营的人都将面临法律追责。"
+      ],
+      "direct_url": "https://news.bitcoin.com/regulation-and-legal/us-targets-telecom-firm-accused-of-powering-crypto-scam-compounds-in-myanmar/",
+      "related_sources": [
+        {
+          "source_name": "Bitcoin.com News",
+          "url": "https://news.bitcoin.com/regulation-and-legal/us-targets-telecom-firm-accused-of-powering-crypto-scam-compounds-in-myanmar/"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "2d7bebabf37ddceb"
+      ],
+      "local_image": "images/2d7bebabf37ddceb.jpg"
+    },
+    {
+      "id": "85a9b76fa74bbc95",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQU2ZiU3dNUFhVMHZIUGl1LWFmcmJEZzhCQmhwN21la3o1RlRLaFRkY1BtX0lCSTk0ajZVenFHc21xcHVZMWVhSmtWWERYb1BibkVrNWVDQWRrTUQ0QzZvU3VhZFl1SllZVU9SVi1Dd3NKWUFhMnEyd1pWbmNlaW45ZV9zTndfZElEb1l3S0wzeGxLdGdQNDZOUDFZX2l1RkwxSGtKR05KZ3BESjBzOXlWbkhreHFMTUg2RlByYldzOG44LTB3c3VuNEtxN2c0Z1psOHFEUWlhVVBVeFYzcGRsMW9tR1NyaVdXTjFON28wSlJfMFlzTkNraHhGVXZpdw?oc=5",
+      "source_id": "gnews_en_policy",
+      "source_name": "Global Data",
+      "lang": "en",
+      "raw_title": "Myanmar Construction Market Size, Trend Analysis by Sector, Competitive Landscape and Forecast to 2030 (H2 2026)",
+      "raw_summary": "",
+      "image_url": "https://s.yimg.com/lo/mysterio/api/6ccf2a799eb1d99d0000afc621159db1d5ebad31c9c282d29fdde3757f8458fd/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fglobenewswire.com%2F93d5b27580f67db722dd7c112e43e8bc.jpg",
+      "published_at": "2026-12-16T16:26:34+00:00",
+      "fetched_at": "2026-12-17T06:42:47.568558+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "缅甸建筑业市场分析",
+      "summary": "缅甸建筑业市场分析，涉及产业制造与经济领域。",
+      "importance": 3,
+      "tags_json": "[\"经济\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": false,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "Target manufacturing, transport, renewable energy and electrification opportunities using micro-level analysis, mega-project pipeline insights and competitive risk assessment.\n\nDublin, Oct. 16, 2026 (GLOBE NEWSWIRE) -- \"Myanmar Construction Market Size, Trends, and Forecasts by Sector - Commercial, Industrial, Infrastructure, Energy and Utilities, Institutional and Residential Market Analysis to 2030 (H1 2026)\" has been added to ResearchAndMarkets.com's offering.\n\nMyanmar's construction industry is forecast to contract by 0.6% in real terms in 2026 as political instability, geopolitical trade tensions and weaker investor confidence continue to affect economic activity. Rising uncertainty, potential supply chain disruption and pressure on energy imports are expected to constrain construction output and delay investment decisions across several sectors.\n\nAccording to the Directorate of Investment and Company Administration (DICA), Myanmar attracted MMK835.8 billion ($398 million) in foreign direct investment (FDI) during the first 10 months of FY2025-26, which runs from April 1, 2025, to March 31, 2026. This compares with MMK656.2 million ($222.2 million) reported for the same period of FY2024-25. However, investment conditions are estimated to have weakened during February and March 2026 amid heightened geopolitical and domestic political uncertainty.\n\nIn mid-March 2026, Myanmar's Ministry of Foreign Affairs highlighted the economic challenges created by domestic instability, geopolitical upheaval and climate change. Escalating conflict involving the US, Israel and Iran from February 28, 2026, also created risks for Myanmar's oil imports. Any prolonged disruption to oil supplies or higher energy prices could increase construction costs, affect logistics networks and place additional pressure on project delivery schedules.\n\nDespite the challenging near-term Myanmar construction market outlook, the industry is expected to recover between 2027 and 2030. Construction output is forecast to grow at an average annual rate of 4.4% in real terms over this period, supported by investment in manufacturing, transport infrastructure and renewable energy projects.\n\nEnergy and utilities construction will be a key contributor to long-term growth. Myanmar's National Electrification Master Plan targets an increase in national electricity generation capacity from approximately 6,000MW in 2024 to 12,000MW by 2030. The government has also committed to phasing out coal completely by 2050 and is preparing a new 20-year energy development plan for 2026-45. The plan is expected to support clean energy expansion, electricity infrastructure upgrades and additional renewable energy investment.\n\nMyanmar Construction Industry Analysis\n\nThe report provides detailed market analysis, forecasts and strategic insight into Myanmar's construction industry. It evaluates growth prospects by market, project type and construction activity while assessing the principal trends, risks and opportunities influencing the industry's performance through 2030.\n\nHistorical construction industry valuations for 2021-2025 and forecasts for 2026-2030\n\nAnalysis of key construction market drivers, c",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "https://finance.yahoo.com/real-estate/articles/myanmar-construction-market-size-sector-082400533.html",
+      "body_zh": "",
+      "tags": [
+        "经济"
+      ],
+      "entities": [],
+      "detail_points": [
+        "缅甸建筑业预计在2026年收缩0.6%，受政治不稳定、地缘政治贸易紧张和投资者信心减弱影响。",
+        "相关-相关财年前十个月，缅甸吸引外资相关亿缅元（约相关亿美元），较上一年同期增长约相关。",
+        "缅甸政府预计投资条件在2026年2月至3月期间因地缘政治和国内政治不确定性而恶化。",
+        "尽管短期内面临挑战，缅甸建筑业预计从2027年至2030年将平均每年增长4.4%，受益于制造业、运输基础设施和可再生能源项目投资。"
+      ],
+      "direct_url": "https://finance.yahoo.com/real-estate/articles/myanmar-construction-market-size-sector-082400533.html",
+      "related_sources": [
+        {
+          "source_name": "Global Data",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQU2ZiU3dNUFhVMHZIUGl1LWFmcmJEZzhCQmhwN21la3o1RlRLaFRkY1BtX0lCSTk0ajZVenFHc21xcHVZMWVhSmtWWERYb1BibkVrNWVDQWRrTUQ0QzZvU3VhZFl1SllZVU9SVi1Dd3NKWUFhMnEyd1pWbmNlaW45ZV9zTndfZElEb1l3S0wzeGxLdGdQNDZOUDFZX2l1RkwxSGtKR05KZ3BESjBzOXlWbkhreHFMTUg2RlByYldzOG44LTB3c3VuNEtxN2c0Z1psOHFEUWlhVVBVeFYzcGRsMW9tR1NyaVdXTjFON28wSlJfMFlzTkNraHhGVXZpdw?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "85a9b76fa74bbc95"
+      ],
+      "local_image": "images/85a9b76fa74bbc95.webp"
+    },
+    {
+      "id": "c6275c58c610a953",
+      "url": "https://www.businesstoday.com.my/2026/12/17/meta-partners-pdrm-fbi-to-cripple-myanmar-based-online-scam-centres/",
+      "source_id": "bing_trade",
+      "source_name": "BusinessToday",
+      "lang": "en",
+      "raw_title": "META Partners PDRM, FBI To Cripple Myanmar Based Online Scam Centres",
+      "raw_summary": "Meta, the US Federal Bureau of Investigation (FBI) and law enforcement agencies across Southeast Asia have carried out a coordinated crackdown on transnational online scam syndicates operating ...",
+      "image_url": "https://www.bing.com/th?id=ONUT.L6meNIiJC1biT5S81p2SuA&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-16T16:00:00+00:00",
+      "fetched_at": "2026-12-17T06:42:47.568558+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "Meta与FBI联手打击缅甸在线诈骗中心",
+      "summary": "Meta、FBI及东南亚执法机构联合打击跨国在线诈骗团伙。",
+      "importance": 3,
+      "tags_json": "[\"Meta\", \"FBI\"]",
+      "shock_level": "medium",
+      "sentiment": "negative",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"Meta\", \"FBI\", \"Southeast Asia law enforcement agencies\"]",
+      "first_shown_date": null,
+      "body_text": "Meta, the US Federal Bureau of Investigation (FBI) and law enforcement agencies across Southeast Asia have carried out a coordinated crackdown on transnational online scam syndicates operating ...",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "Meta、美国联邦调查局（FBI）以及东南亚各国执法机构联合对在缅甸运营的跨国在线诈骗团伙进行了协调打击...",
+      "tags": [
+        "Meta",
+        "FBI"
+      ],
+      "entities": [
+        "Meta",
+        "FBI",
+        "Southeast Asia law enforcement agencies"
+      ],
+      "detail_points": [
+        "Meta与美国联邦调查局（FBI）及东南亚执法机构联手打击跨国在线诈骗中心。",
+        "此次行动针对的是在缅甸及其他东南亚国家运营的跨国在线诈骗团伙。",
+        "合作旨在切断诈骗团伙的电信和资金链，打击网络犯罪。",
+        "行动涉及多个执法机构，旨在提高打击跨国诈骗的效率和效果。"
+      ],
+      "direct_url": "https://www.businesstoday.com.my/2026/12/17/meta-partners-pdrm-fbi-to-cripple-myanmar-based-online-scam-centres/",
+      "related_sources": [
+        {
+          "source_name": "BusinessToday",
+          "url": "https://www.businesstoday.com.my/2026/12/17/meta-partners-pdrm-fbi-to-cripple-myanmar-based-online-scam-centres/"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "c6275c58c610a953"
+      ],
+      "local_image": "images/c6275c58c610a953.jpg"
+    },
+    {
+      "id": "5a93aa9744bc0b1e",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUzh6ZjRpbl92Smhxbmg5LXFtdGV2eU1jeko3V0JXUU5nc1FGY1V2Q21ROFc1TXFmLS1fWUdRX0tLR093SGIzcGphU3FaaDh2MWlOckZfRzQzMF9wZFU4ZEYyVTVZdTk4TnkwNnQ2UldKeXJlczJDQ2FfT0xlYmpuQURmclJZaWhBd2syZDlTS3RGTmVvc1dFRmZOZ2ZWQUtrTVpZWlRZV1BHZC13NFhMVXdB?oc=5",
+      "source_id": "gnews_zh_finance",
+      "source_name": "Bitcoin News",
+      "lang": "zh",
+      "raw_title": "美国指控电信公司助缅甸加密骗局",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-16T22:31:00+00:00",
+      "fetched_at": "2026-12-17T06:42:47.568558+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "美国指控缅甸电信公司参与加密骗局",
+      "summary": "美国指控缅甸一家电信公司参与加密货币骗局，但未提供具体细节。",
+      "importance": 2,
+      "tags_json": "[\"美国\", \"缅甸\"]",
+      "shock_level": "medium",
+      "sentiment": "negative",
+      "sentiment_score": 0.4,
+      "policy_flag": true,
+      "entities_json": "[\"美国\", \"缅甸\", \"电信公司\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "美国",
+        "缅甸"
+      ],
+      "entities": [
+        "美国",
+        "缅甸",
+        "电信公司"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUzh6ZjRpbl92Smhxbmg5LXFtdGV2eU1jeko3V0JXUU5nc1FGY1V2Q21ROFc1TXFmLS1fWUdRX0tLR093SGIzcGphU3FaaDh2MWlOckZfRzQzMF9wZFU4ZEYyVTVZdTk4TnkwNnQ2UldKeXJlczJDQ2FfT0xlYmpuQURmclJZaWhBd2syZDlTS3RGTmVvc1dFRmZOZ2ZWQUtrTVpZWlRZV1BHZC13NFhMVXdB?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Bitcoin News",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUzh6ZjRpbl92Smhxbmg5LXFtdGV2eU1jeko3V0JXUU5nc1FGY1V2Q21ROFc1TXFmLS1fWUdRX0tLR093SGIzcGphU3FaaDh2MWlOckZfRzQzMF9wZFU4ZEYyVTVZdTk4TnkwNnQ2UldKeXJlczJDQ2FfT0xlYmpuQURmclJZaWhBd2syZDlTS3RGTmVvc1dFRmZOZ2ZWQUtrTVpZWlRZV1BHZC13NFhMVXdB?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "5a93aa9744bc0b1e"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "2d239b1c1b98ea4a",
+      "url": "https://economictimes.indiatimes.com/news/politics-and-nation/manipur-cm-inspects-indo-myanmar-border-fencing-amid-protests-during-churachandpur-visit/articleshow/136811332.cms",
+      "source_id": "bing_credit",
+      "source_name": "The Economic Times",
+      "lang": "en",
+      "raw_title": "Manipur CM inspects Indo-Myanmar border fencing amid protests during Churachandpur visit",
+      "raw_summary": "Chief Minister Yumnam Khemchand Singh inspected border fencing and inaugurated projects during his Churachandpur visit. Singh said fencing could reduce trafficking and appealed for peace and inclusive ...",
+      "image_url": "https://www.bing.com/th?id=ONUT.TH9uiDyhHxruaDfBUr2ZJQ&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-16T22:15:00+00:00",
+      "fetched_at": "2026-12-17T06:42:47.568558+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "diplomacy",
+      "title": "印度莫尔纳普首长视察印缅边境隔离墙建设",
+      "summary": "印度莫尔纳普首长在访问期间视察了印缅边境隔离墙建设情况，并遇到抗议活动。",
+      "importance": 2,
+      "tags_json": "[\"印度\", \"缅甸\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"印度\", \"缅甸\", \"边境隔离墙\"]",
+      "first_shown_date": null,
+      "body_text": "Listen to this article in summarized format\n\n(Catch all the Business News , Breaking News and Latest News Updates on The Economic Times .)\n\nTo heal from a ‘bad breakup’, Texas nurse Aidan Albidrez climbed the Rockies’ highest peak for solace; a frozen phone in a snowstorm left him lost for 26 hours before a dramatic rescue\n\nIndia was a 'big tariff nation', used to charge US a lot, says Trump after trade deal\n\nRs 45 lakh homes: The price bracket that exposes Indian realty's changing reality\n\nWho were the six people killed in Russia’s nuclear plant blast? Two scientists worked on military technology, youngest victim died with 97% burns\n\nWhy is market falling today? Sensex tumbles over 900 points, Nifty ends below 25,700. 4 key factors behind nearly 4 lakh cr selloff",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "无摘要版本可供翻译\n\n请收听《经济时报》的全部商业新闻、突发新闻和最新新闻更新。\n\n为了从一段‘糟糕的分手’中恢复，得克萨斯州护士Aidan Albidrez在风暴中攀登落基山脉的最高峰以寻求慰藉；他的手机在暴风雪中冻住，他被困了26小时，最终在一次戏剧性的救援中获救。\n\n特朗普在贸易协议后表示，印度是一个‘高关税国家’，过去常常对美国征收大量关税。\n\n450万卢比的房产：揭示印度房地产市场的变化现实的价格区间\n\n俄罗斯核电站爆炸中遇难的六人是谁？其中两名科学家从事军事技术工作，最年轻的遇难者烧伤面积达97%。\n\n为什么今天股市下跌？Sensex暴跌超过900点，Nifty收盘低于25,700。近40万 crore的抛售背后有4个关键因素。",
+      "tags": [
+        "印度",
+        "缅甸"
+      ],
+      "entities": [
+        "印度",
+        "缅甸",
+        "边境隔离墙"
+      ],
+      "detail_points": [
+        "印度莫尔纳普首长视察印缅边境隔离墙建设"
+      ],
+      "direct_url": "https://economictimes.indiatimes.com/news/politics-and-nation/manipur-cm-inspects-indo-myanmar-border-fencing-amid-protests-during-churachandpur-visit/articleshow/136811332.cms",
+      "related_sources": [
+        {
+          "source_name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/politics-and-nation/manipur-cm-inspects-indo-myanmar-border-fencing-amid-protests-during-churachandpur-visit/articleshow/136811332.cms"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "2d239b1c1b98ea4a"
+      ],
+      "local_image": "images/2d239b1c1b98ea4a.jpg"
+    }
+  ]
 }

@@ -3,18 +3,18 @@
   "country_zh": "东帝汶",
   "level": "degraded",
   "level_label": "⚠️ 部分异常",
-  "message": "今日暂无符合条件的新增事件",
-  "checked_at": "2026-12-17T03:53:34+08:00",
+  "message": "1 个信源抓取失败（东帝汶政府官方门户）",
+  "checked_at": "2026-12-17T14:51:45+08:00",
   "sources_total": 13,
-  "sources_failed": [],
-  "sources_empty": [
-    "中文东帝汶政经快讯",
-    "大日出气田、贸易与外资（Bing）",
-    "宏观、石油基金与多边评估（Bing）",
-    "政局与议会治理（Bing）"
+  "sources_failed": [
+    {
+      "name": "东帝汶政府官方门户",
+      "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+    }
   ],
-  "curated_count": 0,
+  "sources_empty": [],
+  "curated_count": 7,
   "ai_enabled": true,
-  "ai_processed_this_run": 3,
+  "ai_processed_this_run": 15,
   "fx_ok": true
 }
