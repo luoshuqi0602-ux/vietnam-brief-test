@@ -1,47 +1,61 @@
 # 柬埔寨国别动态每日简报 (2026-12-17)
-> 更新时间：2026-12-17 14:43 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 22 条（高冲击候选 1 条）
+> 更新时间：2026-12-17 19:02 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 1 条）
 
-## 2. 经济：发展、产业、财税、金融与贸易（10 条）
+## 1. 政治：党政会议、政策、法治与治理（1 条）
 
-1. **柬埔寨德崇机场获全球最美机场称号**
+1. **洪玛奈出席TAFTAC成立30周年庆典**
+   - 洪玛奈出席TAFTAC成立相关周年庆典，肯定纺织服装业支柱地位。
+   - 来源：Phnom Penh Post（12-17 18:09） | 情绪：偏多 | 主体：洪玛奈 / 纺织服装业 | [原文](https://news.google.com/rss/articles/CBMirAFBVV95cUxOWnQ5Skdfc0tiRllJWVlhSFZHWEg1ODRyMy03dVpfYVdqWmdBb05PN2EyMF9EUVk0aF9lanctRGZqNDBvaDAwMnl3dU1BcjFYUVRJTzJaQ3VSMW5ESkpOdjZnU0FkVHlfT2ZTdzlfSTlCY2UxRl9tMVVEOGxoZThGWUdDcFdmOWtnbWNZQkFLNU9nSGkybVg0Rmd3Q3BmRVNpay1Ma08xZ05XVDJZ?oc=5)
+
+## 2. 经济：发展、产业、财税、金融与贸易（12 条）
+
+1. **柬埔寨拟出台三大政策 推动工业向高附加值转型**
+   - 柬埔寨拟出台三大政策，旨在推动工业向高附加值转型，提升工业竞争力。
+   - 来源：柬中時報（12-17 17:52） | 情绪：偏多 | 主体：柬埔寨发展理事会 / 工业转型 | [原文](https://news.google.com/rss/articles/CBMiR0FVX3lxTE85WHdmNklLTVMzeGVTdWx0VWd2MWIyWG5YbUNZcGQ5XzZoRU5rbTVxRlQwRlFMcXVFZjdBd09HcThCUWx1Ylow?oc=5)
+
+2. **西港深水码头一期明年建成**
+   - 西港深水码头一期工程预计明年完工，每个集装箱运输成本将降低200美元。
+   - 来源：柬中時報（12-17 17:18） | 情绪：偏多 | 主体：德崇扶南运河 / 西哈努克港 | [原文](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9RU0haNDJSa2VibUhhOEFaMG5EVVZHYzhGWXpzM1NDd3R1WVFOSVRNZDRkRTVvT0dtNm15YngteEZqR1lEVEtZ?oc=5)
+
+3. **柬埔寨德崇机场获全球最美机场称号**
    - 柬埔寨德崇机场在国际建筑奖中荣获全球最美机场称号
    - 来源：VnExpress International（12-17 14:25） | 情绪：偏多 | 主体：柬埔寨 / 德崇机场 | [原文](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZUlnVXJHdjc5ZWF3T3cyOVI5S1FzYmY0ZDZkR2RycUsyM2Y1cWhncEpHaFkwMUNuQ1lJbThmR0xWcko1MGlJXzFjMldqdnpxajJYcjZ3R3EwNXA5a0ctOXZ1ak9TU044c1U5X1daenZaN0xPTW1KODJXWkpZaUFQeENsQjdHUnVGQ3hxRzdOVXBRMncxd0RGQ0E5dzlVRDBzS0t3dE1IVWxlR2h2STA3cDdiNDdfTG5xS0V2NnVpS0E4S1ktMFlqN0lPQmtzZmhIY0c2Wg?oc=5)
 
-2. **中国重机在柬埔寨茶胶变电站电池储能项目顺利并网**
+4. **中国重机在柬埔寨茶胶变电站电池储能项目顺利并网**
    - 中国重机在柬埔寨茶胶变电站的电池储能项目顺利并网，标志着项目取得重要进展。
    - 来源：碳索储能网（12-17 09:34） | 情绪：偏多 | 主体：中国重机 / 柬埔寨 / 茶胶变电站 | [原文](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GSHlKQlVIWDVGY01FeTdHbnZjMDRWY0p0a2p1QjN2SE0tSGpObGo0MEtiODdSVWVTMFZUR1JCX01YT2NMZVpLV0NPNEdpbURub2V0aldhSS1XWEZkd3JZZQ?oc=5)
 
-3. **柬宣布毕业低收入国家**
+5. **柬宣布毕业低收入国家**
    - 柬埔寨宣布即将毕业低收入国家，需更好地解释其影响。
    - 来源：Khmer Times（12-17 01:26） | 情绪：偏多 | 主体：柬埔寨 | [原文](https://news.google.com/rss/articles/CBMiowFBVV95cUxPaFlhWkY1VEt4dzRUajUyRWNyRXo5Qjd3aVlYdWU4VThLbXNPSXp0Ry1IYkJhcUQxWlVhaUJ0Zjg1RC1ydDdtYVdIUjA1aEJPTV9NaXBaamRCRktseWcxX1VaZGxOcWR6ekhSZGlEYzdSbGstdzVUMjBfZWk1aHhNcDVlOERtaXhBOElpQ0lZWkxDeWxIeHM2X29Rc2EyeFVNWDdj?oc=5)
 
-4. **各方规划柬埔寨成为区域农产品加工中心**
+6. **各方规划柬埔寨成为区域农产品加工中心**
    - 柬埔寨计划成为区域农产品加工中心，各方正在规划路径
    - 来源：Khmer Times（12-17 01:20） | 情绪：偏多 | 主体：柬埔寨 / 农产品加工 | [原文](https://news.google.com/rss/articles/CBMiswFBVV95cUxPMFhZbHZtVGJXQ2hOZHRzN0YxTEhhZldFS0MzTUtDZVpqaUJULWtQQkdUMktGdVhHZ1lGU19hYjZQYTlsZ19MVDZfVEMtSVM0SFVXRkNwOUNMQXY4aXAxRXE1YktmOERQYTN6c0Fuc3VIYm1kVElUUlhkelNDcU5laUxiV2JvMVU4aDZnTDgydG10Y20zbEh3dGtyMTcxUXZJYl9jNnlIb2s4bWYxWlB4X0laQQ?oc=5)
 
-5. **柬埔寨贸易博览会2026将展示超过300个展位的产品和服务**
+7. **柬埔寨贸易博览会2026将展示超过300个展位的产品和服务**
    - 柬埔寨贸易博览会2026将展示超过300个展位的产品和服务。
    - 来源：Khmer Times（12-17 12:01） | 情绪：偏多 | 主体：柬埔寨贸易博览会 / 300个展位 | [原文](https://news.google.com/rss/articles/CBMivwFBVV95cUxQTVZmc2dsNGg5b0VlajhPcHJ2RXFPMnpIeWQ5SnpHRmh6UThDS1E0RFE4MGJuOU5zQTJaSThvOUZ0bUpaU1RuNVdtQ244MzVJWWZyZDRWUURwWVJHSXNBWkUtZk9CVlU1b0x3TWFHSGVwR3cyT3Z3a0duV2lmWTZVMHptS2dKVFMyR0dMWFo0SGxLVE5lOWJIdkJzbW9XR19vampOX0xnQ3gycUdxR0lGNFVEa0tfVk8xVzhxcnFabw?oc=5)
 
-6. **柬埔寨贸易博览会19届开幕式由Chanthol领导，标志着贸易和市场新机遇**
+8. **柬埔寨贸易博览会19届开幕式由Chanthol领导，标志着贸易和市场新机遇**
    - 柬埔寨贸易博览会19届开幕式由Chanthol领导，标志着贸易和市场新机遇。
    - 来源：Khmer Times（12-17 11:54） | 情绪：偏多 | 主体：柬埔寨贸易博览会 / Chanthol / 贸易和市场新机遇 | [原文](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZ1VfNXB5YnVtRDJrRnM5LTF6SUZiYkZKRkRtUmZMZGhqYzZkVi1mM2xoTG9IY1ZsY2hVdzZQcGJ5N0ctU2tjWDJhUGVFYWdxWFRRZDBKT0xqa3ZMazc0MzhtQWd0QTNoM1hyS01HcHd1VTUtWHNYaVVlUjE5YWpyWXFoMEtYUG9MbGt6Z0wxU01TZXl1ZVNNMFM1eWo5VUxscFJFdkEzNV9wQXc4OGJJcHJ2ZHFTU2oxendVeHJreWxPREdEUzI1c0pYRFdQdk1SZDFYVV8tbU1xYXo3ZWVtVERydEdzR1E?oc=5)
 
-7. **日本公司退出柬埔寨花生市场**
-   - 日本公司Mirarth退出柬埔寨花生市场，因原料价格上涨导致当地加工企业利润空间缩小。
-   - 来源：Yahoo Finance（12-17 11:21） | 情绪：偏空 | 主体：Mirarth / 柬埔寨 / 花生市场 | [原文](https://news.google.com/rss/articles/CBMirAFBVV95cUxQdU10QzNITGx4VXVMczhYNHdPZkZRdGhoLWVOLTBKZ3ZQb0h5bVZwR1hwWUFOUmgxMEJweXlFUVA0U0dRcUlubXgyUERKbHhYNlNCeFFWWFJ3LS1nb2Q4cmdWU2tsVTVnMm5NM19wdWNlZ012YUU5WmtDNTkxdk1lYTl1M2FMMnI4ZnV0TEJxd19EUW5QMmROWDJGUW1rQnhnQjRsQXgxcUtFeVpY?oc=5)
+9. **柬埔寨会计准则合规率提升至30%**
+   - 柬埔寨会计准则合规率提升至30%，表明其在会计标准方面取得进展。
+   - 来源：Khmer Times（12-17 18:23） | 情绪：中性 | 主体：柬埔寨国家银行 / 会计准则 | [原文](https://news.google.com/rss/articles/CBMilwFBVV95cUxOU1dsZVc5YXNfZ0s1bkpCcTZRbmFGZk1vdWpfcjdXaUVTTVRIdU1qVXU1a0NfM0ZLUjJhczBLYkFtODlBSHphVjNWZDZuQVUzSnpOQi1nbFUzMFJYbndmOHBsVVFRa3FHY08wY3VrX3pERlMzUTN0R0MwOEFhQ2ZZZnZlcTFtbElRNmhHdlFSWlR6Nk5BcGtF?oc=5)
 
-8. **2027柬博会走进柬埔寨江西总商会**
-   - 赣商代表团参加2027柬博会，助力江西产品出口柬埔寨
-   - 来源：东盟头条（12-17 09:30） | 情绪：偏多 | 主体：2027柬博会 / 柬埔寨江西总商会 | [原文](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBhUVM5VjEySm52U08zMDB1eExtQjUwM1ZTR1dkYnFhM1pUQmlSb0E4VWJqZVZ6a1dHMlFOZlplVkRkc1Rya001ZWNVWQ?oc=5)
-
-9. **日本关注柬埔寨养殖鱼出口市场**
+10. **日本关注柬埔寨养殖鱼出口市场**
    - 日本考虑将柬埔寨作为养殖鱼出口市场
    - 来源：Khmer Times（12-17 08:49） | 情绪：中性 | 主体：日本 / 柬埔寨 | [原文](https://news.google.com/rss/articles/CBMirgFBVV95cUxPa3prSzJEMlVTcnBKZldZUUVTUUxXRDQ2b2w3bU03UHd5N3FxenJjX0lTRjdLUzYtRnpkWFJsLUJWZGhpMUpxTmIteWtoc2swNlR6Rkx2SGpTQkJxb2NoUnhtNzdHNkNwaU0wSXZvZllpM3U5X1k4NEtZaFBBTkRFSHpQZUxLY1lvcVJrUXB2SGxtVm44ZTdPcHZEaTkyM25ac05land3VEU2cjdvdlE?oc=5)
 
-10. **柬央行公布2027年第一季度流动性拍卖时间表**
-   - 柬埔寨国家银行发布了2027年第一季度的流动性拍卖时间表。
-   - 来源：Khmer Times（12-17 01:17） | 情绪：中性 | 主体：柬埔寨国家银行 / 流动性拍卖 | [原文](https://news.google.com/rss/articles/CBMiowFBVV95cUxNdFQ3MVhsam8wS29xQVFaVkVRTnZzNDhQM3dpS21aSk5nZHFGRkVON3ZBejNWdG53M1VwS0tYbUJwXzlUUWdRZWhhRVJOeGV0RkZVTnJ1NWhPUXcwNGlUV3N2VlJrczFhNXFvZExiaDd3RldpMzdFUVFSaDFhanJHQk8zNG02SmdOLVBkYk1HTWhTVzhybU5qVjM4Xzd0cGxCQWFB?oc=5)
+11. **柬埔寨培训8000多名囚犯职业技能**
+   - 柬埔寨监狱培训8000多名囚犯职业技能，旨在提升其就业能力。
+   - 来源：Khmer Times（12-17 17:45） | 情绪：偏多 | 主体：柬埔寨国家银行 / 柬埔寨发展理事会 | [原文](https://news.google.com/rss/articles/CBMimgFBVV95cUxNbUZyNURzeW5LaGdoSnJWWTlzaVpob3lVUi1RWkVfT2JOTDF3OTV6bVRjdWhRYzJ0a25pSzhHZmhId2pMT1RtdHdzbGFCdUNoYWM2UnltQWVfQ19XZGxvcThRZE5nd0ItT3loZDFFWFpRLU8wY0MxM3Awck9xZmZ2ejNqTmwwY2UtMm44dXNyRlprMXhvWVVtNVVR?oc=5)
+
+12. **柬埔寨中小企业应数字化以降低风险**
+   - 柬埔寨中小企业被建议通过数字化来降低风险，而非仅仅为了显得现代化。
+   - 来源：Phnom Penh Post（12-17 17:35） | 情绪：偏多 | 主体：柬埔寨国家银行 / 柬埔寨发展理事会 | [原文](https://news.google.com/rss/articles/CBMimwFBVV95cUxQNXc2d0NhNlhhNnlYSjdvNWNsX3RTNVhydHh2eXhQeWpGRkZabHNhbzRyX0xOWHhRbUI5T21wMUZ5NHVOOUVhZG1VTXBEWEJfNjRRanQ5Zy1lU0s2clNld0lNczJVRS1lVVFfMVNEcFZvZVFRS1dOOFJ1M1Rsc2U3N3QwTmFEWlZxZWhrUzFQZFpHb1RMOU1xSDhxaw?oc=5)
 
 ## 3. 文化：文旅、文艺、非遗与体育（1 条）
 
@@ -63,7 +77,7 @@
    - 中国商务团考察柬埔寨医疗与制药业，寻求投资机会
    - 来源：Construction & Property News（12-17 08:45） | 情绪：偏多 | 主体：中国商务团 / 柬埔寨医疗与制药业 | [原文](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOTB6Q2cwZHFKakhVeGJ1enJMMXV2bGpWUE1lZG1zS1VGRTZjd0REX1NYRFFTUjNCeXk5M0Jma283Zjc1OFRwMDVfRU1ZRVV3d3Q5NTNFeXEwR3NyUUpfVE1uSTltS2VialZHVTg0c1h5TE5hbGNKLTJaMHhYTlViQTA0V1lsWlEwZEp4QTBCQ1pnVHhoaTRVMnpOdXlobm1YTkJ1dlJpaUFlMDNVc1A2Nld4YUJiTktCeTlBTG5tZW00WF9GN1BKRA?oc=5)
 
-## 6. 对外外交：国际交往与双多边合作（8 条）
+## 6. 对外外交：国际交往与双多边合作（7 条）
 
 1. **柬美对话旨在改善投资环境**
    - 柬埔寨与美国进行对话，旨在改善两国之间的投资环境
@@ -89,10 +103,6 @@
    - 柬埔寨和韩国计划在2027年前加强投资合作。
    - 来源：Khmer Times（12-17 01:16） | 情绪：偏多 | 主体：柬埔寨 / 韩国 | [原文](https://news.google.com/rss/articles/CBMirAFBVV95cUxNZHd6VVl1d0RTOVZLTTZRRTM3d25GaEVMc1E3SDEteEJNVWdnZ2JKRG1qLTZfbnZ6QlVJMFpQREJJOG9RdmtNYXJkbGcwTWNKXzFqZXk3anVFeFA0bUhTY2RyZjhGbVpmZ1FINVl0cExSdWFtcGttSXRCRUtQUTRjRW9aeU0xZnJtOWxNcmJhVmFJNlplTWV5Qy15QTlLeFRYelBNa3pUbnZmNFBG?oc=5)
 
-7. **越柬友协第六届代表大会召开**
-   - 越柬友协召开第六届代表大会，强调传统友谊与未来建设
-   - 来源：Vietnam.vn（12-17 08:44） | 情绪：偏多 | 主体：越柬友协 / 第六届代表大会 | [原文](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQS0pQR3NpOTVfMldQZlF5Zk1iU0l3Y0FPaDdfdG9GRFFRT2VNZm9MS2xOT1o2R3RxNWJGSHV2anI1VHVDVkVWVGZDeHlVZVhYTHhqWnY5ejJzYlVVR1E0ZUd5T2xfLXlXY0pvc1djOXZTRW9BamZWY0hrS3ZKVDY5djgxcExjTWdXd0p4YU9iNlVYWnNKRnI2MlRHYXBEdTJLbVFIUGhjZzVTSWZ1Q2JBVDRSRG95T09pZ2N1QjBuTThHeXhDWXo4RG5hTWREU1JhV3pMOXpuQ1ZsbnRLeW1sTmpnY2d0MDJVQnFj?oc=5)
-
-8. **柬俄教育合作加深**
+7. **柬俄教育合作加深**
    - 柬埔寨与俄罗斯通过教育深化双边关系。
    - 来源：Khmer Times（12-17 01:34） | 情绪：偏多 | 主体：柬埔寨 / 俄罗斯 | [原文](https://news.google.com/rss/articles/CBMijgFBVV95cUxPNjRUckZ3WDlaeG1sSTdEeFpSMDNxbGt1Y2l1Yy1NcUprd25ycE9FVHF1eTdIN2hqYml0WUdTWmN1VFh4bTJlbVgtOUxWQ09nUUtQMzE3LXFwVGFuU1RhcnpxSFRRZFprZy14TEw3QVpaZGxvbmVORHhNZlBFNG1qSm1fWmkydmMyckhtQ0pR?oc=5)

@@ -1,97 +1,97 @@
 # 马来西亚国别动态每日简报 (2026-12-17)
-> 更新时间：2026-12-17 14:38 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 0 条）
+> 更新时间：2026-12-17 19:02 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 0 条）
 
-## 1. 政治：党政会议、政策、法治与治理（10 条）
+## 1. 政治：党政会议、政策、法治与治理（9 条）
 
-1. **Felda集团战略路线图即将出炉**
-   - 马来西亚总理安瓦尔表示，Felda集团的战略路线图将在明年年初呈交内阁，包含研究发现和改进建议。
-   - 来源：Malay Mail 国内政经（12-17 14:07） | 情绪：中性 | 主体：Felda Group / Special Committee on the Felda Group Strategic Roadmap 2025-2030 / Cabinet | [原文](https://www.malaymail.com/news/malaysia/2026/12/17/whats-in-store-for-felda-anwar-says-full-strategic-roadmap-due-early-next-year/247528)
+1. **通信部将优化政府信息传播策略**
+   - 通信部长Fahmi Fadzil表示，2027年将简化政府政策传达方式，使公众更好地理解政府实施的举措带来的实际好处。
+   - 来源：马新社 Bernama（英文）（12-17 18:50） | 情绪：偏多 | 主体：Communications Ministry / Fahmi Fadzil | [原文](http://www.bernama.com/en/news.php?id=2649278)
 
-2. **GPS继续支持联合政府**
-   - GPS信息主管Abdul Karim表示，与联邦政府的合作对于确保政治稳定至关重要，这将吸引投资者信心。
-   - 来源：FMT Nation（12-17 13:58） | 情绪：偏多 | 主体：GPS / Karim / Pakatan Harapan | [原文](https://www.freemalaysiatoday.com/category/nation/2026/12/17/gps-to-continue-backing-unity-govt-says-karim)
+2. **内政部长呼吁停止政治不稳定企图**
+   - 内政部长敦促政府各党派集中精力解决民众问题，避免制造政治不稳定。
+   - 来源：马新社 Bernama（英文）（12-17 18:50） | 情绪：偏多 | 主体：Home Minister Datuk Seri Saifuddin Nasution Ismail | [原文](http://www.bernama.com/en/news.php?id=2649302)
 
-3. **安瓦尔称企图推翻政府失败**
+3. **拉菲齐的净满意度为-16%**
+   - 拉菲齐的净满意度为-16%，在最新民调中，安瓦尔的净满意度为15%，是唯一一个净满意度为正的领导人。
+   - 来源：FMT Nation（12-17 16:22） | 情绪：偏空 | 主体：拉菲齐 / 安瓦尔 / Bersama | [原文](https://www.freemalaysiatoday.com/category/nation/2026/12/17/rafizi-credits-bersama-s-cross-ethnic-appeal-for-strong-poll-showing)
+
+4. **马来西亚公共账目委员会将审查Boustead Plantations股权出售事宜**
+   - 马来西亚公共账目委员会主席表示，将审查Boustead Plantations股权出售的所有问题和信息，包括是否将特定问题转交国家审计部门或马来西亚反贪会。
+   - 来源：Malay Mail 国内政经（12-17 16:11） | 情绪：中性 | 主体：Public Accounts Committee (PAC) / Boustead Plantations Bhd / National Audit Department (NAD) | [原文](https://www.malaymail.com/news/malaysia/2026/12/17/pac-weighs-macc-referral-over-proposed-boustead-plantations-stake-sale/247548)
+
+5. **家庭前沿呼吁政府执行公民身份修正案**
+   - 家庭前沿表示，宪法修正案（2025年3月20日公布）的延迟执行导致计划怀孕或已怀孕的女性对其子女公民身份产生不确定性。
+   - 来源：FMT Nation（12-17 16:10） | 情绪：中性 | 主体：Family Frontiers / Constitution (Amendment) Act 2025 / Home Minister Saifuddin Nasution Ismail | [原文](https://www.freemalaysiatoday.com/category/nation/2026/12/17/group-renews-call-for-govt-to-enforce-citizenship-amendment)
+
+6. **马来西亚安瓦尔称对手试图推翻其政府**
+   - 马来西亚总理安瓦尔表示，其对手试图推翻其政府。
+   - 来源：Bloomberg（12-17 16:07） | 情绪：偏空 | 主体：Anwar Ibrahim | [原文](https://news.google.com/rss/articles/CBMisAFBVV95cUxQYnZMY1Y5c3dfb2FHTWFBcE1GTHk3bHVfU2JmWHltWlVGaDhJS3BVenhxdjNNek9rZ3BFVkFGMTR2ZnhFeEx4U3ptV2xsTjRYNllwcEQ1SXlZckdWNEl5bmRCdHNuSG1ueF9TV2JNak9nNllfVm4tTnNFNjZZdUNyb1VxaHh4TEFQU1k1eVdVY195WkREdjVkN0hRS3FrX3JVaFFNY3FQNm44OWJtQlBoWA?oc=5)
+
+7. **Azim Khursheid接替Nor Azman担任Syarikat Takaful Malaysia集团CEO**
+   - Azim Khursheid将于2027年1月1日起接替Nor Azman担任Syarikat Takaful Malaysia集团CEO。
+   - 来源：The Edge Malaysia（12-17 14:08） | 情绪：中性 | 主体：Azim Khursheid / Nor Azman / Syarikat Takaful Malaysia | [原文](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5tN0tDeEdlMVBYb3dhUXRsOHZlODFYNzhDVURZZUltRUQyWVVlallLQ2NwUmF6SnIxZVVEa1ppby0wbERLbzRiYjk2cjdhVUF5?oc=5)
+
+8. **安瓦尔称企图推翻政府失败**
    - 安瓦尔表示，企图推翻政府的行动失败。
    - 来源：FMT Business（12-17 13:42） | 情绪：中性 | 主体：Anwar Ibrahim | [原文](https://news.google.com/rss/articles/CBMiowFBVV95cUxPOTAyUHZNTUNNU3JyRHJHVHFIVWNQWDJLWjlzRXpoel9XaEpYVFdwcDFxQ2p4eUx3ZGM1N2ZPQ3VGaUtjbVBBdnNYcnNiV1ZRMkxVXzd2Z1pxMjlnU3V5aThDWC1XMF95TGJqdEp1TFZ1OFZSTjhuUks0S1pFcWotVVpSNWFWTXQ3dmRXS0otWlE3QlRTRl9YZGxscE1ISnVjSEdj?oc=5)
 
-4. **阿曼党领导层否认过渡延迟引发质疑**
-   - 阿曼党成员表示，阿曼党领导人Faiz未在问题首次出现两周内否认有关领导层过渡的指控，引发公众质疑。
-   - 来源：FMT Nation（12-17 11:11） | 情绪：中性 | 主体：Faiz / Amanah / Raja Kamarul | [原文](https://www.freemalaysiatoday.com/category/nation/2026/12/17/strange-that-faiz-took-2-weeks-to-deny-amanah-transition-says-raja-kamarul)
-
-5. **安瓦尔称团结浪潮可能不足以影响GE16选民**
-   - 安瓦尔在Facebook上表示，近期沙捞越州选举胜利显示选民更看重稳定和执政记录，而非各种浪潮和情绪。
-   - 来源：FMT Nation（12-17 10:07） | 情绪：中性 | 主体：安瓦尔·易卜拉欣 / 沙捞越州选举 | [原文](https://www.freemalaysiatoday.com/category/nation/2026/12/17/ummah-unity-wave-may-not-be-enough-to-sway-ge16-voters-says-puad)
-
-6. **马来西亚改革令执行不力**
-   - 马来西亚一项研究发现，改革令并不确保执行到位。
-   - 来源：Bioengineer.org（12-17 02:51） | 情绪：中性 | 主体：马来西亚 | [原文](https://news.google.com/rss/articles/CBMilAFBVV95cUxNV0R3empDYlZRXzN4SDU5VHJEQkRBdk9mU3U5NDQyNXFwbTJZM3VfU1RnZG44SlIyS0Z5dmlLdFIyeEptTy03UC01OVo2c1I2N1VnWjQtZFF0c0V6a0Vybm1tOWRDMXBEWnR6cUhSczF1UkliR3RmWUhSNjl0N1hsdXk5SFdzejZKaXFCVjJsUW5yQ2l3?oc=5)
-
-7. **德维德·乌丁因军用物资走私案被拘留6天**
-   - 德维德·乌丁因涉嫌利用皇家马来西亚空军资产走私毒品被拘留6天，协助调查。
-   - 来源：Malay Mail 国内政经（12-17 13:04） | 情绪：中性 | 主体：Devid Udin / Royal Malaysian Air Force / drug probe | [原文](https://www.malaymail.com/news/malaysia/2026/12/17/police-get-six-day-remand-for-devid-udin-in-rmaf-linked-drug-probe/247515)
-
-8. **PAC将审查Boustead Plantations出售事宜**
-   - PAC主席Mas Ermieyati Samsudin表示，委员会将审查Boustead Plantations出售事宜，特别是关于财务利益、治理和机构问责的问题。
-   - 来源：FMT Nation（12-17 12:23） | 情绪：中性 | 主体：PAC / Boustead Plantations / Armed Forces Fund Board | [原文](https://www.freemalaysiatoday.com/category/nation/2026/12/17/pac-to-examine-concerns-over-boustead-plantations-sale)
-
-9. **警方追捕RMAF毒品走私集团成员**
-   - 马来西亚警方正在追捕一个与皇家马来西亚空军(RMAF)有关的毒品走私集团的成员，其中包括该集团的领导者和关键人物。
-   - 来源：FMT Nation（12-17 11:45） | 情绪：偏空 | 主体：马来西亚警方 / 皇家马来西亚空军 / 毒品走私集团 | [原文](https://www.freemalaysiatoday.com/category/nation/2026/12/17/cops-hunting-alleged-leader-2-others-over-rmaf-linked-drug-smuggling-syndicate)
-
-10. **德维德·乌丁被引渡回马来西亚**
-   - 德维德·乌丁因涉嫌毒品走私被引渡回马来西亚，印尼警方也要求引渡。
-   - 来源：Malay Mail 国内政经（12-17 11:20） | 情绪：中性 | 主体：德维德·乌丁 | [原文](https://www.malaymail.com/news/malaysia/2026/12/17/drug-smuggling-suspect-devid-udin-back-in-malaysia-police-say-indonesian-authorities-want-him-too/247502)
+9. **马来西亚总理表示政府推翻行动暂停**
+   - 马来西亚总理安瓦尔·易卜拉欣表示，政府推翻行动已暂停，此前有传言称一个主要联盟可能采取行动。
+   - 来源：Reuters（12-17 07:53） | 情绪：中性 | 主体：安瓦尔·易卜拉欣 / 政府推翻行动 | [原文](https://www.msn.com/en-us/news/other/malaysia-pm-says-bid-to-topple-government-on-hold/ar-AA2jL8Dz)
 
 ## 2. 经济：发展、产业、财税、金融与贸易（7 条）
 
-1. **ASB宣布七年最高分红6.00仙/单位**
+1. **纳闽州2027年预算案出炉**
+   - 纳闽州长Ismail Lasim宣布2027年预算案，目标收入741.55万林吉特，强化州政府基金至1.163亿林吉特。
+   - 来源：FMT Nation（12-17 14:45） | 情绪：偏多 | 主体：纳闽州 / Ismail Lasim | [原文](https://www.freemalaysiatoday.com/category/nation/2026/12/17/negeri-sembilan-tables-rm869mil-budget-for-2027)
+
+2. **中东战争推高2026年全球煤炭消费**
+   - 国际能源署预测2026年全球煤炭需求将达8.9亿吨，中东战争导致需求上升。
+   - 来源：FMT Business（12-17 14:36） | 情绪：中性 | 主体：国际能源署 / 中东战争 / 全球煤炭需求 | [原文](https://www.freemalaysiatoday.com/category/business/2026/12/17/mideast-war-driving-coal-consumption-to-new-high-in-2026-says-iea)
+
+3. **ASB宣布七年最高分红6.00仙/单位**
    - ASB宣布七年最高分红6.00仙/单位，预计总分红额为113亿令吉，较去年增长11%。
    - 来源：马新社 Bernama（英文）（12-17 14:20） | 情绪：偏多 | 主体：Permodalan Nasional Bhd (PNB) / Amanah Saham Nasional Bhd (ASNB) / Amanah Saham Bumiputera (ASB) | [原文](http://www.bernama.com/en/news.php?id=2649113)
 
-2. **三星扩大美国芯片投资至1330亿美元**
+4. **三星扩大美国芯片投资至1330亿美元**
    - 三星宣布将美国芯片投资从370亿美元增加到1330亿美元，旨在成为先进芯片研发和生产的综合枢纽。
    - 来源：FMT Business（12-17 13:07） | 情绪：偏多 | 主体：Samsung / US / AI | [原文](https://www.freemalaysiatoday.com/category/business/2026/12/17/samsung-hikes-investment-in-us-chipmaking-to-us-133bil)
 
-3. **内阁将讨论美国对马来西亚商品的拟议关税**
+5. **内阁将讨论美国对马来西亚商品的拟议关税**
    - 马来西亚内阁将讨论美国对马来西亚商品的拟议关税，总理安瓦尔将参与讨论。
    - 来源：The Sun Malaysia（12-17 10:17） | 情绪：中性 | 主体：Anwar Ibrahim | [原文](https://news.google.com/rss/articles/CBMidkFVX3lxTE5MWWx5Vk9OSGxXQXFISEcxQ2ZQUUVjQlNpMUN2UTNGSkpWcnhBREFrZFdmSVhNN29nTWVJdDcxSkR3MDN0YUZOSFozY3NIaXpteG1lTHlfYmdVd18zbndUakE0clAxYnZKWnhmQlJ3VDhrbFBsTWc?oc=5)
 
-4. **马股开盘上涨，成交额略降**
+6. **马股开盘上涨，成交额略降**
    - 马股开盘上涨，但成交额略降，市场分析师认为外资持续抛售导致马股表现不佳。
    - 来源：FMT Business（12-17 09:37） | 情绪：偏空 | 主体：FTSE Bursa Malaysia KLCI / Rakuten Trade Sdn Bhd | [原文](https://www.freemalaysiatoday.com/category/business/2026/12/17/bursa-opens-higher-amid-bargain-hunting-in-mega-sale-territory)
-
-5. **MARC Ratings预测2027年马来西亚GDP增长5%**
-   - MARC Ratings预计2027年马来西亚经济将增长5%，得益于持续的投资动力、强劲的电子和电子产品出口等
-   - 来源：BusinessToday（12-17 00:00） | 情绪：偏多 | 主体：MARC Ratings / 马来西亚 | [原文](https://www.businesstoday.com.my/2026/12/17/marc-ratings-forecast-5-gdp-growth-for-malaysia-in-2027-sees-ringgit-at-4-05-4-20/)
-
-6. **雪兰莪州2027年预算揭晓**
-   - 雪兰莪州宣布2027年预算，包括700万令吉的运营支出和169万令吉的发展资金。
-   - 来源：Malay Mail 国内政经（12-17 14:03） | 情绪：中性 | 主体：Negeri Sembilan / Budget 2027 | [原文](https://www.malaymail.com/news/malaysia/2026/12/17/three-months-salary-for-civil-servants-rm500-for-newlyweds-negeri-sembilan-unveils-budget-2027/247527)
 
 7. **马来西亚如何将公共必需品转化为私营解决方案**
    - 文章讨论了马来西亚如何将公共必需品转化为私营解决方案，与马来西亚政治和经济动态相关。
    - 来源：FMT Business（12-17 09:30） | 情绪：中性 | [原文](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPejB6LVVYbWdaaUNuWGN5NkpKM0RFVDh5VnpLZWxsOGI0OXNqb204MjU5VUMzeW9MUVdmTGhBbWZIMFZUOG4tU3VNS19TbE1DYi1WbGRlWUdKVDd3alpNSmNYRkZsRzdhOVU2dzRXdWZOOWpKdXNTSi1vNlRnTzV3UFpCb3AzcW11cFZTWGJIeUM0UDh3SExoWFAyUmVHcEF2TGQwSnAtM1BpSkhlNXJGY1N6VGtSTDU4ZzdZNUZid1U?oc=5)
 
-## 3. 文化：文旅、文艺、非遗与体育（1 条）
+## 3. 文化：文旅、文艺、非遗与体育（2 条）
 
-1. **沙巴欲申遗‘失落的世界’**
-   - 沙巴州政府计划为‘失落的世界’申请联合国教科文组织世界遗产地位。
-   - 来源：Daily Express Malaysia（12-17 11:45） | 情绪：中性 | 主体：沙巴州政府 / 联合国教科文组织 / 失落的世界 | [原文](https://news.google.com/rss/articles/CBMijgFBVV95cUxPaHAzTzVQNFA1bFB6YzhGYk50dlpOQWRyLTAxZk50QTJTOG1uUDZNY1o4Y2F2bFdVM2ZDeXJfTjRMNHhELVQ2MllLZWo0b0ZNN2lzNi1EanlETUYzT04wYjc0R2twMExDRk5BSllGcC1PeGs4ZXBmWGFwazFYelgycFdyUFZVNlM3ckduTzB3?oc=5)
+1. **马来西亚16所大学参加自主AI人形机器人足球赛**
+   - 马来西亚16所大学参加全自主AI人形机器人足球赛，争夺国际赛事代表权。
+   - 来源：e南洋（12-17 16:01） | 情绪：偏多 | 主体：16所大学 | [原文](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QLU9qYkdNaWJocDlSMzhyTEs2UjZXRWFNSDZTYlVpN2pfSHBsbml0NW9NelpkMGRaREFmS04xRXFRZEMyZmpZMm1kRkYtZ01MUWlZWjJVR2VYT2ZkU2VLRQ?oc=5)
+
+2. **马来西亚多元文化是国家强项**
+   - 马来西亚住房与地方政府部长Nga Kor Ming表示，多元种族、宗教和背景的人们和谐共处是国家的强项。
+   - 来源：The Star（12-17 03:31） | 情绪：偏多 | 主体：Nga Kor Ming / 多元文化 | [原文](https://www.msn.com/en-my/news/national/diversity-is-malaysias-strength-and-unity-its-greatest-asset-says-nga/ar-AA2jJr8j)
 
 ## 4. 社会：教育、医疗、民生与公共安全（3 条）
 
-1. **马来西亚85人因毒品走私被捕**
+1. **马来西亚解剖学家裁定Mersing清真寺学生死亡为谋杀**
+   - 马来西亚解剖学家Che Wan Zaidi Che Wan Ibrahim裁定，学生Atif Abu Bakar的死亡为谋杀，因为使用木棍击打其颈部和踩踏其身体超出了合理必要的控制和约束程度。
+   - 来源：FMT Nation（12-17 17:11） | 情绪：偏空 | 主体：Che Wan Zaidi Che Wan Ibrahim / Atif Abu Bakar | [原文](https://www.freemalaysiatoday.com/category/nation/2026/12/17/coroner-rules-student-s-death-at-mersing-surau-a-homicide)
+
+2. **马来西亚警方冻结近390万令吉资金调查黄金投资骗局**
+   - 马来西亚警方调查一起涉及珠宝店的黄金投资骗局，已冻结近390万令吉资金，收到113份警方报告。
+   - 来源：Malay Mail 国内政经（12-17 16:18） | 情绪：偏空 | 主体：Bukit Aman / 黄金投资骗局 | [原文](https://www.malaymail.com/news/malaysia/2026/12/17/bukit-aman-gold-investment-scam-losses-soar-to-nearly-rm2m-as-police-reports-more-than-triple/247550)
+
+3. **马来西亚85人因毒品走私被捕**
    - 马来西亚85人因毒品走私被捕，其中69人为男性，16人为女性。
    - 来源：FMT Nation（12-17 00:00） | 情绪：偏空 | 主体：马来西亚 | [原文](https://www.freemalaysiatoday.com/category/nation/2026/12/17/61-drug-smuggling-cases-linked-to-malaysia-detected-overseas)
-
-2. **人力资源部实施审慎执法至2027年6月30日**
-   - 人力资源部同意实施审慎执法至2027年6月30日，以提升建筑行业参与者的职业安全与健康合规水平。
-   - 来源：马新社 Bernama（英文）（12-17 14:20） | 情绪：中性 | 主体：KESUMA / Human Resources Minister / DOSH | [原文](http://www.bernama.com/en/news.php?id=2649128)
-
-3. **扎希德提醒各州政府不要推卸防洪责任**
-   - 扎希德提醒各州政府在防洪管理中不要推卸责任。
-   - 来源：Malay Mail 国内政经（12-17 13:27） | 情绪：中性 | 主体：Ahmad Zahid Hamidi / Nadma | [原文](https://www.malaymail.com/news/malaysia/2026/12/17/dont-shirk-your-responsibility-zahid-tells-states-they-cant-just-leave-flood-management-to-nadma/247517)
 
 ## 5. 生态：环保、污染治理与绿色发展（1 条）
 

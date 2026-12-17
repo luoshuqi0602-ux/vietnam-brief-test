@@ -1,37 +1,37 @@
 # 菲律宾国别动态每日简报 (2026-12-17)
-> 更新时间：2026-12-17 14:46 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 2 条）
+> 更新时间：2026-12-17 19:13 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 5 条）
 
 ## 1. 政治：党政会议、政策、法治与治理（5 条）
 
-1. **杜特尔特弹劾案裁决对菲律宾政治影响重大** [高冲击候选]
+1. **莎拉·杜特尔特因贪污被弹劾，不得再担任公职** [高冲击候选]
+   - 菲律宾参议院裁定莎拉·杜特尔特贪污，她将被永久罢免副总统职务，不得再担任公职。
+   - 来源：Reuters（12-17 10:20） | 情绪：偏空 | 主体：莎拉·杜特尔特 / 菲律宾参议院 | [原文](https://www.msn.com/en-us/news/news/philippines-duterte-barred-from-running-for-president-after-impeachment-trial-conviction/ar-AA2jLD5e)
+
+2. **莎拉·杜特尔特计划2028年竞选总统** [高冲击候选]
+   - 莎拉·杜特尔特计划2028年竞选总统，但在弹劾审判中被判有不明财富，被永久禁止从政。
+   - 来源：Yahoo（12-17 10:03） | 情绪：偏空 | 主体：莎拉·杜特尔特 / 弹劾审判 / 不明财富 | [原文](https://www.yahoo.com/news/world/articles/sara-duterte-alpha-vp-picked-100306858.html)
+
+3. **杜特尔特弹劾案裁决对菲律宾政治影响重大** [高冲击候选]
    - 杜特尔特弹劾案即将表决，该事件对菲律宾政治局势具有重要影响。
    - 来源：Bloomberg（12-17 10:02） | 情绪：中性 | 主体：杜特尔特 / 弹劾案 | [原文](https://news.google.com/rss/articles/CBMiugFBVV95cUxPUV9xTkVyQ0kyR3RDaGNRdUhUQmZQd1NKOTZyemczUkR1LUJxR2lKdzZZeUd4eWIyVTRJZ0x0bE5mYVdaMnJsbFRsMnp6UjI5SUJSY2VrRjBCOVhRQXlLc2JiZWJsV09UZGRSOXNaN3dtMDFSRFlVVGE0LUJpRlk4VHFIUE10djNPNkVSSWFLR0tTWEN5dkJmN0liSmhSSUItUVJwU3hKX0pYODJXU2JhT29HYWRBY3ZyaXc?oc=5)
 
-2. **莎拉·杜特尔特面临历史性判决** [高冲击候选]
+4. **世界新闻：菲律宾副总统莎拉·杜特尔特因不明财富被弹劾** [高冲击候选]
+   - 世界新闻报道菲律宾副总统莎拉·杜特尔特因不明财富被弹劾，被永久禁止从政。
+   - 来源：The Indian Express（12-17 09:40） | 情绪：偏空 | 主体：莎拉·杜特尔特 / 弹劾 / 不明财富 | [原文](https://indianexpress.com/article/world/world-news-live-updates-donald-trump-iran-war-houthi-attack-nvidia-jensen-huang-ai-chips-11009295/)
+
+5. **莎拉·杜特尔特面临历史性判决** [高冲击候选]
    - 菲律宾副总统莎拉·杜特尔特面临历史性审判，参议院将投票决定是否将其免职并禁止其从政。
    - 来源：Bloomberg（12-17 03:54） | 情绪：偏空 | 主体：菲律宾副总统莎拉·杜特尔特 / 参议院 | [原文](https://www.bloomberg.com/news/articles/2026-12-16/philippines-sara-duterte-faces-historic-verdict-that-could-end-political-career)
 
-3. **菲总统马科斯需在国内创造经济成果**
-   - 菲律宾总统马科斯在东盟峰会上讲话，强调需要可靠公共服务和持续跟进，以将区域协议转化为实际经济成果。
-   - 来源：CNA（12-17 06:00） | 情绪：中性 | 主体：菲律宾总统马科斯 / 东盟峰会 / 可靠公共服务 | [原文](https://www.channelnewsasia.com/commentary/philippines-marcos-jr-asean-investment-fdi-6719991)
+## 2. 经济：发展、产业、财税、金融与贸易（12 条）
 
-4. **小杜特尔特弹劾投票前或有戏剧性反转**
-   - 菲律宾副总统小杜特尔特的弹劾投票即将举行，有两名参议员法官可能因法律问题参与投票，引发对结果的猜测。
-   - 来源：SCMP（12-17 02:00） | 情绪：中性 | 主体：Sara Duterte-Carpio / 菲律宾 / 参议员法官 | [原文](https://www.msn.com/en-xl/news/other/will-philippines-impeachment-voting-on-sara-duterte-see-last-minute-drama/ar-AA2jITTB)
+1. **菲律宾预算部长乐观预测第四季度和明年第一季度经济增长**
+   - 菲律宾预算部长Kim Robert de Leon乐观预测第四季度和明年第一季度经济增长，主要得益于公共基础设施支出的反弹。
+   - 来源：GMA News Money（12-17 17:18） | 情绪：偏多 | 主体：菲律宾预算部长 / Kim Robert de Leon | [原文](https://www.gmanetwork.com/news/money/economy/1012971/budget-chief-optimistic-on-q4-2026-q1-2027-gdp-growth/story/)
 
-5. **菲律宾副总统弹劾审判引发紧张局势**
-   - 菲律宾政府部队和超过3500名防暴警察被部署以应对副总统莎拉·杜特尔特的弹劾审判结果，该结果将决定杜特尔特的政治未来。
-   - 来源：Newcastle Herald（12-17 00:00） | 情绪：中性 | 主体：菲律宾 / 莎拉·杜特尔特 / 副总统 | [原文](https://www.newcastleherald.com.au/story/9411072/cliffhanger-vote-to-oust-or-acquit-philippines-vp/)
-
-## 2. 经济：发展、产业、财税、金融与贸易（15 条）
-
-1. **币安计划2027年在菲律宾开展业务**
+2. **币安计划2027年在菲律宾开展业务**
    - 币安正在与菲律宾证券交易委员会和菲律宾央行合作，计划在2027年恢复其移动应用并建立比索交易渠道。
    - 来源：Inquirer Business（12-17 16:29） | 情绪：中性 | 主体：Binance / SEC / BSP | [原文](https://business.inquirer.net/626946/binance-sees-strong-chance-of-ph-operations-in-2027)
-
-2. **菲律宾央行将基准利率上调至5.75%**
-   - 菲律宾央行将基准利率上调25个基点至5.75%，以应对顽固的通货膨胀。
-   - 来源：Rappler Business（12-17 14:34） | 情绪：中性 | 主体：BSP / Remolona | [原文](https://www.rappler.com/business/bangko-sentral-pilipinas-monetary-policy-interest-rates-december-2026/)
 
 3. **农业部长警告大米和洋葱价格上涨**
    - 菲律宾农业部长Francisco Tiu Laurel Jr.警告大米和洋葱批发商不得哄抬物价，否则将采取行动。
@@ -73,23 +73,19 @@
    - 政府将向符合条件的员工发放最高5000比索的年终激励，支付时间定在12月15日至31日。
    - 来源：Inquirer Business（12-17 10:18） | 情绪：偏多 | 主体：Department of Budget and Management | [原文](https://business.inquirer.net/626867/p5-k-incentive-for-eligible-govt-workers-okayed)
 
-13. **菲律宾在开放数据排名中跃升22位**
-   - 菲律宾在2026年的全球开放数据排名中跃升22位，达到第15位，尽管数据覆盖分数保持不变。
-   - 来源：Inquirer Business（12-17 10:16） | 情绪：偏多 | 主体：Open Data Watch / Open Data Inventory | [原文](https://business.inquirer.net/626863/ph-climbs-22-notches-to-15th-in-global-open-data-ranking)
+## 4. 社会：教育、医疗、民生与公共安全（3 条）
 
-14. **Brightside计划2030年前在菲律宾运营首个油库**
-   - Brightside计划在菲律宾建立首个油库，目标是到2030年运营，覆盖吕宋、维萨亚斯和 Mindanao地区。
-   - 来源：Inquirer Business（12-17 10:10） | 情绪：偏多 | 主体：Brightside / 油库 | [原文](https://business.inquirer.net/626871/brightside-targets-operation-of-integrated-storage-hub-by-2030)
+1. **菲律宾教育部继续推进教师电脑发放计划**
+   - 菲律宾教育部继续推进教师电脑发放计划，具体细节与最新进展请查阅原文报道。
+   - 来源：BusinessWorld PH（12-17 18:33） | 情绪：偏多 | 主体：菲律宾教育部 / 教师电脑发放计划 / Juan Edgardo 'Sonny' M. Angara | [原文](https://bworldonline.com/the-nation/2026/12/17/801920/teacher-laptop-distribution-remains-on-track-says-deped/)
 
-15. **菲律宾航空公司重启直飞印度航班**
-   - 菲律宾航空公司重启直飞印度的航班，从马尼拉到德里和孟买的航班将分别每周三次和四次。
-   - 来源：GMA News Money（12-17 09:43） | 情绪：偏多 | 主体：菲律宾航空公司 / 直飞印度航班 | [原文](https://www.gmanetwork.com/news/money/companies/1012906/pal-launches-nonstop-manila-delhi-manila-mumbai-flights/story/)
+2. **健康倡导者呼吁将老年人流感疫苗纳入PhilHealth覆盖**
+   - 健康倡导组织Bayan Bakuna呼吁菲律宾健康保险机构PhilHealth将老年人流感疫苗纳入其门诊药物福利，以填补对严重流感并发症的保护缺口。
+   - 来源：BusinessWorld PH（12-17 18:57） | 情绪：偏多 | 主体：Bayan Bakuna / PhilHealth | [原文](https://bworldonline.com/the-nation/2026/12/17/802030/health-advocate-seeks-philhealth-coverage-for-annual-flu-shots-for-seniors/)
 
-## 4. 社会：教育、医疗、民生与公共安全（1 条）
-
-1. **PhilHealth与IC签署医疗服务协议**
-   - 菲律宾卫生部PhilHealth与保险机构IC签署谅解备忘录，旨在提供互补的医疗服务覆盖。
-   - 来源：Asia Insurance Review（12-17 08:03） | 情绪：中性 | 主体：PhilHealth / IC | [原文](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPaldfNkstMUR0SGNBRXVGTmY2YmdlaHZYa1lZUThkOWV0OS1EbEE1V202b1VndkNsc0dLUXBxVm1VLXB5eHp0X0ZBZGlMMEZiVW5JOVFUWkptN0hjcDQxc1pfWm5pM3hRS3J3a1gzZ2p4TGNuYzNMNHVyUE5QSUIxQVZmbXdLU2tNT3BhdVpuR1dpWkFLTmY3MVFIelQ2NjJWc1RaRU9hUm1tR1JxaW5kMFNXOTlldzh3VW1XMGhaU0dGMnhQVlNLbmFIRlJPV0kwSWZXQ0ZfX1ZlVzZFdk9wbVRtdElkZzEtd3NVQm90ZEEzZEdGVm9wUmpB?oc=5)
+3. **菲律宾房地产市场现状**
+   - 菲律宾房地产市场在经济变化、市场需求变化和新趋势下表现如何？
+   - 来源：SunStar（12-17 08:33） | 情绪：中性 | 主体：菲律宾房地产市场 | [原文](https://www.sunstar.com.ph/videos/real-estate-status-in-ph)
 
 ## 5. 生态：环保、污染治理与绿色发展（1 条）
 
@@ -103,8 +99,12 @@
    - 菲律宾大使出席参议院会议，见证通过新的日菲税收协定，为两国税收合作提供法律基础。
    - 来源：Magzter（12-17 06:19） | 情绪：中性 | 主体：菲律宾大使 / 参议院 / 日菲税收协定 | [原文](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRjB1VzZ6SGI5bThuOHg2bkFBcnFacVgzMzRjMnNSN2tDTW9aY1VXZ3Y0eEhhTG5OdjFsaWNpbzBLT2VhQmEzTGNkeEEybVNkWU1YeUs4VV9aT284dFc3ZXdWY2g3dGdLa3NyWlpFdGVGUFp5MUFvM3I0ZUE5aFFEU3Z1cXN1UExRay11bWRCZ3ctaDJfdHJVc0I3bkRWZ19PRmVIdDNpUXlLajhYcUNKWk05QlRvTm51eVg5YnpiOGc3anRyMGN6WQ?oc=5)
 
-## 7. 军事：国防建设与防务安全（1 条）
+## 7. 军事：国防建设与防务安全（2 条）
 
-1. **菲律宾加强国防联盟应对中国军事存在**
+1. **菲律宾潜艇计划或成成本陷阱：法国或胜出**
+   - 法国、韩国和西班牙竞标菲律宾首艘攻击潜艇，但分析认为潜艇可能不是保护南海权益的最佳选择。
+   - 来源：SCMP（12-17 09:08） | 情绪：中性 | 主体：菲律宾 / 法国 / 韩国 | [原文](https://www.msn.com/en-xl/news/other/drones-vs-depth-why-the-philippines-submarine-plan-could-become-a-cost-trap/ar-AA2jLHcq)
+
+2. **菲律宾加强国防联盟应对中国军事存在**
    - 菲律宾计划加强与各国的国防联盟，以应对中国在南海日益增长的军事存在。
    - 来源：www.nampa.org（12-17 01:08） | 情绪：中性 | 主体：菲律宾 / 中国 / 南海 | [原文](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1HR3RyYUYwRkx5U3J6NnVoRWdEMURwTXkzQVFpSHd6NTM0aGRjN0p5NkdQZWVkcUJMcjNIVElOb19sbk5hU1pEajA3OA?oc=5)

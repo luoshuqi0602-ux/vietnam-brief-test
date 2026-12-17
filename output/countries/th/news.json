@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T14:33:18.270123+08:00",
+  "generated_at": "2026-12-17T18:56:18.966519+08:00",
   "country": {
     "code": "th",
     "flag": "🇹🇭",
@@ -23,22 +23,22 @@
       "id": "bangkokpost_biz",
       "name": "Bangkok Post 商业",
       "lang": "en",
-      "count": 10,
-      "error": null
+      "count": 0,
+      "error": "HTTPError: HTTP Error 451: "
     },
     {
       "id": "bangkokpost_top",
       "name": "Bangkok Post 头条",
       "lang": "en",
-      "count": 10,
-      "error": null
+      "count": 0,
+      "error": "HTTPError: HTTP Error 451: "
     },
     {
       "id": "bangkokpost_th",
       "name": "Bangkok Post 泰国政治",
       "lang": "en",
-      "count": 10,
-      "error": null
+      "count": 0,
+      "error": "HTTPError: HTTP Error 451: "
     },
     {
       "id": "kaohoon_en",
@@ -58,21 +58,21 @@
       "id": "gnews_zh_finance",
       "name": "中文泰国政经快讯",
       "lang": "zh",
-      "count": 11,
+      "count": 10,
       "error": null
     },
     {
       "id": "bing_trade",
       "name": "关税、汽车与FDI（Bing）",
       "lang": "en",
-      "count": 12,
+      "count": 11,
       "error": null
     },
     {
       "id": "gnews_en_intl",
       "name": "国际外媒泰国政经",
       "lang": "en",
-      "count": 0,
+      "count": 1,
       "error": null
     },
     {
@@ -93,14 +93,14 @@
       "id": "gnews_en_trade",
       "name": "泰国关税与BOI外资",
       "lang": "en",
-      "count": 5,
+      "count": 6,
       "error": null
     },
     {
       "id": "gnews_en_country_7dim",
       "name": "泰国外交防务与社会生态动态",
       "lang": "en",
-      "count": 13,
+      "count": 11,
       "error": null
     },
     {
@@ -121,21 +121,21 @@
       "id": "gnews_en_politics",
       "name": "泰国政局与治理观察",
       "lang": "en",
-      "count": 15,
+      "count": 13,
       "error": null
     },
     {
       "id": "gnews_en_credit",
       "name": "泰国银行与企业信用",
       "lang": "en",
-      "count": 3,
+      "count": 2,
       "error": null
     },
     {
       "id": "bing_policy",
       "name": "货币与金融监管（Bing）",
       "lang": "en",
-      "count": 11,
+      "count": 10,
       "error": null
     },
     {
@@ -196,9 +196,473 @@
   },
   "curated_count": 24,
   "high_shocks": 0,
-  "archive_count": 1200,
+  "archive_count": 1228,
   "pdf": "briefing_latest.pdf",
   "articles": [
+    {
+      "id": "c567431d4b84133e",
+      "url": "https://www.kaohooninternational.com/markets/596671",
+      "source_id": "kaohoon_en",
+      "source_name": "Kaohoon 泰国证券财经",
+      "lang": "en",
+      "raw_title": "Market Roundup 17 December 2026",
+      "raw_summary": "Thailand’s SET Index closed at 1,439.80 points, decreasing by 1.69 points or 0.12%, with a trading value of THB 47.03 billion. The analyst stated that the Thai stock market declined amid broad-based selling pressure in large-cap stocks, with fund outflows expected to continue. Nevertheless, the analyst noted the pullback was cushioned by DELTA—which helped boost […] The post Market Roundup 17 December 2026 appeared first on KAOHOON INTERNATIONAL .",
+      "image_url": "https://www.kaohooninternational.com/wp-content/uploads/2021/12/Roundup.jpg",
+      "published_at": "2026-12-17T10:42:37+00:00",
+      "fetched_at": "2026-12-17T10:50:21.185079+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "泰国股市12月17日收盘下跌",
+      "summary": "泰国SET指数收于1439.80点，下跌0.12%，交易额为470.3亿泰铢。分析师指出，尽管大型股票普遍抛售压力导致股市下跌，但DELTA的提振和SET50、SET100指数成分股的强劲买入支撑了市场。",
+      "importance": 4,
+      "tags_json": "[\"SET Index\", \"Kiatnakin Phatra Securities\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": false,
+      "entities_json": "[\"SET Index\", \"Kiatnakin Phatra Securities\"]",
+      "first_shown_date": null,
+      "body_text": "Thailand’s SET Index closed at 1,439.80 points, decreasing by 1.69 points or 0.12%, with a trading value of THB 47.03 billion. The analyst stated that the Thai stock market declined amid broad-based selling pressure in large-cap stocks, with fund outflows expected to continue.\n\nNevertheless, the analyst noted the pullback was cushioned by DELTA—which helped boost the electronics sector—as well as robust buying in stocks that are included in the SET50 and SET100 indices.\n\nFor tomorrow, the analyst expects the Thai market to trade sideways within range.\n\nKiatnakin Phatra Securities (KKPS) said Thailand’s newly approved Medium-Term Fiscal Framework for fiscal years 2027 – 2031 presents a more favorable public debt ratio than the previous plan, but the brokerage cautioned that the outlook depends heavily on ambitious economic growth and revenue estimations.\n\nThe Group of 20 (G20) summit concluded in Miami with world leaders endorsing measures to stimulate economic growth, ease regulatory burdens and strengthen energy security, while talks between the United States and China offered signs of closer technological cooperation but left the future of their trade truce unresolved.\n\nU.S. Treasury Secretary Scott Bessent signaled that Washington could gradually relax restrictions on advanced artificial intelligence chip exports to China as American semiconductor technology progresses, arguing that revenue from overseas sales could help maintain the country’s technological leadership.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "泰国股市12月17日收盘下跌，泰国证券交易所（SET）指数收于1,439.80点，较前一交易日下跌1.69点，跌幅为0.12%，成交额为470.3亿泰铢。分析师表示，泰国股市因大盘股普遍抛售压力而下跌，预计资金流出将继续。\n\n不过，分析师指出，由于DELTA的助力，电子行业得到提振，以及SET50和SET100指数成分股的强劲买盘，跌幅有所缓和。\n\n对于明天的走势，分析师预计泰国市场将在一定范围内横盘整理。\n\nKiatnakin Phatra Securities（KKPS）表示，泰国新批准的2027-2031财年中期财政框架相比之前的计划，公共债务比率更为有利，但该券商警告称，前景很大程度上取决于强劲的经济增长和收入预测。\n\n二十国集团（G20）峰会在迈阿密闭幕，各国领导人支持刺激经济增长、减轻监管负担和加强能源安全的措施，同时，美国与中国之间的会谈显示了更紧密的技术合作迹象，但两国贸易休战的未来仍悬而未决。\n\n美国财政部长Scott Bessent表示，随着美国半导体技术的进步，华盛顿可以逐步放宽对先进人工智能芯片出口到中国的限制，认为海外销售的收入有助于保持该国的技术领先地位。",
+      "tags": [
+        "SET Index",
+        "Kiatnakin Phatra Securities"
+      ],
+      "entities": [
+        "SET Index",
+        "Kiatnakin Phatra Securities"
+      ],
+      "detail_points": [
+        "SET指数下跌0.12%，主要受大盘股抛售压力影响，但DELTA和SET50/SET100成分股的买盘支撑了市场。",
+        "Kiatnakin Phatra Securities认为新批准的中期财政框架将使公共债务比率更加有利，但经济和收入预测的实现将决定前景。",
+        "G20峰会强调刺激经济增长、减轻监管负担和加强能源安全，中美贸易休战的未来仍不确定。",
+        "美国财长表示，随着美国半导体技术的进步，美国可能逐步放宽对先进人工智能芯片出口中国的限制。"
+      ],
+      "direct_url": "https://www.kaohooninternational.com/markets/596671",
+      "related_sources": [
+        {
+          "source_name": "Kaohoon 泰国证券财经",
+          "url": "https://www.kaohooninternational.com/markets/596671"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "c567431d4b84133e"
+      ],
+      "local_image": "images/c567431d4b84133e.jpg"
+    },
+    {
+      "id": "23567e6a7bcf338d",
+      "url": "https://www.kaohooninternational.com/markets/596665",
+      "source_id": "kaohoon_en",
+      "source_name": "Kaohoon 泰国证券财经",
+      "lang": "en",
+      "raw_title": "Thai Exchange Extends Short-Selling Curbs through June 2027",
+      "raw_summary": "The Stock Exchange of Thailand (SET) announced on Thursday that it will extend the temporary uptick rule for all securities eligible for short selling by another six months, through June 30, 2027, to maintain market stability amid heightened volatility across global equity markets. The SET Board of Governors approved the extension of the measure, which […] The post Thai Exchange Extends Short-Selling Curbs through June 2027 appeared first on KAOHOON INTERNATIONAL .",
+      "image_url": "https://www.kaohooninternational.com/wp-content/uploads/2025/06/SET_2025-06-18_stock-exchange-thailand.jpg",
+      "published_at": "2026-12-17T10:24:14+00:00",
+      "fetched_at": "2026-12-17T10:50:21.185079+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "泰国证券交易所延长卖空限制至2027年6月",
+      "summary": "泰国证券交易所宣布将卖空限制延长至2027年6月30日，以维持市场稳定。该措施原定于2026年12月30日到期，现在将延长六个月。",
+      "importance": 4,
+      "tags_json": "[\"Stock Exchange of Thailand\", \"SET Board of Governors\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"Stock Exchange of Thailand\", \"SET Board of Governors\"]",
+      "first_shown_date": null,
+      "body_text": "The Stock Exchange of Thailand (SET) announced on Thursday that it will extend the temporary uptick rule for all securities eligible for short selling by another six months, through June 30, 2027, to maintain market stability amid heightened volatility across global equity markets.\n\nThe SET Board of Governors approved the extension of the measure, which was originally scheduled to expire on December 30, 2026. Under the rule, short-sale orders must be placed at prices higher than the last traded price.\n\nThe exchange initially reinstated the stricter uptick rule on November 30, replacing the zero-plus tick rule that permitted short selling at or above the last traded price. The move came amid growing concerns over increased short-selling activity and heightened market volatility following the implementation of revised trading regulations on November 16.\n\nThe SET described the extension as a preventive measure to mitigate potential disruptions to domestic trading arising from external factors and elevated volatility in global equity markets. The uptick rule is intended to alleviate downward pressure on share prices from short selling during periods of market vulnerability and support orderly trading.\n\nThe exchange stated that it will continue to closely monitor market conditions and assess the effectiveness of the measure. Should circumstances change before the expiration date, the SET will consider making appropriate adjustments and notify investors in advance.\n\nMeanwhile, Pornanong Budsaratragoon, Secretary-General of the Securities and Exchange Commission (SEC), acknowledged the SET board’s decision, noting that the measure remains temporary under existing exchange regulations previously approved by the SEC Board.\n\nThe regulatory framework authorizes the SET board to introduce temporary measures to address developments that could disrupt overall market trading and mitigate their potential impact, following a comprehensive assessment of trading data and market conditions.\n\nThe SEC believes the extension will also provide additional data for a more comprehensive evaluation of the rule’s impact on market liquidity, price volatility and investor trading behavior.\n\nThe regulator will oversee the SET’s ongoing monitoring and assessment to ensure that the measure remains appropriate while safeguarding market stability and maintaining orderly trading.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "泰国证券交易所（SET）周四宣布，将所有可卖空证券的临时涨跌幅限制延长六个月，至2027年6月30日，以在全球股市波动加剧的情况下维持市场稳定。\n\nSET理事会批准了这一延长措施，原定于2026年12月30日到期。根据该规则，卖空订单必须以高于最近成交价的价格下达。\n\n交易所最初于11月30日重新实施了更严格的涨跌幅限制，取代了允许在不低于最近成交价的情况下卖空的零涨跌幅规则。此举是在11月16日实施修订后的交易规则后，市场对卖空活动增加和市场波动加剧的担忧加剧的情况下采取的。\n\nSET将这一延长措施视为预防措施，旨在减轻外部因素和全球股市市场波动加剧对国内交易的潜在干扰。涨跌幅限制旨在在市场脆弱时期缓解股价下跌压力，支持有序交易。\n\n交易所表示，将继续密切关注市场状况，并评估该措施的有效性。如果在到期日前市场状况发生变化，SET将考虑作出适当调整，并提前通知投资者。\n\n与此同时，证券交易委员会（SEC）秘书长Pornanong Budsaratragoon认可了SET理事会的决定，指出根据SEC理事会此前批准的交易所规定，该措施是临时性的。\n\n监管框架授权泰国证券交易所（SET）董事会在评估交易数据和市场状况后，引入临时措施以应对可能扰乱整体市场交易并减轻其潜在影响的发展情况。”，",
+      "tags": [
+        "Stock Exchange of Thailand",
+        "SET Board of Governors"
+      ],
+      "entities": [
+        "Stock Exchange of Thailand",
+        "SET Board of Governors"
+      ],
+      "detail_points": [
+        "泰国证券交易所将临时涨跌停规则延长至2027年6月，以维持市场稳定。",
+        "该规则要求卖空订单价格高于最近成交价，旨在缓解市场脆弱期的股价下行压力。",
+        "延长措施被视为预防性措施，以应对外部因素和全球股市波动。",
+        "SEC认为延长措施将为评估规则对市场流动性和价格波动的影响提供更多信息。"
+      ],
+      "direct_url": "https://www.kaohooninternational.com/markets/596665",
+      "related_sources": [
+        {
+          "source_name": "Kaohoon 泰国证券财经",
+          "url": "https://www.kaohooninternational.com/markets/596665"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "23567e6a7bcf338d"
+      ],
+      "local_image": "images/23567e6a7bcf338d.jpg"
+    },
+    {
+      "id": "e254bf62a55ffade",
+      "url": "https://www.kaohooninternational.com/markets/596664",
+      "source_id": "kaohoon_en",
+      "source_name": "Kaohoon 泰国证券财经",
+      "lang": "en",
+      "raw_title": "PSL Signs $182 Million Deal to Acquire Four Medium Range Tankers in Fleet Diversification Push",
+      "raw_summary": "Precious Shipping Public Company Limited (SET: PSL) has signed memoranda of agreement to acquire four secondhand Medium Range (MR) tanker vessels for a combined $182.4 million, marking a strategic move to diversify its fleet beyond the dry bulk shipping sector. In a disclosure to the Stock Exchange of Thailand on December 17, 2026, PSL said […] The post PSL Signs $182 Million Deal to Acquire Four Medium Range Tankers in Fleet Diversification Push appeared first on KAOHOON INTERNATIONAL .",
+      "image_url": "https://www.kaohooninternational.com/wp-content/uploads/2024/10/PSL_2022-02-17_.jpg",
+      "published_at": "2026-12-17T10:23:05+00:00",
+      "fetched_at": "2026-12-17T10:50:21.185079+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "PSL签署1.82亿美元协议收购四艘中型油轮",
+      "summary": "泰国Precious Shipping Public Company Limited签署协议，以1.824亿美元收购四艘二手中型油轮，旨在扩大船队种类。",
+      "importance": 4,
+      "tags_json": "[\"Precious Shipping Public Company Limited\", \"PSL\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.5,
+      "policy_flag": false,
+      "entities_json": "[\"Precious Shipping Public Company Limited\", \"PSL\"]",
+      "first_shown_date": null,
+      "body_text": "Precious Shipping Public Company Limited (SET: PSL ) has signed memoranda of agreement to acquire four secondhand Medium Range (MR) tanker vessels for a combined $182.4 million, marking a strategic move to diversify its fleet beyond the dry bulk shipping sector.\n\nIn a disclosure to the Stock Exchange of Thailand on December 17, 2026, PSL said it signed the agreements on December 14, 2026 for the acquisition of M/T Pacific Pioneer, M/T Pacific Infinity, M/T Pacific Horizon, and M/T Pacific Explorer. The company will nominate wholly owned subsidiaries to take delivery of the vessels.\n\nEach vessel is being acquired for $45.6 million, which PSL said reflects market price. The aggregate consideration is equivalent to approximately THB 6.20 billion, based on an exchange rate of THB 33.973 per US dollar.\n\nThe four vessels are China-built MR tankers with deadweight tonnage of around 49,995 – 49,998 DWT. Pacific Pioneer and Pacific Explorer were built in 2025, while Pacific Infinity and Pacific Horizon were built in 2026. Delivery is scheduled between February 8 and March 31, 2027.\n\nPSL said the acquisition is part of its strategy to broaden revenue streams by entering the tanker segment, which has different demand drivers and chartering dynamics from dry bulk shipping.\n\nThe purchase will be funded through internal cash reserves and/or debt financing from available credit facilities. Under the payment terms, 15% of the purchase price for each vessel must be deposited into a joint account within three banking days of signing the relevant MOA, with the remaining 85% due three banking days before the intended delivery date. The funds will be released to the seller upon delivery of each vessel.\n\nIn a separate filing on the same date, PSL also reported the incorporation of five wholly owned subsidiaries under its Singaporean subsidiary, PSL Energy Pte. Ltd. The new Singapore-incorporated shipowning entities are Precious Primrose Pte. Ltd., Precious Iris Pte. Ltd., Precious Lavender Pte. Ltd., Precious Bluebell Pte. Ltd., and Precious Petunia Pte. Ltd. Each was incorporated on November 27, 2026 with fully paid-up registered capital of $1 and is 100% held by PSL Energy.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "普瑞斯运业公共有限公司（SET: PSL）已签署协议，以1.82亿美元收购四艘二手中型油轮，标志着其在船队多元化方面迈出的战略性一步，超越了干散货航运领域。\n\n2026年12月17日，普瑞斯运业向泰国证券交易所披露，其于2026年12月14日签署了收购四艘油轮的协议，分别是M/T Pacific Pioneer、M/T Pacific Infinity、M/T Pacific Horizon和M/T Pacific Explorer。公司将指定全资子公司接收这些船舶。\n\n每艘油轮的收购价格为4560万美元，普瑞斯运业表示这反映了市场价格。基于1美元兑换33.973泰铢的汇率，总收购金额相当于约62亿泰铢。\n\n这四艘油轮均为中国建造的中型油轮，载重吨位约为49,995至49,998 DWT。其中，M/T Pacific Pioneer和M/T Pacific Explorer于2025年建造，而M/T Pacific Infinity和M/T Pacific Horizon则于2026年建造。预计交船日期在2027年2月8日至3月31日之间。\n\n普瑞斯运业表示，此次收购是其通过进入油轮市场来拓宽收入来源的战略的一部分，油轮市场的需求驱动因素和租船动态与干散货航运不同。\n\n此次收购将通过内部现金储备或现有信贷额度下的债务融资进行。根据付款条款，每艘油轮的15%购买价格需在签署相关协议后的三个银行日内存入联合账户，剩余85%需在预计交船日期前三个银行日内支付。款项将在每艘油轮交付后释放给卖方。\n\n在同一日期的另一份公告中，PTT全球石化有限公司（PSL）还报告了其新加坡子公司PTSL能源私人有限公司（PSL Energy Pte. Ltd.）新成立了五家全资子公司。新成立的新加坡船东实体分别为Precious Primrose Pte. Ltd.、Precious Iris Pte. Ltd.、Precious Lavender Pte. Ltd.、Precious Bluebell Pte. Ltd.和Precious Petunia Pte. Ltd.。这些公司均于2026年11月27日成立，注册资本均为1美元，并完全由PTSL能源私人有限公司持有。",
+      "tags": [
+        "Precious Shipping Public Company Limited",
+        "PSL"
+      ],
+      "entities": [
+        "Precious Shipping Public Company Limited",
+        "PSL"
+      ],
+      "detail_points": [
+        "PSL签署协议以1.82亿美元收购四艘二手中型油轮，扩大其船队。",
+        "每艘油轮的购买价格为4560万美元，总价值约62亿泰铢。",
+        "四艘油轮均为中国建造，预计于2027年2月至3月交付。",
+        "收购资金将通过内部现金储备或现有信贷额度的债务融资提供。"
+      ],
+      "direct_url": "https://www.kaohooninternational.com/markets/596664",
+      "related_sources": [
+        {
+          "source_name": "Kaohoon 泰国证券财经",
+          "url": "https://www.kaohooninternational.com/markets/596664"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "e254bf62a55ffade"
+      ],
+      "local_image": "images/e254bf62a55ffade.jpg"
+    },
+    {
+      "id": "1c7a5c99c0c05b06",
+      "url": "https://www.kaohooninternational.com/markets/596651",
+      "source_id": "kaohoon_en",
+      "source_name": "Kaohoon 泰国证券财经",
+      "lang": "en",
+      "raw_title": "Thai Credit Bank Receives ‘Sustainability Disclosure Award 2026’, Driving Grassroots Economy Toward Sustainability",
+      "raw_summary": "Thai Credit Bank Public Company Limited (SET: CREDIT) has been honored with the “Sustainability Disclosure Award 2026,” the highest tier of the Sustainability Disclosure Awards presented by Thaipat Institute. This recognition is awarded to organizations that demonstrate comprehensive, transparent, and reliable disclosure of Environmental, Social, and Governance (ESG) information, reflecting exceptional communication standards based on […] The post Thai Credit Bank Receives ‘Sustainability Disclosure Award 2026’, Driving Grassroots Economy Toward Sustainability appeared first on KAOHOON INTERNATIONAL .",
+      "image_url": "https://www.kaohooninternational.com/wp-content/uploads/2026/12/CREDIT_2026-12-17_news.jpg",
+      "published_at": "2026-12-17T09:43:20+00:00",
+      "fetched_at": "2026-12-17T10:50:21.185079+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "泰信银行获得可持续披露奖，推动基层经济可持续发展",
+      "summary": "泰信银行获得Thaipat Institute颁发的可持续披露奖，该奖项表彰了泰信银行在环境、社会和治理（ESG）信息透明披露方面的卓越表现。",
+      "importance": 4,
+      "tags_json": "[\"Thai Credit Bank\", \"Thaipat Institute\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.7,
+      "policy_flag": true,
+      "entities_json": "[\"Thai Credit Bank\", \"Thaipat Institute\", \"Sustainability Disclosure Award 2026\"]",
+      "first_shown_date": null,
+      "body_text": "Thai Credit Bank Public Company Limited (SET: CREDIT ) has been honored with the “Sustainability Disclosure Award 2026,” the highest tier of the Sustainability Disclosure Awards presented by Thaipat Institute.\n\nThis recognition is awarded to organizations that demonstrate comprehensive, transparent, and reliable disclosure of Environmental, Social, and Governance (ESG) information, reflecting exceptional communication standards based on the institute’s evaluation criteria. Ms. Waraporn Malan, FVP of People Operations Management at Thai Credit Bank, received the award from Mr. Voranart Piantham, Director of the Thaipat Institute, at the 2026 Sustainability Disclosure Recognition Ceremony.\n\nThis achievement underscores Thai Credit Bank’s commitment to elevating its ESG disclosure standards, ensuring that its operations remain transparent, accountable, and considerate of all stakeholders in alignment with good corporate governance principles. Guided by its core philosophy, “Everyone Matters,” the Bank proactively drives sustainability by expanding equal access to formal financial opportunities across all segments, particularly Micro SMEs and Nano Finance entrepreneurs, alongside promoting financial literacy. Through these efforts, the Bank strives to strike a balance between business growth and environmental stewardship, while remaining committed to driving a sustainable grassroots economy.\n\nThe Sustainability Disclosure Award 2026 stands as a testament to the collective commitment of Thai Credit Bank’s management and employees to balancing business expansion with social responsibility, creating shared value for customers, communities, and the environment.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "泰国信银行公共有限公司（SET: CREDIT）荣获“可持续披露奖2026”，这是泰国泰帕特研究所颁发的可持续披露奖中的最高级别奖项。该奖项授予在环境、社会和治理（ESG）信息全面、透明和可靠披露方面表现出色的组织，反映了其基于研究所评估标准的卓越沟通标准。泰国信银行人力资源管理副总裁Waraporn Malan女士在2026可持续披露表彰仪式上从泰帕特研究所主任Voranart Piantham先生手中接过了该奖项。\n\n这一成就凸显了泰国信银行提升其ESG披露标准的承诺，确保其运营保持透明、负责任，并考虑到所有利益相关者，符合良好的公司治理原则。银行以“人人重要”为核心理念，积极促进可持续发展，通过扩大正式金融机会的平等获取，特别是面向小微企业和纳米金融创业者，同时推广金融知识。通过这些努力，银行致力于在业务增长和环境保护之间取得平衡，同时致力于推动可持续的基层经济。\n\n可持续披露奖2026是对泰国信银行管理层和员工共同承诺平衡业务扩展与社会责任、为顾客、社区和环境创造共享价值的认可。",
+      "tags": [
+        "Thai Credit Bank",
+        "Thaipat Institute"
+      ],
+      "entities": [
+        "Thai Credit Bank",
+        "Thaipat Institute",
+        "Sustainability Disclosure Award 2026"
+      ],
+      "detail_points": [
+        "泰信银行获得‘可持续披露奖2026’，表明其在ESG信息披露方面达到最高标准。",
+        "泰信银行通过扩大对小微企业的金融服务，推动可持续基层经济发展。",
+        "泰信银行致力于提升企业治理标准，确保透明和负责任的运营。",
+        "泰信银行的核心理念是‘Everyone Matters’，强调平等的金融机会。"
+      ],
+      "direct_url": "https://www.kaohooninternational.com/markets/596651",
+      "related_sources": [
+        {
+          "source_name": "Kaohoon 泰国证券财经",
+          "url": "https://www.kaohooninternational.com/markets/596651"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "1c7a5c99c0c05b06"
+      ],
+      "local_image": "images/1c7a5c99c0c05b06.jpg"
+    },
+    {
+      "id": "c6f65175251aa3be",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRkRCSTR0V2VQakgwY1p4VVV4bTdOZmtwcFNXLVczaXpnWnk3c2VPVmtLclA5dFgtVDVWWEkwZmRYZzR4ZTBUUUZ4SV9jeVlsQWdvcXBEaEhJeDQtS09iVDNpUGlZenBvOVJyOW1BUy1MT0p0Tlp5eDZnZFNVb3MtOUpYYXBNZkEzYlluN1RSQ2I3UQ?oc=5",
+      "source_id": "gnews_en_politics",
+      "source_name": "SME & Entrepreneurship Magazine",
+      "lang": "en",
+      "raw_title": "Productivity Slowdown, Ageing Workforce Test Thailand’s OECD Reform Push",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-17T09:00:56+00:00",
+      "fetched_at": "2026-12-17T10:50:21.185079+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "society",
+      "title": "生产力放缓与老龄化劳动力考验泰国OECD改革",
+      "summary": "泰国生产力放缓和老龄化劳动力问题对OECD改革措施提出了挑战，需进一步提升劳动力效率和改革政策。",
+      "importance": 4,
+      "tags_json": "[\"Thailand\", \"OECD Reform\"]",
+      "shock_level": "medium",
+      "sentiment": "negative",
+      "sentiment_score": 0.4,
+      "policy_flag": true,
+      "entities_json": "[\"Thailand\", \"OECD Reform\", \"Productivity Slowdown\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "Thailand",
+        "OECD Reform"
+      ],
+      "entities": [
+        "Thailand",
+        "OECD Reform",
+        "Productivity Slowdown"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRkRCSTR0V2VQakgwY1p4VVV4bTdOZmtwcFNXLVczaXpnWnk3c2VPVmtLclA5dFgtVDVWWEkwZmRYZzR4ZTBUUUZ4SV9jeVlsQWdvcXBEaEhJeDQtS09iVDNpUGlZenBvOVJyOW1BUy1MT0p0Tlp5eDZnZFNVb3MtOUpYYXBNZkEzYlluN1RSQ2I3UQ?oc=5",
+      "related_sources": [
+        {
+          "source_name": "SME & Entrepreneurship Magazine",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRkRCSTR0V2VQakgwY1p4VVV4bTdOZmtwcFNXLVczaXpnWnk3c2VPVmtLclA5dFgtVDVWWEkwZmRYZzR4ZTBUUUZ4SV9jeVlsQWdvcXBEaEhJeDQtS09iVDNpUGlZenBvOVJyOW1BUy1MT0p0Tlp5eDZnZFNVb3MtOUpYYXBNZkEzYlluN1RSQ2I3UQ?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "c6f65175251aa3be"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "7d71fdfa08dbafd2",
+      "url": "https://www.kaohooninternational.com/markets/596644",
+      "source_id": "kaohoon_en",
+      "source_name": "Kaohoon 泰国证券财经",
+      "lang": "en",
+      "raw_title": "KGI Upgrades IVL to ‘Outperform’ Amid Better-Than-Expected Asian PET Spread Recovery",
+      "raw_summary": "According to KGI Securities (Thailand), Asian PET spreads have shown a significant recovery, with the spread reaching $193/ton from December 1–11, marking a 52% increase from $127/ton in November. This raised the fourth quarter-to-date 2026 average PET spread to $135/ton, up 43% quarter-on-quarter from $94/ton in the third quarter. The recovery comes despite the seasonally […] The post KGI Upgrades IVL to ‘Outperform’ Amid Better-Than-Expected Asian PET Spread Recovery appeared first on KAOHOON INTERNATIONAL .",
+      "image_url": "https://www.kaohooninternational.com/wp-content/uploads/2026/12/IVL_2026-11-10_Indorama-Venture-2_0.jpg",
+      "published_at": "2026-12-17T08:46:04+00:00",
+      "fetched_at": "2026-12-17T10:50:21.185079+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "KGI上调IVL评级至‘超越市场’",
+      "summary": "KGI证券上调IVL评级至‘超越市场’，因亚洲PET价差显著回升，第四季度PET价差平均值达到135美元/吨。",
+      "importance": 4,
+      "tags_json": "[\"KGI\", \"IVL\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.7,
+      "policy_flag": true,
+      "entities_json": "[\"KGI\", \"IVL\", \"PET价差\"]",
+      "first_shown_date": null,
+      "body_text": "According to KGI Securities (Thailand), Asian PET spreads have shown a significant recovery, with the spread reaching $193/ton from December 1–11, marking a 52% increase from $127/ton in November. This raised the fourth quarter-to-date 2026 average PET spread to $135/ton, up 43% quarter-on-quarter from $94/ton in the third quarter.\n\nThe recovery comes despite the seasonally weak winter demand and is attributed to increased production discipline among Chinese PET producers. China’s PET segment is highly concentrated, with the top five producers representing about 80% of the country’s production capacity while China itself accounts for roughly 50% of global PET capacity.\n\nUnlike previous trends of aggressive competition, key Chinese producers have adopted stricter production controls, resulting in lower industry operating rates since August and creating a higher sustainable margin floor.\n\nFor Indorama Ventures Public Company Limited (SET: IVL ), this broader market context signals better core earnings in 4Q26, driven by the unexpectedly strong recovery in PET spreads. However, the company’s overall sales volume is anticipated to decline quarter-on-quarter due to the seasonal slowdown impacting both its PET and Indovinya businesses.\n\nKGI has upgraded its rating for IVL from ‘Neutral’ to ‘Outperform,’ citing the improved PET spreads and share price correction in November, which now presents a 21.7% upside to its target price.\n\nThe 2027 target price remains at THB 27.50, based on an adjusted EV/EBITDA of 7.5x. IVL’s price-to-book ratio currently stands at 1.16x, lower than its -0.5 standard deviation of 1.18x and appearing undemanding, considering Asian PET spreads have soared well above the historic average of $120/ton.\n\nAs of 3:25 PM (Bangkok time) on Thursday, the share price of IVL rose by 1.99% or THB 0.45 to THB 23.05, with a trading value of THB 473.77 million.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "根据KGI证券（泰国）的分析，亚洲PET价差显示出显著的恢复，从12月1日至11日，价差达到每吨193美元，比11月份的每吨127美元上涨了52%。这使得2026年第四季度迄今的平均PET价差达到每吨135美元，比第三季度的每吨94美元上涨了43%。\n\n尽管冬季需求季节性疲软，但PET生产商加强了生产纪律，导致PET价差的恢复。中国的PET市场高度集中，前五大生产商占据了约80%的生产能力，而中国本身约占全球PET生产能力的50%。\n\n不同于以往激烈的竞争趋势，中国主要生产商采取了更严格的生产控制，自8月以来行业开工率下降，从而创造了更高的可持续利润底线。\n\n对于英诺瓦特公共有限公司（SET: IVL），这一更广泛的市场环境预示着2026年第四季度核心收益的改善，这得益于PET价差的意外强劲恢复。然而，由于季节性放缓影响了PET和Indovinya业务，公司整体销售量预计会环比下降。\n\nKGI将IVL的评级从‘中性’上调至‘跑赢大盘’，原因是PET价差的改善和11月份股价的调整，这使得目标股价有21.7%的上涨空间。\n\n2027年目标股价保持在27.50泰铢，基于调整后的企业价值/息税折旧摊销前利润（EV/EBITDA）为7.5倍。IVL的市净率目前为1.16倍，低于1.18倍的标准差-0.5倍，考虑到亚洲PET价差已经大幅高于历史平均水平每吨120美元，显得较为合理。\n\n截至周四下午3:25（泰国时间），IVL的股价上涨了1.99%，从22.60泰铢上涨至23.05泰铢，交易额为4737.70万泰铢。",
+      "tags": [
+        "KGI",
+        "IVL"
+      ],
+      "entities": [
+        "KGI",
+        "IVL",
+        "PET价差"
+      ],
+      "detail_points": [
+        "KGI上调IVL评级至‘超越市场’，基于PET价格的显著回升。",
+        "第四季度PET平均价格达到135美元/吨，较第三季度上涨43%。",
+        "IVL第四季度销售量预计下降，但核心盈利有望改善。",
+        "KGI维持2027年目标价27.50泰铢，基于7.5x EV/EBITDA调整。"
+      ],
+      "direct_url": "https://www.kaohooninternational.com/markets/596644",
+      "related_sources": [
+        {
+          "source_name": "Kaohoon 泰国证券财经",
+          "url": "https://www.kaohooninternational.com/markets/596644"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "7d71fdfa08dbafd2"
+      ],
+      "local_image": "images/7d71fdfa08dbafd2.jpg"
+    },
+    {
+      "id": "984f0d30223c9e97",
+      "url": "https://www.kaohooninternational.com/markets/596641",
+      "source_id": "kaohoon_en",
+      "source_name": "Kaohoon 泰国证券财经",
+      "lang": "en",
+      "raw_title": "InnovestX Sees Micron Gaining More from $8.5 Billion Apple Deal as Bargaining Power Strengthens",
+      "raw_summary": "InnovestX Securities holds a more favorable outlook for Micron Technology than Apple following their $8.5 billion partnership, citing improved long-term revenue visibility, stronger bargaining power and opportunities for the memory chipmaker to diversify beyond the artificial intelligence (AI) data center market. The brokerage views the agreement as a sign that major electronics manufacturers are placing […] The post InnovestX Sees Micron Gaining More from $8.5 Billion Apple Deal as Bargaining Power Strengthens appeared first on KAOHOON INTERNATIONAL .",
+      "image_url": "https://www.kaohooninternational.com/wp-content/uploads/2026/12/Micron-Apple_2026-12-17.jpg",
+      "published_at": "2026-12-17T08:24:33+00:00",
+      "fetched_at": "2026-12-17T10:50:21.185079+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "InnovestX看好美光科技前景",
+      "summary": "InnovestX认为美光科技在与苹果85亿美元合作后，长期收入前景改善，议价能力增强，有助于其在AI数据中心市场之外的多元化发展。",
+      "importance": 4,
+      "tags_json": "[\"InnovestX\", \"Micron Technology\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.7,
+      "policy_flag": false,
+      "entities_json": "[\"InnovestX\", \"Micron Technology\", \"Apple\"]",
+      "first_shown_date": null,
+      "body_text": "InnovestX Securities holds a more favorable outlook for Micron Technology than Apple following their $8.5 billion partnership, citing improved long-term revenue visibility, stronger bargaining power and opportunities for the memory chipmaker to diversify beyond the artificial intelligence (AI) data center market.\n\nThe brokerage views the agreement as a sign that major electronics manufacturers are placing greater emphasis on securing reliable memory chip supplies amid a global shortage. This shift could strengthen the negotiating position of chipmakers while expanding Micron’s presence in the premium consumer electronics segment.\n\nUnder the agreement, Micron will manufacture LPDDR5X memory chips using its 1-alpha process technology at its Virginia facility for Apple’s proprietary 5G modems. Production is scheduled to begin in 2028 and extend beyond 2030, marking the first domestic production of this type of memory chip in the United States.\n\nMicron plans to invest an additional $1 billion or more in advanced manufacturing capacity, bringing its cumulative investment in Virginia to over $3.5 billion and supporting more than 3,100 jobs. Its shares surged more than 7% during intraday trading following the announcement.\n\nFor Apple, the partnership forms part of its broader $600 billion US investment and spending commitment, aimed at strengthening domestic semiconductor supply chains and reducing dependence on overseas manufacturing.\n\nHowever, InnovestX expects limited near-term relief for Apple’s production costs and profit margins despite the agreement.\n\nThe memory chips covered by the partnership are specifically designed for 5G modems and differ from the main memory components currently facing supply shortages. With commercial production still two years away, the agreement is unlikely to materially ease existing cost pressures.\n\nThe brokerage consequently sees Apple’s primary benefit in securing long-term access to critical components, while Micron stands to gain from a more predictable revenue stream and a broader customer base.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "InnovestX Securities 认为，在美光科技与苹果公司达成85亿美元合作之后，美光科技的前景比苹果公司更加乐观，原因是收入长期可见性提高、议价能力增强以及内存芯片制造商有机会在人工智能（AI）数据中心市场之外进行多元化发展。\n\n这家经纪公司认为，该协议表明，全球内存芯片短缺之际，主要电子产品制造商更加重视确保可靠的内存芯片供应。这一转变可能会增强芯片制造商的谈判地位，同时扩大美光在高端消费电子市场的影响力。\n\n根据协议，美光将在其弗吉尼亚州工厂使用1-alpha工艺技术为苹果专有的5G调制解调器生产LPDDR5X内存芯片。生产计划于2028年开始，并将延续至2030年之后，这标志着美国首次生产此类内存芯片。\n\n美光计划额外投资10亿美元或更多用于先进制造能力，使其在弗吉尼亚州的总投资超过35亿美元，并支持超过3100个就业岗位。在宣布该消息后，其股价在盘中交易中飙升超过7%。\n\n对于苹果公司而言，该合作是其6000亿美元美国投资和支出承诺的一部分，旨在加强国内半导体供应链并减少对外包制造的依赖。\n\n然而，InnovestX 预计，尽管有此协议，苹果公司的生产成本和利润率在短期内仍将受到有限的缓解。\n\n该合作伙伴关系涵盖的内存芯片专门设计用于5G调制解调器，与目前面临供应短缺的主要内存组件不同。由于商业生产还需两年时间，该协议不太可能实质性缓解现有的成本压力。\n\n因此，经纪公司认为苹果的主要受益在于确保长期获取关键组件的渠道，而美光则可以从更可预测的收入流和更广泛的客户基础中获益。",
+      "tags": [
+        "InnovestX",
+        "Micron Technology"
+      ],
+      "entities": [
+        "InnovestX",
+        "Micron Technology",
+        "Apple"
+      ],
+      "detail_points": [
+        "InnovestX看好美光科技前景，认为其与苹果的合作将提升长期收入可见度。",
+        "美光将为苹果5G调制解调器生产LPDDR5X内存芯片，投资超过35亿美元。",
+        "美光计划在弗吉尼亚州增加先进制造产能，支持3100多个工作岗位。",
+        "苹果通过与美光的合作，旨在加强国内半导体供应链，减少海外制造依赖。"
+      ],
+      "direct_url": "https://www.kaohooninternational.com/markets/596641",
+      "related_sources": [
+        {
+          "source_name": "Kaohoon 泰国证券财经",
+          "url": "https://www.kaohooninternational.com/markets/596641"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "984f0d30223c9e97"
+      ],
+      "local_image": "images/984f0d30223c9e97.jpg"
+    },
+    {
+      "id": "5be684db91150c81",
+      "url": "https://www.kaohooninternational.com/markets/596639",
+      "source_id": "kaohoon_en",
+      "source_name": "Kaohoon 泰国证券财经",
+      "lang": "en",
+      "raw_title": "Asia Plus Bullish on ADVANC, Citing Robust Growth Potential and Defensive Attraction",
+      "raw_summary": "Asia Plus Securities stated that Advanced Info Service (SET: ADVANC)’s core mobile service business, which remains the company’s main revenue driver, continues to show growth potential—attributed to rising average revenue per user, increasing internet usage, higher top-ups from prepaid customers, and the introduction of value-added services designed to enhance user revenue. The brokerage views mobile […] The post Asia Plus Bullish on ADVANC, Citing Robust Growth Potential and Defensive Attraction appeared first on KAOHOON INTERNATIONAL .",
+      "image_url": "https://www.kaohooninternational.com/wp-content/uploads/2026/03/ADVANC_2026-03-25_Broker.jpg",
+      "published_at": "2026-12-17T08:08:41+00:00",
+      "fetched_at": "2026-12-17T10:50:21.185079+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "亚洲证券看好ADVANC",
+      "summary": "亚洲证券认为ADVANC的核心移动服务业务持续增长，得益于ARPU提升、互联网使用增加、预付费客户充值增加及增值服务推出。",
+      "importance": 4,
+      "tags_json": "[\"Asia Plus Securities\", \"Advanced Info Service\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.6,
+      "policy_flag": false,
+      "entities_json": "[\"Asia Plus Securities\", \"Advanced Info Service\", \"ADVANC\"]",
+      "first_shown_date": null,
+      "body_text": "Asia Plus Securities stated that Advanced Info Service (SET: ADVANC )’s core mobile service business, which remains the company’s main revenue driver, continues to show growth potential—attributed to rising average revenue per user, increasing internet usage, higher top-ups from prepaid customers, and the introduction of value-added services designed to enhance user revenue.\n\nThe brokerage views mobile services as a primary business that consistently generates high levels of cash flow with ongoing growth opportunities, as telecommunications have become essential in daily life. This is further supported by increasing demand amid the transition to a digital economy.\n\nMeanwhile, ADVANC is actively expanding investments into new businesses through partnerships. Notable initiatives include data center ventures under the GSA project, involving collaborations with GULF and Singtel. The first and second phases of this project have a combined capacity of 63.7 megawatts. Additionally, the GEDC project with GULF has a capacity of around 100 megawatts.\n\nThe company is also investing in cloud services through the G-AIS project with GULF, as well as indirect investments in Lao Telecom (LTC) via a joint venture with GST through SHEN. ADVANC is further engaged in the construction of a subsea cable connecting Thailand, Vietnam, and Singapore in partnership with Singtel.\n\nAsia Plus assesses that such diversification, especially through joint ventures, will reduce investment burden and help spread risk, with profits recognized in proportion to ADVANC’s stake in each project.\n\nWhile the data center business offers high growth potential, Asia Plus expects its impact on ADVANC’s overall profit will be limited as the company holds a 25% stake in the GSA project and 30% in GEDC. Both projects have lower margins compared to the core mobile business. The contribution from these projects is expected to increase profit by approximately 1-2%, relative to the company’s profit base of THB 50-60 billion in 2026-2027.\n\nFor the subsea cable project, where ADVANC holds a 50% stake, commercial revenue generation is not expected until four to five years after completion of construction.\n\nRegarding financial performance, Asia Plus maintains its net profit forecast for ADVANC at THB 54.27 billion in 2026 and THB 59.2 billion in 2027, representing a 9% year-on-year increase. Profits are projected to rise further to THB 62.58 billion in 2028. The company is expected to offer a dividend of THB 17.92 per share in 2027, yielding 5.3%.\n\nAsia Plus maintains a ‘Buy’ recommendation for ADVANC, with a 2027 fair value estimate of THB 428 per share, assessed via discounted cash flow methodology using a weighted average cost of capital of 6%. This valuation represents a 27.8% upside from the reference price of THB 335.\n\nThree key factors underpin this recommendation: ADVANC’s status as a defensive stock with strong profit growth potential, robust cash flow supporting consistent dividend payments, and its share price performance lagging behind peers. Since the beginning of the year, shares of ADVANC have increased by 7%, compared to TRUE’s 18% gain over the same period.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "亚洲证券表示，Advanced Info Service（SET: ADVANC）的核心移动服务业务依然为其主要收入来源，并且显示出增长潜力，这主要得益于每用户平均收入的提升、互联网使用量的增长、预付费客户充值的增加以及推出增值业务以增强用户收入。\n\n该券商认为，移动服务是公司持续产生高额现金流的主要业务，并且随着电信在日常生活中变得越来越重要，移动服务业务还拥有持续的增长机会。这进一步得到了向数字经济过渡过程中需求增加的支持。\n\n与此同时，ADVANC 正在通过合作伙伴关系积极扩展新业务的投资。值得注意的举措包括 GSA 项目下的数据中心合资项目，该项目与 Gulf 和 Singtel 合作，第一和第二阶段的总容量为 63.7 兆瓦。此外，与 Gulf 合作的 GEDC 项目容量约为 100 兆瓦。\n\n公司还通过与 Gulf 合作的 G-AIS 项目投资云服务，并通过 SHEN 与 GST 合作间接投资 Lao Telecom（LTC）。ADVANC 还与 Singtel 合作建设了一条连接泰国、越南和新加坡的海底电缆。\n\n亚洲证券评估认为，这种多元化，尤其是通过合资项目，将减轻投资负担并帮助分散风险，利润将根据 ADVANC 在每个项目中的持股比例进行分配。\n\n尽管数据中心业务具有高增长潜力，但亚洲证券预计其对 ADVANC 整体利润的影响将有限，因为公司在 GSA 项目中的持股比例为 25%，在 GEDC 项目中的持股比例为 30%，这两个项目的利润率低于核心移动业务。预计这些项目的贡献将使利润增加约 1-2%，相对于公司 2026-2027 年的利润基础 50-60 亿泰铢。\n\n对于海底电缆项目，ADVANC 持有 50% 的股权，预计商业收入将在完工后四到五年内开始产生。\n\n关于财务表现，Asia Plus 将 ADVANC 在 2026 年的净利润预测维持在 542.7 亿泰铢，并在 2027 年达到 592 亿泰铢，同比增长 9%。预计 2028 年利润将进一步增至 625.8 亿泰铢。公司预计将在 2027 年每股派发 17.92 泰铢的股息，股息率为 5.3%。\n\nAsia Plus 维持对 ADVANC 的‘买入’推荐，2027 年的公平价值估计为每股 428 泰铢，通过加权平均资本成本为 6% 的折现现金流法评估得出。这一估值较参考价格 335 泰铢有 27.8% 的上涨空间。\n\n这一推荐基于三个关键因素：ADVANC 作为防御性股票具有强劲的盈利增长潜力，稳健的现金流支持持续的股息支付，以及股价表现落后于同行。自年初以来，ADVANC 的股价上涨了 7%，而 TRUE 在同一时期上涨了 18%。",
+      "tags": [
+        "Asia Plus Securities",
+        "Advanced Info Service"
+      ],
+      "entities": [
+        "Asia Plus Securities",
+        "Advanced Info Service",
+        "ADVANC"
+      ],
+      "detail_points": [
+        "ADVANC 的核心移动服务业务持续增长，受益于ARPU提升、互联网使用增加及增值服务推出。",
+        "公司通过与GULF和Singtel合作的GSA项目和GEDC项目扩展数据中心业务，预计贡献利润约1-2%。",
+        "ADVANC正通过G-AIS项目投资云服务，并间接投资Lao Telecom，建设连接三国的海底电缆。",
+        "尽管数据中心业务潜力大，但其对公司整体利润影响有限，因持股比例较低且利润率较低。"
+      ],
+      "direct_url": "https://www.kaohooninternational.com/markets/596639",
+      "related_sources": [
+        {
+          "source_name": "Kaohoon 泰国证券财经",
+          "url": "https://www.kaohooninternational.com/markets/596639"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "5be684db91150c81"
+      ],
+      "local_image": "images/5be684db91150c81.jpg"
+    },
     {
       "id": "10478c89013dd302",
       "url": "https://www.kaohooninternational.com/markets/596631",
@@ -224,10 +688,10 @@
       "sentiment_score": 0.3,
       "policy_flag": false,
       "entities_json": "[\"SET指数\", \"电子板块\", \"能源板块\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-17",
       "body_text": "On Thursday, Thailand’s SET Index closed the morning trading session at 1,439.50 points, showing a decrease of 1.99 points or 0.14%, with a trading value of THB 27.93 billion.\n\nLand and Houses Securities (LHS) wrote that the Thai stock market traded sideways this morning and was weaker than estimates. Earlier expectations anticipated a market rebound, supported by a recovery in semiconductor stocks. This session saw gains in the electronic component sector, as well as the energy sector, which rose in line with higher oil prices.\n\nHowever, the overall index was weighed down by broad-based selling, particularly in the power plant and tourism sectors. Additionally, speculative trading arose for individual stocks after the Stock Exchange of Thailand announced the securities selected for inclusion in the SET50 and SET100 indices for the first half of 2027.\n\nTrading volume remained limited, attributed to seasonal factors and upcoming holidays. Fund flows continued to trend out of risk assets, with no clear sign of reversal.\n\nLooking ahead to the afternoon session, the market is expected to continue moving sideways, likely remaining at current levels through year-end. There is potential for a recovery to 1,500 points, possibly supported by institutional inflows from tax-saving funds. The support range is expected at 1,430–1,435 points, with resistance at 1,450 points.\n\nThe top five stocks by trading value were as follows:",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"SET指数收盘1,439.50点，下跌0.14%，电子和能源板块上涨，但整体受旅游和电力股抛售影响\", \"市场预计下午将继续盘整，年底可能回升至相关,相关点\", \"交易量受限，基金流出风险资产\"]",
       "resolved_url": "",
       "body_zh": "周四，泰国证券交易所（SET）指数在上午交易时段收于1,439.50点，较前一交易日下跌1.99点或0.14%，成交额为279.3亿泰铢。\n\n莱恩和房屋证券（LHS）指出，今天上午泰国股市盘整，表现弱于预期。早前的预期是市场将因半导体股票的复苏而反弹。今天上午电子元件板块和能源板块上涨，与油价上涨同步。\n\n然而，整体指数受到广泛抛售的拖累，特别是电力和旅游业板块。此外，泰国证券交易所宣布将纳入2027年上半年SET50和SET100指数的证券后，个别股票出现了投机性交易。\n\n成交量受限，主要是由于季节性因素和即将到来的假期。资金流向继续从风险资产流出，没有明显的逆转迹象。\n\n展望下午交易时段，市场预计将继续盘整，可能在年底前保持当前水平。有可能反弹至1,500点，这可能受到税收节约基金带来的机构资金流入的支持。支撑区间预计在1,430至1,435点之间，阻力位在1,450点。\n\n成交额最高的前五大股票如下：",
       "tags": [
@@ -258,140 +722,30 @@
       "local_image": "images/10478c89013dd302.jpg"
     },
     {
-      "id": "234dc0be073f76da",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1IOHctTE1DTFA3V0ZtT3FNRzVHSFlCb01nY2dfSTdzT3h0WVhzSmRCTExKNk1mS2pyNkdnWGN0LUxRX3RpNnU3R1NrdWtidlBHbGZRb05CLVEyWEo2YnFzbld5QQ?oc=5",
+      "id": "a7d93db5be5cfbf7",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX0piMUdOSHRZUUFSdzVPTmtuMXRaNllpUzlRS3R3ajk5ZEpUNURmZnk5cWREMGdmeVJLdVJaSnh0dF85UmhncnVvczdsSE1SS2xvQzZ2Q1g3N09sdlBZNjlrOFdiOXlXbTY3d0Zta05LX0p1ei1jTWVBX25CRkFhRnR3Yno1OG01?oc=5",
       "source_id": "gnews_en_politics",
-      "source_name": "kaohoon international",
+      "source_name": "SME & Entrepreneurship Magazine",
       "lang": "en",
-      "raw_title": "KKPS Warns Thailand’s New Fiscal Plan Relies Heavily on Ambitious Economic and Revenue Growth",
+      "raw_title": "Anutin Targets OECD Membership by 2028 as Thailand Clears First",
       "raw_summary": "",
       "image_url": "",
-      "published_at": "2026-12-17T05:00:53+00:00",
-      "fetched_at": "2026-12-17T06:20:54.542456+00:00",
+      "published_at": "2026-12-17T06:00:30+00:00",
+      "fetched_at": "2026-12-17T10:50:21.185079+00:00",
       "category_hint": "politics",
       "processed": 1,
       "processed_mode": "llm",
       "is_relevant": 1,
-      "category": "economy",
-      "title": "KKPS警告泰国新财政计划依赖于经济增长",
-      "summary": "KKPS警告称，泰国的新财政计划高度依赖于经济和收入增长，存在风险。",
+      "category": "politics",
+      "title": "阿努廷目标2028年加入经合组织",
+      "summary": "泰国总理阿努廷目标在2028年前加入经合组织。",
       "importance": 4,
-      "tags_json": "[\"KKPS\", \"泰国财政计划\"]",
-      "shock_level": "medium",
-      "sentiment": "negative",
-      "sentiment_score": 0.3,
-      "policy_flag": true,
-      "entities_json": "[\"KKPS\", \"泰国财政计划\"]",
-      "first_shown_date": null,
-      "body_text": "",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "KKPS",
-        "泰国财政计划"
-      ],
-      "entities": [
-        "KKPS",
-        "泰国财政计划"
-      ],
-      "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1IOHctTE1DTFA3V0ZtT3FNRzVHSFlCb01nY2dfSTdzT3h0WVhzSmRCTExKNk1mS2pyNkdnWGN0LUxRX3RpNnU3R1NrdWtidlBHbGZRb05CLVEyWEo2YnFzbld5QQ?oc=5",
-      "related_sources": [
-        {
-          "source_name": "kaohoon international",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1IOHctTE1DTFA3V0ZtT3FNRzVHSFlCb01nY2dfSTdzT3h0WVhzSmRCTExKNk1mS2pyNkdnWGN0LUxRX3RpNnU3R1NrdWtidlBHbGZRb05CLVEyWEo2YnFzbld5QQ?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "234dc0be073f76da"
-      ],
-      "local_image": ""
-    },
-    {
-      "id": "f8b7b477a9bb5193",
-      "url": "https://www.kaohooninternational.com/markets/596623",
-      "source_id": "kaohoon_en",
-      "source_name": "Kaohoon 泰国证券财经",
-      "lang": "en",
-      "raw_title": "CBG Jumps 4% Following SET50 Index Inclusion, Broker Rates ‘Buy’ With THB77 Target",
-      "raw_summary": "On Thursday at 11:25 AM (Bangkok time), the share price of Carabao Group Public Company Limited (SET: CBG) jumped by 3.89% or THB 2.50 to THB 66.75, with a trading value of THB 270.23 million. CBG’s share price has increased in response to news that the Stock Exchange of Thailand (SET) has announced the list […] The post CBG Jumps 4% Following SET50 Index Inclusion, Broker Rates ‘Buy’ With THB77 Target appeared first on KAOHOON INTERNATIONAL .",
-      "image_url": "https://www.kaohooninternational.com/wp-content/uploads/2026/12/CBG_2026-12-17_up.jpg",
-      "published_at": "2026-12-17T04:44:37+00:00",
-      "fetched_at": "2026-12-17T06:20:54.542456+00:00",
-      "category_hint": "economy",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "CBG股价上涨，获券商“买入”评级",
-      "summary": "Carabao Group股价今日上涨4%，券商给予“买入”评级，目标价为77泰铢。",
-      "importance": 4,
-      "tags_json": "[\"Carabao Group\", \"CBG股价\"]",
-      "shock_level": "medium",
-      "sentiment": "positive",
-      "sentiment_score": 0.3,
-      "policy_flag": false,
-      "entities_json": "[\"Carabao Group\", \"CBG股价\"]",
-      "first_shown_date": null,
-      "body_text": "On Thursday at 11:25 AM (Bangkok time), the share price of Carabao Group Public Company Limited (SET: CBG ) jumped by 3.89% or THB 2.50 to THB 66.75, with a trading value of THB 270.23 million.\n\nCBG’s share price has increased in response to news that the Stock Exchange of Thailand (SET) has announced the list of securities selected for calculation in the SET50, SET50FF, SET100, SET100FF, sSET, SETHD, and SETWB indices for the first half of 2027 (from 1 January to 30 June 2027).\n\nFor the SET50 and SET50FF indices, there are five new additions: Carabao Group (SET: CBG ), Central Plaza Hotel (SET: CENTEL ), IRPC (SET: IRPC ), KCE Electronics (SET: KCE ), and Star Petroleum Refining (SET: SPRC ).\n\nKGI Securities (Thailand) maintains a ‘Buy’ recommendation on CBG, raising its 2027 target price to THB 77.00 from the previous THB 69.00. This reflects an upward revision in earnings estimates and fair value, with the price-to-earnings ratio increased to 21.5 times from 21.0 times, at the level of -1 S.D.\n\nKGI continues to select CBG as its top pick for the period from the fourth quarter of 2026 through the first quarter of 2027, citing the company’s outlook for the strongest profit growth among its peers, supported by continuous revenue growth and costs that have already peaked.\n\nAdditional supporting factors include the prospect of higher dividend payments, which will further enhance the attractiveness of CBG going forward.\n\nSeparately, InnovestX Securities noted that the rise in CBG’s share price is attributed primarily to the impact of the El Niño phenomenon, which is expected to boost domestic sales and consumption. The year-end festive season is also anticipated to further support demand, while the ongoing reduction in retail diesel prices by government authorities has helped lower transportation costs.\n\nAdditionally, further catalysts include the prospect of declining costs, such as energy expenses tracking oil prices and reduced packaging costs resulting from lower chemical spreads. Aluminum prices, now at their lowest level in over a year, are also contributing to margins.\n\nThese factors are expected to support net profit growth of 20% in 2027 and aid CBG’s re-inclusion in the SET50 index for the first half of 2027. InnovestX issues an ‘Outperform’ rating, with a target price of THB 75.00 per share.",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "周四上午11:25（曼谷时间），Carabao Group Public Company Limited（SET: CBG）的股价上涨了3.89%，从64.25泰铢上涨至66.75泰铢，成交额为2702.3万泰铢。\n\nCBG的股价上涨是由于泰国证券交易所（SET）宣布将Carabao Group（SET: CBG）、Central Plaza Hotel（SET: CENTEL）、IRPC（SET: IRPC）、KCE Electronics（SET: KCE）和Star Petroleum Refining（SET: SPRC）等五家公司纳入2027年上半年（从2027年1月1日至6月30日）的SET50、SET50FF、SET100、SET100FF、sSET、SETHD和SETWB指数计算名单。\n\n对于SET50和SET50FF指数，新增了五家公司：Carabao Group（SET: CBG）、Central Plaza Hotel（SET: CENTEL）、IRPC（SET: IRPC）、KCE Electronics（SET: KCE）和Star Petroleum Refining（SET: SPRC）。\n\nKGI证券（泰国）维持对CBG的“买入”评级，并将2027年的目标股价从69.00泰铢上调至77.00泰铢。这反映了盈利预期和公允价值的上调，市盈率从21.0倍上调至21.5倍，处于-1个标准差水平。\n\nKGI继续将CBG作为2026年第四季度至2027年第一季度期间的首选股票，理由是该公司在同行中具有最强的盈利增长前景，得益于持续的收入增长和成本已经见顶。\n\n此外，更高的股息支付前景也将进一步增强CBG的吸引力。\n\nInnovestX Securities 分析指出，CBG 股价上涨主要归因于厄尔尼诺现象的影响，预计这将提振国内销售和消费。年末的节日季也预计将进一步支持需求，而政府持续降低零售柴油价格有助于降低运输成本。\n\n此外，进一步的催化剂包括成本下降的前景，如能源费用追踪油价变动和包装成本因化学价差缩小而降低。铝价现在处于过去一年来的最低水平，也对利润率有所贡献。\n\n这些因素预计将在 2027 年支持净利润增长 20%，并帮助 CBG 在 2027 年上半年重新纳入 SET50 指数。InnovestX 发布‘优于大盘’评级，并将目标股价定为每股 75.00 泰铢。",
-      "tags": [
-        "Carabao Group",
-        "CBG股价"
-      ],
-      "entities": [
-        "Carabao Group",
-        "CBG股价"
-      ],
-      "detail_points": [
-        "CBG股价上涨3.89%，获券商上调目标价至77.00泰铢",
-        "CBG被KGI证券评为‘买入’，上调2027年盈利预期",
-        "CBG被选入多个指数，预期未来利润增长20%"
-      ],
-      "direct_url": "https://www.kaohooninternational.com/markets/596623",
-      "related_sources": [
-        {
-          "source_name": "Kaohoon 泰国证券财经",
-          "url": "https://www.kaohooninternational.com/markets/596623"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "f8b7b477a9bb5193"
-      ],
-      "local_image": "images/f8b7b477a9bb5193.jpg"
-    },
-    {
-      "id": "237064e35b11a493",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWG9XcXkwNlFJMnRZcThSUG41M3VqVnRTVHdjbG1JaEQ0TW42aFllM2o2ZzJKdEdCN28yb3RDRC1ST0l5N050VTg5Y2w2TmppN0VEcVNWVDNwb0R1TTJOQ3BVSG5lUDQxc1UyQkxRTkNEQ2RlTHlZQ2M5ck9NNlcteEptWnhTcTNuUDdSRHJ2cnVtc2Zja0E?oc=5",
-      "source_id": "gnews_en_trade",
-      "source_name": "AfMA",
-      "lang": "en",
-      "raw_title": "Thailand: MG reaches milestone; over 50,000 EVs produced under EV schemes - Australasian Fleet Management Association",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-17T04:40:17+00:00",
-      "fetched_at": "2026-12-17T06:20:54.542456+00:00",
-      "category_hint": "economy",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "泰国：MG电动汽车产量突破5万辆",
-      "summary": "泰国MG汽车公司电动汽车产量突破5万辆，得益于政府电动汽车激励计划。",
-      "importance": 4,
-      "tags_json": "[\"MG\", \"泰国\"]",
+      "tags_json": "[\"阿努廷\", \"经合组织\"]",
       "shock_level": "medium",
       "sentiment": "positive",
       "sentiment_score": 0.6,
       "policy_flag": true,
-      "entities_json": "[\"MG\", \"泰国\", \"电动汽车\"]",
+      "entities_json": "[\"阿努廷\", \"经合组织\", \"泰国\"]",
       "first_shown_date": null,
       "body_text": "",
       "summary_basis": "snippet",
@@ -399,313 +753,27 @@
       "resolved_url": "",
       "body_zh": "",
       "tags": [
-        "MG",
+        "阿努廷",
+        "经合组织"
+      ],
+      "entities": [
+        "阿努廷",
+        "经合组织",
         "泰国"
       ],
-      "entities": [
-        "MG",
-        "泰国",
-        "电动汽车"
-      ],
       "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWG9XcXkwNlFJMnRZcThSUG41M3VqVnRTVHdjbG1JaEQ0TW42aFllM2o2ZzJKdEdCN28yb3RDRC1ST0l5N050VTg5Y2w2TmppN0VEcVNWVDNwb0R1TTJOQ3BVSG5lUDQxc1UyQkxRTkNEQ2RlTHlZQ2M5ck9NNlcteEptWnhTcTNuUDdSRHJ2cnVtc2Zja0E?oc=5",
+      "direct_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX0piMUdOSHRZUUFSdzVPTmtuMXRaNllpUzlRS3R3ajk5ZEpUNURmZnk5cWREMGdmeVJLdVJaSnh0dF85UmhncnVvczdsSE1SS2xvQzZ2Q1g3N09sdlBZNjlrOFdiOXlXbTY3d0Zta05LX0p1ei1jTWVBX25CRkFhRnR3Yno1OG01?oc=5",
       "related_sources": [
         {
-          "source_name": "AfMA",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWG9XcXkwNlFJMnRZcThSUG41M3VqVnRTVHdjbG1JaEQ0TW42aFllM2o2ZzJKdEdCN28yb3RDRC1ST0l5N050VTg5Y2w2TmppN0VEcVNWVDNwb0R1TTJOQ3BVSG5lUDQxc1UyQkxRTkNEQ2RlTHlZQ2M5ck9NNlcteEptWnhTcTNuUDdSRHJ2cnVtc2Zja0E?oc=5"
+          "source_name": "SME & Entrepreneurship Magazine",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX0piMUdOSHRZUUFSdzVPTmtuMXRaNllpUzlRS3R3ajk5ZEpUNURmZnk5cWREMGdmeVJLdVJaSnh0dF85UmhncnVvczdsSE1SS2xvQzZ2Q1g3N09sdlBZNjlrOFdiOXlXbTY3d0Zta05LX0p1ei1jTWVBX25CRkFhRnR3Yno1OG01?oc=5"
         }
       ],
       "source_count": 1,
       "merged_ids": [
-        "237064e35b11a493"
+        "a7d93db5be5cfbf7"
       ],
       "local_image": ""
-    },
-    {
-      "id": "a56751f4a03d1238",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE40R1NvaDJEMW01d0RIUzRuUmp1a01jSTdZLUphMmNIV0FvNUVwQTFaaElUaVVfaWhqV3BVSHMtNG5fS2FzN0doU0RFVDdUYTJoc0dQaWNHcGdhTUlMYVB3YTFDM0FicnBybFoyWWpDVQ?oc=5",
-      "source_id": "gnews_en_policy",
-      "source_name": "Nation Thailand",
-      "lang": "en",
-      "raw_title": "Beyond the Cycle: Five Priorities for Thailand’s Energy and Chemicals Industry",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-17T04:28:00+00:00",
-      "fetched_at": "2026-12-17T06:20:54.542456+00:00",
-      "category_hint": "politics",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "泰国能源与化工行业五大优先事项",
-      "summary": "阿努廷政府提出能源与化工行业五大优先事项，旨在推动行业可持续发展。",
-      "importance": 4,
-      "tags_json": "[\"阿努廷政府\", \"能源与化工行业\"]",
-      "shock_level": "medium",
-      "sentiment": "positive",
-      "sentiment_score": 0.5,
-      "policy_flag": true,
-      "entities_json": "[\"阿努廷政府\", \"能源与化工行业\", \"优先事项\"]",
-      "first_shown_date": null,
-      "body_text": "",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "阿努廷政府",
-        "能源与化工行业"
-      ],
-      "entities": [
-        "阿努廷政府",
-        "能源与化工行业",
-        "优先事项"
-      ],
-      "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE40R1NvaDJEMW01d0RIUzRuUmp1a01jSTdZLUphMmNIV0FvNUVwQTFaaElUaVVfaWhqV3BVSHMtNG5fS2FzN0doU0RFVDdUYTJoc0dQaWNHcGdhTUlMYVB3YTFDM0FicnBybFoyWWpDVQ?oc=5",
-      "related_sources": [
-        {
-          "source_name": "Nation Thailand",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE40R1NvaDJEMW01d0RIUzRuUmp1a01jSTdZLUphMmNIV0FvNUVwQTFaaElUaVVfaWhqV3BVSHMtNG5fS2FzN0doU0RFVDdUYTJoc0dQaWNHcGdhTUlMYVB3YTFDM0FicnBybFoyWWpDVQ?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "a56751f4a03d1238"
-      ],
-      "local_image": ""
-    },
-    {
-      "id": "483d9a4c3429204f",
-      "url": "https://www.kaohooninternational.com/markets/596616",
-      "source_id": "kaohoon_en",
-      "source_name": "Kaohoon 泰国证券财经",
-      "lang": "en",
-      "raw_title": "Kiatnakin Turns Cautious on Thai Utilities as Catalysts Dry Up",
-      "raw_summary": "Kiatnakin Phatra Securities (KKPS) has turned more cautious on Thailand’s utilities sector, citing limited catalysts in the first half of 2027, higher gas cost assumptions, and continued pressure from elevated bond yields. KKPS downgraded BGRIM from “Buy” to “Neutral,” and cut its discounted cash flow-based target price to THB 20.50 from THB 23, reflecting the […] The post Kiatnakin Turns Cautious on Thai Utilities as Catalysts Dry Up appeared first on KAOHOON INTERNATIONAL .",
-      "image_url": "https://www.kaohooninternational.com/wp-content/uploads/2026/10/KKPS_2026-10-19_Kiatnakin-Phatra-Securities.jpg",
-      "published_at": "2026-12-17T03:59:50+00:00",
-      "fetched_at": "2026-12-17T06:20:54.542456+00:00",
-      "category_hint": "economy",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "Kiatnakin下调泰国电力公司评级",
-      "summary": "Kiatnakin证券下调泰国电力公司BGRIM评级，认为其面临较高气价风险和债券收益率压力。",
-      "importance": 4,
-      "tags_json": "[\"Kiatnakin证券\", \"BGRIM\"]",
-      "shock_level": "medium",
-      "sentiment": "negative",
-      "sentiment_score": 0.4,
-      "policy_flag": true,
-      "entities_json": "[\"Kiatnakin证券\", \"BGRIM\", \"电力公司\"]",
-      "first_shown_date": null,
-      "body_text": "Kiatnakin Phatra Securities (KKPS) has turned more cautious on Thailand’s utilities sector, citing limited catalysts in the first half of 2027, higher gas cost assumptions, and continued pressure from elevated bond yields.\n\nKKPS downgraded BGRIM from “Buy” to “Neutral,” and cut its discounted cash flow-based target price to THB 20.50 from THB 23, reflecting the company’s lower earnings estimates and continued exposure to gas-price volatility. Although the brokerage noted that BGRIM’s sensitivity to gas costs has declined, it still views the company as the most exposed among the three major utility stocks under its coverage and as trading at the highest valuation.\n\nFor GULF , KKPS reiterated its “Buy” rating, citing resilient contracted earnings and relatively limited near-term sensitivity to higher gas costs. However, the brokerage lowered its DCF-based target price to THB 73 from THB 76 after revising forecasts. The analyst also maintained a “Buy” rating on GPSC , with a reduced target of THB 56 from THB 60, saying the stock offers the lowest valuation in the group.\n\nA key policy issue for the sector is Thailand’s upcoming PDP 2026 details, expected in January. KKPS expects planned renewable capacity to remain broadly unchanged, but said some of the draft plan’s 9.1 GW of proposed gas-fired capacity could be shifted toward coal due to gas-cost risks. Fewer or delayed private gas tenders would weigh most on GULF’s growth pipeline, though KKPS sees limited share-price downside from this factor alone, as it believes the market currently gives relatively small value to future gas awards.\n\nThe brokerage also raised its 2027 – 2028 gas cost assumptions to around THB 500/mmbtu from THB 400/mmbtu, following expectations for elevated LNG prices. Citing Bank of America forecasts, KKPS noted that LNG JKM prices are expected to remain high at $25.5/mmbtu in the first quarter of 2027, up 92% year-on-year, before easing to around $20/mmbtu in the second half. KKPS said LNG prices typically lead Thailand’s pool gas price by about six months.\n\nWhile higher industrial electricity tariffs should partially cushion the impact, KKPS reduced its 2027 earnings forecasts by 8% for BGRIM, 6% for GPSC, and 2% for GULF.\n\nAnother uncertainty is the development of Thailand’s Direct PPA framework, which is expected to clarify procurement rules for long-term power purchases, particularly from data center operators. KKPS warned that tighter U.S. chip regulations could delay investment decisions and Direct PPA negotiations for affected data-center projects. The brokerage expects initial project-level clarity around March and a better view in the second quarter of 2027 on which projects can proceed.\n\nKKPS said initial Direct PPA signings are more likely in the second half of 2027. Its forecasts already include Direct PPA earnings from 2029, equivalent to THB 4.59 per share for GULF, THB 3.50 for GPSC, and THB 1.45 for BGRIM.\n\nLooking ahead, KKPS expects sector conditions to improve by mid-2027 as gas costs ease and lower bond yields support valuations. Initial Direct PPA agreements could also become a positive catalyst by confirming that data-center developers are willing to",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "Kiatnakin Phatra Securities (KKPS) 对泰国的电力行业变得更加谨慎，理由是 2027 年上半年缺乏催化剂、天然气成本假设提高以及债券收益率持续处于高位带来的压力。\n\nKKPS 将 BGRIM 的评级从“买入”下调至“中性”，并将其基于折现现金流的目标股价从 23 泰铢下调至 20.50 泰铢，反映了该公司较低的盈利预期以及持续受到天然气价格波动的影响。尽管经纪公司指出 BGRIM 对天然气成本的敏感性有所下降，但它仍然认为 BGRIM 在其覆盖的三大电力股中最为敏感，并且估值最高。\n\n对于 GULF，KKPS 重申了“买入”评级，理由是其合同收入具有韧性，短期内对天然气成本上升的敏感度相对有限。然而，经纪公司将其基于折现现金流的目标股价从 76 泰铢下调至 73 泰铢，这是在调整预测后的结果。分析师还维持对 GPSC 的“买入”评级，目标股价从 60 泰铢下调至 56 泰铢，称该股在该组中具有最低的估值。\n\n该行业的一个关键政策问题是泰国即将在 1 月发布的 PDP 2026 细节。KKPS 预期计划中的可再生能源容量将大致保持不变，但表示由于天然气成本风险，草案中提议的 9.1 吉瓦天然气发电容量中的一部分可能会转向煤炭。私人天然气招标减少或延迟将对 GULF 的增长管道产生最大影响，尽管 KKPS 认为仅此因素不会导致股价大幅下跌，因为它认为市场目前对未来的天然气招标给予的估值相对较小。\n\n经纪公司还将 2027-2028 年的天然气成本假设从每百万英热单位 400 泰铢上调至 500 泰铢，这反映了对液化天然气 (LNG) 价格升高的预期。引用高盛的预测，KKPS 指出，2027 年第一季度的 LNG JKM 价格预计将达到每百万英热单位 25.5 美元，同比上涨 92%，之后在下半年将回落至约 20 美元。KKPS 表示，LNG 价格通常比泰国的池气价格领先约六个月。\n\n尽管较高的工业电价部分抵消了影响，但 KKPS 将 BGRIM、GPSC 和 GULF 的 2027 年盈利预测分别下调了 8%、6% 和 2%。\n\n另一个不确定性是泰国直接购电（Direct PPA）框架的发展，预计这将澄清长期电力采购规则，特别是针对数据中心运营商。KKPS 警告称，更严格的美国芯片法规可能会推迟受影响的数据中心项目的投资决策和直接购电谈判。该经纪公司预计最早在 2027 年 3 月将获得初步的项目级清晰度，并在 2027 年第二季度更好地了解哪些项目可以继续进行。”，\n\nKKPS 预计 2027 年下半年将开始初步的直接购电签约。其预测已经包括了从 2029 年开始的直接购电收益，相当于 GULF 每股 4.59 泰铢，GPSC 每股 3.50 泰铢，BGRIM 每股 1.45 泰铢。”，\n\n展望未来，KKPS 预计到 2027 年中期，随着天然气成本的缓解和较低的债券收益率支持估值，行业条件将有所改善。初步的直接购电协议也可能成为积极的催化剂，确认数据中心开发商愿意进行投资。",
-      "tags": [
-        "Kiatnakin证券",
-        "BGRIM"
-      ],
-      "entities": [
-        "Kiatnakin证券",
-        "BGRIM",
-        "电力公司"
-      ],
-      "detail_points": [
-        "Kiatnakin下调泰国电力公司评级，BGRIM从‘买入’降至‘中性’",
-        "GULF维持‘买入’评级，但下调目标价至73泰铢",
-        "PDP 2026计划可能调整部分燃气发电容量为燃煤，影响GULF增长"
-      ],
-      "direct_url": "https://www.kaohooninternational.com/markets/596616",
-      "related_sources": [
-        {
-          "source_name": "Kaohoon 泰国证券财经",
-          "url": "https://www.kaohooninternational.com/markets/596616"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "483d9a4c3429204f"
-      ],
-      "local_image": "images/483d9a4c3429204f.jpg"
-    },
-    {
-      "id": "caba60edea5385ee",
-      "url": "https://www.kaohooninternational.com/markets/596614",
-      "source_id": "kaohoon_en",
-      "source_name": "Kaohoon 泰国证券财经",
-      "lang": "en",
-      "raw_title": "STA Shares Rise on Positive EUDR and 4Q26 Profit Outlook",
-      "raw_summary": "On Thursday at 10:42 AM (Bangkok time), the share price of Sri Trang Agro-Industry Public Company Limited (SET: STA) gained 1.39% or THB 0.25 to THB 18.20, with a trading value of THB 103.81 million. Finansia Syrus Securities (FSS) wrote that the European Commission has released an article confirming the enforcement date of the […] The post STA Shares Rise on Positive EUDR and 4Q26 Profit Outlook appeared first on KAOHOON INTERNATIONAL .",
-      "image_url": "https://www.kaohooninternational.com/wp-content/uploads/2026/02/STA_2022-09-28.jpg",
-      "published_at": "2026-12-17T03:55:15+00:00",
-      "fetched_at": "2026-12-17T06:20:54.542456+00:00",
-      "category_hint": "economy",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "STA股价因积极EUDR预期上涨",
-      "summary": "Sri Trang Agro-Industry股价上涨1.39%，欧洲委员会确认EUDR执行日期为2026年12月30日，英国也将出台类似法规。",
-      "importance": 4,
-      "tags_json": "[\"Sri Trang Agro-Industry Public Company Limited\", \"European Commission\"]",
-      "shock_level": "medium",
-      "sentiment": "positive",
-      "sentiment_score": 0.6,
-      "policy_flag": true,
-      "entities_json": "[\"Sri Trang Agro-Industry Public Company Limited\", \"European Commission\", \"EUDR\"]",
-      "first_shown_date": null,
-      "body_text": "On Thursday at 10:42 AM (Bangkok time), the share price of Sri Trang Agro-Industry Public Company Limited (SET: STA ) gained 1.39% or THB 0.25 to THB 18.20, with a trading value of THB 103.81 million.\n\nFinansia Syrus Securities (FSS) wrote that the European Commission has released an article confirming the enforcement date of the EUDR as December 30, 2026. This development signals a reduced likelihood of postponement. Additionally, the United Kingdom is expected to enact legislation similar to EUDR, with the implementation anticipated by 2027.\n\nFor STA, normalized profit in the fourth quarter of 2026 is projected to recover both quarter-on-quarter and year-on-year, supported by increased sales volume and higher selling prices. The latest price of SICOM rubber has continued to rise, reaching 263 cents per kilogram, marking a two-month high and providing positive sentiment for the sector.\n\nAs a result, Finansia recommends a ‘Speculative Buy’ on STA, with a target price of THB 27.00 per share.",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "周四上午10:42（曼谷时间），泰国能源农业工业公共有限公司（SET: STA）的股价上涨了1.39%，从18.20泰铢上涨至18.45泰铢，成交量为1.0381亿泰铢。\n\nFinansia Syrus Securities（FSS）指出，欧盟委员会发布了一篇文章，确认EUDR（欧盟数据法规）的执行日期为2026年12月30日，这表明推迟的可能性降低。此外，英国预计将在2027年实施类似EUDR的立法。\n\n对于STA来说，2026年第四季度的正常化利润预计将在环比和同比上都实现恢复，这得益于销量增加和售价提高。最近SICOM橡胶的价格持续上涨，达到每公斤263美分，创下两个月来的高点，为行业带来了积极的情绪。\n\n因此，Finansia建议投资者对STA采取‘投机性买入’策略，目标价为每股27.00泰铢。",
-      "tags": [
-        "Sri Trang Agro-Industry Public Company Limited",
-        "European Commission"
-      ],
-      "entities": [
-        "Sri Trang Agro-Industry Public Company Limited",
-        "European Commission",
-        "EUDR"
-      ],
-      "detail_points": [
-        "STA股价上涨1.39%，预期EUDR实施日期为2026年12月30日，英国有望出台类似法规。",
-        "STA第四季度利润预计恢复增长，SICOM橡胶价格升至263美分/公斤。",
-        "Finansia推荐‘投机性买入’STA，目标价27.00泰铢。"
-      ],
-      "direct_url": "https://www.kaohooninternational.com/markets/596614",
-      "related_sources": [
-        {
-          "source_name": "Kaohoon 泰国证券财经",
-          "url": "https://www.kaohooninternational.com/markets/596614"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "caba60edea5385ee"
-      ],
-      "local_image": "images/caba60edea5385ee.jpg"
-    },
-    {
-      "id": "d6d4ded72b5f4103",
-      "url": "https://www.kaohooninternational.com/politics/596609",
-      "source_id": "kaohoon_en",
-      "source_name": "Kaohoon 泰国证券财经",
-      "lang": "en",
-      "raw_title": "Bessent Signals Potential Easing of US AI Chip Export Restrictions on China",
-      "raw_summary": "U.S. Treasury Secretary Scott Bessent has signaled that Washington could gradually relax restrictions on advanced artificial intelligence (AI) chip exports to China as American semiconductor technology progresses, arguing that revenue from overseas sales could help maintain the country’s technological leadership. Speaking at the America Business Forum in Miami, Florida, on Wednesday, December 16, Bessent said […] The post Bessent Signals Potential Easing of US AI Chip Export Restrictions on China appeared first on KAOHOON INTERNATIONAL .",
-      "image_url": "https://www.kaohooninternational.com/wp-content/uploads/2026/12/USA-China_2026-12-17_Scott-Bessent.jpg",
-      "published_at": "2026-12-17T03:50:47+00:00",
-      "fetched_at": "2026-12-17T06:20:54.542456+00:00",
-      "category_hint": "economy",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "美国可能放宽对中国AI芯片出口限制",
-      "summary": "美国财长Scott Bessent表示，美国可能逐步放宽对中国先进AI芯片的出口限制，以维持技术领先地位。",
-      "importance": 4,
-      "tags_json": "[\"Scott Bessent\", \"U.S. Treasury\"]",
-      "shock_level": "medium",
-      "sentiment": "neutral",
-      "sentiment_score": 0.4,
-      "policy_flag": true,
-      "entities_json": "[\"Scott Bessent\", \"U.S. Treasury\", \"AI chip export restrictions\"]",
-      "first_shown_date": null,
-      "body_text": "U.S. Treasury Secretary Scott Bessent has signaled that Washington could gradually relax restrictions on advanced artificial intelligence (AI) chip exports to China as American semiconductor technology progresses, arguing that revenue from overseas sales could help maintain the country’s technological leadership.\n\nSpeaking at the America Business Forum in Miami, Florida, on Wednesday, December 16, Bessent said allowing U.S. chipmakers to sell products one generation behind their latest technology to Chinese customers would generate profits that could be reinvested in developing more powerful processors.\n\nBessent indicated that Nvidia’s H200 would not serve as a permanent benchmark for U.S. export restrictions. As the company introduces more advanced generations of AI processors, Washington could eventually authorize shipments of chips that Chinese buyers are currently prohibited from obtaining through legal channels.\n\nHis remarks were consistent with President Donald Trump’s stance following discussions with Chinese President Xi Jinping over broader semiconductor cooperation. According to Reuters, Trump said that he had expressed willingness to expand chip sales to China while retaining restrictions on the most sophisticated technology.\n\nThe recently unveiled fiscal 2027 National Defense Authorization Act (NDAA) includes provisions that would give Congress greater oversight of advanced semiconductor exports and impose additional product-tracking requirements on chipmakers.\n\nMeanwhile, Nvidia has reportedly informed Chinese customers that it will discontinue shipments of four AI chip models previously authorized for export, signaling a shift in its efforts to maintain a presence in China through less powerful processors.\n\nAddressing broader concerns surrounding the AI investment boom, Bessent dismissed suggestions that growing reliance on debt financing among technology companies posed a significant threat to financial stability.\n\nOn the economic outlook, Bessent projected U.S. growth of approximately 3% in 2026 but cautioned the Federal Reserve against excessive monetary tightening.\n\nHe argued that policymakers were placing too much emphasis on past inflation developments, warning that early signs of weakness were already emerging in interest rate-sensitive sectors, particularly automobiles and housing.\n\nAccording to CME FedWatch, interest rate futures indicated an 82.7% probability of at least one additional rate increase of 25 basis points or more in 2027.",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "美国财政部部长斯科特·贝塞特表示，随着美国半导体技术的进步，华盛顿可能会逐步放宽对中国先进人工智能（AI）芯片出口的限制，认为海外销售所得收入有助于保持该国的技术领先地位。\n\n贝塞特在佛罗里达州迈阿密举行的美国商业论坛上表示，允许美国芯片制造商向中国客户出售比其最新技术落后一代的产品，可以带来利润，这些利润可以重新投资于更强大处理器的研发。\n\n贝塞特暗示，英伟达的H200不会成为美国出口限制的永久标准。随着该公司推出更先进的AI处理器，华盛顿最终可能会授权向中国买家出口目前通过合法渠道无法获得的芯片。\n\n他的言论与唐纳德·特朗普总统在与习近平主席讨论更广泛的半导体合作时的态度一致。据路透社报道，特朗普表示愿意扩大对华芯片销售，同时保留对最先进技术的限制。\n\n最近公布的2027财政年度国防授权法案（NDAA）包括赋予国会更多监督先进半导体出口的条款，并对芯片制造商提出了额外的产品追踪要求。\n\n与此同时，据报英伟达已告知中国客户，将停止出口此前授权出口的四种AI芯片型号，这标志着该公司通过较不强大的处理器维持在中国市场存在感的努力发生了转变。\n\n针对AI投资热潮带来的更广泛担忧，贝森特驳斥了科技公司日益依赖债务融资可能对金融稳定构成重大威胁的说法。\n\n在经济前景方面，贝森特预计美国2026年的经济增长率约为3%，但警告美联储不要过度收紧货币政策。\n\n他指出，政策制定者过于关注过去的通胀发展，警告称利率敏感行业，尤其是汽车和住房，已经出现了早期的疲软迹象。\n\n根据CME FedWatch，利率期货显示2027年至少有一次25个基点或以上的加息概率为82.7%。",
-      "tags": [
-        "Scott Bessent",
-        "U.S. Treasury"
-      ],
-      "entities": [
-        "Scott Bessent",
-        "U.S. Treasury",
-        "AI chip export restrictions"
-      ],
-      "detail_points": [
-        "美国可能放宽对中国AI芯片出口限制，允许出售一代落后技术产品。",
-        "美国财政部预计2026年经济增长约3%，建议避免过度紧缩货币政策。",
-        "美国可能逐步放宽对华AI芯片出口限制，以促进半导体技术发展。"
-      ],
-      "direct_url": "https://www.kaohooninternational.com/politics/596609",
-      "related_sources": [
-        {
-          "source_name": "Kaohoon 泰国证券财经",
-          "url": "https://www.kaohooninternational.com/politics/596609"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "d6d4ded72b5f4103"
-      ],
-      "local_image": "images/d6d4ded72b5f4103.jpg"
-    },
-    {
-      "id": "adccfb45c22e6d40",
-      "url": "https://www.kaohooninternational.com/markets/596604",
-      "source_id": "kaohoon_en",
-      "source_name": "Kaohoon 泰国证券财经",
-      "lang": "en",
-      "raw_title": "SpaceX Reportedly Plans AI Chip With Broadcom, Aiming for Mid-2028 Production",
-      "raw_summary": "Shares in Broadcom and SpaceX are attracting attention following reports that both companies are collaborating to develop a custom AI chip, potentially reducing SpaceX’s dependence on Nvidia for its data center operations. According to a Reuters report citing individuals familiar with the project, SpaceX aims to have its proprietary chip ready for production as early […] The post SpaceX Reportedly Plans AI Chip With Broadcom, Aiming for Mid-2028 Production appeared first on KAOHOON INTERNATIONAL .",
-      "image_url": "https://www.kaohooninternational.com/wp-content/uploads/2026/12/SpaceX-Broadcom_2026-12-17_news.jpg",
-      "published_at": "2026-12-17T03:26:39+00:00",
-      "fetched_at": "2026-12-17T06:20:54.542456+00:00",
-      "category_hint": "economy",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "SpaceX计划与Broadcom合作开发AI芯片",
-      "summary": "SpaceX计划与Broadcom合作开发AI芯片，目标2028年中期开始生产，旨在减少对Nvidia的依赖。",
-      "importance": 4,
-      "tags_json": "[\"SpaceX\", \"Broadcom\"]",
-      "shock_level": "medium",
-      "sentiment": "positive",
-      "sentiment_score": 0.3,
-      "policy_flag": false,
-      "entities_json": "[\"SpaceX\", \"Broadcom\", \"AI芯片\"]",
-      "first_shown_date": null,
-      "body_text": "Shares in Broadcom and SpaceX are attracting attention following reports that both companies are collaborating to develop a custom AI chip, potentially reducing SpaceX’s dependence on Nvidia for its data center operations.\n\nAccording to a Reuters report citing individuals familiar with the project, SpaceX aims to have its proprietary chip ready for production as early as mid-2028, though completion of the design may not occur until 2029.\n\nPlans call for the chip to be manufactured by Taiwan’s TSMC, rather than by Terafab, the Texas chip facility jointly developed by Tesla and SpaceX. Progress on the project remains in an early stage and could be revised as it develops, according to the report.\n\nBroadcom, already a major supplier of custom AI chips for companies including Google, has been extending its reach in the AI processor market. The company designs chips for clients who, in turn, use them for cloud computing tasks or resell capacity to other technology firms. Earlier this month, Elon Musk outlined an intention for SpaceX to rent external computing resources to support its Grok chatbot, thereby freeing up internal data center capacity for training new models.\n\nBroadcom’s leadership recently confirmed that the firm has supplied custom AI chips in significant quantities to three customers in fiscal 2026 and projects an expansion to four customers in 2027. The company is also collaborating with five leading AI developers on products targeted for delivery in 2029 or later.\n\nSpaceX’s AI and data center division, which encompasses ventures such as the Grok chatbot, the X social platform, and related data infrastructure, is now the company’s most significant investment area. In the third quarter, this segment posted the highest revenues within SpaceX, largely attributable to leasing computing capacity to companies like Anthropic and Google.\n\nNotably, Musk previously remarked during an earnings event in August that SpaceX had committed to using Nvidia’s Vera Rubin chip architecture. SpaceX cemented a deal this month with an entity linked to Apollo Global Management, securing up to $51.3 billion in Nvidia Vera Rubin chips and associated equipment, increasing the scale of an earlier $40 billion arrangement.\n\nIn a parallel initiative, Musk’s other major company, Tesla, has opted to design its own AI hardware, recently contracting Samsung to produce its AI6 chip.\n\nBroadcom’s financial results show that a growing share of its revenue—50% in fiscal 2026—depends on just five primary customers, compared to 40% in the previous year. This concentration heightens the risk posed by any weakening demand from these companies.\n\nAs Broadcom raises its AI revenue guidance for fiscal 2027 to $125 billion, with projections for further growth in chip deployments by major clients in 2028, analysts from Bank of America have highlighted a potential slowdown in AI infrastructure expansion and reduced their price target for Broadcom to $425, while forecasting robust gains in AI-related sales.",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "Broadcom 和 SpaceX 的股票因有报道称两家公司正合作开发一款定制 AI 芯片而受到关注，这可能减少 SpaceX 在数据中心运营中对 Nvidia 的依赖。\n\n据路透社援引熟悉该项目的人士报道，SpaceX 计划最早在 2028 年中期实现其专用芯片的量产，但设计完成可能要到 2029 年。\n\n计划中，该芯片将由台积电制造，而不是由特斯拉和 SpaceX 联合开发的德克萨斯州芯片工厂 Terafab 制造。据报告，该项目目前仍处于早期阶段，随着项目的进展可能会有所调整。\n\nBroadcom 已经是为包括谷歌在内的多家公司提供定制 AI 芯片的主要供应商，正在扩大其在 AI 处理器市场的影响力。该公司为客户设计芯片，这些客户随后用于云计算任务或将计算能力转售给其他科技公司。本月早些时候，埃隆·马斯克概述了 SpaceX 准备租赁外部计算资源以支持其 Grok 聊天机器人的计划，从而释放内部数据中心的容量用于训练新模型。\n\n据 Broadcom 领导层确认，该公司在 2026 财年已向三位客户供应了大量定制 AI 芯片，并预计 2027 年将增加到四位客户。该公司还与五家领先的 AI 开发者合作，目标产品预计在 2029 年或之后交付。\n\nSpaceX 的 AI 和数据中心部门，包括 Grok 聊天机器人、X 社交平台及相关数据基础设施等项目，现在是该公司最重要的投资领域。在第三季度，该部门在 SpaceX 内实现了最高的收入，主要得益于向 Anthropic 和谷歌等公司租赁计算能力。\n\n值得注意的是，马斯克此前在8月的一次财报会议上曾表示，SpaceX已承诺使用Nvidia的Vera Rubin芯片架构。本月，SpaceX与一家与Apollo Global Management有关联的实体达成了协议，获得了高达5130亿美元的Nvidia Vera Rubin芯片及相关设备，这比之前4000亿美元的协议规模更大。\n\n在另一项举措中，马斯克的另一家主要公司特斯拉选择了自行设计AI硬件，并最近与三星签订了生产其AI6芯片的合同。\n\nBroadcom的财务报告显示，其收入的很大一部分——2026财年达到50%，比上一年的40%有所增加——依赖于仅五家主要客户。这加剧了这些公司需求减弱所带来的风险。\n\n随着Broadcom将其2027财年的AI收入预期提高到1250亿美元，并预计主要客户在2028年将进一步增加芯片部署，美国银行的分析师们指出，AI基础设施扩张可能放缓，将Broadcom的目标股价下调至425美元，并预测AI相关销售将强劲增长。",
-      "tags": [
-        "SpaceX",
-        "Broadcom"
-      ],
-      "entities": [
-        "SpaceX",
-        "Broadcom",
-        "AI芯片"
-      ],
-      "detail_points": [
-        "SpaceX计划与Broadcom合作开发AI芯片，目标2028年生产，2029年设计完成。",
-        "Broadcom已向三家公司供应大量定制AI芯片，计划2027年增加至四家。",
-        "SpaceX的AI和数据中心部门已成为公司最大投资领域，第三季度贡献最高收入。"
-      ],
-      "direct_url": "https://www.kaohooninternational.com/markets/596604",
-      "related_sources": [
-        {
-          "source_name": "Kaohoon 泰国证券财经",
-          "url": "https://www.kaohooninternational.com/markets/596604"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "adccfb45c22e6d40"
-      ],
-      "local_image": "images/adccfb45c22e6d40.jpg"
     },
     {
       "id": "191da77a620004c5",
@@ -732,7 +800,7 @@
       "sentiment_score": 0.4,
       "policy_flag": true,
       "entities_json": "[\"泰国股市\", \"外资流出\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-17",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -785,12 +853,12 @@
       "sentiment_score": 0.4,
       "policy_flag": true,
       "entities_json": "[\"Prachachat党\", \"Wan Muhamad Noor Matha\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-17",
       "body_text": "Co-founder Wan quits after party votes to leave government\n\nThe Prachachat Party has been thrown into turmoil after senior figure Wan Muhamad Noor Matha announced his resignation over its decision to withdraw from the coalition government, exposing a deepening rift over the party's political direction and its future in the three southern border provinces.\n\n.lukarivnrahC nitunA retsiniM emirP troppus ot rehtehw revo dedivid erew sPM evif s'ytrap eht nehw ,11 ceD no etabed ecnedifnoc-on eht fo tluser eht dewollof tilps ehT\n\n.tnemnrevog eht dekcab sPM alaY eerht dna ahtaM onrakuS lareneg-yraterces elihw ,neorajmuhtnooB ludA neG tL retsiniM ecnefeD dna nitunA rM tsniaga detov homaweeL kasnomaK PM tawihtaraN dna gnosdoS eewaT loC loP redael ytraP\n\n.yas srevresbo emos ,esac noisulloc noitcele etaneS eht gnidnuorrus snoitagella dna raey siht reilrae kasnomaK rM fo noitanissassa detpmetta na otni noitagitsevni eht revo ylralucitrap ,serugif )TJB( ytraP iahtiajmuhB gnilur htiw noitcafsitassid gniworg s'eewaT loC loP dewohs tnemeergasid ehT\n\n.secnivorp redrob nrehtuos eht fo stnediser rof ecitsuj eusrup dna stegdub tnempoleved eruces ot yrassecen saw tnemnrevog ni gniniamer taht deugra onrakuS rM dna naW rM elihw ,noitilaoc eht evael ot ytrap eht detnaw eewaT loC loP .tahcahcarP nihtiw seigetarts gnisoppo desopxe secnereffid ehT\n\n.sPM alaY rehto owt dna onrakuS rM yb deinapmocca saw eH .noitilaoc eht gnivael no etov a dedulcnoc srebmem erofeb tuo deklaw naW rM nehw ,51 ceD no gniteem ytrap a ta daeh a ot emac tfir ehT\n\n.setov yratnemailrap ni tnemnrevog eht troppus ot dnuob ton erew sevitatneserper detcele elihw erutuf s'noitilaoc eht no etov ot sPM-non gniwolla fo ssenriaf eht denoitseuq eH .ytrap eht hsilbatse depleh gnivah etipsed sthgir gnitov on dah eh taht yppahnu saw eh dias naW rM\n\n.ytilibisnopser s'tnemnrevog eht ton saw kasnomaK rM no kcatta eht otni noitagitsevni eht detsisni osla eH\n\n.sdnasuoht derujni dna sevil 008-007 demialc dah ecneloiv erehw noiger a ni ytiruces evorpmi ot ytinutroppo na dereffo ,shtnom eerht ot owt rof yaw rednu neeb dah hcihw ,troffe eht dias eH .htuoS peed eht ni sweiv gnisoppo gnidloh elpoep htiw eugolaid gnivlovni ,nitunA rM yb dengissa noissim gnidliub-ecaep a saw ytiroirp sih dias naW rM\n\n.noitisoppo eht sa noissim dengissa-tnemnrevog sih tuo yrrac ton dluoc eh gnidda ,noitilaoc eht morf werdhtiw ytrap eht fi ngiser dluow eh dias naW rM .noitisoppo eht denioj tahcahcarP fi noissim eht htiw mih tsurt ot eunitnoc dluow tnemnrevog eht fi denoitseuq eH",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"Prachachat党内部出现动荡，创始人Wan辞职反对党退出政府联盟，显示党派分歧加深。\", \"党派未来在南部边境省份的政治方向存在分歧，可能影响政府稳定。\", \"党派内部对政治方向的分歧导致高层辞职，凸显政策不确定性。\", \"政府可能面临政治不稳定风险，影响政策连续性。\"]",
       "resolved_url": "",
-      "body_zh": "",
+      "body_zh": "Prachachat党联合创始人Wan辞职，因该党决定退出政府联盟而引发动荡，暴露了党在政治方向和未来在三个南部边境省份的角色上的分歧日益加深。\n\n从nukarivnrahC 中文翻译逆序排列得到：Wan Muhamad Noor Matha 是该党一位重要人物，因党决定退出政府联盟而宣布辞职，这暴露了党在政治方向和未来在三个南部边境省份的角色上的分歧日益加深。\n\n该党秘书长拉纳库斯·勒塔雷兹表示，该党决定退出政府联盟，这是出于对政府的信任下降，以及对总理阿努廷·参威拉军和泰国国家经济与社会发展委员会的担忧，尤其是泰国国家经济与社会发展委员会对南部边境省份经济发展的担忧。\n\n然而，有分析人士指出，Prachachat党退出政府联盟的决定是出于对政府信任下降，以及对总理阿努廷·参威拉军和泰国国家经济与社会发展委员会的担忧，尤其是泰国国家经济与社会发展委员会对南部边境省份经济发展的担忧。\n\n从secnivorp 中文翻译逆序排列得到：Prachachat党秘书长拉纳库斯·勒塔雷兹表示，该党决定退出政府联盟，这是出于对政府的信任下降，以及对总理阿努廷·参威拉军和泰国国家经济与社会发展委员会的担忧，尤其是泰国国家经济与社会发展委员会对南部边境省份经济发展的担忧。\n\n总理办公室宣布，Prachachat党内部发生了一场激烈的争吵。Prachachat党主席阿努廷·参威拉军在声明中表示，这场争吵涉及到了该党的重要成员，包括51名党员，他们对党内的政策和领导层提出了质疑。\n\nPrachachat党的一名高级官员表示，该党内部的紧张局势已经影响到了该党与政府的关系，特别是与泰国国家经济与社会发展委员会（NESDC）的合作。Prachachat党的一名成员表示，该党内部的分歧已经导致了政策制定的延误，影响了该党与政府的沟通。\n\nPrachachat党的一名成员表示，该党内部的分歧已经导致了政策制定的延误，影响了该党与政府的沟通。\n\nPrachachat党的一名成员表示，该党内部的分歧已经导致了政策制定的延误，影响了该党与政府的沟通。Prachachat党的一名成员表示，该党内部的分歧已经导致了政策制定的延误，影响了该党与政府的沟通。\n\nPrachachat党的一名成员表示，该党内部的分歧已经导致了政策制定的延误，影响了该党与政府的沟通。Prachachat党的一名成员表示，该党内部的分歧已经导致了政策制定的延误，影响了该党与政府的沟通。",
       "tags": [
         "Prachachat党",
         "Wan Muhamad Noor Matha"
@@ -843,10 +911,10 @@
       "sentiment_score": 0.5,
       "policy_flag": true,
       "entities_json": "[\"National Telecom (NT)\", \"cloud\", \"artificial intelligence (AI)\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-17",
       "body_text": "State telecom enterprise National Telecom (NT) is targeting a return to profitability in fiscal 2029 by capitalising on its existing cloud and data centre businesses and planned artificial intelligence (AI) infrastructure.\n\n.sessol gnitarepo etipsed ,rotubirtnoc eunever tseggib sti sniamer ssenisub tenretni dnabdaorb ehT\n\n.ygetarts yrevocer sti ot lartnec era seicnega tnemnrevog niatrec yb dewo tbed eudrevo ni thab noillib 01 naht erom tcelloc ot stroffe dna slortnoc tsoc ,gnirutcurtser ecrofkrow stI\n\n.snoitcuder tsoc gnitarepo laitnatsbus htiw gnola ,erutcurtsarfni IA dennalp dna secivres duolc dna ertnec atad sti ni htworg regnorts hguorht ytilibatiforp eveihca ot smia TN taht tsoP kokgnaB eht dlot ,TN fo tnediserp ,anadnanavuH iahcapnaS loC\n\n.raey siht dekaep sessol sti seveileb TN .redivorp erutcurtsarfni latigid evititepmoc erom a otni rotarepo mocelet lanoitidart a morf flesti mrofsnart ot skees TN dias eH\n\n.yllaunna %52-02 yb dnapxe ot sessenisub owt eseht fo hcae stcepxe TN .eunever latot fo %02 yletamixorppa etubirtnoc yltnerruc sessenisub eht ,rehtegoT .dias iahcapnaS loC ,dnuoranrut sti dael lliw secivres duolc dna ertnec ataD\n\n.raey siht thab noillib 01 dnuora ot tnelaviuqe ,eunever latot fo %55-05 yletamixorppa setubirtnoc ssenisub tenretni dnabdaorb ehT\n\n.TN mrof ot 1202 ni degrem erew seicnega etats owt ehT .moceleT TAC dna TOT morf detirehni nedrub lanoitarepo dna erutcurts tsoc sti ot eud segnellahc ytilibatiforp ecaf ot seunitnoc ssenisub tenretni dnabdaorb eht ,noitubirtnoc elbaezis sti etipseD\n\n.weiver lanif a gnidnep ssol sti esolcsid ot denilced eh tub ,detcepxe naht retteb saw raey siht fo shtnom 01 tsrif eht revo ecnamrofrep s'TN dias iahcapnaS loC\n\n.dias iahcapnaS loC ,semmargorp tnemeriter ylrae sti fo noitelpmoc eht ot eud yltrap ,thab noillib 3 dnuora ot enilced ot ssol sti stcepxe TN ,raey txen roF\n\n.sevitaitini noitcuder-tsoc sti erofeb thab noillim 004-003 htiw derapmoc ,thab noillim 002 yletamixorppa ta desilibats sah ssol gnitarepo ylhtnom s'TN ,snoitarepo ssenisub lamron rednU\n\n.stsoc elbixelfni ylevitaler fo noitroporp laitnatsbus a htiw TN gnivael ,%03-02 rehtona stneserper noitaicerped tessa elihw ,erutidnepxe latot fo %55 yletamixorppa rof tnuocca sesnepxe eeyolpmE\n\n.dnuor tsetal eht ni gnitapicitrap seeyolpme 006 dnuora htiw ,009,9-008,9 yletamixorppa ot denilced ecrofkrow s'ynapmoc eht ,1 ceD no tceffe koot hcihw ,emmargorp tnemeriter ylrae sti fo esahp tsetal eht gniwolloF\n\n.tekram erutcurtsarfni latigid gnignahc yldipar a fo stnemeriuqer eht hctam ot seitilibapac lacinhcet dna ecrofkrow sti epahser nac TN rehtehw osla tub ,seeyolpme fo rebmun eht ylno ton si eussi eht dias iahcapnaS loC\n\n.raey tsal morf ylthgils pu ,thab 004-053 yletamixorppa ot devorpmi sah ssenisub tenretni dnabdaorb eht rof )UPRA( resu rep eunever ylhtnom egareva eht dias eH\n\n.segakcap ecivres retteb gnireffo yb ylralucitrap ,ssenisub dnabdaorb eht morf eunever esaercni ot moor llits si ereht seveileb iahcapnaS loC\n\n.remotsuc hcae morf eulav retaerg gnitareneg sdrawot noititepmoc ecirp morf tfihs a tcelfer lliw hcnual ehT .raey txen ylrae segakcap dnabdaorb devorpmi ecudortni ot snalp TN\n\n.dias eh ,snigram no hgiew ot eunitnoc noit",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"NT计划2029年通过云和AI实现盈利，依靠现有云和数据中心业务及AI基础设施。\", \"云和AI业务占NT收入的52%，未来两年计划进一步扩大。\", \"NT计划在2029年实现盈利，依赖于云和AI业务的增长。\", \"政府支持NT发展云和AI业务，以促进数字经济。\"]",
       "resolved_url": "",
       "body_zh": "国家电信企业National Telecom (NT) 计划通过利用现有的云和数据中心业务以及计划中的人工智能基础设施，在2029财年实现盈利。\n\nNT 通过云和数据中心业务以及计划中的人工智能基础设施实现盈利。\n\nNT 预计到2029年，通过其云和数据中心业务以及计划中的人工智能基础设施，将实现盈利。\n\nNT 计划通过其现有的云和数据中心业务以及计划中的人工智能基础设施实现盈利。\n\nNT 计划通过其现有的云和数据中心业务以及计划中的人工智能基础设施实现盈利。\n\nNT 的家庭债务占GDP比重为52%。NT 的家庭债务占GDP比重为2%。泰国国家经济与社会发展委员会预计，随着云和数据中心业务的发展，这一比例将下降。\n\n2005年到2019年，NT的净利润年复合增长率为55%左右。\n\n2022年，NT的营收为1202亿泰铢。TAC和TOT的净利润分别为120亿和110亿泰铢。\n\n2022年，NT的营收为1202亿泰铢，其云业务占总营收的55%左右。\n\n2022年，NT的云业务占总营收的30%左右，而其数字银行业务占总营收的20%左右。\n\n2023年，NT的净利润预计为40亿泰铢，2024年预计为30亿泰铢，2025年预计为20亿泰铢。\n\n2025年，NT的净利润预计为20亿泰铢，2026年预计为10亿泰铢，NT计划在2029年通过云和AI实现盈利。",
       "tags": [
@@ -878,65 +946,6 @@
       "local_image": "images/f5ff4499d7463cb1.jpg"
     },
     {
-      "id": "f620bb8023ede0a4",
-      "url": "https://www.msn.com/en-us/money/economy/thailand-shelves-2028-vat-rise-as-budget-plan-trims-deficit-by-17-1/ar-AA2jK0eD",
-      "source_id": "bing_trade",
-      "source_name": "bne IntelliNews",
-      "lang": "en",
-      "raw_title": "Thailand shelves 2028 VAT rise as budget plan trims deficit by 17.1%",
-      "raw_summary": "Spending rises 3.4% to THB3.915 trillion ($115.16bn) while the deficit falls to THB653bn ($19.2bn), or 3.02% of GDP. ・Public debt is projected to peak at 67.7% of GDP, under the 70% legal ceiling.",
-      "image_url": "https://www.bing.com/th?id=ONUT._8Gf-xvOSpFJnRBTK4rshw&pid=News&w=800&h=450&c=14",
-      "published_at": "2026-12-16T19:51:18+00:00",
-      "fetched_at": "2026-12-17T06:20:54.542456+00:00",
-      "category_hint": "economy",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "泰国2028年增值税计划搁置",
-      "summary": "泰国2028年预算计划将赤字削减17.1%，增值税计划被搁置，依靠更强的税收收入。",
-      "importance": 4,
-      "tags_json": "[\"泰国\", \"增值税\"]",
-      "shock_level": "medium",
-      "sentiment": "neutral",
-      "sentiment_score": 0.5,
-      "policy_flag": true,
-      "entities_json": "[\"泰国\", \"增值税\", \"预算\"]",
-      "first_shown_date": null,
-      "body_text": "・Spending rises 3.4% to THB3.915 trillion ($115.16bn) while the deficit falls to THB653bn ($19.2bn), or 3.02% of GDP.\n\n・Public debt is projected to peak at 67.7% of GDP, under the 70% legal ceiling.\n\n・Gross revenue beat its target by nearly THB46bn in the first two months of fiscal 2027.\n\n・Net revenue has to rise by about 8.7% for the plan to hold.\n\nThailand plans to cut its budget deficit by 17.1% in fiscal 2028 and has shelved a planned rise in value-added tax (VAT), counting on stronger tax receipts instead.\n\nSpending in the year starting October 1, 2027 is set at THB3.915 trillion ($115.16bn), up 3.4% on the current year, while the deficit falls by THB135bn to THB653bn, the government said in a statement on December 15 after a budget meeting chaired by Prime Minister Anutin Charnvirakul. Net revenue is forecast at THB3.262 trillion.\n\nFinance Minister Ekniti Nitithanprapas put the fiscal 2028 deficit at 3.02% of GDP, against 3.9% in the budget for fiscal 2027, and said there was no need for now to lift VAT from 7% in 2028. The medium-term fiscal plan for 2028-2031, approved by the cabinet the same day, keeps the goal of a deficit below 3% of GDP in fiscal 2029 and has public debt, including state enterprise debt, peaking at 67.7% of GDP, under the legal ceiling of 70%.\n\nThe plan the cabinet approved in November 2025 had public debt climbing to 69.4% of GDP by the end of fiscal 2027, and relied on lifting VAT to 8.5% in fiscal 2028 and 10% in fiscal 2030, a step Fitch Ratings warned in February might be hard to push through parliament . Fitch had cut the outlook on Thailand's 'BBB+' rating to negative in September 2025 and returned it to stable in September 2026.\n\nGross revenue beat its target by nearly THB46bn in October and November, the first two months of fiscal 2027, Ekniti told reporters on December 14. He credited corporate income tax, lifted by the 15% global minimum top-up tax, and VAT itself.\n\n'Higher goods prices and a weaker baht enabled both the Customs Department and the Revenue Department to significantly exceed their collection targets,' Anutin said.\n\nThe fiscal 2028 figures still ask a lot of the taxman. Net revenue has to rise by about 8.7% on the THB3 trillion budgeted for fiscal 2027 while spending grows by 3.4%, and two months of overshoot, partly on the back of a weak currency, is a thin base for that. Measured against GDP figures newly revised by the state planning agency, public debt already stands at 66-67% of GDP, Ekniti said, leaving little headroom under the ceiling if growth disappoints.\n\nThailand collects less than 15% of GDP in government revenue, against a regional average of 18% and 21% or more in OECD countries, according to Vinit Visessuvanapoom, director-general of the Fiscal Policy Office. He described a VAT rise as only one of several ways to close that gap, and said the new plan would for the first time set its baseline beside a scenario with extra revenue measures.\n\nCentral government budget deficit, fiscal years to September, THB bn. FY26-FY28 are planned figures. Source: Fiscal Policy Office via IntelliNews Lambda; Budget Bureau and Finance Ministry budget plans\n\nOn the spending side, agencies were",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "http://www.intellinews.com/thailand-shelves-2028-vat-rise-as-budget-plan-trims-deficit-by-17-1/",
-      "body_zh": "・支出增长3.4%，达到3.915万亿泰铢（约合115.16亿美元），而赤字降至6530亿泰铢（约合19.2亿美元），占GDP的3.02%。\n\n・公共债务预计将达到GDP的67.7%，低于70%的法律上限。\n\n・财政年度2027年前两个月，总收入比目标高出近460亿泰铢。\n\n・为了实现计划，净收入需要增长约8.7%。\n\n泰国计划在2028财政年度将预算赤字削减17.1%，并搁置了提高增值税（VAT）的计划，希望通过更强的税收收入来实现这一目标。\n\n10月1日开始的财政年度支出定为3.915万亿泰铢（约合115.16亿美元），比当前年度增长3.4%，政府在12月15日由总理阿努廷·参威拉军主持的预算会议上宣布了这一消息。预计净收入为3.262万亿泰铢。\n\n财政部长埃克尼蒂·尼提他纳蓬将2028财年的财政赤字定为GDP的3.02%，低于2027财年预算中的3.9%，并表示目前没有提高2028财年的增值税至7%的必要。内阁当天批准的2028-2031中期财政计划仍设定了2029财年财政赤字低于GDP的3%的目标，并将包括国有企业债务在内的公共债务峰值控制在GDP的67.7%，不超过法律规定的70%上限。\n\n内阁在2025年11月批准的计划中预计到2027财年末公共债务将升至GDP的69.4%，并依赖于2028财年将增值税提高至8.5%，2030财年提高至10%。标普全球评级公司在2022年2月警告称，这一步骤可能难以在议会通过。标普全球评级公司在2025年9月下调了泰国的‘BBB+’评级展望至负面，但在2026年9月将其恢复为稳定。\n\n埃克尼蒂在12月14日对记者说，2027财年的前两个月，即10月和11月，税收总收入超额完成了近46亿泰铢的目标。他归功于企业所得税的增加，这是全球最低税率15%的补充税所致，以及增值税本身。\n\n阿努廷说：‘更高的商品价格和较弱的泰铢使海关和税务部门能够显著超出其收入目标。’\n\n埃克尼蒂表示，2028财年的财政数据对税务部门仍提出了很高的要求。净收入需要在预算为3万亿泰铢的2027财年基础上增长约8.7%，而支出增长3.4%，两个月的超额收入，部分得益于较弱的货币，为这一目标提供了薄弱的基础。根据国家计划委员会最新修订的GDP数据，公共债务已经达到了GDP的66-67%，如果经济增长令人失望，将几乎没有余地在法律规定的上限之下。\n\n泰国政府收入占GDP的比例不到15%，而区域平均水平为18%，经合组织国家则为21%或以上，财政政策办公室主任维尼特·维塞苏瓦潘表示。他称增值税上调只是缩小这一差距的几种方法之一，并表示新计划首次将基线与额外收入措施的场景并列。",
-      "tags": [
-        "泰国",
-        "增值税"
-      ],
-      "entities": [
-        "泰国",
-        "增值税",
-        "预算"
-      ],
-      "detail_points": [
-        "泰国2028年预算赤字计划削减17.1%，搁置增值税上调计划。",
-        "2028年预算赤字占GDP的3.02%，低于2027年的3.9%。",
-        "政府预计2028年税收收入将增长8.7%，以维持财政计划。",
-        "泰国政府计划将公共债务控制在GDP的67.7%以内，低于70%的法定上限。"
-      ],
-      "direct_url": "http://www.intellinews.com/thailand-shelves-2028-vat-rise-as-budget-plan-trims-deficit-by-17-1/",
-      "related_sources": [
-        {
-          "source_name": "bne IntelliNews",
-          "url": "https://www.msn.com/en-us/money/economy/thailand-shelves-2028-vat-rise-as-budget-plan-trims-deficit-by-17-1/ar-AA2jK0eD"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "f620bb8023ede0a4"
-      ],
-      "local_image": "images/f620bb8023ede0a4.jpg"
-    },
-    {
       "id": "85317ffc49e7702f",
       "url": "https://www.msn.com/en-us/money/economy/thailand-approves-50-export-duty-on-some-scrap-metal/ar-AA2jJDGa",
       "source_id": "bing_trade",
@@ -961,10 +970,10 @@
       "sentiment_score": 0.3,
       "policy_flag": true,
       "entities_json": "[\"泰国\", \"铁\", \"钢\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-17",
       "body_text": "BANGKOK, Dec 17 (Reuters) - Thailand's cabinet has approved an export duty of 50% on iron, steel, copper and aluminum scrap, the Customs Department said on Thursday.\n\n• The measure is aimed at securing raw materials for domestic industries, reducing scrap exports and supporting local manufacturers, it said in a statement\n\n• The duty will be in effect for a period of one year from when it is formally announced\n\n• Stainless steel scrap and other types of metal scrap are excluded from the duty, it said\n\n• The measure also seeks to discourage imports of metal scrap for processing and re-export, which can leave hazardous waste and cause environmental pollution, it said\n\n• From 2024-2026, Thailand exported an average of about 1.42 million tons annually of the metal scrap for which the 50% duty is now being applied, the department said\n\n• Domestic supplies remained insufficient to meet industrial demand, it added\n\n• The department and the finance ministry will monitor the measure's impact over the one-year period and consider appropriate duty rates thereafter\n\n(Reporting by Orathai Sriring and Kitiphong Thaichareon; Editing by Martin Petty)",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"泰国批准50%关税出口铁、钢、铜和铝废金属，为期一年，以保障国内工业原料供应并减少废金属出口。\", \"不锈钢废金属和其他类型金属废金属不包括在关税内。\", \"此举旨在减少金属废料进口加工后再出口，避免环境污染。\", \"2024-2026年，泰国平均每年出口约142万吨相关废金属。\"]",
       "resolved_url": "",
       "body_zh": "曼谷，12月17日（路透社） - 泰国内阁已批准对废铁、废钢、废铜和废铝出口征收50%的关税，泰国海关部门在周四的声明中表示。\n\n• 该措施旨在确保国内工业所需的原材料，减少废料出口，并支持当地制造商，声明中如此表示。\n\n• 该关税将从正式宣布之日起生效一年。\n\n• 该声明还表示，不锈钢废料和其他类型的金属废料将不征收此关税。\n\n• 该措施还旨在遏制进口金属废料进行加工和再出口的行为，这可能会留下有害废物并造成环境污染。\n\n• 该部门表示，从2024年至2026年，泰国每年平均出口约142万吨现在被征收50%关税的金属废料。\n\n• 国内供应仍不足以满足工业需求，该部门补充道\n\n• 该部门和财政部将在一年期间监控该措施的影响，并在之后考虑适当的关税税率",
       "tags": [
@@ -1025,10 +1034,10 @@
       "sentiment_score": 0.3,
       "policy_flag": true,
       "entities_json": "[\"泰国\", \"总理\", \"最高法院\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-17",
       "body_text": "BANGKOK, Thailand – Prime Minister Anutin Charnvirakul has assigned Deputy Prime Minister Pakorn Nilprapunt to coordinate with the Supreme Court and seek clearer guidance on procedures for public lawsuits involving alleged corruption and misconduct by government officials.\n\nSpeaking at Government House on December 15, Anutin said the Cabinet had discussed the Supreme Court President’s 2026 guidance on balancing individual rights with the effective prosecution of corruption and misconduct cases. Ministers had been informed of the judiciary’s recommendations and were expected to follow them as far as possible, while keeping the interests of the public and the country in mind.\n\nAnutin said Pakorn had been asked to examine whether existing regulations, official procedures, Cabinet resolutions or even legislation needed to be amended to bring government operations into line with the court’s guidance. He said uncertainty over the rules could make ministers and officials reluctant to make decisions, potentially slowing government work. If changes were necessary, the government should consider them to ensure consistent practices.\n\nAsked whether the guidance reflected concerns that the government and its agencies held too much power, Anutin rejected that interpretation. He said ministers had earned parliamentary support by answering opposition questions with evidence, facts and an honest explanation of their decisions.\n\nA source at the Cabinet meeting told Isra News Agency that Anutin had raised the issue because of concerns that ministers could face lawsuits over almost every decision, potentially affecting the administration of government.\n\nThe source said the Prime Minister wanted clearer procedures so officials could understand when decisions made for legitimate administrative reasons might expose them to legal action. Without greater certainty, the source added, officials could become hesitant to carry out their duties.\n\nAlternative headline with a sharper angle:",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"泰国总理阿努廷指派副总理协调最高法院，寻求对涉及官员腐败诉讼程序的澄清。\", \"内阁讨论了最高法院关于平衡个人权利与有效打击腐败程序的2026年指导方针。\", \"政府将审查现有法规、官方程序、内阁决议甚至立法是否需要调整以符合法院指导。\", \"总理希望减少决策不确定性，确保政府运作一致。\"]",
       "resolved_url": "https://www.pattayamail.com/thailandnews/thai-pm-seeks-supreme-court-clarity-over-corruption-lawsuits-against-officials-575092",
       "body_zh": "曼谷，泰国 – 泰国总理阿努廷·参威拉军已指派副总理帕孔·尼勒帕蓬与最高法院协调，并寻求对涉及政府官员涉嫌腐败和不当行为的公众诉讼程序的更清晰指导。\n\n阿努廷于12月15日在政府大厦发表讲话时表示，内阁讨论了最高法院院长2026年的指导意见，该指导意见旨在平衡个人权利与有效打击腐败和不当行为案件之间的关系。部长们已被告知司法部门的建议，并应尽可能遵循这些建议，同时考虑到公众和国家的利益。\n\n阿努廷表示，帕孔被要求审查现有法规、官方程序、内阁决议甚至立法是否需要修改，以使政府运作与法院的指导意见保持一致。他指出，规则的不确定性可能会使部长和官员们不愿做出决定，从而可能减缓政府工作。如果需要进行修改，政府应考虑这些修改以确保一致的做法。\n\n当被问及该指导意见是否反映了政府及其机构拥有过多权力的担忧时，阿努廷否定了这一解释。他表示，部长们通过用证据、事实和诚实的解释回答反对派的问题，赢得了议会的支持。\n\n内阁会议的一名消息人士告诉以色列新闻社，阿努廷提出这一问题是因为担心部长们几乎每个决定都可能面临诉讼，这可能影响政府的运作。\n\n消息人士表示，总理希望有更清晰的程序，以便官员们能够理解哪些出于合法行政原因做出的决定可能会使他们面临法律诉讼。消息人士补充说，缺乏更大的确定性，官员们可能会犹豫不决，不愿履行其职责。\n\n泰国总理寻求最高法院对官员腐败诉讼的澄清",
       "tags": [
@@ -1060,124 +1069,6 @@
       "local_image": "images/de9f854b029e09e0.jpg"
     },
     {
-      "id": "3451a0733d2c766c",
-      "url": "https://fulcrum.sg/article/commentaries/can-thailand-re-invent-its-innovation-economy/",
-      "source_id": "bing_policy",
-      "source_name": "Fulcrum",
-      "lang": "en",
-      "raw_title": "Can Thailand Boost its Innovation Economy?",
-      "raw_summary": "Thailand needs to spur domestic innovation to power new engines of growth. But a lack of consistency and political will has hampered such efforts.",
-      "image_url": "https://www.bing.com/th?id=ONUT.a6iyl0hLIIkcA-6DdtBCcQ&pid=News&w=800&h=450&c=14",
-      "published_at": "2026-12-16T16:00:00+00:00",
-      "fetched_at": "2026-12-17T06:20:54.542456+00:00",
-      "category_hint": "politics",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "泰国能否推动创新经济？",
-      "summary": "泰国高等教育部长在科技发展局和泰国科技园区听取简报，强调需推动国内创新以促进经济增长，但缺乏一致性和政治意愿阻碍了努力。",
-      "importance": 4,
-      "tags_json": "[\"Yodchanan Wongsawat\", \"National Science and Technology Development Agency\"]",
-      "shock_level": "medium",
-      "sentiment": "neutral",
-      "sentiment_score": 0.3,
-      "policy_flag": true,
-      "entities_json": "[\"Yodchanan Wongsawat\", \"National Science and Technology Development Agency\", \"Thailand Science Park\"]",
-      "first_shown_date": null,
-      "body_text": "HOME ARTICLES Can Thailand Boost its Innovation Economy?\n\nHigher Education, Science, Research and Innovation Minister Yodchanan Wongsawat listens to a briefing during his visit to the National Science and Technology Development Agency and the Thailand Science Park. (Photo by Pattarapong Chatpattarasill / Bangkok Post / Bangkok Post via AFP)\n\nThailand needs to spur domestic innovation to power new engines of growth. But a lack of consistency and political will has hampered such efforts.\n\nThailand’s economy has experienced a sustained slowdown over the past decade. As the country’s economic productivity has stagnated, Thai policymakers have long recognised that building a new development model would require a transition to an innovation-driven economy. However, a lack of government continuity and political will has hampered these efforts.\n\nIn the past decade, Thailand’s best shot at a sustained effort to foster innovation-building policies came during Prime Minister Prayut Chan-o-cha’s government. His eight-year tenure after the 2014 military coup provided much-needed continuity, and he faced fewer veto players compared to elected governments. The Prayut government launched an effort to develop “S-curve” industries in the Eastern Economic Corridor (EEC) that would form the backbone of Thailand’s industrial transformation. This area includes Wangchan Valley, a scientific education and innovation hub that was dubbed Thailand’s Silicon Valley.\n\nThe Prayut government formed the Ministry of Higher Education, Science, Research and Innovation (MHESI) in 2019. The new entity brought together previously isolated research agencies scattered across the Thai bureaucracy under the same ministry. To its credit, the ministry has successfully consolidated Thailand’s R&D spending under its direction and has pushed for greater commercialisation of Thai academic research by permitting the establishment of university holding companies. It has also established thematic programme management units (PMUs) which align research funding with state-designated missions.\n\nYet the ministry still faces challenges. In the author’s interviews with ministry insiders, MHESI has struggled from the start with internal bureaucratic rivalries (even over what the ministry should be named), policy buy-in from academics and other political actors. In addition, MHESI’s Office of the National Higher Education, Science, Research and Innovation Policy Council (NXPO), which is supposed to drive Thailand’s innovation strategy, has only convened 18 times over six years. The prime minister, who chairs the council, attended only three such meetings during that period.\n\nDespite the efforts of the Prayut government and successive administrations, Thailand is still struggling to fully establish its status as an innovation-driven economy. In the World Intellectual Property Organization’s Global Innovation Index (GII), which ranks countries according to their innovation performance, Thailand’s ranking in 2026 remains at 44 th — exactly where it was in 2020 — after some modest gains earlier in the decade. Thailand had previously set a goal to rank among the top 30 in the GII by 2030.\n\nSince the Prayut",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "泰国能否推动创新经济？\n\n高等教育、科学、研究与创新部长约查南·翁查纳曼在访问国家科学与技术发展局和泰国科学园期间听取简报。（图片来源：巴里拉蓬·查帕塔拉萨利 / 泰国邮报 / 泰国邮报经法新社授权）\n\n泰国需要推动国内创新以驱动新的经济增长引擎。但由于缺乏连贯性和政治意愿，这些努力受到了阻碍。\n\n过去十年，泰国经济经历了持续放缓。随着该国经济生产力停滞不前，泰国政策制定者早就认识到，要建立新的发展模式，就需要向创新驱动型经济转型。然而，缺乏政府连贯性和政治意愿阻碍了这些努力。\n\n在过去的十年里，泰国在推动持续创新政策方面最好的机会出现在巴育·占奥查总理的政府期间。他八年的任期始于2014年军事政变之后，为政府提供了急需的连贯性，并且相比选举政府，他面临的否决者较少。巴育政府启动了在泰国东部经济走廊（EEC）发展“S曲线”产业的努力，这些产业将成为泰国工业转型的支柱。该区域包括王甘谷，一个被称为泰国硅谷的科学教育和创新中心。\n\n巴育政府在2019年成立了高等教育、科学、研究与创新部（MHESI）。新的实体将分散在泰国官僚体系中的研究机构整合到了同一个部门下。值得称赞的是，该部门成功地将泰国的研发支出集中在其领导下，并推动了泰国学术研究的商业化，允许建立大学控股公司。此外，该部门还建立了主题项目管理单位（PMUs），将研究资金与国家指定的任务对齐。\n\n然而，该部仍然面临挑战。在作者与该部内部人士的访谈中，MHESI 从一开始就深受内部官僚竞争之苦（甚至包括该部应命名为什么），以及学术界和其他政治行为者对政策的支持不足。此外，负责推动泰国创新战略的国家高等教育、科学、研究与创新政策委员会（NXPO）办公室，在六年间仅召开过18次会议。该委员会主席、总理，在此期间仅出席了三次会议。\n\n尽管帕拉育政府及其继任政府的努力，泰国仍难以完全确立其作为创新驱动型经济体的地位。根据世界知识产权组织的全球创新指数（GII），该指数根据各国的创新表现进行排名，泰国在2026年的排名仍然停留在第44位——与2020年相同——尽管在本世纪初有一些小幅提升。泰国此前曾设定目标，希望到2030年跻身GII排名前30位。\n\n自帕拉育以来",
-      "tags": [
-        "Yodchanan Wongsawat",
-        "National Science and Technology Development Agency"
-      ],
-      "entities": [
-        "Yodchanan Wongsawat",
-        "National Science and Technology Development Agency",
-        "Thailand Science Park"
-      ],
-      "detail_points": [
-        "泰国需要推动国内创新以促进经济增长。",
-        "过去十年，泰国经济持续放缓，创新经济转型受挫。",
-        "2014年政变后，普拉育政府推动东部经济走廊的创新产业发展。",
-        "成立高等教育、科学、研究与创新部，整合科研机构，推动科研商业化。"
-      ],
-      "direct_url": "https://fulcrum.sg/article/commentaries/can-thailand-re-invent-its-innovation-economy/",
-      "related_sources": [
-        {
-          "source_name": "Fulcrum",
-          "url": "https://fulcrum.sg/article/commentaries/can-thailand-re-invent-its-innovation-economy/"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "3451a0733d2c766c"
-      ],
-      "local_image": "images/3451a0733d2c766c.jpg"
-    },
-    {
-      "id": "16d67518ca5f99f9",
-      "url": "https://fintechnews.sg/144143/thailand/thailand-foreign-banks-regulatory-reforms/",
-      "source_id": "bing_policy",
-      "source_name": "FintechNewsSG",
-      "lang": "en",
-      "raw_title": "Foreign Banks in Thailand Could See Fewer Restrictions by Early 2027",
-      "raw_summary": "Thailand may ease rules for existing foreign banks by early 2027 as its central bank considers granting additional banking licences.",
-      "image_url": "https://www.bing.com/th?id=ONUT.ibbgenIUg-FOjR8I4_-RKw&pid=News&w=800&h=450&c=14",
-      "published_at": "2026-12-16T16:00:00+00:00",
-      "fetched_at": "2026-12-17T06:20:54.542456+00:00",
-      "category_hint": "politics",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "泰国可能在2027年前放宽对外银行限制",
-      "summary": "泰国央行考虑在2027年前放宽对外银行限制，可能发放更多银行牌照。",
-      "importance": 4,
-      "tags_json": "[\"泰国\", \"央行\"]",
-      "shock_level": "medium",
-      "sentiment": "neutral",
-      "sentiment_score": 0.3,
-      "policy_flag": true,
-      "entities_json": "[\"泰国\", \"央行\", \"对外银行\"]",
-      "first_shown_date": null,
-      "body_text": "Thailand may ease rules for existing foreign banks by early 2027 as its central bank considers granting additional banking licences.",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "泰国可能在2027年前放宽对外银行限制，因为其央行正在考虑发放更多的银行牌照。",
-      "tags": [
-        "泰国",
-        "央行"
-      ],
-      "entities": [
-        "泰国",
-        "央行",
-        "对外银行"
-      ],
-      "detail_points": [
-        "泰国可能在2027年前放宽对外银行限制，允许更多外资银行获得牌照。",
-        "泰国政府正考虑对外资银行的现有规则进行放宽。",
-        "放宽外资银行限制旨在促进泰国金融市场的开放与竞争。",
-        "此举可能吸引更多外资银行进入泰国市场，增加金融产品和服务的多样性。"
-      ],
-      "direct_url": "https://fintechnews.sg/144143/thailand/thailand-foreign-banks-regulatory-reforms/",
-      "related_sources": [
-        {
-          "source_name": "FintechNewsSG",
-          "url": "https://fintechnews.sg/144143/thailand/thailand-foreign-banks-regulatory-reforms/"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "16d67518ca5f99f9"
-      ],
-      "local_image": "images/16d67518ca5f99f9.jpg"
-    },
-    {
       "id": "e9b737537c6dcd5e",
       "url": "https://www.bangkokpost.com/business/general/3373871/data-centres-face-tighter-location-rules",
       "source_id": "bangkokpost_biz",
@@ -1202,10 +1093,10 @@
       "sentiment_score": 0.7,
       "policy_flag": true,
       "entities_json": "[\"泰国政府\", \"工业地产开发商\", \"电力供应商\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-17",
       "body_text": "Thailand's rapidly expanding data centre industry has prompted the government to tighten regulatory oversight while creating new business opportunities for industrial estate developers, power suppliers and companies providing cooling solutions.\n\n.saparpnahtitiN itinkE retsiniM ecnaniF ot gnidrocca ,stcapmi latnemnorivne esiminim ot noitceles etis no snoitaluger gnidulcni ,tnempoleved ertnec atad rof sdradnats muminim gnicudortni yb cilbup eht erussaer ot stnaw tnemnrevog ehT\n\n.WM02 naht erom ot sttawagem 5.0 morf gnignar ,noitpmusnoc yticirtcele rieht no desab seirogetac neves otni sertnec atad yfissalc seitirohtua ,tnempoleved ertnec atad no noituloser tenibac eht rednU\n\n.senoz lairtsudni detangised nihtiw detacol eb ot deriuqer eb lliw WM02 naht erom gnimusnoc seitilicaF\n\n.seitinummoc laitnediser morf yawa detautis era sertnec atad elacs-egral taht gnirusne ,stnemeriuqer gninoz eht ecrofne yltcirts lliw noitartsinimdA natiloporteM kokgnaB ehT\n\n.stcejorp ertnec atad egral rof elbatius dnal lairtsudni rof dnamed evird ot detcepxe si ycilop eht sa ,snoitaluger eht morf tifeneb ot dnats noitaroproC atamA dna noitaroproC AHW sa hcus srepoleved etatse lairtsudni rojam taht dias srevresbo yrtsudnI\n\n.snoitacilppa )IA( ecnegilletni laicifitra rof desu esoht ylralucitrap ,smetsys gnitupmoc ecnamrofrep-hgih yb detareneg taeh eht ot eud yticapac gnilooc tnacifingis eriuqer osla sertnec atad ,sdeen yticirtcele laitnatsbus rieht dnoyeB\n\n.seigolonhcet gnilooc decnavda dna retaw rof dnamed gnisaercni ,smetsys gnitupmoc lanoitnevnoc naht taeh erom ylbaredisnoc ecudorp ,stinu gnissecorp scihparg htiw desu esoht yllaicepse ,srevres IA ,IA dna ygrenE no troper laiceps )AEI( s'ycnegA ygrenE lanoitanretnI eht ot gnidroccA\n\n.dtL dnaliahT fo ynapmoC llehS gnidulcni ,seigolonhcet detaler dna sdiulf gnilooc fo srerutcafunam rof seitinutroppo gnitaerc si dnert ehT\n\n.stnemnorivne gnitupmoc ytisned-hgih ni ycneiciffe ygrene dna ecnamrofrep gnivorpmi ta demia ,smetsys gnilooc diuqil tcerid rof dengised tnalooc wen a dehcnual yltnecer llehS\n\n.stroper yrtsudni ot gnidrocca ,seigrenElatoT dna norvehC ,liboMnoxxE edulcni tekram snoitulos gnilooc eht ni evitca seinapmoc ygrene labolg rehtO\n\n.tnemtsevnI fo draoB eht fo lareneg-yraterces ,idkusareetsdrehT tiraN dias ,stcejorp ertnec atad 75 rof segelivirp noitomorp tnemtsevni devorppa sah dnaliahT\n\n.egats noitaraperp tnemtsevni eht ni era 02 rehtona dna stimrep noitcurtsnoc deviecer evah 02 ,snoitarepo decnemmoc ydaerla evah stcejorp 71 ,latot eht fO\n\n.seigolonhcet latigid dna gnitupmoc IA ,secivres duolc rof dnamed gnisir yb nevird ,buh erutcurtsarfni latigid lanoiger a sa elor gniworg s'dnaliahT sthgilhgih tnemtsevni fo xulfni deunitnoc ehT\n\nUnlimited reading Access every story.\n\nFewer ads Enjoy a cleaner reading experience.\n\nPremium content Access exclusive stories, reports & e-books.\n\nBKP Club privileges Exclusive member rewards.",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"泰国数据中心行业监管趋严，政府加强监管以确保行业健康发展。\", \"政府鼓励工业地产开发商、电力供应商和冷却解决方案提供商参与数据中心建设。\", \"WM02项目推动数据中心行业快速发展，成为新的经济增长点。\", \"泰国政府通过多种方式支持数据中心行业，包括提供税收优惠和基础设施支持。\"]",
       "resolved_url": "",
       "body_zh": "泰国迅速扩张的数据中心行业促使政府加强监管，同时为工业区开发商、电力供应商和冷却解决方案提供商创造了新的商业机会。\n\n工业区开发商、电力供应商和冷却解决方案提供商将受益于政府对数据中心行业的监管加强和新业务机会的创造。\n\nWM02项目启动了5.0阶段，标志着泰国数据中心行业的进一步发展和投资热情。\n\n随着WM02项目的推进，数据中心行业内的冷却技术得到了广泛应用。\n\n数据中心行业的增长推动了冷却解决方案的市场需求，同时也促进了泰国能源、银行与基建龙头CP集团等公司的业务扩展。\n\n泰国能源、银行与基建龙头CP集团等公司正在利用冷却技术的发展，推动其在数据中心行业的业务扩展和技术应用。\n\n泰国央行（Bank of Thailand, BOT）和泰国投资促进委员会（BOI）正在加强对数据中心行业的监管，特别是针对数据隐私和安全方面。\n\n随着数据中心行业的发展，泰国国家经济与社会发展委员会（NESDC）和泰国证券交易委员会（SEC Thailand）也在密切关注，特别是针对数据安全和隐私保护方面，以确保行业健康发展。\n\n泰国能源集团（CP Group）、海湾集团（Gulf）和意大利-泰国公司（Italian-Thai, ITD）等大型企业也在积极布局数据中心行业，以抓住这一领域的增长机会。\n\n随着数据中心行业的快速发展，泰国国家经济与社会发展委员会（NESDC）和泰国证券交易委员会（SEC Thailand）也在关注数据中心行业的能耗问题，特别是针对数据中心的能源效率和环保措施。\n\n泰国央行（Bank of Thailand, BOT）和泰国投资促进委员会（BOI）也在推动数据中心行业的可持续发展，特别是针对数据中心的绿色能源使用和环保措施。\n\n泰国国家经济与社会发展委员会（NESDC）和泰国投资促进委员会（BOI）正在制定相关政策，以促进数据中心行业的健康发展，特别是针对数据中心的绿色能源使用和环保措施。",
       "tags": [
@@ -1261,10 +1152,10 @@
       "sentiment_score": 0.5,
       "policy_flag": true,
       "entities_json": "[\"皇家酒店（泰国）有限公司\", \"GROREIT\", \"泰国证券交易所\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-17",
       "body_text": "Royal Orchid Hotel (Thailand) Plc (ROH) faces potential delisting from the Stock Exchange of Thailand as its legal dispute with Grande Royal Orchid Hospitality Real Estate Investment Trust (GROREIT) over the Royal Orchid Sheraton Hotel & Towers heads to court on Dec 21.",
       "summary_basis": "snippet",
-      "detail_zh": "",
+      "detail_zh": "[\"皇家酒店法律纠纷将进入法庭，涉及与GROREIT的争议。\", \"纠纷集中在皇家orchid酒店及塔楼的产权问题上。\", \"案件将于12月21日开庭，可能影响皇家酒店的上市地位。\", \"此次法律纠纷可能对泰国酒店业产生负面影响，引发投资者关注。\"]",
       "resolved_url": "",
       "body_zh": "皇家酒店（泰国）公共有限公司（ROH）可能面临从泰国证券交易所退市的风险，因为该公司与 Grande Royal Orchid 住宿及房地产投资信托（GROREIT）关于皇家orchid雪松酒店及塔楼的法律纠纷将于12月21日提交法庭审理。",
       "tags": [
@@ -1320,7 +1211,7 @@
       "sentiment_score": 0.3,
       "policy_flag": false,
       "entities_json": "[\"泰国\", \"PM2.5\", \"污染\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-17",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -1374,10 +1265,10 @@
       "sentiment_score": 0.3,
       "policy_flag": true,
       "entities_json": "[\"Shuffle.com\", \"泰国检方\", \"泰国警方\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-17",
       "body_text": "A nine-member prosecution team will join cyber police in investigating the online gambling website Shuffle.com after the attorney-general determined the case involved offences committed outside Thailand.",
       "summary_basis": "snippet",
-      "detail_zh": "",
+      "detail_zh": "[\"九人检方团队将加入网络警察调查 Shuffle.com 网络赌博网站\", \"案件涉及泰国境外犯罪行为\", \"调查旨在打击网络赌博活动\"]",
       "resolved_url": "",
       "body_zh": "检方将加入网络警察，共同调查 Shuffle.com 这个在线赌博网站，因为总检察长认定该案涉及在泰国境外实施的犯罪行为。",
       "tags": [
@@ -1432,10 +1323,10 @@
       "sentiment_score": 0.6,
       "policy_flag": true,
       "entities_json": "[\"工业部\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-17",
       "body_text": "The Industry Ministry plans to tighten industrial waste controls through legal reforms and expanded use of digital tracking technology to close regulatory loopholes and prevent illegal dumping.",
       "summary_basis": "snippet",
-      "detail_zh": "",
+      "detail_zh": "[\"工业部计划通过法律改革和数字追踪技术加强工业废物控制\", \"旨在关闭监管漏洞，防止非法倾倒\", \"措施包括法律改革和数字技术应用\"]",
       "resolved_url": "",
       "body_zh": "工业部计划通过法律改革和扩大使用数字追踪技术来加强工业废物控制，以关闭监管漏洞并防止非法倾倒。",
       "tags": [
@@ -1463,6 +1354,114 @@
       "local_image": "images/0376b7a0761682fb.jpg"
     },
     {
+      "id": "903112c7532ec45e",
+      "url": "https://www.kaohooninternational.com/markets/596647",
+      "source_id": "kaohoon_en",
+      "source_name": "Kaohoon 泰国证券财经",
+      "lang": "en",
+      "raw_title": "STA Receives Fair Workforce Practices Award From Apollo Tyres, Reinforcing International Standards in Labor Management",
+      "raw_summary": "Sri Trang Agro-Industry Public Company Limited (SET: STA), the world’s largest fully integrated natural rubber enterprise and Thailand’s leading rubber glove manufacturer, receives the “Fair Workforce Practices Award” from Apollo Tyres Ltd., an international tire manufacturer, at the Apollo Tyres Sustainable Procurement Summit and Awards 2026, held recently. The award reflects STA’s success and commitment […] The post STA Receives Fair Workforce Practices Award From Apollo Tyres, Reinforcing International Standards in Labor Management appeared first on KAOHOON INTERNATIONAL .",
+      "image_url": "https://www.kaohooninternational.com/wp-content/uploads/2026/12/STA_2026-12-17_news.jpg",
+      "published_at": "2026-12-17T09:39:24+00:00",
+      "fetched_at": "2026-12-17T10:50:21.185079+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "society",
+      "title": "斯里兰甘工业获得公平劳动力实践奖，提升劳工管理标准",
+      "summary": "斯里兰甘工业获得Apollo Tyres颁发的公平劳动力实践奖，表彰其在提升员工福利、促进员工参与和培养可持续公平工作文化方面的努力。",
+      "importance": 3,
+      "tags_json": "[\"Sri Trang Agro-Industry Public Company Limited\", \"Apollo Tyres\"]",
+      "shock_level": "low",
+      "sentiment": "positive",
+      "sentiment_score": 0.6,
+      "policy_flag": false,
+      "entities_json": "[\"Sri Trang Agro-Industry Public Company Limited\", \"Apollo Tyres\", \"Fair Workforce Practices Award\"]",
+      "first_shown_date": null,
+      "body_text": "Sri Trang Agro-Industry Public Company Limited (SET: STA ), the world’s largest fully integrated natural rubber enterprise and Thailand’s leading rubber glove manufacturer, receives the “Fair Workforce Practices Award” from Apollo Tyres Ltd., an international tire manufacturer, at the Apollo Tyres Sustainable Procurement Summit and Awards 2026, held recently.\n\nThe award reflects STA’s success and commitment to raising its workforce management standards, promoting employee well-being, empowering its people, and fostering a sustainable, equitable workplace culture.\n\nMr. Veerasith Sinchareonkul, Chief Executive Officer of Sri Trang Agro-Industry Public Company Limited, said, “Business sustainability begins with valuing people and creating a fair working environment for everyone. Receiving the Fair Workforce Practices Award from Apollo Tyres is a source of great pride for the Sri Trang family and reflects our genuine commitment to raising employee care standards in accordance with international human rights principles. We believe that when employees enjoy a good quality of life and are able to grow steadily together with the organization, they become a vital force in strengthening Thailand’s natural rubber supply chain and earning the long-term trust of business partners worldwide.”\n\nThis achievement is in line with STA’s business policy, which upholds human rights and fair labor practices. The company has established human rights and non-discrimination policies covering respect for labor rights, the prevention of child labor and forced labor, the promotion of equal opportunities, and the provision of transparent grievance mechanisms and remedies for affected parties. These policies are guided by international frameworks, including the United Nations Guiding Principles on Business and Human Rights (UNGPs) and the practices of the International Labor Organization (ILO).\n\nIn addition, STA continues to improve employee well-being and capabilities through fair compensation and benefits, skills development and career advancement opportunities, as well as initiatives to support employees’ physical and mental health. As a result, in 2025, the company’s employee well-being and engagement survey recorded a score of 86.79%, exceeding its target of 85%. At the same time, STA has strengthened its labor audit standards to align with international practices. Sri Trang Agro-Industry Public Company Limited’s Phitsanulok branch, a subsidiary, has passed an assessment based on the ILO’s 11 Indicators of Forced Labour, reflecting the company’s commitment to preventing forced labor risks and genuinely protecting labor rights.\n\nApollo Tyres Ltd. is an international tire manufacturer that places great importance on developing a sustainable supply chain. The company aims to raise its business partners’ operating standards in environmental, social, and governance (ESG) areas through collaboration with raw material suppliers, promoting responsible business practices and creating shared value throughout the supply chain. Receiving the Fair Workforce Practices Award from Apollo Tyres not only affirms STA’s excellence in workforce management but also serves as an important",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "斯里兰甘工业公共有限公司（SET: STA），作为全球最大的天然橡胶综合企业以及泰国领先的橡胶手套制造商，近日在阿波罗轮胎有限公司举办的阿波罗轮胎可持续采购峰会暨颁奖典礼2026上获得了“公平劳动力实践奖”。\n\n该奖项反映了斯里兰甘工业在提升劳动力管理标准、促进员工福祉、赋能员工以及培养可持续、公平的工作场所文化方面的成功和承诺。\n\n斯里兰甘工业首席执行官维拉西特·辛查雷翁库尔先生表示：“企业可持续发展始于重视人和创造公平的工作环境。从阿波罗轮胎获得公平劳动力实践奖，对我们斯里兰甘家族来说是一份巨大的荣耀，这反映了我们对按照国际人权原则提高员工关怀标准的真诚承诺。我们相信，当员工能够享受高质量的生活并与组织共同稳步发展时，他们将成为加强泰国天然橡胶供应链和赢得全球商业伙伴长期信任的重要力量。”\n\n这一成就符合斯里兰甘工业的人权和公平劳动实践企业政策。公司制定了涵盖尊重劳动权利、防止童工和强迫劳动、促进平等机会以及提供透明申诉机制和救济措施的人权和非歧视政策。这些政策遵循了包括联合国《企业与人权指导原则》（UNGPs）和国际劳工组织（ILO）实践在内的国际框架。\n\n此外，斯里兰甘工业继续通过公平的薪酬和福利、技能发展和职业晋升机会以及支持员工身心健康的各种举措来提高员工的福祉和能力。因此，2025年，公司的员工福祉和参与度调查得分为86.79%，超过了85%的目标。同时，斯里兰甘工业加强了劳动审计标准，使其与国际实践保持一致。斯里兰甘工业公共有限公司的北碧府分公司通过了基于国际劳工组织11项强迫劳动指标的评估，反映了公司预防强迫劳动风险和真正保护劳动权利的承诺。\n\n阿波罗轮胎有限公司是一家重视可持续供应链发展的国际轮胎制造商。该公司通过与原材料供应商合作，提高其商业伙伴在环境、社会和治理（ESG）领域的运营标准，促进负责任的商业实践，并在整个供应链中创造共享价值。从阿波罗轮胎获得公平劳动力实践奖不仅肯定了斯里兰甘工业在劳动力管理方面的卓越表现，也作为一项重要的",
+      "tags": [
+        "Sri Trang Agro-Industry Public Company Limited",
+        "Apollo Tyres"
+      ],
+      "entities": [
+        "Sri Trang Agro-Industry Public Company Limited",
+        "Apollo Tyres",
+        "Fair Workforce Practices Award"
+      ],
+      "detail_points": [
+        "斯里兰甘工业获得Apollo Tyres颁发的“公平劳动力实践奖”。",
+        "该奖项认可斯里兰甘在提升员工福利、促进员工成长及建立公平工作环境方面的努力。",
+        "斯里兰甘遵循联合国业务与人权原则和国际劳工组织实践，致力于人权和公平劳动实践。",
+        "公司持续提升员工福祉，提供公平薪酬、技能培训和健康支持，2025年员工福祉显著提升。"
+      ],
+      "direct_url": "https://www.kaohooninternational.com/markets/596647",
+      "related_sources": [
+        {
+          "source_name": "Kaohoon 泰国证券财经",
+          "url": "https://www.kaohooninternational.com/markets/596647"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "903112c7532ec45e"
+      ],
+      "local_image": "images/903112c7532ec45e.jpg"
+    },
+    {
+      "id": "818da149a6d187ba",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBfd2MySW50WFdiQ09KT2pfbVluODJOVmprMjdjX0d0MEl5d1pHZlpLVnI3RDhSajZydWtydUE4dHNBeXp2MkJ3NzAzNHRlV3RNa0tOR3lQbkRBckpVaHVnOUdrNGJ5Zw?oc=5",
+      "source_id": "gnews_en_country_7dim",
+      "source_name": "Nation Thailand",
+      "lang": "en",
+      "raw_title": "Thailand braces for ‘zombie season’ as winter heat meets toxic haze",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-17T08:07:00+00:00",
+      "fetched_at": "2026-12-17T10:50:21.185079+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "society",
+      "title": "泰国面临‘僵尸季’",
+      "summary": "泰国面临冬季高温和有毒烟雾的双重威胁，可能导致电力需求激增，给电网带来压力。",
+      "importance": 3,
+      "tags_json": "[\"社会\"]",
+      "shock_level": "low",
+      "sentiment": "negative",
+      "sentiment_score": 0.4,
+      "policy_flag": false,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "社会"
+      ],
+      "entities": [],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBfd2MySW50WFdiQ09KT2pfbVluODJOVmprMjdjX0d0MEl5d1pHZlpLVnI3RDhSajZydWtydUE4dHNBeXp2MkJ3NzAzNHRlV3RNa0tOR3lQbkRBckpVaHVnOUdrNGJ5Zw?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Nation Thailand",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBfd2MySW50WFdiQ09KT2pfbVluODJOVmprMjdjX0d0MEl5d1pHZlpLVnI3RDhSajZydWtydUE4dHNBeXp2MkJ3NzAzNHRlV3RNa0tOR3lQbkRBckpVaHVnOUdrNGJ5Zw?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "818da149a6d187ba"
+      ],
+      "local_image": ""
+    },
+    {
       "id": "f41947e47eb4c298",
       "url": "https://www.bangkokpost.com/business/general/3373886/tat-steps-up-chinese-tourism-push",
       "source_id": "bangkokpost_biz",
@@ -1487,10 +1486,10 @@
       "sentiment_score": 0.6,
       "policy_flag": true,
       "entities_json": "[\"Tourism Authority of Thailand (TAT)\", \"Chinese tourists\", \"Lunar New Year\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-17",
       "body_text": "The Tourism Authority of Thailand (TAT) is optimistic about Chinese arrivals during the Lunar New Year holiday next February, supported by airline marketing campaigns and certified tour programmes.",
       "summary_basis": "snippet",
-      "detail_zh": "",
+      "detail_zh": "[\"泰国旅游局加大中国游客推广力度\", \"特别关注即将到来的农历新年假期\", \"支持措施包括航空公司营销活动和认证旅游计划\"]",
       "resolved_url": "",
       "body_zh": "泰国旅游局（TAT）对明年二月春节期间的中国游客 arrivals 表示乐观，这得益于航空公司营销活动和认证旅游计划的支持。",
       "tags": [
@@ -1545,10 +1544,10 @@
       "sentiment_score": 0.2,
       "policy_flag": true,
       "entities_json": "[\"Hat Yai\", \"泰国\", \"马来西亚\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-17",
       "body_text": "Tourism operators in Hat Yai are concerned that a uniform tourism fee of 450 baht would severely hamper the Malaysian market, Thailand's second-largest source of visitors, most of whom enter the country through land border checkpoints.",
       "summary_basis": "snippet",
-      "detail_zh": "",
+      "detail_zh": "[\"合艾旅游业担忧统一旅游费将严重影响马来西亚游客市场\", \"大部分马来西亚游客通过陆路口岸入境泰国\", \"泰国第二大游客来源国为马来西亚\"]",
       "resolved_url": "",
       "body_zh": "合艾的旅游业经营者担心，统一征收450泰铢的旅游费将严重打击马来西亚市场，马来西亚是泰国仅次于中国的第二大游客来源国，大多数游客都是通过陆地边境检查站入境泰国。",
       "tags": [

@@ -1,5 +1,5 @@
 # 越南国别动态每日简报 (2026-12-17)
-> 更新时间：2026-12-17 14:35 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 4 条）
+> 更新时间：2026-12-17 19:00 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 4 条）
 
 ## 1. 政治：党政会议、政策、法治与治理（5 条）
 
@@ -7,21 +7,21 @@
    - 越南共产党第14次全国代表大会成功召开，选举产生新一届中央委员会，标志着国家新纪元的开始。
    - 来源：VietnamNet 政治（12-17 10:50） | 情绪：偏多 | 主体：越南共产党第14次全国代表大会 | [原文](https://vietnamnet.vn/dau-moc-chuyen-giao-the-he-dinh-hinh-bo-may-lanh-dao-cho-ky-nguyen-moi-2585094.html)
 
-2. **专家指出艺术贸易为越南带来新机遇，强调提升国内产能的重要性**
+2. **越南国会主席总结2026年工作并部署2027年重点任务**
+   - 越南国会主席陈青敏总结2026年工作并部署2027年重点任务，强调了人员的重要性。
+   - 来源：VietnamNet 政治（12-17 17:01） | 情绪：中性 | 主体：陈青敏 / 国会主席 | [原文](https://vietnamnet.vn/chu-tich-quoc-hoi-khong-de-noi-qua-tai-noi-nhan-roi-2586174.html)
+
+3. **越南政府强调依法行政并要求官员带头**
+   - 会议强调了依法行政的重要性，并指出各部门需在多个领域进行改革，包括完善法律法规、简化行政程序等。
+   - 来源：VietnamNet 政治（12-17 16:59） | 情绪：偏多 | 主体：Lê Hoài Trung / 越南政府 | [原文](https://vietnamnet.vn/de-nguoi-dan-tu-giac-tuan-thu-phap-luat-bo-may-nha-nuoc-phai-neu-guong-2586186.html)
+
+4. **专家指出艺术贸易为越南带来新机遇，强调提升国内产能的重要性**
    - 专家认为艺术贸易为越南带来新机遇，但需要提升国内产能。
    - 来源：Thông tấn xã Việt Nam (TTXVN)（12-17 13:02） | 情绪：偏多 | 主体：越南 / 艺术贸易 / 国内产能 | [原文](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbXZwa3YwZWVrejFFQm41S2YyMGs4M1ByWUJMN1VTTzNTaDRPRXA4NlJYRUVKaWhmaldSVTQyQ0U3ZjM1YTFyX1paU2J4QVRqS3M1c3lyZW0tRjY0eTFqN2ZuRW5BeEQwV3ZRTW1kU2ROc0ctRi1QYzVKWFNuemFjek9HcFBGdWg1SGFwOEpTUEMwNzBLd3BzOEFwYVRBUDlHWlBlTXJhR3ExX29naklTNFRHNnNlc1V4UTZFR0lFbkJydS1LbmotdDVtaG9DYjVUTGhuckNVTWs1ckQxLWc?oc=5)
 
-3. **中央委员会：不增设机构与职位，推行社区自治**
+5. **中央委员会：不增设机构与职位，推行社区自治**
    - 中央委员会发布关于社区自治的新结论，支持政府党派关于社区自治的提案，强调每个社区应有一个统一的自治模式。
    - 来源：VietnamNet 政治（12-17 12:13） | 情绪：偏多 | 主体：中央委员会 / 社区自治 | [原文](https://vietnamnet.vn/ban-bi-thu-khong-lam-phat-sinh-chuc-danh-mo-hinh-tu-quan-2586015.html)
-
-4. **越南在多边机制中展示其角色和贡献**
-   - 越南在多边机制中展示了其角色、责任和积极贡献。
-   - 来源：Vietnam.vn（12-17 12:01） | 情绪：偏多 | 主体：越南 | [原文](https://news.google.com/rss/articles/CBMisgFBVV95cUxOV1EyT0JWZUN3aFp2cmFSeE5JUnZBRUZPejZkdnVJekdYSXRxYXlmM0ozUkRLR1VDdHFVR3ZsNWpLRGJ0MzNCSDlkV0t5T3lRbzN1WVVLRjNmYWREYmJuREc5UG8wZWl2cjNSV3FOb0FacWNoNXNRel9HZk1ieDBEcUQ2OHhPM24zOUdrU215ZDV0NnhFZlFHMG9OZmRTTGxHdnFycjhGbVI5Sk9uR2taODR3?oc=5)
-
-5. **越南外长表示将积极全面融入国际社会**
-   - 越南外长表示越南将积极全面融入国际社会，强调其外交政策。
-   - 来源：Vietnam.vn（12-17 07:22） | 情绪：偏多 | 主体：越南 / 外长 / 国际社会 | [原文](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPN3ZsM2xDamRLMkVNbFFEWjVfZmFXX3pUa0dKRGhKMDhGN2pwU3kxdjktbC1VcXNpZlZHLURrZzhxdXIwZWV6THdxZ2lQLTZPMkFtMWFqT096RUVsMmZRRDQwYnRZSE9oS1hUOU11c25WZmhROTVEdk9nSmJzOEVyaVFNT3Z0QXdSV29XaFR3TU04WW9Dd29CRDg3T1lLWnJGazRHeVpPUkVhLVVTSTU2YmRFSHdrM2FybTd1bVBJazRxRG1oVE5OUU5HdkZkODdFZ19vYnJiWE5vMDlOUVhCUXJR?oc=5)
 
 ## 2. 经济：发展、产业、财税、金融与贸易（6 条）
 
@@ -29,17 +29,17 @@
    - 越南央行今日将中间汇率上调10分至25717分，创下历史新高，导致银行和黑市美元汇率大幅上涨。
    - 来源：VnExpress 越文财经（12-17 13:17） | 情绪：中性 | 主体：越南央行 | [原文](https://vnexpress.net/ty-gia-trung-tam-len-cao-ky-luc-5157157.html)
 
-2. **Vingroup原高管：越南企业需全球视野**
-   - Vingroup原高管Võ Quang Huệ在ESG越南2026论坛上建议越南企业应更深入地融入外资企业的生态系统，逐步成为供应商并拓展全球供应链机会。
-   - 来源：Dan Tri 财经（12-17 12:54） | 情绪：偏多 | 主体：Vingroup / ESG越南2026论坛 | [原文](https://dantri.com.vn/kinh-doanh/nguyen-lanh-dao-vingroup-doanh-nghiep-viet-can-khat-vong-vuon-ra-toan-cau-20261217103044041.htm)
+2. **EVNNPC加强技术应用，确保电力供应**
+   - 面对高温天气，EVNNPC采取灵活调度措施，加快电网建设。
+   - 来源：Dan Tri 财经（12-17 18:35） | 情绪：偏多 | 主体：EVNNPC | [原文](https://dantri.com.vn/kinh-doanh/evnnpc-day-manh-ung-dung-cong-nghe-chu-dong-bao-dam-cung-ung-dien-20261217171421356.htm)
 
-3. **中国柑橘价格大幅下跌，越南水果市场迎来低价竞争**
+3. **越南中央银行上调汇率至历史高位**
+   - 越南中央银行上调汇率至历史高位，具体细节与最新进展请查阅原文报道。
+   - 来源：VnExpress 财经（12-17 15:53） | 情绪：中性 | 主体：越南国家银行 / 越南政府 / 汇率 | [原文](https://e.vnexpress.net/news/business/markets/vietnam-s-central-exchange-rate-hits-record-high-5157242.html)
+
+4. **中国柑橘价格大幅下跌，越南水果市场迎来低价竞争**
    - 胡志明市水果摊上的中国柑橘价格比上周下降28%，降至25,000越南盾/公斤，比湄公河三角洲的甜柑橘和北部柑橘便宜很多。
    - 来源：VnExpress 财经（12-17 12:01） | 情绪：中性 | 主体：中国柑橘 / 胡志明市 / 越南 | [原文](https://e.vnexpress.net/news/business/economy/chinese-mandarins-flood-vietnam-down-to-record-low-prices-5157089.html)
-
-4. **越南越普航空订购波音777X客机，打造高端航空体验**
-   - 越南越普航空订购波音777X客机，打造高端航空体验，具体细节与最新进展请查阅原文报道。
-   - 来源：VnExpress 越文财经（12-17 12:00） | 情绪：偏多 | 主体：越南越普航空 / 波音777X / 高端客舱 | [原文](https://vnexpress.net/boeing-777x-tau-bay-tu-gap-canh-khien-sun-phuquoc-aiways-chi-dam-5157061.html)
 
 5. **美元兑越南盾升值0.23%**
    - 黑市上美元兑越南盾升值0.38%，达到26220分，为五个月来的最低水平。
@@ -61,17 +61,17 @@
 
 ## 4. 社会：教育、医疗、民生与公共安全（3 条）
 
-1. **货车撞翻4辆摩托车致2人受伤**
+1. **多项政策助力少数民族地区经济发展**
+   - 2026年将实施多项农村经济发展政策，旨在帮助少数民族地区和山区居民提高生活水平，实现可持续减贫。
+   - 来源：VietnamNet 财经（12-17 15:44） | 情绪：偏多 | 主体：越南政府 / 少数民族地区 / 农村经济发展政策 | [原文](https://vietnamnet.vn/loat-chinh-sach-mo-them-co-hoi-phat-trien-kinh-te-cho-dong-bao-dan-toc-thieu-so-2585842.html)
+
+2. **货车撞翻4辆摩托车致2人受伤**
    - 12月17日清晨，一辆载有咖啡的货车在达叻省光中高中门口撞翻4辆摩托车，造成2人受伤。
    - 来源：VnExpress 越文时政社会（12-17 12:32） | 情绪：偏空 | 主体：货车 / 摩托车 / 达叻省光中高中 | [原文](https://vnexpress.net/oto-tai-tong-4-xe-may-truoc-cong-truong-gio-den-lop-5157153.html)
 
-2. **连接机场的7条高速公路规划**
+3. **连接机场的7条高速公路规划**
    - 规划中的机场Gia Bình将通过7条高速公路连接河内、北宁、兴安、海防和广宁，总预算超过332000亿越南盾，预计2030年前基本完成。
    - 来源：VnExpress 越文时政社会（12-17 01:00） | 情绪：中性 | 主体：Gia Bình机场 | [原文](https://vnexpress.net/7-tuyen-cao-toc-ket-noi-san-bay-gia-binh-5156640.html)
-
-3. **全国首条10车道高速公路即将完工**
-   - 从龙山桥到国道51号的10车道高速公路段已基本完工，预计将于近期通车。
-   - 来源：VnExpress 越文时政社会（12-17 10:32） | 情绪：偏多 | 主体：龙山桥 / 国道51号 | [原文](https://vnexpress.net/dien-mao-doan-cao-toc-10-lan-xe-dau-tien-ca-nuoc-5156932.html)
 
 ## 5. 生态：环保、污染治理与绿色发展（2 条）
 
@@ -107,6 +107,6 @@
    - YK-15C无人攻击艇由越南工程师研制，设计用于攻击排水量达1000吨的军舰，灵感来源于700年前的英雄人物叶孤城。
    - 来源：VnExpress 越文时政社会（12-17 12:30） | 情绪：中性 | 主体：YK-15C无人攻击艇 / 叶孤城 | [原文](https://vnexpress.net/phuong-tien-ngam-cam-tu-mang-ten-yet-kieu-5156329.html)
 
-2. **越南人民军青年军官代表团访问印度国防大学**
-   - 越南人民军青年军官代表团访问印度国防大学，加强两国军队间的交流与合作。
-   - 来源：cn.qdnd.vn（12-17 08:13） | 情绪：偏多 | 主体：越南人民军 / 印度国防大学 | [原文](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5XQlVVM3E4amNfbVZMaDdUekh2dWJUZHhLTmxRRHFPeEk1Y090V2V3OEVXdXZuY2RWM2dnOTN1R0pNbzFKVHJDdDBwZzA2YUU?oc=5)
+2. **越南在VIDEX 2026展览上展示新型移动防空系统**
+   - 越南国防科技集团Viettel在河内VIDEX 2026展览上展示了两款新型移动防空系统。
+   - 来源：Asian Military Review（12-17 09:15） | 情绪：偏多 | 主体：Viettel / VIDEX 2026 | [原文](https://www.asianmilitaryreview.com/2026/12/videx-2026-vietnam-showcases-two-new-mobile-gun-based-air-defence-systems/)

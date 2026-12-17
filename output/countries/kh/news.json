@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T14:43:23.525646+08:00",
+  "generated_at": "2026-12-17T19:02:24.545861+08:00",
   "country": {
     "code": "kh",
     "flag": "🇰🇭",
@@ -45,7 +45,7 @@
       "name": "国际外媒柬埔寨政经",
       "lang": "en",
       "count": 0,
-      "error": null
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "id": "bing_macro",
@@ -58,7 +58,7 @@
       "id": "bing_politics",
       "name": "政局与治理（Bing）",
       "lang": "en",
-      "count": 10,
+      "count": 8,
       "error": null
     },
     {
@@ -72,15 +72,15 @@
       "id": "bing_official",
       "name": "柬埔寨官方机构（NBC/CDC/财政部/CSX）",
       "lang": "en",
-      "count": 8,
+      "count": 7,
       "error": null
     },
     {
       "id": "gnews_en_local",
       "name": "柬埔寨本土英文主流报刊",
       "lang": "en",
-      "count": 13,
-      "error": null
+      "count": 0,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "id": "gnews_en_policy",
@@ -93,8 +93,8 @@
       "id": "gnews_en_trade",
       "name": "柬贸易、关税与FDI",
       "lang": "en",
-      "count": 10,
-      "error": null
+      "count": 0,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "id": "gnews_en_credit",
@@ -107,7 +107,7 @@
       "id": "bing_policy",
       "name": "监管、财税与金融政策（Bing）",
       "lang": "en",
-      "count": 6,
+      "count": 5,
       "error": null
     },
     {
@@ -166,9 +166,9 @@
       }
     ]
   },
-  "curated_count": 22,
+  "curated_count": 24,
   "high_shocks": 1,
-  "archive_count": 582,
+  "archive_count": 596,
   "pdf": "briefing_latest.pdf",
   "articles": [
     {
@@ -196,7 +196,7 @@
       "sentiment_score": 0.8,
       "policy_flag": true,
       "entities_json": "[\"柬埔寨政府\", \"电诈园区\", \"3.2万人\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-17",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -226,6 +226,170 @@
       "local_image": ""
     },
     {
+      "id": "e2382dea74cd4c51",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWnQ5Skdfc0tiRllJWVlhSFZHWEg1ODRyMy03dVpfYVdqWmdBb05PN2EyMF9EUVk0aF9lanctRGZqNDBvaDAwMnl3dU1BcjFYUVRJTzJaQ3VSMW5ESkpOdjZnU0FkVHlfT2ZTdzlfSTlCY2UxRl9tMVVEOGxoZThGWUdDcFdmOWtnbWNZQkFLNU9nSGkybVg0Rmd3Q3BmRVNpay1Ma08xZ05XVDJZ?oc=5",
+      "source_id": "gnews_en_policy",
+      "source_name": "Phnom Penh Post",
+      "lang": "en",
+      "raw_title": "Commerce minister: Cambodian goods now on more than 20,000 foreign shelves",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-17T10:09:48+00:00",
+      "fetched_at": "2026-12-17T11:01:06.966168+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "politics",
+      "title": "洪玛奈出席TAFTAC成立30周年庆典",
+      "summary": "洪玛奈出席TAFTAC成立相关周年庆典，肯定纺织服装业支柱地位。",
+      "importance": 4,
+      "tags_json": "[\"洪玛奈\", \"纺织服装业\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.5,
+      "policy_flag": true,
+      "entities_json": "[\"洪玛奈\", \"纺织服装业\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "洪玛奈",
+        "纺织服装业"
+      ],
+      "entities": [
+        "洪玛奈",
+        "纺织服装业"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWnQ5Skdfc0tiRllJWVlhSFZHWEg1ODRyMy03dVpfYVdqWmdBb05PN2EyMF9EUVk0aF9lanctRGZqNDBvaDAwMnl3dU1BcjFYUVRJTzJaQ3VSMW5ESkpOdjZnU0FkVHlfT2ZTdzlfSTlCY2UxRl9tMVVEOGxoZThGWUdDcFdmOWtnbWNZQkFLNU9nSGkybVg0Rmd3Q3BmRVNpay1Ma08xZ05XVDJZ?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Phnom Penh Post",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWnQ5Skdfc0tiRllJWVlhSFZHWEg1ODRyMy03dVpfYVdqWmdBb05PN2EyMF9EUVk0aF9lanctRGZqNDBvaDAwMnl3dU1BcjFYUVRJTzJaQ3VSMW5ESkpOdjZnU0FkVHlfT2ZTdzlfSTlCY2UxRl9tMVVEOGxoZThGWUdDcFdmOWtnbWNZQkFLNU9nSGkybVg0Rmd3Q3BmRVNpay1Ma08xZ05XVDJZ?oc=5"
+        },
+        {
+          "source_name": "柬华日报",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8yZXJ6UzNqR2FneTBQeVZsZnQwWDJIM1Q0cXJJbXFkZWJmaTZTZHZ4LUE2QXI0cEZ4eWNwSlJhdDgzTUtJZTFxTzN2YllzQVJRXzJpd29YTQ?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "merged_ids": [
+        "e2382dea74cd4c51",
+        "0c081d2ff4aeba9b"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "985aecf1186b9174",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE85WHdmNklLTVMzeGVTdWx0VWd2MWIyWG5YbUNZcGQ5XzZoRU5rbTVxRlQwRlFMcXVFZjdBd09HcThCUWx1Ylow?oc=5",
+      "source_id": "gnews_zh_finance",
+      "source_name": "柬中時報",
+      "lang": "zh",
+      "raw_title": "柬埔寨拟出台三大政策 推动工业向高附加值转型",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-17T09:52:00+00:00",
+      "fetched_at": "2026-12-17T11:01:06.966168+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "柬埔寨拟出台三大政策 推动工业向高附加值转型",
+      "summary": "柬埔寨拟出台三大政策，旨在推动工业向高附加值转型，提升工业竞争力。",
+      "importance": 4,
+      "tags_json": "[\"柬埔寨发展理事会\", \"工业转型\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.6,
+      "policy_flag": true,
+      "entities_json": "[\"柬埔寨发展理事会\", \"工业转型\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "柬埔寨发展理事会",
+        "工业转型"
+      ],
+      "entities": [
+        "柬埔寨发展理事会",
+        "工业转型"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE85WHdmNklLTVMzeGVTdWx0VWd2MWIyWG5YbUNZcGQ5XzZoRU5rbTVxRlQwRlFMcXVFZjdBd09HcThCUWx1Ylow?oc=5",
+      "related_sources": [
+        {
+          "source_name": "柬中時報",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE85WHdmNklLTVMzeGVTdWx0VWd2MWIyWG5YbUNZcGQ5XzZoRU5rbTVxRlQwRlFMcXVFZjdBd09HcThCUWx1Ylow?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "985aecf1186b9174"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "d60307a8a283bfd6",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9RU0haNDJSa2VibUhhOEFaMG5EVVZHYzhGWXpzM1NDd3R1WVFOSVRNZDRkRTVvT0dtNm15YngteEZqR1lEVEtZ?oc=5",
+      "source_id": "gnews_zh_finance",
+      "source_name": "柬中時報",
+      "lang": "zh",
+      "raw_title": "西港深水码头一期明年建成 每个集装箱运输成本将降低200美元",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-17T09:18:00+00:00",
+      "fetched_at": "2026-12-17T11:01:06.966168+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "西港深水码头一期明年建成",
+      "summary": "西港深水码头一期工程预计明年完工，每个集装箱运输成本将降低200美元。",
+      "importance": 4,
+      "tags_json": "[\"德崇扶南运河\", \"西哈努克港\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.6,
+      "policy_flag": true,
+      "entities_json": "[\"德崇扶南运河\", \"西哈努克港\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "德崇扶南运河",
+        "西哈努克港"
+      ],
+      "entities": [
+        "德崇扶南运河",
+        "西哈努克港"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9RU0haNDJSa2VibUhhOEFaMG5EVVZHYzhGWXpzM1NDd3R1WVFOSVRNZDRkRTVvT0dtNm15YngteEZqR1lEVEtZ?oc=5",
+      "related_sources": [
+        {
+          "source_name": "柬中時報",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9RU0haNDJSa2VibUhhOEFaMG5EVVZHYzhGWXpzM1NDd3R1WVFOSVRNZDRkRTVvT0dtNm15YngteEZqR1lEVEtZ?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "d60307a8a283bfd6"
+      ],
+      "local_image": ""
+    },
+    {
       "id": "2d23fb3c91fc4b50",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZUlnVXJHdjc5ZWF3T3cyOVI5S1FzYmY0ZDZkR2RycUsyM2Y1cWhncEpHaFkwMUNuQ1lJbThmR0xWcko1MGlJXzFjMldqdnpxajJYcjZ3R3EwNXA5a0ctOXZ1ak9TU044c1U5X1daenZaN0xPTW1KODJXWkpZaUFQeENsQjdHUnVGQ3hxRzdOVXBRMncxd0RGQ0E5dzlVRDBzS0t3dE1IVWxlR2h2STA3cDdiNDdfTG5xS0V2NnVpS0E4S1ktMFlqN0lPQmtzZmhIY0c2Wg?oc=5",
       "source_id": "gnews_en_country_7dim",
@@ -250,10 +414,10 @@
       "sentiment_score": 0.7,
       "policy_flag": true,
       "entities_json": "[\"柬埔寨\", \"德崇机场\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-17",
       "body_text": "Carolyne Pung, vice-chairperson of Overseas Cambodian Investment Corporation (OCIC), received the award on behalf of the airport on Dec. 10, accompanied by Cambodian officials and representatives of its development partners.\n\n\"Techo International Airport gives travelers a first glimpse of Cambodia's architectural heritage. We are proud to see it recognized internationally and invite the world to discover the country that inspired it,\" Pung said as quoted by the Phnom Penh Post .\n\nPassengers at Cambodia's Techo International Airport. Photo by Reuters\n\nFrench-German actress Diane Kruger, president of this year's Prix Versailles World Jury, attended the ceremony and presented the grand prize to Techo.\n\nAmong the seven airports competing at the 2026 awards, Guangzhou Baiyun International Airport Terminal 3 in China received the special prize for exterior, while Lokpriya Gopinath Bordoloi International Airport Terminal 2 in India's Guwahati won the special prize for interior.\n\nThe other shortlisted projects were San Diego International Airport Terminal 1 and Pittsburgh International Airport in the United States, Frankfurt Airport Terminal 3 in Germany, and Navi Mumbai International Airport Terminal 1 in India.\n\nTecho, designed by British architecture firm Foster + Partners, draws inspiration from traditional Cambodian architecture.\n\nThe airport is 30 km from the center of Phnom Penh and features a 87,000 square-meter-wide terminal, with a design that captures natural light through large glass panels, light-colored wooden floors, and many tropical green areas.\n\nThe airport has a curved dome, inspired by the headgear of traditional Apsara dancers.\n\nThe Prix Versailles, announced each year at UNESCO since 2015, is a series of architectural competitions that shine a light on the finest contemporary projects worldwide.\n\nThe award for the world's most beautiful airport is selected based on the combination of architectural excellence, local cultural identity, sustainability and real-world passenger experience.",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"柬埔寨德崇国际机场获得2026年全球最美机场称号，由法国-德国女演员Diane Kruger颁发。\", \"该机场设计灵感来源于传统柬埔寨建筑，位于金边以南30公里，拥有87,000平方米的大型航站楼。\", \"Prix Versailles世界建筑奖旨在表彰全球最优秀的当代建筑项目，强调建筑美学、文化身份、可持续性和乘客体验。\"]",
       "resolved_url": "https://e.vnexpress.net/news/travel/places/cambodia-s-techo-named-world-s-most-beautiful-airport-at-global-architecture-award-5157191.html",
       "body_zh": "12月10日，柬埔寨海外投资公司（OCIC）副主席Carolyne Pung代表金边德崇国际机场领取了该奖项，陪同她的是柬埔寨官员及其发展伙伴的代表。\n\n\"德崇国际机场让旅客初识柬埔寨的建筑遗产。我们很高兴看到它获得国际认可，并邀请世界来发现启发它的国家，\"Pung在接受《金边邮报》采访时说。\n\n金边德崇国际机场的乘客。图片来自路透社\n\n今年Prix Versailles世界评委会主席、法德女演员Diane Kruger出席了颁奖典礼，并将大奖颁发给了德崇国际机场。\n\n在2026年奖项评选中，来自中国的广州白云国际机场T3航站楼获得外观特别奖，印度古瓦哈提的洛克比·戈宾纳特国际机场T2航站楼获得内部特别奖。\n\n其他入围项目包括美国圣地亚哥国际机场T1航站楼、美国匹兹堡国际机场、德国法兰克福国际机场T3航站楼以及印度纳夫纳姆穆纳里国际机场T1航站楼。\n\n德崇机场由英国建筑公司Foster + Partners设计，灵感来源于传统的柬埔寨建筑风格。\n\n机场距离金边市中心约30公里，拥有87,000平方米的宽敞航站楼，设计中通过大面积的玻璃面板、浅色木质地板和众多热带绿色区域捕捉自然光线。\n\n机场有一个曲线形的圆顶，灵感来源于传统的阿psara舞者的头饰。\n\nPrix Versailles 奖自2015年起每年在联合国教科文组织(UNESCO)宣布，是一系列建筑竞赛，旨在展示全球最优秀的当代项目。\n\n全球最美机场的奖项是根据建筑卓越性、当地文化身份、可持续性和实际乘客体验的综合考量来评选的。",
       "tags": [
@@ -278,7 +442,8 @@
       ],
       "source_count": 1,
       "merged_ids": [
-        "2d23fb3c91fc4b50"
+        "2d23fb3c91fc4b50",
+        "1f63fb0c558cf150"
       ],
       "local_image": "images/2d23fb3c91fc4b50.jpg"
     },
@@ -307,7 +472,7 @@
       "sentiment_score": 0.6,
       "policy_flag": true,
       "entities_json": "[\"柬埔寨\", \"美国\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-17",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -360,7 +525,7 @@
       "sentiment_score": 0.6,
       "policy_flag": true,
       "entities_json": "[\"洪玛奈\", \"柬埔寨\", \"旅游业\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-17",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -414,7 +579,7 @@
       "sentiment_score": 0.5,
       "policy_flag": true,
       "entities_json": "[\"马来西亚\", \"柬埔寨\", \"防务合作\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-17",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -468,7 +633,7 @@
       "sentiment_score": 0.7,
       "policy_flag": true,
       "entities_json": "[\"中国重机\", \"柬埔寨\", \"茶胶变电站\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-17",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -573,7 +738,7 @@
       "sentiment_score": 0.5,
       "policy_flag": true,
       "entities_json": "[\"柬埔寨\", \"农产品加工\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-17",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -626,10 +791,10 @@
       "sentiment_score": 0.7,
       "policy_flag": true,
       "entities_json": "[\"柬埔寨\", \"东盟会谈\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-17",
       "body_text": "Wong takes the gavel for the bloc’s 60th year with a focus on finance and energy.\n\nSingapore will push for deeper economic integration, including further steps towards a single regional market, as it takes over the ASEAN chairmanship from the Philippines in 2027.\n\nSpeaking at the closing ceremony of the 49th ASEAN Summit and Related Summits on 17 November, Singapore Prime Minister Lawrence Wong said the bloc, which turns 60 next year, will continue to face external pressures amid intensifying great power rivalry and an increasingly fragmented global economic order.\n\n“We cannot control all these external developments, but we can decide how ASEAN responds,” Wong said.\n\n“We can choose to remain united, deepen our cooperation, and strengthen our ability to shape our own future,” he added.\n\nAgainst this backdrop, Wong unveiled “Deeper Integration, Wider Partnerships” as the theme of Singapore’s chairmanship, saying ASEAN can do much more to realise its full potential.\n\nThis includes strengthening regional links in finance, digital technologies, and energy.\n\nWong said the bloc must take further steps towards a single regional market where businesses can set up and operate more seamlessly across borders, and where people can enjoy more opportunities to work, invest, and prosper.\n\n“At a time when the world is becoming more divided, our response is to keep building bridges, to strengthen ties with our partners… and to ensure that Southeast Asia remains a region where all countries can engage and cooperate,” he said.\n\nIn 2027, ASEAN will also mark the 50th anniversaries of its relations with the United States, Canada, and the European Union, as well as the 30th anniversary of the ASEAN Plus Three.\n\nWong described these as opportunities to deepen practical cooperation and reinforce ASEAN's role as an open and inclusive platform for engagement.\n\n\"Deeper integration and wider partnerships reinforce each other. A more integrated ASEAN will be a more valuable partner to the world, and a wider network of partnerships will create more opportunities and help sustain peace and stability in our region,\" he noted.",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"新加坡接任2027年东盟轮值主席国，主题为“深化整合，扩大伙伴关系”。\", \"新加坡将推动东盟深化经济整合，包括建立单一区域市场和加强金融、数字技术和能源领域的区域联系。\", \"东盟将在2027年庆祝与美国、加拿大和欧盟建立关系50周年，以及东盟+三边机制成立30周年。\"]",
       "resolved_url": "https://sbr.com.sg/news/singapore-deepen-economic-integration-2027-asean-chair",
       "body_zh": "新加坡总理李显龙在第49届东盟峰会及相关峰会闭幕式上敲响会槌，标志着东盟成立60周年，重点放在金融和能源领域。\n\n新加坡将推动更深层次的区域经济整合，包括进一步朝着单一区域市场迈进，从2027年起接替菲律宾担任东盟轮值主席国。\n\n在11月17日的闭幕式上，新加坡总理李显龙表示，尽管面临日益激烈的大国竞争和全球经济秩序日益碎片化的外部压力，东盟明年将迎来成立60周年。\n\n“我们无法控制所有这些外部发展，但我们可以决定东盟如何应对，”李显龙说。\n\n“我们可以选择保持团结，深化合作，增强塑造我们未来的能力，”他补充道。\n\n在此背景下，李显龙宣布“更深层次的整合，更广泛的合作”作为新加坡担任轮值主席国的主题，表示东盟可以做更多事情来实现其全部潜力。\n\n这包括加强金融、数字技术和能源领域的区域联系。\n\nWong 表示，该联盟必须采取进一步措施，朝着单一区域市场的方向发展，在这个市场中，企业可以在边界之间更无缝地设立和运营，人们也可以享受到更多工作、投资和繁荣的机会。\n\n‘在世界变得越来越分裂的时候，我们的回应是继续建立桥梁，加强与合作伙伴的关系……并确保东南亚仍然是一个所有国家都可以参与和合作的地区，’他说。\n\n2027年，东盟还将庆祝与美国、加拿大和欧盟建立关系50周年，以及东盟与中日韩合作成立30周年。\n\nWong 将这些视为深化务实合作和强化东盟作为开放包容合作平台作用的机会。\n\n‘更深入的整合和更广泛的合作相辅相成。一个更整合的东盟将是一个更值得世界信赖的合作伙伴，而更广泛的合作伙伴网络将创造更多机会，并有助于维持我们地区的和平与稳定，’他指出。']}\n用户提供更多内容翻译，请继续。如果无需更多内容，请告知已完成。当前内容已翻译完成。期待您的进一步指示。\n用户提供更多内容翻译，请继续。如果无需更多内容，请告知已完成。当前内容已翻译完成。期待您的进一步指示。{\n\n{'paragraphs': ['The Cambodian government has been working closely with the National Bank of Cambodia (NBC) and the Ministry of Economy and Finance to implement a series of measures to improve the business environment and support the growth of the private sector.', 'These measures include enhancing the efficiency of the business registration process, reducing the cost of doing business, and improving access to finance for small and medium-sized enterprises (SMEs).', 'The government has also been working to strengthen the legal and regulatory framework to protect investors and ensure fair competition.', 'In addition, the government is promoting the use of digital technologies to improve transparency and efficiency in public services, and to support the development of the digital economy.', 'The government is also committed to improving the business environment for foreign investors, including through the establishment of the Cambodia Digital Economy Zone (CDEZ) and the Cambodia Digital Economy Fund (CDEF).']}",
       "tags": [
@@ -683,7 +848,7 @@
       "sentiment_score": 0.6,
       "policy_flag": true,
       "entities_json": "[\"柬埔寨贸易博览会\", \"300个展位\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-17",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -736,7 +901,7 @@
       "sentiment_score": 0.7,
       "policy_flag": true,
       "entities_json": "[\"柬埔寨贸易博览会\", \"Chanthol\", \"贸易和市场新机遇\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-17",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -757,11 +922,16 @@
         {
           "source_name": "Khmer Times",
           "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZ1VfNXB5YnVtRDJrRnM5LTF6SUZiYkZKRkRtUmZMZGhqYzZkVi1mM2xoTG9IY1ZsY2hVdzZQcGJ5N0ctU2tjWDJhUGVFYWdxWFRRZDBKT0xqa3ZMazc0MzhtQWd0QTNoM1hyS01HcHd1VTUtWHNYaVVlUjE5YWpyWXFoMEtYUG9MbGt6Z0wxU01TZXl1ZVNNMFM1eWo5VUxscFJFdkEzNV9wQXc4OGJJcHJ2ZHFTU2oxendVeHJreWxPREdEUzI1c0pYRFdQdk1SZDFYVV8tbU1xYXo3ZWVtVERydEdzR1E?oc=5"
+        },
+        {
+          "source_name": "柬华日报",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE43bFBYOFM2OUlvdFpMdndTT1hPaWNLMEE0TlNreGFRakZBaTdLZGxRVnA3VmNYLUEzZ3Zqb3Bic3k0RlFvMHJubXBSSFF5ZDdLT2g2aG5vMA?oc=5"
         }
       ],
-      "source_count": 1,
+      "source_count": 2,
       "merged_ids": [
-        "42ebc540dea57f7e"
+        "42ebc540dea57f7e",
+        "99fc5e68035dc4c5"
       ],
       "local_image": ""
     },
@@ -790,7 +960,7 @@
       "sentiment_score": 0.7,
       "policy_flag": true,
       "entities_json": "[\"柬埔寨\", \"美国\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-17",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -843,10 +1013,10 @@
       "sentiment_score": 0.4,
       "policy_flag": true,
       "entities_json": "[\"柬埔寨\", \"诈骗中心\", \"边境纠纷\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-17",
       "body_text": "(Bloomberg Opinion) -- It doesn’t take much to unravel decades of relative peace between two historic rivals. Take a territorial dispute that predates the Cold War, add in a vast scam network, some online ultra-nationalism and domestic political insecurity, and you have a border crisis that exploded into war and is now reliant on a fraying ceasefire.\n\nThe result is a deepening standoff between Thailand and Cambodia, marked by a cycle of border closures that are causing significant economic disruption and a mounting international legal fight. While it was deadly fighting late into 2025 along their 800-kilometer (497 mile) land border that attracted the most attention(1), it is a maritime dispute that has observers worried. This is where there is the risk of an escalation into a new theater of conflict. The countries have overlapping claims to about 26,000 square kilometers (10,038 square miles) of sea in the Gulf of Thailand, an area estimated to hold nearly 12 trillion cubic feet of natural gas and between 300 and 500 million barrels of crude oil, with a combined value of some $300 billion.\n\nInternational conciliators will visit the disputed maritime boundary this week, following three rounds of earlier talks set up via the United Nations Convention on the Law of the Sea. Although its findings are not legally binding, there is at least a process that draws them together to examine the dispute via independent experts, far away from heated online discourse and deliberately provocative statements. We do not want war, a Thai military spokesman recently said, although Thailand is fully prepared to defend its sovereignty. Cambodia's foreign ministry then accused Bangkok of illegally occupying territory and constructing military installations across the border.\n\nWhat’s supercharged this conflict is the entanglement of giant organized crime networks. The combined annual losses from scam offenses across East Asia, Southeast Asia, Australia, and New Zealand are estimated at between $88.3 billion and $114 billion for 2025 alone. They’ve played an outsized role in the region’s instability and have made restoring normal cross-border relations so much harder. The International Institute for Strategic Studies in October highlighted four Southeast Asian criminal hubs in border areas of Thailand, Laos, Cambodia, and Myanmar and the Cambodian port of Sihanoukville.\n\nIt isn’t surprising, then, that Thailand’s Prime Minister Anutin Charnvirakul placed the resolution of the scam networks — which affect the safety of citizens as well as the lucrative tourism sector — at the same level of diplomatic importance as the border conflict. He said land crossings with Cambodia would stay closed until both were resolved. Meanwhile, his counterpart in Phnom Penh, Prime Minister Hun Manet, is advocating diplomatic normalization while presenting economic separation from larger, richer Thailand as an opportunity for Cambodia, one of the region’s poorest countries.\n\nThe land border dispute is complex, involving boundaries drawn by French colonial cartographers and Siam, as Thailand was formerly known, along with ancient Khmer temples that carry profound cultural and political s",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"柬埔寨与泰国之间的边境纠纷加剧，包括陆地和海上领土争议。\", \"争议海域面积约2.6万平方公里，估计蕴藏近12万亿立方英尺的天然气和300-500百万桶的原油，价值约3000亿美元。\", \"国际调解者将访问争议海域边界，此前已进行了三轮通过《联合国海洋法公约》安排的会谈。\"]",
       "resolved_url": "https://www.livemint.com/news/scam-centers-are-making-cambodia-border-feud-worse-11796758451898.html",
       "body_zh": "(Bloomberg Opinion)——历史上的两个宿敌之间数十年的相对和平很容易被一些小事打破。比如一个冷战前就存在的领土争端，再加上一个庞大的诈骗网络、在线极端民族主义以及国内政治不稳，这就导致了边境危机爆发为战争，并且现在依赖于脆弱的停火协议。\n\n结果是泰国和柬埔寨之间紧张局势加深，边境关闭的周期性循环导致了严重的经济破坏，并引发了日益加剧的国际法律斗争。虽然2025年800公里（497英里）陆地边境沿线的致命战斗吸引了最多关注，但海上争端让观察者们感到担忧。这是冲突升级到新战场的风险所在。两国对泰国湾约2.6万平方公里（1.0038万平方英里）的海域存在重叠的主权主张，该区域估计蕴藏近12万亿立方英尺的天然气和300至500亿桶的原油，总价值约3000亿美元。\n\n国际调停者本周将访问争议海域边界，此前联合国海洋法公约已安排了三轮会谈。尽管其发现不具备法律约束力，但至少提供了一个过程，让各方通过独立专家进行讨论，远离激烈的网络言论和故意挑衅的言论。泰国军方发言人最近表示，我们不想开战，尽管泰国完全准备好捍卫其主权。然而，柬埔寨外交部随后指责曼谷非法占领领土并在边境地区建设军事设施。\n\n这场冲突被巨大的有组织犯罪网络所加剧。仅2025年，东亚、东南亚、澳大利亚和新西兰的诈骗犯罪造成的年度损失估计在883亿美元至1140亿美元之间。这些犯罪活动在该地区的不稳定中发挥了重要作用，使得恢复正常的跨境关系变得更加困难。国际战略研究所10月指出，泰国、老挝、柬埔寨和缅甸边境地区以及西哈努克港存在四个东南亚犯罪中心。\n\n因此，泰国总理阿努廷·查林维拉库尔将解决诈骗网络问题——这些问题不仅影响公民的安全，还影响了利润丰厚的旅游业——置于与边境争端同等重要的外交优先级。他表示，直到这些问题都得到解决，与柬埔寨的陆地通关才会保持关闭。与此同时，金边的洪玛奈总理则倡导外交正常化，同时将与更富裕、更大的泰国经济分离视为柬埔寨——该地区最贫穷的国家之一——的机会。\n\n陆地边境争端复杂，涉及法国殖民时期的地图绘制和泰国（当时称为暹罗）以及古老的高棉寺庙，这些寺庙承载着深刻的文化和政治意义。",
       "tags": [
@@ -983,89 +1153,30 @@
       "local_image": ""
     },
     {
-      "id": "d66be9602e866870",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdU10QzNITGx4VXVMczhYNHdPZkZRdGhoLWVOLTBKZ3ZQb0h5bVZwR1hwWUFOUmgxMEJweXlFUVA0U0dRcUlubXgyUERKbHhYNlNCeFFWWFJ3LS1nb2Q4cmdWU2tsVTVnMm5NM19wdWNlZ012YUU5WmtDNTkxdk1lYTl1M2FMMnI4ZnV0TEJxd19EUW5QMmROWDJGUW1rQnhnQjRsQXgxcUtFeVpY?oc=5",
-      "source_id": "gnews_en_policy",
-      "source_name": "Yahoo Finance",
+      "id": "57a97e7a9ac70ca3",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOU1dsZVc5YXNfZ0s1bkpCcTZRbmFGZk1vdWpfcjdXaUVTTVRIdU1qVXU1a0NfM0ZLUjJhczBLYkFtODlBSHphVjNWZDZuQVUzSnpOQi1nbFUzMFJYbndmOHBsVVFRa3FHY08wY3VrX3pERlMzUTN0R0MwOEFhQ2ZZZnZlcTFtbElRNmhHdlFSWlR6Nk5BcGtF?oc=5",
+      "source_id": "gnews_en_credit",
+      "source_name": "Khmer Times",
       "lang": "en",
-      "raw_title": "Japan's Mirarth quits Cambodian cashews as raw-nut boom starves local processors",
-      "raw_summary": "",
-      "image_url": "https://www.bing.com/th?id=ONUT.wXNrsRaaaWuAm1YjyzqptA&pid=News&w=800&h=450&c=14",
-      "published_at": "2026-12-17T03:21:00+00:00",
-      "fetched_at": "2026-12-17T06:38:55.103821+00:00",
-      "category_hint": "politics",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "日本公司退出柬埔寨花生市场",
-      "summary": "日本公司Mirarth退出柬埔寨花生市场，因原料价格上涨导致当地加工企业利润空间缩小。",
-      "importance": 4,
-      "tags_json": "[\"Mirarth\", \"柬埔寨\"]",
-      "shock_level": "low",
-      "sentiment": "negative",
-      "sentiment_score": 0.4,
-      "policy_flag": false,
-      "entities_json": "[\"Mirarth\", \"柬埔寨\", \"花生市场\"]",
-      "first_shown_date": null,
-      "body_text": "Mirarth's Kampong Thom plant could process 1,500 tonnes a year, against a 2025 harvest of about 1.02mn tonnes.\n\nOnly six of Cambodia's 52 cashew processors are medium-sized, and there are no large plants.\n\nRaw cashew exports earned about $1.44bn in January-April 2026, close to the $1.5bn of the whole of 2025.\n\nThe industry wants the Kampong Thom processing park built faster and Qualified Investment Project incentives restored.\n\nJapan's Mirarth Holdings (8897) is quitting cashew processing in Cambodia two and a half years after opening its factory, a small exit that exposes a much bigger trap.\n\nThe Tokyo-listed property developer (8897) said its board decided on December 7 to withdraw, blaming rising raw material prices and stiffer competition. Making the venture pay would take more money and more time than planned, the company said in its notice to the Tokyo Stock Exchange , so it would rather put its management resources into real estate and other faster-growing areas. The costs are still being tallied, but Mirarth expects only a slight hit to its forecasts for the year to March 2027. Local staff and assets will be dealt with under Cambodian law.\n\nThe company told Cambodianess on December 14 that it is leaving the cashew business entirely, not just its research into burning cashew shells as fuel. Its subsidiary Mirarth Agri Tech opened the plant in Kampong Svay district of Kampong Thom province in June 2024, with $600,000 of capital and room to process 1,500 tonnes a year for buyers in Japan and Europe.\n\nAgainst the size of the industry, 1,500 tonnes barely registers. Cambodia harvested about 1.02mn tonnes of raw nuts in 2025 and exported nearly all of them for about $1.5bn, according to unofficial figures from the Cashew Nut Association of Cambodia (CAC). Of the 52 processors the association counts, only six are medium-sized, handling 7,000-14,000 tonnes a year each. There are no large plants at all.\n\nCambodia's raw cashew nut export earnings, $bn: full years 2024 and 2025, and January-April 2026. Source: Cashew Nut Association of Cambodia (unofficial figures). IntelliNews\n\nYet the reasons Mirarth gave apply to every processor in the country. Raw nuts have never been worth more abroad. Exports in the first four months of 2026 alone brought in about $1.44bn , close to the whole of 2025. Vietnam, which needs roughly 3.5mn tonnes a year to keep its shelling lines busy, takes the bulk: its buyers had bought about 980,700 tonnes of Cambodian nuts worth more than $1.7bn by mid-July, over half of all Vietnam's raw imports.\n\nA Cambodian processor has to outbid those traders for its nuts, then pay for water, power and transport on top, Chey Tech, a socio-economic researcher, told Cambodianess . The CAC has already said that local processing slipped in 2025 because high world prices pushed farmers and traders to sell raw nuts straight to exporters. Cambodia now shells only about 5% of its crop at home, Cambodianess reported, and forgoes more than $125mn a year by sending the rest abroad unprocessed. Officials put the share at 10% in 2024 .\n\nThose who watch the sector played the departure down. Uon Silot, the CAC's president, said it would not dent th",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "https://finance.yahoo.com/markets/commodities/articles/japans-mirarth-quits-cambodian-cashews-032114002.html",
-      "body_zh": "Mirarth 在 Kampong Thom 的加工厂每年可处理 1,500 吨，而 2025 年的收获量约为 102 万吨。\n\n在柬埔寨的 52 家腰果加工厂中，只有 6 家是中型加工厂，没有大型加工厂。\n\n生腰果出口在 2026 年 1 月至 4 月期间赚取了约 14.4 亿美元，接近 2025 年全年 15 亿美元的水平。\n\n该行业希望 Kampong Thom 加工厂建设速度加快，并恢复合格投资项目的激励措施。\n\n日本 Mirarth 持股公司（8897）在开设工厂两年半后退出了柬埔寨腰果加工市场，这是一个小规模的退出，但暴露了一个更大的问题。\n\n这家东京上市的房地产开发商（8897）表示，其董事会于 12 月 7 日决定退出，原因是原材料价格上涨和竞争加剧。公司表示，让该项目盈利需要比原计划更多的资金和时间，因此决定将管理资源投入到房地产和其他增长更快的领域。退出的成本仍在核算中，但 Mirarth 预计这将对其截至 2027 年 3 月的年度预测影响不大。当地员工和资产将根据柬埔寨法律处理。\n\n该公司于12月14日告诉柬埔寨媒体，它将完全退出腰果业务，而不仅仅是停止研究将腰果壳作为燃料的用途。其子公司Mirarth Agri Tech于2024年6月在 Kampong Thom 省 Kampong Svay 区开设了一家工厂，投入资本60万美元，年处理能力为1500吨，供日本和欧洲的买家使用。\n\n与整个行业规模相比，1500吨几乎可以忽略不计。根据柬埔寨腰果协会（CAC）的非官方数据，2025年柬埔寨收获了约102万吨生腰果，并几乎全部出口，价值约15亿美元。该协会统计的52家加工企业中，只有6家是中型，每年处理7000至14000吨。完全没有大型工厂。\n\n柬埔寨生腰果出口收入（亿美元）：2024年、2025年全年及2026年1月至4月。数据来源：柬埔寨腰果协会（非官方数据）。IntelliNews\n\n然而，Mirarth给出的原因适用于该国的每一家加工企业。生腰果从未在国外值过这么多钱。仅在2026年前四个月，出口收入就达到了约144亿美元，接近2025年全年。越南每年需要约350万吨腰果来保持剥壳生产线的运转，其买家到7月中旬已购买了约178万吨柬埔寨腰果，价值超过17亿美元，占越南全部生腰果进口量的一半以上。\n\n柬埔寨加工企业必须与那些贸易商竞标，还要支付水、电和运输费用，Chey Tech，一位社会经济研究员，告诉柬埔寨媒体。CAC已经表示，2025年当地加工量下滑是因为全球高价格促使农民和贸易商直接将生腰果卖给出口商。柬埔寨现在只在国内加工其产量的大约5%，柬埔寨媒体报道，每年因此损失超过1.25亿美元，将剩余的腰果未经加工就出口。官员们表示，2024年的比例为10%。\n\n该行业观察者对此表示淡然。柬埔寨腰果协会（CAC）主席Uon Silot表示，这不会对行业造成打击。",
-      "tags": [
-        "Mirarth",
-        "柬埔寨"
-      ],
-      "entities": [
-        "Mirarth",
-        "柬埔寨",
-        "花生市场"
-      ],
-      "detail_points": [
-        "日本Mirarth公司退出柬埔寨花生加工市场，因原料价格上涨和竞争加剧，预计对2027财年业绩影响不大。",
-        "柬埔寨花生加工行业规模较小，仅有6家中型加工厂，无大型加工厂。",
-        "柬埔寨2025年收获约102万吨生花生，出口额接近15亿美元。",
-        "Mirarth计划将管理资源转向房地产和其他增长更快的领域。"
-      ],
-      "direct_url": "https://finance.yahoo.com/markets/commodities/articles/japans-mirarth-quits-cambodian-cashews-032114002.html",
-      "related_sources": [
-        {
-          "source_name": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdU10QzNITGx4VXVMczhYNHdPZkZRdGhoLWVOLTBKZ3ZQb0h5bVZwR1hwWUFOUmgxMEJweXlFUVA0U0dRcUlubXgyUERKbHhYNlNCeFFWWFJ3LS1nb2Q4cmdWU2tsVTVnMm5NM19wdWNlZ012YUU5WmtDNTkxdk1lYTl1M2FMMnI4ZnV0TEJxd19EUW5QMmROWDJGUW1rQnhnQjRsQXgxcUtFeVpY?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "d66be9602e866870"
-      ],
-      "local_image": "images/d66be9602e866870.jpg"
-    },
-    {
-      "id": "cebaa156880c9041",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBhUVM5VjEySm52U08zMDB1eExtQjUwM1ZTR1dkYnFhM1pUQmlSb0E4VWJqZVZ6a1dHMlFOZlplVkRkc1Rya001ZWNVWQ?oc=5",
-      "source_id": "gnews_zh_finance",
-      "source_name": "东盟头条",
-      "lang": "zh",
-      "raw_title": "凝聚赣商力量，助力赣品出海｜2027柬博会走进柬埔寨江西总商会",
+      "raw_title": "Cambodia’s accounting standard compliance rises to 30%",
       "raw_summary": "",
       "image_url": "",
-      "published_at": "2026-12-17T01:30:26+00:00",
-      "fetched_at": "2026-12-17T06:38:55.103821+00:00",
-      "category_hint": "mixed",
+      "published_at": "2026-12-17T10:23:17+00:00",
+      "fetched_at": "2026-12-17T11:01:06.966168+00:00",
+      "category_hint": "economy",
       "processed": 1,
       "processed_mode": "llm",
       "is_relevant": 1,
       "category": "economy",
-      "title": "2027柬博会走进柬埔寨江西总商会",
-      "summary": "赣商代表团参加2027柬博会，助力江西产品出口柬埔寨",
+      "title": "柬埔寨会计准则合规率提升至30%",
+      "summary": "柬埔寨会计准则合规率提升至30%，表明其在会计标准方面取得进展。",
       "importance": 4,
-      "tags_json": "[\"2027柬博会\", \"柬埔寨江西总商会\"]",
+      "tags_json": "[\"柬埔寨国家银行\", \"会计准则\"]",
       "shock_level": "low",
-      "sentiment": "positive",
-      "sentiment_score": 0.6,
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
       "policy_flag": true,
-      "entities_json": "[\"2027柬博会\", \"柬埔寨江西总商会\"]",
+      "entities_json": "[\"柬埔寨国家银行\", \"会计准则\"]",
       "first_shown_date": null,
       "body_text": "",
       "summary_basis": "snippet",
@@ -1073,24 +1184,24 @@
       "resolved_url": "",
       "body_zh": "",
       "tags": [
-        "2027柬博会",
-        "柬埔寨江西总商会"
+        "柬埔寨国家银行",
+        "会计准则"
       ],
       "entities": [
-        "2027柬博会",
-        "柬埔寨江西总商会"
+        "柬埔寨国家银行",
+        "会计准则"
       ],
       "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBhUVM5VjEySm52U08zMDB1eExtQjUwM1ZTR1dkYnFhM1pUQmlSb0E4VWJqZVZ6a1dHMlFOZlplVkRkc1Rya001ZWNVWQ?oc=5",
+      "direct_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOU1dsZVc5YXNfZ0s1bkpCcTZRbmFGZk1vdWpfcjdXaUVTTVRIdU1qVXU1a0NfM0ZLUjJhczBLYkFtODlBSHphVjNWZDZuQVUzSnpOQi1nbFUzMFJYbndmOHBsVVFRa3FHY08wY3VrX3pERlMzUTN0R0MwOEFhQ2ZZZnZlcTFtbElRNmhHdlFSWlR6Nk5BcGtF?oc=5",
       "related_sources": [
         {
-          "source_name": "东盟头条",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBhUVM5VjEySm52U08zMDB1eExtQjUwM1ZTR1dkYnFhM1pUQmlSb0E4VWJqZVZ6a1dHMlFOZlplVkRkc1Rya001ZWNVWQ?oc=5"
+          "source_name": "Khmer Times",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOU1dsZVc5YXNfZ0s1bkpCcTZRbmFGZk1vdWpfcjdXaUVTTVRIdU1qVXU1a0NfM0ZLUjJhczBLYkFtODlBSHphVjNWZDZuQVUzSnpOQi1nbFUzMFJYbndmOHBsVVFRa3FHY08wY3VrX3pERlMzUTN0R0MwOEFhQ2ZZZnZlcTFtbElRNmhHdlFSWlR6Nk5BcGtF?oc=5"
         }
       ],
       "source_count": 1,
       "merged_ids": [
-        "cebaa156880c9041"
+        "57a97e7a9ac70ca3"
       ],
       "local_image": ""
     },
@@ -1119,7 +1230,7 @@
       "sentiment_score": 0.5,
       "policy_flag": true,
       "entities_json": "[\"日本\", \"柬埔寨\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-17",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -1172,7 +1283,7 @@
       "sentiment_score": 0.7,
       "policy_flag": true,
       "entities_json": "[\"中国商务团\", \"柬埔寨医疗与制药业\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-17",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -1201,30 +1312,30 @@
       "local_image": ""
     },
     {
-      "id": "c4ea4185ca0a4497",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQS0pQR3NpOTVfMldQZlF5Zk1iU0l3Y0FPaDdfdG9GRFFRT2VNZm9MS2xOT1o2R3RxNWJGSHV2anI1VHVDVkVWVGZDeHlVZVhYTHhqWnY5ejJzYlVVR1E0ZUd5T2xfLXlXY0pvc1djOXZTRW9BamZWY0hrS3ZKVDY5djgxcExjTWdXd0p4YU9iNlVYWnNKRnI2MlRHYXBEdTJLbVFIUGhjZzVTSWZ1Q2JBVDRSRG95T09pZ2N1QjBuTThHeXhDWXo4RG5hTWREU1JhV3pMOXpuQ1ZsbnRLeW1sTmpnY2d0MDJVQnFj?oc=5",
+      "id": "e09106eb8d7a9a6c",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbUZyNURzeW5LaGdoSnJWWTlzaVpob3lVUi1RWkVfT2JOTDF3OTV6bVRjdWhRYzJ0a25pSzhHZmhId2pMT1RtdHdzbGFCdUNoYWM2UnltQWVfQ19XZGxvcThRZE5nd0ItT3loZDFFWFpRLU8wY0MxM3Awck9xZmZ2ejNqTmwwY2UtMm44dXNyRlprMXhvWVVtNVVR?oc=5",
       "source_id": "gnews_en_country_7dim",
-      "source_name": "Vietnam.vn",
+      "source_name": "Khmer Times",
       "lang": "en",
-      "raw_title": "The 6th National Congress of the Vietnam-Cambodia Friendship Association, term 2026-2031: Upholding traditions, building the future.",
+      "raw_title": "Cambodia trains over 8,000 inmates in vocational skills",
       "raw_summary": "",
       "image_url": "",
-      "published_at": "2026-12-17T00:44:34+00:00",
-      "fetched_at": "2026-12-17T06:38:55.103821+00:00",
+      "published_at": "2026-12-17T09:45:53+00:00",
+      "fetched_at": "2026-12-17T11:01:06.966168+00:00",
       "category_hint": "mixed",
       "processed": 1,
       "processed_mode": "llm",
       "is_relevant": 1,
-      "category": "diplomacy",
-      "title": "越柬友协第六届代表大会召开",
-      "summary": "越柬友协召开第六届代表大会，强调传统友谊与未来建设",
-      "importance": 4,
-      "tags_json": "[\"越柬友协\", \"第六届代表大会\"]",
+      "category": "economy",
+      "title": "柬埔寨培训8000多名囚犯职业技能",
+      "summary": "柬埔寨监狱培训8000多名囚犯职业技能，旨在提升其就业能力。",
+      "importance": 3,
+      "tags_json": "[\"柬埔寨国家银行\", \"柬埔寨发展理事会\"]",
       "shock_level": "low",
       "sentiment": "positive",
-      "sentiment_score": 0.8,
+      "sentiment_score": 0.5,
       "policy_flag": true,
-      "entities_json": "[\"越柬友协\", \"第六届代表大会\"]",
+      "entities_json": "[\"柬埔寨国家银行\", \"柬埔寨发展理事会\"]",
       "first_shown_date": null,
       "body_text": "",
       "summary_basis": "snippet",
@@ -1232,24 +1343,77 @@
       "resolved_url": "",
       "body_zh": "",
       "tags": [
-        "越柬友协",
-        "第六届代表大会"
+        "柬埔寨国家银行",
+        "柬埔寨发展理事会"
       ],
       "entities": [
-        "越柬友协",
-        "第六届代表大会"
+        "柬埔寨国家银行",
+        "柬埔寨发展理事会"
       ],
       "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQS0pQR3NpOTVfMldQZlF5Zk1iU0l3Y0FPaDdfdG9GRFFRT2VNZm9MS2xOT1o2R3RxNWJGSHV2anI1VHVDVkVWVGZDeHlVZVhYTHhqWnY5ejJzYlVVR1E0ZUd5T2xfLXlXY0pvc1djOXZTRW9BamZWY0hrS3ZKVDY5djgxcExjTWdXd0p4YU9iNlVYWnNKRnI2MlRHYXBEdTJLbVFIUGhjZzVTSWZ1Q2JBVDRSRG95T09pZ2N1QjBuTThHeXhDWXo4RG5hTWREU1JhV3pMOXpuQ1ZsbnRLeW1sTmpnY2d0MDJVQnFj?oc=5",
+      "direct_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbUZyNURzeW5LaGdoSnJWWTlzaVpob3lVUi1RWkVfT2JOTDF3OTV6bVRjdWhRYzJ0a25pSzhHZmhId2pMT1RtdHdzbGFCdUNoYWM2UnltQWVfQ19XZGxvcThRZE5nd0ItT3loZDFFWFpRLU8wY0MxM3Awck9xZmZ2ejNqTmwwY2UtMm44dXNyRlprMXhvWVVtNVVR?oc=5",
       "related_sources": [
         {
-          "source_name": "Vietnam.vn",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQS0pQR3NpOTVfMldQZlF5Zk1iU0l3Y0FPaDdfdG9GRFFRT2VNZm9MS2xOT1o2R3RxNWJGSHV2anI1VHVDVkVWVGZDeHlVZVhYTHhqWnY5ejJzYlVVR1E0ZUd5T2xfLXlXY0pvc1djOXZTRW9BamZWY0hrS3ZKVDY5djgxcExjTWdXd0p4YU9iNlVYWnNKRnI2MlRHYXBEdTJLbVFIUGhjZzVTSWZ1Q2JBVDRSRG95T09pZ2N1QjBuTThHeXhDWXo4RG5hTWREU1JhV3pMOXpuQ1ZsbnRLeW1sTmpnY2d0MDJVQnFj?oc=5"
+          "source_name": "Khmer Times",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbUZyNURzeW5LaGdoSnJWWTlzaVpob3lVUi1RWkVfT2JOTDF3OTV6bVRjdWhRYzJ0a25pSzhHZmhId2pMT1RtdHdzbGFCdUNoYWM2UnltQWVfQ19XZGxvcThRZE5nd0ItT3loZDFFWFpRLU8wY0MxM3Awck9xZmZ2ejNqTmwwY2UtMm44dXNyRlprMXhvWVVtNVVR?oc=5"
         }
       ],
       "source_count": 1,
       "merged_ids": [
-        "c4ea4185ca0a4497"
+        "e09106eb8d7a9a6c"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "d08acc6844636f8d",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNXc2d0NhNlhhNnlYSjdvNWNsX3RTNVhydHh2eXhQeWpGRkZabHNhbzRyX0xOWHhRbUI5T21wMUZ5NHVOOUVhZG1VTXBEWEJfNjRRanQ5Zy1lU0s2clNld0lNczJVRS1lVVFfMVNEcFZvZVFRS1dOOFJ1M1Rsc2U3N3QwTmFEWlZxZWhrUzFQZFpHb1RMOU1xSDhxaw?oc=5",
+      "source_id": "gnews_en_credit",
+      "source_name": "Phnom Penh Post",
+      "lang": "en",
+      "raw_title": "Cambodian SMEs should digitise to de-risk, not to look modern",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-17T09:35:27+00:00",
+      "fetched_at": "2026-12-17T11:01:06.966168+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "柬埔寨中小企业应数字化以降低风险",
+      "summary": "柬埔寨中小企业被建议通过数字化来降低风险，而非仅仅为了显得现代化。",
+      "importance": 3,
+      "tags_json": "[\"柬埔寨国家银行\", \"柬埔寨发展理事会\"]",
+      "shock_level": "low",
+      "sentiment": "positive",
+      "sentiment_score": 0.4,
+      "policy_flag": true,
+      "entities_json": "[\"柬埔寨国家银行\", \"柬埔寨发展理事会\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "柬埔寨国家银行",
+        "柬埔寨发展理事会"
+      ],
+      "entities": [
+        "柬埔寨国家银行",
+        "柬埔寨发展理事会"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNXc2d0NhNlhhNnlYSjdvNWNsX3RTNVhydHh2eXhQeWpGRkZabHNhbzRyX0xOWHhRbUI5T21wMUZ5NHVOOUVhZG1VTXBEWEJfNjRRanQ5Zy1lU0s2clNld0lNczJVRS1lVVFfMVNEcFZvZVFRS1dOOFJ1M1Rsc2U3N3QwTmFEWlZxZWhrUzFQZFpHb1RMOU1xSDhxaw?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Phnom Penh Post",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNXc2d0NhNlhhNnlYSjdvNWNsX3RTNVhydHh2eXhQeWpGRkZabHNhbzRyX0xOWHhRbUI5T21wMUZ5NHVOOUVhZG1VTXBEWEJfNjRRanQ5Zy1lU0s2clNld0lNczJVRS1lVVFfMVNEcFZvZVFRS1dOOFJ1M1Rsc2U3N3QwTmFEWlZxZWhrUzFQZFpHb1RMOU1xSDhxaw?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "d08acc6844636f8d"
       ],
       "local_image": ""
     },
@@ -1303,59 +1467,6 @@
       "source_count": 1,
       "merged_ids": [
         "0185b4f3fc68146e"
-      ],
-      "local_image": ""
-    },
-    {
-      "id": "379889e93adb80f0",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdFQ3MVhsam8wS29xQVFaVkVRTnZzNDhQM3dpS21aSk5nZHFGRkVON3ZBejNWdG53M1VwS0tYbUJwXzlUUWdRZWhhRVJOeGV0RkZVTnJ1NWhPUXcwNGlUV3N2VlJrczFhNXFvZExiaDd3RldpMzdFUVFSaDFhanJHQk8zNG02SmdOLVBkYk1HTWhTVzhybU5qVjM4Xzd0cGxCQWFB?oc=5",
-      "source_id": "gnews_en_local",
-      "source_name": "Khmer Times",
-      "lang": "en",
-      "raw_title": "NBC issues first-quarter liquidity auction timetable for 2027",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-16T17:17:53+00:00",
-      "fetched_at": "2026-12-16T19:49:54.464913+00:00",
-      "category_hint": "mixed",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "柬央行公布2027年第一季度流动性拍卖时间表",
-      "summary": "柬埔寨国家银行发布了2027年第一季度的流动性拍卖时间表。",
-      "importance": 3,
-      "tags_json": "[\"柬埔寨国家银行\", \"流动性拍卖\"]",
-      "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.3,
-      "policy_flag": true,
-      "entities_json": "[\"柬埔寨国家银行\", \"流动性拍卖\"]",
-      "first_shown_date": "2026-12-17",
-      "body_text": "",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "柬埔寨国家银行",
-        "流动性拍卖"
-      ],
-      "entities": [
-        "柬埔寨国家银行",
-        "流动性拍卖"
-      ],
-      "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdFQ3MVhsam8wS29xQVFaVkVRTnZzNDhQM3dpS21aSk5nZHFGRkVON3ZBejNWdG53M1VwS0tYbUJwXzlUUWdRZWhhRVJOeGV0RkZVTnJ1NWhPUXcwNGlUV3N2VlJrczFhNXFvZExiaDd3RldpMzdFUVFSaDFhanJHQk8zNG02SmdOLVBkYk1HTWhTVzhybU5qVjM4Xzd0cGxCQWFB?oc=5",
-      "related_sources": [
-        {
-          "source_name": "Khmer Times",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdFQ3MVhsam8wS29xQVFaVkVRTnZzNDhQM3dpS21aSk5nZHFGRkVON3ZBejNWdG53M1VwS0tYbUJwXzlUUWdRZWhhRVJOeGV0RkZVTnJ1NWhPUXcwNGlUV3N2VlJrczFhNXFvZExiaDd3RldpMzdFUVFSaDFhanJHQk8zNG02SmdOLVBkYk1HTWhTVzhybU5qVjM4Xzd0cGxCQWFB?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "379889e93adb80f0"
       ],
       "local_image": ""
     }
