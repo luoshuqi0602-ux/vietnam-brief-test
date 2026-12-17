@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T19:07:14.405362+08:00",
+  "generated_at": "2026-12-18T00:21:34.605186+08:00",
   "country": {
     "code": "bn",
     "flag": "🇧🇳",
@@ -38,35 +38,35 @@
       "name": "中文文莱政经快讯",
       "lang": "zh",
       "count": 0,
-      "error": null
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "id": "gnews_en_intl",
       "name": "国际外媒文莱政经",
       "lang": "en",
       "count": 0,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "error": null
     },
     {
       "id": "bing_macro",
       "name": "宏观、通胀与多边评估（Bing）",
       "lang": "en",
-      "count": 7,
+      "count": 6,
       "error": null
     },
     {
       "id": "gnews_en_country_7dim",
       "name": "文莱外交防务与社会生态动态",
       "lang": "en",
-      "count": 6,
+      "count": 7,
       "error": null
     },
     {
       "id": "gnews_en_macro",
       "name": "文莱宏观与能源线索",
       "lang": "en",
-      "count": 3,
-      "error": null
+      "count": 0,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "id": "bing_official",
@@ -79,7 +79,7 @@
       "id": "gnews_en_local",
       "name": "文莱本土英文报刊聚合",
       "lang": "en",
-      "count": 1,
+      "count": 4,
       "error": null
     },
     {
@@ -112,116 +112,56 @@
     }
   ],
   "fx": {
-    "snap_date": "2026-12-17",
+    "snap_date": "2026-12-18",
     "as_of": "2026-12-17 00:02 UTC",
     "source": "OpenER",
     "currency": "BND",
     "items": [
       {
-        "snap_date": "2026-12-17",
+        "snap_date": "2026-12-18",
         "source": "OpenER",
         "as_of": "2026-12-17 00:02 UTC",
         "code": "USD",
         "buy": 1.3034,
         "transfer": 1.3034,
         "sell": 1.3034,
-        "chg_pct": 0.25799087109224267
+        "chg_pct": 0.0
       },
       {
-        "snap_date": "2026-12-17",
+        "snap_date": "2026-12-18",
         "source": "OpenER",
         "as_of": "2026-12-17 00:02 UTC",
         "code": "CNY",
         "buy": 0.194193,
         "transfer": 0.194193,
         "sell": 0.194193,
-        "chg_pct": 0.18986198890752337
+        "chg_pct": 0.0
       },
       {
-        "snap_date": "2026-12-17",
+        "snap_date": "2026-12-18",
         "source": "OpenER",
         "as_of": "2026-12-17 00:02 UTC",
         "code": "EUR",
         "buy": 1.393613,
         "transfer": 1.393613,
         "sell": 1.393613,
-        "chg_pct": -0.33469380165673557
+        "chg_pct": 0.0
       },
       {
-        "snap_date": "2026-12-17",
+        "snap_date": "2026-12-18",
         "source": "OpenER",
         "as_of": "2026-12-17 00:02 UTC",
         "code": "JPY",
         "buy": 0.00804,
         "transfer": 0.00804,
         "sell": 0.00804,
-        "chg_pct": 0.1120657452372099
+        "chg_pct": 0.0
       }
     ]
   },
-  "curated_count": 1,
+  "curated_count": 0,
   "high_shocks": 0,
-  "archive_count": 156,
+  "archive_count": 159,
   "pdf": "briefing_latest.pdf",
-  "articles": [
-    {
-      "id": "431365abc789730e",
-      "url": "https://www.intellinews.com/bruneis-sultan-king-charles-exchange-honours-at-windsor/",
-      "source_id": "bing_policy",
-      "source_name": "bne IntelliNews",
-      "lang": "en",
-      "raw_title": "Brunei’s sultan, King Charles exchange honours at Windsor",
-      "raw_summary": "Brunei's Sultan Haji Hassanal Bolkiah received an honorary knighthood from King Charles III during talks at Windsor Castle earlier this week.",
-      "image_url": "https://www.bing.com/th?id=ONUT.b8jTGpOKAq6gO5J2wUcpuw&pid=News&w=800&h=450&c=14",
-      "published_at": "2026-12-16T16:00:00+00:00",
-      "fetched_at": "2026-12-17T06:44:22.672643+00:00",
-      "category_hint": "politics",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "diplomacy",
-      "title": "文莱苏丹与英国国王互授荣誉骑士勋章",
-      "summary": "文莱苏丹哈桑纳尔·博尔基亚与英国国王查尔斯三世互授荣誉骑士勋章，讨论教育、国防和旅游合作。",
-      "importance": 4,
-      "tags_json": "[\"文莱苏丹\", \"英国国王\"]",
-      "shock_level": "medium",
-      "sentiment": "positive",
-      "sentiment_score": 0.7,
-      "policy_flag": true,
-      "entities_json": "[\"文莱苏丹\", \"英国国王\", \"文莱\"]",
-      "first_shown_date": "2026-12-17",
-      "body_text": "Brunei's Sultan Haji Hassanal Bolkiah received an honorary knighthood from King Charles III during talks at Windsor Castle earlier this week.\n\nBrunei’s Sultan Haji Hassanal Bolkiah received an honorary knighthood from King Charles III during talks at Windsor Castle earlier this week, Asia News Network reports. The Sultan returned the gesture by bestowing one of Brunei’s state decorations on the British monarch.\n\nThe meeting gave the Bruneian ruler a platform to press for closer links with the UK in education, defence and tourism. Brunei is preparing to host Visit Brunei Year 2027 and is seeking more British visitors.\n\nKing Charles appointed the Sultan to the Royal Victorian Order (GCVO) as an Honorary Knight Grand Cross. For his part, the Sultan honoured the King with the D.K.M.B., the Darjah Kerabat Mahkota Brunei.\n\nDuring the talks, the Sultan welcomed ongoing engagement between the two countries, including through their formal bilateral dialogue. He pointed to close cooperation in education and defence. He also thanked the British government for its backing of Bruneian students in the UK.\n\nThe Sultan said he hoped more travellers from the UK would come to Brunei during Visit Brunei Year 2027, helped by the continued operation of direct flights between the two nations. The two monarchs also discussed regional and international matters of shared concern.\n\nPrince ‘Abdul Mateen, Brunei’s Minister of Foreign Affairs, accompanied the Sultan on the visit.\n\nWhen the Sultan arrived at Windsor, King Charles was there to greet him. A Guard of Honour then gave the pair a Royal Salute as they stood together on a dais, while the anthems of both nations were performed. The guard was made up of soldiers from two Grenadier Guards units, Nijmegen Company and The King’s Company, and the regiment belongs to the British Army.\n\nAfter inspecting the guard and watching it march past, the two rulers went inside the castle for their meeting.\n\nBrunei's sultan and King Charles exchange honours at Windsor",
-      "summary_basis": "fulltext",
-      "detail_zh": "[\"文莱苏丹哈桑纳尔·博尔基亚获英国国王查尔斯三世荣誉骑士勋章，双方互赠荣誉勋章。\", \"双方讨论了教育、国防和旅游等领域的合作，文莱希望吸引更多英国游客。\", \"会谈涉及双边对话和直接航班运营，以及区域和国际事务。\", \"文莱外交部长‘阿卜杜·马特恩陪同访问。\"]",
-      "resolved_url": "",
-      "body_zh": "文莱苏丹哈桑纳尔·博尔基亚本周在温莎城堡与英国国王查尔斯三世会谈时，接受了荣誉骑士勋章。\n\n据亚洲新闻网络报道，文莱苏丹哈桑纳尔·博尔基亚本周在温莎城堡与英国国王查尔斯三世会谈时接受了荣誉骑士勋章。作为回赠，苏丹授予英国国王文莱的一种国家勋章。\n\n此次会面为文莱统治者提供了一个平台，以推动与英国在教育、国防和旅游方面的更紧密联系。文莱正准备举办2027年访文年，并寻求更多英国游客。\n\n英国国王查尔斯将文莱苏丹封为皇家维多利亚勋团荣誉骑士团大十字勋章（GCVO）的荣誉骑士。作为回赠，苏丹授予英国国王文莱皇家亲族勋章（D.K.M.B.），即文莱皇家亲族勋位。\n\n在会谈中，苏丹欢迎两国之间的持续互动，包括通过正式双边对话进行的互动。他提到了在教育和国防方面的密切合作，并感谢英国政府对文莱学生的支持。\n\n苏丹表示，希望在2027年访文年期间，更多英国游客能来到文莱，这得益于两国之间持续的直飞航班。两国君主还讨论了双方共同关心的区域和国际事务。\n\n文莱外交与贸易部长阿布·马特恩王子陪同苏丹访问了温莎城堡。\n\n当苏丹抵达温莎时，查尔斯国王迎接了他。随后，仪仗队向这对君主行皇家礼炮，他们在讲台上并肩站立，两国的国歌同时演奏。仪仗队由来自两个掷弹兵单位——尼姆海根公司和国王公司——的士兵组成，该团隶属于英国陆军。\n\n在检阅仪仗队并观看其行进后，两位君主进入城堡进行会面。\n\n文莱苏丹与查尔斯国王在温莎交换了荣誉。",
-      "tags": [
-        "文莱苏丹",
-        "英国国王"
-      ],
-      "entities": [
-        "文莱苏丹",
-        "英国国王",
-        "文莱"
-      ],
-      "detail_points": [
-        "文莱苏丹哈桑纳尔·博尔基亚获英国国王查尔斯三世荣誉骑士勋章，双方互赠荣誉勋章。",
-        "双方讨论了教育、国防和旅游等领域的合作，文莱希望吸引更多英国游客。",
-        "会谈涉及双边对话和直接航班运营，以及区域和国际事务。",
-        "文莱外交部长‘阿卜杜·马特恩陪同访问。"
-      ],
-      "direct_url": "https://www.intellinews.com/bruneis-sultan-king-charles-exchange-honours-at-windsor/",
-      "related_sources": [
-        {
-          "source_name": "bne IntelliNews",
-          "url": "https://www.intellinews.com/bruneis-sultan-king-charles-exchange-honours-at-windsor/"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "431365abc789730e"
-      ],
-      "local_image": "images/431365abc789730e.jpg"
-    }
-  ]
+  "articles": []
 }
