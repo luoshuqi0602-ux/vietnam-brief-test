@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T18:42:49.312363+08:00",
+  "generated_at": "2026-12-19T00:11:28.799313+08:00",
   "country": {
     "code": "bn",
     "flag": "🇧🇳",
@@ -23,8 +23,8 @@
       "id": "bizbrunei_en",
       "name": "Biz Brunei",
       "lang": "en",
-      "count": 0,
-      "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+      "count": 10,
+      "error": null
     },
     {
       "id": "thescoop_en",
@@ -51,21 +51,21 @@
       "id": "bing_macro",
       "name": "宏观、通胀与多边评估（Bing）",
       "lang": "en",
-      "count": 7,
+      "count": 6,
       "error": null
     },
     {
       "id": "gnews_en_country_7dim",
       "name": "文莱外交防务与社会生态动态",
       "lang": "en",
-      "count": 6,
+      "count": 5,
       "error": null
     },
     {
       "id": "gnews_en_macro",
       "name": "文莱宏观与能源线索",
       "lang": "en",
-      "count": 3,
+      "count": 1,
       "error": null
     },
     {
@@ -79,7 +79,7 @@
       "id": "gnews_en_local",
       "name": "文莱本土英文报刊聚合",
       "lang": "en",
-      "count": 0,
+      "count": 1,
       "error": null
     },
     {
@@ -93,7 +93,7 @@
       "id": "bing_policy",
       "name": "监管、财政与伊斯兰金融（Bing）",
       "lang": "en",
-      "count": 4,
+      "count": 6,
       "error": null
     },
     {
@@ -107,172 +107,61 @@
       "id": "bing_credit",
       "name": "银行与龙头企业信用（Bing）",
       "lang": "en",
-      "count": 10,
+      "count": 9,
       "error": null
     }
   ],
   "fx": {
-    "snap_date": "2026-12-18",
+    "snap_date": "2026-12-19",
     "as_of": "2026-12-18 00:02 UTC",
     "source": "OpenER",
     "currency": "BND",
     "items": [
       {
-        "snap_date": "2026-12-18",
+        "snap_date": "2026-12-19",
         "source": "OpenER",
         "as_of": "2026-12-18 00:02 UTC",
         "code": "USD",
         "buy": 1.301929,
         "transfer": 1.301929,
         "sell": 1.301929,
-        "chg_pct": -0.11285867730550869
+        "chg_pct": 0.0
       },
       {
-        "snap_date": "2026-12-18",
+        "snap_date": "2026-12-19",
         "source": "OpenER",
         "as_of": "2026-12-18 00:02 UTC",
         "code": "CNY",
         "buy": 0.193941,
         "transfer": 0.193941,
         "sell": 0.193941,
-        "chg_pct": -0.12976780831440998
+        "chg_pct": 0.0
       },
       {
-        "snap_date": "2026-12-18",
+        "snap_date": "2026-12-19",
         "source": "OpenER",
         "as_of": "2026-12-18 00:02 UTC",
         "code": "EUR",
         "buy": 1.394869,
         "transfer": 1.394869,
         "sell": 1.394869,
-        "chg_pct": 0.09012545089633377
+        "chg_pct": 0.0
       },
       {
-        "snap_date": "2026-12-18",
+        "snap_date": "2026-12-19",
         "source": "OpenER",
         "as_of": "2026-12-18 00:02 UTC",
         "code": "JPY",
         "buy": 0.008059,
         "transfer": 0.008059,
         "sell": 0.008059,
-        "chg_pct": 0.23631840796019798
+        "chg_pct": 0.0
       }
     ]
   },
-  "curated_count": 2,
+  "curated_count": 0,
   "high_shocks": 0,
-  "archive_count": 163,
+  "archive_count": 164,
   "pdf": "briefing_latest.pdf",
-  "articles": [
-    {
-      "id": "7bffe94da81c672f",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBoVVVGbEZtN1VZWWNTeS1iZ2wzcFUtMHQ0MnRRWXprQmQtZkw3MUxDSWxHWFBFZk91a0NqYnVQVGxzSVU2bjBGcm5wc00xMTRJWFZta2tpODV5M21DRlo4V2JnNzFBdlJ5ZGtZVlRMNA?oc=5",
-      "source_id": "gnews_en_country_7dim",
-      "source_name": "联合日报",
-      "lang": "en",
-      "raw_title": "Brunei Ministry of Education Assists 100 Students Returning to School, Provides Uniforms, Stationery, and School Bags",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-18T06:02:31+00:00",
-      "fetched_at": "2026-12-18T10:42:23.357039+00:00",
-      "category_hint": "mixed",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "society",
-      "title": "文莱教育部协助100名学生返校",
-      "summary": "文莱教育部帮助100名学生返校，并提供校服、文具和书包等物资",
-      "importance": 4,
-      "tags_json": "[\"文莱教育部\", \"学生\"]",
-      "shock_level": "low",
-      "sentiment": "positive",
-      "sentiment_score": 0.7,
-      "policy_flag": true,
-      "entities_json": "[\"文莱教育部\", \"学生\"]",
-      "first_shown_date": null,
-      "body_text": "",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "文莱教育部",
-        "学生"
-      ],
-      "entities": [
-        "文莱教育部",
-        "学生"
-      ],
-      "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBoVVVGbEZtN1VZWWNTeS1iZ2wzcFUtMHQ0MnRRWXprQmQtZkw3MUxDSWxHWFBFZk91a0NqYnVQVGxzSVU2bjBGcm5wc00xMTRJWFZta2tpODV5M21DRlo4V2JnNzFBdlJ5ZGtZVlRMNA?oc=5",
-      "related_sources": [
-        {
-          "source_name": "联合日报",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBoVVVGbEZtN1VZWWNTeS1iZ2wzcFUtMHQ0MnRRWXprQmQtZkw3MUxDSWxHWFBFZk91a0NqYnVQVGxzSVU2bjBGcm5wc00xMTRJWFZta2tpODV5M21DRlo4V2JnNzFBdlJ5ZGtZVlRMNA?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "7bffe94da81c672f"
-      ],
-      "local_image": ""
-    },
-    {
-      "id": "d1fa8a2ab06f9a60",
-      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/18/friday-sermon-in-brunei-highlights-compassion-towards-animals-proper-care",
-      "source_id": "bing_politics",
-      "source_name": "The Star",
-      "lang": "en",
-      "raw_title": "Friday sermon in Brunei highlights compassion towards animals, proper care",
-      "raw_summary": "Muslims have been reminded to treat animals with compassion and care, while observing Islamic guidelines on their handling and welfare.",
-      "image_url": "https://www.bing.com/th?id=ONUT.iXq5OkmW5G3SPQUr4ht2wA&pid=News&w=800&h=450&c=14",
-      "published_at": "2026-12-17T17:49:00+00:00",
-      "fetched_at": "2026-12-18T10:42:23.357039+00:00",
-      "category_hint": "politics",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "society",
-      "title": "周五布道强调善待动物",
-      "summary": "文莱周五布道强调善待动物，遵循伊斯兰教义",
-      "importance": 4,
-      "tags_json": "[\"文莱周五布道\", \"动物\"]",
-      "shock_level": "low",
-      "sentiment": "positive",
-      "sentiment_score": 0.6,
-      "policy_flag": true,
-      "entities_json": "[\"文莱周五布道\", \"动物\"]",
-      "first_shown_date": null,
-      "body_text": "BANDAR SERI BEGAWAN: Muslims have been reminded to treat animals with compassion and care, while observing Islamic guidelines on their handling and welfare.\n\nThe reminder was highlighted in this week’s Friday (Dec 18) sermon, which said animals are creations of Allah the Almighty and have their own value and rights that should be respected.\n\nThe sermon emphasised that Islam encourages kindness towards animals, but also sets clear guidelines on keeping and handling them, including dogs.\n\nAccording to the sermon, the Shafi’e school of thought considers dogs among the najis mughallazah (severe impurities), requiring specific cleansing procedures when contact occurs.\n\nCiting a hadith narrated by Abu Hurairah, the sermon explained that a vessel licked by a dog must be washed seven times, with one washing using earth.\n\nIt also referred to a hadith stating that keeping a dog without a recognised need, such as for hunting, guarding livestock or protecting crops, reduces a person’s reward each day.\n\nHowever, the sermon clarified that keeping dogs for legitimate purposes permitted under Islamic teachings is allowed, provided the relevant requirements are observed.\n\nIt also highlighted Brunei Darussalam’s 2012 fatwa, which requires Muslims to avoid keeping dogs of the severe-impurity category within their homes.\n\nThe sermon stressed that this ruling does not mean Muslims are prohibited from having contact with dogs when there is a legitimate need, provided the prescribed cleansing procedures are followed.\n\nThe sermon further cautioned against keeping animals merely for amusement or without proper care, saying owners must ensure their needs are met and that they are not exposed to harm or neglect.\n\nIt called on Muslims to demonstrate kindness and mercy towards all creatures, while remaining within the boundaries established by Islamic teachings.\n\nThe sermon concluded by reminding the congregation that compassion towards animals should be expressed through responsible actions, including caring for them appropriately and avoiding unnecessary harm. - Borneo Bulletin/ANN\n\nNote : API is calculated based on 24hr running average of the most dominant parameter.\n\nSource: Department of Environment, Malaysia",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "斯里巴加湾市：穆斯林被提醒要善待动物，并遵守伊斯兰教在处理和保护动物方面的指导原则。\n\n这一提醒在本周五（12月18日）的布道中得到了强调，布道中指出，动物是全能的真主所创造的，它们有自己的价值和权利，应当受到尊重。\n\n布道强调了伊斯兰教鼓励善待动物的同时，也对饲养和处理动物设定了明确的指导原则，包括狗。\n\n根据布道内容，沙菲仪学派认为狗属于严重的不洁物（najis mughallazah），在接触狗后需要进行特定的清洁程序。\n\n布道引用了阿布·胡赖拉传述的圣训，解释说，被狗舔过的容器必须用水和泥土清洗七次。\n\n布道还引用了另一条圣训，指出如果没有正当理由（如狩猎、看管牲畜或保护庄稼）而养狗，会减少每天的奖赏。\n\n然而，布道澄清，只要符合伊斯兰教义的相关要求，出于合法目的养狗是被允许的。\n\n它还强调了2012年文莱达鲁萨兰的教法，要求穆斯林避免在家中养严重不洁类的狗。\n\n布道强调，这一规定并不意味着穆斯林在有合法需要时不能接触狗，只要遵循规定的清洁程序。\n\n布道还警告不要仅仅为了娱乐或没有适当照顾而养动物，指出主人必须确保动物的需求得到满足，并且不会受到伤害或忽视。\n\n它呼吁穆斯林对所有生物都要表现出仁慈和怜悯，同时遵守伊斯兰教义所设定的界限。\n\n布道最后提醒会众，对动物的同情应该通过负责任的行为来表达，包括适当照顾它们并避免不必要的伤害。 - 波隆尼亚公报/ANN",
-      "tags": [
-        "文莱周五布道",
-        "动物"
-      ],
-      "entities": [
-        "文莱周五布道",
-        "动物"
-      ],
-      "detail_points": [
-        "周五布道强调善待动物，尊重其价值和权利，鼓励伊斯兰教徒对动物友善但需遵守相关规定。",
-        "布道引用了关于狗舔过的容器需清洗七次的圣训，以及养狗需有正当理由的圣训。",
-        "2012年布城的教法规定禁止在家中养严重不洁的狗，但允许出于正当目的养狗。"
-      ],
-      "direct_url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/18/friday-sermon-in-brunei-highlights-compassion-towards-animals-proper-care",
-      "related_sources": [
-        {
-          "source_name": "The Star",
-          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/18/friday-sermon-in-brunei-highlights-compassion-towards-animals-proper-care"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "d1fa8a2ab06f9a60"
-      ],
-      "local_image": "images/d1fa8a2ab06f9a60.jpg"
-    }
-  ]
+  "articles": []
 }
