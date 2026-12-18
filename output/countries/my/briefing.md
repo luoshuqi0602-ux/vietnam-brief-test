@@ -1,29 +1,25 @@
 # 马来西亚国别动态每日简报 (2026-12-18)
-> 更新时间：2026-12-18 14:02 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 1 条）
+> 更新时间：2026-12-18 18:34 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 1 条）
 
-## 1. 政治：党政会议、政策、法治与治理（6 条）
+## 1. 政治：党政会议、政策、法治与治理（5 条）
 
-1. **沙捞越三位副首席部长连任**
-   - 沙捞越三位资深领导人连任副首席部长，其中一位还当选为新任首席部长，反映了GPS在州选举中的胜利。
-   - 来源：马新社 Bernama（英文）（12-18 13:45） | 情绪：偏多 | 主体：Douglas Uggah Embas / Awang Tengah Ali Hasan / Sim Kui Hian | [原文](http://www.bernama.com/en/news.php?id=2649549)
+1. **Umno否认企图推翻政府并准备GE16选举**
+   - Umno最高理事会会议仅讨论GE16的准备和策略，否认有推翻政府或更换首相的计划。
+   - 来源：FMT Nation（12-18 18:12） | 情绪：中性 | 主体：Umno / Asyraf / GE16 | [原文](https://www.freemalaysiatoday.com/category/nation/2026/12/18/no-plot-to-topple-govt-umno-just-making-plans-for-ge16-says-asyraf)
 
-2. **Bersih敦促政党履行竞选承诺**
-   - Bersih主席Faisal Abdul Aziz敦促政党在寻求新授权前先履行上届大选的竞选承诺。
-   - 来源：FMT Nation（12-18 13:08） | 情绪：中性 | 主体：Bersih / Faisal Abdul Aziz | [原文](https://www.freemalaysiatoday.com/category/nation/2026/12/18/fulfil-past-election-pledges-before-seeking-fresh-mandate-bersih-tells-parties)
+2. **马来西亚警方申请国际刑警红色通缉令追捕5名军方毒品团伙成员**
+   - 马来西亚警方正与邻国合作，通过国际刑警组织发布红色通缉令追捕5名军方毒品团伙成员。
+   - 来源：FMT Nation（12-18 16:03） | 情绪：中性 | 主体：马来西亚警方 / 国际刑警组织 / 军方毒品团伙成员 | [原文](https://www.freemalaysiatoday.com/category/nation/2026/12/18/cops-seek-interpol-red-notice-for-5-in-rmaf-linked-drug-syndicate)
 
-3. **财政部副部长：政府不会干涉TNG电子钱包费率**
-   - 财政部副部长Liew Chin Tong表示政府不会干涉TNG电子钱包费率决定，强调网络安全的重要性。
-   - 来源：Malay Mail 国内政经（12-18 12:44） | 情绪：中性 | 主体：Liew Chin Tong / TNG Digital Sdn Bhd | [原文](https://www.malaymail.com/news/malaysia/2026/12/18/liew-putrajaya-wont-interfere-in-tng-ewallet-fee-someone-has-to-pay-for-cybersecurity/247673)
+3. **马来西亚UMNO党支持安瓦尔政府**
+   - 马来西亚UMNO党表示将支持安瓦尔领导的政府，并强调通过民主手段重获民众信任。
+   - 来源：Reuters（12-18 09:44） | 情绪：偏多 | 主体：UMNO / Anwar Ibrahim / Government Support | [原文](https://www.msn.com/en-us/news/other/malaysia-s-umno-party-says-it-will-stay-in-unity-government/ar-AA2jR1iv)
 
-4. **PAS批评政府“坚不可摧的屋顶”已开始漏水**
-   - PAS助理秘书长Syahir Che Sulaiman批评政府内部混乱，称PAS无意参与，并警告政府可能面临崩溃。
-   - 来源：FMT Nation（12-18 12:09） | 情绪：偏空 | 主体：PAS / Syahir Che Sulaiman | [原文](https://www.freemalaysiatoday.com/category/nation/2026/12/18/govt-s-impenetrable-roof-already-leaking-says-pas-leader)
+4. **安瓦尔称马来西亚面临大量网络攻击**
+   - 安瓦尔表示，马来西亚每月面临数万次网络攻击，主要针对银行、金融机构、政府机关及私营企业，来源地难以追踪。
+   - 来源：FMT Business（12-18 01:16） | 情绪：中性 | 主体：Anwar Ibrahim / cyberattacks / Malaysia | [原文](https://www.freemalaysiatoday.com/category/nation/2026/12/18/ukraine-among-sources-of-cyberattacks-on-malaysia-says-anwar)
 
-5. **上诉法院推翻DPP释放被扣股份的命令**
-   - 上诉法院推翻DPP关于释放被扣股份的命令，认为DPP的决定与高等法院的判决不符。
-   - 来源：FMT Nation（12-18 12:00） | 情绪：偏空 | 主体：上诉法院 / DPP / Chan Eng Leong | [原文](https://www.freemalaysiatoday.com/category/nation/2026/12/18/appeals-court-quashes-dpp-s-orders-releasing-seized-shares-to-businessmen)
-
-6. **安瓦尔称联盟未破裂**
+5. **安瓦尔称联盟未破裂**
    - 马来西亚反对党联盟在试图推翻政府失败后，安瓦尔表示联盟仍然完整。
    - 来源：Bloomberg（12-18 00:02） | 情绪：中性 | 主体：Anwar Ibrahim / Malaysia | [原文](https://news.google.com/rss/articles/CBMiswFBVV95cUxPTnRjYk1JR3M3VVlvaHN2OVBiNXlQV0N3MzJmeV9MOWNaSmZvWXhwZ3BCMktfRVNscXplNVpScHNudldUaGx4dzNtOUY3RVRnV0NCeVFkdUNfTWl4SHF6NldYR2tibHhJWXJnSGhrd1p5b1JMRjJrMjRUSk9fUmNrN3cwODk2VlpwTWhVR3J0ZXFGRFJhZWM2NWJLQnBfZklCbm1nM3lhN2tiZDRtUGEzN002cw?oc=5)
 
@@ -33,29 +29,29 @@
    - 马来西亚11月出口同比增长75%，创历史新高，主要得益于半导体和人工智能技术的全球需求。
    - 来源：FMT Business（12-18 12:36） | 情绪：偏多 | 主体：马来西亚 / 贸易部 / 统计局 | [原文](https://www.freemalaysiatoday.com/category/business/2026/12/18/exports-grow-at-record-pace-in-november-on-tech-boom)
 
-2. **智库呼吁暂停数据中心审批**
-   - MSN智库建议暂停新数据中心审批，强调需先建立可信监管框架。
-   - 来源：FMT Nation（12-18 11:30） | 情绪：中性 | 主体：MSN / Putrajaya / Charles Santiago | [原文](https://www.freemalaysiatoday.com/category/nation/2026/12/18/think-tank-calls-for-moratorium-on-new-data-centre-approvals)
-
-3. **马来西亚对2027年美国芯片限制和AI风险持谨慎态度**
-   - 马来西亚总理安瓦尔表示对2027年美国芯片限制和AI风险持谨慎态度，但预计订单不会放缓
-   - 来源：Malay Mail 财经（12-18 08:53） | 情绪：中性 | 主体：Anwar Ibrahim / PUTRAJAYA | [原文](https://www.malaymail.com/news/money/2026/12/18/malaysia-cautious-over-us-chip-curbs-and-ai-risks-in-2027-but-anwar-sees-no-slowdown-in-orders/247601)
-
-4. **奥迪投资8亿美元建美工厂**
+2. **奥迪投资8亿美元建美工厂**
    - 奥迪计划在美国新建工厂生产SUV，以增强在美国市场的竞争力，对抗特朗普政府的关税政策。
    - 来源：FMT Business（12-18 07:03） | 情绪：中性 | 主体：Audi / US$800mil / SUV | [原文](https://www.freemalaysiatoday.com/category/business/2026/12/18/audi-to-plow-us-800mil-into-us-plant-to-build-suv-for-american-market)
 
-5. **马来西亚数据中心容量预计2028年超3GW**
+3. **马交所结束13日连跌**
+   - 马交所富时隆综指（FBM KLCI）在下午收涨4.84点至1,516.48点，全天交易量在尾盘时激增至2.98亿单位，成交额为3.38亿林吉特。
+   - 来源：FMT Business（12-18 03:49） | 情绪：偏多 | 主体：FBM KLCI / Bursa Malaysia | [原文](https://www.freemalaysiatoday.com/category/business/2026/12/18/bursa-malaysia-snaps-13-day-losing-streak-on-late-buying)
+
+4. **马来西亚数据中心容量预计2028年超3GW**
    - 马来西亚数据中心容量预计2028年将达到3GW，超过新加坡、印尼和越南的总和。
    - 来源：The Star（12-18 00:00） | 情绪：偏多 | 主体：马来西亚 / 数据中心 / MARC Ratings Bhd | [原文](https://www.thestar.com.my/business/business-news/2026/12/18/malaysias-dc-capacity-set-to-top-3gw-by-2028)
 
-6. **马交所低开受外资抛售影响**
-   - 马交所周五低开，因外资持续抛售和投资者谨慎情绪影响，尽管市场整体表现积极。
-   - 来源：BusinessToday（12-18 00:00） | 情绪：中性 | 主体：Bursa Malaysia | [原文](https://www.businesstoday.com.my/2026/12/18/bursa-malaysia-starts-lower-as-foreign-selling-weighs-on-sentiment/)
+5. **马来西亚KLCI扩大至50家公司**
+   - 马来西亚主要股票指数从30家公司扩大至50家公司，新增20只股票，银行和公用事业占比减少。
+   - 来源：The Edge Malaysia（12-18 00:00） | 情绪：中性 | 主体：KLCI / Bursa Malaysia | [原文](https://theedgemalaysia.com/edge-tv-detail?id=node/830347)
 
-7. **雀巢马来西亚冰淇淋业务退出**
-   - 雀巢马来西亚将其冰淇淋制造业务和营销分销业务出售，预计FY27利润可能下降。
-   - 来源：BusinessToday（12-18 00:00） | 情绪：中性 | 主体：Nestle Malaysia | [原文](https://www.businesstoday.com.my/2026/12/18/nestle-malaysia-ice-cream-business-exit-seen-as-positive-move-although-fy27-profit-could-dip/)
+6. **韩国副首相：韩国将成AI全球领导者**
+   - 韩国副首相兼科学部长表示，中东国家对韩国AI产品最感兴趣，韩国正与中亚国家进行合作。
+   - 来源：FMT Business（12-18 16:13） | 情绪：偏多 | 主体：South Korea / AI / Middle Eastern countries | [原文](https://www.freemalaysiatoday.com/category/business/2026/12/18/south-korea-eyes-ai-exports-as-foreign-interest-grows-says-deputy-pm)
+
+7. **渣打银行马来西亚任命朱金森为新CEO**
+   - 渣打银行马来西亚宣布任命朱金森为新任CEO及覆盖银行负责人。
+   - 来源：The Star（12-18 15:45） | 情绪：中性 | 主体：渣打银行 / 马来西亚 / 朱金森 | [原文](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUFFKcEpzdm9STlJ4SXB4MTA5cU11bmtfdjZKZDdHMzhueTFvRU9GYUR5TTB4Q05odlp3cVZXSUlSY2wwMDdOY0tBQ3hyWkY4VHRYLUdEZ3htcGdyci1GejZlLWJzbk9oX3ZIRHREcEtCNXFLQ0U2MkxjR0EzbGlnM1RacjhDbnFmd0pJbkFCX0VLbm1HRGhwd25JS3Z4cVE5SUJ4WTAtaXdpbTYyRm54cnk5dVdNeTdxY3JVVG1fWWRXV1IzTlA1d053NW1jcmx3SzhQSw?oc=5)
 
 ## 3. 文化：文旅、文艺、非遗与体育（2 条）
 
@@ -87,11 +83,11 @@
    - 马来西亚占全球排放量的0.7%，但气候变化对其影响显著，如2021年洪水造成约61亿林吉特损失，干旱影响农业和粮食安全。
    - 来源：FMT Nation（12-18 11:00） | 情绪：中性 | 主体：气候危机 / 气候变化 / 马来西亚 | [原文](https://www.freemalaysiatoday.com/category/nation/2026/12/18/why-malaysia-matters-in-the-global-climate-crisis)
 
-2. **马来西亚垃圾焚烧引发废料改革呼吁**
-   - 马来西亚多地发生垃圾焚烧事件，引发政府和民众对废料处理系统的改革呼吁。
-   - 来源：Asia News Network（12-18 11:09） | 情绪：中性 | 主体：马来西亚 | [原文](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQnlCRTBCOU1IQktwNDZwenNWRm9WcnJTUW83aXdSZXBuZk55TWdZZ19qNDFJT3RaV1RrTkc5ZEVJUHZOb0YyRTVRTlAwcWRsNGgzb0M1N012R0thcFV4Qmt2YUE1eVVDNFZoc0t4ek9FNXAzU3dBOFFPdm1jVVNZcTJIMjVlR2hW?oc=5)
+2. **砂拉越垃圾填埋场火灾70%被扑灭，预计明日完成扑灭**
+   - 砂拉越垃圾填埋场火灾已扑灭70%，预计明日完成扑灭，空气质量有所改善。
+   - 来源：Malay Mail 国内政经（12-18 16:16） | 情绪：偏多 | 主体：Kayu Madang landfill / 火灾 / 空气质量 | [原文](https://www.malaymail.com/news/malaysia/2026/12/18/kayu-madang-landfill-fire-70pc-contained-hajiji-says-ops-could-finish-by-tomorrow/247718)
 
-## 6. 对外外交：国际交往与双多边合作（2 条）
+## 6. 对外外交：国际交往与双多边合作（4 条）
 
 1. **马来西亚谴责以色列袭击联合国维和人员**
    - 马来西亚常驻联合国代表在X平台上表示，马来西亚支持联合国维和人员的安全，并重申支持联合国安理会第2823号决议。
@@ -101,12 +97,16 @@
    - 马来西亚总理安瓦尔敦促国际社会在西亚洲冲突问题上发声，呼吁各国采取一致立场保护受影响的生命和财产。
    - 来源：马新社 Bernama（英文）（12-18 00:11） | 情绪：偏多 | 主体：Prime Minister Datuk Seri Anwar Ibrahim / West Asia conflict / United States | [原文](http://www.bernama.com/en/news.php?id=2649415)
 
-## 7. 军事：国防建设与防务安全（2 条）
+3. **马来西亚加强网络安全防御**
+   - 马来西亚总理安瓦尔表示，该国每月面临数万次网络攻击，已召开特别国家安全会议评估威胁并协调应对措施。
+   - 来源：Malay Mail（12-18 01:51） | 情绪：中性 | 主体：Anwar Ibrahim / cybersecurity / National Security Council | [原文](https://www.malaymail.com/news/malaysia/2026/12/18/malaysia-boosts-cyber-defences-over-surging-digital-attacks-on-firms-and-govt/247713)
+
+4. **马来西亚总理称部分网络攻击来自乌克兰**
+   - 马来西亚总理安瓦尔表示，该国网络攻击来源地包括乌克兰，追踪攻击源头困难，整体情况可控。
+   - 来源：The Star（12-18 01:25） | 情绪：中性 | 主体：Anwar Ibrahim / cyberattacks / Ukraine | [原文](https://www.thestar.com.my/news/nation/2026/12/18/some-cyberattacks-on-malaysia-launched-from-ukraine-says-pm)
+
+## 7. 军事：国防建设与防务安全（1 条）
 
 1. **马来西亚订购Desan多用途指挥平台**
    - 马来西亚订购Desan公司的多用途指挥平台
    - 来源：Asian Military Review（12-18 07:16） | 情绪：偏多 | 主体：马来西亚 / Desan / 多用途指挥平台 | [原文](https://news.google.com/rss/articles/CBMiswFBVV95cUxNelFidjlBX0pvMHFVQ2JlcXgtdklNMXkzd0FDbUtpQmxYTUQyYnptRmx1VXNzdU4yVUVldmhZeU5sQTJWYkt3RkZacm5yNEVERGFyRmhzbHl2Y3pUNXd0NXhyNVM3ZUlFQ3ZzSnlJU2lpT3N4N215VWNCTTB2SDVoMEJyUUZYZXEwVjFDSVBkU185ekRxWE5UZ1dKQ1oxUXd0N2doOW82Y3QwMVVfSWRNeGJFcw?oc=5)
-
-2. **前军方领导人及其妻子挑战洗钱指控**
-   - 前军方领导人及其妻子对洗钱指控提出质疑，认为指控未具体说明其非法活动。
-   - 来源：FMT Nation（12-18 13:33） | 情绪：偏空 | 主体：前军方领导人 / 其妻子 | [原文](https://www.freemalaysiatoday.com/category/nation/2026/12/18/ex-army-chief-wife-challenge-money-laundering-charges)

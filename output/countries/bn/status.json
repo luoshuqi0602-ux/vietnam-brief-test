@@ -3,16 +3,22 @@
   "country_zh": "文莱",
   "level": "degraded",
   "level_label": "⚠️ 部分异常",
-  "message": "今日暂无符合条件的新增事件",
-  "checked_at": "2026-12-18T14:08:54+08:00",
+  "message": "1 个信源抓取失败（Biz Brunei）",
+  "checked_at": "2026-12-18T18:42:51+08:00",
   "sources_total": 13,
-  "sources_failed": [],
+  "sources_failed": [
+    {
+      "name": "Biz Brunei",
+      "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+    }
+  ],
   "sources_empty": [
     "中文文莱政经快讯",
-    "国际外媒文莱政经"
+    "国际外媒文莱政经",
+    "文莱本土英文报刊聚合"
   ],
-  "curated_count": 0,
+  "curated_count": 2,
   "ai_enabled": true,
-  "ai_processed_this_run": 2,
+  "ai_processed_this_run": 4,
   "fx_ok": true
 }
