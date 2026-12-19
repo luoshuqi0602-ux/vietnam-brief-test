@@ -1,73 +1,69 @@
 # 马来西亚国别动态每日简报 (2026-12-19)
-> 更新时间：2026-12-19 13:50 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 0 条）
+> 更新时间：2026-12-19 18:03 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 0 条）
 
-## 1. 政治：党政会议、政策、法治与治理（9 条）
+## 1. 政治：党政会议、政策、法治与治理（8 条）
 
-1. **安瓦尔：国油与Petros将进行商业会谈**
-   - Petronas与Petros将就沙捞越天然气项目进行商业会谈，涉及安瓦尔领导的政府联盟内部关系。
-   - 来源：Malay Mail 国内政经（12-19 13:17） | 情绪：中性 | 主体：Petronas / Petros / 安瓦尔 | [原文](https://www.malaymail.com/news/malaysia/2026/12/19/zahid-umno-stays-in-unity-govt-until-parliament-dissolved-tebuk-atap-claims-make-no-sense/247790)
+1. **通讯部长建议反对党领袖尊重司法独立**
+   - 马来西亚通讯部长Fahmi Fadzil建议反对党领袖Hamzah Zainudin收回有关政府上台后将采取行动的言论，以尊重司法独立。
+   - 来源：马新社 Bernama（英文）（12-19 17:55） | 情绪：中性 | 主体：Fahmi Fadzil / Hamzah Zainudin / 司法独立 | [原文](http://www.bernama.com/en/news.php?id=2649965)
 
-2. **工程部减少‘病态’项目比例**
-   - 马来西亚工程部将‘病态’项目比例从4.2%降至2.97%，主要归因于承包商能力不足。
-   - 来源：Malay Mail 国内政经（12-19 13:04） | 情绪：中性 | 主体：Works Ministry / sick projects | [原文](https://www.malaymail.com/news/malaysia/2026/12/19/works-ministry-cuts-sick-projects-to-297pc-contractor-weaknesses-to-blame-for-most-delays/247788)
+2. **Pakatan Harapan选择稳定而非改变政权**
+   - Pakatan Harapan选择维持政治稳定，即使在州议会中拥有平衡力量，也不支持改变Pahang政府，而是选择与Barisan Nasional合作。
+   - 来源：Malay Mail 国内政经（12-19 17:27） | 情绪：中性 | 主体：Pakatan Harapan / Pahang政府 | [原文](https://www.malaymail.com/news/malaysia/2026/12/19/fuziah-pakatan-could-topple-pahang-govt-today-by-backing-pn-but-chooses-stability/247817)
 
-3. **扎希德驳斥‘顶盖’阴谋论**
-   - 扎希德否认‘顶盖’阴谋论，称该阴谋论无根据且会损害政府形象。
-   - 来源：FMT Nation（12-19 13:02） | 情绪：偏空 | 主体：Zahid / tebuk atap plot | [原文](https://www.freemalaysiatoday.com/category/nation/2026/12/19/don-t-embarrass-yourself-by-unverifiable-tebuk-atap-claims-says-zahid)
+3. **安瓦尔保留阿米尔·哈兹尔为拉达联合主席**
+   - 马来西亚总理安瓦尔·易卜拉欣宣布阿米尔·哈兹尔继续担任拉达联合主席，尽管他已辞去财政部长职务。
+   - 来源：Malay Mail 国内政经（12-19 17:12） | 情绪：中性 | 主体：安瓦尔·易卜拉欣 / 阿米尔·哈兹尔 / 拉达 | [原文](https://www.malaymail.com/news/malaysia/2026/12/19/anwar-retains-amir-hamzah-as-lada-co-chairman-after-he-quits-as-finance-minister-ii/247814)
 
-4. **霹雳州长否认将提前举行州选**
-   - 霹雳州长阿布·巴卡·哈姆扎表示，州议会不会提前解散，州选举将与第16届大选一起举行，以符合霹雳苏丹的意愿。
-   - 来源：FMT Nation（12-19 11:07） | 情绪：中性 | 主体：霹雳州长 / 阿布·巴卡·哈姆扎 / 霹雳苏丹 | [原文](https://www.freemalaysiatoday.com/category/nation/2026/12/19/no-early-election-for-perlis-says-mb)
+4. **法赫米对推翻政府阴谋回应含糊**
+   - 法赫米在回应有关推翻政府阴谋的提问时含糊其辞，暗示幕后黑手会受到惩罚。
+   - 来源：FMT Nation（12-19 17:02） | 情绪：偏空 | 主体：法赫米 / 推翻政府阴谋 | [原文](https://www.freemalaysiatoday.com/category/nation/2026/12/19/fahmi-gives-cryptic-reply-on-calls-to-name-those-plotting-to-topple-govt)
 
-5. **反对党领袖挑战总理指认“后门”企图幕后黑手**
-   - 反对党领袖要求总理指认试图通过“后门”推翻政府的幕后黑手。
-   - 来源：Malay Mail 国内政经（12-19 10:59） | 情绪：偏空 | 主体：反对党领袖 / 总理 / 政府 | [原文](https://www.malaymail.com/news/malaysia/2026/12/19/hamzah-dares-anwar-to-name-those-behind-alleged-backdoor-bid-to-topple-govt/247769)
+5. **PKR副通讯主任呼吁所有政治人物公开表明立场**
+   - PKR副通讯主任呼吁所有政治人物公开表明立场，尊重民众的意愿并履行政府职责。
+   - 来源：Malay Mail 国内政经（12-19 16:31） | 情绪：偏多 | 主体：PKR / 安瓦尔·易卜拉欣 / 马来西亚政府 | [原文](https://www.malaymail.com/news/malaysia/2026/12/19/amid-tebuk-atap-talk-pkr-leader-urges-all-politicians-to-state-their-stand-openly/247810)
 
-6. **通讯部长反思四年任期**
-   - 通讯部长Datuk Seri Fahmi Fadzil感谢团队在任期内的努力，并表示还有很多工作要做。
-   - 来源：Malay Mail 国内政经（12-19 08:57） | 情绪：偏多 | 主体：Datuk Seri Fahmi Fadzil | [原文](https://www.malaymail.com/news/malaysia/2026/12/19/much-achieved-much-more-to-be-done-fahmi-reflects-on-four-years-as-communications-minister/247757)
+6. **马来西亚总理感谢沙巴、沙捞越支持**
+   - 马来西亚总理安瓦尔感谢沙巴、沙捞越支持，称其政府面临试图推翻的挑战，但仍保持稳定。
+   - 来源：Malay Mail 国内政经（12-19 16:18） | 情绪：偏多 | 主体：Anwar Ibrahim / Sabah / Sarawak | [原文](https://www.malaymail.com/news/malaysia/2026/12/19/anwar-thanks-sabah-sarawak-partners-for-defending-unity-govt-amid-genuine-attempts-to-topple-it/247808)
 
-7. **Wan Saiful被任命为Wawasan选举总监**
-   - Wan Saiful将负责评估Wawasan党在下次大选前的国会议员表现，同时与Perikatan Nasional和Barisan Nasional的盟友进行讨论。
-   - 来源：FMT Nation（12-19 07:23） | 情绪：中性 | 主体：Wan Saiful / Wawasan / Perikatan Nasional | [原文](https://www.freemalaysiatoday.com/category/nation/2026/12/19/wan-saiful-appointed-as-wawasan-election-director)
+7. **马来西亚反贪会调查外交官涉嫌4500万林吉特转账**
+   - 马来西亚反贪会调查外交官Firdaus Azman涉嫌从尼泊尔工人中收取相关万林吉特的生物医学服务费。
+   - 来源：FMT Business（12-19 00:32） | 情绪：偏空 | 主体：MACC / Firdaus Azman / 尼泊尔 | [原文](https://www.freemalaysiatoday.com/category/nation/2026/12/19/macc-probes-diplomat-over-alleged-rm45mil-transfer-to-malaysia)
 
-8. **哈姆扎强调政党合作需真诚**
-   - 哈姆扎强调政党合作需真诚，需讨论对国家有利的议题。
-   - 来源：FMT Nation（12-19 00:04） | 情绪：偏多 | 主体：哈姆扎 / 政党合作 | [原文](https://www.freemalaysiatoday.com/category/nation/2026/12/19/pn-s-partner-must-be-sincere-says-hamzah)
-
-9. **安瓦尔领导获得支持，马来西亚重回正轨**
+8. **安瓦尔领导获得支持，马来西亚重回正轨**
    - 马来西亚总理安瓦尔·易卜拉欣及其盟友支持下，马来西亚政府稳定并维护了两个州的利益。
    - 来源：The Star（12-19 00:00） | 情绪：偏多 | 主体：Anwar Ibrahim / GPS / GRS | [原文](https://www.thestar.com.my/news/nation/2026/12/19/gps-grs-support-puts-malaysia-on-the-right-track)
 
 ## 2. 经济：发展、产业、财税、金融与贸易（7 条）
 
-1. **美国对九家马来西亚企业实施AI芯片出口管制**
-   - 美国将九家马来西亚企业列入AI芯片出口黑名单，影响半导体行业。
-   - 来源：www.scoop.my（12-19 12:42） | 情绪：偏空 | 主体：美国 / 马来西亚 / AI芯片 | [原文](https://news.google.com/rss/articles/CBMirwFBVV95cUxQZjE4bG1lbElLN2lmenpqUkZiQlZuaXNMUlN4bE9hOHFBU3hmV1UxaV80aU9jS1kyd1BxeldGUEFSb1haMHRMSUhjNUF5dDZ6ZTJOQkZoZS1MQnF2OUtNd2hqVG9vb3dFSUR4VENsSDJueHYyYXZYaGhFdVJwMWJIaFhsc0JWN0YzdzQ0bHlXaTg3Y0VQR0FPeUdkZFdpUHRpNW5xbDRZZi1HeHoxQk84?oc=5)
+1. **马来西亚央行警告数字银行服务可能面临临时中断**
+   - 马来西亚国家银行（BNM）警告，数字银行服务可能面临临时中断。
+   - 来源：FMT Business（12-19 16:27） | 情绪：中性 | 主体：BNM | [原文](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNHFIc3ljZFpqQUEwT3lybEJxblV3YUJHcjBwcGV0a1lYNW9ZQTRFQUp2bzBqOXotTDBOenpIc1FDeFpJcVRrblEzTzZib1JEV3lyeXlNMkVvdW9wRGdWZU9DVFoxc3dEWE1HRkNXT2o1eFd5N1dVU2hDb090aWNnTmtrdVZJWVpNcmtnNzVjUzk5ZFg3U2MxZVhENmI5aHBGNmU2QzdjVUtya25VSE8wUnNoYXYtcE5XU0M2ckVIanpXa2M?oc=5)
 
-2. **马来西亚在2026年政府AI准备指数中排名上升至第26位**
+2. **马来西亚副首相：橡胶价格目标至2027年底达到每公斤5令吉**
+   - 马来西亚副首相兼农村及区域发展部长阿末扎希表示，政府目标在2027年底前将橡胶价格提升至每公斤5令吉，同时Risda公司已购买超过20,000吨橡胶。
+   - 来源：Malay Mail 国内政经（12-19 14:10） | 情绪：偏多 | 主体：Risda Plantation Sdn Bhd / Ahmad Zahid Hamidi / Risda Anchor Buyer Programme | [原文](https://www.malaymail.com/news/malaysia/2026/12/19/zahid-govt-targets-rm5-per-kg-rubber-price-by-end-2027-as-risda-buys-over-20000-tonnes/247793)
+
+3. **马来西亚银行限制单笔数字支付最高10,000令吉**
+   - 马来西亚支付网络公司PayNet宣布，从即日起所有零售和企业客户单笔数字支付最高限额为10,000令吉，适用于DuitNow Transfer、DuitNow QR和共享ATM网络即时转账。
+   - 来源：FMT Business（12-19 13:53） | 情绪：中性 | 主体：Payments Network Malaysia Sdn Bhd / PayNet / DuitNow Transfer | [原文](https://www.freemalaysiatoday.com/category/nation/2026/12/19/banks-impose-temporary-rm10-000-limit-on-digital-payments)
+
+4. **马来西亚在2026年政府AI准备指数中排名上升至第26位**
    - 马来西亚在2026年政府AI准备指数中排名上升至第26位，AI基础设施支柱排名第二，全球第七。
    - 来源：FMT Nation（12-19 11:48） | 情绪：偏多 | 主体：digital ministry / National AI Action Plan 2026–2030 | [原文](https://www.freemalaysiatoday.com/category/nation/2026/12/19/malaysia-jumps-12-places-to-26th-in-2026-government-ai-readiness-index)
 
-3. **华尔街股市上涨，科技股表现分化**
-   - 华尔街股市上涨，科技股表现分化，AI相关股票表现不佳。
-   - 来源：Malay Mail 财经（12-19 07:43） | 情绪：偏多 | 主体：纳斯达克指数 / 标准普尔500指数 / 道琼斯指数 | [原文](https://www.malaymail.com/news/money/2026/12/19/wall-street-stocks-rise-as-nvidia-and-tech-giants-regain-ground-amid-ai-concerns/247748)
+5. **美国将多家马来西亚公司加入出口黑名单**
+   - 美国将9家马来西亚公司加入出口黑名单，禁止购买英伟达AI芯片，影响马来西亚数据中心业务。
+   - 来源：KLSE Screener（12-19 09:39） | 情绪：偏空 | 主体：Aolani Cloud Sdn Bhd / Novagate Cloud Sdn Bhd / 英伟达 | [原文](https://www.klsescreener.com/v2/news/view/1844154/us-bars-47-entities-in-malaysia-singapore-other-countries-from-buying-nvidia-ai-chips)
 
-4. **经济学家称Yinson交易融资结构有助于MISC保留现金储备**
-   - 经济学家Harridon Suffian认为，MISC的融资结构有助于保留现金用于现有运营、意外支出和未来项目，同时投资收益可帮助覆盖利息成本。
-   - 来源：FMT Nation（12-19 07:30） | 情绪：偏多 | 主体：MISC / Yinson / EPF | [原文](https://www.freemalaysiatoday.com/category/nation/2026/12/19/borrowing-for-yinson-deal-could-preserve-misc-s-cash-reserves-says-economist)
-
-5. **美国股市连续第三天上涨，但Micron因出口管制担忧下跌**
+6. **美国股市连续第三天上涨，但Micron因出口管制担忧下跌**
    - Micron第一季度业绩超出预期，但警告美国出口管制、中国需求疲软和数据中心监管趋严带来的挑战，拖累半导体指数微幅上涨。
    - 来源：FMT Business（12-19 05:53） | 情绪：中性 | 主体：Micron Technology / US export controls / Philips semiconductor index | [原文](https://www.freemalaysiatoday.com/category/business/2026/12/19/stocks-close-higher-for-third-day-but-micron-weighs-on-chip-rally)
 
-6. **美国将Megaspeed印尼列入出口管制实体名单**
+7. **美国将Megaspeed印尼列入出口管制实体名单**
    - 美国商务部将Megaspeed印尼列入出口管制实体名单，因其存在将先进计算商品转移至敏感用途和用户的高风险。
    - 来源：FMT Business（12-19 05:21） | 情绪：偏空 | 主体：Megaspeed International Indonesia / US export control Entity List | [原文](https://www.freemalaysiatoday.com/category/highlight/2026/12/19/us-blacklists-megaspeed-indonesia)
-
-7. **林吉特汇率预测：马来西亚经济强劲可能推动OPR上调**
-   - 分析认为，马来西亚经济强劲可能导致央行上调隔夜政策利率。
-   - 来源：Malay Mail（12-19 11:03） | 情绪：中性 | 主体：林吉特 / OPR / 马来西亚国家银行 | [原文](https://news.google.com/rss/articles/CBMizgFBVV95cUxQSnhuenhNRmZBQUQ5eVRZYTNSRGNKYTNuVDlzb1RiMFJyYUhSZ1MzVkNWcmxGOWNkQUlzUlJIcl9zVmtIV1luRUY5UDdNX2RXcGEwbFk2UklQZndGQzEyRVEzcnMxT3RBU1ZUa0JQRHFockxPWFlvejFhWVpsazhBVGUyLV9ieENXejN4NzlzdzNlNXYtTUItZXdaNjZhZ2hxUkk3SzVPc2drZnBaQ3FIV2RabklRTzZvV1JyOFpabURPTXRiaVVGSjFrMHJKZ9IB0wFBVV95cUxQYmNoNkEwcktJcEM4eUNtSzBpMUJPRGppdERxYkF4WWQzVC1wUUZ2SmtheTM3SUtpMGo5bWw0Y3J2cEdpQklNSFY3WEp0S0h2ZG1hSFZpTnBTUzVJTXk3NlR6dEIxZC1lSkhERDhYQ3dwRXpRakRDMTVwcjRhY0VaRTBBZUpUdUJtQkk1TUlZSEtpMVFFNnpkbnZmSWdwVC1sVE5sUGhwcnJNMVZ1OGo2RDlnTWJzd2UtNEVic1pJWFlTSlRGMFVnaVBPN1NydGZOczRJ?oc=5)
 
 ## 3. 文化：文旅、文艺、非遗与体育（2 条）
 
@@ -81,17 +77,17 @@
 
 ## 4. 社会：教育、医疗、民生与公共安全（3 条）
 
-1. **马来西亚教育改革面临的挑战**
-   - 马来西亚教育改革面临挑战，需解决教育公平和质量提升问题。
-   - 来源：CNA（12-19 00:55） | 情绪：中性 | 主体：马来西亚 / 教育改革 | [原文](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQldOLUhJRTd5STdYYzhqMkxuWnlKOVpuc3cwV3p0WmdTVHhjLU9RVEppWHpxTHNXUk80V3VMVEM3dnluZnNBR2IySlJ0WVRhUUJnVDE3SEdkSDlxdUZhaXJaelQ2Q25CUEs2aUNXTUJ2N0NlbkcyLXk2cldGT3gzb0FKVlppamlqZFRHenkwY29Pem9xb0szYmdkQnU1T09xaGc?oc=5)
+1. **医院暴力事件致3人受伤**
+   - Selangor卫生部门报告称，因一起暴力事件激活了Code Grey响应机制，医院已派遣应急团队控制现场，并对事件进行内部调查，确保医护人员和患者的安全。
+   - 来源：FMT Nation（12-19 17:46） | 情绪：偏空 | 主体：Selangor卫生部门 / Code Grey / 医院 | [原文](https://www.freemalaysiatoday.com/category/nation/2026/12/19/3-healthcare-workers-patient-hurt-in-assault-at-hospital)
 
-2. **卫生部回应活动参与者感染事件**
-   - 卫生部表示，近期流感和新冠感染率低于警戒水平，强调公众应保持冷静并采取预防措施。
-   - 来源：FMT Nation（12-19 11:05） | 情绪：中性 | 主体：卫生部 / 流感 / 新冠 | [原文](https://www.freemalaysiatoday.com/category/nation/2026/12/19/influenza-covid-19-rates-below-alert-levels-says-health-ministry)
+2. **马来西亚总理宣布斋月援助计划扩大零售点**
+   - 马来西亚总理安瓦尔宣布斋月援助计划将扩大至更多零售点和农民市场，每人将获得100令吉的SARA援助。
+   - 来源：FMT Nation（12-19 16:25） | 情绪：偏多 | 主体：Anwar Ibrahim / SARA | [原文](https://www.freemalaysiatoday.com/category/nation/2026/12/19/malaysians-to-receive-rm100-sara-aid-during-ramadan)
 
-3. **GOF 17团在拉哈德达鲁逮捕146名非法移民**
-   - GOF 17团在拉哈德达鲁记录了3943万林吉特的扣押物，逮捕了146名非法移民。
-   - 来源：Malay Mail 国内政经（12-19 09:21） | 情绪：中性 | 主体：GOF 17团 / SAC Datuk Nor Omar Sappi / Tanjung Labian Tactical Platoon Post | [原文](https://www.malaymail.com/news/malaysia/2026/12/19/gofs-17th-battalion-in-lahad-datu-records-rm3943m-in-seizures-this-year-269-charged-in-court/247761)
+3. **马来西亚将从2027年起禁止16岁以下人士开设社交媒体账户**
+   - 通信部长呼吁家长在假期期间减少孩子使用社交媒体的时间，以防范日益复杂的诈骗手法。
+   - 来源：Malay Mail 国内政经（12-19 15:58） | 情绪：中性 | 主体：Fahmi Fadzil / 社交媒体 | [原文](https://www.malaymail.com/news/malaysia/2026/12/19/under-16-social-media-ban-kicks-in-next-year-fahmi-urges-parents-to-cut-kids-screen-time-during-holidays/247805)
 
 ## 5. 生态：环保、污染治理与绿色发展（1 条）
 
@@ -108,3 +104,9 @@
 2. **美国是否公平对待马来西亚和亚洲？**
    - 文章讨论了美国对马来西亚和亚洲的贸易政策是否公平。
    - 来源：FMT Business（12-19 07:00） | 情绪：中性 | 主体：美国 / 马来西亚 / 亚洲 | [原文](https://news.google.com/rss/articles/CBMirwFBVV95cUxQU2NfdE1zQmgxN2w3M2lsaWx6aXhid2JrRmFMXzBUNWtFdVlOcHVzZElvUWNIOVVOb3NPbmlfdzFpb0J0LVpHS2M5NVc3SnlMNzZpQnhNenhPUi1zNGt3TXBwSmZDclU0QTltY2JmZkpiSkphYUV6WlU4X0hzNFhhUTMzdjFjT29yakJ6U0pUdWdTZHViZHlaTlVoOXQxN2FyaDA5bGMwQkd2X084NHd3?oc=5)
+
+## 7. 军事：国防建设与防务安全（1 条）
+
+1. **马来西亚国防增设MAF网络部队以应对日益复杂的网络威胁**
+   - 马来西亚国防部长表示，将通过增设MAF网络部队来应对日益复杂的网络威胁，并计划采购战略资产以确保军队保持作战能力。
+   - 来源：Malay Mail 国内政经（12-19 15:17） | 情绪：中性 | 主体：Mindef / MAF Cyber Force / Adly Zahari | [原文](https://www.malaymail.com/news/malaysia/2026/12/19/mindef-setting-up-maf-cyber-force-to-counter-growing-cyber-threats-says-deputy-minister/247800)

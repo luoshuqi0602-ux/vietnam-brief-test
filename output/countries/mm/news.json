@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T13:56:44.336697+08:00",
+  "generated_at": "2026-12-19T18:06:39.551792+08:00",
   "country": {
     "code": "mm",
     "flag": "🇲🇲",
@@ -23,15 +23,15 @@
       "id": "eleven_mm",
       "name": "Eleven Myanmar",
       "lang": "en",
-      "count": 2,
-      "error": null
+      "count": 0,
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "id": "myanmar_now_en",
       "name": "Myanmar Now",
       "lang": "en",
-      "count": 10,
-      "error": null
+      "count": 0,
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "id": "rfa_mm",
@@ -65,21 +65,21 @@
       "id": "bing_policy",
       "name": "外汇管制与金融政策（Bing）",
       "lang": "en",
-      "count": 9,
+      "count": 8,
       "error": null
     },
     {
       "id": "bing_macro",
       "name": "宏观、通胀与缅元市场（Bing）",
       "lang": "en",
-      "count": 8,
+      "count": 9,
       "error": null
     },
     {
       "id": "bing_politics",
       "name": "政局、大选与冲突治理（Bing）",
       "lang": "en",
-      "count": 9,
+      "count": 8,
       "error": null
     },
     {
@@ -93,35 +93,35 @@
       "id": "gnews_en_country_7dim",
       "name": "缅甸外交防务与社会生态动态",
       "lang": "en",
-      "count": 13,
+      "count": 14,
       "error": null
     },
     {
       "id": "gnews_en_policy",
       "name": "缅甸央行与制裁线索",
       "lang": "en",
-      "count": 6,
+      "count": 5,
       "error": null
     },
     {
       "id": "gnews_en_trade",
       "name": "缅甸稀土、能源与边贸",
       "lang": "en",
-      "count": 14,
+      "count": 13,
       "error": null
     },
     {
       "id": "bing_official",
       "name": "缅甸金融与监管（CBM/FATF/制裁）",
       "lang": "en",
-      "count": 11,
+      "count": 10,
       "error": null
     },
     {
       "id": "bing_credit",
       "name": "银行流动性与企业信用（Bing）",
       "lang": "en",
-      "count": 9,
+      "count": 10,
       "error": null
     }
   ],
@@ -173,9 +173,9 @@
       }
     ]
   },
-  "curated_count": 10,
+  "curated_count": 13,
   "high_shocks": 1,
-  "archive_count": 583,
+  "archive_count": 591,
   "pdf": "briefing_latest.pdf",
   "articles": [
     {
@@ -203,7 +203,7 @@
       "sentiment_score": 0.3,
       "policy_flag": true,
       "entities_json": "[\"敏昂莱\", \"莱皮汀村\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-19",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -232,6 +232,60 @@
       "local_image": ""
     },
     {
+      "id": "ef852f30e41d0f18",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvR2hmaVYydXpDVlNfMU84VkJ2eFplb0xFS3l3RHBXUDBZN2FpUzkxNVRIampyZ3pHcWQxMmhuT1N6Y3V4TUJyNmpHcTFSM1J5TmtNd0ZnLXFaVlFYQXJIcllMZ3NscjjSAVxBVV95cUxPTTJteG13MXRfZDJyYmswaWxJTmp2SzJ3SWNjaF9xZnQtY19uU3doTlo3SXJCQWdpT0pPY2s2RndqLUtnem0wREdnQ1RLYjNhWTMtLXdnR0ZqUXZiZw?oc=5",
+      "source_id": "gnews_en_country_7dim",
+      "source_name": "Modern Ghana",
+      "lang": "en",
+      "raw_title": "Myanmar Looks to a New Future with Its First Election Since the Military Coup",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-19T06:40:00+00:00",
+      "fetched_at": "2026-12-19T10:05:40.593450+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "politics",
+      "title": "缅甸军政府后首次选举",
+      "summary": "缅甸举行自军事政变以来的首次选举",
+      "importance": 4,
+      "tags_json": "[\"缅甸\", \"军政府\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"缅甸\", \"军政府\", \"选举\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "缅甸",
+        "军政府"
+      ],
+      "entities": [
+        "缅甸",
+        "军政府",
+        "选举"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvR2hmaVYydXpDVlNfMU84VkJ2eFplb0xFS3l3RHBXUDBZN2FpUzkxNVRIampyZ3pHcWQxMmhuT1N6Y3V4TUJyNmpHcTFSM1J5TmtNd0ZnLXFaVlFYQXJIcllMZ3NscjjSAVxBVV95cUxPTTJteG13MXRfZDJyYmswaWxJTmp2SzJ3SWNjaF9xZnQtY19uU3doTlo3SXJCQWdpT0pPY2s2RndqLUtnem0wREdnQ1RLYjNhWTMtLXdnR0ZqUXZiZw?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Modern Ghana",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvR2hmaVYydXpDVlNfMU84VkJ2eFplb0xFS3l3RHBXUDBZN2FpUzkxNVRIampyZ3pHcWQxMmhuT1N6Y3V4TUJyNmpHcTFSM1J5TmtNd0ZnLXFaVlFYQXJIcllMZ3NscjjSAVxBVV95cUxPTTJteG13MXRfZDJyYmswaWxJTmp2SzJ3SWNjaF9xZnQtY19uU3doTlo3SXJCQWdpT0pPY2s2RndqLUtnem0wREdnQ1RLYjNhWTMtLXdnR0ZqUXZiZw?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "ef852f30e41d0f18"
+      ],
+      "local_image": ""
+    },
+    {
       "id": "2ae5888874411b56",
       "url": "https://www.irrawaddy.com/news/china-briefing/regime-expo-exposes-beijing-friction-conflict-tin-flows-and-more.html",
       "source_id": "irrawaddy_en",
@@ -256,10 +310,10 @@
       "sentiment_score": 0.7,
       "policy_flag": true,
       "entities_json": "[\"中国大使\", \"缅甸投资贸易网络峰会\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-19",
       "body_text": "As Myanmar’s regime rolled out the red carpet for Chinese investors at a grand investment summit in Naypyitaw this week, Beijing’s ambassador had a blunt message: fix the business environment and make trade work.\n\nChinese Ambassador Ma Jia, speaking at the Dec. 15 Myanmar-China Investment and Trade Networking Summit, called on both countries to facilitate two-way trade and strengthen dialogue between their business sectors.\n\nThe Chinese Embassy said the summit attracted more than 1,000 participants, including regime officials and business representatives from both countries.\n\nHer appeal comes as Chinese businesses in Myanmar struggle with import restrictions, foreign-exchange controls, rolling power outages, and inconsistent regulations. The difficulties have contributed to the exit or planned closure of at least 44 foreign businesses and ventures, including Chinese-owned companies, since coup leader Min Aung Hlaing installed himself as president in April, even as he continues to court fresh investment from Beijing and other allies.\n\nThe summit delivered 19 memorandums of understanding covering manufacturing, infrastructure, energy, mining and other sectors — though neither their financial value nor their timelines were disclosed. Meanwhile, major China-backed infrastructure projects remain stalled, with several planned routes and project sites located in territory beyond the regime’s control.\n\nThe accompanying trade expo also underscored the difficulties confronting bilateral commerce. Having lost control of much of Myanmar’s northern border with China to ethnic armed organizations (EAOs) in Shan and Kachin states, the regime is turning to maritime routes for trade with its powerful neighbor.\n\nOverland trade with China’s Yunnan Province has traditionally been a cornerstone of bilateral commerce. But the regime has imposed sweeping restrictions on Chinese imports passing through EAO-controlled crossings, seeking to deny the armed groups tax revenues that could finance their military operations.\n\nThe irony was on full display at the Naypyitaw expo. Rather than crossing directly from neighboring Yunnan, Chinese merchandise had to take the long way around, arriving by sea at Yangon port before being trucked inland to the capital.\n\nThe heavy presence of signal jammers at the venue in the regime’s nerve center highlighted precarious security conditions nationwide, while the teeming crowds laid bare the economic mismanagement driving shortages.\n\nMyanmar’s conflict-tainted tin is flowing into China through Thailand, with shipments surging as Chinese buyers tap the mineral wealth of war-torn Tanintharyi Region, according to a new investigation.\n\nThai customs data show that 5,061 tonnes of Myanmar tin ore entered Thailand in the first nine months of 2026, compared with just a few hundred tonnes annually before the 2021 military coup. Almost all of the ore is subsequently shipped to China for processing.\n\nThe findings come from a joint investigation published on Dec. 15 by Mongabay, a US-based nonprofit environmental news organization; Lighthouse Reports, a Netherlands-based nonprofit investigative journalism organization; and Dawei Watch, a Myanmar ne",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"中国大使呼吁缅甸改善商业环境，强调双向贸易和加强商界对话。\", \"缅甸军政府继续吸引中国投资，但中国企业面临进口限制、外汇控制等挑战。\", \"中国支持的基础设施项目因控制权问题停滞，缅甸转向海运贸易。\", \"缅甸军政府利用和平谈判分化统治，同时继续军事行动。\"]",
       "resolved_url": "",
       "body_zh": "在缅甸国家管理委员会本周在内比都举办的一场盛大投资峰会上，为吸引中国投资者敞开大门之际，北京的大使传达了一个直截了当的信息：改善商业环境，让贸易运转起来。\n\n中国大使马嘉在12月15日的缅甸-中国投资与贸易网络峰会上呼吁两国促进双向贸易，并加强两国商业部门之间的对话。\n\n中国大使馆表示，此次峰会吸引了超过1000名参与者，包括两国的政府官员和商业代表。\n\n她的呼吁正值中国企业在缅甸面临进口限制、外汇管制、断电以及不一致的法规等问题之际。这些问题导致至少44家外国企业和项目，包括中国企业，自4月敏昂莱自封总统以来退出或计划关闭，尽管他仍在继续吸引来自北京和其他盟友的新投资。\n\n此次峰会签署了19项谅解备忘录，涵盖制造业、基础设施、能源、矿业及其他领域，但未披露这些协议的财务价值和时间表。与此同时，主要由中国支持的基础设施项目仍处于停滞状态，其中一些规划路线和项目地点位于国家控制之外的地区。\n\n伴随此次贸易博览会也凸显了双边贸易面临的困难。由于失去了对掸邦和克钦邦与中国接壤大部分地区的控制权，该政权正转向海运路线与这个强大的邻国进行贸易。\n\n中国与云南省的过境贸易一直是双边贸易的基石。但军政府对通过少数民族武装组织控制的边境点进口中国的商品实施了广泛的限制，试图剥夺武装组织的税收收入，这些收入原本可以资助他们的军事行动。\n\n在内比都博览会上，这种讽刺尤为明显。中国商品并非直接从邻近的云南省入境，而是绕远路，先通过仰光港海运，再通过卡车运往首都。\n\n在军政府权力中心的会场中，信号干扰器的大量存在凸显了全国范围内的安全状况脆弱，而熙熙攘攘的人群则揭示了导致物资短缺的经济管理不善。\n\n根据一项新的调查，缅甸冲突地区的锡矿正通过泰国流入中国，随着中国买家利用战乱不断的Tanintharyi地区丰富的矿产资源，锡矿的出口量急剧增加。\n\n泰国海关数据显示，2026年前九个月，有5,061吨缅甸锡矿石进入泰国，而2021年军事政变前，每年仅进口几百吨。几乎所有的锡矿石随后都被运往中国进行加工。\n\n这些发现来自一家总部位于美国的非营利环保新闻机构Mongabay、一家总部位于荷兰的非营利调查 journalism 组织Lighthouse Reports以及缅甸的Dawei Watch联合调查，于12月15日发布。",
       "tags": [
@@ -314,7 +368,7 @@
       "sentiment_score": 0.6,
       "policy_flag": true,
       "entities_json": "[\"缅甸\", \"老挝\", \"中国\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-19",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -368,10 +422,10 @@
       "sentiment_score": 0.5,
       "policy_flag": true,
       "entities_json": "[\"泰国\", \"中国\", \"缅甸\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-19",
       "body_text": "Thailand asked China yesterday, December 18, to investigate investors and mineral buyers linked to 50 Myanmar mines suspected of contaminating the Sai and Kok rivers in Chiang Rai, citing Sai River arsenic at 28 times the safe limit. Chinese Ambassador Zhang Jianwei agreed to review the evidence before Mekong-Lancang Cooperation talks on December 28 and 29.\n\nDeputy Prime Minister and Minister of Higher Education, Science, Research and Innovation Yodchanan Wongsawat led the Thai side in Bangkok, in his first formal meeting with Zhang on the mines since the ambassador visited Chiang Rai on November 30.\n\nThailand asked China to check mine records, investors and buyers of gold and other minerals, apply its own environmental standards to stop pollution at the source and trace ore through customs records, and Thai PBS reported that it also asked Beijing not to buy substandard minerals from the sites during the investigation.\n\nThe Thai delegation presented mine coordinates, satellite images showing no wastewater treatment at the sites, data on owners and buyers, and test results tracing the arsenic to upstream mines in Myanmar’s Shan State, not mainly to farming or Thai sources. The sites include 33 along the Sai River and 17 along the Kok, among them gold, antimony and rare earth operations.\n\nResearch by Tanapon Phenrat of Thailand Science Research and Innovation and the Geo-Informatics and Space Technology Development Agency (GISTDA) measured Sai River arsenic at 0.284 milligrammes per litre and found Kok River turbidity had more than doubled over three years. Five priority mines without wastewater treatment account for 42% of the Kok’s turbidity and 51% of the Sai’s.\n\nThe study estimated that nature-based treatment at the mines would cost no more than 7% of their revenue, or about 370 million baht a year, against damage to Thailand of about 844 million baht a year, 2.3 times as much. It said the treatment could cut arsenic at the Sai River border by up to 77%.\n\nZhang said China did not support activities that damage ecosystems and agreed to take the evidence for review at government level, and Matichon reported that China would also consider a statement saying it does not support illegal mines. Yodchanan is scheduled to meet the Third Army Region commander today, December 19, to discuss how to contact armed groups that control some of the mining areas in Shan State about rehabilitation options.\n\nMatichon reported that the contamination forced 14 village water systems in Mae Sai district to stop supplying water, affecting more than 20,000 households. Mae Sai’s tap water treatment was halted from November 5 to 8, when Deputy Interior Minister Jeset Thaiset inspected mining sites across the border and Thailand prepared to take Myanmar mine pollution concerns to talks with China , and Jeset later said the tap water was safe to drink.",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"泰国敦促中国调查缅甸边境河砷污染问题，特别是50个疑似污染的矿山。\", \"中国大使同意审查证据，并在湄公河-澜沧江合作会议上讨论。\", \"泰国要求中国检查矿山记录，应用自身环保标准，并追踪矿石。\", \"研究显示，自然处理矿山污染成本较低，但能显著减少河流砷含量。\"]",
       "resolved_url": "https://thethaiger.com/news/northern-thailand/thailand-presses-china-myanmar-mines-arsenic",
       "body_zh": "12月18日，泰国要求中国调查涉嫌污染泰国江莱省塞河和科科河的缅甸50家矿山的投资者和矿物买家，称塞河砷含量超标28倍。中国大使张建卫同意在12月28日至29日澜沧江-湄公河合作会议上审查证据。泰国副总理兼高等教育、科学、研究与创新部部长约查南·翁松瓦在曼谷领导了泰国方面的谈判，这是自11月30日大使访问江莱省以来，他与张建卫就矿山问题的首次正式会面。\n\n泰国方面要求中国核查矿山记录、黄金和其他矿物的投资者和买家，应用自身环境标准在源头阻止污染，并通过海关记录追踪矿石。泰国公共广播服务（Thai PBS）报道，泰国还要求北京在调查期间不要从这些地点购买不合格的矿物。\n\n泰国代表团提交了矿山坐标、卫星图像显示的无废水处理现场、矿主和买家的数据以及追踪砷源至缅甸掸邦上游矿山的测试结果。这些地点包括塞河沿岸的33个和科科河沿岸的17个，其中包括金矿、锑矿和稀土矿等。\n\n泰国科学研究院的Thanapon Phenrat及其所在的地理信息与空间技术发展局（GISTDA）的研究显示，塞河砷含量为每升0.284毫克，科科河浊度在过去三年中翻了一番多。五家未进行废水处理的优先矿山占科科河浊度的42%和塞河浊度的51%。\n\n研究估计，矿山基于自然的废水处理成本不会超过其收入的7%，即每年约3.7亿泰铢，而对泰国造成的损失约为每年8.44亿泰铢，是前者的2.3倍。研究指出，这种处理措施可以将塞河边境的砷含量最多降低77%。\n\n张表示，中国不支持破坏生态系统的行为，并同意将证据提交政府层面进行审查，曼谷邮报报道说，中国还将考虑发表不支持非法矿场的声明。约查南计划于12月19日与第三军区司令会面，讨论如何与控制部分掸邦采矿区的武装团体接触，探讨恢复方案。\n\n曼谷邮报报道说，污染迫使 Mae Sai 区的 14 个村庄供水系统停止供水，影响了超过 20,000 户家庭。Mae Sai 的自来水处理从11月5日至8日暂停，当时副总理兼内政部副部长杰塞特·泰塞特检查了边境对面的采矿现场，并准备将缅甸矿场污染问题带到与中国会谈中，杰塞特后来表示，自来水是安全的可以饮用的。",
       "tags": [
@@ -427,7 +481,7 @@
       "sentiment_score": 0.5,
       "policy_flag": true,
       "entities_json": "[\"私立学校\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-19",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -461,7 +515,7 @@
       "lang": "en",
       "raw_title": "Thailand’s National Security Council weighs new rules for Myanmar nationals after Kyaw Han’s Dec 5 detention",
       "raw_summary": "",
-      "image_url": "",
+      "image_url": "https://www.bing.com/th?id=ONUT.8id8vh-7Pddn3UDMAu1jjw&pid=News&w=800&h=450&c=14",
       "published_at": "2026-12-19T01:57:00+00:00",
       "fetched_at": "2026-12-19T05:53:21.355210+00:00",
       "category_hint": "economy",
@@ -478,7 +532,7 @@
       "sentiment_score": 0.5,
       "policy_flag": true,
       "entities_json": "[\"泰国国家安全委员会\", \"缅甸国民\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-19",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -504,7 +558,7 @@
       "merged_ids": [
         "3097eb1ef12ef724"
       ],
-      "local_image": ""
+      "local_image": "images/3097eb1ef12ef724.jpg"
     },
     {
       "id": "f5e83d4db5407930",
@@ -531,10 +585,10 @@
       "sentiment_score": 0.4,
       "policy_flag": true,
       "entities_json": "[\"缅甸军政府\", \"和平谈判\", \"仰光和平中心\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-19",
       "body_text": "Then-President Thein Sein (seated, center) looks on as Aung Min (left), vice-chairman of the Union Peace Working Committee, shakes hands with Naing Han Tha (right), a leader of the Nationwide Ceasefire Coordinating Team, after they signed a Draft Nationwide Ceasefire Agreement at the Myanmar Peace Center in Yangon on March 31, 2015. / AFP\n\nAfter killing more than 100 civilians , including children, in just three weeks of airstrikes in November, Myanmar’s military regime is once again talking peace.\n\nThe news of its latest peace initiative comes as Myanmar tops the 2026 Conflict Index compiled by the international conflict monitor ACLED.\n\nOn Dec. 14, Reuters reported that the military-led National Solidarity and Peacemaking Negotiation Committee (NSPNC) had drawn up a new framework to engage armed groups while the military continues its offensives to reclaim lost territory as part of a “dual-track” approach.\n\nThe following day, Defense Minister Lieutenant General Yar Pyae, who chairs the committee, briefed reporters on plans to convene a Union Peace Conference in February 2027 to mark the 80th anniversary of Union Day.\n\nThat same day, coup leader-turned-President Min Aung Hlaing, in a Rakhine State Day message clearly directed at the Arakan Army (AA), urged armed groups to abandon their armed struggle and pursue political negotiations.\n\nIt was quite an extraordinary demand from a man whose army has lost its Western Command headquarters and 14 of Rakhine State’s 17 townships to the very organization he is asking to disarm.\n\nAA spokesman Khaing Thukha’s answer was short: Min Aung Hlaing’s army should disarm first.\n\nMyanmar’s history of military-led peace talks follows one rule. The generals come to the table when they believe they have the upper hand, or when they need time to get it. They fight first to build leverage on the battlefield. Then, with the fighting still ongoing, they offer ceasefires and invite rivals into talks that leave the underlying political disputes unresolved.\n\nIn the 1990s, the military junta known as the State Law and Order Restoration Council offered ethnic armed groups lucrative business concessions in return for ceasefires, leaving the army’s political power untouched.\n\nFormer President Thein Sein’s Nationwide Ceasefire Agreement (NCA) in 2015 got only eight of the 15 invited groups to sign and two more joined in 2018. Fighting continued in Kachin State and northern Shan State.\n\nIn 2016, Min Aung Hlaing’s military insisted that three ethnic armies—the AA, the Ta’ang National Liberation Army (TNLA) and the Myanmar National Democratic Alliance Army (MNDAA)—commit to abandoning their armed struggle before joining Aung San Suu Kyi’s first 21st Century Panglong Conference. When they refused to accept the military’s terms, they were excluded from the conference .\n\nSeven years later, those very same groups launched Operation 1027, inflicting some of the most humiliating defeats in the Myanmar military’s history.\n\nThe new framework follows much the same old script, starting with calls to disarm the AA, arguably the strongest ethnic army right now.\n\nHowever, one of the peace committee’s own presentation slides acknowledges tha",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"缅甸军政府在杀害100多名平民后，再次提出和平谈判。\", \"军政府计划在2027年召开全国和平会议，纪念联邦日80周年。\", \"军政府呼吁武装组织放弃武装斗争，但遭到拒绝。\", \"缅甸历史上的军事主导和平谈判通常在军事优势或需要时间时进行。\"]",
       "resolved_url": "",
       "body_zh": "2015年3月31日，在缅甸和平中心举行的签字仪式上，时任总统吴登盛（坐在中间）见证了昂敏（左）和奈昂汗达（右）的握手，后者是全国停火协调委员会的领导人，他们刚刚签署了《全国停火协议草案》。/ AFP\n\n在11月短短三周内空袭导致超过100名平民，包括儿童丧生后，缅甸军事政权再次开始谈论和平。\n\n这一和平倡议的消息发布之际，缅甸在国际冲突监测机构ACLED编制的2026年冲突指数中排名第一。\n\n12月14日，路透社报道，由军事领导的全国团结与和平谈判委员会（NSPNC）制定了一个新的框架，以在军事继续收复失地的同时与武装团体进行接触，这是“双轨”方法的一部分。\n\n次日，国防部长、该委员会主席亚勒佩将军向记者通报了计划在2027年2月召开的联邦和平会议，以纪念联邦日80周年。\n\n同一天，政变领导人转任总统敏昂莱在若开邦日的讲话中明确针对若开军（AA），敦促武装团体放弃武装斗争，转而进行政治谈判。\n\n这是一个非常不寻常的要求，来自一个其军队已经失去其西部司令部总部和若开邦17个县区中的14个的军人，他却要求该组织放下武器。\n\nAA发言人Khing Thukha的回答很简短：敏昂莱的军队应该先放下武器。\n\n缅甸军事主导的和平谈判的历史遵循一个规则。将军们只有在他们认为自己占据上风，或者需要时间来获得优势时才会坐到谈判桌前。他们在战场上建立优势，然后在战斗仍在进行时提出停火，并邀请对手参加无法解决根本政治分歧的谈判。\n\n在1990年代，被称为国家法律与秩序恢复委员会的军事 junta 提出，作为停火的交换条件，向民族武装组织提供有利可图的商业让步，但军队的政治权力未受影响。\n\n前总统吴廷觉在2015年提出的全国停火协议（NCA）只让15个被邀请的组织中的8个签署，另外两个在2018年加入。战斗在克钦邦和北部掸邦继续进行。\n\n2016年，敏昂莱的军队坚持要求若开军（AA）、塔朗民族解放军（TNLA）和缅甸民族民主联盟军（MNDAA）在加入昂山素季的第一届21世纪彬龙会议之前放弃武装斗争。当他们拒绝接受军队的条件时，被排除在会议之外。",
       "tags": [
@@ -590,10 +644,10 @@
       "sentiment_score": 0.5,
       "policy_flag": true,
       "entities_json": "[\"缅甸矿产资源\", \"中国\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-19",
       "body_text": "China said it would inspect mining sites in Myanmar owned by Chinese firms to determine whether they have engaged in unregulated mining practices causing transboundary pollution affecting rivers in ...",
       "summary_basis": "snippet",
-      "detail_zh": "",
+      "detail_zh": "[\"中国将检查缅甸由中国企业拥有的矿产开采现场，以确定是否存在未经监管的污染行为，影响跨境河流。\", \"检查旨在评估矿产开采是否造成跨界污染，涉及中国企业和缅甸边境河流。\", \"时间节点为近期，具体日期未提及。\", \"可能影响中缅边境地区的环境和双边贸易关系。\"]",
       "resolved_url": "https://www.bangkokpost.com/thailand/general/3374985/beijing-to-check-mines-in-myanmar",
       "body_zh": "中国表示将检查由中国企业拥有的缅甸矿产开采现场，以确定这些开采活动是否造成了跨界污染，影响了...地区的河流.",
       "tags": [
@@ -624,6 +678,65 @@
       "local_image": "images/d1912c0e0cd96b75.jpg"
     },
     {
+      "id": "2381a07e7b785c4c",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAtVXkyODM1MElGVnRiNWs4V0JLUV9vdnR5Ql9mSGZwZW01WnNQRi1YTXk1U1BEWlo5V0hPU0dfX0hVMWs0S0Z3eU53WQ?oc=5",
+      "source_id": "gnews_zh_finance",
+      "source_name": "东盟头条",
+      "lang": "zh",
+      "raw_title": "泰国请求中国协助调查缅甸五座重点矿山 涉跨境水污染",
+      "raw_summary": "",
+      "image_url": "https://www.bing.com/th?id=ONUT.lPZxm3NLpml_Bk8iniGX6Q&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-19T08:40:31+00:00",
+      "fetched_at": "2026-12-19T10:05:40.593450+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "ecology",
+      "title": "泰国请求中国协助调查缅甸矿山",
+      "summary": "泰国请求中国协助调查缅甸五座重点矿山的跨境水污染问题",
+      "importance": 3,
+      "tags_json": "[\"泰国\", \"缅甸\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": false,
+      "entities_json": "[\"泰国\", \"缅甸\", \"跨境水污染\"]",
+      "first_shown_date": null,
+      "body_text": "东盟头条12月19日电 泰国政府请求中国协助调查缅甸境内涉嫌造成跨境水污染的矿山，其中五座被列为优先调查对象。泰方表示，赛河砷污染已对泰国清莱府湄赛县居民生活用水造成影响。\n\n据泰国媒体12月19日报道，泰国副总理兼高等教育与科研创新部长育差南12月18日会见中国驻泰国大使张建卫时，提交了有关矿山位置、经营者信息、卫星影像及水质检测结果等资料，请求中方协助核查相关矿山的投资者、经营者及矿产品采购商。\n\n泰方表示，调查涉及缅甸境内50座矿山，其中33座位于赛河流域、17座位于公河流域。经初步筛选，五座缺乏废水处理设施的矿山被列为优先调查对象。\n\n监测数据显示，今年8月，赛河泰国境内监测点的砷浓度达到每升0.284毫克，约为泰国地表水标准的28倍。污染问题导致湄赛县14套村级供水系统暂停运行，影响超过2万户家庭。 泰方建议中方协助核查相关矿山背景、加强矿产品来源追溯，并推动建立跨境水质监测与污染治理合作机制。\n\n中方表示，将把泰方提交的资料带回国内，交由有关部门研究，并愿通过澜湄合作机制加强水质监测和科学研究。中国驻泰国大使张建卫表示，中方不支持破坏生态环境的行为，要求中国企业和个人在海外经营活动中遵守当地法律法规。\n\n泰方表示，将继续推动污染源头治理，并计划在12月28日至29日举行的澜湄合作相关会议上进一步讨论跨境水污染问题。",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "https://www.aseantop.com/post/37127",
+      "body_zh": "东盟头条12月19日电 泰国政府请求中国协助调查缅甸境内涉嫌造成跨境水污染的矿山，其中五座被列为优先调查对象。泰方表示，赛河砷污染已对泰国清莱府湄赛县居民生活用水造成影响。\n\n据泰国媒体12月19日报道，泰国副总理兼高等教育与科研创新部长育差南12月18日会见中国驻泰国大使张建卫时，提交了有关矿山位置、经营者信息、卫星影像及水质检测结果等资料，请求中方协助核查相关矿山的投资者、经营者及矿产品采购商。\n\n泰方表示，调查涉及缅甸境内50座矿山，其中33座位于赛河流域、17座位于公河流域。经初步筛选，五座缺乏废水处理设施的矿山被列为优先调查对象。\n\n监测数据显示，今年8月，赛河泰国境内监测点的砷浓度达到每升0.284毫克，约为泰国地表水标准的28倍。污染问题导致湄赛县14套村级供水系统暂停运行，影响超过2万户家庭。 泰方建议中方协助核查相关矿山背景、加强矿产品来源追溯，并推动建立跨境水质监测与污染治理合作机制。\n\n中方表示，将把泰方提交的资料带回国内，交由有关部门研究，并愿通过澜湄合作机制加强水质监测和科学研究。中国驻泰国大使张建卫表示，中方不支持破坏生态环境的行为，要求中国企业和个人在海外经营活动中遵守当地法律法规。\n\n泰方表示，将继续推动污染源头治理，并计划在12月28日至29日举行的澜湄合作相关会议上进一步讨论跨境水污染问题。",
+      "tags": [
+        "泰国",
+        "缅甸"
+      ],
+      "entities": [
+        "泰国",
+        "缅甸",
+        "跨境水污染"
+      ],
+      "detail_points": [
+        "泰国请求中国协助调查缅甸境内涉嫌造成跨境水污染的矿山，其中五座被列为优先调查对象。",
+        "调查涉及缅甸境内50座矿山，其中33座位于赛河流域、17座位于公河流域。",
+        "监测数据显示，今年相关月，赛河泰国境内监测点的砷浓度达到每升相关毫克，约为泰国地表水标准的相关倍。",
+        "泰方建议中方协助核查相关矿山背景、加强矿产品来源追溯，并推动建立跨境水质监测与污染治理合作机制。"
+      ],
+      "direct_url": "https://www.aseantop.com/post/37127",
+      "related_sources": [
+        {
+          "source_name": "东盟头条",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAtVXkyODM1MElGVnRiNWs4V0JLUV9vdnR5Ql9mSGZwZW01WnNQRi1YTXk1U1BEWlo5V0hPU0dfX0hVMWs0S0Z3eU53WQ?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "2381a07e7b785c4c"
+      ],
+      "local_image": "images/2381a07e7b785c4c.jpg"
+    },
+    {
       "id": "c0826b9c70f2fd3d",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE53MDAyRy1Wd1duOExWR2d4aExZUlMzejFRUzVLSGZNdFZSMllHZVlGZXNBc0Z5clNvZmZLMG5za19TMktHZFBjb0NqdTY1b1dOSktlUUNQcw?oc=5",
       "source_id": "gnews_zh_finance",
@@ -648,7 +761,7 @@
       "sentiment_score": 0.5,
       "policy_flag": true,
       "entities_json": "[\"老挝\", \"缅甸\", \"柬埔寨\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-19",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -678,6 +791,65 @@
       "local_image": ""
     },
     {
+      "id": "cc121d8d0aa3c381",
+      "url": "https://www.msn.com/en-us/news/other/old-voa-burmese-report-resurfaces-alongside-false-claims-about-myanmars-currency/ar-AA2jUwE7",
+      "source_id": "bing_trade",
+      "source_name": "AFP Fact Check",
+      "lang": "en",
+      "raw_title": "Old VOA Burmese report resurfaces alongside false claims about Myanmar's currency",
+      "raw_summary": "Myanmar's currency has not been labelled \"black money\" by a global anti-money laundering watchdog, contrary to social media posts that misrepresented a years-old news report. The report about the ...",
+      "image_url": "https://www.bing.com/th?id=ONUT.quVP8CExOIeyK0C18CALVA&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-19T00:12:31+00:00",
+      "fetched_at": "2026-12-19T10:05:40.593450+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "缅甸货币未被列入FATF黑名单",
+      "summary": "缅甸货币未被列入FATF黑名单，社交媒体上的错误信息称缅甸货币被列为‘黑钱’",
+      "importance": 3,
+      "tags_json": "[\"缅甸\", \"FATF\"]",
+      "shock_level": "low",
+      "sentiment": "negative",
+      "sentiment_score": 0.2,
+      "policy_flag": true,
+      "entities_json": "[\"缅甸\", \"FATF\", \"kyat\"]",
+      "first_shown_date": null,
+      "body_text": "Myanmar's currency has not been labelled \"black money\" by a global anti-money laundering watchdog, contrary to social media posts that misrepresented a years-old news report. The report about the country being on the Financial Action Task Force (FATF) \"black list\" was aired in October 2022 and makes no mention of restrictions being imposed on Myanmar's currency, the kyat. While the listing has no direct effect on the Myanmar kyat, an expert told AFP it creates friction in the economy by making international banking more expensive and difficult.\n\n\"Myanmar's currency is declared black money,\" says part of the Burmese-language caption of a Facebook video shared on December 3, 2026.\n\nThe video shows a journalist for the Voice of America (VOA) Burmese delivering a report about the Financial Action Task Force (FATF), a global anti-money laundering watchdog, blacklisting Myanmar.\n\nThe clip is overlaid with Burmese-language text adding, \"Myanmar is going into freefall\".\n\nThe same video was also shared in similar TikTok and Facebook posts.\n\n\"It is only going to affect civilians, not the Myanmar military,\" reads a comment on one of the posts, while another referring to the country's president says: \"Thanks to Min Aung Hlaing, the country has sunk so low that it cannot be salvaged, so the people of Myanmar are going to suffer until their backs bend.\"\n\nMyanmar's economy fell off a cliff when the military launched a 2021 coup, ousting the civilian government of Nobel laureate Aung San Suu Kyi, sparking a civil war, the flight of foreign capital, and an exodus of millions of citizens abroad ( archived link ).\n\nThe civil war has killed more than 100,000 according to some estimates, and in the last financial year nearly 30 percent of the population -- over 16 million people -- were living in poverty, according to World Bank figures.\n\nThe FATF, however, has not imposed new restrictions on the country's currency and the VOA Burmese clip is several years old.\n\nA reverse image search on Google using keyframes from the falsely shared video led to the same footage embedded in a VOA Burmese news report from October 22, 2022 about the FATF adding Myanmar to a \"black list\" ( archived link ).\n\nThe circulating video was also shared on the news outlet's Facebook page on the same day ( archived link ).\n\nThe previous day, the FATF called on its members to apply \" enhanced due diligence measures \" to protect the international financial system from risks associated with money laundering, terrorist financing, and proliferation financing risks emanating from the country ( archived link ).\n\nIt noted that the list of countries it identifies as high-risk is often externally called the \"black list\".\n\nThe FATF said it took the decision to call for further action given Myanmar's limited progress in addressing its deficiencies after a deadline for action had passed ( archived link ).\n\nNeither the VOA Burmese report nor the FATF announcement mentions labelling the Myanmar kyat as \"black money\".\n\nVicky Bowman, a former British diplomat and director for Myanmar Centre for Responsible Business, told AFP the FATF listing does not have a direct effect on the kyat but still causes \"frictio",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "https://factcheck.afp.com/doc.afp.com.E2MN9WH",
+      "body_zh": "缅甸的货币并未被全球反洗钱监管机构标记为“黑钱”，这与社交媒体上发布的错误信息相矛盾。2022年10月发布的一则关于缅甸被列入金融行动特别工作组（FATF）“黑名单”的报道并未提及对缅甸货币缅元的任何限制措施。虽然被列入黑名单对缅元没有直接影响，但专家告诉法新社，这会在经济上制造摩擦，使国际银行业务更加昂贵和困难。\n\n2026年12月3日，一条Facebook视频的缅甸语标题部分写道：“缅甸的货币被宣布为黑钱”。\n\n视频中，美国之音（VOA）缅甸语记者正在报道金融行动特别工作组（FATF），该组织是一个全球反洗钱监管机构，将缅甸列入了黑名单。\n\n视频中还叠加了缅甸语文字，写着“缅甸正在崩塌”。\n\n同样的视频也在类似的TikTok和Facebook帖子中被分享。\n\n一条帖子的评论写道：“这只会对平民产生影响，而不是对缅甸军队”。另一条评论针对该国总统说：“由于敏昂莱，缅甸已经陷入如此低谷，无法挽救，因此缅甸人民将一直承受痛苦，直到他们弯下腰来”。\n\n2021年缅甸军政府发动政变，驱逐了诺贝尔和平奖得主昂山素季领导的文职政府，引发了内战、外资撤离以及数百万公民流离失所，经济因此急剧下滑（存档链接）。\n\n据一些估计，内战已导致超过10万人死亡，世界银行数据显示，在上一财政年度，近30%的人口——超过1600万人——生活在贫困中。\n\n然而，金融行动特别工作组（FATF）并未对缅甸货币实施新的限制措施，该VOA缅甸语频道的报道也已过时。\n\n使用该虚假共享视频的关键帧在Google上进行逆向图像搜索，发现该视频片段嵌入在VOA缅甸语频道2022年10月22日关于FATF将缅甸列入“黑名单”的新闻报道中（存档链接）。\n\n同一天，该新闻机构的Facebook页面也分享了该视频（存档链接）。\n\n前一天，FATF敦促其成员国采取“加强尽职调查措施”，以保护国际金融体系免受与该国有关的洗钱、恐怖融资和扩散融资风险的影响（存档链接）。",
+      "tags": [
+        "缅甸",
+        "FATF"
+      ],
+      "entities": [
+        "缅甸",
+        "FATF",
+        "kyat"
+      ],
+      "detail_points": [
+        "缅甸货币未被列入FATF黑名单，社交媒体上的错误信息称缅甸被列为‘黑钱’国家。",
+        "FATF未对缅甸货币实施限制，但被列入黑名单增加了国际银行业务的难度。",
+        "缅甸经济因2021年军事政变而陷入困境，导致大量民众流离失所和贫困加剧。",
+        "FATF的黑名单对缅甸经济造成摩擦，但未直接限制其货币流通。"
+      ],
+      "direct_url": "https://factcheck.afp.com/doc.afp.com.E2MN9WH",
+      "related_sources": [
+        {
+          "source_name": "AFP Fact Check",
+          "url": "https://www.msn.com/en-us/news/other/old-voa-burmese-report-resurfaces-alongside-false-claims-about-myanmars-currency/ar-AA2jUwE7"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "cc121d8d0aa3c381"
+      ],
+      "local_image": "images/cc121d8d0aa3c381.jpg"
+    },
+    {
       "id": "89682c4ac2c3c5d9",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Ob2dteW41cnQ5Rk9TaC1GNnF2aUx2VElfdFhUUnlhQm9JZ0NKeld5U2tOSHV2VUVXUzI3WmxTWEFGY3dPR3RPc2t2M2JFRjU5M2FadnJsczRrNW5HZmZpS1hvZTBlVzB6ZE1XQW52RmFXNG1QNWs4?oc=5",
       "source_id": "gnews_en_trade",
@@ -702,7 +874,7 @@
       "sentiment_score": 0.5,
       "policy_flag": true,
       "entities_json": "[\"缅甸\", \"印度\", \"重稀土\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-19",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
