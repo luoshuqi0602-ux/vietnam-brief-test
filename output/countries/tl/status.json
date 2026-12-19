@@ -3,12 +3,17 @@
   "country_zh": "东帝汶",
   "level": "degraded",
   "level_label": "⚠️ 部分异常",
-  "message": "今日暂无符合条件的新增事件",
-  "checked_at": "2026-12-19T00:13:21+08:00",
+  "message": "1 个信源抓取失败（东帝汶财政、央行与入盟）",
+  "checked_at": "2026-12-19T13:57:28+08:00",
   "sources_total": 13,
-  "sources_failed": [],
+  "sources_failed": [
+    {
+      "name": "东帝汶财政、央行与入盟",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    }
+  ],
   "sources_empty": [],
-  "curated_count": 0,
+  "curated_count": 1,
   "ai_enabled": true,
   "ai_processed_this_run": 10,
   "fx_ok": true
