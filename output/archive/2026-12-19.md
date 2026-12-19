@@ -1,27 +1,27 @@
 # 越南国别动态每日简报 (2026-12-19)
-> 更新时间：2026-12-19 18:05 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 2 条）
+> 更新时间：2026-12-19 23:23 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 3 条）
 
 ## 1. 政治：党政会议、政策、法治与治理（5 条）
 
-1. **苏林主席强调全国抗争精神，建设强大繁荣国家**
-   - 苏林主席在讲话中强调了全国抗争精神，并呼吁建设一个强大和繁荣的国家。
-   - 来源：Vietnam.vn（12-19 16:50） | 情绪：偏多 | 主体：苏林 / 全国抗争精神 | [原文](https://news.google.com/rss/articles/CBMixwFBVV95cUxPbVU0VlRqSm9pWVk0dXEwSi11ZDdFaTNsZFVoZnp1bE9aS0M3MXE2ajR0SmFnQXNScDJyVzN4QlFNMlQ2akdqRjVoRHp5WG5kUWxfOEJicmNsYkZhZndfWEROMUtXLXBpb19ldW42VmNOSW9vRDJRWUhvNml5MmFhZ20xaG5VcnU4Y0RWTVFzZTdacGZ6bHlUY3dtb1pOMS1yNlB2VjZVSER2UUdPX2FZUGNTaExmMzJGZDF3UVIyd190aFMzbnJZ?oc=5)
+1. **苏林强调越南将坚定不移捍卫国家独立自由** [高冲击候选]
+   - 苏林表示，越南将坚定不移捍卫国家独立自由，确保全国每个家庭都能享受和平、繁荣和幸福。
+   - 来源：happyvietnam.vnanet（12-19 10:05） | 情绪：偏多 | 主体：苏林 | [原文](https://happyvietnam.vnanet.vn/en/powerful-vietnam)
 
-2. **总书记、国家主席：‘要自主，必须有实力’**
+2. **越南国会主席访问并慰问胡志明市的烈士家属**
+   - 越南国会主席陈青敏访问胡志明市，慰问烈士家属和老革命干部家属。
+   - 来源：VietnamNet 政治（12-19 21:13） | 情绪：偏多 | 主体：越南国会主席 / 陈青敏 / 胡志明市 | [原文](https://vietnamnet.vn/chu-tich-quoc-hoi-tham-gia-dinh-chinh-sach-tai-da-nang-2586758.html)
+
+3. **总书记、国家主席：‘要自主，必须有实力’**
    - 总书记、国家主席苏林在纪念全国抗战80周年仪式上强调，越要扩大国际合作，越要提高学习、创新和贡献能力。
    - 来源：VnExpress 越文时政社会（12-19 16:25） | 情绪：偏多 | 主体：苏林 / 全国抗战 / 80周年 | [原文](https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-muon-tu-chu-chung-ta-phai-co-thuc-luc-5157934.html)
 
-3. **工贸部负责修订4部重要法律**
+4. **工贸部负责修订4部重要法律**
    - 工贸部负责修订《商法》、《竞争法》、《外贸法》和《消费者权益保护法》，以确保法律实施的协调性和有效性。
    - 来源：Dan Tri 财经（12-19 12:14） | 情绪：偏多 | 主体：工贸部 | [原文](https://dantri.com.vn/kinh-doanh/bo-cong-thuong-duoc-giao-xay-dung-loat-nghi-dinh-sua-doi-4-luat-lon-20261219104523236.htm)
 
-4. **越南提议2027年提供1100多个公共职位**
+5. **越南提议2027年提供1100多个公共职位**
    - 越南内政部提出了一份关于管理官员、公务员和公共员工的职位草案，提议设立1113个职位。
    - 来源：en.vneconomy（12-19 00:00） | 情绪：中性 | 主体：越南内政部 | [原文](https://en.vneconomy.vn/vietnam-proposes-over-1100-public-job-positions-from-2027.htm)
-
-5. **胡志明市将处理拖延和逃避的干部**
-   - 胡志明市市长表示，将通过监督发现拖延和逃避的干部，并采取相应措施处理。
-   - 来源：VietnamNet 政治（12-19 17:15） | 情绪：中性 | 主体：胡志明市市长 / 干部 | [原文](https://vietnamnet.vn/hue-se-xu-ly-can-bo-chay-y-ne-tranh-2586722.html)
 
 ## 2. 经济：发展、产业、财税、金融与贸易（6 条）
 
@@ -29,25 +29,25 @@
    - 2026年，胡志明市外资流入创纪录，主要集中在基础设施和技术项目，其中最大的投资是金瓯国际转运港，投资额近49.3亿美元。
    - 来源：VnExpress 财经（12-19 12:30） | 情绪：偏多 | 主体：胡志明市 / 金瓯国际转运港 | [原文](https://e.vnexpress.net/news/business/hcmc-attracts-record-22b-in-foreign-investment-5157738.html)
 
-2. **Meey Global选择BNY作为美国存托凭证的存托银行**
+2. **胡椒出口创纪录突破3亿美元**
+   - 胡椒出口创纪录突破3亿美元，具体细节与最新进展请查阅原文报道。
+   - 来源：Dan Tri 财经（12-19 19:48） | 情绪：偏多 | 主体：胡椒出口 | [原文](https://dantri.com.vn/kinh-doanh/mot-loai-gia-vi-viet-xuat-khau-lap-ky-luc-300-trieu-usd-chi-sau-11-thang-20261219163549919.htm)
+
+3. **中国调整食品标签规定，越南出口商需注意**
+   - 从2027年3月16日起，中国对进口预包装食品的标签要求进行了调整，越南出口商需注意新的产品名称、过敏原和标签信息要求。
+   - 来源：VnExpress 越文财经（12-19 18:48） | 情绪：中性 | 主体：中国 / 越南 / 预包装食品 | [原文](https://vnexpress.net/trung-quoc-doi-quy-dinh-ghi-nhan-hang-viet-co-the-phai-sua-bao-bi-5157858.html)
+
+4. **越南多家银行上调存款利率至接近9%**
+   - 越南多家银行上调存款利率至接近9%，具体细节与最新进展请查阅原文报道。
+   - 来源：Dan Tri 财经（12-19 18:30） | 情绪：偏多 | 主体：GPBank / Cake by VPBank / Vikki Bank | [原文](https://dantri.com.vn/kinh-doanh/sap-het-nam-them-ngan-hang-nang-lai-suat-thoa-thuan-len-sat-9nam-20261219160014896.htm)
+
+5. **Meey Global选择BNY作为美国存托凭证的存托银行**
    - Meey Global Corp计划在美国上市，已选择BNY Mellon作为存托银行。SEC正在审查其F-1/A注册文件。
    - 来源：Dan Tri 财经（12-19 17:14） | 情绪：偏多 | 主体：Meey Global Corp / BNY Mellon / SEC | [原文](https://dantri.com.vn/kinh-doanh/meey-global-buoc-tiep-lo-trinh-niem-yet-my-chon-bny-lam-ngan-hang-luu-ky-20261219155644653.htm)
 
-3. **维科石：24年铸就越南品牌走向世界**
+6. **维科石：24年铸就越南品牌走向世界**
    - 维科石凭借掌握技术、控制生产链和创造具有越南智慧的产品，确立了其在全球高端人造石品牌中的领先地位。
    - 来源：VietnamNet 财经（12-19 16:20） | 情绪：偏多 | 主体：维科石 / Phe | [原文](https://vietnamnet.vn/vicostone-24-nam-kien-tao-tu-tri-tue-viet-vuon-tam-the-gioi-2586723.html)
-
-4. **油企担忧燃油供应链中断风险**
-   - 油企认为草案第16条第4款和第5款的规定可能导致燃油供应链中断。目前全国约有11000家油企，它们在连接主要供应商和消费者方面发挥重要作用。
-   - 来源：Dan Tri 财经（12-19 16:00） | 情绪：偏空 | 主体：油企 / 燃油供应链 | [原文](https://dantri.com.vn/kinh-doanh/nguyen-nhan-nhom-doanh-nghiep-xang-dau-lo-nguy-co-dut-gay-nguon-cung-20261219141657328.htm)
-
-5. **越南军队银行在新加坡开设代表处**
-   - 越南军队银行在新加坡开设代表处，旨在扩大国际合作伙伴关系，促进外资流入越南。
-   - 来源：VnExpress 越文财经（12-19 16:00） | 情绪：偏多 | 主体：越南军队银行 | [原文](https://vnexpress.net/mb-mo-van-phong-dai-dien-tai-singapore-5157957.html)
-
-6. **建议禁止赌场擅自降价或赠送门票**
-   - 审计署建议禁止赌场擅自降价、赠送、退还或抵扣门票，以避免财政收入流失。
-   - 来源：VnExpress 越文财经（12-19 13:19） | 情绪：中性 | 主体：审计署 / 赌场 / 门票 | [原文](https://vnexpress.net/de-xuat-casino-khong-duoc-tu-y-giam-gia-tang-ve-vao-choi-5157880.html)
 
 ## 3. 文化：文旅、文艺、非遗与体育（2 条）
 
@@ -61,17 +61,17 @@
 
 ## 4. 社会：教育、医疗、民生与公共安全（3 条）
 
-1. **胡志明市计划租用‘神灯’搬迁百年法式别墅**
+1. **胡志明市提议投入3800亿支持租客和房东**
+   - 胡志明市计划在未来五年投入3810亿资金，支持困难群体租房，并帮助房东改善出租房安全条件。
+   - 来源：VnExpress 越文时政社会（12-19 18:15） | 情绪：偏多 | 主体：胡志明市 / 租客 / 房东 | [原文](https://vnexpress.net/tp-hcm-de-xuat-chi-hon-3-800-ty-dong-ho-tro-nguoi-thue-nha-chu-tro-5157994.html)
+
+2. **胡志明市计划租用‘神灯’搬迁百年法式别墅**
    - 胡志明市计划租用‘神灯’搬迁百年法式别墅，具体细节与最新进展请查阅原文报道。
    - 来源：VnExpress 越文时政社会（12-19 13:40） | 情绪：中性 | 主体：胡志明市 / 神灯 / 莱利街26号 | [原文](https://vnexpress.net/hue-thue-than-den-di-doi-biet-thu-phap-hon-100-tuoi-5157912.html)
 
-2. **建议降低专业驾照年龄门槛**
+3. **建议降低专业驾照年龄门槛**
    - 公安部交通管理局建议将专业驾照年龄门槛降至20岁，并逐步提高男性长途客车司机的最高年龄至62岁，以促进年轻劳动力进入专业驾驶行业。
    - 来源：VnExpress 越文时政社会（12-19 13:30） | 情绪：中性 | 主体：公安部交通管理局 / 专业驾照 / 20岁 | [原文](https://vnexpress.net/de-xuat-giam-tuoi-cap-giay-phep-lai-xe-chuyen-nghiep-5157922.html)
-
-3. **副总理要求迅速调查河内一起火灾事故**
-   - 副总理要求河内市政府迅速调查一起造成多人死亡的火灾事故，并提供支持。
-   - 来源：VietnamNet 政治（12-19 16:43） | 情绪：中性 | 主体：副总理 / 河内火灾事故 | [原文](https://vietnamnet.vn/pho-thu-tuong-yeu-cau-khan-truong-dieu-tra-nguyen-nhan-vu-chay-tai-can-tho-2586724.html)
 
 ## 5. 生态：环保、污染治理与绿色发展（2 条）
 
@@ -103,10 +103,10 @@
 
 ## 7. 军事：国防建设与防务安全（2 条）
 
-1. **越南军事80年自给自足武器发展史**
-   - 文章回顾了越南军事80年来自给自足武器的发展历程，从Tran Dai Nghia火箭筒到PNA-2热压炮，展示了越南军事工业的进步。
-   - 来源：Vietnam.vn（12-19 11:01） | 情绪：偏多 | 主体：越南军事 / Tran Dai Nghia火箭筒 / PNA-2热压炮 | [原文](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZGtqZmVLekNoeUp4Y0daWDBOWXlwRENNSmxjNjRFQ0tOckc3SlY0VGZ4ZFlUaG93WG1ibU0xYUI2VC1qSHRETVVNODFnd1dKbGpxTkhYbEJoekhUVFgweHZxX0Y2dHVEdm1XNjk2amwzenZxUGRoTzNUX3FwNmNZQlVJVDFJQTBoZEZkcmhrYTRETVhDWF90dzUzTlY1QUcyS1lUclJBVFhIYmtwVGZxU2FJVko0dWxMM2Rv?oc=5)
-
-2. **越南制造的火箭炮系统**
+1. **越南制造的火箭炮系统**
    - 越南制造的PNA-2火箭炮系统可发射18枚220毫米热压弹，配备自动火力控制系统和无人机防御系统。
    - 来源：VnExpress 越文时政社会（12-19 02:00） | 情绪：偏多 | 主体：越南 / PNA-2火箭炮系统 | [原文](https://vnexpress.net/to-hop-phao-phan-luc-nhiet-ap-do-viet-nam-che-tao-5157215.html)
+
+2. **越南国防副部长访问苏丹Abyei**
+   - 越南国防副部长及代表团访问苏丹Abyei，与当地民众互动，了解越南参与联合国维和行动的情况。
+   - 来源：VietnamNet 政治（12-19 18:03） | 情绪：偏多 | 主体：越南国防部 / 越南人民军 / 苏丹Abyei | [原文](https://vietnamnet.vn/nguoi-dan-chau-phi-chao-don-thu-truong-quoc-phong-viet-nam-2586656.html)

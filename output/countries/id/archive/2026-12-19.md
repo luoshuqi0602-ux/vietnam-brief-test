@@ -1,25 +1,29 @@
 # 印尼国别动态每日简报 (2026-12-19)
-> 更新时间：2026-12-19 18:00 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 1 条）
+> 更新时间：2026-12-19 23:25 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 1 条）
 
-## 1. 政治：党政会议、政策、法治与治理（4 条）
+## 1. 政治：党政会议、政策、法治与治理（5 条）
 
 1. **印尼总统访问G20峰会，加强网络安全** [高冲击候选]
    - 普拉博沃总统访问G20峰会，签署多项战略协议，旨在加强印尼网络安全。
    - 来源：Jakarta Globe（12-19 00:26） | 情绪：偏多 | 主体：普拉博沃·苏比安托 / G20峰会 / 网络安全 | [原文](https://jakartaglobe.id/special-updates/indonesiaus-deals-to-bolster-cybersecurity-as-ai-threats-grow)
 
-2. **印尼新死刑执行规则：部分犯人豁免死刑**
+2. **印尼副总统传达总统关于 Papua 的最新指示**
+   - 印尼副总统 Amran Sulaiman 表示，总统 Prabowo Subianto 要求政府确保 Papua 地区的安全与和平，并推动可持续经济发展，特别是关注当地丰富的山竹子资源。
+   - 来源：CNBC Indonesia 政经（12-19 19:30） | 情绪：偏多 | 主体：Amran Sulaiman / Prabowo Subianto / Papua | [原文](https://www.cnbcindonesia.com/news/20261219144726-4-795626/amran-ungkap-arahan-terbaru-presiden-prabowo-soal-papua)
+
+3. **印尼新死刑执行规则：部分犯人豁免死刑**
    - 印尼国会与政府同意新死刑执行规则，规定部分犯人因特定条件可免于死刑执行。
    - 来源：CNBC Indonesia 政经（12-19 12:15） | 情绪：中性 | 主体：DPR RI / Bank Indonesia / Rancangan Undang-Undang | [原文](https://www.cnbcindonesia.com/news/20261219070930-4-795584/aturan-baru-hukuman-mati-di-ri-terpidana-kriteria-ini-kebal-eksekusi)
-
-3. **普拉博沃内圈无意间向叛徒提供情报**
-   - 普拉博沃内圈成员无意间向叛徒提供情报，这可能影响国家安全。
-   - 来源：Tempo.co English（12-19 11:40） | 情绪：偏空 | 主体：Prabowo Subianto | [原文](https://news.google.com/rss/articles/CBMipwFBVV95cUxNRDlDZU5oeUJob1VELWZKN1BqaXMzaDdjQ09MUGdoYUNOUnNxZnc4MUFTX0cxZ1ZxQm5XZ2JJYjBsTk5ZbnFuR0JzYWtuSUh1SFdoZXRsZ3JLTzlpNjhnTEhjYXFpWDg3V1ZlTnhQTmpmZ0wyb2VjZElidVd2WWpIM2hZYkE0RFdXNXhSZjRwQUpOTTJMQVItLUs0c0FxeXd4Nno3VVJGbw?oc=5)
 
 4. **普拉博沃关于印尼乡村基金的声明引发争议**
    - 普拉博沃关于印尼乡村基金的声明引发当地领导人的质疑，他们对数据的真实性提出异议。
    - 来源：The Star（12-19 10:53） | 情绪：偏空 | 主体：普拉博沃 / 印尼乡村基金 | [原文](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPOEVFQmNQSTdqX0FfZ1JaTGdUQ1dXb1dLY1V2Ukx5NEVtdHpzTllZYmFxUVNaNzhFZ2Vha2c5aGF6Z0hweUh1WjBxcGtkMUljcVN1a2ZBMWhaSkhlMmJCb2ZzaS1PTXBGR2NsblZBOFdCRzFUekVCR21hV2xLYlhYc2lhbnljdHZOd0NQeGhyYjV4bkl3cTFGaHZUcDhQQWcyNXFQU0JMWnkyYnhvYXJiYnVUc3FjNGNxR3pXS0d0clFrSk5UVi1pYzNVdWNSY1lOWHAtR1VoMTdXU1Fwb01IczBldG8?oc=5)
 
-## 2. 经济：发展、产业、财税、金融与贸易（10 条）
+5. **印尼新副总统追讨信任，应对巴布亚骚乱**
+   - 印尼新任副总统正努力恢复信任，应对巴布亚骚乱带来的负面影响。
+   - 来源：SCMP（12-19 10:00） | 情绪：偏空 | 主体：印尼新任副总统 / 巴布亚骚乱 | [原文](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbm1KcTJudVZYdzdnLXhtNGNBZXRCRjc0MGxMTlJCaDdVcmN3S0dCa2lRUnlfdjRoc1d1Q3U5WFVxa0RNWENYQkYxajRvMGJxeUdIOE4zLWNkSUlSc3g0dC1ucmlBbnVESGdLeWJYT2YzNDZJNHVkQU1RaUwxRDUyOFI3MWZER0lzY1ZjYVpBWi1BLTBLTTVFa01tNXp2QXVuNWlBR3Y2aVNTcnhJemVHUmQ2Mlpudy1fVjNmU0g3U1LSAcABQVVfeXFMTlk5OGZKdnFBYlVSd1htemxNUVFwcG5BVDRWZWdPWkxfZDVpZkt6ZmVTeTYtaUdJVHdjMkMwdnU0UFhsX1Y0Vi1kanVyYV8xQ1hpN1R0eHdCdHlpMmMydXdOdHVfUmZZamFHcVQ1X2lPTnV4QTlmVjJGVUFoak1RUklYbmFxbmtYYjB1MWYyU1RVYWc1UVFWWWhZaGFDNm1lbTlPRVRZeFJURGd0Y0tReTlMMlY3eUZkVHhxY25pcWto?oc=5)
+
+## 2. 经济：发展、产业、财税、金融与贸易（6 条）
 
 1. **印尼农业部推进农业现代化计划，提升水稻产量至12.4吨/公顷**
    - 印尼农业部推进农业现代化计划，提升水稻产量至相关吨/公顷，覆盖相关个省份和相关个单位。
@@ -45,45 +49,37 @@
    - 印尼政府计划推动棕榈油产业下游化，目标到2045年出口量增长10倍。
    - 来源：CNBC Indonesia 政经（12-19 14:00） | 情绪：偏多 | 主体：Hilirisasi / Kelapa / Rencana Pembangunan Jangka Menengah Nasional (RPJM Nasional) Tahun 2025-2029 | [原文](https://www.cnbcindonesia.com/news/20261207115038-8-791632/video-target-hilirisasi-perkebunan-petani-untung--ekspor-meningkat)
 
-7. **Pertamina与印尼警方加强燃油监控以保障能源安全**
-   - PT Pertamina Patra Niaga与印尼警方签署合作协议，加强燃油和LPG的监控，以保障国家能源安全。
-   - 来源：CNBC Indonesia 政经（12-19 13:44） | 情绪：偏多 | 主体：Pertamina / Polri | [原文](https://www.cnbcindonesia.com/news/20261219123434-4-795617/dukung-ketahanan-energi-pertamina-polri-perkuat-pengawasan-bbm-lpg)
+## 3. 文化：文旅、文艺、非遗与体育（2 条）
 
-8. **印尼央行助力中小微企业市场拓展**
-   - 印尼央行支持中小微企业市场拓展，通过数字平台增强其市场准入和供应链。
-   - 来源：CNBC Indonesia 政经（12-19 12:00） | 情绪：偏多 | 主体：Bank Indonesia / Jawa Barat / UMKM | [原文](https://www.cnbcindonesia.com/news/20261218122705-8-795377/video-majukan-umkm-jabar-bi-perkuat-akses-pasar--digitalisasi)
+1. **发现塔比克，帕里曼持久的传统与文化遗产**
+   - 西苏门答腊拥有许多持续繁荣的文化传统，包括帕里曼市的传统庆祝活动塔比克。
+   - 来源：安塔拉通讯社（英文）（12-19 20:12） | 情绪：偏多 | 主体：Tabuik / Pariaman | [原文](https://en.antaranews.com/news/450731/discovering-tabuik-pariamans-enduring-tradition-cultural-heritage)
 
-9. **BJB银行荣获2026年度表现卓越银行奖**
-   - BJB银行因其在保持业绩和强化业务基础方面的成功而获得2026年度表现卓越银行奖，通过公司转型、治理强化、运营效率提升及适应银行业发展的业务策略获得此荣誉。
-   - 来源：CNBC Indonesia 政经（12-19 11:24） | 情绪：偏多 | 主体：BJB银行 | [原文](https://www.cnbcindonesia.com/news/20261219101902-4-795604/bank-bjb-raih-penghargaan-bank-berkinerja-impresif-2026)
-
-10. **印尼 Pertamina 集团在可持续发展方面表现优异**
-   - Pertamina 集团在 UI GreenMetric 可持续企业排名中获得五项大奖，其中 Pertamina 和 PGE 分别获得两项和三项奖项。
-   - 来源：CNBC Indonesia 政经（12-19 10:56） | 情绪：偏多 | 主体：Pertamina / PGE / UI GreenMetric 可持续企业排名 | [原文](https://www.cnbcindonesia.com/news/20261219094921-4-795599/pertamina-group-terbaik-terapkan-keberlanjutan-pge-peringkat-pertama)
-
-## 3. 文化：文旅、文艺、非遗与体育（1 条）
-
-1. **印尼推动亚太地区旅游业合作**
+2. **印尼推动亚太地区旅游业合作**
    - 印尼旅游部长Widiyanti Putri Wardhana呼吁加强区域合作，推动可持续、包容和有韧性的亚太地区旅游业。
    - 来源：安塔拉通讯社（英文）（12-19 17:31） | 情绪：偏多 | 主体：Widiyanti Putri Wardhana / 印尼 / 亚太地区 | [原文](https://en.antaranews.com/news/450701/indonesia-pushes-stronger-asia-pacific-tourism-ties-at-un-forum)
 
 ## 4. 社会：教育、医疗、民生与公共安全（3 条）
 
-1. **印尼政府为2027年被解雇工人提供6个月工资补助**
+1. **国防部长呼吁加强食品安全以维护国家主权**
+   - 印尼国防部长Sjafrie Sjamsoeddin呼吁加强食品安全，以应对全球冲突升级，确保国家主权。
+   - 来源：安塔拉通讯社（英文）（12-19 18:50） | 情绪：偏多 | 主体：Sjafrie Sjamsoeddin / 印尼国防部长 | [原文](https://en.antaranews.com/news/450722/sjafrie-urges-stronger-food-security-amid-global-conflicts)
+
+2. **印尼政府为2027年被解雇工人提供6个月工资补助**
    - 印尼政府将为2027年被解雇的工人提供每月工资补助，为期6个月，补助金额根据工人收入水平调整。
    - 来源：CNBC Indonesia 政经（12-19 13:14） | 情绪：偏多 | 主体：Pemerintah Indonesia / Airlangga Hartarto / JKP | [原文](https://www.cnbcindonesia.com/news/20261219115910-4-795612/korban-phk-2027-dapat-bantuan-upah-hingga-6-bulan-ini-kriterianya)
 
-2. **健康专家讨论电子烟监管**
+3. **健康专家讨论电子烟监管**
    - 健康专家建议印尼应借鉴其他国家在电子烟监管方面的成功经验，以制定适合本国国情的政策。
    - 来源：CNBC Indonesia 政经（12-19 11:07） | 情绪：中性 | 主体：电子烟 / 健康专家 | [原文](https://www.cnbcindonesia.com/news/20261219095903-4-795600/pakar-kesehatan-hal-penting-soal-pengaturan-rokok-elektronik)
 
-3. **印尼将在Nataru期间开放13条免费通行的高速公路**
-   - 印尼政府计划在2026/2027年Nataru期间开放13条高速公路免费通行，总长247.429公里，以缓解交通拥堵。
-   - 来源：CNBC Indonesia 政经（12-19 16:15） | 情绪：偏多 | 主体：Nataru / 13条高速公路 | [原文](https://www.cnbcindonesia.com/news/20261219112644-4-795609/daftar-lengkap-ruas-tol-gratis-sumatera-jawa-kalimantan-saat-nataru)
+## 5. 生态：环保、污染治理与绿色发展（2 条）
 
-## 5. 生态：环保、污染治理与绿色发展（1 条）
+1. **印尼国家电力公司计划建设55GWp太阳能项目以减少能源消耗**
+   - 印尼国家电力公司PT PLN计划建设100GWp太阳能项目，预计减少电力部门的燃料消耗。
+   - 来源：安塔拉通讯社（英文）（12-19 18:41） | 情绪：偏多 | 主体：PT PLN / 印尼国家电力公司 | [原文](https://en.antaranews.com/news/450719/pln-plans-55-gwp-solar-buildout-to-cut-power-sector-fuel-use)
 
-1. **印尼内政部长：丹纳塔尔地区21座水坝助力防洪**
+2. **印尼内政部长：丹纳塔尔地区21座水坝助力防洪**
    - 印尼内政部长表示，丹纳塔尔地区21座水坝已投入运行，有助于控制泥沙流动和减少河流深度。
    - 来源：CNBC Indonesia 政经（12-19 11:48） | 情绪：偏多 | 主体：Menteri Dalam Negeri / Sabo Dam / Tanah Datar | [原文](https://www.cnbcindonesia.com/news/20261219101417-4-795602/mendagri-ungkap-21-sabo-dam-perkuat-pelindungan-warga-tanah-datar)
 
@@ -97,16 +93,20 @@
    - 联合国安理会未能就新秘书长人选达成一致，决定选出临时负责人管理该组织。
    - 来源：CNBC Indonesia 政经（12-19 12:45） | 情绪：中性 | 主体：PBB / DK PBB / Eloy Alfaro de Alba | [原文](https://www.cnbcindonesia.com/news/20261219111450-4-795608/pbb-kesulitan-cari-bos-baru-catherine-pollard-bakal-jadi-plt-di-2027)
 
-3. **G20峰会：印尼能源投资合作展望**
-   - 印尼将利用G20峰会机会加强在全球经济中的地位，重点关注投资、能源安全、下游化和技术发展等议题。
-   - 来源：CNBC Indonesia 市场（12-19 11:00） | 情绪：偏多 | 主体：G20峰会 / 印尼 / 投资 | [原文](https://www.cnbcindonesia.com/market/20261218180719-19-795509/video-jurus-ri-realisasikan-komitmen-investasi-energi-ktt-g20-miami)
-
-4. **美国制裁印尼Megaspeed关联公司**
+3. **美国制裁印尼Megaspeed关联公司**
    - 美国将Megaspeed的印尼关联公司列入黑名单，扩大对印尼的制裁范围。
    - 来源：Bloomberg（12-19 03:34） | 情绪：偏空 | 主体：美国 / 印尼 / Megaspeed | [原文](https://news.google.com/rss/articles/CBMitgFBVV95cUxPSWY4VGNWdFUtVW8zVE1BZ1N1MWk3aHAtSFkxcGdkbVBmQzV4d1l3eWN0cWx6ZTNtSUNJQjBxV0JhaVh5QzFqZ29MRjRlR3RJOVlFMmJQWEh3ZUlPRHUyb2oxMS14SFNMTk1ZVXplWnVTZ1VEMHFmX3o1S01UUUJSOGtHMWxiMVFQN2o4WHMtdXBlT000MjdqWnB6Wml6VWFoMTk0UXRfOS1WUUdoUmZaZnNUNGxkUQ?oc=5)
 
-## 7. 军事：国防建设与防务安全（1 条）
+4. **印尼支持G20声明**
+   - 印尼支持G20声明，强调经济增长、能源安全和技术创新。
+   - 来源：Jakarta Globe（12-19 05:13） | 情绪：偏多 | 主体：G20 / 普拉博沃 / Airlangga Hartarto | [原文](https://jakartaglobe.id/special-updates/indonesia-backs-g20-doral-declaration-on-growth-energy-security-and-innovation)
 
-1. **印尼国防部长呼吁增强全民国防意识**
-   - 印尼国防部长呼吁全社会增强国防意识，以保护国家。
-   - 来源：安塔拉通讯社（英文）（12-19 16:24） | 情绪：偏多 | 主体：印尼国防部长 / 印尼武装部队 / 印尼中央统计局 | [原文](https://en.antaranews.com/news/450689/minister-calls-for-stronger-spirit-of-national-defense-among-citizens)
+## 7. 军事：国防建设与防务安全（2 条）
+
+1. **PTDI 测试新型无人机 SAKTI**
+   - PTDI 与印尼空军合作测试新型无人机 SAKTI，旨在增强国防自主。
+   - 来源：CNBC Indonesia 政经（12-19 20:08） | 情绪：偏多 | 主体：PTDI / SAKTI / TNI Angkatan Udara | [原文](https://www.cnbcindonesia.com/news/20261219175519-7-795651/detik-detik-ptdi-uji-coba-drone-tempur-baru-sakti)
+
+2. **印尼与澳大利亚签署联合演习规则**
+   - 印尼与澳大利亚签署联合演习规则，允许澳大利亚军队访问印尼进行联合军事演习。
+   - 来源：The Defense Post（12-19 20:04） | 情绪：偏多 | 主体：印尼 / 澳大利亚 | [原文](https://news.google.com/rss/articles/CBMipAFBVV95cUxPUUxHbUFoMzAwdWsxTmpkMl9WYTBiLUFIaEg2SGJBU3d0YU5FWXFMelhQS0VxMGVGSmVxY3o3dl9NWnpfS01uVDV6d1BxOGVVYkpXUVdBUjUtUnZWMFN3bC1sN3BRU2FBN2tLcW5aR0ZoVnBNbkhkaFZQTm9QTnpDN1dnV0xfNFVfMDZMLWIwU3ZYWjhFVDBJWmM2bThyMW5PS29WcQ?oc=5)
