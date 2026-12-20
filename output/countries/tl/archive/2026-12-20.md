@@ -1,11 +1,11 @@
 # 东帝汶国别动态每日简报 (2026-12-20)
-> 更新时间：2026-12-20 18:11 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 2 条（高冲击候选 0 条）
+> 更新时间：2026-12-20 23:40 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 2 条（高冲击候选 0 条）
 
 ## 1. 政治：党政会议、政策、法治与治理（1 条）
 
-1. **政府两年来一直在游说东帝汶驱逐Arnolfo Teves Jr.**
-   - 政府两年来一直在游说东帝汶驱逐Arnolfo Teves Jr.，此人因谋杀Negros Oriental省长Roel Degamo和其他九人而逃往东南亚国家。
-   - 来源：Facebook（12-20 10:20） | 情绪：中性 | 主体：Arnolfo Teves Jr. / Negros Oriental省长Roel Degamo | [原文](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNLVhhMFR1RHNxQlBxR0tkb0Ftb1Y2WHk5WDg5R2tOWl8taTRJYkJ1aVZGVjZ6UGlPT2tNRjZKQXN3bzhWQnFyRnBvdmdWSFJxUW5WRG9ReFBsaFhGa28wa0hoVmFjblpNdDlBRk01YmRrcmdDNnh2UDJ5RnRmcGdvNEJjNzZmSWk2Y0FXNlZwVXJmYi0yWmM0WFNndF82NmlRVF9uUGJieVpIa2lwRlZHMmJGYzlTUTF6bnFpTFZ5OWtYZ3ZTS1VGaGRYSjdNS2FWeUNXSUJGMWFYV29yZFE?oc=5)
+1. **东帝汶政府两年来力促驱逐逃往东南亚国家的Arnolfo Teves Jr.**
+   - 东帝汶政府两年来一直在与东南亚国家协商，驱逐因涉嫌参与Negros Oriental省长Roel Degamo等9人遇害案而逃往该国的Arnolfo Teves Jr.
+   - 来源：Facebook（12-20 10:20） | 情绪：中性 | 主体：Arnolfo Teves Jr. / Negros Oriental governor Roel Degamo | [原文](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZEJBTFRvVjBuNFdhWVAtd3gxeHJoSHFzaHQ3SXo5UTk1a3E0cnBqMVMzNFl3RndhaDdzcno1SFUwZlByRlBlSG5vOGIxaFlzNVFlV1JHQlpvc2NQT3k5TjFjVW5Hd3Bhc0JqRjE1cHo3T2Q2aEZ4NDE3OUhxOFltejZaY3dGb042cHFtanRLOXQzbHZNdGozNi1rcDg4a1N4a240MkxaMUNTSjFWOEVuM21qdHNxSVlwYXRFVkQ3ZWg2cVh6SHcxdW9HOExsNW5SSWlaVDU5a0VncExp?oc=5)
 
 ## 2. 经济：发展、产业、财税、金融与贸易（1 条）
 

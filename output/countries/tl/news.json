@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T18:11:34.895993+08:00",
+  "generated_at": "2026-12-20T23:40:11.854515+08:00",
   "country": {
     "code": "tl",
     "flag": "🇹🇱",
@@ -51,8 +51,8 @@
       "id": "tl_gov_en",
       "name": "东帝汶政府官方门户",
       "lang": "en",
-      "count": 10,
-      "error": null
+      "count": 0,
+      "error": "TimeoutError: The read operation timed out"
     },
     {
       "id": "gnews_en_policy",
@@ -72,21 +72,21 @@
       "id": "bing_policy",
       "name": "入盟整合与财税立法（Bing）",
       "lang": "en",
-      "count": 3,
+      "count": 4,
       "error": null
     },
     {
       "id": "gnews_en_intl",
       "name": "国际外媒东帝汶政经",
       "lang": "en",
-      "count": 4,
+      "count": 5,
       "error": null
     },
     {
       "id": "bing_trade",
       "name": "大日出气田、贸易与外资（Bing）",
       "lang": "en",
-      "count": 4,
+      "count": 3,
       "error": null
     },
     {
@@ -107,7 +107,7 @@
       "id": "bing_credit",
       "name": "银行、能源公司与基建融资（Bing）",
       "lang": "en",
-      "count": 3,
+      "count": 4,
       "error": null
     }
   ],
@@ -161,12 +161,12 @@
   },
   "curated_count": 2,
   "high_shocks": 0,
-  "archive_count": 315,
+  "archive_count": 316,
   "pdf": "briefing_latest.pdf",
   "articles": [
     {
-      "id": "9a67db42aed76ac3",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNLVhhMFR1RHNxQlBxR0tkb0Ftb1Y2WHk5WDg5R2tOWl8taTRJYkJ1aVZGVjZ6UGlPT2tNRjZKQXN3bzhWQnFyRnBvdmdWSFJxUW5WRG9ReFBsaFhGa28wa0hoVmFjblpNdDlBRk01YmRrcmdDNnh2UDJ5RnRmcGdvNEJjNzZmSWk2Y0FXNlZwVXJmYi0yWmM0WFNndF82NmlRVF9uUGJieVpIa2lwRlZHMmJGYzlTUTF6bnFpTFZ5OWtYZ3ZTS1VGaGRYSjdNS2FWeUNXSUJGMWFYV29yZFE?oc=5",
+      "id": "d6281bc0659dc963",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZEJBTFRvVjBuNFdhWVAtd3gxeHJoSHFzaHQ3SXo5UTk1a3E0cnBqMVMzNFl3RndhaDdzcno1SFUwZlByRlBlSG5vOGIxaFlzNVFlV1JHQlpvc2NQT3k5TjFjVW5Hd3Bhc0JqRjE1cHo3T2Q2aEZ4NDE3OUhxOFltejZaY3dGb042cHFtanRLOXQzbHZNdGozNi1rcDg4a1N4a240MkxaMUNTSjFWOEVuM21qdHNxSVlwYXRFVkQ3ZWg2cVh6SHcxdW9HOExsNW5SSWlaVDU5a0VncExp?oc=5",
       "source_id": "gnews_en_policy",
       "source_name": "Facebook",
       "lang": "en",
@@ -174,22 +174,22 @@
       "raw_summary": "",
       "image_url": "",
       "published_at": "2026-12-20T02:20:01+00:00",
-      "fetched_at": "2026-12-20T05:49:27.304382+00:00",
+      "fetched_at": "2026-12-20T15:40:06.123611+00:00",
       "category_hint": "politics",
       "processed": 1,
       "processed_mode": "llm",
       "is_relevant": 1,
       "category": "politics",
-      "title": "政府两年来一直在游说东帝汶驱逐Arnolfo Teves Jr.",
-      "summary": "政府两年来一直在游说东帝汶驱逐Arnolfo Teves Jr.，此人因谋杀Negros Oriental省长Roel Degamo和其他九人而逃往东南亚国家。",
+      "title": "东帝汶政府两年来力促驱逐逃往东南亚国家的Arnolfo Teves Jr.",
+      "summary": "东帝汶政府两年来一直在与东南亚国家协商，驱逐因涉嫌参与Negros Oriental省长Roel Degamo等9人遇害案而逃往该国的Arnolfo Teves Jr.",
       "importance": 4,
-      "tags_json": "[\"Arnolfo Teves Jr.\", \"Negros Oriental省长Roel Degamo\"]",
-      "shock_level": "low",
+      "tags_json": "[\"Arnolfo Teves Jr.\", \"Negros Oriental governor Roel Degamo\"]",
+      "shock_level": "medium",
       "sentiment": "neutral",
       "sentiment_score": 0.3,
       "policy_flag": true,
-      "entities_json": "[\"Arnolfo Teves Jr.\", \"Negros Oriental省长Roel Degamo\"]",
-      "first_shown_date": "2026-12-20",
+      "entities_json": "[\"Arnolfo Teves Jr.\", \"Negros Oriental governor Roel Degamo\"]",
+      "first_shown_date": null,
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -197,22 +197,23 @@
       "body_zh": "",
       "tags": [
         "Arnolfo Teves Jr.",
-        "Negros Oriental省长Roel Degamo"
+        "Negros Oriental governor Roel Degamo"
       ],
       "entities": [
         "Arnolfo Teves Jr.",
-        "Negros Oriental省长Roel Degamo"
+        "Negros Oriental governor Roel Degamo"
       ],
       "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNLVhhMFR1RHNxQlBxR0tkb0Ftb1Y2WHk5WDg5R2tOWl8taTRJYkJ1aVZGVjZ6UGlPT2tNRjZKQXN3bzhWQnFyRnBvdmdWSFJxUW5WRG9ReFBsaFhGa28wa0hoVmFjblpNdDlBRk01YmRrcmdDNnh2UDJ5RnRmcGdvNEJjNzZmSWk2Y0FXNlZwVXJmYi0yWmM0WFNndF82NmlRVF9uUGJieVpIa2lwRlZHMmJGYzlTUTF6bnFpTFZ5OWtYZ3ZTS1VGaGRYSjdNS2FWeUNXSUJGMWFYV29yZFE?oc=5",
+      "direct_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZEJBTFRvVjBuNFdhWVAtd3gxeHJoSHFzaHQ3SXo5UTk1a3E0cnBqMVMzNFl3RndhaDdzcno1SFUwZlByRlBlSG5vOGIxaFlzNVFlV1JHQlpvc2NQT3k5TjFjVW5Hd3Bhc0JqRjE1cHo3T2Q2aEZ4NDE3OUhxOFltejZaY3dGb042cHFtanRLOXQzbHZNdGozNi1rcDg4a1N4a240MkxaMUNTSjFWOEVuM21qdHNxSVlwYXRFVkQ3ZWg2cVh6SHcxdW9HOExsNW5SSWlaVDU5a0VncExp?oc=5",
       "related_sources": [
         {
           "source_name": "Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNLVhhMFR1RHNxQlBxR0tkb0Ftb1Y2WHk5WDg5R2tOWl8taTRJYkJ1aVZGVjZ6UGlPT2tNRjZKQXN3bzhWQnFyRnBvdmdWSFJxUW5WRG9ReFBsaFhGa28wa0hoVmFjblpNdDlBRk01YmRrcmdDNnh2UDJ5RnRmcGdvNEJjNzZmSWk2Y0FXNlZwVXJmYi0yWmM0WFNndF82NmlRVF9uUGJieVpIa2lwRlZHMmJGYzlTUTF6bnFpTFZ5OWtYZ3ZTS1VGaGRYSjdNS2FWeUNXSUJGMWFYV29yZFE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZEJBTFRvVjBuNFdhWVAtd3gxeHJoSHFzaHQ3SXo5UTk1a3E0cnBqMVMzNFl3RndhaDdzcno1SFUwZlByRlBlSG5vOGIxaFlzNVFlV1JHQlpvc2NQT3k5TjFjVW5Hd3Bhc0JqRjE1cHo3T2Q2aEZ4NDE3OUhxOFltejZaY3dGb042cHFtanRLOXQzbHZNdGozNi1rcDg4a1N4a240MkxaMUNTSjFWOEVuM21qdHNxSVlwYXRFVkQ3ZWg2cVh6SHcxdW9HOExsNW5SSWlaVDU5a0VncExp?oc=5"
         }
       ],
       "source_count": 1,
       "merged_ids": [
+        "d6281bc0659dc963",
         "9a67db42aed76ac3"
       ],
       "local_image": ""

@@ -1,29 +1,37 @@
 # 泰国国别动态每日简报 (2026-12-20)
-> 更新时间：2026-12-20 18:01 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 0 条）
+> 更新时间：2026-12-20 23:32 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 0 条）
 
-## 1. 政治：党政会议、政策、法治与治理（5 条）
+## 1. 政治：党政会议、政策、法治与治理（7 条）
 
-1. **他信坚称有权寻求赦免，无意重返政坛**
+1. **泰国人民党扩大领先优势 阿努廷支持率跌至一成**
+   - 泰国人民党支持率上升，阿努廷总理支持率降至10%。
+   - 来源：联合早报（12-20 20:49） | 情绪：偏空 | 主体：泰国人民党 / 阿努廷 | [原文](https://news.google.com/rss/articles/CBMingFBVV95cUxPZU1zTzJhR1Y4ZlVEbGUyVmhYX00tRmcwLUo4ZHdSckl2bm5WT2NlRUZ6WGt2MktjVTBfRFhMZ09jc2ktZVZRbWk2ZXlvdmhaVGp6N05oREZydEdVczh5TTJaMkVhNjZSN0t0WnMyU012aWlKSXlFMVBaelZfaEFSZThIeGtqV1kxR1JKNGR1WWdZbTVhMnFWbDRhYkQyUQ?oc=5)
+
+2. **泰国总理支持率连续三个季度下滑**
+   - 泰国总理支持率连续三个季度下降，政府面临信任危机。
+   - 来源：Bloomberg（12-20 18:06） | 情绪：偏空 | 主体：泰国总理 | [原文](https://news.google.com/rss/articles/CBMitAFBVV95cUxQejRCb2k0dFRPakJ3VWNmOGlZeDV4VjNIUVV3ejBWdGZXcjFUWG5nNzdaZEx3UHNQenE0dHhmLWhnOXh5VFk0TnlLM1BCcTljSXhjZlVFTWYxbEhSdFJLa1pZSTNoYW5EaVR5MDBkWHVOcGhGZWRsQmpxMHkxYmQzS2pXZzdDRUtCeVdGUlp3VWhZaGF6VVNWMnFrOU95Vlk4VGoxbW9vNU5NcnowNmtNUWVIM1A?oc=5)
+
+3. **他信坚称有权寻求赦免，无意重返政坛**
    - 前总理他信坚称有权寻求赦免，但无意重返政坛。
    - 来源：Bangkok Post 头条（12-20 16:38） | 情绪：中性 | 主体：Thaksin Shinawatra | [原文](https://www.bangkokpost.com/thailand/general/3375714/thaksin-insists-has-right-to-seek-amnesty-rules-out-political-comeback)
 
-2. **民主党起诉阿努廷等6人涉及BK8-MotoGP**
+4. **民主党起诉阿努廷等6人涉及BK8-MotoGP**
    - 民主党计划对阿努廷等6人提起诉讼，因涉嫌与BK8-MotoGP有关联。
    - 来源：Bangkok Post（12-20 15:41） | 情绪：偏空 | 主体：民主党 / 阿努廷 / BK8-MotoGP | [原文](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRWdLanFlRDBoODUzUE4zSnFiaklFS1JJMWZfYmxHX0hpOTl1OXRuNy1xVDRZQUhKclZmMGhCc05KYjNSZlhEcXFqTm53Q25ob05WMDM4d2pQUzZPTkJtVFZOdjFKS1VvaTZZc1M2UWYzazh3aTV6YVpNRm9RdW9ZbWVjU0xtQi1wOGNCSmdFeVhoakRWZm12RVplZWNETDlSZnFhU3gtY0RFUQ?oc=5)
 
-3. **尤达甘12月19日提议暂停5个矿场可能提升为泰党在北部的支持**
+5. **尤达甘12月19日提议暂停5个矿场可能提升为泰党在北部的支持**
    - 为泰党领导人尤达甘提议暂停5个矿场的开采，这可能提升该党在北部的支持率。
    - 来源：Nation Thailand（12-20 10:52） | 情绪：中性 | 主体：为泰党 / 尤达甘 | [原文](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5jVDA3M05pVGgyMEJCVkJkR1ptQmJFVTY0NU5WdFlVQWR2RS12bjJfRUlJZEhNeGY0YzJRMk5nVWxWTDRNLXU5bmtwdVZ2WTdCZmFOQmt5eFRUOUZieHBIRWE4aw?oc=5)
 
-4. **泰国推迟选举**
+6. **泰国推迟选举**
    - 泰国军政府宣布将于2月24日举行推迟已久的选举。
    - 来源：Yeni Safak English（12-20 01:04） | 情绪：中性 | 主体：泰国军政府 / 选举 | [原文](https://news.google.com/rss/articles/CBMiowFBVV95cUxOdUtlTGVhYnE5OGQ4U0F4eHBvUGFieEIyUUJlaV9oYU1XSVZZY1JwTFNNcUItekFsRldnYkFlVGdyd1JpVnNKaTVQdTEwcG9wdkFXS3pEX3ZMOGQzcVpZWmF1UV9NRzZBbmpGcXNfbi1YR1ZROUttTkQ1TmNTemZFbV9zQjdqdmJhR3FrdGRMbVJzaTV0NW5fb2VFSUViQWhjV01F?oc=5)
 
-5. **阿努廷总理支持率在Nida民调中下滑，人民党接近40%**
+7. **阿努廷总理支持率在Nida民调中下滑，人民党接近40%**
    - 阿努廷总理的支持率在Nida民调中下滑，人民党接近40%。
    - 来源：Bangkok Post（12-20 08:05） | 情绪：中性 | 主体：阿努廷·参威拉军 | [原文](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNejhGYUVLRndBbVR6T1Y5Y1lPQ0FXblJ4U0JWSWV2OWFGTTR5Um1CYlZ6MjcyYlQtRXJlSkpBTV81VU9PTThwZ0RRajdxVDBiUGlqeC0yMTA5LUJraC1nUmNJYl9uYlB5RVVnMHRWN3E5Qi1DZkJtRVRTX3dnQnlzYm5RVFd3a3FoS3owZVJBb09aXzBaWk8xeHpMb2pKNXNobV9Qb1dMUmtmWjlyOEQtTEROUHVjQ2Yw?oc=5)
 
-## 2. 经济：发展、产业、财税、金融与贸易（9 条）
+## 2. 经济：发展、产业、财税、金融与贸易（8 条）
 
 1. **泰国拟在12月24日议会会议前限制USDT和USDC**
    - 泰国政府计划在12月24日议会会议前限制USDT和USDC的使用。
@@ -53,11 +61,7 @@
    - 泰国计划在2030年前新建一座万象-廊开铁路桥，以扩大跨境铁路容量并加强与老挝和中国的贸易联系。
    - 来源：Bangkok Post 头条（12-20 06:19） | 情绪：偏多 | 主体：万象-廊开铁路桥 / 跨境铁路容量 / 贸易联系 | [原文](https://www.bangkokpost.com/thailand/general/3375534/thailand-pushes-for-new-nong-khailaos-railway-bridge-by-2030)
 
-8. **泰国水灾损失450亿泰铢，农业部门受灾最重**
-   - 今年水灾对泰国经济造成巨大损失，农业部门受灾最为严重。
-   - 来源：TNN（12-20 00:40） | 情绪：偏空 | 主体：泰国 / 水灾 / 农业部门 | [原文](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1zbzl1ZHkwQ3BKdlRKS0NCZEIzOEZPQVZGSmY5V013eUttYlA3ZWczMWxTTElrako1eHJVMUFlY2g4aUVmTjdQV01iTTF0SnM5UjBwTXM3cnY0QTBYQ0ZFbURVVQ?oc=5)
-
-9. **泰国扩大手工艺品大米项目至466个农民团体**
+8. **泰国扩大手工艺品大米项目至466个农民团体**
    - 泰国计划到2027年扩大手工艺品大米项目至466个农民团体，旨在帮助农民通过利用泰国独特的大米品种增加收入。
    - 来源：Pattaya Mail（12-20 00:00） | 情绪：偏多 | 主体：泰国 / 手工艺品大米项目 / 农民团体 | [原文](https://www.pattayamail.com/thailandnews/thailand-expands-artisanal-rice-program-to-466-farmer-groups-by-2027-575390)
 
@@ -71,7 +75,7 @@
    - 东南亚运动会新增三项运动，总共有46项运动和75个比赛项目，共产生494枚金牌。
    - 来源：Bangkok Post 头条（12-20 06:51） | 情绪：中性 | 主体：东南亚运动会 | [原文](https://www.bangkokpost.com/sports/3375399/three-sports-added-to-2027-sea-games-roster)
 
-## 4. 社会：教育、医疗、民生与公共安全（4 条）
+## 4. 社会：教育、医疗、民生与公共安全（3 条）
 
 1. **泰国蔗农因收割成本上涨继续焚烧甘蔗田**
    - 政府补贴未能覆盖成本，部分蔗农继续焚烧甘蔗田
@@ -84,10 +88,6 @@
 3. **王室火化场对外开放**
    - 王室火化场至1月2日对公众开放
    - 来源：Bangkok Post 头条（12-20 11:21） | 情绪：中性 | 主体：王室火化场 | [原文](https://www.bangkokpost.com/thailand/general/3375664/royal-crematorium-opens-to-the-public)
-
-4. **警方在普吉岛查获10000颗甲基苯丙胺**
-   - 警方在普吉岛的仓库前逮捕了两名疑似毒品贩子，并查获了10000颗甲基苯丙胺。
-   - 来源：Bangkok Post 头条（12-20 07:35） | 情绪：偏空 | 主体：普吉岛 / 泰国警方 | [原文](https://www.bangkokpost.com/thailand/general/3375631/two-held-with-10000-meth-pills-in-phuket-prenew-year-drug-bust)
 
 ## 5. 生态：环保、污染治理与绿色发展（2 条）
 
