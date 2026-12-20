@@ -1,112 +1,108 @@
-# 马来西亚国别动态每日简报 (2026-12-19)
-> 更新时间：2026-12-19 23:24 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 0 条）
+# 马来西亚国别动态每日简报 (2026-12-20)
+> 更新时间：2026-12-20 13:46 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 0 条）
 
-## 1. 政治：党政会议、政策、法治与治理（6 条）
+## 1. 政治：党政会议、政策、法治与治理（12 条）
 
-1. **安瓦尔与法赫米就司法独立产生分歧**
-   - 法赫米质疑安瓦尔关于司法独立的言论，认为惩罚不当行为应由法院而非政治家决定。
-   - 来源：FMT Nation（12-19 20:11） | 情绪：偏空 | 主体：安瓦尔·易卜拉欣 / 法赫米 | [原文](https://www.freemalaysiatoday.com/category/nation/2026/12/19/fahmi-queries-hamzah-on-judicial-independence-under-pn)
+1. **尼泊尔外劳丑闻揭示马来西亚招聘系统漏洞**
+   - 尼泊尔外劳丑闻揭示了马来西亚外劳招聘系统的漏洞，显示出监管不足的问题。
+   - 来源：BusinessToday Malaysia（12-20 12:54） | 情绪：偏空 | 主体：尼泊尔外劳 / 马来西亚 / 外劳招聘系统 | [原文](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUGRqNTk3OURRTlZpcVRvQ1FrQjJtRmVkYVJZSlRqd3RlSnBScFh0ellzd1UzOEdwYjdtXzBUSXBpd0JmSUJxUDZyNDBOb3pJMEFITUw4cEQwTXFnZzh3SmVibW1nUWsyVy1td3FZOHhJLWI5ekpRdnA3T2wxODJPM1NqcGdkQjZUWG4xUy1LRjc0MUE3aENLTi05RV9abHQ1ZVk5bzd1MHZidzNzaDNCZ3YzWDY2T0RhbFpIdV9zZ2xiRmc?oc=5)
 
-2. **通讯部长建议反对党领袖尊重司法独立**
-   - 马来西亚通讯部长Fahmi Fadzil建议反对党领袖Hamzah Zainudin收回有关政府上台后将采取行动的言论，以尊重司法独立。
-   - 来源：马新社 Bernama（英文）（12-19 17:55） | 情绪：中性 | 主体：Fahmi Fadzil / Hamzah Zainudin / 司法独立 | [原文](http://www.bernama.com/en/news.php?id=2649965)
+2. **Perak PAS议员否认参与推翻州政府**
+   - Perak PAS委员Idris否认了有关几名州议员被要求帮助推翻由Saarani Mohamad领导的政府的说法。
+   - 来源：FMT Nation（12-20 12:14） | 情绪：中性 | 主体：Perak PAS / Saarani Mohamad | [原文](https://www.freemalaysiatoday.com/category/nation/2026/12/20/perak-pas-reps-not-involved-in-bid-to-topple-state-govt-says-idris)
 
-3. **Pakatan Harapan选择稳定而非改变政权**
-   - Pakatan Harapan选择维持政治稳定，即使在州议会中拥有平衡力量，也不支持改变Pahang政府，而是选择与Barisan Nasional合作。
-   - 来源：Malay Mail 国内政经（12-19 17:27） | 情绪：中性 | 主体：Pakatan Harapan / Pahang政府 | [原文](https://www.malaymail.com/news/malaysia/2026/12/19/fuziah-pakatan-could-topple-pahang-govt-today-by-backing-pn-but-chooses-stability/247817)
+3. **哈迪批评巫统‘粉底、口红和睫毛膏’掩饰政治困境，呼吁提前举行第16届大选**
+   - 巫统领袖哈迪批评巫统联盟利用有利的经济数据和民调掩饰政治困境，并呼吁提前举行第16届大选。
+   - 来源：Malay Mail 国内政经（12-20 11:50） | 情绪：偏空 | 主体：巫统 / PAS / KUALA LUMPUR | [原文](https://www.malaymail.com/news/malaysia/2026/12/20/hadi-takes-swipe-at-pakatans-powder-lipstick-and-mascara-to-mask-fading-appeal-calls-for-early-ge16/247880)
 
-4. **安瓦尔保留阿米尔·哈兹尔为拉达联合主席**
-   - 马来西亚总理安瓦尔·易卜拉欣宣布阿米尔·哈兹尔继续担任拉达联合主席，尽管他已辞去财政部长职务。
-   - 来源：Malay Mail 国内政经（12-19 17:12） | 情绪：中性 | 主体：安瓦尔·易卜拉欣 / 阿米尔·哈兹尔 / 拉达 | [原文](https://www.malaymail.com/news/malaysia/2026/12/19/anwar-retains-amir-hamzah-as-lada-co-chairman-after-he-quits-as-finance-minister-ii/247814)
+4. **前副警察总监揭发警察冒用其名诈骗退休教师8万令吉**
+   - 前副警察总监Ayob Khan Mydin Pitchay揭露一名警察冒用其名从Terengganu一名退休教师处骗取8万令吉，用于将该教师的孩子从叙利亚接回家。Ayob Khan希望将此案提交给马来西亚反贪会处理。
+   - 来源：Malay Mail 国内政经（12-20 11:15） | 情绪：偏空 | 主体：Ayob Khan Mydin Pitchay / Malaysian Anti-Corruption Commission (MACC) | [原文](https://www.malaymail.com/news/malaysia/2026/12/20/ex-deputy-igp-ayob-khan-says-cop-used-his-name-to-get-rm80000-from-retired-teacher-over-childs-return-from-syria/247874)
 
-5. **马来西亚反贪会调查外交官涉嫌4500万林吉特转账**
-   - 马来西亚反贪会调查外交官Firdaus Azman涉嫌从尼泊尔工人中收取相关万林吉特的生物医学服务费。
-   - 来源：FMT Business（12-19 00:32） | 情绪：偏空 | 主体：MACC / Firdaus Azman / 尼泊尔 | [原文](https://www.freemalaysiatoday.com/category/nation/2026/12/19/macc-probes-diplomat-over-alleged-rm45mil-transfer-to-malaysia)
+5. **希迪呼吁提前举行大选，称政府形成不符合民主规范**
+   - 希迪认为政府应通过选举多数、信任投票、法定声明或法院判决等方式形成，指责希盟通过非正常途径上台。
+   - 来源：FMT Nation（12-20 10:59） | 情绪：偏空 | 主体：希迪 / 希盟 / 马来西亚 | [原文](https://www.freemalaysiatoday.com/category/nation/2026/12/20/hadi-calls-for-early-polls-claims-unity-govt-formed-outside-democratic-norms)
 
-6. **安瓦尔领导获得支持，马来西亚重回正轨**
-   - 马来西亚总理安瓦尔·易卜拉欣及其盟友支持下，马来西亚政府稳定并维护了两个州的利益。
-   - 来源：The Star（12-19 00:00） | 情绪：偏多 | 主体：Anwar Ibrahim / GPS / GRS | [原文](https://www.thestar.com.my/news/nation/2026/12/19/gps-grs-support-puts-malaysia-on-the-right-track)
+6. **勿以大欺小，槟城巫统主席吁BN与PN团结**
+   - 槟城巫统主席Zaidi Said呼吁BN与PN在争夺联邦政府时放下争斗，共同为各族人民创造更好的政府。
+   - 来源：FMT Nation（12-20 07:30） | 情绪：偏多 | 主体：Zaidi Said / BN / PN | [原文](https://www.freemalaysiatoday.com/category/nation/2026/12/20/put-aside-rivalries-in-bid-for-putrajaya-bn-pn-told)
+
+7. **DAP青年领袖提议建立进步联盟**
+   - DAP青年副领袖提议建立进步联盟，以推动年轻一代和NGO支持进步议程。
+   - 来源：FMT Nation（12-20 06:30） | 情绪：偏多 | 主体：DAP青年领袖 / Raja Ahmad Iskandar Fareez / Muda | [原文](https://www.freemalaysiatoday.com/category/nation/2026/12/20/dap-man-moots-progressive-bloc-of-undergrads-youths-and-societies)
+
+8. **马来西亚反贪会完成LHDN贪污调查，可能进一步逮捕**
+   - 马来西亚反贪会完成对LHDN的贪污调查，可能进一步逮捕相关人员。
+   - 来源：The Sun Malaysia（12-20 06:16） | 情绪：偏空 | 主体：马来西亚反贪会 / LHDN | [原文](https://news.google.com/rss/articles/CBMipAFBVV95cUxNVUs5NW9vYjdYeWtZXzRfYThMc2pta2Z2MnBqck91eFk5ODFLTERSSE91MzBMeTVPM2hDTnZZNlV2bi1tV21VcXMyU2VmUXVQNEYxT3FUclRiY1VYY3I2dUdLdmdxaXRFVkQxaE5qY3ZxVVVrYjZ5WUY1MnZYQ1hXaXZ1OHBxS0ZCSUhxLTZ3TjJFMFhRSEZTWXFaNEhCTmNSMXFwZQ?oc=5)
+
+9. **马来西亚警方调查可能的政治关联毒品走私案**
+   - 马来西亚警方正在调查一起可能涉及政治关联的毒品走私案，嫌疑人曾是反对党高级官员。
+   - 来源：FMT Nation（12-20 00:04） | 情绪：偏空 | 主体：马来西亚警方 / Devid Udin / Umno | [原文](https://www.freemalaysiatoday.com/category/nation/2026/12/20/cops-probe-possible-political-link-to-drug-smuggling-case)
+
+10. **政治资金改革应成为马来西亚改革议程的首要任务**
+   - 政治资金改革应成为马来西亚改革议程的首要任务，以确保政治资金的透明度。
+   - 来源：Eurasia Review（12-20 00:00） | 情绪：中性 | 主体：马来西亚 | [原文](https://www.eurasiareview.com/20122026-political-funding-reform-must-stand-at-the-top-of-malaysias-reform-agenda-oped/)
+
+11. **反对党要求哈兹停止威胁民众**
+   - 反对党要求哈兹停止因‘sakau’言论威胁民众
+   - 来源：The Vibes（12-20 09:40） | 情绪：偏空 | 主体：哈兹 / 反对党 / sakau | [原文](https://news.google.com/rss/articles/CBMisgFBVV95cUxNNlBSRW14ckdPdGgwT2ZRYkdoRjFhbERGSktRcjF1SGJhVDI2ZUhhSVF1N1RjVFFqRHBzbnRwcnhrcnlBRVNIVGp1eEJLd2d3NkhVcVZmeExfNkRZVWh6SDY0bndReFF0clFjVEszU3p3bHU0UERidzRvdzJJYU5IcldvT05JU25CNDJKNnp3cGdXUHRuTzMzUjFPU01zcDJyWUpUaG5VOGdZWXZydktpWkhB?oc=5)
+
+12. **分析师称PAS背书有助于选民忽略UMNO争议**
+   - 分析师称PAS作为伊斯兰政党背书有助于选民忽略UMNO争议
+   - 来源：FMT Nation（12-20 09:00） | 情绪：中性 | 主体：分析师 / PAS / UMNO | [原文](https://www.freemalaysiatoday.com/category/nation/2026/12/20/pas-endorsement-helps-voters-look-past-umno-controversies-says-analyst)
 
 ## 2. 经济：发展、产业、财税、金融与贸易（7 条）
 
-1. **马来西亚柔佛州通过700亿林吉特预算**
-   - 柔佛州通过了700亿林吉特的平衡预算，包括169亿林吉特的发展支出，预计2025年税收收入为172.64亿林吉特。
-   - 来源：FMT Nation（12-19 22:02） | 情绪：中性 | 主体：柔佛州 / 马来西亚通讯与多媒体委员会 / Ismail Lasim | [原文](https://www.freemalaysiatoday.com/category/nation/2026/12/19/rm700mil-negeri-sembilan-budget-passed-by-state-assembly)
+1. **前反贪会主席警告黄金店易成为洗钱目标**
+   - 前反贪会主席警告黄金店易成为洗钱目标，需加强监管。
+   - 来源：NST Online（12-20 11:05） | 情绪：偏空 | 主体：Malaysian Anti-Corruption Commission (MACC) | [原文](https://news.google.com/rss/articles/CBMirgFBVV95cUxOUVQ2SERHdGtPdG9LTjN3LU9DbWNiZDh3LVE0NlBqcndvZlBuZTc4ZE1CQjMxdzliWDNVVThxaUw3b3dFQUw1TGdpcmNwTWpla2xYTXhxOHBEU253LUxiT3o2RDhhblNxRFI2dE84QmptbFA1TkZHUTBYMFJIWHdEVUotdHdkRDQ4anREbmtzQmwwSlpwOHk2MDlMYzlpYlFBTzhqQlB0aERKQnRVU3fSAbMBQVVfeXFMTW1TbklmUnRVWC1kaDVITDhTNWRMclNrMjJ6SDBQLTZOcDF6TWNUcm82X3RVSThpWFU3VFV1UDRXMFlCSE1HRFVVa0tPdjZTZGNGR25sUVhkaHJLazNiSUV5TnkyX3R4ZHJVMmtWdjJpX0JpbHYydmUzLXRQX2pUMERJMkJ5aXlmckh2dThuRDlmLUl6T3FDX0JUdDZOa2w5czV0cDNTQ05FREVERGJwdk9lVzg?oc=5)
 
-2. **马来西亚央行警告数字银行服务可能面临临时中断**
-   - 马来西亚国家银行（BNM）警告，数字银行服务可能面临临时中断。
-   - 来源：FMT Business（12-19 16:27） | 情绪：中性 | 主体：BNM | [原文](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNHFIc3ljZFpqQUEwT3lybEJxblV3YUJHcjBwcGV0a1lYNW9ZQTRFQUp2bzBqOXotTDBOenpIc1FDeFpJcVRrblEzTzZib1JEV3lyeXlNMkVvdW9wRGdWZU9DVFoxc3dEWE1HRkNXT2o1eFd5N1dVU2hDb090aWNnTmtrdVZJWVpNcmtnNzVjUzk5ZFg3U2MxZVhENmI5aHBGNmU2QzdjVUtya25VSE8wUnNoYXYtcE5XU0M2ckVIanpXa2M?oc=5)
+2. **马来西亚保险业面临医疗和汽车维修成本上升挑战**
+   - 2026年，马来西亚保险业在医疗和汽车维修成本上升、费用负担和风险变化中艰难运营，尽管人寿保险业务有所增长，但医疗索赔显著增加。
+   - 来源：Malay Mail 国内政经（12-20 10:28） | 情绪：中性 | 主体：马来西亚保险业 / 医疗索赔 / 汽车维修成本 | [原文](https://www.malaymail.com/news/malaysia/2026/12/20/the-rising-cost-of-staying-covered-how-medical-bills-and-car-repairs-tested-malaysias-insurers-in-2026/247866)
 
-3. **马来西亚副首相：橡胶价格目标至2027年底达到每公斤5令吉**
-   - 马来西亚副首相兼农村及区域发展部长阿末扎希表示，政府目标在2027年底前将橡胶价格提升至每公斤5令吉，同时Risda公司已购买超过20,000吨橡胶。
-   - 来源：Malay Mail 国内政经（12-19 14:10） | 情绪：偏多 | 主体：Risda Plantation Sdn Bhd / Ahmad Zahid Hamidi / Risda Anchor Buyer Programme | [原文](https://www.malaymail.com/news/malaysia/2026/12/19/zahid-govt-targets-rm5-per-kg-rubber-price-by-end-2027-as-risda-buys-over-20000-tonnes/247793)
+3. **马来西亚银行将数字交易限额提高至近2400美元以应对网络威胁**
+   - 马来西亚银行将数字交易限额提高至近2400美元，以应对日益增加的网络威胁。
+   - 来源：VnExpress International（12-20 10:05） | 情绪：中性 | 主体：马来西亚银行 / 网络威胁 / 数字交易限额 | [原文](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbk1jQW5SejJmRWZYUFBUczE4cHRSWEFGTHRENEJ3UXBtTllQcF9LVzBNb0U5TUhDS0hzallCV2tJbFYyeXdvcjdVTUxHRXFzbTZBSkNpZ05ZT2RBZEFZblNXcWJycDE1bURjRkhyUTh1OGZXQ3B1UXJ0eE13cjhibU1fYVpYZGVNdFZHY1RFeEt4VXFvdXFYZ2FGSHZnR1FiSE9EVGZfTFN2T1FIQ1E4Z3NIRUs3ZDZJb1JQWExoWDh6bHNYMlUwVm52RUcwSF95aThuZA?oc=5)
 
-4. **马来西亚银行限制单笔数字支付最高10,000令吉**
-   - 马来西亚支付网络公司PayNet宣布，从即日起所有零售和企业客户单笔数字支付最高限额为10,000令吉，适用于DuitNow Transfer、DuitNow QR和共享ATM网络即时转账。
-   - 来源：FMT Business（12-19 13:53） | 情绪：中性 | 主体：Payments Network Malaysia Sdn Bhd / PayNet / DuitNow Transfer | [原文](https://www.freemalaysiatoday.com/category/nation/2026/12/19/banks-impose-temporary-rm10-000-limit-on-digital-payments)
+4. **马来西亚需多元化经济增长，避免过度依赖AI与半导体产业**
+   - 马来西亚政府需推动经济增长多元化，减少对AI和半导体产业的过度依赖。
+   - 来源：Borneo Bulletin（12-20 05:09） | 情绪：中性 | 主体：马来西亚 | [原文](https://news.google.com/rss/articles/CBMingFBVV95cUxOVnpFMHhFNkZZNV9kaThnbkY4Sk82cUxFRmItS1VVX2dqbUk3Y1V4SHg4eE5LVHpUUnNocnBkSnpyX2hzcU9yMlRjeWhZcXpkSlZKMk1lbG5ad0s4WDNVeUtqT2ZHZ0FXdkFkVjJZX1lnLWZocHR1VElLcE9nZ042Sjd5N0s0d0Noci1PMDNXMlFFMUs4dVRjdzViZV9CQQ?oc=5)
 
-5. **美国股市连续第三天上涨，但Micron因出口管制担忧下跌**
-   - Micron第一季度业绩超出预期，但警告美国出口管制、中国需求疲软和数据中心监管趋严带来的挑战，拖累半导体指数微幅上涨。
-   - 来源：FMT Business（12-19 05:53） | 情绪：中性 | 主体：Micron Technology / US export controls / Philips semiconductor index | [原文](https://www.freemalaysiatoday.com/category/business/2026/12/19/stocks-close-higher-for-third-day-but-micron-weighs-on-chip-rally)
+5. **马来西亚1万令吉交易限制或扰乱企业，尤其是中小企业**
+   - 马来西亚1万令吉交易限制可能扰乱企业，特别是中小企业。
+   - 来源：The Straits Times（12-20 08:36） | 情绪：偏空 | 主体：马来西亚 | [原文](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbGtuV1Q2Q3ZjZzVkY0tHeDNSMThfSDF2UzAtYW1vSUxXWlo1NTF2TnkwUzBpQ3ppb1IxM2VGckF4QXloMndiSEpITnJkbEIxWkhONVRZVGdXRXJFSjA2ZEhmRDhHYXZlNFMtRm9nYktHcWxXeXVwdVoxaEF1M1ZsSUp0ZWx0M0tiMklnWDA0UmdjZTQtckJYVDg5VktVencyTjd5ZlBZLUgyMktBQlVMbTBnNk5wNTBmbzJ1amdPNm5GcjB1eFB0Q2hVaGdvMENaSk5j?oc=5)
 
-6. **美国将Megaspeed印尼列入出口管制实体名单**
-   - 美国商务部将Megaspeed印尼列入出口管制实体名单，因其存在将先进计算商品转移至敏感用途和用户的高风险。
-   - 来源：FMT Business（12-19 05:21） | 情绪：偏空 | 主体：Megaspeed International Indonesia / US export control Entity List | [原文](https://www.freemalaysiatoday.com/category/highlight/2026/12/19/us-blacklists-megaspeed-indonesia)
+6. **马来西亚人银行存款安全**
+   - 马来西亚财政部长表示，民众的银行存款是安全的，10000林吉特转账限额已生效。
+   - 来源：Yahoo（12-20 13:02） | 情绪：偏多 | 主体：财政部长 / 银行存款 | [原文](https://news.google.com/rss/articles/CBMihwFBVV95cUxOdTV0V21maXBmTGhLS0VfUFNGUHFCZF9kWGlfRjh2QkJfOVMwZWFlTTZnT2lic2NINU0tVE5HWGVyUFVmanhNOWgybktmWlhjcHItXzJIdjFKaXRSRGY3RTY5LTJyNFo5cHpsZ0JMRk1XR29nNUhCRTNjVmxVaWNqczJQQUI5XzQ?oc=5)
 
-7. **沙巴石油和天然气服务合同本地化率提升**
-   - 沙巴石油和天然气服务合同本地化率从五年前的12%提升至目前的52%，沙巴公司自2021年至2026年共获得约106亿林吉特的合同。
-   - 来源：FMT Business（12-19 20:17） | 情绪：偏多 | 主体：Sabah / Petronas / MIDA | [原文](https://www.freemalaysiatoday.com/category/nation/2026/12/19/sabah-aims-for-70-local-share-of-oil-and-gas-services-contracts)
+7. **马来西亚通胀预计上升**
+   - 马来西亚通胀预计会上升。
+   - 来源：NST Online（12-20 11:37） | 情绪：中性 | [原文](https://news.google.com/rss/articles/CBMimAFBVV95cUxOLV9qR2gzaFhiZ0JZNDAwUmd2aVpxclRJQU5PZXRqUXNNaHNQa0pZN3k5dC1ja0RWeldHYXl6ZW9DQzd1UjdUejJRUlJ2dGV3aG4tN0EwdC1NZGFDdjl0eUp3aWNKanJUNE5OY2FaV1RRdld6WExzSEU4SDUtbUZUWlBoRnc2RDgzcV9Sek53M2YyNEhoUDEtQ9IBngFBVV95cUxOVUJocGJFZFlUV1VxWTEzR1lDYURTY0dRM3lfalJsREs2Si0xRG5qOUJYVWdUZ1hYVVljVTZkSnZDMUJlOVRYVnY3WWRhaURKQWhKczNCZ3R5dW1wSk9MbUZPSVZwNjZwMjBlelZLdU5oanJLaWVRR25yc1NfOWtmbkE3dk5UejhmNDRzaFpCRlZKTkM3Ul9BV1ZNNFR1UQ?oc=5)
 
-## 3. 文化：文旅、文艺、非遗与体育（2 条）
+## 3. 文化：文旅、文艺、非遗与体育（1 条）
 
-1. **马来西亚旅游局寻求拓展非传统旅游景点**
-   - 马来西亚旅游局计划拓展非传统旅游景点以吸引游客。
-   - 来源：The Star（12-19 07:35） | 情绪：偏多 | 主体：马来西亚旅游局 | [原文](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbUJiSE40VFNtbFQ3eW9IaTBpSEdJVjdTZnBmWG5jbncwN1piWXhRNVQ0d1lBWnozalk3d1h1OTJEaW5nWENnSDJyS1JqTkdVTTRkSW9BRGFmX3NSLUMzZ2NPalBNREhKNkUxNks1MVBnLTN5Ui1BaXdiVDEwQlMzNFpPX041c2RGRVIzRmNwNGVZbjVEel8zdDFoeFFzb3pKbEpiOFY2TFI?oc=5)
-
-2. **特斯拉Cybertruck在马来西亚展出**
-   - 特斯拉Cybertruck在马来西亚展出，从12月18日起在Mid Valley Southkey展出
-   - 来源：SoyaCincau（12-19 10:05） | 情绪：偏多 | 主体：特斯拉Cybertruck / Mid Valley Southkey | [原文](https://www.msn.com/en-my/cars/general/tesla-cybercab-returns-to-malaysia-now-on-display-at-mid-valley-southkey-in-jb/ar-AA2jVlib)
+1. **黑金遗产继续推动美里旅游业**
+   - 美里作为昔日产油城市，如今通过旅游业继续繁荣发展。
+   - 来源：马新社 Bernama（英文）（12-20 13:29） | 情绪：偏多 | 主体：美里 | [原文](http://www.bernama.com/en/news.php?id=2650140)
 
 ## 4. 社会：教育、医疗、民生与公共安全（3 条）
 
-1. **医院暴力事件致3人受伤**
-   - Selangor卫生部门报告称，因一起暴力事件激活了Code Grey响应机制，医院已派遣应急团队控制现场，并对事件进行内部调查，确保医护人员和患者的安全。
-   - 来源：FMT Nation（12-19 17:46） | 情绪：偏空 | 主体：Selangor卫生部门 / Code Grey / 医院 | [原文](https://www.freemalaysiatoday.com/category/nation/2026/12/19/3-healthcare-workers-patient-hurt-in-assault-at-hospital)
+1. **柔佛州务大臣呼吁五区防洪准备**
+   - 柔佛州务大臣敦促五个地区做好防洪准备，因连续降雨预警将持续到明天。
+   - 来源：Malay Mail 国内政经（12-20 12:52） | 情绪：中性 | 主体：柔佛州务大臣 / 五个地区 / 防洪准备 | [原文](https://www.malaymail.com/news/malaysia/2026/12/20/johor-mb-calls-for-flood-readiness-as-continuous-rain-warning-covers-five-districts-until-tomorrow/247886)
 
-2. **马来西亚总理宣布斋月援助计划扩大零售点**
-   - 马来西亚总理安瓦尔宣布斋月援助计划将扩大至更多零售点和农民市场，每人将获得100令吉的SARA援助。
-   - 来源：FMT Nation（12-19 16:25） | 情绪：偏多 | 主体：Anwar Ibrahim / SARA | [原文](https://www.freemalaysiatoday.com/category/nation/2026/12/19/malaysians-to-receive-rm100-sara-aid-during-ramadan)
+2. **马来西亚尼邦特巴尔地区首次遭遇洪水**
+   - 尼邦特巴尔地区首次遭遇洪水，将调查原因。
+   - 来源：Malay Mail 国内政经（12-20 12:39） | 情绪：中性 | [原文](https://www.malaymail.com/news/malaysia/2026/12/20/mp-urges-investigation-after-floods-hit-parts-of-nibong-tebal-for-the-first-time/247885)
 
-3. **马来西亚将从2027年起禁止16岁以下人士开设社交媒体账户**
-   - 通信部长呼吁家长在假期期间减少孩子使用社交媒体的时间，以防范日益复杂的诈骗手法。
-   - 来源：Malay Mail 国内政经（12-19 15:58） | 情绪：中性 | 主体：Fahmi Fadzil / 社交媒体 | [原文](https://www.malaymail.com/news/malaysia/2026/12/19/under-16-social-media-ban-kicks-in-next-year-fahmi-urges-parents-to-cut-kids-screen-time-during-holidays/247805)
+3. **马来西亚柔佛州长检查Larkin Sentral交通中心维修情况**
+   - 马来西亚柔佛州长检查Larkin Sentral交通中心维修情况，表示仍有改进空间。
+   - 来源：Malay Mail 国内政经（12-20 12:31） | 情绪：中性 | [原文](https://www.malaymail.com/news/malaysia/2026/12/20/after-filthy-toilets-and-broken-escalators-johor-mb-returns-to-larkin-sentral-to-check-on-repairs/247884)
 
-## 5. 生态：环保、污染治理与绿色发展（1 条）
+## 6. 对外外交：国际交往与双多边合作（1 条）
 
-1. **国家网络威胁等级提升**
-   - 从12月24日起，国家网络威胁等级将从中等提升至警戒状态，以保护关键服务免受潜在干扰。
-   - 来源：马新社 Bernama（英文）（12-19 00:01） | 情绪：中性 | 主体：国家网络威胁等级 | [原文](http://www.bernama.com/en/news.php?id=2649781)
-
-## 6. 对外外交：国际交往与双多边合作（4 条）
-
-1. **新加坡归还1MDB相关资金**
-   - 新加坡将归还1MDB相关资金给马来西亚
-   - 来源：Yeni Safak English（12-19 09:35） | 情绪：偏多 | 主体：新加坡 / 1MDB | [原文](https://news.google.com/rss/articles/CBMinwFBVV95cUxNa08yQTN5TTFVWnhNSGg1RkpvdGFMa1JXbzJqb3VzQzJ0NE5EY0x6ck1MLVRveE42VVc1S1RYejJGbUF3QmRORnJYdFpQMlZZQmU3Q29qVW9qeU9LQWtGNE16cWluMjRib3loQkU5Nk4tUHlzOTBuR2s4eGtoWnpIMGw1dk9HLTU3TGFtejdvRnVtOFhkam5mOVhXZnpXVzA?oc=5)
-
-2. **特朗普称台湾制造的芯片为‘中国制造’**
-   - 特朗普表示，美国出口管制的先进半导体实际上是在台湾制造的，即在中国制造。
-   - 来源：FMT Business（12-19 06:21） | 情绪：偏空 | 主体：特朗普 / 美国 / 台湾 | [原文](https://www.freemalaysiatoday.com/category/business/2026/12/19/trump-labels-taiwan-made-chips-as-made-in-china)
-
-3. **美国财政部解除6家公司和9艘油轮制裁**
-   - 美国财政部解除迪拜Babylon Navigation DMCC及其五个马绍尔群岛关联公司的制裁，但未说明原因。
-   - 来源：FMT Business（12-19 19:51） | 情绪：中性 | 主体：US Treasury / Babylon Navigation DMCC | [原文](https://www.freemalaysiatoday.com/category/business/2026/12/19/us-treasury-lifts-sanctions-on-6-companies-9-tankers)
-
-4. **美国是否公平对待马来西亚和亚洲？**
-   - 文章讨论了美国对马来西亚和亚洲的贸易政策是否公平。
-   - 来源：FMT Business（12-19 07:00） | 情绪：中性 | 主体：美国 / 马来西亚 / 亚洲 | [原文](https://news.google.com/rss/articles/CBMirwFBVV95cUxQU2NfdE1zQmgxN2w3M2lsaWx6aXhid2JrRmFMXzBUNWtFdVlOcHVzZElvUWNIOVVOb3NPbmlfdzFpb0J0LVpHS2M5NVc3SnlMNzZpQnhNenhPUi1zNGt3TXBwSmZDclU0QTltY2JmZkpiSkphYUV6WlU4X0hzNFhhUTMzdjFjT29yakJ6U0pUdWdTZHViZHlaTlVoOXQxN2FyaDA5bGMwQkd2X084NHd3?oc=5)
-
-## 7. 军事：国防建设与防务安全（1 条）
-
-1. **马来西亚国防增设MAF网络部队以应对日益复杂的网络威胁**
-   - 马来西亚国防部长表示，将通过增设MAF网络部队来应对日益复杂的网络威胁，并计划采购战略资产以确保军队保持作战能力。
-   - 来源：Malay Mail 国内政经（12-19 15:17） | 情绪：中性 | 主体：Mindef / MAF Cyber Force / Adly Zahari | [原文](https://www.malaymail.com/news/malaysia/2026/12/19/mindef-setting-up-maf-cyber-force-to-counter-growing-cyber-threats-says-deputy-minister/247800)
+1. **巴勒斯坦外长呼吁继续支持联合国巴勒斯坦难民署**
+   - 巴勒斯坦外长Varsen Aghabekian Shahin呼吁各国继续支持联合国巴勒斯坦难民署（UNRWA）。
+   - 来源：马新社 Bernama（英文）（12-20 13:29） | 情绪：中性 | 主体：巴勒斯坦 / 联合国巴勒斯坦难民署 | [原文](http://www.bernama.com/en/news.php?id=2650126)

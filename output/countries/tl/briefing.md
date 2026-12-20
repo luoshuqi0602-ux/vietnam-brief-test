@@ -1,18 +1,14 @@
-# 东帝汶国别动态每日简报 (2026-12-19)
-> 更新时间：2026-12-19 23:32 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 3 条（高冲击候选 0 条）
+# 东帝汶国别动态每日简报 (2026-12-20)
+> 更新时间：2026-12-20 13:49 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 2 条（高冲击候选 0 条）
 
 ## 1. 政治：党政会议、政策、法治与治理（1 条）
 
-1. **东帝汶总统就拖欠工资道歉并要求员工保持专业**
-   - 东帝汶总统顾问委员会主席Noémio Falcão就拖欠员工工资道歉，并要求员工继续维持专业、道德和责任感。
-   - 来源：Tatoli 葡文新闻（12-19 10:59） | 情绪：中性 | 主体：东帝汶总统顾问委员会 / Noémio Falcão | [原文](https://tatoli.tl/2026/12/19/prezidente-tatoli-husu-deskulpa-ba-atrazu-salariu-husu-funsionariu-mantein-profesionalizmu/)
+1. **政府两年来一直在游说东帝汶驱逐Arnolfo Teves Jr.**
+   - 政府两年来一直在游说东帝汶驱逐Arnolfo Teves Jr.，此人因谋杀Negros Oriental省长Roel Degamo和其他九人而逃往东南亚国家。
+   - 来源：Facebook（12-20 10:20） | 情绪：中性 | 主体：Arnolfo Teves Jr. / Negros Oriental省长Roel Degamo | [原文](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNLVhhMFR1RHNxQlBxR0tkb0Ftb1Y2WHk5WDg5R2tOWl8taTRJYkJ1aVZGVjZ6UGlPT2tNRjZKQXN3bzhWQnFyRnBvdmdWSFJxUW5WRG9ReFBsaFhGa28wa0hoVmFjblpNdDlBRk01YmRrcmdDNnh2UDJ5RnRmcGdvNEJjNzZmSWk2Y0FXNlZwVXJmYi0yWmM0WFNndF82NmlRVF9uUGJieVpIa2lwRlZHMmJGYzlTUTF6bnFpTFZ5OWtYZ3ZTS1VGaGRYSjdNS2FWeUNXSUJGMWFYV29yZFE?oc=5)
 
-## 4. 社会：教育、医疗、民生与公共安全（2 条）
+## 2. 经济：发展、产业、财税、金融与贸易（1 条）
 
-1. **2027年东帝汶将实施平行中学教育**
-   - 东帝汶教育部计划在2027年实施平行中学教育，特别是在奥库西-恩贝地区，以改革课程，特别是在奥库西地区，将重点放在8年级葡萄牙语课程的改革上。
-   - 来源：Tatoli 葡文新闻（12-19 20:24） | 情绪：中性 | 主体：东帝汶教育部 | [原文](https://tatoli.tl/2026/12/19/iha-2027-sei-harii-ensinu-sekundariu-paralela-iha-baoknana/)
-
-2. **马里亚诺·阿萨纳米萨布诺副首相兼社会事务协调部长就青年问题发表讲话**
-   - 马里亚诺·阿萨纳米萨布诺副首相兼社会事务协调部长在利基萨市政公园举行的对话社会活动中强调了青年在建设和平、国家和社区中的角色。
-   - 来源：Tatoli 葡文新闻（12-19 18:00） | 情绪：偏多 | 主体：马里亚诺·阿萨纳米萨布诺 / 利基萨市政公园 / 利基萨 | [原文](https://tatoli.tl/2026/12/19/assanami-husu-joven-atu-hametin-karakter-no-dixiplina-iha-konstrusaun-nasaun/)
+1. **东帝汶海域Chuditch气田运营商变更**
+   - 东帝汶海域Chuditch气田的PSC运营商将发生变化。
+   - 来源：Offshore Magazine（12-20 02:13） | 情绪：中性 | 主体：Chuditch气田 | [原文](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPa1VOSXl1QTNyLWNubXBpU3RYR0MzRG5tTzJyQmhXMm00cVBjeS1xQlRONmdHSHRpelh6Z0ZhNUVIYU9SVmtnOTk2dDRZdzFNTlhPZjhGdURQQnYtck56ZXVDeUJyNGF6QWsxYVlwcm5hcHBEbEY4WUlZc1FXc0k1RDFIMHMxQ2pFaVA3NVNGUDJwT3JSQjQzTXVXSVRlVnJWdGdFUXMyejZBQ0pkdEVYRXoyZnR0RHZnUlpvelFZRWEzQXExTUZxd2hlb2h4MVVTNkZtUTRhdE5VQQ?oc=5)
