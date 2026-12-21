@@ -1,110 +1,108 @@
-# 马来西亚国别动态每日简报 (2026-12-20)
-> 更新时间：2026-12-20 23:35 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 0 条）
+# 马来西亚国别动态每日简报 (2026-12-21)
+> 更新时间：2026-12-21 19:52 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 9 条）
 
-## 1. 政治：党政会议、政策、法治与治理（8 条）
+## 1. 政治：党政会议、政策、法治与治理（12 条）
 
-1. **MIPP希获4席助PN夺权**
-   - MIPP党主席P Punithan称，该党在印裔社区支持率高，希望获得4个议席助PN执政，目标在下次大选中赢得65%的印裔选票。
-   - 来源：FMT Nation（12-20 22:22） | 情绪：偏多 | 主体：MIPP / Punithan / PN | [原文](https://www.freemalaysiatoday.com/category/nation/2026/12/20/mipp-eyes-4-seats-to-help-pn-win-power)
+1. **副总理职位引发马来西亚政坛动荡，安瓦尔面临生死考验** [高冲击候选]
+   - 副总理职位的变动引发了马来西亚政坛的动荡，安瓦尔面临重大挑战。
+   - 来源：搜狐网（12-21 15:36） | 情绪：偏空 | 主体：安瓦尔·易卜拉欣 | [原文](https://news.google.com/rss/articles/CBMijAFBVV95cUxPZ3lDLUJZRlZmNm45dkFVNjRSb2Y3T2dhTkZTTWVKaC1pQkdmZkFmOXdacDExWldBWWVCT0ZFMERNZFlHbENyNFpUaEo5d1ZpRWlRLWRDa200ZTI5eHNMVHUycF9CUkFFOHNaOHlqXzhrN2tiTjJRWldHMk9wRF84RTF2M3llNEh3QURLcg?oc=5)
 
-2. **马来西亚海上执法机关发现疑似非法移民路线**
-   - 马来西亚海上执法机关发现疑似非法移民路线，逮捕了七名非法移民和一名当地协调员。
-   - 来源：Malay Mail 国内政经（12-20 19:55） | 情绪：中性 | 主体：海上执法机关 / 非法移民 / 泰国 | [原文](https://www.malaymail.com/news/malaysia/2026/12/20/new-backdoor-into-malaysia-kelantan-maritime-authorities-uncover-suspected-migrant-smuggling-route-via-thailand/247928)
+2. **马来西亚反对党撤回支持，部长计划辞职** [高冲击候选]
+   - 马来西亚反对党Barisan Nasional表示不再支持总理安瓦尔·易卜拉欣的联合政府，并计划有部长辞职。
+   - 来源：Independent Journal Review（12-21 02:03） | 情绪：偏空 | 主体：Barisan Nasional / 安瓦尔·易卜拉欣 | [原文](https://ijr.com/discover/malaysia-s-barisan-nasional-withdraws-support-ministers-plan-resignations-917fbf6d)
 
-3. **反对党否认计划推翻政府**
-   - Samsuri否认反对党计划推翻政府，并表示反对党仅是观察者。
-   - 来源：FMT Nation（12-20 19:54） | 情绪：中性 | 主体：Samsuri / Anwar Ibrahim / PN | [原文](https://www.freemalaysiatoday.com/category/nation/2026/12/20/pn-not-out-to-oust-federal-govt-before-elections-says-samsuri)
+3. **马来西亚政坛突变 副首相不再支持安瓦尔 国阵所有部长辞职** [高冲击候选]
+   - 马来西亚副首相宣布不再支持安瓦尔，国阵所有部长辞职
+   - 来源：香港01（12-21 17:05） | 情绪：偏空 | 主体：马来西亚 | [原文](https://news.google.com/rss/articles/CBMizANBVV95cUxNbEZFdHhycURDMmppUTN6UHB5TndHeUw5cjJLOFIxWHd4NEpMNGhzWlNnTnZyU2loSHJxQmlBM0dHWmFYWkhWTTduMFlYZ2FRY0g1MXJMMnRiYm4ycHFUTFJnYk1YYjhtMEFkWXVwR1hfci1DT1RWWTdrMUJGbHZHcU5qX2dObW5FRnVuclZXSmpDb25yT0dsUTBMdHBuODB5Vzl3Q1N0Z3hTRmpTWmplYzN6QkpPSXFmUE9KamQ3d1Fua09WUXVaNnFubDJnYlpWQ042SmJrSUhScnBiTWM4WGR5UnVhT3FTM2xSRUI0YlJCR1pwdHBibUZsZnF5dlVFXzg5Wkp0RWYyeXBjWjJWemxsZXMwQWlOejkxdlVJOXZ4Q1V5WXpTb1BMVUpzUWJBZEpsSUxCb2ZDeEtLbEcwOVQ1LXZ1UlliRVFEVzJuWXp4T1BFOFRQcDlGMzk5X3YxMk5DQW1McXF5MmZWOWJ3bVVVSnBsM0NvYzdoQW5BTndsaG9QQ0JWbVFaT0owZTJ6YS1oRUo4ejNCTDNUREc4aHdQWkF5UDlIbjRWc2ktM2l1SkZ2WDlEMDU5aGQ2SDc1eVY1WWJ5TDNhQ0lI?oc=5)
 
-4. **LTAT出售BPlant股权非审计建议**
-   - 马来西亚国家审计部门澄清，LTAT出售BPlant约75%股权并非基于审计建议，而是其战略规划的一部分。
-   - 来源：马新社 Bernama（英文）（12-20 17:59） | 情绪：中性 | 主体：LTAT / BPlant / National Audit Department | [原文](http://www.bernama.com/en/news.php?id=2650196)
+4. **马来西亚政局突变 国民阵线退出团结政府** [高冲击候选]
+   - 国民阵线宣布退出团结政府，政局突变。
+   - 来源：东盟头条（12-21 15:58） | 情绪：偏空 | 主体：国民阵线 / 安瓦尔政府 | [原文](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1KTXNPbllMUTZaaEtXQVVVUS0wOWs2Y0RYeHRWVHJKcXRZWVN6eEZXM3M1dldqaEpzQTB6eEkzWEM4SmFQMC1jR0EwZw?oc=5)
 
-5. **彭亨州务大臣回应‘PH王maker’言论**
-   - 彭亨州务大臣Wan Rosdy表示，如果希盟选择这样做，他没有问题，不能干涉任何政党的政治立场。
-   - 来源：FMT Nation（12-20 16:18） | 情绪：中性 | 主体：Wan Rosdy / PH / BN | [原文](https://www.freemalaysiatoday.com/category/nation/2026/12/20/pahang-mb-shrugs-off-ph-kingmaker-remarks)
+5. **马来西亚国民阵线撤回对安瓦尔政府支持 宣布所属部长集体辞职** [高冲击候选]
+   - 国民阵线撤回对安瓦尔政府支持，所属部长集体辞职。
+   - 来源：旅日侨网（12-21 15:45） | 情绪：偏空 | 主体：国民阵线 / 安瓦尔政府 | [原文](https://news.google.com/rss/articles/CBMiigFBVV95cUxPdEduQmhPUjBHUDctWHRrcTBOM0w0MTdpMnlVbVhQeU9ud0RsQ1hOOWh0UmVmVGYxSXgzZGQ2VzlhV0xjanpMOVZNaDllY3ZGZS1CTl80Q2JZY1ZfYnBQVWMta1Y3aDRSVWZpVWpCRy1abW1IRWZBeHVwdXJBbmYwaWV1Qm9KU1BJdEE?oc=5)
 
-6. **沙巴民联党主席：沙巴国阵可能面临至少3名对手**
-   - 沙巴民联党主席表示，国阵已为可能面临的至少3名主要对手做好准备，包括公正党候选人。
-   - 来源：FMT Nation（12-20 15:56） | 情绪：中性 | 主体：沙巴 / 民联党 / 国阵 | [原文](https://www.freemalaysiatoday.com/category/nation/2026/12/20/ph-expects-at-least-3-challengers-in-sepanggar-says-mustapha)
+6. **马来西亚国民阵线宣布：不再支持现任政府，所有来自国阵的部长和副部长决定辞职** [高冲击候选]
+   - 马来西亚国民阵线宣布不再支持现任政府，所有来自国阵的部长和副部长决定辞职。
+   - 来源：椰网（12-21 11:35） | 情绪：偏空 | 主体：Anwar Ibrahim / BN / 马来西亚国民阵线 | [原文](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1uTFZnWHl5eDRIQ05lNEhGNzBTS2NBaGpua0VDeTgybDhaWWU0NnZ2WGRzTndCS1J6dVptODY4eEhXMzIyLUN5NWVLRzRNdw?oc=5)
 
-7. **通讯部长提议为官方电话号码设置前缀**
-   - 通讯部长表示，政府正考虑为官方电话号码设置前缀，以增强公众对官方机构电话真实性的信心。
-   - 来源：FMT Nation（12-20 15:43） | 情绪：中性 | 主体：通讯部长 / 官方电话号码 / 政府 | [原文](https://www.freemalaysiatoday.com/category/nation/2026/12/20/govt-mulls-official-phone-prefix-to-identify-genuine-agency-calls-says-fahmi)
+7. **关键联盟伙伴撤回对马来西亚联合政府的支持** [高冲击候选]
+   - 马来西亚总理安瓦尔·易卜拉欣的联合政府支持基础受到打击，关键联盟伙伴宣布撤回支持
+   - 来源：Agence France-Presse（12-21 10:31） | 情绪：偏空 | 主体：安瓦尔·易卜拉欣 / 马来西亚联合政府 | [原文](https://www.msn.com/en-us/news/world/key-coalition-partner-withdraws-support-for-malaysia-unity-government/ar-AA2k1AuB)
 
-8. **彭亨州长警告反对党若胆敢行动将任其自行决定**
-   - 彭亨州长 Wan Rosdy Wan Ismail 警告反对党 PKR 秘书长 Fuziah Salleh 若胆敢行动将任其自行决定，表示不会强迫或指导她。
-   - 来源：Malay Mail 国内政经（12-20 15:27） | 情绪：中性 | 主体：彭亨州 / Wan Rosdy Wan Ismail / Fuziah Salleh | [原文](https://www.malaymail.com/news/malaysia/2026/12/20/pahang-mb-tells-pkrs-fuziah-to-go-ahead-if-she-dares-after-she-raises-prospect-of-pakatan-backing-perikatan/247911)
+8. **马来西亚执政联盟关键派系撤回对总理安瓦尔的支持** [高冲击候选]
+   - 马来西亚执政联盟中的关键派系宣布撤回对总理安瓦尔的支持，或将引发政府危机。
+   - 来源：Reuters（12-21 09:40） | 情绪：偏空 | 主体：Anwar Ibrahim / 马来西亚政府 / 执政联盟 | [原文](https://www.msn.com/en-us/news/other/key-bloc-in-malaysias-ruling-alliance-pulls-support-from-pm-anwar/ar-AA2k29HT)
 
-## 2. 经济：发展、产业、财税、金融与贸易（7 条）
+9. **新副首相及部长就职仪式将举行**
+   - 马来西亚总理宣布新副首相及部长就职仪式将于明日举行。
+   - 来源：马新社 Bernama（英文）（12-21 19:36） | 情绪：中性 | 主体：Anwar Ibrahim / Ahmad Zahid Hamidi / Mohamed Khaled Nordin | [原文](http://www.bernama.com/en/news.php?id=2650559)
 
-1. **央行保证银行体系稳健，存款和资金可获得**
-   - 马来西亚国家银行表示，银行体系保持稳健，存款和资金获取渠道畅通。
-   - 来源：BusinessToday Malaysia（12-20 23:07） | 情绪：偏多 | 主体：Bank Negara Malaysia | [原文](https://news.google.com/rss/articles/CBMi7gJBVV95cUxQWkVHMGxDLVV6RUN0ZzhnNGZnb0VUVW5fWVdoSW1JaXh4TWZEN0ZnT2VaYTV5V0hJRDE3RkVybWd3NFZMS0IyN0R0T21WaDExZmYxeUpud3o1eno3Uno2Z1pPcXdvYWNMZkpoZEV2aFVwMmM2WkNRZE4wdGl0MFZQa0VOaU8ycERDS0p2SXRrblY5Sjc5S3NwNlJFd0xOcEFHb01maU83WG5KN0lpelZMS3Y1SERuQmdVMFVGQm1RMmRUMDY2VWhOekNPSmdpUXMzckFKaW5xRWxVcGZNV1ZsdWtBdVp2dnJEejZYTi1NQk9Id18zRjZMbDJVOVdlT2dTVkRITXR2Yk1FcHJGX0l5TnZ1SWVqYzRaWFNydHQybmxLY1dMdHFoRzZ5MTNpQlY3ekZPWG93UHpqWkh3MFpkNWpqeFQxR2VMSGk4d2JDOVkySlBVTDhHWlU1UUVLdXgxVEs2WTh5amdDLTZtc0E?oc=5)
+10. **马来西亚总理称政府仍拥有稳固多数**
+   - 马来西亚总理安瓦尔表示，尽管巫统撤回支持，政府仍拥有稳固多数，将继续执政至议会任期结束。
+   - 来源：Reuters（12-21 17:55） | 情绪：偏多 | 主体：巫统 / 安瓦尔 / 政府 | [原文](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNLWlWLUhoWnhTcy1QejJ2WnVhWlUyX0htVENCQWh2aTRocEdLRHNjOGkyVi1fcFpIcXBiTDhySV9YVlpkOHBuYjFickl5eF9YN29Xb193M3lfYnJvWlhrcVBVOExuV2xzNk5tTlVSeTlkN2VyVWtDcVUzX2ZEZHlxRDVRZmxBbFk1T2R0Njd3V2htUllQeUJ2NkM3OW05RWdFVERBTGhEbTFrQlF6MHczaDRPTjMzeU9UM0JWaGRNUThJS0N0T0ExWg?oc=5)
 
-2. **航运公司威胁对印尼棕榈油混装行为采取法律行动**
-   - 航运公司要求政府加强对棕榈油混装行为的检查，否则将采取法律行动。
-   - 来源：Malay Mail 国内政经（12-20 19:58） | 情绪：偏空 | 主体：航运公司 / 棕榈油混装 / 政府 | [原文](https://www.malaymail.com/news/malaysia/2026/12/20/shipping-firm-threatens-court-action-over-ghost-cargo-blending-of-indonesian-palm-oil-at-port-klang/247929)
+11. **马来西亚是否将提前举行大选**
+   - 分析马来西亚政坛动态，讨论是否将提前举行大选
+   - 来源：Reuters（12-21 17:10） | 情绪：中性 | 主体：马来西亚 | [原文](https://news.google.com/rss/articles/CBMilgFBVV95cUxQNnpoV01JandBajZZdjRXMktvbHNNNHZXUGNDNUlnWXRrRi1FN1ZXdHB0djFLSEJJRVF2NExBZVYya2lYZlM5WlVnR3JoejluNi11N2NOaW1VMlliWmhkTWlfc0h3ajlPcWNLR0pCVEhNRU9aLU1mSEYyeWFvVWlZVG5GLUlBX0hISGw2NUJUXzJweWpNWWc?oc=5)
 
-3. **警方传唤 Sri Semantan 金投资骗局涉案人员**
-   - 警方传唤 Sri Semantan 金投资公司创始人及高层，已有30人被捕，警方表示将有更多行动。
-   - 来源：Malay Mail 国内政经（12-20 16:17） | 情绪：偏空 | 主体：Sri Semantan / Kedai Emas Sri Semantan Sdn Bhd / Bukit Aman | [原文](https://www.malaymail.com/news/malaysia/2026/12/20/bukit-aman-summons-sri-semantan-founder-top-brass-as-more-arrests-loom-in-gold-investment-scam-probe/247915)
+12. **安瓦尔接替扎希德**
+   - 马来西亚副总理扎希德表示，他和其他国阵议员已退出政府，称总理安瓦尔干预过多。
+   - 来源：Bloomberg（12-21 09:54） | 情绪：偏空 | 主体：安瓦尔·易卜拉欣 / Ahmad Zahid Hamidi / Barisan Nasional | [原文](https://www.bloomberg.com/news/articles/2026-12-21/malaysia-s-barisan-nasional-pulls-support-for-anwar-government)
 
-4. **马来西亚经济部长警告半导体行业不能松懈**
-   - 马来西亚经济部长阿克马·纳斯鲁拉赫曼·穆罕默德·纳西警告称，马来西亚在半导体行业不能松懈。
-   - 来源：BusinessToday（12-20 13:38） | 情绪：中性 | 主体：阿克马·纳斯鲁拉赫曼·穆罕默德·纳西 | [原文](https://www.businesstoday.com.my/2026/12/20/commentary-building-malaysias-next-semiconductor-advantage/)
+## 2. 经济：发展、产业、财税、金融与贸易（9 条）
 
-5. **马来西亚保险业面临医疗和汽车维修成本上升挑战**
-   - 2026年，马来西亚保险业在医疗和汽车维修成本上升、费用负担和风险变化中艰难运营，尽管人寿保险业务有所增长，但医疗索赔显著增加。
-   - 来源：Malay Mail 国内政经（12-20 10:28） | 情绪：中性 | 主体：马来西亚保险业 / 医疗索赔 / 汽车维修成本 | [原文](https://www.malaymail.com/news/malaysia/2026/12/20/the-rising-cost-of-staying-covered-how-medical-bills-and-car-repairs-tested-malaysias-insurers-in-2026/247866)
+1. **全球半导体需求继续推动马来西亚出口** [高冲击候选]
+   - 马来西亚出口在2026年11月同比增长75.4%，超市场预期，主要由于半导体等电子产品需求强劲。
+   - 来源：BusinessToday（12-21 00:00） | 情绪：偏多 | 主体：马来西亚 / 半导体 / 出口 | [原文](https://www.businesstoday.com.my/2026/12/21/global-semiconductor-demand-to-continue-driving-malaysias-exports/)
 
-6. **马来西亚银行将数字交易限额提高至近2400美元以应对网络威胁**
-   - 马来西亚银行将数字交易限额提高至近2400美元，以应对日益增加的网络威胁。
-   - 来源：VnExpress International（12-20 10:05） | 情绪：中性 | 主体：马来西亚银行 / 网络威胁 / 数字交易限额 | [原文](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbk1jQW5SejJmRWZYUFBUczE4cHRSWEFGTHRENEJ3UXBtTllQcF9LVzBNb0U5TUhDS0hzallCV2tJbFYyeXdvcjdVTUxHRXFzbTZBSkNpZ05ZT2RBZEFZblNXcWJycDE1bURjRkhyUTh1OGZXQ3B1UXJ0eE13cjhibU1fYVpYZGVNdFZHY1RFeEt4VXFvdXFYZ2FGSHZnR1FiSE9EVGZfTFN2T1FIQ1E4Z3NIRUs3ZDZJb1JQWExoWDh6bHNYMlUwVm52RUcwSF95aThuZA?oc=5)
+2. **马来西亚政府警告数据中心避免与黑名单企业合作**
+   - 马来西亚政府警告数据中心避免与美国黑名单企业合作，并要求检查客户和合作伙伴。
+   - 来源：FMT Business（12-21 17:31） | 情绪：中性 | 主体：马来西亚政府 / 数据中心 / 黑名单企业 | [原文](https://www.freemalaysiatoday.com/category/nation/2026/12/21/ministry-tells-data-centres-to-avoid-new-deals-with-us-blacklisted-firms)
 
-7. **马来西亚缓解网络攻击担忧，称银行存款未被盗**
-   - 马来西亚表示已缓解网络攻击担忧，称银行存款未被盗。
-   - 来源：SCMP（12-20 13:57） | 情绪：偏多 | [原文](https://news.google.com/rss/articles/CBMivwFBVV95cUxOZXgwUF9jeTNlbjlpQ3RqMGowZHVvMWRWZ1JLWnU3LTRqb2Y2VkJNUXczU3RlSlNiY1AwNG91aTd6WmlZVHJVYnpIRUVmZk9ZTnNpeFQwaWRMYTVOVGFSNFRvRGVmV24wS0ZBbjJZNmphUEtEYnZFeGh2NnVwUlZ1Qy05ZlR2YmpkUGJOOWVGb19qRk9DNjk4OTJFUldTWGZWVU1EeEljX2NfRGxFOW1BblE2OHV5ZXJXallWYXpzVdIBvwFBVV95cUxOTzk2UHVKZFJacnU5Ykl0YnBLemFweGFGaFl2NDRmU2JKMmNJaC1lZ1NSWGUtWUNQbzBJdG96dmVSOV94Ry1xdTMtcGduU1BENi13YW13Y0Rlc3hUTWhKcFZOQUZfVHFkekFVNXRFMDhzeXpZNy1QREVCOW45Y1FFdDNPUU1ZRDhfU3Roa1N3UFVxNEV3bG81R0pRRnRjdy1YTGpIYkprSTFOaGl2aW5oU0xFdFBZRmR5cFh0cUt4QQ?oc=5)
+3. **林吉特兑美元跌至一年来最低水平**
+   - 马来西亚国家银行宣布后，林吉特兑美元跌至2025年11月以来最低点，FBM KLCI指数下跌。
+   - 来源：FMT Business（12-21 17:02） | 情绪：偏空 | 主体：BNM / Anwar Ibrahim / FBM KLCI | [原文](https://www.freemalaysiatoday.com/category/highlight/2026/12/21/ringgit-falls-to-lowest-level-in-over-a-year-after-bn-pullout)
 
-## 3. 文化：文旅、文艺、非遗与体育（2 条）
+4. **马来西亚央行重申金融系统韧性**
+   - 马来西亚国家银行向公众保证，尽管网络安全威胁加剧，金融系统依然具有韧性。
+   - 来源：The Star（12-21 08:12） | 情绪：偏多 | 主体：BNM / financial system / cyber threats | [原文](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVEsycl9uVXc0b2V0ZHMzTFRWVzFOMHZkR1NCSHJiTEQ5NGJnNzJOcVdKejJ5M0hrWTFsQ053b2dQbG9OdTd2ZFRzb2FmSkttTEZTNVpJVTBUUFZVcE5Tb3p1SXhadU03T1BqSHdxcGpIWDgtamN2X0pWTWpkWmNoeEU4eEpmSlNPTHFTeHFJcmgyMzAyWVZNYldhRlctdmF6WFUxNXJqaTliQlVlSEJEOEZucVRZN2FyUG5DbkNRQlhuZlhwaXRuV2cwRUY0Ri1rSU9ZUl9aMWlnSWs?oc=5)
 
-1. **砂拉越体育场82%准备就绪迎2027东运会**
-   - 砂拉越体育场建设进度达82%，预计2027年东南亚运动会前完工。
-   - 来源：Sarawak Tribune（12-20 16:32） | 情绪：偏多 | 主体：砂拉越体育场 / 2027东运会 | [原文](https://news.google.com/rss/articles/CBMijAFBVV95cUxNOTJZWGVLTzFDWTBTSWlUTk9UX3AxQXk0VllxeHVuZHk3VWdqd1EzR0Z5aDh1MkdfZ2V3eklaMU5jMldwYzYxa19DTkpqUkZ0bi1CdElNdmdWQlRRWThJcFBTaWpKWEl2M3VvS2o5bDVkclQwN01nZlVBc1FqRkczY0RQbnlrRzJNMUlnZQ?oc=5)
+5. **马来西亚2400美元转账限额：防欺诈还是‘经济问题’？**
+   - 马来西亚限制2400美元转账引发民众和企业担忧，分析师警告这将对在线银行业务产生广泛影响。
+   - 来源：SCMP（12-21 03:17） | 情绪：中性 | 主体：马来西亚国家银行 / CIMB / Takaful Malaysia | [原文](https://www.scmp.com/week-asia/economics/article/3378856/malaysias-us2400-bank-transfer-cap-fraud-deterrent-or-economic-problem)
 
-2. **黑金遗产继续推动美里旅游业**
-   - 美里作为昔日产油城市，如今通过旅游业继续繁荣发展。
-   - 来源：马新社 Bernama（英文）（12-20 13:29） | 情绪：偏多 | 主体：美里 | [原文](http://www.bernama.com/en/news.php?id=2650140)
+6. **马来西亚Takaful Malaysia增长前景良好**
+   - Takaful Malaysia的扩张计划将依赖于分销网络的扩展，以吸引更广泛的客户并加速新业务增长。
+   - 来源：The Star（12-21 00:00） | 情绪：偏多 | 主体：Takaful Malaysia / CIMB | [原文](https://www.thestar.com.my/business/business-news/2026/12/21/takaful-malaysia-growth-intact)
 
-## 4. 社会：教育、医疗、民生与公共安全（3 条）
+7. **马来西亚棕榈油过剩挤压种植者**
+   - 马来西亚棕榈油过剩导致种植者压力增大，棕榈油厂减少采购。
+   - 来源：Bloomberg（12-21 14:00） | 情绪：偏空 | 主体：棕榈油 / 种植者 / 棕榈油厂 | [原文](https://news.google.com/rss/articles/CBMisgFBVV95cUxQSFdDMm1id18xTmVDdThQMy14S1FONExTVlVZXzNRQTdQUDliVU1zeW9GOWk5V0haVDZzWWgxSXVPWU00YVVkWHpUODA3eEZ4ek9hUTl1OGRKY1N0UHQ2MENJZTFNbkFiQXZfRHhrcnlNd2lsaEhOV2h1eWdWYzVUemtyXzQ2Z1h4UGdBc2JqU0JCSWJCRVp4dTJJbXZvdURnMmxuendsQWFHeWVFVlNYUUd3?oc=5)
 
-1. **霹雳州民联党支持沙拉尼，称资金应用于教育而非提前选举**
-   - 霹雳州民联党主席表示，州选举提前举行将浪费资源，资金应用于教育等更有益的领域。
-   - 来源：Malay Mail 国内政经（12-20 15:36） | 情绪：偏空 | 主体：霹雳州 / 民联党 / 沙拉尼 | [原文](https://www.malaymail.com/news/malaysia/2026/12/20/perak-pkr-backs-saarani-says-millions-better-spent-on-education-than-early-polls/247912)
+8. **美元回落但受支持，交易员等待通胀数据和央行会议纪要**
+   - 美元回落但受支持，交易员正准备迎接圣诞节假期，同时等待本周晚些时候的通胀数据和央行会议纪要。
+   - 来源：FMT Business（12-21 09:31） | 情绪：中性 | 主体：美元 / 通胀数据 / 央行会议纪要 | [原文](https://www.freemalaysiatoday.com/category/business/2026/12/21/dollar-off-highs-but-supported-as-traders-prepare-for-holiday-break)
 
-2. **马六甲继续60项施援计划，拨款超320万令吉**
-   - 马六甲州政府将延续60项施援计划，拨款超320万令吉，涵盖教育、福利、医疗和住房援助，旨在帮助贫困社区。
-   - 来源：Malay Mail 国内政经（12-20 14:33） | 情绪：偏多 | 主体：马六甲州政府 / 60项施援计划 / 320万令吉 | [原文](https://www.malaymail.com/news/malaysia/2026/12/20/cm-melaka-to-continue-60-zakat-aid-schemes-in-2027-earmarks-over-rm32m-for-schoolchildren/247900)
+9. **马来西亚股市收低，市场情绪谨慎**
+   - 马来西亚股市因缺乏买盘兴趣和银行股的抛售压力收低，同时国内政治发展也影响了市场情绪。
+   - 来源：The Star（12-21 04:58） | 情绪：偏空 | 主体：Bursa Malaysia / 马来西亚政府 | [原文](https://www.thestar.com.my/business/business-news/2026/12/21/bursa-malaysia-ends-lower-amid-cautious-sentiment)
 
-3. **柔佛州务大臣呼吁五区防洪准备**
-   - 柔佛州务大臣敦促五个地区做好防洪准备，因连续降雨预警将持续到明天。
-   - 来源：Malay Mail 国内政经（12-20 12:52） | 情绪：中性 | 主体：柔佛州务大臣 / 五个地区 / 防洪准备 | [原文](https://www.malaymail.com/news/malaysia/2026/12/20/johor-mb-calls-for-flood-readiness-as-continuous-rain-warning-covers-five-districts-until-tomorrow/247886)
+## 4. 社会：教育、医疗、民生与公共安全（1 条）
 
-## 6. 对外外交：国际交往与双多边合作（3 条）
+1. **吉隆坡为2027年入学六岁儿童做准备**
+   - 吉隆坡教育部门为2027年入学六岁儿童做准备，确保有足够的教室和教师。
+   - 来源：Malay Mail 国内政经（12-21 18:08） | 情绪：中性 | 主体：Kuala Lumpur / 教育部门 | [原文](https://www.malaymail.com/news/malaysia/2026/12/21/kuala-lumpur-schools-prepare-for-six-year-olds-entering-year-one-in-2027/248027)
 
-1. **马来西亚大使：国王访问注入双边关系新动力**
-   - 马来西亚大使表示，国王访问将为双边关系注入新的动力。
-   - 来源：وكالة الانباء الاردنية（12-20 08:20） | 情绪：偏多 | 主体：马来西亚大使 / 国王 / 双边关系 | [原文](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUW1Ba2NqS2MzSUVyYjlVbUZ3akV1VHlkZHhoUEEwcE5MQ3BCQ050WGhBU0FXaWdnV0x3NnFlVkhxWkxYTndlNnczaWlyNFN4YVlHdjUzcFYwZUNNZ2tza1J5Y2JBM0pUWVJ3X0ZmcXRSOF9xZlhXMGozdE9Bck9RYkQ3NFdHdUZYQjFKeWllNUphbDdWR2ZJSTFtVzAybmt5T0NCZ2tvdHJLdlp0UURQM2hjXzlHMVBHS3lZb1BBMmE?oc=5)
+## 5. 生态：环保、污染治理与绿色发展（1 条）
 
-2. **马来西亚为何必须领导东盟对抗烟霾**
-   - 文章讨论了马来西亚在对抗烟霾方面的重要性及应采取的措施。
-   - 来源：NST Online（12-20 16:33） | 情绪：中性 | 主体：马来西亚 | [原文](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb0J2bWVtV2NwQmJOSTJQVzBjRmFLeGFUOGJKUlQ3U09oTEJVa1BSQmhidEVXelV0d1ViM0RaQTRfN2tqSGJHbGVYdVBkVVNZdmlfUnJJWExMRE9EX0JTLWNCRGc1MDh2dDRNa0s5emRrQjFNZE1JWHptSW9DaW5FMi0tMXhsZ0VtSERiUm04YkRGY3FvLUZEWldEN2V2X3ZPREhvbkpJYlRFY1Eza3B6RUsyTWJwRHhJ0gG-AUFVX3lxTE0yaHFSTFFwS2NOVXNWYmVNVTN2SGlLSUVSVkVKdWFtS21GQktjbDlPZllGNUNEMmd0Slk0eEpEQnhxNkY2YWNNQjdsdXVpOWFkNng0NkFtSTZITjBJcGJpTzRraXZPLS1uX05zd0pua0pUUmVvLXd5c1pzU1pfSFJ1ckVicEVpaWszcmlEbGZCMGl4aVpDZDVEdlBLU0JMZVZBQlpzTXF3c2hUbTc4OFE5Ujd1LTU3VUg2VU5zVlE?oc=5)
+1. **马来西亚要求数据中心运营商避免与美国黑名单实体往来**
+   - 马来西亚要求数据中心运营商避免与美国黑名单上的实体往来，以应对网络安全威胁。
+   - 来源：TradingView（12-21 16:59） | 情绪：中性 | 主体：Nacsa / 美国黑名单实体 | [原文](https://news.google.com/rss/articles/CBMieEFVX3lxTE9pSUliT1NoMWlaQ0ZCUEE2UzUzMnQ0UE1ZTzdEOGRtT1hNNUJUVkVkeTM4WmF5cGw0M2ljajljMUh3ZHZvcWNqbXQyVFliWEptMkRWRndXclN1OHhiRi0wUWpPTUJtX3VaM2FSMVhITzJObFdLZXFWRQ?oc=5)
 
-3. **巴勒斯坦外长呼吁继续支持联合国巴勒斯坦难民署**
-   - 巴勒斯坦外长Varsen Aghabekian Shahin呼吁各国继续支持联合国巴勒斯坦难民署（UNRWA）。
-   - 来源：马新社 Bernama（英文）（12-20 13:29） | 情绪：中性 | 主体：巴勒斯坦 / 联合国巴勒斯坦难民署 | [原文](http://www.bernama.com/en/news.php?id=2650126)
+## 6. 对外外交：国际交往与双多边合作（1 条）
 
-## 7. 军事：国防建设与防务安全（1 条）
-
-1. **马来西亚武装部队24小时监控网络威胁**
-   - 马来西亚武装部队24小时监控网络威胁，强调与政府网络安全机构合作共享威胁情报。
-   - 来源：FMT Nation（12-20 20:12） | 情绪：偏多 | 主体：武装部队 / 网络威胁 / 国防部 | [原文](https://www.freemalaysiatoday.com/category/nation/2026/12/20/armed-forces-monitors-cyber-threats-24-7-says-military-chief)
+1. **马来西亚总理安瓦尔强调国际外交**
+   - 马来西亚总理安瓦尔在一年的峰会外交中强调了马来西亚的国际影响力和优先事项。
+   - 来源：Newswav（12-21 15:34） | 情绪：偏多 | 主体：Anwar Ibrahim | [原文](https://news.google.com/rss/articles/CBMitgFBVV95cUxPQ0gtTEJiQ1lyZUJ6V1BVam5WYl9oZ0FEMjkwcVVVelJqV0VrY3pOMXVyRVdVbTZGVjBGSHFoYXBoSWo0Q2d3TjdCRmh6UndhcFNZaGFfM3FMSkwwYWFTN0pNTzFkV256ajBkY20zeFRQN2JCUE45OXYyNmlaR3pGRzFja28taXFaTWlKZk5HTS1BMGNrVnVLZ3FwLVZjVXZHUXlwNl9WLXRzaWZ1Rk53bTNMc25Bdw?oc=5)

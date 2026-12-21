@@ -1,24 +1,15 @@
 {
   "country": "th",
   "country_zh": "泰国",
-  "level": "degraded",
-  "level_label": "⚠️ 部分异常",
-  "message": "2 个信源抓取失败（泰国央行与监管线索、泰国政局与治理观察）",
-  "checked_at": "2026-12-21T14:12:48+08:00",
+  "level": "ok",
+  "level_label": "✅ 运行正常",
+  "message": "全部信源与功能正常",
+  "checked_at": "2026-12-21T19:44:17+08:00",
   "sources_total": 18,
-  "sources_failed": [
-    {
-      "name": "泰国央行与监管线索",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
-    },
-    {
-      "name": "泰国政局与治理观察",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
-    }
-  ],
+  "sources_failed": [],
   "sources_empty": [],
   "curated_count": 24,
   "ai_enabled": true,
-  "ai_processed_this_run": 62,
+  "ai_processed_this_run": 56,
   "fx_ok": true
 }

@@ -1,25 +1,37 @@
 # 新加坡国别动态每日简报 (2026-12-21)
-> 更新时间：2026-12-21 14:27 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 1 条）
+> 更新时间：2026-12-21 19:52 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 2 条）
 
-## 1. 政治：党政会议、政策、法治与治理（2 条）
+## 1. 政治：党政会议、政策、法治与治理（5 条）
 
-1. **尚穆根：必要时立法维护新加坡信誉**
+1. **新加坡警方与柬方合作破获1690万新元诈骗案**
+   - 新加坡警方与柬埔寨当局合作，成功阻止了一起涉及1690万新元的商业电子邮件欺诈案。
+   - 来源：海峡时报新加坡（12-21 15:00） | 情绪：偏多 | 主体：新加坡警方 / 柬方 / 商业电子邮件欺诈 | [原文](https://www.straitstimes.com/singapore/courts-crime/scam-involving-us13m-from-singapore-company-among-highest-value-cases-in-region-interpol)
+
+2. **尚穆根：必要时立法维护新加坡信誉**
    - 尚穆根表示，若必要将立法维护新加坡信誉，涉及中美英伟达风波。
    - 来源：早晨报（12-21 11:10） | 情绪：中性 | 主体：尚穆根 / 新加坡 | [原文](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBQMmt3ZGptRE92Q3FJSi1qbXBKenlKMnFaWnAxb1BTZC1ZN1JaSHJ1eHVHSnBXNmlFMnVSd2NlNGwzN2liQld3ZENVN2oxcEVwUHU3S016N3gwVGQzakVhYWQ3ajNpaXNG?oc=5)
 
-2. **马来西亚安瓦尔领导联盟退出后议会席位减少**
+3. **马来西亚安瓦尔领导联盟退出后议会席位减少**
    - 马来西亚总理安瓦尔领导的联盟在退出联合政府后，议会席位减少，但仍保持微弱多数。
    - 来源：CNA 新加坡本地（12-21 09:16） | 情绪：中性 | 主体：马来西亚 / 安瓦尔 / 联合政府 | [原文](https://www.channelnewsasia.com/singapore/cna-now-dec-21-live-blog-anwar-malaysia-6725346)
 
-## 2. 经济：发展、产业、财税、金融与贸易（17 条）
+4. **新加坡或将修改法律以保护美国芯片**
+   - 新加坡高级部长K. Shanmugam表示，新加坡将考虑修改法律以防止芯片被滥用或转口，针对Megaspeed International的调查正在加剧新加坡作为半导体中心的信任危机。
+   - 来源：Crypto Briefing（12-21 08:49） | 情绪：中性 | 主体：K. Shanmugam / Megaspeed International | [原文](https://cryptobriefing.com/singapore-change-laws-protect-us-chips/)
 
-1. **美国收紧先进芯片出口管制，新加坡七大重点应对** [高冲击候选]
+5. **新加坡调查涉嫌非法半导体运输的本地企业**
+   - 新加坡财政部宣布将调查Megaspeed及三家其他本地公司涉嫌非法运输先进半导体的行为，调查始于2025年2月。
+   - 来源：The Business Times（12-21 07:33） | 情绪：偏空 | 主体：Megaspeed / 新加坡财政部 | [原文](https://www.msn.com/en-sg/money/technology/who-are-the-singapore-based-firms-being-probed-with-megaspeed-over-illicit-semiconductor-shipments/ar-AA2k1YxN)
+
+## 2. 经济：发展、产业、财税、金融与贸易（12 条）
+
+1. **美国新增13家新加坡公司至出口黑名单** [高冲击候选]
+   - 美国联邦公报通知显示，13家新加坡公司因可能将先进计算技术转移至中国，威胁美国国家安全或外交利益，被新增至美国商务部实体名单。
+   - 来源：CNA 新加坡本地（12-21 15:58） | 情绪：偏空 | 主体：美国商务部 / 实体名单 / Megaspeed | [原文](https://www.channelnewsasia.com/singapore/us-chips-restrictions-singapore-companies-6728841)
+
+2. **美国收紧先进芯片出口管制，新加坡七大重点应对** [高冲击候选]
    - 新加坡将重点关注先进芯片获取、供应链安全及AI能力建设。
    - 来源：联合早报（12-21 09:00） | 情绪：中性 | 主体：美国 / 新加坡 / 先进芯片 | [原文](https://news.google.com/rss/articles/CBMidEFVX3lxTFBUb2QwT08zc3VrM0Z1LTA1N1E3SnRCYVdKaGVqaHVtQ0E0aG96dEpRSWszN28wbXRIbVRjTUxaeGFzTmstWEt5UFF4LUx4NWpjZXhpMnVMSlpxNDRnanlvMVFBWVlkVmZZd1RhTmwyN0xRRkps?oc=5)
-
-2. **新加坡LionsBot获8440万美元投资**
-   - 新加坡LionsBot公司获得8440万美元投资，用于其AI清洁机器人项目。
-   - 来源：Asia Tech Review（12-21 11:30） | 情绪：偏多 | 主体：LionsBot / AI清洁机器人 | [原文](https://news.google.com/rss/articles/CBMidkFVX3lxTFBoRjFIS192VHEzemh4VXlpYkUwNkNQQ3JXMjFib2M2ZTJsdkUxc1h2c1NWeDVVVlRTUzRwY0NMQWhKMllwWGxjSERVazdsUUJPTktwaVFqdFZScEEyNkRqVkhrdlJTSTNyeTNDSDgyZ1RVNThQNlE?oc=5)
 
 3. **全球投资者寻求新加坡REIT避风港**
    - 全球投资者因市场波动，寻求新加坡REIT作为避风港。
@@ -45,43 +57,23 @@
    - 新加坡数字发展与信息部长Josephine Teo表示，企业不应利用与新加坡的关联来违反其他国家的法律。
    - 来源：商业时报 BT Singapore（12-21 09:00） | 情绪：中性 | 主体：新加坡 / 企业 / 法律 | [原文](https://www.businesstimes.com.sg/singapore/singapore-does-not-want-or-need-businesses-misusing-its-trusted-reputation-josephine-teo)
 
-9. **新加坡致力于获取先进芯片并建设AI能力**
-   - 新加坡将努力获取先进芯片，并致力于提升人工智能能力。
-   - 来源：联合早报（12-21 09:00） | 情绪：中性 | 主体：新加坡 / 先进芯片 / 人工智能 | [原文](https://news.google.com/rss/articles/CBMicEFVX3lxTE9fQzJTX2ZnT0lzaWNJYmU0c180VGNJN1lzS29rLUQ0VEd0d2V0YVlPd3R4elRzMUZ2NmhlcWNZQUZZSXdXdkw5TUo1cVhsc00wcGUwOVRCX2tMMDViVlhTRy1qeXUwbUg3alRaRDVyMVA?oc=5)
+9. **新加坡股市上涨，银行股领涨**
+   - 新加坡股市上涨，本地银行股领涨，海峡时报指数上涨1.5%。
+   - 来源：The Business Times（12-21 01:06） | 情绪：偏多 | 主体：新加坡股市 / 海峡时报指数 / 本地银行 | [原文](https://www.businesstimes.com.sg/companies-markets/singapore-stocks-rise-banks-gain-sti-1-5)
 
-10. **新加坡VEP提价引发马来西亚回应**
-   - 新加坡提高VEP税率，马来西亚可能跟进，影响区域经济合作。
-   - 来源：NST Online（12-21 08:00） | 情绪：中性 | 主体：MAS / VEP / 新加坡 | [原文](https://news.google.com/rss/articles/CBMipwFBVV95cUxPYWhWSElDd04wZlBFWkxaR2dvMEhzM21abkUxeGdHaW56UDRoSUtfb1I5ZWU2WHJhcjVzRGhLR1ZXMnA3aUFBTHpsdF82Q18wMTNIZmJmTGt1OS1aUjVSa1JVckluNTZRTWtMbzJFcXhZYjQwcUw5N0NPMV83eTJIeTJpWUltTG5va3dTWW5SWjl2Z3lDR1Yzdk9HbzdEWU5meVVLNmM5QdIBrAFBVV95cUxObmJ2TGRTa3U3UlRMelA5eUlnWl9sb3I0Q1BoU2ZWQ3N4dWF5WndscDk3QzEwbFhQTDJJOVo0V3BvV29KdzhRZFpqN2toZGFvSnRBSmI5X1dseXVtYzdlU2NHcHZCN2Mzem81OE1ONC1xXzMxcmJVTWc4NFB2SVVpU1cwSG5vbzhheXZyWnk3cHVHaEFKZDM3VFpMZ3NJckFITmZIcUdfTzFscW9B?oc=5)
-
-11. **东盟能否实现内部贸易？**
+10. **东盟能否实现内部贸易？**
    - 新加坡接任东盟轮值主席国之际，美国关税、伊朗战争引发的能源冲击及AI芯片管制威胁东盟内部团结，需加强供应链和能源协议的执行。
    - 来源：SCMP（12-21 00:00） | 情绪：中性 | 主体：东盟 / 新加坡 / 美国 | [原文](https://www.msn.com/en-xl/news/other/time-to-act-can-singapore-get-asean-trading-with-itself/ar-AA2k1q0V)
 
-12. **亚洲科技扩张走向全球：对房地产意味着什么**
-   - 亚洲科技扩张正在走向全球，这将对新加坡的房地产市场产生影响，但具体影响尚需进一步分析。
-   - 来源：The Edge Singapore（12-21 11:56） | 情绪：中性 | 主体：亚洲科技扩张 / 房地产 | [原文](https://news.google.com/rss/articles/CBMitgFBVV95cUxQb3A2enhQZ2pEanlvREJXcU5QUWJhN3p2UDBmNTV3VTVYYmdtdGRiYzBGNlRhUHdnTFExdmtKQ2xTQ0Z4YXNvZnNSWnRyMVE0QkI5bXVFMFo5aWhpT3VPTHI1QjVpMmlhMmNXRGR2VjZ5Sy1UYUtrcnFRSnhFZnhzMHVfV1RCaWQ3dDhFd21hbFM1SmdkbzFCMThJX2dITExrbWkzU182OWpNNEYzS3JaUnhPbHJSdw?oc=5)
+11. **KTC集团计划一月上市，瞄准新加坡基础设施市场**
+   - 新加坡土木工程公司KTC集团计划一月在新加坡交易所主板上市，旨在增强其海洋填海能力并承接更多复杂基础设施项目。
+   - 来源：The Business Times（12-21 00:00） | 情绪：中性 | 主体：KTC Group / Singapore Exchange / infrastructure work | [原文](https://www.businesstimes.com.sg/companies-markets/civil-engineer-ktc-group-plans-january-ipo-eyes-singapores-growing-pipeline-infrastructure-work)
 
-13. **新加坡拍卖洗钱者没收的爱马仕手袋、珠宝和超跑**
+12. **新加坡拍卖洗钱者没收的爱马仕手袋、珠宝和超跑**
    - 新加坡拍卖了从洗钱者手中没收的爱马仕手袋、珠宝和超跑，旨在打击洗钱活动。
    - 来源：FT（12-21 11:31） | 情绪：中性 | 主体：爱马仕手袋 / 珠宝 / 超跑 | [原文](https://news.google.com/rss/articles/CBMihAFBVV95cUxOcnpETGE2V1BKMWh4dV9pY2c5bWs4TW1tcmVvRFlseEVvVWFvNHNoaFIyQTQ3YzVDTzE4RUp1WU1ZWjNieElBaWZlUjlXaWFVSUpvb29kbmQ3T0F4RDRVNF9JbFA3TmdNMWpqajd5eGY5UHRoeTRsQ0F0TU1pRHc4dTNyTkY?oc=5)
 
-14. **新加坡计划进行超高速检查并考虑进一步法律行动**
-   - 新加坡正在计划进行超高速检查，并考虑采取进一步的法律行动。
-   - 来源：Unite.AI（12-21 10:30） | 情绪：中性 | [原文](https://news.google.com/rss/articles/CBMilAFBVV95cUxPVzZEQTZOaHJudDROYld1Q2t6TFRqaGE0Mmg0OWE4Q0MxaVlrS1BTVVRjcnd5ZHVUTE12NDdhaGYyV0gyeGZhdnRwbFNkblJiMEVIbTRuOXVwX21pZG5VNk9zcWRwYlpNSkFtdGYzQmdDZzBpX2JNSTZtNERaaGU2NDdGVXgwVnMzendzem93eEtoZGNU?oc=5)
-
-15. **凯德集团出售钻井平台首期获4.7亿新元**
-   - 凯德集团出售钻井平台首期获得4.7亿新元。
-   - 来源：Splash247（12-21 04:36） | 情绪：偏多 | 主体：凯德集团 / 钻井平台 / 4.7亿新元 | [原文](https://news.google.com/rss/articles/CBMiekFVX3lxTE9LemlXdUdGVFAzVDgxVWNFNU5nZndlYmdFc1JrbU9PMl9vRmhNMVduNEdZX3RITTJ4cFp4ZEVkZGNBVm1lNkZuWkNja0JsaVdTdjR0NEVlbEZPbzV0NFU0M3VhVllvNjN4MGQxNkQ3TDk3amJhZ3ZpcWVB?oc=5)
-
-16. **新加坡元稳定，受强劲国内基本面支撑**
-   - 新加坡元对美元保持稳定，UOB资产管理公司认为新加坡元是亚洲更具吸引力的防御性货币之一，主要得益于庞大的经常账户盈余、强大的主权资产负债表和基于汇率的货币政策框架。
-   - 来源：The Wall Street Journal（12-21 03:32） | 情绪：偏多 | 主体：MAS / UOB / 新加坡元 | [原文](https://www.msn.com/en-us/news/other/australian-dollar-may-have-further-room-to-weaken-in-2027/ar-AA2k0FOt)
-
-17. **新加坡储蓄债券最新发行利率降至2.22%是否值得购买**
-   - 新加坡最新储蓄债券10年平均回报率为2.22%，低于上月的2.39%，与当前6个月国债收益率和最佳定期存款利率相比仍较低。
-   - 来源：Growbeansprout（12-21 00:00） | 情绪：中性 | 主体：新加坡储蓄债券 / MAS / 新加坡金融管理局 | [原文](https://growbeansprout.com/ssb-vs-tbill-vs-fixed-deposit-dec-2026)
-
-## 4. 社会：教育、医疗、民生与公共安全（4 条）
+## 4. 社会：教育、医疗、民生与公共安全（3 条）
 
 1. **新加坡第三季度就业人数翻倍，但裁员也增加**
    - 新加坡第三季度就业人数翻倍，但裁员也增加。
@@ -91,16 +83,24 @@
    - 新加坡劳动力市场继续扩张，但采用AI的企业报告裁员和减少招聘。
    - 来源：CNA 新加坡本地（12-21 10:30） | 情绪：中性 | 主体：新加坡 / 新加坡人力部 | [原文](https://www.channelnewsasia.com/singapore/labour-market-q3-2026-retrenchments-ai-jobs-mom-6728691)
 
-3. **新加坡餐饮业困境**
-   - 新加坡餐饮业面临成本上升和人才短缺挑战，尽管如此，一些餐饮业者仍积极扩张。
-   - 来源：海峡时报商业（12-21 05:00） | 情绪：中性 | 主体：Singapore / F&B businesses | [原文](https://www.straitstimes.com/business/singapores-fb-squeeze-has-not-curbed-some-players-appetite-for-expansion)
+3. **Eagle I安保公司因可能违反劳工法受调查**
+   - Eagle I安保公司因可能违反劳工法被调查，23名员工就薪资问题提出申诉。
+   - 来源：海峡时报新加坡（12-21 16:15） | 情绪：偏空 | 主体：Eagle I安保公司 / 劳工法 / 新加坡中央公积金局 | [原文](https://www.straitstimes.com/singapore/spore-security-firm-eagle-i-under-probe-for-employment-breaches-23-salary-related-claims-filed)
 
-4. **新加坡旧式组屋转售价格小幅上涨**
-   - 新加坡旧式组屋的转售价格仍在上涨，但涨幅远低于新式组屋，99年租约的组屋在40岁以上年龄段的转售价格自2022年以来上涨了6%。
-   - 来源：海峡时报新加坡（12-21 05:00） | 情绪：中性 | 主体：组屋转售价格 / 99年租约 / 40岁以上组屋 | [原文](https://www.straitstimes.com/singapore/housing/resale-price-gains-lag-among-leasehold-condos-aged-40-and-older)
+## 6. 对外外交：国际交往与双多边合作（4 条）
 
-## 6. 对外外交：国际交往与双多边合作（1 条）
+1. **新加坡关键联盟伙伴撤回对马来西亚联合政府的支持**
+   - 新加坡关键联盟伙伴撤回了对马来西亚联合政府的支持。
+   - 来源：Yahoo News Singapore（12-21 18:31） | 情绪：偏空 | 主体：新加坡 / 马来西亚 | [原文](https://news.google.com/rss/articles/CBMihwFBVV95cUxPY2NPa2RvSlpFeVRhX2FBc0ptN1pJMVZ5dHBGT2NTOEVkczdMcFd0M3RJaWxnMGRlUkZvdE1obUhVMjVheTd4NzE0dVd1Q2RqSVd4OVNmanhrZ2J6NFA4d2E0ejRUSmZwNjJhVjkzY21jNWZ3a3pBeFVsUkc0eVdyc1VVTlJOVDg?oc=5)
 
-1. **菲律宾总统称赞东盟主席国**
+2. **加拿大与新加坡加强关系，新加坡上调经济增长预测**
+   - 加拿大与新加坡加强关系，新加坡上调经济增长预测，具体细节与最新进展请查阅原文报道。
+   - 来源：internationalfinance.com（12-21 15:04） | 情绪：偏多 | 主体：加拿大 / 新加坡 / 经济增长预测 | [原文](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWnJyVFdIOXFKaC1zRXlkNWg1TjlPWjVJV0VBeGUwc1dlTkNnZG9SUmloVXlTRzJyS2kwTVpSZ0d6RDJtdnFXbGFFc0NpRjNLX0hNWjNLQTczYzlhendFQTBYOXVZWFYwcVY2Y3QwdDM0LUZ4MzI1dl8zbm5GYnMyYWQyV0NjR2dCRGZSXzBrM1RVVnpvamk2NWZuQVVZYU5oT2VPV2VkVkFnaDllR08zYy1RZWt6VVFhdjNqTklucjFDWEE?oc=5)
+
+3. **新加坡与越南通过艺术展览庆祝革新40周年**
+   - 新加坡与越南通过两国第一夫人共同开幕的艺术展览庆祝革新40周年。
+   - 来源：INDiplomacy（12-21 17:33） | 情绪：偏多 | 主体：新加坡 / 越南 / 艺术展览 | [原文](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWVY5V1QyVnQyOTVmbk1nRjhBaUxaRnNtSjMxeE1uQTlIbjdzY20wUmNMTVJOMExwMXpvbkhZcTh3THZIQmc4U29yemFleEFfYVBpZngtTUUyelh2YlBUc0xaWXp3UXlORzh0SzFNYnE4VV9xQjlZNno0Q1JJRXRkQTZTZ3AxQ3o4X3pVcXBZc05kRXRENXREUFlZeHp6RnJleFl5d1pmbEdFbHowb3BoQXdlNzVyVlVxUmV0RE1OUU5vOXhKc2FuXzM4ek5rYXRDRktZb3VCaTE?oc=5)
+
+4. **菲律宾总统称赞东盟主席国**
    - 菲律宾总统费迪南德·马科斯称赞该国成功主持东盟一年，并展望2026年的主席国任期。
    - 来源：Facebook（12-21 10:08） | 情绪：偏多 | 主体：费迪南德·马科斯 / 东盟 | [原文](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQOTBXRy01ZndRcWFHWHJDMHpleWtlTlpaalJ2QWlycG5sNzR4c0N2RnJvZERySWZ0UWJ5eThmUUdlU2lBYW80WUJMVzMyV2sxZlNvbkxUaXFuOTA1Q0g1OG9OTHlSaWVhQlJ4Z0MxNzhiTEVEa1U4SUl2NzYzOHhYQXZjT2dQeVQ0SGpqX01tamFleVVsa3J4NGp6Q1Njb3JVbWdVdF9kLXdkV3hDRDJWbktoaXlUSkZKSG13NjdLTmwzOXlMM3J3bndZWVN3Y3h6?oc=5)

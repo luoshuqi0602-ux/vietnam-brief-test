@@ -1,5 +1,5 @@
 # 东帝汶国别动态每日简报 (2026-12-21)
-> 更新时间：2026-12-21 14:35 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 10 条（高冲击候选 0 条）
+> 更新时间：2026-12-21 19:58 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 10 条（高冲击候选 0 条）
 
 ## 1. 政治：党政会议、政策、法治与治理（1 条）
 
@@ -14,8 +14,8 @@
    - 来源：Kalkine（12-21 13:52） | 情绪：偏多 | 主体：Finder Energy Holdings / Timor-Leste Oil Project | [原文](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQc1I1UE5uWFNtVjFkY3ZacTYtMDBGbmZyLUNNel9XUFRma1VhVmQxSE1JTmdsSEt4TE5rRmc0ekUwSTQ5Mkt1UjRvZWtveDF1NDU2RDZzVUFWMWk1MEt1cHlweGw4VlNpNHZHNG9CcXdhSXZlbE9meGNrVVdlRjROb3pSek1JT1pYb3RXZzJPU0dQOFNjelNGLUh6SWZOang4M2pEYU40WXhmMmtvNEZMVjZ1VDZZUEg0bGVSYTd2ZjlDTHJIT3hUTUdwbGRVR3hkY1E?oc=5)
 
 2. **世界银行预测东帝汶非石油经济2026年增长4.1%**
-   - 世界银行预测东帝汶2026年非石油经济将增长4.1%，并强调减少贫困。
-   - 来源：东帝汶政府官方门户（12-21 10:57） | 情绪：偏多 | 主体：世界银行 / 东帝汶 | [原文](https://timor-leste.gov.tl/?p=54996&lang=en)
+   - 世界银行预测东帝汶2026年非石油经济将增长4.1%，并指出东帝汶正减少贫困。
+   - 来源：EIN Presswire（12-21 11:03） | 情绪：偏多 | 主体：世界银行 / 东帝汶 | [原文](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPcllNQUpWdDVEc0x0dC0xS0dHcEdDUGNDTGxkSXN4RUx0M1lOZ0dXY1h2elN0bDBhRkdUUTY3X0JDcVVUU2NsTEtmbzNpX3U3QTJ3SGRBSFBXYkRfMFF2WUFsd2xIbDlScXI0TnFsUWpCNkJ4ZUZGeTFFalZSbmhNUEUyTTFJRXhQWmpmM0RlY2Q0TUp5eVhWdTh4VWtSMWZUbUNGQ2l6VVI3NDdRUWtScWx2LTBhSW56YTJlR1U5VVdFcEtHSTJmaU5SSkExM0QtTnB3M3hlT0o0ZlVSMmhzdHUwc3pGQkNleEdnQ0l0VDF6ZUw3VnVZLXpua3dQc1E?oc=5)
 
 3. **东帝汶经济：财政可持续性面临挑战**
    - 东帝汶经济学家评估2026年经济前景，预计经济增速4%，能源价格波动影响财政稳定。
