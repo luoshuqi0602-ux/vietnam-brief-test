@@ -1,80 +1,84 @@
-# 柬埔寨国别动态每日简报 (2026-12-20)
-> 更新时间：2026-12-20 23:37 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 18 条（高冲击候选 0 条）
+# 柬埔寨国别动态每日简报 (2026-12-21)
+> 更新时间：2026-12-21 14:25 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 19 条（高冲击候选 0 条）
 
-## 1. 政治：党政会议、政策、法治与治理（2 条）
+## 2. 经济：发展、产业、财税、金融与贸易（14 条）
 
-1. **洪玛奈提出九项新闻业建议**
-   - 洪玛奈提出九项新闻业建议，旨在提升柬埔寨新闻业质量。
-   - 来源：Cambodgemag（12-20 20:22） | 情绪：中性 | 主体：洪玛奈 / 柬埔寨新闻业 | [原文](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZWhRZFNQXzk4dzhWQ2hjeDZCNU9PWFBvSkdoWVdYSVA4akU5cTFJbFVjdWZBbGd1Zm1ya1hmU2s1Z083WmhsSWtvZng4Nk1tZUFMWEtLTWV1ckZPNXpySl8zT05SYUZOWEFtM011aC1Rem5iRDNBdEhwWWExaGZzb1cwdVotb3ZtZWhMYnRDdkZ5N0VsOFBpM3J2c00yeTBvTjBiWm5rUmg?oc=5)
+1. **柬央行与KDIC重申银行框架合作**
+   - 柬央行和KDIC重申在银行框架发展方面的合作
+   - 来源：Khmer Times（12-21 12:46） | 情绪：中性 | 主体：NBC / KDIC | [原文](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLUJGX0NaZGdMcTNSZDhSeG1pUEVOTHhTaFVfX05Bd3JPbFUxOHcyOERnbDJ6X0VXU1N6bkY2LXFmZDQ1X2RDOU5nbXJWdWdramQzY2c4dUwtWktMTzFHQmdqa1BhV01MdHVaY1FVQUhqbzcyM1JIZkJtbTF4RVV0X092OUNrcTVhc0lKekdYOGFvdmktWmRwT2d0VGJvREs4ZDRlbG0xZXFRbUE?oc=5)
 
-2. **柬警方解救46名尼泊尔人**
-   - 柬埔寨警方解救46名尼泊尔人，这些人持旅游签证被诱骗从事网络诈骗
-   - 来源：TechPana（12-20 01:16） | 情绪：偏多 | 主体：洪森 / 柬埔寨警方 | [原文](https://news.google.com/rss/articles/CBMiggFBVV95cUxQb2IwZTQtNV8tMmU0T3gtVEV1RnJaeFNwNEw3UWFWUHZxVTU3dWtVbFFWTlljbXh3ZFZSRnFNRV9SdllveHRNU0IwaFlhNWtOcXpRNkl2WU5fWkNYeDhtUWRWaUdOMXJYOXF0VjBVb0szS3JlVjRjbGlwdlM2ZndnUGt3?oc=5)
+2. **柬工商总会主席会见海南省副省长**
+   - 柬工商总会主席李坤泰会见海南省副省长赵峰，商讨深化经贸投资合作
+   - 来源：东盟头条（12-21 12:27） | 情绪：中性 | 主体：柬工商总会 / 海南省 / 经贸投资 | [原文](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBMRUxqeG1xN3RyWENCZWdGRzMwaVdTZnNvSXgycDM4enN6b0NWQjB2TlJSMDZrWFdEWU03U1NQMllhSUJzYUd6OXhOZw?oc=5)
 
-## 2. 经济：发展、产业、财税、金融与贸易（15 条）
+3. **SEC寻求通过ACLEDA应用程序简化投资者访问CSX**
+   - SEC计划利用ACLEDA应用程序简化投资者访问柬埔寨证券交易所CSX的流程
+   - 来源：Khmer Times（12-21 11:36） | 情绪：偏多 | 主体：SEC / ACLEDA / CSX | [原文](https://news.google.com/rss/articles/CBMipgFBVV95cUxOdGNKYmJ5aEQ0c28xMlYxVm1RZXgwVGlKRmE1RmJ0VTM0QnBJWFNuUlpjMEhINHZsVzQtNEVSbndqbnZwclYxYzVZUEY1bnVqOEVrdWhacm4wQVBwa0VTMnpYYzlsQVpDVmdiYTE0aTJ1YjFaaEQ4QW5KNlA0QmJJNXd6dnU3Zzg4aWdnUnlxUGVYcENyUzhVWEEwQWx5N3RRMFlUZ1l3?oc=5)
 
-1. **柬埔寨将对25种越南产品实行0%进口税率**
-   - 柬埔寨将在2027-2028年期间对25种越南产品实行0%的进口税率。
-   - 来源：Vietnam.vn（12-20 22:46） | 情绪：中性 | 主体：柬埔寨 / 越南 | [原文](https://news.google.com/rss/articles/CBMirgFBVV95cUxPbTJ1LTM3eGdPOWdqNmRtcjBhR091MjE2UzJVanlXYWUzLS1NOTRRSi1mdGctRnoxUlh5MHZ4YVdMOE9lQnpieTU5V3BnemFFQngxQVpJRmlBSjI0a0JJd252eFBEWEQzQ0swTzdLZ0h1azE4QjlIZHRfVXRpU19Hc1hEX0hMcW92aEctYkdvc1M5eTlqSXpNZjJpT2tSTE1iRVg3MlQ3TXZRM3I4MFE?oc=5)
+4. **柬农业企业代表团访华提升加工与出口能力**
+   - 柬农业企业代表团访问中国，旨在提升农产品加工和出口能力
+   - 来源：Khmer Times（12-21 11:31） | 情绪：偏多 | 主体：柬农业企业 / 中国 | [原文](https://news.google.com/rss/articles/CBMivgFBVV95cUxOOFhPWjdkZ29WWlo3V3ZuS2ViWWp2VjVlbzhkaTFTTWthanFBZFBfc21OV3FNX1ZqYmcyNGdLN1ZwOFJJbGZmUEMtczR1UHk3V3p3Y0E0T3RfRXd1VlFEVEdZZ0FCUVI5bDgyT3dlcmtiNm1FZ2JVVHFaNG5FN2E0Q1ZtTW5wVC1nMFhPc3dkZFByYzAtY1hOazk0NnZELVRMNU1BUjZkUHIzYURZUTlNQW9YY2U3cDBrZkdVNC1n?oc=5)
 
-2. **金边新城项目资产售出**
-   - 金边新城项目资产时隔14年售出，韩国存款保险公社收回2132亿韩元。
-   - 来源：아시아경제（12-20 18:23） | 情绪：中性 | 主体：金边新城项目 / 韩国存款保险公社 | [原文](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnLXVZZ0RHQ2JZOFFhb0dvb0VkX2lsZjVadWR6Rjk2RTlZRHNOY1puWEMxOENvN0xJU2VpVF8wNVBpNjZfeTdpelBidVRnUS1HcVlpN0Nob3VEUENoYUR5X3pxeDQ?oc=5)
+5. **西哈努克港-越南市场在 Svay Rieng 开启**
+   - 西哈努克港-越南市场在 Svay Rieng 开启，以加强跨境贸易与合作
+   - 来源：Khmer Times（12-21 11:21） | 情绪：偏多 | 主体：西哈努克港 / 越南 / Svay Rieng | [原文](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQel93WndZSEpmaDBTTURta0tGUTIyTWVFNVhwbVlmRjZTZnJxTmFIUERXczlNbzF1TUlrU3Nhd1d1bmY4MGlMMEY4ZkJqZWw3cnlwSHNhLWVuZmVqdEcyUlB3WTZGVXJvcW00QmdEVDFTT19mUmVnMDVUWWpmVldHR2dnUjNhZTgtaUNZY0ZqS3VYdFpkaFpnakM1ekdtcEpoSkk3WmZTWGd2X0JGVnlWa2t3bGpkNzBCTmN4Z1Y1bWN0aTNXaXQ4MURHZEJ2ZzNGbUFHb2t6RzFxdVAxSkRjX0hHbzhQN1ByR3Z5amVYdw?oc=5)
 
-3. **‘柬埔寨制造’出海谋求新身价**
-   - 柬埔寨制造业寻求通过出口提升产品国际竞争力和品牌价值。
-   - 来源：Sohu（12-20 17:27） | 情绪：偏多 | 主体：柬埔寨制造 | [原文](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUmppelI0WUtndHZZanNCWDY5cng3MnplRTlMcGxzX0VjVmt2VGRTM2FDU0VPSkx1WlE4dTgzMGJRRHNvSDlYUWYxUzV4OHVnMmNaRktNNTFKRUhFdUY5UkdrenlOejJxT0dzLTZQa2hfLS0xVVJTdUk1RkZvZF9NX0tsb1hIRzU5?oc=5)
+6. **柬中签署扶南运河配套基础设施协议**
+   - 柬中签署协议，建设扶南运河配套基础设施，支持水资源项目。
+   - 来源：Construction & Property News（12-21 09:36） | 情绪：偏多 | 主体：柬中 / 扶南运河 / 配套基础设施 | [原文](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOcjdZTGVPR1lUdjJyenpqZDlQLXZ2b1dlNXVVYWcwLTkyVFMyUF93X0cyZE50aWY5T1BIZXBoSWM2dmVNSGthYjg4V1NnNWh6ZHZZYjhJS1VDUGtNM1BSQ3hwc3gzSHBwUWZaR0hMa250UHZtV09UZUd0QldKU2pBV3pIQlF2M3pIalAtOUpBWkhxU1dJZnVjaUYwcnlzX1ExNURPOXQyQTFvVnRGNjVpVDFlZEpwc0pvUHc3ejRRbzdLdVJSbjN5UWJGT0drREctMVZMTnhyQnRUWVcwU1RjTkQxRkFDQmZLR2c?oc=5)
 
-4. **Metfone启动数据中心建设，推动柬埔寨数字经济**
-   - Metfone在柬埔寨启动数据中心建设，旨在推动该国数字经济的发展。
-   - 来源：Cambodianess（12-20 16:25） | 情绪：偏多 | 主体：Metfone / 柬埔寨 | [原文](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRWZiTHA3LVB6NzNkMmo2TVplMkxUTzZlT19idmR2VFBPYm04eFlZWHhxSmJlUTFMU0psZzc5OE9PV2tjRjBaWTNBcFgyZ29CVU4wd1VGMkZKd2VCa083WEh5WmVFZnVTSHZ4dXhLaF85TThjVTg4Sl9BQmRNUzlhcEd4eldUc25STU15djlBNl92d05DVFNjX1cyb0NaYTVGUmlyLUd1Z1Zjdw?oc=5)
+7. **柬告别最不发达国家身份引发“毕业烦恼”**
+   - 柬即将告别最不发达国家身份，但面临经济转型与政策调整的挑战。
+   - 来源：搜狐网（12-21 09:30） | 情绪：中性 | 主体：柬 / 最不发达国家身份 | [原文](https://news.google.com/rss/articles/CBMijAFBVV95cUxOZzJsdUNSbjhPWTJpY25MQXdaZUhRYWQyODVKaUdQSW50UjBHUnFPeUN5QURzTm90aWZFeWV5ZU1WZFBTbTJmcllJOGdUM1E5Rmc5LWZpVXkwRmd1RThWaDV0Qm0tbXNsbXpmX2dTcFA4dTJybzMzZW54Y19BN3VLTzlXS3JqOFhmVTlkUA?oc=5)
 
-5. **西哈努克港至布拉格直飞航班开通，柬埔寨首条欧洲航线**
-   - 西哈努克港至布拉格直飞航班开通，标志着柬埔寨首条直飞欧洲的航线正式开通。
-   - 来源：Kiripost（12-20 16:08） | 情绪：偏多 | 主体：西哈努克港 / 布拉格 / 柬埔寨 | [原文](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQelNvcmVXLWYyaE11cXhHdWlRUzVqZjN2N3ZPc21ZVk5TYkpWaVJOYWJDdnRJS0hTTU5YbTNkQkRMNnV1R3pTYUVranBmMWhXSGtHXzhNWDNMdXZNM0JabklQMENEY1BxaFpvcHE0QWRRcVFfdU5mX1hjYmRmSEFhZWhFdGdiUWVmR0MyVkZMZ2NGOU5aQWlzeUJKQ3BOVldsV0NCNEdjVHc?oc=5)
+8. **柬央行计划加强金融保障措施**
+   - 柬央行计划加强金融保障措施以保护公众信任。
+   - 来源：Kiripost（12-21 09:26） | 情绪：偏多 | 主体：NBC / 柬埔寨国家银行 | [原文](https://news.google.com/rss/articles/CBMilwFBVV95cUxPWDdUdkhYMWZ5eUdFajkyRW9NT0UyeGp0WmJEZGNmMC1XYU0zdFJZbkwyaE5jdWxmRjktTTZPbmh6dDVPcWxSMVo1bm51Ml8yTzBzZ25JRVlCMGJyMHM4aThKSnd0Tk1JS1VrLXZMNHR5RF9qMnFyek1VZmxfSGtPU1ZMTk9laXI2ZVpjd1ppYS12VVE2dktn?oc=5)
 
-6. **越南电信在柬埔寨建设价值6000万美元的数据中心**
-   - 越南电信开始在柬埔寨建设一个价值超过6000万美元的数据中心。
-   - 来源：Vietnam.vn（12-20 14:21） | 情绪：偏多 | 主体：Viettel / 柬埔寨 | [原文](https://news.google.com/rss/articles/CBMikgFBVV95cUxNLVIwMWNCSWkxNTA2UDF3RDFncE8tS3ZjNUl0bzQ5d3dxMTg1eWJURlZid25nVWo3VGk0Y3Btb1BPRzRvQmhVWmF2X3lUTFhadUZjaHRoMkR4TlBqNHZ1ZlA1bmd0VkpjS3duWllOY0xtYnlXWmZnYWlYa0hNX1NnalZRQTBwd3ROMGx0RVhDOEhqZw?oc=5)
+9. **柬泰边境关闭对社区经济影响持续时间**
+   - 探讨柬泰边境关闭对社区经济的影响持续时间。
+   - 来源：Khmer Times（12-21 01:20） | 情绪：中性 | 主体：柬埔寨 / 泰国 / 边境关闭 | [原文](https://news.google.com/rss/articles/CBMiygFBVV95cUxQajQ2S1JSUG9sSEpyeUVsLWd4TkFSTmkxSmhVeHAtUmNzX2VKbS1ISUdoX3pFNU1KZ01xSC1uYmUwYU1MbTc1Vlc0RmY4WTRSY085Yjh3cFo0NWRaUWVYaXlYOXB6WWV0UDZKdmFwZzVxM3pIcUVaTERxOFdpUFI4UnZmanhVejY4SGdmQzFWejlWU1NGS2MxVjBVTEZUX1d0dThtTFBnSVE2T0RzcTEwZ01zWlNYUUxQcTc5TFNFQXN1VnVOZkc3MEJR?oc=5)
 
-7. **柬发展理事会敦促中国代表团投资柬水产养殖业**
-   - 柬发展理事会(CDC)敦促中国代表团投资柬水产养殖业，促进该国经济发展。
-   - 来源：Khmer Times（12-20 13:24） | 情绪：偏多 | 主体：CDC / 柬埔寨 / 水产养殖业 | [原文](https://news.google.com/rss/articles/CBMirwFBVV95cUxNdEZraGc4OWdtSGdfMnFFX1NnZ3dOMy1Kb1JpWEtrMFdxWjFWc2xmNFo0MjM3V3pxOEdTdFdOTElHWE13dHJMTFc5UUxXbVZYdFRYdVdrUi03ZUpERXpPXzZtdWRtV2pmNHdZTU1Kc2xad2pPTFVBYjVrMkNqR2FaS1VOYzJhOTBhT3VRRDlNYldxdXNUZ1NRSW9ORmVjeDZjazRLcW9sNlhTaTJ3Q3RJ?oc=5)
+10. **柬埔寨股市突破400亿美元**
+   - 柬埔寨股市市值突破相关亿美元，显示经济活力增强
+   - 来源：Khmer Times（12-21 01:06） | 情绪：偏多 | 主体：柬埔寨股市 | [原文](https://news.google.com/rss/articles/CBMilAFBVV95cUxPc3EwSm9rYUpTNENZalJ5ZWlILW5OYXptZkJBcXpkQnVOeVo0WjltbGs4S2N5YzhkSkFneERLZ3pMTzZwUHVRLWI5M19ZVkJvemFvdWJ6cEE5NF9rRk1iUWNpcE85eWVXVndKRzRlVXBBVUE2VzhQVE1HMVE2VS1TRHVyY0d1VkwxM1QyWFJyeTgxa3pE?oc=5)
 
-8. **柬埔寨小额信贷机构向130万借款人发放逾56亿美元贷款，其中57%为女性**
-   - 柬埔寨小额信贷机构向130万借款人发放逾56亿美元贷款，其中57%为女性，显示其在金融包容性方面取得进展。
-   - 来源：Khmer Times（12-20 11:03） | 情绪：偏多 | 主体：小额信贷机构 / 柬埔寨 / 贷款发放 | [原文](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZEpRUWhpQldzVm5QZENoZXJuam9CUzdabjRmQ3pCU3IzeEVXajBPZlJFV045M3pmRDJKZU1vMEF1UHF6cHBGVk5jd285VDN4bEVhc1Q0NHZMQndNQ0xqTnFfTFFRX25PTncxaFZLUlRIcDc3T29vb0cwdl9MTmYtQTF5cE1CdlVzeGgyeTd5V1pyUU81RV81c1pjamFFWF93bUNrbm1lWUtKWjJyUGUtLWhCLVk1a2Zrc1pUUVkwWUJua3N2eVZTYg?oc=5)
+11. **云南特色产品亮相柬埔寨贸易博览会**
+   - 云南特色产品和传统食品在柬埔寨贸易博览会上展出，展示中国与柬埔寨的经贸合作。
+   - 来源：柬华日报（12-21 13:42） | 情绪：偏多 | 主体：云南 / 柬埔寨贸易博览会 | [原文](https://news.google.com/rss/articles/CBMiV0FVX3lxTFAxeHBFQnFZTVhZUjBaeF9VWVVmbW5vYWtCbloxVTIxcklxdDRjc3p6YWRJMHJSRFV6OE5qdkVzMTlqamJKc0d0RUpxS0x0bjVjOWlTbzVKUQ?oc=5)
 
-9. **柬越两国在展览会上寻求未来20亿美元贸易**
-   - 柬越两国在展览会上寻求未来20亿美元的贸易合作，以促进双边贸易关系。
-   - 来源：Kiripost（12-20 10:53） | 情绪：偏多 | 主体：柬越贸易 / 双边贸易 | [原文](https://news.google.com/rss/articles/CBMimgFBVV95cUxQdlZSZ2t6YlRnbEw3VzdaUV9MdXVvZ1pBc2k0OWZvWEk5Ry1Ed1NEdFRpeFFZYXg1UTlvRUJzaVE0cWhDck9lRm9xa0RHb1c5WDJQaV9hcEJ4cmZpVm1GNmUtZktKMDZVcWdwYnNROWdjVjZMNDh0MGpfMmV5X3NOcWM2X1g0ZHdUOENEX25lZ2U4T3M2WFVER2Nn?oc=5)
+12. **RCEP促进柬埔寨农产品出口**
+   - RCEP协定促进柬埔寨农产品出口增长。
+   - 来源：Khmer Times（12-21 01:03） | 情绪：偏多 | 主体：柬埔寨 / RCEP / 农产品出口 | [原文](https://news.google.com/rss/articles/CBMif0FVX3lxTE9tWEl4aEpuNXRXTTJ1ZnNXcWg0LU0zRFgycElqbllDeDFtZm0weXVtTkFFZjBVbkRSVnloSEU5M1ktTFRrd1g5RzdQRG9GOFRVM3JPdm8yZDYxSGdWVDUzZlE2MlZDc3FTYW5RQ2FfRGRERzVwSFRfc25Ga1dVWWs?oc=5)
 
-10. **柬越推动五领域联合投资**
-   - 柬埔寨与越南计划在五个领域加强联合投资合作。
-   - 来源：Khmer Times（12-20 08:22） | 情绪：偏多 | 主体：柬埔寨 / 越南 | [原文](https://news.google.com/rss/articles/CBMipAFBVV95cUxPVGg4ZzZkZmxDWUx2YU5mS0htUm5mT3dfUXFhWVZ3N3V1eEtaZHV3LTBKcFNsU0o2UzRvU2s1RUFkandQSE1NT2FiSnhZQ3R6bkJXNldtZXVZa3dsNThOc2FOSTU2YXlaOTQ3R3EtRUJyTHNHODMyUDdEazl4aWxxRHFycXFEd1ZRMFBNdzAxUXFWLTFTajZJTnVHNDd5YjJnVkEzVA?oc=5)
+13. **零售业助力柬中小企业拓展国内市场**
+   - 商务部与零售业合作，推动柬中小企业产品销售，扩大国内市场机会。
+   - 来源：Khmer Times（12-21 10:13） | 情绪：偏多 | 主体：商务部 / 中小企业 | [原文](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPc0VDN0czMWNKRHpXYlVZS3pBNlozU3c1VTdPZzRjczA4bUNPS0FXZEUwZFlFRkh2TU5OSFd3cV8tdGYyak9PN3lyWFktbXJtTHJuRE80aDRuRnFPMUxiVDg3ZXFJajgyaURULW1ITnN5MGFVMWVoa1c1aG04YW9Fa2ZtTGdPNU9Pdm1SODlBS3VXVU9VNlhWNEdqV1FmTm1qRDV3UGZRa3lpTlRnc1NqZEVubTQyRGIya0huN2hXTHFVc3g0SEhmQ1FIVlJDTl80Y3I1dlFYR0JkenJJN3gzU3BsMElhdw?oc=5)
 
-11. **柬越计划升级边境贸易基础设施**
-   - 柬埔寨与越南计划升级边境贸易基础设施，促进双边贸易往来。
-   - 来源：Khmer Times（12-20 08:18） | 情绪：偏多 | 主体：柬埔寨 / 越南 | [原文](https://news.google.com/rss/articles/CBMipAFBVV95cUxNbGszMHJWNUJhNkpCVlJRUHRfcUZJaXFkeXJPbEYwc2FPQmFTVURoclhvQnZ6Vlk0bUdiVEZmQ2JJZmIyVVlreXFkQ2ItOG5aT3NrbGNDS3NFcHRNd1o2UkpfR1FOU0FrWHVVMFRTTkR5MUZ3eTZ5amZEdXJVZ3hNZjRUZzhfVGtOSnYxeDJxZDZoZElSVmw2QVhia3RPZldYZFBDag?oc=5)
+14. **世界银行提升柬官员跨境运输与物流能力**
+   - 世界银行培训柬官员，提升跨境运输与物流能力，促进区域互联互通。
+   - 来源：Construction & Property News（12-21 09:58） | 情绪：偏多 | 主体：世界银行 / 柬官员 | [原文](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRC02eDZRUlRCXzEwNTVuNEFuWnpqU243b0VpX0E2ZFFYaWtZeVNhaFBCMmh0bmhmRVhWaW9xcThGdWotU0NDV1JFYVV2VGhHSzEtZU9BLXdualhVaEhIWDV4a3dyTWdqR1FFR3M3UWt2MXV3WXpYdUdLV190V1ctZ2ZLZF9uQ2N3blVrZ2V2VHR1V3lZR2tib3Zpa1Ezd3oxMlJteHF1TEJBaUhVcEtONk5jeldyczFSd01kN1FnRXBwdXVveDEtYkNTeE5sX3lCZHpmQ1daNWZUUQ?oc=5)
 
-12. **洪森总理宣布柬埔寨汽车制造业发展**
-   - 洪森总理在柬埔寨车厂落成典礼上宣布，柬埔寨现在拥有15家汽车组装厂，创造了近3000个全国性就业机会
-   - 来源：construction-property（12-20 00:00） | 情绪：偏多 | 主体：洪森 / 柬埔寨汽车制造业 | [原文](https://construction-property.com/cambodia-now-hosts-15-vehicle-assembly-plants-creating-nearly-3000-jobs-nationwide/)
+## 4. 社会：教育、医疗、民生与公共安全（4 条）
 
-13. **柬埔寨考虑缓解欧盟制裁压力**
-   - 柬埔寨正考虑采取措施缓解来自欧盟制裁的压力。
-   - 来源：Yeni Safak English（12-20 01:07） | 情绪：中性 | 主体：柬埔寨 | [原文](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOanZlU05mOWNUMTRfSzhqV2gtY1hYZDdTNUpYQk8tX0R4VHFvVWg4ZXdRS1hDdng1a2tZakc4bW5YWmdrSTV0cnVKMm1INTRmTmlpN0lEbGlvODctVFNzOW0wZXRXd2JycFNTSjdYQjdzTGdPUzNRN3FCQ3lndl90Rk9ycGFCRVZyVVNhRExzMmJXWVh1Y1NVejNFU243aER6emRROVZkRUtmZw?oc=5)
+1. **柬教育部长称赞东盟大学生运动会**
+   - 柬教育部长称赞柬埔寨在2028年东盟大学生运动会中的表现
+   - 来源：Khmer Times（12-21 11:48） | 情绪：偏多 | 主体：柬教育部长 / 东盟大学生运动会 | [原文](https://news.google.com/rss/articles/CBMizwFBVV95cUxOQld5UFI4X3VLYlREeEZHd3JWMXpCMEZ6cGJsal9DNm5KUWp4U09tY2xoYjZRR21kRzRRUXV2cGhtNS1sVTVQZlRNLVJjM2dja0psblZsRk1XNThHY0JXMUNvTTVwZGJpWDdSTEIzZDM3aUFaWGtobGJ0SWZwY2d5ZEtvZjBMcjFBZi1UMEh6N3NKUXBLMk5GMmFkV056cU5rU2tkckp1Wm5MUmg2dkM1cE42Z01ZR0Q3NDQ2WjRoWno1RThWV2ViZmpOQWxCNFU?oc=5)
 
-14. **柬埔寨建立盐业协会以现代化生产并增强市场准入**
-   - 柬埔寨建立盐业协会，旨在通过现代化生产方式和市场策略提升盐业竞争力。
-   - 来源：Khmer Times（12-20 17:50） | 情绪：偏多 | 主体：柬埔寨盐业协会 | [原文](https://news.google.com/rss/articles/CBMiygFBVV95cUxNeWlLMndwU1lDckdnZk5yOF9vQjE5SGJNS1Joa2E0cnJzakZ6cDhZOXl5aVM4aVZwLTkwdmhhTi0zNWtQMW1ZQmNxaVZsbnNFOHVkWmZIQm5XNlJhS210ZGVMMThOdlBqaG5fOUZaZlcxMzhCUHJKSXUyU2FpcGd2UU54dzdtcWlzQWZycDJXblNlczNtT1Fyb2xFSTdaWjNTOFdfYmpQbzhVTDZWb3RkQ3RCWUI5U0RQanFXalItNDhEX3NqaXRLN3ZR?oc=5)
+2. **欧亚商会访谈：Arti Lata博士谈柬埔寨商业教育与AI**
+   - 欧亚商会访谈了Arti Lata博士，探讨了柬埔寨学生对商业教育的新期望、技能缺口以及AI在教育中的作用。
+   - 来源：Cambodia Investment Review（12-21 13:27） | 情绪：中性 | 主体：Arti Lata博士 / 欧亚商会 | [原文](https://cambodiainvestmentreview.com/2026/12/21/eurocham-interview-dr-arti-lata-on-the-future-of-business-education-ai-and-cambodias-changing-consumers/)
 
-15. **西哈努克港将开通直飞捷克航班**
-   - 西哈努克港计划开通直飞捷克、波兰和罗马尼亚的航班，2027年开通捷克航线。
-   - 来源：Khmer Times（12-20 11:44） | 情绪：中性 | 主体：西哈努克港 / 捷克 / 波兰 | [原文](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPLUtVSU1kSW0tWmNuYmNBZFZGV0JWQkY3M3pua2xObkp6aDVSRXBzSmxaUnZPLUZyR2Y2RE93Z09NWHNoeUtiTW1qSjMySmFKa05mLXB2UFhaZUZSeUlzbkpsbDBHOFNWOUp1TGViYTBjbG42Q1A2Y0V0bXp3ZzViOTkwQjl0MTBKSHNyUlBUNHZSV1NHdjkzTjJVUUp6Qm9pU0NNeUpCMWswZWNUemxyRUQ2bUhMbW5oZUpkUWY2OVl3Zw?oc=5)
+3. **柬埔寨副首相与社交媒体人士交流**
+   - 柬埔寨副首相洪玛尼与千余名社交媒体影响力人士交流，倡导传播真实信息。
+   - 来源：东盟头条（12-21 13:25） | 情绪：偏多 | 主体：柬埔寨副首相洪玛尼 / 社交媒体影响力人士 | [原文](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBTazBicXp2cDhBalZCUmFyZTdmQ09ackd4a0YxWU1hS1NxZHFvUFByWDJPejlMS0JBQ3FhUmJTRm9VczRlTGgySnMxSQ?oc=5)
 
-## 4. 社会：教育、医疗、民生与公共安全（1 条）
+4. **柬议员关注工厂工人糖尿病风险**
+   - 柬议员对工厂工人糖尿病风险表示担忧
+   - 来源：Cambodianess（12-21 10:52） | 情绪：中性 | 主体：柬议员 / 工厂工人 / 糖尿病 | [原文](https://news.google.com/rss/articles/CBMirgFBVV95cUxQblNidlUyMHZzbFA3QVFLRFVTNWVzU29LbTRlTXVFc0p6Q3doeVpvdDh2OGtSM1ctRDE2RHUyekFsY253MjZqc29FMUx0MzJHd0VUTXpWeV84LXY0TTlVTHJpN2lDMUNwVHVkbHQ3QW85NzVUeENnVGJwMEhzU0NBMDlsbko5ZmI2QjJobFlybGRuRkdOLTZ1SDI3NnQxRW5SX1o4ZGhtQTlNSHVsbWc?oc=5)
 
-1. **柬埔寨人民积极摆脱贫困**
-   - 得益于政策资源，芹苴的柬埔寨人民正在积极摆脱贫困。
-   - 来源：Vietnam.vn（12-20 20:36） | 情绪：偏多 | 主体：柬埔寨 / 芹苴 | [原文](https://news.google.com/rss/articles/CBMinwFBVV95cUxQT2lPYkpYdUQtTUh6UFJNb2xtLTFXMndGZF85eEJkYXYwTEFDRUlzYnR1SkJNcWtncUZneUVRX2JiQ3YyWjJYTTgwLXdPTHJnc3Z0WTA2TFZrSmRFZ2ZGdjU1RjNBX3VzdDZPYkZ5OUpwaVotLXEzSktxQ1UyNUhyMWxBa2hJMHlrR3ZSZ1lVNzdLaDRNNlFwdEhVOU1MbTg?oc=5)
+## 6. 对外外交：国际交往与双多边合作（1 条）
+
+1. **欧盟重申支持柬泰停火协议**
+   - 欧盟重申支持柬泰停火协议，促进和平对话和国际法遵守。
+   - 来源：cambodianess（12-21 06:22） | 情绪：偏多 | 主体：欧盟 / 柬埔寨 / 泰国 | [原文](https://cambodianess.com/article/eu-reiterates-support-for-cambodia-thailand-ceasefire-human-rights-envoy)

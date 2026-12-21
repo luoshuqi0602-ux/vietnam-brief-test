@@ -1,15 +1,24 @@
 {
   "country": "id",
   "country_zh": "印尼",
-  "level": "ok",
-  "level_label": "✅ 运行正常",
-  "message": "全部信源与功能正常",
-  "checked_at": "2026-12-20T23:36:05+08:00",
+  "level": "degraded",
+  "level_label": "⚠️ 部分异常",
+  "message": "2 个信源抓取失败（印尼外交防务与社会生态动态、国际外媒印尼政经）",
+  "checked_at": "2026-12-21T14:17:58+08:00",
   "sources_total": 19,
-  "sources_failed": [],
+  "sources_failed": [
+    {
+      "name": "印尼外交防务与社会生态动态",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "name": "国际外媒印尼政经",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    }
+  ],
   "sources_empty": [],
   "curated_count": 24,
   "ai_enabled": true,
-  "ai_processed_this_run": 38,
+  "ai_processed_this_run": 79,
   "fx_ok": true
 }
