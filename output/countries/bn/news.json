@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T19:57:27.939709+08:00",
+  "generated_at": "2026-12-22T03:51:31.386440+08:00",
   "country": {
     "code": "bn",
     "flag": "🇧🇳",
@@ -23,8 +23,8 @@
       "id": "bizbrunei_en",
       "name": "Biz Brunei",
       "lang": "en",
-      "count": 10,
-      "error": null
+      "count": 0,
+      "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "id": "thescoop_en",
@@ -37,7 +37,7 @@
       "id": "gnews_zh_finance",
       "name": "中文文莱政经快讯",
       "lang": "zh",
-      "count": 4,
+      "count": 1,
       "error": null
     },
     {
@@ -58,7 +58,7 @@
       "id": "gnews_en_country_7dim",
       "name": "文莱外交防务与社会生态动态",
       "lang": "en",
-      "count": 2,
+      "count": 3,
       "error": null
     },
     {
@@ -79,14 +79,14 @@
       "id": "gnews_en_local",
       "name": "文莱本土英文报刊聚合",
       "lang": "en",
-      "count": 2,
+      "count": 1,
       "error": null
     },
     {
       "id": "bing_trade",
       "name": "油气、石化与贸易FDI（Bing）",
       "lang": "en",
-      "count": 8,
+      "count": 6,
       "error": null
     },
     {
@@ -100,120 +100,68 @@
       "id": "bing_politics",
       "name": "苏丹治理与政策改革（Bing）",
       "lang": "en",
-      "count": 10,
+      "count": 8,
       "error": null
     },
     {
       "id": "bing_credit",
       "name": "银行与龙头企业信用（Bing）",
       "lang": "en",
-      "count": 5,
+      "count": 1,
       "error": null
     }
   ],
   "fx": {
-    "snap_date": "2026-12-21",
+    "snap_date": "2026-12-22",
     "as_of": "2026-12-21 00:02 UTC",
     "source": "OpenER",
     "currency": "BND",
     "items": [
       {
-        "snap_date": "2026-12-21",
+        "snap_date": "2026-12-22",
         "source": "OpenER",
         "as_of": "2026-12-21 00:02 UTC",
         "code": "USD",
         "buy": 1.302076,
         "transfer": 1.302076,
         "sell": 1.302076,
-        "chg_pct": -0.0062204480719297095
+        "chg_pct": 0.0
       },
       {
-        "snap_date": "2026-12-21",
+        "snap_date": "2026-12-22",
         "source": "OpenER",
         "as_of": "2026-12-21 00:02 UTC",
         "code": "CNY",
         "buy": 0.194097,
         "transfer": 0.194097,
         "sell": 0.194097,
-        "chg_pct": 0.07063312023097455
+        "chg_pct": 0.0
       },
       {
-        "snap_date": "2026-12-21",
+        "snap_date": "2026-12-22",
         "source": "OpenER",
         "as_of": "2026-12-21 00:02 UTC",
         "code": "EUR",
         "buy": 1.391022,
         "transfer": 1.391022,
         "sell": 1.391022,
-        "chg_pct": -0.05453444184106222
+        "chg_pct": 0.0
       },
       {
-        "snap_date": "2026-12-21",
+        "snap_date": "2026-12-22",
         "source": "OpenER",
         "as_of": "2026-12-21 00:02 UTC",
         "code": "JPY",
         "buy": 0.008055,
         "transfer": 0.008055,
         "sell": 0.008055,
-        "chg_pct": 0.037257824143064215
+        "chg_pct": 0.0
       }
     ]
   },
-  "curated_count": 1,
+  "curated_count": 0,
   "high_shocks": 0,
-  "archive_count": 179,
+  "archive_count": 181,
   "pdf": "briefing_latest.pdf",
-  "articles": [
-    {
-      "id": "8786d41823adfdeb",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeFFZSy1jZmRwZW9FMWlZSkpfVDBrWFNKZVhjRzVyNTQ5eHBnS2JWT3pUc0JKOFJnenh2bjYxM2pCamVyaTg2Xzhha1J1MVRwLVE1cE9OR2pXNlBHVjB3YzhEeXNrMV9ONGM0emJwWmtmcHFKWHBUMFRFd28yNkNOLTl6QWppNlpybmZDOHpJaDE?oc=5",
-      "source_id": "gnews_en_local",
-      "source_name": "Borneo Bulletin",
-      "lang": "en",
-      "raw_title": "Brunei services sales value falls 1.3pc in third quarter",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-21T09:00:34+00:00",
-      "fetched_at": "2026-12-21T11:57:12.360059+00:00",
-      "category_hint": "mixed",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "文莱服务销售价值下降",
-      "summary": "文莱第三季度服务销售价值下降1.3%。",
-      "importance": 4,
-      "tags_json": "[\"文莱\"]",
-      "shock_level": "low",
-      "sentiment": "negative",
-      "sentiment_score": 0.3,
-      "policy_flag": false,
-      "entities_json": "[\"文莱\"]",
-      "first_shown_date": null,
-      "body_text": "",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "文莱"
-      ],
-      "entities": [
-        "文莱"
-      ],
-      "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeFFZSy1jZmRwZW9FMWlZSkpfVDBrWFNKZVhjRzVyNTQ5eHBnS2JWT3pUc0JKOFJnenh2bjYxM2pCamVyaTg2Xzhha1J1MVRwLVE1cE9OR2pXNlBHVjB3YzhEeXNrMV9ONGM0emJwWmtmcHFKWHBUMFRFd28yNkNOLTl6QWppNlpybmZDOHpJaDE?oc=5",
-      "related_sources": [
-        {
-          "source_name": "Borneo Bulletin",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeFFZSy1jZmRwZW9FMWlZSkpfVDBrWFNKZVhjRzVyNTQ5eHBnS2JWT3pUc0JKOFJnenh2bjYxM2pCamVyaTg2Xzhha1J1MVRwLVE1cE9OR2pXNlBHVjB3YzhEeXNrMV9ONGM0emJwWmtmcHFKWHBUMFRFd28yNkNOLTl6QWppNlpybmZDOHpJaDE?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "8786d41823adfdeb"
-      ],
-      "local_image": ""
-    }
-  ]
+  "articles": []
 }
