@@ -1,15 +1,9 @@
-"""单页与多国合集 A4 投行宏观晨报 PDF 导出模块（纯标准库 + 系统 Chrome/Chromium Headless）。
-
-融合高盛 / 中金投行宏观晨报（Institutional Morning Research Note）视觉规范：
-- 顶部深海军蓝研报眉栏 + 酒红鎏金分割线 + 期号与在线交互终端入口
-- 4 张独立 KPI 指标卡（各国核心汇率 + 本期实证脉冲与七维占比色条）
-- 左主研报栏（54.5%）+ 右冷灰分维栏（45.5%）非对称双栏：全部 1–24 条统一归入 7 维栏目色带、
-  保留完整中文摘要与衬线粗体标题/无衬线正文对比，前端按页独立自适应缩放，支持单页与东盟 11 国合集（一国一页，共 11 页），零第三方 pip 依赖。
-"""
+"""东盟国别简报：单页及合集复用同一套 A4 印刷模板。"""
 
 from __future__ import annotations
 
 import html
+import print_theme
 import os
 import re
 import shutil
@@ -74,7 +68,7 @@ def _group_weight(arts: List[Dict[str, Any]]) -> float:
 def _partition_category_groups(
     items: List[Dict[str, Any]],
 ) -> Tuple[List[Dict[str, Any]], List[Dict[str, Any]]]:
-    """将全部报道按 5 维研究分类智能配平到左栏与右侧栏，保持统一版式且尽量不拆分同一维度。"""
+    """将全部报道按七类配平到两栏，保持统一版式且尽量不拆分同一维度。"""
     groups: List[Dict[str, Any]] = []
     for cat in CATEGORY_ORDER:
         bucket = [
@@ -87,7 +81,7 @@ def _partition_category_groups(
     if not groups:
         return [], []
 
-    if len(groups) == 1:
+    if len(groups) == 1 and len(items) > 13:
         only = groups[0]
         arts = only["items"]
         if len(arts) == 1:
@@ -98,8 +92,10 @@ def _partition_category_groups(
         return [left_g], [right_g]
 
     k = len(groups)
-    # 右侧栏略窄（45.5% vs 左栏 54.5%），同字数折行高度约高 1.22 倍，按等效视觉高度配平左右两栏
-    side_factor = 1.22
+    if len(items) <= 13:
+        return groups, []
+    # 两栏等宽
+    side_factor = 1.0
     best_mask = 1
     best_score = float("inf")
     for mask in range(1, (1 << k) - 1):  # 保证左右两栏均至少包含 1 个维度
@@ -161,7 +157,7 @@ def _partition_category_groups(
 def _render_badges(article: Dict[str, Any]) -> str:
     badges: List[str] = []
     if article.get("shock_level") == "high":
-        badges.append('<span class="b-shock">◆高冲击</span>')
+        badges.append('<span class="b-shock">高冲击候选</span>')
     sent = article.get("sentiment")
     if sent == "positive":
         badges.append('<span class="b-pos">偏多</span>')
@@ -187,7 +183,7 @@ def _render_kpi_cards(
     if fx and fx.get("items"):
         default_ccy = str(fx.get("currency") or cfg.get("currency") or "VND").upper()
         fx_src = str(fx.get("source") or cfg.get("fx_source_label") or "")
-        default_sub = "VCB 卖出" if fx_src == "Vietcombank" else (f"{fx_src} 参考" if fx_src else "参考汇价")
+        default_sub = "VCB 卖出" if fx_src == "Vietcombank" else (f"{fx_src}" if fx_src else "参考汇价")
         for r in fx["items"]:
             if not r.get("sell"):
                 continue
@@ -196,7 +192,7 @@ def _render_kpi_cards(
             sub_lbl = html.escape(str(r.get("sub") or default_sub))
             val_str = format_fx_value(r["sell"])
             chg = r.get("chg_pct")
-            chg_html = '<span class="kpi-chg flat">持平</span>'
+            chg_html = '<span class="kpi-chg flat">—</span>'
             if chg is not None:
                 cls = "up" if chg > 0 else ("down" if chg < 0 else "flat")
                 chg_html = f'<span class="kpi-chg {cls}">{chg:+.2f}%</span>'
@@ -237,23 +233,11 @@ def _render_kpi_cards(
             break
         cards.append(fc)
 
-    # 第 4 张卡片：本期实证脉冲 + 5 维分布色条
-    seg_parts: List[str] = []
-    if n > 0:
-        for c in CATEGORY_ORDER:
-            cnt = sum(
-                1 for a in items
-                if (a.get("category") if a.get("category") in CATEGORIES else "economy") == c
-            )
-            if cnt:
-                pct = cnt * 100.0 / n
-                seg_parts.append(f'<span class="bar-seg" style="width:{pct:.2f}%;background:{CATEGORIES[c]["color"]}"></span>')
-    bar_html = "".join(seg_parts) or '<span class="bar-seg" style="width:100%;background:#CBD5E1"></span>'
-
+    # 第四栏显示本期概览。
     pulse_card = (
         '<div class="kpi-card kpi-pulse">'
-        '<div class="kpi-top"><span class="kpi-lbl pulse-lbl">RESEARCH PULSE</span>'
-        f'<span class="kpi-sub">精选 <strong>{n}</strong> · <span class="hl">◆{high_cnt}</span></span></div>'
+        '<div class="kpi-top"><span class="kpi-lbl pulse-lbl">本期精选</span>'
+        f'<span class="kpi-sub"><strong>{n} 条</strong> · 高冲击 {high_cnt}</span></div>'
         '<div class="pulse-sent">'
         f'<span class="ps-pos">偏多 {pos_cnt}</span>'
         '<span class="ps-sep">·</span>'
@@ -261,7 +245,6 @@ def _render_kpi_cards(
         '<span class="ps-sep">·</span>'
         f'<span class="ps-neu">中性 {neu_cnt}</span>'
         "</div>"
-        f'<div class="dim-bar">{bar_html}</div>'
         "</div>"
     )
     cards.append(pulse_card)
@@ -278,15 +261,15 @@ def _render_entry_html(
     is_sidebar: bool,
 ) -> str:
     num = f"{idx:02d}"
-    src_name = html.escape(str(article.get("source_name") or ""))
+    src_name = html.escape(re.sub(r"^https?://(?:www[.])?", "", str(article.get("source_name") or "")).rstrip("/"))
     src_cnt = int(article.get("source_count") or 1)
     src_display = f"{src_name} 等{src_cnt}家" if src_cnt > 1 else src_name
     country_tag = ""
     if article.get("country_zh"):
-        c_flag = html.escape(str(article.get("country_flag") or ""))
         c_zh = html.escape(str(article.get("country_zh")))
-        country_tag = f'<span class="ctry-pill">{c_flag}{c_zh}</span>'
+        country_tag = f'<span class="ctry-pill">{c_zh}</span>'
     pub_time = html.escape(_format_cn_time(str(article.get("published_at") or "")))
+    pub_time = pub_time[-5:]
     badges_html = _render_badges(article)
 
     title = html.escape(str(article.get("title") or ""))
@@ -310,6 +293,9 @@ def _render_entry_html(
         '<article class="entry">'
         f'<div class="{num_cls}">{num}</div>'
         '<div class="entry-body">'
+        f'<h3 class="entry-title">{title_inner}</h3>'
+        f'<p class="entry-sum">{summary}</p>'
+        f"{ents_html}"
         '<div class="entry-meta">'
         '<span class="meta-l">'
         f'{country_tag}'
@@ -319,9 +305,6 @@ def _render_entry_html(
         "</span>"
         f'<span class="meta-r">{badges_html}</span>'
         "</div>"
-        f'<h3 class="entry-title">{title_inner}</h3>'
-        f'<p class="entry-sum">{summary}</p>'
-        f"{ents_html}"
         "</div>"
         "</article>"
     )
@@ -339,8 +322,10 @@ def _render_category_group(
     cat = group["cat"]
     meta = CATEGORIES[cat]
     suffix = "（续）" if group.get("continued") else ""
-    label = html.escape(meta["label"] if is_sidebar else meta["full_label"]) + suffix
+    label = html.escape(meta["label"]) + suffix
     en_kicker = html.escape(meta["en_kicker"])
+    short_en = {"politics":"POLITICS","economy":"ECONOMY","culture":"CULTURE","society":"SOCIETY",
+                "ecology":"ENVIRONMENT","diplomacy":"DIPLOMACY","military":"DEFENCE"}[cat]
     arts = group["items"]
 
     rows: List[str] = []
@@ -364,7 +349,7 @@ def _render_category_group(
         f'<div class="{ribbon_cls}" style="border-left-color:{meta["color"]}">'
         '<span class="sec-l">'
         f'<span class="sec-zh">{label}</span>'
-        f'<span class="sec-en">{en_kicker}</span>'
+        f'<span class="sec-en" title="{en_kicker}">{short_en}</span>'
         "</span>"
         f'<span class="sec-cnt">{len(arts)}</span>'
         "</div>"
@@ -375,7 +360,7 @@ def _render_category_group(
 
 
 def _render_coverage_card(items: List[Dict[str, Any]]) -> str:
-    """当期报道较少（1–8 条）时在右侧栏底部展示七维动态分布面板，平衡版面视觉重心。"""
+    """当期报道较少（1–8 条）时在右侧栏底部展示本期栏目分布面板，平衡版面视觉重心。"""
     n = max(1, len(items))
     rows = []
     for c in CATEGORY_ORDER:
@@ -394,7 +379,7 @@ def _render_coverage_card(items: List[Dict[str, Any]]) -> str:
         )
     return (
         '<div class="cov-card">'
-        '<div class="cov-head"><span>七维动态分布</span><span class="cov-en">7-DIM COVERAGE</span></div>'
+        '<div class="cov-head"><span>本期栏目分布</span><span class="cov-en">COVERAGE</span></div>'
         + "".join(rows)
         + "</div>"
     )
@@ -461,7 +446,9 @@ def _render_sheet_html(
 
         left_groups, right_groups = _partition_category_groups(items)
 
-        show_entities = n <= 8
+        show_entities = n <= 6
+        if n <= 13:
+            density_cls += " single"
         idx = 1
         left_sections: List[str] = []
         for g in left_groups:
@@ -488,794 +475,46 @@ def _render_sheet_html(
             right_sections.append(sec_html)
 
         cov_html = _render_coverage_card(items) if n <= 8 else ""
-        main_head = (
-            '<div class="col-title-bar main-title-bar">'
-            '<span class="col-kicker main-kicker">POLITICS, ECONOMY &amp; CORE DYNAMICS</span>'
-            '<span class="col-zh">核心政经动态</span>'
-            "</div>"
-        )
-        sidebar_head = (
-            '<div class="col-title-bar">'
-            '<span class="col-kicker">SECTORAL &amp; EXTERNAL BRIEFING</span>'
-            '<span class="col-zh">分领域动态全览</span>'
-            "</div>"
-        )
         content_html = (
             f'<div class="ib-grid"{grid_id}>'
-            f'<div class="col-main"{left_id}>{main_head}{"".join(left_sections)}</div>'
-            f'<aside class="ib-sidebar"{right_id}>{sidebar_head}{"".join(right_sections)}{cov_html}</aside>'
-            "</div>"
+            f'<div class="col-main"{left_id}>{"".join(left_sections)}{cov_html}</div>'
+            f'<aside class="ib-sidebar"{right_id}>{"".join(right_sections)}</aside></div>'
         )
 
-    site_display = norm_site.replace("https://", "").replace("http://", "").rstrip("/")
-    header_site_link = (
-        f'<a class="banner-pill" href="{html.escape(norm_site)}" target="_blank" rel="noopener noreferrer">在线交互终端 ↗</a>'
-        if norm_site
-        else ""
-    )
-    footer_right_site = (
-        f'<a class="foot-link" href="{html.escape(norm_site)}" target="_blank" rel="noopener noreferrer">{html.escape(site_display)}</a> · '
-        if norm_site
-        else ""
-    )
     title_zh = html.escape(title_override or str(cfg.get("title") or f"{country_zh}国别动态每日简报"))
-    raw_en = (title_en_override or str(cfg.get("title_en") or "VIETNAM DAILY BRIEFING")).strip()
-    kicker_en = html.escape(re.sub(r"\s+BRIEF$", "", raw_en, flags=re.I))
-    subtitle_zh = html.escape(
-        subtitle_override
-        or str(cfg.get("subtitle") or "")
-        or f"覆盖政治、经济、文化、社会、生态、对外外交与军事七大维度的{country_zh}每日动态"
-    )
-    footer_note = html.escape(str(cfg.get("footer_note") or "仅供内部研究参考"))
-    badge_html = html.escape(badge_label or "每日国别简报")
-
-    sheet_html = f"""  <div class="sheet {density_cls}"{sheet_id} data-page="{page_num}">
-    <header class="ib-banner">
-      <div>
-        <div class="bn-kicker">{kicker_en} · MORNING RESEARCH NOTE</div>
-        <h1 class="bn-title">{title_zh}</h1>
-        <p class="bn-sub">{subtitle_zh}</p>
+    code = "asean" if title_override else str(cfg.get("code","vn"))
+    display = "东盟总览" if title_override else html.escape(country_zh)
+    english = "REGIONAL BRIEF" if title_override else html.escape(str(cfg.get("name_en",code)).upper())
+    stamp = dt_cn.strftime("%Y.%m.%d")
+    jump = f'<a href="{html.escape(norm_site)}">在线阅读 ↗</a>' if norm_site else "内部研究"
+    sheet_html = f"""<div class="sheet {density_cls}"{sheet_id} data-page="{page_num}">
+    <header class="ib-banner" aria-label="{title_zh}">
+      {print_theme.plate(code)}
+      <div class="bn-left">
+        <div class="bn-kicker" title="MORNING RESEARCH NOTE"><svg viewBox="0 0 21 16" fill="#edc787"><path d="M0 15L6 1H10L4 15ZM6 15L12 1H16L10 15ZM12 15L16 6L20 15Z"/></svg>
+          东盟国别简报 <small>ASEAN DAILY</small></div>
+        <h1 class="bn-title">{display}<small>{english}</small></h1>
       </div>
-      <div class="bn-right">
-        <div class="bn-date">{date_long_cn} · {time_hm_cn} (UTC+8)</div>
-        <div class="bn-meta">
-          <span>ISSUE {html.escape(issue_code)}</span>
-          <span>·</span>
-          <span>{badge_html}</span>
-          {header_site_link}
-        </div>
+      <div class="bn-right"><div class="issue">{stamp}</div>
+        <div class="subdate">{weekday_cn}　{time_hm_cn} 北京时间</div>
+        <div class="index" title="{html.escape(badge_label)}">第 {issue_code} 期</div>
       </div>
     </header>
-    <div class="ib-banner-accent"></div>
-
     {kpi_html}
-
-    <main class="content-wrap"{wrap_id}>
-      {content_html}
-    </main>
-
+    <main class="content-wrap"{wrap_id}>{content_html}</main>
     <footer class="foot">
-      <div class="foot-left">点击标题查看详情，译文以来源可用性为准 · {footer_note}</div>
-      <div class="foot-right">{footer_right_site}v{APP_VERSION} · {page_num}/{total_pages}</div>
+      <div><strong>东盟国别简报</strong>　·　仅供内部研究</div>
+      <div>点击标题查看详情　 /　{jump}　 ·　v{APP_VERSION}</div>
+      <div class="folio"><span class="page-tag">{"东盟 11 国" if total_pages>1 else "单页版"} · {page_num}/{total_pages}</span></div>
     </footer>
   </div>"""
     return sheet_html, title_zh
 
 
 def _render_pdf_document_html(*, doc_title: str, sheets_html: str, multi_page: bool = False) -> str:
-    """将一张或多张 `.sheet` 封装为完整打印 HTML（按页独立自适应缩放）。"""
-    if multi_page:
-        body_sizing_css = """      margin: 0;
-      padding: 0;
-      width: 210mm;
-      background: var(--paper);"""
-        sheet_break_css = """      break-after: page;
-      page-break-after: always;
-    }
-
-    .sheet:last-of-type {
-      break-after: avoid;
-      page-break-after: avoid;"""
-    else:
-        body_sizing_css = """      margin: 0;
-      padding: 0;
-      width: 210mm;
-      height: 296.5mm;
-      max-height: 296.5mm;
-      overflow: hidden;
-      background: var(--paper);"""
-        sheet_break_css = """      break-after: avoid;
-      page-break-after: avoid;"""
-
-    return f"""<!DOCTYPE html>
-<html lang="zh-CN">
-<head>
-  <meta charset="UTF-8" />
-  <title>{doc_title}</title>
-  <style>
-    @page {{
-      size: A4 portrait;
-      margin: 0;
-    }}
-
-    :root {{
-      --fit: 1;
-      --paper: #FAF9F6;
-      --surface: #FFFFFF;
-      --navy: #0F223D;
-      --navy-mid: #1E3A5F;
-      --crimson: #9E1B32;
-      --gold: #C59B57;
-      --gold-light: #DFB878;
-      --slate-bg: #F3F5F9;
-      --slate-border: #DCE2EC;
-      --ink: #0F172A;
-      --ink-body: #3A4352;
-      --ink-muted: #64748B;
-      --rule: #E2E8F0;
-      --up: #0D6B4B;
-      --down: #B42318;
-      --font-serif: "Noto Serif CJK SC", "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", Georgia, serif;
-      --font-sans: "Noto Sans CJK SC", "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, sans-serif;
-    }}
-
-    * {{ box-sizing: border-box; }}
-
-    html, body {{
-{body_sizing_css}
-      color: var(--ink);
-      font-family: var(--font-sans);
-      -webkit-print-color-adjust: exact;
-      print-color-adjust: exact;
-      -webkit-font-smoothing: antialiased;
-    }}
-
-    a {{ color: inherit; text-decoration: none; }}
-
-    .sheet {{
-      --fit: 1;
-      width: 210mm;
-      height: 296.5mm;
-      max-height: 296.5mm;
-      padding: 6.2mm 8.2mm 5.8mm;
-      display: flex;
-      flex-direction: column;
-      overflow: hidden;
-      background: var(--paper);
-{sheet_break_css}
-    }}
-
-    /* ---- 1. 投行深海蓝研报顶栏 ---- */
-    .ib-banner {{
-      flex: 0 0 auto;
-      background: linear-gradient(135deg, #0D1E36 0%, #152D4F 100%);
-      color: #FFFFFF;
-      border-radius: 3.5pt 3.5pt 0 0;
-      padding: 7.5pt 10.5pt 7pt;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10pt;
-      position: relative;
-    }}
-
-    .ib-banner-accent {{
-      flex: 0 0 auto;
-      height: 2.2pt;
-      background: linear-gradient(90deg, #9E1B32 0%, #C59B57 52%, #1E3A5F 100%);
-      border-radius: 0 0 2pt 2pt;
-      margin-bottom: 5pt;
-    }}
-
-    .bn-kicker {{
-      font-size: 6pt;
-      font-weight: 700;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-      color: var(--gold-light);
-      margin-bottom: 2pt;
-    }}
-
-    .bn-title {{
-      margin: 0;
-      font-family: var(--font-serif);
-      font-size: 16.5pt;
-      font-weight: 700;
-      letter-spacing: 0.04em;
-      line-height: 1.15;
-      color: #FFFFFF;
-    }}
-
-    .bn-sub {{
-      margin: 2pt 0 0;
-      font-size: 6.5pt;
-      color: #B8C7DC;
-      letter-spacing: 0.02em;
-    }}
-
-    .bn-right {{
-      text-align: right;
-      display: flex;
-      flex-direction: column;
-      align-items: flex-end;
-      gap: 3pt;
-      flex-shrink: 0;
-    }}
-
-    .bn-date {{
-      font-size: 8pt;
-      font-weight: 600;
-      color: #F8FAFC;
-      font-variant-numeric: tabular-nums;
-    }}
-
-    .bn-meta {{
-      font-size: 6.4pt;
-      color: #CBD5E1;
-      display: inline-flex;
-      align-items: center;
-      gap: 6pt;
-      font-variant-numeric: tabular-nums;
-    }}
-
-    .banner-pill {{
-      border: 0.7pt solid var(--gold-light);
-      color: var(--gold-light);
-      padding: 1pt 5.5pt;
-      border-radius: 2.5pt;
-      font-size: 6.2pt;
-      font-weight: 600;
-      background: rgba(223, 184, 120, 0.08);
-    }}
-
-    /* ---- 2. 4 张 KPI 指标卡 ---- */
-    .kpi-grid {{
-      flex: 0 0 auto;
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 3mm;
-      margin-bottom: 5.5pt;
-    }}
-
-    .kpi-card {{
-      background: var(--surface);
-      border: 0.6pt solid var(--slate-border);
-      border-top: 1.6pt solid var(--navy);
-      border-radius: 2.5pt;
-      padding: 4pt 6pt 4.5pt;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 2pt;
-    }}
-
-    .kpi-pulse {{
-      border-top-color: var(--crimson);
-      background: linear-gradient(180deg, #FFFFFF 0%, #FDFBF7 100%);
-    }}
-
-    .kpi-top {{
-      display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-      gap: 4pt;
-      font-size: 6pt;
-      white-space: nowrap;
-    }}
-
-    .kpi-lbl {{
-      font-weight: 700;
-      letter-spacing: 0.06em;
-      color: var(--navy);
-    }}
-
-    .pulse-lbl {{ color: var(--crimson); }}
-
-    .kpi-sub {{
-      color: var(--ink-muted);
-      font-variant-numeric: tabular-nums;
-    }}
-
-    .kpi-sub strong {{ color: var(--ink); }}
-    .kpi-sub .hl {{ color: var(--crimson); font-weight: 700; }}
-
-    .kpi-val-row {{
-      display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-      gap: 4pt;
-      font-variant-numeric: tabular-nums;
-    }}
-
-    .kpi-val {{
-      font-size: 9.8pt;
-      font-weight: 700;
-      color: var(--ink);
-      line-height: 1.15;
-    }}
-
-    .accent-val {{ color: var(--crimson); }}
-    .muted-val {{ color: var(--ink-muted); font-size: 8.5pt; }}
-
-    .kpi-chg {{
-      font-size: 6.3pt;
-      font-weight: 700;
-      padding: 0.5pt 3.5pt;
-      border-radius: 2pt;
-    }}
-
-    .kpi-chg.up {{ color: var(--down); background: #FEF2F2; }}
-    .kpi-chg.down {{ color: var(--up); background: #ECFDF5; }}
-    .kpi-chg.flat {{ color: var(--ink-muted); background: #F1F5F9; }}
-
-    .kpi-note {{ font-size: 6pt; color: var(--ink-muted); }}
-
-    .pulse-sent {{
-      display: flex;
-      align-items: center;
-      gap: 4pt;
-      font-size: 6.2pt;
-      font-weight: 600;
-      font-variant-numeric: tabular-nums;
-    }}
-
-    .ps-pos {{ color: var(--up); }}
-    .ps-neg {{ color: var(--down); }}
-    .ps-neu {{ color: var(--ink-muted); }}
-    .ps-sep {{ color: #CBD5E1; }}
-
-    .dim-bar {{
-      display: flex;
-      width: 100%;
-      height: 3.2pt;
-      border-radius: 2pt;
-      overflow: hidden;
-      background: #E2E8F0;
-      margin-top: 1pt;
-    }}
-
-    .bar-seg {{ display: block; height: 100%; }}
-
-    /* ---- 3. 左宽右窄非对称研报主体 ---- */
-    .content-wrap {{
-      flex: 1 1 auto;
-      min-height: 0;
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-    }}
-
-    .ib-grid {{
-      display: grid;
-      grid-template-columns: 54.5fr 45.5fr;
-      gap: 3.8mm;
-      align-items: start;
-      min-height: 0;
-    }}
-
-    .col-main {{
-      background: var(--surface);
-      border: 0.6pt solid var(--slate-border);
-      border-top: 2pt solid var(--crimson);
-      border-radius: 0 0 3.5pt 3.5pt;
-      padding: calc(5pt * var(--fit)) calc(6.8pt * var(--fit));
-      display: flex;
-      flex-direction: column;
-      min-width: 0;
-    }}
-
-    .ib-sidebar {{
-      background: var(--slate-bg);
-      border: 0.6pt solid var(--slate-border);
-      border-top: 2pt solid var(--navy);
-      border-radius: 0 0 3.5pt 3.5pt;
-      padding: calc(5pt * var(--fit)) calc(6.5pt * var(--fit));
-      display: flex;
-      flex-direction: column;
-      min-width: 0;
-    }}
-
-    .col-title-bar {{
-      display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-      padding-bottom: calc(3pt * var(--fit));
-      margin-bottom: calc(4.5pt * var(--fit));
-      border-bottom: 0.8pt solid #CBD5E1;
-    }}
-
-    .main-title-bar {{
-      border-bottom-color: #E2D5C3;
-    }}
-
-    .col-kicker {{
-      font-size: calc(5.8pt * var(--fit));
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      color: var(--navy);
-    }}
-
-    .main-kicker {{ color: var(--crimson); }}
-
-    .col-zh {{
-      font-size: calc(6.4pt * var(--fit));
-      font-weight: 700;
-      color: var(--ink-muted);
-    }}
-
-    /* ---- 栏目色带 (Section Ribbon) ---- */
-    .cat-group {{
-      margin-bottom: calc(var(--grp-mb) * var(--fit));
-    }}
-
-    .cat-group:last-child {{ margin-bottom: 0; }}
-
-    .sec-ribbon {{
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 6pt;
-      background: #EEF2F7;
-      border-left: 3pt solid var(--navy);
-      border-bottom: 0.6pt solid #CBD5E1;
-      padding: calc(1.9pt * var(--fit)) 5.5pt;
-      margin-bottom: calc(2.5pt * var(--fit));
-    }}
-
-    .side-ribbon {{
-      background: #FFFFFF;
-      border: 0.5pt solid var(--slate-border);
-      border-left-width: 3pt;
-      border-radius: 0 2pt 2pt 0;
-    }}
-
-    .sec-l {{
-      display: inline-flex;
-      align-items: baseline;
-      gap: 5pt;
-      min-width: 0;
-      overflow: hidden;
-      white-space: nowrap;
-    }}
-
-    .sec-zh {{
-      font-family: var(--font-serif);
-      font-size: calc(var(--fs-sec) * var(--fit));
-      font-weight: 700;
-      color: var(--navy);
-    }}
-
-    .sec-en {{
-      font-size: calc(var(--fs-sec-en) * var(--fit));
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      color: var(--ink-muted);
-      text-transform: uppercase;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }}
-
-    .sec-cnt {{
-      font-size: calc(5.8pt * var(--fit));
-      font-weight: 700;
-      color: var(--navy);
-      background: rgba(15, 34, 61, 0.08);
-      padding: 0.4pt 4pt;
-      border-radius: 6pt;
-      font-variant-numeric: tabular-nums;
-      flex-shrink: 0;
-    }}
-
-    /* ---- 单条研报新闻条目（衬线粗标题 × 无衬线正文） ---- */
-    .entry {{
-      display: grid;
-      grid-template-columns: calc(var(--num-w) * var(--fit)) minmax(0, 1fr);
-      gap: calc(var(--col-gap) * var(--fit));
-      padding: calc(var(--pad-y) * var(--fit)) 0;
-      border-bottom: 0.5pt solid var(--rule);
-      align-items: start;
-    }}
-
-    .ib-sidebar .entry {{
-      border-bottom-color: #DCE2EC;
-    }}
-
-    .entry:first-child {{ padding-top: 0.5pt; }}
-    .entry:last-child {{ border-bottom: none; padding-bottom: 0.5pt; }}
-
-    .entry-num {{
-      font-family: var(--font-serif);
-      font-size: calc(var(--fs-num) * var(--fit));
-      font-weight: 700;
-      color: var(--crimson);
-      line-height: 1.25;
-      font-variant-numeric: tabular-nums;
-      padding-top: 0.5pt;
-    }}
-
-    .side-num {{ color: var(--navy-mid); }}
-
-    .entry-body {{ min-width: 0; }}
-
-    .entry-meta {{
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 4pt;
-      font-size: calc(var(--fs-meta) * var(--fit));
-      line-height: 1.2;
-      color: var(--ink-muted);
-      margin-bottom: calc(var(--mb-meta) * var(--fit));
-    }}
-
-    .meta-l {{
-      display: inline-flex;
-      align-items: center;
-      gap: 3pt;
-      min-width: 0;
-      overflow: hidden;
-      text-overflow: ellipsis;
-      white-space: nowrap;
-    }}
-
-    .meta-r {{
-      display: inline-flex;
-      align-items: center;
-      gap: 3.5pt;
-      flex-shrink: 0;
-      font-weight: 700;
-    }}
-
-    .cat-dot {{
-      width: 4pt;
-      height: 4pt;
-      border-radius: 50%;
-      display: inline-block;
-      flex-shrink: 0;
-    }}
-
-    .src-lbl {{ font-weight: 600; color: var(--ink-body); }}
-    .sep {{ color: #CBD5E1; }}
-    .tm-lbl {{ font-variant-numeric: tabular-nums; }}
-    .b-shock {{ color: var(--crimson); font-weight: 700; }}
-    .b-pos {{ color: var(--up); }}
-    .b-neg {{ color: var(--down); }}
-
-    .entry-title {{
-      margin: 0 0 calc(var(--mb-title) * var(--fit));
-      font-family: var(--font-serif);
-      font-size: calc(var(--fs-title) * var(--fit));
-      font-weight: 700;
-      line-height: var(--lh-title);
-      color: var(--ink);
-    }}
-
-    .entry-sum {{
-      margin: 0;
-      font-family: var(--font-sans);
-      font-size: calc(var(--fs-sum) * var(--fit));
-      line-height: var(--lh-sum);
-      color: var(--ink-body);
-    }}
-
-    .entry-ents {{
-      margin-top: calc(2.5pt * var(--fit));
-      display: flex;
-      flex-wrap: wrap;
-      gap: 4.5pt;
-      font-size: calc(6.5pt * var(--fit));
-      color: var(--ink-muted);
-    }}
-
-    /* ---- 少条目时的右侧栏五维覆盖度面板 ---- */
-    .cov-card {{
-      margin-top: 8pt;
-      background: #FFFFFF;
-      border: 0.6pt solid var(--slate-border);
-      border-radius: 3pt;
-      padding: 6pt 7pt;
-    }}
-
-    .cov-head {{
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      font-size: 7pt;
-      font-weight: 700;
-      color: var(--navy);
-      padding-bottom: 4pt;
-      margin-bottom: 5pt;
-      border-bottom: 0.6pt solid var(--rule);
-    }}
-
-    .cov-en {{ font-size: 5.5pt; letter-spacing: 0.1em; color: var(--ink-muted); }}
-
-    .cov-row {{
-      display: grid;
-      grid-template-columns: 52pt 1fr 14pt;
-      align-items: center;
-      gap: 5pt;
-      font-size: 6.6pt;
-      margin-bottom: 2.6pt;
-      font-variant-numeric: tabular-nums;
-    }}
-
-    .cov-row:last-child {{ margin-bottom: 0; }}
-    .cov-lbl {{ display: inline-flex; align-items: center; gap: 3.5pt; color: var(--ink-body); }}
-    .cov-track {{ height: 4pt; background: #EEF2F7; border-radius: 2pt; overflow: hidden; display: block; }}
-    .cov-fill {{ height: 100%; display: block; border-radius: 2pt; }}
-    .cov-num {{ text-align: right; font-weight: 700; color: var(--ink); }}
-
-    /* ---- 密度档位：确保 1–24 条均保留完整摘要并呈现最佳印刷比例 ---- */
-    .tier-spacious {{
-      --fs-sec: 8.6pt;
-      --fs-sec-en: 5.8pt;
-      --grp-mb: 8.5pt;
-      --num-w: 17pt;
-      --col-gap: 5pt;
-      --pad-y: 7pt;
-      --fs-num: 10.8pt;
-      --fs-meta: 7pt;
-      --mb-meta: 2pt;
-      --fs-title: 10.2pt;
-      --lh-title: 1.35;
-      --mb-title: 2.5pt;
-      --fs-sum: 8.5pt;
-      --lh-sum: 1.52;
-    }}
-
-    .tier-medium {{
-      --fs-sec: 7.9pt;
-      --fs-sec-en: 5.4pt;
-      --grp-mb: 5.5pt;
-      --num-w: 14pt;
-      --col-gap: 4pt;
-      --pad-y: 4.4pt;
-      --fs-num: 9.2pt;
-      --fs-meta: 6.2pt;
-      --mb-meta: 1.2pt;
-      --fs-title: 8.7pt;
-      --lh-title: 1.3;
-      --mb-title: 1.8pt;
-      --fs-sum: 7.4pt;
-      --lh-sum: 1.42;
-    }}
-
-    .tier-dense {{
-      --fs-sec: 7.2pt;
-      --fs-sec-en: 4.9pt;
-      --grp-mb: 3.4pt;
-      --num-w: 12.5pt;
-      --col-gap: 3.2pt;
-      --pad-y: 2.5pt;
-      --fs-num: 8pt;
-      --fs-meta: 5.8pt;
-      --mb-meta: 0.8pt;
-      --fs-title: 7.9pt;
-      --lh-title: 1.25;
-      --mb-title: 1.1pt;
-      --fs-sum: 6.65pt;
-      --lh-sum: 1.32;
-    }}
-
-    .tight-clamp .entry-title {{
-      display: -webkit-box;
-      -webkit-line-clamp: 2;
-      -webkit-box-orient: vertical;
-      overflow: hidden;
-    }}
-
-    .tight-clamp .entry-sum {{
-      display: -webkit-box;
-      -webkit-line-clamp: 3;
-      -webkit-box-orient: vertical;
-      overflow: hidden;
-    }}
-
-    .empty-box {{
-      margin: auto 0;
-      padding: 28pt 20pt;
-      border: 0.8pt dashed var(--slate-border);
-      border-top: 2pt solid var(--navy);
-      border-radius: 4pt;
-      background: #FFFFFF;
-      text-align: center;
-      font-size: 10.5pt;
-      color: var(--ink);
-    }}
-
-    .empty-kicker {{
-      font-size: 6.5pt;
-      font-weight: 700;
-      letter-spacing: 0.14em;
-      color: var(--crimson);
-      margin-bottom: 6pt;
-    }}
-
-    .empty-sub {{
-      margin: 6pt 0 0;
-      font-size: 8pt;
-      color: var(--ink-muted);
-    }}
-
-    /* ---- 4. 机构研报单行页脚 ---- */
-    .foot {{
-      flex: 0 0 auto;
-      margin-top: 4pt;
-      padding-top: 3.5pt;
-      border-top: 1.2pt solid var(--navy);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10pt;
-      font-size: 6.2pt;
-      color: var(--ink-muted);
-      font-variant-numeric: tabular-nums;
-      white-space: nowrap;
-    }}
-
-    .foot-left {{
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }}
-
-    .foot-right {{ flex-shrink: 0; }}
-    .foot-link {{ color: var(--crimson); font-weight: 700; }}
-    .ctry-pill {{
-      display: inline-block;
-      padding: 0.3pt 3.5pt;
-      margin-right: 3pt;
-      border-radius: 2pt;
-      background: #E8EEF6;
-      color: var(--navy);
-      font-size: 5.8pt;
-      font-weight: 700;
-      vertical-align: middle;
-    }}
-  </style>
-</head>
-<body>
-{sheets_html}
-
-  <script>
-    (function fitAllSheets() {{
-      function isOverflowing(wrap, grid, colL, colR) {{
-        var avail = wrap.clientHeight;
-        if (avail <= 0) return false;
-        if (grid.scrollHeight > avail + 1) return true;
-        if (colL && colL.scrollHeight > avail + 1) return true;
-        if (colR && colR.scrollHeight > avail + 1) return true;
-        return false;
-      }}
-
-      var sheets = document.querySelectorAll(".sheet");
-      for (var i = 0; i < sheets.length; i++) {{
-        var sheet = sheets[i];
-        var wrap = sheet.querySelector(".content-wrap");
-        var grid = sheet.querySelector(".ib-grid");
-        if (!wrap || !grid) continue;
-        var colL = sheet.querySelector(".col-main");
-        var colR = sheet.querySelector(".ib-sidebar");
-
-        var scale = 1.0;
-        while (scale > 0.62 && isOverflowing(wrap, grid, colL, colR)) {{
-          scale = Math.round((scale - 0.02) * 1000) / 1000;
-          sheet.style.setProperty("--fit", String(scale));
-        }}
-        if (isOverflowing(wrap, grid, colL, colR)) {{
-          sheet.classList.add("tight-clamp");
-          while (scale > 0.56 && isOverflowing(wrap, grid, colL, colR)) {{
-            scale = Math.round((scale - 0.02) * 1000) / 1000;
-            sheet.style.setProperty("--fit", String(scale));
-          }}
-        }}
-        sheet.setAttribute("data-fit-scale", String(scale));
-      }}
-    }})();
-  </script>
-</body>
-</html>
-"""
+    return f"""<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8">
+    <title>{doc_title}</title><style>{print_theme.CSS}</style></head>
+    <body>{sheets_html}<script>{print_theme.FIT}</script></body></html>"""
 
 
 def render_onepage_pdf_html(

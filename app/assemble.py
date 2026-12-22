@@ -800,6 +800,31 @@ def render_asean_overview_html(
 """
 
 
+def reprint_country_pdfs(pages, countries):
+    """仅汇编时同步重排有效的当日单页，保留原始采集时间。"""
+    import config
+    original = config.ACTIVE_COUNTRY_CODE
+    try:
+        for page in pages:
+            code = page["code"]
+            if not countries[code]["has_pdf"]:
+                continue
+            config.activate_country(code)
+            root = page["output_dir"]
+            source = root / "briefing_print.html"
+            pdf = root / "briefing_latest.pdf"
+            source.write_text(render_onepage_pdf_html(
+                page["articles"], generated_at=page["generated_at"], fx=page["fx"],
+                site_url=page["site_url"], issue_date=page["issue_date"], output_dir=root,
+            ), encoding="utf-8")
+            if not export_html_to_pdf(source, pdf, timeout=60, expected_pages=1):
+                raise RuntimeError(f"{code} 国别 PDF 重排失败，停止发布")
+            (root / "archive").mkdir(exist_ok=True)
+            shutil.copy2(pdf, root / "archive" / f"{page['issue_date']}.pdf")
+    finally:
+        config.activate_country(original)
+
+
 def refresh_country_pages(base_dir, manifest, pages):
     """刷新同日页面样式及侧栏，沿用国别采集时间，历史存档保持原样。"""
     import config
@@ -913,6 +938,7 @@ def assemble_asean(
                 "output_dir": c_out,
                 "country_cfg": base_meta if reason else merged_cfg,
                 "unavailable": reason,
+                "generated_at": now if reason else datetime.fromisoformat(news_data["generated_at"]),
                 "empty_country_label": c["name_zh"],
                 "badge_label": f"东盟11国合集 · {idx_c}/{len(ASEAN_COUNTRIES)}",
             }
@@ -966,6 +992,9 @@ def assemble_asean(
     (asean_dir / "asean_events_dataset.csv").write_text(panel_csv, encoding="utf-8-sig")
     panel_fx_csv, total_panel_fx = _merge_panel_fx(base_dir)
     (asean_dir / "asean_fx_rates.csv").write_text(panel_fx_csv, encoding="utf-8-sig")
+
+    if not skip_pdf and os.getenv("BRIEF_SELECTED") == "none":
+        reprint_country_pdfs(country_pages, manifest_countries)
 
     # 3A. 生成东盟 11 国合集 PDF（严格 11 页，一国一页，越南排第 1 页）
     combined_print_html = asean_dir / "asean_11_countries_print.html"
