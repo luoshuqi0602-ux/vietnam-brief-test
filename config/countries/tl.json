@@ -361,7 +361,18 @@
       "category_hint": "politics",
       "priority": 5,
       "country_keyword_filter": false,
-      "requires_ai": false
+      "requires_ai": false,
+      "fallback": {
+        "id": "tl_gov_index",
+        "name": "东帝汶政府网站新闻索引",
+        "type": "google_news",
+        "query": "site:timor-leste.gov.tl when:7d",
+        "lang": "en",
+        "category_hint": "politics",
+        "priority": 4,
+        "country_keyword_filter": false,
+        "requires_ai": false
+      }
     },
     {
       "id": "tatoli_pt",

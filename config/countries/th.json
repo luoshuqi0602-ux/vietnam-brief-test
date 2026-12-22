@@ -366,7 +366,18 @@
       "category_hint": "mixed",
       "priority": 5,
       "country_keyword_filter": true,
-      "requires_ai": false
+      "requires_ai": false,
+      "fallback": {
+        "id": "alt_gnews_en_intl",
+        "name": "国际外媒泰国政经（Bing 备用检索）",
+        "type": "bing_news",
+        "query": "Thailand (economy OR baht OR \"Bank of Thailand\" OR tariff OR stock OR politics OR debt)",
+        "lang": "en",
+        "category_hint": "mixed",
+        "priority": 4,
+        "country_keyword_filter": true,
+        "requires_ai": false
+      }
     },
     {
       "id": "gnews_en_policy",
@@ -379,7 +390,18 @@
       "category_hint": "politics",
       "priority": 5,
       "country_keyword_filter": true,
-      "requires_ai": false
+      "requires_ai": false,
+      "fallback": {
+        "id": "alt_gnews_en_policy",
+        "name": "泰国央行与监管线索（Bing 备用检索）",
+        "type": "bing_news",
+        "query": "Thailand (\"Bank of Thailand\" OR \"interest rate\" OR \"virtual bank\" OR stimulus OR \"household debt\" OR regulation)",
+        "lang": "en",
+        "category_hint": "politics",
+        "priority": 4,
+        "country_keyword_filter": true,
+        "requires_ai": false
+      }
     },
     {
       "id": "gnews_en_trade",
@@ -392,7 +414,18 @@
       "category_hint": "economy",
       "priority": 5,
       "country_keyword_filter": true,
-      "requires_ai": false
+      "requires_ai": false,
+      "fallback": {
+        "id": "alt_gnews_en_trade",
+        "name": "泰国关税与BOI外资（Bing 备用检索）",
+        "type": "bing_news",
+        "query": "Thailand (tariff OR BOI OR EEC OR \"data center\" OR EV OR FDI OR \"trade deal\" OR semiconductor)",
+        "lang": "en",
+        "category_hint": "economy",
+        "priority": 4,
+        "country_keyword_filter": true,
+        "requires_ai": false
+      }
     },
     {
       "id": "gnews_en_politics",
@@ -405,7 +438,18 @@
       "category_hint": "politics",
       "priority": 4,
       "country_keyword_filter": true,
-      "requires_ai": false
+      "requires_ai": false,
+      "fallback": {
+        "id": "alt_gnews_en_politics",
+        "name": "泰国政局与治理观察（Bing 备用检索）",
+        "type": "bing_news",
+        "query": "Thailand (Anutin OR \"Constitutional Court\" OR cabinet OR coalition OR corruption OR parliament OR reform)",
+        "lang": "en",
+        "category_hint": "politics",
+        "priority": 4,
+        "country_keyword_filter": true,
+        "requires_ai": false
+      }
     },
     {
       "id": "gnews_en_credit",
@@ -418,7 +462,18 @@
       "category_hint": "economy",
       "priority": 4,
       "country_keyword_filter": true,
-      "requires_ai": false
+      "requires_ai": false,
+      "fallback": {
+        "id": "alt_gnews_en_credit",
+        "name": "泰国银行与企业信用（Bing 备用检索）",
+        "type": "bing_news",
+        "query": "Thailand (debenture OR \"corporate bond\" OR default OR NPL OR Kasikorn OR SCB OR PTT OR \"Bangkok Bank\" OR banking)",
+        "lang": "en",
+        "category_hint": "economy",
+        "priority": 4,
+        "country_keyword_filter": true,
+        "requires_ai": false
+      }
     },
     {
       "id": "gnews_zh_finance",
@@ -431,7 +486,18 @@
       "category_hint": "mixed",
       "priority": 4,
       "country_keyword_filter": true,
-      "requires_ai": false
+      "requires_ai": false,
+      "fallback": {
+        "id": "alt_gnews_zh_finance",
+        "name": "中文泰国政经快讯（Bing 备用检索）",
+        "type": "bing_news",
+        "query": "泰国 (央行 OR 利率 OR 泰铢 OR 股市 OR 评级 OR 外资 OR 关税 OR 政局 OR 债 OR 刺激)",
+        "lang": "zh",
+        "category_hint": "mixed",
+        "priority": 4,
+        "country_keyword_filter": true,
+        "requires_ai": false
+      }
     },
     {
       "id": "bangkokpost_biz",
@@ -443,7 +509,18 @@
       "category_hint": "economy",
       "priority": 5,
       "country_keyword_filter": false,
-      "requires_ai": false
+      "requires_ai": false,
+      "fallback": {
+        "id": "th_business",
+        "name": "Thailand Business News",
+        "type": "rss",
+        "url": "https://www.thailand-business-news.com/feed",
+        "lang": "en",
+        "category_hint": "economy",
+        "priority": 4,
+        "country_keyword_filter": true,
+        "requires_ai": false
+      }
     },
     {
       "id": "bangkokpost_top",
@@ -455,7 +532,18 @@
       "category_hint": "mixed",
       "priority": 4,
       "country_keyword_filter": false,
-      "requires_ai": false
+      "requires_ai": false,
+      "fallback": {
+        "id": "th_national",
+        "name": "The Thaiger 国内新闻",
+        "type": "rss",
+        "url": "https://thethaiger.com/news/national/feed",
+        "lang": "en",
+        "category_hint": "mixed",
+        "priority": 4,
+        "country_keyword_filter": false,
+        "requires_ai": false
+      }
     },
     {
       "id": "bangkokpost_th",
@@ -467,7 +555,18 @@
       "category_hint": "politics",
       "priority": 4,
       "country_keyword_filter": false,
-      "requires_ai": false
+      "requires_ai": false,
+      "fallback": {
+        "id": "th_enquirer",
+        "name": "Thai Enquirer",
+        "type": "rss",
+        "url": "https://www.thaienquirer.com/feed/",
+        "lang": "en",
+        "category_hint": "politics",
+        "priority": 4,
+        "country_keyword_filter": false,
+        "requires_ai": false
+      }
     },
     {
       "id": "kaohoon_en",
@@ -504,7 +603,18 @@
       "category_hint": "mixed",
       "priority": 4,
       "country_keyword_filter": true,
-      "requires_ai": false
+      "requires_ai": false,
+      "fallback": {
+        "id": "alt_gnews_en_country_7dim",
+        "name": "泰国外交防务与社会生态动态（Bing 备用检索）",
+        "type": "bing_news",
+        "query": "\"Thailand\" (diplomacy OR defense OR military OR navy OR environment OR pollution OR UNESCO OR heritage OR education OR healthcare)",
+        "lang": "en",
+        "category_hint": "mixed",
+        "priority": 4,
+        "country_keyword_filter": true,
+        "requires_ai": false
+      }
     }
   ]
 }

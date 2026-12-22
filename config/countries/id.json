@@ -460,7 +460,18 @@
       "category_hint": "economy",
       "priority": 4,
       "country_keyword_filter": true,
-      "requires_ai": false
+      "requires_ai": false,
+      "fallback": {
+        "id": "alt_gnews_en_credit",
+        "name": "印尼银行与信用风险（Bing 备用检索）",
+        "type": "bing_news",
+        "query": "Indonesia (\"corporate bond\" OR default OR debt OR BRI OR Mandiri OR BCA OR Pertamina OR Sritex OR banking)",
+        "lang": "en",
+        "category_hint": "economy",
+        "priority": 4,
+        "country_keyword_filter": true,
+        "requires_ai": false
+      }
     },
     {
       "id": "gnews_zh_finance",

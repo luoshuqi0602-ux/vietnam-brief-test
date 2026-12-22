@@ -28,7 +28,14 @@
       "royal wedding",
       "football league",
       "halal recipe",
-      "travel vlog"
+      "travel vlog",
+      "flightradar24",
+      "transfermarkt",
+      "live arrivals",
+      "live departures",
+      " to bnd: convert ",
+      "兑换为 文莱元",
+      "兑 bnd："
     ],
     "blocked_publishers": []
   },
@@ -375,6 +382,39 @@
       "type": "google_news",
       "query": "\"Brunei\" (diplomacy OR defense OR military OR navy OR environment OR pollution OR UNESCO OR heritage OR education OR healthcare) when:1d",
       "region": "en-US",
+      "lang": "en",
+      "category_hint": "mixed",
+      "priority": 4,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "pelita_national",
+      "name": "Pelita Brunei 国内新闻",
+      "type": "pelita",
+      "url": "https://www.pelitabrunei.gov.bn/berita/nasional",
+      "lang": "ms",
+      "category_hint": "mixed",
+      "priority": 4,
+      "country_keyword_filter": false,
+      "requires_ai": true
+    },
+    {
+      "id": "bn_daily",
+      "name": "文莱当日综合报道",
+      "type": "google_news",
+      "query": "Brunei when:1d",
+      "lang": "en",
+      "category_hint": "mixed",
+      "priority": 4,
+      "country_keyword_filter": true,
+      "requires_ai": false
+    },
+    {
+      "id": "bn_bulletin",
+      "name": "Borneo Bulletin 文莱新闻索引",
+      "type": "google_news",
+      "query": "site:borneobulletin.com.bn Brunei when:1d",
       "lang": "en",
       "category_hint": "mixed",
       "priority": 4,

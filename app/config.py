@@ -202,7 +202,8 @@ class NewsSource:
     priority: int = 1
     requires_llm: bool = False  # 小语种信源在开启 AI 后才启用
     strict_vietnam_filter: bool = False  # 国家相关性强校验（保留字段名以向后兼容）
-    kind: str = "rss"  # rss | bing_news | google_news
+    kind: str = "rss"  # rss | bing_news | google_news | pelita
+    fallback: Optional["NewsSource"] = None
 
     @property
     def strict_country_filter(self) -> bool:
@@ -231,7 +232,7 @@ def load_settings(path: Path = SETTINGS_PATH) -> Dict[str, Any]:
         raise SystemExit(f"[配置错误] {path} 不是合法的 JSON（第 {e.lineno} 行第 {e.colno} 列附近）: {e.msg}")
 
 
-VALID_SOURCE_TYPES = {"rss", "bing_news", "google_news"}
+VALID_SOURCE_TYPES = {"rss", "bing_news", "google_news", "pelita"}
 
 
 def build_sources(settings: Dict[str, Any]) -> List[NewsSource]:
@@ -267,6 +268,7 @@ def build_sources(settings: Dict[str, Any]) -> List[NewsSource]:
                 requires_llm=bool(s.get("requires_ai", False)),
                 strict_vietnam_filter=strict_flag,
                 kind=stype,
+                fallback=build_sources({"sources": [s["fallback"]]})[0] if s.get("fallback") else None,
             )
         )
     if not sources:

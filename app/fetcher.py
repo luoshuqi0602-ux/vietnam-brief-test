@@ -7,6 +7,7 @@ import html
 import json
 import re
 import time
+import threading
 import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -93,17 +94,30 @@ def _http_get(url: str, timeout: int = 10, max_bytes: Optional[int] = None) -> T
         },
     )
     last_err: Optional[Exception] = None
-    for attempt in range(2):  # 网络抖动时自动重试一次
+    for attempt in range(2):
         try:
             with urllib.request.urlopen(req, timeout=timeout) as resp:
                 ctype = resp.headers.get("Content-Type", "")
                 data = resp.read(max_bytes) if max_bytes else resp.read()
                 return data, ctype
-        except urllib.error.HTTPError:
-            raise
+        except urllib.error.HTTPError as e:
+            if attempt or e.code not in (429, 502, 503, 504):
+                raise
+            retry = (e.headers or {}).get("Retry-After", "").strip()
+            if retry:
+                try:
+                    delay = int(retry) if retry.isdigit() else parsedate_to_datetime(retry).timestamp() - time.time()
+                except (ValueError, TypeError, OverflowError):
+                    raise e
+                if delay > 30:
+                    raise
+            else:
+                delay = 5 if e.code == 429 else 2
+            time.sleep(max(1, delay))
         except Exception as e:
             last_err = e
-            time.sleep(1.5)
+            if not attempt:
+                time.sleep(1.5)
     raise last_err  # type: ignore[misc]
 
 
@@ -265,20 +279,39 @@ def _title_similarity(a: str, b: str) -> float:
     return len(ta & tb) / len(ta | tb)
 
 
+def _pelita_feed(text: str) -> ET.Element:
+    """每条标题只配对同卡片的本地发布时间，不推断缺失日期。"""
+    root = ET.Element("rss")
+    for block in re.split(r'class="views-field views-field-title[^"]*"', text)[1:]:
+        block = block.split('class="views-col', 1)[0]
+        link = re.search(r'<a href="(/berita/nasional/[^"]+)"[^>]*>(.*?)</a>', block, re.S)
+        stamp = re.search(r'<time datetime="([^"]+)"', block)
+        if link and stamp:
+            item = ET.SubElement(root, "item")
+            ET.SubElement(item, "title").text = link[2]
+            ET.SubElement(item, "link").text = "https://www.pelitabrunei.gov.bn" + link[1]
+            ET.SubElement(item, "pubDate").text = stamp[1]
+    if not len(root):
+        raise ValueError("Pelita 国内新闻未找到带日期的文章")
+    return root
+
+
 def _fetch_single_source(
     source: NewsSource, max_per_source: int = 16, apply_filter: bool = True
 ) -> Tuple[NewsSource, List[Dict[str, Any]], Optional[str]]:
     """抓取并解析单个信源。apply_filter=False 时保留被过滤的条目并标记 filter_pass（用于构建评测集）。"""
     try:
-        raw_bytes, _ = _http_get(source.url, timeout=12)
+        raw_bytes, _ = _http_get(source.url, timeout=25 if source.id == "tl_gov_en" else 12)
         text = raw_bytes.decode("utf-8", errors="replace")
         # Bing News 并发偶发返回 HTML 限流页而非 RSS XML，短暂退避后重试一次
-        if "<rss" not in text[:400].lower() and "<feed" not in text[:400].lower():
+        if source.kind != "pelita" and "<rss" not in text[:400].lower() and "<feed" not in text[:400].lower():
             time.sleep(1.5)
             raw_bytes, _ = _http_get(source.url, timeout=12)
             text = raw_bytes.decode("utf-8", errors="replace")
         text = re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f]", "", text)
-        root = ET.fromstring(text.encode("utf-8"))
+        root = _pelita_feed(text) if source.kind == "pelita" else ET.fromstring(text.encode("utf-8"))
+        if root.tag.split("}")[-1].lower() not in {"rss", "feed", "rdf"}:
+            raise ValueError("未返回有效的新闻订阅源")
     except Exception as e:
         return source, [], f"{type(e).__name__}: {str(e)[:120]}"
 
@@ -289,7 +322,11 @@ def _fetch_single_source(
         entries = root.findall(".//{http://www.w3.org/2005/Atom}entry")
         is_atom = bool(entries)
 
-    for item in entries[:max_per_source]:
+    if source.kind == "google_news":
+        entries.sort(key=lambda e: _parse_pubdate(e.findtext("pubDate") or ""), reverse=True)
+    for item in entries:
+        if len(results) >= max_per_source:
+            break
         if is_atom:
             title = _clean_html(item.findtext("{http://www.w3.org/2005/Atom}title") or "")
             link_el = item.find("{http://www.w3.org/2005/Atom}link")
@@ -832,11 +869,36 @@ def fetch_country_news(
     all_items: List[Dict[str, Any]] = []
     report: List[Dict[str, Any]] = []
 
+    google_lock = threading.Lock()
+
+    def read(src):
+        if src.kind != "google_news":
+            return _fetch_single_source(src, max_per_source)
+        with google_lock:
+            try:
+                return _fetch_single_source(src, max_per_source)
+            finally:
+                time.sleep(1.2)
+
+    def collect(primary):
+        src, items, err = read(primary)
+        failed = err
+        if err and primary.fallback:
+            src, items, err = read(primary.fallback)
+            if not err and not items:
+                err = "备用源未返回有效条目"
+        today = datetime.now(timezone(timedelta(hours=8))).date()
+        dates = [datetime.fromisoformat(a["published_at"]).astimezone(timezone(timedelta(hours=8))).date() for a in items]
+        return items, {"id": primary.id, "name": primary.name, "lang": src.lang,
+                       "count": len(items), "error": err, "primary_error": failed,
+                       "actual_source": src.name, "used_fallback": src is not primary,
+                       "today_count": dates.count(today), "latest_date": str(max(dates)) if dates else ""}
+
     with ThreadPoolExecutor(max_workers=min(10, max(1, len(active_sources)))) as pool:
-        futures = [pool.submit(_fetch_single_source, src, max_per_source) for src in active_sources]
+        futures = [pool.submit(collect, src) for src in sorted(active_sources, key=lambda s: s.kind == "google_news")]
         for fut in as_completed(futures):
-            src, items, err = fut.result()
-            report.append({"id": src.id, "name": src.name, "lang": src.lang, "count": len(items), "error": err})
+            items, row = fut.result()
+            report.append(row)
             all_items.extend(items)
 
     deduped = _deduplicate_items(all_items)

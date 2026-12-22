@@ -91,8 +91,10 @@ def evaluate_health(
     if not fx_ok:
         problems.append("汇率指标暂不可用")
 
+    today_count = sum(s.get("today_count", 0) for s in source_report)
+    backups = [s for s in source_report if s.get("used_fallback") and not s.get("error")]
     if not curated:
-        problems.append("今日暂无符合条件的新增事件")
+        problems.append("未抓到通过初筛的当日稿件" if not today_count else "当日候选经相关性筛选和去重后未入选")
     if raw_count == 0 or ok_ratio < 0.4:
         level = "failed"
     elif problems:
@@ -105,7 +107,9 @@ def evaluate_health(
         "country_zh": COUNTRY_CONFIG.get("name_zh", "越南"),
         "level": level,
         "level_label": labels[level],
-        "message": "；".join(problems) if problems else "全部信源与功能正常",
+        "message": "；".join(problems) if problems else (f"{len(backups)} 路由备用源补充" if backups else "全部信源与功能正常"),
+        "sources_recovered": backups,
+        "today_candidates_before_dedup": today_count,
         "checked_at": datetime.now(TZ_CN).isoformat(timespec="seconds"),
         "sources_total": total,
         "sources_failed": [{"name": s["name"], "error": s["error"]} for s in failed],
@@ -149,6 +153,8 @@ def run_pipeline(
         ok_cnt = sum(1 for s in source_report if not s.get("error"))
         print(f"{prefix} [2/6] 新闻抓取完成: {ok_cnt}/{len(source_report)} 个信源正常，过滤去重后 {len(raw_items)} 条有效事件")
         for s in source_report:
+            if s.get("used_fallback"):
+                print(f"      {s['name']} 主路异常 {s['primary_error']}，备用 {s['actual_source']} 返回 {s['count']} 条")
             if s.get("error"):
                 print(f"      ! {s['name']} 暂不可用: {s['error'][:90]}")
 
