@@ -13,6 +13,10 @@ on:
         required: false
         default: "all"
         type: string
+      recover_run:
+        description: "仅恢复当天 main 分支的汇编，填写原始运行 ID，留空正常采集"
+        required: false
+        type: string
       send_email:
         description: "完成后是否立即发送「11国合集PDF」邮件（定时任务仅每日 18:00 自动发信）"
         required: false
@@ -23,6 +27,7 @@ on:
           - "true"
 
 permissions:
+  actions: read
   contents: write   # 把 11 国每日数据库、CSV 面板底表与往期存档原子提交回仓库
   pages: write      # 发布一体化东盟 11 国站点到 GitHub Pages
   id-token: write   # GitHub Pages 部署所需
@@ -51,10 +56,32 @@ jobs:
       - name: 全量离线自检（11 国配置 + 核心流程）
         run: python -m unittest discover -s tests -v
 
+      - name: 校验待恢复的同仓库发布任务
+        if: inputs.recover_run != ''
+        env:
+          RUN_ID: ${{ inputs.recover_run }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import datetime as dt, os, json, subprocess
+          run_id = os.environ["RUN_ID"]
+          if not run_id.isdigit():
+              raise SystemExit("运行编号无效")
+          repo = os.environ["GITHUB_REPOSITORY"]
+          run = json.loads(subprocess.check_output(["gh", "api", f"repos/{repo}/actions/runs/{run_id}"]))
+          zone = dt.timezone(dt.timedelta(hours=8))
+          if not (run["head_repository"]["full_name"] == repo and run["head_branch"] == "main"
+                  and run["path"] == ".github/workflows/daily-brief.yml"
+                  and run["event"] in ("schedule", "workflow_dispatch") and run["run_attempt"] == 1
+                  and run["conclusion"] in ("failure", "cancelled")
+                  and dt.datetime.fromisoformat(run["created_at"]).astimezone(zone).date() == dt.datetime.now(zone).date()):
+              raise SystemExit("只可恢复当日主分支首次运行失败的国别任务")
+          PY
+
       - name: 生成矩阵国家列表
         id: matrix
         env:
-          INPUT_COUNTRIES: ${{ github.event.inputs.countries }}
+          INPUT_COUNTRIES: ${{ inputs.recover_run && 'none' || inputs.countries }}
         run: |
           python - <<'PY'
           import json, os, sys
@@ -83,7 +110,7 @@ jobs:
     needs: prepare
     if: needs.prepare.outputs.skip_build != 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     strategy:
       fail-fast: false
       max-parallel: 4
@@ -100,8 +127,13 @@ jobs:
 
       - name: 安装中文字体（用于导出单页 A4 投行晨报 PDF）
         run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq --no-install-recommends fonts-noto-cjk
+          if ! fc-list :lang=zh | grep . >/dev/null; then
+            for attempt in 1 2 3; do
+              sudo timeout 90 apt-get -o Acquire::Retries=1 -o Acquire::https::Timeout=15 -o Acquire::http::Timeout=15 install -y --no-install-recommends fonts-noto-cjk && break
+              sudo timeout 60 apt-get -o Acquire::Retries=1 update -qq || true
+            done
+          fi
+          fc-list :lang=zh | grep . >/dev/null
 
       - name: 抓取新闻、AI 中文提炼、生成国别网页与单页 PDF
         id: run_country
@@ -172,11 +204,12 @@ jobs:
     name: 东盟总览汇编、提交与发布 Pages
     needs: [prepare, build-country]
     env:
-      BRIEF_BATCH: ${{ github.run_id }}-${{ github.run_attempt }}
-      BRIEF_SELECTED: ${{ needs.prepare.outputs.skip_build == 'true' && 'none' || join(fromJSON(needs.prepare.outputs.countries), ',') }}
+      BRIEF_BATCH: ${{ inputs.recover_run || github.run_id }}-${{ inputs.recover_run && '1' || github.run_attempt }}
+      RECOVER_RUN: ${{ inputs.recover_run }}
+      BRIEF_SELECTED: ${{ inputs.recover_run && 'all' || needs.prepare.outputs.skip_build == 'true' && 'none' || join(fromJSON(needs.prepare.outputs.countries), ',') }}
     if: always() && needs.prepare.result == 'success'
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -191,13 +224,20 @@ jobs:
 
       - name: 安装中文字体（用于导出东盟联合单页 PDF）
         run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq --no-install-recommends fonts-noto-cjk
+          if ! fc-list :lang=zh | grep . >/dev/null; then
+            for attempt in 1 2 3; do
+              sudo timeout 90 apt-get -o Acquire::Retries=1 -o Acquire::https::Timeout=15 -o Acquire::http::Timeout=15 install -y --no-install-recommends fonts-noto-cjk && break
+              sudo timeout 60 apt-get -o Acquire::Retries=1 update -qq || true
+            done
+          fi
+          fc-list :lang=zh | grep . >/dev/null
 
       - name: 下载全部单国产物
-        continue-on-error: true
+        if: needs.prepare.outputs.skip_build != 'true' || inputs.recover_run != ''
         uses: actions/download-artifact@v4
         with:
+          github-token: ${{ github.token }}
+          run-id: ${{ inputs.recover_run || github.run_id }}
           pattern: country-bundle-*
           path: _incoming
           merge-multiple: true
@@ -210,6 +250,11 @@ jobs:
           import shutil
           from pathlib import Path
           inc = Path("_incoming")
+          import os, json
+          if os.environ.get("RECOVER_RUN"):
+              files = list((inc / "output").rglob("news.json"))
+              if len(files) != 11 or any(json.loads(f.read_text()).get("batch_id") != os.environ["BRIEF_BATCH"] for f in files):
+                  raise SystemExit("恢复批次不完整，停止发布")
           if (inc / "data").exists():
               shutil.copytree(inc / "data", Path("data"), dirs_exist_ok=True)
           if (inc / "output").exists():
