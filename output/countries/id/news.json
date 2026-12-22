@@ -1,5 +1,6 @@
 {
-  "generated_at": "2026-12-22T03:45:06.888414+08:00",
+  "generated_at": "2026-12-22T11:33:24.722761+08:00",
+  "batch_id": "50961784697-1",
   "country": {
     "code": "id",
     "flag": "🇮🇩",
@@ -58,14 +59,14 @@
       "id": "gnews_zh_finance",
       "name": "中文印尼政经快讯",
       "lang": "zh",
-      "count": 14,
+      "count": 16,
       "error": null
     },
     {
       "id": "gnews_en_country_7dim",
       "name": "印尼外交防务与社会生态动态",
       "lang": "en",
-      "count": 13,
+      "count": 12,
       "error": null
     },
     {
@@ -100,14 +101,14 @@
       "id": "gnews_en_credit",
       "name": "印尼银行与信用风险",
       "lang": "en",
-      "count": 12,
-      "error": null
+      "count": 0,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "id": "gnews_en_intl",
       "name": "国际外媒印尼政经",
       "lang": "en",
-      "count": 1,
+      "count": 3,
       "error": null
     },
     {
@@ -128,7 +129,7 @@
       "id": "bing_politics",
       "name": "政局、反腐与国企（Bing）",
       "lang": "en",
-      "count": 12,
+      "count": 11,
       "error": null
     },
     {
@@ -149,63 +150,518 @@
       "id": "bing_credit",
       "name": "银行与公司信用（Bing）",
       "lang": "en",
-      "count": 8,
+      "count": 7,
       "error": null
     }
   ],
   "fx": {
     "snap_date": "2026-12-22",
-    "as_of": "2026-12-21 00:02 UTC",
+    "as_of": "2026-12-22 00:02 UTC",
     "source": "OpenER",
     "currency": "IDR",
     "items": [
       {
         "snap_date": "2026-12-22",
         "source": "OpenER",
-        "as_of": "2026-12-21 00:02 UTC",
+        "as_of": "2026-12-22 00:02 UTC",
         "code": "USD",
-        "buy": 18425.547983,
-        "transfer": 18425.547983,
-        "sell": 18425.547983,
-        "chg_pct": 0.0
+        "buy": 18406.25157,
+        "transfer": 18406.25157,
+        "sell": 18406.25157,
+        "chg_pct": -0.10472639955025227
       },
       {
         "snap_date": "2026-12-22",
         "source": "OpenER",
-        "as_of": "2026-12-21 00:02 UTC",
+        "as_of": "2026-12-22 00:02 UTC",
         "code": "CNY",
-        "buy": 2746.642746,
-        "transfer": 2746.642746,
-        "sell": 2746.642746,
-        "chg_pct": 0.0
+        "buy": 2742.269734,
+        "transfer": 2742.269734,
+        "sell": 2742.269734,
+        "chg_pct": -0.15921298852457375
       },
       {
         "snap_date": "2026-12-22",
         "source": "OpenER",
-        "as_of": "2026-12-21 00:02 UTC",
+        "as_of": "2026-12-22 00:02 UTC",
         "code": "EUR",
-        "buy": 19684.215793,
-        "transfer": 19684.215793,
-        "sell": 19684.215793,
-        "chg_pct": 0.0
+        "buy": 19693.581613,
+        "transfer": 19693.581613,
+        "sell": 19693.581613,
+        "chg_pct": 0.04758035625340838
       },
       {
         "snap_date": "2026-12-22",
         "source": "OpenER",
-        "as_of": "2026-12-21 00:02 UTC",
+        "as_of": "2026-12-22 00:02 UTC",
         "code": "JPY",
-        "buy": 113.984862,
-        "transfer": 113.984862,
-        "sell": 113.984862,
-        "chg_pct": 0.0
+        "buy": 113.839305,
+        "transfer": 113.839305,
+        "sell": 113.839305,
+        "chg_pct": -0.12769853596875944
       }
     ]
   },
-  "curated_count": 5,
+  "curated_count": 24,
   "high_shocks": 0,
-  "archive_count": 2000,
+  "archive_count": 2640,
   "pdf": "briefing_latest.pdf",
   "articles": [
+    {
+      "id": "90727c044bdf5738",
+      "url": "https://www.cnbcindonesia.com/news/20261222082030-8-796196/video-malaysia-memanas-anwar-ibrahim-rombak-kabinet",
+      "source_id": "cnbc_id_news",
+      "source_name": "CNBC Indonesia 政经",
+      "lang": "id",
+      "raw_title": "Video: Malaysia Memanas, Anwar Ibrahim Rombak Kabinet",
+      "raw_summary": "Perdana Menteri Anwar Ibrahim merombak kabinet, menyusul penarikan dukungan koalisi Barisan Nasional terhadap pemerintahan persatuan.",
+      "image_url": "https://awsimages.detik.net.id/visual/2026/12/22/malaysia-memanas-anwar-ibrahim-rombak-kabinet-1797908193792_169.png?w=1200&q=90",
+      "published_at": "2026-12-22T02:57:05+00:00",
+      "fetched_at": "2026-12-22T03:20:46.656111+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "politics",
+      "title": "马来西亚政治动荡，安瓦尔重组内阁",
+      "summary": "马来西亚总理安瓦尔重组内阁，因国民联盟联盟党撤回对联合政府的支持。",
+      "importance": 4,
+      "tags_json": "[\"安瓦尔\", \"马来西亚\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"安瓦尔\", \"马来西亚\", \"重组内阁\"]",
+      "first_shown_date": null,
+      "body_text": "Jakarta, CNBC Indonesia - Gejolak politik melanda Malaysia. Perdana Menteri Anwar Ibrahim merombak kabinet, menyusul penarikan dukungan koalisi Barisan Nasional terhadap pemerintahan persatuan.\n\nSelengkapnya dalam program Squawk Box CNBC Indonesia (Selasa, 22/12/2026) berikut ini.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "雅加达， CNBC 印度尼西亚 - 马来西亚正经历政治动荡。总理安瓦尔·易卜拉欣重组内阁，这发生在国民阵线联盟撤回对统一政府的支持之后。\n\n详情请参见 CNBC 印度尼西亚 Squawk Box 节目（2026年12月22日星期二）。",
+      "tags": [
+        "安瓦尔",
+        "马来西亚"
+      ],
+      "entities": [
+        "安瓦尔",
+        "马来西亚",
+        "重组内阁"
+      ],
+      "detail_points": [
+        "马来西亚政治动荡，安瓦尔重组内阁以应对Barisan Nasional联盟的撤支持",
+        "内阁重组发生在2026年12月22日",
+        "此次内阁变动可能影响马来西亚的政治稳定与政策方向"
+      ],
+      "direct_url": "https://www.cnbcindonesia.com/news/20261222082030-8-796196/video-malaysia-memanas-anwar-ibrahim-rombak-kabinet",
+      "related_sources": [
+        {
+          "source_name": "CNBC Indonesia 政经",
+          "url": "https://www.cnbcindonesia.com/news/20261222082030-8-796196/video-malaysia-memanas-anwar-ibrahim-rombak-kabinet"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "90727c044bdf5738"
+      ],
+      "local_image": "images/90727c044bdf5738.jpg"
+    },
+    {
+      "id": "3fa256c1d31b3714",
+      "url": "https://www.cnbcindonesia.com/news/20261222090216-8-796213/video-transisi-energi-prabowo-pln-np-kebut-pembangkit-ebt-199-gw",
+      "source_id": "cnbc_id_news",
+      "source_name": "CNBC Indonesia 政经",
+      "lang": "id",
+      "raw_title": "Video: Transisi Energi Prabowo, PLN NP Kebut Pembangkit EBT 19,9 GW",
+      "raw_summary": "Demi Transisi Energi Prabowo, PLN NP Kebut Bangun Pembangkit Listrik EBT 19,8 GW",
+      "image_url": "https://awsimages.detik.net.id/visual/2026/12/22/demi-transisi-energi-prabowo-pln-np-kebut-bangun-pembangkit-listrik-ebt-198-gw-1797905148796_169.png?w=1200&q=90",
+      "published_at": "2026-12-22T02:42:26+00:00",
+      "fetched_at": "2026-12-22T03:20:46.656111+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "印尼电力公司PLN加速可再生能源项目",
+      "summary": "印尼电力公司PLN加速可再生能源项目，具体细节与最新进展请查阅原文报道。",
+      "importance": 4,
+      "tags_json": "[\"PT PLN (Persero)\", \"RUPTL 2025-2026\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.5,
+      "policy_flag": true,
+      "entities_json": "[\"PT PLN (Persero)\", \"RUPTL 2025-2026\", \"PLN Nusantara Power\"]",
+      "first_shown_date": null,
+      "body_text": "Jakarta, CNBC Indonesia- Dalam Rencana Usaha Penyediaan Tenaga Listrik (RUPTL) 2025-2026, PT PLN (Persero) menargetkan penambahan kapasitas pembangkit hingga 69,5 Gigawatt dengan 76% berasal dari pembangkit listrik energi baru dan terbarukan (EBT).\n\nPT PLN Nusantara Power dalam mendukung target penambahan pembangkit listrik EBT mendapatkan alokasi proyek sebesar 19,8 GW yang terdiri atas PLTS, PLTB, PLTA dan pembangkit EBT lainnya melalui pembangunan pembangkit secara mandiri maupun kerjasama dengan investor.\n\nSaat ini PLN NP mengoperasikan pembangkit sebanyak 18 GW terdapat 6GW atau sekitar 30-40% merupakan EBT. Dalam pengembangan pembangkit EBT termasuk PLTS sudah dimulai melalui PLTS di Madura yang menjadi bagian dari proyek PLTS 100 GW yang dicanangkan presiden Prabowo Subianto.\n\nPLN NP menargetkan Kerjasama dengan investor dan perbankan serta produsen komponen peralatan PLTS untuk mempercepat proyek pengembangan PLTS termasuk PLTS Terapung Karangkates di Malang Jawa Timur yang akan beroperasi di Januari 2027.\n\nSeperti apa pengembangan pembangkit EBT di PLN NP? Selengkapnya simak dialog Crysania Suhartanto dengan Direktur Pengembangan Bisnis dan Niaga PT PLN Nusantara Power, Dwi Hartono dalam Squawk Box CNBC Indonesia (Selasa, 22/12/2026)",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "雅加达， CNBC 印度尼西亚 - 在2025-2026年发电业务计划（RUPTL）中，PT PLN（Persero）计划将发电能力增加至69.5吉瓦，其中76%来自可再生能源（EBT）。\n\nPT PLN Nusantara Power 通过独立建设和与投资者合作的方式，获得了19.8吉瓦的可再生能源项目配额，包括太阳能发电站（PLTS）、生物质发电站（PLTB）、水电站（PLTA）和其他可再生能源发电项目。\n\n目前，PLN NP 正在运营18吉瓦的发电能力，其中6吉瓦或约30-40%来自可再生能源。在可再生能源发电项目的开发中，包括太阳能发电站的开发已经启动，例如位于马杜拉的太阳能发电站，这是总统普拉博沃·苏比安托提出的100吉瓦太阳能发电站项目的一部分。\n\nPLN NP 计划与投资者、银行以及太阳能发电站设备制造商合作，加快太阳能发电站项目的开发，包括将于2027年1月投入运营的位于东爪哇马兰甘的浮动太阳能发电站Karangkates。\n\nPLN NP 的可再生能源发电项目开发进展如何？请参阅 CNBC 印度尼西亚 Squawk Box 节目中克里斯尼亚·苏哈尔塔诺与 PT PLN Nusantara Power 发展业务和销售总监迪威·哈通诺的对话（2026年12月22日星期二）。",
+      "tags": [
+        "PT PLN (Persero)",
+        "RUPTL 2025-2026"
+      ],
+      "entities": [
+        "PT PLN (Persero)",
+        "RUPTL 2025-2026",
+        "PLN Nusantara Power"
+      ],
+      "detail_points": [
+        "印尼电力公司PLN计划在相关-相关年间增加相关 GW的发电能力，其中相关来自可再生能源",
+        "PLN Nusantara Power获得相关 GW的可再生能源项目开发配额",
+        "PLN NP目前运营18 GW的发电能力，其中约30-40%为可再生能源",
+        "PLN NP计划通过与投资者和银行合作加速可再生能源项目开发"
+      ],
+      "direct_url": "https://www.cnbcindonesia.com/news/20261222090216-8-796213/video-transisi-energi-prabowo-pln-np-kebut-pembangkit-ebt-199-gw",
+      "related_sources": [
+        {
+          "source_name": "CNBC Indonesia 政经",
+          "url": "https://www.cnbcindonesia.com/news/20261222090216-8-796213/video-transisi-energi-prabowo-pln-np-kebut-pembangkit-ebt-199-gw"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "3fa256c1d31b3714"
+      ],
+      "local_image": "images/3fa256c1d31b3714.jpg"
+    },
+    {
+      "id": "d41c2078c5185bd5",
+      "url": "https://www.cnbcindonesia.com/market/20261222091555-17-796218/era-baru-bursa-mineral-ri-ojk-terbitkan-4-aturan-baru",
+      "source_id": "cnbc_id_market",
+      "source_name": "CNBC Indonesia 市场",
+      "lang": "id",
+      "raw_title": "Era Baru Bursa Mineral RI, OJK Terbitkan 4 Aturan Baru",
+      "raw_summary": "OJK terbitkan 4 PADK operasional Bursa Mineral dan Komoditas Strategis mulai 2027. Aturan ini agar transparansi dan kepastian hukum",
+      "image_url": "https://awsimages.detik.net.id/visual/2024/03/26/ilustrasi-ojk-cnbc-indonesiafaisal-rahman-1_169.jpeg?w=1200&q=90",
+      "published_at": "2026-12-22T02:18:40+00:00",
+      "fetched_at": "2026-12-22T03:20:46.656111+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "印尼金融服务管理局发布新法规以加强矿产市场准备",
+      "summary": "印尼金融服务管理局发布四项新法规，以加强矿产和战略商品市场的运营准备。",
+      "importance": 4,
+      "tags_json": "[\"OJK\", \"BMKS\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"OJK\", \"BMKS\"]",
+      "first_shown_date": null,
+      "body_text": "Jakarta, CNBC Indonesia - Otoritas Jasa Keuangan (OJK) menerbitkan empat Peraturan Anggota Dewan Komisioner (PADK) untuk memperkuat kesiapan operasional Bursa Mineral dan Komoditas Strategis (BMKS) yang dijadwalkan mulai beroperasi pada Januari 2027.\n\nPlt. Kepala Departemen Surveillance dan Kebijakan Sektor Jasa Keuangan Terintegrasi Wahyu Budi Satriyo mengatakan, keempat aturan tersebut diterbitkan sebagai ketentuan pelaksanaan Peraturan OJK (POJK) Nomor 16 Tahun 2026 tentang Penyelenggaraan Bursa Mineral dan Komoditas Strategis. Regulasi ini mencakup aspek perizinan, kelembagaan, penilaian kemampuan dan kepatutan pihak utama, hingga pengaturan produk yang dapat diperdagangkan melalui BMKS.\n\n\"OJK menetapkan keempat PADK tersebut pada 17 Desember 2026 dan memberlakukannya mulai 1 Januari 2027 untuk mendukung rencana operasionalisasi BMKS pada 4 Januari 2027,\" tulisnya dalam keterangan tertulis, Selasa (22/12/2026).\n\nDisebtkan bahwa, penerbitan aturan tersebut bertujuan memperkuat penyelenggaraan BMKS agar berlangsung secara teratur, wajar, transparan, dan akuntabel sekaligus memberikan kepastian hukum bagi penyelenggara maupun pelaku pasar.\n\nPenerbitan regulasi ini juga merupakan bagian dari pelaksanaan amanat Undang-Undang Nomor 4 Tahun 2026 tentang Perubahan atas Undang-Undang Nomor 4 Tahun 2023 tentang Pengembangan dan Penguatan Sektor Keuangan (UU P2SK). Dalam aturan tersebut, OJK mendapatkan mandat untuk melaksanakan pengaturan dan pengawasan transaksi pada BMKS.\n\nMelalui penguatan kerangka regulasi, OJK mendorong BMKS menjadi sarana perdagangan yang efisien dan transparan sekaligus mendukung pembentukan harga acuan mineral dan komoditas strategis Indonesia yang kredibel dan representatif.\n\nAdapun aturan pertama adalah PADK Nomor 24 Tahun 2026 tentang Perizinan Bursa, Lembaga Kliring, dan Lembaga Kustodian Elektronik dalam Bursa Mineral dan Komoditas Strategis. Aturan ini mengatur persyaratan dan tata cara pemberian izin usaha bagi Bursa, Lembaga Kliring (LK), serta Lembaga Kustodian Elektronik (LKE) sebagai infrastruktur utama penyelenggaraan BMKS.\n\n\"Ruang lingkup pengaturannya meliputi persyaratan permodalan, Pemegang Saham Pengendali (PSP), kepengurusan, penyusunan peraturan masing-masing penyelenggara, kelengkapan dokumen, hingga mekanisme pemrosesan permohonan izin usaha oleh OJK,\" ungkapnya.\n\nMelalui ketentuan tersebut, OJK ingin memastikan penyelenggara BMKS memiliki kapasitas keuangan, tata kelola, dan kesiapan operasional yang memadai untuk mendukung kelancaran perdagangan serta penyelesaian transaksi.\n\nKedua, PADK Nomor 25 Tahun 2026 tentang Penilaian Kemampuan dan Kepatutan bagi Pihak Utama Penyelenggara Bursa Mineral dan Komoditas Strategis.\n\nAturan ini mengatur mekanisme penilaian kemampuan dan kepatutan atau fit and proper test bagi calon PSP, calon anggota direksi, dan calon anggota dewan komisaris pada Bursa, LK, LKE, serta Perantara Perdagangan.\n\nDalam proses penilaian, OJK akan memperhatikan aspek integritas dan reputasi keuangan, kelayakan keuangan bagi calon PSP, serta kompetensi calon anggota direksi dan dewan komisaris.\n\n\"Pengaturan ini bertujuan untuk memastikan pihak utama penyelenggara BMKS memenuhi persyaratan k",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "雅加达， CNBC 印度尼西亚 - 印尼金融服务管理局（OJK）发布了四项委员会议员条例（PADK），以加强矿物和战略商品交易所（BMKS）的运营准备，BMKS 计划于2027年1月开始运营。\n\n印尼金融服务管理局整合金融服务监督部门代理负责人瓦胡伊·布迪·萨特约表示，这四项条例是执行OJK 2026年第16号条例关于矿物和战略商品交易所运营的规定。该条例涵盖了许可、机构、主体能力和正当性评估，以及通过BMKS可交易的产品规定。\n\n\"OJK 在2026年12月17日制定了这四项条例，并于2027年1月1日起生效，以支持BMKS于2027年1月4日的运营计划，\"他在一份声明中写道，周二（2026年12月22日）。\n\n声明指出，发布这些条例旨在加强BMKS的运营，使其能够定期、公正、透明和问责，同时为BMKS的运营者和市场参与者提供法律确定性。\n\n该条例的发布也是执行2026年第4号法律关于修改2023年第4号法律关于金融服务发展和加强法律（P2SK）法律的指示的一部分。根据该条例，OJK获得了对BMKS交易进行监管和监督的权力。\n\n通过加强法规框架，OJK 推动BMKS成为高效和透明的交易平台，同时支持形成可信且代表性的印尼矿物和战略商品的参考价格。\n\n第一个法规是2026年第24号矿产和战略商品交易所许可法令（PADK），该法令规定了矿产和战略商品交易所、清算机构和电子托管机构的许可条件和程序。\n\n\"该法规的适用范围包括资本要求、控股股东（PSP）、管理结构、各运营机构的规章制度、文件完整性以及OJK处理许可申请的机制，\"其表示。\n\n通过这些规定，OJK希望确保矿产和战略商品交易所的运营机构具备足够的财务能力、治理结构和运营准备，以支持交易的顺利进行和交易结算。\n\n第二个法规是2026年第25号矿产和战略商品交易所主要参与者能力与适当性评估法令（PADK），该法令规定了对矿产和战略商品交易所主要参与者控股股东（PSP）、董事候选人和监事会候选人的能力与适当性评估机制。\n\n在评估过程中，OJK将关注诚信和财务声誉、控股股东候选人的财务可行性以及董事和监事会候选人的专业能力。",
+      "tags": [
+        "OJK",
+        "BMKS"
+      ],
+      "entities": [
+        "OJK",
+        "BMKS"
+      ],
+      "detail_points": [
+        "印尼金融服务管理局OJK发布四项PADK以加强矿产市场准备",
+        "新法规将于2027年1月1日起生效，支持BMKS的运营",
+        "法规涵盖许可、机构、能力评估、市场参与者合规性及交易产品规则"
+      ],
+      "direct_url": "https://www.cnbcindonesia.com/market/20261222091555-17-796218/era-baru-bursa-mineral-ri-ojk-terbitkan-4-aturan-baru",
+      "related_sources": [
+        {
+          "source_name": "CNBC Indonesia 市场",
+          "url": "https://www.cnbcindonesia.com/market/20261222091555-17-796218/era-baru-bursa-mineral-ri-ojk-terbitkan-4-aturan-baru"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "d41c2078c5185bd5"
+      ],
+      "local_image": "images/d41c2078c5185bd5.jpg"
+    },
+    {
+      "id": "2406afad623a4ac8",
+      "url": "https://www.cnbcindonesia.com/news/20261222075430-4-796192/prabowo-siapkan-bansos-seumur-hidup-buat-lansia-penyandang-disabilitas",
+      "source_id": "cnbc_id_news",
+      "source_name": "CNBC Indonesia 政经",
+      "lang": "id",
+      "raw_title": "Prabowo Siapkan Bansos Seumur Hidup Buat Lansia-Penyandang Disabilitas",
+      "raw_summary": "Pemerintah memastikan bansos seumur hidup untuk lansia dan penyandang disabilitas, sementara KPM lainnya ditargetkan mandiri dalam lima tahun.",
+      "image_url": "https://awsimages.detik.net.id/visual/2025/11/13/menteri-sosial-saifullah-yusuf-gus-ipul-1763011038851_169.jpeg?w=1200&q=90",
+      "published_at": "2026-12-22T02:05:31+00:00",
+      "fetched_at": "2026-12-22T03:20:46.656111+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "society",
+      "title": "印尼将为老年人和残疾人提供终身社会援助",
+      "summary": "印尼社会事务部长表示，政府将为老年人和残疾人提供终身社会援助，这将作为特殊政策，不受经济自立五年期限限制。",
+      "importance": 4,
+      "tags_json": "[\"印尼社会事务部\", \"老年人\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.6,
+      "policy_flag": true,
+      "entities_json": "[\"印尼社会事务部\", \"老年人\", \"残疾人\"]",
+      "first_shown_date": null,
+      "body_text": "Jakarta, CNBC Indonesia - Menteri Sosial Saifullah Yusuf atau akrab disapa Gus Ipul memastikan pemerintah akan memberikan bantuan sosial (bansos) seumur hidup kepada kelompok lanjut usia (lansia) dan penyandang disabilitas.\n\nKebijakan tersebut menjadi pengecualian dari target pemerintah yang menginginkan keluarga penerima manfaat (KPM) bansos dapat mandiri secara ekonomi dalam kurun waktu paling lama lima tahun.\n\nDalam keterangan yang disampaikan melalui akun Instagram Sekretariat Kabinet, pemerintah menegaskan bahwa kelompok lansia dan penyandang disabilitas tidak masuk dalam target kemandirian tersebut.\n\n\"Penyandang disabilitas dan lansia dikecualikan dari target itu dan akan terus menerima bantuan seumur hidup,\" demikian keterangan dalam unggahan Sekretariat Kabinet, dikutip Selasa (22/12/2026).\n\nSementara itu, pemerintah tetap menargetkan keluarga penerima manfaat lainnya agar mampu mandiri secara ekonomi dalam waktu lima tahun.\n\n\"Pemerintah menargetkan setiap keluarga penerima manfaat bansos bisa mandiri dalam lima tahun,\" tulis Sekretariat Kabinet dalam unggahan tersebut.\n\nHal tersebut disampaikan dalam rangka Peringatan Hari Kesetiakawanan Sosial Nasional (HKSN) 2026 di Istora Senayan, Jakarta, Minggu (20/12/2026).\n\nSelain memastikan keberlanjutan bantuan, pemerintah juga berupaya meningkatkan ketepatan penyaluran bansos melalui integrasi dan sinkronisasi data penerima manfaat.\n\nData penerima bantuan yang berasal dari pemerintah pusat, pemerintah provinsi, hingga pemerintah kabupaten/kota akan disinkronkan bersama Badan Pusat Statistik (BPS) setiap tiga bulan.\n\n\"Agar bantuan tepat sasaran, data penerima dari pusat, provinsi, dan kabupaten/kota akan disinkronkan bersama BPS setiap tiga bulan,\" tulis Sekretariat Kabinet.\n\nLangkah tersebut dilakukan untuk memastikan bantuan sosial semakin tepat sasaran dan diterima oleh masyarakat yang benar-benar membutuhkan.\n\nSinkronisasi data secara berkala juga diharapkan dapat memperkuat akurasi basis data penerima manfaat sehingga penyaluran bantuan dapat berjalan lebih efektif.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "雅加达， CNBC印尼 - 社会事务部长赛福万·尤素夫（Saifullah Yusuf），人称Gus Ipul，确保政府将为老年人（lansia）和残疾人（disabilitas）提供终身社会援助（bantuan sosial，bansos）。\n\n该政策成为政府目标的例外，政府希望受益家庭（Keluarga Penerima Manfaat，KPM）在最多五年的时间内实现经济独立。\n\n在内阁秘书处通过Instagram账户发布的声明中，政府重申老年人和残疾人不在经济独立目标之内。\n\n“残疾人和老年人将被排除在这一目标之外，并将继续接受终身援助，”内阁秘书处在周二（2026年12月22日）发布的帖子中如此声明。\n\n与此同时，政府仍然希望其他受益家庭能够在五年内实现经济独立。\n\n“政府的目标是让每个受益家庭在五年内实现经济独立，”内阁秘书处在该帖子中写道。\n\n这一声明是在2026年12月20日雅加达伊索拉·塞纳扬举行的2026年全国团结日（HKSN）庆祝活动上发表的。\n\n除了确保援助的持续性，政府还努力通过数据整合和同步来提高援助发放的准确性。\n\n来自中央政府、省政府和县级政府的受助人数据将每三个月与印尼中央统计局（BPS）同步。\n\n\"为了使援助更精准，中央、省和县级的受助人数据将每三个月与BPS同步，\"内阁秘书处写道。\n\n此举旨在确保社会援助更加精准，并惠及真正需要帮助的人群。\n\n定期的数据同步也有助于加强受益人数据库的准确性，从而提高援助发放的效率。",
+      "tags": [
+        "印尼社会事务部",
+        "老年人"
+      ],
+      "entities": [
+        "印尼社会事务部",
+        "老年人",
+        "残疾人"
+      ],
+      "detail_points": [
+        "相关年公务员招聘报名人数突破相关万，移民和移民事务部最多",
+        "BKN表示将根据需求调整招聘计划"
+      ],
+      "direct_url": "https://www.cnbcindonesia.com/news/20261222075430-4-796192/prabowo-siapkan-bansos-seumur-hidup-buat-lansia-penyandang-disabilitas",
+      "related_sources": [
+        {
+          "source_name": "CNBC Indonesia 政经",
+          "url": "https://www.cnbcindonesia.com/news/20261222075430-4-796192/prabowo-siapkan-bansos-seumur-hidup-buat-lansia-penyandang-disabilitas"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "2406afad623a4ac8"
+      ],
+      "local_image": "images/2406afad623a4ac8.jpg"
+    },
+    {
+      "id": "ce9c5a81420bb56a",
+      "url": "https://www.cnbcindonesia.com/news/20261222073407-4-796190/airlangga-menkeu-bos-bi-ojk-menghadap-prabowo-ini-isi-rapatnya",
+      "source_id": "cnbc_id_news",
+      "source_name": "CNBC Indonesia 政经",
+      "lang": "id",
+      "raw_title": "Airlangga, Menkeu, Bos BI dan OJK Menghadap Prabowo, Ini Isi Rapatnya",
+      "raw_summary": "Pertemuan Prabowo dengan pejabat ekonomi membahas perekonomian nasional dan kebijakan 2027. Airlangga menekankan pentingnya koordinasi antarlembaga.",
+      "image_url": "https://awsimages.detik.net.id/visual/2026/12/22/menko-perekonomian-airlangga-hartarto-menghadiri-pertemuan-bersama-bapak-presiden-prabowo-subianto-bapak-wakil-presiden-amran--1797897664108_169.png?w=1200&q=90",
+      "published_at": "2026-12-22T01:45:09+00:00",
+      "fetched_at": "2026-12-22T03:20:46.656111+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "politics",
+      "title": "印尼经济部长等官员向普拉博沃汇报经济情况",
+      "summary": "印尼经济部长等官员向总统普拉博沃汇报了经济情况，并讨论了2027年的经济政策。",
+      "importance": 4,
+      "tags_json": "[\"普拉博沃\", \"印尼经济部长\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"普拉博沃\", \"印尼经济部长\", \"Airlangga Hartarto\"]",
+      "first_shown_date": null,
+      "body_text": "Jakarta, CNBC Indonesia - Presiden Prabowo Subianto mengumpulkan sejumlah pejabat ekonomi Kabinet Merah Putih di kediamannya di Hambalang, Bogor, Jawa Barat, Senin (21/12/2026). Pertemuan tersebut membahas perkembangan terkini perekonomian nasional menjelang akhir tahun sekaligus persiapan kebijakan ekonomi untuk 2027.\n\nMenteri Koordinator Bidang Perekonomian Airlangga Hartarto mengungkapkan, dalam pertemuan tersebut dirinya bersama Menteri Keuangan, Gubernur Bank Indonesia (BI), dan Ketua Dewan Komisioner Otoritas Jasa Keuangan (OJK) menyampaikan perkembangan terbaru perekonomian nasional kepada Presiden.\n\nHal tersebut disampaikan Airlangga melalui unggahan akun Instagram resminya @airlanggahartarto_official, Senin (21/12/2026).\n\n\"Dalam pertemuan ini, saya bersama Menteri Keuangan, Gubernur Bank Indonesia, dan Ketua Dewan Komisioner OJK menyampaikan perkembangan terkini perekonomian nasional menjelang akhir tahun 2026,\" tulis Airlangga.\n\nAirlangga mengatakan, Prabowo menekankan pentingnya koordinasi dan sinergi antarlembaga untuk menjaga stabilitas ekonomi sekaligus mengantisipasi dinamika perekonomian global dan domestik.\n\nMemasuki 2027, Presiden juga meminta agar berbagai kebijakan ekonomi dipersiapkan secara matang dan terukur. Hal ini diperlukan untuk menjaga momentum pertumbuhan sekaligus memastikan kebijakan pemerintah memberikan manfaat bagi masyarakat.\n\n\"Memasuki tahun 2027, berbagai kebijakan ekonomi perlu dipersiapkan secara matang dan terukur agar mampu menjaga momentum pertumbuhan serta memberikan manfaat nyata bagi masyarakat,\" tulis Airlangga.\n\nPertemuan tersebut berlangsung di tengah pembahasan pemerintah mengenai arah kebijakan subsidi dan kompensasi energi dalam APBN 2027.\n\nSebelumnya, Sekretaris Kementerian Koordinator Bidang Perekonomian Susiwijono Moegiarso mengungkapkan bahwa Airlangga telah melaporkan perkembangan anggaran subsidi dan kompensasi energi kepada Presiden Prabowo.\n\nSusiwijono menyebut, kebijakan energi untuk tahun depan, termasuk kemungkinan penyesuaian harga BBM bersubsidi, turut menjadi pembahasan dalam pertemuan di Hambalang.\n\n\"Jadi untuk yang kebijakan energi khususnya subsidi kompensasi, saya kira Pak Menko sudah melaporkan Bapak Presiden, kita tinggal tunggu nanti pelaksanaannya di tahun depan,\" kata Susiwijono, Senin (21/12/2026).\n\nMeski demikian, pemerintah belum mengumumkan keputusan final terkait kebijakan harga BBM bersubsidi maupun skema subsidi dan kompensasi energi untuk 2027.\n\nSelain Airlangga, pertemuan tersebut juga dihadiri Wakil Presiden Andi Amran Sulaiman, Gubernur BI Destry Damayanti, Menteri Keuangan Suahasil Nazara, Ketua Dewan Komisioner OJK Friderica Widyasari Dewi, Menteri PPN/Kepala Bappenas Rachmat Pambudi, serta sejumlah menteri dan pejabat lainnya.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "雅加达， CNBC 印度尼西亚 - 印尼总统普拉博沃·苏比安托于2026年12月21日在位于西爪哇省邦加的红白内阁官邸召集了部分经济部长级官员。此次会议讨论了年末前的经济最新发展情况以及2027年的经济政策准备情况。\n\n经济统筹部长艾尔朗加·哈塔托在会议中表示，他与财政部长、印尼央行行长以及金融服务管理局主席共同向总统汇报了最新的国内经济情况。\n\n艾尔朗加通过其官方Instagram账号@airlanggahartarto_official于2026年12月21日发布了上述内容。\n\n\"在此次会议中，我和财政部长、印尼央行行长以及金融服务管理局主席向总统汇报了2026年末的最新经济情况。\" 艾尔朗加写道。\n\n艾尔朗加指出，普拉博沃强调了各部门之间的协调与协同作用的重要性，以维护经济稳定并应对国内外经济动态。\n\n进入2027年，普拉博沃也要求各部门需精心准备各项经济政策，以保持经济增长势头，并确保政府政策惠及民众。\n\n“在2027年到来之际，需要精心且有条不紊地准备各种经济政策，以保持经济增长的势头，并为民众带来实际利益，”Airlangga如是写道。\n\n此次会面正值政府讨论2027年财政预算中能源补贴和补偿政策方向之时。\n\n此前，经济统筹部长特使苏西诺·穆加罗索透露，Airlangga已经向总统普拉博沃汇报了能源补贴和补偿预算的进展情况。\n\n苏西诺表示，明年的能源政策，包括可能调整补贴汽油价格，都在Hambalang的会面讨论之列。“所以关于能源政策，特别是补贴补偿政策，部长已经向总统汇报了，我们只需等待明年的实施情况，”苏西诺在2026年12月21日表示。\n\n尽管如此，政府尚未就补贴汽油价格政策或2027年的能源补贴和补偿方案做出最终决定。",
+      "tags": [
+        "普拉博沃",
+        "印尼经济部长"
+      ],
+      "entities": [
+        "普拉博沃",
+        "印尼经济部长",
+        "Airlangga Hartarto"
+      ],
+      "detail_points": [],
+      "direct_url": "https://www.cnbcindonesia.com/news/20261222073407-4-796190/airlangga-menkeu-bos-bi-ojk-menghadap-prabowo-ini-isi-rapatnya",
+      "related_sources": [
+        {
+          "source_name": "CNBC Indonesia 政经",
+          "url": "https://www.cnbcindonesia.com/news/20261222073407-4-796190/airlangga-menkeu-bos-bi-ojk-menghadap-prabowo-ini-isi-rapatnya"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "ce9c5a81420bb56a"
+      ],
+      "local_image": "images/ce9c5a81420bb56a.jpg"
+    },
+    {
+      "id": "d88686fc9c5b8249",
+      "url": "https://www.cnbcindonesia.com/news/20261222064558-4-796181/deadline-pendaftaran-diperpanjang-cpns-2026-diserbu-32-juta-pelamar",
+      "source_id": "cnbc_id_news",
+      "source_name": "CNBC Indonesia 政经",
+      "lang": "id",
+      "raw_title": "Deadline Pendaftaran Diperpanjang, CPNS 2026 Diserbu 3,2 Juta Pelamar",
+      "raw_summary": "Antusiasme tinggi dalam seleksi CPNS 2026, dengan 3,2 juta pelamar. BKN perpanjang pendaftaran hingga 27 Desember 2026 untuk memenuhi permintaan instansi.",
+      "image_url": "https://awsimages.detik.net.id/visual/2024/10/25/sejumlah-peserta-mengikuti-tes-seleksi-kompetensi-dasar-skd-calon-pegawai-negeri-sipil-cpns-2024-formasi-kementerian-kesehatan-17_169.jpeg?w=1200&q=90",
+      "published_at": "2026-12-22T01:30:07+00:00",
+      "fetched_at": "2026-12-22T03:20:46.656111+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "politics",
+      "title": "印尼 2026 年公务员招聘报名人数突破 320 万",
+      "summary": "印尼公务员招聘报名人数截至 相关 年 相关 月 相关 日上午 相关 点已达 相关,相关 人，其中 相关,相关 人已完成报名。",
+      "importance": 4,
+      "tags_json": "[\"BKN\", \"CPNS 2026\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.7,
+      "policy_flag": true,
+      "entities_json": "[\"BKN\", \"CPNS 2026\"]",
+      "first_shown_date": null,
+      "body_text": "Jakarta, CNBC Indonesia - Antusiasme masyarakat mengikuti seleksi Calon Pegawai Negeri Sipil (CPNS) 2026 terbilang tinggi. Badan Kepegawaian Negara (BKN) mencatat jumlah pelamar yang telah memilih formasi mencapai 3.217.145 orang hingga 21 Desember 2026 pukul 08.00 WIB.\n\nDari jumlah tersebut, sebanyak 2.577.727 pelamar telah menyelesaikan proses pendaftaran atau melakukan submit. Dengan demikian, masih terdapat sekitar 639.418 pelamar yang telah memilih formasi tetapi belum menyelesaikan pendaftaran.\n\nBerdasarkan data BKN, Kementerian Kehutanan menjadi instansi dengan jumlah pelamar terbanyak, yakni mencapai 509.039 orang. Dari jumlah tersebut, sebanyak 404.983 pelamar telah menyelesaikan pendaftaran.\n\nPosisi kedua ditempati Kementerian Imigrasi dan Pemasyarakatan dengan 420.836 pelamar, diikuti Badan Pusat Statistik (BPS) sebanyak 301.571 pelamar.\n\nSelanjutnya, Kementerian Hukum mencatat 295.232 pelamar dan Kementerian Hak Asasi Manusia sebanyak 207.855 pelamar.\n\nBerikut daftar 10 instansi dengan jumlah pelamar CPNS 2026 terbanyak berdasarkan data BKN per 21 Desember 2026 pukul 08.00 WIB:\n\nKementerian Imigrasi dan Pemasyarakatan\n\nKementerian Pendidikan Dasar dan Menengah\n\nKementerian Pendidikan Tinggi, Sains, dan Teknologi\n\nBadan Pengawasan Keuangan dan Pembangunan\n\nDi tengah tingginya animo masyarakat, BKN bersama Panitia Seleksi Nasional (Panselnas) memutuskan memperpanjang masa pendaftaran CPNS 2026 hingga 27 Desember 2026. Sebelumnya, pendaftaran dijadwalkan berakhir pada 21 Desember 2026.\n\nKepala BKN Prof. Zudan mengatakan keputusan tersebut diambil setelah pemerintah mencermati tingginya animo pendaftar yang melakukan submit serta permintaan dari instansi yang mendapatkan formasi.\n\n\"Setelah mencermati permintaan dari instansi yang mendapatkan formasi dan tingginya animo pendaftar yang melakukan submit pada hari ini, kami di BKN bersama Panselnas memberikan penyesuaian jadwal pendaftaran CPNS 2026. Yang semula berakhir tanggal 21 Desember, kini diberikan tambahan waktu sampai dengan 27 Desember 2026,\" ujar Zudan dalam keterangan resmi BKN, Senin (21/12/2026).\n\nZudan pun mengimbau para pelamar agar segera melengkapi seluruh dokumen dan persyaratan pendaftaran. Dia meminta peserta tidak menunggu hingga detik-detik terakhir untuk menyelesaikan proses pendaftaran.\n\n\"Kepada adik-adik semua, para pelamar CPNS 2026, saya minta segera melengkapi seluruh persyaratan dan memenuhi ketentuan yang diminta dalam pendaftaran. Jangan menunggu sampai detik-detik terakhir untuk melakukan submit,\" tegasnya.\n\nBKN mengajak seluruh calon pelamar memanfaatkan tambahan waktu tersebut dengan mencermati formasi, kualifikasi pendidikan, serta persyaratan pada instansi yang dituju. Pendaftaran dilakukan melalui portal resmi SSCASN BKN.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "雅加达， CNBC 印度尼西亚 - 2026 年公务员招聘（CPNS）的报名热情非常高。截至 2026 年 12 月 21 日上午 08:00，国家公务员局（BKN）记录的报名人数已达到 3,217,145 人。\n\n其中，有 2,577,727 名报名者已经完成了注册流程或提交了申请。因此，仍有大约 639,418 名报名者选择了职位但尚未完成注册流程。\n\n根据 BKN 的数据，林业部是报名人数最多的机构，达到了 509,039 人。其中，有 404,983 人已经完成了注册流程。\n\n移民与监狱部以 420,836 人的报名人数位居第二，其次是中央统计局（BPS），报名人数为 301,571 人。\n\n随后，司法部记录了 295,232 名报名者，人权部则有 207,855 名报名者。\n\n以下是截至 2026 年 12 月 21 日上午 08:00，根据 BKN 数据的 2026 年 CPNS 报名人数最多的前 10 个机构列表：\n\n移民与监狱部\n\n基础与中等教育部长部\n\n高等教育、科学与技术部\n\n财政与发展规划监督机构\n\n在民众热情高涨的情况下，公务员招聘委员会（BKN）与全国选拔委员会（Panselnas）决定将 2026 年公务员招聘（CPNS）的报名截止日期延长至 2026 年 12 月 27 日。此前，报名原定于 2026 年 12 月 21 日截止。\n\nBKN 主席 Zudan 教授表示，这一决定是在政府注意到提交报名人数高涨以及收到有职位空缺的机构请求后作出的。",
+      "tags": [
+        "BKN",
+        "CPNS 2026"
+      ],
+      "entities": [
+        "BKN",
+        "CPNS 2026"
+      ],
+      "detail_points": [],
+      "direct_url": "https://www.cnbcindonesia.com/news/20261222064558-4-796181/deadline-pendaftaran-diperpanjang-cpns-2026-diserbu-32-juta-pelamar",
+      "related_sources": [
+        {
+          "source_name": "CNBC Indonesia 政经",
+          "url": "https://www.cnbcindonesia.com/news/20261222064558-4-796181/deadline-pendaftaran-diperpanjang-cpns-2026-diserbu-32-juta-pelamar"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "d88686fc9c5b8249",
+        "64d4f5c503bd64d9"
+      ],
+      "local_image": "images/d88686fc9c5b8249.jpg"
+    },
+    {
+      "id": "81850428b902cf1e",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOcmYzZndTbVBIV1F5TGVBdXE5YlBOUC00U0ZWNHRKWFZOMWlWX2lCUE9YQ1ZDS3pyNmY2bzBXNmZUdm9yOWItZVNpWENBcmFNTTloRXRWbnMyeXRlZHZoMW56N19PQ3dnaTBqTURTNzVHRDZLZzlqcHpnWklVYnZZSkdrNV9MWV9FcHlGV0R5ank0VXkxSkZZU3IyYWZkRUFqYzJOODU3RVNiRzYyWk1pMjZtZk1VODlOVHE5Vi1BQkFIZ3FVbDI3SF83QnNmcTRXak5VbUdJRndxUGMwX3E0QzF3?oc=5",
+      "source_id": "gnews_en_trade",
+      "source_name": "The Business Times",
+      "lang": "en",
+      "raw_title": "Plantation stocks could rise on higher palm oil prices in 2027, but regulatory risks loom",
+      "raw_summary": "",
+      "image_url": "https://www.bing.com/th?id=ONUT.fU-ebXDTB8-vBc0G_TVGtQ&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-21T23:00:00+00:00",
+      "fetched_at": "2026-12-22T03:20:46.656111+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "棕榈油价格上涨可能推动种植园股票上涨，但监管风险存在",
+      "summary": "分析师认为2027年棕榈油价格上涨可能推动种植园股票上涨，但监管风险仍然存在。",
+      "importance": 4,
+      "tags_json": "[\"棕榈油\", \"种植园股票\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"棕榈油\", \"种植园股票\", \"监管风险\"]",
+      "first_shown_date": null,
+      "body_text": "[SINGAPORE] Supply constraints in the palm oil sector, largely caused by the El Nino weather phenomenon, are expected to support higher crude palm oil (CPO) prices in 2027, but analysts are divided on how much regulatory uncertainty will weigh on Singapore-listed plantation stocks.\n\nBeyond demand and supply dynamics and the prospect of stronger earnings supporting share prices, some have flagged regulatory and reputational risks as the main obstacles to a sector rerating, leaving plantation stocks under pressure in 2027.\n\nAfter reaching multi-year highs earlier in 2026 on the back of strong CPO prices – which were driven by higher demand in the first half of the year and low inventory later – share prices plunged in October.\n\nThat was as several companies were probed by the Singapore government over suspected links to fires in Indonesia that had contributed to the worst haze episode the city-state had experienced in nearly a decade.\n\nCPO prices have come down from their peak in August, due to record-high inventories in Malaysia, uneven import demand and softer crude oil and natural gas prices that eased demand for biodiesel alternatives produced from palm oil.\n\nPalm oil went from a high of about RM5,000 (US$1,200) per tonne in August to trading at about RM4,300 per tonne in November.\n\nBut analysts are expecting CPO prices to rise in 2027 as the supply glut eases and production yields drop as a result of El Nino. OCBC is expecting up to RM4,500 per tonne, while Macquarie’s forecast is RM4,750 per tonne.\n\nBesides weather-related production losses, higher domestic consumption of biodiesel in Indonesia is also expected to contribute to tightening of global palm oil availability, said analysts. This is a result of Indonesia’s mandate to have a higher proportion of palm oil blended in biodiesel that came into effect in mid-2026.\n\nBMI forecasts domestic palm oil consumption in Indonesia to increase by 2.4 per cent year on year to 23.4 million tonnes in 2027.\n\nWith Malaysia and Indonesia accounting for more than 80 per cent of global palm oil exports, production disruptions in either market could materially weigh on export availability, said Ong Bin Hui, commodities analyst at BMI, a unit under ratings agency Fitch Solutions.\n\n“Importantly, the impact on production will likely emerge progressively through 2027 rather than immediately, reflecting the biological lag between weather disruptions and oil palm yields,” she added.\n\nAmanda Foo, research analyst at Macquarie, noted that the slower growth of oil palms to reach the productive stage also leaves the industry with less scope to offset weather-related yield losses than in previous cycles.\n\n“Historically, planters have participated in CPO price rallies, and we believe a sustained improvement in CPO prices could drive share-price appreciation ahead of a recovery in reported earnings. We see the recent correction as an opportunity to position ahead of this potential inflection,” she added.\n\nBetween September and October, Singapore was blanketed by thick clouds of smoke, casting a pall over major events such as the Formula 1 night race.\n\nAt one point within this two-month period, the 24-hour Pollutant",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/plantation-stocks-could-rise-higher-palm-oil-prices-2027-regulatory-risks-loom?utm_source=msn-news&utm_medium=cf-syn",
+      "body_zh": "[新加坡] 棕榈油供应受限，主要由厄尔尼诺天气现象引起，预计将在2027年支撑原棕榈油（CPO）价格，但分析师对监管不确定性将对新加坡上市种植园股票造成多大影响意见不一。\n\n除了供需动态和强劲收益支持股价上涨之外，一些人指出监管和声誉风险是阻碍行业重估的主要障碍，导致2027年种植园股票承压。\n\n在2026年上半年强劲需求和下半年库存较低推动CPO价格达到多年高位之后，股价在10月大幅下跌。\n\n当时，多家公司因涉嫌与印尼火灾有关而受到新加坡政府调查，这些火灾导致该城市近十年来最严重的雾霾事件。\n\n由于马来西亚库存创纪录高位、进口需求不均以及原油和天然气价格走软降低了对棕榈油衍生生物柴油的需求，CPO价格从8月的峰值回落。\n\n棕榈油价格从8月的每吨约5000令吉（约合1200美元）降至11月的每吨约4300令吉。\n\n但分析师预计，随着供应过剩缓解以及由于厄尔尼诺现象导致产量下降，棕榈油价格在2027年将上涨。OCBC预计棕榈油价格将达到每吨4500令吉，而Macquarie的预测为每吨4750令吉。\n\n除了天气相关的生产损失外，分析师还预计印尼国内生物柴油消费量的增加也将导致全球棕榈油供应趋紧。这主要是由于印尼从2026年中开始实施的生物柴油中棕榈油配比提高的强制性规定。\n\nBMI预计印尼国内棕榈油消费量将在2027年同比增长2.4%，达到2340万吨。\n\n由于马来西亚和印尼占全球棕榈油出口量的80%以上，任何市场的生产中断都可能显著影响出口供应，BMI商品分析师翁斌惠表示。\n\n她补充说：“重要的是，生产影响将逐步在2027年显现，而不是立即显现，这反映了天气干扰与油棕产量之间的生物学滞后。”\n\nMacquarie研究分析师Amanda Foo指出，油棕树生长速度较慢，达到生产阶段的时间也更长，这使得行业在应对天气相关产量损失时的缓冲空间比以往周期要小。",
+      "tags": [
+        "棕榈油",
+        "种植园股票"
+      ],
+      "entities": [
+        "棕榈油",
+        "种植园股票",
+        "监管风险"
+      ],
+      "detail_points": [
+        "棕榈油供应受限可能推动2027年价格上升，但监管风险可能抑制新加坡上市种植园股票表现",
+        "CPO价格从8月的每吨5000令吉降至11月的每吨4300令吉",
+        "分析师预计2027年CPO价格将因供需关系改善而上涨至每吨4500至4750令吉之间"
+      ],
+      "direct_url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/plantation-stocks-could-rise-higher-palm-oil-prices-2027-regulatory-risks-loom?utm_source=msn-news&utm_medium=cf-syn",
+      "related_sources": [
+        {
+          "source_name": "The Business Times",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOcmYzZndTbVBIV1F5TGVBdXE5YlBOUC00U0ZWNHRKWFZOMWlWX2lCUE9YQ1ZDS3pyNmY2bzBXNmZUdm9yOWItZVNpWENBcmFNTTloRXRWbnMyeXRlZHZoMW56N19PQ3dnaTBqTURTNzVHRDZLZzlqcHpnWklVYnZZSkdrNV9MWV9FcHlGV0R5ank0VXkxSkZZU3IyYWZkRUFqYzJOODU3RVNiRzYyWk1pMjZtZk1VODlOVHE5Vi1BQkFIZ3FVbDI3SF83QnNmcTRXak5VbUdJRndxUGMwX3E0QzF3?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "81850428b902cf1e"
+      ],
+      "local_image": "images/81850428b902cf1e.jpg"
+    },
+    {
+      "id": "0cbda0db9f9bc679",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNakVmZnM3dnpETmVENzBNd05qTDIxVnpEV0Zsc3MzU3R4b3RJc3B4ZUQzSWNyU2lXSDFoamozTTZrM2RrRUU2cEVOVTJKT1NsTGhHWGpDQUVuWXNWbmwzcThIWjd4MjZwVFFXenlpLThFREg5UWJjc1FBTGNxOTBabXNPUnlFbkQ1VDhHX0RIUjJNUVVkai1OTXpMQlJvZEVYOWZ4T0lnZ0w?oc=5",
+      "source_id": "gnews_en_trade",
+      "source_name": "Borneo Bulletin",
+      "lang": "en",
+      "raw_title": "Indonesia expects free trade deal with EAEU to take effect before year-end",
+      "raw_summary": "",
+      "image_url": "https://www.bing.com/th?id=ONUT.DLoiRXUE4XBD2EMuncze_w&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-21T21:05:35+00:00",
+      "fetched_at": "2026-12-22T03:20:46.656111+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "印尼经济：与EAEU自由贸易协定",
+      "summary": "印尼预计在年底前与EAEU达成自由贸易协定。",
+      "importance": 4,
+      "tags_json": "[\"Indonesia\", \"EAEU\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.7,
+      "policy_flag": true,
+      "entities_json": "[\"Indonesia\", \"EAEU\", \"free trade deal\"]",
+      "first_shown_date": null,
+      "body_text": "JAKARTA (Bernama-Sputnik/RIA Novosti): Indonesia expects the free trade agreement with the Eurasian Economic Union (EAEU) to enter into force before the end of 2026, according to materials from the Southeast Asian country's Coordinating Ministry for Economic Affairs, reported Sputnik/RIA Novosti.\n\n\"The agreement is planned to enter into force by the end of 2026 or, if possible, earlier,\" the document, dated December and reviewed by RIA Novosti, said.\n\nUnder Article 15.3 of the agreement, it takes effect on the first day of the second month after the parties exchange written notifications on completing domestic procedures. If notifications are exchanged in December, it would take effect on Feb 1, 2027.\n\nThe EAEU-Indonesia free trade agreement was signed on Dec 21, 2025, in St. Petersburg on the sidelines of the Supreme Eurasian Economic Council meeting. Russian President Vladimir Putin signed the ratification law on May 25, 2026.\n\nEAEU Trade Minister Andrei Slepnev has said that the agreement would cut Indonesia's average duty on imports from EAEU countries from 10.2 per cent to 2 per cent and could double its trade turnover within three to five years. -- BERNAMA-SPUTNIK/RIA NOVOSTI\n\nNote : API is calculated based on 24hr running average of the most dominant parameter.\n\nSource: Department of Environment, Malaysia",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/21/indonesia-expects-free-trade-deal-with-eaeu-to-take-effect-before-year-end",
+      "body_zh": "雅加达（Bernama-Sputnik/RIA 新闻社）：据东南亚国家经济统筹部长办公室提供的材料，印尼预计与欧亚经济联盟（EAEU）的自由贸易协定将在2026年底前生效，RIA 新闻社报道了这一消息。\n\n“协定计划在2026年底前生效，如果可能的话，会更早生效，”该文件日期为12月，RIA 新闻社查阅后报道了这一内容。”\n\n根据协定第15.3条，协定在双方交换完成国内程序的通知后第二个月的第一天生效。如果通知在12月交换，协定将在2027年2月1日生效。”\n\n印尼与欧亚经济联盟的自由贸易协定于2025年12月21日在圣彼得堡签署，当时正值最高欧亚经济理事会会议期间。俄罗斯总统弗拉基米尔·普京于2026年5月25日签署了批准该协定的法律。”\n\n欧亚经济联盟贸易部长安德烈·斯列普尼夫表示，该协定将使印尼对欧亚经济联盟国家的平均进口关税从10.2%降至2%，并在三到五年内使双边贸易额翻一番。——Bernama-Sputnik/RIA 新闻社\n\n注：API 是基于24小时运行平均值的最主导参数计算得出的。\n\n来源：马来西亚环境部",
+      "tags": [
+        "Indonesia",
+        "EAEU"
+      ],
+      "entities": [
+        "Indonesia",
+        "EAEU",
+        "free trade deal"
+      ],
+      "detail_points": [
+        "印尼预计与EAEU的自由贸易协定将于2026年底前生效",
+        "协定将使印尼从EAEU国家的平均进口关税从10.2%降至2%",
+        "协定有望在3至5年内使印尼与EAEU的贸易额翻倍"
+      ],
+      "direct_url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/21/indonesia-expects-free-trade-deal-with-eaeu-to-take-effect-before-year-end",
+      "related_sources": [
+        {
+          "source_name": "Borneo Bulletin",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNakVmZnM3dnpETmVENzBNd05qTDIxVnpEV0Zsc3MzU3R4b3RJc3B4ZUQzSWNyU2lXSDFoamozTTZrM2RrRUU2cEVOVTJKT1NsTGhHWGpDQUVuWXNWbmwzcThIWjd4MjZwVFFXenlpLThFREg5UWJjc1FBTGNxOTBabXNPUnlFbkQ1VDhHX0RIUjJNUVVkai1OTXpMQlJvZEVYOWZ4T0lnZ0w?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "0cbda0db9f9bc679"
+      ],
+      "local_image": "images/0cbda0db9f9bc679.jpg"
+    },
     {
       "id": "ff751940ce23c777",
       "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNS3c1X0tlMm5BbHg4RFBEZkdVWVpiYUhpdThmMWozd0d2UXl2dGFXZWhsSk1LQ2NQUGdYLW9qUFpaM3VZd1pSUUhhZmZJVXVlNElkbjF5R2R3a0I5bm1vWGV4ekV0V05vZnRXQjBQRGJLSmZzYVFQa1VCaVA4eHlfU0JSUG1uRmR2QXkxOE9Vek03cElMelRaMTN0SGgtcjVydWxVa3Njemp5MmZ2OWpDY2pScjhmMDdDS2JkQ3ZGdTBmVDBGOFdWWFlKTzU1X1lUM0txblpCOEtlMzR3TENHNWxLODdXNEtYeklQbEY2bHQzR1czNXNkTTBvTHVmNF9OMkQwTGpvdHlwY2pka2VwdkRRRldVLWNKOWJmUVFzZ0M?oc=5",
@@ -231,7 +687,7 @@
       "sentiment_score": 0.5,
       "policy_flag": true,
       "entities_json": "[\"印尼\", \"外资公司\", \"最低实缴资本\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-22",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -285,10 +741,10 @@
       "sentiment_score": 0.5,
       "policy_flag": true,
       "entities_json": "[\"印尼经济统筹部\", \"印尼政府\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-22",
       "body_text": "The Coordinating Ministry for Economic Affairs has confirmed that the Indonesian government will roll out various incentives for the middle class in 2027 to ...",
       "summary_basis": "snippet",
-      "detail_zh": "",
+      "detail_zh": "[\"印尼政府计划在2027年推出针对中产阶级的激励措施\", \"将涵盖经济领域以促进中产阶级发展\"]",
       "resolved_url": "",
       "body_zh": "经济统筹部长办公室已确认，印尼政府将在2027年推出针对中产阶级的各种激励措施，以...",
       "tags": [
@@ -317,168 +773,827 @@
       "local_image": "images/bb717e9d50dcfdbf.jpg"
     },
     {
-      "id": "04e54f7c1f6b55b1",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPY2FQNFY4Vmo0ZnA3bnlWVDgxelAtNG41LWs0blVSLVRXbFBmakhpVWR6a214NE05LXFSWFdKOVZBdUJTUzZBTWtUbWJxcmpzYld0MzU4RnFWeWVlWTF4eHA4R2JQajZzYkFCYlozeDQ5ZmtYdmZHdC1GTWM5UjRld201Y1otR2lCNWF4UVNfTXVKWVdJdmZ1bA?oc=5",
-      "source_id": "gnews_en_trade",
-      "source_name": "Retail News Asia",
-      "lang": "en",
-      "raw_title": "Jaecoo Faces Consumer Backlash In Indonesia Over J5 EV Chip Specs",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-21T19:21:23+00:00",
-      "fetched_at": "2026-12-21T19:39:11.666675+00:00",
+      "id": "a1c68da378e6c469",
+      "url": "https://www.cnbcindonesia.com/news/20261222100223-4-796240/digabung-koperasi-desa-merah-putih-ini-prioritas-dana-desa-2027",
+      "source_id": "cnbc_id_news",
+      "source_name": "CNBC Indonesia 政经",
+      "lang": "id",
+      "raw_title": "Digabung Koperasi Desa Merah Putih, Ini Prioritas Dana Desa 2027",
+      "raw_summary": "Pemerintah melakukan harmonisasi dan pemantapan penggunaan Dana Desa pada 2027.",
+      "image_url": "https://awsimages.detik.net.id/visual/2026/06/22/salah-satu-program-prioritas-pemerintahan-prabowo-gibran-adalah-koperasi-desakelurahan-merah-putih-kdmp-terus-dipercepat-penge-1782102586809_169.jpeg?w=1200&q=90",
+      "published_at": "2026-12-22T03:10:23+00:00",
+      "fetched_at": "2026-12-22T03:20:46.656111+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "society",
+      "title": "印尼调整2027年村级基金使用规则",
+      "summary": "印尼政府计划在2027年将村级基金分为常规村级基金、支持红白村合作社基金和村庄激励基金，总额达77万亿印尼盾。",
+      "importance": 3,
+      "tags_json": "[\"Dana Desa\", \"Koperasi Desa Merah Putih\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"Dana Desa\", \"Koperasi Desa Merah Putih\", \"Insentif Desa\"]",
+      "first_shown_date": null,
+      "body_text": "Jakarta, CNBC Indonesia - Pemerintah melakukan harmonisasi dan pemantapan penggunaan Dana Desa pada 2027. Dalam rancangan aturan terbaru, alokasi Dana Desa dibagi menjadi tiga komponen, yakni Dana Desa reguler, Dana Desa untuk mendukung Koperasi Desa Merah Putih (KDMP), serta Insentif Desa dengan total Rp77 triliun.\n\nSementara dukungan terhadap KDMP, yaitu Rp51 triliun secara khusus diarahkan untuk membayar angsuran pokok beserta bunga, margin, atau bagi hasil atas pembiayaan pembangunan gerai, pergudangan, dan kelengkapan koperasi yang telah diserahterimakan kepada pemerintah desa.\n\nRencana tersebut tertuang dalam Rancangan Peraturan Menteri Desa dan Pembangunan Daerah Tertinggal (RPermendes PDT) tentang Petunjuk Operasional atas Fokus Penggunaan Dana Desa Tahun 2027\n\n\"Secara khusus, dukungan bagi KDMP diarahkan untuk pembayaran angsuran pokok beserta bunga, margin, atau bagi hasil atas pembiayaan percepatan pembangunan fisik gerai, pergudangan, dan kelengkapan koperasi yang telah diserahterimakan kepada Pemerintah Desa,\" menurut keterangan DJPP Kemenkum, dikutip Selasa (22/12/2026).\n\nPenyusunan regulasi tersebut merupakan tindak lanjut amanat Pasal 71 ayat (4) Peraturan Pemerintah Nomor 37 Tahun 2023 tentang Pengelolaan Transfer ke Daerah. Aturan ini disiapkan untuk memberikan pedoman operasional penggunaan Dana Desa agar selaras dengan prioritas pembangunan nasional.\n\nAdapun fokus penggunaan yang diatur dalam RPermendes PDT tersebut adalah Dana Desa reguler. Sementara itu, dukungan Dana Desa untuk KDMP dan Insentif Desa akan diatur lebih lanjut melalui Peraturan Menteri Keuangan (PMK).\n\nDana Desa reguler pada 2027 direncanakan memiliki enam fokus utama yang ditetapkan dalam Anggaran Pendapatan dan Belanja Desa (APB Desa) berdasarkan Rencana Kerja Pemerintah Desa (RKP Desa).\n\nDiantaranya, penanganan kemiskinan ekstrem melalui Bantuan Langsung Tunai (BLT) Desa. Besaran bantuan ditetapkan paling banyak Rp300.000 per bulan untuk setiap keluarga penerima manfaat (KPM), dengan jangka waktu maksimal 12 bulan.\n\nPenetapan penerima BLT Desa dilakukan melalui Musyawarah Desa dengan menggunakan Data Tunggal Sosial dan Ekonomi Nasional (DTSEN) sebagai sumber data utama.\n\nKedua, penguatan desa berketahanan iklim dan tangguh bencana. Fokus ini mencakup upaya adaptasi terhadap dampak perubahan iklim serta penanggulangan bencana.\n\nKemudian, penyediaan layanan dasar kesehatan skala desa. Programnya termasuk percepatan penurunan stunting, pengendalian penyakit menular dan tidak menular, pencegahan penyalahgunaan narkoba, hingga bantuan iuran jaminan kesehatan.\n\nKhusus bantuan iuran jaminan kesehatan, rancangan tersebut mengatur sasaran masyarakat miskin dan miskin ekstrem yang masuk DTSEN Desil I-IV serta belum terdaftar sebagai penerima bantuan dari APBN, APBD, maupun sumber lainnya. Penetapannya dilakukan berdasarkan kesepakatan dalam Musyawarah Desa.\n\nSelain itu, dana desa juga fokus dalam penguatan ketahanan pangan atau lumbung pangan mencakup sektor pertanian, peternakan, perkebunan, dan perikanan dengan memperhatikan aspek ketersediaan, keterjangkauan, serta pemanfaatan pangan.\n\nSelain itu juga dalam ketahanan energi yang mencakup ketahanan iklim dan t",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "雅加达， CNBC 印度尼西亚 - 印尼政府于2027年调整了村级基金的使用规则。在最新的法规草案中，村级基金被分为三个部分，即常规村级基金、支持红白合作社（KDMP）的村级基金以及村庄激励基金，总额为770万亿印尼盾。\n\n其中，对KDMP的支持，即510万亿印尼盾，专门用于支付本金、利息、手续费或合作社设施、仓库和合作社配套建设的贷款摊还。\n\n该计划内容包含在《村庄和落后地区发展部长条例操作指南关于2027年村级基金重点使用指南》草案中。\n\n据国家发展规划部的声明，周二（2026年12月22日）指出：“特别地，对KDMP的支持用于支付本金、利息、手续费或合作社设施、仓库和合作社配套建设的贷款摊还。”\n\n制定这些法规是根据2023年第37号政府条例第71条第4款关于地方转移支付管理的规定。这些规定旨在为村级基金的使用提供操作指南，使其与国家发展优先事项保持一致。\n\n而《村庄和落后地区发展部长条例操作指南关于2027年村级基金重点使用指南》草案中规定的重点使用是常规村级基金。至于KDMP村级基金和村庄激励基金的使用，则将通过财政部条例进一步规定。\n\n2027年村级基金（Dana Desa）的常规拨款计划将有六个主要重点，这些重点是根据村政府工作计划（RKP Desa）在村收入和支出预算（APB Desa）中确定的。\n\n其中，通过村直接现金援助（BLT Desa）来处理极端贫困。援助金额最多为每月300,000印尼盾，每户受益家庭（KPM）最多可获得12个月的援助。\n\nBLT Desa的受益者通过村协商会议确定，主要数据来源是单一社会和经济数据（DTSEN）。\n\n其次，加强气候适应性和灾害韧性村庄。这一重点包括适应气候变化影响的努力以及灾害预防。\n\n第三，提供村级基本医疗服务。该计划包括加速减少消瘦、控制传染病和非传染性疾病、防止毒品滥用，以及健康保险缴费援助。\n\n特别是健康保险缴费援助，该计划规定目标是DTSEN第1-4分位的贫困和极端贫困家庭，且尚未在国家预算、地方预算或其他来源获得援助的家庭。确定这些家庭是基于村协商会议的共识。",
+      "tags": [
+        "Dana Desa",
+        "Koperasi Desa Merah Putih"
+      ],
+      "entities": [
+        "Dana Desa",
+        "Koperasi Desa Merah Putih",
+        "Insentif Desa"
+      ],
+      "detail_points": [
+        "印尼调整2027年村级基金使用规则，分为三部分：常规村级基金、支持红白合作社基金、村庄激励基金，总额77万亿印尼盾",
+        "支持红白合作社基金主要用于支付贷款本金及利息、利润或收益，总额51万亿印尼盾",
+        "村级基金常规部分将重点用于极端贫困家庭的现金援助，每月最高30万印尼盾，持续12个月"
+      ],
+      "direct_url": "https://www.cnbcindonesia.com/news/20261222100223-4-796240/digabung-koperasi-desa-merah-putih-ini-prioritas-dana-desa-2027",
+      "related_sources": [
+        {
+          "source_name": "CNBC Indonesia 政经",
+          "url": "https://www.cnbcindonesia.com/news/20261222100223-4-796240/digabung-koperasi-desa-merah-putih-ini-prioritas-dana-desa-2027"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "a1c68da378e6c469"
+      ],
+      "local_image": "images/a1c68da378e6c469.jpg"
+    },
+    {
+      "id": "a0e4be1de441eb04",
+      "url": "https://www.cnbcindonesia.com/market/20261222094754-17-796236/emiten-haji-isam--pack--rights-issue-dana-buat-akuisisi-bayar-utang",
+      "source_id": "cnbc_id_market",
+      "source_name": "CNBC Indonesia 市场",
+      "lang": "id",
+      "raw_title": "Emiten Haji Isam (PACK) Rights Issue, Dana Buat Akuisisi dan Bayar Utang",
+      "raw_summary": "PT Abadi Nusantara Hijau Investama (PACK) rencanakan rights issue hingga Rp8,18 triliun untuk akuisisi dan bayar utang.",
+      "image_url": "https://awsimages.detik.net.id/visual/2026/10/28/layar-menampilkan-pergerakan-indeks-harga-saham-gabungan-ihsg-di-gedung-bursa-efek-indonesia-bei-jakarta-rabu-28102026-1793171038632_169.jpeg?w=1200&q=90",
+      "published_at": "2026-12-22T03:05:01+00:00",
+      "fetched_at": "2026-12-22T03:20:46.656111+00:00",
       "category_hint": "economy",
       "processed": 1,
       "processed_mode": "llm",
       "is_relevant": 1,
       "category": "economy",
-      "title": "雅酷在印尼因J5电动汽车芯片规格问题面临消费者反弹",
-      "summary": "雅酷因电动汽车芯片规格问题在印尼面临消费者不满。",
-      "importance": 4,
-      "tags_json": "[\"Jaecoo\", \"印尼\"]",
-      "shock_level": "low",
-      "sentiment": "negative",
+      "title": "印尼Haji Isam计划通过增发筹集资金",
+      "summary": "印尼Haji Isam计划通过增发筹集资金，具体细节与最新进展请查阅原文报道。",
+      "importance": 3,
+      "tags_json": "[\"Haji Isam\", \"rights issue\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
       "sentiment_score": 0.3,
       "policy_flag": false,
-      "entities_json": "[\"Jaecoo\", \"印尼\"]",
+      "entities_json": "[\"Haji Isam\", \"rights issue\"]",
       "first_shown_date": null,
-      "body_text": "",
-      "summary_basis": "snippet",
+      "body_text": "Jakarta, CNBC Indonesia - Emiten terafiliasi Andi Syamsuddin Arsyad atau Haji Isam, PT Abadi Nusantara Hijau Investama Tbk (PACK) berencana melakukan penambahan modal dengan hak memesan efek terlebih dahulu (PMHMETD) II atau rights issue dengan nilai maksimal mencapai Rp8,18 triliun.\n\nMengutip keterbukaan informasi yang diterbitkan pada 21 Desember 2026, PACK akan menerbitkan sebanyak-banyaknya 54.520.475.828 saham baru dengan nilai nominal Rp10 per saham. Aksi korporasi ini dilakukan untuk mendukung kebutuhan pendanaan perseroan, termasuk pembelian saham perusahaan tambang serta pelunasan pinjaman kepada pemegang saham pengendali.\n\nPerseroan menetapkan harga pelaksanaan sebesar Rp150 per saham. Dengan demikian, apabila seluruh saham baru terserap, PACK berpotensi memperoleh dana segar hingga Rp8.178.071.374.200.\n\nDalam pelaksanaan rights issue ini, setiap pemegang 627 saham lama yang tercatat dalam Daftar Pemegang Saham (DPS) pada 19 Februari 2027 pukul 16.00 WIB berhak memperoleh 1.000 hak memesan efek terlebih dahulu (HMETD). Setiap satu HMETD memberikan hak kepada pemegangnya untuk membeli satu saham baru. Sementara itu, pemegang saham yang tidak melaksanakan haknya berpotensi mengalami dilusi kepemilikan maksimal sebesar 61,46%.\n\nDalam aksi korporasi ini, PT Eco Energi Perkasa (EEP) selaku pemegang 38,54% saham PACK menyatakan akan membeli sebanyak 20.986.841.598 saham baru. Tak hanya itu, EEP juga bertindak sebagai pembeli siaga atau standby buyer dengan komitmen menyerap sisa saham yang tidak diambil pemegang saham lainnya hingga sebanyak 28.345.518.402 saham.\n\nSecara keseluruhan, komitmen EEP tersebut setara dengan sekitar Rp7.399.854.000.000 atau sama dengan US$418.000.000\n\nMeski demikian, komitmen tersebut tidak mencakup seluruh nilai maksimal rights issue PACK. Dengan kata lain, masih terdapat potensi saham yang belum terserap apabila seluruh target penerbitan saham baru tidak terpenuhi.\n\nApabila hanya EEP yang mengambil saham baru hingga batas komitmennya, kepemilikan EEP di PACK diproyeksikan meningkat dari 38,54% menjadi 74,86%.\n\nDana Rights Issue untuk Akuisisi dan Bayar Utang\n\nSetelah dikurangi biaya emisi, PACK telah menyiapkan sejumlah alokasi penggunaan dana hasil rights issue. Sekitar Rp1,65 triliun atau setara US$93,14 juta akan digunakan untuk melunasi pinjaman perpetual kepada EEP.\n\nSelanjutnya, sekitar Rp5,74 triliun atau US$324 juta akan dialokasikan untuk pembayaran pembelian saham Denway Development Limited kepada Hanking (Indonesia) Mining Limited.\n\nSementara itu, sisa dana hasil aksi korporasi akan digunakan untuk memenuhi kebutuhan modal kerja perseroan dan/atau entitas anak.\n\nKebutuhan tersebut mencakup pembelian bijih mineral untuk kegiatan perdagangan, pembayaran utang usaha, serta pembiayaan biaya operasional.\n\nRencana penambahan modal ini telah memperoleh persetujuan dalam Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada 16 Desember 2026.\n\nPerseroan menjadwalkan pernyataan pendaftaran rights issue menjadi efektif pada 9 Februari 2027.\n\nAdapun cum date HMETD di pasar reguler dan negosiasi dijadwalkan pada 17 Februari 2027. Sementara itu, cum date di pasar tunai jatuh pada 19 Februari 2027.\n\nSelanjutnya, per",
+      "summary_basis": "fulltext",
       "detail_zh": "",
       "resolved_url": "",
-      "body_zh": "",
+      "body_zh": "雅加达，CNBC印尼 - 与安迪·萨姆苏丁·阿斯亚德相关的公司Haji Isam，PT Abadi Nusantara Hijau Investama Tbk（PACK）计划通过增发新股筹集资金，增发的最高金额为8.18万亿印尼盾。\n\n根据2026年12月21日发布的公开信息，PACK计划发行最多54.520.475.828股新股，每股面值10印尼盾。此次股份增发旨在支持公司的融资需求，包括购买矿业公司股票以及偿还控股股东的贷款。\n\n公司确定的每股执行价格为150印尼盾。因此，如果所有新股都被认购，PACK有望获得约8.178.071.374.200印尼盾的新资金。\n\n在此次增发中，截至2027年2月19日下午4时在股东名册上登记的每627股老股持有人将获得1000股新股认购权。每一份新股认购权赋予持有人购买一股新股的权利。而未行使认购权的股东可能会面临最大61.46%的股权稀释。\n\n在此次公司行动中，PT Eco Energi Perkasa（EEP）作为持有PACK 38.54%股份的股东表示将购买20.986.841.598股新股。此外，EEP还作为备用买家或standby buyer，承诺吸收其他股东未认购的新股，最多28.345.518.402股。\n\n总体而言，EEP的承诺金额约为739.985.400,000印尼盾，相当于约4180万美元。\n\n尽管如此，这一承诺并未涵盖PACK增发的最大价值。换句话说，如果增发目标未全部实现，仍有可能有未被吸收的股票。”，\n\n如果只有EEP认购增发股票直至其承诺额度，EEP在PACK的持股比例预计将从38.54%增加到74.86%。”，\n\n增发资金用于收购和偿还债务”，“    ，“扣除发行费用后，PACK已准备好将增发所得资金的一部分用于偿还给EEP的永续贷款，金额约为1.65万亿印尼盾，相当于9314万美元。”，\n\n接下来，约5.74万亿印尼盾，即3240万美元，将用于支付从Hanking (Indonesia) Mining Limited收购Denway Development Limited的股票。”，\n\n而剩余的公司和/或子公司的营运资金需求将由这些资金满足。”]} 注意：最后一段中的“剩余的公司和/或子公司的营运资金需求将由这些资金满足”可能需要进一步确认，以确保与原文意思一致。如果原文确实如此，可以保持不变；否则，可能需要调整以更准确地反映原文意思。以下是调整后的版本：{\n\n而剩余的资金将用于满足公司和/或子公司的营运资金需求。",
       "tags": [
-        "Jaecoo",
-        "印尼"
+        "Haji Isam",
+        "rights issue"
       ],
       "entities": [
-        "Jaecoo",
-        "印尼"
+        "Haji Isam",
+        "rights issue"
       ],
-      "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPY2FQNFY4Vmo0ZnA3bnlWVDgxelAtNG41LWs0blVSLVRXbFBmakhpVWR6a214NE05LXFSWFdKOVZBdUJTUzZBTWtUbWJxcmpzYld0MzU4RnFWeWVlWTF4eHA4R2JQajZzYkFCYlozeDQ5ZmtYdmZHdC1GTWM5UjRld201Y1otR2lCNWF4UVNfTXVKWVdJdmZ1bA?oc=5",
+      "detail_points": [
+        "PT Abadi Nusantara Hijau Investama Tbk (PACK)计划通过增发筹集相关万亿印尼盾资金，发行相关亿新股，每股面值相关印尼盾，发行价相关印尼盾/股。",
+        "Eco Energi Perkasa (EEP)将购买相关亿新股，占发行总量的相关，并作为备用买家承诺购买剩余股份。",
+        "若EEP全额认购，其持股比例将从相关增至相关。",
+        "此次增发旨在支持公司收购矿业公司股份及偿还股东贷款。"
+      ],
+      "direct_url": "https://www.cnbcindonesia.com/market/20261222094754-17-796236/emiten-haji-isam--pack--rights-issue-dana-buat-akuisisi-bayar-utang",
       "related_sources": [
         {
-          "source_name": "Retail News Asia",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPY2FQNFY4Vmo0ZnA3bnlWVDgxelAtNG41LWs0blVSLVRXbFBmakhpVWR6a214NE05LXFSWFdKOVZBdUJTUzZBTWtUbWJxcmpzYld0MzU4RnFWeWVlWTF4eHA4R2JQajZzYkFCYlozeDQ5ZmtYdmZHdC1GTWM5UjRld201Y1otR2lCNWF4UVNfTXVKWVdJdmZ1bA?oc=5"
+          "source_name": "CNBC Indonesia 市场",
+          "url": "https://www.cnbcindonesia.com/market/20261222094754-17-796236/emiten-haji-isam--pack--rights-issue-dana-buat-akuisisi-bayar-utang"
         }
       ],
       "source_count": 1,
       "merged_ids": [
-        "04e54f7c1f6b55b1"
+        "a0e4be1de441eb04"
       ],
-      "local_image": ""
+      "local_image": "images/a0e4be1de441eb04.jpg"
     },
     {
-      "id": "c82338f087d925e4",
-      "url": "https://en.antaranews.com/news/450998/indonesia-prioritizes-indigenous-papuans-in-development-projects",
-      "source_id": "antara_en",
-      "source_name": "安塔拉通讯社（英文）",
+      "id": "70c519e793fde7cb",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQam9BNmNMWmtsanBYMFNZaEk2aTFtemhfX25TNlN5aUlxM2gwTjdHVktHWjBIM2tyN2w4MDJ2dHBLLU9HMjFBdlB0RVBpcndkUWVDWTZ6MXMzakIzczR1Tk5YdmhaUlEtQmoxZ3RUb3lVa0Znb3QtSEU1cGJzV3FZM3o4UmZzdDNJeW1mTS1kVk5pQTRzeVVCN05nN0R2SmNZbTc4TVNLQzd4ZU12cFFfaVY1NDBjb2NfRFVqUFVDb2NHUTV2alNHOUxncWtLV1hxUHJHUWlENA?oc=5",
+      "source_id": "gnews_en_politics",
+      "source_name": "The Star",
       "lang": "en",
-      "raw_title": "Indonesia prioritizes indigenous Papuans in development projects",
-      "raw_summary": "Vice President Andi Amran Sulaiman has called for accelerated development in Papua, emphasizing that Indigenous Papuans ...",
-      "image_url": "https://img.antaranews.com/cache/255x170/2026/12/21/1000502615.jpg",
-      "published_at": "2026-12-21T16:55:16+00:00",
-      "fetched_at": "2026-12-21T19:39:11.666675+00:00",
-      "category_hint": "mixed",
+      "raw_title": "Puzzling death of car dealership owner tests Suyudi’s Indonesian police reform",
+      "raw_summary": "",
+      "image_url": "https://www.bing.com/th?id=ONUT.f61K86wjhqk99PkigU5Ixg&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-22T02:58:00+00:00",
+      "fetched_at": "2026-12-22T03:20:46.656111+00:00",
+      "category_hint": "politics",
       "processed": 1,
       "processed_mode": "llm",
       "is_relevant": 1,
-      "category": "society",
-      "title": "印尼强调在发展项目中优先考虑原住民帕鲁人",
-      "summary": "印尼副总统安迪·阿姆兰·苏莱曼呼吁加速帕鲁地区的发展，强调原住民应优先参与招聘。",
-      "importance": 4,
-      "tags_json": "[\"印尼\", \"帕鲁\"]",
-      "shock_level": "low",
-      "sentiment": "positive",
-      "sentiment_score": 0.7,
+      "category": "politics",
+      "title": "印尼警察改革测试Suyudi",
+      "summary": "印尼警察改革测试Suyudi，涉及一名汽车经销商老板的死亡案件。",
+      "importance": 3,
+      "tags_json": "[\"印尼警察改革\", \"Suyudi\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
       "policy_flag": true,
-      "entities_json": "[\"印尼\", \"帕鲁\", \"原住民\"]",
+      "entities_json": "[\"印尼警察改革\", \"Suyudi\", \"汽车经销商老板\"]",
       "first_shown_date": null,
-      "body_text": "Vice President Andi Amran Sulaiman has called for accelerated development in Papua, emphasizing that Indigenous Papuans should be prioritized in recruitment ...",
-      "summary_basis": "snippet",
+      "body_text": "JAKARTA: National Police chief Gen. Suyudi Ario Seto's push for better policing faces yet another test as questions arise over the police’s independence in their probe into the death of a luxury car seller at the home of a former senior officer's son.\n\nCar showroom owner Steven Stefanus, 26, was found dead with a gunshot wound to the head last Thursday (Dec 17) night in the house belonging to Henry Baskoro Hendarso, 38, the son of former police chief Bambang Hendarso Danuri, in Depok, on the outskirts of Jakarta.\n\nLess than 24 hours after investigators came to the scene, Depok Police chief Sr. Comr. Christian Rony Putra announced on Friday that Steven \"was not murdered, he died by suicide”, citing gunpowder residue on his right hand.\n\nHis death immediately caught the public’s attention, with many on social media questioning why a man killed himself in someone else’s house and prompting suspicions of possible police preferential treatment for those with law enforcement connections, or a cover-up.\n\nThe Jakarta Police took over the probe from the Depok Police later on Friday, and so far have not yet determined whether Steven shot himself or was killed in Henry’s house. Henry, also known as Enji, was charged with illegal possession of a Glock 26 handgun investigators recovered at the house.\n\nSteven's father, Tony Hartanto, rejected the Depok Police account over the weekend, saying he saw bruising, swelling and bleeding around his son's face and mouth after the autopsy. He alleged that Steven had been assaulted before the shooting.\n\nPolice expert Bambang Rukminto of the Institute for Security and Strategic Studies (ISESS) called Depok Police's conclusion potentially premature. \"The takeover of this case by the Jakarta Police proves there was indeed a problem with how Depok Police handled the investigation,\" he said on Monday.\n\nHe said residue on the hand alone cannot prove suicide without checking the victim's position, gunshot wound location and whether there were other injuries. \"Jakarta Police are currently gambling with their reputation in the eyes of the public.\n\nWill they be willing and bold enough to uncover the death transparently, or will they repeat the obstruction of justice seen in the Ferdy Sambo case?\" he said. He was referring to the former internal affairs chief's murder of his own aide, police brigadier Nofriansyah Yosua Hutabarat, and subsequent cover-up in 2022.\n\nSpeaking at the National Police's year-end briefing in Jakarta on Monday, Suyudi, who took office in October, said investigators would “solve the case based on scientific crime investigation\" and deferred details to the Jakarta Police.\n\nLater in the speech, he acknowledged that unprofessional conduct and poor investigative performance were the most frequently reported issues concerning the force in the past. These reports included those filed with the National Commission on Human Rights (Komnas HAM) and the National Police Commission (Kompolnas), a trend he called \"an alarm we cannot ignore”.\n\nThe car showroom businessman's death adds to scrutiny of the police, which are already under pressure following the wiretapping scandal involving police generals and allegations o",
+      "summary_basis": "fulltext",
       "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "副总统安迪·阿姆兰·苏莱曼呼吁加快 Papua 的发展，并强调应优先考虑招聘原住民帕鲁人。",
+      "resolved_url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/22/puzzling-death-of-car-dealership-owner-tests-suyudis-indonesian-police-reform",
+      "body_zh": "雅加达：国家警察总长苏伊迪·阿里奥·塞托推动改进警察工作面临又一考验，因为人们对警方在调查一名豪华车销售员在前高级警官儿子家中死亡事件中的独立性产生了质疑。\n\n26岁的豪华车展厅老板史蒂文·斯蒂法努斯在上周四（12月17日）晚上被发现头部中枪身亡，地点位于雅加达郊外的德波克，死者是前警察总长班邦·哈达梭·丹努里儿子亨利·巴斯库罗·亨达尔索的家中。\n\n调查人员到达现场不到24小时后，德波克警察局长克里斯蒂安·罗尼·普特拉在周五宣布，‘史蒂文不是被谋杀，他是自杀身亡’，并称在死者右手发现了火药残留物。\n\n史蒂文的死立即引起了公众的关注，社交媒体上许多人质疑为什么一个人会在别人的家中自杀，这引发了对警方是否对执法部门有关系的人给予特殊待遇或掩盖事实的怀疑。\n\n雅加达警察局周五晚些时候接手了调查，目前尚未确定史蒂文是自杀还是在亨利家中被杀。亨利也被称为恩吉，因在家中被发现一把格洛克26手枪而被指控非法持有枪支。\n\n史蒂文的父亲托尼·哈达托在周末驳斥了德波克警察的说法，称在尸检后他看到儿子脸部和嘴周围有淤青、肿胀和出血，指控史蒂文在枪击前被袭击。\n\n印尼安全与战略研究所（ISESS）的警察专家班邦·鲁克明托认为，德波克警察的结论可能为时过早。他在周一表示：‘将此案移交给雅加达警察处理，证明德波克警察在处理调查方面确实存在问题。’\n\n他表示，仅凭手上的残留物无法证明是自杀，除非检查受害者的位置、子弹伤口的位置以及是否有其他伤痕。‘雅加达警察目前在公众眼中是在赌博。他们是否愿意并敢于透明地揭开真相，还是会在费迪·山博案件中再次出现司法不公？’他指的是前内政部长谋杀自己的助手、警备少将诺弗里安萨·尤萨·胡塔巴拉特，并随后在2022年掩盖这一事实的案件。\n\n在周一雅加达举行的全国警察年终简报会上，苏尤迪表示，调查人员将‘基于科学的犯罪调查来解决案件’，并推迟详细信息给雅加达警察。\n\n在演讲的后期，他承认，不专业的行为和糟糕的调查表现是过去警察部队最常报告的问题。这些报告包括向人权委员会（Komnas HAM）和警察委员会（Kompolnas）提交的，他称之为‘我们不能忽视的警报’。”，\n\n车展商的死亡事件进一步增加了对警察的审查，而警察部队已经在窃听丑闻和高级警官的指控后承受着压力。",
       "tags": [
-        "印尼",
-        "帕鲁"
+        "印尼警察改革",
+        "Suyudi"
       ],
       "entities": [
-        "印尼",
-        "帕鲁",
-        "原住民"
+        "印尼警察改革",
+        "Suyudi",
+        "汽车经销商老板"
       ],
       "detail_points": [
-        "印尼副总统安德里·阿敏·萨利曼呼吁优先考虑帕鲁人参与发展项目",
-        "强调在发展计划中保护和促进原住民权益"
+        "印尼警察总长Suyudi Ario Seto推动的警察改革面临考验，因一名豪华车销售员在前高级警官儿子家中死亡，警方称其自杀，但死者父亲和专家质疑此结论。",
+        "死者Steven Stefanus在前警察局长的儿子家中被发现头部中枪身亡，警方称其自杀，但死者父亲称其有伤痕，可能遭袭击。",
+        "印尼警察总局接管调查后，尚未确定Steven是自杀还是被杀。",
+        "警方专家认为，仅凭手部残留物无法证明自杀，需进一步调查。"
       ],
-      "direct_url": "https://en.antaranews.com/news/450998/indonesia-prioritizes-indigenous-papuans-in-development-projects",
+      "direct_url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/22/puzzling-death-of-car-dealership-owner-tests-suyudis-indonesian-police-reform",
       "related_sources": [
         {
-          "source_name": "安塔拉通讯社（英文）",
-          "url": "https://en.antaranews.com/news/450998/indonesia-prioritizes-indigenous-papuans-in-development-projects"
+          "source_name": "The Star",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQam9BNmNMWmtsanBYMFNZaEk2aTFtemhfX25TNlN5aUlxM2gwTjdHVktHWjBIM2tyN2w4MDJ2dHBLLU9HMjFBdlB0RVBpcndkUWVDWTZ6MXMzakIzczR1Tk5YdmhaUlEtQmoxZ3RUb3lVa0Znb3QtSEU1cGJzV3FZM3o4UmZzdDNJeW1mTS1kVk5pQTRzeVVCN05nN0R2SmNZbTc4TVNLQzd4ZU12cFFfaVY1NDBjb2NfRFVqUFVDb2NHUTV2alNHOUxncWtLV1hxUHJHUWlENA?oc=5"
         }
       ],
       "source_count": 1,
       "merged_ids": [
-        "c82338f087d925e4"
+        "70c519e793fde7cb"
       ],
-      "local_image": "images/c82338f087d925e4.jpg"
+      "local_image": "images/70c519e793fde7cb.jpg"
     },
     {
-      "id": "eb72b5d384e6e9bb",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUkNKcjJGbzdnQldtUDJ2OEVQanU3aXU5MDBTaTNLSk5uYV8yc0xMVDZuUXJxXzBYdjRocjhGUlpNbElTWXNMODQzc2Nib0NyMHo1amhIeDBFUktwSGNSaWRPdFVkdnpQMEVhcXd4cU9TM056NWZEQjRURHpSUHM4TWZGUXZibmpQQXhKdXpmUDJHREFwUkxpbndvR3FDYnVMR1ZyRzNxSThIbGFMTjJHZ3RxTllaTU1wdk9BSTNNdw?oc=5",
-      "source_id": "gnews_en_policy",
-      "source_name": "Indonesia Business Post",
-      "lang": "en",
-      "raw_title": "OJK suspends Pandu Sjahrir-linked Supra Sekuritas for two years",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-21T16:02:51+00:00",
-      "fetched_at": "2026-12-21T19:39:11.666675+00:00",
+      "id": "c1c7a0feaad35f14",
+      "url": "https://www.cnbcindonesia.com/news/20261222093626-4-796225/harga-bbm-naik-di-2027-ini-kata-dewan-energi-nasional",
+      "source_id": "cnbc_id_news",
+      "source_name": "CNBC Indonesia 政经",
+      "lang": "id",
+      "raw_title": "Harga BBM Naik di 2027? Ini Kata Dewan Energi Nasional",
+      "raw_summary": "Dewan Energi Nasional (DEN) buka suara perihal harga Bahan Bakar Minyak (BBM) di tahun 2027",
+      "image_url": "https://awsimages.detik.net.id/visual/2026/10/16/2-kapal-pengangkut-bbm-pertamina-bersandar-di-bali-kapal-ini-akan-menyuplai-20-juta-liter-kebutuhan-bbm-pertalite-di-bali-1792141441281_169.jpeg?w=1200&q=90",
+      "published_at": "2026-12-22T02:50:03+00:00",
+      "fetched_at": "2026-12-22T03:20:46.656111+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "politics",
+      "title": "印尼能源委员会否认2027年调高燃油价格",
+      "summary": "印尼能源委员会表示2027年燃油价格是否上调取决于总统决策，目前没有确切信息。",
+      "importance": 4,
+      "tags_json": "[\"Dewan Energi Nasional\", \"Presiden Republik Indonesia\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"Dewan Energi Nasional\", \"Presiden Republik Indonesia\", \"BBM\"]",
+      "first_shown_date": null,
+      "body_text": "Jakarta, CNBC Indonesia - Dewan Energi Nasional (DEN) menegaskan belum ada kepastian kenaikan harga bahan bakar minyak (BBM) bersubsidi khususnya Pertalite pada 2027. Keputusan mengenai penyesuaian harga BBM bersubsidi sepenuhnya berada di tangan Presiden Republik Indonesia.\n\nAnggota DEN Saleh Abdurrahman mengungkapkan bahwa gambaran selisih harga BBM tidak dapat dimaknai sebagai sinyal kenaikan harga pada tahun depan. Dia menjelaskan bahwa kajian yang pernah dilakukan sebelumnya berfokus pada pengendalian, bukan kenaikan harga BBM.\n\n\"Tidak tahu karena ini tergantung Presiden. Kita belum tahu kebijakannya apa. Kalau merujuk pada studi-studi sebelumnya, kajian itu sudah pernah dilakukan, tetapi terkait pengendalian, bukan kenaikan harga,\" ujar Saleh saat ditemui usai acara Media Gathering DEN 2026, di Jakarta, dikutip Selasa (22/12/2026).\n\nSaleh menerangkan bahwa perbedaan harga antara BBM RON 92 dan RON 90 memang memengaruhi pilihan masyarakat dalam membeli bahan bakar. Saat ini, harga Pertamax berada di kisaran Rp 15.950 per liter sehingga jarak harganya dengan Pertalite sebesar Rp 10.000 per liter semakin lebar dibandingkan saat Pertamax masih di kisaran Rp 12.000 per liter.\n\n\"Konon gap yang bisa diterima oleh masyarakat berdasarkan pengalaman itu sekitar Rp 2.000. Kalau gap-nya antara RON 92 dan 90 sekitar Rp 2.000, masyarakat masih bisa membeli,\" katanya.\n\nJarak harga yang melebar tersebut berpotensi mendorong peralihan konsumen dari BBM nonsubsidi ke BBM bersubsidi. Meski demikian, apabila pemerintah kelak mengkaji ulang penyesuaian harga, pemerintah memiliki pengalaman pada 2022 saat menaikkan harga Pertalite dari Rp 7.650 menjadi Rp 10.000 per liter disertai penyaluran bantuan sosial.\n\n\"Kalau kita mau mengkaji kembali kenaikan harga, lihatlah peristiwa 2022. Pemerintah sudah menaikkan harga dan ada mitigasi risikonya,\" tandasnya.\n\nSebelumnya, Menteri Energi dan Sumber Daya Mineral (ESDM) sekaligus Menteri Koordinator Bidang Hilirisasi dan Energi Bahlil Lahadalia menegaskan masih mengkaji wacana kenaikan harga Bahan Bakar Minyak (BBM) bersubsidi baik itu Jenis BBM Khusus Penugasan (JBKP) Pertalite maupun Jenis BBM tertentu (JBT) Solar Subsidi pada 2027.\n\nBahlil menegaskan pemerintah tetap menjaga agar tidak ada kenaikan harga BBM hingga 31 Desember 2026. Adapun kebijakan untuk 2027 masih dikaji dengan menyesuaikan kondisi keuangan negara lantaran pergerakan harga minyak global sangat fluktuatif.\n\n\"Nah, untuk 2027 kasih saya waktu, kami lagi melakukan exercise. Tapi jujur saya katakan bahwa secara perkembangan harga global itu fluktuatif sekali, tidak bisa kita menganalisa naiknya sampai berapa, turunnya sampai berapa,\" ungkap Bahlil di sela Konferensi Pers Pembukaan Posko Satgas Nataru Sektor ESDM, di Kantor BPH Migas, dikutip Senin (21/12/2026).\n\n\"Nah, kami juga akan melakukan penyesuaian dengan kondisi keuangan negara nanti sudah barang tentu, tapi semuanya dilakukan dengan kajian yang matang,\" lanjutnya.\n\nMenurut Bahlil, kajian tersebut dilakukan mengingat rata-rata harga Indonesia Crude Price (ICP) melonjak ke level US$ 95 per barel, jauh melampaui asumsi Anggaran Pendapatan dan Belanja Negara (APBN) 2026 sebesar US$ 70 per barel.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "雅加达， CNBC印尼 - 印尼国家能源委员会（DEN）明确表示，目前尚未确定2027年是否将补贴燃油价格，特别是 Pertalite 的价格。有关调整补贴燃油价格的决定完全取决于印尼总统。\n\nDEN 成员 Saleh Abdurrahman 解释说，目前的燃油价格差异并不能被视为未来价格上涨的信号。他表示，之前的分析主要集中在控制价格，而不是上调补贴燃油价格。\n\n\"这取决于总统的决定，我们还不知道他的政策是什么。如果参考之前的分析，这些研究已经进行过，但主要是关于控制价格，而不是上调补贴燃油价格，\" Saleh 在雅加达举行的DEN 2026 媒体聚会后接受采访时说，日期为2026年12月22日。\n\nSaleh 解释说，RON 92 和 RON 90 燃油之间的价格差异确实影响了消费者的购买选择。目前，Pertamax 的价格约为每升15,950印尼盾，与 Pertalite 的价格差距为每升10,000印尼盾，这一差距比 Pertamax 价格在12,000印尼盾时更大。\n\n\"据经验，公众可以接受的价格差距大约为2,000印尼盾。如果 RON 92 和 90 之间的价格差距约为2,000印尼盾，公众仍然可以购买，\" 他说。\n\n价格差距的扩大可能促使消费者从非补贴燃油转向补贴燃油。尽管如此，如果政府未来重新考虑价格调整，政府在2022年已经有过经验，当时将 Pertalite 的价格从每升7,650印尼盾上调至10,000印尼盾，并同时发放了社会援助。\n\n“如果我们考虑重新审视燃油价格的上涨，看看2022年的事件。政府已经提高了价格，并且已经采取了风险缓解措施，”他补充道。\n\n此前，能源与矿产资源部长兼矿产下游化和能源统筹部长巴赫里·拉哈达利亚表示，政府仍在考虑2027年提高补贴燃油（BBM）的价格，无论是JBKP Pertalite还是JBT Solar Subsidi。\n\n巴赫里重申，政府将确保补贴燃油价格在2026年12月31日前不会上涨。至于2027年的政策仍在研究中，需要根据国家财政状况进行调整，因为全球油价波动非常大。“对于2027年，我给你们时间，我们正在做这项工作。但说实话，全球价格波动非常大，我们无法预测会上涨多少，下跌多少，”巴赫里在能源与矿产资源部Nataru工作组指挥部新闻发布会上表示，据2026年12月21日援引。\n\n“我们还将根据国家财政状况进行调整，这当然是肯定的，但所有这些都将在充分研究的基础上进行。”他继续说道。\n\n巴赫里表示，这项研究是由于印尼原油价格（ICP）的平均价格飙升至每桶95美元，远高于2026年国家预算收入和支出（APBN）假设的每桶70美元。",
+      "tags": [
+        "Dewan Energi Nasional",
+        "Presiden Republik Indonesia"
+      ],
+      "entities": [
+        "Dewan Energi Nasional",
+        "Presiden Republik Indonesia",
+        "BBM"
+      ],
+      "detail_points": [
+        "印尼能源委员会否认2027年将提高补贴燃油价格，强调最终决定权在总统。",
+        "能源委员会成员Saleh表示，价格差异不意味着即将涨价，此前的研究主要关注控制而非涨价。",
+        "燃油价格差异可能促使消费者转向非补贴燃油，但政府有2022年涨价的经验。",
+        "能源部长Bahlil Lahadalia表示仍在考虑2027年提高补贴燃油价格的方案。"
+      ],
+      "direct_url": "https://www.cnbcindonesia.com/news/20261222093626-4-796225/harga-bbm-naik-di-2027-ini-kata-dewan-energi-nasional",
+      "related_sources": [
+        {
+          "source_name": "CNBC Indonesia 政经",
+          "url": "https://www.cnbcindonesia.com/news/20261222093626-4-796225/harga-bbm-naik-di-2027-ini-kata-dewan-energi-nasional"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "c1c7a0feaad35f14"
+      ],
+      "local_image": "images/c1c7a0feaad35f14.jpg"
+    },
+    {
+      "id": "992548adfb5cc7b8",
+      "url": "https://www.cnbcindonesia.com/market/20261222090025-17-796217/emiten-tommy-soeharto--hits--cabut-dari-bursa-ri-alasannya-terungkap",
+      "source_id": "cnbc_id_market",
+      "source_name": "CNBC Indonesia 市场",
+      "lang": "id",
+      "raw_title": "Emiten Tommy Soeharto (HITS) Cabut Dari Bursa RI, Alasannya Terungkap",
+      "raw_summary": "Emiten milik pengusaha Hutomo Mandala Putra (Tommy Soeharto) PT Humpuss Intermoda Transportasi Tbk (HITS) delisting.",
+      "image_url": "https://awsimages.detik.net.id/visual/2026/10/28/layar-menampilkan-pergerakan-indeks-harga-saham-gabungan-ihsg-di-gedung-bursa-efek-indonesia-bei-jakarta-rabu-28102026-1793171038708_169.jpeg?w=1200&q=90",
+      "published_at": "2026-12-22T02:35:39+00:00",
+      "fetched_at": "2026-12-22T03:20:46.656111+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "印尼HITS公司将从印尼股市退市",
+      "summary": "HITS公司计划于2025年6月完成从印尼股市退市，成为私人公司。",
+      "importance": 4,
+      "tags_json": "[\"PT Humpuss Intermoda Transportasi Tbk (HITS)\", \"Bursa Efek Indonesia (BEI)\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"PT Humpuss Intermoda Transportasi Tbk (HITS)\", \"Bursa Efek Indonesia (BEI)\"]",
+      "first_shown_date": null,
+      "body_text": "Jakarta, CNBC Indonesia - Perusahaan tercatat (emiten) milik pengusaha yang juga merupakan anak Presiden RI, Soeharto, yakni Hutomo Mandala Putra (Tommy Soeharto) PT Humpuss Intermoda Transportasi Tbk (HITS) mengumumkan akan keluar dari Bursa Efek Indonesia (BEI), alias delisting (go private ).\n\n\"Rencana go private sudah disetujui pemegang saham independen dalam RUPS Independen pada 10 April 2025. Rencana ini kemudian disahkan dalam RUPSLB pada 2 Juni 2025.\" ujar Djoko Wiseno, President Director, HITS, dalam paparan publik tahunan 2025, seperti dikutip dalam keterbukaan informasi BEI, Selasa (22/12/2026).\n\nAgar pemegang saham publik punya kesempatan untuk keluar, PT Joyo Agung Permata selaku pemegang saham utama perseroan melakukan penawaran tender sukarela dengan harga 330 rupiah per saham. Penawaran berlangsung dari 24 Juni sampai 24 Juli 2025. Jumlah saham yang ditawar paling banyak 74.861.121 saham, atau setara 1,05 persen dari seluruh saham HITS.\n\n\"Proses ini juga sudah kami sampaikan kepada para pemangku kepentingan melalui broker,\" jelas Djoko.\n\nKeputusan go private didasari oleh perubahan strategi bisnis grup. Ke depan, kegiatan usaha utama grup sebagian besar akan ditopang oleh PT Humpuss Maritim Internasional Tbk. Karena itu, HITS tidak lagi merasa memerlukan pendanaan dari pasar modal dan belum berencana menggalang dana di sana.\n\n\"Dengan go private , kami bisa lebih fokus mengelola portofolio investasi dan aset tanpa tekanan dari naik-turunnya harga saham. Kami juga lebih leluasa melakukan efisiensi, mengembangkan bisnis, dan jika diperlukan, merestrukturisasi usaha,\" lanjut Djoko.\n\nManajemen mengatakan, fundamental bisnis perseroan akan tetap berjalan. Armada perusahaan juga bertambah, dari 51 menjadi 55 kapal. Total aset naik dari US$296,64 juta menjadi US$335,52 juta. Sedangkan pendapatan dari sewa kapal minyak dan BBM juga tumbuh 149,3 persen.\n\nSementara soal dividen, menajemen mengaku dengan mempertimbangkan arus kas yang ada, Perseroan tidak lagi dapat membagikan dividen kepada pemegang saham. Sedangkan update soal proses go private akan disampaikan secara resmi dalam Public Expose 2026.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "雅加达，CNBC印尼 - 来自印尼企业家、也是印尼总统佐科·苏哈多儿子胡尔穆斯·曼达拉·苏哈多（Hutomo Mandala Putra，简称Tommy Soeharto）的上市企业PT Humpuss Intermoda Transportasi Tbk（HITS）宣布将从印尼证券交易所（IDX）退市，即私有化（go private）。\n\n“私有化计划已在2025年4月10日的独立股东大会上获得独立股东的批准，并在2025年6月2日的股东特别大会上获得确认。”HITS总裁董事Djoko Wiseno在2025年年度公开报告中表示，如印尼证券交易所信息透明化平台2026年12月22日所报道。\n\n为了给公众股东提供退出的机会，PT Joyo Agung Permata作为主要股东提出了自愿要约收购，收购价格为每股330印尼盾。要约收购期从2025年6月24日持续至2025年7月24日。要约收购的最多股份数量为74,861,121股，相当于HITS总股本的1.05%。\n\n“我们已经通过经纪人向所有利益相关方通报了这一过程。”Djoko解释道。\n\n私有化决定基于集团业务战略的变化。未来，集团的主要业务活动将主要由PT Humpuss Maritim Internasional Tbk支撑。因此，HITS不再认为需要从资本市场筹集资金，并且目前没有计划在此筹集资金。\n\n“通过私有化，我们可以更专注于管理和优化投资组合和资产，而不受股价波动的压力。我们也有更大的灵活性来实现效率、发展业务，并在必要时重组业务。”Djoko补充道。\n\n管理层表示，公司的基本面将继续运营。公司船队也有所增加，从51艘增加到55艘。总资产从2.9664亿美元增加到3.3552亿美元。而租赁油轮和燃油的收入也增长了149.3%。\n\n至于分红问题，管理层表示，考虑到现金流情况，公司无法再向股东分红。而关于私有化进程的最新进展，公司将在2026年的公开说明书中正式公布。",
+      "tags": [
+        "PT Humpuss Intermoda Transportasi Tbk (HITS)",
+        "Bursa Efek Indonesia (BEI)"
+      ],
+      "entities": [
+        "PT Humpuss Intermoda Transportasi Tbk (HITS)",
+        "Bursa Efek Indonesia (BEI)"
+      ],
+      "detail_points": [
+        "HITS公司将从印尼股市退市，计划于2025年6月正式生效；股东可按330印尼盾/股的价格出售股票。",
+        "HITS决定进行私有化，因集团业务重心转向海运，不再需要资本市场融资。",
+        "HITS的资产和业务表现良好，计划专注于投资和资产管理，减少股价波动影响。",
+        "HITS的船队扩大至55艘，资产总额增加，但暂停分红以维持现金流。"
+      ],
+      "direct_url": "https://www.cnbcindonesia.com/market/20261222090025-17-796217/emiten-tommy-soeharto--hits--cabut-dari-bursa-ri-alasannya-terungkap",
+      "related_sources": [
+        {
+          "source_name": "CNBC Indonesia 市场",
+          "url": "https://www.cnbcindonesia.com/market/20261222090025-17-796217/emiten-tommy-soeharto--hits--cabut-dari-bursa-ri-alasannya-terungkap"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "992548adfb5cc7b8"
+      ],
+      "local_image": "images/992548adfb5cc7b8.jpg"
+    },
+    {
+      "id": "57f808e10e0bb9e8",
+      "url": "https://www.cnbcindonesia.com/market/20261222081012-17-796194/ada-bpr-di-jateng-tutup-lps-beri-pengumuman-penting-buat-nasabah",
+      "source_id": "cnbc_id_market",
+      "source_name": "CNBC Indonesia 市场",
+      "lang": "id",
+      "raw_title": "Ada BPR di Jateng Tutup, LPS Beri Pengumuman Penting Buat Nasabah",
+      "raw_summary": "LPS akan memproses klaim penjaminan simpanan nasabah BPR Wira Ardana Sejahtera setelah izin usaha dicabut OJK.",
+      "image_url": "https://awsimages.detik.net.id/visual/2026/11/25/ilustrasi-lps-dok-humas-lps-1795598481535_169.jpeg?w=1200&q=90",
+      "published_at": "2026-12-22T02:25:12+00:00",
+      "fetched_at": "2026-12-22T03:20:46.656111+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "印尼金融服务管理局处理某银行关闭事宜",
+      "summary": "印尼金融服务管理局（LPS）将处理因金融服务管理局（OJK）撤销某银行执照而产生的存款赔偿事宜。",
+      "importance": 4,
+      "tags_json": "[\"LPS\", \"OJK\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"LPS\", \"OJK\", \"BPR Wira Ardana Sejahtera\"]",
+      "first_shown_date": null,
+      "body_text": "Jakarta, CNBC Indonesia - Lembaga Penjamin Simpanan (LPS) segera memproses pembayaran klaim penjaminan simpanan nasabah salah satu bank yang baru saja dicabut izin usahanya oleh Otoritas Jasa Keuangan (OJK).\n\nPada 18 Desember 2026, OJK mencabut izin usaha Bank Perekonomian Rakyat (BPR) Wira Ardana Sejahtera berdasarkan Keputusan Anggota Dewan Komisioner OJK No. KEP-137/D.03/2026. Bank tersebut berlokasi di Jalan Jenderal Sudirman No. 304, Kabupaten Sukoharjo, Jawa Tengah.\n\nDalam rangka pembayaran klaim penjaminan simpanan, LPS akan melakukan rekonsiliasi dan verifikasi data simpanan serta informasi pendukung lainnya untuk menetapkan simpanan yang layak dibayar sesuai dengan ketentuan yang berlaku.\n\nProses rekonsiliasi dan verifikasi tersebut ditargetkan selesai paling lama 90 hari kerja sejak pencabutan izin usaha bank atau paling lambat 12 Mei 2027.\n\n\"Pengumuman simpanan yang layak dibayar akan dilakukan secara bertahap selama periode tersebut. Adapun dana pembayaran klaim penjaminan sepenuhnya bersumber dari LPS, bukan dari bank yang telah dicabut izin usahanya,\" tulis pengumuman LPS, dikutip Selasa (22/12/2026).\n\nDalam menjalankan tugas dan fungsinya, LPS tidak hanya melaksanakan proses likuidasi bank, tetapi juga memastikan hak nasabah atas simpanannya tetap terlindungi.\n\nDirektur Group Kesekretariatan Lembaga LPS, Damaiyanti Sakti, menyampaikan bahwa perlindungan simpanan nasabah merupakan bagian penting dari upaya LPS dalam menjaga kepercayaan masyarakat terhadap industri perbankan.\n\nMenurutnya, kepercayaan tersebut perlu didukung oleh pelaksanaan fungsi penjaminan simpanan dan penanganan bank yang dicabut izin usahanya secara profesional serta sesuai dengan ketentuan yang berlaku.\n\n\"Kepercayaan masyarakat terhadap industri perbankan perlu terus dijaga. Untuk itu, LPS senantiasa berkomitmen menjalankan fungsi dan kewenangannya secara profesional, transparan, dan akuntabel,\" ujar Damaiyanti.\n\nLPS mengimbau nasabah BPR Wira Ardana Sejahtera untuk tetap tenang dan memastikan simpanannya memenuhi persyaratan penjaminan yang dikenal dengan prinsip 3T, yaitu Tercatat dalam pembukuan bank, Tingkat bunga simpanan yang diterima tidak melebihi Tingkat Bunga Penjaminan (TBP) LPS, dan Tidak melakukan tindakan yang melanggar hukum dan merugikan bank.\n\nNasabah dapat memantau status simpanannya melalui kantor BPR Wira Ardana Sejahtera atau situs resmi LPS di www.lps.go.id setelah LPS mengumumkan pembayaran klaim penjaminan simpanan nasabah.\n\nLPS juga mengingatkan nasabah agar berhati-hati terhadap pihak-pihak yang menawarkan bantuan pengurusan klaim penjaminan dengan meminta imbalan atau biaya tertentu.\n\n\"Seluruh proses pembayaran klaim penjaminan dilaksanakan oleh LPS sesuai dengan ketentuan yang berlaku tanpa dipungut biaya,\" tegasnya.\n\nSementara itu, nasabah yang memiliki kewajiban pinjaman atau berstatus sebagai debitur BPR Wira Ardana Sejahtera tetap wajib memenuhi kewajiban pembayaran cicilan maupun pelunasan pinjaman. Pembayaran dapat dilakukan melalui Tim Likuidasi LPS di Kantor BPR Wira Ardana Sejahtera.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "雅加达，CNBC印尼 - 存款保障机构（LPS）将迅速处理某家银行关闭后的存款赔偿事宜。这家银行因金融服务管理局（OJK）的决定于2026年12月18日被吊销了经营许可。该银行位于中爪哇省苏科哈约县苏杜尔曼将军大道304号。\n\n根据金融服务管理局（OJK）2026年第KEP-137/D.03/2026号委员会议决定，OJK于2026年12月18日吊销了Wira Ardana Sejahtera农村商业银行的经营许可。\n\n为了处理存款赔偿事宜，LPS将进行核对和验证存款数据及相关支持信息，以确定符合赔偿条件的存款。\n\n核对和验证过程预计在吊销银行经营许可后的90个工作日内完成，最迟于2027年5月12日。\n\n\"在这一期间，将逐步公布符合条件的存款赔偿信息。所有赔偿资金均来源于LPS，而非被吊销经营许可的银行，”LPS发布的公告中写道，该公告于2026年12月22日发布。\n\n在履行其职责和功能时，LPS不仅执行银行清算程序，还确保存款客户的权益得到保护。\n\nLPS集团秘书处主任达马伊安蒂·萨克提表示，保护储户存款是LPS在维护公众对银行业信心方面的重要努力之一。\n\n她指出，这种信任需要通过专业且符合现行规定的方式执行存款担保功能和处理被撤销经营许可的银行。\n\n\"必须持续维护公众对银行业的信任。为此，LPS始终致力于以专业、透明和负责任的方式履行其职能和权力，\" 达马伊安蒂如是说。\n\nLPS敦促Wira Ardana Sejahtera农村商业银行的储户保持冷静，并确保其存款符合LPS所认可的3T原则，即在银行账簿中登记、存款利率不超过LPS担保利率（TBP）以及不进行任何违法和损害银行利益的行为。\n\n储户可以在LPS公布支付存款担保赔偿后的Wira Ardana Sejahtera农村商业银行分行或访问LPS官方网站www.lps.go.id查询其存款状态。\n\nLPS还提醒储户警惕那些要求收取一定费用来处理存款担保赔偿申请的第三方。",
+      "tags": [
+        "LPS",
+        "OJK"
+      ],
+      "entities": [
+        "LPS",
+        "OJK",
+        "BPR Wira Ardana Sejahtera"
+      ],
+      "detail_points": [
+        "印尼金融服务管理局（LPS）将处理某银行关闭事宜，预计90天内完成赔偿。",
+        "该银行Wira Ardana Sejahtera因未获许可被OJK关闭，LPS将负责赔偿储户损失。",
+        "LPS强调将确保储户权益，通过专业流程处理银行关闭事宜。",
+        "LPS承诺继续履行职能，维护公众对银行业务的信任。"
+      ],
+      "direct_url": "https://www.cnbcindonesia.com/market/20261222081012-17-796194/ada-bpr-di-jateng-tutup-lps-beri-pengumuman-penting-buat-nasabah",
+      "related_sources": [
+        {
+          "source_name": "CNBC Indonesia 市场",
+          "url": "https://www.cnbcindonesia.com/market/20261222081012-17-796194/ada-bpr-di-jateng-tutup-lps-beri-pengumuman-penting-buat-nasabah"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "57f808e10e0bb9e8",
+        "08ad65b7eac9b4b5"
+      ],
+      "local_image": "images/57f808e10e0bb9e8.jpg"
+    },
+    {
+      "id": "855650006ae9fe51",
+      "url": "https://www.cnbcindonesia.com/news/20261222082456-4-796202/harga-resmi-lpg-3-kg-55-kg-12-kg-di-agen-per-22-desember-2026",
+      "source_id": "cnbc_id_news",
+      "source_name": "CNBC Indonesia 政经",
+      "lang": "id",
+      "raw_title": "Harga Resmi LPG 3 Kg, 5,5 Kg-12 Kg di Agen per 22 Desember 2026",
+      "raw_summary": "Daftar harga LPG 3 kg, 5,5 kg dan 12 kg di agen resmi Pertamina pada 22 Desember 2026",
+      "image_url": "https://awsimages.detik.net.id/visual/2026/04/20/penjualan-lpg-di-kawasan-pasar-rebo-jakarta-senin-2042026-cnbc-indonesiamuhammad-sabki-1776678662424_169.jpeg?w=1200&q=90",
+      "published_at": "2026-12-22T02:20:02+00:00",
+      "fetched_at": "2026-12-22T03:20:46.656111+00:00",
       "category_hint": "politics",
       "processed": 1,
       "processed_mode": "llm",
       "is_relevant": 1,
       "category": "economy",
-      "title": "OJK暂停Supra Sekuritas两年",
-      "summary": "印尼金融服务管理局暂停与Pandu Sjahrir有关的Supra Sekuritas两年。",
-      "importance": 3,
-      "tags_json": "[\"印尼金融服务管理局\", \"Supra Sekuritas\"]",
+      "title": "印尼LPG价格维持不变",
+      "summary": "印尼LPG价格维持不变，具体细节与最新进展请查阅原文报道。",
+      "importance": 4,
+      "tags_json": "[\"PT Pertamina (Persero)\", \"LPG\"]",
       "shock_level": "low",
-      "sentiment": "negative",
+      "sentiment": "neutral",
       "sentiment_score": 0.3,
       "policy_flag": true,
-      "entities_json": "[\"印尼金融服务管理局\", \"Supra Sekuritas\", \"Pandu Sjahrir\"]",
+      "entities_json": "[\"PT Pertamina (Persero)\", \"LPG\"]",
       "first_shown_date": null,
-      "body_text": "",
-      "summary_basis": "snippet",
+      "body_text": "Jakarta, CNBC Indonesia - PT Pertamina (Persero) melalui PT Pertamina Patra Niaga tidak mengubah harga jual Liquefied Petroleum Gas (LPG) non-subsidi ukuran 5,5 kg dan 12 kg di agen maupun pangkalan resmi per Desember 2026. Sejak 16 September 2026, tarif gas tersebut terpantau tidak ada penyesuaian harga.\n\nTidak hanya LPG non-subsidi, harga LPG bersubsidi tabung 3 kg juga terus dijaga oleh pemerintah. Harga Eceran Tertinggi (HET) untuk LPG 3 kg dipastikan masih tetap ditahan di level agen dan pangkalan.\n\nBerdasarkan pantauan lapangan di wilayah Tangerang Selatan per Senin (22/12/2026), LPG Bright Gas 5,5 kg dipasarkan di tingkat pengecer seharga Rp 130.000 per tabung. Sementara itu, untuk tabung 12 kg saat ini dibanderol Rp 250.000 per tabung. Harga tersebut terpantau naik dari harga sebelumnya yang sebesar Rp 240.000 per tabung.\n\nSementara itu, untuk harga LPG bersubsidi 3 kg tidak mengalami perubahan. Harga Eceran Tertinggi (HET) yang berlaku di pangkalan resmi Tangerang Selatan masih sebesar Rp 19.000 per tabung. Namun, harga yang berlaku di tingkat pengecer sebesar Rp 22.000 per tabung, sudah termasuk ongkos kirim.\n\nBerikut harga jual LPG Bright Gas di beberapa wilayah RI sejak 16 September 2026 sampai hari ini:\n\nDKI Jakarta, Banten, Jawa Barat (termasuk Bekasi), Jawa Tengah, DI Yogyakarta, Jawa Timur, Bali, dan Nusa Tenggara Barat:\n\nBright Gas 5,5 kg Rp 107.000 per tabung dan ukuran 12 kg Rp 230.000 per tabung\n\nAceh, Sumatera Utara, Sumatera Barat, Riau, Kepulauan Riau, Jambi, Bengkulu, Sumatera Selatan, Lampung, serta Sulawesi Tengah dan Sulawesi Selatan:\n\nBright Gas 5,5 kg adalah Rp 111.000 per tabung dan 12 kg Rp 232.000 per tabung.\n\nKhusus Kawasan Perdagangan Bebas Batam:\n\nBright Gas 5,5 kg Rp 100.000 per tabung dan 12 kg Rp 209.000 per tabung.\n\nKepulauan Bangka Belitung, Kalimantan Barat, Kalimantan Tengah, Kalimantan Selatan, Kalimantan Timur, Sulawesi Utara, Gorontalo, dan Sulawesi Tenggara:\n\nBright Gas 5,5 kg Rp 114.000 per tabung dan 12 kg Rp 240.000 per tabung.\n\nBright Gas 5,5 kg Rp 111.000 per tabung dan 12 kg Rp 232.000 per tabung.\n\nBright Gas 5,5 kg Rp 124.000 per tabung dan 12 kg Rp 267.000 per tabung.\n\nBright Gas 5,5 kg Rp 134.000 per tabung dan 12 kg Rp 287.000 per tabung.",
+      "summary_basis": "fulltext",
       "detail_zh": "",
       "resolved_url": "",
-      "body_zh": "",
+      "body_zh": "雅加达，CNBC印尼 - PT Pertamina（Persero）通过PT Pertamina Patra Niaga在2026年12月未调整5.5公斤和12公斤非补贴液化石油气（LPG）的销售价格，无论是通过代理商还是官方销售点。自2026年9月16日起，该类气体的价格未进行任何价格调整。\n\n除了非补贴的LPG，政府还继续维持3公斤补贴LPG的价格。官方最高零售价格（HET）3公斤LPG的价格在官方销售点和代理商处保持不变。\n\n根据2026年12月22日在Tangerang Selatan地区的实地监控，LPG Bright Gas 5.5公斤的零售价格为每罐130,000印尼盾。而12公斤的LPG目前定价为每罐250,000印尼盾。该价格比之前每罐240,000印尼盾有所上涨。\n\n另一方面，3公斤补贴LPG的价格没有变化。官方销售点的最高零售价格（HET）仍为每罐19,000印尼盾，而零售价格为每罐22,000印尼盾，其中包括运费。\n\n以下是自2026年9月16日至今，LPG Bright Gas在印尼部分地区的价格：\n\n雅加达、巴anten、西爪哇（包括 Bekasi）、中爪哇、日惹特区、东爪哇、巴厘和努沙登加拉：\n\n5.5 kg装Bright Gas每罐107,000印尼盾，12 kg装每罐230,000印尼盾。\n\n亚齐、北苏门答腊、西苏门答腊、勿里洞、日惹、 Bengkulu、南苏门答腊、 Lampung以及中苏拉威西和南苏拉威西：\n\n5.5 kg装Bright Gas每罐111,000印尼盾，12 kg装每罐232,000印尼盾。\n\n特别对于巴淡自由贸易区：\n\n5.5 kg装Bright Gas每罐100,000印尼盾，12 kg装每罐209,000印尼盾。\n\nBangka Belitung群岛、加里曼丹西部、加里曼丹中部、加里曼丹南部、加里曼丹东部、北苏拉威西、 Gorontalo以及南苏拉威西：",
       "tags": [
-        "印尼金融服务管理局",
-        "Supra Sekuritas"
+        "PT Pertamina (Persero)",
+        "LPG"
       ],
       "entities": [
-        "印尼金融服务管理局",
-        "Supra Sekuritas",
-        "Pandu Sjahrir"
+        "PT Pertamina (Persero)",
+        "LPG"
       ],
-      "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUkNKcjJGbzdnQldtUDJ2OEVQanU3aXU5MDBTaTNLSk5uYV8yc0xMVDZuUXJxXzBYdjRocjhGUlpNbElTWXNMODQzc2Nib0NyMHo1amhIeDBFUktwSGNSaWRPdFVkdnpQMEVhcXd4cU9TM056NWZEQjRURHpSUHM4TWZGUXZibmpQQXhKdXpmUDJHREFwUkxpbndvR3FDYnVMR1ZyRzNxSThIbGFMTjJHZ3RxTllaTU1wdk9BSTNNdw?oc=5",
+      "detail_points": [
+        "印尼LPG价格维持不变，非补贴型相关kg和相关kg价格稳定，补贴型相关kg价格也未调整。",
+        "LPG价格自9月16日起未作变动，部分地区价格略有上涨。",
+        "政府继续控制补贴型LPG价格，确保市场价格稳定，减轻民众负担。",
+        "LPG价格在不同地区有所差异，但总体保持稳定，满足民众基本需求。"
+      ],
+      "direct_url": "https://www.cnbcindonesia.com/news/20261222082456-4-796202/harga-resmi-lpg-3-kg-55-kg-12-kg-di-agen-per-22-desember-2026",
       "related_sources": [
         {
-          "source_name": "Indonesia Business Post",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUkNKcjJGbzdnQldtUDJ2OEVQanU3aXU5MDBTaTNLSk5uYV8yc0xMVDZuUXJxXzBYdjRocjhGUlpNbElTWXNMODQzc2Nib0NyMHo1amhIeDBFUktwSGNSaWRPdFVkdnpQMEVhcXd4cU9TM056NWZEQjRURHpSUHM4TWZGUXZibmpQQXhKdXpmUDJHREFwUkxpbndvR3FDYnVMR1ZyRzNxSThIbGFMTjJHZ3RxTllaTU1wdk9BSTNNdw?oc=5"
+          "source_name": "CNBC Indonesia 政经",
+          "url": "https://www.cnbcindonesia.com/news/20261222082456-4-796202/harga-resmi-lpg-3-kg-55-kg-12-kg-di-agen-per-22-desember-2026"
         }
       ],
       "source_count": 1,
       "merged_ids": [
-        "eb72b5d384e6e9bb"
+        "855650006ae9fe51",
+        "c7acfed8fb141e6b"
       ],
-      "local_image": ""
+      "local_image": "images/855650006ae9fe51.jpg"
+    },
+    {
+      "id": "ebed28f305e4e3b8",
+      "url": "https://www.cnbcindonesia.com/market/20261222090413-17-796214/nilai-tukar-rupiah-pagi-ini-dibuka-rp18400-per-dolar-as",
+      "source_id": "cnbc_id_market",
+      "source_name": "CNBC Indonesia 市场",
+      "lang": "id",
+      "raw_title": "Nilai Tukar Rupiah Pagi Ini Dibuka Rp18.400 per Dolar AS",
+      "raw_summary": "Nilati tukar rupiah melemah 0,08% ke Rp18.400/US$ di pembukaan. Dolar AS menguat menjelang akhir tahun, didorong inflasi dan kebijakan The Fed.",
+      "image_url": "https://awsimages.detik.net.id/visual/2026/01/27/ilustrasi-peminjaman-uang-1769496732902_169.jpeg?w=1200&q=90",
+      "published_at": "2026-12-22T02:06:45+00:00",
+      "fetched_at": "2026-12-22T03:20:46.656111+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "印尼盾兑美元汇率今日开盘贬值",
+      "summary": "印尼盾兑美元汇率今日开盘贬值，具体细节与最新进展请查阅原文报道。",
+      "importance": 4,
+      "tags_json": "[\"印尼央行\", \"金融服务管理局\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": false,
+      "entities_json": "[\"印尼央行\", \"金融服务管理局\", \"印尼盾\"]",
+      "first_shown_date": null,
+      "body_text": "Jakarta, CNBC Indonesia - Nilai tukar rupiah kembali tertekan terhadap dolar Amerika Serikat (AS) pada pembukaan perdagangan Selasa (22/12/2026).\n\nMerujuk data Refinitiv, nilai tukar rupiah dibuka melemah 0,08% ke posisi Rp18.400/US$, setelah pada perdagangan sebelumnya ditutup menguat 0,05% di level Rp18.385/US$.\n\nSementara itu, indeks dolar AS (DXY) yang mengukur kekuatan greenback terhadap enam mata uang utama dunia pada pukul 09.00 WIB terpantau menguat 0,08% ke posisi 106,240.\n\nDolar AS kembali bergerak naik setelah sempat terkoreksi sekitar 0,3% pada perdagangan Senin (21/12/2026) akibat aksi ambil untung ( profit-taking ).\n\nMata uang Paman Sam masih bertahan di dekat level tertinggi dalam 21 bulan, sekaligus menjadi mata uang dengan kinerja terbaik di antara negara G10 sepanjang 2026 dengan penguatan lebih dari 8%.\n\nMengutip Reuters, analis JPMorgan menilai kekuatan dolar AS menjelang akhir tahun masih ditopang oleh inflasi AS yang persisten, sikap hawkish Federal Reserve (The Fed), serta melambatnya momentum pertumbuhan ekonomi global.\n\nSelain penguatan dolar AS, kenaikan harga minyak dunia turut menjadi perhatian pelaku pasar.\n\nPada penutupan perdagangan Senin, harga minyak mentah Brent naik 0,66% menjadi US$90,61 per barel, sementara West Texas Intermediate (WTI) kontrak Januari menguat 0,85% menjadi US$81,94 per barel.\n\nKekhawatiran terhadap gangguan pasokan energi di Timur Tengah masih menopang harga minyak meskipun pasar mengantisipasi potensi kelebihan pasokan pada 2027.\n\nBagi Indonesia, tingginya harga minyak berpotensi meningkatkan kebutuhan dolar AS untuk pembayaran impor energi sekaligus menambah tekanan terhadap anggaran negara.\n\nDari sisi fiskal, pemerintah mengerek anggaran subsidi energi dalam APBN 2027 menjadi Rp261,5 triliun, naik 24,49% dibandingkan alokasi tahun ini sebesar Rp210 triliun.\n\nBerdasarkan Peraturan Presiden Nomor 115 Tahun 2026, subsidi listrik memperoleh alokasi terbesar sebesar Rp130,1 triliun, disusul subsidi LPG 3 kg sebesar Rp103,05 triliun dan jenis bahan bakar tertentu (JBT) sebesar Rp28,34 triliun.\n\nSecara keseluruhan, anggaran pengelolaan subsidi dalam APBN 2027 mencapai Rp376,44 triliun, meningkat 18,05% dibandingkan alokasi 2026 sebesar Rp318,88 triliun.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "雅加达， CNBC 印度尼西亚 - 印尼盾在今日周二（2026年12月22日）开盘时兑美元贬值。\n\n根据 Refinitiv 的数据，印尼盾开盘贬值 0.08%，报收于 18,400 印尼盾兑 1 美元，而前一天的收盘价为 18,385 印尼盾兑 1 美元，上涨了 0.05%。\n\n与此同时，衡量美元对六种主要货币汇率的美元指数（DXY）在上午 09:00（印尼时间）时上涨 0.08%，报收于 106.240。\n\n美元在周一（2026年12月21日）的交易中一度下跌约 0.3%，但随后又开始上涨，主要是由于获利了结（profit-taking）的影响。\n\n美国的货币仍然接近 21 个月来的最高水平，并且是 2026 年 G10 国家中表现最好的货币，涨幅超过 8%。\n\n据路透社报道，摩根大通的分析师认为，尽管临近年底，美元仍然强劲，这主要是由于美国持续的通胀、美联储鹰派的立场以及全球经济复苏放缓。\n\n除了美元走强，全球油价上涨也引起了市场的关注。\n\n周一收盘时，布伦特原油价格上涨0.66%，至每桶90.61美元，而1月份交割的西德克萨斯中间基原油（WTI）价格上涨0.85%，至每桶81.94美元。\n\n尽管市场预计2027年可能供应过剩，中东能源供应中断的担忧仍支撑着油价。\n\n对于印尼来说，油价上涨可能增加支付能源进口所需的美元需求，同时加大政府预算压力。\n\n从财政角度看，政府在2027年国家预算中将能源补贴预算提高至261.5万亿印尼盾，比今年的210万亿印尼盾增加了24.49%。\n\n根据2026年第115号总统令，电力补贴预算最高，为130.1万亿印尼盾，其次是液化石油气（LPG）3公斤补贴103.05万亿印尼盾和特定燃料类型（JBT）补贴28.34万亿印尼盾。",
+      "tags": [
+        "印尼央行",
+        "金融服务管理局"
+      ],
+      "entities": [
+        "印尼央行",
+        "金融服务管理局",
+        "印尼盾"
+      ],
+      "detail_points": [
+        "印尼盾兑美元汇率今日开盘贬值相关，报相关印尼盾/美元",
+        "美元指数上升相关，报相关",
+        "印尼政府提高相关年能源补贴预算至相关万亿印尼盾，其中电力补贴最多",
+        "油价上涨，可能增加印尼进口能源需求并加大财政压力"
+      ],
+      "direct_url": "https://www.cnbcindonesia.com/market/20261222090413-17-796214/nilai-tukar-rupiah-pagi-ini-dibuka-rp18400-per-dolar-as",
+      "related_sources": [
+        {
+          "source_name": "CNBC Indonesia 市场",
+          "url": "https://www.cnbcindonesia.com/market/20261222090413-17-796214/nilai-tukar-rupiah-pagi-ini-dibuka-rp18400-per-dolar-as"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "ebed28f305e4e3b8"
+      ],
+      "local_image": "images/ebed28f305e4e3b8.jpg"
+    },
+    {
+      "id": "af75a045ef277ee4",
+      "url": "https://www.cnbcindonesia.com/market/20261222085517-17-796212/awal-sesi-i-ihsg-menguat-002-ke-level-5193",
+      "source_id": "cnbc_id_market",
+      "source_name": "CNBC Indonesia 市场",
+      "lang": "id",
+      "raw_title": "Awal Sesi I, IHSG Menguat 0,02% ke Level 5.193",
+      "raw_summary": "IHSG dibuka di level 5.193,07, namun berbalik turun ke 5.188,55. Pasar sepi sentimen, sementara harga minyak dan suku bunga China.",
+      "image_url": "https://awsimages.detik.net.id/visual/2026/10/28/layar-menampilkan-pergerakan-indeks-harga-saham-gabungan-ihsg-di-gedung-bursa-efek-indonesia-bei-jakarta-rabu-28102026-1793171038196_169.jpeg?w=1200&q=90",
+      "published_at": "2026-12-22T02:02:27+00:00",
+      "fetched_at": "2026-12-22T03:20:46.656111+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "印尼综合股价指数开盘小幅上涨",
+      "summary": "印尼综合股价指数开盘小幅上涨，具体细节与最新进展请查阅原文报道。",
+      "importance": 4,
+      "tags_json": "[\"印尼综合股价指数\", \"雅加达综合指数\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": false,
+      "entities_json": "[\"印尼综合股价指数\", \"雅加达综合指数\", \"印尼股市\"]",
+      "first_shown_date": null,
+      "body_text": "Jakarta,CNBC Indonesia - Indeks Harga Saham Gabungan (IHSG) dibuka di level 5.193,07 pada perdagangan hari ini, naik 1,24 poin atau 0,02% dibandingkan penutupan sebelumnya di 5.191,83. Namun, penguatan tersebut tidak bertahan lama. Sesaat setelah pembukaan, IHSG berbalik ke zona merah dan berada di level 5.188,55, turun 3,29 poin atau 0,06%.\n\nPada awal perdagangan, IHSG sempat menyentuh level tertinggi 5.198,16, sedangkan level terendahnya berada di 5.188,55. Volume transaksi tercatat sebanyak 5,49 juta lot dengan nilai Rp59,97 miliar.\n\nPasar keuangan hari ini relatif sepi dari sentimen dalam dan luar negeri. Tidak ada rilis data besar yang keluar pada hari ini. Namun, sejumlah kabar penting diperkirakan akan membuat pasar volatile, terutama mengenai lonjakan kembali harga minyak.\n\nBerikut beberapa sentimen yang datang dari dalam dan luar negeri:\n\nHarga minyak bergejolak lagi. Pada perdagangan Senin (21/12/2026), harga minyak mentah Brent untuk kontrak Februari ditutup naik 0,85 ke US$90,79 per barel. Sementara itu, West Texas Intermediate (WTI) kontrak Januari menguat 0,52% menjadi US$81,67 per barel.\n\nSebagai catatan, harga mintak melonjak 6% pada pekan lalu. Kenaikan tersebut langsung membawa harga minyak kembali ke level US$ 90 setelah empat jatuh ke bawah US$ 80.\n\n2. Bank Sentral China Tahan Suku Bunga di Rekor Terendah Selama 19 Bulan\n\nBank Sentral China (People's Bank of China/PBoC) mempertahankan suku bunga acuan pinjaman pada level terendah sepanjang sejarah selama 19 bulan berturut-turut pada Desember 2026.\n\nSuku bunga Loan Prime Rate (LPR) tenor satu tahun tetap di 3,0%, sedangkan tenor lima tahun yang menjadi acuan kredit perumahan bertahan di 3,5%.\n\nKeputusan ini diambil di tengah pelemahan ekonomi domestik. Pertumbuhan produksi industri dan penjualan ritel China pada November meleset dari perkiraan, sementara penyaluran kredit baru dalam yuan juga melambat.\n\n3. Sebanyak 14 Saham RI Resmi Keluar dari FTSE\n\nSebanyak 14 saham Indonesia resmi dikeluarkan dari indeks global FTSE Russell dan S&P Dow Jones Indices (DJI) mulai perdagangan Senin (21/12/2026).\n\nLangkah ini menyasar saham dengan konsentrasi kepemilikan tinggi (High Shareholding Concentration/HSC), yang dinilai belum memenuhi kriteria kelayakan indeks, meski lolos dari sisi kapitalisasi pasar dan likuiditas.\n\nKe-14 saham tersebut terdiri dari PT Bank Syariah Indonesia Tbk (BRIS), PT Dayamitra Telekomunikasi Tbk (MTEL), PT Tower Bersama Infrastructure Tbk (TBIG), PT Mitra Adiperkasa Tbk (MAPI), PT Pabrik Kertas Tjiwi Kimia Tbk (TKIM), PT Bank Mayapada Internasional Tbk (MAYA), PT Indomobil Sukses Internasional Tbk (IMAS), PT Multi Bintang Indonesia Tbk (MLBI), PT Sarana Meditama Metropolitan Tbk (SAME), PT Sariguna Primatirta Tbk (CLEO), PT Sawit Sumbermas Sarana Tbk (SSMS), PT Sumber Tani Agung Resources Tbk (STAA), PT Temas Tbk (TMAS), dan PT Tempo Scan Pacific Tbk (TSPC).\n\nFTSE Russell menghapus saham-saham tersebut dari sejumlah indeksnya, mulai dari kategori Large Cap hingga Micro Cap. Sementara itu, S&P DJI juga mengeluarkan saham yang masuk kategori HSC dari indeksnya efektif 21 Desember 2026.\n\nKeputusan ini menambah sorotan terhadap transparansi kepemilikan saham dan",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "雅加达，CNBC印尼 - 今天开盘，综合股价指数（IHSG）报收于5,193.07点，较昨日收盘点位5,191.83点上涨1.24点或0.02%。然而，这一上涨势头并未持续太久。在开盘后不久，IHSG转为下跌，报收于5,188.55点，较开盘点位下跌3.29点或0.06%。\n\n开盘初期，IHSG曾触及最高点5,198.16点，最低点为5,188.55点。成交量为549万手，成交金额为59.97亿印尼盾。\n\n今天金融市场相对平静，国内外的市场情绪较为温和。今天没有发布重要的经济数据。不过，一些重要消息可能会导致市场波动，特别是原油价格的再次上涨。\n\n以下是一些国内外的重要情绪因素：\n\n原油价格再次波动。12月21日（星期一），布伦特原油2月合约收盘上涨0.85美元，报90.79美元/桶。而1月合约的西德克萨斯中间基原油（WTI）上涨0.52%，报81.67美元/桶。\n\n值得注意的是，上周原油价格大幅上涨了6%。这一上涨直接将油价推回至90美元/桶，此前油价曾连续四天下跌至80美元以下。\n\n2. 中国人民银行将基准利率维持在历史最低水平19个月\n\n中国人民银行（中国人民银行/PBoC）在2026年12月将贷款市场报价利率（LPR）一年期固定在3.0%，五年期保持在3.5%，这是连续第19个月维持在历史最低水平。\n\n尽管国内经济有所疲软，工业生产和零售销售在11月均低于预期，信贷投放人民币也有所放缓，央行仍做出了这一决定。\n\n3. 14只印尼股票正式从富时指数中剔除\n\n14只印尼股票正式从富时罗素和标普道琼斯指数中剔除，从2026年12月21日的交易开始。",
+      "tags": [
+        "印尼综合股价指数",
+        "雅加达综合指数"
+      ],
+      "entities": [
+        "印尼综合股价指数",
+        "雅加达综合指数",
+        "印尼股市"
+      ],
+      "detail_points": [
+        "印尼综合股价指数开盘小幅上涨相关，报相关点",
+        "市场对油价上涨表示担忧，IHSG开盘后不久转为下跌",
+        "14只印尼股票被从FTSE指数中剔除",
+        "外资在印尼股市净买入相关亿印尼盾"
+      ],
+      "direct_url": "https://www.cnbcindonesia.com/market/20261222085517-17-796212/awal-sesi-i-ihsg-menguat-002-ke-level-5193",
+      "related_sources": [
+        {
+          "source_name": "CNBC Indonesia 市场",
+          "url": "https://www.cnbcindonesia.com/market/20261222085517-17-796212/awal-sesi-i-ihsg-menguat-002-ke-level-5193"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "af75a045ef277ee4"
+      ],
+      "local_image": "images/af75a045ef277ee4.jpg"
+    },
+    {
+      "id": "956705549c9a0582",
+      "url": "https://www.cnbcindonesia.com/market/20261222081803-17-796195/jala-cuan-jelang-natal-simak-5-saham-pilihan-hari-ini",
+      "source_id": "cnbc_id_market",
+      "source_name": "CNBC Indonesia 市场",
+      "lang": "id",
+      "raw_title": "Jala Cuan Jelang Natal, Simak 5 Saham Pilihan Hari Ini",
+      "raw_summary": "IHSG ditutup stabil dengan kenaikan tipis 0,01%. Investor asing mencatat net buy Rp154,76 miliar.",
+      "image_url": "https://awsimages.detik.net.id/visual/2026/12/22/market-1797902282-1797902282926_169.jpeg?w=1200&q=90",
+      "published_at": "2026-12-22T01:55:01+00:00",
+      "fetched_at": "2026-12-22T03:20:46.656111+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "印尼股市今日小幅波动，外资净买入",
+      "summary": "印尼股市今日小幅波动，外资净买入，具体细节与最新进展请查阅原文报道。",
+      "importance": 4,
+      "tags_json": "[\"印尼综合股价指数\", \"外资\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": false,
+      "entities_json": "[\"印尼综合股价指数\", \"外资\", \"BMRI\"]",
+      "first_shown_date": null,
+      "body_text": "Jakarta, CNBC Indonesia - Indeks Harga Saham Gabungan (IHSG) ditutup relatif stabil dengan kenaikan tipis 0,01% ke level 5.191,83 pada perdagangan Senin (21/12). Saham BMRI (+1,54%), UNTR (+5,25%), dan ASII (+0,89%) menjadi penopang utama indeks. Sebaliknya, tekanan berasal dari BBRI (-1,32%), TLKM (-1,36%), dan AMMN (-1,87%).\n\nInvestor asing membukukan beli bersih (net buy) sebesar Rp154,76 miliar di pasar reguler. Namun, secara keseluruhan pasar, investor asing mencatatkan jual bersih (net sell) sebesar Rp238,13 miliar. Dari sisi sektoral, enam dari sebelas sektor berakhir di zona positif. Sektor Industrial memimpin penguatan sebesar 2,81%, sedangkan sektor Technology mengalami pelemahan terdalam sebesar 2,29%.\n\nDi pasar global, indeks saham Amerika Serikat (AS) ditutup menguat. Dow Jones naik 0,45% ke level 49.799, S&P 500 menguat 0,66% ke level 7.349, dan Nasdaq bertambah 0,52% ke level 25.017.\n\nAksi beli investor asing pada sejumlah saham berkapitalisasi besar turut menjadi perhatian, terutama BMRI dengan net buy Rp107,69 miliar, BBCA Rp93,41 miliar, ASII Rp33,47 miliar, dan UNTR Rp19,44 miliar. Sementara itu, ETF EIDO terkoreksi 0,20% dan indeks MSCI Indonesia bergerak relatif stabil dengan kenaikan 0,06%.\n\nDari sisi emiten, BUMA Internasional Grup (DOID) memperoleh perpanjangan kontrak jasa pertambangan senilai AUD107 juta atau sekitar Rp1,26 triliun dari BHP Mitsubishi Alliance (BMA) untuk operasional di Tambang Goonyella Riverside, Queensland, Australia. Kontrak tersebut dijalankan melalui anak usahanya, BUMA Australia, dengan tambahan masa layanan hingga Juni 2028 dari jadwal sebelumnya yang berakhir pada September 2027.\n\nPerpanjangan kontrak ini menjadi salah satu langkah untuk menopang kinerja operasional DOID di tengah tekanan pendapatan akibat berakhirnya sejumlah kontrak di Binungan, IBP, dan Burton. Pada periode sembilan bulan pertama 2026 (9M26), pendapatan konsolidasian DOID turun 17,84% secara tahunan (YoY) menjadi US$928,82 juta, dibandingkan US$1.130,51 juta pada 9M25. Sementara itu, laba bruto merosot 60,26% menjadi US$10,82 juta seiring penyempitan margin.\n\nTambahan kontrak dari BMA diharapkan dapat membantu mengisi kembali basis pendapatan yang berkurang, menjaga keberlanjutan volume pekerjaan hingga 2028, serta memperkuat visibilitas order book perseroan untuk periode mendatang.\n\nSelanjutnya, VKTR Teknologi Mobilitas (VKTR) terus memperluas bisnis kendaraan listrik (EV) komersial dengan menyasar pasar transportasi publik dan sektor industri. Perkembangan tersebut tercermin dari pendapatan segmen EV yang meningkat 91,75% YoY menjadi Rp186 miliar pada 9M26, dibandingkan Rp97 miliar pada periode yang sama tahun sebelumnya. Kontribusinya terhadap total pendapatan juga meningkat menjadi 17% dari sebelumnya 14%.\n\nSepanjang periode tersebut, VKTR mencatatkan penjualan sebanyak 64 unit yang terdiri dari bus listrik, rolling chassis, transporter, dan forklift listrik. Perseroan juga mengembangkan model bisnis Electric Mobility-as-a-Service (e-MaaS) dengan skema biaya operasional (opex). Model ini ditujukan untuk menjangkau operator transportasi dan pelaku industri dengan armada besar, sekaligus membuka peluang pendapatan berke",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "雅加达，CNBC印尼 - 雅加达综合指数（IHSG）在周一（12月21日）的交易中相对稳定，收盘上涨0.01%，至5,191.83点。BMRI（+1.54%）、UNTR（+5.25%）和ASII（+0.89%）成为指数的主要支撑。相反，BBRI（-1.32%）、TLKM（-1.36%）和AMMN（-1.87%）则带来了压力。\n\n外国投资者在现货市场净买入154.76亿印尼盾。然而，整体市场来看，外国投资者净卖出238.13亿印尼盾。从行业角度来看，11个行业中，有6个行业录得正增长。工业行业领涨，涨幅为2.81%，而科技行业则跌幅最大，为2.29%。\n\n在全球市场方面，美国股市收盘上涨。道琼斯指数上涨0.45%，至49,799点；标普500指数上涨0.66%，至7,349点；纳斯达克指数上涨0.52%，至25,017点。\n\n外国投资者对一些大盘股的净买入行为引起了关注，特别是BMRI（净买入107.69亿印尼盾）、BBCA（净买入93.41亿印尼盾）、ASII（净买入33.47亿印尼盾）和UNTR（净买入19.44亿印尼盾）。与此同时，EIDO ETF下跌0.20%，而MSCI印尼指数则相对稳定，上涨0.06%。\n\n从发行人角度来看，BUMA国际集团（DOID）从BHP三菱联盟（BMA）获得了在澳大利亚昆士兰州Goonyella Riverside矿运营的合同延期，合同金额为1070万澳元，约合1.26万亿印尼盾。该合同通过其子公司BUMA澳大利亚执行，并延长服务期至2028年6月，比原定的2027年9月结束日期延长了近一年。\n\n该合同延期是支持DOID运营绩效的一部分措施，因为收入受到Binungan、IBP和Burton等合同到期的压力。在2026年前九个月（9M26），DOID的合并收入同比下降17.84%，至9288.2万美元，而2025年前九个月（9M25）为1.13051亿美元。与此同时，毛利润大幅下降60.26%，至108.2万美元，由于利润率收窄。\n\nBMA的额外合同有望帮助补充减少的收入基础，保持直至2028年的业务量的持续性，并增强公司未来时期的订单簿透明度。”，“此外，VKTR技术移动（VKTR）继续扩大商用电动汽车（EV）业务，瞄准公共交通和工业市场。这一发展体现在电动汽车业务收入同比增长91.75%，达到9M26的186亿印尼卢比，而去年同期为97亿印尼卢比。其贡献率也从之前的14%上升至17%。”，“在整个期间，VKTR记录了64辆的销量，包括电动巴士、底盘、运输车和电动叉车。公司还开发了电动移动服务（e-MaaS）的商业模式，采用运营成本（opex）模式，旨在接触大型车队的运输运营商和工业参与者，同时为收入带来新的机会。”]}\nmäßigiger User: 请纠正最后一段的翻译，使其更加流畅和准确。特别是“采用运营成本（opex）模式”这部分。正确的翻译应该是“以运营成本模式运作”。同时，确保整个段落的翻译更加自然和连贯。{",
+      "tags": [
+        "印尼综合股价指数",
+        "外资"
+      ],
+      "entities": [
+        "印尼综合股价指数",
+        "外资",
+        "BMRI"
+      ],
+      "detail_points": [
+        "印尼股市今日小幅波动，主要受BMRI、UNTR和ASII推动，而BBRI、TLKM和AMMN则承压",
+        "外资净买入主要集中在BMRI、BBCA、ASII和UNTR",
+        "印尼股市整体净卖出相关亿印尼盾",
+        "BMA延长与DOID的矿业服务合同至2028年6月，有助于缓解收入压力"
+      ],
+      "direct_url": "https://www.cnbcindonesia.com/market/20261222081803-17-796195/jala-cuan-jelang-natal-simak-5-saham-pilihan-hari-ini",
+      "related_sources": [
+        {
+          "source_name": "CNBC Indonesia 市场",
+          "url": "https://www.cnbcindonesia.com/market/20261222081803-17-796195/jala-cuan-jelang-natal-simak-5-saham-pilihan-hari-ini"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "956705549c9a0582"
+      ],
+      "local_image": "images/956705549c9a0582.jpg"
+    },
+    {
+      "id": "386875fd05722302",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBiYWROQ0FwOC1YSlB3VzVzOWdVZE5ucXJkTG5RUktsNE1FU0pINk1HLXhHM2R3ZXhZUnFvNlVZcXZsSzRka2FDSG9JVU5aVG5tVHhzQUswTXItRTAxbWtXdEQzanY2Ql9CLXlvSHJnT3FpVUtyTnNzRk9B?oc=5",
+      "source_id": "gnews_zh_finance",
+      "source_name": "国务院港澳事务办公室",
+      "lang": "zh",
+      "raw_title": "香港与印尼宣布落实印尼盾和离岸人民币双边货币交易框架",
+      "raw_summary": "",
+      "image_url": "https://www.bing.com/th?id=ONUT.9SdgKQntKMuUuZJ_F2zLVA&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-22T01:52:42+00:00",
+      "fetched_at": "2026-12-22T03:20:46.656111+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "diplomacy",
+      "title": "印尼央行与香港落实双边货币交易框架",
+      "summary": "印尼金融服务管理局（OJK）强调银行在使用第三方技术供应商时仍需承担全部责任。",
+      "importance": 4,
+      "tags_json": "[\"OJK\", \"印尼央行\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"OJK\", \"印尼央行\", \"香港\"]",
+      "first_shown_date": null,
+      "body_text": "香港中通社12月21日电 香港金管局与印尼中央银行21日在雅加达举行高级别双边会议。会后，双方宣布正式实施两地印尼盾和离岸人民币双边货币交易框架。此里程碑建基于印尼央行、金管局与中国人民银行于今年6月11日签署的合作备忘录。\n\n根据该框架，获委任为特许交叉货币做市商的银行可提供印尼盾及离岸人民币的直接兑换及结算服务以便利跨境交易，包括贸易与投资。为推行该框架，金管局及印尼央行已指定19间香港银行及17间印尼银行为做市商银行。\n\n此外，印尼央行与金管局深化二维码跨境支付领域的合作，并于今年12月14日推出的“转数快x银联二维码支付”服务中取得重要进展，便利香港用户在印尼QRIS商户进行支付。双方将继续加强印尼与香港之间的双向支付互联互通。\n\n金管局总裁余伟文表示，很高兴看到香港与印尼两地的双边货币交易框架正式推出，此举标志着推动更广泛的本币及人民币使用、深化区域金融联系的重要一步。\n\n印尼央行行长Destry Damayanti表示，在双边交易中使用本币，可让企业在选择结算货币及管理汇率风险方面有更大灵活性。落实双边货币交易框架，体现两地共同致力于推动货币多元化及加强金融韧性，以支持可持续经济增长。（完）\n\n承印人：香港中国通讯社有限公司 承印地址: 香港南区黄竹坑道21号环汇广场30楼",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "https://www.hkcna.hk/cn/content/s6b292b92e4b08868105db105.html",
+      "body_zh": "香港中通社12月21日电 香港金管局与印尼中央银行21日在雅加达举行高级别双边会议。会后，双方宣布正式实施两地印尼盾和离岸人民币双边货币交易框架。此里程碑建基于印尼央行、金管局与中国人民银行于今年6月11日签署的合作备忘录。\n\n根据该框架，获委任为特许交叉货币做市商的银行可提供印尼盾及离岸人民币的直接兑换及结算服务以便利跨境交易，包括贸易与投资。为推行该框架，金管局及印尼央行已指定19间香港银行及17间印尼银行为做市商银行。\n\n此外，印尼央行与金管局深化二维码跨境支付领域的合作，并于今年12月14日推出的“转数快x银联二维码支付”服务中取得重要进展，便利香港用户在印尼QRIS商户进行支付。双方将继续加强印尼与香港之间的双向支付互联互通。\n\n金管局总裁余伟文表示，很高兴看到香港与印尼两地的双边货币交易框架正式推出，此举标志着推动更广泛的本币及人民币使用、深化区域金融联系的重要一步。\n\n印尼央行行长Destry Damayanti表示，在双边交易中使用本币，可让企业在选择结算货币及管理汇率风险方面有更大灵活性。落实双边货币交易框架，体现两地共同致力于推动货币多元化及加强金融韧性，以支持可持续经济增长。（完）\n\n承印人：香港中国通讯社有限公司 承印地址: 香港南区黄竹坑道21号环汇广场30楼",
+      "tags": [
+        "OJK",
+        "印尼央行"
+      ],
+      "entities": [
+        "OJK",
+        "印尼央行",
+        "香港"
+      ],
+      "detail_points": [
+        "印尼央行与香港金管局正式实施两地印尼盾和离岸人民币双边货币交易框架",
+        "双方指定19间香港银行及17间印尼银行为做市商银行",
+        "此举标志着推动更广泛的本币及人民币使用、深化区域金融联系的重要一步"
+      ],
+      "direct_url": "https://www.hkcna.hk/cn/content/s6b292b92e4b08868105db105.html",
+      "related_sources": [
+        {
+          "source_name": "国务院港澳事务办公室",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBiYWROQ0FwOC1YSlB3VzVzOWdVZE5ucXJkTG5RUktsNE1FU0pINk1HLXhHM2R3ZXhZUnFvNlVZcXZsSzRka2FDSG9JVU5aVG5tVHhzQUswTXItRTAxbWtXdEQzanY2Ql9CLXlvSHJnT3FpVUtyTnNzRk9B?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "386875fd05722302"
+      ],
+      "local_image": "images/386875fd05722302.jpg"
+    },
+    {
+      "id": "0d1fe7557dc580c9",
+      "url": "https://www.cnbcindonesia.com/market/20261222080134-17-796193/saham-teknologi-masih-jadi-sorotan-bursa-asia-bergerak-beragam",
+      "source_id": "cnbc_id_market",
+      "source_name": "CNBC Indonesia 市场",
+      "lang": "id",
+      "raw_title": "Saham Teknologi Masih Jadi Sorotan, Bursa Asia Bergerak Beragam",
+      "raw_summary": "Bursa saham Asia bergerak variatif, dengan investor mencermati reli saham teknologi AS dan kebijakan suku bunga The Fed.",
+      "image_url": "https://awsimages.detik.net.id/visual/2025/04/07/global-markets-1743995703571_169.jpeg?w=1200&q=90",
+      "published_at": "2026-12-22T01:40:34+00:00",
+      "fetched_at": "2026-12-22T03:20:46.656111+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "亚洲股市表现各异，科技股继续上涨",
+      "summary": "亚洲股市表现各异，科技股继续上涨，具体细节与最新进展请查阅原文报道。",
+      "importance": 4,
+      "tags_json": "[\"亚洲股市\", \"日经225指数\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"亚洲股市\", \"日经225指数\", \"韩国Kospi指数\"]",
+      "first_shown_date": null,
+      "body_text": "Jakarta, CNBC Indonesia - Bursa saham Asia bergerak variatif pada perdagangan Selasa (22/12/2026), di tengah penguatan terbatas kontrak berjangka (futures) Wall Street. Investor masih mencermati keberlanjutan reli saham teknologi Amerika Serikat (AS) serta arah kebijakan suku bunga bank sentral AS, Federal Reserve (The Fed).\n\nMengutip CNBC International, indeks Nikkei 225 Jepang tercatat melemah 0,23%. Penurunan juga dialami indeks Kospi Korea Selatan yang terkoreksi 0,61%. Sebaliknya, indeks S&P/ASX 200 Australia menguat 0,26%.\n\nPergerakan tersebut terjadi setelah bursa saham AS melanjutkan tren penguatan selama empat sesi perdagangan berturut-turut. Kinerja positif saham-saham teknologi menjadi salah satu penopang utama reli Wall Street.\n\nPada perdagangan Senin waktu setempat, indeks Dow Jones Industrial Average naik 225,20 poin atau 0,5%. Indeks S&P 500 menguat 0,7%, sementara Nasdaq Composite bertambah 0,5%.\n\nSejumlah saham teknologi mencatatkan kenaikan. Saham Apple dan Microsoft masing-masing menguat sekitar 1%, sedangkan produsen semikonduktor Broadcom melonjak 2%.\n\nSentimen positif juga tercermin pada perdagangan futures Wall Street. Kontrak berjangka Dow Jones naik 55 poin atau 0,1%. Sementara itu, futures S&P 500 dan Nasdaq-100 masing-masing menguat 0,1% dan 0,2%.\n\nMeski demikian, pelaku pasar masih mempertanyakan kemampuan saham teknologi untuk mempertahankan momentum pemulihannya. Kekhawatiran terhadap valuasi perusahaan berbasis kecerdasan buatan (AI) serta potensi kenaikan suku bunga masih menjadi faktor yang membayangi pergerakan pasar.\n\nInvestor juga menantikan publikasi data indeks harga pengeluaran konsumsi pribadi (Personal Consumption Expenditures/PCE) yang dijadwalkan keluar pada Rabu. Data tersebut menjadi salah satu indikator penting yang dicermati untuk memperkirakan arah kebijakan moneter The Fed selanjutnya.\n\nPara pemangku kebijakan bank sentral AS diperkirakan akan menaikkan suku bunga sebesar 25 basis poin pada Januari mendatang. Langkah tersebut berpotensi membawa kisaran target suku bunga federal funds menjadi 4,25%-4,5%.\n\nDi sisi lain, perkembangan regulasi industri AI di AS turut menjadi perhatian investor. Senat AS sebelumnya telah mengesahkan secara bulat rancangan undang-undang yang bertujuan membatasi akses Beijing terhadap teknologi AI canggih asal Amerika.\n\nSementara itu, Dewan Perwakilan Rakyat (House of Representatives) AS juga telah memajukan paket legislasi terkait cip AI canggih untuk selanjutnya diserahkan kepada Presiden Donald Trump.\n\nKepala Global Equities and Real Assets Wells Fargo Investment Institute, Sameer Samana, mengatakan kondisi pasar mulai lebih tenang. Namun, sensitivitas investor terhadap berbagai perkembangan dan pemberitaan masih cukup tinggi.\n\n\"Suasana pasar lebih tenang, tetapi pasar masih sensitif terhadap berita,\" kata Sameer Samana, kepala divisi ekuitas global dan aset riil di Wells Fargo Investment Institute, dikutip Selasa (22/12/2026).\n\nMenurutnya, tekanan regulasi terhadap sektor AI dan teknologi diperkirakan masih akan berlangsung setidaknya hingga kuartal I-2027. Selain itu, kondisi ekonomi AS yang menunjukkan sinyal beragam berpotensi mengalami perlambatan seiring damp",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "雅加达，CNBC印尼 - 2026年12月22日亚洲股市在周二的交易中表现各异，尽管美国期货市场有所回升。投资者仍在关注美国科技股的持续反弹以及美国联邦储备系统（The Fed）的货币政策走向。\n\n据CNBC国际报道，日本的日经225指数下跌0.23%。韩国综合指数（Kospi）也出现回调，下跌0.61%。相比之下，澳大利亚S&P/ASX 200指数上涨0.26%。\n\n这些波动发生在美国股市连续四个交易日上涨之后。科技股的良好表现是推动美国股市反弹的主要因素之一。\n\n当天，美国道琼斯工业平均指数上涨225.20点，涨幅为0.5%。标普500指数上涨0.7%，纳斯达克综合指数上涨0.5%。\n\n一些科技股表现良好。苹果和微软的股价分别上涨约1%，而半导体制造商博通的股价飙升2%。\n\n美国期货市场的乐观情绪也有所体现。道琼斯期货上涨55点，涨幅为0.1%。标普500期货和纳斯达克100期货分别上涨0.1%和0.2%。\n\n尽管如此，市场参与者仍然质疑科技股能否维持其复苏势头。对基于人工智能（AI）公司的估值担忧以及利率上升的可能性仍然是影响市场走势的因素之一。\n\n投资者还期待着将于周三发布的个人消费支出价格指数（PCE）数据。该数据是美联储未来货币政策走向的重要参考指标之一。\n\n预计美国联邦储备系统官员将在1月份将基准利率上调25个基点。此举可能将联邦基金利率目标区间提升至4.25%-4.5%。\n\n另一方面，美国人工智能行业的监管发展也引起了投资者的关注。美国参议院此前已一致通过了一项旨在限制北京获取美国先进人工智能技术的立法提案。\n\n美国众议院也推进了一项关于先进人工智能芯片的立法提案，该提案将提交给唐纳德·特朗普总统。\n\n富国银行全球股票和实物资产投资研究所首席策略师萨米尔·萨马纳表示，市场状况开始变得较为平静，但投资者对各种发展和报道的敏感度仍然很高。",
+      "tags": [
+        "亚洲股市",
+        "日经225指数"
+      ],
+      "entities": [
+        "亚洲股市",
+        "日经225指数",
+        "韩国Kospi指数"
+      ],
+      "detail_points": [
+        "亚洲股市表现各异，科技股继续上涨",
+        "日本 Nikkei 相关 下跌 相关，韩国 Kospi 下跌 相关，澳大利亚 S&P/ASX 相关 上涨 相关",
+        "美国股市延续四天上涨趋势，科技股表现良好",
+        "投资者关注美国联邦储备系统可能在1月加息25个基点"
+      ],
+      "direct_url": "https://www.cnbcindonesia.com/market/20261222080134-17-796193/saham-teknologi-masih-jadi-sorotan-bursa-asia-bergerak-beragam",
+      "related_sources": [
+        {
+          "source_name": "CNBC Indonesia 市场",
+          "url": "https://www.cnbcindonesia.com/market/20261222080134-17-796193/saham-teknologi-masih-jadi-sorotan-bursa-asia-bergerak-beragam"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "0d1fe7557dc580c9"
+      ],
+      "local_image": "images/0d1fe7557dc580c9.jpg"
+    },
+    {
+      "id": "1c0d0f91d47d1302",
+      "url": "https://www.cnbcindonesia.com/news/20261222072350-4-796187/pemerintah-perlonggar-operasional-truk-selama-nataru-ini-jadwalnya",
+      "source_id": "cnbc_id_news",
+      "source_name": "CNBC Indonesia 政经",
+      "lang": "id",
+      "raw_title": "Pemerintah Perlonggar Operasional Truk Selama Nataru, Ini Jadwalnya",
+      "raw_summary": "Kemenhub, Korlantas Polri, dan Kementerian PU mengatur operasional angkutan barang selama Natal 2026 dan Tahun Baru 2027 dengan penyesuaian window time.",
+      "image_url": "https://awsimages.detik.net.id/visual/2025/05/19/truk-melintas-di-jalan-tol-lingkar-luar-jakarta-1952025-rencana-pemerintah-untuk-menertibkan-truk-over-dimension-over-load-odo-1747650970680_169.jpeg?w=1200&q=90",
+      "published_at": "2026-12-22T01:25:00+00:00",
+      "fetched_at": "2026-12-22T03:20:46.656111+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "society",
+      "title": "印尼交通部调整圣诞节和新年期间卡车运营时间",
+      "summary": "印尼交通部、交警和公共工程部联合发布关于圣诞节和新年期间调整卡车运营时间的联合声明。",
+      "importance": 4,
+      "tags_json": "[\"Kementerian Perhubungan\", \"Korlantas Polri\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"Kementerian Perhubungan\", \"Korlantas Polri\", \"Kementerian Pekerjaan Umum\"]",
+      "first_shown_date": null,
+      "body_text": "Jakarta, CNBC Indonesia - Kementerian Perhubungan bersama Korlantas Polri dan Kementerian Pekerjaan Umum (PU) melakukan penyesuaian pengaturan operasional angkutan barang pada masa Natal 2026 dan Tahun Baru 2027. Direktur Jenderal Perhubungan Darat Kemenhub, Aan Suhanan menyatakan penyesuaian yang dilakukan dengan memberikan kelonggaran waktu (window time).\n\nKeputusan ini tertuang pada Surat Keputusan Bersama (SKB) Nomor: KP-DRJD 7844 Tahun 2026, HK.201A/12/14/DJPL/2026, 75/KPTS/Db/2026, Kep/158/XII/2026 tentang Penyesuaian Pengaturan Lalu Lintas Jalan dan Penyeberangan Selama Masa Angkutan Natal Tahun 2026 dan Tahun Baru 2027. Penyesuaian ini juga ditetapkan dengan mempertimbangkan Surat Direktur Jenderal Ketahanan Perwilayahan dan Akses Industri Internasional perihal permohonan pertimbangan penyesuaian dan pengaturan fleksibel lalu lintas angkutan barang untuk kelancaran produksi industri pada masa Nataru 2026/2027.\n\n\"Penyesuaian berupa pengaturan window time untuk angkutan barang yang sebelumnya dibatasi dapat beroperasi pada waktu yang telah ditentukan. Ini merupakan upaya agar distribusi barang tetap dapat berjalan sekaligus tetap memperhatikan kelancaran serta keselamatan lalu lintas,\" terang Aan dalam pernyataan resminya di Jakarta, Selasa (22/12/2026).\n\nAdapun saat ini pembatasan operasional angkutan barang diberlakukan pada:\n\nSementara itu, penyesuaian atau window time pembatasan operasional angkutan barang diterapkan pada rentang waktu berikut:\n\nLebih lanjut, Dirjen Aan mengatakan pembatasan operasional angkutan barang tetap berlaku bagi mobil barang dengan sumbu 3 atau lebih, mobil barang dengan kereta tempelan/gandengan, serta mobil barang yang mengangkut hasil galian, tambang, dan bahan bangunan.\n\n\"Dengan diberlakukannya penyesuaian ini, kami imbau para pengemudi hingga para pengusaha angkutan barang untuk memperhatikan jadwal pembatasan dan penyesuaian yang telah ditetapkan. Pastikan juga angkutan yang beroperasi dalam keadaan laik jalan dan tidak melebihi muatan maupun dimensi atau tidak over load over dimension (ODOL),\" pungkas Aan.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "雅加达，CNBC印尼 - 印尼交通部与警察交通总局及公共工程部共同调整了2026年圣诞节和2027年新年期间的货物运输运营时间。交通部道路局局长Aan Suhanan表示，调整包括给予一定的运营时间窗口（window time）宽松。”,\n\n这一决定体现在2026年第7844号联合决定书（SKB）KP-DRJD 7844 Tahun 2026，HK.201A/12/14/DJPL/2026，75/KPTS/Db/2026，Kep/158/XII/2026，关于2026年圣诞节和2027年新年期间道路和过境交通管理调整的决定中。这一调整还考虑了公共工程总局局长关于调整和灵活的货物运输管理以确保2026/2027年圣诞期间工业生产顺畅的申请。”,\n\nAan 在雅加达的声明中表示：“调整包括为之前受限的货物运输设定运营时间窗口。这旨在确保货物配送的持续进行，同时确保交通流畅和安全。””,\n\n目前，货物运输的运营限制为：”,\n\n而调整或运营时间窗口的限制则适用于以下时间段：”,\n\n此外，Aan 表示，对于轴距3米或以上的货物运输车辆、拖挂式或联挂式货物运输车辆以及运输矿石、矿产和建筑材料的货物运输车辆，运营限制仍然适用。\n\n“鉴于此调整，我们敦促司机和货物运输商注意已规定的限制时间和调整时间。同时确保运营的运输车辆处于良好状态，且未超载或超尺寸（ODOL），”Aan总结道。",
+      "tags": [
+        "Kementerian Perhubungan",
+        "Korlantas Polri"
+      ],
+      "entities": [
+        "Kementerian Perhubungan",
+        "Korlantas Polri",
+        "Kementerian Pekerjaan Umum"
+      ],
+      "detail_points": [
+        "印尼交通部调整圣诞节和新年期间卡车运营时间",
+        "发布 SKB 调整卡车运营时间，提供窗口时间以确保物流畅通",
+        "限制卡车运营时间为特定时间段，但允许在窗口时间内运营",
+        "限制卡车运营的车辆包括三轴以上卡车、挂车卡车及运输矿石、建筑材料的卡车"
+      ],
+      "direct_url": "https://www.cnbcindonesia.com/news/20261222072350-4-796187/pemerintah-perlonggar-operasional-truk-selama-nataru-ini-jadwalnya",
+      "related_sources": [
+        {
+          "source_name": "CNBC Indonesia 政经",
+          "url": "https://www.cnbcindonesia.com/news/20261222072350-4-796187/pemerintah-perlonggar-operasional-truk-selama-nataru-ini-jadwalnya"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "1c0d0f91d47d1302"
+      ],
+      "local_image": "images/1c0d0f91d47d1302.jpg"
+    },
+    {
+      "id": "6f318878f0b35d50",
+      "url": "https://www.cnbcindonesia.com/market/20261222063430-17-796179/ruang-gerak-ihsg-sempit-di-awal-pekan-tapi-asing-borong-10-saham-ini",
+      "source_id": "cnbc_id_market",
+      "source_name": "CNBC Indonesia 市场",
+      "lang": "id",
+      "raw_title": "Ruang Gerak IHSG Sempit di Awal Pekan, Tapi Asing Borong 10 Saham Ini",
+      "raw_summary": "IHSG ditutup menguat tipis 0,01% di level 5.191,83 pada Senin. Investor asing mencatat penjualan bersih Rp238,13 miliar.",
+      "image_url": "https://awsimages.detik.net.id/visual/2026/10/28/layar-menampilkan-pergerakan-indeks-harga-saham-gabungan-ihsg-di-gedung-bursa-efek-indonesia-bei-jakarta-rabu-28102026-1793171038632_169.jpeg?w=1200&q=90",
+      "published_at": "2026-12-22T00:20:28+00:00",
+      "fetched_at": "2026-12-22T03:20:46.656111+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "雅加达综合指数小幅上涨，外资买入10只股票",
+      "summary": "雅加达综合指数小幅上涨，外资买入10只股票，具体细节与最新进展请查阅原文报道。",
+      "importance": 4,
+      "tags_json": "[\"雅加达综合指数\", \"IHSG\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": false,
+      "entities_json": "[\"雅加达综合指数\", \"IHSG\"]",
+      "first_shown_date": null,
+      "body_text": "Jakarta, CNBC Indonesia - Indeks Harga Saham Gabungan (IHSG) berhasil ditutup di zona hijau di awal pekan, meski hanya mampu menguat tipis. Indeks ditutup meningkat tipis 0,33 poin atau 0,01% ke level 5.191,83 pada penutupan perdagangan Senin (21/12/2026).\n\nIndeks Harga Saham Gabungan (IHSG) ditutup menguat tipis 0,33 poin atau 0,01% ke level 5.191,83 pada perdagangan Senin, 21 Desember 2026.\n\nRuang gerak IHSG sepanjang perdagangan kemarin cukup sempit. IHSG dibuka di level 5.198,04, kemudian berbalik melemah hingga menyentuh level terendah 5.161,71 pada pagi hari. Indeks selanjutnya bangkit dan sempat mencapai level tertinggi 5.205,34. Setelah bergerak di bawah level penutupan sebelumnya pada sebagian besar sesi kedua, IHSG kembali ke zona hijau menjelang akhir perdagangan.\n\nNilai transaksi tercatat sebesar Rp7,25 triliun, dengan volume 157,25 juta lot yang ditransaksikan 931.480 kali.\n\nPada aktivitas investor asing, aksi penjualan bersih tembus sebesar Rp238,13 miliar di seluruh pasar dan sebesar Rp392,89 miliar di pasar negosiasi dan tunai. Di samping itu, para investor luar negeri juga melakukan aksi pembelian bersih sebesar Rp154,76 miliar di pasar reguler.\n\nMeski ruang gerak IHSG cukup sempit pada perdagangan awal pekan, namun sejumlah saham masih diminati oleh investor asing sepanjang perdagangan kemarin. Maka demikian, apa saja saham yang banyak masuk antrean beli asing yang mendorong pergerakan IHSG?\n\nMengutip Stockbit, berikut 10 saham dengan pembelian bersih asing sepanjang perdagangan Senin:",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "雅加达，CNBC印尼 - 雅加达综合指数（IHSG）在本周初收盘时成功保持在绿色区域，尽管涨幅很小。雅加达综合指数在周一（2026年12月21日）收盘时小幅上涨0.33点或0.01%，收于5191.83点。\n\n雅加达综合指数（IHSG）在周一（2026年12月21日）的交易中小幅上涨0.33点或0.01%，收盘于5191.83点。\n\n雅加达综合指数（IHSG）在昨日交易中的波动范围相当狭窄。该指数开盘于5198.04点，随后转弱并触及当日最低点5161.71点。随后指数回升，并一度达到最高点5205.34点。在大部分下午交易时段中，指数低于前一天收盘点位，但在临近收盘时又回到了绿色区域。\n\n当天的交易额记录为7.25万亿印尼盾，共成交了1572.5万手，进行了931480次交易。\n\n在外国投资者的活动中，净卖出额达到238.13亿印尼盾，其中在现货市场和现汇市场的净卖出额分别为392.89亿印尼盾和154.76亿印尼盾。\n\n尽管本周初雅加达综合指数的波动范围较小，但昨日交易中仍有一些股票受到外国投资者的青睐。那么，哪些股票被外国投资者大量买入，从而推动了雅加达综合指数的变动？\n\n据Stockbit报道，以下是周一外资净买入的10只股票：",
+      "tags": [
+        "雅加达综合指数",
+        "IHSG"
+      ],
+      "entities": [
+        "雅加达综合指数",
+        "IHSG"
+      ],
+      "detail_points": [
+        "雅加达综合指数小幅上涨相关点，收于相关点",
+        "外资在股票市场上净买入相关亿印尼盾",
+        "交易量为相关万手，交易额相关万亿印尼盾",
+        "外资主要买入10只股票，推动指数上涨"
+      ],
+      "direct_url": "https://www.cnbcindonesia.com/market/20261222063430-17-796179/ruang-gerak-ihsg-sempit-di-awal-pekan-tapi-asing-borong-10-saham-ini",
+      "related_sources": [
+        {
+          "source_name": "CNBC Indonesia 市场",
+          "url": "https://www.cnbcindonesia.com/market/20261222063430-17-796179/ruang-gerak-ihsg-sempit-di-awal-pekan-tapi-asing-borong-10-saham-ini"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "6f318878f0b35d50",
+        "4dd1c72e74dab022"
+      ],
+      "local_image": "images/6f318878f0b35d50.jpg"
     }
   ]
 }

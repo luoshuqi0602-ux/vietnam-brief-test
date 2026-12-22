@@ -1,5 +1,6 @@
 {
-  "generated_at": "2026-12-22T03:41:50.455135+08:00",
+  "generated_at": "2026-12-22T11:24:26.973117+08:00",
+  "batch_id": "50961784697-1",
   "country": {
     "code": "th",
     "flag": "🇹🇭",
@@ -23,22 +24,22 @@
       "id": "bangkokpost_biz",
       "name": "Bangkok Post 商业",
       "lang": "en",
-      "count": 10,
-      "error": null
+      "count": 0,
+      "error": "HTTPError: HTTP Error 451: "
     },
     {
       "id": "bangkokpost_top",
       "name": "Bangkok Post 头条",
       "lang": "en",
-      "count": 10,
-      "error": null
+      "count": 0,
+      "error": "HTTPError: HTTP Error 451: "
     },
     {
       "id": "bangkokpost_th",
       "name": "Bangkok Post 泰国政治",
       "lang": "en",
-      "count": 10,
-      "error": null
+      "count": 0,
+      "error": "HTTPError: HTTP Error 451: "
     },
     {
       "id": "kaohoon_en",
@@ -58,57 +59,57 @@
       "id": "gnews_zh_finance",
       "name": "中文泰国政经快讯",
       "lang": "zh",
-      "count": 8,
-      "error": null
+      "count": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "id": "bing_trade",
       "name": "关税、汽车与FDI（Bing）",
       "lang": "en",
-      "count": 12,
+      "count": 11,
       "error": null
     },
     {
       "id": "gnews_en_intl",
       "name": "国际外媒泰国政经",
       "lang": "en",
-      "count": 2,
-      "error": null
+      "count": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "id": "bing_macro",
       "name": "宏观与泰铢股市（Bing）",
       "lang": "en",
-      "count": 10,
+      "count": 11,
       "error": null
     },
     {
       "id": "bing_politics",
       "name": "政局与宪政治理（Bing）",
       "lang": "en",
-      "count": 10,
+      "count": 11,
       "error": null
     },
     {
       "id": "gnews_en_trade",
       "name": "泰国关税与BOI外资",
       "lang": "en",
-      "count": 9,
-      "error": null
+      "count": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "id": "gnews_en_country_7dim",
       "name": "泰国外交防务与社会生态动态",
       "lang": "en",
-      "count": 16,
-      "error": null
+      "count": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "id": "gnews_en_policy",
       "name": "泰国央行与监管线索",
       "lang": "en",
-      "count": 8,
-      "error": null
+      "count": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "id": "bing_official",
@@ -121,21 +122,21 @@
       "id": "gnews_en_politics",
       "name": "泰国政局与治理观察",
       "lang": "en",
-      "count": 9,
-      "error": null
+      "count": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "id": "gnews_en_credit",
       "name": "泰国银行与企业信用",
       "lang": "en",
-      "count": 3,
-      "error": null
+      "count": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "id": "bing_policy",
       "name": "货币与金融监管（Bing）",
       "lang": "en",
-      "count": 6,
+      "count": 5,
       "error": null
     },
     {
@@ -148,57 +149,175 @@
   ],
   "fx": {
     "snap_date": "2026-12-22",
-    "as_of": "2026-12-21 00:02 UTC",
+    "as_of": "2026-12-22 00:02 UTC",
     "source": "OpenER",
     "currency": "THB",
     "items": [
       {
         "snap_date": "2026-12-22",
         "source": "OpenER",
-        "as_of": "2026-12-21 00:02 UTC",
+        "as_of": "2026-12-22 00:02 UTC",
         "code": "USD",
-        "buy": 34.239261,
-        "transfer": 34.239261,
-        "sell": 34.239261,
-        "chg_pct": 0.0
+        "buy": 34.170915,
+        "transfer": 34.170915,
+        "sell": 34.170915,
+        "chg_pct": -0.19961295309498134
       },
       {
         "snap_date": "2026-12-22",
         "source": "OpenER",
-        "as_of": "2026-12-21 00:02 UTC",
+        "as_of": "2026-12-22 00:02 UTC",
         "code": "CNY",
-        "buy": 5.103947,
-        "transfer": 5.103947,
-        "sell": 5.103947,
-        "chg_pct": 0.0
+        "buy": 5.09098,
+        "transfer": 5.09098,
+        "sell": 5.09098,
+        "chg_pct": -0.2540582807775968
       },
       {
         "snap_date": "2026-12-22",
         "source": "OpenER",
-        "as_of": "2026-12-21 00:02 UTC",
+        "as_of": "2026-12-22 00:02 UTC",
         "code": "EUR",
-        "buy": 36.57818,
-        "transfer": 36.57818,
-        "sell": 36.57818,
-        "chg_pct": 0.0
+        "buy": 36.560823,
+        "transfer": 36.560823,
+        "sell": 36.560823,
+        "chg_pct": -0.04745178683030173
       },
       {
         "snap_date": "2026-12-22",
         "source": "OpenER",
-        "as_of": "2026-12-21 00:02 UTC",
+        "as_of": "2026-12-22 00:02 UTC",
         "code": "JPY",
-        "buy": 0.211812,
-        "transfer": 0.211812,
-        "sell": 0.211812,
-        "chg_pct": 0.0
+        "buy": 0.211341,
+        "transfer": 0.211341,
+        "sell": 0.211341,
+        "chg_pct": -0.2223670047022828
       }
     ]
   },
-  "curated_count": 2,
+  "curated_count": 7,
   "high_shocks": 0,
-  "archive_count": 1568,
+  "archive_count": 1581,
   "pdf": "briefing_latest.pdf",
   "articles": [
+    {
+      "id": "27266aa6adada0f4",
+      "url": "https://www.kaohooninternational.com/markets/596910",
+      "source_id": "kaohoon_en",
+      "source_name": "Kaohoon 泰国证券财经",
+      "lang": "en",
+      "raw_title": "PTT Accelerates Global Expansion With Five-Year Investment Plan, Targets Robust Growth Through LNG Trading",
+      "raw_summary": "Krungsri Securities (KSS) holds a positive outlook on the five-year investment plan of PTT Public Company Limited (SET: PTT), particularly after the company accelerated its expansion in international trading and downstream petroleum, with a focus on the liquefied natural gas business. This represents a new growth opportunity and aligns with PTT’s target to triple LNG […] The post PTT Accelerates Global Expansion With Five-Year Investment Plan, Targets Robust Growth Through LNG Trading appeared first on KAOHOON INTERNATIONAL .",
+      "image_url": "https://www.kaohooninternational.com/wp-content/uploads/2026/03/PTT_2026-03-16.jpg",
+      "published_at": "2026-12-22T03:00:35+00:00",
+      "fetched_at": "2026-12-22T03:20:41.314423+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "PTT加速全球扩张，五年投资计划瞄准LNG业务",
+      "summary": "PTT批准2027-2031年862.5亿泰铢投资预算，重点发展LNG业务，目标2030年LNG销售量增至1000万吨。",
+      "importance": 4,
+      "tags_json": "[\"PTT\", \"泰国能源\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.6,
+      "policy_flag": true,
+      "entities_json": "[\"PTT\", \"泰国能源\", \"LNG\"]",
+      "first_shown_date": null,
+      "body_text": "Krungsri Securities (KSS) holds a positive outlook on the five-year investment plan of PTT Public Company Limited (SET: PTT ), particularly after the company accelerated its expansion in international trading and downstream petroleum, with a focus on the liquefied natural gas business. This represents a new growth opportunity and aligns with PTT’s target to triple LNG sales to 10 million tonnes per annum by 2030.\n\nPTT’s Board has approved a consolidated five-year investment budget for 2027–2031, totaling THB 86.25 billion for PTT and its wholly owned subsidiaries. The plan allocates approximately 51% of investments to upstream petroleum, 21% to international trading and downstream, and the remainder to other business areas. The primary objectives are to strengthen Thailand’s energy security and enhance efficiency and competitiveness in the long term, including upgrades to gas separation plants, pipeline systems, and energy infrastructure.\n\nAdditionally, PTT has earmarked a contingency budget of approximately THB 123.59 billion, an increase of about 7% from its previous plan, for future investment opportunities—especially comprehensive LNG expansion. This reflects the company’s strategic shift toward accelerating trading business growth.\n\nThe new five-year investment budget represents a 13% increase from the prior plan, driven chiefly by expanded investment in international trading, downstream petroleum, and gas separation facilities. Notably, the budget for international trading stands at THB 18.20 billion, up 148% from the earlier plan, to support the leasing of five additional vessels for business expansion.\n\nFor the seventh gas separation plant, the investment budget has been raised by around THB 5 billion, or approximately THB 0.18 per share, bringing the total project allocation to roughly THB 12 billion.\n\nThe brokerage views both committed and contingency investments as in line with PTT’s long-term trading strategy. For the first nine months of 2026, trading contributed around 3% of PTT’s total EBITDA, a proportion comparable to that of PTT Oil and Retail Business Public Company Limited (SET: OR ).\n\nIf PTT achieves its LNG expansion targets, this would drive profit growth, broaden its international presence, improve supply chain management capabilities, and may lead to a re-rating of its trading segment. Should trading profits grow significantly and its P/E ratio exceed 10 times, this could support PTT’s long-term share value, according to Krungsri.\n\nFor earnings outlook, normalized profit in 4Q26 is expected to rise year-over-year, supported by wider gas separation margins driven by lower gas feedstock costs after restructuring. PTT’s exploration and production, refining, and petrochemical subsidiaries are benefitting from tightened energy supply amidst ongoing conflicts.\n\nNevertheless, the profit figures may decline quarter-over-quarter, pressured by increased crude premium and freight costs, which have softened refining margins, despite a recovery in natural gas businesses due to higher reference selling prices.\n\nKrungsri maintains a ‘Buy’ recommendation for PTT, with a 2027 target price of THB 44.50 per share, seeing positive moment",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "Krungsri Securities (KSS) 对PTT公共有限公司（SET: PTT）的五年投资计划持积极态度，特别是在公司加速国际交易和下游石油业务扩张后，特别关注液化天然气业务。这代表了一个新的增长机会，并与PTT的目标相一致，即到2030年将液化天然气销售量提高三倍至每年1000万吨。\n\nPTT董事会已批准2027年至2031年的合并五年投资预算，总额为862.5亿泰铢，用于PTT及其全资子公司。该计划将约51%的投资分配给上游石油业务，21%分配给国际交易和下游业务，其余分配给其他业务领域。主要目标是加强泰国的能源安全，并在长期内提高效率和竞争力，包括对天然气分离厂、管道系统和能源基础设施的升级。\n\n此外，PTT还预留了约123.59亿泰铢的应急预算，比之前的计划增加了约7%，特别是用于全面的液化天然气扩张。这反映了公司战略转向加速交易业务增长。\n\n新的五年投资预算比之前的计划增加了13%，主要原因是国际交易、下游石油和气体分离设施投资的扩大。值得注意的是，国际交易的投资预算为182亿泰铢，比之前的计划增加了148%，以支持租赁五艘额外的船只以促进业务扩张。\n\n第七个气体分离厂的投资预算提高了约5亿泰铢，相当于每股0.18泰铢，使总项目分配额约为12亿泰铢。\n\n经纪公司认为，既定和应急投资都符合PTT的长期交易策略。2026年前九个月，交易业务贡献了PTT总EBITDA的大约3%，这一比例与PTT石油和零售业务公共有限公司（SET: OR）相当。\n\n如果PTT实现其LNG扩张目标，这将推动利润增长，扩大其国际影响力，提升供应链管理能力，并可能提升其交易板块的估值。如果交易利润显著增长，且市盈率超过10倍，这将支持PTT的长期股价，据Krungsri预测。\n\n对于盈利展望，2026年第四季度的正常化利润预计同比上升，得益于重组后天然气分离利润率扩大，以及较低的天然气原料成本。PTT的勘探与生产、炼油和石化子公司正受益于能源供应紧张的局面，尽管由于参考销售价格上升，天然气业务有所恢复。\n\n然而，利润数据可能环比下降，受到原油溢价和运费成本增加的挤压，尽管天然气业务由于参考销售价格上升而有所恢复，炼油利润率有所下降。\n\nKrungsri维持对PTT的‘买入’评级，2027年的目标股价为每股44.50泰铢，看好其前景。",
+      "tags": [
+        "PTT",
+        "泰国能源"
+      ],
+      "entities": [
+        "PTT",
+        "泰国能源",
+        "LNG"
+      ],
+      "detail_points": [
+        "PTT计划在未来五年投资862.5亿泰铢，重点是LNG业务，目标是到2030年将LNG销售量提高至1000万吨/年。",
+        "国际交易和下游业务投资占总预算的相关，其中国际交易投资相关亿泰铢，增长相关。",
+        "PTT已为未来投资预留123.59亿泰铢，主要用于LNG扩张。",
+        "PTT的五年投资预算比之前增加了13%，反映了公司对国际交易业务的重视。"
+      ],
+      "direct_url": "https://www.kaohooninternational.com/markets/596910",
+      "related_sources": [
+        {
+          "source_name": "Kaohoon 泰国证券财经",
+          "url": "https://www.kaohooninternational.com/markets/596910"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "27266aa6adada0f4"
+      ],
+      "local_image": "images/27266aa6adada0f4.jpg"
+    },
+    {
+      "id": "4ed8f111d1476562",
+      "url": "https://www.kaohooninternational.com/markets/596898",
+      "source_id": "kaohoon_en",
+      "source_name": "Kaohoon 泰国证券财经",
+      "lang": "en",
+      "raw_title": "Asian Benchmarks Rise Amid Investor Focus on US Chip Export Bill",
+      "raw_summary": "Most major Asia-Pacific benchmarks rose on Tuesday, December 22, after Wall Street extended its rally. South Korea bucked the trend as chip shares came under pressure following U.S. House approval of tighter technology export controls. The Kospi was down 1.35% in market readings checked at 9:10 a.m. Bangkok time. The U.S. bill aims to restrict […] The post Asian Benchmarks Rise Amid Investor Focus on US Chip Export Bill appeared first on KAOHOON INTERNATIONAL .",
+      "image_url": "https://www.kaohooninternational.com/wp-content/uploads/2023/09/2023-09-26_asia-pacific-stockmarket.jpg",
+      "published_at": "2026-12-22T02:22:03+00:00",
+      "fetched_at": "2026-12-22T03:20:41.314423+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "亚洲股市上涨，投资者关注美国芯片出口法案",
+      "summary": "2026年12月22日，亚洲主要股市上涨，美国通过更严格的科技出口管制法案，韩国芯片股承压，韩国综合指数下跌1.35%。",
+      "importance": 4,
+      "tags_json": "[\"美国芯片出口法案\", \"韩国综合指数\"]",
+      "shock_level": "medium",
+      "sentiment": "negative",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"美国芯片出口法案\", \"韩国综合指数\", \"泰国证券交易所\"]",
+      "first_shown_date": null,
+      "body_text": "Most major Asia-Pacific benchmarks rose on Tuesday, December 22, after Wall Street extended its rally. South Korea bucked the trend as chip shares came under pressure following U.S. House approval of tighter technology export controls. The Kospi was down 1.35% in market readings checked at 9:10 a.m. Bangkok time.\n\nThe U.S. bill aims to restrict China’s access to advanced American technology and would press allies including Japan and the Netherlands to tighten their own controls. South Korean chipmaker SK Hynix fell more than 3% in early trading. Investors were also awaiting minutes from the Reserve Bank of Australia’s December meeting, when it held interest rates steady.\n\nJapan’s Nikkei 225 rose 0.24% to 61,589.00, South Korea’s Kospi fell 1.35% to 5,218.98, and Australia’s S&P/ASX 200 gained 0.08% to 8,882.30. The Shanghai Composite edged up 0.05% to 3,626.09, the Shenzhen Component added 0.18% to 10,852.63, and Hong Kong’s Hang Seng climbed 0.33% to 22,287.00.\n\nOn Wall Street, the Dow Jones Industrial Average rose 0.45% to 49,799.83 on Monday. The Nasdaq Composite gained 0.52% to 25,017.28, and the S&P 500 advanced 0.66% to 7,349.16. The VIX fell 2.24% to 17.00. A recovery in some AI-related shares helped lift the S&P 500 for a fourth consecutive session.\n\nOil settled higher on Monday as attacks on Middle East tankers and Saudi energy facilities outweighed concerns about a potential supply surplus next year. February Brent settled 0.66% higher at $90.61 a barrel, while February West Texas Intermediate gained 1.2% to settle at $81.67.\n\nIn Tuesday morning trading, March Brent fell 0.53% from its previous close to $88.25 a barrel. February WTI slipped 0.39% from Monday’s settlement to $81.32. February gold futures fell 0.08% to $3,633.10 per troy ounce.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "大多数亚太主要股指在12月22日周二上涨，因为美国股市延续了涨势。韩国市场逆势下跌，因为美国众议院批准了更严格的科技出口管制措施，导致芯片股承压。截至曼谷时间上午9:10，韩国综合指数(Kospi)下跌1.35%。\n\n美国法案旨在限制中国获取先进美国技术，并敦促包括日本和荷兰在内的盟友收紧自身管制。韩国芯片制造商SK海力士在早盘交易中下跌超过3%。投资者还在等待澳大利亚储备银行12月会议的会议纪要，该会议决定维持利率不变。\n\n日本的日经225指数上涨0.24%，收于61,589.00点；韩国综合指数(Kospi)下跌1.35%，收于5,218.98点；澳大利亚标普/ASX 200指数上涨0.08%，收于8,882.30点。上海综合指数微涨0.05%，收于3,626.09点；深证成指上涨0.18%，收于10,852.63点；香港恒生指数上涨0.33%，收于22,287.00点。\n\n在纽约股市，道琼斯工业平均指数周一上涨0.45%，收于49,799.83点；纳斯达克综合指数上涨0.52%，收于25,017.28点；标普500指数上涨0.66%，收于7,349.16点。VIX指数下跌2.24%，收于17.00点。一些与人工智能相关的股票复苏帮助标普500指数连续第四个交易日上涨。\n\n周一，油价上涨，中东油轮和沙特能源设施的袭击事件抵消了人们对明年可能供应过剩的担忧。2月份布伦特原油结算价上涨0.66%，收于每桶90.61美元；2月份西德克萨斯中质原油上涨1.2%，收于每桶81.67美元。\n\n周二早盘交易中，3月份布伦特原油从上一交易日收盘价下跌0.53%，收于每桶88.25美元；2月份西德克萨斯中质原油从周一结算价下跌0.39%，收于每桶81.32美元；2月份黄金期货下跌0.08%，收于每盎司3,633.10美元。",
+      "tags": [
+        "美国芯片出口法案",
+        "韩国综合指数"
+      ],
+      "entities": [
+        "美国芯片出口法案",
+        "韩国综合指数",
+        "泰国证券交易所"
+      ],
+      "detail_points": [
+        "12月22日，亚洲多数股市上涨，但韩国股市下跌1.35%，因美国通过了更严格的芯片出口控制法案。",
+        "美国芯片出口法案旨在限制中国获取先进美国技术，可能影响日本和荷兰等盟友。",
+        "澳大利亚、日本、韩国和中国股市表现不一，但整体呈现上涨趋势。",
+        "美国股市延续涨势，道指、纳指和标普500分别上涨0.45%、0.52%和0.66%。"
+      ],
+      "direct_url": "https://www.kaohooninternational.com/markets/596898",
+      "related_sources": [
+        {
+          "source_name": "Kaohoon 泰国证券财经",
+          "url": "https://www.kaohooninternational.com/markets/596898"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "4ed8f111d1476562"
+      ],
+      "local_image": "images/4ed8f111d1476562.jpg"
+    },
     {
       "id": "aee09ec16b7e3eb1",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOYlJmaXd5eWV0eTY2WjFYQVRGRXZqODF3aVFLYzlKZ3B4ZlIyQW1hV0JiajJ0Mk9WWTVNTWNiSE83R2JIRDZSdk1XYlBOWlZGLWd5dlVDV3NVZUppTWhoaHBzLVNJd1NWTWpMcFhTUGZpb2dLY3Z2VFlDU0tfXzhweW5zSE1HdkhGX1paMjFpa0JGaFNKWXNiUkVzVDJzU3BtQm56R0ZYTzlvajZ4YVFzalBqNEJvaC13UHV5YURCckI5WjNkelA1Sm5BbTlVVW1wVXprdjREU2R6Q0ZVbmln?oc=5",
@@ -224,10 +343,10 @@
       "sentiment_score": 0.3,
       "policy_flag": true,
       "entities_json": "[\"FDI\", \"Merger Control\", \"Thailand\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-22",
       "body_text": "Foreign investment and merger control developments in Thailand and Indonesia in 2026 are reshaping compliance priorities and deal planning. Thailand has stepped up enforcement of foreign business restrictions, and Indonesia has revised its business licensing framework and lowered minimum paid-up capital requirements for foreign investment companies. Both jurisdictions are also considering merger control reforms: Thailand proposes lower filing thresholds, and Indonesia proposes mandatory pre-merger clearance. Investors should review existing operations for licensing gaps and assess how the proposed changes could affect transaction structures and timing.\n\nThailand's regulatory approach to foreign investment in 2026 has combined selective liberalisation with intensified enforcement. While the Ministry of Commerce (\" MOC \") has introduced new exemptions from the foreign business licensing requirement in certain sectors, it has simultaneously stepped up scrutiny of companies' compliance with the Foreign Business Act B.E. 2542 (1999) (as amended) (the \" FBA\" ), including through more rigorous documentary checks at the point of incorporation and an expanding programme of retrospective compliance reviews.\n\nUnder the FBA, a company with 50% or more foreign shareholding is treated as a \"foreigner\" and generally requires a foreign business licence (\" FBL \") or foreign business certificate (\" FBC \") before engaging in business activities restricted under the FBA's three lists, unless an exemption applies. Non-compliance can result in criminal liability, court-ordered cessation of the business, and forced divestment of shares.\n\nHistorically, the Department of Business Development's (\" DBD \") enforcement focus has centred on flagging nominee arrangements, typically in companies with minority foreign shareholding just below the 50% threshold, where Thai shareholders are suspected of holding shares on behalf of foreign investors to circumvent the FBL requirement. We are now seeing DBD broaden this scrutiny to companies that are majority or wholly foreign-owned but have never obtained an FBL or FBC. In recent months, we have seen DBD issuing compliance letters directly to the directors of companies with foreign shareholding of 50% or more, where DBD has cross-checked the company's registered business objectives against the FBA's restricted business lists and identified that those objectives fall within List 1, 2 or 3, with no FBL application having been made or granted. These letters put the relevant directors on notice to bring the company into compliance, warning of criminal penalties of imprisonment of up to three years and/or a fine of between THB 100,000 and THB 1,000,000, a court order to cease the restricted business or divest the relevant shares, and continuing daily fines for non-compliance with such an order.\n\nThis signals a meaningful shift in DBD's enforcement posture. Rather than confining its review to shareholding structures and authorised signatory arrangements at the point of incorporation or amendments thereafter, DBD now appears to be conducting a broader, retrospective sweep across its existing company registry, cross-referencing registere",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"泰国加强外国企业监管，引入新豁免但同时加大合规审查力度，包括更严格的文件检查和追溯性合规审查。\", \"印尼修订企业许可框架，降低外国投资公司最低实缴资本要求，并考虑合并控制改革，如降低申报门槛和强制事前审查。\", \"投资者需审查现有运营以弥补许可缺口，并评估拟议变化如何影响交易结构和时间安排。\"]",
       "resolved_url": "https://www.jdsupra.com/legalnews/key-developments-year-to-date-on-fdi-1264359/",
       "body_zh": "2026年泰国和印尼的外国直接投资（FDI）及并购控制最新进展正在重塑合规优先事项和交易规划。泰国加强了对外商投资限制的执行力度，而印尼则修订了其商业许可框架，并降低了外国投资公司最低实缴资本要求。两国都在考虑并购控制改革：泰国提议降低申报门槛，而印尼则提议强制进行并购前清关。投资者应审查现有运营以弥补许可缺口，并评估拟议变更可能如何影响交易结构和时间安排。\n\n2026年泰国在对外投资监管方面采取了选择性放宽与强化执行相结合的方式。尽管商务部（MOC）在某些领域引入了新的免于外商投资许可要求的豁免，但同时也在加强对公司遵守《1999年外国企业法》（经修订）（简称《FBA》）的审查，包括在注册时进行更为严格的文件检查，并扩大了追溯合规审查的计划。\n\n根据《FBA》，持股50%或以上外资的公司被视为“外国人”，通常需要在从事《FBA》三张限制业务清单所列的业务活动之前获得外商企业许可证（FBL）或外商企业证书（FBC），除非适用豁免。不合规可能导致刑事责任、法院命令停止业务以及强制出售股份。\n\n历史上，商业发展部（DBD）的执法重点集中在识别名义股东安排，通常是在持股略低于50%的少数外资持股公司中，泰国股东被认为代表外国投资者持有股份以规避FBL要求。我们现在看到DBD将这种审查范围扩大到完全或多数外资持股但从未获得FBL或FBC的公司。在最近几个月，DBD直接向持股50%或以上的公司董事发出合规通知书，DBD通过将公司的注册业务目标与《FBA》的限制业务清单进行交叉比对，发现这些目标属于第1、2或3类，但没有申请或获得FBL。这些通知书要求相关董事将公司带入合规状态，警告可能面临最高三年的监禁和/或10万至100万泰铢的罚款，法院命令停止限制业务或出售相关股份，以及持续的每日罚款以遵守此类命令。\n\n这标志着DBD执法立场的重大转变。DBD不再仅限于在注册或后续修改时审查股权结构和授权签字安排，而是现在似乎在现有公司注册册中进行更广泛的、追溯性的审查，并进行交叉引用。",
       "tags": [
@@ -258,6 +377,123 @@
       "local_image": "images/aee09ec16b7e3eb1.jpg"
     },
     {
+      "id": "172cb0c7c813e974",
+      "url": "https://www.thailand-business-news.com/business/345222-thailand-pushes-higher-value-industry-and-asean-trade-as-growth-cools",
+      "source_id": "bing_official",
+      "source_name": "Thailand Business News",
+      "lang": "en",
+      "raw_title": "Thailand Pushes Higher-Value Industry and ASEAN Trade as Growth Cools",
+      "raw_summary": "Thailand’s next growth phase will focus on transitioning from traditional assembly to higher-value manufacturing, digital infrastructure, green invest ...",
+      "image_url": "https://www.bing.com/th?id=ONUT.orHhM91tRaBnAdYtcvsL_g&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-21T16:00:00+00:00",
+      "fetched_at": "2026-12-22T03:20:41.314423+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "泰国推动高附加值产业和东盟贸易",
+      "summary": "泰国将重点转向高附加值制造业、数字基础设施和绿色投资，加强区域贸易联系。",
+      "importance": 4,
+      "tags_json": "[\"Standard Chartered Bank (Thai) Public Company Limited\", \"National Economic and Social Development Council\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.7,
+      "policy_flag": true,
+      "entities_json": "[\"Standard Chartered Bank (Thai) Public Company Limited\", \"National Economic and Social Development Council\"]",
+      "first_shown_date": null,
+      "body_text": "BANGKOK — Thailand’s next growth phase will focus on transitioning from traditional assembly to higher-value manufacturing, digital infrastructure, green investment, and strengthened regional trade links, according to a December 10, 2026 commentary by the president and CEO of Standard Chartered Bank (Thai) Public Company Limited. The article notes that near-term growth remains modest amid global uncertainty, even as manufacturing accounts for roughly a quarter of GDP and tourism continues to be a key revenue driver.\n\nOfficial figures show a split between external trade and domestic momentum. The National Economic and Social Development Council reported that Thailand’s GDP rose 1.9% year-on-year in Q2 2026 as private consumption growth eased to 1.9% from 3.3% in Q1. Merchandise exports in dollar terms rose 17.6% in Q2 2026 to $99.08 billion, marking a ninth straight quarter of expansion, while coverage of data centre expansion across ASEAN shows computing demand spreading outside Singapore toward markets with power, land, and local data rules.\n\nFor local manufacturers, moving up the value chain into electric vehicles, electronics components, and lower-carbon production brings higher capital spending and stricter supply-chain standards. Industrial suppliers that pair factory upgrades with cleaner energy and local sourcing stand to win orders from multinational buyers diversifying away from single-country production. At the same time, workforce readiness remains a constraint on factory and digital scale-up, as highlighted in reporting on skill gaps across Thailand’s targeted industries .\n\nTourism continues to anchor Thailand’s service economy alongside healthcare, logistics, and financial services, with operators pushing higher-spending visitors and digital payment tools. Recent reporting on Thailand’s tourism recovery and outlook forecasts 31 million foreign tourist arrivals in 2026 and 33 million in 2027, still below pre-pandemic highs.\n\nIn the Singapore–Thailand corridor, companies operating across both hubs need integrated treasury, trade finance, and currency risk tools rather than isolated local banking. Reporting on Singapore’s regional financial integration push notes Singapore’s work on cross-border payment rails and asset tokenization ahead of its 2027 ASEAN chairmanship, giving Thai exporters, logistics firms, and mid-sized enterprises clearer channels to tap regional capital and settlement systems.\n\nNext official readouts on Thai trade, manufacturing output, and quarterly GDP from the Bank of Thailand and the National Economic and Social Development Council will test whether export gains and investment commitments translate into faster domestic growth in early 2027.\n\nPlease enter your username or email address to reset your password.\n\n- Select Visibility - Public Private",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "曼谷——据标准银行（泰国）有限公司总裁兼首席执行官2026年12月10日的一篇评论文章称，泰国的下一轮增长将侧重于从传统的组装转向高附加值制造、数字基础设施、绿色投资以及加强区域贸易联系。文章指出，在全球不确定性依然存在的背景下，短期内的增长仍然较为温和，尽管制造业占GDP的比重约为四分之一，旅游业仍然是关键的收入来源之一。\n\n官方数据显示，外部贸易和国内经济动力存在分歧。泰国国家经济与社会发展委员会报告称，2026年第二季度泰国GDP同比增长1.9%，私人消费增长放缓至1.9%，第一季度为3.3%。以美元计，商品出口在第二季度增长17.6%，达到990.8亿美元，连续第九个季度增长，而东盟数据中心扩张的数据覆盖显示，计算需求正从新加坡向拥有电力、土地和本地数据规则的市场扩散。\n\n对于本地制造商而言，向电动汽车、电子元件和低碳生产价值链的提升带来了更高的资本支出和更严格的供应链标准。与工厂升级相结合的清洁能源和本地采购的工业供应商有望赢得来自多元化生产国的跨国买家的订单。同时，劳动力准备仍然是工厂和数字规模扩张的制约因素，这在泰国目标行业技能缺口的报道中得到了体现。\n\n旅游业继续支撑着泰国的服务经济，与医疗保健、物流和金融服务并驾齐驱，运营商正推动高消费游客和数字支付工具。最近有关泰国旅游业复苏和前景的报道预测，2026年外国游客到达人数将达到3100万人次，2027年将达到3300万人次，仍低于疫情前的峰值。\n\n在新加坡—泰国走廊，同时在两个枢纽运营的公司需要集成的现金管理、贸易融资和货币风险管理工具，而不是孤立的本地银行服务。有关新加坡区域金融整合推进的报道指出，新加坡正在为2027年担任东盟轮值主席国做准备，推进跨境支付轨道和资产代币化，这将为泰国出口商、物流公司和中型企业提供更清晰的渠道，以利用区域资本和结算系统。\n\n泰国国家经济与社会发展委员会和泰国央行即将发布的贸易、制造业产出和季度GDP官方数据将测试出口增长和投资承诺是否能在2027年初转化为更快的国内经济增长。\n\n请输入您的用户名或电子邮件地址以重置密码。\n\n- 请选择可见性 - 公开 私人",
+      "tags": [
+        "Standard Chartered Bank (Thai) Public Company Limited",
+        "National Economic and Social Development Council"
+      ],
+      "entities": [
+        "Standard Chartered Bank (Thai) Public Company Limited",
+        "National Economic and Social Development Council"
+      ],
+      "detail_points": [
+        "泰国计划通过高附加值产业和东盟贸易推动经济增长。",
+        "2026年第二季度泰国GDP增长1.9%，商品出口增长17.6%。",
+        "泰国制造业占GDP的四分之一，旅游业仍是重要收入来源。",
+        "泰国正推动向电动汽车、电子元件和低碳生产转型，以提升价值链。"
+      ],
+      "direct_url": "https://www.thailand-business-news.com/business/345222-thailand-pushes-higher-value-industry-and-asean-trade-as-growth-cools",
+      "related_sources": [
+        {
+          "source_name": "Thailand Business News",
+          "url": "https://www.thailand-business-news.com/business/345222-thailand-pushes-higher-value-industry-and-asean-trade-as-growth-cools"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "172cb0c7c813e974"
+      ],
+      "local_image": "images/172cb0c7c813e974.jpg"
+    },
+    {
+      "id": "4ae6091322854558",
+      "url": "https://www.kaohooninternational.com/markets/596877",
+      "source_id": "kaohoon_en",
+      "source_name": "Kaohoon 泰国证券财经",
+      "lang": "en",
+      "raw_title": "KKPS Favors Banks, Hospitals and F&B Stocks in 2027 as Sector Earnings Diverge",
+      "raw_summary": "Kiatnakin Phatra Securities (KKPS) favors banks, hospitals, and food and beverage stocks heading into 2027, highlighting opportunities in dividend growth, recovering healthcare demand and improving food industry profitability amid an uneven economic recovery. The brokerage expects the SET Index to reach 1,500 points by year-end 2027, implying around 6% upside, with market earnings projected to […] The post KKPS Favors Banks, Hospitals and F&B Stocks in 2027 as Sector Earnings Diverge appeared first on KAOHOON INTERNATIONAL .",
+      "image_url": "https://www.kaohooninternational.com/wp-content/uploads/2026/12/Strategy-Thai-Stock-Market2027_2026-12-21_news.jpg",
+      "published_at": "2026-12-22T01:00:26+00:00",
+      "fetched_at": "2026-12-22T03:20:41.314423+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "KKPS看好2027年银行、医疗和食品饮料股",
+      "summary": "KKPS预计2027年银行、医疗和食品饮料股表现良好，看好分红增长和食品行业盈利能力提升。",
+      "importance": 3,
+      "tags_json": "[\"KKPS\", \"SET Index\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.6,
+      "policy_flag": true,
+      "entities_json": "[\"KKPS\", \"SET Index\", \"Kiatnakin Phatra Securities\"]",
+      "first_shown_date": null,
+      "body_text": "Kiatnakin Phatra Securities (KKPS) favors banks, hospitals, and food and beverage stocks heading into 2027, highlighting opportunities in dividend growth, recovering healthcare demand and improving food industry profitability amid an uneven economic recovery.\n\nThe brokerage expects the SET Index to reach 1,500 points by year-end 2027, implying around 6% upside, with market earnings projected to grow 5%. Its strategy emphasizes defensive and dividend-paying stocks in the first quarter before a potential rotation into interest rate-sensitive sectors from the second quarter, once expectations for U.S. monetary policy shift toward easing.\n\nKKPS maintains an Overweight allocation to banks, forecasting earnings per share growth of around 7% in 2027 as credit costs decline to 126 basis points from 129 basis points in 2026. Net interest margins are expected to stabilize at 2.78%, while loan growth remains below 3%. Dividend yields exceeding 6% offer additional support. TTB is its preferred bank, with a Buy rating and target price of THB 3.40, as accelerated share repurchases could cushion the expiration of tax benefits in 2Q27. KBANK and KTB also carry Buy ratings, with targets of THB 270 and THB 47, respectively.\n\nThe brokerage is Underweight on finance companies as the benefits of cheaper funding diminish and borrower stress begins to emerge. Earnings growth for MTC, SAWAD and TIDLOR is projected to moderate to 10% annually in 2027–28 from 15% in 2026. KKPS favors KTC for its resilient earnings and access to funding, assigning a Buy rating and THB 43 target.\n\nKKPS expects hospital revenue and core profit to increase 6% and 8%, respectively, in 2027, compared with 2% growth for both in 2026. A recovery in Cambodian and Middle Eastern patient demand is expected to support 9% growth in international patient business, while changes to the Social Security Office scheme could benefit participating hospitals. Attractive valuations and scope for higher dividends underpin the Overweight allocation. BDMS and BCH are its top picks, both rated Buy with targets of THB 25 and THB 15, respectively.\n\nFor telecommunications, KKPS adopts a Market Weight stance as most consolidation-related cost savings have already been realized. Earnings growth is expected to slow to 8–10% in 2027 from 20–38% in 2026, with mobile revenue rising around 4%. ADVANC remains its preferred stock due to stronger returns on equity, cash realization and dividend yield, with a Buy rating and a reduced target of THB 420. TRUE is rated Neutral at THB 14.30.\n\nIndustrial estate operators face slower land sales as foreign investment applications normalize following major projects in 2026. KKPS forecasts land sales to fall 31% to 1,600 rai at WHA and 37% to 600 rai at AMATA in 2027. However, existing presales cover 70% and 100% of their respective projected land revenue, providing earnings visibility. U.S. chip licensing restrictions could delay data center projects rather than derail them. KKPS assigns the sector Market Weight and prefers WHA, rated Buy with a THB 5.50 target, citing its non-digital investment exposure, recurring income growth and 5.9% dividend yield.\n\nDespite Bank of America’s f",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "KKPS看好2027年银行、医疗和食品饮料股，强调在经济复苏不均衡的情况下，分红增长、医疗需求回升以及食品行业盈利能力改善带来的机会。\n\n该券商预计泰国证券交易所（SET）指数到2027年底将达到1500点，意味着有约6%的上涨空间，市场盈利预计增长5%。其策略在第一季度侧重防御性和分红股票，第二季度可能转向对利率敏感的行业，一旦对美国货币政策的预期转向宽松。\n\nKKPS维持对银行的超配，预计2027年每股收益增长约7%，信贷成本将从2026年的129个基点下降至126个基点。净利息收益率预计稳定在2.78%，贷款增长低于3%。分红收益率超过6%提供了额外支持。TTB是其首选银行，评级为买入，目标价为3.40泰铢，因为加速回购股份可能抵消2027年第二季度税收优惠到期的影响。KBANK和KTB也获得买入评级，目标价分别为270泰铢和47泰铢。\n\n对于金融机构，KKPS采取低配，因为便宜资金的好处减弱且借款人的压力开始显现。MTC、SAWAD和TIDLOR的盈利增长预计从2026年的15%放缓至2027-2028年的10%。KKPS看好KTC，因其具有稳健的盈利能力和融资渠道，评级为买入，目标价为43泰铢。\n\nKKPS预计2027年医院收入和核心利润将分别增长6%和8%，而2026年这两个数字的增长率仅为2%。柬埔寨和中东地区患者需求的恢复预计将支持国际患者业务9%的增长，同时社保办公室方案的变化可能有利于参与的医院。有吸引力的估值和更高的分红潜力支撑了超配。BDMS和BCH是其首选，评级为买入，目标价分别为25泰铢和15泰铢。\n\n对于电信行业，KKPS采取市场权重，因为大部分与合并相关的成本节约已经实现。预计2027年盈利增长将从2026年的20%-38%放缓至8%-10%，移动收入预计增长约4%。ADVANC因其更高的股本回报率、现金实现和分红收益率，仍然是其首选股票，评级为买入，目标价为420泰铢。TRUE评级为中性，目标价为14.30泰铢。\n\n工业地产运营商在2026年大型项目完成后，外国投资申请恢复正常，预计土地销售将放缓。KKPS预测WHA在2027年的土地销售将下降31%，降至1600公亩，AMATA则下降37%，降至600公亩。然而，现有预售合同已覆盖其各自预计土地收入的70%和100%，提供了收入可见性。尽管美国芯片许可限制可能推迟数据中心项目，但不会使其脱轨。KKPS对该行业给予市场权重评级，并偏好WHA，给予买入评级和5.50泰铢的目标价，理由是非数字投资敞口、收入增长和5.9%的股息收益率。\n\n尽管美国银行的",
+      "tags": [
+        "KKPS",
+        "SET Index"
+      ],
+      "entities": [
+        "KKPS",
+        "SET Index",
+        "Kiatnakin Phatra Securities"
+      ],
+      "detail_points": [
+        "KKPS看好2027年银行、医疗和食品饮料股，预计SET指数年底达1500点，银行股EPS增长7%；",
+        "TTB、KBANK和KTB获KKPS买入评级，分别目标价3.40铢、270铢和47铢；",
+        "KKPS对医院股持乐观态度，BDMS和BCH获买入评级，目标价分别为25铢和15铢；",
+        "KKPS建议Q1防御性股票，Q2转向利率敏感行业，预计市场收益增长5%。"
+      ],
+      "direct_url": "https://www.kaohooninternational.com/markets/596877",
+      "related_sources": [
+        {
+          "source_name": "Kaohoon 泰国证券财经",
+          "url": "https://www.kaohooninternational.com/markets/596877"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "4ae6091322854558"
+      ],
+      "local_image": "images/4ae6091322854558.jpg"
+    },
+    {
       "id": "700931f2eb2345fa",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObDM2Y3JxWkRPWjdkMWM2U29YdU10TEMzM1lLVGZScGJZM1FFdVJIWG9UVW9rR0ZuOG1WWmxkdW1nRVFNa0xuU3A0MzVjYWRNeUVJSFVWWlJMNl9feFl3bzNWVERIcFJpSmhBdDhYcWtoMndtMllaN0tfZkd0T1VZbUVudXpVSTR3bUliYmo3Ynd2MFk1NDZEY1ZPT1ZRTDBKRmtNR0E2MHpPTlViMTZlRFlnT2xTUzhLQm5iZFNreXQzbzZ1VnRCMU4tMGtvZXRhNzN1d3R3?oc=5",
       "source_id": "gnews_en_credit",
@@ -282,7 +518,7 @@
       "sentiment_score": 0.3,
       "policy_flag": true,
       "entities_json": "[\"TWZ Corporation\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-22",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -307,6 +543,65 @@
         "700931f2eb2345fa"
       ],
       "local_image": ""
+    },
+    {
+      "id": "ee055d497e11abb2",
+      "url": "https://www.kaohooninternational.com/markets/596908",
+      "source_id": "kaohoon_en",
+      "source_name": "Kaohoon 泰国证券财经",
+      "lang": "en",
+      "raw_title": "CK Signs THB470 Million EPC Contract for TTW’s Wastewater Expansion Project",
+      "raw_summary": "CH. Karnchang Public Company Limited (SET: CK) has signed a THB 470 million engineering, procurement and construction contract with TTW Public Company Limited (SET: TTW) for the Central Wastewater Treatment System Expansion Project at Bang Pa-in Industrial Estate. According to CK’s disclosure to the Stock Exchange of Thailand on December 22, 2026, the company signed […] The post CK Signs THB470 Million EPC Contract for TTW’s Wastewater Expansion Project appeared first on KAOHOON INTERNATIONAL .",
+      "image_url": "https://www.kaohooninternational.com/wp-content/uploads/2025/03/CK_2023-11-04.jpg",
+      "published_at": "2026-12-22T02:52:17+00:00",
+      "fetched_at": "2026-12-22T03:20:41.314423+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "CK签署470百万泰铢EPC合同，扩建中央污水处理系统",
+      "summary": "CK与TTW签署470百万泰铢EPC合同，扩建Bang Pa-in工业区中央污水处理系统。",
+      "importance": 3,
+      "tags_json": "[\"CK\", \"TTW\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.5,
+      "policy_flag": false,
+      "entities_json": "[\"CK\", \"TTW\", \"Bang Pa-in工业区\"]",
+      "first_shown_date": null,
+      "body_text": "CH. Karnchang Public Company Limited (SET: CK ) has signed a THB 470 million engineering, procurement and construction contract with TTW Public Company Limited (SET: TTW ) for the Central Wastewater Treatment System Expansion Project at Bang Pa-in Industrial Estate.\n\nAccording to CK’s disclosure to the Stock Exchange of Thailand on December 22, 2026, the company signed the contract as the EPC contractor on December 21, 2026. The total contract value is THB 470,000,037.15.\n\nThe project scope covers design, procurement and construction works across electrical, automatic control, mechanical, piping and civil systems. TTW will act as the employer under the contract.\n\nCK stated that the operation period for the project is approximately 365 days.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "泰国昌昌公共有限公司（SET: CK）已与泰国工业水务公共有限公司（SET: TTW）签署了一份4.7亿泰铢的工程、采购和施工合同，用于扩建班帕因工业区的中央污水处理系统项目。\n\n根据泰国证券交易所2026年12月22日昌昌公共有限公司的公告，该公司作为EPC承包商于2026年12月21日签署了该合同，合同总金额为470,000,037.15泰铢。\n\n该项目范围包括电气、自动控制、机械、管道和土建系统的工程、采购和施工工作。泰国工业水务公共有限公司将作为合同雇主。\n\n昌昌公共有限公司表示，该项目的运营期约为365天。",
+      "tags": [
+        "CK",
+        "TTW"
+      ],
+      "entities": [
+        "CK",
+        "TTW",
+        "Bang Pa-in工业区"
+      ],
+      "detail_points": [
+        "CK签署470百万泰铢EPC合同，扩建中央污水处理系统；",
+        "合同于2026年12月21日签署，总价值470,000,037.15铢；",
+        "项目涵盖电气、自动控制、机械、管道和土建系统的设计、采购和建设；",
+        "项目运营期约为365天。"
+      ],
+      "direct_url": "https://www.kaohooninternational.com/markets/596908",
+      "related_sources": [
+        {
+          "source_name": "Kaohoon 泰国证券财经",
+          "url": "https://www.kaohooninternational.com/markets/596908"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "ee055d497e11abb2"
+      ],
+      "local_image": "images/ee055d497e11abb2.jpg"
     }
   ]
 }

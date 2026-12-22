@@ -1,5 +1,6 @@
 {
-  "generated_at": "2026-12-22T04:00:21.286697+08:00",
+  "generated_at": "2026-12-22T11:44:01.973870+08:00",
+  "batch_id": "50961784697-1",
   "country": {
     "code": "ph",
     "flag": "🇵🇭",
@@ -51,14 +52,14 @@
       "id": "rappler_biz",
       "name": "Rappler Business",
       "lang": "en",
-      "count": 0,
-      "error": "HTTPError: HTTP Error 403: Forbidden"
+      "count": 10,
+      "error": null
     },
     {
       "id": "gnews_zh_finance",
       "name": "中文菲律宾政经快讯",
       "lang": "zh",
-      "count": 16,
+      "count": 15,
       "error": null
     },
     {
@@ -72,7 +73,7 @@
       "id": "gnews_en_intl",
       "name": "国际外媒菲律宾政经",
       "lang": "en",
-      "count": 6,
+      "count": 4,
       "error": null
     },
     {
@@ -86,7 +87,7 @@
       "id": "bing_macro",
       "name": "宏观、通胀与比索（Bing）",
       "lang": "en",
-      "count": 8,
+      "count": 6,
       "error": null
     },
     {
@@ -100,42 +101,42 @@
       "id": "gnews_en_trade",
       "name": "菲外贸、侨汇与FDI",
       "lang": "en",
-      "count": 9,
+      "count": 7,
       "error": null
     },
     {
       "id": "gnews_en_policy",
       "name": "菲央行与政策线索",
       "lang": "en",
-      "count": 0,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "count": 13,
+      "error": null
     },
     {
       "id": "gnews_en_country_7dim",
       "name": "菲律宾外交防务与社会生态动态",
       "lang": "en",
-      "count": 14,
+      "count": 12,
       "error": null
     },
     {
       "id": "bing_official",
       "name": "菲律宾官方机构（BSP/财政部/PSE/SEC/PSA）",
       "lang": "en",
-      "count": 8,
+      "count": 7,
       "error": null
     },
     {
       "id": "gnews_en_politics",
       "name": "菲律宾政局与治理观察",
       "lang": "en",
-      "count": 16,
+      "count": 15,
       "error": null
     },
     {
       "id": "gnews_en_credit",
       "name": "菲银行与财团信用",
       "lang": "en",
-      "count": 9,
+      "count": 10,
       "error": null
     },
     {
@@ -148,581 +149,333 @@
   ],
   "fx": {
     "snap_date": "2026-12-22",
-    "as_of": "2026-12-21 00:02 UTC",
+    "as_of": "2026-12-22 00:02 UTC",
     "source": "OpenER",
     "currency": "PHP",
     "items": [
       {
         "snap_date": "2026-12-22",
         "source": "OpenER",
-        "as_of": "2026-12-21 00:02 UTC",
+        "as_of": "2026-12-22 00:02 UTC",
         "code": "USD",
-        "buy": 64.153012,
-        "transfer": 64.153012,
-        "sell": 64.153012,
-        "chg_pct": 0.0
+        "buy": 64.249196,
+        "transfer": 64.249196,
+        "sell": 64.249196,
+        "chg_pct": 0.14992904775849625
       },
       {
         "snap_date": "2026-12-22",
         "source": "OpenER",
-        "as_of": "2026-12-21 00:02 UTC",
+        "as_of": "2026-12-22 00:02 UTC",
         "code": "CNY",
-        "buy": 9.563103,
-        "transfer": 9.563103,
-        "sell": 9.563103,
-        "chg_pct": 0.0
+        "buy": 9.572217,
+        "transfer": 9.572217,
+        "sell": 9.572217,
+        "chg_pct": 0.09530379417643299
       },
       {
         "snap_date": "2026-12-22",
         "source": "OpenER",
-        "as_of": "2026-12-21 00:02 UTC",
+        "as_of": "2026-12-22 00:02 UTC",
         "code": "EUR",
-        "buy": 68.535369,
-        "transfer": 68.535369,
-        "sell": 68.535369,
-        "chg_pct": 0.0
+        "buy": 68.742774,
+        "transfer": 68.742774,
+        "sell": 68.742774,
+        "chg_pct": 0.30262476590735843
       },
       {
         "snap_date": "2026-12-22",
         "source": "OpenER",
-        "as_of": "2026-12-21 00:02 UTC",
+        "as_of": "2026-12-22 00:02 UTC",
         "code": "JPY",
-        "buy": 0.396866,
-        "transfer": 0.396866,
-        "sell": 0.396866,
-        "chg_pct": 0.0
+        "buy": 0.39737,
+        "transfer": 0.39737,
+        "sell": 0.39737,
+        "chg_pct": 0.1269950058710004
       }
     ]
   },
   "curated_count": 24,
   "high_shocks": 0,
-  "archive_count": 2000,
+  "archive_count": 2246,
   "pdf": "briefing_latest.pdf",
   "articles": [
     {
-      "id": "b0d36dc22368d1f5",
-      "url": "https://business.inquirer.net/627579/bsp-cracks-whip-on-banks-mishandling-service-disruptions",
-      "source_id": "inquirer_biz",
-      "source_name": "Inquirer Business",
-      "lang": "en",
-      "raw_title": "BSP cracks whip on banks mishandling service disruptions",
-      "raw_summary": "MANILA, Philippines — The Bangko Sentral ng Pilipinas (BSP) warned banks that they could face sanctions for failing to meet regulatory requirements during banking disruptions, including promptly notifying clients and coordinating with authorities. In a statement on Monday, the BSP said it was coordinating with its supervised financial institutions following recent disruptions to digital banking services,",
-      "image_url": "https://business.inquirer.net/files/2026/07/1252646.jpeg",
-      "published_at": "2026-12-22T02:55:00+00:00",
-      "fetched_at": "2026-12-21T19:46:19.210707+00:00",
-      "category_hint": "economy",
+      "id": "5cfde1f0135c8679",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5DdUJ3R0t2eXhHejB4OEJlWmpZYWdXdUphZWxRcjY4cUo5ekJPa0ZqX1l0OVAwUmF4ZmtMNTVBbkVwSnBtNFBpNmZtamk1WlJBOWc?oc=5",
+      "source_id": "gnews_zh_finance",
+      "source_name": "凤凰网",
+      "lang": "zh",
+      "raw_title": "马科斯突然缺席军方庆典，总统府称其身体不适但状况良好",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-22T03:23:53+00:00",
+      "fetched_at": "2026-12-22T03:33:33.985132+00:00",
+      "category_hint": "mixed",
       "processed": 1,
       "processed_mode": "llm",
       "is_relevant": 1,
-      "category": "economy",
-      "title": "菲律宾央行警告银行处理服务中断不当将受罚",
-      "summary": "菲律宾央行警告银行在服务中断期间未能满足监管要求，包括及时通知客户和协调相关部门将面临处罚。",
+      "category": "politics",
+      "title": "马科斯缺席军方庆典",
+      "summary": "菲律宾总统马科斯突然缺席军方庆典，总统府称其身体不适但状况良好。",
       "importance": 4,
-      "tags_json": "[\"菲律宾央行\", \"银行服务中断\"]",
-      "shock_level": "medium",
-      "sentiment": "negative",
-      "sentiment_score": 0.4,
-      "policy_flag": true,
-      "entities_json": "[\"菲律宾央行\", \"银行服务中断\"]",
-      "first_shown_date": null,
-      "body_text": "MANILA, Philippines — The Bangko Sentral ng Pilipinas (BSP) warned banks that they could face sanctions for failing to meet regulatory requirements during banking disruptions, including promptly notifying clients and coordinating with authorities.\n\nIn a statement on Monday, the BSP said it was coordinating with its supervised financial institutions following recent disruptions to digital banking services, including difficulties accessing mobile banking apps and reports of unauthorized transactions days before Christmas.\n\nREAD: BSP urges transparency on banking disruptions\n\nThe central bank acknowledged that such problems could cause inconvenience and financial hardship, particularly during the holiday season.\n\nIt said it had directed banks and other financial institutions to restore services as soon as possible, provide timely updates and make alternative transaction channels available to customers.\n\n“The BSP will hold BSFIs (BSP-supervised financial institutions) accountable for violations of regulatory requirements and impose appropriate sanctions where warranted,” the central bank said.\n\n“The BSP advises customers to report unrecognized transactions to their BSFIs immediately. Consumers who are unable to resolve their complaints with their BSFIs may seek assistance from the BSP,” it added.\n\nIn a memo dated Dec. 16, the BSP said all participants in the payment system must issue timely public advisories whenever service disruptions materially affect, or are expected to affect, the availability or reliability of their electronic fund transfer services.\n\nThe BSP also stressed that financial institutions must accurately identify the source of disruptions and avoid misleadingly blaming the Automated Clearing House (ACH), clearing switch operators or other parties when problems stem from their own systems, processes or operations.\n\nIf the source of a disruption has yet to be established, ACH participants should communicate only verified information and avoid prematurely assigning responsibility to any party, the BSP said.\n\nThe central bank said disruptions could stem from capacity constraints, system upgrades or cybersecurity threats. Some, it added, may be necessary to protect customer accounts, while others reflect problems also encountered by financial systems in other countries.\n\nOn capacity and upgrade-related issues, the BSP said it had reminded financial institutions to provide customers with as much advance notice and timely information as possible and to resolve disruptions promptly.\n\nREAD: Consumer complaints on the rise\n\nOn cybersecurity, the central bank said it was coordinating with relevant government agencies and industry stakeholders to address emerging threats.\n\nAs for reported unauthorized transactions, the BSP said regulations require banks and other financial institutions to prioritize the investigation and resolution of complaints, take steps to prevent further losses, and recover and return customers’ funds where warranted.\n\n“The BSP continues to work on making the financial system more resilient. We will keep the public informed of significant developments,” the central bank said.\n\n“We encourage everyone to remain vigilant,",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "https://business.inquirer.net/627579/bsp-cracks-whip-on-banks-mishandling-service-disruptions",
-      "body_zh": "马尼拉，菲律宾 — 菲律宾央行（Bangko Sentral ng Pilipinas，BSP）警告银行，如果在银行服务中断期间未能满足监管要求，包括及时通知客户并协调与相关部门的合作，将面临处罚。\n\n在周一的声明中，央行表示，正在与受其监督的金融机构协调，以应对近期数字银行服务中断的问题，包括难以访问移动银行应用程序以及圣诞节前出现未经授权的交易报告。\n\n央行承认，此类问题可能会给客户带来不便和财务困难，尤其是在假期期间。\n\n央行表示，已指示银行和其他金融机构尽快恢复服务，及时更新信息，并为客户提供替代交易渠道。\n\n‘菲律宾央行将对违反监管要求的行为负责，并在适当情况下施加相应的处罚，’央行表示。\n\n菲律宾央行建议客户立即向BSFI报告未识别的交易。如果消费者无法与BSFI解决投诉，可以寻求央行的帮助。”它补充道。\n\n央行在12月16日的一份备忘录中表示，支付系统的所有参与者必须在服务中断实质性影响或预计影响其电子资金转账服务的可用性和可靠性时，及时发布公开公告。”\n\n央行还强调，金融机构必须准确识别中断的来源，并避免在问题源于自身系统、流程或运营时误导性地将责任归咎于自动清算所（ACH）、清算切换操作员或其他方。”\n\n如果中断的原因尚未确定，央行表示，ACH参与者应仅传达已验证的信息，并避免过早将责任归咎于任何一方。”\n\n央行表示，中断可能源于容量限制、系统升级或网络安全威胁。它补充说，一些中断可能是为了保护客户账户所必需的，而另一些则反映了其他国家金融系统也遇到的问题。”\n\n对于与容量和升级相关的问题，央行表示，它已提醒金融机构尽可能提前通知客户并提供及时信息，并尽快解决中断。”",
-      "tags": [
-        "菲律宾央行",
-        "银行服务中断"
-      ],
-      "entities": [
-        "菲律宾央行",
-        "银行服务中断"
-      ],
-      "detail_points": [
-        "菲律宾央行警告银行在服务中断期间未能及时通知客户和协调将面临处罚",
-        "要求银行尽快恢复服务、提供及时更新并提供替代交易渠道",
-        "央行将对违规行为进行问责并施加适当处罚",
-        "强调金融机构需准确识别中断来源并避免误导性指责"
-      ],
-      "direct_url": "https://business.inquirer.net/627579/bsp-cracks-whip-on-banks-mishandling-service-disruptions",
-      "related_sources": [
-        {
-          "source_name": "Inquirer Business",
-          "url": "https://business.inquirer.net/627579/bsp-cracks-whip-on-banks-mishandling-service-disruptions"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "b0d36dc22368d1f5"
-      ],
-      "local_image": "images/b0d36dc22368d1f5.jpg"
-    },
-    {
-      "id": "6705a86ab5e1ac79",
-      "url": "https://business.inquirer.net/627578/dbm-2026-growth-target-stays",
-      "source_id": "inquirer_biz",
-      "source_name": "Inquirer Business",
-      "lang": "en",
-      "raw_title": "DBM: 2026 growth target stays",
-      "raw_summary": "MANILA, Philippines — The Marcos administration is sticking to its 3.5-percent to 4.5-percent growth target for this year but is reassessing next year’s goal to reflect current economic realities. Speaking to reporters, Department of Budget and Management (DBM) Secretary Kim Robert de Leon said the inter-agency Development Budget Coordination Committee (DBCC), which he chairs, seldom revises",
-      "image_url": "https://business.inquirer.net/files/2024/12/DBM-27December2024.png",
-      "published_at": "2026-12-22T02:50:00+00:00",
-      "fetched_at": "2026-12-21T19:46:19.210707+00:00",
-      "category_hint": "economy",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "菲律宾财政部门维持2026年经济增长目标",
-      "summary": "菲律宾财政部门维持2026年经济增长目标，具体细节与最新进展请查阅原文报道。",
-      "importance": 4,
-      "tags_json": "[\"菲律宾财政部门\", \"经济增长目标\"]",
-      "shock_level": "medium",
-      "sentiment": "neutral",
-      "sentiment_score": 0.5,
-      "policy_flag": true,
-      "entities_json": "[\"菲律宾财政部门\", \"经济增长目标\"]",
-      "first_shown_date": null,
-      "body_text": "MANILA, Philippines — The Marcos administration is sticking to its 3.5-percent to 4.5-percent growth target for this year but is reassessing next year’s goal to reflect current economic realities.\n\nSpeaking to reporters, Department of Budget and Management (DBM) Secretary Kim Robert de Leon said the inter-agency Development Budget Coordination Committee (DBCC), which he chairs, seldom revises its macroeconomic targets and assumptions during the final quarter of the year.\n\nREAD: Marcos economic team to revisit targets\n\nInstead, he said the DBCC was revisiting the goals for next year to see if they are still realistic given the prevailing economic conditions.\n\n“We don’t revise when [the year is] already over,” De Leon said. “It’s either we achieve it (target) or not.”\n\nGross domestic product (GDP) grew 2.1 percent in the third quarter, the weakest pace of growth since the pandemic.\n\nThe economy has been grappling with the confidence shock tied to a major corruption scandal, which paralyzed government spending. The pressure was compounded by war-driven spike in inflation that has squeezed household budgets.\n\nWhile government spending grew at a faster pace of 6.8 percent in the third quarter, household consumption—a traditional growth driver—expanded at a weaker clip of 2.4 percent.\n\nAlready, the Marcos administration has acknowledged that meeting even the lower end of its growth target for 2026 would be a formidable challenge.\n\nThe Bangko Sentral ng Pilipinas (BSP), meanwhile, said it could take a year before inflation could return to its tolerance range of 2 percent to 4 percent.\n\nREAD: ADB, S&P slash PH GDP growth forecasts for 2026\n\nThe BSP now expects inflation to average 5.9 percent this year, lower than its previous forecast of 6.1 percent. It sees price growth easing further to 5.2 percent in 2027 and 3.3 percent in 2028.\n\nFor next year until 2030, the government is aspiring for a growth rate of between 5 and 6 percent. De Leon said public spending on infrastructure projects had shown signs of recovery, though he recognized that “not everything is within our control.”\n\n“Public spending relative to the fourth quarter is a lot better than the previous three quarters,” he said. “Which makes us hopeful that we will eventually have good figures.” INQ",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "https://business.inquirer.net/627578/dbm-2026-growth-target-stays",
-      "body_zh": "马尼拉，菲律宾 — 马科斯政府今年仍将经济增长目标定在3.5%至4.5%之间，但正在重新评估明年的目标，以反映当前的经济现实。\n\n在回答记者提问时，预算和管理部（DBM）部长Kim Robert de Leon表示，由他领导的跨机构发展预算协调委员会（DBCC）通常在年末前不会调整其宏观经济目标和假设。\n\n阅读：马科斯经济团队将重新审视目标\n\n相反，他表示，DBCC 正在重新审视明年的目标，以确定在当前经济条件下这些目标是否仍然现实。\n\n“我们不会在年末时调整目标，”De Leon说，“要么我们实现了目标，要么没有。”\n\n第三季度国内生产总值（GDP）增长2.1%，这是自疫情期间最弱的增长速度。\n\n经济一直受到与重大腐败丑闻相关的信心冲击的困扰，这导致政府支出停滞。而战争引发的通胀飙升进一步压缩了家庭预算，加剧了这一压力。\n\n尽管第三季度政府支出增长速度加快至6.8%，但作为传统增长驱动力的家庭消费仅增长了2.4%。\n\n马科斯政府已经承认，即使达到其2026年增长目标的较低端，也将是一项艰巨的挑战。\n\n菲律宾央行表示，可能需要一年时间才能使通胀回到其可容忍的2%至4%范围内。\n\n菲律宾央行现在预计今年通胀率将平均为5.9%，低于其之前的预测6.1%。它预计2027年通胀率将进一步放缓至5.2%，2028年放缓至3.3%。",
-      "tags": [
-        "菲律宾财政部门",
-        "经济增长目标"
-      ],
-      "entities": [
-        "菲律宾财政部门",
-        "经济增长目标"
-      ],
-      "detail_points": [
-        "菲律宾财政部门维持相关年相关-相关经济增长目标",
-        "相关年目标正在重新评估以反映当前经济现实",
-        "第三季度GDP增长2.1%，为疫情以来最弱",
-        "政府支出增长6.8%，但家庭消费增长仅2.4%"
-      ],
-      "direct_url": "https://business.inquirer.net/627578/dbm-2026-growth-target-stays",
-      "related_sources": [
-        {
-          "source_name": "Inquirer Business",
-          "url": "https://business.inquirer.net/627578/dbm-2026-growth-target-stays"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "6705a86ab5e1ac79"
-      ],
-      "local_image": "images/6705a86ab5e1ac79.webp"
-    },
-    {
-      "id": "880c29f4f4deb70a",
-      "url": "https://business.inquirer.net/627580/shopee-plots-aggressive-ph-rollout-of-food-delivery-business",
-      "source_id": "inquirer_biz",
-      "source_name": "Inquirer Business",
-      "lang": "en",
-      "raw_title": "Shopee plots aggressive PH rollout of food delivery business",
-      "raw_summary": "MANILA, Philippines — Shopee Food is gearing up to expand beyond Metro Manila in the first quarter of 2027, as the country’s newest major food delivery player seeks to gain a firmer foothold in the local market. The Philippines is Shopee Food’s fifth Southeast Asian market, joining Vietnam, Indonesia, Thailand and Malaysia. READ: Shopee launches ShopeeFood",
-      "image_url": "https://business.inquirer.net/files/2026/12/Business1354931-scaled.jpg",
-      "published_at": "2026-12-22T02:45:00+00:00",
-      "fetched_at": "2026-12-21T19:46:19.210707+00:00",
-      "category_hint": "economy",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "虾皮计划2027年在菲律宾扩展食品配送业务",
-      "summary": "虾皮食品正准备在2027年第一季度扩展到马尼拉以外地区，以在本地市场获得更稳固的立足点。",
-      "importance": 4,
-      "tags_json": "[\"Shopee Food\", \"Metro Manila\"]",
+      "tags_json": "[\"马科斯\", \"菲律宾总统\"]",
       "shock_level": "medium",
       "sentiment": "neutral",
       "sentiment_score": 0.3,
-      "policy_flag": false,
-      "entities_json": "[\"Shopee Food\", \"Metro Manila\", \"Philippines\"]",
-      "first_shown_date": null,
-      "body_text": "MANILA, Philippines — Shopee Food is gearing up to expand beyond Metro Manila in the first quarter of 2027, as the country’s newest major food delivery player seeks to gain a firmer foothold in the local market.\n\nThe Philippines is Shopee Food’s fifth Southeast Asian market, joining Vietnam, Indonesia, Thailand and Malaysia.\n\nREAD: Shopee launches ShopeeFood in the Philippines, expanding its ecosystem of everyday services\n\nSteve Chiu, head of strategy planning at Shopee Food Philippines, said the platform had already onboarded some 1,500 merchants with 4,500 outlets across Metro Manila since its launch in September.\n\nShopee Food is now looking to cast a wider net for merchants and delivery riders to fuel its expansion into Greater Metro Manila.\n\nAlso in the cards is an expansion into other Philippine cities.\n\n“We’re going to expand to other cities once we stabilize the operation and business in Metro Manila and Greater Metro Manila,” Chiu told reporters at Shopee Food’s launch on Monday.\n\nIntegrated into the Shopee application, the food delivery service operates round the clock and accepts payments through credit cards, cash on delivery and, more recently, ShopeePay.\n\n“Nothing new to learn. Nothing new to download,” Chiu said.\n\nAmong its merchant partners are major restaurant chains such as McDonald’s, Kenny Rogers Roasters and Domino’s Pizza, alongside smaller eateries.\n\nShopee Food is operating under an independent contractor model for its deliveries.\n\nChiu said these arrangements allow partner riders to choose when and where they work, with prospective riders able to register through a separate application.\n\nREAD: From farm deliveries to digital commerce: The evolution of Organic Options\n\nThe company plans to continue recruiting riders throughout 2027 to support its expansion.\n\nMuch like its e-commerce counterpart, Shopee Food is also leveraging discounts to entice first-time customers and encourage repeat orders. It offers 50-percent discounts with a minimum spend of P120, as well as free delivery promotions.\n\nStarting next year, Shopee Food will also ride on Shopee’s popular double-digit monthly sale campaigns, on top of its midmonth and month-end payday promotions. INQ",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "https://business.inquirer.net/627580/shopee-plots-aggressive-ph-rollout-of-food-delivery-business",
-      "body_zh": "马尼拉，菲律宾 — 虾皮食品计划在2027年第一季度扩展到马尼拉大都会以外地区，作为该国最新的主要食品配送玩家，虾皮食品希望在本地市场站稳脚跟。\n\n虾皮食品是虾皮在东南亚的第五个市场，加入了越南、印尼、泰国和马来西亚的行列。\n\n阅读更多：虾皮在菲律宾推出虾皮食品，扩展其日常服务生态系统\n\n虾皮食品菲律宾战略规划负责人史蒂夫·邱表示，自9月推出以来，该平台已经上线了1500多家商家，覆盖了马尼拉大都会的4500多个网点。\n\n虾皮食品现在正寻求扩大商家和配送员的网络，以推动其向更大的马尼拉大都会扩展。\n\n此外，虾皮食品还计划扩展到菲律宾的其他城市。\n\n“我们将在稳定马尼拉大都会和大马尼拉地区的大规模运营和业务后，扩展到其他城市，”周在虾皮食品周一举行的发布会上对记者说。\n\n虾皮食品整合在虾皮应用程序中，提供24小时食品配送服务，并接受信用卡、货到付款以及最近推出的虾皮支付。\n\n“无需学习新内容，无需下载新应用，”周说。\n\n其商家合作伙伴包括麦当劳、肯尼迪罗杰斯烤鸡和必胜客等大型连锁餐厅，以及小型餐馆。\n\n虾皮食品的配送采用独立承包商模式。\n\n周表示，这些安排允许合作伙伴骑手自行选择工作时间和地点，潜在骑手可以通过一个单独的应用程序注册。",
-      "tags": [
-        "Shopee Food",
-        "Metro Manila"
-      ],
-      "entities": [
-        "Shopee Food",
-        "Metro Manila",
-        "Philippines"
-      ],
-      "detail_points": [
-        "虾皮计划2027年第一季度在菲律宾扩展食品配送业务",
-        "虾皮食品在菲律宾是第五个市场，加入越南、印尼、泰国和马来西亚",
-        "已有1500家商户和4500个网点在马尼拉大都会运营",
-        "计划扩展到其他城市，并采用独立承包商模式进行配送"
-      ],
-      "direct_url": "https://business.inquirer.net/627580/shopee-plots-aggressive-ph-rollout-of-food-delivery-business",
-      "related_sources": [
-        {
-          "source_name": "Inquirer Business",
-          "url": "https://business.inquirer.net/627580/shopee-plots-aggressive-ph-rollout-of-food-delivery-business"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "880c29f4f4deb70a"
-      ],
-      "local_image": "images/880c29f4f4deb70a.jpg"
-    },
-    {
-      "id": "8de7df17f7c5f882",
-      "url": "https://business.inquirer.net/627582/doe-rejects-dmci-minings-plea-to-revive-coal-contract-bid",
-      "source_id": "inquirer_biz",
-      "source_name": "Inquirer Business",
-      "lang": "en",
-      "raw_title": "DOE rejects DMCI Mining’s plea to revive coal contract bid",
-      "raw_summary": "MANILA, Philippines — Consunji-led DMCI Mining Corp.’s bid to rejoin the auction for the Semirara coal mining contract was rejected on Monday, according to Energy Secretary Sharon Garin. DMCI Mining, a sister firm of incumbent operator Semirara Mining and Power Corp., filed a motion for reconsideration after failing the government’s financial screening. READ: After failed",
-      "image_url": "https://business.inquirer.net/files/2023/09/Department-of-Energy-DOE-09062023.jpg",
-      "published_at": "2026-12-22T02:30:00+00:00",
-      "fetched_at": "2026-12-21T19:46:19.210707+00:00",
-      "category_hint": "economy",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "能源部拒绝DMCI矿业重新竞标煤炭合同",
-      "summary": "能源部长莎伦·加林周一拒绝了DMCI矿业重新竞标塞米拉拉煤炭采矿合同的请求。",
-      "importance": 4,
-      "tags_json": "[\"DMCI Mining Corp.\", \"Semirara coal mining contract\"]",
-      "shock_level": "medium",
-      "sentiment": "negative",
-      "sentiment_score": 0.3,
-      "policy_flag": false,
-      "entities_json": "[\"DMCI Mining Corp.\", \"Semirara coal mining contract\", \"Energy Secretary Sharon Garin\"]",
-      "first_shown_date": null,
-      "body_text": "MANILA, Philippines — Consunji-led DMCI Mining Corp.’s bid to rejoin the auction for the Semirara coal mining contract was rejected on Monday, according to Energy Secretary Sharon Garin.\n\nDMCI Mining, a sister firm of incumbent operator Semirara Mining and Power Corp., filed a motion for reconsideration after failing the government’s financial screening.\n\nREAD: After failed Semirara coal bid, DMCI Mining weighs options\n\nThe company did not disclose further details regarding its appeal.\n\nThe DOE was scheduled to open the financial offer of the group led by billionaire Ramon Ang on Monday. The agency targets to disclose the highest bidder next week.\n\nAt a media briefing on Monday, Garin said the Department of Energy (DOE) promptly reviewed DMCI Mining’s petition.\n\n“And based on the financial review, it still did not pass. And I have just issued this morning a denial of the motion for reconsideration,” she told reporters.\n\nThe energy chief said that DMCI Mining retains the option to challenge the agency’s decision in court.\n\n“As far as the DOE is concerned, what we follow are the rules that we have here. Now, that doesn’t mean that they are constrained from other alternative ways to pursue their case,” she said.\n\nDMCI Mining did not immediately respond to requests for comment.\n\nGarin added that additional motions for reconsideration will not delay the auction timeline.\n\nWith DMCI Mining and an Indonesian-backed consortium disqualified, only a consortium led by billionaire Ramon Ang’s San Miguel Global Power Holdings Corp. (SMGP) remains in contention for the Semirara contract.\n\nREAD: Ramon Ang closes in on Semirara Island coal mine takeover\n\nThe qualifying group comprises Limay Power, Malita Power, SMC Powergen and Delta Earthmoving. It is led by generation firms of SMGP, the power arm of conglomerate San Miguel Corp.\n\nThe Indonesian-backed consortium—composed of Eurodite, Desco and PT Petrosea—failed both the financial and technical evaluations.\n\n“The DOE emphasizes that these requirements are indispensable safeguards to ensure that coal development projects are undertaken by credible and capable proponents, with work programs that are technically sound, financially viable, and consistent with the principles of responsible resource development,” the agency said in an earlier statement. INQ",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "https://business.inquirer.net/627582/doe-rejects-dmci-minings-plea-to-revive-coal-contract-bid",
-      "body_zh": "菲律宾马尼拉——能源部长莎伦·加林于周一表示，由康苏尼治下的DMCI矿业公司发起的重新竞标塞米拉拉煤炭采矿合同的投标被拒绝。\n\nDMCI矿业是现任运营公司塞米拉拉矿业与电力公司(Semirara Mining and Power Corp.)的姐妹公司，在政府的财务筛查中失败后，该公司提交了重新审议的动议。\n\n阅读更多：塞米拉拉煤炭投标失败后，DMCI矿业权衡选项\n\n该公司未透露更多关于其上诉的细节。\n\n能源部原计划于周一开启由亿万富翁拉蒙·安格领导的集团的财务报价。该机构计划在下周公布最高出价者。\n\n在周一的新闻发布会上，加林表示，能源部迅速审查了DMCI矿业的请愿书。\n\n“根据财务审查，它仍未通过。我刚刚在今天早上驳回了重新审议的动议，”她对记者说。\n\n能源部长表示，DMCI矿业保留了在法庭上挑战该机构决定的权利。\n\n“就DOE而言，我们遵循的是这里的规定。这并不意味着他们不能通过其他替代方式来推进他们的案件，”她说。\n\nDMCI矿业未立即对评论请求作出回应。\n\nGarin补充说，额外的重新审议动议不会推迟拍卖时间表。\n\n由于DMCI矿业和一个印尼支持的财团被取消资格，仅剩亿万富翁拉蒙·安旗下圣米格尔全球电力控股公司(SMGP)领导的财团参与塞米拉拉合同的竞标。",
-      "tags": [
-        "DMCI Mining Corp.",
-        "Semirara coal mining contract"
-      ],
-      "entities": [
-        "DMCI Mining Corp.",
-        "Semirara coal mining contract",
-        "Energy Secretary Sharon Garin"
-      ],
-      "detail_points": [
-        "DMCI矿业被拒绝重新竞标Semirara煤炭合同，政府进行财务筛查后认为其未通过。",
-        "仅剩SMGP联盟在Semirara合同竞标中。",
-        "DOE表示DMCI矿业可选择通过法律途径挑战决定。",
-        "DOE强调财务和技术要求确保项目由有能力的参与者进行。"
-      ],
-      "direct_url": "https://business.inquirer.net/627582/doe-rejects-dmci-minings-plea-to-revive-coal-contract-bid",
-      "related_sources": [
-        {
-          "source_name": "Inquirer Business",
-          "url": "https://business.inquirer.net/627582/doe-rejects-dmci-minings-plea-to-revive-coal-contract-bid"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "8de7df17f7c5f882",
-        "dd0e2493189b3118"
-      ],
-      "local_image": "images/8de7df17f7c5f882.jpg"
-    },
-    {
-      "id": "754303872a986ffc",
-      "url": "https://business.inquirer.net/627574/ph-govt-seals-initial-2000-mw-of-natural-gas-based-capacity",
-      "source_id": "inquirer_biz",
-      "source_name": "Inquirer Business",
-      "lang": "en",
-      "raw_title": "PH gov’t seals initial 2,000 MW of natural gas-based capacity",
-      "raw_summary": "MANILA, Philippines — The Philippine government has identified the potential winning bidders for the country’s first mid-merit natural gas-based power generation capacity auction, securing more than 2,000 megawatts (MW) for the Luzon grid. Mid-merit capacity refers to flexible power supply dispatched into the grid to manage fluctuating electricity demand throughout the day. READ: Razon group consolidates",
-      "image_url": "https://business.inquirer.net/files/2021/10/Natural-Gas.jpg",
-      "published_at": "2026-12-22T02:25:00+00:00",
-      "fetched_at": "2026-12-21T19:46:19.210707+00:00",
-      "category_hint": "economy",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "菲律宾政府敲定首批2000兆瓦天然气发电容量",
-      "summary": "菲律宾政府确定首批2000兆瓦天然气发电容量，将为吕宋电网提供灵活电力供应。",
-      "importance": 4,
-      "tags_json": "[\"菲律宾政府\", \"吕宋电网\"]",
-      "shock_level": "medium",
-      "sentiment": "positive",
-      "sentiment_score": 0.5,
       "policy_flag": true,
-      "entities_json": "[\"菲律宾政府\", \"吕宋电网\"]",
+      "entities_json": "[\"马科斯\", \"菲律宾总统\"]",
       "first_shown_date": null,
-      "body_text": "MANILA, Philippines — The Philippine government has identified the potential winning bidders for the country’s first mid-merit natural gas-based power generation capacity auction, securing more than 2,000 megawatts (MW) for the Luzon grid.\n\nMid-merit capacity refers to flexible power supply dispatched into the grid to manage fluctuating electricity demand throughout the day.\n\nREAD: Razon group consolidates oil and gas holdings\n\nAt a media briefing on Monday, Energy Secretary Sharon Garin announced that Prime CoreGen, a subsidiary of Prime Infrastructure Capital Inc., won contracts totaling 1,900 MW across three plants. These include 1,000 MW for the Sta. Rita facility, 500 MW for San Lorenzo and 400 MW for San Gabriel.\n\nPanasia Energy Inc. secured the remaining 270 MW through its Bataan Combined Cycle Power Plant.\n\nThe initial 1,500 MW from the Sta. Rita and San Lorenzo plants are scheduled for delivery this month, while the remaining 670 MW will come online in 2027.\n\n“For the auction, we made sure the process was fair and rigorous. Facilities were sorted by fuel source in line with our fuel source prioritization and bids were then ranked from lowest price offer up,” Garin said.\n\nBoth companies must submit post-auction documentation to the Department of Energy (DOE) before formalizing the awards.\n\nGarin noted that the DOE plans to launch a second bidding round focused on upcoming power generation projects, particularly in the Visayas.\n\n“The next batch, which is expected to come in the first or second quarter of next year, will include the new power plants that [industry players] plan to build, including those in the Visayas region,” she said.\n\nREAD: Natural gas law eyed to stabilize energy prices\n\n“We need mid-merit power plants in the Visayas because the region has the highest share of installed renewable energy capacity,” she added.\n\nUnder the government’s overall auction roadmap, the Visayas—which continues to face supply constraints despite rapid renewable energy growth—has been allotted 940 MW for delivery between 2028 and 2031.\n\nMainland Luzon accounts for the bulk of total capacity at 2,900 MW, slated for delivery from 2026 to 2031. INQ",
-      "summary_basis": "fulltext",
+      "body_text": "",
+      "summary_basis": "snippet",
       "detail_zh": "",
-      "resolved_url": "https://business.inquirer.net/627574/ph-govt-seals-initial-2000-mw-of-natural-gas-based-capacity",
-      "body_zh": "马尼拉，菲律宾 — 菲律宾政府确定了该国首次中等容量天然气发电拍卖的潜在中标方，为吕宋电网锁定了超过2000兆瓦（MW）的电力容量。\n\n中等容量指的是能够灵活调度进入电网以应对全天波动的电力需求的电力供应。\n\n菲律宾能源部长莎伦·加林在周一的媒体简报会上宣布，Prime CoreGen，Prime Infrastructure Capital Inc. 的子公司，赢得了总计1900 MW的三个发电厂的合同。其中包括圣丽塔设施的1000 MW，圣洛伦索的500 MW，以及圣加布里埃尔的400 MW。\n\nPanasia Energy Inc. 通过其巴坦联合循环发电厂获得了剩余的270 MW。\n\n圣丽塔和圣洛伦索发电厂的初始1500 MW将于本月交付，而剩余的670 MW则将在2027年上线。\n\n“对于此次拍卖，我们确保了过程的公平和严谨。设施按照燃料来源进行了分类，符合我们的燃料来源优先级，随后根据最低价格报价进行了排名，”加林说道。”\n\n两家公司必须在正式确认奖项之前向能源部（DOE）提交拍卖后的相关文件。”\n\n加林指出，DOE 计划启动第二轮招标，重点是即将进行的发电项目，特别是维萨亚斯地区。”\n\n“下一批招标预计将在明年第一季度或第二季度进行，将包括行业参与者计划建设的新发电厂，包括维萨亚斯地区的发电厂，”她说。”\n\n“维萨亚斯地区安装的可再生能源容量最高，因此我们需要中等容量的发电厂，”她补充道。”",
+      "resolved_url": "",
+      "body_zh": "",
       "tags": [
-        "菲律宾政府",
-        "吕宋电网"
+        "马科斯",
+        "菲律宾总统"
       ],
       "entities": [
-        "菲律宾政府",
-        "吕宋电网"
+        "马科斯",
+        "菲律宾总统"
       ],
-      "detail_points": [
-        "菲律宾政府敲定首批2000兆瓦天然气发电容量，由Prime CoreGen和Panasia Energy Inc.赢得。",
-        "Sta. Rita和San Lorenzo发电厂将在本月交付1500兆瓦，剩余670兆瓦将在2027年交付。",
-        "DOE计划在明年第一季度或第二季度进行下一阶段的招标。",
-        "Visayas地区将获得940兆瓦的发电容量，以应对该地区高比例的可再生能源安装。"
-      ],
-      "direct_url": "https://business.inquirer.net/627574/ph-govt-seals-initial-2000-mw-of-natural-gas-based-capacity",
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5DdUJ3R0t2eXhHejB4OEJlWmpZYWdXdUphZWxRcjY4cUo5ekJPa0ZqX1l0OVAwUmF4ZmtMNTVBbkVwSnBtNFBpNmZtamk1WlJBOWc?oc=5",
       "related_sources": [
         {
-          "source_name": "Inquirer Business",
-          "url": "https://business.inquirer.net/627574/ph-govt-seals-initial-2000-mw-of-natural-gas-based-capacity"
+          "source_name": "凤凰网",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5DdUJ3R0t2eXhHejB4OEJlWmpZYWdXdUphZWxRcjY4cUo5ekJPa0ZqX1l0OVAwUmF4ZmtMNTVBbkVwSnBtNFBpNmZtamk1WlJBOWc?oc=5"
         }
       ],
       "source_count": 1,
       "merged_ids": [
-        "754303872a986ffc"
+        "5cfde1f0135c8679"
       ],
-      "local_image": "images/754303872a986ffc.jpg"
+      "local_image": ""
     },
     {
-      "id": "7ce65f158b56a273",
-      "url": "https://business.inquirer.net/627573/tariff-body-pushes-for-20-safeguard-duty-on-rice",
-      "source_id": "inquirer_biz",
-      "source_name": "Inquirer Business",
-      "lang": "en",
-      "raw_title": "Tariff body pushes for 20% safeguard duty on rice",
-      "raw_summary": "MANILA, Philippines — Farm groups welcomed the Tariff Commission’s (TC) recommendation to impose a 20 percent definitive safeguard tariff on imported rice, after the agency concluded that surging overseas shipments pose an imminent threat of serious injury to the domestic rice sector. In its final report, the Commission proposed applying the general safeguard duty for three",
-      "image_url": "https://business.inquirer.net/files/2026/03/Rice-Palay-farm-agriculture-Nueva-Ecija-24March2026_5.jpg",
-      "published_at": "2026-12-22T02:05:00+00:00",
-      "fetched_at": "2026-12-21T19:46:19.210707+00:00",
-      "category_hint": "economy",
+      "id": "8a8ee3b888c6c6f0",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1pRXNuWTR4QTNoMkxIeW5Fczd1aEtmYlIwWDQ5b1ZMQUJVV1pRbHNqLVBOck5fc0dweHFPMGlpVUlwdkRFR1cxMHRpTQ?oc=5",
+      "source_id": "gnews_zh_finance",
+      "source_name": "东盟头条",
+      "lang": "zh",
+      "raw_title": "菲律宾总统马科斯提名新副手有何用意？",
+      "raw_summary": "",
+      "image_url": "https://www.bing.com/th?id=ONUT.bk5A7NQNkHmD5LZrMqv9ZQ&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-22T01:57:58+00:00",
+      "fetched_at": "2026-12-22T03:33:33.985132+00:00",
+      "category_hint": "mixed",
       "processed": 1,
       "processed_mode": "llm",
       "is_relevant": 1,
-      "category": "economy",
-      "title": "关税委员会建议对进口大米征收20%保障关税",
-      "summary": "关税委员会建议对进口大米征收20%的保障关税，以应对海外大米进口激增对国内大米产业的威胁。",
+      "category": "politics",
+      "title": "马科斯提名新副手有何意图",
+      "summary": "菲律宾总统马科斯提名新的副总统人选，但未详细说明其意图。",
       "importance": 4,
-      "tags_json": "[\"关税委员会\"]",
+      "tags_json": "[\"马科斯\", \"副总统\"]",
       "shock_level": "medium",
       "sentiment": "neutral",
-      "sentiment_score": 0.4,
+      "sentiment_score": 0.3,
       "policy_flag": true,
-      "entities_json": "[\"关税委员会\"]",
+      "entities_json": "[\"马科斯\", \"副总统\"]",
       "first_shown_date": null,
-      "body_text": "MANILA, Philippines — Farm groups welcomed the Tariff Commission’s (TC) recommendation to impose a 20 percent definitive safeguard tariff on imported rice, after the agency concluded that surging overseas shipments pose an imminent threat of serious injury to the domestic rice sector.\n\nIn its final report, the Commission proposed applying the general safeguard duty for three years. The Federation of Free Farmers (FFF) and the Magsasaka party list backed the recommendation, noting that domestic rice farmers have lost roughly P50 billion yearly since 2020 due to the influx of imports.\n\nREAD: DA stops imports of high-grade rice\n\n“Although the TC arrived at a safeguard duty which is half of the 40 percent we were proposing, we are nevertheless relieved that it confirmed what we had been claiming all along—that rice imports were excessive and were hurting our farmers,” FFF national manager Raul Montemayor said.\n\nMagsasaka chair Argel Joseph Cabatbat expressed hope that the Agriculture Secretary will recognize the harm caused by excessive imports and act favorably on the commission’s findings.\n\n“While we do need to prepare for [the impact of] El Niño, we must also protect our farmers from excessive imports that will again drive palay prices down. The immediate imposition of the 20 percent safeguard duty will help in this regard,” Montemayor said, referring to unmilled rice.\n\nThe TC issued the recommendation after establishing a direct causal link between rising import volumes and the looming impairment of the domestic industry.\n\n“Imports of low-priced imports in increased quantities starting in 2024 constrained the industry’s ability to raise prices to levels that will enable it to recover costs and sustain profitability,” the report stated.\n\nIt added that the surge eroded domestic farmers’ market share, lowered production and sales, weakened productivity and reduced profitability.\n\nGovernment data cited in the report showed rice imports surged 157 percent to a peak of 4.17 million metric tons (MMT) in 2024 from 1.62 MMT in 2020.\n\nREAD: How overestimated rice demand distorted Philippine policy\n\nInbound shipments climbed another 6 percent to 2.07 MMT in the first half of 2026 compared with the same period a year earlier, and rose 11 percent year-on-year as of September.\n\nVietnam remained the Philippines’ top rice supplier with an 82 percent market share, followed by Thailand at 8 percent and Myanmar at 5 percent.\n\nThe proposed safeguard duty applies to countries accounting for at least a 3 percent share of imports. It excludes Bangladesh, Cambodia, China, India, Indonesia and Malaysia. INQ",
+      "body_text": "香港中通社12月21日电（记者 李彦洲）菲律宾总统马科斯12月21日提名参议员维森特·索托（Vicente “Tito” Sotto III）担任副总统。在前副总统莎拉遭弹劾后，马科斯提名的这位新副总统又是何来历？此举又有何用意？\n\n马科斯在当天发布的一段视频中宣布提名索托。他说，索托长年投入公共服务，在地方政府、参议院及担任参议长期间累积丰富经验，更曾5度当选参议员，是菲律宾史上任期最长的参议员，对政府运作有深入了解。\n\n莎拉于12月17日因蓄意违反宪法和背弃公众信任被定罪罢免，副总统一职随后出缺。\n\n根据菲律宾宪法，副总统职位出缺时，总统将从参议员或众议员当中提名新的副总统人选。\n\n中国暨南大学区域国别研究院教授、菲律宾研究中心主任代帆向中通社表示，菲总统提名的副总统候选人和此人属于哪个阵营，哪个政党没关系，在法律上没有限制。马科斯和莎拉在当初竞选总统、副总统的时候，关系本来是比较融洽的，后来才分裂，但这不影响后来总统提名副总统的接替人选。\n\n“如果马科斯不任命副总统，可能会引起法律方面的纠纷。但菲律宾的副总统就是个‘替补’而已，并没有实质的权力。”代帆指出。\n\n公开资料显示，索托现年78岁，是菲律宾政坛老将，也是马科斯的政治盟友。索托出身政治世家，他的祖父曾担任参议员。索托早年活跃于演艺圈，是音乐人、喜剧演员，也是一个综艺节目的主持人，在菲律宾家喻户晓。\n\n索托于1988年步入政坛，担任奎松市（Quezon City）副市长，并长期致力于推动禁毒措施，包括毒品预防和戒毒康复工作。\n\n1992年，索托以最高票当选参议员，此后在1992年至2004年、2010年至2022年两度任职参议院，并曾执掌危险毒品委员会。2018年至2022年，他出任参议院议长。\n\n2022年，索托作为总统候选人拉克森（Panfilo Lacson）的副手竞选副总统落败。2025年，他加入马科斯阵营的参选联盟，重返参议院，同年9月至2026年5月再度担任议长，6月起任参议院临时议长。\n\n据悉，马科斯的这一提名选择，可能会使他在任期的最后18个月里，与一位更具“合作精神”的副手共同执政。与此同时，他也可能在2028年总统大选前重塑政治联盟。由于宪法禁止寻求连任，马科斯已表示他将支持一位“继任者”。\n\n菲律宾《商业世界报》称，接替莎拉的新任副总统有可能成为执政团队的正式总统候选人。（完）\n\n承印人：香港中国通讯社有限公司 承印地址: 香港南区黄竹坑道21号环汇广场30楼",
       "summary_basis": "fulltext",
       "detail_zh": "",
-      "resolved_url": "https://business.inquirer.net/627573/tariff-body-pushes-for-20-safeguard-duty-on-rice",
-      "body_zh": "菲律宾，马尼拉——农工团体欢迎关税委员会（TC）建议对进口大米征收20%的保障关税，因为该机构认为激增的海外大米出口对国内大米产业构成了即刻的严重伤害威胁。\n\n在最终报告中，委员会提议对该关税实施为期三年。自由农联合会（FFF）和农民党派名单支持这一建议，指出自2020年以来，由于进口大米激增，国内大米农民每年损失了约50亿比索。\n\n阅读：DA停止高品级大米的进口\n\n“尽管关税委员会确定的保障关税仅为我们提议的40%的一半，但我们仍然欣慰的是，它确认了我们一直以来的主张——大米进口过多，正在伤害我们的农民。”FFF全国经理拉尔·蒙特梅亚尔说。\n\n农民党派主席阿杰尔·约瑟夫·卡巴特表达了希望农业部长会认识到过度进口造成的伤害，并对委员会的发现采取有利行动。\n\n“虽然我们确实需要为厄尔尼诺现象的影响做好准备，但我们必须保护我们的农民免受过度进口的伤害，这些进口再次压低了稻谷价格。立即实施20%的保障关税将有助于这一目标。”蒙特梅亚尔说，指的是未碾米的大米。\n\n关税委员会在建立进口量增加与国内行业面临潜在损害之间直接因果关系后，提出了征收20%保障关税的建议。\n\n报告指出：“自2024年起，大量低价进口大米涌入市场，限制了行业将价格提高到足以覆盖成本并维持盈利能力的水平。”\n\n报告还补充说，进口量激增侵蚀了国内农民的市场份额，降低了产量和销售，削弱了生产力并减少了盈利能力。”\n\n报告中引用的政府数据显示，大米进口量从2020年的162万公吨激增至2024年的417万公吨，增长了157%。”\n\n“阅读：过度估计的大米需求如何扭曲菲律宾政策”，\n\n2026年上半年，进口量较去年同期增长6%，达到207万公吨；截至9月，同比增长11%。”",
+      "resolved_url": "https://www.hkcna.hk/cn/content/s6b292f23e4b08868105db119.html",
+      "body_zh": "香港中通社12月21日电（记者 李彦洲）菲律宾总统马科斯12月21日提名参议员维森特·索托（Vicente “Tito” Sotto III）担任副总统。在前副总统莎拉遭弹劾后，马科斯提名的这位新副总统又是何来历？此举又有何用意？\n\n马科斯在当天发布的一段视频中宣布提名索托。他说，索托长年投入公共服务，在地方政府、参议院及担任参议长期间累积丰富经验，更曾5度当选参议员，是菲律宾史上任期最长的参议员，对政府运作有深入了解。\n\n莎拉于12月17日因蓄意违反宪法和背弃公众信任被定罪罢免，副总统一职随后出缺。\n\n根据菲律宾宪法，副总统职位出缺时，总统将从参议员或众议员当中提名新的副总统人选。\n\n中国暨南大学区域国别研究院教授、菲律宾研究中心主任代帆向中通社表示，菲总统提名的副总统候选人和此人属于哪个阵营，哪个政党没关系，在法律上没有限制。马科斯和莎拉在当初竞选总统、副总统的时候，关系本来是比较融洽的，后来才分裂，但这不影响后来总统提名副总统的接替人选。\n\n“如果马科斯不任命副总统，可能会引起法律方面的纠纷。但菲律宾的副总统就是个‘替补’而已，并没有实质的权力。”代帆指出。\n\n公开资料显示，索托现年78岁，是菲律宾政坛老将，也是马科斯的政治盟友。索托出身政治世家，他的祖父曾担任参议员。索托早年活跃于演艺圈，是音乐人、喜剧演员，也是一个综艺节目的主持人，在菲律宾家喻户晓。\n\n索托于1988年步入政坛，担任奎松市（Quezon City）副市长，并长期致力于推动禁毒措施，包括毒品预防和戒毒康复工作。\n\n1992年，索托以最高票当选参议员，此后在1992年至2004年、2010年至2022年两度任职参议院，并曾执掌危险毒品委员会。2018年至2022年，他出任参议院议长。\n\n2022年，索托作为总统候选人拉克森（Panfilo Lacson）的副手竞选副总统落败。2025年，他加入马科斯阵营的参选联盟，重返参议院，同年9月至2026年5月再度担任议长，6月起任参议院临时议长。\n\n据悉，马科斯的这一提名选择，可能会使他在任期的最后18个月里，与一位更具“合作精神”的副手共同执政。与此同时，他也可能在2028年总统大选前重塑政治联盟。由于宪法禁止寻求连任，马科斯已表示他将支持一位“继任者”。\n\n菲律宾《商业世界报》称，接替莎拉的新任副总统有可能成为执政团队的正式总统候选人。（完）\n\n承印人：香港中国通讯社有限公司 承印地址: 香港南区黄竹坑道21号环汇广场30楼",
       "tags": [
-        "关税委员会"
+        "马科斯",
+        "副总统"
       ],
       "entities": [
-        "关税委员会"
+        "马科斯",
+        "副总统"
       ],
       "detail_points": [
-        "关税委员会建议对进口大米征收20%的保障关税，以保护国内稻农。",
-        "自2020年以来，国内稻农因进口大米损失约500亿比索。",
-        "关税委员会认为进口量增加导致国内稻农市场份额减少，生产销售下降。",
-        "相关年大米进口量激增至相关万吨，比相关年的相关万吨增长相关。"
+        "菲律宾总统马科斯提名参议员维森特·索托为新副总统，索托曾担任参议长和参议员，拥有丰富政坛经验。",
+        "马科斯提名新副总统旨在填补莎拉因弹劾出缺的职位，确保政府运作连续性。",
+        "索托是马科斯的政治盟友，曾多次当选参议员，对政府运作有深入了解。",
+        "新副总统人选不会影响马科斯在2028年总统大选前重塑政治联盟的计划。"
       ],
-      "direct_url": "https://business.inquirer.net/627573/tariff-body-pushes-for-20-safeguard-duty-on-rice",
+      "direct_url": "https://www.hkcna.hk/cn/content/s6b292f23e4b08868105db119.html",
       "related_sources": [
         {
-          "source_name": "Inquirer Business",
-          "url": "https://business.inquirer.net/627573/tariff-body-pushes-for-20-safeguard-duty-on-rice"
+          "source_name": "东盟头条",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1pRXNuWTR4QTNoMkxIeW5Fczd1aEtmYlIwWDQ5b1ZMQUJVV1pRbHNqLVBOck5fc0dweHFPMGlpVUlwdkRFR1cxMHRpTQ?oc=5"
         }
       ],
       "source_count": 1,
       "merged_ids": [
-        "7ce65f158b56a273"
+        "8a8ee3b888c6c6f0"
       ],
-      "local_image": "images/7ce65f158b56a273.jpg"
+      "local_image": "images/8a8ee3b888c6c6f0.jpg"
     },
     {
-      "id": "02272ac960e3c86d",
-      "url": "https://business.inquirer.net/627571/pse-seeks-capital-for-women-climate-projects",
-      "source_id": "inquirer_biz",
-      "source_name": "Inquirer Business",
+      "id": "652971a15779f153",
+      "url": "https://bworldonline.com/corporate/2026/12/22/802761/san-miguel-led-consortium-offers-p15-b-upfront-payment-for-semirara-coal-blocks/",
+      "source_id": "bworld_en",
+      "source_name": "BusinessWorld PH",
       "lang": "en",
-      "raw_title": "PSE seeks capital for women, climate projects",
-      "raw_summary": "MANILA, Philippines — The Philippine Stock Exchange (PSE) has partnered with Impact Investment Exchange (IIX) to promote “orange” bonds and loans, which are financial instruments designed to channel more capital toward women-focused enterprises and climate-resilient projects. The two organizations signed a memorandum of understanding to advance sustainable finance and inclusive, gender-lens and climate-focused investing in the Philippines.",
-      "image_url": "https://business.inquirer.net/files/2025/09/Philippine-Stock-Exchange-logo-26September2025.png",
-      "published_at": "2026-12-22T02:00:00+00:00",
-      "fetched_at": "2026-12-21T19:46:19.210707+00:00",
+      "raw_title": "San Miguel-led consortium offers P15-B upfront payment for Semirara coal blocks",
+      "raw_summary": "By Sheldeen Joy Talavera, Reporter A CONSORTIUM led by San Miguel Global Power Holdings Corp. (SMGP) has offered…",
+      "image_url": "https://bworldonline.com/wp-content/uploads/2026/02/Dump-Trucks-300x200.jpg",
+      "published_at": "2026-12-21T22:40:31+00:00",
+      "fetched_at": "2026-12-22T03:33:33.985132+00:00",
       "category_hint": "economy",
       "processed": 1,
       "processed_mode": "llm",
       "is_relevant": 1,
       "category": "economy",
-      "title": "菲律宾证券交易所推广女性和气候项目债券",
-      "summary": "菲律宾证券交易所与Impact Investment Exchange合作，推广女性和气候项目债券，以促进可持续金融和包容性投资。",
+      "title": "SM集团牵头的财团提出150亿比索的煤炭开发权",
+      "summary": "SM集团牵头的财团提出150亿比索的预付款，以开发和运营塞米拉拉岛上的13个煤炭区块。",
       "importance": 4,
-      "tags_json": "[\"PSE\", \"Impact Investment Exchange\"]",
-      "shock_level": "medium",
-      "sentiment": "positive",
-      "sentiment_score": 0.6,
-      "policy_flag": true,
-      "entities_json": "[\"PSE\", \"Impact Investment Exchange\", \"orange bonds\"]",
-      "first_shown_date": null,
-      "body_text": "MANILA, Philippines — The Philippine Stock Exchange (PSE) has partnered with Impact Investment Exchange (IIX) to promote “orange” bonds and loans, which are financial instruments designed to channel more capital toward women-focused enterprises and climate-resilient projects.\n\nThe two organizations signed a memorandum of understanding to advance sustainable finance and inclusive, gender-lens and climate-focused investing in the Philippines.\n\nREAD: PSE eyes market-making rules overhaul\n\nUnder the agreement, IIX and the PSE will build market awareness, engage potential investors and issuers and explore integrating orange bond principles into the domestic capital market.\n\nPSE president and CEO Ramon Monzon said the exchange’s acquisition of the PDEx creates a platform to introduce these principles into the domestic fixed-income market.\n\n“With the fixed income market now integrated into PSE following its acquisition of Philippine Dealing & Exchange Corp. (PDEx), we see an opportunity to promote greater awareness of gender-responsive and climate-smart financing,” Monzon said.\n\nThe PSE plans to examine integrating orange bond principles into fixed income first, with the potential to expand them to the equities market.\n\nMonzon added that the initiative could encourage listed firms to view gender equality and sustainability as commercial drivers.\n\n“By demonstrating how these principles can be incorporated into business strategies, we can help generate long-term value for companies and investors,” he said.\n\nAs part of the collaboration, the PSE also signed the Orange Pledge, joining a global coalition promoting inclusion through capital markets and financial systems.\n\nThe partnership will support knowledge-sharing activities, industry dialogues and capacity-building programs aimed at financial institutions, corporations, regulators, intermediaries and other market participants.\n\nIIX chief investment officer Robert Kraybill said the Philippines’ active entrepreneurial ecosystem and expanding sustainable finance market.\n\nREAD: PSE eyes relaxed IPO float rules to attract big listings\n\n“The future of sustainable finance lies in recognizing that social inclusion, climate action, and economic growth are interconnected,” Kraybill said.\n\nOperating in more than 60 countries, IIX’s Orange Movement aims to mobilize $15 billion by 2030 to benefit 150 million women, girls and underserved communities.\n\nSince 2009, IIX has helped mobilize nearly $2 billion in private-sector capital across 60 countries, reaching more than 185 million people and helping avoid over 1.9 million metric tons of carbon emissions. INQ",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "https://business.inquirer.net/627571/pse-seeks-capital-for-women-climate-projects",
-      "body_zh": "马尼拉，菲律宾 — 菲律宾证券交易所（PSE）与影响投资交易所（IIX）合作，推广“橙色”债券和贷款，这些是旨在将更多资本引导至女性导向企业和气候适应型项目的金融工具。\n\n两家组织签署了谅解备忘录，以推动菲律宾可持续金融和包容性、性别视角及气候导向的投资。\n\n根据协议，IIX 和 PSE 将提高市场意识，吸引潜在投资者和发行人，并探索将橙色债券原则整合到国内资本市场。\n\nPSE 总裁兼首席执行官拉蒙·蒙松表示，交易所收购 PDEx 后，为引入这些原则提供了平台，使其能够进入国内固定收益市场。\n\n“随着固定收益市场在收购菲律宾交易与结算公司（PDEx）后整合到 PSE，我们看到了促进性别响应和气候智能融资意识提升的机会，”蒙松说道。\n\n菲律宾证券交易所计划首先将橙色债券原则整合到固定收益市场中，并有可能扩展到股票市场。”\n\n莫松表示，这一倡议可以鼓励上市公司将性别平等和可持续性视为商业驱动因素。”\n\n“通过展示这些原则如何融入商业策略，我们可以帮助为公司和投资者创造长期价值，”他说。”\n\n作为合作的一部分，菲律宾证券交易所还签署了橙色誓言，加入了通过资本市场和金融系统促进包容性的全球联盟。”\n\n该合作伙伴关系将支持知识分享活动、行业对话和旨在为金融机构、公司、监管机构、中介和其他市场参与者提供能力提升项目的计划。”\n\nIIX首席投资官罗伯特·克雷比尔表示，菲律宾活跃的创业生态系统和不断扩大的可持续金融市场。”",
-      "tags": [
-        "PSE",
-        "Impact Investment Exchange"
-      ],
-      "entities": [
-        "PSE",
-        "Impact Investment Exchange",
-        "orange bonds"
-      ],
-      "detail_points": [
-        "PSE与IIX合作推广女性和气候项目债券，旨在促进可持续金融和包容性投资。",
-        "PSE计划将橙色债券原则引入固定收益市场，并可能扩展至股票市场。",
-        "PSE希望通过展示这些原则如何融入商业策略来帮助公司和投资者创造长期价值。",
-        "合作将支持知识共享活动、行业对话和能力建设计划，旨在促进金融机构、公司、监管机构、中介和其他市场参与者。"
-      ],
-      "direct_url": "https://business.inquirer.net/627571/pse-seeks-capital-for-women-climate-projects",
-      "related_sources": [
-        {
-          "source_name": "Inquirer Business",
-          "url": "https://business.inquirer.net/627571/pse-seeks-capital-for-women-climate-projects"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "02272ac960e3c86d"
-      ],
-      "local_image": "images/02272ac960e3c86d.webp"
-    },
-    {
-      "id": "71938f83b6632303",
-      "url": "https://business.inquirer.net/627553/very-strong-rating-backs-alternergys-p4-b-green-bonds",
-      "source_id": "inquirer_biz",
-      "source_name": "Inquirer Business",
-      "lang": "en",
-      "raw_title": "‘Very strong’ rating backs Alternergy’s P4-B green bonds",
-      "raw_summary": "MANILA, Philippines — Alternergy Holdings Corp. is targeting P4 billion through its planned green bonds. This move secures a “very strong” investment score given the group’s aggressive renewable energy rollout. The Philippine Rating Services Corp. (PhilRatings) assigned the listed renewable producer an issue credit rating of PRS Aa minus with a stable outlook. READ: Alternergy eyes",
-      "image_url": "https://business.inquirer.net/files/2023/10/Alternergy-Holdings-Inc.-03oct2023.jpg",
-      "published_at": "2026-12-21T21:02:13+00:00",
-      "fetched_at": "2026-12-21T19:46:19.210707+00:00",
-      "category_hint": "economy",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "Alternergy绿色债券获‘非常强’评级",
-      "summary": "菲律宾评级服务公司给予Alternergy绿色债券PRS Aa minus评级，支持其40亿比索的绿色债券发行计划。",
-      "importance": 4,
-      "tags_json": "[\"Alternergy\", \"PhilRatings\"]",
+      "tags_json": "[\"SM集团\", \"塞米拉拉岛\"]",
       "shock_level": "medium",
       "sentiment": "positive",
       "sentiment_score": 0.7,
       "policy_flag": true,
-      "entities_json": "[\"Alternergy\", \"PhilRatings\", \"green bonds\"]",
+      "entities_json": "[\"SM集团\", \"塞米拉拉岛\"]",
       "first_shown_date": null,
-      "body_text": "MANILA, Philippines — Alternergy Holdings Corp. is targeting P4 billion through its planned green bonds. This move secures a “very strong” investment score given the group’s aggressive renewable energy rollout.\n\nThe Philippine Rating Services Corp. (PhilRatings) assigned the listed renewable producer an issue credit rating of PRS Aa minus with a stable outlook.\n\nREAD: Alternergy eyes P2B from maiden notes issuance\n\nThe ‘PRS Aa’ rating reflects very low credit risk, as well as the company’s strong capacity to meet financial commitments.\n\nA stable outlook, meanwhile, means the firm will likely keep its credit rating over the next twelve months.\n\nIn a statement, PhilRatings said the credit score reflects major factors, such as its expanding renewable energy portfolio and steady gains in its financial standing.\n\nThe new capital Alternergy raises through this fundraising activity would finance its clean power projects, including the 80-megawatt (MW) Cebu Alegria wind power project, the 140 MW Liberty Floating solar power project, and the 100 MW Kalandagan solar power project with a 64-megawatt-hour battery energy storage system (BESS).\n\nREAD: Alternergy profit jumps 27% in fiscal 2025\n\nThe BESS technology lets renewable energy firms store excess electricity and release it when demand surges.\n\nThe group ended September with an installed capacity of 119 MW.\n\nBeyond wind and solar projects, Alternergy is also developing run-of-river hydro assets. Alternergy hopes to grow its portfolio to one gigawatt by 2030. /pai",
+      "body_text": "By Sheldeen Joy Talavera , Reporter\n\nA CONSORTIUM led by San Miguel Global Power Holdings Corp. (SMGP) has offered an upfront payment of P15 billion for the rights to develop and operate 13 coal blocks on Semirara Island in Antique, the Department of Energy (DoE) said.\n\nAt the opening of financial bids on Monday, the DoE said the consortium also offered a signature bonus of P500 million for three coal blocks in Amulung and Iguig, Cagayan.\n\nThe signature bonuses are one-time, upfront, and non-cost-recoverable payments that will be remitted directly to the National Treasury upon the execution of the coal operating contracts, the DoE said.\n\n“These payments serve as direct consideration for the exclusive right to develop and produce coal within the awarded State-owned resource, ensuring immediate and tangible fiscal returns for the Government,” the DoE said.\n\nApart from the signature bonuses, the consortium proposed a 60% government share of net proceeds from both areas and committed to allocating all its coal production to the domestic market.\n\nThe consortium, composed of Limay Power, Inc., Malita Power, Inc., SMC PowerGen, Inc., and Delta Earthmoving, Inc., was the sole qualified bidder for the two predetermined areas following the evaluation of qualification documents last week.\n\nAsked about the consortium’s strategy for securing the contracts, SMGP Chairman and Chief Executive Officer Ramon S. Ang told BusinessWorld: “Just give the best offer.”\n\nSMGP is one of the largest power companies in the Philippines, with a portfolio spanning natural gas, coal, hydroelectric power, and battery energy storage systems. It had a combined capacity of 5,710 megawatts as of July 25, 2026.\n\nThe DoE said the consortium’s financial proposals will undergo further assessment under the applicable provisions of the instructions to bidders and the joint administrative order with the Department of Environment and Natural Resources.\n\nEnergy Secretary Sharon S. Garin told BusinessWorld that the financial proposals submitted are “advantageous to the country.”\n\n“The DoE will ensure that the country’s coal resources are developed in a way that protects the national interest and helps meet the country’s domestic energy needs,” the agency said.\n\nSemirara Island is home to the country’s largest coal mine, which is currently operated by Consunji-led Semirara Mining and Power Corp.\n\nThe incumbent operator withdrew from the bidding, while its sister company, DMCI Mining Corp., proceeded with its bid despite a government rule requiring existing operators to surrender their mining assets if any of their affiliates participate in the bidding.\n\nHowever, DMCI Mining was disqualified from the bidding. The company sought to overturn the decision, but the DoE rejected its motion for reconsideration.",
       "summary_basis": "fulltext",
       "detail_zh": "",
-      "resolved_url": "https://business.inquirer.net/627553/very-strong-rating-backs-alternergys-p4-b-green-bonds",
-      "body_zh": "马尼拉，菲律宾 — Alternergy Holdings Corp. 计划通过其绿色债券筹集40亿菲律宾比索的资金。此举获得了‘非常强’的投资评分，因为该集团正在积极部署可再生能源项目。\n\n菲律宾评级服务公司（PhilRatings）为这家上市的可再生能源生产商分配了PRS Aa-的发行信贷评级，并保持稳定展望。\n\n阅读更多：Alternergy 目标通过首次发行债券筹集20亿菲律宾比索\n\nPRS Aa 的评级反映了极低的信用风险，以及该公司强大的财务承诺履行能力。\n\n稳定展望意味着在未来一年内，该公司很可能会保持其信用评级不变。\n\n在一份声明中，PhilRatings 表示，该信用评分反映了多个重要因素，包括其不断扩大的可再生能源组合以及其财务状况的稳步提升。\n\n通过此次筹资活动，新的资本Alternergy将用于资助其清洁能源项目，包括80兆瓦（MW）的宿务阿莱格里亚风力发电项目、140兆瓦的利伯蒂浮动太阳能发电项目以及配备64兆瓦时电池储能系统的100兆瓦卡兰达甘太阳能发电项目。\n\n阅读更多：Alternergy在2025财年利润增长27%”，“BESS技术使可再生能源公司能够储存多余的电力，在需求激增时释放。\n\n截至9月底，该集团的装机容量为119兆瓦。\n\n除了风能和太阳能项目，Alternergy还在开发径流式水力发电资产。Alternergy希望到2030年将其资产组合扩大到1吉瓦。",
+      "resolved_url": "",
+      "body_zh": "SM集团牵头的财团提出150亿比索的煤炭开发权\n\n能源部（DOE）表示，一个由SM全球电力控股公司（SMGP）牵头的财团为开发和运营 Antique 塞米拉拉岛上13个煤炭区块提出了15亿比索的预付款。\n\n在周一的财务投标开幕式上，能源部表示，该财团还为Cagayan的Amulung和Iguig的三个煤炭区块提出了5000万比索的签约奖金。\n\n能源部表示，签约奖金是一次性的、预付的、不可追回的付款，将在签订煤炭运营合同后直接汇入国家金库。\n\n“这些付款作为政府独家开发和生产煤炭的权利的直接考虑，确保了即时和具体的财政回报，”能源部表示。\n\n除了签约奖金外，该财团提议将两个区域的净收益的60%归政府所有，并承诺将其所有的煤炭生产供应国内市场。\n\n由Limay Power, Inc., Malita Power, Inc., SMC PowerGen, Inc., 和 Delta Earthmoving, Inc. 组成的财团是上周评审资格文件后，唯一合格的投标者，获得了两个预设区域的煤炭开发权。\n\n当被问及财团的策略时，SMGP董事长兼首席执行官拉蒙·S·安告诉《商业世界》：“只需提供最佳报价。”\n\nSMGP是菲律宾最大的电力公司之一，业务涵盖天然气、煤炭、水电和电池储能系统。截至2026年7月25日，其总发电能力为5,710兆瓦。\n\n能源部表示，财团的财务提案将根据招标文件中的相关规定和与环境和自然资源部联合行政命令进行进一步评估。\n\n能源部长莎伦·S·加林告诉《商业世界》：“财团提交的财务提案对国家有利。”\n\n该机构表示：“能源部将确保国家的煤炭资源开发符合国家利益，并有助于满足国家的国内能源需求。”",
       "tags": [
-        "Alternergy",
-        "PhilRatings"
+        "SM集团",
+        "塞米拉拉岛"
       ],
       "entities": [
-        "Alternergy",
-        "PhilRatings",
-        "green bonds"
+        "SM集团",
+        "塞米拉拉岛"
       ],
       "detail_points": [
-        "Alternergy计划通过绿色债券筹集40亿比索，获得PhilRatings的“非常强”投资评级。",
-        "PhilRatings的信用评级反映了Alternergy较低的信用风险和强大的财务能力。",
-        "筹集的新资本将用于资助清洁电力项目，包括风能、太阳能和电池储能系统。",
-        "Alternergy计划到2030年将其可再生能源组合扩大至1吉瓦。"
+        "SM集团牵头的财团提出150亿比索的煤炭开发权，包括13个煤块和三个煤块的签名奖金。",
+        "签名奖金将直接支付给国库，确保政府获得直接财政回报。",
+        "财团承诺60%的净收益归政府，并承诺将所有煤炭生产用于国内市场。",
+        "财团的财务提案将接受进一步评估，以确保符合相关法规。"
       ],
-      "direct_url": "https://business.inquirer.net/627553/very-strong-rating-backs-alternergys-p4-b-green-bonds",
+      "direct_url": "https://bworldonline.com/corporate/2026/12/22/802761/san-miguel-led-consortium-offers-p15-b-upfront-payment-for-semirara-coal-blocks/",
       "related_sources": [
         {
-          "source_name": "Inquirer Business",
-          "url": "https://business.inquirer.net/627553/very-strong-rating-backs-alternergys-p4-b-green-bonds"
+          "source_name": "BusinessWorld PH",
+          "url": "https://bworldonline.com/corporate/2026/12/22/802761/san-miguel-led-consortium-offers-p15-b-upfront-payment-for-semirara-coal-blocks/"
         }
       ],
       "source_count": 1,
       "merged_ids": [
-        "71938f83b6632303"
+        "652971a15779f153"
       ],
-      "local_image": "images/71938f83b6632303.jpg"
+      "local_image": "images/652971a15779f153.jpg"
     },
     {
-      "id": "1dbebd9f7493736e",
-      "url": "https://business.inquirer.net/627539/bir-extends-e-invoicing-deadline-to-apr-20-2027",
-      "source_id": "inquirer_biz",
-      "source_name": "Inquirer Business",
+      "id": "89c21a636a33bdc1",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpWmhkWWM3U2FOTDc0aTh0dUs1QUpKcks4RGljYzRseEROTFdCZjBXOXpqWDUwb19QT3JlRUtEVDk5TmdXWE1udEd1ZGhFc2NFd0hpUGlha3FFN2ltb1FIWDNvUkk1clE4N0xqRWVLbTBrZnd1dHc?oc=5",
+      "source_id": "gnews_en_credit",
+      "source_name": "BigGo Finance",
       "lang": "en",
-      "raw_title": "BIR extends e-invoicing deadline to Apr. 20, 2027",
-      "raw_summary": "MANILA, Philippines — The Bureau of Internal Revenue (BIR) has extended the deadline for compliance with the mandatory electronic invoicing requirements from Dec. 31 to Apr. 30, 2027, in response to requests from taxpayers and the business community. Under Revenue Memorandum Circular (RMC) No. 123-2026, covered taxpayers will begin the mandatory issuance of electronic invoices on",
-      "image_url": "https://business.inquirer.net/files/2025/07/BIR-Bureau-of-Internal-Revenue-logo-2.png",
-      "published_at": "2026-12-21T17:20:54+00:00",
-      "fetched_at": "2026-12-21T11:48:44.171719+00:00",
+      "raw_title": "Philippines DOE Denies DMCI Mining Appeal, Clearing Path for San Miguel Consortium in Semirara Coal Auction",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-21T19:55:00+00:00",
+      "fetched_at": "2026-12-22T03:33:33.985132+00:00",
       "category_hint": "economy",
       "processed": 1,
       "processed_mode": "llm",
       "is_relevant": 1,
       "category": "economy",
-      "title": "菲律宾税务局延长电子发票截止日期至2027年4月30日",
-      "summary": "菲律宾税务局延长电子发票要求的截止日期至2027年4月30日，以回应纳税人的请求。",
+      "title": "菲律宾能源部驳回DMCI矿业上诉，为SM集团在Semirara煤炭拍卖中铺平道路",
+      "summary": "菲律宾能源部驳回DMCI矿业公司对Semirara煤炭拍卖的上诉，为SM集团铺平了道路。",
       "importance": 4,
-      "tags_json": "[\"BIR\", \"e-invoicing\"]",
+      "tags_json": "[\"DMCI Mining\", \"Semirara Coal Auction\"]",
       "shock_level": "medium",
       "sentiment": "neutral",
       "sentiment_score": 0.3,
       "policy_flag": true,
-      "entities_json": "[\"BIR\", \"e-invoicing\"]",
+      "entities_json": "[\"DMCI Mining\", \"Semirara Coal Auction\", \"San Miguel Consortium\"]",
       "first_shown_date": null,
-      "body_text": "MANILA, Philippines — The Bureau of Internal Revenue (BIR) has extended the deadline for compliance with the mandatory electronic invoicing requirements from Dec. 31 to Apr. 30, 2027, in response to requests from taxpayers and the business community.\n\nUnder Revenue Memorandum Circular (RMC) No. 123-2026, covered taxpayers will begin the mandatory issuance of electronic invoices on May 1, 2027.\n\nThe extension follows public consultations and written requests from taxpayers, taking into consideration the additional time needed by businesses to reconfigure their invoicing systems and secure the necessary Permit to Issue (PTI) electronic invoices.\n\nREAD: BIR suspends tax audits Dec. 16 to Jan. 15, 2027\n\n“In line with the directives of President Ferdinand R. Marcos Jr. and Finance Secretary Frederick D. Go to advance digitalization and promote ease of doing business, we are committed to ensuring that the transition to electronic invoicing is orderly and manageable for taxpayers,” Commissioner Jon Ligon said.\n\n“We recognize that businesses need adequate time to prepare, particularly in upgrading or reconfiguring their existing systems. Our goal is to modernize tax administration while ensuring that our reforms remain practical, responsive, and supportive of the business community.”\n\nMeanwhile, the BIR has concluded the application period for accreditation as Electronic Invoicing Service Providers (ESPs), which ended on Dec. 1. The evaluation and accreditation process is currently underway. As of this date, no ESP has been granted accreditation.\n\nThe bureau aims to announce the consolidated list of successful applicants in February 2027, subject to the completion of the evaluation and approval process.\n\nIt reminds taxpayers that engaging an accredited ESP is not mandatory, as they may also use their own in-house or commercially acquired electronic invoicing systems, subject to applicable BIR requirements.\n\nDuring the extended compliance period, covered taxpayers shall continue to issue duly registered or BIR-authorized invoices. Pilot taxpayers already required to issue electronic invoices under Revenue Regulations No. 8-2022 should continue to comply with their existing obligations.\n\nThe corresponding deadline for compliance with applicable Creditable Withholding Tax (CWT) invoicing requirements has likewise been extended to April 30, 2027.\n\nREAD: BIR extends AFS submission deadline to May 25\n\nThe BIR encourages covered taxpayers to maximize the extended period to prepare their systems for compliance. The extension reflects the bureau’s continuing commitment to digital transformation, responsive regulation, and ease of doing business, while ensuring an orderly transition to electronic invoicing.\n\nRead the full text of the memorandum circular here: RMC No. 123-2026 . /atm",
-      "summary_basis": "fulltext",
+      "body_text": "",
+      "summary_basis": "snippet",
       "detail_zh": "",
-      "resolved_url": "https://business.inquirer.net/627539/bir-extends-e-invoicing-deadline-to-apr-20-2027",
-      "body_zh": "马尼拉，菲律宾 — 菲律宾税务局（BIR）已将电子发票强制要求的截止日期从2026年12月31日延长至2027年4月30日，以回应纳税人的请求和商界的要求。\n\n根据税收备忘录第123-2026号（RMC），受监管纳税人将于2027年5月1日开始强制开具电子发票。\n\n这一延期是根据公众咨询和纳税人的书面请求作出的，考虑到企业需要更多时间重新配置发票系统并获得必要的电子发票发行许可（PTI）。\n\n菲律宾税务局（BIR）暂停了2027年12月16日至2027年1月15日的税务审计。\n\n“根据总统费迪南德·R·马科斯（Ferdinand R. Marcos Jr.）和财政部长弗雷德里克·D·戈（Frederick D. Go）的指示，为了推进数字化进程并促进经商便利，我们致力于确保电子发票过渡过程有条不紊且可管理，”税务局专员乔恩·利戈（Jon Ligon）表示。\n\n“我们认识到企业需要充足的时间来准备，特别是升级或重新配置现有系统。我们的目标是在现代化税务管理的同时，确保我们的改革保持实际、响应迅速并支持商界。”\n\n与此同时，税务局已经结束了电子发票服务提供商（ESPs）的申请认证期，截止日期为12月1日。目前，认证和评估过程正在进行中。截至此时，尚未有ESPs获得认证。\n\n该局计划于2027年2月公布成功申请者的综合名单，前提是完成评估和审批流程。\n\n税务局提醒纳税人，虽然使用认证的ESPs不是强制性的，但他们也可以使用自己的内部或商业采购的电子发票系统，前提是符合税务局的相关要求。\n\n在延长的合规期内，涵盖的纳税人应继续发出正式注册或税务局授权的发票。根据税收条例第8-2022号，已经要求发出电子发票的试点纳税人应继续遵守其现有的义务。\n\n与此相应，符合抵扣预扣税（CWT）发票要求的合规截止日期也已延长至2027年4月30日。",
+      "resolved_url": "",
+      "body_zh": "",
       "tags": [
-        "BIR",
-        "e-invoicing"
+        "DMCI Mining",
+        "Semirara Coal Auction"
       ],
       "entities": [
-        "BIR",
-        "e-invoicing"
+        "DMCI Mining",
+        "Semirara Coal Auction",
+        "San Miguel Consortium"
       ],
-      "detail_points": [
-        "菲律宾税务局将电子发票截止日期延长至2027年4月30日，以响应纳税人的请求。",
-        "纳税人将从2027年5月1日起开始强制发行电子发票。",
-        "税务局承诺确保电子发票过渡有序进行，同时支持业务社区。",
-        "税务局已结束电子发票服务提供商的申请期，计划在2027年2月公布成功申请者的名单。"
-      ],
-      "direct_url": "https://business.inquirer.net/627539/bir-extends-e-invoicing-deadline-to-apr-20-2027",
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpWmhkWWM3U2FOTDc0aTh0dUs1QUpKcks4RGljYzRseEROTFdCZjBXOXpqWDUwb19QT3JlRUtEVDk5TmdXWE1udEd1ZGhFc2NFd0hpUGlha3FFN2ltb1FIWDNvUkk1clE4N0xqRWVLbTBrZnd1dHc?oc=5",
       "related_sources": [
         {
-          "source_name": "Inquirer Business",
-          "url": "https://business.inquirer.net/627539/bir-extends-e-invoicing-deadline-to-apr-20-2027"
+          "source_name": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpWmhkWWM3U2FOTDc0aTh0dUs1QUpKcks4RGljYzRseEROTFdCZjBXOXpqWDUwb19QT3JlRUtEVDk5TmdXWE1udEd1ZGhFc2NFd0hpUGlha3FFN2ltb1FIWDNvUkk1clE4N0xqRWVLbTBrZnd1dHc?oc=5"
         }
       ],
       "source_count": 1,
       "merged_ids": [
-        "1dbebd9f7493736e"
+        "89c21a636a33bdc1"
       ],
-      "local_image": "images/1dbebd9f7493736e.webp"
+      "local_image": ""
+    },
+    {
+      "id": "ec02411e6d557d7e",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQTRISklsanBKN3pWRl9MRlVieUkzSHZBVEpZanQ5bm1oakdpQXBNUlJUSFR3VUJiM2V4QzRkbUNZM3dZd2YycHZYRWZndE1MeU1RT3RDZGhyMG05NWNhWDZseGhRQTZDLVh4UEJ6c3N1Wmlndm02NTJHWnNrQU0xTGdtbEoxV1VVSEVxTUFfN1VFcDBHNXUw?oc=5",
+      "source_id": "gnews_en_policy",
+      "source_name": "Traders Union",
+      "lang": "en",
+      "raw_title": "Philippine rural bank compliance with BSP program reaches 63%",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-21T16:10:59+00:00",
+      "fetched_at": "2026-12-22T03:33:33.985132+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "菲律宾农村银行参与菲律宾央行计划的比例达到63%",
+      "summary": "菲律宾农村银行参与菲律宾央行计划的比例达到63%，表明该计划在农村地区的普及程度。",
+      "importance": 4,
+      "tags_json": "[\"菲律宾央行\", \"菲律宾农村银行\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"菲律宾央行\", \"菲律宾农村银行\", \"BSP计划\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "菲律宾央行",
+        "菲律宾农村银行"
+      ],
+      "entities": [
+        "菲律宾央行",
+        "菲律宾农村银行",
+        "BSP计划"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQTRISklsanBKN3pWRl9MRlVieUkzSHZBVEpZanQ5bm1oakdpQXBNUlJUSFR3VUJiM2V4QzRkbUNZM3dZd2YycHZYRWZndE1MeU1RT3RDZGhyMG05NWNhWDZseGhRQTZDLVh4UEJ6c3N1Wmlndm02NTJHWnNrQU0xTGdtbEoxV1VVSEVxTUFfN1VFcDBHNXUw?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Traders Union",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQTRISklsanBKN3pWRl9MRlVieUkzSHZBVEpZanQ5bm1oakdpQXBNUlJUSFR3VUJiM2V4QzRkbUNZM3dZd2YycHZYRWZndE1MeU1RT3RDZGhyMG05NWNhWDZseGhRQTZDLVh4UEJ6c3N1Wmlndm02NTJHWnNrQU0xTGdtbEoxV1VVSEVxTUFfN1VFcDBHNXUw?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "ec02411e6d557d7e"
+      ],
+      "local_image": ""
     },
     {
       "id": "7d670f3947bb5255",
@@ -749,10 +502,10 @@
       "sentiment_score": 0.3,
       "policy_flag": false,
       "entities_json": "[\"URC\", \"Nissin Foods\", \"NURC\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-22",
       "body_text": "MANILA, Philippines — Gokongwei-led food and beverage company Universal Robina Corp. (URC) is expected to raise P4 billion by selling its 21 percent stake in its instant noodles manufacturing joint venture with Nissin Foods Asia Co. Ltd.\n\nLast March, URC announced that it is yielding majority ownership in Nissin Universal Robina Corp. (NURC).\n\nThe acquisition will raise Nissin Foods Asia’s stake in NURC to 70 percent, while URC will pare down its ownership to 30 percent.\n\nIn a stock exchange filing yesterday, URC said the estimated purchase price of the transaction is P4.01 billion or P101.13 per share for the 39.69 million shares to be sold.\n\nURC said it would file a disclosure once the final purchase price has been determined.\n\nThe acquisition is targeted to take place on Jan. 7, 2027.\n\nURC received certification from the Philippine Competition Commission in August, clearing the transaction.\n\nURC earlier said its partnership with Nissin Foods Asia is being refined to accelerate NURC’s development further.\n\nNURC was established in 1994 as a joint venture in which URC holds a 51-percent majority stake and Nissin Foods Asia owns the remaining 49 percent.\n\nThe company manufactures and sells instant noodles in the Philippines and is a key player in the local market.\n\nPhilstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. With your meaningful insights, help shape the stories that can shape the country. Sign up now!",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"URC计划通过出售Nissin Foods合资企业股份筹集相关亿比索，预计交易价格为相关亿比索，计划于相关年相关月相关日完成。\", \"Nissin Foods Asia将持有NURC 70%的股份，URC将持有30%的股份。\", \"交易需获得菲律宾竞争委员会的认证，已于8月获得。\", \"URC与Nissin Foods Asia的合作关系正在调整，以加速NURC的发展。\"]",
       "resolved_url": "",
       "body_zh": "菲律宾马尼拉——由郭孔维领导的食品和饮料公司环球罗宾食品公司（URC）预计通过出售其与尼辛食品亚洲有限公司合资企业中21%的股份筹集40亿比索。\n\n去年3月，URC 宣布将放弃 Nissin Universal Robina Corp.（NURC）的多数股权。\n\n此次收购将使尼辛食品亚洲有限公司在 NURC 的持股比例提高到70%，而URC 的持股比例将减少到30%。\n\n在昨日的证券交易文件中，URC 表示，此次交易的估计购买价格为40.1亿比索，每股101.13比索，涉及3969万股的出售。\n\nURC 表示，将在最终购买价格确定后提交披露文件。\n\n此次收购预计将于2027年1月7日完成。\n\nURC 在 8 月收到了菲律宾竞争委员会的认证，批准了该交易。\n\nURC 之前表示，其与 Nissin Foods Asia 的合作关系正在调整，以加快 NURC 的发展。\n\nNURC 于 1994 年作为合资企业成立，URC 持有 51% 的多数股权，Nissin Foods Asia 持有剩余的 49% 股权。\n\n该公司在菲律宾生产和销售方便面，并在当地市场占据重要地位。\n\nPhilstar.com 是网络上最具活力、见解独到的读者社区之一。凭借您的深刻见解，帮助塑造可能影响国家的故事。立即注册！",
       "tags": [
@@ -808,10 +561,10 @@
       "sentiment_score": 0.3,
       "policy_flag": false,
       "entities_json": "[\"Bangko Sentral ng Pilipinas\", \"BSP\", \"cybersecurity\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-22",
       "body_text": "MANILA, Philippines — Cybersecurity issues were among the causes of recent digital banking disruptions, prompting the Bangko Sentral ng Pilipinas (BSP) to coordinate with government agencies and industry stakeholders to address emerging threats.\n\nIn a statement yesterday, the central bank said some service interruptions were deliberately implemented to safeguard customer accounts, while others stemmed from system capacity constraints and upgrades.\n\n“Different disruptions have been caused by issues related to capacity, upgrades or cybersecurity. Some are implemented to protect customer accounts. Some are similar to disruptions occurring in financial systems in other countries,” the BSP said.\n\nThe central bank, however, did not identify which BSP-supervised financial institutions (BSFIs) experienced cybersecurity-related disruptions or whether these were linked to a coordinated global cyberattack.\n\nThe statement came after widespread service interruptions hit major banks and electronic wallets on Dec. 15.\n\nThe BSP acknowledged that the disruptions could cause inconvenience and financial hardship for consumers, particularly during the holiday season.\n\nIt also warned that financial institutions could face penalties for failing to comply with regulatory requirements.\n\n“The BSP will hold BSFIs accountable for violations of regulatory requirements and impose appropriate sanctions where warranted,” it said.\n\nFor reported unauthorized transactions, the regulator said financial institutions are required to prioritize the investigation and resolution of complaints, prevent further losses and recover and return customers’ funds where warranted.\n\nThe BSP advised customers to immediately report unfamiliar transactions to their financial service providers and seek assistance from the central bank if their complaints remain unresolved.\n\nFor disruptions arising from capacity constraints and system upgrades, the BSP reminded financial institutions to provide advance notice whenever possible and resolve issues promptly.\n\nIt also directed banks and e-wallet operators to provide timely updates and make alternative transaction channels available to customers.\n\n“The BSP continues to work on making the financial system more resilient. We will keep the public informed of significant developments,” it said.\n\nPhilstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. With your meaningful insights, help shape the stories that can shape the country. Sign up now!",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"近期菲律宾数字银行出现中断，原因包括系统容量限制、升级和网络安全问题。\", \"部分中断是故意实施以保护客户账户，部分是由于系统升级。\", \"BSP协调政府机构和行业利益相关者应对网络安全威胁。\", \"BSP警告金融机构未遵守监管要求将面临处罚。\"]",
       "resolved_url": "",
       "body_zh": "菲律宾马尼拉——网络安全问题被认为是近期数字银行中断的原因之一，促使菲律宾央行（Bangko Sentral ng Pilipinas，BSP）与政府机构和行业利益相关者协调，以应对新兴威胁。\n\n央行在昨日的声明中表示，一些服务中断是故意实施的，以保护客户账户，而其他中断则源于系统容量限制和升级。\n\n\"不同类型的中断是由容量、升级或网络安全问题引起的。一些中断是为了保护客户账户，而其他中断类似于其他国家金融系统中发生的中断，\"央行表示。\n\n然而，央行并未指出哪些受菲律宾央行监管的金融机构（BSFIs）经历了网络安全相关的中断，也未说明这些中断是否与全球协调的网络攻击有关。\n\n这一声明是在12月15日，主要银行和电子钱包出现广泛服务中断之后发布的。\n\n央行承认，这些中断可能会给消费者带来不便和经济困难，尤其是在节假日期间。\n\n它还警告称，金融机构若未能遵守监管要求，可能会面临处罚。\n\n它表示：‘菲律宾央行将对违规行为负责，并在必要时施加适当的制裁。’\n\n对于报告中的未经授权交易，监管机构表示金融机构必须优先调查和解决投诉，防止进一步损失，并在必要时追回和归还客户的资金。\n\n菲律宾央行建议客户立即向金融服务提供商报告不熟悉的交易，并在投诉未解决的情况下寻求央行的帮助。\n\n对于因容量限制和系统升级导致的中断，菲律宾央行提醒金融机构尽可能提前通知，并尽快解决问题。\n\n它还指示银行和电子钱包运营商及时更新信息，并为客户提供替代交易渠道。",
       "tags": [
@@ -867,10 +620,10 @@
       "sentiment_score": 0.5,
       "policy_flag": true,
       "entities_json": "[\"政府\", \"国营企业\", \"补贴\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-22",
       "body_text": "MANILA, Philippines — The Marcos administration’s subsidies to government-owned and-controlled corporations (GOCCs) more than doubled in October, driven by higher budgetary support for the irrigation and food agencies.\n\nLatest data from the Bureau of the Treasury showed that subsidies to GOCCs climbed by 103.3 percent to P18.14 billion in October from P8.92 billion in the same month last year.\n\nThe government grants subsidies to GOCCs to cover operational expenses not supported by their own revenues.\n\nThe National Irrigation Administration accounted for the bulk of the disbursements, receiving P13.18 billion during the month, more than double the P6.27 billion released in October 2025.\n\nThe National Food Authority secured the second-largest subsidy at P1.34 billion.\n\nThe Bases Conversion and Development Authority (BCDA), meanwhile, received P905 million in October, compared with no recorded subsidy in the same period last year.\n\nThe October release marked the BCDA’s third subsidy allocation this year, following the P2.08 billion it received in March and P758 million in June.\n\nOther major recipients included the Philippine Fisheries Development Authority, which received P699 million, and the Philippine Crop Insurance Corp., with P477 million.\n\nThe Philippine Heart Center received P202 million, while the Philippine Rice Research Institute secured P182 million. The Philippine Children’s Medical Center got P169 million.\n\nBy classification, subsidies to major non-financial government corporations likewise more than doubled to P14.8 billion from P7.15 billion, while releases to other government corporations increased by 88.8 percent to P3.34 billion from P1.77 billion.\n\nFrom January to October, government subsidies surged by 144.5 percent to P216.06 billion from P88.37 billion in the same period in 2025, largely driven by the P118.56-billion support for Philippine Health Insurance Corp.\n\nPhilstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. With your meaningful insights, help shape the stories that can shape the country. Sign up now!",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"菲律宾政府对国营企业的补贴在10月翻倍至181.4亿比索，主要由灌溉和食品机构的预算支持增加驱动。\", \"国家灌溉管理局获得131.8亿比索，是去年同期的两倍多。\", \"国家食品管理局获得13.4亿比索，是第二大补贴接收者。\", \"1月至10月，政府补贴总额同比增长144.5%至2160.6亿比索，主要由菲律宾健康保险公司的支持推动。\"]",
       "resolved_url": "",
       "body_zh": "马尼拉，菲律宾 — 马科斯政府对国营企业和控股公司（GOCCs）的补贴在10月份翻了一番多，主要是由于对灌溉和食品机构的预算支持增加所致。\n\n财政部最新数据显示，10月份GOCCs的补贴较去年同期的89.2亿菲律宾比索增长了103.3%，达到181.4亿菲律宾比索。\n\n政府向GOCCs提供补贴以弥补其自身收入无法覆盖的运营开支。\n\n国家灌溉署在补贴中占据了大部分份额，10月份收到了131.8亿菲律宾比索的补贴，而去年同期仅为62.7亿菲律宾比索。\n\n国家食品管理局获得了第二大的补贴，为13.4亿菲律宾比索。\n\n与此同时，基地转换与发展局（BCDA）在10月份收到了9050万菲律宾比索的补贴，而去年同期没有任何记录的补贴。\n\n10月份的拨款标志着BCDA今年第三次补贴分配，此前它分别在3月收到了20.8亿比索和6月收到了7.58亿比索的补贴。\n\n其他主要受益者包括菲律宾渔业发展局，收到了6.99亿比索，以及菲律宾农作物保险公司，收到了4.77亿比索。\n\n菲律宾心脏中心收到了2.02亿比索，菲律宾水稻研究所获得了1.82亿比索，菲律宾儿童医学中心获得了1.69亿比索。\n\n按类别划分，对主要非金融政府公司的补贴也翻了一番多，从71.5亿比索增加到148亿比索，而对其他政府公司的拨款增加了88.8%，从17.7亿比索增加到33.4亿比索。\n\n从1月到10月，政府补贴同比激增144.5%，从2025年同期的88.37亿比索增加到216.06亿比索，主要得益于菲律宾健康保险公司获得的118.56亿比索的支持。\n\nPhilstar.com 是网络空间中最活跃、最有见解、最敏锐的读者社区之一。凭借您的深刻见解，帮助塑造可能影响国家的故事。现在就注册！",
       "tags": [
@@ -926,10 +679,10 @@
       "sentiment_score": 0.4,
       "policy_flag": true,
       "entities_json": "[\"农业部\", \"公私合作\", \"农场道路\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-22",
       "body_text": "MANILA, Philippines — The Department of Agriculture (DA) said its proposed P80-billion farm-to-market road (FMR) project under a public-private partnership (PPP) scheme is expected to cover five to six provinces.\n\nDA Undersecretary for Agro-Marine Industrial Systems Arrey Perez said the agency has already narrowed down the proposed PPP project to about five to six provinces spanning 4,000 kilometers.\n\n“When we opt for a PPP, the goal is to build the entire farm-to-market road network for an entire area,” he said.\n\nPerez noted that the DA is looking to establish an “agribusiness corridor” in the proposed areas rather than constructing farm roads and infrastructure all over the country.\n\n“We will put in place all the requirements, along with the supporting infrastructure and that includes not just roads but also cold storage facilities, warehouses and irrigation systems,” he added.\n\nHe noted the DA already has an arrangement with the PPP Center to conduct market studies and an initial technical advisory service on the proposed P80 billion FMR project.\n\n“They wouldn’t do that if they hadn’t initially conducted a pre-market sensing to see if there was any interest or if anyone was actually interested,” Perez said.\n\nThe DA said earlier that partnering with the private sector will allow the government to hasten the construction of FMRs all over the country.\n\nThe agency is looking to construct 2,300 kilometers of farm roads, split across 1,605 projects this year, through its P33 billion fund under the 2026 budget.\n\nFor 2027, the DA was given a P17.8 billion budget for farm roads, with DA Secretary Francisco Tiu Laurel Jr. earlier stating that it is not enough to fund its 55,000-kilometer target.\n\nTiu Laurel said the 2027 funding will cover about 1,100 kilometers of farm roads.\n\n“We will be constructing all of them near food hubs, cold storage facilities and ports,” he added.\n\nPhilstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. With your meaningful insights, help shape the stories that can shape the country. Sign up now!",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"DA计划通过PPP建设覆盖五六个省份的80亿比索农场道路网络\", \"项目将包括冷储设施、仓库和灌溉系统\", \"预计2026年将建设2300公里农场道路，2027年预算17.8亿比索\", \"目标是建立农业走廊而非全国性基础设施\"]",
       "resolved_url": "",
       "body_zh": "菲律宾马尼拉——菲律宾农业部（DA）表示，其拟议中的800亿比索的农场到市场道路（FMR）项目计划在公私合作伙伴关系（PPP）方案下建设，预计覆盖五个至六个省份。\n\n农业部副部长阿雷伊·佩雷斯表示，该机构已经将拟议的PPP项目缩小到大约五个至六个省份，覆盖4000公里的范围。“当我们选择PPP时，目标是为整个区域建设整个农场到市场道路网络，”他说道。\n\n佩雷斯指出，农业部正在考虑在拟议地区建立一个‘农业商业走廊’，而不是在全国范围内建设农场道路和基础设施。“我们将提供所有要求，包括支持基础设施，不仅包括道路，还包括冷藏设施、仓库和灌溉系统，”他补充道。\n\n他指出，农业部已经与PPP中心达成协议，进行市场研究和拟议800亿比索的FMR项目的初步技术咨询服务。\n\n佩雷斯说：“他们不会这样做，除非他们最初进行了市场前感知调查，以确定是否有兴趣或有人实际感兴趣。”\n\nDA 早前表示，与私营部门合作将使政府能够加快在全国范围内建设农场道路的速度。\n\n该机构计划通过其2026年预算下的330亿比索基金，今年建设1605个项目中的2300公里农场道路。\n\n对于2027年，DA 获得了178亿比索的农场道路预算，DA 秘书弗朗西斯科·蒂乌·拉乌尔三世早前表示，这不足以资助其55000公里的目标。\n\n蒂乌·拉乌尔三世表示，2027年的资金将覆盖大约1100公里的农场道路。\n\n“我们将在这些建设地点附近建造它们，靠近食品枢纽、冷藏设施和港口，”他补充道。",
       "tags": [
@@ -985,10 +738,10 @@
       "sentiment_score": 0.3,
       "policy_flag": true,
       "entities_json": "[\"IMF\", \"经常账户赤字\", \"GDP\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-22",
       "body_text": "MANILA, Philippines — The International Monetary Fund (IMF) expects the Philippines’ current account deficit to widen sharply this year as elevated global oil prices drive up the country’s import bill, putting further pressure on its external position.\n\nIn its 2026 Article IV consultation report, the IMF projected the deficit to reach $24 billion, about 42 percent higher than the $16.9-billion shortfall in 2025.\n\nThis would represent 4.8 percent of the country’s gross domestic product (GDP), up from 3.5 percent last year and four percent in 2024.\n\nThe current account measures the country’s transactions with the rest of the world involving goods, services, income and transfers such as remittances. A deficit means the Philippines is spending more on these transactions than it is receiving.\n\nThe IMF attributed the projected deterioration primarily to higher energy import costs stemming from the Middle East conflict, despite continued support from overseas Filipino workers’ remittances and resilient electronics exports.\n\nThe country’s trade deficit in goods and services is projected to widen to 12.2 percent of GDP this year from 11 percent in 2025.\n\nThe multilateral lender, however, expects the current account deficit to narrow to $19.6 billion or 3.6 percent of GDP in 2027 before gradually easing to 1.8 percent by 2031.\n\n“Over the medium term, higher public savings and lower oil prices will have a modestly positive effect on the current account,” the IMF said.\n\nDespite last year’s improvement, the IMF assessed the Philippines’ external position as weaker than warranted by its economic fundamentals and appropriate policies.\n\nIt estimated the current account gap, or the difference between the country’s underlying current account balance and its appropriate level, at three percent of GDP in 2025, partly reflecting an elevated fiscal deficit.\n\nThe IMF also flagged the country’s vulnerability to volatile cross-border capital flows, citing global shocks, policy uncertainty and domestic economic conditions.\n\nNet financial inflows declined to 2.4 percent of GDP in 2025 from 4.1 percent in 2024, reflecting weaker foreign direct investment inflows and a reversal in portfolio investments.\n\nNevertheless, the IMF said the country’s foreign exchange reserves remain adequate, providing a buffer against external shocks.\n\nThe IMF urged authorities to maintain exchange rate flexibility, gradually reduce the fiscal deficit and pursue structural reforms to improve productivity and competitiveness.\n\nPhilstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. With your meaningful insights, help shape the stories that can shape the country. Sign up now!",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"IMF预计2026年贸易赤字将扩大至GDP的12.2%\", \"尽管有海外菲劳侨汇和电子产品出口的支持，赤字仍扩大\", \"IMF预计2027年赤字将缩小至3.6%，2031年进一步降至1.8%\"]",
       "resolved_url": "",
       "body_zh": "马尼拉，菲律宾 — 国际货币基金组织（IMF）预计，由于全球油价高企导致菲律宾进口账单增加，菲律宾的经常账户赤字今年将大幅扩大。\n\n在2026年第四条款磋商报告中，IMF预测赤字将达到240亿美元，比2025年的169亿美元赤字高出约42%。\n\n这将占到该国国内生产总值（GDP）的4.8%，高于去年的3.5%和2024年的4%。\n\n经常账户衡量的是该国与世界其他地区在货物、服务、收入和转移（如侨汇）等方面的交易。赤字意味着菲律宾在这类交易上的支出超过了收入。\n\nIMF将预计恶化的主要原因归结为中东冲突导致的能源进口成本上升，尽管海外菲劳侨汇和电子产品出口的韧性继续提供支持。\n\n货物和服务贸易赤字预计今年将扩大至GDP的12.2%，高于2025年的11%。\n\n然而，多边贷款机构预计经常账户赤字将在2027年收窄至196亿美元或GDP的3.6%，并在2031年前逐步降至1.8%。\n\n国际货币基金组织表示，中期来看，更高的公共储蓄和较低的油价将对经常账户产生适度的正面影响。\n\n尽管去年有所改善，但国际货币基金组织评估菲律宾的外部状况比其经济基本面和适当的政策措施所要求的要弱。\n\n该组织估计，2025年经常账户缺口，即该国实际经常账户余额与其适当水平之间的差额，为GDP的3%，部分反映了财政赤字的扩大。\n\n国际货币基金组织还指出，该国对波动的跨境资本流动的脆弱性，原因包括全球冲击、政策不确定性以及国内经济状况。\n\n净金融流入从2024年的4.1%下降到2025年的2.4%，反映出外国直接投资流入减弱以及证券投资的逆转。",
       "tags": [
@@ -1010,73 +763,246 @@
         {
           "source_name": "Philstar Business",
           "url": "https://www.philstar.com/business/2026/12/22/2578300/imf-sees-philippines-current-account-shortfall-widening-24-billion"
-        },
-        {
-          "source_name": "Inquirer Business",
-          "url": "https://business.inquirer.net/627575/imf-sees-wider-ph-2026-current-account-deficit"
         }
       ],
-      "source_count": 2,
+      "source_count": 1,
       "merged_ids": [
-        "2d0b9c83668ab2c0",
-        "a5501fb70480552e"
+        "2d0b9c83668ab2c0"
       ],
       "local_image": "images/2d0b9c83668ab2c0.jpg"
     },
     {
-      "id": "109fa3fdf88e3381",
-      "url": "https://business.inquirer.net/627581/urc-sells-21-stake-in-instant-noodle-jv-for-p4b",
-      "source_id": "inquirer_biz",
-      "source_name": "Inquirer Business",
+      "id": "417724658a3ccf65",
+      "url": "https://bworldonline.com/the-nation/2026/12/22/802782/dti-urges-smart-shopping-as-christmas-retail-rush-intensifies/",
+      "source_id": "bworld_en",
+      "source_name": "BusinessWorld PH",
       "lang": "en",
-      "raw_title": "URC sells 21% stake in instant noodle JV for P4B",
-      "raw_summary": "MANILA, Philippines — Gokongwei-led Universal Robina Corp. (URC) is divesting a 21-percent stake in its instant noodle joint venture to Nissin Foods Asia Co. Ltd. (NFA) for an estimated P4.01 billion. In a regulatory filing on Monday, URC said NFA will acquire 39.69 million shares in Nissin Universal Robina Corp. (NURC) through a direct sale valued",
-      "image_url": "https://business.inquirer.net/files/2023/11/urc-universal-robina-filephoto-111223.png",
-      "published_at": "2026-12-22T02:20:00+00:00",
-      "fetched_at": "2026-12-21T19:46:19.210707+00:00",
+      "raw_title": "DTI urges smart shopping as Christmas retail rush intensifies",
+      "raw_summary": "The Department of Trade and Industry (DTI) is urging consumers to compare prices, check product quality and remain…",
+      "image_url": "https://bworldonline.com/wp-content/uploads/2026/10/Christmas-Lantern-Carriedo-300x200.jpg",
+      "published_at": "2026-12-22T02:16:10+00:00",
+      "fetched_at": "2026-12-22T03:33:33.985132+00:00",
       "category_hint": "economy",
       "processed": 1,
       "processed_mode": "llm",
       "is_relevant": 1,
       "category": "economy",
-      "title": "URC出售其方便面合资企业21%股权",
-      "summary": "URC将其方便面合资企业21%的股权出售给Nissin Foods Asia，交易金额约为40.1亿比索。",
+      "title": "贸工部吁明智购物：圣诞购物季临近",
+      "summary": "贸工部提醒消费者在圣诞购物季期间比较价格、检查产品质量并警惕误导性促销。",
       "importance": 4,
-      "tags_json": "[\"URC\", \"Nissin Foods Asia\"]",
+      "tags_json": "[\"DTI\", \"消费者\"]",
       "shock_level": "low",
       "sentiment": "neutral",
       "sentiment_score": 0.3,
-      "policy_flag": false,
-      "entities_json": "[\"URC\", \"Nissin Foods Asia\"]",
+      "policy_flag": true,
+      "entities_json": "[\"DTI\", \"消费者\"]",
       "first_shown_date": null,
-      "body_text": "MANILA, Philippines — Gokongwei-led Universal Robina Corp. (URC) is divesting a 21-percent stake in its instant noodle joint venture to Nissin Foods Asia Co. Ltd. (NFA) for an estimated P4.01 billion.\n\nIn a regulatory filing on Monday, URC said NFA will acquire 39.69 million shares in Nissin Universal Robina Corp. (NURC) through a direct sale valued at roughly P101.13 per share. Such a price brings the total estimated consideration to about P4.014 billion.\n\nREAD: URC sees 2027 sales growth despite high cost of fuel, inputs\n\nUpon completion, NFA will increase its ownership in NURC to 70 percent from 49 percent. Meanwhile, URC’s stake will fall to 30 percent from 51 percent.\n\nScheduled for Jan. 7, 2027, the transaction received URC board approval on March 13, and clearance from the Philippine Competition Commission through a certification dated Aug. 25.\n\nPayment of the purchase price remains subject to the satisfaction of conditions precedent and customary closing requirements.\n\nEstablished in 1994, NURC manufactures and sells instant noodles in the Philippines and is a major player in the domestic market.\n\nUnder the revised ownership structure, NFA will assume a larger leadership role in product innovation and brand-building for NURC’s noodle business.\n\nURC will remain the local operating partner in the Philippines, continuing to participate in daily operations and contributing market knowledge, route-to-market capabilities and execution expertise.\n\nThe partners said the arrangement is intended to accelerate NURC’s development and strengthen its competitive position.\n\nREAD: Branded segment lifted URC Q2 core earnings\n\n“Following closing, URC will recognize its economic interest in NURC using the equity method in accordance with applicable local financial reporting standards,” the company said.\n\n“This change in financial presentation does not affect the business operation and is expected to continue without disruption during and after the transition,” it added.\n\nURC noted it will submit a subsequent disclosure once the final purchase price is determined. INQ",
+      "body_text": "The Department of Trade and Industry (DTI) is urging consumers to compare prices, check product quality and remain vigilant against misleading promotions as malls, supermarkets and online marketplaces enter the final stretch of the Christmas shopping season.\n\nWith only a few days before Christmas, retailers are preparing for an influx of last-minute shoppers looking to purchase gifts and complete their Noche Buena preparations, while households are also managing expenses following the release of their 13th-month pay.\n\nDTI Pangasinan Provincial Director Natalia Dalaten advised consumers to prepare shopping lists and set budgets before visiting stores or placing orders online to avoid unnecessary purchases.\n\nShe also reminded shoppers to prioritize product quality over low prices, noting that cheaper items may prove more expensive in the long run if they deteriorate easily or require frequent replacement.\n\nConsumers can also save by comparing prices across different establishments and checking product net weights, as larger packaging does not necessarily offer better value.\n\n“Affordable products are not necessarily of poor quality, provided consumers carefully examine their labels, weight, and other product details,” Ms. Dalaten said.\n\nWith sales, raffles and promotional offers competing for consumer attention, Mr. Hutalla urged shoppers to verify advertised discounts, compare prices and review the conditions of promotions before making purchases.\n\nFor last-minute shoppers, physical retail establishments remain an alternative to online purchases, particularly as increased holiday delivery demand could affect fulfillment schedules.\n\nShopping centers operated by SM Supermalls, Ayala Malls and Robinsons Malls offer gift options across several categories, including apparel, beauty products, electronics, toys and household goods. Department stores and supermarkets also allow consumers to purchase different items in one location.\n\nThe Landmark, which operates department stores and supermarkets, is another option for shoppers looking to complete their holiday purchases in a single trip.\n\nConsumers working with smaller budgets may consider practical gifts such as notebooks, mugs, socks, chocolates and personal care products instead of more expensive branded items.\n\nThose with budgets of P300 to P500 may look at coffee sets, tumblers, books and skincare products, while shoppers willing to spend P500 to P1,000 may consider clothing, fragrance sets, home organizers and small appliances.\n\nElectronics, branded accessories and kitchen appliances are among the options for consumers with larger gift budgets.\n\nOnline marketplaces Shopee and Lazada also offer products across fashion, beauty, electronics and household categories. However, shoppers are advised to check delivery estimates before placing orders, as increased holiday demand could delay shipments.\n\nOn-demand delivery platforms such as Grab may also provide alternatives for purchasing groceries and other products from nearby participating merchants, subject to availability.\n\nBeyond comparing prices, consumers should also check product labels, warranties and return policies before completing transaction",
       "summary_basis": "fulltext",
       "detail_zh": "",
-      "resolved_url": "https://business.inquirer.net/627581/urc-sells-21-stake-in-instant-noodle-jv-for-p4b",
-      "body_zh": "马尼拉，菲律宾 — Gokongwei 领导的环球罗宾公司（URC）将向味之素亚洲有限公司（Nissin Foods Asia Co. Ltd.，简称 NFA）出售其方便面合资企业 21% 的股权，预计交易金额为 40.1 亿菲律宾比索。\n\nURC 在周一的监管文件中表示，NFA 将通过直接出售方式以每股约 101.13 菲律宾比索的价格收购 Nissin Universal Robina Corp.（NURC）的 39.69 百万股，总交易金额约为 40.14 亿菲律宾比索。\n\nURC 预见 2027 年销售增长，尽管燃料和原材料成本高昂。\n\n交易完成后，NFA 在 NURC 的持股比例将从 49% 增加到 70%，而 URC 的持股比例将从 51% 降至 30%。\n\n该交易计划于 2027 年 1 月 7 日进行，URC 董事会于 3 月 13 日批准，菲律宾竞争委员会于 8 月 25 日签发了批准证书。\n\n购买价格的支付仍取决于先决条件的满足和常规交割要求。\n\n1994年成立的NURC在菲律宾生产和销售方便面，是国内市场的主要参与者之一。\n\n在新的所有权结构下，NFA将在NURC方便面业务的产品创新和品牌建设方面扮演更重要的领导角色。\n\nURC将继续作为当地的运营合作伙伴留在菲律宾，继续参与日常运营，并贡献市场知识、市场进入能力和执行专长。\n\n合作伙伴表示，这种安排旨在加速NURC的发展并加强其竞争地位。\n\nURC二季度品牌业务提振核心盈利\n\n公司表示，在符合当地适用财务报告标准的情况下，URC将在交易完成后根据权益法确认其在NURC的经济利益。",
+      "resolved_url": "",
+      "body_zh": "",
       "tags": [
-        "URC",
-        "Nissin Foods Asia"
+        "DTI",
+        "消费者"
       ],
       "entities": [
-        "URC",
-        "Nissin Foods Asia"
+        "DTI",
+        "消费者"
       ],
       "detail_points": [
-        "交易预计2027年1月7日完成，需满足先决条件和常规交割要求"
+        "菲律宾贸工部提醒消费者在圣诞购物季注意价格比较、产品质量和促销活动的真实性。",
+        "消费者应准备购物清单，避免冲动消费，优先考虑产品质量而非低价。",
+        "建议消费者比较不同商家的价格，注意产品净重，避免大包装不划算的情况。",
+        "政府鼓励消费者利用实体店购物，以应对可能的物流延误。"
       ],
-      "direct_url": "https://business.inquirer.net/627581/urc-sells-21-stake-in-instant-noodle-jv-for-p4b",
+      "direct_url": "https://bworldonline.com/the-nation/2026/12/22/802782/dti-urges-smart-shopping-as-christmas-retail-rush-intensifies/",
       "related_sources": [
         {
-          "source_name": "Inquirer Business",
-          "url": "https://business.inquirer.net/627581/urc-sells-21-stake-in-instant-noodle-jv-for-p4b"
+          "source_name": "BusinessWorld PH",
+          "url": "https://bworldonline.com/the-nation/2026/12/22/802782/dti-urges-smart-shopping-as-christmas-retail-rush-intensifies/"
         }
       ],
       "source_count": 1,
       "merged_ids": [
-        "109fa3fdf88e3381"
+        "417724658a3ccf65"
       ],
-      "local_image": "images/109fa3fdf88e3381.webp"
+      "local_image": "images/417724658a3ccf65.jpg"
+    },
+    {
+      "id": "25a85ef29dd24d6e",
+      "url": "https://www.philstar.com/crypto/2026/12/22/2576145/gcash-and-sui-help-filipinos-receive-instant-digital-dollar-remittances-zero-network-fees-gcrypto",
+      "source_id": "philstar_biz",
+      "source_name": "Philstar Business",
+      "lang": "en",
+      "raw_title": "GCash and Sui help Filipinos receive instant digital dollar remittances with zero network fees via GCrypto",
+      "raw_summary": "With Sui on GCrypto, Filipinos can receive US dollar-pegged stablecoins, including from overseas senders, directly on GCash with zero network fees.",
+      "image_url": "https://media.philstar.com/photos/2026/12/11/photo-1_2026-12-11_13-50-21.jpg",
+      "published_at": "2026-12-22T01:40:00+00:00",
+      "fetched_at": "2026-12-22T03:33:33.985132+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "GCash与Sui助力即时数字美元汇款",
+      "summary": "GCash与Sui合作推出USDsui稳定币，实现零网络费用的即时支付。",
+      "importance": 4,
+      "tags_json": "[\"GCash\", \"Sui\"]",
+      "shock_level": "low",
+      "sentiment": "positive",
+      "sentiment_score": 0.7,
+      "policy_flag": true,
+      "entities_json": "[\"GCash\", \"Sui\", \"USDsui\"]",
+      "first_shown_date": null,
+      "body_text": "MANILA, Philippines — Filipinos can now securely send, receive, trade and invest on GCrypto with USDsui, a stablecoin pegged to the US dollar built for instant payments with zero network fees.\n\nPowered by Philippine Digital Asset Exchange (PDAX), GCrypto enables effortless 24/7 transfers of the token built on the Sui blockchain between GCash users and external wallets or exchanges.\n\nOnce USDsui lands in GCrypto, it can then be seamlessly converted to Philippine peso (PHP) for use across other financial services in the GCash app including sending money, online and offline payments, savings, insurance, credit, and investments.\n\nFor local freelancers and the families of overseas Filipino workers (OFWs), cross-border inbound remittances are a monthly lifeline, yet traditional remittance platforms average fees over 6% and can take between three to five business days to clear.\n\nBringing USDsui to GCash eliminates these hurdles. It allows beneficiaries in the Philippines to receive support from abroad in seconds without network fees, referring to gas fees, because USDsui is built on the Sui network, compared with sending other cryptocurrencies.\n\nIn addition to USDSui, Filipinos can also buy, sell, and transact with other cryptocurrencies on the Sui blockchain including SUI, the network’s native token, and USDC on Sui, another widely used dollar-backed stablecoin, via GCrypto.\n\nRather than navigating complicated peer-to-peer exchanges or third-party cash-out counters, GCash users easily receive the transfer inside the app they use every day.\n\n“Sending money home should be free. That's not an aspiration. It's what Sui makes possible today,” said Adeniyi Abiodun, co-founder and CPO of Mysten Labs, the original contributor to Sui. “Seeing USDsui gain access to a platform used by over 41 million Filipinos every month is exactly the kind of access this technology was built for.\"\n\n“GCash was built to make financial services accessible to every Filipino. By bringing SUI, USDsui and USDC on Sui to GCrypto, we’re enabling Filipinos back home to receive funds from overseas senders in near real time. Partnering with Sui allows us to expand access to faster, more affordable ways for Filipinos to support their families, businesses, and communities back home,” said Winsley Bangit, Group head of New Businesses at Mynt, the parent company of GCash.\n\nTo celebrate the holiday season, GCash and Sui are rolling out two exclusive rewards for Filipinos exploring USDsui on GCrypto.\n\nWith the Buy Dollar, Get a Dollar + Win P1M in USDsui promo, the first 40,000 users who purchase any amount of USDsui on GCrypto from December 9, 2026 to January 7, 2027, will receive an extra $1 in USDsui.\n\nMeanwhile, all qualified buyers who buy USDsui during the promo period automatically enter the Grand Raffle for a chance to win P1,000,000 worth of USDsui.\n\nFilipinos looking to grow their holiday funds can also join the Hold and Earn promo from December 9 to January 8, 2027 to earn 10% p.a. reward (calculated daily, capped at $50 worth of USDsui) when they purchase and hold at least P20,000 worth of USDsui.\n\nTo access USDsui, SUI, and USDC on Sui, fully verified GCash users aged 18 and abo",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "马尼拉，菲律宾 — 现在，菲律宾人可以通过GCrypto使用USDsui安全地发送、接收、交易和投资，USDsui是一种与美元挂钩的稳定币，专为即时支付设计，且无网络费用。\n\nGCrypto依托菲律宾数字资产交易所（PDAX）运行，使用户能够轻松实现24/7的代币转账，这些代币基于Sui区块链，在GCash用户和外部钱包或交易所之间进行转移。\n\n一旦USDsui进入GCrypto，就可以无缝转换为菲律宾比索（PHP），用于GCash应用中的其他金融服务，包括转账、线上和线下支付、储蓄、保险、信贷和投资。\n\n对于本地自由职业者和海外菲劳（OFWs）的家庭来说，跨境汇款是每月的经济命脉，但传统汇款平台的平均费用超过6%，且需要3到5个工作日才能到账。\n\n将USDsui引入GCash消除了这些障碍。它使菲律宾受益人在几秒钟内就能收到国外的支持，无需支付网络费用，因为USDsui基于Sui网络，而其他加密货币则需要支付gas费用。\n\n除了USDsui，菲律宾人还可以通过GCrypto购买、出售和交易Sui区块链上的其他加密货币，包括SUI（网络的原生代币）和USDC on Sui（另一种广泛使用的挂钩美元的稳定币）。\n\nGCash 用户无需导航复杂的点对点交易或第三方现金提取柜台，即可在他们每天使用的应用程序中轻松接收转账。\n\n‘向家人汇款应该是免费的。这不仅是一个愿望，而是 Sui 现在能够实现的目标，’Mysten Labs 的联合创始人兼首席产品官 Adeniyi Abiodun 表示，Mysten Labs 是 Sui 的原始贡献者之一。‘看到 USDsui 获得了一个每月被超过 4100 万菲律宾人使用的平台的访问权，正是这项技术被构建的目的。’\n\n‘GCash 旨在让每位菲律宾人都能获得金融服务。通过将 SUI、USDsui 和 USDC 引入 GCrypto，我们使菲律宾人在海外发送者近乎实时地收到资金成为可能。与 Sui 合作使我们能够扩大对菲律宾人更快、更实惠的支持家庭、企业和社区方式的访问。’Mynt 集团新业务负责人 Winsley Bangit 表示，Mynt 是 GCash 的母公司。\n\n为了庆祝节日季，GCash 和 Sui 将为在 GCrypto 探索 USDsui 的菲律宾人推出两项独家奖励。\n\n在‘购买一美元，获赠一美元 + 赢取 100 万美元 USDsui’促销活动中，从 2026 年 12 月 9 日至 2027 年 1 月 7 日，在 GCrypto 购买任何金额 USDsui 的前 40,000 名用户将额外获得 1 美元 USDsui。',",
+      "tags": [
+        "GCash",
+        "Sui"
+      ],
+      "entities": [
+        "GCash",
+        "Sui",
+        "USDsui"
+      ],
+      "detail_points": [
+        "GCrypto平台上线USDsui稳定币，支持24/7即时转账，无网络费用；",
+        "GCash用户可将USDsui无缝转换为菲律宾比索用于其他金融服务；",
+        "USDsui基于Sui区块链，旨在消除传统跨境汇款的高费用和长时间等待；",
+        "该服务有望帮助菲律宾本地自由职业者和海外菲劳家属更快收到汇款。"
+      ],
+      "direct_url": "https://www.philstar.com/crypto/2026/12/22/2576145/gcash-and-sui-help-filipinos-receive-instant-digital-dollar-remittances-zero-network-fees-gcrypto",
+      "related_sources": [
+        {
+          "source_name": "Philstar Business",
+          "url": "https://www.philstar.com/crypto/2026/12/22/2576145/gcash-and-sui-help-filipinos-receive-instant-digital-dollar-remittances-zero-network-fees-gcrypto"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "25a85ef29dd24d6e"
+      ],
+      "local_image": "images/25a85ef29dd24d6e.jpg"
+    },
+    {
+      "id": "3c298f356c6e557d",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVF94WXJkZFBieTZsZ3YwTE5rbjBSNDltb1VnMGs3WFJ5MnQzX0MyMGxjSTJkQkpxY1I2U2hmTC1POW1McmxzTUVJblBUTU1ZWTlfcHRnSFFFUHNSQ1VnVGVFQzl1TW91M2xINmJBMWd0YkZZZzU3d2F1Ym5SeVhZQjE4Zm9FMWpGbnVzSUVudw?oc=5",
+      "source_id": "gnews_en_credit",
+      "source_name": "TechRepublic",
+      "lang": "en",
+      "raw_title": "BPI Suspends VYBE Over Possible Data Exposure: What PH Users Can Do",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-22T01:14:20+00:00",
+      "fetched_at": "2026-12-22T03:33:33.985132+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "BPI暂停VYBE服务可能涉及数据泄露",
+      "summary": "BPI暂停VYBE服务，用户可采取措施保护个人信息。",
+      "importance": 4,
+      "tags_json": "[\"BPI\", \"VYBE\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": false,
+      "entities_json": "[\"BPI\", \"VYBE\"]",
+      "first_shown_date": null,
+      "body_text": "BPI suspended VYBE after a security incident. Here’s how Philippine users can check failed payments, trace missing cash-ins, and report unauthorized charges.",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "https://www.techrepublic.com/article/news-bpi-vybe-wallet-suspension-apac-philippines/",
+      "body_zh": "BPI 在发生安全事件后暂停了 VYBE 服务。以下是菲律宾用户如何检查失败支付、追踪丢失的现金存入以及报告未经授权的收费的方法。",
+      "tags": [
+        "BPI",
+        "VYBE"
+      ],
+      "entities": [
+        "BPI",
+        "VYBE"
+      ],
+      "detail_points": [
+        "BPI暂停VYBE服务，可能涉及数据泄露；",
+        "用户可检查失败支付、追踪丢失的现金存入并报告未经授权的费用；",
+        "具体影响和解决方案需等待官方进一步通知。"
+      ],
+      "direct_url": "https://www.techrepublic.com/article/news-bpi-vybe-wallet-suspension-apac-philippines/",
+      "related_sources": [
+        {
+          "source_name": "TechRepublic",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVF94WXJkZFBieTZsZ3YwTE5rbjBSNDltb1VnMGs3WFJ5MnQzX0MyMGxjSTJkQkpxY1I2U2hmTC1POW1McmxzTUVJblBUTU1ZWTlfcHRnSFFFUHNSQ1VnVGVFQzl1TW91M2xINmJBMWd0YkZZZzU3d2F1Ym5SeVhZQjE4Zm9FMWpGbnVzSUVudw?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "3c298f356c6e557d"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "a5e3e8499d170a6e",
+      "url": "https://www.gmanetwork.com/news/money/economy/1013362/lpg-prices-may-drop-by-p4-to-p6-per-kilo-in-january-lpgma/story/",
+      "source_id": "gma_money",
+      "source_name": "GMA News Money",
+      "lang": "en",
+      "raw_title": "LPG prices may drop by P4 to P6 per kilo in January -- LPGMA",
+      "raw_summary": "Consumers may see a rollback of P4 to P6 per kilogram in liquefied petroleum gas (LPG) prices in January, an industry group said on Tuesday.",
+      "image_url": "https://images.gmanews.tv/webpics/2026/07/LPG_2026_07_31_23_11_24.JPG",
+      "published_at": "2026-12-22T01:07:05+00:00",
+      "fetched_at": "2026-12-22T03:33:33.985132+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "LPG价格可能在1月下调4-6比索/公斤",
+      "summary": "LPG协会预计1月LPG价格可能下调4-6比索/公斤，因全球油价下降。",
+      "importance": 4,
+      "tags_json": "[\"LPG\", \"LPGMA\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"LPG\", \"LPGMA\", \"Arnel Ty\"]",
+      "first_shown_date": null,
+      "body_text": "Consumers may see a rollback of P4 to P6 per kilogram in liquefied petroleum gas (LPG) prices in January, an industry group said on Tuesday.\n\nIn an interview on Super Radyo dzBB, LPG Marketers Association (LPGMA) president Arnel Ty said initial projections point to lower LPG prices next month, following the downward movement in global oil prices.\n\nTy clarified that the forecast remains tentative, as final contract prices will only be determined toward the end of December. The projected price reduction will also depend on stability in the Middle East, he added.\n\nTy expressed optimism over the anticipated intensified implementation of Republic Act No. 11592, or the LPG Industry Regulation Act, which was enacted in 2021 to strengthen government regulation of the sector through the Department of Energy (DOE) and the Department of Trade and Industry (DTI).\n\nUnder the law, consumers have the right to choose their preferred LPG brand and receive a refund of their cylinder deposit when they return a tank.\n\nTy said the DOE and DTI are expected to sign the guidelines for the cylinder exchange, swapping and improvement program in the coming months, paving the way for its rollout next year.\n\nThe guidelines are intended to ensure that only certified, requalified and safe cylinders remain in circulation.\n\nTy explained that defective cylinders, which are often dented, rusted or leaking, pose fire hazards, particularly when they are illegally refilled without proper inspection by unauthorized operators.\n\nOf an estimated 16 million defective tanks previously identified nationwide, the industry has already addressed 12 million to 13 million, Ty said. Around 3 million defective cylinders remain among the estimated 55 million tanks currently in circulation.\n\nTy acknowledged that some consumers in the provinces remain hesitant to surrender their old tanks out of concern that they might not receive proper replacements.\n\nHe assured the public, however, that LPG brand owners are required by law to remove substandard cylinders from the market and replace them with standard ones at no cost to consumers.\n\nTy said nearly 80% of LPG cylinders in the market now use the universal \"de roskas\" or POL valve, while the remaining 20% use other types of valves. Many brand owners and marketers are already shifting to the universal valve, he added.\n\nTo protect consumers from short-selling, Ty said DOE regulations require LPG delivery personnel to carry weighing scales to ensure that customers receive the correct amount of gas.\n\nSellers caught distributing underfilled LPG cylinders face administrative fines and possible criminal penalties, he said. — MCG, GMA News\n\nFollow GMA News Online on Facebook for real-time news and developments in the Philippines and around the world.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "消费者可能在1月份看到液化石油气（LPG）价格每公斤下调4至6比索，一个行业组织在周二表示。\n\n在Super Radyo dzBB的采访中，LPG营销协会（LPGMA）会长阿伦·蒂表示，初步预测显示下个月LPG价格可能会下降，这与全球油价的下跌趋势一致。\n\n蒂澄清说，这一预测仍属初步，因为最终合同价格将在12月底才能确定。他还表示，价格下调还将取决于中东地区的稳定情况。\n\n蒂对即将加强实施2021年颁布的第11592号共和国法案，即《LPG行业监管法案》表示乐观。该法案通过能源部（DOE）和贸易与工业部（DTI）加强了政府对该行业的监管。\n\n根据该法案，消费者有权选择他们偏好的LPG品牌，并在归还气罐时获得气罐押金的退款。\n\n蒂表示，能源部和贸易与工业部预计将在未来几个月签署气罐交换、置换和改进计划的指导方针，为该计划的实施铺平道路。\n\n这些准则旨在确保只有认证、重新认证和安全的气瓶才能在市场上流通。\n\nTy 解释说，这些有缺陷的气瓶通常存在凹陷、锈蚀或泄漏的问题，存在火灾隐患，尤其是在未经授权的操作人员非法重新填充且未经适当检查的情况下。\n\nTy 表示，全国范围内此前估计有 1600 万个有缺陷的气瓶，行业已经处理了 1200 万到 1300 万个，仍有大约 300 万个有缺陷的气瓶在目前估计的 5500 万个气瓶中流通。\n\nTy 承认，一些省区的消费者仍然担心，如果他们放弃旧气瓶，可能无法获得适当的替换气瓶。\n\n但他向公众保证，根据法律规定，LPG 品牌所有者必须从市场上移除不合格的气瓶，并免费为消费者更换标准气瓶。\n\nTy 表示，目前市场上近 80% 的 LPG 气瓶使用通用的“德罗卡斯”或 POL 阀门，而其余 20% 使用其他类型的阀门。他还补充说，许多品牌所有者和营销商已经开始转向使用通用阀门。",
+      "tags": [
+        "LPG",
+        "LPGMA"
+      ],
+      "entities": [
+        "LPG",
+        "LPGMA",
+        "Arnel Ty"
+      ],
+      "detail_points": [
+        "LPG价格可能在1月下调4-6比索/公斤；",
+        "下调原因包括全球油价下降和政府监管加强；",
+        "预计年底前将出台相关法规，确保市场安全；",
+        "约300万缺陷气罐仍需处理，可能影响消费者信心。"
+      ],
+      "direct_url": "https://www.gmanetwork.com/news/money/economy/1013362/lpg-prices-may-drop-by-p4-to-p6-per-kilo-in-january-lpgma/story/",
+      "related_sources": [
+        {
+          "source_name": "GMA News Money",
+          "url": "https://www.gmanetwork.com/news/money/economy/1013362/lpg-prices-may-drop-by-p4-to-p6-per-kilo-in-january-lpgma/story/"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "a5e3e8499d170a6e"
+      ],
+      "local_image": "images/a5e3e8499d170a6e.jpg"
     },
     {
       "id": "0db232d018b7356f",
@@ -1103,10 +1029,10 @@
       "sentiment_score": 0.3,
       "policy_flag": false,
       "entities_json": "[\"Jetstar\", \"Cebu\", \"Brisbane\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-22",
       "body_text": "MANILA, Philippines — Australian carrier Jetstar is expanding its Cebu flights to Brisbane to ensure the certainty of the service outside of its current seasonal schedule.\n\nIn an advisory, the Mactan-Cebu International Airport (MCIA) announced the expansion of Cebu flights to Brisbane, operated by Jetstar, to a year-round program starting May 31, 2027.\n\nCurrently, the flight operates thrice a week, but Jetstar offers it on a seasonal basis, just between December and May.\n\nMCIA said the expansion would add more than 30,000 seats a year, raising capacity in the route to 67,000 annually. Right now, Jetstar is the lone carrier flying the Cebu-Australia corridor.\n\nAboitiz InfraCapital Cebu Airport Corp. chief airline marketing officer Mark Souter said Jetstar has turned the flight to a year-round schedule to meet future demand. The flight allows Filipinos from Visayas and Mindanao to fly to Australia without having to go through Manila.\n\nLikewise, the service opens an opportunity for Australians to discover the island destinations in Cebu.\n\n“When this route launched last year, many travelers from both Queensland and Cebu showed us how much a direct flight means to them,” Souter said.\n\n“Making it a year-round service means they no longer have to wait for one season to come home or to experience the beautiful islands of Cebu and beyond,” he added.\n\nJetstar executive manager for commercial planning Scott Zeglin said the route has been met with significant demand right off the bat. In the first week of operations, Jetstar added an extra flight just to accommodate extra bookings.\n\nZeglin said this is why Jetstar is upgrading the flight into a year-round program. Jetstar, as a low-cost carrier, also promises lower airfares against its competitors on comparable routes.\n\nCurrently, MCIA connects travelers to 28 domestic destinations and 17 foreign cities, expanding its flight reach by welcoming new airlines and convincing existing ones to add frequency.\n\nRecently, MCIA has brought in new services from largest investor Cebu Pacific, adding non-stop flights to Nagoya, Japan and Shanghai, China.\n\nPhilstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. With your meaningful insights, help shape the stories that can shape the country. Sign up now!",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"Jetstar将Cebu至Brisbane航班升级为全年服务，从2027年5月31日起运营，每年增加超过30,000个座位。\", \"该服务将使菲律宾中部和南部的居民无需经由马尼拉即可直飞澳大利亚。\", \"Jetstar表示，该航线需求强劲，已额外增加航班以满足需求。\", \"MCIA表示，此举将提高Cebu-Australia航线的容量。\"]",
       "resolved_url": "",
       "body_zh": "马尼拉，菲律宾 — 澳大利亚航空公司Jetstar正在扩大其从宿务飞往布里斯班的航班，以确保在当前季节性航班计划之外的服务稳定性。\n\n马卡蒂国际机场（MCIA）在一份公告中宣布，从2027年5月31日起，Jetstar运营的宿务至布里斯班航班将升级为全年服务。\n\n目前，该航班每周运营三次，但Jetstar仅在每年的12月至5月期间提供季节性服务。\n\nMCIA表示，此次扩展将增加超过30,000个座位，使该航线的年运力达到67,000个座位。目前，Jetstar是唯一一家运营宿务至澳大利亚航线的航空公司。\n\nAboitiz InfraCapital Cebu Airport Corp. 的首席航空营销官马克·索特表示，Jetstar将该航班调整为全年服务是为了满足未来的需求。该航班使来自维萨亚斯和 Mindanao 的菲律宾人无需经过马尼拉即可飞往澳大利亚。\n\n同样，该服务也为澳大利亚人提供了发现宿务岛目的地的机会。\n\n“当这条航线去年开通时，来自昆士兰和宿务的许多旅客向我们展示了对他们来说直飞航班有多么重要，”Souter 表示。”\n\n“将这条航线升级为全年服务意味着他们再也不用等到某个季节才能回家或体验宿务及其周边美丽的岛屿，”他补充道。”\n\nJetstar 商业规划执行经理 Scott Zeglin 表示，这条航线自开通以来就受到了显著的需求。在运营的第一周，Jetstar 就增加了额外一班航班以应对超额预订。”\n\nZeglin 表示这就是为什么 Jetstar 要将这条航线升级为全年服务的原因。作为低成本航空公司，Jetstar 承诺在类似航线上提供比竞争对手更低的机票价格。”\n\n目前，MCIA 连接旅客前往 28 个国内目的地和 17 个国际城市，通过引入新航空公司并说服现有航空公司增加航班频率来扩大其航班覆盖范围。”\n\n最近，MCIA 引入了最大投资者宿务太平洋航空的新服务，增加了直飞日本名古屋和中国上海的航班。”",
       "tags": [
@@ -1162,10 +1088,10 @@
       "sentiment_score": 0.5,
       "policy_flag": false,
       "entities_json": "[\"First Balfour Inc.\", \"Novaliches–Balara Aqueduct 4 Project\", \"International Tunneling and Underground Space Association\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-22",
       "body_text": "MANILA, Philippines — A pioneering tunnel project that now provides one billion liters of raw water every day to Metro Manila has earned an award for engineering excellence from a Switzerland-based international organization promoting the development and sustainable use of tunnels and underground spaces.\n\nThe Novaliches–Balara Aqueduct 4 Project, which Lopez-led engineering company First Balfour Inc. constructed with its global partners, won a silver award from the International Tunneling and Underground Space Association (ITA) during the association’s 2026 Tunnelling Awards event hosted recently by member country Portugal.\n\n“This accolade underscores the commitment of First Balfour and its partners to elevating Philippine engineering standards and building resilient, sustainable infrastructure for future generations,” said First Balfour President and COO Jose Valentin Pantangco Jr.\n\nFirst Balfour, along with Italy’s CMC di Ravenna and Hong Kong’s Chun Wo Engineering, formed the NovaBala Joint Venture in 2017 after winning the contract to design and build the project – known also as the NBAQ4 – for Manila Water Company Inc. and the Metropolitan Waterworks and Sewerage System. The UK’s Arup Group acted as project management consultant, while Australia’s engineering group GHD Pty Ltd served as the joint venture’s lead designer.\n\nNBAQ4 marked the first use of a tunnel-boring machine (TBM) in an urban setting in the Philippines. The project – the first also from the Philippines to receive an ITA tunneling award – was selected from a global competition of 81 entries across eight categories.\n\nThrough the use of the TBM Dalisay, the consortium bored a 7.3-kilometer tunnel beneath Quezon City’s Commonwealth Avenue – connecting the La Mesa Reservoir to the Balara Water Treatment Plant – without disrupting the flow of vehicles and pedestrian traffic in the busy road above ground.\n\nCompleted in 2023, NBAQ4 has strengthened water security for more than seven million Metro Manila residents. It also provides a critical system of redundancy by allowing the inspection and rehabilitation of three legacy aqueducts –built in 1929, 1956 and 1968 – without service disruptions.\n\n“This historic recognition likewise belongs to the Filipino engineers and construction workers whose skill, resilience, and dedication made this pioneering project possible, much of it undertaken amid the extraordinary challenges of the pandemic,” Pantangco also said.\n\nMalcolm Lorimer, First Balfour managing director for commercial operations, for his part, also commended the entire NovaBala joint venture project’s management team.\n\n“Successfully delivering such a technically challenging project while overcoming the unprecedented disruption of the COVID-19 pandemic is a remarkable achievement. This award is a testament to the team’s resilience, professionalism and determination to succeed against the odds,” Lorimer pointed out.\n\nPhilstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. With your meaningful insights, help shape the stories that can shape the country. Sign up now!",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"菲律宾First Balfour JV隧道项目Novaliches–Balara Aqueduct 4 Project获得国际隧道协会银奖。\", \"该项目使用TBM技术，在城市环境中首次成功建设隧道，连接La Mesa水库和Balara水处理厂。\", \"项目于相关年完成，为超过相关万马尼拉居民提供了安全保障。\", \"项目还提供了冗余系统，允许检查和修复三个旧有水道，无需中断服务。\"]",
       "resolved_url": "",
       "body_zh": "马尼拉，菲律宾 — 一项开创性的隧道项目如今每天向马尼拉大都会提供一亿升原水，该项目因其卓越的工程而获得了国际隧道协会（总部位于瑞士）颁发的银奖。\n\n由洛佩兹领导的工程公司First Balfour Inc.与全球合作伙伴共同建设的诺瓦利克斯-巴拉 aqueduct 4 项目，在国际隧道和地下空间协会（ITA）最近在葡萄牙举办的2026年隧道奖颁奖活动中获得了银奖。\n\nFirst Balfour总裁兼首席运营官何塞·瓦伦廷·潘塔戈科 Jr. 表示：“这一荣誉彰显了First Balfour及其合作伙伴致力于提升菲律宾工程标准，并为后代建设具有韧性和可持续性的基础设施的承诺。”\n\n2017年，First Balfour与意大利的CMC di Ravenna和香港的 Chun Wo Engineering 组成了NovaBala 联合体，中标为马尼拉水公司和大都会水和污水系统设计并建设该项目，该项目也被称为 NBAQ4。英国的 Arup 集团担任项目管理顾问，而澳大利亚的工程集团 GHD Pty Ltd 担任联合体的首席设计师。\n\nNBAQ4 是菲律宾首次在城市环境中使用隧道掘进机（TBM）的项目。该项目也是菲律宾首个获得国际隧道协会隧道奖的项目，从全球81个参赛作品中脱颖而出，共分为8个类别。\n\n通过使用TBM Dalisay，该联合体在繁忙的地面道路上，没有中断车辆和行人交通的情况下，挖掘了一条7.3公里长的隧道，将拉米萨水库与巴拉水处理厂连接起来。\n\nNBAQ4项目于2023年完工，为超过七百五十万马尼拉大都会居民提供了增强的水资源安全。该项目还通过允许检查和修复于1929年、1956年和1968年建造的三条遗留输水渠（分别为1929年、1956年和1968年建造）而提供了一个关键的冗余系统，同时避免了服务中断。\n\n帕塔戈科还表示：“这一历史性的认可同样属于那些凭借技能、韧性和奉献精神使这一开创性项目成为可能的菲律宾工程师和建筑工人，其中许多工作是在新冠疫情带来的非凡挑战中完成的。”\n\nFirst Balfour商业运营主管马尔科姆·洛里默也对NovaBala合资项目的整个管理团队表示了赞扬。\n\n“在新冠疫情前所未有的干扰下成功交付这样一个技术上具有挑战性的项目是一项了不起的成就。这个奖项是对团队韧性和专业精神的证明，也是他们克服困难取得成功的决心的体现。”洛里默指出。\n\nPhilstar.com 是网络空间中最活跃、最有见解、最挑剔的读者社区之一。凭借您的深刻见解，帮助塑造可能影响国家的故事。现在就注册吧！",
       "tags": [
@@ -1221,10 +1147,10 @@
       "sentiment_score": 0.3,
       "policy_flag": false,
       "entities_json": "[\"MerryMart Consumer Corp.\", \"Philippine Stock Exchange\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-22",
       "body_text": "MANILA, Philippines — MerryMart Consumer Corp. is ready to exit the local bourse as it awaits a delisting date acceptable to the Philippine Stock Exchange (PSE).\n\nThe company earlier submitted its preferred delisting date “as any date after Aug. 21, 2026 (which is 60 days from the filing of the petition for voluntary delisting last June 22, 2026) that is acceptable to the exchange.”\n\nIn June, DoubleDragon Corp. received strong support from MerryMart shareholders for its planned takeover of the listed retail company, with nearly 99 percent of MerryMart shareholders tendering their shares.\n\nMerryMart shareholders, who own more than two-thirds of the company’s total outstanding common shares, also approved the proposal to voluntarily delist from the PSE, with no shareholder voting against it during a special stockholders’ meeting held on July 7.\n\nThe company earlier said it has fully complied with all other requirements to delist from the PSE voluntarily.\n\nThe company, which operates various formats such as MerryMart Express, MerryMart Market, MerryMart Grocery and MerryMart Wholesale, debuted on the PSE in June 2020.\n\nAfter DoubleDragon’s acquisition, MerryMart became a direct part of the DoubleDragon Group, a move seen as elevating the company’s credit and financial position by making it a direct subsidiary of DoubleDragon.\n\nAnother listed company, meanwhile, has also moved closer to its planned exit from the local bourse.\n\nUniholdings Inc., formerly known as Chemical Industries of the Philippines Inc., said its stockholders approved the company’s voluntary delisting from the PSE at its annual meeting last week.\n\nUniholdings is targeting an effective delisting date of March 1, 2027, conditioned upon the completion of a tender offer to be conducted by Lavish Sources Ltd.\n\nThe tender offer price has been set at P132.85 per share.\n\nUniholdings, which was incorporated on Jan. 6, 1959, was originally engaged in industrial chemical manufacturing and trading alongside its office leasing business.\n\nThe company has since ceased its chemical operations following the closure of CAWC Inc., Chemphil Manufacturing Corp. and Kemwater Phil. Corp.\n\nIts former subsidiary, LMG Chemicals Corp., also discontinued chemical trading in 2014, and Uniholdings sold its entire interest in the company in 2017.\n\nPhilstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. With your meaningful insights, help shape the stories that can shape the country. Sign up now!",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"MerryMart等待菲律宾证券交易所批准其退市日期，预计在2026年8月21日之后。\", \"DoubleDragon Corp.已获得MerryMart股东的强烈支持，计划收购该公司。\", \"MerryMart股东已批准自愿从PSE退市，无需反对票。\", \"Uniholdings Inc.也计划在2027年3月1日自愿从PSE退市，条件是完成一项要约收购。\"]",
       "resolved_url": "",
       "body_zh": "马尼拉，菲律宾 — MerryMart 消费者公司已准备好退出当地证券交易所，正等待菲律宾证券交易所（PSE）批准的退市日期。\n\n该公司此前提交了其首选的退市日期，即‘任何在2026年8月21日之后的日期，该日期距离2026年6月22日（当时提交自愿退市申请的日期）提交申请后的第60天。’”，\n\n在DoubleDragon收购后，MerryMart成为DoubleDragon集团的直接组成部分，此举被视为提升了公司的信用和财务状况，使其成为DoubleDragon的直接子公司。\n\n与此同时，另一家上市公司也更接近其计划从当地证券交易所退市的日期。\n\nUniholdings Inc.（原名菲律宾化学工业公司）表示，其股东在上周的年度会议上批准了该公司自愿从菲律宾证券交易所（PSE）退市的计划。\n\nUniholdings计划在2027年3月1日实现有效退市，前提是Lavish Sources Ltd.将完成一项要约收购。\n\n要约收购价格定为每股132.85菲律宾比索。\n\nUniholdings成立于1959年1月6日，最初主要从事工业化学品的生产和贸易，同时还经营办公室租赁业务。",
       "tags": [
@@ -1279,10 +1205,10 @@
       "sentiment_score": 0.6,
       "policy_flag": false,
       "entities_json": "[\"Philippine Stock Exchange Inc.\", \"Impact Investment Exchange\", \"Orange Bond asset class\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-22",
       "body_text": "MANILA, Philippines — The Philippine Stock Exchange Inc. (PSE) is working with the creator of the Orange Bond asset class to provide new opportunities for investors to direct capital toward supporting women-focused businesses and projects that generate measurable social and environmental impact.\n\nThe PSE signed a memorandum of understanding with Impact Investment Exchange (IIX), a global pioneer in impact investing and creator of the Orange Bond asset class, to strengthen the Philippines’ sustainable finance ecosystem.\n\nIIX and PSE will work together to build market awareness, engage investors and issuers and explore opportunities to integrate Orange Bond principles within the Philippine capital market ecosystem.\n\nThe PSE said the collaboration comes at a time when investors worldwide are increasingly seeking opportunities that combine financial performance with measurable impact.\n\nBy bringing together IIX’s expertise in impact investing and sustainable finance with its leadership in capital market development, the exchange said the partnership aims to support the Philippines’ continued evolution as a leading sustainable finance market in Southeast Asia.\n\nThe partnership will advance awareness of Orange Bonds and Orange Loans, innovative financial instruments that can channel capital to women-owned and women-impacted small and medium enterprises, reinforce community resilience and support the country’s climate and development priorities.\n\nPSE president and CEO Ramon Monzon said the collaboration with IIX serves as an important step toward bringing the Orange Movement to the Philippine capital market.\n\nLed by IIX, the Orange Movement is a global movement that catalyzes capital to build more inclusive and climate-resilient economies.\n\nIt connects gender equality, community impact and climate action to create measurable outcomes at scale through innovative financial instruments, data-driven frameworks and ecosystem partnerships.\n\nNow spanning more than 60 countries, the movement seeks to mobilize $15 billion by 2030 to benefit 150 million women, girls and underserved communities.\n\n“With the fixed income market now integrated into PSE following its acquisition of Philippine Dealing and Exchange Corp., we see an opportunity to promote greater awareness of gender-responsive and climate-smart financing and explore the integration of Orange Bond principles into the fixed-income market, with the potential to extend these principles to the equities market eventually,” Monzon said.\n\nMonzon said the initiative reflects the PSE’s commitment to building a more inclusive and sustainable Philippine capital market.\n\nHe said the partnership aims to encourage listed companies to recognize the business value of advancing gender equality and sustainable development.\n\n“By demonstrating how these principles can be incorporated into business strategies, we can help generate long-term value for companies and investors while also creating opportunities for investors to support businesses that contribute to social objectives and the United Nations Sustainable Development Goals,” Monzon said.\n\nAs part of the collaboration, PSE joins a growing global coalition of financi",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"PSE与IIX合作推动可持续融资，提供支持女性企业的投资机会\", \"Orange Bond和Orange Loans是创新金融工具，旨在促进性别平等和气候行动\", \"合作旨在提升菲律宾可持续金融市场地位，目标是到2030年动员150亿美元资金\", \"IIX的Orange Movement已覆盖60多个国家，目标是到2030年惠及15亿女性和弱势群体\"]",
       "resolved_url": "",
       "body_zh": "马尼拉，菲律宾 — 菲律宾证券交易所（PSE）正与橙色债券资产类别的创造者合作，为投资者提供新的机会，将资本导向支持女性导向的企业和项目，这些项目能够产生可量化的社会和环境影响。\n\nPSE 与全球影响力投资先驱、橙色债券资产类别的创造者 Impact Investment Exchange (IIX) 签署了谅解备忘录，以加强菲律宾的可持续融资生态系统。\n\nIIX 和 PSE 将共同努力提高市场意识，吸引投资者和发行人，并探索将橙色债券原则整合到菲律宾资本市场生态系统的机会。\n\nPSE 表示，此次合作正值全球投资者越来越寻求将财务表现与可量化的影响力相结合的机会之时。\n\n通过将 IIX 在影响力投资和可持续融资方面的专长与其在资本市场发展方面的领导地位相结合，交易所表示，此次合作旨在支持菲律宾作为东南亚领先可持续金融市场之一的持续发展。\n\n此次合作将推动橙色债券和橙色贷款的意识，这些创新的金融工具可以引导资本流向女性拥有的和女性影响的小型和中型企业，增强社区韧性，并支持该国的气候和发展优先事项。\n\n菲律宾证券交易所总裁兼首席执行官拉蒙·蒙松表示，与IIX的合作是将橙色运动引入菲律宾资本市场的重要一步。\n\n橙色运动由IIX领导，是一个全球运动，旨在通过创新的金融工具、数据驱动的框架和生态系统合作伙伴关系，促进包容性和气候适应型经济的发展。\n\n该运动将性别平等、社区影响和气候行动联系起来，通过创新的金融工具、数据驱动的框架和生态系统合作伙伴关系，实现大规模可衡量的结果。\n\n目前，该运动已覆盖超过60个国家，目标是在2030年前动员1500亿美元，惠及1.5亿女性、女孩和边缘化社区。\n\n“随着固定收益市场在菲律宾证券交易所收购菲律宾交易和结算公司后被整合进来，我们看到了推广性别响应型和气候智能型融资意识的机会，并探索将橙色债券原则整合到固定收益市场的可能性，最终可能将这些原则扩展到股票市场。”蒙松表示。\n\n蒙松表示，该倡议反映了菲律宾证券交易所致力于构建一个更加包容和可持续的菲律宾资本市场。",
       "tags": [
@@ -1338,10 +1264,10 @@
       "sentiment_score": 0.3,
       "policy_flag": false,
       "entities_json": "[\"Globe Telecom Inc.\", \"Froilan Castelo\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-22",
       "body_text": "MANILA, Philippines — Globe Telecom Inc.’s legal head is playing a larger role in the telco next year, as he was appointed chief compliance officer to oversee corporate governance and regulatory adherence.\n\nIn a disclosure before the Philippine Stock Exchange, Globe said that its general counsel Froilan Castelo has been appointed chief compliance officer, suceeding Marisalve Ciocson-Co who is retiring telco effective Jan. 31, 2027.\n\nCastelo has been working for Globe for over 28 years now, and he has been its general counsel for nearly 16 years. Castelo brings with him expertise on connectivity laws, having been Globe’s first line of defense on important legislation.\n\nCastelo developed Globe’s position on telco laws like Republic Act 11934, or SIM Registration Act, and RA 12234, or the Konektadong Pinoy Act. He also serves as president of the Philippine Chamber of Telecommunication Operators.\n\nFurther, Castelo led Globe’s initiatives in fighting text scams at their height in 2023, and was one of the first to disclose how digital fraud moved to chat apps.\n\nCastelo’s stint as chief compliance officer will begin on Feb. 1, 2027, taking over a position held by Ciocson-Co, who is retiring after 26 years with Globe to pursue personal interests.\n\nAs chief compliance officer, Ciocson-Co made Globe a national and regional leader on corporate governance, having pushed for stronger blackout periods and wider whistleblower reporting.\n\nCiocson-Co also sought the appointment of more female directors in Globe to balance the gender representation.\n\nShe also worked on mergers and acquisitions, including tower sales that built up Globe’s position in the telco industry.\n\nHer efforts were recognized locally and globally, with Globe being named one of the best public firms in Southeast Asia by the ASEAN Corporate Governance Conference and Awards in 2025. In October, Globe won five Golden Arrow Awards for excellence in corporate governance.\n\nCiocson-Co was included in 2023 and 2024 on the GC Powerlist that covers the most influential in-house lawyers.\n\nGlobe is grateful to Ciocson-Co for steering its legal team and strengthening corporate governance in a time when policies are changing every now and then.\n\nPhilstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. With your meaningful insights, help shape the stories that can shape the country. Sign up now!",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"Globe任命Froilan Castelo为新合规负责人，接替即将退休的Marisalve Ciocson-Co\", \"Castelo拥有28年Globe工作经验，曾主导多项重要立法\", \"Ciocson-Co在公司治理方面成绩显著，推动了更严格的内幕交易期和更广泛的举报人报告制度\"]",
       "resolved_url": "",
       "body_zh": "",
       "tags": [
@@ -1395,12 +1321,12 @@
       "sentiment_score": 0.3,
       "policy_flag": false,
       "entities_json": "[\"Meralco\", \"NAIA\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-22",
       "body_text": "MANILA, Philippines — Manila Electric Company (Meralco) has energized its new gas-insulated switchgear (GIS) substation to provide reliable power to the Ninoy Aquino International Airport (NAIA).\n\nIn a statement, Meralco said it energized its 115-kilovolt–34.5 kV GIS substation on Dec. 16 to support the ‘existing NAIA-3 substation and strengthen the airport’s reliability, redundancy and capacity to meet future requirements.\n\nThe new facility is part of Meralco and the New NAIA Infra Corp. (NNIC)’s partnership to improve the international airport’s power infrastructure.\n\nThe company is also looking to upgrade NAIA’s power distribution network by conducting feeder enhancements, underground conversion initiatives and related line relocation works.\n\n“Since we started this initiative in 2024, our collaboration has continued to grow, anchored in a shared commitment to developing critical infrastructure and supporting the country’s progress,” Meralco executive vice president and COO Ronnie Aperocho said.\n\nAperocho said the projects demonstrate how the groups can combine their expertise and resources to develop reliable energy infrastructure that supports economic growth and national development.\n\nMeralco’s subsidiary, Meralco Energy Inc., also handles the airport’s uninterruptible power supply system electrical operations and maintenance and load-side reliability initiatives.\n\nThe company said these initiatives would improve reliability, lessen disruptions and ensure smooth airport operations.\n\n“San Miguel and Meralco may have our respective business interests, but there is so much more we can accomplish, and at a much faster pace, by working together. At the end of the day, we serve the same country and the same Filipino people,” NNIC vice president Cecile Ang said.\n\nPhilstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. With your meaningful insights, help shape the stories that can shape the country. Sign up now!",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"Meralco启用NAIA新变电站，提升机场电力可靠性\", \"新GIS变电站支持现有NAIA-3变电站，增强机场电力冗余和未来需求\", \"Meralco与NNIC合作升级NAIA电力基础设施，包括馈线增强和地下转换项目\"]",
       "resolved_url": "",
-      "body_zh": "",
+      "body_zh": "菲律宾马尼拉——马尼拉电力公司（Meralco）已启用新的气体绝缘开关设备（GIS）变电站，为尼诺·阿基诺国际机场（NAIA）提供可靠的电力供应。\n\n在一份声明中，Meralco 表示，该公司于12月16日启用了115千伏-34.5千伏的GIS变电站，以支持现有的NAIA-3变电站，并增强机场的可靠性和冗余性，以满足未来的需求。\n\n该新设施是Meralco与新NAIA基础设施公司（NNIC）合作改善国际机场电力基础设施的一部分。\n\n该公司还计划通过进行馈线增强、地下转换项目及相关线路迁移工作来升级NAIA的电力分配网络。\n\n“自2024年我们启动这一倡议以来，我们的合作一直在不断增长，基于共同致力于发展关键基础设施和支持国家进步的承诺，”Meralco 执行副总裁兼首席运营官罗尼·阿波罗科表示。\n\n阿波罗科表示，这些项目展示了这些集团如何结合各自的专长和资源，开发可靠的能源基础设施，以支持经济增长和国家发展。\n\nMeralco 的子公司 Meralco Energy Inc. 负责管理机场的不间断电源系统电气操作和维护以及负载侧可靠性项目。\n\n该公司表示，这些项目将提高可靠性，减少中断，并确保机场运营顺畅。\n\n‘圣米格尔和 Meralco 可能各自有各自的商业利益，但通过合作，我们可以取得更多的成果，并且速度更快。毕竟，我们服务于同一个国家和同一个菲律宾人民，’NNIC 副总裁 Cecile Ang 说。\n\nPhilstar.com 是网络空间上最具活力、最具见解、最具辨别力的读者社区之一。凭借您的深刻见解，帮助塑造可能影响国家的新闻故事。现在就注册！']}\nissance\nassistant {\n\n{'paragraphs_zh': ['Meralco 的子公司 Meralco Energy Inc. 负责管理机场的不间断电源系统电气操作和维护以及负载侧可靠性项目。', '该公司表示，这些项目将提高可靠性，减少中断，并确保机场运营顺畅。', '‘圣米格尔和 Meralco 可能各自有各自的商业利益，但通过合作，我们可以取得更多的成果，并且速度更快。毕竟，我们服务于同一个国家和同一个菲律宾人民，’NNIC 副总裁 Cecile Ang 说。', 'Philstar.com 是网络空间上最具活力、最具见解、最具辨别力的读者社区之一。凭借您的深刻见解，帮助塑造可能影响国家的新闻故事。现在就注册！']}",
       "tags": [
         "Meralco",
         "NAIA"
@@ -1452,10 +1378,10 @@
       "sentiment_score": 0.3,
       "policy_flag": false,
       "entities_json": "[\"JCR\", \"Security Bank Corp.\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-22",
       "body_text": "MANILA, Philippines — Japan Credit Rating Agency (JCR) has affirmed the investment-grade credit rating of Security Bank Corp., citing the lender’s focus on profitability and its strategic importance to Japanese financial giant Mitsubishi UFJ Financial Group (MUFG).\n\nThe Japanese debt watcher maintained the bank’s long-term foreign currency issuer rating, which measures its ability to meet financial obligations in foreign currencies, at A- with a stable outlook. A stable outlook indicates that the rating is unlikely to change in the near term.\n\nIn its Dec. 17 assessment, JCR expressed confidence that Security Bank’s renewed focus on profitability would support its financial performance over the medium term despite challenging economic conditions.\n\nThe lender unveiled a three-year strategic plan in August that places greater emphasis on risk-adjusted returns, or the earnings generated relative to the risks taken by the bank.\n\nJCR noted that Security Bank’s pre-provision profit, which measures earnings before setting aside funds for potential loan losses, rose by 11.9 percent year-on-year in the first nine months.\n\nThe growth was driven by an improvement in net interest margins, a measure of how much a bank earns from lending and other interest-bearing assets after accounting for funding costs, alongside an increase in low-cost deposits.\n\nThe debt watcher also cited the lender’s more cautious approach to extending loans as it manages the risk of borrowers failing to meet their obligations.\n\nJCR said Security Bank maintained sound liquidity and stable capital levels. Its common equity tier 1 ratio, which measures the bank’s highest-quality capital relative to its risk-weighted assets, improved to 12.4 percent as of end-September.\n\nThe rating affirmation also took into account Security Bank’s role in MUFG’s Asian operations. MUFG Bank, Japan’s largest bank, owns a 20-percent stake in the Philippine lender.\n\nThe two financial institutions have deepened their ties through investments and business partnerships involving Home Credit Philippines and Mitsubishi Motors Finance Philippines.\n\nTotal assets of Security Bank stood at P1.23 trillion as of end-September, with a nationwide network of 397 branches and 699 automated teller and other cash-handling machines.\n\nThe lender also holds a Baa2 investment-grade credit rating with a stable outlook from Moody’s Ratings.\n\nPhilstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. With your meaningful insights, help shape the stories that can shape the country. Sign up now!",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"JCR维持Security Bank A-评级，强调其盈利重点和与MUFG的合作关系\", \"银行的长期外币发行人评级维持在A-，展望稳定\", \"银行的预拨准备金前利润同比增长11.9%，净利息收益率和低成本存款增加\"]",
       "resolved_url": "",
       "body_zh": "菲律宾马尼拉——日本信用评级机构（JCR）维持了Security Bank Corp.的投资级信用评级，指出该银行专注于盈利能力，并且对日本金融巨头三菱UFJ金融集团（MUFG）的战略重要性。\n\n这家日本债务观察机构维持了该银行的长期外币发行人评级，该评级衡量的是其在外汇中履行财务义务的能力，评级为A-，展望稳定。稳定的展望表明，在短期内评级不太可能发生变化。\n\n在12月17日的评估中，JCR表示有信心认为，Security Bank重新专注于盈利能力将支持其在未来中期的财务表现，尽管面临严峻的经济条件。\n\n该银行于8月公布了三年战略计划，更加侧重于风险调整后的回报，即银行从贷款和其他有息资产中获得的收益与其承担的风险之间的比率。\n\nJCR指出，Security Bank在拨备前利润（衡量在拨出资金以应对潜在贷款损失之前的收益）在前九个月同比增长了11.9%。\n\n这一增长是由净利息收益率的改善推动的，净利息收益率衡量的是银行在扣除资金成本后从贷款和其他有息资产中获得的收益，同时低成本存款也有所增加。\n\n债务观察机构还指出，该贷款机构在管理借款人未能履行义务的风险时采取了更为谨慎的贷款发放方式。\n\nJCR 表示，Security Bank 维持了良好的流动性以及稳定的资本水平。截至第三季度末，其普通股一级资本比率（衡量银行最高质量资本与风险加权资产之比）提高至 12.4%。\n\n评级确认还考虑了 Security Bank 在 MUFG 亚洲运营中的角色。MUFG 银行，日本最大的银行，持有这家菲律宾贷款机构 20% 的股份。\n\n这两家金融机构通过投资和业务合作伙伴关系加深了联系，涉及 Home Credit Philippines 和三菱汽车金融菲律宾公司。\n\n截至第三季度末，Security Bank 的总资产为 1.23 兆菲律宾比索，拥有 397 家遍布全国的分行和 699 台自动柜员机及其他现金处理设备。\n\n该贷款机构还持有穆迪评级的 Baa2 投资级信用评级，展望稳定。",
       "tags": [
@@ -1485,6 +1411,62 @@
       "local_image": "images/9a7ec4dba655f9d6.jpg"
     },
     {
+      "id": "603d28e06cf0bb47",
+      "url": "https://bworldonline.com/spotlight/2026/12/22/802787/globe-platinum-redefines-premium-mobile-plans-with-travel-technology-and-lifestyle-benefits/",
+      "source_id": "bworld_en",
+      "source_name": "BusinessWorld PH",
+      "lang": "en",
+      "raw_title": "Globe Platinum redefines premium mobile plans with travel, technology, and lifestyle benefits",
+      "raw_summary": "From unlimited connectivity and priority care to annual flagship upgrades and wellness perks, Globe Platinum brings premium value…",
+      "image_url": "https://bworldonline.com/wp-content/uploads/2026/09/Globe-Facade-300x200.jpg",
+      "published_at": "2026-12-22T02:29:17+00:00",
+      "fetched_at": "2026-12-22T03:33:33.985132+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "Globe Platinum重新定义高端移动套餐",
+      "summary": "Globe Platinum推出高端移动套餐，提供无限连接、优先网络访问、专属客户服务等",
+      "importance": 3,
+      "tags_json": "[\"Globe Platinum\"]",
+      "shock_level": "low",
+      "sentiment": "positive",
+      "sentiment_score": 0.7,
+      "policy_flag": false,
+      "entities_json": "[\"Globe Platinum\"]",
+      "first_shown_date": null,
+      "body_text": "The expectations of premium mobile customers are evolving. Beyond reliable connectivity and access to the latest devices, customers increasingly value convenience, personalized service, and benefits that complement their lifestyles.\n\nGlobe Platinum is responding to these changing needs by bringing together unlimited connectivity, priority network access, dedicated customer care, device upgrades, and a growing portfolio of travel and lifestyle privileges within its mobile offerings.\n\n“Our customers expect connectivity and service that keep pace with their lives,” said Mark Pasaylo, Head of Globe Platinum. “We know our customers rely on us every day, which is why we are focused on making every touchpoint of the Platinum experience faster, more responsive, and effortless. Our commitment is to take care of the details behind the scenes so our customers have the peace of mind to focus on what matters most.”\n\nAt its core, Globe Platinum gives customers the freedom to stay connected without constantly thinking about data limits. Platinum GPlans offer true unlimited mobile data, alongside unlimited calls and texts to all networks and landlines nationwide, with customers also benefiting from Globe Priority Network access.\n\nThrough Globe Starlink, Platinum customers can extend their connectivity beyond the reach of mobile towers. The latest Platinum GPlan offerings include complimentary satellite-to-mobile connectivity, with unlimited satellite texts and data under applicable plans. This provides customers an additional connectivity option when conventional mobile coverage is unavailable.\n\nA Lifestyle That Goes Beyond Mobile\n\nGlobe Platinum’s value also extends beyond connectivity through a growing portfolio of travel, dining, retail, wellness, entertainment, and lifestyle privileges. Customers can enjoy local airport lounge access, selected DragonPass international lounge benefits, and curated offers across partner brands and experiences.\n\nThe proposition is also evolving with how affluent Filipinos increasingly define value. In 2026, Globe introduced Platinum GPlans with Philippine Airlines Mabuhay Miles, a first-to-market innovation in the Philippines that integrates airline miles into select postpaid plans. The offering allows customers to earn miles every month as part of their mobile subscription, giving them greater flexibility in choosing plans that align with their preferences for devices, connectivity, or travel.\n\nKeeping Pace with the Latest Technology\n\nThrough Flagship Forever, eligible Platinum customers can upgrade to the latest flagship device annually without waiting for a full contract cycle. The program also includes device protection through Gadget Xchange, helping customers protect their devices against loss, theft, and damage, subject to applicable terms and conditions.\n\nThese benefits reflect Globe Platinum’s focus on simplifying the ownership experience, from accessing the latest technology to protecting customers’ devices.\n\nPremium Value, Felt in Everyday Life\n\nThrough its evolving portfolio of services and privileges, Globe Platinum is redefining what customers can expect from a premium mobile subscription, making connectivity",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "高端移动客户的期望正在发生变化。除了可靠的连接和最新的设备外，客户现在更加重视便利性、个性化服务以及能够补充其生活方式的福利。\n\nGlobe Platinum 正在通过整合无限连接、优先网络访问、专属客户服务、设备升级以及不断扩大的旅行和生活方式特权组合来回应这些变化的需求，将其移动服务提升到一个新的水平。\n\n‘我们的客户期望与他们的生活同步的连接和服务，’Globe Platinum 的负责人 Mark Pasaylo 表示，‘我们知道客户每天都依赖我们，这就是为什么我们专注于使 Platinum 体验的每一个接触点更快、更响应、更轻松。我们致力于在幕后处理细节，让客户能够专注于最重要的事情。’\n\nGlobe Platinum 的核心在于让客户在不断连接的同时无需担心数据限制。Platinum GPlan 提供真正的无限移动数据，以及全国范围内所有网络和固定电话的无限通话和短信，客户还可以享受 Globe 优先网络的接入。\n\n通过 Globe Starlink，Platinum 客户可以将连接扩展到移动塔无法覆盖的区域。最新的 Platinum GPlan 提供免费的卫星到移动连接，适用于相关计划的无限卫星短信和数据。这为当常规移动覆盖不可用时提供了额外的连接选项。\n\n一种超越移动的生活方式\n\nGlobe Platinum的价值还通过不断扩大的旅行、餐饮、零售、健康、娱乐和生活方式特权组合延伸到连接之外。客户可以享受本地机场休息室的使用权、部分DragonPass国际休息室的福利，以及与合作伙伴品牌和体验相关的精选优惠。\n\n这一提议也在随着菲律宾富裕人士对价值定义的变化而演变。2026年，Globe推出了与菲律宾航空Mabuhay Miles结合的Platinum GPlans，这是菲律宾市场上的首创，将航空里程融入了部分后付费计划中。这一提供允许客户每月通过移动订阅赚取里程，从而在选择符合其设备、连接或旅行偏好的计划时获得更大的灵活性。\n\n紧跟最新技术的步伐\n\n通过Flagship Forever计划，符合条件的Platinum客户可以每年升级到最新的旗舰设备，无需等待完整的合同周期。该计划还包括通过Gadget Xchange提供的设备保护服务，帮助客户保护其设备免受丢失、盗窃和损坏的影响，具体条款和条件适用。\n\n这些福利反映了Globe Platinum专注于简化拥有体验，从获取最新技术到保护客户的设备。\n\n高端价值，体现在日常生活中",
+      "tags": [
+        "Globe Platinum"
+      ],
+      "entities": [
+        "Globe Platinum"
+      ],
+      "detail_points": [
+        "Globe Platinum推出全新高端移动套餐，提供无限数据、优先网络接入和个性化服务，满足客户不断变化的需求。",
+        "套餐包括无限移动数据、全国范围内无限通话和短信、优先网络访问以及旅行和生活方式特权。",
+        "通过Globe Starlink，铂金客户可享受卫星连接服务，提供额外的网络覆盖选项。",
+        "铂金套餐还提供机场贵宾室、国际贵宾室和精选品牌优惠等额外福利。"
+      ],
+      "direct_url": "https://bworldonline.com/spotlight/2026/12/22/802787/globe-platinum-redefines-premium-mobile-plans-with-travel-technology-and-lifestyle-benefits/",
+      "related_sources": [
+        {
+          "source_name": "BusinessWorld PH",
+          "url": "https://bworldonline.com/spotlight/2026/12/22/802787/globe-platinum-redefines-premium-mobile-plans-with-travel-technology-and-lifestyle-benefits/"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "603d28e06cf0bb47"
+      ],
+      "local_image": "images/603d28e06cf0bb47.jpg"
+    },
+    {
       "id": "fa6f6d44b2c20ea0",
       "url": "https://bworldonline.com/special-features/2026/12/22/802550/keeping-the-christmas-spirit-alive/",
       "source_id": "bworld_en",
@@ -1509,10 +1491,10 @@
       "sentiment_score": 0.7,
       "policy_flag": false,
       "entities_json": "[]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-22",
       "body_text": "Despite economic pressures it faced in previous months, the Christmas season remains one of the most anticipated occasions in the Philippines, with Filipinos finding more ways to uphold traditions and celebrate with family and friends.\n\nThe same enduring enthusiasm for Christmas also sustains activity across the retail and hospitality industries, as businesses prepare experiences that cater to consumers’ holiday traditions and spending preferences.\n\nShopping centers, for instance, create elaborate Christmas displays and themed environments that encourage families to visit, while retailers introduce seasonal promotions and gift selections to accommodate holiday shoppers.\n\nHospitality businesses, meanwhile, focus on making holiday gatherings more accessible and memorable through festive dining programs, seasonal menus, accommodation packages, and yearend entertainment.\n\nRestaurants and hotels prepare Christmas buffets featuring Filipino favorites, while specialty dining establishments introduce limited-time menus for Christmas Eve and Christmas Day. Some also organize dedicated Noche Buena services and New Year’s Eve celebrations to accommodate groups looking for venues to spend the holidays.\n\nShopping has long been associated with the Filipino Christmas season. Gift-giving remains an important tradition, with families and friends preparing presents for loved ones, exchanging gifts during gatherings, and purchasing items for Christmas celebrations.\n\nSuch traditions create an opportunity for retail businesses to make holiday shopping an experience in itself. Mall decorations and themed shopping environments can contribute to the festive atmosphere, giving shoppers another reason to visit commercial establishments during the season.\n\nSelected malls have also incorporated caroling performances, choral concerts, pet activities, adoption drives, and community initiatives into their programs. These activities provide opportunities to attract different audiences, including families with children, groups of friends, and pet owners, while making holiday visits more engaging.\n\nIn addition, seasonal promotions and shopping campaigns add to the retail experience. Consumers preparing for Christmas may look for gifts, clothing, household items, and other purchases for their celebrations. Hence, promotions can help shoppers manage their holiday spending.\n\nConvenience adds another consideration as consumers manage their Christmas shopping. Extended mall operating hours provide shoppers with additional time to complete their purchases, while online shopping platforms and digital payment options offer alternatives for those who prefer to avoid crowded commercial areas.\n\nIn 2025, Visa Consulting and Analytics reported that local card transactions reached their highest level on Dec. 23, indicating that many consumers still make purchases close to Christmas Eve. The findings illustrate the importance of providing accessible shopping options throughout the season, particularly during the final days of holiday preparations.\n\nMeanwhile, traditional Christmas markets and bazaars retain their appeal, particularly for shoppers looking for distinctive gifts and locally ma",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"零售和酒店业为节日准备了特别活动和促销\", \"家庭和朋友通过购物和聚餐庆祝圣诞节\"]",
       "resolved_url": "",
       "body_zh": "尽管菲律宾在前几个月面临经济压力，但圣诞节仍然是最受期待的节日之一，菲律宾人想方设法延续传统并和家人朋友一起庆祝节日。\n\n同样的圣诞节热情也维持了零售和旅游业的活动，企业准备了一系列符合消费者节日传统和消费偏好的体验活动。\n\n例如，购物中心会布置精美的圣诞装饰和主题环境，鼓励家庭前来参观，而零售商则推出季节性促销和礼品选择，以满足节日购物者的需求。\n\n与此同时，旅游业专注于通过节日餐饮计划、季节性菜单、住宿套餐和年末娱乐活动，使节日聚会更加便捷和难忘。\n\n餐馆和酒店准备了包含菲律宾传统菜肴的圣诞自助餐，而特色餐饮场所则推出了限时菜单，以满足平安夜和圣诞节的顾客需求。一些场所还组织了专门的Noche Buena服务和跨年庆祝活动，以满足希望在节日中聚会的团体。\n\n购物长期以来与菲律宾的圣诞节紧密相关。送礼仍然是一个重要传统，家庭和朋友为亲人准备礼物，在聚会中交换礼物，并购买节日庆祝所需的物品。\n\n这些传统为零售业提供了机会，使节日购物成为一种独特的体验。商场的装饰和主题购物环境可以营造节日氛围，促使消费者在节日期间访问商业场所。\n\n一些商场还将其计划融入了唱诗表演、合唱音乐会、宠物活动、领养活动和社区倡议。这些活动为吸引不同类型的观众提供了机会，包括有孩子的家庭、朋友团体和宠物主人，同时使节日访问更加有趣。\n\n此外，季节性促销和购物活动也增加了零售体验。准备圣诞节的消费者可能会寻找礼物、服装、家居用品和其他庆祝所需的物品。因此，促销可以帮助消费者管理他们的节日开支。\n\n便利性也成为消费者管理圣诞节购物的一个考虑因素。延长商场营业时间为消费者提供了更多时间来完成购物，而在线购物平台和数字支付选项则为那些希望避免拥挤商业区的人提供了替代方案。\n\n2025年，Visa咨询与分析报告指出，当地信用卡交易在12月23日达到了最高水平，表明许多消费者仍然在接近平安夜时进行购物。这一发现强调了在整个季节提供便捷购物选项的重要性，尤其是在节日准备的最后几天。\n\n与此同时，传统的圣诞市场和集市仍然具有吸引力，特别是对于寻找独特礼物和本地制作商品的购物者而言。",
       "tags": [
@@ -1561,10 +1543,10 @@
       "sentiment_score": 0.8,
       "policy_flag": false,
       "entities_json": "[]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-22",
       "body_text": "Mynt, the parent company of GCash, has earned 20 awards and recognitions from local, regional, and international organizations, underscoring its leadership in workplace excellence, fintech innovation, diversity and inclusion, and community development.\n\nThe honors include citations from major award-giving bodies such as the Stevie® Awards for Great Employers, the Global Banking & Finance Review Awards 2026, the HR Asia Awards, and the ASEAN Business Awards, where Mynt won the Priority Integration Sectors Award for AI & Digital Transformation (Large Category). The company was also recognized for its sustainability and financial inclusion initiatives by the Asia ESG Positive Impact Awards, the Inquirer ESG Edge Impact Awards, the American Chamber of Commerce of the Philippines (AmCham) 2026 Corporate Social Impact Awards, the Bangko Sentral ng Pilipinas (BSP) Financial Health and Inclusion Excellence Awards, and the Bureau of the Treasury.\n\nThe recognition reflects Mynt’s commitment to advancing financial inclusion through technology and innovation, delivering responsive, meaningful digital financial services for Filipinos, while creating opportunities for employees to grow, lead, and thrive within a diverse and inclusive workplace.\n\nAdvancing workplace excellence and employee experience At the Stevie® Awards for Great Employers, GCash earned eight honors for its workplace practices and employee-focused programs: topping the list was its fourth consecutive Gold Award for Employer of the Year in Fintech. Additional Gold awards recognized excellence in recruitment, employee benefits, and financial wellness. GCash also received Silver for Chief Human Resources Officer of the Year, and Bronze citations for Achievement in Organizational Culture and Achievement in Internal Communications.\n\nGCash also earned a Gold Stevie® Award for Technology Breakthrough of the Year in Financial Technology at the Stevie® Awards for Technology Excellence , which combines artificial intelligence with human-centered empathy to improve customer care and support.\n\nAt the HR Asia Awards, GCash was named one of the Best Companies to Work for in Asia for the fourth consecutive year and received the People Transformation Award, a new recognition introduced in 2026. These honors reflect its continued efforts to strengthen employee experience and create opportunities for professional growth and development.\n\nRecognizing fintech innovation and financial inclusion Mynt also received recognition at the Bangko Sentral ng Pilipinas (BSP) Financial Health and Inclusion Excellence Awards, for its efforts in advancing financial well-being and inclusion.\n\nAt the Global Banking & Finance Review Awards 2026, GCash received three titles: Best Digital Wallet Philippines 2026, Best Fintech Company Philippines 2026, and Best Diversity, Equity & Inclusion Initiative in ESG for Women in Tech Philippines 2026. These awards affirm the company’s leadership in digital financial services, fintech innovation, and inclusive workplace practices.\n\nCreating opportunities through inclusion and social impact Mynt’s commitment to advancing financial inclusion also earned recognition at the Asia ESG Positiv",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"Mynt获得多项国际认可\", \"公司赢得20项来自本地、区域和国际组织的奖项\", \"GCash在雇主、金融科技和员工体验方面获得多个奖项\"]",
       "resolved_url": "",
       "body_zh": "Mynt，GCash 的母公司，已从本地、区域和国际组织获得20项奖项和认可，彰显其在职场卓越、金融科技创新、多元化与包容性以及社区发展方面的领导地位。\n\n这些荣誉包括来自主要奖项颁发机构的表彰，如Stevie®最佳雇主奖、全球银行与金融评论奖2026、HR Asia最佳雇主奖和东盟商业奖，其中Mynt获得了人工智能与数字化转型（大型类别）优先整合领域奖。公司还因其可持续性和金融包容性倡议获得了亚洲ESG积极影响奖、Inquirer ESG前沿影响奖、菲律宾美国商会2026企业社会责任影响奖、菲律宾央行金融健康与包容性卓越奖以及财政部的表彰。\n\n这些认可反映了Mynt致力于通过技术和创新推动金融包容性的承诺，为菲律宾人提供响应迅速、有意义的数字金融服务，同时为员工创造成长、领导和在多元包容的工作环境中繁荣的机会。\n\n推动职场卓越和员工体验 在Stevie®最佳雇主奖中，GCash因其职场实践和员工导向的项目获得了八项荣誉：其中最突出的是其连续第四次获得金融科技最佳雇主金奖。此外，金奖还表彰了其在招聘、员工福利和财务健康方面的卓越表现。GCash还获得了年度首席人力资源官银奖，并获得了组织文化成就和内部沟通成就的铜奖。\n\n在Stevie®技术卓越奖中，GCash因其将人工智能与以人为本的同理心相结合的技术突破获得了金奖，这有助于改善客户服务和支持。\n\n在HR Asia最佳雇主奖中，GCash连续第四年被评为亚洲最佳雇主之一，并获得了2026年新设立的员工转型奖。这些荣誉反映了其持续努力加强员工体验并创造职业发展和发展的机会。\n\nMynt在金融科技创新和金融包容性方面获得菲律宾央行（BSP）金融健康与包容性卓越奖的认可，表彰其在提升金融福祉和包容性方面的努力。\n\n在2026年全球银行与金融评论奖中，GCash荣获三项殊荣：菲律宾最佳数字钱包2026、菲律宾最佳金融科技公司2026以及菲律宾ESG领域女性多样性、平等与包容性倡议最佳实践2026。这些奖项肯定了公司在数字金融服务、金融科技创新和包容性工作场所实践方面的领导地位。\n\n通过包容性和社会影响创造机会 Mynt在推动金融包容性方面的承诺也获得了亚洲ESG积极倡议的认可。",
       "tags": [

@@ -3,24 +3,20 @@
   "country_zh": "东帝汶",
   "level": "degraded",
   "level_label": "⚠️ 部分异常",
-  "message": "2 个信源抓取失败（Tatoli 葡文新闻、东帝汶国家通讯社 Tatoli（英文））；今日暂无符合条件的新增事件",
-  "checked_at": "2026-12-22T03:52:51+08:00",
+  "message": "1 个信源抓取失败（东帝汶政府官方门户）",
+  "checked_at": "2026-12-22T11:43:16+08:00",
   "sources_total": 13,
   "sources_failed": [
     {
-      "name": "Tatoli 葡文新闻",
-      "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
-    },
-    {
-      "name": "东帝汶国家通讯社 Tatoli（英文）",
-      "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
+      "name": "东帝汶政府官方门户",
+      "error": "TimeoutError: The read operation timed out"
     }
   ],
   "sources_empty": [
     "中文东帝汶政经快讯"
   ],
-  "curated_count": 0,
+  "curated_count": 2,
   "ai_enabled": true,
-  "ai_processed_this_run": 4,
+  "ai_processed_this_run": 16,
   "fx_ok": true
 }
