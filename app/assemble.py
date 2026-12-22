@@ -16,6 +16,7 @@ import html
 import io
 import json
 import os
+import hashlib
 import shutil
 import sys
 from datetime import datetime, timedelta, timezone
@@ -36,6 +37,8 @@ from config import (
     get_country_site_meta,
     rel_site_href,
 )
+from freshness import batch_id, screen_country
+from pdf_exporter import count_pdf_pages
 from indicators import format_fx_value
 from pdf_exporter import export_html_to_pdf, render_multipage_pdf_html, render_onepage_pdf_html
 from renderer import (
@@ -816,16 +819,18 @@ def assemble_asean(
         c_out = get_country_paths(code, base_dir)["output"]
         news_data = _read_json_safe(c_out / "news.json")
         status_data = _read_json_safe(c_out / "status.json")
-        arts = news_data.get("articles") or []
-        fx = news_data.get("fx") or {}
-        has_pdf = (c_out / "briefing_latest.pdf").is_file()
+        arts, reason, rejected = screen_country(code, news_data, status_data, now)
+        if reason or rejected:
+            print(f"::warning::{code} {reason} 时间异常 {rejected} 条")
+        fx = {} if reason else (news_data.get("fx") or {})
+        has_pdf = not reason and not rejected and bool(news_data.get("pdf")) and (c_out / "briefing_latest.pdf").is_file()
         curated_cnt = len(arts)
         high_cnt = sum(1 for a in arts if a.get("shock_level") == "high")
         total_curated += curated_cnt
         total_high += high_cnt
 
         flagship_fx = _pick_flagship_fx(c, fx)
-        top_headline = arts[0].get("title", "") if arts else ""
+        top_headline = arts[0].get("title", "") if arts else (reason or "当日暂无符合条件的新闻")
         manifest_countries[code] = {
             "code": code,
             "flag": c["flag"],
@@ -834,13 +839,15 @@ def assemble_asean(
             "group": c["group"],
             "currency": c["currency"],
             "output_subdir": c["output_subdir"],
-            "has_data": bool(news_data),
+            "has_data": not reason,
+            "unavailable": reason,
+            "rejected_times": rejected,
             "has_pdf": has_pdf,
             "curated_count": curated_cnt,
             "high_shocks": high_cnt,
             "archive_count": int(news_data.get("archive_count") or 0),
             "generated_at": news_data.get("generated_at", ""),
-            "health": status_data.get("level", "unknown"),
+            "health": "unavailable" if reason else status_data.get("level", "unknown"),
             "top_headline": top_headline,
             "flagship_fx": flagship_fx,
         }
@@ -858,7 +865,8 @@ def assemble_asean(
                 "site_url": country_site_url,
                 "issue_date": day,
                 "output_dir": c_out,
-                "country_cfg": merged_cfg,
+                "country_cfg": base_meta if reason else merged_cfg,
+                "unavailable": reason,
                 "empty_country_label": c["name_zh"],
                 "badge_label": f"东盟11国合集 · {idx_c}/{len(ASEAN_COUNTRIES)}",
             }
@@ -905,6 +913,8 @@ def assemble_asean(
     )
 
     # 2. 合并全东盟 11 国实证事件底表与汇率面板 CSV
+    if batch_id() and not any(v["has_data"] for v in manifest_countries.values()):
+        raise RuntimeError("全部国别产物失效，保留上次发布并停止发信")
     panel_csv, total_panel_events = _merge_panel_events(base_dir)
     (asean_dir / "asean_events_dataset.csv").write_text(panel_csv, encoding="utf-8-sig")
     panel_fx_csv, total_panel_fx = _merge_panel_fx(base_dir)
@@ -932,7 +942,9 @@ def assemble_asean(
     )
     if combined_pdf_ok:
         shutil.copy2(combined_pdf_path, asean_archive_dir / f"{day}_11countries.pdf")
-    has_combined_pdf = combined_pdf_ok or combined_pdf_path.is_file()
+    has_combined_pdf = combined_pdf_ok
+    if not combined_pdf_ok and not skip_pdf:
+        raise RuntimeError("本期合集 PDF 生成失败，停止发布和发信")
 
     # 3B. 生成东盟 11 国联合投行宏观晨报（严格单页 A4 PDF）
     top_regional = _select_regional_top_articles(per_country_articles, limit=24)
@@ -970,11 +982,16 @@ def assemble_asean(
     pdf_ok = False if skip_pdf else export_html_to_pdf(asean_print_html, asean_pdf_path, expected_pages=1)
     if pdf_ok:
         shutil.copy2(asean_pdf_path, asean_archive_dir / f"{day}.pdf")
-    has_asean_pdf = pdf_ok or asean_pdf_path.is_file()
+    has_asean_pdf = pdf_ok
+    if not pdf_ok and not skip_pdf:
+        raise RuntimeError("本期区域单页 PDF 生成失败，停止发布")
 
     # 1. 写入全站 manifest（供 11 国页面左侧边栏实时拉取角标与合集 PDF 路径）
     manifest = {
         "generated_at": dt_cn.isoformat(),
+        "batch_id": batch_id(),
+        "combined_sha256": hashlib.sha256(combined_pdf_path.read_bytes()).hexdigest() if combined_pdf_ok else "",
+        "unavailable": [v["name_zh"] for v in manifest_countries.values() if v["unavailable"]],
         "issue_date": day,
         "total_countries": len(ASEAN_COUNTRIES),
         "total_curated": total_curated,
@@ -994,6 +1011,12 @@ def assemble_asean(
         pdf_ok=has_asean_pdf,
         combined_pdf_ok=has_combined_pdf,
     )
+    if os.environ.get("GITHUB_STEP_SUMMARY") and batch_id():
+        with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as log:
+            print(f"### {day} 国别核查", file=log)
+            for row in manifest_countries.values():
+                print(f"- {row['name_zh']} · {row['curated_count']} 条 · "
+                      f"{row['unavailable'] or row['health']} · 时间异常 {row['rejected_times']} 条", file=log)
     overview_path = asean_dir / "index.html"
     overview_path.write_text(overview_html, encoding="utf-8")
 
@@ -1023,9 +1046,20 @@ def _dispatch_combined_email(base_dir: Path, *, strict: bool = False) -> Dict[st
     pdf_path = output_root / "asean" / "asean_11_countries_latest.pdf"
     manifest = _read_json_safe(output_root / "countries_manifest.json")
     site_url = os.environ.get("SITE_URL", "").strip()
+    payload = pdf_path.read_bytes() if pdf_path.is_file() else b""
+    if (manifest.get("issue_date") != datetime.now(TZ_CN).date().isoformat()
+            or (batch_id() and batch_id() != manifest.get("batch_id"))
+            or not manifest.get("total_curated")
+            or manifest.get("combined_sha256") != hashlib.sha256(payload).hexdigest()
+            or count_pdf_pages(payload) != len(ASEAN_COUNTRIES)):
+        raise RuntimeError("附件日期、批次、内容或页数无效，取消发信")
     res = send_asean_combined_email(pdf_path=pdf_path, manifest=manifest, site_url=site_url)
-    print(f"[📧 邮件推送] {res.get('status')}: {res.get('message', '')}")
-    if strict and res.get("status") == "failed":
+    receipt = f"邮件 {manifest['issue_date']} · SMTP {res.get('status')} · SHA256 {manifest['combined_sha256']}"
+    print(receipt)
+    if os.environ.get("GITHUB_STEP_SUMMARY"):
+        with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as log:
+            print(receipt, file=log)
+    if strict and res.get("status") != "sent":
         raise SystemExit(1)
     return res
 

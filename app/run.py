@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""东盟 11 国金融实证政经简报 — 单国/全东盟一键抓取、5 维实证分类、左侧国家导航网页、单页 PDF 与面板 CSV。"""
+"""东盟 11 国金融实证政经简报 — 单国/全东盟一键抓取、七类国别动态、左侧国家导航网页、单页 PDF 与面板 CSV。"""
 
 from __future__ import annotations
 
@@ -250,7 +250,9 @@ def run_pipeline(
         fx_label = f"{fx.get('source', '')} {fx.get('as_of', '')}".strip() if fx else "暂不可用"
         print(f"{prefix} [5/6] 汇率指标 ({COUNTRY_CONFIG.get('currency')}): {fx_label}")
 
-        all_events = store.get_all_relevant_events(limit=2000)
+        if datetime.now(TZ_CN).date().isoformat() != issue_date:
+            raise RuntimeError("采集跨越北京时间午夜，须重新生成本期简报")
+        all_events = store.get_all_relevant_events(limit=-1)
         country_site_url = _resolve_country_site_url(os.environ.get("SITE_URL", ""), code)
         paths = write_outputs(
             out_dir,
@@ -401,7 +403,7 @@ def main() -> None:
             if len(codes) == 1 and args.strict:
                 sys.exit(2)
 
-    if args.assemble or len(codes) > 1 or (OUTPUT_DIR / "asean").exists():
+    if args.assemble or len(codes) > 1 or (not os.getenv("BRIEF_BATCH") and (OUTPUT_DIR / "asean").exists()):
         try:
             from assemble import assemble_asean
             assemble_asean(BASE_DIR, skip_pdf=args.skip_pdf)

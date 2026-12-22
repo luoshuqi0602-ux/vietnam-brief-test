@@ -3015,10 +3015,12 @@ def write_outputs(
         output_dir=output_dir,
     )
     print_html_path.write_text(print_html_text, encoding="utf-8")
-    pdf_ok = False if skip_pdf else export_html_to_pdf(print_html_path, latest_pdf_path)
+    pdf_ok = False if skip_pdf else export_html_to_pdf(print_html_path, latest_pdf_path, expected_pages=1)
     if pdf_ok:
         shutil.copy2(latest_pdf_path, archive_pdf_path)
-    has_latest_pdf = pdf_ok or latest_pdf_path.is_file()
+    has_latest_pdf = pdf_ok
+    if not pdf_ok and not skip_pdf:
+        latest_pdf_path.unlink(missing_ok=True)
     has_arch_pdf = pdf_ok or archive_pdf_path.is_file()
 
     pdf_dl_name = f"{active_zh}政经简报_{day}.pdf"
@@ -3058,6 +3060,7 @@ def write_outputs(
         json.dumps(
             {
                 "generated_at": dt_cn.isoformat(),
+                "batch_id": os.environ.get("BRIEF_BATCH", ""),
                 "country": dict(COUNTRY_CONFIG),
                 "mode": "llm" if llm_enabled else "heuristic",
                 "sources": source_report,

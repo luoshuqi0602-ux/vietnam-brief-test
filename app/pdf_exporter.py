@@ -417,6 +417,7 @@ def _render_sheet_html(
     total_pages: int = 1,
     badge_label: str = "每日国别简报",
     single_page_ids: bool = False,
+    unavailable: str = "",
 ) -> Tuple[str, str]:
     """渲染单张 A4 投行晨报 `.sheet` 区块（供单页与 11 国多页合集共用）。"""
     cfg = country_cfg or COUNTRY_CONFIG
@@ -442,10 +443,11 @@ def _render_sheet_html(
 
     if n == 0:
         density_cls = "tier-empty"
+        message = unavailable or f"今日暂无符合筛选条件的新增{country_zh}国别动态。"
         content_html = (
             '<div class="empty-box">'
             '<div class="empty-kicker">STRICT SAME-DAY BRIEFING · 严格自然日模式</div>'
-            f"<p>今日暂无符合筛选条件的新增{html.escape(country_zh)}国别动态。</p>"
+            f"<p>{html.escape(message)}</p>"
             '<p class="empty-sub">系统仅收录当日有效事件，不混入往日旧闻，可访问在线互动终端查阅往期存档。</p>'
             "</div>"
         )
@@ -553,7 +555,7 @@ def _render_sheet_html(
     </main>
 
     <footer class="foot">
-      <div class="foot-left">点击标题可跳转网站免翻墙读中文全文 · {footer_note}</div>
+      <div class="foot-left">点击标题查看详情，译文以来源可用性为准 · {footer_note}</div>
       <div class="foot-right">{footer_right_site}v{APP_VERSION} · {page_num}/{total_pages}</div>
     </footer>
   </div>"""
@@ -1344,6 +1346,7 @@ def render_multipage_pdf_html(
             total_pages=total,
             badge_label=str(spec.get("badge_label") or f"东盟{total}国合集 · {idx}/{total}"),
             single_page_ids=False,
+            unavailable=spec.get("unavailable", ""),
         )
         sheet_parts.append(sheet_html)
     return _render_pdf_document_html(

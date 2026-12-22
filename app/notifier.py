@@ -338,7 +338,7 @@ def build_asean_combined_email_message(
     </div>
     <div style="padding:18px 22px">
       <div style="margin-bottom:14px;font-size:13.5px;color:#334155">
-        今日 11 国共精选 <strong style="color:#0F223D">{total_curated}</strong> 条动态，其中高冲击事件 <strong style="color:#9E1B32">{total_high}</strong> 条。点击附件 PDF 内任意新闻标题可直达网站免翻墙阅读中文全文。
+        今日 11 国共精选 <strong style="color:#0F223D">{total_curated}</strong> 条动态，其中高冲击事件 <strong style="color:#9E1B32">{total_high}</strong> 条。点击附件标题查看详情，正文和译文以来源可用性为准。
       </div>
       <table style="width:100%;border-collapse:collapse;font-size:13px;border:1px solid #E2E8F0">
         <thead>
@@ -363,6 +363,8 @@ def build_asean_combined_email_message(
 </html>"""
 
     msg = EmailMessage()
+    if manifest.get("unavailable"):
+        subject = "【未更新：" + "、".join(manifest["unavailable"]) + "】" + subject
     msg["Subject"] = subject
     # 使用标准 Address 对象：发往 SMTP 线上自动编码为未加引号的 RFC-2047 ASCII 显示名 + 精确授权账号地址，兼容 QQ/163 SMTP
     msg["From"] = Address("东盟11国每日简报", addr_spec=sender_user)
@@ -431,7 +433,9 @@ def send_asean_combined_email(
             server.ehlo()
         try:
             server.login(user, password)
-            server.send_message(msg, from_addr=user, to_addrs=to_list)
+            refused = server.send_message(msg, from_addr=user, to_addrs=to_list)
+            if refused:
+                return {"status": "failed", "message": f"SMTP 拒收 {len(refused)} 个地址，请检查投递记录"}
         finally:
             try:
                 server.quit()

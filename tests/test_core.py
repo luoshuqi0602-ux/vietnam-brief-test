@@ -284,7 +284,7 @@ class EndToEndOfflineTests(unittest.TestCase):
                 ("Vietnam Navy unveils defense equipment at International Defense Expo", "military"),
             ]
             tz_cn = timezone(timedelta(hours=8))
-            day1_dt = datetime.now(tz_cn).replace(hour=12, minute=0, second=0, microsecond=0)
+            day1_dt = (datetime.now(tz_cn) - timedelta(days=1)).replace(hour=12, minute=0, second=0, microsecond=0)
             day1 = day1_dt.strftime("%Y-%m-%d")
             day2 = (day1_dt + timedelta(days=1)).strftime("%Y-%m-%d")
             day2_noon_utc = (day1_dt + timedelta(days=1)).astimezone(timezone.utc).isoformat()
@@ -581,7 +581,7 @@ class MultiCountryAseanTests(unittest.TestCase):
 
         with tempfile.TemporaryDirectory() as tmp:
             base = Path(tmp)
-            now = datetime(2026, 12, 5, 4, 0, 0, tzinfo=timezone.utc)
+            now = datetime.now(timezone.utc)
             samples = {
                 "vn": ("越南央行维持信贷配额并发布新规", "VND", 26280.0),
                 "id": ("印尼央行维持基准利率以稳住印尼盾汇率", "IDR", 18416.95),
@@ -755,6 +755,7 @@ class CombinedEmailNotifierTests(unittest.TestCase):
 
             # Mock SMTP_SSL 发送，并验证兼容 QQ 邮箱 quit() 偶发断连
             fake_srv = mock.MagicMock()
+            fake_srv.send_message.return_value = {}
             fake_srv.quit.side_effect = smtplib.SMTPServerDisconnected("bye")
             env = {
                 "SMTP_HOST": "",

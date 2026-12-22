@@ -179,14 +179,14 @@ def _parse_pubdate(raw_date: str, link: str = "") -> str:
             except ValueError:
                 pass
     if not raw_date:
-        return datetime.now(timezone.utc).isoformat()
+        return ""
     cleaned = raw_date.strip()
     cleaned = re.sub(r"GMT([+-])(\d)$", r"\g<1>0\g<2>00", cleaned)
     cleaned = re.sub(r"GMT([+-])(\d{2})$", r"\g<1>\g<2>00", cleaned)
     try:
         dt = parsedate_to_datetime(cleaned)
         if dt.tzinfo is None:
-            dt = dt.replace(tzinfo=timezone.utc)
+            dt = dt.replace(tzinfo=tz_local)
         return dt.astimezone(timezone.utc).isoformat()
     except Exception:
         pass
@@ -207,7 +207,7 @@ def _parse_pubdate(raw_date: str, link: str = "") -> str:
             return datetime.strptime(cleaned[:25], fmt).replace(tzinfo=timezone.utc).isoformat()
         except Exception:
             continue
-    return datetime.now(timezone.utc).isoformat()
+    return ""
 
 
 def _normalize_publisher(name: str) -> str:
@@ -343,6 +343,8 @@ def _fetch_single_source(
             continue
 
         pub_iso = _parse_pubdate(raw_pub, link)
+        if not pub_iso or datetime.fromisoformat(pub_iso) > datetime.now(timezone.utc):
+            continue
         article_id = hashlib.sha256(link.encode("utf-8")).hexdigest()[:16]
         tier_bonus = 2 if source_display in COUNTRY_TIER1_PUBLISHERS else 0
 

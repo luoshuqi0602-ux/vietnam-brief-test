@@ -310,6 +310,8 @@ class NewsStore:
                 WHERE processed = 1 AND is_relevant = 1
                   AND (first_shown_date IS NULL OR first_shown_date = ?)
                   AND published_at >= ? AND published_at < ?
+                  AND julianday(published_at) <= julianday(fetched_at)
+                  AND julianday(fetched_at) <= julianday('now')
                 ORDER BY
                     CASE shock_level WHEN 'high' THEN 3 WHEN 'medium' THEN 2 ELSE 1 END DESC,
                     importance DESC,
@@ -508,6 +510,8 @@ class NewsStore:
                 """
                 SELECT * FROM articles
                 WHERE processed = 1 AND is_relevant = 1
+                  AND julianday(published_at) <= julianday(fetched_at)
+                  AND julianday(fetched_at) <= julianday('now')
                 ORDER BY published_at DESC, importance DESC
                 LIMIT ?
                 """,
