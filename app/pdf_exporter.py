@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import html
 import print_theme
+import press_policy
 import os
 import re
 import shutil
@@ -58,7 +59,7 @@ def _article_link(article: Dict[str, Any], site_url: str, issue_date: str) -> st
 def _article_weight(article: Dict[str, Any]) -> float:
     summary_len = len(str(article.get("summary") or ""))
     title_len = len(str(article.get("title") or ""))
-    return 1.0 + min(0.55, summary_len / 115.0) + (0.25 if title_len > 26 else 0.0)
+    return 1.0 + min(0.55, summary_len / article.get("_balance_scale", 115.0)) + (0.25 if title_len > 26 else 0.0)
 
 
 def _group_weight(arts: List[Dict[str, Any]]) -> float:
@@ -417,7 +418,9 @@ def _render_sheet_html(
     issue_code = day_str.replace("-", "")
     norm_site = _normalize_site_url(site_url)
 
-    items = list(articles or [])[:24]
+    code = "asean" if title_override else str(cfg.get("code", "vn"))
+    gutter, scale = press_policy.PROFILES[press_policy.profile(code)]
+    items = [dict(a, _balance_scale=scale) for a in (articles or [])[:24]]
     n = len(items)
 
     kpi_html = _render_kpi_cards(items, fx, country_cfg=cfg)
@@ -479,13 +482,12 @@ def _render_sheet_html(
 
         cov_html = _render_coverage_card(items) if n <= 8 else ""
         content_html = (
-            f'<div class="ib-grid"{grid_id}>'
+            f'<div class="ib-grid"{grid_id} style="column-gap:{gutter}pt">'
             f'<div class="col-main"{left_id}>{"".join(left_sections)}{cov_html}</div>'
             f'<aside class="ib-sidebar"{right_id}>{"".join(right_sections)}</aside></div>'
         )
 
     title_zh = html.escape(title_override or str(cfg.get("title") or f"{country_zh}国别动态每日简报"))
-    code = "asean" if title_override else str(cfg.get("code","vn"))
     display = "东盟总览" if title_override else html.escape(country_zh)
     english = "REGIONAL BRIEF" if title_override else html.escape(str(cfg.get("name_en",code)).upper())
     stamp = dt_cn.strftime("%Y.%m.%d")
