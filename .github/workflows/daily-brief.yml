@@ -126,14 +126,7 @@ jobs:
           python-version: "3.12"
 
       - name: 安装中文字体（用于导出单页 A4 投行晨报 PDF）
-        run: |
-          if ! fc-list :lang=zh | grep . >/dev/null; then
-            for attempt in 1 2 3; do
-              sudo timeout 90 apt-get -o Acquire::Retries=1 -o Acquire::https::Timeout=15 -o Acquire::http::Timeout=15 install -y --no-install-recommends fonts-noto-cjk && break
-              sudo timeout 60 apt-get -o Acquire::Retries=1 update -qq || true
-            done
-          fi
-          fc-list :lang=zh | grep . >/dev/null
+        run: bash scripts/ensure_fonts.sh
 
       - name: 抓取新闻、AI 中文提炼、生成国别网页与单页 PDF
         id: run_country
@@ -223,14 +216,7 @@ jobs:
           python-version: "3.12"
 
       - name: 安装中文字体（用于导出东盟联合单页 PDF）
-        run: |
-          if ! fc-list :lang=zh | grep . >/dev/null; then
-            for attempt in 1 2 3; do
-              sudo timeout 90 apt-get -o Acquire::Retries=1 -o Acquire::https::Timeout=15 -o Acquire::http::Timeout=15 install -y --no-install-recommends fonts-noto-cjk && break
-              sudo timeout 60 apt-get -o Acquire::Retries=1 update -qq || true
-            done
-          fi
-          fc-list :lang=zh | grep . >/dev/null
+        run: bash scripts/ensure_fonts.sh
 
       - name: 下载全部单国产物
         if: needs.prepare.outputs.skip_build != 'true' || inputs.recover_run != ''

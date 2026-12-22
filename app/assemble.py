@@ -39,6 +39,7 @@ from config import (
 )
 from freshness import batch_id, screen_country
 from pdf_exporter import count_pdf_pages
+import editorial
 from indicators import format_fx_value
 from pdf_exporter import export_html_to_pdf, render_multipage_pdf_html, render_onepage_pdf_html
 from renderer import (
@@ -337,6 +338,10 @@ def render_asean_overview_html(
             if has_pdf
             else ""
         )
+        stamp = _format_cn_time(info.get("generated_at",""))[-5:]
+        notice = "未更新" if info.get("unavailable") else ("今日暂无入选" if not cnt else
+                 ("部分信源异常" if info.get("failed_sources") else ("备用源补充" if info.get("recovered_sources") else "")))
+        badge = f'<span class="mc-status {"warn" if notice else ""}">{notice} {stamp if not info.get("unavailable") else ""}</span>'
         country_cards.append(
             f'<article class="mc-card">'
             f'<div class="mc-top">'
@@ -349,7 +354,7 @@ def render_asean_overview_html(
             f'</div>'
             f'<div class="mc-stats">'
             f'<span>今日 <strong>{cnt}</strong> 条</span>'
-            f'{shock_badge}'
+            f'{shock_badge}{badge}'
             f'</div>'
             f'<p class="mc-headline"><a href="{html.escape(page_href)}">{top_title}</a></p>'
             f'<div class="mc-foot">'
@@ -561,6 +566,7 @@ def render_asean_overview_html(
       .ribbon-stats {{ display: none; }}
     }}
 {SIDEBAR_CSS}
+    {editorial.STYLE}
   </style>
 </head>
 <body>
@@ -591,30 +597,33 @@ def render_asean_overview_html(
         <div class="util-actions">
           {combined_pdf_btn_html}
           {pdf_btn_html}
-          <a class="util-btn" href="asean_events_dataset.csv" download="asean11_empirical_events_{dt_cn.strftime('%Y%m%d')}.csv">📊 全东盟面板 CSV</a>
-          <a class="util-btn" href="asean_fx_rates.csv" download="asean11_fx_rates_{dt_cn.strftime('%Y%m%d')}.csv">💱 11国汇率 CSV</a>
+          <a class="util-btn" href="asean_events_dataset.csv" download="asean11_empirical_events_{dt_cn.strftime('%Y%m%d')}.csv">报道 CSV</a>
+          <a class="util-btn" href="asean_fx_rates.csv" download="asean11_fx_rates_{dt_cn.strftime('%Y%m%d')}.csv">汇率 CSV</a>
           <button class="util-btn" id="themeToggleBtn" type="button">☾ 深色</button>
+          {editorial.MORE}
         </div>
       </div>
       <div class="masthead-title-block">
-        <div class="brand-eyebrow">ASEAN-11 DAILY BRIEFING TERMINAL · 含 2025 年入盟东帝汶</div>
-        <h1 class="brand-title">东盟 11 国国别动态总览</h1>
+        <div class="brand-eyebrow">ASEAN DAILY BRIEF</div>
+        <h1 class="brand-title">东盟 11 国动态</h1>
+        <nav class="jump"><a href="#regions">国别简报</a><a href="#stories">全部新闻</a><a href="#stories" id="jumpSearch">搜索新闻 ↘</a></nav>
         <p class="brand-sub">统一 7 大国别维度（政治 · 经济 · 文化 · 社会 · 生态 · 对外外交 · 军事）· 左侧一键切换各国独立简报、单页 A4 晨报 PDF 与跨国事件底表</p>
       </div>
     </header>
 
     <main class="container">
-      <div class="sec-head">
-        <h2>东盟 11 国当日简报矩阵</h2>
-        <span class="sec-kicker">COUNTRY BRIEFINGS &amp; 1-PAGE PDFS</span>
+      {editorial.front_page(all_today_articles)}
+      <div class="sec-head" id="regions">
+        <h2>国别简报</h2>
+        <span class="sec-kicker">COUNTRY BRIEFS</span>
       </div>
       <section class="matrix-grid">
         {"".join(country_cards)}
       </section>
 
-      <div class="sec-head">
-        <h2>全东盟跨国要闻实时聚合</h2>
-        <span class="sec-kicker">CROSS-COUNTRY EMPIRICAL FEED</span>
+      <div class="sec-head" id="stories">
+        <h2>全部新闻</h2>
+        <span class="sec-kicker">NEWS INDEX</span>
       </div>
       <div class="filter-bar">
         <div class="pill-row" id="countryPills">
@@ -677,7 +686,7 @@ def render_asean_overview_html(
       el.innerHTML = '<div class="empty-msg">当前筛选条件下暂无符合的新闻，可切换国家或放宽筛选条件。</div>';
       return;
     }}
-    el.innerHTML = list.slice(0, 120).map((a) => {{
+    el.innerHTML = list.map((a) => {{
       const color = (CAT_META[a.category] && CAT_META[a.category].color) || "#990F3D";
       const catLbl = (CAT_META[a.category] && CAT_META[a.category].label) || "政经";
       const shock = a.shock_level === "high" ? '<span class="ev-shock">⚡ 高冲击</span>' : "";
@@ -720,16 +729,20 @@ def render_asean_overview_html(
         <div style="font-weight:700;margin-bottom:6px">${{esc(a.summary)}}</div>
         ${{pts ? `<ul style="margin:6px 0 0;padding-left:18px;font-size:13.5px">${{pts}}</ul>` : ""}}
       </div>
-      ${{paras || '<p style="color:var(--ink-muted);font-size:13.5px">请点击下方链接进入该国独立页面或查看原外网报道。</p>'}}
+      ${{paras || '<p style="color:var(--ink-muted);font-size:13.5px">本条仅有摘要，请打开原文了解详情。</p>'}}
     `;
     document.getElementById("readerFoot").innerHTML = `
-      <a class="util-btn util-btn-accent" href="${{esc(a.country_href)}}#read-${{esc(a.id)}}">打开 ${{esc(a.country_zh)}} 完整双语阅读窗 →</a>
-      <a class="util-btn" href="${{esc(a.direct_url || a.url)}}" target="_blank" rel="noopener noreferrer">原外网 ↗</a>
+      <a class="util-btn util-btn-accent" href="${{esc(a.country_href)}}#read-${{esc(a.id)}}">打开 ${{esc(a.country_zh)}} 国别阅读页 →</a>
+      <a class="util-btn" href="${{esc(a.direct_url || a.url)}}" target="_blank" rel="noopener noreferrer">原文 ↗</a>
     `;
     document.getElementById("readerModal").classList.add("open");
   }}
 
-  document.getElementById("feedList").addEventListener("click", (e) => {{
+  document.getElementById("jumpSearch").addEventListener("click", () => document.getElementById("searchInput").focus({{preventScroll:true}}));
+  document.addEventListener("keydown", (e) => {{
+    if (e.key === "Escape") document.getElementById("readerModal").classList.remove("open");
+  }});
+  document.querySelector("main").addEventListener("click", (e) => {{
     const t = e.target.closest("[data-uid]");
     if (t) openReader(t.getAttribute("data-uid"));
   }});
@@ -787,6 +800,37 @@ def render_asean_overview_html(
 """
 
 
+def refresh_country_pages(base_dir, manifest, pages):
+    """刷新同日页面样式及侧栏，沿用国别采集时间，历史存档保持原样。"""
+    import config
+    from renderer import render_html
+    original = config.ACTIVE_COUNTRY_CODE
+    try:
+        for page in pages:
+            code = page["code"]
+            meta = manifest["countries"][code]
+            if not meta["has_data"]:
+                continue
+            root = get_country_paths(code, base_dir)["output"]
+            if not (root / "briefing.md").is_file() or not (root / "events_dataset.csv").is_file():
+                continue
+            data = _read_json_safe(root / "news.json")
+            config.activate_country(code)
+            rendered = render_html(
+                page["articles"], data.get("sources", []), total_archive_count=meta["archive_count"],
+                generated_at=datetime.fromisoformat(meta["generated_at"]),
+                llm_enabled=data.get("mode") == "llm", llm_model="",
+                markdown_text=(root / "briefing.md").read_text(encoding="utf-8"),
+                csv_text=(root / "events_dataset.csv").read_text(encoding="utf-8-sig"),
+                fx=page["fx"], manifest=manifest, from_dir=meta["output_subdir"],
+                pdf_href="briefing_latest.pdf" if meta["has_pdf"] else "",
+                pdf_download_name=f"{meta['name_zh']}国别动态_{manifest['issue_date']}.pdf",
+            )
+            (root / "index.html").write_text(rendered, encoding="utf-8")
+    finally:
+        config.activate_country(original)
+
+
 def assemble_asean(
     base_dir: Path = PROJECT_ROOT,
     *,
@@ -842,6 +886,8 @@ def assemble_asean(
             "has_data": not reason,
             "unavailable": reason,
             "rejected_times": rejected,
+            "failed_sources": len(status_data.get("sources_failed") or []),
+            "recovered_sources": len(status_data.get("sources_recovered") or []),
             "has_pdf": has_pdf,
             "curated_count": curated_cnt,
             "high_shocks": high_cnt,
@@ -874,6 +920,7 @@ def assemble_asean(
         enriched_arts: List[Dict[str, Any]] = []
         for a in arts:
             item = {
+                "photo": editorial.photo_href(a, c["output_subdir"]),
                 "uid": f"{code}:{a['id']}",
                 "id": a["id"],
                 "country_code": code,
@@ -1001,6 +1048,8 @@ def assemble_asean(
     }
     manifest_path = output_root / "countries_manifest.json"
     manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    refresh_country_pages(base_dir, manifest, country_pages)
 
     # 4. 生成东盟全景总览网页 output/asean/index.html
     overview_html = render_asean_overview_html(

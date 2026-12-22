@@ -28,6 +28,7 @@ from config import (
     rel_site_href,
     root_prefix_for,
 )
+import editorial
 from indicators import format_fx_value
 from pdf_exporter import export_html_to_pdf, render_onepage_pdf_html
 
@@ -533,8 +534,8 @@ def render_country_sidebar_html(
         '<aside class="country-sidebar" id="countrySidebar" aria-label="东盟11国切换导航">'
         '<div class="sb-head">'
         '<div>'
-        '<div class="sb-eyebrow">ASEAN · 11 EMPIRICAL</div>'
-        '<div class="sb-brand">东盟政经终端</div>'
+        '<div class="sb-eyebrow">ASEAN / DAILY</div>'
+        '<div class="sb-brand">东盟政经简报</div>'
         '</div>'
         '<button class="sb-close-btn" id="sidebarCloseBtn" type="button" aria-label="关闭国家菜单">✕</button>'
         '</div>'
@@ -549,9 +550,9 @@ def render_country_sidebar_html(
         + "".join(emerging_items)
         + '</nav>'
         '<div class="sb-foot">'
-        f'<a class="sb-foot-link" href="{html.escape(asean_all_pdf_href)}" download="东盟11国国别动态合集.pdf">📑 11国合集 PDF (11页)</a>'
-        f'<a class="sb-foot-link" href="{html.escape(asean_pdf_href)}" download>📄 东盟联合晨报 (1页)</a>'
-        f'<a class="sb-foot-link" href="{html.escape(asean_csv_href)}" download>📊 全东盟面板 CSV</a>'
+        f'<a class="sb-foot-link" href="{html.escape(asean_all_pdf_href)}" download="东盟11国国别动态合集.pdf">↓　11 国合集 PDF</a>'
+        f'<a class="sb-foot-link" href="{html.escape(asean_pdf_href)}" download>↓　联合晨报 PDF</a>'
+        f'<a class="sb-foot-link" href="{html.escape(asean_csv_href)}" download>↓　全东盟面板 CSV</a>'
         '</div>'
         '</aside>'
         '<div class="sidebar-backdrop" id="sidebarBackdrop"></div>'
@@ -2109,6 +2110,7 @@ def render_html(
       .reader-scroll {{ padding: 18px 18px 24px; }}
     }}
 {SIDEBAR_CSS}
+    {editorial.STYLE}
   </style>
 </head>
 <body>
@@ -2144,6 +2146,7 @@ def render_html(
         <button class="util-btn" id="downloadCsvBtn" type="button">导出底表 CSV</button>
         <button class="util-btn" id="refreshBtn" type="button">立即刷新</button>
         <button class="util-btn" id="themeToggleBtn" type="button" aria-label="切换深浅色主题">☾ 深色</button>
+          {editorial.MORE}
       </div>
     </div>
 
@@ -2173,6 +2176,7 @@ def render_html(
 
   <main class="container">
     {snapshot_html}
+    {editorial.source_note(source_report)}
     <section id="feedContainer"></section>
 
     <footer class="page-footer">
