@@ -1,30 +1,26 @@
 {
   "country": "tl",
   "country_zh": "东帝汶",
-  "level": "ok",
-  "level_label": "✅ 运行正常",
-  "message": "1 路由备用源补充",
-  "sources_recovered": [
+  "level": "degraded",
+  "level_label": "⚠️ 部分异常",
+  "message": "2 个信源抓取失败（Tatoli 葡文新闻、东帝汶国家通讯社 Tatoli（英文））；未抓到通过初筛的当日稿件",
+  "sources_recovered": [],
+  "today_candidates_before_dedup": 0,
+  "checked_at": "2026-12-23T01:31:53+08:00",
+  "sources_total": 13,
+  "sources_failed": [
     {
-      "id": "tl_gov_en",
-      "name": "东帝汶政府官方门户",
-      "lang": "en",
-      "count": 1,
-      "error": null,
-      "primary_error": "TimeoutError: The read operation timed out",
-      "actual_source": "东帝汶政府网站新闻索引",
-      "used_fallback": true,
-      "today_count": 0,
-      "latest_date": "2026-12-21"
+      "name": "Tatoli 葡文新闻",
+      "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
+    },
+    {
+      "name": "东帝汶国家通讯社 Tatoli（英文）",
+      "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
     }
   ],
-  "today_candidates_before_dedup": 23,
-  "checked_at": "2026-12-22T19:27:19+08:00",
-  "sources_total": 13,
-  "sources_failed": [],
   "sources_empty": [],
-  "curated_count": 14,
+  "curated_count": 0,
   "ai_enabled": true,
-  "ai_processed_this_run": 13,
+  "ai_processed_this_run": 4,
   "fx_ok": true
 }
