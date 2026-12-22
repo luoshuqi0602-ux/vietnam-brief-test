@@ -1,5 +1,5 @@
 # 泰国国别动态每日简报 (2026-12-22)
-> 更新时间：2026-12-22 13:38 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 0 条）
+> 更新时间：2026-12-22 14:59 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 0 条）
 
 ## 1. 政治：党政会议、政策、法治与治理（5 条）
 
@@ -23,7 +23,7 @@
    - 为泰党表示将改进表现，以回应民调显示其支持率下降，并称总理阿努廷·参威拉军排名下降。
    - 来源：Bangkok Post 泰国政治（12-22 06:22） | 情绪：偏空 | 主体：为泰党 / 阿努廷·参威拉军 | [原文](https://www.bangkokpost.com/thailand/politics/3376489/bjt-pledges-to-regain-public-trust)
 
-## 2. 经济：发展、产业、财税、金融与贸易（13 条）
+## 2. 经济：发展、产业、财税、金融与贸易（12 条）
 
 1. **InnovestX 认为中国饲料收购将提升CPF 2027年利润**
    - InnovestX 认为中国饲料收购将提升 CPF 2027 年利润 1-2%，并深化与美国农业公司 Continental Grain Company 的战略合作。
@@ -73,19 +73,19 @@
    - 泰国卫生安全办公室成员警告，两项拟议的医疗保障法修正案可能增加医疗支出，减少全民医疗计划的受益。
    - 来源：Bangkok Post 泰国政治（12-22 02:00） | 情绪：偏空 | 主体：National Health Security Office (NHSO) / universal healthcare scheme | [原文](https://www.bangkokpost.com/thailand/general/3376389/nhso-member-warns-against-changes-to-goldcard-scheme)
 
-13. **泰国和印尼FDI及并购控制最新进展**
-   - 概述了泰国和印尼FDI及并购控制的最新发展。
-   - 来源：Legal 500（12-22 01:50） | 情绪：中性 | 主体：FDI / Merger Control / Thailand | [原文](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOYlJmaXd5eWV0eTY2WjFYQVRGRXZqODF3aVFLYzlKZ3B4ZlIyQW1hV0JiajJ0Mk9WWTVNTWNiSE83R2JIRDZSdk1XYlBOWlZGLWd5dlVDV3NVZUppTWhoaHBzLVNJd1NWTWpMcFhTUGZpb2dLY3Z2VFlDU0tfXzhweW5zSE1HdkhGX1paMjFpa0JGaFNKWXNiUkVzVDJzU3BtQm56R0ZYTzlvajZ4YVFzalBqNEJvaC13UHV5YURCckI5WjNkelA1Sm5BbTlVVW1wVXprdjREU2R6Q0ZVbmln?oc=5)
+## 4. 社会：教育、医疗、民生与公共安全（3 条）
 
-## 4. 社会：教育、医疗、民生与公共安全（2 条）
+1. **泰国银行、KBANK和ADB推进可持续融资框架**
+   - BCH、Krungsri和ADB共同推进泰国首个可持续融资框架，提升医疗可及性。
+   - 来源：kaohoon international（12-22 14:44） | 情绪：偏多 | 主体：BCH / Krungsri / ADB | [原文](https://news.google.com/rss/articles/CBMiYEFVX3lxTE53U2UxMllEeDZDdXVmWlU5aklNb2R0MnF6ZGdZZVlyS2NIcnNyU0E4TWo2ZExGZVBfVHhnZXZhUEJMUF9nU05VYnJiWDUwcHc2Xy1lS2pKVE84ZHk1WmFYLQ?oc=5)
 
-1. **酒店业呼吁政府应对网络威胁**
+2. **曼谷医院推出360度慢性病管理模型**
+   - 曼谷医院推出360度慢性病管理模型，整合健康数据和多学科专业知识，提供全面个性化医疗服务。
+   - 来源：Bangkok Post 商业（12-22 14:09） | 情绪：偏多 | 主体：曼谷医院 / 360度慢性病管理模型 | [原文](https://www.bangkokpost.com/business/general/3374751/hospital-pioneers-continuum-of-care-model-for-360-chronic-disease-management)
+
+3. **酒店业呼吁政府应对网络威胁**
    - 泰国酒店业者呼吁政府应对网络勒索和勒索软件攻击，以防止影响客人。
    - 来源：Bangkok Post 商业（12-22 05:26） | 情绪：中性 | 主体：酒店业 / 网络威胁 | [原文](https://www.bangkokpost.com/business/general/3376579/hotels-call-for-state-help-with-cyberthreats)
-
-2. **泰国视频新闻：前总理去世，宝马事故，失踪游客**
-   - 泰国视频新闻报道了前总理去世、一起宝马事故、失踪游客等事件。
-   - 来源：The Thaiger（12-22 05:26） | 情绪：中性 | 主体：前总理 / 宝马事故 / 失踪游客 | [原文](https://thethaiger.com/video-podcasts/thailand-video-news-22-12-2026)
 
 ## 5. 生态：环保、污染治理与绿色发展（2 条）
 
