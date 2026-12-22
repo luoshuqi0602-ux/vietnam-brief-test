@@ -274,6 +274,9 @@ def _render_entry_html(
 
     title = html.escape(str(article.get("title") or ""))
     summary = html.escape(str(article.get("summary") or ""))
+    summary_html = f'<p class="entry-sum">{summary}</p>' if summary else ""
+    if not summary:
+        country_tag += '<span class="ctry-pill">快讯</span>'
     href = _article_link(article, site_url, issue_date)
     title_inner = (
         f'<a href="{html.escape(href)}" target="_blank" rel="noopener noreferrer">{title}</a>'
@@ -294,7 +297,7 @@ def _render_entry_html(
         f'<div class="{num_cls}">{num}</div>'
         '<div class="entry-body">'
         f'<h3 class="entry-title">{title_inner}</h3>'
-        f'<p class="entry-sum">{summary}</p>'
+        f"{summary_html}"
         f"{ents_html}"
         '<div class="entry-meta">'
         '<span class="meta-l">'

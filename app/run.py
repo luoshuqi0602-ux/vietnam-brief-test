@@ -45,6 +45,7 @@ from summarizer import (
     generate_reader_details,
     get_llm_config,
     load_dotenv,
+    refine_summary,
     summarize_articles,
     translate_curated_bodies,
 )
@@ -247,6 +248,9 @@ def run_pipeline(
                     if a["id"] in body_zh_map:
                         a["body_zh"] = body_zh_map[a["id"]]
                 print(f"      -> 已完成 {len(body_zh_map)} 篇入选报道的正文逐段中文全文翻译")
+
+        for article in curated:
+            article["summary"] = refine_summary(article)
 
         if not store.fx_recently_fetched(minutes=10):
             snap = fetch_country_fx(COUNTRY_CONFIG)

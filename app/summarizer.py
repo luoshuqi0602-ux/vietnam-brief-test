@@ -311,12 +311,28 @@ def _norm_num(tok: str) -> str:
     return tok.lstrip("0") or "0"
 
 
+def _normalize_amounts(text):
+    text = re.sub(r"(?<=\d)\.(?=\d{3}(?:[.,]\d|[^\d]|$))", "", text)
+    text = re.sub(r"(?<=\d),(?=\d{3}(?!\d))", "", text)
+    text = re.sub(r"(?<=\d),(?=\d{1,2}(?!\d))", ".", text)
+    return re.sub(r"(?<=\d)-(?=(?:million|billion|trillion)\b)", " ", text, flags=re.I)
+
+
+def _wrong_scale(text, source):
+    """Catch a foreign amount copied unchanged before 亿, e.g. P80 billion → 80亿."""
+    src = _normalize_amounts(source)
+    billions = {float(v) for v in re.findall(r"(\d+(?:\.\d+)?)\s*(?:billion|bn|bil|miliar)\b", src, re.I)}
+    for v in re.findall(r"(\d+(?:\.\d+)?)亿", text):
+        if float(v) in billions and float(v)/10 not in billions and v+"亿" not in source:
+            return True
+    return False
+
+
 def _extract_grounded_numbers(source_text: str, published_at: str = "") -> set:
     """从原文标题、简介/正文与发布日期中提取可溯源的数字集合（含中英文万/亿单位换算）。"""
     src = f"{source_text or ''} {(published_at or '')[:10]}"
-    # 去掉千分位逗号 (30,000 -> 30000) 及越语千分位小数点 (1.000 USD / 3.300 tỷ -> 1000 / 3300)
-    normalized = re.sub(r"(?<=\d),(?=\d{3}\b)", "", src)
-    normalized = re.sub(r"(?<=\d)\.(?=\d{3}(?:\b|[^\d]))", "", normalized)
+    # 印尼语及越南语使用小数逗号，中文量词紧邻数字时不能依赖单词边界。
+    normalized = _normalize_amounts(src)
 
     allowed = set()
     for m in re.finditer(r"\d+(?:\.\d+)?", normalized):
@@ -337,16 +353,16 @@ def _extract_grounded_numbers(source_text: str, published_at: str = "") -> set:
         allowed.add(str(round(val)))
 
     # 显式 million/billion/trillion 与中文万/亿换算
-    for m in re.finditer(r"(\d+(?:\.\d+)?)\s*(million|mn|m\b|billion|bn|b\b|trillion|tn)", normalized, flags=re.I):
+    for m in re.finditer(r"(\d+(?:\.\d+)?)\s*(million|juta|mn|m\b|billion|miliar|bil\b|bn|b\b|trillion|triliun|tn)", normalized, flags=re.I):
         val = float(m.group(1))
         unit = m.group(2).lower()
-        if unit in ("million", "mn", "m"):
+        if unit in ("million", "juta", "mn", "m"):
             allowed.add(_norm_num(f"{val * 100:.2f}"))  # 万
             allowed.add(_norm_num(f"{val / 100:.4f}"))  # 亿
-        elif unit in ("billion", "bn", "b"):
+        elif unit in ("billion", "miliar", "bil", "bn", "b"):
             allowed.add(_norm_num(f"{val * 10:.2f}"))  # 亿
             allowed.add(_norm_num(f"{val * 100000:.0f}"))
-        elif unit in ("trillion", "tn"):
+        elif unit in ("trillion", "triliun", "tn"):
             allowed.add(_norm_num(f"{val:.2f}"))  # 万亿
 
     low = src.lower()
@@ -364,7 +380,7 @@ def _extract_grounded_numbers(source_text: str, published_at: str = "") -> set:
 
 def _find_ungrounded_numbers(summary: str, allowed: set) -> List[str]:
     """检测中文摘要里所有无法在原文数字集合中找到依据的数字/百分比。"""
-    cleaned = re.sub(r"(?<=\d),(?=\d{3}\b)", "", summary or "")
+    cleaned = re.sub(r"(?<=\d),(?=\d{3}(?!\d))", "", summary or "")
     bad: List[str] = []
     for m in re.finditer(r"(\d+(?:\.\d+)?)(%?)", cleaned):
         raw, pct = m.group(1), m.group(2)
@@ -385,6 +401,8 @@ def verify_and_clean_numbers(
 ) -> Tuple[str, bool]:
     """数字核对与清洗：剔除原文中不存在的编造日期或统计数字，返回 (清洗后摘要, 是否100%可溯源)。"""
     text = (summary_zh or "").strip()
+    if _wrong_scale(text, source_text):
+        return "", False
     if not text:
         return text, True
     allowed = _extract_grounded_numbers(source_text, published_at)
@@ -411,11 +429,8 @@ def verify_and_clean_numbers(
         if len(rebuilt) >= 14 and not _find_ungrounded_numbers(rebuilt, allowed):
             return rebuilt, True
 
-    # 3. 实在无法安全剥离时，回退至可验证的安全句式（确保 0 编造数字）
-    if fallback_title and not _find_ungrounded_numbers(fallback_title, allowed):
-        return f"{fallback_title}，具体细节与最新进展请查阅原文报道。", True
-    stripped = re.sub(r"\d+(?:\.\d+)?%?", "相关", cleaned)
-    return stripped, not bool(_find_ungrounded_numbers(stripped, allowed))
+    # 无可验证的分句时留空，待正文补全后再提取。
+    return "", True
 
 
 def _call_llm_batch(cfg: Dict[str, str], batch: List[Dict[str, Any]]) -> Dict[str, Dict[str, Any]]:
@@ -449,7 +464,7 @@ def _call_llm_batch(cfg: Dict[str, str], batch: List[Dict[str, Any]]) -> Dict[st
 硬性要求：
 1. 输入有 N 条，输出 items 数组必须原样返回全部 N 条且 idx 与输入一一对应，严禁漏掉或省略任何一条！
 2. 处理顺序（先翻译、再判断相关性，严禁跳过翻译）：
-   - 先为每一条写出 `title_zh`（14–28 字中文结论标题，不带媒体名）和 `summary_zh`（40–75 字中文事实总结，**严禁编造原文未出现的任何数字、百分比、金额或日期**）。所有条目都必须填写 `title_zh`（哪怕最终判为无关）。
+   - 先为每一条写出 `title_zh`（14–28 字中文结论标题，不带媒体名）和 `summary_zh`（40–75 字中文事实总结，**严禁编造原文未出现的任何数字、百分比、金额或日期**）。标题交代事件，摘要直接给出标题没有的事实，优先写具体对象、基数与变化、实施条件、时间、地点或下一步。保留消息归属和预测语气。禁止重复标题、空泛影响或提示查阅原文。只有原始标题时将其中的不同事实分配到标题和摘要；只有单一事实时摘要留空。所有条目都必须填写 `title_zh`（哪怕最终判为无关）。
    - 再判断 `is_relevant`：**默认设为 `true`**。凡涉及{country_zh}本国实质性的以下 7 大领域动态均设为 `true`：
      * 政治：党政会议、政策法规、立法法治、政务体制改革、人事任免与反腐治理；
      * 经济：宏观发展、产业制造、财税金融、银行与企业信用、对外贸易关税、FDI 与资本市场；
@@ -612,8 +627,9 @@ def _is_valid_llm_item(item: Optional[Dict[str, Any]], article: Dict[str, Any]) 
     if not item.get("is_relevant", True):
         return True
     title = (item.get("title") or "").strip()
-    summary = (item.get("summary") or "").strip()
-    if not title or not summary:
+    if not title:
+        return False
+    if _wrong_scale(title, " ".join(article.get(k) or "" for k in ("raw_title", "raw_summary", "body_text"))):
         return False
     # 非中文来源若模型未译成中文，视为无效并触发单条重试
     if not re.search(r"[\u4e00-\u9fff]", title):
@@ -1017,3 +1033,54 @@ def translate_curated_bodies(
             if any(k in str(e) for k in ("401", "403", "quota")):
                 break
     return results
+
+
+# Publication check runs after full-text enrichment, including cached stories.
+_FILLER = re.compile(
+    r"查阅原文|点击可直达|定向监测线索|详情请|具体细节|进一步进展|相关(?:年|月|日|亿|万|人|%|车道)|"
+    r"Anubis|验证码|订阅以|网站管理员|版权所有|免责声明|请启用|登录后|图片来源|截图|广告|https?://|…|\.\.\.", re.I
+)
+
+
+def adds_detail(title, text):
+    """Reject title echoes even with inserted particles and boilerplate."""
+    if not text or _FILLER.search(text):
+        return False
+    def tokens(s):
+        return re.sub(r"[\W_的了在将对为已于而并正着与和及是]", "", s.lower())
+    t, s = tokens(title), tokens(text)
+    if not t or not s or s in t:
+        return False
+    def grams(x):
+        return set(zip(x, x[1:]))
+    if re.search(r"带来新的发展机遇|具有重要意义|具体情况尚不清楚|旨在推动双方关系|进一步加强合作|显示.*持续复苏|未详细说明|属于.{2,4}领域", text):
+        return False
+    extra = grams(s) - grams(t)
+    return len(extra) >= 5 and len(extra) >= len(grams(s)) * .32 and len(set(s)-set(t)) >= 3
+
+
+def refine_summary(article):
+    """Prefer an informative verified summary, then a complete sourced sentence."""
+    title = article.get("title") or ""
+    source = " ".join(article.get(k) or "" for k in ("raw_title", "raw_summary", "body_text"))
+    allowed = _extract_grounded_numbers(source, article.get("published_at") or "")
+    summary = (article.get("summary") or "").strip()
+    body = article.get("body_zh") or article.get("body_text") or article.get("raw_summary") or ""
+    if adds_detail(title, summary) and not _wrong_scale(summary, source) and not _find_ungrounded_numbers(summary, allowed):
+        return summary
+    if re.search(r"Anubis|checking your browser|captcha|网站管理员", body, re.I):
+        return ""
+    choices = []
+    for i, sentence in enumerate(re.split(r"[。\n]", body)[:9]):
+        sentence = sentence.strip()
+        if not 14 <= len(sentence) <= 68 or len(re.findall(r"[一-鿿]", sentence)) < 9:
+            continue
+        if sentence.startswith(("他", "她", "它", "这", "上述", "此外", "其中", "对此", "该人士", "记者", "图为", "据悉", "在此期间")):
+            continue
+        if not adds_detail(title, sentence) or _wrong_scale(sentence, source) or _find_ungrounded_numbers(sentence, allowed):
+            continue
+        if not set(zip(title, title[1:])).intersection(zip(sentence, sentence[1:])):
+            continue
+        score = 4 * bool(re.search(r"\d", sentence)) + 2 * bool(re.search(r"涉及|预计|实施|负责|通过|签署|增加|减少|生效|批准", sentence)) - i
+        choices.append((score, sentence))
+    return max(choices)[1] + "。" if choices else ""
