@@ -1,20 +1,17 @@
 {
   "country": "id",
   "country_zh": "印尼",
-  "level": "degraded",
-  "level_label": "⚠️ 部分异常",
-  "message": "1 个信源抓取失败（印尼银行与信用风险）",
-  "checked_at": "2026-12-22T11:33:33+08:00",
+  "level": "ok",
+  "level_label": "✅ 运行正常",
+  "message": "全部信源与功能正常",
+  "sources_recovered": [],
+  "today_candidates_before_dedup": 121,
+  "checked_at": "2026-12-22T13:56:38+08:00",
   "sources_total": 19,
-  "sources_failed": [
-    {
-      "name": "印尼银行与信用风险",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
-    }
-  ],
+  "sources_failed": [],
   "sources_empty": [],
   "curated_count": 24,
   "ai_enabled": true,
-  "ai_processed_this_run": 55,
+  "ai_processed_this_run": 83,
   "fx_ok": true
 }
