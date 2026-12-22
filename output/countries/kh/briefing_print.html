@@ -1,724 +1,122 @@
-<!DOCTYPE html>
-<html lang="zh-CN">
-<head>
-  <meta charset="UTF-8" />
-  <title>柬埔寨国别动态每日简报 · 2026-12-22 投行宏观晨报</title>
-  <style>
-    @page {
-      size: A4 portrait;
-      margin: 0;
-    }
-
-    :root {
-      --fit: 1;
-      --paper: #FAF9F6;
-      --surface: #FFFFFF;
-      --navy: #0F223D;
-      --navy-mid: #1E3A5F;
-      --crimson: #9E1B32;
-      --gold: #C59B57;
-      --gold-light: #DFB878;
-      --slate-bg: #F3F5F9;
-      --slate-border: #DCE2EC;
-      --ink: #0F172A;
-      --ink-body: #3A4352;
-      --ink-muted: #64748B;
-      --rule: #E2E8F0;
-      --up: #0D6B4B;
-      --down: #B42318;
-      --font-serif: "Noto Serif CJK SC", "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", Georgia, serif;
-      --font-sans: "Noto Sans CJK SC", "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, sans-serif;
-    }
-
-    * { box-sizing: border-box; }
-
-    html, body {
-      margin: 0;
-      padding: 0;
-      width: 210mm;
-      height: 296.5mm;
-      max-height: 296.5mm;
-      overflow: hidden;
-      background: var(--paper);
-      color: var(--ink);
-      font-family: var(--font-sans);
-      -webkit-print-color-adjust: exact;
-      print-color-adjust: exact;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    a { color: inherit; text-decoration: none; }
-
-    .sheet {
-      --fit: 1;
-      width: 210mm;
-      height: 296.5mm;
-      max-height: 296.5mm;
-      padding: 6.2mm 8.2mm 5.8mm;
-      display: flex;
-      flex-direction: column;
-      overflow: hidden;
-      background: var(--paper);
-      break-after: avoid;
-      page-break-after: avoid;
-    }
-
-    /* ---- 1. 投行深海蓝研报顶栏 ---- */
-    .ib-banner {
-      flex: 0 0 auto;
-      background: linear-gradient(135deg, #0D1E36 0%, #152D4F 100%);
-      color: #FFFFFF;
-      border-radius: 3.5pt 3.5pt 0 0;
-      padding: 7.5pt 10.5pt 7pt;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10pt;
-      position: relative;
-    }
-
-    .ib-banner-accent {
-      flex: 0 0 auto;
-      height: 2.2pt;
-      background: linear-gradient(90deg, #9E1B32 0%, #C59B57 52%, #1E3A5F 100%);
-      border-radius: 0 0 2pt 2pt;
-      margin-bottom: 5pt;
-    }
-
-    .bn-kicker {
-      font-size: 6pt;
-      font-weight: 700;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-      color: var(--gold-light);
-      margin-bottom: 2pt;
-    }
-
-    .bn-title {
-      margin: 0;
-      font-family: var(--font-serif);
-      font-size: 16.5pt;
-      font-weight: 700;
-      letter-spacing: 0.04em;
-      line-height: 1.15;
-      color: #FFFFFF;
-    }
-
-    .bn-sub {
-      margin: 2pt 0 0;
-      font-size: 6.5pt;
-      color: #B8C7DC;
-      letter-spacing: 0.02em;
-    }
-
-    .bn-right {
-      text-align: right;
-      display: flex;
-      flex-direction: column;
-      align-items: flex-end;
-      gap: 3pt;
-      flex-shrink: 0;
-    }
-
-    .bn-date {
-      font-size: 8pt;
-      font-weight: 600;
-      color: #F8FAFC;
-      font-variant-numeric: tabular-nums;
-    }
-
-    .bn-meta {
-      font-size: 6.4pt;
-      color: #CBD5E1;
-      display: inline-flex;
-      align-items: center;
-      gap: 6pt;
-      font-variant-numeric: tabular-nums;
-    }
-
-    .banner-pill {
-      border: 0.7pt solid var(--gold-light);
-      color: var(--gold-light);
-      padding: 1pt 5.5pt;
-      border-radius: 2.5pt;
-      font-size: 6.2pt;
-      font-weight: 600;
-      background: rgba(223, 184, 120, 0.08);
-    }
-
-    /* ---- 2. 4 张 KPI 指标卡 ---- */
-    .kpi-grid {
-      flex: 0 0 auto;
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 3mm;
-      margin-bottom: 5.5pt;
-    }
-
-    .kpi-card {
-      background: var(--surface);
-      border: 0.6pt solid var(--slate-border);
-      border-top: 1.6pt solid var(--navy);
-      border-radius: 2.5pt;
-      padding: 4pt 6pt 4.5pt;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 2pt;
-    }
-
-    .kpi-pulse {
-      border-top-color: var(--crimson);
-      background: linear-gradient(180deg, #FFFFFF 0%, #FDFBF7 100%);
-    }
-
-    .kpi-top {
-      display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-      gap: 4pt;
-      font-size: 6pt;
-      white-space: nowrap;
-    }
-
-    .kpi-lbl {
-      font-weight: 700;
-      letter-spacing: 0.06em;
-      color: var(--navy);
-    }
-
-    .pulse-lbl { color: var(--crimson); }
-
-    .kpi-sub {
-      color: var(--ink-muted);
-      font-variant-numeric: tabular-nums;
-    }
-
-    .kpi-sub strong { color: var(--ink); }
-    .kpi-sub .hl { color: var(--crimson); font-weight: 700; }
-
-    .kpi-val-row {
-      display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-      gap: 4pt;
-      font-variant-numeric: tabular-nums;
-    }
-
-    .kpi-val {
-      font-size: 9.8pt;
-      font-weight: 700;
-      color: var(--ink);
-      line-height: 1.15;
-    }
-
-    .accent-val { color: var(--crimson); }
-    .muted-val { color: var(--ink-muted); font-size: 8.5pt; }
-
-    .kpi-chg {
-      font-size: 6.3pt;
-      font-weight: 700;
-      padding: 0.5pt 3.5pt;
-      border-radius: 2pt;
-    }
-
-    .kpi-chg.up { color: var(--down); background: #FEF2F2; }
-    .kpi-chg.down { color: var(--up); background: #ECFDF5; }
-    .kpi-chg.flat { color: var(--ink-muted); background: #F1F5F9; }
-
-    .kpi-note { font-size: 6pt; color: var(--ink-muted); }
-
-    .pulse-sent {
-      display: flex;
-      align-items: center;
-      gap: 4pt;
-      font-size: 6.2pt;
-      font-weight: 600;
-      font-variant-numeric: tabular-nums;
-    }
-
-    .ps-pos { color: var(--up); }
-    .ps-neg { color: var(--down); }
-    .ps-neu { color: var(--ink-muted); }
-    .ps-sep { color: #CBD5E1; }
-
-    .dim-bar {
-      display: flex;
-      width: 100%;
-      height: 3.2pt;
-      border-radius: 2pt;
-      overflow: hidden;
-      background: #E2E8F0;
-      margin-top: 1pt;
-    }
-
-    .bar-seg { display: block; height: 100%; }
-
-    /* ---- 3. 左宽右窄非对称研报主体 ---- */
-    .content-wrap {
-      flex: 1 1 auto;
-      min-height: 0;
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-    }
-
-    .ib-grid {
-      display: grid;
-      grid-template-columns: 54.5fr 45.5fr;
-      gap: 3.8mm;
-      align-items: start;
-      min-height: 0;
-    }
-
-    .col-main {
-      background: var(--surface);
-      border: 0.6pt solid var(--slate-border);
-      border-top: 2pt solid var(--crimson);
-      border-radius: 0 0 3.5pt 3.5pt;
-      padding: calc(5pt * var(--fit)) calc(6.8pt * var(--fit));
-      display: flex;
-      flex-direction: column;
-      min-width: 0;
-    }
-
-    .ib-sidebar {
-      background: var(--slate-bg);
-      border: 0.6pt solid var(--slate-border);
-      border-top: 2pt solid var(--navy);
-      border-radius: 0 0 3.5pt 3.5pt;
-      padding: calc(5pt * var(--fit)) calc(6.5pt * var(--fit));
-      display: flex;
-      flex-direction: column;
-      min-width: 0;
-    }
-
-    .col-title-bar {
-      display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-      padding-bottom: calc(3pt * var(--fit));
-      margin-bottom: calc(4.5pt * var(--fit));
-      border-bottom: 0.8pt solid #CBD5E1;
-    }
-
-    .main-title-bar {
-      border-bottom-color: #E2D5C3;
-    }
-
-    .col-kicker {
-      font-size: calc(5.8pt * var(--fit));
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      color: var(--navy);
-    }
-
-    .main-kicker { color: var(--crimson); }
-
-    .col-zh {
-      font-size: calc(6.4pt * var(--fit));
-      font-weight: 700;
-      color: var(--ink-muted);
-    }
-
-    /* ---- 栏目色带 (Section Ribbon) ---- */
-    .cat-group {
-      margin-bottom: calc(var(--grp-mb) * var(--fit));
-    }
-
-    .cat-group:last-child { margin-bottom: 0; }
-
-    .sec-ribbon {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 6pt;
-      background: #EEF2F7;
-      border-left: 3pt solid var(--navy);
-      border-bottom: 0.6pt solid #CBD5E1;
-      padding: calc(1.9pt * var(--fit)) 5.5pt;
-      margin-bottom: calc(2.5pt * var(--fit));
-    }
-
-    .side-ribbon {
-      background: #FFFFFF;
-      border: 0.5pt solid var(--slate-border);
-      border-left-width: 3pt;
-      border-radius: 0 2pt 2pt 0;
-    }
-
-    .sec-l {
-      display: inline-flex;
-      align-items: baseline;
-      gap: 5pt;
-      min-width: 0;
-      overflow: hidden;
-      white-space: nowrap;
-    }
-
-    .sec-zh {
-      font-family: var(--font-serif);
-      font-size: calc(var(--fs-sec) * var(--fit));
-      font-weight: 700;
-      color: var(--navy);
-    }
-
-    .sec-en {
-      font-size: calc(var(--fs-sec-en) * var(--fit));
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      color: var(--ink-muted);
-      text-transform: uppercase;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-
-    .sec-cnt {
-      font-size: calc(5.8pt * var(--fit));
-      font-weight: 700;
-      color: var(--navy);
-      background: rgba(15, 34, 61, 0.08);
-      padding: 0.4pt 4pt;
-      border-radius: 6pt;
-      font-variant-numeric: tabular-nums;
-      flex-shrink: 0;
-    }
-
-    /* ---- 单条研报新闻条目（衬线粗标题 × 无衬线正文） ---- */
-    .entry {
-      display: grid;
-      grid-template-columns: calc(var(--num-w) * var(--fit)) minmax(0, 1fr);
-      gap: calc(var(--col-gap) * var(--fit));
-      padding: calc(var(--pad-y) * var(--fit)) 0;
-      border-bottom: 0.5pt solid var(--rule);
-      align-items: start;
-    }
-
-    .ib-sidebar .entry {
-      border-bottom-color: #DCE2EC;
-    }
-
-    .entry:first-child { padding-top: 0.5pt; }
-    .entry:last-child { border-bottom: none; padding-bottom: 0.5pt; }
-
-    .entry-num {
-      font-family: var(--font-serif);
-      font-size: calc(var(--fs-num) * var(--fit));
-      font-weight: 700;
-      color: var(--crimson);
-      line-height: 1.25;
-      font-variant-numeric: tabular-nums;
-      padding-top: 0.5pt;
-    }
-
-    .side-num { color: var(--navy-mid); }
-
-    .entry-body { min-width: 0; }
-
-    .entry-meta {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 4pt;
-      font-size: calc(var(--fs-meta) * var(--fit));
-      line-height: 1.2;
-      color: var(--ink-muted);
-      margin-bottom: calc(var(--mb-meta) * var(--fit));
-    }
-
-    .meta-l {
-      display: inline-flex;
-      align-items: center;
-      gap: 3pt;
-      min-width: 0;
-      overflow: hidden;
-      text-overflow: ellipsis;
-      white-space: nowrap;
-    }
-
-    .meta-r {
-      display: inline-flex;
-      align-items: center;
-      gap: 3.5pt;
-      flex-shrink: 0;
-      font-weight: 700;
-    }
-
-    .cat-dot {
-      width: 4pt;
-      height: 4pt;
-      border-radius: 50%;
-      display: inline-block;
-      flex-shrink: 0;
-    }
-
-    .src-lbl { font-weight: 600; color: var(--ink-body); }
-    .sep { color: #CBD5E1; }
-    .tm-lbl { font-variant-numeric: tabular-nums; }
-    .b-shock { color: var(--crimson); font-weight: 700; }
-    .b-pos { color: var(--up); }
-    .b-neg { color: var(--down); }
-
-    .entry-title {
-      margin: 0 0 calc(var(--mb-title) * var(--fit));
-      font-family: var(--font-serif);
-      font-size: calc(var(--fs-title) * var(--fit));
-      font-weight: 700;
-      line-height: var(--lh-title);
-      color: var(--ink);
-    }
-
-    .entry-sum {
-      margin: 0;
-      font-family: var(--font-sans);
-      font-size: calc(var(--fs-sum) * var(--fit));
-      line-height: var(--lh-sum);
-      color: var(--ink-body);
-    }
-
-    .entry-ents {
-      margin-top: calc(2.5pt * var(--fit));
-      display: flex;
-      flex-wrap: wrap;
-      gap: 4.5pt;
-      font-size: calc(6.5pt * var(--fit));
-      color: var(--ink-muted);
-    }
-
-    /* ---- 少条目时的右侧栏五维覆盖度面板 ---- */
-    .cov-card {
-      margin-top: 8pt;
-      background: #FFFFFF;
-      border: 0.6pt solid var(--slate-border);
-      border-radius: 3pt;
-      padding: 6pt 7pt;
-    }
-
-    .cov-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      font-size: 7pt;
-      font-weight: 700;
-      color: var(--navy);
-      padding-bottom: 4pt;
-      margin-bottom: 5pt;
-      border-bottom: 0.6pt solid var(--rule);
-    }
-
-    .cov-en { font-size: 5.5pt; letter-spacing: 0.1em; color: var(--ink-muted); }
-
-    .cov-row {
-      display: grid;
-      grid-template-columns: 52pt 1fr 14pt;
-      align-items: center;
-      gap: 5pt;
-      font-size: 6.6pt;
-      margin-bottom: 2.6pt;
-      font-variant-numeric: tabular-nums;
-    }
-
-    .cov-row:last-child { margin-bottom: 0; }
-    .cov-lbl { display: inline-flex; align-items: center; gap: 3.5pt; color: var(--ink-body); }
-    .cov-track { height: 4pt; background: #EEF2F7; border-radius: 2pt; overflow: hidden; display: block; }
-    .cov-fill { height: 100%; display: block; border-radius: 2pt; }
-    .cov-num { text-align: right; font-weight: 700; color: var(--ink); }
-
-    /* ---- 密度档位：确保 1–24 条均保留完整摘要并呈现最佳印刷比例 ---- */
-    .tier-spacious {
-      --fs-sec: 8.6pt;
-      --fs-sec-en: 5.8pt;
-      --grp-mb: 8.5pt;
-      --num-w: 17pt;
-      --col-gap: 5pt;
-      --pad-y: 7pt;
-      --fs-num: 10.8pt;
-      --fs-meta: 7pt;
-      --mb-meta: 2pt;
-      --fs-title: 10.2pt;
-      --lh-title: 1.35;
-      --mb-title: 2.5pt;
-      --fs-sum: 8.5pt;
-      --lh-sum: 1.52;
-    }
-
-    .tier-medium {
-      --fs-sec: 7.9pt;
-      --fs-sec-en: 5.4pt;
-      --grp-mb: 5.5pt;
-      --num-w: 14pt;
-      --col-gap: 4pt;
-      --pad-y: 4.4pt;
-      --fs-num: 9.2pt;
-      --fs-meta: 6.2pt;
-      --mb-meta: 1.2pt;
-      --fs-title: 8.7pt;
-      --lh-title: 1.3;
-      --mb-title: 1.8pt;
-      --fs-sum: 7.4pt;
-      --lh-sum: 1.42;
-    }
-
-    .tier-dense {
-      --fs-sec: 7.2pt;
-      --fs-sec-en: 4.9pt;
-      --grp-mb: 3.4pt;
-      --num-w: 12.5pt;
-      --col-gap: 3.2pt;
-      --pad-y: 2.5pt;
-      --fs-num: 8pt;
-      --fs-meta: 5.8pt;
-      --mb-meta: 0.8pt;
-      --fs-title: 7.9pt;
-      --lh-title: 1.25;
-      --mb-title: 1.1pt;
-      --fs-sum: 6.65pt;
-      --lh-sum: 1.32;
-    }
-
-    .tight-clamp .entry-title {
-      display: -webkit-box;
-      -webkit-line-clamp: 2;
-      -webkit-box-orient: vertical;
-      overflow: hidden;
-    }
-
-    .tight-clamp .entry-sum {
-      display: -webkit-box;
-      -webkit-line-clamp: 3;
-      -webkit-box-orient: vertical;
-      overflow: hidden;
-    }
-
-    .empty-box {
-      margin: auto 0;
-      padding: 28pt 20pt;
-      border: 0.8pt dashed var(--slate-border);
-      border-top: 2pt solid var(--navy);
-      border-radius: 4pt;
-      background: #FFFFFF;
-      text-align: center;
-      font-size: 10.5pt;
-      color: var(--ink);
-    }
-
-    .empty-kicker {
-      font-size: 6.5pt;
-      font-weight: 700;
-      letter-spacing: 0.14em;
-      color: var(--crimson);
-      margin-bottom: 6pt;
-    }
-
-    .empty-sub {
-      margin: 6pt 0 0;
-      font-size: 8pt;
-      color: var(--ink-muted);
-    }
-
-    /* ---- 4. 机构研报单行页脚 ---- */
-    .foot {
-      flex: 0 0 auto;
-      margin-top: 4pt;
-      padding-top: 3.5pt;
-      border-top: 1.2pt solid var(--navy);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10pt;
-      font-size: 6.2pt;
-      color: var(--ink-muted);
-      font-variant-numeric: tabular-nums;
-      white-space: nowrap;
-    }
-
-    .foot-left {
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-
-    .foot-right { flex-shrink: 0; }
-    .foot-link { color: var(--crimson); font-weight: 700; }
-    .ctry-pill {
-      display: inline-block;
-      padding: 0.3pt 3.5pt;
-      margin-right: 3pt;
-      border-radius: 2pt;
-      background: #E8EEF6;
-      color: var(--navy);
-      font-size: 5.8pt;
-      font-weight: 700;
-      vertical-align: middle;
-    }
-  </style>
-</head>
-<body>
-  <div class="sheet tier-dense" id="sheetRoot" data-page="1">
-    <header class="ib-banner">
-      <div>
-        <div class="bn-kicker">CAMBODIA DAILY BRIEFING · MORNING RESEARCH NOTE</div>
-        <h1 class="bn-title">柬埔寨国别动态每日简报</h1>
-        <p class="bn-sub">覆盖政治、经济、文化、社会、生态、对外外交与军事七大维度的柬埔寨每日精选动态</p>
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8">
+    <title>柬埔寨国别动态每日简报 · 2026-12-22 投行宏观晨报</title><style>
+@page {size:A4 portrait;margin:0}
+*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+:root{--navy:#0c293c;--teal:#006863;--ink:#102c40;--text:#334858;--muted:#586d7b;--rule:#d6dfdd;
+--serif:'Songti SC','STSong','Noto Serif CJK SC','Noto Sans CJK SC',serif;
+--sans:Arial,'PingFang SC','Noto Sans CJK SC',sans-serif}
+body{width:210mm;margin:0;font-family:var(--sans);background:white;color:var(--ink);font-variant-numeric:tabular-nums}
+h1,h2,h3,p{margin:0}a{color:inherit;text-decoration:none}
+.sheet{width:210mm;height:296.4mm;background:#fff;break-after:page;display:flex;flex-direction:column;--size:9pt;--gap:3pt;padding:0 23pt 13pt}
+.sheet:last-child,.sheet:last-of-type{break-after:auto}
+.ib-banner{position:relative;display:flex;align-items:center;justify-content:space-between;flex:none;background:var(--navy);color:white;
+margin:0 -23pt;height:90pt;padding:0 23pt;overflow:hidden;border-bottom:2.2pt solid #c5a063}
+.plate{position:absolute;left:25%;top:0;height:100%;width:56%;pointer-events:none}
+.bn-left,.bn-right{position:relative}
+.bn-kicker{font-weight:600;font-size:8.5pt;color:#f1d09b;letter-spacing:.14em;display:flex;align-items:center;gap:6pt}
+.bn-kicker svg{width:14pt;height:12pt}.bn-kicker small{font:600 6.7pt Arial;letter-spacing:.15em}
+.bn-title{font-size:26pt;line-height:1.18;font-family:var(--serif);letter-spacing:.085em;margin-top:6pt}
+.bn-title small{margin-left:8pt;font:400 11pt Georgia,'Times New Roman',serif;letter-spacing:.13em;color:#f4e8d3}
+.bn-right{text-align:right}.issue{font:normal 17pt Georgia,serif;letter-spacing:.04em}
+.subdate{margin-top:6pt;font-size:7.7pt;color:#d6e4ea}.index{font-size:7pt;color:#f1d09b;margin-top:6pt;letter-spacing:.08em}
+.kpi-grid{display:grid;grid-template-columns:repeat(3,1fr) 1.15fr;padding:10pt 0 9pt;flex:none;border-bottom:.75pt solid #7f989b}
+.kpi-card{padding:0 10pt;min-width:0;border-left:.55pt solid #c8d4d3}
+.kpi-card:first-child{padding-left:0;border:0}.kpi-card:last-child{padding-right:0}
+.kpi-top,.kpi-val-row,.pulse-sent{display:flex;align-items:baseline;justify-content:space-between;gap:3pt}
+.kpi-top{font:600 7.3pt var(--sans);letter-spacing:.03em;white-space:nowrap;color:var(--muted)}
+.kpi-sub{font:400 6.6pt var(--sans);letter-spacing:0}
+.kpi-val-row,.pulse-sent{margin-top:3pt;height:14pt}
+.kpi-val{font:600 12.1pt Arial;letter-spacing:-.02em}.kpi-chg,.kpi-note{font-size:7.3pt}.up,.ps-pos{color:#006b60}.down,.ps-neg,.hl{color:#a13e27}
+.pulse-sent{font-size:7.7pt;line-height:14pt}.ps-sep{color:#b9c7cb}.dim-bar{display:none}
+.content-wrap{flex:1;min-height:0;padding:0;margin:9pt 0}
+.ib-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:21pt;align-items:start;position:relative}
+.ib-grid:before{position:absolute;content:'';left:50%;top:0;bottom:0;border-left:.55pt solid var(--rule)}
+.col-main,.ib-sidebar{min-width:0;font-size:var(--size)}
+.cat-group+.cat-group{margin-top:.67em}
+.sec-ribbon{display:flex;align-items:center;gap:7pt;height:1.96em;color:var(--teal);border-bottom:1pt solid #32766e}
+.sec-ribbon:before{content:'';height:.83em;width:2.3pt;background:#c49350}
+.sec-l{display:flex;align-items:baseline;gap:6pt;flex:1}
+.sec-zh{font:bold 1.15em var(--sans);letter-spacing:.1em}
+.sec-en{font:600 .72em Arial;letter-spacing:.105em;color:#54767a}
+.sec-cnt{font:italic 1em Georgia,serif;color:#587579}
+.entry{display:flex;gap:.58em;align-items:flex-start;padding:var(--gap) 0}
+.entry+.entry{border-top:.5pt solid var(--rule)}
+.entry-body{min-width:0;flex:1}
+.entry-num{font:italic 1.14em/1.28 Georgia,'Times New Roman',serif;color:#9d6b32;min-width:1.18em}
+.entry-title{font:700 1.11em/1.34 var(--sans);color:var(--ink);overflow-wrap:anywhere;letter-spacing:.005em}
+.entry-sum{font:400 1em/1.4 var(--sans);color:var(--text);margin-top:.15em;overflow-wrap:anywhere;text-align:justify}
+.entry-meta{display:flex;align-items:baseline;justify-content:space-between;gap:4pt;color:var(--muted);font-size:.8em;line-height:1.27;margin-top:.22em}
+.meta-l,.meta-r{display:flex;gap:.58em;align-items:baseline}.meta-l{min-width:0;overflow-wrap:anywhere}
+.meta-r,.tm-lbl,.ctry-pill{flex:none;color:#516574}.ctry-pill{font-weight:700;color:var(--teal)}
+.b-shock{color:#a3432a;font-weight:bold}.b-pos,.b-neg{color:#667983}
+.entry-ents{font-size:.81em;color:var(--teal);margin-top:.26em}.ent-tag{margin-right:.9em}
+.single .ib-grid{display:block}.single .ib-grid:before,.single .ib-sidebar{display:none}
+.single .entry-body{display:grid;grid-template-columns:1fr 112pt;column-gap:12pt}
+.single .entry-title,.single .entry-sum,.single .entry-ents{grid-column:1}
+.single .entry-meta{grid-column:2;grid-row:1/4;display:block;text-align:right;margin:0}
+.single .src-lbl{width:100%;line-height:1.4}.single .sep{display:none}.single .meta-l,.single .meta-r{justify-content:flex-end;flex-wrap:wrap;gap:2pt 4pt}.single .meta-r{margin-top:1pt}.single .meta-l{row-gap:1pt}
+.single .entry-num{font-size:1.4em;line-height:1.1}
+.cov-card{margin-top:16pt;display:grid;grid-template-columns:repeat(7,1fr);gap:8pt;background:#f1f5f3;padding:12pt 14pt}
+.cov-head{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;font-size:9pt;color:var(--teal);font-weight:bold}
+.cov-en{font:600 7pt Arial;letter-spacing:.14em}
+.cov-row{display:grid;grid-template-columns:1fr auto;align-items:center;gap:5pt;font-size:8pt}
+.cov-track{grid-column:1/-1;grid-row:2;height:3pt;background:#d8e1df}.cov-fill{display:block;height:100%;background:var(--teal)!important}
+.cov-num{font:bold 10pt Arial}
+.foot{flex:none;display:flex;justify-content:space-between;align-items:center;gap:7pt;border-top:1.1pt solid var(--navy);padding-top:6pt;font-size:7.2pt;color:var(--muted)}
+.foot strong{color:var(--navy)}.foot a{color:var(--teal);font-weight:600}.folio{font:600 8pt var(--sans)}
+.empty-box{border-top:1pt solid var(--teal);padding:22pt 0}.empty-box p{font-size:15pt;margin:14pt 0}.empty-box .empty-sub{font-size:10pt;color:var(--muted)}
+.empty-kicker{font-size:8pt;color:var(--teal);letter-spacing:.12em}
+</style></head>
+    <body><div class="sheet tier-dense" id="sheetRoot" data-page="1">
+    <header class="ib-banner" aria-label="柬埔寨国别动态每日简报">
+      <svg class="plate" viewBox="0 0 404 96" aria-hidden="true">
+    <g fill="none" stroke="#285267" stroke-width=".40"><path d="M0 90 C95 14 148 126 238 51.0 S340 24 404 14"/><path d="M0 90 C95 17 148 122 238 49.25 S340 26 404 14"/><path d="M0 90 C95 20 148 118 238 47.5 S340 28 404 14"/><path d="M0 90 C95 23 148 114 238 45.75 S340 30 404 14"/><path d="M0 90 C95 26 148 110 238 44.0 S340 32 404 14"/><path d="M0 90 C95 29 148 106 238 42.25 S340 34 404 14"/><path d="M0 90 C95 32 148 102 238 40.5 S340 36 404 14"/><path d="M0 90 C95 35 148 98 238 38.75 S340 38 404 14"/><path d="M0 90 C95 38 148 94 238 37.0 S340 40 404 14"/><path d="M0 90 C95 41 148 90 238 35.25 S340 42 404 14"/><path d="M0 90 C95 44 148 86 238 33.5 S340 44 404 14"/><path d="M0 90 C95 47 148 82 238 31.75 S340 46 404 14"/><path d="M0 90 C95 50 148 78 238 30.0 S340 48 404 14"/><path d="M0 90 C95 53 148 74 238 28.25 S340 50 404 14"/><path d="M0 90 C95 56 148 70 238 26.5 S340 52 404 14"/><path d="M0 90 C95 59 148 66 238 24.75 S340 54 404 14"/><path d="M0 90 C95 62 148 62 238 23.0 S340 56 404 14"/><path d="M0 90 C95 65 148 58 238 21.25 S340 58 404 14"/><path d="M0 90 C95 68 148 54 238 19.5 S340 60 404 14"/><path d="M0 90 C95 71 148 50 238 17.75 S340 62 404 14"/><path d="M0 90 C95 74 148 46 238 16.0 S340 64 404 14"/><path d="M0 90 C95 77 148 42 238 14.25 S340 66 404 14"/><path d="M0 90 C95 80 148 38 238 12.5 S340 68 404 14"/><path d="M0 90 C95 83 148 34 238 10.75 S340 70 404 14"/><path d="M0 90 C95 86 148 30 238 9.0 S340 72 404 14"/><path d="M0 90 C95 89 148 26 238 7.25 S340 74 404 14"/></g>
+    <g transform="translate(113 3)">
+    <circle cx="90" cy="45" r="39" fill="none" stroke="#51727d" stroke-width=".6" stroke-dasharray="1 3"/>
+    <circle cx="90" cy="45" r="52" fill="none" stroke="#40616c" stroke-width=".4"/>
+    <path d="M54.3,69.3 53.9,69.5 53.3,69.2 53.3,68.1 53.6,67.4 54.1,67.3 54.3,69.3ZM59.3,80.1 58.7,80.9 57.6,79.3 59.3,80.1ZM137.7,4.0 138.0,5.1 137.2,7.0 136.3,8.8 134.8,10.4 134.7,11.6 134.2,15.0 134.4,16.1 134.7,17.1 135.2,17.6 136.6,21.0 137.8,24.1 139.0,26.6 139.3,28.2 138.1,32.3 136.8,36.0 137.0,37.8 137.5,39.7 138.1,42.2 138.3,45.3 138.0,47.4 137.4,48.7 136.3,50.0 135.3,50.7 134.1,49.6 133.2,49.5 131.9,49.9 130.9,50.4 128.9,52.3 126.7,54.2 123.6,54.7 122.4,56.1 121.1,56.2 118.7,56.3 117.1,56.6 117.1,57.3 117.0,60.7 117.0,61.4 115.7,61.7 113.8,61.2 111.3,60.4 109.5,60.3 108.5,61.7 108.0,62.3 107.3,62.4 106.6,62.6 106.3,63.3 106.3,64.1 106.6,65.5 106.7,67.6 106.7,69.1 107.3,70.1 111.2,73.3 112.3,74.0 112.5,74.5 111.8,76.2 112.4,78.7 111.2,78.6 109.2,77.6 108.2,76.9 107.0,77.5 106.6,77.4 105.8,76.2 104.8,74.9 103.7,74.9 101.4,75.4 99.1,75.7 98.3,75.7 97.9,75.9 96.6,77.7 96.0,77.4 93.7,76.7 91.5,76.4 91.1,76.9 91.4,78.4 91.8,79.8 91.6,80.5 90.4,81.2 88.9,82.6 87.9,83.6 87.3,83.9 84.9,83.9 82.6,84.0 81.6,85.0 80.8,85.8 80.0,86.0 76.9,83.5 70.9,82.7 70.2,81.6 69.6,81.3 69.1,82.8 65.8,84.1 64.4,83.3 63.3,82.3 63.5,81.1 64.5,80.1 66.1,79.4 66.9,76.9 65.6,73.6 64.5,72.7 63.3,72.0 62.1,73.2 61.1,75.2 60.0,76.3 58.5,76.5 56.3,76.4 55.4,73.3 55.1,70.7 55.4,67.7 55.8,66.0 53.6,63.5 53.5,61.2 52.5,60.0 52.2,60.6 52.2,61.3 51.9,60.8 48.5,53.9 47.9,50.8 48.5,48.3 48.9,47.5 47.9,46.2 46.5,44.8 44.1,42.9 43.9,39.8 43.4,36.3 42.7,35.1 41.5,32.9 40.9,31.1 40.7,26.2 41.0,25.9 42.8,25.7 45.0,25.4 45.3,24.6 44.9,24.0 46.3,22.9 48.4,20.5 49.9,18.0 51.1,16.4 51.7,14.9 54.0,12.6 57.1,11.1 59.3,10.8 61.5,10.2 63.6,9.5 64.6,9.4 67.2,10.3 68.7,10.5 70.2,10.5 71.7,10.6 73.1,10.5 76.3,9.9 79.7,10.4 82.8,10.0 86.6,9.3 88.4,9.7 90.1,10.5 90.4,11.9 90.8,12.6 91.3,13.1 92.1,13.1 93.0,12.1 93.9,11.0 94.2,11.4 94.6,12.5 95.3,13.6 96.0,14.4 97.2,15.4 98.0,15.4 100.6,14.5 104.5,15.8 104.9,16.5 106.2,17.9 107.6,18.9 110.6,19.0 111.7,16.5 111.1,15.0 109.4,12.4 108.9,10.9 109.5,10.6 112.4,10.4 112.9,10.1 113.5,8.4 114.3,8.6 116.0,8.8 117.7,7.6 118.7,6.4 119.2,7.0 119.8,7.8 120.5,8.3 121.7,9.0 123.1,10.1 123.9,11.1 124.6,11.5 126.4,11.2 127.8,10.0 128.5,9.3 129.1,9.5 130.0,9.5 131.8,8.0 132.9,6.5 133.4,6.2 135.1,6.9 135.7,6.7 136.6,4.8 137.7,4.0Z" fill="#d9b77a" stroke="#f8deae" stroke-width=".36" stroke-linejoin="round"/>
+    </g></svg>
+      <div class="bn-left">
+        <div class="bn-kicker" title="MORNING RESEARCH NOTE"><svg viewBox="0 0 21 16" fill="#edc787"><path d="M0 15L6 1H10L4 15ZM6 15L12 1H16L10 15ZM12 15L16 6L20 15Z"/></svg>
+          东盟国别简报 <small>ASEAN DAILY</small></div>
+        <h1 class="bn-title">柬埔寨<small>CAMBODIA</small></h1>
       </div>
-      <div class="bn-right">
-        <div class="bn-date">2026年12月22日 星期二 · 15:09 (UTC+8)</div>
-        <div class="bn-meta">
-          <span>ISSUE 20261222</span>
-          <span>·</span>
-          <span>每日国别简报</span>
-          <a class="banner-pill" href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/" target="_blank" rel="noopener noreferrer">在线交互终端 ↗</a>
-        </div>
+      <div class="bn-right"><div class="issue">2026.12.22</div>
+        <div class="subdate">星期二　15:09 北京时间</div>
+        <div class="index" title="每日国别简报">第 20261222 期</div>
       </div>
     </header>
-    <div class="ib-banner-accent"></div>
-
-    <section class="kpi-grid"><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">USD / KHR</span><span class="kpi-sub">OpenER 参考</span></div><div class="kpi-val-row"><span class="kpi-val">4,080.69</span><span class="kpi-chg up">+0.01%</span></div></div><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">CNY / KHR</span><span class="kpi-sub">OpenER 参考</span></div><div class="kpi-val-row"><span class="kpi-val">607.97</span><span class="kpi-chg down">-0.04%</span></div></div><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">EUR / KHR</span><span class="kpi-sub">OpenER 参考</span></div><div class="kpi-val-row"><span class="kpi-val">4,366.10</span><span class="kpi-chg up">+0.17%</span></div></div><div class="kpi-card kpi-pulse"><div class="kpi-top"><span class="kpi-lbl pulse-lbl">RESEARCH PULSE</span><span class="kpi-sub">精选 <strong>24</strong> · <span class="hl">◆0</span></span></div><div class="pulse-sent"><span class="ps-pos">偏多 21</span><span class="ps-sep">·</span><span class="ps-neg">偏空 1</span><span class="ps-sep">·</span><span class="ps-neu">中性 2</span></div><div class="dim-bar"><span class="bar-seg" style="width:8.33%;background:#991B1B"></span><span class="bar-seg" style="width:62.50%;background:#1D4ED8"></span><span class="bar-seg" style="width:8.33%;background:#6D28D9"></span><span class="bar-seg" style="width:16.67%;background:#0E7490"></span><span class="bar-seg" style="width:4.17%;background:#334155"></span></div></div></section>
-
-    <main class="content-wrap" id="contentWrap">
-      <div class="ib-grid" id="briefGrid"><div class="col-main" id="colLeft"><div class="col-title-bar main-title-bar"><span class="col-kicker main-kicker">POLITICS, ECONOMY &amp; CORE DYNAMICS</span><span class="col-zh">核心政经动态</span></div><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#1D4ED8"><span class="sec-l"><span class="sec-zh">经济：发展、产业、财税、金融与贸易</span><span class="sec-en">ECONOMY, FINANCE &amp; TRADE</span></span><span class="sec-cnt">15</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">01</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Khmer Times</span><span class="sep">·</span><span class="tm-lbl">12-22 14:17</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-22.html#read-0fc7f17b96752eca" target="_blank" rel="noopener noreferrer">柬埔寨股市首只1000万美元社会债券上市</a></h3><p class="entry-sum">柬埔寨股市首只1000万美元社会债券成功上市，标志着柬埔寨资本市场又一重要进展。</p></div></article><article class="entry"><div class="entry-num">02</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Khmer Times</span><span class="sep">·</span><span class="tm-lbl">12-22 13:17</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-22.html#read-a3969a8a3bd02e52" target="_blank" rel="noopener noreferrer">柬土两国商讨加强经贸合作以实现10亿美元贸易目标</a></h3><p class="entry-sum">柬埔寨与土耳其商讨加强经贸合作，旨在实现相关亿美元的年度贸易目标。</p></div></article><article class="entry"><div class="entry-num">03</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">柬中時報</span><span class="sep">·</span><span class="tm-lbl">12-22 12:57</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-22.html#read-98fb68529fb22e52" target="_blank" rel="noopener noreferrer">柬埔寨推进西港总体发展规划</a></h3><p class="entry-sum">柬埔寨推进西哈努克港总体发展规划，旨在打造区域物流枢纽。</p></div></article><article class="entry"><div class="entry-num">04</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">https://www.gdshe.org/</span><span class="sep">·</span><span class="tm-lbl">12-22 11:36</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-22.html#read-c4115d2a4105ea22" target="_blank" rel="noopener noreferrer">柬埔寨菩萨水电站机组并网发电</a></h3><p class="entry-sum">柬埔寨菩萨水电站机组成功并网发电，标志着首汛即立功。</p></div></article><article class="entry"><div class="entry-num">05</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Cambodia Investment Review</span><span class="sep">·</span><span class="tm-lbl">12-22 11:36</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-22.html#read-acdedcf2d7b7a0bc" target="_blank" rel="noopener noreferrer">柬埔寨微贷行业在数字借贷与AI重塑下迈向新篇章</a></h3><p class="entry-sum">柬埔寨微贷行业正通过加强消费者保护和负责任放贷，推动金融科技和人工智能的发展，目前有130万借款人。</p></div></article><article class="entry"><div class="entry-num">06</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Cambodia Investment Review</span><span class="sep">·</span><span class="tm-lbl">12-22 10:55</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-22.html#read-f63832b822ed4738" target="_blank" rel="noopener noreferrer">柬埔寨银行协会概述加强网络安全和客户保护措施</a></h3><p class="entry-sum">柬埔寨银行协会概述了加强网络安全和客户保护的措施，涉及金融监管和网络安全，属于经济领域。</p></div></article><article class="entry"><div class="entry-num">07</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Khmer Times</span><span class="sep">·</span><span class="tm-lbl">12-22 01:23</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-22.html#read-b7d73089e834c8b8" target="_blank" rel="noopener noreferrer">柬埔寨39个经济特区入驻超千个投资项目</a></h3><p class="entry-sum">柬埔寨39个经济特区入驻超过1000个投资项目，推动经济发展。</p></div></article><article class="entry"><div class="entry-num">08</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Khmer Times</span><span class="sep">·</span><span class="tm-lbl">12-22 01:22</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-22.html#read-123f5240645ebbea" target="_blank" rel="noopener noreferrer">柬埔寨非服装出口激增</a></h3><p class="entry-sum">柬埔寨非服装出口大幅增长，显示经济多元化进展。</p></div></article><article class="entry"><div class="entry-num">09</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Khmer Times</span><span class="sep">·</span><span class="tm-lbl">12-22 01:19</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-22.html#read-419d782c178b26f7" target="_blank" rel="noopener noreferrer">柬韩KDIC达成Camko城合作协议</a></h3><p class="entry-sum">柬埔寨与韩国KDIC达成关于Camko城的合作协议，推动城市开发。</p></div></article><article class="entry"><div class="entry-num">10</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Khmer Times</span><span class="sep">·</span><span class="tm-lbl">12-22 01:16</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-22.html#read-28153d502d2bfae7" target="_blank" rel="noopener noreferrer">柬央行与柴桢省推动里尔及数字支付普及</a></h3><p class="entry-sum">柬埔寨国家银行与柴桢省寻求扩大里尔和数字支付的使用范围。</p></div></article><article class="entry"><div class="entry-num">11</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Khmer Times</span><span class="sep">·</span><span class="tm-lbl">12-22 01:15</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-22.html#read-9578f94446c242f2" target="_blank" rel="noopener noreferrer">柬与捷克启动自由贸易协定谈判</a></h3><p class="entry-sum">柬埔寨与捷克共和国开始就自由贸易协定进行谈判。</p></div></article><article class="entry"><div class="entry-num">12</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Cambodia Investment Review</span><span class="sep">·</span><span class="tm-lbl">12-22 09:47</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-22.html#read-94218c177d625d2d" target="_blank" rel="noopener noreferrer">Smart Axiata与WorldBridge Group签署谅解备忘录，推进柬埔寨数字连通性</a></h3><p class="entry-sum">Smart Axiata与WorldBridge Group签署谅解备忘录，推进柬埔寨数字连通性。</p></div></article><article class="entry"><div class="entry-num">13</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Construction &amp; Property News</span><span class="sep">·</span><span class="tm-lbl">12-22 08:20</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-22.html#read-0ee0c4121884aff9" target="_blank" rel="noopener noreferrer">柬埔寨西港特区项目延期激励</a></h3><p class="entry-sum">柬埔寨政府延长对西港特区533个项目近90亿美元的特殊激励政策</p></div></article><article class="entry"><div class="entry-num">14</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">东盟头条</span><span class="sep">·</span><span class="tm-lbl">12-22 03:00</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-22.html#read-cd12e9be1e81ff22" target="_blank" rel="noopener noreferrer">柬埔寨大金欧数据中心开工</a></h3><p class="entry-sum">柬埔寨大金欧数据中心开工，Metfone投资超6000万美元。</p></div></article><article class="entry"><div class="entry-num">15</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">International Business Times AU</span><span class="sep">·</span><span class="tm-lbl">12-22 00:07</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-22.html#read-c9a11bcf4b9388a2" target="_blank" rel="noopener noreferrer">Emerald Resources股价上涨</a></h3><p class="entry-sum">Emerald Resources股价上涨2.6%，该公司正在西澳大利亚准备Dingo Range矿的建设。</p></div></article></div></section></div><aside class="ib-sidebar" id="colRight"><div class="col-title-bar"><span class="col-kicker">SECTORAL &amp; EXTERNAL BRIEFING</span><span class="col-zh">分领域动态全览</span></div><section class="cat-group"><div class="sec-ribbon side-ribbon" style="border-left-color:#991B1B"><span class="sec-l"><span class="sec-zh">政治</span><span class="sec-en">POLITICS, LAW &amp; GOVERNANCE</span></span><span class="sec-cnt">2</span></div><div class="cat-entries"><article class="entry"><div class="entry-num side-num">16</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">cambodianess</span><span class="sep">·</span><span class="tm-lbl">12-22 07:06</span></span><span class="meta-r"><span class="b-neg">偏空</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-22.html#read-3a234f94b79d23b9" target="_blank" rel="noopener noreferrer">柬埔寨反对派联盟破裂，烛光党暂停与柬埔寨意志党合作</a></h3><p class="entry-sum">柬埔寨反对派联盟因领导权争议破裂，烛光党暂停与柬埔寨意志党合作。</p></div></article><article class="entry"><div class="entry-num side-num">17</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Seoul Economic Daily</span><span class="sep">·</span><span class="tm-lbl">12-22 07:05</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-22.html#read-ab1e447c2a143a41" target="_blank" rel="noopener noreferrer">柬埔寨移交‘毒枭’嫌疑人，韩国遣返146名嫌疑人</a></h3><p class="entry-sum">柬埔寨移交一名‘毒枭’嫌疑人给韩国，韩国遣返146名嫌疑人。</p></div></article></div></section><section class="cat-group"><div class="sec-ribbon side-ribbon" style="border-left-color:#6D28D9"><span class="sec-l"><span class="sec-zh">社会</span><span class="sec-en">SOCIETY, LIVELIHOOD &amp; SAFETY</span></span><span class="sec-cnt">2</span></div><div class="cat-entries"><article class="entry"><div class="entry-num side-num">18</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Phnom Penh Post</span><span class="sep">·</span><span class="tm-lbl">12-22 14:34</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-22.html#read-b59b0871805827bc" target="_blank" rel="noopener noreferrer">柬埔寨解决农村教师短缺问题</a></h3><p class="entry-sum">柬埔寨通过激励措施和改革来解决农村教师短缺问题。</p></div></article><article class="entry"><div class="entry-num side-num">19</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Cổng thông tin điện tử tỉnh An Giang</span><span class="sep">·</span><span class="tm-lbl">12-22 13:40</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-22.html#read-d42e8cfb0e6aa53f" target="_blank" rel="noopener noreferrer">安江省与干拉省加强可持续发展合作</a></h3><p class="entry-sum">安江省与干拉省加强合作，共同推动可持续发展项目，促进地方经济与社会进步。</p></div></article></div></section><section class="cat-group"><div class="sec-ribbon side-ribbon" style="border-left-color:#0E7490"><span class="sec-l"><span class="sec-zh">对外外交</span><span class="sec-en">FOREIGN AFFAIRS &amp; COOPERATION</span></span><span class="sec-cnt">4</span></div><div class="cat-entries"><article class="entry"><div class="entry-num side-num">20</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Khmer Times</span><span class="sep">·</span><span class="tm-lbl">12-22 01:17</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-22.html#read-30e0cd9ba3792982" target="_blank" rel="noopener noreferrer">柬越深化贸易和投资关系</a></h3><p class="entry-sum">柬埔寨与越南深化贸易和投资关系，双边合作进一步加强。</p></div></article><article class="entry"><div class="entry-num side-num">21</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Kiripost</span><span class="sep">·</span><span class="tm-lbl">12-22 10:38</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-22.html#read-514ab1fc925a4c15" target="_blank" rel="noopener noreferrer">柬埔寨选出20名青年代表参加第50届东盟-日本青年交流计划</a></h3><p class="entry-sum">柬埔寨选出20名青年代表参加第50届东盟-日本青年交流计划。</p></div></article><article class="entry"><div class="entry-num side-num">22</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Vietnam.vn</span><span class="sep">·</span><span class="tm-lbl">12-22 10:19</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-22.html#read-f22e71c303542387" target="_blank" rel="noopener noreferrer">越南与柬埔寨努力实现双边贸易额200亿美元目标</a></h3><p class="entry-sum">越南与柬埔寨努力实现双边贸易额200亿美元目标。</p></div></article><article class="entry"><div class="entry-num side-num">23</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">thephilbiznews</span><span class="sep">·</span><span class="tm-lbl">12-22 00:00</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-22.html#read-32446f7b808241e6" target="_blank" rel="noopener noreferrer">菲律宾与柬埔寨大学合作研究南中国海安全</a></h3><p class="entry-sum">菲律宾与柬埔寨皇家大学合作研究南中国海安全问题，旨在促进东盟内部讨论。</p></div></article></div></section><section class="cat-group"><div class="sec-ribbon side-ribbon" style="border-left-color:#334155"><span class="sec-l"><span class="sec-zh">军事</span><span class="sec-en">DEFENSE &amp; MILITARY</span></span><span class="sec-cnt">1</span></div><div class="cat-entries"><article class="entry"><div class="entry-num side-num">24</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Vietnam.vn</span><span class="sep">·</span><span class="tm-lbl">12-22 10:10</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-22.html#read-4b61c663cc17a406" target="_blank" rel="noopener noreferrer">越南与柬埔寨在国防和安全领域保持密切合作</a></h3><p class="entry-sum">越南与柬埔寨在国防和安全领域保持着密切合作。</p></div></article></div></section></aside></div>
-    </main>
-
+    <section class="kpi-grid"><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">USD / KHR</span><span class="kpi-sub">OpenER</span></div><div class="kpi-val-row"><span class="kpi-val">4,080.69</span><span class="kpi-chg up">+0.01%</span></div></div><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">CNY / KHR</span><span class="kpi-sub">OpenER</span></div><div class="kpi-val-row"><span class="kpi-val">607.97</span><span class="kpi-chg down">-0.04%</span></div></div><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">EUR / KHR</span><span class="kpi-sub">OpenER</span></div><div class="kpi-val-row"><span class="kpi-val">4,366.10</span><span class="kpi-chg up">+0.17%</span></div></div><div class="kpi-card kpi-pulse"><div class="kpi-top"><span class="kpi-lbl pulse-lbl">本期精选</span><span class="kpi-sub"><strong>24 条</strong> · 高冲击 0</span></div><div class="pulse-sent"><span class="ps-pos">偏多 21</span><span class="ps-sep">·</span><span class="ps-neg">偏空 1</span><span class="ps-sep">·</span><span class="ps-neu">中性 2</span></div></div></section>
+    <main class="content-wrap" id="contentWrap"><div class="ib-grid" id="briefGrid"><div class="col-main" id="colLeft"><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#991B1B"><span class="sec-l"><span class="sec-zh">政治</span><span class="sec-en" title="POLITICS, LAW &amp; GOVERNANCE">POLITICS</span></span><span class="sec-cnt">2</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">01</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-22.html#read-3a234f94b79d23b9" target="_blank" rel="noopener noreferrer">柬埔寨反对派联盟破裂，烛光党暂停与柬埔寨意志党合作</a></h3><p class="entry-sum">柬埔寨反对派联盟因领导权争议破裂，烛光党暂停与柬埔寨意志党合作。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">cambodianess</span><span class="sep">·</span><span class="tm-lbl">07:06</span></span><span class="meta-r"><span class="b-neg">偏空</span></span></div></div></article><article class="entry"><div class="entry-num">02</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-22.html#read-ab1e447c2a143a41" target="_blank" rel="noopener noreferrer">柬埔寨移交‘毒枭’嫌疑人，韩国遣返146名嫌疑人</a></h3><p class="entry-sum">柬埔寨移交一名‘毒枭’嫌疑人给韩国，韩国遣返146名嫌疑人。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Seoul Economic Daily</span><span class="sep">·</span><span class="tm-lbl">07:05</span></span><span class="meta-r"></span></div></div></article></div></section><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#6D28D9"><span class="sec-l"><span class="sec-zh">社会</span><span class="sec-en" title="SOCIETY, LIVELIHOOD &amp; SAFETY">SOCIETY</span></span><span class="sec-cnt">2</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">03</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-22.html#read-b59b0871805827bc" target="_blank" rel="noopener noreferrer">柬埔寨解决农村教师短缺问题</a></h3><p class="entry-sum">柬埔寨通过激励措施和改革来解决农村教师短缺问题。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Phnom Penh Post</span><span class="sep">·</span><span class="tm-lbl">14:34</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div></div></article><article class="entry"><div class="entry-num">04</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-22.html#read-d42e8cfb0e6aa53f" target="_blank" rel="noopener noreferrer">安江省与干拉省加强可持续发展合作</a></h3><p class="entry-sum">安江省与干拉省加强合作，共同推动可持续发展项目，促进地方经济与社会进步。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Cổng thông tin điện tử tỉnh An Giang</span><span class="sep">·</span><span class="tm-lbl">13:40</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div></div></article></div></section><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#0E7490"><span class="sec-l"><span class="sec-zh">对外外交</span><span class="sec-en" title="FOREIGN AFFAIRS &amp; COOPERATION">DIPLOMACY</span></span><span class="sec-cnt">4</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">05</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-22.html#read-30e0cd9ba3792982" target="_blank" rel="noopener noreferrer">柬越深化贸易和投资关系</a></h3><p class="entry-sum">柬埔寨与越南深化贸易和投资关系，双边合作进一步加强。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Khmer Times</span><span class="sep">·</span><span class="tm-lbl">01:17</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div></div></article><article class="entry"><div class="entry-num">06</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-22.html#read-514ab1fc925a4c15" target="_blank" rel="noopener noreferrer">柬埔寨选出20名青年代表参加第50届东盟-日本青年交流计划</a></h3><p class="entry-sum">柬埔寨选出20名青年代表参加第50届东盟-日本青年交流计划。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Kiripost</span><span class="sep">·</span><span class="tm-lbl">10:38</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div></div></article><article class="entry"><div class="entry-num">07</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-22.html#read-f22e71c303542387" target="_blank" rel="noopener noreferrer">越南与柬埔寨努力实现双边贸易额200亿美元目标</a></h3><p class="entry-sum">越南与柬埔寨努力实现双边贸易额200亿美元目标。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Vietnam.vn</span><span class="sep">·</span><span class="tm-lbl">10:19</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div></div></article><article class="entry"><div class="entry-num">08</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-22.html#read-32446f7b808241e6" target="_blank" rel="noopener noreferrer">菲律宾与柬埔寨大学合作研究南中国海安全</a></h3><p class="entry-sum">菲律宾与柬埔寨皇家大学合作研究南中国海安全问题，旨在促进东盟内部讨论。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">thephilbiznews</span><span class="sep">·</span><span class="tm-lbl">00:00</span></span><span class="meta-r"></span></div></div></article></div></section><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#334155"><span class="sec-l"><span class="sec-zh">军事</span><span class="sec-en" title="DEFENSE &amp; MILITARY">DEFENCE</span></span><span class="sec-cnt">1</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">09</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-22.html#read-4b61c663cc17a406" target="_blank" rel="noopener noreferrer">越南与柬埔寨在国防和安全领域保持密切合作</a></h3><p class="entry-sum">越南与柬埔寨在国防和安全领域保持着密切合作。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Vietnam.vn</span><span class="sep">·</span><span class="tm-lbl">10:10</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div></div></article></div></section></div><aside class="ib-sidebar" id="colRight"><section class="cat-group"><div class="sec-ribbon side-ribbon" style="border-left-color:#1D4ED8"><span class="sec-l"><span class="sec-zh">经济</span><span class="sec-en" title="ECONOMY, FINANCE &amp; TRADE">ECONOMY</span></span><span class="sec-cnt">15</span></div><div class="cat-entries"><article class="entry"><div class="entry-num side-num">10</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-22.html#read-0fc7f17b96752eca" target="_blank" rel="noopener noreferrer">柬埔寨股市首只1000万美元社会债券上市</a></h3><p class="entry-sum">柬埔寨股市首只1000万美元社会债券成功上市，标志着柬埔寨资本市场又一重要进展。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Khmer Times</span><span class="sep">·</span><span class="tm-lbl">14:17</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div></div></article><article class="entry"><div class="entry-num side-num">11</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-22.html#read-a3969a8a3bd02e52" target="_blank" rel="noopener noreferrer">柬土两国商讨加强经贸合作以实现10亿美元贸易目标</a></h3><p class="entry-sum">柬埔寨与土耳其商讨加强经贸合作，旨在实现相关亿美元的年度贸易目标。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Khmer Times</span><span class="sep">·</span><span class="tm-lbl">13:17</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div></div></article><article class="entry"><div class="entry-num side-num">12</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-22.html#read-98fb68529fb22e52" target="_blank" rel="noopener noreferrer">柬埔寨推进西港总体发展规划</a></h3><p class="entry-sum">柬埔寨推进西哈努克港总体发展规划，旨在打造区域物流枢纽。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">柬中時報</span><span class="sep">·</span><span class="tm-lbl">12:57</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div></div></article><article class="entry"><div class="entry-num side-num">13</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-22.html#read-c4115d2a4105ea22" target="_blank" rel="noopener noreferrer">柬埔寨菩萨水电站机组并网发电</a></h3><p class="entry-sum">柬埔寨菩萨水电站机组成功并网发电，标志着首汛即立功。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">gdshe.org</span><span class="sep">·</span><span class="tm-lbl">11:36</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div></div></article><article class="entry"><div class="entry-num side-num">14</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-22.html#read-acdedcf2d7b7a0bc" target="_blank" rel="noopener noreferrer">柬埔寨微贷行业在数字借贷与AI重塑下迈向新篇章</a></h3><p class="entry-sum">柬埔寨微贷行业正通过加强消费者保护和负责任放贷，推动金融科技和人工智能的发展，目前有130万借款人。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Cambodia Investment Review</span><span class="sep">·</span><span class="tm-lbl">11:36</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div></div></article><article class="entry"><div class="entry-num side-num">15</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-22.html#read-f63832b822ed4738" target="_blank" rel="noopener noreferrer">柬埔寨银行协会概述加强网络安全和客户保护措施</a></h3><p class="entry-sum">柬埔寨银行协会概述了加强网络安全和客户保护的措施，涉及金融监管和网络安全，属于经济领域。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Cambodia Investment Review</span><span class="sep">·</span><span class="tm-lbl">10:55</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div></div></article><article class="entry"><div class="entry-num side-num">16</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-22.html#read-b7d73089e834c8b8" target="_blank" rel="noopener noreferrer">柬埔寨39个经济特区入驻超千个投资项目</a></h3><p class="entry-sum">柬埔寨39个经济特区入驻超过1000个投资项目，推动经济发展。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Khmer Times</span><span class="sep">·</span><span class="tm-lbl">01:23</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div></div></article><article class="entry"><div class="entry-num side-num">17</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-22.html#read-123f5240645ebbea" target="_blank" rel="noopener noreferrer">柬埔寨非服装出口激增</a></h3><p class="entry-sum">柬埔寨非服装出口大幅增长，显示经济多元化进展。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Khmer Times</span><span class="sep">·</span><span class="tm-lbl">01:22</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div></div></article><article class="entry"><div class="entry-num side-num">18</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-22.html#read-419d782c178b26f7" target="_blank" rel="noopener noreferrer">柬韩KDIC达成Camko城合作协议</a></h3><p class="entry-sum">柬埔寨与韩国KDIC达成关于Camko城的合作协议，推动城市开发。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Khmer Times</span><span class="sep">·</span><span class="tm-lbl">01:19</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div></div></article><article class="entry"><div class="entry-num side-num">19</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-22.html#read-28153d502d2bfae7" target="_blank" rel="noopener noreferrer">柬央行与柴桢省推动里尔及数字支付普及</a></h3><p class="entry-sum">柬埔寨国家银行与柴桢省寻求扩大里尔和数字支付的使用范围。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Khmer Times</span><span class="sep">·</span><span class="tm-lbl">01:16</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div></div></article><article class="entry"><div class="entry-num side-num">20</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-22.html#read-9578f94446c242f2" target="_blank" rel="noopener noreferrer">柬与捷克启动自由贸易协定谈判</a></h3><p class="entry-sum">柬埔寨与捷克共和国开始就自由贸易协定进行谈判。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Khmer Times</span><span class="sep">·</span><span class="tm-lbl">01:15</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div></div></article><article class="entry"><div class="entry-num side-num">21</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-22.html#read-94218c177d625d2d" target="_blank" rel="noopener noreferrer">Smart Axiata与WorldBridge Group签署谅解备忘录，推进柬埔寨数字连通性</a></h3><p class="entry-sum">Smart Axiata与WorldBridge Group签署谅解备忘录，推进柬埔寨数字连通性。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Cambodia Investment Review</span><span class="sep">·</span><span class="tm-lbl">09:47</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div></div></article><article class="entry"><div class="entry-num side-num">22</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-22.html#read-0ee0c4121884aff9" target="_blank" rel="noopener noreferrer">柬埔寨西港特区项目延期激励</a></h3><p class="entry-sum">柬埔寨政府延长对西港特区533个项目近90亿美元的特殊激励政策</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Construction &amp; Property News</span><span class="sep">·</span><span class="tm-lbl">08:20</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div></div></article><article class="entry"><div class="entry-num side-num">23</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-22.html#read-cd12e9be1e81ff22" target="_blank" rel="noopener noreferrer">柬埔寨大金欧数据中心开工</a></h3><p class="entry-sum">柬埔寨大金欧数据中心开工，Metfone投资超6000万美元。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">东盟头条</span><span class="sep">·</span><span class="tm-lbl">03:00</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div></div></article><article class="entry"><div class="entry-num side-num">24</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-22.html#read-c9a11bcf4b9388a2" target="_blank" rel="noopener noreferrer">Emerald Resources股价上涨</a></h3><p class="entry-sum">Emerald Resources股价上涨2.6%，该公司正在西澳大利亚准备Dingo Range矿的建设。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">International Business Times AU</span><span class="sep">·</span><span class="tm-lbl">00:07</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div></div></article></div></section></aside></div></main>
     <footer class="foot">
-      <div class="foot-left">点击标题查看详情，译文以来源可用性为准 · 仅供内部研究参考 · 新闻内容与配图版权归原媒体所有</div>
-      <div class="foot-right"><a class="foot-link" href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/" target="_blank" rel="noopener noreferrer">luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh</a> · v2.4.0 · 1/1</div>
+      <div><strong>东盟国别简报</strong>　·　仅供内部研究</div>
+      <div>点击标题查看详情　 /　<a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/">在线阅读 ↗</a>　 ·　v2.5.0</div>
+      <div class="folio"><span class="page-tag">单页版 · 1/1</span></div>
     </footer>
-  </div>
-
-  <script>
-    (function fitAllSheets() {
-      function isOverflowing(wrap, grid, colL, colR) {
-        var avail = wrap.clientHeight;
-        if (avail <= 0) return false;
-        if (grid.scrollHeight > avail + 1) return true;
-        if (colL && colL.scrollHeight > avail + 1) return true;
-        if (colR && colR.scrollHeight > avail + 1) return true;
-        return false;
-      }
-
-      var sheets = document.querySelectorAll(".sheet");
-      for (var i = 0; i < sheets.length; i++) {
-        var sheet = sheets[i];
-        var wrap = sheet.querySelector(".content-wrap");
-        var grid = sheet.querySelector(".ib-grid");
-        if (!wrap || !grid) continue;
-        var colL = sheet.querySelector(".col-main");
-        var colR = sheet.querySelector(".ib-sidebar");
-
-        var scale = 1.0;
-        while (scale > 0.62 && isOverflowing(wrap, grid, colL, colR)) {
-          scale = Math.round((scale - 0.02) * 1000) / 1000;
-          sheet.style.setProperty("--fit", String(scale));
-        }
-        if (isOverflowing(wrap, grid, colL, colR)) {
-          sheet.classList.add("tight-clamp");
-          while (scale > 0.56 && isOverflowing(wrap, grid, colL, colR)) {
-            scale = Math.round((scale - 0.02) * 1000) / 1000;
-            sheet.style.setProperty("--fit", String(scale));
-          }
-        }
-        sheet.setAttribute("data-fit-scale", String(scale));
-      }
-    })();
-  </script>
-</body>
-</html>
+  </div><script>
+function compose(){
+ for(const page of document.querySelectorAll('.sheet')){
+  const wrap=page.querySelector('.content-wrap'), grid=page.querySelector('.ib-grid');
+  if(!grid)continue;
+  const cols=Array.from(grid.children).filter(c=>c.offsetWidth);
+  const limit=wrap.clientHeight-4, count=page.querySelectorAll('.entry').length;
+  const max=count<=6?14:count<=9?12.6:count<=13?11.6:11;
+  function choose(key,el,low,high,check){
+   for(let step=0;step<10;step++){
+    const mid=(high+low)/2;
+    el.style.setProperty(key,mid+'pt');
+    if(check())low=mid;else high=mid;
+   }
+   el.style.setProperty(key,low+'pt');return low;
+  }
+  cols.forEach(c=>c.style.removeProperty('--gap'));
+  page.style.setProperty('--gap',count<14?'4pt':'2.15pt');
+  const size=choose('--size',page,4,max,()=>grid.scrollHeight<=limit);
+  for(const col of cols)choose('--gap',col,0,Math.min(17,size*.94),()=>col.scrollHeight<=limit);
+  page.dataset.font=size.toFixed(2);
+  if(grid.scrollHeight>limit+3) page.dataset.overflow='true';
+ }
+}
+compose();
+document.fonts.ready.then(compose);
+</script></body></html>

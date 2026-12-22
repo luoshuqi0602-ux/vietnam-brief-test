@@ -1,724 +1,122 @@
-<!DOCTYPE html>
-<html lang="zh-CN">
-<head>
-  <meta charset="UTF-8" />
-  <title>马来西亚国别动态每日简报 · 2026-12-22 投行宏观晨报</title>
-  <style>
-    @page {
-      size: A4 portrait;
-      margin: 0;
-    }
-
-    :root {
-      --fit: 1;
-      --paper: #FAF9F6;
-      --surface: #FFFFFF;
-      --navy: #0F223D;
-      --navy-mid: #1E3A5F;
-      --crimson: #9E1B32;
-      --gold: #C59B57;
-      --gold-light: #DFB878;
-      --slate-bg: #F3F5F9;
-      --slate-border: #DCE2EC;
-      --ink: #0F172A;
-      --ink-body: #3A4352;
-      --ink-muted: #64748B;
-      --rule: #E2E8F0;
-      --up: #0D6B4B;
-      --down: #B42318;
-      --font-serif: "Noto Serif CJK SC", "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", Georgia, serif;
-      --font-sans: "Noto Sans CJK SC", "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, sans-serif;
-    }
-
-    * { box-sizing: border-box; }
-
-    html, body {
-      margin: 0;
-      padding: 0;
-      width: 210mm;
-      height: 296.5mm;
-      max-height: 296.5mm;
-      overflow: hidden;
-      background: var(--paper);
-      color: var(--ink);
-      font-family: var(--font-sans);
-      -webkit-print-color-adjust: exact;
-      print-color-adjust: exact;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    a { color: inherit; text-decoration: none; }
-
-    .sheet {
-      --fit: 1;
-      width: 210mm;
-      height: 296.5mm;
-      max-height: 296.5mm;
-      padding: 6.2mm 8.2mm 5.8mm;
-      display: flex;
-      flex-direction: column;
-      overflow: hidden;
-      background: var(--paper);
-      break-after: avoid;
-      page-break-after: avoid;
-    }
-
-    /* ---- 1. 投行深海蓝研报顶栏 ---- */
-    .ib-banner {
-      flex: 0 0 auto;
-      background: linear-gradient(135deg, #0D1E36 0%, #152D4F 100%);
-      color: #FFFFFF;
-      border-radius: 3.5pt 3.5pt 0 0;
-      padding: 7.5pt 10.5pt 7pt;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10pt;
-      position: relative;
-    }
-
-    .ib-banner-accent {
-      flex: 0 0 auto;
-      height: 2.2pt;
-      background: linear-gradient(90deg, #9E1B32 0%, #C59B57 52%, #1E3A5F 100%);
-      border-radius: 0 0 2pt 2pt;
-      margin-bottom: 5pt;
-    }
-
-    .bn-kicker {
-      font-size: 6pt;
-      font-weight: 700;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-      color: var(--gold-light);
-      margin-bottom: 2pt;
-    }
-
-    .bn-title {
-      margin: 0;
-      font-family: var(--font-serif);
-      font-size: 16.5pt;
-      font-weight: 700;
-      letter-spacing: 0.04em;
-      line-height: 1.15;
-      color: #FFFFFF;
-    }
-
-    .bn-sub {
-      margin: 2pt 0 0;
-      font-size: 6.5pt;
-      color: #B8C7DC;
-      letter-spacing: 0.02em;
-    }
-
-    .bn-right {
-      text-align: right;
-      display: flex;
-      flex-direction: column;
-      align-items: flex-end;
-      gap: 3pt;
-      flex-shrink: 0;
-    }
-
-    .bn-date {
-      font-size: 8pt;
-      font-weight: 600;
-      color: #F8FAFC;
-      font-variant-numeric: tabular-nums;
-    }
-
-    .bn-meta {
-      font-size: 6.4pt;
-      color: #CBD5E1;
-      display: inline-flex;
-      align-items: center;
-      gap: 6pt;
-      font-variant-numeric: tabular-nums;
-    }
-
-    .banner-pill {
-      border: 0.7pt solid var(--gold-light);
-      color: var(--gold-light);
-      padding: 1pt 5.5pt;
-      border-radius: 2.5pt;
-      font-size: 6.2pt;
-      font-weight: 600;
-      background: rgba(223, 184, 120, 0.08);
-    }
-
-    /* ---- 2. 4 张 KPI 指标卡 ---- */
-    .kpi-grid {
-      flex: 0 0 auto;
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 3mm;
-      margin-bottom: 5.5pt;
-    }
-
-    .kpi-card {
-      background: var(--surface);
-      border: 0.6pt solid var(--slate-border);
-      border-top: 1.6pt solid var(--navy);
-      border-radius: 2.5pt;
-      padding: 4pt 6pt 4.5pt;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 2pt;
-    }
-
-    .kpi-pulse {
-      border-top-color: var(--crimson);
-      background: linear-gradient(180deg, #FFFFFF 0%, #FDFBF7 100%);
-    }
-
-    .kpi-top {
-      display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-      gap: 4pt;
-      font-size: 6pt;
-      white-space: nowrap;
-    }
-
-    .kpi-lbl {
-      font-weight: 700;
-      letter-spacing: 0.06em;
-      color: var(--navy);
-    }
-
-    .pulse-lbl { color: var(--crimson); }
-
-    .kpi-sub {
-      color: var(--ink-muted);
-      font-variant-numeric: tabular-nums;
-    }
-
-    .kpi-sub strong { color: var(--ink); }
-    .kpi-sub .hl { color: var(--crimson); font-weight: 700; }
-
-    .kpi-val-row {
-      display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-      gap: 4pt;
-      font-variant-numeric: tabular-nums;
-    }
-
-    .kpi-val {
-      font-size: 9.8pt;
-      font-weight: 700;
-      color: var(--ink);
-      line-height: 1.15;
-    }
-
-    .accent-val { color: var(--crimson); }
-    .muted-val { color: var(--ink-muted); font-size: 8.5pt; }
-
-    .kpi-chg {
-      font-size: 6.3pt;
-      font-weight: 700;
-      padding: 0.5pt 3.5pt;
-      border-radius: 2pt;
-    }
-
-    .kpi-chg.up { color: var(--down); background: #FEF2F2; }
-    .kpi-chg.down { color: var(--up); background: #ECFDF5; }
-    .kpi-chg.flat { color: var(--ink-muted); background: #F1F5F9; }
-
-    .kpi-note { font-size: 6pt; color: var(--ink-muted); }
-
-    .pulse-sent {
-      display: flex;
-      align-items: center;
-      gap: 4pt;
-      font-size: 6.2pt;
-      font-weight: 600;
-      font-variant-numeric: tabular-nums;
-    }
-
-    .ps-pos { color: var(--up); }
-    .ps-neg { color: var(--down); }
-    .ps-neu { color: var(--ink-muted); }
-    .ps-sep { color: #CBD5E1; }
-
-    .dim-bar {
-      display: flex;
-      width: 100%;
-      height: 3.2pt;
-      border-radius: 2pt;
-      overflow: hidden;
-      background: #E2E8F0;
-      margin-top: 1pt;
-    }
-
-    .bar-seg { display: block; height: 100%; }
-
-    /* ---- 3. 左宽右窄非对称研报主体 ---- */
-    .content-wrap {
-      flex: 1 1 auto;
-      min-height: 0;
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-    }
-
-    .ib-grid {
-      display: grid;
-      grid-template-columns: 54.5fr 45.5fr;
-      gap: 3.8mm;
-      align-items: start;
-      min-height: 0;
-    }
-
-    .col-main {
-      background: var(--surface);
-      border: 0.6pt solid var(--slate-border);
-      border-top: 2pt solid var(--crimson);
-      border-radius: 0 0 3.5pt 3.5pt;
-      padding: calc(5pt * var(--fit)) calc(6.8pt * var(--fit));
-      display: flex;
-      flex-direction: column;
-      min-width: 0;
-    }
-
-    .ib-sidebar {
-      background: var(--slate-bg);
-      border: 0.6pt solid var(--slate-border);
-      border-top: 2pt solid var(--navy);
-      border-radius: 0 0 3.5pt 3.5pt;
-      padding: calc(5pt * var(--fit)) calc(6.5pt * var(--fit));
-      display: flex;
-      flex-direction: column;
-      min-width: 0;
-    }
-
-    .col-title-bar {
-      display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-      padding-bottom: calc(3pt * var(--fit));
-      margin-bottom: calc(4.5pt * var(--fit));
-      border-bottom: 0.8pt solid #CBD5E1;
-    }
-
-    .main-title-bar {
-      border-bottom-color: #E2D5C3;
-    }
-
-    .col-kicker {
-      font-size: calc(5.8pt * var(--fit));
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      color: var(--navy);
-    }
-
-    .main-kicker { color: var(--crimson); }
-
-    .col-zh {
-      font-size: calc(6.4pt * var(--fit));
-      font-weight: 700;
-      color: var(--ink-muted);
-    }
-
-    /* ---- 栏目色带 (Section Ribbon) ---- */
-    .cat-group {
-      margin-bottom: calc(var(--grp-mb) * var(--fit));
-    }
-
-    .cat-group:last-child { margin-bottom: 0; }
-
-    .sec-ribbon {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 6pt;
-      background: #EEF2F7;
-      border-left: 3pt solid var(--navy);
-      border-bottom: 0.6pt solid #CBD5E1;
-      padding: calc(1.9pt * var(--fit)) 5.5pt;
-      margin-bottom: calc(2.5pt * var(--fit));
-    }
-
-    .side-ribbon {
-      background: #FFFFFF;
-      border: 0.5pt solid var(--slate-border);
-      border-left-width: 3pt;
-      border-radius: 0 2pt 2pt 0;
-    }
-
-    .sec-l {
-      display: inline-flex;
-      align-items: baseline;
-      gap: 5pt;
-      min-width: 0;
-      overflow: hidden;
-      white-space: nowrap;
-    }
-
-    .sec-zh {
-      font-family: var(--font-serif);
-      font-size: calc(var(--fs-sec) * var(--fit));
-      font-weight: 700;
-      color: var(--navy);
-    }
-
-    .sec-en {
-      font-size: calc(var(--fs-sec-en) * var(--fit));
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      color: var(--ink-muted);
-      text-transform: uppercase;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-
-    .sec-cnt {
-      font-size: calc(5.8pt * var(--fit));
-      font-weight: 700;
-      color: var(--navy);
-      background: rgba(15, 34, 61, 0.08);
-      padding: 0.4pt 4pt;
-      border-radius: 6pt;
-      font-variant-numeric: tabular-nums;
-      flex-shrink: 0;
-    }
-
-    /* ---- 单条研报新闻条目（衬线粗标题 × 无衬线正文） ---- */
-    .entry {
-      display: grid;
-      grid-template-columns: calc(var(--num-w) * var(--fit)) minmax(0, 1fr);
-      gap: calc(var(--col-gap) * var(--fit));
-      padding: calc(var(--pad-y) * var(--fit)) 0;
-      border-bottom: 0.5pt solid var(--rule);
-      align-items: start;
-    }
-
-    .ib-sidebar .entry {
-      border-bottom-color: #DCE2EC;
-    }
-
-    .entry:first-child { padding-top: 0.5pt; }
-    .entry:last-child { border-bottom: none; padding-bottom: 0.5pt; }
-
-    .entry-num {
-      font-family: var(--font-serif);
-      font-size: calc(var(--fs-num) * var(--fit));
-      font-weight: 700;
-      color: var(--crimson);
-      line-height: 1.25;
-      font-variant-numeric: tabular-nums;
-      padding-top: 0.5pt;
-    }
-
-    .side-num { color: var(--navy-mid); }
-
-    .entry-body { min-width: 0; }
-
-    .entry-meta {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 4pt;
-      font-size: calc(var(--fs-meta) * var(--fit));
-      line-height: 1.2;
-      color: var(--ink-muted);
-      margin-bottom: calc(var(--mb-meta) * var(--fit));
-    }
-
-    .meta-l {
-      display: inline-flex;
-      align-items: center;
-      gap: 3pt;
-      min-width: 0;
-      overflow: hidden;
-      text-overflow: ellipsis;
-      white-space: nowrap;
-    }
-
-    .meta-r {
-      display: inline-flex;
-      align-items: center;
-      gap: 3.5pt;
-      flex-shrink: 0;
-      font-weight: 700;
-    }
-
-    .cat-dot {
-      width: 4pt;
-      height: 4pt;
-      border-radius: 50%;
-      display: inline-block;
-      flex-shrink: 0;
-    }
-
-    .src-lbl { font-weight: 600; color: var(--ink-body); }
-    .sep { color: #CBD5E1; }
-    .tm-lbl { font-variant-numeric: tabular-nums; }
-    .b-shock { color: var(--crimson); font-weight: 700; }
-    .b-pos { color: var(--up); }
-    .b-neg { color: var(--down); }
-
-    .entry-title {
-      margin: 0 0 calc(var(--mb-title) * var(--fit));
-      font-family: var(--font-serif);
-      font-size: calc(var(--fs-title) * var(--fit));
-      font-weight: 700;
-      line-height: var(--lh-title);
-      color: var(--ink);
-    }
-
-    .entry-sum {
-      margin: 0;
-      font-family: var(--font-sans);
-      font-size: calc(var(--fs-sum) * var(--fit));
-      line-height: var(--lh-sum);
-      color: var(--ink-body);
-    }
-
-    .entry-ents {
-      margin-top: calc(2.5pt * var(--fit));
-      display: flex;
-      flex-wrap: wrap;
-      gap: 4.5pt;
-      font-size: calc(6.5pt * var(--fit));
-      color: var(--ink-muted);
-    }
-
-    /* ---- 少条目时的右侧栏五维覆盖度面板 ---- */
-    .cov-card {
-      margin-top: 8pt;
-      background: #FFFFFF;
-      border: 0.6pt solid var(--slate-border);
-      border-radius: 3pt;
-      padding: 6pt 7pt;
-    }
-
-    .cov-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      font-size: 7pt;
-      font-weight: 700;
-      color: var(--navy);
-      padding-bottom: 4pt;
-      margin-bottom: 5pt;
-      border-bottom: 0.6pt solid var(--rule);
-    }
-
-    .cov-en { font-size: 5.5pt; letter-spacing: 0.1em; color: var(--ink-muted); }
-
-    .cov-row {
-      display: grid;
-      grid-template-columns: 52pt 1fr 14pt;
-      align-items: center;
-      gap: 5pt;
-      font-size: 6.6pt;
-      margin-bottom: 2.6pt;
-      font-variant-numeric: tabular-nums;
-    }
-
-    .cov-row:last-child { margin-bottom: 0; }
-    .cov-lbl { display: inline-flex; align-items: center; gap: 3.5pt; color: var(--ink-body); }
-    .cov-track { height: 4pt; background: #EEF2F7; border-radius: 2pt; overflow: hidden; display: block; }
-    .cov-fill { height: 100%; display: block; border-radius: 2pt; }
-    .cov-num { text-align: right; font-weight: 700; color: var(--ink); }
-
-    /* ---- 密度档位：确保 1–24 条均保留完整摘要并呈现最佳印刷比例 ---- */
-    .tier-spacious {
-      --fs-sec: 8.6pt;
-      --fs-sec-en: 5.8pt;
-      --grp-mb: 8.5pt;
-      --num-w: 17pt;
-      --col-gap: 5pt;
-      --pad-y: 7pt;
-      --fs-num: 10.8pt;
-      --fs-meta: 7pt;
-      --mb-meta: 2pt;
-      --fs-title: 10.2pt;
-      --lh-title: 1.35;
-      --mb-title: 2.5pt;
-      --fs-sum: 8.5pt;
-      --lh-sum: 1.52;
-    }
-
-    .tier-medium {
-      --fs-sec: 7.9pt;
-      --fs-sec-en: 5.4pt;
-      --grp-mb: 5.5pt;
-      --num-w: 14pt;
-      --col-gap: 4pt;
-      --pad-y: 4.4pt;
-      --fs-num: 9.2pt;
-      --fs-meta: 6.2pt;
-      --mb-meta: 1.2pt;
-      --fs-title: 8.7pt;
-      --lh-title: 1.3;
-      --mb-title: 1.8pt;
-      --fs-sum: 7.4pt;
-      --lh-sum: 1.42;
-    }
-
-    .tier-dense {
-      --fs-sec: 7.2pt;
-      --fs-sec-en: 4.9pt;
-      --grp-mb: 3.4pt;
-      --num-w: 12.5pt;
-      --col-gap: 3.2pt;
-      --pad-y: 2.5pt;
-      --fs-num: 8pt;
-      --fs-meta: 5.8pt;
-      --mb-meta: 0.8pt;
-      --fs-title: 7.9pt;
-      --lh-title: 1.25;
-      --mb-title: 1.1pt;
-      --fs-sum: 6.65pt;
-      --lh-sum: 1.32;
-    }
-
-    .tight-clamp .entry-title {
-      display: -webkit-box;
-      -webkit-line-clamp: 2;
-      -webkit-box-orient: vertical;
-      overflow: hidden;
-    }
-
-    .tight-clamp .entry-sum {
-      display: -webkit-box;
-      -webkit-line-clamp: 3;
-      -webkit-box-orient: vertical;
-      overflow: hidden;
-    }
-
-    .empty-box {
-      margin: auto 0;
-      padding: 28pt 20pt;
-      border: 0.8pt dashed var(--slate-border);
-      border-top: 2pt solid var(--navy);
-      border-radius: 4pt;
-      background: #FFFFFF;
-      text-align: center;
-      font-size: 10.5pt;
-      color: var(--ink);
-    }
-
-    .empty-kicker {
-      font-size: 6.5pt;
-      font-weight: 700;
-      letter-spacing: 0.14em;
-      color: var(--crimson);
-      margin-bottom: 6pt;
-    }
-
-    .empty-sub {
-      margin: 6pt 0 0;
-      font-size: 8pt;
-      color: var(--ink-muted);
-    }
-
-    /* ---- 4. 机构研报单行页脚 ---- */
-    .foot {
-      flex: 0 0 auto;
-      margin-top: 4pt;
-      padding-top: 3.5pt;
-      border-top: 1.2pt solid var(--navy);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10pt;
-      font-size: 6.2pt;
-      color: var(--ink-muted);
-      font-variant-numeric: tabular-nums;
-      white-space: nowrap;
-    }
-
-    .foot-left {
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-
-    .foot-right { flex-shrink: 0; }
-    .foot-link { color: var(--crimson); font-weight: 700; }
-    .ctry-pill {
-      display: inline-block;
-      padding: 0.3pt 3.5pt;
-      margin-right: 3pt;
-      border-radius: 2pt;
-      background: #E8EEF6;
-      color: var(--navy);
-      font-size: 5.8pt;
-      font-weight: 700;
-      vertical-align: middle;
-    }
-  </style>
-</head>
-<body>
-  <div class="sheet tier-dense" id="sheetRoot" data-page="1">
-    <header class="ib-banner">
-      <div>
-        <div class="bn-kicker">MALAYSIA DAILY BRIEFING · MORNING RESEARCH NOTE</div>
-        <h1 class="bn-title">马来西亚国别动态每日简报</h1>
-        <p class="bn-sub">覆盖政治、经济、文化、社会、生态、对外外交与军事七大维度的马来西亚每日精选动态</p>
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8">
+    <title>马来西亚国别动态每日简报 · 2026-12-22 投行宏观晨报</title><style>
+@page {size:A4 portrait;margin:0}
+*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+:root{--navy:#0c293c;--teal:#006863;--ink:#102c40;--text:#334858;--muted:#586d7b;--rule:#d6dfdd;
+--serif:'Songti SC','STSong','Noto Serif CJK SC','Noto Sans CJK SC',serif;
+--sans:Arial,'PingFang SC','Noto Sans CJK SC',sans-serif}
+body{width:210mm;margin:0;font-family:var(--sans);background:white;color:var(--ink);font-variant-numeric:tabular-nums}
+h1,h2,h3,p{margin:0}a{color:inherit;text-decoration:none}
+.sheet{width:210mm;height:296.4mm;background:#fff;break-after:page;display:flex;flex-direction:column;--size:9pt;--gap:3pt;padding:0 23pt 13pt}
+.sheet:last-child,.sheet:last-of-type{break-after:auto}
+.ib-banner{position:relative;display:flex;align-items:center;justify-content:space-between;flex:none;background:var(--navy);color:white;
+margin:0 -23pt;height:90pt;padding:0 23pt;overflow:hidden;border-bottom:2.2pt solid #c5a063}
+.plate{position:absolute;left:25%;top:0;height:100%;width:56%;pointer-events:none}
+.bn-left,.bn-right{position:relative}
+.bn-kicker{font-weight:600;font-size:8.5pt;color:#f1d09b;letter-spacing:.14em;display:flex;align-items:center;gap:6pt}
+.bn-kicker svg{width:14pt;height:12pt}.bn-kicker small{font:600 6.7pt Arial;letter-spacing:.15em}
+.bn-title{font-size:26pt;line-height:1.18;font-family:var(--serif);letter-spacing:.085em;margin-top:6pt}
+.bn-title small{margin-left:8pt;font:400 11pt Georgia,'Times New Roman',serif;letter-spacing:.13em;color:#f4e8d3}
+.bn-right{text-align:right}.issue{font:normal 17pt Georgia,serif;letter-spacing:.04em}
+.subdate{margin-top:6pt;font-size:7.7pt;color:#d6e4ea}.index{font-size:7pt;color:#f1d09b;margin-top:6pt;letter-spacing:.08em}
+.kpi-grid{display:grid;grid-template-columns:repeat(3,1fr) 1.15fr;padding:10pt 0 9pt;flex:none;border-bottom:.75pt solid #7f989b}
+.kpi-card{padding:0 10pt;min-width:0;border-left:.55pt solid #c8d4d3}
+.kpi-card:first-child{padding-left:0;border:0}.kpi-card:last-child{padding-right:0}
+.kpi-top,.kpi-val-row,.pulse-sent{display:flex;align-items:baseline;justify-content:space-between;gap:3pt}
+.kpi-top{font:600 7.3pt var(--sans);letter-spacing:.03em;white-space:nowrap;color:var(--muted)}
+.kpi-sub{font:400 6.6pt var(--sans);letter-spacing:0}
+.kpi-val-row,.pulse-sent{margin-top:3pt;height:14pt}
+.kpi-val{font:600 12.1pt Arial;letter-spacing:-.02em}.kpi-chg,.kpi-note{font-size:7.3pt}.up,.ps-pos{color:#006b60}.down,.ps-neg,.hl{color:#a13e27}
+.pulse-sent{font-size:7.7pt;line-height:14pt}.ps-sep{color:#b9c7cb}.dim-bar{display:none}
+.content-wrap{flex:1;min-height:0;padding:0;margin:9pt 0}
+.ib-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:21pt;align-items:start;position:relative}
+.ib-grid:before{position:absolute;content:'';left:50%;top:0;bottom:0;border-left:.55pt solid var(--rule)}
+.col-main,.ib-sidebar{min-width:0;font-size:var(--size)}
+.cat-group+.cat-group{margin-top:.67em}
+.sec-ribbon{display:flex;align-items:center;gap:7pt;height:1.96em;color:var(--teal);border-bottom:1pt solid #32766e}
+.sec-ribbon:before{content:'';height:.83em;width:2.3pt;background:#c49350}
+.sec-l{display:flex;align-items:baseline;gap:6pt;flex:1}
+.sec-zh{font:bold 1.15em var(--sans);letter-spacing:.1em}
+.sec-en{font:600 .72em Arial;letter-spacing:.105em;color:#54767a}
+.sec-cnt{font:italic 1em Georgia,serif;color:#587579}
+.entry{display:flex;gap:.58em;align-items:flex-start;padding:var(--gap) 0}
+.entry+.entry{border-top:.5pt solid var(--rule)}
+.entry-body{min-width:0;flex:1}
+.entry-num{font:italic 1.14em/1.28 Georgia,'Times New Roman',serif;color:#9d6b32;min-width:1.18em}
+.entry-title{font:700 1.11em/1.34 var(--sans);color:var(--ink);overflow-wrap:anywhere;letter-spacing:.005em}
+.entry-sum{font:400 1em/1.4 var(--sans);color:var(--text);margin-top:.15em;overflow-wrap:anywhere;text-align:justify}
+.entry-meta{display:flex;align-items:baseline;justify-content:space-between;gap:4pt;color:var(--muted);font-size:.8em;line-height:1.27;margin-top:.22em}
+.meta-l,.meta-r{display:flex;gap:.58em;align-items:baseline}.meta-l{min-width:0;overflow-wrap:anywhere}
+.meta-r,.tm-lbl,.ctry-pill{flex:none;color:#516574}.ctry-pill{font-weight:700;color:var(--teal)}
+.b-shock{color:#a3432a;font-weight:bold}.b-pos,.b-neg{color:#667983}
+.entry-ents{font-size:.81em;color:var(--teal);margin-top:.26em}.ent-tag{margin-right:.9em}
+.single .ib-grid{display:block}.single .ib-grid:before,.single .ib-sidebar{display:none}
+.single .entry-body{display:grid;grid-template-columns:1fr 112pt;column-gap:12pt}
+.single .entry-title,.single .entry-sum,.single .entry-ents{grid-column:1}
+.single .entry-meta{grid-column:2;grid-row:1/4;display:block;text-align:right;margin:0}
+.single .src-lbl{width:100%;line-height:1.4}.single .sep{display:none}.single .meta-l,.single .meta-r{justify-content:flex-end;flex-wrap:wrap;gap:2pt 4pt}.single .meta-r{margin-top:1pt}.single .meta-l{row-gap:1pt}
+.single .entry-num{font-size:1.4em;line-height:1.1}
+.cov-card{margin-top:16pt;display:grid;grid-template-columns:repeat(7,1fr);gap:8pt;background:#f1f5f3;padding:12pt 14pt}
+.cov-head{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;font-size:9pt;color:var(--teal);font-weight:bold}
+.cov-en{font:600 7pt Arial;letter-spacing:.14em}
+.cov-row{display:grid;grid-template-columns:1fr auto;align-items:center;gap:5pt;font-size:8pt}
+.cov-track{grid-column:1/-1;grid-row:2;height:3pt;background:#d8e1df}.cov-fill{display:block;height:100%;background:var(--teal)!important}
+.cov-num{font:bold 10pt Arial}
+.foot{flex:none;display:flex;justify-content:space-between;align-items:center;gap:7pt;border-top:1.1pt solid var(--navy);padding-top:6pt;font-size:7.2pt;color:var(--muted)}
+.foot strong{color:var(--navy)}.foot a{color:var(--teal);font-weight:600}.folio{font:600 8pt var(--sans)}
+.empty-box{border-top:1pt solid var(--teal);padding:22pt 0}.empty-box p{font-size:15pt;margin:14pt 0}.empty-box .empty-sub{font-size:10pt;color:var(--muted)}
+.empty-kicker{font-size:8pt;color:var(--teal);letter-spacing:.12em}
+</style></head>
+    <body><div class="sheet tier-dense" id="sheetRoot" data-page="1">
+    <header class="ib-banner" aria-label="马来西亚国别动态每日简报">
+      <svg class="plate" viewBox="0 0 404 96" aria-hidden="true">
+    <g fill="none" stroke="#285267" stroke-width=".40"><path d="M0 90 C95 14 148 126 238 51.0 S340 24 404 14"/><path d="M0 90 C95 17 148 122 238 49.25 S340 26 404 14"/><path d="M0 90 C95 20 148 118 238 47.5 S340 28 404 14"/><path d="M0 90 C95 23 148 114 238 45.75 S340 30 404 14"/><path d="M0 90 C95 26 148 110 238 44.0 S340 32 404 14"/><path d="M0 90 C95 29 148 106 238 42.25 S340 34 404 14"/><path d="M0 90 C95 32 148 102 238 40.5 S340 36 404 14"/><path d="M0 90 C95 35 148 98 238 38.75 S340 38 404 14"/><path d="M0 90 C95 38 148 94 238 37.0 S340 40 404 14"/><path d="M0 90 C95 41 148 90 238 35.25 S340 42 404 14"/><path d="M0 90 C95 44 148 86 238 33.5 S340 44 404 14"/><path d="M0 90 C95 47 148 82 238 31.75 S340 46 404 14"/><path d="M0 90 C95 50 148 78 238 30.0 S340 48 404 14"/><path d="M0 90 C95 53 148 74 238 28.25 S340 50 404 14"/><path d="M0 90 C95 56 148 70 238 26.5 S340 52 404 14"/><path d="M0 90 C95 59 148 66 238 24.75 S340 54 404 14"/><path d="M0 90 C95 62 148 62 238 23.0 S340 56 404 14"/><path d="M0 90 C95 65 148 58 238 21.25 S340 58 404 14"/><path d="M0 90 C95 68 148 54 238 19.5 S340 60 404 14"/><path d="M0 90 C95 71 148 50 238 17.75 S340 62 404 14"/><path d="M0 90 C95 74 148 46 238 16.0 S340 64 404 14"/><path d="M0 90 C95 77 148 42 238 14.25 S340 66 404 14"/><path d="M0 90 C95 80 148 38 238 12.5 S340 68 404 14"/><path d="M0 90 C95 83 148 34 238 10.75 S340 70 404 14"/><path d="M0 90 C95 86 148 30 238 9.0 S340 72 404 14"/><path d="M0 90 C95 89 148 26 238 7.25 S340 74 404 14"/></g>
+    <g transform="translate(113 3)">
+    <circle cx="90" cy="45" r="39" fill="none" stroke="#51727d" stroke-width=".6" stroke-dasharray="1 3"/>
+    <circle cx="90" cy="45" r="52" fill="none" stroke="#40616c" stroke-width=".4"/>
+    <path d="M11.0,25.2 11.2,24.8 11.4,23.5 11.8,23.1 12.9,24.3 14.8,25.0 15.3,25.1 16.0,24.9 16.4,25.0 16.7,25.3 16.9,26.1 17.4,26.9 18.4,26.8 18.9,26.9 19.1,27.5 19.2,28.7 19.1,29.3 18.4,30.2 18.3,30.9 18.7,31.3 19.1,31.7 19.4,32.0 20.1,31.8 20.4,31.2 20.6,30.7 21.9,30.2 23.2,29.7 23.5,30.0 24.0,30.7 24.5,30.9 25.1,30.8 25.8,30.4 26.2,29.7 26.4,29.1 27.4,28.1 27.5,27.4 27.8,26.9 29.2,27.2 29.8,27.5 31.4,30.1 33.6,32.0 34.5,32.6 35.2,33.0 36.2,34.0 37.0,35.2 38.9,38.7 39.2,40.2 39.3,42.6 38.9,46.1 38.4,47.9 38.5,48.7 39.2,50.0 39.0,51.2 39.1,52.2 39.1,55.0 39.5,55.8 39.9,56.3 42.2,57.9 42.4,58.6 43.6,60.7 45.7,65.2 46.3,67.3 46.2,67.8 45.3,68.3 44.8,67.9 44.7,67.2 44.0,66.4 43.7,66.1 43.8,66.7 43.8,67.5 43.1,67.6 42.3,67.3 41.3,67.5 40.0,68.5 39.4,68.6 39.0,67.7 38.8,67.1 38.4,66.7 34.5,64.6 33.1,64.1 31.6,62.5 28.1,60.8 26.0,59.1 25.1,58.0 22.9,57.1 21.9,56.0 21.4,55.8 21.0,55.4 21.5,54.3 21.2,53.2 21.0,52.2 19.4,50.4 18.7,49.1 17.2,47.8 16.6,47.1 16.0,46.2 16.4,45.9 16.4,45.1 15.6,44.0 15.2,42.7 15.2,40.4 14.0,37.0 13.0,32.4 13.2,30.8 12.9,29.1 12.2,27.4 11.3,26.2 11.0,25.2ZM158.7,44.5 157.6,44.3 156.2,43.4 154.7,43.0 152.5,43.0 151.3,42.9 150.8,43.0 150.3,43.0 149.7,42.8 148.9,43.3 148.5,43.1 148.1,42.9 147.4,42.8 146.5,42.9 145.5,43.4 144.5,42.9 144.0,43.1 143.5,43.8 142.6,44.3 142.2,45.2 141.9,46.1 141.6,48.2 141.5,49.0 141.7,50.1 141.7,50.6 141.3,51.3 141.0,52.6 141.1,53.3 140.7,54.1 140.2,54.3 139.5,54.4 139.0,54.2 138.5,54.6 137.9,55.3 137.6,55.7 137.6,56.2 137.6,56.7 137.6,57.5 138.0,57.7 138.4,58.1 138.2,58.7 137.6,59.1 136.6,59.9 135.5,60.6 135.1,60.7 134.9,61.1 135.1,62.4 135.5,63.0 135.3,63.4 135.2,63.8 134.8,64.0 134.4,64.1 134.0,65.5 133.8,66.1 133.2,67.0 133.1,67.4 131.7,67.1 130.8,67.4 129.5,67.5 128.4,67.5 127.6,67.7 127.0,68.1 126.4,68.7 125.7,69.1 125.2,69.4 124.3,68.7 123.9,68.8 123.0,68.6 121.1,67.9 120.6,67.7 120.0,67.7 120.0,67.1 119.9,66.7 119.5,66.5 115.6,66.6 114.4,67.0 113.6,67.3 113.1,67.6 112.9,68.5 112.6,69.3 112.2,70.1 110.9,70.4 109.9,71.3 108.9,71.2 108.2,71.2 107.7,71.4 107.1,71.4 105.5,71.0 103.9,70.9 103.0,71.1 102.5,71.2 99.8,72.4 98.9,72.5 98.5,72.4 98.0,71.9 97.3,71.4 95.6,69.7 94.9,69.4 94.5,69.0 94.1,68.5 93.6,68.0 93.1,67.6 92.4,66.9 91.7,66.1 91.5,64.8 91.0,64.5 90.7,63.8 91.5,62.6 92.0,63.8 93.5,64.9 94.5,65.3 95.6,65.4 96.7,65.5 97.1,65.4 97.6,65.2 98.0,65.4 100.3,66.7 101.2,66.9 102.2,66.8 102.6,67.0 103.9,68.0 104.3,68.1 104.9,68.0 104.1,67.5 103.6,67.2 103.3,66.6 103.5,66.0 104.0,65.6 104.4,65.1 104.5,63.7 104.7,63.0 105.2,62.3 105.3,61.7 104.8,61.2 104.7,60.4 104.8,59.7 105.1,59.2 105.6,59.5 106.0,59.8 106.5,59.8 106.9,59.3 106.8,58.6 106.8,57.5 107.4,56.6 108.3,55.9 109.2,55.6 112.5,55.1 117.8,53.8 119.3,53.3 119.9,53.0 120.4,52.6 121.2,51.5 122.7,49.6 123.8,48.1 126.0,45.9 127.8,43.8 128.3,42.3 128.4,41.8 128.3,41.3 128.9,40.9 129.9,41.4 130.3,41.9 130.7,42.4 130.9,42.9 131.2,43.7 132.0,43.7 132.2,44.2 132.8,44.9 133.3,45.5 134.0,45.6 134.6,45.1 135.0,44.5 135.3,43.6 135.5,42.9 135.4,42.3 135.1,42.0 135.0,41.2 134.9,40.3 134.8,39.8 135.1,39.5 135.8,39.1 136.4,38.6 137.1,38.3 137.1,38.9 137.1,40.0 137.3,41.0 137.8,42.6 138.3,42.8 139.0,43.0 139.4,42.9 139.3,42.0 139.2,40.5 138.8,39.5 138.3,38.6 140.1,38.0 140.5,37.7 141.3,37.0 141.6,36.6 141.8,35.8 140.9,35.3 140.5,34.6 140.4,33.9 141.6,32.6 142.0,32.3 142.2,32.8 142.7,32.9 143.2,32.9 143.6,32.9 144.3,32.2 144.7,31.3 145.9,29.9 146.3,28.9 146.5,27.8 149.6,24.5 149.9,24.0 151.7,20.7 152.4,20.9 152.6,21.9 152.5,22.4 152.2,23.1 152.0,23.8 153.1,23.3 154.0,22.2 154.5,21.2 154.9,20.7 155.8,21.0 155.9,21.9 156.0,22.3 156.3,23.2 157.0,23.7 158.0,24.1 159.0,24.6 159.3,24.9 159.5,25.3 159.7,26.0 159.7,26.6 159.0,27.3 159.3,28.3 159.3,28.9 159.0,29.4 158.1,29.9 160.7,29.4 161.4,29.2 162.3,28.5 162.8,29.1 163.3,30.1 162.9,30.4 161.7,30.7 162.1,31.4 162.5,31.4 163.5,31.0 164.4,30.5 164.8,30.5 165.3,30.6 166.1,30.9 166.6,31.2 167.1,31.6 167.3,32.4 168.3,32.7 170.4,33.8 170.8,33.9 172.3,33.8 172.9,34.3 173.0,34.8 173.0,35.3 172.9,35.7 172.6,36.1 171.9,36.6 170.0,37.2 168.0,37.7 167.0,37.7 165.5,37.3 165.0,37.3 164.5,37.5 163.9,38.9 165.0,40.2 167.0,41.6 167.3,42.0 167.2,42.4 166.9,42.7 166.5,42.8 165.4,43.1 164.2,43.2 163.3,43.5 162.4,43.8 161.4,43.7 160.1,43.0 159.7,43.0 159.3,43.3 158.9,44.2ZM45.7,56.7 45.3,56.8 44.9,56.4 45.3,55.6 45.7,56.3 45.7,56.7ZM12.4,34.9 11.6,35.0 11.7,33.6 12.1,33.5 12.6,33.7 12.4,34.9ZM8.7,25.0 9.3,25.9 9.0,26.3 8.5,26.3 8.2,26.6 7.8,26.7 7.5,26.1 7.1,25.8 7.0,25.4 7.5,25.3 7.9,25.5 8.5,25.2ZM155.0,19.0 154.5,19.5 154.3,18.9 154.4,18.2 155.1,17.6 156.1,17.5 156.2,18.0 156.1,18.6 155.0,19.0ZM21.1,54.5 20.7,54.6 20.8,54.1 21.1,53.8 21.1,54.5ZM106.4,59.3 105.7,59.2 105.6,56.6 106.1,56.4 106.3,56.9 106.2,58.0 106.3,59.0ZM161.3,44.3 160.1,44.5 159.3,44.5 159.4,43.8 159.8,43.7 160.3,43.8 161.3,44.3Z" fill="#d9b77a" stroke="#f8deae" stroke-width=".36" stroke-linejoin="round"/>
+    </g></svg>
+      <div class="bn-left">
+        <div class="bn-kicker" title="MORNING RESEARCH NOTE"><svg viewBox="0 0 21 16" fill="#edc787"><path d="M0 15L6 1H10L4 15ZM6 15L12 1H16L10 15ZM12 15L16 6L20 15Z"/></svg>
+          东盟国别简报 <small>ASEAN DAILY</small></div>
+        <h1 class="bn-title">马来西亚<small>MALAYSIA</small></h1>
       </div>
-      <div class="bn-right">
-        <div class="bn-date">2026年12月22日 星期二 · 15:05 (UTC+8)</div>
-        <div class="bn-meta">
-          <span>ISSUE 20261222</span>
-          <span>·</span>
-          <span>每日国别简报</span>
-          <a class="banner-pill" href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/" target="_blank" rel="noopener noreferrer">在线交互终端 ↗</a>
-        </div>
+      <div class="bn-right"><div class="issue">2026.12.22</div>
+        <div class="subdate">星期二　15:05 北京时间</div>
+        <div class="index" title="每日国别简报">第 20261222 期</div>
       </div>
     </header>
-    <div class="ib-banner-accent"></div>
-
-    <section class="kpi-grid"><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">USD / MYR</span><span class="kpi-sub">OpenER 参考</span></div><div class="kpi-val-row"><span class="kpi-val">4.1871</span><span class="kpi-chg up">+0.03%</span></div></div><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">CNY / MYR</span><span class="kpi-sub">OpenER 参考</span></div><div class="kpi-val-row"><span class="kpi-val">0.6238</span><span class="kpi-chg down">-0.03%</span></div></div><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">EUR / MYR</span><span class="kpi-sub">OpenER 参考</span></div><div class="kpi-val-row"><span class="kpi-val">4.4799</span><span class="kpi-chg up">+0.18%</span></div></div><div class="kpi-card kpi-pulse"><div class="kpi-top"><span class="kpi-lbl pulse-lbl">RESEARCH PULSE</span><span class="kpi-sub">精选 <strong>24</strong> · <span class="hl">◆3</span></span></div><div class="pulse-sent"><span class="ps-pos">偏多 7</span><span class="ps-sep">·</span><span class="ps-neg">偏空 6</span><span class="ps-sep">·</span><span class="ps-neu">中性 11</span></div><div class="dim-bar"><span class="bar-seg" style="width:41.67%;background:#991B1B"></span><span class="bar-seg" style="width:29.17%;background:#1D4ED8"></span><span class="bar-seg" style="width:4.17%;background:#B45309"></span><span class="bar-seg" style="width:12.50%;background:#6D28D9"></span><span class="bar-seg" style="width:12.50%;background:#0E7490"></span></div></div></section>
-
-    <main class="content-wrap" id="contentWrap">
-      <div class="ib-grid" id="briefGrid"><div class="col-main" id="colLeft"><div class="col-title-bar main-title-bar"><span class="col-kicker main-kicker">POLITICS, ECONOMY &amp; CORE DYNAMICS</span><span class="col-zh">核心政经动态</span></div><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#1D4ED8"><span class="sec-l"><span class="sec-zh">经济：发展、产业、财税、金融与贸易</span><span class="sec-en">ECONOMY, FINANCE &amp; TRADE</span></span><span class="sec-cnt">7</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">01</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">The Star</span><span class="sep">·</span><span class="tm-lbl">12-22 12:37</span></span><span class="meta-r"><span class="b-neg">偏空</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-22.html#read-f2f1cec113097232" target="_blank" rel="noopener noreferrer">马来西亚股市因政治不确定性扩大KLCI</a></h3><p class="entry-sum">马来西亚股市因政治不确定性扩大KLCI指数。</p></div></article><article class="entry"><div class="entry-num">02</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">FMT Business</span><span class="sep">·</span><span class="tm-lbl">12-22 11:41</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-22.html#read-6f6d5e81700e0c79" target="_blank" rel="noopener noreferrer">Moonshot AI推出新AI模型</a></h3><p class="entry-sum">Moonshot AI推出新AI模型Kimi K3.2 Flash，强调成本效率和速度。</p></div></article><article class="entry"><div class="entry-num">03</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">FMT Business</span><span class="sep">·</span><span class="tm-lbl">12-22 09:31</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-22.html#read-3a2191ede0881218" target="_blank" rel="noopener noreferrer">马股早盘下跌</a></h3><p class="entry-sum">马股早盘下跌0.25%，FTSE Bursa Malaysia KLCI从周一的1,509.67点跌至1,505.97点，市场情绪谨慎。</p></div></article><article class="entry"><div class="entry-num">04</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">The Star</span><span class="sep">·</span><span class="tm-lbl">12-22 08:32</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-22.html#read-ef095f57f90d6fb6" target="_blank" rel="noopener noreferrer">马来西亚将把AI愿景转化为实际商业成果</a></h3><p class="entry-sum">马来西亚致力于将人工智能愿景转化为实际商业成果。</p></div></article><article class="entry"><div class="entry-num">05</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">The Edge Malaysia</span><span class="sep">·</span><span class="tm-lbl">12-22 13:04</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-22.html#read-4c494565f38bfc2b" target="_blank" rel="noopener noreferrer">亚洲股市下跌，马来西亚上涨</a></h3><p class="entry-sum">亚洲股市普遍下跌，马来西亚股市上涨，安瓦尔试图安抚市场情绪。</p></div></article><article class="entry"><div class="entry-num">06</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">SME &amp; Entrepreneurship Magazine</span><span class="sep">·</span><span class="tm-lbl">12-22 11:00</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-22.html#read-fd62c198270d7985" target="_blank" rel="noopener noreferrer">马来西亚未售住宅记录</a></h3><p class="entry-sum">马来西亚未售住宅记录，具体细节与最新进展请查阅原文报道。</p></div></article><article class="entry"><div class="entry-num">07</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">FMT Business</span><span class="sep">·</span><span class="tm-lbl">12-22 10:14</span></span><span class="meta-r"><span class="b-neg">偏空</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-22.html#read-2bbe9eeda21f8e57" target="_blank" rel="noopener noreferrer">亚洲股市下跌 美国芯片出口限制影响AI情绪</a></h3><p class="entry-sum">亚洲股市普遍下跌，美国对华出口限制法案通过，影响AI技术贸易情绪。</p></div></article></div></section><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#6D28D9"><span class="sec-l"><span class="sec-zh">社会：教育、医疗、民生与公共安全</span><span class="sec-en">SOCIETY, LIVELIHOOD &amp; SAFETY</span></span><span class="sec-cnt">3</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">08</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Malay Mail 国内政经</span><span class="sep">·</span><span class="tm-lbl">12-22 07:00</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-22.html#read-bc1eac47ab032441" target="_blank" rel="noopener noreferrer">马来西亚中小企业面临退休员工替代成本难题</a></h3><p class="entry-sum">马来西亚政府推出国家老龄化蓝图，中小企业面临是否保留退休员工的经济与经验权衡。</p></div></article><article class="entry"><div class="entry-num">09</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Malay Mail 国内政经</span><span class="sep">·</span><span class="tm-lbl">12-22 14:20</span></span><span class="meta-r"><span class="b-neg">偏空</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-22.html#read-6f9b208d38707253" target="_blank" rel="noopener noreferrer">前警察因毒品指控上诉失败</a></h3><p class="entry-sum">一名前警察因毒品使用被判处有罪，上诉被驳回，无法恢复在皇家马来西亚警察部队的职务。</p></div></article><article class="entry"><div class="entry-num">10</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Malay Mail 国内政经</span><span class="sep">·</span><span class="tm-lbl">12-22 08:30</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-22.html#read-feb976b8a415ba9a" target="_blank" rel="noopener noreferrer">三名教师因SPM考试泄题案获保释</a></h3><p class="entry-sum">三名教师因涉嫌参与2026年SPM考试泄题案获保释，每人保释金30,000令吉，禁止进入学校直至补考结束。</p></div></article></div></section><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#0E7490"><span class="sec-l"><span class="sec-zh">对外外交：国际交往与双多边合作</span><span class="sec-en">FOREIGN AFFAIRS &amp; COOPERATION</span></span><span class="sec-cnt">3</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">11</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">FMT Business</span><span class="sep">·</span><span class="tm-lbl">12-22 07:43</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-22.html#read-a33a37194d7d4569" target="_blank" rel="noopener noreferrer">美国通过芯片出口限制法案</a></h3><p class="entry-sum">美国通过针对中国的芯片出口限制法案，旨在维护美国在科技领域的领先地位。</p></div></article><article class="entry"><div class="entry-num">12</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Malay Mail</span><span class="sep">·</span><span class="tm-lbl">12-22 02:23</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-22.html#read-78ac84532bb6107b" target="_blank" rel="noopener noreferrer">回顾一年的峰会外交</a></h3><p class="entry-sum">马来西亚总理安瓦尔·易卜拉欣强调了马来西亚在国际舞台上的影响力和优先事项。</p></div></article><article class="entry"><div class="entry-num">13</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">The Star 等2家</span><span class="sep">·</span><span class="tm-lbl">12-22 11:57</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-22.html#read-335cb7fae3381b0d" target="_blank" rel="noopener noreferrer">韩国遣返146名跨国犯罪嫌疑人，包括马来西亚人</a></h3><p class="entry-sum">韩国遣返146名跨国犯罪嫌疑人，其中包括马来西亚人。</p></div></article></div></section></div><aside class="ib-sidebar" id="colRight"><div class="col-title-bar"><span class="col-kicker">SECTORAL &amp; EXTERNAL BRIEFING</span><span class="col-zh">分领域动态全览</span></div><section class="cat-group"><div class="sec-ribbon side-ribbon" style="border-left-color:#991B1B"><span class="sec-l"><span class="sec-zh">政治</span><span class="sec-en">POLITICS, LAW &amp; GOVERNANCE</span></span><span class="sec-cnt">10</span></div><div class="cat-entries"><article class="entry"><div class="entry-num side-num">14</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">SKYKIWI</span><span class="sep">·</span><span class="tm-lbl">12-22 02:13</span></span><span class="meta-r"><span class="b-shock">◆高冲击</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-22.html#read-5481f9138c089aac" target="_blank" rel="noopener noreferrer">马来西亚改组内阁 国防部长哈立德接任副总理</a></h3><p class="entry-sum">马来西亚改组内阁，国防部长哈立德接任副总理，安瓦尔改兼内政部长</p></div></article><article class="entry"><div class="entry-num side-num">15</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">CNA 等2家</span><span class="sep">·</span><span class="tm-lbl">12-22 00:07</span></span><span class="meta-r"><span class="b-shock">◆高冲击</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-22.html#read-a6573be9ed98f43d" target="_blank" rel="noopener noreferrer">Johan Mahmood Merican 就任马来西亚新财长</a></h3><p class="entry-sum">Johan Mahmood Merican 就任马来西亚新财长，接替安瓦尔担任财长</p></div></article><article class="entry"><div class="entry-num side-num">16</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Reuters</span><span class="sep">·</span><span class="tm-lbl">12-22 02:14</span></span><span class="meta-r"><span class="b-shock">◆高冲击</span><span class="b-neg">偏空</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-22.html#read-2e4aa0e50e1a1bf0" target="_blank" rel="noopener noreferrer">马来西亚反对党威胁退出联盟政府</a></h3><p class="entry-sum">马来西亚反对党联盟主席表示，因对总理安瓦尔失去信心，联盟将撤回所有部长，退出政府。</p></div></article><article class="entry"><div class="entry-num side-num">17</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">The Edge Malaysia 等2家</span><span class="sep">·</span><span class="tm-lbl">12-22 14:41</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-22.html#read-16e2d7c3e287ebd4" target="_blank" rel="noopener noreferrer">安瓦尔：国王同意凯拉德南接任副首相，内阁重组保留国阵部长</a></h3><p class="entry-sum">安瓦尔宣布国王同意凯拉德南接任副首相职务，同时保留国阵部长在内阁中的位置。</p></div></article><article class="entry"><div class="entry-num side-num">18</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">The Edge Malaysia</span><span class="sep">·</span><span class="tm-lbl">12-22 14:28</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-22.html#read-934125efae02ad61" target="_blank" rel="noopener noreferrer">Johan Mahmood承诺继续马达尼经济改革议程</a></h3><p class="entry-sum">Johan Mahmood表示将继续推动马达尼的经济改革议程。</p></div></article><article class="entry"><div class="entry-num side-num">19</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Nikkei Asia</span><span class="sep">·</span><span class="tm-lbl">12-22 13:23</span></span><span class="meta-r"><span class="b-neg">偏空</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-22.html#read-217ada87ee5e2cb4" target="_blank" rel="noopener noreferrer">安瓦尔连任之路变难</a></h3><p class="entry-sum">马来西亚安瓦尔面临连任挑战，因盟友退出。</p></div></article><article class="entry"><div class="entry-num side-num">20</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Bloomberg</span><span class="sep">·</span><span class="tm-lbl">12-22 12:40</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-22.html#read-c404492256607738" target="_blank" rel="noopener noreferrer">马来西亚新任财政部长上任</a></h3><p class="entry-sum">马来西亚任命新财政部长，正值政治动荡时期。</p></div></article><article class="entry"><div class="entry-num side-num">21</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">FMT Nation</span><span class="sep">·</span><span class="tm-lbl">12-22 12:39</span></span><span class="meta-r"><span class="b-neg">偏空</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-22.html#read-5f6873463044cb26" target="_blank" rel="noopener noreferrer">马来西亚前部长Devid Udin延长拘留</a></h3><p class="entry-sum">马来西亚反贪会批准延长Devid Udin的拘留时间，他因涉嫌毒品走私和消费被捕。</p></div></article><article class="entry"><div class="entry-num side-num">22</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">The Star</span><span class="sep">·</span><span class="tm-lbl">12-22 14:00</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-22.html#read-09cee4399741daec" target="_blank" rel="noopener noreferrer">马来西亚必须竞争，而不仅仅是遵守</a></h3><p class="entry-sum">强调马来西亚需要在国际竞争中脱颖而出。</p></div></article><article class="entry"><div class="entry-num side-num">23</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">SCMP 等2家</span><span class="sep">·</span><span class="tm-lbl">12-22 12:09</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-22.html#read-597ead01b65aa1ee" target="_blank" rel="noopener noreferrer">马来西亚副首相人选凯德未宣誓就职</a></h3><p class="entry-sum">马来西亚副首相人选凯德未宣誓就职，与安瓦尔-巫统裂痕扩大。</p></div></article></div></section><section class="cat-group"><div class="sec-ribbon side-ribbon" style="border-left-color:#B45309"><span class="sec-l"><span class="sec-zh">文化</span><span class="sec-en">CULTURE, HERITAGE &amp; SPORTS</span></span><span class="sec-cnt">1</span></div><div class="cat-entries"><article class="entry"><div class="entry-num side-num">24</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Malay Mail 国内政经</span><span class="sep">·</span><span class="tm-lbl">12-22 11:35</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-22.html#read-42fb265a5327ea70" target="_blank" rel="noopener noreferrer">安瓦尔和 Wan Azizah 向华人社区致以冬至祝福</a></h3><p class="entry-sum">马来西亚总理安瓦尔和夫人 Wan Azizah 希望冬至的传统继续促进多元社会的团结与和谐。</p></div></article></div></section></aside></div>
-    </main>
-
+    <section class="kpi-grid"><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">USD / MYR</span><span class="kpi-sub">OpenER</span></div><div class="kpi-val-row"><span class="kpi-val">4.1871</span><span class="kpi-chg up">+0.03%</span></div></div><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">CNY / MYR</span><span class="kpi-sub">OpenER</span></div><div class="kpi-val-row"><span class="kpi-val">0.6238</span><span class="kpi-chg down">-0.03%</span></div></div><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">EUR / MYR</span><span class="kpi-sub">OpenER</span></div><div class="kpi-val-row"><span class="kpi-val">4.4799</span><span class="kpi-chg up">+0.18%</span></div></div><div class="kpi-card kpi-pulse"><div class="kpi-top"><span class="kpi-lbl pulse-lbl">本期精选</span><span class="kpi-sub"><strong>24 条</strong> · 高冲击 3</span></div><div class="pulse-sent"><span class="ps-pos">偏多 7</span><span class="ps-sep">·</span><span class="ps-neg">偏空 6</span><span class="ps-sep">·</span><span class="ps-neu">中性 11</span></div></div></section>
+    <main class="content-wrap" id="contentWrap"><div class="ib-grid" id="briefGrid"><div class="col-main" id="colLeft"><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#1D4ED8"><span class="sec-l"><span class="sec-zh">经济</span><span class="sec-en" title="ECONOMY, FINANCE &amp; TRADE">ECONOMY</span></span><span class="sec-cnt">7</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">01</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-22.html#read-f2f1cec113097232" target="_blank" rel="noopener noreferrer">马来西亚股市因政治不确定性扩大KLCI</a></h3><p class="entry-sum">马来西亚股市因政治不确定性扩大KLCI指数。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">The Star</span><span class="sep">·</span><span class="tm-lbl">12:37</span></span><span class="meta-r"><span class="b-neg">偏空</span></span></div></div></article><article class="entry"><div class="entry-num">02</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-22.html#read-6f6d5e81700e0c79" target="_blank" rel="noopener noreferrer">Moonshot AI推出新AI模型</a></h3><p class="entry-sum">Moonshot AI推出新AI模型Kimi K3.2 Flash，强调成本效率和速度。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">FMT Business</span><span class="sep">·</span><span class="tm-lbl">11:41</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div></div></article><article class="entry"><div class="entry-num">03</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-22.html#read-3a2191ede0881218" target="_blank" rel="noopener noreferrer">马股早盘下跌</a></h3><p class="entry-sum">马股早盘下跌0.25%，FTSE Bursa Malaysia KLCI从周一的1,509.67点跌至1,505.97点，市场情绪谨慎。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">FMT Business</span><span class="sep">·</span><span class="tm-lbl">09:31</span></span><span class="meta-r"></span></div></div></article><article class="entry"><div class="entry-num">04</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-22.html#read-ef095f57f90d6fb6" target="_blank" rel="noopener noreferrer">马来西亚将把AI愿景转化为实际商业成果</a></h3><p class="entry-sum">马来西亚致力于将人工智能愿景转化为实际商业成果。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">The Star</span><span class="sep">·</span><span class="tm-lbl">08:32</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div></div></article><article class="entry"><div class="entry-num">05</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-22.html#read-4c494565f38bfc2b" target="_blank" rel="noopener noreferrer">亚洲股市下跌，马来西亚上涨</a></h3><p class="entry-sum">亚洲股市普遍下跌，马来西亚股市上涨，安瓦尔试图安抚市场情绪。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">The Edge Malaysia</span><span class="sep">·</span><span class="tm-lbl">13:04</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div></div></article><article class="entry"><div class="entry-num">06</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-22.html#read-fd62c198270d7985" target="_blank" rel="noopener noreferrer">马来西亚未售住宅记录</a></h3><p class="entry-sum">马来西亚未售住宅记录，具体细节与最新进展请查阅原文报道。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">SME &amp; Entrepreneurship Magazine</span><span class="sep">·</span><span class="tm-lbl">11:00</span></span><span class="meta-r"></span></div></div></article><article class="entry"><div class="entry-num">07</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-22.html#read-2bbe9eeda21f8e57" target="_blank" rel="noopener noreferrer">亚洲股市下跌 美国芯片出口限制影响AI情绪</a></h3><p class="entry-sum">亚洲股市普遍下跌，美国对华出口限制法案通过，影响AI技术贸易情绪。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">FMT Business</span><span class="sep">·</span><span class="tm-lbl">10:14</span></span><span class="meta-r"><span class="b-neg">偏空</span></span></div></div></article></div></section><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#B45309"><span class="sec-l"><span class="sec-zh">文化</span><span class="sec-en" title="CULTURE, HERITAGE &amp; SPORTS">CULTURE</span></span><span class="sec-cnt">1</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">08</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-22.html#read-42fb265a5327ea70" target="_blank" rel="noopener noreferrer">安瓦尔和 Wan Azizah 向华人社区致以冬至祝福</a></h3><p class="entry-sum">马来西亚总理安瓦尔和夫人 Wan Azizah 希望冬至的传统继续促进多元社会的团结与和谐。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Malay Mail 国内政经</span><span class="sep">·</span><span class="tm-lbl">11:35</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div></div></article></div></section><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#6D28D9"><span class="sec-l"><span class="sec-zh">社会</span><span class="sec-en" title="SOCIETY, LIVELIHOOD &amp; SAFETY">SOCIETY</span></span><span class="sec-cnt">3</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">09</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-22.html#read-bc1eac47ab032441" target="_blank" rel="noopener noreferrer">马来西亚中小企业面临退休员工替代成本难题</a></h3><p class="entry-sum">马来西亚政府推出国家老龄化蓝图，中小企业面临是否保留退休员工的经济与经验权衡。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Malay Mail 国内政经</span><span class="sep">·</span><span class="tm-lbl">07:00</span></span><span class="meta-r"></span></div></div></article><article class="entry"><div class="entry-num">10</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-22.html#read-6f9b208d38707253" target="_blank" rel="noopener noreferrer">前警察因毒品指控上诉失败</a></h3><p class="entry-sum">一名前警察因毒品使用被判处有罪，上诉被驳回，无法恢复在皇家马来西亚警察部队的职务。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Malay Mail 国内政经</span><span class="sep">·</span><span class="tm-lbl">14:20</span></span><span class="meta-r"><span class="b-neg">偏空</span></span></div></div></article><article class="entry"><div class="entry-num">11</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-22.html#read-feb976b8a415ba9a" target="_blank" rel="noopener noreferrer">三名教师因SPM考试泄题案获保释</a></h3><p class="entry-sum">三名教师因涉嫌参与2026年SPM考试泄题案获保释，每人保释金30,000令吉，禁止进入学校直至补考结束。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Malay Mail 国内政经</span><span class="sep">·</span><span class="tm-lbl">08:30</span></span><span class="meta-r"></span></div></div></article></div></section></div><aside class="ib-sidebar" id="colRight"><section class="cat-group"><div class="sec-ribbon side-ribbon" style="border-left-color:#991B1B"><span class="sec-l"><span class="sec-zh">政治</span><span class="sec-en" title="POLITICS, LAW &amp; GOVERNANCE">POLITICS</span></span><span class="sec-cnt">10</span></div><div class="cat-entries"><article class="entry"><div class="entry-num side-num">12</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-22.html#read-5481f9138c089aac" target="_blank" rel="noopener noreferrer">马来西亚改组内阁 国防部长哈立德接任副总理</a></h3><p class="entry-sum">马来西亚改组内阁，国防部长哈立德接任副总理，安瓦尔改兼内政部长</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">SKYKIWI</span><span class="sep">·</span><span class="tm-lbl">02:13</span></span><span class="meta-r"><span class="b-shock">高冲击候选</span></span></div></div></article><article class="entry"><div class="entry-num side-num">13</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-22.html#read-a6573be9ed98f43d" target="_blank" rel="noopener noreferrer">Johan Mahmood Merican 就任马来西亚新财长</a></h3><p class="entry-sum">Johan Mahmood Merican 就任马来西亚新财长，接替安瓦尔担任财长</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">CNA 等2家</span><span class="sep">·</span><span class="tm-lbl">00:07</span></span><span class="meta-r"><span class="b-shock">高冲击候选</span></span></div></div></article><article class="entry"><div class="entry-num side-num">14</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-22.html#read-2e4aa0e50e1a1bf0" target="_blank" rel="noopener noreferrer">马来西亚反对党威胁退出联盟政府</a></h3><p class="entry-sum">马来西亚反对党联盟主席表示，因对总理安瓦尔失去信心，联盟将撤回所有部长，退出政府。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Reuters</span><span class="sep">·</span><span class="tm-lbl">02:14</span></span><span class="meta-r"><span class="b-shock">高冲击候选</span><span class="b-neg">偏空</span></span></div></div></article><article class="entry"><div class="entry-num side-num">15</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-22.html#read-16e2d7c3e287ebd4" target="_blank" rel="noopener noreferrer">安瓦尔：国王同意凯拉德南接任副首相，内阁重组保留国阵部长</a></h3><p class="entry-sum">安瓦尔宣布国王同意凯拉德南接任副首相职务，同时保留国阵部长在内阁中的位置。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">The Edge Malaysia 等2家</span><span class="sep">·</span><span class="tm-lbl">14:41</span></span><span class="meta-r"></span></div></div></article><article class="entry"><div class="entry-num side-num">16</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-22.html#read-934125efae02ad61" target="_blank" rel="noopener noreferrer">Johan Mahmood承诺继续马达尼经济改革议程</a></h3><p class="entry-sum">Johan Mahmood表示将继续推动马达尼的经济改革议程。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">The Edge Malaysia</span><span class="sep">·</span><span class="tm-lbl">14:28</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div></div></article><article class="entry"><div class="entry-num side-num">17</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-22.html#read-217ada87ee5e2cb4" target="_blank" rel="noopener noreferrer">安瓦尔连任之路变难</a></h3><p class="entry-sum">马来西亚安瓦尔面临连任挑战，因盟友退出。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Nikkei Asia</span><span class="sep">·</span><span class="tm-lbl">13:23</span></span><span class="meta-r"><span class="b-neg">偏空</span></span></div></div></article><article class="entry"><div class="entry-num side-num">18</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-22.html#read-c404492256607738" target="_blank" rel="noopener noreferrer">马来西亚新任财政部长上任</a></h3><p class="entry-sum">马来西亚任命新财政部长，正值政治动荡时期。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Bloomberg</span><span class="sep">·</span><span class="tm-lbl">12:40</span></span><span class="meta-r"></span></div></div></article><article class="entry"><div class="entry-num side-num">19</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-22.html#read-5f6873463044cb26" target="_blank" rel="noopener noreferrer">马来西亚前部长Devid Udin延长拘留</a></h3><p class="entry-sum">马来西亚反贪会批准延长Devid Udin的拘留时间，他因涉嫌毒品走私和消费被捕。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">FMT Nation</span><span class="sep">·</span><span class="tm-lbl">12:39</span></span><span class="meta-r"><span class="b-neg">偏空</span></span></div></div></article><article class="entry"><div class="entry-num side-num">20</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-22.html#read-09cee4399741daec" target="_blank" rel="noopener noreferrer">马来西亚必须竞争，而不仅仅是遵守</a></h3><p class="entry-sum">强调马来西亚需要在国际竞争中脱颖而出。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">The Star</span><span class="sep">·</span><span class="tm-lbl">14:00</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div></div></article><article class="entry"><div class="entry-num side-num">21</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-22.html#read-597ead01b65aa1ee" target="_blank" rel="noopener noreferrer">马来西亚副首相人选凯德未宣誓就职</a></h3><p class="entry-sum">马来西亚副首相人选凯德未宣誓就职，与安瓦尔-巫统裂痕扩大。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">SCMP 等2家</span><span class="sep">·</span><span class="tm-lbl">12:09</span></span><span class="meta-r"></span></div></div></article></div></section><section class="cat-group"><div class="sec-ribbon side-ribbon" style="border-left-color:#0E7490"><span class="sec-l"><span class="sec-zh">对外外交</span><span class="sec-en" title="FOREIGN AFFAIRS &amp; COOPERATION">DIPLOMACY</span></span><span class="sec-cnt">3</span></div><div class="cat-entries"><article class="entry"><div class="entry-num side-num">22</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-22.html#read-a33a37194d7d4569" target="_blank" rel="noopener noreferrer">美国通过芯片出口限制法案</a></h3><p class="entry-sum">美国通过针对中国的芯片出口限制法案，旨在维护美国在科技领域的领先地位。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">FMT Business</span><span class="sep">·</span><span class="tm-lbl">07:43</span></span><span class="meta-r"></span></div></div></article><article class="entry"><div class="entry-num side-num">23</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-22.html#read-78ac84532bb6107b" target="_blank" rel="noopener noreferrer">回顾一年的峰会外交</a></h3><p class="entry-sum">马来西亚总理安瓦尔·易卜拉欣强调了马来西亚在国际舞台上的影响力和优先事项。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Malay Mail</span><span class="sep">·</span><span class="tm-lbl">02:23</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div></div></article><article class="entry"><div class="entry-num side-num">24</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-22.html#read-335cb7fae3381b0d" target="_blank" rel="noopener noreferrer">韩国遣返146名跨国犯罪嫌疑人，包括马来西亚人</a></h3><p class="entry-sum">韩国遣返146名跨国犯罪嫌疑人，其中包括马来西亚人。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">The Star 等2家</span><span class="sep">·</span><span class="tm-lbl">11:57</span></span><span class="meta-r"></span></div></div></article></div></section></aside></div></main>
     <footer class="foot">
-      <div class="foot-left">点击标题查看详情，译文以来源可用性为准 · 仅供内部研究参考 · 新闻内容与配图版权归原媒体所有</div>
-      <div class="foot-right"><a class="foot-link" href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/" target="_blank" rel="noopener noreferrer">luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my</a> · v2.4.0 · 1/1</div>
+      <div><strong>东盟国别简报</strong>　·　仅供内部研究</div>
+      <div>点击标题查看详情　 /　<a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/">在线阅读 ↗</a>　 ·　v2.5.0</div>
+      <div class="folio"><span class="page-tag">单页版 · 1/1</span></div>
     </footer>
-  </div>
-
-  <script>
-    (function fitAllSheets() {
-      function isOverflowing(wrap, grid, colL, colR) {
-        var avail = wrap.clientHeight;
-        if (avail <= 0) return false;
-        if (grid.scrollHeight > avail + 1) return true;
-        if (colL && colL.scrollHeight > avail + 1) return true;
-        if (colR && colR.scrollHeight > avail + 1) return true;
-        return false;
-      }
-
-      var sheets = document.querySelectorAll(".sheet");
-      for (var i = 0; i < sheets.length; i++) {
-        var sheet = sheets[i];
-        var wrap = sheet.querySelector(".content-wrap");
-        var grid = sheet.querySelector(".ib-grid");
-        if (!wrap || !grid) continue;
-        var colL = sheet.querySelector(".col-main");
-        var colR = sheet.querySelector(".ib-sidebar");
-
-        var scale = 1.0;
-        while (scale > 0.62 && isOverflowing(wrap, grid, colL, colR)) {
-          scale = Math.round((scale - 0.02) * 1000) / 1000;
-          sheet.style.setProperty("--fit", String(scale));
-        }
-        if (isOverflowing(wrap, grid, colL, colR)) {
-          sheet.classList.add("tight-clamp");
-          while (scale > 0.56 && isOverflowing(wrap, grid, colL, colR)) {
-            scale = Math.round((scale - 0.02) * 1000) / 1000;
-            sheet.style.setProperty("--fit", String(scale));
-          }
-        }
-        sheet.setAttribute("data-fit-scale", String(scale));
-      }
-    })();
-  </script>
-</body>
-</html>
+  </div><script>
+function compose(){
+ for(const page of document.querySelectorAll('.sheet')){
+  const wrap=page.querySelector('.content-wrap'), grid=page.querySelector('.ib-grid');
+  if(!grid)continue;
+  const cols=Array.from(grid.children).filter(c=>c.offsetWidth);
+  const limit=wrap.clientHeight-4, count=page.querySelectorAll('.entry').length;
+  const max=count<=6?14:count<=9?12.6:count<=13?11.6:11;
+  function choose(key,el,low,high,check){
+   for(let step=0;step<10;step++){
+    const mid=(high+low)/2;
+    el.style.setProperty(key,mid+'pt');
+    if(check())low=mid;else high=mid;
+   }
+   el.style.setProperty(key,low+'pt');return low;
+  }
+  cols.forEach(c=>c.style.removeProperty('--gap'));
+  page.style.setProperty('--gap',count<14?'4pt':'2.15pt');
+  const size=choose('--size',page,4,max,()=>grid.scrollHeight<=limit);
+  for(const col of cols)choose('--gap',col,0,Math.min(17,size*.94),()=>col.scrollHeight<=limit);
+  page.dataset.font=size.toFixed(2);
+  if(grid.scrollHeight>limit+3) page.dataset.overflow='true';
+ }
+}
+compose();
+document.fonts.ready.then(compose);
+</script></body></html>

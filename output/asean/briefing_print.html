@@ -1,724 +1,122 @@
-<!DOCTYPE html>
-<html lang="zh-CN">
-<head>
-  <meta charset="UTF-8" />
-  <title>东盟 11 国国别动态联合晨报 · 2026-12-22 投行宏观晨报</title>
-  <style>
-    @page {
-      size: A4 portrait;
-      margin: 0;
-    }
-
-    :root {
-      --fit: 1;
-      --paper: #FAF9F6;
-      --surface: #FFFFFF;
-      --navy: #0F223D;
-      --navy-mid: #1E3A5F;
-      --crimson: #9E1B32;
-      --gold: #C59B57;
-      --gold-light: #DFB878;
-      --slate-bg: #F3F5F9;
-      --slate-border: #DCE2EC;
-      --ink: #0F172A;
-      --ink-body: #3A4352;
-      --ink-muted: #64748B;
-      --rule: #E2E8F0;
-      --up: #0D6B4B;
-      --down: #B42318;
-      --font-serif: "Noto Serif CJK SC", "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", Georgia, serif;
-      --font-sans: "Noto Sans CJK SC", "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, sans-serif;
-    }
-
-    * { box-sizing: border-box; }
-
-    html, body {
-      margin: 0;
-      padding: 0;
-      width: 210mm;
-      height: 296.5mm;
-      max-height: 296.5mm;
-      overflow: hidden;
-      background: var(--paper);
-      color: var(--ink);
-      font-family: var(--font-sans);
-      -webkit-print-color-adjust: exact;
-      print-color-adjust: exact;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    a { color: inherit; text-decoration: none; }
-
-    .sheet {
-      --fit: 1;
-      width: 210mm;
-      height: 296.5mm;
-      max-height: 296.5mm;
-      padding: 6.2mm 8.2mm 5.8mm;
-      display: flex;
-      flex-direction: column;
-      overflow: hidden;
-      background: var(--paper);
-      break-after: avoid;
-      page-break-after: avoid;
-    }
-
-    /* ---- 1. 投行深海蓝研报顶栏 ---- */
-    .ib-banner {
-      flex: 0 0 auto;
-      background: linear-gradient(135deg, #0D1E36 0%, #152D4F 100%);
-      color: #FFFFFF;
-      border-radius: 3.5pt 3.5pt 0 0;
-      padding: 7.5pt 10.5pt 7pt;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10pt;
-      position: relative;
-    }
-
-    .ib-banner-accent {
-      flex: 0 0 auto;
-      height: 2.2pt;
-      background: linear-gradient(90deg, #9E1B32 0%, #C59B57 52%, #1E3A5F 100%);
-      border-radius: 0 0 2pt 2pt;
-      margin-bottom: 5pt;
-    }
-
-    .bn-kicker {
-      font-size: 6pt;
-      font-weight: 700;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-      color: var(--gold-light);
-      margin-bottom: 2pt;
-    }
-
-    .bn-title {
-      margin: 0;
-      font-family: var(--font-serif);
-      font-size: 16.5pt;
-      font-weight: 700;
-      letter-spacing: 0.04em;
-      line-height: 1.15;
-      color: #FFFFFF;
-    }
-
-    .bn-sub {
-      margin: 2pt 0 0;
-      font-size: 6.5pt;
-      color: #B8C7DC;
-      letter-spacing: 0.02em;
-    }
-
-    .bn-right {
-      text-align: right;
-      display: flex;
-      flex-direction: column;
-      align-items: flex-end;
-      gap: 3pt;
-      flex-shrink: 0;
-    }
-
-    .bn-date {
-      font-size: 8pt;
-      font-weight: 600;
-      color: #F8FAFC;
-      font-variant-numeric: tabular-nums;
-    }
-
-    .bn-meta {
-      font-size: 6.4pt;
-      color: #CBD5E1;
-      display: inline-flex;
-      align-items: center;
-      gap: 6pt;
-      font-variant-numeric: tabular-nums;
-    }
-
-    .banner-pill {
-      border: 0.7pt solid var(--gold-light);
-      color: var(--gold-light);
-      padding: 1pt 5.5pt;
-      border-radius: 2.5pt;
-      font-size: 6.2pt;
-      font-weight: 600;
-      background: rgba(223, 184, 120, 0.08);
-    }
-
-    /* ---- 2. 4 张 KPI 指标卡 ---- */
-    .kpi-grid {
-      flex: 0 0 auto;
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 3mm;
-      margin-bottom: 5.5pt;
-    }
-
-    .kpi-card {
-      background: var(--surface);
-      border: 0.6pt solid var(--slate-border);
-      border-top: 1.6pt solid var(--navy);
-      border-radius: 2.5pt;
-      padding: 4pt 6pt 4.5pt;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 2pt;
-    }
-
-    .kpi-pulse {
-      border-top-color: var(--crimson);
-      background: linear-gradient(180deg, #FFFFFF 0%, #FDFBF7 100%);
-    }
-
-    .kpi-top {
-      display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-      gap: 4pt;
-      font-size: 6pt;
-      white-space: nowrap;
-    }
-
-    .kpi-lbl {
-      font-weight: 700;
-      letter-spacing: 0.06em;
-      color: var(--navy);
-    }
-
-    .pulse-lbl { color: var(--crimson); }
-
-    .kpi-sub {
-      color: var(--ink-muted);
-      font-variant-numeric: tabular-nums;
-    }
-
-    .kpi-sub strong { color: var(--ink); }
-    .kpi-sub .hl { color: var(--crimson); font-weight: 700; }
-
-    .kpi-val-row {
-      display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-      gap: 4pt;
-      font-variant-numeric: tabular-nums;
-    }
-
-    .kpi-val {
-      font-size: 9.8pt;
-      font-weight: 700;
-      color: var(--ink);
-      line-height: 1.15;
-    }
-
-    .accent-val { color: var(--crimson); }
-    .muted-val { color: var(--ink-muted); font-size: 8.5pt; }
-
-    .kpi-chg {
-      font-size: 6.3pt;
-      font-weight: 700;
-      padding: 0.5pt 3.5pt;
-      border-radius: 2pt;
-    }
-
-    .kpi-chg.up { color: var(--down); background: #FEF2F2; }
-    .kpi-chg.down { color: var(--up); background: #ECFDF5; }
-    .kpi-chg.flat { color: var(--ink-muted); background: #F1F5F9; }
-
-    .kpi-note { font-size: 6pt; color: var(--ink-muted); }
-
-    .pulse-sent {
-      display: flex;
-      align-items: center;
-      gap: 4pt;
-      font-size: 6.2pt;
-      font-weight: 600;
-      font-variant-numeric: tabular-nums;
-    }
-
-    .ps-pos { color: var(--up); }
-    .ps-neg { color: var(--down); }
-    .ps-neu { color: var(--ink-muted); }
-    .ps-sep { color: #CBD5E1; }
-
-    .dim-bar {
-      display: flex;
-      width: 100%;
-      height: 3.2pt;
-      border-radius: 2pt;
-      overflow: hidden;
-      background: #E2E8F0;
-      margin-top: 1pt;
-    }
-
-    .bar-seg { display: block; height: 100%; }
-
-    /* ---- 3. 左宽右窄非对称研报主体 ---- */
-    .content-wrap {
-      flex: 1 1 auto;
-      min-height: 0;
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-    }
-
-    .ib-grid {
-      display: grid;
-      grid-template-columns: 54.5fr 45.5fr;
-      gap: 3.8mm;
-      align-items: start;
-      min-height: 0;
-    }
-
-    .col-main {
-      background: var(--surface);
-      border: 0.6pt solid var(--slate-border);
-      border-top: 2pt solid var(--crimson);
-      border-radius: 0 0 3.5pt 3.5pt;
-      padding: calc(5pt * var(--fit)) calc(6.8pt * var(--fit));
-      display: flex;
-      flex-direction: column;
-      min-width: 0;
-    }
-
-    .ib-sidebar {
-      background: var(--slate-bg);
-      border: 0.6pt solid var(--slate-border);
-      border-top: 2pt solid var(--navy);
-      border-radius: 0 0 3.5pt 3.5pt;
-      padding: calc(5pt * var(--fit)) calc(6.5pt * var(--fit));
-      display: flex;
-      flex-direction: column;
-      min-width: 0;
-    }
-
-    .col-title-bar {
-      display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-      padding-bottom: calc(3pt * var(--fit));
-      margin-bottom: calc(4.5pt * var(--fit));
-      border-bottom: 0.8pt solid #CBD5E1;
-    }
-
-    .main-title-bar {
-      border-bottom-color: #E2D5C3;
-    }
-
-    .col-kicker {
-      font-size: calc(5.8pt * var(--fit));
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      color: var(--navy);
-    }
-
-    .main-kicker { color: var(--crimson); }
-
-    .col-zh {
-      font-size: calc(6.4pt * var(--fit));
-      font-weight: 700;
-      color: var(--ink-muted);
-    }
-
-    /* ---- 栏目色带 (Section Ribbon) ---- */
-    .cat-group {
-      margin-bottom: calc(var(--grp-mb) * var(--fit));
-    }
-
-    .cat-group:last-child { margin-bottom: 0; }
-
-    .sec-ribbon {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 6pt;
-      background: #EEF2F7;
-      border-left: 3pt solid var(--navy);
-      border-bottom: 0.6pt solid #CBD5E1;
-      padding: calc(1.9pt * var(--fit)) 5.5pt;
-      margin-bottom: calc(2.5pt * var(--fit));
-    }
-
-    .side-ribbon {
-      background: #FFFFFF;
-      border: 0.5pt solid var(--slate-border);
-      border-left-width: 3pt;
-      border-radius: 0 2pt 2pt 0;
-    }
-
-    .sec-l {
-      display: inline-flex;
-      align-items: baseline;
-      gap: 5pt;
-      min-width: 0;
-      overflow: hidden;
-      white-space: nowrap;
-    }
-
-    .sec-zh {
-      font-family: var(--font-serif);
-      font-size: calc(var(--fs-sec) * var(--fit));
-      font-weight: 700;
-      color: var(--navy);
-    }
-
-    .sec-en {
-      font-size: calc(var(--fs-sec-en) * var(--fit));
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      color: var(--ink-muted);
-      text-transform: uppercase;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-
-    .sec-cnt {
-      font-size: calc(5.8pt * var(--fit));
-      font-weight: 700;
-      color: var(--navy);
-      background: rgba(15, 34, 61, 0.08);
-      padding: 0.4pt 4pt;
-      border-radius: 6pt;
-      font-variant-numeric: tabular-nums;
-      flex-shrink: 0;
-    }
-
-    /* ---- 单条研报新闻条目（衬线粗标题 × 无衬线正文） ---- */
-    .entry {
-      display: grid;
-      grid-template-columns: calc(var(--num-w) * var(--fit)) minmax(0, 1fr);
-      gap: calc(var(--col-gap) * var(--fit));
-      padding: calc(var(--pad-y) * var(--fit)) 0;
-      border-bottom: 0.5pt solid var(--rule);
-      align-items: start;
-    }
-
-    .ib-sidebar .entry {
-      border-bottom-color: #DCE2EC;
-    }
-
-    .entry:first-child { padding-top: 0.5pt; }
-    .entry:last-child { border-bottom: none; padding-bottom: 0.5pt; }
-
-    .entry-num {
-      font-family: var(--font-serif);
-      font-size: calc(var(--fs-num) * var(--fit));
-      font-weight: 700;
-      color: var(--crimson);
-      line-height: 1.25;
-      font-variant-numeric: tabular-nums;
-      padding-top: 0.5pt;
-    }
-
-    .side-num { color: var(--navy-mid); }
-
-    .entry-body { min-width: 0; }
-
-    .entry-meta {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 4pt;
-      font-size: calc(var(--fs-meta) * var(--fit));
-      line-height: 1.2;
-      color: var(--ink-muted);
-      margin-bottom: calc(var(--mb-meta) * var(--fit));
-    }
-
-    .meta-l {
-      display: inline-flex;
-      align-items: center;
-      gap: 3pt;
-      min-width: 0;
-      overflow: hidden;
-      text-overflow: ellipsis;
-      white-space: nowrap;
-    }
-
-    .meta-r {
-      display: inline-flex;
-      align-items: center;
-      gap: 3.5pt;
-      flex-shrink: 0;
-      font-weight: 700;
-    }
-
-    .cat-dot {
-      width: 4pt;
-      height: 4pt;
-      border-radius: 50%;
-      display: inline-block;
-      flex-shrink: 0;
-    }
-
-    .src-lbl { font-weight: 600; color: var(--ink-body); }
-    .sep { color: #CBD5E1; }
-    .tm-lbl { font-variant-numeric: tabular-nums; }
-    .b-shock { color: var(--crimson); font-weight: 700; }
-    .b-pos { color: var(--up); }
-    .b-neg { color: var(--down); }
-
-    .entry-title {
-      margin: 0 0 calc(var(--mb-title) * var(--fit));
-      font-family: var(--font-serif);
-      font-size: calc(var(--fs-title) * var(--fit));
-      font-weight: 700;
-      line-height: var(--lh-title);
-      color: var(--ink);
-    }
-
-    .entry-sum {
-      margin: 0;
-      font-family: var(--font-sans);
-      font-size: calc(var(--fs-sum) * var(--fit));
-      line-height: var(--lh-sum);
-      color: var(--ink-body);
-    }
-
-    .entry-ents {
-      margin-top: calc(2.5pt * var(--fit));
-      display: flex;
-      flex-wrap: wrap;
-      gap: 4.5pt;
-      font-size: calc(6.5pt * var(--fit));
-      color: var(--ink-muted);
-    }
-
-    /* ---- 少条目时的右侧栏五维覆盖度面板 ---- */
-    .cov-card {
-      margin-top: 8pt;
-      background: #FFFFFF;
-      border: 0.6pt solid var(--slate-border);
-      border-radius: 3pt;
-      padding: 6pt 7pt;
-    }
-
-    .cov-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      font-size: 7pt;
-      font-weight: 700;
-      color: var(--navy);
-      padding-bottom: 4pt;
-      margin-bottom: 5pt;
-      border-bottom: 0.6pt solid var(--rule);
-    }
-
-    .cov-en { font-size: 5.5pt; letter-spacing: 0.1em; color: var(--ink-muted); }
-
-    .cov-row {
-      display: grid;
-      grid-template-columns: 52pt 1fr 14pt;
-      align-items: center;
-      gap: 5pt;
-      font-size: 6.6pt;
-      margin-bottom: 2.6pt;
-      font-variant-numeric: tabular-nums;
-    }
-
-    .cov-row:last-child { margin-bottom: 0; }
-    .cov-lbl { display: inline-flex; align-items: center; gap: 3.5pt; color: var(--ink-body); }
-    .cov-track { height: 4pt; background: #EEF2F7; border-radius: 2pt; overflow: hidden; display: block; }
-    .cov-fill { height: 100%; display: block; border-radius: 2pt; }
-    .cov-num { text-align: right; font-weight: 700; color: var(--ink); }
-
-    /* ---- 密度档位：确保 1–24 条均保留完整摘要并呈现最佳印刷比例 ---- */
-    .tier-spacious {
-      --fs-sec: 8.6pt;
-      --fs-sec-en: 5.8pt;
-      --grp-mb: 8.5pt;
-      --num-w: 17pt;
-      --col-gap: 5pt;
-      --pad-y: 7pt;
-      --fs-num: 10.8pt;
-      --fs-meta: 7pt;
-      --mb-meta: 2pt;
-      --fs-title: 10.2pt;
-      --lh-title: 1.35;
-      --mb-title: 2.5pt;
-      --fs-sum: 8.5pt;
-      --lh-sum: 1.52;
-    }
-
-    .tier-medium {
-      --fs-sec: 7.9pt;
-      --fs-sec-en: 5.4pt;
-      --grp-mb: 5.5pt;
-      --num-w: 14pt;
-      --col-gap: 4pt;
-      --pad-y: 4.4pt;
-      --fs-num: 9.2pt;
-      --fs-meta: 6.2pt;
-      --mb-meta: 1.2pt;
-      --fs-title: 8.7pt;
-      --lh-title: 1.3;
-      --mb-title: 1.8pt;
-      --fs-sum: 7.4pt;
-      --lh-sum: 1.42;
-    }
-
-    .tier-dense {
-      --fs-sec: 7.2pt;
-      --fs-sec-en: 4.9pt;
-      --grp-mb: 3.4pt;
-      --num-w: 12.5pt;
-      --col-gap: 3.2pt;
-      --pad-y: 2.5pt;
-      --fs-num: 8pt;
-      --fs-meta: 5.8pt;
-      --mb-meta: 0.8pt;
-      --fs-title: 7.9pt;
-      --lh-title: 1.25;
-      --mb-title: 1.1pt;
-      --fs-sum: 6.65pt;
-      --lh-sum: 1.32;
-    }
-
-    .tight-clamp .entry-title {
-      display: -webkit-box;
-      -webkit-line-clamp: 2;
-      -webkit-box-orient: vertical;
-      overflow: hidden;
-    }
-
-    .tight-clamp .entry-sum {
-      display: -webkit-box;
-      -webkit-line-clamp: 3;
-      -webkit-box-orient: vertical;
-      overflow: hidden;
-    }
-
-    .empty-box {
-      margin: auto 0;
-      padding: 28pt 20pt;
-      border: 0.8pt dashed var(--slate-border);
-      border-top: 2pt solid var(--navy);
-      border-radius: 4pt;
-      background: #FFFFFF;
-      text-align: center;
-      font-size: 10.5pt;
-      color: var(--ink);
-    }
-
-    .empty-kicker {
-      font-size: 6.5pt;
-      font-weight: 700;
-      letter-spacing: 0.14em;
-      color: var(--crimson);
-      margin-bottom: 6pt;
-    }
-
-    .empty-sub {
-      margin: 6pt 0 0;
-      font-size: 8pt;
-      color: var(--ink-muted);
-    }
-
-    /* ---- 4. 机构研报单行页脚 ---- */
-    .foot {
-      flex: 0 0 auto;
-      margin-top: 4pt;
-      padding-top: 3.5pt;
-      border-top: 1.2pt solid var(--navy);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10pt;
-      font-size: 6.2pt;
-      color: var(--ink-muted);
-      font-variant-numeric: tabular-nums;
-      white-space: nowrap;
-    }
-
-    .foot-left {
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-
-    .foot-right { flex-shrink: 0; }
-    .foot-link { color: var(--crimson); font-weight: 700; }
-    .ctry-pill {
-      display: inline-block;
-      padding: 0.3pt 3.5pt;
-      margin-right: 3pt;
-      border-radius: 2pt;
-      background: #E8EEF6;
-      color: var(--navy);
-      font-size: 5.8pt;
-      font-weight: 700;
-      vertical-align: middle;
-    }
-  </style>
-</head>
-<body>
-  <div class="sheet tier-dense" id="sheetRoot" data-page="1">
-    <header class="ib-banner">
-      <div>
-        <div class="bn-kicker">ASEAN-11 DAILY BRIEFING · MORNING RESEARCH NOTE</div>
-        <h1 class="bn-title">东盟 11 国国别动态联合晨报</h1>
-        <p class="bn-sub">东盟全成员国（含东帝汶）政治、经济、文化、社会、生态、对外外交与军事每日联合追踪</p>
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8">
+    <title>东盟 11 国国别动态联合晨报 · 2026-12-22 投行宏观晨报</title><style>
+@page {size:A4 portrait;margin:0}
+*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+:root{--navy:#0c293c;--teal:#006863;--ink:#102c40;--text:#334858;--muted:#586d7b;--rule:#d6dfdd;
+--serif:'Songti SC','STSong','Noto Serif CJK SC','Noto Sans CJK SC',serif;
+--sans:Arial,'PingFang SC','Noto Sans CJK SC',sans-serif}
+body{width:210mm;margin:0;font-family:var(--sans);background:white;color:var(--ink);font-variant-numeric:tabular-nums}
+h1,h2,h3,p{margin:0}a{color:inherit;text-decoration:none}
+.sheet{width:210mm;height:296.4mm;background:#fff;break-after:page;display:flex;flex-direction:column;--size:9pt;--gap:3pt;padding:0 23pt 13pt}
+.sheet:last-child,.sheet:last-of-type{break-after:auto}
+.ib-banner{position:relative;display:flex;align-items:center;justify-content:space-between;flex:none;background:var(--navy);color:white;
+margin:0 -23pt;height:90pt;padding:0 23pt;overflow:hidden;border-bottom:2.2pt solid #c5a063}
+.plate{position:absolute;left:25%;top:0;height:100%;width:56%;pointer-events:none}
+.bn-left,.bn-right{position:relative}
+.bn-kicker{font-weight:600;font-size:8.5pt;color:#f1d09b;letter-spacing:.14em;display:flex;align-items:center;gap:6pt}
+.bn-kicker svg{width:14pt;height:12pt}.bn-kicker small{font:600 6.7pt Arial;letter-spacing:.15em}
+.bn-title{font-size:26pt;line-height:1.18;font-family:var(--serif);letter-spacing:.085em;margin-top:6pt}
+.bn-title small{margin-left:8pt;font:400 11pt Georgia,'Times New Roman',serif;letter-spacing:.13em;color:#f4e8d3}
+.bn-right{text-align:right}.issue{font:normal 17pt Georgia,serif;letter-spacing:.04em}
+.subdate{margin-top:6pt;font-size:7.7pt;color:#d6e4ea}.index{font-size:7pt;color:#f1d09b;margin-top:6pt;letter-spacing:.08em}
+.kpi-grid{display:grid;grid-template-columns:repeat(3,1fr) 1.15fr;padding:10pt 0 9pt;flex:none;border-bottom:.75pt solid #7f989b}
+.kpi-card{padding:0 10pt;min-width:0;border-left:.55pt solid #c8d4d3}
+.kpi-card:first-child{padding-left:0;border:0}.kpi-card:last-child{padding-right:0}
+.kpi-top,.kpi-val-row,.pulse-sent{display:flex;align-items:baseline;justify-content:space-between;gap:3pt}
+.kpi-top{font:600 7.3pt var(--sans);letter-spacing:.03em;white-space:nowrap;color:var(--muted)}
+.kpi-sub{font:400 6.6pt var(--sans);letter-spacing:0}
+.kpi-val-row,.pulse-sent{margin-top:3pt;height:14pt}
+.kpi-val{font:600 12.1pt Arial;letter-spacing:-.02em}.kpi-chg,.kpi-note{font-size:7.3pt}.up,.ps-pos{color:#006b60}.down,.ps-neg,.hl{color:#a13e27}
+.pulse-sent{font-size:7.7pt;line-height:14pt}.ps-sep{color:#b9c7cb}.dim-bar{display:none}
+.content-wrap{flex:1;min-height:0;padding:0;margin:9pt 0}
+.ib-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:21pt;align-items:start;position:relative}
+.ib-grid:before{position:absolute;content:'';left:50%;top:0;bottom:0;border-left:.55pt solid var(--rule)}
+.col-main,.ib-sidebar{min-width:0;font-size:var(--size)}
+.cat-group+.cat-group{margin-top:.67em}
+.sec-ribbon{display:flex;align-items:center;gap:7pt;height:1.96em;color:var(--teal);border-bottom:1pt solid #32766e}
+.sec-ribbon:before{content:'';height:.83em;width:2.3pt;background:#c49350}
+.sec-l{display:flex;align-items:baseline;gap:6pt;flex:1}
+.sec-zh{font:bold 1.15em var(--sans);letter-spacing:.1em}
+.sec-en{font:600 .72em Arial;letter-spacing:.105em;color:#54767a}
+.sec-cnt{font:italic 1em Georgia,serif;color:#587579}
+.entry{display:flex;gap:.58em;align-items:flex-start;padding:var(--gap) 0}
+.entry+.entry{border-top:.5pt solid var(--rule)}
+.entry-body{min-width:0;flex:1}
+.entry-num{font:italic 1.14em/1.28 Georgia,'Times New Roman',serif;color:#9d6b32;min-width:1.18em}
+.entry-title{font:700 1.11em/1.34 var(--sans);color:var(--ink);overflow-wrap:anywhere;letter-spacing:.005em}
+.entry-sum{font:400 1em/1.4 var(--sans);color:var(--text);margin-top:.15em;overflow-wrap:anywhere;text-align:justify}
+.entry-meta{display:flex;align-items:baseline;justify-content:space-between;gap:4pt;color:var(--muted);font-size:.8em;line-height:1.27;margin-top:.22em}
+.meta-l,.meta-r{display:flex;gap:.58em;align-items:baseline}.meta-l{min-width:0;overflow-wrap:anywhere}
+.meta-r,.tm-lbl,.ctry-pill{flex:none;color:#516574}.ctry-pill{font-weight:700;color:var(--teal)}
+.b-shock{color:#a3432a;font-weight:bold}.b-pos,.b-neg{color:#667983}
+.entry-ents{font-size:.81em;color:var(--teal);margin-top:.26em}.ent-tag{margin-right:.9em}
+.single .ib-grid{display:block}.single .ib-grid:before,.single .ib-sidebar{display:none}
+.single .entry-body{display:grid;grid-template-columns:1fr 112pt;column-gap:12pt}
+.single .entry-title,.single .entry-sum,.single .entry-ents{grid-column:1}
+.single .entry-meta{grid-column:2;grid-row:1/4;display:block;text-align:right;margin:0}
+.single .src-lbl{width:100%;line-height:1.4}.single .sep{display:none}.single .meta-l,.single .meta-r{justify-content:flex-end;flex-wrap:wrap;gap:2pt 4pt}.single .meta-r{margin-top:1pt}.single .meta-l{row-gap:1pt}
+.single .entry-num{font-size:1.4em;line-height:1.1}
+.cov-card{margin-top:16pt;display:grid;grid-template-columns:repeat(7,1fr);gap:8pt;background:#f1f5f3;padding:12pt 14pt}
+.cov-head{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;font-size:9pt;color:var(--teal);font-weight:bold}
+.cov-en{font:600 7pt Arial;letter-spacing:.14em}
+.cov-row{display:grid;grid-template-columns:1fr auto;align-items:center;gap:5pt;font-size:8pt}
+.cov-track{grid-column:1/-1;grid-row:2;height:3pt;background:#d8e1df}.cov-fill{display:block;height:100%;background:var(--teal)!important}
+.cov-num{font:bold 10pt Arial}
+.foot{flex:none;display:flex;justify-content:space-between;align-items:center;gap:7pt;border-top:1.1pt solid var(--navy);padding-top:6pt;font-size:7.2pt;color:var(--muted)}
+.foot strong{color:var(--navy)}.foot a{color:var(--teal);font-weight:600}.folio{font:600 8pt var(--sans)}
+.empty-box{border-top:1pt solid var(--teal);padding:22pt 0}.empty-box p{font-size:15pt;margin:14pt 0}.empty-box .empty-sub{font-size:10pt;color:var(--muted)}
+.empty-kicker{font-size:8pt;color:var(--teal);letter-spacing:.12em}
+</style></head>
+    <body><div class="sheet tier-dense" id="sheetRoot" data-page="1">
+    <header class="ib-banner" aria-label="东盟 11 国国别动态联合晨报">
+      <svg class="plate" viewBox="0 0 404 96" aria-hidden="true">
+    <g fill="none" stroke="#285267" stroke-width=".40"><path d="M0 90 C95 14 148 126 238 51.0 S340 24 404 14"/><path d="M0 90 C95 17 148 122 238 49.25 S340 26 404 14"/><path d="M0 90 C95 20 148 118 238 47.5 S340 28 404 14"/><path d="M0 90 C95 23 148 114 238 45.75 S340 30 404 14"/><path d="M0 90 C95 26 148 110 238 44.0 S340 32 404 14"/><path d="M0 90 C95 29 148 106 238 42.25 S340 34 404 14"/><path d="M0 90 C95 32 148 102 238 40.5 S340 36 404 14"/><path d="M0 90 C95 35 148 98 238 38.75 S340 38 404 14"/><path d="M0 90 C95 38 148 94 238 37.0 S340 40 404 14"/><path d="M0 90 C95 41 148 90 238 35.25 S340 42 404 14"/><path d="M0 90 C95 44 148 86 238 33.5 S340 44 404 14"/><path d="M0 90 C95 47 148 82 238 31.75 S340 46 404 14"/><path d="M0 90 C95 50 148 78 238 30.0 S340 48 404 14"/><path d="M0 90 C95 53 148 74 238 28.25 S340 50 404 14"/><path d="M0 90 C95 56 148 70 238 26.5 S340 52 404 14"/><path d="M0 90 C95 59 148 66 238 24.75 S340 54 404 14"/><path d="M0 90 C95 62 148 62 238 23.0 S340 56 404 14"/><path d="M0 90 C95 65 148 58 238 21.25 S340 58 404 14"/><path d="M0 90 C95 68 148 54 238 19.5 S340 60 404 14"/><path d="M0 90 C95 71 148 50 238 17.75 S340 62 404 14"/><path d="M0 90 C95 74 148 46 238 16.0 S340 64 404 14"/><path d="M0 90 C95 77 148 42 238 14.25 S340 66 404 14"/><path d="M0 90 C95 80 148 38 238 12.5 S340 68 404 14"/><path d="M0 90 C95 83 148 34 238 10.75 S340 70 404 14"/><path d="M0 90 C95 86 148 30 238 9.0 S340 72 404 14"/><path d="M0 90 C95 89 148 26 238 7.25 S340 74 404 14"/></g>
+    <g transform="translate(113 3)">
+    <circle cx="90" cy="45" r="39" fill="none" stroke="#51727d" stroke-width=".6" stroke-dasharray="1 3"/>
+    <circle cx="90" cy="45" r="52" fill="none" stroke="#40616c" stroke-width=".4"/>
+    <path d="M64.3,41.7 64.2,42.3 63.9,41.8 64.3,41.7ZM72.3,18.6 71.8,18.8 71.4,18.9 71.1,19.2 70.7,19.7 70.3,19.7 69.8,19.7 69.8,20.2 69.4,20.6 69.3,21.1 68.6,21.7 68.2,21.8 67.9,22.6 67.8,23.0 67.7,23.5 67.5,23.9 67.7,24.3 67.9,24.7 68.4,25.2 68.8,25.4 69.1,25.8 69.2,26.5 69.8,27.2 70.2,27.5 70.6,27.8 70.7,28.2 71.4,28.7 71.8,29.0 72.0,29.4 72.4,29.3 72.7,29.7 73.0,30.1 73.3,30.5 73.6,30.9 73.9,31.2 74.2,31.7 74.3,32.1 74.5,32.5 74.6,33.0 74.7,33.4 74.9,33.9 75.0,34.5 74.9,35.0 75.0,35.7 75.2,36.2 75.3,36.9 74.9,37.0 75.1,37.5 74.9,38.2 74.7,38.7 74.7,39.2 74.4,39.7 73.8,40.0 73.2,40.3 72.9,40.6 72.4,41.0 71.5,41.4 71.1,41.6 70.7,41.5 70.4,41.2 70.2,41.6 69.8,41.4 69.9,41.8 69.3,41.9 69.8,42.1 69.6,42.5 69.2,42.6 68.5,42.1 69.3,42.9 69.4,43.3 69.0,43.4 68.1,42.6 68.5,43.2 68.7,43.7 67.2,44.4 66.9,45.0 66.4,45.4 66.0,45.5 65.8,45.0 65.8,44.2 65.9,43.3 66.0,42.9 66.4,42.7 66.1,42.3 65.7,42.1 65.2,41.8 65.3,41.4 65.8,41.4 66.2,41.1 66.3,40.6 66.8,40.7 67.4,40.5 67.9,40.6 68.5,40.9 68.6,40.4 68.0,39.9 68.0,39.4 68.2,39.0 68.8,39.0 69.1,38.5 69.6,38.4 70.2,38.2 70.6,37.8 71.0,37.7 71.4,37.6 71.5,37.2 71.4,36.6 71.3,36.2 71.4,35.8 71.6,35.4 71.4,34.9 71.1,34.2 71.1,33.6 71.3,33.1 71.4,32.7 71.4,32.3 71.5,31.9 71.6,31.5 71.3,31.1 70.9,30.8 70.7,30.4 71.1,30.2 70.8,29.7 70.3,29.4 70.0,29.0 69.6,29.0 69.4,28.3 69.1,27.9 68.8,27.5 68.3,27.1 67.8,26.6 67.5,26.2 67.3,25.7 66.9,25.5 66.5,25.2 66.4,24.8 66.2,24.4 65.6,24.2 65.2,23.9 64.4,23.4 64.0,23.2 64.3,22.8 64.2,22.4 64.7,22.4 65.3,22.5 65.7,22.2 65.9,21.8 66.0,21.4 65.6,21.3 65.4,20.9 65.0,20.8 65.3,20.5 64.9,20.0 64.4,19.7 63.9,19.9 63.6,20.2 63.0,20.1 62.5,20.0 61.9,19.2 61.9,18.7 62.0,18.3 61.7,18.0 61.3,18.0 61.0,17.6 60.7,17.2 60.3,16.8 60.7,16.4 60.9,16.0 61.3,16.1 61.7,16.3 62.0,16.6 62.4,16.4 62.7,16.0 63.1,16.3 63.4,15.9 64.0,16.4 64.3,16.0 64.8,16.1 65.2,15.9 65.6,15.8 65.8,15.3 66.2,15.1 66.6,14.9 67.1,15.0 67.6,15.4 68.1,15.6 68.6,15.5 69.0,15.8 69.4,15.7 69.9,15.9 69.6,16.3 69.4,16.7 69.6,17.1 69.6,17.6 70.1,17.7 70.4,18.0 70.9,18.2 71.3,18.4 71.9,18.3 72.3,18.6ZM71.6,19.2 71.1,19.4 71.5,19.2ZM106.2,82.4 106.0,82.8 105.6,82.8 106.0,82.4ZM107.1,81.9 107.5,81.6 107.6,81.2 108.0,81.2 108.4,81.1 108.8,81.0 109.2,80.9 109.6,81.0 110.0,80.9 110.4,80.9 110.8,80.8 111.3,80.6 111.7,80.7 112.1,80.8 111.8,81.1 111.5,81.4 111.1,81.5 110.7,81.6 110.3,81.9 109.7,82.0 109.3,82.3 108.8,82.4 108.4,82.5 108.0,82.7 107.6,82.9 107.2,82.6 107.6,82.4 107.5,82.0 107.1,82.2ZM60.9,38.4 60.6,38.1 60.9,38.4ZM52.7,46.9 52.4,46.4 52.7,46.9ZM56.2,21.1 56.6,20.9 56.9,21.3 57.0,21.7 56.7,22.2 57.0,22.6 57.5,22.7 57.9,22.5 58.3,22.6 58.4,23.1 58.6,23.6 58.4,24.2 58.3,24.6 58.1,25.0 58.3,25.4 58.2,25.8 58.0,26.3 57.8,26.7 58.2,27.0 58.6,26.7 59.1,26.3 59.5,26.0 59.9,25.7 60.2,25.4 60.8,25.8 61.2,25.9 61.4,26.3 61.7,26.0 62.1,25.9 62.4,25.4 62.7,25.0 63.4,25.1 63.9,25.3 64.6,25.9 64.8,26.3 65.3,26.7 65.7,27.0 65.7,27.8 65.7,28.7 65.8,29.1 66.3,29.5 66.9,30.0 67.0,30.4 67.4,30.6 67.5,31.1 67.2,31.4 67.2,31.8 67.3,32.3 67.2,32.8 67.1,33.2 66.7,33.4 66.4,33.7 66.1,33.4 65.7,33.3 65.3,33.4 64.6,33.4 64.1,33.4 63.6,33.4 63.2,33.3 62.7,33.5 62.2,33.7 61.8,34.1 61.5,34.5 61.2,34.9 60.7,35.1 60.7,35.7 60.9,36.1 61.0,36.6 61.1,37.0 61.5,37.3 61.5,37.8 61.6,38.2 61.9,38.9 61.6,38.3 61.3,37.9 60.9,38.0 60.6,37.5 60.1,37.2 59.7,37.0 58.9,37.1 58.2,37.0 57.8,37.0 57.8,36.2 57.8,35.6 57.3,35.2 56.4,35.3 56.0,35.5 56.1,36.2 55.9,36.7 55.9,37.6 55.8,38.3 55.5,38.9 55.2,39.5 55.0,40.0 54.9,40.7 54.5,41.3 54.4,41.7 54.3,42.1 54.2,42.6 54.2,43.1 54.5,43.7 54.6,44.1 55.4,43.9 55.7,44.2 55.8,45.3 56.2,45.8 56.5,46.1 56.9,47.8 57.0,48.3 56.8,47.8 56.5,47.5 56.7,48.2 57.1,48.4 57.6,48.8 58.0,49.0 58.6,48.9 59.0,49.0 59.6,49.8 60.2,50.3 59.9,50.9 59.6,51.3 59.2,51.1 58.8,51.1 58.5,51.4 58.0,51.4 58.1,50.9 58.1,50.3 57.6,50.1 57.2,49.9 56.6,49.7 56.3,49.4 56.2,49.8 55.7,49.3 55.3,49.0 55.4,48.5 55.0,48.3 54.6,48.0 54.5,47.6 54.2,47.3 54.0,46.9 53.6,46.6 53.3,46.1 52.8,46.0 52.4,46.2 52.3,45.8 52.3,45.1 52.5,44.7 52.6,44.0 52.7,43.6 53.0,42.8 53.3,42.1 53.4,41.6 53.4,41.1 53.9,40.6 54.3,40.2 54.6,39.6 54.9,39.2 55.1,38.8 54.9,38.2 54.8,37.7 54.7,37.2 54.3,36.8 54.2,36.4 54.2,35.9 54.2,35.2 54.2,34.8 53.9,34.3 53.3,33.7 53.0,33.4 52.6,32.9 52.3,32.5 52.2,31.8 52.5,31.5 52.9,31.4 53.0,30.9 53.0,30.2 53.5,29.7 53.6,29.3 53.2,29.4 53.0,29.0 52.8,28.5 52.7,28.0 52.3,27.6 51.9,27.2 51.7,26.8 51.4,26.5 51.3,26.0 51.1,25.5 50.7,25.1 51.1,24.7 51.2,23.9 51.4,23.5 51.4,22.8 51.8,22.4 52.3,22.4 52.8,22.3 53.4,22.2 53.8,22.1 53.9,21.6 54.3,21.5 54.7,21.5 54.8,21.0 55.2,21.0 55.6,20.9 56.2,21.1ZM55.2,49.7 55.2,49.3 55.2,49.7ZM53.0,46.8 52.9,46.4 53.0,46.8ZM64.1,60.4 63.8,60.7 63.4,60.6 63.7,60.3 64.1,60.4ZM99.3,24.6 100.3,25.1 100.8,25.3 101.2,25.2 101.6,24.8 101.8,25.2 101.5,25.7 101.5,26.4 101.5,26.8 101.9,27.2 102.0,27.6 102.1,28.0 101.6,29.1 101.4,29.6 100.7,29.9 100.3,30.2 100.3,30.6 100.1,31.1 99.9,31.6 100.2,32.1 100.4,32.6 100.4,33.2 100.6,33.7 100.8,34.1 101.3,34.3 101.7,34.2 101.6,33.8 102.2,33.5 102.7,33.6 103.1,33.8 103.3,34.3 103.4,34.7 103.8,34.5 103.9,34.1 104.5,34.4 104.9,34.5 104.4,34.8 104.4,35.2 104.8,35.5 104.9,35.9 105.4,36.2 105.5,36.7 105.4,37.2 105.0,36.9 105.1,36.4 104.7,36.5 104.0,36.2 103.8,35.8 103.6,35.4 103.0,35.0 102.4,34.4 102.2,34.8 102.4,35.2 102.5,35.7 102.0,35.2 101.6,34.9 101.3,34.6 100.7,34.3 100.1,34.5 99.8,34.9 99.3,34.9 98.9,34.7 98.5,34.4 98.3,33.8 98.9,33.2 98.9,32.7 98.5,32.6 98.2,33.0 97.8,33.2 97.6,32.8 97.3,32.5 97.1,31.9 97.0,31.4 96.8,30.4 96.6,30.0 96.6,29.5 97.0,29.6 97.3,29.9 97.7,29.9 97.7,29.2 97.7,28.7 97.9,28.0 97.9,27.4 97.8,26.8 98.1,25.5 98.2,25.1 98.5,24.7 98.9,24.7 99.3,24.6ZM91.5,45.8 91.6,45.2 92.0,44.8 92.4,44.4 92.7,44.1 93.2,43.9 93.6,43.3 94.0,42.9 94.4,42.4 95.0,41.8 95.4,41.6 95.6,41.1 95.6,40.5 95.9,39.8 96.1,40.2 96.2,41.0 96.4,41.4 96.1,41.7 95.7,41.8 95.5,42.2 94.9,42.5 94.5,42.7 94.1,43.7 93.8,44.1 93.4,44.2 93.1,44.6 92.7,45.0 92.3,45.3 91.9,45.6 91.5,45.8ZM102.2,39.2 102.9,39.2 103.4,39.3 103.5,39.7 103.2,40.2 102.8,40.5 102.5,40.8 102.2,41.1 101.6,41.2 101.1,41.6 101.1,41.1 101.2,40.5 101.3,39.8 101.4,39.1 101.0,38.9 101.7,38.8 102.2,39.2ZM103.5,44.5 103.1,44.4 102.9,43.9 102.5,43.7 102.0,43.1 102.1,42.6 102.5,42.6 102.9,42.3 102.9,41.7 103.0,41.3 103.1,40.9 103.7,40.5 104.2,40.6 104.3,41.1 104.0,41.6 103.8,42.3 103.6,42.7 103.5,43.1 103.8,43.8 103.7,44.3ZM106.4,39.7 106.9,39.6 107.3,39.9 107.4,40.5 107.3,40.9 107.6,41.2 107.7,41.6 107.8,42.0 107.4,41.8 107.4,42.3 106.9,42.2 106.9,41.8 106.9,41.1 106.8,40.7 106.3,40.6 106.1,40.1 106.0,39.7 105.9,39.3 106.3,39.6ZM107.8,37.3 108.0,37.7 108.4,38.0 108.2,38.5 108.3,38.9 108.5,39.6 108.8,40.1 108.2,40.2 107.8,40.1 107.5,39.8 107.2,39.4 107.3,39.0 106.9,38.7 106.6,38.3 106.2,38.0 105.9,37.5 106.4,37.3 107.0,37.2 107.6,37.2ZM98.5,35.3 98.9,35.2 99.3,35.4 99.7,35.5 100.0,35.9 100.1,36.4 100.2,37.0 99.9,37.5 99.6,37.9 99.3,37.6 98.9,37.3 98.8,36.9 98.6,36.3 98.4,35.9 98.0,35.6 97.9,35.2 98.4,35.2ZM109.4,43.9 109.8,44.0 110.0,44.7 109.9,45.1 109.7,45.5 110.1,45.7 110.3,46.2 110.2,46.8 110.4,47.2 110.6,47.6 110.6,48.1 110.3,48.7 110.0,49.0 109.8,49.8 109.8,50.2 109.6,49.8 109.5,49.3 109.3,48.9 109.2,48.5 109.0,48.1 108.7,48.4 108.4,48.7 108.1,49.2 108.2,49.6 108.5,49.9 108.7,50.4 108.7,50.9 108.2,51.5 107.8,51.3 107.9,50.8 107.5,51.0 106.6,50.8 106.1,50.6 105.7,50.3 105.4,50.0 105.4,49.4 105.2,49.0 105.3,48.5 105.6,48.2 105.6,47.8 105.2,47.4 104.8,47.2 104.3,47.0 104.2,47.4 104.0,47.9 103.6,47.7 103.4,47.3 103.0,47.6 102.8,47.2 102.2,47.4 101.8,48.0 101.7,48.4 101.4,48.9 100.9,48.6 101.1,48.2 101.4,47.4 101.6,46.8 102.4,46.5 102.8,46.4 103.2,46.2 103.2,45.8 103.8,45.5 104.1,45.2 104.6,45.4 104.9,45.8 105.0,46.3 104.7,46.6 105.1,46.4 105.6,46.3 105.8,45.9 106.0,45.5 106.5,45.6 106.8,45.2 106.9,44.7 107.4,44.8 107.7,44.5 108.1,44.6 108.4,44.3 108.2,43.2 109.1,43.5 109.4,43.9ZM104.0,43.7 104.0,42.7 104.3,42.2 104.7,41.5 104.9,41.0 105.1,40.5 105.2,40.1 105.4,40.6 105.4,41.3 105.3,41.7 105.0,42.0 104.6,42.2 104.5,42.7 104.2,43.4ZM99.4,50.7 99.9,50.8 99.5,51.0 99.1,51.0 99.2,50.6ZM96.9,41.5 96.5,41.4 96.9,41.3ZM97.2,38.0 97.6,38.1 97.2,38.4 96.8,38.0 97.2,37.9ZM97.1,39.0 96.7,38.4 97.1,38.5 97.1,39.0ZM102.5,41.5 102.2,41.2 102.6,41.0 102.5,41.5ZM106.5,43.0 106.1,43.2 105.5,43.3 105.1,43.3 104.9,42.9 105.4,42.5 105.9,42.2 106.3,42.4 106.4,42.8ZM97.5,52.4 97.1,52.6 96.7,52.8 97.0,52.4 97.4,52.2ZM101.3,49.9 100.9,49.8 101.0,49.4 101.7,49.5 101.3,49.9ZM109.5,43.0 109.5,42.4 109.6,42.8ZM108.7,42.7 108.4,42.3 108.5,41.8 108.8,42.4ZM97.6,34.7 97.2,34.6 97.6,34.7ZM101.0,35.1 101.4,35.3 101.3,35.7 100.8,35.6 100.9,35.1ZM101.3,37.6 101.2,38.1 101.0,37.7 101.1,37.1 101.3,37.6ZM102.5,37.7 102.0,37.5 102.4,37.3 102.5,37.7ZM103.8,36.6 103.3,36.3 103.8,36.6ZM104.8,37.4 104.4,37.0 104.8,37.4ZM104.7,37.8 105.1,38.0 105.3,38.4 105.3,38.9 104.9,38.5 104.6,38.2 104.3,37.9 103.8,38.3 103.7,37.7 103.7,37.3 104.2,37.3 104.7,37.8ZM106.0,35.0 105.6,35.2 105.3,34.9 105.5,34.2 105.9,34.3 106.1,34.7ZM101.5,34.1 101.1,33.9 101.5,34.1ZM101.2,32.1 101.2,32.6 100.9,32.3ZM107.9,42.5 107.6,42.2 107.9,42.5ZM108.9,48.8 108.8,48.4 108.9,48.8ZM106.5,39.4 106.1,39.3 106.5,39.3ZM96.7,39.3 96.7,39.7 96.7,39.3ZM104.6,44.1 104.2,44.2 104.6,44.1ZM56.2,49.9 56.3,49.5 57.1,49.9 57.6,49.9 57.7,50.3 58.1,50.5 58.0,51.2 58.2,51.6 58.5,51.3 59.1,51.0 59.4,51.3 59.8,51.2 60.2,50.6 60.6,50.4 61.1,51.1 61.7,51.6 62.1,51.8 62.5,52.4 62.9,53.2 63.0,53.6 63.1,54.2 63.0,55.0 62.8,55.5 63.0,56.0 63.0,56.5 63.0,57.2 63.8,57.9 64.1,58.6 64.6,59.7 64.7,60.2 64.3,60.3 64.1,59.9 64.0,60.3 63.5,60.3 63.1,60.5 62.8,60.1 61.9,59.6 61.5,59.5 61.2,59.1 60.3,58.6 59.8,58.2 59.1,57.7 58.7,57.4 58.7,56.8 58.2,56.1 57.7,55.5 57.4,55.1 57.3,54.5 57.2,53.6 56.9,52.8 56.7,51.7 56.7,51.3 56.6,50.9 56.5,50.5 56.2,49.9ZM92.0,54.6 91.4,54.4 90.5,54.3 90.1,54.3 89.6,54.3 89.1,54.3 88.6,54.3 88.2,54.6 88.0,55.0 87.9,55.5 87.9,56.0 87.8,56.4 87.7,57.0 87.3,57.0 87.0,57.3 86.9,57.7 87.1,58.1 86.7,58.4 86.3,58.6 86.4,59.1 86.1,59.5 86.0,59.9 85.8,60.3 85.3,60.3 84.7,60.3 84.2,60.6 83.7,60.6 82.9,60.4 82.6,60.1 81.6,60.1 81.1,60.2 80.9,60.7 80.4,61.0 80.0,61.2 79.5,61.2 79.1,61.1 78.5,61.2 77.7,61.5 77.3,61.4 76.7,60.8 76.4,60.5 75.9,60.1 75.7,59.6 75.7,59.1 76.2,59.6 76.7,59.8 77.2,59.7 77.9,60.1 78.4,60.2 78.8,60.4 78.6,59.9 78.9,59.4 79.1,59.0 78.9,58.5 79.3,58.4 79.4,57.8 79.8,57.4 80.8,57.2 82.1,56.9 82.5,56.8 82.9,56.4 83.3,55.9 83.6,55.5 84.1,55.0 84.5,54.5 84.7,54.1 85.2,54.0 85.3,54.4 85.8,54.8 86.2,54.8 86.4,54.4 86.3,54.0 86.2,53.5 86.6,53.2 86.8,53.6 87.0,54.2 87.4,54.3 87.3,53.7 87.1,53.2 87.5,53.1 87.8,52.8 87.7,52.4 87.9,51.7 88.3,51.8 88.6,51.4 88.9,51.1 89.1,50.6 89.8,49.7 90.4,48.8 90.5,49.2 90.4,49.6 90.9,49.2 91.1,48.8 91.4,49.1 91.6,49.6 92.1,49.8 92.3,50.3 92.2,50.7 91.9,51.1 92.5,51.0 92.9,50.7 93.2,51.1 92.8,51.3 93.2,51.3 93.6,51.2 94.0,51.4 94.4,51.7 94.9,52.0 95.4,52.1 95.5,52.5 94.8,52.9 94.3,53.0 93.7,52.9 93.3,53.3 93.6,53.6 94.1,53.9 93.7,54.3 93.2,54.4 92.7,54.4 92.3,54.3 92.0,54.6ZM56.5,52.3 56.4,51.9 56.5,52.3ZM55.6,49.9 55.5,50.3 55.2,50.0 55.6,49.9ZM91.2,48.4 91.4,48.0 91.2,48.4ZM79.3,58.3 79.2,57.6 79.3,58.0ZM92.7,54.6 92.2,54.6 92.7,54.6ZM60.3,16.8 60.7,17.2 61.0,17.6 61.3,17.9 61.5,18.3 61.9,18.2 61.9,18.6 61.8,19.1 62.3,19.9 63.0,20.1 63.4,20.3 63.7,20.0 64.3,19.8 64.9,20.0 65.2,20.3 65.0,20.7 65.4,20.9 65.6,21.3 66.0,21.4 65.9,21.8 65.7,22.2 65.4,22.5 64.7,22.4 64.3,22.4 64.3,22.8 63.9,23.1 64.4,23.4 65.1,23.8 65.4,24.1 66.2,24.4 66.4,24.8 66.5,25.2 66.9,25.5 67.3,25.7 67.5,26.2 67.8,26.6 68.1,26.9 68.8,27.5 69.1,27.9 69.4,28.3 69.5,28.8 69.8,29.1 70.2,29.3 70.8,29.7 71.2,30.0 70.7,30.4 70.9,30.8 71.3,31.1 71.6,31.5 71.5,31.9 71.4,32.3 71.4,32.7 71.1,33.0 70.7,33.2 70.3,33.4 69.9,33.5 69.5,33.2 69.0,33.2 68.6,33.4 68.2,33.5 68.5,33.9 68.4,34.4 67.9,34.2 67.3,33.9 66.9,34.0 66.6,33.7 66.9,33.3 67.2,33.0 67.3,32.4 67.2,31.8 67.2,31.4 67.5,31.1 67.5,30.7 67.0,30.4 66.9,30.0 66.5,29.8 66.1,29.3 65.7,28.7 65.7,28.2 65.8,27.3 65.5,26.8 65.0,26.5 64.6,25.9 64.2,25.4 63.7,25.2 63.1,25.0 62.6,25.1 62.3,25.6 61.9,25.9 61.5,26.1 61.0,25.9 60.5,25.6 60.1,25.5 59.8,25.8 59.4,26.1 58.8,26.5 58.3,26.9 57.9,26.8 58.0,26.3 58.2,25.8 58.3,25.4 58.1,25.0 58.3,24.6 58.4,24.2 58.6,23.8 58.4,23.4 58.4,22.8 57.9,22.5 57.5,22.7 57.0,22.6 56.7,22.2 57.0,21.7 56.9,21.3 56.6,20.9 56.2,21.2 56.3,20.5 56.6,20.1 57.1,20.0 57.0,19.6 57.4,19.1 57.8,18.9 58.3,18.5 58.4,18.9 58.6,19.3 59.1,19.1 59.5,19.3 59.5,18.8 59.5,18.4 59.5,17.9 59.2,17.6 59.1,17.2 59.3,16.7 59.7,16.7 60.1,16.6ZM50.8,60.3 51.2,60.8 51.6,61.2 51.6,62.0 51.2,62.1 51.0,61.6 50.6,61.3 50.4,60.8 49.9,60.3 50.4,60.2 50.8,60.3ZM54.2,67.0 53.6,66.8 53.1,65.9 53.2,65.3 53.6,65.2 54.0,65.9 54.2,66.3 54.4,66.7ZM90.1,81.2 89.9,81.7 89.4,81.8 88.9,81.8 88.5,81.6 88.9,81.5 88.9,80.9 89.3,80.6 90.1,80.5 90.1,81.2ZM87.7,80.3 88.2,80.7 87.9,81.0 87.4,81.2 87.2,81.6 86.9,81.1 86.4,80.8 86.0,80.7 85.7,80.4 86.4,80.3 87.1,80.1 87.5,80.2ZM68.4,66.8 68.6,67.2 68.7,67.9 69.0,68.4 69.9,68.7 69.5,69.3 69.6,69.7 69.2,69.5 68.8,69.3 68.3,69.2 68.1,68.8 68.0,68.3 67.8,67.8 67.4,67.7 66.9,67.7 66.5,67.6 66.9,67.2 67.0,66.8 67.4,66.5 67.6,66.9 67.7,66.5 68.1,66.4 68.4,66.8ZM103.6,72.8 103.6,73.2 103.2,73.4 103.1,74.0 103.5,74.2 103.3,74.6 102.9,75.0 102.5,75.1 102.3,74.7 102.6,74.3 102.8,73.8 102.9,73.4 102.9,72.9 103.1,72.5 103.6,72.8ZM102.5,74.3 102.1,74.5 101.7,74.4 101.8,74.0 101.8,73.4 102.2,73.1 102.6,72.9 102.7,73.6 102.4,74.0ZM73.0,55.6 72.6,55.6 72.5,55.2 72.8,54.6 73.2,55.0 73.0,55.6ZM72.8,69.5 72.5,70.0 72.1,69.7 71.7,70.0 71.5,69.5 71.5,69.1 71.7,68.6 72.5,68.7 73.0,69.2ZM128.7,64.7 129.1,64.7 129.6,64.8 130.1,65.1 130.5,65.5 130.1,65.8 129.7,65.8 129.6,65.4 129.4,65.0 128.9,64.9ZM128.8,66.6 129.6,66.7 130.3,66.8 130.7,66.9 131.4,66.9 131.8,67.1 131.4,67.1 130.9,67.2 130.4,67.2 130.0,67.1 129.6,67.0 128.9,66.8ZM119.3,63.3 119.7,63.4 120.2,63.6 120.2,64.1 119.8,64.0 119.4,63.9 119.0,63.5 119.2,63.9 118.8,64.0 118.3,63.9 118.2,63.5 118.6,63.4 119.1,63.4ZM114.4,59.0 114.0,59.0 113.9,58.5 114.2,58.2 114.6,57.9 114.9,58.2 114.8,58.7 114.4,59.0ZM113.8,66.8 113.3,66.8 112.6,66.9 112.2,66.7 112.4,66.3 112.9,66.1 113.3,66.3 113.8,66.6ZM109.5,68.4 109.2,68.0 109.1,67.6 109.5,68.2ZM109.4,67.0 110.0,67.1 109.3,67.3 108.3,67.3 108.8,67.1 109.4,67.0ZM107.2,66.9 107.6,66.8 108.0,67.1 107.6,67.2 107.0,67.3 106.6,67.4 106.1,67.5 106.0,66.8 106.6,66.7 107.2,66.9ZM120.3,79.9 119.9,79.8 119.9,79.3 120.2,78.8 120.6,78.5 121.0,78.1 121.1,78.8 120.9,79.2 120.6,79.5 120.3,79.9ZM111.0,79.3 110.6,79.5 110.3,79.8 109.7,79.8 109.3,79.8 109.3,79.2 109.8,79.3 110.3,79.1 110.9,79.2ZM106.4,80.2 106.8,80.3 107.2,80.3 107.6,80.4 106.2,80.9 106.1,80.5 106.4,80.2ZM119.6,66.0 119.2,65.9 119.0,65.5 119.4,65.2 119.8,65.3 119.7,65.8ZM48.7,52.4 49.4,52.3 49.9,52.4 50.7,52.4 51.2,52.8 51.6,53.2 51.8,53.6 52.3,54.1 52.3,54.6 52.9,55.0 53.3,55.3 53.6,55.6 54.2,55.9 54.9,56.4 55.4,56.7 55.7,57.1 56.0,57.5 56.6,58.2 56.9,58.6 57.2,58.9 57.6,59.2 57.6,58.7 58.1,58.6 58.4,58.9 58.7,59.4 59.0,59.8 59.4,59.9 60.1,60.3 60.4,60.7 60.5,61.2 60.8,61.6 61.2,61.8 61.8,61.8 62.2,62.1 61.7,62.7 61.2,62.9 61.6,62.8 62.1,62.6 62.7,62.3 63.3,62.5 63.6,62.9 63.5,63.4 63.0,63.7 62.9,64.1 63.0,64.5 63.2,64.9 63.6,65.2 64.0,65.3 64.6,65.5 65.0,65.9 65.1,66.6 65.2,67.1 65.5,67.4 65.9,67.7 65.8,68.1 65.5,68.4 66.0,68.3 66.8,68.2 67.2,68.4 68.1,69.3 68.4,69.8 68.1,70.4 67.9,70.8 68.0,71.2 67.9,71.9 68.0,72.8 68.0,73.3 68.0,73.7 67.9,75.1 67.6,75.4 67.3,75.1 66.9,74.9 66.5,75.2 66.1,75.1 65.5,74.8 65.5,75.4 65.1,75.4 64.6,74.8 64.3,74.5 63.8,73.9 62.9,73.3 62.6,73.0 61.9,72.6 61.1,71.9 60.8,71.6 60.4,71.0 59.7,70.3 59.3,70.1 58.8,69.3 58.4,68.9 57.9,68.2 57.7,67.8 57.7,67.3 56.9,66.0 56.7,65.6 56.6,65.0 56.1,64.5 55.8,64.1 55.4,63.4 55.1,63.1 54.6,62.9 54.2,62.6 54.0,61.9 53.7,61.2 53.5,60.2 53.3,59.8 53.0,59.4 52.0,58.7 51.6,58.6 51.2,58.4 51.1,57.7 50.6,57.1 50.3,56.7 49.7,55.9 49.4,55.6 48.8,55.5 48.3,55.0 47.7,54.4 46.8,53.6 46.5,53.2 46.1,52.3 46.2,51.9 46.5,51.6 47.2,51.7 47.8,52.2 48.2,52.4 48.7,52.4ZM102.8,81.2 102.3,81.4 101.8,81.5 101.3,81.5 100.8,81.7 100.4,81.8 99.9,81.6 99.5,81.8 99.1,81.9 98.6,81.7 98.2,81.6 97.7,81.7 97.3,81.6 96.8,81.7 96.6,81.2 96.8,80.8 97.2,80.7 97.8,80.5 98.2,80.5 98.6,80.6 99.1,80.7 99.7,80.9 100.0,81.2 100.5,81.0 100.9,81.0 101.7,81.2 102.1,81.1 102.4,80.8 102.9,80.6 102.8,80.2 103.2,80.3 103.1,80.7 102.9,81.1ZM97.1,82.8 97.5,83.1 97.8,83.4 98.2,83.5 98.5,83.9 98.7,84.3 98.3,84.6 97.9,84.7 97.3,84.5 97.0,84.2 96.6,83.9 96.2,83.6 95.8,83.6 95.2,83.5 94.9,83.2 95.4,82.8 96.2,82.8 96.7,82.8ZM93.4,80.6 93.9,80.5 94.3,80.6 94.7,80.6 95.1,80.9 95.2,81.3 94.8,81.4 94.4,81.6 93.9,81.7 93.4,81.6 92.6,81.9 91.9,82.0 91.5,82.1 91.0,82.2 90.6,82.1 90.5,81.6 90.5,81.1 91.0,80.9 91.6,80.8 92.0,80.8 92.3,81.1 92.7,81.4 93.1,81.3 93.0,80.9 92.5,80.7 92.4,80.3 92.8,80.1 93.2,80.2 93.4,80.6ZM107.1,61.2 106.7,61.6 106.3,62.2 105.8,62.5 104.7,62.7 104.3,62.7 103.8,62.6 103.4,62.3 103.0,62.3 101.7,62.3 101.3,62.3 100.8,62.4 100.3,62.3 99.1,62.4 98.5,62.2 98.0,62.2 97.7,62.5 97.4,62.8 97.2,63.2 97.1,63.7 97.1,64.2 97.2,64.7 97.5,65.1 97.9,65.3 98.3,65.9 98.7,66.1 99.2,66.2 99.5,65.8 100.0,65.3 100.3,65.0 100.8,65.3 101.3,65.1 101.7,64.9 102.2,64.9 103.0,64.9 103.6,64.5 104.0,64.7 104.0,65.3 103.5,65.2 103.0,65.2 102.6,65.5 102.2,66.1 101.8,66.4 100.9,66.8 100.6,67.2 100.1,67.2 100.3,67.8 100.7,68.0 101.1,68.6 101.3,69.0 101.7,69.4 101.9,69.8 101.8,70.3 101.7,70.7 102.0,71.1 102.3,71.4 102.6,71.8 103.0,72.0 103.0,72.4 102.6,72.3 102.1,72.5 101.6,72.7 101.2,73.0 101.2,73.4 100.6,73.3 100.1,73.0 100.2,72.2 100.4,71.8 99.9,71.6 98.9,70.7 99.2,70.0 99.2,69.6 99.2,69.0 98.8,68.8 98.4,68.9 97.7,69.3 97.6,69.7 97.8,70.1 97.9,71.0 97.8,71.8 97.8,72.5 97.9,72.9 97.7,73.6 97.6,74.0 97.8,74.5 97.9,74.9 97.4,74.9 96.9,74.9 96.5,75.1 96.1,75.0 95.8,74.6 95.8,74.1 96.0,73.5 96.1,72.9 96.2,72.5 96.3,71.7 96.0,71.1 95.9,70.6 95.5,70.5 95.0,70.7 94.7,70.4 94.6,69.9 94.7,69.4 94.5,69.0 94.9,68.7 95.3,68.3 95.3,67.8 95.6,67.3 95.6,66.8 95.6,66.2 96.0,65.2 96.3,64.8 96.7,65.1 96.6,64.3 96.5,63.5 96.8,63.2 96.6,62.8 96.9,62.4 97.1,61.9 97.5,61.5 97.9,61.5 98.3,61.4 98.7,60.9 99.0,60.6 99.5,60.7 99.9,60.7 100.2,61.1 100.9,61.0 101.4,61.2 102.0,61.2 102.5,61.4 102.9,61.6 103.3,61.4 103.8,61.4 104.9,61.6 105.8,61.2 106.1,60.8 106.5,60.4 106.9,60.3 107.2,59.8 107.6,59.9 107.6,60.4 107.4,60.9 107.1,61.2ZM71.1,75.8 71.5,76.2 71.9,76.2 72.4,76.4 72.9,76.3 73.2,76.6 73.5,76.9 73.6,77.3 74.0,77.5 74.5,77.5 75.0,77.6 75.5,77.5 76.1,77.7 76.6,77.7 77.0,77.7 77.4,77.8 77.7,77.5 77.9,77.0 78.2,76.7 78.9,77.2 79.5,77.1 79.9,77.2 80.6,77.5 81.2,77.6 81.7,77.7 81.9,78.2 82.2,78.5 82.2,79.0 82.7,79.2 83.2,79.4 83.7,79.4 84.2,79.3 84.8,79.2 85.5,79.5 85.6,80.0 85.5,80.5 85.6,81.1 85.9,81.4 85.5,81.4 85.0,81.3 84.6,81.1 84.1,80.9 83.2,80.5 82.7,80.6 82.2,80.8 81.8,80.8 81.3,80.7 80.8,80.6 79.6,80.6 79.2,80.5 78.6,80.4 77.7,80.3 76.6,79.7 76.2,79.6 75.0,79.3 74.4,79.3 73.9,79.3 73.5,79.3 73.1,79.5 72.2,79.4 71.7,79.2 70.9,78.8 70.5,78.8 69.6,78.7 69.2,78.6 69.3,78.1 68.7,77.7 68.1,77.6 67.7,77.5 67.2,77.6 66.8,77.5 67.2,77.4 67.5,77.1 67.8,76.8 68.0,76.0 68.3,75.7 69.0,75.8 69.4,75.8 70.0,76.0 70.4,75.6 71.0,75.7ZM75.7,59.1 75.6,59.5 75.8,60.0 76.1,60.3 76.5,60.6 77.1,61.2 77.4,61.5 78.4,61.2 79.1,61.1 79.5,61.2 80.0,61.2 80.4,61.0 80.8,60.9 80.9,60.5 81.3,60.2 82.5,60.1 82.9,60.4 83.4,60.5 83.9,60.7 84.4,60.4 85.0,60.3 85.5,60.2 85.9,60.2 86.1,59.8 86.2,59.4 86.3,59.0 86.4,58.6 86.9,58.2 86.9,57.8 87.0,57.3 87.3,57.0 87.7,57.0 87.8,56.6 87.9,56.1 87.9,55.5 88.0,55.0 88.2,54.6 88.5,54.3 88.9,54.4 89.3,54.2 89.7,54.3 90.2,54.3 91.1,54.3 91.8,54.6 92.0,55.0 92.4,55.4 92.0,55.7 91.5,55.7 91.0,55.8 91.6,56.2 91.5,56.6 91.9,56.9 92.2,57.2 92.5,57.6 92.7,58.0 93.0,58.4 92.8,58.8 92.5,59.1 92.8,59.4 93.1,59.8 93.9,60.4 94.7,61.0 94.8,61.5 94.0,61.6 93.6,61.5 93.1,61.4 92.7,61.0 92.8,61.5 92.4,61.8 92.0,62.6 91.8,63.7 92.0,64.5 92.0,64.9 91.6,65.1 91.2,65.4 90.9,65.8 90.5,65.8 90.3,66.2 89.9,66.5 89.5,66.9 89.7,67.3 89.5,67.8 89.9,67.9 89.9,68.5 89.5,68.6 89.5,69.2 89.1,69.5 89.2,69.9 88.9,70.3 88.7,70.8 87.3,71.4 86.1,72.0 85.9,71.0 85.8,70.6 85.4,70.5 85.4,70.0 85.1,70.3 84.6,70.4 84.1,70.5 83.9,70.1 83.5,70.0 82.7,69.4 82.6,69.9 82.1,70.2 81.5,70.3 80.9,70.3 80.5,70.7 80.3,70.2 80.2,69.7 80.0,69.3 79.6,69.5 79.1,69.5 78.6,69.7 78.2,69.5 77.7,69.3 77.3,69.4 76.9,68.9 76.7,68.0 76.7,67.5 76.4,67.2 76.5,66.7 76.5,66.2 76.4,65.8 76.0,65.4 75.4,65.1 75.0,65.1 75.1,64.7 74.8,64.3 74.7,63.9 74.8,63.3 74.6,62.8 74.3,62.2 74.2,61.7 74.3,61.0 74.7,60.7 74.5,60.3 74.8,60.0 75.1,59.5 75.7,59.1ZM112.9,61.5 113.3,61.4 113.6,61.0 113.8,60.6 114.3,60.2 114.9,60.0 114.9,60.5 114.9,61.0 114.5,61.3 114.1,61.5 114.3,62.0 114.7,62.2 114.9,62.6 115.3,62.8 114.6,62.6 114.2,62.5 113.7,62.4 113.3,62.4 113.3,62.9 113.4,63.8 113.7,64.3 114.0,64.8 114.4,65.2 114.0,65.1 113.6,64.8 113.2,64.2 112.9,63.9 112.8,63.5 112.8,63.0 112.7,62.5 112.5,62.0 112.7,61.5 112.3,60.9 112.5,60.3 112.6,59.9 112.7,59.5 113.3,58.9 113.2,59.5 113.5,59.8 113.5,60.3 113.2,60.9 112.8,61.2ZM117.1,69.3 117.6,69.5 118.2,69.5 118.8,69.8 118.9,70.2 119.3,70.7 119.2,71.3 118.8,71.1 118.3,70.8 117.6,70.5 117.3,70.2 116.8,70.2 116.5,70.5 116.0,70.4 115.5,70.2 115.1,70.1 114.8,70.5 114.3,70.4 114.1,70.0 113.7,69.9 113.5,70.3 113.2,70.0 113.7,69.4 114.6,69.2 115.1,69.3 115.5,69.2 115.9,69.4 116.3,69.2 116.8,69.1ZM111.1,69.7 111.5,69.9 111.8,70.3 111.9,70.9 111.3,71.1 110.9,71.2 110.5,71.2 109.8,70.8 109.5,70.4 109.4,69.9 110.0,69.8 110.5,69.7 111.0,69.7ZM107.2,81.9 107.6,82.1 107.3,82.4 107.4,82.8 107.3,83.2 107.0,83.6 106.7,83.9 106.3,84.3 105.9,84.5 105.2,84.7 104.7,84.8 104.6,84.4 104.4,84.0 104.6,83.5 105.0,83.0 105.3,82.7 105.8,82.9 106.2,82.5 106.6,82.3 107.1,82.0ZM127.3,75.2 127.3,75.7 127.4,76.1 127.2,76.5 126.7,76.5 126.4,76.2 126.1,75.9 126.5,75.4 126.7,74.9 127.0,74.6 127.2,75.0ZM126.9,76.7 126.7,77.2 126.5,77.6 126.0,77.5 126.0,76.8 126.0,76.3 126.5,76.4 126.9,76.7ZM135.1,80.5 134.6,80.8 134.0,80.7 133.4,80.8 133.7,79.8 134.0,79.2 134.4,78.9 135.1,78.7 135.6,78.7 136.0,79.1 135.9,79.7 135.6,80.1 135.3,80.4ZM140.1,68.7 140.1,69.6 140.1,70.0 140.1,70.4 140.1,71.3 140.1,71.7 140.1,72.5 140.1,72.9 140.1,73.4 140.1,74.2 140.1,75.1 140.1,75.5 140.1,75.9 140.1,76.5 139.9,77.1 140.0,77.5 140.1,78.0 140.1,78.4 140.1,78.9 140.1,79.7 140.1,80.6 140.1,81.0 140.1,81.4 140.1,82.2 139.5,81.7 139.1,81.2 138.3,80.6 138.1,80.2 138.4,79.8 138.0,80.2 137.4,80.2 136.9,80.3 136.6,80.0 135.9,80.5 135.8,80.1 136.1,79.6 136.2,79.2 135.8,78.6 136.1,78.3 135.5,78.0 135.4,77.6 135.8,77.6 135.5,77.3 135.1,76.7 134.8,76.0 134.7,75.6 134.5,75.2 134.2,74.8 133.9,74.5 133.5,74.2 132.6,73.7 132.2,73.6 131.8,73.5 131.2,73.3 130.7,73.1 130.1,72.8 129.3,72.6 128.8,72.6 128.4,72.6 127.4,72.0 127.3,71.5 126.9,71.6 126.4,71.5 126.1,71.2 125.6,71.0 125.2,70.8 125.2,70.2 125.5,69.7 125.1,69.8 125.1,70.3 124.8,70.8 124.6,71.2 124.3,71.8 123.7,71.8 123.4,71.5 123.2,71.0 123.5,70.7 123.2,70.2 122.8,69.8 122.4,69.5 121.9,69.4 121.6,69.1 122.2,68.9 122.9,69.0 123.5,68.8 123.8,68.5 124.3,68.4 124.8,68.6 125.2,68.8 125.3,68.4 125.6,68.1 125.2,67.9 124.8,67.9 124.2,67.9 123.7,68.0 123.0,68.0 122.5,68.0 122.1,67.8 121.7,67.4 121.6,66.9 121.3,66.5 120.2,66.2 119.8,66.3 120.0,65.8 120.2,65.4 120.3,65.0 121.3,64.8 121.6,64.5 122.0,64.3 122.5,64.0 123.0,64.1 123.5,64.2 123.9,64.4 124.3,64.6 124.7,64.8 125.2,64.9 125.8,64.9 126.0,65.4 126.2,65.8 126.3,66.4 126.0,66.9 126.1,67.4 126.1,67.9 126.6,68.8 126.8,69.2 126.8,68.7 127.3,69.4 127.6,69.8 127.9,70.2 128.4,70.3 128.9,70.3 129.2,69.9 129.6,69.5 129.9,69.1 130.4,68.7 130.6,68.1 131.2,67.9 131.7,67.9 132.1,67.7 132.2,67.2 132.8,66.8 133.2,66.6 133.6,66.4 134.0,66.5 135.4,67.0 135.7,67.3 136.2,67.5 136.6,67.7 137.1,67.9 137.7,68.2 138.5,68.2 139.4,68.4 139.7,68.7 140.1,68.7ZM135.9,80.8 135.3,80.7 135.6,80.3 135.9,80.7ZM59.4,59.0 59.5,59.4 59.2,59.7 58.8,59.4 58.9,59.0 59.3,58.9ZM60.9,61.3 60.6,60.9 60.5,60.5 60.9,60.7 60.9,61.3ZM61.0,60.3 60.4,60.3 60.1,60.0 61.0,60.2ZM62.1,61.8 61.6,61.7 61.2,61.6 61.1,61.0 61.5,61.3 62.0,61.5ZM62.4,61.5 62.0,61.3 61.5,61.1 62.1,61.1 62.4,61.5ZM63.0,61.9 62.8,61.5 63.1,61.8ZM64.2,60.9 64.3,61.3 64.0,61.0ZM65.4,60.8 65.5,61.3 65.1,61.5 64.8,61.2 65.0,60.8 65.4,60.8ZM65.7,63.7 66.1,63.8 65.6,63.7 65.1,63.8 65.3,63.3 65.7,63.7ZM65.1,64.0 65.4,64.3 65.1,64.6 64.7,64.3 65.1,64.0ZM63.6,64.0 63.0,64.1 63.3,63.8 63.7,64.0ZM75.9,65.8 75.5,66.0 75.4,65.5 75.9,65.4ZM84.4,78.1 84.0,78.1 83.6,78.3 83.1,78.3 82.2,78.2 82.4,77.7 82.8,77.6 84.6,77.6 84.5,78.0ZM127.8,65.6 127.5,65.3 127.9,65.5ZM111.9,64.3 111.7,63.9 111.9,64.3ZM112.6,64.0 112.7,64.6 113.1,64.8 112.7,64.9 112.3,64.8 112.0,64.4 112.1,64.0 112.5,63.9ZM123.6,75.6 123.6,75.1 124.0,74.4 124.0,74.9 123.7,75.2 123.6,75.6ZM123.4,75.5 123.1,75.2 123.4,75.5ZM114.0,71.0 113.6,71.0 114.0,70.6 114.0,71.0ZM111.0,54.9 110.9,54.4 110.9,53.9 111.2,54.2 111.1,54.6ZM108.7,56.2 108.4,55.9 108.3,55.5 108.5,55.9ZM119.4,80.6 119.7,80.1 119.5,80.5ZM117.3,79.9 116.7,79.8 117.2,79.6ZM113.1,80.2 113.5,80.2 113.1,80.3ZM118.3,66.8 118.4,67.2 118.1,67.6 117.4,67.4 117.0,67.2 117.6,67.0 118.0,66.9ZM60.8,74.7 60.3,74.5 60.8,74.5ZM56.8,69.9 56.3,69.5 56.3,69.1 56.9,69.6ZM56.3,69.0 55.9,69.1 55.9,68.6 56.3,68.9ZM55.6,68.2 55.1,68.0 55.0,67.6 55.4,67.8 55.6,68.2ZM52.8,64.4 52.5,64.1 52.5,63.3 52.8,63.7 52.9,64.1ZM48.7,58.4 48.3,58.3 47.8,57.9 47.3,57.8 47.1,57.4 47.5,57.3 47.9,57.6 48.6,58.1ZM101.2,74.6 100.8,74.2 101.1,73.9 101.2,74.6ZM103.6,65.7 103.7,66.2 104.1,65.9 104.3,66.3 103.8,66.3 103.6,66.7 103.5,66.0 103.2,66.5 102.8,66.3 103.0,65.8 103.5,65.7ZM100.9,64.2 100.5,64.4 100.9,64.2ZM98.1,76.4 98.0,76.8 98.0,76.3 98.0,75.5 98.1,76.4ZM87.5,77.8 87.9,77.7 87.5,77.8ZM89.4,71.4 89.0,71.7 89.0,71.2 88.9,70.8 89.1,70.3 89.4,70.6 89.4,71.0 89.4,71.4ZM103.1,86.0 103.3,85.6 103.7,85.2 104.1,85.5 103.6,85.8 103.2,85.9ZM105.8,80.6 105.6,81.0 105.1,80.9 105.4,80.6 105.8,80.4ZM105.1,80.5 104.6,80.8 104.3,81.1 103.7,81.1 104.1,80.7 104.8,80.3ZM103.9,80.7 103.3,80.8 103.6,80.4 103.9,80.7ZM65.6,63.2 65.2,62.8 65.5,63.1ZM67.8,57.4 67.6,57.0 67.9,57.3ZM50.4,59.0 50.0,58.7 50.4,58.8ZM104.4,66.9 104.2,66.5 104.4,66.9ZM103.7,71.9 103.2,71.9 103.6,71.6ZM95.9,81.5 95.8,81.1 95.9,81.5ZM92.2,54.6 92.7,54.6 92.4,55.0 92.2,54.6ZM92.0,80.7 91.9,80.3 92.0,80.7ZM89.7,70.5 89.6,70.9 89.6,70.4ZM124.9,72.1 124.4,72.0 124.9,72.1ZM119.4,64.9 118.4,65.2 118.8,65.0 119.3,65.0ZM118.9,64.4 118.5,64.3 118.9,64.2ZM116.7,63.7 116.3,63.4 116.7,63.7ZM110.8,55.3 110.7,54.9 110.8,55.3ZM121.7,78.3 121.3,78.2 121.7,78.3ZM100.9,85.3 100.5,85.3 100.9,85.0ZM113.5,69.4 113.1,69.6 113.5,69.4ZM71.4,32.7 71.3,33.1 71.1,33.6 71.0,34.0 71.3,34.6 71.5,35.2 71.4,35.8 71.3,36.2 71.4,36.6 71.5,37.2 71.4,37.6 71.0,37.7 70.6,37.8 70.2,38.2 69.8,38.2 69.3,38.4 69.1,38.9 68.5,38.9 68.1,39.1 68.0,39.7 68.5,40.3 68.6,40.9 68.2,40.7 67.8,40.5 67.1,40.5 66.5,40.6 66.3,41.0 66.0,41.3 65.6,41.4 65.2,41.5 64.7,41.4 64.0,41.3 63.5,41.5 63.2,41.1 63.6,40.7 63.4,40.3 62.9,40.5 62.4,40.6 62.3,40.0 62.4,39.5 62.1,39.2 62.0,38.8 61.6,38.2 61.5,37.8 61.5,37.3 61.1,37.0 61.0,36.6 60.9,36.1 60.7,35.7 60.7,35.1 61.2,35.1 61.5,34.5 61.8,34.1 62.2,33.7 62.7,33.5 63.2,33.3 63.6,33.4 64.1,33.4 64.6,33.4 65.0,33.4 65.7,33.3 66.1,33.4 66.4,33.7 66.8,33.9 67.3,33.9 67.7,34.0 68.1,34.3 68.5,34.1 68.3,33.6 68.7,33.4 69.2,33.1 69.6,33.3 70.1,33.5 70.5,33.3 70.9,33.0 71.3,32.8ZM56.2,21.1 55.8,20.8 55.4,21.0 54.8,21.0 54.9,21.4 54.5,21.5 54.0,21.5 53.8,22.0 53.4,22.2 52.8,22.3 52.4,22.4 52.0,22.2 51.6,22.6 51.4,23.2 51.2,23.8 51.3,24.6 50.9,24.8 50.8,25.3 51.2,25.8 51.2,26.3 51.7,26.8 51.9,27.2 52.2,27.5 52.7,28.0 52.8,28.5 53.0,29.0 53.2,29.4 53.6,29.2 53.5,29.7 53.0,29.9 53.0,30.5 53.0,31.3 52.5,31.5 52.2,31.8 52.2,32.2 52.5,32.7 52.8,33.2 53.3,33.7 53.7,34.1 54.0,34.6 54.2,35.1 54.2,35.8 54.1,36.2 54.3,36.8 54.6,37.1 54.7,37.5 54.8,38.0 55.1,38.8 54.9,39.2 54.6,39.6 54.3,40.2 53.9,40.6 53.6,40.9 53.4,41.4 53.3,42.0 53.0,42.4 52.9,41.8 52.8,41.1 53.0,40.7 53.2,40.2 53.3,39.7 53.4,39.3 53.6,38.9 53.1,38.9 53.2,38.4 53.2,37.9 53.1,37.4 53.2,37.0 53.1,36.6 53.0,35.9 52.7,35.3 52.3,34.7 52.3,34.3 52.1,34.9 52.0,34.4 52.0,33.9 51.8,33.5 51.6,32.8 51.4,32.4 51.4,31.7 51.4,31.2 51.2,30.3 51.0,29.7 51.1,29.1 50.5,28.9 50.3,28.5 50.1,27.8 49.7,27.3 49.6,27.9 49.4,28.4 49.0,28.9 48.6,29.0 48.2,28.7 48.4,29.1 48.0,29.3 47.2,29.7 47.0,30.1 46.5,30.6 46.4,30.1 46.0,30.4 45.5,30.4 45.4,30.0 45.0,30.2 45.0,29.5 45.1,29.1 44.8,29.4 44.5,29.8 44.1,30.0 44.2,29.0 44.4,28.2 44.6,27.7 44.8,27.3 44.8,26.8 44.6,26.2 44.5,25.5 44.1,24.8 43.9,24.4 43.7,24.0 43.7,23.5 43.5,23.9 43.0,23.7 42.6,23.0 43.0,23.2 43.5,23.1 43.4,22.7 43.1,22.4 42.9,22.0 42.4,21.7 41.9,21.6 41.8,22.0 41.5,21.6 41.7,20.9 41.3,21.4 41.2,20.9 41.0,20.5 41.0,21.1 40.7,20.7 40.3,20.2 40.1,19.8 39.9,19.4 39.9,18.9 40.3,18.8 40.7,19.1 40.7,18.7 40.7,17.7 40.9,17.3 41.4,17.6 41.6,17.2 41.9,16.9 41.8,16.4 41.8,15.9 41.9,15.5 42.3,15.3 42.3,14.8 42.4,14.4 42.3,13.9 42.2,13.3 42.6,13.5 43.1,13.4 43.6,13.6 44.0,13.2 44.2,12.7 44.4,12.3 44.8,11.8 45.0,11.2 44.7,10.9 44.9,10.5 45.2,10.2 45.5,9.9 45.7,9.4 45.9,9.0 45.8,8.5 45.8,8.1 46.3,7.8 47.2,7.3 47.6,6.9 48.1,6.6 49.1,6.4 49.5,6.8 50.0,6.9 49.6,6.2 49.6,5.8 50.1,5.4 50.5,5.2 50.4,4.8 50.6,4.3 50.9,4.0 51.3,4.2 51.7,4.4 52.0,4.8 52.3,5.8 52.7,5.8 53.2,6.0 53.2,6.6 53.3,7.1 53.3,7.6 53.3,8.0 53.2,8.6 53.0,9.0 53.2,9.4 52.8,9.7 52.5,10.1 52.0,10.5 51.7,10.8 51.3,11.0 51.2,11.4 51.0,11.8 50.9,12.4 51.2,12.9 50.9,13.4 51.3,13.5 51.9,13.3 52.3,13.2 52.8,13.2 53.4,13.2 53.2,13.6 53.5,14.2 53.6,14.6 53.6,15.1 54.0,15.2 54.6,15.3 54.9,15.6 54.6,16.1 54.4,16.8 54.2,17.2 54.7,17.3 55.1,17.4 55.6,17.5 55.8,17.9 56.1,18.3 56.4,18.7 56.8,18.6 57.2,18.7 57.6,18.3 58.0,18.1 58.3,18.4 57.8,18.9 57.4,19.1 57.2,19.5 57.1,19.9 56.6,20.1 56.3,20.5 56.2,20.9ZM52.2,40.5 52.4,40.9 52.1,40.6ZM52.3,39.4 52.4,38.9 52.3,39.4ZM53.0,38.9 52.9,39.3 52.6,39.0 53.0,38.9ZM52.7,37.1 52.6,37.6 52.4,37.1ZM44.6,30.1 44.7,29.7 44.6,30.1ZM50.9,29.5 50.7,29.1 50.9,29.5ZM43.0,24.5 42.5,24.1 43.1,24.1 43.0,24.5ZM43.0,22.6 43.5,22.9 43.2,23.2 42.9,22.8ZM52.0,39.0 51.8,38.6 52.0,39.0ZM41.6,21.9 41.4,21.5 41.6,21.9ZM87.1,53.1 87.3,53.7 87.4,54.1 87.0,54.2 86.8,53.7 86.8,53.3ZM86.7,53.1 86.4,53.4 86.3,54.0 86.4,54.4 86.1,54.9 85.7,54.7 85.4,54.4 85.2,54.0 84.8,53.8 85.2,53.8 85.7,53.6 86.2,53.2 86.6,52.9 87.0,52.8 86.7,53.1Z" fill="#d9b77a" stroke="#f8deae" stroke-width=".36" stroke-linejoin="round"/>
+    </g></svg>
+      <div class="bn-left">
+        <div class="bn-kicker" title="MORNING RESEARCH NOTE"><svg viewBox="0 0 21 16" fill="#edc787"><path d="M0 15L6 1H10L4 15ZM6 15L12 1H16L10 15ZM12 15L16 6L20 15Z"/></svg>
+          东盟国别简报 <small>ASEAN DAILY</small></div>
+        <h1 class="bn-title">东盟总览<small>REGIONAL BRIEF</small></h1>
       </div>
-      <div class="bn-right">
-        <div class="bn-date">2026年12月22日 星期二 · 15:15 (UTC+8)</div>
-        <div class="bn-meta">
-          <span>ISSUE 20261222</span>
-          <span>·</span>
-          <span>每日国别简报</span>
-          <a class="banner-pill" href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/asean/" target="_blank" rel="noopener noreferrer">在线交互终端 ↗</a>
-        </div>
+      <div class="bn-right"><div class="issue">2026.12.22</div>
+        <div class="subdate">星期二　16:41 北京时间</div>
+        <div class="index" title="每日国别简报">第 20261222 期</div>
       </div>
     </header>
-    <div class="ib-banner-accent"></div>
-
-    <section class="kpi-grid"><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">USD / VND</span><span class="kpi-sub">越南盾</span></div><div class="kpi-val-row"><span class="kpi-val">26,280.00</span><span class="kpi-chg up">+0.11%</span></div></div><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">USD / IDR</span><span class="kpi-sub">印尼盾</span></div><div class="kpi-val-row"><span class="kpi-val">18,406.25</span><span class="kpi-chg down">-0.10%</span></div></div><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">USD / THB</span><span class="kpi-sub">泰铢</span></div><div class="kpi-val-row"><span class="kpi-val">34.17</span><span class="kpi-chg down">-0.20%</span></div></div><div class="kpi-card kpi-pulse"><div class="kpi-top"><span class="kpi-lbl pulse-lbl">RESEARCH PULSE</span><span class="kpi-sub">精选 <strong>24</strong> · <span class="hl">◆8</span></span></div><div class="pulse-sent"><span class="ps-pos">偏多 12</span><span class="ps-sep">·</span><span class="ps-neg">偏空 3</span><span class="ps-sep">·</span><span class="ps-neu">中性 9</span></div><div class="dim-bar"><span class="bar-seg" style="width:20.83%;background:#991B1B"></span><span class="bar-seg" style="width:50.00%;background:#1D4ED8"></span><span class="bar-seg" style="width:4.17%;background:#6D28D9"></span><span class="bar-seg" style="width:12.50%;background:#0E7490"></span><span class="bar-seg" style="width:12.50%;background:#334155"></span></div></div></section>
-
-    <main class="content-wrap" id="contentWrap">
-      <div class="ib-grid" id="briefGrid"><div class="col-main" id="colLeft"><div class="col-title-bar main-title-bar"><span class="col-kicker main-kicker">POLITICS, ECONOMY &amp; CORE DYNAMICS</span><span class="col-zh">核心政经动态</span></div><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#991B1B"><span class="sec-l"><span class="sec-zh">政治：党政会议、政策、法治与治理</span><span class="sec-en">POLITICS, LAW &amp; GOVERNANCE</span></span><span class="sec-cnt">5</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">01</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="ctry-pill">🇲🇾马来西亚</span><span class="src-lbl">SKYKIWI</span><span class="sep">·</span><span class="tm-lbl">12-22 02:13</span></span><span class="meta-r"><span class="b-shock">◆高冲击</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-22.html#read-5481f9138c089aac" target="_blank" rel="noopener noreferrer">马来西亚改组内阁 国防部长哈立德接任副总理</a></h3><p class="entry-sum">马来西亚改组内阁，国防部长哈立德接任副总理，安瓦尔改兼内政部长</p></div></article><article class="entry"><div class="entry-num">02</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="ctry-pill">🇲🇾马来西亚</span><span class="src-lbl">CNA 等2家</span><span class="sep">·</span><span class="tm-lbl">12-22 00:07</span></span><span class="meta-r"><span class="b-shock">◆高冲击</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-22.html#read-a6573be9ed98f43d" target="_blank" rel="noopener noreferrer">Johan Mahmood Merican 就任马来西亚新财长</a></h3><p class="entry-sum">Johan Mahmood Merican 就任马来西亚新财长，接替安瓦尔担任财长</p></div></article><article class="entry"><div class="entry-num">03</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="ctry-pill">🇵🇭菲律宾</span><span class="src-lbl">搜狐网</span><span class="sep">·</span><span class="tm-lbl">12-22 13:51</span></span><span class="meta-r"><span class="b-shock">◆高冲击</span><span class="b-neg">偏空</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/ph/archive/2026-12-22.html#read-3bf49ce0220b4b75" target="_blank" rel="noopener noreferrer">莎拉被逼宫，马科斯也遭逼宫</a></h3><p class="entry-sum">马科斯和莎拉都面临政治压力，可能引发新一轮政治动荡。</p></div></article><article class="entry"><div class="entry-num">04</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="ctry-pill">🇻🇳越南</span><span class="src-lbl">越南政府新闻网 等2家</span><span class="sep">·</span><span class="tm-lbl">12-22 12:41</span></span><span class="meta-r"><span class="b-shock">◆高冲击</span><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-22.html#read-98c7ae984002e28a" target="_blank" rel="noopener noreferrer">陈锦秀会见王沪宁，讨论党建与国家发展</a></h3><p class="entry-sum">越共中央书记处常务书记陈锦秀会见中国全国政协主席王沪宁，讨论了越共十四大决议的落实情况及党建和国家发展问题。</p></div></article><article class="entry"><div class="entry-num">05</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="ctry-pill">🇮🇩印尼</span><span class="src-lbl">CNBC Indonesia 政经</span><span class="sep">·</span><span class="tm-lbl">12-22 13:54</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/id/archive/2026-12-22.html#read-02b6d62a4c996679" target="_blank" rel="noopener noreferrer">哈塔托部长透露哈马朗会议成果</a></h3><p class="entry-sum">哈塔托部长透露了与普拉博沃总统在哈马朗会议中讨论的经济进展、年底刺激措施准备情况及圣诞新年期间物流安排。</p></div></article></div></section><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#6D28D9"><span class="sec-l"><span class="sec-zh">社会：教育、医疗、民生与公共安全</span><span class="sec-en">SOCIETY, LIVELIHOOD &amp; SAFETY</span></span><span class="sec-cnt">1</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">06</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="ctry-pill">🇹🇭泰国</span><span class="src-lbl">kaohoon international</span><span class="sep">·</span><span class="tm-lbl">12-22 14:44</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/th/archive/2026-12-22.html#read-773e48840ab81b02" target="_blank" rel="noopener noreferrer">泰国银行、KBANK和ADB推进可持续融资框架</a></h3><p class="entry-sum">BCH、Krungsri和ADB共同推进泰国首个可持续融资框架，提升医疗可及性。</p></div></article></div></section><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#0E7490"><span class="sec-l"><span class="sec-zh">对外外交：国际交往与双多边合作</span><span class="sec-en">FOREIGN AFFAIRS &amp; COOPERATION</span></span><span class="sec-cnt">3</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">07</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="ctry-pill">🇹🇱东帝汶</span><span class="src-lbl">Tatoli 葡文新闻</span><span class="sep">·</span><span class="tm-lbl">12-22 13:20</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/tl/archive/2026-12-22.html#read-200b03aaf5fe4d96" target="_blank" rel="noopener noreferrer">总理澄清与香港经济贸易中心协议</a></h3><p class="entry-sum">东帝汶总理 Xanana Gusmão 对与香港经济贸易中心 AHKETC 的协议进行澄清，强调该协议未涉及中国官方确认的内容。</p></div></article><article class="entry"><div class="entry-num">08</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="ctry-pill">🇧🇳文莱</span><span class="src-lbl">Pelita Brunei 国内新闻</span><span class="sep">·</span><span class="tm-lbl">12-22 07:21</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/bn/archive/2026-12-22.html#read-1771e151fe2dac00" target="_blank" rel="noopener noreferrer">文莱苏丹访问英国和爱尔兰</a></h3><p class="entry-sum">文莱苏丹将访问在英国和爱尔兰的文莱居民，并参加相关活动。</p></div></article><article class="entry"><div class="entry-num">09</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="ctry-pill">🇧🇳文莱</span><span class="src-lbl">Pelita Brunei 国内新闻</span><span class="sep">·</span><span class="tm-lbl">12-22 07:13</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/bn/archive/2026-12-22.html#read-cc3db0cd7e66e3c0" target="_blank" rel="noopener noreferrer">文莱外交部长访问英国</a></h3><p class="entry-sum">文莱外交部长访问英国并与英国外交国务大臣会面。</p></div></article></div></section><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#334155"><span class="sec-l"><span class="sec-zh">军事：国防建设与防务安全</span><span class="sec-en">DEFENSE &amp; MILITARY</span></span><span class="sec-cnt">3</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">10</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="ctry-pill">🇲🇲缅甸</span><span class="src-lbl">ucanews.com</span><span class="sep">·</span><span class="tm-lbl">12-22 12:49</span></span><span class="meta-r"><span class="b-shock">◆高冲击</span><span class="b-neg">偏空</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/mm/archive/2026-12-22.html#read-1f1cb5070eb7ad39" target="_blank" rel="noopener noreferrer">缅甸军政府空袭致8平民死亡，5为儿童</a></h3><p class="entry-sum">缅甸军政府空袭导致8名平民死亡，其中5人为儿童。</p></div></article><article class="entry"><div class="entry-num">11</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="ctry-pill">🇹🇱东帝汶</span><span class="src-lbl">东帝汶政府官方门户</span><span class="sep">·</span><span class="tm-lbl">12-22 14:46</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/tl/archive/2026-12-22.html#read-44653aef4e515835" target="_blank" rel="noopener noreferrer">总理出席国防与安全高级委员会会议</a></h3><p class="entry-sum">东帝汶总理出席国防与安全高级委员会会议，讨论国家安全及2027年总统选举准备工作。</p></div></article><article class="entry"><div class="entry-num">12</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="ctry-pill">🇲🇲缅甸</span><span class="src-lbl">Narinjara News</span><span class="sep">·</span><span class="tm-lbl">12-22 14:28</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/mm/archive/2026-12-22.html#read-6db235660dc64046" target="_blank" rel="noopener noreferrer">缅甸军方在实兑海军基地附近增派300名士兵</a></h3><p class="entry-sum">缅甸军方在实兑海军基地附近增派300名士兵，加强前线防御，周边战斗加剧。</p></div></article></div></section></div><aside class="ib-sidebar" id="colRight"><div class="col-title-bar"><span class="col-kicker">SECTORAL &amp; EXTERNAL BRIEFING</span><span class="col-zh">分领域动态全览</span></div><section class="cat-group"><div class="sec-ribbon side-ribbon" style="border-left-color:#1D4ED8"><span class="sec-l"><span class="sec-zh">经济</span><span class="sec-en">ECONOMY, FINANCE &amp; TRADE</span></span><span class="sec-cnt">12</span></div><div class="cat-entries"><article class="entry"><div class="entry-num side-num">13</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="ctry-pill">🇻🇳越南</span><span class="src-lbl">VnExpress 越文财经 等2家</span><span class="sep">·</span><span class="tm-lbl">12-22 08:08</span></span><span class="meta-r"><span class="b-shock">◆高冲击</span><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-22.html#read-6d91ecaf4004ac76" target="_blank" rel="noopener noreferrer">越南改革开放40年经济腾飞</a></h3><p class="entry-sum">越南在改革开放40年后经济取得了巨大进步，从一个落后的国家跃升为亚洲前12大经济体之一。</p></div></article><article class="entry"><div class="entry-num side-num">14</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="ctry-pill">🇻🇳越南</span><span class="src-lbl">Vietnam.vn</span><span class="sep">·</span><span class="tm-lbl">12-22 07:08</span></span><span class="meta-r"><span class="b-shock">◆高冲击</span><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-22.html#read-48474e04e21728bf" target="_blank" rel="noopener noreferrer">越南进出口总额首次突破1万亿美元大关</a></h3><p class="entry-sum">越南进出口总额首次突破1万亿美元大关，具体细节与最新进展请查阅原文报道。</p></div></article><article class="entry"><div class="entry-num side-num">15</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="ctry-pill">🇸🇬新加坡</span><span class="src-lbl">华人头条</span><span class="sep">·</span><span class="tm-lbl">12-22 01:40</span></span><span class="meta-r"><span class="b-shock">◆高冲击</span><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/sg/archive/2026-12-22.html#read-5d9b1ea9dd88aa41" target="_blank" rel="noopener noreferrer">新加坡10月非石油国内出口同比大增79.8%</a></h3><p class="entry-sum">新加坡10月非石油国内出口同比大幅增长79.8%，显示新加坡经济持续复苏，外贸表现强劲。</p></div></article><article class="entry"><div class="entry-num side-num">16</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="ctry-pill">🇮🇩印尼</span><span class="src-lbl">CNBC Indonesia 市场</span><span class="sep">·</span><span class="tm-lbl">12-22 14:40</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/id/archive/2026-12-22.html#read-b51888be4957ef74" target="_blank" rel="noopener noreferrer">印尼财政部与央行准备2027年债务转换计划</a></h3><p class="entry-sum">印尼财政部与央行准备在2027年进行双边债务转换，旨在维护财政和货币政策的稳健性。</p></div></article><article class="entry"><div class="entry-num side-num">17</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="ctry-pill">🇰🇭柬埔寨</span><span class="src-lbl">Khmer Times</span><span class="sep">·</span><span class="tm-lbl">12-22 14:17</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-22.html#read-0fc7f17b96752eca" target="_blank" rel="noopener noreferrer">柬埔寨股市首只1000万美元社会债券上市</a></h3><p class="entry-sum">柬埔寨股市首只1000万美元社会债券成功上市，标志着柬埔寨资本市场又一重要进展。</p></div></article><article class="entry"><div class="entry-num side-num">18</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="ctry-pill">🇰🇭柬埔寨</span><span class="src-lbl">Khmer Times</span><span class="sep">·</span><span class="tm-lbl">12-22 13:17</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-22.html#read-a3969a8a3bd02e52" target="_blank" rel="noopener noreferrer">柬土两国商讨加强经贸合作以实现10亿美元贸易目标</a></h3><p class="entry-sum">柬埔寨与土耳其商讨加强经贸合作，旨在实现相关亿美元的年度贸易目标。</p></div></article><article class="entry"><div class="entry-num side-num">19</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="ctry-pill">🇮🇩印尼</span><span class="src-lbl">CNBC Indonesia 市场 等3家</span><span class="sep">·</span><span class="tm-lbl">12-22 11:20</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/id/archive/2026-12-22.html#read-a227836350f8b19b" target="_blank" rel="noopener noreferrer">Telkom子公司出售Collega股权给加拿大公司</a></h3><p class="entry-sum">Telkom子公司出售Collega股权给加拿大公司，具体细节与最新进展请查阅原文报道。</p></div></article><article class="entry"><div class="entry-num side-num">20</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="ctry-pill">🇹🇭泰国</span><span class="src-lbl">Kaohoon 泰国证券财经 等2家</span><span class="sep">·</span><span class="tm-lbl">12-22 11:00</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/th/archive/2026-12-22.html#read-27266aa6adada0f4" target="_blank" rel="noopener noreferrer">PTT加速全球扩张，五年投资计划瞄准LNG业务</a></h3><p class="entry-sum">PTT批准2027-2031年862.5亿泰铢投资预算，重点发展LNG业务，目标2030年LNG销售量增至1000万吨。</p></div></article><article class="entry"><div class="entry-num side-num">21</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="ctry-pill">🇸🇬新加坡</span><span class="src-lbl">The Star 等2家</span><span class="sep">·</span><span class="tm-lbl">12-22 07:03</span></span><span class="meta-r"><span class="b-neg">偏空</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/sg/archive/2026-12-22.html#read-bf9e1092b44c2f4b" target="_blank" rel="noopener noreferrer">仅五分之一的SGX公司符合新的披露规则</a></h3><p class="entry-sum">仅五分之一的SGX上市公司符合新的披露规则，监管机构正在密切关注。</p></div></article><article class="entry"><div class="entry-num side-num">22</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="ctry-pill">🇵🇭菲律宾</span><span class="src-lbl">BusinessWorld PH 等2家</span><span class="sep">·</span><span class="tm-lbl">12-22 06:40</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/ph/archive/2026-12-22.html#read-652971a15779f153" target="_blank" rel="noopener noreferrer">SM集团牵头的财团提出150亿比索的煤炭开发权</a></h3><p class="entry-sum">SM集团牵头的财团提出150亿比索的预付款，以开发和运营塞米拉拉岛上的13个煤炭区块。</p></div></article><article class="entry"><div class="entry-num side-num">23</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="ctry-pill">🇱🇦老挝</span><span class="src-lbl">laotiantimes</span><span class="sep">·</span><span class="tm-lbl">12-22 00:00</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/la/archive/2026-12-22.html#read-363c5a0f854aa7ef" target="_blank" rel="noopener noreferrer">老挝最大热电厂与中国公司签署长期合作协议</a></h3><p class="entry-sum">老挝 Xayaboury 热电厂与四家中国公司签署长期合作协议，支持电厂运营与维护。</p></div></article><article class="entry"><div class="entry-num side-num">24</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="ctry-pill">🇱🇦老挝</span><span class="src-lbl">laotiantimes</span><span class="sep">·</span><span class="tm-lbl">12-22 00:00</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/la/archive/2026-12-22.html#read-8b7a27ca95ddfd27" target="_blank" rel="noopener noreferrer">亚行提议紧急贷款帮助老挝减少对进口燃料的依赖</a></h3><p class="entry-sum">亚行提议紧急贷款帮助老挝减少对进口燃料的依赖，以减轻能源短缺问题。</p></div></article></div></section></aside></div>
-    </main>
-
+    <section class="kpi-grid"><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">USD / VND</span><span class="kpi-sub">越南盾</span></div><div class="kpi-val-row"><span class="kpi-val">26,280.00</span><span class="kpi-chg up">+0.11%</span></div></div><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">USD / IDR</span><span class="kpi-sub">印尼盾</span></div><div class="kpi-val-row"><span class="kpi-val">18,406.25</span><span class="kpi-chg down">-0.10%</span></div></div><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">USD / THB</span><span class="kpi-sub">泰铢</span></div><div class="kpi-val-row"><span class="kpi-val">34.17</span><span class="kpi-chg down">-0.20%</span></div></div><div class="kpi-card kpi-pulse"><div class="kpi-top"><span class="kpi-lbl pulse-lbl">本期精选</span><span class="kpi-sub"><strong>24 条</strong> · 高冲击 8</span></div><div class="pulse-sent"><span class="ps-pos">偏多 12</span><span class="ps-sep">·</span><span class="ps-neg">偏空 3</span><span class="ps-sep">·</span><span class="ps-neu">中性 9</span></div></div></section>
+    <main class="content-wrap" id="contentWrap"><div class="ib-grid" id="briefGrid"><div class="col-main" id="colLeft"><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#991B1B"><span class="sec-l"><span class="sec-zh">政治</span><span class="sec-en" title="POLITICS, LAW &amp; GOVERNANCE">POLITICS</span></span><span class="sec-cnt">5</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">01</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-22.html#read-5481f9138c089aac" target="_blank" rel="noopener noreferrer">马来西亚改组内阁 国防部长哈立德接任副总理</a></h3><p class="entry-sum">马来西亚改组内阁，国防部长哈立德接任副总理，安瓦尔改兼内政部长</p><div class="entry-meta"><span class="meta-l"><span class="ctry-pill">马来西亚</span><span class="src-lbl">SKYKIWI</span><span class="sep">·</span><span class="tm-lbl">02:13</span></span><span class="meta-r"><span class="b-shock">高冲击候选</span></span></div></div></article><article class="entry"><div class="entry-num">02</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/my/archive/2026-12-22.html#read-a6573be9ed98f43d" target="_blank" rel="noopener noreferrer">Johan Mahmood Merican 就任马来西亚新财长</a></h3><p class="entry-sum">Johan Mahmood Merican 就任马来西亚新财长，接替安瓦尔担任财长</p><div class="entry-meta"><span class="meta-l"><span class="ctry-pill">马来西亚</span><span class="src-lbl">CNA 等2家</span><span class="sep">·</span><span class="tm-lbl">00:07</span></span><span class="meta-r"><span class="b-shock">高冲击候选</span></span></div></div></article><article class="entry"><div class="entry-num">03</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/ph/archive/2026-12-22.html#read-3bf49ce0220b4b75" target="_blank" rel="noopener noreferrer">莎拉被逼宫，马科斯也遭逼宫</a></h3><p class="entry-sum">马科斯和莎拉都面临政治压力，可能引发新一轮政治动荡。</p><div class="entry-meta"><span class="meta-l"><span class="ctry-pill">菲律宾</span><span class="src-lbl">搜狐网</span><span class="sep">·</span><span class="tm-lbl">13:51</span></span><span class="meta-r"><span class="b-shock">高冲击候选</span><span class="b-neg">偏空</span></span></div></div></article><article class="entry"><div class="entry-num">04</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-22.html#read-98c7ae984002e28a" target="_blank" rel="noopener noreferrer">陈锦秀会见王沪宁，讨论党建与国家发展</a></h3><p class="entry-sum">越共中央书记处常务书记陈锦秀会见中国全国政协主席王沪宁，讨论了越共十四大决议的落实情况及党建和国家发展问题。</p><div class="entry-meta"><span class="meta-l"><span class="ctry-pill">越南</span><span class="src-lbl">越南政府新闻网 等2家</span><span class="sep">·</span><span class="tm-lbl">12:41</span></span><span class="meta-r"><span class="b-shock">高冲击候选</span><span class="b-pos">偏多</span></span></div></div></article><article class="entry"><div class="entry-num">05</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/id/archive/2026-12-22.html#read-02b6d62a4c996679" target="_blank" rel="noopener noreferrer">哈塔托部长透露哈马朗会议成果</a></h3><p class="entry-sum">哈塔托部长透露了与普拉博沃总统在哈马朗会议中讨论的经济进展、年底刺激措施准备情况及圣诞新年期间物流安排。</p><div class="entry-meta"><span class="meta-l"><span class="ctry-pill">印尼</span><span class="src-lbl">CNBC Indonesia 政经</span><span class="sep">·</span><span class="tm-lbl">13:54</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div></div></article></div></section><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#0E7490"><span class="sec-l"><span class="sec-zh">对外外交</span><span class="sec-en" title="FOREIGN AFFAIRS &amp; COOPERATION">DIPLOMACY</span></span><span class="sec-cnt">3</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">06</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/tl/archive/2026-12-22.html#read-200b03aaf5fe4d96" target="_blank" rel="noopener noreferrer">总理澄清与香港经济贸易中心协议</a></h3><p class="entry-sum">东帝汶总理 Xanana Gusmão 对与香港经济贸易中心 AHKETC 的协议进行澄清，强调该协议未涉及中国官方确认的内容。</p><div class="entry-meta"><span class="meta-l"><span class="ctry-pill">东帝汶</span><span class="src-lbl">Tatoli 葡文新闻</span><span class="sep">·</span><span class="tm-lbl">13:20</span></span><span class="meta-r"></span></div></div></article><article class="entry"><div class="entry-num">07</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/bn/archive/2026-12-22.html#read-1771e151fe2dac00" target="_blank" rel="noopener noreferrer">文莱苏丹访问英国和爱尔兰</a></h3><p class="entry-sum">文莱苏丹将访问在英国和爱尔兰的文莱居民，并参加相关活动。</p><div class="entry-meta"><span class="meta-l"><span class="ctry-pill">文莱</span><span class="src-lbl">Pelita Brunei 国内新闻</span><span class="sep">·</span><span class="tm-lbl">07:21</span></span><span class="meta-r"></span></div></div></article><article class="entry"><div class="entry-num">08</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/bn/archive/2026-12-22.html#read-cc3db0cd7e66e3c0" target="_blank" rel="noopener noreferrer">文莱外交部长访问英国</a></h3><p class="entry-sum">文莱外交部长访问英国并与英国外交国务大臣会面。</p><div class="entry-meta"><span class="meta-l"><span class="ctry-pill">文莱</span><span class="src-lbl">Pelita Brunei 国内新闻</span><span class="sep">·</span><span class="tm-lbl">07:13</span></span><span class="meta-r"></span></div></div></article></div></section><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#334155"><span class="sec-l"><span class="sec-zh">军事</span><span class="sec-en" title="DEFENSE &amp; MILITARY">DEFENCE</span></span><span class="sec-cnt">3</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">09</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/mm/archive/2026-12-22.html#read-1f1cb5070eb7ad39" target="_blank" rel="noopener noreferrer">缅甸军政府空袭致8平民死亡，5为儿童</a></h3><p class="entry-sum">缅甸军政府空袭导致8名平民死亡，其中5人为儿童。</p><div class="entry-meta"><span class="meta-l"><span class="ctry-pill">缅甸</span><span class="src-lbl">ucanews.com</span><span class="sep">·</span><span class="tm-lbl">12:49</span></span><span class="meta-r"><span class="b-shock">高冲击候选</span><span class="b-neg">偏空</span></span></div></div></article><article class="entry"><div class="entry-num">10</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/tl/archive/2026-12-22.html#read-44653aef4e515835" target="_blank" rel="noopener noreferrer">总理出席国防与安全高级委员会会议</a></h3><p class="entry-sum">东帝汶总理出席国防与安全高级委员会会议，讨论国家安全及2027年总统选举准备工作。</p><div class="entry-meta"><span class="meta-l"><span class="ctry-pill">东帝汶</span><span class="src-lbl">东帝汶政府官方门户</span><span class="sep">·</span><span class="tm-lbl">14:46</span></span><span class="meta-r"></span></div></div></article><article class="entry"><div class="entry-num">11</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/mm/archive/2026-12-22.html#read-6db235660dc64046" target="_blank" rel="noopener noreferrer">缅甸军方在实兑海军基地附近增派300名士兵</a></h3><p class="entry-sum">缅甸军方在实兑海军基地附近增派300名士兵，加强前线防御，周边战斗加剧。</p><div class="entry-meta"><span class="meta-l"><span class="ctry-pill">缅甸</span><span class="src-lbl">Narinjara News</span><span class="sep">·</span><span class="tm-lbl">14:28</span></span><span class="meta-r"></span></div></div></article></div></section></div><aside class="ib-sidebar" id="colRight"><section class="cat-group"><div class="sec-ribbon side-ribbon" style="border-left-color:#1D4ED8"><span class="sec-l"><span class="sec-zh">经济</span><span class="sec-en" title="ECONOMY, FINANCE &amp; TRADE">ECONOMY</span></span><span class="sec-cnt">12</span></div><div class="cat-entries"><article class="entry"><div class="entry-num side-num">12</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-22.html#read-6d91ecaf4004ac76" target="_blank" rel="noopener noreferrer">越南改革开放40年经济腾飞</a></h3><p class="entry-sum">越南在改革开放40年后经济取得了巨大进步，从一个落后的国家跃升为亚洲前12大经济体之一。</p><div class="entry-meta"><span class="meta-l"><span class="ctry-pill">越南</span><span class="src-lbl">VnExpress 越文财经 等2家</span><span class="sep">·</span><span class="tm-lbl">08:08</span></span><span class="meta-r"><span class="b-shock">高冲击候选</span><span class="b-pos">偏多</span></span></div></div></article><article class="entry"><div class="entry-num side-num">13</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-22.html#read-48474e04e21728bf" target="_blank" rel="noopener noreferrer">越南进出口总额首次突破1万亿美元大关</a></h3><p class="entry-sum">越南进出口总额首次突破1万亿美元大关，具体细节与最新进展请查阅原文报道。</p><div class="entry-meta"><span class="meta-l"><span class="ctry-pill">越南</span><span class="src-lbl">Vietnam.vn</span><span class="sep">·</span><span class="tm-lbl">07:08</span></span><span class="meta-r"><span class="b-shock">高冲击候选</span><span class="b-pos">偏多</span></span></div></div></article><article class="entry"><div class="entry-num side-num">14</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/sg/archive/2026-12-22.html#read-5d9b1ea9dd88aa41" target="_blank" rel="noopener noreferrer">新加坡10月非石油国内出口同比大增79.8%</a></h3><p class="entry-sum">新加坡10月非石油国内出口同比大幅增长79.8%，显示新加坡经济持续复苏，外贸表现强劲。</p><div class="entry-meta"><span class="meta-l"><span class="ctry-pill">新加坡</span><span class="src-lbl">华人头条</span><span class="sep">·</span><span class="tm-lbl">01:40</span></span><span class="meta-r"><span class="b-shock">高冲击候选</span><span class="b-pos">偏多</span></span></div></div></article><article class="entry"><div class="entry-num side-num">15</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/id/archive/2026-12-22.html#read-b51888be4957ef74" target="_blank" rel="noopener noreferrer">印尼财政部与央行准备2027年债务转换计划</a></h3><p class="entry-sum">印尼财政部与央行准备在2027年进行双边债务转换，旨在维护财政和货币政策的稳健性。</p><div class="entry-meta"><span class="meta-l"><span class="ctry-pill">印尼</span><span class="src-lbl">CNBC Indonesia 市场</span><span class="sep">·</span><span class="tm-lbl">14:40</span></span><span class="meta-r"></span></div></div></article><article class="entry"><div class="entry-num side-num">16</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-22.html#read-0fc7f17b96752eca" target="_blank" rel="noopener noreferrer">柬埔寨股市首只1000万美元社会债券上市</a></h3><p class="entry-sum">柬埔寨股市首只1000万美元社会债券成功上市，标志着柬埔寨资本市场又一重要进展。</p><div class="entry-meta"><span class="meta-l"><span class="ctry-pill">柬埔寨</span><span class="src-lbl">Khmer Times</span><span class="sep">·</span><span class="tm-lbl">14:17</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div></div></article><article class="entry"><div class="entry-num side-num">17</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/kh/archive/2026-12-22.html#read-a3969a8a3bd02e52" target="_blank" rel="noopener noreferrer">柬土两国商讨加强经贸合作以实现10亿美元贸易目标</a></h3><p class="entry-sum">柬埔寨与土耳其商讨加强经贸合作，旨在实现相关亿美元的年度贸易目标。</p><div class="entry-meta"><span class="meta-l"><span class="ctry-pill">柬埔寨</span><span class="src-lbl">Khmer Times</span><span class="sep">·</span><span class="tm-lbl">13:17</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div></div></article><article class="entry"><div class="entry-num side-num">18</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/id/archive/2026-12-22.html#read-a227836350f8b19b" target="_blank" rel="noopener noreferrer">Telkom子公司出售Collega股权给加拿大公司</a></h3><p class="entry-sum">Telkom子公司出售Collega股权给加拿大公司，具体细节与最新进展请查阅原文报道。</p><div class="entry-meta"><span class="meta-l"><span class="ctry-pill">印尼</span><span class="src-lbl">CNBC Indonesia 市场 等3家</span><span class="sep">·</span><span class="tm-lbl">11:20</span></span><span class="meta-r"></span></div></div></article><article class="entry"><div class="entry-num side-num">19</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/th/archive/2026-12-22.html#read-27266aa6adada0f4" target="_blank" rel="noopener noreferrer">PTT加速全球扩张，五年投资计划瞄准LNG业务</a></h3><p class="entry-sum">PTT批准2027-2031年862.5亿泰铢投资预算，重点发展LNG业务，目标2030年LNG销售量增至1000万吨。</p><div class="entry-meta"><span class="meta-l"><span class="ctry-pill">泰国</span><span class="src-lbl">Kaohoon 泰国证券财经 等2家</span><span class="sep">·</span><span class="tm-lbl">11:00</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div></div></article><article class="entry"><div class="entry-num side-num">20</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/sg/archive/2026-12-22.html#read-bf9e1092b44c2f4b" target="_blank" rel="noopener noreferrer">仅五分之一的SGX公司符合新的披露规则</a></h3><p class="entry-sum">仅五分之一的SGX上市公司符合新的披露规则，监管机构正在密切关注。</p><div class="entry-meta"><span class="meta-l"><span class="ctry-pill">新加坡</span><span class="src-lbl">The Star 等2家</span><span class="sep">·</span><span class="tm-lbl">07:03</span></span><span class="meta-r"><span class="b-neg">偏空</span></span></div></div></article><article class="entry"><div class="entry-num side-num">21</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/ph/archive/2026-12-22.html#read-652971a15779f153" target="_blank" rel="noopener noreferrer">SM集团牵头的财团提出150亿比索的煤炭开发权</a></h3><p class="entry-sum">SM集团牵头的财团提出150亿比索的预付款，以开发和运营塞米拉拉岛上的13个煤炭区块。</p><div class="entry-meta"><span class="meta-l"><span class="ctry-pill">菲律宾</span><span class="src-lbl">BusinessWorld PH 等2家</span><span class="sep">·</span><span class="tm-lbl">06:40</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div></div></article><article class="entry"><div class="entry-num side-num">22</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/la/archive/2026-12-22.html#read-363c5a0f854aa7ef" target="_blank" rel="noopener noreferrer">老挝最大热电厂与中国公司签署长期合作协议</a></h3><p class="entry-sum">老挝 Xayaboury 热电厂与四家中国公司签署长期合作协议，支持电厂运营与维护。</p><div class="entry-meta"><span class="meta-l"><span class="ctry-pill">老挝</span><span class="src-lbl">laotiantimes</span><span class="sep">·</span><span class="tm-lbl">00:00</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div></div></article><article class="entry"><div class="entry-num side-num">23</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/la/archive/2026-12-22.html#read-8b7a27ca95ddfd27" target="_blank" rel="noopener noreferrer">亚行提议紧急贷款帮助老挝减少对进口燃料的依赖</a></h3><p class="entry-sum">亚行提议紧急贷款帮助老挝减少对进口燃料的依赖，以减轻能源短缺问题。</p><div class="entry-meta"><span class="meta-l"><span class="ctry-pill">老挝</span><span class="src-lbl">laotiantimes</span><span class="sep">·</span><span class="tm-lbl">00:00</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div></div></article></div></section><section class="cat-group"><div class="sec-ribbon side-ribbon" style="border-left-color:#6D28D9"><span class="sec-l"><span class="sec-zh">社会</span><span class="sec-en" title="SOCIETY, LIVELIHOOD &amp; SAFETY">SOCIETY</span></span><span class="sec-cnt">1</span></div><div class="cat-entries"><article class="entry"><div class="entry-num side-num">24</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/countries/th/archive/2026-12-22.html#read-773e48840ab81b02" target="_blank" rel="noopener noreferrer">泰国银行、KBANK和ADB推进可持续融资框架</a></h3><p class="entry-sum">BCH、Krungsri和ADB共同推进泰国首个可持续融资框架，提升医疗可及性。</p><div class="entry-meta"><span class="meta-l"><span class="ctry-pill">泰国</span><span class="src-lbl">kaohoon international</span><span class="sep">·</span><span class="tm-lbl">14:44</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div></div></article></div></section></aside></div></main>
     <footer class="foot">
-      <div class="foot-left">点击标题查看详情，译文以来源可用性为准 · 仅供内部研究参考 · 新闻内容与配图版权归原媒体所有</div>
-      <div class="foot-right"><a class="foot-link" href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/asean/" target="_blank" rel="noopener noreferrer">luoshuqi0602-ux.github.io/vietnam-brief-test/asean</a> · v2.4.0 · 1/1</div>
+      <div><strong>东盟国别简报</strong>　·　仅供内部研究</div>
+      <div>点击标题查看详情　 /　<a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/asean/">在线阅读 ↗</a>　 ·　v2.5.0</div>
+      <div class="folio"><span class="page-tag">单页版 · 1/1</span></div>
     </footer>
-  </div>
-
-  <script>
-    (function fitAllSheets() {
-      function isOverflowing(wrap, grid, colL, colR) {
-        var avail = wrap.clientHeight;
-        if (avail <= 0) return false;
-        if (grid.scrollHeight > avail + 1) return true;
-        if (colL && colL.scrollHeight > avail + 1) return true;
-        if (colR && colR.scrollHeight > avail + 1) return true;
-        return false;
-      }
-
-      var sheets = document.querySelectorAll(".sheet");
-      for (var i = 0; i < sheets.length; i++) {
-        var sheet = sheets[i];
-        var wrap = sheet.querySelector(".content-wrap");
-        var grid = sheet.querySelector(".ib-grid");
-        if (!wrap || !grid) continue;
-        var colL = sheet.querySelector(".col-main");
-        var colR = sheet.querySelector(".ib-sidebar");
-
-        var scale = 1.0;
-        while (scale > 0.62 && isOverflowing(wrap, grid, colL, colR)) {
-          scale = Math.round((scale - 0.02) * 1000) / 1000;
-          sheet.style.setProperty("--fit", String(scale));
-        }
-        if (isOverflowing(wrap, grid, colL, colR)) {
-          sheet.classList.add("tight-clamp");
-          while (scale > 0.56 && isOverflowing(wrap, grid, colL, colR)) {
-            scale = Math.round((scale - 0.02) * 1000) / 1000;
-            sheet.style.setProperty("--fit", String(scale));
-          }
-        }
-        sheet.setAttribute("data-fit-scale", String(scale));
-      }
-    })();
-  </script>
-</body>
-</html>
+  </div><script>
+function compose(){
+ for(const page of document.querySelectorAll('.sheet')){
+  const wrap=page.querySelector('.content-wrap'), grid=page.querySelector('.ib-grid');
+  if(!grid)continue;
+  const cols=Array.from(grid.children).filter(c=>c.offsetWidth);
+  const limit=wrap.clientHeight-4, count=page.querySelectorAll('.entry').length;
+  const max=count<=6?14:count<=9?12.6:count<=13?11.6:11;
+  function choose(key,el,low,high,check){
+   for(let step=0;step<10;step++){
+    const mid=(high+low)/2;
+    el.style.setProperty(key,mid+'pt');
+    if(check())low=mid;else high=mid;
+   }
+   el.style.setProperty(key,low+'pt');return low;
+  }
+  cols.forEach(c=>c.style.removeProperty('--gap'));
+  page.style.setProperty('--gap',count<14?'4pt':'2.15pt');
+  const size=choose('--size',page,4,max,()=>grid.scrollHeight<=limit);
+  for(const col of cols)choose('--gap',col,0,Math.min(17,size*.94),()=>col.scrollHeight<=limit);
+  page.dataset.font=size.toFixed(2);
+  if(grid.scrollHeight>limit+3) page.dataset.overflow='true';
+ }
+}
+compose();
+document.fonts.ready.then(compose);
+</script></body></html>

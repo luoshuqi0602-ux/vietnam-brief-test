@@ -1,724 +1,122 @@
-<!DOCTYPE html>
-<html lang="zh-CN">
-<head>
-  <meta charset="UTF-8" />
-  <title>越南国别动态每日简报 · 2026-12-22 投行宏观晨报</title>
-  <style>
-    @page {
-      size: A4 portrait;
-      margin: 0;
-    }
-
-    :root {
-      --fit: 1;
-      --paper: #FAF9F6;
-      --surface: #FFFFFF;
-      --navy: #0F223D;
-      --navy-mid: #1E3A5F;
-      --crimson: #9E1B32;
-      --gold: #C59B57;
-      --gold-light: #DFB878;
-      --slate-bg: #F3F5F9;
-      --slate-border: #DCE2EC;
-      --ink: #0F172A;
-      --ink-body: #3A4352;
-      --ink-muted: #64748B;
-      --rule: #E2E8F0;
-      --up: #0D6B4B;
-      --down: #B42318;
-      --font-serif: "Noto Serif CJK SC", "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", Georgia, serif;
-      --font-sans: "Noto Sans CJK SC", "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, sans-serif;
-    }
-
-    * { box-sizing: border-box; }
-
-    html, body {
-      margin: 0;
-      padding: 0;
-      width: 210mm;
-      height: 296.5mm;
-      max-height: 296.5mm;
-      overflow: hidden;
-      background: var(--paper);
-      color: var(--ink);
-      font-family: var(--font-sans);
-      -webkit-print-color-adjust: exact;
-      print-color-adjust: exact;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    a { color: inherit; text-decoration: none; }
-
-    .sheet {
-      --fit: 1;
-      width: 210mm;
-      height: 296.5mm;
-      max-height: 296.5mm;
-      padding: 6.2mm 8.2mm 5.8mm;
-      display: flex;
-      flex-direction: column;
-      overflow: hidden;
-      background: var(--paper);
-      break-after: avoid;
-      page-break-after: avoid;
-    }
-
-    /* ---- 1. 投行深海蓝研报顶栏 ---- */
-    .ib-banner {
-      flex: 0 0 auto;
-      background: linear-gradient(135deg, #0D1E36 0%, #152D4F 100%);
-      color: #FFFFFF;
-      border-radius: 3.5pt 3.5pt 0 0;
-      padding: 7.5pt 10.5pt 7pt;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10pt;
-      position: relative;
-    }
-
-    .ib-banner-accent {
-      flex: 0 0 auto;
-      height: 2.2pt;
-      background: linear-gradient(90deg, #9E1B32 0%, #C59B57 52%, #1E3A5F 100%);
-      border-radius: 0 0 2pt 2pt;
-      margin-bottom: 5pt;
-    }
-
-    .bn-kicker {
-      font-size: 6pt;
-      font-weight: 700;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-      color: var(--gold-light);
-      margin-bottom: 2pt;
-    }
-
-    .bn-title {
-      margin: 0;
-      font-family: var(--font-serif);
-      font-size: 16.5pt;
-      font-weight: 700;
-      letter-spacing: 0.04em;
-      line-height: 1.15;
-      color: #FFFFFF;
-    }
-
-    .bn-sub {
-      margin: 2pt 0 0;
-      font-size: 6.5pt;
-      color: #B8C7DC;
-      letter-spacing: 0.02em;
-    }
-
-    .bn-right {
-      text-align: right;
-      display: flex;
-      flex-direction: column;
-      align-items: flex-end;
-      gap: 3pt;
-      flex-shrink: 0;
-    }
-
-    .bn-date {
-      font-size: 8pt;
-      font-weight: 600;
-      color: #F8FAFC;
-      font-variant-numeric: tabular-nums;
-    }
-
-    .bn-meta {
-      font-size: 6.4pt;
-      color: #CBD5E1;
-      display: inline-flex;
-      align-items: center;
-      gap: 6pt;
-      font-variant-numeric: tabular-nums;
-    }
-
-    .banner-pill {
-      border: 0.7pt solid var(--gold-light);
-      color: var(--gold-light);
-      padding: 1pt 5.5pt;
-      border-radius: 2.5pt;
-      font-size: 6.2pt;
-      font-weight: 600;
-      background: rgba(223, 184, 120, 0.08);
-    }
-
-    /* ---- 2. 4 张 KPI 指标卡 ---- */
-    .kpi-grid {
-      flex: 0 0 auto;
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 3mm;
-      margin-bottom: 5.5pt;
-    }
-
-    .kpi-card {
-      background: var(--surface);
-      border: 0.6pt solid var(--slate-border);
-      border-top: 1.6pt solid var(--navy);
-      border-radius: 2.5pt;
-      padding: 4pt 6pt 4.5pt;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 2pt;
-    }
-
-    .kpi-pulse {
-      border-top-color: var(--crimson);
-      background: linear-gradient(180deg, #FFFFFF 0%, #FDFBF7 100%);
-    }
-
-    .kpi-top {
-      display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-      gap: 4pt;
-      font-size: 6pt;
-      white-space: nowrap;
-    }
-
-    .kpi-lbl {
-      font-weight: 700;
-      letter-spacing: 0.06em;
-      color: var(--navy);
-    }
-
-    .pulse-lbl { color: var(--crimson); }
-
-    .kpi-sub {
-      color: var(--ink-muted);
-      font-variant-numeric: tabular-nums;
-    }
-
-    .kpi-sub strong { color: var(--ink); }
-    .kpi-sub .hl { color: var(--crimson); font-weight: 700; }
-
-    .kpi-val-row {
-      display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-      gap: 4pt;
-      font-variant-numeric: tabular-nums;
-    }
-
-    .kpi-val {
-      font-size: 9.8pt;
-      font-weight: 700;
-      color: var(--ink);
-      line-height: 1.15;
-    }
-
-    .accent-val { color: var(--crimson); }
-    .muted-val { color: var(--ink-muted); font-size: 8.5pt; }
-
-    .kpi-chg {
-      font-size: 6.3pt;
-      font-weight: 700;
-      padding: 0.5pt 3.5pt;
-      border-radius: 2pt;
-    }
-
-    .kpi-chg.up { color: var(--down); background: #FEF2F2; }
-    .kpi-chg.down { color: var(--up); background: #ECFDF5; }
-    .kpi-chg.flat { color: var(--ink-muted); background: #F1F5F9; }
-
-    .kpi-note { font-size: 6pt; color: var(--ink-muted); }
-
-    .pulse-sent {
-      display: flex;
-      align-items: center;
-      gap: 4pt;
-      font-size: 6.2pt;
-      font-weight: 600;
-      font-variant-numeric: tabular-nums;
-    }
-
-    .ps-pos { color: var(--up); }
-    .ps-neg { color: var(--down); }
-    .ps-neu { color: var(--ink-muted); }
-    .ps-sep { color: #CBD5E1; }
-
-    .dim-bar {
-      display: flex;
-      width: 100%;
-      height: 3.2pt;
-      border-radius: 2pt;
-      overflow: hidden;
-      background: #E2E8F0;
-      margin-top: 1pt;
-    }
-
-    .bar-seg { display: block; height: 100%; }
-
-    /* ---- 3. 左宽右窄非对称研报主体 ---- */
-    .content-wrap {
-      flex: 1 1 auto;
-      min-height: 0;
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-    }
-
-    .ib-grid {
-      display: grid;
-      grid-template-columns: 54.5fr 45.5fr;
-      gap: 3.8mm;
-      align-items: start;
-      min-height: 0;
-    }
-
-    .col-main {
-      background: var(--surface);
-      border: 0.6pt solid var(--slate-border);
-      border-top: 2pt solid var(--crimson);
-      border-radius: 0 0 3.5pt 3.5pt;
-      padding: calc(5pt * var(--fit)) calc(6.8pt * var(--fit));
-      display: flex;
-      flex-direction: column;
-      min-width: 0;
-    }
-
-    .ib-sidebar {
-      background: var(--slate-bg);
-      border: 0.6pt solid var(--slate-border);
-      border-top: 2pt solid var(--navy);
-      border-radius: 0 0 3.5pt 3.5pt;
-      padding: calc(5pt * var(--fit)) calc(6.5pt * var(--fit));
-      display: flex;
-      flex-direction: column;
-      min-width: 0;
-    }
-
-    .col-title-bar {
-      display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-      padding-bottom: calc(3pt * var(--fit));
-      margin-bottom: calc(4.5pt * var(--fit));
-      border-bottom: 0.8pt solid #CBD5E1;
-    }
-
-    .main-title-bar {
-      border-bottom-color: #E2D5C3;
-    }
-
-    .col-kicker {
-      font-size: calc(5.8pt * var(--fit));
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      color: var(--navy);
-    }
-
-    .main-kicker { color: var(--crimson); }
-
-    .col-zh {
-      font-size: calc(6.4pt * var(--fit));
-      font-weight: 700;
-      color: var(--ink-muted);
-    }
-
-    /* ---- 栏目色带 (Section Ribbon) ---- */
-    .cat-group {
-      margin-bottom: calc(var(--grp-mb) * var(--fit));
-    }
-
-    .cat-group:last-child { margin-bottom: 0; }
-
-    .sec-ribbon {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 6pt;
-      background: #EEF2F7;
-      border-left: 3pt solid var(--navy);
-      border-bottom: 0.6pt solid #CBD5E1;
-      padding: calc(1.9pt * var(--fit)) 5.5pt;
-      margin-bottom: calc(2.5pt * var(--fit));
-    }
-
-    .side-ribbon {
-      background: #FFFFFF;
-      border: 0.5pt solid var(--slate-border);
-      border-left-width: 3pt;
-      border-radius: 0 2pt 2pt 0;
-    }
-
-    .sec-l {
-      display: inline-flex;
-      align-items: baseline;
-      gap: 5pt;
-      min-width: 0;
-      overflow: hidden;
-      white-space: nowrap;
-    }
-
-    .sec-zh {
-      font-family: var(--font-serif);
-      font-size: calc(var(--fs-sec) * var(--fit));
-      font-weight: 700;
-      color: var(--navy);
-    }
-
-    .sec-en {
-      font-size: calc(var(--fs-sec-en) * var(--fit));
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      color: var(--ink-muted);
-      text-transform: uppercase;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-
-    .sec-cnt {
-      font-size: calc(5.8pt * var(--fit));
-      font-weight: 700;
-      color: var(--navy);
-      background: rgba(15, 34, 61, 0.08);
-      padding: 0.4pt 4pt;
-      border-radius: 6pt;
-      font-variant-numeric: tabular-nums;
-      flex-shrink: 0;
-    }
-
-    /* ---- 单条研报新闻条目（衬线粗标题 × 无衬线正文） ---- */
-    .entry {
-      display: grid;
-      grid-template-columns: calc(var(--num-w) * var(--fit)) minmax(0, 1fr);
-      gap: calc(var(--col-gap) * var(--fit));
-      padding: calc(var(--pad-y) * var(--fit)) 0;
-      border-bottom: 0.5pt solid var(--rule);
-      align-items: start;
-    }
-
-    .ib-sidebar .entry {
-      border-bottom-color: #DCE2EC;
-    }
-
-    .entry:first-child { padding-top: 0.5pt; }
-    .entry:last-child { border-bottom: none; padding-bottom: 0.5pt; }
-
-    .entry-num {
-      font-family: var(--font-serif);
-      font-size: calc(var(--fs-num) * var(--fit));
-      font-weight: 700;
-      color: var(--crimson);
-      line-height: 1.25;
-      font-variant-numeric: tabular-nums;
-      padding-top: 0.5pt;
-    }
-
-    .side-num { color: var(--navy-mid); }
-
-    .entry-body { min-width: 0; }
-
-    .entry-meta {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 4pt;
-      font-size: calc(var(--fs-meta) * var(--fit));
-      line-height: 1.2;
-      color: var(--ink-muted);
-      margin-bottom: calc(var(--mb-meta) * var(--fit));
-    }
-
-    .meta-l {
-      display: inline-flex;
-      align-items: center;
-      gap: 3pt;
-      min-width: 0;
-      overflow: hidden;
-      text-overflow: ellipsis;
-      white-space: nowrap;
-    }
-
-    .meta-r {
-      display: inline-flex;
-      align-items: center;
-      gap: 3.5pt;
-      flex-shrink: 0;
-      font-weight: 700;
-    }
-
-    .cat-dot {
-      width: 4pt;
-      height: 4pt;
-      border-radius: 50%;
-      display: inline-block;
-      flex-shrink: 0;
-    }
-
-    .src-lbl { font-weight: 600; color: var(--ink-body); }
-    .sep { color: #CBD5E1; }
-    .tm-lbl { font-variant-numeric: tabular-nums; }
-    .b-shock { color: var(--crimson); font-weight: 700; }
-    .b-pos { color: var(--up); }
-    .b-neg { color: var(--down); }
-
-    .entry-title {
-      margin: 0 0 calc(var(--mb-title) * var(--fit));
-      font-family: var(--font-serif);
-      font-size: calc(var(--fs-title) * var(--fit));
-      font-weight: 700;
-      line-height: var(--lh-title);
-      color: var(--ink);
-    }
-
-    .entry-sum {
-      margin: 0;
-      font-family: var(--font-sans);
-      font-size: calc(var(--fs-sum) * var(--fit));
-      line-height: var(--lh-sum);
-      color: var(--ink-body);
-    }
-
-    .entry-ents {
-      margin-top: calc(2.5pt * var(--fit));
-      display: flex;
-      flex-wrap: wrap;
-      gap: 4.5pt;
-      font-size: calc(6.5pt * var(--fit));
-      color: var(--ink-muted);
-    }
-
-    /* ---- 少条目时的右侧栏五维覆盖度面板 ---- */
-    .cov-card {
-      margin-top: 8pt;
-      background: #FFFFFF;
-      border: 0.6pt solid var(--slate-border);
-      border-radius: 3pt;
-      padding: 6pt 7pt;
-    }
-
-    .cov-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      font-size: 7pt;
-      font-weight: 700;
-      color: var(--navy);
-      padding-bottom: 4pt;
-      margin-bottom: 5pt;
-      border-bottom: 0.6pt solid var(--rule);
-    }
-
-    .cov-en { font-size: 5.5pt; letter-spacing: 0.1em; color: var(--ink-muted); }
-
-    .cov-row {
-      display: grid;
-      grid-template-columns: 52pt 1fr 14pt;
-      align-items: center;
-      gap: 5pt;
-      font-size: 6.6pt;
-      margin-bottom: 2.6pt;
-      font-variant-numeric: tabular-nums;
-    }
-
-    .cov-row:last-child { margin-bottom: 0; }
-    .cov-lbl { display: inline-flex; align-items: center; gap: 3.5pt; color: var(--ink-body); }
-    .cov-track { height: 4pt; background: #EEF2F7; border-radius: 2pt; overflow: hidden; display: block; }
-    .cov-fill { height: 100%; display: block; border-radius: 2pt; }
-    .cov-num { text-align: right; font-weight: 700; color: var(--ink); }
-
-    /* ---- 密度档位：确保 1–24 条均保留完整摘要并呈现最佳印刷比例 ---- */
-    .tier-spacious {
-      --fs-sec: 8.6pt;
-      --fs-sec-en: 5.8pt;
-      --grp-mb: 8.5pt;
-      --num-w: 17pt;
-      --col-gap: 5pt;
-      --pad-y: 7pt;
-      --fs-num: 10.8pt;
-      --fs-meta: 7pt;
-      --mb-meta: 2pt;
-      --fs-title: 10.2pt;
-      --lh-title: 1.35;
-      --mb-title: 2.5pt;
-      --fs-sum: 8.5pt;
-      --lh-sum: 1.52;
-    }
-
-    .tier-medium {
-      --fs-sec: 7.9pt;
-      --fs-sec-en: 5.4pt;
-      --grp-mb: 5.5pt;
-      --num-w: 14pt;
-      --col-gap: 4pt;
-      --pad-y: 4.4pt;
-      --fs-num: 9.2pt;
-      --fs-meta: 6.2pt;
-      --mb-meta: 1.2pt;
-      --fs-title: 8.7pt;
-      --lh-title: 1.3;
-      --mb-title: 1.8pt;
-      --fs-sum: 7.4pt;
-      --lh-sum: 1.42;
-    }
-
-    .tier-dense {
-      --fs-sec: 7.2pt;
-      --fs-sec-en: 4.9pt;
-      --grp-mb: 3.4pt;
-      --num-w: 12.5pt;
-      --col-gap: 3.2pt;
-      --pad-y: 2.5pt;
-      --fs-num: 8pt;
-      --fs-meta: 5.8pt;
-      --mb-meta: 0.8pt;
-      --fs-title: 7.9pt;
-      --lh-title: 1.25;
-      --mb-title: 1.1pt;
-      --fs-sum: 6.65pt;
-      --lh-sum: 1.32;
-    }
-
-    .tight-clamp .entry-title {
-      display: -webkit-box;
-      -webkit-line-clamp: 2;
-      -webkit-box-orient: vertical;
-      overflow: hidden;
-    }
-
-    .tight-clamp .entry-sum {
-      display: -webkit-box;
-      -webkit-line-clamp: 3;
-      -webkit-box-orient: vertical;
-      overflow: hidden;
-    }
-
-    .empty-box {
-      margin: auto 0;
-      padding: 28pt 20pt;
-      border: 0.8pt dashed var(--slate-border);
-      border-top: 2pt solid var(--navy);
-      border-radius: 4pt;
-      background: #FFFFFF;
-      text-align: center;
-      font-size: 10.5pt;
-      color: var(--ink);
-    }
-
-    .empty-kicker {
-      font-size: 6.5pt;
-      font-weight: 700;
-      letter-spacing: 0.14em;
-      color: var(--crimson);
-      margin-bottom: 6pt;
-    }
-
-    .empty-sub {
-      margin: 6pt 0 0;
-      font-size: 8pt;
-      color: var(--ink-muted);
-    }
-
-    /* ---- 4. 机构研报单行页脚 ---- */
-    .foot {
-      flex: 0 0 auto;
-      margin-top: 4pt;
-      padding-top: 3.5pt;
-      border-top: 1.2pt solid var(--navy);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10pt;
-      font-size: 6.2pt;
-      color: var(--ink-muted);
-      font-variant-numeric: tabular-nums;
-      white-space: nowrap;
-    }
-
-    .foot-left {
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-
-    .foot-right { flex-shrink: 0; }
-    .foot-link { color: var(--crimson); font-weight: 700; }
-    .ctry-pill {
-      display: inline-block;
-      padding: 0.3pt 3.5pt;
-      margin-right: 3pt;
-      border-radius: 2pt;
-      background: #E8EEF6;
-      color: var(--navy);
-      font-size: 5.8pt;
-      font-weight: 700;
-      vertical-align: middle;
-    }
-  </style>
-</head>
-<body>
-  <div class="sheet tier-dense" id="sheetRoot" data-page="1">
-    <header class="ib-banner">
-      <div>
-        <div class="bn-kicker">VIETNAM DAILY BRIEFING · MORNING RESEARCH NOTE</div>
-        <h1 class="bn-title">越南国别动态每日简报</h1>
-        <p class="bn-sub">覆盖政治、经济、文化、社会、生态、对外外交与军事七大维度的每日精选动态</p>
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8">
+    <title>越南国别动态每日简报 · 2026-12-22 投行宏观晨报</title><style>
+@page {size:A4 portrait;margin:0}
+*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+:root{--navy:#0c293c;--teal:#006863;--ink:#102c40;--text:#334858;--muted:#586d7b;--rule:#d6dfdd;
+--serif:'Songti SC','STSong','Noto Serif CJK SC','Noto Sans CJK SC',serif;
+--sans:Arial,'PingFang SC','Noto Sans CJK SC',sans-serif}
+body{width:210mm;margin:0;font-family:var(--sans);background:white;color:var(--ink);font-variant-numeric:tabular-nums}
+h1,h2,h3,p{margin:0}a{color:inherit;text-decoration:none}
+.sheet{width:210mm;height:296.4mm;background:#fff;break-after:page;display:flex;flex-direction:column;--size:9pt;--gap:3pt;padding:0 23pt 13pt}
+.sheet:last-child,.sheet:last-of-type{break-after:auto}
+.ib-banner{position:relative;display:flex;align-items:center;justify-content:space-between;flex:none;background:var(--navy);color:white;
+margin:0 -23pt;height:90pt;padding:0 23pt;overflow:hidden;border-bottom:2.2pt solid #c5a063}
+.plate{position:absolute;left:25%;top:0;height:100%;width:56%;pointer-events:none}
+.bn-left,.bn-right{position:relative}
+.bn-kicker{font-weight:600;font-size:8.5pt;color:#f1d09b;letter-spacing:.14em;display:flex;align-items:center;gap:6pt}
+.bn-kicker svg{width:14pt;height:12pt}.bn-kicker small{font:600 6.7pt Arial;letter-spacing:.15em}
+.bn-title{font-size:26pt;line-height:1.18;font-family:var(--serif);letter-spacing:.085em;margin-top:6pt}
+.bn-title small{margin-left:8pt;font:400 11pt Georgia,'Times New Roman',serif;letter-spacing:.13em;color:#f4e8d3}
+.bn-right{text-align:right}.issue{font:normal 17pt Georgia,serif;letter-spacing:.04em}
+.subdate{margin-top:6pt;font-size:7.7pt;color:#d6e4ea}.index{font-size:7pt;color:#f1d09b;margin-top:6pt;letter-spacing:.08em}
+.kpi-grid{display:grid;grid-template-columns:repeat(3,1fr) 1.15fr;padding:10pt 0 9pt;flex:none;border-bottom:.75pt solid #7f989b}
+.kpi-card{padding:0 10pt;min-width:0;border-left:.55pt solid #c8d4d3}
+.kpi-card:first-child{padding-left:0;border:0}.kpi-card:last-child{padding-right:0}
+.kpi-top,.kpi-val-row,.pulse-sent{display:flex;align-items:baseline;justify-content:space-between;gap:3pt}
+.kpi-top{font:600 7.3pt var(--sans);letter-spacing:.03em;white-space:nowrap;color:var(--muted)}
+.kpi-sub{font:400 6.6pt var(--sans);letter-spacing:0}
+.kpi-val-row,.pulse-sent{margin-top:3pt;height:14pt}
+.kpi-val{font:600 12.1pt Arial;letter-spacing:-.02em}.kpi-chg,.kpi-note{font-size:7.3pt}.up,.ps-pos{color:#006b60}.down,.ps-neg,.hl{color:#a13e27}
+.pulse-sent{font-size:7.7pt;line-height:14pt}.ps-sep{color:#b9c7cb}.dim-bar{display:none}
+.content-wrap{flex:1;min-height:0;padding:0;margin:9pt 0}
+.ib-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:21pt;align-items:start;position:relative}
+.ib-grid:before{position:absolute;content:'';left:50%;top:0;bottom:0;border-left:.55pt solid var(--rule)}
+.col-main,.ib-sidebar{min-width:0;font-size:var(--size)}
+.cat-group+.cat-group{margin-top:.67em}
+.sec-ribbon{display:flex;align-items:center;gap:7pt;height:1.96em;color:var(--teal);border-bottom:1pt solid #32766e}
+.sec-ribbon:before{content:'';height:.83em;width:2.3pt;background:#c49350}
+.sec-l{display:flex;align-items:baseline;gap:6pt;flex:1}
+.sec-zh{font:bold 1.15em var(--sans);letter-spacing:.1em}
+.sec-en{font:600 .72em Arial;letter-spacing:.105em;color:#54767a}
+.sec-cnt{font:italic 1em Georgia,serif;color:#587579}
+.entry{display:flex;gap:.58em;align-items:flex-start;padding:var(--gap) 0}
+.entry+.entry{border-top:.5pt solid var(--rule)}
+.entry-body{min-width:0;flex:1}
+.entry-num{font:italic 1.14em/1.28 Georgia,'Times New Roman',serif;color:#9d6b32;min-width:1.18em}
+.entry-title{font:700 1.11em/1.34 var(--sans);color:var(--ink);overflow-wrap:anywhere;letter-spacing:.005em}
+.entry-sum{font:400 1em/1.4 var(--sans);color:var(--text);margin-top:.15em;overflow-wrap:anywhere;text-align:justify}
+.entry-meta{display:flex;align-items:baseline;justify-content:space-between;gap:4pt;color:var(--muted);font-size:.8em;line-height:1.27;margin-top:.22em}
+.meta-l,.meta-r{display:flex;gap:.58em;align-items:baseline}.meta-l{min-width:0;overflow-wrap:anywhere}
+.meta-r,.tm-lbl,.ctry-pill{flex:none;color:#516574}.ctry-pill{font-weight:700;color:var(--teal)}
+.b-shock{color:#a3432a;font-weight:bold}.b-pos,.b-neg{color:#667983}
+.entry-ents{font-size:.81em;color:var(--teal);margin-top:.26em}.ent-tag{margin-right:.9em}
+.single .ib-grid{display:block}.single .ib-grid:before,.single .ib-sidebar{display:none}
+.single .entry-body{display:grid;grid-template-columns:1fr 112pt;column-gap:12pt}
+.single .entry-title,.single .entry-sum,.single .entry-ents{grid-column:1}
+.single .entry-meta{grid-column:2;grid-row:1/4;display:block;text-align:right;margin:0}
+.single .src-lbl{width:100%;line-height:1.4}.single .sep{display:none}.single .meta-l,.single .meta-r{justify-content:flex-end;flex-wrap:wrap;gap:2pt 4pt}.single .meta-r{margin-top:1pt}.single .meta-l{row-gap:1pt}
+.single .entry-num{font-size:1.4em;line-height:1.1}
+.cov-card{margin-top:16pt;display:grid;grid-template-columns:repeat(7,1fr);gap:8pt;background:#f1f5f3;padding:12pt 14pt}
+.cov-head{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;font-size:9pt;color:var(--teal);font-weight:bold}
+.cov-en{font:600 7pt Arial;letter-spacing:.14em}
+.cov-row{display:grid;grid-template-columns:1fr auto;align-items:center;gap:5pt;font-size:8pt}
+.cov-track{grid-column:1/-1;grid-row:2;height:3pt;background:#d8e1df}.cov-fill{display:block;height:100%;background:var(--teal)!important}
+.cov-num{font:bold 10pt Arial}
+.foot{flex:none;display:flex;justify-content:space-between;align-items:center;gap:7pt;border-top:1.1pt solid var(--navy);padding-top:6pt;font-size:7.2pt;color:var(--muted)}
+.foot strong{color:var(--navy)}.foot a{color:var(--teal);font-weight:600}.folio{font:600 8pt var(--sans)}
+.empty-box{border-top:1pt solid var(--teal);padding:22pt 0}.empty-box p{font-size:15pt;margin:14pt 0}.empty-box .empty-sub{font-size:10pt;color:var(--muted)}
+.empty-kicker{font-size:8pt;color:var(--teal);letter-spacing:.12em}
+</style></head>
+    <body><div class="sheet tier-dense" id="sheetRoot" data-page="1">
+    <header class="ib-banner" aria-label="越南国别动态每日简报">
+      <svg class="plate" viewBox="0 0 404 96" aria-hidden="true">
+    <g fill="none" stroke="#285267" stroke-width=".40"><path d="M0 90 C95 14 148 126 238 51.0 S340 24 404 14"/><path d="M0 90 C95 17 148 122 238 49.25 S340 26 404 14"/><path d="M0 90 C95 20 148 118 238 47.5 S340 28 404 14"/><path d="M0 90 C95 23 148 114 238 45.75 S340 30 404 14"/><path d="M0 90 C95 26 148 110 238 44.0 S340 32 404 14"/><path d="M0 90 C95 29 148 106 238 42.25 S340 34 404 14"/><path d="M0 90 C95 32 148 102 238 40.5 S340 36 404 14"/><path d="M0 90 C95 35 148 98 238 38.75 S340 38 404 14"/><path d="M0 90 C95 38 148 94 238 37.0 S340 40 404 14"/><path d="M0 90 C95 41 148 90 238 35.25 S340 42 404 14"/><path d="M0 90 C95 44 148 86 238 33.5 S340 44 404 14"/><path d="M0 90 C95 47 148 82 238 31.75 S340 46 404 14"/><path d="M0 90 C95 50 148 78 238 30.0 S340 48 404 14"/><path d="M0 90 C95 53 148 74 238 28.25 S340 50 404 14"/><path d="M0 90 C95 56 148 70 238 26.5 S340 52 404 14"/><path d="M0 90 C95 59 148 66 238 24.75 S340 54 404 14"/><path d="M0 90 C95 62 148 62 238 23.0 S340 56 404 14"/><path d="M0 90 C95 65 148 58 238 21.25 S340 58 404 14"/><path d="M0 90 C95 68 148 54 238 19.5 S340 60 404 14"/><path d="M0 90 C95 71 148 50 238 17.75 S340 62 404 14"/><path d="M0 90 C95 74 148 46 238 16.0 S340 64 404 14"/><path d="M0 90 C95 77 148 42 238 14.25 S340 66 404 14"/><path d="M0 90 C95 80 148 38 238 12.5 S340 68 404 14"/><path d="M0 90 C95 83 148 34 238 10.75 S340 70 404 14"/><path d="M0 90 C95 86 148 30 238 9.0 S340 72 404 14"/><path d="M0 90 C95 89 148 26 238 7.25 S340 74 404 14"/></g>
+    <g transform="translate(113 3)">
+    <circle cx="90" cy="45" r="39" fill="none" stroke="#51727d" stroke-width=".6" stroke-dasharray="1 3"/>
+    <circle cx="90" cy="45" r="52" fill="none" stroke="#40616c" stroke-width=".4"/>
+    <path d="M80.8,76.0 80.9,76.9 80.7,77.5 80.6,78.0 80.2,76.8 79.8,76.3 80.4,75.8 80.8,76.0ZM101.7,14.2 100.8,14.3 100.3,14.8 99.9,15.0 99.3,15.2 98.7,15.4 98.5,15.9 98.5,16.3 98.4,16.7 97.4,17.3 96.9,17.0 96.4,17.2 95.9,17.3 95.5,17.3 95.0,17.0 95.1,18.1 95.2,18.5 94.1,19.7 94.2,20.4 93.9,21.0 93.3,21.4 92.0,22.6 91.5,22.7 91.1,22.9 90.1,24.9 90.1,25.5 90.0,26.0 90.0,26.5 89.6,27.4 89.2,27.8 89.1,28.3 89.7,29.4 90.1,30.1 90.3,30.5 90.5,30.9 91.5,31.9 91.9,32.3 92.4,32.5 93.3,33.4 93.8,34.0 93.6,34.4 93.7,35.2 93.0,35.0 93.9,35.6 95.1,37.2 96.1,38.0 97.1,38.9 97.4,39.8 98.4,40.4 99.4,41.2 99.7,41.6 100.3,42.1 100.8,42.6 100.9,43.0 101.5,43.0 102.0,43.0 102.3,43.5 102.7,43.9 102.9,44.3 103.3,44.6 103.9,45.5 104.2,46.1 104.9,47.1 105.4,47.7 105.8,48.0 106.2,48.3 106.6,49.4 106.8,50.3 107.3,51.5 107.6,51.9 107.6,52.8 107.9,53.8 108.2,54.4 108.3,55.1 108.5,55.6 108.8,56.7 108.7,57.2 108.5,56.7 108.5,58.2 108.7,59.0 108.6,59.9 109.2,61.3 109.4,61.7 109.4,63.0 109.5,63.7 109.2,63.3 109.0,62.8 108.6,63.1 108.3,63.4 108.8,64.8 108.3,64.7 108.3,66.6 108.5,67.1 108.5,67.5 108.3,67.0 108.1,67.5 108.0,67.9 108.2,68.3 108.1,68.9 107.4,69.3 107.3,70.0 107.1,70.7 106.2,70.8 105.6,71.5 104.8,71.7 104.1,72.3 103.3,72.9 102.8,73.0 102.3,73.1 101.8,74.1 101.0,74.2 99.5,75.0 99.0,75.4 98.5,75.6 97.9,75.9 97.5,75.5 97.0,75.4 96.7,75.0 96.6,74.6 96.3,75.7 96.0,76.0 95.5,75.7 95.0,75.2 94.4,75.5 94.9,75.6 95.3,76.0 95.2,76.5 94.6,76.5 93.8,76.4 94.4,76.8 95.0,77.1 95.3,77.5 95.0,77.8 94.7,78.2 94.6,78.7 94.1,78.9 93.5,78.5 91.9,76.9 92.1,77.3 93.9,79.1 94.2,79.7 94.0,80.3 93.7,80.6 93.2,80.6 92.2,79.9 90.7,78.3 90.2,78.1 91.7,79.9 92.0,80.4 92.2,80.9 92.0,81.5 88.5,83.2 87.9,83.9 87.5,84.8 86.8,85.3 86.4,85.7 85.2,86.0 84.6,85.9 85.2,85.1 84.8,84.8 84.8,82.7 85.0,80.3 85.3,79.2 85.7,78.9 86.3,78.7 86.3,78.2 85.9,77.8 85.1,77.5 84.7,77.0 84.0,77.2 83.6,76.6 83.2,76.2 82.7,75.8 83.2,75.6 83.5,75.3 84.1,75.2 84.8,75.2 85.3,74.9 85.7,74.5 86.0,74.2 86.0,73.6 85.9,73.2 86.7,73.1 87.3,73.3 87.9,72.9 88.9,72.7 89.5,72.6 90.1,73.0 90.4,73.3 90.8,73.2 91.7,73.7 91.8,73.0 92.0,72.5 91.7,72.1 90.6,71.2 90.4,70.5 90.4,69.9 90.3,69.5 90.3,69.0 90.7,68.9 91.2,68.4 91.7,68.4 92.4,68.6 93.0,68.8 93.3,68.5 93.4,67.5 93.8,67.2 94.5,67.2 94.9,67.1 95.2,66.7 96.1,66.6 96.8,66.0 97.3,65.5 98.0,65.2 98.6,65.6 99.2,65.0 99.4,64.6 99.4,64.0 99.4,63.1 99.2,62.4 99.1,61.8 99.0,61.3 99.4,60.2 99.7,59.0 99.3,57.8 99.0,56.9 98.6,55.9 98.3,55.5 98.4,54.2 98.9,53.4 99.1,52.9 99.3,52.3 99.2,51.4 99.2,50.8 99.1,50.2 99.6,49.7 99.9,49.3 100.0,48.9 99.5,48.2 98.9,47.8 98.3,47.2 98.0,46.9 97.7,46.6 97.5,46.2 97.5,45.7 98.4,45.2 98.7,44.8 98.4,44.4 97.6,44.0 96.9,43.2 96.5,43.1 96.1,42.8 95.7,41.9 95.1,42.3 94.6,42.1 94.3,41.5 94.0,40.2 93.8,39.5 93.4,39.2 92.9,38.4 92.6,38.0 91.2,36.9 90.6,36.3 90.0,35.7 89.5,35.1 89.2,34.6 89.0,34.1 88.6,33.3 88.2,32.8 87.6,32.6 86.7,31.8 86.4,31.4 86.3,30.9 86.4,30.5 86.6,30.1 85.8,29.6 84.3,29.2 83.7,28.9 83.2,28.5 82.8,28.2 81.0,27.1 80.5,26.9 80.0,26.6 79.9,26.2 80.6,25.8 80.7,25.0 80.5,24.5 81.1,24.4 81.8,24.3 83.4,24.7 84.4,23.9 84.7,23.5 84.8,23.1 85.4,22.5 85.2,21.6 84.8,21.4 84.2,21.4 84.0,21.0 83.8,20.5 83.1,20.3 82.6,20.2 83.0,19.6 83.5,19.2 83.3,18.8 82.9,18.5 82.3,18.0 81.5,17.5 81.0,17.3 79.8,17.8 79.3,18.1 78.9,18.6 78.5,18.7 78.1,18.5 77.6,18.3 76.2,17.9 75.7,17.6 74.5,15.9 74.4,15.2 74.5,14.6 74.6,14.2 74.9,13.5 74.7,13.1 74.3,12.9 74.1,12.5 73.9,13.1 73.5,13.3 73.2,12.7 73.0,12.3 72.4,11.7 72.1,11.3 71.4,10.5 70.8,9.9 70.5,9.4 71.0,8.9 71.4,8.4 71.8,7.9 72.0,7.5 72.5,7.4 73.0,7.6 73.6,7.9 74.2,8.2 74.4,8.6 74.8,8.9 75.5,8.7 75.9,8.2 76.2,7.9 76.5,7.5 76.9,7.2 77.6,8.2 78.2,7.4 80.0,8.5 80.4,8.2 80.5,7.8 80.7,7.3 81.2,7.0 81.7,7.2 82.1,7.5 83.3,7.0 83.8,6.9 84.4,6.7 84.7,6.4 84.8,5.9 84.9,5.4 85.3,5.0 85.8,4.8 86.8,4.4 87.1,4.1 87.7,4.2 88.2,4.6 88.6,5.2 89.5,5.8 90.0,6.1 90.6,6.3 91.1,6.1 91.5,6.1 91.9,6.1 92.5,6.6 92.9,6.7 93.5,6.5 94.0,6.4 94.5,6.6 95.3,7.1 95.1,7.5 94.9,7.9 94.5,8.2 94.1,8.7 94.0,9.3 94.3,9.7 94.6,10.1 94.7,10.7 94.7,11.4 95.4,11.6 95.8,11.7 96.3,11.9 96.6,12.4 97.4,13.0 97.9,13.1 98.4,13.6 98.8,13.5 99.9,13.6 100.5,13.4 101.3,13.9 101.7,14.2ZM94.4,85.4 94.7,85.0 94.4,85.4ZM97.4,75.9 96.9,76.3 97.3,75.8ZM95.8,18.1 95.4,17.9 95.4,17.4 95.7,17.8ZM99.7,15.8 98.9,16.5 98.9,15.7 99.5,15.8ZM99.3,17.4 98.6,17.6 99.0,17.3 99.3,17.0ZM96.6,18.4 96.0,18.0 96.7,17.9 96.7,18.4Z" fill="#d9b77a" stroke="#f8deae" stroke-width=".36" stroke-linejoin="round"/>
+    </g></svg>
+      <div class="bn-left">
+        <div class="bn-kicker" title="MORNING RESEARCH NOTE"><svg viewBox="0 0 21 16" fill="#edc787"><path d="M0 15L6 1H10L4 15ZM6 15L12 1H16L10 15ZM12 15L16 6L20 15Z"/></svg>
+          东盟国别简报 <small>ASEAN DAILY</small></div>
+        <h1 class="bn-title">越南<small>VIETNAM</small></h1>
       </div>
-      <div class="bn-right">
-        <div class="bn-date">2026年12月22日 星期二 · 15:08 (UTC+8)</div>
-        <div class="bn-meta">
-          <span>ISSUE 20261222</span>
-          <span>·</span>
-          <span>每日国别简报</span>
-          <a class="banner-pill" href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/" target="_blank" rel="noopener noreferrer">在线交互终端 ↗</a>
-        </div>
+      <div class="bn-right"><div class="issue">2026.12.22</div>
+        <div class="subdate">星期二　15:08 北京时间</div>
+        <div class="index" title="每日国别简报">第 20261222 期</div>
       </div>
     </header>
-    <div class="ib-banner-accent"></div>
-
-    <section class="kpi-grid"><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">USD / VND</span><span class="kpi-sub">VCB 卖出</span></div><div class="kpi-val-row"><span class="kpi-val">26,280.00</span><span class="kpi-chg up">+0.11%</span></div></div><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">CNY / VND</span><span class="kpi-sub">VCB 卖出</span></div><div class="kpi-val-row"><span class="kpi-val">3,952.82</span><span class="kpi-chg up">+0.09%</span></div></div><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">EUR / VND</span><span class="kpi-sub">VCB 卖出</span></div><div class="kpi-val-row"><span class="kpi-val">28,628.11</span><span class="kpi-chg down">-0.06%</span></div></div><div class="kpi-card kpi-pulse"><div class="kpi-top"><span class="kpi-lbl pulse-lbl">RESEARCH PULSE</span><span class="kpi-sub">精选 <strong>24</strong> · <span class="hl">◆4</span></span></div><div class="pulse-sent"><span class="ps-pos">偏多 19</span><span class="ps-sep">·</span><span class="ps-neg">偏空 2</span><span class="ps-sep">·</span><span class="ps-neu">中性 3</span></div><div class="dim-bar"><span class="bar-seg" style="width:20.83%;background:#991B1B"></span><span class="bar-seg" style="width:25.00%;background:#1D4ED8"></span><span class="bar-seg" style="width:8.33%;background:#B45309"></span><span class="bar-seg" style="width:12.50%;background:#6D28D9"></span><span class="bar-seg" style="width:8.33%;background:#047857"></span><span class="bar-seg" style="width:16.67%;background:#0E7490"></span><span class="bar-seg" style="width:8.33%;background:#334155"></span></div></div></section>
-
-    <main class="content-wrap" id="contentWrap">
-      <div class="ib-grid" id="briefGrid"><div class="col-main" id="colLeft"><div class="col-title-bar main-title-bar"><span class="col-kicker main-kicker">POLITICS, ECONOMY &amp; CORE DYNAMICS</span><span class="col-zh">核心政经动态</span></div><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#1D4ED8"><span class="sec-l"><span class="sec-zh">经济：发展、产业、财税、金融与贸易</span><span class="sec-en">ECONOMY, FINANCE &amp; TRADE</span></span><span class="sec-cnt">6</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">01</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">VnExpress 越文财经 等2家</span><span class="sep">·</span><span class="tm-lbl">12-22 08:08</span></span><span class="meta-r"><span class="b-shock">◆高冲击</span><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-22.html#read-6d91ecaf4004ac76" target="_blank" rel="noopener noreferrer">越南改革开放40年经济腾飞</a></h3><p class="entry-sum">越南在改革开放40年后经济取得了巨大进步，从一个落后的国家跃升为亚洲前12大经济体之一。</p></div></article><article class="entry"><div class="entry-num">02</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Vietnam.vn</span><span class="sep">·</span><span class="tm-lbl">12-22 07:08</span></span><span class="meta-r"><span class="b-shock">◆高冲击</span><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-22.html#read-48474e04e21728bf" target="_blank" rel="noopener noreferrer">越南进出口总额首次突破1万亿美元大关</a></h3><p class="entry-sum">越南进出口总额首次突破1万亿美元大关，具体细节与最新进展请查阅原文报道。</p></div></article><article class="entry"><div class="entry-num">03</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">VietnamNet 财经</span><span class="sep">·</span><span class="tm-lbl">12-22 14:52</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-22.html#read-289957eefa3ecf72" target="_blank" rel="noopener noreferrer">黄金价格从历史高位回落，2027年能否收复失地？</a></h3><p class="entry-sum">2026年1月黄金价格曾突破5500美元/盎司，但年末回落至3500美元，跌幅近35%。市场分析认为，利率上升、美元走强和投资者需求变化导致黄金价格波动。</p></div></article><article class="entry"><div class="entry-num">04</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Nikkei Asia</span><span class="sep">·</span><span class="tm-lbl">12-22 14:00</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-22.html#read-fb8e04f1cb004dd0" target="_blank" rel="noopener noreferrer">越南沃尔沃经销商收购谷歌搜索竞争对手Coc Coc</a></h3><p class="entry-sum">越南沃尔沃经销商收购了谷歌搜索竞争对手Coc Coc。</p></div></article><article class="entry"><div class="entry-num">05</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Reuters 等2家</span><span class="sep">·</span><span class="tm-lbl">12-22 12:17</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-22.html#read-27db3c5103438e18" target="_blank" rel="noopener noreferrer">越南2030年能源安全战略目标90天石油储备</a></h3><p class="entry-sum">越南计划在2030年前实现90天的石油储备，以增强能源安全。</p></div></article><article class="entry"><div class="entry-num">06</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Bloomberg</span><span class="sep">·</span><span class="tm-lbl">12-22 00:00</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-22.html#read-112bdc8bf8a99ecc" target="_blank" rel="noopener noreferrer">越南明年将投资56亿美元用于电力基础设施</a></h3><p class="entry-sum">越南国家电力公司计划明年投资146.6万亿越南盾（约56亿美元）以扩大电力基础设施，以满足快速增长的电力需求。</p></div></article></div></section><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#6D28D9"><span class="sec-l"><span class="sec-zh">社会：教育、医疗、民生与公共安全</span><span class="sec-en">SOCIETY, LIVELIHOOD &amp; SAFETY</span></span><span class="sec-cnt">3</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">07</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Vietnam.vn</span><span class="sep">·</span><span class="tm-lbl">12-22 13:02</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-22.html#read-fd034e4bd1769b92" target="_blank" rel="noopener noreferrer">苏林出席河内教育天才高中成立60周年纪念仪式</a></h3><p class="entry-sum">苏林出席河内教育天才高中成立60周年纪念仪式，强调教育对国家发展的重要性。</p></div></article><article class="entry"><div class="entry-num">08</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">VnExpress 综合新闻</span><span class="sep">·</span><span class="tm-lbl">12-22 12:37</span></span><span class="meta-r"><span class="b-neg">偏空</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-22.html#read-75af026ad768feea" target="_blank" rel="noopener noreferrer">胡志明市警方调查毒品案件，700多人受调查</a></h3><p class="entry-sum">胡志明市警方在Aplus Saigon酒吧突击检查后，对700多人进行刑事调查，另有400多人受到行政处分或被送往强制戒毒中心。</p></div></article><article class="entry"><div class="entry-num">09</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">VnExpress 越文时政社会</span><span class="sep">·</span><span class="tm-lbl">12-22 12:10</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-22.html#read-a1f3dd54c3661f3e" target="_blank" rel="noopener noreferrer">胡志明市批准近7000亿资金建设南部高架路</a></h3><p class="entry-sum">胡志明市批准近7000亿资金建设南部高架路，具体细节与最新进展请查阅原文报道。</p></div></article></div></section><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#047857"><span class="sec-l"><span class="sec-zh">生态：环保、污染治理与绿色发展</span><span class="sec-en">ECOLOGY &amp; GREEN DEVELOPMENT</span></span><span class="sec-cnt">2</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">10</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Dan Tri 财经</span><span class="sep">·</span><span class="tm-lbl">12-22 10:23</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-22.html#read-adadd958e1da70e4" target="_blank" rel="noopener noreferrer">银行降低贷款利率以支持绿色企业</a></h3><p class="entry-sum">银行降低贷款利率以支持绿色企业，越南需要大量投资以适应气候变化，提升抗灾能力并减少排放。</p></div></article><article class="entry"><div class="entry-num">11</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">VnExpress 综合新闻</span><span class="sep">·</span><span class="tm-lbl">12-22 14:40</span></span><span class="meta-r"><span class="b-neg">偏空</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-22.html#read-803070f050101351" target="_blank" rel="noopener noreferrer">湄公河三角洲农民因追求榴莲而付出代价</a></h3><p class="entry-sum">湄公河三角洲农民阮文贵投资数亿越南盾种植榴莲，但因多次失败而损失300亿越南盾。</p></div></article></div></section><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#334155"><span class="sec-l"><span class="sec-zh">军事：国防建设与防务安全</span><span class="sec-en">DEFENSE &amp; MILITARY</span></span><span class="sec-cnt">2</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">12</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">VnExpress 越文时政社会</span><span class="sep">·</span><span class="tm-lbl">12-22 06:00</span></span><span class="meta-r"><span class="b-shock">◆高冲击</span><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-22.html#read-eb6447649f4c58cc" target="_blank" rel="noopener noreferrer">越南首次展出自行火炮系统</a></h3><p class="entry-sum">越南首次展出自行火炮系统PNA-2，该系统由越南研究院和Z115工厂研发，使用热压弹药，具有新的作战能力。</p></div></article><article class="entry"><div class="entry-num">13</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Vietnam.vn</span><span class="sep">·</span><span class="tm-lbl">12-22 12:25</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-22.html#read-78a107a103ca4dcc" target="_blank" rel="noopener noreferrer">贺军节，胡志明市警方祝贺人民军军事指挥</a></h3><p class="entry-sum">胡志明市警方在军节之际，祝贺人民军军事指挥。</p></div></article></div></section></div><aside class="ib-sidebar" id="colRight"><div class="col-title-bar"><span class="col-kicker">SECTORAL &amp; EXTERNAL BRIEFING</span><span class="col-zh">分领域动态全览</span></div><section class="cat-group"><div class="sec-ribbon side-ribbon" style="border-left-color:#991B1B"><span class="sec-l"><span class="sec-zh">政治</span><span class="sec-en">POLITICS, LAW &amp; GOVERNANCE</span></span><span class="sec-cnt">5</span></div><div class="cat-entries"><article class="entry"><div class="entry-num side-num">14</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">越南政府新闻网 等2家</span><span class="sep">·</span><span class="tm-lbl">12-22 12:41</span></span><span class="meta-r"><span class="b-shock">◆高冲击</span><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-22.html#read-98c7ae984002e28a" target="_blank" rel="noopener noreferrer">陈锦秀会见王沪宁，讨论党建与国家发展</a></h3><p class="entry-sum">越共中央书记处常务书记陈锦秀会见中国全国政协主席王沪宁，讨论了越共十四大决议的落实情况及党建和国家发展问题。</p></div></article><article class="entry"><div class="entry-num side-num">15</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Vietnam.vn</span><span class="sep">·</span><span class="tm-lbl">12-22 13:12</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-22.html#read-6dbfeb3202cd7b12" target="_blank" rel="noopener noreferrer">机构改革突破：为越南能源业开辟新发展机会</a></h3><p class="entry-sum">越南在机构改革方面取得突破，为能源业带来新的发展机遇。</p></div></article><article class="entry"><div class="entry-num side-num">16</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">English</span><span class="sep">·</span><span class="tm-lbl">12-22 07:43</span></span><span class="meta-r"></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-22.html#read-2a6fb298450872ac" target="_blank" rel="noopener noreferrer">越南新宗教法扩大对教堂的国家监管</a></h3><p class="entry-sum">越南新宗教法扩大了对教堂的国家监管，旨在加强对宗教活动的管理。</p></div></article><article class="entry"><div class="entry-num side-num">17</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">VietnamNet 政治</span><span class="sep">·</span><span class="tm-lbl">12-22 06:42</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-22.html#read-e1ecc2a62ec06fa6" target="_blank" rel="noopener noreferrer">40年革新之路：从赤脚卖农产品到无人机送货</a></h3><p class="entry-sum">40年来，越南从一个贫穷落后的国家发展成为经济规模不断扩大的国家，国际地位和声誉不断提高。</p></div></article><article class="entry"><div class="entry-num side-num">18</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Báo VietNamNet</span><span class="sep">·</span><span class="tm-lbl">12-22 00:21</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-22.html#read-717c07beecb2206a" target="_blank" rel="noopener noreferrer">越南-欧盟投资保护协定获进一步批准</a></h3><p class="entry-sum">越南-欧盟投资保护协定的批准进程取得进一步进展。</p></div></article></div></section><section class="cat-group"><div class="sec-ribbon side-ribbon" style="border-left-color:#B45309"><span class="sec-l"><span class="sec-zh">文化</span><span class="sec-en">CULTURE, HERITAGE &amp; SPORTS</span></span><span class="sec-cnt">2</span></div><div class="cat-entries"><article class="entry"><div class="entry-num side-num">19</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Vietnam+ (VietnamPlus)</span><span class="sep">·</span><span class="tm-lbl">12-22 10:10</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-22.html#read-3863bac08bc05936" target="_blank" rel="noopener noreferrer">越南与新加坡文化、社会合作途径</a></h3><p class="entry-sum">探讨越南与新加坡在文化和社会领域的合作途径。</p></div></article><article class="entry"><div class="entry-num side-num">20</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">越南政府新闻网</span><span class="sep">·</span><span class="tm-lbl">12-22 12:23</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-22.html#read-ebcbcc14f995bc26" target="_blank" rel="noopener noreferrer">《山水同鸣》中越友好音乐会在河内举行</a></h3><p class="entry-sum">《山水同鸣》中越友好音乐会在河内举行，汇聚了来自还剑湖剧院、中国国家大剧院以及越南国家音乐学院的艺术家同台献艺，旨在促进两国文化交流和友好关系。</p></div></article></div></section><section class="cat-group"><div class="sec-ribbon side-ribbon" style="border-left-color:#0E7490"><span class="sec-l"><span class="sec-zh">对外外交</span><span class="sec-en">FOREIGN AFFAIRS &amp; COOPERATION</span></span><span class="sec-cnt">4</span></div><div class="cat-entries"><article class="entry"><div class="entry-num side-num">21</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Vietnam.vn</span><span class="sep">·</span><span class="tm-lbl">12-22 12:11</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-22.html#read-3aa1187e8c3fd0e0" target="_blank" rel="noopener noreferrer">越南国会代表团访问文莱</a></h3><p class="entry-sum">越南国会代表团访问文莱并开展工作。</p></div></article><article class="entry"><div class="entry-num side-num">22</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Powerline Magazine</span><span class="sep">·</span><span class="tm-lbl">12-22 05:43</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-22.html#read-760f048273507b56" target="_blank" rel="noopener noreferrer">越南与老挝签署3280兆瓦太阳能项目谅解备忘录</a></h3><p class="entry-sum">越南与老挝签署谅解备忘录，计划在老挝阿塔普省开发3280兆瓦太阳能项目，预计投资30亿美元。</p></div></article><article class="entry"><div class="entry-num side-num">23</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">happyvietnam.vnanet</span><span class="sep">·</span><span class="tm-lbl">12-22 01:45</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-22.html#read-fe812d82014e97b6" target="_blank" rel="noopener noreferrer">越南与柬埔寨友谊年2027</a></h3><p class="entry-sum">苏林总书记强调进一步加强政治互信，并将承诺和协议转化为具体行动，经济互联互通被列为优先事项。</p></div></article><article class="entry"><div class="entry-num side-num">24</div><div class="entry-body"><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Vietnam News Agency</span><span class="sep">·</span><span class="tm-lbl">12-22 00:00</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-22.html#read-7b4a40bf933d5696" target="_blank" rel="noopener noreferrer">越南与俄罗斯合作取得实质性进展</a></h3><p class="entry-sum">越南与俄罗斯在2026年举行了一系列高层交流活动，旨在推动双边关系发展。</p></div></article></div></section></aside></div>
-    </main>
-
+    <section class="kpi-grid"><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">USD / VND</span><span class="kpi-sub">VCB 卖出</span></div><div class="kpi-val-row"><span class="kpi-val">26,280.00</span><span class="kpi-chg up">+0.11%</span></div></div><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">CNY / VND</span><span class="kpi-sub">VCB 卖出</span></div><div class="kpi-val-row"><span class="kpi-val">3,952.82</span><span class="kpi-chg up">+0.09%</span></div></div><div class="kpi-card"><div class="kpi-top"><span class="kpi-lbl">EUR / VND</span><span class="kpi-sub">VCB 卖出</span></div><div class="kpi-val-row"><span class="kpi-val">28,628.11</span><span class="kpi-chg down">-0.06%</span></div></div><div class="kpi-card kpi-pulse"><div class="kpi-top"><span class="kpi-lbl pulse-lbl">本期精选</span><span class="kpi-sub"><strong>24 条</strong> · 高冲击 4</span></div><div class="pulse-sent"><span class="ps-pos">偏多 19</span><span class="ps-sep">·</span><span class="ps-neg">偏空 2</span><span class="ps-sep">·</span><span class="ps-neu">中性 3</span></div></div></section>
+    <main class="content-wrap" id="contentWrap"><div class="ib-grid" id="briefGrid"><div class="col-main" id="colLeft"><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#991B1B"><span class="sec-l"><span class="sec-zh">政治</span><span class="sec-en" title="POLITICS, LAW &amp; GOVERNANCE">POLITICS</span></span><span class="sec-cnt">5</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">01</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-22.html#read-98c7ae984002e28a" target="_blank" rel="noopener noreferrer">陈锦秀会见王沪宁，讨论党建与国家发展</a></h3><p class="entry-sum">越共中央书记处常务书记陈锦秀会见中国全国政协主席王沪宁，讨论了越共十四大决议的落实情况及党建和国家发展问题。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">越南政府新闻网 等2家</span><span class="sep">·</span><span class="tm-lbl">12:41</span></span><span class="meta-r"><span class="b-shock">高冲击候选</span><span class="b-pos">偏多</span></span></div></div></article><article class="entry"><div class="entry-num">02</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-22.html#read-6dbfeb3202cd7b12" target="_blank" rel="noopener noreferrer">机构改革突破：为越南能源业开辟新发展机会</a></h3><p class="entry-sum">越南在机构改革方面取得突破，为能源业带来新的发展机遇。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Vietnam.vn</span><span class="sep">·</span><span class="tm-lbl">13:12</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div></div></article><article class="entry"><div class="entry-num">03</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-22.html#read-2a6fb298450872ac" target="_blank" rel="noopener noreferrer">越南新宗教法扩大对教堂的国家监管</a></h3><p class="entry-sum">越南新宗教法扩大了对教堂的国家监管，旨在加强对宗教活动的管理。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">English</span><span class="sep">·</span><span class="tm-lbl">07:43</span></span><span class="meta-r"></span></div></div></article><article class="entry"><div class="entry-num">04</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-22.html#read-e1ecc2a62ec06fa6" target="_blank" rel="noopener noreferrer">40年革新之路：从赤脚卖农产品到无人机送货</a></h3><p class="entry-sum">40年来，越南从一个贫穷落后的国家发展成为经济规模不断扩大的国家，国际地位和声誉不断提高。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">VietnamNet 政治</span><span class="sep">·</span><span class="tm-lbl">06:42</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div></div></article><article class="entry"><div class="entry-num">05</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-22.html#read-717c07beecb2206a" target="_blank" rel="noopener noreferrer">越南-欧盟投资保护协定获进一步批准</a></h3><p class="entry-sum">越南-欧盟投资保护协定的批准进程取得进一步进展。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Báo VietNamNet</span><span class="sep">·</span><span class="tm-lbl">00:21</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div></div></article></div></section><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#6D28D9"><span class="sec-l"><span class="sec-zh">社会</span><span class="sec-en" title="SOCIETY, LIVELIHOOD &amp; SAFETY">SOCIETY</span></span><span class="sec-cnt">3</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">06</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-22.html#read-fd034e4bd1769b92" target="_blank" rel="noopener noreferrer">苏林出席河内教育天才高中成立60周年纪念仪式</a></h3><p class="entry-sum">苏林出席河内教育天才高中成立60周年纪念仪式，强调教育对国家发展的重要性。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Vietnam.vn</span><span class="sep">·</span><span class="tm-lbl">13:02</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div></div></article><article class="entry"><div class="entry-num">07</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-22.html#read-75af026ad768feea" target="_blank" rel="noopener noreferrer">胡志明市警方调查毒品案件，700多人受调查</a></h3><p class="entry-sum">胡志明市警方在Aplus Saigon酒吧突击检查后，对700多人进行刑事调查，另有400多人受到行政处分或被送往强制戒毒中心。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">VnExpress 综合新闻</span><span class="sep">·</span><span class="tm-lbl">12:37</span></span><span class="meta-r"><span class="b-neg">偏空</span></span></div></div></article><article class="entry"><div class="entry-num">08</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-22.html#read-a1f3dd54c3661f3e" target="_blank" rel="noopener noreferrer">胡志明市批准近7000亿资金建设南部高架路</a></h3><p class="entry-sum">胡志明市批准近7000亿资金建设南部高架路，具体细节与最新进展请查阅原文报道。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">VnExpress 越文时政社会</span><span class="sep">·</span><span class="tm-lbl">12:10</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div></div></article></div></section><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#047857"><span class="sec-l"><span class="sec-zh">生态</span><span class="sec-en" title="ECOLOGY &amp; GREEN DEVELOPMENT">ENVIRONMENT</span></span><span class="sec-cnt">2</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">09</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-22.html#read-adadd958e1da70e4" target="_blank" rel="noopener noreferrer">银行降低贷款利率以支持绿色企业</a></h3><p class="entry-sum">银行降低贷款利率以支持绿色企业，越南需要大量投资以适应气候变化，提升抗灾能力并减少排放。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Dan Tri 财经</span><span class="sep">·</span><span class="tm-lbl">10:23</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div></div></article><article class="entry"><div class="entry-num">10</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-22.html#read-803070f050101351" target="_blank" rel="noopener noreferrer">湄公河三角洲农民因追求榴莲而付出代价</a></h3><p class="entry-sum">湄公河三角洲农民阮文贵投资数亿越南盾种植榴莲，但因多次失败而损失300亿越南盾。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">VnExpress 综合新闻</span><span class="sep">·</span><span class="tm-lbl">14:40</span></span><span class="meta-r"><span class="b-neg">偏空</span></span></div></div></article></div></section><section class="cat-group"><div class="sec-ribbon" style="border-left-color:#334155"><span class="sec-l"><span class="sec-zh">军事</span><span class="sec-en" title="DEFENSE &amp; MILITARY">DEFENCE</span></span><span class="sec-cnt">2</span></div><div class="cat-entries"><article class="entry"><div class="entry-num">11</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-22.html#read-eb6447649f4c58cc" target="_blank" rel="noopener noreferrer">越南首次展出自行火炮系统</a></h3><p class="entry-sum">越南首次展出自行火炮系统PNA-2，该系统由越南研究院和Z115工厂研发，使用热压弹药，具有新的作战能力。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">VnExpress 越文时政社会</span><span class="sep">·</span><span class="tm-lbl">06:00</span></span><span class="meta-r"><span class="b-shock">高冲击候选</span><span class="b-pos">偏多</span></span></div></div></article><article class="entry"><div class="entry-num">12</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-22.html#read-78a107a103ca4dcc" target="_blank" rel="noopener noreferrer">贺军节，胡志明市警方祝贺人民军军事指挥</a></h3><p class="entry-sum">胡志明市警方在军节之际，祝贺人民军军事指挥。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Vietnam.vn</span><span class="sep">·</span><span class="tm-lbl">12:25</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div></div></article></div></section></div><aside class="ib-sidebar" id="colRight"><section class="cat-group"><div class="sec-ribbon side-ribbon" style="border-left-color:#1D4ED8"><span class="sec-l"><span class="sec-zh">经济</span><span class="sec-en" title="ECONOMY, FINANCE &amp; TRADE">ECONOMY</span></span><span class="sec-cnt">6</span></div><div class="cat-entries"><article class="entry"><div class="entry-num side-num">13</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-22.html#read-6d91ecaf4004ac76" target="_blank" rel="noopener noreferrer">越南改革开放40年经济腾飞</a></h3><p class="entry-sum">越南在改革开放40年后经济取得了巨大进步，从一个落后的国家跃升为亚洲前12大经济体之一。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">VnExpress 越文财经 等2家</span><span class="sep">·</span><span class="tm-lbl">08:08</span></span><span class="meta-r"><span class="b-shock">高冲击候选</span><span class="b-pos">偏多</span></span></div></div></article><article class="entry"><div class="entry-num side-num">14</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-22.html#read-48474e04e21728bf" target="_blank" rel="noopener noreferrer">越南进出口总额首次突破1万亿美元大关</a></h3><p class="entry-sum">越南进出口总额首次突破1万亿美元大关，具体细节与最新进展请查阅原文报道。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Vietnam.vn</span><span class="sep">·</span><span class="tm-lbl">07:08</span></span><span class="meta-r"><span class="b-shock">高冲击候选</span><span class="b-pos">偏多</span></span></div></div></article><article class="entry"><div class="entry-num side-num">15</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-22.html#read-289957eefa3ecf72" target="_blank" rel="noopener noreferrer">黄金价格从历史高位回落，2027年能否收复失地？</a></h3><p class="entry-sum">2026年1月黄金价格曾突破5500美元/盎司，但年末回落至3500美元，跌幅近35%。市场分析认为，利率上升、美元走强和投资者需求变化导致黄金价格波动。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">VietnamNet 财经</span><span class="sep">·</span><span class="tm-lbl">14:52</span></span><span class="meta-r"></span></div></div></article><article class="entry"><div class="entry-num side-num">16</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-22.html#read-fb8e04f1cb004dd0" target="_blank" rel="noopener noreferrer">越南沃尔沃经销商收购谷歌搜索竞争对手Coc Coc</a></h3><p class="entry-sum">越南沃尔沃经销商收购了谷歌搜索竞争对手Coc Coc。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Nikkei Asia</span><span class="sep">·</span><span class="tm-lbl">14:00</span></span><span class="meta-r"></span></div></div></article><article class="entry"><div class="entry-num side-num">17</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-22.html#read-27db3c5103438e18" target="_blank" rel="noopener noreferrer">越南2030年能源安全战略目标90天石油储备</a></h3><p class="entry-sum">越南计划在2030年前实现90天的石油储备，以增强能源安全。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Reuters 等2家</span><span class="sep">·</span><span class="tm-lbl">12:17</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div></div></article><article class="entry"><div class="entry-num side-num">18</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-22.html#read-112bdc8bf8a99ecc" target="_blank" rel="noopener noreferrer">越南明年将投资56亿美元用于电力基础设施</a></h3><p class="entry-sum">越南国家电力公司计划明年投资146.6万亿越南盾（约56亿美元）以扩大电力基础设施，以满足快速增长的电力需求。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Bloomberg</span><span class="sep">·</span><span class="tm-lbl">00:00</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div></div></article></div></section><section class="cat-group"><div class="sec-ribbon side-ribbon" style="border-left-color:#B45309"><span class="sec-l"><span class="sec-zh">文化</span><span class="sec-en" title="CULTURE, HERITAGE &amp; SPORTS">CULTURE</span></span><span class="sec-cnt">2</span></div><div class="cat-entries"><article class="entry"><div class="entry-num side-num">19</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-22.html#read-3863bac08bc05936" target="_blank" rel="noopener noreferrer">越南与新加坡文化、社会合作途径</a></h3><p class="entry-sum">探讨越南与新加坡在文化和社会领域的合作途径。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Vietnam+ (VietnamPlus)</span><span class="sep">·</span><span class="tm-lbl">10:10</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div></div></article><article class="entry"><div class="entry-num side-num">20</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-22.html#read-ebcbcc14f995bc26" target="_blank" rel="noopener noreferrer">《山水同鸣》中越友好音乐会在河内举行</a></h3><p class="entry-sum">《山水同鸣》中越友好音乐会在河内举行，汇聚了来自还剑湖剧院、中国国家大剧院以及越南国家音乐学院的艺术家同台献艺，旨在促进两国文化交流和友好关系。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">越南政府新闻网</span><span class="sep">·</span><span class="tm-lbl">12:23</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div></div></article></div></section><section class="cat-group"><div class="sec-ribbon side-ribbon" style="border-left-color:#0E7490"><span class="sec-l"><span class="sec-zh">对外外交</span><span class="sec-en" title="FOREIGN AFFAIRS &amp; COOPERATION">DIPLOMACY</span></span><span class="sec-cnt">4</span></div><div class="cat-entries"><article class="entry"><div class="entry-num side-num">21</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-22.html#read-3aa1187e8c3fd0e0" target="_blank" rel="noopener noreferrer">越南国会代表团访问文莱</a></h3><p class="entry-sum">越南国会代表团访问文莱并开展工作。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Vietnam.vn</span><span class="sep">·</span><span class="tm-lbl">12:11</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div></div></article><article class="entry"><div class="entry-num side-num">22</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-22.html#read-760f048273507b56" target="_blank" rel="noopener noreferrer">越南与老挝签署3280兆瓦太阳能项目谅解备忘录</a></h3><p class="entry-sum">越南与老挝签署谅解备忘录，计划在老挝阿塔普省开发3280兆瓦太阳能项目，预计投资30亿美元。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Powerline Magazine</span><span class="sep">·</span><span class="tm-lbl">05:43</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div></div></article><article class="entry"><div class="entry-num side-num">23</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-22.html#read-fe812d82014e97b6" target="_blank" rel="noopener noreferrer">越南与柬埔寨友谊年2027</a></h3><p class="entry-sum">苏林总书记强调进一步加强政治互信，并将承诺和协议转化为具体行动，经济互联互通被列为优先事项。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">happyvietnam.vnanet</span><span class="sep">·</span><span class="tm-lbl">01:45</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div></div></article><article class="entry"><div class="entry-num side-num">24</div><div class="entry-body"><h3 class="entry-title"><a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/archive/2026-12-22.html#read-7b4a40bf933d5696" target="_blank" rel="noopener noreferrer">越南与俄罗斯合作取得实质性进展</a></h3><p class="entry-sum">越南与俄罗斯在2026年举行了一系列高层交流活动，旨在推动双边关系发展。</p><div class="entry-meta"><span class="meta-l"><span class="src-lbl">Vietnam News Agency</span><span class="sep">·</span><span class="tm-lbl">00:00</span></span><span class="meta-r"><span class="b-pos">偏多</span></span></div></div></article></div></section></aside></div></main>
     <footer class="foot">
-      <div class="foot-left">点击标题查看详情，译文以来源可用性为准 · 仅供内部研究参考 · 新闻内容与配图版权归原媒体所有</div>
-      <div class="foot-right"><a class="foot-link" href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/" target="_blank" rel="noopener noreferrer">luoshuqi0602-ux.github.io/vietnam-brief-test</a> · v2.4.0 · 1/1</div>
+      <div><strong>东盟国别简报</strong>　·　仅供内部研究</div>
+      <div>点击标题查看详情　 /　<a href="https://luoshuqi0602-ux.github.io/vietnam-brief-test/">在线阅读 ↗</a>　 ·　v2.5.0</div>
+      <div class="folio"><span class="page-tag">单页版 · 1/1</span></div>
     </footer>
-  </div>
-
-  <script>
-    (function fitAllSheets() {
-      function isOverflowing(wrap, grid, colL, colR) {
-        var avail = wrap.clientHeight;
-        if (avail <= 0) return false;
-        if (grid.scrollHeight > avail + 1) return true;
-        if (colL && colL.scrollHeight > avail + 1) return true;
-        if (colR && colR.scrollHeight > avail + 1) return true;
-        return false;
-      }
-
-      var sheets = document.querySelectorAll(".sheet");
-      for (var i = 0; i < sheets.length; i++) {
-        var sheet = sheets[i];
-        var wrap = sheet.querySelector(".content-wrap");
-        var grid = sheet.querySelector(".ib-grid");
-        if (!wrap || !grid) continue;
-        var colL = sheet.querySelector(".col-main");
-        var colR = sheet.querySelector(".ib-sidebar");
-
-        var scale = 1.0;
-        while (scale > 0.62 && isOverflowing(wrap, grid, colL, colR)) {
-          scale = Math.round((scale - 0.02) * 1000) / 1000;
-          sheet.style.setProperty("--fit", String(scale));
-        }
-        if (isOverflowing(wrap, grid, colL, colR)) {
-          sheet.classList.add("tight-clamp");
-          while (scale > 0.56 && isOverflowing(wrap, grid, colL, colR)) {
-            scale = Math.round((scale - 0.02) * 1000) / 1000;
-            sheet.style.setProperty("--fit", String(scale));
-          }
-        }
-        sheet.setAttribute("data-fit-scale", String(scale));
-      }
-    })();
-  </script>
-</body>
-</html>
+  </div><script>
+function compose(){
+ for(const page of document.querySelectorAll('.sheet')){
+  const wrap=page.querySelector('.content-wrap'), grid=page.querySelector('.ib-grid');
+  if(!grid)continue;
+  const cols=Array.from(grid.children).filter(c=>c.offsetWidth);
+  const limit=wrap.clientHeight-4, count=page.querySelectorAll('.entry').length;
+  const max=count<=6?14:count<=9?12.6:count<=13?11.6:11;
+  function choose(key,el,low,high,check){
+   for(let step=0;step<10;step++){
+    const mid=(high+low)/2;
+    el.style.setProperty(key,mid+'pt');
+    if(check())low=mid;else high=mid;
+   }
+   el.style.setProperty(key,low+'pt');return low;
+  }
+  cols.forEach(c=>c.style.removeProperty('--gap'));
+  page.style.setProperty('--gap',count<14?'4pt':'2.15pt');
+  const size=choose('--size',page,4,max,()=>grid.scrollHeight<=limit);
+  for(const col of cols)choose('--gap',col,0,Math.min(17,size*.94),()=>col.scrollHeight<=limit);
+  page.dataset.font=size.toFixed(2);
+  if(grid.scrollHeight>limit+3) page.dataset.overflow='true';
+ }
+}
+compose();
+document.fonts.ready.then(compose);
+</script></body></html>
