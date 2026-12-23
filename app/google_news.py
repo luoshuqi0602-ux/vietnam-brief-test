@@ -117,9 +117,11 @@ def extract(page, article):
     lead = html.unescape(tags.get("og:description") or tags.get("description") or "").strip()
     raw = _extract_body_from_html(page)
     paras = []
+    if "Make Kalkine Media My Trusted Source" in raw:
+        raw = raw.split("Make Kalkine Media My Trusted Source",1)[1].strip()
     for p in raw.split("\n\n"):
         p = " ".join(p.split())
-        if re.search(r"(?i)exclusive interviews, market data|need team access|^source:|translated by AI|"
+        if re.search(r"(?i)stay ahead with our breaking|reset your password|select visibility|exclusive interviews, market data|need team access|^source:|translated by AI|"
                      r"subscribe|subscription|sign in|log in|photo by|cookie|all rights reserved|"
                      r"copyright|^read also|^related articles|^advertisement|captcha|cloudflare|"
                      r"enable javascript|access denied|^share this|^tags:|^follow us", p):
@@ -146,6 +148,70 @@ def recover(a, link=""):
             return {"reason":"未取得直链"}
         result["resolved_url"] = public(url)
         result.update(extract(fetch(url), a))
+        if parse.urlsplit(url).hostname == "asia.nikkei.com" and len(result.get("body_text","")) < 600:
+            result["summary_basis"] = "snippet"
     except Exception as exc:
         result["reason"] = str(getattr(exc, "code", None) or type(exc).__name__)
     return result
+
+
+def channel_lead(page, url, title):
+    """Match both the publisher's story identifier and headline in its public feed."""
+    match = re.search(r"khmertimeskh\.com/(?:\?p=)?(?:50)?(\d{7})(?:/|$)", url)
+    if not match:
+        return {}
+    for chunk in page.split('data-post="khmertimesbreakingnews/')[1:]:
+        post = chunk.split('"', 1)[0]
+        if not post.isdigit() or not re.search(
+                r'khmertimeskh\.com/(?:\?p=)?(?:50)?'+match[1]+r'(?:/|["<])', chunk):
+            continue
+        block = re.search(r'<div class="tgme_widget_message_text[^>]*>(.*?)</div>', chunk, re.S)
+        if not block:
+            continue
+        parts = [html.unescape(re.sub(r"<[^>]+>", "", part)).strip()
+                 for part in re.split(r"<br\s*/?>", block[1])]
+        if not parts or normalized(parts[0]) != normalized(title):
+            continue
+        for part in parts[1:]:
+            if len(part) >= 38 and not part.startswith(("#","READ","http")):
+                return dict(body_text=part, summary_basis="snippet",
+                            evidence_url="https://t.me/khmertimesbreakingnews/"+post)
+    return {}
+
+
+def supplement(items, found):
+    missing = [a for a in items if not found.get(a["id"],{}).get("body_text")
+               and not found.get(a["id"],{}).get("exclude")
+               and parse.urlsplit(found.get(a["id"],{}).get("resolved_url","")).hostname
+                   in ("www.khmertimeskh.com", "khmertimeskh.com")]
+    cursor = ""
+    for _ in range(3):
+        if not missing:
+            return
+        try:
+            page = fetch("https://t.me/s/khmertimesbreakingnews"+cursor)
+            oldest = re.search(r'data-post="khmertimesbreakingnews/(\d+)"', page)
+            for a in missing[:]:
+                row = found[a["id"]]
+                lead = channel_lead(page,row["resolved_url"],a["raw_title"])
+                if lead:
+                    row.update(lead)
+                    missing.remove(a)
+            if not oldest:
+                return
+            cursor = "?before="+oldest[1]
+        except (OSError,ValueError):
+            return
+
+
+def reviewed(articles, day):
+    """Apply only verified same-day edits matched by both article ID and source title."""
+    from pathlib import Path
+    path = Path(__file__).resolve().parents[1] / "data" / "editorial-review.json"
+    if not path.exists():
+        return {}
+    data = json.loads(path.read_text(encoding="utf-8"))
+    if data.get("day") != str(day):
+        return {}
+    return {a["id"]: data["items"][a["id"]] for a in articles
+            if a["id"] in data["items"] and a.get("raw_title") == data["items"][a["id"]]["raw_title"]}

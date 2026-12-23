@@ -43,6 +43,7 @@ from renderer import write_outputs
 from storage import NewsStore
 from edition_review import check_place
 from press_policy import reuse_edits
+from google_news import reviewed
 from summarizer import (
     generate_reader_details,
     get_llm_config,
@@ -210,12 +211,20 @@ def run_pipeline(
         )
 
         reader_info = enrich_curated_for_reader(curated)
+        edits = reviewed(curated, issue_date)
+        reader_info.update({k: v for k, v in edits.items() if v.get("exclude")})
+        excluded = {aid: row.get("publisher_time") or row.get("reason")
+                    for aid, row in reader_info.items() if row.get("exclude")}
         if reader_info:
-            store.update_article_enrichment(reader_info)
+            curated = [a for a in curated if a["id"] not in excluded]
+            store.update_article_enrichment({k:v for k,v in reader_info.items() if k not in excluded})
             for a in curated:
                 info = reader_info.get(a["id"])
                 if not info:
                     continue
+                for field in ("publisher_time", "evidence_url"):
+                    if info.get(field):
+                        a[field] = info[field]
                 if info.get("resolved_url"):
                     a["resolved_url"] = info["resolved_url"]
                     a["direct_url"] = info["resolved_url"]
@@ -256,6 +265,8 @@ def run_pipeline(
 
         reuse_edits(curated, issue_date)
         for article in curated:
+            if article["id"] in edits:
+                article.update(edits[article["id"]])
             check_place(article)
 
         if not store.fx_recently_fetched(minutes=10):
@@ -307,6 +318,7 @@ def run_pipeline(
             ai_done=ai_done,
             fx_ok=bool(fx),
         )
+        status["excluded_publisher_dates"] = excluded
         status["selection_changes"] = store.selection_changes
         (out_dir / "status.json").write_text(json.dumps(status, ensure_ascii=False, indent=2), encoding="utf-8")
         print(f"      -> 运行状态 : {status['level_label']}（{status['message']}）")

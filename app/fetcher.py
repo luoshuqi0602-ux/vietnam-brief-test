@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import google_news
 import hashlib
 import html
 import json
@@ -645,15 +646,12 @@ def _enrich_single_curated_for_reader(article: Dict[str, Any]) -> Dict[str, str]
     overwrite_img = False
     raw_title = article.get("raw_title") or article.get("title") or ""
 
-    if "news.google.com" in url:
-        looked = bing_lookup_article(raw_title)
-        if looked.get("url"):
-            resolved_url = looked["url"]
-            url = resolved_url
-        if not img_url and looked.get("image_url"):
-            img_url = looked["image_url"]
-        if not body_text and looked.get("snippet"):
-            body_text = looked["snippet"]
+    if urlparse(article.get("url") or "").hostname == "news.google.com":
+        info = google_news.recover(article, resolved_url)
+        if info.get("exclude") or info.get("body_text") or info.get("resolved_url"):
+            return info
+        # Do not mistake a different article from a title search for this publisher.
+        return {}
 
     broken_vnn = _is_broken_vnn_img(img_url)
     need_page = (
@@ -736,6 +734,7 @@ def enrich_curated_for_reader(curated: List[Dict[str, Any]], max_workers: int = 
                 found[aid] = fut.result()
             except Exception:
                 continue
+    google_news.supplement(curated, found)
     return found
 
 

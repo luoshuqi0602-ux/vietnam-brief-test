@@ -747,6 +747,7 @@ def render_html(
                 "lang": a["lang"],
                 "url": a["url"],
                 "direct_url": direct_url,
+                "evidence_url": a.get("evidence_url") or "",
                 "published_at": a.get("published_at", ""),
                 "published_display": _format_cn_time(a.get("published_at", "")),
                 "event_date": _format_cn_date(a.get("published_at", "")),
@@ -2532,7 +2533,9 @@ def render_html(
       const rawTitleHtml = (item.raw_title && item.raw_title.trim() !== item.title.trim())
         ? `<p class="reader-raw-title">原标题：${{escapeHtml(item.raw_title)}}</p>`
         : "";
-      const basisLabel = item.summary_basis === "fulltext" ? "基于原文正文提炼 · 免翻墙直读" : "基于公开摘要整理 · 免翻墙直读";
+      const basisLabel = ({{fulltext:"正文节选", related:"同题资料", post:"公开帖文", headline:"仅标题快讯"}})[item.summary_basis] || "公开导语";
+      const evidence = (item.evidence_url || "").startsWith("https://")
+        ? `<a href="${{escapeHtml(item.evidence_url)}}" target="_blank" rel="noopener noreferrer">核查出处 ↗</a>` : "";
       const pts = (item.detail_points || []).filter(Boolean);
       const ptsHtml = pts.length
         ? `<ul class="reader-points">${{pts.map((p) => `<li>${{escapeHtml(p)}}</li>`).join("")}}</ul>`
@@ -2546,7 +2549,7 @@ def render_html(
           <button class="reader-lang-btn${{readerLangMode === "bi" ? " active" : ""}}" data-rmode="bi" type="button">双语对照</button>
           <button class="reader-lang-btn${{readerLangMode === "orig" ? " active" : ""}}" data-rmode="orig" type="button">外文原文</button>
         </div>` : "";
-      const secHeading = (item.lang === "zh" || hasZh) ? "正文全文（云端同步翻译）" : "原文内容摘录";
+      const secHeading = hasZh ? "报道节选与译文" : basisLabel;
 
       bodyEl.innerHTML = `
         <h2 class="reader-title" id="readerTitle">${{escapeHtml(item.title)}}</h2>
@@ -2555,12 +2558,12 @@ def render_html(
         <div class="reader-brief-box">
           <div class="reader-box-label">
             <span>中文精读提要</span>
-            <span>${{basisLabel}}</span>
+            <span>${{basisLabel}} ${{evidence}}</span>
           </div>
           <p class="reader-lead-sum">${{escapeHtml(item.summary)}}</p>
           ${{ptsHtml}}
         </div>
-        <div class="reader-orig-section">
+        <div class="reader-orig-section" ${{!item.body_text || item.body_text === item.summary ? "hidden" : ""}}>
           <div class="reader-sec-head">
             <h3 class="reader-orig-title">${{secHeading}}</h3>
             ${{tabsHtml}}

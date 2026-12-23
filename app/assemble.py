@@ -847,7 +847,7 @@ def refresh_country_pages(base_dir, manifest, pages):
             data = _read_json_safe(root / "news.json")
             config.activate_country(code)
             day = manifest["issue_date"]
-            if os.getenv("ITERATE") == "true":
+            if (os.getenv("ITERATE") == "true" or os.getenv("BRIEF_SELECTED") == "none") and meta["generated_at"].startswith(day):
                 md = render_markdown(page["articles"], generated_at=datetime.fromisoformat(meta["generated_at"]),
                                      mode_label="审校版")
                 (root / "briefing.md").write_text(md, encoding="utf-8")
@@ -859,7 +859,7 @@ def refresh_country_pages(base_dir, manifest, pages):
                 csv_text=(root / "events_dataset.csv").read_text(encoding="utf-8-sig"),
                 fx=page["fx"], manifest=manifest,
             )
-            if os.getenv("ITERATE") == "true":
+            if (os.getenv("ITERATE") == "true" or os.getenv("BRIEF_SELECTED") == "none") and meta["generated_at"].startswith(day):
                 archive = render_html(page["articles"], data.get("sources", []), **common,
                     link_prefix="../", snapshot_label=day,
                     from_dir=(meta["output_subdir"] + "/archive").strip("/"),

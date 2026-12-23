@@ -288,6 +288,14 @@ def _render_entry_html(
     title = html.escape(str(article.get("title") or ""))
     summary = html.escape(str(article.get("summary") or ""))
     summary_html = f'<p class="entry-sum">{summary}</p>' if summary else ""
+    basis = article.get("summary_basis")
+    badge = {"related": "同题资料", "post": "帖文", "snippet": "导语"}.get(basis)
+    evidence = str(article.get("evidence_url") or "")
+    if badge and summary and "news.google.com/" in str(article.get("url")):
+        label = f'<span class="ctry-pill">{badge}</span>'
+        if evidence.startswith("https://"):
+            label = f'<a href="{html.escape(evidence)}">{label}</a>'
+        country_tag += label
     if not summary:
         country_tag += '<span class="ctry-pill">快讯</span>'
     href = _article_link(article, site_url, issue_date)
