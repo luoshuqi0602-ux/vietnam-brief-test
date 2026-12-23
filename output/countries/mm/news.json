@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T11:14:02.608803+08:00",
-  "batch_id": "51231739019-1",
+  "generated_at": "2026-12-23T14:46:30.663618+08:00",
+  "batch_id": "51265143660-1",
   "country": {
     "code": "mm",
     "flag": "🇲🇲",
@@ -24,25 +24,25 @@
       "id": "eleven_mm",
       "name": "Eleven Myanmar",
       "lang": "en",
-      "count": 2,
-      "error": null,
-      "primary_error": null,
+      "count": 0,
+      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
       "actual_source": "Eleven Myanmar",
       "used_fallback": false,
       "today_count": 0,
-      "latest_date": "2022-05-11"
+      "latest_date": ""
     },
     {
       "id": "myanmar_now_en",
       "name": "Myanmar Now",
       "lang": "en",
-      "count": 10,
-      "error": null,
-      "primary_error": null,
+      "count": 0,
+      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
       "actual_source": "Myanmar Now",
       "used_fallback": false,
       "today_count": 0,
-      "latest_date": "2026-12-22"
+      "latest_date": ""
     },
     {
       "id": "rfa_mm",
@@ -60,12 +60,12 @@
       "id": "gnews_zh_finance",
       "name": "中文缅甸政经快讯",
       "lang": "zh",
-      "count": 7,
+      "count": 9,
       "error": null,
       "primary_error": null,
       "actual_source": "中文缅甸政经快讯",
       "used_fallback": false,
-      "today_count": 2,
+      "today_count": 4,
       "latest_date": "2026-12-23"
     },
     {
@@ -84,7 +84,7 @@
       "id": "gnews_en_intl",
       "name": "国际外媒缅甸政经",
       "lang": "en",
-      "count": 2,
+      "count": 3,
       "error": null,
       "primary_error": null,
       "actual_source": "国际外媒缅甸政经",
@@ -108,12 +108,12 @@
       "id": "bing_macro",
       "name": "宏观、通胀与缅元市场（Bing）",
       "lang": "en",
-      "count": 8,
+      "count": 9,
       "error": null,
       "primary_error": null,
       "actual_source": "宏观、通胀与缅元市场（Bing）",
       "used_fallback": false,
-      "today_count": 1,
+      "today_count": 2,
       "latest_date": "2026-12-23"
     },
     {
@@ -149,14 +149,14 @@
       "primary_error": null,
       "actual_source": "缅甸外交防务与社会生态动态",
       "used_fallback": false,
-      "today_count": 8,
+      "today_count": 13,
       "latest_date": "2026-12-23"
     },
     {
       "id": "gnews_en_policy",
       "name": "缅甸央行与制裁线索",
       "lang": "en",
-      "count": 7,
+      "count": 3,
       "error": null,
       "primary_error": null,
       "actual_source": "缅甸央行与制裁线索",
@@ -173,7 +173,7 @@
       "primary_error": null,
       "actual_source": "缅甸稀土、能源与边贸",
       "used_fallback": false,
-      "today_count": 12,
+      "today_count": 10,
       "latest_date": "2026-12-23"
     },
     {
@@ -185,20 +185,20 @@
       "primary_error": null,
       "actual_source": "缅甸金融与监管（CBM/FATF/制裁）",
       "used_fallback": false,
-      "today_count": 0,
-      "latest_date": "2026-12-22"
+      "today_count": 1,
+      "latest_date": "2026-12-23"
     },
     {
       "id": "bing_credit",
       "name": "银行流动性与企业信用（Bing）",
       "lang": "en",
-      "count": 10,
+      "count": 11,
       "error": null,
       "primary_error": null,
       "actual_source": "银行流动性与企业信用（Bing）",
       "used_fallback": false,
       "today_count": 0,
-      "latest_date": "2026-12-21"
+      "latest_date": "2026-12-22"
     }
   ],
   "fx": {
@@ -249,9 +249,9 @@
       }
     ]
   },
-  "curated_count": 11,
+  "curated_count": 15,
   "high_shocks": 1,
-  "archive_count": 723,
+  "archive_count": 735,
   "pdf": "briefing_latest.pdf",
   "articles": [
     {
@@ -279,7 +279,7 @@
       "sentiment_score": 0.3,
       "policy_flag": true,
       "entities_json": "[\"缅甸军方\", \"马鲁-乌\", \"孕妇\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-23",
       "body_text": "The Myanmar military junta carried out a nighttime aerial bombardment on Mrauk-U in Arakan (Rakhine) State at around 11:40 p.m. on December 22, dropping at least 12 bombs.",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -306,9 +306,9 @@
       "merged_ids": [
         "bbc412a3cd50a94d"
       ],
+      "publisher_time": "2026-12-23T03:34:27.779000+08:00",
       "local_image": "",
-      "evidence_url": "",
-      "publisher_time": "2026-12-23T03:34:27.779000+08:00"
+      "evidence_url": ""
     },
     {
       "id": "44c48c9e2c40fa60",
@@ -335,7 +335,7 @@
       "sentiment_score": 0.3,
       "policy_flag": true,
       "entities_json": "[\"中国\", \"缅甸\", \"加密诈骗\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-23",
       "body_text": "A Chinese national accused of running large-scale cryptocurrency investment scam compounds in Myanmar and forcing thousands of trafficked workers to commit cyber fraud has been extradited to the United States. According to US authorities, 37-year-old Su Yuanmiao was flown from Japan to the US late Monday night. He faces charges of conspiring with an organized criminal syndicate to target American citizens, steal their life savings, and exploit victims of human trafficking.\n\n​According to US prosecutors, Su, a resident of China’s Fujian province, has been charged in a superseding indictment with conspiracy to commit wire fraud, wire fraud, conspiracy to commit money laundering, and aiding and abetting. Several other Chinese nationals have also been named as defendants alongside Su in the case.\n\n​ Large-Scale Scam Operations in Myanmar\n\n​The US Department of Justice stated that Su Yuanmiao is also known as Su Yuanfeng and “OK Brother.” Prosecutors allege that he was a senior member of a Chinese criminal organization responsible for operating and managing cryptocurrency investment fraud hubs in Myanmar and elsewhere.",
       "summary_basis": "fulltext",
       "detail_zh": "",
@@ -367,6 +367,60 @@
       "publisher_time": "2026-12-23T10:41:06+08:00"
     },
     {
+      "id": "877719ebc929d85b",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPMjlrTVlhUGFxbmFFMXBNNFZ0UGw0TGUtTE5nU0stM3JMYndyQS1OTXNzTkR3UjlOdWx4ekU3TkxXUHlEc2VYRlkyUEdzVEl6QjF2c2RBNWpudXdDNXd0M2YtOVdic05WeXNfUXEzX0JjbHFjSXFndUxKX1AtWWJMZG92LWU5VjlWWVNIMFBIRDRHOWRWNWpTSGUwZElieDRqSzNmUUpkQ082ZVZvcEZNdks0RTN4RmtHeDV6c2QtTi1MeVFPd3dvcllPdTczZTVCejVvZl9KZGlDM195UkQ0SmRBQnZpeWVkQ1I0Y20wWHBYcmQ4c2NBbmpB?oc=5",
+      "source_id": "gnews_en_country_7dim",
+      "source_name": "နိုင်ငံခြား ရေး ဝန်ကြီး",
+      "lang": "en",
+      "raw_title": "Myanmar Ambassador attends the 21st Meeting of the Conference of the Parties to the ASEAN Agreement on Transboundary Haze Pollution (COP-21) – Ministry of Foreign Affairs",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-23T02:33:20+00:00",
+      "fetched_at": "2026-12-23T06:44:46.943510+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "diplomacy",
+      "title": "缅甸大使出席东盟烟霾污染公约第21次会议",
+      "summary": "缅甸外交部长代表团出席了东盟烟霾污染公约第21次会议，讨论烟霾污染治理合作。",
+      "importance": 4,
+      "tags_json": "[\"缅甸\", \"东盟\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"缅甸\", \"东盟\", \"烟霾污染公约\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "缅甸",
+        "东盟"
+      ],
+      "entities": [
+        "缅甸",
+        "东盟",
+        "烟霾污染公约"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPMjlrTVlhUGFxbmFFMXBNNFZ0UGw0TGUtTE5nU0stM3JMYndyQS1OTXNzTkR3UjlOdWx4ekU3TkxXUHlEc2VYRlkyUEdzVEl6QjF2c2RBNWpudXdDNXd0M2YtOVdic05WeXNfUXEzX0JjbHFjSXFndUxKX1AtWWJMZG92LWU5VjlWWVNIMFBIRDRHOWRWNWpTSGUwZElieDRqSzNmUUpkQ082ZVZvcEZNdks0RTN4RmtHeDV6c2QtTi1MeVFPd3dvcllPdTczZTVCejVvZl9KZGlDM195UkQ0SmRBQnZpeWVkQ1I0Y20wWHBYcmQ4c2NBbmpB?oc=5",
+      "related_sources": [
+        {
+          "source_name": "နိုင်ငံခြား ရေး ဝန်ကြီး",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPMjlrTVlhUGFxbmFFMXBNNFZ0UGw0TGUtTE5nU0stM3JMYndyQS1OTXNzTkR3UjlOdWx4ekU3TkxXUHlEc2VYRlkyUEdzVEl6QjF2c2RBNWpudXdDNXd0M2YtOVdic05WeXNfUXEzX0JjbHFjSXFndUxKX1AtWWJMZG92LWU5VjlWWVNIMFBIRDRHOWRWNWpTSGUwZElieDRqSzNmUUpkQ082ZVZvcEZNdks0RTN4RmtHeDV6c2QtTi1MeVFPd3dvcllPdTczZTVCejVvZl9KZGlDM195UkQ0SmRBQnZpeWVkQ1I0Y20wWHBYcmQ4c2NBbmpB?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "877719ebc929d85b"
+      ],
+      "local_image": ""
+    },
+    {
       "id": "07175c925f110cfc",
       "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQUWRBSzl0RnNod2tNOU9nNTZTUUpMenV6RVVXSGtVQ3dQNTZtQUVLNmQtQ3JrUVJvZHRYSXN4UjdUbmxCSHV4RkhHczhpd1RMc2pucWtRZEc5R1gxWFhzakRVekJmdXdCenNLVUI4b05xZjY5WDhoNXh1QTNNei1VXzFlMkZnOHZlcWRFblloRjBBUU9SRHVzb3pkYnFway16RV8zckZCcGNfTUZ0Z1l4RmpRRWZOYVlsNDFSZ2dNd0RLS1dMRW9Bc0Q3ZllPNXZRdUtIdjJIVmhlX1p5bVNjMjlac0FFbWwxLWw5TWl3WTFQLUk4WGNmN1gwSVZzS2xVOGl3R25LVk41SmR1aG81eDBzZFp4X2ZTZzg0V3NwSE1BbWNK?oc=5",
       "source_id": "gnews_en_trade",
@@ -391,10 +445,10 @@
       "sentiment_score": 0.7,
       "policy_flag": true,
       "entities_json": "[\"MP Materials\", \"中国\", \"稀土\"]",
-      "first_shown_date": null,
-      "body_text": "Dan Ives sees Beijing as the risk that matters most for technology supply chains, and rare earth producers are rallying on that view. \"The concern that matters is Beijing, and that is where rare earths come in,\" declared Ives, Senior Managing Director at Yorkville Ives. MP Materials (NYSE:MP) shares are climbing $40.39 in afternoon trading, up 13%.\n\nIves also highlighted the specific danger. \"The risk we are watching into January is a rare earth response that spills into the broader hardware and auto supply chain.\" NVIDIA ( NASDAQ:NVDA ) sits on the hardware side of that chain. Tesla (NASDAQ:TSLA) represents the auto side, where permanent magnets power electric vehicle motors. Magnets are exactly what MP Materials produces in Texas.\n\nMP Materials stock is down 20% year to date (YTD). The shares closed 2025 at $50.52. Across a 52-week span, the stock has ranged from a low of $31.63 to a high of $76.80.\n\nThe House unanimously passed a package of China chip export controls on December 21, following Senate approval, and sent it to President Trump. China's Commerce Ministry responded that the package is a violation of market principles that \"severely impacts the stability of the global supply chain.\" That warning pushed traders toward MP Materials and other suppliers that sit outside China's reach.\n\nUnder the trade truce agreed in Busan, South Korea, in October 2025, the U.S. suspended some technology export restrictions while China temporarily lifted some rare-earth export controls. According to Ives, both sides have indicated they want to extend the truce before it expires on January 10, 2027. Even so, Ives noted that China's Commerce Ministry has promised \"resolute countermeasures should the U.S. persist,\" a threat aimed at exactly the materials MP Materials mines.\n\nThe International Energy Agency estimates China's share of magnet rare-earth mining at 60%, according to a report published in April. Refining is even more concentrated, with the International Energy Agency placing China's share at more than 90%. MP Materials ended all concentrate sales to China in July 2025, keeping its Mountain Pass output inside the U.S. supply chain.\n\nRare earth stocks are joining MP Materials shares in the rally, though neither stock matches its gain. The closest comparison is USA Rare Earth ( NASDAQ:USAR ), which is also building a domestic mine-to-magnet chain. USA Rare Earth stock is at $5.72, up 10%. Year to date, the shares are down 52%.\n\nA step further out on the risk curve from MP Materials sits Critical Metals (NASDAQ:CRML), a pre-revenue developer. Critical Metals stock is at $2.61, up 10%. Down 62% YTD, the shares have fallen further this year than either USA Rare Earth stock or MP Materials stock.\n\nMP Materials runs the full chain on U.S. soil, from the Mountain Pass mine in California through separation, metal production and magnet manufacturing at its Independence facility in Fort Worth, Texas. Next in line is the planned 10X magnet facility in Northlake, Texas. Through a partnership with the U.S. Department of War, the company gains a price floor on neodymium-praseodymium (NdPr), while a long-term supply agreement with a major consumer electronics",
+      "first_shown_date": "2026-12-23",
+      "body_text": "Market Movers desk. Editor: David Moadel .\n\nDan Ives sees Beijing as the risk that matters most for technology supply chains, and rare earth producers are rallying on that view. “The concern that matters is Beijing, and that is where rare earths come in,” declared Ives, Senior Managing Director at Yorkville Ives. MP Materials ( NYSE:MP ) shares are climbing $40.39 in afternoon trading, up 13%.\n\nIves also highlighted the specific danger. “The risk we are watching into January is a rare earth response that spills into the broader hardware and auto supply chain.” NVIDIA ( NASDAQ:NVDA | NVDA Price Prediction ) sits on the hardware side of that chain. Tesla ( NASDAQ:TSLA ) represents the auto side, where permanent magnets power electric vehicle motors. Magnets are exactly what MP Materials produces in Texas.\n\nMP Materials stock is down 20% year to date (YTD). The shares closed 2025 at $50.52. Across a 52-week span, the stock has ranged from a low of $31.63 to a high of $76.80.\n\nThe House unanimously passed a package of China chip export controls on December 21, following Senate approval, and sent it to President Trump. China’s Commerce Ministry responded that the package is a violation of market principles that “severely impacts the stability of the global supply chain.” That warning pushed traders toward MP Materials and other suppliers that sit outside China’s reach.\n\nUnder the trade truce agreed in Busan, South Korea, in October 2025, the U.S. suspended some technology export restrictions while China temporarily lifted some rare-earth export controls. According to Ives, both sides have indicated they want to extend the truce before it expires on January 10, 2027. Even so, Ives noted that China’s Commerce Ministry has promised “resolute countermeasures should the U.S. persist,” a threat aimed at exactly the materials MP Materials mines.\n\nThe International Energy Agency estimates China’s share of magnet rare-earth mining at 60% [ 1 ] , according to a report published in April. Refining is even more concentrated, with the International Energy Agency placing China’s share at more than 90% [ 1 ] . MP Materials ended all concentrate sales to China in July 2025, keeping its Mountain Pass output inside the U.S. supply chain.\n\nRare earth stocks are joining MP Materials shares in the rally, though neither stock matches its gain. The closest comparison is USA Rare Earth ( NASDAQ:USAR ), which is also building a domestic mine-to-magnet chain. USA Rare Earth stock is at $5.72, up 10%. Year to date, the shares are down 52%.\n\nA step further out on the risk curve from MP Materials sits Critical Metals ( NASDAQ:CRML ), a pre-revenue developer. Critical Metals stock is at $2.61, up 10%. Down 62% YTD, the shares have fallen further this year than either USA Rare Earth stock or MP Materials stock.\n\nMP Materials runs the full chain on U.S. soil, from the Mountain Pass mine in California through separation, metal production and magnet manufacturing at its Independence facility in Fort Worth, Texas. Next in line is the planned 10X magnet facility in Northlake, Texas. Through a partnership with the U.S. Department of War, the company gains a price floor on neodymium-p",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"稀土市场担忧中国反应，MP Materials股价上涨13%。\", \"中国商务部回应美国芯片出口管制，警告影响全球供应链稳定。\", \"美国和中国计划延长技术出口限制暂停期，但中国承诺若美国坚持将采取反制措施。\", \"国际能源机构估计中国稀土矿开采份额为60%，精炼份额超过90%。\"]",
       "resolved_url": "https://247wallst.com/investing/2026/12/22/the-concern-that-matters-is-beijing-and-that-is-where-rare-earths-come-in-says-dan-ives-mp-materials-just-jumped-13-as-traders-brace-for-china-retaliation/",
       "body_zh": "Dan Ives 认为中国是技术供应链中最重要的风险因素，稀土生产商因此受到提振。Ives 表示：“最重要的是北京，而稀土就与此相关。”Ives 是 Yorkville Ives 的高级联席董事。MP Materials (NYSE:MP) 股价在下午交易中上涨了 40.39 美元，涨幅为 13%。\n\nIves 还指出了具体的风险：“我们关注到 1 月份的风险是稀土的反应，这会影响到更广泛的硬件和汽车供应链。”NVIDIA (NASDAQ:NVDA) 处于该供应链的硬件一侧。特斯拉 (NASDAQ:TSLA) 则代表了汽车一侧，其中永磁体为电动汽车电机提供动力。MP Materials 正在德克萨斯州生产磁体。\n\nMP Materials 股价今年迄今下跌了 20%。该股在收盘时为 50.52 美元。在过去 52 周内，股价从最低的 31.63 美元上涨到最高的 76.80 美元。\n\n众议院于 2025 年 12 月 21 日一致通过了一项针对中国芯片出口控制的议案，该议案在参议院批准后被提交给特朗普总统。中国商务部回应称，该议案违反了市场原则，严重破坏了全球供应链的稳定性。这一警告促使交易者转向 MP Materials 和其他不受中国控制的供应商。\n\n在 2025 年 10 月于韩国釜山达成的贸易休战协议下，美国暂停了一些技术出口限制，而中国暂时取消了一些稀土出口限制。Ives 表示，双方都表示希望在 2027 年 1 月 10 日之前延长休战协议。然而，Ives 指出，中国商务部承诺“如果美国坚持，将采取坚决的反制措施”，这一威胁针对的就是 MP Materials 矿产的材料。\n\n国际能源署在 2025 年 4 月发布的一份报告中估计，中国在磁性稀土矿开采中的份额为 60%。精炼过程更为集中，中国在精炼中的份额超过 90%。MP Materials 于 2025 年 7 月停止向中国销售所有浓缩物，将其 Mountain Pass 生产保持在美国供应链内。\n\n稀土股票正在跟随 MP Materials 的股价上涨，尽管这两只股票的涨幅并不相同。最接近的对比是 USA Rare Earth（纳斯达克代码：USAR），该公司也在建设一个国内的矿到磁铁链。USA Rare Earth 的股价为 5.72 美元，上涨了 10%。今年以来，该股下跌了 52%。\n\n在 MP Materials 的风险曲线之外一步的是 Critical Metals（纳斯达克代码：CRML），这是一家尚未产生收入的开发公司。Critical Metals 的股价为 2.61 美元，上涨了 10%。今年以来，该股下跌了 62%，跌幅比 USA Rare Earth 和 MP Materials 的股价更大。\n\nMP Materials 在美国本土运营整个产业链，从加利福尼亚州的 Mountain Pass 矿场开始，经过分离、金属生产和德克萨斯州 Fort Worth 的 Independence 设施的磁铁制造。下一个环节是德克萨斯州 Northlake 计划中的 10X 磁铁设施。通过与美国国防部的合作，该公司获得了钕镨（NdPr）的价格底线，同时还与一家主要的消费电子公司签订了长期供应协议。",
       "tags": [
@@ -423,6 +477,7 @@
       "merged_ids": [
         "07175c925f110cfc"
       ],
+      "publisher_time": "2026-12-23T03:53:23+08:00",
       "local_image": "images/07175c925f110cfc.jpg"
     },
     {
@@ -450,7 +505,7 @@
       "sentiment_score": 0.8,
       "policy_flag": true,
       "entities_json": "[\"敏昂莱总统\", \"中国大使\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-23",
       "body_text": "Chinese Ambassador to Myanmar Ms. Ma Jia paid a courtesy call on President U Min Aung Hlaing on the morning of December 22, during which they discussed ways to further expand trade and investment between the two countries.\n\nThe meeting was held at the Presidential Guest Hall of the Office of the President in Nay Pyi Taw.\n\nDuring the meeting, they discussed ways to strengthen friendship and cooperation between Myanmar and China, the successful organization of the Myanmar-China Investment and Trade Fair 2026, and opportunities to further increase bilateral trade and investment.\n\nThey also exchanged views on the Myanmar Government's efforts to achieve domestic peace, as well as enhancing cooperation to maintain peace and stability in border areas and eliminate online scams and gambling activities.\n\nUnion Ministers U Khin Maung Yi and U Than Swe, along with other officials, attended the meeting together with the President. The Chinese Ambassador was accompanied by officials from the Chinese Embassy in Myanmar.",
       "summary_basis": "fulltext",
       "detail_zh": "",
@@ -505,7 +560,7 @@
       "sentiment_score": 0.5,
       "policy_flag": true,
       "entities_json": "[\"缅甸\", \"中国\", \"边境地区\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-23",
       "body_text": "Efforts are being leveraged to further strengthen bilateral cooperation and combatting online scam activities between Myanmar and China.",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -532,9 +587,9 @@
       "merged_ids": [
         "030647b08d91cd11"
       ],
+      "publisher_time": "2026-12-23T02:39:20+08:00",
       "local_image": "",
-      "evidence_url": "",
-      "publisher_time": "2026-12-23T02:39:20+08:00"
+      "evidence_url": ""
     },
     {
       "id": "c1e4c2145769ac8e",
@@ -561,10 +616,10 @@
       "sentiment_score": 0.3,
       "policy_flag": true,
       "entities_json": "[\"印度\", \"缅甸\", \"敏昂莱\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-23",
       "body_text": "You don’t have any Active Subscription.\n\nAccount subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription\n\nUpdated - December 23, 2026 07:31 am IST\n\nIndian Army personnel patrol the banks of the Tiau River, which forms a natural border between India and Myanamar, at Zokhawthar in Mizoram. | Photo Credit: AFP\n\nDrug revenue rarely triggers an insurgency on its own, but it can spur it if political sufferings remain unsettled. When Myanmar’s President, Min Aung Hlaing, visited India from May 30 to June 3, he reemphasised that Myanmar’s territory will not be used against India. On the ground, that assurance carries sparing weight.\n\nAlthough the Myanmar military retightened its grip over Falam, Tonzang and several northern towns of Chin State in July-August this year, its administrative reach remains limited. The Chin ethnic armed groups hold much of the north and border areas of Chin State along the Indo-Myanmar border, while the Arakan Army controls the south Chin State including the strategic town Paletwa and the Kaladan river in Rakhine State. The border region, with its remote forest interiors providing safe locations for the production and storage of opium, heroin and methamphetamine, which reaches Mizoram and Manipur, is not governed by any single authority.\n\nSince the February 2021 coup in Myanmar, India has largely viewed its cross-border impact as an issue of border security and management. The drug trade funds rebel groups, enables control of territory and trafficking, and influences how neighbouring countries design their policies. How does Myanmar shape India’s policy of border security and management of drug activities in border States? Addressing one part of the cycle leaves the rest unchecked. India is addressing the drug trade on its part, but it would be incomplete without checking the same on other side of the border.\n\nDrugs like opium and methamphetamine are portable, valuable and manufactured far from any capital, which makes them difficult for a state under armed conflict to regulate. The drug trade is the most convenient financial source for armed groups. From the late 1980s, Myanmar’s junta regime extended indirect authority over border regions controlled by ethnic armed groups by providing resource sharing and tolerating narcotics production in return for a cessation of active insurgency. The coup shelved the regulated state presence that had partly impeded this drug economy and intermittent licit cultivation, forcing cultivators to return to poppy farming. According to a 2025 survey of the United Nations Office on Drugs and Crime (UNODC), poppy cultivation increased from 30,200 hectares in 2021 to 53,100 hectares in 2025, which is a 17% increase from 2024.\n\nThis rise is driven by armed conflict, economic strain and average farm-based prices around $365 per kilogram, more than double 2019 levels. Poppy farming in Chin State increased by 26%, and poppy production was recorded for the first time in northern Sagaing, close to the Indian border. Shan State is the major production centre of synthetic drugs, and trafficking routes are reaching by roads into neighbouring countr",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"印度缅边境巡逻打击毒品贸易。\", \"缅甸军方控制部分地区，但行政影响力有限，民族武装控制北部和边境地区。\", \"印度将缅甸跨境影响视为边境安全和管理问题，需与缅甸合作打击毒品贸易。\", \"毒品贸易为武装团体提供资金，影响邻国政策设计。\"]",
       "resolved_url": "",
       "body_zh": "印度军队人员在 Mizoram 的 Zokhawthar 巡逻 Tiau 河沿岸，这条河是印度和缅甸的自然边界。| 图片来源：AFP\n\n毒品收入本身很少会引发叛乱，但如果政治困境仍未解决，它可能会加剧这种状况。当缅甸总统敏昂莱于 2026 年 5 月 30 日至 6 月 3 日访问印度时，重申了缅甸领土不会被用于针对印度。然而，这种保证在地面上的分量却很有限。\n\n尽管缅甸军方在今年 7 月至 8 月重新加强了对 Falam、Tonzang 以及钦邦北部多个城镇的控制，但其行政影响力仍然有限。钦族武装团体控制着钦邦北部和靠近印缅边境的地区，而若开军则控制着钦邦南部，包括战略城镇 Paletwa 和若开邦的 Kaladan 河。边境地区因其偏远的森林内部提供了生产、储存鸦片、海洛因和甲基苯丙胺的安全地点，这些毒品最终流入 Mizoram 和 Manipur，该地区并未由单一权威机构管理。\n\n自2021年2月缅甸政变以来，印度主要将缅甸跨境影响视为边境安全和管理的问题。毒品贸易为反叛组织提供资金，控制领土和人口贩卖，并影响邻国的政策设计。缅甸如何塑造印度在边境州打击毒品活动的安全和管理政策？解决这一循环的一部分而不检查其余部分是不完整的。印度在本国境内打击毒品贸易，但如果没有检查边境另一侧的情况，这将是不完整的。\n\n毒品如鸦片和甲基苯丙胺易于携带、价值高且远离任何首都生产，这使得在武装冲突状态下难以监管。毒品贸易是武装团体最方便的经济来源。自20世纪80年代末以来，缅甸军政府通过提供资源分享并容忍毒品生产，间接扩大了对受民族武装团体控制的边境地区的影响力，以换取停止活跃的叛乱。政变取消了部分限制这一毒品经济和间歇性合法种植的监管状态，迫使种植者重新转向罂粟种植。根据联合国毒品和犯罪问题办公室（UNODC）2025年的调查，罂粟种植面积从2021年的30,200公顷增加到2025年的53,100公顷，比2024年增长了17%。\n\n这一增长是由武装冲突、经济压力以及每公斤约365美元的平均农场价格驱动的，比2019年的水平高出一倍多。钦邦的罂粟种植面积增加了26%，罂粟生产首次在靠近印度边境的北部Sagaing记录。掸邦是合成毒品的主要生产中心，贩运路线通过道路延伸到邻国。",
       "tags": [
@@ -596,6 +651,172 @@
       "local_image": "images/c1e4c2145769ac8e.jpg"
     },
     {
+      "id": "95bd44aa207eb7e9",
+      "url": "https://english.shannews.org/archives/30636",
+      "source_id": "bing_official",
+      "source_name": "english.shannews",
+      "lang": "en",
+      "raw_title": "Seeing Myanmar as It Is: Why a Change in Diplomatic Thinking Is Essential and Why China Matters",
+      "raw_summary": "Myanmar's political crisis requires more than another diplomatic initiative or another call for political compromise.",
+      "image_url": "https://www.bing.com/th?id=ONUT._ihdN1mb-E_qpz70LUHtOA&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-22T16:01:00+00:00",
+      "fetched_at": "2026-12-23T06:44:46.943510+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "diplomacy",
+      "title": "缅甸需要改变外交思维",
+      "summary": "缅甸政治危机需要更多实质性的外交努力，而不仅仅是呼吁政治妥协。",
+      "importance": 4,
+      "tags_json": "[\"缅甸\", \"中国\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"缅甸\", \"中国\", \"政治危机\"]",
+      "first_shown_date": null,
+      "body_text": "Myanmar's political crisis requires more than another diplomatic initiative or another call for political compromise.",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "缅甸的政治危机需要的不仅仅是另一个外交举措或另一项政治妥协的呼吁。",
+      "tags": [
+        "缅甸",
+        "中国"
+      ],
+      "entities": [
+        "缅甸",
+        "中国",
+        "政治危机"
+      ],
+      "detail_points": [
+        "缅甸政治危机需要更深层次的外交思维转变，而不仅仅是新的外交倡议或政治妥协。",
+        "当前缅甸面临的政治困境需要全面的解决方案。",
+        "建议包括经济重建、民主进程和国际支持。"
+      ],
+      "direct_url": "https://english.shannews.org/archives/30636",
+      "related_sources": [
+        {
+          "source_name": "english.shannews",
+          "url": "https://english.shannews.org/archives/30636"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "95bd44aa207eb7e9"
+      ],
+      "local_image": "images/95bd44aa207eb7e9.jpg"
+    },
+    {
+      "id": "45977d1ae62cb3b2",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBwX2NLVkpRdkEwcVczRnE2d09LdkZjclFCcmk1a29mMEMycnljaGp2NzlzRllfdkV0aGpUOVZBSmthVTU2RzU4cjhSNjFQcVVBbElmc1ViVHA5VGtISjNZZktncTNNNUg2d3h3MUNNbVI3Um1WdmlF?oc=5",
+      "source_id": "gnews_en_country_7dim",
+      "source_name": "The 420.in",
+      "lang": "en",
+      "raw_title": "Myanmar Jails 18 Thai Nationals for Cybercrime and Immigration Offences",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-23T05:10:51+00:00",
+      "fetched_at": "2026-12-23T06:44:46.943510+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "diplomacy",
+      "title": "缅甸拘捕18名泰国人，涉及网络犯罪和移民罪行",
+      "summary": "缅甸司法部门因网络犯罪和移民罪行拘捕18名泰国公民。",
+      "importance": 3,
+      "tags_json": "[\"缅甸\", \"泰国\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"缅甸\", \"泰国\", \"缅甸司法部门\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "https://the420.in/myanmar-thai-nationals-cybercrime-prison-sentence/",
+      "body_zh": "",
+      "tags": [
+        "缅甸",
+        "泰国"
+      ],
+      "entities": [
+        "缅甸",
+        "泰国",
+        "缅甸司法部门"
+      ],
+      "detail_points": [],
+      "direct_url": "https://the420.in/myanmar-thai-nationals-cybercrime-prison-sentence/",
+      "related_sources": [
+        {
+          "source_name": "The 420.in",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBwX2NLVkpRdkEwcVczRnE2d09LdkZjclFCcmk1a29mMEMycnljaGp2NzlzRllfdkV0aGpUOVZBSmthVTU2RzU4cjhSNjFQcVVBbElmc1ViVHA5VGtISjNZZktncTNNNUg2d3h3MUNNbVI3Um1WdmlF?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "45977d1ae62cb3b2"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "d9dde7c8c4da2e27",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9kbTdpa3YwRXdiY2FRdjQ4VzEzUjFhZ0xuaTc3SzJWYi1KUW9GcWpLMzY3YzJNb2xHYV96RjluTVlSUXNlSlJvWEFCSndnc2VvWkhlRHRB?oc=5",
+      "source_id": "gnews_en_country_7dim",
+      "source_name": "Shan Herald Agency for News",
+      "lang": "en",
+      "raw_title": "A SHIFTING REALITY: How Public Pressure and the Collapse of the NCA Pushed the RCSS to Defend Shan State",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-23T04:26:02+00:00",
+      "fetched_at": "2026-12-23T06:44:46.943510+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "society",
+      "title": "RCSS在公众压力和NCA崩溃后捍卫掸邦",
+      "summary": "掸族民族解放军在公众压力和NCA协议崩溃后加强了对掸邦的防御。",
+      "importance": 3,
+      "tags_json": "[\"RCSS\", \"掸邦\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"RCSS\", \"掸邦\", \"公众压力\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "https://english.shannews.org/archives/30641",
+      "body_zh": "",
+      "tags": [
+        "RCSS",
+        "掸邦"
+      ],
+      "entities": [
+        "RCSS",
+        "掸邦",
+        "公众压力"
+      ],
+      "detail_points": [],
+      "direct_url": "https://english.shannews.org/archives/30641",
+      "related_sources": [
+        {
+          "source_name": "Shan Herald Agency for News",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9kbTdpa3YwRXdiY2FRdjQ4VzEzUjFhZ0xuaTc3SzJWYi1KUW9GcWpLMzY3YzJNb2xHYV96RjluTVlSUXNlSlJvWEFCSndnc2VvWkhlRHRB?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "d9dde7c8c4da2e27"
+      ],
+      "local_image": ""
+    },
+    {
       "id": "a37d3862be5d9ed8",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQR0lwQ0R3M0hWZ3UwdkdzekRrby1LcmdzVjFWZERiSW5RUkExRy10ZDNESF9MMFpDU0NYWGs5eWFIam9tMnZMNUROT0pMcllETTJkU2FRSDgta1pFb09BN1Jpb0hHOGo5c1dsbTJWcHp1ZncwaTFVY3d5amRnUlVYd015NXY2VFZNa2oxZmZENzhKR2Fma2dTV3FabE8xZldhTnlMeDVn?oc=5",
       "source_id": "gnews_en_trade",
@@ -620,7 +841,7 @@
       "sentiment_score": 0.3,
       "policy_flag": true,
       "entities_json": "[\"缅甸\", \"中国\", \"DS26银行系统\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-23",
       "body_text": "… must pay the vehicle price solely through the DS26 system via a bank account.",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -647,9 +868,9 @@
       "merged_ids": [
         "a37d3862be5d9ed8"
       ],
+      "publisher_time": "2026-12-23T02:52:17+08:00",
       "local_image": "",
-      "evidence_url": "https://www.moi.gov.mm/nlm/sites/default/files/newspaper-pdf/2026-12/23_Dec_26_gnlm%20.pdf#page=2",
-      "publisher_time": "2026-12-23T02:52:17+08:00"
+      "evidence_url": "https://www.moi.gov.mm/nlm/sites/default/files/newspaper-pdf/2026-12/23_Dec_26_gnlm%20.pdf#page=2"
     },
     {
       "id": "94d2eaf64fb74e46",
@@ -676,10 +897,10 @@
       "sentiment_score": 0.5,
       "policy_flag": true,
       "entities_json": "[\"EAEU\", \"缅甸\", \"尼加拉瓜\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-23",
       "body_text": "Myanmar and Nicaragua have been granted observer state status in the Eurasian Economic Union (EAEU). The decision was made at a meeting of the Supreme Eurasian Economic Council in St. Petersburg on 22 December.",
       "summary_basis": "snippet",
-      "detail_zh": "",
+      "detail_zh": "[\"EAEU授予缅甸和尼加拉瓜观察员地位。\", \"巴基斯坦贸易谈判获得批准。\", \"决定在圣彼得堡举行的最高欧亚经济理事会会议上作出。\"]",
       "resolved_url": "https://eng.belta.by/economics/view/eaeu-grants-observer-status-to-myanmar-nicaragua-approves-free-trade-talks-with-pakistan-190934-2026/",
       "body_zh": "缅甸和尼加拉瓜已被授予独联体经济联盟（EAEU）观察员国地位。该决定是在2022年12月22日圣彼得堡举行的最高欧亚经济理事会会议上作出的。",
       "tags": [
@@ -734,7 +955,7 @@
       "sentiment_score": 0.4,
       "policy_flag": true,
       "entities_json": "[\"吉尔吉斯斯坦\", \"缅甸\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-23",
       "body_text": "BAKU, Azerbaijan, December 22. Kyrgyzstan’s trade turnover with Myanmar increased by 6.1% year-on-year to $831,500 in January–September 2026, driven by higher imports, while exports were absent…",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -760,9 +981,9 @@
       "merged_ids": [
         "058c2f0e7a076850"
       ],
+      "publisher_time": "2026-12-23T07:15:00+08:00",
       "local_image": "",
-      "evidence_url": "",
-      "publisher_time": "2026-12-23T07:15:00+08:00"
+      "evidence_url": ""
     },
     {
       "id": "230ce233158f68a3",
@@ -789,10 +1010,10 @@
       "sentiment_score": 0.6,
       "policy_flag": true,
       "entities_json": "[\"老挝\", \"缅甸\", \"中国\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-23",
       "body_text": "12月21日，应云南省公安厅邀请，老挝001执法艇、缅甸171执法艇抵达中国云南省西双版纳傣族自治州，开启为期3天的友好访问。中老缅泰湄公河联合巡逻执法机制成立15周年系列活动由此拉开序幕。\n\n当天上午，两艘来访执法艇在中方53101艇引航下，相继靠泊景哈警务码头。码头上，《欢迎进行曲》响起，当地群众身着民族盛装载歌载舞，云南省公安厅水上巡逻总队民警整齐列队迎接。\n\n此次访问期间，两艘来访执法艇将参加“守望—2026”水上联合演练、第172次中老缅泰湄公河联合巡逻执法行动等活动。(王临梓）",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"老挝001执法艇、缅甸171执法艇访问中国云南，开启为期3天的友好访问。\", \"活动标志着中老缅泰湄公河联合巡逻执法机制成立15周年系列活动的开始。\", \"执法艇将参加‘守望—2026’水上联合演练及第172次联合巡逻执法行动。\"]",
       "resolved_url": "https://www.chinanews.com/gj/shipin/cns-d/2026/12-22/news1078614.shtml",
       "body_zh": "12月21日，应云南省公安厅邀请，老挝001执法艇、缅甸171执法艇抵达中国云南省西双版纳傣族自治州，开启为期3天的友好访问。中老缅泰湄公河联合巡逻执法机制成立15周年系列活动由此拉开序幕。\n\n当天上午，两艘来访执法艇在中方53101艇引航下，相继靠泊景哈警务码头。码头上，《欢迎进行曲》响起，当地群众身着民族盛装载歌载舞，云南省公安厅水上巡逻总队民警整齐列队迎接。\n\n此次访问期间，两艘来访执法艇将参加“守望—2026”水上联合演练、第172次中老缅泰湄公河联合巡逻执法行动等活动。(王临梓）",
       "tags": [
@@ -847,7 +1068,7 @@
       "sentiment_score": 0.5,
       "policy_flag": false,
       "entities_json": "[\"缅甸\", \"全球AI合作大会\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-23",
       "body_text": "… held in Shanghai, China, on 19 December.",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -873,9 +1094,9 @@
       "merged_ids": [
         "6e96f14cf1983c5f"
       ],
+      "publisher_time": "2026-12-23T02:55:58+08:00",
       "local_image": "",
-      "evidence_url": "",
-      "publisher_time": "2026-12-23T02:55:58+08:00"
+      "evidence_url": ""
     }
   ]
 }

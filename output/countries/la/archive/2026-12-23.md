@@ -1,15 +1,23 @@
 # 老挝国别动态每日简报 (2026-12-23)
-> 更新时间：2026-12-23 11:10 (UTC+8) | 模式：审校版 | 本期精选 3 条（高冲击候选 0 条）
+> 更新时间：2026-12-23 14:43 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 5 条（高冲击候选 0 条）
 
-## 1. 政治：党政会议、政策、法治与治理（1 条）
+## 1. 政治：党政会议、政策、法治与治理（2 条）
 
 1. **越老国会交流民族事务工作**
    - 越南国会代表团于12月21日至24日访问老挝，双方围绕少数民族事务和议会相关工作交换经验。
    - 来源：Vietnam.vn（12-23 09:24） | 情绪：偏多 | 主体：越南国会 / 老挝国会 | [原文](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWk5YVVczQmlPMzQ5LXB3Z3hDaW5nU3NXSnNYWUhqOXZITHByN1psZkxLNGVfc003WXU3dHRBbnNpdUgwb29fQzlUdDFGd05vYllFVy1ITzFodDV2Rmw5T25DQnF6S05Qc0VVYWRaUmJkTkg3ZzVWY2Z3UVlUaWhFb3BHRkF3V1hBVjNfQ0RicmQ5YVVpSHNWZms4SjJYV2RTTlZ3WmhCVldmdw?oc=5)
 
-## 2. 经济：发展、产业、财税、金融与贸易（1 条）
+2. **老挝国家议会议长重申与越南议会加强合作**
+   - 
+   - 来源：VOV.VN（12-23 02:43） | 情绪：中性 | 主体：老挝国家议会议长 / 越南议会 | [原文](https://english.vov.vn/en/politics/lao-na-leader-pledges-to-strengthen-parliamentary-cooperation-with-vietnam-post1800398.vov)
 
-1. **老挝和越南开发商研究3.28GW太阳能项目**
+## 2. 经济：发展、产业、财税、金融与贸易（2 条）
+
+1. **中老铁路交出亮眼成绩单**
+   - 
+   - 来源：中国网（12-23 14:15） | 情绪：偏多 | 主体：中老铁路 | [原文](https://news.google.com/rss/articles/CBMib0FVX3lxTE9NQlRpMEZlWFhGdGJfZDlaOURJcXpyWmZHemNaVTFsbHJwTDUzM2FRQXZwNVRoaHM2bTFJOHcxdzJMc0lNenU3aFdlUlhMWnVIcHl6RlIxOHNwalAtdThEOXpRNm54Wk9lbk1VUVdWNA?oc=5)
+
+2. **老挝和越南开发商研究3.28GW太阳能项目**
    - 越南水电开发商Viet Lao Power与老挝投资促进和管理委员会签署谅解备忘录，研究3.28GW太阳能项目，储能6.56GWh。
    - 来源：Shanghai Metals Market（12-23 01:55） | 情绪：偏多 | 主体：Viet Lao Power / 老挝投资促进和管理委员会 | [原文](https://news.metal.com/newscontent/7DS62BVZB2DLHHMBG5NOTBELM3VCKKHZ3DBOV4Y-smm-pv-ess-flash-laos-and-vietnamese-developer-study-328-gw-solar-project-with-656-gwh-storage)
 
