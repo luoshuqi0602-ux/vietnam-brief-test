@@ -1,5 +1,5 @@
 # 马来西亚国别动态每日简报 (2026-12-23)
-> 更新时间：2026-12-23 11:05 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 1 条）
+> 更新时间：2026-12-23 11:05 (UTC+8) | 模式：审校版 | 本期精选 24 条（高冲击候选 1 条）
 
 ## 1. 政治：党政会议、政策、法治与治理（11 条）
 
@@ -88,7 +88,7 @@
    - 来源：Malay Mail 国内政经（12-23 08:52） | 情绪：中性 | 主体：EPF / i-Akaun | [原文](https://www.malaymail.com/news/malaysia/2026/12/23/why-is-epfs-i-akaun-down-retirement-fund-restricts-access-over-cyber-threats/248163)
 
 3. **Grab上调新加坡客户费用**
-   - Grab将提高新加坡客户费用，以资助工人养老金。
+   - 此举正值新加坡政府根据《平台工人法》逐步提高平台工人强制中央公积金供款率至2029年。
    - 来源：FMT Business（12-23 08:36） | 情绪：中性 | 主体：Grab | [原文](https://www.freemalaysiatoday.com/category/business/2026/12/23/grab-to-hike-singapore-customer-fees-to-fund-worker-pensions)
 
 ## 6. 对外外交：国际交往与双多边合作（3 条）
