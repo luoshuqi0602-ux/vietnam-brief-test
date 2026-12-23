@@ -1,5 +1,5 @@
 # 缅甸国别动态每日简报 (2026-12-23)
-> 更新时间：2026-12-23 19:37 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 19 条（高冲击候选 3 条）
+> 更新时间：2026-12-23 19:37 (UTC+8) | 模式：审校版 | 本期精选 19 条（高冲击候选 3 条）
 
 ## 1. 政治：党政会议、政策、法治与治理（2 条）
 
@@ -78,7 +78,7 @@
 ## 7. 军事：国防建设与防务安全（3 条）
 
 1. **缅甸军方空袭钦邦教堂** [高冲击候选]
-   - 缅甸军方对钦邦教堂进行空袭，造成人员伤亡。
+   - 腾龙军于12月22日在钦邦明达镇对一座教堂进行了轰炸，这是在三天前对明达镇三个教堂进行空袭后发生的。
    - 来源：Barnabas Aid（12-23 19:12） | 情绪：偏空 | 主体：缅甸军方 / 钦邦 / 教堂 | [原文](https://news.google.com/rss/articles/CBMingFBVV95cUxNNjIwbkoyazdHTDZpR1ZvQVFhcGhELU5SNlVHOE83LVhRSDdxaDB6VTZOaGxKSW9XdUFGMUV6bHdXN2hERTdmMFUyeWFwXzgyUzRzRlB3Rk1JMDZvSFYtbF9uVUlHZnpnUXA4dFFFbW44b0tEaW9xYk1SeUVMMzFBTTZrZVRTeHRLRGRhaHpubFNzWWNYTnNZY29iYi1Odw?oc=5)
 
 2. **缅甸军方无人机袭击克钦玉石之都致四人死亡** [高冲击候选]

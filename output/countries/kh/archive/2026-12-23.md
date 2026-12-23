@@ -1,5 +1,5 @@
 # 柬埔寨国别动态每日简报 (2026-12-23)
-> 更新时间：2026-12-23 19:36 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 23 条（高冲击候选 0 条）
+> 更新时间：2026-12-23 22:13 (UTC+8) | 模式：审校版 | 本期精选 22 条（高冲击候选 0 条）
 
 ## 1. 政治：党政会议、政策、法治与治理（4 条）
 
@@ -7,19 +7,19 @@
    - 柬埔寨政府审议虚拟资产法案草案，旨在规范虚拟资产市场。
    - 来源：Khmer Times（12-23 18:02） | 情绪：中性 | 主体：柬埔寨 / 虚拟资产法案 | [原文](https://news.google.com/rss/articles/CBMikwFBVV95cUxNUll2OGpzQ3F2SlZsVnFxWm5qLU1tMjBncFQ2SlpmUlJZMmJ5aFo1ako0cU1MN3BWUE04d3VmUUpuQm9IZGdad0ZkandSNkJBNWFJbTAtQjZYbzNhUGJKSDI1YTBDRVppWUhCbFV6MTFzdDNCY0w2dEJvQ0Y4dkxHc055MDFwb09LSENFS3I4bzJnYkk?oc=5)
 
-2. **柬埔寨承诺在公共服务中持续保障公民声音**
+2. **柬埔寨信息部长呼吁公众信任王室政府关于边界主权问题**
+   - 周二，在柴桢省宋诺区举行的土地所有权证书发放仪式上，洪玛奈表示，柬埔寨拒绝通过武力单方面改变边界线。
+   - 来源：គណបក្សប្រជាជនកម្ពុជា（12-23 15:43） | 情绪：偏多 | 主体：柬埔寨信息部长 / 王室政府 / 边界主权 | [原文](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1vQnJ4VWxSek1MWDBVVWxvRS1wM0IyWWNlSHBqTTh5NldPa1EtOHQ0ZEpZUFBvX2xEX19fOE5RR2gwUkh0MHc2Yk8xRFB6OVU1Y2c?oc=5)
+
+3. **柬埔寨承诺在公共服务中持续保障公民声音**
    - 澳大利亚资助的项目结束前，柬埔寨承诺在公共服务中持续保障公民声音。
    - 来源：Phnom Penh Post（12-23 11:11） | 情绪：偏多 | 主体：柬埔寨 / 公共服务 / 澳大利亚 | [原文](https://news.google.com/rss/articles/CBMitgFBVV95cUxQSUNHRkF3ZC1sVFh4ZGZzRHZmZ09LNTZZM2RMUzJyMS1GZmJWOUVsX2hMaGRfRWE1ZTdzREl3MVFObm5MaTlmakUxWWlsQ1BuemZqblVqTklVQjFwbU4tS2owWUhNOWIyd05zbXhWaGE3YjFaakxCRllxZUJWQi1wY1dhMUZWSXVuVTZoUDkzbkxiT2RqaEgwTnhkMlRYLVVJU2JTRl9sdnladTYwcWM1UVlKc1Nrdw?oc=5)
 
-3. **洪森与中国高层深化政治经济关系**
+4. **洪森与中国高层深化政治经济关系**
    - 洪森与中国第四高官王沪宁会面，承诺深化政治合作、经济联系和青年交流，加强两国长期友谊的信任。
    - 来源：cambodianess（12-23 03:15） | 情绪：偏多 | 主体：洪森 / 王沪宁 / 柬埔寨 | [原文](https://cambodianess.com/article/old-friends-cambodia-and-china-deepen-political-relations)
 
-4. **洪森出席前泰国总理挽联仪式**
-   - 洪森出席了前泰国总理Chavalit的挽联仪式。
-   - 来源：Khmer Times（12-23 01:03） | 情绪：中性 | 主体：洪森 / 前泰国总理Chavalit | [原文](https://news.google.com/rss/articles/CBMiogFBVV95cUxOR0c2OU9ZaTVudW1vQ2lSQjZSX21mOExBMXVVYV9mZG0ySzBGUFNiN0NFTzcwZW8xZ0N2OGZ6LThzV1lLNG1ELVk5R1IyYTk1TUh3OFZwVzliX0RiVUNZS3BMTkY5eENlYXVEZUZVcmg1cFo5dHlEOG5XMFRIeTgxTHZpUWVoT1FVNno2NHFYaXZiN1hubkE1ZEVpX2V5ZTV1SFE?oc=5)
-
-## 2. 经济：发展、产业、财税、金融与贸易（9 条）
+## 2. 经济：发展、产业、财税、金融与贸易（8 条）
 
 1. **柬日确认TVET伙伴关系**
    - 柬日确认TVET伙伴关系，为实施ESDP做准备。
@@ -52,10 +52,6 @@
 8. **柬埔寨贸易电商平台产品数量增至近2800种**
    - 商务部推动数字贸易
    - 来源：Khmer Times（12-23 18:21） | 情绪：偏多 | 主体：柬埔寨贸易电商平台 / 商务部 | [原文](https://news.google.com/rss/articles/CBMizAFBVV95cUxQcGllTlNTQkxlMmoxWnlibjlJcDZ2U3REaDYzNmdDQ3NzMzBJZEZOZzBjRTdCN3VreE43LXFZeTNVSDZ3S3hNRndvRmVpc3praUZ1NjV5NmxuZFJYdFpfS0gtMFJlWVl6TkhXaUwwdkpJbnkyN2hCQlI3akJpVGttX3lnZURVSldua09MZFdFUG8tVGt5OGJER2J2Q3JhYnNFQW9taE96eFljZm9PRDNKdVpFOElrd0dQMUpVZ3JHVUgzcndQaG1vQkp3aHo?oc=5)
-
-9. **柬埔寨第三季度股票交易量激增200%**
-   - 
-   - 来源：Khmer Times（12-23 18:10） | 情绪：偏多 | 主体：柬埔寨 / 股票交易量 | [原文](https://news.google.com/rss/articles/CBMikAFBVV95cUxNY0gwckpwaElydHdEMTA0R3lpWWR0bU1qbkRkNDJfelRfT0d6Nl9kSjZ5SzZjTzdrWVl5cklCRE0tV3VuVC1RX2RySWhHSjFiLUVoQlpIdklMRUpXR2RDS3hQZG5ZbTd3cXBkV0ljZ2x3a2NjTFVUQmEzemRnVlNlbkZPMTZvZEpxSk1uVEpvMkw?oc=5)
 
 ## 3. 文化：文旅、文艺、非遗与体育（2 条）
 
