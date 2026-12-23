@@ -833,7 +833,7 @@ def reprint_country_pdfs(pages, countries):
 def refresh_country_pages(base_dir, manifest, pages):
     """刷新同日页面样式及侧栏，沿用国别采集时间，历史存档保持原样。"""
     import config
-    from renderer import render_html
+    from renderer import render_html, render_markdown
     original = config.ACTIVE_COUNTRY_CODE
     try:
         for page in pages:
@@ -846,13 +846,28 @@ def refresh_country_pages(base_dir, manifest, pages):
                 continue
             data = _read_json_safe(root / "news.json")
             config.activate_country(code)
-            rendered = render_html(
-                page["articles"], data.get("sources", []), total_archive_count=meta["archive_count"],
+            day = manifest["issue_date"]
+            if os.getenv("ITERATE") == "true":
+                md = render_markdown(page["articles"], generated_at=datetime.fromisoformat(meta["generated_at"]),
+                                     mode_label="审校版")
+                (root / "briefing.md").write_text(md, encoding="utf-8")
+                (root / "archive" / f"{day}.md").write_text(md, encoding="utf-8")
+            common = dict(total_archive_count=meta["archive_count"],
                 generated_at=datetime.fromisoformat(meta["generated_at"]),
                 llm_enabled=data.get("mode") == "llm", llm_model="",
                 markdown_text=(root / "briefing.md").read_text(encoding="utf-8"),
                 csv_text=(root / "events_dataset.csv").read_text(encoding="utf-8-sig"),
-                fx=page["fx"], manifest=manifest, from_dir=meta["output_subdir"],
+                fx=page["fx"], manifest=manifest,
+            )
+            if os.getenv("ITERATE") == "true":
+                archive = render_html(page["articles"], data.get("sources", []), **common,
+                    link_prefix="../", snapshot_label=day,
+                    from_dir=(meta["output_subdir"] + "/archive").strip("/"),
+                    pdf_href=f"{day}.pdf" if meta["has_pdf"] else "",
+                    pdf_download_name=f"{meta['name_zh']}国别动态_{day}.pdf")
+                (root / "archive" / f"{day}.html").write_text(archive, encoding="utf-8")
+            rendered = render_html(page["articles"], data.get("sources", []), **common,
+                from_dir=meta["output_subdir"],
                 pdf_href="briefing_latest.pdf" if meta["has_pdf"] else "",
                 pdf_download_name=f"{meta['name_zh']}国别动态_{manifest['issue_date']}.pdf",
             )

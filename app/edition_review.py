@@ -69,6 +69,10 @@ def snapshot(pages):
     articles = [a for p in pages for a in p["articles"]]
     counts = Counter(f for a in articles for f in flags(a))
     count = len(articles)
+    from urllib.parse import urlparse
+    counts["缺正文和导语且仅有聚合链接"] = sum(
+        "缺正文和导语" in flags(a) and urlparse(a.get("direct_url") or a.get("url") or "").hostname == "news.google.com"
+        for a in articles)
     counts.update({"入选": count, "有稿国家":sum(bool(p["articles"]) for p in pages),
                    "信源数":sum(p["status"].get("sources_total", 0) for p in pages),
                    "信源异常":sum(len(p["status"].get("sources_failed", [])) for p in pages),
@@ -122,7 +126,7 @@ def describe(pages, before, after, previous, issues, note, edits, refreshed):
     replacements = sum(len(p["status"].get("selection_changes", [])) for p in pages)
     rows = ["", "## 全刊检查", "", "本轮补采 " + ("、".join(refreshed) or "无需补采"),
             f"本期采集时，按同类同等级候选比较，优化选稿 {replacements} 条。", "", "| 检查项 | 上次已发布迭代 | 本次审校前 | 本次审校后 |", "|---|---:|---:|---:|"]
-    for key in ("入选","有稿国家","信源异常","缺汇率","快讯","摘要近似","摘要待核","缺正文和导语","长标题","缺来源"):
+    for key in ("入选","有稿国家","信源异常","缺汇率","快讯","摘要近似","摘要待核","缺正文和导语","缺正文和导语且仅有聚合链接","长标题","缺来源"):
         old = previous.get(key, 0) if previous else "—"
         rows.append(f"| {key} | {old} | {before.get(key,0)} | {after.get(key,0)} |")
     rows += ["", "不同批次稿量会变化。自动检查只提供线索。", "", "### 采集与选稿", ""]
@@ -238,3 +242,25 @@ def denominator(metric, total, snapshot):
     if metric == "信源异常":
         return snapshot.get("信源数") or "未知"
     return total
+
+
+def check_place(a):
+    """Only disambiguate Krabi when both publisher headline and article support it."""
+    headline = a.get("raw_title") or ""
+    source = a.get("body_text") or ""
+    if not all(re.search(r"\bKrabi\b", s, re.I) for s in (headline, source)):
+        return False
+    if re.search(r"phang.?nga|xayabou|sayabou|xaignabou|chaiyaphum", headline+" "+source, re.I):
+        return False
+    changed = False
+    for key in ("title","summary","body_zh","tags","entities","detail_points","tags_json","entities_json"):
+        value = a.get(key)
+        if not value:
+            continue
+        def correct(text):
+            return re.sub("攀牙府|猜亚武里府", "甲米府", text)
+        result = [correct(s) for s in value] if isinstance(value, list) else correct(value)
+        if value != result:
+            a[key] = result
+            changed = True
+    return changed

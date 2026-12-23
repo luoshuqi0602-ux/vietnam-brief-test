@@ -103,17 +103,18 @@ def candidates(a, focus=False):
     options = []
     for excerpt in re.findall(r"[^。！？\n]+。", text)[:10]:
         excerpt = excerpt.strip()
-        if not 22 <= len(excerpt) <= 62 or not re.search(r"[一-鿿]{4}", excerpt):
+        if not 22 <= len(excerpt) <= 66 or not re.search(r"[一-鿿]{4}", excerpt):
             continue
         if not re.search(r"\d|签署|拨款|通过|生效|实施|批准", excerpt):
             continue
-        if excerpt.startswith(("该", "他", "她", "此外", "其中", "这", "据悉", "上述", "图片")):
+        if excerpt.startswith(("该", "他", "她", "此外", "其中", "这", "据悉", "上述", "图片", "当天", "此次", "在此期间")):
             continue
-        if not any(title[i:i+3] in excerpt for i in range(len(title)-2)):
+        pairs = {title[i:i+2] for i in range(len(title)-1) if title[i:i+2] in excerpt}
+        if len(pairs) < 3 and not any(title[i:i+3] in excerpt for i in range(len(title)-2)):
             continue
-        if excerpt == old or re.search(r"摄于|资料图|图片|摄影|供图|照片|图为|版权所有|资料来源", excerpt):
+        if excerpt == old or re.search(r"由此|在此基础上|上述|前者|后者|摄于|资料图|图片|摄影|供图|照片|图为|版权所有|资料来源", excerpt):
             continue
-        if old and (len(excerpt) < len(old) + (-8 if focus else 8) or not set(re.findall(r"\d+", old)) <= set(re.findall(r"\d+", excerpt))):
+        if old and (len(excerpt) < len(old) + (-8 if focus else 8) or not set(re.findall(r"\d+", old)) <= set(re.findall(r"\d+", excerpt+" "+title))):
             continue
         if summarizer.refine_summary(dict(a, summary=excerpt)) == excerpt:
             options.append(excerpt)
@@ -193,12 +194,22 @@ def run():
     baseline = review.snapshot(pages)
     if not baseline["入选"]:
         raise RuntimeError("当日尚无入选稿件，保留现有版本")
+    corrected = {a["id"] for p in pages for a in p["articles"] if review.check_place(a)}
     issues, note = review.review(pages, before, ask, summarizer.get_llm_config())
     focus = {finding["id"] for finding in issues.values() if finding["summary"]}
     last_metric = previous.get("watch", {}).get("metric")
     if last_metric:
         focus.update(a["id"] for p in pages for a in p["articles"] if last_metric in review.flags(a))
     edits, ai = improve(pages, focus)
+    for page in pages:
+        for a in page["articles"]:
+            prior = previous.get("edits", {}).get(a["id"])
+            if prior and previous.get("day") == DAY and prior["title"] == a["title"]:
+                if prior["new"] == a["summary"] and "由此" in a["summary"]:
+                    options = candidates(a, True)
+                    if options and a.get("body_text", "").startswith(options[0]):
+                        edits[a["id"]] = dict(old=a["summary"], new=options[0], title=a["title"])
+                        a["summary"] = options[0]
     results = {name:trial(pages, name) for name in policy.PROFILES}
     layout = {}
     rows = []
@@ -221,11 +232,14 @@ def run():
         if not arts:
             rows.append(f"| {page['country_cfg']['name_zh']} | 0 | 0 | — | 无稿保留原版 |")
             continue
-        if any(a["id"] in edits for a in arts):
+        if any(a["id"] in edits or a["id"] in corrected for a in arts):
             save(page["folder"] / "news.json", page["news"])
         rows.append(f"| {page['country_cfg']['name_zh']} | {len(arts)} | {sum(not a['summary'] for a in arts)} | "
                     f"{before[i][0]} → {options[best][0]} | {current} → {best} |")
     same_day = previous.get("edits", {}) if previous.get("day") == DAY else {}
+    for key, edit in edits.items():
+        if key in same_day and edit["old"] == same_day[key]["new"]:
+            edit["original"] = same_day[key].get("original", same_day[key]["old"])
     after = review.snapshot(pages)
     watch, follow_up = review.priority(baseline, after, previous, issues, ask, summarizer.get_llm_config())
     save(policy.POLICY, dict(day=DAY, layout=layout, edits={**same_day, **edits}, metrics=after, watch=watch))
@@ -246,6 +260,8 @@ def run():
                  if p["news"].get("batch_id") == os.getenv("BRIEF_BATCH", "none")]
     lines.extend(review.describe(pages, baseline, after, previous.get("metrics", {}),
                                  issues, note, edits, refreshed))
+    if corrected:
+        lines.append(f"\n已根据英文原标题和正文交叉核对，修正 {len(corrected)} 条甲米府地名误译。")
     lines.extend(follow_up)
     REPORT.parent.mkdir(exist_ok=True)
     REPORT.write_text("\n\n".join(x for x in lines[:5] if x)+"\n"+"\n".join(lines[5:])+"\n", encoding="utf8")

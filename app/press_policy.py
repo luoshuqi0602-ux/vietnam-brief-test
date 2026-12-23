@@ -30,7 +30,7 @@ def reuse_edits(articles, day):
     from summarizer import refine_summary
     for article in articles:
         record = data.get("edits", {}).get(article["id"])
-        if not record or record["title"] != article["title"] or record["old"] != article["summary"]:
+        if not record or record["title"] != article["title"] or article["summary"] not in (record["old"], record.get("original",record["old"])):
             continue
         excerpt = record["new"]
         if excerpt in (article.get("body_zh") or article.get("body_text") or "") and refine_summary(

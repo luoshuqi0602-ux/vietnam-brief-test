@@ -75,3 +75,14 @@ class EditionReviewTests(unittest.TestCase):
         watch, rows = review.priority(recovered, recovered, {"watch":watch}, {}, fake, True)
         self.assertEqual(watch, {})
         self.assertIn("6/110 到 0/123","".join(rows))
+
+    def test_ambiguous_location(self):
+        a = dict(title="泰国攀牙府", raw_title="Krabi investigation", body_text="In Krabi and Phang Nga")
+        self.assertFalse(review.check_place(a))
+        a["body_text"] = "Authorities in Krabi"
+        self.assertTrue(review.check_place(a))
+        self.assertEqual(a["title"], "泰国甲米府")
+
+    def test_excerpt_stands_alone(self):
+        a = dict(title="中老缅泰启动巡逻", summary="", body_text="中老缅泰合作15周年联合巡逻活动由此拉开序幕。")
+        self.assertEqual(it.candidates(a), [])

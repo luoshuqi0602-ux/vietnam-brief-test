@@ -41,6 +41,7 @@ from indicators import fetch_country_fx
 from notifier import send_notifications
 from renderer import write_outputs
 from storage import NewsStore
+from edition_review import check_place
 from press_policy import reuse_edits
 from summarizer import (
     generate_reader_details,
@@ -254,6 +255,8 @@ def run_pipeline(
             article["summary"] = refine_summary(article)
 
         reuse_edits(curated, issue_date)
+        for article in curated:
+            check_place(article)
 
         if not store.fx_recently_fetched(minutes=10):
             snap = fetch_country_fx(COUNTRY_CONFIG)
