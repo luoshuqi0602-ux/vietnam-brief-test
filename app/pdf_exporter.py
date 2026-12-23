@@ -59,6 +59,18 @@ def _article_link(article: Dict[str, Any], site_url: str, issue_date: str) -> st
 def _article_weight(article: Dict[str, Any]) -> float:
     summary_len = len(str(article.get("summary") or ""))
     title_len = len(str(article.get("title") or ""))
+    if article.get("_balance_scale") == 0:
+        # Estimate wrapped lines separately for headlines, body, and source row.
+        import math
+        import unicodedata
+
+        def lines(key, width):
+            length = sum(1 if unicodedata.east_asian_width(ch) in "WF" else .55
+                         for ch in str(article.get(key) or ""))
+            return math.ceil(length / width)
+
+        return .28 * (1.15 * lines("title", 28) + lines("summary", 31)
+                      + .78 * max(1, lines("source_name", 19)) + .6)
     return 1.0 + min(0.55, summary_len / article.get("_balance_scale", 115.0)) + (0.25 if title_len > 26 else 0.0)
 
 

@@ -83,6 +83,7 @@ MIGRATION_COLUMNS = [
 
 class NewsStore:
     def __init__(self, db_path: Path):
+        self.selection_changes = []
         self.db_path = db_path
         self.db_path.parent.mkdir(parents=True, exist_ok=True)
         self._init_db()
@@ -493,6 +494,8 @@ class NewsStore:
                     if len(selected) >= limit:
                         break
 
+        from edition_review import selection_trial
+        selected, self.selection_changes = selection_trial(selected, deduped_pool, tier1)
         selected.sort(
             key=lambda x: (
                 shock_rank.get(x.get("shock_level", "low"), 1),

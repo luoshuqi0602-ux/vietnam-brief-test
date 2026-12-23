@@ -13,6 +13,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 import config
+import edition_review as review
 import pdf_exporter as pdf
 import press_policy as policy
 import summarizer
@@ -40,11 +41,11 @@ def load_edition():
         folder = OUT / c["output_subdir"]
         news, status = read(folder / "news.json"), read(folder / "status.json")
         articles, reason, rejected = screen_country(code, news, status, datetime.now(CN))
-        if reason or rejected or not articles or len(articles) > 24:
+        if reason or rejected or len(articles) > 24:
             raise RuntimeError(f"{code} 无可安全重排的当日数据，保留原版。{reason}")
         pages.append(dict(articles=articles, country_cfg=news["country"], fx=news.get("fx"),
                           generated_at=datetime.fromisoformat(news["generated_at"]),
-                          issue_date=DAY, code=code, folder=folder, news=news,
+                          issue_date=DAY, code=code, folder=folder, news=news, status=status,
                           site_url=os.environ["SITE_URL"] + (c["output_subdir"] + "/" if c["output_subdir"] else "")))
         failures.extend((code, x["name"]) for x in status.get("sources_failed", []))
     return pages, failures
@@ -56,7 +57,7 @@ def measure(html):
     document.fonts.ready.then(()=>{
       compose();
       const rows=Array.from(document.querySelectorAll('.sheet')).map(p=>[
-        Number(p.dataset.font),p.dataset.overflow==='true'||Array.from(p.querySelectorAll(
+        Number(p.dataset.font||0),p.dataset.overflow==='true'||Array.from(p.querySelectorAll(
         '.entry-title,.entry-sum,.entry-meta,.kpi-card,.foot')).some(el=>el.scrollWidth>el.clientWidth+2),
         p.querySelectorAll('.entry-title a').length]);
       document.body.innerText='METRICS'+JSON.stringify(rows)+'ENDMETRICS';
@@ -82,7 +83,7 @@ def trial(pages, name=None):
 
 def choose(results, current, count):
     valid = {k: size for k, (size, overflow, n) in results.items()
-             if not overflow and n == count and size >= 7}
+             if not overflow and n == count and (not count or size >= 7)}
     if not valid:
         raise RuntimeError("所有候选版式均未通过可读性检查")
     best = max(valid, key=valid.get)
@@ -91,13 +92,13 @@ def choose(results, current, count):
     return best
 
 
-def candidates(a):
+def candidates(a, focus=False):
     text = a.get("body_zh") or a.get("body_text") or ""
     old = a.get("summary") or ""
     title = a["title"]
     if not text or re.search("Anubis|验证码|网站管理员", text, re.I):
         return []
-    if old and summarizer.adds_detail(title, old) and len(old) >= 28:
+    if not focus and old and not review.flags(a) and len(old) >= 28:
         return []
     options = []
     for excerpt in re.findall(r"[^。！？\n]+。", text)[:10]:
@@ -110,7 +111,9 @@ def candidates(a):
             continue
         if not any(title[i:i+3] in excerpt for i in range(len(title)-2)):
             continue
-        if old and (len(excerpt) < len(old)+8 or not set(re.findall(r"\d+", old)) <= set(re.findall(r"\d+", excerpt))):
+        if excerpt == old or re.search(r"摄于|资料图|图片|摄影|供图|照片|图为|版权所有|资料来源", excerpt):
+            continue
+        if old and (len(excerpt) < len(old) + (-8 if focus else 8) or not set(re.findall(r"\d+", old)) <= set(re.findall(r"\d+", excerpt))):
             continue
         if summarizer.refine_summary(dict(a, summary=excerpt)) == excerpt:
             options.append(excerpt)
@@ -123,6 +126,10 @@ def judge(batch, cfg):
               "逐条判断哪句候选比原摘要多出可核实且与标题直接相关的重要事实。"
               "缺乏上下文、重复、数字冲突、机器翻译异常或无实质提升一律选0。"
               "只返回JSON对象，键为稿件标识，值为从1开始的候选序号或0。")
+    return ask(batch, cfg, prompt)
+
+
+def ask(batch, cfg, prompt):
     payload = {"model":cfg["model"], "temperature":0, "max_tokens":400,
                "response_format":{"type":"json_object"},
                "messages":[{"role":"system","content":prompt},
@@ -133,9 +140,10 @@ def judge(batch, cfg):
         return json.loads(json.load(resp)["choices"][0]["message"]["content"])
 
 
-def improve(pages):
+def improve(pages, focus=()):
     cfg = summarizer.get_llm_config()
-    rows = [(a, opts) for p in pages for a in p["articles"] if (opts := candidates(a))]
+    rows = [(a, opts) for p in pages for a in p["articles"] if (opts := candidates(a, a["id"] in focus))]
+    rows.sort(key=lambda row: row[0]["id"] not in focus)
     selected = {}
     if not cfg:
         return selected, "未配置模型，保留原稿"
@@ -182,7 +190,15 @@ def run():
     before = trial(pages)
     retries = retry_sources(failures)
     previous = policy.load()
-    edits, ai = improve(pages)
+    baseline = review.snapshot(pages)
+    if not baseline["入选"]:
+        raise RuntimeError("当日尚无入选稿件，保留现有版本")
+    issues, note = review.review(pages, before, ask, summarizer.get_llm_config())
+    focus = {finding["id"] for finding in issues.values() if finding["summary"]}
+    last_metric = previous.get("watch", {}).get("metric")
+    if last_metric:
+        focus.update(a["id"] for p in pages for a in p["articles"] if last_metric in review.flags(a))
+    edits, ai = improve(pages, focus)
     results = {name:trial(pages, name) for name in policy.PROFILES}
     layout = {}
     rows = []
@@ -202,12 +218,17 @@ def run():
             best = choose({current:before[i]}, current, len(arts))
             options[best] = before[i]
         layout[code] = best
+        if not arts:
+            rows.append(f"| {page['country_cfg']['name_zh']} | 0 | 0 | — | 无稿保留原版 |")
+            continue
         if any(a["id"] in edits for a in arts):
             save(page["folder"] / "news.json", page["news"])
         rows.append(f"| {page['country_cfg']['name_zh']} | {len(arts)} | {sum(not a['summary'] for a in arts)} | "
                     f"{before[i][0]} → {options[best][0]} | {current} → {best} |")
     same_day = previous.get("edits", {}) if previous.get("day") == DAY else {}
-    save(policy.POLICY, dict(day=DAY, layout=layout, edits={**same_day, **edits}))
+    after = review.snapshot(pages)
+    watch, follow_up = review.priority(baseline, after, previous, issues, ask, summarizer.get_llm_config())
+    save(policy.POLICY, dict(day=DAY, layout=layout, edits={**same_day, **edits}, metrics=after, watch=watch))
     articles = [a for page in pages for a in page["articles"]]
     weak = sum(bool(a["summary"]) and not summarizer.adds_detail(a["title"], a["summary"]) for a in articles)
     if weak:
@@ -220,7 +241,12 @@ def run():
              f"采集时失败 {len(failures)} 个信源。最多复查前六个。"+("、".join(retries) or "无待复查项。"),
              "读者满意度未知，自动检测不代表读者评价。", "",
              "| 国家 | 稿件 | 快讯 | 正文字号 pt | 分栏方案 |","|---|---:|---:|---:|---|", *rows,
-             "", "四种方案比较栏距及长摘要的排版权重。保持每国一页。相同内容下字号提升不足 0.1 pt 则保留现有方案。"]
+             "", "六种方案比较栏距、摘要长度和中英文预计换行数。保持每国一页。相同内容下字号提升不足 0.1 pt 则保留现有方案。"]
+    refreshed = [p["country_cfg"]["name_zh"] for p in pages
+                 if p["news"].get("batch_id") == os.getenv("BRIEF_BATCH", "none")]
+    lines.extend(review.describe(pages, baseline, after, previous.get("metrics", {}),
+                                 issues, note, edits, refreshed))
+    lines.extend(follow_up)
     REPORT.parent.mkdir(exist_ok=True)
     REPORT.write_text("\n\n".join(x for x in lines[:5] if x)+"\n"+"\n".join(lines[5:])+"\n", encoding="utf8")
 
@@ -230,7 +256,7 @@ def verify():
     expected = [len(p["articles"]) for p in pages]
     html = COMBINED.with_name("asean_11_countries_print.html").read_text(encoding="utf8")
     metrics = measure(html)
-    if [n for _,_,n in metrics] != expected or any(bad or size < 7 for size,bad,_ in metrics):
+    if [n for _,_,n in metrics] != expected or any(bad or (count and size < 7) for size,bad,count in metrics):
         raise RuntimeError("版面、字号或精读入口未通过检查")
     content = COMBINED.read_bytes()
     manifest = read(OUT / "countries_manifest.json")
@@ -243,6 +269,17 @@ def verify():
             link = (p["site_url"]+"archive/"+DAY+".html#read-"+a["id"]).encode()
             if link not in content:
                 raise RuntimeError("PDF 内缺少精读链接")
+    for p in pages:
+        single = p["folder"] / "briefing_latest.pdf"
+        if pdf.count_pdf_pages(single.read_bytes()) != 1:
+            raise RuntimeError(f"{p['code']} 单页页数异常")
+        if p["articles"]:
+            archive = (p["folder"] / "archive" / f"{DAY}.html").read_text(encoding="utf8")
+            if any(a["id"] not in archive for a in p["articles"]):
+                raise RuntimeError(f"{p['code']} 精读存档缺稿")
+    regional = COMBINED.with_name("briefing_latest.pdf")
+    if pdf.count_pdf_pages(regional.read_bytes()) != 1:
+        raise RuntimeError("区域速览页数异常")
     with REPORT.open("a", encoding="utf8") as out:
         out.write(f"\n已核对 11 页、{sum(expected)} 条精读链接、刊期和文件校验值。\n")
     if os.environ.get("GITHUB_STEP_SUMMARY"):

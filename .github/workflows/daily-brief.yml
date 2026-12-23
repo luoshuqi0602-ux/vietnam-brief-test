@@ -10,7 +10,7 @@ on:
   workflow_dispatch:
     inputs:
       iterate:
-        description: "仅运行当日迭代、验证和发布，不采集新一期或发信"
+        description: "按需补采、审校当日简报、验证并发布，不发信"
         type: boolean
         default: false
       countries:
@@ -103,7 +103,14 @@ jobs:
           from config import ASEAN_COUNTRY_CODES, ASEAN_COUNTRY_MAP
           raw = (os.environ.get("INPUT_COUNTRIES") or "all").strip().lower()
           skip_build = "false"
-          if os.environ.get("ITERATE") == "true" or raw == "none":
+          if os.environ.get("ITERATE") == "true":
+              from edition_review import plan
+              from config import ASEAN_COUNTRIES, PROJECT_ROOT
+              actions = plan(PROJECT_ROOT / "output", ASEAN_COUNTRIES)
+              print("补采原因", actions)
+              codes = list(actions) or ["vn"]
+              skip_build = "false" if actions else "true"
+          elif raw == "none":
               skip_build = "true"
               codes = ["vn"]
           elif raw in ("", "all"):
@@ -162,7 +169,10 @@ jobs:
           WECOM_WEBHOOK: ${{ secrets.WECOM_WEBHOOK }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: python -u app/run.py --country ${{ matrix.country }} --notify --strict
+        run: |
+          args=(--country "${{ matrix.country }}" --strict)
+          if [ "$ITERATE" != true ]; then args+=(--notify); fi
+          python -u app/run.py "${args[@]}"
 
       - name: 打包单国成果（零冲突分区）
         if: steps.run_country.outcome == 'success'
@@ -232,12 +242,6 @@ jobs:
       - name: 安装中文字体（用于导出东盟联合单页 PDF）
         run: bash scripts/ensure_fonts.sh
 
-      - name: 同日审校、失败信源复测与四套版式实测
-        if: env.ITERATE == 'true'
-        env:
-          SILICONFLOW_API_KEY: ${{ secrets.SILICONFLOW_API_KEY }}
-        run: python -u app/daily_iteration.py run
-
       - name: 下载全部单国产物
         if: needs.prepare.outputs.skip_build != 'true' || inputs.recover_run != ''
         uses: actions/download-artifact@v4
@@ -248,7 +252,7 @@ jobs:
           path: _incoming
           merge-multiple: true
 
-      - name: 合并单国数据并生成东盟 11 国总览页、联合 PDF 与跨国面板 CSV
+      - name: 合并单国数据和核对恢复批次
         env:
           SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
         run: |
@@ -266,7 +270,15 @@ jobs:
           if (inc / "output").exists():
               shutil.copytree(inc / "output", Path("output"), dirs_exist_ok=True)
           PY
-          python -u app/assemble.py
+
+      - name: 全刊审校、失败信源复测与六套版式实测
+        if: env.ITERATE == 'true'
+        env:
+          SILICONFLOW_API_KEY: ${{ secrets.SILICONFLOW_API_KEY }}
+        run: python -u app/daily_iteration.py run
+
+      - name: 汇编当期简报
+        run: python -u app/assemble.py
 
       - name: 核验成品 PDF、版面和精读链接
         if: env.ITERATE == 'true'

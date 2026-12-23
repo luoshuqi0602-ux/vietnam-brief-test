@@ -304,6 +304,7 @@ def run_pipeline(
             ai_done=ai_done,
             fx_ok=bool(fx),
         )
+        status["selection_changes"] = store.selection_changes
         (out_dir / "status.json").write_text(json.dumps(status, ensure_ascii=False, indent=2), encoding="utf-8")
         print(f"      -> 运行状态 : {status['level_label']}（{status['message']}）")
 

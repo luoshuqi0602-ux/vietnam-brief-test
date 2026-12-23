@@ -11,6 +11,7 @@
 from __future__ import annotations
 
 import argparse
+import re
 import csv
 import html
 import io
@@ -215,6 +216,10 @@ def _select_regional_top_articles(
 
     selected: List[Dict[str, Any]] = []
     seen: set = set()
+    # 同一篇报道可能同时被两国收录，速览只展示一次，国别页均保留。
+    def key(article):
+        return re.sub(r"[\W_]", "", (article.get("title") or "").casefold()) or article["id"]
+
     max_rounds = 6
     for r_idx in range(max_rounds):
         for c in ASEAN_COUNTRIES:
@@ -224,7 +229,7 @@ def _select_regional_top_articles(
                 break
             if r_idx < len(q):
                 a = q[r_idx]
-                uid = f"{code}:{a['id']}"
+                uid = key(a)
                 if uid not in seen:
                     seen.add(uid)
                     selected.append(a)
@@ -242,7 +247,7 @@ def _select_regional_top_articles(
             reverse=True,
         )
         for a in rest:
-            uid = f"{a['country_code']}:{a['id']}"
+            uid = key(a)
             if uid not in seen:
                 seen.add(uid)
                 selected.append(a)
@@ -993,7 +998,7 @@ def assemble_asean(
     panel_fx_csv, total_panel_fx = _merge_panel_fx(base_dir)
     (asean_dir / "asean_fx_rates.csv").write_text(panel_fx_csv, encoding="utf-8-sig")
 
-    if not skip_pdf and os.getenv("BRIEF_SELECTED") == "none":
+    if not skip_pdf and (os.getenv("BRIEF_SELECTED") == "none" or os.getenv("ITERATE") == "true"):
         reprint_country_pdfs(country_pages, manifest_countries)
 
     # 3A. 生成东盟 11 国合集 PDF（严格 11 页，一国一页，越南排第 1 页）

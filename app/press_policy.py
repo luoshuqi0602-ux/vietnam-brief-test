@@ -5,7 +5,8 @@ from pathlib import Path
 POLICY = Path(__file__).resolve().parents[1] / "data" / "press-policy.json"
 # gutter (pt), weight of a long summary in the column partition.
 PROFILES = {"standard": (21, 115), "compact": (16, 115),
-            "weighted": (21, 58), "balanced": (16, 58)}
+            "weighted": (21, 58), "balanced": (16, 58),
+            "lines": (19, 0), "narrow": (15, 0)}
 
 
 def load():
