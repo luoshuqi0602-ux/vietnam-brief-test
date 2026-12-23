@@ -3,8 +3,8 @@
 
 ## 2. 经济：发展、产业、财税、金融与贸易（1 条）
 
-1. **伍德赛德能源调整资产组合**
-   - 伍德赛德能源公司调整其资产组合，成为澳大利亚ASX 20能源巨头之一。
+1. **伍德赛德拟转让大日出气田权益**
+   - 东帝汶国企TimorGap已与伍德赛德签约，交易尚未交割，部分对价取决于后续条件能否达成。
    - 来源：Kalkine Media（12-23 08:36） | 情绪：中性 | 主体：伍德赛德能源 / ASX 20 | [原文](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOM09YSUxjSjhQS3BDLTFhWlh4cTZIR3FaZUxDOHVvcVRKNEFXZlNoWmR2SXhyOWV6LUdLVXhCdXM0eVBSenhuZW5pUGFhOWdDYldKZ3hhOUx4TUJnams3bzdJWTd6Q0pZX0psZUFmSnh0OFFSdVdpaW10Z3U2OHBVN0pzV3pHekl4U0M0VTNwdmZ1amFHY2ZyX2VaREVwWmJRemJPYVdmQm92dw?oc=5)
 
 ## 4. 社会：教育、医疗、民生与公共安全（1 条）

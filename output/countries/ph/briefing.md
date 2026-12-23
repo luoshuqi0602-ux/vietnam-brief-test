@@ -3,24 +3,24 @@
 
 ## 1. 政治：党政会议、政策、法治与治理（5 条）
 
-1. **政治分析师认为Sotto适合副总统职位**
-   - 政治分析师Ronald Llamas认为Sotto在公共服务、沟通、政治谈判和联盟建设方面经验丰富，适合副总统职位。
+1. **菲政治分析人士谈索托的副总统提名**
+   - 拉马斯列举索托担任副市长的经历和协调联盟的能力。提名仍需国会两院分别表决过半。
    - 来源：Facebook（12-23 10:35） | 情绪：中性 | 主体：Tito Sotto | [原文](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWThvOUtud3JFMlJYa2gxRFZod1FNUl8xTEppU09BTmxrbTRDdW9aYkMxbVJGVnN0RW90NmM4U00yLXRSc1A2bjZjMTlVUzV4anUxd2RLN1hJbnR4UWt0dWxLY3pvRXVCTDlreFFsUzlXcHRCcGRiOFZTdGQ0dzBZR3ZrV0FuaElnRl9fLXE4VFVkYU54YlRfSGRGSWM2TEgwMlAxamtkekppYjItTU5HNmhmcWpZQ2Z3c3M5QUpfTkJSY0c4eENTSTd1cEJiZWNXN0JTMU5LNDkwSHBGUnc?oc=5)
 
-2. **马科斯拒绝内政部首长职位**
-   - 参议院临时议长维森特·索托三世拒绝了内政部首长职位，表示愿意作为‘问题解决者’帮助任何需要的机构。
+2. **索托否认获邀出任菲律宾内政部长**
+   - 他表示，若获马科斯总统授权，他愿意协助有需要的政府部门处理难题。
    - 来源：Facebook（12-23 09:12） | 情绪：中性 | 主体：维森特·索托三世 / 内政部首长 / 马科斯 | [原文](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOazNvOUtWcGp2dmhfTzBvQUlfcFRHMy16RDV5Tlh1dkU4NGZqT1cxMVNLeHhxVWR4REQ4THRDXzVqZzlfOVUweVhJdlVlOE5vNExSTWhUamRDenAzcm1QWkk4Q2JtQlZWbWx1OXRWQ1VPekpnY00yalNydllBdkNDZFpMOUpMM3NGWi1qQ1RvTHhfV18wbko5NUFicE9IMEdfRHp2b2l0YWNOZ2JKUHNLenNqRjZaLVhmR2lqd3ZXaVlsWGpuTkVBbXpPTVdmR1A4M1FlRTRnc2RzeDc4WHc?oc=5)
 
-3. **参议院首次听证会回顾**
-   - 参议院就Upsilon Sigma Phi成员Nico Sebastian Roque的疑似酗酒致死事件举行首次听证会。
+3. **菲律宾参议院首度听证大学生疑遭入会霸凌致死案**
+   - 参议员22日就法医鉴定结果询问警方专家，死者头部和身体多处有钝器伤。
    - 来源：Facebook（12-23 09:22） | 情绪：中性 | 主体：Upsilon Sigma Phi | [原文](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVnVSYkhGMVdUWVd5NEhKOGkyV0NBY2VfQ0JLZmJXWm5SQmo3MWdLYXlwUy1RTWI4WDBCNlV3VHFmY3FLblVxVzFQeExiaWdsaUVJQ1p3NHNYZVJRaHE1M3dFV055cFVDUGVVRVdsS3VteTNoZXhlZHhhRjhhVUZlLWJoWS1vYkdrb0JZUmxfZmxsX1FRd3BKb0ZkUjVQazhvMHRRYmItQm5TV0RHUEo5aVBOcGx2bDNQUkYtb1MxNVhaODJ6U3FTaUgzUGxrNXk2V0ZUVy0yam5PUkE?oc=5)
 
-4. **马科斯总统今日无公开行程**
-   - 
+4. **马科斯23日没有公开行程**
+   - 菲律宾总统通讯办公室表示，总统当天将跟进国家预算进展，并处理其他公务。
    - 来源：Facebook（12-23 10:46） | 情绪：中性 | 主体：Ferdinand Marcos Jr. | [原文](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVmpkTGRsR3VLOVNpdHFGbTRaMWZHcUIxdFhwU1VPZUVtaVo2NTJKZnhHRE4tY0V1ODN2V1d1SFNXbnRad0JxQTRzSk1WOXNXdmktQlM3XzJrRC1MOFFMRGR3Y09tYkpvMGt0bDd4MldkcUlXTkwzUVVmcndMTmZxb3IxdmV3UGdjU3lqaE9OdW1aZ0dYS3NuUlJoaDUtVVRkR19Pam9mUmQwZVRyQlJRLVNDQndnRDZ5ZGotaGxDMjdkYmtyT0JoVERNYUZiQ1U4MUNLaHczM3ByUXU2RHc?oc=5)
 
-5. **马科斯总统健康状况良好**
-   - 马科斯总统因身体不适未能出席菲律宾武装部队成立91周年纪念活动，但目前状况良好。
+5. **菲律宾总统府通报马科斯身体状况**
+   - 马科斯周一因身体不适缺席武装部队成立91周年庆典，总统府随后表示他休息后状况良好。
    - 来源：Facebook（12-23 05:00） | 情绪：中性 | 主体：Ferdinand Marcos Jr. / Malacañang | [原文](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQT1dZYTJtN1ZxRDdMeHJiQldCV29iWkp4QWVqeHZLa3VUMTRWc1EyRmloVGc4MXNuTzBMMlQ0aURVUUhzTEJiUVVYbzZmS3ZVQUhiMFlvTEFHYTFwbkJlbU1nYkgtM2FuTTRxbXVlN0VNWXVwRDZZWDZqUkdpUzJkQWEzMDB3MGdKcE9ZUXJrWUI2STRBM3ZGdkZoT3FHU2NlanUtWVZpRkp2SmUwVW5FMTltaUpzNkpwVzh1WXhISmR6Rkx1a0dia0s3b2R1dHNZaXp5cFJxc01iR3VT?oc=5)
 
 ## 2. 经济：发展、产业、财税、金融与贸易（14 条）
@@ -103,6 +103,6 @@
    - 菲律宾能源部授予12个废物能源项目合同，总容量为428兆瓦，旨在多元化电力供应。
    - 来源：Philstar Business（12-23 00:00） | 情绪：偏多 | 主体：DOE / Luzon | [原文](https://www.philstar.com/business/2026/12/23/2578522/doe-awards-12-contracts-waste-energy-projects)
 
-2. **雀巢菲律宾推进净零目标**
-   - 雀巢菲律宾通过可再生能源、再生农业和可持续采购推进净零目标。
+2. **雀巢菲律宾披露减排进展**
+   - 公司称，截至2025年底，温室气体净排放量较2018年下降24.52%，超过原定20%的阶段目标。
    - 来源：Manila Bulletin（12-23 07:24） | 情绪：偏多 | 主体：Nestlé Philippines | [原文](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWFV6U0J6QWxEMjNtUUYwNTNXTERjeEI5UFJIcVhjWGhGeEJmd2xHcW1TbjlWdWc5MW5lLWhjM0RwRzZuNE9sN28zbDdHSDVGSjljMmhPUlczQ2JkTFhZU2pFWnduSWpyb3M2MHY0Nk1wdlBteDdnS183em5Cc0FmMWV0UXdsSXI2VnlMYmJlQXFkNGFtb3dTVnpVMVUwZzdPekdMc09fNFRDSWtRVy1Ud1JjZjQzbVFsbWhsa2VkcHNYclVnOWpSTWVOMDlsZWtmQ3JZeW1oZE5UMFh0STBj?oc=5)

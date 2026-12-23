@@ -7,16 +7,16 @@
    - 普拉博沃赞扬印尼森林区域执法特别工作组通过林业执法回收了23.97万亿印尼盾的国家资金。
    - 来源：Tempo.co English（12-23 09:27） | 情绪：偏多 | 主体：普拉博沃 / 23.97万亿印尼盾 | [原文](https://news.google.com/rss/articles/CBMipgFBVV95cUxONWM1T19tcld0WW1RUjdrYWdoc1pwYWFRdWRaZXoyYS0tTVhVLXVmX182WnFXZVMyUjd1d0ZreGFsQVVoREREV0VreHRLWGlmQ3VYeFN0RlNZZFphazE1aFVBMjRNd3Bxa2s2cEZWUjR2dWJJb3VON3dsRVo1dlpDcjljckV1Qm9DaTBzcjNWeGh4Z0RkSjhqMGQxZk5ibGJhSHR2R29n?oc=5)
 
-2. **普拉博沃：印尼不是老鼠的国家，我们将以尊严站立**
-   - 印尼总统普拉博沃发表声明，强调印尼是一个有尊严的国家，不会成为老鼠的国家。
+2. **普拉博沃强调追缴林地违规罚款**
+   - 22日，印尼总检察院在雅加达举行移交仪式，涉及林地违规行政罚款等款项共23.9万亿印尼盾。
    - 来源：Kompas.com（12-23 09:24） | 情绪：偏多 | 主体：普拉博沃 | [原文](https://news.google.com/rss/articles/CBMitgFBVV95cUxPRERMVlR6eFFFVFpxZzRVTjF1UjR3Ym45enZzY1EwUVVJWVZvamg4MDJ1b3ZHZFB3d1hFSU5WRWlDOW16YVdhRXZ4bmpEYjNvYjRUeDZRNE1aTGhmWlJOVklpSWctNWlrenZQS21qaHdvRE1NQnJoeEJaWnhTVzc3c3ozd09odXMzR3AzT0RlSWNYd25qTmg3eURzZGFVMjlaOW9GTVNMMkZ1Z1RSUkFSUDJnNG5ndw?oc=5)
 
 3. **印尼财长回应反贪会关于财金部门在反腐中的角色**
    - 印尼财长苏哈希尔·纳扎拉回应反贪会关于财金部门应参与反腐战略的建议，表示将先进行检查。
    - 来源：CNBC Indonesia 政经（12-23 09:20） | 情绪：中性 | 主体：苏哈希尔·纳扎拉 / 反贪会 | [原文](https://www.cnbcindonesia.com/news/20261223064424-4-796558/kpk-singgung-peran-kemenkeu-di-pencegahan-korupsi-ini-jawaban-menkeu)
 
-4. **普拉博沃警告依赖进口的危险**
-   - 
+4. **普拉博沃警告过度依赖进口的风险**
+   - 印尼总统府通报，22日的会议还涉及收回土地的移交和第九批社会林业许可，粮食自主是议题之一。
    - 来源：VOI.ID（12-23 08:04） | 情绪：偏空 | 主体：普拉博沃 | [原文](https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBoSDNWaEJQOFE0cDd2OEM1ZlhVWlE5ZVNtSU5uN1hrVHVTMlViWFp5REk3aHdnczdwT3gyVkpxNzFlRFk?oc=5)
 
 5. **普拉博沃承诺帮助农民提高生产力，减少进口**
@@ -73,8 +73,8 @@
    - 
    - 来源：Post Courier（12-23 05:41） | 情绪：偏多 | 主体：印尼工业巨头 / 巴布亚新几内亚 / 镍下游枢纽 | [原文](https://news.google.com/rss/articles/CBMingFBVV95cUxQTm1XWDdibUhEYnIyZzdxM3RQY3JIUVhXMmkzTFB6SWdIdDQtNVpJdEk5WjdFLWp3V2tvRmxjOEFtdDJVUmVtWFhnaDdCc2ZmMnJMLWNTbFpHZ3UtUXFvM1AzY1hxeFJlYk81eUcycVYwWGlPZ1pvWlRXS18yaDJIYWtkYVNHaVZxajJCYVI2eUVGQU1fazEwQlBIaC1CQQ?oc=5)
 
-12. **印尼调整美贸易协议以降低关税风险**
-   - 
+12. **印尼媒体称印尼调整对美贸易协议以降低关税风险**
+   - 印尼经济统筹部称，修订旨在稳定出口准入条件。双方今年2月已在华盛顿签署有关实施协议的联合声明。
    - 来源：RRI.co.id（12-23 05:08） | 情绪：中性 | 主体：印尼 / 美国 / 贸易协议 | [原文](https://news.google.com/rss/articles/CBMinAFBVV95cUxPV20zXzlNMktVLXdrWTFLUE9XUmlXNU15VjVqQktFZTNDRU5qR1ZUTGxCTDNXNXVaalp1WGJxVWhTZnRmcFVYWHI0aGdZa1JCUjdtVTJEWEphZUMwODI4LU84NFM5MWJVbmJiejEwTkNnelZnd1VVRHI0SGdiYUlLRmFla0FKNHh6cjVNV2N6R281WDNhU0R6OEdBZUQ?oc=5)
 
 13. **欧盟与印尼签署自贸协定，棕榈油出口迎关税利好**

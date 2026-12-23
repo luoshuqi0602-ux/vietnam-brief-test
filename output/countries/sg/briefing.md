@@ -25,8 +25,8 @@
    - 尽管美国供应增加和中东出口恢复，但由于欧洲需要重建库存，亚洲和欧洲之间的LNG竞争将保持紧张态势，价格将保持高位。
    - 来源：海峡时报商业（12-23 08:48） | 情绪：中性 | 主体：LNG market / Asia-Europe | [原文](https://www.straitstimes.com/business/asia-europe-lng-competition-to-keep-market-tight-despite-2027-supply-gains)
 
-5. **MAS要求金融机构加强安全监控**
-   - 新加坡金融管理局要求金融机构加强安全监控以应对全球网络攻击事件增多。
+5. **新加坡金管局要求金融机构加强网络安全监控**
+   - 
    - 来源：手机新浪网（12-23 10:45） | 情绪：中性 | 主体：MAS / 金融机构 | [原文](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9nRVlMSHhORVh0cEdfeFNqVXlfbHFXSW5acHZ4bF9Jd1Y4dTNLVFBNSnFBQnlleWpXcFRTUlhnY00ybTdCOTFQemhNZHIycjg?oc=5)
 
 6. **新加坡元在圣诞假期前窄幅波动**
@@ -57,6 +57,6 @@
    - 新加坡将在2027年密切关注因污染问题被调查的公司结果，此前新加坡空气质量在9月和10月曾达到不健康的水平，政府依据12年的烟霾法发出法律通知。
    - 来源：海峡时报新加坡（12-23 05:00） | 情绪：中性 | 主体：新加坡 / 烟霾法 | [原文](https://www.straitstimes.com/singapore/environment/after-changes-to-haze-law-spores-probe-into-firms-will-be-keenly-watched)
 
-2. **新加坡表示其排放量将在2030年前不会达到峰值**
-   - 
+2. **新加坡更新减排路径**
+   - 预计2030年排放量约为6000万吨二氧化碳当量，2035年目标为4500万至5000万吨，进口电力和碳捕集项目面临延期。
    - 来源：ESG News（12-23 01:53） | 情绪：中性 | 主体：新加坡 / 排放量 / 2030年 | [原文](https://news.google.com/rss/articles/CBMibEFVX3lxTE40TWl3NWNtOHJjMUhlZkVuRWxraVRoWS1yTERhSDQ3RDRNWW9JRERyQ0Qxbm9mRnBBTTg5TmkzZW5wekZWV3pqb2hnbm03eXZ3Wnp5MzdaMWFqaG1iWUhvRHJoVzN0MVd1dVFHVA?oc=5)

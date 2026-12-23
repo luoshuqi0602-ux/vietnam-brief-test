@@ -1,7 +1,7 @@
 # 越南国别动态每日简报 (2026-12-23)
-> 更新时间：2026-12-23 11:07 (UTC+8) | 模式：审校版 | 本期精选 24 条（高冲击候选 2 条）
+> 更新时间：2026-12-23 11:07 (UTC+8) | 模式：审校版 | 本期精选 22 条（高冲击候选 2 条）
 
-## 1. 政治：党政会议、政策、法治与治理（5 条）
+## 1. 政治：党政会议、政策、法治与治理（4 条）
 
 1. **胡志明市市长祝贺干部调整并强调组织架构重组的重要性**
    - 胡志明市市长在会上祝贺被调动和任命的干部，并强调组织架构重组不会影响各领域的职责和要求。重组遵循中央关于精简机构、提高效率的方针。
@@ -15,12 +15,8 @@
    - 中央宣教部要求全国在每年7月27日举行‘全国感恩日’和‘烈士纪念日’，以纪念历代人民在建设与保卫国家过程中的贡献和牺牲。
    - 来源：VietnamNet 政治（12-23 09:22） | 情绪：偏多 | 主体：中央宣教部 / 中央政治局第130号结论 | [原文](https://vietnamnet.vn/ngay-27-7-hang-nam-ca-nuoc-se-danh-mot-phut-tuong-niem-chung-2587637.html)
 
-4. **越南进一步限制死刑：从立法改革到司法实施**
-   - 
-   - 来源：Legal 500（12-23 04:07） | 情绪：中性 | 主体：越南 / 死刑 | [原文](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNa2EtZU90V0hjand3QkJaV19zTUN4Qlc4MGhvd1M2ZzdTTzR4bUg3eDBJbWg4ZE0zQ01oRmd3Tm9CdUVYWDFvLVJmd0RUT1lUdGVKT1NjUDRxeTVmNnhGMDg2YjBqX0QyTHRwYlNGVm8xdVN3RFpMSVlDY2NpRDFiMHlVZmdTRy1oMXh2aTFfaE8zdUl6VHJOSWNubTF6dnlaREpXSXNNRW5rV3pNSEFHdmdVV1NtWlVUUF8tbVNkRkdRVzdsXzAtSWkzc0RxeGMyMVhZLXdqVDR3RkU2Ty10aXFHSXdCY3FX?oc=5)
-
-5. **科技部完成97.3%任务**
-   - 越南科技部完成决议57任务97.3%，数字产业收入达3270亿美元。
+4. **越南科技部公布年度任务进度**
+   - 截至12月11日，519项任务已完成505项，完成率97.3%。越南在全球创新指数139个经济体中排名第43。
    - 来源：BigGo Finance（12-23 02:05） | 情绪：偏多 | 主体：越南科技部 / 决议57任务 / 3270亿美元 | [原文](https://news.google.com/rss/articles/CBMidkFVX3lxTFBSZnhnTDJSUm9iUzN1SnlRdWh4R2hhSFp2REpuYWg3OFRHZ2FaRG4tODZ5eElmNjlKYzdBeHBJdTVzdFFjME80alRSREF3Ul9IcGs1amtRSlRvdG1wZkhKaXBVWTZETmNFWXlaai1yLU5xUFRLd1E?oc=5)
 
 ## 2. 经济：发展、产业、财税、金融与贸易（8 条）
@@ -59,8 +55,8 @@
 
 ## 3. 文化：文旅、文艺、非遗与体育（2 条）
 
-1. **数字护照：越南农产品进军800亿美元出口目标的机会**
-   - 
+1. **越南用数字追溯平台推动农产品出口**
+   - 国家追溯平台拟为农产品提供可核验的产地和流通记录，帮助出口商满足市场准入要求，支持800亿美元出口目标。
    - 来源：Vietnam.vn（12-23 10:15） | 情绪：偏多 | 主体：数字护照 | [原文](https://news.google.com/rss/articles/CBMirAFBVV95cUxPbUFxV2lMV0hicDM4bGpXc0dPYjdYZks3Y3czYzI2Y3pITzlfdzYwWlNvQ3V1U3dVZWVpdE14S0RCN0tRRlpGdHJYTkJOcWZrRVpnSFVBOEhiWk9BelloV2h6eHBsQi1PUkowdFEyWFZIM3VIbnVhWWp4bjlEZEM0RVYwVEVncmp3VDNSbWdSOUwxelVDc3VzclZXX2U3dXlQbEg0NzU0ejczejhu?oc=5)
 
 2. **越南将牙科列为医疗旅游发展计划重点**
@@ -81,30 +77,26 @@
    - 2026年招聘市场变化，建筑和制造行业需求大幅增加，IT行业需求大幅减少。
    - 来源：VnExpress 越文时政社会（12-23 01:00） | 情绪：中性 | 主体：建筑 / 制造 / IT | [原文](https://vnexpress.net/tuyen-dung-nganh-xay-dung-tang-manh-it-giam-sau-nhat-5159000.html)
 
-## 5. 生态：环保、污染治理与绿色发展（2 条）
+## 5. 生态：环保、污染治理与绿色发展（1 条）
 
-1. **越南即将建立一个覆盖8.7万公顷的海洋公园**
-   - 
+1. **越南广宁省拟设海洋公园**
+   - 拜子龙湾拟议园区面积约8.7万公顷，规划涉及生态保护、游艇和海上旅游活动。
    - 来源：Vietnam.vn（12-23 07:16） | 情绪：中性 | 主体：越南 | [原文](https://news.google.com/rss/articles/CBMiekFVX3lxTE1LUjR5bkRDdlRaYjg2RWN0R3ptcEtPWjFIR250ZnJ4cXpIcldHZnNJQThJN200RFAtOS1yd0VCUU9YMEl4T2tJU0hrM3FhbmVUbXgtSkMwRlB6RlZod0xFbWFrVUEwQXpqeVNwclVjRWc5QUw3ZUhCTERB?oc=5)
-
-2. **越南蒂奥坎空气质量指数**
-   - 蒂奥坎空气质量指数（AQI）和越南空气污染情况。
-   - 来源：IQAir（12-23 02:18） | 情绪：中性 | 主体：蒂奥坎空气质量指数 / 越南空气污染 | [原文](https://news.google.com/rss/articles/CBMidkFVX3lxTFB6VmFjMVU3dlNkMXlfeWo3YTJvdVZUeWJnUWpzR1Q1UVQ4aGZ4TDhEdmFpbTNLVDlBR281b3hoeUVNU0c5THR4bE1ySU5HUzA1NWs1UjAxajVmMV9HZGpjb3lNZ21mN2JwRml6bzZwT2VGd3JnM0E?oc=5)
 
 ## 6. 对外外交：国际交往与双多边合作（4 条）
 
-1. **越南与老挝全国人民代表大会加强民族事务合作**
-   - 越南全国人民代表大会与老挝全国人民代表大会将在每年共同举行纪念活动，以纪念国家和烈士。
+1. **越老国会交流民族事务工作**
+   - 越南国会代表团于12月21日至24日访问老挝，双方围绕少数民族事务和议会相关工作交换经验。
    - 来源：Vietnam.vn（12-23 09:24） | 情绪：偏多 | 主体：越南全国人民代表大会 / 老挝全国人民代表大会 | [原文](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWk5YVVczQmlPMzQ5LXB3Z3hDaW5nU3NXSnNYWUhqOXZITHByN1psZkxLNGVfc003WXU3dHRBbnNpdUgwb29fQzlUdDFGd05vYllFVy1ITzFodDV2Rmw5T25DQnF6S05Qc0VVYWRaUmJkTkg3ZzVWY2Z3UVlUaWhFb3BHRkF3V1hBVjNfQ0RicmQ5YVVpSHNWZms4SjJYV2RTTlZ3WmhCVldmdw?oc=5)
 
 2. **越南在外交里程碑年扩大全球伙伴关系**
    - 2026年，越南扩大战略伙伴关系、担任2027年APEC东道国以及与美国完成贸易谈判，其外交活动为国家发展开拓了新的机遇。
    - 来源：Báo VietNamNet（12-23 09:05） | 情绪：偏多 | 主体：越南 / 全球伙伴关系 | [原文](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRVNjSkhDcUdCWU8xQWplMDFmLWloQ1FrdWgzZWt3c3N3d3pUd21ZMjZxSm9qWjgzOUktUFVxZlRVRjRZOTN6OXRPREI2a1o3RS1Ob0liWnRhY1l1RnpTVXJ6UVUyLUczQWpQWWpKWUtGMGJ0VWhpRkJVTVlVSkhhcEpqWl9WQlhJTVpta0JzakVEUXpCVDRWdU00emJUMTJjSHVLLWFpaXhEUQ?oc=5)
 
-3. **越南可以从APEC 2027中动员更多发展资源**
-   - 
+3. **越南拟借主办亚太经合组织会议吸引投资**
+   - 越方希望借2027年主办机会拓展与国际金融机构的合作，为发展项目引入长期资金和优质外商直接投资。
    - 来源：Vietnam.vn（12-23 06:47） | 情绪：偏多 | 主体：APEC 2027 | [原文](https://news.google.com/rss/articles/CBMikwFBVV95cUxQc3dzVmkta2ZtZjJmV2ROM1A4QVNpLTlMN1pSTVdETG9ZaGJmMDY2YTc5Vk40NXVseFBDbkFoNjRaNmV3Z05pYjZCOXNvMmJzSTQzUjNneGZPSlB4ZkozZ3RjVEZnREtpTXZqYVpPR0lGb1NNM2ZZWFlucm1QLWdWUjZiZUgtYmxtOW9fY2k1YVhPdzQ?oc=5)
 
-4. **越南在东盟的战略承诺与实质性领导**
-   - 
+4. **研究人员回顾越南参与东盟的历程**
+   - 新加坡尤索夫伊萨东南亚研究院学者回顾越南自1995年加入东盟以来，如何参与地区共同决策。
    - 来源：Vietnam.vn（12-23 09:44） | 情绪：偏多 | 主体：越南 | [原文](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPR21nWG1uMTNEMFl3Y1BsRzNIZjJUWUYzbFVDU1BTVDc3eUlYNkNjN2poQnZrSGs2V2oyNk40TktqTjRGdEI0M0xITlNfc25mU0k3TU1qT205OXpXd2hIR0thbDNZRDRvbVRzY2FDaDNKZE9vOVZYZ1BreFZTcl9oazlYWHVydmZrYVY0?oc=5)

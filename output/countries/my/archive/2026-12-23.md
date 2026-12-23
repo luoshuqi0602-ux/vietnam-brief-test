@@ -19,8 +19,8 @@
    - Umno已退出联邦政府，但仍留在GRS领导的Sabah州政府，承诺支持安瓦尔政府至任期结束。
    - 来源：FMT Nation（12-23 10:05） | 情绪：中性 | 主体：安瓦尔·易卜拉欣 / Sabah / GRS | [原文](https://www.freemalaysiatoday.com/category/nation/2026/12/23/put-sabah-s-interests-first-anifah-tells-mps-after-bn-pull-out)
 
-5. **马达尼政府应以表现而非政治情绪来评判**
-   - 
+5. **评论｜马来西亚联合政府进入任期关键阶段**
+   - 作者主张，在第十五届国会任期最后一年，应以改革进度和民众实际受益情况衡量政府表现。
    - 来源：The Vibes（12-23 09:53） | 情绪：中性 | 主体：马达尼政府 | [原文](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSE5jSDFRNUVXVGpnWW9DWW5uN1A3WlVvVW1DUjNJVWRMSzJpOWNGSzVSeG1xSmtrQnpnUFROVVZ1cUthbGowSWtzRDkydGJyMnZQQWl6U2xuLUpNbWVrWmdwZU1xa3l6OFFVUHpUMHFPVDhFVnRsYXF1RUkwUWlSampXOFJzc1pwWS1OY2RObTR0Y1ZvSmRLSm9sQ1pBcVFKNDl3T2t0UlR2LVItYjNNOUdUWUhlcXlz?oc=5)
 
 6. **安瓦尔批评巫统旧剧本**
@@ -35,8 +35,8 @@
    - 参议院通过了12项涵盖不同领域的法案，包括政府支出、教育、社会保障、食品安全、税收和司法行政。
    - 来源：Malay Mail（12-23 08:45） | 情绪：中性 | 主体：马来西亚参议院 | [原文](https://news.google.com/rss/articles/CBMixwFBVV95cUxQaHk4SDlieTZXYTYwVVg4MG9iekxDWDB4b1c3UEppZmxzSTRLQXRLWjA4aE9nNy1TSEItY05QUF93OFNja0tudFFJaTFydU9DdFNDdzBFR2t4VXhWbWNZTzRneFRYQnoxVk5WR2Q2N2lQcXB2Z2FuWGxCYnc3OEE5cmg3TzJGbTFZZjJvc0I1dFZiZUxBVVVRSkdOaTU0UGJuZ0RDSVVENTNxVVdxUHk1Y2NFV1Z2MFFrQ3FNVEw5bXA2LTJsSDBB0gHMAUFVX3lxTFBidTVIZUtyUl9hWnJ3RUpYR0ZSTHo3azFsNHduTGJjZld0RjhEbTVwaUdrQjkxb2ttQnA2LXBKem9kekp4U250MUdEZUQ0ZXFjbjdKZWZHNVA5VU9nM3BKdTU4Q3pnMllpbWltM3RwbEsweXpxZ3VfNno3cFAtQjdPNnh5QVJ3Y0otVVRHRUhzcThGRzdDdy1ZNHdUZlo0OGVqbXJ1ajFNWHRYQlhjS0xxN1NpRFByekY2UkZqUks3czZ1UVhWWThNeEZUOQ?oc=5)
 
-9. **马来西亚总理拒绝解散国会**
-   - 
+9. **安华拒绝提前解散马来西亚国会**
+   - 巫统和国阵撤回支持后，安华表示执政联盟仍掌握多数议席，拟执政至2028年2月任期届满。
    - 来源：Vietnam.vn（12-23 07:37） | 情绪：中性 | 主体：马来西亚总理 | [原文](https://news.google.com/rss/articles/CBMigwFBVV95cUxPWU54d0dWbjRrNlI4ZVF6VUc5VnozTDF3a2x6cEpZdUxoMkZ0ZEZXTlRSb0F6RXBLeVBuUG9MT2tNRkRBRDQ1VGt3RmxMWE5ZZEQ3dEhQNlFvRXIzZTRjQW00Q2JrUkR0TWZoaFRra0U5RWZDMzIzNkF5bGkzX0t1OUV3OA?oc=5)
 
 10. **马来西亚政治动荡影响经济前景**
@@ -101,6 +101,6 @@
    - 尽管乌克兰经济因战争遭受重创，IMF仍批准了16亿美元的援助计划。
    - 来源：FMT Business（12-23 06:58） | 情绪：中性 | 主体：IMF / 乌克兰 / 16亿美元援助 | [原文](https://www.freemalaysiatoday.com/category/business/2026/12/23/imf-clears-us-1-6bil-tranche-of-ukraine-bailout-package)
 
-3. **BYD 在马来西亚推出混合动力皮卡**
-   - BYD 选择在马来西亚推出混合动力皮卡，竞争对手策略调整。
+3. **比亚迪拟在马来西亚生产混动皮卡**
+   - 首款车型为Shark6，计划于2027年第一季度在吉打州居林的Inokom工厂投产。
    - 来源：Thailand Business News（12-23 02:02） | 情绪：偏多 | 主体：BYD / 马来西亚 | [原文](https://news.google.com/rss/articles/CBMiywFBVV95cUxOLVplUjRfd05JQkJ1RGhwVTNYdUZmRVYyUk5NSlFEV21uSDRfd2dkdVlOTGwwS2FFaDVxRVNmSk1YRTdyZWp4ODFMdHZ1NnFaT1RtZ2RYY1QwM0xEeDkxaEFGSTkwblduYnNpV1VFQUxBa0hfU2otRUNWaTJ5VE1xeHVjRThDZDhGYm9rQWVER09UanVYYWN4eFVVVGhlLTFLdG5IcXVlTF9BcmFSZUJaTDVrUUZqMHpjQmpwSXJLNVVXUWhfcnpqYnRZVQ?oc=5)
