@@ -1,0 +1,33 @@
+name: 复核 Google News 公开来源
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: 复核缓存的公开媒体链接
+        run: |
+          PYTHONPATH=app python3 - <<'PY'
+          import json, pathlib, google_news, concurrent.futures
+          links = json.load(open("data/google-links.json"))
+          articles = {a["id"]:a for f in pathlib.Path("output").rglob("news.json")
+                      for a in json.load(open(f))["articles"] if a["id"] in links}
+          def probe(key):
+              r = google_news.recover(articles[key], links[key])
+              print(key, r.get("reason"), len(r.get("body_text","")))
+              return key, r
+          with concurrent.futures.ThreadPoolExecutor(4) as pool:
+              results = dict(pool.map(probe, articles))
+          pathlib.Path("review.json").write_text(json.dumps(results, ensure_ascii=False))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: source-review
+          path: review.json
+          retention-days: 1
