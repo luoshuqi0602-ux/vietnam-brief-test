@@ -303,10 +303,13 @@ jobs:
       - name: 配置 GitHub Pages
         uses: actions/configure-pages@v5
 
+      - name: 仅打包在用配图及全部简报存档
+        run: python scripts/stage_pages.py pages-site
+
       - name: 上传一体化东盟 11 国网页
         uses: actions/upload-pages-artifact@v3
         with:
-          path: output
+          path: pages-site
 
       - name: 发布网页
         id: deployment
