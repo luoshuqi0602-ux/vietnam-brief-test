@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T14:45:52.587273+08:00",
-  "batch_id": "51265143660-1",
+  "generated_at": "2026-12-23T19:36:21.462453+08:00",
+  "batch_id": "51318141730-1",
   "country": {
     "code": "kh",
     "flag": "🇰🇭",
@@ -41,7 +41,7 @@
       "primary_error": null,
       "actual_source": "中文柬埔寨政经快讯",
       "used_fallback": false,
-      "today_count": 12,
+      "today_count": 15,
       "latest_date": "2026-12-23"
     },
     {
@@ -53,43 +53,43 @@
       "primary_error": null,
       "actual_source": "关税、运河与外资（Bing）",
       "used_fallback": false,
-      "today_count": 3,
+      "today_count": 4,
       "latest_date": "2026-12-23"
     },
     {
       "id": "gnews_en_intl",
       "name": "国际外媒柬埔寨政经",
       "lang": "en",
-      "count": 3,
-      "error": null,
-      "primary_error": null,
+      "count": 0,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests",
+      "primary_error": "HTTPError: HTTP Error 429: Too Many Requests",
       "actual_source": "国际外媒柬埔寨政经",
       "used_fallback": false,
       "today_count": 0,
-      "latest_date": "2026-12-11"
+      "latest_date": ""
     },
     {
       "id": "bing_macro",
       "name": "宏观与多边评估（Bing）",
       "lang": "en",
-      "count": 9,
+      "count": 10,
       "error": null,
       "primary_error": null,
       "actual_source": "宏观与多边评估（Bing）",
       "used_fallback": false,
-      "today_count": 1,
+      "today_count": 2,
       "latest_date": "2026-12-23"
     },
     {
       "id": "bing_politics",
       "name": "政局与治理（Bing）",
       "lang": "en",
-      "count": 7,
+      "count": 8,
       "error": null,
       "primary_error": null,
       "actual_source": "政局与治理（Bing）",
       "used_fallback": false,
-      "today_count": 3,
+      "today_count": 4,
       "latest_date": "2026-12-23"
     },
     {
@@ -101,14 +101,14 @@
       "primary_error": null,
       "actual_source": "柬埔寨外交防务与社会生态动态",
       "used_fallback": false,
-      "today_count": 15,
+      "today_count": 16,
       "latest_date": "2026-12-23"
     },
     {
       "id": "bing_official",
       "name": "柬埔寨官方机构（NBC/CDC/财政部/CSX）",
       "lang": "en",
-      "count": 3,
+      "count": 2,
       "error": null,
       "primary_error": null,
       "actual_source": "柬埔寨官方机构（NBC/CDC/财政部/CSX）",
@@ -132,36 +132,36 @@
       "id": "gnews_en_policy",
       "name": "柬央行与财税政策线索",
       "lang": "en",
-      "count": 8,
+      "count": 9,
       "error": null,
       "primary_error": null,
       "actual_source": "柬央行与财税政策线索",
       "used_fallback": false,
-      "today_count": 7,
+      "today_count": 9,
       "latest_date": "2026-12-23"
     },
     {
       "id": "gnews_en_trade",
       "name": "柬贸易、关税与FDI",
       "lang": "en",
-      "count": 11,
+      "count": 13,
       "error": null,
       "primary_error": null,
       "actual_source": "柬贸易、关税与FDI",
       "used_fallback": false,
-      "today_count": 8,
+      "today_count": 12,
       "latest_date": "2026-12-23"
     },
     {
       "id": "gnews_en_credit",
       "name": "柬银行与小额信贷风险",
       "lang": "en",
-      "count": 15,
+      "count": 16,
       "error": null,
       "primary_error": null,
       "actual_source": "柬银行与小额信贷风险",
       "used_fallback": false,
-      "today_count": 9,
+      "today_count": 16,
       "latest_date": "2026-12-23"
     },
     {
@@ -173,19 +173,19 @@
       "primary_error": null,
       "actual_source": "监管、财税与金融政策（Bing）",
       "used_fallback": false,
-      "today_count": 3,
+      "today_count": 4,
       "latest_date": "2026-12-23"
     },
     {
       "id": "bing_credit",
       "name": "银行、MFI与地产信用（Bing）",
       "lang": "en",
-      "count": 6,
+      "count": 7,
       "error": null,
       "primary_error": null,
       "actual_source": "银行、MFI与地产信用（Bing）",
       "used_fallback": false,
-      "today_count": 2,
+      "today_count": 3,
       "latest_date": "2026-12-23"
     }
   ],
@@ -237,11 +237,235 @@
       }
     ]
   },
-  "curated_count": 24,
+  "curated_count": 23,
   "high_shocks": 0,
-  "archive_count": 909,
+  "archive_count": 936,
   "pdf": "briefing_latest.pdf",
   "articles": [
+    {
+      "id": "24e82ab7205cfb6d",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUll2OGpzQ3F2SlZsVnFxWm5qLU1tMjBncFQ2SlpmUlJZMmJ5aFo1ako0cU1MN3BWUE04d3VmUUpuQm9IZGdad0ZkandSNkJBNWFJbTAtQjZYbzNhUGJKSDI1YTBDRVppWUhCbFV6MTFzdDNCY0w2dEJvQ0Y4dkxHc055MDFwb09LSENFS3I4bzJnYkk?oc=5",
+      "source_id": "gnews_en_local",
+      "source_name": "Khmer Times",
+      "lang": "en",
+      "raw_title": "Cambodia reviews inputs on draft virtual assets law",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-23T10:02:20+00:00",
+      "fetched_at": "2026-12-23T11:31:31.627010+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "politics",
+      "title": "柬埔寨审议虚拟资产法案草案",
+      "summary": "柬埔寨政府审议虚拟资产法案草案，旨在规范虚拟资产市场。",
+      "importance": 4,
+      "tags_json": "[\"柬埔寨\", \"虚拟资产法案\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"柬埔寨\", \"虚拟资产法案\"]",
+      "first_shown_date": null,
+      "body_text": "The Inter-Ministerial Working Group on Monday reviewed comments and recommendations from development partners, international institutions and foreign embassies as it advances the drafting of a law governing virtual and digital assets.",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "https://www.khmertimeskh.com/2078327/cambodia-reviews-inputs-on-draft-virtual-assets-law/",
+      "body_zh": "周一，跨部门工作组审议了发展伙伴、国际机构和外国使馆的意见和建议，以推进虚拟和数字资产相关法律草案的制定。",
+      "tags": [
+        "柬埔寨",
+        "虚拟资产法案"
+      ],
+      "entities": [
+        "柬埔寨",
+        "虚拟资产法案"
+      ],
+      "detail_points": [
+        "柬埔寨审议虚拟资产法案草案，考虑国际伙伴意见",
+        "柬埔寨政府正制定虚拟和数字资产相关法律",
+        "法案将规范虚拟资产和数字资产"
+      ],
+      "direct_url": "https://www.khmertimeskh.com/2078327/cambodia-reviews-inputs-on-draft-virtual-assets-law/",
+      "related_sources": [
+        {
+          "source_name": "Khmer Times",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUll2OGpzQ3F2SlZsVnFxWm5qLU1tMjBncFQ2SlpmUlJZMmJ5aFo1ako0cU1MN3BWUE04d3VmUUpuQm9IZGdad0ZkandSNkJBNWFJbTAtQjZYbzNhUGJKSDI1YTBDRVppWUhCbFV6MTFzdDNCY0w2dEJvQ0Y4dkxHc055MDFwb09LSENFS3I4bzJnYkk?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "24e82ab7205cfb6d"
+      ],
+      "evidence_url": "https://t.me/khmertimesbreakingnews/101078",
+      "local_image": ""
+    },
+    {
+      "id": "c7c8cea135d0d811",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaXppR1ZVZ0h4RGRkREpZdm1DSjVMOUFUSHZ2UWNnSmxXM0xCZ3BRVUpPNVNmTFBYcVJ3bTQzSzZWOVYxM2FaTUxZYkxPS2FSY2NZVVVvUUhVTnl6cklTZjRSMVM3Nm9ETmdWUzJOb3JXZjQ3Y2F3anpYdFFTYmtYVHVSemxxdHFzSkQyNWJ5SHlLYlNhcnE4OXVwOXVUTEk?oc=5",
+      "source_id": "gnews_en_local",
+      "source_name": "Khmer Times",
+      "lang": "en",
+      "raw_title": "VIDEO: Cambodia and China vow to deepen bilateral cooperation",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-23T08:05:42+00:00",
+      "fetched_at": "2026-12-23T11:31:31.627010+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "diplomacy",
+      "title": "柬中深化双边合作",
+      "summary": "",
+      "importance": 4,
+      "tags_json": "[\"柬埔寨\", \"中国\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.6,
+      "policy_flag": true,
+      "entities_json": "[\"柬埔寨\", \"中国\"]",
+      "first_shown_date": null,
+      "body_text": "Prime Minister Hun Manet and Wang Huning, a senior Chinese Communist Party official and chairman of the Chinese People’s Political Consultative Conference, reaffirmed their commitment to deepening Cambodia-China relations and expanding cooperation across key sectors during a meeting at the Peace Palace on December 22.",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "https://www.khmertimeskh.com/2078245/video-cambodia-and-china-vow-to-deepen-bilateral-cooperation/",
+      "body_zh": "洪玛奈总理和中国共产党高级官员、中国人民政治协商会议主席王沪宁于12月22日在和平宫举行会面，重申了深化柬中关系并扩大在关键领域合作的承诺。",
+      "tags": [
+        "柬埔寨",
+        "中国"
+      ],
+      "entities": [
+        "柬埔寨",
+        "中国"
+      ],
+      "detail_points": [],
+      "direct_url": "https://www.khmertimeskh.com/2078245/video-cambodia-and-china-vow-to-deepen-bilateral-cooperation/",
+      "related_sources": [
+        {
+          "source_name": "Khmer Times",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaXppR1ZVZ0h4RGRkREpZdm1DSjVMOUFUSHZ2UWNnSmxXM0xCZ3BRVUpPNVNmTFBYcVJ3bTQzSzZWOVYxM2FaTUxZYkxPS2FSY2NZVVVvUUhVTnl6cklTZjRSMVM3Nm9ETmdWUzJOb3JXZjQ3Y2F3anpYdFFTYmtYVHVSemxxdHFzSkQyNWJ5SHlLYlNhcnE4OXVwOXVUTEk?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "c7c8cea135d0d811"
+      ],
+      "evidence_url": "https://t.me/khmertimesbreakingnews/101074",
+      "local_image": ""
+    },
+    {
+      "id": "761ea59d5699518d",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTk9ZREIycGJwSHVBMkt3VktQQnVOamZpWUl3MjJSTDlKNVdyUFRLNXBxenpxQ0VPclFkb2lfS2txRElWQ2lqeDUydXZpUWdpSGtXQUtMY2kxRFhINXFjTU9aaWlNdV9ELWFoRVNqQU1pZ0x1STFvVjB4M3FyUDlaNV9ENjB4b21HNWtmcEJnTDdRejladDZ4R2h4Z25sZW1FQ3l5UlBfZFdsQnVydllZVA?oc=5",
+      "source_id": "gnews_en_local",
+      "source_name": "Khmer Times",
+      "lang": "en",
+      "raw_title": "Cambodia and Japan affirm TVET partnership ahead of ESDP implementation",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-23T07:42:40+00:00",
+      "fetched_at": "2026-12-23T11:31:31.627010+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "柬日确认TVET伙伴关系",
+      "summary": "柬日确认TVET伙伴关系，为实施ESDP做准备。",
+      "importance": 4,
+      "tags_json": "[\"柬埔寨\", \"日本\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.5,
+      "policy_flag": true,
+      "entities_json": "[\"柬埔寨\", \"日本\"]",
+      "first_shown_date": null,
+      "body_text": "Cambodia and Japan have pledged to strengthen cooperation on skills development and vocational training, supporting efforts to improve the Kingdom’s workforce and expand employment opportunities as Cambodia moves toward graduation from Least Developed Country (LDC) status.",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "https://www.khmertimeskh.com/502078260/cambodia-and-japan-affirm-tvet-partnership-ahead-of-esdp-implementation/",
+      "body_zh": "柬埔寨和日本承诺加强在技能发展和职业培训方面的合作，支持柬埔寨提高劳动力素质并扩大就业机会，以推动柬埔寨逐步摆脱最不发达国家地位。",
+      "tags": [
+        "柬埔寨",
+        "日本"
+      ],
+      "entities": [
+        "柬埔寨",
+        "日本"
+      ],
+      "detail_points": [
+        "柬日确认TVET伙伴关系",
+        "双方将加强技能发展和职业培训合作",
+        "旨在提升柬埔寨劳动力素质和就业机会",
+        "柬埔寨正努力摆脱最不发达国家地位"
+      ],
+      "direct_url": "https://www.khmertimeskh.com/502078260/cambodia-and-japan-affirm-tvet-partnership-ahead-of-esdp-implementation/",
+      "related_sources": [
+        {
+          "source_name": "Khmer Times",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTk9ZREIycGJwSHVBMkt3VktQQnVOamZpWUl3MjJSTDlKNVdyUFRLNXBxenpxQ0VPclFkb2lfS2txRElWQ2lqeDUydXZpUWdpSGtXQUtMY2kxRFhINXFjTU9aaWlNdV9ELWFoRVNqQU1pZ0x1STFvVjB4M3FyUDlaNV9ENjB4b21HNWtmcEJnTDdRejladDZ4R2h4Z25sZW1FQ3l5UlBfZFdsQnVydllZVA?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "761ea59d5699518d"
+      ],
+      "evidence_url": "https://t.me/khmertimesbreakingnews/101065",
+      "local_image": ""
+    },
+    {
+      "id": "d3792f075297e1aa",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZFg0cGFCbzVCNF9tWVJxTUcteEFPVGhfOWYwYmhUOHNpQWQ5S1U5Y3JUS1BtTjdFSERHNmpkSUl1Ny1KWEtqcnBOY1Zfc2NrVnhLRFkwVGtGREMtQU9Lb0N2d0VGbUIzS3NIc25qQmhXb1QwSzR2eWlDZXB3NHZ3UWpVLThPd0xabml0YmNQYw?oc=5",
+      "source_id": "gnews_en_local",
+      "source_name": "Phnom Penh Post",
+      "lang": "en",
+      "raw_title": "Stop Selling Extinction: Cambodia Must Demand More from Meta",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-23T07:32:50+00:00",
+      "fetched_at": "2026-12-23T11:31:31.627010+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "柬埔寨应要求Meta提供更多",
+      "summary": "Stop Selling Extinction: Cambodia Must Demand More from Meta",
+      "importance": 4,
+      "tags_json": "[\"柬埔寨\", \"Meta\"]",
+      "shock_level": "medium",
+      "sentiment": "negative",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"柬埔寨\", \"Meta\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "https://phnompenhpost.com/stop-selling-extinction-cambodia-must-demand-more-from-meta/",
+      "body_zh": "",
+      "tags": [
+        "柬埔寨",
+        "Meta"
+      ],
+      "entities": [
+        "柬埔寨",
+        "Meta"
+      ],
+      "detail_points": [],
+      "direct_url": "https://phnompenhpost.com/stop-selling-extinction-cambodia-must-demand-more-from-meta/",
+      "related_sources": [
+        {
+          "source_name": "Phnom Penh Post",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZFg0cGFCbzVCNF9tWVJxTUcteEFPVGhfOWYwYmhUOHNpQWQ5S1U5Y3JUS1BtTjdFSERHNmpkSUl1Ny1KWEtqcnBOY1Zfc2NrVnhLRFkwVGtGREMtQU9Lb0N2d0VGbUIzS3NIc25qQmhXb1QwSzR2eWlDZXB3NHZ3UWpVLThPd0xabml0YmNQYw?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "d3792f075297e1aa"
+      ],
+      "local_image": ""
+    },
     {
       "id": "8dad530e038096e2",
       "url": "https://cambodiainvestmentreview.com/2026/12/23/youk-chamroeunrith-elected-chairman-of-insurance-association-of-cambodia-outlines-three-priorities-for-industry-growth/",
@@ -267,10 +491,10 @@
       "sentiment_score": 0.5,
       "policy_flag": true,
       "entities_json": "[\"Youk Chamroeunrith\", \"保险协会\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-23",
       "body_text": "Cambodia Investment Review With more than three decades of industry experience, the newly elected chairman is targeting stronger industry collaboration, greater insurance penetration and sustainable market growth during his 2027–2029 term. Youk Chamroeunrith has been elected Chairman of the Insurance Association of Cambodia (IAC) for the 2027–2029 term, outlining plans to expand insurance adoption, strengthen […]",
       "summary_basis": "snippet",
-      "detail_zh": "",
+      "detail_zh": "[\"Youk Chamroeunrith当选柬埔寨保险协会主席，任期2027-2029，计划扩大保险普及和市场可持续增长。\", \"王沪宁率中共代表团对柬埔寨进行正式友好访问，会见柬国王、国会主席、首相和参议院主席，推动双边关系发展。\", \"柬中企业联合举办CMI企业宣讲活动，介绍企业信息化、跨境经营和园区运维解决方案，涵盖网络设计、专线服务和智慧园区平台。\"]",
       "resolved_url": "",
       "body_zh": "柬埔寨投资评论 在超过三十余年的行业经验基础上，新当选的主席在2027年至2029年的任期内，旨在加强行业合作、提高保险渗透率并实现可持续的市场增长。Youk Chamroeunrith 被选举为柬埔寨保险协会（IAC）2027年至2029年的主席，并提出了扩大保险采用率、加强 […]",
       "tags": [
@@ -324,7 +548,7 @@
       "sentiment_score": 0.5,
       "policy_flag": true,
       "entities_json": "[\"柬中研究中心\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-23",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -347,117 +571,6 @@
       "source_count": 1,
       "merged_ids": [
         "532be4732b033f7c"
-      ],
-      "local_image": ""
-    },
-    {
-      "id": "ccb871fbbe9f3aef",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ucEF2R1VqTk9lUHFmYVhQSGs5cEdYZ181Z2ZwOWN4U0V3MnFodXFocXZiQ3FVRlRoRG9ENUVDMVpmdU1aaVp2OVlweHN3THpYRk0tekpEeGVWVy1LMEVzNw?oc=5",
-      "source_id": "gnews_zh_finance",
-      "source_name": "ThePaper.cn",
-      "lang": "zh",
-      "raw_title": "王沪宁对柬埔寨进行正式友好访问",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-23T04:17:43+00:00",
-      "fetched_at": "2026-12-23T06:41:46.325722+00:00",
-      "category_hint": "mixed",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "diplomacy",
-      "title": "王沪宁对柬埔寨进行正式友好访问",
-      "summary": "应柬埔寨人民党邀请，中共中央政治局常委、全国政协主席王沪宁于12月22日至23日率中共代表团对柬埔寨进行正式友好访问。",
-      "importance": 4,
-      "tags_json": "[\"王沪宁\", \"柬埔寨\"]",
-      "shock_level": "medium",
-      "sentiment": "positive",
-      "sentiment_score": 0.5,
-      "policy_flag": true,
-      "entities_json": "[\"王沪宁\", \"柬埔寨\"]",
-      "first_shown_date": null,
-      "body_text": "应柬埔寨人民党邀请，中共中央政治局常委、全国政协主席王沪宁于12月22日至23日率中共代表团对柬埔寨进行正式友好访问，在金边分别同柬国王西哈莫尼、国会主席昆索达莉、首相洪玛奈会见，同柬人民党主席、参议院主席洪森举行会谈。\n\n应柬埔寨人民党邀请，中共中央政治局常委、全国政协主席王沪宁于12月22日至23日率中共代表团对柬埔寨进行正式友好访问。这是12月22日，王沪宁在金边会见柬国王西哈莫尼。 新华社记者 丁林 摄\n\n会见西哈莫尼时，王沪宁转达了习近平主席和夫人彭丽媛对西哈莫尼国王、莫尼列太后的亲切问候和良好祝愿，表示习近平主席同西哈莫尼国王建立起深厚互信和真挚友谊，共同引领中柬友好不断发扬光大。中方愿同柬方携手落实好两国领导人重要共识，推动新时代全天候中柬命运共同体建设走实走深。\n\n西哈莫尼请王沪宁转达太后和他本人对习近平主席和夫人彭丽媛最诚挚的问候，感谢中国长期以来为柬国家建设和经济发展提供的宝贵帮助，表示愿始终以传承发展西哈努克太皇同中国老一辈领导人开创的传统友谊为己任，推动柬中铁杆关系历久弥新。\n\n同洪森会谈时，王沪宁表示，习近平总书记同洪森主席等柬方领导人推动双边关系发展进入构建新时代全天候中柬命运共同体的新阶段。中方愿同柬方一道，按照两党最高领导人达成的重要共识，拓展党际交往，推动中柬关系取得新的更大发展。中国全国政协愿同柬参议院加强交流合作，更好服务各自国家建设。\n\n洪森表示，柬视中国为最可靠的伙伴和最坚强的后盾，无论外部环境如何变化，柬中友好都不会变，并代代传承发扬。感谢中国长期以来支持柬走符合本国国情的发展道路，愿更多学习借鉴中国治党治国经验，加强经贸、人文、安全执法合作。柬方支持习近平总书记提出的全球理念和倡议。\n\n会见昆索达莉时，王沪宁表示，中方始终把对柬关系置于周边外交优先方向，愿同柬方持续巩固政治互信，深化互利合作，携手打造构建人类命运共同体的典范。\n\n昆索达莉表示，衷心感谢中国对柬维护国家主权、促进经济发展提供的宝贵帮助。柬坚定奉行一个中国原则，愿同中方深化共建“一带一路”合作。\n\n会见洪玛奈时，王沪宁表示，中柬铁杆友谊是历史的选择、人民的选择，中方愿同柬方在涉及彼此核心利益和重大关切问题上继续坚定相互支持，巩固战略互信，高质量共建“一带一路”，密切人文交流，加强多边协调配合，推动新时代全天候中柬命运共同体建设取得更多成果。\n\n洪玛奈表示，柬政府和人民党珍视并坚定传承两国老一辈领导人精心培育的柬中传统友谊，坚定奉行对华友好政策，希学习借鉴中方治国理政经验，推进公路、港口等基础设施合作，巩固打击电信诈骗等执法合作成果。感谢中方为维护地区和平稳定作出的重要贡献。\n\n访问期间，王沪宁宣介了中共二十届五中全会精神，表示中方愿同柬方深化治党治国经验交流互鉴，共同提升执政水平，更好造福两国人民。柬方祝贺中共二十届五中全会成功举行，表示愿积极研究借鉴习近平党建思想和中国共产党全面从严治党的经验做法。",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "https://www.thepaper.cn/newsDetail_forward_34767732",
-      "body_zh": "应柬埔寨人民党邀请，中共中央政治局常委、全国政协主席王沪宁于12月22日至23日率中共代表团对柬埔寨进行正式友好访问，在金边分别同柬国王西哈莫尼、国会主席昆索达莉、首相洪玛奈会见，同柬人民党主席、参议院主席洪森举行会谈。\n\n应柬埔寨人民党邀请，中共中央政治局常委、全国政协主席王沪宁于12月22日至23日率中共代表团对柬埔寨进行正式友好访问。这是12月22日，王沪宁在金边会见柬国王西哈莫尼。 新华社记者 丁林 摄\n\n会见西哈莫尼时，王沪宁转达了习近平主席和夫人彭丽媛对西哈莫尼国王、莫尼列太后的亲切问候和良好祝愿，表示习近平主席同西哈莫尼国王建立起深厚互信和真挚友谊，共同引领中柬友好不断发扬光大。中方愿同柬方携手落实好两国领导人重要共识，推动新时代全天候中柬命运共同体建设走实走深。\n\n西哈莫尼请王沪宁转达太后和他本人对习近平主席和夫人彭丽媛最诚挚的问候，感谢中国长期以来为柬国家建设和经济发展提供的宝贵帮助，表示愿始终以传承发展西哈努克太皇同中国老一辈领导人开创的传统友谊为己任，推动柬中铁杆关系历久弥新。\n\n同洪森会谈时，王沪宁表示，习近平总书记同洪森主席等柬方领导人推动双边关系发展进入构建新时代全天候中柬命运共同体的新阶段。中方愿同柬方一道，按照两党最高领导人达成的重要共识，拓展党际交往，推动中柬关系取得新的更大发展。中国全国政协愿同柬参议院加强交流合作，更好服务各自国家建设。\n\n洪森表示，柬视中国为最可靠的伙伴和最坚强的后盾，无论外部环境如何变化，柬中友好都不会变，并代代传承发扬。感谢中国长期以来支持柬走符合本国国情的发展道路，愿更多学习借鉴中国治党治国经验，加强经贸、人文、安全执法合作。柬方支持习近平总书记提出的全球理念和倡议。\n\n会见昆索达莉时，王沪宁表示，中方始终把对柬关系置于周边外交优先方向，愿同柬方持续巩固政治互信，深化互利合作，携手打造构建人类命运共同体的典范。\n\n昆索达莉表示，衷心感谢中国对柬维护国家主权、促进经济发展提供的宝贵帮助。柬坚定奉行一个中国原则，愿同中方深化共建“一带一路”合作。\n\n会见洪玛奈时，王沪宁表示，中柬铁杆友谊是历史的选择、人民的选择，中方愿同柬方在涉及彼此核心利益和重大关切问题上继续坚定相互支持，巩固战略互信，高质量共建“一带一路”，密切人文交流，加强多边协调配合，推动新时代全天候中柬命运共同体建设取得更多成果。\n\n洪玛奈表示，柬政府和人民党珍视并坚定传承两国老一辈领导人精心培育的柬中传统友谊，坚定奉行对华友好政策，希学习借鉴中方治国理政经验，推进公路、港口等基础设施合作，巩固打击电信诈骗等执法合作成果。感谢中方为维护地区和平稳定作出的重要贡献。\n\n访问期间，王沪宁宣介了中共二十届五中全会精神，表示中方愿同柬方深化治党治国经验交流互鉴，共同提升执政水平，更好造福两国人民。柬方祝贺中共二十届五中全会成功举行，表示愿积极研究借鉴习近平党建思想和中国共产党全面从严治党的经验做法。",
-      "tags": [
-        "王沪宁",
-        "柬埔寨"
-      ],
-      "entities": [
-        "王沪宁",
-        "柬埔寨"
-      ],
-      "detail_points": [
-        "Youk Chamroeunrith计划通过加强行业合作、提高保险渗透率和推动市场可持续增长来提升保险行业。",
-        "王沪宁访问期间强调与柬方共同推动中柬命运共同体建设，深化党际交往和双边关系。",
-        "CMI企业宣讲活动围绕企业信息化、跨境经营和园区运维展开，提供从基础设施到平台管理的完整解决方案。"
-      ],
-      "direct_url": "https://www.thepaper.cn/newsDetail_forward_34767732",
-      "related_sources": [
-        {
-          "source_name": "ThePaper.cn",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ucEF2R1VqTk9lUHFmYVhQSGs5cEdYZ181Z2ZwOWN4U0V3MnFodXFocXZiQ3FVRlRoRG9ENUVDMVpmdU1aaVp2OVlweHN3THpYRk0tekpEeGVWVy1LMEVzNw?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "ccb871fbbe9f3aef"
-      ],
-      "publisher_time": "2026-12-23T12:17:43.507000+08:00",
-      "local_image": ""
-    },
-    {
-      "id": "8a6485bff752c0d2",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBaaUlHVGtXN1NtZTNPWnc0NHprWk1MS1g1WVFITzFVeEhSUkxiNU5PcTZhOEhvTERpQTE2ajBESVBncVlRWWtMbzliQQ?oc=5",
-      "source_id": "gnews_zh_finance",
-      "source_name": "东盟头条",
-      "lang": "zh",
-      "raw_title": "柬埔寨投资企业协会与中国移动国际公司联合举办CMI企业宣讲活动",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-23T03:45:32+00:00",
-      "fetched_at": "2026-12-23T06:41:46.325722+00:00",
-      "category_hint": "mixed",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "柬中企业联合举办CMI企业宣讲活动",
-      "summary": "柬埔寨投资企业协会与中国移动国际公司联合举办CMI企业宣讲活动，促进中柬企业合作。",
-      "importance": 4,
-      "tags_json": "[\"柬埔寨投资企业协会\", \"中国移动国际公司\"]",
-      "shock_level": "medium",
-      "sentiment": "positive",
-      "sentiment_score": 0.5,
-      "policy_flag": true,
-      "entities_json": "[\"柬埔寨投资企业协会\", \"中国移动国际公司\"]",
-      "first_shown_date": null,
-      "body_text": "12月19日下午，由柬埔寨投资企业协会与中国移动国际公司（China Mobile International，简称CMI）合办的CMI企业宣讲活动，在大成四丰茂国际宴会厅举行。活动以“数智领航 共赢四方”为主题，由中国移动国际柬埔寨公司总经理顾建杠（Mr. Jason GU）致开幕辞，随后围绕企业信息化、企业专线与SD-WAN、Ringa智慧园区平台三个专题展开。\n\n顾建杠先生在致辞中把在柬企业当前遇到的网络问题归为三类：建厂投产阶段的厂区网络与弱电配套，跨境经营中的链路质量与访问速度，以及投产之后的园区运维效率。三个专题按这一顺序展开，先讲厂区网络怎么建，再讲跨境线路怎么选，最后讲园区怎么管，使企业在一场活动中看到从基础设施到平台管理的完整路径。\n\n第一个专题介绍基础的厂区弱电系统集成方案。方案将厂区内分散建设的弱电子系统纳入统一设计与实施，减少各单位分别采购、分别施工带来的接口不一致和后期维护困难。针对厂房、仓库等空间结构复杂、信号遮挡明显的情况，专题还介绍了WiFi信号补盲的做法，通过补充接入点、调整布点位置等方式改善车间与办公区域的无线覆盖质量。\n\n专题还以2021年某网络公司的核心机房建设项目为例，说明这类工程从设计到运维的整体交付内容。该项目机房规模为9MW、324个机柜，工作范围包括数据机房的深化设计与安装、IT设备采购与系统集成、软件安装、测试运行及系统维护，并包含监控系统与门禁系统的采购、安装、配置和维护。\n\n第二个专题聚焦企业互联网线路业务。CMI介绍了企业专线与SD-WAN两类接入方式的服务内容与适用场景，并针对企业网络跨境连接中的实际问题提出解决思路，例如访问中国大陆网络内容速度慢、跨地域数据传输不稳定等。通过专线直连、链路冗余与智能选路，企业可以根据自身业务量、站点数量和预算，组合出与自身规模相匹配的网络方案。\n\n专题从企业如何选择网络这一问题切入，把家庭宽带、DIA、IPLC、IEPL、MPLS-VPN与SD-WAN等线路类型并列比较，说明各类方案在带宽保障、时延稳定性、覆盖范围和费用上的差别，帮助企业按站点数量、业务类型与预算作出判断。\n\n在组网方案部分，宣讲以某跨国企业的组网案例说明不同线路的分工：企业本地段资源、跨境段链路与最后一公里分别由不同运营方承担，接口规格与施工要求逐段约定，再由CMI统一协调和监控，使企业能够在保留原有MPLS-VPN线路的同时逐步接入SD-WAN设备。\n\n第三个专题介绍中国移动自有的Ringa智慧园区解决方案。该方案将厂区各项弱电子系统、设备与监控系统的运行状态接入统一平台，协助企业IT人员实时、可视化掌握园区设施运行情况，把过去依靠人工巡检和分散记录判断故障的方式，转为在平台上集中查看与追溯，从而缩短故障发现和处置的时间，方便日常运维管理。\n\n在行业背景部分，宣讲从园区的发展阶段讲起。1.0时代的传统园区以人工管理为主，基础设施落后、产业配套服务不全；2.0时代的信息化园区形成烟囱式智能系统，按单场景打造并在线上运行；3.0时代的数字化园区建成统一管理平台，多场景数据互相打通；4.0时代的智慧化园区强调全要素聚合、全场景智慧，注重数据要素融合与价值挖掘，以AI服务园区运营。\n\n在现阶段园区与园区4.0的对比中，主讲人列出三组差别：管理方式由人工主导转向意图决策，借助AI结合多模态信息辅助判断；决策方式由各子系统单点优化转向多系统协同求解；运维策略由依赖人工巡检的静态策略转向依托在线增量学习的自主进化。仓储空间分配、园区安全评分与智能预警等场景被用来演示上述差别，说明平台如何把分散的数据转成可执行的处理意见。\n\n本次活动采取报名方式参加，主办方为前40名报名参会者准备了精美旅行包一份，由中国移动提供。\n\n专题宣讲结束后，活动安排了提问环节与自由交流，参会企业就厂区网络改造、跨境链路选型、园区平台接入等问题现场向主讲人提问。\n\n三个专题分别对应企业在建厂投产、跨境经营和日常运维三个阶段遇到的网络问题，从基础设施到平台管理形成完整链条，便于企业按自身进度选择了解相应内容。",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "https://www.aseantop.com/post/37272",
-      "body_zh": "12月19日下午，由柬埔寨投资企业协会与中国移动国际公司（China Mobile International，简称CMI）合办的CMI企业宣讲活动，在大成四丰茂国际宴会厅举行。活动以“数智领航 共赢四方”为主题，由中国移动国际柬埔寨公司总经理顾建杠（Mr. Jason GU）致开幕辞，随后围绕企业信息化、企业专线与SD-WAN、Ringa智慧园区平台三个专题展开。\n\n顾建杠先生在致辞中把在柬企业当前遇到的网络问题归为三类：建厂投产阶段的厂区网络与弱电配套，跨境经营中的链路质量与访问速度，以及投产之后的园区运维效率。三个专题按这一顺序展开，先讲厂区网络怎么建，再讲跨境线路怎么选，最后讲园区怎么管，使企业在一场活动中看到从基础设施到平台管理的完整路径。\n\n第一个专题介绍基础的厂区弱电系统集成方案。方案将厂区内分散建设的弱电子系统纳入统一设计与实施，减少各单位分别采购、分别施工带来的接口不一致和后期维护困难。针对厂房、仓库等空间结构复杂、信号遮挡明显的情况，专题还介绍了WiFi信号补盲的做法，通过补充接入点、调整布点位置等方式改善车间与办公区域的无线覆盖质量。\n\n专题还以2021年某网络公司的核心机房建设项目为例，说明这类工程从设计到运维的整体交付内容。该项目机房规模为9MW、324个机柜，工作范围包括数据机房的深化设计与安装、IT设备采购与系统集成、软件安装、测试运行及系统维护，并包含监控系统与门禁系统的采购、安装、配置和维护。\n\n第二个专题聚焦企业互联网线路业务。CMI介绍了企业专线与SD-WAN两类接入方式的服务内容与适用场景，并针对企业网络跨境连接中的实际问题提出解决思路，例如访问中国大陆网络内容速度慢、跨地域数据传输不稳定等。通过专线直连、链路冗余与智能选路，企业可以根据自身业务量、站点数量和预算，组合出与自身规模相匹配的网络方案。\n\n专题从企业如何选择网络这一问题切入，把家庭宽带、DIA、IPLC、IEPL、MPLS-VPN与SD-WAN等线路类型并列比较，说明各类方案在带宽保障、时延稳定性、覆盖范围和费用上的差别，帮助企业按站点数量、业务类型与预算作出判断。\n\n在组网方案部分，宣讲以某跨国企业的组网案例说明不同线路的分工：企业本地段资源、跨境段链路与最后一公里分别由不同运营方承担，接口规格与施工要求逐段约定，再由CMI统一协调和监控，使企业能够在保留原有MPLS-VPN线路的同时逐步接入SD-WAN设备。\n\n第三个专题介绍中国移动自有的Ringa智慧园区解决方案。该方案将厂区各项弱电子系统、设备与监控系统的运行状态接入统一平台，协助企业IT人员实时、可视化掌握园区设施运行情况，把过去依靠人工巡检和分散记录判断故障的方式，转为在平台上集中查看与追溯，从而缩短故障发现和处置的时间，方便日常运维管理。\n\n在行业背景部分，宣讲从园区的发展阶段讲起。1.0时代的传统园区以人工管理为主，基础设施落后、产业配套服务不全；2.0时代的信息化园区形成烟囱式智能系统，按单场景打造并在线上运行；3.0时代的数字化园区建成统一管理平台，多场景数据互相打通；4.0时代的智慧化园区强调全要素聚合、全场景智慧，注重数据要素融合与价值挖掘，以AI服务园区运营。\n\n在现阶段园区与园区4.0的对比中，主讲人列出三组差别：管理方式由人工主导转向意图决策，借助AI结合多模态信息辅助判断；决策方式由各子系统单点优化转向多系统协同求解；运维策略由依赖人工巡检的静态策略转向依托在线增量学习的自主进化。仓储空间分配、园区安全评分与智能预警等场景被用来演示上述差别，说明平台如何把分散的数据转成可执行的处理意见。\n\n本次活动采取报名方式参加，主办方为前40名报名参会者准备了精美旅行包一份，由中国移动提供。\n\n专题宣讲结束后，活动安排了提问环节与自由交流，参会企业就厂区网络改造、跨境链路选型、园区平台接入等问题现场向主讲人提问。\n\n三个专题分别对应企业在建厂投产、跨境经营和日常运维三个阶段遇到的网络问题，从基础设施到平台管理形成完整链条，便于企业按自身进度选择了解相应内容。",
-      "tags": [
-        "柬埔寨投资企业协会",
-        "中国移动国际公司"
-      ],
-      "entities": [
-        "柬埔寨投资企业协会",
-        "中国移动国际公司"
-      ],
-      "detail_points": [],
-      "direct_url": "https://www.aseantop.com/post/37272",
-      "related_sources": [
-        {
-          "source_name": "东盟头条",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBaaUlHVGtXN1NtZTNPWnc0NHprWk1MS1g1WVFITzFVeEhSUkxiNU5PcTZhOEhvTERpQTE2ajBESVBncVlRWWtMbzliQQ?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "8a6485bff752c0d2"
       ],
       "local_image": ""
     },
@@ -486,7 +599,7 @@
       "sentiment_score": 0.5,
       "policy_flag": true,
       "entities_json": "[\"柬埔寨\", \"公共服务\", \"澳大利亚\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-23",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -514,61 +627,6 @@
         "d235d2267ca936a0"
       ],
       "local_image": ""
-    },
-    {
-      "id": "c14bba0253b1a14f",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1kd0JGLUM3a05uaDYtWFhVamVOcE9ZS2ZxNUc5Y0h0QVNaQkJWXzVTUVdNSnQxMGV0NE9McmZ6SlRxWmZUb04wTGZkSHZkY3VRVG9OZ3RNZw?oc=5",
-      "source_id": "gnews_zh_finance",
-      "source_name": "柬华日报",
-      "lang": "zh",
-      "raw_title": "洪森亲王：中国始终是柬埔寨最值得信赖的朋友",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-23T02:15:53+00:00",
-      "fetched_at": "2026-12-23T03:07:06.575057+00:00",
-      "category_hint": "mixed",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "diplomacy",
-      "title": "洪森会见中国全国政协主席王沪宁",
-      "summary": "柬参议院发言人称，双方22日同意加强立法机构交流，并回顾了今年6月和7月柬方两次高层访华的成果。",
-      "importance": 4,
-      "tags_json": "[\"洪森\", \"中国\"]",
-      "shock_level": "medium",
-      "sentiment": "positive",
-      "sentiment_score": 0.8,
-      "policy_flag": true,
-      "entities_json": "[\"洪森\", \"中国\"]",
-      "first_shown_date": "2026-12-23",
-      "body_text": "【本报消息】柬埔寨参议院主席洪森亲王于22日会见中国全国政协主席王沪宁时强调，无论国际形势如何变化，柬中两国的友好伙伴关系始终不变、坚不可摧，中国始终是柬埔寨最值得信赖的朋友。\n\n柬埔寨参议院发言人谢天龙在会后通报称，洪森亲王对王沪宁主席访柬表示热烈欢迎，并称赞他是柬埔寨的老朋友。双方对两国长期建立的深厚友谊表示高度赞赏，一致认为应进一步加强两国立法机构间的交流与合作，推动双边关系更加紧密稳固。\n\n会谈中，双方高度评价两国政府在全面战略合作伙伴关系、新时代全天候中柬命运共同体建设及“钻石六边”合作框架下取得的积极进展，并对两国从高层到地方各级的持续交流互访表示满意。\n\n双方还回顾了近年来两国高层互动情况，包括2025年中国国家主席习近平访问柬埔寨，以及2026年6月洪森亲王对华正式友好访问、7月柬埔寨总理洪玛奈访华。双方认为，频繁且持续的高层交往为巩固两国政治互信、深化双边合作发挥了关键作用。\n\n此外，洪森亲王指出，2026年适逢柬埔寨西哈努克国父首次访华70周年，也是其本人1996年首次访华30周年。他强调，柬中友谊由西哈努克国王与中国前总理周恩来共同奠定，历经岁月洗礼，得到柬埔寨历代领导人的精心维护，必将在现任总理洪玛奈的领导下继续发扬光大。\n\n王沪宁主席对此深表认同，并高度评价洪森亲王关于两国关系发展的重要论述。他表示，新时代全天候中柬命运共同体建设、全面战略合作伙伴关系及“钻石六边”合作框架，不仅为两国关系持续发展筑牢了根基，也为国与国之间的友好合作树立了典范。",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "https://www.jianhuadaily.com/20261223/383826",
-      "body_zh": "",
-      "tags": [
-        "洪森",
-        "中国"
-      ],
-      "entities": [
-        "洪森",
-        "中国"
-      ],
-      "detail_points": [],
-      "direct_url": "https://www.jianhuadaily.com/20261223/383826",
-      "related_sources": [
-        {
-          "source_name": "柬华日报",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1kd0JGLUM3a05uaDYtWFhVamVOcE9ZS2ZxNUc5Y0h0QVNaQkJWXzVTUVdNSnQxMGV0NE9McmZ6SlRxWmZUb04wTGZkSHZkY3VRVG9OZ3RNZw?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "c14bba0253b1a14f"
-      ],
-      "publisher_time": "2026-12-23T10:15:53+08:00",
-      "local_image": "",
-      "evidence_url": ""
     },
     {
       "id": "952c70bd2ee5735e",
@@ -671,14 +729,19 @@
         {
           "source_name": "Khmer Times",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVGFvc2xCMXpKcWdadGVjbWRNcEdMcUJXRTRSbkFsS1NjMUZWV1ZXcXJLYzNpX2lKb2R3bzNLX1NCX05PaFRnajJ4bEFHZER1cEFzeGM3WGU2MHRPZVNyc3lCQmVCN2xjWHlETFFSUHZ0WUl5eU8yQ3hiYVp5VXRrMnpGN3NtcGtRQ2RSd0lSRWFtN0NkamRxcy1VUXBJVFU?oc=5"
+        },
+        {
+          "source_name": "www.malaysiasun.com",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTXpJdjY1RDdvMkg4eEtJWFJ3YTBEQlZDRUcwQnQ3Q1lMamViV0NaU3EtNmhaVVREalRwVFQxV0ZKLXlmRnJZc1AybGQ4X0xPQkZuMXp3MFFPVjRNWHNENVBwVzdueS1ZSXZoa1paVlItdW5KM0FtVF83VnRYdEdpLTg0VjE1UlVuS0p4VnJuaG5pS2haNHBFRThnRGZwVGJwUFVPYWNB?oc=5"
         }
       ],
-      "source_count": 1,
+      "source_count": 2,
       "merged_ids": [
-        "ba82bf62c594f8e2"
+        "ba82bf62c594f8e2",
+        "62c54a8c087d5eeb"
       ],
-      "evidence_url": "https://t.me/khmertimesbreakingnews/101019",
       "local_image": "",
+      "evidence_url": "https://t.me/khmertimesbreakingnews/101019",
       "publisher_time": ""
     },
     {
@@ -781,11 +844,16 @@
         {
           "source_name": "Khmer Times",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTE14ZlVxa3hWZ1pGN0xfQWdKNU5pcmdKMVV0ZmlMS2xNMy1tam9EN0ZBN1NJNnBBcUNhMy1VbU9rX1NldmpMSXl3WnJ4RmdyYVNIVlQ1UFotSE1JWW96WTBjYmpwbnNxcGJxTHl5VjZNSXIzWjVKVGEtT3I5cG9oWWFoUjRxUnVlbzZUakwyRDBKS0JpcnFZQ3V3am5MUVZjRVBpandJT0IwZE8t?oc=5"
+        },
+        {
+          "source_name": "អង្គភាព​ព័ត៌មាន​ និងប្រតិកម្មរហ័ស",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9sSnNLaDRtcU8xSkdUbmNkcjFxRGh3bV9talVzeUJmNnVxbFctOWRVUkVmS3VycWFSeUhsVGx6YUc4QnNkV1M0SWlpcjY3azA5QmpJdg?oc=5"
         }
       ],
-      "source_count": 1,
+      "source_count": 2,
       "merged_ids": [
-        "793847ae2d31871c"
+        "793847ae2d31871c",
+        "e6ea0fc6c3ac857b"
       ],
       "evidence_url": "https://mail.akp.gov.kh/post/detail/390341",
       "local_image": "",
@@ -816,10 +884,10 @@
       "sentiment_score": 0.3,
       "policy_flag": true,
       "entities_json": "[\"柬埔寨\", \"韩国\", \"网络诈骗\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-23",
       "body_text": "PHNOM PENH – Nearly 50 South Koreans linked to online scams were repatriated from Cambodia on December 21. South Korean Ambassador Kim Chang Yong was present at the airport.\n\nNational Police said 45 of them were subject to Interpol red notices in connection with online scams, while one was wanted in a drugs case in South Korea.\n\nThey left on a charter flight from Techo International Airport. Lieutenant General Dy Vichea, deputy national police commissioner, led the Cambodia-Korea joint task force in coordinating with South Korean authorities for the repatriation.\n\nAmbassador Kim thanked the Cambodian side for its continued support and cooperation with the task force. In response, the Cambodian side acknowledged South Korea’s close cooperation with Cambodian law enforcement authorities in preventing and combating transnational crimes.\n\nThe task force was formed last year to expedite cooperation in combating online scams in Cambodia.\n\nSince October, South Korea has ramped up pressure on Cambodia after the death of a young South Korean man who was allegedly tortured by Chinese nationals involved in an scam operation.\n\nIn late August, Cambodia declared that it no longer had large-scale online scam compounds following a nationwide crackdown last year.\n\nHowever, authorities continue to investigate and crack down on such activities as the groups have shifted operations to smaller-scale sites in dispersed locations.\n\nOn December 2, Ambassador Kim told South Korean President Lee Jae Myung about the positive changes from Cambodia’s crackdown.\n\nKim also invited Lee to visit Cambodia, saying that both the Korean community in Cambodia and the Cambodian government look forward to welcoming him.",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"柬埔寨遣返近50名参与网络诈骗的韩国人。\", \"45人因网络诈骗被国际刑警组织通缉，1人因毒品案被通缉。\", \"遣返行动于12月21日从德崇国际机场进行。\", \"柬韩联合工作组自去年以来加强了打击网络诈骗的合作。\"]",
       "resolved_url": "",
       "body_zh": "金边 – 2022年12月21日，近50名与网络诈骗有关的韩国人被遣返回韩国。韩国大使金昌永出席了在机场举行的遣返仪式。\n\n国家警察表示，其中45人因涉嫌网络诈骗被国际刑警组织发布红色通缉令，另有一人因涉嫌韩国毒品案件被通缉。\n\n他们乘坐包机从德崇国际机场离开。国家警察副部长狄维察少将领导了柬韩联合工作组，与韩国当局协调此次遣返事宜。\n\n韩国大使金昌永感谢柬埔寨方面对联合工作组的持续支持与合作。对此，柬埔寨方面表示感谢，并指出韩国与柬埔寨执法部门在预防和打击跨国犯罪方面保持着密切合作。\n\n该工作组于去年成立，旨在加快在柬埔寨打击网络诈骗的合作。\n\n自10月以来，韩国加大了对柬埔寨的压力，此前一名年轻韩国男子因涉嫌被参与诈骗活动的中国公民虐待而死亡。\n\n今年8月下旬，柬埔寨宣布，在去年全国范围内的打击行动后，该国不再有大规模的网络诈骗窝点。\n\n然而，当局继续调查并打击此类活动，因为这些团伙已将运营转移到分散的较小规模地点。\n\n12月2日，金大使向韩国总统李洛渊通报了柬埔寨打击行动带来的积极变化。\n\n金大使还邀请李洛渊访问柬埔寨，表示柬埔寨的韩国社区和政府都期待着欢迎他来访。",
       "tags": [
@@ -906,6 +974,64 @@
       "evidence_url": ""
     },
     {
+      "id": "667ace15e022220e",
+      "url": "https://cambodianess.com/article/old-friends-cambodia-and-china-deepen-political-relations",
+      "source_id": "bing_trade",
+      "source_name": "cambodianess",
+      "lang": "en",
+      "raw_title": "Old Friends Cambodia and China Deepen Political Relations",
+      "raw_summary": "PHNOM PENH – Senate President Hun Sen and Chinese fourth-ranked official Wang Huning have pledged to deepen political cooperation, economic ties and ...",
+      "image_url": "https://www.bing.com/th?id=ONUT.8ZxXUbBSkOqHF5FQwz1mjg&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-22T19:15:00+00:00",
+      "fetched_at": "2026-12-23T11:31:31.627010+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "politics",
+      "title": "洪森与中国高层深化政治经济关系",
+      "summary": "洪森与中国第四高官王沪宁会面，承诺深化政治合作、经济联系和青年交流，加强两国长期友谊的信任。",
+      "importance": 4,
+      "tags_json": "[\"洪森\", \"王沪宁\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.7,
+      "policy_flag": true,
+      "entities_json": "[\"洪森\", \"王沪宁\", \"柬埔寨\"]",
+      "first_shown_date": null,
+      "body_text": "PHNOM PENH – Senate President Hun Sen and Chinese fourth-ranked official Wang Huning have pledged to deepen political cooperation, economic ties and youth connections, strengthening trust in their long-standing friendship.\n\nHun Sen met Wang Huning, chairman of the National Committee of the Chinese People's Political Consultative Conference, on Dec. 22 during his official visit to Phnom Penh.\n\nSenate spokesperson Chea Thyrith said Hun Sen considers Wang Huning an old friend, and both wanted to strengthen cooperation between their legislative bodies.\n\nThey discussed the momentum of the relations, ranging from the Comprehensive Strategic Partnership of Cooperation in 2010 to the All-Weather Community with a Shared Future in the New Era since 2025.\n\nHun Sen said Wang’s visit “has deepened the ironclad friendship,” Thyrith said, adding that they were pleased with frequent exchanges of high-level delegations, particularly President Xi Jinping’s state visit to Cambodia in 2025 and Prime Minister Hun Manet’s official visit to China this year.\n\nThe relationship has long been rooted in the leaders’ friendship. Both recalled that this year is the 70th anniversary of the state visit of Cambodia’s King Norodom Sihanouk to China for the first time and is the 30th anniversary of the first visit of former prime minister Hun Sen to China in 1996.\n\n“The Cambodia-China ironclad friendship will never change regardless of the changing world,” Thyrith cited Hun Sen as saying in the meeting. “The friendship can never be broken.”\n\nHun Sen said China “is the most trusted friend” of Cambodia and has significantly contributed to the country’s development. Later on the same day with Prime Minister Hun Manet, Cambodia also acknowledged China’s contribution to the country’s infrastructure development projects.\n\nWang Huning assured both leaders that China will remain committed to “pushing cooperation and new projects with Cambodia according to the country’s needs”.\n\nThe three top leaders also touched on the economy and trade, security and national defence, and people-to-people exchange and youth cooperation, while reaffirming their support for peaceful resolutions on border issues with Thailand.\n\nChina is one of the biggest trade partners. Economically, both countries have shown remarkable progress in trade, which has surpassed $21.5 billion, up nearly 22 percent from January to November 2026 on the same period last year, with exports and imports increasing by 26 percent and 21 percent, respectively.\n\nIn addition to scholarships for Cambodian students, the leaders discussed a signed memorandum of understanding and the exchange of young government officials.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "金边 – 柬埔寨参议院主席洪森与中国第四位高层官员王沪宁承诺深化政治合作、经济联系和青年交流，加强两国长期友谊的信任度。\n\n洪森于12月22日访问金边期间会见了中国全国政协副主席王沪宁，王沪宁是全国政协主席。\n\n参议院发言人谢特里表示，洪森认为王沪宁是老朋友，双方都希望加强立法机构之间的合作。\n\n他们讨论了两国关系的发展势头，从2010年的全面战略伙伴关系到2025年以来的新时代全方位互利合作共同体。\n\n谢特里说，洪森表示王沪宁的访问“加深了铁杆友谊”，并补充说，他们对高层代表团频繁交流感到满意，特别是习近平主席2025年对柬埔寨的国事访问和洪玛奈首相今年对中国的工作访问。\n\n这种关系根植于领导人的友谊之中。双方都回忆说，今年是柬埔寨国王诺罗敦·西哈努克首次访问中国70周年，也是前首相洪森1996年首次访问中国30周年。\n\n“无论世界如何变化，柬中铁杆友谊永远不会改变，”崔瑟提及洪森在会议中所说的话，“这种友谊是不可破的。”\n\n洪森表示，中国是柬埔寨最值得信赖的朋友，并且在柬埔寨的发展中做出了巨大贡献。当天晚些时候，与首相洪玛奈一起，柬埔寨还承认了中国在基础设施建设项目中的贡献。\n\n王沪宁向两国领导人保证，中国将致力于“根据柬埔寨的需求推动合作和新项目”。\n\n三位最高领导人还讨论了经济和贸易、安全和国防、以及人民交流和青年合作等问题，并重申了对解决与泰国边境问题和平方案的支持。\n\n中国是柬埔寨最大的贸易伙伴之一。在经济方面，两国在贸易方面取得了显著进展，贸易额已超过215亿美元，比去年同期增长近22%，其中出口增长26%，进口增长21%。\n\n除了为柬埔寨学生提供的奖学金外，领导人还讨论了已签署的合作谅解备忘录以及年轻政府官员的交流。",
+      "tags": [
+        "洪森",
+        "王沪宁"
+      ],
+      "entities": [
+        "洪森",
+        "王沪宁",
+        "柬埔寨"
+      ],
+      "detail_points": [
+        "洪森与中国高层会面，强调深化政治经济关系和青年交流。",
+        "双方讨论了从2010年到2025年的双边关系发展。",
+        "洪森表示中国是柬埔寨最信任的朋友，对柬发展贡献巨大。"
+      ],
+      "direct_url": "https://cambodianess.com/article/old-friends-cambodia-and-china-deepen-political-relations",
+      "related_sources": [
+        {
+          "source_name": "cambodianess",
+          "url": "https://cambodianess.com/article/old-friends-cambodia-and-china-deepen-political-relations"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "667ace15e022220e"
+      ],
+      "local_image": "images/667ace15e022220e.jpg"
+    },
+    {
       "id": "23e4c7bd5a13ba2d",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYUw0YkMya2tjUmxhTU5NcHBfb2pvb0xGMUxxRVgtRzdjVmlVbXVWb0JNXzAxOVVjRVpQNHd0X3hFS1ZRMlVudEJNUTZMT1pKMGloUFVBSXpsUDFLM3pTVTVFSDFhZzVtNk1lSGlRZVllbGFscVM0N244ZDExQThYSHNkRQ?oc=5",
       "source_id": "gnews_en_policy",
@@ -961,227 +1087,178 @@
       "publisher_time": ""
     },
     {
-      "id": "f01613acac9a7073",
-      "url": "https://www.aseanbriefing.com/news/cambodia-india-trade-investment-agreements/",
-      "source_id": "bing_trade",
-      "source_name": "ASEAN Briefing",
-      "lang": "en",
-      "raw_title": "Cambodia and India Advance Trade and Investment Agreements",
-      "raw_summary": "Cambodia and India advance investment treaty and trade talks, with implications for market access, tariffs, and foreign investment.",
-      "image_url": "https://www.bing.com/th?id=ONUT.A7_h5Wzz-P-rusP1gxG-pg&pid=News&w=800&h=450&c=14",
-      "published_at": "2026-12-22T16:01:00+00:00",
-      "fetched_at": "2026-12-23T06:41:46.325722+00:00",
-      "category_hint": "economy",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "柬印推进贸易和投资协定",
-      "summary": "柬印两国正推进双边投资条约的签署，并加强贸易合作，以保护投资和扩大市场准入。2025-26财年双边贸易增长超过36%，达到4.0678亿美元。",
-      "importance": 4,
-      "tags_json": "[\"柬埔寨\", \"印度\"]",
-      "shock_level": "medium",
-      "sentiment": "positive",
-      "sentiment_score": 0.6,
-      "policy_flag": true,
-      "entities_json": "[\"柬埔寨\", \"印度\", \"双边投资条约\"]",
-      "first_shown_date": null,
-      "body_text": "Cambodia and India are moving closer to signing a Bilateral Investment Treaty (BIT) while pursuing broader trade cooperation to strengthen investment protection and improve market access.\n\nOn December 16, 2026, Cambodian Deputy Prime Minister Sun Chanthol and Indian Ambassador Vanlalvawna Bawitlung reviewed progress on the draft investment treaty and reaffirmed their commitment to signing the agreement.\n\nThe negotiations come as bilateral trade increased by more than 36 percent to US$406.78 million in the 2025–26 financial year.\n\nThe proposed BIT aims to strengthen the legal framework for protecting investments made by Cambodian and Indian businesses in each other’s markets. However, the final treaty text has not been published, and specific investment protections, dispute resolution procedures, and the signing date remain unconfirmed.\n\nAlongside the investment treaty, both countries are working to improve bilateral trading conditions. During the third Cambodia–India Joint Working Group on Trade and Investment meeting on August 24, 2026, officials agreed on a memorandum of understanding on customs cooperation and expressed their intention to proceed with its signing.\n\nCambodia and India have also held preliminary discussions on a bilateral free trade agreement (FTA), including the proposed terms of reference for a trade negotiating committee. Neither country has announced tariff commitments, a negotiating timetable, or a target completion date.\n\nThe next bilateral working group meeting is scheduled to take place in India in 2027.\n\nThe renewed focus on trade cooperation follows a recovery in bilateral merchandise trade from US$298.71 million in FY 2024–25. Growth continued into the April–June 2026 quarter, when trade increased by 63.25 percent year-on-year.\n\nSource: Embassy of India in Phnom Penh.\n\nIndia remains the larger exporter, recording a merchandise trade surplus of US$153.76 million with Cambodia in FY 2025–26.\n\nIndian exports to Cambodia include pharmaceuticals, aluminum products, vehicles, automotive components, industrial machinery, plastics, and chemicals. Cambodia primarily exports garments, footwear, aluminum products, animal and vegetable oils, and electrical equipment to India.\n\nDespite the recent growth, Cambodia accounts for only 0.31 percent of India’s total trade with ASEAN, ranking as its eighth-largest trading partner within the bloc.\n\nA bilateral FTA would build on existing trade preferences available through the ASEAN–India Trade in Goods Agreement (AITIGA), which entered into force in 2010.\n\nIndia and ASEAN are reviewing the agreement to address market access, rules of origin, and other outstanding trade issues. The next joint committee meeting is scheduled for January 2027 in India.\n\nCambodian exporters also benefit from India’s Duty-Free Tariff Preference (DFTP) Scheme for least-developed countries (LDCs). The scheme covers 98.2 percent of India’s tariff lines through a combination of duty-free and reduced-duty treatment.\n\nThe future of these trade preferences is particularly important because Cambodia is scheduled to graduate from LDC status in 2029, potentially affecting its eligibility for India’s DFTP scheme.\n\nCa",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "柬埔寨和印度正接近签署双边投资协定（BIT），同时寻求更广泛的贸易合作以加强投资保护和改善市场准入。\n\n2026年12月16日，柬埔寨副总理孙占托和印度大使班纳尔瓦娜·巴威伦古审查了投资协定草案的进展情况，并重申了签署该协议的承诺。\n\n这些谈判正值双边贸易在2025-26财年增长超过36%，达到4.0678亿美元。\n\n拟议中的BIT旨在加强保护柬埔寨和印度企业在彼此市场进行的投资的法律框架。然而，最终的条约文本尚未公布，具体的投资保护措施、争议解决程序以及签署日期尚未确定。\n\n除了投资协定之外，两国还在努力改善双边贸易条件。2026年8月24日，在第三次柬印贸易和投资联合工作组会议上，官员们同意了海关合作备忘录，并表示有意签署该备忘录。\n\n柬埔寨和印度还就双边自由贸易协定（FTA）进行了初步讨论，包括贸易谈判委员会的拟议工作范围。两国均未宣布关税承诺、谈判时间表或目标完成日期。\n\n下一次双边工作组会议计划于2027年在印度举行。\n\n贸易合作的重新关注是基于双边商品贸易从2024-25财年的2.9871亿美元恢复增长。增长势头延续至2026年4-6月季度，当季贸易额较上年同期增长63.25%。\n\n资料来源：金边印度大使馆。\n\n印度仍然是主要的出口国，在2025-26财年，印度与柬埔寨的商品贸易顺差为1.5376亿美元。\n\n印度出口到柬埔寨的商品包括药品、铝制品、车辆、汽车零部件、工业机械、塑料和化学品。柬埔寨主要向印度出口服装、鞋类、铝制品、动植物油和电气设备。\n\n尽管最近有所增长，但柬埔寨仅占印度与东盟总贸易的0.31%，在该区域内的排名为第八大贸易伙伴。",
-      "tags": [
-        "柬埔寨",
-        "印度"
-      ],
-      "entities": [
-        "柬埔寨",
-        "印度",
-        "双边投资条约"
-      ],
-      "detail_points": [
-        "柬埔寨和印度接近签署双边投资条约（BIT），以加强投资保护。",
-        "双方计划在2027年印度举行的工作组会议上签署投资条约。",
-        "2025-26财年双边贸易额增长36%至4.0678亿美元。"
-      ],
-      "direct_url": "https://www.aseanbriefing.com/news/cambodia-india-trade-investment-agreements/",
-      "related_sources": [
-        {
-          "source_name": "ASEAN Briefing",
-          "url": "https://www.aseanbriefing.com/news/cambodia-india-trade-investment-agreements/"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "f01613acac9a7073"
-      ],
-      "local_image": "images/f01613acac9a7073.jpg"
-    },
-    {
-      "id": "d637c090dcd0a0e7",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU1RWZS1IMjUwR014RkctQW1reXJhNXpFdktUaWx0c0xYUHV0M2hhV2RKcHpFV0pOYUtSM3V4N3hmMk0tVkc3WE5xOTBZS2tzYzEyMkdYdTgtVTNUNm9LYkVSX1JGcm9Bd0RzQlNUWVpaWEFuTlJBUlE2RE1OTVFuQVFBdEVjNHF1bjhhVWZDQ1B2QWk5V3h3b0xrclJyZFZCZ3NLY2pCUQ?oc=5",
+      "id": "d4d2d58792d8479b",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcGllTlNTQkxlMmoxWnlibjlJcDZ2U3REaDYzNmdDQ3NzMzBJZEZOZzBjRTdCN3VreE43LXFZeTNVSDZ3S3hNRndvRmVpc3praUZ1NjV5NmxuZFJYdFpfS0gtMFJlWVl6TkhXaUwwdkpJbnkyN2hCQlI3akJpVGttX3lnZURVSldua09MZFdFUG8tVGt5OGJER2J2Q3JhYnNFQW9taE96eFljZm9PRDNKdVpFOElrd0dQMUpVZ3JHVUgzcndQaG1vQkp3aHo?oc=5",
       "source_id": "gnews_en_local",
       "source_name": "Khmer Times",
       "lang": "en",
-      "raw_title": "Cambodia, Japan commit to 2027 joint skills development programme",
+      "raw_title": "CambodiaTrade E-Marketplace expands to nearly 2,800 products as ministry pushes digital trade",
       "raw_summary": "",
       "image_url": "",
-      "published_at": "2026-12-22T22:59:53+00:00",
-      "fetched_at": "2026-12-23T03:07:06.575057+00:00",
+      "published_at": "2026-12-23T10:21:39+00:00",
+      "fetched_at": "2026-12-23T11:31:31.627010+00:00",
       "category_hint": "mixed",
       "processed": 1,
       "processed_mode": "llm",
       "is_relevant": 1,
       "category": "economy",
-      "title": "柬日拟于明年启动技能培训计划",
-      "summary": "双方把启动时间定在2027年4月，合作范围还包括职业技术教育、劳工事务和社会保障。",
+      "title": "柬埔寨贸易电商平台产品数量增至近2800种",
+      "summary": "商务部推动数字贸易",
       "importance": 3,
-      "tags_json": "[\"柬埔寨\", \"日本\"]",
-      "shock_level": "medium",
-      "sentiment": "positive",
-      "sentiment_score": 0.5,
-      "policy_flag": true,
-      "entities_json": "[\"柬埔寨\", \"日本\"]",
-      "first_shown_date": "2026-12-23",
-      "body_text": "",
-      "summary_basis": "related",
-      "detail_zh": "",
-      "resolved_url": "https://www.khmertimeskh.com/502077921/cambodia-japan-commit-to-2027-joint-skills-development-programme/",
-      "body_zh": "",
-      "tags": [
-        "柬埔寨",
-        "日本"
-      ],
-      "entities": [
-        "柬埔寨",
-        "日本"
-      ],
-      "detail_points": [],
-      "direct_url": "https://www.khmertimeskh.com/502077921/cambodia-japan-commit-to-2027-joint-skills-development-programme/",
-      "related_sources": [
-        {
-          "source_name": "Khmer Times",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU1RWZS1IMjUwR014RkctQW1reXJhNXpFdktUaWx0c0xYUHV0M2hhV2RKcHpFV0pOYUtSM3V4N3hmMk0tVkc3WE5xOTBZS2tzYzEyMkdYdTgtVTNUNm9LYkVSX1JGcm9Bd0RzQlNUWVpaWEFuTlJBUlE2RE1OTVFuQVFBdEVjNHF1bjhhVWZDQ1B2QWk5V3h3b0xrclJyZFZCZ3NLY2pCUQ?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "d637c090dcd0a0e7"
-      ],
-      "evidence_url": "https://akp.gov.kh/post/detail/390226",
-      "local_image": "",
-      "publisher_time": ""
-    },
-    {
-      "id": "7c5efcedf81ddc6f",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPY083eVU3Y0xJMFZsZFhKSXloM0dnTXg3UHJKRjVMcTJNamFwVU50UEpuWWtzWGRxZW0ySjVncENhMmhlRml2U1oxSV91aEp1TkQ5NVBkWjMwRHE5eDVfd296dXMyV1J1UWMzSE5MU2NwSjhOa21sQnlOMVFSSks1dmNoTnlFQ0NQT3BrNGQ1U1FDLXMxVUE?oc=5",
-      "source_id": "gnews_en_local",
-      "source_name": "Khmer Times",
-      "lang": "en",
-      "raw_title": "Cambodia expels 46 South Koreans in joint operation",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-22T17:55:52+00:00",
-      "fetched_at": "2026-12-23T03:07:06.575057+00:00",
-      "category_hint": "mixed",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "diplomacy",
-      "title": "柬埔寨遣返46名韩国公民",
-      "summary": "此次移交于周一晚进行，属于柬韩两国联合打击诈骗行动的一部分。",
-      "importance": 3,
-      "tags_json": "[\"柬埔寨\", \"南韩\"]",
-      "shock_level": "medium",
-      "sentiment": "neutral",
-      "sentiment_score": 0.3,
-      "policy_flag": true,
-      "entities_json": "[\"柬埔寨\", \"南韩\"]",
-      "first_shown_date": "2026-12-23",
-      "body_text": "Cambodia repatriated 46 South Korean nationals on Monday night in a joint operation with South Korean authorities, as the Kingdom intensifies its crackdown on online scams and other crimes involving foreign nationals.",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "https://www.khmertimeskh.com/502077814/cambodia-expels-46-south-koreans-in-joint-operation/",
-      "body_zh": "",
-      "tags": [
-        "柬埔寨",
-        "南韩"
-      ],
-      "entities": [
-        "柬埔寨",
-        "南韩"
-      ],
-      "detail_points": [],
-      "direct_url": "https://www.khmertimeskh.com/502077814/cambodia-expels-46-south-koreans-in-joint-operation/",
-      "related_sources": [
-        {
-          "source_name": "Khmer Times",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPY083eVU3Y0xJMFZsZFhKSXloM0dnTXg3UHJKRjVMcTJNamFwVU50UEpuWWtzWGRxZW0ySjVncENhMmhlRml2U1oxSV91aEp1TkQ5NVBkWjMwRHE5eDVfd296dXMyV1J1UWMzSE5MU2NwSjhOa21sQnlOMVFSSks1dmNoTnlFQ0NQT3BrNGQ1U1FDLXMxVUE?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "7c5efcedf81ddc6f"
-      ],
-      "local_image": "",
-      "evidence_url": "https://t.me/khmertimesbreakingnews/101018",
-      "publisher_time": ""
-    },
-    {
-      "id": "17d45e61c25c470d",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSGFWdWUzNG9nRWdUU05RaERzbjN6cDNzZjljdzhWSy1SaWRJUEpHNFdZWGFmcFFxNXZXWnR5Nlg1SU16NWI2eldJTE5ZTXQwTjJ5X1QzQlE1UHVnYmVQX3RjMWtCRUhmRkN6MXNnN1c2dDJMTERrY2ttQWJMSi1IaExxV3FoU1RJVDNSVDVCRTNBbk12Q2xrOTJ0ZTdWeVAwVXZ4Rw?oc=5",
-      "source_id": "gnews_en_trade",
-      "source_name": "Khmer Times",
-      "lang": "en",
-      "raw_title": "Cambodia, China legislative leaders hail unbreakable friendship",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-22T17:05:31+00:00",
-      "fetched_at": "2026-12-23T03:07:06.575057+00:00",
-      "category_hint": "economy",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "diplomacy",
-      "title": "柬中立法机构负责人讨论双边关系",
-      "summary": "双方表示，国际形势变化不会影响两国关系。柬参议院会后还通报了加强立法机构交流的共识。",
-      "importance": 3,
-      "tags_json": "[\"柬埔寨\", \"中国\"]",
+      "tags_json": "[\"柬埔寨贸易电商平台\", \"商务部\"]",
       "shock_level": "medium",
       "sentiment": "positive",
       "sentiment_score": 0.7,
       "policy_flag": true,
-      "entities_json": "[\"柬埔寨\", \"中国\"]",
-      "first_shown_date": "2026-12-23",
-      "body_text": "Cambodian and Chinese legislative leaders say the ironclad friendship between their countries remains strong under all circumstances, regardless of global changes.",
+      "entities_json": "[\"柬埔寨贸易电商平台\", \"商务部\"]",
+      "first_shown_date": null,
+      "body_text": "The Ministry of Commerce-backed e-commerce platform CambodiaTrade.com has expanded its product listings to 2,783 as of today, up 68.5% from approximately 1,652 in November last year, as the government steps up efforts to accelerate digital transformation and help local businesses reach domestic and international markets.",
       "summary_basis": "snippet",
       "detail_zh": "",
-      "resolved_url": "https://www.khmertimeskh.com/502077913/cambodia-china-legislative-leaders-hail-unbreakable-friendship/",
-      "body_zh": "",
+      "resolved_url": "https://www.khmertimeskh.com/502078342/cambodiatrade-e-marketplace-expands-to-nearly-2800-products-as-ministry-pushes-digital-trade/",
+      "body_zh": "柬埔寨商务部支持的电商平台CambodiaTrade.com的产品列表已扩大至2,783种，比去年11月的约1,652种增长了68.5%，随着政府加快数字化转型的步伐，该平台正助力本地企业拓展国内外市场。",
       "tags": [
-        "柬埔寨",
-        "中国"
+        "柬埔寨贸易电商平台",
+        "商务部"
       ],
       "entities": [
-        "柬埔寨",
-        "中国"
+        "柬埔寨贸易电商平台",
+        "商务部"
       ],
-      "detail_points": [],
-      "direct_url": "https://www.khmertimeskh.com/502077913/cambodia-china-legislative-leaders-hail-unbreakable-friendship/",
+      "detail_points": [
+        "柬埔寨电商平台CambodiaTrade.com产品数量增至2,783种，同比增长68.5%。",
+        "政府推动数字转型，助力本地企业拓展国内外市场。",
+        "平台产品数量显著增长，显示电商市场活跃度提升。"
+      ],
+      "direct_url": "https://www.khmertimeskh.com/502078342/cambodiatrade-e-marketplace-expands-to-nearly-2800-products-as-ministry-pushes-digital-trade/",
       "related_sources": [
         {
           "source_name": "Khmer Times",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSGFWdWUzNG9nRWdUU05RaERzbjN6cDNzZjljdzhWSy1SaWRJUEpHNFdZWGFmcFFxNXZXWnR5Nlg1SU16NWI2eldJTE5ZTXQwTjJ5X1QzQlE1UHVnYmVQX3RjMWtCRUhmRkN6MXNnN1c2dDJMTERrY2ttQWJMSi1IaExxV3FoU1RJVDNSVDVCRTNBbk12Q2xrOTJ0ZTdWeVAwVXZ4Rw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcGllTlNTQkxlMmoxWnlibjlJcDZ2U3REaDYzNmdDQ3NzMzBJZEZOZzBjRTdCN3VreE43LXFZeTNVSDZ3S3hNRndvRmVpc3praUZ1NjV5NmxuZFJYdFpfS0gtMFJlWVl6TkhXaUwwdkpJbnkyN2hCQlI3akJpVGttX3lnZURVSldua09MZFdFUG8tVGt5OGJER2J2Q3JhYnNFQW9taE96eFljZm9PRDNKdVpFOElrd0dQMUpVZ3JHVUgzcndQaG1vQkp3aHo?oc=5"
         }
       ],
       "source_count": 1,
       "merged_ids": [
-        "17d45e61c25c470d"
+        "d4d2d58792d8479b"
       ],
-      "evidence_url": "https://t.me/khmertimesbreakingnews/101022",
-      "local_image": "",
-      "publisher_time": ""
+      "evidence_url": "https://t.me/khmertimesbreakingnews/101080",
+      "local_image": ""
+    },
+    {
+      "id": "2947d8e6d73bf604",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNY0gwckpwaElydHdEMTA0R3lpWWR0bU1qbkRkNDJfelRfT0d6Nl9kSjZ5SzZjTzdrWVl5cklCRE0tV3VuVC1RX2RySWhHSjFiLUVoQlpIdklMRUpXR2RDS3hQZG5ZbTd3cXBkV0ljZ2x3a2NjTFVUQmEzemRnVlNlbkZPMTZvZEpxSk1uVEpvMkw?oc=5",
+      "source_id": "gnews_en_local",
+      "source_name": "Khmer Times",
+      "lang": "en",
+      "raw_title": "Cambodia’s equity trading volume jumps 200% in Q3",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-23T10:10:29+00:00",
+      "fetched_at": "2026-12-23T11:31:31.627010+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "柬埔寨第三季度股票交易量激增200%",
+      "summary": "",
+      "importance": 3,
+      "tags_json": "[\"柬埔寨\", \"股票交易量\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.8,
+      "policy_flag": true,
+      "entities_json": "[\"柬埔寨\", \"股票交易量\"]",
+      "first_shown_date": null,
+      "body_text": "The Securities and Exchange Regulator of Cambodia (SERC) reported that equity trading volume on the Cambodia Securities Exchange (CSX) surged 200.48% to 36.74 million shares in the third quarter (Q3) of this year, while market capitalisation reached approximately $4.37 billion.",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "https://www.khmertimeskh.com/502078335/cambodias-equity-trading-volume-jumps-200-in-q3/",
+      "body_zh": "柬埔寨证券监管局（SERC）报告称，今年第三季度（Q3），柬埔寨证券交易所（CSX）的股票交易量激增200.48%，达到3674万股，市场资本化约为43.7亿美元。",
+      "tags": [
+        "柬埔寨",
+        "股票交易量"
+      ],
+      "entities": [
+        "柬埔寨",
+        "股票交易量"
+      ],
+      "detail_points": [
+        "柬埔寨第三季度股票交易量激增200.48%，达到36.74百万股。",
+        "市场资本化达到约43.7亿美元。",
+        "股票交易量大幅增长，反映市场活跃度提升。"
+      ],
+      "direct_url": "https://www.khmertimeskh.com/502078335/cambodias-equity-trading-volume-jumps-200-in-q3/",
+      "related_sources": [
+        {
+          "source_name": "Khmer Times",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNY0gwckpwaElydHdEMTA0R3lpWWR0bU1qbkRkNDJfelRfT0d6Nl9kSjZ5SzZjTzdrWVl5cklCRE0tV3VuVC1RX2RySWhHSjFiLUVoQlpIdklMRUpXR2RDS3hQZG5ZbTd3cXBkV0ljZ2x3a2NjTFVUQmEzemRnVlNlbkZPMTZvZEpxSk1uVEpvMkw?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "2947d8e6d73bf604"
+      ],
+      "evidence_url": "https://t.me/khmertimesbreakingnews/101079",
+      "local_image": ""
+    },
+    {
+      "id": "d45d3591b941ceb2",
+      "url": "https://english.news.cn/20261223/06ba45b5daf74116a660a00835b729eb/c.html",
+      "source_id": "bing_credit",
+      "source_name": "Xinhua",
+      "lang": "en",
+      "raw_title": "National survey estimates Cambodia's population at 17.8 mln, highlights rising connectivity, literacy",
+      "raw_summary": "Data from the report highlights strong domestic infrastructure and high property ownership, showing that 87.5 percent of Cambodian households own their homes. Furthermore, 93.7 percent utilize ...",
+      "image_url": "",
+      "published_at": "2026-12-22T20:47:00+00:00",
+      "fetched_at": "2026-12-23T11:31:31.627010+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "society",
+      "title": "柬埔寨人口普查报告发布，估计人口1780万",
+      "summary": "柬埔寨人口普查报告估计全国人口为1780万，涵盖425万个家庭，调查了12338个家庭，评估了14个关键主题领域，包括人口、住房、卫生、农业、教育、劳动力、健康和残疾、家庭收入、债务、消费支出、数字技术和金融服务。",
+      "importance": 3,
+      "tags_json": "[\"柬埔寨\", \"人口普查报告\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"柬埔寨\", \"人口普查报告\", \"1780万\"]",
+      "first_shown_date": null,
+      "body_text": "PHNOM PENH, Dec. 23 (Xinhua) -- Cambodia on Wednesday released its Socio-Economic Survey 2025-2026 report, estimating the kingdom's total population at 17.8 million across 4.25 million households.\n\nConducted by the Ministry of Planning's National Institute of Statistics (NIS) between June 2025 and May 2026, the comprehensive study interviewed 12,338 households across the Southeast Asian country.\n\nThe survey assessed 14 key thematic areas, spanning demographics, housing, water and sanitation, agriculture, education, the labor force, health and disability, household income, debt, consumption expenditure, digital technology, and financial services.\n\nData from the report highlights strong domestic infrastructure and high property ownership, showing that 87.5 percent of Cambodian households own their homes. Furthermore, 93.7 percent utilize improved water sources, 96.1 percent have access to improved sanitation facilities, and the kingdom's agricultural land spans more than 4.8 million hectares.\n\nThe findings also point to steady gains in human capital and workforce participation. The literacy rate for individuals aged 6 and older reached 85.6 percent, while the school enrollment rate for children aged 6 to 14 stood at 95.5 percent. Meanwhile, the labor force participation rate hit 75.4 percent, representing a workforce of more than 9.9 million people aged 15 and older.\n\nOn the economic front, 38.1 percent of households carry debt, with the bulk of household spending directed toward essential needs, specifically food and beverages, housing, water, electricity, and fuel.\n\nDigital adoption remains high among Cambodians aged 15 and older, with 89 percent having access to mobile phones and 86.6 percent accessing the internet. However, the report also underscored significant environmental vulnerability, noting that roughly 53.6 percent of households experienced income declines due to climate-related disasters.\n\nThe Cambodia Socio-Economic Survey serves as a vital source of official statistical data, reflecting the actual living conditions of the Cambodian population and households, while also providing an evidence base for the formulation, monitoring, and evaluation of national development policies, Minister of Planning Bin Trachhai said during the launch event. ■",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "金边，2025年12月23日（新华社）——柬埔寨于12月23日发布了《2025-2026年社会经济调查报告》，估计全国总人口为1780万，分布在425万户家庭中。\n\n该调查由规划部国家统计局（NIS）于2025年6月至2026年5月期间进行，共访问了柬埔寨全国12,338户家庭。\n\n该综合研究涵盖了14个关键主题领域，包括人口统计、住房、供水和卫生设施、农业、教育、劳动力、健康和残疾、家庭收入、债务、消费支出、数字技术和金融服务。\n\n报告中的数据显示，柬埔寨家庭拥有强大的国内基础设施和高房产拥有率，87.5%的家庭拥有自己的住房。此外，93.7%的家庭使用改进的水源，96.1%的家庭拥有改进的卫生设施，全国农业用地面积超过480万公顷。\n\n调查结果还显示了人力资本和劳动力参与的稳步增长。6岁及以上人口的识字率达到了85.6%，6至14岁儿童的入学率达到了95.5%。同时，劳动力参与率达到了75.4%，代表了超过990万15岁及以上的人口。\n\n在经济方面，38.1%的家庭背负债务，家庭支出主要用于基本需求，特别是食品和饮料、住房、水、电力和燃料。\n\n柬埔寨15岁及以上人群的数字普及率仍然很高，89%的人拥有手机，86.6%的人使用互联网。然而，报告还强调了显著的环境脆弱性，指出大约53.6%的家庭因气候相关灾害而收入下降。\n\n规划部长宾特拉查伊在发布活动上表示，柬埔寨社会经济调查是官方统计数据的重要来源，反映了柬埔寨人口和家庭的实际生活状况，同时也为国家发展政策的制定、监测和评估提供了证据基础。",
+      "tags": [
+        "柬埔寨",
+        "人口普查报告"
+      ],
+      "entities": [
+        "柬埔寨",
+        "人口普查报告",
+        "1780万"
+      ],
+      "detail_points": [
+        "柬埔寨人口普查报告发布，估计总人口为1780万。",
+        "调查覆盖425万个家庭，评估14个关键主题领域。",
+        "报告显示87.5%的家庭拥有房产，93.7%使用改进的水源，96.1%有改进的卫生设施。"
+      ],
+      "direct_url": "https://english.news.cn/20261223/06ba45b5daf74116a660a00835b729eb/c.html",
+      "related_sources": [
+        {
+          "source_name": "Xinhua",
+          "url": "https://english.news.cn/20261223/06ba45b5daf74116a660a00835b729eb/c.html"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "d45d3591b941ceb2"
+      ],
+      "local_image": ""
     },
     {
       "id": "315879b9292c1d94",
@@ -1242,62 +1319,6 @@
       "local_image": "images/315879b9292c1d94.jpg"
     },
     {
-      "id": "84b7b0b76ac56f34",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9Xa2pHX1htZ1Y3cHBGWDJXcVRrcDVqelY3ci1yVzdNQmk2T2NySFMySkRUdXU1bGp6aWJnZm5aWEEwV193MW5LN0lubm9RTmQzQ1BURHF4NA?oc=5",
-      "source_id": "gnews_zh_finance",
-      "source_name": "柬华日报",
-      "lang": "zh",
-      "raw_title": "柬埔寨11月反诈行动逮捕457人",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-23T06:27:17+00:00",
-      "fetched_at": "2026-12-23T06:41:46.325722+00:00",
-      "category_hint": "mixed",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "society",
-      "title": "柬埔寨反诈行动逮捕457人",
-      "summary": "",
-      "importance": 4,
-      "tags_json": "[\"柬埔寨\"]",
-      "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.3,
-      "policy_flag": true,
-      "entities_json": "[\"柬埔寨\"]",
-      "first_shown_date": null,
-      "body_text": "【本报消息】今年11月，柬埔寨内政部在全国范围内持续开展打击网络诈骗专项行动，共突击检查42处涉诈窝点，抓获涉及12个国家和地区的457名涉案人员。\n\n柬埔寨内政部发言人杜速克表示，在洪玛奈总理的领导下，内政部于11月1日至30日在5个省市开展了执法行动，具体分布在：卜迭棉芷省（11处）、金边市（10处）、柴桢省（10处）、西哈努克省（7处）及暹粒省（4处）。\n\n被捕的457名涉案人员涵盖12个国籍，主要包括中国籍186人、越南籍76人、孟加拉国籍57人、印度尼西亚籍48人、柬埔寨籍39人、泰国籍22人，以及部分其他国籍人员。\n\n此外，内政部还联合各地警方，于11月对全国2510处场所开展了行政检查。其中，检查数量较多的省市包括金边市1336处、桔井省217处、暹粒省151处、磅湛省121处、干拉省115处、卜迭棉芷省96处、贡不省85处及西哈努克省76处；其余分布在实居、马德望、国公、拉达那基里、茶胶、菩萨、柏威夏、柴桢、蒙多基里、白马及奥多棉芷等省份。",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "https://www.jianhuadaily.com/20261223/383882",
-      "body_zh": "【本报消息】今年11月，柬埔寨内政部在全国范围内持续开展打击网络诈骗专项行动，共突击检查42处涉诈窝点，抓获涉及12个国家和地区的457名涉案人员。\n\n柬埔寨内政部发言人杜速克表示，在洪玛奈总理的领导下，内政部于11月1日至30日在5个省市开展了执法行动，具体分布在：卜迭棉芷省（11处）、金边市（10处）、柴桢省（10处）、西哈努克省（7处）及暹粒省（4处）。\n\n被捕的457名涉案人员涵盖12个国籍，主要包括中国籍186人、越南籍76人、孟加拉国籍57人、印度尼西亚籍48人、柬埔寨籍39人、泰国籍22人，以及部分其他国籍人员。\n\n此外，内政部还联合各地警方，于11月对全国2510处场所开展了行政检查。其中，检查数量较多的省市包括金边市1336处、桔井省217处、暹粒省151处、磅湛省121处、干拉省115处、卜迭棉芷省96处、贡不省85处及西哈努克省76处；其余分布在实居、马德望、国公、拉达那基里、茶胶、菩萨、柏威夏、柴桢、蒙多基里、白马及奥多棉芷等省份。",
-      "tags": [
-        "柬埔寨"
-      ],
-      "entities": [
-        "柬埔寨"
-      ],
-      "detail_points": [
-        "柬埔寨内政部在全国范围内突击检查42处涉诈窝点",
-        "行动涉及12个国家和地区，以中国籍为主",
-        "共检查2510处场所，金边市检查数量最多"
-      ],
-      "direct_url": "https://www.jianhuadaily.com/20261223/383882",
-      "related_sources": [
-        {
-          "source_name": "柬华日报",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9Xa2pHX1htZ1Y3cHBGWDJXcVRrcDVqelY3ci1yVzdNQmk2T2NySFMySkRUdXU1bGp6aWJnZm5aWEEwV193MW5LN0lubm9RTmQzQ1BURHF4NA?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "84b7b0b76ac56f34"
-      ],
-      "publisher_time": "2026-12-23T14:27:17+08:00",
-      "local_image": ""
-    },
-    {
       "id": "ca21a0123bbd732d",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUW93RE5jVE42UlRfbTlIM2VYd2ttaFlwTVZQVVdrb19CMU5Yd08zbmlqOFQ1eGVSWFRNY2VaNm1tUkw0Q2FnbkRDTkM5LV83cnJzZ1hUSjNNMkROYTVwYzExeHF1dFBDX09sVFBab3NrZGRhUHVnRGRrMFJmeXg4dnU1MVZraGRMcjRMWnRCT1dFcjBnMGtlTTV5SFE5SG9wVGNpZzRJcjZ5MVdQZmo3UFJEaFcwQVU?oc=5",
       "source_id": "gnews_en_local",
@@ -1322,7 +1343,7 @@
       "sentiment_score": 0.5,
       "policy_flag": true,
       "entities_json": "[\"柬埔寨古董\", \"美国\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-23",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -1407,65 +1428,6 @@
       "publisher_time": ""
     },
     {
-      "id": "71af5b65c0d8f668",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9sY01xbHozNjNvY1Bfb2FIUXlIRzFMdlotVWZyeFRnYmxDX3IxSFNFd1FwTzFpWXZJZnkwLXRnaU9LQVhVa01SRC0wZzN5Mi1BVDlITldXRQ?oc=5",
-      "source_id": "gnews_zh_finance",
-      "source_name": "柬华日报",
-      "lang": "zh",
-      "raw_title": "洪玛奈：中国是柬埔寨重要朋友和合作伙伴",
-      "raw_summary": "",
-      "image_url": "https://www.bing.com/th?id=ONUT.M_DiiCl3ZdKnVnfWhEGPgw&pid=News&w=800&h=450&c=14",
-      "published_at": "2026-12-23T00:45:26+00:00",
-      "fetched_at": "2026-12-23T03:07:06.575057+00:00",
-      "category_hint": "mixed",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "politics",
-      "title": "洪玛奈：柬中是重要朋友和合作伙伴",
-      "summary": "【本报消息】12月22日下午，柬埔寨总理洪玛奈亲王在和平大厦与中共中央政治局常委、全国政协主席王沪宁举行工作会谈。",
-      "importance": 4,
-      "tags_json": "[\"洪玛奈\", \"柬埔寨\"]",
-      "shock_level": "low",
-      "sentiment": "positive",
-      "sentiment_score": 0.3,
-      "policy_flag": true,
-      "entities_json": "[\"洪玛奈\", \"柬埔寨\", \"中国\"]",
-      "first_shown_date": "2026-12-23",
-      "body_text": "【本报消息】12月22日下午，柬埔寨总理洪玛奈亲王在和平大厦与中共中央政治局常委、全国政协主席王沪宁举行工作会谈。双方重点就深化柬中全面战略合作伙伴关系、构建新时代全天候柬中命运共同体及拓展务实合作达成共识。\n\n洪玛奈对再次见到王沪宁表示高兴，祝贺中共二十届五中全会取得圆满成功，并赞赏中国在经济发展方面取得的成就。他指出，柬中友谊源远流长，从西哈努克国父时期历经洪森亲王时期，延续至今届政府。柬政府致力于进一步深化两国全面战略合作伙伴关系和“铁杆友谊”，愿与中方携手构建新时代全天候柬中命运共同体。\n\n洪玛奈强调，中国是柬埔寨的重要朋友和合作伙伴，为柬社会经济发展尤其是基础设施建设作出了重大贡献。他重申，柬方坚定奉行一个中国原则，认为台湾、香港、西藏和新疆相关问题均属中国内政。\n\n王沪宁对柬方立场表示赞赏，高度评价柬埔寨社会经济的快速发展，相信在以柬埔寨人民党为核心的政府领导下，柬埔寨必将实现新的发展里程碑。他表示，此访旨在落实两国领导人达成的共识，巩固中柬“铁杆友谊”，推动新时代全天候中柬命运共同体建设及双方合作取得更大成果。中柬已在多领域开展富有成效的合作，中方愿结合柬方实际需求，继续推进务实合作与新项目落地，并将一如既往支持柬埔寨维护国家主权、安全与发展。\n\n会谈中，双方还就加强和拓展经贸、基础设施、安全与国防、人文交流及青年合作等重点领域合作进行了深入探讨。谈及柬泰边境局势时，柬方强调致力于在国际法框架内，遵循两国现有协议，继续寻求和平解决途径。\n\n方侨生会长：以大会为媒搭建经贸桥梁 吸引全球潮商关注柬埔寨、投资柬埔寨",
-      "summary_basis": "fulltext",
-      "detail_zh": "[\"柬埔寨总理洪玛奈与王沪宁会谈，强调柬中是重要朋友和合作伙伴\", \"柬方表示愿深化与中国的全面战略伙伴关系，支持中国内政\", \"中方赞赏柬方立场，愿继续推进务实合作与新项目落地\"]",
-      "resolved_url": "https://www.jianhuadaily.com/20261223/383811",
-      "body_zh": "【本报消息】12月22日下午，柬埔寨总理洪玛奈亲王在和平大厦与中共中央政治局常委、全国政协主席王沪宁举行工作会谈。双方重点就深化柬中全面战略合作伙伴关系、构建新时代全天候柬中命运共同体及拓展务实合作达成共识。\n\n洪玛奈对再次见到王沪宁表示高兴，祝贺中共二十届五中全会取得圆满成功，并赞赏中国在经济发展方面取得的成就。他指出，柬中友谊源远流长，从西哈努克国父时期历经洪森亲王时期，延续至今届政府。柬政府致力于进一步深化两国全面战略合作伙伴关系和“铁杆友谊”，愿与中方携手构建新时代全天候柬中命运共同体。\n\n洪玛奈强调，中国是柬埔寨的重要朋友和合作伙伴，为柬社会经济发展尤其是基础设施建设作出了重大贡献。他重申，柬方坚定奉行一个中国原则，认为台湾、香港、西藏和新疆相关问题均属中国内政。\n\n王沪宁对柬方立场表示赞赏，高度评价柬埔寨社会经济的快速发展，相信在以柬埔寨人民党为核心的政府领导下，柬埔寨必将实现新的发展里程碑。他表示，此访旨在落实两国领导人达成的共识，巩固中柬“铁杆友谊”，推动新时代全天候中柬命运共同体建设及双方合作取得更大成果。中柬已在多领域开展富有成效的合作，中方愿结合柬方实际需求，继续推进务实合作与新项目落地，并将一如既往支持柬埔寨维护国家主权、安全与发展。\n\n会谈中，双方还就加强和拓展经贸、基础设施、安全与国防、人文交流及青年合作等重点领域合作进行了深入探讨。谈及柬泰边境局势时，柬方强调致力于在国际法框架内，遵循两国现有协议，继续寻求和平解决途径。\n\n方侨生会长：以大会为媒搭建经贸桥梁 吸引全球潮商关注柬埔寨、投资柬埔寨",
-      "tags": [
-        "洪玛奈",
-        "柬埔寨"
-      ],
-      "entities": [
-        "洪玛奈",
-        "柬埔寨",
-        "中国"
-      ],
-      "detail_points": [
-        "柬埔寨总理洪玛奈与王沪宁会谈，强调柬中是重要朋友和合作伙伴",
-        "柬方表示愿深化与中国的全面战略伙伴关系，支持中国内政",
-        "中方赞赏柬方立场，愿继续推进务实合作与新项目落地"
-      ],
-      "direct_url": "https://www.jianhuadaily.com/20261223/383811",
-      "related_sources": [
-        {
-          "source_name": "柬华日报",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9sY01xbHozNjNvY1Bfb2FIUXlIRzFMdlotVWZyeFRnYmxDX3IxSFNFd1FwTzFpWXZJZnkwLXRnaU9LQVhVa01SRC0wZzN5Mi1BVDlITldXRQ?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "71af5b65c0d8f668"
-      ],
-      "publisher_time": "2026-12-23T08:45:26+08:00",
-      "local_image": "images/71af5b65c0d8f668.jpg"
-    },
-    {
       "id": "daa99bffa5b435d4",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOR0c2OU9ZaTVudW1vQ2lSQjZSX21mOExBMXVVYV9mZG0ySzBGUFNiN0NFTzcwZW8xZ0N2OGZ6LThzV1lLNG1ELVk5R1IyYTk1TUh3OFZwVzliX0RiVUNZS3BMTkY5eENlYXVEZUZVcmg1cFo5dHlEOG5XMFRIeTgxTHZpUWVoT1FVNno2NHFYaXZiN1hubkE1ZEVpX2V5ZTV1SFE?oc=5",
       "source_id": "gnews_en_country_7dim",
@@ -1490,10 +1452,10 @@
       "sentiment_score": 0.2,
       "policy_flag": true,
       "entities_json": "[\"洪森\", \"前泰国总理Chavalit\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-23",
       "body_text": "Senate President Hun Sen has sent former Defence Minister Tea Banh to represent him at the funeral of former Thai prime minister Chavalit Yongchaiyudh, whom he described as an elder brother and close friend of nearly 40 years.",
       "summary_basis": "snippet",
-      "detail_zh": "",
+      "detail_zh": "[\"洪森派Tea Banh出席前泰国总理Chavalit Yongchaiyudh的葬礼，称其为近40年的兄长和密友。\", \"洪森代表洪玛奈出席葬礼。\", \"Chavalit Yongchaiyudh曾担任泰国总理。\"]",
       "resolved_url": "https://www.khmertimeskh.com/502077875/hun-sen-sends-tea-banh-to-funeral-of-former-thai-pm-chavalit/",
       "body_zh": "柬埔寨参议院主席洪森派前国防部长茶班前往参加前泰国总理查谷立·雍查亚育的葬礼，称其为近40年的兄长和亲密朋友。",
       "tags": [
@@ -1521,7 +1483,6 @@
         "daa99bffa5b435d4",
         "a54f2498606cbb54"
       ],
-      "evidence_url": "https://t.me/khmertimesbreakingnews/101017",
       "local_image": ""
     },
     {

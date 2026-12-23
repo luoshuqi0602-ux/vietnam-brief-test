@@ -1,5 +1,5 @@
 # 文莱国别动态每日简报 (2026-12-23)
-> 更新时间：2026-12-23 14:47 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 11 条（高冲击候选 0 条）
+> 更新时间：2026-12-23 19:39 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 13 条（高冲击候选 0 条）
 
 ## 2. 经济：发展、产业、财税、金融与贸易（5 条）
 
@@ -29,7 +29,7 @@
    - 文莱青年领导力计划Y-LITE 2026颁奖典礼在文化、青年与体育部举行，表彰参与者取得的成绩。
    - 来源：Pelita Brunei 国内新闻（12-23 06:09） | 情绪：偏多 | 主体：文莱青年领导力计划Y-LITE / 文化、青年与体育部 | [原文](https://www.pelitabrunei.gov.bn/berita/nasional/hari-mekar-raikan-pencapaian-peserta-program-y-lite)
 
-## 4. 社会：教育、医疗、民生与公共安全（2 条）
+## 4. 社会：教育、医疗、民生与公共安全（3 条）
 
 1. **警方突击非法音乐演出场所**
    - 警方与相关部门联合突击非法音乐演出场所，逮捕多名音乐团体成员，调查发现他们计划在学期初举办非法演出。
@@ -39,9 +39,17 @@
    - Belait警方联合多个部门在Lumut至Tutong路段进行联合道路执法检查，共发出34张罚单。
    - 来源：Pelita Brunei 国内新闻（12-23 05:28） | 情绪：偏空 | 主体：Daerah Polis Belait / Pasukan Polis Diraja Brunei / Jabatan Kastam | [原文](https://www.pelitabrunei.gov.bn/berita/nasional/pelbagai-kesalahan-dikesan-dalam-sekatan-jalan-raya)
 
-## 5. 生态：环保、污染治理与绿色发展（1 条）
+3. **文莱记录四例新冠病例**
+   - 
+   - 来源：Borneo Bulletin（12-23 13:00） | 情绪：中性 | 主体：Brunei / COVID-19 | [原文](https://news.google.com/rss/articles/CBMidkFVX3lxTE1NTlFIcGtNdVVTTzZ0N1hYdHhHc045SmtGVzV3UmdRbVhfRDh6ZkZ2c3ZqMWVBeFhCR3hGMWZYczhoOVhJZ0VseFhycEluQlVUZ3hQdExvUXJBamJmYzgxaTRfM0h4RXRSS0ZXVmFaSGNNUXoySmc?oc=5)
 
-1. **推广循环经济以促进环境保护**
+## 5. 生态：环保、污染治理与绿色发展（2 条）
+
+1. **文莱更新核安全会议**
+   - 文莱安全、健康和环境国家机构（SHENA）参与亚太核保障网络（APSN）年度会议，汇报了与国际原子能机构（IAEA）的全面保障协议实施进展。
+   - 来源：The Star（12-23 02:10） | 情绪：中性 | 主体：SHENA / APSN / IAEA | [原文](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/23/brunei-updates-regional-meeting-on-nuclear-safeguards-implementation)
+
+2. **推广循环经济以促进环境保护**
    - 文莱强调循环经济的重要性，认为应从家庭、学校和工作场所开始，逐步推广到社区层面。
    - 来源：Pelita Brunei 国内新闻（12-23 06:05） | 情绪：偏多 | 主体：文莱 / 循环经济 | [原文](https://www.pelitabrunei.gov.bn/berita/nasional/membudayakan-amalan-kitar-semula-demi-kelestarian-alam-sekitar)
 
