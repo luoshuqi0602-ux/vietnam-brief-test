@@ -1,9 +1,9 @@
 {
   "country": "tl",
   "country_zh": "东帝汶",
-  "level": "ok",
-  "level_label": "✅ 运行正常",
-  "message": "1 路由备用源补充",
+  "level": "degraded",
+  "level_label": "⚠️ 部分异常",
+  "message": "未抓到通过初筛的当日稿件",
   "sources_recovered": [
     {
       "id": "tl_gov_en",
@@ -11,21 +11,21 @@
       "lang": "en",
       "count": 1,
       "error": null,
-      "primary_error": "URLError: <urlopen error [Errno 104] Connection reset by peer>",
+      "primary_error": "URLError: <urlopen error timed out>",
       "actual_source": "东帝汶政府网站新闻索引",
       "used_fallback": true,
       "today_count": 0,
       "latest_date": "2026-12-21"
     }
   ],
-  "today_candidates_before_dedup": 19,
-  "checked_at": "2026-12-24T19:40:54+08:00",
+  "today_candidates_before_dedup": 0,
+  "checked_at": "2026-12-25T01:11:12+08:00",
   "sources_total": 13,
   "sources_failed": [],
   "sources_empty": [],
-  "curated_count": 7,
+  "curated_count": 0,
   "ai_enabled": true,
-  "ai_processed_this_run": 6,
+  "ai_processed_this_run": 2,
   "fx_ok": true,
   "excluded_publisher_dates": {},
   "selection_changes": []
