@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T01:11:15.701176+08:00",
-  "batch_id": "51387851653-1",
+  "generated_at": "2026-12-24T15:10:55.507914+08:00",
+  "batch_id": "51527363708-1",
   "country": {
     "code": "tl",
     "flag": "🇹🇱",
@@ -48,7 +48,7 @@
       "id": "gnews_en_country_7dim",
       "name": "东帝汶外交防务与社会生态动态",
       "lang": "en",
-      "count": 4,
+      "count": 2,
       "error": null,
       "primary_error": null,
       "actual_source": "东帝汶外交防务与社会生态动态",
@@ -60,7 +60,7 @@
       "id": "bing_official",
       "name": "东帝汶官方与能源（BCTL/财政部/石油基金）",
       "lang": "en",
-      "count": 3,
+      "count": 2,
       "error": null,
       "primary_error": null,
       "actual_source": "东帝汶官方与能源（BCTL/财政部/石油基金）",
@@ -72,37 +72,37 @@
       "id": "tl_gov_en",
       "name": "东帝汶政府官方门户",
       "lang": "en",
-      "count": 10,
+      "count": 1,
       "error": null,
-      "primary_error": null,
-      "actual_source": "东帝汶政府官方门户",
-      "used_fallback": false,
+      "primary_error": "URLError: <urlopen error timed out>",
+      "actual_source": "东帝汶政府网站新闻索引",
+      "used_fallback": true,
       "today_count": 0,
-      "latest_date": "2026-12-23"
+      "latest_date": "2026-12-21"
     },
     {
       "id": "gnews_en_policy",
       "name": "东帝汶财政、央行与入盟",
       "lang": "en",
-      "count": 7,
+      "count": 6,
       "error": null,
       "primary_error": null,
       "actual_source": "东帝汶财政、央行与入盟",
       "used_fallback": false,
-      "today_count": 0,
-      "latest_date": "2026-12-23"
+      "today_count": 2,
+      "latest_date": "2026-12-24"
     },
     {
       "id": "gnews_zh_finance",
       "name": "中文东帝汶政经快讯",
       "lang": "zh",
-      "count": 0,
+      "count": 1,
       "error": null,
       "primary_error": null,
       "actual_source": "中文东帝汶政经快讯",
       "used_fallback": false,
-      "today_count": 0,
-      "latest_date": ""
+      "today_count": 1,
+      "latest_date": "2026-12-24"
     },
     {
       "id": "bing_policy",
@@ -120,13 +120,13 @@
       "id": "gnews_en_intl",
       "name": "国际外媒东帝汶政经",
       "lang": "en",
-      "count": 11,
+      "count": 6,
       "error": null,
       "primary_error": null,
       "actual_source": "国际外媒东帝汶政经",
       "used_fallback": false,
-      "today_count": 0,
-      "latest_date": "2026-12-23"
+      "today_count": 2,
+      "latest_date": "2026-12-24"
     },
     {
       "id": "bing_trade",
@@ -156,78 +156,245 @@
       "id": "bing_politics",
       "name": "政局与议会治理（Bing）",
       "lang": "en",
-      "count": 1,
+      "count": 2,
       "error": null,
       "primary_error": null,
       "actual_source": "政局与议会治理（Bing）",
       "used_fallback": false,
-      "today_count": 0,
-      "latest_date": "2026-12-22"
+      "today_count": 1,
+      "latest_date": "2026-12-24"
     },
     {
       "id": "bing_credit",
       "name": "银行、能源公司与基建融资（Bing）",
       "lang": "en",
-      "count": 1,
+      "count": 2,
       "error": null,
       "primary_error": null,
       "actual_source": "银行、能源公司与基建融资（Bing）",
       "used_fallback": false,
-      "today_count": 0,
-      "latest_date": "2026-12-22"
+      "today_count": 1,
+      "latest_date": "2026-12-24"
     }
   ],
   "fx": {
     "snap_date": "2026-12-24",
-    "as_of": "2026-12-23 00:02 UTC",
+    "as_of": "2026-12-24 00:02 UTC",
     "source": "OpenER",
     "currency": "USD",
     "items": [
       {
         "snap_date": "2026-12-24",
         "source": "OpenER",
-        "as_of": "2026-12-23 00:02 UTC",
+        "as_of": "2026-12-24 00:02 UTC",
         "code": "EUR",
-        "buy": 1.070242,
-        "transfer": 1.070242,
-        "sell": 1.070242,
-        "chg_pct": 0.0
+        "buy": 1.06781,
+        "transfer": 1.06781,
+        "sell": 1.06781,
+        "chg_pct": -0.22723832553758774
       },
       {
         "snap_date": "2026-12-24",
         "source": "OpenER",
-        "as_of": "2026-12-23 00:02 UTC",
+        "as_of": "2026-12-24 00:02 UTC",
         "code": "AUD",
-        "buy": 0.650103,
-        "transfer": 0.650103,
-        "sell": 0.650103,
-        "chg_pct": 0.0
+        "buy": 0.649848,
+        "transfer": 0.649848,
+        "sell": 0.649848,
+        "chg_pct": -0.03922455364765356
       },
       {
         "snap_date": "2026-12-24",
         "source": "OpenER",
-        "as_of": "2026-12-23 00:02 UTC",
+        "as_of": "2026-12-24 00:02 UTC",
         "code": "SGD",
-        "buy": 0.768787,
-        "transfer": 0.768787,
-        "sell": 0.768787,
-        "chg_pct": 0.0
+        "buy": 0.768529,
+        "transfer": 0.768529,
+        "sell": 0.768529,
+        "chg_pct": -0.03355936039500934
       },
       {
         "snap_date": "2026-12-24",
         "source": "OpenER",
-        "as_of": "2026-12-23 00:02 UTC",
+        "as_of": "2026-12-24 00:02 UTC",
         "code": "CNY",
-        "buy": 0.148978,
-        "transfer": 0.148978,
-        "sell": 0.148978,
-        "chg_pct": 0.0
+        "buy": 0.148999,
+        "transfer": 0.148999,
+        "sell": 0.148999,
+        "chg_pct": 0.014096041026187252
       }
     ]
   },
-  "curated_count": 0,
+  "curated_count": 3,
   "high_shocks": 0,
-  "archive_count": 393,
+  "archive_count": 396,
   "pdf": "briefing_latest.pdf",
-  "articles": []
+  "articles": [
+    {
+      "id": "8148a7f0ce053a73",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYVFnSjFTS0JDQVBLMElyVUhzNUNsNGNrYmNiXzN3bGRTOU50WE01SGNMYlVabExHVnA3ekZEa3RXTHFNRk04U3o4bktQMThWUHlpZGlpWkZ0bFFnMmotRU5ra2REWUs1eG1RLUJ0VzNKU3lMcDJGUzAzdkNRYVprbVluYVpfRVJhZ1RtNDNGV0lfM2VZcEJGLXk5VnR3MXVFOUdPVllHNlBwc2xjUUpwdXdfVmZCeHhWV1RCa1lXTThnUFphaEFJUzRrNlQ?oc=5",
+      "source_id": "gnews_en_intl",
+      "source_name": "Meetings & Conventions Asia",
+      "lang": "en",
+      "raw_title": "What’s going on with the new ASEAN Economic and Trade Centre in Hong Kong?",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-24T03:33:17+00:00",
+      "fetched_at": "2026-12-24T07:08:22.092261+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "diplomacy",
+      "title": "香港即将设立新的东盟经济与贸易中心",
+      "summary": "暂无具体信息",
+      "importance": 3,
+      "tags_json": "[\"东盟经济与贸易中心\", \"香港\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"东盟经济与贸易中心\", \"香港\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "https://www.meetings-conventions-asia.com/News/Associations/whats-going-on-with-the-new-asean-economic-and-trade-centre-in-hong-kong",
+      "body_zh": "",
+      "tags": [
+        "东盟经济与贸易中心",
+        "香港"
+      ],
+      "entities": [
+        "东盟经济与贸易中心",
+        "香港"
+      ],
+      "detail_points": [],
+      "direct_url": "https://www.meetings-conventions-asia.com/News/Associations/whats-going-on-with-the-new-asean-economic-and-trade-centre-in-hong-kong",
+      "related_sources": [
+        {
+          "source_name": "Meetings & Conventions Asia",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYVFnSjFTS0JDQVBLMElyVUhzNUNsNGNrYmNiXzN3bGRTOU50WE01SGNMYlVabExHVnA3ekZEa3RXTHFNRk04U3o4bktQMThWUHlpZGlpWkZ0bFFnMmotRU5ra2REWUs1eG1RLUJ0VzNKU3lMcDJGUzAzdkNRYVprbVluYVpfRVJhZ1RtNDNGV0lfM2VZcEJGLXk5VnR3MXVFOUdPVllHNlBwc2xjUUpwdXdfVmZCeHhWV1RCa1lXTThnUFphaEFJUzRrNlQ?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "8148a7f0ce053a73"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "2a46a2d707482124",
+      "url": "https://www.thejakartapost.com/opinion/2026/12/24/after-east-timor-and-aceh-papua-may-be-third-to-yield-a-peace-prize-laureate",
+      "source_id": "bing_credit",
+      "source_name": "The Jakarta Post",
+      "lang": "en",
+      "raw_title": "After East Timor and Aceh, Papua may be third to yield a Peace Prize laureate",
+      "raw_summary": "Unless Jakarta trades heavy-handed security operations and top-down national projects for genuine reconciliation, Papua could become the third Indonesian conflict to earn international recognition ...",
+      "image_url": "https://www.bing.com/th?id=ONUT.l9G1lUG1u0oZ-QNLF5prow&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-23T16:00:00+00:00",
+      "fetched_at": "2026-12-24T07:08:22.092261+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "diplomacy",
+      "title": "印尼可能因和平奖获得者而获得国际认可",
+      "summary": "暂无具体信息",
+      "importance": 3,
+      "tags_json": "[\"印尼\", \"诺贝尔和平奖\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"印尼\", \"诺贝尔和平奖\", \"Papua\"]",
+      "first_shown_date": null,
+      "body_text": "Your browser is out of date, and may not be compatible with our website. A list of the most popular web browsers can be found below. Just click on the icons to get to the download page.\n\nCan't find what you're looking for?\n\nCan't find what you're looking for?\n\nUnless Jakarta trades heavy-handed security operations and top-down national projects for genuine reconciliation, Papua could become the third Indonesian conflict to earn international recognition through a Nobel Peace Prize laureate.\n\nccupied East Timor and conflict-ridden Aceh yielded a total of three Nobel Peace Prize laureates, in 1996 and 2008, respectively. Restive Papua could produce a fourth, driven by systemic military repression and the colonial-style policies of successive regimes in Jakarta. Such an outcome would mark a third international humiliation for a nation that styles itself a champion of decolonization.\n\nAs a former Army general, President Prabowo Subianto possesses extensive institutional knowledge of now Timor-Leste, Aceh and Papua. He understands that heavy-handed military operations, entrenched corruption and abuses of power were primary catalysts in eroding Jakarta’s legitimacy in the first two territories. Yet he appears hesitant to draw lessons from two of his predecessors, whose engagement strategies earned genuine goodwill among Papuans and who remain widely respected in the outlying region despite their shortcomings.\n\nOn Dec. 30, 1999, fourth president Abdurrahman Wahid honored local demands by renaming Irian Jaya province to Papua. He also permitted the Morning Star (Bintang Kejora) flag, associated with the Free Papua Movement (OPM), to be flown alongside the Red and White national banner as a cultural emblem.\n\nSeventh president Joko “Jokowi” Widodo is remembered for his accessible demeanor, infrastructure drive and frequent visits, traveling to volatile areas such as Nduga despite security warnings. Supporters point to the Trans-Papua Highway, the Youtefa Bridge and the hosting of the 20th National Games (PON) in 2021 as tangible milestones alongside widely appreciated initiatives, such as the one price fuel policy and social welfare cards.\n\nThe recent anti-Papuan violence in Kendari, Southeast Sulawesi, and the retaliatory anti-migrant riots across Papua underscore the gravity of the crisis. Recognizing this urgency, Prabowo dispatched his newly installed vice president, Andi Amran Sulaiman, as the head of a special task force on Papua. The mandate appears formidable, if not nearly impossible, yet the outcome remains to be seen.\n\nThe Norwegian Nobel Committee awarded its 1996 Peace Prize to Dili Bishop Carlos Filipe Ximenes Belo and Jose Ramos-Horta, now Timor-Leste President, for their nonviolent struggle against Indonesia’s occupation of East Timor, which began in 1975. In 1999, a referendum organized by the United Nations resulted in an overwhelming vote for independence to culminate in the birth of Timor-Leste in 2002, at the cost of many lives from clashes between pro-independence and pro-Indonesia supporters.\n\nWhether you're looking to broaden your horizons or stay informed on the latest developments, \"Viewpoint\" is the perfect source for anyone",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "印尼",
+        "诺贝尔和平奖"
+      ],
+      "entities": [
+        "印尼",
+        "诺贝尔和平奖",
+        "Papua"
+      ],
+      "detail_points": [
+        "印尼总统普拉博沃对前两个冲突地区的强硬军事行动和腐败问题缺乏反思，可能导致巴布亚成为第三个获得诺贝尔和平奖的冲突地区，引发国际关注。",
+        "1999年第四任总统瓦希德将伊里安贾亚改名为巴布亚，并允许升起自由巴布亚运动旗帜，象征文化认同。",
+        "第七任总统佐科·维多多通过基础设施建设、亲民政策和频繁访问巴布亚，赢得了当地民众的好感。",
+        "近期巴布亚地区发生了反巴布亚暴力事件，可能影响印尼的国际形象。"
+      ],
+      "direct_url": "https://www.thejakartapost.com/opinion/2026/12/24/after-east-timor-and-aceh-papua-may-be-third-to-yield-a-peace-prize-laureate",
+      "related_sources": [
+        {
+          "source_name": "The Jakarta Post",
+          "url": "https://www.thejakartapost.com/opinion/2026/12/24/after-east-timor-and-aceh-papua-may-be-third-to-yield-a-peace-prize-laureate"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "2a46a2d707482124"
+      ],
+      "local_image": "images/2a46a2d707482124.jpg"
+    },
+    {
+      "id": "3679efaea6e5446a",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQmY4X1BHTnVDeFRRaTdObWtScG5kVC1pQm5TWG0wTVlXdWY1WjBqSXpKbmd4Y211a2htMGE5NXplTzdDbGZhLUh6SGlhSXBYX3doMjh3bGoyU3N3M1VUUDY3RjlFZGVNRFVraTFJRUJJZnhUMUVjY1hKbHAxYk84ZFNLdEM2aGxxUUJ1VFhPVlF5WTd4OWZ0Ym5udkF4WE9BNDFNSXVNUUZCVHluR3M3SnJMZXFBa3htaDM3NzgzNTBQRmJ5Z3hIS2NDU205aXpXU3VISDBR?oc=5",
+      "source_id": "gnews_en_intl",
+      "source_name": "NDTV Profit",
+      "lang": "en",
+      "raw_title": "India Offers Free 30-Day Multiple-Entry E-Visas To Citizens Of 11 ASEAN Countries: Check Full List",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-23T17:30:44+00:00",
+      "fetched_at": "2026-12-24T07:08:22.092261+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "diplomacy",
+      "title": "印度向11个东盟国家公民提供免费30天多次入境电子签证",
+      "summary": "暂无具体国家名单",
+      "importance": 3,
+      "tags_json": "[\"印度\", \"东盟国家\"]",
+      "shock_level": "low",
+      "sentiment": "positive",
+      "sentiment_score": 0.4,
+      "policy_flag": true,
+      "entities_json": "[\"印度\", \"东盟国家\", \"电子签证\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "https://www.ndtvprofit.com/india/india-offers-free-30-day-multiple-entry-e-visas-to-citizens-of-11-asean-countries-check-full-list-12505836",
+      "body_zh": "",
+      "tags": [
+        "印度",
+        "东盟国家"
+      ],
+      "entities": [
+        "印度",
+        "东盟国家",
+        "电子签证"
+      ],
+      "detail_points": [],
+      "direct_url": "https://www.ndtvprofit.com/india/india-offers-free-30-day-multiple-entry-e-visas-to-citizens-of-11-asean-countries-check-full-list-12505836",
+      "related_sources": [
+        {
+          "source_name": "NDTV Profit",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQmY4X1BHTnVDeFRRaTdObWtScG5kVC1pQm5TWG0wTVlXdWY1WjBqSXpKbmd4Y211a2htMGE5NXplTzdDbGZhLUh6SGlhSXBYX3doMjh3bGoyU3N3M1VUUDY3RjlFZGVNRFVraTFJRUJJZnhUMUVjY1hKbHAxYk84ZFNLdEM2aGxxUUJ1VFhPVlF5WTd4OWZ0Ym5udkF4WE9BNDFNSXVNUUZCVHluR3M3SnJMZXFBa3htaDM3NzgzNTBQRmJ5Z3hIS2NDU205aXpXU3VISDBR?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "3679efaea6e5446a"
+      ],
+      "local_image": ""
+    }
+  ]
 }
