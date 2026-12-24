@@ -1,5 +1,5 @@
 # 越南国别动态每日简报 (2026-12-24)
-> 更新时间：2026-12-24 14:56 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 1 条）
+> 更新时间：2026-12-24 19:30 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 2 条）
 
 ## 1. 政治：党政会议、政策、法治与治理（5 条）
 
@@ -7,47 +7,47 @@
    - 根据该决定，胡志明国家政治学院是直接隶属于越共中央委员会的机构，接受中央政治局和书记处的直接、全面和定期领导与指导。
    - 来源：Vietnam.vn（12-24 13:41） | 情绪：中性 | 主体：越南中央政治局 / 胡志明国家政治学院 | [原文](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUExmUGJkMTYzaV9TdnFpYy1zV2VPblF4Mm5JZVFFVlpkZndKX3VMVm1PRFFtWXJBQ1lhT1RVUTNDYXJCSi1La3d4dFdIbHNYMFBDSUx5SUJoN0w2THFXem9iZERUOGEzRWJQbFdHNlE4OFIxdkhMajBCOGJKQkl3dEFqRkJrLTgySm1LTHJqNTVnWWlUS3g1TkZ1d2tkZ0EzMUNJTkNsZEV2dlhjbFg0U0ctbnpEWEtXXzZ6U2p0WmZJaVNQMnhTMnRYY3EtdEFkdS03VUY2ZVVrZVJf?oc=5)
 
-2. **越南计划到2031年减少10%编制**
-   - 常任书记处书记陈彩吐要求按年度逐步减少编制，到2031年减少10%，其中2027年减少4%，并优先保障基层人力。
-   - 来源：VnExpress 越文时政社会（12-24 13:05） | 情绪：中性 | 主体：越南 / 常任书记处 / 编制 | [原文](https://vnexpress.net/he-thong-chinh-tri-phan-dau-giam-4-bien-che-nam-2027-5159674.html)
+2. **2026年中央管理干部受纪律处分** [高冲击候选]
+   - 2026年，中央纪委处分了10名中央管理干部，同时召开全国反腐败、浪费和消极现象总结会议。
+   - 来源：VietnamNet 政治（12-24 16:02） | 情绪：偏多 | 主体：中央纪委 | [原文](https://vietnamnet.vn/nam-2026-ky-luat-10-can-bo-dien-trung-uong-quan-ly-2588203.html)
 
-3. **民族与宗教部2026年工作总结与2027年工作计划**
-   - 2026年，民族与宗教部在组织机构建设、完善体制和政策以及管理工作创新方面取得了重要成果。
-   - 来源：VietnamNet 政治（12-24 12:52） | 情绪：中性 | 主体：民族与宗教部 / 胡国栋 / 阮廷强 | [原文](https://vietnamnet.vn/bo-dan-toc-va-ton-giao-nhieu-dau-an-noi-bat-trong-nam-2026-2588080.html)
+3. **总书记：改革需区分风险与故意谋私**
+   - 总书记要求在评估干部责任时要正确判断动机、错误程度、预测能力和风险控制能力。
+   - 来源：VnExpress 越文时政社会（12-24 18:19） | 情绪：中性 | 主体：总书记 / 改革 / 风险 | [原文](https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-khong-danh-dong-rui-ro-khi-doi-moi-voi-co-y-lam-trai-de-vu-loi-5159807.html)
 
-4. **苏林主持中央完善法律制度指导委员会第二次会议**
+4. **Lộc Phát银行更换董事长**
+   - Lộc Phát银行更换董事长，免去胡南进的董事长职务，任命阳怀连为新董事长。
+   - 来源：VietnamNet 财经（12-24 17:07） | 情绪：中性 | 主体：Lộc Phát银行 / 胡南进 / 阳怀连 | [原文](https://vietnamnet.vn/lpbank-bat-ngo-thay-chu-tich-hoi-dong-quan-tri-2588258.html)
+
+5. **苏林主持中央完善法律制度指导委员会第二次会议**
    - 苏林主持会议，讨论越南法律规范性文件体系全面审查结果及总体处理方案、《新时代越南法律体系完善战略》提案等议题。
    - 来源：越南政府新闻网（12-24 10:55） | 情绪：偏多 | 主体：苏林 / 中央完善法律制度指导委员会 | [原文](https://cn.baochinhphu.vn/%E8%B6%8A%E5%85%B1%E4%B8%AD%E5%A4%AE%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E8%8B%8F%E6%9E%97%E4%B8%BB%E6%8C%81%E4%B8%AD%E5%A4%AE%E5%AE%8C%E5%96%84%E6%B3%95%E5%BE%8B%E5%88%B6%E5%BA%A6%E6%8C%87%E5%AF%BC%E5%A7%94%E5%91%98%E4%BC%9A%E7%AC%AC%E4%BA%8C%E6%AC%A1%E4%BC%9A%E8%AE%AE-116261224095517415.htm)
 
-5. **中央成立总检查党文件的指导委员会**
-   - 中共中央决定成立由20名成员组成的中央指导委员会，其中包括10名中央政治局委员。
-   - 来源：VietnamNet 政治（12-24 10:39） | 情绪：中性 | 主体：中共中央 | [原文](https://vietnamnet.vn/10-uy-vien-bo-chinh-tri-tham-gia-bcd-tong-ra-soat-van-ban-dang-2588069.html)
-
 ## 2. 经济：发展、产业、财税、金融与贸易（6 条）
 
-1. **外资加速抛售越南股市**
+1. **美联储主席 Kevin Warsh 的政策行动**
+   - Kevin Warsh 主席在任期内两次加息，尽管他由一位希望降低借贷成本的总统任命，但他在能源价格波动时仍进行了加息。
+   - 来源：Dan Tri 财经（12-24 18:50） | 情绪：中性 | 主体：Kevin Warsh / 美联储 | [原文](https://dantri.com.vn/kinh-doanh/thay-gi-tu-dong-thai-7-thang-tang-lai-suat-2-lan-cua-chu-tich-fed-20261224155508528.htm)
+
+2. **越南警告2027年电力短缺**
+   - 越南政府警告称，随着电力需求激增，2027年可能出现电力短缺问题。
+   - 来源：Reuters（12-24 16:53） | 情绪：偏空 | 主体：越南政府 / 电力短缺 | [原文](https://news.google.com/rss/articles/CBMiogFBVV95cUxNLTc5TWpPb0ZsNzhlc2YzR2NYZnBSMEdTZ2lUdWFoaENUY1NKM1dJS29veXd1cVo4RVlNa3h6QVFQRGsyeXRDdFVmZS1rVDZzUU84eGpvamhsUk1YZlFub3BoMXNCaThKOFN0U2dyN3Zabmw5QXgxQjkwOUVqOC1MZENNbHdKWDRxbUtiRTJTMC13NjNub3NsblZYUDdvbGM0X0E?oc=5)
+
+3. **国内油价上调：汽油柴油价格普遍上涨**
+   - 从今天下午15时起，国内汽油、柴油价格分别上调140-590元/吨，主要受国际市场能源价格波动影响。
+   - 来源：VnExpress 越文财经（12-24 15:38） | 情绪：中性 | 主体：xăng / dầu / giá xăng | [原文](https://vnexpress.net/gia-xang-dau-moi-nhat-hom-nay-24-12-5159735.html)
+
+4. **越南航空品牌澳籍航空公司接收首架波音飞机**
+   - 越南航空品牌澳籍航空公司接收首架波音飞机，计划于2027年启动运营。
+   - 来源：Reuters（12-24 15:05） | 情绪：偏多 | 主体：越南航空 / 澳籍航空公司 / 波音飞机 | [原文](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUmx0ZzdIQThzSGo2Q2Q3aDRrOU1fcjMxZE5NOGlKSjlvVmh1S2NiM2I5M3BNbElJZDJxQUhObDIyWnVNV0RwVXNvMERDTVBxWDlqc3JJaEVyV2JuZ1hxQ3dKTjI5ZWZOUlhIallTUGtUNDc4QUcyeHRrZU1LMkp3dWRrdmpySEJJTGoyZU9yNldpOEI3UG1Na3JxbjUycWVweVdlQVdRVWVMOEhtTER5UW9yQVVKSGxia0ZHU0hETUg4c1RDZVYtMllWOFUwZGlk?oc=5)
+
+5. **外资加速抛售越南股市**
    - 外资以创纪录的速度抛售越南股市，以追逐人工智能领域的收益。
    - 来源：Bloomberg（12-24 12:38） | 情绪：中性 | 主体：越南股市 / 外资 / 人工智能 | [原文](https://news.google.com/rss/articles/CBMitAFBVV95cUxQay0tMWF4OXNrSzRSanVDMXZ2MUl0TzJOWGgxbW5ZWGxPUjZhcTVmd0x1dzVpQlRPR3FScUx0YXMtY0hhU213dWlUb09aSWlnMS1jYUtzYlQ4U1ZXSzRicFBtZ1FJeFd1cml4b21xaEFkUHhpdWl3Z01mLUQtc0JWdENMZHhiek85UVVjdE9VWVVqNzdTalVJazhabXdXY3QyUU5EVDVMMXZYZC1yaEQ5MGVxeUw?oc=5)
 
-2. **国际金价下跌35%：3动力建议2027年反弹**
-   - 国际金价从历史高点5594.82美元/盎司跌至3600美元/盎司，跌幅35%，预计2027年可能反弹。
-   - 来源：Dan Tri 财经（12-24 11:59） | 情绪：中性 | 主体：国际金价 | [原文](https://dantri.com.vn/kinh-doanh/vang-mat-2000-usdounce-tu-dinh-3-dong-luc-cho-kich-gia-nam-2027-20261224105410706.htm)
-
-3. **越南取消电动摩托车零部件进口关税**
-   - 越南取消进口用于制造电动摩托车零部件的关税，适用于制造和组装电动摩托车的企业。
-   - 来源：越南政府门户（英文）（12-24 10:13） | 情绪：偏多 | 主体：越南 / 电动摩托车 / 关税政策 | [原文](https://en.baochinhphu.vn/viet-nam-removes-duty-for-components-imported-for-manufacturing-battery-powered-electric-motorcycles-111261224091309418.htm)
-
-4. **现代汽车目标每年在越南扩张30艘船只，投资额达1亿美元**
+6. **现代汽车目标每年在越南扩张30艘船只，投资额达1亿美元**
    - HD Hyundai 庆祝其在越南造船30周年。
    - 来源：Nikkei Asia（12-24 09:53） | 情绪：偏多 | 主体：现代汽车 | [原文](https://news.google.com/rss/articles/CBMisAFBVV95cUxOSXhvMkJlNnUwWWR1bUpIa3VPT0FiaEZodGlqbGRfRTB6Q0x2Rks2TDBENTVyT2V0bUkySGhCNFZrelRjNldGbnpvTS1wZUFPSWF3OVI4Nm5FMFVLZGROZjg4UkJjZTFxQzNnaWhiSXVCRmdLOFRxUnpldG03QWIyWFBRWUdvVWROMS1yNzVzLTM3cEJoSDlzZWFwT0J5eFE5ck10dG9ibGN6UktVeXFhdg?oc=5)
-
-5. **越南越捷航空计划于2027年上半年开通澳大利亚航线**
-   - 
-   - 来源：Bloomberg（12-24 08:16） | 情绪：中性 | 主体：越捷航空 | [原文](https://news.google.com/rss/articles/CBMitAFBVV95cUxQRmgtbVp3MXdIRlNrUTZmSDJ5ckowd3hubkdTMDF3cHk1ZFBHQkV3Y0pQeVFTUWFHTy11OUdSMlhNbnlhV0w5U0FvMEhZY0tYZWpqeTJJQlJiTjdiTE9TSjFBZXkyQk9wWnFRY1FDb0t5bGowRFlzYXJhdlZIZ1MyU2ZLWHl4Z210bEVvTHJ4NjlEVmZYNkVwdzVqemFYQmFqdEpGS3p6ODJJakREclktNHJndTc?oc=5)
-
-6. **美国人在年末疯狂购物**
-   - 尽管担心通货膨胀，但由于汽油价格下降和就业稳定，美国人在年末的消费支出超出预期。
-   - 来源：VnExpress 越文财经（12-24 03:20） | 情绪：偏多 | 主体：美国 / 年末购物 / 汽油价格 | [原文](https://vnexpress.net/nguoi-my-bat-ngo-manh-tay-mua-sam-cuoi-nam-5159476.html)
 
 ## 3. 文化：文旅、文艺、非遗与体育（2 条）
 
@@ -61,17 +61,17 @@
 
 ## 4. 社会：教育、医疗、民生与公共安全（3 条）
 
-1. **越南教育集团老板因欺诈被判终身监禁**
+1. **提高劳动生产率需与薪酬挂钩**
+   - 专家指出，提高劳动生产率需要通过工资、奖金和职业机会与员工分享利益。
+   - 来源：VnExpress 越文时政社会（12-24 18:21） | 情绪：中性 | 主体：劳动生产率 / 薪酬 | [原文](https://vnexpress.net/chuyen-gia-tang-nang-suat-can-gan-lien-voi-luong-thuong-5159783.html)
+
+2. **越南教育集团老板因欺诈被判终身监禁**
    - 越南教育集团老板因欺诈被判终身监禁，其家人和助手也受到不同程度的处罚。
    - 来源：VnExpress 综合新闻（12-24 13:56） | 情绪：偏空 | 主体：越南教育集团 / 欺诈 / 终身监禁 | [原文](https://e.vnexpress.net/news/news/crime/apax-leaders-english-language-school-boss-sentenced-to-life-in-prison-for-fraud-5159716.html)
 
-2. **越南教育出版社创新教材供应链管理**
+3. **越南教育出版社创新教材供应链管理**
    - 在每个学年开始前确保教材的及时和充足供应是一项需要整个链条活动同步运作的任务，从需求预测和准备原材料到组织印刷和分发产品。
    - 来源：Vietnam.vn（12-24 13:36） | 情绪：偏多 | 主体：越南教育出版社 | [原文](https://news.google.com/rss/articles/CBMipgFBVV95cUxNaXFZcTZCbzhHV1Ixay1mTGNGemxEWEtPV3BWX3FOQWZLbnFpUlRpVnVWTVJ6UGFLZjVEQXJfWFplTm9rSWNrU2pCcU1ORzhBaXMzbkxNZ0JOQ0lHaXFSSWZFd0tBOUJ4VmUycjFjYnFtQnEzdnlJQkduMkxucTZZUkJQQ1NkQVFqMVUtWDlWX1VpQ1EtZ1VlNnJYeWJnWHBJTGphR2t3?oc=5)
-
-3. **民众因欠税被暂时禁止出境**
-   - 胡志明市的陈氏秋草女士在收到2026年11月11日发布的暂禁出境通知后，发现自己的个人信息被非法用于注册一家名为木林草装饰公司的公司，该公司目前处于未营业状态。
-   - 来源：VietnamNet 财经（12-24 13:53） | 情绪：偏空 | 主体：陈氏秋草 / 欠税 / 出境 | [原文](https://vietnamnet.vn/nguoi-dan-vo-oa-khi-duoc-go-tam-hoan-xuat-canh-vi-vuong-no-thue-2588122.html)
 
 ## 5. 生态：环保、污染治理与绿色发展（2 条）
 
@@ -85,9 +85,9 @@
 
 ## 6. 对外外交：国际交往与双多边合作（4 条）
 
-1. **日本承诺支持越南2027年APEC会议成功举办**
-   - 
-   - 来源：SGGP English Edition（12-24 11:51） | 情绪：偏多 | 主体：日本 / 越南 / APEC 2027 | [原文](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTllyV3F5VGoxVzN5VTlWZVpjRHlDQWJha2dKU0Fyc0FjVUZ6eUxrZVQ5d1hVeFNkYXNJNE5FZVlkdGRGSWFDZXcwck9taUJLY3VGNUVNVDRiYVdsLXhZa1dEVm5VRG9JRHh1TmVmMEF1YmcyNFA2UkpobnVaT0U0eVNsNWdVamQtb1plOTUySExlVnBTZXA5RFpUNDJnLTdtRGd4ei1xNmE?oc=5)
+1. **越南在区域合作框架中作用增强**
+   - 越南在东盟、亚太议会会议、亚太经合组织和区域全面经济伙伴关系协定框架中的作用越来越积极，为促进区域团结、和平、稳定和繁荣做出了贡献。
+   - 来源：Vietnam.vn（12-24 13:29） | 情绪：偏多 | 主体：越南 | [原文](https://news.google.com/rss/articles/CBMipAFBVV95cUxQcUhVNjAtQi1HWHlLdUNDeHd4S2JvVjhfUmt5STJHZ3VSYUtjWEVSVVVhSTdVMUk0b2xoTFZlR1VMZHV5U3BwelZhekt5LXdCOEY0Z3ZPSF9ydGlKQ29UYW9VR3d6LS0tbmxxUnRsUG5yeS1IUmpfMHNKczVIWG5KUW00Tkc5OVFYdjhLRkk0ZW1jdXNfM2pVeDhxZGh4U3JHdkdXQg?oc=5)
 
 2. **越南总理黎明兴将出席中国湄公河—澜沧江合作会议**
    - 由越南通信与传媒部于2024年4月15日签发的102/GP-BTTTT号许可证。
