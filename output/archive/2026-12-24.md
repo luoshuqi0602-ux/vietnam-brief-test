@@ -1,5 +1,5 @@
 # 越南国别动态每日简报 (2026-12-24)
-> 更新时间：2026-12-24 19:30 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 2 条）
+> 更新时间：2026-12-24 19:30 (UTC+8) | 模式：审校版 | 本期精选 24 条（高冲击候选 2 条）
 
 ## 1. 政治：党政会议、政策、法治与治理（5 条）
 
@@ -76,7 +76,7 @@
 ## 5. 生态：环保、污染治理与绿色发展（2 条）
 
 1. **越南长期策略目标强化水资源安全**
-   - 越南制定长期策略以加强水资源安全。
+   - 河内 – 计划正在制定，旨在通过到2075年的长期策略现代化水资源管理、扩大存储容量并利用数字技术来加强国家水资源安全。
    - 来源：Asia News Network（12-24 10:16） | 情绪：中性 | 主体：越南 | [原文](https://news.google.com/rss/articles/CBMilwFBVV95cUxPWkQ2VHVwTE5BWUlzaUQ2dXJHZFl6bTk3UWs3S3FtTWJkei1TUDJNSXZsZWpETmdrSTlWSFc5ZnBiQmF0QkZTc1RiWTNlRHVVVHR4QlhZTTBrRXZ5cXNxazhqLXF5T0FNMVF4d3pwTV9zS3RFUXMyS0JOeXhrN3hqRGNSbWRSVE1VR1Zaa1VzbVZiSUc0WDQ0?oc=5)
 
 2. **越南降低电动车价格促使政府放松燃油禁令**
