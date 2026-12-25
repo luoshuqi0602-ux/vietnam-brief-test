@@ -1,7 +1,7 @@
 # 文莱国别动态每日简报 (2026-12-25)
-> 更新时间：2026-12-25 15:57 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 13 条（高冲击候选 0 条）
+> 更新时间：2026-12-25 20:05 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 14 条（高冲击候选 0 条）
 
-## 2. 经济：发展、产业、财税、金融与贸易（5 条）
+## 2. 经济：发展、产业、财税、金融与贸易（6 条）
 
 1. **文莱11月消费者价格指数下降0.04个百分点**
    - 文莱11月消费者价格指数（IHP）较去年同期下降0.04个百分点，其中非食品指数下降0.4个百分点，食品和饮料指数上升1.4个百分点。
@@ -11,15 +11,19 @@
    - 文莱移民与国籍注册局和皇家海关局联合执行“Kakas 2026”行动，共检查25人。
    - 来源：Pelita Brunei 国内新闻（12-25 07:00） | 情绪：中性 | 主体：BANDAR SERI BEGAWAN / JIPK / JKED | [原文](https://www.pelitabrunei.gov.bn/berita/nasional/operasi-kakas-2026-tingkatkan-pematuhan-undang-undang)
 
-3. **文莱中央银行强调加强伊斯兰金融生态系统的重要性**
+3. **伊斯兰开发银行推出与文莱合作框架及印尼2026-2030伙伴关系战略**
+   - 伊斯兰开发银行在曼谷IMF-世界银行会议上推出与文莱合作框架，并制定印尼2026-2030伙伴关系战略，预计投资总额25.6亿美元。
+   - 来源：Arab News（12-25 03:04） | 情绪：偏多 | 主体：IsDB / 文莱 / 印尼 | [原文](https://www.arabnews.com/business/isdbs-2026-big-ticket-infrastructure-new-partnerships-and-a-baku-milestone-3016833)
+
+4. **文莱中央银行强调加强伊斯兰金融生态系统的重要性**
    - 文莱中央银行（BDCB）举办行业对话，讨论了2026-2030年伊斯兰金融战略白皮书，强调了加强伊斯兰金融生态系统的重要性。
    - 来源：BruDirect（12-25 00:00） | 情绪：偏多 | 主体：文莱中央银行 / 伊斯兰金融生态系统 / 2026-2030年伊斯兰金融战略白皮书 | [原文](https://brudirect.com/post/Importance-of-strengthening-Brunei%E2%80%99s-Islamic-finance-ecosystem-stressed)
 
-4. **文莱央行持续监控网络安全威胁**
+5. **文莱央行持续监控网络安全威胁**
    - 文莱央行持续监控全球及周边地区的网络安全威胁，与相关金融机构和机构紧密合作。
    - 来源：Pelita Brunei 国内新闻（12-25 07:24） | 情绪：中性 | 主体：BDCB / CSB / PPDB | [原文](https://www.pelitabrunei.gov.bn/berita/nasional/perlindungan-pelanggan-kesinambungan-perkhidmatan-terus-diutamakan)
 
-5. **CSB呼吁组织和个人加强网络安全准备**
+6. **CSB呼吁组织和个人加强网络安全准备**
    - CSB呼吁所有组织和个人加强各自的网络安全准备，因为全球网络安全威胁日益增多。
    - 来源：Pelita Brunei 国内新闻（12-25 07:20） | 情绪：中性 | 主体：CSB | [原文](https://www.pelitabrunei.gov.bn/berita/nasional/csb-seru-organisasi-orang-ramai-memperkukuh-kesiapsiagaan-siber)
 
