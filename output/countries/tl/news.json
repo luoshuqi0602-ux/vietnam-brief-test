@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T01:11:01.213524+08:00",
-  "batch_id": "51629232330-1",
+  "generated_at": "2026-12-25T15:44:29.434447+08:00",
+  "batch_id": "51741418641-1",
   "country": {
     "code": "tl",
     "flag": "🇹🇱",
@@ -72,9 +72,9 @@
       "id": "tl_gov_en",
       "name": "东帝汶政府官方门户",
       "lang": "en",
-      "count": 1,
+      "count": 2,
       "error": null,
-      "primary_error": "URLError: <urlopen error timed out>",
+      "primary_error": "URLError: <urlopen error [Errno 104] Connection reset by peer>",
       "actual_source": "东帝汶政府网站新闻索引",
       "used_fallback": true,
       "today_count": 0,
@@ -84,19 +84,19 @@
       "id": "gnews_en_policy",
       "name": "东帝汶财政、央行与入盟",
       "lang": "en",
-      "count": 6,
+      "count": 5,
       "error": null,
       "primary_error": null,
       "actual_source": "东帝汶财政、央行与入盟",
       "used_fallback": false,
-      "today_count": 0,
-      "latest_date": "2026-12-24"
+      "today_count": 1,
+      "latest_date": "2026-12-25"
     },
     {
       "id": "gnews_zh_finance",
       "name": "中文东帝汶政经快讯",
       "lang": "zh",
-      "count": 2,
+      "count": 1,
       "error": null,
       "primary_error": null,
       "actual_source": "中文东帝汶政经快讯",
@@ -125,26 +125,26 @@
       "primary_error": null,
       "actual_source": "国际外媒东帝汶政经",
       "used_fallback": false,
-      "today_count": 0,
-      "latest_date": "2026-12-24"
+      "today_count": 1,
+      "latest_date": "2026-12-25"
     },
     {
       "id": "bing_trade",
       "name": "大日出气田、贸易与外资（Bing）",
       "lang": "en",
-      "count": 1,
+      "count": 2,
       "error": null,
       "primary_error": null,
       "actual_source": "大日出气田、贸易与外资（Bing）",
       "used_fallback": false,
       "today_count": 0,
-      "latest_date": "2026-12-22"
+      "latest_date": "2026-12-24"
     },
     {
       "id": "bing_macro",
       "name": "宏观、石油基金与多边评估（Bing）",
       "lang": "en",
-      "count": 2,
+      "count": 1,
       "error": null,
       "primary_error": null,
       "actual_source": "宏观、石油基金与多边评估（Bing）",
@@ -179,55 +179,116 @@
   ],
   "fx": {
     "snap_date": "2026-12-25",
-    "as_of": "2026-12-24 00:02 UTC",
+    "as_of": "2026-12-25 00:02 UTC",
     "source": "OpenER",
     "currency": "USD",
     "items": [
       {
         "snap_date": "2026-12-25",
         "source": "OpenER",
-        "as_of": "2026-12-24 00:02 UTC",
+        "as_of": "2026-12-25 00:02 UTC",
         "code": "EUR",
-        "buy": 1.06781,
-        "transfer": 1.06781,
-        "sell": 1.06781,
-        "chg_pct": 0.0
+        "buy": 1.070352,
+        "transfer": 1.070352,
+        "sell": 1.070352,
+        "chg_pct": 0.23805733229694837
       },
       {
         "snap_date": "2026-12-25",
         "source": "OpenER",
-        "as_of": "2026-12-24 00:02 UTC",
+        "as_of": "2026-12-25 00:02 UTC",
         "code": "AUD",
-        "buy": 0.649848,
-        "transfer": 0.649848,
-        "sell": 0.649848,
-        "chg_pct": 0.0
+        "buy": 0.651696,
+        "transfer": 0.651696,
+        "sell": 0.651696,
+        "chg_pct": 0.28437419211878345
       },
       {
         "snap_date": "2026-12-25",
         "source": "OpenER",
-        "as_of": "2026-12-24 00:02 UTC",
+        "as_of": "2026-12-25 00:02 UTC",
         "code": "SGD",
-        "buy": 0.768529,
-        "transfer": 0.768529,
-        "sell": 0.768529,
-        "chg_pct": 0.0
+        "buy": 0.769753,
+        "transfer": 0.769753,
+        "sell": 0.769753,
+        "chg_pct": 0.15926529773112047
       },
       {
         "snap_date": "2026-12-25",
         "source": "OpenER",
-        "as_of": "2026-12-24 00:02 UTC",
+        "as_of": "2026-12-25 00:02 UTC",
         "code": "CNY",
-        "buy": 0.148999,
-        "transfer": 0.148999,
-        "sell": 0.148999,
-        "chg_pct": 0.0
+        "buy": 0.149506,
+        "transfer": 0.149506,
+        "sell": 0.149506,
+        "chg_pct": 0.340270740072086
       }
     ]
   },
-  "curated_count": 0,
+  "curated_count": 1,
   "high_shocks": 0,
-  "archive_count": 402,
+  "archive_count": 405,
   "pdf": "briefing_latest.pdf",
-  "articles": []
+  "articles": [
+    {
+      "id": "015f3d832dfbc2e8",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbnVYdzJJOUgzaXdfa3MyNWtmaDRTQmlyRVBHTGw3dEJUSlNEcjZvTkRUVWZwTFZ2ZkZOdGprSEp0SFJ4bmN4RVlTZkJCZUl4WHltQTJfa3lBaEs0Vkk5bVdTYW5KVXpaWnZLbEFsbnZYcWhza1JEQlhCSkc2a19tQXFkamhiNHM4cUJaS2VEWkswdjctTlRPS1BTem1qQlA2Y0VEVkdXSQ?oc=5",
+      "source_id": "gnews_en_intl",
+      "source_name": "Nikkei Asia",
+      "lang": "en",
+      "raw_title": "Chinese, Western firms eye East Timor gas field, oil minister says",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-24T18:14:00+00:00",
+      "fetched_at": "2026-12-25T07:41:03.099681+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "中西方企业关注东帝汶气田开发",
+      "summary": "东帝汶石油部长表示，中国和西方公司正在关注东帝汶的气田开发项目。",
+      "importance": 4,
+      "tags_json": "[\"东帝汶石油部长\", \"中国\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"东帝汶石油部长\", \"中国\", \"西方公司\"]",
+      "first_shown_date": null,
+      "body_text": "Regardless of who invests, 'pipeline must come to Timor-Leste'\n\nDILI, East Timor -- The Greater Sunrise gas project in East Timor is drawing interest from Chinese, European and Southeast Asian companies, the country's oil minister told Nikkei, as it seeks new partners following the withdrawal of Australian and Japanese players.",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "https://asia.nikkei.com/business/energy/chinese-western-firms-eye-east-timor-gas-field-oil-minister-says",
+      "body_zh": "无论由谁投资，‘管线必须通向东帝汶’”，帝力，东帝汶——东帝汶的“大日出”天然气项目正吸引着中国、欧洲和东南亚公司的兴趣，东帝汶的石油部长在接受《 Nikkei 》采访时如是说，因为该国正在寻找新的合作伙伴，澳大利亚和日本的玩家已经退出了该项目。",
+      "tags": [
+        "东帝汶石油部长",
+        "中国"
+      ],
+      "entities": [
+        "东帝汶石油部长",
+        "中国",
+        "西方公司"
+      ],
+      "detail_points": [
+        "东帝汶大日出气田项目吸引中欧东南亚企业关注，石油部长表示寻求新合作伙伴。",
+        "澳大利亚和日本企业已退出该项目。",
+        "项目需建立管道连接东帝汶。",
+        "项目寻求新投资以推进开发。"
+      ],
+      "direct_url": "https://asia.nikkei.com/business/energy/chinese-western-firms-eye-east-timor-gas-field-oil-minister-says",
+      "related_sources": [
+        {
+          "source_name": "Nikkei Asia",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbnVYdzJJOUgzaXdfa3MyNWtmaDRTQmlyRVBHTGw3dEJUSlNEcjZvTkRUVWZwTFZ2ZkZOdGprSEp0SFJ4bmN4RVlTZkJCZUl4WHltQTJfa3lBaEs0Vkk5bVdTYW5KVXpaWnZLbEFsbnZYcWhza1JEQlhCSkc2a19tQXFkamhiNHM4cUJaS2VEWkswdjctTlRPS1BTem1qQlA2Y0VEVkdXSQ?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "015f3d832dfbc2e8"
+      ],
+      "publisher_time": "2026-12-25T02:14:31+08:00",
+      "local_image": ""
+    }
+  ]
 }
