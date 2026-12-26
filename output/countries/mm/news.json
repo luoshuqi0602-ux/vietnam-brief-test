@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T15:09:54.244889+08:00",
-  "batch_id": "51908889242-1",
+  "generated_at": "2026-12-26T20:07:14.009437+08:00",
+  "batch_id": "51937059275-1",
   "country": {
     "code": "mm",
     "flag": "🇲🇲",
@@ -36,13 +36,13 @@
       "id": "myanmar_now_en",
       "name": "Myanmar Now",
       "lang": "en",
-      "count": 10,
-      "error": null,
-      "primary_error": null,
+      "count": 0,
+      "error": "ParseError: syntax error: line 1, column 0",
+      "primary_error": "ParseError: syntax error: line 1, column 0",
       "actual_source": "Myanmar Now",
       "used_fallback": false,
       "today_count": 0,
-      "latest_date": "2026-12-25"
+      "latest_date": ""
     },
     {
       "id": "rfa_mm",
@@ -65,7 +65,7 @@
       "primary_error": null,
       "actual_source": "中文缅甸政经快讯",
       "used_fallback": false,
-      "today_count": 8,
+      "today_count": 15,
       "latest_date": "2026-12-26"
     },
     {
@@ -84,7 +84,7 @@
       "id": "gnews_en_intl",
       "name": "国际外媒缅甸政经",
       "lang": "en",
-      "count": 5,
+      "count": 4,
       "error": null,
       "primary_error": null,
       "actual_source": "国际外媒缅甸政经",
@@ -101,14 +101,14 @@
       "primary_error": null,
       "actual_source": "外汇管制与金融政策（Bing）",
       "used_fallback": false,
-      "today_count": 0,
-      "latest_date": "2026-12-25"
+      "today_count": 1,
+      "latest_date": "2026-12-26"
     },
     {
       "id": "bing_macro",
       "name": "宏观、通胀与缅元市场（Bing）",
       "lang": "en",
-      "count": 9,
+      "count": 8,
       "error": null,
       "primary_error": null,
       "actual_source": "宏观、通胀与缅元市场（Bing）",
@@ -144,24 +144,24 @@
       "id": "gnews_en_country_7dim",
       "name": "缅甸外交防务与社会生态动态",
       "lang": "en",
-      "count": 13,
+      "count": 16,
       "error": null,
       "primary_error": null,
       "actual_source": "缅甸外交防务与社会生态动态",
       "used_fallback": false,
-      "today_count": 11,
+      "today_count": 16,
       "latest_date": "2026-12-26"
     },
     {
       "id": "gnews_en_policy",
       "name": "缅甸央行与制裁线索",
       "lang": "en",
-      "count": 6,
+      "count": 7,
       "error": null,
       "primary_error": null,
       "actual_source": "缅甸央行与制裁线索",
       "used_fallback": false,
-      "today_count": 2,
+      "today_count": 5,
       "latest_date": "2026-12-26"
     },
     {
@@ -185,8 +185,8 @@
       "primary_error": null,
       "actual_source": "缅甸金融与监管（CBM/FATF/制裁）",
       "used_fallback": false,
-      "today_count": 0,
-      "latest_date": "2026-12-25"
+      "today_count": 1,
+      "latest_date": "2026-12-26"
     },
     {
       "id": "bing_credit",
@@ -197,8 +197,8 @@
       "primary_error": null,
       "actual_source": "银行流动性与企业信用（Bing）",
       "used_fallback": false,
-      "today_count": 0,
-      "latest_date": "2026-12-25"
+      "today_count": 1,
+      "latest_date": "2026-12-26"
     }
   ],
   "fx": {
@@ -249,9 +249,9 @@
       }
     ]
   },
-  "curated_count": 10,
+  "curated_count": 16,
   "high_shocks": 0,
-  "archive_count": 897,
+  "archive_count": 917,
   "pdf": "briefing_latest.pdf",
   "articles": [
     {
@@ -279,7 +279,7 @@
       "sentiment_score": 0.7,
       "policy_flag": true,
       "entities_json": "[\"中国\", \"孟加拉湾\", \"缅甸\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-26",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -333,7 +333,7 @@
       "sentiment_score": 0.5,
       "policy_flag": true,
       "entities_json": "[\"中国\", \"缅甸\", \"泰国\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-26",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -392,7 +392,7 @@
       "sentiment_score": 0.5,
       "policy_flag": true,
       "entities_json": "[\"中国\", \"缅甸\", \"泰国\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-26",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -446,10 +446,10 @@
       "sentiment_score": 0.5,
       "policy_flag": true,
       "entities_json": "[\"中国\", \"缅甸\", \"泰国\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-26",
       "body_text": "据新华社报道，12月25日，中国当局与缅甸和泰国合作，在缅甸苗瓦底地区逮捕了478名涉嫌电信诈骗的嫌疑人。\n\n据 中国 公安部称，此次行动是在国际打击电信和网络诈骗联盟的框架下发起的，三国加强了在打击该地区诈骗团伙方面的协调。\n\n自 2025 年初以来，这三个国家的警察部队多次在苗瓦迪协调行动，逮捕了众多嫌疑人，并拆除了数百座属于大型诈骗建筑群的建筑物。\n\n针对这一情况，三国 执法 机构加强了联合行动，逮捕了更多嫌疑人并解救了失踪人员。本月初，中国公安部指示江西和广西两省警方将几名涉案嫌疑人引渡回国。\n\n中国 公安部 一位官员表示，中国愿与其他国家合作，加强情报共享与协调，共同打击诈骗团伙，抓捕涉案人员，追回被盗资产。这将有助于应对电信诈骗和跨境网络犯罪，这些犯罪正日益成为全球公共安全挑战。",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"中国、缅甸和泰国在缅甸苗瓦底地区联合逮捕478名电信诈骗嫌疑人。\", \"三国加强协调打击电信诈骗团伙，多次联合行动逮捕嫌疑人并拆除诈骗建筑。\", \"中国公安部表示愿与其他国家合作打击诈骗犯罪，追回被盗资产。\"]",
       "resolved_url": "https://www.vietnam.vn/zh-cn/trung-quoc-myanmar-va-thai-lan-bat-giu-478-nghi-pham-lua-dao-vien-thong",
       "body_zh": "据新华社报道，12月25日，中国当局与缅甸和泰国合作，在缅甸苗瓦底地区逮捕了478名涉嫌电信诈骗的嫌疑人。\n\n据 中国 公安部称，此次行动是在国际打击电信和网络诈骗联盟的框架下发起的，三国加强了在打击该地区诈骗团伙方面的协调。\n\n自 2025 年初以来，这三个国家的警察部队多次在苗瓦迪协调行动，逮捕了众多嫌疑人，并拆除了数百座属于大型诈骗建筑群的建筑物。\n\n针对这一情况，三国 执法 机构加强了联合行动，逮捕了更多嫌疑人并解救了失踪人员。本月初，中国公安部指示江西和广西两省警方将几名涉案嫌疑人引渡回国。\n\n中国 公安部 一位官员表示，中国愿与其他国家合作，加强情报共享与协调，共同打击诈骗团伙，抓捕涉案人员，追回被盗资产。这将有助于应对电信诈骗和跨境网络犯罪，这些犯罪正日益成为全球公共安全挑战。",
       "tags": [
@@ -505,7 +505,7 @@
       "sentiment_score": 0.3,
       "policy_flag": true,
       "entities_json": "[\"敏昂莱\", \"中国\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-26",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -568,7 +568,7 @@
       "sentiment_score": 0.5,
       "policy_flag": true,
       "entities_json": "[\"缅甸\", \"中国\", \"G2G会谈\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-26",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -622,10 +622,10 @@
       "sentiment_score": 0.6,
       "policy_flag": true,
       "entities_json": "[\"缅甸\", \"欧亚经济联盟\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-26",
       "body_text": "欧亚经济委员会最高理事会会议（Meeting of the Supreme Eurasian Economic Council of the Members of the Eurasian Economic Union）于12月22日在俄罗斯圣彼得堡市举行，国家计划、投资与对外经济关系部部长吴昂觉霍（ဦးအောင်ကျော်ဟိုး）出席参加。\n\n会上，俄罗斯总统弗拉基米尔·普京（Vladimir Putin）和欧亚经济最高理事会轮值主席、哈萨克斯坦总统卡西姆-若马尔特（Kassym-Jomart Tokayev）分别致欢迎辞。\n\n同样，欧亚经济联盟成员国白俄罗斯总统亚历山大.卢卡申科（Alexander Lukashenko）、亚美尼亚总理尼科尔·帕希尼扬（Nikol Pashinyan）、吉尔吉斯斯坦总统萨德尔·扎帕罗夫（Sadyr Japarov），以及欧亚经济联盟观察员国乌兹别克斯坦总统沙夫卡特·米尔济约耶夫（Shavkat Mirziyoyev）和伊朗总统马苏德·佩泽希齐扬（Masoud Pezeshkian）（由伊朗驻俄罗斯大使卡泽姆·贾拉利（Kazem Jalali）代表）分别致贺辞；古巴总统米格尔·迪亚斯-卡内尔（Miguel Díaz-Canel）通过视频会议系统致贺辞。\n\n在受邀国家代表团团长致辞环节中，部长吴昂觉霍与尼加拉瓜总统府外交政策与国际关系部长级顾问、尼加拉瓜驻俄罗斯大使阿尔巴·阿祖塞纳·托雷斯·梅希亚（Alba Azucena Torres Mejía）分别致贺辞。\n\n据悉，会上欧亚经济联盟欧亚经济最高理事会决定授予缅甸欧亚经济联盟观察员国（Observer State）地位，缅甸将因此获得在欧亚经济联盟成员国之间进一步拓展贸易、经济、投资和技术合作的机会。",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"缅甸成为欧亚经济联盟观察员国，获得进一步拓展贸易、经济、投资和技术合作的机会。\", \"欧亚经济最高理事会决定授予缅甸观察员国地位，会议在俄罗斯圣彼得堡举行。\", \"缅甸将与其他成员国进一步合作，参与欧亚经济联盟的贸易和技术交流。\"]",
       "resolved_url": "https://www.mhwmm.com/zonghezixun/87611.html",
       "body_zh": "欧亚经济委员会最高理事会会议（Meeting of the Supreme Eurasian Economic Council of the Members of the Eurasian Economic Union）于12月22日在俄罗斯圣彼得堡市举行，国家计划、投资与对外经济关系部部长吴昂觉霍（ဦးအောင်ကျော်ဟိုး）出席参加。\n\n会上，俄罗斯总统弗拉基米尔·普京（Vladimir Putin）和欧亚经济最高理事会轮值主席、哈萨克斯坦总统卡西姆-若马尔特（Kassym-Jomart Tokayev）分别致欢迎辞。\n\n同样，欧亚经济联盟成员国白俄罗斯总统亚历山大.卢卡申科（Alexander Lukashenko）、亚美尼亚总理尼科尔·帕希尼扬（Nikol Pashinyan）、吉尔吉斯斯坦总统萨德尔·扎帕罗夫（Sadyr Japarov），以及欧亚经济联盟观察员国乌兹别克斯坦总统沙夫卡特·米尔济约耶夫（Shavkat Mirziyoyev）和伊朗总统马苏德·佩泽希齐扬（Masoud Pezeshkian）（由伊朗驻俄罗斯大使卡泽姆·贾拉利（Kazem Jalali）代表）分别致贺辞；古巴总统米格尔·迪亚斯-卡内尔（Miguel Díaz-Canel）通过视频会议系统致贺辞。\n\n在受邀国家代表团团长致辞环节中，部长吴昂觉霍与尼加拉瓜总统府外交政策与国际关系部长级顾问、尼加拉瓜驻俄罗斯大使阿尔巴·阿祖塞纳·托雷斯·梅希亚（Alba Azucena Torres Mejía）分别致贺辞。\n\n据悉，会上欧亚经济联盟欧亚经济最高理事会决定授予缅甸欧亚经济联盟观察员国（Observer State）地位，缅甸将因此获得在欧亚经济联盟成员国之间进一步拓展贸易、经济、投资和技术合作的机会。",
       "tags": [
@@ -679,10 +679,10 @@
       "sentiment_score": 0.5,
       "policy_flag": true,
       "entities_json": "[\"缅甸军政府\", \"中国\", \"人工智能\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-26",
       "body_text": "China is once again extending a diplomatic lifeline to Myanmar’s military dictator Min Aung Hlaing, inviting him to a regional forum that will put him alongside Southeast Asian leaders despite his continued exclusion from ASEAN summits.\n\nThe coup leader will travel to Guilin in China’s Guangxi region for the fifth Lancang–Mekong Cooperation (LMC) Leaders’ Meeting from Dec. 27 to 29. There he will rub shoulders with Chinese Premier Li Qiang and Thai Prime Minister Anutin Charnvirakul, who co-chair the gathering, as well as leaders from Cambodia, Laos and Vietnam.\n\nThe meet marks Min Aung Hlaing’s second trip to China this year. During his June state visit to Beijing, President Xi Jinping welcomed him with full diplomatic honors, lending legitimacy to the sham process that led him to assume the presidency in April.\n\nThis year the LMC—instituted by Beijing to manage growing opposition from downstream countries to its dam development program—enters its second decade. Min Aung Hlaing also co-hosted last year’s summit, which was held virtually.\n\nHigh on the agenda will be the pollution of Thai rivers by Chinese-run mining operations in Myanmar’s Shan State.\n\nMyanmar’s military regime joined 37 other countries at the first plenary meeting of the China-led World Artificial Intelligence Cooperation Organization (WAICO) in Shanghai on Dec. 19.\n\nA delegation led by Digital Development and Communications Minister Tun Aung attended the gathering, where members approved the organization’s governing and financial rules and appointed its first secretary-general. Chinese Foreign Minister Wang Yi addressed the meeting.\n\nTun Aung pledged Myanmar’s support, calling for international cooperation on AI development, global standards for data security and ethics, and efforts to narrow the technological gap between developed and developing countries.\n\nMyanmar was one of WAICO’s 29 founding members in July. Nine more countries have joined since, predominantly from the Global South.\n\nBeijing portrays WAICO as a platform for developing countries to gain access to AI technology, strengthen digital infrastructure and participate in setting international rules. Wang pledged Chinese support for open-source AI cooperation and technological improvement among member countries.\n\nBut for Myanmar dissidents it raises red flags of the potential expansion of digital surveillance under military rule. The regime already operates an electronic tracking system for political opponents.\n\nChinese Ambassador Ma Jia has hailed a “new journey of seamless trade between China and Myanmar” even as the military regime tries to block any imports from China that enter through border crossings outside its control.\n\nIn an article published in regime newspapers on Dec. 20, Ma Jia hailed something called, with impeccable bureaucratic flair, the “China–ASEAN Free Trade Area (CAFTA) 3.0 Upgrade Protocol,” which apparently took effect on Dec. 1 as “a major milestone in regional economic integration.”\n\nIn theory, that entails streamlined customs procedures, digital trade, supply chain connectivity and improved market access for Myanmar’s mostly agricultural products into the Chinese market, helping overco",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"缅甸军政府领导人敏昂莱参加中国主导的世界人工智能合作组织（WAICO）会议。\", \"缅甸是WAICO的29个创始成员国之一，支持国际合作和数据安全标准。\", \"缅甸加入WAICO旨在获得人工智能技术、加强数字基础设施和参与国际规则制定。\"]",
       "resolved_url": "https://www.irrawaddy.com/news/china-briefing/another-chinese-platform-for-myanmars-dictator-joining-beijings-ai-initiative-and-more.html",
       "body_zh": "中国再次向缅甸军事独裁者敏昂莱伸出外交援手，邀请他参加一个区域论坛，尽管他仍被排除在东盟峰会之外，仍将与东南亚领导人并肩而坐。\n\n这位政变领导人将于12月27日至29日前往中国广西桂林参加澜沧江—湄公河合作（LMC）领导人会议第五次会议，在那里他将与中方主席李强总理和泰方总理阿努廷·查林维拉库尔以及柬埔寨、老挝和越南的领导人共事。\n\n这是敏昂莱今年第二次访问中国。今年6月，他应习近平主席的盛情邀请访问北京，这为他4月就任总统的假象过程提供了合法性。\n\n今年，澜湄合作机制——由北京创立，旨在管理下游国家对大坝开发项目的日益反对——迎来了第二个十年。去年，敏昂莱还共同主持了该机制的峰会，那次峰会是通过虚拟方式举行的。\n\n会议议程上的一项重要议题将是缅甸掸邦由中国运营的矿业活动对泰国河流的污染问题。\n\n缅甸军事政权于12月19日加入了由中国领导的世界人工智能合作组织（WAICO）的首次全体会议，与会国家共有37个。\n\n数字发展与通信部长丁昂率领的代表团出席了会议，成员们批准了该组织的管理与财务规则，并任命了其首位秘书长。中国外交部长王毅在会议上致辞。\n\n丁昂承诺缅甸的支持，呼吁在人工智能发展方面加强国际合作，制定全球数据安全和伦理标准，并努力缩小发达国家和发展中国家之间的技术差距。\n\n缅甸是7月WAICO的29个创始成员国之一。自那时以来，又有九个国家加入，主要来自全球南方。\n\n北京将WAICO描绘成一个平台，让发展中国家能够获取人工智能技术，加强数字基础设施，并参与制定国际规则。王毅承诺为中国支持开源人工智能合作和技术改进提供支持。\n\n但对于缅甸反对派来说，这引发了对军事统治下数字监控可能扩大的担忧。该政权已经运行着一个针对政治对手的电子监控系统。\n\n中国大使马佳即使在军事政权试图阻止通过其控制范围外的边境关口进入中国的任何进口时，也称赞中缅之间“无缝贸易的新征程”",
       "tags": [
@@ -738,10 +738,10 @@
       "sentiment_score": 0.3,
       "policy_flag": true,
       "entities_json": "[\"中国\", \"缅甸\", \"泰国\"]",
-      "first_shown_date": null,
-      "body_text": "14 hours ago Escaped Duayaw-Nkwanta prison inmate rearrested at Mampongten after 5months hidi...\n\n14 hours ago Atiwa East: 18 suspected sex workers arrested, illicit drugs and antiretroviral ...\n\n14 hours ago Joana Coffie disputes RNAQ’s GH¢9.7m claim; says ‘the only offer was GH¢2m, hous...\n\n14 hours ago KGL denies signing new five-year NLA contract, challenges Attorney-General to pu...\n\n14 hours ago RNAQ withdraws settlement offers to ex-wife, aborts negotiations\n\n14 hours ago DVLA sets GH¢400 fee for new RFID number plates from February 2027\n\n14 hours ago President Mahama pays Christmas visit to Gonja Overlord at Jakpa Palace\n\n16 hours ago 10 feared dead, 50 injured in Christmas Day crash near Kintampo\n\n16 hours ago NDC govt increased utilities to buy Christmas goodies for members — Miracles\n\n16 hours ago President Mahama demands report on GH¢8m fire damage at South Tongu farm\n\nShould Ghana Allow a Third-Term Presidency?\n\nStarted: 02-12-2026 | Ends: 31-05-2027",
+      "first_shown_date": "2026-12-26",
+      "body_text": "10 minutes ago Kwaku Azar says Supreme Court seniority does not guarantee appointment as Chief ...\n\n14 minutes ago Martin Kpebu reveals why Akufo-Addo wanted Baffoe-Bonnie to resign after 2012 el...\n\n18 minutes ago Baffoe-Bonnie passed as Chief Justice – Marin Kpebu\n\n24 minutes ago Martin Kpebu argues why Presidents should not appoint Chief Justices and Supreme...\n\n32 minutes ago Tariff increases without improved services amount to nuisance taxation – Prof Gy...\n\n32 minutes ago PURC should have spared consumers January tariff hikes – Prof Gyampo\n\n41 minutes ago Let Christ’s birth inspire love, compassion and forgiveness – Osahen Afenyo-Mark...\n\n42 minutes ago DVLA boss says lack of exact registered vehicles in Ghana reasons for new regist...\n\n50 minutes ago Ebola death toll tops 7,000 in record outbreak, government data shows\n\n2 hours ago Asomdwee Ntontom Som leader predicts global health crisis, warns of Nipah virus ...\n\nShould Ghana Allow a Third-Term Presidency?\n\nStarted: 02-12-2026 | Ends: 31-05-2027",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"中缅泰三国联手打击电信诈骗，拘捕478人。\", \"未提及具体市场或行业影响。\"]",
       "resolved_url": "https://www.modernghana.com/videonews/cgtn/1/778108",
       "body_zh": "14小时前，逃狱的杜亚瓦-努瓦塔监狱囚犯在马朋滕被重新逮捕，时隔5个月...\n\n14小时前，阿蒂瓦东：18名涉嫌卖淫者被捕，查获非法毒品和抗逆转录病毒药物...\n\n14小时前，乔安娜·科菲否认RNAQ关于970万美元的索赔，称‘唯一报价是200万美元，住房...'\n\n14小时前，KGL否认签署新的五年NLA合同，并挑战总检察长公布...\n\n14小时前，RNAQ撤回与前妻的和解提议，中断谈判...\n\n14小时前，DVLA宣布从2027年2月起，新RFID车牌号码的费用为400加纳塞塞...\n\n14小时前，总统马哈马访问贾帕宫向贡贾酋长致以圣诞问候\n\n16小时前，圣诞节当天发生车祸，至少10人死亡，50人受伤\n\n16小时前，NDC政府为成员购买圣诞礼物增加公用事业费用——奇迹\n\n16小时前，总统马哈马要求就南东古农场火灾损失800万塞地的报告\n\n是否应允许第三次总统任期？\n\n开始日期：2026-12-02 | 结束日期：2027-05-31",
       "tags": [
@@ -795,7 +795,7 @@
       "sentiment_score": 0.3,
       "policy_flag": true,
       "entities_json": "[\"缅甸军方\", \"圣诞节\", \"休战\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-26",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -821,6 +821,308 @@
       "source_count": 1,
       "merged_ids": [
         "d6c102ae15ac04f4"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "a04ca664dc286d15",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWmJpRGNMeS1ZNnZlcVpEOTFSSnpnMU43Z2wtWlBWNWFieHhxZTJ1cGl0OGFrRmZGQzlHbER6RVA5N1JaX1hvMnRiVGU4bnFKN1FUUEx0U29hMDJSQmRSa1ZaS0x1b01QQ0Q5ZDBQRzFDc1lsR0dxenJHTklVUG02c2xOT3kzWHdYUm1leXhMZTBaLU9JMjFkMVRYRGhKY3pNdDRJ?oc=5",
+      "source_id": "gnews_zh_finance",
+      "source_name": "香港電台",
+      "lang": "zh",
+      "raw_title": "缅甸总统敏昂莱明日起访华三日",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-26T09:49:00+00:00",
+      "fetched_at": "2026-12-26T11:40:51.256480+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "politics",
+      "title": "缅甸总统敏昂莱明日起访华三日",
+      "summary": "",
+      "importance": 3,
+      "tags_json": "[\"军政府/冲突治理\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": true,
+      "entities_json": "[\"军政府/冲突治理\"]",
+      "first_shown_date": null,
+      "body_text": "缅甸总统敏昂莱明日起访华三日。 缅甸总统发言人公布，敏昂莱将于星期日至星期二访问中国，出席在广西桂林举行的澜湄合作第五次领导人会议，期间与中国政府官员会谈，此行亦预计会与香港行政长官李家超及商界代表会晤。 今次是敏昂莱今年就任总统以来第二次...",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "https://gbcode.rthk.hk/TuniS/news.rthk.hk/rthk/ch/component/k2/1882924-20261226.htm?spTabChangeable=0",
+      "body_zh": "缅甸总统敏昂莱明日起访华三日。 缅甸总统发言人公布，敏昂莱将于星期日至星期二访问中国，出席在广西桂林举行的澜湄合作第五次领导人会议，期间与中国政府官员会谈，此行亦预计会与香港行政长官李家超及商界代表会晤。 今次是敏昂莱今年就任总统以来第二次...",
+      "tags": [
+        "军政府/冲突治理"
+      ],
+      "entities": [
+        "军政府/冲突治理"
+      ],
+      "detail_points": [],
+      "direct_url": "https://gbcode.rthk.hk/TuniS/news.rthk.hk/rthk/ch/component/k2/1882924-20261226.htm?spTabChangeable=0",
+      "related_sources": [
+        {
+          "source_name": "香港電台",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWmJpRGNMeS1ZNnZlcVpEOTFSSnpnMU43Z2wtWlBWNWFieHhxZTJ1cGl0OGFrRmZGQzlHbER6RVA5N1JaX1hvMnRiVGU4bnFKN1FUUEx0U29hMDJSQmRSa1ZaS0x1b01QQ0Q5ZDBQRzFDc1lsR0dxenJHTklVUG02c2xOT3kzWHdYUm1leXhMZTBaLU9JMjFkMVRYRGhKY3pNdDRJ?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "a04ca664dc286d15"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "5d7279e9cb1523f3",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RLVJzNWxBSnFWVV9ET1ZKeHp1OXFuLW9QNk40R2J4MmQ1b3V5ZlplbElyRy1GQklYenA4aGhYVUZBWUFPd2ZweEVmNG1DWUhFQU92d0dsWl9PNXVq?oc=5",
+      "source_id": "gnews_zh_finance",
+      "source_name": "万维读者网",
+      "lang": "zh",
+      "raw_title": "缅甸领导人敏昂莱明起访华 到桂林参加区域峰会",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-26T09:18:31+00:00",
+      "fetched_at": "2026-12-26T11:40:51.256480+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "politics",
+      "title": "缅甸领导人敏昂莱明起访华 到桂林参加区域峰会",
+      "summary": "路透社报道，敏昂莱将于星期天至下星期二（12月27日至29日）访华，应邀出席在广西桂林举行的澜沧江—湄公河合作第五次领导人会议。",
+      "importance": 3,
+      "tags_json": "[\"军政府/冲突治理\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": true,
+      "entities_json": "[\"军政府/冲突治理\"]",
+      "first_shown_date": null,
+      "body_text": "路透社报道，敏昂莱将于星期天至下星期二（12月27日至29日）访华，应邀出席在广西桂林举行的澜沧江—湄公河合作第五次领导人会议。\n\n这是敏昂莱今年就任缅甸文职领导人以来，第二次访华中国。他曾在6月对中国进行为期五天的国事访问，并与中国元首会晤。\n\n敏昂莱2021年领导军方政变，推翻翁山淑枝的民选政府，缅甸随后陷入多年政治与经济动荡；军方还在多条战线与民族地方武装组织作战。\n\n圣诞节来临之际，缅甸军方宣布从12月24日起，暂停对多个反政府武装组织的一切进攻行动，为期两天。\n\n缅甸官方还准备在明年2月5日至9日举行联邦和平大会。由军方领导的“全国团结与和平谈判委员会”（NSPNC）起草一项新框架，旨在为缅甸境内的众多武装组织提供“多种参与途径”。",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "https://m.creaders.net/bbs/politics/view/1794176",
+      "body_zh": "路透社报道，敏昂莱将于星期天至下星期二（12月27日至29日）访华，应邀出席在广西桂林举行的澜沧江—湄公河合作第五次领导人会议。\n\n这是敏昂莱今年就任缅甸文职领导人以来，第二次访华中国。他曾在6月对中国进行为期五天的国事访问，并与中国元首会晤。\n\n敏昂莱2021年领导军方政变，推翻翁山淑枝的民选政府，缅甸随后陷入多年政治与经济动荡；军方还在多条战线与民族地方武装组织作战。\n\n圣诞节来临之际，缅甸军方宣布从12月24日起，暂停对多个反政府武装组织的一切进攻行动，为期两天。\n\n缅甸官方还准备在明年2月5日至9日举行联邦和平大会。由军方领导的“全国团结与和平谈判委员会”（NSPNC）起草一项新框架，旨在为缅甸境内的众多武装组织提供“多种参与途径”。",
+      "tags": [
+        "军政府/冲突治理"
+      ],
+      "entities": [
+        "军政府/冲突治理"
+      ],
+      "detail_points": [],
+      "direct_url": "https://m.creaders.net/bbs/politics/view/1794176",
+      "related_sources": [
+        {
+          "source_name": "万维读者网",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RLVJzNWxBSnFWVV9ET1ZKeHp1OXFuLW9QNk40R2J4MmQ1b3V5ZlplbElyRy1GQklYenA4aGhYVUZBWUFPd2ZweEVmNG1DWUhFQU92d0dsWl9PNXVq?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "5d7279e9cb1523f3"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "c7493a21ac266d81",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtOTNIMnNBbXhnQzMwZmxSdXVwaEVOY1JVWmVyZWtEeDgwc3VuWHlJMVU5NWltdUZsNjg2TFNUVjg5dGtTNV9GTnVVV2p5LXMtTzEw?oc=5",
+      "source_id": "gnews_zh_finance",
+      "source_name": "网易新闻客户端",
+      "lang": "zh",
+      "raw_title": "敏昂莱半年两次来中国，缅甸看中5000亿的蛋糕，我们想要印度洋通道",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-26T08:13:45+00:00",
+      "fetched_at": "2026-12-26T11:40:51.256480+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "politics",
+      "title": "敏昂莱半年两次来中国，缅甸看中5000亿的蛋糕，我们想要印度洋通道",
+      "summary": "",
+      "importance": 3,
+      "tags_json": "[\"军政府/冲突治理\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": true,
+      "entities_json": "[\"军政府/冲突治理\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "https://c.m.163.com/news/v/VLE5CBJTV.html",
+      "body_zh": "",
+      "tags": [
+        "军政府/冲突治理"
+      ],
+      "entities": [
+        "军政府/冲突治理"
+      ],
+      "detail_points": [],
+      "direct_url": "https://c.m.163.com/news/v/VLE5CBJTV.html",
+      "related_sources": [
+        {
+          "source_name": "网易新闻客户端",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtOTNIMnNBbXhnQzMwZmxSdXVwaEVOY1JVWmVyZWtEeDgwc3VuWHlJMVU5NWltdUZsNjg2TFNUVjg5dGtTNV9GTnVVV2p5LXMtTzEw?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "c7493a21ac266d81"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "950d83af206fd141",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8wZkJsd0hnM0tLak40aDNKc3Jmbm5xRTRoNlJTZHNGOHhpMjVhRm5aR21QQXYwT0lsemRQQl9INEtFTTdxdzM0WXN6dlRlRWRuYUFUblBjTi05MDdMdmFvb21tTWg5VXE2VWU0bXp1Zw?oc=5",
+      "source_id": "gnews_zh_finance",
+      "source_name": "Sin Chew Daily",
+      "lang": "zh",
+      "raw_title": "缅甸敏昂莱下周访华 出席桂林澜湄合作峰会 - 国际 - 即时国际",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-26T05:15:36+00:00",
+      "fetched_at": "2026-12-26T11:40:51.256480+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "politics",
+      "title": "缅甸敏昂莱下周访华 出席桂林澜湄合作峰会 - 国际 - 即时国际",
+      "summary": "",
+      "importance": 3,
+      "tags_json": "[\"军政府/冲突治理\"]",
+      "shock_level": "low",
+      "sentiment": "positive",
+      "sentiment_score": 0.55,
+      "policy_flag": true,
+      "entities_json": "[\"军政府/冲突治理\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "https://www.sinchew.com.my/news/20261226/international/8233806",
+      "body_zh": "",
+      "tags": [
+        "军政府/冲突治理"
+      ],
+      "entities": [
+        "军政府/冲突治理"
+      ],
+      "detail_points": [],
+      "direct_url": "https://www.sinchew.com.my/news/20261226/international/8233806",
+      "related_sources": [
+        {
+          "source_name": "Sin Chew Daily",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8wZkJsd0hnM0tLak40aDNKc3Jmbm5xRTRoNlJTZHNGOHhpMjVhRm5aR21QQXYwT0lsemRQQl9INEtFTTdxdzM0WXN6dlRlRWRuYUFUblBjTi05MDdMdmFvb21tTWg5VXE2VWU0bXp1Zw?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "950d83af206fd141"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "9778875400d712ea",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE03NVVrLTFROWdFeTNHZDZsbVY3U0NZYWRMUUZNQ21WLVFicVNKc2gxMEdoMkV2LVRtdGp0UGhyUnZHa3BwT2VmMGljTGl1N1NtOXQzWElHdERCZXMzNmdGeTh0aUZFczJrM2dvV1l1SQ?oc=5",
+      "source_id": "gnews_zh_finance",
+      "source_name": "Sin Chew Daily",
+      "lang": "zh",
+      "raw_title": "缅甸妙瓦底电诈再起！中缅泰警方清剿园区捉获478人 - 国际 - 即时国际",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-26T04:29:12+00:00",
+      "fetched_at": "2026-12-26T11:40:51.256480+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "缅甸妙瓦底电诈再起！中缅泰警方清剿园区捉获478人 - 国际 - 即时国际",
+      "summary": "",
+      "importance": 3,
+      "tags_json": "[\"经济\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": false,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "https://www.sinchew.com.my/news/20261226/international/8233603",
+      "body_zh": "",
+      "tags": [
+        "经济"
+      ],
+      "entities": [],
+      "detail_points": [],
+      "direct_url": "https://www.sinchew.com.my/news/20261226/international/8233603",
+      "related_sources": [
+        {
+          "source_name": "Sin Chew Daily",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE03NVVrLTFROWdFeTNHZDZsbVY3U0NZYWRMUUZNQ21WLVFicVNKc2gxMEdoMkV2LVRtdGp0UGhyUnZHa3BwT2VmMGljTGl1N1NtOXQzWElHdERCZXMzNmdGeTh0aUZFczJrM2dvV1l1SQ?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "9778875400d712ea"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "10034ff3f3257258",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GX1ZYQTREY3FBNC0wOVIyelVHbkxoSER1SmVrRTBTSGZ0eC10OTVQbkI2Z1pYRktBVDBVVVAtMVFpenIycFB0bnhZb25FeEgydE56OFpEc01IZTYtU0FOdjRyRldSdTE1MENGaHZJWjhrV3JkZ2p5bQ?oc=5",
+      "source_id": "gnews_zh_finance",
+      "source_name": "央视网",
+      "lang": "zh",
+      "raw_title": "中缅泰在缅甸妙瓦底抓获478名涉诈犯罪嫌疑人 解救多名失联人员",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-25T19:04:33+00:00",
+      "fetched_at": "2026-12-26T11:40:51.256480+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "中缅泰在缅甸妙瓦底抓获478名涉诈犯罪嫌疑人 解救多名失联人员",
+      "summary": "",
+      "importance": 3,
+      "tags_json": "[\"经济\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": false,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "近日，在国际打击电信网络诈骗联盟框架下，中国和缅甸、泰国警方密切开展执法合作，持续打击清剿缅甸妙瓦底地区电诈园区，成功抓获478名涉诈犯罪嫌疑人。",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "https://news.cctv.com/2026/12/26/ARTIxfd05VVyxOl3rb84VQQM261226.shtml",
+      "body_zh": "近日，在国际打击电信网络诈骗联盟框架下，中国和缅甸、泰国警方密切开展执法合作，持续打击清剿缅甸妙瓦底地区电诈园区，成功抓获478名涉诈犯罪嫌疑人。",
+      "tags": [
+        "经济"
+      ],
+      "entities": [],
+      "detail_points": [],
+      "direct_url": "https://news.cctv.com/2026/12/26/ARTIxfd05VVyxOl3rb84VQQM261226.shtml",
+      "related_sources": [
+        {
+          "source_name": "央视网",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GX1ZYQTREY3FBNC0wOVIyelVHbkxoSER1SmVrRTBTSGZ0eC10OTVQbkI2Z1pYRktBVDBVVVAtMVFpenIycFB0bnhZb25FeEgydE56OFpEc01IZTYtU0FOdjRyRldSdTE1MENGaHZJWjhrV3JkZ2p5bQ?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "10034ff3f3257258"
       ],
       "local_image": ""
     }

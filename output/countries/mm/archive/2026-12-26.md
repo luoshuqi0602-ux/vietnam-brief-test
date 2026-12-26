@@ -1,7 +1,25 @@
 # 缅甸国别动态每日简报 (2026-12-26)
-> 更新时间：2026-12-26 15:09 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 10 条（高冲击候选 0 条）
+> 更新时间：2026-12-26 20:07 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 16 条（高冲击候选 0 条）
 
-## 2. 经济：发展、产业、财税、金融与贸易（6 条）
+## 1. 政治：党政会议、政策、法治与治理（4 条）
+
+1. **缅甸总统敏昂莱明日起访华三日**
+   - 
+   - 来源：香港電台（12-26 17:49） | 情绪：中性 | 主体：军政府/冲突治理 | [原文](https://news.google.com/rss/articles/CBMiowFBVV95cUxNWmJpRGNMeS1ZNnZlcVpEOTFSSnpnMU43Z2wtWlBWNWFieHhxZTJ1cGl0OGFrRmZGQzlHbER6RVA5N1JaX1hvMnRiVGU4bnFKN1FUUEx0U29hMDJSQmRSa1ZaS0x1b01QQ0Q5ZDBQRzFDc1lsR0dxenJHTklVUG02c2xOT3kzWHdYUm1leXhMZTBaLU9JMjFkMVRYRGhKY3pNdDRJ?oc=5)
+
+2. **缅甸领导人敏昂莱明起访华 到桂林参加区域峰会**
+   - 路透社报道，敏昂莱将于星期天至下星期二（12月27日至29日）访华，应邀出席在广西桂林举行的澜沧江—湄公河合作第五次领导人会议。
+   - 来源：万维读者网（12-26 17:18） | 情绪：中性 | 主体：军政府/冲突治理 | [原文](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RLVJzNWxBSnFWVV9ET1ZKeHp1OXFuLW9QNk40R2J4MmQ1b3V5ZlplbElyRy1GQklYenA4aGhYVUZBWUFPd2ZweEVmNG1DWUhFQU92d0dsWl9PNXVq?oc=5)
+
+3. **敏昂莱半年两次来中国，缅甸看中5000亿的蛋糕，我们想要印度洋通道**
+   - 
+   - 来源：网易新闻客户端（12-26 16:13） | 情绪：中性 | 主体：军政府/冲突治理 | [原文](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtOTNIMnNBbXhnQzMwZmxSdXVwaEVOY1JVWmVyZWtEeDgwc3VuWHlJMVU5NWltdUZsNjg2TFNUVjg5dGtTNV9GTnVVV2p5LXMtTzEw?oc=5)
+
+4. **缅甸敏昂莱下周访华 出席桂林澜湄合作峰会 - 国际 - 即时国际**
+   - 
+   - 来源：Sin Chew Daily（12-26 13:15） | 情绪：偏多 | 主体：军政府/冲突治理 | [原文](https://news.google.com/rss/articles/CBMib0FVX3lxTE8wZkJsd0hnM0tLak40aDNKc3Jmbm5xRTRoNlJTZHNGOHhpMjVhRm5aR21QQXYwT0lsemRQQl9INEtFTTdxdzM0WXN6dlRlRWRuYUFUblBjTi05MDdMdmFvb21tTWg5VXE2VWU0bXp1Zw?oc=5)
+
+## 2. 经济：发展、产业、财税、金融与贸易（8 条）
 
 1. **三国联手打击缅甸电信诈骗团伙**
    - 中国、缅甸和泰国联手在缅甸抓获478名电信诈骗嫌疑人并押解回国。
@@ -26,6 +44,14 @@
 6. **缅甸军政府加入中国人工智能倡议**
    - 缅甸军政府加入中国的人工智能倡议，进一步深化与中国的技术合作。
    - 来源：The Irrawaddy（12-26 09:31） | 情绪：偏多 | 主体：缅甸军政府 / 中国 / 人工智能 | [原文](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWjRSMm12VEdSaDFHWURlUEZ5OXBNaWphVVQ5NDJGUGRiU3RaN2E5OFdyVm9NRW1WSGl1cmtjdk5DRXlkNzRKUU9lWVdJaC1nNDNwV0tBMVlIMGdDZlFCMGY0SjFZMHB6M1NpeTlmNVFqam5TZkpjSnUyV0tWdXQzWU9ZRDRZSmVuZmlGWU1uYWZ5MXRkLVpYZjRZRzNPMTd4MTBlWFA4Yk0xaEZ6SHFoUGxWWmdmS1lPS3JTbVNRMFM1elRXUmpXM3NtSWNxWmRXOHp3?oc=5)
+
+7. **缅甸妙瓦底电诈再起！中缅泰警方清剿园区捉获478人 - 国际 - 即时国际**
+   - 
+   - 来源：Sin Chew Daily（12-26 12:29） | 情绪：中性 | [原文](https://news.google.com/rss/articles/CBMib0FVX3lxTE03NVVrLTFROWdFeTNHZDZsbVY3U0NZYWRMUUZNQ21WLVFicVNKc2gxMEdoMkV2LVRtdGp0UGhyUnZHa3BwT2VmMGljTGl1N1NtOXQzWElHdERCZXMzNmdGeTh0aUZFczJrM2dvV1l1SQ?oc=5)
+
+8. **中缅泰在缅甸妙瓦底抓获478名涉诈犯罪嫌疑人 解救多名失联人员**
+   - 
+   - 来源：央视网（12-26 03:04） | 情绪：中性 | [原文](https://news.google.com/rss/articles/CBMieEFVX3lxTE1GX1ZYQTREY3FBNC0wOVIyelVHbkxoSER1SmVrRTBTSGZ0eC10OTVQbkI2Z1pYRktBVDBVVVAtMVFpenIycFB0bnhZb25FeEgydE56OFpEc01IZTYtU0FOdjRyRldSdTE1MENGaHZJWjhrV3JkZ2p5bQ?oc=5)
 
 ## 4. 社会：教育、医疗、民生与公共安全（1 条）
 

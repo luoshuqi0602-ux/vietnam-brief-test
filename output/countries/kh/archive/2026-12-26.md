@@ -1,5 +1,5 @@
 # 柬埔寨国别动态每日简报 (2026-12-26)
-> 更新时间：2026-12-26 15:10 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 19 条（高冲击候选 0 条）
+> 更新时间：2026-12-26 19:42 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 23 条（高冲击候选 0 条）
 
 ## 1. 政治：党政会议、政策、法治与治理（3 条）
 
@@ -15,7 +15,7 @@
    - 洪玛奈内阁在第19届柬埔寨贸易博览会上提出10项建议，涵盖国内制造业、中小企业发展、自由贸易协定、数字贸易和物流成本等战略优先事项。
    - 来源：construction-property（12-26 00:01） | 情绪：偏多 | 主体：洪玛奈内阁 / 柬埔寨贸易博览会 / 柬埔寨商务部 | [原文](https://construction-property.com/government-issues-10-key-recommendations-to-ministries-to-navigate-global-economic-challenges/)
 
-## 2. 经济：发展、产业、财税、金融与贸易（7 条）
+## 2. 经济：发展、产业、财税、金融与贸易（10 条）
 
 1. **柬埔寨拟建沿海经济走廊公路**
    - 连接西哈努克省与国公省
@@ -45,11 +45,27 @@
    - 昨天，柬埔寨一名储户发文通报其银行账户遭黑客入侵并被盗转1万美元的后续进展。
    - 来源：博度新闻（12-26 00:30） | 情绪：中性 | 主体：柬埔寨央行 / Wing银行 | [原文](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1CaFNOdFNmVXZkRUdFX1IxNGhvNS1GXzZoYUI2RnFFa3B2Uk9CRklEUUlUVVg0U0VwZnJuSHl4UHRXMDBfdm5vaTV6dlk?oc=5)
 
-## 3. 文化：文旅、文艺、非遗与体育（1 条）
+8. **柬埔寨海关总署上线中小企业激励申请功能**
+   - 此举旨在进一步促进贸易便利化，为本国中小企业提供全方位支持，助力企业更加顺畅地办理相关业务。
+   - 来源：柬华日报（12-26 17:47） | 情绪：中性 | [原文](https://news.google.com/rss/articles/CBMiV0FVX3lxTFB4cXExYTk0NVlzZGEzdnZZVGpzR2tmMnVCT2NGa2E0MXoyYklDcFQ0N1pyR0QycFY4My1tUkZqRW5ELXFYLUFLQUhncmJ6Z2FiUktaX3RJcw?oc=5)
+
+9. **柬埔寨首批燕窝正式输华 柬中经贸合作再添里程碑**
+   - 【本报消息】2026年12月25日，柬埔寨首批燕窝出口中国首航仪式暨新闻发布会在柬农林渔业部隆重举行。
+   - 来源：柬华日报（12-26 17:12） | 情绪：偏多 | [原文](https://news.google.com/rss/articles/CBMiV0FVX3lxTE81RmtDZ29TSW8tdWxwbHBnSkRsNXExWThQaXVWZnEtdUpIYllZa2ZDY3JfcVNyQXJ0cy1CTEl5Z0I5VEJCUWI2bUtEU3Z4Q2F1b29YYkhHOA?oc=5)
+
+10. **柬埔寨红十字会主席文拉妮慰问柬埔寨三轮车基金协会377名从业者**
+   - 公开资料显示，柬埔寨三轮车基金协会由柬埔寨时任首相、现参议院主席洪森于2018年1月18日批准成立，旨在支持三轮车从业者生计。
+   - 来源：东盟头条（12-26 14:04） | 情绪：中性 | [原文](https://news.google.com/rss/articles/CBMiS0FVX3lxTFA2Z28wTlVQU0JHOGhDNk9wQUdVZkpqaXJDZUhMNGZUN1JfQ3RIa2puVkN4VUVoRTRqaUVYS05FMkY3dVJCREVJWkRpbw?oc=5)
+
+## 3. 文化：文旅、文艺、非遗与体育（2 条）
 
 1. **阿提哈德航空与柬埔寨旅游局签署联合营销协议**
    - 该协议在伦敦的世界旅游博览会上签署，旨在通过阿提哈德航空的航线网络增加访柬游客数量。
    - 来源：TRAICY Global（12-26 10:12） | 情绪：偏多 | 主体：阿提哈德航空 / 柬埔寨旅游局 | [原文](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9HSVJpRXlBVG1qclloUUVkVWFaYk1FN2U5Tm9aNEhhMWl1RTVORlg0SlNSVXFfaTNnOE1aZDd5eXJ1WFYxa0J6X3d6bTd2M1A1M2ROVw?oc=5)
+
+2. **宣平乡与柬埔寨磅鲁县举行了文化艺术交流活动。**
+   - 
+   - 来源：Vietnam.vn（12-26 00:59） | 情绪：中性 | [原文](https://news.google.com/rss/articles/CBMipAFBVV95cUxOVEJUdlcwOFF4MzJsRVRLYmthd1N2ZUQ5Yk1vTFhxRTR0ekxHRjZRQ3R2T0ViTm5ISW5rYkE5ZEdRWWFEdmpqM1ota0h4U0d0SWtwRHQ2akxlUlZETXBHSU1hLV9Yd1BUYl9GdWtkTHByeGUzWGU0R0pyX3ZqLXR2cl93cTFHNmM3bE1xYTlJWmYyVzdUZFpQWGtaYXM4dmdQQUZLMg?oc=5)
 
 ## 4. 社会：教育、医疗、民生与公共安全（2 条）
 
