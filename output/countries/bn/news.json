@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T19:18:16.289425+08:00",
-  "batch_id": "52098266884-1",
+  "generated_at": "2026-12-28T00:54:55.894646+08:00",
+  "batch_id": "52139649372-1",
   "country": {
     "code": "bn",
     "flag": "🇧🇳",
@@ -41,20 +41,20 @@
       "primary_error": null,
       "actual_source": "Borneo Bulletin 文莱新闻索引",
       "used_fallback": false,
-      "today_count": 1,
+      "today_count": 0,
       "latest_date": "2026-12-27"
     },
     {
       "id": "pelita_national",
       "name": "Pelita Brunei 国内新闻",
       "lang": "ms",
-      "count": 12,
-      "error": null,
-      "primary_error": null,
+      "count": 0,
+      "error": "ValueError: Pelita 国内新闻未找到带日期的文章",
+      "primary_error": "ValueError: Pelita 国内新闻未找到带日期的文章",
       "actual_source": "Pelita Brunei 国内新闻",
       "used_fallback": false,
-      "today_count": 9,
-      "latest_date": "2026-12-27"
+      "today_count": 0,
+      "latest_date": ""
     },
     {
       "id": "thescoop_en",
@@ -84,7 +84,7 @@
       "id": "gnews_en_intl",
       "name": "国际外媒文莱政经",
       "lang": "en",
-      "count": 6,
+      "count": 11,
       "error": null,
       "primary_error": null,
       "actual_source": "国际外媒文莱政经",
@@ -102,7 +102,7 @@
       "actual_source": "宏观、通胀与多边评估（Bing）",
       "used_fallback": false,
       "today_count": 0,
-      "latest_date": "2026-12-25"
+      "latest_date": "2026-12-27"
     },
     {
       "id": "gnews_en_country_7dim",
@@ -114,18 +114,18 @@
       "actual_source": "文莱外交防务与社会生态动态",
       "used_fallback": false,
       "today_count": 1,
-      "latest_date": "2026-12-27"
+      "latest_date": "2026-12-28"
     },
     {
       "id": "gnews_en_macro",
       "name": "文莱宏观与能源线索",
       "lang": "en",
-      "count": 3,
+      "count": 2,
       "error": null,
       "primary_error": null,
       "actual_source": "文莱宏观与能源线索",
       "used_fallback": false,
-      "today_count": 2,
+      "today_count": 0,
       "latest_date": "2026-12-27"
     },
     {
@@ -149,19 +149,19 @@
       "primary_error": null,
       "actual_source": "文莱当日综合报道",
       "used_fallback": false,
-      "today_count": 3,
-      "latest_date": "2026-12-27"
+      "today_count": 1,
+      "latest_date": "2026-12-28"
     },
     {
       "id": "gnews_en_local",
       "name": "文莱本土英文报刊聚合",
       "lang": "en",
-      "count": 2,
+      "count": 3,
       "error": null,
       "primary_error": null,
       "actual_source": "文莱本土英文报刊聚合",
       "used_fallback": false,
-      "today_count": 1,
+      "today_count": 0,
       "latest_date": "2026-12-27"
     },
     {
@@ -186,7 +186,7 @@
       "actual_source": "监管、财政与伊斯兰金融（Bing）",
       "used_fallback": false,
       "today_count": 0,
-      "latest_date": "2026-12-25"
+      "latest_date": "2026-12-27"
     },
     {
       "id": "bing_politics",
@@ -198,7 +198,7 @@
       "actual_source": "苏丹治理与政策改革（Bing）",
       "used_fallback": false,
       "today_count": 0,
-      "latest_date": "2026-12-26"
+      "latest_date": "2026-12-27"
     },
     {
       "id": "bing_credit",
@@ -209,683 +209,61 @@
       "primary_error": null,
       "actual_source": "银行与龙头企业信用（Bing）",
       "used_fallback": false,
-      "today_count": 1,
-      "latest_date": "2026-12-27"
+      "today_count": 0,
+      "latest_date": "2026-12-26"
     }
   ],
   "fx": {
-    "snap_date": "2026-12-27",
+    "snap_date": "2026-12-28",
     "as_of": "2026-12-27 00:02 UTC",
     "source": "OpenER",
     "currency": "BND",
     "items": [
       {
-        "snap_date": "2026-12-27",
+        "snap_date": "2026-12-28",
         "source": "OpenER",
         "as_of": "2026-12-27 00:02 UTC",
         "code": "USD",
         "buy": 1.299283,
         "transfer": 1.299283,
         "sell": 1.299283,
-        "chg_pct": 0.0321049284529651
+        "chg_pct": 0.0
       },
       {
-        "snap_date": "2026-12-27",
+        "snap_date": "2026-12-28",
         "source": "OpenER",
         "as_of": "2026-12-27 00:02 UTC",
         "code": "CNY",
         "buy": 0.194203,
         "transfer": 0.194203,
         "sell": 0.194203,
-        "chg_pct": 0.0061794830862317235
+        "chg_pct": 0.0
       },
       {
-        "snap_date": "2026-12-27",
+        "snap_date": "2026-12-28",
         "source": "OpenER",
         "as_of": "2026-12-27 00:02 UTC",
         "code": "EUR",
         "buy": 1.39046,
         "transfer": 1.39046,
         "sell": 1.39046,
-        "chg_pct": 0.05022442691626966
+        "chg_pct": 0.0
       },
       {
-        "snap_date": "2026-12-27",
+        "snap_date": "2026-12-28",
         "source": "OpenER",
         "as_of": "2026-12-27 00:02 UTC",
         "code": "JPY",
         "buy": 0.008024,
         "transfer": 0.008024,
         "sell": 0.008024,
-        "chg_pct": 0.012464165524109002
+        "chg_pct": 0.0
       }
     ]
   },
-  "curated_count": 11,
+  "curated_count": 0,
   "high_shocks": 0,
   "archive_count": 290,
   "pdf": "briefing_latest.pdf",
-  "articles": [
-    {
-      "id": "e7c58e75e3b4d26c",
-      "url": "https://www.pelitabrunei.gov.bn/berita/nasional/pematuhan-perundangan-timbangan-sukatan-terus-diperkasa",
-      "source_id": "pelita_national",
-      "source_name": "Pelita Brunei 国内新闻",
-      "lang": "ms",
-      "raw_title": "Pematuhan perundangan timbangan, sukatan terus diperkasa",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-26T22:57:24+00:00",
-      "fetched_at": "2026-12-27T06:41:33.271273+00:00",
-      "category_hint": "mixed",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "经济：工业计量标准咨询会",
-      "summary": "经济部通过工业计量标准咨询会，了解工业计量工具使用情况及认证流程，解决工业界技术与操作难题。",
-      "importance": 4,
-      "tags_json": "[\"KEPI\", \"SDT\"]",
-      "shock_level": "medium",
-      "sentiment": "neutral",
-      "sentiment_score": 0.3,
-      "policy_flag": true,
-      "entities_json": "[\"KEPI\", \"SDT\"]",
-      "first_shown_date": "2026-12-27",
-      "body_text": "Siaran Akhbar dan Foto : Kementerian Ekonomi, Perdagangan dan Industri\n\nBANDAR SERI BEGAWAN, Sabtu, 26 Disember. - Kementerian Ekonomi, Perdagangan dan Industri (KEPI) melalui Unit Sukatan dan Timbangan (SDT) baru-baru ini telah mengadakan sesi konsultasi (engagement) bersama pihak industri bagi memahami dengan lebih lanjut mengenai alat-alat pengukuran yang digunakan dalam operasi perindustrian, amalan yang diguna pakai bagi pengesahan alat-alat pengukuran, dan cabaran teknikal dan operasi yang dihadapi oleh pihak industri.\n\nMelalui sesi konsultasi sedemikian, Unit SDT berhasrat untuk memperkukuh kerjasama dengan para peniaga dan pihak industri dalam menggalakkan pematuhan terhadap perundangan timbangan dan sukatan, serta memberi panduan berkaitan dengannya.\n\nSesi konsultasi yang dilaksanakan adalah usaha berterusan Unit SDT dalam melaksanakan kempen kesedaran ‘Sukatan Tepat, Perniagaan Adil’ (Measure Right, Fair Trade) yang telah dilancarkan pada November yang lalu.\n\nKempen tersebut bertujuan bagi meningkatkan kesedaran pihak industri dan para peniaga mengenai kepentingan menggunakan alat timbang dan sukat yang tepat dan telah disahkan bagi tujuan perdagangan, seterusnya menggalakkan pematuhan terhadap Akta Timbangan dan Sukatan, Penggal 151.\n\nPengukuran yang tepat adalah penting bagi memastikan perdagangan yang adil, melindungi kepentingan pembeli dan penjual serta meningkatkan keyakinan terhadap persekitaran perniagaan.\n\nAkta Timbangan dan Sukatan, Penggal 151 tidak terhad kepada alat timbang dan sukat yang lazim digunakan di premis-premis perniagaan runcit, tetapi juga turut merangkumi alat-alat pengukuran yang digunakan dalam aktiviti perindustrian dan komersial, termasuk meter aliran (flow meters), jambatan timbang (weighbridges), dispenser bahan api (fuel dispenser) dan ‘tank level gauges’ yang digunakan bagi tujuan perdagangan.\n\nSempena kempen kesedaran ‘Sukatan Tepat, Perniagaan Adil’, para peniaga dan pihak industri daripada pelbagai sektor, termasuk minyak dan gas, pembuatan, pembinaan, pertanian, logistik dan peruncitan, adalah digalakkan untuk menyemak dan mengisytiharkan alat-alat timbangan dan sukatan yang digunakan bagi tujuan perdagangan kepada Unit SDT sebelum 1 Januari 2027.\n\nBagi sebarang pertanyaan atau maklumat lanjut, para peniaga dan pihak industri boleh menghubungi Unit SDT melalui e-mel ‘sdt@meti.gov.bn’.",
-      "summary_basis": "fulltext",
-      "detail_zh": "[\"KEPI通过工业计量标准咨询会，了解工业计量工具使用情况及验证标准，旨在加强行业遵守计量法规的意识。\", \"咨询会是‘正确计量，公平贸易’宣传活动的一部分，旨在提高行业和商界对正确使用计量工具和认证的重要性认识。\", \"咨询会涵盖工业和商业活动中的计量工具，如流量计、称重桥、燃油泵和贸易计量液位计。\"]",
-      "resolved_url": "",
-      "body_zh": "新闻和照片：财政与经济部\n\n斯里巴加湾市，星期六，12月26日。- 财政与经济部（KEPI）通过计量和衡器单位（SDT）最近与工业界进行了咨询会议，以更深入地了解工业运营中使用的计量工具，验证计量工具的实践方法，以及工业界面临的技术和运营挑战。\n\n通过这样的咨询会议，计量和衡器单位希望加强与商界和工业界的合作，推动遵守计量和标准法规，并提供相关指导。\n\n此次咨询会议是计量和衡器单位持续进行的‘正确计量，公平贸易’（Measure Right, Fair Trade）宣传活动的一部分，该活动于上个月十一月启动。\n\n该宣传活动旨在提高工业界和商界对正确使用已批准用于贸易的衡器和标准的重要性认识，进而推动遵守《计量和标准法令》，第151号法令。\n\n正确的计量对于确保公平交易、保护买卖双方的利益以及增强商业环境的信心至关重要。\n\n《计量法》第151条不适用于通常在零售场所使用的衡器和测量仪器，但也包括工业和商业活动中使用的测量设备，包括流量计、称重桥、燃油加油机和用于贸易目的的油罐液位计。\n\n为配合“准确计量，公平贸易”宣传活动，来自多个行业的商家和工业界人士，包括石油和天然气、制造、建筑、农业、物流和零售业，被鼓励在2027年1月1日前检查并申报用于贸易目的的衡器和测量仪器给SDT单位。\n\n如有任何问题或需要更多信息，商家和工业界人士可通过电子邮件“sdt@meti.gov.bn”联系SDT单位。",
-      "tags": [
-        "KEPI",
-        "SDT"
-      ],
-      "entities": [
-        "KEPI",
-        "SDT"
-      ],
-      "detail_points": [
-        "KEPI通过工业计量标准咨询会，了解工业计量工具使用情况及验证标准，旨在加强行业遵守计量法规的意识。",
-        "咨询会是‘正确计量，公平贸易’宣传活动的一部分，旨在提高行业和商界对正确使用计量工具和认证的重要性认识。",
-        "咨询会涵盖工业和商业活动中的计量工具，如流量计、称重桥、燃油泵和贸易计量液位计。"
-      ],
-      "direct_url": "https://www.pelitabrunei.gov.bn/berita/nasional/pematuhan-perundangan-timbangan-sukatan-terus-diperkasa",
-      "related_sources": [
-        {
-          "source_name": "Pelita Brunei 国内新闻",
-          "url": "https://www.pelitabrunei.gov.bn/berita/nasional/pematuhan-perundangan-timbangan-sukatan-terus-diperkasa"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "e7c58e75e3b4d26c"
-      ],
-      "local_image": ""
-    },
-    {
-      "id": "9586f8f13b5c3caa",
-      "url": "https://www.pelitabrunei.gov.bn/berita/nasional/siri-baharu-keluarga-mata-wang-nbd-terima-pengiktirafan-antarabangsa",
-      "source_id": "pelita_national",
-      "source_name": "Pelita Brunei 国内新闻",
-      "lang": "ms",
-      "raw_title": "Siri Baharu Keluarga Mata Wang NBD terima pengiktirafan antarabangsa",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-26T22:42:04+00:00",
-      "fetched_at": "2026-12-27T06:41:33.271273+00:00",
-      "category_hint": "mixed",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "经济：文莱货币新系列获国际认可",
-      "summary": "文莱中央银行新货币系列获亚洲高安全印刷2026年大会颁发最佳新货币系列奖，表彰其设计、技术与安全特征。",
-      "importance": 4,
-      "tags_json": "[\"BDCB\", \"NBD\"]",
-      "shock_level": "medium",
-      "sentiment": "positive",
-      "sentiment_score": 0.7,
-      "policy_flag": true,
-      "entities_json": "[\"BDCB\", \"NBD\"]",
-      "first_shown_date": "2026-12-27",
-      "body_text": "Siaran Akhbar : Brunei Darussalam Central Bank\n\nBANDAR SERI BEGAWAN, Sabtu, 26 Disember. – Brunei Darussalam Central Bank (BDCB) sukacita mengongsikan bahawa Siri Baharu Keluarga Mata Wang Negara Brunei Darussalam (NBD) telah menerima anugerah Best New Banknote Series di persidangan High Security Printing™ Asia 2026.\n\nAnugerah tersebut mengiktiraf kecemerlangan dari segi reka bentuk visual, inovasi teknikal dan ciri-ciri keselamatan serta penerapan identiti kebangsaan dan warisan budaya dalam reka bentuk mata wang.\n\nBDCB dan National Bank of Kazakhstan masing-masing telah menerima anugerah bagi kategori tersebut.\n\nPengiktirafan di peringkat antarabangsa berkenaan merupakan satu pencapaian yang signifikan bagi NBD, sekali gus mencerminkan usaha berterusan dalam menerapkan amalan terbaik industri serta komitmen dalam membangunkan mata wang yang moden, selamat dan inovatif.\n\nPersidangan High Security Printing™ Asia 2026, anjuran Reconnaissance International, telah berlangsung di Hong Kong pada 30 November hingga 2 Disember 2026.\n\nPersidangan tahunan tersebut merupakan wadah di peringkat antarabangsa yang menghimpunkan bank-bank pusat, agensi-agensi kerajaan dan pakar-pakar industri untuk membincangkan trend terkini dan kemajuan dalam aspek reka bentuk mata wang, pencetakan dokumen keselamatan serta teknologi pencegahan pemalsuan.\n\nSiri Baharu Keluarga Mata Wang NBD, yang telah diedarkan kepada orang ramai pada 9 Mac 2026, merangkumi lima denominasi, iaitu BND1, BND5, BND10, BND100 dan BND500. Siri baharu berkenaan menandakan satu perkembangan signifikan dalam evolusi mata wang negara dengan ciri-ciri keselamatan yang dipertingkatkan, reka bentuk baharu yang mengetengahkan mercu tanda dan warisan budaya negara, serta penambahbaikan ciri-ciri bagi memudahkan golongan yang mempunyai masalah penglihatan mengenal pasti denominasi mata wang yang berbeza.\n\nBDCB akan terus komited dalam menjaga integriti dan kualiti mata wang NBD, di samping mengikuti perkembangan teknologi dan memenuhi keperluan orang ramai yang sentiasa berubah bagi mengukuhkan lagi keyakinan terhadap mata wang negara.\n\nUntuk maklumat lanjut, orang ramai bolehlah melayari laman sesawang BDCB di www.bdcb.gov.bn atau mengikuti akaun Instagram rasmi BDCB di @centralbank.brunei.",
-      "summary_basis": "fulltext",
-      "detail_zh": "[\"BDCB的新货币系列NBD在High Security Printing™ Asia 2026获得最佳新钞票系列奖。\", \"该奖项认可了新钞票系列在视觉设计、技术创新、安全特征以及融入国家身份和文化方面的成就。\", \"BDCB和哈萨克斯坦国家银行共同获得该奖项，体现了BDCB在应用行业最佳实践和建立现代、安全和创新货币方面的持续努力。\"]",
-      "resolved_url": "",
-      "body_zh": "文莱达鲁萨兰中央银行公告：文莱达鲁萨兰中央银行（BDCB）高兴地宣布，文莱国家货币新系列（NBD）荣获2026年高安全印刷™亚洲大会最佳新钞票系列奖。\n\n斯里巴加湾市，2026年12月26日。——BDCB和哈萨克斯坦国家银行分别在该类别中获奖，表彰其在视觉设计、技术创新、安全特征以及在钞票设计中融入国家身份和文化遗产方面的卓越表现。\n\n这一国际认可是对NBD的显著成就，反映了BDCB持续努力采用行业最佳实践以及致力于建设现代、安全和创新货币的承诺。\n\n2026年高安全印刷™亚洲大会由国际侦察公司主办，于2026年11月30日至12月2日在香港举行。\n\n年度会议是一个国际平台，汇聚中央银行、政府机构和行业专家，讨论货币设计趋势、安全文档印刷以及防伪技术的进步。\n\n2026年3月9日发行的新一轮NBD货币系列包括五种面额，分别为BND1、BND5、BND10、BND100和BND500。这一新系列标志着国家货币在提升安全特征、采用新的货币设计以突出国家标志和文化遗产以及改进特征以方便视力障碍者识别不同面额方面的重要进展。\n\n文莱达鲁萨兰中央银行将继续致力于维护NBD货币的完整性和质量，紧跟技术发展并满足不断变化的公众需求，以增强对国家货币的信心。\n\n欲了解更多信息，公众可以访问文莱达鲁萨兰中央银行的官方网站www.bdcb.gov.bn，或关注其官方Instagram账号@centralbank.brunei。",
-      "tags": [
-        "BDCB",
-        "NBD"
-      ],
-      "entities": [
-        "BDCB",
-        "NBD"
-      ],
-      "detail_points": [
-        "BDCB的新货币系列NBD在High Security Printing™ Asia 2026获得最佳新钞票系列奖。",
-        "该奖项认可了新钞票系列在视觉设计、技术创新、安全特征以及融入国家身份和文化方面的成就。",
-        "BDCB和哈萨克斯坦国家银行共同获得该奖项，体现了BDCB在应用行业最佳实践和建立现代、安全和创新货币方面的持续努力。"
-      ],
-      "direct_url": "https://www.pelitabrunei.gov.bn/berita/nasional/siri-baharu-keluarga-mata-wang-nbd-terima-pengiktirafan-antarabangsa",
-      "related_sources": [
-        {
-          "source_name": "Pelita Brunei 国内新闻",
-          "url": "https://www.pelitabrunei.gov.bn/berita/nasional/siri-baharu-keluarga-mata-wang-nbd-terima-pengiktirafan-antarabangsa"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "9586f8f13b5c3caa"
-      ],
-      "local_image": ""
-    },
-    {
-      "id": "3a8cb810f877c598",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcFR5Q0pUTld4N1NGa3JkVEpQSklfUTVOczdlWHZsOWQyTkp2LWNjV2o5aWkybHFqWDRXR01wT3YzUTdQQ0VHOXFwa1V0dm5rZ185TUw4Q3k2bXowcm5YbzdlVmNONkVVOG5iUUdwWGFBR3dIN0ViNWpsV3hCQjE5OQ?oc=5",
-      "source_id": "gnews_en_macro",
-      "source_name": "The 420.in",
-      "lang": "en",
-      "raw_title": "Brunei Puts Financial Institutions on Alert as Global Cyber Threats Rise",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-26T18:21:20+00:00",
-      "fetched_at": "2026-12-27T06:41:33.271273+00:00",
-      "category_hint": "economy",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "文莱金融机构警惕全球网络安全威胁",
-      "summary": "文莱金融机构被警告注意全球网络安全威胁的增加。",
-      "importance": 4,
-      "tags_json": "[\"文莱金融机构\", \"全球网络安全威胁\"]",
-      "shock_level": "medium",
-      "sentiment": "neutral",
-      "sentiment_score": 0.4,
-      "policy_flag": true,
-      "entities_json": "[\"文莱金融机构\", \"全球网络安全威胁\"]",
-      "first_shown_date": "2026-12-27",
-      "body_text": "A growing wave of cyberattacks targeting financial institutions across the world has prompted Brunei to strengthen its banking security measures. The country’s central bank has directed financial institutions to review their cybersecurity arrangements and improve their preparedness against emerging digital threats.\n\nThe Brunei Darussalam Central Bank (BDCB) has also warned that additional security measures could temporarily affect access to certain banking services. However, the regulator has not disclosed any confirmed breach affecting a domestic financial institution.\n\nThe move comes as banks across Asia face increasing pressure to protect customer information, prevent unauthorised transactions and maintain uninterrupted digital services.\n\nAlgoritha, a CERT-In-Empanelled Auditor, Strengthens India’s Cyber Resilience Across 40 Cybersecurity Domains\n\nIn an official statement issued on December 24, the central bank said it was monitoring cybersecurity developments across the region and internationally.\n\nFinancial institutions have been asked to examine their existing security arrangements and strengthen their ability to respond to cyber incidents. Payment system operators must also prepare for increased transaction volumes during the festive season.\n\nPeriods of heavy financial activity can place additional pressure on digital infrastructure. Millions of legitimate transactions may take place within a short period, making suspicious activity more difficult to distinguish from normal customer behaviour.\n\nThe regulator is coordinating its efforts with Cyber Security Brunei and the Royal Brunei Police Force’s Anti-Scam Centre.\n\nFinancial institutions have also been reminded to promptly inform the relevant authorities when cybersecurity incidents are detected. Early reporting can help prevent a security problem at one institution from becoming a wider financial sector crisis.\n\nFor customers, one of the most important aspects of the advisory concerns possible interruptions to banking services.\n\nWhen suspicious activity is detected, financial institutions may temporarily restrict certain digital functions while security teams investigate. These precautions can affect mobile banking, online transfers and other payment facilities.\n\nSuch interruptions do not necessarily mean that customers’ money has been stolen or that personal information has been compromised.\n\nA temporary suspension can allow security teams to examine transaction records, identify affected systems and prevent additional damage.\n\nThe central bank has advised financial institutions to activate alternative arrangements whenever required. These arrangements form part of what is known as a business continuity plan.\n\nSimply put, a business continuity plan helps an organisation continue essential operations even when its normal systems become unavailable.\n\nBanks have also been asked to keep customers informed about interruptions and available alternatives.\n\nBrunei’s intervention comes at a time when several Indian financial institutions are dealing with cybersecurity concerns of their own.\n\nRecent reporting",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "https://the420.in/brunei-central-bank-cybersecurity-financial-sector-alert/",
-      "body_zh": "全球范围内针对金融机构的网络攻击日益增多，促使文莱加强其银行业安全措施。文莱达鲁萨兰中央银行（BDCB）已指示金融机构审查其网络安全安排，并提高对新兴数字威胁的应对准备。\n\n文莱达鲁萨兰中央银行还警告称，额外的安全措施可能会暂时影响某些银行服务的访问。然而，监管机构尚未披露任何确认的国内金融机构安全漏洞事件。\n\n此举正值亚洲各银行面临越来越大的压力，需要保护客户信息、防止未经授权的交易并保持不间断的数字服务。\n\nAlgorithia，一家CERT-In注册审计机构，加强了印度在40个网络安全领域的网络韧性。\n\n据中央银行于12月24日发布的官方声明，该行正在监控该地区和国际上的网络安全发展动态。\n\n金融机构被要求审查现有的安全安排，并增强应对网络安全事件的能力。支付系统运营商还必须为节日期间交易量的增加做好准备。\n\n在金融活动频繁期间，会对数字基础设施造成额外压力。短时间内可能会发生数百万笔合法交易，使得可疑活动更难与正常客户行为区分开来。\n\n监管机构正与网络安全文莱和皇家文莱警察部队的反诈骗中心协调努力。\n\n金融机构还被提醒，一旦发现网络安全事件，应及时通知相关当局。早期报告有助于防止一家机构的安全问题演变成整个金融行业的危机。\n\n对于客户而言，建议中的最重要方面之一是可能对银行服务造成的中断。\n\n当检测到可疑活动时，金融机构可能会暂时限制某些数字功能，以便安全团队进行调查。这些预防措施可能会影响移动银行、在线转账和其他支付设施。\n\n这些中断并不一定意味着客户的资金被盗或个人信息被泄露。",
-      "tags": [
-        "文莱金融机构",
-        "全球网络安全威胁"
-      ],
-      "entities": [
-        "文莱金融机构",
-        "全球网络安全威胁"
-      ],
-      "detail_points": [
-        "文莱中央银行要求金融机构审查网络安全措施，提高应对新兴数字威胁的能力。",
-        "监管机构未披露任何国内金融机构的网络安全漏洞。",
-        "金融机构需加强应对网络事件的能力，并为节日期间增加交易量做准备。",
-        "监管机构正与文莱网络安全机构和皇家警察反诈骗中心合作。"
-      ],
-      "direct_url": "https://the420.in/brunei-central-bank-cybersecurity-financial-sector-alert/",
-      "related_sources": [
-        {
-          "source_name": "The 420.in",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcFR5Q0pUTld4N1NGa3JkVEpQSklfUTVOczdlWHZsOWQyTkp2LWNjV2o5aWkybHFqWDRXR01wT3YzUTdQQ0VHOXFwa1V0dm5rZ185TUw4Q3k2bXowcm5YbzdlVmNONkVVOG5iUUdwWGFBR3dIN0ViNWpsV3hCQjE5OQ?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "3a8cb810f877c598"
-      ],
-      "publisher_time": "2026-12-27T02:21:20+08:00",
-      "local_image": ""
-    },
-    {
-      "id": "a02e430931bc21a8",
-      "url": "https://www.pelitabrunei.gov.bn/berita/nasional/inisiatif-back-school-menyokong-keperluan-pendidikan-anak-anak-rs",
-      "source_id": "pelita_national",
-      "source_name": "Pelita Brunei 国内新闻",
-      "lang": "ms",
-      "raw_title": "Inisiatif Back to School menyokong keperluan pendidikan anak-anak RS",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-26T22:40:58+00:00",
-      "fetched_at": "2026-12-27T06:41:33.271273+00:00",
-      "category_hint": "mixed",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "society",
-      "title": "社会：Back to School计划支持RS儿童教育",
-      "summary": "AFSA启动Back to School计划，为RS儿童提供学习用品，减轻家庭经济负担。",
-      "importance": 4,
-      "tags_json": "[\"AFSA\", \"RS\"]",
-      "shock_level": "low",
-      "sentiment": "positive",
-      "sentiment_score": 0.6,
-      "policy_flag": false,
-      "entities_json": "[\"AFSA\", \"RS\"]",
-      "first_shown_date": "2026-12-27",
-      "body_text": "Siaran Akhbar dan Foto : Persatuan Aftercare Support Association\n\nBANDAR SERI BEGAWAN, Sabtu, 26 Disember. - Dalam usaha berterusan untuk menjaga kebajikan Rakan Seliaan (RS) dan keluarga mereka, Persatuan Aftercare Support Association (AFSA) telah melaksanakan inisiatif Back to School bagi menyokong keperluan pendidikan anak-anak RS.\n\nSeramai 10 orang anak RS menerima sumbangan berupa baucar Back to School dalam majlis penyampaian yang diadakan pada Jumaat, 25 Disember 2026, bertempat di Pejabat AFSA.\n\nInisiatif ini bertujuan membantu meringankan beban kewangan keluarga RS dalam menyediakan barangan keperluan persekolahan anak-anak mereka menjelang sesi persekolahan tahun 2027.\n\nSumbangan tersebut diharap dapat memberikan dorongan dan motivasi kepada anak-anak RS untuk memulakan sesi persekolahan baharu dengan penuh keyakinan dan semangat.\n\nInisiatif ini mencerminkan komitmen Persatuan AFSA dalam memperkukuh kesejahteraan RS dan keluarga mereka, khususnya dalam aspek kebajikan dan pendidikan.\n\nTurut hadir, Yang Dipertua Persatuan AFSA, Dayang Hajah Juhana binti Haji Mohd. Jaya, serta ahli-ahli persatuan.",
-      "summary_basis": "fulltext",
-      "detail_zh": "[\"AFSA启动Back to School计划，支持RS儿童的教育需求。\", \"10名RS儿童获得Back to School包，旨在减轻家庭的经济负担，帮助他们准备新学年。\", \"该计划体现了AFSA致力于提高RS及其家庭的生活质量，特别是在教育方面。\"]",
-      "resolved_url": "",
-      "body_zh": "文莱新闻与照片：文莱关怀支援协会\n\n斯里巴加湾市，2026年12月26日星期六。- 为了持续维护关怀伙伴（RS）及其家庭的福祉，文莱关怀支援协会（AFSA）实施了“重返校园”计划，以支持RS儿童的教育需求。\n\n12月25日星期五举行的捐赠仪式上，10名RS儿童收到了“重返校园”礼包。\n\n该计划旨在减轻RS家庭的经济负担，为他们的孩子准备2027学年的学习用品。\n\n这些捐赠希望能激励RS儿童满怀信心和热情地开始新学年。\n\n该计划体现了文莱关怀支援协会致力于加强RS及其家庭福祉，特别是在福利和教育方面。\n\n出席的还有AFSA联合会主席丹雅哈贾朱哈娜·布哈吉亚·莫哈亚女士以及联合会成员。",
-      "tags": [
-        "AFSA",
-        "RS"
-      ],
-      "entities": [
-        "AFSA",
-        "RS"
-      ],
-      "detail_points": [
-        "AFSA启动Back to School计划，支持RS儿童的教育需求。",
-        "10名RS儿童获得Back to School包，旨在减轻家庭的经济负担，帮助他们准备新学年。",
-        "该计划体现了AFSA致力于提高RS及其家庭的生活质量，特别是在教育方面。"
-      ],
-      "direct_url": "https://www.pelitabrunei.gov.bn/berita/nasional/inisiatif-back-school-menyokong-keperluan-pendidikan-anak-anak-rs",
-      "related_sources": [
-        {
-          "source_name": "Pelita Brunei 国内新闻",
-          "url": "https://www.pelitabrunei.gov.bn/berita/nasional/inisiatif-back-school-menyokong-keperluan-pendidikan-anak-anak-rs"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "a02e430931bc21a8"
-      ],
-      "local_image": ""
-    },
-    {
-      "id": "0ab8b5b1b3d2f69c",
-      "url": "https://www.pelitabrunei.gov.bn/berita/nasional/kelengkapan-persekolahan-anak-anak-diberi-keutamaan",
-      "source_id": "pelita_national",
-      "source_name": "Pelita Brunei 国内新闻",
-      "lang": "ms",
-      "raw_title": "Kelengkapan persekolahan anak-anak diberi keutamaan",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-26T22:38:22+00:00",
-      "fetched_at": "2026-12-27T06:41:33.271273+00:00",
-      "category_hint": "mixed",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "society",
-      "title": "经济：2027学年开学准备",
-      "summary": "家长开始为2027学年开学准备，购买学生所需的学习用品，如校服、鞋子、书包、书籍和文具等。",
-      "importance": 4,
-      "tags_json": "[\"社会\"]",
-      "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.4,
-      "policy_flag": false,
-      "entities_json": "[]",
-      "first_shown_date": "2026-12-27",
-      "body_text": "SALAMBIGAR, Sabtu, 26 Disember. – Menjelang pembukaan sesi persekolahan baharu bagi tahun 2027, ibu bapa mula membuat persiapan awal dengan melengkapkan pelbagai keperluan asas anak-anak bagi memastikan mereka bersedia untuk kembali ke sekolah.\n\nSesi persekolahan bagi tahun 2027 dijadualkan bermula pada 4 Januari dan tinjauan Pelita Brunei ke beberapa buah kedai yang menjual kelengkapan persekolahan mendapati ibu bapa mula mengunjungi premis berkenaan bagi mendapatkan keperluan sekolah anak-anak.\n\nAntara persiapan yang dilakukan termasuk membeli pakaian seragam sekolah, kasut, stoking, beg sekolah, buku serta alat tulis. Selain membeli pakaian seragam yang sedia dijual di kedai, terdapat juga ibu bapa yang memilih untuk mendapatkan khidmat jahitan dan potongan pakaian mengikut ukuran anak-anak masing-masing.\n\nWalau bagaimanapun, pembelian pakaian seragam yang siap tersedia di kedai turut menjadi pilihan sesetengah ibu bapa kerana lebih mudah dan menjimatkan masa serta kos berbanding mendapatkan khidmat jahitan atau potongan khas. Pilihan tersebut juga membolehkan pakaian diperoleh dengan segera tanpa perlu menunggu proses jahitan disiapkan.\n\nTinjauan turut mendapati sebahagian ibu bapa memilih untuk membeli barangan sekolah secara berperingkat dan lebih awal bagi mengelakkan kesesakan di kedai, selain membantu mengawal perbelanjaan, khususnya bagi keluarga yang mempunyai lebih daripada seorang anak bersekolah.\n\nAwang Muhammad Saifol Hazmi bin Haji Rosman ketika ditemui berkata, pembelian secara berperingkat memberi ruang kepada ibu bapa untuk merancang kewangan dengan lebih baik dalam tempoh yang lebih panjang.\n\n“Biasanya kasut dan pakaian seragam menjadi keutamaan. Saya lebih selesa buat persiapan awal untuk mengelakkan kesesakan.\n\n“Keperluan sekolah anak-anak lazimnya dibeli secara berperingkat mengikut keutamaan,” ujarnya.\n\nDalam pada itu, beliau turut berpendapat bahawa pembelian pakaian seragam yang siap tersedia di kedai lebih memudahkan urusan persiapan persekolahan kerana ibu bapa tidak perlu menunggu proses jahitan, sekali gus menjimatkan masa.\n\nSementara itu, pihak kedai turut melihat peningkatan jumlah pembeli yang mendapatkan kelengkapan persekolahan, khususnya selepas penerimaan gaji dan bonus hujung tahun. Keadaan tersebut dijangka menyumbang kepada pertambahan jumlah pengunjung ke kedai-kedai berkenaan dalam tempoh beberapa hari menjelang pembukaan sesi persekolahan.\n\nJumlah pembeli juga dijangka terus meningkat apabila sekolah mula dibuka berikutan masih terdapat ibu bapa yang perlu melengkapkan baki keperluan persekolahan anak-anak. Hal ini kerana setiap pelajar mempunyai senarai keperluan persekolahan yang berbeza mengikut peringkat dan tahun pengajian masing-masing.\n\nJusteru, ibu bapa perlu memastikan segala kelengkapan yang diperlukan mencukupi agar anak-anak dapat memulakan sesi persekolahan dengan lebih selesa dan teratur.\n\nSecara keseluruhannya, persiapan awal dan perancangan perbelanjaan yang teratur amat penting bagi membantu ibu bapa memenuhi keperluan persekolahan anak-anak tanpa perlu membuat pembelian secara tergesa-gesa. Langkah tersebut juga dapat mengelakkan kesesakan pada saat akhir, di samping memastikan anak",
-      "summary_basis": "fulltext",
-      "detail_zh": "[\"开学准备：2027学年开学准备正在进行，家长开始为孩子购买学习用品和校服，部分家长选择现成校服以节省时间和成本。\", \"开学时间：2027学年开学时间为1月4日。\", \"市场影响：家长分批购买学习用品以避免拥挤，有助于控制家庭开支。\"]",
-      "resolved_url": "",
-      "body_zh": "萨拉马比加尔，星期六，12月26日。——随着2027学年新学期开学临近，家长们开始着手准备，为孩子们补充各种基本用品，确保他们能够准备好重返校园。\n\n2027学年的开学日期定于1月4日，检查团走访了销售学习用品的一些商店，发现家长们已经开始前往相关店铺为孩子们购买学习用品。\n\n家长们所做的准备工作包括购买校服、鞋子、袜子、书包、书籍以及文具。除了购买现成出售的校服，还有一些家长选择根据孩子的尺寸定制校服。\n\n然而，购买现成的校服也成为一些家长的选择，因为这种方式更方便且节省时间和费用，相比定制或特别裁剪，这种方式可以立即获得校服，无需等待裁剪过程准备就绪。\n\n检查还发现，部分家长选择分批、提前购买学习用品，以避免商店人满为患，同时也有助于控制开支，特别是对于有多名孩子上学的家庭而言。\n\n穆罕穆德·赛弗尔·哈兹米·本·罗斯曼王子在接受采访时说，分批购买有助于家长在更长的时间内更好地规划财务。\n\n“通常鞋子和校服是重点。我更倾向于提前准备，以避免开学时的拥挤。”\n\n“孩子们的学习用品通常会按重要性分批购买。””，他说。\n\n此外，他还认为，现成校服的购买更容易准备开学事宜，因为家长无需等待缝制过程，从而节省时间。”\n\n与此同时，商店也注意到购买学习用品的顾客数量增加，尤其是在年终奖金发放之后。预计这种状况将在开学前的几天内导致相关商店的顾客数量增加。”\n\n随着学校陆续开学，购买人数还将继续增加，因为仍有家长需要补充孩子的其他学习用品。因为每个学生根据年级和学年不同，所需的学习用品清单也各不相同。”\n\n因此，家长需要确保所有必需品都已准备齐全，以便孩子们能够顺利开始新学期。”",
-      "tags": [
-        "社会"
-      ],
-      "entities": [],
-      "detail_points": [
-        "开学准备：2027学年开学准备正在进行，家长开始为孩子购买学习用品和校服，部分家长选择现成校服以节省时间和成本。",
-        "开学时间：2027学年开学时间为1月4日。",
-        "市场影响：家长分批购买学习用品以避免拥挤，有助于控制家庭开支。"
-      ],
-      "direct_url": "https://www.pelitabrunei.gov.bn/berita/nasional/kelengkapan-persekolahan-anak-anak-diberi-keutamaan",
-      "related_sources": [
-        {
-          "source_name": "Pelita Brunei 国内新闻",
-          "url": "https://www.pelitabrunei.gov.bn/berita/nasional/kelengkapan-persekolahan-anak-anak-diberi-keutamaan"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "0ab8b5b1b3d2f69c"
-      ],
-      "local_image": ""
-    },
-    {
-      "id": "ecf621f584eb2f31",
-      "url": "https://www.pelitabrunei.gov.bn/berita/nasional/bengkel-ai-bantu-peserta-kuasai-kemahiran-prompt-pemasaran-media",
-      "source_id": "pelita_national",
-      "source_name": "Pelita Brunei 国内新闻",
-      "lang": "ms",
-      "raw_title": "Bengkel AI bantu peserta kuasai kemahiran ‘prompt’, pemasaran media",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-26T22:36:16+00:00",
-      "fetched_at": "2026-12-27T06:41:33.271273+00:00",
-      "category_hint": "mixed",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "AI工作坊助力参与者掌握AI技能和媒体营销",
-      "summary": "23名参与者参加了由Orca AI举办的AI工作坊，旨在让参与者了解日常生活和媒体营销中AI的使用方法。",
-      "importance": 4,
-      "tags_json": "[\"Orca AI\", \"AI工作坊\"]",
-      "shock_level": "low",
-      "sentiment": "positive",
-      "sentiment_score": 0.5,
-      "policy_flag": false,
-      "entities_json": "[\"Orca AI\", \"AI工作坊\", \"The Space, Knowledge Hub (KHub)\"]",
-      "first_shown_date": "2026-12-27",
-      "body_text": "BERAKAS, Sabtu, 26 Disember. - Seramai 23 peserta menyertai bengkel bertemakan Kecerdasan Buatan (AI) yang diadakan petang tadi, bertempat di The Space, Knowledge Hub (KHub), Anggerek Desa, di sini.\n\nBengkel tersebut dianjurkan oleh Orca AI, dengan matlamat untuk memberi pendedahan praktikal kepada peserta tentang penggunaan AI dalam kehidupan seharian dan pemasaran media.\n\nAtur cara dimulakan dengan sesi perkenalan yang membolehkan peserta menyertai kumpulan kerja WhatsApp dan duduk dalam kumpulan masing-masing. Peserta turut diperkenalkan kepada Orca AI serta matlamat bengkel, diikuti dengan sesi perkenalan diri.\n\nSeterusnya, satu sesi Slido dijalankan dengan peserta mengimbas kod QR untuk menyertai. Tiga soalan dikemukakan, iaitu Apakah satu perkara yang ingin dilakukan dengan AI, Apakah yang menghalang mereka daripada mencubanya, dan Apakah yang ingin ditunjukkan atau dijelaskan pada bengkel seterusnya.\n\nPeserta kemudiannya mempelajari tentang teknik prompting, termasuk anatomi prompt yang baik serta peranan dan tahap AI yang berbeza.\n\nDemonstrasi prompt menggunakan suara dan pelbagai input turut ditunjukkan, dengan salah satu jawapan daripada Slido digunakan sebagai contoh.\n\nSelepas rehat ringkas dan sesi soal jawab, peserta beralih kepada latihan lembaran kerja dan sesi kumpulan. Setiap kumpulan diberi tugas untuk menulis dan menguji satu prompt, kemudian memperbaikinya selepas menilai output yang dihasilkan. Kumpulan turut diminta berkongsi hasil kerja mereka dalam kumpulan kerja.\n\nMajlis ditutup dengan jemputan kepada peserta untuk berkongsi lembaran kerja, prompt atau klip dalam kumpulan kerja WhatsApp. Peserta yang berjaya menghasilkan hasil seperti klip dan infografik melalui lembaran kerja layak menerima sijil.",
-      "summary_basis": "fulltext",
-      "detail_zh": "[\"AI工作坊：23人参加Orca AI主办的AI工作坊，学习AI在日常生活和媒体营销中的应用。\", \"活动内容：工作坊包括介绍、自我介绍、Slido互动、技术讲解、练习和分享环节。\", \"技能提升：参与者学习了prompt技术及其应用，有助于提高AI使用技能。\"]",
-      "resolved_url": "",
-      "body_zh": "贝拉卡斯，周六，26日12月。- 23名参与者参加了今天晚上在斯里巴加湾市安格雷克村知识枢纽（KHub）的The Space举办的主题为人工智能（AI）的工作坊。\n\n该工作坊由Orca AI主办，旨在向参与者介绍如何在日常生活中以及媒体营销中使用人工智能。\n\n活动开始时，参与者被分成小组，并加入了一个WhatsApp群组，随后进行了自我介绍。参与者还了解了Orca AI及其工作坊的目标。\n\n随后，进行了一个Slido环节，参与者扫描二维码加入。提出了三个问题：一是他们想用人工智能做什么，二是阻碍他们尝试的因素是什么，三是他们希望在接下来的工作坊中展示或解释什么。\n\n接着，参与者学习了提示技术，包括良好的提示结构以及不同阶段和角色的人工智能。\n\n还演示了使用语音和多种输入的提示示例，并使用了Slido中的一个回答作为示例。\n\n短暂休息和问答环节后，参与者转向了练习文档和小组讨论。每个小组被分配任务编写并测试一个提示，然后在评估生成的输出后对其进行改进。小组还被要求在 WhatsApp 工作组中分享他们的工作成果。\n\n会议以邀请参与者在 WhatsApp 工作组中分享他们的练习文档、提示或剪辑作为结束。成功通过练习文档生成剪辑和信息图表的参与者将获得证书。",
-      "tags": [
-        "Orca AI",
-        "AI工作坊"
-      ],
-      "entities": [
-        "Orca AI",
-        "AI工作坊",
-        "The Space, Knowledge Hub (KHub)"
-      ],
-      "detail_points": [
-        "AI工作坊：23人参加Orca AI主办的AI工作坊，学习AI在日常生活和媒体营销中的应用。",
-        "活动内容：工作坊包括介绍、自我介绍、Slido互动、技术讲解、练习和分享环节。",
-        "技能提升：参与者学习了prompt技术及其应用，有助于提高AI使用技能。"
-      ],
-      "direct_url": "https://www.pelitabrunei.gov.bn/berita/nasional/bengkel-ai-bantu-peserta-kuasai-kemahiran-prompt-pemasaran-media",
-      "related_sources": [
-        {
-          "source_name": "Pelita Brunei 国内新闻",
-          "url": "https://www.pelitabrunei.gov.bn/berita/nasional/bengkel-ai-bantu-peserta-kuasai-kemahiran-prompt-pemasaran-media"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "ecf621f584eb2f31"
-      ],
-      "local_image": ""
-    },
-    {
-      "id": "be78a550f2270a83",
-      "url": "https://www.pelitabrunei.gov.bn/berita/nasional/pewaris-seni-tradisi-kekalkan-warisan-pembuatan-kikik-brunei",
-      "source_id": "pelita_national",
-      "source_name": "Pelita Brunei 国内新闻",
-      "lang": "ms",
-      "raw_title": "Pewaris seni tradisi kekalkan warisan pembuatan kikik Brunei",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-26T22:34:19+00:00",
-      "fetched_at": "2026-12-27T06:41:33.271273+00:00",
-      "category_hint": "mixed",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "culture",
-      "title": "传统艺术遗产的传承：Kikik游戏",
-      "summary": "Kikik游戏作为一种传统游戏，尽管面临现代化和科技的冲击，仍然在社区中保持其文化价值。",
-      "importance": 4,
-      "tags_json": "[\"Kikik游戏\", \"传统艺术遗产\"]",
-      "shock_level": "low",
-      "sentiment": "positive",
-      "sentiment_score": 0.6,
-      "policy_flag": false,
-      "entities_json": "[\"Kikik游戏\", \"传统艺术遗产\"]",
-      "first_shown_date": "2026-12-27",
-      "body_text": "Oleh : Wan Mohamad Sahran Wan Ahmadi\n\nBANDAR SERI BEGAWAN, Sabtu, 26 Disember. – Di sebalik arus kemodenan dan kepesatan teknologi masa kini, permainan tradisional terus mempunyai nilai tersendiri sebagai warisan budaya yang wajar dipelihara agar tidak ditelan zaman.\n\nAntara warisan permainan tradisional yang masih mendapat tempat dalam kalangan masyarakat ialah permainan kikik, yang bukan sahaja mencerminkan kreativiti masyarakat Brunei sejak dahulu, malah menjadi sebahagian daripada kenangan zaman kanak-kanak yang penuh nostalgia.\n\nBagi Awang Mohammad Azizan bin Azman, 33 tahun, dari Kampung Peramu, Kampong Ayer, minat terhadap seni pembuatan kikik bukan sekadar hobi, bahkan menjadi sumber pendapatan di samping usaha mengekalkan warisan tradisi Negara Brunei Darussalam (NBD).\n\nMenurutnya, minat menghasilkan kikik mula timbul sejak berusia 12 tahun, hasil daripada kebiasaannya memerhatikan ayah dan neneknya membuat permainan tradisional tersebut.\n\nBermula dengan hanya melihat dan mempelajari teknik pembuatannya, minat tersebut semakin berkembang sehingga beliau memberanikan diri untuk mencuba menghasilkan kikik sendiri. Pengalaman dan kemahiran yang dipupuk sejak kecil akhirnya membolehkan beliau menghasilkan pelbagai bentuk kikik tradisional Brunei yang terus diminati sehingga kini.\n\nJelasnya lagi, antara jenis kikik yang dihasilkan termasuk Kikik Jangkang, Kikik Lasik, Kikik Bilis, Kikik Jelama dan Kikik Biasa. Selain bentuk kikik, kepelbagaian turut dapat dilihat melalui jenis ragi atau reka bentuk rangka kikik seperti Ragi Kandang, Ragi Brunei, Ragi Serbang, Ragi Rabung, Ragi Pangkah dan Ragi Kapit, serta beberapa jenis lainnya.\n\nDari segi bahan pembuatan katanya lagi, temiang atau buluh yang diperoleh dari hutan menjadi bahan utama bagi membentuk rangka kikik, manakala benang dan gam pula diperoleh dari kedai.\n\nMenurut Awang Mohammad Azizan, proses menghasilkan kikik memerlukan ketelitian, khususnya dalam memastikan sukatan dan pembentukan rangka berada pada ukuran yang bersesuaian.\n\nSetiap bahagian katanya lagi, perlu diraut dengan kemas dan seimbang, manakala ukuran serta kedudukan benang perlu ditentukan dengan tepat bagi membentuk rangka kikik menyerupai anak panah sebelum disiapkan menjadi sebuah kikik yang sempurna.\n\nMengulas mengenai makna permainan kikik dalam kehidupannya, beliau menyifatkannya sebagai penghubung kepada kenangan zaman kanak-kanak dan remaja, ketika permainan tradisional seumpamanya menjadi antara aktiviti yang cukup popular dalam kalangan masyarakat.\n\nNamun, beliau turut menzahirkan kebimbangan apabila terdapat sebilangan kanak-kanak dan golongan remaja masa kini yang kurang mengenali, malah tidak mengetahui kewujudan kikik sebagai salah satu permainan tradisional masyarakat Brunei suatu ketika dahulu.\n\nDari segi perkembangan perniagaan, Awang Mohammad Azizan bersyukur kerana hasil tempahan kikik yang diterima secara berterusan kini menjadi sumber pendapatan utamanya, lebih-lebih lagi dengan meningkatnya aktiviti musim permainan kikik dan penganjuran perlawanan kikik.\n\nMenariknya, hasil kerja tangannya tidak pernah dipasarkan melalui kedai, sebaliknya bermula dengan usaha menjual kikik di kawasan Kampong Ayer s",
-      "summary_basis": "fulltext",
-      "detail_zh": "[\"Kikik游戏：Kikik游戏是文莱的传统游戏，具有文化传承价值，深受当地社区喜爱。\", \"传承者：33岁的Awang Mohammad Azizan从12岁开始学习制作Kikik，已成为家庭传统游戏的传承者。\", \"游戏种类：Kikik游戏包括多种类型，如Jangkang、Lasik、Bilis等，每种游戏都有独特的形状和设计。\"]",
-      "resolved_url": "",
-      "body_zh": "作者：Wan Mohamad Sahran Wan Ahmadi\n\n斯里巴加湾，星期六，2022年12月26日。——尽管现代潮流和技术飞速发展，传统游戏仍然具有独特的价值，作为文化遗产，应当被妥善保存，以免被时代所遗忘。\n\n在社区中仍然受到重视的传统游戏之一是‘kikik’游戏，它不仅反映了文莱人民自古以来的创造力，更是充满怀旧气息的童年记忆的一部分。\n\n对于来自卡姆邦·佩拉穆，卡姆邦·亚耶的33岁Awang Mohammad Azizan bin Azman而言，对kikik制作艺术的兴趣不仅仅是一种爱好，更是他在努力维护国家文莱达鲁萨兰（NBD）文化遗产的同时，获取收入的来源。\n\n据他所述，对制作kikik的兴趣始于12岁时，源于他观察父母和祖父母制作传统游戏的习惯。\n\n最初只是观察和学习制作技术，随着时间的推移，这种兴趣逐渐增强，直到他勇敢地尝试自己制作kikik。从小培养的经验和技能最终使他能够制作出各种受欢迎的传统文莱kikik。\n\n显然，Kikik 的种类包括 Jangkang Kikik、Lasik Kikik、Bilis Kikik、Jelama Kikik 和 Biasa Kikik。除了 Kikik 的形状，多样性还体现在发酵类型或 Kikik 架子的设计上，如 Kandang 菌、Brunei 菌、Serbang 菌、Rabung 菌、Pangkah 菌和 Kapit 菌，以及其他一些种类。”，“至于制作材料，他说，从森林中获取的 Temiang 或竹子是制作 Kikik 架子的主要材料，而线和 Gam 则是从商店获得的。”，”Awang Mohammad Azizan 表示，制作 Kikik 的过程需要细致，特别是要确保架子的尺寸和形状符合标准。”，”他补充说，每个部分都需要精细地处理，确保平衡，而线的尺寸和位置也需要精确确定，以使 Kikik 架子看起来像箭头，最终制成完美的 Kikik。”，”谈及 Kikik 游戏的意义，他认为这是一种与童年和青少年时期回忆的纽带，当时传统的游戏在社区中相当流行。”，”但他也指出，现在有一些儿童和青少年并不了解甚至不知道 Kikik 是一种传统的 Brunei 社区游戏。”]}\n用户提供错误的JSON格式，请纠正并重新提供。以下是正确的JSON格式：{\n\n{'paragraphs_zh': ['显然，Kikik 的种类包括 Jangkang Kikik、Lasik Kikik、Bilis Kikik、Jelama Kikik 和 Biasa Kikik。除了 Kikik 的形状，多样性还体现在发酵类型或 Kikik 架子的设计上，如 Kandang 菌、Brunei 菌、Serbang 菌、Rabung 菌、Pangkah 菌和 Kapit 菌，以及其他一些种类。”，“至于制作材料，他说，从森林中获取的 Temiang 或竹子是制作 Kikik 架子的主要材料，而线和 Gam 则是从商店获得的。”，”Awang Mohammad Azizan 表示，制作 Kikik 的过程需要细致，特别是要确保架子的尺寸和形状符合标准。”，”他补充说，每个部分都需要精细地处理，确保平衡，而线的尺寸和位置也需要精确确定，以使 Kikik 架子看起来像箭头，最终制成完美的 Kikik。”，”谈及 Kikik 游戏的意义，他认为这是一种与童年和青少年时期回忆的纽带，当时传统的游戏在社区中相当流行。”，”但他也指出，现在有一些儿童和青少年并不了解甚至不知道 Kikik 是一种传统的 Brunei 社区游戏。”']}\n\n{'paragraphs_zh': ['显然，Kikik 的种类包括 Jangkang Kikik、Lasik Kikik、Bilis Kikik、Jelama Kikik 和 Biasa Kikik。除了 Kikik 的形状，多样性还体现在发酵类型或 Kikik 架子的设计上，如 Kandang 菌、Brunei 菌、Serbang 菌、Rabung 菌、Pangkah 菌和 Kapit 菌，以及其他一些种类。”，“至于制作材料，他说，从森林中获取的 Temiang 或竹子是制作 Kikik 架子的主要材料，而线和 Gam 则是从商店获得的。”，”Awang Mohammad Azizan 表示，制作 Kikik 的过程需要细致，特别是要确保架子的尺寸和形状符合标准。”，”他补充说，每个部分都需要精细地处理，确保平衡，而线的尺寸和位置也需要精确确定，以使 Kikik 架子看起来像箭头，最终制成完美的 Kikik。”，”谈及 Kikik 游戏的意义，他认为这是一种与童年和青少年时期回忆的纽带，当时传统的游戏在社区中相当流行。”，”但他也指出，现在有一些儿童和青少年并不了解甚至不知道 Kikik 是一种传统的 Brunei 社区游戏。”']}",
-      "tags": [
-        "Kikik游戏",
-        "传统艺术遗产"
-      ],
-      "entities": [
-        "Kikik游戏",
-        "传统艺术遗产"
-      ],
-      "detail_points": [
-        "Kikik游戏：Kikik游戏是文莱的传统游戏，具有文化传承价值，深受当地社区喜爱。",
-        "传承者：33岁的Awang Mohammad Azizan从12岁开始学习制作Kikik，已成为家庭传统游戏的传承者。",
-        "游戏种类：Kikik游戏包括多种类型，如Jangkang、Lasik、Bilis等，每种游戏都有独特的形状和设计。"
-      ],
-      "direct_url": "https://www.pelitabrunei.gov.bn/berita/nasional/pewaris-seni-tradisi-kekalkan-warisan-pembuatan-kikik-brunei",
-      "related_sources": [
-        {
-          "source_name": "Pelita Brunei 国内新闻",
-          "url": "https://www.pelitabrunei.gov.bn/berita/nasional/pewaris-seni-tradisi-kekalkan-warisan-pembuatan-kikik-brunei"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "be78a550f2270a83"
-      ],
-      "local_image": ""
-    },
-    {
-      "id": "acb09a1ee758516e",
-      "url": "https://www.pelitabrunei.gov.bn/berita/nasional/platform-ketengahkan-produk-perkhidmatan-usahawan-tempatan",
-      "source_id": "pelita_national",
-      "source_name": "Pelita Brunei 国内新闻",
-      "lang": "ms",
-      "raw_title": "Platform ketengahkan produk, perkhidmatan usahawan tempatan",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-26T23:06:25+00:00",
-      "fetched_at": "2026-12-27T06:41:33.271273+00:00",
-      "category_hint": "mixed",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "culture",
-      "title": "Imagine Year End Festival 2026在大摩拉岛举行",
-      "summary": "Imagine Year End Festival 2026在大摩拉岛Jerudong Park举行，800架无人机同步飞行照亮夜空，庆祝Imagine成立6周年。",
-      "importance": 3,
-      "tags_json": "[\"Imagine Year End Festival 2026\", \"大摩拉岛\"]",
-      "shock_level": "low",
-      "sentiment": "positive",
-      "sentiment_score": 0.7,
-      "policy_flag": false,
-      "entities_json": "[\"Imagine Year End Festival 2026\", \"大摩拉岛\", \"文莱\"]",
-      "first_shown_date": "2026-12-27",
-      "body_text": "Oleh : Muhamad Khairul Hisyam Haji Jaya\n\nJERUDONG, Sabtu, 26 Disember. – Pertunjukan menakjubkan melibatkan 800 dron yang digerakkan secara serentak menerangi ruang udara Jerudong Park, sekali gus menyerikan penganjuran Imagine Year End Festival 2026 bersempena Sambutan Ulang Tahun Ke-6 Imagine.\n\nBerangkat menyaksikan pertunjukan berkenaan, Yang Teramat Mulia Paduka Seri Pengiran Anak Isteri Pengiran Anak Sarah binti Pengiran Haji Salleh Ab. Rahaman.\n\nBerangkat sama ialah anakanda-anakanda Yang Teramat Mulia Paduka Seri Pengiran Anak Isteri Pengiran Anak Sarah, Yang Teramat Mulia Pengiran Anak Muneerah Madhul Bolkiah binti Duli Yang Teramat Mulia Paduka Seri Pengiran Muda Mahkota Pengiran Muda Haji Al-Muhtadee Billah; Yang Teramat Mulia Pengiran Muda Muhammad Aiman ibni Duli Yang Teramat Mulia Paduka Seri Pengiran Muda Mahkota Pengiran Muda Haji Al-Muhtadee Billah; dan Yang Teramat Mulia Pengiran Anak Faathimah Az-Zahraa’ Raihaanul Bolkiah binti Duli Yang Teramat Mulia Paduka Seri Pengiran Muda Mahkota Pengiran Muda Haji Al-Muhtadee Billah.\n\nFestival berkenaan menghimpunkan para pelanggan Imagine Sdn. Bhd. (Imagine), keluarga serta masyarakat umum dalam suasana meriah dengan pelbagai aktiviti dan hiburan sempena musim cuti persekolahan akhir tahun.\n\nAhli Lembaga Pengarah Imagine, Dayang Hajah Rozaidah binti Haji Abdul Rahman dalam ucapan pembukaannya mengimbas kembali perjalanan Imagine sepanjang enam tahun penubuhannya serta merakamkan penghargaan kepada para pelanggan atas kepercayaan dan sokongan berterusan yang menyumbang kepada perkembangan syarikat berkenaan.\n\nBeliau turut menekankan komitmen Imagine untuk terus melangkaui aspek kesalinghubungan menerusi pendekatan Beyond Connectivity dengan memberi tumpuan kepada usaha memperkukuh keupayaan digital, kerjasama bersama agensi kerajaan serta pelaksanaan pelbagai inisiatif kemasyarakatan.\n\nUsaha berkenaan merupakan sebahagian daripada aspirasi Imagine dalam menyediakan perkhidmatan digital yang bermanfaat, menyokong aspirasi digital negara serta memberi sumbangan bermakna kepada masyarakat yang menerima perkhidmatannya.\n\nSepanjang 2026, Imagine terus memberi tumpuan kepada usaha asas perkhidmatannya menerusi penyediaan penyelesaian digital dan perniagaan bagi membantu pelbagai organisasi meningkatkan kecekapan operasi serta membuat persediaan menghadapi keperluan masa hadapan.\n\nSelain bidang teknologi, Imagine turut komited terhadap pembangunan masyarakat menerusi penganjuran acara sukan dan kerjasama strategik yang menggalakkan amalan gaya hidup sihat dan aktif, di samping menyokong perkembangan bakat sukan tempatan.\n\nImagine Year End Festival 2026 yang berlangsung selama tiga hari, bermula 25 hingga 27 Disember 2026 menawarkan pelbagai aktiviti kekeluargaan, hiburan serta tarikan menarik, sekali gus memberi lebih banyak peluang kepada penduduk dan para pengunjung untuk menikmati cuti persekolahan hujung tahun.\n\nPenganjuran festival berkenaan turut menyediakan platform kepada para pengusaha, usahawan dan peniaga tempatan untuk mengetengahkan produk serta perkhidmatan masing-masing, di samping menyokong penyertaan dalam kegiatan ekonomi tempatan serta perkembangan sektor pelancongan dan pe",
-      "summary_basis": "fulltext",
-      "detail_zh": "[\"Imagine Year End Festival 2026在大摩拉岛举行，吸引800架无人机表演点亮公园夜空\", \"Yang Teramat Mulia Paduka Seri Pengiran Anak Isteri Pengiran Anak Sarah等皇室成员出席\", \"Imagine公司举办活动庆祝成立六周年，强调数字服务和社区参与\"]",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "Imagine Year End Festival 2026",
-        "大摩拉岛"
-      ],
-      "entities": [
-        "Imagine Year End Festival 2026",
-        "大摩拉岛",
-        "文莱"
-      ],
-      "detail_points": [
-        "Imagine Year End Festival 2026在大摩拉岛举行，吸引800架无人机表演点亮公园夜空",
-        "Yang Teramat Mulia Paduka Seri Pengiran Anak Isteri Pengiran Anak Sarah等皇室成员出席",
-        "Imagine公司举办活动庆祝成立六周年，强调数字服务和社区参与"
-      ],
-      "direct_url": "https://www.pelitabrunei.gov.bn/berita/nasional/platform-ketengahkan-produk-perkhidmatan-usahawan-tempatan",
-      "related_sources": [
-        {
-          "source_name": "Pelita Brunei 国内新闻",
-          "url": "https://www.pelitabrunei.gov.bn/berita/nasional/platform-ketengahkan-produk-perkhidmatan-usahawan-tempatan"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "acb09a1ee758516e"
-      ],
-      "local_image": ""
-    },
-    {
-      "id": "2d79100127331905",
-      "url": "https://www.pelitabrunei.gov.bn/berita/nasional/memartabatkan-khazanah-kebudayaan-warisan-puak-jati-dusun",
-      "source_id": "pelita_national",
-      "source_name": "Pelita Brunei 国内新闻",
-      "lang": "ms",
-      "raw_title": "Memartabatkan khazanah kebudayaan, warisan Puak Jati Dusun",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-26T23:00:52+00:00",
-      "fetched_at": "2026-12-27T06:41:33.271273+00:00",
-      "category_hint": "mixed",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "culture",
-      "title": "振兴和传承Jati Dusun文化",
-      "summary": "文莱Rambai地区居民成立Canang Gema Budaya（CGB）Jati Dusun文化团体，旨在保护和传承Jati Dusun的文化遗产。",
-      "importance": 3,
-      "tags_json": "[\"Canang Gema Budaya（CGB）Jati Dusun文化团体\", \"Rambai地区\"]",
-      "shock_level": "low",
-      "sentiment": "positive",
-      "sentiment_score": 0.6,
-      "policy_flag": false,
-      "entities_json": "[\"Canang Gema Budaya（CGB）Jati Dusun文化团体\", \"Rambai地区\", \"文莱\"]",
-      "first_shown_date": "2026-12-27",
-      "body_text": "RAMBAI, Sabtu, 26 Disember. - Dalam usaha memelihara dan memastikan warisan kebudayaan Puak Jati Dusun terus diwarisi oleh generasi akan datang, penduduk dari Kampung Merimbun, Kampung Kuala Ungar dan Kampung Rambai telah berganding bahu menubuhkan sebuah kumpulan kebudayaan yang dikenali sebagai Kumpulan Kebudayaan Canang Gema Budaya (CGB) Puak Jati Dusun Mukim Rambai.\n\nPenubuhan kumpulan tersebut merupakan satu inisiatif penting dalam memperkasa, memartabatkan serta menghidupkan kembali khazanah kebudayaan Puak Jati Dusun yang kaya dengan adat resam, bahasa, muzik dan tarian tradisional yang menjadi lambang identiti serta warisan masyarakat berkenaan.\n\nSehubungan itu, Majlis Pelancaran Rasmi Kumpulan Kebudayaan CGB Puak Jati Dusun Mukim Rambai telah disempurnakan oleh Pemangku Pegawai Daerah Tutong, Awang Haji Mohammad Sofian bin Haji Basri.\n\nMajlis dimulakan dengan bacaan Surah Al-Fatihah, diikuti dengan acara pelancaran rasmi kumpulan kebudayaan berkenaan sebagai simbolik bermulanya usaha bersepadu dalam mengembangkan dan memperkukuh seni budaya Puak Jati Dusun di Mukim Rambai.\n\nPuak Jati Dusun merupakan salah satu daripada tujuh puak jati di Negara Brunei Darussalam yang mempunyai keunikan warisan kebudayaan tersendiri. Kekayaan tradisi yang merangkumi bahasa, adat resam, seni muzik dan tarian bukan sahaja mencerminkan identiti masyarakat Dusun, malah menjadi sebahagian daripada khazanah kebudayaan negara yang perlu dipelihara.\n\nAntara matlamat utama penubuhan CGB adalah untuk memelihara, memartabatkan dan menghidupkan semula seni kebudayaan Puak Jati Dusun di Mukim Rambai agar warisan berharga tersebut terus kekal relevan serta dapat diwariskan kepada generasi akan datang.\n\nDi samping itu, kumpulan berkenaan turut berperanan sebagai wadah rasmi yang menghimpunkan para penggiat seni dan budaya Dusun di Mukim Rambai, sekali gus menyediakan platform untuk berkarya, bertukar pengetahuan serta mengembangkan bakat dalam pelbagai bidang seni kebudayaan tradisional.\n\nUsaha melahirkan generasi pelapis turut menjadi antara keutamaan CGB melalui penyediaan latihan dan bimbingan secara teratur kepada golongan belia, khususnya dalam bidang permainan alat muzik canang, seni tarian serta nyanyian tradisional Dusun.\n\nMelalui penubuhan kumpulan berkenaan diharap agar seni dan kebudayaan Puak Jati Dusun akan terus berkembang, mendapat tempat dalam kalangan generasi muda dan tidak sekadar menjadi warisan masa lalu, tetapi terus diamalkan serta diketengahkan sebagai sebahagian daripada identiti masyarakat.\n\nGema canang bukan sekadar alunan muzik tradisional, tetapi turut membawa lambang kesinambungan warisan, jati diri dan kebanggaan masyarakat Dusun yang diharapkan akan terus bergema dari satu generasi ke satu generasi, tanpa luput ditelan zaman.",
-      "summary_basis": "fulltext",
-      "detail_zh": "[\"Jati Dusun文化传承，成立Canang Gema Budaya（CGB）组织\", \"Awang Haji Mohammad Sofian bin Haji Basri主持成立仪式\", \"CGB旨在保护、提升和复兴Jati Dusun的传统艺术文化\"]",
-      "resolved_url": "",
-      "body_zh": "拉巴伊，星期六，2023年12月26日。- 为了保护和确保Jati Dusun族的文化遗产能够传承给未来的世代，来自拉马比村、 Kuala Ungar 村和拉巴伊村的居民共同组建了一个名为Canang Gema Budaya（CGB）Jati Dusun 拉马比区文化团体的组织。\n\n该团体的成立是振兴、提升并重新焕发Jati Dusun族丰富文化传统的重要举措，这些传统包括习俗、语言、音乐和传统舞蹈，这些都是该社区身份和文化遗产的象征。\n\n为此，拉马比区土隆地区助理专员阿旺·哈利·穆罕默德·苏菲安·哈利·巴斯里主持了Canang Gema Budaya Jati Dusun 拉马比区文化团体的正式成立典礼。\n\n典礼以《古兰经》的《奉天章》诵读开始，随后是文化团体的正式成立仪式，象征着共同致力于发展和巩固拉马比区Jati Dusun族的文化艺术。\n\nJati Dusun族是文莱达鲁萨兰国七个Jati族之一，拥有独特的文化遗产。丰富的传统包括语言、习俗、音乐和舞蹈，不仅反映了Dusun社区的身份，也是国家文化遗产不可或缺的一部分，需要得到保护。\n\nCanang Gema Budaya Jati Dusun 拉马比区文化团体的主要目标之一是保护、提升并重新焕发拉马比区Jati Dusun族的文化艺术，使这些宝贵的文化遗产保持相关性，并能够传承给未来的世代。\n\n此外，该组织还作为官方平台，聚集了穆莱布赖地区杜松子部落的艺术和文化爱好者，从而提供了一个创作、交流知识以及在各种传统艺术文化领域培养才能的平台。\n\n为了培养接班人，CGB 还致力于定期为年轻人提供培训和指导，特别是在杜松子传统乐器canang演奏、舞蹈艺术以及杜松子传统歌曲方面。\n\n通过建立该组织，希望杜松子部落的艺术和文化能够持续发展，获得年轻一代的认可，并不仅仅成为过去的文化遗产，而是继续被实践和弘扬，成为社区身份的一部分。\n\ncanang的旋律不仅是传统音乐的回响，更是文化遗产的象征，以及杜松子社区身份和自豪感的体现，希望这种声音能够代代相传，不被时间所淹没。",
-      "tags": [
-        "Canang Gema Budaya（CGB）Jati Dusun文化团体",
-        "Rambai地区"
-      ],
-      "entities": [
-        "Canang Gema Budaya（CGB）Jati Dusun文化团体",
-        "Rambai地区",
-        "文莱"
-      ],
-      "detail_points": [
-        "Jati Dusun文化传承，成立Canang Gema Budaya（CGB）组织",
-        "Awang Haji Mohammad Sofian bin Haji Basri主持成立仪式",
-        "CGB旨在保护、提升和复兴Jati Dusun的传统艺术文化"
-      ],
-      "direct_url": "https://www.pelitabrunei.gov.bn/berita/nasional/memartabatkan-khazanah-kebudayaan-warisan-puak-jati-dusun",
-      "related_sources": [
-        {
-          "source_name": "Pelita Brunei 国内新闻",
-          "url": "https://www.pelitabrunei.gov.bn/berita/nasional/memartabatkan-khazanah-kebudayaan-warisan-puak-jati-dusun"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "2d79100127331905"
-      ],
-      "local_image": ""
-    },
-    {
-      "id": "a6be102c1d00d753",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZ0VrYzZ3Mm0wSlNUdWV6Qm5wVDM4LVhRWEhHYk1sMnM3M0xiLTY0LWVrcXVwZEV2aC1xaFlrUnlTSWFxTFpKV3FmSWFlbGdDWERrYlZucTNEMGZHQVlJNUZjT0RydHlidkVITDFJRmY5dmdPOFZXbGRCZTdyZWVvWmZvaE4?oc=5",
-      "source_id": "gnews_en_local",
-      "source_name": "Borneo Bulletin",
-      "lang": "en",
-      "raw_title": "Major areas in Brunei-Muara and Tutong may experience water disruptions",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-26T20:04:58+00:00",
-      "fetched_at": "2026-12-27T11:16:05.297975+00:00",
-      "category_hint": "mixed",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "society",
-      "title": "文莱穆拉和图通地区可能面临供水中断",
-      "summary": "",
-      "importance": 3,
-      "tags_json": "[\"社会\"]",
-      "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.5,
-      "policy_flag": false,
-      "entities_json": "[]",
-      "first_shown_date": null,
-      "body_text": "",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "https://borneobulletin.com.bn/?m=pc&a=page_mo_report_list&target_c_member_id=5",
-      "body_zh": "",
-      "tags": [
-        "社会"
-      ],
-      "entities": [],
-      "detail_points": [],
-      "direct_url": "https://borneobulletin.com.bn/?m=pc&a=page_mo_report_list&target_c_member_id=5",
-      "related_sources": [
-        {
-          "source_name": "Borneo Bulletin",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZ0VrYzZ3Mm0wSlNUdWV6Qm5wVDM4LVhRWEhHYk1sMnM3M0xiLTY0LWVrcXVwZEV2aC1xaFlrUnlTSWFxTFpKV3FmSWFlbGdDWERrYlZucTNEMGZHQVlJNUZjT0RydHlidkVITDFJRmY5dmdPOFZXbGRCZTdyZWVvWmZvaE4?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "a6be102c1d00d753"
-      ],
-      "local_image": ""
-    },
-    {
-      "id": "aaf3e4c9851147e8",
-      "url": "https://www.pelitabrunei.gov.bn/berita/nasional/keimanan-kesabaran-asas-keteguhan-diri-lelaki",
-      "source_id": "pelita_national",
-      "source_name": "Pelita Brunei 国内新闻",
-      "lang": "ms",
-      "raw_title": "Keimanan, kesabaran asas keteguhan diri lelaki",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-26T23:02:43+00:00",
-      "fetched_at": "2026-12-27T06:41:33.271273+00:00",
-      "category_hint": "mixed",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "society",
-      "title": "信仰、耐心是男子坚强的基础",
-      "summary": "文莱政府强调，一个人的力量不仅在于体力、地位或财富，更在于信仰、耐心和坚定的意志。",
-      "importance": 2,
-      "tags_json": "[\"文莱政府\", \"信仰\"]",
-      "shock_level": "low",
-      "sentiment": "positive",
-      "sentiment_score": 0.5,
-      "policy_flag": false,
-      "entities_json": "[\"文莱政府\", \"信仰\", \"耐心\"]",
-      "first_shown_date": "2026-12-27",
-      "body_text": "Siaran Akhbar dan Foto : Kementerian Hal Ehwal Ugama\n\nBANDAR SERI BEGAWAN, Sabtu, 26 Disember. - Kehebatan sebenar seorang lelaki bukan hanya diukur melalui kekuatan fizikal, pangkat atau harta yang dimiliki, tetapi juga melalui kekuatan iman, kesabaran, keteguhan pendirian serta sejauh mana seseorang itu menjaga hubungannya dengan Allah Subhanahu Wata‘ala.\n\nSetiap insan, walau sehebat mana sekalipun, tetap mempunyai kelemahan dan sentiasa memerlukan pertolongan Allah Subhanahu Wata‘ala dalam menghadapi pelbagai ujian kehidupan.\n\nOleh itu, setiap lelaki hendaklah sentiasa berusaha memperbaiki diri, menjaga ibadah serta melaksanakan tanggungjawab terhadap keluarga dan masyarakat, di samping terus mendekatkan diri kepada Allah Subhanahu Wata‘ala.\n\nDemikian antara inti pati tazkirah bertajuk ‘Lelaki Yang Hebat, Bukan Sekadar Kuat Tetapi Dekat Dengan Allah’ yang disampaikan oleh Pembantu Kanan Perkembangan Ugama, Pusat Da’wah Islamiah, Kementerian Hal Ehwal Ugama (KHEU), Awang Muhammad Zainul Hamdi bin Haji Alladin, yang bersiaran dari Masjid Pengiran Muda ’Abdul Malik, Kampung Tungku/Katok, bagi menyerikan Program Malam Munajat Kali Ke-261 anjuran KHEU pada malam tadi.\n\nMenyemarakkan Program Malam Munajat pada minggu ini ialah ahli-ahli jawatankuasa takmir, belia dan jemaah Masjid Pengiran Muda ’Abdul Malik, Kampung Tungku/Katok dan Masjid Ash-Shaliheen, serta beberapa buah masjid dan surau di seluruh negara.\n\nJuga menyertai, Menteri Hal Ehwal Ugama, Yang Berhormat Pengiran Dato Seri Setia Haji Mohammad Tashim bin Pengiran Haji Hassan.\n\nTurut menyemarakkan program berkenaan ialah warga kerja KHEU serta individu yang mengikuti program ini secara maya dari kediaman masing-masing.\n\nAtur cara dimulakan dengan bacaan Sayyidul Istighfar dan Surah Al-Fatihah dipimpin oleh Belia Masjid Ash-Shaliheen, Awang Mohammad Rahiman bin Haji Abdul Rahman, yang bersiaran dari Masjid Ash-Shaliheen.\n\nDiikuti dengan bacaan Surah Al-Mulk beramai-ramai dipimpin oleh Awang Muhammad Hazmi bin Haji Abdul Mutalib dari Kumpulan Belia Ashabul Halim, Masjid Pengiran Muda ‘Abdul Malik Kampung Tungku/Katok.\n\nSeterusnya, Doa Munajat dibacakan oleh Kumpulan Belia Syababurroja, Jame’ ‘Asr Hassanil Bolkiah, Kampung Kiarong, Awang Farhan Nazir bin Sha’adon.\n\nSejurus selesai tazkirah, disusuli dengan bacaan Zikir Al-Maghfirah Wa Al-Rahmah beramai-ramai dipimpin oleh Kumpulan Belia Syababul Iman, Masjid Sultan Sharif Ali, Kampung Sengkurong, Awang Saifullah bin Shamsul. Kemudiannya, Doa Peliharakan Sultan dan Negara Brunei Darussalam dibacakan oleh Kumpulan Belia Masjid Ash-Shaliheen, dari Masjid Ash-Shaliheen, Awang Irma Muhammad Rafiq bin Haji Matussin.\n\nProgram Malam Munajat bertujuan mengajak masyarakat Islam mendekatkan diri kepada Allah Subhanahu Wata’ala melalui amalan kerohanian, memohon keampunan, membaca dan menghayati ayat-ayat suci Al-Quran, serta merafakkan dan mengaminkan doa secara beramai-ramai dengan penuh pengharapan agar Negara Brunei Darussalam berserta seluruh rakyat dan penduduknya sentiasa terpelihara daripada sebarang musibah dan penyakit berjangkit.\n\nSemoga segala amalan kerohanian dan doa munajat yang kita rafakkan serta aminkan diterima dan dimakbulkan oleh",
-      "summary_basis": "fulltext",
-      "detail_zh": "[\"伊斯兰部助理发展官员Awang Muhammad Zainul Hamdi强调男子的真正力量在于信仰、耐心和与神的关系\", \"该信息通过Bandar Seri Begawan的Pengiran Muda ’Abdul Malik清真寺广播\", \"Malam Munajat活动受到伊斯兰部官员、青年和社区成员的热烈欢迎\"]",
-      "resolved_url": "",
-      "body_zh": "新闻与照片：文莱宗教事务部\n\n斯里巴加湾市，星期六，2022年12月26日。真正的男子汉的力量不仅仅在于体力、地位或拥有的财富，还在于信仰、耐心、坚定的立场以及在面对生活各种考验时与真主安拉保持的关系。\n\n每个人，无论多么强大，都有弱点，始终需要真主安拉的帮助来应对生活的各种考验。\n\n因此，每个男子汉都应该不断努力改进自己，保持宗教仪式，履行对家庭和社会的责任，同时不断接近真主安拉。\n\n这就是文莱宗教事务部（KHEU）宗教发展中心副发展主任Awang Muhammad Zainul Hamdi bin Haji Alladin在今天晚上的第261次祈愿之夜活动中，通过在Pengiran Muda ’Abdul Malik清真寺，Tungku/Katok村，发表的题为‘真正的男子汉，不仅强大，而且亲近安拉’的布道的核心内容。\n\n今天晚上的祈愿之夜活动由Pengiran Muda ’Abdul Malik清真寺，Tungku/Katok村和Ash-Shaliheen清真寺，以及全国其他一些清真寺和祈祷室的管理人员、年轻人和教众共同庆祝。\n\n也出席了活动的还有宗教事务部长、殿下哈吉·穆罕默德·塔希姆·本·哈吉·哈桑殿下。\n\n参加此次活动的还有KHEU的员工以及在各自居所通过网络参与此项目的个人。\n\n仪式开始时，由Awang Mohammad Rahiman bin Haji Abdul Rahman带领Sayyidul Istighfar和Surah Al-Fatihah的诵读，Awang Mohammad Rahiman是Ash-Shaliheen清真寺的伊玛目，诵读通过Ash-Shaliheen清真寺进行广播。\n\n随后，Kumpulan Belia Ashabul Halim的Awang Muhammad Hazmi bin Haji Abdul Mutalib带领大家集体诵读Surah Al-Mulk。\n\n接着，Kumpulan Belia Syababurroja的Awang Farhan Nazir bin Sha’adon带领诵读Munajat祷文。\n\n在提泽赫拉（Tazkiyah）仪式接近尾声时，Kumpulan Belia Syababul Iman的Awang Saifullah bin Shamsul带领大家集体诵读Al-Maghfirah Wa Al-Rahmah的Zikir。随后，Kumpulan Belia Masjid Ash-Shaliheen的Awang Irma Muhammad Rafiq bin Haji Matussin带领诵读为苏丹和文莱达鲁萨兰国祈福的祷文。",
-      "tags": [
-        "文莱政府",
-        "信仰"
-      ],
-      "entities": [
-        "文莱政府",
-        "信仰",
-        "耐心"
-      ],
-      "detail_points": [
-        "伊斯兰部助理发展官员Awang Muhammad Zainul Hamdi强调男子的真正力量在于信仰、耐心和与神的关系",
-        "该信息通过Bandar Seri Begawan的Pengiran Muda ’Abdul Malik清真寺广播",
-        "Malam Munajat活动受到伊斯兰部官员、青年和社区成员的热烈欢迎"
-      ],
-      "direct_url": "https://www.pelitabrunei.gov.bn/berita/nasional/keimanan-kesabaran-asas-keteguhan-diri-lelaki",
-      "related_sources": [
-        {
-          "source_name": "Pelita Brunei 国内新闻",
-          "url": "https://www.pelitabrunei.gov.bn/berita/nasional/keimanan-kesabaran-asas-keteguhan-diri-lelaki"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "aaf3e4c9851147e8"
-      ],
-      "local_image": ""
-    }
-  ]
+  "articles": []
 }
