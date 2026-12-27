@@ -1,5 +1,5 @@
 # 泰国国别动态每日简报 (2026-12-27)
-> 更新时间：2026-12-27 19:07 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 0 条）
+> 更新时间：2026-12-27 19:07 (UTC+8) | 模式：审校版 | 本期精选 24 条（高冲击候选 0 条）
 
 ## 1. 政治：党政会议、政策、法治与治理（5 条）
 
@@ -106,5 +106,5 @@
    - 来源：Nation Thailand（12-27 14:58） | 情绪：中性 | 主体：泰国 / 柬埔寨 | [原文](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wMmNadzdQa2djdmcyR1NhY0tpSkp0cTZidHZOUFlSNEg1LTktengydEtOY0VhWWY1UVVodjZYR2k1cGQ2ZUZXLUtLby1kNi16eGhLbGNNNUoteHNUeDg4?oc=5)
 
 4. **中国在桂林湄公河峰会中调解泰国与柬埔寨关系**
-   - 中国在桂林举行的湄公河峰会中，试图调解泰国与柬埔寨之间的和平与正常关系。
+   - 同时，据报道，大约有2万名柬埔寨难民至今仍无法返回家园，距离冲突结束已有一年时间。
    - 来源：Thai Examiner（12-27 13:32） | 情绪：偏多 | 主体：中国 / 泰国 / 柬埔寨 | [原文](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOQms1SWpXQWw5eUNZWHdfRnNndi1SSUtTU0U3WHFjbHNmMTMwaGJtNjNLdWlpM29VeWFvZ080WlJJMjhFcXpORnBKNFdCQUhuYnA1dnNYYUNrU2NEd0dPVWZ6ZnFmQW1nb0dPbHNGSzFVcTI0OU5mdXdXZ0RZZ0RJRGNiMF9GU2VTS3FMeGRsLTlKNmlucVRjam1mbElFc2pSLWM1RnBoQ3czSWlBbWR3ZTRwdXh0eFpVR3FnZVBRZEJIZk9zeG55Tk1zQkVzUjdLb1BYRVZLd3VCVGg3blBCWnFySHVYQlFkNWZOVC1ndll0WHpsWUM1Mw?oc=5)

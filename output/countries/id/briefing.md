@@ -1,5 +1,5 @@
 # 印尼国别动态每日简报 (2026-12-27)
-> 更新时间：2026-12-27 19:10 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 2 条）
+> 更新时间：2026-12-27 19:10 (UTC+8) | 模式：审校版 | 本期精选 24 条（高冲击候选 2 条）
 
 ## 1. 政治：党政会议、政策、法治与治理（5 条）
 
@@ -38,7 +38,7 @@
    - 来源：CNBC Indonesia 政经（12-27 15:14） | 情绪：偏多 | 主体：PT PLN / Bogor / Gas Insulated Switchgear (GIS) | [原文](https://www.cnbcindonesia.com/news/20261227140758-4-797493/pln-percepat-penyelesaian-proyek-gas-insulated-switchgear)
 
 4. **印尼投资者基础激增至3578万：76%增长的意义**
-   - 文章讨论印尼投资者基础显著增长的原因及其影响。
+   - 截至2026年12月21日，KSEI 记录了35,781,181个单一投资者标识（SID）。
    - 来源：Aktualita.co（12-27 11:54） | 情绪：偏多 | 主体：印尼 / 投资者基础 | [原文](https://news.google.com/rss/articles/CBMihAFBVV95cUxOTF9hbzFxa2pSZmkteVl4TFRWUEVZNUh1ZG9qOUV5UTBpbnZ0dDVXa3NzZkpSWVZDbnFNekgtcXdpcTNLdEJmSTNjLUM1QnJKRkFNd0tzUU1CZ2V0VDZud3BrNWRFSTdXRnVJbW1qeWk5b1RfRnNaZTlQUnpJQ2toLVFjNkQ?oc=5)
 
 5. **印尼经济：工业增长新引擎**

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T19:16:41.862280+08:00",
-  "batch_id": "52098266884-1",
+  "generated_at": "2026-12-27T21:49:36.821671+08:00",
+  "batch_id": "52117646122-1",
   "country": {
     "code": "mm",
     "flag": "🇲🇲",
@@ -24,13 +24,13 @@
       "id": "eleven_mm",
       "name": "Eleven Myanmar",
       "lang": "en",
-      "count": 2,
-      "error": null,
-      "primary_error": null,
+      "count": 0,
+      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
       "actual_source": "Eleven Myanmar",
       "used_fallback": false,
       "today_count": 0,
-      "latest_date": "2022-05-11"
+      "latest_date": ""
     },
     {
       "id": "myanmar_now_en",
@@ -60,13 +60,13 @@
       "id": "gnews_zh_finance",
       "name": "中文缅甸政经快讯",
       "lang": "zh",
-      "count": 5,
-      "error": null,
-      "primary_error": null,
+      "count": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "primary_error": "HTTPError: HTTP Error 503: Service Unavailable",
       "actual_source": "中文缅甸政经快讯",
       "used_fallback": false,
-      "today_count": 4,
-      "latest_date": "2026-12-27"
+      "today_count": 0,
+      "latest_date": ""
     },
     {
       "id": "irrawaddy_en",
@@ -84,13 +84,13 @@
       "id": "gnews_en_intl",
       "name": "国际外媒缅甸政经",
       "lang": "en",
-      "count": 2,
-      "error": null,
-      "primary_error": null,
+      "count": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "primary_error": "HTTPError: HTTP Error 503: Service Unavailable",
       "actual_source": "国际外媒缅甸政经",
       "used_fallback": false,
       "today_count": 0,
-      "latest_date": "2026-12-26"
+      "latest_date": ""
     },
     {
       "id": "bing_policy",
@@ -113,7 +113,7 @@
       "primary_error": null,
       "actual_source": "宏观、通胀与缅元市场（Bing）",
       "used_fallback": false,
-      "today_count": 1,
+      "today_count": 2,
       "latest_date": "2026-12-27"
     },
     {
@@ -144,33 +144,33 @@
       "id": "gnews_en_country_7dim",
       "name": "缅甸外交防务与社会生态动态",
       "lang": "en",
-      "count": 16,
-      "error": null,
-      "primary_error": null,
+      "count": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "primary_error": "HTTPError: HTTP Error 503: Service Unavailable",
       "actual_source": "缅甸外交防务与社会生态动态",
       "used_fallback": false,
-      "today_count": 16,
-      "latest_date": "2026-12-27"
+      "today_count": 0,
+      "latest_date": ""
     },
     {
       "id": "gnews_en_policy",
       "name": "缅甸央行与制裁线索",
       "lang": "en",
-      "count": 4,
-      "error": null,
-      "primary_error": null,
+      "count": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "primary_error": "HTTPError: HTTP Error 503: Service Unavailable",
       "actual_source": "缅甸央行与制裁线索",
       "used_fallback": false,
-      "today_count": 1,
-      "latest_date": "2026-12-27"
+      "today_count": 0,
+      "latest_date": ""
     },
     {
       "id": "gnews_en_trade",
       "name": "缅甸稀土、能源与边贸",
       "lang": "en",
       "count": 0,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "primary_error": "HTTPError: HTTP Error 429: Too Many Requests",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "primary_error": "HTTPError: HTTP Error 503: Service Unavailable",
       "actual_source": "缅甸稀土、能源与边贸",
       "used_fallback": false,
       "today_count": 0,
@@ -249,11 +249,65 @@
       }
     ]
   },
-  "curated_count": 3,
+  "curated_count": 4,
   "high_shocks": 0,
-  "archive_count": 933,
+  "archive_count": 934,
   "pdf": "briefing_latest.pdf",
   "articles": [
+    {
+      "id": "a5086e67b19833b1",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQMHViVFUwTHN6akxOT3pzMFV5cDI1WXpDY3lUcW5wbXJ3YUNxUWN6RkNfOENhQ1dDVHRpdE1scWZzRk5tdmxhbTdtbUFZdi1Ca0hROGJSMnRsSzZFc1RKSDNQaVRJdmE4azlBa29NSHU3TmplS1M0cFFJLUdJd3I4dXRRUkN4aGlxUHpad2stOWhxU21Da29wRS1vbEVLcGtoQi1ncVY2SjMxTTZDOW9EX3k3UlZpSmVoWmgxd3B6UXpJa0txODhCRk9jc1hfNm8yQld1T09GQjdxdEg5VVAyOEZCV290X05LUlg3Ym0tZzFZREp0LWRtSWxXWTVJVkh5WDBqRFNTRUs?oc=5",
+      "source_id": "gnews_en_country_7dim",
+      "source_name": "The Star",
+      "lang": "en",
+      "raw_title": "Armed groups launch surprise attacks on security outposts in southern Myanmar during temporary Christmas ceasefire",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-27T07:09:00+00:00",
+      "fetched_at": "2026-12-27T11:16:10.742979+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "politics",
+      "title": "缅甸武装组织在休战期间袭击南部安全哨所",
+      "summary": "缅甸南部地区在临时圣诞节休战期间，武装组织对安全哨所发动突然袭击。",
+      "importance": 4,
+      "tags_json": "[\"缅甸\", \"武装组织\"]",
+      "shock_level": "medium",
+      "sentiment": "negative",
+      "sentiment_score": 0.4,
+      "policy_flag": true,
+      "entities_json": "[\"缅甸\", \"武装组织\", \"安全哨所\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "缅甸",
+        "武装组织"
+      ],
+      "entities": [
+        "缅甸",
+        "武装组织",
+        "安全哨所"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQMHViVFUwTHN6akxOT3pzMFV5cDI1WXpDY3lUcW5wbXJ3YUNxUWN6RkNfOENhQ1dDVHRpdE1scWZzRk5tdmxhbTdtbUFZdi1Ca0hROGJSMnRsSzZFc1RKSDNQaVRJdmE4azlBa29NSHU3TmplS1M0cFFJLUdJd3I4dXRRUkN4aGlxUHpad2stOWhxU21Da29wRS1vbEVLcGtoQi1ncVY2SjMxTTZDOW9EX3k3UlZpSmVoWmgxd3B6UXpJa0txODhCRk9jc1hfNm8yQld1T09GQjdxdEg5VVAyOEZCV290X05LUlg3Ym0tZzFZREp0LWRtSWxXWTVJVkh5WDBqRFNTRUs?oc=5",
+      "related_sources": [
+        {
+          "source_name": "The Star",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQMHViVFUwTHN6akxOT3pzMFV5cDI1WXpDY3lUcW5wbXJ3YUNxUWN6RkNfOENhQ1dDVHRpdE1scWZzRk5tdmxhbTdtbUFZdi1Ca0hROGJSMnRsSzZFc1RKSDNQaVRJdmE4azlBa29NSHU3TmplS1M0cFFJLUdJd3I4dXRRUkN4aGlxUHpad2stOWhxU21Da29wRS1vbEVLcGtoQi1ncVY2SjMxTTZDOW9EX3k3UlZpSmVoWmgxd3B6UXpJa0txODhCRk9jc1hfNm8yQld1T09GQjdxdEg5VVAyOEZCV290X05LUlg3Ym0tZzFZREp0LWRtSWxXWTVJVkh5WDBqRFNTRUs?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "a5086e67b19833b1"
+      ],
+      "local_image": ""
+    },
     {
       "id": "8f7e5467f475f275",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52YTN4WnpJaGw0WTkza1p4UVA5MnBtYkNmbjVwZ09vcVFGdDQ2RHJLb2Y3SzhQLXlyTHlrQWgxaUR0eUV4QjdCM1hhdGlGMERFRWkteXVLcng5ejBudC1QSzAzZzVDM0tXYUR6TjJMY2ZwdVhqaW1UTUVYQXEzNjA?oc=5",

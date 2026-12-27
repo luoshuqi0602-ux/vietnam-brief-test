@@ -1,19 +1,19 @@
 # 菲律宾国别动态每日简报 (2026-12-27)
-> 更新时间：2026-12-27 19:14 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 0 条）
+> 更新时间：2026-12-27 21:55 (UTC+8) | 模式：审校版 | 本期精选 24 条（高冲击候选 0 条）
 
 ## 1. 政治：党政会议、政策、法治与治理（8 条）
 
-1. **马科斯预计于1月4日签署2027年预算**
-   - 
-   - 来源：Inquirer.net（12-27 17:46） | 情绪：中性 | 主体：Ferdinand Marcos Jr. | [原文](https://news.google.com/rss/articles/CBMinAFBVV95cUxPWUtfUkl2c3ZjRlBHdi1BNFc1YktKdEFRSW5rSXB2S0pHUWE2c2JaNW81R2lQM3ZyNXdjWkJMMkVZZFdraTZxQlphU184NHFEVzZBeTBUa0FfWkdXTXdzQ1Q1TU8yRlFvSW0tM0tlUVBZMHQzR0NtTnRkRVd3V1BNODFjWXpvRnBkNjJqNjl4dElUOWRzZjFTRWZCQU8?oc=5)
+1. **2027年预算测试马科斯政府反腐败承诺**
+   - 2027年7.2万亿比索的预算将考验马科斯政府反腐败的承诺，预算案需经总统签署。
+   - 来源：BusinessWorld PH（12-27 20:53） | 情绪：中性 | 主体：2027年预算 / 马科斯政府 / 反腐败 | [原文](https://bworldonline.com/the-nation/2026/12/27/803370/2027-national-budget-to-test-marcos-admins-reform-pledge/)
 
-2. **马科斯未患中风——马拉卡南宫声明**
-   - 
-   - 来源：Cebu Daily News（12-27 16:40） | 情绪：中性 | 主体：马科斯 | [原文](https://news.google.com/rss/articles/CBMihgFBVV95cUxQX1hkcXpZWWNGVlctLWZEN3lUOHhTMG5ycmtCeExPb2tweUluTnJVRmdMWVhjQ05iTGR4TUV1bHdVMlFCMkljX0cxR1FaV0wtVDZmZkdGMkVzRkdJVzdqenRydlBJZE9YVlV0Z1ZQVjYtNm9PVUlCV2tLb05Ma3RJZndvN1pMQdIBiwFBVV95cUxNb2NaX09oaTNPNFFDazVMQlVXUF9UbHdPT1A5a3QweVRBQVotM3A0SEh5RUJxR01wMURyMTEwY0hQMDNGajNsZWc0b09BRncwOUxfQ3Y3ZHh6ZGI3V3VCOVI1QzFGX1Fwa3VUOTFuazByUlNXWTJBcWpJVlp5MzhWc1hCc3pUQ2xncEZJ?oc=5)
+2. **众议院与马科斯政府关系依然紧密**
+   - 尽管经历了2026年的政治动荡，众议院与马科斯政府的关系依然紧密，政治分析师认为两者的动态并未独立。
+   - 来源：BusinessWorld PH（12-27 20:52） | 情绪：中性 | 主体：众议院 / 马科斯政府 | [原文](https://bworldonline.com/the-nation/2026/12/27/803369/house-gains-footing-but-still-tied-to-palace-analysts-say/)
 
-3. **马科斯否认中风报道**
-   - 菲律宾宫内副秘书克拉丽斯·卡斯特罗否认马科斯总统12月27日中风的报道，呼吁公众谨慎核实信息来源。
-   - 来源：Facebook（12-27 15:55） | 情绪：中性 | 主体：Ferdinand Marcos Jr. / Philippine Palace | [原文](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPeWYyZHYtOHExU1hjZ1NlVkg4WkFyM3phU2kxd0xsOUw0NHRkMHdPQlYxNEhjNGR1YXRIN0lQdXF4T1VpeUNId2FUa1Y0a3ZEd2pHUV9aVkphNFIyRlkwS2hwWl9GRTVRVTZVdzFfVlFVU2hvMTltNmlBQnRtbl9ZQVA2X1k4Q2x6TG1fTEdubjhyc3ZqNjNET3V4UnN4V2ZiOENaczM4Q2RJZmg2RHVkUkFnOUQ3UXBwLXdKSGNZRnB3dVVLR3V2dGYzZVNrUUpBUU1BSGI1Wkwtc1RNNVhF?oc=5)
+3. **马科斯政府仍有时间重新加入国际刑事法院**
+   - 菲律宾政府仍有时间在2028年总统任期结束前重新加入国际刑事法院，但需在2027年之前采取行动，否则决定可能由下一任政府作出。
+   - 来源：BusinessWorld PH（12-27 20:51） | 情绪：中性 | 主体：马科斯政府 / 国际刑事法院 / 菲律宾 | [原文](https://bworldonline.com/the-nation/2026/12/27/803368/marcos-may-still-rejoin-icc-as-phl-faces-legal-tests-2028-elections/)
 
 4. **参议员Gatchalian称参议院将优先处理取消非技术系统损失费用法案**
    - 加查利亚于2026年12月27日周日重申了他对参议院第2350号法案，即《系统损失费用废除法案》的推动，正值该国庆祝节能月之际。
@@ -37,33 +37,33 @@
 
 ## 2. 经济：发展、产业、财税、金融与贸易（9 条）
 
-1. **菲律宾完成19项东盟经济优先事项中的14项**
-   - 
-   - 来源：Metro News Central（12-27 18:16） | 情绪：偏多 | 主体：菲律宾 / 东盟 / 经济优先事项 | [原文](https://news.google.com/rss/articles/CBMirgFBVV95cUxQY1dLaXp6YlQ1aHJTdk5NVGdqYkRjZkdyZ0V0Q20yUWxWMFVaLUFnUll5anQwUExGR1ZMbjZPSXRqT2U4TVMtZkNlQlNhQTd2dlBQMHlFd183VGxMVXU0NlI4WTBkNk5IUkgzU1dGcHFhUlNQWjBjU2Zjdnh3anE5SWlydEhldzdlM2J1aVlyTW1Yd3lDNGtQTU42RHV2ZGU2Ym5pRjFOVkhqdlhBM0E?oc=5)
+1. **DBM将加强2028年预算基础设施项目筛选**
+   - 菲律宾预算与管理部将加强2028年预算中基础设施项目的筛选，包括使用地理坐标验证项目位置和增加公众参与度。
+   - 来源：BusinessWorld PH（12-27 20:54） | 情绪：中性 | 主体：DBM / 2028年预算 / 基础设施项目 | [原文](https://bworldonline.com/top-stories/2026/12/27/803358/dbm-to-tighten-screening-of-infrastructure-projects-for-2028-budget/)
 
-2. **奇瑞汽车菲律宾与Sierra United Green Transport达成电动车辆合作**
+2. **菲律宾经济增长的下一步挑战**
+   - 菲律宾经济在过去几十年取得了显著进展，从经常账户危机、不可持续的公共债务和不稳定转变为一个拥有更强大机构、更可信政策和更强外部冲击抵御能力的经济体。
+   - 来源：BusinessWorld PH（12-27 20:21） | 情绪：偏多 | 主体：菲律宾经济 / 经济政策 | [原文](https://bworldonline.com/opinion/2026/12/27/803345/from-resilience-to-productivity-the-next-challenge-for-philippine-growth/)
+
+3. **奇瑞汽车菲律宾与Sierra United Green Transport达成电动车辆合作**
    - 奇瑞汽车菲律宾公司向Sierra United Green Transport交付300辆电动车辆，标志着菲律宾公共交通电动化转型的重要一步。
    - 来源：BusinessWorld PH（12-27 18:02） | 情绪：偏多 | 主体：Chery Auto Philippines / Sierra United Green Transport | [原文](https://bworldonline.com/velocity/2026/12/27/803262/chery-auto-philippines-sierra-united-green-transport-forge-qev-fleet-partnership/)
 
-3. **比索兑美元可能在年末创历史新低**
+4. **比索兑美元可能在年末创历史新低**
    - 2026年最后两个交易日，比索兑美元可能继续测试历史新低，因为全球原油价格仍然居高不下。
    - 来源：BusinessWorld PH（12-27 18:02） | 情绪：中性 | 主体：Peso / dollar | [原文](https://bworldonline.com/banking-finance/2026/12/27/803301/peso-may-hit-new-lows-before-yearend/)
 
-4. **日本投资者净卖出海外债券**
+5. **日本投资者净卖出海外债券**
    - 日本投资者在截至12月19日的一周内净卖出1.36万亿日元的海外长期债券，创三个月来最快净卖出速度。
    - 来源：BusinessWorld PH（12-27 18:01） | 情绪：偏空 | 主体：Japanese investors / foreign bonds | [原文](https://bworldonline.com/banking-finance/2026/12/27/803298/japanese-investors-sell-most-foreign-bonds-in-three-months/)
 
-5. **菲律宾债务利息支付接近1万亿比索**
-   - 菲律宾债务利息支付达到2.06万亿比索。
-   - 来源：Bilyonaryo Business（12-27 17:12） | 情绪：中性 | 主体：菲律宾债务 | [原文](https://news.google.com/rss/articles/CBMimwFBVV95cUxPXzhyeC03eTU5MnhzRElhbHBsUzFlLXJvSEVfclBneEZyWUlTUEN6aWhwRjI3Zmk5OG1GOWNSMzhzeHZhZFpmUExuSHpMYmxEaVVhcWdEaTZTUUlnU0Jkc0VhSldZQnZtSEZXVzhuV1VKR0N5LXpvUHA0T0tsUDNFMXZRWGY5djc1dEd6MUw5N2JHVWlvTEc3aDNRcw?oc=5)
-
-6. **菲律宾2026-2027年旅游税法案仍待参议院审议**
-   - 目前旅游税法案尚未通过，涉及当前税率、支付对象、免税条款及支付方式。
-   - 来源：PhilNews（12-27 10:12） | 情绪：中性 | 主体：菲律宾央行 / 参议院 | [原文](https://news.google.com/rss/articles/CBMi5gFBVV95cUxONXBGWWNZdEU4UDRkbjZObWhnVWJ4a0ZpNnUtREN1a1VkMnhfN3BCWWxqdzhqcUFXZWI4YXhQSERWaFB4eGZOWHoycHdybWtHcXQ4UXZEU1JVbVJnQ1ozdGlvR3RzQTFYSG9uUVBtdkNrY180TFYyaXc0MkxCa3N0YmIwSTBMV2RWMkpUZTRRaUxtTDZGbl8zRDRLTE1xUWZuUjRRUWdIWGhjejd2b1VhazNIZDRFNEJ4VUJ6R2tRN3ZvVUF4Zkx1UzhLZGlfakRoQUtDOExpWFlCQXY4WnNDS05RekJZQQ?oc=5)
-
-7. **菲律宾获得大量外国投资承诺**
+6. **菲律宾获得大量外国投资承诺**
    - 菲律宾总统马科斯在2026年的国外访问中获得了约34亿美元的投资承诺，涉及制造业、可再生能源、物流和技术等行业。
    - 来源：Philstar.com（12-27 00:00） | 情绪：偏多 | 主体：菲律宾 / 34亿美元 / 马科斯 | [原文](https://www.philstar.com/headlines/2026/12/27/2579385/philippines-secures-new-investment-pledges-industries-2026)
+
+7. **议员呼吁扩大住宅太阳能安装贷款**
+   - 阿布拉议员Joseph B. Bernos欢迎总统马科斯指示政府金融机构扩大屋顶太阳能系统的融资选项，认为这有助于家庭应对高昂的电费。
+   - 来源：BusinessWorld PH（12-27 20:48） | 情绪：偏多 | 主体：阿布拉议员 / 总统马科斯 / 政府金融机构 | [原文](https://bworldonline.com/the-nation/2026/12/27/803364/wider-rooftop-solar-financing-pushed/)
 
 8. **2026年菲律宾汽车市场前景堪忧**
    - 中东冲突导致石油供应中断和价格上涨，全球经济衰退，菲律宾汽车市场可能难以达到50万辆的销售目标。
@@ -79,23 +79,23 @@
    - 
    - 来源：Facebook（12-27 11:05） | 情绪：偏多 | 主体：菲律宾政府 / Ralph Recto / 840万户家庭 | [原文](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSk14a0lzdEF1aWlLb3FlMEtlMlNCYmEweGZDa0EtUEQ5ZmtJNlN3V05QalZzYTBUOFVYb1U1SDFSRXRLcFZWeEF6OXV3al9lMGZXUGpZNlZURnRhaF9nTTRmcnU0dElfNjE5NWNobnZhZmNyTDV1LUZ4RzZHS0p4ai1tVTltaDVvTjN6SGtTOGdGNnY2ZDY2SGxVbzFUYXpyd0tsbWVIVWIteDNuZVd0a3dOY3BrVXhaYjctbW94aVZtX1E4bi1XLXNGUVJ5Nmx3LTRBTQ?oc=5)
 
-2. **马科斯签署专门老年医院法案**
+2. **前罗民雄市长和财政官因挪用公款被起诉**
+   - 前罗民雄市市长Salem R. Tansingco和财政官Irene Sy Banzuelo因未将315万比索的农业生计项目款项上缴市财政办公室被控贪污和挪用公款。
+   - 来源：BusinessWorld PH（12-27 20:48） | 情绪：偏空 | 主体：前罗民雄市市长Salem R. Tansingco / 财政官Irene Sy Banzuelo / 农业生计项目款项 | [原文](https://bworldonline.com/the-nation/2026/12/27/803363/ex-romblon-mayor-treasurer-to-face-graft-malversation-raps/)
+
+3. **马科斯签署专门老年医院法案**
    - 马科斯总统签署一项法案，创建专门的老年医院。
    - 来源：Rappler（12-27 15:14） | 情绪：偏多 | 主体：Ferdinand Marcos Jr. / specialty hospital for seniors | [原文](https://news.google.com/rss/articles/CBMiekFVX3lxTE55V3pDOTBTRTNrR3JQdWRoeE03dDFIS2IyTkxmaS0wcVJRMTdtMFNmamliNzF1SEdpWmhfYVMzZmxwcjBQN0VhMHJ2QktVajdyYVNnZDJUS08xMVc3XzU1U1pGZnRlU2RBMWNqYUFDbEt2V2NJUlZFZm53?oc=5)
 
-3. **新法要求建立菲律宾老年中心**
-   - 
-   - 来源：Inquirer.net（12-27 05:30） | 情绪：偏多 | 主体：菲律宾老年中心 | [原文](https://news.google.com/rss/articles/CBMilwFBVV95cUxOWm9fMzMxYnByVFhOM3JtTERpQWVrUDQyUVdIcGM3QkNtRlRiNUUxdXNtckdzaTczd2ZnamlxN2R0dmU1WDBfVmhHT3lyNzIwR0tkTTRneTVCeXFxVklKc2g3MTZCWlpBSlpna1BiaW04TUpIeUtldUhfdUFtNTNHazFZTGMwYWVDRmN3SVFFblU3MXhVOC1v0gGcAUFVX3lxTE9XcFZlVmpPd2xtcXZpV3BVa3kzOFFVaV9jQnFCbkVic3lXc18wR0VzaE5kTEVXclJKQkI3VWN1eXlndF9XWmV5My0xNE9wOWoza29hZlBFdnAyMDVDX2gxTXZLZVRTTUhHR3VUbGhVU1BMNGR2QjRLMThqYjNZc1p2OU5kR2JHemdSb05MN1BOWEl2Y0xoaWVqbHJkUw?oc=5)
-
 ## 5. 生态：环保、污染治理与绿色发展（2 条）
 
-1. **菲律宾参议院寻求调查海龟死亡事件**
+1. **2027年厄尔尼诺将对农业造成严重损失**
+   - 2027年厄尔尼诺现象将对菲律宾农业和渔业造成严重影响，预计损失高达300亿比索，几乎是上一次厄尔尼诺事件的两倍。
+   - 来源：BusinessWorld PH（12-27 20:55） | 情绪：偏空 | 主体：El Niño / Philippines | [原文](https://bworldonline.com/top-stories/2026/12/27/803360/el-nino-threatens-deeper-agriculture-losses-in-first-semester-of-2027/)
+
+2. **菲律宾参议院寻求调查海龟死亡事件**
    - 海龟死亡数量达到271只
    - 来源：The Star（12-27 10:51） | 情绪：偏空 | 主体：菲律宾参议院 / 海龟死亡 / 271只 | [原文](https://news.google.com/rss/articles/CBMivgFBVV95cUxNV20wNmdvT3dNS28ybG12SHB6MVlFTFpITG1lRTNFRDFwTy1ub2xOOFhtYmZYUDJ4NldjVFh6RUhuSF9MMThqejI2X2tRendfdmd2c1BOUkc4Q2ZnT2FjTVhwTkM3UEN2S2tTX2tNTWI5aC1Rdl9TdWUyYmQ4T25ZTUlVbXpmTDdzUEVlOG42ZTI1TUZ1bEg5ZzBzWWpVb0kxWFFWamhOa2dPSl8wNlZPd2J0TFlsZEl5VG14R0dB?oc=5)
-
-2. **菲律宾气候风险排名上升至第五**
-   - 根据德国观察机构发布的2027年气候风险指数，菲律宾在174个经济体中排名第五，反映了2025年极端天气事件的影响。
-   - 来源：BusinessWorld PH（12-27 18:50） | 情绪：中性 | 主体：菲律宾 / 德国观察机构 / 气候风险指数 | [原文](https://bworldonline.com/infographics/2026/12/27/803349/philippines-climbs-to-fifth-in-climate-risk-ranking/)
 
 ## 6. 对外外交：国际交往与双多边合作（2 条）
 
