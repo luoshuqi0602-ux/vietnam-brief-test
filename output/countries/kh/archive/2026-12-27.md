@@ -1,11 +1,11 @@
 # 柬埔寨国别动态每日简报 (2026-12-27)
-> 更新时间：2026-12-27 14:40 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 15 条（高冲击候选 0 条）
+> 更新时间：2026-12-27 19:14 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 19 条（高冲击候选 0 条）
 
 ## 1. 政治：党政会议、政策、法治与治理（3 条）
 
-1. **洪玛奈总理率团出席中国MLC峰会**
-   - 
-   - 来源：Khmer Times（12-27 12:35） | 情绪：中性 | 主体：洪玛奈 / MLC峰会 | [原文](https://news.google.com/rss/articles/CBMinAFBVV95cUxONHNMZWExNlMwc0NjY0ZIWGo0Qy1tMG5Rc0NuZTNRTGVmLWpFUWx4ZU5WRTJsZ2duNWVScGtVY1dkd2tqWnhmVXF0MS1ncHc0c2cya0xISTgyX1plRkVGX2FERHJwelJQbGNFSnpCR1B6MG5oRFdQSnZiYUVYczg0U1duUHE1QVhvbGRmUWdQX05CSUEwVnBqbXVLSnQ?oc=5)
+1. **韩国官员因人口贩卖被柬方拘留**
+   - 韩国庆州城市团队负责人A、一名韩国合作伙伴公司的季节工事务处理人员以及一名柬埔寨翻译共三人于11日前往柬埔寨，但据27日消息，他们因人口贩卖被当地当局拘留，至今未能回国。
+   - 来源：The Chosun Ilbo（12-27 08:05） | 情绪：偏空 | 主体：Gyeongju city / Cambodia | [原文](https://www.msn.com/en-xl/news/news/gyeongju-city-official-detained-in-cambodia-on-human-trafficking-charges/ar-AA2kplko)
 
 2. **柬埔寨：强音与脆弱的基础**
    - 2026年，柬埔寨在国际舞台上表现出更强的主权意识，但也面临国内难民问题。
@@ -22,7 +22,7 @@
    - 来源：Antara News EN（12-27 12:30） | 情绪：偏多 | 主体：Envision Energy / 柬埔寨 | [原文](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeGFHdGJkb19jeWh4OS1MMGtfd1hrYjRQWGRMNFdseWVFeDNJZHVQWlVXczZsUWxmRTJWWk1mcExNeU5paTVSMUY2OXE1VmxXeXFIUW8xN1FwR1JCUDVQdTM0NF9sQ2tVbzN0MFhFUHBPREVSYjA3OTVjNXl5R0c3UlhzMi1hWjhHTXEtaHZvbTZQMzc5TE53RW92OWlhTXAwS21la3NySUJsTGdsTlRfVExMR2tiRWlTdjk5R2JFV1dIbmhWQmRvUE5hSUx2bk5vcFHSAdIBQVVfeXFMTnhhR3RiZG9fY3loeDktTDBrX3dYa2I0UFhkTDRXbHllRXgzSWR1UFpVV3M2bFFsZkUyVlpNZnBMTXlOaWk1UjFGNjlxNVZsV3lxSFFvMTdRcEdSQlA1UHUzNDRfbENrVW8zdDBYRVBwT0RFUmIwNzk1YzV5eUdHN1JYczItYVo4R01xLWh2b202UDM3OUxOd0VvdjlpYU1wMEttZWtzcklCbExnbE5UX1RMTEdrYkVpU3Y5OUdiRVdXSG5oVkJkb1BOYUlMdm5Ob3BR?oc=5)
 
 2. **前金边机场重新开放**
-   - 
+   - 2025年12月25日，金边前国际机场波乔特朗正式开启新的篇章，作为一处公共景点，80公顷的公园为金边市民和游客提供了一个新的绿色空间。
    - 来源：TravelMole（12-27 12:12） | 情绪：中性 | 主体：金边机场 | [原文](https://news.google.com/rss/articles/CBMib0FVX3lxTE1URHVoanJkWFlTR0ZUN0NIcWNFMENPR3ZpZTRhaDNMUmg4UkVIQTRWbzdrNW8ySW95Q2cyS1RkNEYxbE13NThTYUlZMl9rTTlyc1BWTG85QXc5YkZsRVhoWmV2WkE5Ql9aOFFWb1VEYw?oc=5)
 
 3. **西港深水集装箱码头一期进度逾八成**
@@ -51,20 +51,36 @@
    - 柬泰两国在停火一周年之际，双方仍需共同努力以确保和平。
    - 来源：Cambodianess（12-27 10:54） | 情绪：中性 | 主体：柬泰两国 | [原文](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMEk4VFhkTUxmM2Y5QWdhUmszNHhQcEFDcEZBcDhXOUxQdkFraFVPZDNDY213VnFsenp1UjZJc2RNRlNfblpnY01rNV9SX1IybUc4dzFqdnNmRlpjNlRDNU5rODU0WGQzZlRmNDVUZWdWRDhPZEZ2bTBDMkR0YkU1dk5OR2IzRUlCUkFlYmhKRl81ZUdTY2g3MzhWZmZHSW02N2RLUVc1Ykw1UQ?oc=5)
 
-## 6. 对外外交：国际交往与双多边合作（4 条）
+## 6. 对外外交：国际交往与双多边合作（8 条）
 
-1. **聚焦：柬泰边境一年后**
+1. **洪玛奈出席中国澜湄峰会**
+   - 
+   - 来源：Khmer Times（12-27 15:06） | 情绪：中性 | 主体：Hun Manet / 澜湄峰会 | [原文](https://news.google.com/rss/articles/CBMilwFBVV95cUxQVzVfVUpkanlBTHUzU25HZloxT1ZaS2ZTT0o2ZnRMM3dDR2tNd1pFUmUzSXdmQ2hpcmtKSy03UHRLSF9pbWZ6TzV5UHRsRmlmdXQwbXZtS1FDeWZDY0lLNWN6N0Q3OWFpLUVaYkx0M1oyR2NSZ1loemJZSi05MkFiZjFwZ2h5ZHVfUlF1Tlhhcmc2ZnJ2blFj?oc=5)
+
+2. **西哈努克谈柬泰关系恢复前景**
+   - 在曼谷唐拉梅uang空军基地2号航站楼6号翼，西哈萨克表示，局势已经趋于平静，柬埔寨似乎有所缓和。
+   - 来源：Nation Thailand（12-27 14:58） | 情绪：中性 | 主体：Sihasak / 柬泰关系 | [原文](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wMmNadzdQa2djdmcyR1NhY0tpSkp0cTZidHZOUFlSNEg1LTktengydEtOY0VhWWY1UVVodjZYR2k1cGQ2ZUZXLUtLby1kNi16eGhLbGNNNUoteHNUeDg4?oc=5)
+
+3. **欧盟敦促柬泰履行停火承诺**
+   - 
+   - 来源：Khmer Times（12-27 14:56） | 情绪：中性 | 主体：欧盟 / 柬泰停火承诺 | [原文](https://news.google.com/rss/articles/CBMivwFBVV95cUxNa01KRGM3RFF0TXRWN1VWOWtmMHlSd2pjRzc3bnBFaGIzQnp4UHFkMXhlY1VQR2tPV1NHQi12ZzlnQWQ3cDRteUtEXzlhRU43bjBQbS1IbDhLN2FzSHJXUzB5QmZJanFVTmlDenk3ZDhzSWZPWTd0NFpsTEdKblRqclVsRmZfckk0S21fbnZGNldPV203LWZFNXdyWkJOR1RDeG9IM1V5cjhDbTgwaDZoN1dtemxNdDlhUWxIRjhfOA?oc=5)
+
+4. **聚焦：柬泰边境一年后**
    - 一年前停火后，仍有约2万名柬人无法返回家园。
    - 来源：Nikkei Asia（12-27 08:01） | 情绪：中性 | 主体：柬泰边境 / 停火 | [原文](https://news.google.com/rss/articles/CBMilgFBVV95cUxPV3RCR1VDUHFOeFBUZzh6cFRkak9lcnhNZXBzMnNrYk9la2dOelVvd2RGTVZMdG5IYUZONjN5VFo3NlBvVlRXWlJ1b3p6R3MyZ21xVE1GZWR3RGU2QkVRekNkWDhKREttM3FWN1VoZVY3LTZjTUwyX0VsME9OQlpzNHhhaENxODZVOHBJMW50Y3JNQ1RjVWc?oc=5)
 
-2. **柬泰边境重开前景渺茫**
+5. **泰国副外长Sihasak誓言继续外交努力**
+   - 泰国副外长Sihasak表示将继续努力保护泰国利益，承认与邻国谈判需要时间和耐心。
+   - 来源：Khaosod English（12-27 02:36） | 情绪：中性 | 主体：Sihasak Phuangketkeow / Thailand / Cambodia | [原文](https://www.khaosodenglish.com/politics/2026/12/27/sihasak-vows-to-keep-talking-as-thailand-works-to-mend-ties-with-cambodia/)
+
+6. **柬泰边境重开前景渺茫**
    - 泰国总理安纳通·查林威拉库昨天表示，目前泰国与柬埔寨的边境关口重新开放的可能性不大。
    - 来源：Khmer Times（12-27 12:09） | 情绪：中性 | 主体：柬泰边境 | [原文](https://news.google.com/rss/articles/CBMisgFBVV95cUxQM3duMVpVTkYtSDd5R2Z3Q3pyLVBBVnBwbHVweVVVaUpQS1FuenZNVWZ3cUVjWkJSa0hVZ003ZzJwUlo4NmViMjZDc3BScm0yZkNaUHZjUUNraF8yNU8xVEQ0aTZSbXFzT2QxQ3hseXNCbEdyU3hQNjJhTU5Yb0d3a2JXZzFLUHROTGlwa0twTm5FVl9OWktWeGRzbjRSeVFKU0pEc1EyemFUV2FGTVdBaXVR?oc=5)
 
-3. **边境不能仅靠围栏和部队界定**
+7. **边境不能仅靠围栏和部队界定**
    - 柬和平论坛主席观点
    - 来源：Khmer Times（12-27 11:32） | 情绪：中性 | 主体：柬和平论坛主席 | [原文](https://news.google.com/rss/articles/CBMitgFBVV95cUxOck8xZFhPVE9GMy0yQUt3VTZOMDRVeXdiaHBpWHlYbXNoWTRFSTVvWmsyS04tejlYNkNXcU41MGhMRWp2UVpBQ1hDTHBpWDNvOGs5Uk16UGlBWDljMU1wWVByOXJ0M29LSDhFVVltZGJpYXRISjIydEoxOGZtZEJfRV9wYWNXdm9tYkJXNGFrOHNIcHQ4Ymt4d1VzUlhRQWJGNzA5QmUxWHpnbW5KZkRMd0ZGeGV2dw?oc=5)
 
-4. **泰国与柬埔寨边境检查站暂不开放**
+8. **泰国与柬埔寨边境检查站暂不开放**
    - 
    - 来源：Thaiger（12-27 12:18） | 情绪：中性 | 主体：泰国 / 柬埔寨 / 边境检查站 | [原文](https://news.google.com/rss/articles/CBMikwFBVV95cUxQWTFPZUNlTXhxREJJZGdmSllKUDU2dm4wZks5cnc5RnZTcmdwTHQ3V21rSGoySFBsa05aakNTY2ZXMF96SDlMSWZOWE1WOWhJX254YXEwY0dXT2VvNWhxLWdlX3hvTWNCZUFJVjJWTFlQMEMyaHdLQlhwMHZqWS1KRHdMWmFQcGhJQ0dKUmhkVENMM1E?oc=5)

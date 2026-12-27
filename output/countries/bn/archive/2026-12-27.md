@@ -1,5 +1,5 @@
 # 文莱国别动态每日简报 (2026-12-27)
-> 更新时间：2026-12-27 14:47 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 10 条（高冲击候选 0 条）
+> 更新时间：2026-12-27 19:18 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 11 条（高冲击候选 0 条）
 
 ## 2. 经济：发展、产业、财税、金融与贸易（4 条）
 
@@ -33,7 +33,7 @@
    - 文莱Rambai地区居民成立Canang Gema Budaya（CGB）Jati Dusun文化团体，旨在保护和传承Jati Dusun的文化遗产。
    - 来源：Pelita Brunei 国内新闻（12-27 07:00） | 情绪：偏多 | 主体：Canang Gema Budaya（CGB）Jati Dusun文化团体 / Rambai地区 / 文莱 | [原文](https://www.pelitabrunei.gov.bn/berita/nasional/memartabatkan-khazanah-kebudayaan-warisan-puak-jati-dusun)
 
-## 4. 社会：教育、医疗、民生与公共安全（3 条）
+## 4. 社会：教育、医疗、民生与公共安全（4 条）
 
 1. **社会：Back to School计划支持RS儿童教育**
    - AFSA启动Back to School计划，为RS儿童提供学习用品，减轻家庭经济负担。
@@ -43,6 +43,10 @@
    - 家长开始为2027学年开学准备，购买学生所需的学习用品，如校服、鞋子、书包、书籍和文具等。
    - 来源：Pelita Brunei 国内新闻（12-27 06:38） | 情绪：中性 | [原文](https://www.pelitabrunei.gov.bn/berita/nasional/kelengkapan-persekolahan-anak-anak-diberi-keutamaan)
 
-3. **信仰、耐心是男子坚强的基础**
+3. **文莱穆拉和图通地区可能面临供水中断**
+   - 
+   - 来源：Borneo Bulletin（12-27 04:04） | 情绪：中性 | [原文](https://news.google.com/rss/articles/CBMihAFBVV95cUxPZ0VrYzZ3Mm0wSlNUdWV6Qm5wVDM4LVhRWEhHYk1sMnM3M0xiLTY0LWVrcXVwZEV2aC1xaFlrUnlTSWFxTFpKV3FmSWFlbGdDWERrYlZucTNEMGZHQVlJNUZjT0RydHlidkVITDFJRmY5dmdPOFZXbGRCZTdyZWVvWmZvaE4?oc=5)
+
+4. **信仰、耐心是男子坚强的基础**
    - 文莱政府强调，一个人的力量不仅在于体力、地位或财富，更在于信仰、耐心和坚定的意志。
    - 来源：Pelita Brunei 国内新闻（12-27 07:02） | 情绪：偏多 | 主体：文莱政府 / 信仰 / 耐心 | [原文](https://www.pelitabrunei.gov.bn/berita/nasional/keimanan-kesabaran-asas-keteguhan-diri-lelaki)

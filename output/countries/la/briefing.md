@@ -1,7 +1,7 @@
 # 老挝国别动态每日简报 (2026-12-27)
-> 更新时间：2026-12-27 14:43 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 3 条（高冲击候选 0 条）
+> 更新时间：2026-12-27 19:14 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 4 条（高冲击候选 0 条）
 
-## 2. 经济：发展、产业、财税、金融与贸易（2 条）
+## 2. 经济：发展、产业、财税、金融与贸易（3 条）
 
 1. **老挝为何恳请中国继续向南修铁路**
    - 老挝希望中老铁路带来经济利益，请求中国进一步扩展铁路网络。
@@ -10,6 +10,10 @@
 2. **万象论坛启幕，中老互联互通再升级**
    - 万象论坛开幕，进一步推动中老两国在交通、贸易等领域的互联互通。
    - 来源：见道网（12-27 09:52） | 情绪：偏多 | 主体：万象论坛 / 中老互联互通 | [原文](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1mT0RhbEcxSW1nejVKWlNudmFUenNYejFYZDVHM3F1ZFlmNVpRZ2hfLVpxQ3h4SEE3aWJYV21fM2dDTjFaTXQ4M1ZmXzIta1laQWNtUA?oc=5)
+
+3. **老挝签署4830万美元亚洲开发银行贷款的中央供水系统建设项目合同**
+   - 合同金额为216.8174万美元，由老挝管道工业技术有限公司和MLT建设-维修电气和灌溉有限公司组成的联合体承建。项目由亚洲开发银行提供4830万美元贷款资助。
+   - 来源：The Star（12-27 01:18） | 情绪：中性 | 主体：老挝管道工业技术有限公司 / MLT建设-维修电气和灌溉有限公司 / 亚洲开发银行 | [原文](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/27/laos-inks-us216mil-contract-on-water-supply-in-central-laos)
 
 ## 6. 对外外交：国际交往与双多边合作（1 条）
 
