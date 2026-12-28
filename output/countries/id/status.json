@@ -1,19 +1,30 @@
 {
   "country": "id",
   "country_zh": "印尼",
-  "level": "degraded",
-  "level_label": "⚠️ 部分异常",
-  "message": "未抓到通过初筛的当日稿件",
+  "level": "ok",
+  "level_label": "✅ 运行正常",
+  "message": "全部信源与功能正常",
   "sources_recovered": [],
-  "today_candidates_before_dedup": 0,
-  "checked_at": "2026-12-28T00:50:45+08:00",
+  "today_candidates_before_dedup": 126,
+  "checked_at": "2026-12-28T15:24:54+08:00",
   "sources_total": 19,
   "sources_failed": [],
   "sources_empty": [],
-  "curated_count": 0,
+  "curated_count": 23,
   "ai_enabled": true,
-  "ai_processed_this_run": 59,
+  "ai_processed_this_run": 114,
   "fx_ok": true,
-  "excluded_publisher_dates": {},
-  "selection_changes": []
+  "excluded_publisher_dates": {
+    "0c5c30dbaba6fe76": "2026-12-25T12:53:01+08:00"
+  },
+  "selection_changes": [
+    [
+      "8a41b0dab14b6dd0",
+      "017610b1e8adb99c"
+    ],
+    [
+      "7fe89bb6a8bbf3d0",
+      "cb4723f221fcf71b"
+    ]
+  ]
 }

@@ -3,32 +3,23 @@
   "country_zh": "东帝汶",
   "level": "degraded",
   "level_label": "⚠️ 部分异常",
-  "message": "当日候选经相关性筛选和去重后未入选",
-  "sources_recovered": [
+  "message": "1 个信源抓取失败（东帝汶政府官方门户）",
+  "sources_recovered": [],
+  "today_candidates_before_dedup": 18,
+  "checked_at": "2026-12-28T15:47:31+08:00",
+  "sources_total": 13,
+  "sources_failed": [
     {
-      "id": "tl_gov_en",
       "name": "东帝汶政府官方门户",
-      "lang": "en",
-      "count": 1,
-      "error": null,
-      "primary_error": "URLError: <urlopen error timed out>",
-      "actual_source": "东帝汶政府网站新闻索引",
-      "used_fallback": true,
-      "today_count": 0,
-      "latest_date": "2026-12-21"
+      "error": "备用源未返回有效条目"
     }
   ],
-  "today_candidates_before_dedup": 2,
-  "checked_at": "2026-12-28T00:56:50+08:00",
-  "sources_total": 13,
-  "sources_failed": [],
   "sources_empty": [
-    "中文东帝汶政经快讯",
     "大日出气田、贸易与外资（Bing）"
   ],
-  "curated_count": 0,
+  "curated_count": 10,
   "ai_enabled": true,
-  "ai_processed_this_run": 1,
+  "ai_processed_this_run": 18,
   "fx_ok": true,
   "excluded_publisher_dates": {},
   "selection_changes": []

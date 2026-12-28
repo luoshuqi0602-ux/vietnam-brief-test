@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T00:56:38.522023+08:00",
-  "batch_id": "52139649372-1",
+  "generated_at": "2026-12-28T15:47:20.667858+08:00",
+  "batch_id": "52245439797-1",
   "country": {
     "code": "tl",
     "flag": "🇹🇱",
@@ -29,8 +29,8 @@
       "primary_error": null,
       "actual_source": "Tatoli 葡文新闻",
       "used_fallback": false,
-      "today_count": 0,
-      "latest_date": "2026-12-26"
+      "today_count": 10,
+      "latest_date": "2026-12-28"
     },
     {
       "id": "tatoli_en",
@@ -41,20 +41,20 @@
       "primary_error": null,
       "actual_source": "东帝汶国家通讯社 Tatoli（英文）",
       "used_fallback": false,
-      "today_count": 0,
-      "latest_date": "2026-12-23"
+      "today_count": 1,
+      "latest_date": "2026-12-28"
     },
     {
       "id": "gnews_en_country_7dim",
       "name": "东帝汶外交防务与社会生态动态",
       "lang": "en",
-      "count": 2,
+      "count": 1,
       "error": null,
       "primary_error": null,
       "actual_source": "东帝汶外交防务与社会生态动态",
       "used_fallback": false,
-      "today_count": 0,
-      "latest_date": "2026-12-27"
+      "today_count": 1,
+      "latest_date": "2026-12-28"
     },
     {
       "id": "bing_official",
@@ -72,37 +72,37 @@
       "id": "tl_gov_en",
       "name": "东帝汶政府官方门户",
       "lang": "en",
-      "count": 1,
-      "error": null,
+      "count": 0,
+      "error": "备用源未返回有效条目",
       "primary_error": "URLError: <urlopen error timed out>",
       "actual_source": "东帝汶政府网站新闻索引",
       "used_fallback": true,
       "today_count": 0,
-      "latest_date": "2026-12-21"
+      "latest_date": ""
     },
     {
       "id": "gnews_en_policy",
       "name": "东帝汶财政、央行与入盟",
       "lang": "en",
-      "count": 4,
+      "count": 2,
       "error": null,
       "primary_error": null,
       "actual_source": "东帝汶财政、央行与入盟",
       "used_fallback": false,
-      "today_count": 1,
+      "today_count": 2,
       "latest_date": "2026-12-28"
     },
     {
       "id": "gnews_zh_finance",
       "name": "中文东帝汶政经快讯",
       "lang": "zh",
-      "count": 0,
+      "count": 1,
       "error": null,
       "primary_error": null,
       "actual_source": "中文东帝汶政经快讯",
       "used_fallback": false,
-      "today_count": 0,
-      "latest_date": ""
+      "today_count": 1,
+      "latest_date": "2026-12-28"
     },
     {
       "id": "bing_policy",
@@ -120,12 +120,12 @@
       "id": "gnews_en_intl",
       "name": "国际外媒东帝汶政经",
       "lang": "en",
-      "count": 4,
+      "count": 3,
       "error": null,
       "primary_error": null,
       "actual_source": "国际外媒东帝汶政经",
       "used_fallback": false,
-      "today_count": 1,
+      "today_count": 3,
       "latest_date": "2026-12-28"
     },
     {
@@ -168,7 +168,7 @@
       "id": "bing_credit",
       "name": "银行、能源公司与基建融资（Bing）",
       "lang": "en",
-      "count": 1,
+      "count": 2,
       "error": null,
       "primary_error": null,
       "actual_source": "银行、能源公司与基建融资（Bing）",
@@ -179,55 +179,644 @@
   ],
   "fx": {
     "snap_date": "2026-12-28",
-    "as_of": "2026-12-27 00:02 UTC",
+    "as_of": "2026-12-28 00:02 UTC",
     "source": "OpenER",
     "currency": "USD",
     "items": [
       {
         "snap_date": "2026-12-28",
         "source": "OpenER",
-        "as_of": "2026-12-27 00:02 UTC",
+        "as_of": "2026-12-28 00:02 UTC",
         "code": "EUR",
-        "buy": 1.070175,
-        "transfer": 1.070175,
-        "sell": 1.070175,
-        "chg_pct": 0.0
+        "buy": 1.069827,
+        "transfer": 1.069827,
+        "sell": 1.069827,
+        "chg_pct": -0.03251804611395472
       },
       {
         "snap_date": "2026-12-28",
         "source": "OpenER",
-        "as_of": "2026-12-27 00:02 UTC",
+        "as_of": "2026-12-28 00:02 UTC",
         "code": "AUD",
-        "buy": 0.652046,
-        "transfer": 0.652046,
-        "sell": 0.652046,
-        "chg_pct": 0.0
+        "buy": 0.651001,
+        "transfer": 0.651001,
+        "sell": 0.651001,
+        "chg_pct": -0.160264766596216
       },
       {
         "snap_date": "2026-12-28",
         "source": "OpenER",
-        "as_of": "2026-12-27 00:02 UTC",
+        "as_of": "2026-12-28 00:02 UTC",
         "code": "SGD",
-        "buy": 0.769655,
-        "transfer": 0.769655,
-        "sell": 0.769655,
-        "chg_pct": 0.0
+        "buy": 0.769614,
+        "transfer": 0.769614,
+        "sell": 0.769614,
+        "chg_pct": -0.00532706212523244
       },
       {
         "snap_date": "2026-12-28",
         "source": "OpenER",
-        "as_of": "2026-12-27 00:02 UTC",
+        "as_of": "2026-12-28 00:02 UTC",
         "code": "CNY",
-        "buy": 0.14947,
-        "transfer": 0.14947,
-        "sell": 0.14947,
-        "chg_pct": 0.0
+        "buy": 0.149573,
+        "transfer": 0.149573,
+        "sell": 0.149573,
+        "chg_pct": 0.06891014919383137
       }
     ]
   },
-  "curated_count": 0,
+  "curated_count": 10,
   "high_shocks": 0,
-  "archive_count": 411,
+  "archive_count": 425,
   "pdf": "briefing_latest.pdf",
-  "articles": []
+  "articles": [
+    {
+      "id": "ec8fedcb7911d29a",
+      "url": "https://tatoli.tl/2026/12/28/kaleidoskopiu-2026-me-koloka-manorin-1-143-ba-ensinu-baziku-maibe-nesesidade-rekursu-umanu-kontinua-sai-preokupasaun/",
+      "source_id": "tatoli_pt",
+      "source_name": "Tatoli 葡文新闻",
+      "lang": "pt",
+      "raw_title": "Kaleidoskópiu 2026: ME koloka manorin 1.143 ba ensinu báziku, maibé nesesidade rekursu umanu kontinua sai preokupasaun",
+      "raw_summary": "DILI, 28 Dezembru 2026 (TATOLI)—Substituisaun manorin ne’ebé tama ba idade reforma, distribuisaun profesór ba eskola sira iha territóriu no falta kandidatu iha disiplina balun sai nu’udár dezafiu importante ba Ministériu Edukasaun (ME) durante tinan 2026. Liuhusi programa Bolsa Kandidatu (BK), Governu konsege koloka manorin foun 1.143 ba Ensinu Báziku (EB), maibé nesesidade rekursu umanu, liuliu ... The post Kaleidoskópiu 2026: ME koloka manorin 1.143 ba ensinu báziku, maibé nesesidade rekursu umanu kontinua sai preokupasaun appeared first on TATOLI Agência Noticiosa de Timor-Leste .",
+      "image_url": "https://tatoli.tl/wp-content/uploads/2026/02/c6f082ce-d6e9-4259-bae2-087dad9b2f3f.jpeg",
+      "published_at": "2026-12-28T07:31:08+00:00",
+      "fetched_at": "2026-12-28T07:43:27.696729+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "society",
+      "title": "东帝汶教育部长宣布2026年基础教育教师招聘1143人",
+      "summary": "东帝汶教育部长宣布2026年将招聘1143名基础教育教师，但面临持续的人才短缺问题。",
+      "importance": 4,
+      "tags_json": "[\"东帝汶教育部长\", \"基础教育教师\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"东帝汶教育部长\", \"基础教育教师\", \"教育部\"]",
+      "first_shown_date": null,
+      "body_text": "DILI, 28 Dezembru 2026 (TATOLI) —Substituisaun manorin ne’ebé tama ba idade reforma, distribuisaun profesór ba eskola sira iha territóriu no falta kandidatu iha disiplina balun sai nu’udár dezafiu importante ba Ministériu Edukasaun (ME) durante tinan 2026. Liuhusi programa Bolsa Kandidatu (BK), Governu konsege koloka manorin foun 1.143 ba Ensinu Báziku (EB), maibé nesesidade rekursu umanu, liuliu ba Ensinu Sekundáriu (ES), kontinua sai preokupasaun ba sistema edukasaun nasionál.\n\nIha inísiu tinan 2026, ME hahú ho esforsu atu responde ba falta manorin ne’ebé mosu tanba profesór na’in-1.000 resin tama ona ba idade reforma obrigatória. Iha Janeiru, ministériu hahú xamada ba kandidatu Bolsa Kandidatu ne’ebé seidauk hetan kolokasaun, hodi kompleta dokumentu nesesáriu atubele tama iha prosesu distribuisaun ba eskola sira-ne’ebé presiza manorin.\n\nSekretáriu Estadu Ensinu Sekundáriu Jerál no Ensinu Sekundáriu Tékniku-Vokasionál, Domingos Lopes Lemos, iha tempu ne’ebá esplika katak ME apela ba kandidatu sira-ne’ebé nafatin iha lista Bolsa Kandidatu atu kompleta dokumentu, hodi fasilita kolokasaun ba eskola sira-ne’ebé enfrenta falta profesór.\n\nIha prosesu ne’e, ME identifika kandidatu Bolsa Kandidatu ensinu báziku hamutuk 903 ne’ebé seidauk hetan kolokasaun. Xamada ne’e hala’o tuir Desizaun Ministeriál Nú. 5/2025, kona-ba Ensinu Báziku siklu dahuluk no daruak, no Despaxu Ministeriál Nú. 32/GM-ME/X/2025. Objetivu mak asegura katak vaga ne’ebé husik mamuk tanba reforma bele prenxe lalais, hodi la interrompe prosesu aprendizajen ba estudante sira.\n\nManorin 1.143 simu pose, kolokasaun ba territóriu tomak\n\nIha loron 28 Fevereiru 2026, esforsu rekrutamentu ne’e atinje etapa importante ida bainhira manorin na’in-1.143, rekrutadu liuhusi programa Bolsa Kandidatu ba Ensinu Báziku, simu pose no tama iha rejime karreira dosente.\n\nMinistra Edukasaun, Dulce de Jesus Soares, iha serimónia pose ne’ebé hala’o iha Jináziu, Kolmera, konsidera katak nomeasaun ne’e marka etapa importante ida iha istória programa Bolsa Kandidatu, tanba integra manorin foun sira atu asegura kontinuidade prosesu aprendizajen iha eskola sira.\n\nMinistra ne’e husu ba manorin foun sira atu hala’o kna’ar ho dedikasaun no hanorin labarik sira ho laran, tanba edukasaun bázika, liuliu literasia no numerasia, sai hanesan fundamentu ba sira-nia dezenvolvimentu iha futuru.\n\n“Ohin loron marka istória importante ida, ho númeru emposadu (manorin) barak tebes durante istória programa Bolsa Kandidatu manorin nian. Serimónia toma pose ne’e formaliza integra manorin foun hamutuk 1.143 iha rejime karreira dosente,” Dulce de Jesus Soares hateten.\n\nManorin na’in-1.143 ne’e kompostu husi feto na’in-655 no mane na’in-488. Sira distribui ba munisípiu hotu, inklui Dili manorin na’in-243, Baukau 122, Vikeke 110, Bobonaru 104, Lautein 90, Ermera 87, Kovalima 83, Ainaru 71, Manufahi 65, Manatutu 52, Likisá 51, Aileu 34, Oekusi 23 no Ataúru na’in-6.\n\nMaski kolokasaun ne’e aumenta disponibilidade manorin ba eskola sira, prosesu aseitasaun la’ós kandidatu hotu simu oportunidade ne’ebé oferese. Husi kandidatu na’in-1.181 ne’ebé simu xamada dahuluk, na’in-92 rejeita kolokasaun. ME halo tan xamada ba lista rezerva, no ikusm",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "帝力，2026年12月28日（塔托利）——在基础教育改革即将生效之际，2026年东帝汶教育部（ME）面临一个重要的挑战，即分配1143名基础教育教师（EB），尽管已经收到了大量申请，但仍然需要进一步的资源支持，以继续关注基础教育和中学教育系统的发展。\n\n在2026年初，教育部开始努力应对教师短缺的问题，预计短缺人数将达到1000人。1月，教育部启动了‘候选人补助金’（BK）计划，旨在促进教师招聘，要求申请者提交完整的必要文件以完成学校分配程序。\n\n东帝汶教育部第二中等教育及技术-职业中等教育秘书Domíngos Lopes Lemos在解释时指出，教育部呼吁所有申请基础教育教师职位的候选人提交完整的申请文件，以便更好地促进学校招聘教师。\n\n在招聘过程中，教育部确定了903名‘候选人补助金’基础教育教师的申请者。根据2025年第5号部长决议和2025年第32号部长令，教育部的目标是确保改革顺利进行，不中断学生的学习进程。\n\n1143名教师的招聘工作正在进行中，\n\n在2026年2月28日，招聘工作达到了一个重要阶段，成功招募了1143名基础教育教师，这些教师将进入教师职业制度。\n\n东帝汶教育部长杜尔塞·德·耶稣·索萨在科姆拉的基尼亚祖仪式上宣布，这标志着东帝汶“奖学金候选人”计划的一个重要阶段，旨在确保教师队伍的持续性，促进学校教育过程的连续性。\n\n杜尔塞·德·耶稣·索萨部长表示，这是一项重要的举措，旨在加强教师队伍，特别是基础教育，提高识字率和数学能力，为未来国家发展奠定基础。“这是奖学金候选人计划历史上人数最多的一次，仪式正式确认了1143名教师的入职制度。”杜尔塞·德·耶稣·索萨说道。\n\n1143名教师中，655名为男性，488名为女性。分配到各市县，包括帝力243名，鲍克奥122名，维凯110名，博布纳鲁104名，拉图恩90名，埃尔梅拉87名，科瓦利马83名，阿纳鲁71名，马努法希65名，马纳图图52名，利基萨51名，艾卢34名，欧库西23名，阿塔乌鲁6名。\n\n尽管增加了教师的可用性，但招聘过程仍然提供了给候选人的机会。共有1181名候选人参加了选拔，其中92人被拒绝。没有候选人进入候补名单。",
+      "tags": [
+        "东帝汶教育部长",
+        "基础教育教师"
+      ],
+      "entities": [
+        "东帝汶教育部长",
+        "基础教育教师",
+        "教育部"
+      ],
+      "detail_points": [
+        "东帝汶教育部长宣布2026年招聘1143名基础教育教师，旨在应对教师短缺问题，特别是基础教育阶段。",
+        "教育部长Dulce de Jesus Soares强调该计划对确保教育连续性的重要性。",
+        "招聘工作已进入关键阶段，预计28日完成。",
+        "招聘将采用新的职业制度，确保教师培训和职业发展。"
+      ],
+      "direct_url": "https://tatoli.tl/2026/12/28/kaleidoskopiu-2026-me-koloka-manorin-1-143-ba-ensinu-baziku-maibe-nesesidade-rekursu-umanu-kontinua-sai-preokupasaun/",
+      "related_sources": [
+        {
+          "source_name": "Tatoli 葡文新闻",
+          "url": "https://tatoli.tl/2026/12/28/kaleidoskopiu-2026-me-koloka-manorin-1-143-ba-ensinu-baziku-maibe-nesesidade-rekursu-umanu-kontinua-sai-preokupasaun/"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "ec8fedcb7911d29a"
+      ],
+      "local_image": "images/ec8fedcb7911d29a.jpg"
+    },
+    {
+      "id": "35aad157b6335da2",
+      "url": "https://tatoli.tl/2026/12/28/kaleidoskopiu-mprm-finaliza-dokumentu-tolu-no-timor-gap-hametin-pozisaun-iha-greater-sunrise/",
+      "source_id": "tatoli_pt",
+      "source_name": "Tatoli 葡文新闻",
+      "lang": "pt",
+      "raw_title": "Kaleidoskópiu: MPRM finaliza dokumentu tolu no Timor GAP hametin pozisaun iha Greater Sunrise",
+      "raw_summary": "DILI, 28 Dezembru 2026 (TATOLI) – Tinan 2026 sai períodu importante ba preparasaun dezenvolvimentu kampu gás Greater Sunrise, ho Ministériu Petróleu no Rekursu Minerál (MPRM) finaliza ona dokumentu importante tolu, Timor GAP aumenta partisipasaun iha projetu ne’e no Governu hahú estudu tékniku ba rota gazodutu husi Greater Sunrise no Bayu-Undan mai Natarbora, munisípiu Manatutu. Durante ... The post Kaleidoskópiu: MPRM finaliza dokumentu tolu no Timor GAP hametin pozisaun iha Greater Sunrise appeared first on TATOLI Agência Noticiosa de Timor-Leste .",
+      "image_url": "https://tatoli.tl/wp-content/uploads/2026/04/S1L1007.jpg",
+      "published_at": "2026-12-28T04:38:18+00:00",
+      "fetched_at": "2026-12-28T07:43:27.696729+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "东帝汶石油矿产部完成Timor GAP文件",
+      "summary": "东帝汶石油矿产部完成了关于Greater Sunrise气田的三份重要文件，Timor GAP增加了参与该项目的机会。",
+      "importance": 4,
+      "tags_json": "[\"东帝汶石油矿产部\", \"Timor GAP\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"东帝汶石油矿产部\", \"Timor GAP\", \"Greater Sunrise气田\"]",
+      "first_shown_date": null,
+      "body_text": "DILI, 28 Dezembru 2026 (TATOLI) – Tinan 2026 sai períodu importante ba preparasaun dezenvolvimentu kampu gás Greater Sunrise , ho Ministériu Petróleu no Rekursu Minerál (MPRM) finaliza ona dokumentu importante tolu, Timor GAP aumenta partisipasaun iha projetu ne’e no Governu hahú estudu tékniku ba rota gazodutu husi Greater Sunrise no Bayu-Undan mai Natarbora, munisípiu Manatutu.\n\nDurante tinan ne’e, Governu Timor-Leste kontinua foti medida estratéjika sira atu hametin pozisaun país nian iha dezenvolvimentu Greater Sunrise , inklui finalizasaun kuadru regulatóriu, negosiasaun no akizisaun partisipasaun interese, no preparasaun infraestrutura atu lori gás naturál mai Timor-Leste.\n\nMPRM finaliza dokumentu prinsipál tolu ba dezenvolvimentu Greater Sunrise\n\nIha loron 28 Agostu 2026, Ministru Petróleu no Rekursu Minerál, Francisco Monteiro, informa katak MPRM finaliza ona dokumentu importante tolu ne’e ba dezenvolvimentu kampu Greater Sunrise , mak Kódigu Mineiru ba Petróleu (Petroleum Mining Code – PMC), Kontratu Fahe Produsaun no Rejime Fiskál.\n\n“Dokumentu Kódigu Mineiru ba Petróleu finaliza uluk iha fulan-Marsu no rua seluk ita-nia ekipa konsege halo negosiasaun iha Austrália. Joint venture no Timor Gap konsege konvense malu hodi bele simu saida mak Estadu sira aprezenta. Agora, dokumentu tolu ne’e hothotu ita simu no aseita ona ka finaliza”, Francisco Monteiro afirma.\n\nNia konsidera finalizasaun dokumentu hirak-ne’e nu’udar pasu pozitivu ida ne’ebé hatudu katak Timor-Leste liu ona faze ida importante ida iha prosesu preparasaun dezenvolvimentu kampu gás ne’e.\n\nFaze tuirmai mak diskusaun kona-ba planu ndezenvolvimentu kampu nian, ho objetivu atu armoniza proposta rua, ida husi Austrália no ida husi Timor-Leste, hodi hetan planu dezenvolvimentu ida de’it.\n\nTimor GAP aumenta partisipasaun 10% liuhusi akizisaun Osaka Gas\n\nIha loron 24 Setembru 2026, Ministru Petróleu no Rekursu Minerál, Francisco Monteiro, informa katak Timor GAP, E.P, hetan ona aprovasaun komersiál halo akizisaun 10% partisipasaun interese Osaka Gas Austrália iha projetu Greater Sunrise .\n\nAkizisaun ne’e sei aumenta partisipasaun Timor GAP husi 56,56% ba 66,56%, nune’e hametin pozisaun Timor-Leste iha estrutura Joint Venture ba dezenvolvimentu kampu gás ne’e.\n\n“Akizisaun ne’e komersialmente aprovadu ka aseitadu ona entre Timor GAP no Osaka Gas Austrália. Maibé, informasaun kona-ba presu akizisaun seidauk bele fó sai ba públiku”, ministru hatete.\n\nNia dehan benefísiu husi akizisaun 10% ne’e mak aumenta partisipasaun Timor-Leste iha Projetu Greater Sunrise liuhusi Timor GAP, ne’ebé bele fó espasu boot liután ba Timor-Leste atu influénsia lala’ok projetu, tempu ezekusaun no diskusaun estratéjiku sira.\n\nNia afirma, iha estrutura joint venture , partisipasaun ne’ebé boot liután bele fó oportunidade ba Timor GAP atu iha influénsia boot liután iha prosesu halo desizaun kona-ba asuntu importante sira iha projetu.\n\n“Kona-ba finansiamentu, aumentu partisipasaun husi 56,56% ba 66,56% la’ós aumentu ba risku finanseiru Estadu, maibé aumenta nesesidade finansiamentu husi parte Estadu”, nia dehan.\n\nNia esplika katak aumentu partisipasaun ne’e sei fó oportunidade boot liután ba Timor GAP atu inf",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "帝力，2026年12月28日（塔托利）——2026年期间，东帝汶石油和矿产部完成了三项重要文件，即Timor GAP，以增加其在大日出项目中的参与度。该项目旨在研究从大日出和巴图万丹气田（位于纳特拉波市曼塔图市）开采天然气的开发路线图。\n\n在此期间，东帝汶政府继续采取战略性措施，以巩固其在大日出项目中的地位，包括完成监管框架、谈判和参与利益分配，以及准备基础设施以利用东帝汶的天然气。\n\n东帝汶石油和矿产部完成了大日出项目开发的三项主要文件。\n\n2026年8月28日，东帝汶石油和矿产部长弗朗西斯科·蒙泰罗表示，东帝汶石油矿业法典（石油矿业法典 - PMC）、生产合同制度已由其团队完成，并在澳大利亚进行了谈判。联合大日出区的合资企业已达成一致，现在将提交给政府审议。现在，三项文件已准备好并即将完成。\n\n弗朗西斯科·蒙泰罗表示，完成这些文件是一个重要的积极进展，标志着东帝汶在准备开发该项目的过程中迈出了重要一步。\n\n为完成矿产部的开发计划文件，目标是整合提出四个版本，即与澳大利亚的版本和东帝汶的版本，今天发布了开发计划的版本。\n\n大日出海上天然气田增加了日本大阪燃气公司10%的参与份额\n\n2026年9月24日，石油和矿产资源部长弗朗西斯科·蒙泰罗表示，东帝汶海上天然气田有限公司（Timor GAP）已批准与澳大利亚大阪燃气公司进行10%商业参与的合资协议。\n\n该协议使东帝汶海上天然气田的参与份额从56.56%增加到66.56%，进一步巩固了东帝汶在大日出海上天然气田开发结构中的地位。\n\n“该10%的商业参与协议已获得东帝汶海上天然气田和大阪燃气公司的认可。然而，关于合资协议的详细信息将另行公布。”部长补充道。\n\n通过增加10%的参与份额，东帝汶海上天然气田将更好地参与大日出海上天然气田项目，从而在项目影响和决策讨论中发挥更大的作用。",
+      "tags": [
+        "东帝汶石油矿产部",
+        "Timor GAP"
+      ],
+      "entities": [
+        "东帝汶石油矿产部",
+        "Timor GAP",
+        "Greater Sunrise气田"
+      ],
+      "detail_points": [
+        "东帝汶石油矿产部完成Timor GAP文件，包括石油采矿法、生产合同和税收制度。",
+        "文件的完成标志着东帝汶在Greater Sunrise气田开发中的重要进展。",
+        "东帝汶政府与伍德赛德能源达成协议，增加日本大阪燃气公司10%的参与。",
+        "Timor GAP的参与度从56.56%增加到66.56%，提升东帝汶在项目中的地位。"
+      ],
+      "direct_url": "https://tatoli.tl/2026/12/28/kaleidoskopiu-mprm-finaliza-dokumentu-tolu-no-timor-gap-hametin-pozisaun-iha-greater-sunrise/",
+      "related_sources": [
+        {
+          "source_name": "Tatoli 葡文新闻",
+          "url": "https://tatoli.tl/2026/12/28/kaleidoskopiu-mprm-finaliza-dokumentu-tolu-no-timor-gap-hametin-pozisaun-iha-greater-sunrise/"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "35aad157b6335da2"
+      ],
+      "local_image": "images/35aad157b6335da2.jpg"
+    },
+    {
+      "id": "2bdfb95e863be674",
+      "url": "https://en.tatoli.tl/2026/12/28/antonio-guterres-a-decade-of-principled-leadership-and-commitment-to-the-most-vulnerable-nations/11/",
+      "source_id": "tatoli_en",
+      "source_name": "东帝汶国家通讯社 Tatoli（英文）",
+      "lang": "en",
+      "raw_title": "António Guterres: A Decade of Principled Leadership and Commitment to the Most Vulnerable Nations",
+      "raw_summary": "By: Dionísio Babo Soares* How should history remember António Guterres’ decade at the helm of the United Nations? Moreover, what significance did his term of office hold for the world’s most vulnerable nations? These questions are particularly pertinent as 31 December 2026 approaches, marking the end of his ten-year tenure as Secretary-General. What remains is ...",
+      "image_url": "https://en.tatoli.tl/wp-content/uploads/2025/03/Babo.jpg",
+      "published_at": "2026-12-28T02:13:41+00:00",
+      "fetched_at": "2026-12-28T07:43:27.696729+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "diplomacy",
+      "title": "联合国秘书长古特雷斯十年任期回顾",
+      "summary": "联合国秘书长古特雷斯的十年任期即将结束，期间他展现了基于原则的领导力和对最脆弱国家的承诺。",
+      "importance": 4,
+      "tags_json": "[\"António Guterres\", \"联合国\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.7,
+      "policy_flag": true,
+      "entities_json": "[\"António Guterres\", \"联合国\", \"最脆弱国家\"]",
+      "first_shown_date": null,
+      "body_text": "How should history remember António Guterres’ decade at the helm of the United Nations? Moreover, what significance did his term of office hold for the world’s most vulnerable nations?\n\nThese questions are particularly pertinent as 31 December 2026 approaches, marking the end of his ten-year tenure as Secretary-General. What remains is a testament to leadership grounded in principles, moral conviction and an unwavering commitment to multilateral cooperation. It also leaves the memory of one of the most turbulent periods in contemporary international relations.\n\nGuterres described it as a ‘decade of extremes’. The expression is understated yet says it all: armed conflicts, geopolitical divisions, climate emergencies, technological transformations, a devastating pandemic and deepening inequalities. In the face of these challenges, he remained a consistent defender of the United Nations Charter, international law, the sovereign equality of States, human rights, justice and the peaceful settlement of disputes. His greatest contribution was perhaps preserving the moral authority of multilateralism while giving greater prominence to climate justice, development equity, and the concerns of the most vulnerable nations.\n\nAmong his most significant achievements was his determination to transform climate change, traditionally regarded as an environmental issue, into a question of justice, human dignity and national survival. He repeatedly reminded the international community that the countries contributing least to global emissions often suffer most from their consequences. His persistence helped build the political momentum needed to establish the Loss and Damage Fund at COP27 in 2022 and operationalise it at COP28 in 2023. This represented an important step towards recognising the disproportionate burdens borne by the most vulnerable developing countries.\n\nHis climate leadership also translated into concrete initiatives. In 2022, he launched Early Warnings for All, an ambitious programme designed to ensure universal protection through early warning systems against extreme weather events and climate-related disasters by the end of 2027. His repeated calls for an energy transition away from fossil fuels, increased adaptation financing and greater accountability among major emitters challenged deeply entrenched economic and political interests. He did not retreat.\n\nThe same commitment was evident in his strong support for the landmark advisory opinion of the International Court of Justice, delivered on 23 July 2025, concerning the obligations of States in respect of climate change. The opinion reinforced the principle that protecting the global climate system is not merely a political or moral responsibility. It is a legal obligation arising from international law.\n\nFor Small Island Developing States (SIDS), Guterres emerged as one of the most influential voices on the international stage. His warnings about sea-level rise brought greater visibility to the existential threats these nations face. Climate change therefore threatens not only economic development and territorial integrity but also cultural identity, national sovereignty, and the future of en",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "如何让历史铭记安东尼奥·古特雷斯在联合国十年任期中的贡献？此外，他的任期对世界上最脆弱国家的意义何在？\n\n随着2026年12月31日的到来，标志着他作为秘书长的十年任期结束，这些问题变得尤为重要。这十年是基于原则、道德信念和对多边合作的坚定承诺的领导力的见证，也留下了动荡的当代国际关系时期之一的记忆。\n\n古特雷斯将其描述为‘极端的十年’。这个表述虽然简短，却道出了全部：武装冲突、地缘政治分歧、气候紧急情况、技术变革、一场毁灭性的疫情以及日益加剧的不平等。面对这些挑战，他始终坚定捍卫《联合国宪章》、国际法、国家主权平等、人权、正义和和平解决争端。他最大的贡献或许是维护了多边主义的道德权威，同时更加凸显了气候正义、发展公平以及最脆弱国家的关切。\n\n他最重要的成就之一是决心将气候变化，这一传统上被视为环境问题的议题，转变为一个关乎正义、人类尊严和国家生存的问题。他反复提醒国际社会，那些对全球排放贡献最少的国家往往遭受最严重的后果。他的坚持帮助建立了必要的政治动力，在2022年的COP27上设立了损失和损害基金，并在2023年的COP28上使其得以运作。这标志着承认最脆弱发展中国家所承担的不成比例负担的重要一步。\n\n他的气候领导力也体现在具体的行动中。2022年，他推出了‘全民早期预警’计划，旨在到2027年底通过早期预警系统确保对极端天气事件和气候相关灾害的普遍保护。他反复呼吁从化石燃料向清洁能源过渡、增加适应性融资以及对主要排放国更大的问责制，挑战了根深蒂固的经济和政治利益。他没有退缩。\n\n同样的承诺也体现在他强烈支持国际法院于2025年7月23日发布的关于气候变化责任的里程碑式咨询意见上。该意见强化了保护全球气候系统的不仅是政治或道德责任，而是源自国际法的法律义务这一原则。\n\n对于小岛屿发展中国家（SIDS），古特雷斯成为了国际舞台上最具影响力的发声者之一。他关于海平面上升的警告使人们更加关注这些国家所面临的生存威胁。因此，气候变化不仅威胁到经济发展的前景和领土完整，还威胁到文化身份、国家主权以及这些国家的未来。",
+      "tags": [
+        "António Guterres",
+        "联合国"
+      ],
+      "entities": [
+        "António Guterres",
+        "联合国",
+        "最脆弱国家"
+      ],
+      "detail_points": [
+        "联合国秘书长古特雷斯在任十年回顾，强调其在维护联合国宪章和国际法方面的贡献。",
+        "古特雷斯将气候变化视为正义问题，推动建立损失和损害基金。",
+        "他推动的Early Warnings for All计划旨在提高极端天气预警系统的普及率。",
+        "古特雷斯的气候领导力有助于提升发展中国家的气候正义和权益。"
+      ],
+      "direct_url": "https://en.tatoli.tl/2026/12/28/antonio-guterres-a-decade-of-principled-leadership-and-commitment-to-the-most-vulnerable-nations/11/",
+      "related_sources": [
+        {
+          "source_name": "东帝汶国家通讯社 Tatoli（英文）",
+          "url": "https://en.tatoli.tl/2026/12/28/antonio-guterres-a-decade-of-principled-leadership-and-commitment-to-the-most-vulnerable-nations/11/"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "2bdfb95e863be674"
+      ],
+      "local_image": "images/2bdfb95e863be674.jpg"
+    },
+    {
+      "id": "db76c1318ad3ee43",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBhS3Q4RVhjb1ZIQlVQTnZ1THF6T0VFUk16ZUJDVnZ2WlpQV05Jandtcy10NC1ZYURRVHp1WVBQTHhyXzh0UnBBb1piNVFfVHctNEVWWk5tUWY?oc=5",
+      "source_id": "gnews_zh_finance",
+      "source_name": "维度网",
+      "lang": "zh",
+      "raw_title": "澳大利亚Finder签署东帝汶5.74亿美元油田两项工程合同",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-28T01:49:00+00:00",
+      "fetched_at": "2026-12-28T07:43:27.696729+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "澳大利亚Finder签署东帝汶5.74亿美元油田合同",
+      "summary": "澳大利亚Finder公司签署两项东帝汶油田工程合同，总金额为5.74亿美元。",
+      "importance": 4,
+      "tags_json": "[\"澳大利亚Finder公司\", \"东帝汶\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.6,
+      "policy_flag": true,
+      "entities_json": "[\"澳大利亚Finder公司\", \"东帝汶\", \"油田工程合同\"]",
+      "first_shown_date": null,
+      "body_text": "12月24日，澳大利亚Finder Energy公司宣布，其全资子公司Finder Timor-Leste B.V.已与SLB OneSubsea签署工程、采购和施工（EPC）合同，为东帝汶近海库达塔西和贾哈尔（KTJ）油田开发项目提供集成式水下生产及增压系统。同时，Finder与新加坡Trident Oceanus公司签订附条件合同，负责项目浮式生产储卸油装置（FPSO）的永久系泊系统工程。KTJ油田开发项目总投资约5.74亿美元，规划建设3口水下生产井，并连接Petrojarl I浮式生产储卸油装置。\n\nSLB OneSubsea将承担水下生产系统及配套脐带缆的详细设计、采购、制造、组装、集成、测试和交付，并提供海上安装及调试技术支持。合同设备范围包括水下采油树、水下多相增压泵、管汇撬块、水下连接系统、生产控制系统，以及动态和静态脐带缆及其终端设备。此次正式合同承接双方12月3日启动的前期工程，将此前开展的设计和长周期设备采购工作纳入完整EPC合同范围。\n\nKTJ油田采用水下多相增压技术，以改善油藏压力下降后的生产条件。根据Finder此前公布的储量评估结果，优化后的开发方案提高了油田预计最终采收量，并在不增加开发井数量的情况下，将预计经济生产寿命延长约4年。\n\nTrident Oceanus获得的合同涉及Petrojarl I浮式生产储卸油装置永久系泊系统的设计、采购、施工和安装。工程内容包括大直径系泊链、深水聚酯纤维系泊缆、连接件和吸力锚的制造供应，以及海上安装、浮式装置连接和安装后验证。该合同尚需Finder董事会批准，合同价格及费率已按约定锁定，并根据工程、采购、交付和安装节点支付款项。\n\n按照项目安排，系泊设备计划在合同生效后的7个月内交付，海上安装及浮式装置连接计划于2028年5月完成，为2028年10月实现首次产油的目标提供支持。\n\nKTJ油田位于东帝汶近海PSC 19-11区块，由Finder担任作业者并持有66%权益，东帝汶国家石油公司TIMOR GAP持有其余34%权益。项目此前已完成最终投资决定并获批开发预算，目前进入开发实施阶段。",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "https://www.wedoany.com/shortnews/561393.html",
+      "body_zh": "12月24日，澳大利亚Finder Energy公司宣布，其全资子公司Finder Timor-Leste B.V.已与SLB OneSubsea签署工程、采购和施工（EPC）合同，为东帝汶近海库达塔西和贾哈尔（KTJ）油田开发项目提供集成式水下生产及增压系统。同时，Finder与新加坡Trident Oceanus公司签订附条件合同，负责项目浮式生产储卸油装置（FPSO）的永久系泊系统工程。KTJ油田开发项目总投资约5.74亿美元，规划建设3口水下生产井，并连接Petrojarl I浮式生产储卸油装置。\n\nSLB OneSubsea将承担水下生产系统及配套脐带缆的详细设计、采购、制造、组装、集成、测试和交付，并提供海上安装及调试技术支持。合同设备范围包括水下采油树、水下多相增压泵、管汇撬块、水下连接系统、生产控制系统，以及动态和静态脐带缆及其终端设备。此次正式合同承接双方12月3日启动的前期工程，将此前开展的设计和长周期设备采购工作纳入完整EPC合同范围。\n\nKTJ油田采用水下多相增压技术，以改善油藏压力下降后的生产条件。根据Finder此前公布的储量评估结果，优化后的开发方案提高了油田预计最终采收量，并在不增加开发井数量的情况下，将预计经济生产寿命延长约4年。\n\nTrident Oceanus获得的合同涉及Petrojarl I浮式生产储卸油装置永久系泊系统的设计、采购、施工和安装。工程内容包括大直径系泊链、深水聚酯纤维系泊缆、连接件和吸力锚的制造供应，以及海上安装、浮式装置连接和安装后验证。该合同尚需Finder董事会批准，合同价格及费率已按约定锁定，并根据工程、采购、交付和安装节点支付款项。\n\n按照项目安排，系泊设备计划在合同生效后的7个月内交付，海上安装及浮式装置连接计划于2028年5月完成，为2028年10月实现首次产油的目标提供支持。\n\nKTJ油田位于东帝汶近海PSC 19-11区块，由Finder担任作业者并持有66%权益，东帝汶国家石油公司TIMOR GAP持有其余34%权益。项目此前已完成最终投资决定并获批开发预算，目前进入开发实施阶段。",
+      "tags": [
+        "澳大利亚Finder公司",
+        "东帝汶"
+      ],
+      "entities": [
+        "澳大利亚Finder公司",
+        "东帝汶",
+        "油田工程合同"
+      ],
+      "detail_points": [
+        "Finder Energy全资子公司签署东帝汶KTJ油田EPC合同，总投资约5.74亿美元。",
+        "SLB OneSubsea负责水下生产系统及脐带缆的设计、制造和安装，Trident Oceanus负责浮式生产储卸油装置的永久系泊系统。",
+        "KTJ油田采用水下多相增压技术，预计生产寿命延长约4年。",
+        "项目计划2028年5月完成海上安装，同年10月实现首次产油。"
+      ],
+      "direct_url": "https://www.wedoany.com/shortnews/561393.html",
+      "related_sources": [
+        {
+          "source_name": "维度网",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBhS3Q4RVhjb1ZIQlVQTnZ1THF6T0VFUk16ZUJDVnZ2WlpQV05Jandtcy10NC1ZYURRVHp1WVBQTHhyXzh0UnBBb1piNVFfVHctNEVWWk5tUWY?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "db76c1318ad3ee43"
+      ],
+      "publisher_time": "2026-12-28T09:49:00+08:00",
+      "local_image": ""
+    },
+    {
+      "id": "ec77dfd0e6de4e72",
+      "url": "https://tatoli.tl/2026/12/28/mf-no-kfp-rezolve-ona-pagamentu-salariu-ba-funsionariu-husi-instituisaun-26/",
+      "source_id": "tatoli_pt",
+      "source_name": "Tatoli 葡文新闻",
+      "lang": "pt",
+      "raw_title": "MF no KFP rezolve ona pagamentu saláriu ba funsionáriu husi instituisaun 26",
+      "raw_summary": "DILI, 28 Dezembru 2026 (TATOLI)-Ministériu Finansa (MF) no Komisaun Funsaun Públika (KFP) rezolve ona pagamentu saláriu ba funsionáriu sira husi instituisaun públika 26 ne’ebé iha verba orsamentál saláriu no vensimentu hetan negativu iha tinan fiskál ne’e. Komisáriu Komisaun Funsaun Públika, José Telo Soares Cristóvão, hatete pagamentu halo ona ba funsionáriu idaidak liuhusi ninia konta bankária, ohin. Nia agradese ba instituisaun ... The post MF no KFP rezolve ona pagamentu saláriu ba funsionáriu husi instituisaun 26 appeared first on TATOLI Agência Noticiosa de Timor-Leste .",
+      "image_url": "https://tatoli.tl/wp-content/uploads/2020/05/MF.jpg",
+      "published_at": "2026-12-28T07:08:40+00:00",
+      "fetched_at": "2026-12-28T07:43:27.696729+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "东帝汶财政和公共事务委员会解决公共机构员工工资拖欠问题",
+      "summary": "公共事务委员会主席若泽·泰洛·索阿雷斯·克里斯托瓦表示，已为这些员工的银行账户发放了工资。",
+      "importance": 4,
+      "tags_json": "[\"东帝汶财政和公共事务委员会\", \"公共机构员工\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"东帝汶财政和公共事务委员会\", \"公共机构员工\", \"工资\"]",
+      "first_shown_date": null,
+      "body_text": "DILI, 28 Dezembru 2026 (TATOLI)- Ministériu Finansa (MF) no Komisaun Funsaun Públika (KFP) rezolve ona pagamentu saláriu ba funsionáriu sira husi instituisaun públika 26 ne’ebé iha verba orsamentál saláriu no vensimentu hetan negativu iha tinan fiskál ne’e.\n\nKomisáriu Komisaun Funsaun Públika, José Telo Soares Cristóvão, hatete pagamentu halo ona ba funsionáriu idaidak liuhusi ninia konta bankária, ohin. Nia agradese ba instituisaun sira tanba bele serbisu ho Komisaun no Ministériu Finansa hodi rezolve kestaun referida ne’ebé durante ne’e sai preokupasaun ba direitu funsionáriu sira-nian.\n\n“Pagamentu ne’e halo ba funsionáriu sira, balun hahú iha Outuburu, no balun Novembru ho Dezembru de’it. Rezolve hotu ona. Ba pagamentu saláriu désimu terseiru tarde liu to’o aban”, nia hatete ba Tatoli via WhatsApp, ohin.\n\nKomisáriu ne’e apela ba instituisaun sira atu tau atensaun ba problema saláriu negativu atu labele akontese tan iha futuru, liuliu labele hatama funsionáriu arbiru iha fulan klaran no tenke iha jestaun ne’ebé di’ak.\n\nAntes ne’e, Prezidente Komisaun Funsaun Públika, Agostinho Letêncio de Deus, husu ba instituisaun Estadu hotu atu implementa rigorozamente iha jestaun no ezekusaun orsamentu saláriu no vensimentu, hodi evita problema ‘défise salariál’.\n\nAgostinho esplika katak problema saláriu negativu la’ós situasaun neʼebé tenke akontese, tanba orsamentu saláriu neʼebé aprova ba tinan fiskál ida tenke jere ho planeamentu di’ak no disiplina, atu asegura katak funsionáriu públiku sira simu saláriu to’o fulan-Dezembru.\n\nNotísia relevante: KFP husu instituisaun Estadu sira atu kontrola rigorozamente orsamentu saláriu\n\nLembra katak, Governu liuhusi reuniaun Konsellu Ministru iha 23 Dezembru aprova projetu Dekretu-Lei, ne’ebé aprezenta husi Ministra Finansa, Santina José Rodrigues F. Viegas Cardoso, relasiona ho pagamentu estraordináriu saláriu adisionál fulan ida nian ba Administrasaun Públika.\n\nDiploma ne’e estabelese mós regra ne’ebé relasiona ho responsabilizasaun finanseira, dixiplinár no administrativa husi dirijente no responsavel sira iha entidade administrativa setór públiku nian ne’ebé nia dotasaun orsamentál la sufisiente atu garante pagamentu kompletu husi saláriu mensál sira ba tinan 2026.\n\nPrevee mós intervensaun husi Ministériu Finansa iha ajustamentu orsamentál no prosesamentu ba pagamentu sira-ne’e diretamente, iha limite legalidade orsamentál no finanseira nian, no determina atu adota medida ba jestaun dotasaun orsamentál ne’ebé rigorozu no mós kontensaun (kontrolu) no rasionalizasaun despeza ba pesoál, bainhira de’it presiza atu respeita limite orsamentál ne’ebé aprova ona.\n\nNotísia relevante: https://tatoli.tl/2026/12/23/governu-aprova-pagamentu-salariu-desimu-terseiru-ba-ajente-administrasaun-publika/",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "帝力，2026 年 12 月 28 日（塔托利）- 财政部（MF）和公共事务委员会（KFP）解决了公共机构员工 26 人因预算资金不足导致的工资拖欠问题。\n\n公共事务委员会主席若泽·泰洛·索阿雷斯·克里斯托瓦表示，已为这些员工的银行账户发放了工资。他感谢这些机构在财政紧张的情况下，财政部和公共事务委员会迅速解决了这一问题，避免了员工的权益受损。\n\n“工资拖欠问题在十月、十一月和十二月一直存在，现在已经解决了。我们希望工资拖欠问题不会再次发生，”他在 WhatsApp 上表示。\n\n公共事务委员会主席呼吁各机构在未来关注工资拖欠问题，确保未来不会出现类似情况，影响员工的正常工作。\n\n此前，公共事务委员会主席阿戈斯蒂纽·莱特森·德·奥古斯丁表示，政府机构已严格执行预算资金的使用，以避免出现‘工资赤字’问题。\n\n阿戈斯蒂纽解释说，工资拖欠问题源于预算资金的不足，特别是在预算资金尚未到位的情况下，缺乏计划和纪律导致了这一问题。\n\n重要新闻：财政和公共事务委员会严格控制公共机构预算工资\n\n据报导，政府于12月23日召开内阁会议，批准了一项法律草案，该草案由财政部长桑蒂娜·若泽·罗德里格斯·F·维加斯·卡多索提出，涉及特殊工资支付。该法令规定，与公共行政实体负责人及其在公共部门实体中负责的人员有关，如果其预算充足，将确保从2026年起，公共机构员工的月工资全额支付。\n\n该法令还规定，财政部长将直接介入预算调整和支付流程，确保在法律和财务限额内进行调整，同时采取严格的措施来控制和合理化支出，但必须遵守已批准的预算限额。\n\n重要新闻链接：https://tatoli.tl/2026/12/23/governu-aprova-pagamentu-salariu-desimu-terseiru-ba-ajente-administrasaun-publika/",
+      "tags": [
+        "东帝汶财政和公共事务委员会",
+        "公共机构员工"
+      ],
+      "entities": [
+        "东帝汶财政和公共事务委员会",
+        "公共机构员工",
+        "工资"
+      ],
+      "detail_points": [
+        "东帝汶财政和公共事务委员会解决公共机构员工工资拖欠问题。",
+        "José Telo Soares Cristóvão表示已解决拖欠工资问题，确保员工权益。",
+        "政府已实施严格的预算执行，避免了工资赤字问题。",
+        "KFP加强了对公共机构预算的严格控制。"
+      ],
+      "direct_url": "https://tatoli.tl/2026/12/28/mf-no-kfp-rezolve-ona-pagamentu-salariu-ba-funsionariu-husi-instituisaun-26/",
+      "related_sources": [
+        {
+          "source_name": "Tatoli 葡文新闻",
+          "url": "https://tatoli.tl/2026/12/28/mf-no-kfp-rezolve-ona-pagamentu-salariu-ba-funsionariu-husi-instituisaun-26/"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "ec77dfd0e6de4e72"
+      ],
+      "local_image": "images/ec77dfd0e6de4e72.jpg"
+    },
+    {
+      "id": "6fc0664c54655027",
+      "url": "https://tatoli.tl/2026/12/28/don-leandro-sentidu-natal-nian-mak-domin-dame-no-unidade/",
+      "source_id": "tatoli_pt",
+      "source_name": "Tatoli 葡文新闻",
+      "lang": "pt",
+      "raw_title": "Don Leandro: Sentidu Natál nian mak domin, dame no unidade",
+      "raw_summary": "BAUKAU, 25 Dezembru 2026 (TATOLI)—Bispu Dioseze Baukau, Don Leandro Maria Alves, konsidera katak selebrasaun Natál mak festa ksolok ba família, ne’ebé konvida ema hotu atu moris tuir Maromak nia planu ba umanidade. Don Leandro Alves esplika katak iha Natál, Maromak konkretiza nia obra salvasaun ba umanidade. Promesa Maromak ne’ebé temi ona iha Sagrada Eskritura sai ... The post Don Leandro: Sentidu Natál nian mak domin, dame no unidade appeared first on TATOLI Agência Noticiosa de Timor-Leste .",
+      "image_url": "https://tatoli.tl/wp-content/uploads/2024/05/Bispu-Baucau.jpg",
+      "published_at": "2026-12-28T06:46:57+00:00",
+      "fetched_at": "2026-12-28T07:43:27.696729+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "culture",
+      "title": "东帝汶巴克劳主教呼吁圣诞节回归家庭",
+      "summary": "东帝汶巴克劳主教Don Leandro Maria Alves认为圣诞节不应只是一场派对，而应是纪念耶稣基督诞生，呼吁人们关注人类的救赎。",
+      "importance": 4,
+      "tags_json": "[\"东帝汶巴克劳主教\", \"圣诞节\"]",
+      "shock_level": "low",
+      "sentiment": "positive",
+      "sentiment_score": 0.5,
+      "policy_flag": true,
+      "entities_json": "[\"东帝汶巴克劳主教\", \"圣诞节\", \"耶稣基督\"]",
+      "first_shown_date": null,
+      "body_text": "BAUKAU, 25 Dezembru 2026 (TATOLI) —Bispu Dioseze Baukau, Don Leandro Maria Alves, konsidera katak selebrasaun Natál mak festa ksolok ba família, ne’ebé konvida ema hotu atu moris tuir Maromak nia planu ba umanidade.\n\nDon Leandro Alves esplika katak iha Natál, Maromak konkretiza nia obra salvasaun ba umanidade. Promesa Maromak ne’ebé temi ona iha Sagrada Eskritura sai realidade liuhusi moris mai Jezús Kristu, nu’udár sinál katak Maromak vizita no hela hamutuk ho nia povu, hodi lori naroman no esperansa ba mundu.\n\n“Natál nu’udár festa ksolok nian tanba ita hasoru malu. Jezús hanorin ita atu sai hanesan família ida, husik atividade no moris loroloron nian atu halibur hamutuk,” Don Leandro Alves hateten iha Igreja Pro-Katedrál, Vila Antiga, Baukau, iha selebrasaun Natál, Sesta ne’e.\n\nLíder relijiozu ne’e relata katak Jezús Kristu, nu’udár Maromak-Oan, mai atu halakon terus no harii mundu ne’ebé nakonu ho ksolok, felisidade no dame. Nia mós hateten katak Maromak la presiza uza kro’at no forsa militár atu interven iha mundu, maibé hatudu nia kbiit liuhusi Jezús Kristu.\n\nDon Leandro Alves konsidera katak mundu ohin loron presiza ema-nia hamnasa no ksolok ne’ebé Natál lori liuhusi Jezús Kristu. Maski moris nu’udár labarik ne’ebé frájil, Jezús haree umanidade ho domin no konvida ema hotu atu moris iha domin, dame no hakmatek. Nia mós husu sosiedade Timor-Leste atu banati tuir valór sira-ne’e iha moris loroloron.\n\n“Natál halo ita espresa ksolok liuhusi halibur hamutuk, hodi konta ba malu kona-ba moris durante tinan tomak no hamnasa ba malu nu’udár família,” Don Leandro Alves akresenta.\n\nIha okaziaun ne’e, Don Leandro Alves mós hato’o mensajen ba fiél Katólika hotu atu moris ho ksolok no hametin sira-nia fiar liuhusi selebrasaun Eukaristia. Nia esplika katak Komuñaun Sagrada bele hametin domin entre ema, liuliu iha família no sosiedade. Nia mós konvida fiél atu haree ba sira-nia an rasik no rekoñese frakeza no sala, tanba Jezús Kristu moris mai atu salva umanidade husi sala.\n\nNatál mak selebrasaun importante ba Igreja Katólika atu hanoin no selebra moris mai Jezús Kristu nu’udár Maromak-Oan ne’ebé mai iha mundu atu lori salvasaun, domin, esperansa no dame ba umanidade.\n\nTuir ensinamentu Igreja Katólika, Natál la’ós de’it festa tradisionál ka momentu atu halibur família, maibé mós oportunidade ba fiél atu hafoun sira-nia fiar, halo reflesaun kona-ba moris no hametin relasaun ho Maromak no ema seluk.\n\nIha mensajen Natál tinan 2025, Arsebispu Dioseze Metropolitanu Dili, Don Virgílio Cardeal do Carmo da Silva, subliña katak sentidu loos Natál nian mak Maromak nia prezente ba umanidade ne’ebé manifesta liuhusi moris mai Jezús Kristu. Nia mós konvida fiél atu uza tempu Adventu nu’udár oportunidade atu halo konversaun pesoál no hafoun hahalok iha moris loroloron.\n\nIha tinan 2024, Don Virgílio mós apela ba fiél Katólika atu loke sira-nia fuan ba ema hotu, husu deskulpa, perdua malu no hametin dame. Nia enfatiza katak família mak fatin importante atu haboot domin, ne’ebé bele sai fundamentu ba sosiedade no nasaun ne’ebé forte.\n\nTanba ne’e, mensajen Don Leandro Maria Alves kona-ba Natál nu’udár festa ksolok ne’ebé halibur família sai konvite ba sarani sira atu la",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "巴克劳，2026年12月25日（塔托利）——巴克劳主教区主教勒昂德罗·玛丽亚·阿尔韦斯神父认为庆祝圣诞节应该回归家庭聚会，他呼吁人们遵循主的计划来造福人类。\n\n勒昂德罗·阿尔韦斯神父解释说，在圣诞节，主具体化了他拯救人类的事业。主的许诺源于圣经中的现实，即主亲自来到人类中间，探访他的子民，带来希望和宽慰。\n\n‘圣诞节是一个家庭团聚的节日，耶稣来是为了建立家庭，而不是分裂家庭，他希望人们在家庭中生活，带来和平与恩典。’勒昂德罗·阿尔韦斯神父在巴克劳古城的圣座教堂举行的圣诞节庆祝活动中说道。\n\n宗教领袖表示，耶稣基督，作为万王之王，虽然在世时经历了苦难，但他带来了和平、幸福和恩典。他强调，主亲自干预世界，带来和平，而非战争。\n\n勒昂德罗·阿尔韦斯神父认为，世界应该更加重视家庭的和谐，圣诞节应该表达这种和谐。尽管生活充满挑战，耶稣为人类带来了希望，邀请人们在主的统治中生活，带来恩典和智慧。\n\n‘圣诞节不应仅仅表达家庭和谐，而应是人们在家庭中度过美好时光的时刻，尤其是在家庭和谐中度过艰难时刻。’勒昂德罗·阿尔韦斯神父补充道。\n\n东帝汶巴克劳主教敦促信徒回归家庭庆祝圣诞节。Don Leandro Alves 主教呼吁信徒们在教堂外的家庭和社区中庆祝感恩圣餐。他认为家庭和社区是实现希望和为人类带来希望的关键。他邀请信徒们在圣诞节期间反思并加强彼此之间的关系，尤其是与上帝的关系。\n\n圣诞节是天主教会庆祝耶稣基督诞生的重要时刻，标志着人类获得拯救、希望和宽恕。\n\n根据天主教会的教导，圣诞节不仅是传统节日，更是家庭团聚的时刻，也是信徒们反思和加强彼此关系的机会，尤其是与上帝的关系。\n\n在2025年的圣诞节信息中，帝力大主教Don Virgílio Cardeal do Carmo da Silva 强调圣诞节的意义在于天主为人类带来的礼物，即耶稣基督的诞生。他邀请信徒们利用圣诞前的准备期，进行心灵的对话和反思。\n\n在2024年的信息中，Don Virgílio 呼吁天主教信徒们珍惜家庭，认为家庭是社会的基础和力量的源泉。\n\nDon Leandro Maria Alves 在圣诞节的信息中强调，这是一个庆祝家庭的节日，也是邀请人们参与进来的机会。",
+      "tags": [
+        "东帝汶巴克劳主教",
+        "圣诞节"
+      ],
+      "entities": [
+        "东帝汶巴克劳主教",
+        "圣诞节",
+        "耶稣基督"
+      ],
+      "detail_points": [
+        "东帝汶巴克劳主教呼吁圣诞节回归家庭。",
+        "主教认为圣诞节是家庭团聚的时刻，强调耶稣的和平与怜悯。",
+        "主教认为耶稣是和平的象征，呼吁人们在家庭中庆祝圣诞节。",
+        "主教鼓励信徒在庆祝圣诞节时强调家庭和信仰的重要性。"
+      ],
+      "direct_url": "https://tatoli.tl/2026/12/28/don-leandro-sentidu-natal-nian-mak-domin-dame-no-unidade/",
+      "related_sources": [
+        {
+          "source_name": "Tatoli 葡文新闻",
+          "url": "https://tatoli.tl/2026/12/28/don-leandro-sentidu-natal-nian-mak-domin-dame-no-unidade/"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "6fc0664c54655027"
+      ],
+      "local_image": "images/6fc0664c54655027.jpg"
+    },
+    {
+      "id": "d95aee5fcb98a349",
+      "url": "https://tatoli.tl/2026/12/28/esjp-suai-sei-simu-alunu-foun-540-ba-tinan-letivu-2027/",
+      "source_id": "tatoli_pt",
+      "source_name": "Tatoli 葡文新闻",
+      "lang": "pt",
+      "raw_title": "ESJP Suai sei simu alunu foun 540 ba tinan letivu 2027",
+      "raw_summary": "KOVALIMA, 28 Dezembru 2026 (TATOLI) – Eskola Sekundária Jerál Públika (ESJP) Suai, iha munisípiu Kovalima, sei simu alunu foun hamutuk 540 ba tinan letivu 2027, ne’ebé sei distribui ba programa Siénsia no Teknolojia (CT, sigla portugés) no Siénsia Sosiál no Umanidade (CSH, sigla portugés). Diretór ESJP Suai, Fernando Perreira, hateten alunu foun sira-ne’e sei fahe ... The post ESJP Suai sei simu alunu foun 540 ba tinan letivu 2027 appeared first on TATOLI Agência Noticiosa de Timor-Leste .",
+      "image_url": "https://tatoli.tl/wp-content/uploads/2026/12/aa74f42e-f051-4525-94f7-28f31552685e.jpg",
+      "published_at": "2026-12-28T06:26:47+00:00",
+      "fetched_at": "2026-12-28T07:43:27.696729+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "diplomacy",
+      "title": "东帝汶苏艾中学2027年将招收540名学生",
+      "summary": "东帝汶苏艾中学2027年将招收540名学生，其中一半将进入科学和技术课程，另一半将进入社会科学和人类学课程。",
+      "importance": 4,
+      "tags_json": "[\"东帝汶苏艾中学\", \"科学和技术课程\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"东帝汶苏艾中学\", \"科学和技术课程\", \"社会科学和人类学课程\"]",
+      "first_shown_date": null,
+      "body_text": "KOVALIMA, 28 Dezembru 2026 (TATOLI) – Eskola Sekundária Jerál Públika (ESJP) Suai, iha munisípiu Kovalima, sei simu alunu foun hamutuk 540 ba tinan letivu 2027, ne’ebé sei distribui ba programa Siénsia no Teknolojia (CT, sigla portugés) no Siénsia Sosiál no Umanidade (CSH, sigla portugés).\n\nDiretór ESJP Suai, Fernando Perreira, hateten alunu foun sira-ne’e sei fahe ba turma neen iha programa CT, ho kada turma kompostu husi alunu na’in-46, no programa CSH ho kada turma alunu na’in-45.\n\nNia esplika númeru alunu foun 540 ne’e determina tuir kapasidade eskola nian, hodi konsidera katak ESJP Suai iha ona eskola filial rua, iha Salele no Fatumea, ne’ebé mós kontribui hodi fasilita asesu ba edukasaun sekundária ba estudante sira iha área refere.\n\n“Maski iha ona eskola filial rua, ESJP Suai sei simu de’it alunu foun hamutuk 540 ba tinan letivu 2027,” Fernando Perreira informa ba jornalista sira iha ESJP Suai, segunda ne’e.\n\nNia informa prosesu aprendizajen ba tinan letivu foun sei hahú iha loron 04 Janeiru 2027, iha semana dahuluk fulan-Janeiru.\n\nKona-ba prosesu rejistu, nia hateten kandidatu sira ne’ebé hakarak kontinua estudu iha ESJP Suai tenke prepara dokumentu nesesáriu sira, inklui deklarasaun valór husi Eskola Bázika Sentál (EBC) ida-idak, sertidaun batizmu no dokumentu identidade Repúblika Demokrátika Timor-Leste (RDTL).\n\nProsesu rejistu tuir kritériu sira-ne’e importante atu garante katak alunu foun sira kumpre rekizitu administrativu ne’ebé eskola determina molok hahú tinan letivu foun.\n\nESJP Suai loke ona inskrisaun ba alunu foun hahú husi loron 22 Dezembru 2026 to’o loron 04 Janeiru 2027.\n\nHo simu alunu foun 540 ne’e, ESJP Suai kontinua hala’o nia knaar iha área edukasaun sekundária, hodi fó oportunidade ba estudante sira atu kontinua sira-nia estudu iha programa CT no CSH.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "科瓦利马，2026年12月28日（塔托利）——位于科瓦利马市的苏艾公立中学塞拉尔·贾拉中学（ESJP）将于2027年招收540名学生，其中一半将进入CT（科学与技术）课程，另一半将进入CSH（社会科学与人文）课程。\n\n苏艾中学校长费尔南多·佩雷拉表示，CT课程将分为两个班级，每个班级有46名学生，而CSH课程将分为两个班级，每个班级有45名学生。\n\n他表示，招收540名学生的人数是根据学校容量确定的，考虑到苏艾中学是该地区两所分校之一，塞莱莱和法图梅亚分校，有助于提高该地区中学教育的支持设施。\n\n“尽管是两所分校之一，苏艾中学将于2027年招收540名学生。”费尔南多·佩雷拉在苏艾中学向记者透露。\n\n他表示，2027年春季学期的入学程序将于2027年1月4日开始，为期一周。\n\n关于注册过程，他表示，申请人需要继续在苏艾中学准备必要的文件，包括提交小学毕业证书、洗礼证书和东帝汶民主共和国（RDTL）身份证明文件。\n\n注册过程将根据重要的录取标准来确保学生符合入学所需的行政要求和学校确定的条件。\n\n苏艾中学将于2026年12月22日至2027年1月4日开放2027年学生的注册。\n\n预计招收540名学生，苏艾中学将继续在中等教育领域发挥作用，为学生提供继续在CTC（中央学校）项目中学习的机会。",
+      "tags": [
+        "东帝汶苏艾中学",
+        "科学和技术课程"
+      ],
+      "entities": [
+        "东帝汶苏艾中学",
+        "科学和技术课程",
+        "社会科学和人类学课程"
+      ],
+      "detail_points": [
+        "东帝汶苏艾中学2027年将招收540名学生，分为CT和CSH两个项目。",
+        "学校计划在2027年2月4日开始新学年的注册流程。",
+        "苏艾中学是东帝汶的第二所中学，计划在2027年继续扩大招生规模。"
+      ],
+      "direct_url": "https://tatoli.tl/2026/12/28/esjp-suai-sei-simu-alunu-foun-540-ba-tinan-letivu-2027/",
+      "related_sources": [
+        {
+          "source_name": "Tatoli 葡文新闻",
+          "url": "https://tatoli.tl/2026/12/28/esjp-suai-sei-simu-alunu-foun-540-ba-tinan-letivu-2027/"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "d95aee5fcb98a349"
+      ],
+      "local_image": "images/d95aee5fcb98a349.jpg"
+    },
+    {
+      "id": "8f222ec3c242765e",
+      "url": "https://tatoli.tl/2026/12/28/mae-dijitaliza-sistema-monitorizasaun-programa-merenda-eskolar-iha-baukau/",
+      "source_id": "tatoli_pt",
+      "source_name": "Tatoli 葡文新闻",
+      "lang": "pt",
+      "raw_title": "MAE dijitaliza sistema monitorizasaun Programa Merenda Eskolár iha Baukau",
+      "raw_summary": "BAUKAU, 28 Dezembru 2026 (TATOLI)—Governu liuhusi Ministériu Administrasaun Estatál (MAE), Segunda ne’e, realiza sosializasaun kona-ba Sistema Monitorizasaun Programa Merenda Eskolár (SMPME) iha formatu dijitál ba autoridade munisipál sira iha Baukau, nu’udár preparasaun ba implementasaun sistema foun ne’e iha inísiu tinan 2027. Diretór Nasionál Planeamentu Finansa Munisipál, Ministériu Administrasaun Estatál, Higinio de Jesus Alves, esplika katak ... The post MAE dijitaliza sistema monitorizasaun Programa Merenda Eskolár iha Baukau appeared first on TATOLI Agência Noticiosa de Timor-Leste .",
+      "image_url": "https://tatoli.tl/wp-content/uploads/2026/12/Higinio.jpeg",
+      "published_at": "2026-12-28T06:18:40+00:00",
+      "fetched_at": "2026-12-28T07:43:27.696729+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "society",
+      "title": "东帝汶教育部门数字化校餐监控系统",
+      "summary": "东帝汶行政管理部在鲍卡乌市向地方政府展示了校餐监控系统的数字化版本，计划于2027年初实施。",
+      "importance": 4,
+      "tags_json": "[\"东帝汶行政管理部\", \"鲍卡乌市\"]",
+      "shock_level": "low",
+      "sentiment": "positive",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"东帝汶行政管理部\", \"鲍卡乌市\", \"校餐监控系统\"]",
+      "first_shown_date": null,
+      "body_text": "BAUKAU, 28 Dezembru 2026 (TATOLI) —Governu liuhusi Ministériu Administrasaun Estatál (MAE), Segunda ne’e, realiza sosializasaun kona-ba Sistema Monitorizasaun Programa Merenda Eskolár (SMPME) iha formatu dijitál ba autoridade munisipál sira iha Baukau, nu’udár preparasaun ba implementasaun sistema foun ne’e iha inísiu tinan 2027.\n\nDiretór Nasionál Planeamentu Finansa Munisipál, Ministériu Administrasaun Estatál, Higinio de Jesus Alves, esplika katak sistema monitorizasaun Programa Merenda Eskolár ne’ebé uza durante ne’e sei muda ba sistema dijitál iha inísiu tinan 2027. Sistema ne’e importante tanba responsável eskola sira sei prenxe formuláriu liuhusi plataforma online, hodi fasilita entidade nasionál sira atu kontrola no monitoriza implementasaun programa merenda eskolár.\n\n“Sistema dijitál ida-ne’e kria atu fasilita parte hotu-hotu halo monitorizasaun ho transparénsia ba ezekusaun orsamentu, no asegura katak benefisiáriu sira hetan hahán tuir manuál ne’ebé estabelesidu ona,” Higinio Alves hateten iha Salaun Soimali, Vila Nova, Baukau.\n\nHiginio Alves relata katak, tuir planu MAE, ministériu sei kontinua fó formasaun téknika detallu ba diretór eskola sira, xefe suku no administradór postu administrativu sira, hodi asegura katak parte hotu komprende no bele uza sistema ne’e ho di’ak.\n\nNia esplika katak prosesu implementasaun hahú husi eskola, ne’ebé responsável eskola sei prenxe dadus iha sistema. Depoiz, xefe suku sei halo verifikasaun antes administradór postu administrativu halo aprovasaun.\n\nAleinde ne’e, SMPME iha menu indikadór haat, ne’ebé inklui totál benefisiáriu, ezekusaun, alokasaun orsamentu no balansu. Liuhusi menu hirak-ne’e, kada eskola sei aprezenta dadus kona-ba merenda eskolár loroloron, inklui totál loron efetivu no ezekusaun orsamentu, bazeia ba númeru estudante husi nivel suku to’o munisípiu.\n\nSosializasaun Sistema Monitorizasaun Programa Merenda Eskolár (SMPME) iha Baukau ne’e partisipa husi dirijente sira husi pré-eskolár no ensinu báziku, xefe suku, administradór postu administrativu, inklui Sekretáriu Munisipál Asuntu Administrasaun no Finansa, Juvinal Daniel Filipe.\n\nPrograma Merenda Eskolár (PME) mak polítika públika Governu Timor-Leste nian ne’ebé aprova liuhusi Dekretu-Lei Nú. 61/2022, loron 24 Agostu, ho objetivu atu garante estudante sira husi pré-eskolár to’o ensinu báziku hetan refeisaun diária ne’ebé saudável no ekilibrada, hodi apoia sira-nia kreximentu no prosesu aprendizajen.\n\nIha implementasaun programa ne’e, monitorizasaun no supervizaun sai hanesan aspetu importante atu asegura katak orsamentu uza ho transparénsia, fornesedór sira kumpre menu no padraun kuantidade hahán, no estudante sira simu benefísiu tuir regra ne’ebé estabelese ona.\n\nIha fulan-Juñu 2026, Ministériu Edukasaun (ME) identifika katak implementasaun PME iha eskola balun hasoru problema, inklui hahán ne’ebé la tuir menu, hahán aat no falta monitorizasaun rutina husi autoridade relevante iha munisípiu sira.\n\nTanba ne’e, iha Outubru 2026, Governu hametin supervizaun ba implementasaun PME, inklui monitorizasaun ezekusaun orsamentu, verifikasaun kualidade ai-han no análize relatóriu periódiku hodi identifika problema no buka solusaun.\n\nIha kont",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "2026年12月28日，帝力（TATOLI）——东帝汶政府于周二在巴乌卡市的市政当局举行了关于学校午餐监控系统（SMPME）数字化的社交活动，为2027年初实施该系统做准备。\n\n东帝汶政府行政部国家计划财务主任Higinio de Jesus Alves解释说，该系统将利用数字化方式在2027年初实施，该系统非常重要且负责学校提交在线平台上的申请表，有助于国家机构监督和监控学校午餐计划的实施情况。\n\n‘该数字化系统将有助于提高预算执行的透明度，并确保受益人正确获得资金，’Higinio Alves在巴乌卡新村Soimali厅说道。\n\nHiginio Alves表示，根据政府行政部的计划，该部门将继续对学校负责人、部落首领和行政助理进行详细技术培训，以确保他们能够理解并使用该系统。\n\n关于实施过程，Higinio Alves解释说，学校负责人将首先提交相关数据，然后部落首领在行政助理批准后进行验证。\n\nSMPME系统还包括指标菜单，其中包括受益人数、支出和预算分配情况。该系统菜单中，每所学校将提交学校午餐计划的详细数据，包括实际支出金额和预算分配情况，基于各部落级别的学生人数。\n\n巴土卡启动了学校供餐监控系统（SMPME），参与了学前和基础教育机构的管理层，包括市政行政事务秘书丹尼尔·费利佩·朱文纳尔·若热（Juvinal Daniel Filipe）等高层管理人员的社交活动。\n\n学校供餐计划（PME）作为东帝汶政府的一项公共政策，在2022年8月24日通过第61号法令批准，其目标是确保从学前到基础教育阶段的学生每天都能获得健康和均衡的餐食，并支持学生营养和学习过程的改善。\n\n在实施该计划的过程中，监控和监督成为确保资金透明度、提供符合标准数量的餐食以及确保学生受益的关键方面。\n\n到2026年6月，教育部发现学校供餐计划在某些学校存在菜单不准确和缺乏定期监督的问题。\n\n此外，2026年10月，政府开始监督学校供餐计划的实施，包括预算监控、质量验证和定期分析报告，以识别问题并寻求解决方案。",
+      "tags": [
+        "东帝汶行政管理部",
+        "鲍卡乌市"
+      ],
+      "entities": [
+        "东帝汶行政管理部",
+        "鲍卡乌市",
+        "校餐监控系统"
+      ],
+      "detail_points": [
+        "东帝汶教育部门将实施数字化校餐监控系统，计划于2027年初开始。",
+        "该系统将通过在线平台简化学校管理，提高透明度。",
+        "教育部门将对学校管理人员进行培训，确保他们能熟练使用该系统。"
+      ],
+      "direct_url": "https://tatoli.tl/2026/12/28/mae-dijitaliza-sistema-monitorizasaun-programa-merenda-eskolar-iha-baukau/",
+      "related_sources": [
+        {
+          "source_name": "Tatoli 葡文新闻",
+          "url": "https://tatoli.tl/2026/12/28/mae-dijitaliza-sistema-monitorizasaun-programa-merenda-eskolar-iha-baukau/"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "8f222ec3c242765e"
+      ],
+      "local_image": "images/8f222ec3c242765e.jpg"
+    },
+    {
+      "id": "f8b510d89ce05a5c",
+      "url": "https://tatoli.tl/2026/12/28/projetu-reabilitasaun-estrada-iha-bobonaru-vila-abandonadu-xefe-suku-husu-mop-solusiona/",
+      "source_id": "tatoli_pt",
+      "source_name": "Tatoli 葡文新闻",
+      "lang": "pt",
+      "raw_title": "Projetu reabilitasaun estrada iha Bobonaru Vila abandonadu, xefe suku husu MOP solusiona",
+      "raw_summary": "BOBONARU, 28 Dezembru 2026 (TATOLI)-Xefe Suku Bobonaru Vila, postu administrativu Bobonaru, munisípiu Bobonaru, Jacinto Godinho Pereira, husu ba Ministériu Obra Públika (MOP) atu buka solusaun ba projetu reabilitasaun estrada ho valór kontratu $256.177,08, ne’ebé empreza konstrutora Centeliziumen Unipessoal Lda. abandona durante tinan rua-resin. Xefe suku hatete katak problema ne’e difikulta tebes komunidade iha suku lima, ... The post Projetu reabilitasaun estrada iha Bobonaru Vila abandonadu, xefe suku husu MOP solusiona appeared first on TATOLI Agência Noticiosa de Timor-Leste .",
+      "image_url": "https://tatoli.tl/wp-content/uploads/2026/12/0f86f1ba-8283-47d9-bd22-051defa97aa9-e1798438401260.jpg",
+      "published_at": "2026-12-28T06:16:22+00:00",
+      "fetched_at": "2026-12-28T07:43:27.696729+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "society",
+      "title": "东帝汶布邦努鲁村道路修复项目",
+      "summary": "东帝汶公共工程部已解决布邦努鲁村道路修复项目合同金额为256,177.08美元的问题，因承包商中途放弃。",
+      "importance": 4,
+      "tags_json": "[\"东帝汶公共工程部\", \"布邦努鲁村\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": false,
+      "entities_json": "[\"东帝汶公共工程部\", \"布邦努鲁村\", \"道路修复项目\"]",
+      "first_shown_date": null,
+      "body_text": "BOBONARU, 28 Dezembru 2026 (TATOLI)- Xefe Suku Bobonaru Vila, postu administrativu Bobonaru, munisípiu Bobonaru, Jacinto Godinho Pereira, husu ba Ministériu Obra Públika (MOP) atu buka solusaun ba projetu reabilitasaun estrada ho valór kontratu $256.177,08, ne’ebé empreza konstrutora Centeliziumen Unipessoal Lda. abandona durante tinan rua-resin.\n\nXefe suku hatete katak problema ne’e difikulta tebes komunidade iha suku lima, liuliu iha tempu udan, tanba dalan ne’e sai aat no difísil ba veíkulu sira atu ultrapasa.\n\n“Agora, diretór kompañia mós mate tiha ona, ida-ne’e difikulta liu ba suku lima, kuandu udan karreta ho motór sa’e mai ne’e susar la halimar. Projetu abandona ida-ne’e ha’u koalia beibeik ona ba Vise-Ministru Infraestrutura mós to’o agora mós laiha kontinuasaun”, nia relata iha Maliana, segunda-feira ne’e.\n\nEstrada ne’e liga Bobonaru Vila ho suku Ai-Asa, Sibuni, Molop no Lour, ne’ebé sai dalan importante ba komunidade atu transporta produtu lokál bá merkadu.\n\n“Estrada ne’e kompañia tolu seluk hanesan Cresendo, Lombel no Marshela nian hotu tiha ona, falta kompañia Centeliziumen mak la hotu no abandona hela. Ami preokupa tanba estrada ne’e iha kedas Bobonaru Vila”, nia dehan.\n\nEnkuantu, komunidade Molop, Paulo dos Santos Lopes, husu ba MOP atu buka dalan hodi kontinua fali projetu reabilitasaun estrada ne’e iha tinan 2027, tanba durante tinan rua-resin empreza la fó informasaun kona-ba kontinuasaun obra.\n\n“Estrada ne’e importante tebes ba povu iha suku lima. Bainhira udan, dalan sai aat, motór no karreta sira labele liu ho fásil”, Paulo Lopes dehan.\n\nNia hato’o katak komunidade sira enfrenta difikuldade atu asesu estrada ne’e, liuliu iha tempu udan, no espera katak Governu liuhusi MOP bele buka solusaun atu obra ne’e bele kontinua.\n\nAntes ne’e, iha 04 Juñu 2025, Administradór Postu Administrativu Bobonaru, Tomás Barreto Henriques, submete ona pedidu ba MOP atu hakotu kontratu ho empreza konstrutora ne’e, tanba konsidera abandona obra no serbisu ne’ebé ezekuta la iha kualidade.\n\nProjetu reabilitasaun estrada ho distánsia kilómetru 1,7 ne’e, empreza Centeliziumen Unipessoal Lda. ezekuta ho valór kontratu $256.177,08, ne’ebé hahú implementa iha 21 Abríl 2022 no data ramata obra iha 20 Abríl 2023.\n\nNotísia relevante: Komunidade preokupa projetu reabilitasaun estrada rurál iha Bobonaru vila abandonadu",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "布邦努鲁村，2026年12月28日（塔托利）- 布邦努鲁村行政负责人贾辛托·戈迪诺·佩雷拉表示，东帝汶公共工程部（MOP）已接管了一个由承包商Centeliziumen Unipessoal Lda. 承建的道路修复项目，该项目合同金额为256,177.08美元，但承包商在施工过程中中途放弃，导致道路修复工程停滞不前。\n\n村长还提到，由于道路状况恶劣，村民出行困难，尤其是在雨季，道路状况更加难以通行。\n\n“现在，公司经理已经离开，我们村面临的问题仍然存在，尤其是雨季车辆行驶困难。由于承包商Centeliziumen放弃，副基础设施部长现在正在推动继续完成这个项目。”他在马利阿纳周二表示。\n\n连接布邦努鲁村与Ai-Asa、Sibuni、Molop和Lour的这条道路对村民运输当地产品到市场非常重要。\n\n“这条道路由三家承包商Cresendo、Lombel和Marshela接手，但Centeliziumen承包商中途放弃，导致项目停滞。我们非常担心布邦努鲁村的道路状况。”他说。\n\n另一方面，Molop村的保罗·达斯·桑托斯·洛佩斯表示，东帝汶公共工程部已决定继续在2027年完成这条道路的修复工程，尽管承包商Centeliziumen在中途放弃后没有提供继续施工的信息。\n\n“这条道路对第五区的村民非常重要。事实上，道路已经损坏，汽车和卡车通行都很困难”，保罗·洛佩斯说。\n\n社区目前面临道路损坏的问题，尤其是在雨季，他们期望政府MOP部门能够尽快解决这个问题并继续进行道路修复工程。\n\n此前，即2025年6月4日，布邦努鲁村行政办公室主任托马斯·巴雷托·亨里克斯向MOP提交了一份请求，希望MOP能够授予一家建筑公司合同进行这项工程，否则将考虑放弃这项工程。\n\n此次道路修复项目覆盖1.7公里的距离，由Centeliziumen Unipessoal Lda.公司执行，合同金额为256,177.08美元，该项目于2022年4月21日开始，并于2023年4月20日完工。\n\n重要信息：布邦努鲁村的农村道路修复项目因被放弃而受到社区的关注",
+      "tags": [
+        "东帝汶公共工程部",
+        "布邦努鲁村"
+      ],
+      "entities": [
+        "东帝汶公共工程部",
+        "布邦努鲁村",
+        "道路修复项目"
+      ],
+      "detail_points": [
+        "东帝汶布邦努鲁村的道路修复项目因承包商中途放弃而陷入困境。",
+        "承包商Centeliziumen Unipessoal Lda.在项目进行中退出，导致道路修复工作暂停。",
+        "当地社区对道路修复工作表示担忧，希望政府能尽快解决此问题。"
+      ],
+      "direct_url": "https://tatoli.tl/2026/12/28/projetu-reabilitasaun-estrada-iha-bobonaru-vila-abandonadu-xefe-suku-husu-mop-solusiona/",
+      "related_sources": [
+        {
+          "source_name": "Tatoli 葡文新闻",
+          "url": "https://tatoli.tl/2026/12/28/projetu-reabilitasaun-estrada-iha-bobonaru-vila-abandonadu-xefe-suku-husu-mop-solusiona/"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "f8b510d89ce05a5c"
+      ],
+      "local_image": "images/f8b510d89ce05a5c.jpg"
+    },
+    {
+      "id": "4101dea0d96102d9",
+      "url": "https://tatoli.tl/2026/12/28/agostu-dezembru-amd-kontribui-reseita-estasionamentu-rihun-20-ba-kofre-estadu/",
+      "source_id": "tatoli_pt",
+      "source_name": "Tatoli 葡文新闻",
+      "lang": "pt",
+      "raw_title": "Agostu-Dezembru, AMD kontribui reseita estasionamentu rihun $20 ba kofre Estadu",
+      "raw_summary": "DILI, 28 Dezembru 2026 (TATOLI)—Ministériu Administrasaun Estatál (MAE) liuhusi Autoridade Munisípiu Dili (AMD), husi Agostu to’o Dezembru 2026 ne’e, kontribui reseita husi estasionamentu iha Kristu Rei hamutuk rihun $20, tanba implementasaun tarifa estasionamentu iha ne’e pozitivu tebes. “Ne’ebé hafoin ita funsiona tarifa estasionamentu no destaka estanionista hamutuk 15 ne’ebé tau matan ba fatin ne’e servisu ... The post Agostu-Dezembru, AMD kontribui reseita estasionamentu rihun $20 ba kofre Estadu appeared first on TATOLI Agência Noticiosa de Timor-Leste .",
+      "image_url": "https://tatoli.tl/wp-content/uploads/2026/04/Stasiona-Trasporte.jpg",
+      "published_at": "2026-12-28T04:02:38+00:00",
+      "fetched_at": "2026-12-28T07:43:27.696729+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "东帝汶市议会贡献停车费收入20万美元",
+      "summary": "东帝汶市议会通过实施停车费制度，自2026年8月至12月，贡献了约20万美元的收入，旨在提高服务质量和促进数字化治理。",
+      "importance": 4,
+      "tags_json": "[\"东帝汶市议会\", \"停车费\"]",
+      "shock_level": "low",
+      "sentiment": "positive",
+      "sentiment_score": 0.5,
+      "policy_flag": true,
+      "entities_json": "[\"东帝汶市议会\", \"停车费\", \"Kristu Rei\"]",
+      "first_shown_date": null,
+      "body_text": "DILI, 28 Dezembru 2026 (TATOLI)— Ministériu Administrasaun Estatál (MAE) liuhusi Autoridade Munisípiu Dili (AMD), husi Agostu to’o Dezembru 2026 ne’e, kontribui reseita husi estasionamentu iha Kristu Rei hamutuk rihun $20, tanba implementasaun tarifa estasionamentu iha ne’e pozitivu tebes.\n\n“Ne’ebé hafoin ita funsiona tarifa estasionamentu no destaka estanionista hamutuk 15 ne’ebé tau matan ba fatin ne’e servisu la’o progresu tebes,” Prezidente Autoridade Munisípiu Dili, Francisco dos Santos, hateten hateten ba jornalista sira, ohin.\n\nBainhira fasilidades sira iha Kriatu Rei nian mak Governu dijitaliza ona, nia dehan, signifika kontribuisaun reseita sei liu montante ne’ebé agora daudun rekolla.\n\n“Entaun iha parte Kristu Rei reseita la’ós rekolla de’it husi estasionamentu, maibé mós asesibilidade dalan foun dolok-oan nian,” nia hateten.\n\nNia hatutan, implementasaun tarifa estasionamentu iha Kristu Rei hanesan projetu pilotu ida, loos duni motorista balun lapara veíkulu sira iha fatin estasionamentu ne’ebé sira prepara.\n\n“Ami sei halo evolusaun no sei implementa di’ak liután tanba komunidade balun la satisfas ho montante tarifa nian. Ne’ebé, depois mak ita haree hamutuk fali atu implementasaun sira fó benefísiu mós ba negosiante ambulante sira no define buat ida labele prejudika liu ba komunidade. Maibé la’ós gratuita, tenke organiza fatin sira ho didi’ak,” nia dehan.\n\nEnkuantu tarifa estasionamentu iha Kristu Rei ba motorizada selu sentavu $0.50 ne’e vale ba oras ida no ba karreta selu $1.00.\n\nMaibé, nia informa, bainhira morozada no karreta sira para iha estasionamentu ne’e liu oras ida-nia laran mak motorizada sei selu $1.00 no karreta mós sei selu $2.00.\n\nNotísia Relevante: PAM Dili presiza halo ezersísiu hafoin destaka pesoál iha estasionamentu Kristu Rei",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "帝力，2026年12月28日（塔托利）——东帝汶行政首府管理部（MAE）于2026年8月至12月期间，通过克里斯托王广场的停车费收入贡献了20万美元，这是在该地区积极实施停车收费制度后取得的积极成果。\n\n“我们正在逐步实施停车收费制度，目前已有约15个停车位开始收费，这有助于提高服务的质量和效率，”帝力市议会主席弗朗西斯科·多斯桑托斯在接受记者提问时说道。\n\n通过在克里斯托王广场提供便利设施，政府正在数字化运营，这标志着收入贡献的增加。\n\n“在克里斯托王广场，停车费收入的收入已经开始回收，这表明收费制度具有一定的可操作性，”他补充道。\n\n他指出，实施停车收费制度的项目已经启动，目的是让司机在支付停车费时更加方便，同时为社区准备了充足的停车位。\n\n“我们希望收费制度能够逐步发展，以满足社区的需求。不过，我们必须确保收费制度不会对流动商贩造成负面影响。因此，我们正在制定一项计划，以确保收费制度不会对商贩造成不利影响，但同时保持收费制度的必要性，”他进一步解释道。\n\n克里斯托王停车场的机动车停车费为每小时0.50美元，而卡车停车费为每小时1.00美元。\n\n此外，据我所知，机动车和卡车在克里斯托王停车场停车最多4小时，机动车停车费为1.00美元，卡车停车费为2.00美元。\n\n重要消息：帝力市议会通过停车场收入贡献了20万美元",
+      "tags": [
+        "东帝汶市议会",
+        "停车费"
+      ],
+      "entities": [
+        "东帝汶市议会",
+        "停车费",
+        "Kristu Rei"
+      ],
+      "detail_points": [
+        "东帝汶帝力市议会自2026年8月起通过停车费收入贡献20万美元，推动停车收费制度的实施和积极效果。",
+        "停车费标准为每小时摩托车0.50美元，汽车1.00美元；摩托车和汽车在克里斯图王停车楼停车4小时分别收费1.00美元和2.00美元。",
+        "市议会主席Francisco dos Santos表示，停车收费制度的实施有助于改善城市交通状况，但需确保不影响小商贩利益。",
+        "停车收费制度将首先在克里斯图王停车楼进行试点，随后根据社区反馈调整收费制度。"
+      ],
+      "direct_url": "https://tatoli.tl/2026/12/28/agostu-dezembru-amd-kontribui-reseita-estasionamentu-rihun-20-ba-kofre-estadu/",
+      "related_sources": [
+        {
+          "source_name": "Tatoli 葡文新闻",
+          "url": "https://tatoli.tl/2026/12/28/agostu-dezembru-amd-kontribui-reseita-estasionamentu-rihun-20-ba-kofre-estadu/"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "4101dea0d96102d9"
+      ],
+      "local_image": "images/4101dea0d96102d9.jpg"
+    }
+  ]
 }
