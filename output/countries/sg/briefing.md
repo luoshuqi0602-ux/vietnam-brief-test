@@ -1,9 +1,13 @@
 # 新加坡国别动态每日简报 (2026-12-29)
-> 更新时间：2026-12-29 01:11 (UTC+8) | 模式：审校版 | 本期精选 3 条（高冲击候选 0 条）
+> 更新时间：2026-12-29 04:33 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 4 条（高冲击候选 0 条）
 
-## 1. 政治：党政会议、政策、法治与治理（1 条）
+## 1. 政治：党政会议、政策、法治与治理（2 条）
 
-1. **内阁起草马来西亚RTS月票方案**
+1. **新加坡向企业高管警告黑客不会等待下次财政预算会议**
+   - 信中提到，新加坡网络安全局（CSA），由Fong领导，已将国家网络安全威胁警报级别提升至“高度警戒状态”。
+   - 来源：PPC Land（12-29 03:47） | 情绪：中性 | 主体：新加坡 / 企业高管 / 财政预算会议 | [原文](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQkVnQlQ3ZDVlZW9DYzBDVWFJMWltR0tSV0tfZUpaWXFraTlWUnY0VUhTb0g3Q21COWZHRE9EYWs1RlVZZXV0M1ZPTmlHTWdrQnRLNEJ6elFFcGpTM2NPX3RpYXh2SlZhM3B2dE9BUEM5aTNGSXBZNEl4ZVR6d1NGTEE0WmhqanNK?oc=5)
+
+2. **内阁起草马来西亚RTS月票方案**
    - 交通部长黄志明于12月28日表示，他的部门正在准备一份内阁文件来讨论这一方案。
    - 来源：Citizens Journal Malaysia（12-29 01:00） | 情绪：中性 | 主体：内阁 / 马来西亚 / RTS月票 | [原文](https://news.google.com/rss/articles/CBMikAFBVV95cUxOVEJJdkY4dWt3UnYyTl9nY0VBZl9KQnprZHNoMFVpdHk4RzA1Nmo1M3pkVU9qX2JyQlR4aGhoWUt2a1RDSmNPZ3Nyd3VWeUUzQVVueEVUeFNwbk5MLUY4cGtBWDhjRnBiZzZ3blk1akJMVEdQWHJ6MDlNU2U5R0JVRFBmT2plZnBoak1lSVlCdm8?oc=5)
 
