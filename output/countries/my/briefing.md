@@ -1,65 +1,65 @@
 # 马来西亚国别动态每日简报 (2026-12-28)
-> 更新时间：2026-12-28 15:24 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 23 条（高冲击候选 0 条）
+> 更新时间：2026-12-28 21:02 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 23 条（高冲击候选 1 条）
 
-## 1. 政治：党政会议、政策、法治与治理（7 条）
+## 1. 政治：党政会议、政策、法治与治理（5 条）
 
-1. **马来西亚国王同意维持政府现状**
-   - 马来西亚国王同意维持政府现状直至总理建议解散国会，并同意进行小规模内阁重组。国王警告不要就政党事务进行游说。
-   - 来源：Malay Mail 国内政经（12-28 14:21） | 情绪：中性 | 主体：马来西亚国王 / 安瓦尔·易卜拉欣 / 马来西亚政府 | [原文](https://www.malaymail.com/news/malaysia/2026/12/28/king-status-quo-stays-for-federal-govt-until-pm-advises-on-dissolving-parliament-minor-cabinet-reshuffle-agreed/248730)
+1. **安瓦尔将与国王会面应对政治危机** [高冲击候选]
+   - 马来西亚总理安瓦尔表示将与国王会面，目前仍不确定安瓦尔在关键联盟中的支持情况。
+   - 来源：dzrh（12-28 09:58） | 情绪：中性 | 主体：Anwar Ibrahim / 安瓦尔·易卜拉欣 | [原文](https://www.dzrh.com.ph/post/malaysias-anwar-to-meet-king-amid-political-crisis)
 
-2. **马来西亚国王宣布安瓦尔政府将继续执政，部长们将恢复职务**
+2. **安瓦尔对扎希德回归内阁存疑**
+   - 马来西亚皇宫警告不要进行政治游说，并对2027年6月的大选截止日期保持沉默，使扎希德的阵营处于不确定状态。
+   - 来源：SCMP（12-28 17:55） | 情绪：中性 | 主体：Anwar Ibrahim / Zahid Hamidi | [原文](https://news.google.com/rss/articles/CBMiswFBVV95cUxONUIydkZ6UnRnbVhpd3RlMHZnc01nWHpDOUVBNUlYdlRNSS1nWEtBQ3BFNHR4UlFxUGtrVWE5VUY4Z281dXBxUEtEak9yb0RadE5wUnN2VTNoSlo5eTZjS041UzhOYmxrTWlWczV5UEtpemptNW5tOUJFUlVRMFBQYUkxaGNSaUJhOFBIWDcyUkpaVkF4NFJwWDZja3hXZGRkLW9pSVQ2RnJrQnBvcXRSekU4VdIBswFBVV95cUxOQ2FtdkxEdlBHb3JWaGFyYVhUMHNWRV81akszZmtGZWZIcGhNb3Y3OG10cHhUVmNSS01PeXpjYmNPNWZxQmk0c2RUQWpEM0EwRVRZckFJWENuNEJIa0ZfelVIWG11TWxjY0xwcnpkWE0yeGxNd3E5NW9uNUptRnVXSjBfNzRRcndSWGpRWTJfRE5GMlpKQkxGMjVNWUhQcEpaMFJMdjkwbHE2SlN4Mi1JQ1REOA?oc=5)
+
+3. **马来西亚国王宣布安瓦尔政府将继续执政，部长们将恢复职务**
    - 
    - 来源：Bloomberg（12-28 14:09） | 情绪：中性 | 主体：Malaysia’s King / Anwar Government | [原文](https://news.google.com/rss/articles/CBMixwFBVV95cUxQUmZobFltWWNCaTNIck82TTF2STZDX3FDZVhwaUx0Wk9EdGphRDBNSmNUdG9DWmdhNXRjVzdOZFJuUUVwckZMNTFhSVdBQzBGcXpxeDR2SFdCSFhNdjlsT3hEcUtBOFR3eXN4dDlIZTBSd0hWdE5QeE5JN0dUUTdZVkxJb2YxbjZMem1SNXV5eFdYeEtCUkJidzFtN1h3bDdCdi16ZjlPXzZQSkVJd3dTTWY1UFJsQmlYWm8zNXAxMXpBaXd3Y0VR?oc=5)
 
-3. **沙捞越44名部长及副部长宣誓就职**
-   - 沙捞越44名部长及副部长在沙捞越州元首面前宣誓就职，包括11名部长和33名副部长。
-   - 来源：FMT Nation（12-28 13:37） | 情绪：中性 | 主体：沙捞越 / 44名部长及副部长 / 沙捞越州元首 | [原文](https://www.freemalaysiatoday.com/category/nation/2026/12/28/11-sarawak-ministers-33-deputies-sworn-in)
-
-4. **德维德·乌丁因毒品走私被捕**
-   - 德维德·乌丁因涉嫌毒品走私被捕，与四人一起被拘留，此前其保释期已延长六天以协助调查。
-   - 来源：FMT Nation（12-28 13:13） | 情绪：偏空 | 主体：Devid Udin / Bukit Aman Narcotics Criminal Investigation Department / Sosma | [原文](https://www.freemalaysiatoday.com/category/nation/2026/12/28/devid-udin-detained-under-sosma)
-
-5. **纳兹鲁丁被剥夺州勋衔**
-   - 纳兹鲁丁·塔库贾法尔及其家人和朋友的勋衔被撤销，包括Tunku Nadzaruddin Tuanku Ja’afar的SPTJ和DKYR，以及Tunku Jawahir的SPTJ。
-   - 来源：FMT Nation（12-28 11:43） | 情绪：偏空 | 主体：纳兹鲁丁·塔库贾法尔 / Tunku Nadzaruddin Tuanku Ja’afar / Tunku Jawahir | [原文](https://www.freemalaysiatoday.com/category/nation/2026/12/28/tunku-nadzaruddin-among-17-stripped-of-state-honours)
-
-6. **安瓦尔将与国王会面应对政治危机**
-   - 
-   - 来源：Reuters（12-28 10:10） | 情绪：中性 | 主体：安瓦尔·易卜拉欣 / 国王 / 马来西亚 | [原文](https://news.google.com/rss/articles/CBMipAFBVV95cUxPdmhhNExnY2NxUlJtNmEyczBvSHBWLUxCU2JRYkRncWtxV3d2Z0JPSGVLekREWkZJQWVfVWZrSWNNeGp2ZUFuV0JaUmJWTHhIOHNnYXJCTWYybTZkbWJOSnB3dFRBOGlVMVpnMTdrb3NVWlM3UXhKX0VEMU5Oak50c203bW51WmpuQ0xWbDhLeDZvd3VyUjB1NkVRVmJQejg5T3NZaA?oc=5)
-
-7. **安瓦尔面临选民支持度挑战**
+4. **安瓦尔面临选民支持度挑战**
    - 马来西亚反对党联盟内部裂痕加深，安瓦尔赢得选民支持的路途可能更加艰难。
    - 来源：Bloomberg（12-28 07:00） | 情绪：偏空 | 主体：安瓦尔 | [原文](https://news.google.com/rss/articles/CBMixwFBVV95cUxNTVcxZEFjdlA0eXhYV1IxRnA3MWhkeTU2TXh5SjQ3cGdZa1oya0h6UTlYeXFQVnlBN2VwNjdoc3ZSS0UzRUExc0JMaDM5ckVpUy1aSDY2QmdlRzkwNFI3MUNpaTQ2cnViVC1mcjVVakRoZjg3NVBpNm5QbjBuNjNqMEwxTU9JOHNVa0V6RVcxMnhJWjB0ZFI4V2xORS1zOGhnVGVqa0Z4aUpYRnNpSDVhSjVFd1o3c1NwX0hScjVHU2puRU4wdXUw?oc=5)
 
-## 2. 经济：发展、产业、财税、金融与贸易（7 条）
+5. **安瓦尔承诺遵守国王命令**
+   - 安瓦尔承诺将遵守国王命令，确保国家稳定，维持联合政府直至安瓦尔决定解散国会。
+   - 来源：The Edge Malaysia（12-28 18:38） | 情绪：偏多 | 主体：Anwar Ibrahim / King's decree / joint government | [原文](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9FNGpBd1V3LUJQVUhSRWUwTUxfUkNrRWY4MFpERGxrc0FxbWJnV2p2V1dEMnZaX2VaMkZBZE5lS0hqcGVjNkZBSURSelJxR1hY?oc=5)
 
-1. **槟城机场货运量预计年底增长20%以上**
+## 2. 经济：发展、产业、财税、金融与贸易（9 条）
+
+1. **林吉特因美元避险需求走低**
+   - 马来西亚林吉特因美国对古巴设施的军事打击引发的避险需求而走低，同时美元指数走强。
+   - 来源：FMT Business（12-28 18:53） | 情绪：中性 | 主体：Ringgit / American dollar / US Dollar Index | [原文](https://www.freemalaysiatoday.com/category/business/2026/12/28/ringgit-ends-lower-on-safe-haven-demand)
+
+2. **penny stocks 股价暴跌**
+   - XL Holdings Bhd 和 MAG Holdings Bhd 股价分别暴跌 60% 和 45%，与投资者 Ng Min Lin 有关。
+   - 来源：FMT Business（12-28 18:48） | 情绪：偏空 | 主体：XL Holdings Bhd / MAG Holdings Bhd / Ng Min Lin | [原文](https://www.freemalaysiatoday.com/category/highlight/2026/12/28/more-penny-stocks-hammered-as-selloff-widens)
+
+3. **马来西亚股市连续第四天上涨**
+   - 尽管区域市场表现普遍不佳，马来西亚富时隆综指（FBM KLCI）仍持续上涨，收盘时买盘强劲，但交易量和成交额异常低。
+   - 来源：FMT Business（12-28 17:40） | 情绪：偏多 | 主体：FBM KLCI | [原文](https://www.freemalaysiatoday.com/category/business/2026/12/28/bursa-ends-higher-for-fourth-straight-session-on-blue-chip-buying)
+
+4. **特朗普允许芯片法案生效，亚洲股市下跌**
+   - 特朗普允许芯片法案生效，该法案在美国参众两院获得多数通过，此前Nvidia因CEO承认与疑似中国间谍有婚外情而受到指控。
+   - 来源：FMT Business（12-28 16:34） | 情绪：偏空 | 主体：芯片法案 / 特朗普 | [原文](https://www.freemalaysiatoday.com/category/business/2026/12/28/asian-stocks-sink-as-trump-to-allow-us-chip-bill-to-become-law)
+
+5. **槟城机场货运量预计年底增长20%以上**
    - 槟城机场的货运量预计将在年底比去年增长20%以上，主要受到人工智能芯片需求的推动。
    - 来源：The Edge Malaysia（12-28 12:51） | 情绪：偏多 | 主体：槟城机场 / 人工智能芯片 | [原文](https://news.google.com/rss/articles/CBMiUEFVX3lxTFB4WW1heHF1Z0tRalhqZFQ3R2sybTJBd3FPeWFLZWplNFdBc3JCcVdDUWo1UldJZVBsbG9HUjRvZUh1SUtIN1NMQXZudl93Y2ds?oc=5)
 
-2. **新加坡指控Megaspeed金融犯罪**
+6. **新加坡指控Megaspeed金融犯罪**
    - 新加坡警方和海关自2025年2月起调查Megaspeed，因涉嫌虚假申报购买服务器等违法行为。
    - 来源：FMT Business（12-28 11:01） | 情绪：中性 | 主体：Megaspeed / 新加坡警方 / 新加坡海关 | [原文](https://www.freemalaysiatoday.com/category/highlight/2026/12/28/singapore-charges-megaspeed-with-financial-crimes)
 
-3. **林吉特兑美元汇率上升**
+7. **林吉特兑美元汇率上升**
    - 马来西亚林吉特兑美元汇率在美联储会议纪要发布前上升，投资者对美国可能收紧对华芯片出口限制持谨慎态度。
    - 来源：FMT Business（12-28 08:30） | 情绪：中性 | 主体：林吉特 / 美元 / 美联储会议纪要 | [原文](https://www.freemalaysiatoday.com/category/business/2026/12/28/ringgit-edges-higher-against-us-dollar-ahead-of-fomc-minutes-release)
 
-4. **特朗普不签署芯片出口管制法案**
-   - 特朗普表示不会签署芯片出口管制法案，称其对美国和国家安全有害。
-   - 来源：FMT Business（12-28 07:16） | 情绪：偏空 | 主体：特朗普 / 芯片出口管制法案 | [原文](https://www.freemalaysiatoday.com/category/business/2026/12/28/trump-to-let-chip-export-control-bill-become-law-without-signing-it)
-
-5. **柔佛资本集团看好柔新经济特区数码投资机会**
-   - 柔佛资本集团认为柔佛—新加坡经济特区（JS-SEZ）具有数码投资潜力。
-   - 来源：KLSE Screener（12-28 00:04） | 情绪：中性 | 主体：Johor Capital Group / JS-SEZ | [原文](https://news.google.com/rss/articles/CBMivgFBVV95cUxOSVdMUkhUM1duWjJ2NmhZTWpzM1FFdmZVUXowa2J5XzZRX1o2cVFodjRtUTBkNVVDZzlHblRmWi13bzNaM2g1SXJRWWpSWkhvZXo4UHg5SFBaQjlMMjhlc2UtUXdyLUFBWjJrbmhEejVXQUpBT2dDdkl3a0Zabk42TTVfWWRxT2tTZjZnVm9CQ1RWS1BLbzlKSUJKYVhxT0ZYODY1QVhlRXVQNkRzZGNZRGljbnRzVE9sbzM1ei1B?oc=5)
-
-6. **马来西亚在梅赛德斯-AMG PETRONAS一级方程式赛车成功背后的专长**
+8. **马来西亚在梅赛德斯-AMG PETRONAS一级方程式赛车成功背后的专长**
    - 
    - 来源：The Edge Malaysia（12-28 00:03） | 情绪：中性 | 主体：Mercedes-AMG PETRONAS / 一级方程式赛车 | [原文](https://news.google.com/rss/articles/CBMiugFBVV95cUxOWmFMYWRpcGZDNUlJa05GVHJiZmNxOHppTy12RmZTVzRGVnJfcXhBU1dHXzVBUWlNalBBMWwzRGYzYWEwR0VGdDI2SkVUdlpVVHhVcHlFOTg0TzFSQmRpc0phalFTYU13RERtbWgzbEVteGdwYnBHTlg1Rm1mSHVTZDQ0cHhLYjcwT3dyRTljemh2b0diX2dVSVp2MnBZcTBSdENqSG9mcWlIRW5EZTBVWmNMZWVSajIwYWc?oc=5)
 
-7. **马来西亚出口指数11月增长1.3%**
-   - 马来西亚出口单位价值指数在2026年11月增长1.3%，主要由矿物燃料、机械设备和运输设备以及化学品价格上涨推动。
-   - 来源：BusinessToday（12-28 00:00） | 情绪：偏多 | 主体：马来西亚出口单位价值指数 | [原文](https://www.businesstoday.com.my/2026/12/28/malaysias-export-value-index-rises-1-3-in-november-terms-of-trade-improves/)
+9. **2026年马来西亚两大IPO定义了Bursa Malaysia**
+   - The Edge 2026 回放：2026年，两家IPO定义了马来西亚交易所。
+   - 来源：The Edge Malaysia（12-28 00:00） | 情绪：中性 | 主体：Bursa Malaysia / IPO | [原文](https://theedgemalaysia.com/edge-tv-detail?id=node/831167)
 
 ## 3. 文化：文旅、文艺、非遗与体育（1 条）
 
@@ -69,17 +69,17 @@
 
 ## 4. 社会：教育、医疗、民生与公共安全（3 条）
 
-1. **马来西亚民防部队加强2026/2027季风应对准备**
+1. **4名马来西亚人游艇藏毒被中国警方逮捕**
+   - 马来西亚4人因在游艇上藏毒被中国警方逮捕，武吉阿曼警方已立案调查贩毒集团。
+   - 来源：e南洋（12-28 17:45） | 情绪：偏空 | 主体：4马来西亚人 / 游艇 / 中国警方 | [原文](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBVVG9Cb1pwckp2cDdadzVGbVhmQjRUU2dEelRJbE1ENUJLQm51dEhBcEFCUG51V0REWjUyRHo0M2JXenhIMjZwT0gzTzhjZEZFU240MzZhTTMxLXh6WVRZU3d3?oc=5)
+
+2. **马来西亚民防部队加强2026/2027季风应对准备**
    - 因东海岸地区发生洪水，马来西亚民防部队加强了2026/2027季风的应对准备，人员已进入待命状态并根据当前灾害风险级别部署。
    - 来源：Malay Mail 国内政经（12-28 14:09） | 情绪：中性 | 主体：APM / 民防部队 | [原文](https://www.malaymail.com/news/malaysia/2026/12/28/civil-defence-force-steps-up-readiness-for-20262027-monsoon-as-floods-hit-east-coast/248728)
 
-2. **杰拉邦议员回应Ipoh Taman Arkid 洪水问题**
-   - 杰拉邦议员Cheah Pou Hian表示，Ipoh Taman Arkid 洪水问题已通过50万令吉的阶段1防洪项目得到缓解，该项目包括建设两个蓄水池，已于2025年7月完工。
-   - 来源：Malay Mail 国内政经（12-28 15:03） | 情绪：中性 | 主体：Ipoh Taman Arkid / Jelapang assemblyman Cheah Pou Hian / KPKT | [原文](https://www.malaymail.com/news/malaysia/2026/12/28/ipohs-taman-arkid-flood-woes-being-addressed-in-phases-says-jelapang-rep/248735)
-
-3. **砂拉越汽车盗窃案：两人因涉嫌汽车失窃及追捕车祸被拘留**
-   - 警方在周日的追捕车祸中逮捕了两名27岁和30岁的男子，他们因涉嫌参与一起在Padawan Mile 10区域报告的汽车失窃案而被拘留，案件仍在调查中。
-   - 来源：Malay Mail 国内政经（12-28 12:57） | 情绪：中性 | 主体：砂拉越 / Padawan / 警察 | [原文](https://www.malaymail.com/news/malaysia/2026/12/28/kuching-car-theft-probe-two-suspects-remanded-three-days-after-police-chase-crash/248718)
+3. **LAC Med赢得柔佛医院供应合同**
+   - LAC Med赢得5700万令吉的柔佛医院供应合同，订单总额升至3.986亿令吉
+   - 来源：The Edge Malaysia（12-28 18:22） | 情绪：偏多 | 主体：LAC Med / 柔佛 / 医院供应合同 | [原文](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9nTFJFdkdQS0thZ1lISHlGdnRHdVdmWk9SX2llNDdDNVJMMGp4VjV5UEFmdkpwVERNMS1ZcFJ5Q3pTLUg3RjBNLVdRX3dnWDBa?oc=5)
 
 ## 5. 生态：环保、污染治理与绿色发展（2 条）
 
