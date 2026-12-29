@@ -1,5 +1,5 @@
 # 新加坡国别动态每日简报 (2026-12-29)
-> 更新时间：2026-12-29 20:21 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 0 条）
+> 更新时间：2026-12-29 20:21 (UTC+8) | 模式：审校版 | 本期精选 24 条（高冲击候选 0 条）
 
 ## 1. 政治：党政会议、政策、法治与治理（5 条）
 
@@ -98,7 +98,7 @@
 ## 6. 对外外交：国际交往与双多边合作（3 条）
 
 1. **新加坡关注美国对古巴军事打击，无新加坡公民在古巴e-注册**
-   - 新加坡外交部表示关注美国对古巴的军事打击，并确认没有新加坡公民在古巴进行e-注册。
+   - 新加坡外交部在周二（12月29日）的一份声明中表示，对美国（US）于周一（12月28日）对古巴进行的军事打击表达了深切关注。
    - 来源：AsiaOne.com（12-29 19:18） | 情绪：中性 | 主体：新加坡外交部 / 美国 / 古巴 | [原文](https://news.google.com/rss/articles/CBMiigFBVV95cUxPTlpQY0c1a213NWZNNEtqTU51dkszdXlZMlZUeEd2Yno0ZUJ1SEJ4UDdJTmF3SU5Mb29qT3Vidm0yNXFYM0JjXzFSbzZWQnZwUHNjeUpfTEdLUEZySFVWLU41bjdBbEk3Nm5mOUo4T1cyVnRJTUNnODRJNkVIc0dqaXJOX3FmOFVzcmc?oc=5)
 
 2. **柬埔寨与新加坡探讨商业与投资联系**

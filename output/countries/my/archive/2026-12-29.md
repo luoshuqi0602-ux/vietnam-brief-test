@@ -1,5 +1,5 @@
 # 马来西亚国别动态每日简报 (2026-12-29)
-> 更新时间：2026-12-29 20:13 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 1 条）
+> 更新时间：2026-12-29 20:13 (UTC+8) | 模式：审校版 | 本期精选 24 条（高冲击候选 1 条）
 
 ## 1. 政治：党政会议、政策、法治与治理（7 条）
 
@@ -38,7 +38,7 @@
    - 来源：FMT Business（12-29 18:37） | 情绪：中性 | 主体：马币 / FOMC会议纪要 | [原文](https://www.freemalaysiatoday.com/category/business/2026/12/29/ringgit-ends-higher-ahead-of-fomc-minutes)
 
 2. **马来西亚2027年将迎来关键领域重大变革**
-   - 以下是一些预计在2027年发生或生效的关键发展：。
+   - 教育与技能发展：2027学年将于1月4日在所有州份开始。
    - 来源：马来西亚外交防务与社会生态动态（12-29 12:10） | 情绪：中性 | 主体：马来西亚 / 2027年 / 关键领域 | [原文](https://news.google.com/rss/articles/CBMinAFBVV95cUxQRGNTa2w5ckN4Xy1Wel9WVHpwTHQzbUtwNDdoSm5ZbE1HbUJkSV9nS0VnMEhXcWFzbjBQeVNVTFNOV0FpSFVPcGE3SlZLZ09TOWR6Q19wd0dFYXJ0dVF6NGFzRjVnLVNPTFp0QTU1Sk54TXFWbzBoQU5Ob0d3dFhYRDRlTGNDX1c4LVp6b29Idzl5aWZzci1CbmQtUEI?oc=5)
 
 3. **新加坡财富管理公司Endowus遭遇客户数据泄露**

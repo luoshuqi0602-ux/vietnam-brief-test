@@ -1,5 +1,5 @@
 # 菲律宾国别动态每日简报 (2026-12-29)
-> 更新时间：2026-12-29 20:25 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 2 条）
+> 更新时间：2026-12-29 23:25 (UTC+8) | 模式：审校版 | 本期精选 24 条（高冲击候选 2 条）
 
 ## 1. 政治：党政会议、政策、法治与治理（5 条）
 
@@ -23,43 +23,35 @@
    - 根据最高法院的裁定，马科斯家族遗产税评估金额230亿比索，早在1999年3月就已经形成终局、具备强制执行效力。
    - 来源：搜狐网（12-29 00:26） | 情绪：偏空 | 主体：马科斯 / 阿基诺孙子 | [原文](https://news.google.com/rss/articles/CBMijAFBVV95cUxPd3dTeXFmLVZUeHdScTNlNVZSby1meEplT28zMTZYaGx0cG8zTXA5QUI3d09WdXJXcGN5R0FhcFcwRjZCNTFaS18xaVFiaEV5OFNOTHJlX3Y2TUJCUmRaQVpKcmY5Zm9fWDRGdDVOSXhlWFJ4S0ZwUmc0eE1JSE5xQUJvV0RNc3hIY003Tw?oc=5)
 
-## 2. 经济：发展、产业、财税、金融与贸易（9 条）
+## 2. 经济：发展、产业、财税、金融与贸易（7 条）
 
-1. **菲律宾国际投资位置显示净外部负债增加**
-   - 截至9月底，菲律宾国际投资位置显示净外部负债增加至684亿美元，占GDP的14%，主要由于中央银行的外汇操作和政府为偿还外债义务而撤回货币。
-   - 来源：BusinessWorld PH（12-29 18:55） | 情绪：偏空 | 主体：菲律宾央行 / BSP / 国际投资位置 | [原文](https://bworldonline.com/banking-finance/2026/12/29/803862/phl-net-external-liabilities-climb-to-68-4-billion-as-of-september/)
+1. **菲律宾11月贸易赤字扩大至近70亿美元**
+   - 菲律宾11月贸易货物赤字扩大至近70亿美元，主要由于半导体输入和石油产品的进口增加，政府数据显示，当月贸易赤字为69亿美元，较去年同期增长74.2%。
+   - 来源：BusinessWorld PH（12-29 21:29） | 情绪：偏空 | 主体：菲律宾统计局 / 贸易赤字 | [原文](https://bworldonline.com/top-stories/2026/12/29/803853/philippine-trade-deficit-balloons-in-november/)
 
-2. **GSIS推出El Niño应急贷款计划**
-   - GSIS批准了一项新的贷款计划，旨在帮助成员应对El Niño带来的财务压力，计划于1月1日启动。
-   - 来源：BusinessWorld PH（12-29 18:55） | 情绪：偏多 | 主体：GSIS / El Niño / READY Ginhawa Loan Program | [原文](https://bworldonline.com/banking-finance/2026/12/29/803861/gsis-to-offer-loan-for-el-nino-impact-relief/)
+2. **菲律宾工商界列出2027年立法愿望清单**
+   - 菲律宾工商界敦促国会迅速通过简化税收、改善海关程序和降低电力成本的法案，以应对不确定的经济和政治环境。
+   - 来源：BusinessWorld PH（12-29 21:26） | 情绪：偏多 | 主体：菲律宾工商界 / 国会 | [原文](https://bworldonline.com/top-stories/2026/12/29/803850/business-sector-bares-legislative-wishlist-for-2027/)
 
-3. **菲律宾股市收于5700点以上，创七周新高**
-   - 菲律宾股市在2026年最后一个交易日收高，PSEi指数上涨0.51%，收于5725.05点，创下七周以来的新高。
-   - 来源：BusinessWorld PH（12-29 18:44） | 情绪：偏多 | 主体：PSEi / 菲律宾股市 | [原文](https://bworldonline.com/stock-market/2026/12/29/803756/stocks-rise-to-5700-level-on-window-dressing/)
+3. **菲律宾航空公司2027年仍将面临持续的成本压力**
+   - 2027年菲律宾航空公司仍将面临持续的成本压力，包括高燃油价格、比索贬值和消费者购买力减弱，尽管乘客和运力增长继续，但盈利能力可能不会增强。
+   - 来源：BusinessWorld PH（12-29 21:25） | 情绪：中性 | 主体：菲律宾航空公司 | [原文](https://bworldonline.com/corporate/2026/12/29/803767/airlines-seen-facing-sustained-cost-pressures-in-2027/)
 
-4. **财政部发布PPP项目资金管理新规，促进财政纪律**
-   - 财政部与预算管理部及审计委员会联合发布PPP项目资金管理新规定，旨在提高资金可预测性和效率，增强公众对政府的信任。
-   - 来源：GMA News Money（12-29 16:09） | 情绪：偏多 | 主体：财政部 / PPP项目 / 资金管理 | [原文](https://www.gmanetwork.com/news/money/economy/1014031/dof-new-rules-to-ensure-timely-release-of-funds-from-ppp-projects/story/)
+4. **SEC审计质量披露框架可能产生较低的初始基准**
+   - 菲律宾证券交易委员会（SEC）提出的审计质量披露框架可能因审计公司的人力短缺和高员工流失率而产生较低的初始基准。
+   - 来源：BusinessWorld PH（12-29 21:24） | 情绪：中性 | 主体：菲律宾证券交易委员会 / 审计公司 | [原文](https://bworldonline.com/corporate/2026/12/29/803790/sec-audit-rules-risk-low-initial-benchmarks-iccp-president/)
 
-5. **菲律宾央行预计12月通胀放缓**
-   - 菲律宾央行预计12月通胀率在6.1%-7.1%之间，但仍高于目标。
-   - 来源：BusinessWorld PH（12-29 12:29） | 情绪：中性 | 主体：菲律宾央行 / 通胀 / BSP | [原文](https://bworldonline.com/top-stories/2026/12/29/803715/bsp-says-inflation-likely-eased-in-december/)
+5. **艾雅拉土地公司计划2027年重点投资商业地产和省城住房**
+   - 艾雅拉土地公司计划2027年重点投资商业地产和省城住房，同时在马尼拉大都会以外地区选择性推出住宅项目。
+   - 来源：BusinessWorld PH（12-29 21:23） | 情绪：偏多 | 主体：艾雅拉土地公司 | [原文](https://bworldonline.com/corporate/2026/12/29/803764/ayala-land-eyes-commercial-assets-provincial-housing-for-2027-growth/)
 
-6. **马哈利卡主权基金新CEO加速投资**
-   - 马哈利卡主权基金新任总裁兼CEO安吉拉·伊格纳西奥表示，2027年将加快投资步伐，重点放在实现成果上。
-   - 来源：Rappler Business（12-29 12:16） | 情绪：偏多 | 主体：Maharlika Investment Corporation / Angel Ignacio / investments | [原文](https://www.rappler.com/business/maharlika-investment-corporation-2027-outlook/)
+6. **马哈利卡主权基金预计2027年进入可持续回报阶段**
+   - 马哈利卡投资公司预计其投资回报将在2027年进入可持续阶段，此前已建立其机构能力。
+   - 来源：BusinessWorld PH（12-29 21:21） | 情绪：偏多 | 主体：Maharlika Investment Fund (MIF) | [原文](https://bworldonline.com/economy/2026/12/29/803873/maharlika-expecting-start-of-sustainable-returns-in-2027/)
 
-7. **San Miguel集团计划利用Semirara煤炭降低电费**
-   - San Miguel集团计划在Semirara岛上开采的煤炭全部用于国内，而非出口，以期降低电费。
-   - 来源：Rappler Business（12-29 12:03） | 情绪：偏多 | 主体：San Miguel group / Semirara coal / electricity bills | [原文](https://www.rappler.com/business/ramon-ang-semirara-coal-electricity-bill/)
-
-8. **比索触及历史最低点，达到P64.485:$1**
-   - 比索在12月29日的日内交易中触及历史最低点P64.485:$1，较前一日下跌。
-   - 来源：GMA News Money（12-29 11:07） | 情绪：偏空 | 主体：菲律宾比索 / 美元 / 菲律宾央行 | [原文](https://www.gmanetwork.com/news/money/economy/1013996/peso-touches-fresh-historic-low-at-p64-485-1-during-intraday-trading/story/)
-
-9. **菲律宾将投资36亿比索升级吕宋及Negros港口**
-   - 菲律宾港口管理局计划投资36亿比索升级吕宋及Negros岛的部分繁忙港口，提升其乘客和船只的运营能力。
-   - 来源：Philstar Business（12-29 00:00） | 情绪：中性 | 主体：菲律宾港口管理局 / 吕宋岛 / Negros岛 | [原文](https://www.philstar.com/business/2026/12/29/2579634/mindoro-negros-ports-p36-billion-upgrade)
+7. **亚投行贷款政策变化可能带来更便宜、更灵活的融资**
+   - 亚投行宣布新的贷款定价方案，可能为菲律宾提供更便宜、更灵活的融资选项。
+   - 来源：BusinessWorld PH（12-29 21:21） | 情绪：偏多 | 主体：Asian Infrastructure Investment Bank (AIIB) | [原文](https://bworldonline.com/economy/2026/12/29/803871/aiib-loan-policy-changes-signal-path-to-cheaper-more-flexible-financing-dof/)
 
 ## 3. 文化：文旅、文艺、非遗与体育（2 条）
 
@@ -67,9 +59,9 @@
    - 菲律宾网球选手艾拉将参加美国网球联赛，为菲律宾首次亮相。
    - 来源：BusinessWorld PH（12-29 19:43） | 情绪：偏多 | 主体：艾拉 / 美国网球联赛 | [原文](https://bworldonline.com/sports/2026/12/29/803845/more-tourneys-for-no-15-eala-approaching-the-2027-season/)
 
-2. **马尼拉电影节2026：《第2奇迹号牢房》影评**
-   - 该片不仅讲述爱情，还探讨残疾、歧视、死亡等主题，以及家庭成员间的选择如何影响彼此关系。
-   - 来源：BusinessWorld PH（12-29 18:53） | 情绪：偏多 | 主体：2 nd Miracle in Cell No. 7 / Nuel C. Naval / MTRCB | [原文](https://bworldonline.com/arts-and-leisure/2026/12/29/803856/metro-manila-film-festival-2026-an-easy-decision-to-watch/)
+2. **PlayTime Entertainment扩展至非游戏娱乐领域**
+   - PlayTime Entertainment通过合作伙伴关系和新业务部门扩展至数字内容、电影、体育、音乐、时尚和选美等领域。
+   - 来源：BusinessWorld PH（12-29 21:21） | 情绪：偏多 | 主体：PlayTime Entertainment | [原文](https://bworldonline.com/corporate/2026/12/29/803784/playtime-entertainment-expands-into-non-gaming-segments/)
 
 ## 4. 社会：教育、医疗、民生与公共安全（3 条）
 
@@ -85,11 +77,15 @@
    - PBA联赛50赛季博利克获得最佳球员奖，但在总决赛中表现不佳，计划重返赛场。
    - 来源：BusinessWorld PH（12-29 19:43） | 情绪：偏多 | 主体：罗伯特·博利克 / PBA联赛 | [原文](https://bworldonline.com/sports/2026/12/29/803844/bpc-robert-bolick-intends-to-come-back-stronger-wiser-after-bitter-end-to-pba-governors-cup/)
 
-## 5. 生态：环保、污染治理与绿色发展（1 条）
+## 5. 生态：环保、污染治理与绿色发展（2 条）
 
 1. **厄尔尼诺现象对菲律宾农业造成111.5亿比索损失**
    - 厄尔尼诺现象已导致菲律宾农业部门损失111.5亿比索，影响36.3421万名农民和渔民，破坏34.8676万公顷农田。
    - 来源：GMA News Money（12-29 12:37） | 情绪：偏空 | [原文](https://www.gmanetwork.com/news/money/economy/1014006/agriculture-damage-due-to-el-ni-o-hits-p11-15-billion-da/story/)
+
+2. **新纪元PH与WWF-菲律宾合作推出7641项目**
+   - 新纪元PH与WWF-菲律宾合作推出7641项目，旨在促进环保和野生动物保护。
+   - 来源：Manila Bulletin（12-29 15:41） | 情绪：偏多 | 主体：新纪元PH / WWF-菲律宾 | [原文](https://news.google.com/rss/articles/CBMinAFBVV95cUxPV1dqQ01QZ0hvamJ1S3BHcXNhNDE3WGItdkVlbHFjVWpJVV9hUl9KM0FxbFZUUUdwMThnM3NLa1JLNFlSenlEdGlHRTlEYTlIcDQ3U1FCUEZ5UzBOdFprWWtmOUF1Z2cwZ2puVFZFX1VvQlNiRDVMSElpal96bXhMTWlaZFRWdEVRUFFScm14U09laEpOS1FYY0dEYWc?oc=5)
 
 ## 6. 对外外交：国际交往与双多边合作（3 条）
 
@@ -97,16 +93,20 @@
    - 报告称菲律宾在南中国海的行动加剧了地区的紧张局势，可能引发进一步的外交和安全挑战。
    - 来源：China Daily（12-29 13:57） | 情绪：偏空 | 主体：菲律宾 / 南中国海 | [原文](https://news.google.com/rss/articles/CBMifkFVX3lxTE1Xckc3UDRIZF9Yc0VJd05hZ2l5NG5UNWxkN2E5YnhXTm5KdWxPMUhlQUZrNzNqVXgtdTgtN2NsbjNWWEF6MjhxcEdCYUt6c1Z1UWhFMkhaR21sRmd2dTRwd0oyNTdBVVNjbEdEWEhHRW5IanJRRFRkS0VaZnFzdw?oc=5)
 
-2. **菲律宾团体谴责美国对古巴的袭击**
+2. **菲律宾呼吁克制应对美古紧张局势**
+   - 以下是今日的头条新闻——菲律宾和全球的最新新闻：。
+   - 来源：Rappler（12-29 22:00） | 情绪：中性 | 主体：菲律宾 / 美国 / 古巴 | [原文](https://news.google.com/rss/articles/CBMiakFVX3lxTFBIY3ZhTkhDVlhUTDFDRlVSeU1IcThreWt1UWpfalItZ2V6TFd3dWZxTWVYVGZKNEVvSktuV0dSZW5Kc2lFUzJ4YzVoMVlZN0lSeXQySDFDZ2s2cVpGa0lvVFVSbnlHaUZ1dUE?oc=5)
+
+3. **菲律宾团体谴责美国对古巴的袭击**
    - 菲律宾进步团体谴责美国对哈瓦那的军事行动，认为这与菲律宾和古巴的历史相似，都曾遭受美国的侵略。外交部呼吁各方通过外交手段解决分歧。
    - 来源：Philstar.com（12-29 00:56） | 情绪：偏空 | 主体：菲律宾 / 美国 / 古巴 | [原文](https://www.philstar.com/headlines/2026/12/29/2579825/philippines-groups-denounce-us-attack-cuba-recall-shared-history)
 
-3. **菲律宾呼吁古巴保持克制**
-   - 
-   - 来源：Manila Bulletin（12-29 15:26） | 情绪：中性 | 主体：菲律宾 / 古巴 | [原文](https://news.google.com/rss/articles/CBMikgFBVV95cUxQZUhiZkg0MWMtSVRWaUxWVk9pdEFIVWk1SXA1STJ4bkNvU1NJdFpyc1BZbWJZcjVQc1Q5RzhpRVdBQUw2WnR2U09Za1VsYjctaHloMzhtMGdIUTktc2NISE9USUE5RmRaRVl5VHlkLU4xNnNoUXdWbTdvU1NHODJ6YnFoRUQ4ZjU0T2JKdGFpVTl1UQ?oc=5)
+## 7. 军事：国防建设与防务安全（2 条）
 
-## 7. 军事：国防建设与防务安全（1 条）
+1. **菲律宾军演可能加剧黄岩岛紧张局势**
+   - 专家警告，菲律宾与外部力量在黄岩岛附近进行军事演习可能加剧紧张局势。
+   - 来源：巴士的報（12-29 19:18） | 情绪：偏空 | 主体：菲律宾军演 / 黄岩岛 / 外部力量 | [原文](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQMG1qdmEyWFdfRGdjUGVkdjFrUW1CRTRkN1lBVjBNNEpYZk5iVXY2WmxxbWlJTTRoa2dla0FmU1FCYVpVR2h4S29DcDI4NFoyNTBSOHpvQTNMOWZBVTRwWl9jdHhhYmZYUHhocUt1ME5nbFpmbF9VUnBhQkM5VGtUaWRiQWkxa0xNdUJvVENmZVkxTVBnLU5OblIxQzZDUTNwU19DWUdfckNZc3lIb3JjN21CQ2JaQXBjYmJDSHRyZi1uY2p4WDMyTVFCNzRial96THZNeGNuTWFzbGxhYnBJUTJHYUc3UzZt?oc=5)
 
-1. **菲律宾寻求与印度联合造船，扩大防务采购**
+2. **菲律宾寻求与印度联合造船，扩大防务采购**
    - 菲律宾大使表示，印度是菲律宾潜在的防务合作伙伴，计划共同建造船只。
    - 来源：Mint（12-29 05:42） | 情绪：中性 | 主体：菲律宾 / 印度 / 防务采购 | [原文](https://www.livemint.com/industry/philippines-india-joint-shipbuilding-defence-cooperation-11798515592289.html)

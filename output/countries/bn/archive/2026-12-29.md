@@ -1,5 +1,5 @@
 # 文莱国别动态每日简报 (2026-12-29)
-> 更新时间：2026-12-29 20:23 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 10 条（高冲击候选 0 条）
+> 更新时间：2026-12-29 20:23 (UTC+8) | 模式：审校版 | 本期精选 10 条（高冲击候选 0 条）
 
 ## 2. 经济：发展、产业、财税、金融与贸易（6 条）
 
@@ -20,7 +20,7 @@
    - 来源：China News Service（12-29 02:58） | 情绪：偏多 | 主体：广西 / 文莱 / 中成药 | [原文](https://www.ecns.cn/cns-wire/2026-12-29/detail-ihfpneat0560873.shtml)
 
 5. **恒逸石化转型多头并进**
-   - 恒逸石化从‘一滴油两根丝’走向‘多头并进’
+   - 截至2026年三季度末，恒逸石化 资产负债率为65.64% ，相较2025年末下降6.33%。
    - 来源：东方财富（12-29 02:35） | 情绪：偏多 | 主体：恒逸石化 | [原文](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vamxUOXc5VWlDRm5iSG8wVGp1cGlNY3NuVVdQRGE0UWp6b3N6YVlPdmJleGRsRzc0LUN1ZFh4UDdVX2ZKazZldk5EcWhIM3BXV1Q5NFlOTTlHOXkwdXFQUg?oc=5)
 
 6. **节俭理财，避免浪费——文莱财政与经济部建议**

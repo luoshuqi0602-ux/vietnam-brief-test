@@ -1,5 +1,5 @@
 # 柬埔寨国别动态每日简报 (2026-12-29)
-> 更新时间：2026-12-29 20:20 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 0 条）
+> 更新时间：2026-12-29 23:20 (UTC+8) | 模式：审校版 | 本期精选 24 条（高冲击候选 0 条）
 
 ## 1. 政治：党政会议、政策、法治与治理（5 条）
 
@@ -8,7 +8,7 @@
    - 来源：柬华日报（12-29 15:40） | 情绪：偏多 | 主体：洪玛奈 / 中企代表团 / 柬埔寨 | [原文](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBBUlR3QlNDR2s1QTZIYnRXY3owdndCSWlrMlRuVFozdHhZQ2tLQUxJaEEtTGJlcFU1MExZbkNPMWpIazVHeml5a2xSeGpfLVpEYWtkZ2hCcw?oc=5)
 
 2. **洪玛奈重申和平承诺**
-   - 柬埔寨和平日，洪玛奈首相重申捍卫国家主权与和平的承诺。
+   - 洪玛奈指出，过去28年来，和平为柬埔寨保持政治稳定、推进社会经济发展奠定了基础。
    - 来源：柬华日报（12-29 13:05） | 情绪：偏多 | 主体：洪玛奈 | [原文](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5GaTRFWi1rd1BJSW8tUnNDbVFPRFE5T0RlNS1Va1BGWXFNa3hWSTZ1Nllmby13b1ZndU1vOS1OMDU4eGdxRDBHdWktYVp3bnR2S1V3TVl5TQ?oc=5)
 
 3. **洪玛奈：确保柬泰和平繁荣需公正解决方案**
@@ -23,7 +23,7 @@
    - 
    - 来源：Phnom Penh Post（12-29 10:25） | 情绪：偏多 | 主体：ECCC / 柬埔寨和平日 | [原文](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUy1oTFFXNjdVNzFGSGRtMlExV0pnQmxMbVR4QVUwZ2hvUFZvSWNUaUZ6T2ZDTkhOWEE4X2xLLVJXbUVndXQ5U29wVzFpWFhHbHd0VEZVMk1vSTJLMWV6b3ZleGUwMC1vQWdEaVF3X0FzNlhjNzR6bE4tNWFHMFd3UHQzRHBIMkpYVmNHLWpiRkxfTmVuUHdEdmpTYTZfSjVmNlBFNml2b0U?oc=5)
 
-## 2. 经济：发展、产业、财税、金融与贸易（9 条）
+## 2. 经济：发展、产业、财税、金融与贸易（8 条）
 
 1. **柬埔寨商业会与BNI柬埔寨促进私营部门增长**
    - 今天的活动中， Battambang 省商业会与 BNI 柬埔寨共同举办了一场研讨会，旨在加强创业合作并促进地方经济增长。
@@ -41,23 +41,19 @@
    - 中国能源公司富海（北京）能源有限公司表示有兴趣投资柬埔寨的炼油、石化和天然气行业，并寻求与当地企业的合作。
    - 来源：Khmer Times（12-29 15:44） | 情绪：中性 | 主体：中国能源公司 / 柬埔寨 | [原文](https://news.google.com/rss/articles/CBMitAFBVV95cUxPakloUGZJVkJibzhTZWhzd0FNTGl0bkNHd25HMGNTQzFfQ1pfYmtob0RvUzVKcE5GLUc0Slp6NzFsaHRzY0FkcUxDakxSYm5lUlI1blhlVUJmRU91dzZyci1LVVREMUtfaENqX1RUcjJZN09INTVUcWxSaU1aeWI5dkdtUkRJUWJNUjROMFcyZWJLRkhlMS1xT3cza2x2bk1hc0Y1XzJzMFVFMGhxRmNzb3V5R2c?oc=5)
 
-5. **中国化学工程拟在柬建石化产业园 助力能源产业链布局**
-   - 12月28日下午，洪玛耐总理在中国广西桂林出席澜湄合作第五次领导人会议期间，接见中国化学工程董事长莫鼎革一行。
-   - 来源：柬中時報（12-29 12:14） | 情绪：偏多 | 主体：中国化学工程 / 柬埔寨 | [原文](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBxbWg0RDRpYlBRSFpsMFJHOE5FbXRTR29JckswZk5abmxnOV9BZlNlaEJsY3FwVGZzbmF4SG5MMnJsN1VXNXpr?oc=5)
-
-6. **柬美推进开放天空协议**
+5. **柬美推进开放天空协议**
    - 柬美就Atlas Air指定达成开放天空协议，涉及航空运输合作。
    - 来源：Khmer Times（12-29 01:18） | 情绪：中性 | 主体：Cambodia / US / Atlas Air | [原文](https://news.google.com/rss/articles/CBMipAFBVV95cUxPWi1DRlU2YWJfZFprNkFOb2Z2S0M5Y1VKOEt1LUplcDctc1NSaUt1OFpEUW9nMHRVU05iYVJFdThteFZWb3E1SGJ4YlFBbUNMa1NHTHRTOGhXSW9FNnRLdktRM1NrOXNlcTRjMWloNmhscS1pYVVtOUJqZTluS2lYUVVTaE8yVE1OVFpzY1AyY0dXV1owYkJJSXJmZ1hsOFRsMDd5VQ?oc=5)
 
-7. **柬中小企业需转型升级**
+6. **柬中小企业需转型升级**
    - 
    - 来源：Khmer Times（12-29 01:08） | 情绪：中性 | 主体：Cambodia / MSMEs | [原文](https://news.google.com/rss/articles/CBMimwFBVV95cUxQcXMzeGd3RHd1dlF3U3p0OWlBaWJrdGxBR1JaanJkb1hVRHZnMmQwWmpiMjB4ejQ1OVZmVnBoNGx1V3A0cy00ZTNadHg2a3g1eGVLMHpybDNlTmRvVU1yWnFJUDBwM05vNk83WGQ0RGwxMzEtV1lQeVU1a29VamR3WnZwWTJ3T0pCV05RWlpFSDBDVFdkMFJ4cEltYw?oc=5)
 
-8. **柬埔寨2026年建筑业投资达63亿美元**
+7. **柬埔寨2026年建筑业投资达63亿美元**
    - 
    - 来源：Khmer Times（12-29 01:04） | 情绪：中性 | 主体：柬埔寨 / 建筑业 / 63亿美元 | [原文](https://news.google.com/rss/articles/CBMilAFBVV95cUxOSG9YTDFfN29DME85b2trT3NUSEc4YzU5aHEzRnE2WWVKb09Qa25rZkdaR2VrenN1c0E3SXJYc2xIQ0dMNzdtWmYwbXNBQnZ4Ull0aF9FS2RJNjRJMm1aa0Z4TTJ5bEVzLVptcnFBM216Y3BSSVp5VWtLMTRFNTV5bnpWYXBUcmtQejFoQ0hTRUxLcUwt?oc=5)
 
-9. **央行发布四项个人金融安全指南**
+8. **央行发布四项个人金融安全指南**
    - 柬埔寨国家银行（央行）已发布四项个人金融安全指南，以保护客户账户免受日益增多的全球网络攻击。
    - 来源：Khmer Times（12-29 10:25） | 情绪：偏多 | 主体：NBC | [原文](https://news.google.com/rss/articles/CBMiqAFBVV95cUxONm5MQ2dCaHdTU0VLM1hjVVVJbjl6Q3ZEU3NCU3lET0NYMHQ3VWI2S09mUFFjTmxRbEs4eEFlVmdqRWVkcnFPMXBCbl9oNklVZ1BFcHlHTUtJWGVYa2hiRmptcE9EQWl5eFl4eHRqenVoTEp6OFFmZEMwWVN3R0dxQnk2VmlmeWhWWGNPRktwckRocm5wSGVPTFdsM0VOSHQxaFVSaXdUN3g?oc=5)
 
@@ -88,23 +84,27 @@
 ## 5. 生态：环保、污染治理与绿色发展（1 条）
 
 1. **柬埔寨获联合国认可空气质量监测进展**
-   - 柬埔寨在空气质量监测方面取得进展，获得联合国认可。
+   - 柬埔寨已获得联合国环境规划署（UNEP）对其在酸沉降监测和空气质量管理方面贡献的认可，标志着其参与区域环境保护合作已有25年历史。
    - 来源：Khmer Times（12-29 15:00） | 情绪：偏多 | 主体：柬埔寨 / 联合国 | [原文](https://news.google.com/rss/articles/CBMirAFBVV95cUxOdWpmWGxWd0pOMU0wa3Zhb19EU0p6LUxvazBWLWxxVDFVQWtlUU9RbHExZWFqMlAwdmZtN1dhWVdhbThOTXFlTVBnX1YxZlZ1VU0zYWxta0FpeTZqM1Q0SEo1ZmI2eTB6MUFRQVhXMHJxd3UtUnN6WE9TczBqbk5DSjA1MWRWeTJsWVR3V1l2OTNiYUNCVzJMNkY2al9oYy16OTJhMjJwd3VXY2dl?oc=5)
 
-## 6. 对外外交：国际交往与双多边合作（4 条）
+## 6. 对外外交：国际交往与双多边合作（5 条）
 
-1. **柬承认中国在边界外交中的作用并感谢3900万美元援助**
-   - 柬官方承认中国在边界外交中的作用，并感谢中国提供的3900万美元发展援助。
+1. **洪玛奈与泰国总理及中国总理讨论停火与边境和平**
+   - 
+   - 来源：Khmer Times（12-29 20:43） | 情绪：中性 | 主体：洪玛奈 / 泰国总理 / 中国总理 | [原文](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcW9hV3drM2t4UzZycTA1STg4ZmdlMndLWGZiYTNrT1pKanVyeEh4cWRJOGFmREdpeXZBRGxBWkdZcnZvbG5VSVRnSFprVHJZYXFXZVVMbzFqNGtwSGRmdkRERHlsYVIyME1DcHN1VXhxVDNFb25Kby0tMWY4bmRNNUZyMUpWc1VTeXp5SGdncU1VTVZqTGUzVUZOX1Jhb1piYUxQaWhGcVdleU0?oc=5)
+
+2. **柬承认中国在边界外交中的作用并感谢3900万美元援助**
+   - 洪玛奈总理赞扬北京在解决柬泰边境争端中的对话努力，并承认中国通过澜沧江-湄公河合作框架支持了113个发展项目。
    - 来源：Kiripost（12-29 17:46） | 情绪：偏多 | 主体：柬埔寨 / 中国 | [原文](https://news.google.com/rss/articles/CBMisAFBVV95cUxPeXlTTkp0VVFYbGFCUW05UTQxdnVtNjlSN2xpU3dLWFFMaHY2THF5Z1lMaERKdHJZQUdMNDM3c2dITkZYMTlWc1gxZTc1OE42VDhtVDdSS0NNbUkxM0pCOGpxczlWYUs0ZU1FS2JhOVZtSnY4MkJuVVFscjhmLUo0c1dCS2MyZDBPcmRVMHR5Y1I1M1BIUkcxZ3Q5Uzg4c3pfcXRPa25QTEphUC1rdkQ3Tw?oc=5)
 
-2. **李强会晤洪玛奈，加强打击电诈**
+3. **李强会晤洪玛奈，加强打击电诈**
    - 李强与洪玛奈会晤，商讨加强打击互联网赌博与电信诈骗合作。
    - 来源：香港01（12-29 15:13） | 情绪：偏多 | 主体：李强 / 洪玛奈 | [原文](https://news.google.com/rss/articles/CBMiswNBVV95cUxOb3R1LXhhT2F2WF9kMm1ma3FBSkNmVU1iTjgzYjJlYVpiZktDVDBaOG9xbmExT1RWaUplQnlYcGFVc2hIVDVhblQ3MGNVRmtMTmdidVhZQy1WUklmS291TGg1c0htMjVUZzZVTGxSU1NaWjBLMXk3X1NOVFBWWmFvNEhCenFOTnBseW96S2J3alhLRTlyS1Jkb1ZDVmIyQnMxRVdCR0lPLTNVWEZmLUV6YUpTWFdDNExRb3NlZ203RXRaU1NkR1VvX1I3SVRoWThpX0RoX1JtdkJhaUFfSVNsalRwTXZja2VURDFJVXJ4NFFUN3dJbkppZUZEaGdUcFJQbmV3ZllobWU0d3NQSnlqcUY3NmNTanNGaTVlQmxXMXhxWnVBUm1NUUtYUzlTeXJDNFpNd0hwbEdVbzRTbjc5d2VEX2JNSEZVM3hYd1A2dXMyM0pzOWRFUk5nLXJBRkFwTTlwZU1OM05XaXFGZ2M3MU1BTGV2OTBtLWtiUVZrTUpjUFNVN3lxNkdnV1UxUVhad1M0ZWtEVUhQVk9UMUI5OE9VTlpKbEZrVzRNSXJNQU53Ukk?oc=5)
 
-3. **中国总理李强会见缅甸和柬埔寨领导人**
+4. **中国总理李强会见缅甸和柬埔寨领导人**
    - 中国总理李强在桂林会见了缅甸代理总统和柬埔寨首相，强调了加强政治互信和扩大务实合作的承诺。
    - 来源：Newspoint（12-29 11:13） | 情绪：偏多 | 主体：中国 / 缅甸 / 柬埔寨 | [原文](https://www.msn.com/en-in/news/other/chinese-premier-li-qiang-meets-leaders-of-myanmar-and-cambodia-in-guilin/ar-AA2kxsFj)
 
-4. **柬中泰三国同意巩固停火重建信任**
+5. **柬中泰三国同意巩固停火重建信任**
    - 柬埔寨、中国和泰国在三方会议上同意巩固停火并重建信任。
    - 来源：Khmer Times（12-29 11:12） | 情绪：偏多 | 主体：柬埔寨 / 中国 / 泰国 | [原文](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWC01blRSbDZDcDJLM0N5ZnoyZWlycjNWdDBaY3ZTUEhsS2JMTURrUFQ2S3ViOU1VdFlpNGUwanJHc2x5RTIxNjdRNVhORXlBcmZIRnN2Z29DVkEtN01oamozX2syVWF3bXl0NVA4UVoyRkc1Vjl3N2FHMGNYZnZFb2d0eWR5RjdvdkYxNko0dXFJWGl3SFd3YjhqVXZGV2JROXVlem9vUThxaUQwdmRuY21TWTctUFAydjhOWkdLZlktZ003NWpQelhjcVpnNnFXYTJfcg?oc=5)
