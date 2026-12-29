@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T04:35:42.442863+08:00",
-  "batch_id": "52378932179-1",
+  "generated_at": "2026-12-29T15:55:42.912236+08:00",
+  "batch_id": "52473470861-1",
   "country": {
     "code": "mm",
     "flag": "🇲🇲",
@@ -24,25 +24,25 @@
       "id": "eleven_mm",
       "name": "Eleven Myanmar",
       "lang": "en",
-      "count": 2,
-      "error": null,
-      "primary_error": null,
+      "count": 0,
+      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
       "actual_source": "Eleven Myanmar",
       "used_fallback": false,
       "today_count": 0,
-      "latest_date": "2022-05-11"
+      "latest_date": ""
     },
     {
       "id": "myanmar_now_en",
       "name": "Myanmar Now",
       "lang": "en",
-      "count": 10,
-      "error": null,
-      "primary_error": null,
+      "count": 0,
+      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
       "actual_source": "Myanmar Now",
       "used_fallback": false,
       "today_count": 0,
-      "latest_date": "2026-12-28"
+      "latest_date": ""
     },
     {
       "id": "rfa_mm",
@@ -60,13 +60,13 @@
       "id": "gnews_zh_finance",
       "name": "中文缅甸政经快讯",
       "lang": "zh",
-      "count": 9,
+      "count": 15,
       "error": null,
       "primary_error": null,
       "actual_source": "中文缅甸政经快讯",
       "used_fallback": false,
-      "today_count": 0,
-      "latest_date": "2026-12-28"
+      "today_count": 9,
+      "latest_date": "2026-12-29"
     },
     {
       "id": "irrawaddy_en",
@@ -96,7 +96,7 @@
       "id": "bing_policy",
       "name": "外汇管制与金融政策（Bing）",
       "lang": "en",
-      "count": 10,
+      "count": 11,
       "error": null,
       "primary_error": null,
       "actual_source": "外汇管制与金融政策（Bing）",
@@ -108,7 +108,7 @@
       "id": "bing_macro",
       "name": "宏观、通胀与缅元市场（Bing）",
       "lang": "en",
-      "count": 11,
+      "count": 10,
       "error": null,
       "primary_error": null,
       "actual_source": "宏观、通胀与缅元市场（Bing）",
@@ -120,13 +120,13 @@
       "id": "bing_politics",
       "name": "政局、大选与冲突治理（Bing）",
       "lang": "en",
-      "count": 11,
+      "count": 9,
       "error": null,
       "primary_error": null,
       "actual_source": "政局、大选与冲突治理（Bing）",
       "used_fallback": false,
-      "today_count": 0,
-      "latest_date": "2026-12-28"
+      "today_count": 1,
+      "latest_date": "2026-12-29"
     },
     {
       "id": "bing_trade",
@@ -137,8 +137,8 @@
       "primary_error": null,
       "actual_source": "稀土、边贸与能源通道（Bing）",
       "used_fallback": false,
-      "today_count": 0,
-      "latest_date": "2026-12-28"
+      "today_count": 1,
+      "latest_date": "2026-12-29"
     },
     {
       "id": "gnews_en_country_7dim",
@@ -149,7 +149,7 @@
       "primary_error": null,
       "actual_source": "缅甸外交防务与社会生态动态",
       "used_fallback": false,
-      "today_count": 2,
+      "today_count": 13,
       "latest_date": "2026-12-29"
     },
     {
@@ -161,8 +161,8 @@
       "primary_error": null,
       "actual_source": "缅甸央行与制裁线索",
       "used_fallback": false,
-      "today_count": 0,
-      "latest_date": "2026-12-28"
+      "today_count": 1,
+      "latest_date": "2026-12-29"
     },
     {
       "id": "gnews_en_trade",
@@ -173,14 +173,14 @@
       "primary_error": null,
       "actual_source": "缅甸稀土、能源与边贸",
       "used_fallback": false,
-      "today_count": 3,
+      "today_count": 14,
       "latest_date": "2026-12-29"
     },
     {
       "id": "bing_official",
       "name": "缅甸金融与监管（CBM/FATF/制裁）",
       "lang": "en",
-      "count": 11,
+      "count": 10,
       "error": null,
       "primary_error": null,
       "actual_source": "缅甸金融与监管（CBM/FATF/制裁）",
@@ -192,7 +192,7 @@
       "id": "bing_credit",
       "name": "银行流动性与企业信用（Bing）",
       "lang": "en",
-      "count": 7,
+      "count": 9,
       "error": null,
       "primary_error": null,
       "actual_source": "银行流动性与企业信用（Bing）",
@@ -203,57 +203,340 @@
   ],
   "fx": {
     "snap_date": "2026-12-29",
-    "as_of": "2026-12-28 00:02 UTC",
+    "as_of": "2026-12-29 00:02 UTC",
     "source": "OpenER",
     "currency": "MMK",
     "items": [
       {
         "snap_date": "2026-12-29",
         "source": "OpenER",
-        "as_of": "2026-12-28 00:02 UTC",
+        "as_of": "2026-12-29 00:02 UTC",
         "code": "USD",
-        "buy": 2098.320629,
-        "transfer": 2098.320629,
-        "sell": 2098.320629,
-        "chg_pct": 0.0
+        "buy": 2100.552005,
+        "transfer": 2100.552005,
+        "sell": 2100.552005,
+        "chg_pct": 0.10634104098111988
       },
       {
         "snap_date": "2026-12-29",
         "source": "OpenER",
-        "as_of": "2026-12-28 00:02 UTC",
+        "as_of": "2026-12-29 00:02 UTC",
         "code": "CNY",
-        "buy": 313.851906,
-        "transfer": 313.851906,
-        "sell": 313.851906,
-        "chg_pct": 0.0
+        "buy": 313.908547,
+        "transfer": 313.908547,
+        "sell": 313.908547,
+        "chg_pct": 0.018047046685774552
       },
       {
         "snap_date": "2026-12-29",
         "source": "OpenER",
-        "as_of": "2026-12-28 00:02 UTC",
+        "as_of": "2026-12-29 00:02 UTC",
         "code": "EUR",
-        "buy": 2244.839027,
-        "transfer": 2244.839027,
-        "sell": 2244.839027,
-        "chg_pct": 0.0
+        "buy": 2243.132218,
+        "transfer": 2243.132218,
+        "sell": 2243.132218,
+        "chg_pct": -0.07603257870479788
       },
       {
         "snap_date": "2026-12-29",
         "source": "OpenER",
-        "as_of": "2026-12-28 00:02 UTC",
+        "as_of": "2026-12-29 00:02 UTC",
         "code": "JPY",
-        "buy": 12.958971,
-        "transfer": 12.958971,
-        "sell": 12.958971,
-        "chg_pct": 0.0
+        "buy": 12.920611,
+        "transfer": 12.920611,
+        "sell": 12.920611,
+        "chg_pct": -0.29601115705869574
       }
     ]
   },
-  "curated_count": 1,
+  "curated_count": 12,
   "high_shocks": 0,
-  "archive_count": 984,
+  "archive_count": 1006,
   "pdf": "briefing_latest.pdf",
   "articles": [
+    {
+      "id": "2115df05fdc3e443",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE96MFRoOG9EZ01mOEl6N2I2bXRKWmxnUWIxaElXcnRVcUtnNDJ5b1daaDVZMVktLU43THZIRmZGUkVpMkpfWEdnR3p3TnFBVnVDamRsTm4zenVvdmlmSzJTckxXQTNONFA1RE5EUEFXQWxqV3dSSDV3Xzhnd3k?oc=5",
+      "source_id": "gnews_en_trade",
+      "source_name": "Xinhua",
+      "lang": "en",
+      "raw_title": "China ready to strengthen mutual trust, expand practical cooperation with Myanmar: premier",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-29T07:33:17+00:00",
+      "fetched_at": "2026-12-29T07:53:41.633060+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "中国总理表示愿加强与缅甸合作",
+      "summary": "敏昂莱总统正在中国参加澜沧江—湄公河合作（LMC）领导人会议，此次会面在桂林举行。",
+      "importance": 4,
+      "tags_json": "[\"中国\", \"缅甸\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.6,
+      "policy_flag": true,
+      "entities_json": "[\"中国\", \"缅甸\"]",
+      "first_shown_date": null,
+      "body_text": "NANNING, Dec. 29 (Xinhua) -- China stands ready to work with Myanmar to further consolidate political mutual trust, expand practical cooperation and make steady and substantive progress in building a China-Myanmar community with a shared future, Chinese Premier Li Qiang said Tuesday.\n\nLi made the remarks during a meeting with Myanmar's President Min Aung Hlaing, who is in China for the fifth Lancang-Mekong Cooperation (LMC) Leaders' Meeting, in Guilin, south China's Guangxi Zhuang Autonomous Region.\n\nChina and Myanmar are friendly neighbors connected by mountains and rivers, Li said, noting that China gives high priority to developing relations with Myanmar in its neighborhood diplomacy and supports Myanmar in pursuing a development path suited to its national conditions and safeguarding its sovereignty, security and development interests.\n\nTo better serve the development of both countries, China stands ready to work with Myanmar to advance high-quality Belt and Road cooperation, give full play to the role of the China-Myanmar Economic Corridor joint committee and steadily advance the construction of key projects, Li said.\n\nThe two sides should further unlock the potential of bilateral trade and expand cooperation in areas such as energy and electric vehicles to deliver more tangible results, he added.\n\nChina supports Chinese enterprises in investing in Myanmar, and hopes that Myanmar will provide stronger security guarantees for Chinese personnel, institutions and projects, and intensify efforts to combat online gambling and telecom fraud, Li said.\n\nChina will continue to support Myanmar in post-earthquake reconstruction and in enhancing its disaster prevention and mitigation capabilities to better protect the lives and property of its people, he said.\n\nNoting that injustice and inequality remain prominent issues in international relations, Li said China stands ready to strengthen communication and coordination with Myanmar on regional and international affairs to safeguard the common interests of both countries.\n\nMin Aung Hlaing congratulated China on its achievements in economic and social development. He said Myanmar and China enjoy a profound \"Paukphaw\" friendship, and their friendly relations, founded on the Five Principles of Peaceful Coexistence, have reached new heights with the building of a Myanmar-China community with a shared future.\n\nMyanmar firmly adheres to the one-China principle, regards Taiwan as an inalienable part of China's territory and opposes \"Taiwan independence,\" he said.\n\nMyanmar stands ready to maintain close exchanges with China at all levels, advance the development of the Myanmar-China Economic Corridor under the Belt and Road Initiative, deepen cooperation in areas such as trade, investment, electric power and disaster mitigation, and jointly combat telecom fraud, Min Aung Hlaing said.\n\nHe added that Myanmar appreciates the important and constructive role China has played in Myanmar's peace process and looks forward to further strengthening multilateral coordination within such frameworks as the United Nations and the LMC to promote continued progress in Myanmar-China relations. ■",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "https://english.news.cn/20261229/99f2ec78464348e59bde50e47227f828/c.html",
+      "body_zh": "南宁，2022年12月29日（新华社）——中国总理李强周二在广西壮族自治区桂林市与缅甸总统敏昂莱会面时表示，中国愿意与缅甸进一步巩固政治互信，扩大务实合作，稳步推进构建中国—缅甸命运共同体的工作。\n\n敏昂莱总统正在中国参加澜沧江—湄公河合作（LMC）领导人会议，此次会面在桂林举行。\n\n李强表示，中国和缅甸是山水相连的友好邻邦，中国在周边外交中高度重视与发展缅甸的关系，并支持缅甸走符合自身国情的发展道路，维护国家主权、安全和发展利益。\n\n为了更好地服务于两国发展，中国愿意与缅甸共同推进高质量共建‘一带一路’合作，充分发挥中缅经济走廊联合委员会的作用，并稳步推进重点项目建设，李强说。\n\n双方应进一步挖掘双边贸易潜力，扩大能源和电动汽车等领域的合作，取得更多实质性成果，李强补充道。\n\n中国支持中国企业对缅甸进行投资，并希望缅甸为中方人员、机构和项目提供更强的安全保障，同时加大打击网络赌博和电信诈骗的力度，李强说。\n\n他表示，中国将继续支持缅甸在地震灾后重建，并增强其防灾减灾能力，更好地保护人民生命和财产安全。\n\n李克强指出，不公正和不平等在国际关系中依然突出，中国愿与缅甸加强在地区和国际事务中的沟通与协调，共同维护两国共同利益。\n\n敏昂莱对中国在经济和社会发展方面取得的成就表示祝贺。他表示，缅甸和中国有着深厚的胞波友谊，基于和平共处五项原则的友好关系在共建中缅命运共同体的基础上达到了新的高度。\n\n缅甸坚定奉行一个中国原则，认为台湾是中国领土不可分割的一部分，并反对“台独”，敏昂莱说。\n\n缅甸愿在各个层面与中方保持密切交流，推进“一带一路”倡议下的中缅经济走廊建设，深化贸易、投资、电力和防灾减灾等领域的合作，并共同打击电信诈骗，敏昂莱说。\n\n他还表示，缅甸感谢中国在缅甸和平进程中的重要和建设性作用，并期待在联合国和澜湄合作等框架内进一步加强多边协调，推动中缅关系持续发展。",
+      "tags": [
+        "中国",
+        "缅甸"
+      ],
+      "entities": [
+        "中国",
+        "缅甸"
+      ],
+      "detail_points": [
+        "中国总理李强与缅甸总统敏昂莱会面，强调加强政治互信与务实合作，推动中缅命运共同体建设。",
+        "双方同意高质量共建‘一带一路’，推进中缅经济走廊重点项目建设，拓展能源和电动汽车等领域合作。",
+        "李强呼吁缅甸打击网络赌博和电信诈骗，提供更有力的安全保障。",
+        "中国将继续支持缅甸地震灾后重建和提升防灾减灾能力。"
+      ],
+      "direct_url": "https://english.news.cn/20261229/99f2ec78464348e59bde50e47227f828/c.html",
+      "related_sources": [
+        {
+          "source_name": "Xinhua",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE96MFRoOG9EZ01mOEl6N2I2bXRKWmxnUWIxaElXcnRVcUtnNDJ5b1daaDVZMVktLU43THZIRmZGUkVpMkpfWEdnR3p3TnFBVnVDamRsTm4zenVvdmlmSzJTckxXQTNONFA1RE5EUEFXQWxqV3dSSDV3Xzhnd3k?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "2115df05fdc3e443"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "fc0e6ddab31009bd",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1NQXFOb3ZRUEM0OXVNREFCWjNtblE0RktlX2FLaVJrWDVhb2Q0X1VrOVVCaDUyZ0FLOWQ0MHQwMTNCODJFa2NGUC13MnRyZGVmRms4bXJ0Nld0SWNMVlUxbDh2c0RqNFdjeWhV?oc=5",
+      "source_id": "gnews_zh_finance",
+      "source_name": "联合早报",
+      "lang": "zh",
+      "raw_title": "李强吁缅甸加大力度打击电诈 中缅加强地区及国际事务协调",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-29T07:27:21+00:00",
+      "fetched_at": "2026-12-29T07:53:41.633060+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "李强呼吁缅甸打击电诈",
+      "summary": "李强总理呼吁缅甸政府加大力度打击电信诈骗，并加强地区及国际事务协调",
+      "importance": 4,
+      "tags_json": "[\"李强\", \"缅甸\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.5,
+      "policy_flag": true,
+      "entities_json": "[\"李强\", \"缅甸\", \"电信诈骗\"]",
+      "first_shown_date": null,
+      "body_text": "中国国务院总理李强与缅甸总统敏昂莱会面时，呼吁缅方加大力度打击网赌电诈，并表示中方愿与缅方加强地区和国际事务协调，捍卫两国共同利益。\n\n新华社消息，李强星期二（12月29日）在广西桂林与赴华出席澜沧江—湄公河合作第五次领导人会议的缅甸总统敏昂莱会面时说，中缅是山水相连的友好邻邦，中方将发展对缅关系置于周边外交重要位置，愿同缅方进一步巩固政治互信、拓展务实合作，推动中缅命运共同体建设不断走深走实。\n\n李强指出，中方愿同缅方高质量共建“一带一路”，发挥中缅经济走廊联委会机制作用，推进重点项目建设，释放双边贸易潜力，并拓展能源、电动汽车等领域合作。\n\n他也呼吁缅方为中国人员、机构和项目安全提供更有力保障，加大力度打击网赌电诈。李强也表示，中方愿继续支持缅甸推进地震灾后重建，提升防灾减灾能力。\n\n谈及国际局势，李强说，当前国际关系中不公正、不平等的现象依然突出，中方愿与缅方加强在地区和国际事务中的沟通协调，捍卫两国共同利益。",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "https://www.zaobao.com.sg/news/china/story20261229-10219547",
+      "body_zh": "中国国务院总理李强与缅甸总统敏昂莱会面时，呼吁缅方加大力度打击网赌电诈，并表示中方愿与缅方加强地区和国际事务协调，捍卫两国共同利益。\n\n新华社消息，李强星期二（12月29日）在广西桂林与赴华出席澜沧江—湄公河合作第五次领导人会议的缅甸总统敏昂莱会面时说，中缅是山水相连的友好邻邦，中方将发展对缅关系置于周边外交重要位置，愿同缅方进一步巩固政治互信、拓展务实合作，推动中缅命运共同体建设不断走深走实。\n\n李强指出，中方愿同缅方高质量共建“一带一路”，发挥中缅经济走廊联委会机制作用，推进重点项目建设，释放双边贸易潜力，并拓展能源、电动汽车等领域合作。\n\n他也呼吁缅方为中国人员、机构和项目安全提供更有力保障，加大力度打击网赌电诈。李强也表示，中方愿继续支持缅甸推进地震灾后重建，提升防灾减灾能力。\n\n谈及国际局势，李强说，当前国际关系中不公正、不平等的现象依然突出，中方愿与缅方加强在地区和国际事务中的沟通协调，捍卫两国共同利益。",
+      "tags": [
+        "李强",
+        "缅甸"
+      ],
+      "entities": [
+        "李强",
+        "缅甸",
+        "电信诈骗"
+      ],
+      "detail_points": [
+        "中国总理李强与缅甸总统敏昂莱会面，呼吁缅甸加大打击网络赌博和电信诈骗力度。",
+        "李强表示愿与缅甸加强地区和国际事务协调，捍卫两国共同利益。",
+        "双方同意高质量共建‘一带一路’，推进中缅经济走廊重点项目建设，拓展能源和电动汽车等领域合作。",
+        "李强呼吁缅甸为中国人员、机构和项目安全提供更有力保障。"
+      ],
+      "direct_url": "https://www.zaobao.com.sg/news/china/story20261229-10219547",
+      "related_sources": [
+        {
+          "source_name": "联合早报",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1NQXFOb3ZRUEM0OXVNREFCWjNtblE0RktlX2FLaVJrWDVhb2Q0X1VrOVVCaDUyZ0FLOWQ0MHQwMTNCODJFa2NGUC13MnRyZGVmRms4bXJ0Nld0SWNMVlUxbDh2c0RqNFdjeWhV?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "fc0e6ddab31009bd"
+      ],
+      "publisher_time": "2026-12-29T15:27:21+08:00",
+      "local_image": ""
+    },
+    {
+      "id": "5720e4504fe0fabe",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdnRFQ0RtcVlDNmU0akI2WnJYMjFlUlplT3hnTEk4anpnbVY5a0RUdEY2U1hBMjZxQktmRm9wMk1NWmJvNFUyUWg0QW1hZzFGSWZqUzRJMjM5ZlVVejl3NWtRQ0lraVZhZjlxY1Jkb2loRVhWcFNZd2hRWTc0c0RYUi11c2F5dEtMYzdLQW1GRXBlMldy?oc=5",
+      "source_id": "gnews_en_country_7dim",
+      "source_name": "Myanmar International TV",
+      "lang": "en",
+      "raw_title": "Defence Services: Dy C-in-C addresses graduation parade in Yangon",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-29T03:10:55+00:00",
+      "fetched_at": "2026-12-29T07:53:41.633060+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "military",
+      "title": "缅军总参谋长出席仰光毕业典礼",
+      "summary": "",
+      "importance": 4,
+      "tags_json": "[\"敏昂莱\", \"仰光\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"敏昂莱\", \"仰光\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "敏昂莱",
+        "仰光"
+      ],
+      "entities": [
+        "敏昂莱",
+        "仰光"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdnRFQ0RtcVlDNmU0akI2WnJYMjFlUlplT3hnTEk4anpnbVY5a0RUdEY2U1hBMjZxQktmRm9wMk1NWmJvNFUyUWg0QW1hZzFGSWZqUzRJMjM5ZlVVejl3NWtRQ0lraVZhZjlxY1Jkb2loRVhWcFNZd2hRWTc0c0RYUi11c2F5dEtMYzdLQW1GRXBlMldy?oc=5",
+      "related_sources": [
+        {
+          "source_name": "Myanmar International TV",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdnRFQ0RtcVlDNmU0akI2WnJYMjFlUlplT3hnTEk4anpnbVY5a0RUdEY2U1hBMjZxQktmRm9wMk1NWmJvNFUyUWg0QW1hZzFGSWZqUzRJMjM5ZlVVejl3NWtRQ0lraVZhZjlxY1Jkb2loRVhWcFNZd2hRWTc0c0RYUi11c2F5dEtMYzdLQW1GRXBlMldy?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "5720e4504fe0fabe"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "437a0e85028968d7",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZVh5QndNdk9mWjQzNWU0eWFRLWdqSnZSdFEzYWdSY0lIYW82RkFCemtSNmpGTmZMMnF0d05NZzRQRThGVFMyUkVzNzBmWno0ZGMtbnhvRXRZT3plMjdmOTBXbk9CTThzVlV1WEZ3QUNkWWY5OUY1VlJ3QVVST1RDcHFGelBsZ2Q2cjFKd1RMaG14REdibWZ0cS1EV1k1a1RxUGEyU3JWSWFNcms?oc=5",
+      "source_id": "gnews_en_trade",
+      "source_name": "Global New Light Of Myanmar",
+      "lang": "en",
+      "raw_title": "President U Min Aung Hlaing Visits Hongqi Exhibition and Guilin Scenic Attractions",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-28T22:33:33+00:00",
+      "fetched_at": "2026-12-29T07:53:41.633060+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "diplomacy",
+      "title": "敏昂莱总统参观红旗展览和桂林风景区",
+      "summary": "缅甸联邦共和国总统敏昂莱(U Min Aung Hlaing)率领的高级代表团目前正在中国桂林访问，期间参观了红旗展览和桂林风景区。",
+      "importance": 4,
+      "tags_json": "[\"敏昂莱总统\", \"红旗展览\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"敏昂莱总统\", \"红旗展览\", \"桂林风景区\"]",
+      "first_shown_date": null,
+      "body_text": "A high-level Myanmar delegation led by President of the Republic of the Union of Myanmar U Min Aung Hlaing, who is currently visiting Guilin in China’s",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "https://www.gnlm.com.mm/president-u-min-aung-hlaing-visits-hongqi-exhibition-and-guilin-scenic-attractions/",
+      "body_zh": "缅甸联邦共和国总统敏昂莱(U Min Aung Hlaing)率领的高级代表团目前正在中国桂林访问，期间参观了红旗展览和桂林风景区。",
+      "tags": [
+        "敏昂莱总统",
+        "红旗展览"
+      ],
+      "entities": [
+        "敏昂莱总统",
+        "红旗展览",
+        "桂林风景区"
+      ],
+      "detail_points": [
+        "缅甸总统敏昂莱访问中国桂林，参观红旗展览和风景区。",
+        "此次访问是缅甸总统对中国进行的正式访问。",
+        "访问期间，双方将讨论进一步加强双边关系和合作。"
+      ],
+      "direct_url": "https://www.gnlm.com.mm/president-u-min-aung-hlaing-visits-hongqi-exhibition-and-guilin-scenic-attractions/",
+      "related_sources": [
+        {
+          "source_name": "Global New Light Of Myanmar",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZVh5QndNdk9mWjQzNWU0eWFRLWdqSnZSdFEzYWdSY0lIYW82RkFCemtSNmpGTmZMMnF0d05NZzRQRThGVFMyUkVzNzBmWno0ZGMtbnhvRXRZT3plMjdmOTBXbk9CTThzVlV1WEZ3QUNkWWY5OUY1VlJ3QVVST1RDcHFGelBsZ2Q2cjFKd1RMaG14REdibWZ0cS1EV1k1a1RxUGEyU3JWSWFNcms?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "437a0e85028968d7"
+      ],
+      "publisher_time": "2026-12-29T06:33:33+08:00",
+      "local_image": ""
+    },
+    {
+      "id": "ee4ac2579b07c050",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPalZvNDZuUXFYSFMwYmYwUGRwdVFWUHJpNUxGb3lGdzFwQVhiTzZlWFd6OXZab1Q3ZkhwUncyUUoxeVdsYlJpak5kOEwyN2xEdGFBLXBTWWUycVdoQmprOG1NVmdCNklYdUpmTGM4NF9ENTdTOGg1VkI4VXFxRTZGQkp0RFZ5T0N5YmswX0pYY3lRdw?oc=5",
+      "source_id": "gnews_en_country_7dim",
+      "source_name": "New Age BD",
+      "lang": "en",
+      "raw_title": "BGB opens Ukhiya battalion amid tension in Myanmar border",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-28T18:33:33+00:00",
+      "fetched_at": "2026-12-29T07:53:41.633060+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "military",
+      "title": "缅甸边境紧张局势下乌基亚营区开放",
+      "summary": "",
+      "importance": 4,
+      "tags_json": "[\"缅甸\", \"乌基亚营区\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"缅甸\", \"乌基亚营区\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "https://www.newagebd.net/post/country/259076/articlelist/86/parliamentary-elections-2026",
+      "body_zh": "",
+      "tags": [
+        "缅甸",
+        "乌基亚营区"
+      ],
+      "entities": [
+        "缅甸",
+        "乌基亚营区"
+      ],
+      "detail_points": [],
+      "direct_url": "https://www.newagebd.net/post/country/259076/articlelist/86/parliamentary-elections-2026",
+      "related_sources": [
+        {
+          "source_name": "New Age BD",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPalZvNDZuUXFYSFMwYmYwUGRwdVFWUHJpNUxGb3lGdzFwQVhiTzZlWFd6OXZab1Q3ZkhwUncyUUoxeVdsYlJpak5kOEwyN2xEdGFBLXBTWWUycVdoQmprOG1NVmdCNklYdUpmTGM4NF9ENTdTOGg1VkI4VXFxRTZGQkp0RFZ5T0N5YmswX0pYY3lRdw?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "ee4ac2579b07c050"
+      ],
+      "local_image": ""
+    },
     {
       "id": "28d0810fffaa13d9",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5PbFBRbjVmaDhLRVlOLXBJSlVWbFFnX3RTVXhkWlNacEZZVDUwcUxWUmtZNWNneEFoOHUxdW13a1hMT0FPeEdiUG5jT3hFMG5RVVh3NGRkTmFubFY3ZmxDUGF1SFUtOVp0VEctUEFLdw?oc=5",
@@ -279,10 +562,10 @@
       "sentiment_score": 0.7,
       "policy_flag": true,
       "entities_json": "[\"AA\", \"Nat Yay Kan 岗哨\", \"junta 部队\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-29",
       "body_text": "The Arakan Army (AA) announced today, December 28, that it successfully routed a Myanmar military column attempting to reinforce the besieged Nat Yay Kan strategic outpost.",
       "summary_basis": "snippet",
-      "detail_zh": "",
+      "detail_zh": "[\"AA 在 Nat Yay Kan 岗哨附近战斗中消灭 40 多名 junta 部队，包括一名营长和一名上校\", \"缅甸 junta 军队试图增援被围困的 Nat Yay Kan 战略据点\", \"此次战斗发生在 12 月 28 日\"]",
       "resolved_url": "https://www.narinjara.com/news/detail/6b329d447c200dc1623a025a",
       "body_zh": "阿克尔军（AA）今天12月28日宣布，成功击退了试图增援被围困的Nat Yay Kan战略据点的缅甸军方部队，并消灭了40多名junta部队人员，其中包括一名营长和一名上校。",
       "tags": [
@@ -311,6 +594,341 @@
         "28d0810fffaa13d9"
       ],
       "publisher_time": "2026-12-29T01:32:52.144000+08:00",
+      "local_image": ""
+    },
+    {
+      "id": "3465ec7b63c3f2a0",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE83dE9Pd3V2MW1EU3RKRl83ZUZEVDNRMWhYOXBETXZpOW5DczNyTHJJanMtME1tazF0Ulk5Ynl5b3JsY0JUQkFCa1JwRWdNS3BHMDl6cC02cXcySXE4LVQtYmF4R2NQNmNjWFdMdHpiUGVJR1FxekRPWg?oc=5",
+      "source_id": "gnews_en_country_7dim",
+      "source_name": "New Age BD",
+      "lang": "en",
+      "raw_title": "Myanmar border hub residents flee to Thailand amid gunfire, explosions",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-28T16:39:10+00:00",
+      "fetched_at": "2026-12-29T07:53:41.633060+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "military",
+      "title": "缅甸边境居民因枪击和爆炸逃离至泰国",
+      "summary": "",
+      "importance": 4,
+      "tags_json": "[\"缅甸\", \"泰国\"]",
+      "shock_level": "medium",
+      "sentiment": "negative",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"缅甸\", \"泰国\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "https://www.newagebd.net/post/south-asia/232455/articlelist/84/latest",
+      "body_zh": "",
+      "tags": [
+        "缅甸",
+        "泰国"
+      ],
+      "entities": [
+        "缅甸",
+        "泰国"
+      ],
+      "detail_points": [],
+      "direct_url": "https://www.newagebd.net/post/south-asia/232455/articlelist/84/latest",
+      "related_sources": [
+        {
+          "source_name": "New Age BD",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE83dE9Pd3V2MW1EU3RKRl83ZUZEVDNRMWhYOXBETXZpOW5DczNyTHJJanMtME1tazF0Ulk5Ynl5b3JsY0JUQkFCa1JwRWdNS3BHMDl6cC02cXcySXE4LVQtYmF4R2NQNmNjWFdMdHpiUGVJR1FxekRPWg?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "3465ec7b63c3f2a0"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "1c092a61ff4e6678",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4xZjl2aGN1cUF2eEcwQkpiRmVPOUt6a2ZaZnBuaGtEd1hvX2dqLUtQeHY1WURTYmJMZ05ULUlFTEZCeF9rRTN1M2dVV2NhaXVMNmpSVHc3Zy0?oc=5",
+      "source_id": "gnews_zh_finance",
+      "source_name": "湖北日报传媒集团",
+      "lang": "zh",
+      "raw_title": "缅甸总统敏昂莱访问武汉大学，与李德仁院士握手- 湖北日报新闻客户端",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-29T07:36:18+00:00",
+      "fetched_at": "2026-12-29T07:53:41.633060+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "politics",
+      "title": "敏昂莱访问武汉大学",
+      "summary": "缅甸总统敏昂莱访问武汉大学并与李德仁院士握手",
+      "importance": 4,
+      "tags_json": "[\"敏昂莱\", \"李德仁\"]",
+      "shock_level": "low",
+      "sentiment": "positive",
+      "sentiment_score": 0.5,
+      "policy_flag": true,
+      "entities_json": "[\"敏昂莱\", \"李德仁\", \"武汉大学\"]",
+      "first_shown_date": null,
+      "body_text": "湖北日报讯（记者沈早慧、任勇、见习记者宋宏轩）12月29日下午，缅甸总统敏昂莱到访武汉大学，与李德仁院士握手，并走进测绘遥感信息工程全国重点实验室参观考察。",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "https://news.hubeidaily.net/pc/c_6308188.html",
+      "body_zh": "湖北日报讯（记者沈早慧、任勇、见习记者宋宏轩）12月29日下午，缅甸总统敏昂莱到访武汉大学，与李德仁院士握手，并走进测绘遥感信息工程全国重点实验室参观考察。",
+      "tags": [
+        "敏昂莱",
+        "李德仁"
+      ],
+      "entities": [
+        "敏昂莱",
+        "李德仁",
+        "武汉大学"
+      ],
+      "detail_points": [
+        "敏昂莱访问武汉大学并与李德仁院士会面",
+        "参观测绘遥感信息工程全国重点实验室"
+      ],
+      "direct_url": "https://news.hubeidaily.net/pc/c_6308188.html",
+      "related_sources": [
+        {
+          "source_name": "湖北日报传媒集团",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4xZjl2aGN1cUF2eEcwQkpiRmVPOUt6a2ZaZnBuaGtEd1hvX2dqLUtQeHY1WURTYmJMZ05ULUlFTEZCeF9rRTN1M2dVV2NhaXVMNmpSVHc3Zy0?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "1c092a61ff4e6678"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "9844fa114292425c",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN1hNcXQ3V3FHNEQ2SUJ4bDlqc1JObnBrb3RtTmF2cXVZU3BaZnd4SDAxMDQwN0Rkc1VWcE50UHg4SWlTWll1MHB0RlNXTjQ4VWM3UTNoOGxWNmpZbTE0Y3U2TmIxRlVqNklJMFBSVGNrMVFudFlGRkZOSFF3dHNnbFdvQW9ERzkx?oc=5",
+      "source_id": "gnews_en_trade",
+      "source_name": "Global New Light Of Myanmar",
+      "lang": "en",
+      "raw_title": "Over 3,000 Russian tourists visit Myanmar in Jan-Nov 2026",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-28T22:42:31+00:00",
+      "fetched_at": "2026-12-29T07:53:41.633060+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "2026年1月至11月俄游客访缅超3000人次",
+      "summary": "根据缅甸文化、酒店与旅游部的数据，2026年1月至11月期间，共有3,380名俄罗斯游客访问缅甸。",
+      "importance": 4,
+      "tags_json": "[\"俄罗斯游客\", \"缅甸\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": false,
+      "entities_json": "[\"俄罗斯游客\", \"缅甸\"]",
+      "first_shown_date": null,
+      "body_text": "According to the Ministry of Culture, Hotels and Tourism, a total of 3,380 Russian tourists visited Myanmar between January and November 2026. Russian",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "https://www.gnlm.com.mm/over-3000-russian-tourists-visit-myanmar-in-jan-nov-2026/",
+      "body_zh": "根据缅甸文化、酒店与旅游部的数据，2026年1月至11月期间，共有3,380名俄罗斯游客访问缅甸。俄罗斯",
+      "tags": [
+        "俄罗斯游客",
+        "缅甸"
+      ],
+      "entities": [
+        "俄罗斯游客",
+        "缅甸"
+      ],
+      "detail_points": [
+        "2026年1月至11月间，3380名俄罗斯游客访问缅甸",
+        "缅甸文化、酒店和旅游部公布数据"
+      ],
+      "direct_url": "https://www.gnlm.com.mm/over-3000-russian-tourists-visit-myanmar-in-jan-nov-2026/",
+      "related_sources": [
+        {
+          "source_name": "Global New Light Of Myanmar",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN1hNcXQ3V3FHNEQ2SUJ4bDlqc1JObnBrb3RtTmF2cXVZU3BaZnd4SDAxMDQwN0Rkc1VWcE50UHg4SWlTWll1MHB0RlNXTjQ4VWM3UTNoOGxWNmpZbTE0Y3U2TmIxRlVqNklJMFBSVGNrMVFudFlGRkZOSFF3dHNnbFdvQW9ERzkx?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "9844fa114292425c"
+      ],
+      "publisher_time": "2026-12-29T06:42:31+08:00",
+      "local_image": ""
+    },
+    {
+      "id": "e76ef505ec51ddc4",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcnh4RXlwTms0djAyMkVBaWtyaVVWaGhPckV4WXBHNFcxaVQwV2t3VHAtU1VoTFRCNWQ2VE5xY3kzVkpLRjNyV2NXY0haYjNKdWVLaldfUEdsYjdsdlM5QXVnX0l3aWZVT1VaQS1YNzlGUEFRODRtcC1MR1RmQmVIS3F5NWxPbGV3b0tscW9vVEFWWWNrZVFFNDFnMjNjbzZKZXc?oc=5",
+      "source_id": "gnews_en_trade",
+      "source_name": "Global New Light Of Myanmar",
+      "lang": "en",
+      "raw_title": "74 Videos Win Prizes in 4th E-Light China-Myanmar Short Video Competition",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-28T22:36:16+00:00",
+      "fetched_at": "2026-12-29T07:53:41.633060+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "culture",
+      "title": "第四届中缅短视频大赛47部作品获奖",
+      "summary": "第四届中缅短视频大赛中，来自26所中国大学的学生参赛，共有74部视频获奖，颁奖典礼举行。",
+      "importance": 4,
+      "tags_json": "[\"中缅短视频大赛\", \"获奖作品\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": false,
+      "entities_json": "[\"中缅短视频大赛\", \"获奖作品\"]",
+      "first_shown_date": null,
+      "body_text": "At the 4th E-Light China-Myanmar short video competition, in which students from 26 Chinese universities participated, 74 videos won prizes, and the award",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "https://www.gnlm.com.mm/74-videos-win-prizes-in-4th-e-light-china-myanmar-short-video-competition-2/",
+      "body_zh": "第四届中缅短视频大赛中，来自26所中国大学的学生参赛，共有74部视频获奖，颁奖典礼举行",
+      "tags": [
+        "中缅短视频大赛",
+        "获奖作品"
+      ],
+      "entities": [
+        "中缅短视频大赛",
+        "获奖作品"
+      ],
+      "detail_points": [
+        "第四届中缅短视频大赛成功举办",
+        "26所中国大学学生参与，共74部作品获奖",
+        "促进中缅文化与短视频领域的交流"
+      ],
+      "direct_url": "https://www.gnlm.com.mm/74-videos-win-prizes-in-4th-e-light-china-myanmar-short-video-competition-2/",
+      "related_sources": [
+        {
+          "source_name": "Global New Light Of Myanmar",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcnh4RXlwTms0djAyMkVBaWtyaVVWaGhPckV4WXBHNFcxaVQwV2t3VHAtU1VoTFRCNWQ2VE5xY3kzVkpLRjNyV2NXY0haYjNKdWVLaldfUEdsYjdsdlM5QXVnX0l3aWZVT1VaQS1YNzlGUEFRODRtcC1MR1RmQmVIS3F5NWxPbGV3b0tscW9vVEFWWWNrZVFFNDFnMjNjbzZKZXc?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "e76ef505ec51ddc4"
+      ],
+      "publisher_time": "2026-12-29T06:36:16+08:00",
+      "local_image": ""
+    },
+    {
+      "id": "d5e77ecc89b568e4",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVWdwbnNXSnJiRmI0THlqMzlTUGtTZ3BPa2dvUm5UNGpPb1ZDbjlIc215NXRRNTh0SXVWdVFUUjQtMWRRcUxLM3F6WWxUV1pQUi1nNzJVN2pHSjhjQXN0QmFtZW9vQ185d09lTGVnTlJjYXpKdDY2emRXbmpDQ2I3dGdONjFvSi1wb1JjNi1n?oc=5",
+      "source_id": "gnews_en_country_7dim",
+      "source_name": "Global New Light Of Myanmar",
+      "lang": "en",
+      "raw_title": "Myanmar Marionette Committee to open basic training course",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-28T22:35:22+00:00",
+      "fetched_at": "2026-12-29T07:53:41.633060+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "culture",
+      "title": "缅甸木偶剧团将开设基础培训班",
+      "summary": "为了保存缅甸木偶戏的传统并将其传承给下一代，缅甸木偶委员会将组织一次免费的基础培训班。",
+      "importance": 4,
+      "tags_json": "[\"缅甸木偶剧团\", \"基础培训班\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": false,
+      "entities_json": "[\"缅甸木偶剧团\", \"基础培训班\"]",
+      "first_shown_date": null,
+      "body_text": "Aiming to preserve Myanmar’s marionette heritage and pass it down to the next generations, the Myanmar Marionette Committee will organize a free training",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "https://www.gnlm.com.mm/myanmar-marionette-committee-to-open-basic-training-course-2/",
+      "body_zh": "为了保存缅甸木偶戏的传统并将其传承给下一代，缅甸木偶委员会将组织一次免费的基础培训班",
+      "tags": [
+        "缅甸木偶剧团",
+        "基础培训班"
+      ],
+      "entities": [
+        "缅甸木偶剧团",
+        "基础培训班"
+      ],
+      "detail_points": [
+        "缅甸木偶剧团将举办免费培训班以传承木偶艺术",
+        "旨在保护和传承缅甸木偶文化"
+      ],
+      "direct_url": "https://www.gnlm.com.mm/myanmar-marionette-committee-to-open-basic-training-course-2/",
+      "related_sources": [
+        {
+          "source_name": "Global New Light Of Myanmar",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVWdwbnNXSnJiRmI0THlqMzlTUGtTZ3BPa2dvUm5UNGpPb1ZDbjlIc215NXRRNTh0SXVWdVFUUjQtMWRRcUxLM3F6WWxUV1pQUi1nNzJVN2pHSjhjQXN0QmFtZW9vQ185d09lTGVnTlJjYXpKdDY2emRXbmpDQ2I3dGdONjFvSi1wb1JjNi1n?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "d5e77ecc89b568e4"
+      ],
+      "publisher_time": "2026-12-29T06:35:22+08:00",
+      "local_image": ""
+    },
+    {
+      "id": "edb8c92f972bf0bf",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KaWtNQkFmRWw3ODZYam5Ra0ljRnRWMUVmdHpnbk5GM0pwYmVXam5vZi1LMDF5anlQREcteS1jNWtIWllhWjlfMTFQaXhORnEwVzJkbDE4dWR5bUN6ZE5ITGwtcnhhb1J2bnNrOThBd0MtYzM2SEI3aE0xNExfZTA?oc=5",
+      "source_id": "gnews_en_country_7dim",
+      "source_name": "New Age BD",
+      "lang": "en",
+      "raw_title": "Bangladesh hands over the 3rd humanitarian aid consignment to Myanmar",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-29T01:50:51+00:00",
+      "fetched_at": "2026-12-29T07:53:41.633060+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "society",
+      "title": "孟加拉国向缅甸提供第三批人道援助",
+      "summary": "",
+      "importance": 3,
+      "tags_json": "[\"孟加拉国\", \"缅甸\"]",
+      "shock_level": "low",
+      "sentiment": "positive",
+      "sentiment_score": 0.5,
+      "policy_flag": true,
+      "entities_json": "[\"孟加拉国\", \"缅甸\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "https://www.newagebd.net/post/foreign-affairs/262176/articlelist/46/latest",
+      "body_zh": "",
+      "tags": [
+        "孟加拉国",
+        "缅甸"
+      ],
+      "entities": [
+        "孟加拉国",
+        "缅甸"
+      ],
+      "detail_points": [],
+      "direct_url": "https://www.newagebd.net/post/foreign-affairs/262176/articlelist/46/latest",
+      "related_sources": [
+        {
+          "source_name": "New Age BD",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KaWtNQkFmRWw3ODZYam5Ra0ljRnRWMUVmdHpnbk5GM0pwYmVXam5vZi1LMDF5anlQREcteS1jNWtIWllhWjlfMTFQaXhORnEwVzJkbDE4dWR5bUN6ZE5ITGwtcnhhb1J2bnNrOThBd0MtYzM2SEI3aE0xNExfZTA?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "edb8c92f972bf0bf"
+      ],
       "local_image": ""
     }
   ]

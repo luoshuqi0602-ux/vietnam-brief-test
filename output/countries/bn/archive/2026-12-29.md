@@ -1,16 +1,46 @@
 # 文莱国别动态每日简报 (2026-12-29)
-> 更新时间：2026-12-29 04:35 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 3 条（高冲击候选 0 条）
+> 更新时间：2026-12-29 15:56 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 9 条（高冲击候选 0 条）
 
-## 2. 经济：发展、产业、财税、金融与贸易（3 条）
+## 2. 经济：发展、产业、财税、金融与贸易（5 条）
 
-1. **文莱央行成功发行伊斯兰票据**
+1. **文莱央行发行第278系列I-Bills**
+   - 文莱达鲁萨兰中央银行公告：文莱达鲁萨兰中央银行（BDCB）宣布第278系列I-Bills的发行利率。
+   - 来源：Pelita Brunei 国内新闻（12-29 06:42） | 情绪：中性 | 主体：文莱央行 | [原文](https://www.pelitabrunei.gov.bn/berita/nasional/bdcb-terbitkan-i-bills-siri-ke-278)
+
+2. **文莱央行成功发行伊斯兰票据**
    - BDCB宣布成功发行伊斯兰票据
    - 来源：Borneo Bulletin（12-29 04:05） | 情绪：偏多 | 主体：BDCB / 伊斯兰票据 | [原文](https://news.google.com/rss/articles/CBMiigFBVV95cUxPZTVnVXhnbzk4TWVoVnlZOHVLandHZXlUUmNIMHJQWFlCYnY0ZEVuMlNNaDdyTXkzWmVwd3BSc29WT3poYmJNcHBBTVZ1Q3lfU292REU4Ym9DZnZQU09SVFNEZkhndkNjVEt2RDVJVUxqZnkyYmh3cnJWYm5jeWt6WVVLbWFJNmZEYWc?oc=5)
 
-2. **恒逸石化转型多头并进**
+3. **恒逸石化转型多头并进**
    - 恒逸石化从‘一滴油两根丝’走向‘多头并进’
    - 来源：东方财富（12-29 02:35） | 情绪：偏多 | 主体：恒逸石化 | [原文](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vamxUOXc5VWlDRm5iSG8wVGp1cGlNY3NuVVdQRGE0UWp6b3N6YVlPdmJleGRsRzc0LUN1ZFh4UDdVX2ZKazZldk5EcWhIM3BXV1Q5NFlOTTlHOXkwdXFQUg?oc=5)
 
-3. **广西中成药首次出口文莱**
-   - 广西中成药首次通过钦州港口岸出口至文莱
-   - 来源：凤凰网（12-29 00:55） | 情绪：偏多 | 主体：广西中成药 / 钦州港口岸 / 文莱 | [原文](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5EZ1BsZk4xWHBjcDN5QmtTbFR0V1MtZjhUMk5wN19CM1pUemNMM0lBREN5QXJlcnV2R1RqRjZNeXQyRzVRcHh1SnFDcks?oc=5)
+4. **广西中成药首次出口文莱**
+   - 广西中成药首次出口文莱启运仪式由广西壮族自治区药监局举办。
+   - 来源：中国新闻网（12-29 09:23） | 情绪：偏多 | 主体：文莱 / 广西中成药 | [原文](https://news.google.com/rss/articles/CBMickFVX3lxTE5LWEExWnZfLXpyX3cwSm5Wd3ludUhhcUl1Vks2Z1EwTlRwdkZ5bzlFM3pLV2hUeENGNXNEMXVRQmZyV2h6ZkpEQ0ZDb2lfMC1FUEpFUDVjZlR5QzZ6U0ZEOFc3N2lWZWFyV2d2ZG5WQVlSdw?oc=5)
+
+5. **节俭理财，避免浪费——文莱财政与经济部建议**
+   - 文莱财政与经济部建议民众在领取年终奖金后，应谨慎规划开支，避免浪费，特别是在年末时。
+   - 来源：Pelita Brunei 国内新闻（12-29 06:49） | 情绪：中性 | 主体：文莱财政与经济部 | [原文](https://www.pelitabrunei.gov.bn/berita/nasional/belanja-berhemah-elakkan-pembaziran)
+
+## 3. 文化：文旅、文艺、非遗与体育（2 条）
+
+1. **文莱推出周日博物馆免费接驳巴士**
+   - 
+   - 来源：联合日报（12-29 12:52） | 情绪：中性 | 主体：文莱 | [原文](https://news.google.com/rss/articles/CBMib0FVX3lxTE81czRfN2NzR0dXZmVfaFphRG9TZ0kyQWlGaHJjcnJVUkZDMURDZVVWVGlBSE9uLWZWbGx6cDJkLXhLMy0wTERBMEtjbDRwYjNwdFRBZHp3ZnBqUUFMUXhiUDRxU1hJV2JpLU1ZdnZMVQ?oc=5)
+
+2. **文博局推出博物馆参观导览计划**
+   - 文博局推出博物馆参观导览计划，提供免费巴士服务，旨在提高公众对文化遗产保护的意识和兴趣。
+   - 来源：Pelita Brunei 国内新闻（12-29 06:59） | 情绪：偏多 | 主体：文博局 | [原文](https://www.pelitabrunei.gov.bn/berita/nasional/jelajah-muzium-terokai-khazanah-warisan-negara)
+
+## 4. 社会：教育、医疗、民生与公共安全（1 条）
+
+1. **文莱摩托车俱乐部2027年摩托车日活动启动**
+   - 文莱摩托车俱乐部将于2027年1月10日举办2027年摩托车日活动，43个俱乐部将参加。
+   - 来源：Pelita Brunei 国内新闻（12-29 06:53） | 情绪：中性 | 主体：文莱摩托车俱乐部 | [原文](https://www.pelitabrunei.gov.bn/berita/nasional/pelancaran-program-bbc-ukhuwah-moto-day-2027)
+
+## 6. 对外外交：国际交往与双多边合作（1 条）
+
+1. **文莱与巴基斯坦签署反毒品谅解备忘录**
+   - 加强情报交流和培训
+   - 来源：联合日报（12-29 12:27） | 情绪：偏多 | 主体：文莱 / 巴基斯坦 | [原文](https://news.google.com/rss/articles/CBMib0FVX3lxTE0xY3ExT24yX3g4cWpCNExMVGFRekdFeWpHaDZfdDgxeXJmT056ZFNhZjEySko5RUpKVUdyaDVKeF9LaHJLLTNnOGRtczJwNEMyQ0Y5azdhTXBoVWF2Y21YVktEM2xkLTJyWW9SaGlWUQ?oc=5)
