@@ -1,5 +1,5 @@
 # 柬埔寨国别动态每日简报 (2026-12-29)
-> 更新时间：2026-12-29 15:53 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 0 条）
+> 更新时间：2026-12-29 20:20 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 0 条）
 
 ## 1. 政治：党政会议、政策、法治与治理（5 条）
 
@@ -23,44 +23,48 @@
    - 
    - 来源：Phnom Penh Post（12-29 10:25） | 情绪：偏多 | 主体：ECCC / 柬埔寨和平日 | [原文](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUy1oTFFXNjdVNzFGSGRtMlExV0pnQmxMbVR4QVUwZ2hvUFZvSWNUaUZ6T2ZDTkhOWEE4X2xLLVJXbUVndXQ5U29wVzFpWFhHbHd0VEZVMk1vSTJLMWV6b3ZleGUwMC1vQWdEaVF3X0FzNlhjNzR6bE4tNWFHMFd3UHQzRHBIMkpYVmNHLWpiRkxfTmVuUHdEdmpTYTZfSjVmNlBFNml2b0U?oc=5)
 
-## 2. 经济：发展、产业、财税、金融与贸易（8 条）
+## 2. 经济：发展、产业、财税、金融与贸易（9 条）
 
-1. **中国能源公司关注柬埔寨炼油和石化投资**
-   - 
+1. **柬埔寨商业会与BNI柬埔寨促进私营部门增长**
+   - 今天的活动中， Battambang 省商业会与 BNI 柬埔寨共同举办了一场研讨会，旨在加强创业合作并促进地方经济增长。
+   - 来源：Khmer Times（12-29 18:26） | 情绪：偏多 | 主体：Battambang Chamber / BNI Cambodia | [原文](https://news.google.com/rss/articles/CBMioAFBVV95cUxONE1zdlBTMXJqNENPd212Q3ZJdkFzcWZwSlQ4Z3dscHN6dGRnZ01CS2FYaWxJV3pGdnVEQnZxbm00Uk9MV3ZZbi1tSjAzVkFnNHJBWnEtc1dxdnc5V0NUUDRhelRtMFFNb053N3BPS1I4VENLY19BcWlidWRLWXZtcTV4bDJhNnB6c3AwS3VHa2lmOVVySk1zWjB0UUJLT2Jo?oc=5)
+
+2. **柬埔寨央行延长CHIEF银行临时管理期限至1月31日**
+   - 柬埔寨央行已将CHIEF商业银行的临时管理期限延长至1月31日，以便股东们有更多时间寻找解决方案并完成对该贷款机构财务状况的评估。
+   - 来源：Kiripost（12-29 18:06） | 情绪：中性 | 主体：NBC / CHIEF Bank | [原文](https://news.google.com/rss/articles/CBMimwFBVV95cUxPSWk3b2FZMkx5b2ZYR09DTnVDQjM3WmUtWEoydGlLeUY3V1NkVXhiZm9XU2ZuUDlab3Nab0VhVmMxQld6dndnall0OWlYbkw5dXNNblFLcWlZVEZTRjhaaVZtdHQ1Uy1zTURLNDI5dUxycEdmckRHWXBISGlvOTNQRkwyeHlUbEg1RVY3b0lLOEJDdVpGdGljUUdKVQ?oc=5)
+
+3. **德崇扶南运河在干丹省加速建设**
+   - 德崇扶南运河在干丹省的建设正在加速，重型机械被投入使用以确保项目按计划进行。
+   - 来源：Khmer Times（12-29 17:11） | 情绪：中性 | 主体：Funan Techo Canal | [原文](https://news.google.com/rss/articles/CBMimwFBVV95cUxOWlNibC0tZ0s5N1RSeUFoRXpDalh0bWJsb0RHeTNYaS00dWdSR2twWVFiU0szbUpIeGlURnE3cHBOcTVnWnRjSC1JRmxBcmgtSG1ad09lYVlscV93YTg4VFVzcVZBb3NJWnRCU29MWGJxejloVXpqbjZyQ3ltUlJQT1B3eU1FQVcyZ010MWtEeFd2RjBrSExKQ3B3Yw?oc=5)
+
+4. **中国能源公司关注柬埔寨炼油和石化投资**
+   - 中国能源公司富海（北京）能源有限公司表示有兴趣投资柬埔寨的炼油、石化和天然气行业，并寻求与当地企业的合作。
    - 来源：Khmer Times（12-29 15:44） | 情绪：中性 | 主体：中国能源公司 / 柬埔寨 | [原文](https://news.google.com/rss/articles/CBMitAFBVV95cUxPakloUGZJVkJibzhTZWhzd0FNTGl0bkNHd25HMGNTQzFfQ1pfYmtob0RvUzVKcE5GLUc0Slp6NzFsaHRzY0FkcUxDakxSYm5lUlI1blhlVUJmRU91dzZyci1LVVREMUtfaENqX1RUcjJZN09INTVUcWxSaU1aeWI5dkdtUkRJUWJNUjROMFcyZWJLRkhlMS1xT3cza2x2bk1hc0Y1XzJzMFVFMGhxRmNzb3V5R2c?oc=5)
 
-2. **中国化学工程拟在柬建石化产业园 助力能源产业链布局**
+5. **中国化学工程拟在柬建石化产业园 助力能源产业链布局**
    - 12月28日下午，洪玛耐总理在中国广西桂林出席澜湄合作第五次领导人会议期间，接见中国化学工程董事长莫鼎革一行。
    - 来源：柬中時報（12-29 12:14） | 情绪：偏多 | 主体：中国化学工程 / 柬埔寨 | [原文](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBxbWg0RDRpYlBRSFpsMFJHOE5FbXRTR29JckswZk5abmxnOV9BZlNlaEJsY3FwVGZzbmF4SG5MMnJsN1VXNXpr?oc=5)
 
-3. **柬埔寨央行延长致富银行临时接管期限**
-   - 柬埔寨国家银行将致富银行的临时接管期限延长至明年1月底。
-   - 来源：柬中時報（12-29 11:44） | 情绪：中性 | 主体：柬埔寨国家银行 / 致富银行 | [原文](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBoaHlwTExnTkE5enJSV3Jvb1MtNG1qUUY3NWJPUXBveU80eWFTTXJfQXpRTUxiVVFJQnB3czRvaGxQV01MaEZr?oc=5)
-
-4. **柬美推进开放天空协议**
+6. **柬美推进开放天空协议**
    - 柬美就Atlas Air指定达成开放天空协议，涉及航空运输合作。
    - 来源：Khmer Times（12-29 01:18） | 情绪：中性 | 主体：Cambodia / US / Atlas Air | [原文](https://news.google.com/rss/articles/CBMipAFBVV95cUxPWi1DRlU2YWJfZFprNkFOb2Z2S0M5Y1VKOEt1LUplcDctc1NSaUt1OFpEUW9nMHRVU05iYVJFdThteFZWb3E1SGJ4YlFBbUNMa1NHTHRTOGhXSW9FNnRLdktRM1NrOXNlcTRjMWloNmhscS1pYVVtOUJqZTluS2lYUVVTaE8yVE1OVFpzY1AyY0dXV1owYkJJSXJmZ1hsOFRsMDd5VQ?oc=5)
 
-5. **柬中小企业需转型升级**
+7. **柬中小企业需转型升级**
    - 
    - 来源：Khmer Times（12-29 01:08） | 情绪：中性 | 主体：Cambodia / MSMEs | [原文](https://news.google.com/rss/articles/CBMimwFBVV95cUxQcXMzeGd3RHd1dlF3U3p0OWlBaWJrdGxBR1JaanJkb1hVRHZnMmQwWmpiMjB4ejQ1OVZmVnBoNGx1V3A0cy00ZTNadHg2a3g1eGVLMHpybDNlTmRvVU1yWnFJUDBwM05vNk83WGQ0RGwxMzEtV1lQeVU1a29VamR3WnZwWTJ3T0pCV05RWlpFSDBDVFdkMFJ4cEltYw?oc=5)
 
-6. **柬埔寨2026年建筑业投资达63亿美元**
+8. **柬埔寨2026年建筑业投资达63亿美元**
    - 
    - 来源：Khmer Times（12-29 01:04） | 情绪：中性 | 主体：柬埔寨 / 建筑业 / 63亿美元 | [原文](https://news.google.com/rss/articles/CBMilAFBVV95cUxOSG9YTDFfN29DME85b2trT3NUSEc4YzU5aHEzRnE2WWVKb09Qa25rZkdaR2VrenN1c0E3SXJYc2xIQ0dMNzdtWmYwbXNBQnZ4Ull0aF9FS2RJNjRJMm1aa0Z4TTJ5bEVzLVptcnFBM216Y3BSSVp5VWtLMTRFNTV5bnpWYXBUcmtQejFoQ0hTRUxLcUwt?oc=5)
 
-7. **央行发布四项个人金融安全指南**
+9. **央行发布四项个人金融安全指南**
    - 柬埔寨国家银行（央行）已发布四项个人金融安全指南，以保护客户账户免受日益增多的全球网络攻击。
    - 来源：Khmer Times（12-29 10:25） | 情绪：偏多 | 主体：NBC | [原文](https://news.google.com/rss/articles/CBMiqAFBVV95cUxONm5MQ2dCaHdTU0VLM1hjVVVJbjl6Q3ZEU3NCU3lET0NYMHQ3VWI2S09mUFFjTmxRbEs4eEFlVmdqRWVkcnFPMXBCbl9oNklVZ1BFcHlHTUtJWGVYa2hiRmptcE9EQWl5eFl4eHRqenVoTEp6OFFmZEMwWVN3R0dxQnk2VmlmeWhWWGNPRktwckRocm5wSGVPTFdsM0VOSHQxaFVSaXdUN3g?oc=5)
-
-8. **柬央行应对网络攻击保障客户权益**
-   - 柬埔寨国家银行（NBC）加强客户保护措施，应对网络攻击事件。
-   - 来源：Khmer Times（12-29 14:37） | 情绪：偏多 | 主体：National Bank of Cambodia (NBC) | [原文](https://news.google.com/rss/articles/CBMiswFBVV95cUxORnNIMkdLQ2h5cUhVODB5clBMQlRrMmJSNzI3d2VNeTQycDFkOGgzVXpudjhNNEtVZ3JON0xJWmVhdlNzc25nckpPbVhlLS1FUkZfdDhvYmFFbkRIMkNIZFZGQmFqbU8tUlM4c19wQWl3SEg5S3FqbVh2SGRGS3BmWnRjUEthWnBaTWttUEJ2REVHX091SFh6c0liTDRuRXBQVFdzaG8xY1hhNkRxeFNkWlJuOA?oc=5)
 
 ## 3. 文化：文旅、文艺、非遗与体育（2 条）
 
 1. **柬广高尔夫协会同意探索国际高尔夫赛事和旅游合作**
-   - 
+   - 柬埔寨旅游部与广西高尔夫协会同意加强体育旅游合作，包括计划于2027年在柬埔寨举办国际高尔夫赛事，并吸引中国企业的投资。
    - 来源：Khmer Times（12-29 15:40） | 情绪：偏多 | 主体：柬埔寨 / 广西省高尔夫协会 | [原文](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOam9jVlJUc25ld19EamljMzdXb1hrc3NLT09aODdNYWR2VFh5SXNxdTVuTjljSXg1M1RIelFybEdONVQzSXVGVlNZWmdOcTFINmE5TGJsNkxod2xKSWk5MkU0aEp0VGktdDdob29mUVhmYjQwTlVaWlV5VlRSaXNPNEJnZnBsd3NhU2JzMUdtNl8wY2NvVndGTTM0R1lUTFJlMU1UcEZBYW1IQXZzNzgyaHRTQThjTDAxaHB2WXhkMUVOaWpJNGtVdHZkSnV5Z0NpWEp3NHFzZw?oc=5)
 
 2. **洪森亲王纪念‘双赢政策’28周年**
@@ -78,7 +82,7 @@
    - 来源：Khmer Times（12-29 12:15） | 情绪：中性 | 主体：金边 | [原文](https://news.google.com/rss/articles/CBMipAFBVV95cUxPWTN4amhPdmR3VzJHQTNiZGhRVXBtRGd3X3lNb0haU1N1cEpaY1FlQVh2aUlZOWxxN0ZXV2NzbDNEbnJreF84UGF2eTBGTUVrakJxOG5WNnNyS1FVV0FueVRMaWZBS2hRUEp5aHplbVlEZlpPNTd2Mlc5cExZUTQzM1JpTFFUTEU5cFNRRGRrb3Zmd09FajBaSElMbUFqWUIyU3ZiWQ?oc=5)
 
 3. **中国与柬埔寨探讨智能教育与AI合作**
-   - 
+   - 中国在金边昨日的会谈后，正在探讨促进智能教育和人工智能（AI）合作的方式。
    - 来源：Khmer Times（12-29 01:00） | 情绪：中性 | 主体：中国 / 柬埔寨 / 智能教育 | [原文](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcDlYbzA4aHg3TkloMjNwQy1fUGZQWmNhY3BYcEFwWnYycE5SMmFpdG1oakNiMEQ0VzNzUk5EOEk2a2p6b1dTcGdYeWVaQUYwN096RGhoajNFdU1yWFQxVzFQUjdnbUF5U0paV0VhMWY2c0ptNi1aZzFPR1ItNENBZnpsR0RNTFhMcnNJOENyWFppb1dlejAtcU5YYjNJd1ZQWE52UGdqTmk?oc=5)
 
 ## 5. 生态：环保、污染治理与绿色发展（1 条）
@@ -87,24 +91,20 @@
    - 柬埔寨在空气质量监测方面取得进展，获得联合国认可。
    - 来源：Khmer Times（12-29 15:00） | 情绪：偏多 | 主体：柬埔寨 / 联合国 | [原文](https://news.google.com/rss/articles/CBMirAFBVV95cUxOdWpmWGxWd0pOMU0wa3Zhb19EU0p6LUxvazBWLWxxVDFVQWtlUU9RbHExZWFqMlAwdmZtN1dhWVdhbThOTXFlTVBnX1YxZlZ1VU0zYWxta0FpeTZqM1Q0SEo1ZmI2eTB6MUFRQVhXMHJxd3UtUnN6WE9TczBqbk5DSjA1MWRWeTJsWVR3V1l2OTNiYUNCVzJMNkY2al9oYy16OTJhMjJwd3VXY2dl?oc=5)
 
-## 6. 对外外交：国际交往与双多边合作（5 条）
+## 6. 对外外交：国际交往与双多边合作（4 条）
 
-1. **李强会晤洪玛奈，加强打击电诈**
+1. **柬承认中国在边界外交中的作用并感谢3900万美元援助**
+   - 柬官方承认中国在边界外交中的作用，并感谢中国提供的3900万美元发展援助。
+   - 来源：Kiripost（12-29 17:46） | 情绪：偏多 | 主体：柬埔寨 / 中国 | [原文](https://news.google.com/rss/articles/CBMisAFBVV95cUxPeXlTTkp0VVFYbGFCUW05UTQxdnVtNjlSN2xpU3dLWFFMaHY2THF5Z1lMaERKdHJZQUdMNDM3c2dITkZYMTlWc1gxZTc1OE42VDhtVDdSS0NNbUkxM0pCOGpxczlWYUs0ZU1FS2JhOVZtSnY4MkJuVVFscjhmLUo0c1dCS2MyZDBPcmRVMHR5Y1I1M1BIUkcxZ3Q5Uzg4c3pfcXRPa25QTEphUC1rdkQ3Tw?oc=5)
+
+2. **李强会晤洪玛奈，加强打击电诈**
    - 李强与洪玛奈会晤，商讨加强打击互联网赌博与电信诈骗合作。
    - 来源：香港01（12-29 15:13） | 情绪：偏多 | 主体：李强 / 洪玛奈 | [原文](https://news.google.com/rss/articles/CBMiswNBVV95cUxOb3R1LXhhT2F2WF9kMm1ma3FBSkNmVU1iTjgzYjJlYVpiZktDVDBaOG9xbmExT1RWaUplQnlYcGFVc2hIVDVhblQ3MGNVRmtMTmdidVhZQy1WUklmS291TGg1c0htMjVUZzZVTGxSU1NaWjBLMXk3X1NOVFBWWmFvNEhCenFOTnBseW96S2J3alhLRTlyS1Jkb1ZDVmIyQnMxRVdCR0lPLTNVWEZmLUV6YUpTWFdDNExRb3NlZ203RXRaU1NkR1VvX1I3SVRoWThpX0RoX1JtdkJhaUFfSVNsalRwTXZja2VURDFJVXJ4NFFUN3dJbkppZUZEaGdUcFJQbmV3ZllobWU0d3NQSnlqcUY3NmNTanNGaTVlQmxXMXhxWnVBUm1NUUtYUzlTeXJDNFpNd0hwbEdVbzRTbjc5d2VEX2JNSEZVM3hYd1A2dXMyM0pzOWRFUk5nLXJBRkFwTTlwZU1OM05XaXFGZ2M3MU1BTGV2OTBtLWtiUVZrTUpjUFNVN3lxNkdnV1UxUVhad1M0ZWtEVUhQVk9UMUI5OE9VTlpKbEZrVzRNSXJNQU53Ukk?oc=5)
 
-2. **马柬总商会礼访新大使**
-   - 马柬总商会礼访新任柬埔寨驻马来西亚大使邱进财，表示将深化双边关系。
-   - 来源：诗华日报（12-29 13:52） | 情绪：偏多 | 主体：马柬总商会 / 邱进财 | [原文](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpUF9jdzRYWVpsYWlXc0pIVG90V09ycmxTWnJRYm0wTFQ2bmVQd2diTmtYVEIxaGNMQl9sX1VYc2JmQ2xTZXR1R2tDQk84dw?oc=5)
+3. **中国总理李强会见缅甸和柬埔寨领导人**
+   - 中国总理李强在桂林会见了缅甸代理总统和柬埔寨首相，强调了加强政治互信和扩大务实合作的承诺。
+   - 来源：Newspoint（12-29 11:13） | 情绪：偏多 | 主体：中国 / 缅甸 / 柬埔寨 | [原文](https://www.msn.com/en-in/news/other/chinese-premier-li-qiang-meets-leaders-of-myanmar-and-cambodia-in-guilin/ar-AA2kxsFj)
 
-3. **柬中泰三国同意巩固停火重建信任**
+4. **柬中泰三国同意巩固停火重建信任**
    - 柬埔寨、中国和泰国在三方会议上同意巩固停火并重建信任。
    - 来源：Khmer Times（12-29 11:12） | 情绪：偏多 | 主体：柬埔寨 / 中国 / 泰国 | [原文](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWC01blRSbDZDcDJLM0N5ZnoyZWlycjNWdDBaY3ZTUEhsS2JMTURrUFQ2S3ViOU1VdFlpNGUwanJHc2x5RTIxNjdRNVhORXlBcmZIRnN2Z29DVkEtN01oamozX2syVWF3bXl0NVA4UVoyRkc1Vjl3N2FHMGNYZnZFb2d0eWR5RjdvdkYxNko0dXFJWGl3SFd3YjhqVXZGV2JROXVlem9vUThxaUQwdmRuY21TWTctUFAydjhOWkdLZlktZ003NWpQelhjcVpnNnFXYTJfcg?oc=5)
-
-4. **中国总理李强与洪玛奈会谈：深化中柬现代化合作**
-   - 中国总理李强与柬埔寨首相洪玛奈会晤，强调中柬命运共同体建设稳步前进，‘钻石六边形’合作框架取得丰硕成果。
-   - 来源：Xinhua（12-29 01:04） | 情绪：偏多 | 主体：中国 / 柬埔寨 / 李强 | [原文](https://english.news.cn/20261229/00edba8866b541c6b7647fe02983817d/c.html)
-
-5. **柬吁泰重启边境会谈**
-   - 柬埔寨在停火一周年之际，呼吁泰国立即重启双边边境会谈，以便让大约2万名流离失所的柬国民众返回家园，并再次强调希望通过和平方式解决争端。
-   - 来源：Khmer Times（12-29 01:36） | 情绪：中性 | 主体：柬埔寨 / 泰国 | [原文](https://news.google.com/rss/articles/CBMijwFBVV95cUxQUHJHS3dCZlpGUHhEdGlTY19zZVY5SWQ4SFk3YnJEMXlMMkxSNzJqbW5XWDg5NWxkSE54R0JsYjJGU0tIZ0packJIZTNCbnNjMkRoUzFZR0ZIY2RBWFJFUXpTdUhMeWVOcVBkMERPbl82T3JoQ2h6TlBIdEduRk5obXI3cHlPRzZTMzBrcGxtcw?oc=5)

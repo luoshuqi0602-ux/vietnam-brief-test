@@ -1,5 +1,5 @@
 # 菲律宾国别动态每日简报 (2026-12-29)
-> 更新时间：2026-12-29 15:55 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 2 条）
+> 更新时间：2026-12-29 20:25 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 2 条）
 
 ## 1. 政治：党政会议、政策、法治与治理（5 条）
 
@@ -25,65 +25,65 @@
 
 ## 2. 经济：发展、产业、财税、金融与贸易（9 条）
 
-1. **菲律宾央行预计12月通胀放缓**
+1. **菲律宾国际投资位置显示净外部负债增加**
+   - 截至9月底，菲律宾国际投资位置显示净外部负债增加至684亿美元，占GDP的14%，主要由于中央银行的外汇操作和政府为偿还外债义务而撤回货币。
+   - 来源：BusinessWorld PH（12-29 18:55） | 情绪：偏空 | 主体：菲律宾央行 / BSP / 国际投资位置 | [原文](https://bworldonline.com/banking-finance/2026/12/29/803862/phl-net-external-liabilities-climb-to-68-4-billion-as-of-september/)
+
+2. **GSIS推出El Niño应急贷款计划**
+   - GSIS批准了一项新的贷款计划，旨在帮助成员应对El Niño带来的财务压力，计划于1月1日启动。
+   - 来源：BusinessWorld PH（12-29 18:55） | 情绪：偏多 | 主体：GSIS / El Niño / READY Ginhawa Loan Program | [原文](https://bworldonline.com/banking-finance/2026/12/29/803861/gsis-to-offer-loan-for-el-nino-impact-relief/)
+
+3. **菲律宾股市收于5700点以上，创七周新高**
+   - 菲律宾股市在2026年最后一个交易日收高，PSEi指数上涨0.51%，收于5725.05点，创下七周以来的新高。
+   - 来源：BusinessWorld PH（12-29 18:44） | 情绪：偏多 | 主体：PSEi / 菲律宾股市 | [原文](https://bworldonline.com/stock-market/2026/12/29/803756/stocks-rise-to-5700-level-on-window-dressing/)
+
+4. **财政部发布PPP项目资金管理新规，促进财政纪律**
+   - 财政部与预算管理部及审计委员会联合发布PPP项目资金管理新规定，旨在提高资金可预测性和效率，增强公众对政府的信任。
+   - 来源：GMA News Money（12-29 16:09） | 情绪：偏多 | 主体：财政部 / PPP项目 / 资金管理 | [原文](https://www.gmanetwork.com/news/money/economy/1014031/dof-new-rules-to-ensure-timely-release-of-funds-from-ppp-projects/story/)
+
+5. **菲律宾央行预计12月通胀放缓**
    - 菲律宾央行预计12月通胀率在6.1%-7.1%之间，但仍高于目标。
    - 来源：BusinessWorld PH（12-29 12:29） | 情绪：中性 | 主体：菲律宾央行 / 通胀 / BSP | [原文](https://bworldonline.com/top-stories/2026/12/29/803715/bsp-says-inflation-likely-eased-in-december/)
 
-2. **马哈利卡主权基金新CEO加速投资**
+6. **马哈利卡主权基金新CEO加速投资**
    - 马哈利卡主权基金新任总裁兼CEO安吉拉·伊格纳西奥表示，2027年将加快投资步伐，重点放在实现成果上。
    - 来源：Rappler Business（12-29 12:16） | 情绪：偏多 | 主体：Maharlika Investment Corporation / Angel Ignacio / investments | [原文](https://www.rappler.com/business/maharlika-investment-corporation-2027-outlook/)
 
-3. **San Miguel集团计划利用Semirara煤炭降低电费**
+7. **San Miguel集团计划利用Semirara煤炭降低电费**
    - San Miguel集团计划在Semirara岛上开采的煤炭全部用于国内，而非出口，以期降低电费。
    - 来源：Rappler Business（12-29 12:03） | 情绪：偏多 | 主体：San Miguel group / Semirara coal / electricity bills | [原文](https://www.rappler.com/business/ramon-ang-semirara-coal-electricity-bill/)
 
-4. **比索触及历史最低点，达到P64.485:$1**
+8. **比索触及历史最低点，达到P64.485:$1**
    - 比索在12月29日的日内交易中触及历史最低点P64.485:$1，较前一日下跌。
    - 来源：GMA News Money（12-29 11:07） | 情绪：偏空 | 主体：菲律宾比索 / 美元 / 菲律宾央行 | [原文](https://www.gmanetwork.com/news/money/economy/1013996/peso-touches-fresh-historic-low-at-p64-485-1-during-intraday-trading/story/)
 
-5. **菲律宾将投资36亿比索升级吕宋及Negros港口**
+9. **菲律宾将投资36亿比索升级吕宋及Negros港口**
    - 菲律宾港口管理局计划投资36亿比索升级吕宋及Negros岛的部分繁忙港口，提升其乘客和船只的运营能力。
    - 来源：Philstar Business（12-29 00:00） | 情绪：中性 | 主体：菲律宾港口管理局 / 吕宋岛 / Negros岛 | [原文](https://www.philstar.com/business/2026/12/29/2579634/mindoro-negros-ports-p36-billion-upgrade)
 
-6. **在线诈骗和盗版威胁数字经济发展**
-   - 在线诈骗、盗版和儿童性剥削可能阻碍菲律宾数字经济发展，破坏电子商务、金融服务和政府事务的效率。
-   - 来源：Philstar Business（12-29 00:00） | 情绪：偏空 | 主体：在线诈骗 / 盗版 / 儿童性剥削 | [原文](https://www.philstar.com/business/2026/12/29/2579637/digital-economy-risk-online-scams-piracy)
-
-7. **菲律宾央行支持农村银行合并**
-   - 菲律宾央行推出农村银行合并和投资的财务顾问支持计划，作为加强农村银行业务的一部分。
-   - 来源：Philstar Business（12-29 00:00） | 情绪：中性 | 主体：菲律宾央行 / 农村银行合并 / 投资 | [原文](https://www.philstar.com/business/2026/12/29/2579638/bsp-rolls-out-support-rural-bank-mergers)
-
-8. **能源危机影响企业税收优惠**
-   - 全球燃料危机导致菲律宾企业运营成本增加，物流和供应链受阻，影响企业利用税收优惠的时间和方式。
-   - 来源：Philstar Business（12-29 00:00） | 情绪：偏空 | 主体：Fiscal Incentives Review Board (FIRB) | [原文](https://www.philstar.com/business/2026/12/29/2579640/when-business-disruptions-put-tax-incentives-risk)
-
-9. **菲律宾资本市场2026年呈现游戏秀氛围**
-   - 菲律宾证券交易所经历了市场操纵、内幕交易等事件，监管改革带来了戏剧性变化，吸引了投资者和市场参与者的关注。
-   - 来源：Philstar Business（12-29 00:00） | 情绪：中性 | 主体：SEC / Villar Land Holdings Corp | [原文](https://www.philstar.com/business/2026/12/29/2579644/game-show-atmosphere-grips-philippines-capital-market)
-
 ## 3. 文化：文旅、文艺、非遗与体育（2 条）
 
-1. **菲律宾与Alipay+合作支持旅游业发展**
-   - 菲律宾旅游部（DOT）与Alipay+（蚂蚁国际的国际数字钱包门户）达成合作，旨在帮助当地旅游业企业连接外国游客。
-   - 来源：Travel And Tour World（12-29 07:45） | 情绪：偏多 | 主体：菲律宾 / Alipay+ / 旅游业 | [原文](https://news.google.com/rss/articles/CBMiugFBVV95cUxPMUxGVG16cmlqT2Z2aUw0elNmN1BMY3J0emdZMUJLaDk5QnRrTzV1c0VrcWRzcjFtTW5ONUk2ajROR3VSV05NUEhEdjJGS2NtYzVlQUpQMHdwakRYZWlkVV91cGlZQmkwdTVZY0ZSRXUxVmRaNWJDVVpzNjNyYUZKNndlbjE5WFpHNUp2VU54WWJZSENaQ0x4ZXVVTzI3UFE3dGZjTkd5TDFCM1RRY0ExMTBxY2l0SFloX3c?oc=5)
+1. **艾拉即将参加美国网球联赛**
+   - 菲律宾网球选手艾拉将参加美国网球联赛，为菲律宾首次亮相。
+   - 来源：BusinessWorld PH（12-29 19:43） | 情绪：偏多 | 主体：艾拉 / 美国网球联赛 | [原文](https://bworldonline.com/sports/2026/12/29/803845/more-tourneys-for-no-15-eala-approaching-the-2027-season/)
 
-2. **马科斯宣布阿尔弗雷多·布埃纳文图拉逝世为全国哀悼日**
-   - 
-   - 来源：Facebook（12-29 13:30） | 情绪：中性 | 主体：阿尔弗雷多·布埃纳文图拉 | [原文](https://news.google.com/rss/articles/CBMi1wFBVV95cUxORHVvU1M4OEwwU1NmZ096VHZpMWE4MnM5LWttVHc5Y0VNUU90RzZNREw3bENvc2ZtelRPQjBiaWc4QUlUWkpiUjRiZWgwa3hxbzBGUFNUcktKNlN1LWFLeW42SjdIY0tRdFVRZDZieXFhYTh3REJ1dzlUWVRiRk1zb3NvSThISkozSmpuMlkyaGV4aG5VMVk4XzdWNm5nZ1JmTURPaDI0Qk1VYmJUdzNpNEpmYzZGNEl5M0lzbGFudXBEWU5BeFJycUota29VZWlHS1dCOERQcw?oc=5)
+2. **马尼拉电影节2026：《第2奇迹号牢房》影评**
+   - 该片不仅讲述爱情，还探讨残疾、歧视、死亡等主题，以及家庭成员间的选择如何影响彼此关系。
+   - 来源：BusinessWorld PH（12-29 18:53） | 情绪：偏多 | 主体：2 nd Miracle in Cell No. 7 / Nuel C. Naval / MTRCB | [原文](https://bworldonline.com/arts-and-leisure/2026/12/29/803856/metro-manila-film-festival-2026-an-easy-decision-to-watch/)
 
 ## 4. 社会：教育、医疗、民生与公共安全（3 条）
 
-1. **菲律宾为西菲律宾海安全挑战做准备**
-   - 菲律宾预计2027年将面临更复杂的西菲律宾海安全挑战，正在加强安全措施。
-   - 来源：Manila Bulletin（12-29 13:54） | 情绪：中性 | 主体：西菲律宾海 | [原文](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNM3UwRXEybGx4SVNuN1lDNURnQ2JTYnlVM0JKZjhVR3dPdFc3ZEtCaXRaNGx3Uy1TaXpEVUVYd1hwb1JsN3ZBYmNuSlMydmNuZjlxRW1qeG5xVzl6em5KaFl5Q3Q2TERuQkdqYl93SXdhcVFLajRtZnNxOVItZkxlU1ZTY0ViRW1jOC1wNHlKZFhUeV9TVVhuUnFwX3dFVmxiMTNVb0VOMlhPczVJRS1IZldsNmJsdEduZXNELWkzMGxxRGhEdnJ6YURiWlphMGNrdVY1Y2hQNS1TQU5r?oc=5)
+1. **劳工部长接管AirAsia劳资纠纷**
+   - 劳工部长Tolentino接管了AirAsia菲律宾航空公司与飞行员工会之间的劳资纠纷，工会表示这将为受影响的飞行员和其他员工及其家庭提供帮助。
+   - 来源：Rappler Business（12-29 18:55） | 情绪：中性 | 主体：Francis Tolentino / AirAsia Philippines / AirAsia Philippines Pilots Union | [原文](https://www.rappler.com/business/labor-secretary-francis-tolentino-jurisdiction-airasia-labor-dispute/)
 
-2. **GSIS推出应对厄尔尼诺贷款计划**
-   - GSIS将推出贷款计划，允许成员借取一个月的基本工资以应对厄尔尼诺可能带来的家庭开支、水和食品安全以及基本需求的影响。
-   - 来源：GMA News Money（12-29 11:30） | 情绪：偏多 | 主体：GSIS | [原文](https://www.gmanetwork.com/news/money/companies/1013999/gsis-to-roll-out-loan-program-for-el-ni-o-preparations/story/)
+2. **菲律宾教育部将实施本地化PISA评估**
+   - 菲律宾教育部将实施基于PISA的学校级评估，以帮助学校识别学生的优势和不足，并制定针对性干预措施。
+   - 来源：BusinessWorld PH（12-29 18:28） | 情绪：偏多 | 主体：DepEd / PISA / Juan Edgardo | [原文](https://bworldonline.com/the-nation/2026/12/29/803757/deped-to-implement-localized-pisa-assessment-in-schools/)
 
-3. **医疗解决方案公司扩大菲律宾业务**
-   - 
-   - 来源：Philstar Business（12-29 10:00） | 情绪：偏多 | 主体：医疗解决方案公司 / 菲律宾 | [原文](https://www.philstar.com/business-as-usual/2026/12/29/2576800/medical-solutions-bets-filipino-talent-drive-its-virtual-healthcare-expansion)
+3. **BPC罗伯特·博利克将重返赛场**
+   - PBA联赛50赛季博利克获得最佳球员奖，但在总决赛中表现不佳，计划重返赛场。
+   - 来源：BusinessWorld PH（12-29 19:43） | 情绪：偏多 | 主体：罗伯特·博利克 / PBA联赛 | [原文](https://bworldonline.com/sports/2026/12/29/803844/bpc-robert-bolick-intends-to-come-back-stronger-wiser-after-bitter-end-to-pba-governors-cup/)
 
 ## 5. 生态：环保、污染治理与绿色发展（1 条）
 
