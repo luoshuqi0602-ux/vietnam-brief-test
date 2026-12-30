@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T15:17:19.844519+08:00",
-  "batch_id": "52698889413-1",
+  "generated_at": "2026-12-30T19:53:57.807504+08:00",
+  "batch_id": "52741800642-1",
   "country": {
     "code": "ph",
     "flag": "🇵🇭",
@@ -29,7 +29,7 @@
       "primary_error": null,
       "actual_source": "BusinessWorld PH",
       "used_fallback": false,
-      "today_count": 6,
+      "today_count": 9,
       "latest_date": "2026-12-30"
     },
     {
@@ -41,7 +41,7 @@
       "primary_error": null,
       "actual_source": "GMA News Money",
       "used_fallback": false,
-      "today_count": 4,
+      "today_count": 5,
       "latest_date": "2026-12-30"
     },
     {
@@ -65,98 +65,98 @@
       "primary_error": null,
       "actual_source": "Philstar Business",
       "used_fallback": false,
-      "today_count": 15,
+      "today_count": 16,
       "latest_date": "2026-12-30"
     },
     {
       "id": "rappler_biz",
       "name": "Rappler Business",
       "lang": "en",
-      "count": 10,
-      "error": null,
-      "primary_error": null,
+      "count": 0,
+      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
       "actual_source": "Rappler Business",
       "used_fallback": false,
-      "today_count": 1,
-      "latest_date": "2026-12-30"
+      "today_count": 0,
+      "latest_date": ""
     },
     {
       "id": "gnews_zh_finance",
       "name": "中文菲律宾政经快讯",
       "lang": "zh",
-      "count": 10,
+      "count": 8,
       "error": null,
       "primary_error": null,
       "actual_source": "中文菲律宾政经快讯",
       "used_fallback": false,
-      "today_count": 9,
+      "today_count": 8,
       "latest_date": "2026-12-30"
     },
     {
       "id": "bing_trade",
       "name": "关税、侨汇与FDI（Bing）",
       "lang": "en",
-      "count": 8,
+      "count": 5,
       "error": null,
       "primary_error": null,
       "actual_source": "关税、侨汇与FDI（Bing）",
       "used_fallback": false,
-      "today_count": 1,
+      "today_count": 2,
       "latest_date": "2026-12-30"
     },
     {
       "id": "gnews_en_intl",
       "name": "国际外媒菲律宾政经",
       "lang": "en",
-      "count": 3,
+      "count": 4,
       "error": null,
       "primary_error": null,
       "actual_source": "国际外媒菲律宾政经",
       "used_fallback": false,
-      "today_count": 1,
+      "today_count": 2,
       "latest_date": "2026-12-30"
     },
     {
       "id": "bing_policy",
       "name": "央行与财税立法（Bing）",
       "lang": "en",
-      "count": 10,
+      "count": 11,
       "error": null,
       "primary_error": null,
       "actual_source": "央行与财税立法（Bing）",
       "used_fallback": false,
-      "today_count": 0,
-      "latest_date": "2026-12-29"
+      "today_count": 1,
+      "latest_date": "2026-12-30"
     },
     {
       "id": "bing_macro",
       "name": "宏观、通胀与比索（Bing）",
       "lang": "en",
-      "count": 7,
+      "count": 8,
       "error": null,
       "primary_error": null,
       "actual_source": "宏观、通胀与比索（Bing）",
       "used_fallback": false,
-      "today_count": 1,
+      "today_count": 3,
       "latest_date": "2026-12-30"
     },
     {
       "id": "bing_politics",
       "name": "政局与治理博弈（Bing）",
       "lang": "en",
-      "count": 7,
+      "count": 9,
       "error": null,
       "primary_error": null,
       "actual_source": "政局与治理博弈（Bing）",
       "used_fallback": false,
-      "today_count": 1,
+      "today_count": 4,
       "latest_date": "2026-12-30"
     },
     {
       "id": "gnews_en_trade",
       "name": "菲外贸、侨汇与FDI",
       "lang": "en",
-      "count": 15,
+      "count": 10,
       "error": null,
       "primary_error": null,
       "actual_source": "菲外贸、侨汇与FDI",
@@ -192,7 +192,7 @@
       "id": "bing_official",
       "name": "菲律宾官方机构（BSP/财政部/PSE/SEC/PSA）",
       "lang": "en",
-      "count": 10,
+      "count": 9,
       "error": null,
       "primary_error": null,
       "actual_source": "菲律宾官方机构（BSP/财政部/PSE/SEC/PSA）",
@@ -221,7 +221,7 @@
       "primary_error": null,
       "actual_source": "菲银行与财团信用",
       "used_fallback": false,
-      "today_count": 15,
+      "today_count": 16,
       "latest_date": "2026-12-30"
     },
     {
@@ -233,8 +233,8 @@
       "primary_error": null,
       "actual_source": "银行与财团信用（Bing）",
       "used_fallback": false,
-      "today_count": 0,
-      "latest_date": "2026-12-29"
+      "today_count": 1,
+      "latest_date": "2026-12-30"
     }
   ],
   "fx": {
@@ -285,11 +285,181 @@
       }
     ]
   },
-  "curated_count": 23,
-  "high_shocks": 0,
-  "archive_count": 3508,
+  "curated_count": 24,
+  "high_shocks": 2,
+  "archive_count": 3539,
   "pdf": "briefing_latest.pdf",
   "articles": [
+    {
+      "id": "c9aa4df5117df13e",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSWg2d0FmbllpazUzVXctS2hXbklUVTdKcUVlUDk2M1BYRm1QVEstdy0zd284SEQzOXE0RllzZEhKeXJKU1JlMGFNRU5qWFoyWllOU0lOUjRvbDNfN0VKYnVJVm00TGJhMFBfdTBGMHVmQWExYjdjQl9mdnlFVXltbnFnZExBRmVXMkNBWjVzRWtELVp5cmo0WWhPRQ?oc=5",
+      "source_id": "gnews_en_country_7dim",
+      "source_name": "Daily Tribune",
+      "lang": "en",
+      "raw_title": "Philippines to Bolster Maritime Defense with Expanded Missile Arsenal by 2027",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-30T06:44:36+00:00",
+      "fetched_at": "2026-12-30T11:49:57.278611+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "military",
+      "title": "菲律宾将扩大导弹防御系统",
+      "summary": "菲律宾计划在2027年前增强海上防御能力，扩大导弹防御系统。",
+      "importance": 4,
+      "tags_json": "[\"菲律宾\", \"导弹防御系统\"]",
+      "shock_level": "high",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"菲律宾\", \"导弹防御系统\"]",
+      "first_shown_date": null,
+      "body_text": "The Philippines is looking to expand its arsenal of long-range missiles heading into 2027 as the Armed Forces of the Philippines (AFP) strengthens its ability to deter foreign naval incursions and defend the country's maritime interests.\n\nDefense Secretary Gilberto Teodoro Jr. is pushing for the acquisition of additional BrahMos supersonic cruise missile systems from India as part of the country's continuing military modernization efforts.\n\nTeodoro said the Philippines takes pride in being the first foreign country to acquire the Indian-made BrahMos missile system, considered among the fastest supersonic cruise missiles in the world.\n\nHe disclosed that Philippine defense officials have submitted a list of proposed modifications to Indian authorities to make the weapons system more suitable for Philippine conditions.\n\n“That being said, we hope to increase the number of BrahMos units we have, and we have also shared a wish list on the BrahMos to the Indian authorities in order to make it more tailor-fitted for the Philippine environment,” Teodoro said during the third Delhi Defence Dialogue on 4 November 2026.\n\nTeodoro participated in the international defense forum via videoconference.\n\nHe also welcomed India's confidence in the Philippines as a responsible recipient of advanced military technology, emphasizing the country's commitment to using such weapons exclusively for defensive purposes and in accordance with international law.\n\nAlso read ‘Freedom is incomplete while Filipinos go hungry’ — Estrella\n\nIn January 2022, then-Defense Secretary Delfin Lorenzana and BrahMos Aerospace Director General Atul Dinkar Rane signed a P18.9-billion contract for the acquisition of three BrahMos missile batteries.\n\nThe BrahMos missile can reach speeds of approximately Mach 2.8, or 3,400 kilometers per hour.\n\nThe acquisition is expected to address longstanding deficiencies in the country's maritime defense capabilities, particularly in sea control, coastal and island defense, and anti-access and area denial operations.\n\nAFP Chief of Staff Gen. Antonio Nafarrete earlier underscored the need to acquire additional “kinetic” weapons to deter unauthorized incursions by foreign naval vessels into Philippine waters.\n\n“We concentrate now on kinetic, yung mga kinetic na requirement natin, basically for territorial defense talaga,” Nafarrete said in November.\n\nHe stressed that strengthening the military's deterrence capabilities is essential to protecting Philippine waters and securing vital sea lanes.\n\n“We must be able to have that deterrent capability,” he added.\n\nThe AFP's existing missile arsenal includes the BrahMos cruise missile system and the C-Star anti-ship missiles aboard the Philippine Navy's Jose Rizal-class and Miguel Malvar-class frigates.\n\nThe military continues to explore the acquisition of similar weapons systems to strengthen its territorial defense posture.\n\nThe Philippine Army is likewise seeking to expand its coastal defense capabilities under the Comprehensive Archipelagic Defense Concept (CADC).\n\nArmy commanding general Lt. Gen. Donald Gumiran said the service is developing its capabilities to undertake littoral operations, which involve milit",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "https://tribune.net.ph/2026/12/30/afp-eyes-more-missiles-to-bolster-territorial-defense-in-2027",
+      "body_zh": "菲律宾计划在2027年之前扩大其远程导弹库，随着菲律宾武装部队（AFP）增强抵御外国海军入侵和捍卫国家海上利益的能力。\n\n国防部长吉尔伯托·特奥多罗（菲律宾） Jr. 正在推动从印度采购额外的布拉莫斯超音速巡航导弹系统，这是该国持续军事现代化努力的一部分。\n\n特奥多罗表示，菲律宾以成为第一个采购印度制造的布拉莫斯导弹系统的外国国家为荣，该导弹被认为是世界上最快的超音速巡航导弹之一。\n\n他透露，菲律宾国防官员已向印度当局提交了一份拟议的修改清单，以使武器系统更适合菲律宾的环境。\n\n‘因此，我们希望增加我们拥有的布拉莫斯导弹单元数量，并已向印度当局分享了一份愿望清单，以便使其更适合菲律宾的环境，’特奥多罗在2026年11月4日举行的第三次新德里国防对话上通过视频会议表示。\n\n他还认可了印度对菲律宾作为负责任的先进军事技术接收国的信心，强调该国承诺仅将此类武器用于防御目的，并遵守国际法。\n\n此外阅读《自由对于饱受饥饿之苦的菲律宾人来说是不完整的》——埃斯特雷拉\n\n2022年1月，时任国防部长德尔芬·洛伦扎纳与布拉莫斯航空总经理阿图尔·丁卡·拉内签署了价值189亿比索的合同，采购三套布拉莫斯导弹系统。\n\n布拉莫斯导弹的速度约为2.8马赫，即每小时3400公里。\n\n此次采购预计能够解决该国海上防御能力长期存在的缺陷，特别是在海上控制、沿海和岛屿防御以及反介入/区域拒止作战方面。\n\n菲律宾武装部队参谋长安托尼奥·纳法雷特将军此前强调，需要采购额外的“动能”武器，以威慑外国海军舰艇未经授权进入菲律宾水域。",
+      "tags": [
+        "菲律宾",
+        "导弹防御系统"
+      ],
+      "entities": [
+        "菲律宾",
+        "导弹防御系统"
+      ],
+      "detail_points": [
+        "菲律宾计划扩大其远程导弹系统，包括从印度购买更多BrahMos超音速巡航导弹系统，以增强海上防御能力。",
+        "菲律宾国防部长Gilberto Teodoro Jr.表示，菲律宾希望增加BrahMos导弹的数量，并已向印度提出修改建议以适应菲律宾环境。",
+        "印度向菲律宾提供了Akash防空系统和Tejas轻型战斗机，但菲律宾尚未决定是否采购。"
+      ],
+      "direct_url": "https://tribune.net.ph/2026/12/30/afp-eyes-more-missiles-to-bolster-territorial-defense-in-2027",
+      "related_sources": [
+        {
+          "source_name": "Daily Tribune",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSWg2d0FmbllpazUzVXctS2hXbklUVTdKcUVlUDk2M1BYRm1QVEstdy0zd284SEQzOXE0RllzZEhKeXJKU1JlMGFNRU5qWFoyWllOU0lOUjRvbDNfN0VKYnVJVm00TGJhMFBfdTBGMHVmQWExYjdjQl9mdnlFVXltbnFnZExBRmVXMkNBWjVzRWtELVp5cmo0WWhPRQ?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "c9aa4df5117df13e"
+      ],
+      "publisher_time": "2026-12-30T14:44:36.827000+08:00",
+      "local_image": ""
+    },
+    {
+      "id": "fad81cb3c21dd599",
+      "url": "https://defencesecurityasia.com/en/india-akash-tejas-philippines-brahmos-defence/",
+      "source_id": "bing_trade",
+      "source_name": "defencesecurityasia",
+      "lang": "en",
+      "raw_title": "India Offers Akash and Tejas to Philippines, Eyes BrahMos Defence",
+      "raw_summary": "India has offered the Philippines its Akash air defence system and Tejas light combat aircraft, as Manila considers how to protect its BrahMos coastal missile force amid South China Sea tensions.India ...",
+      "image_url": "https://www.bing.com/th?id=ONUT.Ogg5wDLxscl1lXPJuPsY7w&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-30T02:30:00+00:00",
+      "fetched_at": "2026-12-30T11:49:57.278611+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "military",
+      "title": "印度向菲律宾提供防空系统和战斗机",
+      "summary": "印度向菲律宾提供Akash防空系统和Tejas战斗机，以深化防务合作。菲律宾大使确认印度提出这两项系统，但未宣布购买决定。",
+      "importance": 4,
+      "tags_json": "[\"印度\", \"菲律宾\"]",
+      "shock_level": "high",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"印度\", \"菲律宾\", \"Akash防空系统\"]",
+      "first_shown_date": null,
+      "body_text": "(DEFENCE SECURITY ASIA) — India has offered the Philippines its Akash air defence system and Tejas light combat aircraft, presenting Manila with two potential acquisitions that could deepen defence ties as tensions persist in the South China Sea.\n\nThe more immediate operational question is whether Manila will seek additional air defences to protect its BrahMos coastal missile batteries, which form the centrepiece of its existing high-value military acquisition from India.\n\nPhilippine Ambassador to India Josel Francisco Ignacio confirmed that New Delhi had pitched both systems, but did not announce a Philippine decision to purchase either platform or identify a procurement timetable.\n\nHis clearest explanation concerned Akash, which he linked to the need to defend BrahMos batteries and their positions, highlighting the vulnerability of a coastal strike force to attack from the air.\n\n“To support the BrahMos ecosystem, you need systems like Akash to defend those batteries and positions,” Ignacio said, framing the Indian surface-to-air missile system as a potential protective layer rather than a confirmed acquisition.\n\nThe Philippines contracted for three shore-based BrahMos anti-ship missile batteries in 2022 for approximately $375 million, acquiring a mobile coastal strike capability intended to support its broader archipelagic defence strategy.\n\nThe first battery has been publicly presented as operational in western Luzon, while the status of the third battery’s complete delivery and operational integration remains unclear from the information publicly available.\n\nA BrahMos force can threaten hostile surface vessels, but sustaining that threat requires more than launchers: surveillance, communications, trained crews, reloads and protection for supporting vehicles all shape its operational effectiveness.\n\nThe Tejas offer presents a separate challenge for Philippine planners, who must weigh a new light combat aircraft against an existing FA-50 fleet, additional South Korean aircraft on order and a wider fighter requirement.\n\nThe relationship could also extend into maritime industry after Ignacio identified India among prospective partners for joint shipbuilding, although neither government has announced a vessel design, production arrangement or signed construction agreement.\n\nDSA assesses that the strongest strategic implication is whether Manila can integrate coastal missiles, air defences and supporting infrastructure into a force able to remain operational across the archipelago during a crisis.\n\nFor now, the distinction is clear: BrahMos is an existing Philippine acquisition, while Akash, Tejas, additional missiles and joint shipbuilding remain proposals or subjects of discussion rather than confirmed follow-on contracts.\n\nThe Philippine Marine Corps’ shore-based BrahMos batteries are designed to hold surface vessels at risk from land, giving Manila a means of contesting maritime approaches without depending exclusively on its naval fleet.\n\nTheir military value depends on a wider system of radars, communications, command vehicles and support personnel, all of which must function together before a launcher can contribute effectively to coasta",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "(DEFENCE SECURITY ASIA) — 印度向菲律宾提供了其Akash防空系统和Tejas轻型战斗机，为马尼拉提供了两个潜在的采购选择，这可能加深两国在南中国海紧张局势持续的情况下防务关系。\n\n更紧迫的操作问题是，马尼拉是否会寻求额外的防空系统来保护其BrahMos岸基巡航导弹系统，这是其现有印度高价值军事采购的核心。\n\n菲律宾驻印度大使Josel Francisco Ignacio确认新德里提出了这两种系统，但没有宣布菲律宾决定采购任何平台或确定采购时间表。\n\n他对Akash的解释最为明确，将该系统与保护BrahMos岸基巡航导弹系统及其位置的需求联系起来，强调了沿海打击力量对空袭的脆弱性。\n\n\"为了支持BrahMos生态系统，你需要像Akash这样的系统来保护这些导弹和位置，\"Ignacio说，将印度的防空导弹系统视为潜在的保护层，而不是确认的采购。\n\n菲律宾在2022年以约3.75亿美元的价格订购了三套岸基BrahMos反舰导弹系统，获得了旨在支持其更广泛的群岛防御战略的机动沿海打击能力。\n\n第一个防空系统电池已在吕宋西部公开宣布为可操作，但第三个电池的完全交付和操作整合状态尚不清楚，从公开信息中无法确定其具体情况。\n\n布拉莫斯导弹可以威胁敌方水面舰艇，但维持这种威胁需要的不仅仅是发射器：还需要监视、通信、训练有素的人员、弹药补充以及支持车辆的保护，这些都会影响其作战效能。\n\n光辉战斗机的引进为菲律宾规划者带来了另一个挑战，他们必须权衡新型轻型战斗机与现有FA-50机队、即将到货的韩国战斗机以及更广泛的战斗机需求之间的关系。\n\n这种关系也可能扩展到海上工业领域，因为伊尼亚科将印度列为潜在的联合造船合作伙伴，尽管两国政府尚未宣布任何船体设计、生产安排或签署建造协议。\n\nDSA评估认为，最重大的战略影响在于马尼拉能否将海岸导弹、防空系统及其支持基础设施整合成一个能够在危机期间在整个群岛保持作战能力的部队。\n\n目前，这种区别是明确的：布拉莫斯是菲律宾现有的采购项目，而阿卡什、光辉战斗机、额外的导弹以及联合造船则仍然是提案或讨论中的内容，尚未确认为后续合同。",
+      "tags": [
+        "印度",
+        "菲律宾"
+      ],
+      "entities": [
+        "印度",
+        "菲律宾",
+        "Akash防空系统"
+      ],
+      "detail_points": [
+        "印度向菲律宾提供了Akash防空系统和Tejas轻型战斗机，但菲律宾尚未决定是否采购。",
+        "菲律宾已从印度购买了三个BrahMos岸基反舰导弹系统，但第三套系统的交付和运营状态尚不清楚。",
+        "印度和菲律宾的关系可能扩展到海上工业合作领域。",
+        "印度和菲律宾计划在国防、信息技术和数字化转型、旅游等领域签署合作协定。"
+      ],
+      "direct_url": "https://defencesecurityasia.com/en/india-akash-tejas-philippines-brahmos-defence/",
+      "related_sources": [
+        {
+          "source_name": "defencesecurityasia",
+          "url": "https://defencesecurityasia.com/en/india-akash-tejas-philippines-brahmos-defence/"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "fad81cb3c21dd599"
+      ],
+      "local_image": "images/fad81cb3c21dd599.jpg"
+    },
+    {
+      "id": "327b9dbeedb5238b",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbW03U2JpYlE0elpiSlk5dWVqRmk0TkRjN3FQelQ4M3FkY0w2V0g3Sk04V1cwSFcxN1RxSGgwOGoyZ1Z3bWNoUDhnYTY0cmhQWU1WRnhjeWpRR1RiZ19TTE9IRVZ2RGNUVnRodVlxbTZjMkQyd0dGTUFfbGRTbUpQOEdaSTZsR3BReFQ3ZnVBYWVINnFkMk15UDBId2E1c1JacjF6dmRVV05XUkkxMXNSWFUtLVltRGg3M3gyN3ZfUUvSAcABQVVfeXFMUExzOWs0aHNjWDkyT2VHTkdaQUdCaWJ3czlQUHZNWmVnR0ZhMWpsUzBTdmFhSFJDbUgtQURLTWN4X2hSYkVILVQ5SUh1TjdxanhiSVRtN096OU90M2YzLXpxUWpLenNYZGlLdjVsV1BvS01uSS1BbTc1aGQtdWJ4QmpWWkxtdFpxLXNiaU05eDRvYldFT1UtTVoxSF9XYUh2WE1XakpDeVdlV3YtSjVoZE1lWWRyZjViM1BoSExseHU3?oc=5",
+      "source_id": "gnews_en_intl",
+      "source_name": "SCMP",
+      "lang": "en",
+      "raw_title": "The Philippines got its World Bank cash. Restarting growth is harder",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-30T09:14:48+00:00",
+      "fetched_at": "2026-12-30T11:49:57.278611+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "菲律宾获得世界银行资金",
+      "summary": "世界银行资金已到位，但重启经济增长更具挑战性。",
+      "importance": 4,
+      "tags_json": "[\"世界银行\", \"菲律宾\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"世界银行\", \"菲律宾\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "世界银行",
+        "菲律宾"
+      ],
+      "entities": [
+        "世界银行",
+        "菲律宾"
+      ],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbW03U2JpYlE0elpiSlk5dWVqRmk0TkRjN3FQelQ4M3FkY0w2V0g3Sk04V1cwSFcxN1RxSGgwOGoyZ1Z3bWNoUDhnYTY0cmhQWU1WRnhjeWpRR1RiZ19TTE9IRVZ2RGNUVnRodVlxbTZjMkQyd0dGTUFfbGRTbUpQOEdaSTZsR3BReFQ3ZnVBYWVINnFkMk15UDBId2E1c1JacjF6dmRVV05XUkkxMXNSWFUtLVltRGg3M3gyN3ZfUUvSAcABQVVfeXFMUExzOWs0aHNjWDkyT2VHTkdaQUdCaWJ3czlQUHZNWmVnR0ZhMWpsUzBTdmFhSFJDbUgtQURLTWN4X2hSYkVILVQ5SUh1TjdxanhiSVRtN096OU90M2YzLXpxUWpLenNYZGlLdjVsV1BvS01uSS1BbTc1aGQtdWJ4QmpWWkxtdFpxLXNiaU05eDRvYldFT1UtTVoxSF9XYUh2WE1XakpDeVdlV3YtSjVoZE1lWWRyZjViM1BoSExseHU3?oc=5",
+      "related_sources": [
+        {
+          "source_name": "SCMP",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbW03U2JpYlE0elpiSlk5dWVqRmk0TkRjN3FQelQ4M3FkY0w2V0g3Sk04V1cwSFcxN1RxSGgwOGoyZ1Z3bWNoUDhnYTY0cmhQWU1WRnhjeWpRR1RiZ19TTE9IRVZ2RGNUVnRodVlxbTZjMkQyd0dGTUFfbGRTbUpQOEdaSTZsR3BReFQ3ZnVBYWVINnFkMk15UDBId2E1c1JacjF6dmRVV05XUkkxMXNSWFUtLVltRGg3M3gyN3ZfUUvSAcABQVVfeXFMUExzOWs0aHNjWDkyT2VHTkdaQUdCaWJ3czlQUHZNWmVnR0ZhMWpsUzBTdmFhSFJDbUgtQURLTWN4X2hSYkVILVQ5SUh1TjdxanhiSVRtN096OU90M2YzLXpxUWpLenNYZGlLdjVsV1BvS01uSS1BbTc1aGQtdWJ4QmpWWkxtdFpxLXNiaU05eDRvYldFT1UtTVoxSF9XYUh2WE1XakpDeVdlV3YtSjVoZE1lWWRyZjViM1BoSExseHU3?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "327b9dbeedb5238b"
+      ],
+      "local_image": ""
+    },
     {
       "id": "00023811c1b2cf48",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYUE2UTdNaVNhcHZxZ1BwNnNRQWgwcGdibDJhSHhNSWROZ3NJWVN1bGI3b2JZUXF6dlc1M0ZaOHNFbXdFc2lKZklSbVRiUFlQUENZaGNkejRLV1FkY1BxUUZ5dnpZOEU2c3IwYU9fTzYyUUlYUmU2S3M0WlMzQmZCYWpzdmNDZkZpYzBIcGx3RnZrT01YbnBVRmEyMS00WVd1T2FCbWtDZWdTQXlsZ3V0cUV5ZDd2SjE2a20wNGtzeFJGMkpfbUJxaGZ1RHlKWmRGaFc0?oc=5",
@@ -315,7 +485,7 @@
       "sentiment_score": 0.5,
       "policy_flag": true,
       "entities_json": "[\"菲律宾总统马科斯\", \"越南大使\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-30",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -349,172 +519,6 @@
       "local_image": ""
     },
     {
-      "id": "9ef7d795ff3dc0a6",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeUV3NWR0eXJ3QkQtZFQ5eWtGY2JzWG5jaFM5d1VxZXhZZDJLcXVram5wVWVraTRlYkE0ZnBTSGwzN0Y2LTlfT1pSdUFGMnp1aW81WTAzZU5CY1NPM3dlQm9oQ1diNjRFR2JNeWlrUE1IUXZZejJzUmNqSjh6eXRXYllpcUtXa09XWEIyMlh5T0ljcE5kTmdKTERCeVhsa0J2Y204VGFGLWc?oc=5",
-      "source_id": "gnews_en_politics",
-      "source_name": "菲律宾政局与治理观察",
-      "lang": "en",
-      "raw_title": "Sara Duterte tells dad Rodrigo: ‘If God permits, I will run for president’ - ABS-CBN",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-30T06:11:15+00:00",
-      "fetched_at": "2026-12-30T07:12:35.163840+00:00",
-      "category_hint": "politics",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "politics",
-      "title": "莎拉·杜特尔特表示将竞选总统",
-      "summary": "莎拉·杜特尔特表示如果上帝允许，她将竞选总统。",
-      "importance": 4,
-      "tags_json": "[\"莎拉·杜特尔特\"]",
-      "shock_level": "medium",
-      "sentiment": "positive",
-      "sentiment_score": 0.7,
-      "policy_flag": true,
-      "entities_json": "[\"莎拉·杜特尔特\"]",
-      "first_shown_date": null,
-      "body_text": "",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "https://www.abs-cbn.com/news/nation/2026/12/30/-if-god-permits-i-will-run-for-president-sara-duterte-1047",
-      "body_zh": "",
-      "tags": [
-        "莎拉·杜特尔特"
-      ],
-      "entities": [
-        "莎拉·杜特尔特"
-      ],
-      "detail_points": [],
-      "direct_url": "https://www.abs-cbn.com/news/nation/2026/12/30/-if-god-permits-i-will-run-for-president-sara-duterte-1047",
-      "related_sources": [
-        {
-          "source_name": "菲律宾政局与治理观察",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeUV3NWR0eXJ3QkQtZFQ5eWtGY2JzWG5jaFM5d1VxZXhZZDJLcXVram5wVWVraTRlYkE0ZnBTSGwzN0Y2LTlfT1pSdUFGMnp1aW81WTAzZU5CY1NPM3dlQm9oQ1diNjRFR2JNeWlrUE1IUXZZejJzUmNqSjh6eXRXYllpcUtXa09XWEIyMlh5T0ljcE5kTmdKTERCeVhsa0J2Y204VGFGLWc?oc=5"
-        },
-        {
-          "source_name": "Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdXRSWGZhTzFnd3I1b3pJR1BvX3FpQVhKQlVUdXN6XzJKbU82eHhoMVBvek1TY1AySFlfMDk2THVPVnBJTGNuRkszd0ZzbF9qcGZnNzFjWi1pRk40YlZtZVQ2YVRfb0d2VFdSbjJScGxQSVF2SnpwV3lkbUJBX01hNkV6MExVb2ZfUEhBZ2FUYTEwUDU5eVpuaDk3OUtqVzJHU2lvMFphRFlya3l4Tk1DSldoSWJqMEtNYzBCdGU4REZ3eVhNZElXMU50SWR5ZldqQmI0Ymw0cGU?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "merged_ids": [
-        "9ef7d795ff3dc0a6",
-        "60504f0f6238a2c2",
-        "bb2379464f78aa30"
-      ],
-      "local_image": ""
-    },
-    {
-      "id": "a814429779b94860",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOenhqcElETUVMUHV3NnhXS01WUjFHU2huYXk3NVh2LXowY1lXQjR0UTdJYmtZaFduTjBzOVRrZm42NzJWNlVoNnpWSHJOeWxFRUNTWE9FLTJOZldIT2JLZEQxMDFsejl6WFlhTzdqTFF5TkotRnEzdmF0YmpOVEl2TGxvSVZoaVh2b196YUJjQU15R0c2OTBCSFQ3T0VIak5jX1RYbWY3Y1dPRDlWZFJaZmJBNER1UFdMWS00R1lDczZKeTZSQVpOV2JxT3BsQkxaT2c?oc=5",
-      "source_id": "gnews_en_politics",
-      "source_name": "Facebook",
-      "lang": "en",
-      "raw_title": "PBBM at the 130th Rizal Day commemoration | GMA News President Ferdinand “Bongbong” Marcos Jr., joined by the First Family, leads the 130th Rizal Day commemoration today, Dec. 30, 2026. This marks Marcos’ first public appearance since missing the AFP anniversary celebration on Dec. 21 due to feeling “under the weather.” | via Ivan Mayrina/GMA News Visit www.gmanetwork.com/news for more updates.",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-30T05:53:10+00:00",
-      "fetched_at": "2026-12-30T07:12:35.163840+00:00",
-      "category_hint": "politics",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "politics",
-      "title": "马科斯总统出席第130届刘易斯纪念日活动",
-      "summary": "菲律宾总统马科斯出席第130届刘易斯纪念日活动，这是他自12月21日因身体不适缺席武装部队周年庆典后的首次公开露面。",
-      "importance": 4,
-      "tags_json": "[\"Ferdinand Marcos Jr.\", \"Rizal Day\"]",
-      "shock_level": "medium",
-      "sentiment": "neutral",
-      "sentiment_score": 0.3,
-      "policy_flag": true,
-      "entities_json": "[\"Ferdinand Marcos Jr.\", \"Rizal Day\"]",
-      "first_shown_date": null,
-      "body_text": "",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "https://www.facebook.com/gmanews/posts/pbbm-at-the-130th-rizal-day-commemoration-gma-news-president-ferdinand-bongbong/1859452482893067/",
-      "body_zh": "",
-      "tags": [
-        "Ferdinand Marcos Jr.",
-        "Rizal Day"
-      ],
-      "entities": [
-        "Ferdinand Marcos Jr.",
-        "Rizal Day"
-      ],
-      "detail_points": [],
-      "direct_url": "https://www.facebook.com/gmanews/posts/pbbm-at-the-130th-rizal-day-commemoration-gma-news-president-ferdinand-bongbong/1859452482893067/",
-      "related_sources": [
-        {
-          "source_name": "Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOenhqcElETUVMUHV3NnhXS01WUjFHU2huYXk3NVh2LXowY1lXQjR0UTdJYmtZaFduTjBzOVRrZm42NzJWNlVoNnpWSHJOeWxFRUNTWE9FLTJOZldIT2JLZEQxMDFsejl6WFlhTzdqTFF5TkotRnEzdmF0YmpOVEl2TGxvSVZoaVh2b196YUJjQU15R0c2OTBCSFQ3T0VIak5jX1RYbWY3Y1dPRDlWZFJaZmJBNER1UFdMWS00R1lDczZKeTZSQVpOV2JxT3BsQkxaT2c?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "a814429779b94860"
-      ],
-      "local_image": ""
-    },
-    {
-      "id": "15e7926ae3b9be89",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWFBCODJ4NEIyQ0k3LUd0YkV4WVFaeVYzNjRYakNmSzVETUhhaWpxUG92UlVvcVR2RnVPVkhLdW1SZjRvT1I1ekd4eUJrQnJmOUhIRmpOU3NRbVRqUDhnMk9mV1ptVmZ4OUx6NXowRFozaGxDYS1CRkhHWmxhaldxTFVQUm50RjBHRVQzR1VaWGJ0SXVJbFJ0YlJubndnd3JvV0tjanl3UWRYX1hPY1JaMjd0ZzB5bktDb2RhVkQwU1hQRDZxd1loNkdlOWg5ZUhGQ1U4bWZWX2pwLXlOeEdv?oc=5",
-      "source_id": "gnews_en_politics",
-      "source_name": "Facebook",
-      "lang": "en",
-      "raw_title": "STILL THE VP Former Vice President Sara Duterte said in an interview with Alvin Sarzate (Alvin & Tourism) in The Hague on December 29, 2026, that she remains the country's Vice President, despite the decision of the impeachment court. She stated that she is currently remaining silent because she does not wish to cause further unrest in the nation, but noted that they will pursue their course of action through legal channels. | Via Superbalita Davao 📹 Alvin & Tourism #AllYouNeedToKnow",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-30T05:47:05+00:00",
-      "fetched_at": "2026-12-30T07:12:35.163840+00:00",
-      "category_hint": "politics",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "politics",
-      "title": "杜特尔特副总统声明将继续通过法律途径行动",
-      "summary": "杜特尔特副总统在海牙接受采访时声明，尽管弹劾法院已作出决定，她仍会继续通过法律途径行动，目前保持沉默以避免进一步的国家动荡。",
-      "importance": 4,
-      "tags_json": "[\"Sara Duterte\"]",
-      "shock_level": "medium",
-      "sentiment": "neutral",
-      "sentiment_score": 0.3,
-      "policy_flag": true,
-      "entities_json": "[\"Sara Duterte\"]",
-      "first_shown_date": null,
-      "body_text": "",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "https://www.facebook.com/sunstardavaonews/videos/still-the-vp-former-vice-president-sara-duterte-said-in-an-interview-with-alvin/1770484754413733/",
-      "body_zh": "",
-      "tags": [
-        "Sara Duterte"
-      ],
-      "entities": [
-        "Sara Duterte"
-      ],
-      "detail_points": [],
-      "direct_url": "https://www.facebook.com/sunstardavaonews/videos/still-the-vp-former-vice-president-sara-duterte-said-in-an-interview-with-alvin/1770484754413733/",
-      "related_sources": [
-        {
-          "source_name": "Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWFBCODJ4NEIyQ0k3LUd0YkV4WVFaeVYzNjRYakNmSzVETUhhaWpxUG92UlVvcVR2RnVPVkhLdW1SZjRvT1I1ekd4eUJrQnJmOUhIRmpOU3NRbVRqUDhnMk9mV1ptVmZ4OUx6NXowRFozaGxDYS1CRkhHWmxhaldxTFVQUm50RjBHRVQzR1VaWGJ0SXVJbFJ0YlJubndnd3JvV0tjanl3UWRYX1hPY1JaMjd0ZzB5bktDb2RhVkQwU1hQRDZxd1loNkdlOWg5ZUhGQ1U4bWZWX2pwLXlOeEdv?oc=5"
-        },
-        {
-          "source_name": "The Filipino Times",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOUxERklKMTdLeU9SSTN3T3ctTTJCRnF5dmE5QVJzdml2T2ppUldoRFI0dmdBMGowVm05TjVibHhrNzZXZEtNSVpfQ1RObEluNTFFb2lOd2sybXotNmZoMEhKM2FFaFZRRTk5UHhPSUFyU1h6UTFmTmZleWZTOEhqT0ZXT3FOOUllZXBUMUYyWlEtOVlHS2JWM2FELW4wVThPb1ZyY2xZNGtFSjdiUm5KQ1lWdkw?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "merged_ids": [
-        "15e7926ae3b9be89",
-        "f95917b434cdfaae"
-      ],
-      "local_image": ""
-    },
-    {
       "id": "213812cb179bbf0e",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9tcUNqcklJWnVZRlNzTWpxdW1WNzNaaVMxTVpGdk9vSzhWcUFCYnBPcnBKYWtlek5wRlFLUm1FZzNNN2w0WWZuQTZaUkw?oc=5",
       "source_id": "gnews_zh_finance",
@@ -539,10 +543,10 @@
       "sentiment_score": 0.3,
       "policy_flag": false,
       "entities_json": "[\"莎拉\", \"杜特尔特\", \"副总统\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-30",
       "body_text": "近日，被参议院弹劾法庭定罪免职的莎拉·杜特尔特来到荷兰海牙探视其父亲、前总统罗德里戈·杜特尔特。探视后，她表示，自己“仍然是副总统”。\n\n莎拉说：“我仍然是副总统。我们只是不想让菲律宾更乱，因为我们的国家已经受够了。参议院弹劾程序中的事情，我们只在法律层面应对。”\n\n此前菲律宾《世界日报》报道，莎拉表示，她将在法庭挑战弹劾法庭对她的判罪及革职决定。目前法律团队正研究可能采取的司法救济途径，以质疑参议院弹劾法庭裁决的合法性。\n\n现年48岁的莎拉是菲前总统杜特尔特的长女，也是其政治继承人。杜特尔特家族与马科斯家族是菲律宾最有影响力的两大政治家族。\n\n在2022年菲律宾大选中，原本民调领先的莎拉出人意料放弃参选总统，转而与马科斯结盟，二人以巨大优势胜选。但仅一年多，两大家族同盟便宣告瓦解。\n\n2025年3月11日，杜特尔特从境外返回抵达马尼拉国际机场后被警方拘留，有关方面向其出示了国际刑事法院的逮捕令。载有杜特尔特的飞机次日抵达海牙。\n\n2026年9月16日，杜尔特尔首次亲自出席国际刑事法院。随后，杜特尔特在其官方账号帖文中写道：“我所做的一切，都是为了我的国家。”\n\n帖文配有一张他的照片，旁边附上英国维多利亚时代诗人威廉·欧内斯特·亨利的著名诗作《不屈》（Invictus）。\n\n2026年12月17日，菲律宾参议院弹劾法庭就莎拉弹劾案进行裁决表决，15名参议员投下“有罪”票。莎拉成为菲律宾历史上首位被参议院弹劾定罪的副总统，这也意味着她彻底无缘2028年菲律宾总统选举。\n\n知道莎拉被弹劾的消息后，监狱中的杜特尔特则拒绝被安慰。杜特尔特的小女儿维罗妮卡透露，“他的心情显然很复杂。他非常担忧。我们当时试着安慰他，但他却说：‘不，那可是我的女儿啊。’”",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"莎拉·杜特尔特探视父亲后称自己仍然是副总统，表示不会让菲律宾更乱。\", \"莎拉计划在法庭上挑战弹劾裁决，法律团队正研究司法救济途径。\", \"杜特尔特家族与马科斯家族的同盟在2025年瓦解，杜特尔特被国际刑事法院逮捕。\", \"2026年12月17日，菲律宾参议院裁定莎拉被弹劾定罪，无缘2028年总统选举。\"]",
       "resolved_url": "https://news.ifeng.com/c/8zH4H9ErR92",
       "body_zh": "近日，被参议院弹劾法庭定罪免职的莎拉·杜特尔特来到荷兰海牙探视其父亲、前总统罗德里戈·杜特尔特。探视后，她表示，自己“仍然是副总统”。\n\n莎拉说：“我仍然是副总统。我们只是不想让菲律宾更乱，因为我们的国家已经受够了。参议院弹劾程序中的事情，我们只在法律层面应对。”\n\n此前菲律宾《世界日报》报道，莎拉表示，她将在法庭挑战弹劾法庭对她的判罪及革职决定。目前法律团队正研究可能采取的司法救济途径，以质疑参议院弹劾法庭裁决的合法性。\n\n现年48岁的莎拉是菲前总统杜特尔特的长女，也是其政治继承人。杜特尔特家族与马科斯家族是菲律宾最有影响力的两大政治家族。\n\n在2022年菲律宾大选中，原本民调领先的莎拉出人意料放弃参选总统，转而与马科斯结盟，二人以巨大优势胜选。但仅一年多，两大家族同盟便宣告瓦解。\n\n2025年3月11日，杜特尔特从境外返回抵达马尼拉国际机场后被警方拘留，有关方面向其出示了国际刑事法院的逮捕令。载有杜特尔特的飞机次日抵达海牙。\n\n2026年9月16日，杜尔特尔首次亲自出席国际刑事法院。随后，杜特尔特在其官方账号帖文中写道：“我所做的一切，都是为了我的国家。”\n\n帖文配有一张他的照片，旁边附上英国维多利亚时代诗人威廉·欧内斯特·亨利的著名诗作《不屈》（Invictus）。\n\n2026年12月17日，菲律宾参议院弹劾法庭就莎拉弹劾案进行裁决表决，15名参议员投下“有罪”票。莎拉成为菲律宾历史上首位被参议院弹劾定罪的副总统，这也意味着她彻底无缘2028年菲律宾总统选举。\n\n知道莎拉被弹劾的消息后，监狱中的杜特尔特则拒绝被安慰。杜特尔特的小女儿维罗妮卡透露，“他的心情显然很复杂。他非常担忧。我们当时试着安慰他，但他却说：‘不，那可是我的女儿啊。’”",
       "tags": [
@@ -599,10 +603,10 @@
       "sentiment_score": 0.3,
       "policy_flag": true,
       "entities_json": "[\"劳工部\", \"13个月工资\", \"罚款\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-30",
       "body_text": "The Department of Labor and Employment (DOLE) on Wednesday warned employers to immediately release their workers’ overdue 13th month pay or face penalties.\n\nDOLE-Bureau of Working Conditions Director Alvin Curada said employers should immediately release their workers’ 13th-month pay, as the December 24 deadline has already passed.\n\nLabor Secretary Francis Tolentino ordered authorities to prioritize investigating companies that fail to submit their 13th month pay reports by January 15.\n\nCurada said all rank-and-file employees are entitled to receive the benefit given that they rendered at least one month of service during the calendar year.\n\nRank-and-file employees include regular, contractual, project-based, seasonal, and workers deployed through contractors.\n\nMeanwhile, purely commission-based workers are excluded from the benefit. —AOL, GMA News",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"菲律宾劳工部警告雇主立即发放13个月工资，否则将面临处罚。\", \"劳动部长弗朗西斯·托伦蒂诺下令优先调查未能提交13个月工资报告的公司。\", \"所有正式员工都有权获得13个月工资，包括合同工、季节工和外包工人。\", \"纯佣金制工人不包括在内。\"]",
       "resolved_url": "",
       "body_zh": "劳工部（DOLE）周三警告雇主立即发放工人的年终奖金，否则将面临处罚。\n\n劳工条件局（DOLE-BWC）局长阿文·库拉达表示，雇主应立即发放工人的年终奖金，因为12月24日的截止日期已经过去。\n\n劳工部长弗朗西斯·托伦蒂诺下令相关部门优先调查未能在1月15日前提交年终奖金报告的公司。\n\n库拉达表示，所有普通员工都有权获得年终奖金，前提是他们在历年内至少服务了一个月。\n\n普通员工包括正式员工、合同工、项目工、季节工以及通过劳务公司派遣的员工。\n\n同时，纯佣金制员工不包括在这一福利范围内。——AOL, GMA新闻",
       "tags": [
@@ -658,10 +662,10 @@
       "sentiment_score": 0.2,
       "policy_flag": true,
       "entities_json": "[\"马尼拉\", \"南海\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-30",
       "body_text": "A new report by a Chinese think tank said that the Philippines has become a primary source of instability in the South China Sea, as Manila's confrontational approach has escalated sharply over the past two years through incursions, external military alignments and disinformation campaigns.\n\nProduced by the Huayang Center for Maritime Cooperation and Ocean Governance, a maritime policy research institution based in Haikou, Hainan province, the report, titled \"The Philippines' South China Sea Policy and Its Maritime Actions\", said that Philippine unilateral infringement activities had become both normalized and systematized in 2025 and 2026.\n\nIn waters surrounding Huangyan Island, Philippine vessels conducted more than 170 unilateral operations in 2025, a year-on-year increase of 67 percent, including nine large-scale incursions, according to the report. In 2026, more than 20 major maritime and aerial incursions took place, as Philippine tactics shifted from isolated operations involving individual vessels to saturation-style intrusions.\n\nThe report said that the most serious escalation occurred on July 24, 2026, when three Philippine government vessels deliberately entered China's territorial waters near Huangyan Island, with one equipped with collision fenders for deliberate ramming.\n\nMeanwhile, resupply missions to the Philippine warship BRP Sierra Madre, which is illegally grounded near China's Ren'ai Reef, doubled from four in 2025 to eight in 2026, the report said. Manila's \"New Hero-Fisherfolk\" program, which the report describes as part of its gray-zone encroachment strategy, uses material incentives to deploy fishing boats to gather intelligence and provide cover for official provocations.\n\nTo strengthen its position, the Philippines has built a multilayered military and security network in cooperation with foreign forces. It has signed access and status-of-forces agreements with six countries outside the region, with Japan and Australia serving as its key partners alongside the United States, the report said.\n\nMore than 30 joint maritime military operations were conducted by the Philippines and seven countries outside the region in 2025 and 2026, according to the report.\n\nManila has also waged lawfare — the strategic use of the law and legal institutions against an adversary — and cognitive warfare against China, including unilaterally renaming 131 geographical features in China's Nansha Islands, submitting disputed charts to the United Nations, and spreading false narratives.\n\nThe report concluded that the Philippines' reckless maneuvers are the root cause of frequent maritime standoffs in the South China Sea.\n\n\"The Philippines' military cooperation with extra-regional countries is accelerating the breakdown of the geopolitical balance in the South China Sea and undermining the multilateralism-based regional security architecture built by the Association of Southeast Asian Nations,\" said the report.\n\n\"On military and security issues, the Philippines accommodates the US' and Japan's strategic agendas and departs from ASEAN's 'balanced diplomacy' strategy of not taking sides in major-country competition, reducing itself to a 'pawn' us",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"中国智库报告称菲律宾成为南海主要不稳定因素，通过挑衅、外部军事联盟和虚假信息加剧紧张。\", \"2025年菲律宾在黄岩岛周边进行170多次单方面行动，2026年增加至20多次大规模挑衅。\", \"2026年7月24日，三艘菲律宾政府船只故意进入中国领海，其中一艘配备防撞垫以故意撞击。\", \"菲律宾通过物资激励部署渔船搜集情报，支持官方挑衅。\"]",
       "resolved_url": "https://global.chinadaily.com.cn/a/202612/30/WS6b344056e4b03ebf851a5122.html",
       "body_zh": "一项由中国智库发布的报告显示，菲律宾已成为南海不稳定的首要来源，马尼拉采取对抗性立场在过去两年中急剧升级，通过侵入、外部军事联盟和信息战手段加剧紧张局势。\n\n该报告由海南省海口市的华阳海洋合作与海洋治理研究中心发布，题为《菲律宾的南海政策及其海上行动》。报告指出，菲律宾的单方面侵权活动在2025年和2026年不仅变得常态化，还系统化了。\n\n报告称，在黄岩岛周围的水域，菲律宾船只在2025年进行了超过170次单方面行动，同比增长67%，其中包括9次大规模侵入。2026年，超过20次大规模海上和空中侵入发生，菲律宾的战术从单个船只的孤立行动转变为饱和式侵入。\n\n报告指出，最严重的升级发生在2026年7月24日，当时三艘菲律宾政府船只故意进入中国领海附近的黄岩岛海域，其中一艘配备了防撞垫，意图进行故意撞击。\n\n与此同时，报告指出，为菲律宾非法搁浅在中方仁爱礁附近的“布拉普塞拉马雷”号军舰提供补给的任务从2025年的4次增加到2026年的8次。马尼拉的“新英雄渔民”计划，报告将其描述为灰色地带渗透策略的一部分，利用物质激励部署渔船收集情报并为官方挑衅提供掩护。\n\n为了巩固其地位，菲律宾与外国力量合作建立了多层次的军事和安全网络。报告称，菲律宾与六个非区域国家签署了准入和军队地位协议，日本和澳大利亚是其关键伙伴，与美国一同合作。\n\n根据报告，2025年和2026年菲律宾与地区外七个国家共进行了超过30次联合海上军事演习。\n\n马尼拉还展开了法律战——利用法律和法律机构对抗对手——以及认知战，针对中国，包括单方面重新命名中国南沙群岛的131个地理特征，向联合国提交有争议的地图，并传播虚假叙事。\n\n报告指出，菲律宾的鲁莽行动是南海频繁海上对峙的根本原因。\n\n\"菲律宾与地区外国家的军事合作正在加速南海的地缘政治平衡的瓦解，并削弱了东盟基于多边主义的区域安全架构，\"报告中写道。\n\n\"在军事和安全问题上，菲律宾迎合了美国和日本的战略议程，偏离了东盟‘平衡外交’策略，即在大国竞争中不选边站，把自己变成了‘棋子’。\"",
       "tags": [
@@ -717,10 +721,10 @@
       "sentiment_score": 0.4,
       "policy_flag": true,
       "entities_json": "[\"莎拉·杜特尔特\", \"费迪南德·马科斯\", \"巴斯特\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-30",
       "body_text": "政坛表面是圣诞慈善活动、弹劾投票、民调榜单，底下算的却是两大家族的生死账本。\n\n我觉得吧，现在菲律宾这盘棋，谁嗓门大不重要，谁敢一直付隐性成本才关键。\n\n15票赞成、4票反对，看着是“程序正义”，其实是各派一起把她送出局：有参议长索托这种执政盟友，也有自由派、独立派，连小马科斯的亲姐姐伊梅都站在反对一边。\n\n圣诞节那天，莎拉在达沃做慈善，照理说应该给人一个“和解”姿态，而她直接对着镜头骂小马科斯腐败、说他不敢药检，还点名索托投完定罪票就接任副总统。\n\n巴斯特今年刚当上达沃市长，把老杜的大本营稳住，还在4月接任菲民力党总裁，老杜继续当党主席。\n\n一对一民调里，巴斯特对上前副总统罗布雷多是46%比45%，对上参议员图尔福是45%比44%，这几个数字说明一句话：他不是“凑数”，是真有赢面。\n\n即时账来说，杜家靠他把政治存在感续上；长期账就是老杜自己被国际刑事法院羁押、三项指控排着队开庭，莎拉丢了公职，大儿子保罗还有投诉，全家的包袱以后都要他来扛。\n\n长子桑德罗现在是众议院多数党领袖，可到2028年也才34岁，离40岁总统参选门槛还差一截，这条路暂时堵死；姐姐伊梅已经和莎拉站一边了。\n\n这么一算，小马科斯真想延续家族权力，八成要在家族外找代理人，而这个代理人，既得能在马尼拉混得开，又得在南方不被杜家排斥，说实话，范围不大。\n\n对普通菲律宾人来说，感受很直白：今天是看电视里的弹劾辩论，明天可能是自己所在城市的市长换人、治安和物价跟着变。\n\n政客们谈的是“团结队”、是家族荣光，街边摊贩关心的是这个政局能不能让警察少敲诈一点、集市多开几个摊位。\n\n表态、战果只是面子，长期的代价，最后总要有人扛，这人往往不是那些在镜头里互骂的领袖，而是被划进“票仓”的普通家庭。\n\n话说回来，这局就像一桌长期欠账的饭局，眼下谁把对方赶下桌子，都能吹一阵子风光，可账单迟早要拿出来。\n\n谁能继续稳住，不是看谁在弹劾现场话多，而是看哪一家愿意为稳定边境城市、改善民生一直付隐性成本。\n\n如果两大家族都只顾自己那本脸面的账，这个国家的长期账，还是得老百姓一户一户替他们慢慢还。",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"莎拉·杜特尔特被弹劾，4票反对15票赞成，各派联合送她出局。\", \"巴斯特成为杜特尔特阵营新领袖，民调显示他有赢面。\", \"小马科斯家族需在家族外找代理人，范围有限。\", \"长期账单最终由普通家庭承担，而非政客领袖。\"]",
       "resolved_url": "https://m.sohu.com/a/1121647528_122403493?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
       "body_zh": "政坛表面是圣诞慈善活动、弹劾投票、民调榜单，底下算的却是两大家族的生死账本。\n\n我觉得吧，现在菲律宾这盘棋，谁嗓门大不重要，谁敢一直付隐性成本才关键。\n\n15票赞成、4票反对，看着是“程序正义”，其实是各派一起把她送出局：有参议长索托这种执政盟友，也有自由派、独立派，连小马科斯的亲姐姐伊梅都站在反对一边。\n\n圣诞节那天，莎拉在达沃做慈善，照理说应该给人一个“和解”姿态，而她直接对着镜头骂小马科斯腐败、说他不敢药检，还点名索托投完定罪票就接任副总统。\n\n巴斯特今年刚当上达沃市长，把老杜的大本营稳住，还在4月接任菲民力党总裁，老杜继续当党主席。\n\n一对一民调里，巴斯特对上前副总统罗布雷多是46%比45%，对上参议员图尔福是45%比44%，这几个数字说明一句话：他不是“凑数”，是真有赢面。\n\n即时账来说，杜家靠他把政治存在感续上；长期账就是老杜自己被国际刑事法院羁押、三项指控排着队开庭，莎拉丢了公职，大儿子保罗还有投诉，全家的包袱以后都要他来扛。\n\n长子桑德罗现在是众议院多数党领袖，可到2028年也才34岁，离40岁总统参选门槛还差一截，这条路暂时堵死；姐姐伊梅已经和莎拉站一边了。\n\n这么一算，小马科斯真想延续家族权力，八成要在家族外找代理人，而这个代理人，既得能在马尼拉混得开，又得在南方不被杜家排斥，说实话，范围不大。\n\n对普通菲律宾人来说，感受很直白：今天是看电视里的弹劾辩论，明天可能是自己所在城市的市长换人、治安和物价跟着变。\n\n政客们谈的是“团结队”、是家族荣光，街边摊贩关心的是这个政局能不能让警察少敲诈一点、集市多开几个摊位。\n\n表态、战果只是面子，长期的代价，最后总要有人扛，这人往往不是那些在镜头里互骂的领袖，而是被划进“票仓”的普通家庭。\n\n话说回来，这局就像一桌长期欠账的饭局，眼下谁把对方赶下桌子，都能吹一阵子风光，可账单迟早要拿出来。\n\n谁能继续稳住，不是看谁在弹劾现场话多，而是看哪一家愿意为稳定边境城市、改善民生一直付隐性成本。\n\n如果两大家族都只顾自己那本脸面的账，这个国家的长期账，还是得老百姓一户一户替他们慢慢还。",
       "tags": [
@@ -751,6 +755,163 @@
       ],
       "publisher_time": "2026-12-30T06:49:28+08:00",
       "local_image": ""
+    },
+    {
+      "id": "a461dc5354f462c4",
+      "url": "https://www.dzrh.com.ph/post/philippines-vietnam-celebrate-50-years-of-diplomatic-relations",
+      "source_id": "bing_politics",
+      "source_name": "dzrh",
+      "lang": "en",
+      "raw_title": "Philippines, Vietnam celebrate 50 years of diplomatic relations",
+      "raw_summary": "President Ferdinand Marcos Jr. received the farewell call of Vietnamese Ambassador to the Philippines Lai Thai Binh at Malacañan Palace, recognizing his contrib ...",
+      "image_url": "https://www.bing.com/th?id=ONUT.x-cjsGRCVrws-P0xnRh2Ew&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-29T18:15:00+00:00",
+      "fetched_at": "2026-12-30T11:49:57.278611+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "diplomacy",
+      "title": "菲律宾与越南庆祝建交50周年",
+      "summary": "菲律宾总统马科斯在马拉卡南宫接见越南大使，庆祝两国建交50周年。",
+      "importance": 4,
+      "tags_json": "[\"菲律宾\", \"越南\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.5,
+      "policy_flag": true,
+      "entities_json": "[\"菲律宾\", \"越南\", \"马拉卡南宫\"]",
+      "first_shown_date": null,
+      "body_text": "Published 30 December 2026, 4:15 PM\n\nPresident Ferdinand Marcos Jr. received the farewell call of Vietnamese Ambassador to the Philippines Lai Thai Binh at Malacañan Palace, recognizing his contributions to strengthening diplomatic ties between the two countries.\n\nIn a statement, the Presidential Communications Office (PCO) said the meeting came as the Philippines and Vietnam mark the 50th anniversary of their formal diplomatic relations in 2026.\n\nMarcos recognized Binh's role in further deepening the longstanding friendship and cooperation between the two nations as the Vietnamese envoy concludes his tour of duty in the Philippines.\n\nThe Philippines and Vietnam formally established diplomatic relations on July 12, 1976.\n\nTheir bilateral ties reached a new milestone on June 1, 2026, when both countries elevated their relationship to an Enhanced Strategic Partnership during the state visit of Vietnamese President To Lam to the Philippines.\n\nUnder the enhanced partnership, the two countries seek to expand cooperation in defense and security, trade and investment, agriculture, technology, tourism, education, and maritime affairs.\n\nThe two governments also signed several cooperation agreements covering defense, information technology and digital transformation, as well as a Tourism Cooperation Program for 2026 to 2029.\n\nBoth countries have likewise expressed their commitment to expanding bilateral trade, with a target of exceeding $10 billion in trade exchanges.\n\nThe Philippines and Vietnam also continue to uphold their shared commitment to regional peace, stability, and respect for international law, particularly in addressing issues concerning the South China Sea.\n\nThe PCO said both nations remain committed to advancing their shared interests and strengthening their friendship and cooperation for the mutual benefit of their peoples.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "2026年12月30日 16:15\n\n菲律宾总统费迪南德·马科斯在马拉卡南宫接见了越南驻菲律宾大使莱泰·宾，感谢他在加强两国外交关系方面所作的贡献。\n\n总统通讯办公室在一份声明中表示，此次会面正值菲律宾和越南在2026年庆祝两国正式建交50周年之际。\n\n马科斯总统认可了宾大使在深化两国长期友谊和合作方面所发挥的作用，特别是在越南驻菲大使任期结束之际。\n\n菲律宾和越南正式建立外交关系是在1976年7月12日。\n\n两国关系在2026年6月1日达到了一个新的里程碑，当时越南国家主席托·拉姆对菲律宾进行国事访问期间，两国将关系提升为增强战略伙伴关系。\n\n在增强的合作关系下，两国寻求在国防与安全、贸易与投资、农业、技术、旅游、教育和海洋事务等方面扩大合作。\n\n两国政府还签署了涵盖国防、信息技术和数字化转型等多个领域的合作协定，并制定了2026年至2029年的旅游合作计划。\n\n两国均表示将致力于扩大双边贸易，目标是使贸易往来超过100亿美元。\n\n菲律宾和越南继续坚持共同维护本区域的和平、稳定和尊重国际法，特别是在解决南中国海问题方面。\n\n菲律宾外交部表示，两国将继续推进共同利益，加强友谊与合作，以惠及两国人民。",
+      "tags": [
+        "菲律宾",
+        "越南"
+      ],
+      "entities": [
+        "菲律宾",
+        "越南",
+        "马拉卡南宫"
+      ],
+      "detail_points": [
+        "菲律宾总统费迪南德·马科斯 Jr. 接见了越南驻菲律宾大使黎泰宾，庆祝两国建交50周年。",
+        "菲律宾和越南于1976年7月12日正式建立外交关系，并于2026年6月1日将关系提升为增强战略伙伴关系。",
+        "两国计划在国防、贸易和投资、农业、技术、旅游、教育和海洋事务等领域深化合作。",
+        "两国承诺扩大双边贸易，目标是超过100亿美元，并共同维护南中国海问题上的国际法。"
+      ],
+      "direct_url": "https://www.dzrh.com.ph/post/philippines-vietnam-celebrate-50-years-of-diplomatic-relations",
+      "related_sources": [
+        {
+          "source_name": "dzrh",
+          "url": "https://www.dzrh.com.ph/post/philippines-vietnam-celebrate-50-years-of-diplomatic-relations"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "a461dc5354f462c4"
+      ],
+      "local_image": "images/a461dc5354f462c4.jpg"
+    },
+    {
+      "id": "20a536e6998fefa7",
+      "url": "https://www.msn.com/en-ph/news/other/sara-duterte-i-m-still-vice-president-of-the-philippines/ar-AA2kBd2M",
+      "source_id": "bing_politics",
+      "source_name": "Cebu Daily News",
+      "lang": "en",
+      "raw_title": "Sara Duterte: 'I'm still vice president of the Philippines'",
+      "raw_summary": "MANILA, Philippines — Following her conviction by the Senate impeachment court, ousted vice president Sara Duterte stated in a social media reel interview that she continues to hold the position of ...",
+      "image_url": "https://www.bing.com/th?id=ONUT.wkJRRuxHo_FSpYg7Sqq-rQ&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-29T17:40:00+00:00",
+      "fetched_at": "2026-12-30T11:49:57.278611+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "politics",
+      "title": "莎拉·杜特尔特称自己仍是菲律宾副总统",
+      "summary": "被弹劾的莎拉·杜特尔特在社交媒体上表示自己仍是菲律宾副总统。",
+      "importance": 4,
+      "tags_json": "[\"莎拉·杜特尔特\", \"菲律宾\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"莎拉·杜特尔特\", \"菲律宾\", \"参议院\"]",
+      "first_shown_date": null,
+      "body_text": "MANILA, Philippines — Following her conviction by the Senate impeachment court, ousted vice president Sara Duterte stated in a social media reel interview that she continues to hold the position of the second-highest official in the Philippines.\n\nIn an interview on the pro-Duterte Facebook page “Alvin and Tourism” from The Hague, the ousted vice president said, “I really am the vice president (of the Philippines).”\n\nSupporters of the Duterte family could be overheard in the interview, held in the Netherlands outside of the International Criminal Court’s detention facility where her father, former President Rodrigo Duterte, is imprisoned. A cardboard life-size replica of the Duterte patriarch could be seen beside Sara during the interview.\n\nREAD: Sara Duterte ‘grasping at straws’ if she makes legal moves vs ouster\n\n“Ako pa rin naman talaga ang vice president, hindi lang namin ginulo ang Pilipinas kasi kawawa na ang bansa namin e— bansa natin,” Sara said in the interview uploaded Wednesday morning.\n\n(I really am still the vice president, I just didn’t want to disrupt the Philippines because I pity our country.)\n\nShe also said that she visited her father earlier. Rodrigo is under the custody of the ICC, where he is being tried for charges of crimes against humanity.\n\nThe former vice president added that she was taking legal recourse in relation to her conviction in the Senate impeachment court.\n\n“Inakyat na lang namin siya on a legal front— yong nangyari doon sa Senate impeachment court,” Duterte said.\n\n(We raised it on a legal front— what happened at the Senate impeachment court.)\n\nREAD: Palace: No dropping cases vs Sara Duterte even with reconciliation\n\nShe did not divulge the details of the legal action she had taken.\n\nDuterte was found guilty by the Senate impeachment court, 15-4-1, last December 17, 2026, over the charge of unexplained wealth.\n\nThe decision unseated her as vice president and barred her from running for any public office in the country, effectively ending her bid for president in 2028. /cdv",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "https://cebudailynews.inquirer.net/798438/sara-duterte-im-still-vice-president-of-the-philippines",
+      "body_zh": "马尼拉，菲律宾 — 在参议院弹劾法庭宣判其有罪后，被罢免的副总统莎拉·杜特尔特在社交媒体短视频采访中表示，她仍然是菲律宾第二高的政府官员。\n\n在海牙支持杜特尔特的Facebook页面“Alvin and Tourism”上的一次采访中，被罢免的副总统表示，“我确实是菲律宾的副总统。”\n\n在荷兰进行的采访中，可以听到杜特尔特家族的支持者的声音。这次采访在国际刑事法院拘留设施外进行，杜特尔特的父亲、前总统罗德里戈·杜特尔特被关押在那里。采访中，莎拉旁边有一个杜特尔特家族长者的半身纸板人像。\n\n莎拉在周三早上上传的采访中说：（我确实仍然是副总统，我们只是不想扰乱菲律宾，因为我们可怜我们的国家。）\n\n（I really am still the vice president, I just didn’t want to disrupt the Philippines because I pity our country.）\n\n她还表示，她之前曾拜访过父亲。罗德里戈目前正在国际刑事法院接受羁押，正因战争罪等罪名接受审判。\n\n前副总统补充说，她正在就参议院弹劾法庭对她定罪一事寻求法律途径。\n\n杜特尔特说：“我们在法律层面上提出了这一问题——参议院弹劾法庭上发生的事情。”\n\n(我们在法律层面上提出了这一问题——参议院弹劾法庭上发生的事情。)\n\n宫中：即使达成和解，也不会撤回对莎拉·杜特尔特的指控\n\n她没有透露所采取的法律行动的细节。",
+      "tags": [
+        "莎拉·杜特尔特",
+        "菲律宾"
+      ],
+      "entities": [
+        "莎拉·杜特尔特",
+        "菲律宾",
+        "参议院"
+      ],
+      "detail_points": [
+        "莎拉·杜特尔特称自己仍是菲律宾副总统，表示不会因自己卸任而扰乱国家。",
+        "她在荷兰与支持者进行视频采访，父亲罗德里戈·杜特尔特仍在国际刑事法院接受审判。",
+        "杜特尔特表示正在通过法律途径处理参议院弹劾案的判决结果。",
+        "杜特尔特因未解释的财富被参议院弹劾法庭裁定有罪，失去副总统职位并被禁止参选2028年总统选举。"
+      ],
+      "direct_url": "https://cebudailynews.inquirer.net/798438/sara-duterte-im-still-vice-president-of-the-philippines",
+      "related_sources": [
+        {
+          "source_name": "Cebu Daily News",
+          "url": "https://www.msn.com/en-ph/news/other/sara-duterte-i-m-still-vice-president-of-the-philippines/ar-AA2kBd2M"
+        },
+        {
+          "source_name": "Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONVFDZVBfNkxYUEtHU183N3NqVXNESXVGM3BkVUxWQ1pqWFpIWFhRNXVNMkdWVXdfVms5Q1VybXdQQnM1WVJWUGtJSFdZVWVBVnQ1UERib1Y4Z0JHR1ZGaDRxZnZSd2lZa0JTb2lFZVZtSzlRYWhrd1BfVjdacHJ5c01hbnZraVkwRG1JUDNNd1A2NWhzbWVpVFFtUzR1bzY1bHh1d1k2VFlkNy1vSWdQdnNGb0VjNWJCc3VaWDNBeVdicEwzc0RENUc2dXFLT1dDMVBsM0FCZUZsQlpE?oc=5"
+        },
+        {
+          "source_name": "Inquirer.net",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMzZ6RzVLOW5HdjByNEkwZ1Q1MlRBN21LWXRYNG9EU2tYdGJxZTdWV0tMcU13OFg2Rkc2NVExaEZuZzRlRmwzOV91M05xOG1Ca1JUSUdfU0lDWThtM0Q3V0swbF9OZDlUVHdaMW10T1YzSlplbWdOcjlraXBZX2RmV1lLMXVQRXBBRFotdk5RQXBsQlIzVGsyMnhRcWlTUdIBowFBVV95cUxPdWNEaUJMU05IR2QxTEU4Wk9xS1ZBTV85b3hjMlpkTTVnb25hZjY5WHRETWNiTHB1RjEzUDBVM1NxMVhKTjJteWNFWVRFclJQZ3o2VjlpT2FmbVlDUnNsOHVBcG9pZVA1WDhNVGFNTHJUYXBDdl9qdGxteXY0Z1ZuWTRlZmFGLW95cnNfVmFfZVY3VUJMNmdjczZHc2JsOUxLRFc0?oc=5"
+        },
+        {
+          "source_name": "GMA Network",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOOTBwTUthUl8zTUR4Nk02S1U4S1FxQnVHblJCNkJKVzUySEdRSUNJX01PSTdUV3QydzNBUWNpQWlQbUtPcGY4QUp4c2pkVDg2UEhBWG9TZm1RaVplRWFLOFRqMVVMcE9XYjZVWlZ1SWx1LTJqMzVncVd3VlNENzhWU19jeWFHbWVFOXdTZW1tNEpOUE83Y0sxNzd2Q1d3N0E1Wm9fSjdxUFpaVXZ6N0FuOF92dFVIemxGREZjVHgwaWVLUmVvVy1vMTBhMy1NY2xxS0d6ZUFZczkteUlOa3k3ZDZfMTDSAeoBQVVfeXFMTWo0Y3hiRno0NGJMU3dQZWdZa1QxeTIwaWV1UHI5MkliWWlDT1d5dllQWV93ZkhzekJWTzhsNGJLTXNydy0xUW5yZExhMHo1UC1xaTRHT2k0cndOTHZrNUZkUUVKOWN6cFBmb2I5cVJ6WVJhVmVaNm9NQmVyOGNTQlBublYwejBPMkdRTnhqMFY2cEpFaFJxYkx6Ull3dlNiM2dFYllvblo4R2xFZndxcnppcFZ3ZnZlNlR2SC1YTUlucWxnaHZsS0V1TGJXNnA2MVYxRmFVUDFGMUNCVjVRQ1p3OF94VlU3dWN3?oc=5"
+        },
+        {
+          "source_name": "Interaksyon",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONHYxTExtYkVzN3gxS3QxUU0tS2ZicHZxY3F2bWx5YXJ3Qmw3cWJYaUcyS1F2ZERIMzhKNFFOU0wzejdRM1k5V0hZZ0JHTEg1c2NWRlVreWhJNFhFbXdWZW52MXlWTmp2YjJkeUFUOGppQkp2NFhMZGg2TlhGaEdEdnpYbGlMWmVCanRGSldBWE1xNzVXbVlwUm1CdTNWQmxKUk5Ka1pVS1JTY1NxaVp2QUJ30gG3AUFVX3lxTE1ZOEFDYk5RNHliY0NpNHBweDdubG5DODBrRGVxcldLUEtCMHhYQkstM3M3S01QeTVObnpmWmU2SWFyNnAzTDNQMHlsTlpnSUJEa2dybUg3SjN4c0tlZDYzejYwWUY1M0FhSElZX0xIaE5MY2ZrV241cEVrWVBOMk45dGMzZWYyczVlNVVua09EUV9lVlNmSTFmek01dFgwNUQ0cVJSbGkwMVhVRk5kaFFDX19uVTM1UQ?oc=5"
+        },
+        {
+          "source_name": "菲律宾政局与治理观察",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeUV3NWR0eXJ3QkQtZFQ5eWtGY2JzWG5jaFM5d1VxZXhZZDJLcXVram5wVWVraTRlYkE0ZnBTSGwzN0Y2LTlfT1pSdUFGMnp1aW81WTAzZU5CY1NPM3dlQm9oQ1diNjRFR2JNeWlrUE1IUXZZejJzUmNqSjh6eXRXYllpcUtXa09XWEIyMlh5T0ljcE5kTmdKTERCeVhsa0J2Y204VGFGLWc?oc=5"
+        },
+        {
+          "source_name": "The Filipino Times",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOUxERklKMTdLeU9SSTN3T3ctTTJCRnF5dmE5QVJzdml2T2ppUldoRFI0dmdBMGowVm05TjVibHhrNzZXZEtNSVpfQ1RObEluNTFFb2lOd2sybXotNmZoMEhKM2FFaFZRRTk5UHhPSUFyU1h6UTFmTmZleWZTOEhqT0ZXT3FOOUllZXBUMUYyWlEtOVlHS2JWM2FELW4wVThPb1ZyY2xZNGtFSjdiUm5KQ1lWdkw?oc=5"
+        },
+        {
+          "source_name": "The Star",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbTB3a0RmdFBtUjdZMmZSNmk0RkZPOGo5bjhMdm1oUkZJNmhKbWpHUjVJanlZOGxnZnAtOWhBVUpKdkFvNEJrNmktbzZZajIzUzZ6dHVaLUZwNVlYRk9MeThUSXB6eENhMUtnT3RCbUhrckRJb1RQSlZsUGhYenBQeUwyU1pRUk9PdXN5MG5yOG1JZG1jeDFSV2g4VnphYU5Hc0RLS3JxbEtXd25hM1gyOGt2S2J4dVRuemQxWWUxVkp4TjNXQmc?oc=5"
+        }
+      ],
+      "source_count": 8,
+      "merged_ids": [
+        "20a536e6998fefa7",
+        "88e3ca6820bccf3d",
+        "92186da08eb435b9",
+        "11eb4f34b7fd6312",
+        "bac4ed395494d83c",
+        "9ef7d795ff3dc0a6",
+        "15e7926ae3b9be89",
+        "60504f0f6238a2c2",
+        "bb2379464f78aa30",
+        "f95917b434cdfaae",
+        "5ffdee9e1ad2da48",
+        "bed681c5329984da"
+      ],
+      "local_image": "images/20a536e6998fefa7.jpg"
     },
     {
       "id": "ae1d8b49fa9bcd38",
@@ -864,16 +1025,11 @@
         {
           "source_name": "Philstar Business",
           "url": "https://www.philstar.com/business/2026/12/30/2579858/guarded-optimism"
-        },
-        {
-          "source_name": "Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYjdkS2ItTXNiZFNYdmcwYmFHRzZlaUMyUE9EOXppUGEzTklidEFZcmpOSHZaUlpNVGlmV1RqTHp2ZTNLX0gyZkJsUFRXTE9pUnJXVTlXUldSZlNRVi1FTjNLWWV2MzNfODY3aHg2Y09TcXNRS2hueXY0TmRBTmdJajVGZ3BONkw1YjVMWWx4NFFqbFVxSkh1QWVYQW0zWUtRT19JNDczTzU4cVZvY0I0SjY0eFlQLThDeTllUndxNWtRN1B1RFBBNFBMWVBVTUxKRXNqUFdkUE9kRklMUmc?oc=5"
         }
       ],
-      "source_count": 2,
+      "source_count": 1,
       "merged_ids": [
-        "ebfda81a6e54b634",
-        "e894561524a9a65c"
+        "ebfda81a6e54b634"
       ],
       "local_image": "images/ebfda81a6e54b634.jpg"
     },
@@ -960,10 +1116,10 @@
       "sentiment_score": 0.5,
       "policy_flag": true,
       "entities_json": "[\"Moderna\", \"Arbutus Biopharma\", \"Genevant Sciences\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-30",
       "body_text": "MODERNA will not have to pay an additional $1.3 billion in a patent infringement settlement related to its COVID-19 vaccines, a US appeals court ruled on Tuesday.\n\nThe US Court of Appeals for the Federal Circuit, which handles intellectual property cases, said a federal law shielded Moderna from owing more money to Arbutus Biopharma and Genevant Sciences because of Moderna’s status as a government contractor for the nationwide vaccination effort known as Operation Warp Speed.\n\nModerna agreed in March to pay $950 million to Arbutus and Genevant, a subsidiary of Roivant Sciences, plus the additional $1.3 billion if its government contractor argument failed. Tuesday’s decision by a three-judge appeals court panel reversed a Delaware judge’s finding of additional liability for Moderna.\n\nArbutus and Genevant said they may ask the full Federal Circuit or the US Supreme Court to review the case. “We are disappointed,” Arbutus Chief Executive Lindsay Androski said in a statement.\n\nShares of Moderna closed up $16.18, or 6.9%, at $251. Arbutus shares fell 70 cents, or 18.2%, to $3.145, dropping the company’s market capitalization below $500 million. Roivant shares fell $1.18, or 2.7%, to $42.67.\n\nThe lawsuit began in 2022, when Arbutus and Genevant accused Moderna of using their proprietary lipid nanoparticle technology in its vaccines to transport messenger RNA into the human body.\n\nThey sought royalties related to Moderna’s blockbuster vaccine Spikevax, including for 500 million vaccine doses sold to the US Army Contracting Command for Operation Warp Speed.\n\nModerna said on Tuesday that the settlement resolved all litigation by Arbutus and Genevant related to its Spikevax and mRESVIA vaccines, providing “certainty” for its infectious disease portfolio.\n\nThe case is among multiple patent lawsuits over COVID-19 vaccines that have drawn in several biotechnology and pharmaceutical companies, including Pfizer and its German partner BioNTech. Arbutus and Genevant are also suing ​those companies over their vaccines.\n\nBENEFITING THE PUBLIC Most of the 500 million doses under Moderna’s contract went to the general public, while about 95 million went to federal government employees, federal agencies and foreign governments.\n\nIn February, US District Judge Joshua Wolson largely rejected Moderna’s government contractor argument, saying the vaccines were mainly “for residents of the United States” rather than “for the government.”\n\nBut in Tuesday’s decision, Circuit Judge Timothy Dyk found no requirement that Moderna’s vaccines be “ultimately destined” for the government for the company to qualify as a government contractor and avoid additional liability.\n\nHe said basing liability on who actually received the vaccines would defeat the law’s core objective of protecting contractors from infringement liability and expensive litigation.\n\nMr. Dyk also cited an estimate that the pandemic was causing a daily loss of $4.48 billion of gross domestic product.\n\n“Just because the procurement benefited the general public does not mean that, as a result, the action does not also substantially benefit the United States,” he wrote. “It follows that (Arbutus’ and Genevant’s) sol",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"Moderna避免支付13亿美元专利侵权赔偿。\", \"美国联邦巡回上诉法院裁决Moderna因政府合同免于支付额外赔偿。\", \"Arbutus和Genevant可能上诉，但Moderna股价上涨。\", \"此案涉及多个新冠疫苗专利诉讼。\"]",
       "resolved_url": "",
       "body_zh": "Moderna 不必支付与 COVID-19 疫苗相关的专利侵权赔偿额外的 13 亿美元，美国联邦巡回上诉法院周二裁定。\n\n美国联邦巡回上诉法院处理知识产权案件，裁定由于 Moderna 是全国性疫苗接种行动‘神速行动’的政府承包商，根据美国相关法律，Moderna 不必向 Arbutus 生物制药公司和 Genevant 科学公司支付更多款项。\n\nModerna 在 3 月同意向 Arbutus 和 Genevant 支付 9.5 亿美元，如果其政府承包商的论点失败，还将支付额外的 13 亿美元。周二，三名上诉法院法官组成的合议庭推翻了德拉瓦州法官对 Moderna 的额外责任判定。\n\nArbutus 和 Genevant 表示，他们可能会要求整个联邦巡回上诉法院或美国最高法院审查此案。“我们感到失望，”Arbutus 首席执行官 Lindsay Androski 在声明中表示。\n\nModerna 的股价收盘上涨 16.18 美元，涨幅 6.9%，报 251 美元。Arbutus 的股价下跌 70 美分，跌幅 18.2%，至 3.145 美元，使公司的市值低于 5 亿美元。Roivant 的股价下跌 1.18 美元，跌幅 2.7%，至 42.67 美元。\n\n诉讼始于 2022 年，当时 Arbutus 和 Genevant 声称 Moderna 在其疫苗中使用了他们的专有脂质纳米颗粒技术来将信使 RNA 运输到人体内。\n\n他们寻求对Moderna的重磅疫苗Spikevax相关的特许权使用费，包括向美国陆军合同司令部出售的5亿剂疫苗剂量，用于‘快速行动’计划。\n\nModerna 周二表示，该和解协议解决了Arbutus和Genevant与其Spikevax和mRESVIA疫苗相关的所有诉讼，为该公司传染病产品组合提供了“确定性”。\n\n此案是多个针对新冠疫苗的专利诉讼之一，涉及多家生物技术和制药公司，包括辉瑞及其德国合作伙伴BioNTech。Arbutus和Genevant也对这些公司的疫苗提起了诉讼。\n\n惠及公众：根据Moderna的合同，其中约5亿剂疫苗流向了普通公众，而约9500万剂流向了联邦政府雇员、联邦机构和外国政府。\n\n今年2月，美国地方法官Joshua Wolson大部分驳回了Moderna的政府承包商论点，称疫苗主要是“为美国居民”而不是“为政府”准备的。\n\n但在周二的裁决中，巡回法院法官Timothy Dyk 认为，Moderna的疫苗是否最终流向政府并不是该公司能否被视为政府承包商并避免额外责任的必要条件。",
       "tags": [
@@ -1019,10 +1175,10 @@
       "sentiment_score": -0.2,
       "policy_flag": true,
       "entities_json": "[]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-30",
       "body_text": "东盟头条12月29日电 菲律宾最新一份民调结果显示，近半数菲律宾登记选民自认 “反政府”，亲马科斯政府者仅 15%。\n\n据菲律宾《马尼拉时报》12 月 28 日报道，菲民调机构 PUBLiCUS Asia 年底 “帕哈亚格”（Pahayag）调查显示，48% 的受访登记选民自认 “反政府”，15% 自认 “亲政府”，两者相差 33 个百分点；另有 37% 持中立立场或态度未定。过去四个季度，三项比例变化不大。\n\n调查同时显示，约 50% 受访者不认可马科斯政府的整体施政表现，约 25% 表示认可；首都区认可率最高（33%），棉兰老岛最低（16%）。\n\n值得注意的是，不满情绪并未转化为对反对派的支持。调查还单独询问了选民对反对派的态度，持中立立场的受访选民最多，占45%，另有34%表示反对，仅21%表示支持反对派。\n\n调查于12月5日至7日进行，从网络调查样本库中抽取1549名登记选民，该机构称误差为正负2.5 个百分点。",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"菲律宾最新民调显示48%选民反政府，15%亲政府。\", \"约50%受访者不认可马科斯政府施政表现，首都区认可率最高。\", \"选民对反对派态度中立，45%持中立立场，21%支持反对派。\", \"调查误差为正负2.5个百分点。\"]",
       "resolved_url": "https://www.aseantop.com/post/37531",
       "body_zh": "东盟头条12月29日电 菲律宾最新一份民调结果显示，近半数菲律宾登记选民自认 “反政府”，亲马科斯政府者仅 15%。\n\n据菲律宾《马尼拉时报》12 月 28 日报道，菲民调机构 PUBLiCUS Asia 年底 “帕哈亚格”（Pahayag）调查显示，48% 的受访登记选民自认 “反政府”，15% 自认 “亲政府”，两者相差 33 个百分点；另有 37% 持中立立场或态度未定。过去四个季度，三项比例变化不大。\n\n调查同时显示，约 50% 受访者不认可马科斯政府的整体施政表现，约 25% 表示认可；首都区认可率最高（33%），棉兰老岛最低（16%）。\n\n值得注意的是，不满情绪并未转化为对反对派的支持。调查还单独询问了选民对反对派的态度，持中立立场的受访选民最多，占45%，另有34%表示反对，仅21%表示支持反对派。\n\n调查于12月5日至7日进行，从网络调查样本库中抽取1549名登记选民，该机构称误差为正负2.5 个百分点。",
       "tags": [
@@ -1073,10 +1229,10 @@
       "sentiment_score": 0.5,
       "policy_flag": true,
       "entities_json": "[]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-30",
       "body_text": "The Philippines joined global leaders in calling for maximum restraint and respect for international law after the United States launched precision strikes on a naval shipyard in Cuba’s capital, Havana, on Monday for posing a “direct threat” to America.\n\nThe Department of Foreign Affairs warned that the military strikes on Havana have “potential implications for regional peace and stability,” but did not explicitly state whether the US use of force — its longest treaty ally — violated international law and the UN Charter.\n\n“The Philippines calls on all parties concerned to exercise maximum restraint, refrain from actions that could further escalate tensions, and resolve their differences through dialogue and diplomacy,” the DFA said.\n\nAccording to the DFA’s latest data, at least 30 Filipinos are in Cuba, either as medical students or religious missionaries.\n\nThe DFA has yet to disclose whether it has raised its alert level or activated contingency measures for Filipinos in Cuba, but said the Philippine Embassy in Mexico City has been in contact with the Filipino community there.\n\nSimilarly, the DFA said it is closely monitoring the situation and stands ready to assist, including by implementing contingency arrangements as necessary.\n\nAkbayan and Makabayan lawmakers in the House condemned the US’ “unprovoked” military strike, denouncing it as an unacceptable act of aggression and an exercise of naked power and impunity against Cuba, which poses “no credible existential or major conventional military threat,” contrary to Washington’s claims.\n\nLike Manila, Britain, Australia, Sweden, Denmark, Italy and India also pressed for restraint to avoid escalating tensions into a full-blown war.\n\nThe Philippines also reiterated calls for respect for the sovereignty and territorial integrity of all states, an end to threats or the use of force and interference in other countries’ internal affairs, and the peaceful settlement of disputes through diplomacy.\n\nEuropean leaders, including French President Emmanuel Macron, have no qualms about denouncing the US’s military flare-up, calling it a blatant breach of international law and Cuba’s sovereignty.\n\nUS President Donald Trump said the strike was meant to destroy Cuba’s offensive drone and missile program that could threaten Washington.\n\nThe pre-dawn attack on communist-run Cuba follows months of threats and repeated warnings from the Trump administration about the possibility that Washington may launch military action against the island for posing a national security threat.\n\nTrump accused Cuba of developing and testing sea and air weapons allegedly within 90 miles of Florida, which Cuban President Miguel Díaz-Canel denied.\n\nCuba did not retaliate militarily, but it ordered the swift pullout of US diplomats from Havana, accusing Washington of breaching international law.\n\nDíaz-Canel, nonetheless, warned that Cuba had already made this clear to the US that it stands ready to “respond with force” through the exercise of self-defense in the face of aggression.\n\nPick your Chinese zodiac sign for a daily forecast by Master Hanz Cua.",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"美国在古巴哈瓦那进行军事打击，菲律宾呼吁克制并警告可能影响地区和平稳定。\", \"菲律宾外交部表示，至少有30名菲律宾人在古巴，包括医疗学生和宗教传教士。\", \"多国领导人呼吁克制，避免局势升级。\", \"菲律宾重申尊重主权和领土完整，通过外交解决争端。\"]",
       "resolved_url": "https://tribune.net.ph/2026/12/29/manila-calls-for-restraint-as-tensions-mount",
       "body_zh": "菲律宾在周一美国对古巴首都哈瓦那的一个海军船厂发动精确打击后，加入了全球领导人呼吁最大限度克制和尊重国际法的行列，因为该船厂被认为对美国构成了‘直接威胁’。\n\n外交部警告称，对哈瓦那的军事打击可能对区域和平与稳定产生‘潜在影响’，但并未明确表示美国使用武力——其最长的条约盟友——是否违反了国际法和联合国宪章。\n\n‘菲律宾呼吁所有相关方最大限度克制，避免进一步升级紧张局势，并通过对话和外交解决分歧，’外交部表示。',\n\n来自Akbayan和Makabayan的众议员谴责了美国的‘无端’军事打击，斥之为不可接受的侵略行为，是对不构成‘任何真实的生存威胁或重大常规军事威胁’的古巴的赤裸裸的权力和肆无忌惮的侵犯，这与华盛顿的声明相悖。\n\n与马尼拉一样，英国、澳大利亚、瑞典、丹麦、意大利和印度也呼吁克制，以避免局势升级为全面战争。\n\n菲律宾重申了对所有国家主权和领土完整的尊重，呼吁停止威胁或使用武力以及干涉他国内政，并通过外交途径和平解决争端。\n\n包括法国总统埃马纽埃尔·马克龙在内的欧洲领导人毫不掩饰地谴责美国的军事行动，称其是对国际法和古巴主权的公然侵犯。\n\n美国总统唐纳德·特朗普表示，此次打击旨在摧毁古巴的进攻性无人机和导弹计划，这些计划可能对华盛顿构成威胁。\n\n此次凌晨对共产主义政权古巴的袭击发生在特朗普政府数月来不断发出威胁和警告之后，警告华盛顿可能因古巴构成国家安全威胁而采取军事行动。",
       "tags": [
@@ -1104,59 +1260,6 @@
       "local_image": ""
     },
     {
-      "id": "9b5fdd8c21801583",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZDRKTW5qZy1nVnUxUjdPc1duSWp0OE5pRlhnSUppeDJsSVVPTklWak9XcEo4NWptMlcxSlVuNzNRZ2ZWWDZBZ21QZjdJYlkycGEtbUlLVUtvbjN6dHhENFg0dTNHRjBkeUtwLXFaakxRRGM1U3AxcHJDNHhCYWRlZFg4RzJ2Ri1wM0lCeEdXaFJ0bmJvaFNEMVM2UQ?oc=5",
-      "source_id": "gnews_en_policy",
-      "source_name": "菲央行与政策线索",
-      "lang": "en",
-      "raw_title": "New polymer P1,000 bills to start circulation mid-2022: BSP - ABS-CBN",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-29T18:15:25+00:00",
-      "fetched_at": "2026-12-30T07:12:35.163840+00:00",
-      "category_hint": "politics",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "politics",
-      "title": "2022年中菲律宾将发行新1000比索纸币",
-      "summary": "菲律宾央行BSP宣布新1000比索纸币将于2022年中开始流通",
-      "importance": 3,
-      "tags_json": "[\"BSP\", \"新1000比索纸币\"]",
-      "shock_level": "medium",
-      "sentiment": "neutral",
-      "sentiment_score": 0.3,
-      "policy_flag": true,
-      "entities_json": "[\"BSP\", \"新1000比索纸币\"]",
-      "first_shown_date": null,
-      "body_text": "",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "https://www.abs-cbn.com/business/12/02/21/new-polymer-p1000-bills-to-start-circulation-mid-2022",
-      "body_zh": "",
-      "tags": [
-        "BSP",
-        "新1000比索纸币"
-      ],
-      "entities": [
-        "BSP",
-        "新1000比索纸币"
-      ],
-      "detail_points": [],
-      "direct_url": "https://www.abs-cbn.com/business/12/02/21/new-polymer-p1000-bills-to-start-circulation-mid-2022",
-      "related_sources": [
-        {
-          "source_name": "菲央行与政策线索",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZDRKTW5qZy1nVnUxUjdPc1duSWp0OE5pRlhnSUppeDJsSVVPTklWak9XcEo4NWptMlcxSlVuNzNRZ2ZWWDZBZ21QZjdJYlkycGEtbUlLVUtvbjN6dHhENFg0dTNHRjBkeUtwLXFaakxRRGM1U3AxcHJDNHhCYWRlZFg4RzJ2Ri1wM0lCeEdXaFJ0bmJvaFNEMVM2UQ?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "9b5fdd8c21801583"
-      ],
-      "local_image": ""
-    },
-    {
       "id": "767ed34811052003",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQM0M3OTNIYkZkM0dSR0pCLUVyLVJrZFFaTUVhXzg3ZlpCMDY2Y21IU0ZxdWlQVjg4RThzT3pJQ2pFZmRPT1NWcXRDRFhyZUNfOWlBbDk1Wnl6YnUyQkZjM1ZqTzQ4SFJ0dEhYSkk3VXQtcmZvNDhCNFFZLWNwdVFiQXJXWUJoR1p6cXR5cQ?oc=5",
       "source_id": "gnews_zh_finance",
@@ -1181,10 +1284,10 @@
       "sentiment_score": 0.7,
       "policy_flag": true,
       "entities_json": "[\"莎拉·杜特尔特\", \"索托\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-30",
       "body_text": "78岁的索托在菲律宾政坛混了大半辈子，从搞笑艺人做到参议长，什么场面没见过。\n\n可他大概没想到，自己亲手参与投票送莎拉下台的那套流程，会在短短几天后，被原封不动地搬回来对准自己。\n\n12月17日，菲律宾参议院弹劾法庭投票，15票有罪、4票反对、1票弃权，莎拉·杜特尔特被当场免职，还被判终身不得担任公职。\n\n12月24日，平安夜前一天，他在最高法院宣誓就职，成了菲律宾历史上就任时年龄最大的副总统。\n\n莎拉后来在达沃市说了一句很重的话：如果我是他，出于避嫌，根本不会接这个位子。\n\n有意思的地方来了：邦多克没有另起炉灶，而是精准踩着索托当年在弹劾案里反复强调的那把\"法律标尺\"出招。\n\n邦多克把矛头指向12月23日国会对索托的确认过程——到场人数够不够，唱名表决走没走，是不是靠着口头\"欢呼\"就草草通过了。\n\n菲律宾宪法写的是，弹劾定罪要参议院全体成员三分之二同意，24个人算下来是16票。\n\n但9月，弹劾法庭改了口径，说\"全体成员\"应该理解为投票时在法律上和事实上能参与程序的人。\n\n巧的是，那4个缺席的，恰恰都是莎拉的盟友；而14票，刚好等于马科斯阵营的人数。\n\n所以邦多克的逻辑特别刁：既然你们当初能把缺席的人排除出基数、把门槛往下压，那现在反过来算——确认索托那天到场的人，到底够不够全体过半？\n\n塞雷诺当时是首席大法官，被最高法院用法律程序罢免，触发原因之一，就是被指没完整提交财产申报表。\n\n而这套逻辑的祖宗，还能追到2012年的科罗纳案——那位首席大法官，就栽在没如实披露资产上，参议院20比3把他定了罪。\n\n从那以后，菲律宾政坛就立下一条不成文的铁律：财产申报表上少写一笔，就可能构成背叛公众信任。\n\n邦多克指控索托在当参议员期间，名下的公司拿到了政府合同，可他的公职财产申报表里，压根没提这笔利益关联。\n\n最讽刺的地方在这儿——当年索托在弹劾庭上，指着莎拉说她漏报了超过8亿比索的资产，义正词严。\n\n早在12月21日拿到提名的当天，索托就察觉风向不对，一口气宣布：退出主持了几十年的王牌综艺，辞掉传媒公司所有职位，放弃公司全部股份，还承诺妻子绝不和政府做生意。\n\n他们的反问很直白：你要是本来清清白白，为什么在被提名那天，急急忙忙把这些全剥掉？\n\n现在索托反着来，主动切割——在莎拉阵营的叙事里，这等于变相承认，之前确实有说不清的地方。\n\n只要案子立起来，索托经营了几十年的\"清廉改革者\"\"温和中立\"招牌就得晃一晃。\n\n把计票基数的争议重新摆回最高法院，逼着法院去回头看——当初定莎拉罪的那15票，到底干不干净。\n\n这一步要是走通，逻辑就闭环了：既然索托的确认程序能因人数不足被判无效，那莎拉当年被压到14票门槛的定罪，同样站不住脚。\n\n他们坚持宪法写的是全体成员的二分之一，也就是16票，而不是临时凑出来的14票。\n\n把\"马科斯用非法程序扶了个傀儡副总统\"这个故事讲给普通人听，2028年大选的舆论主动权，就有机会抢回来。\n\n眼下索托已经宣誓，副总统的活儿照常干，还说不沾内阁职务，只当个协调各方的\"凝聚者\"。\n\n说到底，菲律宾这套规则最有意思的地方在于——它把刀磨得锃亮，谁都能用，也谁都可能被反噬。\n\nSALN这把刀，阿基诺用它对付过科罗纳，杜特尔特用它对付过塞雷诺，索托用它对付过莎拉。\n\n那么问题留给你：当同一部法律，今天能定你的罪，明天又能被你拿来定别人的罪——它到底还算是尺子，还是早就成了政客手里那件谁强谁就能挥的武器？",
       "summary_basis": "fulltext",
-      "detail_zh": "",
+      "detail_zh": "[\"莎拉·杜特尔特被免职并终身不得担任公职。\", \"莎拉阵营起诉副总统莎拉·索托，质疑其确认过程的合法性。\", \"索托被指在参议员期间未如实申报财产，与莎拉阵营的指控形成反讽。\", \"案件若成立，可能影响莎拉当年被定罪的合法性。\"]",
       "resolved_url": "https://m.sohu.com/a/1121573598_122343746?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
       "body_zh": "78岁的索托在菲律宾政坛混了大半辈子，从搞笑艺人做到参议长，什么场面没见过。\n\n可他大概没想到，自己亲手参与投票送莎拉下台的那套流程，会在短短几天后，被原封不动地搬回来对准自己。\n\n12月17日，菲律宾参议院弹劾法庭投票，15票有罪、4票反对、1票弃权，莎拉·杜特尔特被当场免职，还被判终身不得担任公职。\n\n12月24日，平安夜前一天，他在最高法院宣誓就职，成了菲律宾历史上就任时年龄最大的副总统。\n\n莎拉后来在达沃市说了一句很重的话：如果我是他，出于避嫌，根本不会接这个位子。\n\n有意思的地方来了：邦多克没有另起炉灶，而是精准踩着索托当年在弹劾案里反复强调的那把\"法律标尺\"出招。\n\n邦多克把矛头指向12月23日国会对索托的确认过程——到场人数够不够，唱名表决走没走，是不是靠着口头\"欢呼\"就草草通过了。\n\n菲律宾宪法写的是，弹劾定罪要参议院全体成员三分之二同意，24个人算下来是16票。\n\n但9月，弹劾法庭改了口径，说\"全体成员\"应该理解为投票时在法律上和事实上能参与程序的人。\n\n巧的是，那4个缺席的，恰恰都是莎拉的盟友；而14票，刚好等于马科斯阵营的人数。\n\n所以邦多克的逻辑特别刁：既然你们当初能把缺席的人排除出基数、把门槛往下压，那现在反过来算——确认索托那天到场的人，到底够不够全体过半？\n\n塞雷诺当时是首席大法官，被最高法院用法律程序罢免，触发原因之一，就是被指没完整提交财产申报表。\n\n而这套逻辑的祖宗，还能追到2012年的科罗纳案——那位首席大法官，就栽在没如实披露资产上，参议院20比3把他定了罪。\n\n从那以后，菲律宾政坛就立下一条不成文的铁律：财产申报表上少写一笔，就可能构成背叛公众信任。\n\n邦多克指控索托在当参议员期间，名下的公司拿到了政府合同，可他的公职财产申报表里，压根没提这笔利益关联。\n\n最讽刺的地方在这儿——当年索托在弹劾庭上，指着莎拉说她漏报了超过8亿比索的资产，义正词严。\n\n早在12月21日拿到提名的当天，索托就察觉风向不对，一口气宣布：退出主持了几十年的王牌综艺，辞掉传媒公司所有职位，放弃公司全部股份，还承诺妻子绝不和政府做生意。\n\n他们的反问很直白：你要是本来清清白白，为什么在被提名那天，急急忙忙把这些全剥掉？\n\n现在索托反着来，主动切割——在莎拉阵营的叙事里，这等于变相承认，之前确实有说不清的地方。\n\n只要案子立起来，索托经营了几十年的\"清廉改革者\"\"温和中立\"招牌就得晃一晃。\n\n把计票基数的争议重新摆回最高法院，逼着法院去回头看——当初定莎拉罪的那15票，到底干不干净。\n\n这一步要是走通，逻辑就闭环了：既然索托的确认程序能因人数不足被判无效，那莎拉当年被压到14票门槛的定罪，同样站不住脚。\n\n他们坚持宪法写的是全体成员的二分之一，也就是16票，而不是临时凑出来的14票。\n\n把\"马科斯用非法程序扶了个傀儡副总统\"这个故事讲给普通人听，2028年大选的舆论主动权，就有机会抢回来。\n\n眼下索托已经宣誓，副总统的活儿照常干，还说不沾内阁职务，只当个协调各方的\"凝聚者\"。\n\n说到底，菲律宾这套规则最有意思的地方在于——它把刀磨得锃亮，谁都能用，也谁都可能被反噬。\n\nSALN这把刀，阿基诺用它对付过科罗纳，杜特尔特用它对付过塞雷诺，索托用它对付过莎拉。\n\n那么问题留给你：当同一部法律，今天能定你的罪，明天又能被你拿来定别人的罪——它到底还算是尺子，还是早就成了政客手里那件谁强谁就能挥的武器？",
       "tags": [
@@ -1273,6 +1376,64 @@
       "local_image": ""
     },
     {
+      "id": "0a4164d4c09d3b69",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1lZTBPcTZQWFRKRFBmS1NNbU9PN1luWjJlMEZiZ0dEVWVXY3F6ZGp2c1JKckowcHRMWUppYUVzNWpEaFVKRVU4Q0pNY0NpUGZKajNOdnNqd2FDeDBYRFkzRmZR?oc=5",
+      "source_id": "gnews_en_country_7dim",
+      "source_name": "Global Times",
+      "lang": "en",
+      "raw_title": "The Philippines should really take note of the US’ ‘90 miles’ rhetoric",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-30T08:48:00+00:00",
+      "fetched_at": "2026-12-30T11:49:57.278611+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "diplomacy",
+      "title": "美国‘90英里’言论提醒",
+      "summary": "中国媒体提醒菲律宾注意美国‘90英里’言论",
+      "importance": 4,
+      "tags_json": "[\"美国\", \"中国媒体\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"美国\", \"中国媒体\"]",
+      "first_shown_date": null,
+      "body_text": "Smoke rises from a warehouse on a Cuban navy base in Havana on December 28, 2026, after strikes by the US. Photo: VCG\n\nChinese Foreign Minister Wang Yi said on Tuesday that China opposes the US’ arbitrary use of force against ...\n\nOn Dec 29, ahead of the emergency UN Security Council meeting on Cuba requested by China and Russia, ...",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "https://www.globaltimes.cn/page/202612/1377198.shtml",
+      "body_zh": "2026年12月28日，哈瓦那一个古巴海军基地的仓库在遭到美国袭击后升起浓烟。图片：VCG\n\n中国外交部长王毅于周二表示，中国反对美国任意使用武力针对……\n\n12月29日，在中国和俄罗斯要求召开的紧急联合国安理会会议上……",
+      "tags": [
+        "美国",
+        "中国媒体"
+      ],
+      "entities": [
+        "美国",
+        "中国媒体"
+      ],
+      "detail_points": [
+        "中国外长王毅表示反对美国任意使用武力。",
+        "中国和俄罗斯提议召开紧急联合国安理会会议讨论古巴问题。",
+        "未提及具体日期，但事件发生在2026年12月29日之前。",
+        "中国强调维护国际法和联合国宪章，反对单边主义和霸权行为。"
+      ],
+      "direct_url": "https://www.globaltimes.cn/page/202612/1377198.shtml",
+      "related_sources": [
+        {
+          "source_name": "Global Times",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1lZTBPcTZQWFRKRFBmS1NNbU9PN1luWjJlMEZiZ0dEVWVXY3F6ZGp2c1JKckowcHRMWUppYUVzNWpEaFVKRVU4Q0pNY0NpUGZKajNOdnNqd2FDeDBYRFkzRmZR?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "0a4164d4c09d3b69"
+      ],
+      "local_image": ""
+    },
+    {
       "id": "07a8867554f57683",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQWQzNUJQdHp5dEFqUjF0VkZ0d3IyZ0pMclFTWlRTcGVGTWt4Ym94STB2aGhxZ1I2amxnUm5xVTBVakw5YWZmVHJBUGdWNUJCcFkteWpTT0RDbjVwUFZCVk9tblp6WGRaNXlySmZmQng5X3hvdzFhMk1yYzdZRTktMHRnbVF2ZHRkRDYycjNWV1dVLWV4TndLdUt3U0psTUNpT3c1XzdQeGNzREx5OTBLWXdjVXhDQ0tkNExJTWZlZl8yQkU?oc=5",
       "source_id": "gnews_en_politics",
@@ -1297,10 +1458,10 @@
       "sentiment_score": 0.3,
       "policy_flag": true,
       "entities_json": "[\"参议院领袖Gatchalian\", \"全国禁放烟花\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2026-12-30",
       "body_text": "MANILA, Philippines — Senate President Sherwin Gatchalian on Wednesday renewed his call for a nationwide ban on firecrackers following a sharp increase in fireworks-related injuries during the holiday season, particularly among children. Read more: https://tmt.news/2498949",
       "summary_basis": "snippet",
-      "detail_zh": "",
+      "detail_zh": "[\"菲律宾参议院领袖席尔万·加奇拉连呼吁全国禁止烟花，特别是在假期期间。\", \"烟花相关伤害在假期期间显著增加，尤其是儿童受伤。\", \"参议院领袖强调烟花禁令的重要性，以减少伤害。\", \"更多详情请参阅相关报道。\"]",
       "resolved_url": "https://www.linkedin.com/posts/the-manila-times_manila-philippines-senate-president-sherwin-activity-7543931443757113344-Lj-i",
       "body_zh": "菲律宾，马尼拉 — 菲律宾参议院议长谢尔win·加查利亚n在周三再次呼吁在全国范围内禁止燃放烟花，原因是假期期间烟花相关的受伤事件急剧增加，尤其是儿童受伤的情况较多。",
       "tags": [
@@ -1330,123 +1491,6 @@
       ],
       "publisher_time": "2026-12-30T14:50:15.659000+08:00",
       "local_image": ""
-    },
-    {
-      "id": "5b8d4294d5bb5dcc",
-      "url": "https://www.rappler.com/business/from-suing-abs-cbn-to-signing-rescue-papers-what-changed-for-piki-lopez/",
-      "source_id": "rappler_biz",
-      "source_name": "Rappler Business",
-      "lang": "en",
-      "raw_title": "From suing ABS-CBN to signing its rescue papers: What changed for Piki Lopez?",
-      "raw_summary": "The Lopez cousins did not have to agree on the future of ABS-CBN. They only had to agree on who would pay for it.",
-      "image_url": "https://www.rappler.com/tachyon/2026/12/Screenshot-2026-12-30-at-12.21.20-PM.png?resize=75%2C75&crop_strategy=attention",
-      "published_at": "2026-12-30T06:06:25+00:00",
-      "fetched_at": "2026-12-30T07:12:35.163840+00:00",
-      "category_hint": "politics",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "politics",
-      "title": "菲媒ABS-CBN获解救文件曝光",
-      "summary": "ABS-CBN公司公布监管文件，SEC已批准其60亿比索的救援计划，文件中列出了两名洛佩兹堂兄弟的名字。",
-      "importance": 4,
-      "tags_json": "[\"ABS-CBN\", \"SEC\"]",
-      "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.3,
-      "policy_flag": true,
-      "entities_json": "[\"ABS-CBN\", \"SEC\", \"Piki Lopez\"]",
-      "first_shown_date": null,
-      "body_text": "RAINBOW. Federico \"Piki\" Lopez (left) and ABS-CBN chairman Mark Lopez.\n\nThis is AI-generated. Read the article for full context. Report any errors .\n\nTwo days before Christmas, ABS-CBN Corporation made public a set of regulatory documents showing that the Securities and Exchange Commission (SEC) had cleared a major hurdle for the media company’s P6 billion rescue .\n\nOn the last page of one of those documents — a notarized certificate dated October 15 made public on December 23 — are the names of two Lopez cousins, side by side. On the left is Martin “Mark” Lopez, chairman of ABS-CBN. On the right is Federico “Piki” Lopez , one of its directors.\n\nWhat makes that page stand out is what happened just five months earlier. In May, Piki had filed a formal complaint before the Securities and Exchange Commission (SEC) against Mark, ABS-CBN, two of its top executives, and a subsidiary.\n\nBoth cousins were among the seven directors who signed the October 15 certificate needed to triple ABS-CBN’s authorized capital stock — the legal ceiling on how many shares a company is allowed to issue — from P1.5 billion to P4.5 billion. The SEC approved the increase on December 21.\n\nThat approval came just 26 days after the SEC dismissed Piki’s complaint with prejudice — meaning the case was permanently closed and generally cannot be filed again — after all sides jointly asked to end it.\n\nTogether, those filings mark a striking turn in one of the country’s biggest family business disputes . Earlier in 2026, Piki had opposed using P2 billion from the family’s shared holding company to fund ABS-CBN. Months later, he was signing the corporate papers for a rescue package three times as large.\n\nFor a media group whose consolidated liabilities already exceeded its assets by about P2 billion at the end of September, the sequence was decisive: a director who had challenged his cousins’ stewardship of ABS-CBN was now participating in the corporate process to recapitalize it.\n\nDid Piki change his mind about ABS-CBN, or did the rescue itself change?\n\nTo understand the shift, it helps to go back to how the fight started .\n\nThe dispute that spilled into the courts in March began not at ABS-CBN, but at its parent company, Lopez Inc. That privately held firm is where the four branches of the Lopez family pooled much of their business wealth.\n\nIn a March 30 disclosure, ABS-CBN responded to reports that Piki had opposed a proposed P2-billion investment from Lopez Inc.’s reserves, denying that the money would be used for executive payouts. In its April 14 public statement, the Lopez majority cousins confirmed that Piki had opposed funding the network.\n\nPiki represents the branch of the late Oscar M. Lopez, whose businesses stretch far beyond media into power, infrastructure, and real estate. The family had already used shared funds to help ABS-CBN once before: in January 2022, Lopez Inc. bought P500 million worth of ABS-CBN shares and depositary receipts at P15.23 each, according to Note 23 of ABS-CBN’s November 13 quarterly report. Putting in billions more meant deciding how to spend the four branches’ common money.\n\nThe disagreement boiled over on February 27, 2026. Five of Lopez I",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "RAINBOW. 费迪南德·“皮基”·洛佩兹（左）与ABS-CBN董事长马克·洛佩兹。\n\n这是AI生成的内容。请阅读文章以获取完整背景。如有错误，请报告。\n\n在圣诞节前两天，ABS-CBN公司公开了一份监管文件，显示证券交易委员会（SEC）已经为这家媒体公司的60亿比索救援计划扫清了主要障碍。\n\n在这些文件的最后一页上——一份日期为10月15日、于12月23日公布的经公证的证书——列出了两位洛佩兹堂兄弟的名字，他们并排而立。左边是马丁·“马克”·洛佩兹，ABS-CBN董事长。右边是费迪南德·“皮基”·洛佩兹，ABS-CBN的一名董事。\n\n使该页引人注目的是，在此之前仅仅五个月发生的事情。5月时，皮基向证券交易委员会（SEC）正式投诉了马克、ABS-CBN、其两名高管以及一家子公司。\n\n两位堂兄弟都是10月15日签署的那份证书的七名董事之一，这份证书是将ABS-CBN的授权资本股票从15亿比索增加到45亿比索所需的。SEC于12月21日批准了这一增加。\n\nSEC 在驳回 Piki 的投诉后仅 26 天就给予了这一批准——这意味着案件被永久关闭，通常情况下不能再重新提起诉讼。\n\n这些文件一起标志着该国最大家族企业纠纷之一的一个显著转折。早在 2026 年初，Piki 就反对使用他们共同持有的公司中的 20 亿比索来资助 ABS-CBN。几个月后，他却在签署一份规模是之前三倍的救援计划的公司文件。\n\n对于一家其合并负债在 9 月底就已经超过资产约 20 亿比索的媒体集团来说，这一序列是决定性的：一个曾质疑堂兄弟们管理 ABS-CBN 的董事现在却参与了公司重组计划。\n\nPiki 是改变主意了，还是救援本身改变了情况？\n\n要理解这一转变，最好回到这场争斗是如何开始的。\n\n这场在 3 月蔓延到法庭的争斗并非始于 ABS-CBN，而是始于其母公司洛佩兹公司。这家私人持有的公司是洛佩兹家族四支力量汇集其商业财富的地方。",
-      "tags": [
-        "ABS-CBN",
-        "SEC"
-      ],
-      "entities": [
-        "ABS-CBN",
-        "SEC",
-        "Piki Lopez"
-      ],
-      "detail_points": [
-        "Piki Lopez此前曾对Mark Lopez及其管理提出投诉，但几个月后却参与了公司救援计划。",
-        "ABS-CBN的负债已超过资产约P20亿，此次救援对公司财务状况至关重要。",
-        "洛佩兹家族内部矛盾的解决可能反映了对公司管理的重新评估。"
-      ],
-      "direct_url": "https://www.rappler.com/business/from-suing-abs-cbn-to-signing-rescue-papers-what-changed-for-piki-lopez/",
-      "related_sources": [
-        {
-          "source_name": "Rappler Business",
-          "url": "https://www.rappler.com/business/from-suing-abs-cbn-to-signing-rescue-papers-what-changed-for-piki-lopez/"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "5b8d4294d5bb5dcc"
-      ],
-      "local_image": "images/5b8d4294d5bb5dcc.png"
-    },
-    {
-      "id": "37885518527a1f4b",
-      "url": "https://www.gmanetwork.com/news/money/companies/1014104/intellicare-expands-operations-in-iloilo-with-new-satellite-office/story/",
-      "source_id": "gma_money",
-      "source_name": "GMA News Money",
-      "lang": "en",
-      "raw_title": "Intellicare expands operations in Iloilo with new satellite office",
-      "raw_summary": "Health maintenance organization (HMO) Intellicare has relocated its Iloilo operations to a new satellite office in Molo, Iloilo City, to bring healthcare services closer to its members and partners in Western Visayas.",
-      "image_url": "https://images.gmanews.tv/webpics/2026/12/Intellicare_2026_12_30_11_32_22.jpg",
-      "published_at": "2026-12-30T03:34:14+00:00",
-      "fetched_at": "2026-12-30T07:12:35.163840+00:00",
-      "category_hint": "economy",
-      "processed": 1,
-      "processed_mode": "llm",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "Intellicare在伊洛伊洛开设新卫星办公室",
-      "summary": "Intellicare在伊洛伊洛市莫洛区的Eugenia Arcade开设新卫星办公室，以更接近其西维萨亚斯地区的成员和合作伙伴提供医疗服务。",
-      "importance": 4,
-      "tags_json": "[\"Intellicare\", \"伊洛伊洛\"]",
-      "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.3,
-      "policy_flag": false,
-      "entities_json": "[\"Intellicare\", \"伊洛伊洛\", \"Eugenia Arcade\"]",
-      "first_shown_date": null,
-      "body_text": "Health maintenance organization (HMO) Intellicare has relocated its Iloilo operations to a new satellite office in Molo, Iloilo City, to bring healthcare services closer to its members and partners in Western Visayas.\n\nThe new office, located on the ground floor of Eugenia Arcade along Sen. Benigno Avenue, officially opened on Nov. 27 with a blessing ceremony, Intellicare said in a news release.\n\nThe event was attended by Intellicare Executive Vice President Audrey Gallardo, Head of Regional Operations Chito Recamadas, and AVEGA Head of Regional Acquisition and Customer Engagement Clyde Maratas.\n\nThe satellite office houses key teams handling customer service, patient relations, sales, account management, medical relations, and claims.\n\nIntellicare currently serves nearly 7,000 members in Iloilo through a network of 12 accredited hospitals, 56 clinics, more than 340 doctors, and over 50 dentists.\n\n“When we change homes, there are things that should not change: the dedication for each other, support for each other, the teamwork. These are what make people stronger,” Gallardo said.\n\nRecamadas said the company would face future challenges with confidence and determination, citing collaboration, innovation, and resilience as key to turning them into opportunities.\n\nMeanwhile, Intellicare affiliate AVEGA is also expanding its presence in Iloilo and Western Visayas.\n\nAVEGA currently serves around 3,000 members in the area and shares Intellicare's medical provider network.\n\nThrough its pay-per-use, fund-based program, AVEGA aims to provide local businesses, particularly micro, small and medium enterprises (MSMEs), business process outsourcing (BPO) firms, and companies in the distribution and manufacturing sectors, with a more flexible and cost-efficient way to manage employee healthcare.\n\n“We see tremendous opportunities to grow alongside Iloilo's business community. Our goal is to provide employers with flexible healthcare solutions that support their employees' well-being while helping businesses manage their resources effectively,” AVEGA President Norman Amora said.\n\nMaratas said that as more companies establish operations in Iloilo, AVEGA aims to become a reliable partner in promoting workforce health and long-term business sustainability. — MCG, GMA News\n\nFollow GMA News Online on Facebook for real-time news and developments in the Philippines and around the world.",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "健康维护组织（HMO）Intellicare 已将其伊洛伊洛运营迁至伊洛伊洛市莫洛区的一家新卫星办公室，以便更接近其在西维萨亚斯地区的成员和合作伙伴提供医疗服务。\n\n该新办公室位于 Eugenia 购物中心的底层，沿参议员本尼格诺大道，于 11 月 27 日举行了开幕祝福仪式，Intellicare 在新闻稿中表示。\n\n出席此次活动的有 Intellicare 执行副总裁奥黛丽·加尔多罗、区域运营负责人奇托·雷卡马达斯和 AVEGA 区域获取与客户参与负责人克莱德·马拉塔斯。\n\n该卫星办公室容纳了负责客户服务、患者关系、销售、账户管理、医疗关系和理赔等关键团队。\n\n目前，Intellicare 通过 12 家认证医院、56 家诊所、超过 340 名医生和超过 50 名牙医的网络，在伊洛伊洛地区服务近 7,000 名成员。\n\n‘当我们搬家时，有些事情不应改变：彼此的奉献、彼此的支持、团队合作。这些使人们变得更强大，’加尔多罗说。']}\n游戏代币的经济模型和通缩机制设计，以及如何影响游戏内经济和玩家行为。请提供详细分析。 {\n\nRecamadas 表示，公司将满怀信心和决心面对未来挑战，并将合作、创新和韧性视为将挑战转化为机遇的关键因素。\n\n与此同时，Intellicare 的附属公司 AVEGA 也在伊洛伊洛和西维萨亚斯地区扩大其业务存在。\n\n目前，AVEGA 在该地区服务约 3,000 名会员，并共享 Intellicare 的医疗提供者网络。\n\n通过其按需付费、基于基金的计划，AVEGA 希望为当地企业，特别是小微企业、业务流程外包（BPO）公司以及分销和制造业公司，提供更灵活和成本效益更高的员工健康管理方式。\n\n“我们看到了与伊洛伊洛商业社区共同成长的巨大机会。我们的目标是为雇主提供灵活的健康解决方案，支持员工的福祉，同时帮助企业有效管理资源。”AVEGA 总裁诺曼·阿莫拉表示。\n\nMaratas 表示，随着越来越多的企业在伊洛伊洛设立运营，AVEGA 希望成为促进劳动力健康和长期商业可持续性的可靠合作伙伴。——MCG, GMA 新闻",
-      "tags": [
-        "Intellicare",
-        "伊洛伊洛"
-      ],
-      "entities": [
-        "Intellicare",
-        "伊洛伊洛",
-        "Eugenia Arcade"
-      ],
-      "detail_points": [
-        "HMO Intellicare在伊洛伊洛开设新卫星办公室，位于Molo的Eugenia Arcade。",
-        "新办公室将处理客户服务、患者关系、销售、账户管理、医疗关系和理赔等关键团队。",
-        "Intellicare目前在Iloilo服务近7000名成员，通过12家医院、56家诊所、340多名医生和50多名牙医的网络。",
-        "AVEGA也正在扩大在Iloilo的业务，旨在为当地企业提供灵活的员工健康解决方案。"
-      ],
-      "direct_url": "https://www.gmanetwork.com/news/money/companies/1014104/intellicare-expands-operations-in-iloilo-with-new-satellite-office/story/",
-      "related_sources": [
-        {
-          "source_name": "GMA News Money",
-          "url": "https://www.gmanetwork.com/news/money/companies/1014104/intellicare-expands-operations-in-iloilo-with-new-satellite-office/story/"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "37885518527a1f4b"
-      ],
-      "local_image": "images/37885518527a1f4b.jpg"
     },
     {
       "id": "3d02d53f43b082e1",
@@ -1507,6 +1551,65 @@
       ],
       "publisher_time": "2026-12-30T00:00:00+08:00",
       "local_image": ""
+    },
+    {
+      "id": "686889bee639c748",
+      "url": "https://www.gmanetwork.com/news/money/economy/1014134/look-bsp-showcases-p500-commemorative-coin-honoring-jose-rizal/story/",
+      "source_id": "gma_money",
+      "source_name": "GMA News Money",
+      "lang": "en",
+      "raw_title": "LOOK: BSP showcases P500 commemorative coin honoring Jose Rizal",
+      "raw_summary": "The Bangko Sentral ng Pilipinas (BSP) on Wednesday showcased a P500 commemorative coin minted in honor of national hero Jose Rizal, as the country marked the 130th anniversary of his martyrdom.",
+      "image_url": "https://images.gmanews.tv/webpics/2026/12/P500_(1)_2026_12_30_15_59_26.jpg",
+      "published_at": "2026-12-30T07:59:39+00:00",
+      "fetched_at": "2026-12-30T11:49:57.278611+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "culture",
+      "title": "菲律宾央行展示纪念刘izal的500比索纪念币",
+      "summary": "菲律宾央行展示了纪念刘izal的500比索纪念币，以纪念他1896年12月30日的殉难130周年。",
+      "importance": 3,
+      "tags_json": "[\"Bangko Sentral ng Pilipinas\", \"Jose Rizal\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": false,
+      "entities_json": "[\"Bangko Sentral ng Pilipinas\", \"Jose Rizal\", \"1896年12月30日\"]",
+      "first_shown_date": null,
+      "body_text": "The Bangko Sentral ng Pilipinas (BSP) on Wednesday showcased a P500 commemorative coin minted in honor of national hero Jose Rizal, as the country marked the 130th anniversary of his martyrdom.\n\nRizal, whose novels Noli Me Tangere and El Filibusterismo exposed the abuses and oppression suffered by Filipinos under Spanish colonial rule, was executed by a firing squad on Dec. 30, 1896.\n\n“His martyrdom strengthened Filipino nationalism, and fueled the rebellion against Spain that led to the formation of the first Philippine Republic in 1898,” the BSP said in a Facebook post.\n\n“In his honor, the Bangko Sentral ng Pilipinas minted the 500-Piso Jose Rizal Martyrdom Centennial Commemorative Coin in 1996,” it added. — MCG, GMA News\n\nFollow GMA News Online on Facebook for real-time news and developments in the Philippines and around the world.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "菲律宾央行（Bangko Sentral ng Pilipinas，BSP）在周三展示了为纪念民族英雄何塞·黎刹而铸造的500比索纪念币，正值其殉难130周年之际。\n\n黎刹的小说《被束缚者》（Noli Me Tangere）和《费利修斯托主义》（El Filibusterismo）揭露了西班牙殖民统治下菲律宾人遭受的虐待和压迫，他在1896年12月30日被军事法庭判处死刑。\n\n菲律宾央行在Facebook上表示：“他的殉难增强了菲律宾人的民族主义精神，并激发了反抗西班牙的起义，最终导致1898年菲律宾共和国的成立。”\n\n菲律宾央行补充说：“为了纪念他，菲律宾央行在1996年铸造了500比索的何塞·黎刹殉难百年纪念币。”——MCG，GMA新闻\n\n请关注GMA新闻在线的Facebook页面，获取菲律宾和世界各地的实时新闻和动态。",
+      "tags": [
+        "Bangko Sentral ng Pilipinas",
+        "Jose Rizal"
+      ],
+      "entities": [
+        "Bangko Sentral ng Pilipinas",
+        "Jose Rizal",
+        "1896年12月30日"
+      ],
+      "detail_points": [
+        "菲律宾央行展示纪念刘izal的500比索纪念币。",
+        "纪念币是为了纪念刘izal殉难130周年，他在1896年12月30日被处决。",
+        "纪念币于1996年铸造，旨在纪念刘izal的贡献和精神。",
+        "菲律宾央行通过纪念币强调刘izal对菲律宾独立运动的影响。"
+      ],
+      "direct_url": "https://www.gmanetwork.com/news/money/economy/1014134/look-bsp-showcases-p500-commemorative-coin-honoring-jose-rizal/story/",
+      "related_sources": [
+        {
+          "source_name": "GMA News Money",
+          "url": "https://www.gmanetwork.com/news/money/economy/1014134/look-bsp-showcases-p500-commemorative-coin-honoring-jose-rizal/story/"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "686889bee639c748"
+      ],
+      "local_image": "images/686889bee639c748.jpg"
     },
     {
       "id": "0c76ce4a44ab97c8",
