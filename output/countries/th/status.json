@@ -1,24 +1,59 @@
 {
   "country": "th",
   "country_zh": "泰国",
-  "level": "degraded",
-  "level_label": "⚠️ 部分异常",
-  "message": "1 个信源抓取失败（宏观与泰铢股市（Bing））",
-  "sources_recovered": [],
-  "today_candidates_before_dedup": 3,
-  "checked_at": "2026-12-30T01:42:58+08:00",
-  "sources_total": 18,
-  "sources_failed": [
+  "level": "ok",
+  "level_label": "✅ 运行正常",
+  "message": "3 路由备用源补充",
+  "sources_recovered": [
     {
-      "name": "宏观与泰铢股市（Bing）",
-      "error": "ParseError: not well-formed (invalid token): line 1, column 41"
+      "id": "bangkokpost_biz",
+      "name": "Bangkok Post 商业",
+      "lang": "en",
+      "count": 9,
+      "error": null,
+      "primary_error": "HTTPError: HTTP Error 451: ",
+      "actual_source": "Thailand Business News",
+      "used_fallback": true,
+      "today_count": 9,
+      "latest_date": "2026-12-30"
+    },
+    {
+      "id": "bangkokpost_top",
+      "name": "Bangkok Post 头条",
+      "lang": "en",
+      "count": 8,
+      "error": null,
+      "primary_error": "HTTPError: HTTP Error 451: ",
+      "actual_source": "The Thaiger 国内新闻",
+      "used_fallback": true,
+      "today_count": 5,
+      "latest_date": "2026-12-30"
+    },
+    {
+      "id": "bangkokpost_th",
+      "name": "Bangkok Post 泰国政治",
+      "lang": "en",
+      "count": 10,
+      "error": null,
+      "primary_error": "HTTPError: HTTP Error 451: ",
+      "actual_source": "Thai Enquirer",
+      "used_fallback": true,
+      "today_count": 1,
+      "latest_date": "2026-12-30"
     }
   ],
+  "today_candidates_before_dedup": 112,
+  "checked_at": "2026-12-30T15:11:11+08:00",
+  "sources_total": 18,
+  "sources_failed": [],
   "sources_empty": [],
-  "curated_count": 1,
+  "curated_count": 22,
   "ai_enabled": true,
-  "ai_processed_this_run": 35,
+  "ai_processed_this_run": 87,
   "fx_ok": true,
-  "excluded_publisher_dates": {},
+  "excluded_publisher_dates": {
+    "50c0bd60bee8fed7": "2026-12-29T10:07:00+08:00",
+    "1ab239861bf584c3": "2026-12-28T23:00:00+08:00"
+  },
   "selection_changes": []
 }
