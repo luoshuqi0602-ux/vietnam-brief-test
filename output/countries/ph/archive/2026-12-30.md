@@ -1,5 +1,5 @@
 # 菲律宾国别动态每日简报 (2026-12-30)
-> 更新时间：2026-12-30 19:53 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 2 条）
+> 更新时间：2026-12-30 22:43 (UTC+8) | 模式：审校版 | 本期精选 24 条（高冲击候选 2 条）
 
 ## 1. 政治：党政会议、政策、法治与治理（5 条）
 
@@ -33,31 +33,35 @@
    - 劳工部警告雇主立即发放员工13个月工资，否则将面临罚款。
    - 来源：GMA News Money（12-30 11:29） | 情绪：中性 | 主体：劳工部 / 13个月工资 / 罚款 | [原文](https://www.gmanetwork.com/news/money/companies/1014103/dole-to-employers-release-13th-month-pay-or-face-penalties/story/)
 
-3. **亨利·西将SGP股份转移至私人公司**
-   - 
+3. **菲律宾参与Pax Silica引发争议**
+   - 菲律宾参与美国主导的Pax Silica计划引发农民、原住民、环保人士和进步团体对矿产资源、土地所有权和外国主导工业发展的担忧。
+   - 来源：Bulatlat（12-30 05:21） | 情绪：偏空 | 主体：Pax Silica / 菲律宾政府 / 新克拉克城 | [原文](https://www.bulatlat.com/2026/12/30/pax-silica-high-tech-ambitions-growing-concerns/)
+
+4. **亨利·西将SGP股份转移至私人公司**
+   - SGP控制着菲律宾国家电网公司（NGCP）60%的投票权，该公司负责开发、运营和维护国家的电力高速公路。
    - 来源：Philstar Business（12-30 00:00） | 情绪：中性 | 主体：Synergy Grid and Development Philippines Inc. / One Big Box Holdings Inc. | [原文](https://www.philstar.com/business/2026/12/30/2579852/henry-sy-jr-moves-sgp-stake-private-firm)
 
-4. **菲律宾经济乐观情绪谨慎**
+5. **菲律宾经济乐观情绪谨慎**
    - 近期BSP的民意调查显示，尽管短期内消费者信心下降，但对未来一年的乐观情绪有所提升。
    - 来源：Philstar Business（12-30 00:00） | 情绪：中性 | 主体：BSP / PSEi | [原文](https://www.philstar.com/business/2026/12/30/2579858/guarded-optimism)
 
-5. **SMC集团准备购买Semirara煤矿全部产量**
+6. **SMC集团准备购买Semirara煤矿全部产量**
    - SMC集团计划在政府煤炭拍卖中承诺将Semirara煤矿的全部煤炭产量用于国内市场。
    - 来源：Philstar Business（12-30 00:00） | 情绪：偏多 | 主体：SMC / Semirara煤矿 | [原文](https://www.philstar.com/business/2026/12/30/2579875/smc-ready-take-entire-semirara-coal-output)
 
-6. **Moderna 避免支付 13 亿美元专利侵权赔偿**
+7. **Moderna 避免支付 13 亿美元专利侵权赔偿**
    - 美国联邦巡回上诉法院裁定，Moderna 因为作为政府承包商，无需支付额外 13 亿美元的专利侵权赔偿。
    - 来源：BusinessWorld PH（12-30 12:22） | 情绪：偏多 | 主体：Moderna / Arbutus Biopharma / Genevant Sciences | [原文](https://bworldonline.com/world/2026/12/30/803971/moderna-avoids-1-3-billion-payout-in-covid-vaccine-patent-case/)
 
-7. **比索升值，菲股指数延续涨势**
-   - 菲律宾比索周二小幅回升至历史最低点，而当地股市在交易结束时徘徊在5700点附近。
-   - 来源：Newswav（12-30 00:14） | 情绪：偏多 | 主体：PSEi | [原文](https://news.google.com/rss/articles/CBMiigFBVV95cUxQYlVpTkdkdzBROHQ1UTJraVVzS3ZRS1Vrdm9jdnQwcFVYbHJrOTVVSy1kQ0NSYjQzeUYyNDFicENqMEo2a040RGhXUWlpaDV6Y0NNOV9nMVhaVl92Y2N4VnNGdGxobHdaYXpyVUpEdGhhX19KbUxYQXVaQkV3SVZSTmNvcFh6UHZnQ1E?oc=5)
-
-## 3. 文化：文旅、文艺、非遗与体育（1 条）
+## 3. 文化：文旅、文艺、非遗与体育（2 条）
 
 1. **菲律宾央行展示纪念刘izal的500比索纪念币**
    - 菲律宾央行展示了纪念刘izal的500比索纪念币，以纪念他1896年12月30日的殉难130周年。
    - 来源：GMA News Money（12-30 15:59） | 情绪：中性 | 主体：Bangko Sentral ng Pilipinas / Jose Rizal / 1896年12月30日 | [原文](https://www.gmanetwork.com/news/money/economy/1014134/look-bsp-showcases-p500-commemorative-coin-honoring-jose-rizal/story/)
+
+2. **菲律宾未正式宣布刘易斯为国家英雄**
+   - 菲律宾未正式宣布刘易斯为国家英雄，尽管其形象出现在货币、街道、学校、公园和省份名称中，每年12月30日仍会庆祝其诞辰。
+   - 来源：radar（12-30 11:45） | 情绪：中性 | 主体：Rizal / 菲律宾文化委员会 | [原文](https://radar.ph/rizal-was-never-officially-declared-the-philippines-national-hero/)
 
 ## 4. 社会：教育、医疗、民生与公共安全（3 条）
 
@@ -65,9 +69,9 @@
    - 参议院领袖Gatchalian呼吁在全国范围内禁止燃放烟花，特别是在假期期间，以减少儿童受伤。
    - 来源：LinkedIn（12-30 14:50） | 情绪：中性 | 主体：参议院领袖Gatchalian / 全国禁放烟花 | [原文](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQWQzNUJQdHp5dEFqUjF0VkZ0d3IyZ0pMclFTWlRTcGVGTWt4Ym94STB2aGhxZ1I2amxnUm5xVTBVakw5YWZmVHJBUGdWNUJCcFkteWpTT0RDbjVwUFZCVk9tblp6WGRaNXlySmZmQng5X3hvdzFhMk1yYzdZRTktMHRnbVF2ZHRkRDYycjNWV1dVLWV4TndLdUt3U0psTUNpT3c1XzdQeGNzREx5OTBLWXdjVXhDQ0tkNExJTWZlZl8yQkU?oc=5)
 
-2. **菲律宾提高警察退休年龄至57岁**
-   - 马尼拉，菲律宾 — 一份参议院修正案旨在将菲律宾国家警察军官和非军官的强制退休年龄从56岁提高到57岁。
-   - 来源：Philstar.com（12-30 00:00） | 情绪：中性 | 主体：菲律宾 / PNP人员 / 退休年龄 | [原文](https://news.google.com/rss/articles/CBMiowFBVV95cUxOVHoxZG1IVEljOVZ6YWpleHJjbU9wdUtUc09UWWRTbHFNMlVvY3FOSXQxR1R6U1I2ZmhSTWYzZF9yRVBkUmZnMk5zZlhFZ2ExMVptTFgwZlpfLWgyb2JaRnNOVkI2bG5fbzNrTWFDQVFXUjVTRmdRRXlNNmtMSndpQ1V4OTB0el9FNkxKUDZTZXlFN215MTEwSlZTSkUyTVNnblJj0gGqAUFVX3lxTE9BNkZnbjJzR3dnckFmLWNvVnpiWjBnYmFQajhBYlpibjB0SlR4TzdMZW01b0xPbW14WnA0Qm9OS2NHRlViQTdFeU5uQ2xlOWpBT3JqTVBSQWdmSGREMkhiVjV5M25aX2VoQnV0MDlPc25ZNGRPcndFWWNwSXRZOF9peUswdEQyUzhNMUE0SS1ydmFpY1NIN21nTFdnMFNqbFhEQWEwRXJHbW1B?oc=5)
+2. **‘在这样的经济下’成为新流行语**
+   - ‘在这样的经济下’成为新流行语，反映了经济困境
+   - 来源：Rappler Business（12-30 17:29） | 情绪：偏空 | [原文](https://www.rappler.com/voices/thought-leaders/in-this-economy-how-meme-has-taken-new-meaning-philippines-2026/)
 
 3. **LRT-2优惠乘车计划惠及94.3万乘客**
    - 菲律宾政府的LRT-2优惠乘车计划今年已惠及94.3万名乘客，特别是在周末使通勤更加便宜和快捷。
@@ -89,15 +93,15 @@
    - 菲律宾总统马科斯在马拉卡南宫接见越南大使，庆祝两国建交50周年。
    - 来源：dzrh（12-30 02:15） | 情绪：偏多 | 主体：菲律宾 / 越南 / 马拉卡南宫 | [原文](https://www.dzrh.com.ph/post/philippines-vietnam-celebrate-50-years-of-diplomatic-relations)
 
-3. **马尼拉呼吁克制以缓解紧张局势**
+3. **东盟年末回顾：菲律宾与马来西亚边境冲突**
+   - 两国在2025年都对共同管理这一海域持开放态度，但截至2026年9月，马来西亚表示尚未达成最终协议，谈判仍在进行中。
+   - 来源：Eurasia Review（12-30 00:00） | 情绪：中性 | 主体：东盟 / 菲律宾 / 马来西亚 | [原文](https://www.eurasiareview.com/30122026-fractured-cohesion-asean-year-end-review-2026-analysis/)
+
+4. **马尼拉呼吁克制以缓解紧张局势**
    - ‘菲律宾呼吁所有相关方最大限度克制，避免进一步升级紧张局势，并通过对话和外交解决分歧，’外交部表示。
    - 来源：Daily Tribune（12-30 03:39） | 情绪：中性 | [原文](https://news.google.com/rss/articles/CBMihAFBVV95cUxOQ2JSVk9XYVhjamc0c3dNWENvYmxFMExVTzBqdTlKRDV3bjh0MWhfcEJNSXMxbHhUTURLZmp5YUpKZWFLelREbFdRN25IaWVJRjBocGhQUnVWcFRzWmVhMFUteV85blpyVmpRclM1UmxHdGRKTk1lcFVqc1V5ZkNlbXRBbGw?oc=5)
 
-4. **美国‘90英里’言论提醒**
-   - 中国媒体提醒菲律宾注意美国‘90英里’言论
-   - 来源：Global Times（12-30 16:48） | 情绪：中性 | 主体：美国 / 中国媒体 | [原文](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1lZTBPcTZQWFRKRFBmS1NNbU9PN1luWjJlMEZiZ0dEVWVXY3F6ZGp2c1JKckowcHRMWUppYUVzNWpEaFVKRVU4Q0pNY0NpUGZKajNOdnNqd2FDeDBYRFkzRmZR?oc=5)
-
-## 7. 军事：国防建设与防务安全（3 条）
+## 7. 军事：国防建设与防务安全（2 条）
 
 1. **菲律宾将扩大导弹防御系统** [高冲击候选]
    - 菲律宾计划在2027年前增强海上防御能力，扩大导弹防御系统。
@@ -106,7 +110,3 @@
 2. **印度向菲律宾提供防空系统和战斗机** [高冲击候选]
    - 印度向菲律宾提供Akash防空系统和Tejas战斗机，以深化防务合作。菲律宾大使确认印度提出这两项系统，但未宣布购买决定。
    - 来源：defencesecurityasia（12-30 10:30） | 情绪：中性 | 主体：印度 / 菲律宾 / Akash防空系统 | [原文](https://defencesecurityasia.com/en/india-akash-tejas-philippines-brahmos-defence/)
-
-3. **马尼拉‘鲁莽行动’加剧南海紧张**
-   - 报告称马尼拉在南海的行动加剧了地区紧张局势。
-   - 来源：China Daily Global Edition（12-30 07:20） | 情绪：偏空 | 主体：马尼拉 / 南海 | [原文](https://news.google.com/rss/articles/CBMiggFBVV95cUxQUzI2VnM5Q05HT0pzYllaYlQyUExCVW9EWGFTQkpFS3MwdHp6cGoycENhWUJCd0RHM0FRNUhHYW9aWUNLZWRZTnRhdGF5OEQ1UmMzNWR6a1BNRVVTOFJWbmd0LUFScVM3OUN0WkUyLWJmS05NampjbzdwMnV5VUlua1VR?oc=5)

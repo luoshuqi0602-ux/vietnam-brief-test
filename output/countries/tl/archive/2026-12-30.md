@@ -1,17 +1,21 @@
 # 东帝汶国别动态每日简报 (2026-12-30)
-> 更新时间：2026-12-30 20:01 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 17 条（高冲击候选 1 条）
+> 更新时间：2026-12-30 22:42 (UTC+8) | 模式：审校版 | 本期精选 18 条（高冲击候选 1 条）
 
-## 1. 政治：党政会议、政策、法治与治理（3 条）
+## 1. 政治：党政会议、政策、法治与治理（4 条）
 
-1. **东帝汶财政部长接任特别行政区行政长官**
+1. **东帝汶独立革命阵线党议员：强调国家发展**
+   - 东帝汶独立革命阵线党议员Boraluli强调团结的重要性，呼吁通过团结发展国家。这发生在12月30日纪念民族英雄日之前。
+   - 来源：Tatoli 葡文新闻（12-30 20:12） | 情绪：偏多 | 主体：Boraluli / FRETILIN / 东帝汶 | [原文](https://tatoli.tl/2026/12/30/boraluli-prinsipiu-luta-nain-sira-tenke-sai-baze-ba-dezenvolvimentu-nasional/)
+
+2. **东帝汶财政部长接任特别行政区行政长官**
    - 东帝汶财政部长Salvador da Cruz于2027年1月4日接任特别行政区行政长官一职，原职位将由合同制、临时制人员接替。
    - 来源：Tatoli 葡文新闻（12-30 16:21） | 情绪：中性 | 主体：Salvador da Cruz / 特别行政区行政长官 / 财政部长 | [原文](https://tatoli.tl/2026/12/30/salvador-da-cruz-sei-halo-ezersisiu-ba-funsionariu-oekusi-tuir-orsamentu-2027/)
 
-2. **东帝汶欧库西经济特区学生考试通过率创新高**
+3. **东帝汶欧库西经济特区学生考试通过率创新高**
    - 该结果得益于多语言教育计划（EMuLi）的投资，该计划的资金支持、教师培训和全国考试质量的提升取得了积极成果。
    - 来源：Tatoli 葡文新闻（12-30 15:26） | 情绪：偏多 | 主体：东帝汶 / 欧库西经济特区 / 学生考试 | [原文](https://tatoli.tl/2026/12/30/kaleidoskopiu-2026-estudante-3-014-iha-oekusi-aprovadu-ezame-nasional/)
 
-3. **比利时KU Leuven大学提供全额奖学金资助东帝汶学生攻读硕士课程**
+4. **比利时KU Leuven大学提供全额奖学金资助东帝汶学生攻读硕士课程**
    - 该奖学金面向东南亚地区杰出的研究生，支持他们在鲁汶大学攻读硕士课程或高级硕士课程（Advanced Master’s）。
    - 来源：Tatoli 葡文新闻（12-30 14:36） | 情绪：偏多 | 主体：KU Leuven / 东帝汶学生 | [原文](https://tatoli.tl/2026/12/30/universidade-ku-leuven-disponibiliza-bolsa-estudu-ba-timoroan-ho-apoiu-finanseiru-no-dispensa-propinas-kompletu/)
 

@@ -1,5 +1,5 @@
 # 老挝国别动态每日简报 (2026-12-30)
-> 更新时间：2026-12-30 19:55 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 15 条（高冲击候选 0 条）
+> 更新时间：2026-12-30 19:55 (UTC+8) | 模式：审校版 | 本期精选 15 条（高冲击候选 0 条）
 
 ## 2. 经济：发展、产业、财税、金融与贸易（8 条）
 
@@ -32,7 +32,7 @@
    - 来源：新华网（12-30 10:48） | 情绪：偏多 | 主体：玉溪 / 万象 | [原文](https://news.google.com/rss/articles/CBMiggFBVV95cUxNRnZua3diU0YwbkwyUnBJTUtwRlQySW9PM1hNU3NiN0hQbzFvb3Rudi1HcXNXaURUaWlsTUZHaTdlQUxZZU8wVnMyN1pMQTJRT0tOeWp5d014UktLT1lEUTg3YVFHU19SNktKeVRFeVBaeG85aFhVaHd0aVkzQnJzWXdn?oc=5)
 
 8. **南庆省寻找柬埔寨劳工**
-   - 南庆省因老挝延期，转向柬埔寨寻找农场工人。
+   - 南庆省知事朴秀炫与柬埔寨劳动与职业教育部长苏尔亨于周四签署了一份谅解备忘录，以确保为当地农场提供更可靠的劳动力供应。
    - 来源：Korea JoongAng Daily（12-30 12:13） | 情绪：中性 | 主体：南庆省 / 柬埔寨 | [原文](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNmFTbkhaVjgxUmJlOTFOeHJaNU01Wl9CdFdsMXVNdnYtOUVvZ0ZwbWVjSWEwOEVnZENLMHFKYTVpaXFnUXQzbi1KYlNkUkpyNnlhdVBkQm5lNlVCd2dqUVV3ZlMxU1o2SnBGeVBBUUJPc2RYaWN6U0RoTnJpVG5PSFMtWnZtS2t6TDRYdEZ2M3pKLVdhMldlRG9VZ0JaOVNNUTJRd3VhS0phR2tsVlFyUllBSUZ1aVU4S0Rr?oc=5)
 
 ## 4. 社会：教育、医疗、民生与公共安全（3 条）
@@ -56,7 +56,7 @@
    - 来源：The Malaysian Reserve（12-30 16:56） | 情绪：偏多 | 主体：中国西南地区 / 老挝 | [原文](https://news.google.com/rss/articles/CBMi8AFBVV95cUxORzF2cG9sZGVfYm4zbllmMldnNFJUYmsyeDMzTlpibHcyS3BRa25JbnlVMm1wdTlDbm1Cc2tON1RsTnRSdXUzWGRQVTdWV0E0T3FxMVdpUlJJYTVBRE9BWExsOUZaQk9zeTNHX1E3Wm5MV0x3TXVManZoYWpQR1ZMdS1PWkVUQ0FPQ2FkMW5GZDlkWVdjUWw2eWlBVEd5MENyNTYyUzNNS2Jnc1BGNkR5YWFpYkNPSk1KQTBrUWUzZlBFTy1vbV9xWG9Ra2pqZHp1RXF6M3RZR1B6RElrdXJoS3A5MXdWeHp0c25hRzVyWHM?oc=5)
 
 2. **老挝与中国的双边合作进一步深化**
-   - 会议在第五次湄公河-澜沧江合作领导人会议期间举行，这是宋赛·西潘敦担任总理以来首次会面。
+   - 澜沧江-湄公河四国老挝、中国、缅甸和泰国于2026年纪念联合巡逻15周年，强调了水道安全、跨境合作以及打击跨国犯罪的努力取得的进展。
    - 来源：ຂ່າວສານປະເທດລາວ（12-30 09:04） | 情绪：偏多 | 主体：老挝 / 中国 | [原文](https://news.google.com/rss/articles/CBMiVkFVX3lxTE55ZG1mdlFiTGhYRVBLOTRSV2ZYV2duZXJSYnRETFBCMTRiRWtfQVVrc3dCcGRrMDRzc20wNk9fU1NJVnFjd29QbHhoOHhacEYtbHM4OS1B?oc=5)
 
 3. **越南老挝加强媒体协调**
