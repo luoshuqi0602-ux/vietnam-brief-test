@@ -1,5 +1,5 @@
 # 越南国别动态每日简报 (2026-12-31)
-> 更新时间：2026-12-31 20:13 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 3 条）
+> 更新时间：2026-12-31 20:13 (UTC+8) | 模式：审校版 | 本期精选 24 条（高冲击候选 3 条）
 
 ## 1. 政治：党政会议、政策、法治与治理（5 条）
 
@@ -104,7 +104,7 @@
 ## 7. 军事：国防建设与防务安全（2 条）
 
 1. **中国在南海新建军事跑道，基地靠近越南** [高冲击候选]
-   - 中国在南海新建军事跑道，基地靠近越南，可能对越南构成军事威胁。
+   - 英国报纸《卫报》周三（12月30日）报道，中国正在帕拉塞尔群岛的海鸥礁建设一条长约3公里的跑道，距离越南海岸不到320公里。
    - 来源：VOCO News（12-31 12:28） | 情绪：偏空 | 主体：中国 / 越南 / 南海 | [原文](https://news.google.com/rss/articles/CBMie0FVX3lxTFBzeTQ3enJpNDlnM2xJTUxKM3lmLVNualo4dVZ5U1YtdlFZZkZrVVhJcGV6dVBjcU91QzA1YnJ4MkY2N0REMjRqYWhhaDdROVJ0X3dxeW9JeTR1UkdEN0JIY0NVaDlNZ2UwQzZkMUNtYmZnWS1IbW9jTXBvMA?oc=5)
 
 2. **越南VT-H1直升机首飞，推进国防自给自足**

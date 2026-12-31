@@ -1,5 +1,5 @@
 # 老挝国别动态每日简报 (2026-12-31)
-> 更新时间：2026-12-31 20:16 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 16 条（高冲击候选 0 条）
+> 更新时间：2026-12-31 20:16 (UTC+8) | 模式：审校版 | 本期精选 16 条（高冲击候选 0 条）
 
 ## 1. 政治：党政会议、政策、法治与治理（1 条）
 
@@ -46,7 +46,7 @@
 ## 4. 社会：教育、医疗、民生与公共安全（3 条）
 
 1. **万象启动常态化公益普法活动**
-   - 老挝中资企业公益普法活动在万象启动
+   - 老挝作为共建“一带一路”国家，正通过中老铁路、边境口岸和跨境合作等平台持续推进普法常态化。
    - 来源：China Daily（12-31 12:44） | 情绪：偏多 | 主体：老挝中资企业 / 万象 | [原文](https://news.google.com/rss/articles/CBMifEFVX3lxTE92ZlU3TUlEdkR0YVpXZ25XOWI5elZHMzFNZ1d4dzlKRXRmRE9iQ1lMQWxFNUpaR1Qxejl6T3gwa2NkVlp0X0IzRzVSYklEamFDUHNyT05LY1VkR2Z2Sk1XN1FvcDNPN21xVDhTb3ZHWG4zXzdmRHhRUnNXNVA?oc=5)
 
 2. **老中医院向万象10个救援单位捐赠急救设备**

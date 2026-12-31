@@ -1,5 +1,5 @@
 # 马来西亚国别动态每日简报 (2026-12-31)
-> 更新时间：2026-12-31 20:09 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 22 条（高冲击候选 1 条）
+> 更新时间：2026-12-31 20:09 (UTC+8) | 模式：审校版 | 本期精选 22 条（高冲击候选 1 条）
 
 ## 1. 政治：党政会议、政策、法治与治理（7 条）
 
@@ -88,7 +88,7 @@
 ## 6. 对外外交：国际交往与双多边合作（3 条）
 
 1. **马来西亚将深化在南亚的影响力**
-   - 马来西亚计划在2027年进一步扩大在南亚的影响力。
+   - 预计 2027 年这一势头将继续，马来西亚将致力于巩固现有伙伴关系并开拓新的合作途径，特别是与印度、孟加拉国和巴基斯坦的合作。
    - 来源：Sarawak Tribune（12-31 10:42） | 情绪：中性 | 主体：马来西亚 | [原文](https://news.google.com/rss/articles/CBMilAFBVV95cUxQMG40b2h3QVg0UU45dFpNM2thMV96aTZxQ1V2aVo0MEVMVHF1RExwbm8xWXJ5MWpYT3h1RTRRSEZwd3N5WUhqakdKYjg4QWhsekljblF3Nk8xUDItVVJXYWJVSWgtNWw3VnJJaVpQbGFSWldMbVNxLTBBdldZdG16Y2hfVTZOMjhZaVBINDBqc2drSjNE?oc=5)
 
 2. **马来西亚扩大国际航空网络，首开大阪-槟城包机航班**

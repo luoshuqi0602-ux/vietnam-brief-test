@@ -1,7 +1,7 @@
 # 东帝汶国别动态每日简报 (2026-12-31)
-> 更新时间：2026-12-31 20:19 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 13 条（高冲击候选 0 条）
+> 更新时间：2026-12-31 22:52 (UTC+8) | 模式：审校版 | 本期精选 16 条（高冲击候选 0 条）
 
-## 1. 政治：党政会议、政策、法治与治理（3 条）
+## 1. 政治：党政会议、政策、法治与治理（4 条）
 
 1. **东帝汶特别行政区行政首长向总统提交年度报告**
    - 东帝汶特别行政区行政首长Régio da Cruz Salu于12月31日15:35正式向总统Salvador da Cruz提交年度报告，报告将在当天24:00前完成。
@@ -15,6 +15,10 @@
    - 若泽·洛巴托认为东帝汶独立政治意义重大，强调继续为民族自由而斗争，特别是在教育、知识和国家发展方面。
    - 来源：Tatoli 葡文新闻（12-31 15:47） | 情绪：偏多 | 主体：José Lobato / Nicolau dos Reis Lobato / José Ramos-Horta | [原文](https://tatoli.tl/2026/12/31/jose-lobato-independensia-politika-sai-pontu-hahu-ba-luta-konkista-independensia-ekonomika/)
 
+4. **东帝汶总理讲话：时间的流逝与季节的变化**
+   - 东帝汶总理讲话中提到时间的流逝与季节的变化，暗示着东帝汶社会和政治的变迁。
+   - 来源：Tatoli 葡文新闻（12-31 20:35） | 情绪：中性 | 主体：东帝汶总理 | [原文](https://tatoli.tl/2026/12/31/adora-o-nia-tempu-iha-tempu-atu-lees-iha-tempu-atu-suku/)
+
 ## 2. 经济：发展、产业、财税、金融与贸易（2 条）
 
 1. **Finder Energy 选择东帝汶系泊团队**
@@ -24,6 +28,12 @@
 2. **东帝汶海关授予官方报关员资格**
    - 东帝汶财政部授予东帝汶官方报关员资格，海关负责人对这一决定表示赞赏。
    - 来源：Tatoli 葡文新闻（12-31 16:58） | 情绪：偏多 | 主体：Autoridade Aduaneira / Despaxante Aduaneira Ofisiál Timor-Leste / Regina de Jesus Sousa | [原文](https://tatoli.tl/2026/12/31/autoridade-aduaneira-atribui-sertifikadu-ba-despaxante-aduaneira-ofisial-timor-leste/)
+
+## 3. 文化：文旅、文艺、非遗与体育（1 条）
+
+1. **东帝汶牧师在圣诞节感恩弥撒中感谢耶稣**
+   - 东帝汶牧师António Martins Abad-Santos在圣诞节感恩弥撒中感谢耶稣，并表示将在2027年继续感谢耶稣。
+   - 来源：Tatoli 葡文新闻（12-31 22:06） | 情绪：偏多 | 主体：António Martins Abad-Santos / 耶稣 | [原文](https://tatoli.tl/2026/12/31/tinan-foun-sai-oportunidade-atu-hametin-no-hafoun-fiar-iha-jezus-pe-bong/)
 
 ## 4. 社会：教育、医疗、民生与公共安全（7 条）
 
@@ -55,8 +65,12 @@
    - 东帝汶性别平等秘书处继续推进性别平等政策，包括社会包容和女性赋权，但性别歧视、父权制思维和文化障碍仍是实现性别平等的障碍。
    - 来源：Tatoli 葡文新闻（12-31 13:33） | 情绪：偏多 | 主体：性别平等秘书处 / Elvina Sousa Carvalho | [原文](https://tatoli.tl/2026/12/31/kaleidoskopiu-2026-sei-avansa-igualdade-jeneru-maibe-diskriminasaun-no-mentalidade-patriarkal-kontinua-sai-dezafiu/)
 
-## 6. 对外外交：国际交往与双多边合作（1 条）
+## 6. 对外外交：国际交往与双多边合作（2 条）
 
-1. **东帝汶驻古巴大使馆筹备中**
+1. **澳大利亚推动2006年东帝汶军事行动领导权**
+   - 东帝汶内阁文件显示，澳大利亚在2006年东帝汶军事行动中推动了领导权的争夺。
+   - 来源：The Guardian（12-31 21:05） | 情绪：中性 | 主体：澳大利亚 / 东帝汶 | [原文](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMmFjMXhjNS1jbUQ1RS1mWnhaLVJwcXBvcWI4eV9DRUZucllSVGhwY1RPV24xRl95dG0xWThONlA2UGRnc1BvSl9tVGU0bUNsdmtZTzNnMjdoMl9acU5sODd5RkRZNHkzOS0zRVV5M1dJV0VZbGR6bG11YWc3N01ySjVxZGZ4WURkMllVNE5KMlFJcGIyQWdzTko1VDN6OGZrMmNjbHo3eE8?oc=5)
+
+2. **东帝汶驻古巴大使馆筹备中**
    - “尽管我们正在努力筹备，但目前仍处于早期阶段，我们尚未正式启用大使馆。
    - 来源：Tatoli 葡文新闻（12-31 13:36） | 情绪：中性 | 主体：东帝汶驻古巴大使馆 / Nívio Leite Magalhães | [原文](https://tatoli.tl/2026/12/31/embaixada-timor-leste-iha-kuba-hahu-haruka-fila-timoroan-nain-sanulu/)
