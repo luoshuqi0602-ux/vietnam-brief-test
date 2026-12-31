@@ -3,22 +3,24 @@
   "country_zh": "缅甸",
   "level": "degraded",
   "level_label": "⚠️ 部分异常",
-  "message": "1 个信源抓取失败（Myanmar Now）；未抓到通过初筛的当日稿件",
+  "message": "1 个信源抓取失败（稀土、边贸与能源通道（Bing））",
   "sources_recovered": [],
-  "today_candidates_before_dedup": 0,
-  "checked_at": "2026-12-31T01:36:11+08:00",
+  "today_candidates_before_dedup": 42,
+  "checked_at": "2026-12-31T15:31:05+08:00",
   "sources_total": 15,
   "sources_failed": [
     {
-      "name": "Myanmar Now",
-      "error": "HTTPError: HTTP Error 403: Forbidden"
+      "name": "稀土、边贸与能源通道（Bing）",
+      "error": "ParseError: not well-formed (invalid token): line 1, column 41"
     }
   ],
   "sources_empty": [],
-  "curated_count": 0,
+  "curated_count": 9,
   "ai_enabled": true,
-  "ai_processed_this_run": 23,
+  "ai_processed_this_run": 40,
   "fx_ok": true,
-  "excluded_publisher_dates": {},
+  "excluded_publisher_dates": {
+    "47721e7763e34523": "2026-12-31T18:20:00+08:00"
+  },
   "selection_changes": []
 }

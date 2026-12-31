@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T01:35:56.152217+08:00",
-  "batch_id": "52801598000-1",
+  "generated_at": "2026-12-31T15:30:53.184797+08:00",
+  "batch_id": "52919953330-1",
   "country": {
     "code": "mm",
     "flag": "🇲🇲",
@@ -36,13 +36,13 @@
       "id": "myanmar_now_en",
       "name": "Myanmar Now",
       "lang": "en",
-      "count": 0,
-      "error": "HTTPError: HTTP Error 403: Forbidden",
-      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "count": 10,
+      "error": null,
+      "primary_error": null,
       "actual_source": "Myanmar Now",
       "used_fallback": false,
       "today_count": 0,
-      "latest_date": ""
+      "latest_date": "2026-12-30"
     },
     {
       "id": "rfa_mm",
@@ -65,8 +65,8 @@
       "primary_error": null,
       "actual_source": "中文缅甸政经快讯",
       "used_fallback": false,
-      "today_count": 0,
-      "latest_date": "2026-12-30"
+      "today_count": 3,
+      "latest_date": "2026-12-31"
     },
     {
       "id": "irrawaddy_en",
@@ -77,14 +77,14 @@
       "primary_error": null,
       "actual_source": "伊洛瓦底报 The Irrawaddy",
       "used_fallback": false,
-      "today_count": 0,
-      "latest_date": "2026-12-30"
+      "today_count": 1,
+      "latest_date": "2026-12-31"
     },
     {
       "id": "gnews_en_intl",
       "name": "国际外媒缅甸政经",
       "lang": "en",
-      "count": 2,
+      "count": 1,
       "error": null,
       "primary_error": null,
       "actual_source": "国际外媒缅甸政经",
@@ -96,13 +96,13 @@
       "id": "bing_policy",
       "name": "外汇管制与金融政策（Bing）",
       "lang": "en",
-      "count": 5,
+      "count": 6,
       "error": null,
       "primary_error": null,
       "actual_source": "外汇管制与金融政策（Bing）",
       "used_fallback": false,
-      "today_count": 0,
-      "latest_date": "2026-12-30"
+      "today_count": 1,
+      "latest_date": "2026-12-31"
     },
     {
       "id": "bing_macro",
@@ -113,32 +113,32 @@
       "primary_error": null,
       "actual_source": "宏观、通胀与缅元市场（Bing）",
       "used_fallback": false,
-      "today_count": 0,
-      "latest_date": "2026-12-30"
+      "today_count": 4,
+      "latest_date": "2026-12-31"
     },
     {
       "id": "bing_politics",
       "name": "政局、大选与冲突治理（Bing）",
       "lang": "en",
-      "count": 6,
+      "count": 4,
       "error": null,
       "primary_error": null,
       "actual_source": "政局、大选与冲突治理（Bing）",
       "used_fallback": false,
-      "today_count": 0,
-      "latest_date": "2026-12-30"
+      "today_count": 2,
+      "latest_date": "2026-12-31"
     },
     {
       "id": "bing_trade",
       "name": "稀土、边贸与能源通道（Bing）",
       "lang": "en",
-      "count": 12,
-      "error": null,
-      "primary_error": null,
+      "count": 0,
+      "error": "ParseError: not well-formed (invalid token): line 1, column 41",
+      "primary_error": "ParseError: not well-formed (invalid token): line 1, column 41",
       "actual_source": "稀土、边贸与能源通道（Bing）",
       "used_fallback": false,
       "today_count": 0,
-      "latest_date": "2026-12-30"
+      "latest_date": ""
     },
     {
       "id": "gnews_en_country_7dim",
@@ -149,14 +149,14 @@
       "primary_error": null,
       "actual_source": "缅甸外交防务与社会生态动态",
       "used_fallback": false,
-      "today_count": 0,
-      "latest_date": "2026-12-30"
+      "today_count": 16,
+      "latest_date": "2026-12-31"
     },
     {
       "id": "gnews_en_policy",
       "name": "缅甸央行与制裁线索",
       "lang": "en",
-      "count": 9,
+      "count": 2,
       "error": null,
       "primary_error": null,
       "actual_source": "缅甸央行与制裁线索",
@@ -173,26 +173,26 @@
       "primary_error": null,
       "actual_source": "缅甸稀土、能源与边贸",
       "used_fallback": false,
-      "today_count": 0,
-      "latest_date": "2026-12-30"
+      "today_count": 13,
+      "latest_date": "2026-12-31"
     },
     {
       "id": "bing_official",
       "name": "缅甸金融与监管（CBM/FATF/制裁）",
       "lang": "en",
-      "count": 8,
+      "count": 7,
       "error": null,
       "primary_error": null,
       "actual_source": "缅甸金融与监管（CBM/FATF/制裁）",
       "used_fallback": false,
-      "today_count": 0,
-      "latest_date": "2026-12-30"
+      "today_count": 2,
+      "latest_date": "2026-12-31"
     },
     {
       "id": "bing_credit",
       "name": "银行流动性与企业信用（Bing）",
       "lang": "en",
-      "count": 7,
+      "count": 3,
       "error": null,
       "primary_error": null,
       "actual_source": "银行流动性与企业信用（Bing）",
@@ -203,55 +203,564 @@
   ],
   "fx": {
     "snap_date": "2026-12-31",
-    "as_of": "2026-12-30 00:02 UTC",
+    "as_of": "2026-12-31 00:02 UTC",
     "source": "OpenER",
     "currency": "MMK",
     "items": [
       {
         "snap_date": "2026-12-31",
         "source": "OpenER",
-        "as_of": "2026-12-30 00:02 UTC",
+        "as_of": "2026-12-31 00:02 UTC",
         "code": "USD",
-        "buy": 2099.388363,
-        "transfer": 2099.388363,
-        "sell": 2099.388363,
-        "chg_pct": 0.0
+        "buy": 2100.692551,
+        "transfer": 2100.692551,
+        "sell": 2100.692551,
+        "chg_pct": 0.062122283946377546
       },
       {
         "snap_date": "2026-12-31",
         "source": "OpenER",
-        "as_of": "2026-12-30 00:02 UTC",
+        "as_of": "2026-12-31 00:02 UTC",
         "code": "CNY",
-        "buy": 314.176412,
-        "transfer": 314.176412,
-        "sell": 314.176412,
-        "chg_pct": 0.0
+        "buy": 314.691448,
+        "transfer": 314.691448,
+        "sell": 314.691448,
+        "chg_pct": 0.16393210321593216
       },
       {
         "snap_date": "2026-12-31",
         "source": "OpenER",
-        "as_of": "2026-12-30 00:02 UTC",
+        "as_of": "2026-12-31 00:02 UTC",
         "code": "EUR",
-        "buy": 2236.03706,
-        "transfer": 2236.03706,
-        "sell": 2236.03706,
-        "chg_pct": 0.0
+        "buy": 2227.416986,
+        "transfer": 2227.416986,
+        "sell": 2227.416986,
+        "chg_pct": -0.38550675899798953
       },
       {
         "snap_date": "2026-12-31",
         "source": "OpenER",
-        "as_of": "2026-12-30 00:02 UTC",
+        "as_of": "2026-12-31 00:02 UTC",
         "code": "JPY",
-        "buy": 12.905059,
-        "transfer": 12.905059,
-        "sell": 12.905059,
-        "chg_pct": 0.0
+        "buy": 12.930435,
+        "transfer": 12.930435,
+        "sell": 12.930435,
+        "chg_pct": 0.1966360634228764
       }
     ]
   },
-  "curated_count": 0,
+  "curated_count": 9,
   "high_shocks": 0,
-  "archive_count": 1103,
+  "archive_count": 1133,
   "pdf": "briefing_latest.pdf",
-  "articles": []
+  "articles": [
+    {
+      "id": "dd7f5cc4624a3b93",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOX3ZsbW1GWDNpRlg1QmMtZENMdmVXM3haQlRmUGZnY0ViVS1TVWo0UVVqcU9renFzT3JtUHpKRXFJNUFwQTBFVkRHLTcyUFJxYnlOZDhqQjdlQVJBWXJTaXo2ZnpFUDZ5T0Z3TVh0MmFzcmhVRXlNaTJid2hDNlVkVjRnZ1pTbGtvRjRLeEdOSTBKa01OUXRXb2FwbVAzejJKSG54dG5GTjNOUDNmV3RCZWxB?oc=5",
+      "source_id": "gnews_en_country_7dim",
+      "source_name": "elevenmyanmar.com",
+      "lang": "en",
+      "raw_title": "Myanmar Military Recaptures Strategic Town of Kyindwe and Key Highway",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-31T04:54:15+00:00",
+      "fetched_at": "2026-12-31T07:26:25.768048+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "military",
+      "title": "缅甸军方重新占领Kyindwe镇和关键公路",
+      "summary": "",
+      "importance": 4,
+      "tags_json": "[\"缅甸军方\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"缅甸军方\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "https://elevenmyanmar.com/news/myanmar-military-recaptures-strategic-town-of-kyindwe-and-key-highway?language=en",
+      "body_zh": "",
+      "tags": [
+        "缅甸军方"
+      ],
+      "entities": [
+        "缅甸军方"
+      ],
+      "detail_points": [],
+      "direct_url": "https://elevenmyanmar.com/news/myanmar-military-recaptures-strategic-town-of-kyindwe-and-key-highway?language=en",
+      "related_sources": [
+        {
+          "source_name": "elevenmyanmar.com",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOX3ZsbW1GWDNpRlg1QmMtZENMdmVXM3haQlRmUGZnY0ViVS1TVWo0UVVqcU9renFzT3JtUHpKRXFJNUFwQTBFVkRHLTcyUFJxYnlOZDhqQjdlQVJBWXJTaXo2ZnpFUDZ5T0Z3TVh0MmFzcmhVRXlNaTJid2hDNlVkVjRnZ1pTbGtvRjRLeEdOSTBKa01OUXRXb2FwbVAzejJKSG54dG5GTjNOUDNmV3RCZWxB?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "dd7f5cc4624a3b93"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "d9265bbcee0bcc4d",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaXNjbjZaZUJUdlQxM1Y4bWVVdnZsenNvTEd4cl9leFRNeU1UNG1QWmJQX3pqMHJERFl4TTllS0N5RlJUcTJLdFVhc2luc2EyV3p1c1owNm5GZXRmV20tekR3Q1RWbEdieDZkY09pc3lFOGh4TEU4LVZlWjA3X1FxMC00YmhSUXg5YlhZSGhNbHg5YlpTMXhKbnlhZnRuQlo2UzNJOXlGekNJcER4cW5DeWIyVGdMN1N6aU5WRjVITEdJRUU4QUhsdmNxRVR1VWM?oc=5",
+      "source_id": "gnews_en_trade",
+      "source_name": "elevenmyanmar.com",
+      "lang": "en",
+      "raw_title": "Chinese Premier Reaffirms Support for Myanmar’s Sovereignty and Self-Defense in Guilin Talks",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-31T04:54:10+00:00",
+      "fetched_at": "2026-12-31T07:26:25.768048+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "diplomacy",
+      "title": "中国总理重申支持缅甸主权和自卫",
+      "summary": "",
+      "importance": 4,
+      "tags_json": "[\"中国总理\", \"缅甸\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.5,
+      "policy_flag": true,
+      "entities_json": "[\"中国总理\", \"缅甸\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "https://elevenmyanmar.com/news/chinese-premier-reaffirms-support-for-myanmars-sovereignty-and-self-defense-in-guilin-talks?language=en",
+      "body_zh": "",
+      "tags": [
+        "中国总理",
+        "缅甸"
+      ],
+      "entities": [
+        "中国总理",
+        "缅甸"
+      ],
+      "detail_points": [],
+      "direct_url": "https://elevenmyanmar.com/news/chinese-premier-reaffirms-support-for-myanmars-sovereignty-and-self-defense-in-guilin-talks?language=en",
+      "related_sources": [
+        {
+          "source_name": "elevenmyanmar.com",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaXNjbjZaZUJUdlQxM1Y4bWVVdnZsenNvTEd4cl9leFRNeU1UNG1QWmJQX3pqMHJERFl4TTllS0N5RlJUcTJLdFVhc2luc2EyV3p1c1owNm5GZXRmV20tekR3Q1RWbEdieDZkY09pc3lFOGh4TEU4LVZlWjA3X1FxMC00YmhSUXg5YlhZSGhNbHg5YlpTMXhKbnlhZnRuQlo2UzNJOXlGekNJcER4cW5DeWIyVGdMN1N6aU5WRjVITEdJRUU4QUhsdmNxRVR1VWM?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "d9265bbcee0bcc4d"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "1c3071c91537dadd",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9meEJsSUNnbXEtS0xXdlBVSXFfRl91SHhLem5GV0k0MXpVRllZbXBFbFc1amZFLWVEM2JFYmtpdW5lTFQ4VV9QUzNMekNrazRSYlJsZ1hTZmwySC1xekd3MWpwOEh2ZEtfQXpRU09Obw?oc=5",
+      "source_id": "gnews_zh_finance",
+      "source_name": "Sin Chew Daily",
+      "lang": "zh",
+      "raw_title": "香港特首会晤敏昂莱 倡合作跨境打诈 - 国际 - 即时国际",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-31T04:15:57+00:00",
+      "fetched_at": "2026-12-31T07:26:25.768048+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "diplomacy",
+      "title": "香港特首会晤敏昂莱，倡跨境打击诈骗",
+      "summary": "",
+      "importance": 4,
+      "tags_json": "[\"香港特首\", \"敏昂莱\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.4,
+      "policy_flag": true,
+      "entities_json": "[\"香港特首\", \"敏昂莱\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "https://www.sinchew.com.my/news/20261231/international/8250173",
+      "body_zh": "",
+      "tags": [
+        "香港特首",
+        "敏昂莱"
+      ],
+      "entities": [
+        "香港特首",
+        "敏昂莱"
+      ],
+      "detail_points": [],
+      "direct_url": "https://www.sinchew.com.my/news/20261231/international/8250173",
+      "related_sources": [
+        {
+          "source_name": "Sin Chew Daily",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9meEJsSUNnbXEtS0xXdlBVSXFfRl91SHhLem5GV0k0MXpVRllZbXBFbFc1amZFLWVEM2JFYmtpdW5lTFQ4VV9QUzNMekNrazRSYlJsZ1hTZmwySC1xekd3MWpwOEh2ZEtfQXpRU09Obw?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "1c3071c91537dadd"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "de57c768b78e69cc",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZW5tUXlMdWtMeVRPWUJWWXMtakVmWUp3QUNXYjBadnNISVdIVm9EdUlRSlB1Y2xrQ3lvb1NpRnRRQnpzUXdDTUM2T0hIVzB3ZV9kZ0dUN0JwSUstLXpMVWpPQm5kTDA3N1Ayc1dSX1hFTHZvWDJDcXlpNjkzRzRpZVNRY1hZSkFzV0ZjTGIzS2hOa2tna2kxUmNpYUdYc19CVDhKSEx0WlBkRzhib2JtVmE1VmpfZw?oc=5",
+      "source_id": "gnews_en_trade",
+      "source_name": "Myanmar International TV",
+      "lang": "en",
+      "raw_title": "Trade and Investment Opportunities: Myanmar–Hong Kong Business Dialogue 2026",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-31T02:38:05+00:00",
+      "fetched_at": "2026-12-31T07:26:25.768048+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "缅甸–香港商务对话2026贸易与投资机会",
+      "summary": "缅甸与香港将就贸易与投资机会进行对话。",
+      "importance": 4,
+      "tags_json": "[\"缅甸\", \"香港\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.5,
+      "policy_flag": true,
+      "entities_json": "[\"缅甸\", \"香港\"]",
+      "first_shown_date": null,
+      "body_text": "The “Myanmar–Hong Kong Business Dialogue 2026” was held at the Island Shangri-La Hotel in Hong Kong on Wednesday, with the attendance of President U Min Aung Hlaing.\n\nThe event aimed to strengthen friendship and economic relations between Myanmar and Hong Kong, explore opportunities for bilateral trade and investment, and promote long-term cooperation among business communities. During the dialogue, the President discussed ways to boost trade and investment between the two sides. UMFCCI Chairman U Aye Win delivered the welcome remarks, while Hong Kong Chief Secretary for Administration Mr Chan Kwok-ki highlighted growing economic ties between the two sides.\n\nHe said bilateral trade reached 293.4 million US dollars last year and encouraged stronger cooperation in trade, investment, technology and business services, including access to international and mainland Chinese markets. President U Min Aung Hlaing said bilateral trade reached 103.867 million US dollars from April to November of the 2026–2027 fiscal year, with Myanmar exporting 102.158 million US dollars’ worth of goods to Hong Kong. The President highlighted investment opportunities in agriculture, manufacturing, energy, tourism, infrastructure, logistics and digital technology.\n\nHe also invited Hong Kong investors to participate in Myanmar’s Special Economic Zones, including Thilawa, Dawei and Kyaukphyu. He noted that Myanmar's natural resources, human resources and strategic location offer significant investment potential, while Hong Kong has strengths in electronics, telecommunications, financial services and infrastructure development. He encouraged both sides to combine their strengths through technology cooperation and long-term business partnerships, inviting Hong Kong investors and technology companies to invest in Myanmar and jointly pursue future development opportunities.\n\nHe also said both sides were discussing a MoU on investment promotion to further strengthen economic ties. Hong Kong business representatives also discussed potential investment and cooperation opportunities in Myanmar, covering trade payments, skilled labour, urban environmental management, electricity generation and distribution, power infrastructure, digital transformation, public services and improving living standards.\n\nThey also raised questions about market access, legal protections and investment opportunities. In response, President U Min Aung Hlaing said relevant authorities will continue discussions and provide necessary information. He encouraged Hong Kong investors to meet with the responsible departments and explore investment opportunities, reaffirming the government’s commitment to strengthening economic cooperation and investment ties with Hong Kong.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "https://www.myanmaritv.com/news/trade-and-investment-opportunities-myanmar%E2%80%93hong-kong-business-dialogue-2026",
+      "body_zh": "“缅甸–香港商务对话2026”于周三在香港岛香格里拉大酒店举行，缅甸国家管理委员会主席乌敏昂拉赫出席了此次活动。\n\n此次活动旨在加强缅甸与香港之间的友谊和经济关系，探索双边贸易和投资机会，并促进商业社区的长期合作。在对话中，主席讨论了如何促进双方的贸易和投资。缅甸联邦商会主席吴埃温致欢迎辞，香港行政长官陈国基则强调了双方日益增长的经济联系。\n\n陈国基表示，去年双边贸易额达到2.934亿美元，并鼓励在贸易、投资、技术和商业服务方面加强合作，包括进入国际市场和中国大陆市场。缅甸国家管理委员会主席乌敏昂拉赫表示，在2026-2027财年4月至11月期间，双边贸易额达到1.03867亿美元，其中缅甸向香港出口了价值1.02158亿美元的商品。主席强调了农业、制造业、能源、旅游业、基础设施、物流和数字技术领域的投资机会，并邀请香港投资者参与缅甸的特殊经济区，包括实兑、达威和皎漂港。他指出，缅甸的自然资源、人力资源和战略位置提供了巨大的投资潜力，而香港在电子、电信、金融服务和基础设施发展方面具有优势。他鼓励双方通过技术合作和长期商业伙伴关系相结合，邀请香港投资者和技术公司投资缅甸并共同追求未来发展机会。\n\n他还表示，双方正在讨论一项关于投资促进的谅解备忘录，以进一步加强经济联系。香港商业代表还讨论了在缅甸的投资和合作机会，包括贸易支付、技能劳动力、城市环境管理、电力生产和分配、电力基础设施、数字化转型、公共服务和提高生活水平。\n\n他们还提出了市场准入、法律保护和投资机会的问题。对此，缅甸国家管理委员会主席乌敏昂拉赫表示，相关部门将继续讨论并提供必要信息。他鼓励香港投资者与相关部门会面并探索投资机会，重申政府加强与香港的经济合作和投资联系的承诺。",
+      "tags": [
+        "缅甸",
+        "香港"
+      ],
+      "entities": [
+        "缅甸",
+        "香港"
+      ],
+      "detail_points": [
+        "缅甸总统敏昂莱出席了“缅甸-香港商务对话2026”，讨论了贸易和投资机会。",
+        "双边贸易去年达到293.4百万美元，缅甸对香港出口102.158百万美元。",
+        "香港官员鼓励加强贸易、投资、技术和商务服务合作。",
+        "双方讨论了投资促进谅解备忘录，以进一步加强经济联系。"
+      ],
+      "direct_url": "https://www.myanmaritv.com/news/trade-and-investment-opportunities-myanmar%E2%80%93hong-kong-business-dialogue-2026",
+      "related_sources": [
+        {
+          "source_name": "Myanmar International TV",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZW5tUXlMdWtMeVRPWUJWWXMtakVmWUp3QUNXYjBadnNISVdIVm9EdUlRSlB1Y2xrQ3lvb1NpRnRRQnpzUXdDTUM2T0hIVzB3ZV9kZ0dUN0JwSUstLXpMVWpPQm5kTDA3N1Ayc1dSX1hFTHZvWDJDcXlpNjkzRzRpZVNRY1hZSkFzV0ZjTGIzS2hOa2tna2kxUmNpYUdYc19CVDhKSEx0WlBkRzhib2JtVmE1VmpfZw?oc=5"
+        },
+        {
+          "source_name": "Global New Light Of Myanmar",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZTVsdzBjdVl0ODN5SGdXLS1vMTFTc0Rzci1Sejh0UXQ1Y2g4YjVqZ2Q2NElsc2VOUjdIR0hhZl9oUUo4VU8xZXQtYklQZWgyY0hhdHFpb2lFa0YzekhLNXI5cW5Tb09ZalVKa0xsS0hNS21lQXo0eHNJTlNFRTA4Zm1xLVhwS1lMcFktWFJQT1JDMkZxRnVhWDJ6ZWxaaTJYd2c?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "merged_ids": [
+        "de57c768b78e69cc",
+        "dbacfa00addadeb4"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "5c4aaa3ecc429959",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMDdQVENJV0dMSDQtRl9SNGNQTndYY1NZcExFOUNreVhueHJmZFkzb2RhbjRLbEd1bFRsS3JwdFZHbzF6QWdFcVVRSEt6N2ZyS0ZRY01EcnE0VndEaF9uLUFaRi13ZG9TVFJSZ3ZSTXM5M2tZX1hQTVBLNFBRbV9XUlRUYWRUUDdUWl8xRE5zX0hDMElLbUg3VVdn?oc=5",
+      "source_id": "gnews_en_trade",
+      "source_name": "Global New Light Of Myanmar",
+      "lang": "en",
+      "raw_title": "Myanmar prepares to resume duty-free maize exports to Thailand in Feb",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-30T22:30:43+00:00",
+      "fetched_at": "2026-12-31T07:26:25.768048+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "缅甸计划于2月恢复对泰国的免关税玉米出口",
+      "summary": "据缅甸玉米贸易商称，他们正在囤积库存，准备从2027年2月1日起恢复对邻国泰国的免关税玉米出口。",
+      "importance": 4,
+      "tags_json": "[\"缅甸\", \"泰国\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"缅甸\", \"泰国\", \"玉米\"]",
+      "first_shown_date": null,
+      "body_text": "Myanmar maize traders are stockpiling supplies ahead of the resumption of duty-free exports to neighbouring Thailand on 1 February, 2027, according to the",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "https://www.gnlm.com.mm/myanmar-prepares-to-resume-duty-free-maize-exports-to-thailand-in-feb/",
+      "body_zh": "据缅甸玉米贸易商称，他们正在囤积库存，准备从2027年2月1日起恢复对邻国泰国的免关税玉米出口。",
+      "tags": [
+        "缅甸",
+        "泰国"
+      ],
+      "entities": [
+        "缅甸",
+        "泰国",
+        "玉米"
+      ],
+      "detail_points": [
+        "缅甸计划于2027年2月1日恢复对泰国的免关税玉米出口。",
+        "缅甸玉米商正在囤积库存，为恢复出口做准备。"
+      ],
+      "direct_url": "https://www.gnlm.com.mm/myanmar-prepares-to-resume-duty-free-maize-exports-to-thailand-in-feb/",
+      "related_sources": [
+        {
+          "source_name": "Global New Light Of Myanmar",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMDdQVENJV0dMSDQtRl9SNGNQTndYY1NZcExFOUNreVhueHJmZFkzb2RhbjRLbEd1bFRsS3JwdFZHbzF6QWdFcVVRSEt6N2ZyS0ZRY01EcnE0VndEaF9uLUFaRi13ZG9TVFJSZ3ZSTXM5M2tZX1hQTVBLNFBRbV9XUlRUYWRUUDdUWl8xRE5zX0hDMElLbUg3VVdn?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "5c4aaa3ecc429959"
+      ],
+      "publisher_time": "2026-12-31T06:30:43+08:00",
+      "local_image": ""
+    },
+    {
+      "id": "2eb7345d8371f366",
+      "url": "https://asiatimes.com/2026/12/judge-myanmars-peace-offer-by-what-changes-on-the-ground/",
+      "source_id": "bing_official",
+      "source_name": "Asia Times",
+      "lang": "en",
+      "raw_title": "Judge Myanmar’s peace offer by what changes on the ground",
+      "raw_summary": "A minister in Myanmar’s military-installed government has suggested a useful test for the national peace conference it plans to hold in February. For each ...",
+      "image_url": "https://www.bing.com/th?id=ONUT.AnP2anSLWoe_GNsoPyAl7Q&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-30T16:00:00+00:00",
+      "fetched_at": "2026-12-31T07:26:25.768048+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "politics",
+      "title": "缅甸军政府提议通过落实情况测试和平进程",
+      "summary": "缅甸军政府提议在和平会议上，为每个建议指定负责机构、说明实施方法并设定完成期限。",
+      "importance": 4,
+      "tags_json": "[\"缅甸\", \"和平进程\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"缅甸\", \"和平进程\", \"军政府\"]",
+      "first_shown_date": null,
+      "body_text": "A minister in Myanmar’s military-installed government has suggested a useful test for the national peace conference it plans to hold in February. For each recommendation, he said, name the responsible organization, explain how it will carry out the work and set a completion deadline.\n\nSpeaking in Loikaw in Karenni State on December 28, Myo Zaw Thein, the minister for cooperatives and rural development, warned that otherwise the results could remain “only on paper.”\n\nThe government’s account confirms his emphasis on responsibility, methods and deadlines. Foreign governments considering support for the conference should take him at and hold him to his word.\n\nThe next morning, conference participants and local residents reported a drone attack on the meeting. That same day, conference delegates in western Myanmar met in Sittwe, the capital of Rakhine State.\n\nElsewhere in the state, residents of Ann told Narinjara and People’s Spring that military aircraft were bombing their town. Ann was home to the military’s Western Command until the Arakan Army captured its headquarters in December 2024.\n\nThe December 28–30 meetings in seven states and two regions were meant to gather recommendations for a national peace conference in Naypyidaw to be held on February 5–9, 2027.\n\nParticipants told Radio Free Asia they discussed reducing hostilities, delivering aid and helping displaced people return home. But who at the meeting in Sittwe could guarantee a delegate in Ann safe passage home?\n\nThe Karen National Union, the Kachin Independence Army and the Arakan Army, three of Myanmar’s most powerful ethnic resistance groups, did not participate, Reuters reported . Radio Free Asia also identified the Karenni National Progressive Party and the Chin National Front among the absent. The Kachin Independence Army said it did not receive a formal invitation.\n\nTheir absence, however, should not be mistaken for opposition to peace. The Kachin Independence Organization, the Kachin army’s political wing, said it was cautiously monitoring the talks.\n\nChin National Front spokesman Salai Htet Ni proposed two steps: release political prisoners, including Aung San Suu Kyi, and allow humanitarian assistance to reach those in need. The military could do both before February.\n\nIn Taunggyi, the capital of Shan State, most members of the Federal Political Negotiation and Consultative Committee, a bloc of seven ethnic armed organizations, did not attend. According to The Irrawaddy , only the Shan State Progress Party was represented.\n\nThein Tun Oo , who heads a think tank founded by former military officers, argued that talks with willing groups could expand later. But what would persuade the absent others to join?\n\nIn July, Myanmar’s military leader and coup maker Senior General Min Aung Hlaing announced that 13 ethnic armed organizations had joined talks. ACLED, a conflict monitor , noted that none were fighting the military at the time.\n\nTo be sure, a local ceasefire can save lives. It can also free troops for offensives in Sagaing, Magway and Mandalay, the heartland of resistance to the 2021 military coup .\n\nIn March 2026, the Kachin Independence Organization, Karen National Unio",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "缅甸军政府的一名部长提议，通过落实情况测试即将在2月份举行的全国和平会议。对于每项建议，他说，要明确负责组织、解释执行方法并设定完成期限。\n\n12月28日在克伦邦的洛开瓦，合作与农村发展部长貌貌佐丁警告称，否则结果可能会“仅停留在纸上”。\n\n政府的官方账号强调了他的重点，即责任、方法和期限。考虑支持该会议的外国政府应该认真对待他的言论并要求他履行承诺。\n\n第二天早上，会议参与者和当地居民报告说，会议地点遭到无人机袭击。同一天，缅甸西部的会议代表在实兑（若开邦首府）举行了会议。\n\n在该州的其他地方，纳林贾亚和人民之春报道，居民们称军事飞机轰炸了他们的城镇。安镇曾是军事西部司令部的所在地，直到2024年12月阿克尔军占领了其总部。\n\n12月28日至30日在七个省邦和两个地区举行的会议旨在为2027年2月5日至9日在内比都举行的全国和平会议收集建议。\n\n参与者告诉美国之音，他们讨论了减少敌对行动、提供援助以及帮助流离失所的人返回家园。但谁能保证敏昂莱的安全通道能让代表安全回家呢？\n\n路透社报道，缅甸最强大的三个少数民族抵抗组织—— Karen 国民联盟、克钦独立军和若开军——没有参加此次会议。美国之音还指出，克伦民族进步党与钦民族前卫党也未出席。克钦独立军表示，他们没有收到正式邀请。\n\n尽管如此，他们的缺席不应被误解为对和平进程的反对。克钦独立组织，即克钦军队的政治分支，表示他们谨慎地在观察这些会谈。\n\n钦民族前卫党发言人萨莱·赫特·尼提议了两个步骤：释放政治犯，包括昂山素季，并允许人道援助到达有需要的人。军方可以在二月之前做到这两点。\n\n在掸邦首府达悟迪亚，联邦政治谈判和咨询委员会的大部分成员，即七个少数民族武装组织的联盟，没有出席。据《 Irrawaddy 》报道，只有掸邦进步党代表出席。\n\n由前军人创办的智库负责人丁吞欧认为，与愿意参加的团体进行会谈可以扩大到其他团体。但如何说服缺席的其他团体加入呢？",
+      "tags": [
+        "缅甸",
+        "和平进程"
+      ],
+      "entities": [
+        "缅甸",
+        "和平进程",
+        "军政府"
+      ],
+      "detail_points": [
+        "缅甸军政府提议通过落实情况测试和平进程。",
+        "会议要求每个建议明确负责机构、工作方法和完成期限。",
+        "12月28日至30日，会议在七个地区举行，讨论和平进程。",
+        "多个民族武装组织未参加和平会议，但态度谨慎。"
+      ],
+      "direct_url": "https://asiatimes.com/2026/12/judge-myanmars-peace-offer-by-what-changes-on-the-ground/",
+      "related_sources": [
+        {
+          "source_name": "Asia Times",
+          "url": "https://asiatimes.com/2026/12/judge-myanmars-peace-offer-by-what-changes-on-the-ground/"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "2eb7345d8371f366"
+      ],
+      "local_image": "images/2eb7345d8371f366.jpg"
+    },
+    {
+      "id": "4a86bfeb62e008b4",
+      "url": "https://www.upstreamonline.com/field-development/-what-are-you-waiting-for-chinese-players-urged-to-target-myanmar/2-1-2094165",
+      "source_id": "bing_official",
+      "source_name": "Upstream Online",
+      "lang": "en",
+      "raw_title": "‘What are you waiting for?’: Chinese players urged to target Myanmar",
+      "raw_summary": "Industry official says sanctions have kept some companies away, opening up more opportunities for Chinese players ...",
+      "image_url": "https://www.bing.com/th?id=ONUT.brtPdCLBz_SFKyp2_3gxBA&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-30T16:00:00+00:00",
+      "fetched_at": "2026-12-31T07:26:25.768048+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "缅甸制裁阻碍西方企业，中国公司迎来更多机会",
+      "summary": "缅甸石油和天然气服务协会秘书长表示，制裁导致一些公司不再参与缅甸项目，为中国公司提供了更多机会。",
+      "importance": 4,
+      "tags_json": "[\"缅甸石油和天然气服务协会\", \"中国公司\"]",
+      "shock_level": "medium",
+      "sentiment": "positive",
+      "sentiment_score": 0.5,
+      "policy_flag": true,
+      "entities_json": "[\"缅甸石油和天然气服务协会\", \"中国公司\"]",
+      "first_shown_date": null,
+      "body_text": "Industry official says sanctions have kept some companies away, opening up more opportunities for Chinese players\n\nChinese oil and gas companies should take advantage of the opportunities available in Myanmar due to the sanctions blocking Western players from participating in the country, an industry official told a recent conference in Shanghai.\n\n“Because of the sanctions, some of the companies — they don’t touch Myanmar, and they don’t participate in Myanmar anymore, which is more opportunity for the Chinese companies,” said Myanmar Oil and Gas Services Society (MOGSS) executive secretary Zarni Swe.\n\n“There are a lot of Chinese companies successfully working in Myanmar. So, what are you waiting for?” Zarni Swe asked an audience at the Offshore Energy & Equipment Global Conference (OEEG), inviting them to “come and explore opportunities in Myanmar”.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "缅甸石油和天然气服务协会",
+        "中国公司"
+      ],
+      "entities": [
+        "缅甸石油和天然气服务协会",
+        "中国公司"
+      ],
+      "detail_points": [
+        "西方制裁导致缅甸石油天然气项目参与度下降，为中国公司带来更多机会",
+        "缅甸石油和天然气服务协会秘书长Zarni Swe呼吁中国企业探索缅甸市场",
+        "中国公司在缅甸的石油和天然气领域已有成功案例"
+      ],
+      "direct_url": "https://www.upstreamonline.com/field-development/-what-are-you-waiting-for-chinese-players-urged-to-target-myanmar/2-1-2094165",
+      "related_sources": [
+        {
+          "source_name": "Upstream Online",
+          "url": "https://www.upstreamonline.com/field-development/-what-are-you-waiting-for-chinese-players-urged-to-target-myanmar/2-1-2094165"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "4a86bfeb62e008b4"
+      ],
+      "local_image": "images/4a86bfeb62e008b4.jpg"
+    },
+    {
+      "id": "9911db51b9c723e1",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQjVhVnd1RUhiTWNpQVBjbnM2OG5QSDJmOXNsWEhEekdMS0VGSGkwVnFCYmlUaDd6TXFKeXQ4eXYwNDJtME1QNy1fdG1RcmQwNmF5RTZqYi1BNjl2RjZaWXhraVBCWWU5MkZWVW9HVFVvX01WMXJwMWhxX3BpTlp5eXdVOGt2QmlDUmNnMng1WlhDLUE0aEow?oc=5",
+      "source_id": "gnews_en_country_7dim",
+      "source_name": "The Irrawaddy",
+      "lang": "en",
+      "raw_title": "Commentary | Myanmar’s Lost Decade and My Hopes for 2027",
+      "raw_summary": "",
+      "image_url": "https://www.irrawaddy.com/wp-content/uploads/2026/12/201620260012-feat-300x159.jpg",
+      "published_at": "2026-12-31T01:31:05+00:00",
+      "fetched_at": "2026-12-31T07:26:25.768048+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "缅甸失落的十年与2027年希望",
+      "summary": "",
+      "importance": 3,
+      "tags_json": "[\"缅甸总统\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.5,
+      "policy_flag": true,
+      "entities_json": "[\"缅甸总统\"]",
+      "first_shown_date": null,
+      "body_text": "My New Year’s wish for 2027 is a world where dictators fall while justice and peace prevail.\n\nFor Myanmar, what I really long for is an end to injustice: for the military dictatorship that has tormented our people for decades to finally be uprooted, allowing our country to become a free, peaceful, prosperous and happy nation.\n\nI believe everyone shares these wishes.\n\nLooking back, 2026 has been another difficult year for Myanmar. How could it have been otherwise under such a brutal dictatorship?\n\nMin Aung Hlaing, who seized the presidency, has reduced the country to ashes in pursuit of personal power. His cruelty and disregard for the people’s suffering are undeniable. As a Burmese saying goes, he is like an actor who—denied the leading role—destroys the drum so nobody else can perform.\n\nIn late 2025, we titled one of our Opinion Talk episodes “ Looking Ahead to 2026: Toward an Era of Military Dictatorship in a Civilian Jacket. ” A year later, that is precisely what Min Aung Hlaing and his generals have established: military dictatorship disguised as civilian rule.\n\nReflecting on 2026 brings me back to 2016. The contrast between the two years, just a decade apart, could hardly be greater.\n\nIn 2016, Myanmar was filled with hope and enthusiasm. For the first time in 54 years, since the 1962 coup, a government chosen by the people had taken office. It was not fully democratic, operating under the military-drafted 2008 Constitution, which preserved sweeping powers for the armed forces and their commander-in-chief.\n\nNevertheless, people enjoyed greater freedom, could speak openly and dared to dream about their futures. The economy was recovering, living conditions were improving, and optimism was growing.\n\nBy 2026, Myanmar had endured five years of renewed military dictatorship. Only now, amid repression and devastation, can we fully appreciate how precious those good old days were.\n\nWere we entirely free of fear in 2016, though? Certainly not. Deep down, one question always troubled us: Would the military seize power again?\n\nMany believed the generals would never go that far. What could the men in uniform possibly gain from another coup, some wondered. We underestimated them. The military seized power again, and the consequences are far worse than we had imagined.\n\nSome may disagree with calling the generals our “enemy.” But their actions have made them enemies of the people. Min Aung Hlaing’s speeches and his regime’s conduct reveal a leadership bent on punishing the population for resisting military rule.\n\nHistory offers a sobering parallel.\n\nAfter World War I, which claimed around 17 million lives between 1914 and 1918, the world tried to prevent another global catastrophe. Yet those efforts failed. Just 21 years later, World War II erupted, ultimately claiming at least 70 million lives.\n\nMyanmar experienced a similar failure to prevent history from repeating itself: the military takeover.\n\nAfter two military coups and decades of repression, the political opening that began in 2011 offered hope of breaking the cycle. Political parties, civil society organizations and ordinary citizens worked to prevent another takeover and protect the reforms",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "https://www.irrawaddy.com/opinion/commentary/myanmars-lost-decade-and-my-hopes-for-2027.html",
+      "body_zh": "",
+      "tags": [
+        "缅甸总统"
+      ],
+      "entities": [
+        "缅甸总统"
+      ],
+      "detail_points": [
+        "缅甸民众希望结束军事独裁，实现自由和平等",
+        "2026年缅甸经历了新的军事独裁，取代了2016年的民选政府",
+        "作者认为2016年的自由时光弥足珍贵，但仍有恐惧存在"
+      ],
+      "direct_url": "https://www.irrawaddy.com/opinion/commentary/myanmars-lost-decade-and-my-hopes-for-2027.html",
+      "related_sources": [
+        {
+          "source_name": "The Irrawaddy",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQjVhVnd1RUhiTWNpQVBjbnM2OG5QSDJmOXNsWEhEekdMS0VGSGkwVnFCYmlUaDd6TXFKeXQ4eXYwNDJtME1QNy1fdG1RcmQwNmF5RTZqYi1BNjl2RjZaWXhraVBCWWU5MkZWVW9HVFVvX01WMXJwMWhxX3BpTlp5eXdVOGt2QmlDUmNnMng1WlhDLUE0aEow?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "9911db51b9c723e1"
+      ],
+      "publisher_time": "2026-12-31T09:30:31+08:00",
+      "local_image": "images/9911db51b9c723e1.jpg"
+    },
+    {
+      "id": "709b638c348eced6",
+      "url": "https://www.msn.com/en-in/news/other/indian-army-evacuates-injured-soldier-near-myanmar-border/ar-AA2kE2e1",
+      "source_id": "bing_macro",
+      "source_name": "The Pioneer",
+      "lang": "en",
+      "raw_title": "Indian Army evacuates injured soldier near Myanmar border",
+      "raw_summary": "India, Dec. 31 -- An Army Aviation aircrew attached to the Indian Army's Spear Corps carried out a casualty evacuation of an injured Assam Rifles soldier from difficult terrain near the Indo-Myanmar ...",
+      "image_url": "https://www.bing.com/th?id=ONUT.zeiws_slf_uLi43iQGrgGQ&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-30T16:40:00+00:00",
+      "fetched_at": "2026-12-31T07:26:25.768048+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "llm",
+      "is_relevant": 1,
+      "category": "military",
+      "title": "印度军队在印缅边境执行伤员撤离任务",
+      "summary": "印度军队在曼尼普尔邦莫伦地区执行伤员撤离任务，尽管面临恶劣天气和不利条件，任务仍顺利完成。",
+      "importance": 4,
+      "tags_json": "[\"印度\", \"缅甸\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.3,
+      "policy_flag": true,
+      "entities_json": "[\"印度\", \"缅甸\", \"印度军队\"]",
+      "first_shown_date": null,
+      "body_text": "India, Dec. 31 -- An Army Aviation aircrew attached to the Indian Army's Spear Corps carried out a casualty evacuation of an injured Assam Rifles soldier from difficult terrain near the Indo-Myanmar border in Manipur, officials said.\n\nThe operation took place on Tuesday near Mollen amid turbulent winds and unprepared landing conditions, according to a defence statement. The aircrew moved the soldier to a hospital at Mantripukhri, where he was handed over for medical treatment.\n\nOfficials said the evacuation was completed without delay despite the isolated setting and weather constraints, highlighting the role of Army Aviation in supporting personnel stationed in remote sectors.\n\nBeyond saving a life, the sortie was aimed at reinforcing morale among troops deployed in operationally demanding areas by showing that medical support can reach them regardless of conditions, the statement added.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "https://dailypioneer.com/india/indian-army-evacuates-injured-soldier-near-myanmar-border?utm_source=microsoft-ht",
+      "body_zh": "",
+      "tags": [
+        "印度",
+        "缅甸"
+      ],
+      "entities": [
+        "印度",
+        "缅甸",
+        "印度军队"
+      ],
+      "detail_points": [
+        "印度军队在印缅边境执行伤员撤离任务",
+        "伤员从曼尼普尔邦莫伦附近被撤离到曼特普库希医院",
+        "军方航空部队在恶劣天气条件下成功完成任务，彰显其在偏远地区的支持作用"
+      ],
+      "direct_url": "https://dailypioneer.com/india/indian-army-evacuates-injured-soldier-near-myanmar-border?utm_source=microsoft-ht",
+      "related_sources": [
+        {
+          "source_name": "The Pioneer",
+          "url": "https://www.msn.com/en-in/news/other/indian-army-evacuates-injured-soldier-near-myanmar-border/ar-AA2kE2e1"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "709b638c348eced6"
+      ],
+      "local_image": "images/709b638c348eced6.jpg"
+    }
+  ]
 }
