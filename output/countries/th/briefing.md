@@ -1,5 +1,5 @@
 # 泰国国别动态每日简报 (2027-01-01)
-> 更新时间：2027-01-01 15:28 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 0 条）
+> 更新时间：2027-01-01 20:18 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 0 条）
 
 ## 1. 政治：党政会议、政策、法治与治理（5 条）
 
@@ -19,73 +19,73 @@
    - 
    - 来源：Bangkok Post 头条（01-01 06:25） | 情绪：偏空 | [原文](https://www.bangkokpost.com/thailand/politics/3380249/senate-case-threatens-ruling-party)
 
-5. **Thailand Business News Morning Briefing | 1 January 2027**
+5. **Eleven Timorese held for overstays**
    - 
-   - 来源：Thailand Business News（01-01 00:00） | 情绪：中性 | [原文](https://www.thailand-business-news.com/news/348727-thailand-business-news-morning-briefing-1-january-2027)
+   - 来源：Bangkok Post 泰国政治（01-01 04:46） | 情绪：偏空 | 主体：美泰关税/汽车产业链 | [原文](https://www.bangkokpost.com/thailand/general/3380368/eleven-timorese-held-for-overstays)
 
-## 2. 经济：发展、产业、财税、金融与贸易（13 条）
+## 2. 经济：发展、产业、财税、金融与贸易（11 条）
 
-1. **Thailand Enters Investment-Led Growth Cycle as Krungsri Research Sees 2.5% GDP…**
+1. **泰国进口电动车消费税上调正式生效 特斯拉泰国大幅上调车型售价**
+   - 泰国自2027年1月1日起对进口电动 汽车 实施新的消费税结构，将纯电动车消费税由10%上调至35%，增程式电动车由15%上调至35%。
+   - 来源：东方财富（01-01 16:43） | 情绪：偏多 | 主体：美泰关税/汽车产业链 | [原文](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNQU1faWl5ZW9GMmhKU0REM1JXSWNFbmNmR2xweDdYX0tENmpJMmczRnVLQTdkc1cwMFlIZTRtZjFJemhNbnpwUFNZOVBJT1V4MHJWZTBUOFFPcmVuTUN3YUYyZGI0Zw?oc=5)
+
+2. **泰国示警2027年经济风险 贸易战与AI投资放缓恐拖累成长 - 国际 -…**
    - 
-   - 来源：kaohoon international（01-01 11:00） | 情绪：偏多 | [原文](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9rS1BJdWI2Tk9oMmduTXRoU3NQOVhHUWVVaWt4cGRIOVBFZnVKT0N0aXk1aHV0eDViYUtvaUlQRG1GakFmb2JhWFliVDRWLWRRci1JUjc2eTl6eUJDUERBYnBZYw?oc=5)
-
-2. **Suphajee’s 2026 Test: Overhauling Thai Trade Amid Tariff Wars and Domestic Pressure**
-   - 
-   - 来源：Nation Thailand（01-01 10:19） | 情绪：偏空 | 主体：美泰关税/汽车产业链 | [原文](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVZ3hQakFvLVh0aGc1bHZuY29tSWJ3QTA5UTN0R182Y3Z3clJsNU5YbFJjOEtTaEQxMDhycEh4Q1ZyT2VnRFJ2RHhUY29adS1JcUtyeVFMZWp6Q1Y2NFQ0UlB4N01PeTQ?oc=5)
+   - 来源：Sin Chew（01-01 15:27） | 情绪：偏空 | [原文](https://news.google.com/rss/articles/CBMib0FVX3lxTE5Pb2NNYndtM2JBNk03QjhxV0xSd0VtSWxoVHNUaHNKbEhNWFQ4amwyNWhIVWdVLTRFekJYbU1yUzJ0dm9nN2xhWGxmNzFmcldWSnN6TWp0VVVwWHJBXzFsZS15QmdITWFpeE11Y09rNA?oc=5)
 
 3. **New Year celebrations in Thailand**
    - 
-   - 来源：Reuters（01-01 01:13） | 情绪：中性 | [原文](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSTU3TXhiS29CNExVRVJCaGNVaDdqQjVyMGw1dHJzVmQ1NnY2VWY5WkpvTG9zV1RRczBaWmVOVDRPY2tjeG9qazlOM29FTWx3QmJnclI2aDl6YTl2RDJxMnE1SWdpeXY0Rm5qMHFCTzMxeF9UWExLQ3BvdkstaXZWX3BzSndURkJvSGRGQ2h4TXZJUE1IT25OZHhEYVZ4ZFhOS2t6bXZkWGhmUQ?oc=5)
+   - 来源：Reuters（01-01 14:47） | 情绪：中性 | [原文](https://news.google.com/rss/articles/CBMinwFBVV95cUxOdlNEUW5SMDZYYm5KXzhqRVpVZndqeFUyWWE0SGhzaUJsR2ZucjdfeFZVbHBIY21QTVBwQU1vdUs1bzRpMzVrNmRLUGp4VEdmQmdZOGREbXNGTmY3NFE2ZmdIY2hkeHlTUVp6c1RRV2NYVElDaEJnc0FIWXY4ZllVQW9yeTF1blg1cllGZ1UxQ3lKYVprQm9TMllHb081OTQ?oc=5)
 
-4. **Seriously harmful levels of smog blanket Bangkok, 19 provinces**
+4. **Japan opens door to robotaxis, but can they save aging communities?**
+   - 
+   - 来源：Nikkei Asia（01-01 11:46） | 情绪：中性 | [原文](https://news.google.com/rss/articles/CBMirwFBVV95cUxOeW9NbHJ6OXl5UU1qYWNqX3ZpdV9zbzB5aHMzd245VkJBLVNFWjdMS3QwV0pQVWt2a0VCYnBDNjhIQ0YtRkUyTHlPM0FHblRYVUdZSWJEOEZrWWhKSWFuendnLU5fNzl1ZUlKdFpQaW5zYzk3aExJbmdLZE1fOHJzUUtwbFlqYjUyRXVtNk94bV9hRXR0MFZUOGZMaWJ2ZjlSYktfaTlKX2ZsZGU5bVlN?oc=5)
+
+5. **Thailand Enters Investment-Led Growth Cycle as Krungsri Research Sees 2.5% GDP…**
+   - 
+   - 来源：kaohoon international（01-01 11:00） | 情绪：偏多 | [原文](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9rS1BJdWI2Tk9oMmduTXRoU3NQOVhHUWVVaWt4cGRIOVBFZnVKT0N0aXk1aHV0eDViYUtvaUlQRG1GakFmb2JhWFliVDRWLWRRci1JUjc2eTl6eUJDUERBYnBZYw?oc=5)
+
+6. **Suphajee’s 2026 Test: Overhauling Thai Trade Amid Tariff Wars and Domestic Pressure**
+   - 
+   - 来源：Nation Thailand（01-01 10:19） | 情绪：偏空 | 主体：美泰关税/汽车产业链 | [原文](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVZ3hQakFvLVh0aGc1bHZuY29tSWJ3QTA5UTN0R182Y3Z3clJsNU5YbFJjOEtTaEQxMDhycEh4Q1ZyT2VnRFJ2RHhUY29adS1JcUtyeVFMZWp6Q1Y2NFQ0UlB4N01PeTQ?oc=5)
+
+7. **Seriously harmful levels of smog blanket Bangkok, 19 provinces**
    - 
    - 来源：Bangkok Post 头条（01-01 13:18） | 情绪：中性 | 主体：美泰关税/汽车产业链 | [原文](https://www.bangkokpost.com/thailand/general/3380379/seriously-harmful-levels-of-smog-blanket-bangkok-19-provinces)
 
-5. **Climate shock and El Niño**
+8. **Climate shock and El Niño**
    - 
    - 来源：Bangkok Post 商业（01-01 09:04） | 情绪：偏空 | 主体：美泰关税/汽车产业链 | [原文](https://www.bangkokpost.com/business/general/3380339/climate-shock-and-el-niño)
 
-6. **New wealth**
-   - 
-   - 来源：Bangkok Post 商业（01-01 08:13） | 情绪：中性 | 主体：美泰关税/汽车产业链 | [原文](https://www.bangkokpost.com/business/general/3380330/new-wealth)
-
-7. **Geopolitical risks and tech-driven geoeconomics**
+9. **Geopolitical risks and tech-driven geoeconomics**
    - 
    - 来源：Bangkok Post 商业（01-01 07:56） | 情绪：偏空 | 主体：美泰关税/汽车产业链 | [原文](https://www.bangkokpost.com/business/general/3380342/geopolitical-risks-and-techdriven-geoeconomics)
 
-8. **Online fraudsters on parade**
+10. **Online fraudsters on parade**
    - A familiar voice on the phone may no longer mean the caller is someone you know. Even a face on a video call could be fabricated.
    - 来源：Bangkok Post 头条（01-01 07:29） | 情绪：中性 | 主体：美泰关税/汽车产业链 | [原文](https://www.bangkokpost.com/thailand/general/3380315/online-fraudsters-on-parade)
 
-9. **Cyber-attacks**
+11. **Cyber-attacks**
    - 
    - 来源：Bangkok Post 商业（01-01 07:28） | 情绪：中性 | [原文](https://www.bangkokpost.com/business/general/3380336/cyberattacks)
 
-10. **Challenges for the new year**
+## 3. 文化：文旅、文艺、非遗与体育（2 条）
+
+1. **Chiang Mai festival charged over illegal lantern release**
    - 
-   - 来源：Bangkok Post 商业（01-01 07:27） | 情绪：中性 | [原文](https://www.bangkokpost.com/business/general/3380345/challenges-for-the-new-year)
+   - 来源：Bangkok Post 泰国政治（01-01 18:03） | 情绪：中性 | 主体：SET/泰国股市 | [原文](https://www.bangkokpost.com/thailand/general/3380409/chiang-mai-festival-charged-over-illegal-lantern-release)
 
-11. **Year of turmoil and trouble ahead**
-   - 
-   - 来源：Bangkok Post 头条（01-01 07:11） | 情绪：中性 | 主体：美泰关税/汽车产业链 | [原文](https://www.bangkokpost.com/thailand/general/3380309/year-of-turmoil-and-trouble-ahead)
-
-12. **Oil prices**
-   - 
-   - 来源：Bangkok Post 商业（01-01 07:01） | 情绪：偏空 | 主体：SET/泰国股市 / 美泰关税/汽车产业链 | [原文](https://www.bangkokpost.com/business/general/3380333/oil-prices)
-
-13. **From Luxury Offices to Affordable Homes, Thailand Faces a Critical Green Building…**
-   - 
-   - 来源：Devdiscourse（01-01 03:59） | 情绪：中性 | 主体：美泰关税/汽车产业链 | [原文](https://www.devdiscourse.com/article/science-environment/4026961-from-luxury-offices-to-affordable-homes-thailand-faces-a-critical-green-building-challenge)
-
-## 3. 文化：文旅、文艺、非遗与体育（1 条）
-
-1. **Firework blast kills tourist, injures another on Phuket beach**
+2. **Firework blast kills tourist, injures another on Phuket beach**
    - 
    - 来源：Bangkok Post 泰国政治（01-01 13:00） | 情绪：中性 | [原文](https://www.bangkokpost.com/thailand/general/3380378/firework-blast-kills-tourist-injures-another-on-phuket-beach)
 
-## 5. 生态：环保、污染治理与绿色发展（1 条）
+## 5. 生态：环保、污染治理与绿色发展（2 条）
 
-1. **His Majesty calls on Thais to unite in the fight against environmental crises**
+1. **新能源汽车LOF (160225): 国泰国证新能源汽车指数证券投资基金（L…**
+   - 
+   - 来源：中财网（01-01 15:44） | 情绪：中性 | [原文](https://news.google.com/rss/articles/CBMiVkFVX3lxTE11YmRSbF9ialU4Wm1wcVJMNVRuVEJHa0Q0RjFONHlQRDhzQ3htTVhZMUFzd2p4TE04QWtoNFlaYmdHLUlIMHdCelpuNzVLRlBxb1VGVzhn?oc=5)
+
+2. **His Majesty calls on Thais to unite in the fight against environmental crises**
    - 
    - 来源：Thai PBS World（01-01 13:41） | 情绪：偏多 | [原文](https://news.google.com/rss/articles/CBMiYEFVX3lxTE14ZERUSGYwZW1CSVlyaDIxZnBtSXpXNGt4RGdNVEJOQU9zeDBwcGRHYmxhMDNOcldBOGtzVmF2c21jR3ZUZno0Mzh5OENZejhQS1UxWF9uckgwRVZuMjJNcw?oc=5)
 

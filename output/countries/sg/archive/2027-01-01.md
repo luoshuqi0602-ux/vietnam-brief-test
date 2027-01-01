@@ -1,85 +1,87 @@
 # 新加坡国别动态每日简报 (2027-01-01)
-> 更新时间：2027-01-01 15:30 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 0 条）
+> 更新时间：2027-01-01 20:20 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 0 条）
 
 ## 1. 政治：党政会议、政策、法治与治理（5 条）
 
-1. **Commentary: Thinking of stashing cash under your mattress amid cyberattacks? You're…**
-   - The theft of our personal information can leave us vulnerable long after a data breach, says cybersecurity expert Steven Ng.
-   - 来源：CNA 新加坡本地（01-01 06:00） | 情绪：中性 | [原文](https://www.channelnewsasia.com/commentary/cyberattack-bank-money-safe-data-breach-scams-6744481)
-
-2. **From ERP 2 to higher CPF contributions: What's changing in Singapore in 2027**
+1. **Retail investors pour S$7.7 billion into Singapore stocks in 2026**
    - 
-   - 来源：CNA 新加坡本地（01-01 06:00） | 情绪：中性 | [原文](https://www.channelnewsasia.com/singapore/new-rules-key-changes-jan-1-6740946)
+   - 来源：The Business Times（01-01 17:34） | 情绪：中性 | [原文](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMzA2TVE4Rjd5V3hBeGp3aVhmZG9kVXhoT08tamtpd0w1RzRiTjhwcjhmZWEtYTRHTC04TVhqY2hWQ291Q2xuVlRlcVlrMlhIYXlGc3F0aEJjYzNHOVhyclBsc1I3WklJQmZMbUtjNi1mNFU2Q3VBQjZBSTk3a1NBbzRLOGNGRjgyTVU4aU5GTHdpVklkczQzOUFwZ0wyaHByQ2VVdExtQUdxdVE?oc=5)
 
-3. **Man who retired at 35, Singapore’s hidden youth and more: 10 CNA stories from 2026**
+2. **AI startup Plaud, which runs note-taking platform, hit by cybersecurity incident in…**
    - 
-   - 来源：CNA 新加坡本地（01-01 06:00） | 情绪：中性 | 主体：科技/实业龙头 | [原文](https://www.channelnewsasia.com/cna-insider/insider/10-stories-2026-retired-35-singapore-hidden-youth-trauma-6741426)
+   - 来源：The Business Times（01-01 16:00） | 情绪：偏空 | [原文](https://news.google.com/rss/articles/CBMixwFBVV95cUxQV2JCWU9Qb3dFSl8tUHJiWTJXc0thM2ZYTlN4V3M2T2NEbjkzWVRVamVadUluRmZoUGlIMXlHMzZGa1c2UFhVTnNjVjgwYU9IaWRId1FuWmFJV01laGVuTV9rUHNwWl9nelNKT2dVV2RfWUtrbnNKZW1UcjRzdUpCNDRxQUJRQkwtT2U2Y1lRMk8yeVY2QzlwWS04MFluMThiZjlDR1Y5Z2tWU0E4MWtqRlNiZjdmTXdQV3NnMlU3MVFYWmE1QTRV?oc=5)
 
-4. **Singapore ushers in 2027 with fireworks, drone shows and heartland festivities**
-   - This year's countdown celebrations stretched across 10 locations - Marina Bay, The Kallang, Clarke Quay and six heartland areas.
-   - 来源：CNA 新加坡本地（01-01 00:45） | 情绪：中性 | 主体：SGX/新加坡股市 | [原文](https://www.channelnewsasia.com/singapore/new-year-2027-countdown-marina-bay-6745026)
-
-5. **Best Singapore Dividend Stocks to Buy in 2027: 5 Blue Chips Worth Watching**
+3. **Smart traffic systems and AI-powered cars: What commuting in Singapore could look like…**
    - 
-   - 来源：The Smart Investor（01-01 00:00） | 情绪：中性 | [原文](https://thesmartinvestor.com.sg/best-singapore-dividend-stocks-to-buy-in-2027-5-blue-chips-worth-watching/)
+   - 来源：海峡时报新加坡（01-01 12:00） | 情绪：中性 | [原文](https://www.straitstimes.com/singapore/transport/smart-traffic-systems-and-ai-powered-cars-what-commuting-in-singapore-could-look-like-in-20-years)
 
-## 2. 经济：发展、产业、财税、金融与贸易（14 条）
+4. **What is the COE scheme and its role in managing the car population?**
+   - The increase in the supply of COEs has been consistently outpaced by demand in recent times.
+   - 来源：海峡时报新加坡（01-01 05:00） | 情绪：中性 | [原文](https://www.straitstimes.com/singapore/transport/st-explains-what-is-the-coe-scheme-and-its-role-in-managing-the-car-population)
 
-1. **Asian chain restaurants in Germany see room for growth**
+5. **Motorists eyeing a new car likely need to re-do sums with upcoming COE overhaul…**
+   - Revamp will certainly have an impact on sales, building on other private car-related policy tweaks rolled out in 2026.
+   - 来源：海峡时报新加坡（01-01 05:00） | 情绪：中性 | [原文](https://www.straitstimes.com/singapore/transport/motorists-eyeing-a-new-car-likely-need-to-re-do-sums-with-upcoming-coe-overhaul-tax-changes)
+
+## 2. 经济：发展、产业、财税、金融与贸易（13 条）
+
+1. **2026年散户投资者向新加坡股票注资77亿新元**
+   - [新加坡] 截至12月29日的一年内，散户投资者向新加坡股票注资77亿新元，创下自2020年93亿新元以来的新高。
+   - 来源：The Business Times（01-01 17:34） | 情绪：中性 | 主体：新元/SGD | [原文](https://news.google.com/rss/articles/CBMitgFBVV95cUxPZ1NrUmxiSjdSWmZqTGR3M1ZGZ240YWR3aUpTbnlmWUJ5aDdlNWdWVmJNeDFBMjhzRXlyVF9fU0tZTFg0Rm4xdWRrNm5LTlh0eXBiRk1hRjd2T3BjSVRYRjlVdkJaRmVTQlJqS3ZYaElnc21ndEhxVlpGMmlUTHZSanVhVW5RcHRXSWJvTXAwUkswS2FPTlN3VW1iZHA0UVFLejhWblRtLUs0eUhZd0xCZlB4RUY5UQ?oc=5)
+
+2. **Keppel CEO expects limited impact from US chip export controls**
+   - 
+   - 来源：The Edge Singapore（01-01 16:01） | 情绪：中性 | 主体：NODX/贸易与芯片管制 / S-REITs/房地产监管 | [原文](https://news.google.com/rss/articles/CBMirAFBVV95cUxNN0lSSGdtZTh6a18xa0pBTFdXalZtZUF3bFd2WmZrN2hVY0QwVEpTN3lxZXFsdGo5Y1RUSTg5WmNOM1R0cVVDVFRRVk9XcHpuNGNXTVZSUzFPYlJOc1FtQlVHUmtyT01TcWk1X0V3bjdvOHdqUmVDeDI3dDdocVhWTzdJdmNVSkZ3MG9UNFBTNjhYdXNmRUpWLWdNT0VqYk5fczVHdEZBOTg5Y01t?oc=5)
+
+3. **Fireworks explode over the Marina Bay ahead of New Year’s Day celebrations in Singapore**
+   - 
+   - 来源：Reuters（01-01 14:47） | 情绪：中性 | [原文](https://news.google.com/rss/articles/CBMinwFBVV95cUxPbnRfSlNRWDdCV1pkclVvenBLQ1MyaWk4LV9XR1F1NEJNZXdjNFVCOG5YeXozZThBcEJDV01IZFN5OUIxbUh0UEFuM1QzcUlWaFRFaEVySDdRTnVPWWJ3Mm9FNG1JV00xd3lrTjA1Z0JRdUdjaTVPMHZBd0NUdFZ6bTBYa1E1MHRIblV6S2dzcWFqU2xEUGhhOEZYNWx5dnc?oc=5)
+
+4. **EMA：数据中心和先进制造业增长导致新加坡能源排放预测上调**
+   - 位于Sunview Way的Meta Data Centre是新加坡70多个数据中心之一，这些数据中心合计计算能力超过1.6GW。
+   - 来源：The Straits Times（01-01 13:04） | 情绪：偏多 | [原文](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcTZvNHFtYno2eEZkTk9QYjhEWXRaNWxqU0tyM21ONGxDajRQdzFZRTJTMmpuSkNGSU82anVZdi0tU1ZNRFJtdnE3TWplMVU1OGVkWC1sTGRHOTM4a2ZFa1NfZGk1RzdIUWVpQ2dBN0tmX2ExWFBYUmVmbWx1czlkcm0wMVFycVFtc0RBVWhKeUNCMDBsR0dFSjZxV010b24zU1QyNm9iY0k2UWpUeWRQWlZiRHozZFpvbWdmYTY5WUlsWFlXSEpQRkFkSG5XcEUwWGpnZGdRZFNhUktjdkR6a3I1dWlLREFBekhMNQ?oc=5)
+
+5. **Asian chain restaurants in Germany see room for growth**
    - 
    - 来源：Nikkei Asia（01-01 09:55） | 情绪：偏多 | 主体：S-REITs/房地产监管 / 科技/实业龙头 | [原文](https://news.google.com/rss/articles/CBMipgFBVV95cUxPUW5pQVdud3F4Q0FDNTN5aExfSU5jV2NHeXhaeWJyZXMyTXdWVkRqby01T2dPY20zM0xQWXZXWVBUSi00bE1OQUhfWTFuWE1LQmE0ZXgwVmp4amRvWXVnaGlZNXdNcmg0eVFjMXd5Qm9pMTJkLVUtN2JOSWJIT2JfdEtadlNCcUNXZ2t3TFdZc0lNSzNkSFpVTllpQkhTMWNZYV9BUWVn?oc=5)
 
-2. **Editor's Choice: My predictions for Asia in 2027**
+6. **Editor's Choice: My predictions for Asia in 2027**
    - 
    - 来源：Nikkei Asia（01-01 09:29） | 情绪：中性 | 主体：科技/实业龙头 | [原文](https://news.google.com/rss/articles/CBMirwFBVV95cUxORWIzTzJQcVEyT1BvT2lLN0c2SWdDTmw1dkxCcm92aHQzTTJmQ3dGQkhfc0ExNF9xMktBNlpaOVVDNzNkcUduS3BjdFlsMW1tTzdPSnRaSHItQnowM0hKRXh4NEhZOTR1V1k2TFRYY3oxbXEyNjdtLTJYNTlQeVE1MkxNWXp4MnQyYk1FVUtlQUN0V2lIeXNXV0hjaF9kVmd4SmFFQm9scjc2UzlCRFA4?oc=5)
 
-3. **Singapore Electricity Tariff Q1 2027: 30.68 Cents/kWh Rate**
+7. **Singapore Electricity Tariff Q1 2027: 30.68 Cents/kWh Rate**
    - 
    - 来源：JournalArta（01-01 08:49） | 情绪：偏空 | 主体：NODX/贸易与芯片管制 | [原文](https://news.google.com/rss/articles/CBMilgFBVV95cUxNWGN1OG9yVmlOZEFDN0tVOWlQVlVVM2FzMzhiYzduTHFyaVFoa0tHZnhwTDdYdUhDMTBLdE5CaVZ0T1k1OVppRmxyMERCNGNfeWZjLS1XOVl6RmxuLVFGOWJfMHpqZms4UTZCYnltd3RERFFQWVJOMnROd29TR0ZKdFpIVU0yZFJZb2hsVGlMY0JrWnRRNHc?oc=5)
 
-4. **Crypto Tax Reporting Rules Take Effect in Hong Kong, Canada and Singapore**
+8. **Crypto Tax Reporting Rules Take Effect in Hong Kong, Canada and Singapore**
    - Crypto tax-data rules took effect Jan. 1, 2027, in Hong Kong, Canada and Singapore. See what platforms collect now and when they first file.
    - 来源：The Defiant（01-01 07:04） | 情绪：中性 | [原文](https://thedefiant.io/converge/regulation/crypto-tax-reporting-rules-take-effect-in-hong-kong-canada-and-singapore)
 
-5. **盘点淡马锡GIC过去一年布局 交易总额大增投资AI全产业链**
+9. **盘点淡马锡GIC过去一年布局 交易总额大增投资AI全产业链**
    - 在地缘政治风险升温和融资成本居高不下的环境中，两家机构也看重基础设施和另类投资所带来的分散风险效益。
    - 来源：联合早报（01-01 07:00） | 情绪：中性 | 主体：淡马锡/GIC | [原文](https://news.google.com/rss/articles/CBMidEFVX3lxTE1haERLRmVYRVJlZ3lUT0VNOEc3V1JDUXRtNDZTOFA5MHNvQ3N1dEpUQlljY2NGQUtuTEZvbF9KaV9SdzlKRWp2aE5URGhJXzZ0M01Vc29OZk5WaGh1Y0JoLUgtc2ltXzcxbXk1YVhxQ0FXS0lk?oc=5)
 
-6. **Janus Henderson Capital Funds plc - Global Short Duration Income Opportunities Fund…**
+10. **Janus Henderson Capital Funds plc - Global Short Duration Income Opportunities Fund…**
    - 
    - 来源：FT（01-01 05:33） | 情绪：中性 | 主体：S-REITs/房地产监管 | [原文](https://news.google.com/rss/articles/CBMie0FVX3lxTE9lZ2dDVnBpMktMc1pQSWFNTkh5RUpzVVY5RnpyYUNXQjd2LVBGXzZMdEJSX1k1NFVjUi14X1AtM0QzbVpIWnZtdTgtUmZ0SUdkNEZsS0I3UF8ybTBsOG53dzNXSGJzV0VFc1RsSHdSX3F5N2NGTFhrbExNcw?oc=5)
 
-7. **Global plastic waste treaty could exclude manufacturing curbs**
+11. **Global plastic waste treaty could exclude manufacturing curbs**
    - 
    - 来源：Nikkei Asia（01-01 04:01） | 情绪：中性 | 主体：SGX/新加坡股市 | [原文](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQzRnX0xCN0dTRmxJeFNFaVRiSFMyY1dGdWU2LXluUTE4clNBNFR3WTUtVHJySFJnakUtMW4wZURfdElacng0ZEU5OWVZWEdHVnRGQnBQbHV6TGpEU21SQVlyVG5hRGM5NHdaOVdUSUZEdEF3a2R6RmE4dFlsMXdJakwwcTVFVUpqYjJLRGlZZ3ljdFdQU3Z4b3lTZTE0cVlleUtrcGFSNHZwV00?oc=5)
 
-8. **At 60, a divided ASEAN is still Southeast Asia's best bet**
+12. **At 60, a divided ASEAN is still Southeast Asia's best bet**
    - 
    - 来源：Nikkei Asia（01-01 04:00） | 情绪：中性 | 主体：SGX/新加坡股市 / 科技/实业龙头 | [原文](https://news.google.com/rss/articles/CBMikgFBVV95cUxNR3ZKQXh1cVVVNXp0Y0lIcWdib0UwQVJTR3gyTGF1cWRuNE9NdTNiSkUyU2Q1TUlsOFRRSnVCanpMcGo1eHNzc1Yxb0c4eGhPRUZLMGdFUWNneHgxc2JhbUIxenk4c2c5bGtFdmYtbm9PMGd0YjIzanRtX0lRV3BiRjJzVWlBV1UzblNTQU1nY1dwdw?oc=5)
 
-9. **When the banks say ‘no’, who lends to Singapore’s SMEs?**
+13. **CNA938 Rewind - Singapore GDP grows 5.4% in Q3 as MAS holds monetary policy steady**
    - 
-   - 来源：The Business Times（01-01 14:00） | 情绪：中性 | [原文](https://news.google.com/rss/articles/CBMimAFBVV95cUxQemhkNFFZRXkzckN3U1lWa0ZiTDlzZm1CdHB3U2lNd241bTh4Q2twdkFNRUhFMGIzbEVxNDNXYi1zSlh0bTl4X1h2clRlWUhQekRScDEtNE1jdGFfYVVmX2lVOF9lUzc1NUNMRmIzMHlEbzlfZVBxejVhWFhLaWR4VXI0eGg4LXVLQzN4bXJGTFEtMHBsTVhSMA?oc=5)
+   - 来源：CNA（01-01 02:48） | 情绪：中性 | 主体：MAS/新加坡金管局 | [原文](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQVXo1NzN6TTJiMzFTeFRxZ0gyVjVidjk5TThkd2pnMXRQWHZ6UDlKMVZKb0dWczU5ZTdJZFRmQzZ1UkRGb2N3RUU0NTB1eDl3VzVzU21ZNEQ4bG8wTmppZzhsS1RmanF5Q3BiZnIweWhEZHdfem00R1ZtcnhpVmMzaTVIU01SVHQ1QzVDSlA5REZhZjZIY29xYzZNNUphTTZOYXljYm1BVzF4WmEtQW03TnZzQzNIbEFvRW5ZaFotdERUMWtneEx3TS1XQnc2X0RTX3lXRXBrckJBdmRDeHdmdVd6Y29lczYwTnpIZg?oc=5)
 
-10. **M1-StarHub merger a ‘good trade’ for Keppel, non-cash loss does not suggest weaker…**
-   - 
-   - 来源：The Straits Times（01-01 11:02） | 情绪：中性 | 主体：S-REITs/房地产监管 | [原文](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdWJrNW9SRndxaXNocXc5dFNMV2xOckh0RXVJUC1GdDlHamhON0cwdDFiQnliTUZXajNpTnhhZl9YaFYwdFVadElxd09zRVp3S1lfbDI1RHJJQ0I1WEh1UV9FNXJ2Umd1ZGJVeGtUNWYxVE94dXJycTZrSWUzQXlNUFU1eFVrSTNzaWxVbFJReUlxck5IQXpQSExNMVhWZWdwRk9rWDl4MlFsT2JlOHdJc2drY0h2WFh6TUk3Ymc1WDR1SmtVaVhRXw?oc=5)
+## 3. 文化：文旅、文艺、非遗与体育（1 条）
 
-11. **AI start-up Plaud, which runs note-taking platform, hit by cybersecurity incident in…**
+1. **Malaysia plans to leverage specialised tourism to weather global uncertainties**
    - 
-   - 来源：The Straits Times（01-01 10:33） | 情绪：偏空 | [原文](https://news.google.com/rss/articles/CBMiywFBVV95cUxOSWt1b2ZjYnBvSUZ2S1RyZFRxSEhjamlBUVZtTnhqV0JFNW1ISmJxQU9hanRGWm1haGlYUndvdmZtWlNRcy0wZktsSG5KVTlNTVJGOWVvdGwwbFA2ME1CWkJUVGJEd1dwdjNqOG5mV0VnTHk1a2c3d1hCRDUzakU4OXQ1RnZJcXFXV0hjRTY0RGJLWlNCNks4LW1UTVc3N2hrclB4LWt5Y2Yzc3ZOSWRmN29yT3d1aUROaHpsTjg1RGo0U25NcjUyN2dWRQ?oc=5)
-
-12. **Singapore banks may lower transaction limits, will compensate for cyberattack-linked…**
-   - 
-   - 来源：The Business Times（01-01 06:00） | 情绪：中性 | [原文](https://www.msn.com/en-sg/news/other/singapore-banks-may-lower-transaction-limits-will-compensate-for-cyberattack-linked-losses-abs/ar-AA2kB7Rw)
-
-13. **Singapore, Argentina deepen trade ties as key South American trade pact enters into…**
-   - 
-   - 来源：The Business Times（01-01 00:01） | 情绪：中性 | [原文](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQTNNeHcwSlI1MHJxUmNQRjl1ejZub21NOExrSXpXNXZMYWdCTkhsSFFkbTJWalAxUEIxUUh6b1NFb1RidVBnRVM1ZjFtMDk4ajA5UlBxQkptcExkcVprMFg1Q2Y2dXBqc1lTa1VFWnJ3NG5WckpQYk52Nm0zWVMtRGppRjZfSXdoMXJYcGNiX3NOeDFqSHJCVTBOZzIxdWJOcjhCODdjZzZFNnN6T0R6UlBXZFB1Ny1jS2kxZkV5MGpvX2xVN01XTUNjOGU3SnJicEZpMw?oc=5)
-
-14. **Beyond phishing: what the Maybank Singapore cyberattack reveals about banking risks**
-   - 
-   - 来源：SCMP（01-01 00:00） | 情绪：偏空 | [原文](https://www.msn.com/en-xl/news/other/beyond-phishing-what-the-maybank-singapore-cyberattack-reveals-about-banking-risks/ar-AA2kHYO1)
+   - 来源：The Straits Times（01-01 11:48） | 情绪：中性 | 主体：科技/实业龙头 | [原文](https://news.google.com/rss/articles/CBMivAFBVV95cUxOazd3VDNVVW5hQzBPMnJyOTg5YWF5TE9XeVFvNFFRR2wwVzEwd0ZsZlVFTnl3YVpPZFRCUFo3VHEtWjBsYnE5eC1VWW5qb1VUejlqQ3RwcHhTbVRLRjFVdkZ0cm8zRFYwY2I2SEJ4b0h6emdIUVRrSzVhdUIyZkh2czgzdXlDU0ZKTGxPcWtjNGpwaVNZaTI0VElFODFFaVJRUVRZNHNUUVZXYnNRQWdzLUlteU10a0ZjOUNTWQ?oc=5)
 
 ## 4. 社会：教育、医疗、民生与公共安全（3 条）
 
