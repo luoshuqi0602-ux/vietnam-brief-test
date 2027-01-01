@@ -1,5 +1,5 @@
 # 菲律宾国别动态每日简报 (2027-01-01)
-> 更新时间：2027-01-01 20:20 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 2 条）
+> 更新时间：2027-01-01 23:16 (UTC+8) | 模式：审校版 | 本期精选 24 条（高冲击候选 2 条）
 
 ## 1. 政治：党政会议、政策、法治与治理（5 条）
 
@@ -33,45 +33,45 @@
    - 
    - 来源：astig.ph（01-01 12:09） | 情绪：偏空 | 主体：侨汇/BPO外贸 / 财团龙头(Ayala/SM/SMC) | [原文](https://news.google.com/rss/articles/CBMie0FVX3lxTFBGSmUxUWNrZy1uVVVkM2x4SW51VkxaMnRaSW95a0hfVVhWUVlpbS1pT0MwRmJKaGpwNEl4RFNDNXlPbklicEs3WFZhM2I1MDNONDgtV05uX1hTVDY4SGtOQ0o3TXhBaElpUmJCVzN5bUpoOFE0SEZPTmJqRQ?oc=5)
 
-3. **THE MORNING AFTER. Smog blankets the skies of Manila on Friday (Jan…**
+3. **Philippines hikes tariff on imported rice**
+   - 
+   - 来源：The Peninsula Qatar（01-01 23:13） | 情绪：偏空 | 主体：侨汇/BPO外贸 / 通胀/PSA宏观 | [原文](https://news.google.com/rss/articles/CBMilAFBVV95cUxQRl9sOWhucmRQNTdmbmQxYlNHX3VDdFI0bEFxUlotUjFXZUlTZjVFNlBuSHV6Q3Z6SmxOZVRKU3pobzB5QzRpd2Vkbm1DSGdFTjZ4dmpsZU5oc19HWndSU1dKTk9mU1d2SkxEMUJKbFVRY0hqOFNlaFFPcEhhZ2lLaVhOOGN4eHdKbWljcU80bENSSGti?oc=5)
+
+4. **THE MORNING AFTER. Smog blankets the skies of Manila on Friday (Jan…**
    - 
    - 来源：Facebook（01-01 11:35） | 情绪：中性 | [原文](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUGlDQllHQjlrcERkVmlzdzZBQ2Z2bGZMSHJEZGdHZXIycDQzRUpaRW9HTTFCcFF0RklWZ0JyWVFKbkt3QjhMTlhuRUw4QWlDZGxwT1J5Qjl5MTVRV0M1RWxfUTloQnhidmtWbURneVFsYnNLa3ZISmpMZnFRMlNhNkhaWmpUdG1KbXZrV19oQlRVY1UtUm5FNGtRaGNucmV0Z2UxVGhrM1VFdVFoLThRaFZUQ1RMQlhjamp1OUI1UnZNUmJYaXcwbzhZa1VCT1hIWk5z?oc=5)
 
-4. **NAIA handled record 52.32 million passengers in 2026**
+5. **Experts see further challenges for PH economy in 2027, but recovery remains possible**
+   - 
+   - 来源：GMA News Money（01-01 22:44） | 情绪：中性 | [原文](https://www.gmanetwork.com/news/money/economy/1014333/experts-see-further-challenges-for-ph-economy-in-2027-but-recovery-remains-possible/story/)
+
+6. **NAIA handled record 52.32 million passengers in 2026**
    - The country's busiest airport accommodated nearly 50% more passengers than its original design capacity in 2026.
    - 来源：Philstar Business（01-01 17:51） | 情绪：中性 | [原文](https://www.philstar.com/headlines/2027/01/01/2580367/naia-handled-record-5232-million-passengers-2026)
 
-5. **Massive crowd fills SM Mall of Asia for the biggest Kapuso Countdown to 2027**
+7. **Massive crowd fills SM Mall of Asia for the biggest Kapuso Countdown to 2027**
    - 
    - 来源：BusinessWorld PH（01-01 15:55） | 情绪：偏多 | [原文](https://bworldonline.com/spotlight/2027/01/01/803993/massive-crowd-fills-sm-mall-of-asia-for-the-biggest-kapuso-countdown-to-2027/)
 
-6. **Gasoline prices seen rising by P2 a liter, diesel falling next week**
+8. **Gasoline prices seen rising by P2 a liter, diesel falling next week**
    - Motorists face mixed fuel price adjustments in the first week of 2027.
    - 来源：Philstar Business（01-01 15:02） | 情绪：偏空 | 主体：通胀/PSA宏观 | [原文](https://www.philstar.com/business/2027/01/01/2580360/gasoline-prices-seen-rising-p2-liter-diesel-falling-next-week)
 
-7. **[Market Rider] Behind the divestment deals of Ayala Corp. and JG Summit**
+9. **[Market Rider] Behind the divestment deals of Ayala Corp. and JG Summit**
    - 
    - 来源：Rappler Business（01-01 10:17） | 情绪：偏多 | 主体：财团龙头(Ayala/SM/SMC) | [原文](https://www.rappler.com/business/market-rider-question-behind-divestment-deals-ayala-corp-imi-jg-summit/)
 
-8. **US stocks stumble to end 2026, down for fourth straight day**
+10. **US stocks stumble to end 2026, down for fourth straight day**
    - 
    - 来源：GMA News Money（01-01 05:44） | 情绪：中性 | [原文](https://www.gmanetwork.com/news/money/economy/1014263/us-stocks-stumble-to-end-2026-down-for-fourth-straight-day/story/)
 
-9. **PlayTime Entertainment eyes sustained momentum**
+11. **PlayTime Entertainment eyes sustained momentum**
    - PlayTime Entertainment wants to sustain its strong momentum as it enters 2027 with a more diverse entertainment platform.
    - 来源：Philstar Business（01-01 00:00） | 情绪：中性 | [原文](https://www.philstar.com/business/2027/01/01/2580217/playtime-entertainment-eyes-sustained-momentum)
 
-10. **PCIC to roll out expanded coconut insurance package**
+12. **PCIC to roll out expanded coconut insurance package**
    - 
    - 来源：Philstar Business（01-01 00:00） | 情绪：偏多 | [原文](https://www.philstar.com/business/2027/01/01/2580228/pcic-roll-out-expanded-coconut-insurance-package)
-
-11. **‘Philippines firms must improve readiness for Al adoption’ billion**
-   - 
-   - 来源：Philstar Business（01-01 00:00） | 情绪：中性 | [原文](https://www.philstar.com/business/2027/01/01/2580230/philippines-firms-must-improve-readiness-al-adoption-billion)
-
-12. **Fastest-growing digital banks post biggest losses**
-   - 
-   - 来源：Philstar Business（01-01 00:00） | 情绪：偏多 | 主体：BSP/菲律宾央行 | [原文](https://www.philstar.com/business/2027/01/01/2580231/fastest-growing-digital-banks-post-biggest-losses)
 
 ## 3. 文化：文旅、文艺、非遗与体育（1 条）
 
@@ -81,23 +81,23 @@
 
 ## 4. 社会：教育、医疗、民生与公共安全（3 条）
 
-1. **Education, tax, justice treaties set for faster Senate review**
+1. **Beyond the Stereotype: Understanding the reality of healthcare BPO careers**
+   - 
+   - 来源：Manila Standard（01-01 20:35） | 情绪：中性 | 主体：侨汇/BPO外贸 | [原文](https://news.google.com/rss/articles/CBMisAFBVV95cUxNRzlQOUgtRFhVRjhPUFNRdm9BVFVJWkdWenEzY1pHTFd0RDZqMXZGSmJwUk02M3RSV0ZXMVZjZkx4RDZXamt6ZUxGcFE0RHU2Z3BTakdLTEtURXlpSEJUWDRDR1MyUm9FeVA1cEloZHpNNUt6VmJyejVBd194MTl4NnQwUG9pM0pnalNIaFBiSnBkb0x6SjMxeklxOEJsbzJBNUZWbmxSeHNzaDc3UzU2Tw?oc=5)
+
+2. **Education, tax, justice treaties set for faster Senate review**
    - 
    - 来源：Manila Standard（01-01 17:37） | 情绪：中性 | 主体：马科斯/杜特尔特政局 | [原文](https://news.google.com/rss/articles/CBMilgFBVV95cUxPYktSYVBadmN6UW5aUmY0NUVqSDFUbXN5eHAzQ0RYWU8wWGFlcHlFRTNoeWJqNG5FaVNGVzVNUmNiTENHRnpDVzJnVEY3ZmRaV2NPOVFVR2ktejl6UTU1QkdHMmp6NmpKemxNVmdEMW10SFFmcHdKX09ORnpoZ1pBMUVDYmViR3U2RURvdXFlY3JFb0dUdFE?oc=5)
 
-2. **FORMER CTG MEMBER SURRENDERS; FIREARMS, EXPLOSIVES RECOVERED IN BULACAN As the country…**
+3. **FORMER CTG MEMBER SURRENDERS; FIREARMS, EXPLOSIVES RECOVERED IN BULACAN As the country…**
    - 
    - 来源：Facebook（01-01 17:24） | 情绪：中性 | 主体：财团龙头(Ayala/SM/SMC) | [原文](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUGN5eEpKTlFFY0drendrRlc2Z1oySjVPZFRzY3VjVzZNRGdvX011YmZiSmtwT09wUnMwU3NYTzhJek1XaG9mN1ZreERxQmF1VGhjbFUyZWFIaVRITjRrb2h1SERoVzVkWl9RZ2tlX1VHUEU3RTdyXzJPTXltVnkwY0ZnOFhmWUQwMnBDOWptckU1QmhXNEl5YnNGbzdnU2txVDNzWlBwYV9KZzVMTTQ2VU9HZVBLb05IcV8wQjBPb3FDcUs1a0wzNnNpUldRUU1VNk5SYQ?oc=5)
 
-3. **Omega Healthcare Scales USRN Hiring Across Its Manila and Cebu Delivery Centers**
-   - 
-   - 来源：Manila Standard（01-01 10:06） | 情绪：中性 | [原文](https://news.google.com/rss/articles/CBMitwFBVV95cUxNa2JDQks3OENKZTY3NmZfazVWTkVnM0lJZUFGWERoVEtoa3JOS28wLVNGV2xqVkpEUHUxMl9YNWdOMEtES28yWk9pUGJWWXlsWDRHNVFvRzhKTzJTQk9IRzhBTjUxaTZBdThnd0w1N3VPYlFFUEJpNk55Y1pGdlF0SFAtSmU4NlFSWUtPT0loVXBtcGhRa0psT2F6dUl5cEd4NDlLRzBmc2M4NUtRRmNLMlN0MU5KbVU?oc=5)
-
 ## 5. 生态：环保、污染治理与绿色发展（1 条）
 
-1. **Five air quality monitoring stations in Metro Manila recorded emergency-level pollution…**
+1. **Air pollution hits emergency levels at nine monitoring stations in the Philippines…**
    - 
-   - 来源：Facebook（01-01 13:22） | 情绪：偏空 | [原文](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcUZwU1UyZ1BPU2Zwd2RfRnpEZVhjTTdGYzVTRGdmRmNaV2xGNi1TTXdFdFA1cGNwcTVvV2VFaURZR3R5RDhXa2I0UTZONExJT2VseG5MeEVSX3Q4Tmp1MVlObVVVb2ZxVnhJdjJwemhyd3oxUTdZUUhlMi1ZdUE4amRwYzBOdTZTNjVrdWg2ZWlCWHpyaXZTSnVUUmtSQjU2SGc1YnFQbE9uelhuRU9pSTBDWlRMUTdpVFZGRzF1NWFqRWZnYURva1o2RExSSTNtUjRxVg?oc=5)
+   - 来源：联合早报（01-01 21:40） | 情绪：偏空 | [原文](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPc1BpOWZNLXVnTTZMbjdaMC0zTFdXcEZKVE0wa2RlZlhvRmdEVVIyZ3pFaHBOYlFiWEVLdkRFYV83Qmp0WGRPVXRhdDVxRVBWSlIzOHhhVmoyX3JMd0pDSWxCX1kxT3d1THpqeENuMldLX0dVY2JYcnJ6b3oxd0NOc3lHUmxqdTJjbGlBMDJwOHV5cXhjcXpIRWlGRGdxdlNQZ1dhMnUwOWVTRU9DbEhFT2VmN0N4R0hwVTMyNnV5bWQ4VE5mVVhVZnlNNDFub1NXNGNhbQ?oc=5)
 
 ## 7. 军事：国防建设与防务安全（2 条）
 

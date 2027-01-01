@@ -1,5 +1,5 @@
 # 泰国国别动态每日简报 (2027-01-01)
-> 更新时间：2027-01-01 20:18 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 24 条（高冲击候选 0 条）
+> 更新时间：2027-01-01 23:16 (UTC+8) | 模式：审校版 | 本期精选 24 条（高冲击候选 0 条）
 
 ## 1. 政治：党政会议、政策、法治与治理（5 条）
 
@@ -7,21 +7,21 @@
    - KRABI: Police have arrested a seventh suspect in a human trafficking network operating on Koh Tao Than, with 14 others still wanted.
    - 来源：Bangkok Post 泰国政治（01-01 05:32） | 情绪：偏空 | 主体：美泰关税/汽车产业链 | [原文](https://www.bangkokpost.com/thailand/general/3380360/another-arrest-in-trafficking-probe)
 
-2. **Anutin’s 2027 agenda pledges stability and growth**
+2. **Tesla Prices in Thailand Just Jumped 45% Overnight. Here’s Why**
+   - Tesla raised Model 3 and Model Y prices in Thailand by about 45% on January 1. Here's what each one costs now and the tax change behind it.
+   - 来源：Tesla North（01-01 14:46） | 情绪：中性 | [原文](https://teslanorth.com/2027/01/01/tesla-thailand-price-increase-ev-tax-2027/)
+
+3. **Anutin’s 2027 agenda pledges stability and growth**
    - 
    - 来源：Bangkok Post 头条（01-01 14:41） | 情绪：偏多 | 主体：泰国政府/国会 / 美泰关税/汽车产业链 | [原文](https://www.bangkokpost.com/thailand/general/3380384/anutins-2027-agenda-pledges-stability-and-growth)
 
-3. **Legal challenges could upset govt**
+4. **Legal challenges could upset govt**
    - 
    - 来源：Bangkok Post 头条（01-01 07:16） | 情绪：中性 | 主体：泰国政府/国会 / 美泰关税/汽车产业链 | [原文](https://www.bangkokpost.com/thailand/politics/3380318/legal-challenges-could-upset-govt)
 
-4. **Senate case 'threatens' ruling party**
+5. **Senate case 'threatens' ruling party**
    - 
    - 来源：Bangkok Post 头条（01-01 06:25） | 情绪：偏空 | [原文](https://www.bangkokpost.com/thailand/politics/3380249/senate-case-threatens-ruling-party)
-
-5. **Eleven Timorese held for overstays**
-   - 
-   - 来源：Bangkok Post 泰国政治（01-01 04:46） | 情绪：偏空 | 主体：美泰关税/汽车产业链 | [原文](https://www.bangkokpost.com/thailand/general/3380368/eleven-timorese-held-for-overstays)
 
 ## 2. 经济：发展、产业、财税、金融与贸易（11 条）
 
@@ -37,43 +37,43 @@
    - 
    - 来源：Reuters（01-01 14:47） | 情绪：中性 | [原文](https://news.google.com/rss/articles/CBMinwFBVV95cUxOdlNEUW5SMDZYYm5KXzhqRVpVZndqeFUyWWE0SGhzaUJsR2ZucjdfeFZVbHBIY21QTVBwQU1vdUs1bzRpMzVrNmRLUGp4VEdmQmdZOGREbXNGTmY3NFE2ZmdIY2hkeHlTUVp6c1RRV2NYVElDaEJnc0FIWXY4ZllVQW9yeTF1blg1cllGZ1UxQ3lKYVprQm9TMllHb081OTQ?oc=5)
 
-4. **Japan opens door to robotaxis, but can they save aging communities?**
+4. **TOA Paint Thailand PCL (TOA_f.BK) | Stock Price & Latest News**
+   - 
+   - 来源：Reuters（01-01 13:28） | 情绪：中性 | [原文](https://news.google.com/rss/articles/CBMibkFVX3lxTE1HRFJVZDNBMGxQR1lIcWJabUhGc2hmQnl5TnJHakZqNTJLSzFBU3E1dHIwMWZJemdIdHBzXzJaNjRIczVmNWNueDV3UHFKSExFMEtoUmlDaUpjbWlWdmtTX3JmVlRuZ01yQlBYMzhR?oc=5)
+
+5. **Japan opens door to robotaxis, but can they save aging communities?**
    - 
    - 来源：Nikkei Asia（01-01 11:46） | 情绪：中性 | [原文](https://news.google.com/rss/articles/CBMirwFBVV95cUxOeW9NbHJ6OXl5UU1qYWNqX3ZpdV9zbzB5aHMzd245VkJBLVNFWjdMS3QwV0pQVWt2a0VCYnBDNjhIQ0YtRkUyTHlPM0FHblRYVUdZSWJEOEZrWWhKSWFuendnLU5fNzl1ZUlKdFpQaW5zYzk3aExJbmdLZE1fOHJzUUtwbFlqYjUyRXVtNk94bV9hRXR0MFZUOGZMaWJ2ZjlSYktfaTlKX2ZsZGU5bVlN?oc=5)
 
-5. **Thailand Enters Investment-Led Growth Cycle as Krungsri Research Sees 2.5% GDP…**
+6. **Thailand Enters Investment-Led Growth Cycle as Krungsri Research Sees 2.5% GDP…**
    - 
    - 来源：kaohoon international（01-01 11:00） | 情绪：偏多 | [原文](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9rS1BJdWI2Tk9oMmduTXRoU3NQOVhHUWVVaWt4cGRIOVBFZnVKT0N0aXk1aHV0eDViYUtvaUlQRG1GakFmb2JhWFliVDRWLWRRci1JUjc2eTl6eUJDUERBYnBZYw?oc=5)
 
-6. **Suphajee’s 2026 Test: Overhauling Thai Trade Amid Tariff Wars and Domestic Pressure**
+7. **Suphajee’s 2026 Test: Overhauling Thai Trade Amid Tariff Wars and Domestic Pressure**
    - 
    - 来源：Nation Thailand（01-01 10:19） | 情绪：偏空 | 主体：美泰关税/汽车产业链 | [原文](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVZ3hQakFvLVh0aGc1bHZuY29tSWJ3QTA5UTN0R182Y3Z3clJsNU5YbFJjOEtTaEQxMDhycEh4Q1ZyT2VnRFJ2RHhUY29adS1JcUtyeVFMZWp6Q1Y2NFQ0UlB4N01PeTQ?oc=5)
-
-7. **Seriously harmful levels of smog blanket Bangkok, 19 provinces**
-   - 
-   - 来源：Bangkok Post 头条（01-01 13:18） | 情绪：中性 | 主体：美泰关税/汽车产业链 | [原文](https://www.bangkokpost.com/thailand/general/3380379/seriously-harmful-levels-of-smog-blanket-bangkok-19-provinces)
 
 8. **Climate shock and El Niño**
    - 
    - 来源：Bangkok Post 商业（01-01 09:04） | 情绪：偏空 | 主体：美泰关税/汽车产业链 | [原文](https://www.bangkokpost.com/business/general/3380339/climate-shock-and-el-niño)
 
-9. **Geopolitical risks and tech-driven geoeconomics**
-   - 
-   - 来源：Bangkok Post 商业（01-01 07:56） | 情绪：偏空 | 主体：美泰关税/汽车产业链 | [原文](https://www.bangkokpost.com/business/general/3380342/geopolitical-risks-and-techdriven-geoeconomics)
-
-10. **Online fraudsters on parade**
+9. **Online fraudsters on parade**
    - A familiar voice on the phone may no longer mean the caller is someone you know. Even a face on a video call could be fabricated.
    - 来源：Bangkok Post 头条（01-01 07:29） | 情绪：中性 | 主体：美泰关税/汽车产业链 | [原文](https://www.bangkokpost.com/thailand/general/3380315/online-fraudsters-on-parade)
 
-11. **Cyber-attacks**
+10. **Cyber-attacks**
    - 
    - 来源：Bangkok Post 商业（01-01 07:28） | 情绪：中性 | [原文](https://www.bangkokpost.com/business/general/3380336/cyberattacks)
 
+11. **Year of turmoil and trouble ahead**
+   - 
+   - 来源：Bangkok Post 头条（01-01 07:11） | 情绪：中性 | 主体：美泰关税/汽车产业链 | [原文](https://www.bangkokpost.com/thailand/general/3380309/year-of-turmoil-and-trouble-ahead)
+
 ## 3. 文化：文旅、文艺、非遗与体育（2 条）
 
-1. **Chiang Mai festival charged over illegal lantern release**
+1. **Thailand enhances tourism value through service quality.**
    - 
-   - 来源：Bangkok Post 泰国政治（01-01 18:03） | 情绪：中性 | 主体：SET/泰国股市 | [原文](https://www.bangkokpost.com/thailand/general/3380409/chiang-mai-festival-charged-over-illegal-lantern-release)
+   - 来源：Vietnam.vn（01-01 22:53） | 情绪：中性 | [原文](https://news.google.com/rss/articles/CBMihgFBVV95cUxPdlVnbVNMWEJ2cjdSOG93QzNUVnBkTGtGd1AyM3B2dzdOY1diY0lCc3JuM0F3YWlDd01rSm4wTTFGYzNrMUtGRlV3X0tRY0NxZnpwT1hUTHpuNTJaOHNWY0FOU0tnTS1oMjRPUjlyRjhOUEJORUZaYW1GMkk3U0FvR2NIcmlSZw?oc=5)
 
 2. **Firework blast kills tourist, injures another on Phuket beach**
    - 

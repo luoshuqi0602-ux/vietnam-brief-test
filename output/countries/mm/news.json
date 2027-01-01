@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T20:22:18.796040+08:00",
-  "batch_id": "53136967031-1",
+  "generated_at": "2027-01-01T23:16:08.624834+08:00",
+  "batch_id": "53156968427-1",
   "country": {
     "code": "mm",
     "flag": "🇲🇲",
@@ -24,21 +24,21 @@
       "id": "eleven_mm",
       "name": "Eleven Myanmar",
       "lang": "en",
-      "count": 0,
-      "error": "HTTPError: HTTP Error 403: Forbidden",
-      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "count": 2,
+      "error": null,
+      "primary_error": null,
       "actual_source": "Eleven Myanmar",
       "used_fallback": false,
       "today_count": 0,
-      "latest_date": ""
+      "latest_date": "2022-05-11"
     },
     {
       "id": "myanmar_now_en",
       "name": "Myanmar Now",
       "lang": "en",
       "count": 0,
-      "error": "HTTPError: HTTP Error 403: Forbidden",
-      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "error": "ParseError: syntax error: line 1, column 0",
+      "primary_error": "ParseError: syntax error: line 1, column 0",
       "actual_source": "Myanmar Now",
       "used_fallback": false,
       "today_count": 0,
@@ -60,12 +60,12 @@
       "id": "gnews_zh_finance",
       "name": "中文缅甸政经快讯",
       "lang": "zh",
-      "count": 12,
+      "count": 15,
       "error": null,
       "primary_error": null,
       "actual_source": "中文缅甸政经快讯",
       "used_fallback": false,
-      "today_count": 10,
+      "today_count": 14,
       "latest_date": "2027-01-01"
     },
     {
@@ -96,7 +96,7 @@
       "id": "bing_policy",
       "name": "外汇管制与金融政策（Bing）",
       "lang": "en",
-      "count": 1,
+      "count": 2,
       "error": null,
       "primary_error": null,
       "actual_source": "外汇管制与金融政策（Bing）",
@@ -120,12 +120,12 @@
       "id": "bing_politics",
       "name": "政局、大选与冲突治理（Bing）",
       "lang": "en",
-      "count": 4,
+      "count": 3,
       "error": null,
       "primary_error": null,
       "actual_source": "政局、大选与冲突治理（Bing）",
       "used_fallback": false,
-      "today_count": 2,
+      "today_count": 1,
       "latest_date": "2027-01-01"
     },
     {
@@ -137,7 +137,7 @@
       "primary_error": null,
       "actual_source": "稀土、边贸与能源通道（Bing）",
       "used_fallback": false,
-      "today_count": 2,
+      "today_count": 1,
       "latest_date": "2027-01-01"
     },
     {
@@ -197,7 +197,7 @@
       "primary_error": null,
       "actual_source": "银行流动性与企业信用（Bing）",
       "used_fallback": false,
-      "today_count": 1,
+      "today_count": 2,
       "latest_date": "2027-01-01"
     }
   ],
@@ -251,7 +251,7 @@
   },
   "curated_count": 24,
   "high_shocks": 0,
-  "archive_count": 1230,
+  "archive_count": 1238,
   "pdf": "briefing_latest.pdf",
   "articles": [
     {
@@ -279,7 +279,7 @@
       "sentiment_score": -0.55,
       "policy_flag": false,
       "entities_json": "[\"FATF/欧美制裁\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2027-01-01",
       "body_text": "数量不多，可这六家干的买卖，说出来让人后背发凉——给缅甸的电诈园区供网，给柬埔寨的电诈园区提供安保。\n\n一个管“通”，一个管“关”。网线一接，园区开张；保安一站，人进去就难出来。\n\n名单里还夹着个特殊人物：柬埔寨现役上校军官，美国连穿制服的都一块儿点名了？\n\n这次上榜的6家企业里，有一家身份格外特殊—— 老挝本土电信运营商Laos Mobile 。另外5家都是做安保的，唯独它是搞网络的，相当于电诈园区的“专属网络服务商”。\n\n很多人可能会纳闷： 缅甸的电诈园区，干嘛找老挝的公司供网？ 缅甸本地没有电信运营商吗？道理很简单：正规运营商受监管约束，不敢接这种明摆着违法的生意。\n\n只有边境地带的中小运营商，监管松、胆子大，愿意为了高利润铤而走险。美方公布的操作细节很直白：Laos Mobile没有直接从老挝本国拉光缆，而是绕了个弯，先通过泰国的合作公司把光缆铺到泰缅边境的泰国一侧，再派技术人员偷偷跨境，把线路接到缅甸境内的泰昌园区。\n\n这个泰昌园区还有好几个别名，有人叫它Kyuakhat赌场，也有人称它Ko Sai，就坐落在缅甸边境城镇Kyaukhat附近，是当地出了名的电诈窝点。\n\n光把网线拉进去还不算完，这家公司还安排了专人常驻周边，给园区提供日常网络维护、故障排查等技术支持，等于给诈骗团伙配了全职IT团队。\n\n更过分的是，他们还专门给园区提供IP代理服务，帮诈骗分子把网络地址伪装成美国本土IP。\n\n费这么大劲伪装美国IP图什么？说白了就是为了更好地骗美国人。有了美国本地IP，诈骗分子就能顺利注册美国的社交账号、金融平台账号，伪装成美国本地人或者正规机构下手，受害者的警惕性会低很多，得手概率自然更高。\n\n美方明确表示，Laos Mobile的工作人员和园区管理层一直保持定期联系，对园区内的诈骗活动心知肚明，完全是明知故犯。\n\n就在制裁名单公布的同一天，美国司法部下属的“诈骗中心打击小组”还公开了对一名叫吴华刚的男子的起诉，指控他实际控制Laos Mobile，在执法人员已经发出警告的情况下，依然继续为园区的网络基础设施支付费用，维持网络服务。\n\n当然，这些指控目前还处于司法审理阶段，最终结论要等法院判决。我一直觉得，很多人骂电诈，都只盯着台前打电话、聊微信的骗子，却忽略了背后这些提供基础设施的服务商，他们才是整个电诈产业真正的“供血者”。\n\n你想想，一个园区里哪怕有上千个骗子，没了网络他们什么都干不了——诈骗脚本发不出去，语音电话打不通，连受害者都联系不上。\n\n一家运营商可以同时给十几个、几十个园区供网，相当于撑起了一整片电诈产业。他们赚的每一分钱，都建立在无数受害者的损失之上，说他们是电诈的“隐形合伙人”，一点都不夸张。\n\n可能很少有人知道，这种跨境私拉光缆的操作，早就成了东南亚边境电诈园区的公开潜规则。\n\n为了躲避各国监管，园区基本不会用当地正规运营商的网络，都是找周边国家的中小运营商，从边境偷偷拉线。\n\n他们还会频繁更换线路和IP地址，打一枪换一个地方，给执法追查带来了很大难度。\n\n管“通”的说完了，再说说管“关”的。剩下5家上榜企业，全是柬埔寨的本土安保公司，分别是Leap Somnang安保、Security Response Cambodia、ZD安保、Dara安保、Best Cambodia安保。\n\n听名字就是普通的保安服务公司，可他们服务的客户不是写字楼、商场，而是柬埔寨境内的电诈园区。他们的工作，也远不止站在门口登记车辆、看监控这么简单。\n\n大家都知道，很多电诈园区里有不少被逼着从事诈骗的人，天天都有人想逃跑。要是没有强硬的安保力量盯着，园区根本管不住人。\n\n这些安保公司承担的，就是园区的人员出入管控、周边巡逻布防的职责，说白了就是帮园区“看住人”，不让里面的人随便跑出来。\n\n这次的制裁名单里，还顺带点名了两名个人。一个是Leap Somnang安保公司的老板Phat Kimleap，另一个名叫Ban Sophat。\n\n美方称，Ban Sophat是柬埔寨皇家武装部队的现役上校，同时还担任这家安保公司的顾问。\n\n一名现役军官，给服务电诈园区的安保公司当顾问，这背后意味着什么，不用明说大家也能想明白。\n\n在东南亚很多地方，私人安保公司想做这种灰色生意，没有官方背景根本站不住脚。有了军方人员的参与，不光能应付日常的各类检查，真出了什么事也能顺利摆平。\n\n在我看来，东南亚不少电诈园区能明目张胆地存在，根本不是因为藏得有多隐蔽，而是背后有当地的利益势力撑腰。\n\n这些安保公司明面上是合法注册的商业机构，实际上就是园区的“私人看管队伍”，背后还牵扯着当地的军警关系网。\n\n你想想，要是没有当地势力的默许甚至包庇，这么大的园区天天人来人往，怎么可能长期没人管？\n\n美国这次直接点名现役军官，等于直接捅破了这层窗户纸，要是没有实打实的证据，绝不会随便点名一国的现役军人。\n\n看到这儿可能有人会问：美国的制裁到底有多大用？这些公司都在东南亚，在美国能有多少资产？冻资产不就是做做样子吗？\n\n要是真这么想，可就低估了这种制裁的实际杀伤力。这次制裁的法律依据，是经过修订的第13694号行政令，以及2026年3月6日发布的第14390号行政令，核心目标就是打击针对美国公民的网络犯罪、各类欺诈和掠夺性骗局。\n\n具体的制裁措施看起来不多，但每一招都打在要害上 ：第一，被制裁对象在美国境内的所有资产全部冻结，一分钱都无法动用；\n\n第二，有个“50%所有权规则” ——只要是被制裁对象直接或间接、单独或合计持股超过50%的实体，哪怕没出现在制裁名单上，也会被同步冻结资产；\n\n第三，所有美国个人和企业都不得与被制裁对象进行任何交易，违反者还可能面临高额民事罚款。\n\n很多人不知道这个“50%规则”的厉害之处。举个例子，要是这家被制裁的安保公司，还偷偷注册了贸易公司、餐饮公司，只要持股比例超过50%，这些公司全都会被连带制裁。\n\n更关键的是，全球绝大多数银行和企业都怕被美国制裁牵连，哪怕不是美国公司，只要还在使用美元进行跨境结算，就绝不敢跟上了制裁名单的对象做生意——万一自己也被盯上，损失可就大了。\n\n所以说，制裁名单真正的杀伤力，从来不是冻结那点现成的资产，而是直接断了你的商业活路。只要上了名单，全世界没人敢跟你做生意，转账、进货、签合同全都会受阻，生意根本做不下去。",
       "summary_basis": "fulltext",
       "detail_zh": "",
@@ -302,6 +302,55 @@
       "source_count": 1,
       "merged_ids": [
         "9b006797e9d5d1b7"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "c277343bca95bd97",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOalYzYlJ0dEE1VHIyNW1ISklxUVN1UmtydHNMV3hkZHZOWVJwcUZGbG55OUE0VFZwUUg1cDhzSVBYTU8zSVdZZ2o3RnNxTDZZZ1FyXzFtNVZ4U3kzLV9INmg3Zm1PdVV1TWIyUjBLdnoxVnNBaXo4ajg4ZkhPQm10cllWNDBvODdtaFJIMEVIY2pWaV81TmVNanpDZTA4OTROMm00YTN0X2ltUFdHWkJXd1p3?oc=5",
+      "source_id": "gnews_en_country_7dim",
+      "source_name": "www.thehawk.in",
+      "lang": "en",
+      "raw_title": "India and Myanmar sign five-year Cultural Exchange Programme",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2027-01-01T15:05:03+00:00",
+      "fetched_at": "2027-01-01T15:16:00.884671+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "culture",
+      "title": "India and Myanmar sign five-year Cultural Exchange Programme",
+      "summary": "",
+      "importance": 3,
+      "tags_json": "[\"文化\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": false,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "文化"
+      ],
+      "entities": [],
+      "detail_points": [],
+      "direct_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOalYzYlJ0dEE1VHIyNW1ISklxUVN1UmtydHNMV3hkZHZOWVJwcUZGbG55OUE0VFZwUUg1cDhzSVBYTU8zSVdZZ2o3RnNxTDZZZ1FyXzFtNVZ4U3kzLV9INmg3Zm1PdVV1TWIyUjBLdnoxVnNBaXo4ajg4ZkhPQm10cllWNDBvODdtaFJIMEVIY2pWaV81TmVNanpDZTA4OTROMm00YTN0X2ltUFdHWkJXd1p3?oc=5",
+      "related_sources": [
+        {
+          "source_name": "www.thehawk.in",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOalYzYlJ0dEE1VHIyNW1ISklxUVN1UmtydHNMV3hkZHZOWVJwcUZGbG55OUE0VFZwUUg1cDhzSVBYTU8zSVdZZ2o3RnNxTDZZZ1FyXzFtNVZ4U3kzLV9INmg3Zm1PdVV1TWIyUjBLdnoxVnNBaXo4ajg4ZkhPQm10cllWNDBvODdtaFJIMEVIY2pWaV81TmVNanpDZTA4OTROMm00YTN0X2ltUFdHWkJXd1p3?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "c277343bca95bd97"
       ],
       "local_image": ""
     },
@@ -330,7 +379,7 @@
       "sentiment_score": 0.0,
       "policy_flag": true,
       "entities_json": "[]",
-      "first_shown_date": null,
+      "first_shown_date": "2027-01-01",
       "body_text": "",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -351,55 +400,6 @@
       "source_count": 1,
       "merged_ids": [
         "d2fdce646add6fa4"
-      ],
-      "local_image": ""
-    },
-    {
-      "id": "252aa2a6aa0f6f30",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVW1zQlZzU25nVXVCd1BTeHY2ZTk4MldHMTJNYkNRRF9CbllXbEtMRnhlMmdyelRaWVlJY2NvTGdIVXR2eUpYWXVzSjc5SW1EUUVTRHlIaWJ4NUowMUVJTTZ4OWl4a2JFdl93SjBZMzhYZ3lNQVh2VXFGQnJJeXVtWWtEem1ReTQ5RU9fUG9GaE5vZ1J4amRXcG5zRnkyaHkxZlhUai0yWktCQzFzY3NwN0phTGJOak5t0gG-AUFVX3lxTE5EZng2UGNSaXNpQ0tjUE9VREotVmVzX21kX3RYZk1QTUsxOGxsT3VtV3JMZnpWVEJqS2J2OEFGSzh4NHpIcDEya0FxOFB5cTlXMVhNU0FOODd4U0E1M0s1Q2FTUkJiVWFEQVppeTNtSlI5MFZyaVlhMXVoYW5MdG51TDBleEpSLUJCWHNzVFE3eFJvbmpHU1NmdG56QXJmd1dLVFhPYkRoUHRaNTVWZTlpT2pMTHpaTHRZZ1hkVFE?oc=5",
-      "source_id": "gnews_en_country_7dim",
-      "source_name": "Khaosod English",
-      "lang": "en",
-      "raw_title": "Rain performs at Myanmar New Year celebration despite heavy criticism",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2027-01-01T10:42:17+00:00",
-      "fetched_at": "2027-01-01T12:22:12.668926+00:00",
-      "category_hint": "mixed",
-      "processed": 1,
-      "processed_mode": "heuristic",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "Rain performs at Myanmar New Year celebration despite heavy criticism",
-      "summary": "",
-      "importance": 3,
-      "tags_json": "[\"经济\"]",
-      "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "policy_flag": false,
-      "entities_json": "[]",
-      "first_shown_date": null,
-      "body_text": "",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "https://www.khaosodenglish.com/news/2027/01/01/rain-performs-at-myanmar-new-year-celebration-despite-heavy-criticism/",
-      "body_zh": "",
-      "tags": [
-        "经济"
-      ],
-      "entities": [],
-      "detail_points": [],
-      "direct_url": "https://www.khaosodenglish.com/news/2027/01/01/rain-performs-at-myanmar-new-year-celebration-despite-heavy-criticism/",
-      "related_sources": [
-        {
-          "source_name": "Khaosod English",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVW1zQlZzU25nVXVCd1BTeHY2ZTk4MldHMTJNYkNRRF9CbllXbEtMRnhlMmdyelRaWVlJY2NvTGdIVXR2eUpYWXVzSjc5SW1EUUVTRHlIaWJ4NUowMUVJTTZ4OWl4a2JFdl93SjBZMzhYZ3lNQVh2VXFGQnJJeXVtWWtEem1ReTQ5RU9fUG9GaE5vZ1J4amRXcG5zRnkyaHkxZlhUai0yWktCQzFzY3NwN0phTGJOak5t0gG-AUFVX3lxTE5EZng2UGNSaXNpQ0tjUE9VREotVmVzX21kX3RYZk1QTUsxOGxsT3VtV3JMZnpWVEJqS2J2OEFGSzh4NHpIcDEya0FxOFB5cTlXMVhNU0FOODd4U0E1M0s1Q2FTUkJiVWFEQVppeTNtSlI5MFZyaVlhMXVoYW5MdG51TDBleEpSLUJCWHNzVFE3eFJvbmpHU1NmdG56QXJmd1dLVFhPYkRoUHRaNTVWZTlpT2pMTHpaTHRZZ1hkVFE?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "252aa2a6aa0f6f30"
       ],
       "local_image": ""
     },
@@ -428,7 +428,7 @@
       "sentiment_score": 0.0,
       "policy_flag": false,
       "entities_json": "[]",
-      "first_shown_date": null,
+      "first_shown_date": "2027-01-01",
       "body_text": "A ceremony to launch the transformation of Yangon Port’s four major container terminals such as MITT, TMIT, AWPT and MIP into Digital Port Terminals was held on Friday at Myanmar Industrial Port (MIP).\n\nThe ceremony was attended by Union Minister for Transport U Mya Tun Oo who delivered the opening remarks. Following the ribbon-cutting ceremony, the Union Minister launched the four terminals as Digital Port Terminals, effective on 1 January 2027. The Union Minister and party then inspected MIP jetty’s Control Room, where eight digital port service systems are integrated to manage import cargo handling and cargo clearance through a QR-code-based gate pass system.\n\nIn the subsequent event, the Union Minister gave a speech, calling for ensuring cybersecurity, data protection, and operational resilience. He also urged all to make cooperative efforts to reach to the Smart Port facility in the future. The Managing Director of Myanma Port Authority later briefed on plans to advance from Digital Port operations to Semi-Smart Port and eventually Smart Port status.\n\nThe Union Minister then visited AWPT jetty to inspect digital systems for container loading, yard transportation and storage, export container gate-in and import container collection. During the visit, he emphasized the importance of workplace safety, developing a clear implementation roadmap and technical standards for the phased transition to Semi-Smart and Smart Port operations, monitoring continuous improvements through measurable Key Performance Indicators (KPIs), and continuously developing human resources in line with advances in Artificial Intelligence technology.",
       "summary_basis": "fulltext",
       "detail_zh": "",
@@ -680,7 +680,7 @@
       "sentiment_score": 0.0,
       "policy_flag": true,
       "entities_json": "[]",
-      "first_shown_date": null,
+      "first_shown_date": "2027-01-01",
       "body_text": "The Union Cabinet’s approval of the signing and ratification of the Agreement on Coastal Shipping between India and Myanmar marks an important development in India's regional connectivity strategy. Beyond facilitating maritime trade, the agreement carries considerable economic and strategic significance for India's Northeast, a region whose geographical location offers immense potential but whose connectivity challenges have historically constrained its integration with Southeast Asia.\n\nThe agreement comes at a time when India is seeking to translate its Act East Policy into tangible economic and infrastructural outcomes. The Northeast, sharing international borders with Bangladesh, Bhutan, China, Myanmar and Nepal, occupies a critical position in India's engagement with Southeast Asia. Yet, despite its geographical proximity to the region, inadequate transport infrastructure and dependence on the narrow Siliguri Corridor have limited its economic integration. The coastal shipping agreement offers an opportunity to address some of these structural constraints by creating an alternative maritime route.\n\nThe significance of the agreement lies in its provisions for facilitating coastal shipping operations, simplifying customs and port procedures, recognising shipping documentation and establishing institutional mechanisms for cooperation. A Joint Shipping Committee and a Standard Operating Procedure are expected to provide an administrative framework for smoother maritime movement. These arrangements could reduce procedural delays and improve the predictability of trade between the two countries. However, the agreement should be viewed as an enabling framework rather than an assurance of immediate commercial gains.\n\nThe agreement's strategic importance becomes clearer when viewed alongside the Kaladan Multimodal Transit Transport Project, India's flagship connectivity initiative in Myanmar. Conceived in 2008, the project aims to connect India's eastern seaboard with Mizoram through Myanmar, providing an alternative route to the Northeast. The project comprises three components: a maritime route of approximately 539 kilometres between Haldia and Sittwe Port; an inland waterway stretch of around 158 kilometres from Sittwe to Paletwa along the Kaladan River; and a road connection of approximately 110 kilometres from Paletwa to the India–Myanmar border at Zorinpui, followed by domestic connectivity in Mizoram.\n\nThe inauguration of Sittwe Port in May 2023 was a significant milestone, demonstrating the practical potential of maritime connectivity between the two countries. Nevertheless, the incomplete road component remains a major obstacle. Continuing conflict in Myanmar, particularly in Rakhine State and surrounding areas, has complicated construction and the security of the corridor. The Arakan Army's growing territorial influence further underscores the political and security challenges confronting India's connectivity ambitions.\n\nThe coastal shipping agreement can strengthen the maritime component of this initiative, but it cannot independently resolve the challenges associated with road connectivity and territorial instability. India must theref",
       "summary_basis": "fulltext",
       "detail_zh": "",
@@ -729,7 +729,7 @@
       "sentiment_score": 0.0,
       "policy_flag": true,
       "entities_json": "[]",
-      "first_shown_date": null,
+      "first_shown_date": "2027-01-01",
       "body_text": "Singer and actor Rain has issued an official statement after proceeding with a performance in Myanmar despite concerns that the event was linked to the country's military junta.\n\nRain's agency, Rain Company, released a statement on Jan. 1, saying, \"It was not Rain's solo concert but a general New Year's celebration event for civilians, featuring local artists.\"\n\nThe agency added that it had repeatedly verified the facts with the organizers and received official letters and confirmation documents stating that no individuals affiliated with the military junta held shares or served as executives of the organizing company, according to the Myanmar Directorate of Investment and Company Administration's corporate registry.\n\nIt also said the company was not included on the sanctions lists of the United States or other international authorities.\n\nExplaining why Rain went ahead with the performance, the agency said, \"It was an event we had promised local fans and Korean residents in Myanmar for several months. Neither the artist nor the agency could unilaterally cancel the performance based solely on allegations whose facts had not been verified.\"\n\nRegarding controversy over the high ticket prices, the agency explained that the VVIP seats were table seats for groups of six or more and included food and beverages.\n\nRain performed six songs at the \"2027 New Year Countdown Show\" in Yangon, Myanmar, on Dec. 31 (local time). The event became controversial following allegations that its organizer was linked to the daughter of Myanmar President Min Aung Hlaing, who led the 2021 military coup.\n\nThe son of former State Counsellor Aung San Suu Kyi, the UN special rapporteur on the situation of human rights in Myanmar, and pro-democracy groups in South Korea and abroad called on Rain to withdraw from the event, saying his appearance could be used as propaganda for the military regime.\n\nSuho of K-pop group EXO, who was initially scheduled to perform at the same event, withdrew amid continued opposition from fans.\n\nRain Company said, \"We sincerely hope this performance will not be overinterpreted or distorted beyond its original purpose. We will continue to examine all matters related to our artist's activities with greater care.\"\n\n\"This article was translated using AI and may differ slightly from the original.\"",
       "summary_basis": "fulltext",
       "detail_zh": "",
@@ -779,7 +779,7 @@
       "sentiment_score": 0.0,
       "policy_flag": true,
       "entities_json": "[]",
-      "first_shown_date": null,
+      "first_shown_date": "2027-01-01",
       "body_text": "The aviation industry is losing its shine with foreign investors, offering a window into problems into the reforming country. The WSJ's Deborah Kan speaks with aviation expert Brendan Sobie from ...",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -1483,6 +1483,7 @@
       "source_count": 2,
       "merged_ids": [
         "1dd4d708e85de2a1",
+        "66371d7c8ed2a5e2",
         "92d5be4f1c547f7d"
       ],
       "local_image": "images/1dd4d708e85de2a1.jpg"
