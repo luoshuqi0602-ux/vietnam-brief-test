@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T01:42:00.512936+08:00",
-  "batch_id": "53009686432-1",
+  "generated_at": "2027-01-01T15:30:45.322037+08:00",
+  "batch_id": "53106668400-1",
   "country": {
     "code": "ph",
     "flag": "🇵🇭",
@@ -41,8 +41,8 @@
       "primary_error": null,
       "actual_source": "GMA News Money",
       "used_fallback": false,
-      "today_count": 0,
-      "latest_date": "2026-12-31"
+      "today_count": 2,
+      "latest_date": "2027-01-01"
     },
     {
       "id": "inquirer_biz",
@@ -72,13 +72,13 @@
       "id": "rappler_biz",
       "name": "Rappler Business",
       "lang": "en",
-      "count": 10,
-      "error": null,
-      "primary_error": null,
+      "count": 0,
+      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
       "actual_source": "Rappler Business",
       "used_fallback": false,
       "today_count": 0,
-      "latest_date": "2026-12-31"
+      "latest_date": ""
     },
     {
       "id": "gnews_zh_finance",
@@ -89,38 +89,38 @@
       "primary_error": null,
       "actual_source": "中文菲律宾政经快讯",
       "used_fallback": false,
-      "today_count": 1,
+      "today_count": 8,
       "latest_date": "2027-01-01"
     },
     {
       "id": "bing_trade",
       "name": "关税、侨汇与FDI（Bing）",
       "lang": "en",
-      "count": 9,
+      "count": 8,
       "error": null,
       "primary_error": null,
       "actual_source": "关税、侨汇与FDI（Bing）",
       "used_fallback": false,
-      "today_count": 0,
-      "latest_date": "2026-12-31"
+      "today_count": 1,
+      "latest_date": "2027-01-01"
     },
     {
       "id": "gnews_en_intl",
       "name": "国际外媒菲律宾政经",
       "lang": "en",
-      "count": 2,
+      "count": 6,
       "error": null,
       "primary_error": null,
       "actual_source": "国际外媒菲律宾政经",
       "used_fallback": false,
-      "today_count": 0,
-      "latest_date": "2026-12-31"
+      "today_count": 1,
+      "latest_date": "2027-01-01"
     },
     {
       "id": "bing_policy",
       "name": "央行与财税立法（Bing）",
       "lang": "en",
-      "count": 8,
+      "count": 9,
       "error": null,
       "primary_error": null,
       "actual_source": "央行与财税立法（Bing）",
@@ -132,13 +132,13 @@
       "id": "bing_macro",
       "name": "宏观、通胀与比索（Bing）",
       "lang": "en",
-      "count": 9,
+      "count": 10,
       "error": null,
       "primary_error": null,
       "actual_source": "宏观、通胀与比索（Bing）",
       "used_fallback": false,
-      "today_count": 0,
-      "latest_date": "2026-12-31"
+      "today_count": 1,
+      "latest_date": "2027-01-01"
     },
     {
       "id": "bing_politics",
@@ -156,13 +156,13 @@
       "id": "gnews_en_trade",
       "name": "菲外贸、侨汇与FDI",
       "lang": "en",
-      "count": 4,
+      "count": 3,
       "error": null,
       "primary_error": null,
       "actual_source": "菲外贸、侨汇与FDI",
       "used_fallback": false,
-      "today_count": 0,
-      "latest_date": "2026-12-31"
+      "today_count": 2,
+      "latest_date": "2027-01-01"
     },
     {
       "id": "gnews_en_policy",
@@ -173,7 +173,7 @@
       "primary_error": null,
       "actual_source": "菲央行与政策线索",
       "used_fallback": false,
-      "today_count": 5,
+      "today_count": 12,
       "latest_date": "2027-01-01"
     },
     {
@@ -185,7 +185,7 @@
       "primary_error": null,
       "actual_source": "菲律宾外交防务与社会生态动态",
       "used_fallback": false,
-      "today_count": 1,
+      "today_count": 11,
       "latest_date": "2027-01-01"
     },
     {
@@ -209,26 +209,26 @@
       "primary_error": null,
       "actual_source": "菲律宾政局与治理观察",
       "used_fallback": false,
-      "today_count": 6,
+      "today_count": 16,
       "latest_date": "2027-01-01"
     },
     {
       "id": "gnews_en_credit",
       "name": "菲银行与财团信用",
       "lang": "en",
-      "count": 12,
+      "count": 16,
       "error": null,
       "primary_error": null,
       "actual_source": "菲银行与财团信用",
       "used_fallback": false,
-      "today_count": 2,
+      "today_count": 13,
       "latest_date": "2027-01-01"
     },
     {
       "id": "bing_credit",
       "name": "银行与财团信用（Bing）",
       "lang": "en",
-      "count": 7,
+      "count": 9,
       "error": null,
       "primary_error": null,
       "actual_source": "银行与财团信用（Bing）",
@@ -239,88 +239,295 @@
   ],
   "fx": {
     "snap_date": "2027-01-01",
-    "as_of": "2026-12-31 00:02 UTC",
+    "as_of": "2027-01-01 00:02 UTC",
     "source": "OpenER",
     "currency": "PHP",
     "items": [
       {
         "snap_date": "2027-01-01",
         "source": "OpenER",
-        "as_of": "2026-12-31 00:02 UTC",
+        "as_of": "2027-01-01 00:02 UTC",
         "code": "USD",
-        "buy": 64.317342,
-        "transfer": 64.317342,
-        "sell": 64.317342,
-        "chg_pct": 0.0
+        "buy": 64.326339,
+        "transfer": 64.326339,
+        "sell": 64.326339,
+        "chg_pct": 0.013988451201867012
       },
       {
         "snap_date": "2027-01-01",
         "source": "OpenER",
-        "as_of": "2026-12-31 00:02 UTC",
+        "as_of": "2027-01-01 00:02 UTC",
         "code": "CNY",
-        "buy": 9.634974,
-        "transfer": 9.634974,
-        "sell": 9.634974,
-        "chg_pct": 0.0
+        "buy": 9.635031,
+        "transfer": 9.635031,
+        "sell": 9.635031,
+        "chg_pct": 0.0005915947463892869
       },
       {
         "snap_date": "2027-01-01",
         "source": "OpenER",
-        "as_of": "2026-12-31 00:02 UTC",
+        "as_of": "2027-01-01 00:02 UTC",
         "code": "EUR",
-        "buy": 68.19729,
-        "transfer": 68.19729,
-        "sell": 68.19729,
-        "chg_pct": 0.0
+        "buy": 68.006511,
+        "transfer": 68.006511,
+        "sell": 68.006511,
+        "chg_pct": -0.279745720101183
       },
       {
         "snap_date": "2027-01-01",
         "source": "OpenER",
-        "as_of": "2026-12-31 00:02 UTC",
+        "as_of": "2027-01-01 00:02 UTC",
         "code": "JPY",
-        "buy": 0.395894,
-        "transfer": 0.395894,
-        "sell": 0.395894,
-        "chg_pct": 0.0
+        "buy": 0.395274,
+        "transfer": 0.395274,
+        "sell": 0.395274,
+        "chg_pct": -0.1566075767756039
       }
     ]
   },
   "curated_count": 24,
-  "high_shocks": 0,
-  "archive_count": 3726,
+  "high_shocks": 1,
+  "archive_count": 3790,
   "pdf": "briefing_latest.pdf",
   "articles": [
     {
-      "id": "67e0e12803cfe587",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5vbjBBdUF1azFrczl5bmJzcTE1djh3aHpxM1FSVXJXdmM0NGItelZXRGtIbl9GZkVfeUU0Z3VqdXVLYW9hMUlQQThMd3M?oc=5",
-      "source_id": "gnews_zh_finance",
-      "source_name": "博度新闻",
-      "lang": "zh",
-      "raw_title": "杜特尔特海牙案有106项不实说法遭核查",
+      "id": "9e6174e7cd00588c",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBGSmUxUWNrZy1uVVVkM2x4SW51VkxaMnRaSW95a0hfVVhWUVlpbS1pT0MwRmJKaGpwNEl4RFNDNXlPbklicEs3WFZhM2I1MDNONDgtV05uX1hTVDY4SGtOQ0o3TXhBaElpUmJCVzN5bUpoOFE0SEZPTmJqRQ?oc=5",
+      "source_id": "gnews_en_trade",
+      "source_name": "astig.ph",
+      "lang": "en",
+      "raw_title": "Trump raises tariffs on Canadian cars and parts to 35 percent, and Carney calls it a breach of USMCA",
       "raw_summary": "",
       "image_url": "",
-      "published_at": "2026-12-31T16:58:38+00:00",
-      "fetched_at": "2026-12-31T17:41:53.454210+00:00",
+      "published_at": "2027-01-01T04:09:29+00:00",
+      "fetched_at": "2027-01-01T07:30:38.793637+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "Trump raises tariffs on Canadian cars and parts to 35 percent…",
+      "summary": "",
+      "importance": 5,
+      "tags_json": "[\"侨汇/BPO外贸\", \"财团龙头(Ayala/SM/SMC)\"]",
+      "shock_level": "high",
+      "sentiment": "negative",
+      "sentiment_score": -0.55,
+      "policy_flag": true,
+      "entities_json": "[\"侨汇/BPO外贸\", \"财团龙头(Ayala/SM/SMC)\"]",
+      "first_shown_date": null,
+      "body_text": "Duties on Canadian vehicles and core parts rise from 25 percent within a week, and Ottawa is weighing a matching response #Tariffs #Canada",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "https://astig.ph/trump-canada-auto-tariff-35-percent-carney-usmca-2027/",
+      "body_zh": "",
+      "tags": [
+        "侨汇/BPO外贸",
+        "财团龙头(Ayala/SM/SMC)"
+      ],
+      "entities": [
+        "侨汇/BPO外贸",
+        "财团龙头(Ayala/SM/SMC)"
+      ],
+      "detail_points": [],
+      "direct_url": "https://astig.ph/trump-canada-auto-tariff-35-percent-carney-usmca-2027/",
+      "related_sources": [
+        {
+          "source_name": "astig.ph",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBGSmUxUWNrZy1uVVVkM2x4SW51VkxaMnRaSW95a0hfVVhWUVlpbS1pT0MwRmJKaGpwNEl4RFNDNXlPbklicEs3WFZhM2I1MDNONDgtV05uX1hTVDY4SGtOQ0o3TXhBaElpUmJCVzN5bUpoOFE0SEZPTmJqRQ?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "9e6174e7cd00588c"
+      ],
+      "publisher_time": "2027-01-01T12:09:29+08:00",
+      "local_image": ""
+    },
+    {
+      "id": "ef0ede8d38a8783a",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUGlDQllHQjlrcERkVmlzdzZBQ2Z2bGZMSHJEZGdHZXIycDQzRUpaRW9HTTFCcFF0RklWZ0JyWVFKbkt3QjhMTlhuRUw4QWlDZGxwT1J5Qjl5MTVRV0M1RWxfUTloQnhidmtWbURneVFsYnNLa3ZISmpMZnFRMlNhNkhaWmpUdG1KbXZrV19oQlRVY1UtUm5FNGtRaGNucmV0Z2UxVGhrM1VFdVFoLThRaFZUQ1RMQlhjamp1OUI1UnZNUmJYaXcwbzhZa1VCT1hIWk5z?oc=5",
+      "source_id": "gnews_en_credit",
+      "source_name": "Facebook",
+      "lang": "en",
+      "raw_title": "THE MORNING AFTER. Smog blankets the skies of Manila on Friday (Jan. 1, 2027), in the aftermath of New Year revelries. The Manila City government, citing its monitoring report as of 7 a.m., said air quality is \"acutely unhealthy\" at the Rajah Sulayman Park while Puregold Tayuman, Sta. Ana Hospital and Anda Circle recorded \"emergency\" air quality index levels. Residents, particularly those with respiratory conditions, are advised to limit prolonged outdoor activities, especially within affected areas. (PNA photos by Avito Dalan)",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2027-01-01T03:35:07+00:00",
+      "fetched_at": "2027-01-01T07:30:38.793637+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "THE MORNING AFTER. Smog blankets the skies of Manila on Friday (Jan…",
+      "summary": "",
+      "importance": 4,
+      "tags_json": "[\"经济\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": false,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "https://www.facebook.com/pnagovph/posts/the-morning-after-smog-blankets-the-skies-of-manila-on-friday-jan-1-2027-in-the/1613558280820620/",
+      "body_zh": "",
+      "tags": [
+        "经济"
+      ],
+      "entities": [],
+      "detail_points": [],
+      "direct_url": "https://www.facebook.com/pnagovph/posts/the-morning-after-smog-blankets-the-skies-of-manila-on-friday-jan-1-2027-in-the/1613558280820620/",
+      "related_sources": [
+        {
+          "source_name": "Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUGlDQllHQjlrcERkVmlzdzZBQ2Z2bGZMSHJEZGdHZXIycDQzRUpaRW9HTTFCcFF0RklWZ0JyWVFKbkt3QjhMTlhuRUw4QWlDZGxwT1J5Qjl5MTVRV0M1RWxfUTloQnhidmtWbURneVFsYnNLa3ZISmpMZnFRMlNhNkhaWmpUdG1KbXZrV19oQlRVY1UtUm5FNGtRaGNucmV0Z2UxVGhrM1VFdVFoLThRaFZUQ1RMQlhjamp1OUI1UnZNUmJYaXcwbzhZa1VCT1hIWk5z?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "ef0ede8d38a8783a",
+        "e9e6ab3a0b318a1d"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "064b1543f7e75c15",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcWlKOVNtenRLdUxEQjlwbTItc3BrMzczUmVLc1EtNkIzRjVKMFhCNkszbnN2N2hfQmswSmtGR2R0Nnh2MUlBRnFQVXB6SWp2VWx1Vl91ekQ3NjZ2SlZMbmQ1aXBWOHRqOFdYUXVMTGhaNFR3MUJvRGU2OWRSVEZTWm9MYkdwX3ZxWWJidWZQZ0NtbDZLVGxTZw?oc=5",
+      "source_id": "gnews_en_politics",
+      "source_name": "Asian Journal News",
+      "lang": "en",
+      "raw_title": "Sotto defends decision to succeed Duterte after impeachment vote — Dateline Philippines",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2027-01-01T01:58:46+00:00",
+      "fetched_at": "2027-01-01T07:30:38.793637+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "politics",
+      "title": "Sotto defends decision to succeed Duterte after impeachment vote — Dateline Philippines",
+      "summary": "",
+      "importance": 4,
+      "tags_json": "[\"马科斯/杜特尔特政局\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": true,
+      "entities_json": "[\"马科斯/杜特尔特政局\"]",
+      "first_shown_date": null,
+      "body_text": "MANILA – Vice President Vicente “Tito” Sotto III defended his acceptance of the vice presidency after former Vice President Sara Duterte questioned whether a senator who voted to convict her should have succeeded her in office.\n\nIn a Dec. 27 radio interview, Sotto said the Constitution entrusts senators with the responsibility of deciding impeachment cases and makes members of Congress eligible to fill a vacancy in the vice presidency.\n\nHe argued that following Duterte’s reasoning would effectively exclude the 15 senators who voted to convict her and the members of the House of Representatives who supported her impeachment.\n\nSotto asked whether President Ferdinand Marcos Jr. should have chosen one of the four senators who voted for her acquittal.\n\nDuterte raised the issue of delicadeza , or a sense of propriety, during a Christmas Day gathering in Davao City. She told reporters she would have declined the nomination had she been in Sotto’s position.\n\nHer remarks came in response to a question about Sotto’s earlier denial that the prospect of becoming vice president had influenced his vote.\n\nThe Senate impeachment court convicted Duterte on Dec. 17 under Article II of the articles of impeachment, which concerned allegations of unexplained wealth, incomplete asset disclosures and failure to divest from business interests.\n\nFifteen senators voted to convict and four voted to acquit. The impeachment court recorded Sen. Alan Peter Cayetano’s call for a mistrial as an abstention.\n\nThe judgment removed Duterte from office and disqualified her from holding public office. Duterte has disputed the verdict and said she would pursue legal remedies.\n\nMarcos nominated Sotto on Dec. 21. Both chambers of Congress confirmed his nomination two days later. Sotto took his oath Dec. 24 before Supreme Court Senior Associate Justice Marvic Leonen, becoming the Philippines’ 16th vice president.\n\nUnder Article VII, Section 9 of the 1987 Constitution, the president must nominate a successor from among sitting senators and members of the House of Representatives. Confirmation requires a majority vote of the full membership of each chamber, voting separately.\n\nThe provision does not exclude lawmakers who participated in impeachment proceedings.\n\nYour email address will not be published. Required fields are marked *",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "https://asianjournal.com/philippines/sotto-defends-succeeding-sara-duterte-after-impeachment/",
+      "body_zh": "",
+      "tags": [
+        "马科斯/杜特尔特政局"
+      ],
+      "entities": [
+        "马科斯/杜特尔特政局"
+      ],
+      "detail_points": [],
+      "direct_url": "https://asianjournal.com/philippines/sotto-defends-succeeding-sara-duterte-after-impeachment/",
+      "related_sources": [
+        {
+          "source_name": "Asian Journal News",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcWlKOVNtenRLdUxEQjlwbTItc3BrMzczUmVLc1EtNkIzRjVKMFhCNkszbnN2N2hfQmswSmtGR2R0Nnh2MUlBRnFQVXB6SWp2VWx1Vl91ekQ3NjZ2SlZMbmQ1aXBWOHRqOFdYUXVMTGhaNFR3MUJvRGU2OWRSVEZTWm9MYkdwX3ZxWWJidWZQZ0NtbDZLVGxTZw?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "064b1543f7e75c15"
+      ],
+      "publisher_time": "2027-01-01T09:58:46+08:00",
+      "local_image": ""
+    },
+    {
+      "id": "fbb502bc8abb318d",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbnZoMUtoLU02RmY4Qm5rQ0FoWk9Idlp6ck1rRlNCeTY5c1BpejJzLXhKWHIwN1czakpET3UxNHFFVWM4OW9kbDVhY3l0NkJPX0hzdW5fVENQQmR6bWJjRExienJhbFQwcmlndTVWZTBteGlBbVpFbm1wcXFIcWFBcy1vQ3NVMHlscmFWRlIwVFJkVmFjMnRkYmJUZk1xOWNTekV4UDNJanA4cTN4Si15aVVGVER3eU9WQmw5X0pNOUdzN2FLTGhBRjlHNGF2aTdqSGw5bDM2ZEIyVVE?oc=5",
+      "source_id": "gnews_en_politics",
+      "source_name": "Facebook",
+      "lang": "en",
+      "raw_title": "Major stories dominated headlines in the Philippines last year, including former Pres. Rodrigo Duterte’s trial at the International Criminal Court (ICC) in The Hague, the impeachment trial of Vice President Sara Duterte, Pax Silica and the ASEAN Chairship, among others.",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2027-01-01T00:43:37+00:00",
+      "fetched_at": "2027-01-01T07:30:38.793637+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "politics",
+      "title": "Major stories dominated headlines in the Philippines last year, including former Pres…",
+      "summary": "",
+      "importance": 4,
+      "tags_json": "[\"马科斯/杜特尔特政局\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": true,
+      "entities_json": "[\"马科斯/杜特尔特政局\"]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "https://www.facebook.com/PhilippineSTAR/posts/major-stories-dominated-headlines-in-the-philippines-last-year-including-former/1760696872760851/",
+      "body_zh": "",
+      "tags": [
+        "马科斯/杜特尔特政局"
+      ],
+      "entities": [
+        "马科斯/杜特尔特政局"
+      ],
+      "detail_points": [],
+      "direct_url": "https://www.facebook.com/PhilippineSTAR/posts/major-stories-dominated-headlines-in-the-philippines-last-year-including-former/1760696872760851/",
+      "related_sources": [
+        {
+          "source_name": "Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbnZoMUtoLU02RmY4Qm5rQ0FoWk9Idlp6ck1rRlNCeTY5c1BpejJzLXhKWHIwN1czakpET3UxNHFFVWM4OW9kbDVhY3l0NkJPX0hzdW5fVENQQmR6bWJjRExienJhbFQwcmlndTVWZTBteGlBbVpFbm1wcXFIcWFBcy1vQ3NVMHlscmFWRlIwVFJkVmFjMnRkYmJUZk1xOWNTekV4UDNJanA4cTN4Si15aVVGVER3eU9WQmw5X0pNOUdzN2FLTGhBRjlHNGF2aTdqSGw5bDM2ZEIyVVE?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "fbb502bc8abb318d"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "ada9a2b1e549c73d",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPN2wtU0V4U1lXaXo1dUdpcy1zQ0RPM3NGTjZUQ0tIekhZY2R0SGNDdnRfR0podjdKdnFwU29XRVNWcW9WNVhISzhtWjZUYWs5TnNtZU5sTmxSS1BzMUVqV241VlZJWTFRTmM5aGFFOTZScGw0MXZqNHVweEdoRDk3NjJhS2N3c0ExRmp6cGFKaU5kREdIdHlxVjdham04SnU5TjNmQw?oc=5",
+      "source_id": "gnews_en_intl",
+      "source_name": "Nikkei Asia",
+      "lang": "en",
+      "raw_title": "Sara Duterte ouster revives Philippines' 'revenge politics'",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-31T21:00:00+00:00",
+      "fetched_at": "2027-01-01T07:30:38.793637+00:00",
       "category_hint": "mixed",
       "processed": 1,
       "processed_mode": "heuristic",
       "is_relevant": 1,
       "category": "politics",
-      "title": "杜特尔特海牙案有106项不实说法遭核查",
-      "summary": "菲律宾前总统罗德里戈·杜特尔特的国际刑事法院案件，今年2月至3月相关假消息骤增，11月30日开审前后传得最盛。",
-      "importance": 3,
+      "title": "Sara Duterte ouster revives Philippines' 'revenge politics'",
+      "summary": "",
+      "importance": 4,
       "tags_json": "[\"马科斯/杜特尔特政局\"]",
-      "shock_level": "low",
+      "shock_level": "medium",
       "sentiment": "neutral",
       "sentiment_score": 0.0,
       "policy_flag": true,
       "entities_json": "[\"马科斯/杜特尔特政局\"]",
       "first_shown_date": null,
-      "body_text": "菲律宾前总统罗德里戈·杜特尔特的国际刑事法院案件，今年2月至3月相关假消息骤增，11月30日开审前后传得最盛。菲律宾媒体Rappler就此核查了106项不实说法。涉及前副总统莎拉·杜特尔特弹劾审判的有77项，涉及总统小费迪南德·马科斯及其政府的有62项。 从2026年元旦到12月25日，Rappler刊出469篇查证报道。菲律宾政坛议题占385篇（82%），其中将近一半牵涉杜特尔特家族。该媒体查证的危机和灾害消息中，约一半涉及用AI制作或改动的内容。\n\n国产AI性爱机器人售价不到3万元！远销俄罗斯、德国，成人陪伴产业加速智能化",
-      "summary_basis": "fulltext",
+      "body_text": "Ousted Philippine Vice President Sara Duterte comforts a supporter as she arrives at the San Pedro Cathedral for a Thanksgiving mass in Davao City, Philippines, Dec. 18, 2026. The Duterte clan has held sway over Davao's politics for nearly four decades. © AP\n\nDavao City supporters embittered as impeachment blows hole in dynasty's 2028 presidential hopes\n\nDAVAO CITY, Philippines -- On the streets of Davao City, anger over the impeachment conviction earlier this month of local heroine and now ex-Vice President Sara Duterte is rarely framed around constitutional process or unexplained wealth.",
+      "summary_basis": "snippet",
       "detail_zh": "",
-      "resolved_url": "https://www.bodu365.co/a/207349.html",
-      "body_zh": "菲律宾前总统罗德里戈·杜特尔特的国际刑事法院案件，今年2月至3月相关假消息骤增，11月30日开审前后传得最盛。菲律宾媒体Rappler就此核查了106项不实说法。涉及前副总统莎拉·杜特尔特弹劾审判的有77项，涉及总统小费迪南德·马科斯及其政府的有62项。 从2026年元旦到12月25日，Rappler刊出469篇查证报道。菲律宾政坛议题占385篇（82%），其中将近一半牵涉杜特尔特家族。该媒体查证的危机和灾害消息中，约一半涉及用AI制作或改动的内容。\n\n国产AI性爱机器人售价不到3万元！远销俄罗斯、德国，成人陪伴产业加速智能化",
+      "resolved_url": "https://asia.nikkei.com/spotlight/policy-asia/sara-duterte-ouster-revives-philippines-revenge-politics",
+      "body_zh": "",
       "tags": [
         "马科斯/杜特尔特政局"
       ],
@@ -328,289 +535,374 @@
         "马科斯/杜特尔特政局"
       ],
       "detail_points": [],
-      "direct_url": "https://www.bodu365.co/a/207349.html",
+      "direct_url": "https://asia.nikkei.com/spotlight/policy-asia/sara-duterte-ouster-revives-philippines-revenge-politics",
       "related_sources": [
         {
-          "source_name": "博度新闻",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5vbjBBdUF1azFrczl5bmJzcTE1djh3aHpxM1FSVXJXdmM0NGItelZXRGtIbl9GZkVfeUU0Z3VqdXVLYW9hMUlQQThMd3M?oc=5"
+          "source_name": "Nikkei Asia",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPN2wtU0V4U1lXaXo1dUdpcy1zQ0RPM3NGTjZUQ0tIekhZY2R0SGNDdnRfR0podjdKdnFwU29XRVNWcW9WNVhISzhtWjZUYWs5TnNtZU5sTmxSS1BzMUVqV241VlZJWTFRTmM5aGFFOTZScGw0MXZqNHVweEdoRDk3NjJhS2N3c0ExRmp6cGFKaU5kREdIdHlxVjdham04SnU5TjNmQw?oc=5"
         }
       ],
       "source_count": 1,
       "merged_ids": [
-        "67e0e12803cfe587"
+        "ada9a2b1e549c73d"
       ],
+      "publisher_time": "2027-01-01T05:00:17+08:00",
       "local_image": ""
     },
     {
-      "id": "028a13e49b9a07c0",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZ0FWdkhaaXBYazczOFhSR2wybmVCZmtnOHZZcnVXOEUxcXZlSFhYRWd1c3JzNnI2a3FZMFRZWU1PaUFuNm52YTV6VjlaQkx2ejZ4cXBNVmc5enIxVXFtOFpVdFZLdVBLZWFLc0k2V3JLdlBJWXNuMXNCdUQxdUk0bGxrUUhMQQ?oc=5",
-      "source_id": "gnews_en_politics",
-      "source_name": "astig.ph",
+      "id": "776be7c8d2c53086",
+      "url": "https://www.philstar.com/business/2027/01/01/2580360/gasoline-prices-seen-rising-p2-liter-diesel-falling-next-week",
+      "source_id": "philstar_biz",
+      "source_name": "Philstar Business",
       "lang": "en",
-      "raw_title": "Marcos New Year message: compassion, resilience and a livelihood promise for 2027",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-31T16:33:24+00:00",
-      "fetched_at": "2026-12-31T17:41:53.454210+00:00",
-      "category_hint": "politics",
+      "raw_title": "Gasoline prices seen rising by P2 a liter, diesel falling next week",
+      "raw_summary": "Motorists face mixed fuel price adjustments in the first week of 2027.",
+      "image_url": "https://media.philstar.com/photos/2027/01/01/new-years-day-motorist_2027-01-01_14-48-08.jpg",
+      "published_at": "2027-01-01T07:02:00+00:00",
+      "fetched_at": "2027-01-01T07:30:38.793637+00:00",
+      "category_hint": "economy",
       "processed": 1,
       "processed_mode": "heuristic",
       "is_relevant": 1,
-      "category": "politics",
-      "title": "Marcos New Year message: compassion, resilience and a livelihood promise for 2027",
-      "summary": "",
+      "category": "economy",
+      "title": "Gasoline prices seen rising by P2 a liter, diesel falling next week",
+      "summary": "Motorists face mixed fuel price adjustments in the first week of 2027.",
       "importance": 3,
-      "tags_json": "[\"马科斯/杜特尔特政局\"]",
+      "tags_json": "[\"通胀/PSA宏观\"]",
       "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "policy_flag": true,
-      "entities_json": "[\"马科斯/杜特尔特政局\"]",
+      "sentiment": "negative",
+      "sentiment_score": -0.55,
+      "policy_flag": false,
+      "entities_json": "[\"通胀/PSA宏观\"]",
       "first_shown_date": null,
-      "body_text": "",
-      "summary_basis": "snippet",
+      "body_text": "MANILA, Philippines – Motorists using gasoline could pay as much as P2 more per liter next week, while those using diesel are expected to get a rollback of the same amount in the first fuel price adjustment of 2027.\n\nJetti Petroleum president Leo Bellas said on Friday, January 1, that the following price adjustments are expected:\n\nThe estimates exclude adjustments in ocean freight, insurance and biofuel costs.\n\nBellas attributed the projected gasoline price increase to tighter supply in the Asian market, easing concerns about oversupply.\n\n\"Pushing diesel lower is the increase in Chinese export volume due to weaker domestic demand,\" he said, as quoted in a Philippine News Agency report.\n\nGlobal oil prices remained lower for much of the week amid oversupply concerns, despite escalating attacks on Gulf shipping and Saudi energy infrastructure.\n\nAn unexpected increase in US crude oil inventories further weighed on prices.\n\nOil prices, however, ended the week higher following reports that the United States may resume military action against Iran, Bellas said.\n\nPhilstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. With your meaningful insights, help shape the stories that can shape the country. Sign up now!",
+      "summary_basis": "fulltext",
       "detail_zh": "",
       "resolved_url": "",
       "body_zh": "",
       "tags": [
-        "马科斯/杜特尔特政局"
+        "通胀/PSA宏观"
       ],
       "entities": [
-        "马科斯/杜特尔特政局"
+        "通胀/PSA宏观"
       ],
       "detail_points": [],
-      "direct_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZ0FWdkhaaXBYazczOFhSR2wybmVCZmtnOHZZcnVXOEUxcXZlSFhYRWd1c3JzNnI2a3FZMFRZWU1PaUFuNm52YTV6VjlaQkx2ejZ4cXBNVmc5enIxVXFtOFpVdFZLdVBLZWFLc0k2V3JLdlBJWXNuMXNCdUQxdUk0bGxrUUhMQQ?oc=5",
+      "direct_url": "https://www.philstar.com/business/2027/01/01/2580360/gasoline-prices-seen-rising-p2-liter-diesel-falling-next-week",
       "related_sources": [
         {
-          "source_name": "astig.ph",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZ0FWdkhaaXBYazczOFhSR2wybmVCZmtnOHZZcnVXOEUxcXZlSFhYRWd1c3JzNnI2a3FZMFRZWU1PaUFuNm52YTV6VjlaQkx2ejZ4cXBNVmc5enIxVXFtOFpVdFZLdVBLZWFLc0k2V3JLdlBJWXNuMXNCdUQxdUk0bGxrUUhMQQ?oc=5"
+          "source_name": "Philstar Business",
+          "url": "https://www.philstar.com/business/2027/01/01/2580360/gasoline-prices-seen-rising-p2-liter-diesel-falling-next-week"
         },
         {
-          "source_name": "Manila Bulletin",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQmN3b3owUEVaNGZ3b002WFJYVlR0dDlKUVB0cERIU2hoTFJnS3dld1JQNFZmUEgxcGt4bmUybDM4NnZKMWpyTkFrTGJjT2E5R0xCbVppTm9pT1pZRGVmTTc5X2hmTWpWN2gtV2IwQTZSdTZxbDhDZFJkWGhhT0lQTm10ZVhEeDBrbVBXS0JUN3BIbjJkYmNxTG1BWGVwTmhuc2tJM0dXdklwNE9rUmpNZ2Z1Z29mX0x6NHB0ZVI5blJBY0NGNHhxclhTalg2QksxVUpzeA?oc=5"
-        },
-        {
-          "source_name": "Philstar.com",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOelNfWEc1dGxNNDcyZzFtbkhYUWZIZ0M2cF9vekRtbkRnWHZ6c1FOR2IyTEwyU0prRUFWXzV3eDZfWXY0MmNlLXdfNzAtcHF6Z2tTWVQ2dHBhOVVUZ19BbVJDMnd1UFplWFlTOEtTQnlGTTFSMUVlX2Q2TXhBeTNLekF2bEFXcU9JWmt6MHV5THhoTVlnUTN4dTQzemFkQjM2ay01bWtiV2RUZw?oc=5"
-        }
-      ],
-      "source_count": 3,
-      "merged_ids": [
-        "028a13e49b9a07c0",
-        "89684bcfc42cd4da",
-        "61ee19c405a770f1"
-      ],
-      "local_image": ""
-    },
-    {
-      "id": "007030254a7f16de",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVVU3czdlRHlKTlltUW5yMFlPTC1XcHpiTDloSi1yelF6LXlJM0gxWmdtRGVzRW9nc05WQnFsbE1SSTc0dk4xS0dnVGdHdjBrUklyN0Fva3lsQnhQUkM2dWxQQTZiQjZ2NlZoaDY4eWdqc0l3WnJ6aXhQTkZwa0c1cGVnbWE5Y0pjMDV4MXNld2xpdDFDQzBsb1pxLVZaT0xsc1VRQmdXRTZEUdIBrwFBVV95cUxOcDBYQ1dWYjRMeEJ4M1NOYllBc1JUOHdrNmdEcmt0eHlEQjNsVk9NbDV2NUZBWkdkRVQ1YTNGMzhidkRQRjR4ZTdjT1RTbVN5N1RiSHd3N0JzTk44N2dhc0FkYXoyaWZydzIya3dGSUtFaENYNTFGN2pzNmx0bkhQOHRpLXJ6dlp2cmt2WGhvSmRDNTl1NGk2QUcwMXgzWUFFWmg2RE4yRXVSTm5jN1JZ?oc=5",
-      "source_id": "gnews_en_policy",
-      "source_name": "The Manila Times",
-      "lang": "en",
-      "raw_title": "BSP: Digital banks still in transition",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-31T16:19:00+00:00",
-      "fetched_at": "2026-12-31T17:41:53.454210+00:00",
-      "category_hint": "politics",
-      "processed": 1,
-      "processed_mode": "heuristic",
-      "is_relevant": 1,
-      "category": "politics",
-      "title": "BSP: Digital banks still in transition",
-      "summary": "",
-      "importance": 3,
-      "tags_json": "[\"BSP/菲律宾央行\"]",
-      "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "policy_flag": true,
-      "entities_json": "[\"BSP/菲律宾央行\"]",
-      "first_shown_date": null,
-      "body_text": "RAPID digital banking expansion in the Philippines comes at a cost, as models prioritizing faster growth and wider financial access tend to post weaker short-term profits.\n\nA Bangko Sentral ng Pilipinas (BSP) discussion paper covering 2022 to 2025 examined the six BSP-licensed digital banks: GoTyme Bank, Maya Bank, Overseas Filipino Bank, Tonik Bank, UnionDigital Bank, and UNO Digital Bank. It found that faster deposit and loan growth has not yet translated into sustainable returns.\n\nThe central bank found that their different business models have produced varying outcomes in terms of customer reach, earnings and risk exposure.\n\n“No business model yet achieves high financial inclusion, strong profitability, and low risk simultaneously, indicating that the country’s digital banking sector is still in a transitional phase,” the researchers said.\n\nThe study found that transaction-led and credit-led business models recorded the fastest deposit and loan growth.\n\nHowever, these models also continued to face profitability challenges, suggesting that achieving scale has so far been easier than generating sustainable earnings.\n\nAs of June 2026, digital banks grew deposits by 24 percent year-to-date and loans by 18 percent, far outpacing the broader banking system’s 2.34-percent deposit growth and 3.87-percent loan growth. They also held 29.6 million deposit accounts, or about 18 percent of the industry’s 168 million total.\n\nGrowth came with higher costs and credit risk. Digital banks posted a 12.84 percent net interest margin versus the industry’s 4.61 percent, yet shareholder returns stayed negative. Funding costs averaged 4.15 percent — more than double the system’s 1.97 percent — while gross nonperforming loans (NPLs) hit 6.16 percent versus 3.29 percent industrywide, reflecting retail lending to thin-file borrowers without traditional collateral.\n\nOutcomes varied sharply by model. The government-owned, remittance-focused bank was the only one with positive returns, averaging 1.22 percent on assets (ROA) and 5.45 percent on equity (ROE), alongside a 2.14-percent funding cost and 1.45-percent gross NPL ratio, partly aided by its history as a former savings bank.\n\nTransaction-led banks averaged 1,983.15 percent deposit growth and 184.78 percent loan growth, but logged negative ROA of 24.88 percent and ROE of 133.18 percent. Credit-led banks grew deposits by 504.20 percent and loans by 135.30 percent while remaining unprofitable. The integrated ecosystem-based model neared breakeven at negative 0.60 percent ROA, while the ecosystem-backed model recorded the highest average gross NPL ratio at 16.76 percent.\n\nResearchers said long-term viability will depend on balancing scale with risk management and cost efficiency.",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "https://www.manilatimes.net/2027/01/01/business/top-business/bsp-digital-banks-still-in-transition/2499660",
-      "body_zh": "",
-      "tags": [
-        "BSP/菲律宾央行"
-      ],
-      "entities": [
-        "BSP/菲律宾央行"
-      ],
-      "detail_points": [],
-      "direct_url": "https://www.manilatimes.net/2027/01/01/business/top-business/bsp-digital-banks-still-in-transition/2499660",
-      "related_sources": [
-        {
-          "source_name": "The Manila Times",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVVU3czdlRHlKTlltUW5yMFlPTC1XcHpiTDloSi1yelF6LXlJM0gxWmdtRGVzRW9nc05WQnFsbE1SSTc0dk4xS0dnVGdHdjBrUklyN0Fva3lsQnhQUkM2dWxQQTZiQjZ2NlZoaDY4eWdqc0l3WnJ6aXhQTkZwa0c1cGVnbWE5Y0pjMDV4MXNld2xpdDFDQzBsb1pxLVZaT0xsc1VRQmdXRTZEUdIBrwFBVV95cUxOcDBYQ1dWYjRMeEJ4M1NOYllBc1JUOHdrNmdEcmt0eHlEQjNsVk9NbDV2NUZBWkdkRVQ1YTNGMzhidkRQRjR4ZTdjT1RTbVN5N1RiSHd3N0JzTk44N2dhc0FkYXoyaWZydzIya3dGSUtFaENYNTFGN2pzNmx0bkhQOHRpLXJ6dlp2cmt2WGhvSmRDNTl1NGk2QUcwMXgzWUFFWmg2RE4yRXVSTm5jN1JZ?oc=5"
-        },
-        {
-          "source_name": "Manila Bulletin",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMmQtNE9Za1FCclI2YWEtVTdxSVRZMTBTUWdBWnRVSF91cEx6UmpoR1QyZGlScnlucFM4QzhwVmdISC1qcUhGQTRHanZiMmMwakk4ajJUYndTNXN4dVRWM0NQZGZnZXZIX2dwaEk4a3hrQ3FSYmZIUk1nTmFPZU04LVNxc1B4UU52ZUd3NkVacTJWbkZTcTJqWklycXlWbUE?oc=5"
+          "source_name": "GMA News Money",
+          "url": "https://www.gmanetwork.com/news/money/economy/1014297/gasoline-seen-up-by-p1-80-per-liter-diesel-down-p1-80-in-first-full-week-of-new-year-2027-says-source/story/"
         }
       ],
       "source_count": 2,
       "merged_ids": [
-        "007030254a7f16de",
-        "31de8a894102e59a"
+        "776be7c8d2c53086",
+        "4ba3a8cb6bc24b65"
       ],
-      "publisher_time": "2027-01-01T00:19:00+08:00",
-      "local_image": ""
+      "local_image": "images/776be7c8d2c53086.jpg"
     },
     {
-      "id": "286bedb662ed902a",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVTZOQXo0cGpzMGpKTUhBX05rUGpVWFQ2YzJlV2hRcU9vczlGa3I5RnBwQzAxb3c5NVBvOW1vd2RtX2ZLR1pSTG91ZENUcXNhYUVHZmJjZ1h0QUxySVAtN1I3MWF2TzhXU0EwUUtobm1nc09pZXBnQWtXWVQtVGJ6YzVKZUlva0JjVmlCMU84YXB6LTZFY0dfSVpxTVdud25GZDY3UExMdDJvSm03SlpFTFk3Ml9aT2s1dmQ0MQ?oc=5",
-      "source_id": "gnews_en_politics",
-      "source_name": "LinkedIn",
+      "id": "9fc0d80bbfe8d74c",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYnFnUThFUVRaUkNvVDlwVjV3Zk5SRDVYVVhqUWs1RnVKR1dyZG82Rmc5TmQzMFhWTElLUHJNMHloREFnQWhVM2h1UEZLU055NlMtQldIbmc0QTNVRk40MlNQa0RCRmI4Qk9oREtfUlJlUzZoSkE1VWwwV0FjeWhoSjVfQl9TWk41VTkwTXR0MHhqZzZwdTkwRURrVElrQkRScUNGNi1TLTJkMUdSNjhvdEQ3LUpFX2ZBWVJUYWNQUDVYU0NNVml0bmVuWl9wNmdXVHdicTRQUQ?oc=5",
+      "source_id": "gnews_en_country_7dim",
+      "source_name": "Facebook",
       "lang": "en",
-      "raw_title": "MANILA, Philippines — President Ferdinand Marcos Jr. joined the Filipinos in welcoming the new year with grateful hearts and \"renewed optimism\" for the nation.",
+      "raw_title": "Haze can be observed in some parts of Manila on New Year. The Department of Environment and Natural Resources said the haze may be attributed to fireworks and firecrackers used in welcoming 2027. | via Daniza Fernandez, ABS-CBN News",
       "raw_summary": "",
       "image_url": "",
-      "published_at": "2026-12-31T16:17:24+00:00",
-      "fetched_at": "2026-12-31T17:41:53.454210+00:00",
-      "category_hint": "politics",
+      "published_at": "2027-01-01T05:59:17+00:00",
+      "fetched_at": "2027-01-01T07:30:38.793637+00:00",
+      "category_hint": "mixed",
       "processed": 1,
       "processed_mode": "heuristic",
       "is_relevant": 1,
-      "category": "politics",
-      "title": "MANILA, Philippines — President Ferdinand Marcos Jr. joined the Filipinos in welcoming…",
+      "category": "culture",
+      "title": "Haze can be observed in some parts of Manila on New Year…",
       "summary": "",
       "importance": 3,
-      "tags_json": "[\"马科斯/杜特尔特政局\"]",
+      "tags_json": "[\"文化\"]",
       "shock_level": "low",
       "sentiment": "neutral",
       "sentiment_score": 0.0,
-      "policy_flag": true,
-      "entities_json": "[\"马科斯/杜特尔特政局\"]",
+      "policy_flag": false,
+      "entities_json": "[]",
       "first_shown_date": null,
-      "body_text": "",
+      "body_text": "Haze can be observed in some parts of Metro Manila on New Year. The Department of Environment and Natural Resources said the haze may be attributed to fireworks and firecrackers used in welcoming...",
       "summary_basis": "snippet",
       "detail_zh": "",
-      "resolved_url": "https://www.linkedin.com/posts/the-manila-times_manila-philippines-president-ferdinand-activity-7544436558066515968-bKbh",
+      "resolved_url": "https://www.facebook.com/abscbnNEWS/posts/haze-can-be-observed-in-some-parts-of-manila-on-new-yearthe-department-of-enviro/1844890284352886/",
       "body_zh": "",
       "tags": [
-        "马科斯/杜特尔特政局"
+        "文化"
       ],
-      "entities": [
-        "马科斯/杜特尔特政局"
-      ],
+      "entities": [],
       "detail_points": [],
-      "direct_url": "https://www.linkedin.com/posts/the-manila-times_manila-philippines-president-ferdinand-activity-7544436558066515968-bKbh",
+      "direct_url": "https://www.facebook.com/abscbnNEWS/posts/haze-can-be-observed-in-some-parts-of-manila-on-new-yearthe-department-of-enviro/1844890284352886/",
       "related_sources": [
         {
-          "source_name": "LinkedIn",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVTZOQXo0cGpzMGpKTUhBX05rUGpVWFQ2YzJlV2hRcU9vczlGa3I5RnBwQzAxb3c5NVBvOW1vd2RtX2ZLR1pSTG91ZENUcXNhYUVHZmJjZ1h0QUxySVAtN1I3MWF2TzhXU0EwUUtobm1nc09pZXBnQWtXWVQtVGJ6YzVKZUlva0JjVmlCMU84YXB6LTZFY0dfSVpxTVdud25GZDY3UExMdDJvSm03SlpFTFk3Ml9aT2s1dmQ0MQ?oc=5"
+          "source_name": "Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYnFnUThFUVRaUkNvVDlwVjV3Zk5SRDVYVVhqUWs1RnVKR1dyZG82Rmc5TmQzMFhWTElLUHJNMHloREFnQWhVM2h1UEZLU055NlMtQldIbmc0QTNVRk40MlNQa0RCRmI4Qk9oREtfUlJlUzZoSkE1VWwwV0FjeWhoSjVfQl9TWk41VTkwTXR0MHhqZzZwdTkwRURrVElrQkRScUNGNi1TLTJkMUdSNjhvdEQ3LUpFX2ZBWVJUYWNQUDVYU0NNVml0bmVuWl9wNmdXVHdicTRQUQ?oc=5"
         }
       ],
       "source_count": 1,
       "merged_ids": [
-        "286bedb662ed902a"
+        "9fc0d80bbfe8d74c"
       ],
-      "publisher_time": "2027-01-01T00:17:24.296000+08:00",
       "local_image": ""
     },
     {
-      "id": "edcd5e76e9091c78",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdmZSUHcwelNmcVpBbUVxSkdFTUpUWUNlZnFMSDRHR01uR3hnc2JBNktua040TWJFUXE1aDFlVkNKQ1ZYMmREZ3FheFhGNDhfQURvSnhvdVdJSW1Sa01BNVlfNHZnWU9PbmpPRkdXblN6OFFlSy1hdk81MzNMN1lOcjNuNA?oc=5",
-      "source_id": "gnews_en_policy",
-      "source_name": "Manila Bulletin",
+      "id": "960111055819078a",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcUZwU1UyZ1BPU2Zwd2RfRnpEZVhjTTdGYzVTRGdmRmNaV2xGNi1TTXdFdFA1cGNwcTVvV2VFaURZR3R5RDhXa2I0UTZONExJT2VseG5MeEVSX3Q4Tmp1MVlObVVVb2ZxVnhJdjJwemhyd3oxUTdZUUhlMi1ZdUE4amRwYzBOdTZTNjVrdWg2ZWlCWHpyaXZTSnVUUmtSQjU2SGc1YnFQbE9uelhuRU9pSTBDWlRMUTdpVFZGRzF1NWFqRWZnYURva1o2RExSSTNtUjRxVg?oc=5",
+      "source_id": "gnews_en_country_7dim",
+      "source_name": "Facebook",
       "lang": "en",
-      "raw_title": "2027: Beyond promises, toward a better Philippines",
+      "raw_title": "Five air quality monitoring stations in Metro Manila recorded emergency-level pollution on Friday, New Year's Day, according to the Department of Environment and Natural Resources (DENR). Read more: https://www.gmanetwork.com/news/topstories/metro/1014273/emergency-level-air-quality-seen-in-5-metro-manila-areas-on-new-year-s-day-morning/story/",
       "raw_summary": "",
       "image_url": "",
-      "published_at": "2026-12-31T16:08:17+00:00",
-      "fetched_at": "2026-12-31T17:41:53.454210+00:00",
-      "category_hint": "politics",
+      "published_at": "2027-01-01T05:22:08+00:00",
+      "fetched_at": "2027-01-01T07:30:38.793637+00:00",
+      "category_hint": "mixed",
       "processed": 1,
       "processed_mode": "heuristic",
       "is_relevant": 1,
-      "category": "politics",
-      "title": "2027: Beyond promises, toward a better Philippines",
+      "category": "ecology",
+      "title": "Five air quality monitoring stations in Metro Manila recorded emergency-level pollution…",
       "summary": "",
       "importance": 3,
-      "tags_json": "[\"政治\"]",
+      "tags_json": "[\"生态\"]",
+      "shock_level": "low",
+      "sentiment": "negative",
+      "sentiment_score": -0.55,
+      "policy_flag": false,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "https://www.facebook.com/gmanews/photos/five-air-quality-monitoring-stations-in-metro-manila-recorded-emergency-level-po/1863005315871117/",
+      "body_zh": "",
+      "tags": [
+        "生态"
+      ],
+      "entities": [],
+      "detail_points": [],
+      "direct_url": "https://www.facebook.com/gmanews/photos/five-air-quality-monitoring-stations-in-metro-manila-recorded-emergency-level-po/1863005315871117/",
+      "related_sources": [
+        {
+          "source_name": "Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcUZwU1UyZ1BPU2Zwd2RfRnpEZVhjTTdGYzVTRGdmRmNaV2xGNi1TTXdFdFA1cGNwcTVvV2VFaURZR3R5RDhXa2I0UTZONExJT2VseG5MeEVSX3Q4Tmp1MVlObVVVb2ZxVnhJdjJwemhyd3oxUTdZUUhlMi1ZdUE4amRwYzBOdTZTNjVrdWg2ZWlCWHpyaXZTSnVUUmtSQjU2SGc1YnFQbE9uelhuRU9pSTBDWlRMUTdpVFZGRzF1NWFqRWZnYURva1o2RExSSTNtUjRxVg?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "960111055819078a"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "b6334eb4bd3df0dd",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTzc4VnlkZ2ZoSWtvU2VQTUljUUh4UDZWZFktVzRkby1zSnY1Zzh2eHljanRaLWh3WnJpZEtmTWZnc0c4bk1SN3BWanB0YnhvRXlhQlhkS2JhWHVoOVRiSEREREpvNE9TVTV4c2FNM2l6cEhyQk0zaElwbTAxeWhscjBBeGo4elJfX0JhU0l0OXl3alg5al80dVF2TU55OFB0R3BTTlZINWhCTlAyVHNoNXdkaXNnQjNTSlNPZ2l5aXA0U3ZsZ2F4Y0RWNVZPNXlHdUF3?oc=5",
+      "source_id": "gnews_en_country_7dim",
+      "source_name": "Facebook",
+      "lang": "en",
+      "raw_title": "READ: Armed Forces of the Philippines (AFP) chief Gen. Antonio Nafarrete, in his New Year message on Friday (Jan. 1, 2027), reiterates the military's commitment to improving its capabilities to protect the country and uphold the Constitution amid a fast-changing security environment. | Priam Nepomuceno (Photo courtesy of AFP)",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2027-01-01T03:05:06+00:00",
+      "fetched_at": "2027-01-01T07:30:38.793637+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "military",
+      "title": "READ: Armed Forces of the Philippines (AFP) chief Gen…",
+      "summary": "",
+      "importance": 3,
+      "tags_json": "[\"军事\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": false,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "https://www.facebook.com/pnagovph/posts/read-armed-forces-of-the-philippines-afp-chief-gen-antonio-nafarrete-in-his-new/1613529427490172/",
+      "body_zh": "",
+      "tags": [
+        "军事"
+      ],
+      "entities": [],
+      "detail_points": [],
+      "direct_url": "https://www.facebook.com/pnagovph/posts/read-armed-forces-of-the-philippines-afp-chief-gen-antonio-nafarrete-in-his-new/1613529427490172/",
+      "related_sources": [
+        {
+          "source_name": "Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTzc4VnlkZ2ZoSWtvU2VQTUljUUh4UDZWZFktVzRkby1zSnY1Zzh2eHljanRaLWh3WnJpZEtmTWZnc0c4bk1SN3BWanB0YnhvRXlhQlhkS2JhWHVoOVRiSEREREpvNE9TVTV4c2FNM2l6cEhyQk0zaElwbTAxeWhscjBBeGo4elJfX0JhU0l0OXl3alg5al80dVF2TU55OFB0R3BTTlZINWhCTlAyVHNoNXdkaXNnQjNTSlNPZ2l5aXA0U3ZsZ2F4Y0RWNVZPNXlHdUF3?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "b6334eb4bd3df0dd"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "6c4b7cda8db0d10a",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNa2JDQks3OENKZTY3NmZfazVWTkVnM0lJZUFGWERoVEtoa3JOS28wLVNGV2xqVkpEUHUxMl9YNWdOMEtES28yWk9pUGJWWXlsWDRHNVFvRzhKTzJTQk9IRzhBTjUxaTZBdThnd0w1N3VPYlFFUEJpNk55Y1pGdlF0SFAtSmU4NlFSWUtPT0loVXBtcGhRa0psT2F6dUl5cEd4NDlLRzBmc2M4NUtRRmNLMlN0MU5KbVU?oc=5",
+      "source_id": "gnews_en_country_7dim",
+      "source_name": "Manila Standard",
+      "lang": "en",
+      "raw_title": "Omega Healthcare Scales USRN Hiring Across Its Manila and Cebu Delivery Centers",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2027-01-01T02:06:51+00:00",
+      "fetched_at": "2027-01-01T07:30:38.793637+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "society",
+      "title": "Omega Healthcare Scales USRN Hiring Across Its Manila and Cebu Delivery Centers",
+      "summary": "",
+      "importance": 3,
+      "tags_json": "[\"社会\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": false,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "https://manilastandard.net/spotlight/omega-healthcare-scales-usrn-hiring-across-its-manila-and-cebu-delivery-centers",
+      "body_zh": "",
+      "tags": [
+        "社会"
+      ],
+      "entities": [],
+      "detail_points": [],
+      "direct_url": "https://manilastandard.net/spotlight/omega-healthcare-scales-usrn-hiring-across-its-manila-and-cebu-delivery-centers",
+      "related_sources": [
+        {
+          "source_name": "Manila Standard",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNa2JDQks3OENKZTY3NmZfazVWTkVnM0lJZUFGWERoVEtoa3JOS28wLVNGV2xqVkpEUHUxMl9YNWdOMEtES28yWk9pUGJWWXlsWDRHNVFvRzhKTzJTQk9IRzhBTjUxaTZBdThnd0w1N3VPYlFFUEJpNk55Y1pGdlF0SFAtSmU4NlFSWUtPT0loVXBtcGhRa0psT2F6dUl5cEd4NDlLRzBmc2M4NUtRRmNLMlN0MU5KbVU?oc=5"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "6c4b7cda8db0d10a"
+      ],
+      "local_image": ""
+    },
+    {
+      "id": "6b7e0b3a3bb8b819",
+      "url": "https://www.gmanetwork.com/news/money/economy/1014263/us-stocks-stumble-to-end-2026-down-for-fourth-straight-day/story/",
+      "source_id": "gma_money",
+      "source_name": "GMA News Money",
+      "lang": "en",
+      "raw_title": "US stocks stumble to end 2026, down for fourth straight day",
+      "raw_summary": "US stocks stumbled to the finish line of 2026 on Thursday, as each of the main indexes closed lower for a fourth straight session, capping a tumultuous year marked by AI-trade uncertainty and tighter monetary policy.",
+      "image_url": "https://images.gmanews.tv/webpics/2020/05/2020-05-04T000000Z_432576624_RC2RHG9UZ02M_RTRMADP_3_HEALTH-CORONAVIRUS-BANKS-MODELS_2020_05_06_04_24_02.JPG",
+      "published_at": "2026-12-31T21:44:38+00:00",
+      "fetched_at": "2027-01-01T07:30:38.793637+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "US stocks stumble to end 2026, down for fourth straight day",
+      "summary": "",
+      "importance": 3,
+      "tags_json": "[\"经济\"]",
       "shock_level": "low",
       "sentiment": "neutral",
       "sentiment_score": 0.0,
       "policy_flag": true,
       "entities_json": "[]",
       "first_shown_date": null,
-      "body_text": "",
-      "summary_basis": "snippet",
+      "body_text": "NEW YORK - US stocks stumbled to the finish line of 2026 on Thursday, as each of the main indexes closed lower for a fourth straight session, capping a tumultuous year marked by AI-trade uncertainty and tighter monetary policy.\n\nAll three of Wall Street's major indexes registered their smallest annual gains since 2022. The S&P 500 recorded declines in each of the last four months of the year, a first since the index was expanded to its current form in 1957 and the first time overall since 1941.\n\nReports that US President Donald Trump was weighing a fresh round of attacks on Iran sparked a surge in oil prices. This sharply lifted US Treasury yields, with the benchmark 10-year Treasury US10YT=RRnote yield reaching its highest since October 14.\n\n\"Suddenly sentiment is particularly pessimistic; it's probably a good thing. From the perspective of doing a contrarian-type long position in stocks, sentiment is in the tank,\" said Jeff Weniger, chief investment strategist at Corgi Invest in Chicago.\n\n\"The themes and the types of things that give liquid courage to the bears — Iranian conflict on — and seemingly in the last 48 hours, that would be the case, that's what's going on with crude oil, and so the equity bears have latched onto that.\"\n\nThe Dow Jones Industrial Average .DJI fell 441.73 points, or 0.88%, to 49,520.78, the S&P 500 .SPX lost 65.83 points, or 0.90%, to 7,265.61 and the Nasdaq Composite .IXIC lost 236.65 points, or 0.96%, to 24,493.17.\n\nFor the year, the S&P 500 gained 6.14%, the Nasdaq rose 5.38%, and the Dow climbed 3.03%.\n\nMuch of Wall Street's concern in the latter stages of the year surroundedthe durability of the AI boom, as doubts grew over debt-funded spending and whether investment returns would justify the massive spending on the infrastructure buildout for the emerging technology.\n\nThe S&P 500 information technology stocks index .SPLRCT fell 1.3% on Thursday but notched a yearly gain of 6.7%, even after dropping 16.5% for the quarter.\n\nApple AAPL.O outperformed its \"Magnificent Seven\" peers with a yearly gain of 24.1%.\n\nNvidia NVDA.Ofell 1.3% and closed out the year down 27.7% after a plunge of 41% for the quarter. The chip giant has been under heightened scrutiny over its export control practices following revelations of CEO Jensen Huang's affair with a Megaspeed executive suspected of ties to Chinese intelligence.\n\nAn ensuing rout battered Nvidia's valuation. It stands at $3.28 trillion, down from as much as $5.8 trillion, which had made it the world's largest publicly traded firm.\n\nNvidia's export control practices have also prompted legislation restricting Chinese access to chips, which Trump said could become law without his signature.\n\nDespite the volatility surrounding the sector, the broader Philadelphia semiconductor index .SOX has jumped 31.9% in 2026, even after a tumble of 26% this quarter.\n\nMicron Technology MU.O closed down 2.6% and Advanced Micro Devices AMD.Ofell 1.4% on the day, but still ranked among the top S&P 500 gainers in 2026.\n\nCybersecurity stocks have also seen recent investor interest in the wake of AI-linked cyberattacks worldwide. Fortinet FTNT.O has nearly tripled in value this year.\n\nModerna M",
+      "summary_basis": "fulltext",
       "detail_zh": "",
-      "resolved_url": "https://mb.com.ph/2027/01/01/2027-beyond-promises-toward-a-better-philippines",
+      "resolved_url": "",
       "body_zh": "",
       "tags": [
-        "政治"
+        "经济"
       ],
       "entities": [],
       "detail_points": [],
-      "direct_url": "https://mb.com.ph/2027/01/01/2027-beyond-promises-toward-a-better-philippines",
+      "direct_url": "https://www.gmanetwork.com/news/money/economy/1014263/us-stocks-stumble-to-end-2026-down-for-fourth-straight-day/story/",
       "related_sources": [
+        {
+          "source_name": "GMA News Money",
+          "url": "https://www.gmanetwork.com/news/money/economy/1014263/us-stocks-stumble-to-end-2026-down-for-fourth-straight-day/story/"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "6b7e0b3a3bb8b819"
+      ],
+      "local_image": "images/6b7e0b3a3bb8b819.jpg"
+    },
+    {
+      "id": "c8ade8c3737cd1dd",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdGdXOHFQdDZiTTZzZDQ2ZUpyanpBRkRQN0JFVWk1RDBBSTNFSGVzS0JGV3dSd2daT0ZIWUJIbzVwejh2c3dZcEl6QU9IQWx4dHdnc2UzWnJILXhVeS1aR2UtZFlUUzJHcHZ2bjNBMEdFYTRuV2pzblI0bnNFdjV3ajFFRzlCYnVKRWNlSU5RRHE3RFNCM1c0bXJxeHZ2dlptZmJlT1lKQ3VaSXU3SDgtbnFSazdGV0hXVDFFcW5B?oc=5",
+      "source_id": "gnews_en_country_7dim",
+      "source_name": "LinkedIn",
+      "lang": "en",
+      "raw_title": "THE Armed Forces of the Philippines (AFP) is moving beyond simply replacing aging equipment toward building a more capable force for territorial defense, with 2027 bringing major milestones in naval, air and ground modernization.",
+      "raw_summary": "",
+      "image_url": "",
+      "published_at": "2026-12-31T17:41:31+00:00",
+      "fetched_at": "2027-01-01T07:30:38.793637+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "military",
+      "title": "THE Armed Forces of the Philippines (AFP) is moving beyond simply replacing aging…",
+      "summary": "",
+      "importance": 3,
+      "tags_json": "[\"军事\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": false,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "https://www.linkedin.com/posts/the-manila-times_the-armed-forces-of-the-philippines-afp-activity-7544457727725621248-wteJ",
+      "body_zh": "",
+      "tags": [
+        "军事"
+      ],
+      "entities": [],
+      "detail_points": [],
+      "direct_url": "https://www.linkedin.com/posts/the-manila-times_the-armed-forces-of-the-philippines-afp-activity-7544457727725621248-wteJ",
+      "related_sources": [
+        {
+          "source_name": "LinkedIn",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdGdXOHFQdDZiTTZzZDQ2ZUpyanpBRkRQN0JFVWk1RDBBSTNFSGVzS0JGV3dSd2daT0ZIWUJIbzVwejh2c3dZcEl6QU9IQWx4dHdnc2UzWnJILXhVeS1aR2UtZFlUUzJHcHZ2bjNBMEdFYTRuV2pzblI0bnNFdjV3ajFFRzlCYnVKRWNlSU5RRHE3RFNCM1c0bXJxeHZ2dlptZmJlT1lKQ3VaSXU3SDgtbnFSazdGV0hXVDFFcW5B?oc=5"
+        },
         {
           "source_name": "Manila Bulletin",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdmZSUHcwelNmcVpBbUVxSkdFTUpUWUNlZnFMSDRHR01uR3hnc2JBNktua040TWJFUXE1aDFlVkNKQ1ZYMmREZ3FheFhGNDhfQURvSnhvdVdJSW1Sa01BNVlfNHZnWU9PbmpPRkdXblN6OFFlSy1hdk81MzNMN1lOcjNuNA?oc=5"
         }
       ],
-      "source_count": 1,
+      "source_count": 2,
       "merged_ids": [
+        "c8ade8c3737cd1dd",
         "edcd5e76e9091c78"
       ],
-      "local_image": ""
-    },
-    {
-      "id": "57f5db05f4cfa9cc",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWmhySU1CUFNMVXlTcHpxXzFKaHR0VUZyTnA3SjNUMHUxTXdBVmphMUIyQlN4QVV5TlY2XzY4MW5MYy1vajV5ZmN1bUhEMmRyYnJCSlItQ2UzYjJzX25LQVhBOElqckg1T2tzREtiamtfWEJWWmVrOFl5UjVJTGtDNXZWeExFb3hRdVVvWGpOVWpBb0k4RGdHN2loU3BEVDlmekNqckY3TmVLZw?oc=5",
-      "source_id": "gnews_en_policy",
-      "source_name": "Manila Bulletin",
-      "lang": "en",
-      "raw_title": "IMF: BSP prepares bank failure rules after reviewing 5 ‘too-big-to-fail’ lenders",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-31T16:02:47+00:00",
-      "fetched_at": "2026-12-31T17:41:53.454210+00:00",
-      "category_hint": "politics",
-      "processed": 1,
-      "processed_mode": "heuristic",
-      "is_relevant": 1,
-      "category": "politics",
-      "title": "IMF: BSP prepares bank failure rules after reviewing 5 ‘too-big-to-fail’ lenders",
-      "summary": "",
-      "importance": 3,
-      "tags_json": "[\"BSP/菲律宾央行\", \"评级机构/外资\"]",
-      "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "policy_flag": true,
-      "entities_json": "[\"BSP/菲律宾央行\", \"评级机构/外资\"]",
-      "first_shown_date": null,
-      "body_text": "",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "https://mb.com.ph/2027/01/01/imf-bsp-prepares-bank-failure-rules-after-reviewing-5-too-big-to-fail-lenders",
-      "body_zh": "",
-      "tags": [
-        "BSP/菲律宾央行",
-        "评级机构/外资"
-      ],
-      "entities": [
-        "BSP/菲律宾央行",
-        "评级机构/外资"
-      ],
-      "detail_points": [],
-      "direct_url": "https://mb.com.ph/2027/01/01/imf-bsp-prepares-bank-failure-rules-after-reviewing-5-too-big-to-fail-lenders",
-      "related_sources": [
-        {
-          "source_name": "Manila Bulletin",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWmhySU1CUFNMVXlTcHpxXzFKaHR0VUZyTnA3SjNUMHUxTXdBVmphMUIyQlN4QVV5TlY2XzY4MW5MYy1vajV5ZmN1bUhEMmRyYnJCSlItQ2UzYjJzX25LQVhBOElqckg1T2tzREtiamtfWEJWWmVrOFl5UjVJTGtDNXZWeExFb3hRdVVvWGpOVWpBb0k4RGdHN2loU3BEVDlmekNqckY3TmVLZw?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "57f5db05f4cfa9cc"
-      ],
+      "publisher_time": "2027-01-01T01:41:31.535000+08:00",
       "local_image": ""
     },
     {
@@ -638,7 +930,7 @@
       "sentiment_score": 0.0,
       "policy_flag": true,
       "entities_json": "[]",
-      "first_shown_date": null,
+      "first_shown_date": "2027-01-01",
       "body_text": "MANILA, Philippines — The Securities and Exchange Commission (SEC) is supporting the Philippines’ efforts to make the country a competitive destination for foreign investment by streamlining the process for mergers or consolidations involving foreign corporations licensed in the country.\n\nThe guidelines, issued through SEC Memorandum Circular 39, Series of 2026, will apply whenever a foreign corporation doing business in the Philippines is a party to a merger or consolidation in its home country or state.\n\nTo avoid unnecessary interruption in the surviving corporation’s Philippine operations, the SEC deemed it appropriate to streamline the procedure by allowing an application for amendment of license instead of a separate withdrawal and new license application when the surviving corporation intends to continue the absorbed corporation’s business in the Philippines.\n\nIn a merger, the circular states that the constituent corporations become a single corporation, and the separate existence of the absorbed corporation ceases; all the assets and liabilities of the absorbed company are transferred to the surviving company.\n\nAs in the case of a consolidation, all constituent corporations are dissolved to form a single new consolidated corporation, thereby terminating the corporate existence and existing Philippine registration of the constituent foreign corporation and requiring the newly formed consolidated company to file a new application for a license should it intend to transact business in the Philippines.\n\nWhen a foreign corporation doing business in the Philippines is a party to a merger or consolidation in its home country, the resident agent or its duly authorized representative must notify the commission within 60 days of its effectivity and file an authenticated copy of the articles of merger or consolidation.\n\nIf the foreign corporation licensed to transact business in the country is the surviving entity in the merger, the guidelines state that no further action is required other than compliance with the notice and filing requirements.\n\nIf the foreign company is the absorbed corporation and the surviving corporation does not intend to continue the absorbed corporation’s business in the Philippines, the absorbed company must file a notice of withdrawal of license and surrender the original copy of its license to transact business in the Philippines.\n\nIf the absorbed corporation is a foreign firm and the surviving company plans to continue the business in the Philippines, the surviving firm must notify the SEC of its intention to continue the business and file an application for amendment of license.\n\nMeanwhile, if the foreign corporation licensed to transact business in the Philippines is a constituent corporation in a consolidation, the existing license and registration of the constituent foreign company in the country will be deemed withdrawn by operation of law due to its dissolution upon the effectivity of the consolidation.\n\nShould the newly formed consolidated business corporation plan to continue the business or transact in the country, it is required to file an application for and secure a new license to transact business in the",
       "summary_basis": "fulltext",
       "detail_zh": "",
@@ -661,55 +953,6 @@
         "88d3f50eb8c63e91"
       ],
       "local_image": "images/88d3f50eb8c63e91.jpg"
-    },
-    {
-      "id": "70a86a0612aca27c",
-      "url": "https://www.philstar.com/business/2027/01/01/2580227/ai-mageddon",
-      "source_id": "philstar_biz",
-      "source_name": "Philstar Business",
-      "lang": "en",
-      "raw_title": "AI-mageddon",
-      "raw_summary": "As 2026 ends, one question deserves far more attention: Are we prepared for a world where artificial intelligence (AI) can transform economies but also threaten their security?",
-      "image_url": "https://media.philstar.com/photos/2026/12/31/ai_2026-12-31_16-41-20.jpg",
-      "published_at": "2026-12-31T16:00:00+00:00",
-      "fetched_at": "2026-12-31T17:41:53.454210+00:00",
-      "category_hint": "economy",
-      "processed": 1,
-      "processed_mode": "heuristic",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "AI-mageddon",
-      "summary": "",
-      "importance": 3,
-      "tags_json": "[\"经济\"]",
-      "shock_level": "low",
-      "sentiment": "negative",
-      "sentiment_score": -0.55,
-      "policy_flag": false,
-      "entities_json": "[]",
-      "first_shown_date": null,
-      "body_text": "As 2026 ends, one question deserves far more attention: Are we prepared for a world where artificial intelligence (AI) can transform economies but also threaten their security?\n\nWe are entering a new technological era. Generative AI is changing how we create, communicate and work. Agentic AI takes this further, allowing systems to plan, make decisions and execute tasks with increasing autonomy. Cognitive AI promises more sophisticated reasoning and problem-solving.\n\nAcross industries, the opportunities are extraordinary. In banking, AI can transform customer experience, credit assessment, fraud detection and financial inclusion. In health care, it can accelerate diagnostics and drug discovery. In agriculture, it can improve productivity and food security. In government, it can make public services more efficient. Across manufacturing, transport and energy, it can unlock unprecedented productivity.\n\nBut every technological breakthrough carries a corresponding vulnerability.\n\nThe same intelligence that makes businesses more productive can make their adversaries more dangerous.\n\nCybersecurity is no longer simply an IT problem. It is an economic security issue, a national security concern and, increasingly, a matter of public safety.\n\nConsider ARTEX, an AI-powered agentic penetration-testing framework reportedly weaponized by malicious actors. Its ability to coordinate agents, conduct reconnaissance, identify vulnerabilities and automate cyber intrusions illustrates how AI is changing the economics of cybercrime. Activities that once demanded considerable expertise, time and resources can increasingly be undertaken at unprecedented speed and scale.\n\nThe implications are serious. Financial institutions, government agencies, healthcare, telecommunications and energy infrastructure are all potential targets.\n\nAustralia offers a sobering reminder of critical infrastructure vulnerabilities, with cyber incidents affecting financial institutions, hospitals, supermarkets and essential services. Europe, meanwhile, has experienced cyber attacks against refrigeration and cold-chain control systems, disrupting supermarket operations and threatening food and other temperature-sensitive supplies.\n\nThese incidents remind us that a cyberattack need not steal money or expose customer information to cause enormous damage. It can spoil food, disrupt medical supplies and compromise the systems that sustain everyday life. Food security itself can become a casualty of cyber warfare.\n\nAlthough these European incidents have not been attributed to AI, they demonstrate how vulnerabilities in interconnected operational technology can translate digital intrusions into physical consequences.\n\nThe warnings from AI’s own pioneers should also give us pause. Anthropic co-founder and CEO Dario Amodei has repeatedly raised concerns about the accelerating capabilities of frontier AI, including the potential for increasingly autonomous systems to outpace existing safeguards. His warnings deserve attention precisely because they come from someone building this technology.\n\nWe should not dismiss these concerns as technological pessimism. They are a call to prepare.\n\nThe prospect of an",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "经济"
-      ],
-      "entities": [],
-      "detail_points": [],
-      "direct_url": "https://www.philstar.com/business/2027/01/01/2580227/ai-mageddon",
-      "related_sources": [
-        {
-          "source_name": "Philstar Business",
-          "url": "https://www.philstar.com/business/2027/01/01/2580227/ai-mageddon"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "70a86a0612aca27c"
-      ],
-      "local_image": "images/70a86a0612aca27c.jpg"
     },
     {
       "id": "c522d785e167b978",
@@ -736,7 +979,7 @@
       "sentiment_score": -0.55,
       "policy_flag": true,
       "entities_json": "[\"马科斯/杜特尔特政局\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2027-01-01",
       "body_text": "Picture BBM alone the day before New Year’s Eve and he has turned pensive. He realizes he has just a year and a half left in his term and the shithole of a country he inherited from Duterte has become a deeper shithole in his watch.\n\nHe starts to think he should have taken those economics and political science subjects at Oxford more seriously. That would have, at the very least, enabled him to understand and appreciate what his technocrats and strategists are talking about.\n\nHe had top training in politics from his father and mother but he isn’t either. He doesn’t have the intelligence and cunning of his father and the charisma of his mother that endeared her to the masa. He seems lackadaisical and remote, lacking empathy.\n\nSo far, he has been lucky. He managed to impeach and get rid of Sara Duterte by the skin of his teeth. But political victories are easier to manage than fixing the economy, his biggest problem. But first, he needs credibility.\n\nHe remembered that as a boy, he had been given the school assignment of writing down his New Year’s resolutions. Given the mess we are now in, it is a good idea to write down his thoughts on how to approach the New Year with hope he can believe in.\n\nBecause Marcos’ credibility is his biggest problem, paying his family’s inheritance tax should be on top of his New Year’s list. How can he ask people to pay their taxes when he, as administrator of the family inheritance, has not shown the example by paying what the Supreme Court ruled was due?\n\nBut his family is not used to disbursing money to the government. The direction has always been the other way.\n\nThen again, he thinks that if he finally pays the P203 billion, that will give him a big credibility boost. Never mind that his sister may not be happy about it. That’s one more reason to do it, to piss off Imee.\n\nSo, that’s New Year’s resolution number one. That’s how to start fresh. Now he has credibility to do the other things that will help the economy recover and take the wind out of the political sails of the Dutertes.\n\nBut credibility is fragile. He can easily lose it if he fails to veto questionable appropriations and pork insertions in the 2027 national budget. If he plays blind like he did last year for the 2026 budget, credibility is gone for good.\n\nIn a letter submitted on Dec. 29, 2026, the People’s Budget Coalition, Roundtable for Inclusive Development, and BetterGov.PH urged BBM to take action on nearly P1 trillion in contested budget items.\n\nThe questionable amounts for outright veto range from P19.5 billion (brand-new bicameral infrastructure additions) to P237.8 billion (undocumented insertions), alongside another P703.5 billion flagged for conditional freeze or review. People will particularly focus on the pork of Sandro Marcos of almost P5 billion. That’s the supreme test BBM faces.\n\nNext is fiscal discipline and that starts with him. With the proposed P7.2-trillion 2027 national budget relying heavily on borrowing and pushing debt servicing to P1.14 trillion, using line-item vetoes to trim non-essential or pork-barrel insertions can signal fiscal responsibility to credit markets and taxpayers.\n\nFormer BSP deputy governor Diwa Guin",
       "summary_basis": "fulltext",
       "detail_zh": "",
@@ -763,6 +1006,55 @@
       "local_image": "images/c522d785e167b978.jpg"
     },
     {
+      "id": "10ee58972d8d4f16",
+      "url": "https://www.philstar.com/business/2027/01/01/2580217/playtime-entertainment-eyes-sustained-momentum",
+      "source_id": "philstar_biz",
+      "source_name": "Philstar Business",
+      "lang": "en",
+      "raw_title": "PlayTime Entertainment eyes sustained momentum",
+      "raw_summary": "PlayTime Entertainment wants to sustain its strong momentum as it enters 2027 with a more diverse entertainment platform.",
+      "image_url": "https://media.philstar.com/photos/2026/12/31/playtime_2026-12-31_16-32-17.jpg",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "fetched_at": "2026-12-31T17:41:53.454210+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "PlayTime Entertainment eyes sustained momentum",
+      "summary": "PlayTime Entertainment wants to sustain its strong momentum as it enters 2027 with a more diverse entertainment platform.",
+      "importance": 3,
+      "tags_json": "[\"经济\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": false,
+      "entities_json": "[]",
+      "first_shown_date": "2027-01-01",
+      "body_text": "MANILA, Philippines — PlayTime Entertainment wants to sustain its strong momentum as it enters 2027 with a more diverse entertainment platform.\n\nThe company capped off a successful 2026 by making significant strides in expanding its operations into digital entertainment.\n\nPlayTime Entertainment said it was able to shift away from its gaming operations and evolve into a company that supports local entertainment, talent and pop culture.\n\n“This year, we have evolved from a rising digital platform into a multi-purpose entertainment powerhouse, expanding operations and making revenues,” PlayTime Entertainment president Roy Alcid said.\n\nThe company diversified through media partnerships, strengthening its presence in major entertainment channels.\n\nAmong its collaborations was one with streaming platform iWant, aimed at producing more high-quality, creative Filipino content.\n\nThe partnership helped produce engaging stories and programs for Filipinos, resulting in extensive reach that connects audiences globally.\n\nPlayTime Entertainment also partnered with Summit Media to establish PT Summit, designed to create marketing solutions and technological infrastructure for local media outfits.\n\nPlayTime Entertainment’s technological capabilities will help Summit Media manage its lifestyle brands and produce engaging content for its audience.\n\nTo broaden its brand presence across the local entertainment ecosystem, PlayTime Entertainment collaborated with the Philippine Movie Press Club and the Metro Manila Film Festival to showcase Filipino talent in the movie industry.\n\nPlayTime Entertainment also established PT Sports, which specializes in local sports venues and events.\n\nPhilstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. With your meaningful insights, help shape the stories that can shape the country. Sign up now!",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "经济"
+      ],
+      "entities": [],
+      "detail_points": [],
+      "direct_url": "https://www.philstar.com/business/2027/01/01/2580217/playtime-entertainment-eyes-sustained-momentum",
+      "related_sources": [
+        {
+          "source_name": "Philstar Business",
+          "url": "https://www.philstar.com/business/2027/01/01/2580217/playtime-entertainment-eyes-sustained-momentum"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "10ee58972d8d4f16"
+      ],
+      "local_image": "images/10ee58972d8d4f16.jpg"
+    },
+    {
       "id": "244576d7eaec841b",
       "url": "https://www.philstar.com/business/2027/01/01/2580228/pcic-roll-out-expanded-coconut-insurance-package",
       "source_id": "philstar_biz",
@@ -787,7 +1079,7 @@
       "sentiment_score": 0.55,
       "policy_flag": false,
       "entities_json": "[]",
-      "first_shown_date": null,
+      "first_shown_date": "2027-01-01",
       "body_text": "MANILA, Philippines — The Philippine Crop Insurance Corp. (PCIC) is set to roll out an insurance package that aims to cover production losses for coconut farmers during natural calamities.\n\nUnder the Coconut Yield Insurance Product Package (CYIPP), coconut farmers are covered against production losses, unlike the existing Coconut Tree Mortality Insurance that only provides indemnity when insured trees are lost due to covered risks.\n\nPCIC said its new product was designed to compensate farmers for their reduced yields even if their trees remain standing.\n\n“This additional protection aims to help coconut farmers recover from income losses arising from natural calamities, pests and diseases and other extreme weather events associated with climate change,” it added.\n\nPCIC and the Philippine Coconut Authority (PCA) have also signed a memorandum of agreement and the implementing guidelines for the pilot testing of the insurance package.\n\nUnder the implementing guidelines, pilot tests will be conducted in Quezon Province, Southern Leyte and Zamboanga City.\n\nIt will cover 300 hectares, with 100 hectares allocated to each of the three pilot locations.\n\n“Qualified coconut farmers identified and endorsed by the PCA will receive free insurance coverage through a 100 percent premium subsidy provided by PCIC during the pilot implementation,” the crop insurance agency said.\n\nThe pilot tests will also help both agencies gather production and loss data, evaluate the new insurance package and refine its coverage and implementation.\n\n“The results will serve as a basis for further refining the product and determining its potential expansion to other coconut-producing areas,” the PCIC added.\n\nPCIC president Jovy Bernabe stressed that the new insurance program reflects the shared commitment of the PCIC and the PCA to “providing coconut farmers with insurance protection that is practical, responsive and grounded in the realities faced by the sector.”\n\nPhilstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. With your meaningful insights, help shape the stories that can shape the country. Sign up now!",
       "summary_basis": "fulltext",
       "detail_zh": "",
@@ -836,7 +1128,7 @@
       "sentiment_score": 0.0,
       "policy_flag": false,
       "entities_json": "[]",
-      "first_shown_date": null,
+      "first_shown_date": "2027-01-01",
       "body_text": "MANILA, Philippines — Philippine businesses must create the right conditions for employees to effectively adopt artificial intelligence (Al), according to change management firm Prosci.\n\nDavid Lee, Prosci vice president for Asia-Pacific growth, told The STAR that businesses have yet to translate its use of AI into value-added benefits.\n\n“Although there’s a high desire to be using AI, organizations haven’t necessarily created the conditions for them to succeed with it,” he said in an interview, noting that AI adoption in businesses remains an organizational challenge.\n\nHe said successful Al adoption depends less on employees’ willingness to use the technology and more on how organizations manage the transition.\n\nLee identified poor leadership alignment, restrictive governance, lack of trust in Al and change saturation as major barriers to adoption.\n\nHe stressed that employees were already dealing with frequent organizational changes before Al emerged, with the technology adding further pressure.\n\n“One of the biggest ones that we always notice is change saturation. People were saturated with change before AI started to hit,” he said.\n\nLee said organizations must also strengthen their ability to manage continuous change to turn AI adoption into measurable business value.\n\nTo address these challenges, Lee said businesses must rethink their approach to AI transformation, moving away from rigid plans toward greater flexibility and experimentation.\n\nHe said that the rapidly evolving nature of AI makes it difficult for organizations to define a fixed outcome, requiring leaders to give employees more room to experiment and adapt.\n\n“Leaders must shift from directing transformation to creating the conditions for continuous change and allowing it to succeed, which means providing direction, aligning priorities, enabling managers to make decisions closer to the work, which is key,” Lee said.\n\nThis includes giving managers greater decision-making authority and allowing employees to experiment with AI, learn from failures and improve how they use the technology.\n\nProsci is a change management firm that helps businesses prepare, equip, and support their employees through major transitions like software rollouts, restructurings and digital transformations.\n\nPhilstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. With your meaningful insights, help shape the stories that can shape the country. Sign up now!",
       "summary_basis": "fulltext",
       "detail_zh": "",
@@ -856,7 +1148,8 @@
       ],
       "source_count": 1,
       "merged_ids": [
-        "061d4446b7083f37"
+        "061d4446b7083f37",
+        "4f4f0039334ee0ea"
       ],
       "local_image": "images/061d4446b7083f37.jpg"
     },
@@ -885,7 +1178,7 @@
       "sentiment_score": 0.55,
       "policy_flag": false,
       "entities_json": "[\"BSP/菲律宾央行\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2027-01-01",
       "body_text": "MANILA, Philippines — Digital banks that recorded the fastest growth in deposits and loans also incurred the biggest losses relative to their assets, highlighting the trade-off between financial inclusion and profitability, according to a Bangko Sentral ng Pilipinas (BSP) study.\n\nIn a discussion paper, BSP Research Academy researchers Katherine Villalobos-Moron and Mary Joy Imperial found that only one of the country’s six digital banks recorded positive median returns on both assets and equity from 2022 to 2025.\n\nReturn on assets measures how efficiently a bank uses its assets to generate profits, while return on equity gauges how much it earns from shareholders’ investments.\n\n“Business models that prioritize rapid expansion of access tend to have lower short-term profitability and higher reliance on capital and liquidity buffers,” the researchers said.\n\nThe study showed that the digital bank focused on payment transactions recorded the fastest median annual deposit and loan growth at 136 percent and 148 percent, respectively. However, its median return on assets stood at -21 percent.\n\nAnother digital bank focused on extending credit posted a deposit growth of 90 percent and loan growth of 135 percent, but it posted a return on assets of -13 percent.\n\nIn contrast, the remittance-focused digital bank, which previously operated as a savings bank, recorded a positive return on assets of one percent despite a six-percent increase in deposits and an eight-percent contraction in loans.\n\nThe researchers noted that rapid growth among relatively young digital banks largely reflected their expansion from a low base following their launch.\n\nSeparate BSP data cited in the study showed that digital bank deposits grew by 24 percent from January to June 2026, outpacing the 2.34-percent increase across the banking system.\n\nLoans likewise expanded by 18 percent compared with the industry’s 3.87 percent.\n\nDigital banks accounted for 29.6 million or about 18 percent of the country’s 168 million bank deposit accounts as of end-June.\n\nHowever, their funding costs, or the rates they pay to raise money for lending and other operations, stood at 4.15 percent, more than double the banking system’s 1.97 percent.\n\nTheir gross nonperforming loan ratio, which measures the share of soured loans in their total loan portfolio, also stood at 6.16 percent against the industry’s 3.29 percent.\n\n“Further, no business model yet achieves high financial inclusion, strong profitability and low risk simultaneously, indicating that the country’s digital banking sector is still in a transitional phase,” the researchers said.\n\nPhilstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. With your meaningful insights, help shape the stories that can shape the country. Sign up now!",
       "summary_basis": "fulltext",
       "detail_zh": "",
@@ -936,7 +1229,7 @@
       "sentiment_score": 0.55,
       "policy_flag": false,
       "entities_json": "[]",
-      "first_shown_date": null,
+      "first_shown_date": "2027-01-01",
       "body_text": "MANILA, Philippines — The country’s reliance on coal for power generation may decline through 2031 as renewable energy capacity expands, although persistent electricity supply concerns could sustain demand for the commodity.\n\nThe International Energy Agency (IEA) outlined this outlook in its Coal 2026 report, which examines current market dynamics and forecasts global and regional coal demand, supply and trade.\n\n“Growing renewable generation gradually displaces coal in the power mix, with coal-fired power generation declining by around 3.7 percent over the forecast period,” the IEA said.\n\nHowever, the government’s push to accelerate the development of up to five gigawatts of additional coal-fired capacity could reverse this trend and drive coal demand higher than projected, it said.\n\nAlthough the Philippines issued a moratorium on new coal-fired power plants in 2020, the Department of Energy (DOE) is preparing a coal transition plan that includes greenfield projects exempt from the ban.\n\n“If realized, these projects could increase annual coal demand by more than 10 million metric tons,” the IEA said.\n\nOn the supply side, domestic coal production is projected to remain broadly stable through 2031.\n\nCoal accounts for around 60 percent of the country’s energy mix, leaving it with one of the most coal-dependent power grids in Southeast Asia.\n\nRenewable power sources, meanwhile, contribute only about 25 percent of the mix.\n\nAs part of its energy transition plan, the Philippines aims to gradually shift away from coal and increase the share of renewables in the power mix to 35 percent by 2030 and 50 percent by 2040.\n\nBut the Middle East crisis forced the country to shift its priorities, prompting it to depend more heavily on coal to cushion the impact of global price shocks, according to international research group Zero Carbon Analytics.\n\nThe DOE earlier pushed for the full dispatch of coal-fired power plants to keep electricity prices in check.\n\nStill, the Philippines recorded the highest residential electricity rate in Southeast Asia in June, surpassing even Singapore.\n\nPhilstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. With your meaningful insights, help shape the stories that can shape the country. Sign up now!",
       "summary_basis": "fulltext",
       "detail_zh": "",
@@ -985,7 +1278,7 @@
       "sentiment_score": -0.55,
       "policy_flag": true,
       "entities_json": "[\"BSP/菲律宾央行\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2027-01-01",
       "body_text": "MANILA, Philippines — The Bangko Sentral ng Pilipinas (BSP) is drawing up new rules to ensure the orderly resolution of major banks in the event of severe financial distress, amid emerging vulnerabilities in the country’s financial system.\n\nIn an update contained in the International Monetary Fund (IMF)’s 2026 Article IV consultation report, the BSP disclosed that it has completed a review of the crisis preparedness of five domestic systemically important banks (D-SIBs).\n\nThese are lenders whose failure could cause significant disruptions to the financial system and the broader economy because of their size, complexity and interconnectedness with other financial institutions.\n\nThe central bank is developing a circular on resolvability assessment and resolution planning, targeted for issuance by June 2028, to establish regulatory standards for managing distressed banks while minimizing disruptions to critical financial services.\n\nThe BSP is also coordinating with the Philippine Competition Commission to expedite mergers, consolidations and acquisitions involving distressed systemically important banks.\n\nOther initiatives include improving early intervention mechanisms for troubled lenders, strengthening emergency lending arrangements and enhancing coordination with the Philippine Deposit Insurance Corp. (PDIC).\n\nThe regulatory push comes as the IMF flagged emerging financial vulnerabilities, particularly rising corporate indebtedness, weakness in the property market and deteriorating loan quality in certain sectors.\n\nThe multilateral lender said the asset-weighted average debt-to-equity ratio of the country’s 20 largest non-financial corporations stood at around 116 percent, indicating that their debt exceeded their equity capital.\n\n“Given the interconnections between banks and conglomerates, spillover risks to the financial system could become more systemic in nature,” the IMF said.\n\nCorporate lending accounts for about 75 percent of Philippine banks’ loan portfolios, underscoring their exposure to business sector developments.\n\nMeanwhile, commercial and residential property vacancy rates remained at record highs of between 19 and 25 percent, while elevated mortgage rates are expected to keep the housing market subdued.\n\nAlthough the banking industry’s overall non-performing loan (NPL) ratio remained relatively stable at around 3.5 percent, the IMF noted emerging signs of deteriorating asset quality in construction and consumer loans.\n\nPhilstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. With your meaningful insights, help shape the stories that can shape the country. Sign up now!",
       "summary_basis": "fulltext",
       "detail_zh": "",
@@ -1036,7 +1329,7 @@
       "sentiment_score": -0.55,
       "policy_flag": false,
       "entities_json": "[]",
-      "first_shown_date": null,
+      "first_shown_date": "2027-01-01",
       "body_text": "MANILA, Philippines — With El Niño taking a heavy toll on Philippine agriculture, the corn sector could emerge as one of the hardest hit, triggering a ripple effect across other industries, particularly livestock and poultry.\n\nBeyond human consumption, corn is also a key ingredient in livestock and poultry feeds. Any threats to supply could lead to higher prices for domestic raisers.\n\nIndustry group Philippine Maize Federation Inc. (PhilMaize) said corn farmers are bracing for lower corn production due to unfavorable conditions during the latter part of the 2026 planting season.\n\n“We are anticipating reduced production from the last semester and last quarter of this year, particularly from the May to June 2026 planting season,” PhilMaize president Romualdo Elvira Jr. told The STAR.\n\nAccording to the Department of Agriculture (DA), the country’s corn production is projected to have declined by around 500,000 metric tons to 8.8 million MT in 2026.\n\nSo far, reported production losses have reached 165,095 MT, accounting for approximately 1.88 percent of the country’s 8.8 million MT production target for the year.\n\nElvira, however, stressed that El Niño is not the sole factor weighing on domestic corn production. He cited elevated input costs and supply chain disruptions as additional challenges.\n\n“El Niño is only one of the contributing factors. High fuel and fertilizer costs and disruptions in supply chains are other contributors,” he said.\n\nThis is consistent with the DA’s assessment, which attributed the projected decline in domestic corn production to rising fertilizer and fuel costs, alongside adverse weather conditions and El Niño.\n\nDespite production concerns, farmgate prices of yellow corn have remained stable at around P20 per kilogram, allowing farmers to maintain profitability.\n\nElvira said while the swine industry continues to face difficulties, causing weaker demand for hog feeds, other industries have helped sustain demand for yellow corn.\n\nOn the poultry industry, Elvira said it remains in good shape, alongside other corn-consuming sectors such as egg producers, pet food manufacturers, aquaculture, cattle and other ruminant industries.\n\nIn anticipation of the decline in local corn production, the government has approved an additional import quota of 280,000 MT of yellow corn to help augment domestic supply.\n\n“The feed mill and livestock-poultry industries might be affected if there is a shortage,” Elvira warned.\n\nHe noted that the country is only around 70 percent self-sufficient in corn, relying on imports to bridge the gap between domestic production and demand.\n\n“We usually import approximately two million to three million MT of yellow corn and about three million to four million MT of feed wheat to compensate for the balance,” he said.\n\nAccording to a report by the US Department of Agriculture, corn imports may reach 3.2 million MT, up by 15.7 percent compared to last year to offset most of the cuts in production.\n\nLocal corn consumption is raised to 11.05 million MT due to higher demand for feed and residual use at 6.75 million MT, while food, seed and industrial use is seen lower at 4.3 million MT.\n\nThe country’s corn product",
       "summary_basis": "fulltext",
       "detail_zh": "",
@@ -1085,7 +1378,7 @@
       "sentiment_score": -0.55,
       "policy_flag": false,
       "entities_json": "[]",
-      "first_shown_date": null,
+      "first_shown_date": "2027-01-01",
       "body_text": "MANILA, Philippines — The Department of Energy (DOE) has warned of power supply risks next year as El Niño and higher summer electricity demand pose a double whammy, especially in the blackout-plagued Visayas.\n\n“We will have dangerous months for almost the entire year,” Energy Secretary Sharon Garin said in a recent interview, noting that the DOE is racing to bring additional power capacity online.\n\nGarin expects electricity demand to rise by six to seven percent next year, adding to supply pressures from reduced hydropower generation due to prolonged dry spells caused by El Niño.\n\nIn Luzon, peak demand is projected to reach 15,928 megawatts against available capacity of 16,970 MW, leaving a margin of a little over 1,000 MW, latest DOE data show.\n\nPeak demand refers to the highest level of electricity consumption during a given period, typically when households and businesses use the most power.\n\nThe DOE is particularly concerned about the Visayas, where it is working to widen the supply margin. Peak demand in the region is projected to hit 3,094 MW against the available capacity of 3,171 MW.\n\nThis leaves a thin margin of just 77 MW, making the region vulnerable to supply disruptions if several aging power plants suffer unplanned outages at the same time.\n\nTo address this, Garin said the DOE is looking to bring in 253 MW of battery energy storage capacity and another 273 MW from power barges and diesel plants.\n\nThese projects are targeted to come online in the first half of 2027.\n\nIn Mindanao, meanwhile, peak demand is projected to reach 3,029 MW, while available capacity is estimated at 3,539 MW, leaving a supply margin of 510 MW.\n\nWhile the margin is relatively “healthier” than that of the Visayas, Garin said the DOE would continue to keep a close watch on Mindanao.\n\nThe Independent Electricity Market Operator of the Philippines earlier said power spot prices in the Visayas and Mindanao could stay above P10 per kilowatt-hour next year.\n\nDespite the projected high prices, the spot market operator remained optimistic that the country’s power supply situation could improve with the entry of committed energy projects.\n\nPhilstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. With your meaningful insights, help shape the stories that can shape the country. Sign up now!",
       "summary_basis": "fulltext",
       "detail_zh": "",
@@ -1134,7 +1427,7 @@
       "sentiment_score": 0.0,
       "policy_flag": false,
       "entities_json": "[]",
-      "first_shown_date": null,
+      "first_shown_date": "2027-01-01",
       "body_text": "MANILA, Philippines — Multinational Foundation Inc. (MFI) and The TOWNS Foundation (Ten Outstanding Women in the Nation’s Service) are now accepting nominations for FLORA: Filipina Achievers in Rural Education 2027 to honor Filipina educators in 4th, 5th and 6th class municipalities nationwide whose sustained programs promote truth, values and leadership among rural youth.\n\nFLORA recognizes a body of work that has visibly changed how students act in their schools and communities. To qualify, the teachers’ projects must have been implemented between April 1, 2024 and March 31, 2026. Each project must have run for at least six months, so its results are already observable.\n\n“Our rural teachers do some of the most important work in the country with limited resources,” said JP Cabalza, executive director of MFI. “They are molding young Filipino citizens who know what is true, care about their neighbors, and are ready to lead. FLORA exists so the nation can see them and learn from them,” he added.\n\nThe 2027 theme asks how teachers move values like honesty, empathy, courage, justice and care for the common good from words into habits. These are values Filipinos have long practiced as malasakit, pakikipagkapwa and bayanihan.\n\nRural youth often see clearly how power, opportunity, and unfairness work around them. What they often lack is a safe space to speak, the skills to check facts, guidance to steady their judgment, and a real chance to act. FLORA 2027 will honor the women educators who give them all four.\n\nSchool heads, fellow teachers, local officials, parents, alumni and community groups who know such an educator are encouraged to nominate her. Nomination forms and requirements are available on the FLORA website .\n\nThe deadline for submission is Jan. 15. Inquiries may be sent to [email protected] .\n\nPhilstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. With your meaningful insights, help shape the stories that can shape the country. Sign up now!",
       "summary_basis": "fulltext",
       "detail_zh": "",
@@ -1183,7 +1476,7 @@
       "sentiment_score": 0.0,
       "policy_flag": false,
       "entities_json": "[]",
-      "first_shown_date": null,
+      "first_shown_date": "2027-01-01",
       "body_text": "GoIt is day one of 2027 and a new business landscape awaits us following some of the controversial developments that happened in the last few months of 2026.\n\nThese include the unexpected closure of Manny Villar’s Britanny Hotel in Bonifacio Global City in Taguig at the cusp of the New Year festivities preparation.\n\nThe unexpected and sudden closure of the BGC hotel, however, was on top of his other financial and liquidity problems with his real estate business that actually started in 2025 when the Securities and Exchange Commission (SEC) questioned the property valuation of Villar Land Holdings Corp. (formerly Golden MV Holdings Inc.) in August 2025.\n\nThe SEC launched in 2025 a fact-finding probe into a reported P1.33 trillion-P1.34 trillion real estate revaluation.\n\nBut things came to a head last year when the Villar Group had a near-default and credit downgrade last year. Its flagship real estate arm, Vista Land & Lifescapes (VLL) missed a Dec. 7, 2026 deadline on P3.17 billion in retail bonds, paying only on the final day of its five-day grace period (Dec. 15) using emergency shareholder advances.\n\nPhilRatings also slashed the rating on a separate P6-billion bond issuance from PRS Aaa to near-default PRS Ca minus, while VLL shares hit their lowest level since 2009.\n\nThe Villar Group was able to negotiate a last-minute debt extension on Dec. 28, 2026 – one day before maturity – as VLL secured a short extension until Jan. 27, 2027 on P8.2 billion in corporate notes while negotiating refinancing with local banks.\n\nAs of September 2026, Vista Land carried P155.9 billion in total debt (with P43.8 billion due within 12 months, plus a $420-million bond maturing in July 2027) against just P1.43 billion in cash.\n\nIts third quarter 2026 revenue fell nearly by 50 percent to P4 billion and adjusted net income dropped by 98 percent to P54 million.\n\nThen there is the controversial bidding for the Semirara coal mine, which will now see Ramon Ang’s San Miguel Corp. taking over control and operation of Semirara from the Consunji family by the second half of this year after the latter’s contract ends in July.\n\nOn Dec. 28, 2026, the Department of Energy (DOE) declared the consortium led by Ang’s San Miguel Global Power (Limay Power, Malita Power, SMC PowerGen and Delta Earthmoving) as the highest-rated qualified bidder for the new coal operating contract on Semirara Island, Antique, which supplies over 90 percent of the Philippines’ coal demand.\n\nThe San Miguel Group offered an upfront P15 billion to P15.5 billion signature bonus and pledged 60 percent of net proceeds to the government – doubling the existing 30 percent rate.\n\nAng also boldly committed 100 percent of Semirara’s coal output to the domestic market.\n\nThe takeover is controversial because the Consunji Group had contested the bidding. Incumbent operator Semirara Mining and Power Corp. (SMPC), which has run the mine for nearly 50 years ahead of its July2027 contract expiration, boycotted the Dec. 11 bidding over disputed asset-surrender and financial rules.\n\nSister firm DMCI Mining submitted a bid instead, but failed the Department of Energy’s financial evaluation. Although the Consunji Group fi",
       "summary_basis": "fulltext",
       "detail_zh": "",
@@ -1206,307 +1499,6 @@
         "035eaa7a6f567f25"
       ],
       "local_image": "images/035eaa7a6f567f25.jpg"
-    },
-    {
-      "id": "a380debfba456e15",
-      "url": "https://www.philstar.com/business/2027/01/01/2580212/gcash-banks-govpayouts-lgu-tieups-widen-financial-inclusion",
-      "source_id": "philstar_biz",
-      "source_name": "Philstar Business",
-      "lang": "en",
-      "raw_title": "GCash banks on govpayouts, LGU tieups to widen financial inclusion",
-      "raw_summary": "Mobile wallet giant GCash is banking on partnerships with local government units (LGUs) to accelerate the adoption of digital payments in underserved communities.",
-      "image_url": "https://media.philstar.com/photos/2026/12/31/gcash_2026-12-31_16-26-19.jpg",
-      "published_at": "2026-12-31T16:00:00+00:00",
-      "fetched_at": "2026-12-31T17:41:53.454210+00:00",
-      "category_hint": "economy",
-      "processed": 1,
-      "processed_mode": "heuristic",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "GCash banks on govpayouts, LGU tieups to widen financial inclusion",
-      "summary": "",
-      "importance": 3,
-      "tags_json": "[\"经济\"]",
-      "shock_level": "low",
-      "sentiment": "positive",
-      "sentiment_score": 0.55,
-      "policy_flag": false,
-      "entities_json": "[]",
-      "first_shown_date": null,
-      "body_text": "MANILA, Philippines — Mobile wallet giant GCash is banking on partnerships with local government units (LGUs) to accelerate the adoption of digital payments in underserved communities.\n\nG-Xchange Inc. president and CEO Ren-ren Reyes said the company is pursuing a city-by-city approach to encourage consumers, businesses and local government units (LGUs) to transact electronically.\n\n“This is why we now work city by city with the LGU at the core. When a city’s payouts, merchants and residents go digital together, the barriers fall faster,” Reyes told The STAR.\n\nReyes said government assistance and salary disbursements have increasingly become important drivers of digital payment adoption this year.\n\n“Disbursements grew in importance. LGUs aiding seniors, persons with disabilities, scholars and employers paying salaries straight into GCash have put money in people’s wallets. That money then gets spent at local merchants, so the whole local economy goes digital together,” he said.\n\nHowever, limited access to facilities that allow users to deposit and withdraw money from electronic wallets continues to hinder financial inclusion.\n\n“Getting cash in and out of digital accounts is still hard in many towns. If there’s nowhere nearby to cash out, digital money feels less useful,” Reyes said.\n\nMeanwhile, GCash lending arm Fuse Financing Inc. is looking to forge more partnerships to address the financing needs of underserved entrepreneurs.\n\n“Strategic partnerships will also play a bigger role in expanding access to capital for underserved entrepreneurs,” Fuse president and CEO Tony Isidro told The STAR.\n\nIn February, the Asian Development Bank committed a $30-million loan to Fuse to expand digital lending to micro, small and medium enterprises in rural and high-poverty areas.\n\nAccording to Isidro, 60 percent of the proceeds are earmarked for women-owned businesses and collateral-free loans for first-time borrowers, including farmers, market vendors and sari-sari store owners.\n\nThe initiative also includes technical assistance from the multilateral lender and support from the Mastercard Impact Fund.\n\n“Looking ahead, we hope to see more of these targeted partnerships and initiatives form to ultimately benefit small businesses,” Isidro said.\n\nPhilstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. With your meaningful insights, help shape the stories that can shape the country. Sign up now!",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "经济"
-      ],
-      "entities": [],
-      "detail_points": [],
-      "direct_url": "https://www.philstar.com/business/2027/01/01/2580212/gcash-banks-govpayouts-lgu-tieups-widen-financial-inclusion",
-      "related_sources": [
-        {
-          "source_name": "Philstar Business",
-          "url": "https://www.philstar.com/business/2027/01/01/2580212/gcash-banks-govpayouts-lgu-tieups-widen-financial-inclusion"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "a380debfba456e15"
-      ],
-      "local_image": "images/a380debfba456e15.jpg"
-    },
-    {
-      "id": "88eeda5bef9940ba",
-      "url": "https://www.philstar.com/business/2027/01/01/2580216/new-premium-lounge-open-soon-laguindingan-airport",
-      "source_id": "philstar_biz",
-      "source_name": "Philstar Business",
-      "lang": "en",
-      "raw_title": "New premium lounge to open soon at Laguindingan airport",
-      "raw_summary": "The Aboitiz Group is opening a new lounge for the lone Mindanao airport in its portfolio, as the gateway gears up for higher passenger traffic this year.",
-      "image_url": "https://media.philstar.com/photos/2026/12/31/lagua_2026-12-31_16-29-55.jpg",
-      "published_at": "2026-12-31T16:00:00+00:00",
-      "fetched_at": "2026-12-31T17:41:53.454210+00:00",
-      "category_hint": "economy",
-      "processed": 1,
-      "processed_mode": "heuristic",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "New premium lounge to open soon at Laguindingan airport",
-      "summary": "",
-      "importance": 3,
-      "tags_json": "[\"财团龙头(Ayala/SM/SMC)\"]",
-      "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "policy_flag": false,
-      "entities_json": "[\"财团龙头(Ayala/SM/SMC)\"]",
-      "first_shown_date": null,
-      "body_text": "MANILA, Philippines — The Aboitiz Group is opening a new lounge for the lone Mindanao airport in its portfolio, as the gateway gears up for higher passenger traffic this year.\n\nAboitiz InfraCapital Inc. (AIC) is preparing to launch a Plaza Premium Lounge at Laguindingan International Airport (LIA) in Misamis Oriental early this year to elevate passenger experience.\n\nPlaza Premium Lounge is an independent, pay-in airport network operated by the Plaza Premium Group, and may be used by any passenger of any airline.\n\nCurrently, the lounge operates at the Clark International Airport and Mactan-Cebu International Airport (MCIA), also managed by AIC. The Aboitiz Group sees the urgency of opening a lounge in LIA for passenger comfort.\n\nIn Clark, Plaza Premium Lounge offers unlimited internet, shower amenities and buffet meals. In MCIA, the lounge provides the same features, including a play area for children.\n\nAIC is also building up on its successes in LIA in 2026, when it expanded parking facilities and increased dining options in fulfillment of commitments as the private operator.\n\nIn 2026, LIA received the Safety Initiative of the Year for Airports award from the Travel Daily Media in recognition of its efforts to strengthen safety culture.\n\nThe airport also won the Airport Safety Excellence Award in Wildlife Hazard Management at the Cebu Pacific Safety Symposium for promoting safe operations for aircraft.\n\nAboitiz InfraCapital Laguindingan Airport Corp. general manager Ryan Ermac said the airport is committed to attaining the highest safety standards. He also underscored the need to collaborate with stakeholders like airlines and concessionaires to improve passenger experience.\n\n“These recognitions reflect the dedication of our team and the strong collaboration with partners in upholding the highest safety standards. We also remain committed to continuously strengthen safety culture and ensure a reliable airport experience for every passenger,” Ermac said.\n\nFor 2027, Ermac said AIC’s focus would be on enhancing LIA’s safety rating and reinforcing its partnerships with airlines and regulators.\n\nLIA serves as the main gateway to Northern Mindanao, particularly to Cagayan de Oro, Iligan and Marawi.\n\nPhilstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. With your meaningful insights, help shape the stories that can shape the country. Sign up now!",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "财团龙头(Ayala/SM/SMC)"
-      ],
-      "entities": [
-        "财团龙头(Ayala/SM/SMC)"
-      ],
-      "detail_points": [],
-      "direct_url": "https://www.philstar.com/business/2027/01/01/2580216/new-premium-lounge-open-soon-laguindingan-airport",
-      "related_sources": [
-        {
-          "source_name": "Philstar Business",
-          "url": "https://www.philstar.com/business/2027/01/01/2580216/new-premium-lounge-open-soon-laguindingan-airport"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "88eeda5bef9940ba"
-      ],
-      "local_image": "images/88eeda5bef9940ba.jpg"
-    },
-    {
-      "id": "10ee58972d8d4f16",
-      "url": "https://www.philstar.com/business/2027/01/01/2580217/playtime-entertainment-eyes-sustained-momentum",
-      "source_id": "philstar_biz",
-      "source_name": "Philstar Business",
-      "lang": "en",
-      "raw_title": "PlayTime Entertainment eyes sustained momentum",
-      "raw_summary": "PlayTime Entertainment wants to sustain its strong momentum as it enters 2027 with a more diverse entertainment platform.",
-      "image_url": "https://media.philstar.com/photos/2026/12/31/playtime_2026-12-31_16-32-17.jpg",
-      "published_at": "2026-12-31T16:00:00+00:00",
-      "fetched_at": "2026-12-31T17:41:53.454210+00:00",
-      "category_hint": "economy",
-      "processed": 1,
-      "processed_mode": "heuristic",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "PlayTime Entertainment eyes sustained momentum",
-      "summary": "PlayTime Entertainment wants to sustain its strong momentum as it enters 2027 with a more diverse entertainment platform.",
-      "importance": 3,
-      "tags_json": "[\"经济\"]",
-      "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "policy_flag": false,
-      "entities_json": "[]",
-      "first_shown_date": null,
-      "body_text": "MANILA, Philippines — PlayTime Entertainment wants to sustain its strong momentum as it enters 2027 with a more diverse entertainment platform.\n\nThe company capped off a successful 2026 by making significant strides in expanding its operations into digital entertainment.\n\nPlayTime Entertainment said it was able to shift away from its gaming operations and evolve into a company that supports local entertainment, talent and pop culture.\n\n“This year, we have evolved from a rising digital platform into a multi-purpose entertainment powerhouse, expanding operations and making revenues,” PlayTime Entertainment president Roy Alcid said.\n\nThe company diversified through media partnerships, strengthening its presence in major entertainment channels.\n\nAmong its collaborations was one with streaming platform iWant, aimed at producing more high-quality, creative Filipino content.\n\nThe partnership helped produce engaging stories and programs for Filipinos, resulting in extensive reach that connects audiences globally.\n\nPlayTime Entertainment also partnered with Summit Media to establish PT Summit, designed to create marketing solutions and technological infrastructure for local media outfits.\n\nPlayTime Entertainment’s technological capabilities will help Summit Media manage its lifestyle brands and produce engaging content for its audience.\n\nTo broaden its brand presence across the local entertainment ecosystem, PlayTime Entertainment collaborated with the Philippine Movie Press Club and the Metro Manila Film Festival to showcase Filipino talent in the movie industry.\n\nPlayTime Entertainment also established PT Sports, which specializes in local sports venues and events.\n\nPhilstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. With your meaningful insights, help shape the stories that can shape the country. Sign up now!",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "经济"
-      ],
-      "entities": [],
-      "detail_points": [],
-      "direct_url": "https://www.philstar.com/business/2027/01/01/2580217/playtime-entertainment-eyes-sustained-momentum",
-      "related_sources": [
-        {
-          "source_name": "Philstar Business",
-          "url": "https://www.philstar.com/business/2027/01/01/2580217/playtime-entertainment-eyes-sustained-momentum"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "10ee58972d8d4f16"
-      ],
-      "local_image": "images/10ee58972d8d4f16.jpg"
-    },
-    {
-      "id": "0a1988e94b478c3a",
-      "url": "https://www.philstar.com/business/2027/01/01/2580218/bir-extends-edst-enrollment-deadline",
-      "source_id": "philstar_biz",
-      "source_name": "Philstar Business",
-      "lang": "en",
-      "raw_title": "BIR extends eDST enrollment deadline",
-      "raw_summary": "The Bureau of Internal Revenue has extended the deadline for taxpayers to enroll in its electronic documentary stamp tax (eDST) system to Jan. 31, but existing filing and payment obligations remain in force.",
-      "image_url": "https://media.philstar.com/photos/2026/12/31/bir_2026-12-31_16-35-09.jpg",
-      "published_at": "2026-12-31T16:00:00+00:00",
-      "fetched_at": "2026-12-31T17:41:53.454210+00:00",
-      "category_hint": "economy",
-      "processed": 1,
-      "processed_mode": "heuristic",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "BIR extends eDST enrollment deadline",
-      "summary": "",
-      "importance": 3,
-      "tags_json": "[\"经济\"]",
-      "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "policy_flag": false,
-      "entities_json": "[]",
-      "first_shown_date": null,
-      "body_text": "MANILA, Philippines — The Bureau of Internal Revenue (BIR) has extended the deadline for taxpayers to enroll in its electronic documentary stamp tax (eDST) system to Jan. 31, but existing filing and payment obligations remain in force.\n\nThe deadline was moved from Dec. 31, 2026, to Jan. 31 for all taxpayers required to use the system, as stated in Revenue Memorandum Circular 125-2026.\n\nThe BIR said that newly registered taxpayers covered by the system must enroll within 90 days from their registration with the BIR or by Jan. 31, whichever comes later.\n\nThe eDST System is a web-based platform for electronically printing, validating and complying with DST obligations on taxable documents in the Philippines.\n\nHowever, pending enrollment, covered taxpayers shall continue to comply with their DST obligations under existing laws, rules and regulations. Upon the expiration of the applicable enrollment period, they should use the system in accordance with Revenue Regulation 28-2025.\n\nThe circular dated Dec. 29, 2026, signed by BIR Commissioner Rolando Ligon Jr., took effect immediately. It was addressed to all revenue officers, employees and other concerned parties.\n\nThe BIR has also extended the deadline for covered taxpayers to comply with mandatory electronic invoicing requirements to April 30 from the original Dec. 31, 2026 deadline, following requests from the business community.\n\nThe agency said covered taxpayers would be required to begin issuing electronic invoices on May 1.\n\nThe BIR collected P3.06 trillion from January to November 2026, up by 5.4 percent from P2.91 trillion in the same period in 2025.\n\nPhilstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. With your meaningful insights, help shape the stories that can shape the country. Sign up now!",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "经济"
-      ],
-      "entities": [],
-      "detail_points": [],
-      "direct_url": "https://www.philstar.com/business/2027/01/01/2580218/bir-extends-edst-enrollment-deadline",
-      "related_sources": [
-        {
-          "source_name": "Philstar Business",
-          "url": "https://www.philstar.com/business/2027/01/01/2580218/bir-extends-edst-enrollment-deadline"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "0a1988e94b478c3a"
-      ],
-      "local_image": "images/0a1988e94b478c3a.jpg"
-    },
-    {
-      "id": "deae33cc78e7fa81",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUy02R1ZCb3RvemV1RlZVRlFxMnBTSnB0MS03VUFfYzRoZVR3eG95V2ZKVENzTm5YemlqWm5GcVEzY2NrY3g4a0NseElKWTJQaklvWGlpUmdIcW9HOHkwbjVlVWtBYUF6VmF0N0xVQkdveURWNGdUSFZkSUlnSkVhVXRJQ2pqelhEb3ZDMk5jOVhlemlC0gGbAUFVX3lxTE9UNHVJQlJ0VXJEZFNmWVZ4WVVRVTV2OF9mMXNnbWhzMExEYXZmZkVHZHlrZ0tsOXl4djlVSnpOUjR0V3JmTHJpOGxqTVdGWWV2a1ZXbHVJaWJGMHhLWDlhNFZwZ0wtOXFfMXRDVGxQUEhGS3dUTm5DMlZOMkpIUDk2SkpJbUJUMUhqMzdNRl9uQUNLcUFlcm1lTlZF?oc=5",
-      "source_id": "gnews_en_politics",
-      "source_name": "Philstar.com",
-      "lang": "en",
-      "raw_title": "Lawyers for 2 witnesses vs Duterte named",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-31T16:00:00+00:00",
-      "fetched_at": "2026-12-31T17:41:53.454210+00:00",
-      "category_hint": "politics",
-      "processed": 1,
-      "processed_mode": "heuristic",
-      "is_relevant": 1,
-      "category": "politics",
-      "title": "Lawyers for 2 witnesses vs Duterte named",
-      "summary": "",
-      "importance": 3,
-      "tags_json": "[\"马科斯/杜特尔特政局\"]",
-      "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "policy_flag": true,
-      "entities_json": "[\"马科斯/杜特尔特政局\"]",
-      "first_shown_date": null,
-      "body_text": "MANILA, Philippines — The International Criminal Court (ICC) has confirmed the appointment of legal advisers to two witnesses who will testify against former president Rodrigo Duterte in his crimes against humanity trial.\n\nIn Dec. 29 filings, the ICC Registry confirmed the appointment of French-Belgian lawyer Thierry Granturco and Uruguayan lawyer Nicolas Pereyra as legal advisers to witnesses P-0001 and P-0026, respectively.\n\nGranturco and Pereyra were appointed under Rule 74 of the ICC Rules of Procedure and Evidence, which deals with matters relating to self-incrimination of witnesses.\n\nNo other information is available about the two witnesses.\n\nGranturco is a member of the Paris and Brussels bars and a legal expert of the European Commission, while Pereyra has worked as a trial lawyer at the Kosovo Specialist Chambers.\n\nBoth are listed counsels at the ICC.\n\nDuterte’s trial will resume on Jan. 12 with the prosecution’s next set of witnesses.\n\nPhilstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. With your meaningful insights, help shape the stories that can shape the country. Sign up now!",
-      "summary_basis": "fulltext",
-      "detail_zh": "",
-      "resolved_url": "https://www.philstar.com/headlines/2027/01/01/2580284/lawyers-2-witnesses-vs-duterte-named",
-      "body_zh": "",
-      "tags": [
-        "马科斯/杜特尔特政局"
-      ],
-      "entities": [
-        "马科斯/杜特尔特政局"
-      ],
-      "detail_points": [],
-      "direct_url": "https://www.philstar.com/headlines/2027/01/01/2580284/lawyers-2-witnesses-vs-duterte-named",
-      "related_sources": [
-        {
-          "source_name": "Philstar.com",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUy02R1ZCb3RvemV1RlZVRlFxMnBTSnB0MS03VUFfYzRoZVR3eG95V2ZKVENzTm5YemlqWm5GcVEzY2NrY3g4a0NseElKWTJQaklvWGlpUmdIcW9HOHkwbjVlVWtBYUF6VmF0N0xVQkdveURWNGdUSFZkSUlnSkVhVXRJQ2pqelhEb3ZDMk5jOVhlemlC0gGbAUFVX3lxTE9UNHVJQlJ0VXJEZFNmWVZ4WVVRVTV2OF9mMXNnbWhzMExEYXZmZkVHZHlrZ0tsOXl4djlVSnpOUjR0V3JmTHJpOGxqTVdGWWV2a1ZXbHVJaWJGMHhLWDlhNFZwZ0wtOXFfMXRDVGxQUEhGS3dUTm5DMlZOMkpIUDk2SkpJbUJUMUhqMzdNRl9uQUNLcUFlcm1lTlZF?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "deae33cc78e7fa81"
-      ],
-      "publisher_time": "2027-01-01T00:00:00+08:00",
-      "local_image": ""
-    },
-    {
-      "id": "1959361000a04074",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaGpCNm9NdUFYQ3l0dlZZcmhuWUE2UFhzVHVxTVdZbEgyeHdWcms2ZnB3bW9Ydy1WN3dsT21ZYVRjNk96cmpaWkVqMUxNRUJ2WUltVFdZX2xLbG5JU09UREp4MVFmVnBNMUtSSU9IejFqZUdoRVZhTnhRazZHc2pXQi1vbzhaa2EtTks4Nld6VXJrRzcxVC03ZkZxcDVIZ9IBowFBVV95cUxOeDFfa093TU14bHk2TVdFZEl3QUZ3VTJBWTJSRVVkdW05U3I4MmV2bGlvT3Y3Z0RlMmFXb0U3TjNfTWx2ZUFHY2ZLX2R6Q1lRVXc0NGFhVjZsNkdZUDFDcWMtQXdkNW83UEhwbXZDZzRELTlLU1VuTlkxem10bE84UFZiUnQtLW83eUVSaUI0MmZiQ0pPOUN0eDJ5S0dDOXNSUzQ4?oc=5",
-      "source_id": "gnews_en_politics",
-      "source_name": "Inquirer.net",
-      "lang": "en",
-      "raw_title": "Marcos calls for unity, compassion as Filipinos welcome 2027",
-      "raw_summary": "",
-      "image_url": "",
-      "published_at": "2026-12-31T16:00:00+00:00",
-      "fetched_at": "2026-12-31T17:41:53.454210+00:00",
-      "category_hint": "politics",
-      "processed": 1,
-      "processed_mode": "heuristic",
-      "is_relevant": 1,
-      "category": "politics",
-      "title": "Marcos calls for unity, compassion as Filipinos welcome 2027",
-      "summary": "",
-      "importance": 3,
-      "tags_json": "[\"马科斯/杜特尔特政局\"]",
-      "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "policy_flag": true,
-      "entities_json": "[\"马科斯/杜特尔特政局\"]",
-      "first_shown_date": null,
-      "body_text": "",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "https://newsinfo.inquirer.net/2365854/marcos-calls-for-unity-compassion-as-filipinos-welcome-2027",
-      "body_zh": "",
-      "tags": [
-        "马科斯/杜特尔特政局"
-      ],
-      "entities": [
-        "马科斯/杜特尔特政局"
-      ],
-      "detail_points": [],
-      "direct_url": "https://newsinfo.inquirer.net/2365854/marcos-calls-for-unity-compassion-as-filipinos-welcome-2027",
-      "related_sources": [
-        {
-          "source_name": "Inquirer.net",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaGpCNm9NdUFYQ3l0dlZZcmhuWUE2UFhzVHVxTVdZbEgyeHdWcms2ZnB3bW9Ydy1WN3dsT21ZYVRjNk96cmpaWkVqMUxNRUJ2WUltVFdZX2xLbG5JU09UREp4MVFmVnBNMUtSSU9IejFqZUdoRVZhTnhRazZHc2pXQi1vbzhaa2EtTks4Nld6VXJrRzcxVC03ZkZxcDVIZ9IBowFBVV95cUxOeDFfa093TU14bHk2TVdFZEl3QUZ3VTJBWTJSRVVkdW05U3I4MmV2bGlvT3Y3Z0RlMmFXb0U3TjNfTWx2ZUFHY2ZLX2R6Q1lRVXc0NGFhVjZsNkdZUDFDcWMtQXdkNW83UEhwbXZDZzRELTlLU1VuTlkxem10bE84UFZiUnQtLW83eUVSaUI0MmZiQ0pPOUN0eDJ5S0dDOXNSUzQ4?oc=5"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "1959361000a04074"
-      ],
-      "local_image": ""
     }
   ]
 }

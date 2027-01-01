@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T01:40:14.424910+08:00",
-  "batch_id": "53009686432-1",
+  "generated_at": "2027-01-01T15:30:58.584388+08:00",
+  "batch_id": "53106668400-1",
   "country": {
     "code": "id",
     "flag": "🇮🇩",
@@ -41,8 +41,8 @@
       "primary_error": null,
       "actual_source": "Antara 印尼语经济",
       "used_fallback": false,
-      "today_count": 0,
-      "latest_date": "2026-12-31"
+      "today_count": 4,
+      "latest_date": "2027-01-01"
     },
     {
       "id": "cnbc_id_market",
@@ -53,8 +53,8 @@
       "primary_error": null,
       "actual_source": "CNBC Indonesia 市场",
       "used_fallback": false,
-      "today_count": 0,
-      "latest_date": "2026-12-31"
+      "today_count": 6,
+      "latest_date": "2027-01-01"
     },
     {
       "id": "cnbc_id_news",
@@ -65,7 +65,7 @@
       "primary_error": null,
       "actual_source": "CNBC Indonesia 政经",
       "used_fallback": false,
-      "today_count": 1,
+      "today_count": 16,
       "latest_date": "2027-01-01"
     },
     {
@@ -84,97 +84,97 @@
       "id": "gnews_zh_finance",
       "name": "中文印尼政经快讯",
       "lang": "zh",
-      "count": 16,
-      "error": null,
-      "primary_error": null,
+      "count": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "primary_error": "HTTPError: HTTP Error 503: Service Unavailable",
       "actual_source": "中文印尼政经快讯",
       "used_fallback": false,
       "today_count": 0,
-      "latest_date": "2026-12-31"
+      "latest_date": ""
     },
     {
       "id": "gnews_en_country_7dim",
       "name": "印尼外交防务与社会生态动态",
       "lang": "en",
-      "count": 16,
-      "error": null,
-      "primary_error": null,
+      "count": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "primary_error": "HTTPError: HTTP Error 503: Service Unavailable",
       "actual_source": "印尼外交防务与社会生态动态",
       "used_fallback": false,
-      "today_count": 1,
-      "latest_date": "2027-01-01"
+      "today_count": 0,
+      "latest_date": ""
     },
     {
       "id": "gnews_en_policy",
       "name": "印尼央行与监管线索",
       "lang": "en",
-      "count": 16,
-      "error": null,
-      "primary_error": null,
+      "count": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "primary_error": "HTTPError: HTTP Error 503: Service Unavailable",
       "actual_source": "印尼央行与监管线索",
       "used_fallback": false,
-      "today_count": 1,
-      "latest_date": "2027-01-01"
+      "today_count": 0,
+      "latest_date": ""
     },
     {
       "id": "bing_official",
       "name": "印尼官方机构（BI/OJK/财政部/BPS）",
       "lang": "en",
-      "count": 9,
+      "count": 10,
       "error": null,
       "primary_error": null,
       "actual_source": "印尼官方机构（BI/OJK/财政部/BPS）",
       "used_fallback": false,
-      "today_count": 0,
-      "latest_date": "2026-12-31"
+      "today_count": 3,
+      "latest_date": "2027-01-01"
     },
     {
       "id": "gnews_en_politics",
       "name": "印尼政局与治理观察",
       "lang": "en",
-      "count": 16,
-      "error": null,
-      "primary_error": null,
+      "count": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "primary_error": "HTTPError: HTTP Error 503: Service Unavailable",
       "actual_source": "印尼政局与治理观察",
       "used_fallback": false,
       "today_count": 0,
-      "latest_date": "2026-12-31"
+      "latest_date": ""
     },
     {
       "id": "gnews_en_trade",
       "name": "印尼矿产关税与FDI",
       "lang": "en",
-      "count": 16,
-      "error": null,
-      "primary_error": null,
+      "count": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "primary_error": "HTTPError: HTTP Error 503: Service Unavailable",
       "actual_source": "印尼矿产关税与FDI",
       "used_fallback": false,
-      "today_count": 1,
-      "latest_date": "2027-01-01"
+      "today_count": 0,
+      "latest_date": ""
     },
     {
       "id": "gnews_en_credit",
       "name": "印尼银行与信用风险",
       "lang": "en",
-      "count": 16,
+      "count": 8,
       "error": null,
-      "primary_error": null,
-      "actual_source": "印尼银行与信用风险",
-      "used_fallback": false,
-      "today_count": 0,
-      "latest_date": "2026-12-31"
+      "primary_error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "actual_source": "印尼银行与信用风险（Bing 备用检索）",
+      "used_fallback": true,
+      "today_count": 2,
+      "latest_date": "2027-01-01"
     },
     {
       "id": "gnews_en_intl",
       "name": "国际外媒印尼政经",
       "lang": "en",
-      "count": 6,
-      "error": null,
-      "primary_error": null,
+      "count": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "primary_error": "HTTPError: HTTP Error 503: Service Unavailable",
       "actual_source": "国际外媒印尼政经",
       "used_fallback": false,
       "today_count": 0,
-      "latest_date": "2026-12-31"
+      "latest_date": ""
     },
     {
       "id": "antara_en",
@@ -185,56 +185,56 @@
       "primary_error": null,
       "actual_source": "安塔拉通讯社（英文）",
       "used_fallback": false,
-      "today_count": 3,
+      "today_count": 16,
       "latest_date": "2027-01-01"
     },
     {
       "id": "bing_macro",
       "name": "宏观与印尼盾市场（Bing）",
       "lang": "en",
-      "count": 11,
+      "count": 10,
       "error": null,
       "primary_error": null,
       "actual_source": "宏观与印尼盾市场（Bing）",
       "used_fallback": false,
-      "today_count": 0,
-      "latest_date": "2026-12-31"
+      "today_count": 1,
+      "latest_date": "2027-01-01"
     },
     {
       "id": "bing_politics",
       "name": "政局、反腐与国企（Bing）",
       "lang": "en",
-      "count": 11,
+      "count": 10,
       "error": null,
       "primary_error": null,
       "actual_source": "政局、反腐与国企（Bing）",
       "used_fallback": false,
-      "today_count": 0,
-      "latest_date": "2026-12-31"
+      "today_count": 3,
+      "latest_date": "2027-01-01"
     },
     {
       "id": "bing_policy",
       "name": "监管与货币政策（Bing）",
       "lang": "en",
-      "count": 11,
+      "count": 10,
       "error": null,
       "primary_error": null,
       "actual_source": "监管与货币政策（Bing）",
       "used_fallback": false,
-      "today_count": 0,
-      "latest_date": "2026-12-31"
+      "today_count": 4,
+      "latest_date": "2027-01-01"
     },
     {
       "id": "bing_trade",
       "name": "资源下游化与关税FDI（Bing）",
       "lang": "en",
-      "count": 11,
+      "count": 12,
       "error": null,
       "primary_error": null,
       "actual_source": "资源下游化与关税FDI（Bing）",
       "used_fallback": false,
-      "today_count": 0,
-      "latest_date": "2026-12-31"
+      "today_count": 4,
+      "latest_date": "2027-01-01"
     },
     {
       "id": "bing_credit",
@@ -245,63 +245,1107 @@
       "primary_error": null,
       "actual_source": "银行与公司信用（Bing）",
       "used_fallback": false,
-      "today_count": 0,
-      "latest_date": "2026-12-29"
+      "today_count": 2,
+      "latest_date": "2027-01-01"
     }
   ],
   "fx": {
     "snap_date": "2027-01-01",
-    "as_of": "2026-12-31 00:02 UTC",
+    "as_of": "2027-01-01 00:02 UTC",
     "source": "OpenER",
     "currency": "IDR",
     "items": [
       {
         "snap_date": "2027-01-01",
         "source": "OpenER",
-        "as_of": "2026-12-31 00:02 UTC",
+        "as_of": "2027-01-01 00:02 UTC",
         "code": "USD",
-        "buy": 18498.618612,
-        "transfer": 18498.618612,
-        "sell": 18498.618612,
-        "chg_pct": 0.0
+        "buy": 18496.743987,
+        "transfer": 18496.743987,
+        "sell": 18496.743987,
+        "chg_pct": -0.010133864799940665
       },
       {
         "snap_date": "2027-01-01",
         "source": "OpenER",
-        "as_of": "2026-12-31 00:02 UTC",
+        "as_of": "2027-01-01 00:02 UTC",
         "code": "CNY",
-        "buy": 2771.160908,
-        "transfer": 2771.160908,
-        "sell": 2771.160908,
-        "chg_pct": 0.0
+        "buy": 2770.509044,
+        "transfer": 2770.509044,
+        "sell": 2770.509044,
+        "chg_pct": -0.023523137834330778
       },
       {
         "snap_date": "2027-01-01",
         "source": "OpenER",
-        "as_of": "2026-12-31 00:02 UTC",
+        "as_of": "2027-01-01 00:02 UTC",
         "code": "EUR",
-        "buy": 19614.549157,
-        "transfer": 19614.549157,
-        "sell": 19614.549157,
-        "chg_pct": 0.0
+        "buy": 19554.960684,
+        "transfer": 19554.960684,
+        "sell": 19554.960684,
+        "chg_pct": -0.30379731149076133
       },
       {
         "snap_date": "2027-01-01",
         "source": "OpenER",
-        "as_of": "2026-12-31 00:02 UTC",
+        "as_of": "2027-01-01 00:02 UTC",
         "code": "JPY",
-        "buy": 113.864914,
-        "transfer": 113.864914,
-        "sell": 113.864914,
-        "chg_pct": 0.0
+        "buy": 113.65933,
+        "transfer": 113.65933,
+        "sell": 113.65933,
+        "chg_pct": -0.18055078845446787
       }
     ]
   },
-  "curated_count": 5,
-  "high_shocks": 0,
-  "archive_count": 4521,
+  "curated_count": 24,
+  "high_shocks": 1,
+  "archive_count": 4577,
   "pdf": "briefing_latest.pdf",
   "articles": [
+    {
+      "id": "42e8372f2f959458",
+      "url": "https://jakartaglobe.id/news/indonesiaeu-trade-deal-kicks-in-on-new-years-day",
+      "source_id": "bing_policy",
+      "source_name": "Jakarta Globe",
+      "lang": "en",
+      "raw_title": "Indonesia-EU Trade Deal Kicks In on New Year’s Day",
+      "raw_summary": "The trade deal's entry into force means Indonesia has successfully avoided a tariff gap left by its GSP preferential treatment exit.",
+      "image_url": "https://www.bing.com/th?id=ONUT.D-1Y7wZx0XOhJW7VFKhHNw&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-31T23:28:00+00:00",
+      "fetched_at": "2027-01-01T07:30:46.482097+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "Indonesia-EU Trade Deal Kicks In on New Year’s Day",
+      "summary": "The trade deal's entry into force means Indonesia has successfully avoided a tariff gap left by its GSP preferential treatment exit.",
+      "importance": 5,
+      "tags_json": "[\"美印关税/贸易\"]",
+      "shock_level": "high",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": true,
+      "entities_json": "[\"美印关税/贸易\"]",
+      "first_shown_date": null,
+      "body_text": "Jakarta. Indonesia and the European Union (EU) are ringing in the new year with a trade deal that scraps over 90% of tariffs and saves Jakarta from a preferential treatment gap.\n\nThe EU announced on Friday Jakarta time that its Comprehensive Economic Partnership Agreement (CEPA) with Indonesia had begun “applying provisionally”. An investment protection pact meant to shield investors from unfair treatment and uncertainty also took effect that day.\n\nWriting on the social media platform X , EU trade chief Maroš Šefčovič called on Indonesia to make “the most out of it”.\n\n“In trade, speed means opportunity,” Šefčovič wrote, while expecting an increase of 6 billion euros ($6.3 billion) in EU exports.\n\nThe European bloc believes its exporters can save 650 million euros ($685.4 million) annually from having to pay zero duties.\n\nThe timely entry into force meant that Jakarta had successfully avoided a tariff gap after it lost eligibility for the EU’s Generalized Scheme of Preferences (GSP). EU has long allowed exporters from developing nations to gain tariff reductions. They, however, officially kicked Indonesia out of the GSP on Jan. 1 after the country climbed up into the World Bank’s group of “upper-middle-income countries” for three consecutive years.\n\nThe CEPA arrangements also pair the zero-tariff treatment for Indonesian palm oil with export duty and levy waivers at home, but on a quota basis. For 2027, the cap is set at 1.9 million metric tons of palm oil and 140,000 metric tons of palm kernel oil. The quota will gradually rise.\n\nIndonesia-EU trade rose 11.6% year-on-year (yoy) to almost $26.1 billion in the first 9 months of 2026. Indonesia’s surplus, however, shrank by around 46.6% yoy following a surge in European oil imports, government data showed.\n\nSenior minister Airlangga Hartarto not long ago told the EU that the CEPA’s success would hinge on how “far it can drive productive investment, raise domestic value added, strengthen national industry, and create jobs.”",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "美印关税/贸易"
+      ],
+      "entities": [
+        "美印关税/贸易"
+      ],
+      "detail_points": [],
+      "direct_url": "https://jakartaglobe.id/news/indonesiaeu-trade-deal-kicks-in-on-new-years-day",
+      "related_sources": [
+        {
+          "source_name": "Jakarta Globe",
+          "url": "https://jakartaglobe.id/news/indonesiaeu-trade-deal-kicks-in-on-new-years-day"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "42e8372f2f959458"
+      ],
+      "local_image": "images/42e8372f2f959458.jpg"
+    },
+    {
+      "id": "03622d74810ae33f",
+      "url": "https://www.petromindo.com/news/article/indonesia-raises-gold-export-benchmark-price-slightly",
+      "source_id": "bing_trade",
+      "source_name": "Petromindo",
+      "lang": "en",
+      "raw_title": "Indonesia raises gold export benchmark price slightly",
+      "raw_summary": "Indonesia has imposed export duties on gold since Dec. 23, 2025, under Finance Minister Regulation No. 80/2025. At a reference price of US$3,200 per troy ounce or higher, the duty is 15 percent for ...",
+      "image_url": "https://www.bing.com/th?id=ONUT.RO8_FlLaFNnpumcGhft6dQ&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "fetched_at": "2027-01-01T07:30:46.482097+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "Indonesia raises gold export benchmark price slightly",
+      "summary": "",
+      "importance": 4,
+      "tags_json": "[\"经济\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": false,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "Friday, January 1 2027 - 08:20 AM WIB\n\nThe Trade Ministry has raised the export benchmark price (HPE) for gold by 0.42 percent to US$118,478.01 per kilogram for the Jan. 1-14 period, following two consecutive declines in December.\n\nThe benchmark price was US$117,979.44 per kilogram in the second half of December, the ministry said in a press release on Thursday. The reference price (HR), which determines the export duty rate, rose to US$3,685.08 per troy ounce from US$3,669.57.\n\nThe ministry’s director general of foreign trade, Tommy Andana, said the increases were influenced by weaker global currencies and lower bond yields in international markets.\n\nThe prices are set based on data and technical input from the Energy and Mineral Resources Ministry, with reference to prices published by the London Bullion Market Association (LBMA), and in coordination with other ministries, Tommy said. They are stipulated in Trade Minister Decree No. 2307/2026.\n\nThe increase follows declines of 5.02 percent in the first half of December and 4.5 percent in the second half. The reference price stood at US$4,045.81 per troy ounce in the second half of November.\n\nIndonesia has imposed export duties on gold since Dec. 23, 2025, under Finance Minister Regulation No. 80/2025. At a reference price of US$3,200 per troy ounce or higher, the duty is 15 percent for dore, 12.5 percent for granules, and 10 percent for cast bars and minted bars.\n\nLower rates of 7.5 percent to 12.5 percent apply when the reference price is between US$2,800 and below US$3,200 per troy ounce.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "经济"
+      ],
+      "entities": [],
+      "detail_points": [],
+      "direct_url": "https://www.petromindo.com/news/article/indonesia-raises-gold-export-benchmark-price-slightly",
+      "related_sources": [
+        {
+          "source_name": "Petromindo",
+          "url": "https://www.petromindo.com/news/article/indonesia-raises-gold-export-benchmark-price-slightly"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "03622d74810ae33f"
+      ],
+      "local_image": "images/03622d74810ae33f.jpg"
+    },
+    {
+      "id": "01aa854ef6fad34f",
+      "url": "https://www.petromindo.com/news/article/gold-miner-archi-plans-global-bond-issue",
+      "source_id": "bing_credit",
+      "source_name": "Petromindo",
+      "lang": "en",
+      "raw_title": "Gold miner Archi plans global bond issue",
+      "raw_summary": "Gold mining company PT Archi Indonesia Tbk (IDX: ARCI) plans to issue US dollar notes worth up to US$350 million to international investors to meet its financing needs and strengthen its capital ...",
+      "image_url": "https://www.bing.com/th?id=ONUT.RO8_FlLaFNnpumcGhft6dQ&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "fetched_at": "2027-01-01T07:30:46.482097+00:00",
+      "category_hint": "economy",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "Gold miner Archi plans global bond issue",
+      "summary": "",
+      "importance": 4,
+      "tags_json": "[\"IDX/印尼股市\"]",
+      "shock_level": "medium",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": false,
+      "entities_json": "[\"IDX/印尼股市\"]",
+      "first_shown_date": null,
+      "body_text": "Friday, January 1 2027 - 07:59 AM WIB\n\nGold mining company PT Archi Indonesia Tbk (IDX: ARCI) plans to issue US dollar notes worth up to US$350 million to international investors to meet its financing needs and strengthen its capital structure, subject to shareholder approval at a meeting on Feb. 9.\n\nThe fixed-rate notes will be offered outside Indonesia and listed on the Singapore Exchange, with the listing expected in the first quarter of 2027, the company said in an information disclosure on Thursday. They will have a maturity of up to five years, or another period agreed by the parties.\n\nThe interest rate and initial purchasers have yet to be determined. Archi will announce the final terms within two business days of the issuance.\n\nThe proceeds will be used to repay debts that have matured or will mature, fund future business expansion and support general financing needs. Part of the funds may be channeled to subsidiaries as intercompany loans.\n\nThe company said the notes would diversify its funding sources and provide a longer repayment period without principal installments before maturity, while the fixed rate would protect it from interest rate fluctuations.\n\nThe notes are planned to be guaranteed by subsidiaries PT Meares Soputan Mining and PT Tambang Tondano Nusajaya, which mine gold and silver ore. The final structure will be determined during the bookbuilding process.\n\nThe maximum value of the notes is equivalent to 79.09 percent of Archi’s equity of US$442.5 million as of Sept. 30, making the plan a material transaction that requires shareholder approval under Financial Services Authority (OJK) rules. PT Rajawali Kapital Emas holds 83.65 percent of the company’s shares.\n\nIf issued in full, the notes would increase Archi’s total liabilities to about US$1.08 billion from US$729.1 million and its total assets to about US$1.52 billion from US$1.17 billion, based on its Sept. 30 financial statements.\n\nArchi operates the Toka Tindung gold mine in North Sulawesi. Its net profit attributable to owners rose 54.6 percent year on year to US$108.9 million in the first nine months of 2026, while revenue increased 39.7 percent to US$459.2 million, supported by high gold prices.\n\nIn November 2025, the company and its subsidiaries secured syndicated loans of US$421 million and Rp475 billion (US$25.7 million) from Bank Mandiri and Bank Syariah Indonesia.\n\nArchi is also preparing to raise funds in the domestic market. Rating agency Pefindo said on Dec. 15 that it had assigned an idA+ rating to the company’s proposed shelf-registered bonds of up to Rp1.25 trillion (US$67.6 million), and an equivalent sharia rating to a proposed sukuk program of the same size.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "IDX/印尼股市"
+      ],
+      "entities": [
+        "IDX/印尼股市"
+      ],
+      "detail_points": [],
+      "direct_url": "https://www.petromindo.com/news/article/gold-miner-archi-plans-global-bond-issue",
+      "related_sources": [
+        {
+          "source_name": "Petromindo",
+          "url": "https://www.petromindo.com/news/article/gold-miner-archi-plans-global-bond-issue"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "01aa854ef6fad34f"
+      ],
+      "local_image": "images/01aa854ef6fad34f.jpg"
+    },
+    {
+      "id": "879f490e1df61bc3",
+      "url": "https://en.antaranews.com/news/452315/kpk-optimistic-corruption-eradication-will-yield-real-impact-in-2027",
+      "source_id": "antara_en",
+      "source_name": "安塔拉通讯社（英文）",
+      "lang": "en",
+      "raw_title": "KPK optimistic corruption eradication will yield real impact in 2027",
+      "raw_summary": "The Corruption Eradication Commission (KPK) said it is optimistic that the fight against corruption in 2027 will grow ...",
+      "image_url": "https://img.antaranews.com/cache/255x170/2026/12/28/IMG_0476.jpg",
+      "published_at": "2027-01-01T07:24:46+00:00",
+      "fetched_at": "2027-01-01T07:30:46.482097+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "politics",
+      "title": "KPK optimistic corruption eradication will yield real impact in 2027",
+      "summary": "",
+      "importance": 3,
+      "tags_json": "[\"政治\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": true,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "The Corruption Eradication Commission (KPK) said it is optimistic that the fight against corruption in 2027 will grow stronger and have a real impact on the ...",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "政治"
+      ],
+      "entities": [],
+      "detail_points": [],
+      "direct_url": "https://en.antaranews.com/news/452315/kpk-optimistic-corruption-eradication-will-yield-real-impact-in-2027",
+      "related_sources": [
+        {
+          "source_name": "安塔拉通讯社（英文）",
+          "url": "https://en.antaranews.com/news/452315/kpk-optimistic-corruption-eradication-will-yield-real-impact-in-2027"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "879f490e1df61bc3"
+      ],
+      "local_image": "images/879f490e1df61bc3.jpg"
+    },
+    {
+      "id": "dc8d177f5b32c045",
+      "url": "https://en.antaranews.com/news/452311/indonesia-eyes-garlic-self-sufficiency-as-2026-output-hits-30350-tons",
+      "source_id": "antara_en",
+      "source_name": "安塔拉通讯社（英文）",
+      "lang": "en",
+      "raw_title": "Indonesia eyes garlic self-sufficiency as 2026 output hits 30,350 tons",
+      "raw_summary": "Deputy Minister of Agriculture M. Saleh Mustafa explained Indonesia produced 30,350 metric tons of ...",
+      "image_url": "https://img.antaranews.com/cache/255x170/2027/01/01/IMG_6352.jpeg",
+      "published_at": "2027-01-01T07:18:37+00:00",
+      "fetched_at": "2027-01-01T07:30:46.482097+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "culture",
+      "title": "Indonesia eyes garlic self-sufficiency as 2026 output hits 30,350 tons",
+      "summary": "",
+      "importance": 3,
+      "tags_json": "[\"文化\"]",
+      "shock_level": "low",
+      "sentiment": "negative",
+      "sentiment_score": -0.55,
+      "policy_flag": false,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "Deputy Minister of Agriculture M. Saleh Mustafa explained Indonesia produced 30,350 metric tons of garlic in 2026, describing the achievement as a foundation ...",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "文化"
+      ],
+      "entities": [],
+      "detail_points": [],
+      "direct_url": "https://en.antaranews.com/news/452311/indonesia-eyes-garlic-self-sufficiency-as-2026-output-hits-30350-tons",
+      "related_sources": [
+        {
+          "source_name": "安塔拉通讯社（英文）",
+          "url": "https://en.antaranews.com/news/452311/indonesia-eyes-garlic-self-sufficiency-as-2026-output-hits-30350-tons"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "dc8d177f5b32c045"
+      ],
+      "local_image": "images/dc8d177f5b32c045.jpg"
+    },
+    {
+      "id": "1a6e63f84ac83dad",
+      "url": "https://en.antaranews.com/news/452307/soekarno-hatta-serves-227-million-passengers-over-yaer-end-period",
+      "source_id": "antara_en",
+      "source_name": "安塔拉通讯社（英文）",
+      "lang": "en",
+      "raw_title": "Soekarno-Hatta serves 2.27 million passengers over yaer-end period",
+      "raw_summary": "PT Angkasa Pura Indonesia (InJourney Airports), through the Soekarno-Hatta International Airport (Soetta) Branch Office ...",
+      "image_url": "https://img.antaranews.com/cache/255x170/2027/01/01/1000655608.jpg",
+      "published_at": "2027-01-01T07:06:22+00:00",
+      "fetched_at": "2027-01-01T07:30:46.482097+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "Soekarno-Hatta serves 2.27 million passengers over yaer-end period",
+      "summary": "",
+      "importance": 3,
+      "tags_json": "[\"经济\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": false,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "PT Angkasa Pura Indonesia (InJourney Airports), through the Soekarno-Hatta International Airport (Soetta) Branch Office in Tangerang, Banten, has served ...",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "经济"
+      ],
+      "entities": [],
+      "detail_points": [],
+      "direct_url": "https://en.antaranews.com/news/452307/soekarno-hatta-serves-227-million-passengers-over-yaer-end-period",
+      "related_sources": [
+        {
+          "source_name": "安塔拉通讯社（英文）",
+          "url": "https://en.antaranews.com/news/452307/soekarno-hatta-serves-227-million-passengers-over-yaer-end-period"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "1a6e63f84ac83dad"
+      ],
+      "local_image": "images/1a6e63f84ac83dad.jpg"
+    },
+    {
+      "id": "740cc6ac59def4d9",
+      "url": "https://en.antaranews.com/news/452303/national-police-chief-urges-public-to-strengthen-unity-in-2027",
+      "source_id": "antara_en",
+      "source_name": "安塔拉通讯社（英文）",
+      "lang": "en",
+      "raw_title": "National police chief urges public to strengthen unity in 2027",
+      "raw_summary": "National Police Chief (Kapolri) Gen. Suyudi Ario Seto called on all elements of society to strengthen unity as the ...",
+      "image_url": "https://img.antaranews.com/cache/255x170/2027/01/01/1000099948.jpg",
+      "published_at": "2027-01-01T07:01:33+00:00",
+      "fetched_at": "2027-01-01T07:30:46.482097+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "society",
+      "title": "National police chief urges public to strengthen unity in 2027",
+      "summary": "",
+      "importance": 3,
+      "tags_json": "[\"社会\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": false,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "National Police Chief (Kapolri) Gen. Suyudi Ario Seto called on all elements of society to strengthen unity as the country enters 2027. &quot;Let us ...",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "社会"
+      ],
+      "entities": [],
+      "detail_points": [],
+      "direct_url": "https://en.antaranews.com/news/452303/national-police-chief-urges-public-to-strengthen-unity-in-2027",
+      "related_sources": [
+        {
+          "source_name": "安塔拉通讯社（英文）",
+          "url": "https://en.antaranews.com/news/452303/national-police-chief-urges-public-to-strengthen-unity-in-2027"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "740cc6ac59def4d9"
+      ],
+      "local_image": "images/740cc6ac59def4d9.jpg"
+    },
+    {
+      "id": "87d5ef8c07a6fc07",
+      "url": "https://en.antaranews.com/news/452299/regional-economic-activity-drives-2026-national-growth-bps",
+      "source_id": "antara_en",
+      "source_name": "安塔拉通讯社（英文）",
+      "lang": "en",
+      "raw_title": "Regional economic activity drives 2026 national growth: BPS",
+      "raw_summary": "Statistics Indonesia (BPS) said economic activity across the regions was one of the main pillars supporting national ...",
+      "image_url": "https://img.antaranews.com/cache/255x170/2026/12/31/IMG_3998.jpeg",
+      "published_at": "2027-01-01T06:53:18+00:00",
+      "fetched_at": "2027-01-01T07:30:46.482097+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "Regional economic activity drives 2026 national growth: BPS",
+      "summary": "",
+      "importance": 3,
+      "tags_json": "[\"经济\"]",
+      "shock_level": "low",
+      "sentiment": "positive",
+      "sentiment_score": 0.55,
+      "policy_flag": false,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "Statistics Indonesia (BPS) said economic activity across the regions was one of the main pillars supporting national economic growth in 2026. &quot;The ...",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "经济"
+      ],
+      "entities": [],
+      "detail_points": [],
+      "direct_url": "https://en.antaranews.com/news/452299/regional-economic-activity-drives-2026-national-growth-bps",
+      "related_sources": [
+        {
+          "source_name": "安塔拉通讯社（英文）",
+          "url": "https://en.antaranews.com/news/452299/regional-economic-activity-drives-2026-national-growth-bps"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "87d5ef8c07a6fc07"
+      ],
+      "local_image": "images/87d5ef8c07a6fc07.jpg"
+    },
+    {
+      "id": "b1b0f4bc2b47c5ab",
+      "url": "https://en.antaranews.com/news/452295/deputy-minister-stresses-independent-thinking-for-students-in-ai-era",
+      "source_id": "antara_en",
+      "source_name": "安塔拉通讯社（英文）",
+      "lang": "en",
+      "raw_title": "Deputy Minister stresses independent thinking for students in AI era",
+      "raw_summary": "Deputy Primary and Secondary Education Minister (Wamendikdasmen) Fajar Riza Ul Haq warned of the importance of ...",
+      "image_url": "https://img.antaranews.com/cache/255x170/2026/12/31/FotoGrid_20261231_091431390.jpg",
+      "published_at": "2027-01-01T06:31:53+00:00",
+      "fetched_at": "2027-01-01T07:30:46.482097+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "society",
+      "title": "Deputy Minister stresses independent thinking for students in AI era",
+      "summary": "",
+      "importance": 3,
+      "tags_json": "[\"社会\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": false,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "Deputy Primary and Secondary Education Minister (Wamendikdasmen) Fajar Riza Ul Haq warned of the importance of preserving students&#39; independent thinking ...",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "社会"
+      ],
+      "entities": [],
+      "detail_points": [],
+      "direct_url": "https://en.antaranews.com/news/452295/deputy-minister-stresses-independent-thinking-for-students-in-ai-era",
+      "related_sources": [
+        {
+          "source_name": "安塔拉通讯社（英文）",
+          "url": "https://en.antaranews.com/news/452295/deputy-minister-stresses-independent-thinking-for-students-in-ai-era"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "b1b0f4bc2b47c5ab"
+      ],
+      "local_image": "images/b1b0f4bc2b47c5ab.jpg"
+    },
+    {
+      "id": "38cc21302ac4bde6",
+      "url": "https://en.antaranews.com/news/452291/ri-distributes-86023-farm-machines-in-2026-modernization-push",
+      "source_id": "antara_en",
+      "source_name": "安塔拉通讯社（英文）",
+      "lang": "en",
+      "raw_title": "RI distributes 86,023 farm machines in 2026 modernization push",
+      "raw_summary": "Indonesia's Ministry of Agriculture distributed 86,023 units of pre-harvest agricultural tools and machinery ...",
+      "image_url": "https://img.antaranews.com/cache/255x170/2027/01/01/PHOTO-2026-12-31-13-46-28.jpeg",
+      "published_at": "2027-01-01T06:23:08+00:00",
+      "fetched_at": "2027-01-01T07:30:46.482097+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "culture",
+      "title": "RI distributes 86,023 farm machines in 2026 modernization push",
+      "summary": "",
+      "importance": 3,
+      "tags_json": "[\"文化\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": false,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "Indonesia&#39;s Ministry of Agriculture distributed 86,023 units of pre-harvest agricultural tools and machinery throughout 2026 to accelerate agricultural ...",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "文化"
+      ],
+      "entities": [],
+      "detail_points": [],
+      "direct_url": "https://en.antaranews.com/news/452291/ri-distributes-86023-farm-machines-in-2026-modernization-push",
+      "related_sources": [
+        {
+          "source_name": "安塔拉通讯社（英文）",
+          "url": "https://en.antaranews.com/news/452291/ri-distributes-86023-farm-machines-in-2026-modernization-push"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "38cc21302ac4bde6"
+      ],
+      "local_image": "images/38cc21302ac4bde6.jpg"
+    },
+    {
+      "id": "1809efb243c48dac",
+      "url": "https://en.antaranews.com/news/452287/amran-calls-for-ensuring-papuas-resources-drive-local-welfare",
+      "source_id": "antara_en",
+      "source_name": "安塔拉通讯社（英文）",
+      "lang": "en",
+      "raw_title": "Amran calls for ensuring Papua's resources drive local welfare",
+      "raw_summary": "Indonesian Vice President Andi Amran Sulaiman, who also chairs the Steering Agency for the Acceleration of Papua ...",
+      "image_url": "https://img.antaranews.com/cache/255x170/2026/12/23/WhatsApp-Image-2026-12-23-at-11.36.43.jpeg",
+      "published_at": "2027-01-01T06:08:57+00:00",
+      "fetched_at": "2027-01-01T07:30:46.482097+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "society",
+      "title": "Amran calls for ensuring Papua's resources drive local welfare",
+      "summary": "",
+      "importance": 3,
+      "tags_json": "[\"社会\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": false,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "Indonesian Vice President Andi Amran Sulaiman, who also chairs the Steering Agency for the Acceleration of Papua Special Autonomy Development, has emphasized ...",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "社会"
+      ],
+      "entities": [],
+      "detail_points": [],
+      "direct_url": "https://en.antaranews.com/news/452287/amran-calls-for-ensuring-papuas-resources-drive-local-welfare",
+      "related_sources": [
+        {
+          "source_name": "安塔拉通讯社（英文）",
+          "url": "https://en.antaranews.com/news/452287/amran-calls-for-ensuring-papuas-resources-drive-local-welfare"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "1809efb243c48dac"
+      ],
+      "local_image": "images/1809efb243c48dac.jpg"
+    },
+    {
+      "id": "9f96c6d44bd5f6af",
+      "url": "https://en.antaranews.com/news/452283/indonesia-advances-village-driven-development-under-12-key-programs",
+      "source_id": "antara_en",
+      "source_name": "安塔拉通讯社（英文）",
+      "lang": "en",
+      "raw_title": "Indonesia advances village-driven development under 12 key programs",
+      "raw_summary": "Deputy Minister of Villages and Development of Disadvantaged Regions Ahmad Riza Patria said the government had ...",
+      "image_url": "https://img.antaranews.com/cache/255x170/2027/01/01/FotoGrid_20270101_101539907.jpg",
+      "published_at": "2027-01-01T06:06:14+00:00",
+      "fetched_at": "2027-01-01T07:30:46.482097+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "Indonesia advances village-driven development under 12 key programs",
+      "summary": "",
+      "importance": 3,
+      "tags_json": "[\"经济\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": false,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "Deputy Minister of Villages and Development of Disadvantaged Regions Ahmad Riza Patria said the government had introduced 12 key action programs to boost ...",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "经济"
+      ],
+      "entities": [],
+      "detail_points": [],
+      "direct_url": "https://en.antaranews.com/news/452283/indonesia-advances-village-driven-development-under-12-key-programs",
+      "related_sources": [
+        {
+          "source_name": "安塔拉通讯社（英文）",
+          "url": "https://en.antaranews.com/news/452283/indonesia-advances-village-driven-development-under-12-key-programs"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "9f96c6d44bd5f6af"
+      ],
+      "local_image": "images/9f96c6d44bd5f6af.jpg"
+    },
+    {
+      "id": "cb175c6fa7d46314",
+      "url": "https://en.antaranews.com/news/452279/amran-urges-stronger-economic-resilience-self-reliance-in-2027",
+      "source_id": "antara_en",
+      "source_name": "安塔拉通讯社（英文）",
+      "lang": "en",
+      "raw_title": "Amran urges stronger economic resilience, self-reliance in 2027",
+      "raw_summary": "Indonesian Vice President Andi Amran Sulaiman has called on the public to welcome 2027 with optimism and mutual ...",
+      "image_url": "https://img.antaranews.com/cache/255x170/2027/01/01/WhatsApp-Image-2027-01-01-at-07.25.54.jpeg",
+      "published_at": "2027-01-01T04:23:23+00:00",
+      "fetched_at": "2027-01-01T07:30:46.482097+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "Amran urges stronger economic resilience, self-reliance in 2027",
+      "summary": "",
+      "importance": 3,
+      "tags_json": "[\"经济\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": false,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "Indonesian Vice President Andi Amran Sulaiman has called on the public to welcome 2027 with optimism and mutual cooperation, strengthening economic resilience ...",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "经济"
+      ],
+      "entities": [],
+      "detail_points": [],
+      "direct_url": "https://en.antaranews.com/news/452279/amran-urges-stronger-economic-resilience-self-reliance-in-2027",
+      "related_sources": [
+        {
+          "source_name": "安塔拉通讯社（英文）",
+          "url": "https://en.antaranews.com/news/452279/amran-urges-stronger-economic-resilience-self-reliance-in-2027"
+        },
+        {
+          "source_name": "Tempo.co English",
+          "url": "https://en.tempo.co/read/2126707/indonesias-vp-amran-calls-for-economic-resilience-in-2027"
+        }
+      ],
+      "source_count": 2,
+      "merged_ids": [
+        "cb175c6fa7d46314",
+        "4ec36425473cbc62"
+      ],
+      "local_image": "images/cb175c6fa7d46314.jpg"
+    },
+    {
+      "id": "036dbed372f2c181",
+      "url": "https://en.antaranews.com/news/452275/prabowo-appreciates-public-service-personnel-on-duty-over-holidays",
+      "source_id": "antara_en",
+      "source_name": "安塔拉通讯社（英文）",
+      "lang": "en",
+      "raw_title": "Prabowo appreciates public service personnel on duty over holidays",
+      "raw_summary": "Indonesian President Prabowo Subianto has voiced his gratitude and appreciation to all civil servants and state ...",
+      "image_url": "https://img.antaranews.com/cache/255x170/2026/12/29/WhatsApp-Image-2026-12-29-at-12.44.03.jpg",
+      "published_at": "2027-01-01T04:19:27+00:00",
+      "fetched_at": "2027-01-01T07:30:46.482097+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "politics",
+      "title": "Prabowo appreciates public service personnel on duty over holidays",
+      "summary": "",
+      "importance": 3,
+      "tags_json": "[\"普拉博沃政府\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": true,
+      "entities_json": "[\"普拉博沃政府\"]",
+      "first_shown_date": null,
+      "body_text": "Indonesian President Prabowo Subianto has voiced his gratitude and appreciation to all civil servants and state personnel who continue to provide public ...",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "普拉博沃政府"
+      ],
+      "entities": [
+        "普拉博沃政府"
+      ],
+      "detail_points": [],
+      "direct_url": "https://en.antaranews.com/news/452275/prabowo-appreciates-public-service-personnel-on-duty-over-holidays",
+      "related_sources": [
+        {
+          "source_name": "安塔拉通讯社（英文）",
+          "url": "https://en.antaranews.com/news/452275/prabowo-appreciates-public-service-personnel-on-duty-over-holidays"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "036dbed372f2c181"
+      ],
+      "local_image": "images/036dbed372f2c181.jpg"
+    },
+    {
+      "id": "38b4b88078d6159c",
+      "url": "https://en.antaranews.com/news/452271/president-prabowo-calls-for-optimism-to-welcome-2027",
+      "source_id": "antara_en",
+      "source_name": "安塔拉通讯社（英文）",
+      "lang": "en",
+      "raw_title": "President Prabowo calls for optimism to welcome 2027",
+      "raw_summary": "President Prabowo Subianto has urged the public to welcome the New Year 2027 with optimism, enthusiasm, and confidence ...",
+      "image_url": "https://img.antaranews.com/cache/255x170/2026/12/31/1000049090.jpg",
+      "published_at": "2027-01-01T03:13:39+00:00",
+      "fetched_at": "2027-01-01T07:30:46.482097+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "politics",
+      "title": "President Prabowo calls for optimism to welcome 2027",
+      "summary": "",
+      "importance": 3,
+      "tags_json": "[\"普拉博沃政府\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": true,
+      "entities_json": "[\"普拉博沃政府\"]",
+      "first_shown_date": null,
+      "body_text": "President Prabowo Subianto has urged the public to welcome the New Year 2027 with optimism, enthusiasm, and confidence that Indonesia will see better ...",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "普拉博沃政府"
+      ],
+      "entities": [
+        "普拉博沃政府"
+      ],
+      "detail_points": [],
+      "direct_url": "https://en.antaranews.com/news/452271/president-prabowo-calls-for-optimism-to-welcome-2027",
+      "related_sources": [
+        {
+          "source_name": "安塔拉通讯社（英文）",
+          "url": "https://en.antaranews.com/news/452271/president-prabowo-calls-for-optimism-to-welcome-2027"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "38b4b88078d6159c"
+      ],
+      "local_image": "images/38b4b88078d6159c.jpg"
+    },
+    {
+      "id": "c5c1036656925b52",
+      "url": "https://en.antaranews.com/news/452267/indonesias-health-check-program-reaches-1324-million-people-in-2026",
+      "source_id": "antara_en",
+      "source_name": "安塔拉通讯社（英文）",
+      "lang": "en",
+      "raw_title": "Indonesia's health check program reaches 132.4 million people in 2026",
+      "raw_summary": "The Ministry of Health said 132.4 million Indonesians participated in the Free Health Check (CKG) program in 2026, ...",
+      "image_url": "https://img.antaranews.com/cache/255x170/2026/12/24/1001696244.jpg",
+      "published_at": "2027-01-01T03:08:46+00:00",
+      "fetched_at": "2027-01-01T07:30:46.482097+00:00",
+      "category_hint": "mixed",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "politics",
+      "title": "Indonesia's health check program reaches 132.4 million people in 2026",
+      "summary": "",
+      "importance": 3,
+      "tags_json": "[\"政治\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": true,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "The Ministry of Health said 132.4 million Indonesians participated in the Free Health Check (CKG) program in 2026, surpassing the set target of 130 million ...",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "政治"
+      ],
+      "entities": [],
+      "detail_points": [],
+      "direct_url": "https://en.antaranews.com/news/452267/indonesias-health-check-program-reaches-1324-million-people-in-2026",
+      "related_sources": [
+        {
+          "source_name": "安塔拉通讯社（英文）",
+          "url": "https://en.antaranews.com/news/452267/indonesias-health-check-program-reaches-1324-million-people-in-2026"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "c5c1036656925b52"
+      ],
+      "local_image": "images/c5c1036656925b52.jpg"
+    },
+    {
+      "id": "6fa6a1ae56dce172",
+      "url": "https://www.thejakartapost.com/world/2027/01/01/indonesia-returns-to-un-peacebuilding-leadership",
+      "source_id": "bing_politics",
+      "source_name": "The Jakarta Post",
+      "lang": "en",
+      "raw_title": "Indonesia returns to UN peacebuilding leadership",
+      "raw_summary": "Indonesia has been elected by acclamation to the Organizational Committee of the United Nations Peacebuilding Commission for the 2027–2028 term, alongside Egypt, Kenya, Morocco and Uganda.",
+      "image_url": "https://www.bing.com/th?id=ONUT.i19D3T14Onv44UBt7cAKuw&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-31T23:28:00+00:00",
+      "fetched_at": "2027-01-01T07:30:46.482097+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "diplomacy",
+      "title": "Indonesia returns to UN peacebuilding leadership",
+      "summary": "",
+      "importance": 3,
+      "tags_json": "[\"对外外交\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": true,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "Your browser is out of date, and may not be compatible with our website. A list of the most popular web browsers can be found below. Just click on the icons to get to the download page.\n\nCan't find what you're looking for?\n\nCan't find what you're looking for?\n\nIndonesia has been elected by acclamation to the Organizational Committee of the United Nations Peacebuilding Commission for the 2027–2028 term, alongside Egypt, Kenya, Morocco and Uganda.\n\nndonesia has been elected by acclamation to the Organizational Committee of the United Nations Peacebuilding Commission for the 2027–2028 term, alongside Egypt, Kenya, Morocco and Uganda, the Foreign Ministry has said.\n\nThe election took place on Wednesday during the 54th plenary meeting of the 81st session of the UN General Assembly in New York, with the new term beginning on Jan. 1.\n\nIn a statement on Thursday, the ministry said the election reflected international confidence in Indonesia's commitment to peace and its diplomatic leadership under President Prabowo Subianto .\n\n\"Amid geopolitical dynamics and growing challenges to global peace, this trust shows that Indonesia is regarded as a credible and consistent partner, with the capacity to bridge differences and promote solutions to conflicts,\" the statement said.\n\nUnder the theme \"Building Peace Within, Sustaining Peace Together\", Indonesia will pursue four priorities during its membership: strengthening national ownership of peacebuilding, securing sustainable financing, ensuring continuity of international support and expanding partnerships that deliver tangible results.\n\nRead also: Indonesia seeks fifth UNSC term, pledges Global South voice\n\nThe ministry stressed that peacebuilding must go beyond ending armed conflicts to address the needs of affected communities and prevent violence from recurring.\n\n© 2016 - 2027 PT. Bina Media Tenggara\n\nShare your experiences, suggestions, and any issues you've encountered on The Jakarta Post. We're here to listen.\n\nThank you for sharing your thoughts. We appreciate your feedback.\n\nQuickly share this news with your network—keep everyone informed with just a single click!\n\nCustomize your reading experience by adjusting the text size to small, medium, or large—find what’s most comfortable for you.\n\nGet the best experience—faster access, exclusive features, and a seamless way to stay updated.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "对外外交"
+      ],
+      "entities": [],
+      "detail_points": [],
+      "direct_url": "https://www.thejakartapost.com/world/2027/01/01/indonesia-returns-to-un-peacebuilding-leadership",
+      "related_sources": [
+        {
+          "source_name": "The Jakarta Post",
+          "url": "https://www.thejakartapost.com/world/2027/01/01/indonesia-returns-to-un-peacebuilding-leadership"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "6fa6a1ae56dce172"
+      ],
+      "local_image": "images/6fa6a1ae56dce172.jpg"
+    },
+    {
+      "id": "c0de10a844357773",
+      "url": "https://jakartaglobe.id/business/indonesia-begins-onegate-export-monitoring-regime",
+      "source_id": "bing_official",
+      "source_name": "Jakarta Globe",
+      "lang": "en",
+      "raw_title": "Indonesia Begins One-Gate Export Monitoring Regime",
+      "raw_summary": "Jakarta. Indonesia’s one-gate export monitoring regime officially entered full operation, marked by Bangladesh-bound coal shipments from Lampung on New Year’s Day.",
+      "image_url": "https://www.bing.com/th?id=ONUT.HJU-mmDTcZkncttkKUq2VA&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-31T23:28:00+00:00",
+      "fetched_at": "2027-01-01T07:30:46.482097+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "Indonesia Begins One-Gate Export Monitoring Regime",
+      "summary": "",
+      "importance": 3,
+      "tags_json": "[\"经济\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": false,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "Jakarta. Indonesia’s one-gate export monitoring regime officially entered full operation, marked by Bangladesh-bound coal shipments from Lampung on New Year’s Day.\n\nThe state export firm Danantara Sumberdaya Indonesia (DSI) has begun collecting data to prevent trade anomalies. Businesses must upload their contracts and export documents into an online system called NADI. The agency will then cross-check all the data before giving the go-ahead for customs clearance if everything matches, according to DSI’s boss, Luke Thomas Mahony. Coal, ferroalloys, and palm oil exports are subject to this mandatory reporting.\n\n“We [DSI] do not own the cargo. We are not a party to the contract,” Mahony told NADI’s launch ceremony live-broadcast from Lampung.\n\n“What we are being entrusted with is making sure the value is verified and reported faithfully.”\n\nAccording to Mahony, exports of the aforementioned three commodities topped $60 billion in 2025. This is equivalent to a quarter of the resource-rich country’s annual exports. Mahony said that two weeks of NADI’s pilot already brought in around “500 exporters registered and over 3 million tons received at ports for export clearance”.\n\nDSI opened the NADI portal to the public in mid-December.\n\nThe body charges a Rp 2.5 million (approximately $135.2) fee for every contract uploaded into the NADI portal. There is also an additional verification fee totaling 0.5% of the export sales value. DSI’s legal director Ivan Ferdiansyah Baely recently said that the collected money would not only go toward operational needs, but also “improving the overall export ecosystem”.\n\nThe Prabowo Subianto administration has been seeking to step up state oversight of its commodities after a reported loss of $908 billion from around three decades of under-invoicing and transfer pricing. Businesses had been under-reporting their shipment to avoid tax or shift their profit offshore.",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "经济"
+      ],
+      "entities": [],
+      "detail_points": [],
+      "direct_url": "https://jakartaglobe.id/business/indonesia-begins-onegate-export-monitoring-regime",
+      "related_sources": [
+        {
+          "source_name": "Jakarta Globe",
+          "url": "https://jakartaglobe.id/business/indonesia-begins-onegate-export-monitoring-regime"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "c0de10a844357773"
+      ],
+      "local_image": "images/c0de10a844357773.jpg"
+    },
+    {
+      "id": "2f14424219b4d910",
+      "url": "https://en.tempo.co/read/2126705/public-consumption-backed-indonesias-2026-growth-bps-says",
+      "source_id": "bing_official",
+      "source_name": "Tempo.co English",
+      "lang": "en",
+      "raw_title": "Public Consumption Backed Indonesia's 2026 Growth, BPS Says",
+      "raw_summary": "BPS reports household consumption grew 5.21 percent through Q3 2026, contributing 2.74 percentage points to Indonesia's 5.45 percent growth.",
+      "image_url": "https://www.bing.com/th?id=ONUT.r9jLnCMJUuTTj0JEyXKjag&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-31T23:28:00+00:00",
+      "fetched_at": "2027-01-01T07:30:46.482097+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "Public Consumption Backed Indonesia's 2026 Growth, BPS Says",
+      "summary": "BPS reports household consumption grew 5.21 percent through Q3 2026, contributing 2.74 percentage points to Indonesia's 5.45 percent growth.",
+      "importance": 3,
+      "tags_json": "[\"经济\"]",
+      "shock_level": "low",
+      "sentiment": "positive",
+      "sentiment_score": 0.55,
+      "policy_flag": false,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "BPS reports household consumption grew 5.21 percent through Q3 2026, contributing 2.74 percentage points to Indonesia's 5.45 percent growth.",
+      "summary_basis": "snippet",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "经济"
+      ],
+      "entities": [],
+      "detail_points": [],
+      "direct_url": "https://en.tempo.co/read/2126705/public-consumption-backed-indonesias-2026-growth-bps-says",
+      "related_sources": [
+        {
+          "source_name": "Tempo.co English",
+          "url": "https://en.tempo.co/read/2126705/public-consumption-backed-indonesias-2026-growth-bps-says"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "2f14424219b4d910"
+      ],
+      "local_image": "images/2f14424219b4d910.jpg"
+    },
+    {
+      "id": "b409541fae01b2b5",
+      "url": "https://finance.yahoo.com/economy/policy/articles/indonesia-eu-pact-opens-palm-032119073.html",
+      "source_id": "bing_policy",
+      "source_name": "Yahoo Finance",
+      "lang": "en",
+      "raw_title": "New Indonesia-EU pact opens palm oil and car markets",
+      "raw_summary": "Indonesia's only import quotas in the treaty cover wine, at 1,985 tonnes a year, and spirits, at 400 tonnes. Jakarta must waive export charges on 1.",
+      "image_url": "https://s.yimg.com/lo/mysterio/api/593654e30dc94e1743d1e9b84d73f27177a97669a2cbc37dd2b1824ad23dd248/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fintellinews_516%2F3da4a3d4fbb19fa2040f57eaf3ace21e",
+      "published_at": "2026-12-31T19:21:00+00:00",
+      "fetched_at": "2027-01-01T07:30:46.482097+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "economy",
+      "title": "New Indonesia-EU pact opens palm oil and car markets",
+      "summary": "Indonesia's only import quotas in the treaty cover wine, at 1,985 tonnes a year, and spirits, at 400 tonnes. Jakarta must waive export charges on 1.",
+      "importance": 3,
+      "tags_json": "[\"镍矿/资源下游化\"]",
+      "shock_level": "low",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "policy_flag": false,
+      "entities_json": "[\"镍矿/资源下游化\"]",
+      "first_shown_date": null,
+      "body_text": "Indonesia's only import quotas in the treaty cover wine, at 1,985 tonnes a year, and spirits, at 400 tonnes.\n\nJakarta must waive export charges on 1.9mn tonnes of palm oil bound for the EU this year.\n\nNew Indonesian export duties on ores and concentrates are still allowed.\n\nEU exporters should eventually save more than €650mn a year in duties, the Commission says.\n\nIndonesia's trade pact with the EU took provisional effect on January 1, freeing palm oil of EU import duty and starting to cut a 50% tariff on European cars.\n\nRice, sugar and ethanol are shut out on both sides, and European wine and spirits get only small low-duty quotas, according to the agreement text . An official notice published on December 29 set the start date. It falls the day after Indonesia's access to the EU's reduced tariffs for developing countries ran out.\n\nThe start spares Indonesian exporters a jump to standard EU tariffs, a gap that looked likely when the pact was signed in November . It also gives European carmakers and distillers a way into a market long guarded by some steep duties. The European Parliament backed the deal by 471 votes to 91 on December 16, with 80 abstentions.\n\nJakarta has told domestic producers that tariff-rate quotas will limit the opening, but the treaty schedules are narrower.\n\n\"The IEU-CEPA will not lead to an unchecked influx of European cars or alcoholic beverages, as they are governed by the TRQ scheme,\" Susiwijono Moegiarso, secretary of the Coordinating Ministry for Economic Affairs, told Antara on December 30, referring to tariff-rate quotas. The treaty gives Indonesia quotas for wine and spirits; cars follow a staged tariff-cut schedule.\n\nThe treaty's only Indonesian import quotas are for wine and spirits, not cars. Those face a timetable instead: on about half of Indonesia's passenger-car tariff lines, the duty falls in six equal yearly steps, starting now and reaching zero in 2032. A group made up mainly of hybrids takes until 2042.\n\nWho gets what. Base duties are the standard rates of January 1, 2023, from which cuts are counted. Source: EU-Indonesia agreement, Annex 2-A. IntelliNews\n\nPalm oil does have a quota, but it sits on Indonesia's side of the border. Jakarta must let 1.9mn tonnes of palm oil leave for the EU this year free of export duties and charges, rising to 2.48mn tonnes by 2036. Palm kernel oil gets a separate 140,000 tonnes. The finance ministry was still revising its levy rules for the change in late December, InfoSAWIT reported.\n\nThe waiver may conflict with a plan by Danantara, Indonesia's sovereign wealth fund, whose export arm said on December 22 it would charge 0.5% of the value of palm oil, coal and ferroalloy shipments from January 1. Article 2.6 bars many export duties and charges but contains exceptions, and Article 2.7 permits certain fees. Whether this charge by a state-owned company falls within the treaty's rules is unresolved; the charge's start has not been confirmed.\n\nOn nickel, the European Commission promises manufacturers 'stability and predictability' of access in its factsheet . The treaty is thinner. No article mentions the metal by name or commits Indonesia to supply it.\n\nWhat Brussels gets",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "",
+      "body_zh": "",
+      "tags": [
+        "镍矿/资源下游化"
+      ],
+      "entities": [
+        "镍矿/资源下游化"
+      ],
+      "detail_points": [],
+      "direct_url": "https://finance.yahoo.com/economy/policy/articles/indonesia-eu-pact-opens-palm-032119073.html",
+      "related_sources": [
+        {
+          "source_name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/economy/policy/articles/indonesia-eu-pact-opens-palm-032119073.html"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "b409541fae01b2b5"
+      ],
+      "local_image": "images/b409541fae01b2b5.webp"
+    },
+    {
+      "id": "a62026d28f695173",
+      "url": "https://www.msn.com/en-us/money/general/indonesia-s-new-packaging-waste-rules-could-boost-reuse-but-recycling-remains-the-priority/ar-AA2kHsqU",
+      "source_id": "bing_policy",
+      "source_name": "Mongabay News",
+      "lang": "en",
+      "raw_title": "Indonesia’s new packaging waste rules could boost reuse, but recycling remains the priority",
+      "raw_summary": "Indonesia is preparing a new regulation that would require companies to take greater responsibility for collecting and managing packaging waste after consumers use their products. It will also offer ...",
+      "image_url": "https://www.bing.com/th?id=ONUT.ynPPmZLa2lX6AAn1K519Gw&pid=News&w=800&h=450&c=14",
+      "published_at": "2026-12-31T17:37:52+00:00",
+      "fetched_at": "2027-01-01T07:30:46.482097+00:00",
+      "category_hint": "politics",
+      "processed": 1,
+      "processed_mode": "heuristic",
+      "is_relevant": 1,
+      "category": "ecology",
+      "title": "Indonesia’s new packaging waste rules could boost reuse…",
+      "summary": "",
+      "importance": 3,
+      "tags_json": "[\"生态\"]",
+      "shock_level": "low",
+      "sentiment": "positive",
+      "sentiment_score": 0.55,
+      "policy_flag": true,
+      "entities_json": "[]",
+      "first_shown_date": null,
+      "body_text": "JAKARTA — Indonesia is preparing a new regulation that would require companies to take greater responsibility for collecting and managing packaging waste after consumers use their products. It will also offer incentives for businesses that adopt reusable packaging systems.\n\nThe planned regulation on Extended Producer Responsibility (EPR) could help expand reuse — in which packaging is returned, cleaned and used again — as an alternative to single-use packaging, environmental groups say. But the Indonesian government has yet to establish a measurable reuse target and recycling will remain the main focus of the proposed rules.\n\nIndonesia’s waste crisis continues to worsen, with large volumes of garbage left unmanaged, clogging rivers and polluting the ocean.\n\nWith a population of about 285 million, Indonesia generates an estimated 144,562 tons of waste each day, according to its Ministry of Environment . Only around a quarter is recorded as managed through waste-reduction measures or formal handling and disposal systems, while the remainder is classified as unmanaged.\n\nThe country has 522 final disposal sites or landfills, about 70% of which still use open dumping. The ministry said 36.59% of waste ends up in the environment.\n\nPlastic waste is also a critical issue in Indonesia, as the country produces approximately 7.8 million metric tons of plastic waste each year, with around 4.9 million metric tons of this is mismanaged — either going uncollected, disposed of in open dump sites, or leaked from improperly managed landfills.\n\nUp to 1.29 million metric tons end up in the ocean each year, accounting for a tenth of global marine plastic waste. This makes Indonesia one of the world’s largest contributors to the plastic pollution problem in the oceans.\n\n[(https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/29193441/AP24331328476228-indonesia-plastic.jpg)\n\nA man walks along a canal polluted with plastic and other waste at a low-income neighborhood in Jakarta, 2024. Image by AP Photo/Dita Alangkara.\n\nIndonesia has had a legal basis for producer responsibility for years. The country’s 2008 Waste Management Law stipulates that producers are obliged to manage packaging and goods they manufacture that have difficulty or will not decompose naturally.\n\nThe government subsequently introduced a more specific framework through a 2019 Environment and Forestry Ministry regulation requiring producers to develop waste-reduction roadmaps for the 2020-2029 period. The regulation sets a target for producers to reduce the waste they generate by 30% by 2029.\n\nBut implementation has been weak, a shortcoming the environment ministry has publicly acknowledged.\n\nAround 2,700 business entities are obligated to implement the roadmap, according to ministry data reported by Suara Merdeka. Yet, only 842 producers have so far received government guidance on implementing the regulation, and just 28 had implemented and reported their commitments, the ministry said.\n\nVinda Damayanti Ansjar, the ministry’s deputy for waste management, has identified five shortcomings in the existing framework, including the lack of a collective mechanism for producers to pool resources a",
+      "summary_basis": "fulltext",
+      "detail_zh": "",
+      "resolved_url": "https://news.mongabay.com/2027/01/indonesias-new-packaging-waste-rules-could-boost-reuse-but-recycling-remains-the-priority/",
+      "body_zh": "",
+      "tags": [
+        "生态"
+      ],
+      "entities": [],
+      "detail_points": [],
+      "direct_url": "https://news.mongabay.com/2027/01/indonesias-new-packaging-waste-rules-could-boost-reuse-but-recycling-remains-the-priority/",
+      "related_sources": [
+        {
+          "source_name": "Mongabay News",
+          "url": "https://www.msn.com/en-us/money/general/indonesia-s-new-packaging-waste-rules-could-boost-reuse-but-recycling-remains-the-priority/ar-AA2kHsqU"
+        }
+      ],
+      "source_count": 1,
+      "merged_ids": [
+        "a62026d28f695173"
+      ],
+      "local_image": "images/a62026d28f695173.jpg"
+    },
     {
       "id": "1c008ed0663bc897",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVkRuamdacjZoVnUxemVIaGVfZHhRb2E5RTRQc19VVjVMdVRiUTdtZHFQVkNBVHJLUG14MFpqYlBITkpuNU55dHdPWnFLdkZNMGc1cFBYYWFIblRZYUVteVJhVkoycldPR2JUYU5KS0FXSWliaTEtdVRrVkRJd3BtQUphTUU5WV9EdktPdkxzbG8xdmx6N3lqMlVuaVEwVlNpZE1YVmhwQ1VKdw?oc=5",
@@ -327,7 +1371,7 @@
       "sentiment_score": 0.0,
       "policy_flag": false,
       "entities_json": "[\"镍矿/资源下游化\"]",
-      "first_shown_date": null,
+      "first_shown_date": "2027-01-01",
       "body_text": "Chinese nickel producers are pursuing mines in Africa and South America as Indonesia cuts ore quotas, even with the nickel market in surplus.\n\nLygend Resources & Technology, a Chinese producer whose Obi Island projects with an Indonesian partner have about 400,000 tonnes a year of nickel capacity, signed an agreement on December 29 to negotiate the purchase of 84% of the Kabanga nickel project in Tanzania for US$831 million. One day later, cash nickel on the London Metal Exchange (LME) settled at US$14,395 a tonne, down 14% from January 2.\n\nBuying an undeveloped mine during a surplus is a decision about future supply. Indonesia mines about two-thirds of the world's nickel.\n\nMark Selby, Chief Executive Officer of Canada Nickel , explains why Chinese buyers are looking beyond Indonesia:\n\nJakarta projected a lower quota on December 1, yet LME cash nickel slipped from an average of US$15,653 a tonne in November to US$15,053 in December.\n\nUnclear signals in 2026 are part of the reason. Jakarta set an initial quota of 260 million to 270 million tonnes, raised allocations for some miners in a mid-year review without publishing details, and approved about 290 million tonnes in October. Selby said the confusion drove out investors who had bet on higher prices.\n\nSelby compares Indonesia's hold on nickel supply with OPEC's hold on oil in the early 1970s. Such control can lift prices in 2027 only if Jakarta enforces the new quota.\n\nIndonesia mined 771,000 tonnes of nickel in 2020 and an estimated 2.6 million tonnes in 2025, according to USGS data. The increase lowered nickel costs for steel and battery makers but left both dependent on one government.\n\nIndonesia banned raw nickel ore exports in January 2020, so buyers had to process ore inside the country. Chinese companies funded smelters that turn higher-grade ore into nickel pig iron for stainless steel, and high-pressure acid leach (HPAL) plants that turn lower-grade ore into mixed hydroxide precipitate (MHP), a battery feedstock.\n\nThe new output added to low prices, and higher-cost mines closed or suspended work. Australian mine production fell an estimated 54% in 2025, according to the USGS.\n\nIndonesian miners need an approved annual work plan and budget (RKAB) before producing. The 2027 projection of 225 million to 250 million tonnes is 14% to 22% below the 2026 quota.\n\nQuotas count wet ore, not metal, so falling ore grades reduce nickel output even when tonnage holds steady. French miner Eramet reported a 20% drop in the average ore grade at its Weda Bay venture in 2025, and Shanghai Metals Market (SMM) forecast that Indonesia's average grade would fall another 4% to 5% in 2026.\n\nJakarta also raised its benchmark ore price in April, increasing feed costs for smelters without mines, then lowered it for low-grade ore in September.\n\nThe national quota says little about output until it is divided among companies. Weda Bay Nickel, owned by Tsingshan, Eramet and Antam , began 2026 with a quota of 12 million tonnes, against 42 million tonnes in 2025, and stopped mining in May. A larger approval in September allowed a restart.\n\nImports have filled part of the gap. Indonesia bought 13.52 million tonnes of",
       "summary_basis": "fulltext",
       "detail_zh": "",
@@ -378,7 +1422,7 @@
       "sentiment_score": 0.0,
       "policy_flag": false,
       "entities_json": "[]",
-      "first_shown_date": null,
+      "first_shown_date": "2027-01-01",
       "body_text": "JAKARTA, Indonesia , Jan. 1, 2027 /PRNewswire/ -- Indonesia Impact Alliance (IIA) and Amartha Financial are highlighting Indonesia's growing impact investment landscape and the role of financial inclusion in creating meaningful social and economic outcomes. Despite a more selective global investment environment, Indonesia continues to attract international impact investors, especially the long-term investors that are extending their investment horizons seeking financial returns alongside measurable social and environmental outcomes while focusing on Indonesia's fundamentals. With a population of more than 280 million and significant unmet demand for essential services, Southeast Asia's largest economy presents long-term opportunities for impact-driven enterprises.\n\nAn Indonesian woman micro-entrepreneur serves a customer at her neighborhood grocery shop, reflecting the grassroots businesses at the heart of the country’s growing impact economy.\n\nWhile overall investment volumes have moderated following the liquidity peak of 2020-2023, the findings suggest that impact enterprises continue to command investor attention in an increasingly selective funding environment.\n\n\"Many of Indonesia's development challenges also represent significant underserved markets. For long-term investors, this opportunity lies in supporting commercially sustainable enterprises that can address these needs at scale while delivering measurable social and environmental outcomes, including closing the missing middle financial gap and deploying fit-for-purpose financing,\" said Atika Benedikta, Executive Director of Indonesia Impact Alliance.\n\nFinancial inclusion demonstrates the potential for impact at scale\n\nFinancial services attracted the largest share of impact investment in Indonesia, receiving a cumulative USD 2.32 billion between 2015 and 2026. With an estimated USD 21 billion financing gap among Indonesian micro, small and medium-sized enterprises (MSMEs), financial inclusion presents significant opportunities for investors seeking both commercial returns and measurable social impact.\n\nA case in point is Amartha Financial, an Indonesian digital financial services provider that has expanded access to finance for more than four million women entrepreneurs and grassroots businesses. The company obtained an IFC-led syndicated financing facility of up to USD 199 million, including a USD 55 million commitment announced in May 2025 from three European development finance institutions: Swedfund (Sweden), Finnfund (Finland) and BIO (Belgium).\n\n\"Indonesia's financial inclusion sector presents significant long-term opportunities for impact investors. Companies such as Amartha Financial demonstrate how technology, local market understanding and disciplined execution can enable financial services to reach communities historically underserved by traditional financial institutions,\" said Njord Andrewes, Managing Partner at Accion Digital Transformation Fund, an early investor in Amartha Financial.\n\nAs of June 2026, Amartha Financial had facilitated more than IDR 47 trillion in cumulative business financing. Its combination of alternative credit scoring, digital financial infrast",
       "summary_basis": "fulltext",
       "detail_zh": "",
@@ -402,55 +1446,6 @@
       ],
       "publisher_time": "2027-01-01T01:17:44+08:00",
       "local_image": ""
-    },
-    {
-      "id": "5e314d675b7dcb79",
-      "url": "https://en.antaranews.com/news/452263/govt-steps-up-preparations-for-2027-new-year-holiday",
-      "source_id": "antara_en",
-      "source_name": "安塔拉通讯社（英文）",
-      "lang": "en",
-      "raw_title": "Govt steps up preparations for 2027 New Year holiday",
-      "raw_summary": "State Secretary Minister Prasetyo Hadi said the government had prepared a range of cross-sector measures to ensure that ...",
-      "image_url": "https://img.antaranews.com/cache/255x170/2026/12/02/IMG_5047_1.jpeg",
-      "published_at": "2026-12-31T16:47:00+00:00",
-      "fetched_at": "2026-12-31T17:40:06.763719+00:00",
-      "category_hint": "mixed",
-      "processed": 1,
-      "processed_mode": "heuristic",
-      "is_relevant": 1,
-      "category": "economy",
-      "title": "Govt steps up preparations for 2027 New Year holiday",
-      "summary": "",
-      "importance": 3,
-      "tags_json": "[\"经济\"]",
-      "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "policy_flag": false,
-      "entities_json": "[]",
-      "first_shown_date": null,
-      "body_text": "State Secretary Minister Prasetyo Hadi said the government had prepared a range of cross-sector measures to ensure that people could enjoy the 2027 New Year ...",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "经济"
-      ],
-      "entities": [],
-      "detail_points": [],
-      "direct_url": "https://en.antaranews.com/news/452263/govt-steps-up-preparations-for-2027-new-year-holiday",
-      "related_sources": [
-        {
-          "source_name": "安塔拉通讯社（英文）",
-          "url": "https://en.antaranews.com/news/452263/govt-steps-up-preparations-for-2027-new-year-holiday"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "5e314d675b7dcb79"
-      ],
-      "local_image": "images/5e314d675b7dcb79.jpg"
     },
     {
       "id": "7b58c03f518b896b",
@@ -477,7 +1472,7 @@
       "sentiment_score": 0.0,
       "policy_flag": true,
       "entities_json": "[]",
-      "first_shown_date": null,
+      "first_shown_date": "2027-01-01",
       "body_text": "The government has confirmed its readiness to implement several economic policies scheduled to take effect on January 1, 2027. Preparations were discussed ...",
       "summary_basis": "snippet",
       "detail_zh": "",
@@ -493,63 +1488,19 @@
         {
           "source_name": "Antara News EN",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxON2dfSFByQ0N2cE9aSVNEVEtNYnV2M0lGblNvQjF1UzFhSmlQTzBsdlVpTFhfVU90VU83RGpjSTR5YTdSWDNfc2lYWEhrNmJUU01WZHpPZjZiRTU3Qmx6R1pmMGduVExMZkVMUFRXblJ2M3BCaXdzUDZqTmdWeDlWSFZ2bTVnbVA3c3E1cEJ0WGRDRmVJbU82YjY4LTY3SWdqYkHSAacBQVVfeXFMUGNBVE5FNGVHYm0zYXdYaHdFTHM3SzFrYXExWHp3MVRLT3JOUHVpOUdsaFcwOW1IcXgyQ0RBYWNRYWN1bkdBLUFnQWNLNFZfYl9VS20yUFZheWhqYWt1SnM1cDlfamZtU0hLR1BIQkNfY1BHS1liLThJS1locG5LNnNyTnNmMmRHSHVLWkhEZ1FablN2d2Uxelc2Wm1rNE9ZUHFBeGUwWmM?oc=5"
+        },
+        {
+          "source_name": "安塔拉通讯社（英文）",
+          "url": "https://en.antaranews.com/news/452259/indonesia-prepares-new-economic-policies-for-january-1-rollout"
         }
       ],
-      "source_count": 1,
+      "source_count": 2,
       "merged_ids": [
-        "7b58c03f518b896b"
+        "7b58c03f518b896b",
+        "de6555e68ed8cae8"
       ],
       "publisher_time": "2027-01-01T00:36:58+08:00",
       "local_image": "images/7b58c03f518b896b.jpg"
-    },
-    {
-      "id": "656da1b8bff2e6f7",
-      "url": "https://en.antaranews.com/news/452255/indonesias-immigration-ministry-sets-seven-priority-programs-for-2027",
-      "source_id": "antara_en",
-      "source_name": "安塔拉通讯社（英文）",
-      "lang": "en",
-      "raw_title": "Indonesia's Immigration Ministry sets seven priority programs for 2027",
-      "raw_summary": "The Immigration and Corrections Ministry has outlined seven priority action programs for 2027, following the successful ...",
-      "image_url": "https://img.antaranews.com/cache/255x170/2026/12/25/1000047947_1.jpg",
-      "published_at": "2026-12-31T16:19:50+00:00",
-      "fetched_at": "2026-12-31T17:40:06.763719+00:00",
-      "category_hint": "mixed",
-      "processed": 1,
-      "processed_mode": "heuristic",
-      "is_relevant": 1,
-      "category": "politics",
-      "title": "Indonesia's Immigration Ministry sets seven priority programs for 2027",
-      "summary": "",
-      "importance": 3,
-      "tags_json": "[\"政治\"]",
-      "shock_level": "low",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "policy_flag": true,
-      "entities_json": "[]",
-      "first_shown_date": null,
-      "body_text": "The Immigration and Corrections Ministry has outlined seven priority action programs for 2027, following the successful implementation of its 15 action ...",
-      "summary_basis": "snippet",
-      "detail_zh": "",
-      "resolved_url": "",
-      "body_zh": "",
-      "tags": [
-        "政治"
-      ],
-      "entities": [],
-      "detail_points": [],
-      "direct_url": "https://en.antaranews.com/news/452255/indonesias-immigration-ministry-sets-seven-priority-programs-for-2027",
-      "related_sources": [
-        {
-          "source_name": "安塔拉通讯社（英文）",
-          "url": "https://en.antaranews.com/news/452255/indonesias-immigration-ministry-sets-seven-priority-programs-for-2027"
-        }
-      ],
-      "source_count": 1,
-      "merged_ids": [
-        "656da1b8bff2e6f7"
-      ],
-      "local_image": "images/656da1b8bff2e6f7.jpg"
     }
   ]
 }
