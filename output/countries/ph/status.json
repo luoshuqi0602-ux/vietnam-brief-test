@@ -3,25 +3,22 @@
   "country_zh": "菲律宾",
   "level": "degraded",
   "level_label": "⚠️ 部分异常",
-  "message": "1 个信源抓取失败（Inquirer Business）；AI 中文提炼本次未成功（额度用尽或接口异常），已临时使用规则摘要",
+  "message": "1 个信源抓取失败（Rappler Business）；AI 中文提炼本次未成功（额度用尽或接口异常），已临时使用规则摘要",
   "sources_recovered": [],
-  "today_candidates_before_dedup": 35,
-  "checked_at": "2027-01-02T01:55:14+08:00",
+  "today_candidates_before_dedup": 96,
+  "checked_at": "2027-01-02T14:59:39+08:00",
   "sources_total": 18,
   "sources_failed": [
     {
-      "name": "Inquirer Business",
+      "name": "Rappler Business",
       "error": "HTTPError: HTTP Error 403: Forbidden"
     }
   ],
   "sources_empty": [],
-  "curated_count": 18,
+  "curated_count": 24,
   "ai_enabled": true,
   "ai_processed_this_run": 0,
   "fx_ok": true,
-  "excluded_publisher_dates": {
-    "d66e323ebd5f9824": "2027-01-01T19:07:50.073000+08:00",
-    "2e919beb4b922a0c": "1970-01-01T08:00:00+08:00"
-  },
+  "excluded_publisher_dates": {},
   "selection_changes": []
 }
