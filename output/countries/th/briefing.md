@@ -1,41 +1,45 @@
 # 泰国国别动态每日简报 (2027-01-02)
-> 更新时间：2027-01-02 14:58 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 21 条（高冲击候选 1 条）
+> 更新时间：2027-01-02 19:12 (UTC+8) | 模式：AI 实证提炼 (Qwen/Qwen2.5-7B-Instruct) | 本期精选 22 条（高冲击候选 1 条）
 
-## 1. 政治：党政会议、政策、法治与治理（4 条）
+## 1. 政治：党政会议、政策、法治与治理（5 条）
 
 1. **Saying goodbye to the year Thailand turned inward**
    - 
    - 来源：Bangkok Post（01-02 14:05） | 情绪：中性 | [原文](https://news.google.com/rss/articles/CBMiowFBVV95cUxQQWRmYmp0eTgxajJwZWRkekg5VS1tR2lBeFJ1ejdDaG84Yi03UFRaenFHbXVwdWFrakM2M0RVMTZVZUlnTnktcExlZmw2bDdJbXlaUmxiVUE0MUY3VVdvMlNiVzRfbzczSUJzeFUzbnhkSHNISFdrV1FEX0F0VmowdDg5TVc3eG5sUWlsZV9ha2l0NzRHTGpuMW40Z2NGekZ0VWJv?oc=5)
 
-2. **Creator of fake alcohol-checkpoint video arrested**
+2. **Thailand considers trial indoor smoking rooms at Suvarnabhumi Airport**
    - 
-   - 来源：Bangkok Post 泰国政治（01-02 13:39） | 情绪：偏空 | [原文](https://www.bangkokpost.com/thailand/general/3380621/creator-of-fake-alcoholcheckpoint-video-arrested)
+   - 来源：The Star（01-02 04:24） | 情绪：中性 | [原文](https://www.thestar.com.my/aseanplus/aseanplus-news/2027/01/02/thailand-considers-trial-indoor-smoking-rooms-at-suvarnabhumi-airport)
 
-3. **Thailand seeks stronger ties with Israel despite tensions over Israeli tourists**
+3. **Thailand's online scam losses fall 44% in 2026, but shopping fraud persists**
+   - 
+   - 来源：The Star（01-02 02:04） | 情绪：偏空 | 主体：泰铢/THB / 美泰关税/汽车产业链 | [原文](https://www.thestar.com.my/aseanplus/aseanplus-news/2027/01/02/thailand039s-online-scam-losses-fall-44-in-2026-but-shopping-fraud-persists)
+
+4. **Thailand seeks stronger ties with Israel despite tensions over Israeli tourists**
    - 
    - 来源：The Jerusalem Post（01-02 00:53） | 情绪：中性 | [原文](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBCQmMxcldzVUZwMDBITDdBcml5Sm1zUzZ0VGZsRWdMOUsxbnVGQkc5dXZiLWVPZV8yRjdsTWVjMk5lb0FneUVpTlVoS3FfSWlhMFdSWE1RcFhiV1pJ?oc=5)
 
-4. **Inside BOI Announcement No. Ngor. 2/2569: Why Thailand Is Suspending Tax Privileges for…**
+5. **Inside BOI Announcement No. Ngor. 2/2569: Why Thailand Is Suspending Tax Privileges for…**
    - 
    - 来源：Thailand Business News（01-02 00:00） | 情绪：中性 | 主体：BOI/EEC外资 / 美泰关税/汽车产业链 | [原文](https://www.thailand-business-news.com/investment/348830-inside-boi-announcement-no-ngor-2-2569-why-thailand-is-suspending-tax-privileges-for-five-labor-intensive-industries-on-january-4)
 
-## 2. 经济：发展、产业、财税、金融与贸易（12 条）
+## 2. 经济：发展、产业、财税、金融与贸易（10 条）
 
 1. **Thailand and Bhutan launch free trade deal with sweeping tariff cuts** [高冲击候选]
    - 
    - 来源：Pattaya Mail（01-02 02:23） | 情绪：中性 | 主体：美泰关税/汽车产业链 | [原文](https://news.google.com/rss/articles/CBMitwFBVV95cUxQcFhfdG9iNVMzVmlDTlVjMUdjaWZUZVBnZGpWa29RWlNOcDRKM2tkMDRnUFFZSUstVzdEUXpnbC1EVmFlOGlnWUlqTVlWNU9HalNHa0NKRDI5V3ZpX0ppSXFsdUtrY1RmY2hwNkFnQll2dEJtQlNURERiR0pyVjJIYzBJUlJBQndWRWk1ekE4SzZQVXBZOEt3Z1lUY1FsbnBiWjBMeC1jaEVuRGx4bktRbzJ4aFNjS2c?oc=5)
 
-2. **GABLE Sees AI Shifting Business Competition Toward Speed and Value Creation**
+2. **Vietnam Surpasses Thailand in GDP (PPP): When Will Vietnamese People Be as Prosperous…**
    - 
-   - 来源：Kaohoon 泰国证券财经（01-02 14:30） | 情绪：偏多 | [原文](https://www.kaohooninternational.com/markets/597429)
+   - 来源：thoibao.de（01-02 00:00） | 情绪：偏多 | [原文](https://thoibao.de/blog/2027/01/02/vietnam-surpasses-thailand-in-gdp-ppp-when-will-vietnamese-people-be-as-prosperous-as-thais)
 
-3. **US Deploys ‘Mother of All Bombs’ in Renewed Offensive Against Iran…**
+3. **Oil price spike feared as US-Iran conflict resumes**
    - 
-   - 来源：Kaohoon 泰国证券财经（01-02 11:29） | 情绪：中性 | [原文](https://www.kaohooninternational.com/politics/597461)
+   - 来源：Bangkok Post 商业（01-02 18:42） | 情绪：偏多 | [原文](https://www.bangkokpost.com/business/general/3380639/oil-price-spike-feared-as-usiran-conflict-resumes)
 
-4. **Global AI Investment Could Reach $1.8 Trillion as Focus Shifts to Profitability**
+4. **Bangkok streets quiet before post-holiday influx**
    - 
-   - 来源：Kaohoon 泰国证券财经（01-02 11:15） | 情绪：中性 | 主体：美泰关税/汽车产业链 | [原文](https://www.kaohooninternational.com/markets/597195)
+   - 来源：Bangkok Post 头条（01-02 17:29） | 情绪：中性 | [原文](https://www.bangkokpost.com/photo/3380629/bangkok-streets-quiet-before-postholiday-influx)
 
 5. **New year, old problems: debt-laden Thais fear collectors knocking on doors**
    - 
@@ -61,23 +65,23 @@
    - 
    - 来源：Bangkok Post 头条（01-02 05:16） | 情绪：中性 | [原文](https://www.bangkokpost.com/thailand/general/3380474/ai-will-heighten-fake-news-threat-agency-cautions)
 
-11. **Thailand New Year’s Eve Crashes Kill 47, Total Hits 109**
-   - Road crashes across Thailand killed 47 people on New Year's Eve, pushing the death toll for the first three days of the holiday travel rush to 109.
-   - 来源：Chiang Rai Times（01-02 03:34） | 情绪：偏空 | 主体：美泰关税/汽车产业链 | [原文](https://www.chiangraitimes.com/thailand-news/thailand-new-years-eve-crashes/)
+## 3. 文化：文旅、文艺、非遗与体育（4 条）
 
-12. **Does everyone living in Thailand need a Tax Identification Number?**
+1. **New Year traffic accidents down more than 20%**
    - 
-   - 来源：Pattaya Mail（01-02 00:00） | 情绪：中性 | 主体：美泰关税/汽车产业链 | [原文](https://www.pattayamail.com/latestnews/news/does-everyone-living-in-thailand-need-a-tax-identification-number-576700)
+   - 来源：Bangkok Post 头条（01-02 15:35） | 情绪：中性 | [原文](https://www.bangkokpost.com/thailand/general/3380626/new-year-traffic-accidents-down-more-than-20)
 
-## 3. 文化：文旅、文艺、非遗与体育（2 条）
-
-1. **Thailand foreign tourist arrivals drop 3.9% in 2026**
+2. **Thailand foreign tourist arrivals drop 3.9% in 2026**
    - 
    - 来源：Reuters（01-02 14:03） | 情绪：偏空 | [原文](https://news.google.com/rss/articles/CBMimwFBVV95cUxOUWdXWG1JLTI3N192N0RfbVhNaEZsV29OaVJYYWdBLWw4R2pWVUNnQkpic0xqVzgwaHZjdFUwc3hnLVlWOHdqUmV1UXR4d2d2eVoyV2xlQjFMTnBNYUtiaENoVEwzYjlvU04xeG9JTHdma3hSRmtoZlJNeHVLN09tSGpldWI4X0F2bVpuSUF3ZkVmbVBxVUpzcHE4TQ?oc=5)
 
-2. **Diplomacy, UNESCO, and grief | inside Thailand’s historic royal year | The Disclosed…**
+3. **Diplomacy, UNESCO, and grief | inside Thailand’s historic royal year | The Disclosed…**
    - 
    - 来源：Nation Thailand（01-02 13:36） | 情绪：偏空 | [原文](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vU01ERklZb3hzOXJiRklsaFphbUZNdFo1Zm1YZGh1X0xIcWtZZXJHQUZrSGdqdGxIVXdacHhiRm5DSmg0UEI5R05rQkY1N3RPTXBNc2lQeDhjT1pYWU5WeXpzSWVJQU1E?oc=5)
+
+4. **Air spaces closed, flights diverted in Mideast**
+   - 
+   - 来源：Bangkok Post 头条（01-02 18:22） | 情绪：中性 | [原文](https://www.bangkokpost.com/world/3380637/air-spaces-closed-flights-diverted-in-mideast)
 
 ## 4. 社会：教育、医疗、民生与公共安全（1 条）
 
